@@ -204,6 +204,13 @@
       "when": 1797104263617,
       "tag": "0028_german_a1_lessons_stops_study",
       "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "7",
+      "when": 1797160253894,
+      "tag": "0029_german_a1u18_a2",
+      "breakpoints": true
     }
   ]
 }
