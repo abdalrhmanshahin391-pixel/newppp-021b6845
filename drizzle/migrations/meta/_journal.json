@@ -211,6 +211,13 @@
       "when": 1797160253894,
       "tag": "0029_german_a1u18_a2",
       "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "7",
+      "when": 1797160452773,
+      "tag": "0030_german_b1",
+      "breakpoints": true
     }
   ]
 }
