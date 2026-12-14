@@ -57,6 +57,11 @@ import {
 } from "@/lib/rita-resources";
 
 import type { SupabaseClient } from "@supabase/supabase-js";
+import {
+  effectiveExperience,
+  type Experience,
+  type StudyGuideState,
+} from "@/lib/study/study-experience";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type AuthContext = { supabase: SupabaseClient<any, "public", any>; userId: string };
@@ -1537,33 +1542,93 @@ export const getLessonPath = createServerFn({ method: "GET" })
     ),
   )
   .handler(async ({ data, context }) => {
+    // Every read below starts at once: one after another they were 8 to 11 trips to the
+    // database before the path could show, which on a slow link meant a long blank wait.
+    const db = context.supabase;
     // RLS limits this to published lessons of published books. With a language, only the books
     // that teach it (each language has its own path); with none, as before.
-    let query = context.supabase
-      .from("rita_lessons")
-      .select(
-        "id, title, title_ar, topic, image_url, objectives, path_order, curriculum:rita_curricula!inner(kind, status, level)",
-      )
-      .eq("status", "published")
-      .eq("curriculum.status", "published");
-    if (data.language) query = query.eq("curriculum.target_language", data.language);
-    const { data: lessons, error } = await query.order("path_order", {
-      ascending: true,
-      nullsFirst: false,
-    });
-    fail(error, "lessons");
+    const BASE_COLUMNS =
+      "id, title, title_ar, topic, image_url, objectives, path_order, curriculum:rita_curricula!inner(kind, status, level)";
+    // The study columns and the linked guide come with the lessons themselves, so no second request
+    // has to list hundreds of lesson ids in its address.
+    const STUDY_COLUMNS =
+      ", experience, study_guide_id, study_guide:rita_lesson_guides!study_guide_id(status, learner_path)";
+    const lessonsQuery = (columns: string) => {
+      let query = db
+        .from("rita_lessons")
+        .select(columns)
+        .eq("status", "published")
+        .eq("curriculum.status", "published");
+      if (data.language) query = query.eq("curriculum.target_language", data.language);
+      return query.order("path_order", { ascending: true, nullsFirst: false });
+    };
+    const lessonsTask = (async () => {
+      const withStudy = await lessonsQuery(BASE_COLUMNS + STUDY_COLUMNS);
+      // Before the study migration, or if the guide link cannot be read for any reason, fall back
+      // to the old read: the path must never go blank because of the extra columns.
+      if (withStudy.error) {
+        if (!isMissingSchemaError(withStudy.error)) {
+          console.warn("Lesson study columns unavailable", withStudy.error);
+        }
+        return { ...(await lessonsQuery(BASE_COLUMNS)), study: false };
+      }
+      return { ...withStudy, study: true };
+    })();
     // Before the 20261015120000 migration is applied, last_completed_at does not
     // exist yet and must not be requested (completed_at still backs the logic).
-    const gaps = await hasCurriculumGaps(context.supabase);
-    const { data: progress, error: progressError } = await context.supabase
-      .from("rita_lesson_progress")
-      .select(
-        gaps
-          ? "lesson_id, status, stars, best_score, completed_at, last_completed_at"
-          : "lesson_id, status, stars, best_score, completed_at",
-      )
-      .eq("user_id", context.userId);
-    fail(progressError, "progress");
+    const progressTask = (async () => {
+      const gaps = await hasCurriculumGaps(db);
+      return db
+        .from("rita_lesson_progress")
+        .select(
+          gaps
+            ? "lesson_id, status, stars, best_score, completed_at, last_completed_at"
+            : "lesson_id, status, stars, best_score, completed_at",
+        )
+        .eq("user_id", context.userId);
+    })();
+    const slideCounts: Record<string, number> = {};
+    const resourceCounts: Record<string, number> = {};
+    const extrasTask = Promise.all([
+      (async () => {
+        if (!(await hasSlidesShared(db))) return;
+        const { data: decks } = await db
+          .from("rita_lesson_slides")
+          .select("lesson_id, slides")
+          .eq("shared", true);
+        for (const row of (decks ?? []) as { lesson_id: string; slides: unknown }[]) {
+          if (Array.isArray(row.slides)) slideCounts[row.lesson_id] = row.slides.length;
+        }
+      })(),
+      (async () => {
+        if (!(await hasResourcesTable(db))) return;
+        const { data: rows } = await db.from("rita_lesson_resources").select("lesson_id");
+        for (const row of (rows ?? []) as { lesson_id: string }[]) {
+          resourceCounts[row.lesson_id] = (resourceCounts[row.lesson_id] ?? 0) + 1;
+        }
+      })(),
+    ]).catch((cause) => {
+      // The map works without the extras.
+      console.warn("Lesson extras unavailable", cause);
+    });
+    const studyAccess = import("@/lib/study/study-access.server");
+    const switchTask = studyAccess.then(({ studySwitchOn }) => studySwitchOn(db));
+    // The exercise and resources stops an admin placed on this path (none before the migration).
+    const itemsTask = import("@/lib/rita-path-items.server").then(({ pathItemsFor }) =>
+      pathItemsFor(db, data.language),
+    );
+
+    const [lessonResult, progressResult, , switchOn, items] = await Promise.all([
+      lessonsTask,
+      progressTask,
+      extrasTask,
+      switchTask,
+      itemsTask,
+    ]);
+    const lessons = lessonResult.data;
+    fail(lessonResult.error, "lessons");
+    fail(progressResult.error, "progress");
+    const progress = progressResult.data;
     type ProgressRow = {
       lesson_id: string;
       status: string;
@@ -1582,36 +1647,32 @@ export const getLessonPath = createServerFn({ method: "GET" })
     for (const [lessonId, row] of Object.entries(byLesson)) {
       pathProgress[lessonId] = { status: effectiveProgressStatus(row), stars: row.stars };
     }
-    const slideCounts: Record<string, number> = {};
-    const resourceCounts: Record<string, number> = {};
-    try {
-      if (await hasSlidesShared(context.supabase)) {
-        const { data: decks } = await context.supabase
-          .from("rita_lesson_slides")
-          .select("lesson_id, slides")
-          .eq("shared", true);
-        for (const row of (decks ?? []) as { lesson_id: string; slides: unknown }[]) {
-          if (Array.isArray(row.slides)) slideCounts[row.lesson_id] = row.slides.length;
-        }
+    let experiences: Record<string, Experience>;
+    if (lessonResult.study) {
+      experiences = {};
+      type StudyRow = {
+        id: string;
+        experience?: string | null;
+        study_guide: StudyGuideState | StudyGuideState[] | null;
+      };
+      for (const row of (lessons ?? []) as unknown as StudyRow[]) {
+        const guide = Array.isArray(row.study_guide)
+          ? (row.study_guide[0] ?? null)
+          : row.study_guide;
+        experiences[row.id] = effectiveExperience({
+          experience: row.experience,
+          guide: guide ?? null,
+          switchOn,
+        });
       }
-      if (await hasResourcesTable(context.supabase)) {
-        const { data: rows } = await context.supabase
-          .from("rita_lesson_resources")
-          .select("lesson_id");
-        for (const row of (rows ?? []) as { lesson_id: string }[]) {
-          resourceCounts[row.lesson_id] = (resourceCounts[row.lesson_id] ?? 0) + 1;
-        }
-      }
-    } catch (cause) {
-      // The map works without the extras.
-      console.warn("Lesson extras unavailable", cause);
+    } else {
+      const { lessonExperiences } = await studyAccess;
+      experiences = await lessonExperiences(
+        db,
+        ((lessons ?? []) as unknown as { id: string }[]).map((lesson) => lesson.id),
+      );
     }
-    const { lessonExperiences } = await import("@/lib/study/study-access.server");
-    const experiences = await lessonExperiences(
-      context.supabase,
-      ((lessons ?? []) as { id: string }[]).map((lesson) => lesson.id),
-    );
-    const nodes = lessonPathStates((lessons ?? []) as PathSourceRow[], pathProgress).map(
+    const nodes = lessonPathStates((lessons ?? []) as unknown as PathSourceRow[], pathProgress).map(
       (lesson): PathLesson => ({
         id: lesson.id,
         kind: lesson.curriculum?.kind === "vocabulary" ? "vocabulary" : "grammar",
@@ -1638,7 +1699,11 @@ export const getLessonPath = createServerFn({ method: "GET" })
     // suggestions (a replay never locks the learner's frontier lesson).
     const now = Date.now();
     const reviews: ReviewSuggestion[] = [];
-    for (const lesson of (lessons ?? []) as { id: string; title: string; title_ar: string }[]) {
+    for (const lesson of (lessons ?? []) as unknown as {
+      id: string;
+      title: string;
+      title_ar: string;
+    }[]) {
       const row = byLesson[lesson.id];
       const finishedAt = row?.last_completed_at ?? row?.completed_at;
       if (!finishedAt) continue;
@@ -1650,9 +1715,6 @@ export const getLessonPath = createServerFn({ method: "GET" })
         daysAgo: Math.floor(age / 86_400_000),
       });
     }
-    // The exercise and resources stops an admin placed on this path (none before the migration).
-    const { pathItemsFor } = await import("@/lib/rita-path-items.server");
-    const items = await pathItemsFor(context.supabase, data.language);
     return { lessons: nodes, reviews, items };
   });
 

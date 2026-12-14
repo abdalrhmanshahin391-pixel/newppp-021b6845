@@ -16,7 +16,13 @@ import {
   scrollProgress,
   SCROLL,
 } from "./intro-film";
-import { basePixelRatio, canvasPixelRatio, FramePacer } from "@/lib/render-quality";
+import {
+  basePixelRatio,
+  budgetPixelRatio,
+  canvasPixelRatio,
+  FramePacer,
+  MIN_FRAME_MS,
+} from "@/lib/render-quality";
 import "./intro-card.css";
 
 const mix = (a: number, b: number, p: number) => a + (b - a) * p;
@@ -100,9 +106,10 @@ export function IntroCard() {
     let box = { x: 0, y: 0, size: 1 };
 
     const measure = () => {
-      dpr = canvasPixelRatio(base, pacer.scale);
       width = Math.max(1, stageEl.offsetWidth);
       height = Math.max(1, stageEl.offsetHeight);
+      // The card is as wide as the page: on a big high-resolution monitor it stays in the budget.
+      dpr = budgetPixelRatio(canvasPixelRatio(base, pacer.scale), width, height);
       canvasEl.width = Math.round(width * dpr);
       canvasEl.height = Math.round(height * dpr);
       const outer = stageEl.getBoundingClientRect();
@@ -133,6 +140,24 @@ export function IntroCard() {
     let inView = false;
     let liveShown = false;
 
+    // Dots are gathered by opacity and filled once per level: one fill call per dot (about 4,000 a
+    // frame) kept the main thread busy on PCs and phones. 32 levels cannot be told apart.
+    const ALPHA_LEVELS = 32;
+    const batches: (Path2D | null)[] = new Array(ALPHA_LEVELS + 1).fill(null);
+    const addDot = (alpha: number, x: number, y: number, size: number) => {
+      const level = Math.min(ALPHA_LEVELS, Math.max(1, Math.round(alpha * ALPHA_LEVELS)));
+      (batches[level] ??= new Path2D()).rect(x, y, size, size);
+    };
+    const fillDots = () => {
+      for (let level = 1; level <= ALPHA_LEVELS; level += 1) {
+        const path = batches[level];
+        if (!path) continue;
+        ctx.globalAlpha = level / ALPHA_LEVELS;
+        ctx.fill(path);
+        batches[level] = null;
+      }
+    };
+
     const draw = () => {
       const s = filmAt(filmTime);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -148,14 +173,14 @@ export function IntroCard() {
           const alpha = s.ring * ring.a[i] * (0.06 + 0.5 * near) * ringAt[o + 3];
           if (alpha < 0.01) continue;
           const size = 1 + 1.5 * near;
-          ctx.globalAlpha = alpha;
-          ctx.fillRect(
+          addDot(
+            alpha,
             cx + ringAt[o] * height - size / 2,
             cy + ringAt[o + 1] * height - size / 2,
             size,
-            size,
           );
         }
+        fillDots();
       }
 
       if (started && s.dots > 0) {
@@ -178,9 +203,9 @@ export function IntroCard() {
           if (alpha < 0.01) continue;
           const x = mix(cx + ((d.fx - 50) / 100) * height, mx + ((d.x - 50) / 100) * size, g);
           const y = mix(cy + ((d.fy - 50) / 100) * height, my + ((d.y - 50) / 100) * size, g);
-          ctx.globalAlpha = alpha;
-          ctx.fillRect(x - dot / 2, y - dot / 2, dot, dot);
+          addDot(alpha, x - dot / 2, y - dot / 2, dot);
         }
+        fillDots();
       }
       ctx.globalAlpha = 1;
 
@@ -278,6 +303,11 @@ export function IntroCard() {
     const filmRunning = () => started && inView && playingRef.current && !still && !document.hidden;
     const tick = (now: number) => {
       raf = 0;
+      // About 60 frames a second at most, whatever the screen's refresh rate.
+      if (now - last < MIN_FRAME_MS && now >= last) {
+        raf = requestAnimationFrame(tick);
+        return;
+      }
       const dt = Math.min(0.05, (now - last) / 1000);
       // Judged only while the film draws; a new resolution re-measures the canvas.
       if (inView && pacer.sample(now - last)) measure();

@@ -99,6 +99,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   loader: async (): Promise<BootstrapPayload> => {
     return await getSiteBootstrap();
   },
+  // The bootstrap is a snapshot bundled with the build: it cannot change between pages. Without
+  // this, every page change and every hovered link asked the server for it again.
+  // Signing in or out still refreshes it (router.invalidate()).
+  staleTime: Infinity,
+  preloadStaleTime: Infinity,
   head: ({ loaderData }) => ({
     meta: [
       { charSet: "utf-8" },

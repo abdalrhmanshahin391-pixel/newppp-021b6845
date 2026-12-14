@@ -2,6 +2,7 @@ import { useEffect, useRef, type MutableRefObject } from "react";
 import type { OrbMode } from "@/components/rita-live/orb-dynamics";
 import type { OrbLevels } from "@/components/rita-live/VoiceOrb";
 import { createMascot, restFrame } from "./mascot/mascot-engine";
+import { frameDue } from "@/lib/render-quality";
 
 /** At rest: the first paint, and what shows when it is not moving. */
 const REST = restFrame(200);
@@ -78,6 +79,8 @@ export function RitaCube({
     let last = performance.now();
     const draw = (now: number) => {
       raf = requestAnimationFrame(draw);
+      // About 60 drawings a second at most: a 144 Hz screen otherwise rebuilt the outline 144 times.
+      if (!frameDue(now, last)) return;
       const dt = Math.min(0.05, (now - last) / 1000);
       last = now;
       cube.setMood(modeRef.current);

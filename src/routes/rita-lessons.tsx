@@ -14,6 +14,12 @@ import { LessonSheet } from "@/components/rita-lessons/LessonSheet";
 import type { PathItem } from "@/lib/rita-path-layout";
 import { unlockSound } from "@/components/rita-study/tech-sound";
 import { prefetchLesson, rememberLesson } from "@/lib/study/lesson-entry";
+import {
+  lessonPathKey,
+  loadLessonPath,
+  savedLessonPath,
+  type LessonPathResult,
+} from "@/lib/lesson-path-cache";
 
 import { CEFR, type Level } from "@/lib/rita-path-levels";
 
@@ -51,25 +57,37 @@ function RitaLessonsPage() {
     if (!loading && !user) void navigate({ to: "/login" });
   }, [loading, navigate, user]);
 
+  const userId = user?.id ?? null;
+  const show = useCallback((result: LessonPathResult) => {
+    setLessons(result.lessons);
+    setReviews(result.reviews);
+    setItems(result.items ?? []);
+  }, []);
+
   const load = useCallback(async () => {
+    if (!userId) return;
     try {
-      const result = await pathFn({ data: { language } });
-      setLessons(result.lessons);
-      setReviews(result.reviews);
-      setItems(result.items ?? []);
+      show(
+        await loadLessonPath(lessonPathKey(userId, language), () => pathFn({ data: { language } })),
+      );
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : "تعذّر تحميل الدروس.");
     }
-  }, [pathFn, language]);
+  }, [pathFn, language, show, userId]);
 
   useEffect(() => {
-    if (!user) return;
-    // Another language is another path: clear the old one while the new one loads.
-    setLessons(null);
-    setItems([]);
-    setReviews([]);
+    if (!userId) return;
+    // Another language is another path: clear the old one while the new one loads. A path already
+    // loaded in this visit shows at once (coming back from a lesson) and is refreshed behind it.
+    const saved = savedLessonPath(lessonPathKey(userId, language));
+    if (saved) show(saved.result);
+    else {
+      setLessons(null);
+      setItems([]);
+      setReviews([]);
+    }
     void load();
-  }, [load, user]);
+  }, [load, show, userId, language]);
 
   const sheetLesson = lessons?.find((lesson) => lesson.id === openId) ?? null;
 
