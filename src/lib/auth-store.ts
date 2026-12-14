@@ -208,7 +208,14 @@ function listen(supabase: Awaited<ReturnType<typeof getLegacySupabase>>) {
         });
         return;
       }
-      emit({ session: s, user: s?.user ?? null, loading: !extrasLoaded.has(uid) });
+      // The same account coming back (a tab regaining focus fires SIGNED_IN again) keeps the same
+      // user object: pages that load on `user` used to reload all their data on every refocus.
+      const sameUser = !changed && event !== "USER_UPDATED" && snapshot.user;
+      emit({
+        session: s,
+        user: sameUser ? snapshot.user : (s?.user ?? null),
+        loading: !extrasLoaded.has(uid),
+      });
       if (changed || event === "USER_UPDATED") {
         if (event === "USER_UPDATED") {
           extrasFor = null;

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Link } from "@tanstack/react-router";
-import { basePixelRatio, canvasPixelRatio, FramePacer } from "@/lib/render-quality";
+import { basePixelRatio, canvasPixelRatio, frameDue, FramePacer } from "@/lib/render-quality";
 import "./emith-showcase.css";
 
 /** Emith's poses (cut from her sprite sheet), in the order she plays them. */
@@ -224,6 +224,8 @@ export function EmithShowcase() {
     let onScreen = false;
     const frame = (now: number) => {
       raf = requestAnimationFrame(frame);
+      // About 60 drawings a second at most, whatever the screen's refresh rate.
+      if (!frameDue(now, last)) return;
       // A new resolution only resizes the canvas: the dashes keep where they are.
       if (last && pacer.sample(now - last)) {
         dpr = canvasPixelRatio(base, pacer.scale);

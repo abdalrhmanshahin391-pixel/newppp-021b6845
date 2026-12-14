@@ -203,6 +203,14 @@ a.lp-edit {
   pointer-events: none;
   animation: lp-drift 7s ease-in-out calc(var(--i) * -1.3s) infinite alternate;
 }
+/* useOffscreenStill marks drawings scrolled out of sight: their loops hold still until they come
+   back, so the browser is not repainting dozens of things nobody can see. A stop's own entry
+   animation is left alone; only what loops inside it pauses. */
+.lp-doodle[data-offscreen],
+.lp-node[data-offscreen] *,
+.lp-buddy[data-offscreen] * {
+  animation-play-state: paused !important;
+}
 @keyframes lp-drift {
   from {
     transform: translateY(-5px) rotate(-5deg);

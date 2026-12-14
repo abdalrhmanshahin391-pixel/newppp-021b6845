@@ -16,7 +16,13 @@ import {
   scrollProgress,
   SCROLL,
 } from "./intro-film";
-import { basePixelRatio, canvasPixelRatio, FramePacer } from "@/lib/render-quality";
+import {
+  basePixelRatio,
+  budgetPixelRatio,
+  canvasPixelRatio,
+  FramePacer,
+  MIN_FRAME_MS,
+} from "@/lib/render-quality";
 import "./intro-card.css";
 
 const mix = (a: number, b: number, p: number) => a + (b - a) * p;
@@ -100,9 +106,10 @@ export function IntroCard() {
     let box = { x: 0, y: 0, size: 1 };
 
     const measure = () => {
-      dpr = canvasPixelRatio(base, pacer.scale);
       width = Math.max(1, stageEl.offsetWidth);
       height = Math.max(1, stageEl.offsetHeight);
+      // The card is as wide as the page: on a big high-resolution monitor it stays in the budget.
+      dpr = budgetPixelRatio(canvasPixelRatio(base, pacer.scale), width, height);
       canvasEl.width = Math.round(width * dpr);
       canvasEl.height = Math.round(height * dpr);
       const outer = stageEl.getBoundingClientRect();
@@ -278,7 +285,14 @@ export function IntroCard() {
     const filmRunning = () => started && inView && playingRef.current && !still && !document.hidden;
     const tick = (now: number) => {
       raf = 0;
-      const dt = Math.min(0.05, (now - last) / 1000);
+      // About 60 frames a second at most, whatever the screen's refresh rate.
+      if (now - last < MIN_FRAME_MS && now >= last) {
+        raf = requestAnimationFrame(tick);
+        return;
+      }
+      // Never backwards: the first frame after a wake can carry a timestamp from just before it,
+      // and a negative step pulled the card the wrong way for a frame.
+      const dt = Math.min(0.05, Math.max(0, (now - last) / 1000));
       // Judged only while the film draws; a new resolution re-measures the canvas.
       if (inView && pacer.sample(now - last)) measure();
       last = now;

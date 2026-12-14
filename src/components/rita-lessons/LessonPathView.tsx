@@ -98,6 +98,7 @@ import {
 import { PathBuddy, PathStopArt } from "./PathStopArt";
 import { stopMood } from "@/lib/rita-path-art";
 import { PathStopSheet } from "./PathStopSheet";
+import { useOffscreenStill } from "./useOffscreenStill";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 
 const PathContentPanel = lazy(() => import("./admin/PathContentPanel"));
@@ -667,6 +668,17 @@ export function LessonPathView({
     moved: boolean;
   } | null>(null);
   const swallowClick = useRef(false);
+
+  // Off-screen drawings and the road's lights stop repainting until they scroll back in.
+  useOffscreenStill(board, [
+    lessons,
+    Boolean(lastNodeOnPage),
+    editing,
+    unitMode,
+    pageLevel,
+    page,
+    road,
+  ]);
 
   // «ارجع لدرسك» shows while the current lesson is out of sight on its unit's page.
   useEffect(() => {

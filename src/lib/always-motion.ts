@@ -9,7 +9,9 @@
  *   always apply, in every stylesheet, including ones added later (route CSS, injected styles).
  *   Stylesheets are scanned again only when one is added or a <style>'s own text changes: a scan
  *   reads every rule (about 5,000, 1–2 ms on a phone), and scanning on any text change on the
- *   page ran it on every update of a timer or a streamed reply.
+ *   page ran it on every update of a timer or a streamed reply. Only added/replaced nodes are
+ *   watched (a <style> whose text is replaced shows up as one): watching every text edit on the
+ *   page made the browser record each timer tick and streamed word for this script.
  */
 export const alwaysMotionBootScript = `(function(){
 var RM=/prefers-reduced-motion/i,RED=/prefers-reduced-motion\\s*:\\s*reduce/i;
@@ -19,5 +21,5 @@ function strip(owner,list){for(var i=list.length-1;i>=0;i--){var r=list[i];try{v
 function scan(){var s=document.styleSheets;for(var i=0;i<s.length;i++){try{var rules=s[i].cssRules;if(rules)strip(s[i],rules)}catch(_){}}}
 var queued=0;function later(){if(queued)return;queued=1;(window.requestAnimationFrame||setTimeout)(function(){queued=0;scan()})}
 scan();document.addEventListener('DOMContentLoaded',scan);window.addEventListener('load',scan);
-try{new MutationObserver(function(m){for(var i=0;i<m.length;i++){var a=m[i].addedNodes;for(var j=0;j<a.length;j++){var el=a[j];if(el.nodeName==='LINK'){el.addEventListener('load',later)}if(el.nodeName==='STYLE'||el.nodeName==='LINK')later()}var t=m[i].target;if(m[i].type==='characterData'?t.parentNode&&t.parentNode.nodeName==='STYLE':t.nodeName==='STYLE')later()}}).observe(document.documentElement,{childList:true,subtree:true,characterData:true})}catch(_){}
+try{new MutationObserver(function(m){for(var i=0;i<m.length;i++){var a=m[i].addedNodes;for(var j=0;j<a.length;j++){var el=a[j];if(el.nodeName==='LINK'){el.addEventListener('load',later)}if(el.nodeName==='STYLE'||el.nodeName==='LINK')later()}var t=m[i].target;if(m[i].type==='characterData'?t.parentNode&&t.parentNode.nodeName==='STYLE':t.nodeName==='STYLE')later()}}).observe(document.documentElement,{childList:true,subtree:true})}catch(_){}
 })();`;

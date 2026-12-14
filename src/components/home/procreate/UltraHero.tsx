@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { RitaCube } from "@/components/rita-study/RitaCube";
-import { basePixelRatio, canvasPixelRatio, FramePacer } from "@/lib/render-quality";
+import { basePixelRatio, canvasPixelRatio, frameDue, FramePacer } from "@/lib/render-quality";
 import { buildField, RING, wander } from "./ultra-field";
 import "./ultra-hero.css";
 
@@ -217,6 +217,11 @@ export function UltraHero() {
     let lastFrame = 0;
     const loop = (now: number) => {
       frame = 0;
+      // About 60 drawings a second at most, whatever the screen's refresh rate.
+      if (!frameDue(now, lastFrame)) {
+        if (!still && onScreen && !document.hidden) frame = requestAnimationFrame(loop);
+        return;
+      }
       if (lastFrame && pacer.sample(now - lastFrame)) resize();
       lastFrame = now;
       draw(now);

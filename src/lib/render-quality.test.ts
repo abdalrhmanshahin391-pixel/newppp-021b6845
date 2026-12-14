@@ -2,7 +2,9 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {
   basePixelRatio,
+  budgetPixelRatio,
   canvasPixelRatio,
+  frameDue,
   FramePacer,
   PACER,
   QUALITY_STEPS,
@@ -64,4 +66,31 @@ test("gaps (a paused loop, a hidden tab) are not frames", () => {
   assert.equal(pacer.sample(0), false);
   assert.equal(pacer.sample(Number.NaN), false);
   assert.equal(pacer.scale, 1);
+});
+
+test("the normal jitter of a 144 Hz or variable-rate screen is not slowness", () => {
+  const pacer = new FramePacer();
+  let changes = 0;
+  // A 144 Hz screen with loops drawing every second or third vsync (13.9 / 20.8 ms).
+  for (let i = 0; i < 1500; i++) if (pacer.sample(i % 3 ? 13.9 : 20.8)) changes += 1;
+  assert.equal(changes, 0);
+  assert.equal(pacer.scale, 1);
+  // Raw 144 Hz frames with an occasional missed vsync.
+  assert.equal(feed(new FramePacer(), 6.9, 400) + feed(new FramePacer(), 13.9, 200), 0);
+});
+
+test("loops draw at most about 60 times a second", () => {
+  assert.equal(frameDue(1000, 0), true, "the first frame always draws");
+  assert.equal(frameDue(1006.9, 1000), false, "a 144 Hz vsync later: skipped");
+  assert.equal(frameDue(1008.3, 1000), false, "a 120 Hz vsync later: skipped");
+  assert.equal(frameDue(1013.9, 1000), true, "two 144 Hz vsyncs later");
+  assert.equal(frameDue(1016.7, 1000), true, "a 60 Hz frame always draws");
+});
+
+test("big canvases stay inside the pixel budget, small ones keep their ratio", () => {
+  assert.equal(budgetPixelRatio(2, 800, 450), 2, "a laptop-sized card keeps 2x");
+  const big = budgetPixelRatio(2, 1900, 1070);
+  assert.ok(big < 2 && big > 1, "a 4K-wide card is drawn a little softer");
+  assert.ok(1900 * big * 1070 * big <= 4_000_001);
+  assert.equal(budgetPixelRatio(2, 5000, 5000), 1, "never under 1");
 });

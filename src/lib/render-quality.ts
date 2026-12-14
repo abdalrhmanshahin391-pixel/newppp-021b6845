@@ -94,7 +94,10 @@ export class FramePacer {
     // The device's own frame interval: a low percentile of the recent frames (8.3 ms at 120 Hz,
     // 16.7 ms at 60 Hz, 33.3 ms when the system holds animations at 30 fps).
     const sorted = [...this.times].sort((a, b) => a - b);
-    const interval = Math.max(6, sorted[Math.floor(sorted.length * 0.1)]);
+    // Never under a 60 Hz frame: the loops draw at most about 60 times a second (see frameDue),
+    // and on 120–165 Hz or variable-rate screens the normal jitter between vsyncs used to count as
+    // dropped frames, so the resolution kept stepping down and up (each step a visible hitch).
+    const interval = Math.max(16, sorted[Math.floor(sorted.length * 0.1)]);
     const dropped =
       this.times.filter((t) => t > interval * PACER.dropped).length / this.times.length;
     this.smoothFor = dropped < PACER.smooth ? this.smoothFor + this.elapsed : 0;
@@ -115,4 +118,30 @@ export class FramePacer {
 /** The pixel ratio to draw at: the base ratio times the pacer's scale, never under 1. */
 export function canvasPixelRatio(base: number, scale: number): number {
   return Math.max(1, base * scale);
+}
+
+/**
+ * The animated loops draw at most about 60 times a second. Browsers on 120, 144 and 165 Hz screens
+ * (most gaming PCs and many Android phones) call requestAnimationFrame at the screen's rate, so the
+ * same drawing ran two to almost three times as often as on a 60 Hz iPad, for no visible gain.
+ * 12.5 ms lets a 120 Hz screen draw every second frame (60 fps) and a 144 Hz one every second (72).
+ */
+export const MIN_FRAME_MS = 12.5;
+
+/** True when enough time has passed since the last drawn frame (or nothing was drawn yet). */
+export function frameDue(now: number, lastDrawn: number): boolean {
+  return !lastDrawn || now - lastDrawn >= MIN_FRAME_MS;
+}
+
+/**
+ * Large canvases draw at most this many device pixels (about a 2560 x 1440 screen). A full-width
+ * canvas on a 4K monitor at 200% was over 8 million pixels to clear and fill every frame; soft
+ * dots look the same at a slightly lower resolution.
+ */
+export const PIXEL_BUDGET = 4_000_000;
+
+/** The pixel ratio that keeps a width x height canvas inside the pixel budget (never under 1). */
+export function budgetPixelRatio(ratio: number, width: number, height: number): number {
+  const area = Math.max(1, width * height);
+  return Math.max(1, Math.min(ratio, Math.sqrt(PIXEL_BUDGET / area)));
 }
