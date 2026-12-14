@@ -239,6 +239,13 @@
       "when": 1797272961151,
       "tag": "0033_english_a1",
       "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "7",
+      "when": 1797273002953,
+      "tag": "0034_english_a2",
+      "breakpoints": true
     }
   ]
 }
