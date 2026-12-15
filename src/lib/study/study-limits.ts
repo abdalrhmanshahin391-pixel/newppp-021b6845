@@ -13,6 +13,13 @@ export const STUDY_LIMITS: Record<QuotaGroup, { perMinute: number; perDay: numbe
 };
 
 export const MAX_SELECTION_CHARS = 600;
+/**
+ * A whole table of a lesson (its heading, head row and every row) may be selected at once for
+ * flashcards, questions and the other slices (Dec 2026: a learner selected the whole "Mit Freunden"
+ * table and every slice stayed dimmed). The same size as the free conversation's board.
+ */
+export const MAX_TABLE_CHARS = 1200;
+export const MAX_TABLE_PIECES = 48;
 export const MAX_NOTE_CHARS = 1000;
 
 /** The kind words a learner sees at a limit: never an error, and reading keeps working. */

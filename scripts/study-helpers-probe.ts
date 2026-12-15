@@ -37,18 +37,12 @@ type Pick = {
 
 const HELPERS: StudyAction[] = ["gist", "each_word"];
 
+// Kept small on purpose (about 4 model calls a run): the case a learner reported in Dec 2026, a
+// rule about du whose example says ich, and the summary of that part of the lesson.
 const PICKS: Pick[] = [
   { lesson: "A1-U01-S1", text: "Ich heiße Sara und ich komme aus Jordanien.", actions: HELPERS },
-  { lesson: "A1-U01-S1", text: "Woher kommst du?", actions: HELPERS },
-  { lesson: "A1-U01-S1", text: "Wie geht es Ihnen?", actions: HELPERS },
-  {
-    lesson: "A1-U01-S1",
-    text: "مع شخص لا نعرفه، أو في العمل، أو مع من هو أكبر منا، نستعمل Sie (بحرف كبير دائمًا) ونقول اسم العائلة: Herr Müller, Frau Weber.",
-    actions: HELPERS,
-  },
-  { lesson: "A1-U01-S1", text: "heiße", actions: HELPERS },
+  { lesson: "A1-U01-S1", text: "Woher kommst du?", actions: ["gist"] },
   { lesson: "A1-U01-S1", section: 1, actions: ["summarize_section"] },
-  { lesson: "A1-U01-S1", section: 4, actions: ["summarize_section"] },
 ];
 
 const sql = readFileSync(MIGRATION, "utf8");

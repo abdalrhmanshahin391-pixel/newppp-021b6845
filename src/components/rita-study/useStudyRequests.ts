@@ -199,13 +199,16 @@ export function useStudyRequests({
   );
 
   /**
-   * A part of Uzywa's own answer, explained as to a complete beginner. Same life as `run`: one
-   * request at a time, by voice in a call and in writing without one.
+   * A part of Uzywa's own answer, explained as to a complete beginner, or (Dec 2026) the quick
+   * helpers on it: "explain it to me" and word by word. Same life as `run`: one request at a time,
+   * by voice in a call and in writing without one (the helpers only in writing).
    */
   const runReply = useCallback(
-    async (selection: { exact: string; reply: string }): Promise<boolean> => {
-      const action = "explain_reply" as const;
-      const voice = Boolean(bridge.send);
+    async (
+      selection: { exact: string; reply: string },
+      action: "explain_reply" | "gist" | "each_word" = "explain_reply",
+    ): Promise<boolean> => {
+      const voice = action === "explain_reply" && Boolean(bridge.send);
       const previous = activeRef.current;
       if (previous && isLive(previous.state)) {
         if (previous.channel === "voice")
@@ -230,8 +233,18 @@ export function useStudyRequests({
         quote: selection.exact,
         reply: selection.reply.slice(0, 12000),
         language,
+        action,
       };
       const label = ACTION_INFO[action].label;
+      // The same tap on the same words shows the answer again, with no new request.
+      const key = ["reply", lessonId, action, language, selection.exact].join("\u0001");
+      const known = voice ? undefined : answers.current.get(key);
+      if (known) {
+        bridge.post?.("you", `[${label}] «${selection.exact.slice(0, 160)}»`);
+        bridge.post?.("rita", known);
+        update(id, { state: "done" });
+        return true;
+      }
       try {
         const result = voice
           ? await resolveReplyFn({ data: { ...payload, channel: "voice" } })
@@ -244,7 +257,10 @@ export function useStudyRequests({
         }
         bridge.post?.("you", `[${label}] «${selection.exact.slice(0, 160)}»`);
         if (!voice) {
-          if ("text" in result) bridge.post?.("rita", result.text);
+          if ("text" in result) {
+            answers.current.set(key, result.text);
+            bridge.post?.("rita", result.text);
+          }
           update(id, { state: "done" });
           return true;
         }

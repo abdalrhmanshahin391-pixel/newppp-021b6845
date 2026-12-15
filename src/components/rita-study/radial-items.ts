@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { ACTION_INFO, type SelectionKind, type StudyAction } from "@/lib/study/study-actions";
 import type { ExplanationLanguage } from "@/lib/explanation-language";
+import { MAX_PHRASE_CHARS } from "@/lib/rita-phrase";
 
 export type RadialItem = {
   id: string;
@@ -173,18 +174,33 @@ export function ringItems(options: { actions: StudyAction[]; kind?: SelectionKin
   }));
 }
 
+/** What may be done with a selection in Uzywa's own answers (the lesson page's left column). */
+export function replyActions(exact: string): StudyAction[] {
+  const latin = /[A-Za-zÀ-ÿ]/.test(exact);
+  const actions: StudyAction[] = ["make_mcq", "gist"];
+  if (latin) actions.push("make_cards", "each_word");
+  if (latin && exact.trim().length <= MAX_PHRASE_CHARS) actions.push("meaning");
+  return actions;
+}
+
 /**
- * The wheel for a selection in Uzywa's own answers (the left column): the same eight places, with
- * "explain it simply" in the explain slice (in her dark red) and the others dimmed.
+ * The wheel for a selection in Uzywa's own answers (the left column): the same places, with
+ * "explain it simply" in the explain slice (in her dark red). Dec 2026: the other slices work on
+ * her answers too (a word-by-word table becomes flashcards or questions); only the section's
+ * summary stays with the guide, and a slice that needs German words dims without them.
  */
-export function replyRingItems(): RadialItem[] {
+export function replyRingItems(exact = ""): RadialItem[] {
+  const actions = replyActions(exact);
   return LESSON_RING_ACTIONS.map((action) =>
     action === "explain"
       ? { ...actionItem("explain_reply"), tone: "reply" as const }
       : {
           ...actionItem(action),
-          disabled: true,
-          disabledReason: "هاد للنص نفسه: حدّد من الدرس أو الكتاب",
+          disabled: !actions.includes(action),
+          disabledReason:
+            action === "summarize_section"
+              ? "لتلخيص القسم حدّد أي جزء من الدرس نفسه"
+              : (WHEEL_REASONS[action] ?? "حدّد كلمة أو جملة"),
         },
   );
 }

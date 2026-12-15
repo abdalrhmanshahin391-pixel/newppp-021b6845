@@ -7,11 +7,16 @@ import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { ACTION_INFO, RITA_ACTIONS, availableActions, type StudyAction } from "./study-actions";
 import { limitMessage, MAX_NOTE_CHARS } from "./study-limits";
-import { REFUSAL_TEXT, resolveSelection } from "./study-resolve";
+import { MAX_REQUEST_SEGMENTS, REFUSAL_TEXT, resolveSelection } from "./study-resolve";
 import { checkReplyQuote } from "./reply-quote";
 import { SHEET_MARKER } from "@/lib/rita-sheet";
 import { ASSISTANT_IDENTITY_PROMPT } from "@/lib/brand";
-import { TEXT_ACTIONS, textRequest, tidyHelperAnswer } from "./study-text-prompt";
+import {
+  TEXT_ACTIONS,
+  replyHelperRequest,
+  textRequest,
+  tidyHelperAnswer,
+} from "./study-text-prompt";
 import {
   MAX_QUESTION_CHARS,
   askInstructions,
@@ -29,9 +34,9 @@ const RequestInput = z.object({
   action: z.enum([...RITA_ACTIONS, "report"] as [StudyAction, ...StudyAction[]]),
   channel: z.enum(["voice", "text"]).default("voice"),
   selection: z.object({
-    segIds: z.array(z.string().max(24)).max(12),
+    segIds: z.array(z.string().max(24)).max(MAX_REQUEST_SEGMENTS),
     exact: z.string().max(4000),
-    parts: z.array(z.string().max(4000)).max(12).optional(),
+    parts: z.array(z.string().max(4000)).max(MAX_REQUEST_SEGMENTS).optional(),
   }),
   note: z.string().max(MAX_NOTE_CHARS).optional(),
 });
@@ -75,7 +80,8 @@ async function takeQuota(
     _guide_id: args.guideId,
     _action: args.action,
     _quota_group: group,
-    _block_ids: args.blockIds,
+    // The database keeps at most 12 (a whole table may have more rows): the first ones are enough.
+    _block_ids: args.blockIds.slice(0, 12),
     _selection_len: args.selectionLen,
     _channel: args.channel,
     _note: args.note,
@@ -243,6 +249,8 @@ const ReplyInput = z.object({
   quote: z.string().max(4000),
   reply: z.string().max(12000),
   language: z.enum(["automatic", "ar", "en"]).default("automatic"),
+  /** Dec 2026: the quick helpers work on her answers too ("explain it to me", word by word). */
+  action: z.enum(["explain_reply", "gist", "each_word"]).default("explain_reply"),
 });
 
 export type ReplyRequestResult =
@@ -270,7 +278,7 @@ async function checkReplyRequest(
       requestId: data.requestId,
       lessonId: lesson.id,
       guideId: guide.id,
-      action: "explain_reply",
+      action: data.action,
       blockIds: [],
       selectionLen: checked.quote.length,
       channel: data.channel,
@@ -320,18 +328,27 @@ export const studyExplainReplyText = createServerFn({ method: "POST" })
       const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
         method: "POST",
         headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-        body: JSON.stringify({
-          model: "openai/gpt-oss-120b",
-          temperature: 0.3,
-          max_completion_tokens: 900,
-          messages: [
-            { role: "system", content: replySystemPrompt(data.language) },
-            {
-              role: "user",
-              content: `Selected text: «${checked.quote}»\nYOUR EARLIER ANSWER:\n${checked.context}`,
-            },
-          ],
-        }),
+        body: JSON.stringify(
+          data.action === "explain_reply"
+            ? {
+                model: "openai/gpt-oss-120b",
+                temperature: 0.3,
+                max_completion_tokens: 900,
+                messages: [
+                  { role: "system", content: replySystemPrompt(data.language) },
+                  {
+                    role: "user",
+                    content: `Selected text: «${checked.quote}»\nYOUR EARLIER ANSWER:\n${checked.context}`,
+                  },
+                ],
+              }
+            : replyHelperRequest({
+                action: data.action,
+                language: data.language,
+                quote: checked.quote,
+                context: checked.context,
+              }),
+        ),
         signal: AbortSignal.timeout(15_000),
       });
       if (response.status === 429)
@@ -342,7 +359,11 @@ export const studyExplainReplyText = createServerFn({ method: "POST" })
       const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
       if (!text)
         return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-      return { ok: true, text: text.slice(0, 3000) };
+      const tidy =
+        data.action === "explain_reply"
+          ? text
+          : tidyHelperAnswer(data.action, text, data.language === "en");
+      return { ok: true, text: tidy.slice(0, 3000) };
     } catch {
       return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
     }
