@@ -30,7 +30,89 @@ const watchScript = () => {
     if (!window.__probe.firstAnim) requestAnimationFrame(tick);
   };
   requestAnimationFrame(tick);
+  // Count animation frames and canvas drawing, so a still canvas shows as zero.
+  window.__probe.raf = 0;
+  window.__probe.draws = 0;
+  const raf = window.requestAnimationFrame.bind(window);
+  window.requestAnimationFrame = (cb) => raf((t) => ((window.__probe.raf += 1), cb(t)));
+  const count = (proto, names) => {
+    if (!proto) return;
+    for (const name of names) {
+      const orig = proto[name];
+      if (typeof orig !== "function") continue;
+      proto[name] = function (...args) {
+        window.__probe.draws += 1;
+        return orig.apply(this, args);
+      };
+    }
+  };
+  count(window.CanvasRenderingContext2D?.prototype, [
+    "clearRect",
+    "fillRect",
+    "drawImage",
+    "fill",
+    "stroke",
+    "putImageData",
+  ]);
+  count(window.WebGLRenderingContext?.prototype, ["drawArrays", "drawElements"]);
+  count(window.WebGL2RenderingContext?.prototype, [
+    "drawArrays",
+    "drawElements",
+    "drawArraysInstanced",
+    "drawElementsInstanced",
+  ]);
 };
+
+// Frames and canvas drawing per second at a few scroll positions of the page.
+async function motion(page) {
+  const spots = [];
+  for (const fraction of [0, 0.15, 0.3, 0.5]) {
+    await page.evaluate(
+      (f) => window.scrollTo(0, (document.documentElement.scrollHeight - innerHeight) * f),
+      fraction,
+    );
+    await page.waitForTimeout(600);
+    const a = await page.evaluate(() => ({
+      raf: window.__probe.raf,
+      draws: window.__probe.draws,
+      t: performance.now(),
+    }));
+    await page.waitForTimeout(2000);
+    const b = await page.evaluate(() => ({
+      raf: window.__probe.raf,
+      draws: window.__probe.draws,
+      t: performance.now(),
+      css: [
+        ...new Set(
+          document
+            .getAnimations()
+            .filter((x) => x.playState === "running")
+            .map((x) => x.animationName || x.constructor.name),
+        ),
+      ].slice(0, 12),
+      canvases: [...document.querySelectorAll("canvas")]
+        .filter((c) => {
+          const r = c.getBoundingClientRect();
+          return r.bottom > 0 && r.top < innerHeight && r.width > 0;
+        })
+        .map(
+          (c) =>
+            `${c.className || c.parentElement?.className || "canvas"}`.slice(0, 40) +
+            ` ${c.width}x${c.height}`,
+        ),
+    }));
+    const s = (b.t - a.t) / 1000;
+    spots.push({
+      at: fraction,
+      fps: Math.round((b.raf - a.raf) / s),
+      drawsPerSec: Math.round((b.draws - a.draws) / s),
+      css: b.css,
+      canvases: b.canvases,
+    });
+  }
+  await page.evaluate(() => window.scrollTo(0, 0));
+  return spots;
+}
 
 async function sample(page) {
   return page.evaluate(async () => {
@@ -101,6 +183,10 @@ async function run(label, browserType, contextOptions, opts = {}) {
   const page = await context.newPage();
   page.on("pageerror", (e) => out.errors.push(String(e.message).slice(0, 200)));
   page.on("console", (m) => m.type() === "error" && out.errors.push(m.text().slice(0, 200)));
+  page.on(
+    "response",
+    (r) => r.status() >= 400 && out.failed.push(`${r.status()} ${r.url().slice(0, 160)}`),
+  );
   page.on("requestfailed", (r) =>
     out.failed.push(`${r.url().slice(0, 140)} ${r.failure()?.errorText}`),
   );
@@ -140,6 +226,8 @@ async function run(label, browserType, contextOptions, opts = {}) {
   // In-app page changes, as a click on a link.
   await page.goto(BASE + "/", { waitUntil: "load", timeout: 150_000 }).catch(() => {});
   await page.waitForTimeout(3000);
+  if (!opts.slow)
+    out.motion = await motion(page).catch((e) => [{ error: String(e.message).slice(0, 160) }]);
   for (const path of opts.clicks ?? CLICKS) {
     const link = page.locator(`a[href="${path}"]`).first();
     if (!(await link.count())) {
@@ -208,6 +296,12 @@ for (const r of runs) {
       `| ${p.path} | ${p.wallMs}${p.networkIdle ? "" : "*"} | ${p.ttfb} | ${p.domContentLoaded} | ${p.load} | ${p.requests} | ${p.jsKb} | ${p.cssKb} | ${p.fontKb} | ${p.imgKb} | ${p.mediaKb} | ${p.longTaskTotal} | ${p.runningAnimations}/${p.pausedAnimations} first@${p.firstRunningAnimation} | ${p.canvasesMoving}/${p.canvases} rm=${p.reduceMotionSeen} |`,
     );
   lines.push("", "Clicks: " + JSON.stringify(r.clicks));
+  if (r.motion)
+    lines.push(
+      "",
+      "Home motion (fps, canvas draws/s, running CSS animations, canvases in view):",
+      ...r.motion.map((m) => `- ${JSON.stringify(m)}`),
+    );
   if (r.slowRequests.length)
     lines.push("", "Slow requests:", ...r.slowRequests.slice(0, 15).map((s) => `- ${s}`));
   if (r.failed.length)
