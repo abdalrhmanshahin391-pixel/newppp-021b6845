@@ -3,7 +3,7 @@
  * Uses Web Crypto only (ES256 JWT + RFC 8188 aes128gcm) — no Node-only deps.
  */
 
-import { SUPPORT_EMAIL } from "./site";
+import { SUPPORT_EMAIL } from "./site.ts";
 
 export type PushSub = { endpoint: string; p256dh: string; auth: string };
 

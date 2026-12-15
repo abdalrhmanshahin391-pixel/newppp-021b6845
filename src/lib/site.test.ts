@@ -1,11 +1,13 @@
 // Keeps the site's name and domain in one place (src/lib/site.ts), so the old RitaJet name or
 // domain cannot creep back into pages, meta tags or emails one file at a time.
-import { describe, expect, test } from "bun:test";
+import assert from "node:assert/strict";
+import { describe, test } from "node:test";
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
-import { SITE_DOMAIN, SITE_URL, SUPPORT_EMAIL, siteUrl } from "./site";
+import { fileURLToPath } from "node:url";
+import { SITE_DOMAIN, SITE_URL, SUPPORT_EMAIL, siteUrl } from "./site.ts";
 
-const ROOT = join(import.meta.dir, "..", "..");
+const ROOT = fileURLToPath(new URL("../..", import.meta.url));
 
 function sourceFiles(dir: string): string[] {
   return readdirSync(dir).flatMap((name) => {
@@ -41,15 +43,15 @@ const ALLOWED_OLD_NAME = [
 
 describe("site identity", () => {
   test("builds addresses from the one domain", () => {
-    expect(SITE_URL).toBe(`https://${SITE_DOMAIN}`);
-    expect(SUPPORT_EMAIL).toBe(`support@${SITE_DOMAIN}`);
-    expect(siteUrl("/pricing")).toBe(`${SITE_URL}/pricing`);
-    expect(siteUrl("terms")).toBe(`${SITE_URL}/terms`);
+    assert.equal(SITE_URL, `https://${SITE_DOMAIN}`);
+    assert.equal(SUPPORT_EMAIL, `support@${SITE_DOMAIN}`);
+    assert.equal(siteUrl("/pricing"), `${SITE_URL}/pricing`);
+    assert.equal(siteUrl("terms"), `${SITE_URL}/terms`);
   });
 
   test("robots.txt points at this site's sitemap", () => {
     const robots = readFileSync(join(ROOT, "public", "robots.txt"), "utf8");
-    expect(robots).toContain(`Sitemap: ${SITE_URL}/sitemap.xml`);
+    assert.ok(robots.includes(`Sitemap: ${SITE_URL}/sitemap.xml`));
   });
 
   test("no source file hard-codes the domain or says RitaJet", () => {
@@ -66,6 +68,6 @@ describe("site identity", () => {
             problems.push(`${name}:${i + 1} says RitaJet`);
         });
     }
-    expect(problems).toEqual([]);
+    assert.deepEqual(problems, []);
   });
 });

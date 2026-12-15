@@ -11,7 +11,7 @@
  * with "- " is a list item; every other line is a paragraph. Keep that shape when editing.
  */
 
-import { SITE_DOMAIN, SITE_NAME, SUPPORT_EMAIL } from "./site";
+import { SITE_DOMAIN, SITE_NAME, SUPPORT_EMAIL } from "./site.ts";
 
 export { SITE_DOMAIN, SITE_NAME, SUPPORT_EMAIL };
 export const SELLER_NAME = "Abdlarhman Omar Ahmad Shaheen";

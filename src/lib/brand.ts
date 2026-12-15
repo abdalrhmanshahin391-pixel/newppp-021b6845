@@ -1,4 +1,4 @@
-import { SITE_NAME } from "./site";
+import { SITE_NAME } from "./site.ts";
 
 /** Public product name shown in the header, footer and home page. */
 export const BRAND_NAME = SITE_NAME;
