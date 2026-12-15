@@ -418,14 +418,35 @@
   background: #f6f6f7;
   font-size: 15px;
 }
+.co-email > label,
 .co-email > span:first-child {
   min-width: 64px;
   color: var(--co-muted);
 }
 .co-email-v {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  outline: none;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+.co-email:focus-within {
+  border-color: var(--co-ink, #121117);
+  background: #fff;
+}
+.co-email-hint {
+  margin: 8px 2px 0;
+  color: var(--co-muted);
+  font-size: 13px;
+}
+.co-email-hint[role="alert"] {
+  color: #b42318;
 }
 .co-signin {
   padding: 0;
@@ -997,4 +1018,9 @@
 }
 .co-switch .co-paybtn {
   margin-top: 8px;
+}
+.co-admin-hint {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--co-muted);
 }

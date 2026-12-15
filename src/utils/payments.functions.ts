@@ -10,13 +10,24 @@ const envSchema = z.enum(["sandbox", "live"]);
 
 type PaddlePrice = { id: string; amountCents?: number; currency?: string; status?: string };
 
+/**
+ * Why a plan could not be sold. The learner sees a plain message; the reason lets an admin see on
+ * the checkout page what to fix (see CheckoutDesign).
+ * - no_price: the plan has no Paddle price saved (run the plan sync in Admin > Paddle sync).
+ * - not_in_catalog: the saved price is not in the connected Paddle account for this environment.
+ * - inactive: the price exists but is archived in Paddle.
+ * - unreachable: Paddle could not be reached or refused our API key.
+ */
+export type NotOnSaleReason = "no_price" | "not_in_catalog" | "inactive" | "unreachable";
+type Lookup = { price: PaddlePrice } | { missing: "not_in_catalog" | "unreachable" };
+
 async function paddleFetch(env: PaddleEnv, path: string, init?: RequestInit) {
   const { gatewayFetch } = await import("@/lib/paddle.server");
   return gatewayFetch(env, path, init);
 }
 
-/** One price from the Paddle catalog of `env`, or null when it is not there. Never throws. */
-async function lookupPrice(env: PaddleEnv, priceId: string): Promise<PaddlePrice | null> {
+/** One price from the Paddle catalog of `env`, or why it could not be found. Never throws. */
+async function lookupPrice(env: PaddleEnv, priceId: string): Promise<Lookup> {
   try {
     const isPri = priceId.startsWith("pri_");
     const path = isPri
@@ -26,26 +37,36 @@ async function lookupPrice(env: PaddleEnv, priceId: string): Promise<PaddlePrice
     const text = await response.text();
     if (!response.ok) {
       console.error(`Payments lookup failed (${response.status}) in ${env}: ${text.slice(0, 200)}`);
-      return null;
+      return { missing: response.status === 404 ? "not_in_catalog" : "unreachable" };
     }
     const body = JSON.parse(text) as { data?: any };
     const price = isPri ? body.data : body.data?.[0];
-    if (!price?.id) return null;
+    if (!price?.id) return { missing: "not_in_catalog" };
     const amount = price.unit_price?.amount;
     return {
-      id: price.id,
-      amountCents: amount ? Number(amount) : undefined,
-      currency: price.unit_price?.currency_code,
-      status: price.status,
+      price: {
+        id: price.id,
+        amountCents: amount ? Number(amount) : undefined,
+        currency: price.unit_price?.currency_code,
+        status: price.status,
+      },
     };
   } catch (error) {
     console.error(`Payments lookup crashed in ${env}:`, error);
-    return null;
+    return { missing: "unreachable" };
   }
 }
 
-const NOT_ON_SALE =
-  "This plan is not on sale yet. Please try again in a few minutes or contact support.";
+const NOT_SET_UP =
+  "Payments for this plan aren’t switched on yet. Please contact support and we’ll sort it out.";
+const UNREACHABLE =
+  "We couldn’t reach the payment service just now. Nothing was charged; please try again in a minute.";
+const notOnSale = (reason: NotOnSaleReason) =>
+  ({
+    ok: false,
+    error: reason === "unreachable" ? UNREACHABLE : NOT_SET_UP,
+    reason,
+  }) as const;
 
 export type CheckoutPrice =
   | {
@@ -60,7 +81,7 @@ export type CheckoutPrice =
        */
       currentPlan: string | null;
     }
-  | { ok: false; error: string };
+  | { ok: false; error: string; reason?: NotOnSaleReason };
 
 type Running = { paddle_subscription_id: string; plan_slug: string | null; status: string };
 
@@ -87,7 +108,7 @@ async function priceFor(
   item: { kind: "plan" | "pack"; slug: string },
   billing: string | undefined,
   env: PaddleEnv,
-): Promise<{ ok: true; price: PaddlePrice } | { ok: false; error: string }> {
+): Promise<{ ok: true; price: PaddlePrice } | { ok: false; error: string; reason?: NotOnSaleReason }> {
   const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
   let stored: string | null = null;
   if (item.kind === "plan") {
@@ -109,11 +130,18 @@ async function priceFor(
     if (!data || data.active === false) return { ok: false, error: "That top-up is not on sale." };
     stored = data.paddle_price_once ?? null;
   }
-  if (!stored) return { ok: false, error: NOT_ON_SALE };
+  if (!stored) {
+    console.error(`Checkout: ${item.kind} ${item.slug} has no Paddle price saved (${env}).`);
+    return notOnSale("no_price");
+  }
   // Only the environment the page runs in: a test page never opens a live charge, or the reverse.
-  const price = await lookupPrice(env, stored);
-  if (!price || (price.status && price.status !== "active")) return { ok: false, error: NOT_ON_SALE };
-  return { ok: true, price };
+  const found = await lookupPrice(env, stored);
+  if ("missing" in found) {
+    console.error(`Checkout: price ${stored} for ${item.slug} is ${found.missing} in ${env}.`);
+    return notOnSale(found.missing);
+  }
+  if (found.price.status && found.price.status !== "active") return notOnSale("inactive");
+  return { ok: true, price: found.price };
 }
 
 /**
@@ -150,7 +178,7 @@ export const checkoutPrice = createServerFn({ method: "POST" })
       };
     } catch (error) {
       console.error("checkoutPrice failed:", error);
-      return { ok: false, error: NOT_ON_SALE };
+      return notOnSale("unreachable");
     }
   });
 

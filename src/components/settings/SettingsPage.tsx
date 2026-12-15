@@ -1,16 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useBlocker, useNavigate } from "@tanstack/react-router";
-import {
-  ArrowLeft,
-  CreditCard,
-  Gauge,
-  Search,
-  Share2,
-  Shield,
-  Sparkles,
-  UserRound,
-  X,
-} from "lucide-react";
+import { ArrowLeft, CreditCard, Crown, Gauge, Search, Shield, UserRound, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { useLang } from "@/components/LanguageProvider";
 import { useAuth } from "@/hooks/useAuth";
@@ -32,7 +22,7 @@ import "./settings.css";
 const ICONS = {
   account: UserRound,
   security: Shield,
-  plan: Sparkles,
+  plan: Crown,
   usage: Gauge,
   billing: CreditCard,
 };
@@ -163,10 +153,6 @@ export function SettingsPage({ section }: { section: SettingsSection }) {
                   </p>
                 )}
               </nav>
-              <Link to="/share" search={{ type: "flashcards" }} className="settings-shared-link">
-                <Share2 size={17} aria-hidden="true" />
-                <span>{t(lang, "Shared flashcards", "البطاقات المشتركة")}</span>
-              </Link>
             </aside>
             <main className="settings-content" dir={lang === "ar" ? "rtl" : "ltr"}>
               <header className="settings-content-head">

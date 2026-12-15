@@ -3,6 +3,8 @@
  * Uses Web Crypto only (ES256 JWT + RFC 8188 aes128gcm) — no Node-only deps.
  */
 
+import { SUPPORT_EMAIL } from "./site.ts";
+
 export type PushSub = { endpoint: string; p256dh: string; auth: string };
 
 const enc = new TextEncoder();
@@ -98,7 +100,7 @@ export type SendResult = { ok: boolean; status: number; error: string; gone: boo
 export async function sendWebPush(sub: PushSub, payload: unknown, ttl = 24 * 3600): Promise<SendResult> {
   const publicKey = process.env["VAPID_PUBLIC_KEY"];
   const privateKey = process.env["VAPID_PRIVATE_KEY"];
-  const subject = process.env["VAPID_SUBJECT"] || "mailto:support@uzywa.com";
+  const subject = process.env["VAPID_SUBJECT"] || `mailto:${SUPPORT_EMAIL}`;
   if (!publicKey || !privateKey) {
     return { ok: false, status: 0, error: "Notification keys are not configured", gone: false };
   }

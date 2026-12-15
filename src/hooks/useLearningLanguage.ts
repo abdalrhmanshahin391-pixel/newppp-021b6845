@@ -51,13 +51,22 @@ export function useLanguageRegistry() {
 /* The choice is also kept on this device, so the right language is there on first paint and
  * keeps working on a database that has not been migrated yet. When the account has the
  * column, the account's value is the one that counts. */
-const deviceKey = (uid: string) => `ritajet_learning_language:${uid}`;
+const deviceKey = (uid: string) => `uzywa_learning_language:${uid}`;
+/** Key used before the rename; read once and moved, so nobody loses their language. */
+const oldDeviceKey = (uid: string) => `ritajet_learning_language:${uid}`;
 const deviceListeners = new Set<() => void>();
 
 function readDevice(uid: string | null): string | null {
   if (!uid || typeof window === "undefined") return null;
   try {
-    return window.localStorage.getItem(deviceKey(uid));
+    const value = window.localStorage.getItem(deviceKey(uid));
+    if (value !== null) return value;
+    const old = window.localStorage.getItem(oldDeviceKey(uid));
+    if (old !== null) {
+      window.localStorage.setItem(deviceKey(uid), old);
+      window.localStorage.removeItem(oldDeviceKey(uid));
+    }
+    return old;
   } catch {
     return null;
   }

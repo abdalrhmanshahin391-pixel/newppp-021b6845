@@ -326,23 +326,23 @@ try {
   await page.evaluate(() => {
     window.qaData.billingFailure = "provider_failed";
   });
-  await page.getByRole("button", { name: "Stop auto-renewal", exact: true }).click();
+  await page.getByRole("button", { name: "Cancel subscription", exact: true }).click();
   await page
     .getByRole("alertdialog")
-    .getByRole("button", { name: "Stop renewal", exact: true })
+    .getByRole("button", { name: "Yes, cancel subscription", exact: true })
     .click();
-  await page.getByRole("alert").filter({ hasText: "did not confirm" }).waitFor();
+  await page.getByRole("alert").filter({ hasText: "could not confirm" }).waitFor();
   await screenshot(page, "billing-provider-failure");
   assert.equal(await page.evaluate(() => window.qaData.subscription.cancel_at_period_end), false);
   await page.evaluate(() => {
     window.qaData.billingFailure = null;
   });
-  await page.getByRole("button", { name: "Stop auto-renewal", exact: true }).click();
+  await page.getByRole("button", { name: "Cancel subscription", exact: true }).click();
   await page
     .getByRole("alertdialog")
-    .getByRole("button", { name: "Stop renewal", exact: true })
+    .getByRole("button", { name: "Yes, cancel subscription", exact: true })
     .click();
-  await page.getByRole("status").filter({ hasText: "Auto-renewal has stopped." }).waitFor();
+  await page.getByRole("status").filter({ hasText: "Your subscription is cancelled." }).waitFor();
   await page.getByRole("button", { name: "Remove", exact: true }).click();
   await page
     .getByRole("alertdialog")
@@ -352,7 +352,7 @@ try {
   assert.deepEqual(await page.evaluate(() => Object.keys(window.qaData.lastRemoveInput)), [
     "cardId",
   ]);
-  await page.getByRole("button", { name: "Open payment portal", exact: true }).click();
+  await page.getByRole("button", { name: "Edit billing details", exact: true }).click();
   await page.getByRole("heading", { name: "Offline payment portal", exact: true }).waitFor();
   await page.close();
   const search = await browser.newPage({ viewport: { width: 390, height: 900 } });
@@ -365,9 +365,9 @@ try {
   await search.close();
   const free = await browser.newPage({ viewport: { width: 390, height: 900 } });
   await free.goto(origin + "/settings?section=billing&scenario=free");
-  await free.getByText("No cards saved for future purchases.", { exact: false }).waitFor();
+  await free.getByText("No cards saved on your account.", { exact: false }).waitFor();
   assert.equal(
-    await free.getByRole("button", { name: "Stop auto-renewal", exact: true }).count(),
+    await free.getByRole("button", { name: "Cancel subscription", exact: true }).count(),
     0,
   );
   await screenshot(free, "free-empty");

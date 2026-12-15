@@ -95,7 +95,7 @@ export const SAMPLE_PUBLIC_DECK_ID = "sample-cardiology";
 
 export const SAMPLE_PUBLIC_DECK: SharedDeck = {
   id: SAMPLE_PUBLIC_DECK_ID,
-  owner_id: "ritajet-official",
+  owner_id: "uzywa-official",
   title: "Sample subject — Cardiology",
   description: "High-yield cardiology essentials: STEMI biomarkers, ECG leads & heart failure survival pillars.",
   cover: "apricot",
@@ -111,7 +111,7 @@ export const SAMPLE_PUBLIC_DECK: SharedDeck = {
 };
 
 export const SAMPLE_DECK_AUTHOR: DeckAuthor = {
-  id: "ritajet-official",
+  id: "uzywa-official",
   username: "uzywa",
   full_name: "Uzywa Medical",
   avatar_url: null,

@@ -18,7 +18,7 @@ test("older product settings are rebranded without touching URLs, IDs or the ori
   );
   const row = {
     title: "ريتا بتشرح",
-    href: "https://ritajet.com/rita",
+    href: "https://example.com/rita",
     id: "rita-lesson-run",
     body: null,
   };
@@ -37,8 +37,8 @@ test("older product settings are rebranded without touching URLs, IDs or the ori
     tagline: "Learn with Uzywa",
   });
   assert.equal(
-    currentProductCopy("https://ritajet.com/rita rita-lesson-run /rita mail@ritajet.com"),
-    "https://ritajet.com/rita rita-lesson-run /rita mail@ritajet.com",
+    currentProductCopy("https://example.com/rita rita-lesson-run /rita mail@example.com"),
+    "https://example.com/rita rita-lesson-run /rita mail@example.com",
   );
 });
 
@@ -48,8 +48,8 @@ test("plans and settings saved under Uzyra read as Uzywa, IDs and slugs stay", (
     "Uzywa Pro: talk with Uzywa. UZYWA. أنا يوزيوا، بيوزيوا",
   );
   assert.equal(
-    currentProductCopy("uzyra_pro uzyra-book-tip https://ritajet.com/uzyra UzyraMark"),
-    "uzyra_pro uzyra-book-tip https://ritajet.com/uzyra UzyraMark",
+    currentProductCopy("uzyra_pro uzyra-book-tip https://example.com/uzyra UzyraMark"),
+    "uzyra_pro uzyra-book-tip https://example.com/uzyra UzyraMark",
   );
   const plan = {
     name: "Uzyra Max",

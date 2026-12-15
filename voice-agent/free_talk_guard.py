@@ -19,10 +19,15 @@ def deadline_seconds(grant: dict, now: float | None = None) -> float:
     return remaining
 
 
+# The website that may receive quota callbacks. uzywa.com is the site; the old domain stays
+# accepted only until every deployed worker and the website have moved to uzywa.com.
+CONTROL_HOSTS = frozenset({"uzywa.com", "www.uzywa.com", "ritajet.com", "www.ritajet.com"})
+
+
 def control_url(value: str) -> str:
     url = urlsplit(value)
     host = url.hostname or ""
-    if url.scheme != "https" or url.username or url.password or url.port not in (None,443) or not (host in {"ritajet.com", "www.ritajet.com"}):
+    if url.scheme != "https" or url.username or url.password or url.port not in (None,443) or not (host in CONTROL_HOSTS):
         raise ValueError("invalid_quota_control_origin")
     if url.path != "/api/rita-v3/session/end" or url.query or url.fragment:
         raise ValueError("invalid_quota_control_path")

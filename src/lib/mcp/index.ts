@@ -7,7 +7,7 @@ const projectRef =
   import.meta.env.VITE_SUPABASE_PROJECT_ID ?? "project-ref-unset";
 
 export default defineMcp({
-  name: "ritajet-mcp",
+  name: "uzywa-mcp",
   title: "Uzywa",
   version: "0.1.0",
   instructions:

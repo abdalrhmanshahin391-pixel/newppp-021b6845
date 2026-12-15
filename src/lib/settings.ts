@@ -132,7 +132,7 @@ export function subscriptionLabel(
   lang: SettingsLang,
 ) {
   if (subscription?.cancel_at_period_end)
-    return settingsText(lang, "Auto-renewal stopped", "التجديد التلقائي متوقف");
+    return settingsText(lang, "Cancelled · active until period end", "ملغى · فعّال لنهاية الفترة");
   const labels: Record<string, [string, string]> = {
     active: ["Active", "فعّال"],
     trialing: ["Trial", "تجريبي"],

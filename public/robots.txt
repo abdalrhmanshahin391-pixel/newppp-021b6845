@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://ritajet.com/sitemap.xml
+Sitemap: https://uzywa.com/sitemap.xml

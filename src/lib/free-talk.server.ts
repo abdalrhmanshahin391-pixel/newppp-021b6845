@@ -195,6 +195,8 @@ export const reserveFreeTalk = (userId: string, sessionId: string, freeConversat
   });
 export function voiceControlUrl() {
   // Never forward the worker credential to a caller-supplied origin or Host header.
+  // Stays on the old domain until both voice workers are redeployed with the guard that also
+  // accepts the new domain (voice-agent/free_talk_guard.py); then this becomes siteUrl(...).
   return "https://ritajet.com/api/rita-v3/session/end";
 }
 export async function modalControl(action: string, body: Record<string, unknown>) {

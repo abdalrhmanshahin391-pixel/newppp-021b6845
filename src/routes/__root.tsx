@@ -29,6 +29,7 @@ import { AnnouncementBar } from "@/components/AnnouncementBar";
 import { LearnerViewBar } from "@/components/LearnerViewBar";
 import { ACTUAL_SIGNIN_EVENT } from "@/lib/actual-signin";
 import { alwaysMotionBootScript } from "@/lib/always-motion";
+import { SITE_NAME, siteUrl } from "@/lib/site";
 
 // A stale deployment can make a lazy-loaded chunk unavailable. Retry once, then
 // stop with a readable page. The old pageshow handler cleared this guard on the
@@ -176,20 +177,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@graph": [
             {
               "@type": "EducationalOrganization",
-              "@id": "https://ritajet.com/#organization",
-              name: "Uzywa",
+              "@id": siteUrl("/#organization"),
+              name: SITE_NAME,
               alternateName: ["Uzywa", "EdithLab", "Uzywa Study", "Uzywa study tools"],
-              url: "https://ritajet.com/",
-              logo: "https://ritajet.com/favicon-512.png",
+              url: siteUrl("/"),
+              logo: siteUrl("/favicon-512.png"),
               description:
                 "Uzywa is a study workspace with flashcards, PDF summaries, AI practice questions and a study planner.",
             },
             {
               "@type": "WebSite",
-              "@id": "https://ritajet.com/#website",
-              name: "Uzywa",
-              url: "https://ritajet.com/",
-              publisher: { "@id": "https://ritajet.com/#organization" },
+              "@id": siteUrl("/#website"),
+              name: SITE_NAME,
+              url: siteUrl("/"),
+              publisher: { "@id": siteUrl("/#organization") },
             },
           ],
         }),

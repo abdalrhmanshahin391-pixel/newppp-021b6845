@@ -23,7 +23,7 @@ import { clampSteps, maxSteps, stepsTotal } from "@/lib/emith-packs";
 import { listPlans } from "@/lib/plans.functions";
 import { getPaddleEnvironment, initializePaddle, onPaddleEvent } from "@/lib/paddle";
 import { money as amount, totalsFromEvent, type CheckoutTotals } from "@/lib/paddle-checkout";
-import { checkoutPrice, switchMyPlan } from "@/utils/payments.functions";
+import { checkoutPrice, switchMyPlan, type NotOnSaleReason } from "@/utils/payments.functions";
 import "./checkout.css";
 
 type Rung = {
@@ -56,6 +56,18 @@ function eventError(data: any, fallback: string): string {
   return typeof msg === "string" && msg.trim() ? msg : fallback;
 }
 
+/** Shown only to admins on the checkout, so the reason a plan can't be sold is visible here. */
+const ADMIN_SALE_HINTS: Record<NotOnSaleReason, string> = {
+  no_price:
+    "this plan has no Paddle price saved. Open Admin > Paddle sync and sync the plans, then try again.",
+  not_in_catalog:
+    "the saved Paddle price is not in the connected Paddle account. Sync the plans again in Admin > Paddle sync.",
+  inactive:
+    "the Paddle price for this plan is archived. Unarchive it in Paddle or sync the plans again.",
+  unreachable:
+    "Paddle refused or did not answer. Check the Paddle API key for this payment mode in the project secrets.",
+};
+
 export function CheckoutDesign({
   slug,
   pack = "",
@@ -69,7 +81,7 @@ export function CheckoutDesign({
   /** The period asked for on the pricing page (Uzywa plans are monthly). */
   billing?: string;
 }) {
-  const { user, loading: authLoading } = useAuth();
+  const { user, loading: authLoading, isAdmin } = useAuth();
   const navigate = useNavigate();
   const fetchPlans = useServerFn(listPlans);
   const { data, isLoading: plansLoading } = useQuery({
@@ -129,8 +141,14 @@ export function CheckoutDesign({
   const changePlan = useServerFn(switchMyPlan);
   const [phase, setPhase] = useState<Phase>("signin");
   const [error, setError] = useState("");
+  const [saleReason, setSaleReason] = useState<NotOnSaleReason | null>(null);
   const [totals, setTotals] = useState<CheckoutTotals | null>(null);
   const [attempt, setAttempt] = useState(0);
+  // Receipts go to this address. It starts as the signed-in account's email and can be changed
+  // here; the form reopens with the new address once the field is left with a valid one.
+  const [emailDraft, setEmailDraft] = useState("");
+  const [receiptEmail, setReceiptEmail] = useState("");
+  const [emailNote, setEmailNote] = useState("");
   // A running subscription, when this learner already pays for a plan.
   const [currentPlan, setCurrentPlan] = useState<string | null>(null);
   const [switchDue, setSwitchDue] = useState<{ cents: number; currency: string } | null>(null);
@@ -211,6 +229,24 @@ export function CheckoutDesign({
     [successPath],
   );
 
+  // Start from the account's current email whenever a different account signs in.
+  useEffect(() => {
+    setEmailDraft(user?.email ?? "");
+    setReceiptEmail(user?.email ?? "");
+    setEmailNote("");
+  }, [user?.id, user?.email]);
+
+  const commitEmail = () => {
+    const next = emailDraft.trim();
+    if (next === receiptEmail) return setEmailNote("");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(next)) {
+      setEmailNote("Enter a valid email address for your receipt.");
+      return;
+    }
+    setEmailNote("");
+    setReceiptEmail(next);
+  };
+
   // Open Paddle's form for this plan or top-up (again when the plan or the learner changes).
   useEffect(() => {
     if (authLoading) return;
@@ -223,6 +259,7 @@ export function CheckoutDesign({
     (async () => {
       setPhase("loading");
       setError("");
+      setSaleReason(null);
       setTotals(null);
       setSwitchDue(null);
       setSamePlan(false);
@@ -235,6 +272,7 @@ export function CheckoutDesign({
         if (cancelled) return;
         if (!res.ok) {
           setError(res.error);
+          setSaleReason(res.reason ?? null);
           setPhase("error");
           return;
         }
@@ -266,7 +304,9 @@ export function CheckoutDesign({
           items: [
             { priceId: res.paddlePriceId, quantity: item.kind === "pack" ? stepsRef.current : 1 },
           ],
-          ...(user.email ? { customer: { email: user.email } } : {}),
+          ...(receiptEmail || user.email
+            ? { customer: { email: receiptEmail || user.email! } }
+            : {}),
           customData:
             item.kind === "plan"
               ? { userId: user.id, planSlug: item.slug }
@@ -292,7 +332,7 @@ export function CheckoutDesign({
       cancelled = true;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [authLoading, user?.id, itemKey, packReady, billing, env, attempt]);
+  }, [authLoading, user?.id, itemKey, packReady, billing, env, attempt, receiptEmail]);
 
   // Close Paddle's form when the learner leaves the page.
   useEffect(
@@ -677,15 +717,38 @@ export function CheckoutDesign({
 
           <h2 className="co-h co-h-first">Contact information</h2>
           <div className="co-email">
-            <span>Email</span>
-            {user?.email ? (
-              <span className="co-email-v">{user.email}</span>
+            <label htmlFor="co-email-input">Email</label>
+            {user ? (
+              <input
+                id="co-email-input"
+                className="co-email-v"
+                type="email"
+                inputMode="email"
+                autoComplete="email"
+                spellCheck={false}
+                value={emailDraft}
+                onChange={(e) => setEmailDraft(e.target.value)}
+                onBlur={commitEmail}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") {
+                    e.preventDefault();
+                    commitEmail();
+                  }
+                }}
+                aria-describedby="co-email-hint"
+                aria-invalid={emailNote ? true : undefined}
+              />
             ) : (
               <button type="button" className="co-signin" onClick={signIn}>
                 {authLoading ? "…" : "Sign in to continue"}
               </button>
             )}
           </div>
+          {user && (
+            <p id="co-email-hint" className="co-email-hint" role={emailNote ? "alert" : undefined}>
+              {emailNote || "Your receipt and invoice go to this address. You can change it."}
+            </p>
+          )}
 
           {phase === "switch" ? (
             <div className="co-switch">
@@ -758,6 +821,12 @@ export function CheckoutDesign({
           {error && (
             <div className="co-note co-note-error" role="alert">
               <p>{error}</p>
+              {isAdmin && saleReason && (
+                <p className="co-admin-hint">
+                  Admin: {ADMIN_SALE_HINTS[saleReason]} (payment mode:{" "}
+                  {env === "live" ? "live" : "test"})
+                </p>
+              )}
               {phase === "error" && (
                 <button type="button" className="co-retry" onClick={() => setAttempt((n) => n + 1)}>
                   Try again

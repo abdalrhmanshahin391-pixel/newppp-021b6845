@@ -15,7 +15,7 @@ import {
 import { PeoplePulse } from "@/components/admin/PeoplePulse";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import {
-  exportPeopleBackup, importPeopleTable, getExportAudit, IMPORTABLE_TABLES,
+  exportPeopleBackup, importPeopleTable, getExportAudit, IMPORTABLE_TABLES, PEOPLE_BACKUP_FORMATS,
 } from "@/lib/people-backup.functions";
 
 export const Route = createFileRoute("/admin/people")({
@@ -712,7 +712,7 @@ function BackupPanel() {
     setLog([]);
     try {
       const parsed = JSON.parse(await file.text());
-      if (parsed?.format !== "ritajet.people") throw new Error("This file is not a Uzywa people archive.");
+      if (!PEOPLE_BACKUP_FORMATS.includes(parsed?.format)) throw new Error("This file is not a Uzywa people archive.");
       const lines: string[] = [];
       for (const t of IMPORTABLE_TABLES) {
         const rows = parsed.tables?.[t] ?? [];
