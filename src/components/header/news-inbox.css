@@ -1,0 +1,665 @@
+/*
+ * The news inbox: an envelope in the top bar with a red count, and a dark card of messages.
+ * The bar itself stays ink, white and grey (DESIGN.md "Top bar menus"); the red count is the one
+ * agreed exception, because the owner asked for it. The card is drawn in a portal, outside the bar.
+ */
+
+.uz-inbox-anchor {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.uz-inbox-btn {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  border: 1px solid #e4e4e8;
+  background: #fff;
+  color: #181719;
+  cursor: pointer;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    transform 0.18s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.uz-inbox-btn[data-compact] {
+  width: 40px;
+  height: 40px;
+}
+.uz-inbox-btn:hover,
+.uz-inbox-btn[data-open="true"] {
+  background: #f4f4f4;
+  border-color: #d9d9de;
+}
+.uz-inbox-btn:active {
+  transform: scale(0.95);
+}
+.uz-inbox-btn:focus-visible {
+  outline: 2px solid #181719;
+  outline-offset: 2px;
+}
+
+.uz-inbox-icon {
+  display: block;
+  overflow: visible;
+}
+/* The letter hides in the envelope until something is waiting, then peeks out. */
+.uz-inbox-letter {
+  transform: translateY(5px);
+  opacity: 0;
+  transition:
+    transform 0.35s cubic-bezier(0.2, 0.9, 0.25, 1.2),
+    opacity 0.2s ease;
+}
+.uz-inbox-btn[data-unread] .uz-inbox-letter {
+  transform: translateY(-1px);
+  opacity: 1;
+}
+.uz-inbox-btn[data-unread]:hover .uz-inbox-letter {
+  transform: translateY(-3px);
+}
+
+.uz-inbox-badge {
+  position: absolute;
+  top: -5px;
+  inset-inline-end: -6px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #e5484d;
+  color: #fff;
+  border: 2px solid #fff;
+  font:
+    700 11px/16px "Figtree",
+    "Inter",
+    Helvetica,
+    Arial,
+    sans-serif;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 2px 6px rgba(229, 72, 77, 0.35);
+  animation: uz-inbox-pop 0.42s cubic-bezier(0.2, 0.9, 0.25, 1.35);
+  pointer-events: none;
+}
+@keyframes uz-inbox-pop {
+  0% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* ---- The card ---- */
+
+.uz-inbox {
+  --uz-ib-bg: #111115;
+  --uz-ib-raise: #1a1a20;
+  --uz-ib-line: rgba(255, 255, 255, 0.08);
+  --uz-ib-text: #f5f5f7;
+  --uz-ib-soft: rgba(245, 245, 247, 0.62);
+  --uz-ib-faint: rgba(245, 245, 247, 0.42);
+  --uz-ib-red: #ff5a5f;
+  --uz-ib-blue: #3b82f6;
+  position: fixed;
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 22px;
+  background:
+    radial-gradient(120% 60% at 100% 0%, rgba(59, 130, 246, 0.14), transparent 60%),
+    radial-gradient(90% 50% at 0% 0%, rgba(255, 90, 95, 0.08), transparent 55%),
+    var(--uz-ib-bg);
+  color: var(--uz-ib-text);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.07),
+    0 24px 60px -12px rgba(0, 0, 0, 0.55),
+    0 8px 20px -8px rgba(0, 0, 0, 0.4);
+  font-family: "Uzyra Arabic", "Figtree", "Inter Tight", "Inter", Helvetica, Arial, sans-serif;
+  outline: none;
+  transform-origin: top right;
+  animation: uz-inbox-in 0.26s cubic-bezier(0.2, 0.9, 0.25, 1);
+}
+.uz-inbox[dir="rtl"] {
+  transform-origin: top left;
+}
+@keyframes uz-inbox-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.uz-inbox-static {
+  position: relative;
+  animation: none;
+  width: 100%;
+  max-width: 420px;
+}
+
+.uz-inbox button,
+.uz-inbox a {
+  font: inherit;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+.uz-inbox :focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.uz-inbox-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 18px 10px;
+}
+.uz-inbox-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.uz-inbox-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.uz-inbox-count {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(255, 90, 95, 0.16);
+  color: #ff8a8e;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.uz-inbox-count[data-zero] {
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--uz-ib-soft);
+}
+.uz-inbox-tools {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.uz-inbox-markall {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--uz-ib-soft) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.uz-inbox-markall:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--uz-ib-text) !important;
+}
+.uz-inbox-close {
+  display: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  cursor: pointer;
+}
+@media (max-width: 639px) {
+  .uz-inbox-close {
+    display: inline-grid;
+  }
+}
+
+.uz-inbox-tabs {
+  display: flex;
+  gap: 6px;
+  padding: 2px 18px 12px;
+  border-bottom: 1px solid var(--uz-ib-line);
+}
+.uz-inbox-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 14px;
+  border: 1px solid var(--uz-ib-line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--uz-ib-soft) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+.uz-inbox-tab:hover {
+  color: var(--uz-ib-text) !important;
+}
+.uz-inbox-tab[aria-selected="true"] {
+  background: #fff;
+  border-color: #fff;
+  color: #111115 !important;
+}
+.uz-inbox-tab-n {
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #e5484d;
+  color: #fff;
+  font-size: 11px;
+  line-height: 18px;
+  text-align: center;
+}
+
+.uz-inbox-list {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+.uz-inbox-row {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+  text-align: start;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  animation: uz-inbox-row-in 0.32s cubic-bezier(0.2, 0.9, 0.25, 1) both;
+  animation-delay: calc(var(--i, 0) * 40ms);
+}
+@keyframes uz-inbox-row-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+.uz-inbox-row:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+.uz-inbox-row[data-unread] {
+  background: rgba(255, 255, 255, 0.045);
+}
+.uz-inbox-row[data-unread]:hover {
+  background: rgba(255, 255, 255, 0.085);
+}
+
+.uz-inbox-emith {
+  flex: none;
+  display: inline-grid;
+  place-items: end center;
+  overflow: hidden;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 50% 35%, #5aa0ff 0%, #2b6fe0 55%, #1b3f8f 100%);
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 255, 255, 0.16),
+    0 6px 16px -6px rgba(59, 130, 246, 0.6);
+}
+.uz-inbox-emith img {
+  width: 82%;
+  height: auto;
+  margin-bottom: -6%;
+  image-rendering: pixelated;
+  user-select: none;
+}
+.uz-inbox-thumb {
+  flex: none;
+  width: 52px;
+  height: 52px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--uz-ib-raise);
+  box-shadow: inset 0 0 0 1px var(--uz-ib-line);
+}
+.uz-inbox-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.uz-inbox-mark {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #26262f, #17171c);
+  box-shadow: inset 0 0 0 1px var(--uz-ib-line);
+  font-size: 20px;
+  color: #fff;
+}
+
+.uz-inbox-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  flex: 1 1 auto;
+  padding-inline-end: 14px;
+}
+.uz-inbox-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 12px;
+  color: var(--uz-ib-faint);
+}
+.uz-inbox-kind {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--uz-ib-soft);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+}
+.uz-inbox-kind[data-kind="welcome"] {
+  background: rgba(59, 130, 246, 0.18);
+  color: #8fbaff;
+}
+.uz-inbox-kind[data-kind="update"] {
+  background: rgba(52, 199, 140, 0.16);
+  color: #7fe0b5;
+}
+.uz-inbox-row-title {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--uz-ib-text);
+}
+.uz-inbox-row:not([data-unread]) .uz-inbox-row-title {
+  font-weight: 600;
+  color: rgba(245, 245, 247, 0.86);
+}
+.uz-inbox-preview {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--uz-ib-soft);
+}
+.uz-inbox-dot {
+  position: absolute;
+  top: 18px;
+  inset-inline-end: 14px;
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: var(--uz-ib-red);
+  box-shadow: 0 0 0 4px rgba(255, 90, 95, 0.16);
+}
+
+.uz-inbox-skeleton {
+  height: 76px;
+  margin: 4px 0;
+  border-radius: 16px;
+  background: linear-gradient(
+    100deg,
+    rgba(255, 255, 255, 0.04) 30%,
+    rgba(255, 255, 255, 0.09) 50%,
+    rgba(255, 255, 255, 0.04) 70%
+  );
+  background-size: 300% 100%;
+  animation: uz-inbox-shimmer 1.3s linear infinite;
+}
+@keyframes uz-inbox-shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+
+.uz-inbox-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 32px 20px 36px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--uz-ib-soft);
+}
+.uz-inbox-empty p {
+  margin: 0;
+}
+.uz-inbox-empty-title {
+  margin-top: 6px !important;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--uz-ib-text);
+}
+.uz-inbox-retry {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  margin-top: 6px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: #fff;
+  color: #111115 !important;
+  font-weight: 700 !important;
+  cursor: pointer;
+}
+
+/* ---- One message ---- */
+
+.uz-inbox-detail {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1 1 auto;
+  animation: uz-inbox-detail-in 0.24s cubic-bezier(0.2, 0.9, 0.25, 1);
+}
+@keyframes uz-inbox-detail-in {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+}
+.uz-inbox[dir="rtl"] .uz-inbox-detail {
+  animation-name: uz-inbox-detail-in-rtl;
+}
+@keyframes uz-inbox-detail-in-rtl {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+}
+.uz-inbox-detail-bar {
+  padding: 12px 12px 4px;
+}
+.uz-inbox-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--uz-ib-soft) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+}
+.uz-inbox-back:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--uz-ib-text) !important;
+}
+.uz-inbox-detail-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 10px 20px 22px;
+}
+.uz-inbox-hero {
+  position: relative;
+  display: grid;
+  place-items: end center;
+  height: 168px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  border-radius: 18px;
+  background:
+    radial-gradient(60% 90% at 50% 100%, #4f95ff 0%, #2459c9 45%, #142b66 100%);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+.uz-inbox-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1.4px);
+  background-size: 14px 14px;
+  mask-image: linear-gradient(to bottom, #000, transparent 85%);
+}
+.uz-inbox-hero img {
+  position: relative;
+  height: 150px;
+  width: auto;
+  margin-bottom: -2px;
+  image-rendering: pixelated;
+  user-select: none;
+}
+.uz-inbox-hero-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin-bottom: 16px;
+  border-radius: 18px;
+  background: var(--uz-ib-raise);
+}
+.uz-inbox-detail-title {
+  margin: 10px 0 10px;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+.uz-inbox-body {
+  font-size: 15px;
+  line-height: 1.75;
+  color: rgba(245, 245, 247, 0.82);
+}
+.uz-inbox-body p {
+  margin: 0 0 12px;
+}
+.uz-inbox-body ul {
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+.uz-inbox-body li {
+  position: relative;
+  padding: 10px 14px;
+  padding-inline-start: 34px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: inset 0 0 0 1px var(--uz-ib-line);
+  line-height: 1.6;
+}
+.uz-inbox-body li::before {
+  content: "";
+  position: absolute;
+  top: 19px;
+  inset-inline-start: 14px;
+  width: 8px;
+  height: 8px;
+  border-radius: 3px;
+  background: var(--uz-ib-blue);
+  transform: rotate(45deg);
+}
+.uz-inbox-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 46px;
+  margin-top: 4px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: #fff;
+  color: #111115 !important;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.15s ease;
+}
+.uz-inbox-cta:hover {
+  transform: translateY(-1px);
+}
+
+/* Phones: a sheet across the screen. */
+@media (max-width: 639px) {
+  .uz-inbox {
+    border-radius: 20px;
+  }
+  .uz-inbox-markall span,
+  .uz-inbox-markall {
+    padding: 0 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uz-inbox,
+  .uz-inbox-row,
+  .uz-inbox-detail,
+  .uz-inbox-badge {
+    animation: none !important;
+  }
+  .uz-inbox-letter,
+  .uz-inbox-btn {
+    transition: none !important;
+  }
+  .uz-inbox-skeleton {
+    animation: none;
+  }
+}

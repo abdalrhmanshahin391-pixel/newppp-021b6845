@@ -48,6 +48,7 @@ import { Route as AdminCurriculaRouteImport } from './routes/admin.curricula'
 import { Route as AdminGroupsRouteImport } from './routes/admin.groups'
 import { Route as AdminLanguagesRouteImport } from './routes/admin.languages'
 import { Route as AdminNotificationsRouteImport } from './routes/admin.notifications'
+import { Route as AdminNewsRouteImport } from './routes/admin.news'
 import { Route as AdminOffersRouteImport } from './routes/admin.offers'
 import { Route as AdminPeopleRouteImport } from './routes/admin.people'
 import { Route as AdminPlansRouteImport } from './routes/admin.plans'
@@ -308,6 +309,11 @@ const AdminLanguagesRoute = AdminLanguagesRouteImport.update({
 const AdminNotificationsRoute = AdminNotificationsRouteImport.update({
   id: '/admin/notifications',
   path: '/admin/notifications',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminNewsRoute = AdminNewsRouteImport.update({
+  id: '/admin/news',
+  path: '/admin/news',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminOffersRoute = AdminOffersRouteImport.update({
@@ -673,6 +679,7 @@ export interface FileRoutesByFullPath {
   '/admin/groups': typeof AdminGroupsRoute
   '/admin/languages': typeof AdminLanguagesRoute
   '/admin/notifications': typeof AdminNotificationsRoute
+  '/admin/news': typeof AdminNewsRoute
   '/admin/offers': typeof AdminOffersRoute
   '/admin/people': typeof AdminPeopleRoute
   '/admin/plans': typeof AdminPlansRoute
@@ -777,6 +784,7 @@ export interface FileRoutesByTo {
   '/admin/groups': typeof AdminGroupsRoute
   '/admin/languages': typeof AdminLanguagesRoute
   '/admin/notifications': typeof AdminNotificationsRoute
+  '/admin/news': typeof AdminNewsRoute
   '/admin/offers': typeof AdminOffersRoute
   '/admin/people': typeof AdminPeopleRoute
   '/admin/plans': typeof AdminPlansRoute
@@ -883,6 +891,7 @@ export interface FileRoutesById {
   '/admin/groups': typeof AdminGroupsRoute
   '/admin/languages': typeof AdminLanguagesRoute
   '/admin/notifications': typeof AdminNotificationsRoute
+  '/admin/news': typeof AdminNewsRoute
   '/admin/offers': typeof AdminOffersRoute
   '/admin/people': typeof AdminPeopleRoute
   '/admin/plans': typeof AdminPlansRoute
@@ -990,6 +999,7 @@ export interface FileRouteTypes {
     | '/admin/groups'
     | '/admin/languages'
     | '/admin/notifications'
+    | '/admin/news'
     | '/admin/offers'
     | '/admin/people'
     | '/admin/plans'
@@ -1094,6 +1104,7 @@ export interface FileRouteTypes {
     | '/admin/groups'
     | '/admin/languages'
     | '/admin/notifications'
+    | '/admin/news'
     | '/admin/offers'
     | '/admin/people'
     | '/admin/plans'
@@ -1199,6 +1210,7 @@ export interface FileRouteTypes {
     | '/admin/groups'
     | '/admin/languages'
     | '/admin/notifications'
+    | '/admin/news'
     | '/admin/offers'
     | '/admin/people'
     | '/admin/plans'
@@ -1305,6 +1317,7 @@ export interface RootRouteChildren {
   AdminGroupsRoute: typeof AdminGroupsRoute
   AdminLanguagesRoute: typeof AdminLanguagesRoute
   AdminNotificationsRoute: typeof AdminNotificationsRoute
+  AdminNewsRoute: typeof AdminNewsRoute
   AdminOffersRoute: typeof AdminOffersRoute
   AdminPeopleRoute: typeof AdminPeopleRoute
   AdminPlansRoute: typeof AdminPlansRoute
@@ -1638,6 +1651,13 @@ declare module '@tanstack/react-router' {
       path: '/admin/notifications'
       fullPath: '/admin/notifications'
       preLoaderRoute: typeof AdminNotificationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/news': {
+      id: '/admin/news'
+      path: '/admin/news'
+      fullPath: '/admin/news'
+      preLoaderRoute: typeof AdminNewsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/offers': {
@@ -2153,6 +2173,7 @@ const rootRouteChildren: RootRouteChildren = {
   AdminGroupsRoute: AdminGroupsRoute,
   AdminLanguagesRoute: AdminLanguagesRoute,
   AdminNotificationsRoute: AdminNotificationsRoute,
+  AdminNewsRoute: AdminNewsRoute,
   AdminOffersRoute: AdminOffersRoute,
   AdminPeopleRoute: AdminPeopleRoute,
   AdminPlansRoute: AdminPlansRoute,
