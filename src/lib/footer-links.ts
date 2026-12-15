@@ -1,6 +1,10 @@
 export type FooterColumn = { heading: string; links: { label: string; to: string }[] };
 
-/** The footer's columns: the same places the header and /learn lead to, nothing retired. */
+/**
+ * The footer's columns: the language-learning places a visitor (or a payment provider's reviewer)
+ * should see. The older study tools (Lecture Lab, to-do, exam schedule, classrooms) stay in the app
+ * for signed-in learners but are not advertised here.
+ */
 export function footerColumns(ar: boolean, offersEnabled: boolean): FooterColumn[] {
   return [
     {
@@ -20,20 +24,11 @@ export function footerColumns(ar: boolean, offersEnabled: boolean): FooterColumn
       ],
     },
     {
-      heading: ar ? "أدوات الدراسة" : "Study tools",
+      heading: ar ? "البطاقات" : "Flashcards",
       links: [
-        { label: ar ? "البطاقات" : "Flashcards", to: "/study" },
-        { label: ar ? "مختبر المحاضرات" : "Lecture Lab", to: "/study/lectures" },
-        { label: ar ? "قائمة المهام" : "To-do list", to: "/study/todo" },
-        { label: ar ? "جدول الامتحانات" : "Exam schedule", to: "/study/exams" },
-      ],
-    },
-    {
-      heading: ar ? "المجتمع" : "Community",
-      links: [
+        { label: ar ? "بطاقاتي" : "My flashcards", to: "/study" },
         { label: ar ? "بطاقات مشتركة" : "Shared flashcards", to: "/share" },
         { label: ar ? "شارك مجموعة" : "Share a deck", to: "/share/new" },
-        { label: ar ? "الصفوف والمجموعات" : "Classrooms & groups", to: "/spaces" },
       ],
     },
     {
