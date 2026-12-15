@@ -12,8 +12,7 @@ export function DeferredOverlays() {
   useEffect(() => {
     let cancelled = false;
     const load = async () => {
-      const [banner, ritax, auth, toaster] = await Promise.all([
-        import("@/components/PaymentTestModeBanner"),
+      const [ritax, auth, toaster] = await Promise.all([
         import("@/components/RitaXAnnouncements"),
         import("@/components/auth/AuthReturn"),
         import("@/components/ui/sonner"),
@@ -21,7 +20,7 @@ export function DeferredOverlays() {
         console.warn("Optional tools could not be loaded", error);
         return [];
       });
-      if (!banner || !ritax || !auth || !toaster) return;
+      if (!ritax || !auth || !toaster) return;
       if (cancelled) return;
       // Toasts made before the toaster was on the page wait in src/lib/toast.ts; this effect
       // runs after the toaster's own (children first), so they are shown once it listens.
@@ -30,7 +29,6 @@ export function DeferredOverlays() {
         return <toaster.Toaster richColors position="top-right" />;
       };
       const activeParts = [
-        banner.PaymentTestModeBanner,
         ritax.RitaXAnnouncements,
         auth.AuthReturn,
         Toasts,

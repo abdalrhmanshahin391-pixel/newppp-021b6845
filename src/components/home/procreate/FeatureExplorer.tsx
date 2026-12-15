@@ -18,7 +18,7 @@ import { Letters, Typed } from "./ag-motion";
 import "./feature-explorer.css";
 
 const STATEMENT =
-  "Uzywa is a voice tutor and a study space in one. Speak a new language out loud, and learn your own lectures with her.";
+  "Uzywa is a voice tutor for a new language. Speak it out loud, read books at your level, and keep every word you learn.";
 
 /** The circles under the statement: what you can do here, in icons. */
 const ICONS: LucideIcon[] = [Mic, FileText, Layers, Gamepad2, Star, Headphones, GraduationCap];
@@ -58,7 +58,7 @@ const FEATURES: Feature[] = [
   {
     id: "study",
     title: "Study with Uzywa",
-    text: "Open a lecture or a book: the page on one side, a step-by-step guide on the other, and Uzywa explaining it out loud. Select any line and ask her about it.",
+    text: "Open a book: the page on one side, a step-by-step guide on the other, and Uzywa explaining it out loud. Select any line and ask her about it.",
     to: "/books",
     label: "The study page: a guide to the lesson and Uzywa beside it",
     media: <StudyScene />,

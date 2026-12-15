@@ -252,13 +252,13 @@ const QUESTIONS: {
     a: "Yes. Subscriptions can be cancelled any time.",
   },
   {
-    q: "Do credit packs expire?",
-    a: "No. A pack is paid once and never expires. When it runs out, buy it again and the credits add on top.",
+    q: "Do request packs expire?",
+    a: "No. A pack is paid once and never expires. When it runs out, buy it again and the new requests add on top.",
     packs: true,
   },
   {
     q: "Where do I see what I have left?",
-    a: "Your balance and allowances are in Settings, under Plan.",
+    a: "Your minutes and requests left are in Settings, under Plan.",
   },
 ];
 
@@ -564,7 +564,7 @@ function PricingPage() {
         {lifetime && (
           <p className="mt-4 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
             Yours for life. Use them at your own pace; when a pack runs out, buy it again and the
-            credits add on top.
+            new requests add on top.
           </p>
         )}
 

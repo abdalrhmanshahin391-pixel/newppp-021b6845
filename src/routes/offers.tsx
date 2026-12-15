@@ -13,16 +13,15 @@ import { currentProductCopy, productCopyFields } from "@/lib/brand";
 export const Route = createFileRoute("/offers")({
   head: () => ({
     meta: [
-      { title: "Get your free study toolkit | Uzywa" },
+      { title: "Special offers | Uzywa" },
       {
         name: "description",
-        content:
-          "Get free access to the Uzywa toolkit: flashcards, summaries and practice questions dropped straight into your account.",
+        content: "Current offers on Uzywa, the language-learning service with an AI voice tutor.",
       },
-      { property: "og:title", content: "Get your free Uzywa toolkit" },
+      { property: "og:title", content: "Special offers | Uzywa" },
       {
         property: "og:description",
-        content: "One tap adds a study pack to your account. Free for three months, one per student.",
+        content: "Current offers on Uzywa, the language-learning service with an AI voice tutor.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
