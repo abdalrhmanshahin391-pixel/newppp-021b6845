@@ -288,6 +288,13 @@
       "when": 1797275441034,
       "tag": "0040_lesson_policy_lookup_speed",
       "breakpoints": true
+    },
+    {
+      "idx": 41,
+      "version": "7",
+      "when": 1797276041034,
+      "tag": "0041_site_news_inbox",
+      "breakpoints": true
     }
   ]
 }

@@ -254,6 +254,14 @@ every element's computed colours (`scripts/check-header-menus.mjs`), so a colour
 - A menu is added by putting its trigger and `MenuPanel` inside a `MenuGroup`; the menu keeps its
   own state and content (the panel draws it through a portal). Items are `[data-mp-item]` or
   `.rh-item`. Outside a group (the phone sheet, a page without one) a menu is a plain card.
+- **Inbox (the one exception, Dec 2026):** an envelope between the credits and the language
+  (on phones before the language). Its unread count is a red pill (`#e5484d`, white ring, «9+»
+  past nine), because the owner asked for red; the colour check skips `.uz-inbox-badge` only.
+  When something is waiting a small letter peeks out of the envelope. The inbox is not one of the
+  shared panel's menus: it opens a dark card of its own (`#111115`, 22px corners, white pill
+  buttons, Emith in a round blue portal for the welcome messages), under the envelope on wider
+  screens and across the screen on phones. Code: `NewsInbox.tsx`, `news-inbox.css`; news is
+  written in `/admin/news`.
 
 ## Conversation history
 

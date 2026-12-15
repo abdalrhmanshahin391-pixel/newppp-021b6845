@@ -4,7 +4,7 @@ import {
   FolderTree, Users, Smartphone, Ticket, Archive, BookOpen, Video, Package,
   ListPlus, BarChart3, GraduationCap, Palette, ShieldAlert, LifeBuoy, Info,
   UsersRound, Server, History, Star, Heart, Flag, Link2, Wrench, Rocket,
-  ListChecks, CalendarDays, Timer, Library, Bell, Gift, Megaphone, Tag, KeyRound,
+  ListChecks, CalendarDays, Timer, Library, Bell, Gift, Megaphone, Tag, KeyRound, Mail,
   type LucideIcon,
 } from "lucide-react";
 
@@ -13,7 +13,7 @@ export const ICONS: Record<string, LucideIcon> = {
   FolderTree, Users, Smartphone, Ticket, Archive, BookOpen, Video, Package,
   ListPlus, BarChart3, GraduationCap, Palette, ShieldAlert, LifeBuoy, Info,
   UsersRound, Server, History, Star, Heart, Flag, Link2, Wrench, Rocket,
-  ListChecks, CalendarDays, Timer, Library, Bell, Gift, Megaphone, Tag, KeyRound,
+  ListChecks, CalendarDays, Timer, Library, Bell, Gift, Megaphone, Tag, KeyRound, Mail,
 };
 
 
@@ -51,6 +51,7 @@ export const DEFAULT_LAYOUT: HubLayout = {
       labelAr: "الإعلانات والأسعار",
       tiles: [
         t("/admin/ritax-announcements", "Uzywa Announcements", "Megaphone"),
+        t("/admin/news", "News inbox", "Mail"),
         t("/admin/plans", "Uzywa Prices", "Ticket"),
         {
           id: "/admin/offers",

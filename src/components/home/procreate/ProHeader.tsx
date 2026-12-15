@@ -24,6 +24,7 @@ import { UzyraWordmark } from "@/components/brand/UzyraWordmark";
 import { BRAND_NAME } from "@/lib/brand";
 import { StartLearningLink } from "@/components/StartLearningLink";
 import { LanguageMenu } from "@/components/language/LanguageMenu";
+import { NewsInbox } from "@/components/header/NewsInbox";
 
 const MAIN_LINKS = [
   { to: "/games", en: "Games", ar: "الألعاب" },
@@ -32,7 +33,15 @@ const MAIN_LINKS = [
 ] as const;
 
 // Keep one disclosure open, including the dedicated language trigger on smaller screens.
-type OpenMenu = "resources" | "credits" | "account" | "language" | "language-phone" | null;
+type OpenMenu =
+  | "resources"
+  | "credits"
+  | "account"
+  | "language"
+  | "language-phone"
+  | "inbox"
+  | "inbox-phone"
+  | null;
 
 function isHere(pathname: string, to: string) {
   return pathname === to || pathname.startsWith(`${to}/`);
@@ -339,6 +348,10 @@ export function ProHeader({
                 open={menu === "credits"}
                 onOpenChange={(open) => setMenu(open ? "credits" : null)}
               />
+              <NewsInbox
+                open={menu === "inbox"}
+                onOpenChange={(open) => setMenu(open ? "inbox" : null)}
+              />
               <LanguageMenu
                 open={menu === "language"}
                 onOpenChange={(open) => setMenu(open ? "language" : null)}
@@ -363,6 +376,16 @@ export function ProHeader({
         <div className="rh-actions flex lg:hidden">
           {!user && !authLoading && (
             <StartLearningLink className="ub-cta">{startLearning}</StartLearningLink>
+          )}
+          {user && !authLoading && (
+            <NewsInbox
+              compact
+              open={menu === "inbox-phone"}
+              onOpenChange={(open) => {
+                setMenu(open ? "inbox-phone" : null);
+                if (open) setSheet(false);
+              }}
+            />
           )}
           {user && !authLoading && (
             <LanguageMenu
