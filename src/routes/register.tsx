@@ -8,13 +8,12 @@ export const Route = createFileRoute("/register")({
       { title: "Create your Uzywa account" },
       {
         name: "description",
-        content:
-          "Create a Uzywa account and turn your lectures into flashcards, summaries and quizzes.",
+        content: "Create a Uzywa account with Google or your email and start learning a language.",
       },
       { property: "og:title", content: "Create your Uzywa account" },
       {
         property: "og:description",
-        content: "Turn your lectures into flashcards, summaries and quizzes.",
+        content: "Learn a language by speaking every day.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
