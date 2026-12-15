@@ -1,6 +1,7 @@
 # Roadmap
 
-- [ ] Reconnect the existing approved Paddle account without replacing its catalog; verify checkout configuration and payment confirmation.
+- [x] Save and verify the existing approved Paddle live API key with a read-only catalog request (HTTP 200); preserve the existing catalog.
+- [ ] Complete existing Paddle checkout reconnection — blocked: needs live client token, webhook signing secret, and a supported secure payment-confirmation path; current confirmation requires an unavailable Cloud credential.
 
 - [x] Apply uploaded Uzywa plan prices, shared daily voice budgets, monthly request quotas and private usage storage
 - [x] Verify Uzywa plan values and access grants against the connected database (10 checks passed; 5 billing/voice regressions passed)
