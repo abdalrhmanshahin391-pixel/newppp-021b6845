@@ -58,8 +58,11 @@ export type PlanUsage = {
 };
 
 const PLANS_CACHE_TTL_MS = 60_000;
+// Only finished data is kept between requests. A request used to wait on another request's
+// unfinished fetch; on Cloudflare a fetch belongs to the request that started it, so when that
+// visitor left early (a hovered link that was never opened), everyone after them waited on a
+// fetch that would never finish.
 let cachedPlans: { at: number; data: PlanRow[] } | null = null;
-let inFlightPlans: Promise<PlanRow[]> | null = null;
 
 async function fetchPlans(): Promise<PlanRow[]> {
   const { url, publishableKey } = getSupabasePublicConfig();
@@ -73,27 +76,20 @@ async function fetchPlans(): Promise<PlanRow[]> {
   return ((data ?? []) as PlanRow[]).map((plan) => productCopyFields(plan, ["name", "tagline"]));
 }
 
-/** Public plan catalogue for the pricing page with in-memory edge caching for sub-millisecond SSR. */
+/** Public plan catalogue for the pricing page, kept in the server's memory for a minute. */
 export const listPlans = createServerFn({ method: "GET" }).handler(async () => {
   const now = Date.now();
   if (cachedPlans && now - cachedPlans.at < PLANS_CACHE_TTL_MS) {
     return cachedPlans.data;
   }
-  if (!inFlightPlans) {
-    inFlightPlans = fetchPlans()
-      .then((data) => {
-        cachedPlans = { at: Date.now(), data };
-        return data;
-      })
-      .catch((err) => {
-        if (cachedPlans) return cachedPlans.data;
-        throw err;
-      })
-      .finally(() => {
-        inFlightPlans = null;
-      });
+  try {
+    const data = await fetchPlans();
+    cachedPlans = { at: Date.now(), data };
+    return data;
+  } catch (err) {
+    if (cachedPlans) return cachedPlans.data;
+    throw err;
   }
-  return inFlightPlans;
 });
 
 /** The signed-in student's plan plus what they have used this month. */
