@@ -1,5 +1,7 @@
+import { SITE_NAME } from "./site";
+
 /** Public product name shown in the header, footer and home page. */
-export const BRAND_NAME = "Uzywa";
+export const BRAND_NAME = SITE_NAME;
 
 /** The assistant and the product share one identity in every experience. */
 export const ASSISTANT_NAME_AR = "يوزيوا";

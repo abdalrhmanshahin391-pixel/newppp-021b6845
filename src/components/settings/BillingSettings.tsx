@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
+import { Link } from "@tanstack/react-router";
 import { CreditCard, Download, ExternalLink, Loader2 } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import {
@@ -14,8 +15,12 @@ import {
 } from "@/lib/subscription.functions";
 import type { BillingChangeResult, BillingInvoice } from "@/lib/subscription-management";
 import { initializePaddle, onPaddleEvent } from "@/lib/paddle";
-import { settingsDate, settingsText as t, type SettingsLang } from "@/lib/settings";
-import { subscriptionLabel } from "@/lib/settings";
+import {
+  settingsDate,
+  settingsText as t,
+  subscriptionLabel,
+  type SettingsLang,
+} from "@/lib/settings";
 import {
   SettingsConfirm,
   SettingsFailure,
@@ -31,32 +36,32 @@ function feedback(result: BillingChangeResult, lang: SettingsLang) {
       ? result.renewalStopped
         ? t(
             lang,
-            "Your card was removed and auto-renewal has stopped.",
-            "تمت إزالة البطاقة وإيقاف التجديد التلقائي.",
+            "Your card was removed and your subscription is cancelled. You keep access until the end of the billing period.",
+            "انحذفت البطاقة وانلغى اشتراكك. بتضل عندك الخدمة لنهاية فترة الاشتراك.",
           )
-        : t(lang, "Your saved card was removed.", "تمت إزالة البطاقة المحفوظة.")
+        : t(lang, "Your saved card was removed.", "انحذفت البطاقة المحفوظة.")
       : t(
           lang,
-          "Auto-renewal has stopped. Your current access continues until the end of the billing period.",
-          "تم إيقاف التجديد التلقائي. وصولك الحالي مستمر حتى نهاية فترة الاشتراك.",
+          "Your subscription is cancelled. You keep access until the end of the billing period, and you won’t be charged again.",
+          "انلغى اشتراكك. بتضل عندك الخدمة لنهاية فترة الاشتراك، وما رح ننخصم منك مرة ثانية.",
         );
   if (result.cardRemoved)
     return t(
       lang,
-      "Paddle removed the card, but the account display could not be updated. Refresh the details before trying again.",
-      "أزال Paddle البطاقة، لكن تعذّر تحديث عرض الحساب. حدّث المعلومات قبل المحاولة مجددًا.",
+      "The card was removed, but this page couldn’t update yet. Refresh the details before trying again.",
+      "انحذفت البطاقة، بس الصفحة ما تحدّثت لسا. حدّث المعلومات قبل ما تجرب مرة ثانية.",
     );
   if (result.renewalStopped)
     return result.code === "card_failed"
       ? t(
           lang,
-          "Auto-renewal stopped, but Paddle could not remove the saved card. You can retry removing it.",
-          "تم إيقاف التجديد، لكن تعذّرت إزالة البطاقة من Paddle. يمكنك إعادة محاولة إزالتها.",
+          "Your subscription is cancelled, but the saved card couldn’t be removed. You can try removing it again.",
+          "انلغى اشتراكك، بس ما قدرنا نحذف البطاقة المحفوظة. جرّب تحذفها مرة ثانية.",
         )
       : t(
           lang,
-          "Paddle confirmed that renewal has stopped, but the account display is still pending an update. Refresh your details.",
-          "أكّد Paddle إيقاف التجديد، لكن حالة الحساب لم تتحدّث بعد. حدّث المعلومات.",
+          "Your subscription is cancelled, but this page hasn’t updated yet. Refresh the details.",
+          "انلغى اشتراكك، بس الصفحة ما تحدّثت لسا. حدّث المعلومات.",
         );
   if (result.code === "sync_pending")
     return t(
@@ -66,8 +71,8 @@ function feedback(result: BillingChangeResult, lang: SettingsLang) {
     );
   return t(
     lang,
-    "Paddle did not confirm the change. Please try again or open the payment portal.",
-    "لم يؤكّد Paddle تنفيذ التغيير. جرّب مرة ثانية أو افتح بوابة الدفع.",
+    "We could not confirm the change. Please try again, or contact support if it keeps happening.",
+    "ما قدرنا نأكد التغيير. جرّب مرة ثانية، أو تواصل مع الدعم إذا تكرّر.",
   );
 }
 function invoiceAmount(invoice: BillingInvoice, lang: SettingsLang) {
@@ -142,8 +147,8 @@ export function BillingSettings({
         kind: "success",
         text: t(
           lang,
-          "Auto-renewal is back on. Your plan will renew on its usual date. It can take a minute to show here.",
-          "رجع التجديد التلقائي. خطتك رح تتجدد بموعدها المعتاد، وممكن ياخد دقيقة ليظهر هون.",
+          "Your subscription is back on and will renew on its usual date. It can take a minute to show here.",
+          "رجع اشتراكك وبيتجدد بموعده المعتاد. ممكن ياخد دقيقة ليظهر هون.",
         ),
       });
       await refresh();
@@ -152,8 +157,8 @@ export function BillingSettings({
         kind: "error",
         text: t(
           lang,
-          "Paddle did not confirm that renewal is back on. Please try again.",
-          "ما أكّد Paddle رجوع التجديد. جرّب مرة ثانية.",
+          "We couldn’t turn your subscription back on. Please try again.",
+          "ما قدرنا نرجّع اشتراكك. جرّب مرة ثانية.",
         ),
       });
     } finally {
@@ -175,8 +180,8 @@ export function BillingSettings({
             kind: "success",
             text: t(
               lang,
-              "Your card was updated. Future renewals will use the new card.",
-              "تم تحديث بطاقتك. التجديدات القادمة رح تنخصم من البطاقة الجديدة.",
+              "Your card was replaced. Future renewals will use the new card.",
+              "تغيّرت بطاقتك. التجديدات الجاية رح تنخصم من البطاقة الجديدة.",
             ),
           });
           void refresh();
@@ -288,8 +293,8 @@ export function BillingSettings({
         kind: "error",
         text: t(
           lang,
-          "The payment portal couldn’t be opened. Please try again.",
-          "تعذّر فتح بوابة الدفع. جرّب مرة ثانية.",
+          "Billing details couldn’t be opened. Please try again.",
+          "ما قدرنا نفتح بيانات الفوترة. جرّب مرة ثانية.",
         ),
       });
     } finally {
@@ -297,6 +302,8 @@ export function BillingSettings({
       setPortalBusy(false);
     }
   }
+  const active = !!sub && sub.status !== "canceled" && !!sub.paddle_subscription_id;
+  const hasBillingAccount = !!sub?.paddle_customer_id || !!invoices.data?.length;
   return (
     <>
       {message && <SettingsNotice kind={message.kind}>{message.text}</SettingsNotice>}
@@ -305,28 +312,63 @@ export function BillingSettings({
       ) : subscription.isPending ? (
         <SettingsLoading lang={lang} />
       ) : (
-        <SettingsRow
-          label={t(lang, "Subscription", "الاشتراك")}
-          hint={
-            end
-              ? sub?.status === "canceled" || sub?.status === "paused"
-                ? t(lang, `Billing period ends: ${end}`, `نهاية فترة الاشتراك: ${end}`)
-                : sub?.cancel_at_period_end
-                  ? t(lang, `Your access continues until ${end}.`, `وصولك مستمر حتى ${end}.`)
-                  : t(lang, `Next renewal: ${end}`, `التجديد القادم: ${end}`)
-              : undefined
-          }
+        <section
+          className="settings-billing-summary"
+          aria-label={t(lang, "Your subscription", "اشتراكك")}
         >
-          <span className="settings-tag">{subscriptionLabel(sub, lang)}</span>
-        </SettingsRow>
+          <div className="settings-billing-summary-top">
+            <div>
+              <span className="settings-hint">{t(lang, "Subscription", "الاشتراك")}</span>
+              <p className="settings-billing-summary-state">{subscriptionLabel(sub, lang)}</p>
+              {end && (
+                <p className="settings-hint">
+                  {sub?.status === "canceled" || sub?.status === "paused"
+                    ? t(lang, `Billing period ended: ${end}`, `انتهت فترة الاشتراك: ${end}`)
+                    : sub?.cancel_at_period_end
+                      ? t(
+                          lang,
+                          `You keep access until ${end}. You won’t be charged again.`,
+                          `الخدمة متاحة لك حتى ${end}، وما رح ننخصم منك مرة ثانية.`,
+                        )
+                      : t(lang, `Renews on ${end}`, `بيتجدد بتاريخ ${end}`)}
+                </p>
+              )}
+            </div>
+          </div>
+          <div className="settings-plan-actions">
+            <Link to="/pricing" className="settings-button settings-button-secondary">
+              {active ? t(lang, "Change plan", "غيّر الخطة") : t(lang, "See plans", "شوف الخطط")}
+            </Link>
+            {active && !sub?.cancel_at_period_end && (
+              <button
+                type="button"
+                className="settings-button settings-button-quiet settings-danger-text"
+                disabled={locked}
+                onClick={() => setConfirm("cancel")}
+              >
+                {t(lang, "Cancel subscription", "إلغاء الاشتراك")}
+              </button>
+            )}
+            {active && sub?.cancel_at_period_end && (
+              <button
+                type="button"
+                className="settings-button settings-button-primary"
+                disabled={locked}
+                onClick={() => void resume()}
+              >
+                {t(lang, "Resume subscription", "رجّع الاشتراك")}
+              </button>
+            )}
+          </div>
+        </section>
       )}
-      {sub && sub.status !== "canceled" && sub.paddle_subscription_id && (
+      {active && (
         <SettingsRow
-          label={t(lang, "Card for your plan", "بطاقة خطتك")}
+          label={t(lang, "Card for your subscription", "بطاقة اشتراكك")}
           hint={t(
             lang,
-            "Replace the card Paddle charges for renewals. Visa, Mastercard and other debit or credit cards are accepted.",
-            "غيّر البطاقة اللي بيخصم منها Paddle عند التجديد. بنقبل فيزا وماستركارد وبطاقات الخصم والائتمان.",
+            "The card we charge when your plan renews. Visa, Mastercard and other debit or credit cards are accepted.",
+            "البطاقة اللي بنخصم منها لما تتجدد خطتك. بنقبل فيزا وماستركارد وبطاقات الخصم والائتمان.",
           )}
         >
           <button
@@ -342,16 +384,16 @@ export function BillingSettings({
             )}
             {cardBusy
               ? t(lang, "Opening…", "جاري الفتح…")
-              : t(lang, "Update card", "تحديث البطاقة")}
+              : t(lang, "Replace card", "تغيير البطاقة")}
           </button>
         </SettingsRow>
       )}
       <SettingsRow
-        label={t(lang, "Saved payment methods", "وسائل الدفع المحفوظة")}
+        label={t(lang, "Saved cards", "البطاقات المحفوظة")}
         hint={t(
           lang,
-          "Cards saved for future purchases. Your subscription may have a separate payment method in Paddle.",
-          "بطاقات محفوظة للمشتريات القادمة. قد تكون وسيلة دفع الاشتراك منفصلة داخل Paddle.",
+          "Cards saved on your account. Removing a card also cancels any subscription paid with it.",
+          "البطاقات المحفوظة على حسابك. حذف البطاقة بيلغي كمان أي اشتراك مدفوع فيها.",
         )}
       >
         {cards.isError ? (
@@ -382,7 +424,7 @@ export function BillingSettings({
                   type="button"
                   className="settings-button settings-button-quiet"
                   onClick={() => setConfirm(card)}
-                  disabled={busy || portalBusy || subscription.isPending || subscription.isError}
+                  disabled={locked || subscription.isPending || subscription.isError}
                 >
                   {t(lang, "Remove", "إزالة")}
                 </button>
@@ -391,11 +433,7 @@ export function BillingSettings({
           </ul>
         ) : (
           <p className="settings-hint">
-            {t(
-              lang,
-              "No cards saved for future purchases. You can manage subscription payment details in the portal.",
-              "لا توجد بطاقات محفوظة للمشتريات القادمة. يمكنك إدارة وسيلة دفع اشتراكك من بوابة الدفع.",
-            )}
+            {t(lang, "No cards saved on your account.", "ما في بطاقات محفوظة على حسابك.")}
           </p>
         )}
       </SettingsRow>
@@ -403,8 +441,8 @@ export function BillingSettings({
         label={t(lang, "Invoices", "الفواتير")}
         hint={t(
           lang,
-          "Every payment with a PDF invoice from Paddle, our Merchant of Record.",
-          "كل دفعة مع فاتورة PDF من Paddle، البائع المسجّل لطلباتنا.",
+          "Every payment, with a PDF invoice you can download.",
+          "كل دفعة، مع فاتورة PDF بتقدر تنزّلها.",
         )}
       >
         {invoices.isError ? (
@@ -459,79 +497,38 @@ export function BillingSettings({
           <p className="settings-hint">{t(lang, "No payments yet.", "ما في دفعات لسا.")}</p>
         )}
       </SettingsRow>
-      <SettingsRow
-        label={t(lang, "Paddle billing portal", "بوابة الدفع من Paddle")}
-        hint={t(
-          lang,
-          "Change billing address or tax details, and see every receipt in Paddle’s secure portal.",
-          "غيّر عنوان الفوترة أو بيانات الضريبة، وشوف كل الإيصالات من بوابة Paddle الآمنة.",
-        )}
-      >
-        <button
-          type="button"
-          className="settings-button settings-button-secondary"
-          disabled={locked}
-          onClick={() => void portal()}
-        >
-          {portalBusy ? (
-            <Loader2 size={16} className="settings-spinner" aria-hidden="true" />
-          ) : (
-            <ExternalLink size={16} aria-hidden="true" />
-          )}
-          {portalBusy
-            ? t(lang, "Opening…", "جاري الفتح…")
-            : t(lang, "Open payment portal", "فتح بوابة الدفع")}
-        </button>
-      </SettingsRow>
-      {sub && sub.status !== "canceled" && !sub.cancel_at_period_end && (
+      {hasBillingAccount && (
         <SettingsRow
-          label={t(lang, "Automatic renewal", "التجديد التلقائي")}
+          label={t(lang, "Billing address & tax details", "عنوان الفوترة وبيانات الضريبة")}
           hint={t(
             lang,
-            "Stopping renewal keeps your access until the current billing period ends.",
-            "إيقاف التجديد يُبقي وصولك حتى نهاية فترة الاشتراك الحالية.",
+            "The name, address and tax number printed on your invoices.",
+            "الاسم والعنوان والرقم الضريبي اللي بيطلعوا على فواتيرك.",
           )}
         >
           <button
             type="button"
-            className="settings-button settings-button-quiet settings-danger-text"
-            disabled={busy || portalBusy}
-            onClick={() => setConfirm("cancel")}
-          >
-            {t(lang, "Stop auto-renewal", "إيقاف التجديد التلقائي")}
-          </button>
-        </SettingsRow>
-      )}
-      {sub && sub.status !== "canceled" && sub.cancel_at_period_end && (
-        <SettingsRow
-          label={t(lang, "Automatic renewal", "التجديد التلقائي")}
-          hint={
-            end
-              ? t(
-                  lang,
-                  `Renewal is off. Turn it back on to keep your plan after ${end}.`,
-                  `التجديد موقوف. رجّعه لتحافظ على خطتك بعد ${end}.`,
-                )
-              : t(lang, "Renewal is off.", "التجديد موقوف.")
-          }
-        >
-          <button
-            type="button"
-            className="settings-button settings-button-primary"
+            className="settings-button settings-button-secondary"
             disabled={locked}
-            onClick={() => void resume()}
+            onClick={() => void portal()}
           >
-            {t(lang, "Resume auto-renewal", "رجّع التجديد التلقائي")}
+            {portalBusy ? (
+              <Loader2 size={16} className="settings-spinner" aria-hidden="true" />
+            ) : (
+              <ExternalLink size={16} aria-hidden="true" />
+            )}
+            {portalBusy
+              ? t(lang, "Opening…", "جاري الفتح…")
+              : t(lang, "Edit billing details", "تعديل بيانات الفوترة")}
           </button>
         </SettingsRow>
       )}
       <div className="settings-actions">
         <span className="settings-hint">
-          {t(
-            lang,
-            "Payments are processed by Paddle.com, the Merchant of Record for all our orders.",
-            "المدفوعات بتتم عبر Paddle.com، البائع المسجّل لكل طلباتنا.",
-          )}
+          {t(lang, "Questions about a payment?", "عندك سؤال عن دفعة؟")}{" "}
+          <Link to="/contact" className="settings-text-link">
+            {t(lang, "Contact support", "تواصل مع الدعم")}
+          </Link>
         </span>
         <button
           type="button"
@@ -547,12 +544,12 @@ export function BillingSettings({
         onClose={() => setConfirm(null)}
         title={
           confirm === "cancel"
-            ? t(lang, "Stop automatic renewal?", "إيقاف التجديد التلقائي؟")
-            : t(lang, "Remove this saved card?", "إزالة هذه البطاقة المحفوظة؟")
+            ? t(lang, "Cancel your subscription?", "إلغاء اشتراكك؟")
+            : t(lang, "Remove this saved card?", "حذف هذه البطاقة المحفوظة؟")
         }
         confirmLabel={
           confirm === "cancel"
-            ? t(lang, "Stop renewal", "إيقاف التجديد")
+            ? t(lang, "Yes, cancel subscription", "أيوا، ألغِ الاشتراك")
             : t(lang, "Remove card", "إزالة البطاقة")
         }
         lang={lang}
@@ -568,23 +565,23 @@ export function BillingSettings({
           {confirm === "cancel"
             ? t(
                 lang,
-                "Your subscription won’t renew after its current billing period.",
-                "لن يتجدد اشتراكك بعد نهاية فترة الفوترة الحالية.",
+                "You won’t be charged again. You can turn it back on any time before the period ends.",
+                "ما رح ننخصم منك مرة ثانية، وبتقدر ترجّعه أي وقت قبل ما تخلص الفترة.",
               )
-            : sub && sub.status !== "canceled"
+            : active
               ? t(
                   lang,
-                  "Removing a saved card also stops automatic renewal of your subscription.",
-                  "إزالة البطاقة المحفوظة توقف أيضًا التجديد التلقائي لاشتراكك.",
+                  "Removing this card also cancels your subscription at the end of the billing period.",
+                  "حذف البطاقة بيلغي كمان اشتراكك بنهاية فترة الاشتراك.",
                 )
               : t(
                   lang,
-                  "This card will no longer be saved for future purchases.",
-                  "لن تبقى هذه البطاقة محفوظة للمشتريات القادمة.",
+                  "This card will no longer be saved on your account.",
+                  "هاي البطاقة ما رح تضل محفوظة على حسابك.",
                 )}
         </p>
-        {end && (
-          <p>{t(lang, `Your access continues until ${end}.`, `وصولك الحالي مستمر حتى ${end}.`)}</p>
+        {end && active && (
+          <p>{t(lang, `You keep access until ${end}.`, `الخدمة متاحة لك حتى ${end}.`)}</p>
         )}
       </SettingsConfirm>
     </>

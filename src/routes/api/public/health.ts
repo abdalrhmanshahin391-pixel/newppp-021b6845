@@ -15,7 +15,7 @@ export const Route = createFileRoute("/api/public/health")({
         return Response.json(
           {
             ok: backendConnected,
-            service: "ritajet",
+            service: "uzywa",
             backend: "lovable-cloud",
             voiceQuotaProtocol: 1,
             projectId: LOVABLE_CLOUD_PROJECT_ID,

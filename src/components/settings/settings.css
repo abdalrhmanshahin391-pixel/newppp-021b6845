@@ -110,17 +110,6 @@
   height: 1px;
   background: var(--pp-line, #dcdce5);
 }
-.settings-shared-link {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 44px;
-  margin-top: 24px;
-  padding: 16px 12px 8px;
-  border-top: 1px solid var(--pp-line, #dcdce5);
-  color: var(--pp-muted, #6a697c);
-  font-size: 14px;
-}
 .settings-search-empty {
   padding: 16px 12px;
   color: var(--pp-muted, #6a697c);
@@ -360,7 +349,8 @@
     transform: rotate(360deg);
   }
 }
-.settings-plan-card {
+.settings-plan-card,
+.settings-billing-summary {
   display: grid;
   gap: 20px;
   margin: 8px 0 12px;
@@ -369,11 +359,18 @@
   border-radius: 16px;
   background: linear-gradient(180deg, var(--pp-grey, #f4f4f8) 0%, #fff 70%);
 }
-.settings-plan-card-top {
+.settings-plan-card-top,
+.settings-billing-summary-top {
   display: flex;
   justify-content: space-between;
   align-items: start;
   gap: 16px;
+}
+.settings-billing-summary-state {
+  margin: 4px 0 2px;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--pp-ink, #121117);
 }
 .settings-plan-card h3 {
   margin-top: 4px;
@@ -482,6 +479,7 @@
   color: #8a4b00;
 }
 @media (max-width: 559px) {
+  .settings-billing-summary,
   .settings-plan-card {
     padding: 18px;
   }
@@ -599,7 +597,6 @@
 }
 @media (hover: hover) and (pointer: fine) {
   .settings-nav-link:hover,
-  .settings-shared-link:hover,
   .settings-button-secondary:hover,
   .settings-button-quiet:hover,
   .settings-icon-button:hover {
@@ -643,11 +640,6 @@
   }
   .settings-section-links[data-searching] {
     display: grid;
-  }
-  .settings-shared-link {
-    margin-top: 12px;
-    padding-top: 8px;
-    border: 0;
   }
   .settings-content {
     border: 0;

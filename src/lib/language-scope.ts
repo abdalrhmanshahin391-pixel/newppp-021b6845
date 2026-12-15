@@ -13,13 +13,26 @@ export const LANGUAGE_CHANGED_EVENT = "rita-language-changed";
 
 // Last language on this device (not a `rita_` key, so it is never mirrored to the account).
 // It makes the first paint use the right space before the account has loaded.
-const CACHE_KEY = "ritajet_active_language";
-const LEGACY_CACHE_KEY = "ritajet_legacy_language";
+const CACHE_KEY = "uzywa_active_language";
+const LEGACY_CACHE_KEY = "uzywa_legacy_language";
+/** Keys used before the rename; read once and moved, so the first paint keeps its language. */
+const OLD_KEYS: Record<string, string> = {
+  [CACHE_KEY]: "ritajet_active_language",
+  [LEGACY_CACHE_KEY]: "ritajet_legacy_language",
+};
 
 function readCache(key: string): string | null {
   if (typeof window === "undefined") return null;
   try {
-    return window.localStorage.getItem(key);
+    const value = window.localStorage.getItem(key);
+    if (value !== null) return value;
+    const oldKey = OLD_KEYS[key];
+    const old = oldKey ? window.localStorage.getItem(oldKey) : null;
+    if (oldKey && old !== null) {
+      window.localStorage.setItem(key, old);
+      window.localStorage.removeItem(oldKey);
+    }
+    return old;
   } catch {
     return null;
   }
