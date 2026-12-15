@@ -115,5 +115,5 @@ test("the device copy of a book's file is named by the book and the file", () =>
     a,
     "a new file, a new name",
   );
-  assert.equal(new URL(a, "https://ritajet.com").pathname, "/__uzyra-my-book/b1");
+  assert.equal(new URL(a, "https://example.com").pathname, "/__uzyra-my-book/b1");
 });

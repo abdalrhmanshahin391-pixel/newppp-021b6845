@@ -18,9 +18,9 @@ def test_rejects_expired_overlong_and_forged_rooms():
 
 
 def test_control_accepts_only_our_https_endpoint():
-    for origin in ["https://ritajet.com", "https://www.ritajet.com"]:
+    for origin in ["https://uzywa.com", "https://www.uzywa.com", "https://ritajet.com", "https://www.ritajet.com"]:
         assert control_url(origin+"/api/rita-v3/session/end")
-    for url in ["https://untrusted.lovable.app/api/rita-v3/session/end","https://unrelated.lovable.app/api/rita-v3/session/end","http://ritajet.com/api/rita-v3/session/end", "https://ritajet.com.attacker.test/api/rita-v3/session/end", "https://ritajet.com/other", "https://user:password@ritajet.com/api/rita-v3/session/end", "https://ritajet.com:8080/api/rita-v3/session/end", "https://ritajet.com/api/rita-v3/session/end?redirect=1"]:
+    for url in ["https://untrusted.lovable.app/api/rita-v3/session/end","https://unrelated.lovable.app/api/rita-v3/session/end","http://ritajet.com/api/rita-v3/session/end", "https://ritajet.com.attacker.test/api/rita-v3/session/end", "https://uzywa.com.attacker.test/api/rita-v3/session/end", "http://uzywa.com/api/rita-v3/session/end", "https://ritajet.com/other", "https://user:password@ritajet.com/api/rita-v3/session/end", "https://ritajet.com:8080/api/rita-v3/session/end", "https://ritajet.com/api/rita-v3/session/end?redirect=1"]:
         with pytest.raises(ValueError):
             control_url(url)
 

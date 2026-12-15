@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "@tanstack/react-router";
 import { ArrowRight, ClipboardPaste, KeyRound } from "lucide-react";
+import { SITE_DOMAIN } from "@/lib/site";
 
 /** The invite code inside whatever was pasted: `7f3a9c2b1d` or `https://…/join/7f3a9c2b1d?x`. */
 export function codeFrom(raw: string): string | null {
@@ -112,7 +113,7 @@ export function JoinBar() {
         {error ?? (
           <>
             A code like <code>7f3a9c2b1d</code> or a link like{" "}
-            <code>ritajet.com/join/7f3a9c2b1d</code>
+            <code>{SITE_DOMAIN}/join/7f3a9c2b1d</code>
           </>
         )}
       </p>

@@ -1,6 +1,6 @@
 /**
  * Legal documents shipped with the app: Terms of Service, Refund Policy and Privacy Policy for
- * Uzywa (ritajet.com), written from scratch for the language-learning product.
+ * the site named in ./site.ts, written from scratch for the language-learning product.
  *
  * They are written for a Paddle (Merchant of Record) website review: a named seller, a clear
  * description of the digital product, prices in USD, delivery, the Paddle reseller wording,
@@ -11,13 +11,11 @@
  * with "- " is a list item; every other line is a paragraph. Keep that shape when editing.
  */
 
-import { SUPPORT_EMAIL } from "./support-contact";
+import { SITE_DOMAIN, SITE_NAME, SUPPORT_EMAIL } from "./site.ts";
 
-export { SUPPORT_EMAIL };
+export { SITE_DOMAIN, SITE_NAME, SUPPORT_EMAIL };
 export const SELLER_NAME = "Abdlarhman Omar Ahmad Shaheen";
 export const SELLER_CITY = "Amman, Jordan";
-export const SITE_NAME = "Uzywa";
-export const SITE_DOMAIN = "ritajet.com";
 export const SUPPORT_REPLY = "within 2 business days";
 /** Days after a first payment in which we refund in full, no reason needed. */
 export const REFUND_DAYS = 14;
@@ -45,6 +43,7 @@ ${SITE_NAME} is an online language-learning service, delivered in your web brows
 - A book reader and book study tools that explain pages and passages from the books in our library.
 - Emith, a written AI assistant that answers your questions about grammar, words and texts.
 - Word lists, flashcards and review tools that track your progress.
+- Study tools that turn notes, lectures and PDFs you upload into flashcards, short summaries and practice questions.
 ${SITE_NAME} is a learning aid. It is not a school or university and does not award recognised certificates, credits or exam results.
 
 4. Your account
@@ -69,7 +68,7 @@ Before you pay, the checkout asks you to agree to these Terms and our Refund Pol
 
 7. Subscriptions, automatic renewal and cancellation
 Paid plans are subscriptions that renew automatically every month, on the same day of the month you first paid, at the price shown at checkout, until you cancel. Paddle charges the card you used, or the card you later save, at each renewal.
-You can cancel at any time in Settings, in the Billing & invoices section, by choosing "Stop auto-renewal", or by emailing ${SUPPORT_EMAIL}. You do not need to give a reason and there is no cancellation fee.
+You can cancel at any time in Settings, in the Billing & invoices section, by choosing "Cancel subscription", or by emailing ${SUPPORT_EMAIL}. You do not need to give a reason and there is no cancellation fee.
 When you cancel, no further payments are taken and you keep your plan until the end of the month you already paid for. After that your account moves to the free plan; your account and saved progress stay.
 If a renewal payment fails, Paddle may retry it. If it still fails, your plan can be paused or ended and your account moves to the free plan.
 We may change the price of a plan for future months. If we do, we will email you at least 30 days before the new price applies to you, and you can cancel before then.
@@ -141,7 +140,7 @@ Your first payment for any paid plan is covered by a ${REFUND_DAYS}-day money-ba
 
 4. Monthly renewals
 Each later monthly payment starts a new month of your plan. If a renewal charged you after you meant to stop, email us within ${REFUND_DAYS} days of that renewal and we will refund it and cancel the plan, as long as you have not used the plan's call minutes or Emith requests since the renewal.
-To avoid future renewals, stop auto-renewal in Settings, in the Billing & invoices section, at any time before the renewal date. You keep your plan until the end of the month you already paid for.
+To avoid future renewals, choose "Cancel subscription" in Settings, in the Billing & invoices section, at any time before the renewal date. You keep your plan until the end of the month you already paid for.
 
 5. Emith top-ups
 An Emith top-up can be refunded in full within ${REFUND_DAYS} days of purchase if none of its requests have been used. A top-up that has been partly used can be refunded for the unused requests.
@@ -186,7 +185,7 @@ This policy explains how ${SELLER_NAME}, of ${SELLER_CITY}, who operates ${SITE_
 We do not sell your personal data and we do not use it for advertising.
 
 4. AI processing
-To run practice calls, Emith and the book tools, the text you type, the speech you say in calls and the pages you ask about are sent to the AI providers we use to turn speech into text, write replies and turn replies into speech. They process this data to answer your request and return the result to us. Please do not share sensitive personal information, such as health or financial details, in calls or questions.
+To run practice calls, Emith, the book tools and the study tools, the text you type, the speech you say in calls, the pages you ask about and the notes or files you upload to study from are sent to the AI providers we use to turn speech into text, write replies and turn replies into speech. They process this data to answer your request and return the result to us. Please do not share sensitive personal information, such as health or financial details, in calls or questions.
 
 5. Who we share data with
 We share personal data only with service providers that help us run ${SITE_NAME}, under contracts that require them to protect it:

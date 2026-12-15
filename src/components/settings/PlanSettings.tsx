@@ -154,8 +154,8 @@ export function PlanSettings({
             !free && !lifetime && !ended && !sub?.cancel_at_period_end && renewal
               ? t(
                   lang,
-                  `Paddle charges ${price} on this date unless you stop renewal.`,
-                  `Paddle بيخصم ${price} بهاد التاريخ إلا إذا أوقفت التجديد.`,
+                  `We charge ${price} to your card on this date unless you cancel before then.`,
+                  `بنخصم ${price} من بطاقتك بهاد التاريخ، إلا إذا ألغيت الاشتراك قبلها.`,
                 )
               : undefined
           }
@@ -194,15 +194,15 @@ export function PlanSettings({
         </SettingsRow>
       )}
       <SettingsRow
-        label={t(lang, "Payment & renewal", "الدفع والتجديد")}
+        label={t(lang, "Manage subscription", "إدارة الاشتراك")}
         hint={t(
           lang,
-          "Card, automatic renewal and invoices. Payments are processed by Paddle, our Merchant of Record.",
-          "البطاقة والتجديد التلقائي والفواتير. الدفع بيتم عبر Paddle، البائع المسجّل للطلبات.",
+          "Change or remove your card, cancel or resume your subscription, and download invoices.",
+          "غيّر بطاقتك أو احذفها، ألغِ اشتراكك أو رجّعه، ونزّل فواتيرك.",
         )}
       >
         <Link to="/settings" search={{ section: "billing" }} className="settings-text-link">
-          {t(lang, "Open billing", "فتح الدفع والفواتير")}
+          {t(lang, "Manage billing", "إدارة الدفع والفواتير")}
         </Link>
       </SettingsRow>
     </>

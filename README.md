@@ -4,7 +4,7 @@ This is an old project I built can you rebuild it to me
 
 This project was built with [Lovable](https://lovable.dev).
 
-**Live app**: https://ritajet.com
+**Live app**: https://uzywa.com
 
 ## Build with Lovable
 

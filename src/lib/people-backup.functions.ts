@@ -28,8 +28,12 @@ export const IMPORTABLE_TABLES = [
   "payment_events",
 ] as const;
 
+/** Archive format written today; files exported before the rename used the older name. */
+export const PEOPLE_BACKUP_FORMAT = "uzywa.people";
+export const PEOPLE_BACKUP_FORMATS: readonly string[] = [PEOPLE_BACKUP_FORMAT, "ritajet.people"];
+
 export type PeopleBackup = {
-  format: "ritajet.people";
+  format: string;
   version: 1;
   exported_at: string;
   accounts: Array<{
@@ -118,7 +122,7 @@ export const exportPeopleBackup = createServerFn({ method: "POST" })
     });
 
     return {
-      format: "ritajet.people",
+      format: PEOPLE_BACKUP_FORMAT,
       version: 1,
       exported_at: new Date().toISOString(),
       accounts,
