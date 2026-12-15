@@ -1,4 +1,4 @@
-import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
@@ -39,6 +39,7 @@ import {
   type AdminPlan,
   type ManualPlanGrant,
   type PaddlePlanInspection,
+  type SyncResult,
 } from "@/lib/plans-admin.functions";
 import { OfferRibbon, discountPercent, offerLive } from "@/components/pricing/offer";
 
@@ -140,39 +141,32 @@ function AdminPlansPage() {
   const [grantReason, setGrantReason] = useState("");
   const [grantOverride, setGrantOverride] = useState(true);
   const editorRef = useRef<HTMLDivElement | null>(null);
-  const autoReconciled = useRef(false);
 
   useEffect(() => {
     if (!loading && !isAdmin) guardRedirect(navigate);
   }, [loading, isAdmin, navigate]);
 
-  // Automatically reconcile all plans on mount so Paddle always matches 3-Month & Yearly intervals
-  useEffect(() => {
-    if (!isAdmin || autoReconciled.current) return;
-    autoReconciled.current = true;
-    void (async () => {
-      try {
-        const res = (await reconcileAll({})) as {
-          ok: boolean;
-          env: string;
-          results: Array<{ slug: string; name: string; sync: any }>;
-        };
-        const migratedCount = res?.results?.reduce(
-          (acc, r) => acc + (r.sync?.done?.length ?? 0),
-          0,
-        );
-        if (migratedCount > 0) {
-          toast.success(
-            `Paddle catalog auto-synchronized with 3-Month and Yearly cycles (${migratedCount} prices updated/migrated)`,
-          );
-          await qc.invalidateQueries({ queryKey: ["admin-plans"] });
-          await qc.invalidateQueries({ queryKey: ["admin-paddle-inspect"] });
-        }
-      } catch {
-        // quiet background attempt
-      }
-    })();
-  }, [isAdmin, reconcileAll, qc]);
+  // Sends the plans on the pricing page (and the Emith top-ups) to Paddle. Only on a press: opening
+  // this page never changes the Paddle catalog, and hidden plans are never touched.
+  async function sendAllToPaddle() {
+    setBusy(true);
+    try {
+      const res = (await reconcileAll({})) as {
+        ok: boolean;
+        env: string;
+        results: Array<{ slug: string; name: string; sync: SyncResult }>;
+      };
+      const failed = res.results.flatMap((r) => r.sync.failed.map((f) => `${r.name}: ${f.reason}`));
+      if (failed.length > 0) toast.error(`Paddle (${res.env}): ${failed.join("; ")}`);
+      else toast.success(`Paddle (${res.env}) now has every plan on the pricing page and the top-ups.`);
+      await qc.invalidateQueries({ queryKey: ["admin-plans"] });
+      await qc.invalidateQueries({ queryKey: ["admin-paddle-inspect"] });
+    } catch (e: any) {
+      toast.error(e?.message || "Could not reach Paddle");
+    } finally {
+      setBusy(false);
+    }
+  }
 
   const { data } = useQuery({
     queryKey: ["admin-plans"],
@@ -374,27 +368,28 @@ function AdminPlansPage() {
           </button>
         </header>
 
-        {/* Prominent Paddle Sync Center Banner */}
+        {/* Send the pricing page's plans to Paddle, only when pressed */}
         <div className="mt-6 flex flex-col items-start justify-between gap-4 rounded-2xl border-2 border-[#4a82f3]/40 bg-[#f4f4f8] p-4 sm:flex-row sm:items-center shadow-sm">
           <div className="flex items-center gap-3">
             <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[#4a82f3] text-white">
               <Zap size={20} />
             </span>
             <div>
-              <p className="text-sm font-black text-[#121117]">
-                Dedicated Paddle Catalog Sync Center
-              </p>
+              <p className="text-sm font-black text-[#121117]">Paddle catalog</p>
               <p className="text-xs font-semibold text-[#4b4a5c]">
-                Looking for the global 1-click sync button or need to migrate 1-month prices to 3-month subscriptions across all plans?
+                Sends every plan shown on the pricing page, and the Emith top-ups, to Paddle with its
+                monthly price. Hidden plans are left as they are.
               </p>
             </div>
           </div>
-          <Link
-            to="/admin/paddle-sync"
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#121117] px-5 py-2.5 text-xs font-black text-white shadow transition-all hover:bg-black hover:shadow-md active:scale-95"
+          <button
+            type="button"
+            disabled={busy}
+            onClick={() => void sendAllToPaddle()}
+            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#121117] px-5 py-2.5 text-xs font-black text-white shadow transition-all hover:bg-black hover:shadow-md active:scale-95 disabled:opacity-60"
           >
-            Open Paddle Sync Center <ArrowRight size={14} />
-          </Link>
+            Send plans to Paddle <ArrowRight size={14} />
+          </button>
         </div>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-[19rem_minmax(0,1fr)]">
