@@ -1,6 +1,7 @@
 # Roadmap
 
 - [x] Save and verify the existing approved Paddle live API key with a read-only catalog request (HTTP 200); preserve the existing catalog.
+- [x] Reconnect existing Paddle API calls directly to the matching provider environment; verify the updated transport against the live catalog (HTTP 200), reject unsigned notifications (HTTP 400), and pass 25 focused billing/transport tests.
 - [ ] Complete existing Paddle checkout reconnection — blocked: needs live client token, webhook signing secret, and a supported secure payment-confirmation path; current confirmation requires an unavailable Cloud credential.
 
 - [x] Apply uploaded Uzywa plan prices, shared daily voice budgets, monthly request quotas and private usage storage

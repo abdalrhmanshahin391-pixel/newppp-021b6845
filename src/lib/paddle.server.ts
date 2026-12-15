@@ -10,41 +10,42 @@ export { EventName };
 
 export type PaddleEnv = "sandbox" | "live";
 
-const GATEWAY_BASE_URL = "https://connector-gateway.lovable.dev/paddle";
+const PADDLE_API_BASE_URLS: Record<PaddleEnv, string> = {
+  sandbox: "https://sandbox-api.paddle.com",
+  live: "https://api.paddle.com",
+};
 
 export function getConnectionApiKey(env: PaddleEnv): string {
-  return env === "sandbox"
-    ? getEnv("PADDLE_SANDBOX_API_KEY")
-    : getEnv("PADDLE_LIVE_API_KEY");
+  return env === "sandbox" ? getEnv("PADDLE_SANDBOX_API_KEY") : getEnv("PADDLE_LIVE_API_KEY");
 }
 
 export function getPaddleClient(env: PaddleEnv): Paddle {
-  const connectionApiKey = getConnectionApiKey(env);
-  const lovableApiKey = getEnv("LOVABLE_API_KEY");
-  return new Paddle(connectionApiKey, {
-    environment: GATEWAY_BASE_URL as unknown as Environment,
-    customHeaders: {
-      "X-Connection-Api-Key": connectionApiKey,
-      "Lovable-API-Key": lovableApiKey,
-    },
+  return new Paddle(getConnectionApiKey(env), {
+    environment: env === "sandbox" ? Environment.sandbox : Environment.production,
   });
 }
 
+/** Compatibility name for existing callers; this account uses Paddle's own API, not a gateway. */
 export async function gatewayFetch(
   env: PaddleEnv,
   path: string,
   init?: RequestInit,
 ): Promise<Response> {
-  const connectionApiKey = getConnectionApiKey(env);
-  const lovableApiKey = getEnv("LOVABLE_API_KEY");
-  return fetch(`${GATEWAY_BASE_URL}${path}`, {
+  const baseUrl = PADDLE_API_BASE_URLS[env];
+  if (!baseUrl || !path.startsWith("/") || path.startsWith("//")) {
+    throw new Error("Invalid Paddle API request");
+  }
+  const url = new URL(path, baseUrl);
+  if (url.origin !== baseUrl) throw new Error("Invalid Paddle API request");
+  const headers = new Headers(init?.headers);
+  headers.set("Content-Type", "application/json");
+  headers.set("Authorization", `Bearer ${getConnectionApiKey(env)}`);
+  headers.delete("X-Connection-Api-Key");
+  headers.delete("Lovable-API-Key");
+  return fetch(url, {
     ...init,
-    headers: {
-      "Content-Type": "application/json",
-      "X-Connection-Api-Key": connectionApiKey,
-      "Lovable-API-Key": lovableApiKey,
-      ...init?.headers,
-    },
+    headers,
+    redirect: "error",
   });
 }
 
