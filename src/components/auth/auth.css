@@ -139,7 +139,8 @@
 /* On a form she stands on the card's top edge, in front of it */
 .ua-emith--form {
   z-index: 2;
-  width: 116px;
+  /* Taller screens (iPads standing up) have room for a bigger Emith over the card. */
+  width: clamp(116px, 13vh, 156px);
   margin-bottom: -20px;
   animation: ua-up 600ms var(--ua-out) backwards;
 }
