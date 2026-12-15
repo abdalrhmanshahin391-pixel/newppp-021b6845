@@ -27,6 +27,7 @@ const PUBLIC = new Map([
   ["pricing", "prices"],
   ["offers", "offers (buying needs an account)"],
   ["privacy-policy", "legal"],
+  ["contact", "legal: support and seller details Paddle reviews"],
   ["refund-policy", "legal"],
   ["terms", "legal"],
   ["login", "sign in"],

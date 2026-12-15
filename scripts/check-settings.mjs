@@ -393,7 +393,7 @@ try {
     reducedMotion: "reduce",
   });
   await long.goto(origin + "/settings?section=plan&scenario=long&lang=ar");
-  await long.locator(".settings-plan-summary").waitFor();
+  await long.locator(".settings-plan-card").waitFor();
   assert.equal(
     await long.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
     false,
