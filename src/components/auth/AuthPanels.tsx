@@ -26,7 +26,6 @@ import {
 import { useAuthCopy, type AuthCopy } from "@/components/auth/auth-copy";
 
 import { closeAuth, setAuthMode } from "@/lib/auth-dialog";
-import { useEmithMood } from "./emith-mood";
 import { notifyActualSignIn } from "@/lib/actual-signin";
 
 /* ── shared bits ────────────────────────────────────────────────────────── */
@@ -268,7 +267,6 @@ export function SignInPanel({ next }: { next?: string }) {
   } | null>(null);
 
   const google = useGoogleSignIn(next, (message) => setError(message));
-  useEmithMood(blocked || error ? "think" : loading || google.busy ? "laptop" : "stand");
 
   useEffect(() => {
     const saved = loadRememberedLogin();
@@ -511,15 +509,6 @@ export function SignUpPanel({ next }: { next?: string }) {
     setProblem(null);
     setError(message);
   });
-  useEmithMood(
-    sentTo
-      ? "cheer"
-      : error || problem
-        ? "think"
-        : loading || google.busy
-          ? "laptop"
-          : (["idea", "teach", "stand"] as const)[step],
-  );
 
   // A new step puts the cursor in its first field, so typing carries straight on.
   const viewport = useRef<HTMLDivElement>(null);
@@ -879,7 +868,6 @@ export function ForgotPanel() {
   const [sent, setSent] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
-  useEmithMood(sent ? "cheer" : error ? "think" : loading ? "laptop" : "idea");
 
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();
@@ -977,9 +965,6 @@ export function ResetPanel({ onDone }: { onDone: () => void }) {
   const [error, setError] = useState<string | null>(null);
   const [done, setDone] = useState(false);
   const [loading, setLoading] = useState(false);
-  useEmithMood(
-    done ? "cheer" : error || (checked && !ready) ? "think" : loading ? "laptop" : "teach",
-  );
   // The short wait before the sign-in page is cancelled if the page closes first.
   const leaveTimer = useRef<number | undefined>(undefined);
   useEffect(() => () => window.clearTimeout(leaveTimer.current), []);

@@ -144,30 +144,23 @@ and summaries (a shared link asks the visitor to sign in first).
   `/start`, `/login`, `/register`, `/forgot-password` and `/reset-password`, never a second panel,
   card or window.
 - **Their look (Dec 2026, `AuthFrame` in `src/components/auth/AuthPage.tsx`, `auth.css`,
-  `AuthEmith.tsx`, `AuthEmithStage.tsx`):** a near-black page (`#0c0c10`) and the top bar as a dark
-  pill (Home on the welcome page, Back on the forms). Emith replaces the cube; never the backpack
-  pose («wave»), the owner's rule.
-  - **Welcome page** (the owner's pick, keep it): the call window's look. `SplashField` in white
-    marks ringing out on a loop from Emith's **round portal** (a deep blue disc, a hairline rim
-    with a slow light running round it, Emith arms up («cheer») from the waist, her arms and head
-    stepping out over the top), then the headline in white rising word by word, a white «Get
-    started →» pill, a dark «I already have an account» pill, the terms line. No «Welcome to Uzywa»
-    pill under her (removed at the owner's request).
-  - **Forms** (sign-in, sign-up, forgot and reset password): the home page's Emith card. Emith
-    large with no circle or frame, a soft blue light behind her, gently floating, and the home
-    card's blue dash vortex (`useDashVortex`, shared with `EmithShowcase`) turning round her, dimmed
-    behind the form card. Beside the card on laptops 1024+ wide and 700+ tall (up to 420px wide,
-    never taller than the screen allows), above it on phones and iPads standing up, never over
-    it. Her pose follows the page (`useEmithMood` in `emith-mood.ts`): «stand» on sign-in; «idea»,
-    «teach», «stand» through sign-up's three steps; «idea» on forgot, «teach» on reset; «listen»
-    (eyes shut, headphones) while a password field has the cursor, so she never peeks; «laptop»
-    while the server answers; «think» over a mistake; «cheer» when it's done. A tap plays her next
-    pose and throws the dashes out, as on the home page. Every form sits in one dark card (28px
-    corners, hairline, blue glow along the top): dark fields with a blue focus ring, a white pill
-    for the action with a spinner while it works, Google's own dark button, a blue progress line
-    for sign-up's three steps, problems as a dark red note.
+  `AuthEmith.tsx`):** the call window's look. A near-black page (`#0c0c10`), the top bar as a dark
+  pill (Home on the welcome page, Back on the forms), and `SplashField` in white marks behind
+  everything, dimmed behind the words.
+  - **Welcome page** (the owner's pick, keep it): the marks ringing out on a loop from Emith's
+    **round portal** (a deep blue disc, a hairline rim with a slow light running round it, Emith
+    arms up («cheer») from the waist, her arms and head stepping out over the top), then the
+    headline in white rising word by word, a white «Get started →» pill, a dark «I already have an
+    account» pill, the terms line. No «Welcome to Uzywa» pill under her (removed at the owner's
+    request). Never the backpack pose («wave»).
+  - **Forms** (sign-in, sign-up, forgot and reset password): the old card, dark now, at the
+    owner's request (big Emith on the forms was tried and dropped). One dark card (28px corners,
+    hairline, blue glow along the top) that starts with Uzywa's cube, the marks ringing out once
+    from the cube and then holding still. Dark fields with a blue focus ring, a white pill for the
+    action with a spinner while it works, Google's own dark button, a blue progress line for
+    sign-up's three steps, problems as a dark red note.
   - Checked by `scripts/check-auth-look.mjs` (every page at 390, 834, 1194 and 1280 wide in Arabic
-    and English: Emith's room, no backpack picture, plus each flow and her poses).
+    and English: black page, Emith or the cube in its room, no backpack picture, plus each flow).
 - **No profile step:** there is no «let's set up your profile» page after sign-up. A new account
   gets its name and username when it is made (the `handle_new_user` trigger); the rest is in
   Settings. Old links to `/welcome` go straight on to where they were heading.

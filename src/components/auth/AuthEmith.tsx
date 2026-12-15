@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type Ref } from "react";
-import type { EmithPose } from "./emith-mood";
+/** The home card's pictures of Emith used here (never the backpack one). */
+export type EmithPose = "cheer" | "think";
 
 const src = (pose: EmithPose) => `/media/home/emith/emith-${pose}.webp`;
 
@@ -42,15 +43,6 @@ export function AuthEmith({
       live = false;
     };
   }, [pose, shown]);
-
-  // Warm the forms' first poses once the page is idle, so sign-in and sign-up open with Emith ready.
-  useEffect(() => {
-    const id = window.setTimeout(() => {
-      void preload("stand");
-      void preload("idea");
-    }, 1200);
-    return () => window.clearTimeout(id);
-  }, []);
 
   const first = useRef(true);
   const lift = useRef<HTMLSpanElement>(null);

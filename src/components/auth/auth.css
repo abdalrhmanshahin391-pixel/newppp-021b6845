@@ -1,11 +1,10 @@
 /* ===========================================================================
    Welcome, sign in, sign up and reset (AuthFrame / AuthPage, `ua-`), in the call window's look
-   (Dec 2026): a black page (#0c0c10), the field of white marks opening out in rings from Emith,
-   white text, a white pill for the main action and dark outlined pills for the rest. The welcome
-   page is Emith above «Welcome to Uzywa», a light headline and two pills; a form sits in one dark
-   card with Emith standing on its top edge (beside it, on the end side, on wide screens). Emith's
-   blue (#3c82f6) is the only colour: focus rings, the progress line, a ticked box. Sign-up cards
-   slide out one way and in from the other.
+   (Dec 2026): a black page (#0c0c10), the field of white marks opening out in rings, white text, a
+   white pill for the main action and dark outlined pills for the rest. The welcome page is Emith
+   arms up in her round portal, a light headline and two pills; a form is the old card, dark now,
+   starting with Uzywa's cube. Uzywa's blue (#3c82f6) is the only colour: focus rings, the progress
+   line, a ticked box. Sign-up cards slide out one way and in from the other.
    =========================================================================== */
 .ua {
   --ua-font: "Uzyra Arabic", "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
@@ -262,98 +261,22 @@
   animation: ua-up 600ms var(--ua-out) 460ms backwards;
 }
 
-/* ── The forms: the home page's Emith card. Emith large with no frame, a soft blue light behind
-   her, blue dashes turning round her (a canvas drawn by useDashVortex), and the dark form card.
-   Phones and iPads standing up: Emith above the card. Wide screens: beside it. ── */
-.ua-stage {
-  position: relative;
+/* ── A form: the old card, dark now. One card that starts with Uzywa's cube, the white marks
+   ringing out once from the cube behind it. ── */
+.ua-cube {
   display: grid;
-  width: 100%;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 20px;
 }
-.ua-dashes {
-  position: absolute;
-  inset: 0;
+.ua-cube > * {
   width: 100%;
   height: 100%;
-  pointer-events: none;
-  animation: ua-fade 900ms ease 120ms backwards;
-}
-.ua-split {
-  display: grid;
-  justify-items: center;
-  width: 100%;
-}
-.ua-hero {
-  position: relative;
-  z-index: 0;
-  display: block;
-  width: clamp(150px, 22vh, 240px);
-  aspect-ratio: 568 / 694;
-  margin: 0 0 14px;
-  padding: 0;
-  border: 0;
-  background: none;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
-  animation: ua-hero-in 760ms var(--ua-out) backwards;
-}
-/* A soft blue light behind her, so her navy suit reads on the black. */
-.ua-hero::before {
-  content: "";
-  position: absolute;
-  inset: 4% -8% 0;
-  z-index: -1;
-  border-radius: 50%;
-  background: radial-gradient(closest-side, rgb(60 130 246 / 0.34), rgb(60 130 246 / 0) 100%);
-  pointer-events: none;
-}
-.ua-hero-hop,
-.ua-hero-float {
-  position: absolute;
-  inset: 0;
-  display: block;
-  transform-origin: 50% 100%;
-}
-.ua-hero-float {
-  animation: ua-hero-float 3.2s ease-in-out infinite alternate;
-}
-.ua-hero-float img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  user-select: none;
-  -webkit-user-drag: none;
-  transition: opacity 200ms ease;
-}
-.ua-hero-float img[data-on] {
-  opacity: 1;
-}
-@keyframes ua-hero-float {
-  from {
-    transform: translateY(0);
-  }
-  to {
-    transform: translateY(-3%);
-  }
-}
-@keyframes ua-hero-in {
-  from {
-    opacity: 0;
-    transform: translateY(18px) scale(0.94);
-  }
-}
-@keyframes ua-fade {
-  from {
-    opacity: 0;
-  }
 }
 .ua-form {
   position: relative;
   width: min(100%, 448px);
-  padding: 40px 32px 32px;
+  padding: 32px;
   border: 1px solid rgb(255 255 255 / 0.09);
   border-radius: 28px;
   background:
@@ -811,27 +734,6 @@
   margin: 0;
 }
 
-/* Wide screens with room to spare (a laptop, an iPad on its side): Emith stands large beside the
-   card, on the end side, instead of on top of it. */
-@media (min-width: 1024px) and (min-height: 700px) {
-  .ua-split {
-    grid-template-columns: minmax(0, 448px) auto;
-    align-items: center;
-    justify-content: center;
-    gap: clamp(56px, 7vw, 120px);
-  }
-  .ua-hero {
-    order: 2;
-    /* As large as the home card's, but never taller than the screen leaves room for. */
-    width: min(420px, 30vw, calc((100svh - 190px) * 0.818));
-    margin: 0;
-    animation-delay: 140ms;
-  }
-  .ua-form {
-    padding-top: 32px;
-  }
-}
-
 /* Phones: the card is the page */
 @media (max-width: 639px) {
   .ua-body {
@@ -840,10 +742,6 @@
   }
   .ua--welcome .ua-body {
     align-content: center;
-  }
-  .ua-hero {
-    width: clamp(132px, 19vh, 176px);
-    margin-bottom: 10px;
   }
   .ua-orb--hero {
     --orb: min(52vw, 26vh, 210px);
@@ -918,9 +816,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .ua-hero-float {
-    animation: none;
-  }
   .ua *,
   .ua *::before,
   .ua *::after {

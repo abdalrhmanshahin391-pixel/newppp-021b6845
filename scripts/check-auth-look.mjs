@@ -184,21 +184,16 @@ async function open(width, height) {
   return page;
 }
 
-/** Emith: the round portal on the welcome page, large and frameless on the forms. */
-const EMITH = ":is(.ua-orb, [data-emith])";
+/** What heads the page: Emith's round portal on the welcome page, Uzywa's cube on a form's card. */
+const MARK = ":is(.ua-orb, .ua-form .ua-cube)";
 
 async function settle(page) {
-  await page.locator(`${EMITH} img[data-on]`).first().waitFor();
+  await page.locator(MARK).first().waitFor();
+  if (await page.locator(".ua-orb").count())
+    await page.locator(".ua-orb img[data-on]").first().waitFor();
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(900);
 }
-
-/** The pose Emith shows now. */
-const pose = (page) =>
-  page.evaluate((emith) => {
-    const img = document.querySelector(`${emith} img[data-on]`);
-    return img?.getAttribute("src")?.match(/emith-(\w+)\.webp/)?.[1] ?? null;
-  }, EMITH);
 
 async function shot(page, name) {
   await page.screenshot({ path: resolve(out, `${engine}-${name}.png`) });
@@ -209,38 +204,30 @@ async function shot(page, name) {
 }
 
 async function looks(page, label) {
-  const facts = await page.evaluate(
-    (emith) => ({
+  const facts = await page.evaluate((mark) => {
+    const el = document.querySelector(mark);
+    const o = el?.getBoundingClientRect();
+    const orb = el?.classList.contains("ua-orb");
+    const bar = document.querySelector(".ua-top")?.getBoundingClientRect();
+    return {
       sideways: document.documentElement.scrollWidth > innerWidth + 1,
       bg: getComputedStyle(document.querySelector(".ua")).backgroundColor,
-      emith: (() => {
-        const r = document.querySelector(emith)?.getBoundingClientRect();
-        return r ? r.width > 40 && r.height > 40 : false;
-      })(),
-      // Emith never sits on the card, and clears the top bar (on the welcome page her head stands 0.2
-      // × the disc above the portal).
-      room: (() => {
-        const el = document.querySelector(emith);
-        const o = el?.getBoundingClientRect();
-        const head = el?.classList.contains("ua-orb") ? 0.2 : 0;
-        const f = document.querySelector(".ua-form")?.getBoundingClientRect();
-        const bar = document.querySelector(".ua-top")?.getBoundingClientRect();
-        if (!o) return "no Emith";
-        if (bar && o.top - o.width * head < bar.bottom - 1) return "under the top bar";
-        if (f && o.bottom > f.top + 1 && o.left < f.right && o.right > f.left)
-          return "over the card";
-        return "ok";
-      })(),
+      mark: o ? o.width >= (orb ? 100 : 40) && o.height >= (orb ? 100 : 40) : false,
+      // Emith's head (0.2 × the disc above her portal) and the card's cube clear the top bar.
+      room: !o
+        ? "missing"
+        : bar && o.top - (orb ? o.width * 0.2 : 0) < bar.bottom - 1
+          ? "under the top bar"
+          : "ok",
       // Never the backpack picture.
       backpack: !!document.querySelector('img[src*="emith-wave"]'),
       text: getComputedStyle(document.querySelector("h1")).color,
-    }),
-    EMITH,
-  );
+    };
+  }, MARK);
   assert.equal(facts.sideways, false, `${label}: sideways scroll`);
   assert.equal(facts.bg, "rgb(12, 12, 16)", `${label}: black page`);
-  assert.equal(facts.emith, true, `${label}: Emith is on the page`);
-  assert.equal(facts.room, "ok", `${label}: Emith has her own room`);
+  assert.equal(facts.mark, true, `${label}: Emith or the cube is on the page`);
+  assert.equal(facts.room, "ok", `${label}: Emith or the cube has its own room`);
   assert.equal(facts.backpack, false, `${label}: no backpack picture`);
   assert.equal(facts.text, "rgb(245, 245, 247)", `${label}: white headline`);
 }
@@ -270,17 +257,6 @@ try {
     // 2. Sign in: empty, wrong, then right; Emith thinks over a mistake.
     await page.goto(`${origin}/login?lang=${lang}`);
     await settle(page);
-    assert.equal(await pose(page), "stand", "Emith stands by the sign-in card");
-    // She shuts her eyes while a password is typed, and a tap plays her next pose.
-    await page.locator("input[autocomplete=current-password]").focus();
-    await page.waitForTimeout(300);
-    assert.equal(await pose(page), "listen", "Emith closes her eyes for the password");
-    await page.locator("input[type=email]").focus();
-    await page.waitForTimeout(300);
-    assert.equal(await pose(page), "stand", "Emith looks again after the password");
-    await page.locator("[data-emith]").click();
-    await page.waitForTimeout(300);
-    assert.notEqual(await pose(page), "stand", "a tap plays Emith's next pose");
     await page.locator("form button[type=submit]").click();
     await page.locator(".ua-alert").waitFor();
     assert.match(
@@ -288,7 +264,6 @@ try {
       ar ? /اكتب إيميلك/ : /fill in your email/,
     );
     await page.waitForTimeout(500);
-    assert.equal(await pose(page), "think", "Emith thinks over a mistake");
     await page.locator("input[type=email]").fill("learner@example.com");
     await page.locator("input[autocomplete=current-password]").fill("nope");
     await page.locator("form button[type=submit]").click();
@@ -317,7 +292,6 @@ try {
     await page.goto(`${origin}/register?lang=${lang}`);
     await settle(page);
     const step = () => page.locator(".ua-progress").getAttribute("aria-valuenow");
-    assert.equal(await pose(page), "idea", "Emith has a bright idea on sign-up's first step");
     await page.locator("input[autocomplete=name]").fill("Shady Test");
     await page.locator("input[autocomplete=username]").fill("taken");
     await page.locator("form button[type=submit]").click();
@@ -335,7 +309,6 @@ try {
       "email",
       "the next step's first field has the cursor",
     );
-    assert.equal(await pose(page), "teach", "Emith teaches through sign-up's second step");
     await page.locator("input[type=email]").fill("not-an-email");
     await page.locator("input[type=tel]").fill("0791234567");
     await page.locator("form button[type=submit]").click();
@@ -355,7 +328,6 @@ try {
     await page.locator("form button[type=submit]").click();
     await page.locator(".ua-sent").waitFor();
     await page.waitForTimeout(500);
-    assert.equal(await pose(page), "cheer", "Emith cheers when the email is on its way");
     await shot(page, `${lang}-flow-signup-sent`);
     // Back goes back a step, keeping what was typed.
     await page.goto(`${origin}/register?lang=${lang}`);
