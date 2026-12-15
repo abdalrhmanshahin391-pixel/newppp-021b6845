@@ -546,7 +546,7 @@ Renamed from Uzyra / يوزرا in Dec 2026 (before that, Rita): copy saved unde
 names and taglines, site settings, announcements, lesson titles) reads as the current one through
 `currentProductCopy`, and the call still hears «يا يوزرا» as well as «يا يوزيوا». Font family names
 («Uzyra Arabic», «Uzyra Quiz Inter»…) and the `Uzyra…` component names are internal and keep theirs.
-Legacy technical identifiers, URLs (including ritajet.com), tables, events and asset paths keep their
+Legacy technical identifiers (the deployed voice and guide workers on Modal and Pipecat), tables, events and asset paths keep their
 names for compatibility; they are not public assistant names. The logo is the owner's symbol (five
 solid shapes, `UzyraMark`) beside the name in wide-tracked capitals with an A drawn without its crossbar
 (`UzyraWordmark`, Outfit 600, tracking 0.2em). On the dark bar and footer both are **soft white**
