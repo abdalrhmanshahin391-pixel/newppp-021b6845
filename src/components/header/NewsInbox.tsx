@@ -190,10 +190,11 @@ export function NewsInbox({
                       <button
                         type="button"
                         className="uz-inbox-markall"
+                        aria-label={t("Mark all read", "علّم الكل مقروء")}
                         onClick={() => inbox.markRead(inbox.items.filter((i) => i.unread).map((i) => i.id))}
                       >
                         <CheckCheck size={16} aria-hidden="true" />
-                        {t("Mark all read", "علّم الكل مقروء")}
+                        <span className="uz-inbox-markall-text">{t("Mark all read", "علّم الكل مقروء")}</span>
                       </button>
                     )}
                     <button

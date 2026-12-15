@@ -642,9 +642,16 @@
   .uz-inbox {
     border-radius: 20px;
   }
-  .uz-inbox-markall span,
+  /* Room is tight: the mark-all button shows its tick only (its name stays for screen readers). */
   .uz-inbox-markall {
-    padding: 0 8px;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.07);
+  }
+  .uz-inbox-markall-text {
+    display: none;
   }
 }
 
