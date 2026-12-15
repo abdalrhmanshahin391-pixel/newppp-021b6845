@@ -61,6 +61,8 @@ import {
 } from "@/lib/rita-v3-heard";
 import { orbModeFor, type RitaMood } from "@/components/rita-live/RitaStage";
 import { ChatText } from "./ChatText";
+import { ReplyReveal, useLearnerReveal } from "./ChatReveal";
+import { SpokenTrail } from "./chat-reveal";
 import { PhraseDialog } from "./PhraseDialog";
 import { stopPhraseAudio } from "@/lib/phrase-cache";
 import { groupTurns, liveCaption, showCaption } from "./chat-text";
@@ -131,6 +133,7 @@ function YouBubble({
   fresh = false,
   onOpen,
   line = false,
+  live = false,
 }: {
   text: string;
   /** The free conversation's badge: a green check, or «?» (rita-grammar-mark.ts). */
@@ -141,9 +144,13 @@ function YouBubble({
   onOpen?: () => void;
   /** The free conversation: the words can be selected for the study circle (FreeTalkEmith.tsx). */
   line?: boolean;
+  /** The learner is still saying these words: new ones are written in softly (ChatReveal.tsx). */
+  live?: boolean;
 }) {
   const request = REQUEST_LINE.exec(text);
-  const words = <ChatText text={request ? request[2]! : text} />;
+  const shown = request ? request[2]! : text;
+  const reveal = useLearnerReveal(shown, live);
+  const words = <ChatText text={shown} reveal={reveal} />;
   const body = (
     <>
       {request && <span className="uz-rc-tag">{request[1]}</span>}
@@ -400,6 +407,10 @@ export function RitaRealtimeV3({
   const ledgerByReply = useRef(new Map<string, Record<string, unknown>>());
   const [ledgerReplies, setLedgerReplies] = useState<ReadonlySet<string>>(new Set());
   const replyAccumulator = useRef(new RitaReplyAccumulator());
+  // What Uzywa has said of her current answer, word by word, so the free conversation can write
+  // it in step with her voice (ChatReveal.tsx). State only for the answer being said.
+  const spokenTrail = useRef(new SpokenTrail());
+  const [heard, setHeard] = useState<{ id: string; words: string[] } | null>(null);
   const pendingScriptedReply = useRef("");
   const botSpeaking = useRef(false);
   // Some of the current reply has been heard. Until then the learner's turn stays open: if they
@@ -1933,6 +1944,9 @@ export function RitaRealtimeV3({
               setMessages((current) =>
                 upsertDraftReply(current, { id, role: "rita", text: draftText }),
               );
+              // Display only: how far her voice has got in this answer.
+              if (spokenTrail.current.replyId !== id) spokenTrail.current.reset(id);
+              setHeard({ id, words: spokenTrail.current.report(audible) });
             },
             onBotStartedSpeaking: () => {
               cancelFiller();
@@ -2346,6 +2360,16 @@ export function RitaRealtimeV3({
       learnerTurn.current.isOpen ? learnerTurn.current.id : "",
       [...messages].reverse().find((m) => m.role === "you")?.text,
     );
+    // The free conversation writes the learner's live words in their own bubble, the one their
+    // finished sentence keeps (same key: the turn's id from when they started to speak), so the
+    // bubble is not swapped for another when the transcript settles. Uzywa's current answer is
+    // written in step with her voice (ChatReveal.tsx).
+    const liveKey = learnerTurn.current.id || "live-words";
+    const shownTurns: (Message & { live?: boolean })[] =
+      freeTalk && live.line && !turns.some((message) => message.id === liveKey)
+        ? [...turns, { id: liveKey, role: "you", text: live.line, live: true }]
+        : turns;
+    const liveReplyId = active ? replyAccumulator.current.draftId : null;
     // The composer's pieces: the study column lays them out in one grey field, the free
     // conversation in a white field and a black island.
     const composerInput = (
@@ -2439,6 +2463,7 @@ export function RitaRealtimeV3({
             // The free conversation's study circle draws a chat selection's glow over the area
             // around the scroll, and on a phone floats in it above the message field.
             area={freeTalk ? setChatArea : undefined}
+            followSize={freeTalk}
           >
             <div className="uz-rc-chat">
               {active && soundBlocked && (
@@ -2454,11 +2479,22 @@ export function RitaRealtimeV3({
                   <p className="ft-empty-text">احكي أول جملة بصوتك، أو اكتبها تحت.</p>
                 </div>
               )}
-              {turns.map((message, index) =>
+              {shownTurns.map((message, index) =>
                 message.role === "you" ? (
                   <YouBubble
                     key={message.id}
-                    text={index === turns.length - 1 && live.joined ? live.joined : message.text}
+                    text={
+                      message.live
+                        ? message.text
+                        : index === turns.length - 1 && live.joined
+                          ? live.joined
+                          : message.text
+                    }
+                    live={
+                      freeTalk &&
+                      (Boolean(message.live) ||
+                        (index === turns.length - 1 && Boolean(live.joined)))
+                    }
                     mark={
                       // A request from the board's circle ("[ليش هيك؟] «…»") is not their sentence.
                       freeTalk && !REQUEST_LINE.test(message.text)
@@ -2473,7 +2509,10 @@ export function RitaRealtimeV3({
                     fresh={freshChecks.has(message.id)}
                     line={freeTalk}
                     onOpen={
-                      freeTalk && message.id !== "welcome" && !REQUEST_LINE.test(message.text)
+                      freeTalk &&
+                      !message.live &&
+                      message.id !== "welcome" &&
+                      !REQUEST_LINE.test(message.text)
                         ? () => setCoachFor(message.id)
                         : undefined
                     }
@@ -2509,10 +2548,14 @@ export function RitaRealtimeV3({
                         return (
                           <>
                             <div data-reply-text="" data-chat-line="rita">
-                              <ChatText
+                              <ReplyReveal
                                 text={onBoard ? board.speech.trim() : message.text}
                                 onPhrase={openPhrase}
                                 interruptedAt={message.interruptedAt}
+                                live={message.id === liveReplyId}
+                                speaking={mood === "talking"}
+                                heardWords={heard?.id === message.id ? heard.words : null}
+                                soundOff={soundBlocked}
                               />
                             </div>
                             {onBoard && (
@@ -2541,7 +2584,9 @@ export function RitaRealtimeV3({
                   </div>
                 ),
               )}
-              {live.line && <ChatText text={live.line} className="uz-rc-you is-live" />}
+              {!freeTalk && live.line && (
+                <ChatText text={live.line} className="uz-rc-you is-live" />
+              )}
               {study?.children}
               {error && (
                 <p className="uz-rc-error" role="alert" dir="auto">

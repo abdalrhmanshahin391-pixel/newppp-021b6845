@@ -1831,9 +1831,18 @@ fails (see "During the call"). No voice orb; the orb stays only on spoken lesson
     then the text, 16.5px at 1.9 (16px on phones). The request it answers, if any, is a small grey
     pill over the text. Reporting an answer is a flag that appears on hover with a mouse (and on
     keyboard focus); on touch it stays faint.
+  - **Writing with the voice (Dec 2026, `ChatReveal.tsx`, `chat-reveal.ts`):** a short answer is
+    written word by word as Uzywa says it, never ahead of her voice: each new word fades in from
+    faint to full (520ms, `.cx-rv`). The words follow what the voice has said (the bot output's
+    spoken progress); with no progress the pace is about 15 letters a second, and it waits on a
+    small breathing dot before the voice starts (up to 3s). Long answers (over 280 letters), a
+    board, a stopped answer, sound that is blocked and reduced motion show the whole text at once.
+    Whole words, not letters, so Arabic keeps its joined shapes.
   - **The learner's words:** black bubbles (radius 20, the last corner 6, no shadow), 15.5px; the
-    ✓ / ! marks sit on their lower edge. What they are saying now is a white outlined bubble with a
-    blinking blue caret.
+    ✓ / ! marks sit on their lower edge. What they are saying now is written in the same black
+    bubble, growing in place, its new words fading in faster (260ms) than Uzywa's; the bubble
+    keeps its place when the turn is saved. (Outside the free conversation it is still a white
+    outlined bubble with a blinking blue caret.)
   - **The dock:** one frosted-glass card (`.ft-console`: radius 28, #F4F4F6 at 78% with a 20px blur,
     a hairline and a soft shadow) holds the status row and the message field. The status row has
     Uzywa's cube (38px) in the middle with a halo that grows with the voice and nine bars on each
