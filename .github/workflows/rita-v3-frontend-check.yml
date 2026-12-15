@@ -140,6 +140,7 @@ jobs:
           node --test src/lib/rita-v3-diagnostics-trace.test.mjs
           node --test src/lib/rita-v3-heard.test.ts
           node --test src/components/rita/chat-text.test.ts
+          node --test src/components/rita/chat-reveal.test.ts
           node --test src/lib/rita-conversation.test.ts
           node --test src/lib/brand.test.ts
           node --test src/lib/rita-model-notes.test.ts
@@ -233,6 +234,11 @@ jobs:
         run: |
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" \
             node --test src/components/rita-study/quiz.browser.test.ts
+      - name: Free conversation writing with the voice in a real browser (Chromium, WebKit)
+        run: |
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps webkit
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" \
+            node --test src/components/rita/chat-reveal.browser.test.ts
       - name: Build site
         run: bun run build
 

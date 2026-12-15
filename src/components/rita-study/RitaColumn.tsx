@@ -101,10 +101,13 @@ export function StickyScroll({
   follow,
   children,
   area,
+  followSize = false,
 }: {
   follow: string;
   children: ReactNode;
   area?: (node: HTMLDivElement | null) => void;
+  /** Also follow the conversation when it grows by itself (words written in, ChatReveal.tsx). */
+  followSize?: boolean;
 }) {
   const box = useRef<HTMLDivElement>(null);
   const pinned = useRef(true);
@@ -123,6 +126,17 @@ export function StickyScroll({
     const el = box.current;
     if (el && pinned.current) el.scrollTop = el.scrollHeight;
   }, [follow]);
+
+  useEffect(() => {
+    const el = box.current;
+    const content = el?.firstElementChild;
+    if (!followSize || !el || !content || typeof ResizeObserver === "undefined") return;
+    const observer = new ResizeObserver(() => {
+      if (pinned.current) el.scrollTop = el.scrollHeight;
+    });
+    observer.observe(content);
+    return () => observer.disconnect();
+  }, [followSize]);
 
   const scroll = (
     <div ref={box} className="uz-rc-scroll">

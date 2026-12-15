@@ -1,7 +1,13 @@
 import { Volume2 } from "lucide-react";
+import type { ReactNode } from "react";
 import { splitSheet } from "@/lib/rita-sheet";
-import { parseParagraph, splitParagraphs, textDirection } from "./chat-text";
+import { parseParagraph, splitParagraphs, textDirection, type ChatSegment } from "./chat-text";
+import { revealTokens } from "./chat-reveal";
 import { RitaSheet } from "./RitaSheet";
+import "./chat-reveal.css";
+
+/** A line being written: how many of its pieces show, and from which piece they fade in. */
+export type ChatReveal = { visible: number; animateFrom: number };
 
 /**
  * One chat message, set out cleanly: it reads in the direction of its main
@@ -14,12 +20,18 @@ export function ChatText({
   className = "",
   onPhrase,
   interruptedAt,
+  reveal,
 }: {
   text: string;
   className?: string;
   /** When given, foreign words become small buttons that open the word window. */
   onPhrase?: (phrase: string) => void;
   interruptedAt?: number | null;
+  /**
+   * While the line is being written (ChatReveal.tsx): only its first pieces show, word by word
+   * (chat-reveal.ts). Not for a line with a sheet or a stop mark: those are shown whole.
+   */
+  reveal?: ChatReveal;
 }) {
   // A long answer: the spoken sentence, then the written sheet laid out like the guide.
   const { speech, sheet } = splitSheet(text);
@@ -46,6 +58,8 @@ export function ChatText({
       </div>
     );
   }
+  if (reveal)
+    return <RevealedText text={text} className={className} onPhrase={onPhrase} reveal={reveal} />;
   const direction = textDirection(text);
   const paragraphs = splitParagraphs(text);
   return (
@@ -57,54 +71,111 @@ export function ChatText({
         return (
           <p key={paragraphIndex} dir={own} className={paragraphIndex > 0 ? "mt-2" : undefined}>
             {parseParagraph(paragraph, own).map((segment, index) =>
-              segment.kind === "foreign" ? (
-                onPhrase ? (
-                  <button
-                    key={index}
-                    type="button"
-                    dir="ltr"
-                    onClick={() => onPhrase(segment.value)}
-                    aria-label={`${segment.value}: translation and pronunciation`}
-                    className="mx-0.5 inline-flex items-center gap-1 rounded-md bg-[var(--pp-accent-soft)] px-2 py-px align-baseline font-semibold leading-7 text-[var(--pp-ink)] transition-colors hover:bg-[#f4f4f8] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--pp-ink)]"
-                  >
-                    {segment.value}
-                    <Volume2
-                      size={12}
-                      aria-hidden="true"
-                      className="text-[var(--pp-accent-text)]"
-                    />
-                  </button>
-                ) : (
-                  <bdi
-                    key={index}
-                    dir="ltr"
-                    className="inline-block rounded-md bg-[var(--pp-accent-soft)] px-1.5 font-semibold leading-7 text-[var(--pp-ink)]"
-                  >
-                    {segment.value}
-                  </bdi>
-                )
-              ) : segment.kind === "bold" && onPhrase && own === "ltr" ? (
-                <button
-                  key={index}
-                  type="button"
-                  onClick={() => onPhrase(segment.value)}
-                  aria-label={`${segment.value}: translation and pronunciation`}
-                  className="mx-0.5 inline-flex items-center gap-1 rounded-md bg-[var(--pp-accent-soft)] px-2 py-px align-baseline font-bold hover:bg-[#f4f4f8]"
-                >
-                  {segment.value}
-                  <Volume2 size={12} aria-hidden="true" className="text-[var(--pp-accent-text)]" />
-                </button>
-              ) : segment.kind === "bold" ? (
-                <strong key={index} className="font-bold">
-                  {segment.value}
-                </strong>
-              ) : (
-                <span key={index}>{segment.value}</span>
-              ),
+              renderSegment(segment, index, own, onPhrase),
             )}
           </p>
         );
       })}
+    </div>
+  );
+}
+
+/** One segment of a paragraph: a foreign chip, a bold phrase or word, or plain words. */
+function renderSegment(
+  segment: ChatSegment,
+  index: number,
+  own: "rtl" | "ltr",
+  onPhrase?: (phrase: string) => void,
+): ReactNode {
+  if (segment.kind === "foreign")
+    return onPhrase ? (
+      <button
+        key={index}
+        type="button"
+        dir="ltr"
+        onClick={() => onPhrase(segment.value)}
+        aria-label={`${segment.value}: translation and pronunciation`}
+        className="mx-0.5 inline-flex items-center gap-1 rounded-md bg-[var(--pp-accent-soft)] px-2 py-px align-baseline font-semibold leading-7 text-[var(--pp-ink)] transition-colors hover:bg-[#f4f4f8] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--pp-ink)]"
+      >
+        {segment.value}
+        <Volume2 size={12} aria-hidden="true" className="text-[var(--pp-accent-text)]" />
+      </button>
+    ) : (
+      <bdi
+        key={index}
+        dir="ltr"
+        className="inline-block rounded-md bg-[var(--pp-accent-soft)] px-1.5 font-semibold leading-7 text-[var(--pp-ink)]"
+      >
+        {segment.value}
+      </bdi>
+    );
+  if (segment.kind === "bold" && onPhrase && own === "ltr")
+    return (
+      <button
+        key={index}
+        type="button"
+        onClick={() => onPhrase(segment.value)}
+        aria-label={`${segment.value}: translation and pronunciation`}
+        className="mx-0.5 inline-flex items-center gap-1 rounded-md bg-[var(--pp-accent-soft)] px-2 py-px align-baseline font-bold hover:bg-[#f4f4f8]"
+      >
+        {segment.value}
+        <Volume2 size={12} aria-hidden="true" className="text-[var(--pp-accent-text)]" />
+      </button>
+    );
+  if (segment.kind === "bold")
+    return (
+      <strong key={index} className="font-bold">
+        {segment.value}
+      </strong>
+    );
+  return <span key={index}>{segment.value}</span>;
+}
+
+/**
+ * The line while it is being written: the same paragraphs, segments and chips as the finished
+ * line, cut into words (chat-reveal.ts). Only the first `visible` pieces are there; the ones that
+ * come after `animateFrom` fade in from light to full colour (chat-reveal.css). Each piece keeps
+ * its place (its key), so a word that is already there never fades in twice.
+ */
+function RevealedText({
+  text,
+  className,
+  onPhrase,
+  reveal,
+}: {
+  text: string;
+  className: string;
+  onPhrase?: (phrase: string) => void;
+  reveal: ChatReveal;
+}) {
+  const direction = textDirection(text);
+  const tokens = revealTokens(text).slice(0, Math.max(0, reveal.visible));
+  const paragraphs: { direction: "rtl" | "ltr"; pieces: ReactNode[] }[] = [];
+  tokens.forEach((token, index) => {
+    const paragraph = (paragraphs[token.paragraph] ??= { direction: token.direction, pieces: [] });
+    const segment: ChatSegment =
+      token.kind === "foreign"
+        ? { kind: "foreign", value: token.value, strong: token.strong }
+        : { kind: token.kind === "phrase" ? "bold" : token.kind, value: token.value };
+    paragraph.pieces.push(
+      <span key={index} className={index >= reveal.animateFrom ? "cx-rv" : undefined}>
+        {token.kind === "text" ? token.value : renderSegment(segment, 0, token.direction, onPhrase)}
+      </span>,
+    );
+  });
+  return (
+    <div dir={direction} lang={direction === "rtl" ? "ar" : undefined} className={className}>
+      {paragraphs.map((paragraph, paragraphIndex) =>
+        paragraph ? (
+          <p
+            key={paragraphIndex}
+            dir={paragraph.direction}
+            className={paragraphIndex > 0 ? "mt-2" : undefined}
+          >
+            {paragraph.pieces}
+          </p>
+        ) : null,
+      )}
     </div>
   );
 }
