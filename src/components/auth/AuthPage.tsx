@@ -6,11 +6,14 @@ import { useAuth } from "@/hooks/useAuth";
 import { UzyraWordmark } from "@/components/brand/UzyraWordmark";
 import { AUTH_PATHS, beginAuthPage, subscribeAuthDialog, type AuthMode } from "@/lib/auth-dialog";
 import { ForgotPanel, SignInPanel, SignUpPanel } from "./AuthPanels";
-import { RitaCube } from "@/components/rita-study/RitaCube";
-import { useDotField } from "@/components/page-hero/useDotField";
+import { SplashField } from "@/components/language/SplashField";
+import { AuthEmith, EmithMoodProvider, type EmithPose } from "./AuthEmith";
 import { useAuthCopy } from "./auth-copy";
 
 export type AuthStep = AuthMode | "welcome";
+
+/** The welcome page's soft ring, in seconds (the call window rings every 1.2s). */
+const RING_EVERY_S = 2.6;
 
 /** A headline whose words rise into place one after another. */
 function Rising({ text, className }: { text: string; className: string }) {
@@ -29,20 +32,12 @@ function Rising({ text, className }: { text: string; className: string }) {
   );
 }
 
-/** Uzywa's cube, in its idle life, at the size its wrapper gives it. */
-function Cube({ className }: { className: string }) {
-  const levels = useRef({ input: 0, output: 0 });
-  return (
-    <span className={className} aria-hidden="true">
-      <RitaCube levelsRef={levels} mode="idle" label="" />
-    </span>
-  );
-}
-
 /**
- * The frame of every sign-in page, in the home page's language: the shared top bar, the home
- * hero's field of black marks behind everything, and the content centred on it. A form sits in one
- * white card that starts with the cube. `back` is where the top bar's link goes.
+ * The frame of every sign-in page, in the call window's look: a black page, the field of white marks
+ * opening out in rings from Emith (Uzywa's study partner), and the content on it. The welcome page
+ * keeps ringing softly, like a call about to start; a form page rings once and then holds still so
+ * nothing moves while someone types. A form sits in one dark card with Emith standing on its top
+ * edge (beside it on wide screens). `back` is where the top bar's link goes.
  */
 export function AuthFrame({
   welcome = false,
@@ -54,15 +49,15 @@ export function AuthFrame({
   children: ReactNode;
 }) {
   const { t, ar } = useAuthCopy();
-  const main = useRef<HTMLElement>(null);
-  const field = useRef<HTMLCanvasElement>(null);
-  useDotField(main, field);
+  const figure = useRef<HTMLSpanElement>(null);
+  const words = useRef<HTMLDivElement>(null);
+  const [mood, setMood] = useState<EmithPose>("wave");
   return (
     <div
-      className={`edith-premium edith-light ua ${welcome ? "ua--welcome" : "ua--form"}`}
+      className={`edith-premium ua ${welcome ? "ua--welcome" : "ua--form"}`}
       dir={ar ? "rtl" : "ltr"}
     >
-      <header className="rh-bar">
+      <header className="rh-bar ua-top">
         <div className="rh-bar-inner uz-header-shell">
           <Link to="/" aria-label="Uzywa" className="rh-logo shrink-0">
             <UzyraWordmark size={16} />
@@ -79,17 +74,31 @@ export function AuthFrame({
           )}
         </div>
       </header>
-      <main ref={main} className="ua-main">
-        <canvas ref={field} className="ua-marks" aria-hidden="true" />
+      <main className="ua-main">
+        <SplashField
+          origin={figure}
+          quiet={words}
+          tone="white"
+          ringEvery={welcome ? RING_EVERY_S : undefined}
+        />
         <section className="ua-body">
-          {welcome ? (
-            children
-          ) : (
-            <div className="ua-form">
-              <Cube className="ua-cube" />
-              {children}
-            </div>
-          )}
+          <EmithMoodProvider value={setMood}>
+            {welcome ? (
+              <div className="ua-welcome">
+                <AuthEmith figureRef={figure} pose="wave" cycle className="ua-emith--hero" />
+                <div ref={words} className="ua-welcome-words">
+                  {children}
+                </div>
+              </div>
+            ) : (
+              <div className="ua-split">
+                <AuthEmith figureRef={figure} pose={mood} className="ua-emith--form" />
+                <div ref={words} className="ua-form">
+                  {children}
+                </div>
+              </div>
+            )}
+          </EmithMoodProvider>
         </section>
       </main>
     </div>
@@ -97,8 +106,8 @@ export function AuthFrame({
 }
 
 /**
- * The welcome page and the sign-in, sign-up and reset pages. The welcome page is the home hero's
- * top: «[cube] Welcome to Uzywa», a light headline, one black pill and one white. The forms switch
+ * The welcome page and the sign-in, sign-up and reset pages. The welcome page is Emith above
+ * «Welcome to Uzywa», a light headline, one white pill and one dark. The forms switch
  * pages and finish through this page; sign-up asks two things per card (see SignUpPanel).
  */
 export function AuthPage({ mode, next }: { mode: AuthStep; next?: string }) {
@@ -151,9 +160,8 @@ export function AuthPage({ mode, next }: { mode: AuthStep; next?: string }) {
   return (
     <AuthFrame welcome={welcome} back={{ to: "/start", search: { next } }}>
       {welcome ? (
-        <div className="ua-welcome">
+        <>
           <p className="ua-kicker">
-            <Cube className="ua-kicker-cube" />
             {t.welcomeTo} {ar ? "يوزيوا" : "Uzywa"}
           </p>
           <Rising text={t.startHeadline} className="ua-display" />
@@ -177,7 +185,7 @@ export function AuthPage({ mode, next }: { mode: AuthStep; next?: string }) {
             </Link>
             .
           </p>
-        </div>
+        </>
       ) : (
         <div key={shown} className="ua-panel">
           {shown === "signin" && <SignInPanel next={target} />}

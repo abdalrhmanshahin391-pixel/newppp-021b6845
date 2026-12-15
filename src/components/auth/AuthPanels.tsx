@@ -26,6 +26,7 @@ import {
 import { useAuthCopy, type AuthCopy } from "@/components/auth/auth-copy";
 
 import { closeAuth, setAuthMode } from "@/lib/auth-dialog";
+import { useEmithMood } from "./AuthEmith";
 import { notifyActualSignIn } from "@/lib/actual-signin";
 
 /* ── shared bits ────────────────────────────────────────────────────────── */
@@ -134,6 +135,16 @@ function PasswordField({
         </button>
       </span>
     </label>
+  );
+}
+
+/** A button's label while it waits: a small spinner beside the words, so the wait is visible. */
+function Busy({ on, children }: { on: boolean; children: React.ReactNode }) {
+  return (
+    <>
+      {on && <span className="ua-spin" aria-hidden="true" />}
+      <span>{children}</span>
+    </>
   );
 }
 
@@ -257,6 +268,7 @@ export function SignInPanel({ next }: { next?: string }) {
   } | null>(null);
 
   const google = useGoogleSignIn(next, (message) => setError(message));
+  useEmithMood(blocked ? "stand" : error ? "think" : loading || google.busy ? "laptop" : "wave");
 
   useEffect(() => {
     const saved = loadRememberedLogin();
@@ -351,7 +363,7 @@ export function SignInPanel({ next }: { next?: string }) {
 
   return (
     <div>
-      <form onSubmit={handleSubmit} className="ua-flow">
+      <form onSubmit={handleSubmit} className="ua-flow" noValidate>
         <Card hint={t.signinHint} title={t.signinTitle}>
           {error && <Err message={error} />}
           <GoogleButton
@@ -402,8 +414,13 @@ export function SignInPanel({ next }: { next?: string }) {
             </div>
           </div>
         </Card>
-        <button type="submit" disabled={loading || google.busy} className="ua-btn ua-btn--primary">
-          {loading ? t.signingIn : t.signIn}
+        <button
+          type="submit"
+          disabled={loading || google.busy}
+          aria-busy={loading || undefined}
+          className="ua-btn ua-btn--primary"
+        >
+          <Busy on={loading}>{loading ? t.signingIn : t.signIn}</Busy>
         </button>
       </form>
 
@@ -493,6 +510,26 @@ export function SignUpPanel({ next }: { next?: string }) {
     setProblem(null);
     setError(message);
   });
+  useEmithMood(
+    sentTo
+      ? "cheer"
+      : error || problem
+        ? "think"
+        : loading || google.busy
+          ? "laptop"
+          : (["wave", "listen", "idea"] as const)[step],
+  );
+
+  // A new step puts the cursor in its first field, so typing carries straight on.
+  const viewport = useRef<HTMLDivElement>(null);
+  const firstStep = useRef(true);
+  useEffect(() => {
+    if (firstStep.current) {
+      firstStep.current = false;
+      return;
+    }
+    viewport.current?.querySelector<HTMLInputElement>(".ua-input")?.focus({ preventScroll: true });
+  }, [step]);
 
   function update<K extends keyof SignupForm>(key: K, value: string) {
     setForm((f) => ({ ...f, [key]: value }));
@@ -622,13 +659,18 @@ export function SignUpPanel({ next }: { next?: string }) {
     async function resendVerification() {
       setError(null);
       setLoading(true);
-      const { error: resendError } = await supabase.auth.resend({
-        type: "signup",
-        email: verificationEmail,
-        options: { emailRedirectTo: `${window.location.origin}/` },
-      });
-      setLoading(false);
-      if (resendError) setError(resendError.message);
+      try {
+        const { error: resendError } = await supabase.auth.resend({
+          type: "signup",
+          email: verificationEmail,
+          options: { emailRedirectTo: `${window.location.origin}/` },
+        });
+        if (resendError) setError(resendError.message);
+      } catch {
+        setError(t.wrong);
+      } finally {
+        setLoading(false);
+      }
     }
     return (
       <Card hint={t.sentTo} title={t.sentTitle} className="ua-sent">
@@ -651,9 +693,10 @@ export function SignUpPanel({ next }: { next?: string }) {
             type="button"
             onClick={resendVerification}
             disabled={loading}
+            aria-busy={loading || undefined}
             className="ua-btn ua-btn--ghost"
           >
-            {loading ? t.sending : t.sendAgain}
+            <Busy on={loading}>{loading ? t.sending : t.sendAgain}</Busy>
           </button>
           <button
             type="button"
@@ -686,8 +729,8 @@ export function SignUpPanel({ next }: { next?: string }) {
         <span style={{ transform: `scaleX(${(step + 1) / STEP_FIELDS.length})` }} />
       </div>
 
-      <form onSubmit={handleNext} className="ua-flow">
-        <div className="ua-viewport">
+      <form onSubmit={handleNext} className="ua-flow" noValidate>
+        <div ref={viewport} className="ua-viewport">
           <Card
             key={step}
             hint={`${t.stepWord} ${step + 1} ${t.ofWord} ${STEP_FIELDS.length}`}
@@ -807,9 +850,12 @@ export function SignUpPanel({ next }: { next?: string }) {
           <button
             type="submit"
             disabled={loading || google.busy}
+            aria-busy={loading || undefined}
             className="ua-btn ua-btn--primary"
           >
-            {loading ? (last ? t.creating : t.checking) : last ? t.createAccount : t.next}
+            <Busy on={loading}>
+              {loading ? (last ? t.creating : t.checking) : last ? t.createAccount : t.next}
+            </Busy>
           </button>
         </div>
       </form>
@@ -832,6 +878,7 @@ export function ForgotPanel() {
   const [sent, setSent] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
+  useEmithMood(sent ? "cheer" : error ? "think" : loading ? "laptop" : "idea");
 
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();
@@ -840,19 +887,30 @@ export function ForgotPanel() {
       setError(t.enterEmail);
       return;
     }
-    setLoading(true);
-    const { error: err } = await supabase.auth.resetPasswordForEmail(email.trim().toLowerCase(), {
-      redirectTo: `${window.location.origin}/reset-password`,
-    });
-    setLoading(false);
-    if (err) {
-      const message = (err.message ?? "").toLowerCase();
-      setError(
-        message.includes("fetch") || message.includes("network") ? t.resetOffline : err.message,
-      );
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setError(t.vEmail);
       return;
     }
-    setSent(true);
+    setLoading(true);
+    try {
+      const { error: err } = await supabase.auth.resetPasswordForEmail(
+        email.trim().toLowerCase(),
+        { redirectTo: `${window.location.origin}/reset-password` },
+      );
+      if (err) {
+        const message = (err.message ?? "").toLowerCase();
+        setError(
+          message.includes("fetch") || message.includes("network") ? t.resetOffline : err.message,
+        );
+        return;
+      }
+      setSent(true);
+    } catch {
+      // A dropped connection throws instead of answering: say so, never spin for ever.
+      setError(t.resetOffline);
+    } finally {
+      setLoading(false);
+    }
   }
 
   if (sent) {
@@ -879,7 +937,7 @@ export function ForgotPanel() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="ua-flow">
+    <form onSubmit={handleSubmit} className="ua-flow" noValidate>
       <Card hint={t.forgotHint} title={t.forgotTitle}>
         {error && <Err message={error} />}
         <Field
@@ -892,8 +950,13 @@ export function ForgotPanel() {
           placeholder="you@example.com"
         />
       </Card>
-      <button type="submit" disabled={loading} className="ua-btn ua-btn--primary">
-        {loading ? t.sending : t.sendReset}
+      <button
+        type="submit"
+        disabled={loading}
+        aria-busy={loading || undefined}
+        className="ua-btn ua-btn--primary"
+      >
+        <Busy on={loading}>{loading ? t.sending : t.sendReset}</Busy>
       </button>
       <button type="button" onClick={() => setAuthMode("signin")} className="ua-link ua-center">
         {t.backToSignin}
@@ -914,6 +977,12 @@ export function ResetPanel({ onDone }: { onDone: () => void }) {
   const [error, setError] = useState<string | null>(null);
   const [done, setDone] = useState(false);
   const [loading, setLoading] = useState(false);
+  useEmithMood(
+    done ? "cheer" : error || (checked && !ready) ? "think" : loading ? "laptop" : "teach",
+  );
+  // The short wait before the sign-in page is cancelled if the page closes first.
+  const leaveTimer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(leaveTimer.current), []);
 
   // The recovery link puts a session in place (hash or code exchange).
   useEffect(() => {
@@ -947,15 +1016,21 @@ export function ResetPanel({ onDone }: { onDone: () => void }) {
       return;
     }
     setLoading(true);
-    const { error: err } = await supabase.auth.updateUser({ password });
-    setLoading(false);
-    if (err) {
-      setError(err.message);
+    try {
+      const { error: err } = await supabase.auth.updateUser({ password });
+      if (err) {
+        setError(err.message);
+        return;
+      }
+    } catch {
+      setError(t.wrong);
       return;
+    } finally {
+      setLoading(false);
     }
     setDone(true);
-    await supabase.auth.signOut();
-    setTimeout(onDone, 1800);
+    await supabase.auth.signOut().catch(() => {});
+    leaveTimer.current = window.setTimeout(onDone, 1800);
   }
 
   if (done) {
@@ -967,7 +1042,7 @@ export function ResetPanel({ onDone }: { onDone: () => void }) {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="ua-flow">
+    <form onSubmit={handleSubmit} className="ua-flow" noValidate>
       <Card hint={t.newPwHint} title={t.newPwTitle}>
         {error && <Err message={error} />}
         {checked && !ready && (
@@ -997,8 +1072,13 @@ export function ResetPanel({ onDone }: { onDone: () => void }) {
           />
         </div>
       </Card>
-      <button type="submit" disabled={loading || !ready} className="ua-btn ua-btn--primary">
-        {loading ? t.saving : t.savePassword}
+      <button
+        type="submit"
+        disabled={loading || !ready}
+        aria-busy={loading || undefined}
+        className="ua-btn ua-btn--primary"
+      >
+        <Busy on={loading}>{loading ? t.saving : t.savePassword}</Busy>
       </button>
       <Link to="/login" className="ua-link ua-center">
         {t.backToSignin}

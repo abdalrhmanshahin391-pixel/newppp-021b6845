@@ -1,0 +1,46 @@
+name: Sign-in pages
+on:
+  pull_request:
+    paths:
+      - "src/components/auth/**"
+      - "src/routes/start.tsx"
+      - "src/routes/login.tsx"
+      - "src/routes/register.tsx"
+      - "src/routes/forgot-password.tsx"
+      - "src/routes/reset-password.tsx"
+      - "src/components/language/SplashField.tsx"
+      - "scripts/check-auth-look.mjs"
+      - ".github/workflows/auth-look-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  auth:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Types, lint and Google return tests
+        run: |
+          bunx tsc --noEmit
+          bunx eslint src/components/auth src/routes/start.tsx src/routes/login.tsx src/routes/register.tsx src/routes/forgot-password.tsx src/routes/reset-password.tsx scripts/check-auth-look.mjs
+          bun test src/components/auth/google-return.test.ts
+      - name: Every page and flow offline, in Chromium and WebKit, at 390 / 834 / 1194 / 1280
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-auth-look.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-auth-look.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: auth-preview
+          path: output/auth-preview/*.png
+          if-no-files-found: ignore
+      - name: Production build
+        run: bun run build
