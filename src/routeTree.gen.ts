@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as BooksRouteImport } from './routes/books'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as GamesRouteImport } from './routes/games'
 import { Route as LockedRouteImport } from './routes/locked'
@@ -35,7 +36,6 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as StartRouteImport } from './routes/start'
 import { Route as StudyRouteImport } from './routes/study'
 import { Route as TermsRouteImport } from './routes/terms'
-import { Route as ContactRouteImport } from './routes/contact'
 import { Route as WordcraftRouteImport } from './routes/wordcraft'
 import { Route as Char91DotmcpChar93ListToolsRouteImport } from './routes/[.mcp]/list-tools'
 import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
@@ -127,6 +127,11 @@ const AboutRoute = AboutRouteImport.update({
 const BooksRoute = BooksRouteImport.update({
   id: '/books',
   path: '/books',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
@@ -242,11 +247,6 @@ const StudyRoute = StudyRouteImport.update({
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WordcraftRoute = WordcraftRouteImport.update({
@@ -644,6 +644,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/books': typeof BooksRoute
+  '/contact': typeof ContactRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/games': typeof GamesRoute
   '/locked': typeof LockedRoute
@@ -667,7 +668,6 @@ export interface FileRoutesByFullPath {
   '/start': typeof StartRoute
   '/study': typeof StudyRouteWithChildren
   '/terms': typeof TermsRoute
-  '/contact': typeof ContactRoute
   '/wordcraft': typeof WordcraftRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
@@ -750,6 +750,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/books': typeof BooksRoute
+  '/contact': typeof ContactRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/games': typeof GamesRoute
   '/locked': typeof LockedRoute
@@ -772,7 +773,6 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/start': typeof StartRoute
   '/terms': typeof TermsRoute
-  '/contact': typeof ContactRoute
   '/wordcraft': typeof WordcraftRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
@@ -856,6 +856,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/books': typeof BooksRoute
+  '/contact': typeof ContactRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/games': typeof GamesRoute
   '/locked': typeof LockedRoute
@@ -879,7 +880,6 @@ export interface FileRoutesById {
   '/start': typeof StartRoute
   '/study': typeof StudyRouteWithChildren
   '/terms': typeof TermsRoute
-  '/contact': typeof ContactRoute
   '/wordcraft': typeof WordcraftRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
@@ -964,6 +964,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/books'
+    | '/contact'
     | '/forgot-password'
     | '/games'
     | '/locked'
@@ -987,7 +988,6 @@ export interface FileRouteTypes {
     | '/start'
     | '/study'
     | '/terms'
-    | '/contact'
     | '/wordcraft'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
@@ -1070,6 +1070,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/books'
+    | '/contact'
     | '/forgot-password'
     | '/games'
     | '/locked'
@@ -1092,7 +1093,6 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/start'
     | '/terms'
-    | '/contact'
     | '/wordcraft'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
@@ -1175,6 +1175,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/books'
+    | '/contact'
     | '/forgot-password'
     | '/games'
     | '/locked'
@@ -1198,7 +1199,6 @@ export interface FileRouteTypes {
     | '/start'
     | '/study'
     | '/terms'
-    | '/contact'
     | '/wordcraft'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
@@ -1282,6 +1282,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   BooksRoute: typeof BooksRoute
+  ContactRoute: typeof ContactRoute
   ForgotPasswordRoute: typeof ForgotPasswordRoute
   GamesRoute: typeof GamesRoute
   LockedRoute: typeof LockedRoute
@@ -1305,7 +1306,6 @@ export interface RootRouteChildren {
   StartRoute: typeof StartRoute
   StudyRoute: typeof StudyRouteWithChildren
   TermsRoute: typeof TermsRoute
-  ContactRoute: typeof ContactRoute
   WordcraftRoute: typeof WordcraftRoute
   Char91DotmcpChar93ListToolsRoute: typeof Char91DotmcpChar93ListToolsRoute
   Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
@@ -1399,6 +1399,13 @@ declare module '@tanstack/react-router' {
       path: '/books'
       fullPath: '/books'
       preLoaderRoute: typeof BooksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/forgot-password': {
@@ -1560,13 +1567,6 @@ declare module '@tanstack/react-router' {
       path: '/terms'
       fullPath: '/terms'
       preLoaderRoute: typeof TermsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/wordcraft': {
@@ -2137,6 +2137,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   BooksRoute: BooksRoute,
+  ContactRoute: ContactRoute,
   ForgotPasswordRoute: ForgotPasswordRoute,
   GamesRoute: GamesRoute,
   LockedRoute: LockedRoute,
@@ -2160,7 +2161,6 @@ const rootRouteChildren: RootRouteChildren = {
   StartRoute: StartRoute,
   StudyRoute: StudyRouteWithChildren,
   TermsRoute: TermsRoute,
-  ContactRoute: ContactRoute,
   WordcraftRoute: WordcraftRoute,
   Char91DotmcpChar93ListToolsRoute: Char91DotmcpChar93ListToolsRoute,
   Char91DotwellKnownChar93OauthProtectedResourceRoute:
