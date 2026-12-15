@@ -1,13 +1,14 @@
 /**
- * Legal documents shipped with the app.
+ * Legal documents shipped with the app: Terms of Service, Refund Policy and Privacy Policy for
+ * Uzywa (ritajet.com), written from scratch for the language-learning product.
  *
- * These are the published defaults for Uzywa (ritajet.com). An admin can
- * override any of them from /admin/legal; when the override is empty the text
- * below is what the public sees. They are written to satisfy a Merchant of
- * Record review (Paddle): a named seller, a clear description of the digital
- * product, prices in USD, delivery, refunds, cancellation, acceptable use,
- * AI limitations, privacy/GDPR basics, and a real support contact with a
- * stated response time.
+ * They are written for a Paddle (Merchant of Record) website review: a named seller, a clear
+ * description of the digital product, prices in USD, delivery, the Paddle reseller wording,
+ * auto-renewal and cancellation, a refund window, acceptable use, AI limits, privacy basics and
+ * a real support contact with a stated reply time.
+ *
+ * Format, read by LegalPage: a heading is a line like "4. Your account" (a number, a dot, a short title); a line that starts
+ * with "- " is a list item; every other line is a paragraph. Keep that shape when editing.
  */
 
 import { SUPPORT_EMAIL } from "./support-contact";
@@ -17,163 +18,214 @@ export const SELLER_NAME = "Abdlarhman Omar Ahmad Shaheen";
 export const SELLER_CITY = "Amman, Jordan";
 export const SITE_NAME = "Uzywa";
 export const SITE_DOMAIN = "ritajet.com";
-export const LEGAL_UPDATED = "9 August 2026";
-/** The privacy policy changed on its own (conversations: only the last four are kept). */
-export const PRIVACY_UPDATED = "9 December 2026";
+export const SUPPORT_REPLY = "within 2 business days";
+/** Days after a first payment in which we refund in full, no reason needed. */
+export const REFUND_DAYS = 14;
+export const LEGAL_UPDATED = "15 December 2026";
+export const PRIVACY_UPDATED = "15 December 2026";
+
+const PADDLE_RESELLER =
+  "Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and handles returns.";
 
 export const TERMS_EN = `Last updated: ${LEGAL_UPDATED}
 
-1. WHO WE ARE
-${SITE_NAME} (${SITE_DOMAIN}) is an online study platform operated by ${SELLER_NAME}, an individual trader based in ${SELLER_CITY}. In these Terms "we", "us" and "${SITE_NAME}" mean that seller, and "you" means the person using the service.
+1. About these terms
+These Terms of Service ("Terms") are a binding agreement between you and ${SELLER_NAME}, who operates ${SITE_NAME} at ${SITE_DOMAIN}. "We", "us" and "${SITE_NAME}" mean that operator. "You" means the person who creates an account or uses the service.
+By creating an account, using the service or buying a plan, you accept these Terms, our Refund Policy (${SITE_DOMAIN}/refund-policy) and our Privacy Policy (${SITE_DOMAIN}/privacy-policy). If you do not agree, please do not use ${SITE_NAME}.
+
+2. Who we are
+${SITE_NAME} is operated by ${SELLER_NAME}, an individual sole trader based in ${SELLER_CITY}.
 Support email: ${SUPPORT_EMAIL}
-We answer support messages within 2 business days.
+We reply to every message ${SUPPORT_REPLY}. You can also reach us through our contact page at ${SITE_DOMAIN}/contact.
 
-2. WHAT THE SERVICE IS
-${SITE_NAME} is a subscription web application for students. It gives you:
-- Flashcards you create, import and review with spaced repetition.
-- One-page summaries and study guides generated from your own notes and lecture files.
-- Practice questions with written explanations.
-- A to-do board, calendar and exam planner.
-- German-language practice labs (articles, pronunciation, sentence building).
-- Shared decks, classrooms and study spaces.
-${SITE_NAME} is a study aid. It is not a university, it does not grant credits or certificates, and it is not medical, legal, financial or professional advice.
+3. What ${SITE_NAME} is
+${SITE_NAME} is an online language-learning service, delivered in your web browser, that helps you learn languages such as German and English. Depending on your plan, it includes:
+- Spoken practice calls with Uzywa, an AI conversation tutor that listens to you, replies by voice and corrects your mistakes.
+- Structured learning paths from beginner (A1) to advanced (C1) levels, with lessons, exercises, words and short video clips.
+- A book reader and book study tools that explain pages and passages from the books in our library.
+- Emith, a written AI assistant that answers your questions about grammar, words and texts.
+- Word lists, flashcards and review tools that track your progress.
+${SITE_NAME} is a learning aid. It is not a school or university and does not award recognised certificates, credits or exam results.
 
-3. ACCOUNTS
-You must be at least 16 years old, or 13 with the consent of a parent, guardian or school, to hold an account. You must give accurate details, keep your password secret and are responsible for everything done through your account. One account is for one person; sharing logins is not allowed. Tell us at ${SUPPORT_EMAIL} if you think your account has been used without permission.
+4. Your account
+You need an account to use ${SITE_NAME}. You must be at least 16 years old, or at least 13 with the permission of a parent or guardian who accepts these Terms for you.
+You must give accurate details, keep your password private and tell us at ${SUPPORT_EMAIL} if you think someone else has used your account. You are responsible for activity on your account. An account is for one person; sharing your login or reselling access is not allowed.
 
-4. PLANS AND WHAT EACH INCLUDES
-We publish our current plans, allowances and prices at ${SITE_DOMAIN}/pricing. There is a free plan with limited allowances, and paid plans that raise those allowances and unlock extra study modes. The plan page at the moment of purchase is the definitive description of what you are buying.
+5. Plans, allowances and prices
+Our current plans, what each one includes and their prices are published at ${SITE_DOMAIN}/pricing. The details shown at checkout at the moment you pay are the final description of what you are buying.
+- Free plan: a limited trial allowance of practice call minutes and Emith requests, with no payment and no card required.
+- Paid plans: monthly subscriptions that include a daily allowance of call minutes with Uzywa, a monthly allowance of Emith requests and access to the learning paths and other features listed on the pricing page.
+- Books Reader plan: a monthly subscription for the book reader and book study tools.
+- Emith top-ups: one-time purchases of extra Emith requests for subscribers. A top-up does not renew and is not a subscription.
+Unused daily call minutes do not carry over to the next day, and unused monthly allowances do not carry over to the next month, unless the pricing page says otherwise.
+All prices are shown and charged in US dollars (USD).
 
-5. PRICES, BILLING AND PAYMENT
-5.1 All prices are shown and charged in US dollars (USD).
-5.2 Paid plans are sold either for three (3) months or as a yearly pass covering twelve (12) months from the date of purchase.
-5.3 Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service enquiries and handles returns.
-5.4 Paddle collects the price plus any sales tax, VAT or GST required by your country and shows the total before you confirm the order.
-5.5 Three-month subscriptions renew automatically every 3 months, and yearly passes renew at the end of the twelve-month term, at the then-current price, unless you cancel first.
-5.6 We may change prices for future billing periods. If we do, we will tell you by email at least 14 days before the change takes effect, and you may cancel before it applies.
+6. Payment and our reseller, Paddle
+${PADDLE_RESELLER}
+When you buy a plan or a top-up, you buy it from Paddle, who then provides ${SITE_NAME} to you on our behalf. Paddle's own buyer terms (paddle.com/legal/checkout-buyer-terms) also apply to your purchase.
+Payment is made by credit or debit card (such as Visa and Mastercard) on Paddle's secure checkout. We never see or store your full card number.
+Paddle adds any sales tax, VAT or GST that applies in your country and shows you the full total before you pay. Paddle issues the receipt and invoice for every payment, and you can download invoices from Settings, in the Billing & invoices section.
+Before you pay, the checkout asks you to agree to these Terms and our Refund Policy.
 
-6. DELIVERY
-Access is digital and immediate. As soon as payment is confirmed, your account is upgraded automatically and the paid features appear when you reload the site. Nothing is shipped. If your upgrade has not appeared within 30 minutes, email ${SUPPORT_EMAIL} and we will fix it.
+7. Subscriptions, automatic renewal and cancellation
+Paid plans are subscriptions that renew automatically every month, on the same day of the month you first paid, at the price shown at checkout, until you cancel. Paddle charges the card you used, or the card you later save, at each renewal.
+You can cancel at any time in Settings, in the Billing & invoices section, by choosing "Stop auto-renewal", or by emailing ${SUPPORT_EMAIL}. You do not need to give a reason and there is no cancellation fee.
+When you cancel, no further payments are taken and you keep your plan until the end of the month you already paid for. After that your account moves to the free plan; your account and saved progress stay.
+If a renewal payment fails, Paddle may retry it. If it still fails, your plan can be paused or ended and your account moves to the free plan.
+We may change the price of a plan for future months. If we do, we will email you at least 30 days before the new price applies to you, and you can cancel before then.
 
-7. CANCELLATION
-You can cancel at any time from your account page or by emailing ${SUPPORT_EMAIL}. Cancelling stops the next renewal; you keep access until the end of the period you already paid for. We do not require a reason and we do not charge a cancellation fee.
+8. Changing your plan
+You can move to a different plan from the pricing page. When you upgrade, the change applies straight away and Paddle charges the difference for the rest of the current month. When you move to a cheaper plan, the change applies straight away and any credit for the unused part of the month is applied by Paddle to your future payments. The checkout shows the amount before you confirm.
 
-8. REFUNDS
-Our Refund Policy at ${SITE_DOMAIN}/refund-policy forms part of these Terms.
+9. Delivery
+${SITE_NAME} is a digital service and nothing is shipped. Your plan or top-up is added to your account automatically as soon as Paddle confirms the payment, usually within a minute. If your purchase does not appear within 30 minutes, email ${SUPPORT_EMAIL} and we will fix it.
 
-9. YOUR CONTENT
-You keep ownership of everything you upload or write: notes, PDFs, photos, cards, summaries and answers. You give us a limited licence to store and process that content only in order to run the service for you (for example, to turn a lecture file into cards or a summary). We do not sell your content and we do not use it to advertise to you.
-You promise that you have the right to upload what you upload, and that it does not infringe anyone's copyright. Do not upload material that you are not allowed to share, or content that is unlawful, hateful, or contains other people's personal data without their consent.
+10. Refunds
+We offer a ${REFUND_DAYS}-day money-back guarantee on your first payment for a plan. The full rules, including renewals and top-ups, are in our Refund Policy at ${SITE_DOMAIN}/refund-policy, which forms part of these Terms. Refunds are issued by Paddle to your original payment method.
 
-10. OUR CONTENT
-The ${SITE_NAME} software, design, brand and any content we supply stay ours. Your subscription is a personal, non-transferable right to use the service. You may not resell, sublicense, scrape, mass-download or republish our content, or use it to build a competing product.
+11. Your content
+You keep ownership of anything you write, say or upload in ${SITE_NAME}, such as your messages, answers and files. You give us a limited permission to store and process it only to run the service for you, for example to transcribe what you say in a call so that Uzywa can reply. We do not sell your content.
+You must have the right to share anything you upload, and it must not be unlawful, harmful or contain other people's personal data without their consent.
 
-11. AI FEATURES AND THEIR LIMITS
-Some features use automated language models to draft cards, summaries, questions and explanations from the material you provide. Generated output can be incomplete or wrong. Always check it against your own lectures and textbooks before relying on it, especially for exams or anything health related. We give no guarantee that generated content is accurate, complete or suitable for any particular exam or curriculum.
+12. Our content and intellectual property
+The ${SITE_NAME} software, design, brand, lessons, exercises, audio, video clips and other learning material belong to us or to those who licensed them to us. Your plan gives you a personal, non-transferable right to use them for your own learning while your account is active. You may not copy, download in bulk, resell, republish or use them to build a competing product.
 
-12. ACCEPTABLE USE
-Do not: break the law; attack, overload or probe the service; use bots or scripts to bulk-generate content; resell your account; upload malware; attempt to bypass plan limits, payment or access controls; or harass other users in shared classrooms or spaces.
+13. AI features and their limits
+Uzywa, Emith and other features use artificial intelligence to understand your speech and text and to write replies and explanations. AI output can be wrong, incomplete or unnatural. Use it as practice and check anything important, such as an official exam requirement or a translation you rely on. We do not promise that the service will make you reach a particular level or pass a particular exam.
 
-13. AVAILABILITY
-We aim to keep the service available at all times, but we do not promise uninterrupted service. We may carry out maintenance, and we may change, add or remove features as the product develops. If we permanently remove a paid feature that was central to your plan, you may cancel and ask for a pro-rata refund of the unused period.
+14. Acceptable use
+When you use ${SITE_NAME}, you must not:
+- break the law or help anyone else do so;
+- harass, threaten or abuse anyone, including through the AI tutor;
+- try to get around plan allowances, payments or security, or access other people's accounts;
+- use bots, scripts or scrapers, or overload or attack the service;
+- share, sell or rent your account or our learning material;
+- upload malware or content you have no right to share.
+We may limit, suspend or close accounts that break these rules.
 
-14. SUSPENSION AND TERMINATION
-We may suspend or close an account that breaks these Terms, abuses the service, or is used fraudulently. Where the breach is not serious we will contact you first and give you a chance to put it right. If we close your account without cause, we refund the unused part of your current period.
+15. Availability and changes to the service
+We work to keep ${SITE_NAME} available and improving, but we cannot promise it will always be uninterrupted or error-free. We may carry out maintenance and change, add or remove features. If we remove a paid feature that was a main reason for your plan, you may cancel and ask us to refund the unused part of your current month.
 
-15. LIABILITY
-Nothing in these Terms limits liability that cannot be limited by law, including for fraud or for death or personal injury caused by negligence. Otherwise the service is provided "as is", and our total liability to you for any claim is limited to the amount you paid us in the 12 months before the claim.
+16. Suspension and termination
+You can stop using ${SITE_NAME} and ask us to delete your account at any time, as described in our Privacy Policy.
+We may suspend or close your account if you seriously or repeatedly break these Terms, use the service fraudulently, or if the law requires it. Unless the breach is serious, we will contact you first and give you a chance to fix it. If we close your account without such a reason, we refund the unused part of your current paid period.
 
-16. CHANGES TO THESE TERMS
-We may update these Terms. The "last updated" date at the top always shows the current version. If a change materially affects your rights, we will tell you by email or an in-app notice before it takes effect.
+17. Liability
+Nothing in these Terms limits liability that cannot be limited by law, including liability for fraud, or for death or personal injury caused by negligence.
+Subject to that, ${SITE_NAME} is provided "as is" and "as available". We are not liable for indirect or consequential loss, or for loss of data, profit or opportunity. Our total liability to you for all claims is limited to the amount you paid for ${SITE_NAME} in the 12 months before the claim.
 
-17. GOVERNING LAW
-These Terms are governed by the laws of Jordan. If you are a consumer in the EU, the UK or another jurisdiction with mandatory consumer protection, nothing here removes rights you have under your local law.
+18. Changes to these terms
+We may update these Terms as the service changes. The date at the top always shows the current version. If a change materially affects you, we will tell you by email or in the app at least 14 days before it takes effect. If you keep using ${SITE_NAME} after that, the new Terms apply; if you do not agree, you can cancel.
 
-18. CONTACT
+19. Governing law and disputes
+These Terms are governed by the laws of the Hashemite Kingdom of Jordan, and the courts of Amman have jurisdiction. If you are a consumer living in the European Union, the United Kingdom or another country with mandatory consumer protection, you keep the rights and the right to go to your local courts that your local law gives you.
+Please contact us first at ${SUPPORT_EMAIL}; most problems can be solved quickly by email.
+
+20. Contact
 ${SELLER_NAME}
 ${SELLER_CITY}
-Email: ${SUPPORT_EMAIL} (replies within 2 business days)
-Billing, invoices and payment disputes are handled by Paddle.com, our Merchant of Record, and can also be raised at paddle.net.`;
+Email: ${SUPPORT_EMAIL} (we reply ${SUPPORT_REPLY})
+Questions about a charge, invoice or refund can also be sent to Paddle, our Merchant of Record, at paddle.net.`;
 
 export const REFUND_EN = `Last updated: ${LEGAL_UPDATED}
 
-1. THE SHORT VERSION
-If ${SITE_NAME} is not what you expected, email ${SUPPORT_EMAIL} within 30 days of your payment and we will refund it in full. No forms, no reason needed.
+1. Summary
+If ${SITE_NAME} is not right for you, email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of your first payment for a plan and you will get a full refund. You do not need to give a reason.
 
-2. WHO PROCESSES REFUNDS
-Our order process is conducted by our online reseller Paddle.com, the Merchant of Record for all our orders. Refunds are issued by Paddle to the original payment method. You can request a refund from us at ${SUPPORT_EMAIL} or directly through Paddle at paddle.net.
+2. Who handles refunds
+${PADDLE_RESELLER}
+Refunds go back to the card you paid with. You can ask for a refund by emailing us at ${SUPPORT_EMAIL}, or directly from Paddle at paddle.net, where you can look up your order with the email address you used at checkout.
 
-3. 30-DAY MONEY-BACK GUARANTEE
-Every first purchase of a 3-month plan or yearly pass is covered by a 30-day money-back guarantee, counted from the moment payment is taken. This applies even though the product is digital and delivered immediately.
+3. ${REFUND_DAYS}-day money-back guarantee
+Your first payment for any paid plan is covered by a ${REFUND_DAYS}-day money-back guarantee, counted from the date of the payment. This applies even though ${SITE_NAME} is a digital service that you can use straight away. When the refund is made, the plan ends and your account moves to the free plan.
 
-4. RENEWALS
-If an automatic renewal charges you and you had not meant to continue, email us within 30 days of that charge and we will refund it and cancel the plan. To avoid renewals altogether, cancel from your account page before the renewal date.
+4. Monthly renewals
+Each later monthly payment starts a new month of your plan. If a renewal charged you after you meant to stop, email us within ${REFUND_DAYS} days of that renewal and we will refund it and cancel the plan, as long as you have not used the plan's call minutes or Emith requests since the renewal.
+To avoid future renewals, stop auto-renewal in Settings, in the Billing & invoices section, at any time before the renewal date. You keep your plan until the end of the month you already paid for.
 
-5. AFTER 30 DAYS
-After the 30-day window we do not usually refund the remainder of a period, but we will always cancel future renewals on request. We do make exceptions, and we refund in full, when:
-- You were charged twice for the same period.
-- Payment succeeded but your account was never upgraded.
-- A paid feature you bought the plan for was unavailable for a prolonged period and we could not fix it.
-- We close your account without cause; in that case the unused part of the period is refunded pro rata.
+5. Emith top-ups
+An Emith top-up can be refunded in full within ${REFUND_DAYS} days of purchase if none of its requests have been used. A top-up that has been partly used can be refunded for the unused requests.
 
-6. WHAT IS NOT REFUNDED
-Accounts closed for serious breach of the Terms (fraud, reselling access, abuse of other users) are not refunded.
+6. When we always refund
+Whatever the date, we refund in full when:
+- you were charged twice for the same thing;
+- you paid but the plan or top-up was never added to your account and we could not fix it;
+- a paid feature you bought the plan for was unavailable for a long time and we could not fix it;
+- we close your account without a reason under the Terms, in which case we refund the unused part of the current month.
 
-7. HOW LONG IT TAKES
-We approve refund requests within 2 business days. Once approved, Paddle returns the money to your original payment method; banks usually show it within 5–10 business days.
+7. When we do not refund
+Outside the cases above, we do not refund the rest of a month after the ${REFUND_DAYS}-day window, but we always stop future renewals when you ask. We do not refund accounts closed for fraud or a serious breach of our Terms.
+Your legal rights as a consumer are not affected by this policy.
 
-8. CONTACT
-${SELLER_NAME} — ${SELLER_CITY}
-Email: ${SUPPORT_EMAIL} (replies within 2 business days)`;
+8. How long it takes
+We answer refund requests ${SUPPORT_REPLY}. Once a refund is approved, Paddle returns the money to your original card. Your bank usually shows it within 5 to 10 business days.
+
+9. Contact
+${SELLER_NAME}, ${SELLER_CITY}
+Email: ${SUPPORT_EMAIL} (we reply ${SUPPORT_REPLY})`;
 
 export const PRIVACY_EN = `Last updated: ${PRIVACY_UPDATED}
 
-1. WHO CONTROLS YOUR DATA
-${SELLER_NAME}, ${SELLER_CITY}, operating ${SITE_NAME} (${SITE_DOMAIN}), is the data controller. Contact: ${SUPPORT_EMAIL} (replies within 2 business days).
+1. Who we are
+This policy explains how ${SELLER_NAME}, of ${SELLER_CITY}, who operates ${SITE_NAME} at ${SITE_DOMAIN}, collects and uses personal data. We are the controller of your data. For any privacy question or request, email ${SUPPORT_EMAIL}; we reply ${SUPPORT_REPLY}.
 
-2. WHAT WE COLLECT
-- Account data: name, username, email address, optional phone number, password (stored only as a secure hash), profile picture if you add one.
-- Study content: the subjects, flashcards, notes, uploaded PDFs and images, summaries, answers, to-dos and calendar entries you create.
-- Usage data: which study modes you open, your review history and streaks, plan allowances used.
-- Technical data: IP address, browser and device type, and the device records used for our "trusted devices" security feature.
-- Payment data: we never see or store your card. Paddle, our Merchant of Record, processes payments and returns to us only your plan, order reference and billing country.
+2. The data we collect
+- Account details: your name, username, email address, the language you study and your interface language, an optional profile picture and your password, which we store only in hashed form.
+- Learning data: your lesson and path progress, words and flashcards, answers to exercises, your Emith questions and their answers, and the books and pages you study.
+- Practice calls: while you are in a call with Uzywa, your voice is processed so it can be turned into text and answered. We keep the written transcript of your conversations, not a recording of your voice, and only your last four conversations are kept.
+- Usage and plan data: which features you use, call minutes and Emith requests used, your plan and its renewal date.
+- Technical data: IP address, browser and device type, sign-in times, and the device records used to protect your account.
+- Payment data: Paddle, our Merchant of Record, processes all payments. We never receive your full card number. Paddle shares with us your plan, payment status, order and invoice references, billing country, and the brand, last four digits and expiry date of your card, so we can show them in your settings.
 
-3. WHY WE USE IT AND OUR LEGAL BASIS
-- To provide your account and study features — performance of our contract with you.
-- To process purchases, renewals and refunds — performance of the contract and our legal obligations.
-- To keep accounts secure, prevent fraud and enforce plan limits — our legitimate interests.
-- To send service emails (verification, password reset, receipts, important changes) — contract and legitimate interests.
-- To send optional product news or push notifications — only with your consent, withdrawable at any time.
+3. How we use your data and why
+- To create and run your account and give you the features of your plan, because it is needed to perform our contract with you.
+- To process payments, renewals, refunds and invoices with Paddle, because of our contract and our legal and tax obligations.
+- To keep accounts safe, prevent abuse and fraud, and enforce plan allowances, because of our legitimate interest in a secure, fair service.
+- To send service messages, such as sign-in emails, receipts and important changes to our terms, because of our contract and legitimate interests.
+- To send optional reminders and push notifications, only if you turn them on. You can turn them off at any time in Settings.
+We do not sell your personal data and we do not use it for advertising.
 
-4. AI PROCESSING
-When you ask ${SITE_NAME} to build cards, summaries or questions from your material, the text or image you provide is sent to a language-model provider that performs the generation and returns the result. It is used to answer your request, not to advertise to you. Do not upload patient data, other people's personal data, or confidential material you are not allowed to share.
+4. AI processing
+To run practice calls, Emith and the book tools, the text you type, the speech you say in calls and the pages you ask about are sent to the AI providers we use to turn speech into text, write replies and turn replies into speech. They process this data to answer your request and return the result to us. Please do not share sensitive personal information, such as health or financial details, in calls or questions.
 
-5. SHARING
-We share data only with the processors needed to run the service: our cloud database and file hosting, our email sender, our push-notification service, our AI generation provider, and Paddle for payments and tax. We do not sell personal data, and we do not share it for advertising. We may disclose data if the law requires it.
+5. Who we share data with
+We share personal data only with service providers that help us run ${SITE_NAME}, under contracts that require them to protect it:
+- our database, authentication and file storage provider;
+- our website hosting and network security provider;
+- the AI providers that power calls, Emith and the book tools;
+- our email and push-notification providers;
+- Paddle, for payments, invoices, tax and refunds.
+We may also disclose data if the law requires it, or to protect our rights, users or the public.
 
-6. INTERNATIONAL TRANSFERS
-Our providers may process data outside your country, including in the EU and the United States. Where required, transfers rely on Standard Contractual Clauses or an equivalent safeguard.
+6. International transfers
+Our providers may store or process data outside your country, including in the European Union and the United States. Where the law requires it, these transfers are protected by standard contractual clauses or a similar safeguard.
 
- 7. HOW LONG WE KEEP IT
-Account and study content are kept while your account is open, with one exception: of your conversations with Uzywa only the last four are kept, and older ones (with their call records) are deleted automatically. After you ask us to delete your account, we keep it for 30 days before erasing it, so an accidental request can be reversed, and we erase it sooner if you ask. Billing records are kept for as long as tax law requires (normally 7 years). Security logs are kept for 12 months.
+7. How long we keep data
+- Account and learning data: while your account is open.
+- Practice call transcripts: only your last four conversations; older ones are deleted automatically.
+- After you ask us to delete your account: 30 days, so a mistaken request can be reversed, then erased. We erase it sooner if you ask.
+- Payment and invoice records: as long as tax law requires, normally up to 7 years.
+- Security logs: up to 12 months.
 
- 8. YOUR RIGHTS
-You can ask us to give you a copy of your data, correct it, export it or delete it, and you can object to or restrict processing or withdraw consent. Email ${SUPPORT_EMAIL} with your request and we will act within 30 days. If you are in the EEA or UK you may also complain to your local data-protection authority.
+8. Your rights
+Depending on where you live, you can ask us to give you a copy of your data, correct it, delete it, limit or object to how we use it, or move it to another service, and you can withdraw consent you gave at any time. Email ${SUPPORT_EMAIL} from the address on your account and we will reply within 30 days. If you are in the European Economic Area or the United Kingdom, you can also complain to your local data protection authority.
 
- 8a. HOW TO ASK FOR DELETION
-Send an email to ${SUPPORT_EMAIL} from the address you signed up with, with "Delete my account" in the subject and your username in the message. We confirm the request, then erase your account, profile, flashcards, lectures, questions, uploads and study history. Billing records created by a purchase have to stay for as long as tax law requires, and anything you chose to share publicly may need to be removed by you first or named in your email so we can remove it too.
+9. How to delete your account
+Email ${SUPPORT_EMAIL} from the address you signed up with, with "Delete my account" in the subject and your username in the message. We confirm the request, stop any active subscription and then erase your account, profile, progress, words, transcripts and uploads. Payment records that tax law requires us to keep are kept for that period only.
 
-9. COOKIES AND LOCAL STORAGE
-We use only what the app needs: a session cookie/token to keep you signed in, local storage for your interface preferences and offline drafts, and basic anonymous counts of feature use. We do not run advertising or cross-site tracking cookies.
+10. Cookies and local storage
+We use only what ${SITE_NAME} needs to work: a sign-in token to keep you logged in, local storage for your settings and progress on your device, and simple counts of how features are used. Paddle's checkout uses its own cookies to process payments securely. We do not use advertising or cross-site tracking cookies.
 
-10. CHILDREN
-${SITE_NAME} is for students aged 16 and over, or 13 and over with the consent of a parent, guardian or school. If we learn we hold data about a younger child without that consent, we delete it.
+11. Children
+${SITE_NAME} is for people aged 16 and over, or 13 and over with a parent's or guardian's permission. If we learn that we hold data about a younger child without that permission, we delete it.
 
-11. SECURITY
-Data is encrypted in transit, passwords are hashed, database access is restricted per user by row-level security, and the site offers device-based sign-in protection. No system is perfectly secure; if a breach affects your data we will notify you and any regulator as the law requires.
+12. Security
+Data is encrypted in transit, passwords are hashed, and database access is limited so that each user can reach only their own data. No system is perfectly secure; if a breach affects your data, we will tell you and the authorities as the law requires.
 
-12. CHANGES
-We will update the date at the top when this policy changes and notify you in the app if the change is material.
+13. Changes to this policy
+When we update this policy, we change the date at the top. If a change is important, we tell you by email or in the app before it takes effect.
 
-13. CONTACT
-${SELLER_NAME} — ${SELLER_CITY} — ${SUPPORT_EMAIL}`;
+14. Contact
+${SELLER_NAME}
+${SELLER_CITY}
+Email: ${SUPPORT_EMAIL} (we reply ${SUPPORT_REPLY})`;

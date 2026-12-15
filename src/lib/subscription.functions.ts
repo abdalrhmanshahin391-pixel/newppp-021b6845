@@ -15,8 +15,11 @@ type PaddleSavedMethod = {
 };
 import {
   applyBillingChange,
+  billingHistory,
   confirmCancellation,
   confirmCardRemoval,
+  confirmResume,
+  type BillingInvoice,
 } from "./subscription-management";
 
 export type SubscriptionRow = {
@@ -395,4 +398,139 @@ export const cancelSubscription = createServerFn({ method: "POST" })
         ),
       syncCancellation: () => syncCancellation(client, userId, sub),
     });
+  });
+
+/** The signed-in owner's Paddle customer, from their own records, verified against Paddle. */
+async function ownedBillingCustomer(client: BillingClient, userId: string) {
+  const result = await client
+    .from("subscriptions")
+    .select("*")
+    .eq("user_id", userId)
+    .order("created_at", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+  if (result.error) throw new Error("Could not load billing details.");
+  const sub = result.data as SubscriptionRow | null;
+  let customerId = sub?.paddle_customer_id ?? null;
+  let environment = sub?.environment;
+  if (!customerId) {
+    const card = await client
+      .from("customer_payment_methods")
+      .select("paddle_customer_id, environment")
+      .eq("user_id", userId)
+      .order("created_at", { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    if (card.error) throw new Error("Could not load billing details.");
+    customerId = card.data?.paddle_customer_id ?? null;
+    environment = card.data?.environment;
+  }
+  if (!customerId) return null;
+  const env: "live" | "sandbox" = environment === "live" ? "live" : "sandbox";
+  await assertOwnedBillingCustomer(client, userId, customerId, env);
+  return { customerId, env, sub };
+}
+
+/** Billing history (paid, billed, refunded charges) read from Paddle for the owner only. */
+export const listMyInvoices = createServerFn({ method: "GET" })
+  .middleware([requireSupabaseAuth])
+  .handler(async ({ context }): Promise<BillingInvoice[]> => {
+    const owned = await ownedBillingCustomer(context.supabase, context.userId);
+    if (!owned) return [];
+    const { gatewayFetch } = await import("@/lib/paddle.server");
+    const query = new URLSearchParams({
+      customer_id: owned.customerId,
+      status: "billed,paid,completed,past_due",
+      order_by: "created_at[DESC]",
+      per_page: "24",
+    });
+    const response = await gatewayFetch(owned.env, `/transactions?${query.toString()}`, {
+      signal: AbortSignal.timeout(15_000),
+    });
+    if (!response.ok) throw new Error("Could not load your invoices.");
+    const body = await response.json();
+    return billingHistory(body?.data);
+  });
+
+/** A short-lived link to one invoice PDF, only for a transaction of the owner's own customer. */
+export const getMyInvoiceUrl = createServerFn({ method: "POST" })
+  .middleware([requireSupabaseAuth])
+  .inputValidator((data: unknown) =>
+    z.object({ transactionId: z.string().regex(/^txn_[a-z0-9]+$/) }).parse(data),
+  )
+  .handler(async ({ data, context }) => {
+    const owned = await ownedBillingCustomer(context.supabase, context.userId);
+    if (!owned) throw new Error("Invoice not found on your account.");
+    const { gatewayFetch } = await import("@/lib/paddle.server");
+    const id = encodeURIComponent(data.transactionId);
+    const tx = await gatewayFetch(owned.env, `/transactions/${id}`, {
+      signal: AbortSignal.timeout(15_000),
+    });
+    if (!tx.ok) throw new Error("Invoice not found on your account.");
+    const txBody = await tx.json();
+    if (txBody?.data?.customer_id !== owned.customerId)
+      throw new Error("Invoice not found on your account.");
+    const response = await gatewayFetch(owned.env, `/transactions/${id}/invoice`, {
+      signal: AbortSignal.timeout(15_000),
+    });
+    if (!response.ok) throw new Error("This invoice is not ready yet.");
+    const body = await response.json();
+    const url = body?.data?.url;
+    if (typeof url !== "string" || !url.startsWith("https://"))
+      throw new Error("This invoice is not ready yet.");
+    return { url };
+  });
+
+/** Turns automatic renewal back on (removes a scheduled cancellation) once Paddle confirms. */
+export const resumeSubscription = createServerFn({ method: "POST" })
+  .middleware([requireSupabaseAuth])
+  .handler(async ({ context }) => {
+    const result = await context.supabase
+      .from("subscriptions")
+      .select("*")
+      .eq("user_id", context.userId)
+      .order("created_at", { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    const sub = result.data as SubscriptionRow | null;
+    if (result.error || !sub?.paddle_subscription_id)
+      throw new Error("Subscription not found on your account.");
+    if (sub.status === "canceled") throw new Error("This subscription has already ended.");
+    const { gatewayFetch } = await import("@/lib/paddle.server");
+    const env = sub.environment === "live" ? "live" : "sandbox";
+    await confirmResume((path, init) => gatewayFetch(env, path, init), sub.paddle_subscription_id);
+    // The account display follows Paddle's subscription.updated notification.
+    return { ok: true as const };
+  });
+
+/**
+ * A Paddle transaction that replaces the card on the owner's subscription. The browser opens it
+ * in Paddle's own form (cards only); Paddle saves the new card and charges nothing now.
+ */
+export const startCardUpdate = createServerFn({ method: "POST" })
+  .middleware([requireSupabaseAuth])
+  .handler(async ({ context }) => {
+    const result = await context.supabase
+      .from("subscriptions")
+      .select("*")
+      .eq("user_id", context.userId)
+      .order("created_at", { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    const sub = result.data as SubscriptionRow | null;
+    if (result.error || !sub?.paddle_subscription_id || sub.status === "canceled")
+      throw new Error("Subscription not found on your account.");
+    const { gatewayFetch } = await import("@/lib/paddle.server");
+    const env: "live" | "sandbox" = sub.environment === "live" ? "live" : "sandbox";
+    const response = await gatewayFetch(
+      env,
+      `/subscriptions/${encodeURIComponent(sub.paddle_subscription_id)}/update-payment-method-transaction`,
+      { signal: AbortSignal.timeout(15_000) },
+    );
+    if (!response.ok) throw new Error("The card form could not open.");
+    const body = await response.json();
+    const transactionId = body?.data?.id;
+    if (typeof transactionId !== "string" || !transactionId.startsWith("txn_"))
+      throw new Error("The card form could not open.");
+    return { transactionId, environment: env };
   });

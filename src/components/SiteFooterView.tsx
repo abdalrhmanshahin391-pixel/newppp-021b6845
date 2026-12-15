@@ -105,6 +105,7 @@ export function SiteFooterView({
             <Link to="/terms">{ar ? "الشروط" : "Terms"}</Link>
             <Link to="/privacy-policy">{ar ? "الخصوصية" : "Privacy"}</Link>
             <Link to="/refund-policy">{ar ? "الاسترجاع" : "Refunds"}</Link>
+            <Link to="/contact">{ar ? "تواصل معنا" : "Contact"}</Link>
           </nav>
           <p className="uz-footer-copyright">
             <bdi dir="ltr">

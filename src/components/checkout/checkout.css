@@ -381,40 +381,6 @@
 .co-pay-in {
   width: min(100%, 440px);
 }
-.co-express {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-}
-.co-apple,
-.co-paypal {
-  height: 52px;
-  border: 0;
-  border-radius: 10px;
-  font-size: 19px;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-  cursor: pointer;
-  transition:
-    transform 0.15s var(--co-ease),
-    filter 0.2s;
-}
-.co-apple {
-  background: #000;
-  color: #fff !important;
-}
-.co-paypal {
-  background: #ffc439;
-  color: #11285c !important;
-  font-style: italic;
-  font-weight: 600;
-}
-.co-apple:hover,
-.co-paypal:hover {
-  filter: brightness(1.08);
-}
-.co-apple:active,
-.co-paypal:active,
 .co-paybtn:active {
   transform: scale(0.98);
 }
@@ -776,8 +742,6 @@
   text-underline-offset: 3px;
 }
 .co-paybtn:focus-visible,
-.co-apple:focus-visible,
-.co-paypal:focus-visible,
 .co-promo-open:focus-visible,
 .co-rung:focus-visible,
 .co-details:focus-visible {
@@ -794,6 +758,65 @@
   line-height: 1.45;
   text-align: center;
   animation: co-in 0.3s var(--co-ease);
+}
+/* Cards only: the two marks and one line above Paddle's card form. */
+.co-cards {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+.co-card-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  height: 26px;
+  padding: 0 9px;
+  border: 1px solid #e4e4e7;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.co-card-visa {
+  color: #1a1f71;
+  font-style: italic;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+.co-card-mc {
+  color: #3f3f46;
+  font-weight: 600;
+}
+.co-card-mc i {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #eb001b;
+}
+.co-card-mc i + i {
+  margin-inline: -5px 6px;
+  background: #f79e1b;
+  mix-blend-mode: multiply;
+}
+.co-cards-text {
+  color: var(--co-muted);
+  font-size: 13.5px;
+}
+.co-agree {
+  margin: 0 0 14px;
+  color: var(--co-muted);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.co-agree a,
+.co-mor a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .co-mor {
   margin: 28px 0 0;

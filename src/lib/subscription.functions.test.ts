@@ -42,6 +42,15 @@ const handlers = (await import(
   removeSavedPaymentMethod: Handler;
   cancelSubscription: Handler;
   createCustomerPortalSession: (input: { context: unknown }) => Promise<{ url: string }>;
+  listMyInvoices: (input: { context: unknown }) => Promise<{ id: string }[]>;
+  getMyInvoiceUrl: (input: {
+    data: Record<string, string>;
+    context: unknown;
+  }) => Promise<{ url: string }>;
+  resumeSubscription: (input: { context: unknown }) => Promise<{ ok: true }>;
+  startCardUpdate: (input: {
+    context: unknown;
+  }) => Promise<{ transactionId: string; environment: string }>;
 };
 const owner = "11111111-1111-4111-8111-111111111111";
 const cardId = "22222222-2222-4222-8222-222222222222";
@@ -65,6 +74,7 @@ function setup(providerFails = false, owned = true) {
       cancel_at_period_end: false,
     },
     providerEmail: "owner@example.com",
+    txCustomer: "ctm_owned",
     rpcCalls: 0,
     deletes: 0,
     paths: [] as string[],
@@ -76,6 +86,26 @@ function setup(providerFails = false, owned = true) {
     if (providerFails) return new Response("failure", { status: 503 });
     if (!init?.method && path.startsWith("/customers/"))
       return Response.json({ data: { email: state.providerEmail } });
+    if (!init?.method && path.startsWith("/transactions?"))
+      return Response.json({
+        data: [
+          {
+            id: "txn_paid",
+            status: "completed",
+            billed_at: "2026-11-01T00:00:00Z",
+            currency_code: "USD",
+            details: { totals: { grand_total: "2300" } },
+          },
+        ],
+      });
+    if (!init?.method && /^\/transactions\/txn_[a-z0-9]+$/.test(path))
+      return Response.json({ data: { customer_id: state.txCustomer } });
+    if (path.endsWith("/invoice"))
+      return Response.json({ data: { url: "https://invoice.paddle.com/fixture.pdf" } });
+    if (path.endsWith("/update-payment-method-transaction"))
+      return Response.json({ data: { id: "txn_cardupdate" } });
+    if (init?.method === "PATCH")
+      return Response.json({ data: { status: "active", scheduled_change: null } });
     if (path.endsWith("/portal-sessions"))
       return Response.json({
         data: { urls: { general: { overview: "https://customer.paddle.com/fixture" } } },
@@ -206,4 +236,39 @@ test("a verified buyer without a customer mapping can open their own payment por
   const result = await handlers.createCustomerPortalSession({ context });
   assert.equal(result.url, "https://customer.paddle.com/fixture");
   assert.deepEqual(state.paths, ["/customers/ctm_owned", "/customers/ctm_owned/portal-sessions"]);
+});
+
+test("billing history is read only for the verified owner's Paddle customer", async () => {
+  const { state, context } = setup();
+  const rows = await handlers.listMyInvoices({ context });
+  assert.deepEqual(
+    rows.map((r) => r.id),
+    ["txn_paid"],
+  );
+  assert.ok(state.paths.every((p) => !p.includes("ctm_foreign")));
+  assert.ok(state.paths.some((p) => p.startsWith("/transactions?customer_id=ctm_owned")));
+});
+
+test("an invoice of another customer is never handed out", async () => {
+  const { state, context } = setup();
+  state.txCustomer = "ctm_foreign";
+  await assert.rejects(
+    handlers.getMyInvoiceUrl({ data: { transactionId: "txn_foreign" }, context }),
+    /not found on your account/,
+  );
+  assert.ok(!state.paths.some((p) => p.endsWith("/invoice")));
+  state.txCustomer = "ctm_owned";
+  const own = await handlers.getMyInvoiceUrl({ data: { transactionId: "txn_paid" }, context });
+  assert.equal(own.url, "https://invoice.paddle.com/fixture.pdf");
+});
+
+test("resuming renewal and updating the card use the owner's own subscription", async () => {
+  const { state, context } = setup();
+  assert.deepEqual(await handlers.resumeSubscription({ context }), { ok: true });
+  const card = await handlers.startCardUpdate({ context });
+  assert.equal(card.transactionId, "txn_cardupdate");
+  assert.deepEqual(state.paths, [
+    "/subscriptions/sub_owned",
+    "/subscriptions/sub_owned/update-payment-method-transaction",
+  ]);
 });
