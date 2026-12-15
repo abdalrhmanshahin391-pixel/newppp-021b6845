@@ -7,7 +7,8 @@ import { UzyraWordmark } from "@/components/brand/UzyraWordmark";
 import { AUTH_PATHS, beginAuthPage, subscribeAuthDialog, type AuthMode } from "@/lib/auth-dialog";
 import { ForgotPanel, SignInPanel, SignUpPanel } from "./AuthPanels";
 import { SplashField } from "@/components/language/SplashField";
-import { AuthEmith, EmithMoodProvider, type EmithPose } from "./AuthEmith";
+import { AuthEmith } from "./AuthEmith";
+import { EmithMoodProvider, type EmithPose } from "./emith-mood";
 import { useAuthCopy } from "./auth-copy";
 
 export type AuthStep = AuthMode | "welcome";

@@ -259,9 +259,7 @@ try {
     await page.locator("input[autocomplete=current-password]").fill("nope");
     await page.locator("form button[type=submit]").click();
     await page.locator("form button[type=submit][aria-busy=true] .ua-spin").waitFor();
-    await page
-      .locator(".ua-alert", { hasText: ar ? "ما بيتطابقوا" : "don't match" })
-      .waitFor();
+    await page.locator(".ua-alert", { hasText: ar ? "ما بيتطابقوا" : "don't match" }).waitFor();
     await shot(page, `${lang}-flow-signin-wrong`);
     // The eye shows the password and hides it again.
     await page.locator(".ua-eye").click();

@@ -26,7 +26,7 @@ import {
 import { useAuthCopy, type AuthCopy } from "@/components/auth/auth-copy";
 
 import { closeAuth, setAuthMode } from "@/lib/auth-dialog";
-import { useEmithMood } from "./AuthEmith";
+import { useEmithMood } from "./emith-mood";
 import { notifyActualSignIn } from "@/lib/actual-signin";
 
 /* ── shared bits ────────────────────────────────────────────────────────── */
@@ -309,6 +309,7 @@ export function SignInPanel({ next }: { next?: string }) {
       const { data: sessionData } = await supabase.auth.getSession();
       const uid = sessionData.session?.user?.id;
       if (uid) {
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any -- profiles' lock columns aren't in the generated types
         const { data: prof } = await (supabase.from as any)("profiles")
           .select("locked_at, lock_kind, lock_until, lock_message")
           .eq("id", uid)
@@ -893,10 +894,9 @@ export function ForgotPanel() {
     }
     setLoading(true);
     try {
-      const { error: err } = await supabase.auth.resetPasswordForEmail(
-        email.trim().toLowerCase(),
-        { redirectTo: `${window.location.origin}/reset-password` },
-      );
+      const { error: err } = await supabase.auth.resetPasswordForEmail(email.trim().toLowerCase(), {
+        redirectTo: `${window.location.origin}/reset-password`,
+      });
       if (err) {
         const message = (err.message ?? "").toLowerCase();
         setError(
