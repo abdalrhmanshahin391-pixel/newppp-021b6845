@@ -72,6 +72,85 @@ export function readReplySelection(
   };
 }
 
+/** One selected piece of an answer: its text, and the table row and cell it sits in (if any). */
+export type ReplyPiece = { text: string; row: number | null; cell: number | null; head: boolean };
+
+/**
+ * The selected pieces laid out for flashcards and questions: a sheet table's rows one per line with
+ * their cells joined ("heiße – اسمي"), its head row left out, other lines as they are. Pure.
+ */
+export function replyPracticeLines(pieces: ReplyPiece[]): string {
+  const lines: string[] = [];
+  let row: number | null = null;
+  let cells: string[] = [];
+  let cell: number | null = null;
+  const flush = () => {
+    const line = cells
+      .map((text) => text.replace(/\s+/g, " ").trim())
+      .filter(Boolean)
+      .join(" – ");
+    if (line) lines.push(line);
+    cells = [];
+  };
+  for (const piece of pieces) {
+    if (piece.head) continue;
+    if (piece.row !== row || piece.row === null) {
+      flush();
+      row = piece.row;
+      cell = piece.cell;
+      cells = [piece.text];
+      continue;
+    }
+    if (piece.cell !== cell) {
+      cell = piece.cell;
+      cells.push(piece.text);
+    } else cells[cells.length - 1] += ` ${piece.text}`;
+  }
+  flush();
+  return lines.join("\n");
+}
+
+/** The selection in an answer as practice text: a table's rows one per line (see above). */
+export function replyPracticeText(selection: ReplySelection): string {
+  const range = selection.range;
+  const start = range.startContainer;
+  const answer = (start instanceof Element ? start : start.parentElement)?.closest(ANSWER);
+  if (!answer) return selection.exact;
+  const rows = new Map<Element, number>();
+  const cellsSeen = new Map<Element, number>();
+  const pieces: ReplyPiece[] = [];
+  const walker = answer.ownerDocument.createTreeWalker(answer, NodeFilter.SHOW_TEXT);
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    const text = node as Text;
+    if (text.parentElement?.closest("[aria-hidden='true']")) continue;
+    if (!range.intersectsNode(text)) continue;
+    let from = 0;
+    let to = text.data.length;
+    if (text === range.startContainer) from = range.startOffset;
+    if (text === range.endContainer) to = range.endOffset;
+    const part = text.data.slice(from, to);
+    if (!part.trim()) continue;
+    const cellElement = text.parentElement?.closest("td,th") ?? null;
+    const rowElement = cellElement?.closest("tr") ?? null;
+    if (rowElement && !rows.has(rowElement)) rows.set(rowElement, rows.size);
+    if (cellElement && !cellsSeen.has(cellElement)) cellsSeen.set(cellElement, cellsSeen.size);
+    pieces.push({
+      text: part,
+      row: rowElement ? (rows.get(rowElement) ?? null) : null,
+      cell: cellElement ? (cellsSeen.get(cellElement) ?? null) : null,
+      head: Boolean(rowElement && rowElement.querySelector("td") === null),
+    });
+  }
+  // Text outside a table runs on: a paragraph's pieces stay one line.
+  const merged: ReplyPiece[] = [];
+  for (const piece of pieces) {
+    const last = merged[merged.length - 1];
+    if (last && last.row === null && piece.row === null) last.text += ` ${piece.text}`;
+    else merged.push({ ...piece });
+  }
+  return replyPracticeLines(merged) || selection.exact;
+}
+
 type HighlightWindow = Window & {
   CSS?: { highlights?: Map<string, unknown> };
   Highlight?: new (...ranges: Range[]) => unknown;

@@ -19,7 +19,8 @@ import {
 } from "@/lib/study/study-practice";
 import type { StudyLessonData } from "@/lib/study/study-types";
 import { PhraseDialog } from "@/components/rita/PhraseDialog";
-import { resolveSelection } from "@/lib/study/study-resolve";
+import { MAX_CONTEXT_CHARS, resolveSelection } from "@/lib/study/study-resolve";
+import { MAX_TABLE_CHARS, MAX_TABLE_PIECES } from "@/lib/study/study-limits";
 import { MAX_PHRASE_CHARS } from "@/lib/rita-phrase";
 import { guideSegmentMap, sectionId } from "@/lib/guides/guide-blocks";
 import {
@@ -42,6 +43,7 @@ import {
   LANGUAGE_NAMES,
   languageFromId,
   languageItems,
+  replyActions,
   replyRingItems,
   RULE_NO_CARDS,
   ringItems,
@@ -50,7 +52,14 @@ import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
 import { GuideFrame, type GuideFrameHandle } from "./GuideFrame";
 import { DEFAULT_ORB, snapToEdge, type OrbPosition } from "./orb-position";
 import { markSelection, readSelection, sectionSegIds, type PageSelection } from "./selection";
-import { markReplySelection, readReplySelection, type ReplySelection } from "./reply-selection";
+import {
+  markReplySelection,
+  readReplySelection,
+  replyPracticeText,
+  type ReplySelection,
+} from "./reply-selection";
+import { checkReplyQuote } from "@/lib/study/reply-quote";
+import { boardMakeCards, boardMakeMcq } from "@/lib/free-talk-board.functions";
 import { readStudyMemory, writeStudyMemory } from "./study-memory";
 import { attachTechSelect, drawSelectionFx } from "./tech-select";
 import { installSoundUnlock, menuOpenSound, setSoundOn, soundOn } from "./tech-sound";
@@ -198,7 +207,11 @@ export function StudyPage({
     const pieces = selection.segIds
       .map((id) => segments.get(id))
       .filter((piece): piece is NonNullable<typeof piece> => Boolean(piece));
-    const kind = classifySelection({ exact: selection.exact, segments: pieces });
+    // A whole table counts as table cells, however many rows (the server reads it the same way).
+    const kind = classifySelection(
+      { exact: selection.exact, segments: pieces },
+      { wholeTables: true },
+    );
     const section = pieces.find((piece) => piece.section)?.section ?? "";
     return { pieces, kind, section };
   }, [segments, selection]);
@@ -363,7 +376,7 @@ export function StudyPage({
               if (!menuOpenRef.current) keepSelection(null);
               return;
             }
-            const next = readSelection(doc);
+            const next = readSelection(doc, MAX_TABLE_PIECES);
             if (!next) return;
             keepSelection(next);
             const piece = next.segIds[0] ? segments.get(next.segIds[0]) : null;
@@ -381,7 +394,7 @@ export function StudyPage({
       doc.addEventListener("selectionchange", () => {
         window.clearTimeout(picking);
         picking = window.setTimeout(() => {
-          const next = readSelection(doc);
+          const next = readSelection(doc, MAX_TABLE_PIECES);
           if (next) {
             keepSelection(next);
             const piece = next.segIds[0] ? segments.get(next.segIds[0]) : null;
@@ -443,6 +456,10 @@ export function StudyPage({
   // Generated practice stays in this lesson visit; retry uses the original selection.
   const makeCardsFn = useEmithServerFn(studyMakeCards);
   const makeMcqFn = useEmithServerFn(studyMakeMcq);
+  // A part of Uzywa's own answer (the left column) goes to the same practice as the free
+  // conversation's chat: its words and the answer around them (Dec 2026).
+  const replyCardsFn = useEmithServerFn(boardMakeCards);
+  const replyMcqFn = useEmithServerFn(boardMakeMcq);
   const [making, setMaking] = useState<PracticeAction | null>(null);
   const [practiceView, setPracticeView] = useState<PracticeView | null>(null);
   const practiceBusy = useRef(false);
@@ -450,6 +467,8 @@ export function StudyPage({
   const lastPractice = useRef<{
     action: PracticeAction;
     selection: { segIds: string[]; exact: string; parts?: string[] };
+    /** Set when the selection is in Uzywa's answer: what the practice is made from. */
+    reply?: { quote: string; context: string };
     /** The cards already made for this selection, per style: switching back is instant. */
     cards?: Partial<Record<CardStyle, StudyCard[]>>;
   } | null>(null);
@@ -460,11 +479,42 @@ export function StudyPage({
     [],
   );
 
+  /**
+   * A selection in Uzywa's answer as practice: its words (a table's rows one per line) and the
+   * answer around them.
+   */
+  function replyPracticeSource(
+    reply: ReplySelection,
+  ): { quote: string; context: string } | undefined {
+    const checked = checkReplyQuote(reply.exact, reply.reply, MAX_TABLE_CHARS);
+    if (!checked.ok) {
+      toast.message(checked.message);
+      return undefined;
+    }
+    const head =
+      `From ${BRAND_NAME}'s written answer in the lesson «${title}» (the learner selected part of it):\n`;
+    return {
+      quote: replyPracticeText(reply).slice(0, 1600),
+      context: (head + checked.context).slice(0, MAX_CONTEXT_CHARS),
+    };
+  }
+
   async function practice(action: PracticeAction, retry = false, wanted?: CardStyle) {
     if (practiceBusy.current) return;
-    const sel = retry ? lastPractice.current?.selection : selectionRef.current;
-    if (!sel || !sel.segIds.length) return;
-    if (!retry && !actions.includes(action)) {
+    const replySel = retry ? null : selectionRef.current ? null : replySelectionRef.current;
+    const reply = retry
+      ? lastPractice.current?.reply
+      : replySel
+        ? replyPracticeSource(replySel)
+        : undefined;
+    if (replySel && !reply) return;
+    const sel: { segIds: string[]; exact: string; parts?: string[] } | null | undefined = retry
+      ? lastPractice.current?.selection
+      : reply
+        ? { segIds: [], exact: reply.quote }
+        : selectionRef.current;
+    if (!sel || (!reply && !sel.segIds.length)) return;
+    if (!retry && !reply && !actions.includes(action)) {
       if (
         action === "make_cards" &&
         (selected?.kind === "rule" || selected?.kind === "arabic_only")
@@ -479,7 +529,7 @@ export function StudyPage({
     };
     // The same selection keeps the cards it already has; a new one starts empty.
     const made = retry ? (lastPractice.current?.cards ?? {}) : {};
-    lastPractice.current = { action, selection: saved, cards: made };
+    lastPractice.current = { action, selection: saved, reply, cards: made };
     const styles = action === "make_cards" ? cardStylesFor(saved.exact) : undefined;
     const style = styles ? (wanted && styles.includes(wanted) ? wanted : styles[0]) : undefined;
     const counts = () =>
@@ -529,9 +579,12 @@ export function StudyPage({
         ...(style ? { style } : {}),
       },
     };
+    const replyInput = reply
+      ? { data: { quote: reply.quote, context: reply.context, ...(style ? { style } : {}) } }
+      : null;
     try {
       if (action === "make_cards") {
-        const result = await makeCardsFn(input);
+        const result = replyInput ? await replyCardsFn(replyInput) : await makeCardsFn(input);
         if (version !== practiceVersion.current) return;
         if (!result.ok) {
           setPracticeView(
@@ -545,7 +598,7 @@ export function StudyPage({
           (view) => view && { ...view, status: "ready", cards: result.cards, counts: counts() },
         );
       } else {
-        const result = await makeMcqFn(input);
+        const result = replyInput ? await replyMcqFn(replyInput) : await makeMcqFn(input);
         if (version !== practiceVersion.current) return;
         if (!result.ok) {
           setPracticeView(
@@ -604,15 +657,30 @@ export function StudyPage({
     }
     if (id === "lang") return setRingMode("language");
     if (id === "lang:back") return setRingMode("main");
-    if (id === "explain_reply") {
-      const reply = replySelectionRef.current;
+    const reply = selectionRef.current ? null : replySelectionRef.current;
+    if (id === "explain_reply" || (reply && (id === "gist" || id === "each_word"))) {
       if (!reply) return;
+      if (id !== "explain_reply" && !replyActions(reply.exact).includes(id as StudyAction)) return;
       setMenuOpen(false);
-      void requests.runReply(reply).then((ok) => {
+      void requests.runReply(reply, id as "explain_reply" | "gist" | "each_word").then((ok) => {
         if (!ok) return;
         document.getSelection()?.removeAllRanges();
         keepReplySelection(null);
       });
+      return;
+    }
+    if (reply && (id === "make_cards" || id === "make_mcq")) {
+      if (!replyActions(reply.exact).includes(id)) return;
+      void practice(id);
+      return;
+    }
+    if (reply && id === "meaning") {
+      if (!replyActions(reply.exact).includes("meaning")) return;
+      const checked = checkReplyQuote(reply.exact, reply.reply);
+      if (!checked.ok) return void toast.message(checked.message);
+      requests.stop();
+      setPhrase({ text: reply.exact, context: checked.context.slice(0, MAX_CONTEXT_CHARS) });
+      setMenuOpen(false);
       return;
     }
     const language = languageFromId(id);
@@ -1002,7 +1070,15 @@ export function StudyPage({
             ringMode === "language"
               ? languageItems(explanation.value)
               : replySelection
-                ? replyRingItems()
+                ? replyRingItems(replySelection.exact).map((item) =>
+                    making && (item.id === "make_cards" || item.id === "make_mcq")
+                      ? {
+                          ...item,
+                          disabled: true,
+                          disabledReason: "استنّى لحد ما يخلص تجهيز التدريب الحالي",
+                        }
+                      : item,
+                  )
                 : ringItems({ actions, kind: selected?.kind }).map((item) =>
                     making && (item.id === "make_cards" || item.id === "make_mcq")
                       ? {

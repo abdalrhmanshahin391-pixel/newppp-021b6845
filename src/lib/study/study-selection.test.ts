@@ -196,3 +196,33 @@ test("a selection may cut words at its ends when each piece's part is inside tha
   );
   assert.deepEqual(mismatch, { ok: false, code: "selection_mismatch" });
 });
+
+test("a whole table of a lesson is table cells, and reaches the model one row per line", () => {
+  // Dec 2026: a learner selected the whole «Mit Freunden: du» table; it was «too big» and the
+  // flashcards and questions gave nothing.
+  const table = all.find((segment) => segment.role === "cell")?.section;
+  assert.ok(table);
+  const pieces = all.filter(
+    (segment) =>
+      segment.section === table && ["cell", "label", "rowlabel", "heading"].includes(segment.role),
+  );
+  const blocks = new Set(pieces.map((segment) => segment.block));
+  assert.ok(blocks.size > 3, "the sample table has a head and several rows");
+  const exact = pieces.map((segment) => segment.text).join(" ");
+  assert.equal(classifySelection({ exact, segments: pieces }), "too_long");
+  assert.equal(classifySelection({ exact, segments: pieces }, { wholeTables: true }), "table_cells");
+  const resolved = resolveSelection(
+    guide,
+    { segIds: pieces.map((segment) => segment.seg), exact },
+    "make_cards",
+  );
+  assert.ok(resolved.ok);
+  assert.equal(resolved.kind, "table_cells");
+  assert.equal(resolved.quote.split("\n").length, blocks.size);
+  // Anything that is not a table keeps the old limits.
+  const mixed = [...pieces, seg("i")];
+  assert.equal(
+    classifySelection({ exact: `${exact} ${seg("i").text}`, segments: mixed }, { wholeTables: true }),
+    "too_long",
+  );
+});

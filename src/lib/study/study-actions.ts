@@ -1,7 +1,12 @@
 // What the floating circle's menu offers for a selection. Pure, tested with node.
 // The kind of selection decides the list: a menu never shows an action that does not fit it.
 import type { GuideSegment, SegmentRole } from "../guides/guide-blocks.ts";
-import { MAX_SELECTION_CHARS, type QuotaGroup } from "./study-limits.ts";
+import {
+  MAX_SELECTION_CHARS,
+  MAX_TABLE_CHARS,
+  MAX_TABLE_PIECES,
+  type QuotaGroup,
+} from "./study-limits.ts";
 
 export const SELECTION_KINDS = [
   "word",
@@ -121,13 +126,37 @@ function words(text: string): string[] {
   return text.split(/\s+/).filter((word) => LETTER.test(word));
 }
 
-/** What kind of piece the learner selected (see the plan, section 7.2). */
-export function classifySelection(input: {
-  exact: string;
-  segments: Pick<GuideSegment, "seg" | "block" | "role" | "lang" | "text">[];
-}): SelectionKind {
+/** Cells of one table (its head row too, and its heading at most), more than one: a table. */
+export function isTableSelection(segments: Pick<GuideSegment, "role">[]): boolean {
+  const cells = segments.filter((segment) => CELL_ROLES.includes(segment.role)).length;
+  return (
+    cells > 1 &&
+    segments.every((segment) => CELL_ROLES.includes(segment.role) || segment.role === "heading")
+  );
+}
+
+/**
+ * What kind of piece the learner selected (see the plan, section 7.2). With `wholeTables` (the
+ * lesson page and its server), a whole table of any number of rows is table cells, not too big.
+ */
+export function classifySelection(
+  input: {
+    exact: string;
+    segments: Pick<GuideSegment, "seg" | "block" | "role" | "lang" | "text">[];
+  },
+  options: { wholeTables?: boolean } = {},
+): SelectionKind {
   const exact = input.exact.trim();
   if (!exact || !LETTER.test(exact) || !input.segments.length) return "non_text";
+  if (
+    options.wholeTables &&
+    isTableSelection(input.segments) &&
+    exact.length <= MAX_TABLE_CHARS &&
+    input.segments.length <= MAX_TABLE_PIECES
+  )
+    return input.segments.every((segment) => segment.lang === "ar") || !LATIN.test(exact)
+      ? "arabic_only"
+      : "table_cells";
   const blocks = new Set(input.segments.map((segment) => segment.block));
   if (exact.length > MAX_SELECTION_CHARS || blocks.size > 3) return "too_long";
   if (input.segments.every((segment) => segment.lang === "ar") || !LATIN.test(exact))

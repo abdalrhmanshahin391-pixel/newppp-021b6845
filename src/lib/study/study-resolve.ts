@@ -2,12 +2,24 @@
 // The browser sends which named pieces were selected (data-seg) and the text it saw. The text must
 // really be in those pieces of the guide, or the request is refused: a selection can never carry
 // new instructions to Uzywa. Uzywa then reads the guide's own text, never the browser's.
-import { guideSegments, normalizeStudyText, type GuideSegment } from "../guides/guide-blocks.ts";
-import type { GuideContent } from "../guides/guide-content.ts";
-import { classifySelection, type SelectionKind, type StudyAction } from "./study-actions.ts";
-import { MAX_SELECTION_CHARS } from "./study-limits.ts";
+import {
+  guideSegments,
+  normalizeStudyText,
+  sectionId,
+  type GuideSegment,
+} from "../guides/guide-blocks.ts";
+import { guideSlides, type GuideContent } from "../guides/guide-content.ts";
+import {
+  classifySelection,
+  isTableSelection,
+  type SelectionKind,
+  type StudyAction,
+} from "./study-actions.ts";
+import { MAX_SELECTION_CHARS, MAX_TABLE_CHARS, MAX_TABLE_PIECES } from "./study-limits.ts";
 
 export const MAX_SELECTED_SEGMENTS = 12;
+/** The most named pieces the page may send: a whole table (any other selection stays at 12). */
+export const MAX_REQUEST_SEGMENTS = MAX_TABLE_PIECES;
 export const MAX_CONTEXT_CHARS = 2400;
 
 export type SelectionInput = {
@@ -82,7 +94,15 @@ export function buildStudyContext(
     if (heading) lines.push(`Section: ${heading}`);
   }
   if (action === "summarize_section" && section) {
-    const blocks = [...new Set(all.filter((s) => s.section === section).map((s) => s.block))];
+    // The whole slide (page) the section is on: a rule's section alone often has one example, and
+    // its table and examples sit in the next sections of the same slide.
+    const index = Number(section.slice(1)) - 1;
+    const slide = guideSlides(content).find((item) => item.sections.includes(index));
+    const ids = new Set((slide?.sections ?? [index]).map(sectionId));
+    if (!ids.has(section)) ids.add(section);
+    const blocks = [
+      ...new Set(all.filter((s) => s.section && ids.has(s.section)).map((s) => s.block)),
+    ];
     lines.push(...blocks.map((block) => `- ${blockText(all, block)}`));
   } else {
     for (const segment of chosen) lines.push(`Selected (${segment.role}): ${segment.text}`);
@@ -110,6 +130,23 @@ export function buildStudyContext(
   return lines.join("\n").slice(0, MAX_CONTEXT_CHARS);
 }
 
+/**
+ * A table selection laid out for the model: its heading, then each row on its own line with its
+ * cells joined ("Wie heißt du? – ما اسمك؟"), so flashcards and questions pair each German line
+ * with its meaning instead of reading the whole table as one run-on sentence.
+ */
+export function tableRows(chosen: GuideSegment[], parts?: Map<string, string>): string {
+  const lines: string[] = [];
+  for (const block of new Set(chosen.map((segment) => segment.block))) {
+    const pieces = chosen.filter((segment) => segment.block === block);
+    const cells = pieces
+      .map((segment) => normalizeStudyText(parts?.get(segment.seg) || segment.text))
+      .filter(Boolean);
+    if (cells.length) lines.push(cells.join(" – "));
+  }
+  return lines.join("\n");
+}
+
 export function resolveSelection(
   content: GuideContent,
   input: SelectionInput,
@@ -120,7 +157,7 @@ export function resolveSelection(
   const byId = new Map(all.map((segment) => [segment.seg, segment]));
   const ids = [...new Set(input.segIds)];
   if (!ids.length) return { ok: false, code: "empty" };
-  if (ids.length > MAX_SELECTED_SEGMENTS) return { ok: false, code: "too_long" };
+  if (ids.length > MAX_REQUEST_SEGMENTS) return { ok: false, code: "too_long" };
   const chosen: GuideSegment[] = [];
   for (const id of ids) {
     const segment = byId.get(id);
@@ -130,7 +167,11 @@ export function resolveSelection(
   // Keep the page order whatever order the browser sent.
   chosen.sort((a, b) => all.indexOf(a) - all.indexOf(b));
   const quote = normalizeStudyText(input.exact);
-  if (quote.length > MAX_SELECTION_CHARS) return { ok: false, code: "too_long" };
+  // A whole table may be bigger than any other selection; everything else keeps the old limits.
+  const table = isTableSelection(chosen);
+  if (!table && ids.length > MAX_SELECTED_SEGMENTS) return { ok: false, code: "too_long" };
+  if (quote.length > (table ? MAX_TABLE_CHARS : MAX_SELECTION_CHARS))
+    return { ok: false, code: "too_long" };
   if (action === "summarize_section") {
     // A whole section is asked for by naming its heading: no text to match.
     const section = chosen[0].section;
@@ -151,12 +192,12 @@ export function resolveSelection(
       ? new Map(input.segIds.map((id, index) => [id, input.parts?.[index] ?? ""]))
       : undefined;
   if (!selectionMatches(quote, chosen, parts)) return { ok: false, code: "selection_mismatch" };
-  const kind = classifySelection({ exact: quote, segments: chosen });
+  const kind = classifySelection({ exact: quote, segments: chosen }, { wholeTables: true });
   if (kind === "too_long" || kind === "non_text")
     return { ok: false, code: kind === "too_long" ? "too_long" : "empty" };
   return {
     ok: true,
-    quote,
+    quote: kind === "table_cells" ? tableRows(chosen, parts) : quote,
     kind,
     segments: chosen,
     blockIds: [...new Set(chosen.map((segment) => segment.block))],

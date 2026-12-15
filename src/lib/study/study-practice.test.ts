@@ -248,13 +248,23 @@ test("the language ring offers the three choices with the current one ticked, an
   assert.equal(languageFromId("make_mcq"), null);
 });
 
-test("a selection in Uzywa's answers keeps the wheel: the explain slice explains simply, the rest dim", () => {
-  const items = replyRingItems();
+test("a selection in Uzywa's answers keeps the wheel and its tools", () => {
+  const items = replyRingItems("Ich أنا heiße اسمي Sara سارة");
   assert.equal(items.length, LESSON_RING_ACTIONS.length);
   assert.equal(items[0]!.id, "explain_reply");
   assert.equal(items[0]!.tone, "reply");
   assert.equal(items[0]!.label, "اشرحلي ببساطة");
-  assert.ok(items.slice(1).every((item) => item.disabled && item.disabledReason));
+  // Dec 2026: a word-by-word table in her answer makes flashcards and questions too.
+  const on = items.filter((item) => !item.disabled).map((item) => item.id);
+  for (const id of ["make_cards", "make_mcq", "gist", "each_word", "meaning"])
+    assert.ok(on.includes(id), id);
+  assert.ok(items.find((item) => item.id === "summarize_section")?.disabled);
+  assert.ok(items.filter((item) => item.disabled).every((item) => item.disabledReason));
+  // Arabic only: no cards and no word-by-word (nothing in German to translate).
+  const arabic = replyRingItems("يعني: أنا اسمي سارة");
+  for (const id of ["make_cards", "each_word", "meaning"])
+    assert.ok(arabic.find((item) => item.id === id)?.disabled, id);
+  assert.ok(!arabic.find((item) => item.id === "make_mcq")?.disabled);
   // Never offered for a piece of the guide.
   for (const kind of ["word", "sentence", "rule", "table_cells"] as const)
     assert.ok(!availableActions(kind).includes("explain_reply"));

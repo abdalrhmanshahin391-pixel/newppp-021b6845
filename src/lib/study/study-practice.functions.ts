@@ -6,6 +6,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { resolveRequest } from "./study-request.functions";
+import { MAX_REQUEST_SEGMENTS } from "./study-resolve";
 import {
   askPracticeModel,
   cleanMcqs,
@@ -25,9 +26,9 @@ const PracticeInput = z.object({
   preview: z.boolean().default(false),
   requestId: z.string().uuid(),
   selection: z.object({
-    segIds: z.array(z.string().max(24)).max(12),
+    segIds: z.array(z.string().max(24)).max(MAX_REQUEST_SEGMENTS),
     exact: z.string().max(4000),
-    parts: z.array(z.string().max(4000)).max(12).optional(),
+    parts: z.array(z.string().max(4000)).max(MAX_REQUEST_SEGMENTS).optional(),
   }),
   /** Flashcards only: the selection's important words, or its whole sentences. */
   style: z.enum(["terms", "sentences"]).optional(),

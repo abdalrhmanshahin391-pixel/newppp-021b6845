@@ -15,10 +15,15 @@ export function looseText(text: string): string {
 export type ReplyQuoteCheck =
   { ok: true; quote: string; context: string } | { ok: false; message: string };
 
-export function checkReplyQuote(quote: string, reply: string): ReplyQuoteCheck {
+/** `max`: how long a selection may be (practice takes a whole table of the answer). */
+export function checkReplyQuote(
+  quote: string,
+  reply: string,
+  max = MAX_SELECTION_CHARS,
+): ReplyQuoteCheck {
   const clean = quote.replace(/\s+/g, " ").trim();
   if (!clean || !LETTER.test(clean)) return { ok: false, message: "حدّد كلمة أو جملة من رد يوزيوا." };
-  if (clean.length > MAX_SELECTION_CHARS) return { ok: false, message: "حدّد جزء أصغر من الرد." };
+  if (clean.length > max) return { ok: false, message: "حدّد جزء أصغر من الرد." };
   const answer = reply.replace(/[ \t]+/g, " ").trim();
   const at = looseText(answer).indexOf(looseText(clean));
   if (at < 0) return { ok: false, message: "ما لقيت هاد الجزء برد يوزيوا. حدّده مرة ثانية." };
