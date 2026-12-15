@@ -357,10 +357,10 @@ try {
     await page.waitForTimeout(300);
     assert.match(await page.locator("aside").textContent(), /Read by 37 learners/);
     await preview(page, "admin-edit", { fullPage: true });
-    await page.getByRole("button", { name: "New message" }).click();
-    await page.getByRole("button", { name: "Publish" }).waitFor();
+    await page.getByRole("button", { name: "New message", exact: true }).click();
+    await page.getByRole("button", { name: "Publish", exact: true }).waitFor();
     assert.equal(
-      await page.getByRole("button", { name: "Publish" }).isDisabled(),
+      await page.getByRole("button", { name: "Publish", exact: true }).isDisabled(),
       true,
       "admin: an empty message can't be published",
     );
