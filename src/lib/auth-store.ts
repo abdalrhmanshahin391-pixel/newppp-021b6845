@@ -82,6 +82,58 @@ let extrasFor: string | null = null;
 // doing so let admin pages read isRealAdmin=false and redirect home.
 const extrasLoaded = new Set<string>();
 
+/**
+ * The account's profile and roles as this device last loaded them. A page that needs the account
+ * used to wait for two more round trips to the database (profile and roles, then the role checks)
+ * on every visit before it could even start loading its own content. Now it starts at once with
+ * the copy from last time, and the fresh copy replaces it a moment later. Display only: the server
+ * checks the real roles on every request.
+ */
+const EXTRAS_KEY = "uzyraAuthExtras";
+type CachedExtras = Pick<
+  AuthSnapshot,
+  "profile" | "isRealAdmin" | "isCommittee" | "isCommitteeHead" | "isGolden"
+>;
+let cachedFor: string | null = null;
+
+function readCachedExtras(uid: string): CachedExtras | null {
+  try {
+    const raw = window.localStorage.getItem(EXTRAS_KEY);
+    const parsed = raw ? (JSON.parse(raw) as { uid?: string; extras?: CachedExtras }) : null;
+    return parsed?.uid === uid && parsed.extras ? parsed.extras : null;
+  } catch {
+    return null;
+  }
+}
+
+function saveCachedExtras(uid: string, extras: CachedExtras) {
+  try {
+    window.localStorage.setItem(EXTRAS_KEY, JSON.stringify({ uid, extras }));
+  } catch {
+    /* storage full or blocked: the next visit waits for the database, as before */
+  }
+}
+
+function clearCachedExtras() {
+  cachedFor = null;
+  try {
+    window.localStorage.removeItem(EXTRAS_KEY);
+  } catch {
+    /* nothing to clear */
+  }
+}
+
+/** Shows last visit's profile and roles at once, while the fresh ones load. */
+function showCachedExtras(uid: string): boolean {
+  if (extrasLoaded.has(uid)) return true;
+  if (cachedFor === uid) return true;
+  const cached = readCachedExtras(uid);
+  if (!cached) return false;
+  cachedFor = uid;
+  emit({ ...cached, loading: false });
+  return true;
+}
+
 function emit(next: Partial<AuthSnapshot>) {
   snapshot = { ...snapshot, ...next };
   for (const l of listeners) l();
@@ -154,13 +206,18 @@ async function loadExtras(uid: string) {
 
   extrasLoaded.add(uid);
   const list = (roles ?? []) as { role: string }[];
-  emit({
+  const extras: CachedExtras = {
     profile: (prof as Profile | null) ?? null,
     isRealAdmin: list.some((r) => r.role === "admin"),
     // A head is a committee member with extra powers.
     isCommittee: list.some((r) => r.role === "committee" || r.role === "committee_head"),
     isCommitteeHead: list.some((r) => r.role === "committee_head"),
     isGolden: list.some((r) => r.role === "golden"),
+  };
+  // Only a complete answer is kept for next time: a failed request must not stick.
+  if (prof && roles !== null) saveCachedExtras(uid, extras);
+  emit({
+    ...extras,
     // Roles are part of "who is this user" — admin pages redirect on
     // !isAdmin, so loading must not clear before the roles are known.
     loading: false,
@@ -196,6 +253,8 @@ function listen(supabase: Awaited<ReturnType<typeof getLegacySupabase>>) {
       if (!uid) {
         extrasFor = null;
         extrasLoaded.clear();
+        // Only a real sign-out forgets the saved copy (a first visit with no session has none).
+        if (event === "SIGNED_OUT") clearCachedExtras();
         emit({
           session: null,
           user: null,
@@ -214,8 +273,9 @@ function listen(supabase: Awaited<ReturnType<typeof getLegacySupabase>>) {
       emit({
         session: s,
         user: sameUser ? snapshot.user : (s?.user ?? null),
-        loading: !extrasLoaded.has(uid),
+        loading: !extrasLoaded.has(uid) && cachedFor !== uid,
       });
+      showCachedExtras(uid);
       if (changed || event === "USER_UPDATED") {
         if (event === "USER_UPDATED") {
           extrasFor = null;
@@ -250,7 +310,12 @@ async function readSession(supabase: Awaited<ReturnType<typeof getLegacySupabase
       emit({ session: null, user: null, loading: false });
       return;
     }
-    emit({ session: s, user: s.user, loading: !extrasLoaded.has(s.user.id) });
+    emit({
+      session: s,
+      user: s.user,
+      loading: !extrasLoaded.has(s.user.id) && cachedFor !== s.user.id,
+    });
+    showCachedExtras(s.user.id);
     await loadExtras(s.user.id);
   } catch {
     emit({ session: null, user: null, loading: false });
