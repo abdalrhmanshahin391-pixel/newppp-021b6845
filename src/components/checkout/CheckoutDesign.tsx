@@ -837,8 +837,8 @@ export function CheckoutDesign({
 
           <p className="co-legal">
             {pack
-              ? "You are charged once for this top-up. It does not renew; buy again whenever you like. Unused top-ups can be refunded within 14 days."
-              : "Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. First payments can be refunded within 14 days."}
+              ? "You are charged once for this top-up. It does not renew; buy again whenever you like. You can get a full refund within 30 days, no reason needed."
+              : "Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within 30 days, no reason needed."}
           </p>
 
           <p className="co-mor">
