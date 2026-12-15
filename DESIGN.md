@@ -143,17 +143,24 @@ and summaries (a shared link asks the visitor to sign in first).
   to …» card renders `SignInRedirect` there instead. The site has one sign-in: the pages at
   `/start`, `/login`, `/register`, `/forgot-password` and `/reset-password`, never a second panel,
   card or window.
-- **Their look (Nov 2026, `AuthFrame` in `src/components/auth/AuthPage.tsx`, `auth.css`):** the home
-  page's language: the shared top bar (Home on the welcome page, Back on the forms), the home
-  hero's field of black marks behind the whole page, Google Sans Flex. The welcome page is a
-  centred hero: «[cube] Welcome to Uzywa», the headline in light 450 rising word by word, a black
-  «Get started →» pill and a white «I already have an account» pill (stacked on phones), and the
-  terms line. Every form (sign in, sign up, reset, new password) sits in one white card (28px
-  corners, hairline, soft shadow) that starts with the cube: a muted hint, a 32px light title, soft
-  grey fields that turn white with a black edge while typing, a black pill for the action, a white
-  one for Google, links underlined in grey. Sign-up keeps its three short steps with a thin black
-  progress line. Problems are a soft red note (username ideas as pills). No blue rings, no ink
-  frames.
+- **Their look (Dec 2026, `AuthFrame` in `src/components/auth/AuthPage.tsx`, `auth.css`,
+  `AuthEmith.tsx`):** the call window's look. A near-black page (`#0c0c10`), the top bar as a dark
+  pill (Home on the welcome page, Back on the forms), and `SplashField` in white marks behind
+  everything, dimmed behind the words.
+  - **Welcome page** (the owner's pick, keep it): the marks ringing out on a loop from Emith's
+    **round portal** (a deep blue disc, a hairline rim with a slow light running round it, Emith
+    arms up («cheer») from the waist, her arms and head stepping out over the top), then the
+    headline in white rising word by word, a white «Get started →» pill, a dark «I already have an
+    account» pill, the terms line. No «Welcome to Uzywa» pill under her (removed at the owner's
+    request). Never the backpack pose («wave»).
+  - **Forms** (sign-in, sign-up, forgot and reset password): the old card, dark now, at the
+    owner's request (big Emith on the forms was tried and dropped). One dark card (28px corners,
+    hairline, blue glow along the top) that starts with Uzywa's cube, the marks ringing out once
+    from the cube and then holding still. Dark fields with a blue focus ring, a white pill for the
+    action with a spinner while it works, Google's own dark button, a blue progress line for
+    sign-up's three steps, problems as a dark red note.
+  - Checked by `scripts/check-auth-look.mjs` (every page at 390, 834, 1194 and 1280 wide in Arabic
+    and English: black page, Emith or the cube in its room, no backpack picture, plus each flow).
 - **No profile step:** there is no «let's set up your profile» page after sign-up. A new account
   gets its name and username when it is made (the `handle_new_user` trigger); the rest is in
   Settings. Old links to `/welcome` go straight on to where they were heading.

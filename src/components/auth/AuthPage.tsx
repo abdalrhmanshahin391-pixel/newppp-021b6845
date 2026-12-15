@@ -1,16 +1,20 @@
 import "./auth.css";
-import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useRef, useState, type ReactNode, type Ref } from "react";
 import { Link, useNavigate } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import { UzyraWordmark } from "@/components/brand/UzyraWordmark";
 import { AUTH_PATHS, beginAuthPage, subscribeAuthDialog, type AuthMode } from "@/lib/auth-dialog";
 import { ForgotPanel, SignInPanel, SignUpPanel } from "./AuthPanels";
+import { SplashField } from "@/components/language/SplashField";
+import { AuthEmith } from "./AuthEmith";
 import { RitaCube } from "@/components/rita-study/RitaCube";
-import { useDotField } from "@/components/page-hero/useDotField";
 import { useAuthCopy } from "./auth-copy";
 
 export type AuthStep = AuthMode | "welcome";
+
+/** The welcome page's soft ring, in seconds (the call window rings every 1.2s). */
+const RING_EVERY_S = 2.6;
 
 /** A headline whose words rise into place one after another. */
 function Rising({ text, className }: { text: string; className: string }) {
@@ -30,19 +34,21 @@ function Rising({ text, className }: { text: string; className: string }) {
 }
 
 /** Uzywa's cube, in its idle life, at the size its wrapper gives it. */
-function Cube({ className }: { className: string }) {
+function Cube({ className, cubeRef }: { className: string; cubeRef?: Ref<HTMLSpanElement> }) {
   const levels = useRef({ input: 0, output: 0 });
   return (
-    <span className={className} aria-hidden="true">
+    <span ref={cubeRef} className={className} aria-hidden="true">
       <RitaCube levelsRef={levels} mode="idle" label="" />
     </span>
   );
 }
 
 /**
- * The frame of every sign-in page, in the home page's language: the shared top bar, the home
- * hero's field of black marks behind everything, and the content centred on it. A form sits in one
- * white card that starts with the cube. `back` is where the top bar's link goes.
+ * The frame of every sign-in page on a black page, in the call window's look: the field of white
+ * marks ringing out behind the content. The welcome page rings from Emith's round portal (where the
+ * call window has Uzywa), softly on a loop. A form is the old card, dark now: one card that starts
+ * with Uzywa's cube, the marks ringing out once from the cube and then holding still so nothing
+ * moves while someone types. `back` is where the top bar's link goes.
  */
 export function AuthFrame({
   welcome = false,
@@ -54,15 +60,14 @@ export function AuthFrame({
   children: ReactNode;
 }) {
   const { t, ar } = useAuthCopy();
-  const main = useRef<HTMLElement>(null);
-  const field = useRef<HTMLCanvasElement>(null);
-  useDotField(main, field);
+  const figure = useRef<HTMLSpanElement>(null);
+  const words = useRef<HTMLDivElement>(null);
   return (
     <div
-      className={`edith-premium edith-light ua ${welcome ? "ua--welcome" : "ua--form"}`}
+      className={`edith-premium ua ${welcome ? "ua--welcome" : "ua--form"}`}
       dir={ar ? "rtl" : "ltr"}
     >
-      <header className="rh-bar">
+      <header className="rh-bar ua-top">
         <div className="rh-bar-inner uz-header-shell">
           <Link to="/" aria-label="Uzywa" className="rh-logo shrink-0">
             <UzyraWordmark size={16} />
@@ -79,14 +84,24 @@ export function AuthFrame({
           )}
         </div>
       </header>
-      <main ref={main} className="ua-main">
-        <canvas ref={field} className="ua-marks" aria-hidden="true" />
+      <main className="ua-main">
+        <SplashField
+          origin={figure}
+          quiet={words}
+          tone="white"
+          ringEvery={welcome ? RING_EVERY_S : undefined}
+        />
         <section className="ua-body">
           {welcome ? (
-            children
+            <div className="ua-welcome">
+              <AuthEmith figureRef={figure} pose="cheer" className="ua-orb--hero" />
+              <div ref={words} className="ua-welcome-words">
+                {children}
+              </div>
+            </div>
           ) : (
-            <div className="ua-form">
-              <Cube className="ua-cube" />
+            <div ref={words} className="ua-form">
+              <Cube cubeRef={figure} className="ua-cube" />
               {children}
             </div>
           )}
@@ -97,8 +112,8 @@ export function AuthFrame({
 }
 
 /**
- * The welcome page and the sign-in, sign-up and reset pages. The welcome page is the home hero's
- * top: «[cube] Welcome to Uzywa», a light headline, one black pill and one white. The forms switch
+ * The welcome page and the sign-in, sign-up and reset pages. The welcome page is Emith arms up in
+ * her portal, a light headline, one white pill and one dark. The forms switch
  * pages and finish through this page; sign-up asks two things per card (see SignUpPanel).
  */
 export function AuthPage({ mode, next }: { mode: AuthStep; next?: string }) {
@@ -151,11 +166,7 @@ export function AuthPage({ mode, next }: { mode: AuthStep; next?: string }) {
   return (
     <AuthFrame welcome={welcome} back={{ to: "/start", search: { next } }}>
       {welcome ? (
-        <div className="ua-welcome">
-          <p className="ua-kicker">
-            <Cube className="ua-kicker-cube" />
-            {t.welcomeTo} {ar ? "يوزيوا" : "Uzywa"}
-          </p>
+        <>
           <Rising text={t.startHeadline} className="ua-display" />
           <div className="ua-actions">
             <Link to="/register" search={{ next }} className="ua-btn ua-btn--primary ua-go">
@@ -177,7 +188,7 @@ export function AuthPage({ mode, next }: { mode: AuthStep; next?: string }) {
             </Link>
             .
           </p>
-        </div>
+        </>
       ) : (
         <div key={shown} className="ua-panel">
           {shown === "signin" && <SignInPanel next={target} />}

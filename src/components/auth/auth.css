@@ -1,26 +1,52 @@
 /* ===========================================================================
-   Welcome, sign in, sign up and reset (AuthFrame / AuthPage, `ua-`), in the home page's language
-   (Nov 2026): Google Sans Flex, black and white with neutral greys, round pills, the home hero's
-   field of black marks behind the page. The welcome page is a centred hero («[cube] Welcome to
-   Uzywa», a light headline, one black pill and one white); a form sits in one white card that
-   starts with the cube. Sign-up cards slide out one way and in from the other. Reduced motion
-   keeps everything still.
+   Welcome, sign in, sign up and reset (AuthFrame / AuthPage, `ua-`), in the call window's look
+   (Dec 2026): a black page (#0c0c10), the field of white marks opening out in rings, white text, a
+   white pill for the main action and dark outlined pills for the rest. The welcome page is Emith
+   arms up in her round portal, a light headline and two pills; a form is the old card, dark now,
+   starting with Uzywa's cube. Uzywa's blue (#3c82f6) is the only colour: focus rings, the progress
+   line, a ticked box. Sign-up cards slide out one way and in from the other.
    =========================================================================== */
 .ua {
   --ua-font: "Uzyra Arabic", "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
-  --ua-ink: #121212;
-  --ua-muted: #5f5f67;
-  --ua-line: #e4e4e7;
-  --ua-soft: #f4f4f5;
-  --ua-red: #b42318;
+  --ua-bg: #0c0c10;
+  --ua-card: #131318;
+  --ua-ink: #f5f5f7;
+  --ua-muted: #a4a4ae;
+  --ua-line: rgb(255 255 255 / 0.1);
+  --ua-soft: rgb(255 255 255 / 0.05);
+  --ua-blue: #3c82f6;
+  --ua-focus: #8db4ff;
+  --ua-red: #ffb4ab;
   --ua-out: cubic-bezier(0.22, 1, 0.36, 1);
   display: flex;
   flex-direction: column;
   min-height: 100dvh;
   overflow: clip;
-  background: #fff;
+  background: var(--ua-bg);
   color: var(--ua-ink);
   font-family: var(--ua-font);
+  color-scheme: dark;
+}
+
+/* The top bar: the site's pill, dark on the black page */
+.ua .ua-top {
+  position: relative;
+  z-index: 2;
+  color: var(--ua-ink);
+}
+.ua .ua-top .uz-header-shell {
+  border-color: rgb(255 255 255 / 0.08);
+  background: rgb(255 255 255 / 0.04);
+  color: var(--ua-ink);
+}
+.ua .ua-top .rh-link {
+  color: var(--ua-ink);
+}
+.ua .ua-top .rh-logo:focus-visible,
+.ua .ua-top .rh-link:focus-visible {
+  border-radius: 8px;
+  outline: 2px solid var(--ua-focus);
+  outline-offset: 3px;
 }
 .ua-back {
   gap: 6px;
@@ -33,13 +59,6 @@
   flex: 1;
   width: 100%;
 }
-.ua-marks {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  -webkit-mask-image: radial-gradient(120% 90% at 50% 30%, #000 35%, transparent 80%);
-  mask-image: radial-gradient(120% 90% at 50% 30%, #000 35%, transparent 80%);
-}
 .ua-body {
   position: relative;
   z-index: 1;
@@ -47,48 +66,166 @@
   align-content: center;
   justify-items: center;
   width: 100%;
-  padding: 56px 20px 72px;
+  padding: 40px 20px 72px;
 }
 
-/* ── Welcome: the home hero's top ── */
+/* ── Emith's portal: where the call window has Uzywa. A deep blue disc with a hairline rim and a
+   slow light running round it; Emith from the waist up inside, her raised arms and head stepping
+   out over the top. Everything is sized from --orb (the disc's width). ── */
+.ua-orb {
+  --orb: 220px;
+  position: relative;
+  display: block;
+  flex: none;
+  width: var(--orb);
+  height: var(--orb);
+  /* room for her head and hands above the disc */
+  margin-top: calc(var(--orb) * 0.2);
+  isolation: isolate;
+  animation: ua-orb-in 900ms var(--ua-out) backwards;
+}
+.ua-orb-glow {
+  position: absolute;
+  inset: -42%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    rgb(60 130 246 / 0.32),
+    rgb(60 130 246 / 0.1) 55%,
+    rgb(60 130 246 / 0) 100%
+  );
+  pointer-events: none;
+}
+.ua-orb-disc {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(85% 70% at 50% 24%, rgb(78 140 255 / 0.55), rgb(78 140 255 / 0) 70%),
+    radial-gradient(circle at 50% 50%, #142a66 0%, #0d1a40 52%, #080d1f 100%);
+  box-shadow:
+    inset 0 0 0 1px rgb(150 188 255 / 0.32),
+    inset 0 calc(var(--orb) * -0.12) calc(var(--orb) * 0.2) rgb(0 0 0 / 0.45),
+    0 calc(var(--orb) * 0.12) calc(var(--orb) * 0.4) calc(var(--orb) * -0.1) rgb(28 72 190 / 0.55);
+}
+/* A thin light that runs slowly round the rim, like the call window's ring while it connects */
+.ua-orb-run {
+  position: absolute;
+  inset: -1px;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    rgb(141 180 255 / 0) 0deg,
+    rgb(141 180 255 / 0) 220deg,
+    rgb(190 214 255 / 0.95) 320deg,
+    rgb(141 180 255 / 0) 360deg
+  );
+  -webkit-mask: radial-gradient(
+    farthest-side,
+    transparent calc(100% - 2px),
+    #000 calc(100% - 1.5px)
+  );
+  mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px));
+  animation: ua-turn 7s linear infinite;
+  pointer-events: none;
+}
+/* Emith is cut by the disc below its middle and free above it, so she steps out of the top. The cut
+   box reaches 0.4 × orb above the disc and 0.25 × orb past each side; the disc's middle is 0.9 × orb
+   down it. */
+.ua-orb-cut {
+  position: absolute;
+  top: calc(var(--orb) * -0.4);
+  left: calc(var(--orb) * -0.25);
+  width: calc(var(--orb) * 1.5);
+  height: calc(var(--orb) * 1.4);
+  pointer-events: none;
+  -webkit-mask-image:
+    linear-gradient(#000, #000),
+    radial-gradient(
+      circle at 50% calc(var(--orb) * 0.9),
+      #000 calc(var(--orb) * 0.5 - 1px),
+      transparent calc(var(--orb) * 0.5)
+    );
+  -webkit-mask-size:
+    100% calc(var(--orb) * 0.9),
+    100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-image:
+    linear-gradient(#000, #000),
+    radial-gradient(
+      circle at 50% calc(var(--orb) * 0.9),
+      #000 calc(var(--orb) * 0.5 - 1px),
+      transparent calc(var(--orb) * 0.5)
+    );
+  mask-size:
+    100% calc(var(--orb) * 0.9),
+    100% 100%;
+  mask-repeat: no-repeat;
+}
+.ua-orb-lift,
+.ua-orb-float {
+  position: absolute;
+  inset: 0;
+  display: block;
+  transform-origin: 50% 90%;
+}
+.ua-orb-float {
+  animation: ua-float 3.4s ease-in-out infinite alternate;
+}
+.ua-orb-float img {
+  position: absolute;
+  /* her picture is 1.15 × the disc wide; the top of her bun sits just inside the disc's top */
+  top: calc(var(--orb) * 0.23);
+  left: 50%;
+  width: calc(var(--orb) * 1.15);
+  height: auto;
+  max-width: none;
+  margin-left: calc(var(--orb) * -0.575);
+  opacity: 0;
+  user-select: none;
+  -webkit-user-drag: none;
+  transition: opacity 220ms ease;
+}
+/* The thinking picture has her a little to the start of its frame and a little lower */
+.ua-orb-float img[data-pose="think"] {
+  top: calc(var(--orb) * 0.28);
+  margin-left: calc(var(--orb) * -0.5);
+}
+.ua-orb-float img[data-on] {
+  opacity: 1;
+}
+.ua-orb--hero {
+  --orb: clamp(168px, 26vh, 236px);
+  margin-bottom: 30px;
+}
+
+/* ── Welcome ── */
 .ua-welcome {
   display: grid;
   justify-items: center;
   width: min(100%, 760px);
   text-align: center;
 }
-.ua-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0 0 20px;
-  font-size: 17px;
-  font-weight: 500;
-  animation: ua-up 500ms var(--ua-out) backwards;
-}
-.ua-kicker-cube {
+.ua-welcome-words {
   display: grid;
-  width: 30px;
-  height: 30px;
-}
-.ua-kicker-cube > *,
-.ua-cube > * {
+  justify-items: center;
   width: 100%;
-  height: 100%;
 }
 .edith-premium.ua .ua-display {
+  max-width: 22em;
   margin: 0;
   color: var(--ua-ink);
   font-family: var(--ua-font);
-  font-size: clamp(32px, 4.6vw, 56px) !important;
+  font-size: clamp(30px, 4.4vw, 52px) !important;
   font-weight: 450 !important;
-  line-height: 1.1 !important;
+  line-height: 1.12 !important;
   letter-spacing: -0.03em;
   text-wrap: balance;
 }
 [dir="rtl"].ua .ua-display {
   letter-spacing: 0;
-  line-height: 1.3 !important;
+  line-height: 1.35 !important;
 }
 .ua-word {
   display: inline-block;
@@ -99,7 +236,7 @@
 }
 .ua-word > span {
   display: inline-block;
-  animation: ua-rise 700ms var(--ua-out) calc(120ms + var(--w) * 50ms) backwards;
+  animation: ua-rise 700ms var(--ua-out) calc(160ms + var(--w) * 50ms) backwards;
 }
 .ua-actions {
   display: flex;
@@ -107,12 +244,12 @@
   justify-content: center;
   gap: 12px;
   width: 100%;
-  margin-top: 36px;
-  animation: ua-up 600ms var(--ua-out) 350ms backwards;
+  margin-top: 32px;
+  animation: ua-up 600ms var(--ua-out) 380ms backwards;
 }
 .ua-actions .ua-btn {
   width: auto;
-  min-width: 13rem;
+  min-width: 14rem;
 }
 .ua-fine {
   margin: 20px 0 0;
@@ -121,31 +258,39 @@
   line-height: 1.6;
 }
 .ua-welcome .ua-fine {
-  animation: ua-up 600ms var(--ua-out) 450ms backwards;
+  animation: ua-up 600ms var(--ua-out) 460ms backwards;
 }
 
-/* ── A form: one white card that starts with the cube ── */
-.ua-form {
-  width: min(100%, 460px);
-  padding: 32px;
-  border: 1px solid var(--ua-line);
-  border-radius: 28px;
-  background: #fff;
-  box-shadow:
-    0 1px 2px rgb(18 18 18 / 0.04),
-    0 28px 64px -32px rgb(18 18 18 / 0.28);
-  animation: ua-up 600ms var(--ua-out) 80ms backwards;
-}
+/* ── A form: the old card, dark now. One card that starts with Uzywa's cube, the white marks
+   ringing out once from the cube behind it. ── */
 .ua-cube {
   display: grid;
   width: 44px;
   height: 44px;
   margin-bottom: 20px;
 }
+.ua-cube > * {
+  width: 100%;
+  height: 100%;
+}
+.ua-form {
+  position: relative;
+  width: min(100%, 448px);
+  padding: 32px;
+  border: 1px solid rgb(255 255 255 / 0.09);
+  border-radius: 28px;
+  background:
+    radial-gradient(120% 60% at 50% 0%, rgb(60 130 246 / 0.12), rgb(60 130 246 / 0) 70%),
+    linear-gradient(180deg, #17171d 0%, var(--ua-card) 100%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.06),
+    0 40px 120px -40px rgb(0 0 0 / 0.9);
+  animation: ua-up 600ms var(--ua-out) 80ms backwards;
+}
 .ua-panel {
   animation: ua-up 500ms var(--ua-out) 160ms backwards;
 }
-/* The card inside the form is just its heading and fields now: the white card is .ua-form. */
+/* The card inside the form is just its heading and fields: the dark card is .ua-form. */
 .ua-card {
   padding: 0;
   border: 0;
@@ -171,7 +316,7 @@
   line-height: 1.35 !important;
 }
 
-/* Buttons: round pills, black for the action, white with a hairline for the other */
+/* Buttons: round pills, white for the action, dark with a light edge for the rest */
 .ua-btn {
   display: inline-flex;
   align-items: center;
@@ -194,6 +339,7 @@
   transition:
     background-color 160ms ease,
     border-color 160ms ease,
+    box-shadow 160ms ease,
     transform 120ms var(--ua-out);
 }
 .ua-btn:active {
@@ -203,22 +349,26 @@
   opacity: 0.5;
   pointer-events: none;
 }
+.ua-btn[aria-busy="true"]:disabled {
+  opacity: 0.8;
+}
 .ua-btn--primary {
-  background: var(--ua-ink);
-  color: #fff;
+  background: #fff;
+  color: #0c0c10;
+  box-shadow: 0 10px 30px -12px rgb(255 255 255 / 0.35);
 }
 .ua-btn--ghost {
-  border-color: var(--ua-line);
-  background: #fff;
+  border-color: rgb(255 255 255 / 0.16);
+  background: rgb(255 255 255 / 0.04);
   color: var(--ua-ink);
 }
 @media (hover: hover) and (pointer: fine) {
   .ua-btn--primary:hover {
-    background: #000;
+    background: #e8e8ee;
   }
   .ua-btn--ghost:hover {
-    border-color: #c9c9cf;
-    background: #fafafa;
+    border-color: rgb(255 255 255 / 0.28);
+    background: rgb(255 255 255 / 0.08);
   }
   .ua-go:hover svg {
     transform: translateX(4px);
@@ -235,11 +385,11 @@
 .ua-eye:focus-visible,
 .ua-chip:focus-visible,
 .ua-check:focus-visible {
-  outline: 2px solid var(--ua-ink);
+  outline: 2px solid var(--ua-focus);
   outline-offset: 3px;
 }
 
-/* Fields: soft grey, black edge when typing */
+/* Fields: dark, a blue edge when typing */
 .ua-stack {
   display: grid;
   gap: 16px;
@@ -249,6 +399,7 @@
   gap: 8px;
 }
 .ua-label {
+  color: #e4e4ea;
   font-size: 14.5px;
   font-weight: 500;
 }
@@ -256,33 +407,44 @@
   width: 100%;
   height: 52px;
   padding: 0 18px;
-  border: 1px solid transparent;
+  border: 1px solid var(--ua-line);
   border-radius: 16px;
   background: var(--ua-soft);
   color: var(--ua-ink);
   font: inherit;
   font-size: 16px;
   outline: none;
+  caret-color: var(--ua-blue);
   transition:
     border-color 160ms ease,
-    background-color 160ms ease;
+    background-color 160ms ease,
+    box-shadow 160ms ease;
 }
 .ua-input::placeholder {
-  color: #8a8a93;
+  color: #8b8b96;
+}
+.ua-input:hover {
+  border-color: rgb(255 255 255 / 0.18);
 }
 .ua-input:focus {
-  border-color: var(--ua-ink);
-  background: #fff;
+  border-color: #6ea0ff;
+  background: rgb(255 255 255 / 0.07);
+  box-shadow: 0 0 0 4px rgb(60 130 246 / 0.2);
 }
 [dir="rtl"] .ua-input[dir="ltr"] {
   text-align: right;
 }
-.ua-input:-webkit-autofill {
+/* Browser autofill keeps the dark field instead of painting it yellow or white */
+.ua-input:-webkit-autofill,
+.ua-input:-webkit-autofill:hover {
   -webkit-text-fill-color: var(--ua-ink);
-  box-shadow: 0 0 0 100px var(--ua-soft) inset;
+  box-shadow: 0 0 0 100px #1c1c22 inset;
+  caret-color: var(--ua-ink);
 }
 .ua-input:-webkit-autofill:focus {
-  box-shadow: 0 0 0 100px #fff inset;
+  box-shadow:
+    0 0 0 100px #202027 inset,
+    0 0 0 4px rgb(60 130 246 / 0.2);
 }
 .ua-pw {
   position: relative;
@@ -326,6 +488,9 @@
   align-items: flex-start;
   line-height: 1.5;
 }
+.ua-check-row--top .ua-check {
+  margin-top: 1px;
+}
 .ua-check {
   display: grid;
   flex: none;
@@ -333,9 +498,9 @@
   width: 22px;
   height: 22px;
   margin: 0;
-  border: 1.5px solid #a1a1aa;
+  border: 1.5px solid #6b6b76;
   border-radius: 7px;
-  background: #fff;
+  background: transparent;
   cursor: pointer;
   appearance: none;
   transition:
@@ -353,8 +518,8 @@
   transition: transform 180ms var(--ua-out);
 }
 .ua-check:checked {
-  border-color: var(--ua-ink);
-  background: var(--ua-ink);
+  border-color: var(--ua-blue);
+  background: var(--ua-blue);
 }
 .ua-check:checked::after {
   transform: rotate(-45deg) scale(1);
@@ -367,7 +532,7 @@
   font: inherit;
   font-weight: 500;
   text-decoration: underline;
-  text-decoration-color: #c9c9cf;
+  text-decoration-color: rgb(255 255 255 / 0.32);
   text-underline-offset: 4px;
   cursor: pointer;
   transition: text-decoration-color 160ms ease;
@@ -393,9 +558,18 @@
   height: 1px;
   background: var(--ua-line);
 }
-/* «Continue with Google»: first on the sign-in and sign-up cards, above the email form. */
-.ua-google {
-  border-color: #d4d4d8;
+/* «Continue with Google»: Google's dark button (its own fill, edge and text colours), first on
+   the sign-in and sign-up cards, above the email form. */
+.ua-btn.ua-google {
+  border-color: #8e918f;
+  background: #131314;
+  color: #e3e3e3;
+}
+@media (hover: hover) and (pointer: fine) {
+  .ua-btn.ua-google:hover {
+    border-color: #b4b7b5;
+    background: #1c1c1e;
+  }
 }
 .ua-google svg {
   flex: none;
@@ -408,8 +582,8 @@
   flex: none;
   width: 18px;
   height: 18px;
-  border: 2px solid var(--ua-line);
-  border-top-color: var(--ua-ink);
+  border: 2px solid rgb(128 128 140 / 0.4);
+  border-top-color: currentColor;
   border-radius: 50%;
   animation: ua-spin 700ms linear infinite;
 }
@@ -450,9 +624,9 @@
   gap: 4px;
   margin: 0 0 16px;
   padding: 14px 16px;
-  border: 1px solid #fecdca;
+  border: 1px solid rgb(255 107 94 / 0.3);
   border-radius: 16px;
-  background: #fef3f2;
+  background: rgb(255 77 64 / 0.1);
   color: var(--ua-red);
   font-size: 15px;
   line-height: 1.5;
@@ -466,6 +640,7 @@
 }
 .ua-alert-title {
   margin: 0;
+  color: #ffd6d0;
   font-weight: 500;
 }
 .ua-alert-action {
@@ -483,9 +658,9 @@
 .ua-chip {
   min-height: 40px;
   padding: 0 14px;
-  border: 1px solid #fecdca;
+  border: 1px solid rgb(255 107 94 / 0.35);
   border-radius: 999px;
-  background: #fff;
+  background: rgb(255 255 255 / 0.04);
   color: var(--ua-ink);
   font-size: 14px;
   font-weight: 500;
@@ -504,13 +679,14 @@
   margin-bottom: 24px;
   overflow: clip;
   border-radius: 999px;
-  background: var(--ua-soft);
+  background: rgb(255 255 255 / 0.08);
 }
 .ua-progress span {
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: var(--ua-ink);
+  background: var(--ua-blue);
+  box-shadow: 0 0 12px rgb(60 130 246 / 0.6);
   transform-origin: left;
   transition: transform 450ms var(--ua-out);
 }
@@ -557,30 +733,22 @@
 .ua-sent p {
   margin: 0;
 }
-.ua-tick {
-  display: grid;
-  place-items: center;
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  background: var(--ua-ink);
-  color: #fff;
-  animation: ua-pop 500ms cubic-bezier(0.34, 1.4, 0.64, 1) backwards;
-}
 
 /* Phones: the card is the page */
 @media (max-width: 639px) {
   .ua-body {
     align-content: start;
-    padding: 32px 16px 56px;
+    padding: 24px 16px 48px;
   }
   .ua--welcome .ua-body {
     align-content: center;
   }
+  .ua-orb--hero {
+    --orb: min(52vw, 26vh, 210px);
+  }
   .ua-form {
-    padding: 28px 20px;
+    padding: 34px 20px 24px;
     border-radius: 24px;
-    box-shadow: 0 18px 48px -32px rgb(18 18 18 / 0.3);
   }
   .ua-actions {
     flex-direction: column;
@@ -588,11 +756,27 @@
   .ua-actions .ua-btn {
     width: 100%;
   }
-  .ua-kicker {
-    font-size: 16px;
-  }
 }
 
+@keyframes ua-float {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-2.5%);
+  }
+}
+@keyframes ua-turn {
+  to {
+    transform: rotate(1turn);
+  }
+}
+@keyframes ua-orb-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.94);
+  }
+}
 @keyframes ua-rise {
   from {
     transform: translateY(105%);
@@ -628,12 +812,6 @@
   }
   80% {
     transform: translateX(1px);
-  }
-}
-@keyframes ua-pop {
-  from {
-    opacity: 0;
-    transform: scale(0.6);
   }
 }
 

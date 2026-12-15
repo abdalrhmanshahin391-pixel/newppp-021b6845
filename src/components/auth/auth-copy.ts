@@ -84,8 +84,7 @@ const EN = {
   usernameTaken: "That username is already in use",
   usernameTakenHint: "Usernames are unique on Uzywa. Here are a few that are free right now:",
   phoneTaken: "This phone number already has an account",
-  phoneTakenHint:
-    "You can sign in with that account, or leave the phone field empty and add a different number later.",
+  phoneTakenHint: "You can sign in with that account, or use a different phone number.",
   emailTaken: "You already have an account with this email",
   emailTakenHint:
     "Sign in to pick up where you left off, or reset your password if you don't remember it.",
@@ -214,7 +213,7 @@ const AR: AuthCopy = {
   usernameTaken: "اسم المستخدم هاد مستخدم",
   usernameTakenHint: "أسماء المستخدمين ما بتتكرر. هاي كم اسم فاضي هلأ:",
   phoneTaken: "رقم الهاتف هاد إله حساب",
-  phoneTakenHint: "فيك تدخل بهاد الحساب، أو تترك خانة الهاتف فاضية وتضيف رقم ثاني لاحقاً.",
+  phoneTakenHint: "فيك تدخل بهاد الحساب، أو تستخدم رقم هاتف ثاني.",
   emailTaken: "عندك حساب بهاد الإيميل",
   emailTakenHint: "سجّل دخول وكمّل من وين وقفت، أو غيّر كلمة السر إذا نسيتها.",
   strongerPassword: "اختر كلمة سر أقوى",
