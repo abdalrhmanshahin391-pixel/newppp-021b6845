@@ -66,11 +66,27 @@ const watchScript = () => {
 // Frames and canvas drawing per second at a few scroll positions of the page.
 async function motion(page) {
   const spots = [];
-  for (const fraction of [0, 0.15, 0.3, 0.5]) {
-    await page.evaluate(
-      (f) => window.scrollTo(0, (document.documentElement.scrollHeight - innerHeight) * f),
-      fraction,
-    );
+  for (const fraction of [0, ".uz-intro-canvas", 0.3, 0.5]) {
+    if (typeof fraction === "string") {
+      // Scroll like a person: in steps, so the card's scroll-driven growth sees each position.
+      await page.evaluate(async (sel) => {
+        const el = document.querySelector(sel);
+        if (!el) return;
+        const r = el.getBoundingClientRect();
+        const goal = window.scrollY + r.top - (innerHeight - r.height) / 2;
+        const from = window.scrollY;
+        for (let i = 1; i <= 12; i += 1) {
+          window.scrollTo(0, from + ((goal - from) * i) / 12);
+          await new Promise((done) => setTimeout(done, 80));
+        }
+      }, fraction);
+      await page.waitForTimeout(1500);
+    } else {
+      await page.evaluate(
+        (f) => window.scrollTo(0, (document.documentElement.scrollHeight - innerHeight) * f),
+        fraction,
+      );
+    }
     await page.waitForTimeout(600);
     const a = await page.evaluate(() => ({
       raf: window.__probe.raf,
@@ -98,8 +114,9 @@ async function motion(page) {
         .map(
           (c) =>
             `${c.className || c.parentElement?.className || "canvas"}`.slice(0, 40) +
-            ` ${c.width}x${c.height}`,
+            ` ${c.width}x${c.height} top=${Math.round(c.getBoundingClientRect().top)}`,
         ),
+      film: document.querySelector("[data-film]")?.getAttribute("data-film") ?? null,
     }));
     const s = (b.t - a.t) / 1000;
     spots.push({
