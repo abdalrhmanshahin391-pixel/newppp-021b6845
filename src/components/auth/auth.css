@@ -393,6 +393,44 @@
   height: 1px;
   background: var(--ua-line);
 }
+/* «Continue with Google»: first on the sign-in and sign-up cards, above the email form. */
+.ua-google {
+  border-color: #d4d4d8;
+}
+.ua-google svg {
+  flex: none;
+}
+.ua-google.is-busy:disabled {
+  opacity: 1;
+  color: var(--ua-muted);
+}
+.ua-spin {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--ua-line);
+  border-top-color: var(--ua-ink);
+  border-radius: 50%;
+  animation: ua-spin 700ms linear infinite;
+}
+@keyframes ua-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.ua-google-fine {
+  margin: 10px 0 0;
+  color: var(--ua-muted);
+  font-size: 13px;
+  line-height: 19px;
+  text-align: center;
+}
+.ua-card .ua-google {
+  margin-top: 4px;
+}
+.ua-card .ua-or {
+  margin: 18px 0;
+}
 .ua-switch {
   margin: 24px 0 0;
   color: var(--ua-muted);
