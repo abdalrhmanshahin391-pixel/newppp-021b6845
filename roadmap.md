@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] Reconnect the existing approved Paddle account without replacing its catalog; verify checkout configuration and payment confirmation.
+
 - [x] Apply uploaded Uzywa plan prices, shared daily voice budgets, monthly request quotas and private usage storage
 - [x] Verify Uzywa plan values and access grants against the connected database (10 checks passed; 5 billing/voice regressions passed)
 
