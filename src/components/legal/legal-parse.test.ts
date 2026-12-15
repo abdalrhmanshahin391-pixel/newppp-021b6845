@@ -37,6 +37,12 @@ test("the published policies carry what Paddle reviews", () => {
   assert.match(TERMS_EN, /US dollars \(USD\)/);
   assert.match(TERMS_EN, /renew automatically every month/);
   assert.match(REFUND_EN, /14 days/);
+  assert.match(PRIVACY_EN, /Signing in with Google/);
+  assert.match(PRIVACY_EN, /name, your email address and your profile picture/);
+  assert.match(
+    PRIVACY_EN,
+    /Google API Services User Data Policy, including its Limited Use requirements/,
+  );
   assert.doesNotMatch(
     TERMS_EN + REFUND_EN + PRIVACY_EN,
     /flashcards you create, import|German-language practice labs|yearly pass|3-month/i,
