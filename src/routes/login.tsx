@@ -5,12 +5,12 @@ export const Route = createFileRoute("/login")({
   ssr: false,
   head: () => ({
     meta: [
-      { title: "Sign in — Uzywa study tools" },
+      { title: "Sign in — Uzywa" },
       {
         name: "description",
-        content: "Sign in to Uzywa and pick up your flashcards, summaries and quizzes.",
+        content: "Sign in to Uzywa with Google or your email and pick up your language lessons.",
       },
-      { property: "og:title", content: "Sign in — Uzywa study tools" },
+      { property: "og:title", content: "Sign in — Uzywa" },
       { property: "og:description", content: "Sign in to Uzywa and pick up where you left off." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

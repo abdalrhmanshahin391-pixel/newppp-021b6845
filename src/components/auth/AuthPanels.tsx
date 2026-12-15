@@ -11,7 +11,6 @@ import { Eye, EyeOff } from "lucide-react";
 import { z } from "zod";
 import { useServerFn } from "@tanstack/react-start";
 import { supabase } from "@/integrations/supabase/legacy-client";
-import { lovable } from "@/integrations/lovable";
 import { checkIdentityAvailability } from "@/lib/auth.functions";
 import {
   loadRememberedLogin,
@@ -19,6 +18,11 @@ import {
   clearRememberedLogin,
 } from "@/lib/remember-login";
 import { GoogleButton } from "@/components/auth/GoogleButton";
+import {
+  startGoogleSignIn,
+  takeGoogleProblem,
+  type GoogleProblem,
+} from "@/components/auth/google-sign-in";
 import { useAuthCopy, type AuthCopy } from "@/components/auth/auth-copy";
 
 import { closeAuth, setAuthMode } from "@/lib/auth-dialog";
@@ -181,6 +185,61 @@ function LegalLinks({ t }: { t: AuthCopy }) {
   );
 }
 
+/* ── Google ─────────────────────────────────────────────────────────────── */
+
+function googleMessage(problem: GoogleProblem, t: AuthCopy) {
+  switch (problem) {
+    case "cancelled":
+      return t.googleCancelled;
+    case "popup":
+      return t.googlePopup;
+    case "preview":
+      return t.googlePreview;
+    case "offline":
+      return t.googleOffline;
+    default:
+      return t.googleFailed;
+  }
+}
+
+/**
+ * «Continue with Google» for a panel. On the live site the page leaves for Google and comes back
+ * signed in (see `AuthReturn`); in the editor preview a popup signs in and the page finishes here.
+ */
+function useGoogleSignIn(next: string | undefined, onProblem: (message: string) => void) {
+  const router = useRouter();
+  const { t } = useAuthCopy();
+  const [busy, setBusy] = useState(false);
+
+  // Coming back from Google with the Back button can restore this page from memory, spinner and
+  // all; it starts fresh instead.
+  useEffect(() => {
+    const onShow = (event: PageTransitionEvent) => {
+      if (event.persisted) setBusy(false);
+    };
+    window.addEventListener("pageshow", onShow);
+    return () => window.removeEventListener("pageshow", onShow);
+  }, []);
+
+  async function start() {
+    if (busy) return;
+    setBusy(true);
+    const result = await startGoogleSignIn(next);
+    if (result.status === "redirected") return;
+    if (result.status === "failed") {
+      setBusy(false);
+      onProblem(googleMessage(result.problem, t));
+      return;
+    }
+    notifyActualSignIn();
+    // The sign-in page hears this and goes on to `next`.
+    closeAuth();
+    void router.invalidate();
+  }
+
+  return { busy, start };
+}
+
 /* ── sign in ────────────────────────────────────────────────────────────── */
 
 export function SignInPanel({ next }: { next?: string }) {
@@ -197,9 +256,16 @@ export function SignInPanel({ next }: { next?: string }) {
     until: string | null;
   } | null>(null);
 
+  const google = useGoogleSignIn(next, (message) => setError(message));
+
   useEffect(() => {
     const saved = loadRememberedLogin();
     if (saved?.email) setEmail(saved.email);
+    // Back from Google without an account: say why.
+    const problem = takeGoogleProblem();
+    if (problem) setError(googleMessage(problem, t));
+    // Only once, when the page opens.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   async function handleSubmit(e: FormEvent) {
@@ -265,33 +331,6 @@ export function SignInPanel({ next }: { next?: string }) {
     }
   }
 
-  async function handleGoogle() {
-    setError(null);
-    setLoading(true);
-    try {
-      if (next?.startsWith("/") && !next.startsWith("//")) {
-        sessionStorage.setItem("rita-auth-next", next);
-      }
-      const result = await lovable.auth.signInWithOAuth("google", {
-        redirect_uri: window.location.origin,
-        extraParams: { prompt: "select_account" },
-      });
-      if (result.error) throw result.error;
-      if (result.redirected) return;
-      notifyActualSignIn();
-      closeAuth();
-      await router.invalidate();
-      const destination = sessionStorage.getItem("rita-auth-next");
-      sessionStorage.removeItem("rita-auth-next");
-      if (destination?.startsWith("/") && !destination.startsWith("//")) {
-        void router.navigate({ href: destination });
-      }
-    } catch (err) {
-      setError(err instanceof Error ? err.message : t.googleSigninFailed);
-      setLoading(false);
-    }
-  }
-
   if (blocked) {
     return (
       <Card hint={t.signinTitle} title={blocked.kind === "suspend" ? t.stopped : t.blocked}>
@@ -315,6 +354,17 @@ export function SignInPanel({ next }: { next?: string }) {
       <form onSubmit={handleSubmit} className="ua-flow">
         <Card hint={t.signinHint} title={t.signinTitle}>
           {error && <Err message={error} />}
+          <GoogleButton
+            label={t.continueGoogle}
+            busyLabel={t.googleOpening}
+            busy={google.busy}
+            onClick={() => {
+              setError(null);
+              void google.start();
+            }}
+            disabled={loading}
+          />
+          <Divider>{t.orEmail}</Divider>
           <div className="ua-stack">
             <Field
               label={t.email}
@@ -352,13 +402,10 @@ export function SignInPanel({ next }: { next?: string }) {
             </div>
           </div>
         </Card>
-        <button type="submit" disabled={loading} className="ua-btn ua-btn--primary">
+        <button type="submit" disabled={loading || google.busy} className="ua-btn ua-btn--primary">
           {loading ? t.signingIn : t.signIn}
         </button>
       </form>
-
-      <Divider>{t.or}</Divider>
-      <GoogleButton label={t.continueGoogle} onClick={handleGoogle} disabled={loading} />
 
       <p className="ua-switch">
         {t.newHere}{" "}
@@ -419,7 +466,7 @@ function usernameIdeas(base: string) {
   return [`${clean}${n}`, `${clean}_${Math.floor(10 + Math.random() * 89)}`, `real${clean}`];
 }
 
-export function SignUpPanel() {
+export function SignUpPanel({ next }: { next?: string }) {
   const checkIdentity = useServerFn(checkIdentityAvailability);
   const { t } = useAuthCopy();
   const schema = useMemo(() => makeSignupSchema(t), [t]);
@@ -442,6 +489,10 @@ export function SignUpPanel() {
   const [error, setError] = useState<string | null>(null);
   const [problem, setProblem] = useState<Problem | null>(null);
   const [loading, setLoading] = useState(false);
+  const google = useGoogleSignIn(next, (message) => {
+    setProblem(null);
+    setError(message);
+  });
 
   function update<K extends keyof SignupForm>(key: K, value: string) {
     setForm((f) => ({ ...f, [key]: value }));
@@ -566,25 +617,6 @@ export function SignUpPanel() {
     }
   }
 
-  async function googleSignUp() {
-    setError(null);
-    setLoading(true);
-    try {
-      const result = await lovable.auth.signInWithOAuth("google", {
-        redirect_uri: window.location.origin,
-        extraParams: { prompt: "select_account" },
-      });
-      if (result.error) throw result.error;
-      if (!result.redirected) {
-        notifyActualSignIn();
-        closeAuth();
-      }
-    } catch (err) {
-      setError(err instanceof Error ? err.message : t.googleSignupFailed);
-      setLoading(false);
-    }
-  }
-
   if (sentTo) {
     const verificationEmail = sentTo;
     async function resendVerification() {
@@ -673,6 +705,25 @@ export function SignUpPanel() {
                 }}
               />
             )}
+            {step === 0 && (
+              <>
+                <GoogleButton
+                  label={t.signupGoogle}
+                  busyLabel={t.googleOpening}
+                  busy={google.busy}
+                  onClick={() => {
+                    setError(null);
+                    setProblem(null);
+                    void google.start();
+                  }}
+                  disabled={loading}
+                />
+                <p className="ua-google-fine">
+                  {t.googleAgree} <LegalLinks t={t} />
+                </p>
+                <Divider>{t.orEmail}</Divider>
+              </>
+            )}
             <div className="ua-stack">
               {step === 0 && (
                 <>
@@ -753,25 +804,15 @@ export function SignUpPanel() {
               {t.back}
             </button>
           )}
-          <button type="submit" disabled={loading} className="ua-btn ua-btn--primary">
+          <button
+            type="submit"
+            disabled={loading || google.busy}
+            className="ua-btn ua-btn--primary"
+          >
             {loading ? (last ? t.creating : t.checking) : last ? t.createAccount : t.next}
           </button>
         </div>
       </form>
-
-      {step === 0 && (
-        <>
-          <Divider>{t.or}</Divider>
-          <GoogleButton
-            label={t.signupGoogle}
-            onClick={() => void googleSignUp()}
-            disabled={loading}
-          />
-          <p className="ua-fine">
-            {t.googleAgree} <LegalLinks t={t} />
-          </p>
-        </>
-      )}
 
       <p className="ua-switch">
         {t.haveAccountQ}{" "}

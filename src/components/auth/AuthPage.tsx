@@ -181,7 +181,7 @@ export function AuthPage({ mode, next }: { mode: AuthStep; next?: string }) {
       ) : (
         <div key={shown} className="ua-panel">
           {shown === "signin" && <SignInPanel next={target} />}
-          {shown === "signup" && <SignUpPanel />}
+          {shown === "signup" && <SignUpPanel next={target} />}
           {shown === "forgot" && <ForgotPanel />}
         </div>
       )}
