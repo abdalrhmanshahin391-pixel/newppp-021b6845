@@ -197,7 +197,7 @@
   margin-bottom: 30px;
 }
 .ua-orb--form {
-  --orb: clamp(112px, 12vh, 140px);
+  --orb: clamp(120px, 14vh, 176px);
   margin-bottom: 22px;
 }
 
@@ -782,7 +782,7 @@
     align-content: center;
   }
   .ua-orb--form {
-    --orb: 104px;
+    --orb: 120px;
     margin-bottom: 18px;
   }
   .ua-orb--hero {
