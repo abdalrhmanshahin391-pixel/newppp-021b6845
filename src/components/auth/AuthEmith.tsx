@@ -1,8 +1,7 @@
 import { useEffect, useRef, useState, type Ref } from "react";
-import { EMITH_POSES, type EmithPose } from "./emith-mood";
+import type { EmithPose } from "./emith-mood";
 
 const src = (pose: EmithPose) => `/media/home/emith/emith-${pose}.webp`;
-const CYCLE_MS = 2800;
 
 /** A pose's picture, decoded before it is shown so a change never flashes an empty frame. */
 function preload(pose: EmithPose): Promise<void> {
@@ -13,87 +12,67 @@ function preload(pose: EmithPose): Promise<void> {
 }
 
 /**
- * Emith on the welcome and sign-in pages, on the black field: her pose, a soft blue light behind
- * her navy suit, a slow float, and a small hop each time the pose changes. A tap plays her next pose
- * (until the page's moment changes it). `cycle` (the welcome page) plays every pose in turn.
- * Decorative: the words on the page carry the meaning, so she is hidden from screen readers and
- * left out of the tab order.
+ * Emith in a round portal, where the call window has Uzywa: a deep blue disc with a hairline rim,
+ * a slow light running round its edge, and Emith from the waist up inside it, her raised arms and
+ * head stepping out over the top of the disc. A new pose fades in with a small lift. Decorative:
+ * the words on the page carry the meaning, so it is hidden from screen readers.
  */
 export function AuthEmith({
   pose,
-  cycle = false,
   className = "",
   figureRef,
 }: {
   pose: EmithPose;
-  cycle?: boolean;
   className?: string;
   figureRef?: Ref<HTMLSpanElement>;
 }) {
-  // A tap (or the welcome page's turn) moves `step` poses past the page's pose.
-  const [step, setStep] = useState(0);
-  const target = EMITH_POSES[(EMITH_POSES.indexOf(pose) + step) % EMITH_POSES.length];
-  const [shown, setShown] = useState<EmithPose>(target);
-  const [loaded, setLoaded] = useState<EmithPose[]>([target]);
-  const hop = useRef<HTMLSpanElement>(null);
-
-  // The page's moment changed: that pose wins over any tap.
-  useEffect(() => {
-    if (!cycle) setStep(0);
-  }, [pose, cycle]);
-
-  // The welcome page plays every pose in turn, only while the tab is visible.
-  useEffect(() => {
-    if (!cycle) return;
-    const id = window.setInterval(() => {
-      if (document.visibilityState === "visible") setStep((s) => s + 1);
-    }, CYCLE_MS);
-    return () => window.clearInterval(id);
-  }, [cycle]);
+  const [shown, setShown] = useState<EmithPose>(pose);
+  const [loaded, setLoaded] = useState<EmithPose[]>([pose]);
 
   // Show the new pose once its picture is ready.
   useEffect(() => {
-    if (target === shown) return;
+    if (pose === shown) return;
     let live = true;
-    void preload(target).then(() => {
+    void preload(pose).then(() => {
       if (!live) return;
-      setLoaded((list) => (list.includes(target) ? list : [...list, target]));
-      setShown(target);
+      setLoaded((list) => (list.includes(pose) ? list : [...list, pose]));
+      setShown(pose);
     });
     return () => {
       live = false;
     };
-  }, [target, shown]);
+  }, [pose, shown]);
 
-  // A new pose lands with a hop (not on the first paint).
+  // Warm the other pose once the page is idle, so the first mistake swaps without a wait.
+  useEffect(() => {
+    const id = window.setTimeout(() => void preload("think"), 1200);
+    return () => window.clearTimeout(id);
+  }, []);
+
   const first = useRef(true);
+  const lift = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (first.current) {
       first.current = false;
       return;
     }
-    hop.current?.animate?.(
+    lift.current?.animate?.(
       [
-        { transform: "translateY(0) scale(1, 1)" },
-        { transform: "translateY(-14%) scale(0.97, 1.03)", offset: 0.38 },
-        { transform: "translateY(0) scale(1.04, 0.96)", offset: 0.72 },
-        { transform: "translateY(0) scale(1, 1)" },
+        { transform: "translateY(6%) scale(0.96)", opacity: 0.6 },
+        { transform: "translateY(0) scale(1)", opacity: 1 },
       ],
-      { duration: 440, easing: "cubic-bezier(0.34, 1.2, 0.64, 1)" },
+      { duration: 420, easing: "cubic-bezier(0.22, 1, 0.36, 1)" },
     );
   }, [shown]);
 
   return (
-    <span ref={figureRef} className={`ua-emith ${className}`} aria-hidden="true">
-      <span className="ua-emith-light" />
-      <button
-        type="button"
-        tabIndex={-1}
-        className="ua-emith-tap"
-        onClick={() => setStep((s) => s + 1)}
-      >
-        <span ref={hop} className="ua-emith-hop">
-          <span className="ua-emith-float">
+    <span ref={figureRef} className={`ua-orb ${className}`} data-pose={shown} aria-hidden="true">
+      <span className="ua-orb-glow" />
+      <span className="ua-orb-disc" />
+      <span className="ua-orb-run" />
+      <span className="ua-orb-cut">
+        <span ref={lift} className="ua-orb-lift">
+          <span className="ua-orb-float">
             {loaded.map((name) => (
               <img
                 key={name}
@@ -103,12 +82,13 @@ export function AuthEmith({
                 height={694}
                 decoding="async"
                 draggable={false}
+                data-pose={name}
                 data-on={name === shown || undefined}
               />
             ))}
           </span>
         </span>
-      </button>
+      </span>
     </span>
   );
 }

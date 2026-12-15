@@ -185,7 +185,7 @@ async function open(width, height) {
 }
 
 async function settle(page) {
-  await page.locator(".ua-emith img[data-on]").first().waitFor();
+  await page.locator(".ua-orb img[data-on]").first().waitFor();
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(900);
 }
@@ -193,7 +193,7 @@ async function settle(page) {
 /** The pose Emith shows now. */
 const pose = (page) =>
   page.evaluate(() => {
-    const img = document.querySelector(".ua-emith img[data-on]");
+    const img = document.querySelector(".ua-orb img[data-on]");
     return img?.getAttribute("src")?.match(/emith-(\w+)\.webp/)?.[1] ?? null;
   });
 
@@ -210,14 +210,25 @@ async function looks(page, label) {
     sideways: document.documentElement.scrollWidth > innerWidth + 1,
     bg: getComputedStyle(document.querySelector(".ua")).backgroundColor,
     emith: (() => {
-      const r = document.querySelector(".ua-emith")?.getBoundingClientRect();
+      const r = document.querySelector(".ua-orb")?.getBoundingClientRect();
       return r ? r.width > 40 && r.height > 40 : false;
+    })(),
+    // The portal never sits on the card, and her head (0.2 × the disc above it) clears the top bar.
+    room: (() => {
+      const o = document.querySelector(".ua-orb")?.getBoundingClientRect();
+      const f = document.querySelector(".ua-form")?.getBoundingClientRect();
+      const bar = document.querySelector(".ua-top")?.getBoundingClientRect();
+      if (!o) return "no portal";
+      if (bar && o.top - o.width * 0.2 < bar.bottom - 1) return "under the top bar";
+      if (f && o.bottom > f.top + 1 && o.left < f.right && o.right > f.left) return "over the card";
+      return "ok";
     })(),
     text: getComputedStyle(document.querySelector("h1")).color,
   }));
   assert.equal(facts.sideways, false, `${label}: sideways scroll`);
   assert.equal(facts.bg, "rgb(12, 12, 16)", `${label}: black page`);
   assert.equal(facts.emith, true, `${label}: Emith is on the page`);
+  assert.equal(facts.room, "ok", `${label}: Emith's portal has its own room`);
   assert.equal(facts.text, "rgb(245, 245, 247)", `${label}: white headline`);
 }
 
@@ -246,7 +257,7 @@ try {
     // 2. Sign in: empty, wrong, then right; Emith thinks over a mistake.
     await page.goto(`${origin}/login?lang=${lang}`);
     await settle(page);
-    assert.equal(await pose(page), "wave");
+    assert.equal(await pose(page), "cheer", "Emith has her arms up");
     await page.locator("form button[type=submit]").click();
     await page.locator(".ua-alert").waitFor();
     assert.match(

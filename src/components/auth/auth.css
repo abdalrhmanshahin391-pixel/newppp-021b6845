@@ -70,79 +70,135 @@
   padding: 40px 20px 72px;
 }
 
-/* ── Emith: her pose, a soft blue light behind her, a slow float ── */
-.ua-emith {
+/* ── Emith's portal: where the call window has Uzywa. A deep blue disc with a hairline rim and a
+   slow light running round it; Emith from the waist up inside, her raised arms and head stepping
+   out over the top. Everything is sized from --orb (the disc's width). ── */
+.ua-orb {
+  --orb: 220px;
   position: relative;
   display: block;
   flex: none;
-  aspect-ratio: 568 / 694;
+  width: var(--orb);
+  height: var(--orb);
+  /* room for her head and hands above the disc */
+  margin-top: calc(var(--orb) * 0.2);
   isolation: isolate;
+  animation: ua-orb-in 900ms var(--ua-out) backwards;
 }
-.ua-emith-light {
+.ua-orb-glow {
   position: absolute;
-  inset: -12% -38% -6%;
+  inset: -42%;
   z-index: -1;
   border-radius: 50%;
-  background: radial-gradient(closest-side, rgb(60 130 246 / 0.34), rgb(60 130 246 / 0) 100%);
+  background: radial-gradient(
+    closest-side,
+    rgb(60 130 246 / 0.32),
+    rgb(60 130 246 / 0.1) 55%,
+    rgb(60 130 246 / 0) 100%
+  );
   pointer-events: none;
 }
-/* The floor she stands on: a faint blue ellipse under her feet */
-.ua-emith::after {
-  content: "";
+.ua-orb-disc {
   position: absolute;
-  inset: auto 10% -3%;
-  z-index: -1;
-  height: 9%;
+  inset: 0;
   border-radius: 50%;
-  background: radial-gradient(closest-side, rgb(60 130 246 / 0.45), rgb(60 130 246 / 0));
+  background:
+    radial-gradient(85% 70% at 50% 24%, rgb(78 140 255 / 0.55), rgb(78 140 255 / 0) 70%),
+    radial-gradient(circle at 50% 50%, #142a66 0%, #0d1a40 52%, #080d1f 100%);
+  box-shadow:
+    inset 0 0 0 1px rgb(150 188 255 / 0.32),
+    inset 0 calc(var(--orb) * -0.12) calc(var(--orb) * 0.2) rgb(0 0 0 / 0.45),
+    0 calc(var(--orb) * 0.12) calc(var(--orb) * 0.4) calc(var(--orb) * -0.1) rgb(28 72 190 / 0.55);
+}
+/* A thin light that runs slowly round the rim, like the call window's ring while it connects */
+.ua-orb-run {
+  position: absolute;
+  inset: -1px;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    rgb(141 180 255 / 0) 0deg,
+    rgb(141 180 255 / 0) 220deg,
+    rgb(190 214 255 / 0.95) 320deg,
+    rgb(141 180 255 / 0) 360deg
+  );
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px));
+  animation: ua-turn 7s linear infinite;
   pointer-events: none;
 }
-.ua-emith-tap {
+/* Emith is cut by the disc below its middle and free above it, so she steps out of the top. The cut
+   box reaches 0.4 × orb above the disc and 0.25 × orb past each side; the disc's middle is 0.9 × orb
+   down it. */
+.ua-orb-cut {
+  position: absolute;
+  top: calc(var(--orb) * -0.4);
+  left: calc(var(--orb) * -0.25);
+  width: calc(var(--orb) * 1.5);
+  height: calc(var(--orb) * 1.4);
+  pointer-events: none;
+  -webkit-mask-image:
+    linear-gradient(#000, #000),
+    radial-gradient(
+      circle at 50% calc(var(--orb) * 0.9),
+      #000 calc(var(--orb) * 0.5 - 1px),
+      transparent calc(var(--orb) * 0.5)
+    );
+  -webkit-mask-size:
+    100% calc(var(--orb) * 0.9),
+    100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-image:
+    linear-gradient(#000, #000),
+    radial-gradient(
+      circle at 50% calc(var(--orb) * 0.9),
+      #000 calc(var(--orb) * 0.5 - 1px),
+      transparent calc(var(--orb) * 0.5)
+    );
+  mask-size:
+    100% calc(var(--orb) * 0.9),
+    100% 100%;
+  mask-repeat: no-repeat;
+}
+.ua-orb-lift,
+.ua-orb-float {
   position: absolute;
   inset: 0;
   display: block;
-  padding: 0;
-  border: 0;
-  background: none;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
+  transform-origin: 50% 90%;
 }
-.ua-emith-hop,
-.ua-emith-float {
+.ua-orb-float {
+  animation: ua-float 3.4s ease-in-out infinite alternate;
+}
+.ua-orb-float img {
   position: absolute;
-  inset: 0;
-  display: block;
-  transform-origin: 50% 100%;
-}
-.ua-emith-float {
-  animation: ua-float 3.2s ease-in-out infinite alternate;
-}
-.ua-emith-float img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  /* her picture is 1.15 × the disc wide; the top of her bun sits just inside the disc's top */
+  top: calc(var(--orb) * 0.23);
+  left: 50%;
+  width: calc(var(--orb) * 1.15);
+  height: auto;
+  max-width: none;
+  margin-left: calc(var(--orb) * -0.575);
   opacity: 0;
   user-select: none;
   -webkit-user-drag: none;
-  transition: opacity 160ms ease;
+  transition: opacity 220ms ease;
 }
-.ua-emith-float img[data-on] {
+/* The thinking picture has her a little to the start of its frame and a little lower */
+.ua-orb-float img[data-pose="think"] {
+  top: calc(var(--orb) * 0.28);
+  margin-left: calc(var(--orb) * -0.5);
+}
+.ua-orb-float img[data-on] {
   opacity: 1;
 }
-.ua-emith--hero {
-  width: clamp(124px, 19vh, 200px);
-  margin-bottom: 22px;
-  animation: ua-up 600ms var(--ua-out) backwards;
+.ua-orb--hero {
+  --orb: clamp(168px, 26vh, 236px);
+  margin-bottom: 30px;
 }
-/* On a form she stands on the card's top edge, in front of it */
-.ua-emith--form {
-  z-index: 2;
-  /* Taller screens (iPads standing up) have room for a bigger Emith over the card. */
-  width: clamp(116px, 13vh, 156px);
-  margin-bottom: -20px;
-  animation: ua-up 600ms var(--ua-out) backwards;
+.ua-orb--form {
+  --orb: clamp(112px, 12vh, 140px);
+  margin-bottom: 22px;
 }
 
 /* ── Welcome ── */
@@ -229,7 +285,7 @@
   animation: ua-up 600ms var(--ua-out) 460ms backwards;
 }
 
-/* ── A form: one dark card, Emith on its top edge ── */
+/* ── A form: one dark card under Emith's portal ── */
 .ua-split {
   display: grid;
   justify-items: center;
@@ -705,10 +761,10 @@
     justify-content: center;
     gap: clamp(56px, 7vw, 120px);
   }
-  .ua-emith--form {
+  .ua-orb--form {
+    --orb: clamp(232px, 21vw, 300px);
     order: 2;
-    width: clamp(220px, 21vw, 300px);
-    margin: 0;
+    margin-bottom: 0;
     animation-delay: 160ms;
   }
   .ua-form {
@@ -725,9 +781,12 @@
   .ua--welcome .ua-body {
     align-content: center;
   }
-  .ua-emith--form {
-    width: 96px;
-    margin-bottom: -16px;
+  .ua-orb--form {
+    --orb: 104px;
+    margin-bottom: 18px;
+  }
+  .ua-orb--hero {
+    --orb: min(52vw, 26vh, 210px);
   }
   .ua-form {
     padding: 34px 20px 24px;
@@ -749,7 +808,18 @@
     transform: translateY(0);
   }
   to {
-    transform: translateY(-6px);
+    transform: translateY(-2.5%);
+  }
+}
+@keyframes ua-turn {
+  to {
+    transform: rotate(1turn);
+  }
+}
+@keyframes ua-orb-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.94);
   }
 }
 @keyframes ua-rise {

@@ -146,20 +146,21 @@ and summaries (a shared link asks the visitor to sign in first).
 - **Their look (Dec 2026, `AuthFrame` in `src/components/auth/AuthPage.tsx`, `auth.css`,
   `AuthEmith.tsx`):** the call window's look. A near-black page (`#0c0c10`), the top bar as a dark
   pill (Home on the welcome page, Back on the forms), and `SplashField` in white marks behind
-  everything, its rings opening from Emith (ringing on a loop on the welcome page, once on the
-  forms) and dimmed behind the words. Emith replaces the cube: the home card's pixel poses with a
-  soft blue light behind her, a slow float and a small hop when her pose changes; a tap shows her
-  next pose. The welcome page is a centred hero: Emith waving (and cycling poses), a «● Welcome to
-  Uzywa» pill, the headline in white rising word by word, a white «Get started →» pill and a dark
-  «I already have an account» pill, the terms line. Every form sits in one dark card (28px
-  corners, hairline, blue glow along the top) with Emith standing on its edge (beside it on
-  laptops, 1024+ wide and 700+ tall). Her pose follows the form (`useEmithMood` in
-  `emith-mood.ts`): waving or listening while typing, an idea on step 3 and forgot-password,
-  thinking over a mistake, at her laptop while a request runs, cheering when an email is sent.
-  Dark fields with a blue focus ring, a white pill for the action with a spinner while it works,
-  Google's own dark button, a blue progress line for sign-up's three steps, problems as a dark red
-  note. Checked by `scripts/check-auth-look.mjs` (every page at 390, 834, 1194 and 1280 wide in
-  Arabic and English, plus each flow).
+  everything, its rings opening from Emith's portal (ringing on a loop on the welcome page, once on
+  the forms) and dimmed behind the words. Emith replaces the cube in a **round portal** where the
+  call window has Uzywa: a deep blue disc with a hairline rim, a thin light running slowly round the
+  rim, a soft blue glow, and Emith from the waist up inside it, her raised arms and head stepping out
+  over the disc's top (masked below the disc's middle, free above). The owner's pick is the
+  arms-up pose («cheer»), never the backpack one; she only switches to «think» while something
+  needs fixing (`useEmithMood` in `emith-mood.ts`). The welcome page is a centred hero: the portal,
+  a «● Welcome to Uzywa» pill, the headline in white rising word by word, a white «Get started →»
+  pill and a dark «I already have an account» pill, the terms line. Every form sits in one dark
+  card (28px corners, hairline, blue glow along the top) under a smaller portal, which never
+  overlaps it (beside it, large, on laptops 1024+ wide and 700+ tall). Dark fields with a blue
+  focus ring, a white pill for the action with a spinner while it works, Google's own dark button,
+  a blue progress line for sign-up's three steps, problems as a dark red note. Checked by
+  `scripts/check-auth-look.mjs` (every page at 390, 834, 1194 and 1280 wide in Arabic and
+  English, the portal's room, plus each flow).
 - **No profile step:** there is no «let's set up your profile» page after sign-up. A new account
   gets its name and username when it is made (the `handle_new_user` trigger); the rest is in
   Settings. Old links to `/welcome` go straight on to where they were heading.

@@ -35,10 +35,10 @@ function Rising({ text, className }: { text: string; className: string }) {
 
 /**
  * The frame of every sign-in page, in the call window's look: a black page, the field of white marks
- * opening out in rings from Emith (Uzywa's study partner), and the content on it. The welcome page
- * keeps ringing softly, like a call about to start; a form page rings once and then holds still so
- * nothing moves while someone types. A form sits in one dark card with Emith standing on its top
- * edge (beside it on wide screens). `back` is where the top bar's link goes.
+ * opening out in rings from Emith's round portal (where the call window has Uzywa), and the content
+ * on it. The welcome page keeps ringing softly, like a call about to start; a form page rings once
+ * and then holds still so nothing moves while someone types. A form sits in one dark card under the
+ * portal (beside it on wide screens). `back` is where the top bar's link goes.
  */
 export function AuthFrame({
   welcome = false,
@@ -52,7 +52,7 @@ export function AuthFrame({
   const { t, ar } = useAuthCopy();
   const figure = useRef<HTMLSpanElement>(null);
   const words = useRef<HTMLDivElement>(null);
-  const [mood, setMood] = useState<EmithPose>("wave");
+  const [mood, setMood] = useState<EmithPose>("cheer");
   return (
     <div
       className={`edith-premium ua ${welcome ? "ua--welcome" : "ua--form"}`}
@@ -86,14 +86,14 @@ export function AuthFrame({
           <EmithMoodProvider value={setMood}>
             {welcome ? (
               <div className="ua-welcome">
-                <AuthEmith figureRef={figure} pose="wave" cycle className="ua-emith--hero" />
+                <AuthEmith figureRef={figure} pose="cheer" className="ua-orb--hero" />
                 <div ref={words} className="ua-welcome-words">
                   {children}
                 </div>
               </div>
             ) : (
               <div className="ua-split">
-                <AuthEmith figureRef={figure} pose={mood} className="ua-emith--form" />
+                <AuthEmith figureRef={figure} pose={mood} className="ua-orb--form" />
                 <div ref={words} className="ua-form">
                   {children}
                 </div>
