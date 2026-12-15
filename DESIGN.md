@@ -143,17 +143,23 @@ and summaries (a shared link asks the visitor to sign in first).
   to …» card renders `SignInRedirect` there instead. The site has one sign-in: the pages at
   `/start`, `/login`, `/register`, `/forgot-password` and `/reset-password`, never a second panel,
   card or window.
-- **Their look (Nov 2026, `AuthFrame` in `src/components/auth/AuthPage.tsx`, `auth.css`):** the home
-  page's language: the shared top bar (Home on the welcome page, Back on the forms), the home
-  hero's field of black marks behind the whole page, Google Sans Flex. The welcome page is a
-  centred hero: «[cube] Welcome to Uzywa», the headline in light 450 rising word by word, a black
-  «Get started →» pill and a white «I already have an account» pill (stacked on phones), and the
-  terms line. Every form (sign in, sign up, reset, new password) sits in one white card (28px
-  corners, hairline, soft shadow) that starts with the cube: a muted hint, a 32px light title, soft
-  grey fields that turn white with a black edge while typing, a black pill for the action, a white
-  one for Google, links underlined in grey. Sign-up keeps its three short steps with a thin black
-  progress line. Problems are a soft red note (username ideas as pills). No blue rings, no ink
-  frames.
+- **Their look (Dec 2026, `AuthFrame` in `src/components/auth/AuthPage.tsx`, `auth.css`,
+  `AuthEmith.tsx`):** the call window's look. A near-black page (`#0c0c10`), the top bar as a dark
+  pill (Home on the welcome page, Back on the forms), and `SplashField` in white marks behind
+  everything, its rings opening from Emith (ringing on a loop on the welcome page, once on the
+  forms) and dimmed behind the words. Emith replaces the cube: the home card's pixel poses with a
+  soft blue light behind her, a slow float and a small hop when her pose changes; a tap shows her
+  next pose. The welcome page is a centred hero: Emith waving (and cycling poses), a «● Welcome to
+  Uzywa» pill, the headline in white rising word by word, a white «Get started →» pill and a dark
+  «I already have an account» pill, the terms line. Every form sits in one dark card (28px
+  corners, hairline, blue glow along the top) with Emith standing on its edge (beside it on
+  laptops, 1024+ wide and 700+ tall). Her pose follows the form (`useEmithMood` in
+  `emith-mood.ts`): waving or listening while typing, an idea on step 3 and forgot-password,
+  thinking over a mistake, at her laptop while a request runs, cheering when an email is sent.
+  Dark fields with a blue focus ring, a white pill for the action with a spinner while it works,
+  Google's own dark button, a blue progress line for sign-up's three steps, problems as a dark red
+  note. Checked by `scripts/check-auth-look.mjs` (every page at 390, 834, 1194 and 1280 wide in
+  Arabic and English, plus each flow).
 - **No profile step:** there is no «let's set up your profile» page after sign-up. A new account
   gets its name and username when it is made (the `handle_new_user` trigger); the rest is in
   Settings. Old links to `/welcome` go straight on to where they were heading.
