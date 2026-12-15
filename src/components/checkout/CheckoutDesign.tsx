@@ -1,7 +1,8 @@
 // The checkout in two halves, like a hosted card checkout, in the home page's language: a dark order
 // summary with the home hero's field of marks (white here) and the payment form on white.
 // The payment form is Paddle's own inline checkout (Paddle is the Merchant of Record and takes the
-// card, Apple Pay, Google Pay or PayPal inside its frame; our page never sees card details). The
+// card inside its frame; our page never sees card details). Only cards are offered: credit and
+// debit cards such as Visa and Mastercard; no wallets or PayPal (CARD_ONLY below). The
 // summary on the left follows Paddle's totals (tax and promotion codes included) as they change.
 // The same page sells an Emith top-up (?pack=emith_250&qty=4): requests on top of a plan, for
 // subscribers only, in steps of the pack (250 for $3 a step) chosen here with − / +; the plan stays as
@@ -42,6 +43,9 @@ const shortName = (name: string) => name.replace(/^Uzywa\s+/i, "") || name;
 
 /** The class Paddle draws its inline checkout into (Paddle finds it by class name). */
 const FRAME = "co-paddle-frame";
+
+/** The only payment option the form shows: credit and debit cards (no Apple Pay, Google Pay, PayPal). */
+export const CARD_ONLY = ["card"] as const;
 
 type Phase = "signin" | "loading" | "ready" | "error" | "switch" | "done";
 
@@ -108,7 +112,6 @@ export function CheckoutDesign({
   const onLadder = Boolean(plan && rungs.some((p) => p.slug === plan.slug));
   const currency = (pack ? topUp?.currency : plan?.currency) ?? "USD";
   const price = plan ? money(plan.price_cents, currency) : "";
-
 
   const summary = useRef<HTMLElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -191,7 +194,10 @@ export function CheckoutDesign({
         }
         if (name === "checkout.payment.failed") {
           setError(
-            eventError(ev, "The payment did not go through. Nothing was charged; please try again."),
+            eventError(
+              ev,
+              "The payment did not go through. Nothing was charged; please try again.",
+            ),
           );
         }
         if (name === "checkout.completed") {
@@ -273,6 +279,7 @@ export function CheckoutDesign({
             frameStyle: "width:100%; min-width:286px; background-color:transparent; border:none;",
             allowLogout: false,
             showAddDiscounts: false,
+            allowedPaymentMethods: [...CARD_ONLY],
           },
         });
       } catch (err) {
@@ -653,6 +660,7 @@ export function CheckoutDesign({
             <span aria-hidden="true">|</span>
             <Link to="/terms">Terms</Link>
             <Link to="/privacy-policy">Privacy</Link>
+            <Link to="/refund-policy">Refunds</Link>
           </p>
         </div>
       </section>
@@ -728,7 +736,21 @@ export function CheckoutDesign({
                   <Loader2 size={18} className="co-spin" /> Opening the secure payment form…
                 </p>
               )}
-              {/* Paddle draws its form here: card, Apple Pay, Google Pay or PayPal. */}
+              <div className="co-cards" aria-label="Accepted cards">
+                <span className="co-card-chip co-card-visa">VISA</span>
+                <span className="co-card-chip co-card-mc" aria-label="Mastercard">
+                  <i aria-hidden="true" />
+                  <i aria-hidden="true" />
+                  Mastercard
+                </span>
+                <span className="co-cards-text">Credit and debit cards only</span>
+              </div>
+              <p className="co-agree">
+                By paying, you agree to our <Link to="/terms">Terms of Service</Link> and{" "}
+                <Link to="/refund-policy">Refund Policy</Link>, and confirm you have read our{" "}
+                <Link to="/privacy-policy">Privacy Policy</Link>.
+              </p>
+              {/* Paddle draws its card form here (cards only, see CARD_ONLY). */}
               <div className={`${FRAME} co-frame`} data-phase={phase} />
             </>
           )}
@@ -737,11 +759,7 @@ export function CheckoutDesign({
             <div className="co-note co-note-error" role="alert">
               <p>{error}</p>
               {phase === "error" && (
-                <button
-                  type="button"
-                  className="co-retry"
-                  onClick={() => setAttempt((n) => n + 1)}
-                >
+                <button type="button" className="co-retry" onClick={() => setAttempt((n) => n + 1)}>
                   Try again
                 </button>
               )}
@@ -750,15 +768,14 @@ export function CheckoutDesign({
 
           <p className="co-legal">
             {pack
-              ? "By paying, you authorise Uzywa to charge you once for this top-up. It does not renew; buy again whenever you like."
-              : "By subscribing, you authorise Uzywa to charge you every month until you cancel. Cancel any time in Settings."}
+              ? "You are charged once for this top-up. It does not renew; buy again whenever you like. Unused top-ups can be refunded within 14 days."
+              : "Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. First payments can be refunded within 14 days."}
           </p>
 
           <p className="co-mor">
             Our order process is conducted by our online reseller Paddle.com, the Merchant of Record
-            for all our orders. See our <Link to="/terms">Terms</Link>,{" "}
-            <Link to="/privacy-policy">Privacy notice</Link> and{" "}
-            <Link to="/refund-policy">Refund policy</Link>.
+            for all our orders. Paddle provides all customer service inquiries and handles returns.
+            Questions? <Link to="/contact">Contact us</Link>.
           </p>
         </div>
       </section>

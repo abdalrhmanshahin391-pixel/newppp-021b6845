@@ -1,0 +1,44 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { parseLegal } from "./legal-parse";
+import { PRIVACY_EN, REFUND_EN, TERMS_EN } from "../../lib/legal-content";
+
+test("legal documents split into numbered sections with lists", () => {
+  const doc = parseLegal(
+    "Last updated: 1 May\n\n1. First part\nHello.\n- one\n- two\n\n2. Second\nBye.",
+  );
+  assert.equal(doc.updated, "1 May");
+  assert.deepEqual(
+    doc.sections.map((s) => [s.id, s.title]),
+    [
+      ["section-1", "First part"],
+      ["section-2", "Second"],
+    ],
+  );
+  assert.deepEqual(
+    doc.sections[0].blocks.map((b) => b.kind),
+    ["p", "li", "li"],
+  );
+});
+
+test("the published policies carry what Paddle reviews", () => {
+  for (const text of [TERMS_EN, REFUND_EN, PRIVACY_EN]) {
+    const doc = parseLegal(text);
+    assert.ok(doc.updated, "has a last-updated date");
+    assert.ok(doc.sections.length >= 9, "has its sections");
+    assert.equal(doc.intro.length, 0, "nothing sits before the first heading");
+    assert.match(text, /support@uzywa\.com/);
+  }
+  assert.match(
+    TERMS_EN,
+    /Our order process is conducted by our online reseller Paddle\.com\. Paddle\.com is the Merchant of Record for all our orders\. Paddle provides all customer service inquiries and handles returns\./,
+  );
+  assert.match(TERMS_EN, /Abdlarhman Omar Ahmad Shaheen/);
+  assert.match(TERMS_EN, /US dollars \(USD\)/);
+  assert.match(TERMS_EN, /renew automatically every month/);
+  assert.match(REFUND_EN, /14 days/);
+  assert.doesNotMatch(
+    TERMS_EN + REFUND_EN + PRIVACY_EN,
+    /flashcards you create, import|German-language practice labs|yearly pass|3-month/i,
+  );
+});

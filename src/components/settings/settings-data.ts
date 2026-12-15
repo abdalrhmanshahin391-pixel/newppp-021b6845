@@ -1,13 +1,18 @@
 import { useQuery } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
 import { myPlanUsage, type PlanUsage } from "@/lib/plans.functions";
-import { getMySubscription, getMySavedPaymentMethods } from "@/lib/subscription.functions";
+import {
+  getMySavedPaymentMethods,
+  getMySubscription,
+  listMyInvoices,
+} from "@/lib/subscription.functions";
 import type { SettingsSection } from "@/lib/settings";
 
 export function useSettingsData(userId: string | undefined, section: SettingsSection) {
   const planFn = useServerFn(myPlanUsage);
   const subscriptionFn = useServerFn(getMySubscription);
   const cardsFn = useServerFn(getMySavedPaymentMethods);
+  const invoicesFn = useServerFn(listMyInvoices);
   const plan = useQuery({
     queryKey: ["my-plan-usage", userId ?? "anon"],
     queryFn: () => planFn({}) as Promise<PlanUsage>,
@@ -26,6 +31,12 @@ export function useSettingsData(userId: string | undefined, section: SettingsSec
     enabled: !!userId && section === "billing",
     staleTime: 30_000,
   });
-  return { plan, subscription, cards };
+  const invoices = useQuery({
+    queryKey: ["my-invoices", userId],
+    queryFn: () => invoicesFn(),
+    enabled: !!userId && section === "billing",
+    staleTime: 60_000,
+  });
+  return { plan, subscription, cards, invoices };
 }
 export type SettingsData = ReturnType<typeof useSettingsData>;

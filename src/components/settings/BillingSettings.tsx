@@ -1,15 +1,19 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
-import { CreditCard, ExternalLink, Loader2 } from "lucide-react";
+import { CreditCard, Download, ExternalLink, Loader2 } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import {
   cancelSubscription,
   createCustomerPortalSession,
+  getMyInvoiceUrl,
   removeSavedPaymentMethod,
+  resumeSubscription,
+  startCardUpdate,
   type SavedPaymentMethod,
 } from "@/lib/subscription.functions";
-import type { BillingChangeResult } from "@/lib/subscription-management";
+import type { BillingChangeResult, BillingInvoice } from "@/lib/subscription-management";
+import { initializePaddle, onPaddleEvent } from "@/lib/paddle";
 import { settingsDate, settingsText as t, type SettingsLang } from "@/lib/settings";
 import { subscriptionLabel } from "@/lib/settings";
 import {
@@ -66,20 +70,47 @@ function feedback(result: BillingChangeResult, lang: SettingsLang) {
     "لم يؤكّد Paddle تنفيذ التغيير. جرّب مرة ثانية أو افتح بوابة الدفع.",
   );
 }
+function invoiceAmount(invoice: BillingInvoice, lang: SettingsLang) {
+  try {
+    return new Intl.NumberFormat(lang === "ar" ? "ar-JO" : "en-US", {
+      style: "currency",
+      currency: invoice.currency || "USD",
+    }).format(invoice.totalCents / 100);
+  } catch {
+    return `${(invoice.totalCents / 100).toFixed(2)} ${invoice.currency}`;
+  }
+}
+
+function invoiceStatus(status: BillingInvoice["status"], lang: SettingsLang) {
+  if (status === "paid") return t(lang, "Paid", "مدفوعة");
+  if (status === "refunded") return t(lang, "Refunded", "مستردّة");
+  if (status === "past_due") return t(lang, "Payment due", "بانتظار الدفع");
+  return t(lang, "Billed", "صادرة");
+}
+
 export function BillingSettings({
   lang,
   subscription,
   cards,
+  invoices,
 }: {
   lang: SettingsLang;
   subscription: SettingsData["subscription"];
   cards: SettingsData["cards"];
+  invoices: SettingsData["invoices"];
 }) {
   const { user } = useAuth();
   const queryClient = useQueryClient();
   const cancelFn = useServerFn(cancelSubscription);
   const removeFn = useServerFn(removeSavedPaymentMethod);
   const portalFn = useServerFn(createCustomerPortalSession);
+  const resumeFn = useServerFn(resumeSubscription);
+  const cardUpdateFn = useServerFn(startCardUpdate);
+  const invoiceUrlFn = useServerFn(getMyInvoiceUrl);
+  const [cardBusy, setCardBusy] = useState(false);
+  const [invoiceBusy, setInvoiceBusy] = useState<string | null>(null);
+  const stopCardListener = useRef<(() => void) | null>(null);
+  useEffect(() => () => stopCardListener.current?.(), []);
   const [confirm, setConfirm] = useState<"cancel" | SavedPaymentMethod | null>(null);
   const [busy, setBusy] = useState(false);
   const [portalBusy, setPortalBusy] = useState(false);
@@ -96,7 +127,116 @@ export function BillingSettings({
       queryClient.invalidateQueries({ queryKey: ["my-subscription", user?.id] }),
       queryClient.invalidateQueries({ queryKey: ["my-payment-methods", user?.id] }),
       queryClient.invalidateQueries({ queryKey: ["my-plan-usage", user?.id] }),
+      queryClient.invalidateQueries({ queryKey: ["my-invoices", user?.id] }),
     ]);
+  }
+  const locked = busy || portalBusy || cardBusy;
+  async function resume() {
+    if (guard.current || portalGuard.current) return;
+    guard.current = true;
+    setBusy(true);
+    setMessage(null);
+    try {
+      await resumeFn();
+      setMessage({
+        kind: "success",
+        text: t(
+          lang,
+          "Auto-renewal is back on. Your plan will renew on its usual date. It can take a minute to show here.",
+          "رجع التجديد التلقائي. خطتك رح تتجدد بموعدها المعتاد، وممكن ياخد دقيقة ليظهر هون.",
+        ),
+      });
+      await refresh();
+    } catch {
+      setMessage({
+        kind: "error",
+        text: t(
+          lang,
+          "Paddle did not confirm that renewal is back on. Please try again.",
+          "ما أكّد Paddle رجوع التجديد. جرّب مرة ثانية.",
+        ),
+      });
+    } finally {
+      guard.current = false;
+      setBusy(false);
+    }
+  }
+  async function updateCard() {
+    if (guard.current || portalGuard.current || cardBusy) return;
+    setCardBusy(true);
+    setMessage(null);
+    try {
+      const result = await cardUpdateFn();
+      await initializePaddle(result.environment);
+      stopCardListener.current?.();
+      const stop = onPaddleEvent(({ name }) => {
+        if (name === "checkout.completed") {
+          setMessage({
+            kind: "success",
+            text: t(
+              lang,
+              "Your card was updated. Future renewals will use the new card.",
+              "تم تحديث بطاقتك. التجديدات القادمة رح تنخصم من البطاقة الجديدة.",
+            ),
+          });
+          void refresh();
+        }
+        if (name === "checkout.completed" || name === "checkout.closed") {
+          stop();
+          stopCardListener.current = null;
+        }
+      });
+      stopCardListener.current = stop;
+      window.Paddle.Checkout.open({
+        transactionId: result.transactionId,
+        settings: {
+          displayMode: "overlay",
+          theme: "light",
+          locale: lang === "ar" ? "ar" : "en",
+          allowLogout: false,
+          allowedPaymentMethods: ["card"],
+        },
+      });
+    } catch (error) {
+      setMessage({
+        kind: "error",
+        text:
+          error instanceof Error && /payment form|Card payments/.test(error.message)
+            ? error.message
+            : t(
+                lang,
+                "The card form couldn’t be opened. Please try again.",
+                "تعذّر فتح نموذج البطاقة. جرّب مرة ثانية.",
+              ),
+      });
+    } finally {
+      setCardBusy(false);
+    }
+  }
+  async function downloadInvoice(id: string) {
+    if (invoiceBusy) return;
+    setInvoiceBusy(id);
+    setMessage(null);
+    // Open the tab now, while the click still counts, so popup blockers allow it.
+    const tab = window.open("about:blank", "_blank");
+    if (tab) tab.opener = null;
+    try {
+      const { url } = await invoiceUrlFn({ data: { transactionId: id } });
+      if (tab) tab.location.href = url;
+      else window.location.assign(url);
+    } catch {
+      tab?.close();
+      setMessage({
+        kind: "error",
+        text: t(
+          lang,
+          "This invoice couldn’t be opened. Please try again.",
+          "تعذّر فتح هذه الفاتورة. جرّب مرة ثانية.",
+        ),
+      });
+    } finally {
+      setInvoiceBusy(null);
+    }
   }
   async function apply() {
     if (!confirm || guard.current || portalGuard.current) return;
@@ -180,6 +320,32 @@ export function BillingSettings({
           <span className="settings-tag">{subscriptionLabel(sub, lang)}</span>
         </SettingsRow>
       )}
+      {sub && sub.status !== "canceled" && sub.paddle_subscription_id && (
+        <SettingsRow
+          label={t(lang, "Card for your plan", "بطاقة خطتك")}
+          hint={t(
+            lang,
+            "Replace the card Paddle charges for renewals. Visa, Mastercard and other debit or credit cards are accepted.",
+            "غيّر البطاقة اللي بيخصم منها Paddle عند التجديد. بنقبل فيزا وماستركارد وبطاقات الخصم والائتمان.",
+          )}
+        >
+          <button
+            type="button"
+            className="settings-button settings-button-secondary"
+            disabled={locked}
+            onClick={() => void updateCard()}
+          >
+            {cardBusy ? (
+              <Loader2 size={16} className="settings-spinner" aria-hidden="true" />
+            ) : (
+              <CreditCard size={16} aria-hidden="true" />
+            )}
+            {cardBusy
+              ? t(lang, "Opening…", "جاري الفتح…")
+              : t(lang, "Update card", "تحديث البطاقة")}
+          </button>
+        </SettingsRow>
+      )}
       <SettingsRow
         label={t(lang, "Saved payment methods", "وسائل الدفع المحفوظة")}
         hint={t(
@@ -234,17 +400,77 @@ export function BillingSettings({
         )}
       </SettingsRow>
       <SettingsRow
-        label={t(lang, "Invoices & payment details", "الفواتير وبيانات الدفع")}
+        label={t(lang, "Invoices", "الفواتير")}
         hint={t(
           lang,
-          "View receipts, download invoices and update payment details in Paddle’s secure portal.",
-          "اطّلع على إيصالاتك، ونزّل الفواتير، وحدّث بيانات الدفع من بوابة Paddle.",
+          "Every payment with a PDF invoice from Paddle, our Merchant of Record.",
+          "كل دفعة مع فاتورة PDF من Paddle، البائع المسجّل لطلباتنا.",
+        )}
+      >
+        {invoices.isError ? (
+          <SettingsFailure lang={lang} onRetry={() => void invoices.refetch()} />
+        ) : invoices.isPending ? (
+          <SettingsLoading lang={lang} />
+        ) : invoices.data?.length ? (
+          <ul className="settings-invoice-list">
+            {invoices.data.map((invoice) => (
+              <li key={invoice.id}>
+                <div className="settings-invoice-main">
+                  <p dir="auto">{invoice.description}</p>
+                  <p className="settings-hint">
+                    {settingsDate(invoice.date, lang) ??
+                      t(lang, "Date not available", "التاريخ غير متاح")}
+                    {invoice.invoiceNumber && (
+                      <>
+                        {" · "}
+                        <bdi>{invoice.invoiceNumber}</bdi>
+                      </>
+                    )}
+                  </p>
+                </div>
+                <div className="settings-invoice-side">
+                  <bdi className="settings-invoice-amount">{invoiceAmount(invoice, lang)}</bdi>
+                  <span className="settings-tag" data-state={invoice.status}>
+                    {invoiceStatus(invoice.status, lang)}
+                  </span>
+                  <button
+                    type="button"
+                    className="settings-button settings-button-quiet"
+                    disabled={!!invoiceBusy}
+                    onClick={() => void downloadInvoice(invoice.id)}
+                    aria-label={t(
+                      lang,
+                      `Download invoice ${invoice.invoiceNumber ?? ""}`.trim(),
+                      `تنزيل الفاتورة ${invoice.invoiceNumber ?? ""}`.trim(),
+                    )}
+                  >
+                    {invoiceBusy === invoice.id ? (
+                      <Loader2 size={16} className="settings-spinner" aria-hidden="true" />
+                    ) : (
+                      <Download size={16} aria-hidden="true" />
+                    )}
+                    PDF
+                  </button>
+                </div>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="settings-hint">{t(lang, "No payments yet.", "ما في دفعات لسا.")}</p>
+        )}
+      </SettingsRow>
+      <SettingsRow
+        label={t(lang, "Paddle billing portal", "بوابة الدفع من Paddle")}
+        hint={t(
+          lang,
+          "Change billing address or tax details, and see every receipt in Paddle’s secure portal.",
+          "غيّر عنوان الفوترة أو بيانات الضريبة، وشوف كل الإيصالات من بوابة Paddle الآمنة.",
         )}
       >
         <button
           type="button"
           className="settings-button settings-button-secondary"
-          disabled={portalBusy || busy}
+          disabled={locked}
           onClick={() => void portal()}
         >
           {portalBusy ? (
@@ -276,14 +502,41 @@ export function BillingSettings({
           </button>
         </SettingsRow>
       )}
+      {sub && sub.status !== "canceled" && sub.cancel_at_period_end && (
+        <SettingsRow
+          label={t(lang, "Automatic renewal", "التجديد التلقائي")}
+          hint={
+            end
+              ? t(
+                  lang,
+                  `Renewal is off. Turn it back on to keep your plan after ${end}.`,
+                  `التجديد موقوف. رجّعه لتحافظ على خطتك بعد ${end}.`,
+                )
+              : t(lang, "Renewal is off.", "التجديد موقوف.")
+          }
+        >
+          <button
+            type="button"
+            className="settings-button settings-button-primary"
+            disabled={locked}
+            onClick={() => void resume()}
+          >
+            {t(lang, "Resume auto-renewal", "رجّع التجديد التلقائي")}
+          </button>
+        </SettingsRow>
+      )}
       <div className="settings-actions">
         <span className="settings-hint">
-          {t(lang, "Payments are managed by Paddle.", "تتم إدارة المدفوعات عبر Paddle.")}
+          {t(
+            lang,
+            "Payments are processed by Paddle.com, the Merchant of Record for all our orders.",
+            "المدفوعات بتتم عبر Paddle.com، البائع المسجّل لكل طلباتنا.",
+          )}
         </span>
         <button
           type="button"
           className="settings-text-link"
-          disabled={cards.isFetching || subscription.isFetching || busy}
+          disabled={cards.isFetching || subscription.isFetching || invoices.isFetching || busy}
           onClick={() => void refresh()}
         >
           {t(lang, "Refresh details", "تحديث المعلومات")}

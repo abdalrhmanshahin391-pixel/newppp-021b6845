@@ -2,14 +2,27 @@ import { createFileRoute } from "@tanstack/react-router";
 import { LegalPage } from "@/components/LegalPage";
 import { TERMS_EN } from "@/lib/legal-content";
 
+const TITLE = "Terms of Service — Uzywa";
+const DESCRIPTION =
+  "Uzywa terms of service: plans and prices in USD, monthly renewal, cancellation, refunds through Paddle, and the rules of use.";
+
 export const Route = createFileRoute("/terms")({
-  head: () => ({ meta: [
-    { title: "Terms of Use — Uzywa" },
-    { name: "description", content: "The terms governing use of Uzywa study tools and paid plans." },
-    { property: "og:title", content: "Terms of Use — Uzywa" },
-    { property: "og:description", content: "The terms governing use of Uzywa study tools and paid plans." },
-    { property: "og:type", content: "website" },
-    { name: "twitter:card", content: "summary" },
-  ] }),
-  component: () => <LegalPage title="Terms of Use" content={TERMS_EN} />,
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESCRIPTION },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESCRIPTION },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
+  component: () => (
+    <LegalPage
+      title="Terms of Service"
+      lead="The agreement between you and Uzywa: what you get, how billing and renewals work, and the rules for using the service."
+      content={TERMS_EN}
+      current="/terms"
+    />
+  ),
 });

@@ -35,6 +35,7 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as StartRouteImport } from './routes/start'
 import { Route as StudyRouteImport } from './routes/study'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as WordcraftRouteImport } from './routes/wordcraft'
 import { Route as Char91DotmcpChar93ListToolsRouteImport } from './routes/[.mcp]/list-tools'
 import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
@@ -241,6 +242,11 @@ const StudyRoute = StudyRouteImport.update({
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WordcraftRoute = WordcraftRouteImport.update({
@@ -661,6 +667,7 @@ export interface FileRoutesByFullPath {
   '/start': typeof StartRoute
   '/study': typeof StudyRouteWithChildren
   '/terms': typeof TermsRoute
+  '/contact': typeof ContactRoute
   '/wordcraft': typeof WordcraftRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
@@ -765,6 +772,7 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/start': typeof StartRoute
   '/terms': typeof TermsRoute
+  '/contact': typeof ContactRoute
   '/wordcraft': typeof WordcraftRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
@@ -871,6 +879,7 @@ export interface FileRoutesById {
   '/start': typeof StartRoute
   '/study': typeof StudyRouteWithChildren
   '/terms': typeof TermsRoute
+  '/contact': typeof ContactRoute
   '/wordcraft': typeof WordcraftRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
@@ -978,6 +987,7 @@ export interface FileRouteTypes {
     | '/start'
     | '/study'
     | '/terms'
+    | '/contact'
     | '/wordcraft'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
@@ -1082,6 +1092,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/start'
     | '/terms'
+    | '/contact'
     | '/wordcraft'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
@@ -1187,6 +1198,7 @@ export interface FileRouteTypes {
     | '/start'
     | '/study'
     | '/terms'
+    | '/contact'
     | '/wordcraft'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
@@ -1293,6 +1305,7 @@ export interface RootRouteChildren {
   StartRoute: typeof StartRoute
   StudyRoute: typeof StudyRouteWithChildren
   TermsRoute: typeof TermsRoute
+  ContactRoute: typeof ContactRoute
   WordcraftRoute: typeof WordcraftRoute
   Char91DotmcpChar93ListToolsRoute: typeof Char91DotmcpChar93ListToolsRoute
   Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
@@ -1547,6 +1560,13 @@ declare module '@tanstack/react-router' {
       path: '/terms'
       fullPath: '/terms'
       preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/wordcraft': {
@@ -2140,6 +2160,7 @@ const rootRouteChildren: RootRouteChildren = {
   StartRoute: StartRoute,
   StudyRoute: StudyRouteWithChildren,
   TermsRoute: TermsRoute,
+  ContactRoute: ContactRoute,
   WordcraftRoute: WordcraftRoute,
   Char91DotmcpChar93ListToolsRoute: Char91DotmcpChar93ListToolsRoute,
   Char91DotwellKnownChar93OauthProtectedResourceRoute:

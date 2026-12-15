@@ -38,62 +38,142 @@ export function PlanSettings({
   const renewal = settingsDate(subscription.data?.current_period_end, lang);
   const expires = settingsDate(data.offer_expires_at, lang);
   const offerActive = !!expires && Date.parse(data.offer_expires_at!) > Date.now();
+  const sub = subscription.data;
+  const extra = plan as typeof plan & {
+    currency?: string | null;
+    max_groq_requests?: number | null;
+  };
+  const free = plan.price_cents === 0;
+  const lifetime = plan.billing_kind === "lifetime";
+  const priceCents = lifetime ? (plan.once_cents ?? plan.price_cents) : plan.price_cents;
+  const price = free
+    ? t(lang, "Free", "مجانية")
+    : `${new Intl.NumberFormat(lang === "ar" ? "ar-JO" : "en-US", {
+        style: "currency",
+        currency: extra.currency || "USD",
+        minimumFractionDigits: priceCents % 100 === 0 ? 0 : 2,
+      }).format(priceCents / 100)}${
+        lifetime
+          ? ""
+          : (plan.billing_months ?? 1) > 1
+            ? t(lang, ` / ${plan.billing_months} months`, ` / كل ${plan.billing_months} شهور`)
+            : t(lang, " / month", " / شهريًا")
+      }`;
+  const ended = sub?.status === "canceled" || sub?.status === "paused";
+  const state: "free" | "active" | "stopping" | "attention" | "ended" = free
+    ? "free"
+    : ended
+      ? "ended"
+      : sub?.status === "past_due"
+        ? "attention"
+        : sub?.cancel_at_period_end
+          ? "stopping"
+          : "active";
+  const minutes = Math.round((plan.free_talk_seconds ?? 0) / 60);
+  const number = (n: number) => n.toLocaleString(lang === "ar" ? "ar-JO" : "en-US");
+  const figures: { value: string; label: string }[] = [];
+  if (minutes > 0)
+    figures.push({
+      value: t(lang, `${number(minutes)} min`, `${number(minutes)} دقيقة`),
+      label:
+        plan.free_talk_period === "daily"
+          ? t(lang, "of calls with Uzywa every day", "مكالمات مع يوزيوا كل يوم")
+          : plan.free_talk_period === "lifetime"
+            ? t(lang, "of calls to try Uzywa", "مكالمات لتجربة يوزيوا")
+            : t(lang, "of calls a month", "مكالمات بالشهر"),
+    });
+  if (typeof extra.max_groq_requests === "number")
+    figures.push({
+      value: number(extra.max_groq_requests),
+      label: t(lang, "Emith requests a month", "طلب من Emith بالشهر"),
+    });
   return (
     <>
-      <div className="settings-plan-summary">
-        <span className="settings-hint">{t(lang, "Your current plan", "خطتك الحالية")}</span>
-        <h3>{plan.name}</h3>
-        <Link to="/pricing" className="settings-button settings-button-secondary">
-          {t(lang, "Explore plans & packs", "استعراض الخطط والباقات")}
-          <ArrowUpRight size={16} aria-hidden="true" />
-        </Link>
-      </div>
+      <section className="settings-plan-card" aria-label={t(lang, "Your plan", "خطتك")}>
+        <div className="settings-plan-card-top">
+          <div>
+            <span className="settings-hint">{t(lang, "Your current plan", "خطتك الحالية")}</span>
+            <h3>{plan.name}</h3>
+            <p className="settings-plan-price" dir="auto">
+              {price}
+            </p>
+          </div>
+          <span className="settings-status" data-state={state}>
+            {state === "free"
+              ? t(lang, "Free plan", "الخطة المجانية")
+              : subscription.isPending
+                ? "…"
+                : subscriptionLabel(sub, lang)}
+          </span>
+        </div>
+        {figures.length > 0 && (
+          <ul className="settings-plan-figures">
+            {figures.map((f) => (
+              <li key={f.label}>
+                <b>{f.value}</b>
+                <span>{f.label}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+        <div className="settings-plan-actions">
+          <Link to="/pricing" className="settings-button settings-button-primary">
+            {free
+              ? t(lang, "Upgrade your plan", "رقّي خطتك")
+              : t(lang, "Change plan", "غيّر الخطة")}
+          </Link>
+          {!free && (
+            <Link
+              to="/settings"
+              search={{ section: "billing" }}
+              className="settings-button settings-button-secondary"
+            >
+              {t(lang, "Billing & invoices", "الدفع والفواتير")}
+            </Link>
+          )}
+          <Link to="/pricing" className="settings-text-link">
+            {t(lang, "Explore plans & packs", "استعراض الخطط والباقات")}
+            <ArrowUpRight size={15} aria-hidden="true" />
+          </Link>
+        </div>
+      </section>
       {subscription.isError ? (
         <SettingsFailure lang={lang} onRetry={() => void subscription.refetch()} />
       ) : subscription.isPending ? (
         <SettingsLoading lang={lang} />
       ) : (
-        <>
-          <SettingsRow label={t(lang, "Subscription", "حالة الاشتراك")}>
-            <span className="settings-tag">{subscriptionLabel(subscription.data, lang)}</span>
-          </SettingsRow>
-          <SettingsRow
-            label={
-              subscription.data?.status === "canceled" || subscription.data?.status === "paused"
-                ? t(lang, "Billing period ends", "نهاية فترة الاشتراك")
-                : subscription.data?.cancel_at_period_end
-                  ? t(lang, "Access until", "الوصول متاح حتى")
-                  : t(lang, "Next renewal", "التجديد القادم")
-            }
-          >
-            <p>
-              {renewal ??
-                (plan.price_cents === 0
-                  ? t(lang, "Free plan · no renewal", "خطة مجانية · بدون تجديد")
-                  : plan.billing_kind === "lifetime"
-                    ? t(lang, "One-time purchase", "شراء لمرة واحدة")
-                    : t(lang, "Date not available", "التاريخ غير متاح"))}
-            </p>
-          </SettingsRow>
-        </>
+        <SettingsRow
+          label={
+            ended
+              ? t(lang, "Billing period ends", "نهاية فترة الاشتراك")
+              : sub?.cancel_at_period_end
+                ? t(lang, "Access until", "الوصول متاح حتى")
+                : t(lang, "Next renewal", "التجديد القادم")
+          }
+          hint={
+            !free && !lifetime && !ended && !sub?.cancel_at_period_end && renewal
+              ? t(
+                  lang,
+                  `Paddle charges ${price} on this date unless you stop renewal.`,
+                  `Paddle بيخصم ${price} بهاد التاريخ إلا إذا أوقفت التجديد.`,
+                )
+              : undefined
+          }
+        >
+          <p>
+            {renewal ??
+              (free
+                ? t(lang, "Free plan · no renewal", "خطة مجانية · بدون تجديد")
+                : lifetime
+                  ? t(lang, "One-time purchase", "شراء لمرة واحدة")
+                  : t(lang, "Date not available", "التاريخ غير متاح"))}
+          </p>
+        </SettingsRow>
       )}
       <EmithTopUpRow lang={lang} paid={isPaidPlan(plan)} />
-      <SettingsRow label={t(lang, "Included features", "مزايا الخطة")}>
-        <ul className="settings-feature-list">
-          {[
-            [plan.rich_cards, "Rich flashcards", "بطاقات متقدمة"],
-            [plan.feature_lecture_qgen, "Lecture questions", "أسئلة المحاضرات"],
-            [plan.feature_archive_qgen, "Archive questions", "أسئلة الأرشيف"],
-            [plan.feature_all_in_one, "All-in-One", "الكل في واحد"],
-            [plan.todo_full, "Full task management", "إدارة المهام الكاملة"],
-          ]
-            .filter(([enabled]) => enabled)
-            .map(([, en, ar]) => (
-              <li key={String(en)}>{t(lang, String(en), String(ar))}</li>
-            ))}
-        </ul>
+      <SettingsRow label={t(lang, "Allowances", "رصيد الخدمات")}>
         <Link to="/settings" search={{ section: "usage" }} className="settings-text-link">
-          {t(lang, "See your allowances", "عرض رصيد الخدمات")}
+          {t(lang, "See what is left this month", "شوف شو ضايل هالشهر")}
         </Link>
       </SettingsRow>
       {data.offer_name && (
@@ -117,8 +197,8 @@ export function PlanSettings({
         label={t(lang, "Payment & renewal", "الدفع والتجديد")}
         hint={t(
           lang,
-          "Manage payment methods and automatic renewal in Billing.",
-          "إدارة وسائل الدفع والتجديد التلقائي من قسم الدفع.",
+          "Card, automatic renewal and invoices. Payments are processed by Paddle, our Merchant of Record.",
+          "البطاقة والتجديد التلقائي والفواتير. الدفع بيتم عبر Paddle، البائع المسجّل للطلبات.",
         )}
       >
         <Link to="/settings" search={{ section: "billing" }} className="settings-text-link">

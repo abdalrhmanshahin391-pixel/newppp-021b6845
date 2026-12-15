@@ -4,6 +4,9 @@ import {
   applyBillingChange,
   confirmCancellation,
   confirmCardRemoval,
+  billingHistory,
+  confirmResume,
+  invoiceFromTransaction,
 } from "./subscription-management.ts";
 
 test("a provider failure never cancels locally or removes a card", async () => {
@@ -92,5 +95,72 @@ test("stored provider identifiers cannot change the payment API path", async () 
   assert.equal(
     path,
     "/customers/ctm_own/payment-methods/..%2F..%2Fctm_foreign%2Fpayment-methods%2Fpmt_foreign",
+  );
+});
+
+test("billing history keeps charged transactions only, newest first", () => {
+  const rows = billingHistory([
+    {
+      id: "txn_old",
+      status: "completed",
+      billed_at: "2026-10-01T10:00:00Z",
+      currency_code: "usd",
+      invoice_number: "325-10001",
+      details: { totals: { grand_total: "2300" } },
+      items: [{ price: { description: "Uzywa monthly" } }],
+    },
+    {
+      id: "txn_new",
+      status: "completed",
+      billed_at: "2026-11-01T10:00:00Z",
+      currency_code: "USD",
+      details: { totals: { grand_total: "2300" } },
+      items: [],
+    },
+    { id: "txn_draft", status: "draft", details: { totals: { grand_total: "2300" } } },
+    { id: "txn_zero", status: "completed", details: { totals: { grand_total: "0" } } },
+    { id: "not_a_txn", status: "completed", details: { totals: { grand_total: "100" } } },
+  ]);
+  assert.deepEqual(
+    rows.map((r) => r.id),
+    ["txn_new", "txn_old"],
+  );
+  assert.equal(rows[1].currency, "USD");
+  assert.equal(rows[1].totalCents, 2300);
+  assert.equal(rows[1].description, "Uzywa monthly");
+  assert.equal(rows[0].description, "Uzywa purchase");
+  assert.deepEqual(billingHistory(null), []);
+});
+
+test("an approved refund marks the invoice refunded", () => {
+  const row = invoiceFromTransaction({
+    id: "txn_r",
+    status: "completed",
+    details: { totals: { grand_total: "300" } },
+    adjustments: [{ action: "refund", status: "approved" }],
+  });
+  assert.equal(row?.status, "refunded");
+});
+
+test("resuming renewal is confirmed by Paddle, even after an uncertain PATCH", async () => {
+  const calls: string[] = [];
+  await confirmResume(async (path, init) => {
+    calls.push(`${init?.method ?? "GET"} ${path}`);
+    if (init?.method === "PATCH") {
+      assert.equal(init.body, JSON.stringify({ scheduled_change: null }));
+      throw new Error("timeout");
+    }
+    return Response.json({ data: { status: "active", scheduled_change: null } });
+  }, "sub_1");
+  assert.deepEqual(calls, ["PATCH /subscriptions/sub_1", "GET /subscriptions/sub_1"]);
+  await assert.rejects(
+    confirmResume(
+      async (_path, init) =>
+        init?.method === "PATCH"
+          ? new Response("no", { status: 500 })
+          : Response.json({ data: { status: "active", scheduled_change: { action: "cancel" } } }),
+      "sub_1",
+    ),
+    /not confirmed/,
   );
 });
