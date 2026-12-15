@@ -91,6 +91,9 @@ const result = await build({
             "studyExplainText",
             // The lesson column's own message field (LessonNotes); never called in the preview.
             "studyAskText",
+            // Practice made from Uzywa's own answer (Dec 2026); never called in the preview.
+            "boardMakeCards",
+            "boardMakeMcq",
             // The practice window's «احفظ» panel (Lecture Lab); never called in the preview.
             "lqBoard",
             "lqAddSubject",
