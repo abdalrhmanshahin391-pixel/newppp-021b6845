@@ -8,6 +8,7 @@ import { AUTH_PATHS, beginAuthPage, subscribeAuthDialog, type AuthMode } from "@
 import { ForgotPanel, SignInPanel, SignUpPanel } from "./AuthPanels";
 import { SplashField } from "@/components/language/SplashField";
 import { AuthEmith } from "./AuthEmith";
+import { AuthEmithStage } from "./AuthEmithStage";
 import { EmithMoodProvider, type EmithPose } from "./emith-mood";
 import { useAuthCopy } from "./auth-copy";
 
@@ -34,11 +35,11 @@ function Rising({ text, className }: { text: string; className: string }) {
 }
 
 /**
- * The frame of every sign-in page, in the call window's look: a black page, the field of white marks
- * opening out in rings from Emith's round portal (where the call window has Uzywa), and the content
- * on it. The welcome page keeps ringing softly, like a call about to start; a form page rings once
- * and then holds still so nothing moves while someone types. A form sits in one dark card under the
- * portal (beside it on wide screens). `back` is where the top bar's link goes.
+ * The frame of every sign-in page on a black page. The welcome page is the call window's look: the
+ * field of white marks ringing out from Emith's round portal (where the call window has Uzywa). The
+ * forms are the home page's Emith card: Emith large beside the dark card (above it on phones and
+ * iPads standing up), blue dashes turning round her (AuthEmithStage). `back` is where the top bar's
+ * link goes.
  */
 export function AuthFrame({
   welcome = false,
@@ -52,7 +53,7 @@ export function AuthFrame({
   const { t, ar } = useAuthCopy();
   const figure = useRef<HTMLSpanElement>(null);
   const words = useRef<HTMLDivElement>(null);
-  const [mood, setMood] = useState<EmithPose>("cheer");
+  const [mood, setMood] = useState<EmithPose>("stand");
   return (
     <div
       className={`edith-premium ua ${welcome ? "ua--welcome" : "ua--form"}`}
@@ -76,31 +77,23 @@ export function AuthFrame({
         </div>
       </header>
       <main className="ua-main">
-        <SplashField
-          origin={figure}
-          quiet={words}
-          tone="white"
-          ringEvery={welcome ? RING_EVERY_S : undefined}
-        />
-        <section className="ua-body">
-          <EmithMoodProvider value={setMood}>
-            {welcome ? (
-              <div className="ua-welcome">
-                <AuthEmith figureRef={figure} pose="cheer" className="ua-orb--hero" />
-                <div ref={words} className="ua-welcome-words">
-                  {children}
+        <EmithMoodProvider value={setMood}>
+          {welcome ? (
+            <>
+              <SplashField origin={figure} quiet={words} tone="white" ringEvery={RING_EVERY_S} />
+              <section className="ua-body">
+                <div className="ua-welcome">
+                  <AuthEmith figureRef={figure} pose="cheer" className="ua-orb--hero" />
+                  <div ref={words} className="ua-welcome-words">
+                    {children}
+                  </div>
                 </div>
-              </div>
-            ) : (
-              <div className="ua-split">
-                <AuthEmith figureRef={figure} pose={mood} className="ua-orb--form" />
-                <div ref={words} className="ua-form">
-                  {children}
-                </div>
-              </div>
-            )}
-          </EmithMoodProvider>
-        </section>
+              </section>
+            </>
+          ) : (
+            <AuthEmithStage mood={mood}>{children}</AuthEmithStage>
+          )}
+        </EmithMoodProvider>
       </main>
     </div>
   );
@@ -162,9 +155,6 @@ export function AuthPage({ mode, next }: { mode: AuthStep; next?: string }) {
     <AuthFrame welcome={welcome} back={{ to: "/start", search: { next } }}>
       {welcome ? (
         <>
-          <p className="ua-kicker">
-            {t.welcomeTo} {ar ? "يوزيوا" : "Uzywa"}
-          </p>
           <Rising text={t.startHeadline} className="ua-display" />
           <div className="ua-actions">
             <Link to="/register" search={{ next }} className="ua-btn ua-btn--primary ua-go">

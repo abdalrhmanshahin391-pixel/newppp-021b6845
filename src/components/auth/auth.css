@@ -122,7 +122,11 @@
     rgb(190 214 255 / 0.95) 320deg,
     rgb(141 180 255 / 0) 360deg
   );
-  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px));
+  -webkit-mask: radial-gradient(
+    farthest-side,
+    transparent calc(100% - 2px),
+    #000 calc(100% - 1.5px)
+  );
   mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px));
   animation: ua-turn 7s linear infinite;
   pointer-events: none;
@@ -196,10 +200,6 @@
   --orb: clamp(168px, 26vh, 236px);
   margin-bottom: 30px;
 }
-.ua-orb--form {
-  --orb: clamp(120px, 14vh, 176px);
-  margin-bottom: 22px;
-}
 
 /* ── Welcome ── */
 .ua-welcome {
@@ -212,29 +212,6 @@
   display: grid;
   justify-items: center;
   width: 100%;
-}
-.ua-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 36px;
-  margin: 0 0 20px;
-  padding: 0 16px;
-  border: 1px solid rgb(255 255 255 / 0.12);
-  border-radius: 999px;
-  background: rgb(255 255 255 / 0.05);
-  color: #dcdce2;
-  font-size: 15px;
-  font-weight: 500;
-  animation: ua-up 500ms var(--ua-out) 80ms backwards;
-}
-.ua-kicker::before {
-  content: "";
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--ua-blue);
-  box-shadow: 0 0 0 4px rgb(60 130 246 / 0.22);
 }
 .edith-premium.ua .ua-display {
   max-width: 22em;
@@ -285,11 +262,93 @@
   animation: ua-up 600ms var(--ua-out) 460ms backwards;
 }
 
-/* ── A form: one dark card under Emith's portal ── */
+/* ── The forms: the home page's Emith card. Emith large with no frame, a soft blue light behind
+   her, blue dashes turning round her (a canvas drawn by useDashVortex), and the dark form card.
+   Phones and iPads standing up: Emith above the card. Wide screens: beside it. ── */
+.ua-stage {
+  position: relative;
+  display: grid;
+  width: 100%;
+}
+.ua-dashes {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  animation: ua-fade 900ms ease 120ms backwards;
+}
 .ua-split {
   display: grid;
   justify-items: center;
   width: 100%;
+}
+.ua-hero {
+  position: relative;
+  z-index: 0;
+  display: block;
+  width: clamp(150px, 22vh, 240px);
+  aspect-ratio: 568 / 694;
+  margin: 0 0 14px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  animation: ua-hero-in 760ms var(--ua-out) backwards;
+}
+/* A soft blue light behind her, so her navy suit reads on the black. */
+.ua-hero::before {
+  content: "";
+  position: absolute;
+  inset: 4% -8% 0;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(60 130 246 / 0.34), rgb(60 130 246 / 0) 100%);
+  pointer-events: none;
+}
+.ua-hero-hop,
+.ua-hero-float {
+  position: absolute;
+  inset: 0;
+  display: block;
+  transform-origin: 50% 100%;
+}
+.ua-hero-float {
+  animation: ua-hero-float 3.2s ease-in-out infinite alternate;
+}
+.ua-hero-float img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  user-select: none;
+  -webkit-user-drag: none;
+  transition: opacity 200ms ease;
+}
+.ua-hero-float img[data-on] {
+  opacity: 1;
+}
+@keyframes ua-hero-float {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-3%);
+  }
+}
+@keyframes ua-hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.94);
+  }
+}
+@keyframes ua-fade {
+  from {
+    opacity: 0;
+  }
 }
 .ua-form {
   position: relative;
@@ -756,16 +815,17 @@
    card, on the end side, instead of on top of it. */
 @media (min-width: 1024px) and (min-height: 700px) {
   .ua-split {
-    grid-template-columns: minmax(0, 448px) minmax(0, 340px);
+    grid-template-columns: minmax(0, 448px) auto;
     align-items: center;
     justify-content: center;
     gap: clamp(56px, 7vw, 120px);
   }
-  .ua-orb--form {
-    --orb: clamp(232px, 21vw, 300px);
+  .ua-hero {
     order: 2;
-    margin-bottom: 0;
-    animation-delay: 160ms;
+    /* As large as the home card's, but never taller than the screen leaves room for. */
+    width: min(420px, 30vw, calc((100svh - 190px) * 0.818));
+    margin: 0;
+    animation-delay: 140ms;
   }
   .ua-form {
     padding-top: 32px;
@@ -781,9 +841,9 @@
   .ua--welcome .ua-body {
     align-content: center;
   }
-  .ua-orb--form {
-    --orb: 120px;
-    margin-bottom: 18px;
+  .ua-hero {
+    width: clamp(132px, 19vh, 176px);
+    margin-bottom: 10px;
   }
   .ua-orb--hero {
     --orb: min(52vw, 26vh, 210px);
@@ -797,9 +857,6 @@
   }
   .ua-actions .ua-btn {
     width: 100%;
-  }
-  .ua-kicker {
-    font-size: 14.5px;
   }
 }
 
@@ -861,6 +918,9 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .ua-hero-float {
+    animation: none;
+  }
   .ua *,
   .ua *::before,
   .ua *::after {

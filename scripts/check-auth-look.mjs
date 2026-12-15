@@ -184,18 +184,21 @@ async function open(width, height) {
   return page;
 }
 
+/** Emith: the round portal on the welcome page, large and frameless on the forms. */
+const EMITH = ":is(.ua-orb, [data-emith])";
+
 async function settle(page) {
-  await page.locator(".ua-orb img[data-on]").first().waitFor();
+  await page.locator(`${EMITH} img[data-on]`).first().waitFor();
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(900);
 }
 
 /** The pose Emith shows now. */
 const pose = (page) =>
-  page.evaluate(() => {
-    const img = document.querySelector(".ua-orb img[data-on]");
+  page.evaluate((emith) => {
+    const img = document.querySelector(`${emith} img[data-on]`);
     return img?.getAttribute("src")?.match(/emith-(\w+)\.webp/)?.[1] ?? null;
-  });
+  }, EMITH);
 
 async function shot(page, name) {
   await page.screenshot({ path: resolve(out, `${engine}-${name}.png`) });
@@ -206,29 +209,39 @@ async function shot(page, name) {
 }
 
 async function looks(page, label) {
-  const facts = await page.evaluate(() => ({
-    sideways: document.documentElement.scrollWidth > innerWidth + 1,
-    bg: getComputedStyle(document.querySelector(".ua")).backgroundColor,
-    emith: (() => {
-      const r = document.querySelector(".ua-orb")?.getBoundingClientRect();
-      return r ? r.width > 40 && r.height > 40 : false;
-    })(),
-    // The portal never sits on the card, and her head (0.2 × the disc above it) clears the top bar.
-    room: (() => {
-      const o = document.querySelector(".ua-orb")?.getBoundingClientRect();
-      const f = document.querySelector(".ua-form")?.getBoundingClientRect();
-      const bar = document.querySelector(".ua-top")?.getBoundingClientRect();
-      if (!o) return "no portal";
-      if (bar && o.top - o.width * 0.2 < bar.bottom - 1) return "under the top bar";
-      if (f && o.bottom > f.top + 1 && o.left < f.right && o.right > f.left) return "over the card";
-      return "ok";
-    })(),
-    text: getComputedStyle(document.querySelector("h1")).color,
-  }));
+  const facts = await page.evaluate(
+    (emith) => ({
+      sideways: document.documentElement.scrollWidth > innerWidth + 1,
+      bg: getComputedStyle(document.querySelector(".ua")).backgroundColor,
+      emith: (() => {
+        const r = document.querySelector(emith)?.getBoundingClientRect();
+        return r ? r.width > 40 && r.height > 40 : false;
+      })(),
+      // Emith never sits on the card, and clears the top bar (on the welcome page her head stands 0.2
+      // × the disc above the portal).
+      room: (() => {
+        const el = document.querySelector(emith);
+        const o = el?.getBoundingClientRect();
+        const head = el?.classList.contains("ua-orb") ? 0.2 : 0;
+        const f = document.querySelector(".ua-form")?.getBoundingClientRect();
+        const bar = document.querySelector(".ua-top")?.getBoundingClientRect();
+        if (!o) return "no Emith";
+        if (bar && o.top - o.width * head < bar.bottom - 1) return "under the top bar";
+        if (f && o.bottom > f.top + 1 && o.left < f.right && o.right > f.left)
+          return "over the card";
+        return "ok";
+      })(),
+      // Never the backpack picture.
+      backpack: !!document.querySelector('img[src*="emith-wave"]'),
+      text: getComputedStyle(document.querySelector("h1")).color,
+    }),
+    EMITH,
+  );
   assert.equal(facts.sideways, false, `${label}: sideways scroll`);
   assert.equal(facts.bg, "rgb(12, 12, 16)", `${label}: black page`);
   assert.equal(facts.emith, true, `${label}: Emith is on the page`);
-  assert.equal(facts.room, "ok", `${label}: Emith's portal has its own room`);
+  assert.equal(facts.room, "ok", `${label}: Emith has her own room`);
+  assert.equal(facts.backpack, false, `${label}: no backpack picture`);
   assert.equal(facts.text, "rgb(245, 245, 247)", `${label}: white headline`);
 }
 
@@ -257,7 +270,17 @@ try {
     // 2. Sign in: empty, wrong, then right; Emith thinks over a mistake.
     await page.goto(`${origin}/login?lang=${lang}`);
     await settle(page);
-    assert.equal(await pose(page), "cheer", "Emith has her arms up");
+    assert.equal(await pose(page), "stand", "Emith stands by the sign-in card");
+    // She shuts her eyes while a password is typed, and a tap plays her next pose.
+    await page.locator("input[autocomplete=current-password]").focus();
+    await page.waitForTimeout(300);
+    assert.equal(await pose(page), "listen", "Emith closes her eyes for the password");
+    await page.locator("input[type=email]").focus();
+    await page.waitForTimeout(300);
+    assert.equal(await pose(page), "stand", "Emith looks again after the password");
+    await page.locator("[data-emith]").click();
+    await page.waitForTimeout(300);
+    assert.notEqual(await pose(page), "stand", "a tap plays Emith's next pose");
     await page.locator("form button[type=submit]").click();
     await page.locator(".ua-alert").waitFor();
     assert.match(
@@ -294,6 +317,7 @@ try {
     await page.goto(`${origin}/register?lang=${lang}`);
     await settle(page);
     const step = () => page.locator(".ua-progress").getAttribute("aria-valuenow");
+    assert.equal(await pose(page), "idea", "Emith has a bright idea on sign-up's first step");
     await page.locator("input[autocomplete=name]").fill("Shady Test");
     await page.locator("input[autocomplete=username]").fill("taken");
     await page.locator("form button[type=submit]").click();
@@ -311,6 +335,7 @@ try {
       "email",
       "the next step's first field has the cursor",
     );
+    assert.equal(await pose(page), "teach", "Emith teaches through sign-up's second step");
     await page.locator("input[type=email]").fill("not-an-email");
     await page.locator("input[type=tel]").fill("0791234567");
     await page.locator("form button[type=submit]").click();

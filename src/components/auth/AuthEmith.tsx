@@ -43,9 +43,12 @@ export function AuthEmith({
     };
   }, [pose, shown]);
 
-  // Warm the other pose once the page is idle, so the first mistake swaps without a wait.
+  // Warm the forms' first poses once the page is idle, so sign-in and sign-up open with Emith ready.
   useEffect(() => {
-    const id = window.setTimeout(() => void preload("think"), 1200);
+    const id = window.setTimeout(() => {
+      void preload("stand");
+      void preload("idea");
+    }, 1200);
     return () => window.clearTimeout(id);
   }, []);
 
