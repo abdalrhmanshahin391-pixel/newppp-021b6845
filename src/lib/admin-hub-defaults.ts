@@ -59,7 +59,6 @@ export const DEFAULT_LAYOUT: HubLayout = {
           labelAr: "مركز العروض",
           icon: "Gift",
         },
-        t("/admin/paddle-sync", "Paddle Sync", "Zap"),
         t("/admin/promo-codes", "Promo Codes", "Tag"),
         t("/admin/toolkit", "Free Toolkit", "Gift"),
         t("/admin/notifications", "Notifications", "Bell"),

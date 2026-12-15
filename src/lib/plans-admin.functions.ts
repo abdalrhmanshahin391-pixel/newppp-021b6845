@@ -126,95 +126,52 @@ export type SyncResult = {
   updatedPriceIds?: Record<string, string>;
 };
 
-type TargetSpec = {
-  key: "monthly" | "yearly" | "once";
-  label: string;
-  field: "paddle_price_monthly" | "paddle_price_yearly" | "paddle_price_once";
-  externalId: string | null;
-  cents: number;
-  billingCycle: { interval: "month" | "year"; frequency: number } | null;
-  name: string;
-  description: string;
-};
-
 /**
- * Pushes a plan's name, prices, and billing intervals to the payment catalog
- * so the amount and cadence a student is charged always matches what Uzywa promises.
- * Automatically migrates legacy 1-month prices to 3-month recurring subscriptions,
- * archives obsolete 1-month prices, and synchronizes product metadata.
+ * Keeps one published paid plan's monthly price in the catalog the site sells from, so the amount
+ * and renewal period a learner is charged always match the pricing page.
+ *
+ * Only what the pricing page sells is touched: a hidden plan is skipped (its prices are left exactly
+ * as they are, so anyone still subscribed to it keeps renewing), and no yearly, 3-month migration or
+ * one-time "lifetime" prices are made any more. Nothing is archived here: archiving a price that has
+ * subscribers is done by hand in Paddle, never by this code.
  */
 async function syncPlanToPaddle(plan: AdminPlan, env: Env): Promise<SyncResult> {
-  const isLifetime = (plan.billing_kind ?? "monthly") === "lifetime";
-  const months = planBillingMonths(plan);
-  const every = months === 1 ? "Monthly" : "3 Months";
-  const targets: TargetSpec[] = isLifetime
-    ? [
-        {
-          key: "once",
-          label: "One-Time Pack",
-          field: "paddle_price_once",
-          externalId: plan.paddle_price_once,
-          cents: plan.once_cents ?? 0,
-          billingCycle: null,
-          name: `${plan.name} (One-Time)`,
-          description: `${plan.name} Lifetime Pack`,
-        },
-      ]
-    : [
-        {
-          key: "monthly",
-          label: months === 1 ? "Monthly Subscription" : "3-Month Subscription",
-          field: "paddle_price_monthly",
-          externalId: plan.paddle_price_monthly,
-          cents: plan.price_cents ?? 0,
-          billingCycle: { interval: "month", frequency: months },
-          name: `${plan.name} (${every})`,
-          description: `${plan.name} - ${every} Access`,
-        },
-        {
-          key: "yearly",
-          label: "Yearly Subscription",
-          field: "paddle_price_yearly",
-          externalId: plan.paddle_price_yearly,
-          cents: plan.yearly_cents ?? 0,
-          billingCycle: { interval: "year", frequency: 1 },
-          name: `${plan.name} (Yearly)`,
-          description: `${plan.name} - 1 Year Access`,
-        },
-      ];
-
   const done: string[] = [];
   const failed: { id: string; reason: string }[] = [];
   const updatedPriceIds: Record<string, string> = {};
-  let productId: string | null = null;
-  let productSynced = false;
 
-  // First, find productId from any known price or by searching product catalog
-  for (const t of targets) {
-    if (!t.externalId) continue;
-    const price = await findPrice(env, t.externalId);
-    if (price?.product_id) {
-      productId = price.product_id;
-      break;
-    }
+  if (!plan.published) {
+    done.push(`${plan.name}: hidden from the pricing page, so its Paddle prices were left as they are`);
+    return { done, failed, env, updatedPriceIds };
   }
-
-  // If no product_id found from prices, search products by name
-  if (!productId) {
-    try {
-      const prods = await pay(env, `/products?search=${encodeURIComponent(plan.name)}`);
-      if (prods?.data?.[0]?.id) {
-        productId = prods.data[0].id;
-      }
-    } catch {
-      // non-blocking
-    }
+  if ((plan.billing_kind ?? "monthly") === "lifetime") {
+    failed.push({
+      id: plan.name,
+      reason: "One-time packs are no longer sent to Paddle. Make it a monthly plan, or hide it.",
+    });
+    return { done, failed, env, updatedPriceIds };
   }
+  const cents = plan.price_cents ?? 0;
+  if (cents <= 0) return { done, failed, env, updatedPriceIds };
 
-  // If still no product_id, create the product in Paddle
-  if (!productId) {
-    try {
-      const createdProd = await pay(env, "/products", {
+  const months = planBillingMonths(plan);
+  const every = months === 1 ? "Monthly" : "Every 3 months";
+  const billingCycle = { interval: "month" as const, frequency: months };
+  const name = `${plan.name} (${every})`;
+  const description = `${plan.name}, billed ${months === 1 ? "every month" : "every 3 months"}`;
+  const currency = plan.currency.toUpperCase();
+  const label = months === 1 ? "Monthly subscription" : "3-month subscription";
+
+  try {
+    const existing: any = plan.paddle_price_monthly
+      ? await findPrice(env, plan.paddle_price_monthly)
+      : null;
+    let productId: string | null = existing?.product_id ?? null;
+
+    // A plan with no product yet gets its own new product. The catalog is never searched by name,
+    // so an older product that happens to share the name is not reused.
+    if (!productId) {
+      const created = await pay(env, "/products", {
         method: "POST",
         body: JSON.stringify({
           name: plan.name,
@@ -222,140 +179,61 @@ async function syncPlanToPaddle(plan: AdminPlan, env: Env): Promise<SyncResult> 
           tax_category: "standard",
         }),
       });
-      if (createdProd?.data?.id) {
-        productId = createdProd.data.id;
-        done.push(`Created product "${plan.name}" in Paddle (${productId})`);
-      }
-    } catch (e: any) {
-      console.warn("Product creation error:", e?.message);
+      productId = created?.data?.id ?? null;
+      if (!productId) throw new Error(`Paddle did not return a product for "${plan.name}"`);
+      done.push(`Created product "${plan.name}" in Paddle (${productId})`);
     }
-  }
 
-  for (const t of targets) {
-    if (!t.cents || t.cents <= 0) continue;
-    try {
-      const existingPrice: any = t.externalId ? await findPrice(env, t.externalId) : null;
+    const sameCycle =
+      existing?.billing_cycle?.interval === billingCycle.interval &&
+      existing?.billing_cycle?.frequency === billingCycle.frequency;
 
-      if (existingPrice?.id) {
-        if (!productId && existingPrice.product_id) productId = existingPrice.product_id;
-
-        // Check if billing cycle matches
-        const existingCycle = existingPrice.billing_cycle;
-        const cycleMatches =
-          (!t.billingCycle && !existingCycle) ||
-          (Boolean(t.billingCycle) &&
-            Boolean(existingCycle) &&
-            existingCycle?.interval === t.billingCycle?.interval &&
-            existingCycle?.frequency === t.billingCycle?.frequency);
-
-        if (cycleMatches) {
-          // Billing cycle matches (e.g. 3 months). Update unit price and names
-          await pay(env, `/prices/${existingPrice.id}`, {
-            method: "PATCH",
-            body: JSON.stringify({
-              name: t.name,
-              description: t.description,
-              unit_price: { amount: String(t.cents), currency_code: plan.currency.toUpperCase() },
-              status: "active",
-            }),
-          });
-          done.push(`${t.label}: Updated price to $${(t.cents / 100).toFixed(2)} ${plan.currency} (${existingPrice.id})`);
-        } else {
-          // Billing cycle changed (e.g. was legacy 1-month frequency:1, now 3-month frequency:3)!
-          // In Paddle, billing_cycle is immutable on existing price. Create new price with proper billing_cycle.
-          const prodId = productId || existingPrice.product_id;
-          if (!prodId) throw new Error("Missing product ID for the new price");
-
-          const newPriceRes = await pay(env, "/prices", {
-            method: "POST",
-            body: JSON.stringify({
-              product_id: prodId,
-              name: t.name,
-              description: t.description,
-              unit_price: { amount: String(t.cents), currency_code: plan.currency.toUpperCase() },
-              ...(t.billingCycle ? { billing_cycle: t.billingCycle } : {}),
-            }),
-          });
-
-          const newPrice = newPriceRes?.data;
-          if (!newPrice?.id) throw new Error("Paddle did not return new price ID");
-
-          // Archive old legacy price so nobody can purchase the 1-month version
-          await pay(env, `/prices/${existingPrice.id}`, {
-            method: "PATCH",
-            body: JSON.stringify({ status: "archived" }),
-          }).catch(() => null);
-
-          updatedPriceIds[t.field] = newPrice.id;
-          done.push(
-            `${t.label}: Billing period changed. Created ${newPrice.id} ($${(t.cents / 100).toFixed(2)}) and archived the old ${existingPrice.id}`,
-          );
-        }
-      } else {
-        // Price does not exist in Paddle yet. Create it under productId!
-        if (!productId) {
-          const createdProd = await pay(env, "/products", {
-            method: "POST",
-            body: JSON.stringify({
-              name: plan.name,
-              description: plan.tagline || plan.name,
-              tax_category: "standard",
-            }),
-          });
-          productId = createdProd?.data?.id;
-        }
-
-        if (!productId) {
-          throw new Error(`Could not find or create product for plan "${plan.name}"`);
-        }
-
-        const newPriceRes = await pay(env, "/prices", {
-          method: "POST",
-          body: JSON.stringify({
-            product_id: productId,
-            name: t.name,
-            description: t.description,
-            unit_price: { amount: String(t.cents), currency_code: plan.currency.toUpperCase() },
-            ...(t.billingCycle ? { billing_cycle: t.billingCycle } : {}),
-          }),
-        });
-
-        const newPrice = newPriceRes?.data;
-        if (!newPrice?.id) throw new Error("Paddle price creation failed");
-
-        updatedPriceIds[t.field] = newPrice.id;
-        done.push(
-          `${t.label}: Created ${newPrice.id} ($${(t.cents / 100).toFixed(2)}) in Paddle (${env})`,
-        );
-      }
-    } catch (err: any) {
-      failed.push({
-        id: t.label,
-        reason: err?.message || "Paddle update failed",
+    if (existing?.id && sameCycle) {
+      await pay(env, `/prices/${existing.id}`, {
+        method: "PATCH",
+        body: JSON.stringify({
+          name,
+          description,
+          unit_price: { amount: String(cents), currency_code: currency },
+          status: "active",
+        }),
       });
+      done.push(`${label}: $${(cents / 100).toFixed(2)} ${currency} (${existing.id})`);
+    } else {
+      // No price yet, or the renewal period changed (Paddle cannot change it on a price): make a new
+      // price. The old one is left as it is for anyone already subscribed to it.
+      const created = await pay(env, "/prices", {
+        method: "POST",
+        body: JSON.stringify({
+          product_id: productId,
+          name,
+          description,
+          unit_price: { amount: String(cents), currency_code: currency },
+          billing_cycle: billingCycle,
+        }),
+      });
+      const priceId = created?.data?.id;
+      if (!priceId) throw new Error("Paddle did not return a price id");
+      updatedPriceIds.paddle_price_monthly = priceId;
+      done.push(
+        existing?.id
+          ? `${label}: renewal period changed, created ${priceId} ($${(cents / 100).toFixed(2)}); ${existing.id} was left for current subscribers`
+          : `${label}: created ${priceId} ($${(cents / 100).toFixed(2)}) in Paddle (${env})`,
+      );
     }
-  }
 
-  // Update product title and description if product is known
-  if (!productSynced && productId) {
     await pay(env, `/products/${productId}`, {
       method: "PATCH",
-      body: JSON.stringify({
-        name: plan.name,
-        description: plan.tagline || plan.name,
-      }),
+      body: JSON.stringify({ name: plan.name, description: plan.tagline || plan.name }),
     }).catch(() => null);
-    productSynced = true;
+  } catch (err: any) {
+    failed.push({ id: label, reason: err?.message || "Paddle update failed" });
   }
 
-  // If any price IDs were updated/migrated, persist them in Supabase plans table
   if (Object.keys(updatedPriceIds).length > 0) {
     try {
       const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
-      await (supabaseAdmin as any)
-        .from("plans")
-        .update(updatedPriceIds)
-        .eq("slug", plan.slug);
+      await (supabaseAdmin as any).from("plans").update(updatedPriceIds).eq("slug", plan.slug);
     } catch (dbErr: any) {
       console.warn("Could not save new price IDs to Supabase:", dbErr?.message);
     }
@@ -655,9 +533,8 @@ export const adminSyncPlanPrices = createServerFn({ method: "POST" })
   });
 
 /**
- * Automatically reconciles ALL plans against the active Paddle catalog:
- * Migrates deprecated 1-month prices to 3-month prices, archives obsolete prices,
- * updates amounts, and keeps Supabase synchronized.
+ * Sends every plan on the pricing page, and every active Emith top-up, to the catalog the site
+ * sells from. Hidden plans are not touched. Runs only when the admin presses the button.
  */
 export const adminReconcileAllPaddlePrices = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
@@ -668,6 +545,7 @@ export const adminReconcileAllPaddlePrices = createServerFn({ method: "POST" })
       .from("plans")
       .select("*")
       .neq("slug", "starter")
+      .eq("published", true)
       .order("sort");
     if (error) throw new Error(error.message);
 
