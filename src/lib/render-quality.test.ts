@@ -7,7 +7,9 @@ import {
   frameDue,
   FramePacer,
   PACER,
+  QUALITY_LEVELS,
   QUALITY_STEPS,
+  SLOW_FRAME_MS,
 } from "./render-quality.ts";
 
 test("phones draw at 1.5 at most, tablets and computers at 2, never under 1", () => {
@@ -93,4 +95,57 @@ test("big canvases stay inside the pixel budget, small ones keep their ratio", (
   assert.ok(big < 2 && big > 1, "a 4K-wide card is drawn a little softer");
   assert.ok(1900 * big * 1070 * big <= 4_000_001);
   assert.equal(budgetPixelRatio(2, 5000, 5000), 1, "never under 1");
+});
+
+test("a slow computer at 100% goes straight to 30 drawings a second", () => {
+  // Ratio 1 cannot go lower, so the resolution steps would change nothing.
+  const pacer = new FramePacer(1);
+  let changes = 0;
+  for (let i = 0; i < 300; i++) if (pacer.sample(i % 2 ? 40 : 16.7)) changes += 1;
+  assert.equal(changes, 0, "the canvas is never re-sized for nothing");
+  assert.equal(pacer.frameMs, SLOW_FRAME_MS);
+  assert.equal(frameDue(1016.7, 1000, pacer.frameMs), false, "a 60 Hz frame later: skipped");
+  assert.equal(frameDue(1033.4, 1000, pacer.frameMs), true, "two 60 Hz frames later");
+});
+
+test("a high-resolution screen lowers the resolution first, the frame rate last", () => {
+  const pacer = new FramePacer(2);
+  const seen: [number, number][] = [];
+  for (let i = 0; i < 2000; i++) {
+    pacer.sample(i % 2 ? 40 : 16.7);
+    const now: [number, number] = [pacer.scale, pacer.frameMs];
+    if (!seen.some(([s, f]) => s === now[0] && f === now[1])) seen.push(now);
+  }
+  assert.deepEqual(
+    seen,
+    QUALITY_LEVELS.map((l) => [l.scale, l.frameMs]),
+  );
+});
+
+test("starting low (drawing without the graphics card) can still step back up", () => {
+  const pacer = new FramePacer(1);
+  pacer.startLow();
+  assert.equal(pacer.frameMs, SLOW_FRAME_MS);
+  feed(pacer, 33.4, 600);
+  assert.equal(pacer.frameMs, 0, "back to 60 once it keeps up");
+});
+
+test("a device on the edge waits longer each time before trying again", () => {
+  const pacer = new FramePacer(1);
+  const slow = () => {
+    for (let i = 0; i < 300; i++) pacer.sample(i % 2 ? 40 : 16.7);
+  };
+  const smoothFor = (seconds: number) => feed(pacer, 33.4, Math.ceil((seconds * 1000) / 33.4));
+  slow();
+  assert.equal(pacer.frameMs, SLOW_FRAME_MS);
+  // Smooth at 30 (once the slow frames have left the window): steps up after the usual wait.
+  smoothFor(10);
+  assert.equal(pacer.frameMs, 0);
+  slow();
+  assert.equal(pacer.frameMs, SLOW_FRAME_MS);
+  // The same stretch is now not enough.
+  smoothFor(10);
+  assert.equal(pacer.frameMs, SLOW_FRAME_MS, "stays at 30 for longer");
+  smoothFor(10);
+  assert.equal(pacer.frameMs, 0);
 });

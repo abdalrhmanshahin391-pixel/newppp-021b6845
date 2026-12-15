@@ -22,7 +22,9 @@ import {
   canvasPixelRatio,
   FramePacer,
   MIN_FRAME_MS,
+  softwareRendering,
 } from "@/lib/render-quality";
+import { AlphaBatch } from "@/lib/canvas-batch";
 import "./intro-card.css";
 
 const mix = (a: number, b: number, p: number) => a + (b - a) * p;
@@ -98,7 +100,10 @@ export function IntroCard() {
     const ringAt = new Float64Array(ring.count * 4);
     // Fewer pixels on phones, and fewer still while frames are being dropped (see render-quality).
     const base = basePixelRatio();
-    const pacer = new FramePacer();
+    const pacer = new FramePacer(base);
+    if (softwareRendering()) pacer.startLow();
+    // The dots are drawn a few opacity levels at a time, not one call each (see canvas-batch).
+    const batch = new AlphaBatch();
     let dpr = canvasPixelRatio(base, pacer.scale);
     let width = 1;
     let height = 1;
@@ -155,14 +160,15 @@ export function IntroCard() {
           const alpha = s.ring * ring.a[i] * (0.06 + 0.5 * near) * ringAt[o + 3];
           if (alpha < 0.01) continue;
           const size = 1 + 1.5 * near;
-          ctx.globalAlpha = alpha;
-          ctx.fillRect(
+          batch.rect(
+            alpha,
             cx + ringAt[o] * height - size / 2,
             cy + ringAt[o + 1] * height - size / 2,
             size,
             size,
           );
         }
+        batch.fill(ctx);
       }
 
       if (started && s.dots > 0) {
@@ -185,9 +191,9 @@ export function IntroCard() {
           if (alpha < 0.01) continue;
           const x = mix(cx + ((d.fx - 50) / 100) * height, mx + ((d.x - 50) / 100) * size, g);
           const y = mix(cy + ((d.fy - 50) / 100) * height, my + ((d.y - 50) / 100) * size, g);
-          ctx.globalAlpha = alpha;
-          ctx.fillRect(x - dot / 2, y - dot / 2, dot, dot);
+          batch.rect(alpha, x - dot / 2, y - dot / 2, dot, dot);
         }
+        batch.fill(ctx);
       }
       ctx.globalAlpha = 1;
 
@@ -286,7 +292,7 @@ export function IntroCard() {
     const tick = (now: number) => {
       raf = 0;
       // About 60 frames a second at most, whatever the screen's refresh rate.
-      if (now - last < MIN_FRAME_MS && now >= last) {
+      if (now - last < Math.max(MIN_FRAME_MS, pacer.frameMs) && now >= last) {
         raf = requestAnimationFrame(tick);
         return;
       }
