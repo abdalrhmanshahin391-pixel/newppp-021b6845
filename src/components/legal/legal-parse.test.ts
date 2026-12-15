@@ -36,7 +36,9 @@ test("the published policies carry what Paddle reviews", () => {
   assert.match(TERMS_EN, /Abdlarhman Omar Ahmad Shaheen/);
   assert.match(TERMS_EN, /US dollars \(USD\)/);
   assert.match(TERMS_EN, /renew automatically every month/);
-  assert.match(REFUND_EN, /14 days/);
+  assert.match(REFUND_EN, /30 days of any payment/);
+  // Paddle turns down refund policies with conditions, so the guarantee has none.
+  assert.doesNotMatch(REFUND_EN, /first payment for a plan and|as long as you have not used|if none of its requests/);
   assert.doesNotMatch(
     TERMS_EN + REFUND_EN + PRIVACY_EN,
     /flashcards you create, import|German-language practice labs|yearly pass|3-month/i,
