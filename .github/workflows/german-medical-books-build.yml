@@ -1,0 +1,52 @@
+# Builds the German medical shelf's PDFs from German Wikibooks (CC BY-SA 4.0) and commits them to
+# the branch that asked for them. Runs only on request: a push that changes the build script or
+# supabase/german-medical-books/build-request.txt (one slug per line, or empty for every book),
+# or a manual run. The PDFs land in public/starter-books/de-med-*.pdf; books.json gets the page
+# counts and manifest.json the exact Wikibooks version of every chapter.
+name: German medical books (build PDFs)
+
+on:
+  push:
+    branches:
+      - "claude/german-medical-books*"
+    paths:
+      - "scripts/german-medical-books/build_from_wikibooks.py"
+      - "supabase/german-medical-books/build-request.txt"
+      - ".github/workflows/german-medical-books-build.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: german-medical-books-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fonts and Python packages
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-liberation >/dev/null
+          pip install -q requests beautifulsoup4 lxml "playwright>=1.45" pypdf
+      - name: Build the PDFs
+        run: |
+          slugs=""
+          if [ -f supabase/german-medical-books/build-request.txt ]; then
+            slugs=$(grep -v '^#' supabase/german-medical-books/build-request.txt | tr '\n' ' ')
+          fi
+          python3 scripts/german-medical-books/build_from_wikibooks.py $slugs
+      - name: Commit the PDFs to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/starter-books/de-med-*.pdf supabase/german-medical-books/books.json supabase/german-medical-books/manifest.json
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "German medical shelf: PDFs built from Wikibooks"
+          git push origin HEAD:${GITHUB_REF_NAME}
