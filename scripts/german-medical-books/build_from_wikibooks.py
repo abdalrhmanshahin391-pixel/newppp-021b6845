@@ -177,6 +177,7 @@ DROP_SELECTORS = [
 ]
 
 
+BOOK_TITLE = []  # the current book's title, set per book
 NAV_NAMES = []  # the current book's chapter names, set per book
 REMOVED = []  # what the menu cleanup took out, printed per book so a person can check it
 NAV_SEP = re.compile(r"\s(?:-|–|·|•|\|)\s")
@@ -189,7 +190,8 @@ def is_nav_text(text):
         return True
     if text.startswith("Haben Ihnen die Informationen") and len(text) < 600:
         return True
-    if text.startswith("< ") and len(text) < 200:  # "< Buch | Kapitel" path line
+    # "< Buch | Kapitel" path line (not a value like "< 35" in a table)
+    if BOOK_TITLE and text.startswith("< " + BOOK_TITLE[0]) and len(text) < 200:
         return True
     # a list made of this book's own chapter names (the menu many books repeat on every page)
     hits = [n for n in NAV_NAMES if n in text]
@@ -423,6 +425,7 @@ def main(only, shard=None):
                 continue
             book_title = main_page["title"]
             chapters = []
+            BOOK_TITLE[:] = [book_title]
             NAV_NAMES[:] = sorted({n for n in (short(p["title"], book_title) for p in raw)
                                    if len(n) >= 4})
             for p in raw:
