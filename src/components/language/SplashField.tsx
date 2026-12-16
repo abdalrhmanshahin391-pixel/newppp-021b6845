@@ -1,6 +1,13 @@
 import { useEffect, useRef, type RefObject } from "react";
 import { buildField, RING } from "@/components/home/procreate/ultra-field";
-import { basePixelRatio, canvasPixelRatio, FramePacer } from "@/lib/render-quality";
+import {
+  basePixelRatio,
+  budgetPixelRatio,
+  canvasPixelRatio,
+  frameDue,
+  FramePacer,
+  softwareRendering,
+} from "@/lib/render-quality";
 import { echoRing, FIELD_IN_S, fieldStillAt, ringingAt, ringsAt } from "./splash-field";
 
 /**
@@ -198,13 +205,15 @@ export function SplashField({
     let oy = 0;
     // Like the site's other canvases: a device that keeps dropping frames draws fewer pixels.
     const base = basePixelRatio();
-    const pacer = new FramePacer();
+    const pacer = new FramePacer(base);
+    if (softwareRendering()) pacer.startLow();
 
     const measure = () => {
       const box = el.getBoundingClientRect();
       const w = Math.max(1, box.width);
       const h = Math.max(1, box.height);
-      const ratio = canvasPixelRatio(base, pacer.scale);
+      // Full screen: on a big high-resolution monitor it stays in the pixel budget.
+      const ratio = budgetPixelRatio(canvasPixelRatio(base, pacer.scale), w, h);
       el.width = Math.round(w * ratio);
       el.height = Math.round(h * ratio);
       gl.viewport(0, 0, el.width, el.height);
@@ -278,6 +287,11 @@ export function SplashField({
     let raf = 0;
     const frame = (now: number) => {
       if (begin < 0) begin = now - offsetMs;
+      // About 60 drawings a second at most (30 on a device that keeps dropping frames).
+      if (!frameDue(now, last, pacer.frameMs)) {
+        raf = requestAnimationFrame(frame);
+        return;
+      }
       if (last && pacer.sample(now - last)) measure();
       last = now;
       const t = (now - begin) / 1000;

@@ -11,7 +11,15 @@
 import { useEffect, type RefObject } from "react";
 import { useReducedMotion } from "@/components/home/procreate/ag-hooks";
 import { buildField, ringLight, RING, wander } from "@/components/home/procreate/ultra-field";
-import { basePixelRatio, canvasPixelRatio, FramePacer } from "@/lib/render-quality";
+import {
+  basePixelRatio,
+  budgetPixelRatio,
+  canvasPixelRatio,
+  frameDue,
+  FramePacer,
+  softwareRendering,
+} from "@/lib/render-quality";
+import { AlphaBatch } from "@/lib/canvas-batch";
 
 export type DotFieldMode = "live" | "rest" | "still";
 
@@ -42,8 +50,13 @@ export function useDotField(
     let visible = true;
     // Fewer pixels on phones, and fewer still while frames are being dropped (see render-quality).
     const base = basePixelRatio();
-    const pacer = new FramePacer();
+    const pacer = new FramePacer(base);
+    if (softwareRendering()) pacer.startLow();
     let lastFrame = 0;
+    // Resting dots and lit dashes are drawn a few opacity levels at a time (see canvas-batch):
+    // one call per dot was thousands of drawing steps on every frame.
+    const dots = new AlphaBatch();
+    const dashes = new AlphaBatch();
     // How strongly the ring shows: always 1 when live; in rest mode it rises while the pointer
     // moves and falls back to 0 after it stops.
     let amp = rest ? 0 : 1;
@@ -74,7 +87,7 @@ export function useDotField(
       const rect = box.getBoundingClientRect();
       width = rect.width;
       height = rect.height;
-      const dpr = canvasPixelRatio(base, pacer.scale);
+      const dpr = budgetPixelRatio(canvasPixelRatio(base, pacer.scale), width, height);
       el.width = Math.round(width * dpr);
       el.height = Math.round(height * dpr);
       el.style.width = `${width}px`;
@@ -113,6 +126,7 @@ export function useDotField(
       ctx.fillStyle = ink;
       ctx.strokeStyle = ink;
       ctx.lineCap = "round";
+      ctx.lineWidth = 1.4;
       for (let i = 0; i < count; i += 1) {
         const x = points[i * 3];
         const y = points[i * 3 + 1];
@@ -122,8 +136,7 @@ export function useDotField(
         const d = Math.hypot(dx, dy) || 1;
         const light = still ? 0 : ringLight(d, home ? homeSize : short * 0.8) * amp;
         if (light < 0.04) {
-          ctx.globalAlpha = 0.1 + r * 0.1;
-          ctx.fillRect(x - 0.8, y - 0.8, 1.6, 1.6);
+          dots.rect(0.1 + r * 0.1, x - 0.8, y - 0.8, 1.6, 1.6);
           continue;
         }
         const ux = dx / d;
@@ -132,18 +145,29 @@ export function useDotField(
         const len = 2 + light * (5 + r * 5);
         const sx = x + ux * push;
         const sy = y + uy * push;
-        ctx.globalAlpha = 0.18 + light * 0.6;
-        ctx.lineWidth = 1.4;
-        ctx.beginPath();
-        ctx.moveTo(sx - (ux * len) / 2, sy - (uy * len) / 2);
-        ctx.lineTo(sx + (ux * len) / 2, sy + (uy * len) / 2);
-        ctx.stroke();
+        dashes.line(
+          0.18 + light * 0.6,
+          sx - (ux * len) / 2,
+          sy - (uy * len) / 2,
+          sx + (ux * len) / 2,
+          sy + (uy * len) / 2,
+        );
       }
+      dots.fill(ctx);
+      dashes.stroke(ctx);
       ctx.globalAlpha = 1;
     };
 
     const loop = (t: number) => {
-      if (lastFrame && pacer.sample(t - lastFrame)) size();
+      // About 60 drawings a second at most (30 on a device that keeps dropping frames), whatever
+      // the screen's refresh rate: a 144 Hz computer screen drew this field 144 times a second.
+      if (!frameDue(t, lastFrame, pacer.frameMs)) {
+        frame = visible && !still ? requestAnimationFrame(loop) : 0;
+        return;
+      }
+      if (lastFrame && pacer.sample(t - lastFrame)) {
+        size();
+      }
       lastFrame = t;
       draw(t);
       // In rest mode the field goes back to sleep once the ring has faded out.

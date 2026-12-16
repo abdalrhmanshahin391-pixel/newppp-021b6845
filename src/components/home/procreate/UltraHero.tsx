@@ -1,6 +1,13 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { RitaCube } from "@/components/rita-study/RitaCube";
-import { basePixelRatio, canvasPixelRatio, frameDue, FramePacer } from "@/lib/render-quality";
+import {
+  basePixelRatio,
+  budgetPixelRatio,
+  canvasPixelRatio,
+  frameDue,
+  FramePacer,
+  softwareRendering,
+} from "@/lib/render-quality";
 import { buildField, RING, wander } from "./ultra-field";
 import "./ultra-hero.css";
 
@@ -150,12 +157,15 @@ export function UltraHero() {
     let count = 0;
     // Fewer pixels on phones, and fewer still while frames are being dropped (see render-quality).
     const base = basePixelRatio();
-    const pacer = new FramePacer();
+    const pacer = new FramePacer(base);
+    // Without the graphics card every frame of the field costs the processor: start light.
+    if (softwareRendering()) pacer.startLow();
     let dpr = canvasPixelRatio(base, pacer.scale);
     const resize = () => {
-      dpr = canvasPixelRatio(base, pacer.scale);
       width = Math.max(1, sectionEl.clientWidth);
       height = Math.max(1, sectionEl.clientHeight);
+      // The hero is as wide as the page: on a big high-resolution monitor it stays in the budget.
+      dpr = budgetPixelRatio(canvasPixelRatio(base, pacer.scale), width, height);
       canvasEl.width = Math.round(width * dpr);
       canvasEl.height = Math.round(height * dpr);
       gl.viewport(0, 0, canvasEl.width, canvasEl.height);
@@ -218,7 +228,7 @@ export function UltraHero() {
     const loop = (now: number) => {
       frame = 0;
       // About 60 drawings a second at most, whatever the screen's refresh rate.
-      if (!frameDue(now, lastFrame)) {
+      if (!frameDue(now, lastFrame, pacer.frameMs)) {
         if (!still && onScreen && !document.hidden) frame = requestAnimationFrame(loop);
         return;
       }
