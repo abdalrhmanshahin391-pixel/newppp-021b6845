@@ -19,6 +19,9 @@ version history (the list of authors), says what was changed, and is itself unde
 Runs in GitHub Actions (.github/workflows/german-medical-books-build.yml), which can reach
 Wikibooks. Needs: requests, beautifulsoup4, lxml, playwright, pypdf, and Google Chrome.
 Run from the repository root:  python3 scripts/german-medical-books/build_from_wikibooks.py [slug ...]
+In CI the books are split over parallel jobs: --shard K/N builds every N-th book starting at K and
+writes its results to manifest.shard-K.json; --merge folds those files into manifest.json and the
+page counts into books.json.
 """
 
 import datetime as dt
@@ -40,7 +43,7 @@ OUT = ROOT / "public" / "starter-books"
 API = "https://de.wikibooks.org/w/api.php"
 WIKI = "https://de.wikibooks.org/wiki/"
 HEADERS = {"User-Agent": "OpenTextbookPdfBuilder/1.0 (GitHub Actions; one request at a time)"}
-MAX_PAGES_PER_BOOK = 260
+MAX_PAGES_PER_BOOK = 220
 MIN_TEXT_CHARS = 120  # a chapter with less text than this (after cleaning) is left out
 
 SESSION = requests.Session()
@@ -314,19 +317,36 @@ FOOTER = ('<div style="width:100%;font-size:7.5pt;font-family:Liberation Sans,sa
           'color:#666;text-align:center;"><span class="pageNumber"></span></div>')
 
 
-def main(only):
+def merge():
+    data = json.loads(DATA.read_text(encoding="utf-8"))
+    manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
+    for part in sorted(MANIFEST.parent.glob("manifest.shard-*.json")):
+        manifest.update(json.loads(part.read_text(encoding="utf-8")))
+        part.unlink()
+    for entry in data["books"]:
+        m = manifest.get(entry["slug"])
+        if m and "pages" in m:
+            entry["pages"] = m["pages"]
+    manifest = {k: manifest[k] for k in sorted(manifest)}
+    DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def main(only, shard=None):
     from playwright.sync_api import sync_playwright
     from pypdf import PdfReader
 
     data = json.loads(DATA.read_text(encoding="utf-8"))
-    manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
+    manifest = {}
     today = dt.date.today().isoformat()
     OUT.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as pw:
         browser = pw.chromium.launch(channel="chrome")
         page = browser.new_page()
-        for entry in data["books"]:
+        for i, entry in enumerate(data["books"]):
             if only and entry["slug"] not in only:
+                continue
+            if shard and i % shard[1] != shard[0]:
                 continue
             slug = entry["slug"]
             try:
@@ -372,9 +392,20 @@ def main(only):
             print(f"ok {slug}: {len(chapters)} chapters, {chars} chars, {n_pages} pages, "
                   f"{pdf.stat().st_size // 1024} KB", flush=True)
         browser.close()
-    DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    k = shard[0] if shard else 0
+    part = MANIFEST.parent / f"manifest.shard-{k}.json"
+    part.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main(set(sys.argv[1:]))
+    args = sys.argv[1:]
+    if args[:1] == ["--merge"]:
+        merge()
+    else:
+        shard = None
+        if args[:1] == ["--shard"]:
+            k, n = args[1].split("/")
+            shard, args = (int(k), int(n)), args[2:]
+        main(set(args), shard)
+        if not shard:
+            merge()
