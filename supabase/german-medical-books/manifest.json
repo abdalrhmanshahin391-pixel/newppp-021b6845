@@ -2942,8 +2942,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 78,
-    "bytes": 502565,
-    "chars": 106794,
+    "bytes": 502595,
+    "chars": 106810,
     "chapters": [
       {
         "title": "Leber: Vorwort",
@@ -2993,7 +2993,7 @@
       {
         "title": "Leber: Krankheit",
         "revid": 639494,
-        "chars": 31829
+        "chars": 31845
       },
       {
         "title": "Leber: Fall",
@@ -3692,8 +3692,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 552,
-    "bytes": 3027370,
-    "chars": 1056695,
+    "bytes": 3027417,
+    "chars": 1056730,
     "chapters": [
       {
         "title": "Pathologie: Vorwort",
@@ -3798,7 +3798,7 @@
       {
         "title": "Pathologie: Untere Atemwege und Lungen",
         "revid": 1042515,
-        "chars": 47456
+        "chars": 47483
       },
       {
         "title": "Pathologie: Pleura",
@@ -3868,7 +3868,7 @@
       {
         "title": "Pathologie: Ableitende Harnwege",
         "revid": 808772,
-        "chars": 6387
+        "chars": 6395
       },
       {
         "title": "Pathologie: Mamma",
@@ -4745,8 +4745,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 439,
-    "bytes": 1469438,
-    "chars": 462910,
+    "bytes": 1469413,
+    "chars": 462921,
     "chapters": [
       {
         "title": "Radioonkologie (PORT)/ Einleitung",
@@ -4931,7 +4931,7 @@
       {
         "title": "Radioonkologie (PORT)/ Diagnosen/ HNO/ Speicheldrüsenkarzinom",
         "revid": 618962,
-        "chars": 5975
+        "chars": 5986
       },
       {
         "title": "Radioonkologie (PORT)/ Diagnosen/ BC (kleinzellig)",
@@ -5027,8 +5027,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 180,
-    "bytes": 1258629,
-    "chars": 402819,
+    "bytes": 1260417,
+    "chars": 403054,
     "chapters": [
       {
         "title": "Schilddrüse: Vorwort",
@@ -5098,7 +5098,7 @@
       {
         "title": "Schilddrüse: Labor",
         "revid": 856424,
-        "chars": 15363
+        "chars": 15598
       },
       {
         "title": "Schilddrüse: Epidemiologie",
