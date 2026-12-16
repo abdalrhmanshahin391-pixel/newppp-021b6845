@@ -1,0 +1,6539 @@
+{
+  "de-med-anamnese-und-klinische-untersuchung": {
+    "wikibook": "Anamnese und klinische Untersuchung",
+    "source": "https://de.wikibooks.org/wiki/Anamnese_und_klinische_Untersuchung",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 28,
+    "bytes": 355198,
+    "chars": 25965,
+    "chapters": [
+      {
+        "title": "Anamnese und klinische Untersuchung: Internistisch",
+        "revid": 412799,
+        "chars": 6045
+      },
+      {
+        "title": "Anamnese und klinische Untersuchung: Neurologisch",
+        "revid": 770144,
+        "chars": 8591
+      },
+      {
+        "title": "Anamnese und klinische Untersuchung: Orthopädisch",
+        "revid": 282900,
+        "chars": 1644
+      },
+      {
+        "title": "Anamnese und klinische Untersuchung: Urologisch",
+        "revid": 281958,
+        "chars": 2161
+      },
+      {
+        "title": "Anamnese und klinische Untersuchung: Psychiatrisch",
+        "revid": 830314,
+        "chars": 7524
+      }
+    ]
+  },
+  "de-med-augenheilkunde": {
+    "wikibook": "Augenheilkunde",
+    "source": "https://de.wikibooks.org/wiki/Augenheilkunde",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 62,
+    "bytes": 602206,
+    "chars": 65067,
+    "chapters": [
+      {
+        "title": "Augenheilkunde: Einführung",
+        "revid": 638162,
+        "chars": 3696
+      },
+      {
+        "title": "Augenheilkunde: Orbita, Tränenwege und Augenlid",
+        "revid": 392857,
+        "chars": 8433
+      },
+      {
+        "title": "Augenheilkunde: Konjunktiva, Kornea und Sklera",
+        "revid": 799222,
+        "chars": 11829
+      },
+      {
+        "title": "Augenheilkunde: Vordere Augenkammer und Linse",
+        "revid": 977932,
+        "chars": 10339
+      },
+      {
+        "title": "Augenheilkunde: Uvea und Glaskörper",
+        "revid": 424195,
+        "chars": 4654
+      },
+      {
+        "title": "Augenheilkunde: Retina und Sehbahn",
+        "revid": 957561,
+        "chars": 13715
+      },
+      {
+        "title": "Augenheilkunde: Strabismus und Sehbehinderung",
+        "revid": 956760,
+        "chars": 6249
+      },
+      {
+        "title": "Augenheilkunde: Querbeet",
+        "revid": 578707,
+        "chars": 6152
+      }
+    ]
+  },
+  "de-med-babybuch": {
+    "wikibook": "Babybuch",
+    "source": "https://de.wikibooks.org/wiki/Babybuch",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 126,
+    "bytes": 1789033,
+    "chars": 280104,
+    "chapters": [
+      {
+        "title": "Babybuch: Schwangerschaft",
+        "revid": 885752,
+        "chars": 7831
+      },
+      {
+        "title": "Babybuch: Geburt",
+        "revid": 885753,
+        "chars": 1077
+      },
+      {
+        "title": "Babybuch: Stillen",
+        "revid": 956757,
+        "chars": 55982
+      },
+      {
+        "title": "Babybuch: Künstliche Säuglingsnahrung",
+        "revid": 663184,
+        "chars": 6842
+      },
+      {
+        "title": "Babybuch: Beikost",
+        "revid": 820262,
+        "chars": 16652
+      },
+      {
+        "title": "Babybuch: Pflege",
+        "revid": 637872,
+        "chars": 23980
+      },
+      {
+        "title": "Babybuch: Schlafen",
+        "revid": 982735,
+        "chars": 16437
+      },
+      {
+        "title": "Babybuch: Schreien",
+        "revid": 865889,
+        "chars": 9349
+      },
+      {
+        "title": "Babybuch: Entwicklung",
+        "revid": 958396,
+        "chars": 11676
+      },
+      {
+        "title": "Babybuch: Gesundheit",
+        "revid": 969584,
+        "chars": 20596
+      },
+      {
+        "title": "Babybuch: Ausstattung",
+        "revid": 604249,
+        "chars": 5715
+      },
+      {
+        "title": "Babybuch: Transport",
+        "revid": 858133,
+        "chars": 9371
+      },
+      {
+        "title": "Babybuch: Sicherheit",
+        "revid": 417945,
+        "chars": 1475
+      },
+      {
+        "title": "Babybuch: Rechtliches und Finanzielles",
+        "revid": 810599,
+        "chars": 6379
+      },
+      {
+        "title": "Babybuch: Erziehungstipps",
+        "revid": 858132,
+        "chars": 4992
+      },
+      {
+        "title": "Babybuch: Gedanken zum Elternsein",
+        "revid": 418305,
+        "chars": 2250
+      },
+      {
+        "title": "Babybuch: Aktivitäten",
+        "revid": 998259,
+        "chars": 4469
+      },
+      {
+        "title": "Babybuch: Checkliste",
+        "revid": 657113,
+        "chars": 15311
+      },
+      {
+        "title": "Babybuch: Ausstattung von A bis Z",
+        "revid": 1080200,
+        "chars": 45816
+      },
+      {
+        "title": "Babybuch: Spielsachen",
+        "revid": 511179,
+        "chars": 5249
+      },
+      {
+        "title": "Babybuch: Spiele und Kinderreime",
+        "revid": 510834,
+        "chars": 3355
+      },
+      {
+        "title": "Babybuch: Meilensteine",
+        "revid": 419327,
+        "chars": 716
+      },
+      {
+        "title": "Babybuch: Hilfe",
+        "revid": 823892,
+        "chars": 2060
+      },
+      {
+        "title": "Babybuch: Welcher Inhalt",
+        "revid": 421224,
+        "chars": 2524
+      }
+    ]
+  },
+  "de-med-biochemie-und-pathobiochemie": {
+    "wikibook": "Biochemie und Pathobiochemie",
+    "source": "https://de.wikibooks.org/wiki/Biochemie_und_Pathobiochemie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 588,
+    "bytes": 11095996,
+    "chars": 810836,
+    "chapters": [
+      {
+        "title": "Biochemie und Pathobiochemie: Vorwort",
+        "revid": 582428,
+        "chars": 2875
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Die Bausteine des Lebens",
+        "revid": 865933,
+        "chars": 11856
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Energetik chemischer Reaktionen",
+        "revid": 686416,
+        "chars": 7576
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Enzyme",
+        "revid": 577449,
+        "chars": 6964
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Stoffwechsel und Stoffwechselwege",
+        "revid": 895748,
+        "chars": 11889
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Stoffwechsel",
+        "revid": 957198,
+        "chars": 5972
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Kohlenhydratstoffwechsel",
+        "revid": 669129,
+        "chars": 8125
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycolyse",
+        "revid": 1014576,
+        "chars": 19891
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Gluconeogenese",
+        "revid": 612039,
+        "chars": 6070
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenolyse und Stärkeabbau",
+        "revid": 933346,
+        "chars": 8987
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogensynthese",
+        "revid": 691647,
+        "chars": 2056
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Hexosemonophosphatweg",
+        "revid": 724841,
+        "chars": 5951
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Uronsäuren-Stoffwechsel",
+        "revid": 691648,
+        "chars": 3554
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Galactose-Stoffwechsel",
+        "revid": 855649,
+        "chars": 6347
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Fructose-, Mannose- und Fucose-Stoffwechsel",
+        "revid": 583612,
+        "chars": 6579
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Aminozucker-Stoffwechsel",
+        "revid": 669102,
+        "chars": 5855
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Inositolphosphat-Stoffwechsel",
+        "revid": 663739,
+        "chars": 5686
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Alkohol-Stoffwechsel",
+        "revid": 1019074,
+        "chars": 3604
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Citratzyklus",
+        "revid": 966517,
+        "chars": 10211
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Oxidative Phosphorylierung",
+        "revid": 717281,
+        "chars": 10043
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Porphyrinbiosynthese",
+        "revid": 674684,
+        "chars": 8653
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Porphyrinabbau",
+        "revid": 995750,
+        "chars": 3424
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Lipid-Stoffwechsel",
+        "revid": 576183,
+        "chars": 3813
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Biosynthese gesättigter Fettsäuren",
+        "revid": 669107,
+        "chars": 13240
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Fettsäurenverlängerung in Mitochondrien",
+        "revid": 663540,
+        "chars": 2098
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Biosynthese ungesättigter Fettsäuren",
+        "revid": 820533,
+        "chars": 4039
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Abbau gesättigter Fettsäuren",
+        "revid": 914993,
+        "chars": 7335
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Abbau von Propionyl-CoA",
+        "revid": 663816,
+        "chars": 1801
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Abbau ungesättigter Fettsäuren",
+        "revid": 659930,
+        "chars": 2361
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Abbau verzweigtkettiger Fettsäuren",
+        "revid": 400316,
+        "chars": 2339
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Arachidonsäure-Stoffwechsel",
+        "revid": 965791,
+        "chars": 7520
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Triacylglycerinbiosynthese",
+        "revid": 913772,
+        "chars": 3128
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Triacylglycerinabbau",
+        "revid": 646284,
+        "chars": 3214
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Phosphoglycerid-Stoffwechsel",
+        "revid": 405189,
+        "chars": 6376
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Cholin-Stoffwechsel",
+        "revid": 597126,
+        "chars": 4522
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Sphingolipid-Stoffwechsel",
+        "revid": 622084,
+        "chars": 5945
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Ketonkörperbiosynthese",
+        "revid": 824411,
+        "chars": 3855
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Cholesterinbiosynthese",
+        "revid": 771417,
+        "chars": 8103
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Vitamin-D-Stoffwechsel",
+        "revid": 849476,
+        "chars": 3355
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Gallensäuren-Stoffwechsel",
+        "revid": 499725,
+        "chars": 6393
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Steroidhormon-Stoffwechsel",
+        "revid": 807918,
+        "chars": 19667
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Nukleotid-Stoffwechsel",
+        "revid": 576075,
+        "chars": 3511
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Purin-Stoffwechsel",
+        "revid": 1001932,
+        "chars": 17086
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Pyrimidin-Stoffwechsel",
+        "revid": 685039,
+        "chars": 14762
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Aminosäuren-Stoffwechsel",
+        "revid": 604849,
+        "chars": 11536
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glutamat- und Glutamin-Stoffwechsel",
+        "revid": 576098,
+        "chars": 4854
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Alanin-Stoffwechsel",
+        "revid": 410580,
+        "chars": 1315
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Aspartat- und Asparagin-Stoffwechsel (Aspartatzyklus)",
+        "revid": 580267,
+        "chars": 2894
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Harnstoffzyklus",
+        "revid": 897498,
+        "chars": 8517
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Prolin-Stoffwechsel",
+        "revid": 403787,
+        "chars": 2026
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Arginin-Stoffwechsel",
+        "revid": 931358,
+        "chars": 4428
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Threonin-, Glycin- und Serin-Stoffwechsel",
+        "revid": 552499,
+        "chars": 5580
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glyoxylat-Stoffwechsel",
+        "revid": 403793,
+        "chars": 1520
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Lysin-Stoffwechsel",
+        "revid": 665866,
+        "chars": 3588
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Carnitin-Stoffwechsel",
+        "revid": 663986,
+        "chars": 3344
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Methionin-Stoffwechsel",
+        "revid": 885113,
+        "chars": 5930
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Cystein-Stoffwechsel",
+        "revid": 957806,
+        "chars": 1234
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Taurin- und Hypotaurin-Stoffwechsel",
+        "revid": 403798,
+        "chars": 1663
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Phenylalanin-Stoffwechsel",
+        "revid": 810561,
+        "chars": 4185
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Tyrosin-Stoffwechsel",
+        "revid": 1023367,
+        "chars": 11201
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Tryptophan-Stoffwechsel",
+        "revid": 587478,
+        "chars": 6755
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Histidin-Stoffwechsel",
+        "revid": 647500,
+        "chars": 4032
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Valin-, Leucin- und Isoleucin-Stoffwechsel",
+        "revid": 664727,
+        "chars": 4052
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glutathion-Stoffwechsel",
+        "revid": 955649,
+        "chars": 8618
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycan-Stoffwechsel",
+        "revid": 957658,
+        "chars": 3515
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: N-Glycan-Stoffwechsel",
+        "revid": 409058,
+        "chars": 1602
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: O-Glycan-Stoffwechsel",
+        "revid": 410564,
+        "chars": 334
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Keratansulfat-Stoffwechsel",
+        "revid": 406419,
+        "chars": 1168
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Chondroitinsulfat-Stoffwechsel",
+        "revid": 406410,
+        "chars": 3264
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Heparansulfat-Stoffwechsel",
+        "revid": 410558,
+        "chars": 3734
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Abbau der Glycosaminoglycane",
+        "revid": 410556,
+        "chars": 4801
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycosyl-Phosphatidylinositol-Anker",
+        "revid": 582970,
+        "chars": 3080
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Lacto-Serie",
+        "revid": 669094,
+        "chars": 7964
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Neo-Lactoserie",
+        "revid": 421422,
+        "chars": 393
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Globosoide",
+        "revid": 421418,
+        "chars": 273
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Ganglioside",
+        "revid": 421419,
+        "chars": 275
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Vitamin-Stoffwechsel",
+        "revid": 401379,
+        "chars": 788
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Thiamin-Stoffwechsel",
+        "revid": 593706,
+        "chars": 2583
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Riboflavin-Stoffwechsel",
+        "revid": 663828,
+        "chars": 3130
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Nicotinat- und Nicotinamid-Stoffwechsel",
+        "revid": 666337,
+        "chars": 6986
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Pantothenat-Stoffwechsel",
+        "revid": 593711,
+        "chars": 2926
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Pyridoxalphosphat-Stoffwechsel",
+        "revid": 578816,
+        "chars": 4060
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Biotin-Stoffwechsel",
+        "revid": 629935,
+        "chars": 2225
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Folat-Stoffwechsel",
+        "revid": 862350,
+        "chars": 8471
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Cobalamin-Stoffwechsel",
+        "revid": 717768,
+        "chars": 6160
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Ascorbat-Stoffwechsel",
+        "revid": 423603,
+        "chars": 3729
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Retinol-Stoffwechsel",
+        "revid": 910846,
+        "chars": 6061
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Vitamin K-Stoffwechsel",
+        "revid": 400214,
+        "chars": 3451
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Ubichinon-Stoffwechsel",
+        "revid": 409060,
+        "chars": 3742
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Biopterin-Stoffwechsel",
+        "revid": 582579,
+        "chars": 4504
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Liponsäure-Stoffwechsel",
+        "revid": 409001,
+        "chars": 2113
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Eisen",
+        "revid": 771413,
+        "chars": 5241
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Iodid",
+        "revid": 724709,
+        "chars": 451
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Zink",
+        "revid": 403256,
+        "chars": 1126
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Kupfer",
+        "revid": 582619,
+        "chars": 944
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Selen",
+        "revid": 582772,
+        "chars": 541
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Mangan",
+        "revid": 403809,
+        "chars": 829
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Kobalt",
+        "revid": 403695,
+        "chars": 429
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Molybdän",
+        "revid": 582569,
+        "chars": 600
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Magnesium",
+        "revid": 406380,
+        "chars": 913
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Kalzium",
+        "revid": 771414,
+        "chars": 5032
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Schwefel",
+        "revid": 582696,
+        "chars": 2170
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Biotransformation",
+        "revid": 771415,
+        "chars": 5488
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Hämoglobin",
+        "revid": 1023913,
+        "chars": 5769
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Stoffwechselerkrankungen",
+        "revid": 666501,
+        "chars": 9938
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Tabelle Stoffwechselerkrankungen",
+        "revid": 691635,
+        "chars": 21668
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Hexokinase I-Defizienz",
+        "revid": 613202,
+        "chars": 3290
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Maturity-onset diabetes of the young, type 2",
+        "revid": 583349,
+        "chars": 2292
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Neonataler Diabetes mellitus durch Glucokinase-Defizienz",
+        "revid": 613206,
+        "chars": 1840
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Familiäre hyperinsulinämische Hypoglykämie 3",
+        "revid": 613205,
+        "chars": 2590
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glucose-6-phosphat-Isomerase-Defizienz",
+        "revid": 613204,
+        "chars": 4917
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit VII (Tarui)",
+        "revid": 585363,
+        "chars": 1948
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit XII",
+        "revid": 585361,
+        "chars": 3024
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Hereditäre Fructoseintoleranz",
+        "revid": 733551,
+        "chars": 2483
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Triosephosphat-Isomerase-Defizienz",
+        "revid": 583743,
+        "chars": 2416
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Phosphoglycerat-Kinase 1-Defizienz",
+        "revid": 583793,
+        "chars": 2789
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit X",
+        "revid": 585365,
+        "chars": 1464
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Enolase 1-Defizienz",
+        "revid": 583875,
+        "chars": 2155
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit XIII",
+        "revid": 585367,
+        "chars": 1247
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Pyruvat-Kinase-Defizienz",
+        "revid": 583431,
+        "chars": 3163
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Hereditäre ATP-Erhöhung in Erythrozyten",
+        "revid": 583432,
+        "chars": 1189
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit XI",
+        "revid": 585369,
+        "chars": 1415
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Lactat-Dehydrogenase B-Defizienz",
+        "revid": 583940,
+        "chars": 635
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Bisphosphoglycerat-Mutase-Defizienz",
+        "revid": 583991,
+        "chars": 2437
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit Ia (von Gierke)",
+        "revid": 585511,
+        "chars": 2511
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Fructose-1,6-bisphosphatase-Defizienz",
+        "revid": 812453,
+        "chars": 2031
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Phosphoenolpyruvat-Carboxykinase 1-Defizienz",
+        "revid": 585242,
+        "chars": 1277
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Phosphoenolpyruvat-Carboxykinase 2-Defizienz",
+        "revid": 585243,
+        "chars": 1360
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Pyruvat-Carboxylase-Defizienz",
+        "revid": 1020215,
+        "chars": 3158
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glucose-6-phosphat-Dehydrogenase-Mangel",
+        "revid": 788314,
+        "chars": 6252
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: 6-Phosphogluconat-Dehydrogenase-Defizienz",
+        "revid": 613170,
+        "chars": 769
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Ribose-5-phosphat-Isomerase-Defizienz",
+        "revid": 742423,
+        "chars": 1419
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Wernicke-Korsakoff-Syndrom",
+        "revid": 775489,
+        "chars": 1698
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Transaldolase-Defizienz",
+        "revid": 613178,
+        "chars": 1142
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit III (Forbe, Cori)",
+        "revid": 585509,
+        "chars": 1236
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit V (McArdle)",
+        "revid": 585918,
+        "chars": 1370
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit VI (Hers)",
+        "revid": 585921,
+        "chars": 813
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit XIV",
+        "revid": 691650,
+        "chars": 2551
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Kongenitale Erkrankung der Glycosylierung Typ I (CDG1T)",
+        "revid": 691651,
+        "chars": 1930
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit II (Pompe)",
+        "revid": 586666,
+        "chars": 1959
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit IV (Andersen)",
+        "revid": 587399,
+        "chars": 1078
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit 0a",
+        "revid": 587830,
+        "chars": 1863
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit 0b",
+        "revid": 587831,
+        "chars": 1193
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: X-chromosomal gebundene sideroblastische Anämie",
+        "revid": 582827,
+        "chars": 3328
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Porphyrie",
+        "revid": 978544,
+        "chars": 4166
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Akute hepatische Porphyrie",
+        "revid": 834514,
+        "chars": 1077
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Akute intermittierende Porphyrie",
+        "revid": 854577,
+        "chars": 1029
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Kongenitale erythropoetische Porphyrie",
+        "revid": 575901,
+        "chars": 1162
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Porphyria cutanea tarda",
+        "revid": 575894,
+        "chars": 2548
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Hepatoerythropoetische Porphyrie",
+        "revid": 575896,
+        "chars": 1234
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Hereditäre Koproporphyrie",
+        "revid": 575923,
+        "chars": 807
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Porphyria variegata",
+        "revid": 575844,
+        "chars": 866
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Erythropoetische Protoporphyrie",
+        "revid": 601121,
+        "chars": 1277
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Häm-Oxygenase-Defizienz",
+        "revid": 576698,
+        "chars": 1704
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Infantile neuronale Ceroidlipofuscinose 1",
+        "revid": 663657,
+        "chars": 3412
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Unspezifische X-gebundene mentale Retardierung Typ 63 (MRX63)",
+        "revid": 663409,
+        "chars": 2045
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: CPT1A-Defizienz",
+        "revid": 763842,
+        "chars": 3054
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: CPT2-Defizienz",
+        "revid": 763843,
+        "chars": 4556
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: CACT-Defizienz",
+        "revid": 662372,
+        "chars": 2075
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: VLCAD-Defizienz",
+        "revid": 660343,
+        "chars": 2125
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: MCAD-Defizienz",
+        "revid": 953641,
+        "chars": 6383
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Pseudoneonatale Adrenoleukodystrophie",
+        "revid": 662378,
+        "chars": 2200
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: SCAD-Defizienz",
+        "revid": 660449,
+        "chars": 2550
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Trifunktionales-Protein-Defizienz",
+        "revid": 666511,
+        "chars": 1691
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: LCHAD-Defizienz",
+        "revid": 663220,
+        "chars": 3410
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: HADH-Defizienz",
+        "revid": 664059,
+        "chars": 2415
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: alpha-Methylacetoaceturie",
+        "revid": 662560,
+        "chars": 1394
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: HMG-CoA-Synthase-2-Defizienz",
+        "revid": 666492,
+        "chars": 2809
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: HMG-CoA-Lyase-Defizienz",
+        "revid": 665863,
+        "chars": 2139
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Acetoacetat-Succinyl-CoA-Transferase-Defizienz",
+        "revid": 666506,
+        "chars": 4700
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Propionacidämie",
+        "revid": 665873,
+        "chars": 2816
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Methylmalonyl-CoA-Epimerase-Defizienz",
+        "revid": 663741,
+        "chars": 1431
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Methylmalonylacidurie, complementation group 'mut'",
+        "revid": 665871,
+        "chars": 3164
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: 21-Hydroxylase-Mangel",
+        "revid": 576316,
+        "chars": 4256
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: PRPS1-assoziierte Syndrome",
+        "revid": 579835,
+        "chars": 1798
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: PRPP-Synthetase-Superaktivität",
+        "revid": 579881,
+        "chars": 5874
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Charcot-Marie-Tooth-Erkrankung 5",
+        "revid": 580002,
+        "chars": 2218
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Arts-Syndrom",
+        "revid": 580003,
+        "chars": 2204
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: X-gebundene Taubheit 1",
+        "revid": 580116,
+        "chars": 1476
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Succinylpurinämischer Autismus",
+        "revid": 580213,
+        "chars": 6812
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: AICA-Ribosurie",
+        "revid": 580214,
+        "chars": 1787
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: MADA-Defizienz",
+        "revid": 580368,
+        "chars": 3258
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: AMPD3-Defizienz",
+        "revid": 580367,
+        "chars": 1084
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Retinitis pigmentosa 10",
+        "revid": 580427,
+        "chars": 1783
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Severe combined immunodeficiency (SCID), T-,B-,NK- durch ADA-Defizienz",
+        "revid": 580720,
+        "chars": 1274
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Purinnukleosid-Phosphorylase-Defizienz",
+        "revid": 580742,
+        "chars": 1367
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Xanthinurie I",
+        "revid": 581079,
+        "chars": 1064
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: APRT-Defizienz",
+        "revid": 593134,
+        "chars": 1627
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Kelley-Seegmiller-Syndrom",
+        "revid": 955730,
+        "chars": 1368
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Lesch-Nyhan-Syndrom",
+        "revid": 581206,
+        "chars": 1813
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Orotacidurie I",
+        "revid": 581394,
+        "chars": 2260
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Orotacidurie II",
+        "revid": 803532,
+        "chars": 1195
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: DPD-Defizienz",
+        "revid": 581885,
+        "chars": 1649
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: DPYS-Defizienz (Dihydropyrimidinurie)",
+        "revid": 581886,
+        "chars": 1210
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: UPB1-Defizienz",
+        "revid": 581887,
+        "chars": 1189
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Mitochondriales DNA-Depletionsyndrom-1",
+        "revid": 580719,
+        "chars": 1997
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Harnstoffzyklus-Erkrankungen",
+        "revid": 578394,
+        "chars": 4338
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Hyperammonämie I",
+        "revid": 576991,
+        "chars": 2162
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Hyperammonämie II",
+        "revid": 577028,
+        "chars": 2654
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Citrullinämie I",
+        "revid": 577478,
+        "chars": 1038
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Argininbernsteinsäurekrankheit",
+        "revid": 577632,
+        "chars": 1516
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Argininämie",
+        "revid": 578295,
+        "chars": 1778
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Citrullin-Transporter-Defizienz",
+        "revid": 579125,
+        "chars": 1281
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Hyperornithinämie-Hyperammonämie-Homocitrullinurie-Syndrom",
+        "revid": 579134,
+        "chars": 3534
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Phenylketonurie",
+        "revid": 575603,
+        "chars": 3244
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: BH4-defiziente Phenylketonurie",
+        "revid": 582580,
+        "chars": 2899
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Tyrosinämie",
+        "revid": 578729,
+        "chars": 1232
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Tyrosinämie II",
+        "revid": 578666,
+        "chars": 2178
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Tyrosinämie III",
+        "revid": 578708,
+        "chars": 1534
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Hawkinsinurie",
+        "revid": 578716,
+        "chars": 2380
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Tyrosinämie I",
+        "revid": 955896,
+        "chars": 3202
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Alkaptonurie",
+        "revid": 690633,
+        "chars": 3266
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: AADC-Defizienz",
+        "revid": 578818,
+        "chars": 2090
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Brunner-Syndrom",
+        "revid": 811295,
+        "chars": 2128
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Thyroiddyshormonogenesis 2A",
+        "revid": 578806,
+        "chars": 1738
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Okulokutaner Albinismus IA",
+        "revid": 579310,
+        "chars": 2039
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Segawa-Syndrom, autosomal-rezessiv",
+        "revid": 579042,
+        "chars": 1150
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: DBH-Defizienz",
+        "revid": 579079,
+        "chars": 1658
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Verzögertes Schlafphasensyndrom",
+        "revid": 579339,
+        "chars": 1897
+      },
+      {
+        "title": "Biochemie und Pathobiochemie: Xanthurenacidurie",
+        "revid": 579428,
+        "chars": 2492
+      }
+    ]
+  },
+  "de-med-chirurgie": {
+    "wikibook": "Chirurgie",
+    "source": "https://de.wikibooks.org/wiki/Chirurgie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 126,
+    "bytes": 1326014,
+    "chars": 122597,
+    "chapters": [
+      {
+        "title": "Chirurgie: AC - Wunden",
+        "revid": 843043,
+        "chars": 1283
+      },
+      {
+        "title": "Chirurgie: AC - Ösophagus",
+        "revid": 760753,
+        "chars": 3097
+      },
+      {
+        "title": "Chirurgie: AC - Zwerchfell",
+        "revid": 313806,
+        "chars": 1282
+      },
+      {
+        "title": "Chirurgie: AC - Gastroösophagealer Übergang",
+        "revid": 1004344,
+        "chars": 493
+      },
+      {
+        "title": "Chirurgie: AC - Magen und Duodenum",
+        "revid": 966907,
+        "chars": 1895
+      },
+      {
+        "title": "Chirurgie: AC - Dünndarm",
+        "revid": 991326,
+        "chars": 496
+      },
+      {
+        "title": "Chirurgie: AC - Entzündliche Darmerkrankungen",
+        "revid": 966909,
+        "chars": 1114
+      },
+      {
+        "title": "Chirurgie: AC - Kolon, Appendix, Rektum und Anus",
+        "revid": 677243,
+        "chars": 3016
+      },
+      {
+        "title": "Chirurgie: AC - Gallenblase und Gallenwege",
+        "revid": 992530,
+        "chars": 2312
+      },
+      {
+        "title": "Chirurgie: AC - Leber",
+        "revid": 991330,
+        "chars": 4431
+      },
+      {
+        "title": "Chirurgie: AC - Portale Hypertonie",
+        "revid": 991327,
+        "chars": 1428
+      },
+      {
+        "title": "Chirurgie: AC - Milz",
+        "revid": 967131,
+        "chars": 4073
+      },
+      {
+        "title": "Chirurgie: AC - Pankreas",
+        "revid": 1023633,
+        "chars": 6767
+      },
+      {
+        "title": "Chirurgie: AC - Nebenniere",
+        "revid": 326774,
+        "chars": 324
+      },
+      {
+        "title": "Chirurgie: AC - Akutes Abdomen",
+        "revid": 314158,
+        "chars": 933
+      },
+      {
+        "title": "Chirurgie: UC - Allgemeine Frakturenlehre, Klassifikationen",
+        "revid": 648065,
+        "chars": 4509
+      },
+      {
+        "title": "Chirurgie: UC - Verletzungen des Schultergürtels",
+        "revid": 966908,
+        "chars": 1787
+      },
+      {
+        "title": "Chirurgie: UC - Verletzungen der oberen Extremität",
+        "revid": 967133,
+        "chars": 6103
+      },
+      {
+        "title": "Chirurgie: UC - Beckenverletzungen",
+        "revid": 997749,
+        "chars": 688
+      },
+      {
+        "title": "Chirurgie: UC - Verletzungen der unteren Extremität",
+        "revid": 334427,
+        "chars": 6395
+      },
+      {
+        "title": "Chirurgie: UC - Polytrauma",
+        "revid": 350298,
+        "chars": 2093
+      },
+      {
+        "title": "Chirurgie: HTG - Erkrankungen der Lunge",
+        "revid": 451963,
+        "chars": 5818
+      },
+      {
+        "title": "Chirurgie: HTG - Fehlbildungen & Erworbene Herzfehler",
+        "revid": 992665,
+        "chars": 11991
+      },
+      {
+        "title": "Chirurgie: HTG - Erkrankungen der großen Gefäße, der Arterien, Venen und Lymphgefäße",
+        "revid": 992668,
+        "chars": 12427
+      },
+      {
+        "title": "Chirurgie: NC - Fehlbildungen",
+        "revid": 314434,
+        "chars": 5777
+      },
+      {
+        "title": "Chirurgie: NC - Liquorzirkulationsstörungen",
+        "revid": 314429,
+        "chars": 2199
+      },
+      {
+        "title": "Chirurgie: NC - Entzündungen",
+        "revid": 314431,
+        "chars": 1876
+      },
+      {
+        "title": "Chirurgie: NC - Raumfordernde Prozesse",
+        "revid": 613090,
+        "chars": 12226
+      },
+      {
+        "title": "Chirurgie: NC - Zerebrovaskuläre Erkrankungen",
+        "revid": 544073,
+        "chars": 7209
+      },
+      {
+        "title": "Chirurgie: NC - Erkrankungen von Wirbelsäule und RM",
+        "revid": 673522,
+        "chars": 5146
+      },
+      {
+        "title": "Chirurgie: NC - Schädel-Hirn-Trauma",
+        "revid": 760569,
+        "chars": 3409
+      }
+    ]
+  },
+  "de-med-der-medicus-ein-ratgeber-fuer-die-hausapotheke": {
+    "wikibook": "Der Medicus - Ein Ratgeber für die Hausapotheke",
+    "source": "https://de.wikibooks.org/wiki/Der_Medicus_-_Ein_Ratgeber_f%C3%BCr_die_Hausapotheke",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 82,
+    "bytes": 707146,
+    "chars": 70724,
+    "chapters": [
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Die dreigliedrige Leibesorganisation des Menschen",
+        "revid": 1069547,
+        "chars": 1841
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Die sieben Säulen der Gesundheitsvorsorge",
+        "revid": 1069167,
+        "chars": 1718
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Was gehört in die Hausapotheke?",
+        "revid": 1069166,
+        "chars": 2722
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Alergien",
+        "revid": 1069154,
+        "chars": 1385
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Arthritis",
+        "revid": 1069153,
+        "chars": 1575
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Asthma",
+        "revid": 1069326,
+        "chars": 1426
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Bindehautentzündung",
+        "revid": 1069327,
+        "chars": 1229
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Blaseninfektion",
+        "revid": 1069160,
+        "chars": 1807
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Blinddarmentzündung (Appendizitis)",
+        "revid": 1085915,
+        "chars": 841
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Bluthochdruck (Hypertonie)",
+        "revid": 1069381,
+        "chars": 1519
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Bronchitis",
+        "revid": 1069383,
+        "chars": 1604
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Cholesterinspiegel (hoch)",
+        "revid": 1069385,
+        "chars": 3040
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Darmdivertikel",
+        "revid": 1069388,
+        "chars": 1524
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Depressionn",
+        "revid": 1071131,
+        "chars": 1534
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Diabetes",
+        "revid": 1071303,
+        "chars": 2682
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Durchfall",
+        "revid": 1071272,
+        "chars": 1717
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Erkältung",
+        "revid": 1085856,
+        "chars": 1725
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Fieber",
+        "revid": 1071324,
+        "chars": 1293
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Fußpilz",
+        "revid": 1085849,
+        "chars": 1833
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Gicht",
+        "revid": 1085916,
+        "chars": 1487
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Grippe",
+        "revid": 1071332,
+        "chars": 1562
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Gürtelrose",
+        "revid": 1089212,
+        "chars": 1705
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Halsschmerzen",
+        "revid": 1071334,
+        "chars": 1439
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Hämorrhoiden",
+        "revid": 1071310,
+        "chars": 1442
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Hautentzündungen und Ekzeme (Dermatiti)",
+        "revid": 1071311,
+        "chars": 1645
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Herpes im Mundbereich (Fieberbläschen)",
+        "revid": 1071312,
+        "chars": 1314
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Herzjagen (Tachykardie)",
+        "revid": 1071335,
+        "chars": 1449
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Insektenstiche und Quallenbrände",
+        "revid": 1071315,
+        "chars": 1157
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Kehlkopfentzündunf",
+        "revid": 1071316,
+        "chars": 1453
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Kopfschmerzen",
+        "revid": 1071317,
+        "chars": 2015
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Lungenemphyseme",
+        "revid": 1071319,
+        "chars": 1543
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Magen- und Darmgeschwüre (Ulkus)",
+        "revid": 1071321,
+        "chars": 1642
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Menstruationskrämpfe",
+        "revid": 1071344,
+        "chars": 1056
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Mittelohrenentzündung",
+        "revid": 1071346,
+        "chars": 1399
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Mundshleimhautentzündung (Mundsoor)",
+        "revid": 1071349,
+        "chars": 1178
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Nasennebenhöhlenentzündung (Sinusitis)",
+        "revid": 1071355,
+        "chars": 1290
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Nierensteine",
+        "revid": 1071358,
+        "chars": 1368
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Osteomalzie bzw. Rachitis (Knochenerweichung)",
+        "revid": 1071366,
+        "chars": 1010
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Osteoporose (Knochenschwund)",
+        "revid": 1071370,
+        "chars": 1880
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Prämenstruelles Syndrom",
+        "revid": 1071388,
+        "chars": 1827
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Raynaudsches Syndrom",
+        "revid": 1071390,
+        "chars": 1185
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Reizdarm",
+        "revid": 1071396,
+        "chars": 1499
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Schnupfen",
+        "revid": 1085861,
+        "chars": 813
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Sodbrennen und Schluckauf",
+        "revid": 1071400,
+        "chars": 1348
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Tierbisse und Zecken",
+        "revid": 1085844,
+        "chars": 1168
+      },
+      {
+        "title": "Der Medicus - Ein Ratgeber für die Hausapotheke/ Zahnprobleme und Zahnfleischentzündung",
+        "revid": 1071408,
+        "chars": 835
+      }
+    ]
+  },
+  "de-med-dermatologie": {
+    "wikibook": "Dermatologie",
+    "source": "https://de.wikibooks.org/wiki/Dermatologie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 61,
+    "bytes": 436235,
+    "chars": 80337,
+    "chapters": [
+      {
+        "title": "Dermatologie: Einleitung",
+        "revid": 229643,
+        "chars": 1840
+      },
+      {
+        "title": "Dermatologie: Anatomie und Physiologie der Haut",
+        "revid": 868576,
+        "chars": 10371
+      },
+      {
+        "title": "Dermatologie: Diagnostik von Hauterkrankungen",
+        "revid": 785225,
+        "chars": 1893
+      },
+      {
+        "title": "Dermatologie: Therapeutische Möglichkeiten",
+        "revid": 229648,
+        "chars": 1171
+      },
+      {
+        "title": "Dermatologie: Symptome der Haut",
+        "revid": 266381,
+        "chars": 3794
+      },
+      {
+        "title": "Dermatologie: Effloreszenzenlehre",
+        "revid": 229655,
+        "chars": 1250
+      },
+      {
+        "title": "Dermatologie: Fehlbildungen der Haut",
+        "revid": 937137,
+        "chars": 2479
+      },
+      {
+        "title": "Dermatologie: Allergologie",
+        "revid": 229654,
+        "chars": 1171
+      },
+      {
+        "title": "Dermatologie: Urtikaria",
+        "revid": 229652,
+        "chars": 2103
+      },
+      {
+        "title": "Dermatologie: Psoriasis",
+        "revid": 890255,
+        "chars": 15410
+      },
+      {
+        "title": "Dermatologie: Ekzeme",
+        "revid": 388996,
+        "chars": 2396
+      },
+      {
+        "title": "Dermatologie: Rosazea",
+        "revid": 874562,
+        "chars": 3896
+      },
+      {
+        "title": "Dermatologie: Erkrankungen der Haare",
+        "revid": 890369,
+        "chars": 14997
+      },
+      {
+        "title": "Dermatologie: Pilzerkrankungen der Haut",
+        "revid": 874667,
+        "chars": 1548
+      },
+      {
+        "title": "Dermatologie: Sonnenlicht und Hautalterung",
+        "revid": 620438,
+        "chars": 4863
+      },
+      {
+        "title": "Dermatologie: Tumoren der Haut",
+        "revid": 874668,
+        "chars": 11155
+      }
+    ]
+  },
+  "de-med-differentialdiagnose": {
+    "wikibook": "Differentialdiagnose",
+    "source": "https://de.wikibooks.org/wiki/Differentialdiagnose",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 72,
+    "bytes": 797793,
+    "chars": 67822,
+    "chapters": [
+      {
+        "title": "Differentialdiagnose: Akutes Abdomen",
+        "revid": 609984,
+        "chars": 2816
+      },
+      {
+        "title": "Differentialdiagnose: Aszites",
+        "revid": 344524,
+        "chars": 3119
+      },
+      {
+        "title": "Differentialdiagnose: Arthritis",
+        "revid": 641289,
+        "chars": 1020
+      },
+      {
+        "title": "Differentialdiagnose: Augenschmerzen",
+        "revid": 376363,
+        "chars": 2551
+      },
+      {
+        "title": "Differentialdiagnose: Dementielles Syndrom",
+        "revid": 220934,
+        "chars": 1458
+      },
+      {
+        "title": "Differentialdiagnose: Diarrhoe",
+        "revid": 392830,
+        "chars": 3371
+      },
+      {
+        "title": "Differentialdiagnose: Dyspnoe",
+        "revid": 679477,
+        "chars": 2577
+      },
+      {
+        "title": "Differentialdiagnose: Dysphagie",
+        "revid": 392831,
+        "chars": 3339
+      },
+      {
+        "title": "Differentialdiagnose: Fieber",
+        "revid": 1076018,
+        "chars": 17818
+      },
+      {
+        "title": "Differentialdiagnose: Unklare Gewichtsabnahme und AZ-Verschlechterung",
+        "revid": 349573,
+        "chars": 2618
+      },
+      {
+        "title": "Differentialdiagnose: Hämatemesis",
+        "revid": 344531,
+        "chars": 2601
+      },
+      {
+        "title": "Differentialdiagnose: Husten",
+        "revid": 834178,
+        "chars": 2826
+      },
+      {
+        "title": "Differentialdiagnose: Ikterus",
+        "revid": 834176,
+        "chars": 2521
+      },
+      {
+        "title": "Differentialdiagnose: Kopfschmerzen",
+        "revid": 240557,
+        "chars": 1777
+      },
+      {
+        "title": "Differentialdiagnose: Polydipsie",
+        "revid": 829659,
+        "chars": 3203
+      },
+      {
+        "title": "Differentialdiagnose: Synkope",
+        "revid": 890528,
+        "chars": 7863
+      },
+      {
+        "title": "Differentialdiagnose: Thoraxschmerz",
+        "revid": 344532,
+        "chars": 6344
+      }
+    ]
+  },
+  "de-med-elektrokardiographie": {
+    "wikibook": "Elektrokardiographie",
+    "source": "https://de.wikibooks.org/wiki/Elektrokardiographie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 67,
+    "bytes": 989767,
+    "chars": 115872,
+    "chapters": [
+      {
+        "title": "Elektrokardiographie: Vorwort",
+        "revid": 375854,
+        "chars": 3610
+      },
+      {
+        "title": "Elektrokardiographie: Anatomie und Physiologie",
+        "revid": 362478,
+        "chars": 8272
+      },
+      {
+        "title": "Elektrokardiographie: Eichung, Spannungen und Herzfrequenz",
+        "revid": 936740,
+        "chars": 5871
+      },
+      {
+        "title": "Elektrokardiographie: Ableitungen der Frontalebene und Achsen",
+        "revid": 1027961,
+        "chars": 14657
+      },
+      {
+        "title": "Elektrokardiographie: Ableitungen der Horizontalebene und 3D-Repräsentation",
+        "revid": 191922,
+        "chars": 3167
+      },
+      {
+        "title": "Elektrokardiographie: Myokardhypertrophie",
+        "revid": 191928,
+        "chars": 3045
+      },
+      {
+        "title": "Elektrokardiographie: P-Welle und PQ-Zeit",
+        "revid": 810699,
+        "chars": 4117
+      },
+      {
+        "title": "Elektrokardiographie: QRS-Komplex",
+        "revid": 396654,
+        "chars": 4531
+      },
+      {
+        "title": "Elektrokardiographie: T-Welle und QT-Zeit",
+        "revid": 766200,
+        "chars": 6107
+      },
+      {
+        "title": "Elektrokardiographie: Schenkelblock",
+        "revid": 1035714,
+        "chars": 7035
+      },
+      {
+        "title": "Elektrokardiographie: Akuter Myokardinfarkt",
+        "revid": 704875,
+        "chars": 5396
+      },
+      {
+        "title": "Elektrokardiographie: Myo- und Perikarditis",
+        "revid": 196787,
+        "chars": 3519
+      },
+      {
+        "title": "Elektrokardiographie: ST-Senkungen",
+        "revid": 679958,
+        "chars": 3353
+      },
+      {
+        "title": "Elektrokardiographie: Rhythmusstörungen",
+        "revid": 891189,
+        "chars": 20871
+      },
+      {
+        "title": "Elektrokardiographie: Elektrolytverschiebungen und Intoxikation",
+        "revid": 355291,
+        "chars": 2829
+      },
+      {
+        "title": "Elektrokardiographie: Praktische Auswertung des EKGs",
+        "revid": 630323,
+        "chars": 5988
+      },
+      {
+        "title": "Elektrokardiographie: Geschichte des EKGs",
+        "revid": 718630,
+        "chars": 4133
+      },
+      {
+        "title": "Elektrokardiographie: Geräte und Hersteller",
+        "revid": 784534,
+        "chars": 4958
+      },
+      {
+        "title": "Elektrokardiographie: Index",
+        "revid": 630329,
+        "chars": 4413
+      }
+    ]
+  },
+  "de-med-elementarwissen-medizinische-psychologie-und-medizinische-soziologie": {
+    "wikibook": "Elementarwissen medizinische Psychologie und medizinische Soziologie",
+    "source": "https://de.wikibooks.org/wiki/Elementarwissen_medizinische_Psychologie_und_medizinische_Soziologie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 281,
+    "bytes": 3378500,
+    "chars": 561786,
+    "chapters": [
+      {
+        "title": "Elementarwissen medizinische Psychologie und medizinische Soziologie: Vorwort",
+        "revid": 532167,
+        "chars": 5796
+      },
+      {
+        "title": "Elementarwissen medizinische Psychologie und medizinische Soziologie: Entstehung und Verlauf von Krankheiten: Bezugssysteme von Gesundheit und Krankheit",
+        "revid": 830893,
+        "chars": 21841
+      },
+      {
+        "title": "Elementarwissen medizinische Psychologie und medizinische Soziologie: Entstehung und Verlauf von Krankheiten: Gesundheits- und Krankheitsmodelle",
+        "revid": 796505,
+        "chars": 83396
+      },
+      {
+        "title": "Elementarwissen medizinische Psychologie und medizinische Soziologie: Methodische Grundlagen",
+        "revid": 578312,
+        "chars": 70689
+      },
+      {
+        "title": "Elementarwissen medizinische Psychologie und medizinische Soziologie: Theoretisch-psychologische Grundlagen",
+        "revid": 986355,
+        "chars": 158448
+      },
+      {
+        "title": "Elementarwissen medizinische Psychologie und medizinische Soziologie: Arzt-Patient-Beziehung",
+        "revid": 951252,
+        "chars": 31968
+      },
+      {
+        "title": "Elementarwissen medizinische Psychologie und medizinische Soziologie: Medizinisches Handeln als Problemlösungsprozess",
+        "revid": 653230,
+        "chars": 66927
+      },
+      {
+        "title": "Elementarwissen medizinische Psychologie und medizinische Soziologie: Besondere medizinische Situationen",
+        "revid": 570188,
+        "chars": 12635
+      },
+      {
+        "title": "Elementarwissen medizinische Psychologie und medizinische Soziologie: Patient und Gesundheitssystem",
+        "revid": 597413,
+        "chars": 30778
+      },
+      {
+        "title": "Elementarwissen medizinische Psychologie und medizinische Soziologie: Prävention",
+        "revid": 955939,
+        "chars": 48554
+      },
+      {
+        "title": "Elementarwissen medizinische Psychologie und medizinische Soziologie: Glossar",
+        "revid": 723971,
+        "chars": 30109
+      },
+      {
+        "title": "Elementarwissen medizinische Psychologie und medizinische Soziologie: Rückmeldungen",
+        "revid": 640227,
+        "chars": 645
+      }
+    ]
+  },
+  "de-med-erste-hilfe": {
+    "wikibook": "Erste Hilfe",
+    "source": "https://de.wikibooks.org/wiki/Erste_Hilfe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 129,
+    "bytes": 991510,
+    "chars": 131263,
+    "chapters": [
+      {
+        "title": "Erste Hilfe/ Notfall",
+        "revid": 628736,
+        "chars": 431
+      },
+      {
+        "title": "Erste Hilfe/ allgemeines Verhalten in Notfallsituationen",
+        "revid": 628745,
+        "chars": 1819
+      },
+      {
+        "title": "Erste Hilfe/ Rettungskette",
+        "revid": 1021110,
+        "chars": 4241
+      },
+      {
+        "title": "Erste Hilfe/ Notruf",
+        "revid": 1021108,
+        "chars": 1528
+      },
+      {
+        "title": "Erste Hilfe/ Notrufmöglichkeiten",
+        "revid": 909183,
+        "chars": 2815
+      },
+      {
+        "title": "Erste Hilfe/ Rufnummern",
+        "revid": 628734,
+        "chars": 1310
+      },
+      {
+        "title": "Erste Hilfe/ Unfallmeldung",
+        "revid": 966901,
+        "chars": 2426
+      },
+      {
+        "title": "Erste Hilfe/ lebensrettende Sofortmaßnahmen",
+        "revid": 628733,
+        "chars": 1046
+      },
+      {
+        "title": "Erste Hilfe/ erste Maßnahmen",
+        "revid": 628708,
+        "chars": 1346
+      },
+      {
+        "title": "Erste Hilfe/ Rettungsgriff",
+        "revid": 1068096,
+        "chars": 1607
+      },
+      {
+        "title": "Erste Hilfe/ Bewusstlosigkeit",
+        "revid": 628731,
+        "chars": 533
+      },
+      {
+        "title": "Erste Hilfe/ Atemkontrolle",
+        "revid": 628688,
+        "chars": 1966
+      },
+      {
+        "title": "Erste Hilfe/ stabile Seitenlage",
+        "revid": 628747,
+        "chars": 3897
+      },
+      {
+        "title": "Erste Hilfe/ cardiopulmonale Reanimation",
+        "revid": 885198,
+        "chars": 3833
+      },
+      {
+        "title": "Erste Hilfe/ Schockvorbeugung",
+        "revid": 628738,
+        "chars": 2409
+      },
+      {
+        "title": "Erste Hilfe/ Schock",
+        "revid": 629027,
+        "chars": 4088
+      },
+      {
+        "title": "Erste Hilfe/ elektrischer Schlag",
+        "revid": 628748,
+        "chars": 1709
+      },
+      {
+        "title": "Erste Hilfe/ Anfahrt einer Unfallstelle",
+        "revid": 628744,
+        "chars": 1408
+      },
+      {
+        "title": "Erste Hilfe/ Absichern von Unfallstellen",
+        "revid": 628730,
+        "chars": 465
+      },
+      {
+        "title": "Erste Hilfe/ Helmabnahme",
+        "revid": 628692,
+        "chars": 4481
+      },
+      {
+        "title": "Erste Hilfe/ Polytrauma und viele Verletzte",
+        "revid": 659533,
+        "chars": 142
+      },
+      {
+        "title": "Erste Hilfe/ Pressure/Immobilization Technique",
+        "revid": 969091,
+        "chars": 884
+      },
+      {
+        "title": "Erste Hilfe/ Tierbisse",
+        "revid": 628716,
+        "chars": 1282
+      },
+      {
+        "title": "Erste Hilfe/ Fremdkörper im Auge",
+        "revid": 628717,
+        "chars": 1201
+      },
+      {
+        "title": "Erste Hilfe/ Verschlucken",
+        "revid": 648343,
+        "chars": 2009
+      },
+      {
+        "title": "Erste Hilfe/ Nasenbluten",
+        "revid": 629028,
+        "chars": 3275
+      },
+      {
+        "title": "Erste Hilfe/ Knochenbruch",
+        "revid": 628743,
+        "chars": 1525
+      },
+      {
+        "title": "Erste Hilfe/ Wirbelsäulenfraktur",
+        "revid": 628719,
+        "chars": 1255
+      },
+      {
+        "title": "Erste Hilfe/ Druckverband",
+        "revid": 628742,
+        "chars": 2517
+      },
+      {
+        "title": "Erste Hilfe/ Amputation",
+        "revid": 892449,
+        "chars": 2281
+      },
+      {
+        "title": "Erste Hilfe/ Kopfverletzung",
+        "revid": 702471,
+        "chars": 3270
+      },
+      {
+        "title": "Erste Hilfe/ SHT",
+        "revid": 629030,
+        "chars": 3461
+      },
+      {
+        "title": "Erste Hilfe/ Herzinfarkt",
+        "revid": 628728,
+        "chars": 592
+      },
+      {
+        "title": "Erste Hilfe/ akuter Arterienverschluss",
+        "revid": 628726,
+        "chars": 672
+      },
+      {
+        "title": "Erste Hilfe/ Schlaganfall",
+        "revid": 833143,
+        "chars": 4449
+      },
+      {
+        "title": "Erste Hilfe/ epileptischer Anfall",
+        "revid": 691532,
+        "chars": 6046
+      },
+      {
+        "title": "Erste Hilfe/ Sonnenstich/Hitzschlag",
+        "revid": 885197,
+        "chars": 784
+      },
+      {
+        "title": "Erste Hilfe/ Verbrennung",
+        "revid": 628740,
+        "chars": 1933
+      },
+      {
+        "title": "Erste Hilfe/ Erfrierung",
+        "revid": 818969,
+        "chars": 1707
+      },
+      {
+        "title": "Erste Hilfe/ Unterkühlung",
+        "revid": 629023,
+        "chars": 2860
+      },
+      {
+        "title": "Erste Hilfe/ Verpflichtungen zur Rettung im Wasser",
+        "revid": 1064742,
+        "chars": 790
+      },
+      {
+        "title": "Erste Hilfe/ Ertrinken",
+        "revid": 799423,
+        "chars": 3500
+      },
+      {
+        "title": "Erste Hilfe/ alpines Notsignal",
+        "revid": 1064747,
+        "chars": 1455
+      },
+      {
+        "title": "Erste Hilfe/ Giftnotruf",
+        "revid": 824614,
+        "chars": 2810
+      },
+      {
+        "title": "Erste Hilfe/ Insektenstich",
+        "revid": 674996,
+        "chars": 2805
+      },
+      {
+        "title": "Erste Hilfe/ Vergiftung",
+        "revid": 703979,
+        "chars": 8546
+      },
+      {
+        "title": "Erste Hilfe/ Kohlenmonoxidvergiftung",
+        "revid": 826320,
+        "chars": 2832
+      },
+      {
+        "title": "Erste Hilfe/ Kohlendioxidvergiftung",
+        "revid": 1090434,
+        "chars": 1073
+      },
+      {
+        "title": "Erste Hilfe/ Blausäurevergiftung",
+        "revid": 934719,
+        "chars": 3211
+      },
+      {
+        "title": "Erste Hilfe/ Phosgenvergiftung",
+        "revid": 628675,
+        "chars": 934
+      },
+      {
+        "title": "Erste Hilfe/ Capsaicinvergiftung und \"-verbrennung\"",
+        "revid": 628677,
+        "chars": 1378
+      },
+      {
+        "title": "Erste Hilfe/ Schlangenbisse",
+        "revid": 690155,
+        "chars": 2522
+      },
+      {
+        "title": "Erste Hilfe/ Überdosis",
+        "revid": 627930,
+        "chars": 1413
+      },
+      {
+        "title": "Erste Hilfe/ Verätzung",
+        "revid": 716771,
+        "chars": 3439
+      },
+      {
+        "title": "Erste Hilfe/ psychiatrischer Notfall",
+        "revid": 628727,
+        "chars": 1748
+      },
+      {
+        "title": "Erste Hilfe/ Nottestament",
+        "revid": 713311,
+        "chars": 928
+      },
+      {
+        "title": "Erste Hilfe/ Großbrände",
+        "revid": 627844,
+        "chars": 304
+      },
+      {
+        "title": "Erste Hilfe/ schwere Unwetter",
+        "revid": 627928,
+        "chars": 352
+      },
+      {
+        "title": "Erste Hilfe/ Kompresse",
+        "revid": 628721,
+        "chars": 534
+      },
+      {
+        "title": "Erste Hilfe/ Einsatzleitung",
+        "revid": 818971,
+        "chars": 1958
+      },
+      {
+        "title": "Erste Hilfe/ Risikofaktoren für Herz-Kreislauf-Erkrankungen",
+        "revid": 628722,
+        "chars": 124
+      },
+      {
+        "title": "Erste Hilfe/ Löschgeräte",
+        "revid": 628720,
+        "chars": 251
+      },
+      {
+        "title": "Erste Hilfe/ Atemschutzkissen und Fluchthaube",
+        "revid": 627820,
+        "chars": 171
+      },
+      {
+        "title": "Erste Hilfe/ Kurs lebensrettende Sofortmaßnahmen",
+        "revid": 1021197,
+        "chars": 2682
+      }
+    ]
+  },
+  "de-med-erste-hilfe-im-gelaende": {
+    "wikibook": "Erste Hilfe im Gelände",
+    "source": "https://de.wikibooks.org/wiki/Erste_Hilfe_im_Gel%C3%A4nde",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 32,
+    "bytes": 380347,
+    "chars": 51328,
+    "chapters": [
+      {
+        "title": "Erste Hilfe im Gelände/ Kälte",
+        "revid": 855429,
+        "chars": 10375
+      },
+      {
+        "title": "Erste Hilfe im Gelände/ Höhenkrankheiten",
+        "revid": 645769,
+        "chars": 7974
+      },
+      {
+        "title": "Erste Hilfe im Gelände/ Hängetrauma",
+        "revid": 616870,
+        "chars": 3764
+      },
+      {
+        "title": "Erste Hilfe im Gelände/ Wundversorgung",
+        "revid": 618572,
+        "chars": 12294
+      },
+      {
+        "title": "Erste Hilfe im Gelände/ Referenzen",
+        "revid": 833787,
+        "chars": 4306
+      },
+      {
+        "title": "Erste Hilfe im Gelände/ Schienung",
+        "revid": 657973,
+        "chars": 6698
+      },
+      {
+        "title": "Erste Hilfe im Gelände/ Gifttiere",
+        "revid": 616866,
+        "chars": 942
+      },
+      {
+        "title": "Erste Hilfe im Gelände/ Ausrüstung",
+        "revid": 616865,
+        "chars": 4975
+      }
+    ]
+  },
+  "de-med-first-responder": {
+    "wikibook": "First Responder",
+    "source": "https://de.wikibooks.org/wiki/First_Responder",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 69,
+    "bytes": 774167,
+    "chars": 116513,
+    "chapters": [
+      {
+        "title": "First Responder/ Grundlagen",
+        "revid": 1094383,
+        "chars": 3267
+      },
+      {
+        "title": "First Responder/ Einsatzablauf",
+        "revid": 1094385,
+        "chars": 17514
+      },
+      {
+        "title": "First Responder/ Besondere Situationen und Gefahren",
+        "revid": 1091126,
+        "chars": 21100
+      },
+      {
+        "title": "First Responder/ Massnahmen - Ablauf und Unterstützung",
+        "revid": 1094488,
+        "chars": 31046
+      },
+      {
+        "title": "First Responder/ Zusammenarbeit mit weiteren Diensten",
+        "revid": 1090784,
+        "chars": 181
+      },
+      {
+        "title": "First Responder/ Kommunikation",
+        "revid": 1094536,
+        "chars": 19143
+      },
+      {
+        "title": "First Responder/ Gerätschaften",
+        "revid": 1091198,
+        "chars": 9709
+      },
+      {
+        "title": "First Responder/ Taktik",
+        "revid": 1090790,
+        "chars": 269
+      },
+      {
+        "title": "First Responder/ Fachbegriffe",
+        "revid": 1091068,
+        "chars": 10815
+      },
+      {
+        "title": "First Responder/ Kantonale und Regionale Seiten",
+        "revid": 1090794,
+        "chars": 3469
+      }
+    ]
+  },
+  "de-med-histologie": {
+    "wikibook": "Histologie",
+    "source": "https://de.wikibooks.org/wiki/Histologie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 80,
+    "bytes": 769426,
+    "chars": 77116,
+    "chapters": [
+      {
+        "title": "Histologie: Einführung",
+        "revid": 555005,
+        "chars": 3382
+      },
+      {
+        "title": "Histologie: Epithelgewebe",
+        "revid": 849002,
+        "chars": 11277
+      },
+      {
+        "title": "Histologie: Binde- und Stützgewebe",
+        "revid": 978224,
+        "chars": 15431
+      },
+      {
+        "title": "Histologie: Muskelgewebe",
+        "revid": 855458,
+        "chars": 2777
+      },
+      {
+        "title": "Histologie: Nervengewebe",
+        "revid": 1077494,
+        "chars": 2018
+      },
+      {
+        "title": "Histologie: Haut",
+        "revid": 364074,
+        "chars": 2104
+      },
+      {
+        "title": "Histologie: Herz und Gefäße",
+        "revid": 775672,
+        "chars": 2739
+      },
+      {
+        "title": "Histologie: Atemwege, Lunge und Pleura",
+        "revid": 775673,
+        "chars": 3547
+      },
+      {
+        "title": "Histologie: Magen-Darm-Trakt",
+        "revid": 906971,
+        "chars": 11584
+      },
+      {
+        "title": "Histologie: Nieren und Harnwege",
+        "revid": 763956,
+        "chars": 1822
+      },
+      {
+        "title": "Histologie: Weibliche Geschlechtsorgane",
+        "revid": 405799,
+        "chars": 3281
+      },
+      {
+        "title": "Histologie: Männliche Geschlechtsorgane",
+        "revid": 433467,
+        "chars": 1162
+      },
+      {
+        "title": "Histologie: Endokrinium",
+        "revid": 364084,
+        "chars": 2965
+      },
+      {
+        "title": "Histologie: Nervensystem",
+        "revid": 328846,
+        "chars": 1809
+      },
+      {
+        "title": "Histologie: Blutbildung und peripheres Blut",
+        "revid": 838080,
+        "chars": 3718
+      },
+      {
+        "title": "Histologie: Lymphatisches System",
+        "revid": 420594,
+        "chars": 3930
+      },
+      {
+        "title": "Histologie: Methoden",
+        "revid": 782375,
+        "chars": 2086
+      },
+      {
+        "title": "Histologie: Glossar",
+        "revid": 762789,
+        "chars": 1484
+      }
+    ]
+  },
+  "de-med-hno-heilkunde": {
+    "wikibook": "HNO-Heilkunde",
+    "source": "https://de.wikibooks.org/wiki/HNO-Heilkunde",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 73,
+    "bytes": 666383,
+    "chars": 75660,
+    "chapters": [
+      {
+        "title": "HNO-Heilkunde: Ohr",
+        "revid": 564878,
+        "chars": 18505
+      },
+      {
+        "title": "HNO-Heilkunde: Nase, Nebenhöhlen und Mittelgesicht",
+        "revid": 644596,
+        "chars": 9457
+      },
+      {
+        "title": "HNO-Heilkunde: Mundhöhle und Speicheldrüsen",
+        "revid": 428256,
+        "chars": 5495
+      },
+      {
+        "title": "HNO-Heilkunde: Pharynx",
+        "revid": 957000,
+        "chars": 4299
+      },
+      {
+        "title": "HNO-Heilkunde: Larynx",
+        "revid": 786244,
+        "chars": 8850
+      },
+      {
+        "title": "HNO-Heilkunde: Halsweichteile und äußere Haut",
+        "revid": 571018,
+        "chars": 3744
+      },
+      {
+        "title": "HNO-Heilkunde: Trachea",
+        "revid": 956703,
+        "chars": 2507
+      },
+      {
+        "title": "HNO-Heilkunde: Ösophagus",
+        "revid": 401763,
+        "chars": 3818
+      },
+      {
+        "title": "HNO-Heilkunde: Stimme, Sprache und Schlafstörungen",
+        "revid": 957578,
+        "chars": 14672
+      },
+      {
+        "title": "HNO-Heilkunde: Plastische und ästhetische Chirurgie",
+        "revid": 189522,
+        "chars": 4313
+      }
+    ]
+  },
+  "de-med-innere-medizin": {
+    "wikibook": "Innere Medizin",
+    "source": "https://de.wikibooks.org/wiki/Innere_Medizin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 52,
+    "bytes": 574853,
+    "chars": 48590,
+    "chapters": [
+      {
+        "title": "Innere Medizin: Arterielle Hypertonie",
+        "revid": 357166,
+        "chars": 6466
+      },
+      {
+        "title": "Innere Medizin: Herzinfarkt",
+        "revid": 578091,
+        "chars": 5749
+      },
+      {
+        "title": "Innere Medizin: Akute Pankreatitis",
+        "revid": 453430,
+        "chars": 3660
+      },
+      {
+        "title": "Innere Medizin: Leberzirrhose",
+        "revid": 654909,
+        "chars": 6769
+      },
+      {
+        "title": "Innere Medizin: Chronische Niereninsuffizienz",
+        "revid": 363176,
+        "chars": 5084
+      },
+      {
+        "title": "Innere Medizin: Peritonealdialyse",
+        "revid": 956758,
+        "chars": 2042
+      },
+      {
+        "title": "Innere Medizin: Säure-Basen-Haushalt",
+        "revid": 369009,
+        "chars": 5119
+      },
+      {
+        "title": "Innere Medizin: Hypothyreose",
+        "revid": 365907,
+        "chars": 4113
+      },
+      {
+        "title": "Innere Medizin: Anämie",
+        "revid": 413653,
+        "chars": 5259
+      },
+      {
+        "title": "Innere Medizin: Abstellplatz",
+        "revid": 305991,
+        "chars": 4329
+      }
+    ]
+  },
+  "de-med-intensivmedizin": {
+    "wikibook": "Intensivmedizin",
+    "source": "https://de.wikibooks.org/wiki/Intensivmedizin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 6,
+    "bytes": 63832,
+    "chars": 615,
+    "chapters": [
+      {
+        "title": "Intensivmedizin/ Sepsis",
+        "revid": 828123,
+        "chars": 615
+      }
+    ]
+  },
+  "de-med-klinische-humangenetik": {
+    "wikibook": "Klinische Humangenetik",
+    "source": "https://de.wikibooks.org/wiki/Klinische_Humangenetik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 38,
+    "bytes": 321652,
+    "chars": 42669,
+    "chapters": [
+      {
+        "title": "Klinische Humangenetik: Chromosomale Störungen",
+        "revid": 868054,
+        "chars": 5840
+      },
+      {
+        "title": "Klinische Humangenetik: Imprinting-Fehler",
+        "revid": 525817,
+        "chars": 3849
+      },
+      {
+        "title": "Klinische Humangenetik: Geschlechtsdifferenzierungsstörungen",
+        "revid": 393888,
+        "chars": 4218
+      },
+      {
+        "title": "Klinische Humangenetik: Monogene Erbkrankheiten",
+        "revid": 645981,
+        "chars": 14416
+      },
+      {
+        "title": "Klinische Humangenetik: Trinukleotiderkrankungen",
+        "revid": 393896,
+        "chars": 5384
+      },
+      {
+        "title": "Klinische Humangenetik: Mitochondriopathien",
+        "revid": 393892,
+        "chars": 2675
+      },
+      {
+        "title": "Klinische Humangenetik: Multifaktorielle Erkrankungen",
+        "revid": 393893,
+        "chars": 2297
+      },
+      {
+        "title": "Klinische Humangenetik: Familiäre Tumorerkrankungen",
+        "revid": 393897,
+        "chars": 3990
+      }
+    ]
+  },
+  "de-med-labormedizin": {
+    "wikibook": "Labormedizin",
+    "source": "https://de.wikibooks.org/wiki/Labormedizin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 135,
+    "bytes": 1205447,
+    "chars": 142594,
+    "chapters": [
+      {
+        "title": "Labormedizin: Einführung",
+        "revid": 367493,
+        "chars": 4025
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen",
+        "revid": 365889,
+        "chars": 1435
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Grundlagen und Präanalytik",
+        "revid": 1083475,
+        "chars": 5139
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Hämatologie",
+        "revid": 600456,
+        "chars": 10339
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Elektrolyte",
+        "revid": 695759,
+        "chars": 5377
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Herz",
+        "revid": 384541,
+        "chars": 8776
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Leber",
+        "revid": 576174,
+        "chars": 10003
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Pankreas",
+        "revid": 576039,
+        "chars": 3968
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Magen-Darm-Trakt",
+        "revid": 380769,
+        "chars": 3137
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Niere",
+        "revid": 897499,
+        "chars": 8016
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Stoffwechsel",
+        "revid": 856267,
+        "chars": 18568
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Hormonsystem",
+        "revid": 669298,
+        "chars": 5855
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Entzündung",
+        "revid": 821905,
+        "chars": 12701
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Sonstiges",
+        "revid": 576122,
+        "chars": 2533
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Gerinnung",
+        "revid": 374337,
+        "chars": 4093
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Blutgasanalyse (BGA)",
+        "revid": 465179,
+        "chars": 2009
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Tumormarker",
+        "revid": 380807,
+        "chars": 1769
+      },
+      {
+        "title": "Labormedizin: Infektiologie",
+        "revid": 434435,
+        "chars": 10130
+      },
+      {
+        "title": "Labormedizin: Blut-Untersuchungen - Pharmaka und Toxine",
+        "revid": 395868,
+        "chars": 2295
+      },
+      {
+        "title": "Labormedizin: Urin-Diagnostik",
+        "revid": 573823,
+        "chars": 1631
+      },
+      {
+        "title": "Labormedizin: Stuhl-Diagnostik",
+        "revid": 363449,
+        "chars": 1187
+      },
+      {
+        "title": "Labormedizin: Liquor-Diagnostik",
+        "revid": 550629,
+        "chars": 1324
+      },
+      {
+        "title": "Labormedizin: Ergüsse",
+        "revid": 364370,
+        "chars": 2230
+      },
+      {
+        "title": "Labormedizin: Normalwerte",
+        "revid": 839136,
+        "chars": 16054
+      }
+    ]
+  },
+  "de-med-leber": {
+    "wikibook": "Leber",
+    "source": "https://de.wikibooks.org/wiki/Leber",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 84,
+    "bytes": 1378752,
+    "chars": 113503,
+    "chapters": [
+      {
+        "title": "Leber: Vorwort",
+        "revid": 371118,
+        "chars": 546
+      },
+      {
+        "title": "Leber: Fragen",
+        "revid": 1079832,
+        "chars": 6098
+      },
+      {
+        "title": "Leber: Aktuelles",
+        "revid": 371116,
+        "chars": 553
+      },
+      {
+        "title": "Leber: Abk",
+        "revid": 783634,
+        "chars": 6098
+      },
+      {
+        "title": "Leber: Allgemeines",
+        "revid": 371125,
+        "chars": 988
+      },
+      {
+        "title": "Leber: Anatomie",
+        "revid": 414748,
+        "chars": 5449
+      },
+      {
+        "title": "Leber: Biochemie",
+        "revid": 371127,
+        "chars": 2030
+      },
+      {
+        "title": "Leber: Entwicklung",
+        "revid": 371130,
+        "chars": 1114
+      },
+      {
+        "title": "Leber: Symptome",
+        "revid": 380484,
+        "chars": 1586
+      },
+      {
+        "title": "Leber: Untersuchung",
+        "revid": 904162,
+        "chars": 12944
+      },
+      {
+        "title": "Leber: Epidemiologie",
+        "revid": 790792,
+        "chars": 2492
+      },
+      {
+        "title": "Leber: Krankheit",
+        "revid": 639494,
+        "chars": 31845
+      },
+      {
+        "title": "Leber: Fall",
+        "revid": 662786,
+        "chars": 1066
+      },
+      {
+        "title": "Leber: Therapie",
+        "revid": 704091,
+        "chars": 14658
+      },
+      {
+        "title": "Leber: Alkohol",
+        "revid": 877769,
+        "chars": 5819
+      },
+      {
+        "title": "Leber: Andere",
+        "revid": 371162,
+        "chars": 161
+      },
+      {
+        "title": "Leber: Experten",
+        "revid": 862031,
+        "chars": 5800
+      },
+      {
+        "title": "Leber: Verein",
+        "revid": 489054,
+        "chars": 3348
+      },
+      {
+        "title": "Leber: Geschichte",
+        "revid": 628336,
+        "chars": 6421
+      },
+      {
+        "title": "Leber: Liste",
+        "revid": 398467,
+        "chars": 2963
+      },
+      {
+        "title": "Leber: Links",
+        "revid": 634352,
+        "chars": 1524
+      }
+    ]
+  },
+  "de-med-lunge": {
+    "wikibook": "Lunge",
+    "source": "https://de.wikibooks.org/wiki/Lunge",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 114,
+    "bytes": 1322252,
+    "chars": 226489,
+    "chapters": [
+      {
+        "title": "Lunge: Vorwort",
+        "revid": 360552,
+        "chars": 573
+      },
+      {
+        "title": "Lunge: Fragen",
+        "revid": 680667,
+        "chars": 5132
+      },
+      {
+        "title": "Lunge: Aktuelles",
+        "revid": 435856,
+        "chars": 1100
+      },
+      {
+        "title": "Lunge: Abk",
+        "revid": 358257,
+        "chars": 1189
+      },
+      {
+        "title": "Lunge: Allgemeines",
+        "revid": 897489,
+        "chars": 1086
+      },
+      {
+        "title": "Lunge: Anatomie",
+        "revid": 906527,
+        "chars": 5507
+      },
+      {
+        "title": "Lunge: Biochemie",
+        "revid": 480893,
+        "chars": 3977
+      },
+      {
+        "title": "Lunge: Entwicklung",
+        "revid": 450428,
+        "chars": 3263
+      },
+      {
+        "title": "Lunge: Symptome",
+        "revid": 399971,
+        "chars": 2245
+      },
+      {
+        "title": "Lunge: Untersuchung",
+        "revid": 825559,
+        "chars": 9143
+      },
+      {
+        "title": "Lunge: ICD",
+        "revid": 303332,
+        "chars": 35953
+      },
+      {
+        "title": "Lunge: Krankheit",
+        "revid": 1076094,
+        "chars": 111325
+      },
+      {
+        "title": "Lunge: Mikrobiologie",
+        "revid": 392819,
+        "chars": 3163
+      },
+      {
+        "title": "Lunge: Fall",
+        "revid": 806602,
+        "chars": 2442
+      },
+      {
+        "title": "Lunge: Therapie",
+        "revid": 399967,
+        "chars": 4096
+      },
+      {
+        "title": "Lunge: Rauchen",
+        "revid": 371833,
+        "chars": 505
+      },
+      {
+        "title": "Lunge: Experten",
+        "revid": 911465,
+        "chars": 6609
+      },
+      {
+        "title": "Lunge: Geschichte",
+        "revid": 664107,
+        "chars": 8200
+      },
+      {
+        "title": "Lunge: Liste",
+        "revid": 303344,
+        "chars": 18764
+      },
+      {
+        "title": "Lunge: Links",
+        "revid": 849093,
+        "chars": 2217
+      }
+    ]
+  },
+  "de-med-medikamente-in-der-praeklinischen-notfallmedizin": {
+    "wikibook": "Medikamente in der präklinischen Notfallmedizin",
+    "source": "https://de.wikibooks.org/wiki/Medikamente_in_der_pr%C3%A4klinischen_Notfallmedizin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 52,
+    "bytes": 670305,
+    "chars": 49414,
+    "chapters": [
+      {
+        "title": "Medikamente in der präklinischen Notfallmedizin",
+        "revid": 958878,
+        "chars": 49414
+      }
+    ]
+  },
+  "de-med-medizinische-abkuerzungen": {
+    "wikibook": "Medizinische Abkürzungen",
+    "source": "https://de.wikibooks.org/wiki/Medizinische_Abk%C3%BCrzungen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 47,
+    "bytes": 439496,
+    "chars": 21104,
+    "chapters": [
+      {
+        "title": "Medizinische Abkürzungen: A",
+        "revid": 641807,
+        "chars": 1818
+      },
+      {
+        "title": "Medizinische Abkürzungen: B",
+        "revid": 641802,
+        "chars": 887
+      },
+      {
+        "title": "Medizinische Abkürzungen: C",
+        "revid": 571680,
+        "chars": 1307
+      },
+      {
+        "title": "Medizinische Abkürzungen: D",
+        "revid": 807985,
+        "chars": 878
+      },
+      {
+        "title": "Medizinische Abkürzungen: E",
+        "revid": 892924,
+        "chars": 1463
+      },
+      {
+        "title": "Medizinische Abkürzungen: F",
+        "revid": 568624,
+        "chars": 646
+      },
+      {
+        "title": "Medizinische Abkürzungen: G",
+        "revid": 590276,
+        "chars": 942
+      },
+      {
+        "title": "Medizinische Abkürzungen: H",
+        "revid": 568621,
+        "chars": 971
+      },
+      {
+        "title": "Medizinische Abkürzungen: I",
+        "revid": 721621,
+        "chars": 824
+      },
+      {
+        "title": "Medizinische Abkürzungen: J",
+        "revid": 641804,
+        "chars": 225
+      },
+      {
+        "title": "Medizinische Abkürzungen: K",
+        "revid": 807765,
+        "chars": 466
+      },
+      {
+        "title": "Medizinische Abkürzungen: L",
+        "revid": 807984,
+        "chars": 805
+      },
+      {
+        "title": "Medizinische Abkürzungen: M",
+        "revid": 638842,
+        "chars": 935
+      },
+      {
+        "title": "Medizinische Abkürzungen: N",
+        "revid": 892923,
+        "chars": 706
+      },
+      {
+        "title": "Medizinische Abkürzungen: O",
+        "revid": 892922,
+        "chars": 531
+      },
+      {
+        "title": "Medizinische Abkürzungen: P",
+        "revid": 534097,
+        "chars": 1720
+      },
+      {
+        "title": "Medizinische Abkürzungen: Q",
+        "revid": 268365,
+        "chars": 250
+      },
+      {
+        "title": "Medizinische Abkürzungen: R",
+        "revid": 364469,
+        "chars": 686
+      },
+      {
+        "title": "Medizinische Abkürzungen: S",
+        "revid": 641803,
+        "chars": 937
+      },
+      {
+        "title": "Medizinische Abkürzungen: T",
+        "revid": 641800,
+        "chars": 966
+      },
+      {
+        "title": "Medizinische Abkürzungen: U",
+        "revid": 551378,
+        "chars": 810
+      },
+      {
+        "title": "Medizinische Abkürzungen: V",
+        "revid": 588771,
+        "chars": 633
+      },
+      {
+        "title": "Medizinische Abkürzungen: W",
+        "revid": 345471,
+        "chars": 944
+      },
+      {
+        "title": "Medizinische Abkürzungen: X",
+        "revid": 641805,
+        "chars": 225
+      },
+      {
+        "title": "Medizinische Abkürzungen: Y",
+        "revid": 641806,
+        "chars": 225
+      },
+      {
+        "title": "Medizinische Abkürzungen: Z",
+        "revid": 360778,
+        "chars": 304
+      }
+    ]
+  },
+  "de-med-medizinische-biologie": {
+    "wikibook": "Medizinische Biologie",
+    "source": "https://de.wikibooks.org/wiki/Medizinische_Biologie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 76,
+    "bytes": 701507,
+    "chars": 83417,
+    "chapters": [
+      {
+        "title": "Medizinische Biologie: Die Zelle",
+        "revid": 630082,
+        "chars": 2517
+      },
+      {
+        "title": "Medizinische Biologie: Zellkompartimente",
+        "revid": 824613,
+        "chars": 2878
+      },
+      {
+        "title": "Medizinische Biologie: Zellstoffwechsel",
+        "revid": 585107,
+        "chars": 5410
+      },
+      {
+        "title": "Medizinische Biologie: Biologische Membranen und Signaltransduktion",
+        "revid": 721067,
+        "chars": 9976
+      },
+      {
+        "title": "Medizinische Biologie: Zellkern",
+        "revid": 894365,
+        "chars": 3917
+      },
+      {
+        "title": "Medizinische Biologie: Endoplasmatisches Retikulum und Ribosomen",
+        "revid": 585151,
+        "chars": 4967
+      },
+      {
+        "title": "Medizinische Biologie: Golgi-Apparat",
+        "revid": 585153,
+        "chars": 1174
+      },
+      {
+        "title": "Medizinische Biologie: Lysosomen",
+        "revid": 585142,
+        "chars": 949
+      },
+      {
+        "title": "Medizinische Biologie: Peroxisomen",
+        "revid": 585109,
+        "chars": 1998
+      },
+      {
+        "title": "Medizinische Biologie: Mitochondrien",
+        "revid": 585152,
+        "chars": 3410
+      },
+      {
+        "title": "Medizinische Biologie: Zytoskelett",
+        "revid": 585155,
+        "chars": 2328
+      },
+      {
+        "title": "Medizinische Biologie: Zell-Zell-Kontakte",
+        "revid": 585111,
+        "chars": 5200
+      },
+      {
+        "title": "Medizinische Biologie: Zellzyklus",
+        "revid": 766121,
+        "chars": 7573
+      },
+      {
+        "title": "Medizinische Biologie: Einführung in die Humangenetik",
+        "revid": 585115,
+        "chars": 18704
+      },
+      {
+        "title": "Medizinische Biologie: Einführung in die Mikrobiologie",
+        "revid": 1031370,
+        "chars": 7146
+      },
+      {
+        "title": "Medizinische Biologie: Entstehung des Lebens und Evolution",
+        "revid": 585121,
+        "chars": 2084
+      },
+      {
+        "title": "Medizinische Biologie: Glossar",
+        "revid": 762074,
+        "chars": 3186
+      }
+    ]
+  },
+  "de-med-medizinische-fragensammlung": {
+    "wikibook": "Medizinische Fragensammlung",
+    "source": "https://de.wikibooks.org/wiki/Medizinische_Fragensammlung",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 67,
+    "bytes": 550741,
+    "chars": 63856,
+    "chapters": [
+      {
+        "title": "Medizinische Fragensammlung/ Fragen",
+        "revid": 1004111,
+        "chars": 59909
+      },
+      {
+        "title": "Medizinische Fragensammlung/ Antworten",
+        "revid": 922538,
+        "chars": 3947
+      }
+    ]
+  },
+  "de-med-medizinische-mikrobiologie": {
+    "wikibook": "Medizinische Mikrobiologie",
+    "source": "https://de.wikibooks.org/wiki/Medizinische_Mikrobiologie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 181,
+    "bytes": 1856508,
+    "chars": 324094,
+    "chapters": [
+      {
+        "title": "Medizinische Mikrobiologie: Einführung",
+        "revid": 1076829,
+        "chars": 57681
+      },
+      {
+        "title": "Medizinische Mikrobiologie: Immunologie",
+        "revid": 1042782,
+        "chars": 95501
+      },
+      {
+        "title": "Medizinische Mikrobiologie: Mikrobiologische Diagnostik",
+        "revid": 1042783,
+        "chars": 40296
+      },
+      {
+        "title": "Medizinische Mikrobiologie: Prionen",
+        "revid": 1042784,
+        "chars": 40640
+      },
+      {
+        "title": "Medizinische Mikrobiologie: Allgemeine Virologie",
+        "revid": 682659,
+        "chars": 15949
+      },
+      {
+        "title": "Medizinische Mikrobiologie: Spezielle Virologie",
+        "revid": 609781,
+        "chars": 5694
+      },
+      {
+        "title": "Medizinische Mikrobiologie: Allgemeine Bakteriologie",
+        "revid": 956643,
+        "chars": 34561
+      },
+      {
+        "title": "Medizinische Mikrobiologie: Spezielle Bakteriologie",
+        "revid": 819598,
+        "chars": 4555
+      },
+      {
+        "title": "Medizinische Mikrobiologie: Mykologie",
+        "revid": 1000553,
+        "chars": 24313
+      },
+      {
+        "title": "Medizinische Mikrobiologie: Parasitologie",
+        "revid": 182401,
+        "chars": 2007
+      },
+      {
+        "title": "Medizinische Mikrobiologie: Sitemap",
+        "revid": 221809,
+        "chars": 2897
+      }
+    ]
+  },
+  "de-med-medizinisches-glossar": {
+    "wikibook": "Medizinisches Glossar",
+    "source": "https://de.wikibooks.org/wiki/Medizinisches_Glossar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 13,
+    "bytes": 149697,
+    "chars": 3584,
+    "chapters": [
+      {
+        "title": "Medizinisches Glossar: A",
+        "revid": 628711,
+        "chars": 739
+      },
+      {
+        "title": "Medizinisches Glossar: E",
+        "revid": 606781,
+        "chars": 555
+      },
+      {
+        "title": "Medizinisches Glossar: G",
+        "revid": 590386,
+        "chars": 742
+      },
+      {
+        "title": "Medizinisches Glossar: M",
+        "revid": 586680,
+        "chars": 253
+      },
+      {
+        "title": "Medizinisches Glossar: O",
+        "revid": 590378,
+        "chars": 355
+      },
+      {
+        "title": "Medizinisches Glossar: P",
+        "revid": 590385,
+        "chars": 543
+      },
+      {
+        "title": "Medizinisches Glossar: S",
+        "revid": 590379,
+        "chars": 397
+      }
+    ]
+  },
+  "de-med-neuroanatomie": {
+    "wikibook": "Neuroanatomie",
+    "source": "https://de.wikibooks.org/wiki/Neuroanatomie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 70,
+    "bytes": 899957,
+    "chars": 101184,
+    "chapters": [
+      {
+        "title": "Neuroanatomie: Vorwort",
+        "revid": 277824,
+        "chars": 1008
+      },
+      {
+        "title": "Neuroanatomie: Embryologie",
+        "revid": 780911,
+        "chars": 2605
+      },
+      {
+        "title": "Neuroanatomie: Meningen",
+        "revid": 957589,
+        "chars": 5402
+      },
+      {
+        "title": "Neuroanatomie: Grobaufbau des Gehirns",
+        "revid": 703864,
+        "chars": 4504
+      },
+      {
+        "title": "Neuroanatomie: Telencephalon",
+        "revid": 959224,
+        "chars": 13918
+      },
+      {
+        "title": "Neuroanatomie: Ventrikelsystem",
+        "revid": 346278,
+        "chars": 2646
+      },
+      {
+        "title": "Neuroanatomie: Zwischenhirn",
+        "revid": 352815,
+        "chars": 4550
+      },
+      {
+        "title": "Neuroanatomie: Hirnstamm",
+        "revid": 1020181,
+        "chars": 16949
+      },
+      {
+        "title": "Neuroanatomie: Hirnnerven",
+        "revid": 1056299,
+        "chars": 25827
+      },
+      {
+        "title": "Neuroanatomie: Kleinhirn",
+        "revid": 957431,
+        "chars": 11006
+      },
+      {
+        "title": "Neuroanatomie: Rückenmark",
+        "revid": 532340,
+        "chars": 7987
+      },
+      {
+        "title": "Neuroanatomie: Gefäßversorgung des Gehirns",
+        "revid": 404786,
+        "chars": 4782
+      }
+    ]
+  },
+  "de-med-niere": {
+    "wikibook": "Niere",
+    "source": "https://de.wikibooks.org/wiki/Niere",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 58,
+    "bytes": 648140,
+    "chars": 55238,
+    "chapters": [
+      {
+        "title": "Niere: Vorwort",
+        "revid": 363975,
+        "chars": 311
+      },
+      {
+        "title": "Niere: Fragen",
+        "revid": 574636,
+        "chars": 945
+      },
+      {
+        "title": "Niere: Aktuelles",
+        "revid": 363978,
+        "chars": 566
+      },
+      {
+        "title": "Niere: Allgemeines",
+        "revid": 1053994,
+        "chars": 1521
+      },
+      {
+        "title": "Niere: Anatomie",
+        "revid": 576745,
+        "chars": 10020
+      },
+      {
+        "title": "Niere: Biochemie",
+        "revid": 392800,
+        "chars": 376
+      },
+      {
+        "title": "Niere: Entwicklung",
+        "revid": 613277,
+        "chars": 1251
+      },
+      {
+        "title": "Niere: Symptome",
+        "revid": 696244,
+        "chars": 764
+      },
+      {
+        "title": "Niere: Untersuchung",
+        "revid": 735187,
+        "chars": 8196
+      },
+      {
+        "title": "Niere: Krankheit",
+        "revid": 842591,
+        "chars": 24806
+      },
+      {
+        "title": "Niere: Therapie",
+        "revid": 382103,
+        "chars": 292
+      },
+      {
+        "title": "Niere: Experten",
+        "revid": 364012,
+        "chars": 583
+      },
+      {
+        "title": "Niere: Verein",
+        "revid": 364246,
+        "chars": 1980
+      },
+      {
+        "title": "Niere: Liste",
+        "revid": 280155,
+        "chars": 2537
+      },
+      {
+        "title": "Niere: Links",
+        "revid": 644702,
+        "chars": 1090
+      }
+    ]
+  },
+  "de-med-paediatrie": {
+    "wikibook": "Pädiatrie",
+    "source": "https://de.wikibooks.org/wiki/P%C3%A4diatrie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 74,
+    "bytes": 822136,
+    "chars": 126311,
+    "chapters": [
+      {
+        "title": "Pädiatrie: Kindliche Entwicklung",
+        "revid": 784947,
+        "chars": 7251
+      },
+      {
+        "title": "Pädiatrie: Kardiologie",
+        "revid": 958623,
+        "chars": 14483
+      },
+      {
+        "title": "Pädiatrie: Pneumonologie",
+        "revid": 719803,
+        "chars": 7964
+      },
+      {
+        "title": "Pädiatrie: Gastroenterologie",
+        "revid": 955892,
+        "chars": 8140
+      },
+      {
+        "title": "Pädiatrie: Endokrinologie und Stoffwechsel",
+        "revid": 849633,
+        "chars": 17846
+      },
+      {
+        "title": "Pädiatrie: Hämatologie",
+        "revid": 849630,
+        "chars": 9048
+      },
+      {
+        "title": "Pädiatrie: Neurologie",
+        "revid": 312230,
+        "chars": 19636
+      },
+      {
+        "title": "Pädiatrie: Orthopädie",
+        "revid": 316571,
+        "chars": 4703
+      },
+      {
+        "title": "Pädiatrie: Urologie",
+        "revid": 192383,
+        "chars": 5879
+      },
+      {
+        "title": "Pädiatrie: Kinderonkologie",
+        "revid": 192384,
+        "chars": 2846
+      },
+      {
+        "title": "Pädiatrie: Neonatologie",
+        "revid": 1077393,
+        "chars": 15345
+      },
+      {
+        "title": "Pädiatrie: Infektionskrankheiten",
+        "revid": 712574,
+        "chars": 10697
+      },
+      {
+        "title": "Pädiatrie: Traumatologie",
+        "revid": 957559,
+        "chars": 2473
+      }
+    ]
+  },
+  "de-med-pathologie": {
+    "wikibook": "Pathologie",
+    "source": "https://de.wikibooks.org/wiki/Pathologie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 638,
+    "bytes": 10811180,
+    "chars": 1405698,
+    "chapters": [
+      {
+        "title": "Pathologie: Vorwort",
+        "revid": 533898,
+        "chars": 265
+      },
+      {
+        "title": "Pathologie: Einführung",
+        "revid": 865723,
+        "chars": 14188
+      },
+      {
+        "title": "Pathologie: Technik und Methoden",
+        "revid": 989990,
+        "chars": 22469
+      },
+      {
+        "title": "Pathologie: Obduktion",
+        "revid": 887254,
+        "chars": 23381
+      },
+      {
+        "title": "Pathologie: Zuschnitt",
+        "revid": 840912,
+        "chars": 39626
+      },
+      {
+        "title": "Pathologie: Dokumentation",
+        "revid": 620742,
+        "chars": 7762
+      },
+      {
+        "title": "Pathologie: Anpassungsreaktionen",
+        "revid": 1042805,
+        "chars": 6410
+      },
+      {
+        "title": "Pathologie: Zell- und Gewebsschäden",
+        "revid": 529909,
+        "chars": 4698
+      },
+      {
+        "title": "Pathologie: Ursachen und Folgen",
+        "revid": 762073,
+        "chars": 16666
+      },
+      {
+        "title": "Pathologie: Exogene Noxen",
+        "revid": 652827,
+        "chars": 20225
+      },
+      {
+        "title": "Pathologie: Entzündung",
+        "revid": 808652,
+        "chars": 15221
+      },
+      {
+        "title": "Pathologie: Degeneration",
+        "revid": 680865,
+        "chars": 12445
+      },
+      {
+        "title": "Pathologie: Entwicklungstörungen",
+        "revid": 1032077,
+        "chars": 8850
+      },
+      {
+        "title": "Pathologie: Tumorpathologie",
+        "revid": 833029,
+        "chars": 20052
+      },
+      {
+        "title": "Pathologie: Transplantationspathologie",
+        "revid": 865719,
+        "chars": 6310
+      },
+      {
+        "title": "Pathologie: Differentialdiagnostik",
+        "revid": 868238,
+        "chars": 8489
+      },
+      {
+        "title": "Pathologie: Herz",
+        "revid": 923505,
+        "chars": 43046
+      },
+      {
+        "title": "Pathologie: Gefäße",
+        "revid": 1021367,
+        "chars": 35708
+      },
+      {
+        "title": "Pathologie: Mediastinum",
+        "revid": 530041,
+        "chars": 5597
+      },
+      {
+        "title": "Pathologie: Obere Atemwege",
+        "revid": 865724,
+        "chars": 16050
+      },
+      {
+        "title": "Pathologie: Untere Atemwege und Lungen",
+        "revid": 1042515,
+        "chars": 51899
+      },
+      {
+        "title": "Pathologie: Pleura",
+        "revid": 787231,
+        "chars": 9664
+      },
+      {
+        "title": "Pathologie: Mundhöhle und Pharynx",
+        "revid": 1042479,
+        "chars": 8218
+      },
+      {
+        "title": "Pathologie: Ösophagus",
+        "revid": 1042521,
+        "chars": 14092
+      },
+      {
+        "title": "Pathologie: Magen",
+        "revid": 951141,
+        "chars": 22212
+      },
+      {
+        "title": "Pathologie: Intestinum tenue und Colon",
+        "revid": 923434,
+        "chars": 35437
+      },
+      {
+        "title": "Pathologie: Appendix vermiformis",
+        "revid": 652826,
+        "chars": 11142
+      },
+      {
+        "title": "Pathologie: Analregion",
+        "revid": 692199,
+        "chars": 9491
+      },
+      {
+        "title": "Pathologie: Große Kopfspeicheldrüsen",
+        "revid": 854004,
+        "chars": 8449
+      },
+      {
+        "title": "Pathologie: Leber",
+        "revid": 1089352,
+        "chars": 32013
+      },
+      {
+        "title": "Pathologie: Extrahepatische Gallenwege",
+        "revid": 808648,
+        "chars": 11316
+      },
+      {
+        "title": "Pathologie: Pankreas",
+        "revid": 853074,
+        "chars": 11748
+      },
+      {
+        "title": "Pathologie: Peritoneum und Bauchhöhle",
+        "revid": 641799,
+        "chars": 6787
+      },
+      {
+        "title": "Pathologie: Niere",
+        "revid": 855163,
+        "chars": 35422
+      },
+      {
+        "title": "Pathologie: Ableitende Harnwege",
+        "revid": 808772,
+        "chars": 10811
+      },
+      {
+        "title": "Pathologie: Mamma",
+        "revid": 856050,
+        "chars": 16102
+      },
+      {
+        "title": "Pathologie: Ovar",
+        "revid": 1032828,
+        "chars": 18555
+      },
+      {
+        "title": "Pathologie: Uterus",
+        "revid": 839973,
+        "chars": 19035
+      },
+      {
+        "title": "Pathologie: Vagina und Vulva",
+        "revid": 1078336,
+        "chars": 7061
+      },
+      {
+        "title": "Pathologie: Schwangerschaft",
+        "revid": 684734,
+        "chars": 14248
+      },
+      {
+        "title": "Pathologie: Testes",
+        "revid": 830878,
+        "chars": 11193
+      },
+      {
+        "title": "Pathologie: Prostata",
+        "revid": 611975,
+        "chars": 9274
+      },
+      {
+        "title": "Pathologie: Endokrinium",
+        "revid": 390566,
+        "chars": 5281
+      },
+      {
+        "title": "Pathologie: Hypophyse",
+        "revid": 690739,
+        "chars": 12229
+      },
+      {
+        "title": "Pathologie: Schilddrüse",
+        "revid": 923504,
+        "chars": 11192
+      },
+      {
+        "title": "Pathologie: Nebenschilddrüsen",
+        "revid": 698867,
+        "chars": 7343
+      },
+      {
+        "title": "Pathologie: Nebennieren",
+        "revid": 1088735,
+        "chars": 7048
+      },
+      {
+        "title": "Pathologie: Endokrines Pankreas und APUD-Zell-System",
+        "revid": 671453,
+        "chars": 10150
+      },
+      {
+        "title": "Pathologie: Zentralnervöse Funktionsstörungen und Psychopathologie",
+        "revid": 837340,
+        "chars": 6499
+      },
+      {
+        "title": "Pathologie: Angeborene ZNS-Erkrankungen",
+        "revid": 1075973,
+        "chars": 28413
+      },
+      {
+        "title": "Pathologie: Exogene ZNS-Schäden",
+        "revid": 643519,
+        "chars": 10736
+      },
+      {
+        "title": "Pathologie: Störungen der Blut- und Liquorzirkulation",
+        "revid": 808773,
+        "chars": 25237
+      },
+      {
+        "title": "Pathologie: Entzündliche ZNS-Erkrankungen",
+        "revid": 1042485,
+        "chars": 26765
+      },
+      {
+        "title": "Pathologie: Degenerative ZNS-Erkrankungen",
+        "revid": 784319,
+        "chars": 47497
+      },
+      {
+        "title": "Pathologie: Tumoren des Nervensystems",
+        "revid": 1042645,
+        "chars": 92460
+      },
+      {
+        "title": "Pathologie: Wirbelsäule und Myelon",
+        "revid": 981879,
+        "chars": 11801
+      },
+      {
+        "title": "Pathologie: Peripheres Nervensystem",
+        "revid": 721428,
+        "chars": 25312
+      },
+      {
+        "title": "Pathologie: Skelettmuskel",
+        "revid": 958244,
+        "chars": 43132
+      },
+      {
+        "title": "Pathologie: Gelenke",
+        "revid": 808634,
+        "chars": 18946
+      },
+      {
+        "title": "Pathologie: Knochen",
+        "revid": 836524,
+        "chars": 17428
+      },
+      {
+        "title": "Pathologie: Knorpel-Knochen-Tumoren",
+        "revid": 871848,
+        "chars": 14431
+      },
+      {
+        "title": "Pathologie: Sehnenscheiden, Faszien und Bindegewebe",
+        "revid": 1034143,
+        "chars": 10751
+      },
+      {
+        "title": "Pathologie: Kiefer und Zähne",
+        "revid": 802470,
+        "chars": 10761
+      },
+      {
+        "title": "Pathologie: Haut und Hautanhangsgebilde",
+        "revid": 1042806,
+        "chars": 18715
+      },
+      {
+        "title": "Pathologie: Erbliche Hauterkrankungen",
+        "revid": 607600,
+        "chars": 16044
+      },
+      {
+        "title": "Pathologie: Blasenbildende Autoimmundermatosen",
+        "revid": 618164,
+        "chars": 11211
+      },
+      {
+        "title": "Pathologie: Kollagenosen",
+        "revid": 923503,
+        "chars": 11971
+      },
+      {
+        "title": "Pathologie: Entzündliche Hauterkrankungen",
+        "revid": 808766,
+        "chars": 19851
+      },
+      {
+        "title": "Pathologie: Mikrobielle Hauterkrankungen",
+        "revid": 1042807,
+        "chars": 23748
+      },
+      {
+        "title": "Pathologie: Tumoren der Haut",
+        "revid": 1042823,
+        "chars": 34795
+      },
+      {
+        "title": "Pathologie: Hauterscheinungen bei internistischen Erkrankungen",
+        "revid": 349918,
+        "chars": 7333
+      },
+      {
+        "title": "Pathologie: Hämatopoetisches System",
+        "revid": 923922,
+        "chars": 12541
+      },
+      {
+        "title": "Pathologie: Lymphatisches System",
+        "revid": 871835,
+        "chars": 35447
+      },
+      {
+        "title": "Pathologie: Hämatologie",
+        "revid": 875097,
+        "chars": 20810
+      },
+      {
+        "title": "Pathologie: Immundefekte",
+        "revid": 582887,
+        "chars": 6587
+      },
+      {
+        "title": "Pathologie: Pathologische Immunreaktionen",
+        "revid": 1042837,
+        "chars": 9395
+      },
+      {
+        "title": "Pathologie: Auge",
+        "revid": 611968,
+        "chars": 7552
+      },
+      {
+        "title": "Pathologie: Ohr",
+        "revid": 657479,
+        "chars": 6043
+      },
+      {
+        "title": "Pathologie: Stoffwechselkrankheiten",
+        "revid": 835597,
+        "chars": 8994
+      },
+      {
+        "title": "Pathologie: Glossar",
+        "revid": 1009022,
+        "chars": 9622
+      }
+    ]
+  },
+  "de-med-pharmakologie-und-toxikologie": {
+    "wikibook": "Pharmakologie und Toxikologie",
+    "source": "https://de.wikibooks.org/wiki/Pharmakologie_und_Toxikologie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 223,
+    "bytes": 3986343,
+    "chars": 530499,
+    "chapters": [
+      {
+        "title": "Pharmakologie und Toxikologie: Vorbemerkungen",
+        "revid": 358204,
+        "chars": 2417
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Einführung",
+        "revid": 1095842,
+        "chars": 11556
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Pharmakodynamik",
+        "revid": 778117,
+        "chars": 12820
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Pharmakokinetik",
+        "revid": 684129,
+        "chars": 15782
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Wechsel- und Nebenwirkungen",
+        "revid": 404981,
+        "chars": 22547
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Efferentes peripheres Nervensystem",
+        "revid": 576119,
+        "chars": 14594
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Ganglien und Muskelendplatte",
+        "revid": 1042145,
+        "chars": 8095
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Parasympathikus",
+        "revid": 1042393,
+        "chars": 9202
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Sympathikus",
+        "revid": 849342,
+        "chars": 14433
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Herz-Kreislauf",
+        "revid": 1055609,
+        "chars": 22365
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Diuretika",
+        "revid": 1068253,
+        "chars": 10861
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Gerinnung",
+        "revid": 686339,
+        "chars": 14426
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Serotonin-System und Secale-Alkaloide",
+        "revid": 992624,
+        "chars": 5988
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Analgetika",
+        "revid": 1010009,
+        "chars": 25382
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Anästhetika",
+        "revid": 1062028,
+        "chars": 11768
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Histamin-System",
+        "revid": 1055982,
+        "chars": 5741
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Atmung",
+        "revid": 1016893,
+        "chars": 6624
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Magen-Darm-Trakt",
+        "revid": 1017992,
+        "chars": 10156
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Stoffwechsel",
+        "revid": 825659,
+        "chars": 19779
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Hormone",
+        "revid": 759949,
+        "chars": 34557
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Neurologie und Psychiatrie",
+        "revid": 1062029,
+        "chars": 36308
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Virostatika",
+        "revid": 1018590,
+        "chars": 13568
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Antibiotika",
+        "revid": 1068898,
+        "chars": 31188
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Antimykotika",
+        "revid": 867928,
+        "chars": 5228
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Zytostatika",
+        "revid": 955930,
+        "chars": 10173
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Vitamine",
+        "revid": 1091680,
+        "chars": 31382
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Spurenelemente",
+        "revid": 900866,
+        "chars": 24005
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Mengenelemente",
+        "revid": 664885,
+        "chars": 22041
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Säure-Basen-Haushalt",
+        "revid": 891122,
+        "chars": 2748
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Rezeptoren im Überblick",
+        "revid": 1008553,
+        "chars": 12259
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Arzneimittelgesetz",
+        "revid": 1019194,
+        "chars": 1140
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Evidence based Medicine",
+        "revid": 249399,
+        "chars": 8417
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Toxikologie",
+        "revid": 445177,
+        "chars": 11115
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Metalle und Metalloide",
+        "revid": 986276,
+        "chars": 25943
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Lösungsmittel und Pestizide",
+        "revid": 1080504,
+        "chars": 8513
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Antidota",
+        "revid": 1079910,
+        "chars": 3802
+      },
+      {
+        "title": "Pharmakologie und Toxikologie: Glossar",
+        "revid": 638970,
+        "chars": 3576
+      }
+    ]
+  },
+  "de-med-physikalische-grundlagen-der-nuklearmedizin": {
+    "wikibook": "Physikalische Grundlagen der Nuklearmedizin",
+    "source": "https://de.wikibooks.org/wiki/Physikalische_Grundlagen_der_Nuklearmedizin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 188,
+    "bytes": 2751924,
+    "chars": 475723,
+    "chapters": [
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Atom-und Kernstruktur",
+        "revid": 988150,
+        "chars": 16085
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Radioaktiver Zerfall",
+        "revid": 1085562,
+        "chars": 16240
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Das Zerfallsgesetz",
+        "revid": 1000743,
+        "chars": 20983
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Einheiten der Strahlungsmessung",
+        "revid": 992969,
+        "chars": 10235
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Interaktion von Strahlung mit Materie",
+        "revid": 956390,
+        "chars": 19836
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Dämpfung von Gammastrahlen",
+        "revid": 864627,
+        "chars": 17846
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Gasgefüllte Strahlungsdetektoren",
+        "revid": 791905,
+        "chars": 14401
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Szintillationszähler",
+        "revid": 945356,
+        "chars": 20053
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Nuklearmedizinische Abbildungssysteme",
+        "revid": 849654,
+        "chars": 20864
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Produktion von Radionukliden",
+        "revid": 903324,
+        "chars": 8722
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Kapitelzusammenfassungen",
+        "revid": 683662,
+        "chars": 17902
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Computer in der Nuklearmedizin",
+        "revid": 956106,
+        "chars": 35649
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ PACS und fortgeschrittene Methoden der Bildverarbeitung",
+        "revid": 956000,
+        "chars": 21116
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Methoden der 3D-Visualisierung",
+        "revid": 515590,
+        "chars": 20430
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Dynamische Studien in Nuklearmedizin",
+        "revid": 1019785,
+        "chars": 26248
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Fourier-Methoden",
+        "revid": 988129,
+        "chars": 21083
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Entfaltung",
+        "revid": 518026,
+        "chars": 11169
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Röntgen Computertomographie",
+        "revid": 529010,
+        "chars": 26473
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Sonographie",
+        "revid": 988118,
+        "chars": 15109
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Kernspin",
+        "revid": 957619,
+        "chars": 28948
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ DXA",
+        "revid": 515597,
+        "chars": 17283
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Dosimetrie",
+        "revid": 849484,
+        "chars": 11392
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Mathematischer Anhang",
+        "revid": 868998,
+        "chars": 18341
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Fragen",
+        "revid": 192577,
+        "chars": 280
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Fragen/ Atom-und Kernstruktur",
+        "revid": 799689,
+        "chars": 3436
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Fragen/ Radioaktiver Zerfall",
+        "revid": 663258,
+        "chars": 2166
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Fragen/ Das Zerfallsgesetz",
+        "revid": 804345,
+        "chars": 2446
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Fragen/ Einheiten der Strahlungsmessung",
+        "revid": 804347,
+        "chars": 3526
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Fragen/ Interaktion von Strahlung mit Materie",
+        "revid": 444708,
+        "chars": 2280
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Fragen/ Dämpfung von Gammastrahlen",
+        "revid": 194134,
+        "chars": 2313
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Fragen/ Gasgefüllte Strahlungsdetektoren",
+        "revid": 878710,
+        "chars": 2051
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Fragen/ Szintillationszähler",
+        "revid": 987238,
+        "chars": 1984
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Fragen/ Nuklearmedizinische Abbildungssysteme",
+        "revid": 871772,
+        "chars": 1767
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Fragen/ Produktion von Radionukliden",
+        "revid": 686404,
+        "chars": 1632
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Antworten",
+        "revid": 192636,
+        "chars": 280
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Antworten/ Atom-und Kernstruktur",
+        "revid": 803632,
+        "chars": 2405
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Antworten/ Radioaktiver Zerfall",
+        "revid": 1004309,
+        "chars": 951
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Antworten/ Das Zerfallsgesetz",
+        "revid": 804336,
+        "chars": 1199
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Antworten/ Einheiten der Strahlungsmessung",
+        "revid": 804350,
+        "chars": 2029
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Antworten/ Interaktion von Strahlung mit Materie",
+        "revid": 870307,
+        "chars": 1078
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Antworten/ Dämpfung von Gammastrahlen",
+        "revid": 194133,
+        "chars": 1160
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Antworten/ Gasgefüllte Strahlungsdetektoren",
+        "revid": 194140,
+        "chars": 907
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Antworten/ Szintillationszähler",
+        "revid": 987239,
+        "chars": 989
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Antworten/ Nuklearmedizinische Abbildungssysteme",
+        "revid": 870304,
+        "chars": 990
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Test Antworten/ Produktion von Radionukliden",
+        "revid": 194150,
+        "chars": 923
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ PDF Koordination",
+        "revid": 395936,
+        "chars": 1313
+      },
+      {
+        "title": "Physikalische Grundlagen der Nuklearmedizin/ Kauf",
+        "revid": 518199,
+        "chars": 1210
+      }
+    ]
+  },
+  "de-med-positivliste-paediatrie": {
+    "wikibook": "Positivliste Pädiatrie",
+    "source": "https://de.wikibooks.org/wiki/Positivliste_P%C3%A4diatrie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 12,
+    "bytes": 113230,
+    "chars": 8313,
+    "chapters": [
+      {
+        "title": "Positivliste Pädiatrie",
+        "revid": 734989,
+        "chars": 8313
+      }
+    ]
+  },
+  "de-med-radiologie": {
+    "wikibook": "Radiologie",
+    "source": "https://de.wikibooks.org/wiki/Radiologie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 99,
+    "bytes": 858710,
+    "chars": 93249,
+    "chapters": [
+      {
+        "title": "Radiologie: Strahlenschutz",
+        "revid": 807159,
+        "chars": 2080
+      },
+      {
+        "title": "Radiologie: Strahlenschutz: Fachkunde Strahlenschutz",
+        "revid": 718035,
+        "chars": 3818
+      },
+      {
+        "title": "Radiologie: Kontrastmittel",
+        "revid": 987270,
+        "chars": 1685
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen",
+        "revid": 987272,
+        "chars": 1136
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Schädel",
+        "revid": 987281,
+        "chars": 1828
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Wirbelsäule: HWS",
+        "revid": 987289,
+        "chars": 1335
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Wirbelsäule: BWS",
+        "revid": 987288,
+        "chars": 1311
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Wirbelsäule: LWS",
+        "revid": 1076106,
+        "chars": 2405
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Thorax",
+        "revid": 987282,
+        "chars": 6067
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Mamma",
+        "revid": 987274,
+        "chars": 3050
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Schulter",
+        "revid": 987280,
+        "chars": 2934
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Obere Extremität: Oberarm",
+        "revid": 987278,
+        "chars": 1188
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Obere Extremität: Ellenbogen",
+        "revid": 987275,
+        "chars": 1209
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Obere Extremität: Unterarm",
+        "revid": 987279,
+        "chars": 1334
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Obere Extremität: Handgelenk",
+        "revid": 987277,
+        "chars": 1248
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Obere Extremität: Hand",
+        "revid": 1019224,
+        "chars": 1831
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Becken",
+        "revid": 987273,
+        "chars": 1408
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Untere Extremität: Oberschenkel",
+        "revid": 987285,
+        "chars": 1268
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Untere Extremität: Knie",
+        "revid": 987284,
+        "chars": 1223
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Untere Extremität: Unterschenkel",
+        "revid": 987287,
+        "chars": 1167
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Untere Extremität: OSG",
+        "revid": 987286,
+        "chars": 1674
+      },
+      {
+        "title": "Radiologie: Konventionelles Röntgen: Untere Extremität: Fuß",
+        "revid": 987283,
+        "chars": 1231
+      },
+      {
+        "title": "Radiologie: CT",
+        "revid": 533429,
+        "chars": 1782
+      },
+      {
+        "title": "Radiologie: CT: CCT",
+        "revid": 987265,
+        "chars": 8186
+      },
+      {
+        "title": "Radiologie: CT: CT-Thorax",
+        "revid": 563442,
+        "chars": 1246
+      },
+      {
+        "title": "Radiologie: CT: CT-Abdomen",
+        "revid": 987266,
+        "chars": 5398
+      },
+      {
+        "title": "Radiologie: CT: CT-Angio",
+        "revid": 1076105,
+        "chars": 2172
+      },
+      {
+        "title": "Radiologie: MRT",
+        "revid": 987294,
+        "chars": 1692
+      },
+      {
+        "title": "Radiologie: MRT: Sequenzen",
+        "revid": 987298,
+        "chars": 1815
+      },
+      {
+        "title": "Radiologie: MRT: Kopf",
+        "revid": 987295,
+        "chars": 2543
+      },
+      {
+        "title": "Radiologie: MRT: Schulter",
+        "revid": 987297,
+        "chars": 1332
+      },
+      {
+        "title": "Radiologie: MRT: LWS",
+        "revid": 987296,
+        "chars": 3522
+      },
+      {
+        "title": "Radiologie: Interventionelle Techniken: Kolonkontrasteinlauf",
+        "revid": 987268,
+        "chars": 3335
+      },
+      {
+        "title": "Radiologie: Interventionelle Techniken: Breischluck",
+        "revid": 987267,
+        "chars": 1245
+      },
+      {
+        "title": "Radiologie: Perkutane Therapien: PRT",
+        "revid": 511946,
+        "chars": 4153
+      },
+      {
+        "title": "Radiologie: Konventionelle Angiographie: Becken-Bein-Angiographie",
+        "revid": 987271,
+        "chars": 3644
+      },
+      {
+        "title": "Radiologie: Klassifikationen: Verletzungen der Epiphyse",
+        "revid": 987269,
+        "chars": 2391
+      },
+      {
+        "title": "Radiologie: Anhang: Kontrastmittel",
+        "revid": 987264,
+        "chars": 2832
+      },
+      {
+        "title": "Radiologie: Anhang: Software",
+        "revid": 536307,
+        "chars": 1201
+      },
+      {
+        "title": "Radiologie: Anhang: Abkürzungsverzeichnis",
+        "revid": 330104,
+        "chars": 1107
+      },
+      {
+        "title": "Radiologie: Anhang: Stichwortverzeichnis",
+        "revid": 342414,
+        "chars": 1223
+      }
+    ]
+  },
+  "de-med-radioonkologie-port": {
+    "wikibook": "Radioonkologie (PORT)",
+    "source": "https://de.wikibooks.org/wiki/Radioonkologie_%28PORT%29",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 439,
+    "bytes": 4435199,
+    "chars": 462921,
+    "chapters": [
+      {
+        "title": "Radioonkologie (PORT)/ Einleitung",
+        "revid": 569200,
+        "chars": 620
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ gutartige Erkrankungen",
+        "revid": 874923,
+        "chars": 1040
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ gutartige/ Dupuytrensche Kontraktur",
+        "revid": 914130,
+        "chars": 6645
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ gutartige/ endokrine Orbitopathie",
+        "revid": 852841,
+        "chars": 4978
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ gutartige/ Fersensporn",
+        "revid": 852835,
+        "chars": 1609
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ gutartige/ Gynäkomastie",
+        "revid": 852837,
+        "chars": 3893
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ gutartige/ heterotope Ossifikation",
+        "revid": 854719,
+        "chars": 4099
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ gutartige/ Lymphfistel",
+        "revid": 852840,
+        "chars": 991
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Analkarzinom",
+        "revid": 1076831,
+        "chars": 8931
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Magenkarzinom",
+        "revid": 957950,
+        "chars": 12310
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Ösophaguskarzinom",
+        "revid": 570987,
+        "chars": 12555
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Pankreaskarzinom",
+        "revid": 1032149,
+        "chars": 11566
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Rektumkarzinom",
+        "revid": 569131,
+        "chars": 11323
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Mammakarzinom",
+        "revid": 682163,
+        "chars": 39804
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Corpuskarzinom",
+        "revid": 1004925,
+        "chars": 16618
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Ovarialkarzinom",
+        "revid": 570988,
+        "chars": 7922
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Vaginalkarzinom",
+        "revid": 866763,
+        "chars": 11183
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Vulvakarzinom",
+        "revid": 1004921,
+        "chars": 7723
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Zervixkarzinom",
+        "revid": 569139,
+        "chars": 17307
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Hauttumoren/ Basaliom",
+        "revid": 569100,
+        "chars": 4746
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Hauttumoren/ Karzinom des Pilonidalsinus",
+        "revid": 1004908,
+        "chars": 4197
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Hauttumoren/ Malignes Melanom",
+        "revid": 689182,
+        "chars": 1048
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Malignes Melanom (anorektal)",
+        "revid": 956717,
+        "chars": 4538
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Hauttumoren/ Merkelzellkarzinom",
+        "revid": 569101,
+        "chars": 2713
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Hauttumoren/ Spinaliom",
+        "revid": 569102,
+        "chars": 7983
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Hirntumoren (Erw.)",
+        "revid": 956669,
+        "chars": 6195
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ HNO",
+        "revid": 955874,
+        "chars": 10844
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ HNO/ CUP mit Lymphknotenmetastasen des Halses",
+        "revid": 569105,
+        "chars": 5491
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ HNO/ Gehörgangskarzinom",
+        "revid": 994632,
+        "chars": 2207
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ HNO/ Hypopharynxkarzinom",
+        "revid": 866765,
+        "chars": 6285
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ HNO/ Larynxkarzinom",
+        "revid": 569109,
+        "chars": 7541
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ HNO/ Mundhöhlenkarzinom",
+        "revid": 801565,
+        "chars": 5675
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ HNO/ Nasopharynxkarzinom",
+        "revid": 681348,
+        "chars": 5316
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ HNO/ Nasen- und Nasennebenhöhlenkarzinom",
+        "revid": 569112,
+        "chars": 4767
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ HNO/ Oropharynxkarzinom",
+        "revid": 569113,
+        "chars": 6256
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ HNO/ SNUC",
+        "revid": 623963,
+        "chars": 7181
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ HNO/ Speicheldrüsenkarzinom",
+        "revid": 618962,
+        "chars": 5986
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ BC (kleinzellig)",
+        "revid": 875029,
+        "chars": 18849
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ BC (nichtkleinzellig)",
+        "revid": 812055,
+        "chars": 15993
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Pleuramesotheliom (malignes)",
+        "revid": 570992,
+        "chars": 10914
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Lymphome/ Hodgkin Lymphom",
+        "revid": 850662,
+        "chars": 18891
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Lymphome/ NHL (aggressive)",
+        "revid": 955760,
+        "chars": 7818
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Lymphome/ NHL (indolente)",
+        "revid": 957141,
+        "chars": 6236
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Hirnmetastasen",
+        "revid": 569103,
+        "chars": 8390
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Knochenmetastasen",
+        "revid": 569580,
+        "chars": 4300
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Harnblasenkarzinom",
+        "revid": 570980,
+        "chars": 13086
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Hodentumoren",
+        "revid": 569116,
+        "chars": 6475
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Hodentumoren/ Seminom",
+        "revid": 570981,
+        "chars": 8953
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Hodentumoren/ TIN",
+        "revid": 570982,
+        "chars": 2423
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Prostatakarzinom",
+        "revid": 1089596,
+        "chars": 43143
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Weichteilsarkom",
+        "revid": 570993,
+        "chars": 14892
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Diagnosen/ Syndrome/ obere Einflußstauung",
+        "revid": 569134,
+        "chars": 1611
+      },
+      {
+        "title": "Radioonkologie (PORT)/ Nebenwirkungen",
+        "revid": 571132,
+        "chars": 379
+      },
+      {
+        "title": "Radioonkologie (PORT): DiagnoseNeu",
+        "revid": 569285,
+        "chars": 482
+      }
+    ]
+  },
+  "de-med-rechtsmedizin": {
+    "wikibook": "Rechtsmedizin",
+    "source": "https://de.wikibooks.org/wiki/Rechtsmedizin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 16,
+    "bytes": 151458,
+    "chars": 10064,
+    "chapters": [
+      {
+        "title": "Rechtsmedizin: Einleitung",
+        "revid": 655465,
+        "chars": 2965
+      },
+      {
+        "title": "Rechtsmedizin: Thanatologie",
+        "revid": 655485,
+        "chars": 2134
+      },
+      {
+        "title": "Rechtsmedizin: Äußere Leichenschau",
+        "revid": 655399,
+        "chars": 1649
+      },
+      {
+        "title": "Rechtsmedizin: Forensische Toxikologie",
+        "revid": 655424,
+        "chars": 1601
+      },
+      {
+        "title": "Rechtsmedizin: Identifizierung",
+        "revid": 655407,
+        "chars": 1715
+      }
+    ]
+  },
+  "de-med-schilddruese": {
+    "wikibook": "Schilddrüse",
+    "source": "https://de.wikibooks.org/wiki/Schilddr%C3%BCse",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 184,
+    "bytes": 3055513,
+    "chars": 406312,
+    "chapters": [
+      {
+        "title": "Schilddrüse: Vorwort",
+        "revid": 470050,
+        "chars": 713
+      },
+      {
+        "title": "Schilddrüse: Mitarbeit",
+        "revid": 820090,
+        "chars": 1525
+      },
+      {
+        "title": "Schilddrüse: Einleitung",
+        "revid": 782347,
+        "chars": 3587
+      },
+      {
+        "title": "Schilddrüse: Allgemeines",
+        "revid": 391662,
+        "chars": 586
+      },
+      {
+        "title": "Schilddrüse: Fragen",
+        "revid": 848013,
+        "chars": 26348
+      },
+      {
+        "title": "Schilddrüse: Aktuelles",
+        "revid": 830390,
+        "chars": 2796
+      },
+      {
+        "title": "Schilddrüse: Abk",
+        "revid": 470056,
+        "chars": 2156
+      },
+      {
+        "title": "Schilddrüse: Anatomie",
+        "revid": 1052769,
+        "chars": 2277
+      },
+      {
+        "title": "Schilddrüse: Iod",
+        "revid": 944054,
+        "chars": 19332
+      },
+      {
+        "title": "Schilddrüse: Hormone",
+        "revid": 848046,
+        "chars": 2691
+      },
+      {
+        "title": "Schilddrüse: Biochemie",
+        "revid": 1044548,
+        "chars": 31609
+      },
+      {
+        "title": "Schilddrüse: Entwicklung",
+        "revid": 760080,
+        "chars": 8002
+      },
+      {
+        "title": "Schilddrüse: Symptome",
+        "revid": 484413,
+        "chars": 2483
+      },
+      {
+        "title": "Schilddrüse: Untersuchung",
+        "revid": 854069,
+        "chars": 16362
+      },
+      {
+        "title": "Schilddrüse: Labor",
+        "revid": 856424,
+        "chars": 15598
+      },
+      {
+        "title": "Schilddrüse: Epidemiologie",
+        "revid": 744536,
+        "chars": 7554
+      },
+      {
+        "title": "Schilddrüse: ICD",
+        "revid": 470066,
+        "chars": 9347
+      },
+      {
+        "title": "Schilddrüse: Krankheit",
+        "revid": 820795,
+        "chars": 95534
+      },
+      {
+        "title": "Schilddrüse: Therapie",
+        "revid": 1012940,
+        "chars": 78205
+      },
+      {
+        "title": "Schilddrüse: Fall",
+        "revid": 470069,
+        "chars": 2317
+      },
+      {
+        "title": "Schilddrüse: Herz",
+        "revid": 470070,
+        "chars": 5781
+      },
+      {
+        "title": "Schilddrüse: Sex",
+        "revid": 724566,
+        "chars": 926
+      },
+      {
+        "title": "Schilddrüse: KM",
+        "revid": 670264,
+        "chars": 1826
+      },
+      {
+        "title": "Schilddrüse: Amiodaron",
+        "revid": 966956,
+        "chars": 9891
+      },
+      {
+        "title": "Schilddrüse: Lithium",
+        "revid": 470074,
+        "chars": 3094
+      },
+      {
+        "title": "Schilddrüse: Interferon",
+        "revid": 470075,
+        "chars": 503
+      },
+      {
+        "title": "Schilddrüse: Umwelt",
+        "revid": 470076,
+        "chars": 1660
+      },
+      {
+        "title": "Schilddrüse: Experten",
+        "revid": 1007216,
+        "chars": 15114
+      },
+      {
+        "title": "Schilddrüse: Verein",
+        "revid": 666918,
+        "chars": 681
+      },
+      {
+        "title": "Schilddrüse: Geschichte",
+        "revid": 891200,
+        "chars": 19725
+      },
+      {
+        "title": "Schilddrüse: Liste",
+        "revid": 470081,
+        "chars": 4067
+      },
+      {
+        "title": "Schilddrüse: Lernen",
+        "revid": 874997,
+        "chars": 10668
+      },
+      {
+        "title": "Schilddrüse: Links",
+        "revid": 662524,
+        "chars": 3354
+      }
+    ]
+  },
+  "de-med-sonographie": {
+    "wikibook": "Sonographie",
+    "source": "https://de.wikibooks.org/wiki/Sonographie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 145,
+    "bytes": 2216622,
+    "chars": 270738,
+    "chapters": [
+      {
+        "title": "Sonographie: Mitarbeit",
+        "revid": 874123,
+        "chars": 1835
+      },
+      {
+        "title": "Sonographie: Vorwort",
+        "revid": 667651,
+        "chars": 545
+      },
+      {
+        "title": "Sonographie: Einleitung",
+        "revid": 392810,
+        "chars": 324
+      },
+      {
+        "title": "Sonographie: Fragen",
+        "revid": 874126,
+        "chars": 7471
+      },
+      {
+        "title": "Sonographie: Schilddrüse",
+        "revid": 1052768,
+        "chars": 15151
+      },
+      {
+        "title": "Sonographie: Carotis",
+        "revid": 900212,
+        "chars": 10983
+      },
+      {
+        "title": "Sonographie: Herz",
+        "revid": 943786,
+        "chars": 99134
+      },
+      {
+        "title": "Sonographie: Pleura",
+        "revid": 812454,
+        "chars": 7187
+      },
+      {
+        "title": "Sonographie: Bauch",
+        "revid": 999953,
+        "chars": 47992
+      },
+      {
+        "title": "Sonographie: Darm",
+        "revid": 873863,
+        "chars": 17042
+      },
+      {
+        "title": "Sonographie: Niere",
+        "revid": 715698,
+        "chars": 5247
+      },
+      {
+        "title": "Sonographie: Venen",
+        "revid": 892650,
+        "chars": 11331
+      },
+      {
+        "title": "Sonographie: Arterien",
+        "revid": 822744,
+        "chars": 3894
+      },
+      {
+        "title": "Sonographie: Bewegungsapparat",
+        "revid": 1039169,
+        "chars": 2310
+      },
+      {
+        "title": "Sonographie: Nerven",
+        "revid": 520700,
+        "chars": 1100
+      },
+      {
+        "title": "Sonographie: ZVK",
+        "revid": 862034,
+        "chars": 4920
+      },
+      {
+        "title": "Sonographie: Drainage",
+        "revid": 201722,
+        "chars": 1320
+      },
+      {
+        "title": "Sonographie: Therapie",
+        "revid": 644872,
+        "chars": 1102
+      },
+      {
+        "title": "Sonographie: Abrechnung",
+        "revid": 959367,
+        "chars": 18294
+      },
+      {
+        "title": "Sonographie: Kauf",
+        "revid": 828271,
+        "chars": 1702
+      },
+      {
+        "title": "Sonographie: Zubehör",
+        "revid": 572085,
+        "chars": 1366
+      },
+      {
+        "title": "Sonographie: Geschichte",
+        "revid": 619378,
+        "chars": 242
+      },
+      {
+        "title": "Sonographie: Befundung",
+        "revid": 683822,
+        "chars": 1279
+      },
+      {
+        "title": "Sonographie: Lernen",
+        "revid": 712792,
+        "chars": 3478
+      },
+      {
+        "title": "Sonographie: Pflege",
+        "revid": 667650,
+        "chars": 928
+      },
+      {
+        "title": "Sonographie: Vision",
+        "revid": 712793,
+        "chars": 1536
+      },
+      {
+        "title": "Sonographie: Links",
+        "revid": 943782,
+        "chars": 3025
+      }
+    ]
+  },
+  "de-med-topographische-anatomie": {
+    "wikibook": "Topographische Anatomie",
+    "source": "https://de.wikibooks.org/wiki/Topographische_Anatomie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 301,
+    "bytes": 4809954,
+    "chars": 877667,
+    "chapters": [
+      {
+        "title": "Topographische Anatomie: Anatomische Propädeutik",
+        "revid": 329771,
+        "chars": 228
+      },
+      {
+        "title": "Topographische Anatomie: Anatomische Propädeutik: Evolution",
+        "revid": 336303,
+        "chars": 1697
+      },
+      {
+        "title": "Topographische Anatomie: Anatomische Propädeutik: Grundlagen der Embryologie",
+        "revid": 1081528,
+        "chars": 29968
+      },
+      {
+        "title": "Topographische Anatomie: Anatomische Propädeutik: Grundlagen der Biologie",
+        "revid": 766160,
+        "chars": 19963
+      },
+      {
+        "title": "Topographische Anatomie: Anatomische Propädeutik: Grundlagen der Histologie",
+        "revid": 329776,
+        "chars": 138
+      },
+      {
+        "title": "Topographische Anatomie: Anatomische Propädeutik: Skelettsystem",
+        "revid": 637927,
+        "chars": 6297
+      },
+      {
+        "title": "Topographische Anatomie: Obere Extremität: Schulter",
+        "revid": 700009,
+        "chars": 16149
+      },
+      {
+        "title": "Topographische Anatomie: Obere Extremität: Oberarm",
+        "revid": 859341,
+        "chars": 31123
+      },
+      {
+        "title": "Topographische Anatomie: Obere Extremität: Unterarm",
+        "revid": 619711,
+        "chars": 27551
+      },
+      {
+        "title": "Topographische Anatomie: Obere Extremität: Hand",
+        "revid": 796068,
+        "chars": 21818
+      },
+      {
+        "title": "Topographische Anatomie: Untere Extremität: Gesäßregion",
+        "revid": 956648,
+        "chars": 11671
+      },
+      {
+        "title": "Topographische Anatomie: Untere Extremität: Oberschenkel",
+        "revid": 857391,
+        "chars": 13862
+      },
+      {
+        "title": "Topographische Anatomie: Untere Extremität: Knie",
+        "revid": 691739,
+        "chars": 8588
+      },
+      {
+        "title": "Topographische Anatomie: Untere Extremität: Unterschenkel",
+        "revid": 1008499,
+        "chars": 8165
+      },
+      {
+        "title": "Topographische Anatomie: Untere Extremität: Fuß",
+        "revid": 958419,
+        "chars": 17231
+      },
+      {
+        "title": "Topographische Anatomie: Nacken und Hinterwand: Oberfläche",
+        "revid": 591247,
+        "chars": 13537
+      },
+      {
+        "title": "Topographische Anatomie: Nacken und Hinterwand: Wirbelsäule",
+        "revid": 957562,
+        "chars": 23486
+      },
+      {
+        "title": "Topographische Anatomie: Hals",
+        "revid": 329700,
+        "chars": 130
+      },
+      {
+        "title": "Topographische Anatomie: Hals: Allgemeines",
+        "revid": 365440,
+        "chars": 863
+      },
+      {
+        "title": "Topographische Anatomie: Hals: Kehlkopf",
+        "revid": 915753,
+        "chars": 17488
+      },
+      {
+        "title": "Topographische Anatomie: Hals: Weitere Regionen",
+        "revid": 776660,
+        "chars": 4236
+      },
+      {
+        "title": "Topographische Anatomie: Hals: Obere Regionen",
+        "revid": 830400,
+        "chars": 4592
+      },
+      {
+        "title": "Topographische Anatomie: Hals: Seitliche Regionen",
+        "revid": 952862,
+        "chars": 9364
+      },
+      {
+        "title": "Topographische Anatomie: Vorderwand: Thorax",
+        "revid": 959223,
+        "chars": 14113
+      },
+      {
+        "title": "Topographische Anatomie: Vorderwand: Abdomen",
+        "revid": 1053233,
+        "chars": 16309
+      },
+      {
+        "title": "Topographische Anatomie: Thorax",
+        "revid": 329745,
+        "chars": 1184
+      },
+      {
+        "title": "Topographische Anatomie: Thorax: Pleurahöhle",
+        "revid": 655252,
+        "chars": 17169
+      },
+      {
+        "title": "Topographische Anatomie: Thorax: Mediastinum superius",
+        "revid": 371655,
+        "chars": 6031
+      },
+      {
+        "title": "Topographische Anatomie: Thorax: Mediastinum anterius",
+        "revid": 329738,
+        "chars": 376
+      },
+      {
+        "title": "Topographische Anatomie: Thorax: Mediastinum medium",
+        "revid": 1038709,
+        "chars": 19412
+      },
+      {
+        "title": "Topographische Anatomie: Thorax: Mediastinum posterius",
+        "revid": 329740,
+        "chars": 8282
+      },
+      {
+        "title": "Topographische Anatomie: Thorax: Zwerchfell",
+        "revid": 725245,
+        "chars": 4517
+      },
+      {
+        "title": "Topographische Anatomie: Thorax: Zusammenfassung",
+        "revid": 329743,
+        "chars": 2232
+      },
+      {
+        "title": "Topographische Anatomie: Peritonealhöhle",
+        "revid": 460628,
+        "chars": 166
+      },
+      {
+        "title": "Topographische Anatomie: Peritonealhöhle: Peritoneum",
+        "revid": 564200,
+        "chars": 11325
+      },
+      {
+        "title": "Topographische Anatomie: Peritonealhöhle: Allgemeines",
+        "revid": 329728,
+        "chars": 3555
+      },
+      {
+        "title": "Topographische Anatomie: Peritonealhöhle: Magen",
+        "revid": 783274,
+        "chars": 6244
+      },
+      {
+        "title": "Topographische Anatomie: Peritonealhöhle: Duodenum",
+        "revid": 329729,
+        "chars": 5700
+      },
+      {
+        "title": "Topographische Anatomie: Peritonealhöhle: Pankreas",
+        "revid": 1094918,
+        "chars": 26274
+      },
+      {
+        "title": "Topographische Anatomie: Peritonealhöhle: Milz",
+        "revid": 688844,
+        "chars": 5399
+      },
+      {
+        "title": "Topographische Anatomie: Peritonealhöhle: Leber und Gallenblase",
+        "revid": 1004304,
+        "chars": 11077
+      },
+      {
+        "title": "Topographische Anatomie: Peritonealhöhle: Unterbauch (\"Darmbauch\")",
+        "revid": 835125,
+        "chars": 8589
+      },
+      {
+        "title": "Topographische Anatomie: Peritonealhöhle: Zusammenfassung",
+        "revid": 329736,
+        "chars": 2507
+      },
+      {
+        "title": "Topographische Anatomie: Retrositus",
+        "revid": 329758,
+        "chars": 138
+      },
+      {
+        "title": "Topographische Anatomie: Retrositus: Retroperitonealraum",
+        "revid": 1046925,
+        "chars": 14307
+      },
+      {
+        "title": "Topographische Anatomie: Retrositus: Becken: Allgemeines",
+        "revid": 329764,
+        "chars": 786
+      },
+      {
+        "title": "Topographische Anatomie: Retrositus: Becken: Äußeres Genitale",
+        "revid": 715700,
+        "chars": 10490
+      },
+      {
+        "title": "Topographische Anatomie: Retrositus: Becken: Beckenboden",
+        "revid": 863264,
+        "chars": 10483
+      },
+      {
+        "title": "Topographische Anatomie: Retrositus: Becken: Wände",
+        "revid": 329761,
+        "chars": 2017
+      },
+      {
+        "title": "Topographische Anatomie: Retrositus: Becken: Eingeweide",
+        "revid": 742404,
+        "chars": 23571
+      },
+      {
+        "title": "Topographische Anatomie: Kopf",
+        "revid": 329718,
+        "chars": 442
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Allgemeines",
+        "revid": 329702,
+        "chars": 1107
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Schädeldecken",
+        "revid": 525381,
+        "chars": 16680
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Allgemeines zu den Hirnnerven",
+        "revid": 329703,
+        "chars": 3939
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Olfactorius, Opticus und Vestibulocochlearis",
+        "revid": 329712,
+        "chars": 1161
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Oculomotorius, Trochlearis und Abducens",
+        "revid": 329710,
+        "chars": 1493
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Trigeminus",
+        "revid": 956256,
+        "chars": 7625
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Facialis",
+        "revid": 903341,
+        "chars": 6596
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Glossopharyngeus",
+        "revid": 802180,
+        "chars": 3338
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Vagus",
+        "revid": 329716,
+        "chars": 2914
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Accessorius und Hypoglossus",
+        "revid": 837291,
+        "chars": 2092
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Schädelbasis",
+        "revid": 420322,
+        "chars": 5658
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Gesicht",
+        "revid": 880749,
+        "chars": 7915
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Mundregion",
+        "revid": 957903,
+        "chars": 19754
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Nasenregion",
+        "revid": 574113,
+        "chars": 10408
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Augenregion",
+        "revid": 837554,
+        "chars": 11555
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Ohr",
+        "revid": 561454,
+        "chars": 10919
+      },
+      {
+        "title": "Topographische Anatomie: Kopf: Weitere seitliche Regionen",
+        "revid": 791664,
+        "chars": 15724
+      },
+      {
+        "title": "Topographische Anatomie: Neuroanatomie",
+        "revid": 334137,
+        "chars": 215
+      },
+      {
+        "title": "Topographische Anatomie: Neuroanatomie: Endhirn",
+        "revid": 552754,
+        "chars": 33803
+      },
+      {
+        "title": "Topographische Anatomie: Neuroanatomie: Zwischenhirn",
+        "revid": 978549,
+        "chars": 30959
+      },
+      {
+        "title": "Topographische Anatomie: Neuroanatomie: Mittelhirn",
+        "revid": 383372,
+        "chars": 13363
+      },
+      {
+        "title": "Topographische Anatomie: Neuroanatomie: Kleinhirn",
+        "revid": 766169,
+        "chars": 19186
+      },
+      {
+        "title": "Topographische Anatomie: Neuroanatomie: Hirnstamm",
+        "revid": 772581,
+        "chars": 39125
+      },
+      {
+        "title": "Topographische Anatomie: Neuroanatomie: Rückenmark",
+        "revid": 766171,
+        "chars": 32445
+      },
+      {
+        "title": "Topographische Anatomie: Neuroanatomie: Blutversorgung",
+        "revid": 819867,
+        "chars": 14556
+      },
+      {
+        "title": "Topographische Anatomie: Neuroanatomie: Funktionelle Systeme",
+        "revid": 799223,
+        "chars": 40604
+      },
+      {
+        "title": "Topographische Anatomie: Gehirn",
+        "revid": 732440,
+        "chars": 200
+      },
+      {
+        "title": "Topographische Anatomie: Kopf und Sinnesorgane",
+        "revid": 880748,
+        "chars": 252
+      },
+      {
+        "title": "Topographische Anatomie: Hintere Rumpfwand",
+        "revid": 548757,
+        "chars": 269
+      },
+      {
+        "title": "Topographische Anatomie: Vordere Rumpfwand",
+        "revid": 1055085,
+        "chars": 335
+      },
+      {
+        "title": "Topographische Anatomie: Situs",
+        "revid": 1038708,
+        "chars": 223
+      },
+      {
+        "title": "Topographische Anatomie: Retrositus und Genitale",
+        "revid": 1046924,
+        "chars": 215
+      },
+      {
+        "title": "Topographische Anatomie: Embryologie",
+        "revid": 548753,
+        "chars": 2036
+      },
+      {
+        "title": "Topographische Anatomie: Lymphatisches System",
+        "revid": 548752,
+        "chars": 163
+      }
+    ]
+  },
+  "de-med-wikijunior-medizin": {
+    "wikibook": "Wikijunior Medizin",
+    "source": "https://de.wikibooks.org/wiki/Wikijunior_Medizin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fetched": "2026-12-16",
+    "pages": 157,
+    "bytes": 891949,
+    "chars": 188247,
+    "chapters": [
+      {
+        "title": "Wikijunior Medizin/ Ader",
+        "revid": 610290,
+        "chars": 3028
+      },
+      {
+        "title": "Wikijunior Medizin/ AIDS",
+        "revid": 877011,
+        "chars": 2606
+      },
+      {
+        "title": "Wikijunior Medizin/ Akkommodation",
+        "revid": 610292,
+        "chars": 2581
+      },
+      {
+        "title": "Wikijunior Medizin/ Akne",
+        "revid": 715823,
+        "chars": 1398
+      },
+      {
+        "title": "Wikijunior Medizin/ Alterssichtigkeit",
+        "revid": 610294,
+        "chars": 1631
+      },
+      {
+        "title": "Wikijunior Medizin/ Amblyopie",
+        "revid": 610295,
+        "chars": 2336
+      },
+      {
+        "title": "Wikijunior Medizin/ Arzneimittel",
+        "revid": 630621,
+        "chars": 1146
+      },
+      {
+        "title": "Wikijunior Medizin/ Auge",
+        "revid": 610297,
+        "chars": 2762
+      },
+      {
+        "title": "Wikijunior Medizin/ Augenmuskeln",
+        "revid": 695283,
+        "chars": 3450
+      },
+      {
+        "title": "Wikijunior Medizin/ Augenzittern",
+        "revid": 610299,
+        "chars": 1670
+      },
+      {
+        "title": "Wikijunior Medizin/ Bakterien",
+        "revid": 610301,
+        "chars": 2923
+      },
+      {
+        "title": "Wikijunior Medizin/ Bauchspeicheldrüse",
+        "revid": 830416,
+        "chars": 977
+      },
+      {
+        "title": "Wikijunior Medizin/ Blut",
+        "revid": 610304,
+        "chars": 1428
+      },
+      {
+        "title": "Wikijunior Medizin/ Blutkreislauf",
+        "revid": 610306,
+        "chars": 2802
+      },
+      {
+        "title": "Wikijunior Medizin/ Body-Mass-Index",
+        "revid": 610307,
+        "chars": 1749
+      },
+      {
+        "title": "Wikijunior Medizin/ Brille",
+        "revid": 610308,
+        "chars": 2271
+      },
+      {
+        "title": "Wikijunior Medizin/ Cortison",
+        "revid": 610309,
+        "chars": 1048
+      },
+      {
+        "title": "Wikijunior Medizin/ Darm",
+        "revid": 725610,
+        "chars": 1504
+      },
+      {
+        "title": "Wikijunior Medizin/ Depression",
+        "revid": 695692,
+        "chars": 1793
+      },
+      {
+        "title": "Wikijunior Medizin/ Desoxyribonukleinsäure",
+        "revid": 610313,
+        "chars": 2071
+      },
+      {
+        "title": "Wikijunior Medizin/ Diabetes mellitus",
+        "revid": 610314,
+        "chars": 2870
+      },
+      {
+        "title": "Wikijunior Medizin/ Eierstock",
+        "revid": 610316,
+        "chars": 1043
+      },
+      {
+        "title": "Wikijunior Medizin/ Endokrine Orbitopathie",
+        "revid": 614240,
+        "chars": 1102
+      },
+      {
+        "title": "Wikijunior Medizin/ Epilepsie",
+        "revid": 610318,
+        "chars": 1474
+      },
+      {
+        "title": "Wikijunior Medizin/ Erkältung",
+        "revid": 823944,
+        "chars": 3175
+      },
+      {
+        "title": "Wikijunior Medizin/ Fettsucht",
+        "revid": 610320,
+        "chars": 2064
+      },
+      {
+        "title": "Wikijunior Medizin/ Fieber",
+        "revid": 830468,
+        "chars": 1321
+      },
+      {
+        "title": "Wikijunior Medizin/ Gebärmutter",
+        "revid": 948881,
+        "chars": 1587
+      },
+      {
+        "title": "Wikijunior Medizin/ Gehirn",
+        "revid": 610325,
+        "chars": 2621
+      },
+      {
+        "title": "Wikijunior Medizin/ Gesichtsfeld",
+        "revid": 610326,
+        "chars": 2769
+      },
+      {
+        "title": "Wikijunior Medizin/ Grauer Star",
+        "revid": 614241,
+        "chars": 2255
+      },
+      {
+        "title": "Wikijunior Medizin/ Harnblase",
+        "revid": 614562,
+        "chars": 1199
+      },
+      {
+        "title": "Wikijunior Medizin/ Hasenauge",
+        "revid": 610329,
+        "chars": 1248
+      },
+      {
+        "title": "Wikijunior Medizin/ Herpes simplex",
+        "revid": 610330,
+        "chars": 1128
+      },
+      {
+        "title": "Wikijunior Medizin/ Herz",
+        "revid": 612146,
+        "chars": 2396
+      },
+      {
+        "title": "Wikijunior Medizin/ Herz2",
+        "revid": 610332,
+        "chars": 2204
+      },
+      {
+        "title": "Wikijunior Medizin/ Hormon",
+        "revid": 610334,
+        "chars": 1970
+      },
+      {
+        "title": "Wikijunior Medizin/ Hornhaut",
+        "revid": 610335,
+        "chars": 2437
+      },
+      {
+        "title": "Wikijunior Medizin/ Impfung",
+        "revid": 610336,
+        "chars": 2342
+      },
+      {
+        "title": "Wikijunior Medizin/ Infektion",
+        "revid": 610337,
+        "chars": 2371
+      },
+      {
+        "title": "Wikijunior Medizin/ Insulin",
+        "revid": 1067475,
+        "chars": 1102
+      },
+      {
+        "title": "Wikijunior Medizin/ Iris",
+        "revid": 610339,
+        "chars": 1384
+      },
+      {
+        "title": "Wikijunior Medizin/ Jetlag",
+        "revid": 610340,
+        "chars": 1858
+      },
+      {
+        "title": "Wikijunior Medizin/ Krankheit",
+        "revid": 833915,
+        "chars": 1723
+      },
+      {
+        "title": "Wikijunior Medizin/ Krebs",
+        "revid": 610342,
+        "chars": 2872
+      },
+      {
+        "title": "Wikijunior Medizin/ Krebs (Medizin)2",
+        "revid": 610343,
+        "chars": 2399
+      },
+      {
+        "title": "Wikijunior Medizin/ Kurzsichtigkeit",
+        "revid": 1010909,
+        "chars": 1730
+      },
+      {
+        "title": "Wikijunior Medizin/ Lang-Stereotest",
+        "revid": 610345,
+        "chars": 2016
+      },
+      {
+        "title": "Wikijunior Medizin/ Läuse",
+        "revid": 610346,
+        "chars": 939
+      },
+      {
+        "title": "Wikijunior Medizin/ Leber",
+        "revid": 610347,
+        "chars": 1529
+      },
+      {
+        "title": "Wikijunior Medizin/ Leberentzündung",
+        "revid": 610348,
+        "chars": 2394
+      },
+      {
+        "title": "Wikijunior Medizin/ Lunge",
+        "revid": 809593,
+        "chars": 835
+      },
+      {
+        "title": "Wikijunior Medizin/ Lungenentzündung",
+        "revid": 874221,
+        "chars": 1018
+      },
+      {
+        "title": "Wikijunior Medizin/ Magen",
+        "revid": 610546,
+        "chars": 625
+      },
+      {
+        "title": "Wikijunior Medizin/ Malaria",
+        "revid": 610547,
+        "chars": 2055
+      },
+      {
+        "title": "Wikijunior Medizin/ Marcus-Gunn-Syndrom",
+        "revid": 610548,
+        "chars": 1799
+      },
+      {
+        "title": "Wikijunior Medizin/ Masern",
+        "revid": 610550,
+        "chars": 1189
+      },
+      {
+        "title": "Wikijunior Medizin/ Medizin",
+        "revid": 610551,
+        "chars": 2840
+      },
+      {
+        "title": "Wikijunior Medizin/ Multiple Sklerose",
+        "revid": 610552,
+        "chars": 1501
+      },
+      {
+        "title": "Wikijunior Medizin/ Ziegenpeter",
+        "revid": 614237,
+        "chars": 1362
+      },
+      {
+        "title": "Wikijunior Medizin/ Muskel",
+        "revid": 610553,
+        "chars": 1172
+      },
+      {
+        "title": "Wikijunior Medizin/ Myokardinfarkt",
+        "revid": 610554,
+        "chars": 1138
+      },
+      {
+        "title": "Wikijunior Medizin/ Narkose",
+        "revid": 610730,
+        "chars": 1894
+      },
+      {
+        "title": "Wikijunior Medizin/ Nase",
+        "revid": 610731,
+        "chars": 876
+      },
+      {
+        "title": "Wikijunior Medizin/ Nerv",
+        "revid": 610732,
+        "chars": 613
+      },
+      {
+        "title": "Wikijunior Medizin/ Netzhaut",
+        "revid": 610733,
+        "chars": 3708
+      },
+      {
+        "title": "Wikijunior Medizin/ Niere",
+        "revid": 614242,
+        "chars": 1729
+      },
+      {
+        "title": "Wikijunior Medizin/ Norovirus",
+        "revid": 610735,
+        "chars": 1057
+      },
+      {
+        "title": "Wikijunior Medizin/ Ohr",
+        "revid": 916039,
+        "chars": 2015
+      },
+      {
+        "title": "Wikijunior Medizin/ Orbitabodenfraktur",
+        "revid": 610737,
+        "chars": 1439
+      },
+      {
+        "title": "Wikijunior Medizin/ Parkinson-Krankheit",
+        "revid": 610738,
+        "chars": 1327
+      },
+      {
+        "title": "Wikijunior Medizin/ Penis",
+        "revid": 610739,
+        "chars": 820
+      },
+      {
+        "title": "Wikijunior Medizin/ Pfeiffer-Drüsenfieber",
+        "revid": 610740,
+        "chars": 1460
+      },
+      {
+        "title": "Wikijunior Medizin/ Prismenbrille",
+        "revid": 610741,
+        "chars": 1358
+      },
+      {
+        "title": "Wikijunior Medizin/ Pubertät",
+        "revid": 610742,
+        "chars": 1941
+      },
+      {
+        "title": "Wikijunior Medizin/ Pupille",
+        "revid": 613192,
+        "chars": 3040
+      },
+      {
+        "title": "Wikijunior Medizin/ Reflex",
+        "revid": 610744,
+        "chars": 1255
+      },
+      {
+        "title": "Wikijunior Medizin/ Regelblutung",
+        "revid": 948877,
+        "chars": 1994
+      },
+      {
+        "title": "Wikijunior Medizin/ Rückenmark",
+        "revid": 610748,
+        "chars": 1547
+      },
+      {
+        "title": "Wikijunior Medizin/ Schielen",
+        "revid": 612141,
+        "chars": 2144
+      },
+      {
+        "title": "Wikijunior Medizin/ Schieloperation",
+        "revid": 610750,
+        "chars": 3284
+      },
+      {
+        "title": "Wikijunior Medizin/ Schilddrüse",
+        "revid": 614243,
+        "chars": 1355
+      },
+      {
+        "title": "Wikijunior Medizin/ Schlaf",
+        "revid": 649751,
+        "chars": 1633
+      },
+      {
+        "title": "Wikijunior Medizin/ Schlaganfall",
+        "revid": 610753,
+        "chars": 1806
+      },
+      {
+        "title": "Wikijunior Medizin/ Schock",
+        "revid": 610754,
+        "chars": 1475
+      },
+      {
+        "title": "Wikijunior Medizin/ Schwangerschaft",
+        "revid": 610755,
+        "chars": 1408
+      },
+      {
+        "title": "Wikijunior Medizin/ Sehschule",
+        "revid": 610756,
+        "chars": 1040
+      },
+      {
+        "title": "Wikijunior Medizin/ Sehschärfe",
+        "revid": 610757,
+        "chars": 3478
+      },
+      {
+        "title": "Wikijunior Medizin/ Sehstörung",
+        "revid": 610758,
+        "chars": 1801
+      },
+      {
+        "title": "Wikijunior Medizin/ Sehzeichen",
+        "revid": 613209,
+        "chars": 2250
+      },
+      {
+        "title": "Wikijunior Medizin/ Selenmangel",
+        "revid": 610760,
+        "chars": 1754
+      },
+      {
+        "title": "Wikijunior Medizin/ Stechmücken",
+        "revid": 614244,
+        "chars": 2661
+      },
+      {
+        "title": "Wikijunior Medizin/ Therapie",
+        "revid": 614229,
+        "chars": 2574
+      },
+      {
+        "title": "Wikijunior Medizin/ Tierarzneimittel",
+        "revid": 614230,
+        "chars": 924
+      },
+      {
+        "title": "Wikijunior Medizin/ Tuberkulose",
+        "revid": 620995,
+        "chars": 1388
+      },
+      {
+        "title": "Wikijunior Medizin/ Urin",
+        "revid": 796146,
+        "chars": 1757
+      },
+      {
+        "title": "Wikijunior Medizin/ Vagina",
+        "revid": 614233,
+        "chars": 674
+      },
+      {
+        "title": "Wikijunior Medizin/ Verdauung",
+        "revid": 864215,
+        "chars": 957
+      },
+      {
+        "title": "Wikijunior Medizin/ Virus",
+        "revid": 614235,
+        "chars": 1930
+      },
+      {
+        "title": "Wikijunior Medizin/ Weitsichtigkeit",
+        "revid": 614236,
+        "chars": 2274
+      },
+      {
+        "title": "Wikijunior Medizin/ Windpocken",
+        "revid": 612144,
+        "chars": 1521
+      },
+      {
+        "title": "Wikijunior Medizin/ Zelle",
+        "revid": 612143,
+        "chars": 2626
+      },
+      {
+        "title": "Wikijunior Medizin/ Grüner Star",
+        "revid": 679979,
+        "chars": 1230
+      }
+    ]
+  }
+}
