@@ -351,8 +351,8 @@ function SpecGrid() {
       />
       <Spec
         icon={<MessageSquareQuote />}
-        title="Explains in Jordanian Arabic"
-        text="Short spoken explanations with the foreign word set apart, so you can tap it and keep it as a flashcard."
+        title="Explains in Jordanian Arabic or English"
+        text="Short spoken explanations in the language you pick, with the foreign word set apart, so you can tap it and keep it as a flashcard."
       />
       <Measured />
     </ul>
