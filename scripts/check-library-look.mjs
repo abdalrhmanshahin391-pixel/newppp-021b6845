@@ -138,7 +138,7 @@ export const supabase={from:query,rpc,auth,storage,channel,removeChannel:()=>{}}
 
 const FIXTURES = {
   "@tanstack/react-start": "export const useServerFn=f=>f;",
-  "react-i18next": `export function useTranslation(){const lang=new URLSearchParams(location.search).get('lang')||'en';return {i18n:{language:lang,changeLanguage(){}},t:k=>k}}`,
+  "react-i18next": `export function useTranslation(){const lang=new URLSearchParams(location.search).get('ui')||'en';return {i18n:{language:lang,changeLanguage(){}},t:k=>k}}`,
   useAuth:
     "export function useAuth(){return {user:null,profile:null,loading:false,isAdmin:false}}\nexport async function refreshAuthProfile(){}",
   "legacy-client": FAKE_SUPABASE,
@@ -262,7 +262,7 @@ const server = createServer(async (req, res) => {
     }
   }
   res.setHeader("Content-Type", "text/html; charset=utf-8");
-  const lang = url.searchParams.get("lang") === "ar" ? "ar" : "en";
+  const lang = url.searchParams.get("ui") === "ar" ? "ar" : "en";
   res.end(
     `<!doctype html><html lang="${lang}" dir="${lang === "ar" ? "rtl" : "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"></head><body style="margin:0"><div id="app"></div><script src="/client.js"></script></body></html>`,
   );
@@ -272,7 +272,7 @@ await new Promise((done) =>
 );
 const origin = "http://127.0.0.1:" + server.address().port;
 if (process.argv.includes("--serve")) {
-  console.log("Offline library preview: " + origin + "/books  (?lang=ar for Arabic)");
+  console.log("Offline library preview: " + origin + "/books  (?ui=ar for Arabic)");
   await new Promise(() => {});
 }
 
@@ -295,7 +295,7 @@ try {
       page.on("request", (r) => {
         if (!r.url().startsWith(origin) && !r.url().startsWith("data:")) remote.push(r.url());
       });
-      await page.goto(`${origin}/books?lang=${lang}`);
+      await page.goto(`${origin}/books?ui=${lang}`);
       await page.locator("h1").first().waitFor();
       const logs = [];
       page.on("console", (m) => logs.push(`${m.type()}: ${m.text()}`));
