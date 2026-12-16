@@ -111,7 +111,12 @@ test("every book has its PDF in the site, opened as it is", () => {
     assert.ok(existsSync(file), `${b.slug}: ${path} exists`);
     const bytes = readFileSync(file);
     assert.equal(bytes.subarray(0, 5).toString(), "%PDF-", b.slug);
-    assert.ok(bytes.includes("CC BY-SA 4.0"), `${b.slug}: the PDF carries its licence`);
+    // the licence sits in the PDF's document details; PDF strings may write "-" and "." as
+    // octal escapes (\055, \056), so either spelling counts
+    assert.ok(
+      bytes.includes("CC BY-SA 4.0") || bytes.includes("CC BY\\055SA 4\\0560"),
+      `${b.slug}: the PDF carries its licence`,
+    );
     const size = statSync(file).size;
     assert.ok(size > 20_000 && size < 8 * 1024 * 1024, `${b.slug}: ${size} bytes`);
     total += size;

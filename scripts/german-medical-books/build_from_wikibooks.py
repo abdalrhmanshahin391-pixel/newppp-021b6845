@@ -381,6 +381,23 @@ def merge():
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def set_info(pdf, book_title, today):
+    """Title, authors, source and licence in the PDF's own document details."""
+    from pypdf import PdfReader, PdfWriter
+
+    writer = PdfWriter(clone_from=PdfReader(str(pdf)))
+    url = WIKI + urllib.parse.quote(book_title.replace(" ", "_"))
+    writer.add_metadata({
+        "/Title": book_title,
+        "/Author": "Wikibooks-Autorinnen und -Autoren",
+        "/Subject": f"Aus Wikibooks ({url}), abgerufen am {today}. "
+                    "Lizenz: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+        "/Keywords": "Medizin; Deutsch; Wikibooks; CC BY-SA 4.0",
+    })
+    with open(pdf, "wb") as fh:
+        writer.write(fh)
+
+
 def main(only, shard=None):
     from playwright.sync_api import sync_playwright
     from pypdf import PdfReader
@@ -435,6 +452,7 @@ def main(only, shard=None):
                      display_header_footer=True, header_template="<span></span>",
                      footer_template=FOOTER, prefer_css_page_size=True,
                      outline=True, tagged=False)
+            set_info(pdf, book_title, today)
             n_pages = len(PdfReader(str(pdf)).pages)
             entry["pages"] = n_pages
             chars = sum(c["chars"] for c in chapters)
