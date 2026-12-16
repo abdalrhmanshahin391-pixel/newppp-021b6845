@@ -2781,23 +2781,6 @@
       }
     ]
   },
-  "de-med-intensivmedizin": {
-    "wikibook": "Intensivmedizin",
-    "source": "https://de.wikibooks.org/wiki/Intensivmedizin",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "fetched": "2026-12-16",
-    "pages": 6,
-    "bytes": 63832,
-    "chars": 615,
-    "chapters": [
-      {
-        "title": "Intensivmedizin/ Sepsis",
-        "revid": 828123,
-        "chars": 615
-      }
-    ]
-  },
   "de-med-klinische-humangenetik": {
     "wikibook": "Klinische Humangenetik",
     "source": "https://de.wikibooks.org/wiki/Klinische_Humangenetik",
@@ -3553,53 +3536,6 @@
         "title": "Medizinische Mikrobiologie: Sitemap",
         "revid": 221809,
         "chars": 2897
-      }
-    ]
-  },
-  "de-med-medizinisches-glossar": {
-    "wikibook": "Medizinisches Glossar",
-    "source": "https://de.wikibooks.org/wiki/Medizinisches_Glossar",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "fetched": "2026-12-16",
-    "pages": 13,
-    "bytes": 149697,
-    "chars": 3584,
-    "chapters": [
-      {
-        "title": "Medizinisches Glossar: A",
-        "revid": 628711,
-        "chars": 739
-      },
-      {
-        "title": "Medizinisches Glossar: E",
-        "revid": 606781,
-        "chars": 555
-      },
-      {
-        "title": "Medizinisches Glossar: G",
-        "revid": 590386,
-        "chars": 742
-      },
-      {
-        "title": "Medizinisches Glossar: M",
-        "revid": 586680,
-        "chars": 253
-      },
-      {
-        "title": "Medizinisches Glossar: O",
-        "revid": 590378,
-        "chars": 355
-      },
-      {
-        "title": "Medizinisches Glossar: P",
-        "revid": 590385,
-        "chars": 543
-      },
-      {
-        "title": "Medizinisches Glossar: S",
-        "revid": 590379,
-        "chars": 397
       }
     ]
   },
@@ -4695,23 +4631,6 @@
       }
     ]
   },
-  "de-med-positivliste-paediatrie": {
-    "wikibook": "Positivliste Pädiatrie",
-    "source": "https://de.wikibooks.org/wiki/Positivliste_P%C3%A4diatrie",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "fetched": "2026-12-16",
-    "pages": 12,
-    "bytes": 113230,
-    "chars": 8313,
-    "chapters": [
-      {
-        "title": "Positivliste Pädiatrie",
-        "revid": 734989,
-        "chars": 8313
-      }
-    ]
-  },
   "de-med-radiologie": {
     "wikibook": "Radiologie",
     "source": "https://de.wikibooks.org/wiki/Radiologie",
@@ -5208,43 +5127,6 @@
         "title": "Radioonkologie (PORT): DiagnoseNeu",
         "revid": 569285,
         "chars": 482
-      }
-    ]
-  },
-  "de-med-rechtsmedizin": {
-    "wikibook": "Rechtsmedizin",
-    "source": "https://de.wikibooks.org/wiki/Rechtsmedizin",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "fetched": "2026-12-16",
-    "pages": 16,
-    "bytes": 151458,
-    "chars": 10064,
-    "chapters": [
-      {
-        "title": "Rechtsmedizin: Einleitung",
-        "revid": 655465,
-        "chars": 2965
-      },
-      {
-        "title": "Rechtsmedizin: Thanatologie",
-        "revid": 655485,
-        "chars": 2134
-      },
-      {
-        "title": "Rechtsmedizin: Äußere Leichenschau",
-        "revid": 655399,
-        "chars": 1649
-      },
-      {
-        "title": "Rechtsmedizin: Forensische Toxikologie",
-        "revid": 655424,
-        "chars": 1601
-      },
-      {
-        "title": "Rechtsmedizin: Identifizierung",
-        "revid": 655407,
-        "chars": 1715
       }
     ]
   },

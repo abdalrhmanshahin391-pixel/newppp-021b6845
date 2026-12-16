@@ -27,6 +27,7 @@ page counts into books.json.
 import datetime as dt
 import html
 import json
+import re
 import sys
 import time
 import urllib.parse
@@ -113,7 +114,8 @@ def chapter_links(html_text, book):
 
 
 SKIP_WORDS = ("Druckversion", "Autoren", "Vorlage", "Inhaltsverzeichnis", "Navigation",
-              "Bilder", "Literatur", "Weblinks", "Lizenz", "Impressum", "Mitmachen", "Neuigkeiten")
+              "Bilder", "Literatur", "Weblinks", "Lizenz", "Impressum", "Mitmachen", "Neuigkeiten",
+              "Aktuelles", "Diskussion")
 
 
 def skip_title(t):
@@ -170,9 +172,27 @@ DROP_SELECTORS = [
     ".toc", "#toc", ".mw-empty-elt", "sup.reference", ".mw-references-wrap", "ol.references",
     ".printfooter", ".catlinks", ".mw-kartographer-maplink", ".plainlinks.nourlexpansion",
     "table.navigation", "div.navigation", ".hatnote", ".sisterproject", ".mw-cite-backlink",
-    ".wikibooks-navigation", ".BuchNavigation", ".navigation-not-searchable", "[role=navigation]",
+    ".wikibooks-navigation", ".BuchNavigation", ".subpages", ".navigation-not-searchable", "[role=navigation]",
     "[typeof~='mw:File']", "[typeof~='mw:File/Thumb']", "[typeof~='mw:File/Frame']",
 ]
+
+
+NAV_SEP = re.compile(r"\s(?:-|–|·|•|\|)\s")
+
+
+def is_nav_text(text):
+    if not text:
+        return False
+    if text.startswith(("Buch-Navigation", "Zurück zur Übersicht")) and len(text) < 5000:
+        return True
+    if text.startswith("Haftungsausschluss und allgemeiner Hinweis") and len(text) < 1500:
+        return True
+    parts = [x for x in NAV_SEP.split(text) if x.strip()]
+    if len(parts) >= 5 and sum(len(x) for x in parts) / len(parts) < 45:
+        head = parts[0].strip()
+        if head.startswith(("Hauptseite", "Übersicht", "Inhalt")) or len(head) <= 2:
+            return True
+    return False
 
 
 def clean(html_text, chapter_title):
@@ -201,6 +221,17 @@ def clean(html_text, chapter_title):
         elif len(text) < 200 and any(w in low for w in ("zurück", "weiter zu", "nächstes kapitel",
                                                          "inhaltsverzeichnis", "druckversion")):
             t.decompose()
+    # chapter lists repeated on every page ("Hauptseite - Einleitung - ...", "Buch-Navigation",
+    # "A · B · C ...") and the disclaimer box that every chapter repeats (the book has it once)
+    # innermost first, so a box that only holds the list goes, not the page around it
+    for el in reversed(root.find_all(["div", "table", "center", "p", "dl", "ul", "span"])):
+        if el.decomposed:
+            continue
+        if is_nav_text(el.get_text(" ", strip=True)):
+            el.decompose()
+    for s in root.find_all(string=True):
+        if s.strip() in ("Vorlage:Überarbeiten", "Vorlage:Unvollständig"):
+            s.extract()
     for a in root.find_all("a"):
         a.unwrap()
     for tag in root.find_all(True):
@@ -327,7 +358,8 @@ def merge():
         m = manifest.get(entry["slug"])
         if m and "pages" in m:
             entry["pages"] = m["pages"]
-    manifest = {k: manifest[k] for k in sorted(manifest)}
+    slugs = {e["slug"] for e in data["books"]}
+    manifest = {k: manifest[k] for k in sorted(manifest) if k in slugs}
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -361,6 +393,8 @@ def main(only, shard=None):
                 body, n = clean(p["html"], p["title"])
                 if n < MIN_TEXT_CHARS:
                     continue
+                if "Klicken Sie" in body and "Bearbeiten" in body:
+                    continue  # a page that asks readers to edit the wiki, not book text
                 chapters.append({"title": p["title"], "name": short(p["title"], book_title),
                                  "revid": p["revid"], "html": body, "chars": n})
             if not chapters:
@@ -373,7 +407,7 @@ def main(only, shard=None):
             page.pdf(path=str(pdf), format="A5", print_background=False,
                      display_header_footer=True, header_template="<span></span>",
                      footer_template=FOOTER, prefer_css_page_size=True,
-                     outline=True, tagged=True)
+                     outline=True, tagged=False)
             n_pages = len(PdfReader(str(pdf)).pages)
             entry["pages"] = n_pages
             chars = sum(c["chars"] for c in chapters)

@@ -22,18 +22,6 @@
       "wikibook": "Wikijunior Medizin"
     },
     {
-      "slug": "de-med-medizinisches-glossar",
-      "title": "Medizinisches Glossar",
-      "alt_title": "",
-      "author": "Wikibooks-Autorinnen und -Autoren",
-      "year": null,
-      "pages": 13,
-      "level": "B2",
-      "category": "medical",
-      "description": "",
-      "wikibook": "Medizinisches Glossar"
-    },
-    {
       "slug": "de-med-medizinische-abkuerzungen",
       "title": "Medizinische Abkürzungen",
       "alt_title": "",
@@ -286,18 +274,6 @@
       "wikibook": "Pädiatrie"
     },
     {
-      "slug": "de-med-positivliste-paediatrie",
-      "title": "Positivliste Pädiatrie",
-      "alt_title": "",
-      "author": "Wikibooks-Autorinnen und -Autoren",
-      "year": null,
-      "pages": 12,
-      "level": "C1",
-      "category": "medical",
-      "description": "",
-      "wikibook": "Positivliste Pädiatrie"
-    },
-    {
       "slug": "de-med-augenheilkunde",
       "title": "Augenheilkunde",
       "alt_title": "",
@@ -394,18 +370,6 @@
       "wikibook": "Innere Medizin"
     },
     {
-      "slug": "de-med-intensivmedizin",
-      "title": "Intensivmedizin",
-      "alt_title": "",
-      "author": "Wikibooks-Autorinnen und -Autoren",
-      "year": null,
-      "pages": 6,
-      "level": "C1",
-      "category": "medical",
-      "description": "",
-      "wikibook": "Intensivmedizin"
-    },
-    {
       "slug": "de-med-radiologie",
       "title": "Radiologie",
       "alt_title": "",
@@ -452,18 +416,6 @@
       "category": "medical",
       "description": "",
       "wikibook": "Labormedizin"
-    },
-    {
-      "slug": "de-med-rechtsmedizin",
-      "title": "Rechtsmedizin",
-      "alt_title": "",
-      "author": "Wikibooks-Autorinnen und -Autoren",
-      "year": null,
-      "pages": 16,
-      "level": "C1",
-      "category": "medical",
-      "description": "",
-      "wikibook": "Rechtsmedizin"
     },
     {
       "slug": "de-med-lunge",
