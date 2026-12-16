@@ -163,6 +163,11 @@ const bundle = await build({
     {
       name: "offline-library-boundaries",
       setup(b) {
+        // Vite's "?url" imports (the PDF worker): an address that this preview never opens.
+        b.onResolve({ filter: /\?url$/ }, (args) => ({ path: args.path, namespace: "asset-url" }));
+        b.onLoad({ filter: /.*/, namespace: "asset-url" }, () => ({
+          contents: 'export default "/offline-asset";',
+        }));
         b.onResolve(
           {
             filter:
