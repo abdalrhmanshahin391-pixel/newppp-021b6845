@@ -597,6 +597,15 @@ export function WordStopEditor({
                         onChange={(event) => edit(word.id, { meaning: event.target.value })}
                       />
                     </Field>
+                    {language !== "en" && (
+                      <Field label="المعنى بالإنجليزي (لمتعلّم بالإنجليزي)" dir="ltr" lang="en">
+                        <input
+                          value={word.meaning_en ?? ""}
+                          maxLength={80}
+                          onChange={(event) => edit(word.id, { meaning_en: event.target.value })}
+                        />
+                      </Field>
+                    )}
                     {german && (
                       <>
                         <Field label="الأداة (للأسماء)">
@@ -639,6 +648,15 @@ export function WordStopEditor({
                         onChange={(event) => edit(word.id, { example_ar: event.target.value })}
                       />
                     </Field>
+                    {language !== "en" && (
+                      <Field label="ترجمة المثال بالإنجليزي" dir="ltr" lang="en">
+                        <input
+                          value={word.example_en ?? ""}
+                          maxLength={240}
+                          onChange={(event) => edit(word.id, { example_en: event.target.value })}
+                        />
+                      </Field>
+                    )}
                     <Field label="إيموجي">
                       <input
                         value={word.emoji}
@@ -796,6 +814,17 @@ export function WordStopEditor({
                           }
                         />
                       </Field>
+                      {language !== "en" && (
+                        <Field label="المعنى بالإنجليزي" dir="ltr" lang="en">
+                          <input
+                            value={sentence.meaning_en ?? ""}
+                            maxLength={240}
+                            onChange={(event) =>
+                              editSentence(sentence.id, { meaning_en: event.target.value })
+                            }
+                          />
+                        </Field>
+                      )}
                       <Field
                         label="الكلمة المهمة (بتتعلّم وبتنشال بتمرين الكلمة الناقصة)"
                         dir="ltr"

@@ -20,9 +20,13 @@ export type StopWord = {
   plural: string;
   /** The Arabic meaning, a few words. */
   meaning: string;
+  /** The English meaning, for a learner who learns through English ("" or missing on older stops). */
+  meaning_en?: string;
   /** One short sentence using the word exactly as written. */
   example: string;
   example_ar: string;
+  /** The example in English ("" or missing on older stops). */
+  example_en?: string;
   /** One emoji that pictures the word, or "". */
   emoji: string;
   /** Paths in the public word-audio bucket ("" before the voice is made). */
@@ -41,6 +45,8 @@ export type StopSentence = {
   text: string;
   /** Its meaning in Arabic. */
   meaning: string;
+  /** Its meaning in English ("" or missing on older stops). */
+  meaning_en?: string;
   /** One word of the sentence, exactly as written there, marked and taken out for a gap; or "". */
   focus: string;
   audio: string;
@@ -150,8 +156,10 @@ export function cleanStopWord(raw: unknown, language: string): StopWord | null {
     article,
     plural: language === "de" ? text(row.plural, 60) : "",
     meaning,
+    meaning_en: text(row.meaning_en, 80),
     example: text(row.example, 200),
     example_ar: text(row.example_ar, 240),
+    example_en: text(row.example_en, 240),
     emoji: PICTURE.test(emoji) ? [...emoji].slice(0, 4).join("") : "",
     audio: audio("audio"),
     audio_slow: audio("audio_slow"),
@@ -177,6 +185,7 @@ export function cleanStopSentence(raw: unknown): StopSentence | null {
     id: WORD_ID.test(id) ? id : newId(),
     text: sentence,
     meaning,
+    meaning_en: text(row.meaning_en, 240),
     // A focus word must be in the sentence as written, or the gap could not be made.
     focus: focus && gapIn(sentence, focus) ? focus : "",
     audio: audio("audio"),
@@ -339,6 +348,36 @@ export function hasStudioVoice(language: string): language is "en" | "de" {
 }
 
 // ---------- the learner's rounds ----------
+
+/**
+ * The stop as a learner who learns through English sees it: each meaning and example translation
+ * in English where the stop has one, the Arabic otherwise. The rounds then build their choices from
+ * what the learner reads.
+ */
+export function wordsForLearner(
+  words: StopWord[],
+  sentences: StopSentence[],
+  learner: "ar" | "en",
+): { words: StopWord[]; sentences: StopSentence[] } {
+  if (learner !== "en") return { words, sentences };
+  const en = (value: string | undefined, fallback: string) => value?.trim() || fallback;
+  return {
+    words: words.map((word) => ({
+      ...word,
+      meaning: en(word.meaning_en, word.meaning),
+      example_ar: en(word.example_en, word.example_ar),
+    })),
+    sentences: sentences.map((sentence) => ({
+      ...sentence,
+      meaning: en(sentence.meaning_en, sentence.meaning),
+    })),
+  };
+}
+
+/** Whether a meaning is written in Arabic letters (for its direction on the page). */
+export function arabicText(value: string): boolean {
+  return /[\u0600-\u06ff]/.test(value);
+}
 
 /**
  * The sentences a round practises: the stop's own sentences first, then the words' examples that

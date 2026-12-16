@@ -13,6 +13,7 @@ import { FlyingCube, StickyScroll } from "@/components/rita-study/RitaColumn";
 import { UzyraMark } from "@/components/brand/UzyraMark";
 import { useDotField } from "@/components/page-hero/useDotField";
 import type { OrbLevels } from "@/components/rita-live/VoiceOrb";
+import { learnerText as lt } from "@/lib/learner-language";
 
 export type BookAnswer = {
   id: string;
@@ -23,8 +24,11 @@ export type BookAnswer = {
   text: string;
 };
 
-const TITLE = "اقرأ، حدّد، واسأل يوزيوا.";
-const STEPS = ["حدّد النص", "اكبس الدائرة", "اشرح · معنى ونطق · بطاقات"];
+const title = () => lt("اقرأ، حدّد، واسأل يوزيوا.", "Read, select, and ask Uzywa.");
+const steps = (): string[] =>
+  lt("ar", "en") === "en"
+    ? ["Select the text", "Tap the circle", "Explain · meaning and sound · cards"]
+    : ["حدّد النص", "اكبس الدائرة", "اشرح · معنى ونطق · بطاقات"];
 
 export function BookRitaColumn({
   answers,
@@ -45,6 +49,8 @@ export function BookRitaColumn({
   const busy = thinking || answers.some((answer) => answer.state === "loading");
   const last = answers[answers.length - 1];
   useDotField(column, canvas, "#121117", undefined, chatting ? "still" : "rest");
+  const TITLE = title();
+  const STEPS = steps();
   const words = TITLE.split(" ");
   return (
     <main
@@ -54,7 +60,7 @@ export function BookRitaColumn({
     >
       <canvas ref={canvas} className="uz-rcb-field" aria-hidden="true" />
       <p className="sr-only" role="status" aria-live="polite">
-        {thinking ? hint : busy ? "يوزيوا بتكتب…" : ""}
+        {thinking ? hint : busy ? lt("يوزيوا بتكتب…", "Uzywa is writing…") : ""}
       </p>
       {chatting ? (
         <StickyScroll follow={`${answers.length}:${last?.state}:${last?.text.length ?? 0}`}>
@@ -71,7 +77,11 @@ export function BookRitaColumn({
                       <UzyraMark />
                     </span>
                     <span className="uz-rc-meta-text">
-                      {["يوزيوا", `صفحة ${answer.page}`, answer.state === "loading" ? "بتكتب…" : ""]
+                      {[
+                        lt("يوزيوا", "Uzywa"),
+                        lt(`صفحة ${answer.page}`, `Page ${answer.page}`),
+                        answer.state === "loading" ? lt("بتكتب…", "writing…") : "",
+                      ]
                         .filter(Boolean)
                         .join(" · ")}
                     </span>
@@ -88,7 +98,8 @@ export function BookRitaColumn({
                         className="rita-btn rita-btn-soft rita-btn-sm gap-1"
                         onClick={() => onRetry(answer)}
                       >
-                        <RotateCcw size={13} aria-hidden="true" /> جرّب مرة ثانية
+                        <RotateCcw size={13} aria-hidden="true" />{" "}
+                        {lt("جرّب مرة ثانية", "Try again")}
                       </button>
                     </div>
                   ) : (
@@ -105,7 +116,7 @@ export function BookRitaColumn({
         <div className="uz-rc-hero">
           <p className="uz-rcb-kicker">
             <span className="uz-rcb-dot" aria-hidden="true" />
-            يوزيوا · مساعدة القراءة
+            {lt("يوزيوا · مساعدة القراءة", "Uzywa · reading help")}
           </p>
           <div className="uz-rc-spot is-hero" data-cube-spot="hero" />
           {thinking ? (
@@ -128,7 +139,7 @@ export function BookRitaColumn({
               <p className="uz-rcb-lead" dir="auto">
                 {hint}
               </p>
-              <ol className="uz-rcb-steps" aria-label="كيف بتسأل يوزيوا">
+              <ol className="uz-rcb-steps" aria-label={lt("كيف بتسأل يوزيوا", "How to ask Uzywa")}>
                 {STEPS.map((step, i) => (
                   <li key={step}>
                     <b aria-hidden="true">{String(i + 1).padStart(2, "0")}</b>
@@ -145,7 +156,11 @@ export function BookRitaColumn({
         {chatting && <p className="uz-rc-word is-small">{hint}</p>}
       </div>
       <FlyingCube chatting={chatting}>
-        <RitaCube levelsRef={levels} mode={busy ? "thinking" : "idle"} label="يوزيوا" />
+        <RitaCube
+          levelsRef={levels}
+          mode={busy ? "thinking" : "idle"}
+          label={lt("يوزيوا", "Uzywa")}
+        />
       </FlyingCube>
     </main>
   );

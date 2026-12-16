@@ -10,6 +10,7 @@ import { openLibraryBookSource } from "@/components/books/reader/library-book-so
 import { useAuth } from "@/hooks/useAuth";
 import { loadReaderBook, loadReadingPlace, type ReaderBook } from "@/lib/book-reader-data";
 import { clampPage } from "@/lib/user-books";
+import { learnerText as lt } from "@/lib/learner-language";
 
 type ReaderSearch = { page?: number };
 
@@ -125,11 +126,17 @@ function ReaderRoute() {
     );
 
   const message = book.isError
-    ? "ما قدرت أفتح الكتاب. تأكد من النت وجرّب كمان مرة."
+    ? lt(
+        "ما قدرت أفتح الكتاب. تأكد من النت وجرّب كمان مرة.",
+        "I couldn't open the book. Check your connection and try again.",
+      )
     : book.data === null || (book.data && !canRead)
-      ? "هاد الكتاب مش متاح."
+      ? lt("هاد الكتاب مش متاح.", "This book isn't available.")
       : openFailed
-        ? "ما قدرت أفتح ملف الكتاب. تأكد من النت وجرّب كمان مرة."
+        ? lt(
+            "ما قدرت أفتح ملف الكتاب. تأكد من النت وجرّب كمان مرة.",
+            "I couldn't open the book's file. Check your connection and try again.",
+          )
         : "";
   if (!message && fromPdf)
     return <BookOpening title={book.data?.title ?? ""} status={openingLine(stage)} />;
@@ -144,7 +151,7 @@ function ReaderRoute() {
           <p className="text-[16px]">{message}</p>
           <div className="flex flex-wrap justify-center gap-2">
             <Link to="/books" className="rita-btn rita-btn-soft gap-2">
-              <ArrowRight size={15} aria-hidden="true" /> المكتبة
+              <ArrowRight size={15} aria-hidden="true" /> {lt("المكتبة", "Library")}
             </Link>
           </div>
         </div>
@@ -152,7 +159,7 @@ function ReaderRoute() {
         <Loader2
           size={24}
           className="animate-spin text-[var(--pp-muted)]"
-          aria-label="جاري فتح الكتاب"
+          aria-label={lt("جاري فتح الكتاب", "Opening the book")}
         />
       )}
     </div>
@@ -163,8 +170,11 @@ function ReaderRoute() {
 function openingLine(stage: OpenStage | null): string {
   if (stage?.step === "file")
     return stage.share !== null && stage.share > 0 && stage.share < 1
-      ? `عم بنزّل الكتاب… ${Math.round(stage.share * 100)}%`
-      : "عم بفتح الكتاب…";
-  if (stage?.step === "page") return "عم بجهّز أول صفحة…";
-  return "عم بفتح الكتاب…";
+      ? lt(
+          `عم بنزّل الكتاب… ${Math.round(stage.share * 100)}%`,
+          `Downloading the book… ${Math.round(stage.share * 100)}%`,
+        )
+      : lt("عم بفتح الكتاب…", "Opening the book…");
+  if (stage?.step === "page") return lt("عم بجهّز أول صفحة…", "Getting the first page ready…");
+  return lt("عم بفتح الكتاب…", "Opening the book…");
 }

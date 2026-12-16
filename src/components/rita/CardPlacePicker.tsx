@@ -9,14 +9,18 @@ import { useStudySubjects } from "@/lib/use-study-subjects";
 import type { CardPlace } from "@/lib/free-talk-cards";
 import "@/components/rita-study/study-practice.css";
 import "./card-place.css";
+import { learnerText as lt } from "@/lib/learner-language";
 
 export function CardPlacePicker({
   value,
   onChange,
-  title = "وين بدك تنحفظ جمل هالمحادثة؟",
-  hint = "من مواضيع الفلاش كاردز تبعتك. البطاقات اللي بتحفظها من جملك بتروح هون.",
+  title = lt("وين بدك تنحفظ جمل هالمحادثة؟", "Where should this talk's sentences be saved?"),
+  hint = lt(
+    "من مواضيع الفلاش كاردز تبعتك. البطاقات اللي بتحفظها من جملك بتروح هون.",
+    "From your flashcard subjects. Cards you save from your sentences go here.",
+  ),
   dark = false,
-  chosenLabel = "الجمل بتنحفظ في",
+  chosenLabel = lt("الجمل بتنحفظ في", "Sentences are saved in"),
 }: {
   value: CardPlace | null;
   onChange: (place: CardPlace) => void;
@@ -57,7 +61,7 @@ export function CardPlacePicker({
 
   if (value && !editing) {
     return (
-      <div className="ft-place is-chosen" dir="rtl">
+      <div className="ft-place is-chosen" dir={lt("rtl", "ltr")}>
         <FolderOpen size={15} aria-hidden="true" />
         <span className="ft-place-where">
           {chosenLabel}{" "}
@@ -74,7 +78,7 @@ export function CardPlacePicker({
             setEditing(true);
           }}
         >
-          غيّر
+          {lt("غيّر", "Change")}
         </button>
       </div>
     );
@@ -83,18 +87,18 @@ export function CardPlacePicker({
   return (
     <section
       className={dark ? "ft-place is-dark" : "ft-place"}
-      dir="rtl"
-      aria-label={title || "مكان حفظ الجمل"}
+      dir={lt("rtl", "ltr")}
+      aria-label={title || lt("مكان حفظ الجمل", "Where sentences are saved")}
     >
       {title && <p className="ft-place-title">{title}</p>}
       {hint && <p className="ft-place-hint">{hint}</p>}
       <div className="ft-place-grid">
         <Picker
-          label="الموضوع"
+          label={lt("الموضوع", "Subject")}
           value={subject}
           options={subjects}
-          newLabel="جديد"
-          placeholder="اسم الموضوع"
+          newLabel={lt("جديد", "New")}
+          placeholder={lt("اسم الموضوع", "Subject name")}
           onChoose={(id) => choose(id, "")}
           onCreate={(name) => {
             board.ensureDestination(name);
@@ -102,12 +106,12 @@ export function CardPlacePicker({
           }}
         />
         <Picker
-          label="الموضوع الفرعي"
+          label={lt("الموضوع الفرعي", "Sub-subject")}
           value={sub}
           options={subs}
           disabled={!subject}
-          newLabel="جديد"
-          placeholder="اسم الموضوع الفرعي"
+          newLabel={lt("جديد", "New")}
+          placeholder={lt("اسم الموضوع الفرعي", "Sub-subject name")}
           onChoose={(id) => choose(subject, id)}
           onCreate={(name) => {
             board.ensureDestination(subject, name);
@@ -117,7 +121,7 @@ export function CardPlacePicker({
       </div>
       {value && (
         <button type="button" className="ft-place-change" onClick={() => setEditing(false)}>
-          خلّيه {value.subject} / {value.sub}
+          {lt("خلّيه", "Keep")} {value.subject} / {value.sub}
         </button>
       )}
     </section>

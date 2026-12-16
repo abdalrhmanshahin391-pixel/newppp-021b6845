@@ -20,10 +20,7 @@ import { isImageRejection, VISION_CHECK_JPEG_BASE64 } from "./vision-check-image
 import { z } from "zod";
 import { getServerRuntimeSecret } from "@/lib/config.server";
 import { resolveRitaOpenAiKey } from "@/lib/rita-voice.server";
-import {
-  generatedContentSchema,
-  type LessonContent,
-} from "@/lib/rita-lesson-content";
+import { generatedContentSchema, type LessonContent } from "@/lib/rita-lesson-content";
 import {
   EvaluationSchema,
   LessonDraftSchema,
@@ -842,8 +839,10 @@ const DraftWordsSchema = z.object({
         article: z.string().max(3).nullable().optional(),
         plural: z.string().max(60).nullable().optional(),
         meaning: z.string().min(1).max(80),
+        meaning_en: z.string().max(80).nullable().optional(),
         example: z.string().max(200),
         example_ar: z.string().max(240),
+        example_en: z.string().max(240).nullable().optional(),
         emoji: z.string().max(16).nullable().optional(),
       }),
     )
@@ -854,6 +853,7 @@ const DraftWordsSchema = z.object({
       z.object({
         text: z.string().min(1).max(200),
         meaning: z.string().min(1).max(240),
+        meaning_en: z.string().max(240).nullable().optional(),
         focus: z.string().max(60).nullable().optional(),
       }),
     )
@@ -879,19 +879,26 @@ export async function draftStopWords(input: {
 }): Promise<{ words: DraftWord[]; sentences: DraftSentence[] }> {
   const german = input.language === "de";
   const name = german ? "German" : input.language === "en" ? "English" : input.language;
-  const system = `You choose vocabulary from textbook pages for Arabic-speaking adult learners of ${name}.
+  // Learners may learn through English too, so a language other than English gets English meanings.
+  const withEnglish = input.language !== "en";
+  const englishWord = withEnglish
+    ? '\n "meaning_en": "its meaning in plain English, 1-4 words",'
+    : "";
+  const englishExample = withEnglish ? '\n "example_en": "the sentence in English",' : "";
+  const englishSentence = withEnglish ? '\n "meaning_en": "its meaning in plain English",' : "";
+  const system = `You choose vocabulary from textbook pages for adult learners of ${name} who speak Arabic${withEnglish ? " or English" : ""}.
 Reply with one JSON object: {"words": [ ... ], "sentences": [ ... ]}.
 "words": ${input.count ? `about ${input.count} entries` : "an empty array"}, each:
 {"word": "the word or short fixed phrase as learners should learn it${german ? " (a noun WITHOUT its article)" : ""}",
  "article": ${german ? '"der", "die" or "das" for a noun, otherwise null' : "null"},
  "plural": ${german ? '"the plural for a noun (e.g. Hunde), otherwise null"' : "null"},
- "meaning": "its meaning in clear Modern Standard Arabic, 1-4 words",
+ "meaning": "its meaning in clear Modern Standard Arabic, 1-4 words",${englishWord}
  "example": "one short, natural ${name} sentence (max 10 words) that contains the word EXACTLY as written in \\"word\\" (same form and spelling)",
- "example_ar": "the sentence in Arabic",
+ "example_ar": "the sentence in Arabic",${englishExample}
  "emoji": "one emoji that pictures the word, or null"}
 "sentences": ${input.sentenceCount ? `about ${input.sentenceCount} entries` : "an empty array"}, each:
 {"text": "a useful whole ${name} sentence from the pages (a question, an answer, a fixed expression; 3-10 words), as it appears or lightly simplified",
- "meaning": "its meaning in clear Modern Standard Arabic",
+ "meaning": "its meaning in clear Modern Standard Arabic",${englishSentence}
  "focus": "the most useful word of the sentence, copied EXACTLY as it appears in \\"text\\""}
 Rules:
 - Take the words the pages actually teach or use; most useful first. No names, numbers or grammar terms.

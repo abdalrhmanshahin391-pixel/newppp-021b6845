@@ -28,6 +28,7 @@ import {
 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
+import { currentLearnerLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import {
   cardSound,
@@ -69,6 +70,7 @@ import {
   wordExerciseList,
   wordRoundResult,
   wordStageOf,
+  wordsForLearner,
   type PoolSentence,
   type RoundTargets,
   type StopSentence,
@@ -106,6 +108,15 @@ function useCopy(): Copy {
   return (en, arabic) => (ar ? arabic : en);
 }
 
+/** The language a word's meaning is shown in: English for a learner who learns through English. */
+function meaningLang(): "ar" | "en" {
+  return currentLearnerLanguage() === "en" ? "en" : "ar";
+}
+
+function meaningDir(): "rtl" | "ltr" {
+  return meaningLang() === "ar" ? "rtl" : "ltr";
+}
+
 function message(error: unknown) {
   return error && typeof error === "object" && "message" in error
     ? String((error as { message: unknown }).message)
@@ -126,6 +137,7 @@ function shown(word: StopWord) {
 export function PathWordsPage({ itemId }: { itemId: string }) {
   const t = useCopy();
   const ar = useUiLanguage() === "ar";
+  const { value: learner } = useLearnerLanguage();
   const navigate = useNavigate();
   const [sound, setSound] = useState(true);
   const leaveCheck = useRef<() => boolean>(() => true);
@@ -154,7 +166,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
     refetchOnWindowFocus: false,
   });
   const saved = useQuery({
-    queryKey: ["path-words", itemId, stop.data?.language],
+    queryKey: ["path-words", itemId, stop.data?.language, learner],
     enabled: !!stop.data,
     queryFn: async (): Promise<Saved | null> => {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -172,8 +184,12 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
       } | null;
       if (!row) return null;
       return {
-        words: cleanStopWords(row.words, stop.data?.language ?? "en"),
-        sentences: cleanStopSentences(row.sentences ?? []),
+        // The meanings in the language the learner learns through.
+        ...wordsForLearner(
+          cleanStopWords(row.words, stop.data?.language ?? "en"),
+          cleanStopSentences(row.sentences ?? []),
+          currentLearnerLanguage(),
+        ),
         exercises: wordExerciseList(row.exercises),
         version: row.version,
       };
@@ -797,7 +813,7 @@ function LearnCard({
           <SayButton word={word} language={language} t={t} />
           <SayButton word={word} language={language} t={t} slow />
         </div>
-        <p className="pwp-meaning" dir="rtl" lang="ar">
+        <p className="pwp-meaning" dir={meaningDir()} lang={meaningLang()}>
           {word.meaning}
         </p>
         {word.example && (
@@ -811,7 +827,7 @@ function LearnCard({
                 <Marked text={word.example} focus={word.word} />
               </p>
               {word.example_ar && (
-                <p dir="rtl" lang="ar">
+                <p dir={meaningDir()} lang={meaningLang()}>
                   {word.example_ar}
                 </p>
               )}
@@ -1053,7 +1069,7 @@ function Choice({
                 {word.emoji}
               </span>
             )}
-            <span className="pwp-meaning-big" dir="rtl" lang="ar">
+            <span className="pwp-meaning-big" dir={meaningDir()} lang={meaningLang()}>
               {word.meaning}
             </span>
           </div>
@@ -1071,7 +1087,7 @@ function Choice({
               {step.after}
             </p>
             {word.example_ar && (
-              <p className="pwp-sentence-ar" dir="rtl" lang="ar">
+              <p className="pwp-sentence-ar" dir={meaningDir()} lang={meaningLang()}>
                 {word.example_ar}
               </p>
             )}
@@ -1084,8 +1100,8 @@ function Choice({
           (option): ChoiceOption => ({
             key: option,
             text: optionText(option),
-            dir: meaningOptions ? "rtl" : "ltr",
-            lang: meaningOptions ? "ar" : language,
+            dir: meaningOptions ? meaningDir() : "ltr",
+            lang: meaningOptions ? meaningLang() : language,
           }),
         )}
         choice={choice}
@@ -1109,7 +1125,8 @@ function Choice({
             extra={
               <p className="pwp-feedback-word">
                 {right.emoji && <span aria-hidden="true">{right.emoji} </span>}
-                <bdi lang={language}>{shown(right)}</bdi> · <bdi lang="ar">{right.meaning}</bdi>
+                <bdi lang={language}>{shown(right)}</bdi> ·{" "}
+                <bdi lang={meaningLang()}>{right.meaning}</bdi>
               </p>
             }
           />
@@ -1160,7 +1177,7 @@ function SentenceCard({
           <SentenceVoice item={item} language={language} t={t} />
           <SentenceVoice item={item} language={language} t={t} slow />
         </div>
-        <p className="pwp-meaning pwp-meaning-sentence" dir="rtl" lang="ar">
+        <p className="pwp-meaning pwp-meaning-sentence" dir={meaningDir()} lang={meaningLang()}>
           {item.meaning}
         </p>
       </article>
@@ -1229,8 +1246,8 @@ function SentenceChoice({
           (index): ChoiceOption => ({
             key: index,
             text: pool[index].meaning,
-            dir: "rtl",
-            lang: "ar",
+            dir: meaningDir(),
+            lang: meaningLang(),
           }),
         )
       : step.options.map(
@@ -1265,7 +1282,7 @@ function SentenceChoice({
               </span>
               {step.after}
             </p>
-            <p className="pwp-sentence-ar" dir="rtl" lang="ar">
+            <p className="pwp-sentence-ar" dir={meaningDir()} lang={meaningLang()}>
               {item.meaning}
             </p>
           </div>
@@ -1289,7 +1306,7 @@ function SentenceChoice({
             onNext={onNext}
             answer={
               meaning ? (
-                <bdi lang="ar">{item.meaning}</bdi>
+                <bdi lang={meaningLang()}>{item.meaning}</bdi>
               ) : (
                 <bdi lang={language}>{item.focus}</bdi>
               )
@@ -1351,7 +1368,11 @@ function SentenceOrder({
     <>
       <h1 className="pcp-title pwp-title">{t("Order the sentence", "رتّب الجملة")}</h1>
       <div className="pwp-prompt pwp-prompt-order">
-        <span className="pwp-meaning-big pwp-meaning-sentence" dir="rtl" lang="ar">
+        <span
+          className="pwp-meaning-big pwp-meaning-sentence"
+          dir={meaningDir()}
+          lang={meaningLang()}
+        >
           {item.meaning}
         </span>
       </div>
@@ -1525,7 +1546,7 @@ function Match({
             </button>
           ))}
         </div>
-        <div className="pcp-match-col" dir="rtl" lang="ar">
+        <div className="pcp-match-col" dir={meaningDir()} lang={meaningLang()}>
           {right.map((i) => (
             <button
               key={i}
@@ -1607,7 +1628,7 @@ function Letters({
             {word.emoji}
           </span>
         )}
-        <span className="pwp-meaning-big" dir="rtl" lang="ar">
+        <span className="pwp-meaning-big" dir={meaningDir()} lang={meaningLang()}>
           {word.meaning}
         </span>
         <SayButton word={word} language={language} t={t} />
@@ -1725,7 +1746,7 @@ function Speak({
           <ArticleChip word={word} />
           <span className="pwp-word">{word.word}</span>
         </div>
-        <p className="pwp-meaning" dir="rtl" lang="ar">
+        <p className="pwp-meaning" dir={meaningDir()} lang={meaningLang()}>
           {word.meaning}
         </p>
         <div className="pwp-says">
@@ -1939,7 +1960,7 @@ function Finish({
           <bdi className="pwp-item-main" lang={language}>
             {shown(words[i])}
           </bdi>
-          <bdi className="pwp-item-sub" lang="ar">
+          <bdi className="pwp-item-sub" lang={meaningLang()}>
             {words[i].meaning}
           </bdi>
         </span>
@@ -1966,7 +1987,7 @@ function Finish({
           <bdi className="pwp-item-main" lang={language}>
             {pool[i].text}
           </bdi>
-          <bdi className="pwp-item-sub" lang="ar">
+          <bdi className="pwp-item-sub" lang={meaningLang()}>
             {pool[i].meaning}
           </bdi>
         </span>
