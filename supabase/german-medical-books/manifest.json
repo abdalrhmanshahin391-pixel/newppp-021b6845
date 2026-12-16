@@ -1747,9 +1747,9 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 50,
-    "bytes": 217347,
-    "chars": 61372,
+    "pages": 51,
+    "bytes": 219246,
+    "chars": 61613,
     "chapters": [
       {
         "title": "Dermatologie: Einleitung",
@@ -1814,7 +1814,7 @@
       {
         "title": "Dermatologie: Tumoren der Haut",
         "revid": 874668,
-        "chars": 9750
+        "chars": 9991
       }
     ]
   },
@@ -3177,14 +3177,39 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 15,
-    "bytes": 91962,
-    "chars": 5080,
+    "pages": 38,
+    "bytes": 188038,
+    "chars": 15591,
     "chapters": [
+      {
+        "title": "Medizinische Abkürzungen: A",
+        "revid": 641807,
+        "chars": 1614
+      },
       {
         "title": "Medizinische Abkürzungen: B",
         "revid": 641802,
         "chars": 683
+      },
+      {
+        "title": "Medizinische Abkürzungen: C",
+        "revid": 571680,
+        "chars": 1103
+      },
+      {
+        "title": "Medizinische Abkürzungen: D",
+        "revid": 807985,
+        "chars": 674
+      },
+      {
+        "title": "Medizinische Abkürzungen: E",
+        "revid": 892924,
+        "chars": 1259
+      },
+      {
+        "title": "Medizinische Abkürzungen: F",
+        "revid": 568624,
+        "chars": 442
       },
       {
         "title": "Medizinische Abkürzungen: G",
@@ -3202,6 +3227,26 @@
         "chars": 620
       },
       {
+        "title": "Medizinische Abkürzungen: K",
+        "revid": 807765,
+        "chars": 262
+      },
+      {
+        "title": "Medizinische Abkürzungen: L",
+        "revid": 807984,
+        "chars": 601
+      },
+      {
+        "title": "Medizinische Abkürzungen: M",
+        "revid": 638842,
+        "chars": 731
+      },
+      {
+        "title": "Medizinische Abkürzungen: N",
+        "revid": 892923,
+        "chars": 502
+      },
+      {
         "title": "Medizinische Abkürzungen: O",
         "revid": 892922,
         "chars": 327
@@ -3212,9 +3257,34 @@
         "chars": 1516
       },
       {
+        "title": "Medizinische Abkürzungen: R",
+        "revid": 364469,
+        "chars": 482
+      },
+      {
+        "title": "Medizinische Abkürzungen: S",
+        "revid": 641803,
+        "chars": 733
+      },
+      {
+        "title": "Medizinische Abkürzungen: T",
+        "revid": 641800,
+        "chars": 762
+      },
+      {
+        "title": "Medizinische Abkürzungen: U",
+        "revid": 551378,
+        "chars": 606
+      },
+      {
         "title": "Medizinische Abkürzungen: V",
         "revid": 588771,
         "chars": 429
+      },
+      {
+        "title": "Medizinische Abkürzungen: W",
+        "revid": 345471,
+        "chars": 740
       }
     ]
   },
@@ -3631,9 +3701,9 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 550,
-    "bytes": 3009983,
-    "chars": 1056216,
+    "pages": 634,
+    "bytes": 3879754,
+    "chars": 1403066,
     "chapters": [
       {
         "title": "Pathologie: Vorwort",
@@ -3643,397 +3713,397 @@
       {
         "title": "Pathologie: Einführung",
         "revid": 865723,
-        "chars": 9772
+        "chars": 14156
       },
       {
         "title": "Pathologie: Technik und Methoden",
         "revid": 989990,
-        "chars": 18053
+        "chars": 22437
       },
       {
         "title": "Pathologie: Obduktion",
         "revid": 887254,
-        "chars": 18965
+        "chars": 23349
       },
       {
         "title": "Pathologie: Zuschnitt",
         "revid": 840912,
-        "chars": 35210
+        "chars": 39594
       },
       {
         "title": "Pathologie: Dokumentation",
         "revid": 620742,
-        "chars": 3346
+        "chars": 7730
       },
       {
         "title": "Pathologie: Anpassungsreaktionen",
         "revid": 1042805,
-        "chars": 1994
+        "chars": 6378
       },
       {
         "title": "Pathologie: Zell- und Gewebsschäden",
         "revid": 529909,
-        "chars": 282
+        "chars": 4666
       },
       {
         "title": "Pathologie: Ursachen und Folgen",
         "revid": 762073,
-        "chars": 12250
+        "chars": 16634
       },
       {
         "title": "Pathologie: Exogene Noxen",
         "revid": 652827,
-        "chars": 15809
+        "chars": 20193
       },
       {
         "title": "Pathologie: Entzündung",
         "revid": 808652,
-        "chars": 10805
+        "chars": 15189
       },
       {
         "title": "Pathologie: Degeneration",
         "revid": 680865,
-        "chars": 7946
+        "chars": 12413
       },
       {
         "title": "Pathologie: Entwicklungstörungen",
         "revid": 1032077,
-        "chars": 4434
+        "chars": 8818
       },
       {
         "title": "Pathologie: Tumorpathologie",
         "revid": 833029,
-        "chars": 15503
+        "chars": 20020
       },
       {
         "title": "Pathologie: Transplantationspathologie",
         "revid": 865719,
-        "chars": 1894
+        "chars": 6278
       },
       {
         "title": "Pathologie: Differentialdiagnostik",
         "revid": 868238,
-        "chars": 4073
+        "chars": 8457
       },
       {
         "title": "Pathologie: Herz",
         "revid": 923505,
-        "chars": 38630
+        "chars": 43014
       },
       {
         "title": "Pathologie: Gefäße",
         "revid": 1021367,
-        "chars": 31292
+        "chars": 35676
       },
       {
         "title": "Pathologie: Mediastinum",
         "revid": 530041,
-        "chars": 1181
+        "chars": 5565
       },
       {
         "title": "Pathologie: Obere Atemwege",
         "revid": 865724,
-        "chars": 11634
+        "chars": 16018
       },
       {
         "title": "Pathologie: Untere Atemwege und Lungen",
         "revid": 1042515,
-        "chars": 47483
+        "chars": 51867
       },
       {
         "title": "Pathologie: Pleura",
         "revid": 787231,
-        "chars": 5248
+        "chars": 9632
       },
       {
         "title": "Pathologie: Mundhöhle und Pharynx",
         "revid": 1042479,
-        "chars": 3802
+        "chars": 8186
       },
       {
         "title": "Pathologie: Ösophagus",
         "revid": 1042521,
-        "chars": 9676
+        "chars": 14060
       },
       {
         "title": "Pathologie: Magen",
         "revid": 951141,
-        "chars": 17796
+        "chars": 22180
       },
       {
         "title": "Pathologie: Intestinum tenue und Colon",
         "revid": 923434,
-        "chars": 31021
+        "chars": 35405
       },
       {
         "title": "Pathologie: Appendix vermiformis",
         "revid": 652826,
-        "chars": 6726
+        "chars": 11110
       },
       {
         "title": "Pathologie: Analregion",
         "revid": 692199,
-        "chars": 5075
+        "chars": 9459
       },
       {
         "title": "Pathologie: Große Kopfspeicheldrüsen",
         "revid": 854004,
-        "chars": 4033
+        "chars": 8417
       },
       {
         "title": "Pathologie: Leber",
         "revid": 1089352,
-        "chars": 27597
+        "chars": 31981
       },
       {
         "title": "Pathologie: Extrahepatische Gallenwege",
         "revid": 808648,
-        "chars": 6900
+        "chars": 11284
       },
       {
         "title": "Pathologie: Pankreas",
         "revid": 853074,
-        "chars": 7332
+        "chars": 11716
       },
       {
         "title": "Pathologie: Peritoneum und Bauchhöhle",
         "revid": 641799,
-        "chars": 2371
+        "chars": 6755
       },
       {
         "title": "Pathologie: Niere",
         "revid": 855163,
-        "chars": 31006
+        "chars": 35390
       },
       {
         "title": "Pathologie: Ableitende Harnwege",
         "revid": 808772,
-        "chars": 6395
+        "chars": 10779
       },
       {
         "title": "Pathologie: Mamma",
         "revid": 856050,
-        "chars": 11686
+        "chars": 16070
       },
       {
         "title": "Pathologie: Ovar",
         "revid": 1032828,
-        "chars": 14139
+        "chars": 18523
       },
       {
         "title": "Pathologie: Uterus",
         "revid": 839973,
-        "chars": 14619
+        "chars": 19003
       },
       {
         "title": "Pathologie: Vagina und Vulva",
         "revid": 1078336,
-        "chars": 2645
+        "chars": 7029
       },
       {
         "title": "Pathologie: Schwangerschaft",
         "revid": 684734,
-        "chars": 9832
+        "chars": 14216
       },
       {
         "title": "Pathologie: Testes",
         "revid": 830878,
-        "chars": 6777
+        "chars": 11161
       },
       {
         "title": "Pathologie: Prostata",
         "revid": 611975,
-        "chars": 4858
+        "chars": 9242
       },
       {
         "title": "Pathologie: Endokrinium",
         "revid": 390566,
-        "chars": 865
+        "chars": 5249
       },
       {
         "title": "Pathologie: Hypophyse",
         "revid": 690739,
-        "chars": 7813
+        "chars": 12197
       },
       {
         "title": "Pathologie: Schilddrüse",
         "revid": 923504,
-        "chars": 6776
+        "chars": 11160
       },
       {
         "title": "Pathologie: Nebenschilddrüsen",
         "revid": 698867,
-        "chars": 2927
+        "chars": 7311
       },
       {
         "title": "Pathologie: Nebennieren",
         "revid": 1088735,
-        "chars": 2632
+        "chars": 7016
       },
       {
         "title": "Pathologie: Endokrines Pankreas und APUD-Zell-System",
         "revid": 671453,
-        "chars": 5734
+        "chars": 10118
       },
       {
         "title": "Pathologie: Zentralnervöse Funktionsstörungen und Psychopathologie",
         "revid": 837340,
-        "chars": 2083
+        "chars": 6467
       },
       {
         "title": "Pathologie: Angeborene ZNS-Erkrankungen",
         "revid": 1075973,
-        "chars": 23997
+        "chars": 28381
       },
       {
         "title": "Pathologie: Exogene ZNS-Schäden",
         "revid": 643519,
-        "chars": 6320
+        "chars": 10704
       },
       {
         "title": "Pathologie: Störungen der Blut- und Liquorzirkulation",
         "revid": 808773,
-        "chars": 20821
+        "chars": 25205
       },
       {
         "title": "Pathologie: Entzündliche ZNS-Erkrankungen",
         "revid": 1042485,
-        "chars": 22349
+        "chars": 26733
       },
       {
         "title": "Pathologie: Degenerative ZNS-Erkrankungen",
         "revid": 784319,
-        "chars": 43081
+        "chars": 47465
       },
       {
         "title": "Pathologie: Tumoren des Nervensystems",
         "revid": 1042645,
-        "chars": 88044
+        "chars": 92428
       },
       {
         "title": "Pathologie: Wirbelsäule und Myelon",
         "revid": 981879,
-        "chars": 7385
+        "chars": 11769
       },
       {
         "title": "Pathologie: Peripheres Nervensystem",
         "revid": 721428,
-        "chars": 20896
+        "chars": 25280
       },
       {
         "title": "Pathologie: Skelettmuskel",
         "revid": 958244,
-        "chars": 38716
+        "chars": 43100
       },
       {
         "title": "Pathologie: Gelenke",
         "revid": 808634,
-        "chars": 14530
+        "chars": 18914
       },
       {
         "title": "Pathologie: Knochen",
         "revid": 836524,
-        "chars": 13012
+        "chars": 17396
       },
       {
         "title": "Pathologie: Knorpel-Knochen-Tumoren",
         "revid": 871848,
-        "chars": 10015
+        "chars": 14399
       },
       {
         "title": "Pathologie: Sehnenscheiden, Faszien und Bindegewebe",
         "revid": 1034143,
-        "chars": 6335
+        "chars": 10719
       },
       {
         "title": "Pathologie: Kiefer und Zähne",
         "revid": 802470,
-        "chars": 6345
+        "chars": 10729
       },
       {
         "title": "Pathologie: Haut und Hautanhangsgebilde",
         "revid": 1042806,
-        "chars": 14299
+        "chars": 18683
       },
       {
         "title": "Pathologie: Erbliche Hauterkrankungen",
         "revid": 607600,
-        "chars": 11628
+        "chars": 16012
       },
       {
         "title": "Pathologie: Blasenbildende Autoimmundermatosen",
         "revid": 618164,
-        "chars": 6795
+        "chars": 11179
       },
       {
         "title": "Pathologie: Kollagenosen",
         "revid": 923503,
-        "chars": 7555
+        "chars": 11939
       },
       {
         "title": "Pathologie: Entzündliche Hauterkrankungen",
         "revid": 808766,
-        "chars": 15435
+        "chars": 19819
       },
       {
         "title": "Pathologie: Mikrobielle Hauterkrankungen",
         "revid": 1042807,
-        "chars": 19332
+        "chars": 23716
       },
       {
         "title": "Pathologie: Tumoren der Haut",
         "revid": 1042823,
-        "chars": 30379
+        "chars": 34763
       },
       {
         "title": "Pathologie: Hauterscheinungen bei internistischen Erkrankungen",
         "revid": 349918,
-        "chars": 2917
+        "chars": 7301
       },
       {
         "title": "Pathologie: Hämatopoetisches System",
         "revid": 923922,
-        "chars": 8125
+        "chars": 12509
       },
       {
         "title": "Pathologie: Lymphatisches System",
         "revid": 871835,
-        "chars": 31031
+        "chars": 35415
       },
       {
         "title": "Pathologie: Hämatologie",
         "revid": 875097,
-        "chars": 16394
+        "chars": 20778
       },
       {
         "title": "Pathologie: Immundefekte",
         "revid": 582887,
-        "chars": 2171
+        "chars": 6555
       },
       {
         "title": "Pathologie: Pathologische Immunreaktionen",
         "revid": 1042837,
-        "chars": 4979
+        "chars": 9363
       },
       {
         "title": "Pathologie: Auge",
         "revid": 611968,
-        "chars": 3136
+        "chars": 7520
       },
       {
         "title": "Pathologie: Ohr",
         "revid": 657479,
-        "chars": 1627
+        "chars": 6011
       },
       {
         "title": "Pathologie: Stoffwechselkrankheiten",
         "revid": 835597,
-        "chars": 4578
+        "chars": 8962
       },
       {
         "title": "Pathologie: Glossar",
         "revid": 1009022,
-        "chars": 4804
+        "chars": 9486
       }
     ]
   },
