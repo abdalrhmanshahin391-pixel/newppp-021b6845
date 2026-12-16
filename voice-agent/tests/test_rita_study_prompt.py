@@ -122,7 +122,7 @@ def test_the_worker_runs_the_lesson_chat_like_a_free_conversation():
     assert "lesson_chat = study_enabled(body)" in source
     assert "raw_chat = free_conversation or lesson_chat" in source
     # Its own prompt, rebuilt only when the page says something changed.
-    assert "return study_talk_prompt(target, study_voice, explain[\"choice\"])" in source
+    assert "return study_talk_prompt(target, study_voice, explain[\"choice\"], learner)" in source
     assert re.search(r"if lesson_chat and messages and messages\[0\]\.get\(\"role\"\) == \"system\":\n\s+messages\[0\]\[\"content\"\] = lesson_prompt\(\)", source)
     # A lesson's sheet under her words is never charged as a free conversation's board, and its
     # look-below line is not "look at the board".
