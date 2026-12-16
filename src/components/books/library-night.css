@@ -216,6 +216,22 @@
     transform: translate(-200px, -150px) rotate(-6deg);
   }
 }
+@keyframes ln-fly-short {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(-8deg);
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.6;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-70px, -36px) rotate(8deg);
+  }
+}
 /* A fine grain, so the sky reads as paint and not as a flat gradient. */
 .ln-grain {
   inset: 0;
@@ -290,9 +306,15 @@
     left: -56px;
     height: 170px;
   }
+  /* One small page, low and short, so it never crosses the search or the counts. */
   .ln-page {
-    right: 64px;
-    bottom: 196px;
+    right: 116px;
+    bottom: 132px;
+    animation-name: ln-fly-short;
+  }
+  .ln-page.is-2,
+  .ln-page.is-3 {
+    display: none;
   }
   .ln-hills {
     height: 120px;
@@ -338,6 +360,7 @@
   background: rgb(246 220 156 / 0.6);
 }
 .lb.lb-night .ph-hero--night .bk-search {
+  color: var(--lb-ink);
   border-color: transparent;
   box-shadow:
     0 1px 2px rgb(10 8 40 / 0.2),
