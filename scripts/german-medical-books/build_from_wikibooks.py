@@ -177,6 +177,7 @@ DROP_SELECTORS = [
 ]
 
 
+NAV_NAMES = []  # the current book's chapter names, set per book
 REMOVED = []  # what the menu cleanup took out, printed per book so a person can check it
 NAV_SEP = re.compile(r"\s(?:-|–|·|•|\|)\s")
 
@@ -185,6 +186,14 @@ def is_nav_text(text):
     if not text:
         return False
     if text.startswith(("Buch-Navigation", "Zurück zur Übersicht")) and len(text) < 5000:
+        return True
+    if text.startswith("Haben Ihnen die Informationen") and len(text) < 600:
+        return True
+    if text.startswith("< ") and len(text) < 200:  # "< Buch | Kapitel" path line
+        return True
+    # a list made of this book's own chapter names (the menu many books repeat on every page)
+    hits = [n for n in NAV_NAMES if n in text]
+    if len(hits) >= max(6, len(NAV_NAMES) // 2) and len(text) < 1.8 * sum(map(len, hits)) + 200:
         return True
     if text.startswith("Haftungsausschluss und allgemeiner Hinweis") and len(text) < 1500:
         return True
@@ -238,7 +247,7 @@ def clean(html_text, chapter_title):
             REMOVED.append(t[:70])
             el.decompose()
     for s in root.find_all(string=True):
-        if s.strip() in ("Vorlage:Überarbeiten", "Vorlage:Unvollständig"):
+        if s.strip() in ("Vorlage:Überarbeiten", "Vorlage:Unvollständig") or "[[image:" in s:
             s.extract()
     for a in root.find_all("a"):
         a.unwrap()
@@ -397,6 +406,8 @@ def main(only, shard=None):
                 continue
             book_title = main_page["title"]
             chapters = []
+            NAV_NAMES[:] = sorted({n for n in (short(p["title"], book_title) for p in raw)
+                                   if len(n) >= 4})
             for p in raw:
                 body, n = clean(p["html"], p["title"])
                 if n < MIN_TEXT_CHARS:
