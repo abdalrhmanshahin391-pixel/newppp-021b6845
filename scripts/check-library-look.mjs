@@ -297,7 +297,19 @@ try {
       });
       await page.goto(`${origin}/books?lang=${lang}`);
       await page.locator("h1").first().waitFor();
-      await page.locator(".bk-feature").waitFor({ timeout: 15000 });
+      const logs = [];
+      page.on("console", (m) => logs.push(`${m.type()}: ${m.text()}`));
+      try {
+        await page.locator(".bk-feature").waitFor({ timeout: 15000 });
+      } catch (error) {
+        // Say what the page shows instead, so a failure can be read from the log.
+        console.log("Page errors:", errors);
+        console.log("Console:", logs.slice(0, 30));
+        console.log("Text:", (await page.locator("main").innerText()).slice(0, 1500));
+        const jpg = await page.screenshot({ type: "jpeg", quality: 55, fullPage: true });
+        console.log(`PREVIEW failed-${lang}-${width} ${jpg.toString("base64")}`);
+        throw error;
+      }
       await page.evaluate(() => document.fonts.ready);
       // Let the cards come in as they would on a slow scroll, then go back to the top.
       await page.evaluate(async () => {
