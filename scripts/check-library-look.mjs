@@ -138,7 +138,7 @@ export const supabase={from:query,rpc,auth,storage,channel,removeChannel:()=>{}}
 
 const FIXTURES = {
   "@tanstack/react-start": "export const useServerFn=f=>f;",
-  "react-i18next": `export function useTranslation(){const lang=new URLSearchParams(location.search).get('ui')||'en';return {i18n:{language:lang,changeLanguage(){}},t:k=>k}}`,
+  "react-i18next": `export function useTranslation(){const lang=window.__ui||'en';return {i18n:{language:lang,changeLanguage(){}},t:k=>k}}`,
   useAuth:
     "export function useAuth(){return {user:null,profile:null,loading:false,isAdmin:false}}\nexport async function refreshAuthProfile(){}",
   "legacy-client": FAKE_SUPABASE,
@@ -264,7 +264,7 @@ const server = createServer(async (req, res) => {
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   const lang = url.searchParams.get("ui") === "ar" ? "ar" : "en";
   res.end(
-    `<!doctype html><html lang="${lang}" dir="${lang === "ar" ? "rtl" : "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"></head><body style="margin:0"><div id="app"></div><script src="/client.js"></script></body></html>`,
+    `<!doctype html><html lang="${lang}" dir="${lang === "ar" ? "rtl" : "ltr"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"></head><body style="margin:0"><div id="app"></div><script>window.__ui="${lang}"</script><script src="/client.js"></script></body></html>`,
   );
 });
 await new Promise((done) =>
