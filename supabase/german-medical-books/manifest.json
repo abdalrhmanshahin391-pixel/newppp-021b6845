@@ -5,34 +5,34 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 28,
-    "bytes": 355198,
-    "chars": 25965,
+    "pages": 26,
+    "bytes": 178647,
+    "chars": 20560,
     "chapters": [
       {
         "title": "Anamnese und klinische Untersuchung: Internistisch",
         "revid": 412799,
-        "chars": 6045
+        "chars": 4964
       },
       {
         "title": "Anamnese und klinische Untersuchung: Neurologisch",
         "revid": 770144,
-        "chars": 8591
+        "chars": 7510
       },
       {
         "title": "Anamnese und klinische Untersuchung: Orthopädisch",
         "revid": 282900,
-        "chars": 1644
+        "chars": 563
       },
       {
         "title": "Anamnese und klinische Untersuchung: Urologisch",
         "revid": 281958,
-        "chars": 2161
+        "chars": 1080
       },
       {
         "title": "Anamnese und klinische Untersuchung: Psychiatrisch",
         "revid": 830314,
-        "chars": 7524
+        "chars": 6443
       }
     ]
   },
@@ -42,49 +42,49 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 62,
-    "bytes": 602206,
-    "chars": 65067,
+    "pages": 61,
+    "bytes": 255369,
+    "chars": 56419,
     "chapters": [
       {
         "title": "Augenheilkunde: Einführung",
         "revid": 638162,
-        "chars": 3696
+        "chars": 2615
       },
       {
         "title": "Augenheilkunde: Orbita, Tränenwege und Augenlid",
         "revid": 392857,
-        "chars": 8433
+        "chars": 7352
       },
       {
         "title": "Augenheilkunde: Konjunktiva, Kornea und Sklera",
         "revid": 799222,
-        "chars": 11829
+        "chars": 10748
       },
       {
         "title": "Augenheilkunde: Vordere Augenkammer und Linse",
         "revid": 977932,
-        "chars": 10339
+        "chars": 9258
       },
       {
         "title": "Augenheilkunde: Uvea und Glaskörper",
         "revid": 424195,
-        "chars": 4654
+        "chars": 3573
       },
       {
         "title": "Augenheilkunde: Retina und Sehbahn",
         "revid": 957561,
-        "chars": 13715
+        "chars": 12634
       },
       {
         "title": "Augenheilkunde: Strabismus und Sehbehinderung",
         "revid": 956760,
-        "chars": 6249
+        "chars": 5168
       },
       {
         "title": "Augenheilkunde: Querbeet",
         "revid": 578707,
-        "chars": 6152
+        "chars": 5071
       }
     ]
   },
@@ -95,7 +95,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 126,
-    "bytes": 1789033,
+    "bytes": 779542,
     "chars": 280104,
     "chapters": [
       {
@@ -227,7 +227,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 588,
-    "bytes": 11095996,
+    "bytes": 2751031,
     "chars": 810836,
     "chapters": [
       {
@@ -1338,9 +1338,9 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 126,
-    "bytes": 1326014,
-    "chars": 122597,
+    "pages": 122,
+    "bytes": 593138,
+    "chars": 115198,
     "chapters": [
       {
         "title": "Chirurgie: AC - Wunden",
@@ -1440,7 +1440,7 @@
       {
         "title": "Chirurgie: UC - Verletzungen der unteren Extremität",
         "revid": 334427,
-        "chars": 6395
+        "chars": 5497
       },
       {
         "title": "Chirurgie: UC - Polytrauma",
@@ -1465,7 +1465,7 @@
       {
         "title": "Chirurgie: NC - Fehlbildungen",
         "revid": 314434,
-        "chars": 5777
+        "chars": 2868
       },
       {
         "title": "Chirurgie: NC - Liquorzirkulationsstörungen",
@@ -1480,22 +1480,22 @@
       {
         "title": "Chirurgie: NC - Raumfordernde Prozesse",
         "revid": 613090,
-        "chars": 12226
+        "chars": 11328
       },
       {
         "title": "Chirurgie: NC - Zerebrovaskuläre Erkrankungen",
         "revid": 544073,
-        "chars": 7209
+        "chars": 6311
       },
       {
         "title": "Chirurgie: NC - Erkrankungen von Wirbelsäule und RM",
         "revid": 673522,
-        "chars": 5146
+        "chars": 4248
       },
       {
         "title": "Chirurgie: NC - Schädel-Hirn-Trauma",
         "revid": 760569,
-        "chars": 3409
+        "chars": 2511
       }
     ]
   },
@@ -1506,7 +1506,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 82,
-    "bytes": 707146,
+    "bytes": 369638,
     "chars": 70724,
     "chapters": [
       {
@@ -1747,89 +1747,74 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 61,
-    "bytes": 436235,
-    "chars": 80337,
+    "pages": 50,
+    "bytes": 217347,
+    "chars": 61372,
     "chapters": [
       {
         "title": "Dermatologie: Einleitung",
         "revid": 229643,
-        "chars": 1840
+        "chars": 676
       },
       {
         "title": "Dermatologie: Anatomie und Physiologie der Haut",
         "revid": 868576,
-        "chars": 10371
+        "chars": 9207
       },
       {
         "title": "Dermatologie: Diagnostik von Hauterkrankungen",
         "revid": 785225,
-        "chars": 1893
-      },
-      {
-        "title": "Dermatologie: Therapeutische Möglichkeiten",
-        "revid": 229648,
-        "chars": 1171
+        "chars": 729
       },
       {
         "title": "Dermatologie: Symptome der Haut",
         "revid": 266381,
-        "chars": 3794
-      },
-      {
-        "title": "Dermatologie: Effloreszenzenlehre",
-        "revid": 229655,
-        "chars": 1250
+        "chars": 2630
       },
       {
         "title": "Dermatologie: Fehlbildungen der Haut",
         "revid": 937137,
-        "chars": 2479
-      },
-      {
-        "title": "Dermatologie: Allergologie",
-        "revid": 229654,
-        "chars": 1171
+        "chars": 1315
       },
       {
         "title": "Dermatologie: Urtikaria",
         "revid": 229652,
-        "chars": 2103
+        "chars": 939
       },
       {
         "title": "Dermatologie: Psoriasis",
         "revid": 890255,
-        "chars": 15410
+        "chars": 14246
       },
       {
         "title": "Dermatologie: Ekzeme",
         "revid": 388996,
-        "chars": 2396
+        "chars": 1232
       },
       {
         "title": "Dermatologie: Rosazea",
         "revid": 874562,
-        "chars": 3896
+        "chars": 2732
       },
       {
         "title": "Dermatologie: Erkrankungen der Haare",
         "revid": 890369,
-        "chars": 14997
+        "chars": 13833
       },
       {
         "title": "Dermatologie: Pilzerkrankungen der Haut",
         "revid": 874667,
-        "chars": 1548
+        "chars": 384
       },
       {
         "title": "Dermatologie: Sonnenlicht und Hautalterung",
         "revid": 620438,
-        "chars": 4863
+        "chars": 3699
       },
       {
         "title": "Dermatologie: Tumoren der Haut",
         "revid": 874668,
-        "chars": 11155
+        "chars": 9750
       }
     ]
   },
@@ -1839,19 +1824,19 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 72,
-    "bytes": 797793,
-    "chars": 67822,
+    "pages": 64,
+    "bytes": 356779,
+    "chars": 51565,
     "chapters": [
       {
         "title": "Differentialdiagnose: Akutes Abdomen",
         "revid": 609984,
-        "chars": 2816
+        "chars": 1735
       },
       {
         "title": "Differentialdiagnose: Aszites",
         "revid": 344524,
-        "chars": 3119
+        "chars": 2038
       },
       {
         "title": "Differentialdiagnose: Arthritis",
@@ -1861,72 +1846,72 @@
       {
         "title": "Differentialdiagnose: Augenschmerzen",
         "revid": 376363,
-        "chars": 2551
+        "chars": 1470
       },
       {
         "title": "Differentialdiagnose: Dementielles Syndrom",
         "revid": 220934,
-        "chars": 1458
+        "chars": 377
       },
       {
         "title": "Differentialdiagnose: Diarrhoe",
         "revid": 392830,
-        "chars": 3371
+        "chars": 2290
       },
       {
         "title": "Differentialdiagnose: Dyspnoe",
         "revid": 679477,
-        "chars": 2577
+        "chars": 1496
       },
       {
         "title": "Differentialdiagnose: Dysphagie",
         "revid": 392831,
-        "chars": 3339
+        "chars": 2258
       },
       {
         "title": "Differentialdiagnose: Fieber",
         "revid": 1076018,
-        "chars": 17818
+        "chars": 17776
       },
       {
         "title": "Differentialdiagnose: Unklare Gewichtsabnahme und AZ-Verschlechterung",
         "revid": 349573,
-        "chars": 2618
+        "chars": 1537
       },
       {
         "title": "Differentialdiagnose: Hämatemesis",
         "revid": 344531,
-        "chars": 2601
+        "chars": 1520
       },
       {
         "title": "Differentialdiagnose: Husten",
         "revid": 834178,
-        "chars": 2826
+        "chars": 1745
       },
       {
         "title": "Differentialdiagnose: Ikterus",
         "revid": 834176,
-        "chars": 2521
+        "chars": 1440
       },
       {
         "title": "Differentialdiagnose: Kopfschmerzen",
         "revid": 240557,
-        "chars": 1777
+        "chars": 696
       },
       {
         "title": "Differentialdiagnose: Polydipsie",
         "revid": 829659,
-        "chars": 3203
+        "chars": 2122
       },
       {
         "title": "Differentialdiagnose: Synkope",
         "revid": 890528,
-        "chars": 7863
+        "chars": 6782
       },
       {
         "title": "Differentialdiagnose: Thoraxschmerz",
         "revid": 344532,
-        "chars": 6344
+        "chars": 5263
       }
     ]
   },
@@ -1936,104 +1921,104 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 67,
-    "bytes": 989767,
-    "chars": 115872,
+    "pages": 61,
+    "bytes": 360306,
+    "chars": 75887,
     "chapters": [
       {
         "title": "Elektrokardiographie: Vorwort",
         "revid": 375854,
-        "chars": 3610
+        "chars": 1511
       },
       {
         "title": "Elektrokardiographie: Anatomie und Physiologie",
         "revid": 362478,
-        "chars": 8272
+        "chars": 6173
       },
       {
         "title": "Elektrokardiographie: Eichung, Spannungen und Herzfrequenz",
         "revid": 936740,
-        "chars": 5871
+        "chars": 3772
       },
       {
         "title": "Elektrokardiographie: Ableitungen der Frontalebene und Achsen",
         "revid": 1027961,
-        "chars": 14657
+        "chars": 12558
       },
       {
         "title": "Elektrokardiographie: Ableitungen der Horizontalebene und 3D-Repräsentation",
         "revid": 191922,
-        "chars": 3167
+        "chars": 1068
       },
       {
         "title": "Elektrokardiographie: Myokardhypertrophie",
         "revid": 191928,
-        "chars": 3045
+        "chars": 946
       },
       {
         "title": "Elektrokardiographie: P-Welle und PQ-Zeit",
         "revid": 810699,
-        "chars": 4117
+        "chars": 2018
       },
       {
         "title": "Elektrokardiographie: QRS-Komplex",
         "revid": 396654,
-        "chars": 4531
+        "chars": 2432
       },
       {
         "title": "Elektrokardiographie: T-Welle und QT-Zeit",
         "revid": 766200,
-        "chars": 6107
+        "chars": 4008
       },
       {
         "title": "Elektrokardiographie: Schenkelblock",
         "revid": 1035714,
-        "chars": 7035
+        "chars": 4936
       },
       {
         "title": "Elektrokardiographie: Akuter Myokardinfarkt",
         "revid": 704875,
-        "chars": 5396
+        "chars": 3297
       },
       {
         "title": "Elektrokardiographie: Myo- und Perikarditis",
         "revid": 196787,
-        "chars": 3519
+        "chars": 1420
       },
       {
         "title": "Elektrokardiographie: ST-Senkungen",
         "revid": 679958,
-        "chars": 3353
+        "chars": 1254
       },
       {
         "title": "Elektrokardiographie: Rhythmusstörungen",
         "revid": 891189,
-        "chars": 20871
+        "chars": 18772
       },
       {
         "title": "Elektrokardiographie: Elektrolytverschiebungen und Intoxikation",
         "revid": 355291,
-        "chars": 2829
+        "chars": 730
       },
       {
         "title": "Elektrokardiographie: Praktische Auswertung des EKGs",
         "revid": 630323,
-        "chars": 5988
+        "chars": 3889
       },
       {
         "title": "Elektrokardiographie: Geschichte des EKGs",
         "revid": 718630,
-        "chars": 4133
+        "chars": 2034
       },
       {
         "title": "Elektrokardiographie: Geräte und Hersteller",
         "revid": 784534,
-        "chars": 4958
+        "chars": 2859
       },
       {
         "title": "Elektrokardiographie: Index",
         "revid": 630329,
-        "chars": 4413
+        "chars": 2210
       }
     ]
   },
@@ -2044,7 +2029,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 281,
-    "bytes": 3378500,
+    "bytes": 1521696,
     "chars": 561786,
     "chapters": [
       {
@@ -2116,7 +2101,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 129,
-    "bytes": 991510,
+    "bytes": 503827,
     "chars": 131263,
     "chapters": [
       {
@@ -2448,7 +2433,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 32,
-    "bytes": 380347,
+    "bytes": 196741,
     "chars": 51328,
     "chapters": [
       {
@@ -2500,7 +2485,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 69,
-    "bytes": 774167,
+    "bytes": 385281,
     "chars": 116513,
     "chapters": [
       {
@@ -2561,99 +2546,99 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 80,
-    "bytes": 769426,
-    "chars": 77116,
+    "pages": 76,
+    "bytes": 322724,
+    "chars": 62792,
     "chapters": [
       {
         "title": "Histologie: Einführung",
         "revid": 555005,
-        "chars": 3382
+        "chars": 2592
       },
       {
         "title": "Histologie: Epithelgewebe",
         "revid": 849002,
-        "chars": 11277
+        "chars": 10487
       },
       {
         "title": "Histologie: Binde- und Stützgewebe",
         "revid": 978224,
-        "chars": 15431
+        "chars": 14641
       },
       {
         "title": "Histologie: Muskelgewebe",
         "revid": 855458,
-        "chars": 2777
+        "chars": 1987
       },
       {
         "title": "Histologie: Nervengewebe",
         "revid": 1077494,
-        "chars": 2018
+        "chars": 1228
       },
       {
         "title": "Histologie: Haut",
         "revid": 364074,
-        "chars": 2104
+        "chars": 1314
       },
       {
         "title": "Histologie: Herz und Gefäße",
         "revid": 775672,
-        "chars": 2739
+        "chars": 1949
       },
       {
         "title": "Histologie: Atemwege, Lunge und Pleura",
         "revid": 775673,
-        "chars": 3547
+        "chars": 2757
       },
       {
         "title": "Histologie: Magen-Darm-Trakt",
         "revid": 906971,
-        "chars": 11584
+        "chars": 10794
       },
       {
         "title": "Histologie: Nieren und Harnwege",
         "revid": 763956,
-        "chars": 1822
+        "chars": 1032
       },
       {
         "title": "Histologie: Weibliche Geschlechtsorgane",
         "revid": 405799,
-        "chars": 3281
+        "chars": 2491
       },
       {
         "title": "Histologie: Männliche Geschlechtsorgane",
         "revid": 433467,
-        "chars": 1162
+        "chars": 372
       },
       {
         "title": "Histologie: Endokrinium",
         "revid": 364084,
-        "chars": 2965
+        "chars": 2175
       },
       {
         "title": "Histologie: Nervensystem",
         "revid": 328846,
-        "chars": 1809
+        "chars": 1019
       },
       {
         "title": "Histologie: Blutbildung und peripheres Blut",
         "revid": 838080,
-        "chars": 3718
+        "chars": 2928
       },
       {
         "title": "Histologie: Lymphatisches System",
         "revid": 420594,
-        "chars": 3930
+        "chars": 3140
       },
       {
         "title": "Histologie: Methoden",
         "revid": 782375,
-        "chars": 2086
+        "chars": 1296
       },
       {
         "title": "Histologie: Glossar",
         "revid": 762789,
-        "chars": 1484
+        "chars": 590
       }
     ]
   },
@@ -2663,59 +2648,59 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 73,
-    "bytes": 666383,
-    "chars": 75660,
+    "pages": 65,
+    "bytes": 277045,
+    "chars": 64850,
     "chapters": [
       {
         "title": "HNO-Heilkunde: Ohr",
         "revid": 564878,
-        "chars": 18505
+        "chars": 17424
       },
       {
         "title": "HNO-Heilkunde: Nase, Nebenhöhlen und Mittelgesicht",
         "revid": 644596,
-        "chars": 9457
+        "chars": 8376
       },
       {
         "title": "HNO-Heilkunde: Mundhöhle und Speicheldrüsen",
         "revid": 428256,
-        "chars": 5495
+        "chars": 4414
       },
       {
         "title": "HNO-Heilkunde: Pharynx",
         "revid": 957000,
-        "chars": 4299
+        "chars": 3218
       },
       {
         "title": "HNO-Heilkunde: Larynx",
         "revid": 786244,
-        "chars": 8850
+        "chars": 7769
       },
       {
         "title": "HNO-Heilkunde: Halsweichteile und äußere Haut",
         "revid": 571018,
-        "chars": 3744
+        "chars": 2663
       },
       {
         "title": "HNO-Heilkunde: Trachea",
         "revid": 956703,
-        "chars": 2507
+        "chars": 1426
       },
       {
         "title": "HNO-Heilkunde: Ösophagus",
         "revid": 401763,
-        "chars": 3818
+        "chars": 2737
       },
       {
         "title": "HNO-Heilkunde: Stimme, Sprache und Schlafstörungen",
         "revid": 957578,
-        "chars": 14672
+        "chars": 13591
       },
       {
         "title": "HNO-Heilkunde: Plastische und ästhetische Chirurgie",
         "revid": 189522,
-        "chars": 4313
+        "chars": 3232
       }
     ]
   },
@@ -2725,54 +2710,54 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 52,
-    "bytes": 574853,
-    "chars": 48590,
+    "pages": 50,
+    "bytes": 237495,
+    "chars": 38861,
     "chapters": [
       {
         "title": "Innere Medizin: Arterielle Hypertonie",
         "revid": 357166,
-        "chars": 6466
+        "chars": 5385
       },
       {
         "title": "Innere Medizin: Herzinfarkt",
         "revid": 578091,
-        "chars": 5749
+        "chars": 4668
       },
       {
         "title": "Innere Medizin: Akute Pankreatitis",
         "revid": 453430,
-        "chars": 3660
+        "chars": 2579
       },
       {
         "title": "Innere Medizin: Leberzirrhose",
         "revid": 654909,
-        "chars": 6769
+        "chars": 5688
       },
       {
         "title": "Innere Medizin: Chronische Niereninsuffizienz",
         "revid": 363176,
-        "chars": 5084
+        "chars": 4003
       },
       {
         "title": "Innere Medizin: Peritonealdialyse",
         "revid": 956758,
-        "chars": 2042
+        "chars": 961
       },
       {
         "title": "Innere Medizin: Säure-Basen-Haushalt",
         "revid": 369009,
-        "chars": 5119
+        "chars": 4038
       },
       {
         "title": "Innere Medizin: Hypothyreose",
         "revid": 365907,
-        "chars": 4113
+        "chars": 3032
       },
       {
         "title": "Innere Medizin: Anämie",
         "revid": 413653,
-        "chars": 5259
+        "chars": 4178
       },
       {
         "title": "Innere Medizin: Abstellplatz",
@@ -2787,49 +2772,49 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 38,
-    "bytes": 321652,
-    "chars": 42669,
+    "pages": 36,
+    "bytes": 166724,
+    "chars": 34021,
     "chapters": [
       {
         "title": "Klinische Humangenetik: Chromosomale Störungen",
         "revid": 868054,
-        "chars": 5840
+        "chars": 4759
       },
       {
         "title": "Klinische Humangenetik: Imprinting-Fehler",
         "revid": 525817,
-        "chars": 3849
+        "chars": 2768
       },
       {
         "title": "Klinische Humangenetik: Geschlechtsdifferenzierungsstörungen",
         "revid": 393888,
-        "chars": 4218
+        "chars": 3137
       },
       {
         "title": "Klinische Humangenetik: Monogene Erbkrankheiten",
         "revid": 645981,
-        "chars": 14416
+        "chars": 13335
       },
       {
         "title": "Klinische Humangenetik: Trinukleotiderkrankungen",
         "revid": 393896,
-        "chars": 5384
+        "chars": 4303
       },
       {
         "title": "Klinische Humangenetik: Mitochondriopathien",
         "revid": 393892,
-        "chars": 2675
+        "chars": 1594
       },
       {
         "title": "Klinische Humangenetik: Multifaktorielle Erkrankungen",
         "revid": 393893,
-        "chars": 2297
+        "chars": 1216
       },
       {
         "title": "Klinische Humangenetik: Familiäre Tumorerkrankungen",
         "revid": 393897,
-        "chars": 3990
+        "chars": 2909
       }
     ]
   },
@@ -2839,94 +2824,94 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 135,
-    "bytes": 1205447,
-    "chars": 142594,
+    "pages": 125,
+    "bytes": 435903,
+    "chars": 117625,
     "chapters": [
       {
         "title": "Labormedizin: Einführung",
         "revid": 367493,
-        "chars": 4025
+        "chars": 2944
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen",
         "revid": 365889,
-        "chars": 1435
+        "chars": 354
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Grundlagen und Präanalytik",
         "revid": 1083475,
-        "chars": 5139
+        "chars": 4058
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Hämatologie",
         "revid": 600456,
-        "chars": 10339
+        "chars": 9258
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Elektrolyte",
         "revid": 695759,
-        "chars": 5377
+        "chars": 4296
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Herz",
         "revid": 384541,
-        "chars": 8776
+        "chars": 7695
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Leber",
         "revid": 576174,
-        "chars": 10003
+        "chars": 8922
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Pankreas",
         "revid": 576039,
-        "chars": 3968
+        "chars": 2887
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Magen-Darm-Trakt",
         "revid": 380769,
-        "chars": 3137
+        "chars": 2056
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Niere",
         "revid": 897499,
-        "chars": 8016
+        "chars": 6935
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Stoffwechsel",
         "revid": 856267,
-        "chars": 18568
+        "chars": 17487
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Hormonsystem",
         "revid": 669298,
-        "chars": 5855
+        "chars": 4774
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Entzündung",
         "revid": 821905,
-        "chars": 12701
+        "chars": 11620
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Sonstiges",
         "revid": 576122,
-        "chars": 2533
+        "chars": 1452
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Gerinnung",
         "revid": 374337,
-        "chars": 4093
+        "chars": 3012
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Blutgasanalyse (BGA)",
         "revid": 465179,
-        "chars": 2009
+        "chars": 928
       },
       {
         "title": "Labormedizin: Blut-Untersuchungen - Tumormarker",
         "revid": 380807,
-        "chars": 1769
+        "chars": 688
       },
       {
         "title": "Labormedizin: Infektiologie",
@@ -2936,32 +2921,27 @@
       {
         "title": "Labormedizin: Blut-Untersuchungen - Pharmaka und Toxine",
         "revid": 395868,
-        "chars": 2295
+        "chars": 1214
       },
       {
         "title": "Labormedizin: Urin-Diagnostik",
         "revid": 573823,
-        "chars": 1631
-      },
-      {
-        "title": "Labormedizin: Stuhl-Diagnostik",
-        "revid": 363449,
-        "chars": 1187
+        "chars": 550
       },
       {
         "title": "Labormedizin: Liquor-Diagnostik",
         "revid": 550629,
-        "chars": 1324
+        "chars": 243
       },
       {
         "title": "Labormedizin: Ergüsse",
         "revid": 364370,
-        "chars": 2230
+        "chars": 1149
       },
       {
         "title": "Labormedizin: Normalwerte",
         "revid": 839136,
-        "chars": 16054
+        "chars": 14973
       }
     ]
   },
@@ -2971,24 +2951,14 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 84,
-    "bytes": 1378752,
-    "chars": 113503,
+    "pages": 78,
+    "bytes": 499988,
+    "chars": 106810,
     "chapters": [
       {
         "title": "Leber: Vorwort",
         "revid": 371118,
         "chars": 546
-      },
-      {
-        "title": "Leber: Fragen",
-        "revid": 1079832,
-        "chars": 6098
-      },
-      {
-        "title": "Leber: Aktuelles",
-        "revid": 371116,
-        "chars": 553
       },
       {
         "title": "Leber: Abk",
@@ -3048,12 +3018,12 @@
       {
         "title": "Leber: Alkohol",
         "revid": 877769,
-        "chars": 5819
+        "chars": 5798
       },
       {
         "title": "Leber: Andere",
         "revid": 371162,
-        "chars": 161
+        "chars": 140
       },
       {
         "title": "Leber: Experten",
@@ -3088,24 +3058,14 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 114,
-    "bytes": 1322252,
-    "chars": 226489,
+    "pages": 110,
+    "bytes": 615969,
+    "chars": 219963,
     "chapters": [
       {
         "title": "Lunge: Vorwort",
         "revid": 360552,
-        "chars": 573
-      },
-      {
-        "title": "Lunge: Fragen",
-        "revid": 680667,
-        "chars": 5132
-      },
-      {
-        "title": "Lunge: Aktuelles",
-        "revid": 435856,
-        "chars": 1100
+        "chars": 552
       },
       {
         "title": "Lunge: Abk",
@@ -3115,32 +3075,32 @@
       {
         "title": "Lunge: Allgemeines",
         "revid": 897489,
-        "chars": 1086
+        "chars": 1065
       },
       {
         "title": "Lunge: Anatomie",
         "revid": 906527,
-        "chars": 5507
+        "chars": 5486
       },
       {
         "title": "Lunge: Biochemie",
         "revid": 480893,
-        "chars": 3977
+        "chars": 3956
       },
       {
         "title": "Lunge: Entwicklung",
         "revid": 450428,
-        "chars": 3263
+        "chars": 3242
       },
       {
         "title": "Lunge: Symptome",
         "revid": 399971,
-        "chars": 2245
+        "chars": 2224
       },
       {
         "title": "Lunge: Untersuchung",
         "revid": 825559,
-        "chars": 9143
+        "chars": 9122
       },
       {
         "title": "Lunge: ICD",
@@ -3150,12 +3110,12 @@
       {
         "title": "Lunge: Krankheit",
         "revid": 1076094,
-        "chars": 111325
+        "chars": 111304
       },
       {
         "title": "Lunge: Mikrobiologie",
         "revid": 392819,
-        "chars": 3163
+        "chars": 3142
       },
       {
         "title": "Lunge: Fall",
@@ -3165,22 +3125,22 @@
       {
         "title": "Lunge: Therapie",
         "revid": 399967,
-        "chars": 4096
+        "chars": 4075
       },
       {
         "title": "Lunge: Rauchen",
         "revid": 371833,
-        "chars": 505
+        "chars": 484
       },
       {
         "title": "Lunge: Experten",
         "revid": 911465,
-        "chars": 6609
+        "chars": 6588
       },
       {
         "title": "Lunge: Geschichte",
         "revid": 664107,
-        "chars": 8200
+        "chars": 8179
       },
       {
         "title": "Lunge: Liste",
@@ -3190,7 +3150,7 @@
       {
         "title": "Lunge: Links",
         "revid": 849093,
-        "chars": 2217
+        "chars": 2196
       }
     ]
   },
@@ -3201,13 +3161,13 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 52,
-    "bytes": 670305,
-    "chars": 49414,
+    "bytes": 258662,
+    "chars": 48333,
     "chapters": [
       {
         "title": "Medikamente in der präklinischen Notfallmedizin",
         "revid": 958878,
-        "chars": 49414
+        "chars": 48333
       }
     ]
   },
@@ -3217,139 +3177,44 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 47,
-    "bytes": 439496,
-    "chars": 21104,
+    "pages": 15,
+    "bytes": 91962,
+    "chars": 5080,
     "chapters": [
-      {
-        "title": "Medizinische Abkürzungen: A",
-        "revid": 641807,
-        "chars": 1818
-      },
       {
         "title": "Medizinische Abkürzungen: B",
         "revid": 641802,
-        "chars": 887
-      },
-      {
-        "title": "Medizinische Abkürzungen: C",
-        "revid": 571680,
-        "chars": 1307
-      },
-      {
-        "title": "Medizinische Abkürzungen: D",
-        "revid": 807985,
-        "chars": 878
-      },
-      {
-        "title": "Medizinische Abkürzungen: E",
-        "revid": 892924,
-        "chars": 1463
-      },
-      {
-        "title": "Medizinische Abkürzungen: F",
-        "revid": 568624,
-        "chars": 646
+        "chars": 683
       },
       {
         "title": "Medizinische Abkürzungen: G",
         "revid": 590276,
-        "chars": 942
+        "chars": 738
       },
       {
         "title": "Medizinische Abkürzungen: H",
         "revid": 568621,
-        "chars": 971
+        "chars": 767
       },
       {
         "title": "Medizinische Abkürzungen: I",
         "revid": 721621,
-        "chars": 824
-      },
-      {
-        "title": "Medizinische Abkürzungen: J",
-        "revid": 641804,
-        "chars": 225
-      },
-      {
-        "title": "Medizinische Abkürzungen: K",
-        "revid": 807765,
-        "chars": 466
-      },
-      {
-        "title": "Medizinische Abkürzungen: L",
-        "revid": 807984,
-        "chars": 805
-      },
-      {
-        "title": "Medizinische Abkürzungen: M",
-        "revid": 638842,
-        "chars": 935
-      },
-      {
-        "title": "Medizinische Abkürzungen: N",
-        "revid": 892923,
-        "chars": 706
+        "chars": 620
       },
       {
         "title": "Medizinische Abkürzungen: O",
         "revid": 892922,
-        "chars": 531
+        "chars": 327
       },
       {
         "title": "Medizinische Abkürzungen: P",
         "revid": 534097,
-        "chars": 1720
-      },
-      {
-        "title": "Medizinische Abkürzungen: Q",
-        "revid": 268365,
-        "chars": 250
-      },
-      {
-        "title": "Medizinische Abkürzungen: R",
-        "revid": 364469,
-        "chars": 686
-      },
-      {
-        "title": "Medizinische Abkürzungen: S",
-        "revid": 641803,
-        "chars": 937
-      },
-      {
-        "title": "Medizinische Abkürzungen: T",
-        "revid": 641800,
-        "chars": 966
-      },
-      {
-        "title": "Medizinische Abkürzungen: U",
-        "revid": 551378,
-        "chars": 810
+        "chars": 1516
       },
       {
         "title": "Medizinische Abkürzungen: V",
         "revid": 588771,
-        "chars": 633
-      },
-      {
-        "title": "Medizinische Abkürzungen: W",
-        "revid": 345471,
-        "chars": 944
-      },
-      {
-        "title": "Medizinische Abkürzungen: X",
-        "revid": 641805,
-        "chars": 225
-      },
-      {
-        "title": "Medizinische Abkürzungen: Y",
-        "revid": 641806,
-        "chars": 225
-      },
-      {
-        "title": "Medizinische Abkürzungen: Z",
-        "revid": 360778,
-        "chars": 304
+        "chars": 429
       }
     ]
   },
@@ -3359,94 +3224,89 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 76,
-    "bytes": 701507,
-    "chars": 83417,
+    "pages": 67,
+    "bytes": 299425,
+    "chars": 67164,
     "chapters": [
       {
         "title": "Medizinische Biologie: Die Zelle",
         "revid": 630082,
-        "chars": 2517
+        "chars": 1567
       },
       {
         "title": "Medizinische Biologie: Zellkompartimente",
         "revid": 824613,
-        "chars": 2878
+        "chars": 1928
       },
       {
         "title": "Medizinische Biologie: Zellstoffwechsel",
         "revid": 585107,
-        "chars": 5410
+        "chars": 4460
       },
       {
         "title": "Medizinische Biologie: Biologische Membranen und Signaltransduktion",
         "revid": 721067,
-        "chars": 9976
+        "chars": 9026
       },
       {
         "title": "Medizinische Biologie: Zellkern",
         "revid": 894365,
-        "chars": 3917
+        "chars": 2967
       },
       {
         "title": "Medizinische Biologie: Endoplasmatisches Retikulum und Ribosomen",
         "revid": 585151,
-        "chars": 4967
+        "chars": 4017
       },
       {
         "title": "Medizinische Biologie: Golgi-Apparat",
         "revid": 585153,
-        "chars": 1174
-      },
-      {
-        "title": "Medizinische Biologie: Lysosomen",
-        "revid": 585142,
-        "chars": 949
+        "chars": 224
       },
       {
         "title": "Medizinische Biologie: Peroxisomen",
         "revid": 585109,
-        "chars": 1998
+        "chars": 1048
       },
       {
         "title": "Medizinische Biologie: Mitochondrien",
         "revid": 585152,
-        "chars": 3410
+        "chars": 2460
       },
       {
         "title": "Medizinische Biologie: Zytoskelett",
         "revid": 585155,
-        "chars": 2328
+        "chars": 1378
       },
       {
         "title": "Medizinische Biologie: Zell-Zell-Kontakte",
         "revid": 585111,
-        "chars": 5200
+        "chars": 4250
       },
       {
         "title": "Medizinische Biologie: Zellzyklus",
         "revid": 766121,
-        "chars": 7573
+        "chars": 6623
       },
       {
         "title": "Medizinische Biologie: Einführung in die Humangenetik",
         "revid": 585115,
-        "chars": 18704
+        "chars": 17754
       },
       {
         "title": "Medizinische Biologie: Einführung in die Mikrobiologie",
         "revid": 1031370,
-        "chars": 7146
+        "chars": 6196
       },
       {
         "title": "Medizinische Biologie: Entstehung des Lebens und Evolution",
         "revid": 585121,
-        "chars": 2084
+        "chars": 1134
       },
       {
         "title": "Medizinische Biologie: Glossar",
         "revid": 762074,
-        "chars": 3186
+        "chars": 2132
       }
     ]
   },
@@ -3457,18 +3317,18 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 67,
-    "bytes": 550741,
-    "chars": 63856,
+    "bytes": 206810,
+    "chars": 61694,
     "chapters": [
       {
         "title": "Medizinische Fragensammlung/ Fragen",
         "revid": 1004111,
-        "chars": 59909
+        "chars": 58828
       },
       {
         "title": "Medizinische Fragensammlung/ Antworten",
         "revid": 922538,
-        "chars": 3947
+        "chars": 2866
       }
     ]
   },
@@ -3478,64 +3338,64 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 181,
-    "bytes": 1856508,
-    "chars": 324094,
+    "pages": 175,
+    "bytes": 810937,
+    "chars": 305405,
     "chapters": [
       {
         "title": "Medizinische Mikrobiologie: Einführung",
         "revid": 1076829,
-        "chars": 57681
+        "chars": 55982
       },
       {
         "title": "Medizinische Mikrobiologie: Immunologie",
         "revid": 1042782,
-        "chars": 95501
+        "chars": 93802
       },
       {
         "title": "Medizinische Mikrobiologie: Mikrobiologische Diagnostik",
         "revid": 1042783,
-        "chars": 40296
+        "chars": 38597
       },
       {
         "title": "Medizinische Mikrobiologie: Prionen",
         "revid": 1042784,
-        "chars": 40640
+        "chars": 38941
       },
       {
         "title": "Medizinische Mikrobiologie: Allgemeine Virologie",
         "revid": 682659,
-        "chars": 15949
+        "chars": 14250
       },
       {
         "title": "Medizinische Mikrobiologie: Spezielle Virologie",
         "revid": 609781,
-        "chars": 5694
+        "chars": 3995
       },
       {
         "title": "Medizinische Mikrobiologie: Allgemeine Bakteriologie",
         "revid": 956643,
-        "chars": 34561
+        "chars": 32862
       },
       {
         "title": "Medizinische Mikrobiologie: Spezielle Bakteriologie",
         "revid": 819598,
-        "chars": 4555
+        "chars": 2856
       },
       {
         "title": "Medizinische Mikrobiologie: Mykologie",
         "revid": 1000553,
-        "chars": 24313
+        "chars": 22614
       },
       {
         "title": "Medizinische Mikrobiologie: Parasitologie",
         "revid": 182401,
-        "chars": 2007
+        "chars": 308
       },
       {
         "title": "Medizinische Mikrobiologie: Sitemap",
         "revid": 221809,
-        "chars": 2897
+        "chars": 1198
       }
     ]
   },
@@ -3546,7 +3406,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 70,
-    "bytes": 899957,
+    "bytes": 326328,
     "chars": 101184,
     "chapters": [
       {
@@ -3617,74 +3477,64 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 58,
-    "bytes": 648140,
-    "chars": 55238,
+    "pages": 56,
+    "bytes": 290247,
+    "chars": 53475,
     "chapters": [
       {
         "title": "Niere: Vorwort",
         "revid": 363975,
-        "chars": 311
-      },
-      {
-        "title": "Niere: Fragen",
-        "revid": 574636,
-        "chars": 945
-      },
-      {
-        "title": "Niere: Aktuelles",
-        "revid": 363978,
-        "chars": 566
+        "chars": 290
       },
       {
         "title": "Niere: Allgemeines",
         "revid": 1053994,
-        "chars": 1521
+        "chars": 1500
       },
       {
         "title": "Niere: Anatomie",
         "revid": 576745,
-        "chars": 10020
+        "chars": 9999
       },
       {
         "title": "Niere: Biochemie",
         "revid": 392800,
-        "chars": 376
+        "chars": 355
       },
       {
         "title": "Niere: Entwicklung",
         "revid": 613277,
-        "chars": 1251
+        "chars": 1230
       },
       {
         "title": "Niere: Symptome",
         "revid": 696244,
-        "chars": 764
+        "chars": 743
       },
       {
         "title": "Niere: Untersuchung",
         "revid": 735187,
-        "chars": 8196
+        "chars": 8175
       },
       {
         "title": "Niere: Krankheit",
         "revid": 842591,
-        "chars": 24806
+        "chars": 24785
       },
       {
         "title": "Niere: Therapie",
         "revid": 382103,
-        "chars": 292
+        "chars": 271
       },
       {
         "title": "Niere: Experten",
         "revid": 364012,
-        "chars": 583
+        "chars": 562
       },
       {
         "title": "Niere: Verein",
         "revid": 364246,
-        "chars": 1980
+        "chars": 1959
       },
       {
         "title": "Niere: Liste",
@@ -3694,7 +3544,7 @@
       {
         "title": "Niere: Links",
         "revid": 644702,
-        "chars": 1090
+        "chars": 1069
       }
     ]
   },
@@ -3704,74 +3554,74 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 74,
-    "bytes": 822136,
-    "chars": 126311,
+    "pages": 68,
+    "bytes": 342585,
+    "chars": 104198,
     "chapters": [
       {
         "title": "Pädiatrie: Kindliche Entwicklung",
         "revid": 784947,
-        "chars": 7251
+        "chars": 5550
       },
       {
         "title": "Pädiatrie: Kardiologie",
         "revid": 958623,
-        "chars": 14483
+        "chars": 12782
       },
       {
         "title": "Pädiatrie: Pneumonologie",
         "revid": 719803,
-        "chars": 7964
+        "chars": 6263
       },
       {
         "title": "Pädiatrie: Gastroenterologie",
         "revid": 955892,
-        "chars": 8140
+        "chars": 6439
       },
       {
         "title": "Pädiatrie: Endokrinologie und Stoffwechsel",
         "revid": 849633,
-        "chars": 17846
+        "chars": 16145
       },
       {
         "title": "Pädiatrie: Hämatologie",
         "revid": 849630,
-        "chars": 9048
+        "chars": 7347
       },
       {
         "title": "Pädiatrie: Neurologie",
         "revid": 312230,
-        "chars": 19636
+        "chars": 17935
       },
       {
         "title": "Pädiatrie: Orthopädie",
         "revid": 316571,
-        "chars": 4703
+        "chars": 3002
       },
       {
         "title": "Pädiatrie: Urologie",
         "revid": 192383,
-        "chars": 5879
+        "chars": 4178
       },
       {
         "title": "Pädiatrie: Kinderonkologie",
         "revid": 192384,
-        "chars": 2846
+        "chars": 1145
       },
       {
         "title": "Pädiatrie: Neonatologie",
         "revid": 1077393,
-        "chars": 15345
+        "chars": 13644
       },
       {
         "title": "Pädiatrie: Infektionskrankheiten",
         "revid": 712574,
-        "chars": 10697
+        "chars": 8996
       },
       {
         "title": "Pädiatrie: Traumatologie",
         "revid": 957559,
-        "chars": 2473
+        "chars": 772
       }
     ]
   },
@@ -3781,9 +3631,9 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 638,
-    "bytes": 10811180,
-    "chars": 1405698,
+    "pages": 550,
+    "bytes": 3009983,
+    "chars": 1056216,
     "chapters": [
       {
         "title": "Pathologie: Vorwort",
@@ -3793,397 +3643,397 @@
       {
         "title": "Pathologie: Einführung",
         "revid": 865723,
-        "chars": 14188
+        "chars": 9772
       },
       {
         "title": "Pathologie: Technik und Methoden",
         "revid": 989990,
-        "chars": 22469
+        "chars": 18053
       },
       {
         "title": "Pathologie: Obduktion",
         "revid": 887254,
-        "chars": 23381
+        "chars": 18965
       },
       {
         "title": "Pathologie: Zuschnitt",
         "revid": 840912,
-        "chars": 39626
+        "chars": 35210
       },
       {
         "title": "Pathologie: Dokumentation",
         "revid": 620742,
-        "chars": 7762
+        "chars": 3346
       },
       {
         "title": "Pathologie: Anpassungsreaktionen",
         "revid": 1042805,
-        "chars": 6410
+        "chars": 1994
       },
       {
         "title": "Pathologie: Zell- und Gewebsschäden",
         "revid": 529909,
-        "chars": 4698
+        "chars": 282
       },
       {
         "title": "Pathologie: Ursachen und Folgen",
         "revid": 762073,
-        "chars": 16666
+        "chars": 12250
       },
       {
         "title": "Pathologie: Exogene Noxen",
         "revid": 652827,
-        "chars": 20225
+        "chars": 15809
       },
       {
         "title": "Pathologie: Entzündung",
         "revid": 808652,
-        "chars": 15221
+        "chars": 10805
       },
       {
         "title": "Pathologie: Degeneration",
         "revid": 680865,
-        "chars": 12445
+        "chars": 7946
       },
       {
         "title": "Pathologie: Entwicklungstörungen",
         "revid": 1032077,
-        "chars": 8850
+        "chars": 4434
       },
       {
         "title": "Pathologie: Tumorpathologie",
         "revid": 833029,
-        "chars": 20052
+        "chars": 15503
       },
       {
         "title": "Pathologie: Transplantationspathologie",
         "revid": 865719,
-        "chars": 6310
+        "chars": 1894
       },
       {
         "title": "Pathologie: Differentialdiagnostik",
         "revid": 868238,
-        "chars": 8489
+        "chars": 4073
       },
       {
         "title": "Pathologie: Herz",
         "revid": 923505,
-        "chars": 43046
+        "chars": 38630
       },
       {
         "title": "Pathologie: Gefäße",
         "revid": 1021367,
-        "chars": 35708
+        "chars": 31292
       },
       {
         "title": "Pathologie: Mediastinum",
         "revid": 530041,
-        "chars": 5597
+        "chars": 1181
       },
       {
         "title": "Pathologie: Obere Atemwege",
         "revid": 865724,
-        "chars": 16050
+        "chars": 11634
       },
       {
         "title": "Pathologie: Untere Atemwege und Lungen",
         "revid": 1042515,
-        "chars": 51899
+        "chars": 47483
       },
       {
         "title": "Pathologie: Pleura",
         "revid": 787231,
-        "chars": 9664
+        "chars": 5248
       },
       {
         "title": "Pathologie: Mundhöhle und Pharynx",
         "revid": 1042479,
-        "chars": 8218
+        "chars": 3802
       },
       {
         "title": "Pathologie: Ösophagus",
         "revid": 1042521,
-        "chars": 14092
+        "chars": 9676
       },
       {
         "title": "Pathologie: Magen",
         "revid": 951141,
-        "chars": 22212
+        "chars": 17796
       },
       {
         "title": "Pathologie: Intestinum tenue und Colon",
         "revid": 923434,
-        "chars": 35437
+        "chars": 31021
       },
       {
         "title": "Pathologie: Appendix vermiformis",
         "revid": 652826,
-        "chars": 11142
+        "chars": 6726
       },
       {
         "title": "Pathologie: Analregion",
         "revid": 692199,
-        "chars": 9491
+        "chars": 5075
       },
       {
         "title": "Pathologie: Große Kopfspeicheldrüsen",
         "revid": 854004,
-        "chars": 8449
+        "chars": 4033
       },
       {
         "title": "Pathologie: Leber",
         "revid": 1089352,
-        "chars": 32013
+        "chars": 27597
       },
       {
         "title": "Pathologie: Extrahepatische Gallenwege",
         "revid": 808648,
-        "chars": 11316
+        "chars": 6900
       },
       {
         "title": "Pathologie: Pankreas",
         "revid": 853074,
-        "chars": 11748
+        "chars": 7332
       },
       {
         "title": "Pathologie: Peritoneum und Bauchhöhle",
         "revid": 641799,
-        "chars": 6787
+        "chars": 2371
       },
       {
         "title": "Pathologie: Niere",
         "revid": 855163,
-        "chars": 35422
+        "chars": 31006
       },
       {
         "title": "Pathologie: Ableitende Harnwege",
         "revid": 808772,
-        "chars": 10811
+        "chars": 6395
       },
       {
         "title": "Pathologie: Mamma",
         "revid": 856050,
-        "chars": 16102
+        "chars": 11686
       },
       {
         "title": "Pathologie: Ovar",
         "revid": 1032828,
-        "chars": 18555
+        "chars": 14139
       },
       {
         "title": "Pathologie: Uterus",
         "revid": 839973,
-        "chars": 19035
+        "chars": 14619
       },
       {
         "title": "Pathologie: Vagina und Vulva",
         "revid": 1078336,
-        "chars": 7061
+        "chars": 2645
       },
       {
         "title": "Pathologie: Schwangerschaft",
         "revid": 684734,
-        "chars": 14248
+        "chars": 9832
       },
       {
         "title": "Pathologie: Testes",
         "revid": 830878,
-        "chars": 11193
+        "chars": 6777
       },
       {
         "title": "Pathologie: Prostata",
         "revid": 611975,
-        "chars": 9274
+        "chars": 4858
       },
       {
         "title": "Pathologie: Endokrinium",
         "revid": 390566,
-        "chars": 5281
+        "chars": 865
       },
       {
         "title": "Pathologie: Hypophyse",
         "revid": 690739,
-        "chars": 12229
+        "chars": 7813
       },
       {
         "title": "Pathologie: Schilddrüse",
         "revid": 923504,
-        "chars": 11192
+        "chars": 6776
       },
       {
         "title": "Pathologie: Nebenschilddrüsen",
         "revid": 698867,
-        "chars": 7343
+        "chars": 2927
       },
       {
         "title": "Pathologie: Nebennieren",
         "revid": 1088735,
-        "chars": 7048
+        "chars": 2632
       },
       {
         "title": "Pathologie: Endokrines Pankreas und APUD-Zell-System",
         "revid": 671453,
-        "chars": 10150
+        "chars": 5734
       },
       {
         "title": "Pathologie: Zentralnervöse Funktionsstörungen und Psychopathologie",
         "revid": 837340,
-        "chars": 6499
+        "chars": 2083
       },
       {
         "title": "Pathologie: Angeborene ZNS-Erkrankungen",
         "revid": 1075973,
-        "chars": 28413
+        "chars": 23997
       },
       {
         "title": "Pathologie: Exogene ZNS-Schäden",
         "revid": 643519,
-        "chars": 10736
+        "chars": 6320
       },
       {
         "title": "Pathologie: Störungen der Blut- und Liquorzirkulation",
         "revid": 808773,
-        "chars": 25237
+        "chars": 20821
       },
       {
         "title": "Pathologie: Entzündliche ZNS-Erkrankungen",
         "revid": 1042485,
-        "chars": 26765
+        "chars": 22349
       },
       {
         "title": "Pathologie: Degenerative ZNS-Erkrankungen",
         "revid": 784319,
-        "chars": 47497
+        "chars": 43081
       },
       {
         "title": "Pathologie: Tumoren des Nervensystems",
         "revid": 1042645,
-        "chars": 92460
+        "chars": 88044
       },
       {
         "title": "Pathologie: Wirbelsäule und Myelon",
         "revid": 981879,
-        "chars": 11801
+        "chars": 7385
       },
       {
         "title": "Pathologie: Peripheres Nervensystem",
         "revid": 721428,
-        "chars": 25312
+        "chars": 20896
       },
       {
         "title": "Pathologie: Skelettmuskel",
         "revid": 958244,
-        "chars": 43132
+        "chars": 38716
       },
       {
         "title": "Pathologie: Gelenke",
         "revid": 808634,
-        "chars": 18946
+        "chars": 14530
       },
       {
         "title": "Pathologie: Knochen",
         "revid": 836524,
-        "chars": 17428
+        "chars": 13012
       },
       {
         "title": "Pathologie: Knorpel-Knochen-Tumoren",
         "revid": 871848,
-        "chars": 14431
+        "chars": 10015
       },
       {
         "title": "Pathologie: Sehnenscheiden, Faszien und Bindegewebe",
         "revid": 1034143,
-        "chars": 10751
+        "chars": 6335
       },
       {
         "title": "Pathologie: Kiefer und Zähne",
         "revid": 802470,
-        "chars": 10761
+        "chars": 6345
       },
       {
         "title": "Pathologie: Haut und Hautanhangsgebilde",
         "revid": 1042806,
-        "chars": 18715
+        "chars": 14299
       },
       {
         "title": "Pathologie: Erbliche Hauterkrankungen",
         "revid": 607600,
-        "chars": 16044
+        "chars": 11628
       },
       {
         "title": "Pathologie: Blasenbildende Autoimmundermatosen",
         "revid": 618164,
-        "chars": 11211
+        "chars": 6795
       },
       {
         "title": "Pathologie: Kollagenosen",
         "revid": 923503,
-        "chars": 11971
+        "chars": 7555
       },
       {
         "title": "Pathologie: Entzündliche Hauterkrankungen",
         "revid": 808766,
-        "chars": 19851
+        "chars": 15435
       },
       {
         "title": "Pathologie: Mikrobielle Hauterkrankungen",
         "revid": 1042807,
-        "chars": 23748
+        "chars": 19332
       },
       {
         "title": "Pathologie: Tumoren der Haut",
         "revid": 1042823,
-        "chars": 34795
+        "chars": 30379
       },
       {
         "title": "Pathologie: Hauterscheinungen bei internistischen Erkrankungen",
         "revid": 349918,
-        "chars": 7333
+        "chars": 2917
       },
       {
         "title": "Pathologie: Hämatopoetisches System",
         "revid": 923922,
-        "chars": 12541
+        "chars": 8125
       },
       {
         "title": "Pathologie: Lymphatisches System",
         "revid": 871835,
-        "chars": 35447
+        "chars": 31031
       },
       {
         "title": "Pathologie: Hämatologie",
         "revid": 875097,
-        "chars": 20810
+        "chars": 16394
       },
       {
         "title": "Pathologie: Immundefekte",
         "revid": 582887,
-        "chars": 6587
+        "chars": 2171
       },
       {
         "title": "Pathologie: Pathologische Immunreaktionen",
         "revid": 1042837,
-        "chars": 9395
+        "chars": 4979
       },
       {
         "title": "Pathologie: Auge",
         "revid": 611968,
-        "chars": 7552
+        "chars": 3136
       },
       {
         "title": "Pathologie: Ohr",
         "revid": 657479,
-        "chars": 6043
+        "chars": 1627
       },
       {
         "title": "Pathologie: Stoffwechselkrankheiten",
         "revid": 835597,
-        "chars": 8994
+        "chars": 4578
       },
       {
         "title": "Pathologie: Glossar",
         "revid": 1009022,
-        "chars": 9622
+        "chars": 4804
       }
     ]
   },
@@ -4193,159 +4043,159 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 223,
-    "bytes": 3986343,
-    "chars": 530499,
+    "pages": 209,
+    "bytes": 1188567,
+    "chars": 441293,
     "chapters": [
       {
         "title": "Pharmakologie und Toxikologie: Vorbemerkungen",
         "revid": 358204,
-        "chars": 2417
+        "chars": 1336
       },
       {
         "title": "Pharmakologie und Toxikologie: Einführung",
         "revid": 1095842,
-        "chars": 11556
+        "chars": 8989
       },
       {
         "title": "Pharmakologie und Toxikologie: Pharmakodynamik",
         "revid": 778117,
-        "chars": 12820
+        "chars": 10253
       },
       {
         "title": "Pharmakologie und Toxikologie: Pharmakokinetik",
         "revid": 684129,
-        "chars": 15782
+        "chars": 13215
       },
       {
         "title": "Pharmakologie und Toxikologie: Wechsel- und Nebenwirkungen",
         "revid": 404981,
-        "chars": 22547
+        "chars": 19980
       },
       {
         "title": "Pharmakologie und Toxikologie: Efferentes peripheres Nervensystem",
         "revid": 576119,
-        "chars": 14594
+        "chars": 12027
       },
       {
         "title": "Pharmakologie und Toxikologie: Ganglien und Muskelendplatte",
         "revid": 1042145,
-        "chars": 8095
+        "chars": 5528
       },
       {
         "title": "Pharmakologie und Toxikologie: Parasympathikus",
         "revid": 1042393,
-        "chars": 9202
+        "chars": 6635
       },
       {
         "title": "Pharmakologie und Toxikologie: Sympathikus",
         "revid": 849342,
-        "chars": 14433
+        "chars": 11866
       },
       {
         "title": "Pharmakologie und Toxikologie: Herz-Kreislauf",
         "revid": 1055609,
-        "chars": 22365
+        "chars": 19798
       },
       {
         "title": "Pharmakologie und Toxikologie: Diuretika",
         "revid": 1068253,
-        "chars": 10861
+        "chars": 8294
       },
       {
         "title": "Pharmakologie und Toxikologie: Gerinnung",
         "revid": 686339,
-        "chars": 14426
+        "chars": 11859
       },
       {
         "title": "Pharmakologie und Toxikologie: Serotonin-System und Secale-Alkaloide",
         "revid": 992624,
-        "chars": 5988
+        "chars": 3421
       },
       {
         "title": "Pharmakologie und Toxikologie: Analgetika",
         "revid": 1010009,
-        "chars": 25382
+        "chars": 22815
       },
       {
         "title": "Pharmakologie und Toxikologie: Anästhetika",
         "revid": 1062028,
-        "chars": 11768
+        "chars": 9201
       },
       {
         "title": "Pharmakologie und Toxikologie: Histamin-System",
         "revid": 1055982,
-        "chars": 5741
+        "chars": 3174
       },
       {
         "title": "Pharmakologie und Toxikologie: Atmung",
         "revid": 1016893,
-        "chars": 6624
+        "chars": 4057
       },
       {
         "title": "Pharmakologie und Toxikologie: Magen-Darm-Trakt",
         "revid": 1017992,
-        "chars": 10156
+        "chars": 7589
       },
       {
         "title": "Pharmakologie und Toxikologie: Stoffwechsel",
         "revid": 825659,
-        "chars": 19779
+        "chars": 17212
       },
       {
         "title": "Pharmakologie und Toxikologie: Hormone",
         "revid": 759949,
-        "chars": 34557
+        "chars": 31990
       },
       {
         "title": "Pharmakologie und Toxikologie: Neurologie und Psychiatrie",
         "revid": 1062029,
-        "chars": 36308
+        "chars": 33741
       },
       {
         "title": "Pharmakologie und Toxikologie: Virostatika",
         "revid": 1018590,
-        "chars": 13568
+        "chars": 11001
       },
       {
         "title": "Pharmakologie und Toxikologie: Antibiotika",
         "revid": 1068898,
-        "chars": 31188
+        "chars": 28621
       },
       {
         "title": "Pharmakologie und Toxikologie: Antimykotika",
         "revid": 867928,
-        "chars": 5228
+        "chars": 2661
       },
       {
         "title": "Pharmakologie und Toxikologie: Zytostatika",
         "revid": 955930,
-        "chars": 10173
+        "chars": 7606
       },
       {
         "title": "Pharmakologie und Toxikologie: Vitamine",
         "revid": 1091680,
-        "chars": 31382
+        "chars": 28815
       },
       {
         "title": "Pharmakologie und Toxikologie: Spurenelemente",
         "revid": 900866,
-        "chars": 24005
+        "chars": 21438
       },
       {
         "title": "Pharmakologie und Toxikologie: Mengenelemente",
         "revid": 664885,
-        "chars": 22041
+        "chars": 19474
       },
       {
         "title": "Pharmakologie und Toxikologie: Säure-Basen-Haushalt",
         "revid": 891122,
-        "chars": 2748
+        "chars": 2005
       },
       {
         "title": "Pharmakologie und Toxikologie: Rezeptoren im Überblick",
         "revid": 1008553,
-        "chars": 12259
+        "chars": 9692
       },
       {
         "title": "Pharmakologie und Toxikologie: Arzneimittelgesetz",
@@ -4355,32 +4205,32 @@
       {
         "title": "Pharmakologie und Toxikologie: Evidence based Medicine",
         "revid": 249399,
-        "chars": 8417
+        "chars": 5850
       },
       {
         "title": "Pharmakologie und Toxikologie: Toxikologie",
         "revid": 445177,
-        "chars": 11115
+        "chars": 8548
       },
       {
         "title": "Pharmakologie und Toxikologie: Metalle und Metalloide",
         "revid": 986276,
-        "chars": 25943
+        "chars": 23376
       },
       {
         "title": "Pharmakologie und Toxikologie: Lösungsmittel und Pestizide",
         "revid": 1080504,
-        "chars": 8513
+        "chars": 5946
       },
       {
         "title": "Pharmakologie und Toxikologie: Antidota",
         "revid": 1079910,
-        "chars": 3802
+        "chars": 1235
       },
       {
         "title": "Pharmakologie und Toxikologie: Glossar",
         "revid": 638970,
-        "chars": 3576
+        "chars": 905
       }
     ]
   },
@@ -4391,7 +4241,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 188,
-    "bytes": 2751924,
+    "bytes": 1140168,
     "chars": 475723,
     "chapters": [
       {
@@ -4637,214 +4487,194 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 99,
-    "bytes": 858710,
-    "chars": 93249,
+    "pages": 81,
+    "bytes": 287399,
+    "chars": 48654,
     "chapters": [
       {
         "title": "Radiologie: Strahlenschutz",
         "revid": 807159,
-        "chars": 2080
+        "chars": 999
       },
       {
         "title": "Radiologie: Strahlenschutz: Fachkunde Strahlenschutz",
         "revid": 718035,
-        "chars": 3818
+        "chars": 2737
       },
       {
         "title": "Radiologie: Kontrastmittel",
         "revid": 987270,
-        "chars": 1685
-      },
-      {
-        "title": "Radiologie: Konventionelles Röntgen",
-        "revid": 987272,
-        "chars": 1136
+        "chars": 604
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Schädel",
         "revid": 987281,
-        "chars": 1828
+        "chars": 747
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Wirbelsäule: HWS",
         "revid": 987289,
-        "chars": 1335
+        "chars": 254
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Wirbelsäule: BWS",
         "revid": 987288,
-        "chars": 1311
+        "chars": 230
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Wirbelsäule: LWS",
         "revid": 1076106,
-        "chars": 2405
+        "chars": 1324
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Thorax",
         "revid": 987282,
-        "chars": 6067
+        "chars": 4986
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Mamma",
         "revid": 987274,
-        "chars": 3050
+        "chars": 1969
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Schulter",
         "revid": 987280,
-        "chars": 2934
-      },
-      {
-        "title": "Radiologie: Konventionelles Röntgen: Obere Extremität: Oberarm",
-        "revid": 987278,
-        "chars": 1188
+        "chars": 1853
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Obere Extremität: Ellenbogen",
         "revid": 987275,
-        "chars": 1209
+        "chars": 128
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Obere Extremität: Unterarm",
         "revid": 987279,
-        "chars": 1334
+        "chars": 253
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Obere Extremität: Handgelenk",
         "revid": 987277,
-        "chars": 1248
+        "chars": 167
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Obere Extremität: Hand",
         "revid": 1019224,
-        "chars": 1831
+        "chars": 750
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Becken",
         "revid": 987273,
-        "chars": 1408
+        "chars": 327
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Untere Extremität: Oberschenkel",
         "revid": 987285,
-        "chars": 1268
+        "chars": 187
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Untere Extremität: Knie",
         "revid": 987284,
-        "chars": 1223
-      },
-      {
-        "title": "Radiologie: Konventionelles Röntgen: Untere Extremität: Unterschenkel",
-        "revid": 987287,
-        "chars": 1167
+        "chars": 142
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Untere Extremität: OSG",
         "revid": 987286,
-        "chars": 1674
+        "chars": 593
       },
       {
         "title": "Radiologie: Konventionelles Röntgen: Untere Extremität: Fuß",
         "revid": 987283,
-        "chars": 1231
+        "chars": 150
       },
       {
         "title": "Radiologie: CT",
         "revid": 533429,
-        "chars": 1782
+        "chars": 701
       },
       {
         "title": "Radiologie: CT: CCT",
         "revid": 987265,
-        "chars": 8186
+        "chars": 7105
       },
       {
         "title": "Radiologie: CT: CT-Thorax",
         "revid": 563442,
-        "chars": 1246
+        "chars": 165
       },
       {
         "title": "Radiologie: CT: CT-Abdomen",
         "revid": 987266,
-        "chars": 5398
+        "chars": 4317
       },
       {
         "title": "Radiologie: CT: CT-Angio",
         "revid": 1076105,
-        "chars": 2172
+        "chars": 1091
       },
       {
         "title": "Radiologie: MRT",
         "revid": 987294,
-        "chars": 1692
+        "chars": 611
       },
       {
         "title": "Radiologie: MRT: Sequenzen",
         "revid": 987298,
-        "chars": 1815
+        "chars": 734
       },
       {
         "title": "Radiologie: MRT: Kopf",
         "revid": 987295,
-        "chars": 2543
+        "chars": 1462
       },
       {
         "title": "Radiologie: MRT: Schulter",
         "revid": 987297,
-        "chars": 1332
+        "chars": 251
       },
       {
         "title": "Radiologie: MRT: LWS",
         "revid": 987296,
-        "chars": 3522
+        "chars": 2441
       },
       {
         "title": "Radiologie: Interventionelle Techniken: Kolonkontrasteinlauf",
         "revid": 987268,
-        "chars": 3335
+        "chars": 2254
       },
       {
         "title": "Radiologie: Interventionelle Techniken: Breischluck",
         "revid": 987267,
-        "chars": 1245
+        "chars": 164
       },
       {
         "title": "Radiologie: Perkutane Therapien: PRT",
         "revid": 511946,
-        "chars": 4153
+        "chars": 3072
       },
       {
         "title": "Radiologie: Konventionelle Angiographie: Becken-Bein-Angiographie",
         "revid": 987271,
-        "chars": 3644
+        "chars": 2563
       },
       {
         "title": "Radiologie: Klassifikationen: Verletzungen der Epiphyse",
         "revid": 987269,
-        "chars": 2391
+        "chars": 1310
       },
       {
         "title": "Radiologie: Anhang: Kontrastmittel",
         "revid": 987264,
-        "chars": 2832
+        "chars": 1751
       },
       {
         "title": "Radiologie: Anhang: Software",
         "revid": 536307,
-        "chars": 1201
-      },
-      {
-        "title": "Radiologie: Anhang: Abkürzungsverzeichnis",
-        "revid": 330104,
-        "chars": 1107
+        "chars": 120
       },
       {
         "title": "Radiologie: Anhang: Stichwortverzeichnis",
         "revid": 342414,
-        "chars": 1223
+        "chars": 142
       }
     ]
   },
@@ -4855,7 +4685,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 439,
-    "bytes": 4435199,
+    "bytes": 1458380,
     "chars": 462921,
     "chapters": [
       {
@@ -5136,29 +4966,29 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 184,
-    "bytes": 3055513,
-    "chars": 406312,
+    "pages": 180,
+    "bytes": 1255336,
+    "chars": 403054,
     "chapters": [
       {
         "title": "Schilddrüse: Vorwort",
         "revid": 470050,
-        "chars": 713
+        "chars": 692
       },
       {
         "title": "Schilddrüse: Mitarbeit",
         "revid": 820090,
-        "chars": 1525
+        "chars": 1504
       },
       {
         "title": "Schilddrüse: Einleitung",
         "revid": 782347,
-        "chars": 3587
+        "chars": 3566
       },
       {
         "title": "Schilddrüse: Allgemeines",
         "revid": 391662,
-        "chars": 586
+        "chars": 565
       },
       {
         "title": "Schilddrüse: Fragen",
@@ -5166,19 +4996,14 @@
         "chars": 26348
       },
       {
-        "title": "Schilddrüse: Aktuelles",
-        "revid": 830390,
-        "chars": 2796
-      },
-      {
         "title": "Schilddrüse: Abk",
         "revid": 470056,
-        "chars": 2156
+        "chars": 2135
       },
       {
         "title": "Schilddrüse: Anatomie",
         "revid": 1052769,
-        "chars": 2277
+        "chars": 2256
       },
       {
         "title": "Schilddrüse: Iod",
@@ -5188,7 +5013,7 @@
       {
         "title": "Schilddrüse: Hormone",
         "revid": 848046,
-        "chars": 2691
+        "chars": 2670
       },
       {
         "title": "Schilddrüse: Biochemie",
@@ -5198,12 +5023,12 @@
       {
         "title": "Schilddrüse: Entwicklung",
         "revid": 760080,
-        "chars": 8002
+        "chars": 7981
       },
       {
         "title": "Schilddrüse: Symptome",
         "revid": 484413,
-        "chars": 2483
+        "chars": 2462
       },
       {
         "title": "Schilddrüse: Untersuchung",
@@ -5218,12 +5043,12 @@
       {
         "title": "Schilddrüse: Epidemiologie",
         "revid": 744536,
-        "chars": 7554
+        "chars": 7533
       },
       {
         "title": "Schilddrüse: ICD",
         "revid": 470066,
-        "chars": 9347
+        "chars": 9326
       },
       {
         "title": "Schilddrüse: Krankheit",
@@ -5238,17 +5063,17 @@
       {
         "title": "Schilddrüse: Fall",
         "revid": 470069,
-        "chars": 2317
+        "chars": 2296
       },
       {
         "title": "Schilddrüse: Herz",
         "revid": 470070,
-        "chars": 5781
+        "chars": 5760
       },
       {
         "title": "Schilddrüse: Sex",
         "revid": 724566,
-        "chars": 926
+        "chars": 905
       },
       {
         "title": "Schilddrüse: KM",
@@ -5258,37 +5083,37 @@
       {
         "title": "Schilddrüse: Amiodaron",
         "revid": 966956,
-        "chars": 9891
+        "chars": 9870
       },
       {
         "title": "Schilddrüse: Lithium",
         "revid": 470074,
-        "chars": 3094
+        "chars": 3073
       },
       {
         "title": "Schilddrüse: Interferon",
         "revid": 470075,
-        "chars": 503
+        "chars": 482
       },
       {
         "title": "Schilddrüse: Umwelt",
         "revid": 470076,
-        "chars": 1660
+        "chars": 1639
       },
       {
         "title": "Schilddrüse: Experten",
         "revid": 1007216,
-        "chars": 15114
+        "chars": 15093
       },
       {
         "title": "Schilddrüse: Verein",
         "revid": 666918,
-        "chars": 681
+        "chars": 660
       },
       {
         "title": "Schilddrüse: Geschichte",
         "revid": 891200,
-        "chars": 19725
+        "chars": 19704
       },
       {
         "title": "Schilddrüse: Liste",
@@ -5303,7 +5128,7 @@
       {
         "title": "Schilddrüse: Links",
         "revid": 662524,
-        "chars": 3354
+        "chars": 3333
       }
     ]
   },
@@ -5313,15 +5138,10 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 145,
-    "bytes": 2216622,
-    "chars": 270738,
+    "pages": 144,
+    "bytes": 897891,
+    "chars": 268672,
     "chapters": [
-      {
-        "title": "Sonographie: Mitarbeit",
-        "revid": 874123,
-        "chars": 1835
-      },
       {
         "title": "Sonographie: Vorwort",
         "revid": 667651,
@@ -5345,7 +5165,7 @@
       {
         "title": "Sonographie: Carotis",
         "revid": 900212,
-        "chars": 10983
+        "chars": 10962
       },
       {
         "title": "Sonographie: Herz",
@@ -5365,7 +5185,7 @@
       {
         "title": "Sonographie: Darm",
         "revid": 873863,
-        "chars": 17042
+        "chars": 17021
       },
       {
         "title": "Sonographie: Niere",
@@ -5380,12 +5200,12 @@
       {
         "title": "Sonographie: Arterien",
         "revid": 822744,
-        "chars": 3894
+        "chars": 3873
       },
       {
         "title": "Sonographie: Bewegungsapparat",
         "revid": 1039169,
-        "chars": 2310
+        "chars": 2289
       },
       {
         "title": "Sonographie: Nerven",
@@ -5395,7 +5215,7 @@
       {
         "title": "Sonographie: ZVK",
         "revid": 862034,
-        "chars": 4920
+        "chars": 4899
       },
       {
         "title": "Sonographie: Drainage",
@@ -5405,27 +5225,27 @@
       {
         "title": "Sonographie: Therapie",
         "revid": 644872,
-        "chars": 1102
+        "chars": 1081
       },
       {
         "title": "Sonographie: Abrechnung",
         "revid": 959367,
-        "chars": 18294
+        "chars": 18273
       },
       {
         "title": "Sonographie: Kauf",
         "revid": 828271,
-        "chars": 1702
+        "chars": 1681
       },
       {
         "title": "Sonographie: Zubehör",
         "revid": 572085,
-        "chars": 1366
+        "chars": 1345
       },
       {
         "title": "Sonographie: Geschichte",
         "revid": 619378,
-        "chars": 242
+        "chars": 221
       },
       {
         "title": "Sonographie: Befundung",
@@ -5440,7 +5260,7 @@
       {
         "title": "Sonographie: Pflege",
         "revid": 667650,
-        "chars": 928
+        "chars": 907
       },
       {
         "title": "Sonographie: Vision",
@@ -5461,8 +5281,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 301,
-    "bytes": 4809954,
-    "chars": 877667,
+    "bytes": 2096809,
+    "chars": 877625,
     "chapters": [
       {
         "title": "Topographische Anatomie: Anatomische Propädeutik",
@@ -5882,7 +5702,7 @@
       {
         "title": "Topographische Anatomie: Embryologie",
         "revid": 548753,
-        "chars": 2036
+        "chars": 1994
       },
       {
         "title": "Topographische Anatomie: Lymphatisches System",
@@ -5898,7 +5718,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 157,
-    "bytes": 891949,
+    "bytes": 529301,
     "chars": 188247,
     "chapters": [
       {
