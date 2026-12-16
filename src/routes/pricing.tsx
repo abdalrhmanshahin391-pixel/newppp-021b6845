@@ -28,6 +28,7 @@ import { useQueryClient } from "@tanstack/react-query";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import type { OrbLevels } from "@/components/rita-live/VoiceOrb";
 import "@/components/pricing/pricing-dark.css";
+import { siteUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/pricing")({
   loader: async () => {
@@ -40,20 +41,22 @@ export const Route = createFileRoute("/pricing")({
   },
   head: () => ({
     meta: [
-      { title: "Uzywa plans: talk with Uzywa every day, and every study tool" },
+      { title: "Uzywa plans and prices: daily voice calls, lessons and books" },
       {
         name: "description",
         content:
-          "Start free, or get Uzywa for $23 a month: 30 minutes of voice calls with Uzywa every day, path lessons, book study, lecture questions and every study tool.",
+          "Try Uzywa free with 10 minutes of calls, then choose a monthly plan: minutes with your AI voice tutor every day, path lessons, book study and Emith requests. First payments have a 14-day money-back guarantee.",
       },
-      { property: "og:title", content: "Choose your smart study plan | Uzywa" },
+      { property: "og:title", content: "Uzywa plans and prices" },
       {
         property: "og:description",
-        content: "30 minutes with Uzywa every day, path lessons, book study and every study tool.",
+        content: "Daily calls with your AI voice tutor, path lessons, book study and Emith requests.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: siteUrl("/pricing") },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [{ rel: "canonical", href: siteUrl("/pricing") }],
   }),
   component: PricingPage,
 });

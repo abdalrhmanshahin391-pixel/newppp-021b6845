@@ -49,6 +49,7 @@ export const Route = createFileRoute("/spaces/$spaceId")({
   },
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex" },
       { title: "Space — shared decks & members | Uzywa" },
       {
         name: "description",
