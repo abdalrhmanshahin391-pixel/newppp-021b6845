@@ -6,7 +6,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 26,
-    "bytes": 178647,
+    "bytes": 179936,
     "chars": 20560,
     "chapters": [
       {
@@ -43,7 +43,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 61,
-    "bytes": 255369,
+    "bytes": 257298,
     "chars": 56419,
     "chapters": [
       {
@@ -94,129 +94,129 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 126,
-    "bytes": 779542,
-    "chars": 280104,
+    "pages": 106,
+    "bytes": 688376,
+    "chars": 268392,
     "chapters": [
       {
         "title": "Babybuch: Schwangerschaft",
         "revid": 885752,
-        "chars": 7831
+        "chars": 7343
       },
       {
         "title": "Babybuch: Geburt",
         "revid": 885753,
-        "chars": 1077
+        "chars": 589
       },
       {
         "title": "Babybuch: Stillen",
         "revid": 956757,
-        "chars": 55982
+        "chars": 55494
       },
       {
         "title": "Babybuch: Künstliche Säuglingsnahrung",
         "revid": 663184,
-        "chars": 6842
+        "chars": 6354
       },
       {
         "title": "Babybuch: Beikost",
         "revid": 820262,
-        "chars": 16652
+        "chars": 16164
       },
       {
         "title": "Babybuch: Pflege",
         "revid": 637872,
-        "chars": 23980
+        "chars": 23492
       },
       {
         "title": "Babybuch: Schlafen",
         "revid": 982735,
-        "chars": 16437
+        "chars": 15949
       },
       {
         "title": "Babybuch: Schreien",
         "revid": 865889,
-        "chars": 9349
+        "chars": 8861
       },
       {
         "title": "Babybuch: Entwicklung",
         "revid": 958396,
-        "chars": 11676
+        "chars": 11188
       },
       {
         "title": "Babybuch: Gesundheit",
         "revid": 969584,
-        "chars": 20596
+        "chars": 20108
       },
       {
         "title": "Babybuch: Ausstattung",
         "revid": 604249,
-        "chars": 5715
+        "chars": 5227
       },
       {
         "title": "Babybuch: Transport",
         "revid": 858133,
-        "chars": 9371
+        "chars": 8883
       },
       {
         "title": "Babybuch: Sicherheit",
         "revid": 417945,
-        "chars": 1475
+        "chars": 987
       },
       {
         "title": "Babybuch: Rechtliches und Finanzielles",
         "revid": 810599,
-        "chars": 6379
+        "chars": 5891
       },
       {
         "title": "Babybuch: Erziehungstipps",
         "revid": 858132,
-        "chars": 4992
+        "chars": 4504
       },
       {
         "title": "Babybuch: Gedanken zum Elternsein",
         "revid": 418305,
-        "chars": 2250
+        "chars": 1762
       },
       {
         "title": "Babybuch: Aktivitäten",
         "revid": 998259,
-        "chars": 4469
+        "chars": 3981
       },
       {
         "title": "Babybuch: Checkliste",
         "revid": 657113,
-        "chars": 15311
+        "chars": 14823
       },
       {
         "title": "Babybuch: Ausstattung von A bis Z",
         "revid": 1080200,
-        "chars": 45816
+        "chars": 45328
       },
       {
         "title": "Babybuch: Spielsachen",
         "revid": 511179,
-        "chars": 5249
+        "chars": 4761
       },
       {
         "title": "Babybuch: Spiele und Kinderreime",
         "revid": 510834,
-        "chars": 3355
+        "chars": 2867
       },
       {
         "title": "Babybuch: Meilensteine",
         "revid": 419327,
-        "chars": 716
+        "chars": 228
       },
       {
         "title": "Babybuch: Hilfe",
         "revid": 823892,
-        "chars": 2060
+        "chars": 1572
       },
       {
         "title": "Babybuch: Welcher Inhalt",
         "revid": 421224,
-        "chars": 2524
+        "chars": 2036
       }
     ]
   },
@@ -226,1109 +226,1099 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 588,
-    "bytes": 2751031,
-    "chars": 810836,
+    "pages": 562,
+    "bytes": 2681072,
+    "chars": 768650,
     "chapters": [
       {
         "title": "Biochemie und Pathobiochemie: Vorwort",
         "revid": 582428,
-        "chars": 2875
+        "chars": 2684
       },
       {
         "title": "Biochemie und Pathobiochemie: Die Bausteine des Lebens",
         "revid": 865933,
-        "chars": 11856
+        "chars": 11665
       },
       {
         "title": "Biochemie und Pathobiochemie: Energetik chemischer Reaktionen",
         "revid": 686416,
-        "chars": 7576
+        "chars": 7385
       },
       {
         "title": "Biochemie und Pathobiochemie: Enzyme",
         "revid": 577449,
-        "chars": 6964
+        "chars": 6773
       },
       {
         "title": "Biochemie und Pathobiochemie: Stoffwechsel und Stoffwechselwege",
         "revid": 895748,
-        "chars": 11889
+        "chars": 11698
       },
       {
         "title": "Biochemie und Pathobiochemie: Stoffwechsel",
         "revid": 957198,
-        "chars": 5972
+        "chars": 5781
       },
       {
         "title": "Biochemie und Pathobiochemie: Kohlenhydratstoffwechsel",
         "revid": 669129,
-        "chars": 8125
+        "chars": 7934
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycolyse",
         "revid": 1014576,
-        "chars": 19891
+        "chars": 19700
       },
       {
         "title": "Biochemie und Pathobiochemie: Gluconeogenese",
         "revid": 612039,
-        "chars": 6070
+        "chars": 5879
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenolyse und Stärkeabbau",
         "revid": 933346,
-        "chars": 8987
+        "chars": 8796
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogensynthese",
         "revid": 691647,
-        "chars": 2056
+        "chars": 1865
       },
       {
         "title": "Biochemie und Pathobiochemie: Hexosemonophosphatweg",
         "revid": 724841,
-        "chars": 5951
+        "chars": 5760
       },
       {
         "title": "Biochemie und Pathobiochemie: Uronsäuren-Stoffwechsel",
         "revid": 691648,
-        "chars": 3554
+        "chars": 3363
       },
       {
         "title": "Biochemie und Pathobiochemie: Galactose-Stoffwechsel",
         "revid": 855649,
-        "chars": 6347
+        "chars": 6156
       },
       {
         "title": "Biochemie und Pathobiochemie: Fructose-, Mannose- und Fucose-Stoffwechsel",
         "revid": 583612,
-        "chars": 6579
+        "chars": 6388
       },
       {
         "title": "Biochemie und Pathobiochemie: Aminozucker-Stoffwechsel",
         "revid": 669102,
-        "chars": 5855
+        "chars": 5664
       },
       {
         "title": "Biochemie und Pathobiochemie: Inositolphosphat-Stoffwechsel",
         "revid": 663739,
-        "chars": 5686
+        "chars": 5495
       },
       {
         "title": "Biochemie und Pathobiochemie: Alkohol-Stoffwechsel",
         "revid": 1019074,
-        "chars": 3604
+        "chars": 3413
       },
       {
         "title": "Biochemie und Pathobiochemie: Citratzyklus",
         "revid": 966517,
-        "chars": 10211
+        "chars": 10020
       },
       {
         "title": "Biochemie und Pathobiochemie: Oxidative Phosphorylierung",
         "revid": 717281,
-        "chars": 10043
+        "chars": 9852
       },
       {
         "title": "Biochemie und Pathobiochemie: Porphyrinbiosynthese",
         "revid": 674684,
-        "chars": 8653
+        "chars": 8462
       },
       {
         "title": "Biochemie und Pathobiochemie: Porphyrinabbau",
         "revid": 995750,
-        "chars": 3424
+        "chars": 3233
       },
       {
         "title": "Biochemie und Pathobiochemie: Lipid-Stoffwechsel",
         "revid": 576183,
-        "chars": 3813
+        "chars": 3622
       },
       {
         "title": "Biochemie und Pathobiochemie: Biosynthese gesättigter Fettsäuren",
         "revid": 669107,
-        "chars": 13240
+        "chars": 13049
       },
       {
         "title": "Biochemie und Pathobiochemie: Fettsäurenverlängerung in Mitochondrien",
         "revid": 663540,
-        "chars": 2098
+        "chars": 1907
       },
       {
         "title": "Biochemie und Pathobiochemie: Biosynthese ungesättigter Fettsäuren",
         "revid": 820533,
-        "chars": 4039
+        "chars": 3848
       },
       {
         "title": "Biochemie und Pathobiochemie: Abbau gesättigter Fettsäuren",
         "revid": 914993,
-        "chars": 7335
+        "chars": 7144
       },
       {
         "title": "Biochemie und Pathobiochemie: Abbau von Propionyl-CoA",
         "revid": 663816,
-        "chars": 1801
+        "chars": 1610
       },
       {
         "title": "Biochemie und Pathobiochemie: Abbau ungesättigter Fettsäuren",
         "revid": 659930,
-        "chars": 2361
+        "chars": 2170
       },
       {
         "title": "Biochemie und Pathobiochemie: Abbau verzweigtkettiger Fettsäuren",
         "revid": 400316,
-        "chars": 2339
+        "chars": 2148
       },
       {
         "title": "Biochemie und Pathobiochemie: Arachidonsäure-Stoffwechsel",
         "revid": 965791,
-        "chars": 7520
+        "chars": 7329
       },
       {
         "title": "Biochemie und Pathobiochemie: Triacylglycerinbiosynthese",
         "revid": 913772,
-        "chars": 3128
+        "chars": 2937
       },
       {
         "title": "Biochemie und Pathobiochemie: Triacylglycerinabbau",
         "revid": 646284,
-        "chars": 3214
+        "chars": 3023
       },
       {
         "title": "Biochemie und Pathobiochemie: Phosphoglycerid-Stoffwechsel",
         "revid": 405189,
-        "chars": 6376
+        "chars": 6185
       },
       {
         "title": "Biochemie und Pathobiochemie: Cholin-Stoffwechsel",
         "revid": 597126,
-        "chars": 4522
+        "chars": 4331
       },
       {
         "title": "Biochemie und Pathobiochemie: Sphingolipid-Stoffwechsel",
         "revid": 622084,
-        "chars": 5945
+        "chars": 5754
       },
       {
         "title": "Biochemie und Pathobiochemie: Ketonkörperbiosynthese",
         "revid": 824411,
-        "chars": 3855
+        "chars": 3664
       },
       {
         "title": "Biochemie und Pathobiochemie: Cholesterinbiosynthese",
         "revid": 771417,
-        "chars": 8103
+        "chars": 7912
       },
       {
         "title": "Biochemie und Pathobiochemie: Vitamin-D-Stoffwechsel",
         "revid": 849476,
-        "chars": 3355
+        "chars": 3164
       },
       {
         "title": "Biochemie und Pathobiochemie: Gallensäuren-Stoffwechsel",
         "revid": 499725,
-        "chars": 6393
+        "chars": 6202
       },
       {
         "title": "Biochemie und Pathobiochemie: Steroidhormon-Stoffwechsel",
         "revid": 807918,
-        "chars": 19667
+        "chars": 19476
       },
       {
         "title": "Biochemie und Pathobiochemie: Nukleotid-Stoffwechsel",
         "revid": 576075,
-        "chars": 3511
+        "chars": 3320
       },
       {
         "title": "Biochemie und Pathobiochemie: Purin-Stoffwechsel",
         "revid": 1001932,
-        "chars": 17086
+        "chars": 16895
       },
       {
         "title": "Biochemie und Pathobiochemie: Pyrimidin-Stoffwechsel",
         "revid": 685039,
-        "chars": 14762
+        "chars": 14571
       },
       {
         "title": "Biochemie und Pathobiochemie: Aminosäuren-Stoffwechsel",
         "revid": 604849,
-        "chars": 11536
+        "chars": 11345
       },
       {
         "title": "Biochemie und Pathobiochemie: Glutamat- und Glutamin-Stoffwechsel",
         "revid": 576098,
-        "chars": 4854
+        "chars": 4663
       },
       {
         "title": "Biochemie und Pathobiochemie: Alanin-Stoffwechsel",
         "revid": 410580,
-        "chars": 1315
+        "chars": 1124
       },
       {
         "title": "Biochemie und Pathobiochemie: Aspartat- und Asparagin-Stoffwechsel (Aspartatzyklus)",
         "revid": 580267,
-        "chars": 2894
+        "chars": 2703
       },
       {
         "title": "Biochemie und Pathobiochemie: Harnstoffzyklus",
         "revid": 897498,
-        "chars": 8517
+        "chars": 8326
       },
       {
         "title": "Biochemie und Pathobiochemie: Prolin-Stoffwechsel",
         "revid": 403787,
-        "chars": 2026
+        "chars": 1835
       },
       {
         "title": "Biochemie und Pathobiochemie: Arginin-Stoffwechsel",
         "revid": 931358,
-        "chars": 4428
+        "chars": 4237
       },
       {
         "title": "Biochemie und Pathobiochemie: Threonin-, Glycin- und Serin-Stoffwechsel",
         "revid": 552499,
-        "chars": 5580
+        "chars": 5389
       },
       {
         "title": "Biochemie und Pathobiochemie: Glyoxylat-Stoffwechsel",
         "revid": 403793,
-        "chars": 1520
+        "chars": 1329
       },
       {
         "title": "Biochemie und Pathobiochemie: Lysin-Stoffwechsel",
         "revid": 665866,
-        "chars": 3588
+        "chars": 3397
       },
       {
         "title": "Biochemie und Pathobiochemie: Carnitin-Stoffwechsel",
         "revid": 663986,
-        "chars": 3344
+        "chars": 3153
       },
       {
         "title": "Biochemie und Pathobiochemie: Methionin-Stoffwechsel",
         "revid": 885113,
-        "chars": 5930
+        "chars": 5739
       },
       {
         "title": "Biochemie und Pathobiochemie: Cystein-Stoffwechsel",
         "revid": 957806,
-        "chars": 1234
+        "chars": 1043
       },
       {
         "title": "Biochemie und Pathobiochemie: Taurin- und Hypotaurin-Stoffwechsel",
         "revid": 403798,
-        "chars": 1663
+        "chars": 1472
       },
       {
         "title": "Biochemie und Pathobiochemie: Phenylalanin-Stoffwechsel",
         "revid": 810561,
-        "chars": 4185
+        "chars": 3994
       },
       {
         "title": "Biochemie und Pathobiochemie: Tyrosin-Stoffwechsel",
         "revid": 1023367,
-        "chars": 11201
+        "chars": 11010
       },
       {
         "title": "Biochemie und Pathobiochemie: Tryptophan-Stoffwechsel",
         "revid": 587478,
-        "chars": 6755
+        "chars": 6564
       },
       {
         "title": "Biochemie und Pathobiochemie: Histidin-Stoffwechsel",
         "revid": 647500,
-        "chars": 4032
+        "chars": 3841
       },
       {
         "title": "Biochemie und Pathobiochemie: Valin-, Leucin- und Isoleucin-Stoffwechsel",
         "revid": 664727,
-        "chars": 4052
+        "chars": 3861
       },
       {
         "title": "Biochemie und Pathobiochemie: Glutathion-Stoffwechsel",
         "revid": 955649,
-        "chars": 8618
+        "chars": 8427
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycan-Stoffwechsel",
         "revid": 957658,
-        "chars": 3515
+        "chars": 3324
       },
       {
         "title": "Biochemie und Pathobiochemie: N-Glycan-Stoffwechsel",
         "revid": 409058,
-        "chars": 1602
+        "chars": 1411
       },
       {
         "title": "Biochemie und Pathobiochemie: O-Glycan-Stoffwechsel",
         "revid": 410564,
-        "chars": 334
+        "chars": 143
       },
       {
         "title": "Biochemie und Pathobiochemie: Keratansulfat-Stoffwechsel",
         "revid": 406419,
-        "chars": 1168
+        "chars": 977
       },
       {
         "title": "Biochemie und Pathobiochemie: Chondroitinsulfat-Stoffwechsel",
         "revid": 406410,
-        "chars": 3264
+        "chars": 3073
       },
       {
         "title": "Biochemie und Pathobiochemie: Heparansulfat-Stoffwechsel",
         "revid": 410558,
-        "chars": 3734
+        "chars": 3543
       },
       {
         "title": "Biochemie und Pathobiochemie: Abbau der Glycosaminoglycane",
         "revid": 410556,
-        "chars": 4801
+        "chars": 4610
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycosyl-Phosphatidylinositol-Anker",
         "revid": 582970,
-        "chars": 3080
+        "chars": 2889
       },
       {
         "title": "Biochemie und Pathobiochemie: Lacto-Serie",
         "revid": 669094,
-        "chars": 7964
+        "chars": 7773
       },
       {
         "title": "Biochemie und Pathobiochemie: Neo-Lactoserie",
         "revid": 421422,
-        "chars": 393
-      },
-      {
-        "title": "Biochemie und Pathobiochemie: Globosoide",
-        "revid": 421418,
-        "chars": 273
-      },
-      {
-        "title": "Biochemie und Pathobiochemie: Ganglioside",
-        "revid": 421419,
-        "chars": 275
+        "chars": 202
       },
       {
         "title": "Biochemie und Pathobiochemie: Vitamin-Stoffwechsel",
         "revid": 401379,
-        "chars": 788
+        "chars": 597
       },
       {
         "title": "Biochemie und Pathobiochemie: Thiamin-Stoffwechsel",
         "revid": 593706,
-        "chars": 2583
+        "chars": 2392
       },
       {
         "title": "Biochemie und Pathobiochemie: Riboflavin-Stoffwechsel",
         "revid": 663828,
-        "chars": 3130
+        "chars": 2939
       },
       {
         "title": "Biochemie und Pathobiochemie: Nicotinat- und Nicotinamid-Stoffwechsel",
         "revid": 666337,
-        "chars": 6986
+        "chars": 6795
       },
       {
         "title": "Biochemie und Pathobiochemie: Pantothenat-Stoffwechsel",
         "revid": 593711,
-        "chars": 2926
+        "chars": 2735
       },
       {
         "title": "Biochemie und Pathobiochemie: Pyridoxalphosphat-Stoffwechsel",
         "revid": 578816,
-        "chars": 4060
+        "chars": 3869
       },
       {
         "title": "Biochemie und Pathobiochemie: Biotin-Stoffwechsel",
         "revid": 629935,
-        "chars": 2225
+        "chars": 2034
       },
       {
         "title": "Biochemie und Pathobiochemie: Folat-Stoffwechsel",
         "revid": 862350,
-        "chars": 8471
+        "chars": 8280
       },
       {
         "title": "Biochemie und Pathobiochemie: Cobalamin-Stoffwechsel",
         "revid": 717768,
-        "chars": 6160
+        "chars": 5969
       },
       {
         "title": "Biochemie und Pathobiochemie: Ascorbat-Stoffwechsel",
         "revid": 423603,
-        "chars": 3729
+        "chars": 3538
       },
       {
         "title": "Biochemie und Pathobiochemie: Retinol-Stoffwechsel",
         "revid": 910846,
-        "chars": 6061
+        "chars": 5870
       },
       {
         "title": "Biochemie und Pathobiochemie: Vitamin K-Stoffwechsel",
         "revid": 400214,
-        "chars": 3451
+        "chars": 3260
       },
       {
         "title": "Biochemie und Pathobiochemie: Ubichinon-Stoffwechsel",
         "revid": 409060,
-        "chars": 3742
+        "chars": 3551
       },
       {
         "title": "Biochemie und Pathobiochemie: Biopterin-Stoffwechsel",
         "revid": 582579,
-        "chars": 4504
+        "chars": 4313
       },
       {
         "title": "Biochemie und Pathobiochemie: Liponsäure-Stoffwechsel",
         "revid": 409001,
-        "chars": 2113
+        "chars": 1922
       },
       {
         "title": "Biochemie und Pathobiochemie: Eisen",
         "revid": 771413,
-        "chars": 5241
+        "chars": 5050
       },
       {
         "title": "Biochemie und Pathobiochemie: Iodid",
         "revid": 724709,
-        "chars": 451
+        "chars": 260
       },
       {
         "title": "Biochemie und Pathobiochemie: Zink",
         "revid": 403256,
-        "chars": 1126
+        "chars": 935
       },
       {
         "title": "Biochemie und Pathobiochemie: Kupfer",
         "revid": 582619,
-        "chars": 944
+        "chars": 753
       },
       {
         "title": "Biochemie und Pathobiochemie: Selen",
         "revid": 582772,
-        "chars": 541
+        "chars": 350
       },
       {
         "title": "Biochemie und Pathobiochemie: Mangan",
         "revid": 403809,
-        "chars": 829
+        "chars": 638
       },
       {
         "title": "Biochemie und Pathobiochemie: Kobalt",
         "revid": 403695,
-        "chars": 429
+        "chars": 238
       },
       {
         "title": "Biochemie und Pathobiochemie: Molybdän",
         "revid": 582569,
-        "chars": 600
+        "chars": 409
       },
       {
         "title": "Biochemie und Pathobiochemie: Magnesium",
         "revid": 406380,
-        "chars": 913
+        "chars": 722
       },
       {
         "title": "Biochemie und Pathobiochemie: Kalzium",
         "revid": 771414,
-        "chars": 5032
+        "chars": 4841
       },
       {
         "title": "Biochemie und Pathobiochemie: Schwefel",
         "revid": 582696,
-        "chars": 2170
+        "chars": 1979
       },
       {
         "title": "Biochemie und Pathobiochemie: Biotransformation",
         "revid": 771415,
-        "chars": 5488
+        "chars": 5297
       },
       {
         "title": "Biochemie und Pathobiochemie: Hämoglobin",
         "revid": 1023913,
-        "chars": 5769
+        "chars": 5578
       },
       {
         "title": "Biochemie und Pathobiochemie: Stoffwechselerkrankungen",
         "revid": 666501,
-        "chars": 9938
+        "chars": 9747
       },
       {
         "title": "Biochemie und Pathobiochemie: Tabelle Stoffwechselerkrankungen",
         "revid": 691635,
-        "chars": 21668
+        "chars": 21477
       },
       {
         "title": "Biochemie und Pathobiochemie: Hexokinase I-Defizienz",
         "revid": 613202,
-        "chars": 3290
+        "chars": 3099
       },
       {
         "title": "Biochemie und Pathobiochemie: Maturity-onset diabetes of the young, type 2",
         "revid": 583349,
-        "chars": 2292
+        "chars": 2101
       },
       {
         "title": "Biochemie und Pathobiochemie: Neonataler Diabetes mellitus durch Glucokinase-Defizienz",
         "revid": 613206,
-        "chars": 1840
+        "chars": 1649
       },
       {
         "title": "Biochemie und Pathobiochemie: Familiäre hyperinsulinämische Hypoglykämie 3",
         "revid": 613205,
-        "chars": 2590
+        "chars": 2399
       },
       {
         "title": "Biochemie und Pathobiochemie: Glucose-6-phosphat-Isomerase-Defizienz",
         "revid": 613204,
-        "chars": 4917
+        "chars": 4726
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit VII (Tarui)",
         "revid": 585363,
-        "chars": 1948
+        "chars": 1757
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit XII",
         "revid": 585361,
-        "chars": 3024
+        "chars": 2833
       },
       {
         "title": "Biochemie und Pathobiochemie: Hereditäre Fructoseintoleranz",
         "revid": 733551,
-        "chars": 2483
+        "chars": 2292
       },
       {
         "title": "Biochemie und Pathobiochemie: Triosephosphat-Isomerase-Defizienz",
         "revid": 583743,
-        "chars": 2416
+        "chars": 2225
       },
       {
         "title": "Biochemie und Pathobiochemie: Phosphoglycerat-Kinase 1-Defizienz",
         "revid": 583793,
-        "chars": 2789
+        "chars": 2598
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit X",
         "revid": 585365,
-        "chars": 1464
+        "chars": 1273
       },
       {
         "title": "Biochemie und Pathobiochemie: Enolase 1-Defizienz",
         "revid": 583875,
-        "chars": 2155
+        "chars": 1964
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit XIII",
         "revid": 585367,
-        "chars": 1247
+        "chars": 1056
       },
       {
         "title": "Biochemie und Pathobiochemie: Pyruvat-Kinase-Defizienz",
         "revid": 583431,
-        "chars": 3163
+        "chars": 2972
       },
       {
         "title": "Biochemie und Pathobiochemie: Hereditäre ATP-Erhöhung in Erythrozyten",
         "revid": 583432,
-        "chars": 1189
+        "chars": 998
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit XI",
         "revid": 585369,
-        "chars": 1415
+        "chars": 1224
       },
       {
         "title": "Biochemie und Pathobiochemie: Lactat-Dehydrogenase B-Defizienz",
         "revid": 583940,
-        "chars": 635
+        "chars": 444
       },
       {
         "title": "Biochemie und Pathobiochemie: Bisphosphoglycerat-Mutase-Defizienz",
         "revid": 583991,
-        "chars": 2437
+        "chars": 2246
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit Ia (von Gierke)",
         "revid": 585511,
-        "chars": 2511
+        "chars": 2320
       },
       {
         "title": "Biochemie und Pathobiochemie: Fructose-1,6-bisphosphatase-Defizienz",
         "revid": 812453,
-        "chars": 2031
+        "chars": 1840
       },
       {
         "title": "Biochemie und Pathobiochemie: Phosphoenolpyruvat-Carboxykinase 1-Defizienz",
         "revid": 585242,
-        "chars": 1277
+        "chars": 1086
       },
       {
         "title": "Biochemie und Pathobiochemie: Phosphoenolpyruvat-Carboxykinase 2-Defizienz",
         "revid": 585243,
-        "chars": 1360
+        "chars": 1169
       },
       {
         "title": "Biochemie und Pathobiochemie: Pyruvat-Carboxylase-Defizienz",
         "revid": 1020215,
-        "chars": 3158
+        "chars": 2967
       },
       {
         "title": "Biochemie und Pathobiochemie: Glucose-6-phosphat-Dehydrogenase-Mangel",
         "revid": 788314,
-        "chars": 6252
+        "chars": 6061
       },
       {
         "title": "Biochemie und Pathobiochemie: 6-Phosphogluconat-Dehydrogenase-Defizienz",
         "revid": 613170,
-        "chars": 769
+        "chars": 578
       },
       {
         "title": "Biochemie und Pathobiochemie: Ribose-5-phosphat-Isomerase-Defizienz",
         "revid": 742423,
-        "chars": 1419
+        "chars": 1228
       },
       {
         "title": "Biochemie und Pathobiochemie: Wernicke-Korsakoff-Syndrom",
         "revid": 775489,
-        "chars": 1698
+        "chars": 1507
       },
       {
         "title": "Biochemie und Pathobiochemie: Transaldolase-Defizienz",
         "revid": 613178,
-        "chars": 1142
+        "chars": 951
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit III (Forbe, Cori)",
         "revid": 585509,
-        "chars": 1236
+        "chars": 1045
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit V (McArdle)",
         "revid": 585918,
-        "chars": 1370
+        "chars": 1179
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit VI (Hers)",
         "revid": 585921,
-        "chars": 813
+        "chars": 622
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit XIV",
         "revid": 691650,
-        "chars": 2551
+        "chars": 2360
       },
       {
         "title": "Biochemie und Pathobiochemie: Kongenitale Erkrankung der Glycosylierung Typ I (CDG1T)",
         "revid": 691651,
-        "chars": 1930
+        "chars": 1739
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit II (Pompe)",
         "revid": 586666,
-        "chars": 1959
+        "chars": 1768
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit IV (Andersen)",
         "revid": 587399,
-        "chars": 1078
+        "chars": 887
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit 0a",
         "revid": 587830,
-        "chars": 1863
+        "chars": 1672
       },
       {
         "title": "Biochemie und Pathobiochemie: Glycogenspeicherkrankheit 0b",
         "revid": 587831,
-        "chars": 1193
+        "chars": 1002
       },
       {
         "title": "Biochemie und Pathobiochemie: X-chromosomal gebundene sideroblastische Anämie",
         "revid": 582827,
-        "chars": 3328
+        "chars": 3137
       },
       {
         "title": "Biochemie und Pathobiochemie: Porphyrie",
         "revid": 978544,
-        "chars": 4166
+        "chars": 3975
       },
       {
         "title": "Biochemie und Pathobiochemie: Akute hepatische Porphyrie",
         "revid": 834514,
-        "chars": 1077
+        "chars": 886
       },
       {
         "title": "Biochemie und Pathobiochemie: Akute intermittierende Porphyrie",
         "revid": 854577,
-        "chars": 1029
+        "chars": 838
       },
       {
         "title": "Biochemie und Pathobiochemie: Kongenitale erythropoetische Porphyrie",
         "revid": 575901,
-        "chars": 1162
+        "chars": 971
       },
       {
         "title": "Biochemie und Pathobiochemie: Porphyria cutanea tarda",
         "revid": 575894,
-        "chars": 2548
+        "chars": 2357
       },
       {
         "title": "Biochemie und Pathobiochemie: Hepatoerythropoetische Porphyrie",
         "revid": 575896,
-        "chars": 1234
+        "chars": 1043
       },
       {
         "title": "Biochemie und Pathobiochemie: Hereditäre Koproporphyrie",
         "revid": 575923,
-        "chars": 807
+        "chars": 616
       },
       {
         "title": "Biochemie und Pathobiochemie: Porphyria variegata",
         "revid": 575844,
-        "chars": 866
+        "chars": 675
       },
       {
         "title": "Biochemie und Pathobiochemie: Erythropoetische Protoporphyrie",
         "revid": 601121,
-        "chars": 1277
+        "chars": 1086
       },
       {
         "title": "Biochemie und Pathobiochemie: Häm-Oxygenase-Defizienz",
         "revid": 576698,
-        "chars": 1704
+        "chars": 1513
       },
       {
         "title": "Biochemie und Pathobiochemie: Infantile neuronale Ceroidlipofuscinose 1",
         "revid": 663657,
-        "chars": 3412
+        "chars": 3221
       },
       {
         "title": "Biochemie und Pathobiochemie: Unspezifische X-gebundene mentale Retardierung Typ 63 (MRX63)",
         "revid": 663409,
-        "chars": 2045
+        "chars": 1854
       },
       {
         "title": "Biochemie und Pathobiochemie: CPT1A-Defizienz",
         "revid": 763842,
-        "chars": 3054
+        "chars": 2863
       },
       {
         "title": "Biochemie und Pathobiochemie: CPT2-Defizienz",
         "revid": 763843,
-        "chars": 4556
+        "chars": 4365
       },
       {
         "title": "Biochemie und Pathobiochemie: CACT-Defizienz",
         "revid": 662372,
-        "chars": 2075
+        "chars": 1884
       },
       {
         "title": "Biochemie und Pathobiochemie: VLCAD-Defizienz",
         "revid": 660343,
-        "chars": 2125
+        "chars": 1934
       },
       {
         "title": "Biochemie und Pathobiochemie: MCAD-Defizienz",
         "revid": 953641,
-        "chars": 6383
+        "chars": 6192
       },
       {
         "title": "Biochemie und Pathobiochemie: Pseudoneonatale Adrenoleukodystrophie",
         "revid": 662378,
-        "chars": 2200
+        "chars": 2009
       },
       {
         "title": "Biochemie und Pathobiochemie: SCAD-Defizienz",
         "revid": 660449,
-        "chars": 2550
+        "chars": 2359
       },
       {
         "title": "Biochemie und Pathobiochemie: Trifunktionales-Protein-Defizienz",
         "revid": 666511,
-        "chars": 1691
+        "chars": 1500
       },
       {
         "title": "Biochemie und Pathobiochemie: LCHAD-Defizienz",
         "revid": 663220,
-        "chars": 3410
+        "chars": 3219
       },
       {
         "title": "Biochemie und Pathobiochemie: HADH-Defizienz",
         "revid": 664059,
-        "chars": 2415
+        "chars": 2224
       },
       {
         "title": "Biochemie und Pathobiochemie: alpha-Methylacetoaceturie",
         "revid": 662560,
-        "chars": 1394
+        "chars": 1203
       },
       {
         "title": "Biochemie und Pathobiochemie: HMG-CoA-Synthase-2-Defizienz",
         "revid": 666492,
-        "chars": 2809
+        "chars": 2618
       },
       {
         "title": "Biochemie und Pathobiochemie: HMG-CoA-Lyase-Defizienz",
         "revid": 665863,
-        "chars": 2139
+        "chars": 1948
       },
       {
         "title": "Biochemie und Pathobiochemie: Acetoacetat-Succinyl-CoA-Transferase-Defizienz",
         "revid": 666506,
-        "chars": 4700
+        "chars": 4509
       },
       {
         "title": "Biochemie und Pathobiochemie: Propionacidämie",
         "revid": 665873,
-        "chars": 2816
+        "chars": 2625
       },
       {
         "title": "Biochemie und Pathobiochemie: Methylmalonyl-CoA-Epimerase-Defizienz",
         "revid": 663741,
-        "chars": 1431
+        "chars": 1240
       },
       {
         "title": "Biochemie und Pathobiochemie: Methylmalonylacidurie, complementation group 'mut'",
         "revid": 665871,
-        "chars": 3164
+        "chars": 2973
       },
       {
         "title": "Biochemie und Pathobiochemie: 21-Hydroxylase-Mangel",
         "revid": 576316,
-        "chars": 4256
+        "chars": 4065
       },
       {
         "title": "Biochemie und Pathobiochemie: PRPS1-assoziierte Syndrome",
         "revid": 579835,
-        "chars": 1798
+        "chars": 1607
       },
       {
         "title": "Biochemie und Pathobiochemie: PRPP-Synthetase-Superaktivität",
         "revid": 579881,
-        "chars": 5874
+        "chars": 5683
       },
       {
         "title": "Biochemie und Pathobiochemie: Charcot-Marie-Tooth-Erkrankung 5",
         "revid": 580002,
-        "chars": 2218
+        "chars": 2027
       },
       {
         "title": "Biochemie und Pathobiochemie: Arts-Syndrom",
         "revid": 580003,
-        "chars": 2204
+        "chars": 2013
       },
       {
         "title": "Biochemie und Pathobiochemie: X-gebundene Taubheit 1",
         "revid": 580116,
-        "chars": 1476
+        "chars": 1285
       },
       {
         "title": "Biochemie und Pathobiochemie: Succinylpurinämischer Autismus",
         "revid": 580213,
-        "chars": 6812
+        "chars": 6621
       },
       {
         "title": "Biochemie und Pathobiochemie: AICA-Ribosurie",
         "revid": 580214,
-        "chars": 1787
+        "chars": 1596
       },
       {
         "title": "Biochemie und Pathobiochemie: MADA-Defizienz",
         "revid": 580368,
-        "chars": 3258
+        "chars": 3067
       },
       {
         "title": "Biochemie und Pathobiochemie: AMPD3-Defizienz",
         "revid": 580367,
-        "chars": 1084
+        "chars": 893
       },
       {
         "title": "Biochemie und Pathobiochemie: Retinitis pigmentosa 10",
         "revid": 580427,
-        "chars": 1783
+        "chars": 1592
       },
       {
         "title": "Biochemie und Pathobiochemie: Severe combined immunodeficiency (SCID), T-,B-,NK- durch ADA-Defizienz",
         "revid": 580720,
-        "chars": 1274
+        "chars": 1083
       },
       {
         "title": "Biochemie und Pathobiochemie: Purinnukleosid-Phosphorylase-Defizienz",
         "revid": 580742,
-        "chars": 1367
+        "chars": 1176
       },
       {
         "title": "Biochemie und Pathobiochemie: Xanthinurie I",
         "revid": 581079,
-        "chars": 1064
+        "chars": 873
       },
       {
         "title": "Biochemie und Pathobiochemie: APRT-Defizienz",
         "revid": 593134,
-        "chars": 1627
+        "chars": 1436
       },
       {
         "title": "Biochemie und Pathobiochemie: Kelley-Seegmiller-Syndrom",
         "revid": 955730,
-        "chars": 1368
+        "chars": 1177
       },
       {
         "title": "Biochemie und Pathobiochemie: Lesch-Nyhan-Syndrom",
         "revid": 581206,
-        "chars": 1813
+        "chars": 1622
       },
       {
         "title": "Biochemie und Pathobiochemie: Orotacidurie I",
         "revid": 581394,
-        "chars": 2260
+        "chars": 2069
       },
       {
         "title": "Biochemie und Pathobiochemie: Orotacidurie II",
         "revid": 803532,
-        "chars": 1195
+        "chars": 1004
       },
       {
         "title": "Biochemie und Pathobiochemie: DPD-Defizienz",
         "revid": 581885,
-        "chars": 1649
+        "chars": 1458
       },
       {
         "title": "Biochemie und Pathobiochemie: DPYS-Defizienz (Dihydropyrimidinurie)",
         "revid": 581886,
-        "chars": 1210
+        "chars": 1019
       },
       {
         "title": "Biochemie und Pathobiochemie: UPB1-Defizienz",
         "revid": 581887,
-        "chars": 1189
+        "chars": 998
       },
       {
         "title": "Biochemie und Pathobiochemie: Mitochondriales DNA-Depletionsyndrom-1",
         "revid": 580719,
-        "chars": 1997
+        "chars": 1806
       },
       {
         "title": "Biochemie und Pathobiochemie: Harnstoffzyklus-Erkrankungen",
         "revid": 578394,
-        "chars": 4338
+        "chars": 4147
       },
       {
         "title": "Biochemie und Pathobiochemie: Hyperammonämie I",
         "revid": 576991,
-        "chars": 2162
+        "chars": 1971
       },
       {
         "title": "Biochemie und Pathobiochemie: Hyperammonämie II",
         "revid": 577028,
-        "chars": 2654
+        "chars": 2463
       },
       {
         "title": "Biochemie und Pathobiochemie: Citrullinämie I",
         "revid": 577478,
-        "chars": 1038
+        "chars": 847
       },
       {
         "title": "Biochemie und Pathobiochemie: Argininbernsteinsäurekrankheit",
         "revid": 577632,
-        "chars": 1516
+        "chars": 1325
       },
       {
         "title": "Biochemie und Pathobiochemie: Argininämie",
         "revid": 578295,
-        "chars": 1778
+        "chars": 1587
       },
       {
         "title": "Biochemie und Pathobiochemie: Citrullin-Transporter-Defizienz",
         "revid": 579125,
-        "chars": 1281
+        "chars": 1090
       },
       {
         "title": "Biochemie und Pathobiochemie: Hyperornithinämie-Hyperammonämie-Homocitrullinurie-Syndrom",
         "revid": 579134,
-        "chars": 3534
+        "chars": 3343
       },
       {
         "title": "Biochemie und Pathobiochemie: Phenylketonurie",
         "revid": 575603,
-        "chars": 3244
+        "chars": 3053
       },
       {
         "title": "Biochemie und Pathobiochemie: BH4-defiziente Phenylketonurie",
         "revid": 582580,
-        "chars": 2899
+        "chars": 2708
       },
       {
         "title": "Biochemie und Pathobiochemie: Tyrosinämie",
         "revid": 578729,
-        "chars": 1232
+        "chars": 1041
       },
       {
         "title": "Biochemie und Pathobiochemie: Tyrosinämie II",
         "revid": 578666,
-        "chars": 2178
+        "chars": 1987
       },
       {
         "title": "Biochemie und Pathobiochemie: Tyrosinämie III",
         "revid": 578708,
-        "chars": 1534
+        "chars": 1343
       },
       {
         "title": "Biochemie und Pathobiochemie: Hawkinsinurie",
         "revid": 578716,
-        "chars": 2380
+        "chars": 2189
       },
       {
         "title": "Biochemie und Pathobiochemie: Tyrosinämie I",
         "revid": 955896,
-        "chars": 3202
+        "chars": 3011
       },
       {
         "title": "Biochemie und Pathobiochemie: Alkaptonurie",
         "revid": 690633,
-        "chars": 3266
+        "chars": 3075
       },
       {
         "title": "Biochemie und Pathobiochemie: AADC-Defizienz",
         "revid": 578818,
-        "chars": 2090
+        "chars": 1899
       },
       {
         "title": "Biochemie und Pathobiochemie: Brunner-Syndrom",
         "revid": 811295,
-        "chars": 2128
+        "chars": 1937
       },
       {
         "title": "Biochemie und Pathobiochemie: Thyroiddyshormonogenesis 2A",
         "revid": 578806,
-        "chars": 1738
+        "chars": 1547
       },
       {
         "title": "Biochemie und Pathobiochemie: Okulokutaner Albinismus IA",
         "revid": 579310,
-        "chars": 2039
+        "chars": 1848
       },
       {
         "title": "Biochemie und Pathobiochemie: Segawa-Syndrom, autosomal-rezessiv",
         "revid": 579042,
-        "chars": 1150
+        "chars": 959
       },
       {
         "title": "Biochemie und Pathobiochemie: DBH-Defizienz",
         "revid": 579079,
-        "chars": 1658
+        "chars": 1467
       },
       {
         "title": "Biochemie und Pathobiochemie: Verzögertes Schlafphasensyndrom",
         "revid": 579339,
-        "chars": 1897
+        "chars": 1706
       },
       {
         "title": "Biochemie und Pathobiochemie: Xanthurenacidurie",
         "revid": 579428,
-        "chars": 2492
+        "chars": 2301
       }
     ]
   },
@@ -1338,104 +1328,104 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 122,
-    "bytes": 593138,
-    "chars": 115198,
+    "pages": 121,
+    "bytes": 589878,
+    "chars": 113102,
     "chapters": [
       {
         "title": "Chirurgie: AC - Wunden",
         "revid": 843043,
-        "chars": 1283
+        "chars": 1271
       },
       {
         "title": "Chirurgie: AC - Ösophagus",
         "revid": 760753,
-        "chars": 3097
+        "chars": 3085
       },
       {
         "title": "Chirurgie: AC - Zwerchfell",
         "revid": 313806,
-        "chars": 1282
+        "chars": 1270
       },
       {
         "title": "Chirurgie: AC - Gastroösophagealer Übergang",
         "revid": 1004344,
-        "chars": 493
+        "chars": 481
       },
       {
         "title": "Chirurgie: AC - Magen und Duodenum",
         "revid": 966907,
-        "chars": 1895
+        "chars": 1883
       },
       {
         "title": "Chirurgie: AC - Dünndarm",
         "revid": 991326,
-        "chars": 496
+        "chars": 484
       },
       {
         "title": "Chirurgie: AC - Entzündliche Darmerkrankungen",
         "revid": 966909,
-        "chars": 1114
+        "chars": 1102
       },
       {
         "title": "Chirurgie: AC - Kolon, Appendix, Rektum und Anus",
         "revid": 677243,
-        "chars": 3016
+        "chars": 3004
       },
       {
         "title": "Chirurgie: AC - Gallenblase und Gallenwege",
         "revid": 992530,
-        "chars": 2312
+        "chars": 2300
       },
       {
         "title": "Chirurgie: AC - Leber",
         "revid": 991330,
-        "chars": 4431
+        "chars": 4419
       },
       {
         "title": "Chirurgie: AC - Portale Hypertonie",
         "revid": 991327,
-        "chars": 1428
+        "chars": 1416
       },
       {
         "title": "Chirurgie: AC - Milz",
         "revid": 967131,
-        "chars": 4073
+        "chars": 4061
       },
       {
         "title": "Chirurgie: AC - Pankreas",
         "revid": 1023633,
-        "chars": 6767
+        "chars": 6755
       },
       {
         "title": "Chirurgie: AC - Nebenniere",
         "revid": 326774,
-        "chars": 324
+        "chars": 312
       },
       {
         "title": "Chirurgie: AC - Akutes Abdomen",
         "revid": 314158,
-        "chars": 933
+        "chars": 921
       },
       {
         "title": "Chirurgie: UC - Allgemeine Frakturenlehre, Klassifikationen",
         "revid": 648065,
-        "chars": 4509
+        "chars": 4497
       },
       {
         "title": "Chirurgie: UC - Verletzungen des Schultergürtels",
         "revid": 966908,
-        "chars": 1787
+        "chars": 1775
       },
       {
         "title": "Chirurgie: UC - Verletzungen der oberen Extremität",
         "revid": 967133,
-        "chars": 6103
+        "chars": 6091
       },
       {
         "title": "Chirurgie: UC - Beckenverletzungen",
         "revid": 997749,
-        "chars": 688
+        "chars": 676
       },
       {
         "title": "Chirurgie: UC - Verletzungen der unteren Extremität",
@@ -1445,22 +1435,22 @@
       {
         "title": "Chirurgie: UC - Polytrauma",
         "revid": 350298,
-        "chars": 2093
+        "chars": 2081
       },
       {
         "title": "Chirurgie: HTG - Erkrankungen der Lunge",
         "revid": 451963,
-        "chars": 5818
+        "chars": 5806
       },
       {
         "title": "Chirurgie: HTG - Fehlbildungen & Erworbene Herzfehler",
         "revid": 992665,
-        "chars": 11991
+        "chars": 11979
       },
       {
         "title": "Chirurgie: HTG - Erkrankungen der großen Gefäße, der Arterien, Venen und Lymphgefäße",
         "revid": 992668,
-        "chars": 12427
+        "chars": 12415
       },
       {
         "title": "Chirurgie: NC - Fehlbildungen",
@@ -1470,12 +1460,12 @@
       {
         "title": "Chirurgie: NC - Liquorzirkulationsstörungen",
         "revid": 314429,
-        "chars": 2199
+        "chars": 1289
       },
       {
         "title": "Chirurgie: NC - Entzündungen",
         "revid": 314431,
-        "chars": 1876
+        "chars": 966
       },
       {
         "title": "Chirurgie: NC - Raumfordernde Prozesse",
@@ -1506,7 +1496,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 82,
-    "bytes": 369638,
+    "bytes": 372398,
     "chars": 70724,
     "chapters": [
       {
@@ -1748,7 +1738,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 51,
-    "bytes": 219246,
+    "bytes": 221064,
     "chars": 61613,
     "chapters": [
       {
@@ -1825,7 +1815,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 64,
-    "bytes": 356779,
+    "bytes": 358997,
     "chars": 51565,
     "chapters": [
       {
@@ -1922,7 +1912,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 61,
-    "bytes": 360306,
+    "bytes": 362478,
     "chars": 75887,
     "chapters": [
       {
@@ -2029,7 +2019,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 281,
-    "bytes": 1521696,
+    "bytes": 1528930,
     "chars": 561786,
     "chapters": [
       {
@@ -2101,7 +2091,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 129,
-    "bytes": 503827,
+    "bytes": 507953,
     "chars": 131263,
     "chapters": [
       {
@@ -2433,7 +2423,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 32,
-    "bytes": 196741,
+    "bytes": 198112,
     "chars": 51328,
     "chapters": [
       {
@@ -2485,7 +2475,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 69,
-    "bytes": 385281,
+    "bytes": 387569,
     "chars": 116513,
     "chapters": [
       {
@@ -2547,7 +2537,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 76,
-    "bytes": 322724,
+    "bytes": 325225,
     "chars": 62792,
     "chapters": [
       {
@@ -2649,7 +2639,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 65,
-    "bytes": 277045,
+    "bytes": 279214,
     "chars": 64850,
     "chapters": [
       {
@@ -2711,7 +2701,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 50,
-    "bytes": 237495,
+    "bytes": 239210,
     "chars": 38861,
     "chapters": [
       {
@@ -2773,7 +2763,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 36,
-    "bytes": 166724,
+    "bytes": 168210,
     "chars": 34021,
     "chapters": [
       {
@@ -2825,7 +2815,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 125,
-    "bytes": 435903,
+    "bytes": 439562,
     "chars": 117625,
     "chapters": [
       {
@@ -2952,8 +2942,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 78,
-    "bytes": 499988,
-    "chars": 106810,
+    "bytes": 502565,
+    "chars": 106794,
     "chapters": [
       {
         "title": "Leber: Vorwort",
@@ -3003,7 +2993,7 @@
       {
         "title": "Leber: Krankheit",
         "revid": 639494,
-        "chars": 31845
+        "chars": 31829
       },
       {
         "title": "Leber: Fall",
@@ -3059,7 +3049,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 110,
-    "bytes": 615969,
+    "bytes": 619320,
     "chars": 219963,
     "chapters": [
       {
@@ -3161,7 +3151,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 52,
-    "bytes": 258662,
+    "bytes": 260394,
     "chars": 48333,
     "chapters": [
       {
@@ -3178,7 +3168,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 38,
-    "bytes": 188038,
+    "bytes": 189528,
     "chars": 15591,
     "chapters": [
       {
@@ -3295,7 +3285,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 67,
-    "bytes": 299425,
+    "bytes": 301730,
     "chars": 67164,
     "chapters": [
       {
@@ -3387,18 +3377,18 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 67,
-    "bytes": 206810,
-    "chars": 61694,
+    "bytes": 208654,
+    "chars": 61615,
     "chapters": [
       {
         "title": "Medizinische Fragensammlung/ Fragen",
         "revid": 1004111,
-        "chars": 58828
+        "chars": 58787
       },
       {
         "title": "Medizinische Fragensammlung/ Antworten",
         "revid": 922538,
-        "chars": 2866
+        "chars": 2828
       }
     ]
   },
@@ -3409,7 +3399,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 175,
-    "bytes": 810937,
+    "bytes": 815762,
     "chars": 305405,
     "chapters": [
       {
@@ -3476,7 +3466,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 70,
-    "bytes": 326328,
+    "bytes": 328649,
     "chars": 101184,
     "chapters": [
       {
@@ -3548,7 +3538,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 56,
-    "bytes": 290247,
+    "bytes": 292192,
     "chars": 53475,
     "chapters": [
       {
@@ -3625,7 +3615,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 68,
-    "bytes": 342585,
+    "bytes": 344814,
     "chars": 104198,
     "chapters": [
       {
@@ -3701,9 +3691,9 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 634,
-    "bytes": 3879754,
-    "chars": 1403066,
+    "pages": 552,
+    "bytes": 3027370,
+    "chars": 1056695,
     "chapters": [
       {
         "title": "Pathologie: Vorwort",
@@ -3713,397 +3703,397 @@
       {
         "title": "Pathologie: Einführung",
         "revid": 865723,
-        "chars": 14156
+        "chars": 9772
       },
       {
         "title": "Pathologie: Technik und Methoden",
         "revid": 989990,
-        "chars": 22437
+        "chars": 18053
       },
       {
         "title": "Pathologie: Obduktion",
         "revid": 887254,
-        "chars": 23349
+        "chars": 18965
       },
       {
         "title": "Pathologie: Zuschnitt",
         "revid": 840912,
-        "chars": 39594
+        "chars": 35210
       },
       {
         "title": "Pathologie: Dokumentation",
         "revid": 620742,
-        "chars": 7730
+        "chars": 3346
       },
       {
         "title": "Pathologie: Anpassungsreaktionen",
         "revid": 1042805,
-        "chars": 6378
+        "chars": 1994
       },
       {
         "title": "Pathologie: Zell- und Gewebsschäden",
         "revid": 529909,
-        "chars": 4666
+        "chars": 282
       },
       {
         "title": "Pathologie: Ursachen und Folgen",
         "revid": 762073,
-        "chars": 16634
+        "chars": 12250
       },
       {
         "title": "Pathologie: Exogene Noxen",
         "revid": 652827,
-        "chars": 20193
+        "chars": 15809
       },
       {
         "title": "Pathologie: Entzündung",
         "revid": 808652,
-        "chars": 15189
+        "chars": 10805
       },
       {
         "title": "Pathologie: Degeneration",
         "revid": 680865,
-        "chars": 12413
+        "chars": 8029
       },
       {
         "title": "Pathologie: Entwicklungstörungen",
         "revid": 1032077,
-        "chars": 8818
+        "chars": 4434
       },
       {
         "title": "Pathologie: Tumorpathologie",
         "revid": 833029,
-        "chars": 20020
+        "chars": 15636
       },
       {
         "title": "Pathologie: Transplantationspathologie",
         "revid": 865719,
-        "chars": 6278
+        "chars": 1894
       },
       {
         "title": "Pathologie: Differentialdiagnostik",
         "revid": 868238,
-        "chars": 8457
+        "chars": 4073
       },
       {
         "title": "Pathologie: Herz",
         "revid": 923505,
-        "chars": 43014
+        "chars": 38630
       },
       {
         "title": "Pathologie: Gefäße",
         "revid": 1021367,
-        "chars": 35676
+        "chars": 31292
       },
       {
         "title": "Pathologie: Mediastinum",
         "revid": 530041,
-        "chars": 5565
+        "chars": 1181
       },
       {
         "title": "Pathologie: Obere Atemwege",
         "revid": 865724,
-        "chars": 16018
+        "chars": 11634
       },
       {
         "title": "Pathologie: Untere Atemwege und Lungen",
         "revid": 1042515,
-        "chars": 51867
+        "chars": 47456
       },
       {
         "title": "Pathologie: Pleura",
         "revid": 787231,
-        "chars": 9632
+        "chars": 5248
       },
       {
         "title": "Pathologie: Mundhöhle und Pharynx",
         "revid": 1042479,
-        "chars": 8186
+        "chars": 3802
       },
       {
         "title": "Pathologie: Ösophagus",
         "revid": 1042521,
-        "chars": 14060
+        "chars": 9676
       },
       {
         "title": "Pathologie: Magen",
         "revid": 951141,
-        "chars": 22180
+        "chars": 17796
       },
       {
         "title": "Pathologie: Intestinum tenue und Colon",
         "revid": 923434,
-        "chars": 35405
+        "chars": 31021
       },
       {
         "title": "Pathologie: Appendix vermiformis",
         "revid": 652826,
-        "chars": 11110
+        "chars": 6726
       },
       {
         "title": "Pathologie: Analregion",
         "revid": 692199,
-        "chars": 9459
+        "chars": 5075
       },
       {
         "title": "Pathologie: Große Kopfspeicheldrüsen",
         "revid": 854004,
-        "chars": 8417
+        "chars": 4033
       },
       {
         "title": "Pathologie: Leber",
         "revid": 1089352,
-        "chars": 31981
+        "chars": 27597
       },
       {
         "title": "Pathologie: Extrahepatische Gallenwege",
         "revid": 808648,
-        "chars": 11284
+        "chars": 6900
       },
       {
         "title": "Pathologie: Pankreas",
         "revid": 853074,
-        "chars": 11716
+        "chars": 7332
       },
       {
         "title": "Pathologie: Peritoneum und Bauchhöhle",
         "revid": 641799,
-        "chars": 6755
+        "chars": 2371
       },
       {
         "title": "Pathologie: Niere",
         "revid": 855163,
-        "chars": 35390
+        "chars": 31006
       },
       {
         "title": "Pathologie: Ableitende Harnwege",
         "revid": 808772,
-        "chars": 10779
+        "chars": 6387
       },
       {
         "title": "Pathologie: Mamma",
         "revid": 856050,
-        "chars": 16070
+        "chars": 11686
       },
       {
         "title": "Pathologie: Ovar",
         "revid": 1032828,
-        "chars": 18523
+        "chars": 14139
       },
       {
         "title": "Pathologie: Uterus",
         "revid": 839973,
-        "chars": 19003
+        "chars": 14619
       },
       {
         "title": "Pathologie: Vagina und Vulva",
         "revid": 1078336,
-        "chars": 7029
+        "chars": 2645
       },
       {
         "title": "Pathologie: Schwangerschaft",
         "revid": 684734,
-        "chars": 14216
+        "chars": 9832
       },
       {
         "title": "Pathologie: Testes",
         "revid": 830878,
-        "chars": 11161
+        "chars": 6777
       },
       {
         "title": "Pathologie: Prostata",
         "revid": 611975,
-        "chars": 9242
+        "chars": 4858
       },
       {
         "title": "Pathologie: Endokrinium",
         "revid": 390566,
-        "chars": 5249
+        "chars": 865
       },
       {
         "title": "Pathologie: Hypophyse",
         "revid": 690739,
-        "chars": 12197
+        "chars": 7813
       },
       {
         "title": "Pathologie: Schilddrüse",
         "revid": 923504,
-        "chars": 11160
+        "chars": 6776
       },
       {
         "title": "Pathologie: Nebenschilddrüsen",
         "revid": 698867,
-        "chars": 7311
+        "chars": 2927
       },
       {
         "title": "Pathologie: Nebennieren",
         "revid": 1088735,
-        "chars": 7016
+        "chars": 2632
       },
       {
         "title": "Pathologie: Endokrines Pankreas und APUD-Zell-System",
         "revid": 671453,
-        "chars": 10118
+        "chars": 5734
       },
       {
         "title": "Pathologie: Zentralnervöse Funktionsstörungen und Psychopathologie",
         "revid": 837340,
-        "chars": 6467
+        "chars": 2083
       },
       {
         "title": "Pathologie: Angeborene ZNS-Erkrankungen",
         "revid": 1075973,
-        "chars": 28381
+        "chars": 23997
       },
       {
         "title": "Pathologie: Exogene ZNS-Schäden",
         "revid": 643519,
-        "chars": 10704
+        "chars": 6320
       },
       {
         "title": "Pathologie: Störungen der Blut- und Liquorzirkulation",
         "revid": 808773,
-        "chars": 25205
+        "chars": 20821
       },
       {
         "title": "Pathologie: Entzündliche ZNS-Erkrankungen",
         "revid": 1042485,
-        "chars": 26733
+        "chars": 22349
       },
       {
         "title": "Pathologie: Degenerative ZNS-Erkrankungen",
         "revid": 784319,
-        "chars": 47465
+        "chars": 43081
       },
       {
         "title": "Pathologie: Tumoren des Nervensystems",
         "revid": 1042645,
-        "chars": 92428
+        "chars": 88044
       },
       {
         "title": "Pathologie: Wirbelsäule und Myelon",
         "revid": 981879,
-        "chars": 11769
+        "chars": 7385
       },
       {
         "title": "Pathologie: Peripheres Nervensystem",
         "revid": 721428,
-        "chars": 25280
+        "chars": 20896
       },
       {
         "title": "Pathologie: Skelettmuskel",
         "revid": 958244,
-        "chars": 43100
+        "chars": 38716
       },
       {
         "title": "Pathologie: Gelenke",
         "revid": 808634,
-        "chars": 18914
+        "chars": 14530
       },
       {
         "title": "Pathologie: Knochen",
         "revid": 836524,
-        "chars": 17396
+        "chars": 13012
       },
       {
         "title": "Pathologie: Knorpel-Knochen-Tumoren",
         "revid": 871848,
-        "chars": 14399
+        "chars": 10015
       },
       {
         "title": "Pathologie: Sehnenscheiden, Faszien und Bindegewebe",
         "revid": 1034143,
-        "chars": 10719
+        "chars": 6335
       },
       {
         "title": "Pathologie: Kiefer und Zähne",
         "revid": 802470,
-        "chars": 10729
+        "chars": 6345
       },
       {
         "title": "Pathologie: Haut und Hautanhangsgebilde",
         "revid": 1042806,
-        "chars": 18683
+        "chars": 14299
       },
       {
         "title": "Pathologie: Erbliche Hauterkrankungen",
         "revid": 607600,
-        "chars": 16012
+        "chars": 11628
       },
       {
         "title": "Pathologie: Blasenbildende Autoimmundermatosen",
         "revid": 618164,
-        "chars": 11179
+        "chars": 6795
       },
       {
         "title": "Pathologie: Kollagenosen",
         "revid": 923503,
-        "chars": 11939
+        "chars": 7555
       },
       {
         "title": "Pathologie: Entzündliche Hauterkrankungen",
         "revid": 808766,
-        "chars": 19819
+        "chars": 15435
       },
       {
         "title": "Pathologie: Mikrobielle Hauterkrankungen",
         "revid": 1042807,
-        "chars": 23716
+        "chars": 19332
       },
       {
         "title": "Pathologie: Tumoren der Haut",
         "revid": 1042823,
-        "chars": 34763
+        "chars": 30379
       },
       {
         "title": "Pathologie: Hauterscheinungen bei internistischen Erkrankungen",
         "revid": 349918,
-        "chars": 7301
+        "chars": 2917
       },
       {
         "title": "Pathologie: Hämatopoetisches System",
         "revid": 923922,
-        "chars": 12509
+        "chars": 8125
       },
       {
         "title": "Pathologie: Lymphatisches System",
         "revid": 871835,
-        "chars": 35415
+        "chars": 31031
       },
       {
         "title": "Pathologie: Hämatologie",
         "revid": 875097,
-        "chars": 20778
+        "chars": 16394
       },
       {
         "title": "Pathologie: Immundefekte",
         "revid": 582887,
-        "chars": 6555
+        "chars": 2171
       },
       {
         "title": "Pathologie: Pathologische Immunreaktionen",
         "revid": 1042837,
-        "chars": 9363
+        "chars": 4979
       },
       {
         "title": "Pathologie: Auge",
         "revid": 611968,
-        "chars": 7520
+        "chars": 3136
       },
       {
         "title": "Pathologie: Ohr",
         "revid": 657479,
-        "chars": 6011
+        "chars": 1627
       },
       {
         "title": "Pathologie: Stoffwechselkrankheiten",
         "revid": 835597,
-        "chars": 8962
+        "chars": 4578
       },
       {
         "title": "Pathologie: Glossar",
         "revid": 1009022,
-        "chars": 9486
+        "chars": 5102
       }
     ]
   },
@@ -4114,7 +4104,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 209,
-    "bytes": 1188567,
+    "bytes": 1194384,
     "chars": 441293,
     "chapters": [
       {
@@ -4311,7 +4301,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 188,
-    "bytes": 1140168,
+    "bytes": 1145753,
     "chars": 475723,
     "chapters": [
       {
@@ -4558,7 +4548,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 81,
-    "bytes": 287399,
+    "bytes": 290208,
     "chars": 48654,
     "chapters": [
       {
@@ -4755,8 +4745,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 439,
-    "bytes": 1458380,
-    "chars": 462921,
+    "bytes": 1469438,
+    "chars": 462910,
     "chapters": [
       {
         "title": "Radioonkologie (PORT)/ Einleitung",
@@ -4941,7 +4931,7 @@
       {
         "title": "Radioonkologie (PORT)/ Diagnosen/ HNO/ Speicheldrüsenkarzinom",
         "revid": 618962,
-        "chars": 5986
+        "chars": 5975
       },
       {
         "title": "Radioonkologie (PORT)/ Diagnosen/ BC (kleinzellig)",
@@ -5037,8 +5027,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 180,
-    "bytes": 1255336,
-    "chars": 403054,
+    "bytes": 1258629,
+    "chars": 402819,
     "chapters": [
       {
         "title": "Schilddrüse: Vorwort",
@@ -5108,7 +5098,7 @@
       {
         "title": "Schilddrüse: Labor",
         "revid": 856424,
-        "chars": 15598
+        "chars": 15363
       },
       {
         "title": "Schilddrüse: Epidemiologie",
@@ -5209,7 +5199,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 144,
-    "bytes": 897891,
+    "bytes": 901998,
     "chars": 268672,
     "chapters": [
       {
@@ -5350,19 +5340,19 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
-    "pages": 301,
-    "bytes": 2096809,
-    "chars": 877625,
+    "pages": 293,
+    "bytes": 2084245,
+    "chars": 873563,
     "chapters": [
       {
         "title": "Topographische Anatomie: Anatomische Propädeutik",
         "revid": 329771,
-        "chars": 228
+        "chars": 202
       },
       {
         "title": "Topographische Anatomie: Anatomische Propädeutik: Evolution",
         "revid": 336303,
-        "chars": 1697
+        "chars": 1645
       },
       {
         "title": "Topographische Anatomie: Anatomische Propädeutik: Grundlagen der Embryologie",
@@ -5375,11 +5365,6 @@
         "chars": 19963
       },
       {
-        "title": "Topographische Anatomie: Anatomische Propädeutik: Grundlagen der Histologie",
-        "revid": 329776,
-        "chars": 138
-      },
-      {
         "title": "Topographische Anatomie: Anatomische Propädeutik: Skelettsystem",
         "revid": 637927,
         "chars": 6297
@@ -5387,317 +5372,307 @@
       {
         "title": "Topographische Anatomie: Obere Extremität: Schulter",
         "revid": 700009,
-        "chars": 16149
+        "chars": 16104
       },
       {
         "title": "Topographische Anatomie: Obere Extremität: Oberarm",
         "revid": 859341,
-        "chars": 31123
+        "chars": 31078
       },
       {
         "title": "Topographische Anatomie: Obere Extremität: Unterarm",
         "revid": 619711,
-        "chars": 27551
+        "chars": 27506
       },
       {
         "title": "Topographische Anatomie: Obere Extremität: Hand",
         "revid": 796068,
-        "chars": 21818
+        "chars": 21773
       },
       {
         "title": "Topographische Anatomie: Untere Extremität: Gesäßregion",
         "revid": 956648,
-        "chars": 11671
+        "chars": 11625
       },
       {
         "title": "Topographische Anatomie: Untere Extremität: Oberschenkel",
         "revid": 857391,
-        "chars": 13862
+        "chars": 13816
       },
       {
         "title": "Topographische Anatomie: Untere Extremität: Knie",
         "revid": 691739,
-        "chars": 8588
+        "chars": 8542
       },
       {
         "title": "Topographische Anatomie: Untere Extremität: Unterschenkel",
         "revid": 1008499,
-        "chars": 8165
+        "chars": 8119
       },
       {
         "title": "Topographische Anatomie: Untere Extremität: Fuß",
         "revid": 958419,
-        "chars": 17231
+        "chars": 17185
       },
       {
         "title": "Topographische Anatomie: Nacken und Hinterwand: Oberfläche",
         "revid": 591247,
-        "chars": 13537
+        "chars": 13487
       },
       {
         "title": "Topographische Anatomie: Nacken und Hinterwand: Wirbelsäule",
         "revid": 957562,
-        "chars": 23486
-      },
-      {
-        "title": "Topographische Anatomie: Hals",
-        "revid": 329700,
-        "chars": 130
+        "chars": 23436
       },
       {
         "title": "Topographische Anatomie: Hals: Allgemeines",
         "revid": 365440,
-        "chars": 863
+        "chars": 830
       },
       {
         "title": "Topographische Anatomie: Hals: Kehlkopf",
         "revid": 915753,
-        "chars": 17488
+        "chars": 17455
       },
       {
         "title": "Topographische Anatomie: Hals: Weitere Regionen",
         "revid": 776660,
-        "chars": 4236
+        "chars": 4203
       },
       {
         "title": "Topographische Anatomie: Hals: Obere Regionen",
         "revid": 830400,
-        "chars": 4592
+        "chars": 4559
       },
       {
         "title": "Topographische Anatomie: Hals: Seitliche Regionen",
         "revid": 952862,
-        "chars": 9364
+        "chars": 9331
       },
       {
         "title": "Topographische Anatomie: Vorderwand: Thorax",
         "revid": 959223,
-        "chars": 14113
+        "chars": 14074
       },
       {
         "title": "Topographische Anatomie: Vorderwand: Abdomen",
         "revid": 1053233,
-        "chars": 16309
+        "chars": 16270
       },
       {
         "title": "Topographische Anatomie: Thorax",
         "revid": 329745,
-        "chars": 1184
+        "chars": 1158
       },
       {
         "title": "Topographische Anatomie: Thorax: Pleurahöhle",
         "revid": 655252,
-        "chars": 17169
+        "chars": 17134
       },
       {
         "title": "Topographische Anatomie: Thorax: Mediastinum superius",
         "revid": 371655,
-        "chars": 6031
+        "chars": 5996
       },
       {
         "title": "Topographische Anatomie: Thorax: Mediastinum anterius",
         "revid": 329738,
-        "chars": 376
+        "chars": 341
       },
       {
         "title": "Topographische Anatomie: Thorax: Mediastinum medium",
         "revid": 1038709,
-        "chars": 19412
+        "chars": 19377
       },
       {
         "title": "Topographische Anatomie: Thorax: Mediastinum posterius",
         "revid": 329740,
-        "chars": 8282
+        "chars": 8247
       },
       {
         "title": "Topographische Anatomie: Thorax: Zwerchfell",
         "revid": 725245,
-        "chars": 4517
+        "chars": 4482
       },
       {
         "title": "Topographische Anatomie: Thorax: Zusammenfassung",
         "revid": 329743,
-        "chars": 2232
+        "chars": 2197
       },
       {
         "title": "Topographische Anatomie: Peritonealhöhle",
         "revid": 460628,
-        "chars": 166
+        "chars": 140
       },
       {
         "title": "Topographische Anatomie: Peritonealhöhle: Peritoneum",
         "revid": 564200,
-        "chars": 11325
+        "chars": 11281
       },
       {
         "title": "Topographische Anatomie: Peritonealhöhle: Allgemeines",
         "revid": 329728,
-        "chars": 3555
+        "chars": 3511
       },
       {
         "title": "Topographische Anatomie: Peritonealhöhle: Magen",
         "revid": 783274,
-        "chars": 6244
+        "chars": 6200
       },
       {
         "title": "Topographische Anatomie: Peritonealhöhle: Duodenum",
         "revid": 329729,
-        "chars": 5700
+        "chars": 5656
       },
       {
         "title": "Topographische Anatomie: Peritonealhöhle: Pankreas",
         "revid": 1094918,
-        "chars": 26274
+        "chars": 26230
       },
       {
         "title": "Topographische Anatomie: Peritonealhöhle: Milz",
         "revid": 688844,
-        "chars": 5399
+        "chars": 5355
       },
       {
         "title": "Topographische Anatomie: Peritonealhöhle: Leber und Gallenblase",
         "revid": 1004304,
-        "chars": 11077
+        "chars": 11033
       },
       {
         "title": "Topographische Anatomie: Peritonealhöhle: Unterbauch (\"Darmbauch\")",
         "revid": 835125,
-        "chars": 8589
+        "chars": 8545
       },
       {
         "title": "Topographische Anatomie: Peritonealhöhle: Zusammenfassung",
         "revid": 329736,
-        "chars": 2507
-      },
-      {
-        "title": "Topographische Anatomie: Retrositus",
-        "revid": 329758,
-        "chars": 138
+        "chars": 2463
       },
       {
         "title": "Topographische Anatomie: Retrositus: Retroperitonealraum",
         "revid": 1046925,
-        "chars": 14307
+        "chars": 14268
       },
       {
         "title": "Topographische Anatomie: Retrositus: Becken: Allgemeines",
         "revid": 329764,
-        "chars": 786
+        "chars": 747
       },
       {
         "title": "Topographische Anatomie: Retrositus: Becken: Äußeres Genitale",
         "revid": 715700,
-        "chars": 10490
+        "chars": 10451
       },
       {
         "title": "Topographische Anatomie: Retrositus: Becken: Beckenboden",
         "revid": 863264,
-        "chars": 10483
+        "chars": 10444
       },
       {
         "title": "Topographische Anatomie: Retrositus: Becken: Wände",
         "revid": 329761,
-        "chars": 2017
+        "chars": 1978
       },
       {
         "title": "Topographische Anatomie: Retrositus: Becken: Eingeweide",
         "revid": 742404,
-        "chars": 23571
+        "chars": 23532
       },
       {
         "title": "Topographische Anatomie: Kopf",
         "revid": 329718,
-        "chars": 442
+        "chars": 416
       },
       {
         "title": "Topographische Anatomie: Kopf: Allgemeines",
         "revid": 329702,
-        "chars": 1107
+        "chars": 1074
       },
       {
         "title": "Topographische Anatomie: Kopf: Schädeldecken",
         "revid": 525381,
-        "chars": 16680
+        "chars": 16647
       },
       {
         "title": "Topographische Anatomie: Kopf: Allgemeines zu den Hirnnerven",
         "revid": 329703,
-        "chars": 3939
+        "chars": 3906
       },
       {
         "title": "Topographische Anatomie: Kopf: Olfactorius, Opticus und Vestibulocochlearis",
         "revid": 329712,
-        "chars": 1161
+        "chars": 1128
       },
       {
         "title": "Topographische Anatomie: Kopf: Oculomotorius, Trochlearis und Abducens",
         "revid": 329710,
-        "chars": 1493
+        "chars": 1460
       },
       {
         "title": "Topographische Anatomie: Kopf: Trigeminus",
         "revid": 956256,
-        "chars": 7625
+        "chars": 7592
       },
       {
         "title": "Topographische Anatomie: Kopf: Facialis",
         "revid": 903341,
-        "chars": 6596
+        "chars": 6563
       },
       {
         "title": "Topographische Anatomie: Kopf: Glossopharyngeus",
         "revid": 802180,
-        "chars": 3338
+        "chars": 3305
       },
       {
         "title": "Topographische Anatomie: Kopf: Vagus",
         "revid": 329716,
-        "chars": 2914
+        "chars": 2881
       },
       {
         "title": "Topographische Anatomie: Kopf: Accessorius und Hypoglossus",
         "revid": 837291,
-        "chars": 2092
+        "chars": 2059
       },
       {
         "title": "Topographische Anatomie: Kopf: Schädelbasis",
         "revid": 420322,
-        "chars": 5658
+        "chars": 5625
       },
       {
         "title": "Topographische Anatomie: Kopf: Gesicht",
         "revid": 880749,
-        "chars": 7915
+        "chars": 7882
       },
       {
         "title": "Topographische Anatomie: Kopf: Mundregion",
         "revid": 957903,
-        "chars": 19754
+        "chars": 19721
       },
       {
         "title": "Topographische Anatomie: Kopf: Nasenregion",
         "revid": 574113,
-        "chars": 10408
+        "chars": 10375
       },
       {
         "title": "Topographische Anatomie: Kopf: Augenregion",
         "revid": 837554,
-        "chars": 11555
+        "chars": 11522
       },
       {
         "title": "Topographische Anatomie: Kopf: Ohr",
         "revid": 561454,
-        "chars": 10919
+        "chars": 10886
       },
       {
         "title": "Topographische Anatomie: Kopf: Weitere seitliche Regionen",
         "revid": 791664,
-        "chars": 15724
+        "chars": 15691
       },
       {
         "title": "Topographische Anatomie: Neuroanatomie",
         "revid": 334137,
-        "chars": 215
+        "chars": 189
       },
       {
         "title": "Topographische Anatomie: Neuroanatomie: Endhirn",
@@ -5707,32 +5682,32 @@
       {
         "title": "Topographische Anatomie: Neuroanatomie: Zwischenhirn",
         "revid": 978549,
-        "chars": 30959
+        "chars": 30917
       },
       {
         "title": "Topographische Anatomie: Neuroanatomie: Mittelhirn",
         "revid": 383372,
-        "chars": 13363
+        "chars": 13321
       },
       {
         "title": "Topographische Anatomie: Neuroanatomie: Kleinhirn",
         "revid": 766169,
-        "chars": 19186
+        "chars": 19144
       },
       {
         "title": "Topographische Anatomie: Neuroanatomie: Hirnstamm",
         "revid": 772581,
-        "chars": 39125
+        "chars": 39083
       },
       {
         "title": "Topographische Anatomie: Neuroanatomie: Rückenmark",
         "revid": 766171,
-        "chars": 32445
+        "chars": 32403
       },
       {
         "title": "Topographische Anatomie: Neuroanatomie: Blutversorgung",
         "revid": 819867,
-        "chars": 14556
+        "chars": 14514
       },
       {
         "title": "Topographische Anatomie: Neuroanatomie: Funktionelle Systeme",
@@ -5742,42 +5717,27 @@
       {
         "title": "Topographische Anatomie: Gehirn",
         "revid": 732440,
-        "chars": 200
+        "chars": 128
       },
       {
         "title": "Topographische Anatomie: Kopf und Sinnesorgane",
         "revid": 880748,
-        "chars": 252
+        "chars": 216
       },
       {
         "title": "Topographische Anatomie: Hintere Rumpfwand",
         "revid": 548757,
-        "chars": 269
+        "chars": 143
       },
       {
         "title": "Topographische Anatomie: Vordere Rumpfwand",
         "revid": 1055085,
-        "chars": 335
-      },
-      {
-        "title": "Topographische Anatomie: Situs",
-        "revid": 1038708,
-        "chars": 223
-      },
-      {
-        "title": "Topographische Anatomie: Retrositus und Genitale",
-        "revid": 1046924,
-        "chars": 215
+        "chars": 137
       },
       {
         "title": "Topographische Anatomie: Embryologie",
         "revid": 548753,
         "chars": 1994
-      },
-      {
-        "title": "Topographische Anatomie: Lymphatisches System",
-        "revid": 548752,
-        "chars": 163
       }
     ]
   },
@@ -5788,7 +5748,7 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "fetched": "2026-12-16",
     "pages": 157,
-    "bytes": 529301,
+    "bytes": 534360,
     "chars": 188247,
     "chapters": [
       {
