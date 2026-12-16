@@ -45,6 +45,9 @@ jobs:
           if [ -f supabase/german-medical-books/build-request.txt ]; then
             slugs=$(grep -v '^#' supabase/german-medical-books/build-request.txt | tr '\n' ' ' || true)
           fi
+          # only this shard's new PDFs may go into its artifact: the copies already on the
+          # branch would otherwise come back and overwrite other shards' new ones
+          rm -f public/starter-books/de-med-*.pdf
           python3 scripts/german-medical-books/build_from_wikibooks.py --shard ${{ matrix.shard }}/10 $slugs
       - uses: actions/upload-artifact@v4
         with:
