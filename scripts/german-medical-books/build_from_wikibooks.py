@@ -177,6 +177,7 @@ DROP_SELECTORS = [
 ]
 
 
+REMOVED = []  # what the menu cleanup took out, printed per book so a person can check it
 NAV_SEP = re.compile(r"\s(?:-|–|·|•|\|)\s")
 
 
@@ -187,12 +188,17 @@ def is_nav_text(text):
         return True
     if text.startswith("Haftungsausschluss und allgemeiner Hinweis") and len(text) < 1500:
         return True
-    parts = [x for x in NAV_SEP.split(text) if x.strip()]
-    if len(parts) >= 5 and sum(len(x) for x in parts) / len(parts) < 45:
-        head = parts[0].strip()
-        if head.startswith(("Hauptseite", "Übersicht", "Inhalt")) or len(head) <= 2:
-            return True
-    return False
+    if len(text) > 1500:
+        return False
+    parts = [x.strip() for x in NAV_SEP.split(text) if x.strip()]
+    if len(parts) < 5:
+        return False
+    # "Hauptseite - Einleitung - Anatomie - ..." : a menu of the book's chapters
+    if parts[0].startswith(("Hauptseite", "Übersicht")) and sum(map(len, parts)) / len(parts) < 45:
+        return True
+    # "A · B · C · D ..." : a menu of letters
+    short = sum(1 for x in parts if len(x) <= 2 or x.endswith((" A", " Z")))
+    return short / len(parts) >= 0.8
 
 
 def clean(html_text, chapter_title):
@@ -227,7 +233,9 @@ def clean(html_text, chapter_title):
     for el in reversed(root.find_all(["div", "table", "center", "p", "dl", "ul", "span"])):
         if el.decomposed:
             continue
-        if is_nav_text(el.get_text(" ", strip=True)):
+        t = el.get_text(" ", strip=True)
+        if is_nav_text(t):
+            REMOVED.append(t[:70])
             el.decompose()
     for s in root.find_all(string=True):
         if s.strip() in ("Vorlage:Überarbeiten", "Vorlage:Unvollständig"):
@@ -397,6 +405,14 @@ def main(only, shard=None):
                     continue  # a page that asks readers to edit the wiki, not book text
                 chapters.append({"title": p["title"], "name": short(p["title"], book_title),
                                  "revid": p["revid"], "html": body, "chars": n})
+            if REMOVED:
+                seen_r = {}
+                for r in REMOVED:
+                    seen_r[r] = seen_r.get(r, 0) + 1
+                print(f"   {slug}: removed {len(REMOVED)} menu boxes", flush=True)
+                for r, n in list(seen_r.items())[:12]:
+                    print(f"      {n}x {r}", flush=True)
+                REMOVED.clear()
             if not chapters:
                 print(f"!! {slug}: no chapter with text", flush=True)
                 manifest[slug] = {"error": "no chapter with text"}
