@@ -1,0 +1,552 @@
+/* ===========================================================================
+   The library at night (Dec 2026, owner's request): an original painted night over a hill of
+   books for the top of /books, and the warm paper page under it. The art is a few still SVG
+   pictures in /media/library (stars, moon, hills, a tower of books with an observatory, a tree
+   with a lantern, loose pages); only opacity and transform move, so the browser composites them
+   and never repaints the picture. Nothing here draws on a canvas.
+   =========================================================================== */
+@font-face {
+  font-family: "Uzywa Story";
+  src: url("../../assets/fonts/fraunces-latin-500.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F,
+    U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Uzywa Story";
+  src: url("../../assets/fonts/fraunces-latin-400-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F,
+    U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ── The painted night behind the hero ── */
+.ln-night {
+  --ln-sky-top: #0d0f2e;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(70% 55% at 72% 100%, rgb(255 166 92 / 0.5), transparent 70%),
+    radial-gradient(55% 45% at 18% 96%, rgb(222 120 120 / 0.28), transparent 70%),
+    radial-gradient(45% 40% at 82% 18%, rgb(150 112 230 / 0.28), transparent 72%),
+    linear-gradient(
+      180deg,
+      var(--ln-sky-top) 0%,
+      #191a46 30%,
+      #2f2660 58%,
+      #57376e 80%,
+      #7c4a66 100%
+    );
+}
+.ln-night > * {
+  position: absolute;
+  display: block;
+}
+/* Soft painted cloud bands that drift a little. */
+.ln-cloud {
+  border-radius: 50%;
+  will-change: transform;
+  animation: ln-drift 46s ease-in-out infinite alternate;
+}
+.ln-cloud.is-a {
+  top: 24%;
+  left: -8%;
+  width: 62%;
+  height: 120px;
+  background: radial-gradient(closest-side, rgb(176 140 232 / 0.26), transparent);
+}
+.ln-cloud.is-b {
+  top: 46%;
+  right: -12%;
+  width: 70%;
+  height: 150px;
+  background: radial-gradient(closest-side, rgb(236 150 168 / 0.22), transparent);
+  animation-duration: 58s;
+  animation-direction: alternate-reverse;
+}
+.ln-cloud.is-c {
+  top: 8%;
+  left: 30%;
+  width: 46%;
+  height: 90px;
+  background: radial-gradient(closest-side, rgb(120 130 230 / 0.2), transparent);
+  animation-duration: 64s;
+}
+@keyframes ln-drift {
+  from {
+    transform: translateX(-3%);
+  }
+  to {
+    transform: translateX(4%);
+  }
+}
+/* Gold stars in three layers that breathe out of step. */
+.ln-stars {
+  inset: 0 0 18%;
+  background-position: center top;
+  background-repeat: repeat-x;
+  background-size: 1600px auto;
+  /* Quieter behind the words in the middle. */
+  -webkit-mask-image: radial-gradient(34% 42% at 50% 42%, rgb(0 0 0 / 0.28), #000 100%);
+  mask-image: radial-gradient(34% 42% at 50% 42%, rgb(0 0 0 / 0.28), #000 100%);
+  will-change: opacity;
+  animation: ln-twinkle 4.2s ease-in-out infinite alternate;
+}
+.ln-stars.is-a {
+  background-image: url("/media/library/stars-a.svg");
+}
+.ln-stars.is-b {
+  background-image: url("/media/library/stars-b.svg");
+  animation-duration: 5.6s;
+  animation-delay: -2s;
+}
+.ln-stars.is-c {
+  background-image: url("/media/library/stars-c.svg");
+  animation-duration: 3.4s;
+  animation-delay: -1.2s;
+}
+@keyframes ln-twinkle {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.35;
+  }
+}
+.ln-moon {
+  top: clamp(20px, 6%, 64px);
+  left: max(1%, calc(50% - 660px));
+  width: clamp(110px, 13vw, 190px);
+  height: auto;
+}
+.ln-hills {
+  inset-inline: 0;
+  bottom: 18px;
+  width: 100%;
+  height: clamp(110px, 15vw, 220px);
+}
+.ln-tree {
+  bottom: clamp(30px, 3vw, 48px);
+  left: max(-2%, calc(50% - 700px));
+  width: auto;
+  height: clamp(170px, 23vw, 330px);
+}
+.ln-tower {
+  bottom: clamp(26px, 2.6vw, 40px);
+  right: max(1%, calc(50% - 650px));
+  width: auto;
+  height: clamp(210px, 30vw, 440px);
+}
+/* The lantern on the tree flickers like a flame. */
+.ln-flame {
+  bottom: clamp(30px, 3vw, 48px);
+  left: max(-2%, calc(50% - 700px));
+  height: clamp(170px, 23vw, 330px);
+  aspect-ratio: 340 / 420;
+  background: radial-gradient(
+    21% 17% at 78.2% 51.6%,
+    rgb(255 214 130 / 0.55),
+    rgb(255 170 80 / 0.16) 60%,
+    transparent
+  );
+  will-change: opacity;
+  animation: ln-flicker 2.8s ease-in-out infinite;
+}
+@keyframes ln-flicker {
+  0%,
+  100% {
+    opacity: 0.75;
+  }
+  30% {
+    opacity: 1;
+  }
+  55% {
+    opacity: 0.6;
+  }
+  80% {
+    opacity: 0.95;
+  }
+}
+/* Loose pages fly up from the tower, like birds. */
+.ln-page {
+  right: max(8%, calc(50% - 560px));
+  bottom: clamp(200px, 26vw, 400px);
+  width: 30px;
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: ln-fly 16s linear infinite;
+}
+.ln-page img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ln-page.is-2 {
+  width: 22px;
+  animation-duration: 19s;
+  animation-delay: -6s;
+}
+.ln-page.is-3 {
+  width: 18px;
+  animation-duration: 23s;
+  animation-delay: -13s;
+}
+@keyframes ln-fly {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(-8deg);
+  }
+  10% {
+    opacity: 0.9;
+  }
+  50% {
+    transform: translate(-90px, -90px) rotate(10deg);
+  }
+  85% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-200px, -150px) rotate(-6deg);
+  }
+}
+/* A fine grain, so the sky reads as paint and not as a flat gradient. */
+.ln-grain {
+  inset: 0;
+  opacity: 0.09;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .8 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+/* The paper edge where the night meets the page. */
+.ln-deckle {
+  inset-inline: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 26px;
+}
+
+/* ── The hero's words on the night ── */
+.ph-hero.ph-hero--night {
+  --ph-ink: #fbf3e2;
+  --ph-muted: rgb(236 228 250 / 0.82);
+  background: #0d0f2e;
+  padding-bottom: clamp(190px, 25vw, 330px);
+}
+.ph-hero--night .ph-title {
+  font-family: "Uzyra Arabic", "Uzywa Story", Georgia, serif !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.015em;
+  text-shadow: 0 2px 24px rgb(10 8 40 / 0.6);
+}
+.ph-hero--night .ph-lead {
+  text-shadow: 0 1px 14px rgb(10 8 40 / 0.7);
+}
+.ph-hero--night .ph-kicker {
+  color: #f3d58c;
+  letter-spacing: 0.01em;
+}
+.ln-epigraph {
+  margin: 14px auto 0;
+  color: #f3d58c;
+  font-family: "Uzyra Arabic", "Uzywa Story", Georgia, serif;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.5;
+}
+[dir="rtl"] .ln-epigraph {
+  font-style: normal;
+}
+.ln-epigraph::before,
+.ln-epigraph::after {
+  content: "✦";
+  display: inline-block;
+  margin-inline: 10px;
+  font-size: 11px;
+  font-style: normal;
+  vertical-align: 0.15em;
+  opacity: 0.8;
+}
+
+@media (max-width: 760px) {
+  .ph-hero.ph-hero--night {
+    padding-bottom: 232px;
+  }
+  .ln-moon {
+    top: 10px;
+    left: -18px;
+    width: 104px;
+  }
+  .ln-tower {
+    right: -18px;
+    height: 196px;
+  }
+  .ln-tree,
+  .ln-flame {
+    left: -56px;
+    height: 170px;
+  }
+  .ln-page {
+    right: 64px;
+    bottom: 196px;
+  }
+  .ln-hills {
+    height: 120px;
+  }
+  .ln-epigraph {
+    font-size: 15.5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ln-cloud,
+  .ln-stars,
+  .ln-flame {
+    animation: none;
+  }
+  .ln-page {
+    display: none;
+  }
+}
+
+/* ── The page under the night: warm paper, ink in deep indigo ── */
+.lb.lb-night {
+  --lb-ink: #1f1b33;
+  --lb-muted: #6a6079;
+  --lb-line: #e3d6bb;
+  --lb-soft: #efe4cd;
+  --lb-paper: #f6efe0;
+  --lb-paper-lift: #fffaf0;
+  --lb-gold: #8a6420;
+  --lb-story: "Uzyra Arabic", "Uzywa Story", Georgia, serif;
+  background-color: var(--lb-paper);
+  background-image:
+    radial-gradient(80% 50% at 50% 0%, rgb(255 236 200 / 0.55), transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+  color: var(--lb-ink);
+}
+.lb.lb-night .ph-hero--night .lb-stats {
+  color: rgb(236 228 250 / 0.8);
+}
+.lb.lb-night .ph-hero--night .lb-stats b {
+  color: #f6dc9c;
+}
+.lb.lb-night .ph-hero--night .lb-stats > span + span::before {
+  background: rgb(246 220 156 / 0.6);
+}
+.lb.lb-night .ph-hero--night .bk-search {
+  border-color: transparent;
+  box-shadow:
+    0 1px 2px rgb(10 8 40 / 0.2),
+    0 26px 60px -24px rgb(6 4 30 / 0.85);
+}
+.lb.lb-night .ph-hero--night .bk-search:focus-within {
+  border-color: #f3d58c;
+}
+.lb.lb-night .ph-extra .ln-epigraph {
+  margin: -14px auto 24px;
+  text-align: center;
+}
+
+/* Category pills over paper */
+.lb.lb-night .bk-cats {
+  background: rgb(246 239 224 / 0.88);
+}
+.lb.lb-night .bk-cat,
+.lb.lb-night .bk-opt,
+.lb.lb-night .bk-btn,
+.lb.lb-night .bk-shelf-all,
+.lb.lb-night .bk-empty,
+.lb.lb-night .bk-sort select {
+  background-color: var(--lb-paper-lift);
+}
+.lb.lb-night .bk-cat:hover,
+.lb.lb-night .bk-btn:hover,
+.lb.lb-night .bk-shelf-all:hover {
+  background-color: #fff;
+  border-color: #cdbb96;
+}
+.lb.lb-night .bk-cat[aria-pressed="true"],
+.lb.lb-night .bk-opt[aria-pressed="true"],
+.lb.lb-night .bk-btn.is-primary {
+  border-color: var(--lb-ink);
+  background-color: var(--lb-ink);
+  color: #fbf3e2;
+}
+.lb.lb-night .bk-btn.is-primary:hover {
+  background-color: #2c2647;
+}
+
+/* Shelves: a storybook heading and a wooden board the books stand on */
+.lb.lb-night .bk-page .bk-shelf-title,
+.lb.lb-night .bk-page .bk-results .bk-shelf-title {
+  font-family: var(--lb-story) !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.01em;
+}
+.lb.lb-night .bk-shelf-icon {
+  background: #24204a;
+  color: #f6dc9c;
+}
+.lb.lb-night .bk-shelf-count {
+  background: var(--lb-soft);
+  color: var(--lb-muted);
+}
+.lb.lb-night .bk-page .bk-board {
+  position: relative;
+  z-index: 0;
+  height: 14px;
+  margin-top: -24px;
+  border: 0;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #c99a68 0, #a9764a 3px, #8b5b36 62%, #6c4327 100%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 228 186 / 0.65),
+    0 12px 16px -10px rgb(70 40 16 / 0.55);
+}
+.lb.lb-night .bk-page .bk-board::after {
+  content: "";
+  position: absolute;
+  inset: 4px 0 auto;
+  height: 6px;
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0 46px,
+    rgb(60 34 14 / 0.12) 46px 48px,
+    transparent 48px 120px
+  );
+}
+.lb.lb-night .bk-row {
+  position: relative;
+  z-index: 1;
+}
+.lb.lb-night .bk-item-title {
+  color: var(--lb-ink);
+}
+.lb.lb-night .bk-item:focus-visible {
+  outline-color: var(--lb-ink);
+}
+.lb.lb-night .bk-progress i {
+  background: var(--lb-gold);
+}
+
+/* ── The book of the week: a small painting with a lantern behind the book ── */
+.lb.lb-night .bk-page .bk-feature {
+  overflow: hidden;
+  background:
+    radial-gradient(60% 70% at 22% 62%, rgb(255 178 96 / 0.34), transparent 70%),
+    radial-gradient(50% 60% at 92% 0%, rgb(150 112 230 / 0.3), transparent 72%),
+    linear-gradient(165deg, #12143a 0%, #231f52 48%, #3d2a5e 100%);
+  color: #fbf3e2;
+  box-shadow: 0 30px 60px -36px rgb(20 12 50 / 0.7);
+}
+[dir="rtl"] .lb.lb-night .bk-page .bk-feature,
+.lb.lb-night [dir="rtl"] .bk-feature {
+  background:
+    radial-gradient(60% 70% at 78% 62%, rgb(255 178 96 / 0.34), transparent 70%),
+    radial-gradient(50% 60% at 8% 0%, rgb(150 112 230 / 0.3), transparent 72%),
+    linear-gradient(195deg, #12143a 0%, #231f52 48%, #3d2a5e 100%);
+}
+/* A thin gilt frame inside the card, like the border on an old cover. */
+.ln-frame {
+  position: absolute;
+  inset: 12px;
+  z-index: -1;
+  border: 1px solid rgb(243 213 140 / 0.35);
+  border-radius: 22px;
+  pointer-events: none;
+}
+.ln-frame::before,
+.ln-frame::after {
+  content: "✦";
+  position: absolute;
+  top: -9px;
+  padding-inline: 6px;
+  color: #f3d58c;
+  font-size: 13px;
+  line-height: 16px;
+  background: transparent;
+}
+.ln-frame::before {
+  inset-inline-start: 28px;
+}
+.ln-frame::after {
+  inset-inline-end: 28px;
+}
+.ln-card-stars {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("/media/library/stars-b.svg") center top / 1600px auto repeat-x;
+  opacity: 0.8;
+  will-change: opacity;
+  animation: ln-twinkle 4.8s ease-in-out infinite alternate;
+  -webkit-mask-image: linear-gradient(#000 30%, transparent 90%);
+  mask-image: linear-gradient(#000 30%, transparent 90%);
+}
+.lb.lb-night .lb-feature-glow {
+  background: radial-gradient(closest-side, rgb(255 196 120 / 0.42), transparent);
+  filter: none;
+}
+.lb.lb-night .bk-page .bk-feature .bk-tag {
+  border-color: rgb(243 213 140 / 0.4);
+  background: rgb(243 213 140 / 0.1);
+  color: #f6dc9c;
+}
+.lb.lb-night .bk-page .bk-feature-title {
+  color: #fbf3e2;
+  font-family: var(--lb-story) !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.015em;
+}
+.lb.lb-night .bk-page .bk-feature-by {
+  color: rgb(251 243 226 / 0.7);
+}
+.lb.lb-night .bk-feature .bk-chip {
+  border-color: rgb(251 243 226 / 0.22);
+  color: rgb(251 243 226 / 0.86);
+}
+.lb.lb-night .bk-feature .bk-chip.is-level {
+  border-color: #f3d58c;
+  background: #f3d58c;
+  color: #1f1b33;
+}
+.lb.lb-night .bk-page .bk-feature-text {
+  color: rgb(251 243 226 / 0.76);
+}
+.lb.lb-night .bk-feature .bk-btn.lb-open {
+  background: #f3d58c;
+  color: #1f1b33;
+}
+.lb.lb-night .bk-feature .bk-btn.lb-open:hover {
+  background: #f8e2aa;
+}
+.lb.lb-night .bk-feature .lb-open:focus-visible,
+.lb.lb-night .bk-feature-book:focus-visible {
+  outline-color: #f3d58c;
+}
+
+/* ── The book's window: a page of warm paper ── */
+.lb.lb-night .bk-sheet,
+.lb.lb-night [dir="rtl"].bk-sheet,
+[dir="rtl"] .lb.lb-night .bk-sheet {
+  border-color: var(--lb-line);
+  background: var(--lb-paper-lift);
+}
+.lb.lb-night .bk-sheet-title {
+  font-family: var(--lb-story) !important;
+  font-weight: 500 !important;
+}
+.lb.lb-night .bk-sheet-x {
+  background: var(--lb-paper-lift);
+}
+.lb.lb-night .bk-sheet-x:hover {
+  background: var(--lb-soft);
+}
+.lb.lb-night .bk-sheet-back {
+  background: rgb(18 16 46 / 0.45);
+}

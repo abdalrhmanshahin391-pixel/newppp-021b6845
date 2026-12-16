@@ -1163,6 +1163,32 @@ at a time (flashcards first, then the study tools, the German Lab, account / pri
 
 ## Library (`/books`, `/admin/books`)
 
+**The library at night (Dec 2026, owner's request, `library-night.css` and `LibraryNight.tsx`,
+under `.lb.lb-night`).** A painted storybook mood on top of the home page's look below: an original
+night, not a copy of any book's art (no characters, castles, logos or lettering from anything known).
+- **Top:** `PageHero` with `art` (the painted night replaces the field of marks) and
+  `ph-hero--night`: an indigo-to-dusk sky with soft violet and warm glows, three slow layers of gold
+  stars and sparkles (quieter behind the text), drifting cloud bands, a crescent moon, a hill with a
+  warm rim, a dark tree with a glowing lantern on the start side, a tower of stacked books with lit
+  windows and a little observatory on the end side, three loose pages drifting, a faint grain, and a
+  torn paper edge where the page begins. The title is ivory in Fraunces («Uzywa Story», Latin only;
+  Arabic keeps Uzyra Arabic), the kicker gold, and under the lead a gold line between ✦ marks: «Every
+  book is a lantern you carry into another world.» / «كل كتاب قنديل بتحمله معك لعالم ثاني.»
+  (italic in English only). The search stays the white pill; the counts are ivory with gold numbers.
+- **Cost:** every picture is a still SVG in `public/media/library` drawn once; only opacity and
+  transform move (twinkle, drift, flicker). No canvas on this page any more. On phones the tree,
+  tower and moon shrink and sit lower so the search and counts stay clear.
+- **Page:** warm paper (#f6efe0 with a faint grain), indigo ink; pills, buttons and empty states on
+  lighter paper (#fffaf0); the chosen pill and the main buttons are deep indigo. The sticky category
+  band is paper, blurred.
+- **Book of the week:** a small night painting (indigo to violet, gold stars at the top, a warm
+  lantern glow behind the book) with a thin gilt frame and two ✦ on it; gold tag, Fraunces title,
+  the level chip and «Open the book» in gold.
+- **Shelves:** titles in Fraunces; the icon square deep indigo with a gold icon; the books stand on a
+  wooden board (warm gradient, a light top edge, faint grain lines, a soft shadow) in place of the
+  glass rail.
+- **The book's window:** light paper with a Fraunces title.
+
 **The home page's look (Nov 2026, `library-look.css`, everything under `.lb`).** This sits on top
 of the rules below and replaces their look where they differ:
 - **Top:** `PageHero` (the home field of marks, «[cube] Library», «Read real books at your level.»
