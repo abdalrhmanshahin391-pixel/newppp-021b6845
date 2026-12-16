@@ -11,6 +11,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { renderGuideHtml } from "@/lib/guides/guide-html";
 import { guideSlides, type GuideContent } from "@/lib/guides/guide-content";
 import { packPages, pageSlides, type GuidePart } from "@/lib/guides/guide-pages";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 
 /** The frame's width before it is fitted to its pane (the sheet inside is at most 640px). */
 const START_WIDTH = 664;
@@ -118,16 +119,20 @@ export const GuideFrame = forwardRef<
   const scrolled = useRef(onScroll);
   scrolled.current = onScroll;
 
+  // A learner who learns through English reads the guide without its Arabic note.
+  const learner = useLearnerLanguage().value;
   const html = useMemo(() => {
     const origin = typeof window === "undefined" ? "" : window.location.origin;
-    return renderGuideHtml(content, {
+    const shown =
+      learner === "en" && content.arabic_note ? { ...content, arabic_note: "" } : content;
+    return renderGuideHtml(shown, {
       anchors: true,
       screen: true,
       draft: false,
       reveal: arrive,
       fontBase: `${origin}/fonts/guides/`,
     });
-  }, [arrive, content]);
+  }, [arrive, content, learner]);
 
   /** Where the sheet starts inside the scrolling box (it is centred when narrower). */
   const offsetX = () => {
@@ -234,8 +239,7 @@ export const GuideFrame = forwardRef<
     const before = layout.current;
     const reading = before
       ? (before.parts[before.pages[current.current]?.[0] ?? -1]?.element ?? null)
-      : (doc.querySelector(`.slide[data-slide="${current.current}"] > :not(.slide-title)`) ??
-        null);
+      : (doc.querySelector(`.slide[data-slide="${current.current}"] > :not(.slide-title)`) ?? null);
     // Measure with every part showing.
     const root = doc.documentElement;
     delete root.dataset.slide;

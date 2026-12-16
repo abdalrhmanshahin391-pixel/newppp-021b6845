@@ -23,6 +23,7 @@ import { BoardPaper } from "./BoardPaper";
 import { RitaCube } from "./RitaCube";
 import { downloadBoard } from "./board-download";
 import "./whiteboard.css";
+import { learnerText as lt } from "@/lib/learner-language";
 
 const completeInk = () => 1;
 type BoardTiming = { action: string; start: number };
@@ -201,7 +202,11 @@ function Playback({
   // Words on screen when asked for, or when it is known there is no voice.
   const showText = captions || (silent && src !== undefined);
   const voiceNote =
-    src === undefined ? "جارٍ تحضير الصوت…" : silent ? "الصوت غير متاح · نص الشرح" : "";
+    src === undefined
+      ? lt("جارٍ تحضير الصوت…", "Getting the voice ready…")
+      : silent
+        ? lt("الصوت غير متاح · نص الشرح", "No voice · the explanation as text")
+        : "";
   return (
     <>
       {controls &&
@@ -213,10 +218,10 @@ function Playback({
             onClick={state === "playing" ? pause : () => play()}
             aria-label={
               state === "playing"
-                ? "إيقاف الشرح مؤقتًا"
+                ? lt("إيقاف الشرح مؤقتًا", "Pause the explanation")
                 : state === "done"
-                  ? "إعادة الشرح"
-                  : "تشغيل الشرح"
+                  ? lt("إعادة الشرح", "Replay the explanation")
+                  : lt("تشغيل الشرح", "Play the explanation")
             }
           >
             {state === "playing" ? <Pause /> : state === "done" ? <RotateCcw /> : <Play />}
@@ -243,7 +248,7 @@ function Playback({
           <div className="wb-reading">
             {state === "paused" && (
               <button type="button" onClick={() => play()}>
-                تشغيل الشرح
+                {lt("تشغيل الشرح", "Play the explanation")}
               </button>
             )}
             <button
@@ -254,7 +259,7 @@ function Playback({
                 finish();
               }}
             >
-              عرض الخطوة كاملة
+              {lt("عرض الخطوة كاملة", "Show the whole step")}
             </button>
           </div>
         )}
@@ -432,8 +437,20 @@ export function StudyWhiteboard({
         .then((voice) => {
           if (!mounted.current) return;
           if (voice === "over") stopForTime();
-          else if (voice === "call") setVoiceNote("الصوت موقف وانت بمكالمة مع يوزيوا.");
-          else if (voice === "none") setVoiceNote("خطتك ما فيها وقت صوت، فالشرح بدون صوت.");
+          else if (voice === "call")
+            setVoiceNote(
+              lt(
+                "الصوت موقف وانت بمكالمة مع يوزيوا.",
+                "The voice is off while you're in a call with Uzywa.",
+              ),
+            );
+          else if (voice === "none")
+            setVoiceNote(
+              lt(
+                "خطتك ما فيها وقت صوت، فالشرح بدون صوت.",
+                "Your plan has no voice time, so the explanation has no sound.",
+              ),
+            );
         })
         .catch(() => undefined);
       const samePrefix =
@@ -457,7 +474,13 @@ export function StudyWhiteboard({
       setDraft("");
       setMicHint("");
     } catch {
-      if (mounted.current) setProblem("انقطع الاتصال. الفقرة محفوظة، جرّب مرة ثانية.");
+      if (mounted.current)
+        setProblem(
+          lt(
+            "انقطع الاتصال. الفقرة محفوظة، جرّب مرة ثانية.",
+            "The connection dropped. The paragraph is kept, try again.",
+          ),
+        );
     } finally {
       pending.current = false;
       if (mounted.current) {
@@ -529,7 +552,12 @@ export function StudyWhiteboard({
     rec.onerror = () => {
       if (live) {
         setHandsFree(false);
-        setMicHint("تعذّر سماعك. بتقدر تكتب سؤالك أو تكبس «تمام».");
+        setMicHint(
+          lt(
+            "تعذّر سماعك. بتقدر تكتب سؤالك أو تكبس «تمام».",
+            "I couldn't hear you. You can type your question or press OK.",
+          ),
+        );
       }
     };
     rec.onend = () => {
@@ -543,7 +571,7 @@ export function StudyWhiteboard({
       setHearing(true);
     } catch {
       setHandsFree(false);
-      setMicHint("الميكروفون غير متاح.");
+      setMicHint(lt("الميكروفون غير متاح.", "The microphone isn't available."));
     }
     return () => {
       live = false;
@@ -559,7 +587,7 @@ export function StudyWhiteboard({
     <dialog
       className="wb-dialog"
       ref={dialog}
-      aria-label="سبورة يوزيوا"
+      aria-label={lt("سبورة يوزيوا", "Uzywa's board")}
       onCancel={(e) => {
         e.preventDefault();
         onClose();
@@ -568,8 +596,8 @@ export function StudyWhiteboard({
       <section
         ref={board}
         className="wb"
-        dir="rtl"
-        aria-label="سبورة يوزيوا"
+        dir={lt("rtl", "ltr")}
+        aria-label={lt("سبورة يوزيوا", "Uzywa's board")}
         data-captions={captions ? "" : undefined}
       >
         <header className="wb-top" dir="ltr">
@@ -582,8 +610,8 @@ export function StudyWhiteboard({
               type="button"
               className="wb-round"
               aria-pressed={captions}
-              aria-label="نص الشرح"
-              title="نص الشرح"
+              aria-label={lt("نص الشرح", "Explanation text")}
+              title={lt("نص الشرح", "Explanation text")}
               onClick={() => setCaptions(!captions)}
             >
               <Captions />
@@ -591,8 +619,8 @@ export function StudyWhiteboard({
             <button
               type="button"
               className="wb-round"
-              aria-label="نزّل السبورة كصورة"
-              title="نزّل السبورة كصورة"
+              aria-label={lt("نزّل السبورة كصورة", "Download the board as a picture")}
+              title={lt("نزّل السبورة كصورة", "Download the board as a picture")}
               disabled={!page || saving}
               onClick={async () => {
                 setSaving(true);
@@ -611,7 +639,7 @@ export function StudyWhiteboard({
             className="wb-close"
             type="button"
             onClick={onClose}
-            aria-label="رجوع إلى الدرس"
+            aria-label={lt("رجوع إلى الدرس", "Back to the lesson")}
             autoFocus
           >
             <X />
@@ -619,13 +647,13 @@ export function StudyWhiteboard({
         </header>
         <div className="wb-scroll" ref={scrollArea}>
           <div className="wb-reference">
-            <span>من الفقرة</span>
+            <span>{lt("من الفقرة", "From the paragraph")}</span>
             <blockquote className={expanded ? "is-expanded" : ""} dir="auto">
               {selection.exact}
             </blockquote>
             {selection.exact.length > 55 && (
               <button type="button" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>
-                {expanded ? "طيّ" : "عرض الكل"}
+                {expanded ? lt("طيّ", "Fold") : lt("عرض الكل", "Show all")}
               </button>
             )}
           </div>
@@ -640,7 +668,7 @@ export function StudyWhiteboard({
               >
                 {sheet.question && (
                   <p className="wb-question" dir="auto">
-                    <span>سؤالك</span>
+                    <span>{lt("سؤالك", "Your question")}</span>
                     {sheet.question}
                   </p>
                 )}
@@ -687,24 +715,28 @@ export function StudyWhiteboard({
           </div>
           {finished && (
             <div role="status" className="wb-complete">
-              <Check /> خلصنا شرح الفقرة.
+              <Check /> {lt("خلصنا شرح الفقرة.", "That's the whole paragraph explained.")}
             </div>
           )}
         </div>
         <footer className="wb-footer" ref={footer}>
           {timeOver && !busy ? (
             <div className="wb-status" role="alert">
-              <span>خلص وقتك ولا يمكنك الإكمال.</span>
-              <a href="/pricing">شوف الخطط</a>
+              <span>
+                {lt("خلص وقتك ولا يمكنك الإكمال.", "Your time is used up, so you can't go on.")}
+              </span>
+              <a href="/pricing">{lt("شوف الخطط", "See the plans")}</a>
               <button type="button" onClick={onClose}>
-                العودة للدرس
+                {lt("العودة للدرس", "Back to the lesson")}
               </button>
             </div>
           ) : null}
           {!timeOver && busy && (
             <div role="status" className="wb-status">
               <LoaderCircle className="wb-spin" />
-              {page ? "يوزيوا بتحضّر الرسم التالي…" : "يوزيوا بتحضّر شرح الفقرة…"}
+              {page
+                ? lt("يوزيوا بتحضّر الرسم التالي…", "Uzywa is drawing the next step…")
+                : lt("يوزيوا بتحضّر شرح الفقرة…", "Uzywa is preparing the explanation…")}
             </div>
           )}
           {problem && !timeOver && (
@@ -714,32 +746,36 @@ export function StudyWhiteboard({
                 type="button"
                 onClick={() => void load(failed.current.index, failed.current.question)}
               >
-                جرّب مرة ثانية
+                {lt("جرّب مرة ثانية", "Try again")}
               </button>
             </div>
           )}
           {voiceNote && !timeOver && <p className="wb-hint">{voiceNote}</p>}
           {(micHint || hearing) && !timeOver && (
             <p aria-live="polite" className="wb-hint">
-              {micHint || "الميكروفون شغّال. احكي «تمام» أو اسأل يوزيوا."}
+              {micHint ||
+                lt(
+                  "الميكروفون شغّال. احكي «تمام» أو اسأل يوزيوا.",
+                  'The microphone is on. Say "okay" or ask Uzywa.',
+                )}
             </p>
           )}
           {page && !busy && !timeOver && (
             <div className="wb-next">
               <button type="button" className="wb-primary" onClick={finished ? onClose : advance}>
                 {finished
-                  ? "العودة للدرس"
+                  ? lt("العودة للدرس", "Back to the lesson")
                   : page.index === 2 && cursor === pages.length - 1
-                    ? "تمام، فهمت"
-                    : "تمام، كمّلي"}{" "}
+                    ? lt("تمام، فهمت", "OK, got it")
+                    : lt("تمام، كمّلي", "OK, go on")}{" "}
                 {finished ? <Check /> : <ArrowLeft />}
               </button>
               {cursor > 0 && (
                 <button
                   type="button"
                   className="wb-back-step"
-                  title="القسم السابق"
-                  aria-label="القسم السابق"
+                  title={lt("القسم السابق", "Previous section")}
+                  aria-label={lt("القسم السابق", "Previous section")}
                   onClick={() => {
                     setFinished(false);
                     setProblem("");
@@ -765,8 +801,8 @@ export function StudyWhiteboard({
                 <button
                   type="button"
                   className="wb-mic"
-                  aria-label="المتابعة بالصوت"
-                  title="المتابعة بالصوت"
+                  aria-label={lt("المتابعة بالصوت", "Go on by voice")}
+                  title={lt("المتابعة بالصوت", "Go on by voice")}
                   aria-pressed={handsFree}
                   disabled={!page || busy || finished}
                   onClick={() => {
@@ -779,13 +815,13 @@ export function StudyWhiteboard({
               )}
               <div className="wb-field">
                 <button
-                  aria-label="إرسال السؤال"
+                  aria-label={lt("إرسال السؤال", "Send the question")}
                   disabled={!draft.trim() || !page || busy || finished}
                 >
                   <ArrowUp />
                 </button>
                 <label htmlFor="wb-ask" className="wb-sr">
-                  اسأل عن هذه الخطوة
+                  {lt("اسأل عن هذه الخطوة", "Ask about this step")}
                 </label>
                 <input
                   id="wb-ask"
@@ -797,7 +833,7 @@ export function StudyWhiteboard({
                   onBlur={() => {
                     if (!draft.trim()) setAsking(false);
                   }}
-                  placeholder="اطرح سؤالًا متابعًا…"
+                  placeholder={lt("اطرح سؤالًا متابعًا…", "Ask a follow-up question…")}
                   dir={draft ? "auto" : "rtl"}
                   autoComplete="off"
                 />

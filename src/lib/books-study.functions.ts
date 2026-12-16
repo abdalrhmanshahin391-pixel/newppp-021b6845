@@ -58,6 +58,8 @@ const BookInput = z.object({
   own: z.boolean().optional(),
   /** Flashcards only: the selection's important words, or its whole sentences. */
   style: z.enum(["terms", "sentences"]).optional(),
+  /** The learner's own language (Settings): meanings and questions in English for "en". */
+  learner: z.enum(["ar", "en"]).optional(),
   pageText: z.string().max(PAGE_LIMITS.text).optional(),
 });
 type BookData = z.infer<typeof BookInput>;
@@ -349,6 +351,7 @@ export const bookMakeCards = createServerFn({ method: "POST" })
       // Cards come from the selection only.
       checkText: outcome.quote,
       style: data.style,
+      learner: data.learner,
     });
     if (!made.ok)
       return { ok: false, code: made.reason, message: PRACTICE_FAILURE_TEXT[made.reason] };
@@ -370,7 +373,7 @@ export const bookMakeMcq = createServerFn({ method: "POST" })
     const count = mcqCount(outcome.quote);
     const asked = await askModel(
       key,
-      mcqSystemPrompt(count),
+      mcqSystemPrompt(count, data.learner),
       practiceUserMessage(outcome.quote, outcome.context),
       4000,
     );

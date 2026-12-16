@@ -10,8 +10,11 @@ import {
   X,
 } from "lucide-react";
 import type { PracticeAction } from "@/lib/study/study-actions";
+import { learnerText as lt } from "@/lib/learner-language";
+import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import {
   PRACTICE_NOTE,
+  PRACTICE_NOTE_EN,
   cardStyleLabel,
   practiceFailureView,
   practiceTitle,
@@ -66,7 +69,7 @@ export function StudyPracticePanel({
         <Dialog.Overlay className="st-practice-backdrop" />
         <Dialog.Content
           className="edith-premium st-practice"
-          dir="rtl"
+          dir={lt("rtl", "ltr")}
           onCloseAutoFocus={(event) => {
             event.preventDefault();
             onReturnFocus();
@@ -74,12 +77,16 @@ export function StudyPracticePanel({
         >
           <header className="st-practice-head">
             <div>
-              <Dialog.Title className="st-practice-title">{practiceTitle(view)}</Dialog.Title>
-              <Dialog.Description className="st-practice-note">{PRACTICE_NOTE}</Dialog.Description>
+              <Dialog.Title className="st-practice-title">
+                {practiceTitle(view, currentLearnerLanguage())}
+              </Dialog.Title>
+              <Dialog.Description className="st-practice-note">
+                {lt(PRACTICE_NOTE, PRACTICE_NOTE_EN)}
+              </Dialog.Description>
             </div>
             <Dialog.Close
               className="rita-btn rita-btn-icon rita-btn-quiet"
-              aria-label="إغلاق التدريب"
+              aria-label={lt("إغلاق التدريب", "Close practice")}
             >
               <X size={20} aria-hidden="true" />
             </Dialog.Close>
@@ -138,7 +145,7 @@ export function StudyPracticeBody({
       {view.source?.quote && (
         // What the cards or questions are made from, so it is clear they come from this text.
         <p className="st-from">
-          <span>من:</span>
+          <span>{lt("من:", "From:")}</span>
           <q dir="auto" title={view.source.quote}>
             {view.source.quote}
           </q>
@@ -154,12 +161,12 @@ export function StudyPracticeBody({
               className="animate-spin motion-reduce:animate-none"
               aria-hidden="true"
             />
-            بنجهّز التمارين…
+            {lt("بنجهّز التمارين…", "Making the questions…")}
           </p>
         ))}
       {view.status === "error" &&
         (() => {
-          const failure = practiceFailureView(view.code, view.message);
+          const failure = practiceFailureView(view.code, view.message, currentLearnerLanguage());
           return (
             <div role="alert">
               <p className="mb-4" dir="auto">
@@ -172,17 +179,17 @@ export function StudyPracticeBody({
                     className="rita-btn rita-btn-primary"
                     onClick={() => onSwitch(failure.alternative!)}
                   >
-                    اعمل أسئلة اختيار
+                    {lt("اعمل أسئلة اختيار", "Make multiple-choice questions")}
                   </button>
                 )}
                 {failure.retry && (
                   <button type="button" className="rita-btn rita-btn-primary" onClick={onRetry}>
-                    جرّب مرة ثانية
+                    {lt("جرّب مرة ثانية", "Try again")}
                   </button>
                 )}
                 {!failure.retry && !failure.alternative && (
                   <button type="button" className="rita-btn rita-btn-quiet" onClick={onClose}>
-                    إغلاق
+                    {lt("إغلاق", "Close")}
                   </button>
                 )}
               </div>
@@ -256,7 +263,7 @@ function StyleSwitch({
   return (
     <div
       role="radiogroup"
-      aria-label="نوع البطاقات"
+      aria-label={lt("نوع البطاقات", "Kind of cards")}
       className="st-styles"
       style={{ "--st-styles-n": styles.length, "--st-styles-at": at } as React.CSSProperties}
     >
@@ -276,7 +283,7 @@ function StyleSwitch({
               if (!chosen) onChange(style);
             }}
           >
-            {cardStyleLabel(style)}
+            {cardStyleLabel(style, currentLearnerLanguage())}
             {count !== undefined && <span className="st-styles-count">{count}</span>}
           </button>
         );
@@ -291,10 +298,10 @@ function CardsLoading({ style }: { style?: CardStyle }) {
     <div className="st-cards-loading" role="status">
       <p className="st-cards-loading-text">
         {style === "sentences"
-          ? "بنجهّز الجمل ومعانيها…"
+          ? lt("بنجهّز الجمل ومعانيها…", "Getting the sentences and their meanings…")
           : style === "terms"
-            ? "بنطلّع الكلمات المهمة…"
-            : "بنجهّز البطاقات…"}
+            ? lt("بنطلّع الكلمات المهمة…", "Picking out the key words…")
+            : lt("بنجهّز البطاقات…", "Making the cards…")}
       </p>
       <div className="st-cards-skeleton" aria-hidden="true">
         <span />
@@ -329,7 +336,15 @@ function Cards({
 }) {
   const drag = useRef<{ x: number; y: number; moved: boolean } | null>(null);
   const card = cards[index];
-  if (!card) return <p>ما في بطاقات لهالجزء. حدّد جزءًا ثانيًا من الدرس.</p>;
+  if (!card)
+    return (
+      <p>
+        {lt(
+          "ما في بطاقات لهالجزء. حدّد جزءًا ثانيًا من الدرس.",
+          "No cards for this part. Select another part of the lesson.",
+        )}
+      </p>
+    );
   const last = cards.length - 1;
   const go = (next: number) => {
     if (next >= 0 && next <= last && next !== index) onMove(next);
@@ -348,7 +363,7 @@ function Cards({
       <div className="st-deck-top">
         <p className="st-deck-count" role="status">
           <span className="sr-only">
-            البطاقة {index + 1} من {cards.length}
+            {lt(`البطاقة ${index + 1} من ${cards.length}`, `Card ${index + 1} of ${cards.length}`)}
           </span>
           <span aria-hidden="true" dir="ltr">
             {index + 1} / {cards.length}
@@ -364,7 +379,12 @@ function Cards({
         className="st-flip"
         aria-pressed={revealed}
         aria-label={
-          revealed ? `المعنى: ${card.back}. اضغط لترجع للكلمة` : `${card.front}. اضغط لتشوف المعنى`
+          revealed
+            ? lt(
+                `المعنى: ${card.back}. اضغط لترجع للكلمة`,
+                `Meaning: ${card.back}. Tap to go back to the word`,
+              )
+            : lt(`${card.front}. اضغط لتشوف المعنى`, `${card.front}. Tap to see the meaning`)
         }
         onClick={() => {
           if (drag.current?.moved) return;
@@ -391,15 +411,15 @@ function Cards({
       >
         <span className="st-flip-inner">
           <span className="st-face st-face-front" aria-hidden={revealed}>
-            <small>{cardKind(card.front, style)}</small>
+            <small>{cardKind(card.front, style, currentLearnerLanguage())}</small>
             <b dir="auto">{card.front}</b>
             <em>
               <RotateCcw size={14} aria-hidden="true" />
-              اضغط لتشوف المعنى
+              {lt("اضغط لتشوف المعنى", "Tap to see the meaning")}
             </em>
           </span>
           <span className="st-face st-face-back" aria-hidden={!revealed}>
-            <small>المعنى</small>
+            <small>{lt("المعنى", "Meaning")}</small>
             <b dir="auto">{card.back}</b>
             {card.note && (
               <q dir="auto" className="st-face-note">
@@ -410,15 +430,19 @@ function Cards({
         </span>
       </button>
 
-      <nav className="st-deck-nav" aria-label="التنقل بين البطاقات">
+      <nav className="st-deck-nav" aria-label={lt("التنقل بين البطاقات", "Move between cards")}>
         <button
           type="button"
           className="st-deck-step"
           disabled={index === 0}
           onClick={() => go(index - 1)}
-          aria-label="البطاقة السابقة"
+          aria-label={lt("البطاقة السابقة", "Previous card")}
         >
-          <ChevronRight size={20} aria-hidden="true" />
+          {lt("rtl", "ltr") === "rtl" ? (
+            <ChevronRight size={20} aria-hidden="true" />
+          ) : (
+            <ChevronLeft size={20} aria-hidden="true" />
+          )}
         </button>
         <span className="st-deck-dots" aria-hidden="true">
           {cards.map((_, i) => (
@@ -430,9 +454,13 @@ function Cards({
           className="st-deck-step st-deck-next"
           disabled={index === last}
           onClick={() => go(index + 1)}
-          aria-label="البطاقة التالية"
+          aria-label={lt("البطاقة التالية", "Next card")}
         >
-          <ChevronLeft size={20} aria-hidden="true" />
+          {lt("rtl", "ltr") === "rtl" ? (
+            <ChevronLeft size={20} aria-hidden="true" />
+          ) : (
+            <ChevronRight size={20} aria-hidden="true" />
+          )}
         </button>
       </nav>
     </div>
@@ -440,6 +468,7 @@ function Cards({
 }
 
 const LETTERS = ["أ", "ب", "ج", "د"];
+const LETTERS_EN = ["A", "B", "C", "D"];
 
 /**
  * The practice questions: progress dots on top (filled green or red once answered), the question,
@@ -467,7 +496,15 @@ function Questions({
   onExplain?: (question: StudyMcq, chosen: number | undefined) => void;
 }) {
   const question = questions[index];
-  if (!question) return <p>ما في تمارين لهالجزء. حدّد جزءًا ثانيًا من الدرس.</p>;
+  if (!question)
+    return (
+      <p>
+        {lt(
+          "ما في تمارين لهالجزء. حدّد جزءًا ثانيًا من الدرس.",
+          "No questions for this part. Select another part of the lesson.",
+        )}
+      </p>
+    );
   const chosen = answers[index];
   const answered = chosen !== undefined;
   const right = answered && chosen === question.answer;
@@ -477,9 +514,12 @@ function Questions({
     <>
       <div className="st-quiz-top">
         <p className="st-practice-note" role="status">
-          السؤال {index + 1} من {questions.length}
+          {lt(
+            `السؤال ${index + 1} من ${questions.length}`,
+            `Question ${index + 1} of ${questions.length}`,
+          )}
         </p>
-        <ol className="st-quiz-dots" aria-label="الأسئلة">
+        <ol className="st-quiz-dots" aria-label={lt("الأسئلة", "Questions")}>
           {questions.map((item, dot) => {
             const pick = answers[dot];
             const state = pick === undefined ? "open" : pick === item.answer ? "right" : "wrong";
@@ -490,7 +530,10 @@ function Questions({
                   className="st-quiz-dot"
                   data-state={state}
                   aria-current={dot === index ? "step" : undefined}
-                  aria-label={`السؤال ${dot + 1}${state === "right" ? "، صح" : state === "wrong" ? "، غلط" : ""}`}
+                  aria-label={lt(
+                    `السؤال ${dot + 1}${state === "right" ? "، صح" : state === "wrong" ? "، غلط" : ""}`,
+                    `Question ${dot + 1}${state === "right" ? ", right" : state === "wrong" ? ", wrong" : ""}`,
+                  )}
                   onClick={() => onMove(dot)}
                 />
               </li>
@@ -533,14 +576,18 @@ function Questions({
                   ) : state === "wrong" ? (
                     <X size={16} strokeWidth={3} />
                   ) : (
-                    LETTERS[optionIndex]
+                    lt(LETTERS[optionIndex], LETTERS_EN[optionIndex])
                   )}
                 </span>
                 <span className="st-quiz-text" dir="auto">
                   {option}
                 </span>
-                {state === "right" && <span className="sr-only">الإجابة الصحيحة</span>}
-                {state === "wrong" && <span className="sr-only">إجابتك</span>}
+                {state === "right" && (
+                  <span className="sr-only">{lt("الإجابة الصحيحة", "Right answer")}</span>
+                )}
+                {state === "wrong" && (
+                  <span className="sr-only">{lt("إجابتك", "Your answer")}</span>
+                )}
               </button>
             );
           })}
@@ -553,7 +600,9 @@ function Questions({
           role="status"
         >
           <p className="st-quiz-verdict">
-            {right ? "صح، برافو!" : "مش هيك. الصح:"}
+            {right
+              ? lt("صح، برافو!", "Right, well done!")
+              : lt("مش هيك. الصح:", "Not quite. The right one:")}
             {!right && (
               <span className="st-quiz-right" dir="auto">
                 {question.options[question.answer]}
@@ -562,13 +611,18 @@ function Questions({
           </p>
           {question.why && (
             <div className="st-quiz-reason">
-              <span className="st-quiz-label">ليش؟</span>
+              <span className="st-quiz-label">{lt("ليش؟", "Why?")}</span>
               <p dir="auto">{question.why}</p>
             </div>
           )}
           {wrongReason && (
             <div className="st-quiz-reason is-wrong">
-              <span className="st-quiz-label">ليش «{question.options[chosen]}» غلط؟</span>
+              <span className="st-quiz-label">
+                {lt(
+                  `ليش «${question.options[chosen]}» غلط؟`,
+                  `Why is "${question.options[chosen]}" wrong?`,
+                )}
+              </span>
               <p dir="auto">{wrongReason}</p>
             </div>
           )}
@@ -579,7 +633,7 @@ function Questions({
               onClick={() => onExplain(question, chosen)}
             >
               <MessageCircleQuestion size={18} aria-hidden="true" />
-              اشرحلي أكثر
+              {lt("اشرحلي أكثر", "Explain more")}
             </button>
           )}
         </section>
@@ -588,30 +642,33 @@ function Questions({
         <section className="st-quiz-score" aria-live="polite">
           <p>
             <strong>
-              {score.right} من {score.total}
+              {lt(`${score.right} من ${score.total}`, `${score.right} of ${score.total}`)}
             </strong>{" "}
             {score.right === score.total
-              ? "كلهم صح!"
+              ? lt("كلهم صح!", "All right!")
               : score.right >= score.total / 2
-                ? "ممتاز، ضايل شوي."
-                : "ولا يهمك، جرّب مرة ثانية."}
+                ? lt("ممتاز، ضايل شوي.", "Great, nearly there.")
+                : lt("ولا يهمك، جرّب مرة ثانية.", "Never mind, try again.")}
           </p>
           {score.right < score.total && (
             <button type="button" className="rita-btn rita-btn-primary" onClick={onRetryWrong}>
               <RotateCcw size={18} aria-hidden="true" />
-              عيد اللي غلطت فيهم
+              {lt("عيد اللي غلطت فيهم", "Redo the ones you got wrong")}
             </button>
           )}
         </section>
       )}
-      <nav className="st-practice-nav" aria-label="التنقل بين الأسئلة">
+      <nav
+        className="st-practice-nav"
+        aria-label={lt("التنقل بين الأسئلة", "Move between questions")}
+      >
         <button
           type="button"
           className="rita-btn rita-btn-soft"
           disabled={index === 0}
           onClick={() => onMove(index - 1)}
         >
-          السابق
+          {lt("السابق", "Previous")}
         </button>
         <button
           type="button"
@@ -619,7 +676,7 @@ function Questions({
           disabled={index === questions.length - 1}
           onClick={() => onMove(index + 1)}
         >
-          التالي
+          {lt("التالي", "Next")}
         </button>
       </nav>
     </>

@@ -98,6 +98,21 @@ export function byLearner<T>(learner: LearnerLanguage, ar: T, en: T): T {
   return learner === "en" ? en : ar;
 }
 
+/**
+ * A lesson's own text for this learner: the English copy for an English learner when the lesson
+ * has one, otherwise the Arabic (older lessons have only Arabic, and some text beats none).
+ */
+export function lessonText(
+  learner: LearnerLanguage,
+  ar: string | null | undefined,
+  en: string | null | undefined,
+): string {
+  const arabic = ar ?? "";
+  if (learner !== "en") return arabic;
+  const english = (en ?? "").trim();
+  return english ? english : arabic;
+}
+
 /** What the learner's language is called, in the words of the page. */
 export function learnerLanguageLabel(value: LearnerLanguage, ui: "ar" | "en"): string {
   if (value === "en") return "English";
@@ -120,4 +135,18 @@ export function learnerText(ar: string, en: string): string {
   } catch {
     return ar;
   }
+}
+
+/** `lessonText` for the learner on this device, outside React. */
+export function learnerLessonText(
+  ar: string | null | undefined,
+  en: string | null | undefined,
+): string {
+  let learner: LearnerLanguage = "ar";
+  try {
+    learner = readLearnerLanguage(typeof localStorage === "undefined" ? null : localStorage);
+  } catch {
+    learner = "ar";
+  }
+  return lessonText(learner, ar, en);
 }

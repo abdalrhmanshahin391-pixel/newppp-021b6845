@@ -30,9 +30,17 @@ const BoardInput = z.object({
   context: z.string().max(MAX_CONTEXT_CHARS).default(""),
   /** Flashcards only: the selection's important words, or its whole sentences. */
   style: z.enum(["terms", "sentences"]).optional(),
+  /** The learner's own language (Settings): meanings and questions in English for "en". */
+  learner: z.enum(["ar", "en"]).optional(),
 });
 
 type Failure = { ok: false; code: string; message: string };
+
+/** The board's own card rule, with the meaning in the learner's language. */
+function boardCardLine(learner: "ar" | "en" | undefined): string {
+  const meaning = learner === "en" ? "its meaning in English" : "its Arabic meaning";
+  return `\nFor this grammar board a rule itself can be a card, even without examples. Copy the selected rule or key term on the front and explain its use on the back. When the board pairs Arabic with the language being learned (a table with an Arabic column), the front is always the side in the language being learned and the back ${meaning}: never an Arabic phrase on the front.`;
+}
 export type BoardCardsResult = { ok: true; cards: StudyCard[] } | Failure;
 export type BoardMcqResult = { ok: true; questions: StudyMcq[] } | Failure;
 
@@ -87,11 +95,10 @@ export const boardMakeCards = createServerFn({ method: "POST" })
       ask: (system, user, budgetMs) =>
         ask(
           key,
-          system +
-            // Dec 2026: "for Arabic selections copy the Arabic phrase" made a board's table of
-            // Arabic | English give Arabic fronts with Arabic meanings. The front is always the
-            // language being learned (cleanCards also drops an Arabic front).
-            "\nFor this grammar board a rule itself can be a card, even without examples. Copy the selected rule or key term on the front and explain its use on the back. When the board pairs Arabic with the language being learned (a table with an Arabic column), the front is always the side in the language being learned and the back its Arabic meaning: never an Arabic phrase on the front.",
+          // Dec 2026: "for Arabic selections copy the Arabic phrase" made a board's table of
+          // Arabic | English give Arabic fronts with Arabic meanings. The front is always the
+          // language being learned (cleanCards also drops an Arabic front).
+          system + boardCardLine(data.learner),
           user,
           3500,
           budgetMs,
@@ -102,6 +109,7 @@ export const boardMakeCards = createServerFn({ method: "POST" })
       // of a selected rule, from the lines around it.
       checkText: data.style === "terms" ? data.quote : `${data.quote}\n${data.context}`,
       style: data.style,
+      learner: data.learner,
     });
     if (!made.ok)
       return { ok: false, code: made.reason, message: PRACTICE_FAILURE_TEXT[made.reason] };
@@ -121,7 +129,7 @@ export const boardMakeMcq = createServerFn({ method: "POST" })
     const count = mcqCount(data.quote);
     const asked = await ask(
       key,
-      mcqSystemPrompt(count),
+      mcqSystemPrompt(count, data.learner),
       practiceUserMessage(data.quote, data.context),
       4000,
     );

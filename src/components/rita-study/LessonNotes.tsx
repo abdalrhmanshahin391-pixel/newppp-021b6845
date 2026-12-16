@@ -6,6 +6,8 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { ArrowUp, Loader2 } from "lucide-react";
 import { toast } from "@/lib/toast";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { learnerText as lt } from "@/lib/learner-language";
 import { useEmithServerFn } from "@/hooks/useEmithServerFn";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
 import { studyAskText } from "@/lib/study/study-request.functions";
@@ -46,6 +48,7 @@ export function LessonNotes({
   /** A word in Uzywa's answer: meaning and pronunciation. */
   onPhrase?: (phrase: string) => void;
 }) {
+  const { t: tl } = useLearnerLanguage();
   const askFn = useEmithServerFn(studyAskText);
   const { value: language } = useExplanationLanguage();
   const [draft, setDraft] = useState("");
@@ -84,7 +87,9 @@ export function LessonNotes({
       }
       onLine("rita", result.text);
     } catch {
-      toast.message("ما وصل سؤالك. جرّب مرة ثانية.");
+      toast.message(
+        lt("ما وصل سؤالك. جرّب مرة ثانية.", "Your question didn't get through. Try again."),
+      );
       setDraft(question);
     } finally {
       setAsking(false);
@@ -95,7 +100,7 @@ export function LessonNotes({
     <main
       className="edith-premium uz-rc uz-rc-page uz-rc-study uz-rc-notes text-[var(--pp-ink)]"
       data-phase={started ? "chat" : "intro"}
-      dir="rtl"
+      dir={tl("rtl", "ltr")}
       style={{ fontFamily: "var(--font-grotesk)" }}
     >
       {started ? (
@@ -120,7 +125,7 @@ export function LessonNotes({
                     <UzyraMark />
                   </span>
                   <div className="ft-reply-body">
-                    <span className="sr-only">يوزيوا: </span>
+                    <span className="sr-only">{tl("يوزيوا: ", "Uzywa: ")}</span>
                     {tag && <span className="ft-reply-tag">{tag}</span>}
                     {/* A part of it can be selected and explained simply (StudyPage). */}
                     <div data-reply-text="">
@@ -137,7 +142,7 @@ export function LessonNotes({
                 </span>
                 <p className="ft-reply-body uz-rc-notes-wait">
                   <Loader2 size={15} className="animate-spin" aria-hidden="true" />
-                  يوزيوا بتكتب…
+                  {tl("يوزيوا بتكتب…", "Uzywa is writing…")}
                 </p>
               </div>
             )}
@@ -147,9 +152,12 @@ export function LessonNotes({
       ) : (
         <FreeTalkIntro
           words={{
-            kicker: "درس مع يوزيوا",
-            headline: lessonTitle || "الدرس قدّامك",
-            lead: "حدّد أي جزء من الملف واكبس على الدائرة، أو اكتب سؤالك تحت.",
+            kicker: tl("درس مع يوزيوا", "A lesson with Uzywa"),
+            headline: lessonTitle || tl("الدرس قدّامك", "Your lesson is here"),
+            lead: tl(
+              "حدّد أي جزء من الملف واكبس على الدائرة، أو اكتب سؤالك تحت.",
+              "Select any part of the file and press the circle, or type your question below.",
+            ),
           }}
         />
       )}
@@ -160,8 +168,8 @@ export function LessonNotes({
             <input
               value={draft}
               onChange={(event) => setDraft(event.target.value)}
-              placeholder="اكتب سؤالك عن الدرس…"
-              aria-label="اكتب سؤالك عن الدرس"
+              placeholder={tl("اكتب سؤالك عن الدرس…", "Ask about the lesson…")}
+              aria-label={tl("اكتب سؤالك عن الدرس", "Ask about the lesson")}
               maxLength={MAX_QUESTION_CHARS}
               dir="auto"
               className="uz-rc-input"
@@ -170,8 +178,8 @@ export function LessonNotes({
               type="submit"
               disabled={asking || !draft.trim()}
               className="uz-rc-send"
-              aria-label="إرسال"
-              title="إرسال"
+              aria-label={tl("إرسال", "Send")}
+              title={tl("إرسال", "Send")}
             >
               {asking ? (
                 <Loader2 size={18} className="animate-spin" aria-hidden="true" />
@@ -185,7 +193,11 @@ export function LessonNotes({
 
       {!started && (
         <FlyingCube chatting={false}>
-          <RitaCube levelsRef={levels} mode={asking ? "thinking" : "idle"} label="يوزيوا" />
+          <RitaCube
+            levelsRef={levels}
+            mode={asking ? "thinking" : "idle"}
+            label={tl("يوزيوا", "Uzywa")}
+          />
         </FlyingCube>
       )}
     </main>

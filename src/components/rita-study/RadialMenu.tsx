@@ -33,6 +33,7 @@ import {
   WHEEL_TICKS,
 } from "./wheel-layout";
 import { ReportForm } from "./ReportForm";
+import { learnerText as lt } from "@/lib/learner-language";
 import { confirmSound, menuCloseSound, menuOpenSound, optionNote } from "./tech-sound";
 
 /** Where the finger was first pressed on the circle (screen pixels). */
@@ -193,7 +194,12 @@ export const RadialMenu = forwardRef<
       if (item.disabled) return;
       confirmSound();
       if (item.placeholder) {
-        toast("هاد خيار تجريبي، بتعبيه لما تقرر شو بدك فيه.");
+        toast(
+          lt(
+            "هاد خيار تجريبي، بتعبيه لما تقرر شو بدك فيه.",
+            "This is a trial option, to be filled in once you decide what it does.",
+          ),
+        );
         onClose();
         return;
       }
@@ -308,7 +314,7 @@ export const RadialMenu = forwardRef<
       className={`st-rad${shown ? " is-shown" : ""}${reporting ? " is-report" : ""}${
         props.tone === "reply" ? " is-reply" : ""
       }`}
-      dir="rtl"
+      dir={lt("rtl", "ltr")}
       style={{ ["--n" as string]: visible.length }}
       onKeyDown={onKeyDown}
     >
@@ -334,22 +340,29 @@ export const RadialMenu = forwardRef<
             <p className="st-rad-q is-hint">{props.hint}</p>
           )}
         </div>
-        <div className="st-rad-tools" role="toolbar" aria-label="أدوات الدائرة">
-          {props.onLanguage && tool("لغة الشرح", Languages, props.onLanguage)}
-          {props.hasSelection && tool("امسح التحديد", Eraser, props.onClear)}
+        <div
+          className="st-rad-tools"
+          role="toolbar"
+          aria-label={lt("أدوات الدائرة", "Circle tools")}
+        >
+          {props.onLanguage &&
+            tool(lt("لغة الشرح", "Explanation language"), Languages, props.onLanguage)}
+          {props.hasSelection && tool(lt("امسح التحديد", "Clear selection"), Eraser, props.onClear)}
           {props.hasSelection &&
             props.canReport &&
-            tool("في غلط بالدرس؟", AlertTriangle, () => setReporting(true))}
-          {tool("انقل الدائرة", Move, props.onMoveOrb)}
-          {tool("ثبّتها عالطرف", PanelLeftClose, props.onPinOrb)}
-          {tool("رجّعها لمكانها", ArrowLeftRight, props.onResetOrb)}
+            tool(lt("في غلط بالدرس؟", "Mistake in the lesson?"), AlertTriangle, () =>
+              setReporting(true),
+            )}
+          {tool(lt("انقل الدائرة", "Move the circle"), Move, props.onMoveOrb)}
+          {tool(lt("ثبّتها عالطرف", "Pin to the edge"), PanelLeftClose, props.onPinOrb)}
+          {tool(lt("رجّعها لمكانها", "Put it back"), ArrowLeftRight, props.onResetOrb)}
           {tool(
-            props.sound ? "الصوت شغّال" : "الصوت مطفّي",
+            props.sound ? lt("الصوت شغّال", "Sound on") : lt("الصوت مطفّي", "Sound off"),
             props.sound ? Volume2 : VolumeX,
             props.onToggleSound,
             { pressed: props.sound },
           )}
-          {tool("سكّر", X, onClose)}
+          {tool(lt("سكّر", "Close"), X, onClose)}
         </div>
       </div>
 
@@ -367,7 +380,7 @@ export const RadialMenu = forwardRef<
       <div
         className="st-wheel"
         role="menu"
-        aria-label="شو بدك نعمل؟"
+        aria-label={lt("شو بدك نعمل؟", "What should we do?")}
         style={{
           left: cx - half,
           top: cy - half,
@@ -415,7 +428,10 @@ export const RadialMenu = forwardRef<
               className="st-wedge"
               disabled={item.disabled || props.busy}
               title={
-                item.disabled ? (item.disabledReason ?? "حدّد كلمة أو جملة من الدرس") : item.label
+                item.disabled
+                  ? (item.disabledReason ??
+                    lt("حدّد كلمة أو جملة من الدرس", "Select a word or sentence in the lesson"))
+                  : item.label
               }
               aria-description={item.disabled ? item.disabledReason : undefined}
               data-hot={hot === i ? "" : undefined}

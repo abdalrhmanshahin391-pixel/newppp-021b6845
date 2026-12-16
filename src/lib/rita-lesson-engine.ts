@@ -534,7 +534,14 @@ export type LessonStep = {
   paused: boolean;
   offer_end: boolean;
   allowed: EventType[];
-  section: { id: string; title: string; title_ar: string; index: number; count: number } | null;
+  section: {
+    id: string;
+    title: string;
+    title_ar: string;
+    title_en: string;
+    index: number;
+    count: number;
+  } | null;
   explain: LessonSection["explain"] | null;
   item: PublicItem | null;
   item_number: number;
@@ -571,6 +578,7 @@ export function stepOf(content: LessonContent, state: RunState): LessonStep {
           id: sectionData.id,
           title: sectionData.title,
           title_ar: sectionData.title_ar,
+          title_en: sectionData.title_en ?? "",
           index: state.section,
           count: content.sections.length,
         }

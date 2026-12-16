@@ -710,3 +710,21 @@ test("the word-card prompt aims for the full count and only the selection's word
   assert.match(prompt, /never take a word from it/);
   assert.doesNotMatch(prompt, /Fewer good cards are better/);
 });
+
+test("a learner who learns through English gets practice in English", async () => {
+  const { PRACTICE_NOTE_EN, cardKind, cardStyleLabel, forEnglishLearner, mcqSystemPrompt } =
+    await import("./study-practice.ts");
+  const cards = cardsSystemPrompt(6, "terms", "en");
+  assert.match(cards, /THE LEARNER SPEAKS ENGLISH/);
+  assert.doesNotMatch(cardsSystemPrompt(6, "terms"), /THE LEARNER SPEAKS ENGLISH/);
+  assert.match(mcqSystemPrompt(5, "en"), /THE LEARNER SPEAKS ENGLISH/);
+  assert.doesNotMatch(mcqSystemPrompt(5), /THE LEARNER SPEAKS ENGLISH/);
+  assert.doesNotMatch(forEnglishLearner("for an Arabic-speaking learner"), /Arabic-speaking/);
+  assert.equal(cardStyleLabel("terms", "en"), "Key words");
+  assert.equal(cardStyleLabel("sentences", "en"), "Whole sentences");
+  assert.equal(cardKind("Ich gehe heute nach Hause.", "sentences", "en"), "Sentence");
+  assert.equal(practiceFailureView("no_key", "x", "en").retry, false);
+  assert.doesNotMatch(practiceFailureView("busy", "مشغول", "en").message, /[\u0600-\u06ff]/);
+  assert.doesNotMatch(PRACTICE_NOTE_EN, /[\u0600-\u06ff]/);
+  assert.ok(PRACTICE_NOTE.length > 0);
+});

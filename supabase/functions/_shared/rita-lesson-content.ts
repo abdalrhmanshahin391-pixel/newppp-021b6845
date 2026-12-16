@@ -37,6 +37,8 @@ const itemBase = {
   prompt: text(240).min(1),
   /** Short instruction in Arabic shown above the question ("اختر الكلمة المناسبة"). */
   instruction_ar: text(120).default(""),
+  /** The same instruction in English, for learners who learn through English ("Pick the right word"). */
+  instruction_en: text(120).optional(),
   /** What Uzywa says when she reads the question; the prompt when empty. */
   spoken_prompt: text(240).default(""),
   hint_ar: text(240).default(""),
@@ -83,6 +85,8 @@ const SyllableTilesSchema = z.object({
   word: text(40).min(1),
   /** What the learner sees instead of the word, e.g. its meaning ("ملكية، عقار"). */
   clue_ar: text(120).default(""),
+  /** The clue in English, for learners who learn through English. */
+  clue_en: text(120).optional(),
   /** The pieces in the right order; joined they make the word. The count depends on the word. */
   answer: z.array(text(20).min(1)).min(2).max(8),
 });
@@ -99,6 +103,8 @@ export const SectionSchema = z.object({
   id: itemId,
   title: text(120).min(1),
   title_ar: text(120).default(""),
+  /** The title in English, for learners who learn through English; `title` when empty. */
+  title_en: text(120).optional(),
   source_pages: z.array(pageNo).max(20).default([]),
   explain: z.object({
     rule_ar: text(600).min(1),
@@ -109,7 +115,13 @@ export const SectionSchema = z.object({
       .max(10)
       .default([]),
     examples: z
-      .array(z.object({ text: text(160).min(1), note_ar: text(160).default("") }))
+      .array(
+        z.object({
+          text: text(160).min(1),
+          note_ar: text(160).default(""),
+          note_en: text(160).optional(),
+        }),
+      )
       .max(6)
       .default([]),
   }),
