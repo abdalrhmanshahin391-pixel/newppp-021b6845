@@ -334,7 +334,9 @@ export function hasBoardMarker(text: string): boolean {
 }
 
 /** What the empty board offers to ask for, in the language being learned: two rules and words. */
-export function boardSuggestions(learning: string | null): string[] {
+export function boardSuggestions(learning: string | null, learner: "ar" | "en" = "ar"): string[] {
+  if (learner === "en")
+    return ["Explain der, die, das", "When do I use the Akkusativ?", "German kitchen words"];
   if (learning === "de")
     return ["اشرحلي Akkusativ", "der, die, das: كيف بعرف؟", "كلمات ألماني عن المطبخ"];
   if (learning === "en" || !learning)
@@ -356,6 +358,23 @@ export const VOICE_SLICES = {
 } as const;
 export type VoiceSlice = keyof typeof VOICE_SLICES;
 
+/**
+ * The same slices for a learner who learns through English (Settings, «لغتك»): "compare" is with
+ * English, and the line Uzywa reads names the request in English (rita_free_talk_prompt.py).
+ */
+export const VOICE_SLICES_EN: Record<VoiceSlice, string> = {
+  try_aloud: "Try it aloud",
+  compare_arabic: "In English",
+  why_form: "Why this form?",
+  word_by_word: "Break it down",
+  common_mistake: "Common mistake",
+};
+
+/** A voice slice's label in the learner's own language. */
+export function voiceSliceLabel(slice: VoiceSlice, learner: "ar" | "en" = "ar"): string {
+  return learner === "en" ? VOICE_SLICES_EN[slice] : VOICE_SLICES[slice];
+}
+
 export const MAX_ASK_QUOTE = 300;
 
 /**
@@ -366,12 +385,17 @@ export function circleLine(
   slice: VoiceSlice,
   quote: string,
   language: "ar" | "en" | "automatic" = "automatic",
+  learner: "ar" | "en" = "ar",
 ): string {
   const words = quote.replace(/\s+/g, " ").replace(/[«»]/g, '"').trim();
   const short =
     words.length > MAX_ASK_QUOTE
       ? `${words.slice(0, MAX_ASK_QUOTE).replace(/\s+\S*$/, "")}…`
       : words;
+  if (learner === "en") {
+    // An English learner's answers are in English already: no language to name.
+    return `[${VOICE_SLICES_EN[slice]}] «${short}»`;
+  }
   const named =
     slice !== "compare_arabic" && language !== "automatic"
       ? ` · ${language === "en" ? "English" : "عربي"}`

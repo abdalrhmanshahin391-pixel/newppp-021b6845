@@ -6,6 +6,7 @@ import {
   boardsFrom,
   circleLine,
   hasBoardMarker,
+  voiceSliceLabel,
 } from "./free-talk-board.ts";
 import { guideSegments } from "./guides/guide-blocks.ts";
 
@@ -158,4 +159,13 @@ test("the circle's voice slices reach Uzywa as a request line", () => {
   assert.equal(boardSuggestions(null).length, 3);
   // Words go on the board too: the empty board offers a word list to ask for.
   assert.equal(boardSuggestions("en")[2], "كلمات عن المطبخ");
+});
+
+test("a learner who learns through English gets the circle in English", () => {
+  assert.equal(voiceSliceLabel("compare_arabic", "en"), "In English");
+  assert.equal(voiceSliceLabel("compare_arabic"), "بالعربي");
+  // The answer is in English already, so no language is named.
+  assert.equal(circleLine("why_form", "gehst", "en", "en"), "[Why this form?] «gehst»");
+  assert.equal(boardSuggestions("de", "en")[0], "Explain der, die, das");
+  assert.equal(boardSuggestions("de")[0], "اشرحلي Akkusativ");
 });

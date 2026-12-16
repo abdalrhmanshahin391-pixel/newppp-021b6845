@@ -710,7 +710,8 @@ export function practiceUserMessage(quote: string, context: string): string {
 export const PRACTICE_NOTE = "من الجزء اللي حدّدته · متاحة خلال زيارة الدرس الحالية";
 
 /** A practice's title: «فلاش كاردز» or «تمارين اختيار». */
-export function practiceTitle(view: { action: string }): string {
+export function practiceTitle(view: { action: string }, learner: "ar" | "en" = "ar"): string {
+  if (learner === "en") return view.action === "make_cards" ? "Flashcards" : "Multiple choice";
   return view.action === "make_cards" ? "فلاش كاردز" : "تمارين اختيار";
 }
 

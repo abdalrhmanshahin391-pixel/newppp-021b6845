@@ -4,6 +4,9 @@ import { LanguageFlag } from "@/components/language/LanguageFlag";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { VOICE_SESSION_ERROR, useLearningLanguage } from "@/hooks/useLearningLanguage";
 import { languageLabel } from "@/lib/learning-language";
+import { LearnerLanguagePicker } from "@/components/language/LearnerLanguagePicker";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { learnableLanguages } from "@/lib/learner-language";
 
 type Ui = "en" | "ar";
 
@@ -16,7 +19,10 @@ const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
  */
 export function LanguagePicker({ onChosen }: { onChosen?: (code: string) => void }) {
   const ui = useUiLanguage();
-  const { code, languages, ready, pending, error, setLanguage } = useLearningLanguage();
+  const { code, languages: all, ready, pending, error, setLanguage } = useLearningLanguage();
+  // An English speaker learns German here, never English (lib/learner-language).
+  const { value: learner } = useLearnerLanguage();
+  const languages = learnableLanguages(learner, all);
   const [announce, setAnnounce] = useState("");
 
   async function choose(next: string) {
@@ -145,7 +151,23 @@ export function LanguageChooserCard() {
           "كل ما حفظته من قبل رح ينتقل للغة اللي بتختارها الآن.",
         )}
       </p>
-      <div className="mt-5">
+      <h3 className="mt-5 text-[16px] font-bold">
+        {text(ui, "Which language do you speak?", "شو لغتك؟")}
+      </h3>
+      <p className="mt-1 max-w-[48ch] text-[14px] leading-[1.45] text-[var(--pp-muted)]">
+        {text(
+          ui,
+          "Uzywa explains and translates in it. You can change it in Settings.",
+          "يوزيوا بتشرح وبتترجم فيها. بتقدر تغيّرها من الإعدادات.",
+        )}
+      </p>
+      <div className="mt-3">
+        <LearnerLanguagePicker firstTime />
+      </div>
+      <h3 className="mt-6 text-[16px] font-bold">
+        {text(ui, "And the language to learn", "واللغة اللي بدك تتعلمها")}
+      </h3>
+      <div className="mt-3">
         <LanguagePicker />
       </div>
     </section>

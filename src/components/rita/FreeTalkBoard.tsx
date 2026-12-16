@@ -20,6 +20,8 @@ import { markSelection, readSelection } from "@/components/rita-study/selection"
 import { attachTechSelect, drawSelectionFx } from "@/components/rita-study/tech-select";
 import { toast } from "@/lib/toast";
 import { BOARD_SIDE_MIN, boardSuggestions, type FreeBoard } from "@/lib/free-talk-board";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { readLearnerLanguage } from "@/lib/learner-language";
 import { BOARD_MAX_PIECES } from "@/lib/free-talk-emith";
 import { renderGuideHtml } from "@/lib/guides/guide-html";
 import { UzyraWordmark } from "@/components/brand/UzyraWordmark";
@@ -67,7 +69,11 @@ function printBoard(board: FreeBoard) {
       });
     } catch {
       done();
-      toast.message("ما قدرت أفتح الطباعة هون.");
+      toast.message(
+        readLearnerLanguage(window.localStorage) === "en"
+          ? "Couldn't open printing here."
+          : "ما قدرت أفتح الطباعة هون.",
+      );
     }
   };
   frame.srcdoc = html;
@@ -123,6 +129,7 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
   },
   ref,
 ) {
+  const { t, value: learner } = useLearnerLanguage();
   const active = boards.find((board) => board.id === activeId) ?? boards[boards.length - 1] ?? null;
   // While a new board is written, the tab for it waits at the end and the writing shows.
   const showing = writing ? null : active;
@@ -198,19 +205,19 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
     [keepSelection],
   );
 
-  const suggestions = boardSuggestions(learning);
+  const suggestions = boardSuggestions(learning, learner);
 
   return (
-    <div className="edith-premium ft-board-inner" dir="rtl">
+    <div className="edith-premium ft-board-inner" dir={learner === "en" ? "ltr" : "rtl"}>
       <header className="ft-board-head">
         <span className="ft-board-name">
           <span className="ft-board-pen" aria-hidden="true">
             <PenLine size={15} strokeWidth={2.2} />
           </span>
-          <span className="ft-board-name-text">اللوح</span>
+          <span className="ft-board-name-text">{t("اللوح", "Board")}</span>
         </span>
         {(boards.length > 0 || writing) && (
-          <div className="ft-board-tabs" role="tablist" aria-label="اللي على اللوح">
+          <div className="ft-board-tabs" role="tablist" aria-label={t("اللي على اللوح", "On the board")}>
             {boards.map((board) => (
               <button
                 key={board.id}
@@ -227,7 +234,7 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
             {writing && (
               <span className="ft-board-tab is-writing" role="tab" aria-selected="true">
                 <i aria-hidden="true" />
-                عم تكتب…
+                {t("عم تكتب…", "Writing…")}
               </span>
             )}
           </div>
@@ -238,7 +245,7 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
             type="button"
             className="ft-board-tool"
             onClick={() => printBoard(showing)}
-            aria-label="نزّل اللوح PDF"
+            aria-label={t("نزّل اللوح PDF", "Download the board as PDF")}
           >
             <Download size={14} aria-hidden="true" />
             <span className="ft-board-tool-text">PDF</span>
@@ -249,7 +256,7 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
             type="button"
             className="ft-board-close"
             onClick={onClose}
-            aria-label="سكّر اللوح"
+            aria-label={t("سكّر اللوح", "Close the board")}
           >
             {/* A sheet closes downwards. */}
             <ChevronDown size={18} aria-hidden="true" />
@@ -274,7 +281,8 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
               <i className="is-short" />
             </div>
             <p>
-              <PenLine size={15} aria-hidden="true" /> يوزيوا عم تكتب على اللوح…
+              <PenLine size={15} aria-hidden="true" />{" "}
+              {t("يوزيوا عم تكتب على اللوح…", "Uzywa is writing on the board…")}
             </p>
           </div>
         ) : showing?.content ? (
@@ -302,10 +310,12 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
                 <span className="ft-board-empty-icon" aria-hidden="true">
                   <PenLine size={28} strokeWidth={1.8} />
                 </span>
-                <h2>هون بتنكتب القواعد والكلمات</h2>
+                <h2>{t("هون بتنكتب القواعد والكلمات", "Rules and words are written here")}</h2>
                 <p>
-                  اطلب من يوزيوا تشرحلك قاعدة أو تعطيك كلمات عن أي موضوع، وبتكتبها هون مرتبة زي
-                  الدروس. حدّد أي جزء منها، أو من المحادثة، واكبس على إيمث.
+                  {t(
+                    "اطلب من يوزيوا تشرحلك قاعدة أو تعطيك كلمات عن أي موضوع، وبتكتبها هون مرتبة زي الدروس. حدّد أي جزء منها، أو من المحادثة، واكبس على إيمث.",
+                    "Ask Uzywa to explain a rule or give you words on any topic, and she writes them here, laid out like the lessons. Select any part of it, or of the chat, and tap Emith.",
+                  )}
                 </p>
                 <div className="ft-board-asks">
                   {suggestions.map((text) => (
@@ -320,7 +330,11 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
                     </button>
                   ))}
                 </div>
-                {!live && <p className="ft-board-later">ابدأ المكالمة واطلبها بصوتك.</p>}
+                {!live && (
+                  <p className="ft-board-later">
+                    {t("ابدأ المكالمة واطلبها بصوتك.", "Start the call and ask for it aloud.")}
+                  </p>
+                )}
               </div>
             </div>
           </div>
@@ -343,6 +357,8 @@ export function BoardCard({
   side: BoardSide;
   onOpen: () => void;
 }) {
+  const { t } = useLearnerLanguage();
+  const parts = board?.parts ?? 0;
   return (
     <button
       type="button"
@@ -350,7 +366,12 @@ export function BoardCard({
       data-writing={writing || undefined}
       onClick={onOpen}
       aria-label={
-        writing ? "يوزيوا عم تكتب على اللوح" : `افتح ${board?.title ?? "القاعدة"} على اللوح`
+        writing
+          ? t("يوزيوا عم تكتب على اللوح", "Uzywa is writing on the board")
+          : t(
+              `افتح ${board?.title ?? "القاعدة"} على اللوح`,
+              `Open ${board?.title ?? "the rule"} on the board`,
+            )
       }
     >
       <span className="ft-board-card-thumb" aria-hidden="true">
@@ -365,20 +386,22 @@ export function BoardCard({
       </span>
       <span className="ft-board-card-text">
         <span className="ft-board-card-title" dir="auto">
-          {writing ? "يوزيوا عم تكتب…" : (board?.title ?? "القاعدة")}
+          {writing ? t("يوزيوا عم تكتب…", "Uzywa is writing…") : (board?.title ?? t("القاعدة", "The rule"))}
         </span>
         <span className="ft-board-card-sub">
-          {writing || !board?.parts
-            ? "على اللوح"
-            : board.parts === 1
-              ? "جزء واحد"
-              : board.parts === 2
-                ? "جزئين"
-                : `${board.parts.toLocaleString("ar-JO")} أجزاء`}
+          {writing || !parts
+            ? t("على اللوح", "On the board")
+            : parts === 1
+              ? t("جزء واحد", "One part")
+              : parts === 2
+                ? t("جزئين", "Two parts")
+                : t(`${parts.toLocaleString("ar-JO")} أجزاء`, `${parts} parts`)}
         </span>
       </span>
       {!writing && (
-        <span className="ft-board-card-go">{side === "side" ? "على اللوح ←" : "افتح اللوح"}</span>
+        <span className="ft-board-card-go">
+          {side === "side" ? t("على اللوح ←", "On the board →") : t("افتح اللوح", "Open the board")}
+        </span>
       )}
     </button>
   );

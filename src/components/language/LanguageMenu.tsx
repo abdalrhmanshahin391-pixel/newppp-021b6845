@@ -5,6 +5,8 @@ import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { useDismiss } from "@/components/header/useDismiss";
 import { MenuPanel, useInMenuGroup, useMenuTrigger } from "@/components/header/MenuGroup";
 import { VOICE_SESSION_ERROR, useLearningLanguage } from "@/hooks/useLearningLanguage";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { learnableLanguages } from "@/lib/learner-language";
 
 /**
  * The language switcher in the top bar: the code of the language being learned, and a menu with
@@ -18,7 +20,11 @@ export function LanguageMenu({
   onOpenChange: (open: boolean) => void;
 }) {
   const ui = useUiLanguage();
-  const { code, language, languages, ready, pending, error, setLanguage } = useLearningLanguage();
+  const { code, language, languages: all, ready, pending, error, setLanguage } =
+    useLearningLanguage();
+  // An English speaker learns German here, never English (lib/learner-language).
+  const { value: learner } = useLearnerLanguage();
+  const languages = learnableLanguages(learner, all);
   const root = useRef<HTMLDivElement>(null);
   const menuId = useId();
   const [announce, setAnnounce] = useState("");

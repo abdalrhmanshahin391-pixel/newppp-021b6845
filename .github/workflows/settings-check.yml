@@ -4,6 +4,9 @@ on:
     paths:
       - "src/components/settings/**"
       - "src/lib/settings*"
+      - "src/lib/learner-language*"
+      - "src/hooks/useLearnerLanguage.ts"
+      - "src/components/language/**"
       - "src/lib/subscription*"
       - "src/routes/settings.tsx"
       - "src/routes/profile.tsx"
@@ -25,7 +28,7 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
       - name: Settings and billing invariants
-        run: bun test src/lib/settings.test.ts src/lib/subscription-management.test.ts src/lib/subscription.functions.test.ts src/components/SiteFooterView.test.tsx
+        run: bun test src/lib/settings.test.ts src/lib/learner-language.test.ts src/lib/subscription-management.test.ts src/lib/subscription.functions.test.ts src/components/SiteFooterView.test.tsx
       - name: Types and settings lint
         run: |
           bunx tsc --noEmit

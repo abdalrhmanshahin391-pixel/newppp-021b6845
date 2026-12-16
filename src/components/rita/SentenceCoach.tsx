@@ -17,6 +17,7 @@ import { coachSentence } from "@/lib/sentence-coach.functions";
 import {
   COACH_STYLES,
   COACH_STYLE_LABELS,
+  COACH_STYLE_LABELS_EN,
   KEEP_COACH_ANSWERS,
   coachKey,
   type CoachAnswer,
@@ -30,6 +31,7 @@ import { Link } from "@tanstack/react-router";
 import { useGroqRequests } from "@/hooks/useGroqRequests";
 import { groqRequestLevel } from "@/lib/groq-requests";
 import { ttsHeaders } from "@/lib/tts-auth";
+import { learnerText as lt } from "@/lib/learner-language";
 import "./sentence-coach.css";
 
 type Slot =
@@ -121,6 +123,7 @@ export function SentenceCoach({
           mark: say ? "say" : mark,
           explanation,
           learning: learning && LANGUAGE_CODE_PATTERN.test(learning) ? learning : null,
+          learner: lt("ar", "en") === "en" ? "en" : "ar",
         },
       }).then(
         (result) => {
@@ -137,7 +140,11 @@ export function SentenceCoach({
           asked.current.delete(wanted);
           setSlots((was) => ({
             ...was,
-            [wanted]: { state: "failed", message: "ما زبطت. تأكد من النت وجرّب مرة ثانية." },
+            [wanted]: { state: "failed", message: lt(
+                "ما زبطت. تأكد من النت وجرّب مرة ثانية.",
+                "That didn't work. Check your internet and try again.",
+              ),
+            },
           }));
         },
       );
@@ -217,6 +224,8 @@ export function SentenceCoach({
   const left = counted ? Math.max(0, requests.left ?? 0) : null;
   const out = groqRequestLevel(requests) === "out";
   const leftText = (n: number) => {
+    if (lt("ar", "en") === "en")
+      return n <= 0 ? "No requests left" : n === 1 ? "1 request left" : `${n} requests left`;
     if (n <= 0) return "ما ضل ولا طلب";
     if (n === 1) return "باقيلك طلب واحد";
     if (n === 2) return "باقيلك طلبين";
@@ -238,7 +247,11 @@ export function SentenceCoach({
   }, [onVerdict, verdict]);
   const shown = say ? null : (mark ?? verdict);
   const target =
-    learning === "en" ? "بالإنجليزي" : learning === "de" ? "بالألماني" : "باللغة اللي بتتعلمها";
+    learning === "en"
+      ? lt("بالإنجليزي", "in English")
+      : learning === "de"
+        ? lt("بالألماني", "in German")
+        : lt("باللغة اللي بتتعلمها", "in the language you're learning");
 
   // ---- saving as flashcards -------------------------------------------------------------------
   const board = useStudySubjects();
@@ -265,7 +278,12 @@ export function SentenceCoach({
     const { add } = newCards(existing, faces);
     const room = Math.max(0, CARD_LIMIT - existing.length);
     if (add.length && !room) {
-      setSaveError(`«${where.sub}» فيه ${CARD_LIMIT} بطاقة، وهاد الحد. اختار موضوع فرعي ثاني.`);
+      setSaveError(
+        lt(
+          `«${where.sub}» فيه ${CARD_LIMIT} بطاقة، وهاد الحد. اختار موضوع فرعي ثاني.`,
+          `"${where.sub}" has ${CARD_LIMIT} cards, which is the limit. Pick another subtopic.`,
+        ),
+      );
       return;
     }
     const kept = add.slice(0, room);
@@ -280,7 +298,12 @@ export function SentenceCoach({
       ]);
     const there = new Set(readCards(where.subject, where.sub).map((card) => same(card.front)));
     if (!written || kept.some((card) => !there.has(same(card.front)))) {
-      setSaveError("ما انحفظت البطاقات. ممكن مساحة المتصفح مليانة، جرّب مرة ثانية.");
+      setSaveError(
+        lt(
+          "ما انحفظت البطاقات. ممكن مساحة المتصفح مليانة، جرّب مرة ثانية.",
+          "The cards weren't saved. The browser's storage may be full; try again.",
+        ),
+      );
       return;
     }
     setSavedNow(kept.length);
@@ -291,7 +314,7 @@ export function SentenceCoach({
       type="button"
       className="sc-say"
       data-on={playing === text ? "" : undefined}
-      aria-label={playing === text ? "وقّف" : "اسمع النطق"}
+      aria-label={playing === text ? lt("وقّف", "Stop") : lt("اسمع النطق", "Hear it")}
       onClick={() => void hear(text)}
     >
       {busy === text ? (
@@ -310,8 +333,8 @@ export function SentenceCoach({
         className="sc-sheet"
         role="dialog"
         aria-modal="true"
-        aria-label="جملتك"
-        dir="rtl"
+        aria-label={lt("جملتك", "Your sentence")}
+        dir={lt("rtl", "ltr")}
         onClick={(event) => event.stopPropagation()}
       >
         <span className="sc-grip" aria-hidden="true" />
@@ -319,21 +342,27 @@ export function SentenceCoach({
           <p className="sc-kicker">
             {shown === "ok" ? (
               <span className="sc-chip" data-mark="ok">
-                <Check size={12} strokeWidth={3} aria-hidden="true" /> جملتك صح
+                <Check size={12} strokeWidth={3} aria-hidden="true" />{" "}
+                {lt("جملتك صح", "Your sentence is right")}
               </span>
             ) : shown === "fix" ? (
               <span className="sc-chip" data-mark="fix">
-                ✕ فيها غلطة
+                ✕ {lt("فيها غلطة", "It has a mistake")}
               </span>
             ) : say ? (
               <span className="sc-chip" data-mark="say">
-                كيف بتنقال {target}
+                {lt("كيف بتنقال", "How to say it")} {target}
               </span>
             ) : (
-              "جملتك"
+              lt("جملتك", "Your sentence")
             )}
           </p>
-          <button type="button" className="sc-close" aria-label="سكّر" onClick={onClose}>
+          <button
+            type="button"
+            className="sc-close"
+            aria-label={lt("سكّر", "Close")}
+            onClick={onClose}
+          >
             <X size={18} aria-hidden="true" />
           </button>
         </header>
@@ -343,12 +372,12 @@ export function SentenceCoach({
           {/* The phrase voice speaks the language being learned, not Arabic. */}
           {!say && sayButton(sentence)}
         </div>
-        <p className="sc-hint">هيك سمعتك يوزيوا.</p>
+        <p className="sc-hint">{lt("هيك سمعتك يوزيوا.", "This is what Uzywa heard.")}</p>
 
         {/* The correction, from the first answer. */}
         {first?.corrected && (
           <div className="sc-fix">
-            <p className="sc-label">الصح</p>
+            <p className="sc-label">{lt("الصح", "Correct")}</p>
             <div className="sc-line" dir="auto">
               <p>{first.corrected}</p>
               {sayButton(first.corrected)}
@@ -357,8 +386,8 @@ export function SentenceCoach({
           </div>
         )}
 
-        <p className="sc-label sc-ways-title">كيف بتنحكى</p>
-        <div className="sc-tabs" role="tablist" aria-label="طريقة الحكي">
+        <p className="sc-label sc-ways-title">{lt("كيف بتنحكى", "Ways to say it")}</p>
+        <div className="sc-tabs" role="tablist" aria-label={lt("طريقة الحكي", "Way of saying it")}>
           {COACH_STYLES.map((s) => (
             <button
               key={s}
@@ -368,7 +397,7 @@ export function SentenceCoach({
               className="sc-tab"
               onClick={() => setStyle(s)}
             >
-              {COACH_STYLE_LABELS[s]}
+              {lt(COACH_STYLE_LABELS[s], COACH_STYLE_LABELS_EN[s])}
             </button>
           ))}
           <span
@@ -382,28 +411,34 @@ export function SentenceCoach({
           {!current ? (
             out ? (
               <div className="sc-ask is-out" role="note">
-                خلصت طلبات إيمث لهالشهر
+                {lt("خلصت طلبات إيمث لهالشهر", "Your Emith requests for this month are used up")}
                 <Link to="/pricing" className="sc-ask-link">
-                  كبّر باقتك
+                  {lt("كبّر باقتك", "Upgrade your plan")}
                 </Link>
               </div>
             ) : (
               <button type="button" className="sc-ask" onClick={() => ask(style)}>
-                اطلع الطريقة {COACH_STYLE_LABELS[style] === "رسمي" ? "الرسمية" : "العامّية"}
-                <small>طلب واحد من إيمث{left !== null ? ` · ${leftText(left)}` : ""}</small>
+                {lt(
+                  `اطلع الطريقة ${COACH_STYLE_LABELS[style] === "رسمي" ? "الرسمية" : "العامّية"}`,
+                  `Show the ${COACH_STYLE_LABELS_EN[style].toLowerCase()} way`,
+                )}
+                <small>
+                  {lt("طلب واحد من إيمث", "One Emith request")}
+                  {left !== null ? ` · ${leftText(left)}` : ""}
+                </small>
               </button>
             )
           ) : current.state === "loading" ? (
             <div className="sc-wait" role="status">
               <i />
               <i />
-              <span className="sr-only">يوزيوا عم تكتب…</span>
+              <span className="sr-only">{lt("يوزيوا عم تكتب…", "Uzywa is writing…")}</span>
             </div>
           ) : current.state === "failed" ? (
             <div className="sc-failed">
               <p>{current.message}</p>
               <button type="button" onClick={() => ask(style)}>
-                جرّب مرة ثانية
+                {lt("جرّب مرة ثانية", "Try again")}
               </button>
             </div>
           ) : (
@@ -427,18 +462,22 @@ export function SentenceCoach({
               >
                 <FolderPlus size={15} aria-hidden="true" />
                 {onBoard.size && faces.length > unsaved.length
-                  ? "احفظ الجديد بالفلاش كاردز"
-                  : "احفظ بالفلاش كاردز"}
+                  ? lt("احفظ الجديد بالفلاش كاردز", "Save the new ones as flashcards")
+                  : lt("احفظ بالفلاش كاردز", "Save as flashcards")}
               </button>
             ) : (
               <p className="sc-saved" role="status">
                 <Check size={14} strokeWidth={3} aria-hidden="true" />
                 <span>
-                  {savedNow ? `انحفظت ${cardsCountText(savedNow)}` : "محفوظة"} في{" "}
+                  {lt(
+                    savedNow ? `انحفظت ${cardsCountText(savedNow)}` : "محفوظة",
+                    savedNow ? `Saved ${savedNow === 1 ? "1 card" : `${savedNow} cards`}` : "Saved",
+                  )}{" "}
+                  {lt("في", "in")}{" "}
                   <b dir="auto">{place.sub}</b>
                 </span>
                 <Link to="/study" className="sc-saved-link">
-                  افتح
+                  {lt("افتح", "Open")}
                 </Link>
               </p>
             )}
@@ -451,7 +490,7 @@ export function SentenceCoach({
         )}
         {left !== null && (
           <p className="sc-left" aria-live="polite">
-            {leftText(left)} من إيمث هالشهر
+            {leftText(left)} {lt("من إيمث هالشهر", "from Emith this month")}
           </p>
         )}
       </section>

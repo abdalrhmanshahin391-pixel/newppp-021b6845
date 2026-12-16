@@ -90,6 +90,8 @@ import {
 } from "@/components/rita-lessons/LessonPanels";
 import { dbLanguage, getActiveLanguage, setVoiceSessionActive } from "@/lib/language-scope";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
+import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { learnerText as lt } from "@/lib/learner-language";
 import type { ExplanationLanguage } from "@/lib/explanation-language";
 import { ledgerMetadata } from "@/lib/rita-turn-ledger";
 import { issueReportRow, type IssueCategory } from "@/lib/rita-issue-report";
@@ -165,14 +167,14 @@ function YouBubble({
       tabIndex={0}
       aria-label={
         mark === "ok"
-          ? "جملتك صح. اكبس لتشوف طرق ثانية تحكيها"
+          ? lt("جملتك صح. اكبس لتشوف طرق ثانية تحكيها", "Your sentence is right. Tap to see other ways to say it")
           : mark === "fix"
-            ? "جملتك فيها غلطة. اكبس لتشوف الصح"
+            ? lt("جملتك فيها غلطة. اكبس لتشوف الصح", "Your sentence has a mistake. Tap to see the right one")
             : mark === "say"
-              ? "اكبس لتشوف كيف بتنقال جملتك باللغة اللي بتتعلمها"
+              ? lt("اكبس لتشوف كيف بتنقال جملتك باللغة اللي بتتعلمها", "Tap to see how to say it in the language you're learning")
               : mark === "check"
-                ? "اكبس لتتأكد من جملتك"
-                : "اكبس لتشوف طرق ثانية تحكي جملتك"
+                ? lt("اكبس لتتأكد من جملتك", "Tap to check your sentence")
+                : lt("اكبس لتشوف طرق ثانية تحكي جملتك", "Tap to see other ways to say your sentence")
       }
       onClick={(event) => {
         if (document.getSelection()?.toString()) return; // a selection, not a tap
@@ -203,7 +205,10 @@ function YouBubble({
 
 function welcomeText(lessonId: string | undefined, study?: boolean) {
   if (study)
-    return `أنا ${ASSISTANT_NAME_AR}. اكبس «ابدأ مع ${ASSISTANT_NAME_AR}»، وحدّد أي جزء من الدرس بدك نشتغل عليه.`;
+    return lt(
+      `أنا ${ASSISTANT_NAME_AR}. اكبس «ابدأ مع ${ASSISTANT_NAME_AR}»، وحدّد أي جزء من الدرس بدك نشتغل عليه.`,
+      `I'm ${BRAND_NAME}. Press "Start with ${BRAND_NAME}" and select the part of the lesson you want to work on.`,
+    );
   return lessonId
     ? `Hi, I’m ${BRAND_NAME}. Press start and I’ll open today’s lesson.`
     : FREE_CONVERSATION_OPENER;
@@ -1440,7 +1445,7 @@ export function RitaRealtimeV3({
         voiceDeadlineAt.current > 0 && performance.now() >= voiceDeadlineAt.current - 5000;
       const message = voiceErrorMessage(
         cause,
-        Boolean(studyLessonId) || languageRef.current !== "en",
+        (Boolean(studyLessonId) || languageRef.current !== "en") && currentLearnerLanguage() !== "en",
       );
       void metric("voice_connection_failed", undefined, {
         stage,
@@ -1455,7 +1460,7 @@ export function RitaRealtimeV3({
       // The reconnect button shows at once instead of a spinner while the old call closes.
       setStarting(false);
       if (exhausted || atDeadline) {
-        const arabic = Boolean(studyLessonId) || languageRef.current !== "en";
+        const arabic = (Boolean(studyLessonId) || languageRef.current !== "en") && currentLearnerLanguage() !== "en";
         setConnectionPhase("ended");
         setError("");
         if (exhausted) {
@@ -2093,6 +2098,9 @@ export function RitaRealtimeV3({
           // A free conversation answers in the language the learner speaks; the choice is for
           // lessons and books.
           language: freeTalkCall ? "automatic" : languageRef.current,
+          // The learner's own language («لغتك»): Uzywa explains and translates in it, and a
+          // free conversation's boards pair the language learned with it (lib/learner-language).
+          learnerLanguage: currentLearnerLanguage(),
           dialect,
           mode: studyLessonId ? "study_lesson" : lessonId ? "guided_lesson" : mode,
           ...(studyLessonId ? { studyLessonId } : {}),
@@ -2376,8 +2384,8 @@ export function RitaRealtimeV3({
       <input
         value={draft}
         onChange={(event) => setDraft(event.target.value)}
-        placeholder="اكتب ليوزيوا…"
-        aria-label="اكتب ليوزيوا"
+        placeholder={lt("اكتب ليوزيوا…", "Write to Uzywa…")}
+        aria-label={lt("اكتب ليوزيوا", "Write to Uzywa")}
         dir="auto"
         className="uz-rc-input"
       />
@@ -2387,8 +2395,8 @@ export function RitaRealtimeV3({
         type="button"
         onClick={stopRita}
         className="uz-rc-icon"
-        aria-label="وقّف يوزيوا"
-        title="وقّف يوزيوا"
+        aria-label={lt("وقّف يوزيوا", "Stop Uzywa")}
+        title={lt("وقّف يوزيوا", "Stop Uzywa")}
       >
         <Square size={12} fill="currentColor" aria-hidden="true" />
       </button>
@@ -2398,8 +2406,8 @@ export function RitaRealtimeV3({
         type="button"
         onClick={() => void finishConversation()}
         className="uz-rc-icon is-end"
-        aria-label="إنهاء المكالمة"
-        title="إنهاء المكالمة"
+        aria-label={lt("إنهاء المكالمة", "End the call")}
+        title={lt("إنهاء المكالمة", "End the call")}
       >
         <PhoneOff size={16} aria-hidden="true" />
       </button>
@@ -2411,8 +2419,8 @@ export function RitaRealtimeV3({
         disabled={!readyForSpeech}
         className="uz-rc-icon"
         aria-pressed={muted}
-        aria-label={muted ? "شغّل المايك" : "سكّر المايك"}
-        title={muted ? "شغّل المايك" : "سكّر المايك"}
+        aria-label={muted ? lt("شغّل المايك", "Turn the mic on") : lt("سكّر المايك", "Turn the mic off")}
+        title={muted ? lt("شغّل المايك", "Turn the mic on") : lt("سكّر المايك", "Turn the mic off")}
       >
         {muted ? (
           <MicOff size={17} aria-hidden="true" />
@@ -2426,8 +2434,8 @@ export function RitaRealtimeV3({
         type="submit"
         disabled={!readyForSpeech || !draft.trim()}
         className="uz-rc-send"
-        aria-label="إرسال"
-        title="إرسال"
+        aria-label={lt("إرسال", "Send")}
+        title={lt("إرسال", "Send")}
       >
         <ArrowUp size={18} strokeWidth={2.4} aria-hidden="true" />
       </button>
@@ -2468,15 +2476,19 @@ export function RitaRealtimeV3({
             <div className="uz-rc-chat">
               {active && soundBlocked && (
                 <button type="button" onClick={enableSound} className="uz-rc-chip">
-                  اكبس لتشغيل الصوت
+                  {lt("اكبس لتشغيل الصوت", "Tap to turn the sound on")}
                 </button>
               )}
               {/* Uzywa opens the call with her welcome. Only if it has not come after a few
                   seconds does the empty page invite the first line (the line fades in late). */}
               {freeTalk && turns.length === 0 && !caption && callOpen && (
                 <div className="ft-empty is-late">
-                  <p className="ft-empty-title">يوزيوا بتستنّاك تحكي.</p>
-                  <p className="ft-empty-text">احكي أول جملة بصوتك، أو اكتبها تحت.</p>
+                  <p className="ft-empty-title">
+                    {lt("يوزيوا بتستنّاك تحكي.", "Uzywa is waiting for you to speak.")}
+                  </p>
+                  <p className="ft-empty-text">
+                    {lt("احكي أول جملة بصوتك، أو اكتبها تحت.", "Say your first sentence, or type it below.")}
+                  </p>
                 </div>
               )}
               {shownTurns.map((message, index) =>
@@ -2503,6 +2515,7 @@ export function RitaRealtimeV3({
                             REQUEST_LINE.exec(message.text)?.[2] ?? message.text,
                             learningCode,
                             markWaiting === message.id,
+                            currentLearnerLanguage(),
                           )
                         : null
                     }
@@ -2525,7 +2538,7 @@ export function RitaRealtimeV3({
                       <UzyraMark />
                     </span>
                     <div className="ft-reply-body">
-                      <span className="sr-only">يوزيوا: </span>
+                      <span className="sr-only">{lt("يوزيوا: ", "Uzywa: ")}</span>
                       {requestLabel(turns[index - 1]) && (
                         <span className="ft-reply-tag">{requestLabel(turns[index - 1])}</span>
                       )}
@@ -2600,9 +2613,12 @@ export function RitaRealtimeV3({
             words={
               study
                 ? {
-                    kicker: "درس مع يوزيوا",
-                    headline: study.lessonTitle || "الدرس قدّامك",
-                    lead: "اسأل يوزيوا عن أي إشي بالدرس، أو حدّد جزء من الملف واكبس على الدائرة.",
+                    kicker: lt("درس مع يوزيوا", "A lesson with Uzywa"),
+                    headline: study.lessonTitle || lt("الدرس قدّامك", "Your lesson is here"),
+                    lead: lt(
+                      "اسأل يوزيوا عن أي إشي بالدرس، أو حدّد جزء من الملف واكبس على الدائرة.",
+                      "Ask Uzywa about anything in the lesson, or select part of it and tap the circle.",
+                    ),
                   }
                 : undefined
             }
@@ -2639,7 +2655,11 @@ export function RitaRealtimeV3({
             starting || active ? (
               // The circle has filled: a thin ring turns while the call connects (in a free
               // conversation, until Uzywa can hear).
-              <div className="uz-rc-connecting" role="status" aria-label="جاري الاتصال">
+              <div
+                className="uz-rc-connecting"
+                role="status"
+                aria-label={lt("جاري الاتصال", "Connecting")}
+              >
                 <span className="uz-rc-spinner" aria-hidden="true" />
               </div>
             ) : (
@@ -2664,7 +2684,7 @@ export function RitaRealtimeV3({
                   }}
                 >
                   <Phone size={17} aria-hidden="true" />
-                  اتصل بيوزيوا
+                  {lt("اتصل بيوزيوا", "Call Uzywa")}
                 </button>
               ) : (
               <HoldToStart
@@ -2678,7 +2698,9 @@ export function RitaRealtimeV3({
                 disabled={historyLoading}
                 rings
                 label={
-                  connectionPhase === "failed" ? "اضغط مطوّلاً لتعيد الاتصال" : "اضغط مطوّلاً لتبدأ"
+                  connectionPhase === "failed"
+                    ? lt("اضغط مطوّلاً لتعيد الاتصال", "Press and hold to reconnect")
+                    : lt("اضغط مطوّلاً لتبدأ", "Press and hold to start")
                 }
               />
               )
@@ -2689,9 +2711,9 @@ export function RitaRealtimeV3({
             <form onSubmit={sendText} className="uz-rc-bar ft-bar uz-rc-rise">
               {saveState === "failed" && (
                 <p className="ft-save-failed" role="alert">
-                  ما انحفظت آخر رسالة.
+                  {lt("ما انحفظت آخر رسالة.", "The last message wasn't saved.")}
                   <button type="button" onClick={() => void retryFailedWrites()}>
-                    أعد المحاولة
+                    {lt("أعد المحاولة", "Try again")}
                   </button>
                 </p>
               )}
@@ -2705,7 +2727,7 @@ export function RitaRealtimeV3({
                   {sendButton}
                 </div>
               </div>
-              <div className="ft-island" role="group" aria-label="أدوات المكالمة">
+              <div className="ft-island" role="group" aria-label={lt("أدوات المكالمة", "Call tools")}>
                 {micButton}
                 {stopButton}
                 {freeTalk && boardSide === "sheet" && (
@@ -2714,8 +2736,8 @@ export function RitaRealtimeV3({
                     onClick={() => setBoardOpen(true)}
                     className="uz-rc-icon ft-island-board"
                     data-new={writingBoard ? "" : undefined}
-                    aria-label="افتح اللوح"
-                    title="اللوح"
+                    aria-label={lt("افتح اللوح", "Open the board")}
+                    title={lt("اللوح", "Board")}
                   >
                     <PenLine size={16} aria-hidden="true" />
                   </button>
@@ -2736,7 +2758,7 @@ export function RitaRealtimeV3({
                   ? "thinking"
                   : "idle"
             }
-            label={active ? "يوزيوا معك" : "يوزيوا"}
+            label={active ? lt("يوزيوا معك", "Uzywa is with you") : lt("يوزيوا", "Uzywa")}
           />
         </FlyingCube>
 
@@ -2759,8 +2781,17 @@ export function RitaRealtimeV3({
                 messageId={message.id}
                 sentence={message.text}
                 mark={message.grammar ?? null}
-                say={shownMark(null, line, learningCode, false) === "say"}
-                explanation={!learningCode || learningCode === "en" || explanation.value === "en" ? "en" : "ar"}
+                say={
+                  shownMark(null, line, learningCode, false, currentLearnerLanguage()) === "say"
+                }
+                explanation={
+                  !learningCode ||
+                  learningCode === "en" ||
+                  explanation.value === "en" ||
+                  currentLearnerLanguage() === "en"
+                    ? "en"
+                    : "ar"
+                }
                 learning={learningCode ?? "en"}
                 onClose={() => setCoachFor(null)}
                 onVerdict={(mark) => saveMark(message.id, mark)}
@@ -2793,7 +2824,7 @@ export function RitaRealtimeV3({
         )}
         <VoiceTimeOver
           open={timeOver}
-          arabic={Boolean(studyLessonId) || languageRef.current !== "en"}
+          arabic={(Boolean(studyLessonId) || languageRef.current !== "en") && currentLearnerLanguage() !== "en"}
           onPlans={() => setTimeOver(false)}
           onDone={() => {
             setTimeOver(false);
@@ -2826,14 +2857,20 @@ export function RitaRealtimeV3({
           emithPack && (emithBoardsOff || groqRequestLevel(emithStatus) === "out") ? (
             <div className="ft-board-topup" role="status">
               <p>
-                <b>خلصت طلبات Emith تبعتك</b>
+                <b>{lt("خلصت طلبات Emith تبعتك", "Your Emith requests have run out")}</b>
                 {emithBoardsOff
-                  ? "المكالمة مكمّلة، بس بدون ألواح جديدة لهالمكالمة. كل لوح بـ5 طلبات."
-                  : "المكالمة بتشتغل عادي، بس بدون ألواح جديدة. كل لوح بـ5 طلبات."}
+                  ? lt(
+                      "المكالمة مكمّلة، بس بدون ألواح جديدة لهالمكالمة. كل لوح بـ5 طلبات.",
+                      "The call goes on, but with no new boards in this call. Each board takes 5 requests.",
+                    )
+                  : lt(
+                      "المكالمة بتشتغل عادي، بس بدون ألواح جديدة. كل لوح بـ5 طلبات.",
+                      "The call works as usual, but with no new boards. Each board takes 5 requests.",
+                    )}
               </p>
               {/* A new tab: the call goes on here. */}
               <a href={`/checkout?pack=${emithPack.slug}`} target="_blank" rel="noopener">
-                اشحن طلبات Emith
+                {lt("اشحن طلبات Emith", "Top up Emith requests")}
               </a>
             </div>
           ) : null
@@ -2844,7 +2881,7 @@ export function RitaRealtimeV3({
               <i aria-hidden="true" />
               {stateWord}
               <button type="button" onClick={() => setBoardOpen(false)}>
-                رجوع للمحادثة
+                {lt("رجوع للمحادثة", "Back to the chat")}
               </button>
             </div>
           ) : null
@@ -2866,10 +2903,10 @@ export function RitaRealtimeV3({
           style={{ ["--ft-board-width" as string]: `${boardShare}%` }}
         >
           <div className="ft-chat-side">
-            <div className="uz-rc-top" dir="rtl">
+            <div className="uz-rc-top" dir={lt("rtl", "ltr")}>
               <Link to="/rita-conversations" className="uz-rc-back">
                 <ArrowLeft size={16} aria-hidden="true" />
-                محادثاتي
+                {lt("محادثاتي", "My conversations")}
               </Link>
               <LearnerViewChip />
             </div>
@@ -2881,7 +2918,7 @@ export function RitaRealtimeV3({
                 className="ft-board-divider"
                 role="separator"
                 aria-orientation="vertical"
-                aria-label="غيّر عرض اللوح"
+                aria-label={lt("غيّر عرض اللوح", "Resize the board")}
                 aria-valuemin={BOARD_SHARE_MIN}
                 aria-valuemax={BOARD_SHARE_MAX}
                 aria-valuenow={boardShare}
@@ -2897,7 +2934,7 @@ export function RitaRealtimeV3({
               >
                 <span aria-hidden="true" />
               </div>
-              <aside className="ft-board-side" aria-label="اللوح">
+              <aside className="ft-board-side" aria-label={lt("اللوح", "Board")}>
                 {board}
               </aside>
             </>
@@ -2906,7 +2943,12 @@ export function RitaRealtimeV3({
         {boardSide === "sheet" && boardOpen && (
           <>
             <div className="ft-board-scrim" onClick={() => setBoardOpen(false)} />
-            <section className="ft-board-drawer" role="dialog" aria-modal="true" aria-label="اللوح">
+            <section
+              className="ft-board-drawer"
+              role="dialog"
+              aria-modal="true"
+              aria-label={lt("اللوح", "Board")}
+            >
               <span className="ft-board-grip" aria-hidden="true" />
               {board}
             </section>
@@ -3206,7 +3248,7 @@ export function RitaRealtimeV3({
 
       <VoiceTimeOver
         open={timeOver}
-        arabic={Boolean(studyLessonId) || languageRef.current !== "en"}
+        arabic={(Boolean(studyLessonId) || languageRef.current !== "en") && currentLearnerLanguage() !== "en"}
         onPlans={() => setTimeOver(false)}
         onDone={() => setTimeOver(false)}
       />

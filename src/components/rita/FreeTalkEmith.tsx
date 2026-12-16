@@ -16,15 +16,17 @@ import { snapToEdge, type OrbPosition } from "@/components/rita-study/orb-positi
 import { RadialMenu, type RadialHandle } from "@/components/rita-study/RadialMenu";
 import {
   actionItem,
-  KIND_LABEL,
-  LANGUAGE_NAMES,
+  explainsInLine,
+  kindLabel,
   languageFromId,
   languageItems,
   RING_ACTIONS,
   WHEEL_COLORS,
-  WHEEL_REASONS,
+  wheelLearner,
+  wheelReason,
   type RadialItem,
 } from "@/components/rita-study/radial-items";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { readReplySelection } from "@/components/rita-study/reply-selection";
 import type { PageSelection } from "@/components/rita-study/selection";
 import { StudyPracticeBody, type PracticeView } from "@/components/rita-study/StudyPracticePanel";
@@ -32,7 +34,13 @@ import { attachTechSelect, drawSelectionFx } from "@/components/rita-study/tech-
 import { installSoundUnlock, setSoundOn, soundOn } from "@/components/rita-study/tech-sound";
 import { useEmithServerFn } from "@/hooks/useEmithServerFn";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
-import { circleLine, VOICE_SLICES, type FreeBoard, type VoiceSlice } from "@/lib/free-talk-board";
+import {
+  circleLine,
+  VOICE_SLICES,
+  voiceSliceLabel,
+  type FreeBoard,
+  type VoiceSlice,
+} from "@/lib/free-talk-board";
 import { boardMakeCards, boardMakeMcq } from "@/lib/free-talk-board.functions";
 import {
   boardSource,
@@ -116,7 +124,10 @@ function markChat(range: Range | null): void {
 
 /** The chat selection inside `root`: its line, whose it is and the line before; or a problem. */
 function readChat(root: HTMLElement): ChatPick | { problem: string } | null {
-  const read = readReplySelection(root, { scope: CHAT_LINE, problem: "حدّد من رسالة وحدة." });
+  const read = readReplySelection(root, {
+    scope: CHAT_LINE,
+    problem: tl("حدّد من رسالة وحدة.", "Select from one message."),
+  });
   if (!read || "problem" in read) return read;
   const start = read.range.startContainer;
   const element = (start instanceof Element ? start : start.parentElement)?.closest(CHAT_LINE);
@@ -136,8 +147,15 @@ function readChat(root: HTMLElement): ChatPick | { problem: string } | null {
   };
 }
 
-const VOICE_REASON = "ابدأ المكالمة، ويوزيوا بتجاوبك بالصوت";
-const BUSY_REASON = "استنّى لحد ما يخلص تجهيز التدريب الحالي";
+/** A line in the learner's own language (Settings, «لغتك»): Arabic, or English. */
+function tl(ar: string, en: string): string {
+  return wheelLearner() === "en" ? en : ar;
+}
+
+const voiceReason = () =>
+  tl("ابدأ المكالمة، ويوزيوا بتجاوبك بالصوت", "Start the call and Uzywa answers you aloud");
+const busyReason = () =>
+  tl("استنّى لحد ما يخلص تجهيز التدريب الحالي", "Wait until the current practice is ready");
 
 /**
  * The circle's wheel: the lessons' eight places and colours. The lessons' whiteboard place (on top)
@@ -154,11 +172,16 @@ function emithRing(options: {
     if (action === "explain")
       return {
         id: "try_aloud",
-        label: VOICE_SLICES.try_aloud,
+        label: voiceSliceLabel("try_aloud", wheelLearner()),
         Icon: Mic,
         color: WHEEL_COLORS.explain,
         disabled: !live || !usable,
-        disabledReason: live ? "حدّد كلمة أو جملة من المحادثة أو من اللوح" : VOICE_REASON,
+        disabledReason: live
+          ? tl(
+              "حدّد كلمة أو جملة من المحادثة أو من اللوح",
+              "Select a word or sentence from the chat or the board",
+            )
+          : voiceReason(),
       };
     const voice = action in VOICE_SLICES;
     const practice = action === "make_cards" || action === "make_mcq";
@@ -168,10 +191,10 @@ function emithRing(options: {
       disabled: !fits || (voice && !live) || (practice && making),
       disabledReason:
         fits && voice && !live
-          ? VOICE_REASON
+          ? voiceReason()
           : fits && practice && making
-            ? BUSY_REASON
-            : (WHEEL_REASONS[action] ?? "حدّد كلمة أو جملة"),
+            ? busyReason()
+            : wheelReason(action),
     };
   });
 }
@@ -221,6 +244,8 @@ export function FreeTalkEmith({
   holdRef.current = menuOpen;
   const [ringMode, setRingMode] = useState<"main" | "language">("main");
   const explanation = useExplanationLanguage();
+  // Re-draws the wheel in English when the learner says they learn through English.
+  const learner = useLearnerLanguage();
   const [orb, setOrb] = useState<OrbPosition>(PLACES[place].spot);
   const [movingOrb, setMovingOrb] = useState(false);
   const [openedByKey, setOpenedByKey] = useState(false);
@@ -445,7 +470,9 @@ export function FreeTalkEmith({
 
   function again() {
     toast.message(
-      current?.where === "chat" ? "حدّد من المحادثة مرة ثانية." : "حدّد جزء من اللوح مرة ثانية.",
+      current?.where === "chat"
+        ? learner.t("حدّد من المحادثة مرة ثانية.", "Select from the chat again.")
+        : learner.t("حدّد جزء من اللوح مرة ثانية.", "Select part of the board again."),
     );
   }
 
@@ -458,7 +485,10 @@ export function FreeTalkEmith({
       source = {
         quote: made.quote,
         context: made.context,
-        title: current.where === "board" ? current.pick.board.title : "من المحادثة",
+        title:
+          current.where === "board"
+            ? current.pick.board.title
+            : learner.t("من المحادثة", "From the chat"),
         cards: {},
       };
     }
@@ -529,7 +559,7 @@ export function FreeTalkEmith({
             view && {
               ...view,
               status: "error",
-              message: "ما زبطت هالمرة. جرّب مرة ثانية.",
+              message: learner.t("ما زبطت هالمرة. جرّب مرة ثانية.", "That didn't work. Try again."),
               code: "failed",
             },
         );
@@ -555,7 +585,7 @@ export function FreeTalkEmith({
       const source = sourceFor(id === "try_aloud" ? "explain" : (id as StudyAction));
       if (!source) return again();
       setMenuOpen(false);
-      onAsk(circleLine(id as VoiceSlice, source.spoken, explanation.value));
+      onAsk(circleLine(id as VoiceSlice, source.spoken, explanation.value, learner.value));
       clearAll();
       return;
     }
@@ -574,11 +604,16 @@ export function FreeTalkEmith({
   const orbState: OrbState = making ? "busy" : current ? "armed" : "idle";
   const where =
     current?.where === "chat"
-      ? "من المحادثة"
+      ? learner.t("من المحادثة", "From the chat")
       : selected?.section
-        ? `القسم ${selected.section.replace(/^s/, "")}`
+        ? learner.t(
+            `القسم ${selected.section.replace(/^s/, "")}`,
+            `Section ${selected.section.replace(/^s/, "")}`,
+          )
         : "";
-  const windowTitle = practiceView ? practiceTitle(practiceView) : "التدريب";
+  const windowTitle = practiceView
+    ? practiceTitle(practiceView, learner.value)
+    : learner.t("التدريب", "Practice");
 
   return createPortal(
     <div ref={lane} className="ft-emith-lane" data-place={place} dir="rtl">
@@ -589,7 +624,7 @@ export function FreeTalkEmith({
           origin={win.at}
           shown={win.shown}
           revealSignal={win.reveal}
-          tabLabel="أظهر نافذة التدريب"
+          tabLabel={learner.t("أظهر نافذة التدريب", "Show the practice window")}
           onHidden={() => {
             setWin((open) => open && { ...open, shown: false });
             orbButton.current?.focus({ preventScroll: true });
@@ -638,7 +673,14 @@ export function FreeTalkEmith({
         onHoldEnd={(x, y, from) => radial.current?.release(x, y, from)}
         moving={movingOrb}
         onStopMoving={() => setMovingOrb(false)}
-        label={current ? "شو بدك نعمل بالتحديد؟" : "إيمث: حدّد كلام من المحادثة أو من اللوح"}
+        label={
+          current
+            ? learner.t("شو بدك نعمل بالتحديد؟", "What should we do with the selection?")
+            : learner.t(
+                "إيمث: حدّد كلام من المحادثة أو من اللوح",
+                "Emith: select words from the chat or the board",
+              )
+        }
       />
       <RadialMenu
         ref={radial}
@@ -648,21 +690,27 @@ export function FreeTalkEmith({
         orbKey={`${orb.x.toFixed(3)},${orb.y.toFixed(3)},${place}`}
         items={
           ringMode === "language"
-            ? languageItems(explanation.value)
+            ? languageItems(explanation.value, learner.value)
             : emithRing({ actions, live, making: Boolean(making) })
         }
         quote={selected?.shown ?? ""}
-        meta={[where, selected ? KIND_LABEL[selected.kind] : ""].filter(Boolean).join(" · ")}
+        meta={[where, selected ? kindLabel(selected.kind, learner.value) : ""]
+          .filter(Boolean)
+          .join(" · ")}
         hasSelection={Boolean(current) && ringMode === "main"}
         selectionHint={
           ringMode === "main"
-            ? selectionHint(selected?.kind ?? null, current?.where ?? "board")
+            ? selectionHint(selected?.kind ?? null, current?.where ?? "board", learner.value)
             : undefined
         }
         hint={
           ringMode === "language"
-            ? `يوزيوا بتشرح بـ: ${LANGUAGE_NAMES[explanation.value]}`
-            : problem || "حدّد كلمة أو جملة من المحادثة أو من اللوح، وبعدين اكبس على الدائرة."
+            ? explainsInLine(explanation.value, learner.value)
+            : problem ||
+              learner.t(
+                "حدّد كلمة أو جملة من المحادثة أو من اللوح، وبعدين اكبس على الدائرة.",
+                "Select a word or sentence from the chat or the board, then tap the circle.",
+              )
         }
         canReport={false}
         onLanguage={ringMode === "main" ? () => setRingMode("language") : undefined}
@@ -686,7 +734,10 @@ export function FreeTalkEmith({
       />
       {movingOrb && (
         <p role="status" className="ft-board-moving">
-          حرّك الدائرة بالأسهم، وEnter أو Esc لما تخلص.
+          {learner.t(
+            "حرّك الدائرة بالأسهم، وEnter أو Esc لما تخلص.",
+            "Move the circle with the arrow keys, then Enter or Esc when you're done.",
+          )}
         </p>
       )}
       {phrase && (

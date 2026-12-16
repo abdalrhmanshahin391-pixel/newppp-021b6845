@@ -22,6 +22,20 @@ import {
 import { ACTION_INFO, type SelectionKind, type StudyAction } from "@/lib/study/study-actions";
 import type { ExplanationLanguage } from "@/lib/explanation-language";
 import { MAX_PHRASE_CHARS } from "@/lib/rita-phrase";
+import { readLearnerLanguage, type LearnerLanguage } from "@/lib/learner-language";
+
+/**
+ * The learner's own language right now (Settings, «لغتك»): an English speaker sees the wheel in
+ * English. Read when an item is built, so a change applies at the next open; outside a browser
+ * (the node tests) it is Arabic.
+ */
+export function wheelLearner(): LearnerLanguage {
+  try {
+    return readLearnerLanguage(typeof localStorage === "undefined" ? null : localStorage);
+  } catch {
+    return "ar";
+  }
+}
 
 export type RadialItem = {
   id: string;
@@ -74,6 +88,25 @@ const SHORT: Partial<Record<StudyAction, string>> = {
   summarize_section: "لخّص القسم",
   gist: "فهّمني",
   each_word: "كلمة كلمة",
+};
+
+/** The same short names for a learner who learns through English. */
+const SHORT_EN: Partial<Record<StudyAction, string>> = {
+  explain: "Explain",
+  explain_reply: "Explain simply",
+  simplify: "Simple example",
+  meaning: "Meaning & sound",
+  explain_back: "I'll explain",
+  compare_arabic: "In English",
+  word_by_word: "Break it down",
+  why_form: "Why this form?",
+  common_mistake: "Common mistake",
+  make_cards: "Flashcards",
+  make_mcq: "Practice",
+  summarize_section: "Sum up section",
+  gist: "Explain it",
+  each_word: "Word by word",
+  report: "Report",
 };
 
 /**
@@ -137,10 +170,32 @@ export const WHEEL_REASONS: Partial<Record<StudyAction, string>> = {
   summarize_section: "حدّد أي جزء من القسم عشان نلخّصه",
 };
 
-export function actionItem(action: StudyAction): RadialItem {
+/** The same reasons for a learner who learns through English. */
+export const WHEEL_REASONS_EN: Partial<Record<StudyAction, string>> = {
+  meaning: "Select a word or a short phrase in German",
+  word_by_word: "Select a sentence or phrase to see how it is built",
+  why_form: "Select a word or a short form inside the sentence",
+  compare_arabic: "Select a phrase or sentence to compare it with English",
+  common_mistake: "Select a rule or sentence to see a mistake people make with it",
+  make_cards: "Select a part to make the cards",
+  make_mcq: "Select a part to make the practice",
+  gist: "Select a word, sentence or rule from the lesson",
+  each_word: "Select a German sentence or phrase to translate each word",
+  summarize_section: "Select any part of the section to sum it up",
+};
+
+/** Why a slice is dimmed, in the learner's own language. */
+export function wheelReason(action: StudyAction, learner: LearnerLanguage = wheelLearner()): string {
+  return learner === "en"
+    ? (WHEEL_REASONS_EN[action] ?? "Select a word or sentence")
+    : (WHEEL_REASONS[action] ?? "حدّد كلمة أو جملة");
+}
+
+export function actionItem(action: StudyAction, learner: LearnerLanguage = wheelLearner()): RadialItem {
+  const short = learner === "en" ? (SHORT_EN[action] ?? SHORT[action]) : SHORT[action];
   return {
     id: action,
-    label: SHORT[action] ?? ACTION_INFO[action].label,
+    label: short ?? ACTION_INFO[action].label,
     Icon: ICONS[action],
     color: WHEEL_COLORS[action],
   };
@@ -158,19 +213,45 @@ export const KIND_LABEL: Record<SelectionKind, string> = {
   non_text: "",
 };
 
+export const KIND_LABEL_EN: Record<SelectionKind, string> = {
+  word: "word",
+  phrase: "phrase",
+  sentence: "sentence",
+  rule: "rule",
+  table_cells: "table cells",
+  multi_block: "several parts",
+  arabic_only: "explanation",
+  too_long: "large selection",
+  non_text: "",
+};
+
+/** What was selected, in the learner's own language. */
+export function kindLabel(kind: SelectionKind, learner: LearnerLanguage = wheelLearner()): string {
+  return learner === "en" ? KIND_LABEL_EN[kind] : KIND_LABEL[kind];
+}
+
 /** Why the flashcards slice is dimmed for a rule or an explanation: say what to do instead. */
 export const RULE_NO_CARDS = "القواعد ما بتنعمل بطاقات. جرّب «تمارين»، أو حدّد جملة مثال لحالها";
+export const RULE_NO_CARDS_EN =
+  "Rules can't become flashcards. Try Practice, or select one example sentence on its own";
+
+export function ruleNoCards(learner: LearnerLanguage = wheelLearner()): string {
+  return learner === "en" ? RULE_NO_CARDS_EN : RULE_NO_CARDS;
+}
 
 /** The lessons' eight slices; a slice that does not suit the selection stays, dimmed. */
-export function ringItems(options: { actions: StudyAction[]; kind?: SelectionKind }): RadialItem[] {
+export function ringItems(options: {
+  actions: StudyAction[];
+  kind?: SelectionKind;
+  learner?: LearnerLanguage;
+}): RadialItem[] {
+  const learner = options.learner ?? wheelLearner();
   const ruleLike = options.kind === "rule" || options.kind === "arabic_only";
   return LESSON_RING_ACTIONS.map((action) => ({
-    ...actionItem(action),
+    ...actionItem(action, learner),
     disabled: !options.actions.includes(action),
     disabledReason:
-      action === "make_cards" && ruleLike
-        ? RULE_NO_CARDS
-        : (WHEEL_REASONS[action] ?? "حدّد كلمة أو جملة"),
+      action === "make_cards" && ruleLike ? ruleNoCards(learner) : wheelReason(action, learner),
   }));
 }
 
@@ -189,18 +270,23 @@ export function replyActions(exact: string): StudyAction[] {
  * her answers too (a word-by-word table becomes flashcards or questions); only the section's
  * summary stays with the guide, and a slice that needs German words dims without them.
  */
-export function replyRingItems(exact = ""): RadialItem[] {
+export function replyRingItems(
+  exact = "",
+  learner: LearnerLanguage = wheelLearner(),
+): RadialItem[] {
   const actions = replyActions(exact);
   return LESSON_RING_ACTIONS.map((action) =>
     action === "explain"
-      ? { ...actionItem("explain_reply"), tone: "reply" as const }
+      ? { ...actionItem("explain_reply", learner), tone: "reply" as const }
       : {
-          ...actionItem(action),
+          ...actionItem(action, learner),
           disabled: !actions.includes(action),
           disabledReason:
             action === "summarize_section"
-              ? "لتلخيص القسم حدّد أي جزء من الدرس نفسه"
-              : (WHEEL_REASONS[action] ?? "حدّد كلمة أو جملة"),
+              ? learner === "en"
+                ? "To sum up the section, select any part of the lesson itself"
+                : "لتلخيص القسم حدّد أي جزء من الدرس نفسه"
+              : wheelReason(action, learner),
         },
   );
 }
@@ -211,20 +297,56 @@ export const LANGUAGE_NAMES: Record<ExplanationLanguage, string> = {
   automatic: "حسب كلامي",
 };
 
+export const LANGUAGE_NAMES_EN: Record<ExplanationLanguage, string> = {
+  ar: "Arabic",
+  en: "English",
+  automatic: "As I speak",
+};
+
 const LANGUAGE_ORDER: ExplanationLanguage[] = ["ar", "en", "automatic"];
 
-/** The ring while choosing the language: the three choices (the current one ticked) and back. */
-export function languageItems(current: ExplanationLanguage): RadialItem[] {
+/** An explanation language's name, in the learner's own language. */
+export function languageName(
+  value: ExplanationLanguage,
+  learner: LearnerLanguage = wheelLearner(),
+): string {
+  return (learner === "en" ? LANGUAGE_NAMES_EN : LANGUAGE_NAMES)[value];
+}
+
+/** The wheel's hint while choosing: «يوزيوا بتشرح بـ: …» / "Uzywa explains in: …". */
+export function explainsInLine(
+  value: ExplanationLanguage,
+  learner: LearnerLanguage = wheelLearner(),
+): string {
+  return learner === "en"
+    ? `Uzywa explains in: ${languageName(value, learner)}`
+    : `يوزيوا بتشرح بـ: ${languageName(value, learner)}`;
+}
+
+/**
+ * The ring while choosing the language: the choices (the current one ticked) and back. A learner
+ * who learns through English is not offered Arabic explanations.
+ */
+export function languageItems(
+  current: ExplanationLanguage,
+  learner: LearnerLanguage = wheelLearner(),
+): RadialItem[] {
+  const order = learner === "en" ? LANGUAGE_ORDER.filter((value) => value !== "ar") : LANGUAGE_ORDER;
   return [
-    ...LANGUAGE_ORDER.map((value) => ({
+    ...order.map((value) => ({
       id: `lang:${value}`,
-      label: LANGUAGE_NAMES[value],
+      label: languageName(value, learner),
       Icon: value === "automatic" ? Mic : Languages,
       glyph: value === "ar" ? "ع" : value === "en" ? "EN" : undefined,
       checked: value === current,
       color: "110 168 255",
     })),
-    { id: "lang:back", label: "رجوع", Icon: Undo2, color: "156 193 255" },
+    {
+      id: "lang:back",
+      label: learner === "en" ? "Back" : "رجوع",
+      Icon: Undo2,
+      color: "156 193 255",
+    },
   ];
 }
 

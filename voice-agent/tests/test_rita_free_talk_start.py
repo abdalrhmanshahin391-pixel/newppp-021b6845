@@ -28,8 +28,12 @@ def test_the_welcome_is_said_once_uzyra_can_listen_in_a_free_conversation_only()
     source = (ROOT / "bot.py").read_text(encoding="utf-8")
     greet = source[source.index("async def greet_learner"):source.index("install_ready_gate(")]
     assert "if not free_conversation:\n            return" in greet
-    assert 'tts.set_turn_language("ar")' in greet
-    assert "await say_line(free_talk_greeting(target, resumed=bool(saved_history)))" in greet
+    # Arabic, or English for a learner who learns through English (test_rita_learner_language.py).
+    assert 'tts.set_turn_language("en" if learner == "en" else "ar")' in greet
+    assert (
+        "await say_line(free_talk_greeting(target, resumed=bool(saved_history), learner=learner))"
+        in greet
+    )
 
 
 def test_a_grammar_rule_is_never_explained_in_the_chat():

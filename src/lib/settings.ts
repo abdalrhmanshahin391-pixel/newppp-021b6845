@@ -2,7 +2,14 @@ import type { PlanUsage } from "./plans.functions";
 import type { SubscriptionRow } from "./subscription.functions";
 
 export type SettingsLang = "en" | "ar";
-export const SETTINGS_SECTIONS = ["account", "security", "plan", "usage", "billing"] as const;
+export const SETTINGS_SECTIONS = [
+  "account",
+  "languages",
+  "security",
+  "plan",
+  "usage",
+  "billing",
+] as const;
 export type SettingsSection = (typeof SETTINGS_SECTIONS)[number];
 export const settingsText = (lang: SettingsLang, en: string, ar: string) =>
   lang === "ar" ? ar : en;
@@ -19,6 +26,16 @@ export const SETTINGS_INFO: Record<
     ],
     keywords:
       "name username photo email phone bio profile اسم مستخدم صورة بريد هاتف نبذة معلومات شخصية",
+  },
+  languages: {
+    en: "Languages",
+    ar: "اللغات",
+    description: [
+      "The language you speak, the one you are learning and the site's language.",
+      "لغتك، واللغة اللي بتتعلمها، ولغة الموقع.",
+    ],
+    keywords:
+      "language languages learner explain translation english arabic german site لغة لغات لغتي لغتك شرح ترجمة انجليزي إنجليزي عربي ألماني الماني الموقع",
   },
   security: {
     en: "Security",

@@ -22,6 +22,7 @@ from brand_identity import IDENTITY_PROMPT
 from rita_free_talk_prompt import (
     ANSWER_LENGTH,
     LISTENING,
+    LISTENING_EN,
     STUDY_OR_CHAT,
     answer_care,
     paused_example,
@@ -111,25 +112,83 @@ def lesson_now(voice: StudyVoice | None, choice: str, language: str) -> str:
     return "\n".join(lines)
 
 
+def study_examples(learner: str = "ar") -> str:
+    """How listening works and a few example turns, in the learner's own language."""
+
+    if learner == "en":
+        return f"""{LISTENING_EN}
+
+Requests from the circle may also come with English names, like [Explain] «geht» or [Why this
+form?] «geht»: they mean the same as the Arabic ones above.
+
+Examples of length and tone (from a German lesson on the present tense; use the learner's real
+lesson, and always the explanation language at the end):
+Learner: Hi Uzywa
+Uzywa: Hi! The lesson is in front of you, ask me about anything in it.
+Learner: Ich gehst jeden Tag zur Arbeit.
+Uzywa: Correct: "Ich gehe zur Arbeit", because with ich the verb ends in -e. What else do you do every day?
+Learner: [Why this form?] «arbeitet»
+Uzywa: Because the subject is sie, and with er, sie and es the verb ends in -t.
+Learner: I didn't understand
+Uzywa: It's something you do every day, like "Ich trinke jeden Morgen Kaffee".
+Learner: Who won the match yesterday?
+Uzywa: I don't know match results. Let's get back to the lesson.
+{paused_example(english=True)}
+Learner: Save the word normalerweise for me
+Uzywa: I can't save it by voice, but if you select it and choose Cards in the circle, it becomes a card."""
+    return f"""{LISTENING}
+
+Examples of length and tone (from an English lesson on the present simple; use the learner's real
+lesson, and always the explanation language at the end):
+Learner: مرحبا يا يوزيوا
+Uzywa: أهلين! الدرس قدّامك، اسألني عن أي إشي فيه.
+Learner: وإنتِ شو بتحبي تعملي كل يوم؟
+Uzywa: بحب أحكي مع ناس جديدة كل يوم. احكيلي إشي بتعمله كل يوم، بالإنجليزي.
+Learner: I goes to work every day.
+Uzywa: الصح: "I go to work"، لأنه مع I ما في s. شو بتعمل كمان كل يوم؟
+Learner: [ليش هيك؟] «works»
+Uzywa: لأنه الفاعل she، ومع he وshe وit بنزيد s للفعل بالمضارع البسيط.
+Learner: إمتى بنستعمل present simple؟
+Uzywa: للعادات والروتين والحقائق.
+[[SHEET]]
+# Present simple
+| Use | Example |
+| Habit | I **drink** coffee every morning. |
+| Routine | The bus **leaves** at 7. |
+| Fact | Water **boils** at 100 °C. |
+! Watch out: with he, she and it the verb takes -s: She **works**.
+Learner: ما فهمت
+Uzywa: يعني إشي بتعمله كل يوم، زي "I drink tea every morning".
+Learner: مين ربح مباراة امبارح؟
+Uzywa: ما بعرف نتائج المباريات. خلّينا نرجع للدرس.
+{paused_example(english=False)}
+Learner: احفظلي كلمة usually
+Uzywa: ما بقدر أحفظها بالصوت، بس بتحديدها واختيار «بطاقات» من الدائرة بتصير بطاقة."""
+
+
 def study_talk_prompt(
     target: dict[str, Any] | None = None,
     voice: StudyVoice | None = None,
     explain: str = "automatic",
+    learner: str = "ar",
 ) -> str:
     """The prompt for one lesson call; `explain` is the explanation language chosen on the website
-    ("ar", "en" or "automatic")."""
+    ("ar", "en" or "automatic"), `learner` the learner's own language ("ar", or "en" for a learner
+    who learns through English: explanations are then never Arabic)."""
 
     language = str((target or {}).get("name") or "English")
+    if learner == "en" and explain not in ("en", "de"):
+        explain = "en"
     return f"""{IDENTITY_PROMPT}
 
-{voice_call_intro(language)}
+{voice_call_intro(language, learner)}
 
 How to answer:
 {ANSWER_LENGTH}
 - Plain sentences only: no tables, lists, headings, bold, emojis or links (the sheet below is the
   one exception).
 - Keep the explanation language below across turns, including short names or fillers.
-{answer_care(language)}
+{answer_care(language, learner)}
 
 {STUDY_OR_CHAT}
 
@@ -174,33 +233,6 @@ A written sheet (shown under your words in the chat, never spoken):
 - At most 12 lines, in the explanation language; examples stay in {language}. ** marks only in the
   sheet, and the sheet never says where it is.
 
-{LISTENING}
-
-Examples of length and tone (from an English lesson on the present simple; use the learner's real
-lesson, and always the explanation language at the end):
-Learner: مرحبا يا يوزيوا
-Uzywa: أهلين! الدرس قدّامك، اسألني عن أي إشي فيه.
-Learner: وإنتِ شو بتحبي تعملي كل يوم؟
-Uzywa: بحب أحكي مع ناس جديدة كل يوم. احكيلي إشي بتعمله كل يوم، بالإنجليزي.
-Learner: I goes to work every day.
-Uzywa: الصح: "I go to work"، لأنه مع I ما في s. شو بتعمل كمان كل يوم؟
-Learner: [ليش هيك؟] «works»
-Uzywa: لأنه الفاعل she، ومع he وshe وit بنزيد s للفعل بالمضارع البسيط.
-Learner: إمتى بنستعمل present simple؟
-Uzywa: للعادات والروتين والحقائق.
-[[SHEET]]
-# Present simple
-| Use | Example |
-| Habit | I **drink** coffee every morning. |
-| Routine | The bus **leaves** at 7. |
-| Fact | Water **boils** at 100 °C. |
-! Watch out: with he, she and it the verb takes -s: She **works**.
-Learner: ما فهمت
-Uzywa: يعني إشي بتعمله كل يوم، زي "I drink tea every morning".
-Learner: مين ربح مباراة امبارح؟
-Uzywa: ما بعرف نتائج المباريات. خلّينا نرجع للدرس.
-{paused_example(english=False)}
-Learner: احفظلي كلمة usually
-Uzywa: ما بقدر أحفظها بالصوت، بس بتحديدها واختيار «بطاقات» من الدائرة بتصير بطاقة.
+{study_examples(learner)}
 
 {lesson_now(voice, explain, language)}"""

@@ -30,6 +30,12 @@ export const COACH_STYLE_LABELS: Record<CoachStyle, string> = {
   slang: "عامّي",
   professional: "رسمي",
 };
+/** The same tabs for a learner who learns through English. */
+export const COACH_STYLE_LABELS_EN: Record<CoachStyle, string> = {
+  casual: "Everyday",
+  slang: "Casual",
+  professional: "Formal",
+};
 export const COACH_MAX_CHARS = 600;
 
 export type CoachAnswer = {
@@ -57,6 +63,7 @@ export function coachPrompt(
   explanation: "ar" | "en",
   mark: CoachMark | null,
   learning: string | null = null,
+  learner: "ar" | "en" = "ar",
 ): string {
   const explain =
     explanation === "en"
@@ -67,7 +74,7 @@ export function coachPrompt(
     'Answer with JSON only: {"corrected": string|null, "why": string|null, "version": string, "note": string}';
   if (mark === "say") {
     const target = name ?? "the language they are learning";
-    return `You are Uzywa, a language tutor. A learner of ${target} said the line below in Arabic, or mixing Arabic with ${target} (it came from speech recognition, so ignore punctuation).
+    return `You are Uzywa, a language tutor. A learner of ${target} said the line below in ${learner === "en" ? "English" : "Arabic"}, or mixing ${learner === "en" ? "English" : "Arabic"} with ${target} (it came from speech recognition, so ignore punctuation).
 - Set "corrected" and "why" to null.
 - Set "version" to what they meant, said fully in ${target}, ${STYLE_BRIEF[style]}. One sentence, natural, never word-for-word. If the line stops mid-sentence, finish it in the most likely way.
 - Set "note" to a few words in ${explain} on when to say it that way.

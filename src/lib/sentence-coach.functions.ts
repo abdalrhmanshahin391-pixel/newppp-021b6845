@@ -22,21 +22,32 @@ const Input = z.object({
   explanation: z.enum(["ar", "en"]),
   /** The language being learned ("en", "de"…); older pages do not send it. */
   learning: z.string().regex(LANGUAGE_CODE_PATTERN).nullable().optional(),
+  /** The learner's own language (Settings): "en" learns through English; older pages: Arabic. */
+  learner: z.enum(["ar", "en"]).optional(),
 });
 
 export type CoachResult = { ok: true; answer: CoachAnswer } | { ok: false; message: string };
 
 const LATE = "ما زبطت هلأ. جرّب مرة ثانية.";
+const LATE_EN = "That didn't work just now. Try again.";
 
 export const coachSentence = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => Input.parse(data))
   .handler(async ({ data, context }): Promise<CoachResult> => {
+    const en = data.learner === "en";
+    const late = en ? LATE_EN : LATE;
     if ((data.sentence.match(/\p{L}/gu)?.length ?? 0) < 2)
-      return { ok: false, message: "هاي الجملة قصيرة كتير." };
+      return { ok: false, message: en ? "That sentence is too short." : "هاي الجملة قصيرة كتير." };
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
-    if (!key) return { ok: false, message: "يوزيوا مش متاحة هلأ. جرّب كمان شوي." };
+    if (!key)
+      return {
+        ok: false,
+        message: en
+          ? "Uzywa isn't available right now. Try again in a bit."
+          : "يوزيوا مش متاحة هلأ. جرّب كمان شوي.",
+      };
     const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
     const taken = await takeGroqRequestFor(context, 1);
     if (!taken.ok) return { ok: false, message: taken.message };
@@ -58,6 +69,7 @@ export const coachSentence = createServerFn({ method: "POST" })
                 data.explanation,
                 data.mark,
                 data.learning ?? null,
+                data.learner ?? "ar",
               ),
             },
             { role: "user", content: `SENTENCE: ${data.sentence}` },
@@ -66,15 +78,20 @@ export const coachSentence = createServerFn({ method: "POST" })
         signal: AbortSignal.timeout(20_000),
       });
       if (response.status === 429)
-        return { ok: false, message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
-      if (!response.ok) return { ok: false, message: LATE };
+        return {
+          ok: false,
+          message: en
+            ? "Uzywa is a bit busy. Try again in a moment."
+            : "يوزيوا مشغولة شوي. جرّب كمان لحظات.",
+        };
+      if (!response.ok) return { ok: false, message: late };
       const json = await response.json();
       const answer = readCoachAnswer(
         String(json?.choices?.[0]?.message?.content ?? ""),
         data.learning ?? "en",
       );
-      return answer ? { ok: true, answer } : { ok: false, message: LATE };
+      return answer ? { ok: true, answer } : { ok: false, message: late };
     } catch {
-      return { ok: false, message: LATE };
+      return { ok: false, message: late };
     }
   });
