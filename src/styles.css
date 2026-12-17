@@ -9570,6 +9570,83 @@ html.rita-app,
   font-weight: 500;
   color: #c9d8ff;
 }
+/* Four big slices (the lessons' wheel): bigger names, so the tools that explain stand out. */
+.st-wheel[data-few] .st-wedge-in {
+  gap: 6px;
+  width: 104px;
+}
+.st-wheel[data-few] .st-wedge-icon {
+  height: 28px;
+}
+.st-wheel[data-few] .st-wedge-label {
+  font-size: 14px;
+  font-weight: 700;
+}
+/* The smaller tools under the wheel: a row of quiet pills in each tool's own colour. */
+.st-wheel-more {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  width: max-content;
+  max-width: min(360px, calc(100vw - 20px));
+  flex-wrap: wrap;
+  transform: translateX(-50%);
+}
+.st-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid rgb(var(--c) / 0.45);
+  border-radius: 999px;
+  background: rgb(10 19 48 / 0.92);
+  color: #e8efff;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  touch-action: manipulation;
+  transform: translateY(-6px);
+  transition:
+    opacity 200ms ease,
+    transform 260ms cubic-bezier(0.23, 1, 0.32, 1),
+    background-color 140ms ease;
+  transition-delay: calc(var(--i) * 22ms + 80ms), calc(var(--i) * 22ms + 80ms), 0ms;
+  -webkit-tap-highlight-color: transparent;
+}
+.st-more svg {
+  color: rgb(var(--c));
+}
+.st-rad.is-shown .st-more {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+.st-rad.is-shown .st-more[aria-disabled="true"] {
+  opacity: 0.45;
+}
+.st-more:active:not([aria-disabled="true"]) {
+  transform: scale(0.95);
+  background: rgb(var(--c) / 0.28);
+}
+.st-more:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .st-more:not([aria-disabled="true"]):hover {
+    background: rgb(var(--c) / 0.2);
+  }
+}
+.st-more[data-picked] svg {
+  animation: st-wedge-picked 320ms ease-out;
+}
 .st-wheel-dot {
   flex: none;
   width: 7px;
@@ -9590,6 +9667,10 @@ html.rita-app,
   }
   .st-wheel-orbit {
     animation: none;
+  }
+  .st-more,
+  .st-rad.is-shown .st-more {
+    transform: none;
   }
 }
 /* Reserve space before first paint; remember the real height on return visits

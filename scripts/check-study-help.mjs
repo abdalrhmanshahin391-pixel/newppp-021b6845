@@ -275,8 +275,8 @@ if (process.argv.includes("--check")) {
     const item = page.locator(`[data-service="${id}"]`);
     try {
       assert.match(await item.getAttribute("aria-label"), new RegExp(label));
-      const box = await item.locator(".st-wedge-in").boundingBox();
-      await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+      // Practice tools sit in the row of smaller buttons under the wheel (Dec 2026).
+      await item.click();
     } catch (error) {
       console.log({
         label,
@@ -291,6 +291,29 @@ if (process.argv.includes("--check")) {
     }
   }
   try {
+    // The wheel on a phone and an iPad (both ways round), for a look before merging. PRINT_PREVIEW=1
+    // prints small copies into the job log for readers who can't download artifacts.
+    for (const [name, width, height] of [
+      ["phone", 390, 844],
+      ["ipad", 834, 1194],
+      ["ipad-wide", 1194, 834],
+    ]) {
+      const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
+      await page.goto(origin + "/preview");
+      await page.frameLocator("iframe").locator("[data-seg]").first().waitFor();
+      await selectPhrase(page);
+      await menu(page);
+      await page.locator(".st-wheel-more .st-more").first().waitFor();
+      // The row of smaller tools stays on the screen.
+      const row = await page.locator(".st-wheel-more").boundingBox();
+      assert.ok(row && row.y + row.height <= height && row.x >= 0 && row.x + row.width <= width, name);
+      await page.screenshot({ path: resolve(out, `${engine}-wheel-${name}.png`) });
+      if (process.env.PRINT_PREVIEW && engine === "chromium") {
+        const jpg = await page.screenshot({ type: "jpeg", quality: 60 });
+        console.log(`PREVIEW wheel-${name} ${jpg.toString("base64")}`);
+      }
+      await page.close();
+    }
     for (const width of [390, 768, 1280]) {
       const page = await browser.newPage({
         viewport: { width, height: 900 },
@@ -315,15 +338,19 @@ if (process.argv.includes("--check")) {
           .locator("[data-service]")
           .evaluateAll((items) => items.map((item) => item.dataset.service)),
         [
+          "gist",
           "explain",
+          "each_word",
           "meaning",
           "make_cards",
           "make_mcq",
-          "gist",
-          "each_word",
           "summarize_section",
         ],
       );
+      // The four understanding tools are the big slices; practice and the summary are the row below.
+      assert.equal(await page.locator(".st-wheel [data-service]:not(.st-more)").count(), 4);
+      assert.equal(await page.locator(".st-wheel-more .st-more").count(), 3);
+      await page.screenshot({ path: resolve(out, `${engine}-${width}-wheel.png`) });
       // The existing explain wedge now opens the board. The quote survives the ring gesture.
       await page.evaluate(() => {
         window.qaHoldBoard = true;
@@ -664,7 +691,7 @@ if (process.argv.includes("--check")) {
     await failure.locator(".st-face-front b").waitFor();
     await failure.close();
     await writeFile(resolve(out, `${engine}-checks.json`), JSON.stringify(findings, null, 2));
-    console.log(`${engine}: eight wheel slices, cards, answers, reopen and retry passed`);
+    console.log(`${engine}: four big wheel slices, the smaller tools row, cards, answers, reopen and retry passed`);
   } finally {
     await browser.close();
     await new Promise((done) => server.close(done));
