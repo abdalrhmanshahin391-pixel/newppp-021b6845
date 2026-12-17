@@ -104,6 +104,10 @@ on:
       - "scripts/build-german-books-sql.*"
       - "scripts/german-books/**"
       - "supabase/german-books/**"
+      - "scripts/build-german-medical-books-sql.*"
+      - "scripts/german-medical-books/**"
+      - "supabase/german-medical-books/**"
+      - "drizzle/migrations/0042_books_german_medical.sql"
       - "scripts/test-books-db.sh"
       - "scripts/test-user-books-concurrency.sh"
       - "scripts/test-books-public-read-db.sh"
@@ -161,6 +165,7 @@ jobs:
           node --test src/lib/books-import.test.ts
           node --test src/lib/books-starter.test.ts
           node --test src/lib/books-german.test.ts
+          node --test src/lib/books-german-medical.test.ts
           node --test src/lib/starter-book-files.test.ts
           node --test src/lib/books-reader.test.ts
           node --test src/lib/book-highlights.test.ts
