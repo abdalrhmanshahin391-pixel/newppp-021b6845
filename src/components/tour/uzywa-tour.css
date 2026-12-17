@@ -895,6 +895,48 @@
   fill: #3c82f6;
 }
 
+.uzt-nowrap {
+  white-space: nowrap;
+}
+
+/* Short screens (a small phone, a phone on its side): smaller drawings and type. */
+@media (max-height: 720px) and (max-width: 899px) {
+  .uzt-cube-art {
+    width: min(52vw, 26vh, 300px);
+  }
+  .uzt-emith-art {
+    width: min(62vw, 27vh, 340px);
+  }
+  .uzt-road {
+    width: min(64vw, 24vh, 280px);
+  }
+  .uzt-tiles {
+    width: min(62vw, 24vh, 250px);
+    gap: 7px;
+  }
+  .uzt-cards {
+    width: min(70vw, 240px);
+  }
+  .uzt-book {
+    height: min(var(--h), 18vh);
+  }
+  .uzt-title {
+    margin: 6px 0 8px;
+    font-size: clamp(26px, 7vw, 34px);
+  }
+  .uzt-body {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .uzt-chips {
+    margin-top: 12px;
+  }
+  .uzt-chips li {
+    padding: 5px 11px;
+    font-size: 13px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .uzt,
   .uzt *,

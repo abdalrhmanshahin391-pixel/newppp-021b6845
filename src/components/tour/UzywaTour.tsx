@@ -83,7 +83,9 @@ function VoiceArt({ lang }: { lang: Lang }) {
         style={{ ["--d" as string]: "0.55s" }}
       >
         {ar ? "أكيد! وإذا بدك تحكيها أقصر: " : "Of course! Shorter: "}
-        <bdi dir="ltr">Water, please.</bdi>
+        <bdi dir="ltr" className="uzt-nowrap">
+          Water, please.
+        </bdi>
       </p>
       <div className="uzt-voice-foot" style={{ ["--d" as string]: "0.9s" }}>
         <span className="uzt-mini-cube">
@@ -236,7 +238,7 @@ function TilesArt() {
   const tiles = ["W", "O", "R", "K", "D", "", "S", "A", "Y"];
   const found = new Set([0, 1, 2, 4]);
   return (
-    <div className="uzt-tiles" aria-hidden="true">
+    <div className="uzt-tiles" dir="ltr" aria-hidden="true">
       {tiles.map((t, i) => (
         <span
           key={i}
