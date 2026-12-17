@@ -72,6 +72,8 @@ export const bookTranslatePage = createServerFn({ method: "POST" })
         body: JSON.stringify({
           model: "openai/gpt-oss-120b",
           temperature: 0.2,
+          // A page translation needs little thinking; thinking tokens are billed as output.
+          reasoning_effort: "low",
           max_completion_tokens: 6000,
           response_format: { type: "json_object" },
           messages: [

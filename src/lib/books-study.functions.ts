@@ -272,6 +272,8 @@ export const bookStudyText = createServerFn({ method: "POST" })
           model: "openai/gpt-oss-120b",
           temperature: data.action === "translate" ? 0.2 : 0.3,
           max_completion_tokens: data.action === "translate" ? 2400 : 900,
+          // A translation needs little thinking; thinking tokens are billed as output.
+          ...(data.action === "translate" ? { reasoning_effort: "low" } : {}),
           messages: [
             {
               role: "system",

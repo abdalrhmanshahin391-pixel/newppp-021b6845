@@ -49,6 +49,8 @@ export const Route = createFileRoute("/api/rita/extract")({
             body: JSON.stringify({
               model: "openai/gpt-oss-120b",
               temperature: 0,
+              // Copying a word out of the exchange needs little thinking (billed as output).
+              reasoning_effort: "low",
               max_completion_tokens: 1_200,
               response_format: { type: "json_object" },
               messages: [
