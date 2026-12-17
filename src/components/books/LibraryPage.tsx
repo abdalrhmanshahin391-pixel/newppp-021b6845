@@ -64,9 +64,9 @@ import { BookObject, CATEGORY_ICON, UzyraIcon } from "./BookObject";
 import { BookSheet } from "./BookSheet";
 import { MyBooksShelf } from "./mine/MyBooksShelf";
 import { PageHero } from "@/components/page-hero/PageHero";
-import { useDotField } from "@/components/page-hero/useDotField";
 import { useShown } from "@/components/home/procreate/ag-hooks";
 import "./library-look.css";
+import { LibraryCardSky, LibraryNight } from "./LibraryNight";
 
 const SEED_KEY = "bk-seed";
 
@@ -422,10 +422,12 @@ export function LibraryPage({
   const remove = t("Remove", "شيل");
 
   return (
-    <div className="lb min-h-screen bg-white text-[var(--pp-ink)]" ref={pageRef}>
+    <div className="lb lb-night min-h-screen text-[var(--lb-ink)]" ref={pageRef}>
       <SiteHeader />
       <div dir={ui === "ar" ? "rtl" : "ltr"}>
         <PageHero
+          className="ph-hero--night"
+          art={<LibraryNight />}
           kicker={t("Library", "المكتبة")}
           title={t("Read real books at your level.", "اقرأ كتب حقيقية بمستواك.")}
           lead={t(
@@ -433,6 +435,12 @@ export function LibraryPage({
             "كتب مختارة ومرتّبة حسب الموضوع والمستوى. افتح أي كتاب واقرأه على راحتك.",
           )}
         >
+          <p className="ln-epigraph">
+            {t(
+              "Every book is a lantern you carry into another world.",
+              "كل كتاب قنديل بتحمله معك لعالم ثاني.",
+            )}
+          </p>
           <form className="bk-search" role="search" onSubmit={submit}>
             <label className="bk-field">
               <Search size={18} aria-hidden="true" />
@@ -1109,11 +1117,8 @@ function Featured({
   const t = (en: string, ar: string) => (ui === "ar" ? ar : en);
   const hours = readingHours(book.pages);
   const Forward = ui === "ar" ? ArrowLeft : ArrowRight;
-  const field = useRef<HTMLCanvasElement>(null);
   const lift = useRef<HTMLDivElement>(null);
   const { ref, shown } = useShown<HTMLElement>(0.7);
-  // The home hero's field of marks, in white on the ink card.
-  useDotField(ref, field, "#ffffff");
   // The book leans toward the pointer (a mouse or a pen); touch leaves it still.
   const lean = (event: ReactPointerEvent<HTMLElement>) => {
     const box = lift.current;
@@ -1137,7 +1142,7 @@ function Featured({
       onPointerLeave={settle}
       aria-label={t("Book of the week", "كتاب الأسبوع")}
     >
-      <canvas ref={field} className="lb-feature-field" aria-hidden="true" />
+      <LibraryCardSky />
       <div className="lb-feature-stage">
         <span className="lb-feature-glow" aria-hidden="true" />
         <div className="lb-feature-lift" ref={lift}>
