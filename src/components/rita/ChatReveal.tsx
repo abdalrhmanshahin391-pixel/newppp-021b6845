@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { splitSheet } from "@/lib/rita-sheet";
-import { ChatText, type ChatReveal } from "./ChatText";
+import { ChatText, type ChatReveal, type RevealFrame } from "./ChatText";
 import {
   heardCursor,
   heardTokenCount,
@@ -10,7 +10,9 @@ import {
   revealLength,
   revealTokens,
   stepReveal,
+  stepSolid,
   visibleTokenCount,
+  VoiceClock,
   type RevealToken,
 } from "./chat-reveal";
 
@@ -18,8 +20,6 @@ import {
 const VOICE_WAIT_MS = 3000;
 /** The voice stopped saying where it is while it still plays: the writing goes on by itself. */
 const VOICE_QUIET_MS = 1000;
-/** Long enough for the last word's fade (chat-reveal.css) before the plain line takes over. */
-const FADE_TAIL_MS = 600;
 
 function prefersReducedMotion() {
   return (
@@ -40,75 +40,104 @@ function useReducedMotion() {
   return reduced;
 }
 
+type Pace = { rate: number; catchUpMs: number; settleMs: number; fadeMs: number };
+
 /**
- * The clock that writes a line (chat-reveal.ts): how many of its pieces show now, or undefined
- * once the line is simply shown (it was already there, it is finished, or it is written at once).
- * A line that mounts already complete never animates; one that mounts while it is still being
- * said starts empty. It only runs while the writing can move, so a waiting line costs nothing.
+ * The clock that writes a line (chat-reveal.ts): where its edge is and where its letters are
+ * full, moved every frame, or undefined once the line is simply shown (it was already there, it
+ * is finished, or it is written at once). A line that mounts already complete never animates;
+ * one that mounts while it is still being said starts empty. The edge and the full letters live
+ * in `frame` and are painted straight onto the words (ChatText's RevealedText), so the page does
+ * not redraw the whole line sixty times a second; React only hears when a new word starts.
+ * It runs while the writing can move (and while her voice plays), so a waiting line costs nothing.
  */
 function useTextReveal({
   tokens,
   live,
   instant,
-  target,
+  targetAt,
   running,
+  awake,
   pace,
+  wake,
 }: {
   tokens: RevealToken[];
   live: boolean;
   instant: boolean;
-  target: number | null;
+  /** Where the writing may go at this moment; null when nothing says (then it moves at `rate`). */
+  targetAt: (now: number) => number | null;
   running: boolean;
-  pace: { rate: number; catchUpMs: number; settleMs: number };
+  /** Keep the clock going even when nothing moved this frame (her voice is playing). */
+  awake: boolean;
+  pace: Pace;
+  /** Changes when a new word is heard, so a resting clock starts again. */
+  wake: unknown;
 }): ChatReveal | undefined {
   const total = revealLength(tokens);
   const done = !live || instant;
-  const cursor = useRef<number | null>(null);
-  if (cursor.current === null) cursor.current = done ? total : 0;
+  const frame = useRef<RevealFrame | null>(null);
+  if (frame.current === null) {
+    const start = done ? total : 0;
+    frame.current = { cursor: start, solid: start, painters: new Set() };
+  }
   const [writing, setWriting] = useState(!done);
   // A finished line that is being said again (the learner went on after a pause): the words
   // already there stay, the new ones are written. Set during render so they never flash in whole.
   if (!done && !writing) setWriting(true);
-  const [visible, setVisible] = useState(() => visibleTokenCount(tokens, cursor.current ?? 0));
-  // Pieces already there when the line first showed do not fade in.
-  const [animateFrom] = useState(() => visibleTokenCount(tokens, cursor.current ?? 0));
-  const latest = useRef({ tokens, total, target, running, done, pace });
-  latest.current = { tokens, total, target, running, done, pace };
+  const [visible, setVisible] = useState(() =>
+    visibleTokenCount(tokens, frame.current?.cursor ?? 0),
+  );
+  // Pieces already there when the line first showed are not drawn in again.
+  const [animateFrom] = useState(() => visibleTokenCount(tokens, frame.current?.cursor ?? 0));
+  const latest = useRef({ tokens, total, targetAt, running, awake, done, pace });
+  latest.current = { tokens, total, targetAt, running, awake, done, pace };
 
   useEffect(() => {
     if (!writing) return;
-    let frame = 0;
-    let finish: ReturnType<typeof setTimeout> | undefined;
+    const state = frame.current!;
+    let raf = 0;
     let last = -1;
     const tick = (now: number) => {
       const input = latest.current;
-      const before = cursor.current ?? 0;
-      const first = last < 0;
-      const next = stepReveal(before, { ...input, ...input.pace }, first ? 0 : now - last);
+      const dt = last < 0 ? 0 : now - last;
       last = now;
-      cursor.current = next;
-      setVisible(visibleTokenCount(input.tokens, next));
-      if (input.done && next >= input.total) {
-        frame = 0;
-        finish = setTimeout(() => setWriting(false), FADE_TAIL_MS);
+      const before = state.cursor;
+      const solidBefore = state.solid;
+      const cursor = stepReveal(
+        before,
+        {
+          ...input.pace,
+          total: input.total,
+          target: input.targetAt(now),
+          running: input.running,
+          done: input.done,
+        },
+        dt,
+      );
+      state.cursor = cursor;
+      state.solid = stepSolid(Math.min(state.solid, cursor), cursor, input.pace.fadeMs, dt);
+      setVisible(visibleTokenCount(input.tokens, cursor));
+      for (const paint of state.painters) paint();
+      if (input.done && state.solid >= input.total) {
+        raf = 0;
+        setWriting(false);
         return;
       }
-      // Waiting (for the voice, or for more words): the next change of input starts it again.
-      if (!first && next === before) {
-        frame = 0;
+      // Resting (waiting for the voice, or for more words): the next change starts it again.
+      if (dt > 0 && cursor === before && state.solid === solidBefore && !input.awake) {
+        raf = 0;
         return;
       }
-      frame = requestAnimationFrame(tick);
+      raf = requestAnimationFrame(tick);
     };
-    frame = requestAnimationFrame(tick);
+    raf = requestAnimationFrame(tick);
     return () => {
-      if (frame) cancelAnimationFrame(frame);
-      if (finish) clearTimeout(finish);
+      if (raf) cancelAnimationFrame(raf);
     };
-  }, [writing, total, target, running, done]);
+  }, [writing, total, running, awake, done, wake]);
 
   if (!writing) return undefined;
-  return { visible: Math.min(visible, tokens.length), animateFrom };
+  return { visible: Math.min(visible, tokens.length), animateFrom, frame: frame.current };
 }
 
 /**
@@ -150,6 +179,17 @@ export function ReplyReveal({
 
   const heardCount = heardWords ? heardTokenCount(tokens, heardWords) : 0;
   const heardAt = heardCount > 0 ? heardCursor(tokens, heardCount) : null;
+  // When each word was heard, so the edge can glide with her voice between reports.
+  const clock = useRef<VoiceClock | null>(null);
+  clock.current ??= new VoiceClock(REPLY_PACE.rate);
+  const lastHeard = useRef(0);
+  if (heardCount > lastHeard.current && heardAt !== null) {
+    lastHeard.current = heardCount;
+    // The newest heard piece that has a word in it: that is the word she just started.
+    let newest = heardCount - 1;
+    while (newest > 0 && tokens[newest].words.length === 0) newest -= 1;
+    clock.current.heard(tokens[newest].start, heardAt, performance.now());
+  }
 
   // No voice after a while (a muted tab, a slow start): the words are written without it.
   const [waited, setWaited] = useState(false);
@@ -167,13 +207,16 @@ export function ReplyReveal({
     return () => clearTimeout(timer);
   }, [live, speaking, heardAt]);
 
+  const voice = clock.current;
   const reveal = useTextReveal({
     tokens,
     live,
     instant,
-    target: heardAt !== null && !quiet ? heardAt : null,
+    targetAt: (now) => (quiet ? null : voice.position(now)),
     running: speaking || waited || quiet,
-    pace: REPLY_PACE,
+    awake: speaking,
+    pace: { ...REPLY_PACE, rate: voice.rate },
+    wake: heardAt,
   });
 
   if (!reveal || whole)
@@ -189,13 +232,16 @@ export function ReplyReveal({
 export function useLearnerReveal(text: string, live: boolean): ChatReveal | undefined {
   const reduced = useReducedMotion();
   const tokens = useMemo(() => revealTokens(text), [text]);
+  const total = revealLength(tokens);
   return useTextReveal({
     tokens,
     live,
     instant: reduced,
     // The words were already said: catch up with all of them.
-    target: revealLength(tokens),
+    targetAt: () => total,
     running: true,
+    awake: false,
     pace: LEARNER_PACE,
+    wake: total,
   });
 }

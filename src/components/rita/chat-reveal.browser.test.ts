@@ -1,5 +1,6 @@
 // The free conversation's writing in real browsers (ChatReveal.tsx, chat-reveal.css): Uzywa's
-// answer waits for her voice, follows the words she has said and never runs past them, a long
+// answer waits for her voice, follows the words she has said with a soft edge that sweeps across
+// their letters, and never runs past them, a long
 // answer and reduced motion show at once, the learner's bubble grows in place, Arabic words keep
 // their joined shapes while they are written, and nothing spills sideways on a phone, a tablet or
 // a computer. Chromium and WebKit (the engine of Safari on iPhone and iPad). Needs Playwright
@@ -165,6 +166,20 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
 
       // The whole sentence said: the whole sentence written, still word by word (faded spans).
       await set(page, { reply: { ...base, key: "a", speaking: true, heardWords: all } });
+      // While it is written, a soft edge (a mask over the newest words) draws them in, letter by
+      // letter, and the browser really applies it (an unknown mask would read "none").
+      await page.waitForTimeout(120);
+      assert.ok(
+        await page.evaluate(() =>
+          Array.from(document.querySelectorAll<HTMLElement>("#reply .cx-rv")).some((el) => {
+            const style = getComputedStyle(el) as CSSStyleDeclaration & {
+              webkitMaskImage?: string;
+            };
+            return /gradient/.test(style.maskImage || style.webkitMaskImage || "");
+          }),
+        ),
+        `${type.name()}: the newest words are drawn in by a soft edge`,
+      );
       await page.waitForFunction(
         (expected: never) =>
           (document.querySelector("#reply")?.textContent ?? "").replace(/\s+/g, " ").trim() ===

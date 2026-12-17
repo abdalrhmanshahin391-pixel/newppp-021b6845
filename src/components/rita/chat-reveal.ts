@@ -1,9 +1,12 @@
 // How a chat line is written in front of the learner (the free conversation): Uzywa's answer
-// appears word by word in step with her voice, the learner's own words appear quickly in their
-// bubble as they speak. Pure functions, no React, so the pacing can be tested on its own
+// is written in step with her voice, the learner's own words appear quickly in their bubble as
+// they speak. Pure functions, no React, so the pacing can be tested on its own
 // (chat-reveal.test.ts). ChatText.tsx draws the words; ChatReveal.tsx runs the clock.
 //
-// Words, not letters: splitting an Arabic word into pieces would break its joined shapes.
+// The writing is a smooth edge that moves through the line letter by letter: behind it the
+// letters are full, at it they are still light, ahead of it there is nothing. Words are never
+// cut into pieces (that would break Arabic's joined shapes); a soft mask over each word draws
+// the edge across its letters instead (revealMask).
 
 import { parseParagraph, splitParagraphs, textDirection, type TextDirection } from "./chat-text.ts";
 
@@ -191,10 +194,11 @@ export type RevealPace = {
   settleMs: number;
 };
 
-/** Uzywa's voice: about the pace she speaks, close to her words, and the rest written fast. */
-export const REPLY_PACE = { rate: 15, catchUpMs: 350, settleMs: 450 } as const;
+/** Uzywa's voice: about the pace she speaks, close to her words, and the rest written fast.
+ *  fadeMs: how long a letter takes from light to full behind the writing's edge. */
+export const REPLY_PACE = { rate: 15, catchUpMs: 300, settleMs: 450, fadeMs: 420 } as const;
 /** The learner's words: they were already said, so they come in quickly. */
-export const LEARNER_PACE = { rate: 45, catchUpMs: 180, settleMs: 220 } as const;
+export const LEARNER_PACE = { rate: 45, catchUpMs: 180, settleMs: 220, fadeMs: 240 } as const;
 /** A longer answer than this is an explanation: it is written out at once, not with the voice. */
 export const LONG_REPLY_CHARS = 280;
 
@@ -217,4 +221,90 @@ export function stepReveal(cursor: number, pace: RevealPace, dtMs: number): numb
   if (gap <= 0) return cursor;
   const speed = pace.rate + gap / (pace.catchUpMs / 1000);
   return Math.min(limit, cursor + speed * dt);
+}
+
+/**
+ * Where the letters are full after `dtMs` more: a little behind the writing's edge while it
+ * moves (so the newest letters are still light, like ChatGPT), closing up on it when it waits,
+ * so a pause in her voice never leaves a word half drawn. It never goes back or past the edge.
+ */
+export function stepSolid(solid: number, cursor: number, fadeMs: number, dtMs: number): number {
+  if (solid >= cursor) return cursor;
+  const dt = Math.max(0, Math.min(dtMs, 100)) / 1000;
+  const follow = (cursor - solid) * (1 - Math.exp(-dt / (fadeMs / 1000)));
+  // A small floor so the last light letters always arrive.
+  const next = solid + Math.max(follow, 6 * dt);
+  return cursor - next < 0.02 ? cursor : next;
+}
+
+/**
+ * The mask that draws the writing's edge across one piece (a word or a chip): full up to
+ * `solid`, fading to nothing at `cursor`, from the piece's first letter to its last. Positions are
+ * shown characters from the start of the line; `direction` is the way the piece reads (an Arabic
+ * word starts on the right). Null when the whole piece is full.
+ */
+export function revealMask(
+  start: number,
+  length: number,
+  solid: number,
+  cursor: number,
+  direction: TextDirection,
+): string | null {
+  if (length <= 0 || start + length <= solid) return null;
+  const at = (x: number) => `${(((x - start) / length) * 100).toFixed(1)}%`;
+  const side = direction === "rtl" ? "left" : "right";
+  return `linear-gradient(to ${side}, #000 ${at(solid)}, transparent ${at(Math.max(cursor, solid))})`;
+}
+
+/** The way a piece reads, for its mask: a foreign chip reads left to right. */
+export function tokenDirection(token: RevealToken): TextDirection {
+  if (token.kind === "foreign") return "ltr";
+  return /\p{L}/u.test(token.value) ? textDirection(token.value) : token.direction;
+}
+
+/** Her voice reaches the browser's ear a little after the word's report (the sound's buffer). */
+export const VOICE_LAG_MS = 120;
+const MIN_RATE = 8;
+const MAX_RATE = 30;
+
+/**
+ * Where her voice is in the line, from the times its words were reported. Each report says a
+ * word has just started; between reports the voice is taken to move on at her measured pace
+ * (characters a second, learned from the reports), never past the end of the last word heard.
+ * This is what lets the edge glide with her voice instead of jumping a word at a time.
+ */
+export class VoiceClock {
+  rate: number;
+  private start = -1;
+  private at = 0;
+  private end = 0;
+
+  constructor(rate: number = REPLY_PACE.rate) {
+    this.rate = rate;
+  }
+
+  /** The voice started the piece at `start`; what was heard now reaches `end`. */
+  heard(start: number, end: number, now: number) {
+    if (start <= this.start && end <= this.end) return;
+    const when = now + VOICE_LAG_MS;
+    if (this.start >= 0 && start > this.start) {
+      const seconds = (when - this.at) / 1000;
+      // Two words close together (one report with several words) or across a pause say little.
+      if (seconds > 0.06 && seconds < 1.5) {
+        const measured = (start - this.start) / seconds;
+        this.rate = Math.min(MAX_RATE, Math.max(MIN_RATE, this.rate * 0.65 + measured * 0.35));
+      }
+    }
+    if (start > this.start) {
+      this.start = start;
+      this.at = when;
+    }
+    this.end = Math.max(this.end, end);
+  }
+
+  /** Where the voice is now, or null before its first word. */
+  position(now: number): number | null {
+    if (this.start < 0) return null;
+    return Math.min(this.end, this.start + (this.rate * Math.max(0, now - this.at)) / 1000);
+  }
 }

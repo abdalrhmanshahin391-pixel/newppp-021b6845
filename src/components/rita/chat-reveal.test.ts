@@ -6,11 +6,16 @@ import {
   LEARNER_PACE,
   REPLY_PACE,
   revealLength,
+  revealMask,
   revealTokens,
   SpokenTrail,
   speechWords,
   stepReveal,
+  stepSolid,
+  tokenDirection,
   visibleTokenCount,
+  VOICE_LAG_MS,
+  VoiceClock,
   type RevealPace,
 } from "./chat-reveal.ts";
 
@@ -157,4 +162,71 @@ test("pieces show once the writing reaches their start", () => {
   assert.equal(visibleTokenCount(tokens, tokens[1].start), 1);
   assert.equal(visibleTokenCount(tokens, tokens[1].start + 0.1), 2);
   assert.equal(visibleTokenCount(tokens, revealLength(tokens)), 3);
+});
+
+test("the voice clock glides through a word at her pace and waits at the last word heard", () => {
+  const clock = new VoiceClock(15);
+  assert.equal(clock.position(0), null);
+  // Word one starts at 0 and the heard line reaches 6.
+  clock.heard(0, 6, 1000);
+  const t0 = 1000 + VOICE_LAG_MS;
+  assert.equal(clock.position(t0), 0);
+  // Moves on smoothly between reports, never past what was heard.
+  const mid = clock.position(t0 + 200)!;
+  assert.ok(mid > 2.5 && mid < 3.5, `${mid}`);
+  assert.equal(clock.position(t0 + 5000), 6);
+  // Word two starts 300ms later at 6: she speaks 20 characters a second, the clock learns it.
+  clock.heard(6, 13, 1300);
+  assert.ok(clock.rate > 15 && clock.rate < 20, `${clock.rate}`);
+  assert.equal(clock.position(t0 + 300), 6);
+  // A report of nothing new changes nothing; a burst far later does not wreck the pace.
+  clock.heard(6, 13, 1400);
+  assert.equal(clock.position(t0 + 300), 6);
+  clock.heard(40, 50, 9000);
+  assert.ok(clock.rate >= 8 && clock.rate <= 30, `${clock.rate}`);
+});
+
+test("the full letters follow the edge, light behind it, and close up when it waits", () => {
+  // Moving: the full letters stay a little behind, so the newest ones are light.
+  let cursor = 0;
+  let solid = 0;
+  for (let i = 0; i < 60; i += 1) {
+    cursor += 15 * 0.016;
+    solid = stepSolid(solid, cursor, REPLY_PACE.fadeMs, 16);
+  }
+  const band = cursor - solid;
+  assert.ok(band > 3 && band < 9, `${band}`);
+  // Waiting: they catch up within about a second, so no word stays half drawn.
+  let waited = 0;
+  while (solid < cursor && waited < 2000) {
+    solid = stepSolid(solid, cursor, REPLY_PACE.fadeMs, 16);
+    waited += 16;
+  }
+  assert.equal(solid, cursor);
+  assert.ok(waited < 1500, `${waited}`);
+  // Never past the edge.
+  assert.equal(stepSolid(10, 5, REPLY_PACE.fadeMs, 16), 5);
+});
+
+test("the mask sweeps across a word from its first letter in the way it reads", () => {
+  // Full word: no mask.
+  assert.equal(revealMask(0, 5, 5, 8, "rtl"), null);
+  // Arabic reads from the right: the mask runs to the left, full on the right.
+  assert.equal(
+    revealMask(10, 10, 12, 16, "rtl"),
+    "linear-gradient(to left, #000 20.0%, transparent 60.0%)",
+  );
+  // A German chip reads from the left.
+  assert.equal(
+    revealMask(10, 10, 12, 16, "ltr"),
+    "linear-gradient(to right, #000 20.0%, transparent 60.0%)",
+  );
+  // A word inside the light band: its stops lie outside it, so it is evenly light.
+  assert.equal(
+    revealMask(10, 2, 8, 16, "rtl"),
+    "linear-gradient(to left, #000 -100.0%, transparent 300.0%)",
+  );
+  const tokens = revealTokens("قل **Guten Tag** لصاحبك");
+  assert.equal(tokenDirection(tokens.find((t) => t.kind === "foreign")!), "ltr");
+  assert.equal(tokenDirection(tokens[0]), "rtl");
 });
