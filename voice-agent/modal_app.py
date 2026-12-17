@@ -665,7 +665,7 @@ def quota_readiness() -> dict[str, Any]:
         "quotaProtocol": 1,
         "build": os.environ.get("RITA_GIT_SHA", ""),
         "configured": all(os.environ.get(name) for name in ("RITA_MODAL_TOKEN", "DAILY_API_KEY")),
-        "controlUrl": free_talk_guard.control_url("https://ritajet.com/api/rita-v3/session/end"),
+        "controlUrl": free_talk_guard.control_url("https://uzywa.com/api/rita-v3/session/end"),
     }
 
 

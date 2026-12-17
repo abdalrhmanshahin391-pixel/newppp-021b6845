@@ -1,5 +1,6 @@
 import { supabaseAdmin } from "@/integrations/supabase/legacy-client.server";
 import { getServerRuntimeSecret } from "@/lib/config.server";
+import { siteUrl } from "@/lib/site";
 
 export type FreeTalkBudget = {
   enabled: boolean;
@@ -195,9 +196,9 @@ export const reserveFreeTalk = (userId: string, sessionId: string, freeConversat
   });
 export function voiceControlUrl() {
   // Never forward the worker credential to a caller-supplied origin or Host header.
-  // Stays on the old domain until both voice workers are redeployed with the guard that also
-  // accepts the new domain (voice-agent/free_talk_guard.py); then this becomes siteUrl(...).
-  return "https://ritajet.com/api/rita-v3/session/end";
+  // The site's own domain: the old domain no longer answers, so a claim sent there fails
+  // and no free conversation can start. The voice workers accept it (free_talk_guard.py).
+  return siteUrl("/api/rita-v3/session/end");
 }
 export async function modalControl(action: string, body: Record<string, unknown>) {
   const url = (await getServerRuntimeSecret("MODAL_START_URL")) || DEFAULT_MODAL_URL;

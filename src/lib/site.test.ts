@@ -35,8 +35,6 @@ const ALLOWED_OLD_NAME = [
   /https:\/\/www\.ritajet\.com\/offers/,
   // Email can only be sent from a domain verified in Lovable Cloud email.
   /SENDER_DOMAIN = "ritajet\.com"/,
-  // Voice workers accept uzywa.com only after their next deploy.
-  /"https:\/\/ritajet\.com\/api\/rita-v3\/session\/end"/,
   // Turns old saved copy that says RitaJet into the current name.
   /Rita\(\?:Jet\|X\)/,
 ];
