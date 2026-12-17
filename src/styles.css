@@ -3489,11 +3489,22 @@ body:has(.rh-learn-home) {
   border: 1px solid #e8e7e7;
   padding: 5px;
 }
-.ub-list a {
+.ub-list a,
+.ub-list button {
   display: block;
   padding-inline: 12px;
 }
-.ub-list a:hover {
+.ub-list button {
+  width: 100%;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.ub-list a:hover,
+.ub-list button:hover {
   background: #f6f5f4;
   border-radius: 8px;
 }
