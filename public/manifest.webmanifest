@@ -1,7 +1,7 @@
 {
   "name": "Uzywa",
   "short_name": "Uzywa",
-  "description": "Talk with Uzywa and study from your own material: flashcards, summaries and practice questions.",
+  "description": "Speak English or German with Uzywa, an AI voice tutor, and learn with short lessons, books at your level and flashcards.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

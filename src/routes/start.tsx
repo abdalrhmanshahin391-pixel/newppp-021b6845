@@ -8,12 +8,13 @@ export const Route = createFileRoute("/start")({
       { title: "Welcome to Uzywa" },
       {
         name: "description",
-        content: "Create your Uzywa account or sign in to talk with Uzywa and study your way.",
+        content:
+          "Create your Uzywa account or sign in to speak English or German with an AI voice tutor, take short lessons and read books at your level.",
       },
       { property: "og:title", content: "Welcome to Uzywa" },
       {
         property: "og:description",
-        content: "Talk with Uzywa, learn from your own material, improve every day.",
+        content: "Learn a language by speaking it, a little every day.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

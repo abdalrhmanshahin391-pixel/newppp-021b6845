@@ -1,0 +1,90 @@
+# Builds the German medical shelf's PDFs from German Wikibooks (CC BY-SA 4.0) and commits them to
+# the branch that asked for them. Runs only on request: a push that changes the build script or
+# supabase/german-medical-books/build-request.txt (one slug per line, or empty for every book),
+# or a manual run. The PDFs land in public/starter-books/de-med-*.pdf; books.json gets the page
+# counts and manifest.json the exact Wikibooks version of every chapter.
+name: German medical books (build PDFs)
+
+on:
+  push:
+    branches:
+      - "claude/german-medical-books*"
+    paths:
+      - "scripts/german-medical-books/build_from_wikibooks.py"
+      - "supabase/german-medical-books/build-request.txt"
+      - ".github/workflows/german-medical-books-build.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: german-medical-books-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fonts and Python packages
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-liberation >/dev/null
+          pip install -q requests beautifulsoup4 lxml "playwright>=1.45" pypdf
+      - name: Build this shard's PDFs
+        run: |
+          slugs=""
+          if [ -f supabase/german-medical-books/build-request.txt ]; then
+            slugs=$(grep -v '^#' supabase/german-medical-books/build-request.txt | tr '\n' ' ' || true)
+          fi
+          # only this shard's new PDFs may go into its artifact: the copies already on the
+          # branch would otherwise come back and overwrite other shards' new ones
+          rm -f public/starter-books/de-med-*.pdf
+          python3 scripts/german-medical-books/build_from_wikibooks.py --shard ${{ matrix.shard }}/10 $slugs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: |
+            public/starter-books/de-med-*.pdf
+            supabase/german-medical-books/manifest.shard-*.json
+          if-no-files-found: warn
+          retention-days: 3
+
+  commit:
+    needs: build
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          merge-multiple: true
+          path: .
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Merge the shards
+        run: |
+          pip install -q requests beautifulsoup4 lxml
+          python3 scripts/german-medical-books/build_from_wikibooks.py --merge
+          ls -la public/starter-books/de-med-*.pdf | awk '{s+=$5; n++} END {print n " PDFs, " s " bytes"}'
+          python3 -c "import json; m=json.load(open('supabase/german-medical-books/manifest.json')); [print(k, v.get('pages'), v.get('bytes'), len(v.get('chapters', [])), v.get('error', '')) for k, v in m.items()]"
+      - name: Commit the PDFs to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/starter-books/de-med-*.pdf supabase/german-medical-books/books.json supabase/german-medical-books/manifest.json
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "German medical shelf: PDFs built from Wikibooks"
+          git pull -q --rebase origin ${GITHUB_REF_NAME}
+          git push origin HEAD:${GITHUB_REF_NAME}

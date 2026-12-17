@@ -21,6 +21,7 @@ export const Route = createFileRoute("/share/new")({
   },
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex" },
       { title: "Share your flashcards | Uzywa" },
       {
         name: "description",

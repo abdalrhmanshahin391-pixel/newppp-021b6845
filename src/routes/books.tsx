@@ -2,6 +2,7 @@ import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useCallback } from "react";
 import { LibraryPage } from "@/components/books/LibraryPage";
 import { searchFromState, stateFromSearch, type BrowseState } from "@/lib/books";
+import { siteUrl } from "@/lib/site";
 
 type LibrarySearch = {
   q?: string;
@@ -32,13 +33,22 @@ export const Route = createFileRoute("/books")({
   },
   head: () => ({
     meta: [
-      { title: "Library — Uzywa" },
+      { title: "Library: books at your level — Uzywa" },
       {
         name: "description",
         content:
-          "Real books for language learners, sorted by subject and level: romance, science, adventure, mystery and more.",
+          "Real books for language learners, sorted by level and subject: romance, science, adventure, mystery and more. Read at your level and get help with any line as you go.",
       },
+      { property: "og:title", content: "Library: books at your level — Uzywa" },
+      {
+        property: "og:description",
+        content: "Real books for language learners, sorted by level and subject.",
+      },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: siteUrl("/books") },
+      { name: "twitter:card", content: "summary" },
     ],
+    links: [{ rel: "canonical", href: siteUrl("/books") }],
   }),
   component: BooksRoute,
 });

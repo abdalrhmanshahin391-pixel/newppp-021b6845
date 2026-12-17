@@ -1,23 +1,26 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LearnHome } from "@/components/learn/LearnHome";
+import { siteUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/learn/")({
   head: () => ({
     meta: [
-      { title: "Start Learning — Uzywa Study Hub" },
+      { title: "Start learning — Uzywa" },
       {
         name: "description",
         content:
-          "Talk to Uzywa and open every study tool from one place: flashcards, summaries, question bank, planner and German.",
+          "Start learning English or German on Uzywa: talk freely with an AI voice tutor that corrects you gently, take short lessons with clear goals and review your words as flashcards.",
       },
-      { property: "og:title", content: "Start Learning — Uzywa Study Hub" },
+      { property: "og:title", content: "Start learning — Uzywa" },
       {
         property: "og:description",
-        content: "Uzywa, your flashcards, your plan and every study tool in one place.",
+        content: "Free conversation, short lessons and flashcards, all in one place.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: siteUrl("/learn") },
       { name: "twitter:card", content: "summary" },
     ],
+    links: [{ rel: "canonical", href: siteUrl("/learn") }],
   }),
   component: LearnHome,
 });
