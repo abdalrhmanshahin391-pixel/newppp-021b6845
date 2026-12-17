@@ -2687,3 +2687,26 @@ optional line about the scene, and a credit. Exercises come only from these fiel
   clip shows its credit under the sentence; GIFs add «Powered by GIPHY». A GIF loops muted.
 - Videos are cut by seeking to the start and pausing at the end; nothing is re-encoded.
 
+
+## The tour of Uzywa (`TourStrip`, `UzywaTour`)
+
+The owner asked (Dec 2026) for a story-style tour opened from the top: "classy, no exaggeration:
+Emith alone with the words, or the words alone with a design behind them".
+
+- **The strip**: one ink line (#121117, 40px) above the header, white type, a 18px cube face, «جديد
+  على يوزيوا؟ خذ جولة بدقيقة · افتح الجولة» and a ×. It slides in after the page has drawn and stays
+  shut once × is pressed or the tour was seen to its last slide. It sits outside `.rh-bar`, so the
+  bar keeps its ink-only rule. «Resources» and the phone menu sheet keep a «جولة بيوزيوا» item.
+- **The tour**: a full-screen `<dialog>` on #0b0b0f with two soft blue lights that drift to a new
+  place on every slide and a faint dot field. Steps bar on top (tap to jump), the wordmark centred,
+  × at the end; Previous, «03 / 10» and one white pill (Next, then «ابدأ التعلّم») at the bottom.
+  Turns with the pill, the arrow keys (flipped right to left), a swipe and Home/End; Esc closes and
+  focus goes back to what opened it. Phone: drawing above, words centred under it. From 900px wide:
+  words on the reading side, drawing beside them.
+- **Ten slides**, each Emith on a pale round light (idea, teach, cheer; never the backpack pose) or
+  a small drawing made from the product's own pieces: the live cube, chat bubbles with the ✓ mark,
+  the tap-a-word card, the lessons road, a flashcard, a shelf with levels, letter tiles with the
+  mark. No screenshots, so nothing goes stale. The wheel's four names keep their wheel colours as
+  small dots, the only colour besides the cube blue.
+- The slides load only when the tour opens (`React.lazy`); `scripts/check-uzywa-tour.mjs` checks
+  the strip, every slide's fit, the keys, the swipe and Esc at 360–1280 in Arabic and English.

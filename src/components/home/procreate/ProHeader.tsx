@@ -25,6 +25,8 @@ import { BRAND_NAME } from "@/lib/brand";
 import { StartLearningLink } from "@/components/StartLearningLink";
 import { LanguageMenu } from "@/components/language/LanguageMenu";
 import { NewsInbox } from "@/components/header/NewsInbox";
+import { TourStrip } from "@/components/tour/TourStrip";
+import { openUzywaTour } from "@/lib/uzywa-tour";
 
 const MAIN_LINKS = [
   { to: "/games", en: "Games", ar: "الألعاب" },
@@ -299,201 +301,214 @@ export function ProHeader({
   );
 
   return (
-    <header
-      className={`rh-bar ${solid ? "sticky" : "rh-bar-home sticky"} z-50`}
-      dir={arabic ? "rtl" : "ltr"}
-    >
-      <div className="rh-bar-inner uz-header-shell">
-        <Link to="/" aria-label={`${BRAND_NAME} home`} className="rh-logo shrink-0">
-          <UzyraWordmark size={16} />
-        </Link>
+    <>
+      <TourStrip arabic={arabic} />
+      <header
+        className={`rh-bar ${solid ? "sticky" : "rh-bar-home sticky"} z-50`}
+        dir={arabic ? "rtl" : "ltr"}
+      >
+        <div className="rh-bar-inner uz-header-shell">
+          <Link to="/" aria-label={`${BRAND_NAME} home`} className="rh-logo shrink-0">
+            <UzyraWordmark size={16} />
+          </Link>
 
-        <MenuGroup
-          as="nav"
-          label={arabic ? "التنقل" : "Navigation"}
-          className="rh-nav uz-header-nav hidden lg:flex"
-          active={menu === "resources" ? "resources" : null}
-          align="start"
-          hoverOpen
-        >
-          {nav()}
-          <HeaderResourcesMenu
-            arabic={arabic}
-            open={menu === "resources"}
-            onOpenChange={setResourcesOpen}
-          />
-        </MenuGroup>
-
-        <MenuGroup
-          className="rh-actions hidden lg:flex"
-          active={menu === "credits" || menu === "language" || menu === "account" ? menu : null}
-          align="end"
-        >
-          {authLoading ? (
-            <div aria-hidden="true" className="h-9 w-9 animate-pulse rounded-full bg-black/5" />
-          ) : !user ? (
-            <>
-              <button
-                type="button"
-                onClick={() => openWelcome()}
-                className="rh-link uz-header-link"
-              >
-                {signIn}
-              </button>
-              <StartLearningLink className="ub-cta">{startLearning}</StartLearningLink>
-            </>
-          ) : (
-            <>
-              <CreditsMeter
-                open={menu === "credits"}
-                onOpenChange={(open) => setMenu(open ? "credits" : null)}
-              />
-              <NewsInbox
-                open={menu === "inbox"}
-                onOpenChange={(open) => setMenu(open ? "inbox" : null)}
-              />
-              <LanguageMenu
-                open={menu === "language"}
-                onOpenChange={(open) => setMenu(open ? "language" : null)}
-              />
-              <AccountMenu
-                open={menu === "account"}
-                onOpenChange={(open) => setMenu(open ? "account" : null)}
-                arabic={arabic}
-                avatar={avatar}
-                initial={initial}
-                tone={tone}
-                name={name}
-                role={role}
-                isAdmin={isAdmin}
-                isRealAdmin={isRealAdmin}
-                onLogout={handleLogout}
-              />
-            </>
-          )}
-        </MenuGroup>
-
-        <div className="rh-actions flex lg:hidden">
-          {!user && !authLoading && (
-            <StartLearningLink className="ub-cta">{startLearning}</StartLearningLink>
-          )}
-          {user && !authLoading && (
-            <NewsInbox
-              compact
-              open={menu === "inbox-phone"}
-              onOpenChange={(open) => {
-                setMenu(open ? "inbox-phone" : null);
-                if (open) setSheet(false);
-              }}
-            />
-          )}
-          {user && !authLoading && (
-            <LanguageMenu
-              open={menu === "language-phone"}
-              onOpenChange={(open) => {
-                setMenu(open ? "language-phone" : null);
-                if (open) setSheet(false);
-              }}
-            />
-          )}
-          <button
-            type="button"
-            aria-label={arabic ? "فتح القائمة" : "Open menu"}
-            aria-expanded={sheet}
-            onClick={() => {
-              setMenu(null);
-              setSheet((s) => !s);
-            }}
-            className="rh-burger"
+          <MenuGroup
+            as="nav"
+            label={arabic ? "التنقل" : "Navigation"}
+            className="rh-nav uz-header-nav hidden lg:flex"
+            active={menu === "resources" ? "resources" : null}
+            align="start"
+            hoverOpen
           >
-            {user ? (
-              <Avatar src={avatar} initial={initial} tone={tone} size={34} />
-            ) : (
-              <Menu size={22} />
-            )}
-          </button>
-        </div>
-      </div>
+            {nav()}
+            <HeaderResourcesMenu
+              arabic={arabic}
+              open={menu === "resources"}
+              onOpenChange={setResourcesOpen}
+            />
+          </MenuGroup>
 
-      {sheet && (
-        <dialog
-          ref={sheetDialog}
-          className="rh-sheet-wrap lg:hidden"
-          aria-label={arabic ? "القائمة" : "Menu"}
-          onCancel={() => setSheet(false)}
-          onClick={(event) => {
-            if (event.target === event.currentTarget) setSheet(false);
-          }}
-        >
-          <div className="rh-card rh-sheet" aria-label="Menu">
-            <button
-              type="button"
-              className="rh-sheet-close"
-              aria-label={arabic ? "إغلاق" : "Close menu"}
-              onClick={() => setSheet(false)}
-            >
-              <X size={18} />
-            </button>
-            {user ? (
+          <MenuGroup
+            className="rh-actions hidden lg:flex"
+            active={menu === "credits" || menu === "language" || menu === "account" ? menu : null}
+            align="end"
+          >
+            {authLoading ? (
+              <div aria-hidden="true" className="h-9 w-9 animate-pulse rounded-full bg-black/5" />
+            ) : !user ? (
               <>
-                <div className="rh-rule" />
-                <div className="rh-who">
-                  <Avatar src={avatar} initial={initial} tone={tone} size={40} />
-                  <div className="min-w-0">
-                    <p className="rh-who-name">{name}</p>
-                    <span className="rh-badge">{role}</span>
-                  </div>
-                </div>
-                <CreditsMeter inline />
-                <Link to="/settings" search={{ section: "account" }} className="rh-item">
-                  <Settings size={18} aria-hidden="true" />
-                  {t("nav.settings")}
-                </Link>
-                {isRealAdmin && <LearnerViewItem arabic={arabic} learnerView={!isAdmin} />}
-                {isAdmin && (
-                  <Link to="/admin" className="rh-item">
-                    <LayoutGrid size={18} aria-hidden="true" />
-                    {arabic ? "الإدارة" : "Admin"}
-                  </Link>
-                )}
-                <div className="rh-rule" />
-                <button type="button" onClick={handleLogout} className="rh-item rh-item-danger">
-                  <LogOut size={18} aria-hidden="true" />
-                  {t("cms.header.logout")}
+                <button
+                  type="button"
+                  onClick={() => openWelcome()}
+                  className="rh-link uz-header-link"
+                >
+                  {signIn}
                 </button>
+                <StartLearningLink className="ub-cta">{startLearning}</StartLearningLink>
               </>
             ) : (
-              !authLoading && (
+              <>
+                <CreditsMeter
+                  open={menu === "credits"}
+                  onOpenChange={(open) => setMenu(open ? "credits" : null)}
+                />
+                <NewsInbox
+                  open={menu === "inbox"}
+                  onOpenChange={(open) => setMenu(open ? "inbox" : null)}
+                />
+                <LanguageMenu
+                  open={menu === "language"}
+                  onOpenChange={(open) => setMenu(open ? "language" : null)}
+                />
+                <AccountMenu
+                  open={menu === "account"}
+                  onOpenChange={(open) => setMenu(open ? "account" : null)}
+                  arabic={arabic}
+                  avatar={avatar}
+                  initial={initial}
+                  tone={tone}
+                  name={name}
+                  role={role}
+                  isAdmin={isAdmin}
+                  isRealAdmin={isRealAdmin}
+                  onLogout={handleLogout}
+                />
+              </>
+            )}
+          </MenuGroup>
+
+          <div className="rh-actions flex lg:hidden">
+            {!user && !authLoading && (
+              <StartLearningLink className="ub-cta">{startLearning}</StartLearningLink>
+            )}
+            {user && !authLoading && (
+              <NewsInbox
+                compact
+                open={menu === "inbox-phone"}
+                onOpenChange={(open) => {
+                  setMenu(open ? "inbox-phone" : null);
+                  if (open) setSheet(false);
+                }}
+              />
+            )}
+            {user && !authLoading && (
+              <LanguageMenu
+                open={menu === "language-phone"}
+                onOpenChange={(open) => {
+                  setMenu(open ? "language-phone" : null);
+                  if (open) setSheet(false);
+                }}
+              />
+            )}
+            <button
+              type="button"
+              aria-label={arabic ? "فتح القائمة" : "Open menu"}
+              aria-expanded={sheet}
+              onClick={() => {
+                setMenu(null);
+                setSheet((s) => !s);
+              }}
+              className="rh-burger"
+            >
+              {user ? (
+                <Avatar src={avatar} initial={initial} tone={tone} size={34} />
+              ) : (
+                <Menu size={22} />
+              )}
+            </button>
+          </div>
+        </div>
+
+        {sheet && (
+          <dialog
+            ref={sheetDialog}
+            className="rh-sheet-wrap lg:hidden"
+            aria-label={arabic ? "القائمة" : "Menu"}
+            onCancel={() => setSheet(false)}
+            onClick={(event) => {
+              if (event.target === event.currentTarget) setSheet(false);
+            }}
+          >
+            <div className="rh-card rh-sheet" aria-label="Menu">
+              <button
+                type="button"
+                className="rh-sheet-close"
+                aria-label={arabic ? "إغلاق" : "Close menu"}
+                onClick={() => setSheet(false)}
+              >
+                <X size={18} />
+              </button>
+              {user ? (
                 <>
                   <div className="rh-rule" />
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setSheet(false);
-                      openWelcome();
-                    }}
-                    className="rh-item"
-                  >
-                    {signIn}
+                  <div className="rh-who">
+                    <Avatar src={avatar} initial={initial} tone={tone} size={40} />
+                    <div className="min-w-0">
+                      <p className="rh-who-name">{name}</p>
+                      <span className="rh-badge">{role}</span>
+                    </div>
+                  </div>
+                  <CreditsMeter inline />
+                  <Link to="/settings" search={{ section: "account" }} className="rh-item">
+                    <Settings size={18} aria-hidden="true" />
+                    {t("nav.settings")}
+                  </Link>
+                  {isRealAdmin && <LearnerViewItem arabic={arabic} learnerView={!isAdmin} />}
+                  {isAdmin && (
+                    <Link to="/admin" className="rh-item">
+                      <LayoutGrid size={18} aria-hidden="true" />
+                      {arabic ? "الإدارة" : "Admin"}
+                    </Link>
+                  )}
+                  <div className="rh-rule" />
+                  <button type="button" onClick={handleLogout} className="rh-item rh-item-danger">
+                    <LogOut size={18} aria-hidden="true" />
+                    {t("cms.header.logout")}
                   </button>
                 </>
-              )
-            )}
-            <div className="rh-rule" />
-            <div className="rh-sheet-links">
-              {nav(() => setSheet(false))}
-              <Link
-                to="/blog"
-                onClick={() => setSheet(false)}
-                className="rh-link uz-header-link"
-                aria-current={isHere(pathname, "/blog") ? "page" : undefined}
-              >
-                {arabic ? "المدونة" : "Blog"}
-              </Link>
+              ) : (
+                !authLoading && (
+                  <>
+                    <div className="rh-rule" />
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setSheet(false);
+                        openWelcome();
+                      }}
+                      className="rh-item"
+                    >
+                      {signIn}
+                    </button>
+                  </>
+                )
+              )}
+              <div className="rh-rule" />
+              <div className="rh-sheet-links">
+                {nav(() => setSheet(false))}
+                <Link
+                  to="/blog"
+                  onClick={() => setSheet(false)}
+                  className="rh-link uz-header-link"
+                  aria-current={isHere(pathname, "/blog") ? "page" : undefined}
+                >
+                  {arabic ? "المدونة" : "Blog"}
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSheet(false);
+                    openUzywaTour();
+                  }}
+                  className="rh-link uz-header-link"
+                >
+                  {arabic ? "جولة بيوزيوا" : "Tour of Uzywa"}
+                </button>
+              </div>
             </div>
-          </div>
-        </dialog>
-      )}
-    </header>
+          </dialog>
+        )}
+      </header>
+    </>
   );
 }

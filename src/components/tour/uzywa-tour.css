@@ -1,0 +1,907 @@
+/* The tour of Uzywa: a dark sky with two soft lights that drift from slide to slide, white type,
+   and one small calm drawing per slide in the product's own ink, white and cube blue. */
+.uzt {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: #0b0b0f;
+  color: #fff;
+  font-family: var(--font-grotesk), Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  animation: uzt-open 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.uzt::backdrop {
+  background: #0b0b0f;
+}
+@keyframes uzt-open {
+  from {
+    opacity: 0;
+    transform: scale(0.985);
+  }
+}
+.uzt button {
+  font: inherit;
+  color: inherit;
+}
+.uzt :focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+/* The sky */
+.uzt-sky {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.uzt-light {
+  position: absolute;
+  width: 78vmax;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  translate: -50% -50%;
+  transition:
+    left 1.6s cubic-bezier(0.22, 1, 0.36, 1),
+    top 1.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.uzt-light-a {
+  left: var(--ax);
+  top: var(--ay);
+  background: radial-gradient(closest-side, rgba(43, 109, 240, 0.34), rgba(43, 109, 240, 0) 100%);
+  animation: uzt-breathe 9s ease-in-out infinite alternate;
+}
+.uzt-light-b {
+  left: var(--bx);
+  top: var(--by);
+  width: 58vmax;
+  background: radial-gradient(closest-side, rgba(120, 165, 255, 0.18), rgba(120, 165, 255, 0) 100%);
+  animation: uzt-breathe 11s ease-in-out -4s infinite alternate;
+}
+@keyframes uzt-breathe {
+  to {
+    scale: 1.08;
+  }
+}
+.uzt-dots {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.075) 1px, transparent 1.4px);
+  background-size: 24px 24px;
+  mask-image: radial-gradient(ellipse at 50% 45%, #000 30%, transparent 78%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 45%, #000 30%, transparent 78%);
+}
+
+/* The frame: steps and name on top, the slide, the controls at the bottom */
+.uzt-frame {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  height: 100%;
+  max-width: 1160px;
+  margin-inline: auto;
+  padding: max(12px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right))
+    max(16px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left));
+}
+.uzt-steps {
+  display: flex;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.uzt-steps li {
+  flex: 1;
+  min-width: 0;
+}
+.uzt-steps button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.uzt-steps button span {
+  position: relative;
+  width: 100%;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.18);
+}
+.uzt-steps button span::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: #fff;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.uzt[dir="rtl"] .uzt-steps button span::after {
+  transform-origin: right center;
+}
+.uzt-steps button[data-state="done"] span::after,
+.uzt-steps button[data-state="now"] span::after {
+  transform: scaleX(1);
+}
+.uzt-steps button[data-state="now"] span::after {
+  transition-duration: 0.9s;
+}
+.uzt-steps button:hover span {
+  background: rgba(255, 255, 255, 0.32);
+}
+.uzt-head {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  min-height: 48px;
+  margin-top: 6px;
+}
+.uzt-mark {
+  color: #fff;
+}
+.uzt-head-end {
+  justify-self: end;
+}
+.uzt-close {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.uzt-close:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* The slide */
+.uzt-stage {
+  position: relative;
+  display: grid;
+  min-height: 0;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.uzt-slide {
+  --flip: 1;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: clamp(14px, 3vh, 32px);
+  min-height: 0;
+  padding-block: clamp(8px, 2vh, 24px);
+  text-align: center;
+}
+.uzt[dir="rtl"] .uzt-slide {
+  --flip: -1;
+}
+.uzt-art {
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  animation: uzt-art-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.uzt-copy {
+  animation: uzt-copy-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.06s both;
+}
+.uzt-slide[data-way="next"] {
+  --from: 34px;
+}
+.uzt-slide[data-way="back"] {
+  --from: -34px;
+}
+@keyframes uzt-copy-in {
+  from {
+    opacity: 0;
+    transform: translateX(calc(var(--from, 34px) * var(--flip)));
+  }
+}
+@keyframes uzt-art-in {
+  from {
+    opacity: 0;
+    transform: translateX(calc(var(--from, 34px) * var(--flip) * 0.5)) scale(0.96);
+  }
+}
+.uzt-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.uzt[lang="ar"] .uzt-kicker {
+  font-size: 14px;
+  letter-spacing: 0;
+}
+.uzt-kicker::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 2px;
+  background: #3c82f6;
+}
+.uzt-title {
+  margin: 10px 0 12px;
+  font-size: clamp(30px, 5.2vw, 58px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.uzt[lang="ar"] .uzt-title {
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+.uzt-body {
+  max-width: 30em;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: clamp(15px, 1.5vw, 18px);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.uzt-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.uzt-chips li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 14px;
+  animation: uzt-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s) both;
+}
+.uzt-chips i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgb(var(--rgb));
+}
+@keyframes uzt-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+.uzt-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The controls */
+.uzt-bottom {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding-top: 10px;
+}
+.uzt-round {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    opacity 0.2s;
+}
+.uzt-round:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.12);
+}
+.uzt-round:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.uzt-count {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+  text-align: center;
+}
+.uzt-count b {
+  color: #fff;
+  font-weight: 600;
+}
+.uzt-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 999px;
+  background: #fff;
+  color: #121117 !important;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+.uzt-primary:hover {
+  background: #e8ecf4;
+}
+.uzt-primary:active {
+  transform: scale(0.97);
+}
+.uzt-end {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.uzt-again {
+  min-height: 48px;
+  padding: 0 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  background: none;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.uzt-again:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Wide screens: the words on the reading side, the drawing beside them */
+@media (min-width: 900px) and (min-height: 560px) {
+  .uzt-frame {
+    padding-inline: 40px;
+  }
+  .uzt-slide {
+    grid-template-rows: none;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    align-items: center;
+    gap: 56px;
+    text-align: start;
+  }
+  .uzt-copy {
+    order: -1;
+    max-width: 500px;
+  }
+  .uzt-body {
+    margin: 0;
+  }
+  .uzt-chips {
+    justify-content: flex-start;
+  }
+  .uzt-bottom {
+    padding-top: 16px;
+  }
+}
+@media (max-width: 420px) {
+  .uzt-end .uzt-again {
+    padding: 0 12px;
+  }
+  .uzt-primary {
+    padding: 0 18px;
+  }
+}
+
+/* ── The drawings ───────────────────────────────────────────── */
+.uzt-art > * {
+  max-height: 100%;
+}
+
+/* The cube, with soft rings */
+.uzt-cube-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(52vw, 34vh, 300px);
+  aspect-ratio: 1;
+}
+.uzt-ring {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  animation: uzt-ring 5s ease-in-out infinite;
+}
+.uzt-ring-1 {
+  inset: 14%;
+}
+.uzt-ring-2 {
+  animation-delay: -1.6s;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+.uzt-ring-3 {
+  inset: -18%;
+  animation-delay: -3.2s;
+  border-color: rgba(255, 255, 255, 0.05);
+}
+@keyframes uzt-ring {
+  50% {
+    scale: 1.04;
+  }
+}
+.uzt-cube-box {
+  position: relative;
+  width: 46%;
+  aspect-ratio: 1;
+  filter: drop-shadow(0 24px 50px rgba(60, 130, 246, 0.45));
+}
+
+/* Emith in a pale round light */
+.uzt-emith-art {
+  position: relative;
+  width: min(62vw, 36vh, 340px);
+  aspect-ratio: 1;
+}
+.uzt-emith-disc {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 38%, #f6f8fc 0%, #e6ecf7 58%, #cbd8f1 100%);
+  box-shadow:
+    0 0 0 10px rgba(255, 255, 255, 0.04),
+    0 30px 90px rgba(60, 130, 246, 0.28);
+}
+.uzt-emith {
+  position: absolute;
+  left: 50%;
+  bottom: 3%;
+  width: 84%;
+  height: auto;
+  translate: -50% 0;
+  image-rendering: pixelated;
+  pointer-events: none;
+  animation: uzt-float 4.5s ease-in-out infinite alternate;
+}
+@keyframes uzt-float {
+  to {
+    transform: translateY(-6px);
+  }
+}
+
+/* Shared card glass */
+.uzt-card {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 22px;
+  background: rgba(20, 20, 26, 0.86);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+/* Voice */
+.uzt-voice {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: min(86vw, 380px);
+  padding: 18px;
+}
+.uzt-bubble {
+  max-width: 86%;
+  margin: 0;
+  padding: 11px 15px;
+  font-size: 15px;
+  line-height: 1.45;
+  text-align: start;
+  animation: uzt-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s) both;
+}
+.uzt-bubble-me {
+  position: relative;
+  align-self: flex-end;
+  padding-inline-end: 38px;
+  border-radius: 18px 18px 6px 18px;
+  background: #fff;
+  color: #121117;
+}
+.uzt[dir="rtl"] .uzt-bubble-me {
+  align-self: flex-start;
+}
+.uzt-tick {
+  position: absolute;
+  inset-inline-end: 10px;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #121117;
+  color: #fff;
+  font-size: 11px;
+  translate: 0 -50%;
+}
+.uzt-bubble-uz {
+  align-self: flex-start;
+  border-radius: 18px 18px 18px 6px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+.uzt[dir="rtl"] .uzt-bubble-uz {
+  align-self: flex-end;
+}
+.uzt-voice-foot {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 6px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  animation: uzt-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s) both;
+}
+.uzt-mini-cube {
+  position: relative;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: #3c82f6;
+}
+.uzt-mini-cube i {
+  position: absolute;
+  top: 10px;
+  width: 4px;
+  height: 12px;
+  border-radius: 3px;
+  background: #fff;
+}
+.uzt-mini-cube i:first-child {
+  left: 10px;
+}
+.uzt-mini-cube i:last-child {
+  right: 10px;
+}
+.uzt-wave {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  height: 30px;
+}
+.uzt-wave i {
+  width: 3px;
+  height: 100%;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.55);
+  transform: scaleY(0.25);
+  animation: uzt-wave 1.4s ease-in-out calc(var(--i) * -0.11s) infinite alternate;
+}
+@keyframes uzt-wave {
+  to {
+    transform: scaleY(1);
+  }
+}
+
+/* A word and its meaning */
+.uzt-word {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.uzt-sentence {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 10px 12px 10px 16px;
+  border-radius: 999px;
+  background: #fff;
+  color: #121117;
+  font-size: 18px;
+  animation: uzt-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+.uzt-word-chip {
+  padding: 5px 11px;
+  border-radius: 10px;
+  background: #121117;
+  color: #fff;
+  font-weight: 600;
+}
+.uzt-word-pop {
+  position: relative;
+  width: min(78vw, 290px);
+  padding: 16px 18px;
+  text-align: start;
+  animation: uzt-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both;
+}
+.uzt-word-pop::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  border-left: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgb(20, 20, 26);
+  rotate: 45deg;
+  translate: -50% 0;
+}
+.uzt-word-pop p {
+  margin: 0;
+}
+.uzt-word-de {
+  font-weight: 600;
+}
+.uzt-word-mean {
+  margin-top: 4px !important;
+  font-size: 22px;
+}
+.uzt-word-say {
+  margin-top: 6px !important;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 13px;
+}
+
+/* The lessons' road */
+.uzt-road {
+  width: min(64vw, 30vh, 280px);
+  height: auto;
+  overflow: visible;
+}
+.uzt-road-line {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.28);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 1 10;
+}
+.uzt-node {
+  animation: uzt-pop 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s) both;
+}
+@keyframes uzt-pop {
+  from {
+    opacity: 0;
+    scale: 0.6;
+  }
+}
+.uzt-node-done circle {
+  fill: #fff;
+}
+.uzt-node-done path {
+  fill: none;
+  stroke: #121117;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.uzt-node-now > circle:not(.uzt-node-halo):not(.uzt-node-dot) {
+  fill: #3c82f6;
+}
+.uzt-node-halo {
+  fill: none;
+  stroke: rgba(60, 130, 246, 0.6);
+  stroke-width: 1.5;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: uzt-halo 2.2s ease-out infinite;
+}
+@keyframes uzt-halo {
+  from {
+    opacity: 1;
+    scale: 0.75;
+  }
+  to {
+    opacity: 0;
+    scale: 1.35;
+  }
+}
+.uzt-node-dot {
+  fill: #fff;
+}
+.uzt-node-next circle {
+  fill: rgba(255, 255, 255, 0.06);
+  stroke: rgba(255, 255, 255, 0.25);
+  stroke-width: 1.5;
+}
+.uzt-node-next rect {
+  fill: rgba(255, 255, 255, 0.55);
+}
+.uzt-node-next path {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.55);
+  stroke-width: 1.6;
+}
+
+/* Flashcards */
+.uzt-cards {
+  position: relative;
+  width: min(78vw, 300px);
+  aspect-ratio: 300 / 230;
+}
+.uzt-flash {
+  position: absolute;
+  inset: 12% 8%;
+  border-radius: 20px;
+  animation: uzt-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s) both;
+}
+.uzt-flash-3 {
+  --d: 0.05s;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  transform: rotate(-9deg) translate(-8%, 2%);
+}
+.uzt-flash-2 {
+  --d: 0.15s;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.1);
+  transform: rotate(6deg) translate(7%, -1%);
+}
+.uzt-flash-1 {
+  --d: 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #fff;
+  color: #121117;
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.4);
+}
+.uzt-flash-tag {
+  position: absolute;
+  top: 12px;
+  inset-inline-start: 14px;
+  color: #8a8a99;
+  font-size: 11px;
+  font-weight: 600;
+}
+.uzt-flash-word {
+  font-size: 26px;
+  font-weight: 600;
+}
+.uzt-flash-rule {
+  width: 34px;
+  height: 1px;
+  background: #d9dbe3;
+}
+.uzt-flash-mean {
+  color: #55546a;
+  font-size: 17px;
+}
+
+/* A shelf of books */
+.uzt-shelf {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.uzt-books {
+  display: flex;
+  align-items: flex-end;
+  gap: 9px;
+  padding-inline: 14px;
+}
+.uzt-book {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  width: clamp(34px, 9vw, 44px);
+  height: min(var(--h), 22vh);
+  border-radius: 6px 6px 3px 3px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.18),
+      transparent 22%,
+      transparent 78%,
+      rgba(0, 0, 0, 0.14)
+    ),
+    var(--tone);
+  animation: uzt-book 0.7s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s) both;
+}
+.uzt-book::after {
+  content: "";
+  position: absolute;
+  inset-inline: 22%;
+  bottom: 16%;
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.35);
+}
+.uzt-book b {
+  margin-top: 10px;
+  height: fit-content;
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: rgba(18, 17, 23, 0.85);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+@keyframes uzt-book {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+.uzt-shelf-board {
+  width: 100%;
+  height: 6px;
+  margin-top: 2px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Letter tiles */
+.uzt-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: min(62vw, 28vh, 250px);
+}
+.uzt-tile {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: clamp(20px, 3.6vh, 30px);
+  font-weight: 700;
+  animation: uzt-pop 0.5s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s) both;
+}
+.uzt-tile-found {
+  border-color: transparent;
+  background: #fff;
+  color: #121117;
+}
+.uzt-tile-mark svg {
+  width: 42%;
+  fill: #3c82f6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uzt,
+  .uzt *,
+  .uzt *::before,
+  .uzt *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.uzt:focus {
+  outline: none;
+}

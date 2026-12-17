@@ -26,6 +26,7 @@ import { useAuth } from "@/hooks/useAuth";
 import { setAuthNavigator } from "@/lib/auth-dialog";
 import { DeferredOverlays } from "@/components/DeferredOverlays";
 import { AnnouncementBar } from "@/components/AnnouncementBar";
+import { TourLauncher } from "@/components/tour/TourStrip";
 import { LearnerViewBar } from "@/components/LearnerViewBar";
 import { ACTUAL_SIGNIN_EVENT } from "@/lib/actual-signin";
 import { alwaysMotionBootScript } from "@/lib/always-motion";
@@ -402,6 +403,7 @@ function RootComponent() {
           </AppScope>
           <GlobalFooter />
           <DeferredOverlays />
+          <TourLauncher />
           <LearnerViewBar />
           <LanguageSplashGate />
         </LanguageProvider>
@@ -479,9 +481,13 @@ function DeviceTracker() {
         ]);
         const { data } = await supabase.auth.getSession();
         if (!data.session || cancelled) return;
-        void supabase.from("user_login_events").insert({ user_id: data.session.user.id }).then(
-          () => {}, () => {},
-        );
+        void supabase
+          .from("user_login_events")
+          .insert({ user_id: data.session.user.id })
+          .then(
+            () => {},
+            () => {},
+          );
         const deviceId = getOrCreateDeviceId();
         const res = await recordDevice({ data: { deviceId } }).catch(() => null);
         if (cancelled) return;
@@ -500,7 +506,9 @@ function DeviceTracker() {
       }
     }
 
-    const onSignIn = () => { void ping(); };
+    const onSignIn = () => {
+      void ping();
+    };
     window.addEventListener(ACTUAL_SIGNIN_EVENT, onSignIn);
 
     return () => {
