@@ -31,18 +31,31 @@ type Pick = {
   lesson: string;
   /** The text the learner selects (inside one piece of the guide), or the section for a summary. */
   text?: string;
+  /** Or several whole pieces selected together (a rule and its example), as the learner did. */
+  texts?: string[];
   section?: number;
   actions: StudyAction[];
 };
 
 const HELPERS: StudyAction[] = ["gist", "each_word"];
 
-// Kept small on purpose (about 4 model calls a run): the case a learner reported in Dec 2026, a
-// rule about du whose example says ich, and the summary of that part of the lesson.
+// Kept small on purpose (about 6 model calls a run). Dec 17 2026: a learner selected the du rule
+// with its example («Ich heiße Sara…») and pressed «فهّمني»; the answer repeated the guide and
+// never said what du or ich mean. That selection comes first, then a question, a lone word, the
+// Sie rule, and one word-by-word table to check nothing else changed.
 const PICKS: Pick[] = [
-  { lesson: "A1-U01-S1", text: "Ich heiße Sara und ich komme aus Jordanien.", actions: HELPERS },
+  {
+    lesson: "A1-U01-S1",
+    texts: [
+      "مع الأصدقاء والعائلة نستعمل du ونقول الاسم الأول.",
+      "Ich heiße Sara und ich komme aus Jordanien.",
+    ],
+    actions: ["gist"],
+  },
   { lesson: "A1-U01-S1", text: "Woher kommst du?", actions: ["gist"] },
-  { lesson: "A1-U01-S1", section: 1, actions: ["summarize_section"] },
+  { lesson: "A1-U01-S1", text: "du", actions: ["gist"] },
+  { lesson: "A1-U01-S1", text: "مع شخص لا نعرفه، أو في العمل", actions: ["gist"] },
+  { lesson: "A1-U01-S1", text: "Ich heiße Sara und ich komme aus Jordanien.", actions: ["each_word"] },
 ];
 
 const sql = readFileSync(MIGRATION, "utf8");
@@ -61,16 +74,25 @@ for (const pick of PICKS) {
     .map((item) => item.text || item.text_ar || "")
     .filter(Boolean);
   const all = guideSegments(content);
+  const find = (text: string) => {
+    // A lone word is looked for as a whole word inside a German line («du» in «Wie heißt du?»).
+    const word = /^\p{L}+$/u.test(text) ? new RegExp(`(^|\\P{L})${text}(\\P{L}|$)`, "u") : null;
+    const piece = all.find((segment) => (word ? word.test(segment.text) : segment.text.includes(text)));
+    if (!piece) throw new Error(`«${text}» is not in ${pick.lesson}`);
+    return piece;
+  };
   const selection = pick.section
     ? { segIds: [`s${pick.section}.h`], exact: "" }
-    : (() => {
-        const piece = all.find((segment) => segment.text.includes(pick.text as string));
-        if (!piece) throw new Error(`«${pick.text}» is not in ${pick.lesson}`);
-        return { segIds: [piece.seg], exact: pick.text as string };
-      })();
+    : pick.texts
+      ? (() => {
+          const pieces = pick.texts.map(find);
+          return { segIds: pieces.map((piece) => piece.seg), exact: pieces.map((piece) => piece.text).join(" ") };
+        })()
+      : { segIds: [find(pick.text as string).seg], exact: pick.text as string };
   for (const action of pick.actions) {
     const resolved = resolveSelection(content, selection, action, objectives);
-    if (!resolved.ok) throw new Error(`${pick.lesson} «${pick.text}» ${action}: ${resolved.code}`);
+    if (!resolved.ok)
+      throw new Error(`${pick.lesson} «${pick.text ?? pick.texts}» ${action}: ${resolved.code}`);
     // The site refuses an action that does not suit the selection; so does the probe.
     if (action !== "summarize_section" && !availableActions(resolved.kind).includes(action)) {
       cases.push({ id: `${pick.lesson} ${action} «${resolved.quote}»`, skipped: resolved.kind });
@@ -81,6 +103,7 @@ for (const pick of PICKS) {
       action,
       kind: resolved.kind,
       quote: resolved.quote,
+      context: resolved.context,
       request: textRequest({
         action,
         language: "automatic",
