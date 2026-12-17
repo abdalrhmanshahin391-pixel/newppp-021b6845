@@ -31,7 +31,6 @@ import {
   Send,
   Sparkles,
   Square,
-  X,
   ArrowLeft,
 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
@@ -189,14 +188,17 @@ function YouBubble({
       }}
     >
       {body}
-      {(mark === "ok" || mark === "fix") && (
+      {mark && (
+        // A green check when the line is right (with its ding); «?» otherwise: red for a mistake,
+        // amber for a line to see in the language being learned or to check. A tap shows the
+        // right sentence (SentenceCoach.tsx).
         <span
           className="sc-mark"
-          data-mark={mark}
+          data-mark={mark === "ok" || mark === "fix" ? mark : "ask"}
           data-fresh={fresh && mark === "ok" ? "" : undefined}
           aria-hidden="true"
         >
-          {mark === "ok" ? <Check size={13} strokeWidth={3.2} /> : <X size={13} strokeWidth={3.2} />}
+          {mark === "ok" ? <Check size={13} strokeWidth={3.2} /> : "?"}
         </span>
       )}
     </div>

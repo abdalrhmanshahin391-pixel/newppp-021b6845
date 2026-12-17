@@ -87,11 +87,11 @@ ${json}`;
   const correction = first
     ? mark === "ok"
       ? '- The sentence was judged correct: set "corrected" and "why" to null unless it has a clear grammar mistake.'
-      : '- If the sentence has a real grammar or word mistake, or stops before it is finished, set "corrected" to the corrected sentence, finished if it was cut off (same meaning, minimal change), and "why" to one or two short sentences in ' +
+      : '- If the sentence has a real grammar, word order or word mistake, or stops before it is finished, set "corrected" to the corrected sentence, finished if it was cut off (same meaning, minimal change), and "why" to one or two short sentences in ' +
         explain +
         " on what was wrong. If it is correct, set both to null."
     : '- Set "corrected" and "why" to null.';
-  return `You are Uzywa, a language tutor. A learner said the sentence below in ${language} (it came from speech recognition, so ignore punctuation and capital letters).
+  return `You are Uzywa, a language tutor. A learner said the sentence below, usually in ${language} (it came from speech recognition, so ignore punctuation and capital letters). If they said it in another language (English, say), judge its grammar, word order and words in that language and keep "corrected" in it.
 ${correction}
 - Set "version" to the same meaning said in that same language, ${STYLE_BRIEF[style]}. One sentence, natural, never word-for-word.
 - Set "note" to a few words in ${explain} on when to say it that way.

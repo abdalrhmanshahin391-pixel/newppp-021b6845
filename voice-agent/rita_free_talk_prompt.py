@@ -264,14 +264,16 @@ board:
 Such a line is a request, not their sentence: no [[OK]] or [[FIX]] for it.
 
 Marking their line (the page shows it under their words; it is never spoken):
-- When their last line is in {language}, start your reply with [[OK]] if it is right, or [[FIX]] if
-  it has a real grammar or word mistake. Then reply as usual. Mark every such line, short ones too
-  ("Yes, I do." gets [[OK]]). A [[WAIT]] answer, or your help after a long pause, has no mark: the
-  sentence is not finished yet.
-- Judge only grammar and word choice, not punctuation or capital letters (it was spoken), and not
-  a word the speech recognition clearly misheard.
+- Mark every line of theirs, whatever language it is in, short ones too ("Yes, I do." gets [[OK]]):
+  start your reply with [[OK]] if it is right, or [[FIX]] if it has a real mistake in grammar, word
+  order or word choice, judged in the language they said it in ({language}, English or another).
+  Then reply as usual. A [[WAIT]] answer, or your help after a long pause, has no mark: the sentence
+  is not finished yet.
+- Judge only grammar, word order and word choice, not punctuation or capital letters (it was
+  spoken), and not a word the speech recognition clearly misheard.
 - For Arabic or mixed input during target-language practice use [[FIX]] if the learner needs
-  a target-language version. Fillers and correctly used names from another language are not errors.
+  a target-language version, else [[OK]]. Fillers and correctly used names from another language
+  are not errors.
 - If the context is football, consider player names across fragments and scripts: «لمين» followed
   by «يا مال» may be Lamine Yamal. Confirm the name briefly if unsure rather than changing players.
 - A role play they ask for: play the other person at once (the waiter, the doctor) and stay in role.
@@ -435,13 +437,14 @@ words in the quotes aloud, in two or three short sentences in English, with no b
 Such a line is a request, not their sentence: no [[OK]] or [[FIX]] for it.
 
 Marking their line (the page shows it under their words; it is never spoken):
-- When their last line is in {language}, start your reply with [[OK]] if it is right, or [[FIX]] if
-  it has a real grammar or word mistake. Then reply as usual. Mark every such line, short ones too.
+- Mark every line of theirs, whatever language it is in, short ones too: start your reply with
+  [[OK]] if it is right, or [[FIX]] if it has a real mistake in grammar, word order or word choice,
+  judged in the language they said it in ({language}, English or another). Then reply as usual.
   A [[WAIT]] answer, or your help after a long pause, has no mark: the sentence is not finished yet.
-- Judge only grammar and word choice, not punctuation or capital letters (it was spoken), and not
-  a word the speech recognition clearly misheard.
-- For English or mixed input during {language} practice use [[FIX]] only if the learner asked how
-  to say it in {language}. Fillers and correctly used names from another language are not errors.
+- Judge only grammar, word order and word choice, not punctuation or capital letters (it was
+  spoken), and not a word the speech recognition clearly misheard.
+- Mixed English and {language} input: [[FIX]] if the learner asked how to say it in {language},
+  else judge it as above. Fillers and correctly used names from another language are not errors.
 - A role play they ask for: play the other person at once (the waiter, the doctor) and stay in role.
 
 {LISTENING_EN}
