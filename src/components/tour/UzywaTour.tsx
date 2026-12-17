@@ -18,8 +18,8 @@ import { markTourSeen } from "@/lib/uzywa-tour";
 import "./uzywa-tour.css";
 
 /**
- * The tour of Uzywa (Dec 2026, the owner's request): ten full-screen slides on a dark sky, that
- * turn with a swipe, the arrows, the keys or the bar of steps at the top. Each slide is either
+ * The tour of Uzywa (Dec 2026, the owner's request): ten slides on a dark sky in a square window
+ * over the page (the shade around it closes it), that turn with a swipe, the arrows, the keys or the bar of steps at the top. Each slide is either
  * Emith with a few lines, or a few lines with a small calm drawing of the feature behind them,
  * drawn here from the product's own pieces (its cube, its chat bubbles, its wheel's names). No
  * screenshots, so nothing goes stale when a page changes.
@@ -446,6 +446,10 @@ export function UzywaTour({ onClose }: { onClose: () => void }) {
     go(index + (forward ? 1 : -1));
   };
 
+  // A press that starts and ends on the shade around the window closes it (not a swipe that
+  // ends there).
+  const downOnShade = useRef(false);
+
   const [a, b, c, d] = slide.sky;
   const count = (n: number) => String(n).padStart(2, "0");
 
@@ -462,6 +466,10 @@ export function UzywaTour({ onClose }: { onClose: () => void }) {
         onClose();
       }}
       onKeyDown={onKeyDown}
+      onPointerDownCapture={(e) => (downOnShade.current = e.target === e.currentTarget)}
+      onClick={(e) => {
+        if (e.target === e.currentTarget && downOnShade.current) onClose();
+      }}
     >
       <div
         className="uzt-sky"

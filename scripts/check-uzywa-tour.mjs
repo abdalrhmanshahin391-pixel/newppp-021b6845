@@ -1,9 +1,10 @@
 // The tour of Uzywa: the ink strip above the real header (ProHeader) and the ten slides it opens,
 // on a plain page with fixture account data (no account, voice provider or database).
 // Checks, on a phone, an iPad both ways and a laptop, in Arabic and English: the strip shows and
-// opens the tour, the slides turn with the button, the keys (flipped right to left) and a swipe,
+// opens the tour as a window in the middle of the page (never the whole screen), the slides turn with the button, the keys (flipped right to left) and a swipe,
 // nothing spills off the screen or runs under the controls, Esc closes it and gives focus back,
-// and after the last slide the strip stays shut.
+// after the last slide the strip stays shut, and a signed-out visitor sees the tour open by
+// itself two seconds after the page loads, once, and never on the sign-in page.
 // PRINT_PREVIEW=1 prints small JPEG copies into the log for readers who can't download artifacts.
 import assert from "node:assert/strict";
 import { build } from "esbuild";
@@ -165,7 +166,7 @@ const SIZES = [
 ];
 const SLIDES = 10;
 
-/** Nothing of the slide sits off the screen, under the controls or over another part. */
+/** Nothing of the slide sits outside the window, under the controls or over another part. */
 const layout = (page) =>
   page.evaluate(() => {
     const box = (sel) => document.querySelector(sel)?.getBoundingClientRect();
@@ -175,18 +176,19 @@ const layout = (page) =>
     const copy = box(".uzt-copy");
     const bottom = box(".uzt-bottom");
     const top = box(".uzt-top");
-    const w = innerWidth;
-    const h = innerHeight;
+    const t = tour.getBoundingClientRect();
     const issues = [];
     if (tour.scrollWidth > tour.clientWidth + 1) {
       const wide = [...tour.querySelectorAll("*")]
         .filter((el) => {
           const r = el.getBoundingClientRect();
-          return r.width && (r.left < -1 || r.right > w + 1) && !el.closest(".uzt-sky");
+          return (
+            r.width && (r.left < t.left - 1 || r.right > t.right + 1) && !el.closest(".uzt-sky")
+          );
         })
         .slice(0, 4)
         .map((el) => el.tagName.toLowerCase() + "." + String(el.className).split(" ")[0]);
-      issues.push("tour is wider than the screen: " + (wide.join(" ") || "?"));
+      issues.push("tour is wider than its window: " + (wide.join(" ") || "?"));
     }
     for (const [name, r] of [
       ["art", artInner],
@@ -194,8 +196,9 @@ const layout = (page) =>
       ["bottom", bottom],
     ]) {
       if (!r) continue;
-      if (r.left < -1 || r.right > w + 1) issues.push(`${name} spills sideways`);
-      if (r.top < -1 || r.bottom > h + 1) issues.push(`${name} spills off the screen`);
+      if (r.left < t.left - 1 || r.right > t.right + 1) issues.push(`${name} spills sideways`);
+      if (r.top < t.top - 1 || r.bottom > t.bottom + 1)
+        issues.push(`${name} spills out of the window`);
     }
     if (copy && bottom && copy.bottom > bottom.top + 1) issues.push("copy runs under the controls");
     if (artInner && top && artInner.top < top.bottom - 1) issues.push("drawing runs under the top");
@@ -205,6 +208,18 @@ const layout = (page) =>
           .length > 1;
       if (!wide && artInner.bottom > copy.top + 1) issues.push("drawing overlaps the words");
     }
+    return issues;
+  });
+
+/** The tour is a window: smaller than the screen on both sides, in the middle, page shaded. */
+const windowed = (page) =>
+  page.evaluate(() => {
+    const t = document.querySelector("dialog.uzt").getBoundingClientRect();
+    const issues = [];
+    if (t.width >= innerWidth - 8 || t.height >= innerHeight - 8) issues.push("fills the screen");
+    if (Math.abs(t.left - (innerWidth - t.right)) > 2) issues.push("not centred across");
+    if (Math.abs(t.top - (innerHeight - t.bottom)) > 2) issues.push("not centred down");
+    if (t.width > 642 || t.height > 682) issues.push(`too big: ${t.width}x${t.height}`);
     return issues;
   });
 
@@ -243,6 +258,10 @@ try {
       await page.keyboard.press("Enter");
       await page.locator("dialog.uzt[open]").waitFor();
       assert.equal(await current(page), 0);
+      {
+        const issues = await windowed(page);
+        assert.deepEqual(issues, [], `${tag} window: ${issues.join(", ")}`);
+      }
 
       const printAll =
         (size.name === "phone" && lang === "ar") ||
@@ -333,13 +352,62 @@ try {
     const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     const page = await context.newPage();
     page.on("pageerror", (e) => errors.push(`close: ${e.message}`));
-    await page.goto(`${origin}/?lang=en&anon=1`);
+    await page.goto(`${origin}/?lang=en`);
     await page.locator('.uz-tour-strip[data-shown="true"]').waitFor();
     await page.locator(".uz-tour-strip-close").click();
     await page.locator('.uz-tour-strip[data-shown="false"]').waitFor();
     await page.reload();
     await page.waitForTimeout(800);
     assert.equal(await page.locator('.uz-tour-strip[data-shown="true"]').count(), 0);
+    await context.close();
+  }
+
+  // A signed-out visitor: the tour opens by itself two seconds after the page, as a window, once.
+  for (const size of SIZES) {
+    for (const lang of ["ar", "en"]) {
+      const tag = `${size.name}-${lang}`;
+      const context = await browser.newContext({
+        viewport: { width: size.width, height: size.height },
+        hasTouch: size.touch,
+        isMobile: size.touch && size.width < 800,
+      });
+      const page = await context.newPage();
+      page.on("pageerror", (e) => errors.push(`auto ${tag}: ${e.message}`));
+      // Not on the sign-in page.
+      await page.goto(`${origin}/login?lang=${lang}&anon=1`);
+      await page.locator(".rh-bar").waitFor();
+      await page.waitForTimeout(3200);
+      assert.equal(await page.locator("dialog.uzt").count(), 0, `${tag}: no tour on /login`);
+      // On any other page, after about two seconds.
+      const started = Date.now();
+      await page.goto(`${origin}/?lang=${lang}&anon=1`);
+      await page.locator("dialog.uzt[open]").waitFor({ timeout: 6000 });
+      const waited = Date.now() - started;
+      assert.ok(waited >= 1900, `${tag}: opened after ${waited}ms, before two seconds`);
+      await page.waitForTimeout(900);
+      const issues = [...(await windowed(page)), ...(await layout(page))];
+      assert.deepEqual(issues, [], `${tag} auto: ${issues.join(", ")}`);
+      await shot(page, `${tag}-auto`, true);
+      // Pressing the shade around the window closes it.
+      const t = await page.locator("dialog.uzt").boundingBox();
+      await page.mouse.click(Math.max(2, t.x / 2), Math.max(2, t.y / 2));
+      await page.locator("dialog.uzt").waitFor({ state: "detached" });
+      // Only once: not again on the next page.
+      await page.reload();
+      await page.locator(".rh-bar").waitFor();
+      await page.waitForTimeout(3200);
+      assert.equal(await page.locator("dialog.uzt").count(), 0, `${tag}: opens by itself once`);
+      await context.close();
+    }
+  }
+  // A signed-in member never sees it open by itself (the main run above starts signed in too).
+  {
+    const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+    const page = await context.newPage();
+    await page.goto(`${origin}/?lang=ar`);
+    await page.locator(".rh-bar").waitFor();
+    await page.waitForTimeout(3200);
+    assert.equal(await page.locator("dialog.uzt").count(), 0, "signed in: no tour by itself");
     await context.close();
   }
 
