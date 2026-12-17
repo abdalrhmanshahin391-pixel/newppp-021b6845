@@ -4,7 +4,7 @@
 // network. Saves screenshots at 390, 834, 1194 and 1280, in English and Arabic, to
 // output/library-preview (LABEL=before saves them under a "before-" name, for a run on main's code).
 // Fails on page errors, sideways scrolling, remote requests, a missing shelf or book of the week,
-// and, when the painted night is on the page, a picture of it that did not load.
+// and, on the dark page, a missing cup of tea or a page that is not the sign-in page's black.
 // Run: PLAYWRIGHT_MODULE=… node scripts/check-library-look.mjs   (--serve to open it by hand)
 import { build } from "esbuild";
 import { compile } from "@tailwindcss/node";
@@ -327,18 +327,16 @@ try {
         false,
         `${name}: sideways scroll`,
       );
-      if (await page.locator(".ln-night").count()) {
-        const broken = await page.evaluate(() =>
-          [...document.querySelectorAll(".ln-night img")]
-            .filter((img) => !img.complete || img.naturalWidth === 0)
-            .map((img) => img.getAttribute("src")),
+      // The sign-in page's black with the cup of tea (since Dec 2026), when this branch has it.
+      if (await page.locator(".lb-dark").count()) {
+        assert.equal(await page.locator(".lt-tea svg").count(), 1, `${name}: cup of tea`);
+        assert.equal(
+          await page.evaluate(
+            () => getComputedStyle(document.querySelector(".lb-dark")).backgroundColor,
+          ),
+          "rgb(12, 12, 16)",
+          `${name}: black page`,
         );
-        assert.deepEqual(broken, [], `${name}: night pictures`);
-        if (lang === "en")
-          assert.ok(
-            await page.evaluate(() => document.fonts.check('500 48px "Uzywa Story"')),
-            `${name}: storybook font`,
-          );
       }
       await page.screenshot({ path: resolve(out, `${name}-top.png`) });
       await page.screenshot({ path: resolve(out, `${name}-full.png`), fullPage: true });
