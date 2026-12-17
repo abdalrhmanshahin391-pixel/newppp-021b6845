@@ -1163,6 +1163,18 @@ at a time (flashcards first, then the study tools, the German Lab, account / pri
 
 ## Library (`/books`, `/admin/books`)
 
+**Opening a book (Dec 2026, owner's request, `BookOpening.tsx`, `book-opening.css`, under `.bov`).**
+While a library book or the reader's own PDF opens, a black screen in black, white and greys only
+(no gold, navy or cream): an open white book whose right page turns slowly every 4s, Uzywa's cube
+in white with black eyes looking over the book's top (the live `RitaCube`, thinking), and Emith in
+greys (`emith-think`, grayscale filter, her white sticker edge) standing beside it on the start
+side. Under them the book's title (white 86%, 17px), the status line («عم بنزّل الكتاب… 40%») and a
+thin white bar (real share when known, a slow sweep otherwise). Arabic books turn from the other
+side. The reader mounts underneath once the book is ready and the screen has shown for 2.2s
+(0.9s with reduced motion), so a fast book still gets its moment; then Emith cheers, the words fade
+(0.75s) and the screen fades (0.6s). Errors skip it and show the plain message as before. Reduced
+motion: nothing turns or floats, fades only.
+
 **The library at night (Dec 2026, owner's request, `library-night.css` and `LibraryNight.tsx`,
 under `.lb.lb-night`).** A painted storybook mood on top of the home page's look below: an original
 night, not a copy of any book's art (no characters, castles, logos or lettering from anything known).

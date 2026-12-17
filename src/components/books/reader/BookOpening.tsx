@@ -1,53 +1,131 @@
-// What a book shows while it opens: the reader's own layout (the top bar, Uzywa's column beside an
-// empty page), with Uzywa's cube thinking in its usual place and one line saying what is
-// happening. When the book is ready the reader takes its place with the cube where it already was,
-// so opening feels like one screen settling rather than a loading screen and then another page.
-import { Link } from "@tanstack/react-router";
-import { ArrowRight } from "lucide-react";
-import { useState } from "react";
-import { BookRitaColumn } from "./BookRitaColumn";
-import { readSplit, useWide } from "./reader-layout";
-import "./book-reader.css";
+// What a book shows while it opens (Dec 2026, the owner's request): a calm black-and-white screen
+// with an open book whose page turns, Uzywa's cube in white looking over it, Emith (in greys)
+// standing beside it, the book's title and how far the opening is (styles in book-opening.css).
+//
+// The route puts the reader underneath once the book is ready and this screen has had its moment
+// (MIN_MS, so a fast book still shows it); then Emith cheers, the words fade, the screen fades
+// away, and `onGone` lets the route drop it.
+import { useEffect, useRef, useState } from "react";
+import type { OrbLevels } from "@/components/rita-live/VoiceOrb";
+import { RitaCube } from "@/components/rita-study/RitaCube";
+import "./book-opening.css";
 
-export function BookOpening({ title, status }: { title: string; status: string }) {
-  const wide = useWide(900);
-  const [split] = useState(() => readSplit() ?? { rita: 40, book: 60 });
-  const column = (
-    <div className="flex h-full min-h-0 flex-col bg-white" dir="rtl">
-      <BookRitaColumn answers={[]} onRetry={() => undefined} hint={status} thinking />
-    </div>
-  );
+/** The least time the screen shows, from when it first appears. */
+const MIN_MS = 2200;
+const MIN_REDUCED_MS = 900;
+/** Emith, from the home page's pictures (white sticker edge, shown in greys here). */
+const EMITH_THINK = "/media/home/emith/emith-think.webp";
+const EMITH_CHEER = "/media/home/emith/emith-cheer.webp";
+/** Emith cheers and the words fade, then the screen fades. */
+const SETTLE_MS = 750;
+const FADE_MS = 600;
+
+export function BookOpening({
+  ar,
+  title,
+  status,
+  share = null,
+  rtlBook = false,
+  ready = false,
+  onReveal,
+  onGone,
+}: {
+  /** The screen's own words in Arabic (else English). */
+  ar: boolean;
+  title: string;
+  status: string;
+  /** How much of the file has come, 0..1, when that is known. */
+  share?: number | null;
+  /** An Arabic book turns its page from the other side. */
+  rtlBook?: boolean;
+  /** The book is ready to be read. */
+  ready?: boolean;
+  /** The screen's moment is over and the book is ready: put the reader underneath now. */
+  onReveal?: () => void;
+  /** The screen has faded away. */
+  onGone?: () => void;
+}) {
+  const [shownAt] = useState(() => Date.now());
+  const [phase, setPhase] = useState<"wait" | "settle" | "fade">("wait");
+  const levels = useRef<OrbLevels>({ input: 0, output: 0 });
+  const callbacks = useRef({ onReveal, onGone });
+  callbacks.current = { onReveal, onGone };
+
+  useEffect(() => {
+    if (!ready || phase !== "wait") return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const left = Math.max(0, (reduced ? MIN_REDUCED_MS : MIN_MS) - (Date.now() - shownAt));
+    const timer = window.setTimeout(() => {
+      callbacks.current.onReveal?.();
+      setPhase("settle");
+    }, left);
+    return () => window.clearTimeout(timer);
+  }, [ready, phase, shownAt]);
+
+  useEffect(() => {
+    if (phase === "settle") {
+      const timer = window.setTimeout(() => setPhase("fade"), SETTLE_MS);
+      return () => window.clearTimeout(timer);
+    }
+    if (phase === "fade") {
+      const timer = window.setTimeout(() => callbacks.current.onGone?.(), FADE_MS);
+      return () => window.clearTimeout(timer);
+    }
+  }, [phase]);
+
+  const known = share !== null && share > 0 && share < 1;
+
   return (
     <div
-      className="edith-premium bkr-shell flex h-[100dvh] flex-col bg-white text-[var(--pp-ink)]"
-      dir="rtl"
-      aria-busy="true"
+      className={`bov${phase !== "wait" ? " is-ready" : ""}${phase === "fade" ? " is-gone" : ""}`}
+      dir={ar ? "rtl" : "ltr"}
+      aria-busy={phase === "wait"}
     >
-      <header className="st-top">
-        <Link to="/books" className="st-top-btn" aria-label="رجوع للمكتبة">
-          <ArrowRight size={15} aria-hidden="true" />
-          <span className="hidden sm:inline">المكتبة</span>
-        </Link>
-        <p className="bkr-title" dir="auto">
-          {title}
-        </p>
-      </header>
-      <div className="st-work relative flex min-h-0 flex-1 flex-col">
-        {wide ? (
-          <div className="st-split flex min-h-0 flex-1" dir="ltr">
-            <div className="min-h-0" style={{ flexBasis: `${split.rita}%` }}>
-              {column}
+      <div className="bov-center">
+        <div className="bov-scene" aria-hidden="true">
+          <div className="bov-emith">
+            <img
+              src={EMITH_THINK}
+              alt=""
+              decoding="async"
+              className={phase === "wait" ? "" : "is-hidden"}
+            />
+            <img
+              src={EMITH_CHEER}
+              alt=""
+              decoding="async"
+              className={phase === "wait" ? "is-hidden" : ""}
+            />
+          </div>
+          <div className="bov-reading">
+            <div className="bov-cube">
+              <RitaCube levelsRef={levels} mode="thinking" label="" active={phase === "wait"} />
             </div>
-            <div className="st-divider" aria-hidden="true">
-              <span className="st-grip" />
-            </div>
-            <div className="bkr-pane min-h-0 flex-1" style={{ flexBasis: `${split.book}%` }}>
-              <div className="bkr-opening-page" aria-hidden="true" />
+            <div className="bov-stage">
+              <div className={`bov-book${rtlBook ? " is-rtl" : ""}`}>
+                <div className="bov-left" />
+                <div className="bov-right" />
+                <div className="bov-leaf">
+                  <div className="bov-face bov-page" />
+                  <div className="bov-face bov-page is-back" />
+                </div>
+              </div>
             </div>
           </div>
-        ) : (
-          <div className="min-h-0 flex-1">{column}</div>
-        )}
+        </div>
+        <div className="bov-words">
+          {title && (
+            <p className="bov-title" dir="auto">
+              {title}
+            </p>
+          )}
+          <div className="bov-status">
+            <span role="status">{status}</span>
+            <span className={`bov-bar${known ? "" : " is-wait"}`} aria-hidden="true">
+              <span style={known ? { transform: `scaleX(${share})` } : undefined} />
+            </span>
+          </div>
+        </div>
       </div>
     </div>
   );

@@ -104,8 +104,13 @@ function MyBookRoute() {
     [ready, source],
   );
 
-  if (reader && source && user)
-    return (
+  // The opening screen stays over the reader until it has had its moment (BookOpening.tsx):
+  // "on" while it shows alone, "reveal" while it fades with the reader underneath, then "off".
+  const [veil, setVeil] = useState<"on" | "reveal" | "off">("on");
+  useEffect(() => setVeil("on"), [bookId]);
+
+  const readerView =
+    reader && source && user ? (
       <>
         <BookReader
           key={reader.id}
@@ -117,7 +122,7 @@ function MyBookRoute() {
         />
         {debug && <DebugPanel source={source} />}
       </>
-    );
+    ) : null;
 
   const missing = book.isError || book.data === null || (book.data && book.data.status !== "ready");
   const message = missing
@@ -129,8 +134,26 @@ function MyBookRoute() {
         ? "ما قدرت أفتح ملف الكتاب. تأكد من النت وجرّب كمان مرة."
         : "The book's file could not be opened. Check the connection and try again."
       : "";
+  // One shape throughout (the reader first), so the reader is never mounted twice.
   if (!message)
-    return <BookOpening title={book.data?.title ?? ""} status={openingLine(stage, ui === "ar")} />;
+    return (
+      <>
+        {veil !== "on" && readerView}
+        {(veil !== "off" || !readerView) && (
+          <BookOpening
+            key={bookId}
+            ar={ui === "ar"}
+            title={book.data?.title ?? ""}
+            status={openingLine(stage, ui === "ar")}
+            share={stage?.step === "file" ? stage.share : null}
+            rtlBook={source?.manifest.dir === "rtl"}
+            ready={Boolean(readerView)}
+            onReveal={() => setVeil("reveal")}
+            onGone={() => setVeil("off")}
+          />
+        )}
+      </>
+    );
   return (
     <div
       className="edith-premium grid min-h-[100dvh] place-items-center bg-[#f4f4f8] p-6 text-[var(--pp-ink)]"
