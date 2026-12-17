@@ -2,6 +2,8 @@
 // «[cube] page name» above a headline whose words come in one after another (Arabic words are never
 // split into letters), and one muted line under it. Used by /learn, /games and /spaces; the cards
 // under it keep their own look. `children` (optional) sit under the lead, e.g. the join bar on /spaces.
+// `art` (optional) replaces the field of marks with a page's own painted backdrop, and `className`
+// adds a modifier to the section (the library's night sky uses both).
 import { useRef, type CSSProperties, type ReactNode } from "react";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import { useShown } from "@/components/home/procreate/ag-hooks";
@@ -13,11 +15,15 @@ export function PageHero({
   title,
   lead,
   children,
+  art,
+  className,
 }: {
   kicker: string;
   title: string;
   lead: string;
   children?: ReactNode;
+  art?: ReactNode;
+  className?: string;
 }) {
   const section = useRef<HTMLElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -26,8 +32,8 @@ export function PageHero({
   useDotField(section, canvas);
   const words = title.split(/\s+/).filter(Boolean);
   return (
-    <section ref={section} className="ph-hero">
-      <canvas ref={canvas} className="ph-field" aria-hidden="true" />
+    <section ref={section} className={className ? `ph-hero ${className}` : "ph-hero"}>
+      {art ?? <canvas ref={canvas} className="ph-field" aria-hidden="true" />}
       <div className="ph-in">
         <p className="ph-kicker">
           <span className="ph-cube" aria-hidden="true">
