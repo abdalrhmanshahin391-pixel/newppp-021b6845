@@ -1,21 +1,14 @@
 import { Volume2 } from "lucide-react";
-import { useCallback, useLayoutEffect, useRef, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import { splitSheet } from "@/lib/rita-sheet";
 import { parseParagraph, splitParagraphs, textDirection, type ChatSegment } from "./chat-text";
-import { revealMask, revealTokens, tokenDirection } from "./chat-reveal";
+import { revealTokens } from "./chat-reveal";
 import { RitaSheet } from "./RitaSheet";
 import "./chat-reveal.css";
 
-/**
- * Where a line being written is now, in shown characters (chat-reveal.ts): its edge (`cursor`)
- * and how far its letters are full (`solid`). The clock (ChatReveal.tsx) moves them every frame
- * and calls each painter, which draws them onto the words without a React render.
- */
-export type RevealFrame = { cursor: number; solid: number; painters: Set<() => void> };
-
-/** A line being written: how many of its pieces show, from which piece they are drawn in, and
- *  the frame that says how far the drawing has got. */
-export type ChatReveal = { visible: number; animateFrom: number; frame: RevealFrame };
+/** A line being written: how many of its pieces show, and from which piece on they fade in
+ *  (pieces already there when the line first showed do not fade in again). */
+export type ChatReveal = { visible: number; animateFrom: number };
 
 /**
  * One chat message, set out cleanly: it reads in the direction of its main
@@ -141,12 +134,9 @@ function renderSegment(
 
 /**
  * The line while it is being written: the same paragraphs, segments and chips as the finished
- * line, cut into words (chat-reveal.ts). Only the pieces the edge has reached are there. The ones
- * from `animateFrom` on are drawn in by a soft mask that sweeps across their letters, from the
- * first letter to the last in the way they read: full behind the edge, light at it, nothing past
- * it (chat-reveal's revealMask). Whole words keep their joined Arabic shapes. The mask is set
- * straight on each word every frame (the painter below), before the page paints, so a new word
- * never flashes in full. Each piece keeps its place (its key), so a word already there stays.
+ * line, cut into words (chat-reveal.ts). Only the words said so far are there; each new one
+ * fades in whole (chat-reveal.css), so Arabic keeps its joined shapes and no word is ever shown
+ * half drawn. Each piece keeps its place (its key), so a word already there stays as it is.
  */
 function RevealedText({
   text,
@@ -160,41 +150,8 @@ function RevealedText({
   reveal: ChatReveal;
 }) {
   const direction = textDirection(text);
-  const all = revealTokens(text);
-  const tokens = all.slice(0, Math.max(0, reveal.visible));
-  const spans = useRef<(HTMLSpanElement | null)[]>([]);
-  const masks = useRef(new WeakMap<HTMLElement, string>());
-  const { frame, animateFrom } = reveal;
-
-  const paint = useCallback(() => {
-    for (let index = animateFrom; index < tokens.length; index += 1) {
-      const element = spans.current[index];
-      if (!element) continue;
-      const token = tokens[index];
-      const mask =
-        revealMask(
-          token.start,
-          token.value.length,
-          frame.solid,
-          frame.cursor,
-          tokenDirection(token),
-        ) ?? "";
-      if (masks.current.get(element) === mask) continue;
-      masks.current.set(element, mask);
-      element.style.setProperty("-webkit-mask-image", mask || null);
-      element.style.setProperty("mask-image", mask || null);
-    }
-    // tokens is rebuilt each render; text and visible say when it changed.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [text, reveal.visible, animateFrom, frame]);
-
-  useLayoutEffect(() => {
-    paint();
-    frame.painters.add(paint);
-    return () => {
-      frame.painters.delete(paint);
-    };
-  }, [frame, paint]);
+  const tokens = revealTokens(text).slice(0, Math.max(0, reveal.visible));
+  const { animateFrom } = reveal;
 
   const paragraphs: { direction: "rtl" | "ltr"; pieces: ReactNode[] }[] = [];
   tokens.forEach((token, index) => {
@@ -204,13 +161,7 @@ function RevealedText({
         ? { kind: "foreign", value: token.value, strong: token.strong }
         : { kind: token.kind === "phrase" ? "bold" : token.kind, value: token.value };
     paragraph.pieces.push(
-      <span
-        key={index}
-        ref={(element) => {
-          spans.current[index] = element;
-        }}
-        className={index >= animateFrom ? "cx-rv" : undefined}
-      >
+      <span key={index} className={index >= animateFrom ? "cx-rv-in" : undefined}>
         {token.kind === "text" ? token.value : renderSegment(segment, 0, token.direction, onPhrase)}
       </span>,
     );

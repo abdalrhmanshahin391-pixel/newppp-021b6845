@@ -1,11 +1,17 @@
-/* A line being written (ChatText's reveal, chat-reveal.ts): a soft edge sweeps across each new
-   word from its first letter to its last, the newest letters still light, the ones behind full,
-   like a voice being written down. The edge is a mask set on each word by the clock
-   (ChatReveal.tsx), so whole words keep their joined Arabic shapes. Nothing here animates by
-   itself: the mask follows her voice. */
-.cx-rv {
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
+/* A line being written (ChatText's reveal, chat-reveal.ts): each word comes in whole, at the
+   moment it is said, with a short soft fade from nothing to full. Only opacity moves, which every
+   browser draws smoothly on inline text, and a word is never cut, so Arabic keeps its joined
+   shapes. The clock (ChatReveal.tsx) decides when a word comes; this only says how. */
+.cx-rv-in {
+  animation: cx-rv-in 160ms ease-out both;
+}
+@keyframes cx-rv-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 /* Before Uzywa's first word is heard: one soft dot where her words will start. */
@@ -27,6 +33,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .cx-rv-in,
   .cx-rv-wait {
     animation: none;
   }
