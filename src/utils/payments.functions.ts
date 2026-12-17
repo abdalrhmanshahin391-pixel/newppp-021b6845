@@ -13,7 +13,7 @@ type PaddlePrice = { id: string; amountCents?: number; currency?: string; status
 /**
  * Why a plan could not be sold. The learner sees a plain message; the reason lets an admin see on
  * the checkout page what to fix (see CheckoutDesign).
- * - no_price: the plan has no Paddle price saved (run the plan sync in Admin > Paddle sync).
+ * - no_price: the plan has no Paddle price saved (press "Send plans to Paddle" in Admin > Uzywa Prices).
  * - not_in_catalog: the saved price is not in the connected Paddle account for this environment.
  * - inactive: the price exists but is archived in Paddle.
  * - unreachable: Paddle could not be reached or refused our API key.

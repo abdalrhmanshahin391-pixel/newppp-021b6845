@@ -28,9 +28,10 @@ export const useLearningLanguage=()=>({code:'en',language:languages[0],languages
   "@/components/language/useUiLanguage": `export const useUiLanguage=()=>window.__lang==='ar'?'ar':'en';`,
   "@/lib/avatars": `export const avatarTone=()=>'#5b6b8c';export const useAvatarUrl=()=>null;`,
   "react-i18next": `export const useTranslation=()=>({t:(k)=>({'nav.settings':'Settings','cms.header.logout':'Log out','cms.header.roleAdmin':'Admin','cms.header.roleUser':'Member'}[k]||k),i18n:{language:window.__lang||'en'}});`,
-  "@tanstack/react-router": `import {createElement} from 'react';export const Link=({to,search,onClick,children,...r})=>createElement('a',{href:typeof to==='string'?to:'/',onClick:(e)=>{e.preventDefault();onClick&&onClick(e)},...r},children);export const useNavigate=()=>()=>{};export const useRouterState=({select})=>select({location:{pathname:window.__path||'/games'}});`,
+  "@tanstack/react-router": `import {createElement} from 'react';export const Link=({to,search,onClick,children,...r})=>createElement('a',{href:typeof to==='string'?to:'/',onClick:(e)=>{e.preventDefault();onClick&&onClick(e)},...r},children);export const useNavigate=()=>()=>{};export const useRouter=()=>({history:{push:()=>{}}});export const useRouterState=({select})=>select({location:{pathname:window.__path||'/games'}});`,
   "@/components/StartLearningLink": `import {createElement} from 'react';export const StartLearningLink=({children,onOpen,...r})=>createElement('a',{href:'/start',onClick:(e)=>{e.preventDefault();onOpen&&onOpen()},...r},children);`,
   "@/components/InstallAppButton": `export const InstallAppButton=()=>null;`,
+  "@/hooks/useSiteNews": `const items=[{id:'w1',kind:'welcome',title_ar:'أهلين! أنا إيمث',title_en:"Hi there, I'm Emith",body_ar:'نص',body_en:'Text',image_path:null,image_url:null,art:'cheer',link_url:'/learn',link_label_ar:null,link_label_en:null,sort_order:1,status:'published',published_at:'2026-12-01T00:00:00Z',created_at:'2026-12-01T00:00:00Z',arrived_at:'2026-12-01T00:00:00Z',unread:true}];export const useSiteNews=()=>({items,unread:2,loading:false,error:null,retry:()=>{},markRead:()=>{}});export const invalidateSiteNews=()=>{};`,
 };
 
 const entry = `
@@ -144,6 +145,7 @@ async function colourOffenders(page) {
     for (const rootEl of roots) {
       for (const el of [rootEl, ...rootEl.querySelectorAll("*")]) {
         if (el.closest(".rh-avatar")) continue; // a person's picture or initial colour
+        if (el.closest(".uz-inbox-badge")) continue; // the inbox's red count (the owner asked for red)
         const cs = getComputedStyle(el);
         if (cs.visibility === "hidden" || cs.display === "none") continue;
         const rect = el.getBoundingClientRect();

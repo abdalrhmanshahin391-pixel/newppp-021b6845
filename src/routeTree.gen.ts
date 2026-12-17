@@ -48,8 +48,8 @@ import { Route as AdminCurriculaRouteImport } from './routes/admin.curricula'
 import { Route as AdminGroupsRouteImport } from './routes/admin.groups'
 import { Route as AdminLanguagesRouteImport } from './routes/admin.languages'
 import { Route as AdminNotificationsRouteImport } from './routes/admin.notifications'
+import { Route as AdminNewsRouteImport } from './routes/admin.news'
 import { Route as AdminOffersRouteImport } from './routes/admin.offers'
-import { Route as AdminPaddleSyncRouteImport } from './routes/admin.paddle-sync'
 import { Route as AdminPeopleRouteImport } from './routes/admin.people'
 import { Route as AdminPlansRouteImport } from './routes/admin.plans'
 import { Route as AdminPromoCodesRouteImport } from './routes/admin.promo-codes'
@@ -311,14 +311,14 @@ const AdminNotificationsRoute = AdminNotificationsRouteImport.update({
   path: '/admin/notifications',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminNewsRoute = AdminNewsRouteImport.update({
+  id: '/admin/news',
+  path: '/admin/news',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AdminOffersRoute = AdminOffersRouteImport.update({
   id: '/admin/offers',
   path: '/admin/offers',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminPaddleSyncRoute = AdminPaddleSyncRouteImport.update({
-  id: '/admin/paddle-sync',
-  path: '/admin/paddle-sync',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminPeopleRoute = AdminPeopleRouteImport.update({
@@ -679,8 +679,8 @@ export interface FileRoutesByFullPath {
   '/admin/groups': typeof AdminGroupsRoute
   '/admin/languages': typeof AdminLanguagesRoute
   '/admin/notifications': typeof AdminNotificationsRoute
+  '/admin/news': typeof AdminNewsRoute
   '/admin/offers': typeof AdminOffersRoute
-  '/admin/paddle-sync': typeof AdminPaddleSyncRoute
   '/admin/people': typeof AdminPeopleRoute
   '/admin/plans': typeof AdminPlansRoute
   '/admin/promo-codes': typeof AdminPromoCodesRoute
@@ -784,8 +784,8 @@ export interface FileRoutesByTo {
   '/admin/groups': typeof AdminGroupsRoute
   '/admin/languages': typeof AdminLanguagesRoute
   '/admin/notifications': typeof AdminNotificationsRoute
+  '/admin/news': typeof AdminNewsRoute
   '/admin/offers': typeof AdminOffersRoute
-  '/admin/paddle-sync': typeof AdminPaddleSyncRoute
   '/admin/people': typeof AdminPeopleRoute
   '/admin/plans': typeof AdminPlansRoute
   '/admin/promo-codes': typeof AdminPromoCodesRoute
@@ -891,8 +891,8 @@ export interface FileRoutesById {
   '/admin/groups': typeof AdminGroupsRoute
   '/admin/languages': typeof AdminLanguagesRoute
   '/admin/notifications': typeof AdminNotificationsRoute
+  '/admin/news': typeof AdminNewsRoute
   '/admin/offers': typeof AdminOffersRoute
-  '/admin/paddle-sync': typeof AdminPaddleSyncRoute
   '/admin/people': typeof AdminPeopleRoute
   '/admin/plans': typeof AdminPlansRoute
   '/admin/promo-codes': typeof AdminPromoCodesRoute
@@ -999,8 +999,8 @@ export interface FileRouteTypes {
     | '/admin/groups'
     | '/admin/languages'
     | '/admin/notifications'
+    | '/admin/news'
     | '/admin/offers'
-    | '/admin/paddle-sync'
     | '/admin/people'
     | '/admin/plans'
     | '/admin/promo-codes'
@@ -1104,8 +1104,8 @@ export interface FileRouteTypes {
     | '/admin/groups'
     | '/admin/languages'
     | '/admin/notifications'
+    | '/admin/news'
     | '/admin/offers'
-    | '/admin/paddle-sync'
     | '/admin/people'
     | '/admin/plans'
     | '/admin/promo-codes'
@@ -1210,8 +1210,8 @@ export interface FileRouteTypes {
     | '/admin/groups'
     | '/admin/languages'
     | '/admin/notifications'
+    | '/admin/news'
     | '/admin/offers'
-    | '/admin/paddle-sync'
     | '/admin/people'
     | '/admin/plans'
     | '/admin/promo-codes'
@@ -1317,8 +1317,8 @@ export interface RootRouteChildren {
   AdminGroupsRoute: typeof AdminGroupsRoute
   AdminLanguagesRoute: typeof AdminLanguagesRoute
   AdminNotificationsRoute: typeof AdminNotificationsRoute
+  AdminNewsRoute: typeof AdminNewsRoute
   AdminOffersRoute: typeof AdminOffersRoute
-  AdminPaddleSyncRoute: typeof AdminPaddleSyncRoute
   AdminPeopleRoute: typeof AdminPeopleRoute
   AdminPlansRoute: typeof AdminPlansRoute
   AdminPromoCodesRoute: typeof AdminPromoCodesRoute
@@ -1653,18 +1653,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminNotificationsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin/news': {
+      id: '/admin/news'
+      path: '/admin/news'
+      fullPath: '/admin/news'
+      preLoaderRoute: typeof AdminNewsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/admin/offers': {
       id: '/admin/offers'
       path: '/admin/offers'
       fullPath: '/admin/offers'
       preLoaderRoute: typeof AdminOffersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/paddle-sync': {
-      id: '/admin/paddle-sync'
-      path: '/admin/paddle-sync'
-      fullPath: '/admin/paddle-sync'
-      preLoaderRoute: typeof AdminPaddleSyncRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/people': {
@@ -2173,8 +2173,8 @@ const rootRouteChildren: RootRouteChildren = {
   AdminGroupsRoute: AdminGroupsRoute,
   AdminLanguagesRoute: AdminLanguagesRoute,
   AdminNotificationsRoute: AdminNotificationsRoute,
+  AdminNewsRoute: AdminNewsRoute,
   AdminOffersRoute: AdminOffersRoute,
-  AdminPaddleSyncRoute: AdminPaddleSyncRoute,
   AdminPeopleRoute: AdminPeopleRoute,
   AdminPlansRoute: AdminPlansRoute,
   AdminPromoCodesRoute: AdminPromoCodesRoute,

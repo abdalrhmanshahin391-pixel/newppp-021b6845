@@ -143,17 +143,24 @@ and summaries (a shared link asks the visitor to sign in first).
   to …» card renders `SignInRedirect` there instead. The site has one sign-in: the pages at
   `/start`, `/login`, `/register`, `/forgot-password` and `/reset-password`, never a second panel,
   card or window.
-- **Their look (Nov 2026, `AuthFrame` in `src/components/auth/AuthPage.tsx`, `auth.css`):** the home
-  page's language: the shared top bar (Home on the welcome page, Back on the forms), the home
-  hero's field of black marks behind the whole page, Google Sans Flex. The welcome page is a
-  centred hero: «[cube] Welcome to Uzywa», the headline in light 450 rising word by word, a black
-  «Get started →» pill and a white «I already have an account» pill (stacked on phones), and the
-  terms line. Every form (sign in, sign up, reset, new password) sits in one white card (28px
-  corners, hairline, soft shadow) that starts with the cube: a muted hint, a 32px light title, soft
-  grey fields that turn white with a black edge while typing, a black pill for the action, a white
-  one for Google, links underlined in grey. Sign-up keeps its three short steps with a thin black
-  progress line. Problems are a soft red note (username ideas as pills). No blue rings, no ink
-  frames.
+- **Their look (Dec 2026, `AuthFrame` in `src/components/auth/AuthPage.tsx`, `auth.css`,
+  `AuthEmith.tsx`):** the call window's look. A near-black page (`#0c0c10`), the top bar as a dark
+  pill (Home on the welcome page, Back on the forms), and `SplashField` in white marks behind
+  everything, dimmed behind the words.
+  - **Welcome page** (the owner's pick, keep it): the marks ringing out on a loop from Emith's
+    **round portal** (a deep blue disc, a hairline rim with a slow light running round it, Emith
+    arms up («cheer») from the waist, her arms and head stepping out over the top), then the
+    headline in white rising word by word, a white «Get started →» pill, a dark «I already have an
+    account» pill, the terms line. No «Welcome to Uzywa» pill under her (removed at the owner's
+    request). Never the backpack pose («wave»).
+  - **Forms** (sign-in, sign-up, forgot and reset password): the old card, dark now, at the
+    owner's request (big Emith on the forms was tried and dropped). One dark card (28px corners,
+    hairline, blue glow along the top) that starts with Uzywa's cube, the marks ringing out once
+    from the cube and then holding still. Dark fields with a blue focus ring, a white pill for the
+    action with a spinner while it works, Google's own dark button, a blue progress line for
+    sign-up's three steps, problems as a dark red note.
+  - Checked by `scripts/check-auth-look.mjs` (every page at 390, 834, 1194 and 1280 wide in Arabic
+    and English: black page, Emith or the cube in its room, no backpack picture, plus each flow).
 - **No profile step:** there is no «let's set up your profile» page after sign-up. A new account
   gets its name and username when it is made (the `handle_new_user` trigger); the rest is in
   Settings. Old links to `/welcome` go straight on to where they were heading.
@@ -247,6 +254,14 @@ every element's computed colours (`scripts/check-header-menus.mjs`), so a colour
 - A menu is added by putting its trigger and `MenuPanel` inside a `MenuGroup`; the menu keeps its
   own state and content (the panel draws it through a portal). Items are `[data-mp-item]` or
   `.rh-item`. Outside a group (the phone sheet, a page without one) a menu is a plain card.
+- **Inbox (the one exception, Dec 2026):** an envelope between the credits and the language
+  (on phones before the language). Its unread count is a red pill (`#e5484d`, white ring, «9+»
+  past nine), because the owner asked for red; the colour check skips `.uz-inbox-badge` only.
+  When something is waiting a small letter peeks out of the envelope. The inbox is not one of the
+  shared panel's menus: it opens a dark card of its own (`#111115`, 22px corners, white pill
+  buttons, Emith in a round blue portal for the welcome messages), under the envelope on wider
+  screens and across the screen on phones. Code: `NewsInbox.tsx`, `news-inbox.css`; news is
+  written in `/admin/news`.
 
 ## Conversation history
 
@@ -1147,6 +1162,32 @@ Pages with fixed pixel sizes (`text-[44px]`, `clamp(...)`) are brought onto this
 at a time (flashcards first, then the study tools, the German Lab, account / pricing, admin).
 
 ## Library (`/books`, `/admin/books`)
+
+**The library at night (Dec 2026, owner's request, `library-night.css` and `LibraryNight.tsx`,
+under `.lb.lb-night`).** A painted storybook mood on top of the home page's look below: an original
+night, not a copy of any book's art (no characters, castles, logos or lettering from anything known).
+- **Top:** `PageHero` with `art` (the painted night replaces the field of marks) and
+  `ph-hero--night`: an indigo-to-dusk sky with soft violet and warm glows, three slow layers of gold
+  stars and sparkles (quieter behind the text), drifting cloud bands, a crescent moon, a hill with a
+  warm rim, a dark tree with a glowing lantern on the start side, a tower of stacked books with lit
+  windows and a little observatory on the end side, three loose pages drifting, a faint grain, and a
+  torn paper edge where the page begins. The title is ivory in Fraunces («Uzywa Story», Latin only;
+  Arabic keeps Uzyra Arabic), the kicker gold, and under the lead a gold line between ✦ marks: «Every
+  book is a lantern you carry into another world.» / «كل كتاب قنديل بتحمله معك لعالم ثاني.»
+  (italic in English only). The search stays the white pill; the counts are ivory with gold numbers.
+- **Cost:** every picture is a still SVG in `public/media/library` drawn once; only opacity and
+  transform move (twinkle, drift, flicker). No canvas on this page any more. On phones the tree,
+  tower and moon shrink and sit lower so the search and counts stay clear.
+- **Page:** warm paper (#f6efe0 with a faint grain), indigo ink; pills, buttons and empty states on
+  lighter paper (#fffaf0); the chosen pill and the main buttons are deep indigo. The sticky category
+  band is paper, blurred.
+- **Book of the week:** a small night painting (indigo to violet, gold stars at the top, a warm
+  lantern glow behind the book) with a thin gilt frame and two ✦ on it; gold tag, Fraunces title,
+  the level chip and «Open the book» in gold.
+- **Shelves:** titles in Fraunces; the icon square deep indigo with a gold icon; the books stand on a
+  wooden board (warm gradient, a light top edge, faint grain lines, a soft shadow) in place of the
+  glass rail.
+- **The book's window:** light paper with a Fraunces title.
 
 **The home page's look (Nov 2026, `library-look.css`, everything under `.lb`).** This sits on top
 of the rules below and replaces their look where they differ:

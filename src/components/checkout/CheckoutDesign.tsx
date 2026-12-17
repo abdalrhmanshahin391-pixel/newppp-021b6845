@@ -59,11 +59,11 @@ function eventError(data: any, fallback: string): string {
 /** Shown only to admins on the checkout, so the reason a plan can't be sold is visible here. */
 const ADMIN_SALE_HINTS: Record<NotOnSaleReason, string> = {
   no_price:
-    "this plan has no Paddle price saved. Open Admin > Paddle sync and sync the plans, then try again.",
+    "this plan has no Paddle price saved. Open Admin > Uzywa Prices and press 'Send plans to Paddle', then try again.",
   not_in_catalog:
-    "the saved Paddle price is not in the connected Paddle account. Sync the plans again in Admin > Paddle sync.",
+    "the saved Paddle price is not in the connected Paddle account. Press 'Send plans to Paddle' in Admin > Uzywa Prices.",
   inactive:
-    "the Paddle price for this plan is archived. Unarchive it in Paddle or sync the plans again.",
+    "the Paddle price for this plan is archived. Unarchive it in Paddle, or press 'Send plans to Paddle' in Admin > Uzywa Prices.",
   unreachable:
     "Paddle refused or did not answer. Check the Paddle API key for this payment mode in the project secrets.",
 };
@@ -837,8 +837,8 @@ export function CheckoutDesign({
 
           <p className="co-legal">
             {pack
-              ? "You are charged once for this top-up. It does not renew; buy again whenever you like. Unused top-ups can be refunded within 14 days."
-              : "Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. First payments can be refunded within 14 days."}
+              ? "You are charged once for this top-up. It does not renew; buy again whenever you like. You can get a full refund within 30 days, no reason needed."
+              : "Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within 30 days, no reason needed."}
           </p>
 
           <p className="co-mor">

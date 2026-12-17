@@ -17,9 +17,9 @@ export { SITE_DOMAIN, SITE_NAME, SUPPORT_EMAIL };
 export const SELLER_NAME = "Abdlarhman Omar Ahmad Shaheen";
 export const SELLER_CITY = "Amman, Jordan";
 export const SUPPORT_REPLY = "within 2 business days";
-/** Days after a first payment in which we refund in full, no reason needed. */
-export const REFUND_DAYS = 14;
-export const LEGAL_UPDATED = "15 December 2026";
+/** Days after any payment (first, renewal or top-up) in which we refund in full, no reason needed. */
+export const REFUND_DAYS = 30;
+export const LEGAL_UPDATED = "16 December 2026";
 export const PRIVACY_UPDATED = "15 December 2026";
 
 const PADDLE_RESELLER =
@@ -80,7 +80,7 @@ You can move to a different plan from the pricing page. When you upgrade, the ch
 ${SITE_NAME} is a digital service and nothing is shipped. Your plan or top-up is added to your account automatically as soon as Paddle confirms the payment, usually within a minute. If your purchase does not appear within 30 minutes, email ${SUPPORT_EMAIL} and we will fix it.
 
 10. Refunds
-We offer a ${REFUND_DAYS}-day money-back guarantee on your first payment for a plan. The full rules, including renewals and top-ups, are in our Refund Policy at ${SITE_DOMAIN}/refund-policy, which forms part of these Terms. Refunds are issued by Paddle to your original payment method.
+Every payment, whether a first payment, a monthly renewal or a top-up, comes with a ${REFUND_DAYS}-day money-back guarantee, with no reason needed. The full policy is in our Refund Policy at ${SITE_DOMAIN}/refund-policy, which forms part of these Terms. Refunds are issued by Paddle to your original payment method.
 
 11. Your content
 You keep ownership of anything you write, say or upload in ${SITE_NAME}, such as your messages, answers and files. You give us a limited permission to store and process it only to run the service for you, for example to transcribe what you say in a call so that Uzywa can reply. We do not sell your content.
@@ -129,32 +129,31 @@ Questions about a charge, invoice or refund can also be sent to Paddle, our Merc
 export const REFUND_EN = `Last updated: ${LEGAL_UPDATED}
 
 1. Summary
-If ${SITE_NAME} is not right for you, email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of your first payment for a plan and you will get a full refund. You do not need to give a reason.
+If you are not happy with ${SITE_NAME}, email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of any payment and you will get a full refund of that payment. You do not need to give a reason. This applies to first payments, monthly renewals and Emith top-ups alike.
 
 2. Who handles refunds
 ${PADDLE_RESELLER}
 Refunds go back to the card you paid with. You can ask for a refund by emailing us at ${SUPPORT_EMAIL}, or directly from Paddle at paddle.net, where you can look up your order with the email address you used at checkout.
 
 3. ${REFUND_DAYS}-day money-back guarantee
-Your first payment for any paid plan is covered by a ${REFUND_DAYS}-day money-back guarantee, counted from the date of the payment. This applies even though ${SITE_NAME} is a digital service that you can use straight away. When the refund is made, the plan ends and your account moves to the free plan.
+Every payment for a plan is covered by a ${REFUND_DAYS}-day money-back guarantee, counted from the date of that payment. This includes your first payment and every monthly renewal, and it applies even though ${SITE_NAME} is a digital service that you can use straight away. When a plan payment is refunded, that plan ends and your account moves to the free plan; your account and saved progress stay.
 
 4. Monthly renewals
-Each later monthly payment starts a new month of your plan. If a renewal charged you after you meant to stop, email us within ${REFUND_DAYS} days of that renewal and we will refund it and cancel the plan, as long as you have not used the plan's call minutes or Emith requests since the renewal.
+Each monthly renewal is covered by the same ${REFUND_DAYS}-day guarantee as your first payment. If a renewal charged you after you meant to stop, email us and we will refund it and cancel the plan.
 To avoid future renewals, choose "Cancel subscription" in Settings, in the Billing & invoices section, at any time before the renewal date. You keep your plan until the end of the month you already paid for.
 
 5. Emith top-ups
-An Emith top-up can be refunded in full within ${REFUND_DAYS} days of purchase if none of its requests have been used. A top-up that has been partly used can be refunded for the unused requests.
+An Emith top-up is covered by the same ${REFUND_DAYS}-day money-back guarantee, counted from the date of purchase. When it is refunded, the top-up's remaining requests are removed from your account.
 
-6. When we always refund
-Whatever the date, we refund in full when:
+6. After ${REFUND_DAYS} days
+After ${REFUND_DAYS} days we still refund in full, whatever the date, when:
 - you were charged twice for the same thing;
 - you paid but the plan or top-up was never added to your account and we could not fix it;
 - a paid feature you bought the plan for was unavailable for a long time and we could not fix it;
 - we close your account without a reason under the Terms, in which case we refund the unused part of the current month.
 
-7. When we do not refund
-Outside the cases above, we do not refund the rest of a month after the ${REFUND_DAYS}-day window, but we always stop future renewals when you ask. We do not refund accounts closed for fraud or a serious breach of our Terms.
-Your legal rights as a consumer are not affected by this policy.
+7. Cancelling and your rights
+You can cancel future renewals at any time, with no fee and no reason needed. Your legal rights as a consumer are not affected by this policy.
 
 8. How long it takes
 We answer refund requests ${SUPPORT_REPLY}. Once a refund is approved, Paddle returns the money to your original card. Your bank usually shows it within 5 to 10 business days.

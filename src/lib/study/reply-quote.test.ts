@@ -28,3 +28,9 @@ test("a long answer is cut around the selected part", () => {
   assert.ok(out.ok && out.context.length <= MAX_REPLY_CONTEXT);
   assert.ok(out.ok && out.context.includes("THE PART"));
 });
+
+test("practice may take a whole table of the answer, up to the table limit", () => {
+  const table = "Ich – أنا ".repeat(80).trim();
+  assert.equal(checkReplyQuote(table, table).ok, false);
+  assert.equal(checkReplyQuote(table, table, 1200).ok, true);
+});

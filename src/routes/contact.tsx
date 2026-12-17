@@ -68,7 +68,7 @@ function ContactPage() {
             <a href="https://paddle.net" target="_blank" rel="noopener noreferrer">
               paddle.net
             </a>
-            . First payments can be refunded within {REFUND_DAYS} days.
+            . Any payment can be refunded in full within {REFUND_DAYS} days, no reason needed.
           </p>
         </section>
         <section className="legal-card" aria-labelledby="contact-who">

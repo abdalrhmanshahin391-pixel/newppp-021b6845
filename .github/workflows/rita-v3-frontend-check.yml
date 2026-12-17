@@ -200,6 +200,9 @@ jobs:
           node --test src/lib/study/study-experience.test.ts
           node --test src/lib/study/study-link.test.ts
           node --test src/lib/study/study-selection.test.ts
+          node --test src/lib/study/study-text-prompt.test.ts
+          node --test src/components/rita-study/reply-selection.test.ts
+          node --test src/lib/study/reply-quote.test.ts
           node --test src/components/rita-study/orb-position.test.ts
           node --test src/components/rita-study/wheel-layout.test.ts
           node --test src/components/rita-study/study-memory.test.ts

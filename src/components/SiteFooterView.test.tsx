@@ -41,11 +41,8 @@ test("the footer renders real navigation and legal destinations in both directio
       "/books/notebook",
       "/games",
       "/study",
-      "/study/lectures",
-      "/study/todo",
-      "/study/exams",
-      "/spaces",
       "/share",
+      "/share/new",
       "/pricing",
       "/offers",
       "/terms",
@@ -75,6 +72,10 @@ test("the offers link follows its setting, and the retired tools are not linked"
     "/study/all-in-one",
     "/support",
     "/rita",
+    "/study/lectures",
+    "/study/todo",
+    "/study/exams",
+    "/spaces",
   ])
     assert.ok(!destinations(true).includes(gone), gone);
 });

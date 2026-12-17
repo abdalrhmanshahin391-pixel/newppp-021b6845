@@ -1,6 +1,13 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Link } from "@tanstack/react-router";
-import { basePixelRatio, canvasPixelRatio, frameDue, FramePacer } from "@/lib/render-quality";
+import {
+  basePixelRatio,
+  budgetPixelRatio,
+  canvasPixelRatio,
+  frameDue,
+  FramePacer,
+  softwareRendering,
+} from "@/lib/render-quality";
 import "./emith-showcase.css";
 
 /** Emith's poses (cut from her sprite sheet), in the order she plays them. */
@@ -113,7 +120,8 @@ export function EmithShowcase() {
     let height = 0;
     // Fewer pixels on phones, and fewer still while frames are being dropped (see render-quality).
     const base = basePixelRatio();
-    const pacer = new FramePacer();
+    const pacer = new FramePacer(base);
+    if (softwareRendering()) pacer.startLow();
     let dpr = 1;
     let centre = { x: 0, y: 0, ring: 200 };
     // The words' box: dashes behind it are dimmed so the text stays easy to read.
@@ -139,7 +147,7 @@ export function EmithShowcase() {
       const fig = figureEl.getBoundingClientRect();
       width = rect.width;
       height = rect.height;
-      dpr = canvasPixelRatio(base, pacer.scale);
+      dpr = budgetPixelRatio(canvasPixelRatio(base, pacer.scale), width, height);
       canvasEl.width = Math.round(width * dpr);
       canvasEl.height = Math.round(height * dpr);
       centre = {
@@ -225,10 +233,10 @@ export function EmithShowcase() {
     const frame = (now: number) => {
       raf = requestAnimationFrame(frame);
       // About 60 drawings a second at most, whatever the screen's refresh rate.
-      if (!frameDue(now, last)) return;
+      if (!frameDue(now, last, pacer.frameMs)) return;
       // A new resolution only resizes the canvas: the dashes keep where they are.
       if (last && pacer.sample(now - last)) {
-        dpr = canvasPixelRatio(base, pacer.scale);
+        dpr = budgetPixelRatio(canvasPixelRatio(base, pacer.scale), width, height);
         canvasEl.width = Math.round(width * dpr);
         canvasEl.height = Math.round(height * dpr);
       }

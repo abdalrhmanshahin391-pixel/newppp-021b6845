@@ -8,7 +8,7 @@ const TOPICS: { label: string; rot: number }[] = [
   { label: "der · die · das", rot: -2 },
   { label: "Numbers and dates", rot: 1.5 },
   { label: "Job interviews", rot: -1 },
-  { label: "Exam practice", rot: 2 },
+  { label: "Shopping", rot: 2 },
   { label: "Small talk", rot: -1.5 },
 ];
 

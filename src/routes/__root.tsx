@@ -109,11 +109,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Uzywa — flashcards, PDF summaries and AI study questions" },
+      { title: "Uzywa — speak a new language with an AI voice tutor" },
       {
         name: "description",
         content:
-          "Uzywa is a calm study workspace: build flashcard decks, turn lecture PDFs into one-page summaries, generate practice questions and plan your day.",
+          "Uzywa is an online language-learning service: speak English or German with an AI voice tutor, follow lessons from A1 to C1, read books at your level and keep every word as a flashcard.",
       },
       { name: "author", content: "Uzywa" },
       { name: "google-site-verification", content: "U9UIGln2ZVhjR6-rfab8T6y0XwmD0zLbLQqcwmBL1Lg" },
@@ -127,22 +127,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
       {
         property: "og:title",
-        content: "Uzywa — flashcards, PDF summaries and AI study questions",
+        content: "Uzywa — speak a new language with an AI voice tutor",
       },
       {
         property: "og:description",
         content:
-          "A calm study workspace: flashcards, one-page PDF summaries, practice questions and a to-do board that keeps your streak alive.",
+          "Speak English or German out loud with an AI voice tutor, follow short lessons, read books at your level and keep every word as a flashcard.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Uzywa" },
       {
         name: "twitter:title",
-        content: "Uzywa — flashcards, PDF summaries and AI study questions",
+        content: "Uzywa — speak a new language with an AI voice tutor",
       },
       {
         name: "twitter:description",
-        content: "Flashcards, PDF summaries, practice questions and a study planner in one place.",
+        content: "Speak a new language with an AI voice tutor, lessons, books and flashcards.",
       },
     ],
     links: [
@@ -179,11 +179,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               "@type": "EducationalOrganization",
               "@id": siteUrl("/#organization"),
               name: SITE_NAME,
-              alternateName: ["Uzywa", "EdithLab", "Uzywa Study", "Uzywa study tools"],
+              alternateName: ["Uzywa", "يوزيوا"],
               url: siteUrl("/"),
               logo: siteUrl("/favicon-512.png"),
               description:
-                "Uzywa is a study workspace with flashcards, PDF summaries, AI practice questions and a study planner.",
+                "Uzywa is an online language-learning service with an AI voice tutor, lessons, a graded library and flashcards.",
             },
             {
               "@type": "WebSite",
