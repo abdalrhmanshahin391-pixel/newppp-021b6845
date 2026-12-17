@@ -24,6 +24,7 @@ import { listPlans } from "@/lib/plans.functions";
 import { getPaddleEnvironment, initializePaddle, onPaddleEvent } from "@/lib/paddle";
 import { money as amount, totalsFromEvent, type CheckoutTotals } from "@/lib/paddle-checkout";
 import { checkoutPrice, switchMyPlan, type NotOnSaleReason } from "@/utils/payments.functions";
+import { periodName, periodWords, planBillingMonths } from "@/lib/plan-billing";
 import "./checkout.css";
 
 type Rung = {
@@ -34,6 +35,8 @@ type Rung = {
   free_talk_seconds: number;
   free_talk_period: "monthly" | "lifetime" | "daily";
   max_groq_requests?: number | null;
+  /** How often it renews: 1 month, or 3, 7 or 12 for the plans without voice. */
+  billing_months?: number;
 };
 
 const SYMBOL: Record<string, string> = { USD: "$", EUR: "€", GBP: "£", JOD: "JD " };
@@ -432,6 +435,10 @@ export function CheckoutDesign({
     (currentPlan && (data ?? []).find((p) => p.slug === currentPlan)?.name) || "your plan";
 
   const minutes = plan ? Math.round(plan.free_talk_seconds / 60) : 0;
+  // The plan's own period: Uzywa every month, the plans without voice every 3, 7 or 12 months.
+  const monthly = !plan || planBillingMonths(plan) === 1;
+  const period = periodWords(plan);
+  const [perWord, ...perRest] = period.charge.split(" ");
   const groq =
     plan?.max_groq_requests === null || plan?.max_groq_requests === undefined
       ? "Unlimited"
@@ -629,9 +636,9 @@ export function CheckoutDesign({
                     {price}
                   </span>
                   <span className="co-per">
-                    per
+                    {perWord}
                     <br />
-                    month
+                    {perRest.join(" ")}
                   </span>
                 </p>
                 <button
@@ -666,8 +673,12 @@ export function CheckoutDesign({
                   <div className="co-item-top">
                     <div>
                       <p className="co-item-name">{plan.name}</p>
-                      <p className="co-muted">{plan.name} monthly subscription</p>
-                      <p className="co-muted">Billed monthly</p>
+                      <p className="co-muted">
+                        {plan.name} {periodName(plan)} subscription
+                      </p>
+                      <p className="co-muted">
+                        {monthly ? "Billed monthly" : `Billed ${period.renews}`}
+                      </p>
                     </div>
                     <span className="co-item-price">{price}</span>
                   </div>
@@ -679,8 +690,12 @@ export function CheckoutDesign({
                       </div>
                     ) : (
                       <div>
-                        <b>Books</b>
-                        <span>read with Uzywa beside you</span>
+                        <b>{monthly ? "Books" : "Lessons"}</b>
+                        <span>
+                          {monthly
+                            ? "read with Uzywa beside you"
+                            : "and books in writing, no calls"}
+                        </span>
                       </div>
                     )}
                     <div>
@@ -770,8 +785,12 @@ export function CheckoutDesign({
                   <p className="co-switch-text">
                     {switchDue
                       ? switchDue.cents > 0
-                        ? `Due today: ${money(switchDue.cents, switchDue.currency)} for the rest of this month. Then ${price} every month.`
-                        : `Nothing is due today; the rest of this month counts toward ${plan?.name}. Then ${price} every month.`
+                        ? monthly
+                          ? `Due today: ${money(switchDue.cents, switchDue.currency)} for the rest of this month. Then ${price} every month.`
+                          : `Due today: ${money(switchDue.cents, switchDue.currency)}. Then ${price} ${period.renews}.`
+                        : monthly
+                          ? `Nothing is due today; the rest of this month counts toward ${plan?.name}. Then ${price} every month.`
+                          : `Nothing is due today. Then ${price} ${period.renews}.`
                       : error
                         ? ""
                         : "Working out what is due today…"}
@@ -838,7 +857,9 @@ export function CheckoutDesign({
           <p className="co-legal">
             {pack
               ? "You are charged once for this top-up. It does not renew; buy again whenever you like. You can get a full refund within 30 days, no reason needed."
-              : "Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within 30 days, no reason needed."}
+              : monthly
+                ? "Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within 30 days, no reason needed."
+                : `Your plan renews ${period.renews} at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the period you paid for. Every payment can be refunded in full within 30 days, no reason needed.`}
           </p>
 
           <p className="co-mor">

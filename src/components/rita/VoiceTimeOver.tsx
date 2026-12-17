@@ -19,10 +19,16 @@ export function VoiceTimeOver({
   /** «شوف الخطط»: close without leaving; the link opens the plans. */
   onPlans: () => void;
 }) {
-  const period = useVoiceTime().data?.period ?? "";
+  const budget = useVoiceTime().data;
+  const period = budget?.period ?? "";
+  // A plan with no call time at all (Books Reader, the plans without voice): nothing comes back.
+  const noCalls = budget?.unlimited !== true && budget?.limitSeconds === 0;
   // "YYYY-MM-DD" renews at midnight in Amman, "YYYY-MM" on the 1st; "lifetime" does not renew.
-  const when =
-    period.length === 10
+  const when = noCalls
+    ? arabic
+      ? "خطتك ما فيها مكالمات. عشان تحكي مع يوزيوا، اختار خطة فيها وقت مكالمات."
+      : "Your plan has no calls. To talk with Uzywa, choose a plan with call time."
+    : period.length === 10
       ? arabic
         ? "بيرجعلك وقت جديد الساعة 12 بالليل بتوقيت عمّان."
         : "New time comes back at midnight (Amman time)."
@@ -54,12 +60,20 @@ export function VoiceTimeOver({
             <Clock3 size={22} />
           </span>
           <Dialog.Title className="mt-4 text-[22px] font-semibold leading-tight">
-            {arabic ? "خلص وقتك" : "Your time is up"}
+            {noCalls
+              ? arabic
+                ? "المكالمات مش ضمن خطتك"
+                : "Calls aren't in your plan"
+              : arabic
+                ? "خلص وقتك"
+                : "Your time is up"}
           </Dialog.Title>
           <Dialog.Description className="mt-2 text-[15px] leading-relaxed text-[var(--pp-muted)]">
-            {arabic
-              ? "انتهى وقت المكالمات تبعك، فسكّرنا المكالمة."
-              : "Your call time has run out, so the call has ended."}{" "}
+            {noCalls
+              ? ""
+              : arabic
+                ? "انتهى وقت المكالمات تبعك، فسكّرنا المكالمة. "
+                : "Your call time has run out, so the call has ended. "}
             {when}
           </Dialog.Description>
           <div className="mt-6 flex flex-wrap gap-2">

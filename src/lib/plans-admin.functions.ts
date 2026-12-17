@@ -1,5 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
-import { planBillingMonths } from "./plan-billing";
+import { billingCycle as planBillingCycle, periodName, periodWords } from "./plan-billing";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { z } from "zod";
 import { getPaddleEnvironment } from "@/lib/paddle";
@@ -154,13 +154,13 @@ async function syncPlanToPaddle(plan: AdminPlan, env: Env): Promise<SyncResult> 
   const cents = plan.price_cents ?? 0;
   if (cents <= 0) return { done, failed, env, updatedPriceIds };
 
-  const months = planBillingMonths(plan);
-  const every = months === 1 ? "Monthly" : "Every 3 months";
-  const billingCycle = { interval: "month" as const, frequency: months };
-  const name = `${plan.name} (${every})`;
-  const description = `${plan.name}, billed ${months === 1 ? "every month" : "every 3 months"}`;
+  const renews = periodWords(plan).renews;
+  const billingCycle = planBillingCycle(plan);
+  const name = `${plan.name} (${renews.charAt(0).toUpperCase()}${renews.slice(1)})`;
+  const description = `${plan.name}, billed ${renews}`;
   const currency = plan.currency.toUpperCase();
-  const label = months === 1 ? "Monthly subscription" : "3-month subscription";
+  const period = periodName(plan);
+  const label = `${period.charAt(0).toUpperCase()}${period.slice(1)} subscription`;
 
   try {
     const existing: any = plan.paddle_price_monthly
@@ -358,7 +358,7 @@ export const adminInspectPaddlePrices = createServerFn({ method: "POST" })
     const list: { key: "monthly" | "yearly" | "once"; label: string; id: string | null; cents: number }[] = [
       {
         key: "monthly",
-        label: planBillingMonths(plan) === 1 ? "Monthly Subscription" : "3-Month Subscription",
+        label: `${periodName(plan).replace(/^./, (c) => c.toUpperCase())} Subscription`,
         id: plan.paddle_price_monthly,
         cents: plan.price_cents,
       },
@@ -398,7 +398,7 @@ export const adminInspectPaddlePrices = createServerFn({ method: "POST" })
 
         const expectedCycle =
           item.key === "monthly"
-            ? { interval: "month", frequency: planBillingMonths(plan) }
+            ? planBillingCycle(plan)
             : item.key === "yearly"
               ? { interval: "year", frequency: 1 }
               : null;
@@ -415,13 +415,13 @@ export const adminInspectPaddlePrices = createServerFn({ method: "POST" })
         let message = "";
         if (inSync) {
           const cycleLabel = expectedCycle
-            ? expectedCycle.frequency === 3
-              ? "every 3 months"
+            ? item.key === "monthly"
+              ? periodWords(plan).renews
               : "yearly"
             : "one-time";
           message = `In sync ($${(paddleCents / 100).toFixed(2)} ${paddleCurrency} ${cycleLabel})`;
         } else if (!cycleMatches && billingCycle?.frequency === 1 && billingCycle?.interval === "month") {
-          message = `Desynced: Paddle has legacy 1-Month ($${(paddleCents / 100).toFixed(2)}/mo). Website requires 3-Month ($${(expectedCents / 100).toFixed(2)})`;
+          message = `Desynced: Paddle has legacy 1-Month ($${(paddleCents / 100).toFixed(2)}/mo). Website requires ${periodName(plan)} ($${(expectedCents / 100).toFixed(2)})`;
         } else {
           message = `Desynced: Paddle has $${(paddleCents / 100).toFixed(2)} ${paddleCurrency}, website has $${(expectedCents / 100).toFixed(2)} ${plan.currency}`;
         }
