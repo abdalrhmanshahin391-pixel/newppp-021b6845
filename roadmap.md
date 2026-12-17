@@ -29,3 +29,5 @@
 - [x] Apply german-a1-all-in-one.sql: path levels, book «Deutsch A1 – Uzywa» with 81 published study lessons, 17 unit headings, 29 words stops; verified live counts. Word audio still to be made per stop; word-audio storage still private
 
 - [x] Apply the four German level files separately (A1 unit 18 + A2, B1, B2, C1): 396 published study lessons across five books (86/70/80/80/80), 80 unit headings, 154 words stops; verified live counts. Word audio still to be made per stop; word-audio storage still private
+
+- [x] Apply uploaded news inbox and German medical books scripts: two published welcome messages, private picture bucket and 37 published German medical books verified; 17 focused tests and isolated inbox permissions passed; library search verified. Authenticated inbox and reader checks remain unrun because no requester session is available.

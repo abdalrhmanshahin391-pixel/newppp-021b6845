@@ -6958,6 +6958,94 @@ export type Database = {
         }
         Relationships: []
       }
+      site_news: {
+        Row: {
+          art: string | null
+          body_ar: string
+          body_en: string
+          created_at: string
+          created_by: string | null
+          id: string
+          image_path: string | null
+          kind: string
+          link_label_ar: string | null
+          link_label_en: string | null
+          link_url: string | null
+          published_at: string | null
+          sort_order: number
+          status: string
+          title_ar: string
+          title_en: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          art?: string | null
+          body_ar?: string
+          body_en?: string
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          image_path?: string | null
+          kind?: string
+          link_label_ar?: string | null
+          link_label_en?: string | null
+          link_url?: string | null
+          published_at?: string | null
+          sort_order?: number
+          status?: string
+          title_ar?: string
+          title_en?: string
+          updated_at?: string
+        }
+        Update: {
+          art?: string | null
+          body_ar?: string
+          body_en?: string
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          image_path?: string | null
+          kind?: string
+          link_label_ar?: string | null
+          link_label_en?: string | null
+          link_url?: string | null
+          published_at?: string | null
+          sort_order?: number
+          status?: string
+          title_ar?: string
+          title_en?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      site_news_reads: {
+        Row: {
+          news_id: string
+          read_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          news_id: string
+          read_at?: string
+          user_id: string
+        }
+        Update: {
+          news_id?: string
+          read_at?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "site_news_reads_news_id_fkey"
+            columns: ["news_id"]
+            isOneToOne: false
+            referencedRelation: "site_news"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       site_secrets: {
         Row: {
           created_at: string

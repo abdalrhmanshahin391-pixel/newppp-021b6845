@@ -15,4 +15,5 @@ run -f drizzle/migrations/0041_site_news_inbox.sql
 run -c "grant usage on schema public, auth, storage to authenticated, anon;
         grant select, insert, delete on storage.objects to authenticated;"
 run -f supabase/tests/news/10_news_rules_test.sql
+run -f supabase/tests/news/20_command_policies_test.sql
 echo "news inbox database rules: all checks passed"

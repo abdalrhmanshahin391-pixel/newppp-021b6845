@@ -302,6 +302,20 @@
       "when": 1797276641034,
       "tag": "0042_books_german_medical",
       "breakpoints": true
+    },
+    {
+      "idx": 43,
+      "version": "7",
+      "when": 1797509859652,
+      "tag": "0043_apply_news_inbox_and_medical_books",
+      "breakpoints": true
+    },
+    {
+      "idx": 44,
+      "version": "7",
+      "when": 1797509886483,
+      "tag": "0044_news_admin_command_policies",
+      "breakpoints": true
     }
   ]
 }

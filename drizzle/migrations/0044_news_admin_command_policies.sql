@@ -1,0 +1,4 @@
+drop policy if exists "admins write news" on public.site_news;
+create policy "admins insert news" on public.site_news for insert to authenticated with check ((select public.has_role((select auth.uid()), 'admin'::public.app_role)));
+create policy "admins update news" on public.site_news for update to authenticated using ((select public.has_role((select auth.uid()), 'admin'::public.app_role))) with check ((select public.has_role((select auth.uid()), 'admin'::public.app_role)));
+create policy "admins delete news" on public.site_news for delete to authenticated using ((select public.has_role((select auth.uid()), 'admin'::public.app_role)));
