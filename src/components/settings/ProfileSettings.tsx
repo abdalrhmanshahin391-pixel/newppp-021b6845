@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
+import { Loader2 } from "lucide-react";
 import { useAuth, refreshAuthProfile } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { CheerAvatar } from "@/components/brand/CheerAvatar";
