@@ -18,13 +18,22 @@ const german = JSON.parse(
   readFileSync(new URL("supabase/german-books/books.json", root), "utf8"),
 ) as { books: { slug: string }[] };
 
+const germanMedical = JSON.parse(
+  readFileSync(new URL("supabase/german-medical-books/books.json", root), "utf8"),
+) as { books: { slug: string }[] };
+
 test("every free starter book has its whole PDF in the site, and nothing else is there", () => {
   const dir = new URL("public/starter-books/", root);
-  // The German shelf's PDFs live here too (src/lib/books-german.test.ts checks them).
+  // The German shelves' PDFs live here too (src/lib/books-german.test.ts and
+  // src/lib/books-german-medical.test.ts check them).
   const files = readdirSync(dir).sort();
   assert.deepEqual(
     files,
-    [...STARTER_FILES.map((f) => f.slug), ...german.books.map((b) => b.slug)]
+    [
+      ...STARTER_FILES.map((f) => f.slug),
+      ...german.books.map((b) => b.slug),
+      ...germanMedical.books.map((b) => b.slug),
+    ]
       .map((slug) => `${slug}.pdf`)
       .sort(),
   );
