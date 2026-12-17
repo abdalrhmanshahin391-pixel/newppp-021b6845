@@ -12,6 +12,7 @@ export type PublicItem = {
   template: ItemTemplate;
   prompt: string;
   instruction_ar: string;
+  instruction_en: string;
   spoken_prompt: string;
   /** choice_fill and meaning_choice */
   options: string[];
@@ -21,6 +22,7 @@ export type PublicItem = {
   word: string;
   /** syllable_tiles: the clue shown instead of the word. */
   clue_ar: string;
+  clue_en: string;
   /** Whether a spoken answer can be checked (tiles that make a spelling cannot). */
   voice: boolean;
 };
@@ -95,11 +97,13 @@ export function publicItem(item: LessonItem, seed: string): PublicItem {
     template: item.template,
     prompt: item.prompt,
     instruction_ar: item.instruction_ar,
+    instruction_en: item.instruction_en ?? "",
     spoken_prompt: item.spoken_prompt || item.prompt.replace(GAP, "blank"),
     options,
     tiles: shuffledTiles(item, seed),
     word: item.template === "meaning_choice" ? item.word : "",
     clue_ar: item.template === "syllable_tiles" ? item.clue_ar : "",
+    clue_en: item.template === "syllable_tiles" ? (item.clue_en ?? "") : "",
     voice: item.template !== "syllable_tiles",
   };
 }

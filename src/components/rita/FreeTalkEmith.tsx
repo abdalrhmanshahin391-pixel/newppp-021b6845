@@ -26,7 +26,7 @@ import {
   wheelReason,
   type RadialItem,
 } from "@/components/rita-study/radial-items";
-import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { currentLearnerLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { readReplySelection } from "@/components/rita-study/reply-selection";
 import type { PageSelection } from "@/components/rita-study/selection";
 import { StudyPracticeBody, type PracticeView } from "@/components/rita-study/StudyPracticePanel";
@@ -528,6 +528,7 @@ export function FreeTalkEmith({
       quote: source.quote,
       context: source.context,
       ...(style ? { style } : {}),
+      learner: currentLearnerLanguage(),
     };
     try {
       if (action === "make_cards") {

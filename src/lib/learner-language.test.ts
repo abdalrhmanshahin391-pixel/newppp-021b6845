@@ -8,6 +8,7 @@ import {
   learnableLanguages,
   learnerText,
   learningAfterLearnerChange,
+  lessonText,
   parseLearnerLanguage,
   readLearnerLanguage,
   writeLearnerLanguage,
@@ -76,4 +77,12 @@ test("an English learner's English line is shown in German, a German line is che
   assert.equal(shownMark(null, "Ich gehe ins Kino", "de", false, "en"), "check");
   // An Arabic speaker's English line while learning German stays a line to check.
   assert.equal(shownMark(null, "I want to go to the cinema", "de", false), "check");
+});
+
+test("a lesson's text: English for an English learner when it has some, Arabic otherwise", () => {
+  assert.equal(lessonText("en", "اختر", "Pick"), "Pick");
+  assert.equal(lessonText("en", "اختر", "  "), "اختر");
+  assert.equal(lessonText("en", "اختر", undefined), "اختر");
+  assert.equal(lessonText("ar", "اختر", "Pick"), "اختر");
+  assert.equal(lessonText("ar", null, "Pick"), "");
 });

@@ -100,6 +100,7 @@ import { stopMood } from "@/lib/rita-path-art";
 import { PathStopSheet } from "./PathStopSheet";
 import { useOffscreenStill } from "./useOffscreenStill";
 import { RitaCube } from "@/components/rita-study/RitaCube";
+import { learnerText as lt } from "@/lib/learner-language";
 
 const PathContentPanel = lazy(() => import("./admin/PathContentPanel"));
 
@@ -132,17 +133,44 @@ const HOLD_MS = 300;
 type Look = "study" | "classic" | PathItemKind | ExerciseMode;
 
 /** Each kind of stop has its own colour, word and picture, used everywhere on the path. */
-const LOOK: Record<Look, { color: string; soft: string; word: string; Icon: typeof FileText }> = {
-  study: { color: "#16a34a", soft: "#e9f8ef", word: "PDF + صوت", Icon: FileText },
-  classic: { color: "#2b6df0", soft: "#e7eefd", word: "محادثة", Icon: MessageCircle },
-  exercises: { color: "#f08a24", soft: "#fff1e2", word: "تمارين", Icon: Dumbbell },
-  quiz: { color: "#0e8fb0", soft: "#e3f5fa", word: "أسئلة", Icon: ListChecks },
-  clips: { color: "#d6336c", soft: "#fde8ef", word: "أفلام وGIF", Icon: Clapperboard },
-  words: { color: "#b45309", soft: "#fff4e0", word: "كلمات", Icon: WholeWord },
-  resources: { color: "#7c5cff", soft: "#f0ecff", word: "ملفات", Icon: FolderOpen },
-  finish: { color: "#121117", soft: "#f4f4f8", word: "النهاية", Icon: Flag },
-  unit: { color: "#121117", soft: "#f4f4f8", word: "وحدة", Icon: Bookmark },
+const LOOK: Record<
+  Look,
+  { color: string; soft: string; word: string; en: string; Icon: typeof FileText }
+> = {
+  study: {
+    color: "#16a34a",
+    soft: "#e9f8ef",
+    word: "PDF + صوت",
+    en: "PDF + voice",
+    Icon: FileText,
+  },
+  classic: { color: "#2b6df0", soft: "#e7eefd", word: "محادثة", en: "Talk", Icon: MessageCircle },
+  exercises: { color: "#f08a24", soft: "#fff1e2", word: "تمارين", en: "Practice", Icon: Dumbbell },
+  quiz: { color: "#0e8fb0", soft: "#e3f5fa", word: "أسئلة", en: "Questions", Icon: ListChecks },
+  clips: {
+    color: "#d6336c",
+    soft: "#fde8ef",
+    word: "أفلام وGIF",
+    en: "Films & GIFs",
+    Icon: Clapperboard,
+  },
+  words: { color: "#b45309", soft: "#fff4e0", word: "كلمات", en: "Words", Icon: WholeWord },
+  resources: { color: "#7c5cff", soft: "#f0ecff", word: "ملفات", en: "Files", Icon: FolderOpen },
+  finish: { color: "#121117", soft: "#f4f4f8", word: "النهاية", en: "Finish", Icon: Flag },
+  unit: { color: "#121117", soft: "#f4f4f8", word: "وحدة", en: "Unit", Icon: Bookmark },
 };
+
+/** A stop's word in the learner's language. */
+const wordOf = (look: { word: string; en: string }) => lt(look.word, look.en);
+
+/** Arrows that point the way on: left in Arabic, right in English. */
+function ForwardArrow({ size }: { size: number }) {
+  return lt("rtl", "ltr") === "rtl" ? (
+    <ArrowLeft size={size} aria-hidden="true" />
+  ) : (
+    <ArrowRight size={size} aria-hidden="true" />
+  );
+}
 
 type Node = { type: "lesson"; lesson: PathLesson } | { type: "item"; item: PathItem };
 /** An admin's unit marker: the learner sees it as its unit's heading, never as a stop. */
@@ -181,7 +209,10 @@ function PathLanguage({ level }: { level: Level }) {
         className="lp-lang"
         aria-haspopup="true"
         aria-expanded={open}
-        aria-label={`لغة التعلّم: ${language?.name_ar ?? ""} · المستوى ${level}. غيّر اللغة`}
+        aria-label={lt(
+          `لغة التعلّم: ${language?.name_ar ?? ""} · المستوى ${level}. غيّر اللغة`,
+          `Learning: ${language?.name_en ?? ""} · level ${level}. Change the language`,
+        )}
         onClick={() => setOpen((value) => !value)}
       >
         {language && <LanguageFlag language={language} size={26} />}
@@ -606,7 +637,7 @@ export function LessonPathView({
         // A words stop opens its own page (meet the words, understand, practise).
         void navigate({ to: "/path-words/$itemId", params: { itemId: node.item.id } });
       else if (exerciseCount(node.item)) setSheet(node.item);
-      else setHint("لسا ما انضافت تمارين لهاي المحطة.");
+      else setHint(lt("لسا ما انضافت تمارين لهاي المحطة.", "This stop has no exercises yet."));
       return;
     }
     if (editing) {
@@ -628,7 +659,12 @@ export function LessonPathView({
       return;
     }
     if (stateOf(node.lesson) === "locked" && !freeOrder) {
-      setHint("أكمل الدرس الحالي أولاً لفتح هذا الدرس — أو فعّل «ترتيب حر» فوق.");
+      setHint(
+        lt(
+          "أكمل الدرس الحالي أولاً لفتح هذا الدرس — أو فعّل «ترتيب حر» فوق.",
+          'Finish the current lesson first to open this one, or turn on "Free order" above.',
+        ),
+      );
       return;
     }
     onOpenLesson(node.lesson);
@@ -640,10 +676,10 @@ export function LessonPathView({
     // Learners are never told how many lessons a level holds; editing still shows the count.
     setHint(
       finished
-        ? `خلّصت المستوى ${level} كله. برافو!`
+        ? lt(`خلّصت المستوى ${level} كله. برافو!`, `You finished all of ${level}. Well done!`)
         : editing
           ? `خلّصت ${count.done} من ${count.lessons} دروس بالمستوى ${level}. كمّل للنهاية.`
-          : "كمّل وحدة وحدة لتوصل لخط النهاية.",
+          : lt("كمّل وحدة وحدة لتوصل لخط النهاية.", "Go unit by unit to reach the finish line."),
     );
   }
 
@@ -972,7 +1008,7 @@ export function LessonPathView({
     const title = lesson
       ? lesson.title || lesson.title_ar
       : finishLevel
-        ? `نهاية ${finishLevel}`
+        ? lt(`نهاية ${finishLevel}`, `End of ${finishLevel}`)
         : node.type === "item"
           ? pathItemTitle(node.item)
           : "";
@@ -1004,9 +1040,9 @@ export function LessonPathView({
             ["--c" as string]: finished ? "#c88a12" : look.color,
             ["--soft" as string]: finished ? "#fff6df" : look.soft,
           }}
-          aria-label={`${title} — ${look.word}${locked ? " (مقفل)" : ""}`}
+          aria-label={`${title} — ${wordOf(look)}${locked ? lt(" (مقفل)", " (locked)") : ""}`}
         >
-          {isCurrent && !editing && <span className="lp-here">إنت هون</span>}
+          {isCurrent && !editing && <span className="lp-here">{lt("إنت هون", "You're here")}</span>}
           <span className="block" style={{ height: NODE_TOP - 4 }} aria-hidden="true" />
           <span className="lp-disc" data-art={lookOf(node)} style={{ width: NODE, height: NODE }}>
             <PathStopArt
@@ -1034,20 +1070,22 @@ export function LessonPathView({
             {node.type === "item" && node.item.kind === "resources" && (
               <span className="lp-count">{node.item.resource_count}</span>
             )}
-            <span className="lp-pill">{look.word}</span>
+            <span className="lp-pill">{wordOf(look)}</span>
           </span>
           <span className={`lp-title ${locked ? "is-locked" : ""}`}>{title}</span>
           {lesson ? (
             lesson.in_progress && !locked ? (
-              <span className="lp-sub is-accent">قيد التقدّم</span>
+              <span className="lp-sub is-accent">{lt("قيد التقدّم", "In progress")}</span>
             ) : (
               <span className="lp-sub">
-                {lesson.kind === "vocabulary" ? "كلمات" : "قواعد"}
-                {lesson.objective_count > 0 ? ` · ${lesson.objective_count} أهداف` : ""}
+                {lesson.kind === "vocabulary" ? lt("كلمات", "Words") : lt("قواعد", "Grammar")}
+                {lesson.objective_count > 0
+                  ? lt(` · ${lesson.objective_count} أهداف`, ` · ${lesson.objective_count} goals`)
+                  : ""}
               </span>
             )
           ) : node.type === "item" && node.item.kind === "resources" ? (
-            <span className="lp-sub">ملفات وروابط</span>
+            <span className="lp-sub">{lt("ملفات وروابط", "Files and links")}</span>
           ) : finishLevel ? (
             <span className="lp-sub">{finishLine(finishCount, !editing)}</span>
           ) : node.type === "item" && node.item.kind === "unit" ? (
@@ -1056,15 +1094,18 @@ export function LessonPathView({
             <span className="lp-sub">
               {node.type === "item" && exerciseCount(node.item)
                 ? exerciseMode(node.item) === "quiz"
-                  ? `${exerciseCount(node.item)} أسئلة`
+                  ? lt(`${exerciseCount(node.item)} أسئلة`, `${exerciseCount(node.item)} questions`)
                   : exerciseMode(node.item) === "clips"
-                    ? `${exerciseCount(node.item)} مقاطع`
+                    ? lt(`${exerciseCount(node.item)} مقاطع`, `${exerciseCount(node.item)} clips`)
                     : exerciseMode(node.item) === "words"
-                      ? `${exerciseCount(node.item)} كلمة`
-                      : `تمارين المحطة · ${exerciseCount(node.item)}`
+                      ? lt(`${exerciseCount(node.item)} كلمة`, `${exerciseCount(node.item)} words`)
+                      : lt(
+                          `تمارين المحطة · ${exerciseCount(node.item)}`,
+                          `Exercises · ${exerciseCount(node.item)}`,
+                        )
                 : isAdmin
                   ? "اضغط لإضافة المحتوى"
-                  : "قريباً"}
+                  : lt("قريباً", "Coming soon")}
             </span>
           )}
         </button>
@@ -1106,15 +1147,15 @@ export function LessonPathView({
 
   return (
     <main
-      dir="rtl"
+      dir={lt("rtl", "ltr")}
       className={`edith-premium lp min-h-screen bg-white pb-32 text-[var(--pp-ink)] ${isAdmin && content ? "pc-path-open" : ""}`}
       data-editing={editing ? "" : undefined}
       style={{ fontFamily: "var(--font-grotesk)" }}
     >
       <header className="lp-top sticky top-0 z-30">
         <div className="mx-auto flex max-w-2xl flex-wrap items-center justify-between gap-2 px-4 py-3">
-          <Link to="/learn" hash="rita" aria-label="رجوع" className="lp-back">
-            <ArrowRight size={20} />
+          <Link to="/learn" hash="rita" aria-label={lt("رجوع", "Back")} className="lp-back">
+            {lt("rtl", "ltr") === "rtl" ? <ArrowRight size={20} /> : <ArrowLeft size={20} />}
           </Link>
           <PathLanguage level={pageLevel} />
           <div className="flex items-center gap-1.5">
@@ -1123,11 +1164,18 @@ export function LessonPathView({
                 type="button"
                 onClick={toggleFreeOrder}
                 aria-pressed={freeOrder}
-                title={freeOrder ? "الترتيب الحر شغّال: كل الدروس مفتوحة" : "افتح أي درس بترتيب حر"}
+                title={
+                  freeOrder
+                    ? lt(
+                        "الترتيب الحر شغّال: كل الدروس مفتوحة",
+                        "Free order is on: every lesson is open",
+                      )
+                    : lt("افتح أي درس بترتيب حر", "Open any lesson in any order")
+                }
                 className={`lp-edit ${freeOrder ? "is-on" : ""}`}
               >
                 <Shuffle size={14} aria-hidden="true" />
-                ترتيب حر
+                {lt("ترتيب حر", "Free order")}
               </button>
             )}
             {isAdmin && (
@@ -1166,7 +1214,8 @@ export function LessonPathView({
                 {pageLevel}
                 {pages > 1 && (
                   <>
-                    {" · "}الصفحة {page + 1} من {pages}
+                    {" · "}
+                    {lt(`الصفحة ${page + 1} من ${pages}`, `Page ${page + 1} of ${pages}`)}
                   </>
                 )}
                 {isAdmin && " · كل المنهاج مفتوح إلك"}
@@ -1174,14 +1223,19 @@ export function LessonPathView({
               <h2 className="lp-heading">
                 {pageList.length > 1 ? (
                   <>
-                    الوحدات <UnitRange from={pageList[0]} to={pageList[pageList.length - 1]} />
+                    {lt("الوحدات", "Units")}{" "}
+                    <UnitRange from={pageList[0]} to={pageList[pageList.length - 1]} />
                   </>
                 ) : (
-                  (pageList[0].title ?? `الوحدة ${pageList[0].number}`)
+                  (pageList[0].title ??
+                  lt(`الوحدة ${pageList[0].number}`, `Unit ${pageList[0].number}`))
                 )}
               </h2>
               {pageList.length > 1 && (
-                <ol className="lp-hero-units" aria-label="وحدات هالصفحة">
+                <ol
+                  className="lp-hero-units"
+                  aria-label={lt("وحدات هالصفحة", "Units on this page")}
+                >
                   {pageList.map((unit, offset) => {
                     const index = pageStart + offset;
                     const open = canOpenUnit(index);
@@ -1195,7 +1249,14 @@ export function LessonPathView({
                             !open ? "locked" : done ? "done" : unit.current ? "current" : "open"
                           }
                           onClick={() =>
-                            open ? goUnit(index) : setHint("خلّص الوحدة اللي قبلها وبتنفتحلك هاي.")
+                            open
+                              ? goUnit(index)
+                              : setHint(
+                                  lt(
+                                    "خلّص الوحدة اللي قبلها وبتنفتحلك هاي.",
+                                    "Finish the unit before it to open this one.",
+                                  ),
+                                )
                           }
                         >
                           <span className="lp-hero-unit-num" dir="ltr">
@@ -1208,9 +1269,11 @@ export function LessonPathView({
                             )}
                           </span>
                           <span className="lp-hero-unit-name">
-                            {unit.title ?? `الوحدة ${unit.number}`}
+                            {unit.title ?? lt(`الوحدة ${unit.number}`, `Unit ${unit.number}`)}
                           </span>
-                          {unit.current && <span className="lp-hero-unit-tag">إنت هون</span>}
+                          {unit.current && (
+                            <span className="lp-hero-unit-tag">{lt("إنت هون", "You're here")}</span>
+                          )}
                         </button>
                       </li>
                     );
@@ -1222,21 +1285,26 @@ export function LessonPathView({
                   <p>
                     {pageDone ? (
                       pageList.length > 1 ? (
-                        "خلّصت وحدات هالصفحة كلها. برافو!"
+                        lt(
+                          "خلّصت وحدات هالصفحة كلها. برافو!",
+                          "You finished every unit on this page. Well done!",
+                        )
                       ) : (
-                        "خلّصت هالوحدة كلها. برافو!"
+                        lt("خلّصت هالوحدة كلها. برافو!", "You finished this whole unit. Well done!")
                       )
                     ) : (
                       <>
-                        خلّصت <b>{pageDoneCount}</b> من {pageLessons}{" "}
-                        {pageList.length > 1 ? "بهالصفحة" : "بهالوحدة"}
+                        {lt("خلّصت", "Done:")} <b>{pageDoneCount}</b> {lt("من", "of")} {pageLessons}{" "}
+                        {pageList.length > 1
+                          ? lt("بهالصفحة", "on this page")
+                          : lt("بهالوحدة", "in this unit")}
                       </>
                     )}
                   </p>
                   <span
                     className="lp-progress-bar"
                     role="progressbar"
-                    aria-label="التقدّم بهالصفحة"
+                    aria-label={lt("التقدّم بهالصفحة", "Progress on this page")}
                     aria-valuemin={0}
                     aria-valuemax={pageLessons}
                     aria-valuenow={pageDoneCount}
@@ -1252,14 +1320,14 @@ export function LessonPathView({
                     className="lp-continue"
                     onClick={() => onOpenLesson(current)}
                   >
-                    <span className="lp-continue-label">كمّل</span>
+                    <span className="lp-continue-label">{lt("كمّل", "Continue")}</span>
                     <span className="lp-continue-title">{current.title || current.title_ar}</span>
-                    <ArrowLeft size={18} aria-hidden="true" />
+                    <ForwardArrow size={18} />
                   </button>
                 ) : nextUnit && nextOpen && (pageDone || openAll) ? (
                   <button type="button" className="lp-continue" onClick={() => goUnit(pageEnd)}>
-                    الصفحة الجاية
-                    <ArrowLeft size={18} aria-hidden="true" />
+                    {lt("الصفحة الجاية", "Next page")}
+                    <ForwardArrow size={18} />
                   </button>
                 ) : null}
                 {pageList.length === 1 && (
@@ -1269,7 +1337,7 @@ export function LessonPathView({
                     onClick={() => setGuideUnit(pageList[0])}
                   >
                     <BookOpenText size={17} aria-hidden="true" />
-                    دليل الوحدة
+                    {lt("دليل الوحدة", "Unit guide")}
                   </button>
                 )}
               </div>
@@ -1277,11 +1345,11 @@ export function LessonPathView({
           ) : (
             <>
               <p className="lp-eyebrow">
-                المستوى {pageLevel}
+                {lt(`المستوى ${pageLevel}`, `Level ${pageLevel}`)}
                 {learning ? " · " : ""}
                 {learning && <LanguageFlag language={learning} size={16} />}
               </p>
-              <h2 className="lp-heading">دروسك مع يوزيوا</h2>
+              <h2 className="lp-heading">{lt("دروسك مع يوزيوا", "Your lessons with Uzywa")}</h2>
               {editing && heroCount && heroCount.lessons > 0 && (
                 <div className="lp-progress">
                   <p>
@@ -1301,9 +1369,9 @@ export function LessonPathView({
               )}
               {current?.level === pageLevel && !editing && (
                 <button type="button" className="lp-continue" onClick={() => onOpenLesson(current)}>
-                  <span className="lp-continue-label">كمّل</span>
+                  <span className="lp-continue-label">{lt("كمّل", "Continue")}</span>
                   <span className="lp-continue-title">{current.title || current.title_ar}</span>
-                  <ArrowLeft size={18} aria-hidden="true" />
+                  <ForwardArrow size={18} />
                 </button>
               )}
             </>
@@ -1315,7 +1383,7 @@ export function LessonPathView({
       </section>
 
       {unitMode && pages > 1 && (
-        <nav className="lp-units" aria-label="صفحات الوحدات">
+        <nav className="lp-units" aria-label={lt("صفحات الوحدات", "Unit pages")}>
           {Array.from({ length: visiblePages(units, undefined, openAll) }, (_, index) => {
             const span = pageSpan(units, index);
             const list = units.slice(span.start, span.end);
@@ -1333,16 +1401,29 @@ export function LessonPathView({
                   data-state={!open ? "locked" : done ? "done" : here ? "current" : "open"}
                   aria-current={index === page ? "page" : undefined}
                   aria-disabled={!open || undefined}
-                  title={list.map((unit) => unit.title ?? `الوحدة ${unit.number}`).join(" · ")}
+                  title={list
+                    .map((unit) => unit.title ?? lt(`الوحدة ${unit.number}`, `Unit ${unit.number}`))
+                    .join(" · ")}
                   aria-label={
                     open
-                      ? `الوحدات من ${first.number} إلى ${lastUnit.number}${done ? " · خلصت" : ""}`
-                      : `الوحدات من ${first.number} إلى ${lastUnit.number} · مقفولة لحد ما تخلّص اللي قبلها`
+                      ? lt(
+                          `الوحدات من ${first.number} إلى ${lastUnit.number}${done ? " · خلصت" : ""}`,
+                          `Units ${first.number} to ${lastUnit.number}${done ? " · done" : ""}`,
+                        )
+                      : lt(
+                          `الوحدات من ${first.number} إلى ${lastUnit.number} · مقفولة لحد ما تخلّص اللي قبلها`,
+                          `Units ${first.number} to ${lastUnit.number} · locked until you finish the ones before`,
+                        )
                   }
                   onClick={() =>
                     open
                       ? goUnit(span.start)
-                      : setHint("خلّص وحدات الصفحة اللي قبلها وبتنفتحلك هاي.")
+                      : setHint(
+                          lt(
+                            "خلّص وحدات الصفحة اللي قبلها وبتنفتحلك هاي.",
+                            "Finish the units on the page before to open this one.",
+                          ),
+                        )
                   }
                 >
                   {!open ? (
@@ -1394,7 +1475,9 @@ export function LessonPathView({
       {reviews.length > 0 && !editing && (
         <section className="mx-auto mt-4 max-w-md px-4">
           <div className="rounded-2xl bg-[var(--pp-grey)] p-3 text-right">
-            <p className="text-xs font-bold text-[var(--pp-accent-text)]">مراجعة مقترحة</p>
+            <p className="text-xs font-bold text-[var(--pp-accent-text)]">
+              {lt("مراجعة مقترحة", "Suggested review")}
+            </p>
             <div className="mt-2 flex flex-wrap gap-1.5">
               {reviews.slice(0, 4).map((review) => (
                 <button
@@ -1403,7 +1486,7 @@ export function LessonPathView({
                   onClick={() => openReview(review)}
                   className="min-h-10 rounded-lg bg-white px-3 py-2 text-xs font-bold text-[var(--pp-ink)]"
                 >
-                  {review.title} · قبل {review.daysAgo} يوم
+                  {review.title} · {lt(`قبل ${review.daysAgo} يوم`, `${review.daysAgo} days ago`)}
                 </button>
               ))}
             </div>
@@ -1429,13 +1512,22 @@ export function LessonPathView({
             </span>
           )}
           <p className="font-semibold text-[var(--pp-ink)]">
-            لسا ما في دروس منشورة للمستوى {pageLevel}.
+            {lt(
+              `لسا ما في دروس منشورة للمستوى ${pageLevel}.`,
+              `No lessons are published for ${pageLevel} yet.`,
+            )}
           </p>
           {!isAdmin && (
             <p className="mt-1 text-sm text-[var(--pp-muted)]">
               {languages.length > 1
-                ? "بتقدر تبدّل اللغة من العلم فوق، أو جرّب محادثة حرة مع يوزيوا:"
-                : "جرّب محادثة حرة مع يوزيوا حتى تجهز الدروس:"}
+                ? lt(
+                    "بتقدر تبدّل اللغة من العلم فوق، أو جرّب محادثة حرة مع يوزيوا:",
+                    "You can switch the language from the flag above, or try a free talk with Uzywa:",
+                  )
+                : lt(
+                    "جرّب محادثة حرة مع يوزيوا حتى تجهز الدروس:",
+                    "Try a free talk with Uzywa while the lessons get ready:",
+                  )}
             </p>
           )}
           {isAdmin && (
@@ -1445,7 +1537,7 @@ export function LessonPathView({
           )}
           {!isAdmin && (
             <Link to="/rita-live" className="rita-btn rita-btn-primary mt-4 gap-2 !inline-flex">
-              <MessageCircle size={16} /> محادثة حرة مع يوزيوا
+              <MessageCircle size={16} /> {lt("محادثة حرة مع يوزيوا", "Free talk with Uzywa")}
             </Link>
           )}
         </div>
@@ -1604,7 +1696,7 @@ export function LessonPathView({
 
       {lessons && !error && (previousLevel || followingLevel) && (
         <nav
-          aria-label="مستويات الدروس"
+          aria-label={lt("مستويات الدروس", "Lesson levels")}
           className="mx-auto my-6 flex max-w-md flex-wrap justify-between gap-3 px-4 pb-8"
         >
           {previousLevel && (
@@ -1614,7 +1706,7 @@ export function LessonPathView({
               className="lp-prev"
               onClick={() => showLevel(previousLevel)}
             >
-              ارجع إلى {previousLevel}
+              {lt(`ارجع إلى ${previousLevel}`, `Back to ${previousLevel}`)}
             </button>
           )}
           {followingLevel &&
@@ -1626,16 +1718,19 @@ export function LessonPathView({
                 className="lp-next"
                 onClick={() => showLevel(followingLevel)}
               >
-                انتقل إلى {followingLevel}
-                <ArrowLeft size={17} aria-hidden="true" />
+                {lt(`انتقل إلى ${followingLevel}`, `Go to ${followingLevel}`)}
+                <ForwardArrow size={17} />
               </button>
             ) : hasFollowingContent ? (
               <span className="text-sm text-[var(--pp-muted)]">
-                خلّص {pageLevel} عشان يفتح {followingLevel}
+                {lt(
+                  `خلّص ${pageLevel} عشان يفتح ${followingLevel}`,
+                  `Finish ${pageLevel} to open ${followingLevel}`,
+                )}
               </span>
             ) : (
               <span className="text-sm text-[var(--pp-muted)]">
-                المستوى {followingLevel} · قريبًا
+                {lt(`المستوى ${followingLevel} · قريبًا`, `Level ${followingLevel} · coming soon`)}
               </span>
             ))}
         </nav>
@@ -1653,14 +1748,16 @@ export function LessonPathView({
         <div className="lp-bottom fixed inset-x-0 bottom-0 z-20 px-4 py-3">
           <div className="mx-auto flex max-w-md items-center justify-between gap-4">
             <div className="min-w-0 text-right">
-              <p className="text-[11.5px] font-semibold text-[var(--pp-muted)]">الدرس الحالي</p>
+              <p className="text-[11.5px] font-semibold text-[var(--pp-muted)]">
+                {lt("الدرس الحالي", "Current lesson")}
+              </p>
               <p className="truncate text-[14px] font-semibold">
                 {current.title || current.title_ar}
               </p>
             </div>
             <button type="button" onClick={() => onOpenLesson(current)} className="lp-go shrink-0">
-              متابعة
-              <ArrowLeft size={17} aria-hidden="true" />
+              {lt("متابعة", "Continue")}
+              <ForwardArrow size={17} />
             </button>
           </div>
         </div>
@@ -1684,7 +1781,7 @@ export function LessonPathView({
           ) : (
             <ArrowDown size={18} aria-hidden="true" />
           )}
-          ارجع لدرسك
+          {lt("ارجع لدرسك", "Back to your lesson")}
         </button>
       )}
 
@@ -1752,10 +1849,10 @@ export function LessonPathView({
 }
 
 function finishLine(count: LevelCount | undefined, learner = false) {
-  if (!count || count.lessons === 0) return "خط النهاية";
-  if (count.done >= count.lessons) return "خلّصت المستوى";
+  if (!count || count.lessons === 0) return lt("خط النهاية", "Finish line");
+  if (count.done >= count.lessons) return lt("خلّصت المستوى", "Level done");
   // Learners are not told how many lessons a level holds.
-  return learner ? "خط النهاية" : `${count.done} من ${count.lessons} دروس`;
+  return learner ? lt("خط النهاية", "Finish line") : `${count.done} من ${count.lessons} دروس`;
 }
 
 /** The finish line drawn after a level's last lesson (when the admin placed none of their own). */
@@ -1791,14 +1888,14 @@ function FinishStop({
         ["--c" as string]: look.color,
         ["--soft" as string]: look.soft,
       }}
-      aria-label={`نهاية المستوى ${level} — ${finishLine(count, learner)}`}
+      aria-label={`${lt(`نهاية المستوى ${level}`, `End of level ${level}`)} — ${finishLine(count, learner)}`}
     >
       <span className="block" style={{ height: NODE_TOP - 4 }} aria-hidden="true" />
       <span className="lp-disc" data-art="finish" style={{ width: NODE, height: NODE }}>
         <PathStopArt kind="finish" mood={stopMood({ finished })} level={level} />
-        <span className="lp-pill">{look.word}</span>
+        <span className="lp-pill">{wordOf(look)}</span>
       </span>
-      <span className="lp-title">نهاية {level}</span>
+      <span className="lp-title">{lt(`نهاية ${level}`, `End of ${level}`)}</span>
       <span className="lp-sub">{finishLine(count, learner)}</span>
     </button>
   );
@@ -1814,6 +1911,15 @@ const LEVEL_NAME: Partial<Record<Level, string>> = {
   C2: "متمكّن · C2",
 };
 
+const LEVEL_NAME_EN: Partial<Record<Level, string>> = {
+  A1: "Beginner · A1",
+  A2: "Elementary · A2",
+  B1: "Intermediate · B1",
+  B2: "Upper intermediate · B2",
+  C1: "Advanced · C1",
+  C2: "Proficient · C2",
+};
+
 /** What a learner can do at the end of each level (after the CEFR descriptions), in plain words. */
 const LEVEL_CAN: Partial<Record<Level, string>> = {
   A1: "بآخرها بتعرّف عن حالك، وبتسأل وبتجاوب عن أشياء بسيطة متل الأكل والمكان.",
@@ -1822,6 +1928,15 @@ const LEVEL_CAN: Partial<Record<Level, string>> = {
   B2: "بآخرها بتناقش وبتدافع عن رأيك، وبتفهم معظم الأفلام والأخبار.",
   C1: "بآخرها بتحكي بطلاقة عن مواضيع معقّدة بالشغل والدراسة.",
   C2: "بآخرها بتفهم تقريباً كل شي بتسمعه أو بتقرأه، وبتعبّر بدقة.",
+};
+
+const LEVEL_CAN_EN: Partial<Record<Level, string>> = {
+  A1: "By the end you can introduce yourself and ask and answer about simple things like food and places.",
+  A2: "By the end you can talk about your day, family and work, and get by when travelling and shopping.",
+  B1: "By the end you can talk about your experiences and plans, and follow the main point of clear speech.",
+  B2: "By the end you can discuss and defend your view, and follow most films and news.",
+  C1: "By the end you can speak fluently about complex topics at work and in study.",
+  C2: "By the end you understand almost everything you hear or read, and say things precisely.",
 };
 
 function LevelBanner({
@@ -1855,12 +1970,15 @@ function LevelBanner({
         {row.level}
       </span>
       <span className="min-w-0 flex-1">
-        <span className="lp-level-name">{LEVEL_NAME[row.level] ?? `المستوى ${row.level}`}</span>
+        <span className="lp-level-name">
+          {lt(LEVEL_NAME[row.level] ?? "", LEVEL_NAME_EN[row.level] ?? "") ||
+            lt(`المستوى ${row.level}`, `Level ${row.level}`)}
+        </span>
         <span className="lp-level-sub">
           {learner
-            ? (LEVEL_CAN[row.level] ?? "")
+            ? lt(LEVEL_CAN[row.level] ?? "", LEVEL_CAN_EN[row.level] ?? "")
             : `${row.count.done} من ${row.count.lessons} دروس`}
-          {startedHere ? " · بدأت من هون" : ""}
+          {startedHere ? lt(" · بدأت من هون", " · you started here") : ""}
         </span>
         {!learner && row.count.lessons > 0 && (
           <span className="lp-level-bar" aria-hidden="true">
@@ -1870,12 +1988,12 @@ function LevelBanner({
       </span>
       {canStart && (
         <button type="button" className="lp-level-go" onClick={() => onStart(row.level)}>
-          ابدأ من هون
+          {lt("ابدأ من هون", "Start here")}
         </button>
       )}
       {canReset && (
         <button type="button" className="lp-level-go" onClick={() => onStart(null)}>
-          ابدأ من الأول
+          {lt("ابدأ من الأول", "Start from the beginning")}
         </button>
       )}
     </div>
@@ -1918,15 +2036,19 @@ function UnitHeading({
       </span>
       <span className="min-w-0 flex-1">
         <span className="lp-unit-kicker">
-          الوحدة {unit.number}
+          {lt(`الوحدة ${unit.number}`, `Unit ${unit.number}`)}
           {unit.lessons > 0 && open && (
             <>
               {" · "}
-              {done ? "خلصت" : `${unit.done} من ${unit.lessons}`}
+              {done
+                ? lt("خلصت", "done")
+                : lt(`${unit.done} من ${unit.lessons}`, `${unit.done} of ${unit.lessons}`)}
             </>
           )}
         </span>
-        <span className="lp-unit-name">{unit.title ?? (open ? "كمّل على الطريق" : "بعدين")}</span>
+        <span className="lp-unit-name">
+          {unit.title ?? (open ? lt("كمّل على الطريق", "Keep going") : lt("بعدين", "Later"))}
+        </span>
         {unit.lessons > 0 && open && (
           <span className="lp-unit-bar" aria-hidden="true">
             <span style={{ width: `${(unit.done / unit.lessons) * 100}%` }} />
@@ -1934,14 +2056,18 @@ function UnitHeading({
         )}
       </span>
       {!open ? (
-        <Lock size={16} className="shrink-0 text-[var(--pp-muted)]" aria-label="مقفولة" />
+        <Lock
+          size={16}
+          className="shrink-0 text-[var(--pp-muted)]"
+          aria-label={lt("مقفولة", "Locked")}
+        />
       ) : (
         onGuide && (
           <button
             type="button"
             className="lp-unit-guide"
             onClick={onGuide}
-            aria-label={`دليل الوحدة ${unit.number}`}
+            aria-label={lt(`دليل الوحدة ${unit.number}`, `Unit ${unit.number} guide`)}
           >
             <BookOpenText size={17} aria-hidden="true" />
           </button>
@@ -1987,16 +2113,22 @@ function UnitGate({
         {open ? <Sparkles size={20} /> : <Lock size={18} />}
       </span>
       <span className="lp-gate-kicker">
-        {many ? "الوحدات" : "الوحدة"} <UnitRange from={unit} to={last} />
+        {many ? lt("الوحدات", "Units") : lt("الوحدة", "Unit")} <UnitRange from={unit} to={last} />
       </span>
-      <span className="lp-gate-title">{unit.title ?? (open ? "جاهزة إلك" : "الوحدة الجاية")}</span>
+      <span className="lp-gate-title">
+        {unit.title ?? (open ? lt("جاهزة إلك", "Ready for you") : lt("الوحدة الجاية", "Next unit"))}
+      </span>
       {open ? (
         <button type="button" className="lp-gate-go" onClick={onOpen}>
-          {many ? "افتح الصفحة الجاية" : `افتح الوحدة ${unit.number}`}
-          <ArrowLeft size={17} aria-hidden="true" />
+          {many
+            ? lt("افتح الصفحة الجاية", "Open the next page")
+            : lt(`افتح الوحدة ${unit.number}`, `Open unit ${unit.number}`)}
+          <ForwardArrow size={17} />
         </button>
       ) : (
-        <span className="lp-gate-note">بتنفتح لما تخلّص الوحدات اللي فوق</span>
+        <span className="lp-gate-note">
+          {lt("بتنفتح لما تخلّص الوحدات اللي فوق", "Opens when you finish the units above")}
+        </span>
       )}
     </div>
   );
@@ -2050,24 +2182,34 @@ function UnitCelebration({
           <RitaCube levelsRef={cube} mode="speaking" label="" />
         </span>
         <p className="lp-party-kicker">
-          {levelDone ? `المستوى ${level}` : `الوحدة ${unit.number}`}
+          {levelDone
+            ? lt(`المستوى ${level}`, `Level ${level}`)
+            : lt(`الوحدة ${unit.number}`, `Unit ${unit.number}`)}
           {unit.title ? ` · ${unit.title}` : ""}
         </p>
         <h2 id="lp-party-title" className="lp-party-title">
-          {levelDone ? `خلّصت ${level}!` : "خلّصت الوحدة!"}
+          {levelDone
+            ? lt(`خلّصت ${level}!`, `You finished ${level}!`)
+            : lt("خلّصت الوحدة!", "Unit done!")}
         </h2>
         <p className="lp-party-lead">
           {next
-            ? `الوحدة ${next.number} صارت مفتوحة إلك.`
+            ? lt(
+                `الوحدة ${next.number} صارت مفتوحة إلك.`,
+                `Unit ${next.number} is open for you now.`,
+              )
             : following
-              ? `المستوى ${following} مستنّيك.`
-              : "برافو! كمّل على هالطريق كل يوم شوي."}
+              ? lt(`المستوى ${following} مستنّيك.`, `Level ${following} is waiting for you.`)
+              : lt(
+                  "برافو! كمّل على هالطريق كل يوم شوي.",
+                  "Well done! Keep going a little every day.",
+                )}
         </p>
         <div className="lp-party-actions">
           {next ? (
             <button ref={primary} type="button" className="lp-continue" onClick={onNext}>
-              افتح الوحدة {next.number}
-              <ArrowLeft size={18} aria-hidden="true" />
+              {lt(`افتح الوحدة ${next.number}`, `Open unit ${next.number}`)}
+              <ForwardArrow size={18} />
             </button>
           ) : following ? (
             <button
@@ -2076,12 +2218,12 @@ function UnitCelebration({
               className="lp-continue"
               onClick={() => onLevel(following)}
             >
-              انتقل إلى {following}
-              <ArrowLeft size={18} aria-hidden="true" />
+              {lt(`انتقل إلى ${following}`, `Go to ${following}`)}
+              <ForwardArrow size={18} />
             </button>
           ) : null}
           <button type="button" className="lp-party-later" onClick={onClose}>
-            {next || following ? "بعدين" : "تمام"}
+            {next || following ? lt("بعدين", "Later") : lt("تمام", "OK")}
           </button>
         </div>
       </div>
@@ -2147,24 +2289,26 @@ function UnitGuide({
         <header className="lp-guide-head">
           <div className="min-w-0">
             <p className="lp-guide-kicker">
-              {level} · الوحدة {unit.number}
+              {level} · {lt(`الوحدة ${unit.number}`, `Unit ${unit.number}`)}
             </p>
             <h2 id="lp-guide-title" className="lp-guide-title">
-              {unit.title ?? `دليل الوحدة ${unit.number}`}
+              {unit.title ?? lt(`دليل الوحدة ${unit.number}`, `Unit ${unit.number} guide`)}
             </h2>
           </div>
           <button
             ref={close}
             type="button"
             className="lp-guide-x"
-            aria-label="سكّر الدليل"
+            aria-label={lt("سكّر الدليل", "Close the guide")}
             onClick={onClose}
           >
             <X size={18} />
           </button>
         </header>
         <p className="lp-guide-lead">
-          {LEVEL_CAN[level] ? `المستوى ${level}: ${LEVEL_CAN[level]}` : "شو رح تتعلّم بهالوحدة."}
+          {LEVEL_CAN[level]
+            ? lt(`المستوى ${level}: ${LEVEL_CAN[level]}`, `Level ${level}: ${LEVEL_CAN_EN[level]}`)
+            : lt("شو رح تتعلّم بهالوحدة.", "What you'll learn in this unit.")}
         </p>
         <ol className="lp-guide-list">
           {lessons.map((lesson, index) => {
@@ -2180,19 +2324,23 @@ function UnitGuide({
                     {lesson.title || lesson.title_ar}
                   </p>
                   <p className="lp-guide-meta">
-                    {lesson.kind === "vocabulary" ? "كلمات" : "قواعد"}
-                    {state === "done" ? " · خلصته" : state === "current" ? " · إنت هون" : ""}
+                    {lesson.kind === "vocabulary" ? lt("كلمات", "Words") : lt("قواعد", "Grammar")}
+                    {state === "done"
+                      ? lt(" · خلصته", " · done")
+                      : state === "current"
+                        ? lt(" · إنت هون", " · you're here")
+                        : ""}
                   </p>
                   {list === undefined ? (
                     <p className="lp-guide-wait">
-                      <Loader2 size={14} className="animate-spin" aria-hidden="true" /> عم بجيب
-                      أهداف الدرس…
+                      <Loader2 size={14} className="animate-spin" aria-hidden="true" />{" "}
+                      {lt("عم بجيب أهداف الدرس…", "Getting the lesson's goals…")}
                     </p>
                   ) : list && list.length > 0 ? (
                     <ul className="lp-guide-goals">
                       {list.map((goal) => (
                         <li key={goal.id} dir="auto">
-                          {goal.text_ar || goal.text}
+                          {lt(goal.text_ar || goal.text, goal.text || goal.text_ar)}
                         </li>
                       ))}
                     </ul>

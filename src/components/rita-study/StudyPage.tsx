@@ -3,7 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { Group, Panel, Separator } from "react-resizable-panels";
-import { ArrowRight, Download, Loader2, Square } from "lucide-react";
+import { ArrowLeft, ArrowRight, Download, Loader2, Square } from "lucide-react";
 import { toast } from "@/lib/toast";
 import type { StudyBridge } from "@/components/rita/RitaRealtimeV3";
 import { studyGuideDownload } from "@/lib/study/study.functions";
@@ -39,13 +39,14 @@ import { StudyWhiteboard } from "./StudyWhiteboard";
 import type { BoardSelection } from "@/lib/study/whiteboard";
 import { BRAND_NAME } from "@/lib/brand";
 import {
-  KIND_LABEL,
-  LANGUAGE_NAMES,
+  actionItem,
+  explainsInLine,
+  kindLabel,
   languageFromId,
   languageItems,
   replyActions,
   replyRingItems,
-  RULE_NO_CARDS,
+  ruleNoCards,
   ringItems,
 } from "./radial-items";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
@@ -67,6 +68,8 @@ import { useStudyRequests } from "./useStudyRequests";
 import { LessonNotes, type NoteLine } from "./LessonNotes";
 import { LearnerViewChip } from "@/components/LearnerViewBar";
 import "./study-meaning.css";
+import { currentLearnerLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { learnerText as lt } from "@/lib/learner-language";
 
 /** Where the divider was left (share of the width for Uzywa and the guide), per browser. */
 const SPLIT_KEY = "uzyra-study-split";
@@ -109,6 +112,7 @@ export function StudyPage({
   /** The guide has been drawn (the lesson intro over the page may leave now). */
   onReady?: () => void;
 }) {
+  const { t: tl, value: learner } = useLearnerLanguage();
   const readyRef = useRef(onReady);
   useEffect(() => {
     readyRef.current = onReady;
@@ -491,8 +495,7 @@ export function StudyPage({
       toast.message(checked.message);
       return undefined;
     }
-    const head =
-      `From ${BRAND_NAME}'s written answer in the lesson «${title}» (the learner selected part of it):\n`;
+    const head = `From ${BRAND_NAME}'s written answer in the lesson «${title}» (the learner selected part of it):\n`;
     return {
       quote: replyPracticeText(reply).slice(0, 1600),
       context: (head + checked.context).slice(0, MAX_CONTEXT_CHARS),
@@ -519,7 +522,7 @@ export function StudyPage({
         action === "make_cards" &&
         (selected?.kind === "rule" || selected?.kind === "arabic_only")
       )
-        toast.message(RULE_NO_CARDS);
+        toast.message(ruleNoCards());
       return;
     }
     const saved = {
@@ -577,10 +580,18 @@ export function StudyPage({
         requestId,
         selection: saved,
         ...(style ? { style } : {}),
+        learner: currentLearnerLanguage(),
       },
     };
     const replyInput = reply
-      ? { data: { quote: reply.quote, context: reply.context, ...(style ? { style } : {}) } }
+      ? {
+          data: {
+            quote: reply.quote,
+            context: reply.context,
+            ...(style ? { style } : {}),
+            learner: currentLearnerLanguage(),
+          },
+        }
       : null;
     try {
       if (action === "make_cards") {
@@ -618,7 +629,10 @@ export function StudyPage({
             view && {
               ...view,
               status: "error",
-              message: "ما زبطت هالمرة. جرّب مرة ثانية.",
+              message: lt(
+                "ما زبطت هالمرة. جرّب مرة ثانية.",
+                "That didn't work this time. Try again.",
+              ),
               code: "failed",
             },
         );
@@ -713,7 +727,12 @@ export function StudyPage({
       if (!sel || !actions.includes("meaning")) return;
       const resolved = resolveSelection(guide.content, sel, "meaning");
       if (!resolved.ok) {
-        toast.message("حدّد كلمة أو عبارة قصيرة من الدرس مرة ثانية.");
+        toast.message(
+          lt(
+            "حدّد كلمة أو عبارة قصيرة من الدرس مرة ثانية.",
+            "Select a word or short phrase from the lesson again.",
+          ),
+        );
         return;
       }
       requests.stop();
@@ -759,7 +778,7 @@ export function StudyPage({
   const sectionLabel = (() => {
     const id = selected?.section || current || sections[0]?.id || "";
     const index = sections.findIndex((item) => item.id === id);
-    return index >= 0 ? `القسم ${index + 1}` : "";
+    return index >= 0 ? tl(`القسم ${index + 1}`, `Section ${index + 1}`) : "";
   })();
 
   const live = requests.active;
@@ -779,7 +798,7 @@ export function StudyPage({
         <p className="min-w-0 flex-1">
           {live.state === "failed"
             ? live.message
-            : `${ACTION_INFO[live.action].label}: «${live.quote.slice(0, 60)}»`}
+            : `${actionItem(live.action, learner).label}: «${live.quote.slice(0, 60)}»`}
         </p>
         {liveState && (
           <button
@@ -787,7 +806,7 @@ export function StudyPage({
             onClick={requests.stop}
             className="rita-btn rita-btn-soft rita-btn-sm gap-1 !h-8"
           >
-            <Square size={12} fill="currentColor" aria-hidden="true" /> وقّف
+            <Square size={12} fill="currentColor" aria-hidden="true" /> {tl("وقّف", "Stop")}
           </button>
         )}
         {live.state === "failed" && (
@@ -796,7 +815,7 @@ export function StudyPage({
             className="rita-btn rita-btn-soft rita-btn-sm"
             onClick={() => ringPick(live.action)}
           >
-            جرّب مرة ثانية
+            {tl("جرّب مرة ثانية", "Try again")}
           </button>
         )}
       </div>
@@ -809,7 +828,11 @@ export function StudyPage({
       const { url } = await downloadFn({ data: { lessonId: lesson.id, preview } });
       window.location.assign(url);
     } catch (error) {
-      toast.error(error instanceof Error ? error.message : "ما قدرت أفتح الملف.");
+      toast.error(
+        error instanceof Error
+          ? error.message
+          : lt("ما قدرت أفتح الملف.", "I couldn't open the file."),
+      );
     } finally {
       setDownloading(false);
     }
@@ -819,7 +842,7 @@ export function StudyPage({
     win?.content === "practice" && practiceView ? practiceTitle(practiceView) : BRAND_NAME;
 
   const guidePane = (
-    <div className="flex h-full min-h-0 flex-col bg-[#f4f4f8]" dir="rtl">
+    <div className="flex h-full min-h-0 flex-col bg-[#f4f4f8]" dir={tl("rtl", "ltr")}>
       <div className="relative min-h-0 flex-1">
         <GuideFrame
           ref={frame}
@@ -834,13 +857,18 @@ export function StudyPage({
             {live && liveState ? (
               <>
                 <Loader2 size={15} className="shrink-0 animate-spin" aria-hidden="true" />
-                <p className="min-w-0 flex-1 truncate">يوزيوا بتكتب… «{live.quote.slice(0, 40)}»</p>
+                <p className="min-w-0 flex-1 truncate">
+                  {tl(
+                    `يوزيوا بتكتب… «${live.quote.slice(0, 40)}»`,
+                    `Uzywa is writing… "${live.quote.slice(0, 40)}"`,
+                  )}
+                </p>
               </>
             ) : (
-              <p className="min-w-0 flex-1 truncate">يوزيوا جاوبت</p>
+              <p className="min-w-0 flex-1 truncate">{tl("يوزيوا جاوبت", "Uzywa answered")}</p>
             )}
             <button type="button" onClick={() => setTab("rita")}>
-              افتح
+              {tl("افتح", "Open")}
             </button>
           </div>
         )}
@@ -852,7 +880,7 @@ export function StudyPage({
     <div
       ref={ritaBox}
       className="st-reply-pane relative flex h-full min-h-0 flex-col bg-white"
-      dir="rtl"
+      dir={tl("rtl", "ltr")}
     >
       <LessonNotes
         lessonId={lesson.id}
@@ -867,14 +895,29 @@ export function StudyPage({
   );
 
   return (
-    <div className="edith-premium flex h-[100dvh] flex-col bg-white text-[var(--pp-ink)]" dir="rtl">
+    <div
+      className="edith-premium flex h-[100dvh] flex-col bg-white text-[var(--pp-ink)]"
+      dir={tl("rtl", "ltr")}
+    >
       <header className="st-top">
-        <Link to="/rita-lessons" className="st-top-btn" aria-label="رجوع للدروس">
-          <ArrowRight size={15} aria-hidden="true" />
-          <span className="hidden sm:inline">الدروس</span>
+        <Link
+          to="/rita-lessons"
+          className="st-top-btn"
+          aria-label={tl("رجوع للدروس", "Back to lessons")}
+        >
+          {learner === "en" ? (
+            <ArrowLeft size={15} aria-hidden="true" />
+          ) : (
+            <ArrowRight size={15} aria-hidden="true" />
+          )}
+          <span className="hidden sm:inline">{tl("الدروس", "Lessons")}</span>
         </Link>
         <h1 className="sr-only">{title}</h1>
-        {preview && <p className="sr-only">معاينة أدمن، لا يتم حفظ التقدم.</p>}
+        {preview && (
+          <p className="sr-only">
+            {tl("معاينة أدمن، لا يتم حفظ التقدم.", "Admin preview, progress is not saved.")}
+          </p>
+        )}
         <div className="flex-1" />
         <LearnerViewChip />
         {practiceView && (
@@ -883,7 +926,9 @@ export function StudyPage({
             className="st-top-btn is-soft !h-11"
             onClick={() => openWindow("practice")}
           >
-            {making ? "جاري تجهيز التدريب…" : "آخر تدريب"}
+            {making
+              ? tl("جاري تجهيز التدريب…", "Making the practice…")
+              : tl("آخر تدريب", "Last practice")}
           </button>
         )}
         {guide.allow_download && (
@@ -924,7 +969,10 @@ export function StudyPage({
             <Panel id="rita" defaultSize="50" minSize={320}>
               {ritaPane}
             </Panel>
-            <Separator className="st-divider" aria-label="غيّر عرض الملف ويوزيوا">
+            <Separator
+              className="st-divider"
+              aria-label={tl("غيّر عرض الملف ويوزيوا", "Resize the lesson and Uzywa")}
+            >
               <span className="st-grip" aria-hidden="true" />
             </Separator>
             <Panel id="guide" defaultSize="50" minSize={320}>
@@ -935,13 +983,13 @@ export function StudyPage({
           <>
             <div
               role="tablist"
-              aria-label="الدرس ويوزيوا"
+              aria-label={tl("الدرس ويوزيوا", "Lesson and Uzywa")}
               className="flex border-b border-[var(--pp-line)]"
             >
               {(
                 [
-                  ["guide", "الدرس"],
-                  ["rita", unseen ? "يوزيوا · جديد" : "يوزيوا"],
+                  ["guide", tl("الدرس", "Lesson")],
+                  ["rita", unseen ? tl("يوزيوا · جديد", "Uzywa · new") : tl("يوزيوا", "Uzywa")],
                 ] as const
               ).map(([value, label]) => (
                 <button
@@ -991,7 +1039,11 @@ export function StudyPage({
             origin={win.at}
             shown={win.shown}
             revealSignal={win.reveal}
-            tabLabel={win.content === "practice" ? "أظهر نافذة التدريب" : "أظهر النافذة"}
+            tabLabel={
+              win.content === "practice"
+                ? tl("أظهر نافذة التدريب", "Show the practice window")
+                : tl("أظهر النافذة", "Show the window")
+            }
             onHidden={() => {
               setWin((current) => current && { ...current, shown: false });
               orbButton.current?.focus({ preventScroll: true });
@@ -1053,10 +1105,10 @@ export function StudyPage({
           onStopMoving={() => setMovingOrb(false)}
           label={
             replySelection
-              ? "اشرحلي هاد الجزء من رد يوزيوا"
+              ? tl("اشرحلي هاد الجزء من رد يوزيوا", "Explain this part of Uzywa's answer")
               : selection
-                ? "شو بدك نعمل بالتحديد؟"
-                : "حدّد جزء من الدرس"
+                ? tl("شو بدك نعمل بالتحديد؟", "What should we do with the selection?")
+                : tl("حدّد جزء من الدرس", "Select part of the lesson")
           }
           tone={replySelection && !selection ? "reply" : undefined}
         />
@@ -1068,34 +1120,40 @@ export function StudyPage({
           orbKey={`${orb.x.toFixed(3)},${orb.y.toFixed(3)},${wide ? "w" : "n"},${tab}`}
           items={
             ringMode === "language"
-              ? languageItems(explanation.value)
+              ? languageItems(explanation.value, learner)
               : replySelection
-                ? replyRingItems(replySelection.exact).map((item) =>
+                ? replyRingItems(replySelection.exact, learner).map((item) =>
                     making && (item.id === "make_cards" || item.id === "make_mcq")
                       ? {
                           ...item,
                           disabled: true,
-                          disabledReason: "استنّى لحد ما يخلص تجهيز التدريب الحالي",
+                          disabledReason: tl(
+                            "استنّى لحد ما يخلص تجهيز التدريب الحالي",
+                            "Wait until the current practice is ready",
+                          ),
                         }
                       : item,
                   )
-                : ringItems({ actions, kind: selected?.kind }).map((item) =>
+                : ringItems({ actions, kind: selected?.kind, learner }).map((item) =>
                     making && (item.id === "make_cards" || item.id === "make_mcq")
                       ? {
                           ...item,
                           disabled: true,
-                          disabledReason: "استنّى لحد ما يخلص تجهيز التدريب الحالي",
+                          disabledReason: tl(
+                            "استنّى لحد ما يخلص تجهيز التدريب الحالي",
+                            "Wait until the current practice is ready",
+                          ),
                         }
                       : item.id === "explain"
-                        ? { ...item, label: "شرح بالسبورة" }
+                        ? { ...item, label: tl("شرح بالسبورة", "Explain on the board") }
                         : item,
                   )
           }
           quote={replySelection?.exact ?? selection?.exact ?? ""}
           meta={
             replySelection
-              ? "من جواب يوزيوا"
-              : [sectionLabel, selected?.kind ? KIND_LABEL[selected.kind] : ""]
+              ? tl("من جواب يوزيوا", "From Uzywa's answer")
+              : [sectionLabel, selected?.kind ? kindLabel(selected.kind, learner) : ""]
                   .filter(Boolean)
                   .join(" · ")
           }
@@ -1104,18 +1162,31 @@ export function StudyPage({
             ringMode !== "main" || replySelection || !selected
               ? undefined
               : selected.kind === "word"
-                ? "لـ«كلمة كلمة»، حدّد الجملة كلها."
+                ? tl(
+                    "لـ«كلمة كلمة»، حدّد الجملة كلها.",
+                    "For word by word, select the whole sentence.",
+                  )
                 : selected.kind === "sentence"
-                  ? "للمعنى والنطق، حدّد كلمة أو عبارة قصيرة داخل الجملة."
+                  ? tl(
+                      "للمعنى والنطق، حدّد كلمة أو عبارة قصيرة داخل الجملة.",
+                      "For the meaning and how to say it, select a word or short phrase in the sentence.",
+                    )
                   : selected.kind === "phrase"
                     ? undefined
-                    : "مش فاهم القسم كله؟ جرّب «لخّص القسم»."
+                    : tl(
+                        "مش فاهم القسم كله؟ جرّب «لخّص القسم».",
+                        'Lost in the whole section? Try "Summarize the section".',
+                      )
           }
           tone={replySelection && ringMode === "main" ? "reply" : undefined}
           hint={
             ringMode === "language"
-              ? `يوزيوا بتشرح بـ: ${LANGUAGE_NAMES[explanation.value]}`
-              : replyProblem || "حدّد كلمة أو جملة من الدرس، وبعدين اكبس على الدائرة."
+              ? explainsInLine(explanation.value, learner)
+              : replyProblem ||
+                tl(
+                  "حدّد كلمة أو جملة من الدرس، وبعدين اكبس على الدائرة.",
+                  "Select a word or sentence in the lesson, then press the circle.",
+                )
           }
           canReport={!replySelection && actions.includes("report")}
           onLanguage={ringMode === "main" ? () => setRingMode("language") : undefined}
@@ -1147,7 +1218,10 @@ export function StudyPage({
             role="status"
             className="absolute inset-x-3 top-3 z-30 rounded-xl bg-[var(--pp-ink)] px-3 py-2 text-center text-[13px] text-white"
           >
-            حرّك الدائرة بالأسهم (Shift أسرع)، وEnter أو Esc لما تخلص.
+            {tl(
+              "حرّك الدائرة بالأسهم (Shift أسرع)، وEnter أو Esc لما تخلص.",
+              "Move the circle with the arrow keys (Shift is faster), then Enter or Esc when done.",
+            )}
           </p>
         )}
         {phrase && (

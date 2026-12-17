@@ -32,6 +32,8 @@ const PracticeInput = z.object({
   }),
   /** Flashcards only: the selection's important words, or its whole sentences. */
   style: z.enum(["terms", "sentences"]).optional(),
+  /** The learner's own language (Settings): meanings and questions in English for "en". */
+  learner: z.enum(["ar", "en"]).optional(),
 });
 
 type Failure = { ok: false; code: string; message: string; retryAfter?: number };
@@ -115,6 +117,7 @@ export const studyMakeCards = createServerFn({ method: "POST" })
       // of a selected rule, from the lines around it.
       checkText: style === "terms" ? quote : `${quote}\n${lessonContext}`,
       style,
+      learner: data.learner,
     });
     if (!made.ok)
       return { ok: false, code: made.reason, message: PRACTICE_FAILURE_TEXT[made.reason] };
@@ -141,7 +144,7 @@ export const studyMakeMcq = createServerFn({ method: "POST" })
     const count = mcqCount(quote);
     const asked = await askModel(
       key,
-      mcqSystemPrompt(count),
+      mcqSystemPrompt(count, data.learner),
       practiceUserMessage(quote, lessonContext),
       4000,
     );

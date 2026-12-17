@@ -146,6 +146,7 @@ import { drawWidth } from "@/lib/user-books";
 import "@/components/rita-study/study-meaning.css";
 import "./book-reader.css";
 import { readSplit, SPLIT_KEY, useWide } from "./reader-layout";
+import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
 
 /** Per browser: how the page fits ("page": all of it in view; "width": the pane's width). */
 const FIT_KEY = "uzyra-book-fit";
@@ -1148,6 +1149,7 @@ export function BookReader({
           requestId,
           selection: origin.quote,
           ...(style ? { style } : {}),
+          learner: currentLearnerLanguage(),
           ...(await ownPage(origin.page, origin.reply)),
         },
       };

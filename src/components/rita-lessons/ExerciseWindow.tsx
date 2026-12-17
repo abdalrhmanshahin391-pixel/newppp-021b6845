@@ -5,6 +5,7 @@ import type { Feedback, LessonStep } from "@/lib/rita-lesson-engine";
 import type { PublicItem } from "@/lib/rita-lesson-grader";
 import { ChatText } from "@/components/rita/ChatText";
 import type { LessonRunHandle } from "./useLessonRun";
+import { learnerLessonText as lx, learnerText as lt } from "@/lib/learner-language";
 
 /** How long a settled answer stays on screen before the next question, unless "Next" is pressed. */
 const HOLD_MS = 1600;
@@ -26,10 +27,10 @@ type Chosen = { kind: "choice"; value: string } | { kind: "tiles"; ids: string[]
 type Held = { item: PublicItem; chosen: Chosen | null; feedback: Feedback; step: LessonStep };
 
 function phaseLabel(step: LessonStep): string {
-  if (step.phase === "guided") return "مثال مع مساعدة";
-  if (step.phase === "remediation") return "مراجعة";
-  if (step.phase === "section_result") return "نتيجة الجزء";
-  return "تمرين";
+  if (step.phase === "guided") return lt("مثال مع مساعدة", "Guided example");
+  if (step.phase === "remediation") return lt("مراجعة", "Review");
+  if (step.phase === "section_result") return lt("نتيجة الجزء", "Part result");
+  return lt("تمرين", "Practice");
 }
 
 /**
@@ -92,7 +93,7 @@ export function ExerciseWindow({ run }: { run: LessonRunHandle }) {
           <Dialog.Overlay className="rita-ex-overlay edith-premium" />
           <Dialog.Content
             className="rita-ex-window edith-premium"
-            dir="rtl"
+            dir={lt("rtl", "ltr")}
             aria-describedby={undefined}
             ref={windowRef}
             // Focus goes to the window itself, not to the first answer, so Enter or Space cannot
@@ -158,12 +159,19 @@ function WindowHeader({
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1">
           <p className="text-[13px] font-semibold text-[var(--pp-muted)]">
-            {section ? `الجزء ${section.index + 1} من ${section.count}` : ""}
+            {section
+              ? lt(
+                  `الجزء ${section.index + 1} من ${section.count}`,
+                  `Part ${section.index + 1} of ${section.count}`,
+                )
+              : ""}
             {section ? " · " : ""}
             {phaseLabel(step)}
           </p>
           <Dialog.Title className="mt-0.5 truncate text-[18px] font-bold leading-snug text-[var(--pp-ink)]">
-            {section?.title_ar || section?.title || "تمرين"}
+            {lx(section?.title_ar, section?.title_en || section?.title) ||
+              section?.title ||
+              lt("تمرين", "Practice")}
           </Dialog.Title>
         </div>
         <button
@@ -173,7 +181,7 @@ function WindowHeader({
           className="rita-btn rita-btn-soft rita-btn-sm shrink-0 gap-1.5"
         >
           <Pause size={15} aria-hidden="true" />
-          إيقاف مؤقت
+          {lt("إيقاف مؤقت", "Pause")}
         </button>
       </div>
       {step.item_count > 0 && (
@@ -181,7 +189,7 @@ function WindowHeader({
           <div
             className="rita-ex-progress"
             role="progressbar"
-            aria-label="التقدم في هذا الجزء"
+            aria-label={lt("التقدم في هذا الجزء", "Progress in this part")}
             aria-valuemin={0}
             aria-valuemax={step.item_count}
             aria-valuenow={step.item_number - 1}
@@ -189,7 +197,10 @@ function WindowHeader({
             <span style={{ transform: `scaleX(${progress})` }} />
           </div>
           <p className="shrink-0 text-[13px] font-semibold tabular-nums text-[var(--pp-muted)]">
-            سؤال {step.item_number} من {step.item_count}
+            {lt(
+              `سؤال ${step.item_number} من ${step.item_count}`,
+              `Question ${step.item_number} of ${step.item_count}`,
+            )}
           </p>
         </div>
       )}
@@ -208,9 +219,10 @@ function Prompt({ item, filled }: { item: PublicItem; filled: string }) {
   }
   if (item.template === "syllable_tiles") {
     // The word itself is the answer, so the learner sees its meaning (and later hears it).
-    return item.clue_ar ? (
-      <p dir="rtl" className="rita-ex-prompt rita-ex-clue">
-        {item.clue_ar}
+    const clue = lx(item.clue_ar, item.clue_en);
+    return clue ? (
+      <p dir="auto" className="rita-ex-prompt rita-ex-clue">
+        {clue}
       </p>
     ) : null;
   }
@@ -292,15 +304,21 @@ function QuestionView({
 
   return (
     <div className="flex flex-col gap-5">
-      {(item.instruction_ar || item.template === "word_order") && (
+      {(item.instruction_ar || item.instruction_en || item.template === "word_order") && (
         <p className="text-[15px] font-semibold text-[var(--pp-muted)]">
-          {item.instruction_ar || "رتّب الكلمات"}
+          {lx(item.instruction_ar, item.instruction_en) ||
+            lt("رتّب الكلمات", "Put the words in order")}
         </p>
       )}
       <Prompt item={item} filled={item.template === "choice_fill" ? filled : ""} />
 
       {item.options.length > 0 && (
-        <div role="group" aria-label="الخيارات" className="rita-ex-options" dir="ltr">
+        <div
+          role="group"
+          aria-label={lt("الخيارات", "Choices")}
+          className="rita-ex-options"
+          dir="ltr"
+        >
           {item.options.map((option, index) => {
             const isChosen = chosenValue === option;
             const isAnswer = Boolean(feedback?.settled && feedback.answer === option);
@@ -329,8 +347,10 @@ function QuestionView({
                 {pending?.kind === "choice" && pending.value === option && (
                   <Loader2 size={18} className="animate-spin" aria-hidden="true" />
                 )}
-                {state === "right" && <Check size={20} aria-label="الجواب الصحيح" />}
-                {state === "wrong" && <X size={20} aria-label="مش هاد" />}
+                {state === "right" && (
+                  <Check size={20} aria-label={lt("الجواب الصحيح", "Right answer")} />
+                )}
+                {state === "wrong" && <X size={20} aria-label={lt("مش هاد", "Not this one")} />}
               </button>
             );
           })}
@@ -353,14 +373,16 @@ function QuestionView({
 
       {run.failed && !held && (
         <div role="alert" className="rita-ex-alert">
-          <span>ما وصل جوابك. جرّب كمان مرة.</span>
+          <span>
+            {lt("ما وصل جوابك. جرّب كمان مرة.", "Your answer didn't get through. Try again.")}
+          </span>
           <button
             type="button"
             className="rita-btn rita-btn-soft rita-btn-sm gap-1.5"
             onClick={() => void run.retry()}
           >
             <RotateCcw size={15} aria-hidden="true" />
-            أعد الإرسال
+            {lt("أعد الإرسال", "Send again")}
           </button>
         </div>
       )}
@@ -368,7 +390,7 @@ function QuestionView({
       <div className="rita-ex-actions">
         {held ? (
           <button type="button" className="rita-btn rita-btn-primary" onClick={onNext}>
-            التالي
+            {lt("التالي", "Next")}
           </button>
         ) : (
           <>
@@ -382,7 +404,7 @@ function QuestionView({
                 {pending?.kind === "tiles" && (
                   <Loader2 size={16} className="animate-spin" aria-hidden="true" />
                 )}
-                تأكيد
+                {lt("تأكيد", "Check")}
               </button>
             )}
             <button
@@ -392,7 +414,7 @@ function QuestionView({
               onClick={() => void run.send({ type: "hint", item_id: item.id })}
             >
               <Lightbulb size={15} aria-hidden="true" />
-              تلميح
+              {lt("تلميح", "Hint")}
             </button>
             {step.allowed.includes("reveal") && (
               <button
@@ -401,7 +423,7 @@ function QuestionView({
                 disabled={locked}
                 onClick={() => void run.send({ type: "reveal", item_id: item.id })}
               >
-                أظهر الجواب
+                {lt("أظهر الجواب", "Show answer")}
               </button>
             )}
           </>
@@ -433,7 +455,7 @@ function TileBuilder({
   if (settled && settled.status !== "correct") {
     const words = item.template === "syllable_tiles" ? [settled.answer] : settled.answer.split(" ");
     return (
-      <div className="rita-ex-line" dir="ltr" aria-label="الترتيب الصحيح">
+      <div className="rita-ex-line" dir="ltr" aria-label={lt("الترتيب الصحيح", "Right order")}>
         {words.map((word, index) => (
           <span key={`${word}-${index}`} className="rita-ex-tile is-answer">
             {word}
@@ -447,13 +469,15 @@ function TileBuilder({
       <div
         className="rita-ex-line"
         aria-label={
-          item.template === "syllable_tiles" ? "الكلمة اللي ركّبتها" : "الجملة اللي رتّبتها"
+          item.template === "syllable_tiles"
+            ? lt("الكلمة اللي ركّبتها", "The word you built")
+            : lt("الجملة اللي رتّبتها", "The sentence you built")
         }
         aria-live="polite"
       >
         {placed.length === 0 && (
-          <span className="text-[15px] text-[var(--pp-muted)]" dir="rtl">
-            اضغط على القطع بالترتيب
+          <span className="text-[15px] text-[var(--pp-muted)]" dir={lt("rtl", "ltr")}>
+            {lt("اضغط على القطع بالترتيب", "Tap the pieces in order")}
           </span>
         )}
         {placed.map((id) => (
@@ -463,13 +487,16 @@ function TileBuilder({
             className="rita-ex-tile is-placed"
             disabled={locked}
             onClick={() => onRemove(id)}
-            aria-label={`${tileText.get(id)}، اضغط لترجيعها`}
+            aria-label={lt(
+              `${tileText.get(id)}، اضغط لترجيعها`,
+              `${tileText.get(id)}, tap to put it back`,
+            )}
           >
             {tileText.get(id)}
           </button>
         ))}
       </div>
-      <div className="rita-ex-bank" role="group" aria-label="القطع">
+      <div className="rita-ex-bank" role="group" aria-label={lt("القطع", "Pieces")}>
         {bank.map((tile) => (
           <button
             key={tile.id}
@@ -495,29 +522,34 @@ function FeedbackLine({ feedback, item }: { feedback: Feedback | null; item: Pub
   switch (feedback.status) {
     case "correct":
       tone = "right";
-      title = "صح";
-      body = feedback.explain_ar;
+      title = lt("صح", "Right");
+      body = lx(feedback.explain_ar, feedback.explain_en);
       break;
     case "wrong":
       tone = "wrong";
-      title = "مش هيك، جرّب مرة ثانية";
-      body = feedback.hint_ar;
+      title = lt("مش هيك، جرّب مرة ثانية", "Not quite, try again");
+      body = lx(feedback.hint_ar, feedback.hint_en);
       break;
     case "revealed":
       tone = "wrong";
-      title = "الجواب الصحيح:";
+      title = lt("الجواب الصحيح:", "The right answer:");
       answer = feedback.answer;
-      body = feedback.explain_ar;
+      body = lx(feedback.explain_ar, feedback.explain_en);
       break;
     case "hint":
-      title = "تلميح";
-      body = feedback.hint_ar || "فكّر بالفاعل: مين عم نحكي عنه؟";
+      title = lt("تلميح", "Hint");
+      body =
+        lx(feedback.hint_ar, feedback.hint_en) ||
+        lt("فكّر بالفاعل: مين عم نحكي عنه؟", "Think about the subject: who are we talking about?");
       break;
     case "unclear":
       title =
         feedback.unclear_reason === "tap_to_answer"
-          ? "هاد التمرين بالضغط، رتّب القطع"
-          : "ما سمعتها منيح، اضغط على الخيار";
+          ? lt(
+              "هاد التمرين بالضغط، رتّب القطع",
+              "This one is answered by tapping: put the pieces in order",
+            )
+          : lt("ما سمعتها منيح، اضغط على الخيار", "I didn't catch that, tap your choice");
       break;
   }
   return (
@@ -543,18 +575,22 @@ function SectionResult({ step, run }: { step: LessonStep; run: LessonRunHandle }
   if (!result) return null;
   const title =
     result.outcome === "passed"
-      ? "ممتاز، خلصنا هالجزء"
+      ? lt("ممتاز، خلصنا هالجزء", "Great, this part is done")
       : result.outcome === "passed_after_help"
-        ? "تمام، بعد المراجعة صارت أوضح"
-        : "بنكمل، وبنرجع لهالنقطة بالمراجعة";
+        ? lt("تمام، بعد المراجعة صارت أوضح", "Good, the review made it clearer")
+        : lt("بنكمل، وبنرجع لهالنقطة بالمراجعة", "Let's go on, we'll come back to this in review");
   const last = step.section && step.section.index + 1 >= step.section.count;
   return (
     <div className="flex flex-col items-center gap-3 py-4 text-center">
       <p className="text-[44px] font-bold leading-none tabular-nums text-[var(--pp-ink)]">
         {result.first_try}{" "}
-        <span className="text-[24px] text-[var(--pp-muted)]">من {result.asked}</span>
+        <span className="text-[24px] text-[var(--pp-muted)]">
+          {lt(`من ${result.asked}`, `of ${result.asked}`)}
+        </span>
       </p>
-      <p className="text-[15px] font-semibold text-[var(--pp-muted)]">صح من أول مرة، بدون مساعدة</p>
+      <p className="text-[15px] font-semibold text-[var(--pp-muted)]">
+        {lt("صح من أول مرة، بدون مساعدة", "Right the first time, without help")}
+      </p>
       <p role="status" className="text-[20px] font-bold text-[var(--pp-ink)]">
         {title}
       </p>
@@ -565,7 +601,7 @@ function SectionResult({ step, run }: { step: LessonStep; run: LessonRunHandle }
         onClick={() => void run.send({ type: "ready" })}
       >
         {run.busy && <Loader2 size={16} className="animate-spin" aria-hidden="true" />}
-        {last ? "للملخص" : "للجزء الجاي"}
+        {last ? lt("للملخص", "To the summary") : lt("للجزء الجاي", "To the next part")}
       </button>
     </div>
   );
@@ -575,13 +611,18 @@ function PausedBar({ step, run }: { step: LessonStep; run: LessonRunHandle }) {
   return (
     <div
       className="rita-ex-paused edith-premium"
-      dir="rtl"
+      dir={lt("rtl", "ltr")}
       role="region"
-      aria-label="التمرين متوقف"
+      aria-label={lt("التمرين متوقف", "Practice paused")}
     >
       <p className="min-w-0 flex-1 truncate text-[15px] font-semibold">
-        التمرين متوقف
-        {step.item_count ? ` · سؤال ${step.item_number} من ${step.item_count}` : ""}
+        {lt("التمرين متوقف", "Practice paused")}
+        {step.item_count
+          ? lt(
+              ` · سؤال ${step.item_number} من ${step.item_count}`,
+              ` · question ${step.item_number} of ${step.item_count}`,
+            )
+          : ""}
       </p>
       <button
         type="button"
@@ -590,7 +631,7 @@ function PausedBar({ step, run }: { step: LessonStep; run: LessonRunHandle }) {
         onClick={() => void run.send({ type: "resume" })}
       >
         <Play size={15} aria-hidden="true" />
-        كمّل
+        {lt("كمّل", "Continue")}
       </button>
     </div>
   );

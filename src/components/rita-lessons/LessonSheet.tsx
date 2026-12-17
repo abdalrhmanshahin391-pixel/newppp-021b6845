@@ -24,6 +24,7 @@ import { KIND_LABEL_AR, formatBytes, type ResourceKind } from "@/lib/rita-resour
 import { SLIDE_KIND_LABEL } from "@/components/rita-lessons/admin/SlidesPanel";
 import { stepSlide, type Slide } from "@/lib/rita-slides";
 import { LessonImage, LessonStars } from "./LessonArt";
+import { learnerText as lt } from "@/lib/learner-language";
 
 type Tab = "overview" | "slides" | "resources";
 
@@ -138,8 +139,8 @@ function SlideViewer({
   return (
     <div
       role="group"
-      aria-roledescription="عارض السلايدات"
-      aria-label="سلايدات الدرس"
+      aria-roledescription={lt("عارض السلايدات", "Slide viewer")}
+      aria-label={lt("سلايدات الدرس", "Lesson slides")}
       tabIndex={0}
       onKeyDown={onKeyDown}
       onPointerDown={onPointerDown}
@@ -165,7 +166,7 @@ function SlideViewer({
           type="button"
           onClick={() => go(-1)}
           disabled={index === 0}
-          aria-label="السلايد السابق"
+          aria-label={lt("السلايد السابق", "Previous slide")}
           className="grid h-11 w-11 place-items-center rounded-lg border-2 border-[var(--pp-ink)] bg-white disabled:opacity-30"
         >
           <ChevronRight size={20} aria-hidden="true" />
@@ -185,7 +186,7 @@ function SlideViewer({
           <button
             type="button"
             onClick={() => go(1)}
-            aria-label="السلايد التالي"
+            aria-label={lt("السلايد التالي", "Next slide")}
             className="grid h-11 w-11 place-items-center rounded-lg border-2 border-[var(--pp-ink)] bg-white"
           >
             <ChevronLeft size={20} aria-hidden="true" />
@@ -222,7 +223,12 @@ export function LessonSheet({
         if (!cancelled) setPreview(result);
       })
       .catch((cause) => {
-        if (!cancelled) setError(cause instanceof Error ? cause.message : "تعذّر تحميل الدرس.");
+        if (!cancelled)
+          setError(
+            cause instanceof Error
+              ? cause.message
+              : lt("تعذّر تحميل الدرس.", "Couldn't load the lesson."),
+          );
       });
     return () => {
       cancelled = true;
@@ -265,7 +271,11 @@ export function LessonSheetView({
   const panel = useRef<HTMLDivElement | null>(null);
 
   const startLabel =
-    lesson.state === "done" ? "أعد الدرس" : lesson.in_progress ? "تابع الدرس" : "ابدأ الدرس";
+    lesson.state === "done"
+      ? lt("أعد الدرس", "Repeat the lesson")
+      : lesson.in_progress
+        ? lt("تابع الدرس", "Continue the lesson")
+        : lt("ابدأ الدرس", "Start the lesson");
 
   // Modal behaviour: lock the page behind it, keep focus inside, and give focus back on close.
   useEffect(() => {
@@ -304,15 +314,16 @@ export function LessonSheetView({
   const slides = preview?.slides ?? [];
   const resources = preview?.resources ?? [];
   const tabs: { id: Tab; label: string; count?: number }[] = [
-    { id: "overview", label: "نظرة" },
+    { id: "overview", label: lt("نظرة", "Overview") },
     ...(slides.length > 0
-      ? [{ id: "slides" as const, label: "السلايدات", count: slides.length }]
+      ? [{ id: "slides" as const, label: lt("السلايدات", "Slides"), count: slides.length }]
       : []),
     ...(resources.length > 0
-      ? [{ id: "resources" as const, label: "المراجع", count: resources.length }]
+      ? [{ id: "resources" as const, label: lt("المراجع", "Resources"), count: resources.length }]
       : []),
   ];
-  const title = lesson.title_ar || lesson.title;
+  const english = lt("ar", "en") === "en";
+  const title = english ? lesson.title || lesson.title_ar : lesson.title_ar || lesson.title;
 
   return (
     <div className="fixed inset-0 z-[60]" onKeyDown={onKeyDown}>
@@ -326,7 +337,7 @@ export function LessonSheetView({
         role="dialog"
         aria-modal="true"
         aria-labelledby="lesson-sheet-title"
-        dir="rtl"
+        dir={lt("rtl", "ltr")}
         className="lesson-sheet-panel absolute inset-x-0 bottom-0 flex max-h-[92dvh] flex-col rounded-t-[24px] border-2 border-b-0 border-[var(--pp-ink)] bg-white text-[var(--pp-ink)] md:inset-x-auto md:bottom-auto md:left-1/2 md:top-1/2 md:w-[30rem] md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-[24px] md:border-b-2"
       >
         <header className="flex items-start gap-3 border-b-2 border-[var(--pp-line)] p-4">
@@ -342,7 +353,7 @@ export function LessonSheetView({
             >
               {title}
             </h2>
-            {lesson.title_ar && lesson.title && (
+            {!english && lesson.title_ar && lesson.title && (
               <p
                 className="text-sm font-semibold text-[var(--pp-muted)] [overflow-wrap:anywhere]"
                 dir="ltr"
@@ -358,7 +369,7 @@ export function LessonSheetView({
             type="button"
             data-autofocus
             onClick={onClose}
-            aria-label="إغلاق"
+            aria-label={lt("إغلاق", "Close")}
             className="grid h-11 w-11 shrink-0 place-items-center rounded-lg border-2 border-transparent hover:border-[var(--pp-ink)]"
           >
             <X size={20} aria-hidden="true" />
@@ -368,7 +379,7 @@ export function LessonSheetView({
         {tabs.length > 1 && (
           <div
             role="tablist"
-            aria-label="أقسام الدرس"
+            aria-label={lt("أقسام الدرس", "Lesson sections")}
             className="flex gap-2 overflow-x-auto px-4 pt-3"
           >
             {tabs.map((item) => (
@@ -415,10 +426,13 @@ export function LessonSheetView({
                 className="mt-3 inline-flex min-h-[44px] items-center gap-2 rounded-lg border-2 border-[var(--pp-ink)] bg-white px-4 text-sm font-bold"
               >
                 <RotateCcw size={16} aria-hidden="true" />
-                أعد المحاولة
+                {lt("أعد المحاولة", "Try again")}
               </button>
               <p className="mt-2 text-xs text-[var(--pp-muted)]">
-                يمكنك بدء الدرس بدونها في أي وقت.
+                {lt(
+                  "يمكنك بدء الدرس بدونها في أي وقت.",
+                  "You can start the lesson without it at any time.",
+                )}
               </p>
             </div>
           )}
@@ -433,7 +447,7 @@ export function LessonSheetView({
               <div>
                 <h3 className="flex items-center gap-2 text-sm font-bold">
                   <Target size={16} aria-hidden="true" />
-                  ما ستتعلمه في هذا الدرس
+                  {lt("ما ستتعلمه في هذا الدرس", "What you'll learn in this lesson")}
                 </h3>
                 <ul className="mt-2 space-y-2">
                   {preview.lesson.objectives.map((objective) => (
@@ -441,7 +455,9 @@ export function LessonSheetView({
                       key={objective.id}
                       className="rounded-xl border-2 border-[var(--pp-line)] px-3 py-2 text-sm font-semibold leading-snug"
                     >
-                      {objective.text_ar || objective.text}
+                      {english
+                        ? objective.text || objective.text_ar
+                        : objective.text_ar || objective.text}
                     </li>
                   ))}
                 </ul>
@@ -457,9 +473,11 @@ export function LessonSheetView({
                       <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg border-2 border-[var(--pp-ink)]">
                         <Presentation size={20} aria-hidden="true" />
                       </span>
-                      <span className="flex-1 text-sm font-bold">شاهد السلايدات أولًا</span>
+                      <span className="flex-1 text-sm font-bold">
+                        {lt("شاهد السلايدات أولًا", "Watch the slides first")}
+                      </span>
                       <span className="text-xs font-semibold text-[var(--pp-muted)]">
-                        {slides.length} سلايد
+                        {lt(`${slides.length} سلايد`, `${slides.length} slides`)}
                       </span>
                       <ChevronLeft size={18} aria-hidden="true" />
                     </button>
@@ -473,7 +491,9 @@ export function LessonSheetView({
                       <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg border-2 border-[var(--pp-ink)]">
                         <FileText size={20} aria-hidden="true" />
                       </span>
-                      <span className="flex-1 text-sm font-bold">مراجع الدرس</span>
+                      <span className="flex-1 text-sm font-bold">
+                        {lt("مراجع الدرس", "Lesson resources")}
+                      </span>
                       <span className="text-xs font-semibold text-[var(--pp-muted)]">
                         {resources.length}
                       </span>
@@ -525,7 +545,9 @@ export function LessonSheetView({
                         </span>
                       </span>
                       <ExternalLink size={16} aria-hidden="true" className="shrink-0" />
-                      <span className="sr-only">(يفتح في تبويب جديد)</span>
+                      <span className="sr-only">
+                        {lt("(يفتح في تبويب جديد)", "(opens in a new tab)")}
+                      </span>
                     </a>
                   </li>
                 );
