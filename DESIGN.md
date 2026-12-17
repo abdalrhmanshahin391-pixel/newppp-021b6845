@@ -1163,6 +1163,18 @@ at a time (flashcards first, then the study tools, the German Lab, account / pri
 
 ## Library (`/books`, `/admin/books`)
 
+**Opening a book (Dec 2026, owner's request, `BookOpening.tsx`, `book-opening.css`, under `.bov`).**
+While a library book or the reader's own PDF opens, the sign-in page's background (#0c0c10 with
+its field of white marks, `SplashField` tone white) holds only one open white book in the middle:
+no cube, no Emith, no visible words (the owner found more too busy). A ring opens out from the book
+every 2.6s, the right page turns slowly every 4.4s, a soft light breathes under it, and a 1px line
+under it shows the share when known (a slow sweep otherwise). The title and status are for screen
+readers only. Arabic books turn from the other side. The reader mounts underneath once the book is
+ready and the screen has shown for 2.2s (0.9s with reduced motion), so a fast book still gets its
+moment; then one last ring opens out, the book grows to 106% (0.45s) and the screen fades (0.65s).
+Errors skip it and show the plain message as before. Reduced motion: no field, nothing turns,
+fades only.
+
 **The library at night (Dec 2026, owner's request, `library-night.css` and `LibraryNight.tsx`,
 under `.lb.lb-night`).** A painted storybook mood on top of the home page's look below: an original
 night, not a copy of any book's art (no characters, castles, logos or lettering from anything known).
