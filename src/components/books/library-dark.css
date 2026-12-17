@@ -1,0 +1,390 @@
+/* ===========================================================================
+   The library on the sign-in page's black (Dec 2026, owner's pick), on top of library-look.css:
+   the whole page is #0c0c10 with white text. The top has the sign-in page's field of white marks
+   ringing out every 2.6s from a white cup of tea on two books, its steam rising slowly
+   (LibraryTea.tsx). Under it: the white search pill, dark pills (the chosen one white), the book of
+   the week as a dark card with a hairline, shelves on a faint white rail, and the book's window
+   dark. Black, white and greys only. Everything is scoped to `.lb.lb-dark`.
+   =========================================================================== */
+.lb.lb-dark {
+  --lb-ink: #f5f5f7;
+  --lb-muted: #a4a4ae;
+  --lb-line: rgb(255 255 255 / 0.12);
+  --lb-soft: rgb(255 255 255 / 0.06);
+  --lb-card: #131318;
+  --lb-raise: #17171d;
+  --lb-hover: #1f1f26;
+  --lb-black: #0c0c10;
+  /* The base `bk-` styles read these. */
+  --pp-ink: #f5f5f7;
+  --pp-muted: #a4a4ae;
+  --pp-line: rgb(255 255 255 / 0.12);
+  --pp-grey: #17171d;
+  background: var(--lb-black);
+  color: var(--lb-ink);
+  color-scheme: dark;
+}
+
+/* ── The top: the field of white marks and the cup of tea ── */
+.lb.lb-dark .ph-hero {
+  --ph-ink: #f5f5f7;
+  --ph-muted: #a4a4ae;
+  padding-top: 40px;
+  background: var(--lb-black);
+}
+.lb.lb-dark .ph-hero .uz-splash-field {
+  -webkit-mask-image: linear-gradient(#000 62%, transparent);
+  mask-image: linear-gradient(#000 62%, transparent);
+}
+.lt-tea {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: clamp(150px, 22vw, 200px);
+  aspect-ratio: 21 / 20;
+  margin: 0 auto 22px;
+  animation: lt-rise 1s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+.lt-tea > * {
+  grid-area: 1 / 1;
+}
+.lt-tea svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.lt-glow {
+  align-self: end;
+  width: 150%;
+  height: 60%;
+  margin-bottom: -16%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(255 255 255 / 0.1), transparent);
+  animation: lt-breathe 5s ease-in-out infinite alternate;
+}
+.lt-ln {
+  fill: none;
+  stroke: #f4f4f5;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.lt-dim {
+  fill: none;
+  stroke: rgb(255 255 255 / 0.45);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+}
+.lt-in {
+  fill: rgb(255 255 255 / 0.14);
+}
+.lt-steam path {
+  fill: none;
+  stroke: rgb(255 255 255 / 0.75);
+  stroke-width: 2;
+  stroke-linecap: round;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: lt-steam 5.4s ease-in-out infinite;
+}
+.lt-steam path:nth-child(2) {
+  animation-delay: 1.8s;
+}
+.lt-steam path:nth-child(3) {
+  animation-delay: 3.6s;
+}
+@keyframes lt-steam {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scaleY(0.8);
+  }
+  25% {
+    opacity: 0.85;
+  }
+  75% {
+    opacity: 0.25;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-26px) scaleY(1.15);
+  }
+}
+@keyframes lt-breathe {
+  from {
+    opacity: 0.6;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes lt-rise {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lt-tea,
+  .lt-glow {
+    animation: none;
+  }
+  /* The steam stays, still and faint. */
+  .lt-steam path {
+    animation: none;
+    opacity: 0.45;
+  }
+}
+
+/* The search stays one white pill, with dark words and a black «Search». */
+.lb.lb-dark .bk-search {
+  border-color: transparent;
+  background: #fff;
+  color: #121212;
+  box-shadow: 0 26px 60px -24px rgb(0 0 0 / 0.9);
+}
+.lb.lb-dark .bk-search:focus-within {
+  border-color: #8db4ff;
+}
+.lb.lb-dark .bk-search .bk-field svg,
+.lb.lb-dark .bk-search .bk-kbd {
+  color: #5f5f67;
+}
+.lb.lb-dark .bk-search .bk-field input {
+  color: #121212;
+}
+.lb.lb-dark .bk-search .bk-field input::placeholder {
+  color: #8b8a95;
+}
+.lb.lb-dark .bk-search .bk-clear {
+  color: #121212;
+}
+.lb.lb-dark .bk-search .bk-filter {
+  border-color: #e4e4e7;
+  background: #f4f4f5;
+  color: #121212;
+}
+.lb.lb-dark .bk-search .bk-filter:hover {
+  border-color: #c9c9cf;
+}
+.lb.lb-dark .bk-search .bk-filter[aria-expanded="true"] {
+  border-color: #121212;
+  background: #121212;
+  color: #fff;
+}
+.lb.lb-dark .bk-search .bk-badge {
+  background: #121212;
+  color: #fff;
+}
+.lb.lb-dark .bk-search .bk-filter[aria-expanded="true"] .bk-badge {
+  background: #fff;
+  color: #121212;
+}
+.lb.lb-dark .bk-search .bk-go {
+  background: #121212;
+  color: #fff;
+}
+.lb.lb-dark .bk-search .bk-go:hover {
+  background: #000;
+}
+.lb.lb-dark .bk-search :is(.bk-filter, .bk-go):focus-visible {
+  outline-color: #8db4ff;
+}
+.lb.lb-dark .lb-stats > span + span::before {
+  background: rgb(255 255 255 / 0.3);
+}
+
+/* ── Pills, buttons and boxes: dark, the chosen or main one white ── */
+.lb.lb-dark .bk-cats {
+  background: rgb(12 12 16 / 0.86);
+}
+.lb.lb-dark :is(.bk-cat, .bk-opt, .bk-btn, .bk-shelf-all, .bk-tag, .bk-chip, .bk-file-admin) {
+  border-color: var(--lb-line);
+  background-color: var(--lb-raise);
+  color: var(--lb-ink);
+}
+.lb.lb-dark .bk-sort select {
+  border-color: var(--lb-line);
+  background-color: var(--lb-raise);
+  color: var(--lb-ink);
+}
+.lb.lb-dark :is(.bk-cat, .bk-btn, .bk-shelf-all, .bk-opt):hover {
+  border-color: rgb(255 255 255 / 0.24);
+  background-color: var(--lb-hover);
+}
+.lb.lb-dark
+  :is(
+    .bk-cat[aria-pressed="true"],
+    .bk-opt[aria-pressed="true"],
+    .bk-btn.is-primary,
+    .bk-chip.is-level,
+    .bk-active-chip
+  ) {
+  border-color: #fff;
+  background-color: #fff;
+  color: #121212;
+}
+.lb.lb-dark .bk-btn.is-primary:hover {
+  background-color: #e9e9ec;
+}
+.lb.lb-dark :is(.bk-cat[aria-pressed="true"] .bk-cat-n, .bk-opt[aria-pressed="true"] .bk-opt-n) {
+  color: #5f5f67;
+}
+.lb.lb-dark .bk-cat[aria-pressed="true"] .bk-cat-dot {
+  background: #121212;
+}
+.lb.lb-dark .bk-active-chip button:hover {
+  background: rgb(0 0 0 / 0.08);
+}
+.lb.lb-dark .bk-active-chip button:focus-visible {
+  outline-color: #121212;
+}
+.lb.lb-dark .bk-shelf-icon {
+  border: 1px solid var(--lb-line);
+  background: var(--lb-raise);
+  color: #fff;
+}
+.lb.lb-dark .bk-shelf-count {
+  background: var(--lb-soft);
+  color: var(--lb-muted);
+}
+.lb.lb-dark .bk-level {
+  background: rgb(12 12 16 / 0.88);
+  color: #fff;
+}
+.lb.lb-dark .bk-empty {
+  border-color: rgb(255 255 255 / 0.18);
+  background: var(--lb-card);
+}
+.lb.lb-dark .bk-lang-switch {
+  text-decoration-color: rgb(255 255 255 / 0.35);
+}
+.lb.lb-dark .bk-preview {
+  border-color: rgb(255 255 255 / 0.4);
+}
+.lb.lb-dark .bk-skel {
+  background: var(--lb-raise);
+}
+.lb.lb-dark .bk-skel::after {
+  background: linear-gradient(90deg, transparent 25%, rgb(255 255 255 / 0.06) 50%, transparent 75%);
+}
+.lb.lb-dark .lb-arrow {
+  border-color: var(--lb-line);
+  background: rgb(23 23 29 / 0.92);
+  color: #fff;
+  box-shadow: 0 10px 24px -12px rgb(0 0 0 / 0.8);
+}
+.lb.lb-dark .bk-progress i {
+  background: #fff;
+}
+
+/* Shelves: the books stand on a faint white rail. */
+.lb.lb-dark .bk-page .bk-board {
+  border-top-color: rgb(255 255 255 / 0.16);
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.05), transparent);
+}
+
+/* ── The book of the week: a dark card with a hairline, a soft white light behind the book ── */
+.lb.lb-dark .bk-page .bk-feature {
+  border: 1px solid var(--lb-line);
+  background: var(--lb-card);
+}
+.lb.lb-dark .bk-page .bk-feature .bk-tag {
+  border-color: rgb(255 255 255 / 0.18);
+  background: rgb(255 255 255 / 0.06);
+  color: #fff;
+}
+.lb.lb-dark .bk-feature .bk-chip {
+  background: transparent;
+}
+.lb.lb-dark .bk-feature .bk-chip.is-level {
+  background: #fff;
+}
+
+/* ── The book's window: dark, over a darker blur ── */
+.lb.lb-dark .bk-sheet-back {
+  background: rgb(0 0 0 / 0.6);
+}
+.lb.lb-dark .bk-sheet,
+.lb.lb-dark [dir="rtl"].bk-sheet,
+[dir="rtl"] .lb.lb-dark .bk-sheet {
+  border-color: var(--lb-line);
+  background: var(--lb-card);
+  color: var(--lb-ink);
+  box-shadow: 0 40px 100px -40px rgb(0 0 0 / 0.9);
+}
+.lb.lb-dark .bk-sheet-book::before {
+  background: radial-gradient(closest-side, rgb(255 255 255 / 0.08), transparent);
+}
+.lb.lb-dark .bk-sheet-x {
+  border-color: var(--lb-line);
+  background: var(--lb-raise);
+  color: #fff;
+}
+.lb.lb-dark .bk-sheet-x:hover {
+  background: var(--lb-hover);
+}
+
+/* Quiet words: the light grey of the sign-in page. */
+.lb.lb-dark
+  :is(
+    .bk-feature-by,
+    .bk-sheet-by,
+    .bk-feature-text,
+    .bk-sheet-text,
+    .bk-file-note,
+    .bk-empty-text,
+    .bk-lang-note
+  ) {
+  color: var(--lb-muted);
+}
+.lb.lb-dark :is(.bk-lang-switch, .bk-reset) {
+  color: #fff;
+}
+.lb.lb-dark :is(.bk-item-rating, .bk-rating-star, .bk-star.is-on) {
+  color: #f0c14b;
+}
+.lb.lb-dark .bk-star {
+  color: #5f5f67;
+}
+
+/* The reader's own books (MyBooksShelf) on the dark page. */
+.lb.lb-dark .my-bin {
+  background: var(--lb-raise);
+  color: #fff;
+}
+.lb.lb-dark .my-bin:hover,
+.lb.lb-dark .my-item[data-point] .my-bin {
+  background: #fff;
+  color: #121212;
+}
+.lb.lb-dark .my-unfinished {
+  background: rgb(12 12 16 / 0.82);
+  color: #fff;
+}
+.lb.lb-dark .my-add-box {
+  border-color: rgb(255 255 255 / 0.22);
+  background: var(--lb-card);
+  color: var(--lb-ink);
+}
+.lb.lb-dark .my-add:hover .my-add-box,
+.lb.lb-dark .my-add.is-sending .my-add-box {
+  border-color: #fff;
+  background: var(--lb-raise);
+}
+.lb.lb-dark :is(.my-progress, .my-confirm) {
+  background: var(--lb-card);
+  color: var(--lb-ink);
+}
+.lb.lb-dark .my-progress-track {
+  background: rgb(255 255 255 / 0.12);
+}
+.lb.lb-dark .my-rename input {
+  background: var(--lb-raise);
+  color: var(--lb-ink);
+}

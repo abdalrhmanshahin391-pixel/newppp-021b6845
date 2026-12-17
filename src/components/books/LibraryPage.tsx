@@ -66,7 +66,7 @@ import { MyBooksShelf } from "./mine/MyBooksShelf";
 import { PageHero } from "@/components/page-hero/PageHero";
 import { useShown } from "@/components/home/procreate/ag-hooks";
 import "./library-look.css";
-import { LibraryCardSky, LibraryNight } from "./LibraryNight";
+import { LibraryField, LibraryTea } from "./LibraryTea";
 
 const SEED_KEY = "bk-seed";
 
@@ -393,6 +393,8 @@ export function LibraryPage({
 
   // Shelves rise in as they reach the screen (only those drawn before they were seen wait).
   const pageRef = useRef<HTMLDivElement>(null);
+  const teaRef = useRef<HTMLSpanElement>(null);
+  const heroWords = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const root = pageRef.current;
     if (!root || typeof IntersectionObserver === "undefined") return;
@@ -422,12 +424,13 @@ export function LibraryPage({
   const remove = t("Remove", "شيل");
 
   return (
-    <div className="lb lb-night min-h-screen text-[var(--lb-ink)]" ref={pageRef}>
+    <div className="lb lb-dark min-h-screen text-[var(--lb-ink)]" ref={pageRef}>
       <SiteHeader />
       <div dir={ui === "ar" ? "rtl" : "ltr"}>
         <PageHero
-          className="ph-hero--night"
-          art={<LibraryNight />}
+          art={<LibraryField cup={teaRef} words={heroWords} />}
+          top={<LibraryTea ref={teaRef} />}
+          innerRef={heroWords}
           kicker={t("Library", "المكتبة")}
           title={t("Read real books at your level.", "اقرأ كتب حقيقية بمستواك.")}
           lead={t(
@@ -435,12 +438,6 @@ export function LibraryPage({
             "كتب مختارة ومرتّبة حسب الموضوع والمستوى. افتح أي كتاب واقرأه على راحتك.",
           )}
         >
-          <p className="ln-epigraph">
-            {t(
-              "Every book is a lantern you carry into another world.",
-              "كل كتاب قنديل بتحمله معك لعالم ثاني.",
-            )}
-          </p>
           <form className="bk-search" role="search" onSubmit={submit}>
             <label className="bk-field">
               <Search size={18} aria-hidden="true" />
@@ -1142,7 +1139,6 @@ function Featured({
       onPointerLeave={settle}
       aria-label={t("Book of the week", "كتاب الأسبوع")}
     >
-      <LibraryCardSky />
       <div className="lb-feature-stage">
         <span className="lb-feature-glow" aria-hidden="true" />
         <div className="lb-feature-lift" ref={lift}>
