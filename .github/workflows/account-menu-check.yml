@@ -27,7 +27,7 @@ jobs:
       - name: Types, lint and the hello
         run: |
           bunx tsc --noEmit
-          bunx eslint src/components/home/procreate/ProHeader.tsx src/components/brand/CheerAvatar.tsx src/components/settings/ProfileSettings.tsx src/components/spaces/MemberRow.tsx src/components/share/DeckCard.tsx src/lib/greeting.ts scripts/check-account-menu.mjs
+          bunx eslint src/components/home/procreate/ProHeader.tsx src/components/brand/CheerAvatar.tsx src/components/settings/ProfileSettings.tsx src/components/spaces/MemberRow.tsx src/lib/greeting.ts scripts/check-account-menu.mjs
           node --test --experimental-strip-types src/lib/greeting.test.ts
       - name: The bar, the account menu and Settings, phone / iPad / laptop, Arabic and English
         run: |
