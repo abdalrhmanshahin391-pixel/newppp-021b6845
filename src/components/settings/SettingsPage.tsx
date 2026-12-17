@@ -1,6 +1,16 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useBlocker, useNavigate } from "@tanstack/react-router";
-import { ArrowLeft, CreditCard, Crown, Gauge, Search, Shield, UserRound, X } from "lucide-react";
+import {
+  ArrowLeft,
+  CreditCard,
+  Crown,
+  Gauge,
+  Languages,
+  Search,
+  Shield,
+  UserRound,
+  X,
+} from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { useLang } from "@/components/LanguageProvider";
 import { useAuth } from "@/hooks/useAuth";
@@ -14,6 +24,7 @@ import {
 import { useSettingsData } from "./settings-data";
 import { ProfileSettings } from "./ProfileSettings";
 import { SecuritySettings } from "./SecuritySettings";
+import { LanguageSettings } from "./LanguageSettings";
 import { PlanSettings, UsageSettings } from "./PlanSettings";
 import { BillingSettings } from "./BillingSettings";
 import { SettingsConfirm, SettingsLoading } from "./SettingsControls";
@@ -21,6 +32,7 @@ import "./settings.css";
 
 const ICONS = {
   account: UserRound,
+  languages: Languages,
   security: Shield,
   plan: Crown,
   usage: Gauge,
@@ -166,6 +178,7 @@ export function SettingsPage({ section }: { section: SettingsSection }) {
                   <ProfileSettings key={user.id} lang={lang} onDirtyChange={setDirty} />
                 </div>
               )}
+              {section === "languages" && <LanguageSettings lang={lang} />}
               {section === "security" && <SecuritySettings lang={lang} />}
               {section === "plan" && (
                 <PlanSettings lang={lang} query={data.plan} subscription={data.subscription} />

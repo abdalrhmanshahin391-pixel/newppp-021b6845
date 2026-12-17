@@ -11,6 +11,7 @@ import { RitaCube } from "@/components/rita-study/RitaCube";
 import { CardPlacePicker } from "@/components/rita/CardPlacePicker";
 import type { CardPlace } from "@/lib/free-talk-cards";
 import "./call-window.css";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 
 export type CallWindowState = "pick" | "connecting" | "waiting" | "ready" | "failed";
 
@@ -19,6 +20,7 @@ const ANSWERED_MS = 900;
 const LEAVE_MS = 420;
 
 const STEPS = ["بنجهّز المحادثة", "بنفتح الخط", "يوزيوا عم تصحى"] as const;
+const STEPS_EN = ["Getting the chat ready", "Opening the line", "Uzywa is waking up"] as const;
 
 export function CallWindow({
   state,
@@ -78,14 +80,16 @@ export function CallWindow({
   }, [state, soundBlocked]);
 
   const calling = state === "connecting" || state === "waiting";
+  const { t, value: learner } = useLearnerLanguage();
+  const steps = learner === "en" ? STEPS_EN : STEPS;
   const title =
     state === "ready"
       ? soundBlocked
-        ? "يوزيوا ردّت"
-        : "يوزيوا معك"
+        ? t("يوزيوا ردّت", "Uzywa answered")
+        : t("يوزيوا معك", "Uzywa is with you")
       : state === "failed"
-        ? "ما زبط الاتصال"
-        : "عم نتصل بيوزيوا";
+        ? t("ما زبط الاتصال", "The call didn't connect")
+        : t("عم نتصل بيوزيوا", "Calling Uzywa");
 
   return (
     <div className="cw" data-leaving={leaving ? "" : undefined}>
@@ -93,8 +97,8 @@ export function CallWindow({
         className="cw-card"
         role="dialog"
         aria-modal="true"
-        aria-label="الاتصال بيوزيوا"
-        dir="rtl"
+        aria-label={t("الاتصال بيوزيوا", "Calling Uzywa")}
+        dir={learner === "en" ? "ltr" : "rtl"}
         data-state={state}
       >
         {state === "pick" ? (
@@ -104,15 +108,20 @@ export function CallWindow({
               <RitaCube levelsRef={levels} mode="idle" label="" />
             </span>
             <div ref={words} className="cw-pick-body">
-              <p className="cw-kicker">قبل ما نتصل</p>
-              <h2 className="cw-title">وين نحفظ جمل هالمحادثة؟</h2>
+              <p className="cw-kicker">{t("قبل ما نتصل", "Before we call")}</p>
+              <h2 className="cw-title">
+                {t("وين نحفظ جمل هالمحادثة؟", "Where should this chat's sentences be saved?")}
+              </h2>
               <p className="cw-lead">
-                اختار موضوع وموضوع فرعي من الفلاش كاردز. أول ما تختار، بنتصل بيوزيوا.
+                {t(
+                  "اختار موضوع وموضوع فرعي من الفلاش كاردز. أول ما تختار، بنتصل بيوزيوا.",
+                  "Pick a topic and a subtopic from your flashcards. As soon as you pick, we call Uzywa.",
+                )}
               </p>
               <CardPlacePicker value={null} onChange={onPlace} title="" hint="" dark />
             </div>
             <button type="button" className="cw-close-link" onClick={onClose}>
-              سكّر واقرأ المحادثة بس
+              {t("سكّر واقرأ المحادثة بس", "Close and just read the chat")}
             </button>
           </div>
         ) : (
@@ -138,13 +147,20 @@ export function CallWindow({
               </h2>
               {state === "failed" ? (
                 <p className="cw-step" role="alert">
-                  {error || "تأكد من النت وجرّب كمان مرة."}
+                  {error || t("تأكد من النت وجرّب كمان مرة.", "Check your internet and try again.")}
                 </p>
               ) : state === "ready" && soundBlocked ? (
-                <p className="cw-step">المتصفح وقّف الصوت. كبسة وحدة وبتسمعها.</p>
+                <p className="cw-step">
+                  {t(
+                    "المتصفح وقّف الصوت. كبسة وحدة وبتسمعها.",
+                    "The browser blocked the sound. One tap and you'll hear her.",
+                  )}
+                </p>
               ) : (
                 <p className="cw-step" key={step}>
-                  {state === "ready" ? "احكي أول جملة" : STEPS[Math.min(step, 2)]}
+                  {state === "ready"
+                    ? t("احكي أول جملة", "Say your first sentence")
+                    : steps[Math.min(step, 2)]}
                 </p>
               )}
               {state !== "failed" && (
@@ -161,7 +177,7 @@ export function CallWindow({
             </div>
             {place && state !== "failed" && (
               <p className="cw-place">
-                الجمل بتنحفظ في{" "}
+                {t("الجمل بتنحفظ في", "Sentences are saved in")}{" "}
                 <b dir="auto">
                   {place.subject} / {place.sub}
                 </b>
@@ -171,19 +187,19 @@ export function CallWindow({
               {state === "failed" ? (
                 <>
                   <button type="button" className="cw-btn" onClick={onRetry}>
-                    جرّب كمان مرة
+                    {t("جرّب كمان مرة", "Try again")}
                   </button>
                   <button type="button" className="cw-btn is-quiet" onClick={onClose}>
-                    سكّر
+                    {t("سكّر", "Close")}
                   </button>
                 </>
               ) : state === "ready" && soundBlocked ? (
                 <button type="button" className="cw-btn is-sound" onClick={onSound}>
-                  اكبس عشان تسمع يوزيوا
+                  {t("اكبس عشان تسمع يوزيوا", "Tap to hear Uzywa")}
                 </button>
               ) : calling ? (
                 <button type="button" className="cw-close-link" onClick={onClose}>
-                  سكّر واقرأ المحادثة بس
+                  {t("سكّر واقرأ المحادثة بس", "Close and just read the chat")}
                 </button>
               ) : null}
             </div>

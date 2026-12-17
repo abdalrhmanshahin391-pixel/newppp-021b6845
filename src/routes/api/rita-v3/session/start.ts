@@ -19,6 +19,7 @@ import {
   updateRitaV3Session,
 } from "@/lib/rita-v3.server";
 import { cleanLanguage, normalizePersonality } from "@/lib/rita-voice.server";
+import { cleanLearnerLanguage } from "@/lib/learner-language";
 import { classifyModalStartFailure } from "@/lib/rita-v3-diagnostics";
 import {
   normalizeRitaDiagnosticTraceId,
@@ -60,6 +61,8 @@ async function startSession(request: Request): Promise<Response> {
   const body = (await request.json().catch(() => ({}))) as Record<string, unknown>;
   const personality = normalizePersonality(body.personality);
   const language = cleanLanguage(body.language);
+  // The learner's own language («لغتك»): Arabic unless the page says English.
+  const learnerLanguage = cleanLearnerLanguage(body.learnerLanguage);
   const dialect = String(body.dialect ?? "ar-JO").slice(0, 32) || "ar-JO";
   const requestedLessonId = typeof body.lessonId === "string" ? body.lessonId : "";
   const lessonPreview = body.preview === true;
@@ -272,6 +275,7 @@ async function startSession(request: Request): Promise<Response> {
     traceId,
     personality,
     language,
+    learnerLanguage,
     dialect,
     mode,
     userId: access.auth.userId,

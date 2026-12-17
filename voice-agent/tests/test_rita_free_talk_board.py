@@ -76,7 +76,8 @@ def test_the_reply_has_room_for_a_board_and_says_look_at_the_board():
     assert FREE_TALK_SETTINGS["max_completion_tokens"] >= 2600
     assert BOARD_LOOK["ar"] == "شوف اللوح."
     source = (ROOT / "bot.py").read_text(encoding="utf-8")
-    assert 'free_talk_prompt(parse_target_language(body), board=str(body.get("board", "")))' in source
+    assert 'board=str(body.get("board", ""))' in source
+    assert "free_talk_prompt(\n            parse_target_language(body)," in source
     assert "BOARD_LOOK.get(state.reply_language()" in source
     sheet = (ROOT / "rita_sheet.py").read_text(encoding="utf-8")
     assert "MAX_SHEET_CHARS = 3200" in sheet

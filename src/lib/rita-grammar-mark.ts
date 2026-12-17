@@ -36,6 +36,32 @@ export function hasArabic(text: string): boolean {
   return ARABIC_LETTER.test(text);
 }
 
+const ENGLISH_WORDS = new Set(
+  "the a an is are was were i you he she we they it my your what how why when where can could do does did don't i'm it's this that and or but to of for with have has please".split(
+    " ",
+  ),
+);
+const GERMAN_WORDS = new Set(
+  "der die das ein eine ist sind war ich du er sie wir ihr es mein dein was wie warum wann wo kann können und oder aber zu von für mit habe hast hat nicht bitte ja nein".split(
+    " ",
+  ),
+);
+
+/**
+ * A line said in English rather than German, for a learner who learns German through English:
+ * more English little words than German ones. Rough on purpose; a short or unclear line is not.
+ */
+export function looksEnglish(text: string): boolean {
+  const words = text.toLowerCase().match(/[a-zäöüß']+/g) ?? [];
+  let english = 0;
+  let german = 0;
+  for (const word of words) {
+    if (ENGLISH_WORDS.has(word)) english += 1;
+    if (GERMAN_WORDS.has(word)) german += 1;
+  }
+  return english >= 2 && english > german;
+}
+
 /**
  * The badge a learner's line shows. `learning` is the language being learned ("en", "de"…);
  * `waiting`: Uzywa has not started the reply that carries this line's mark yet.
@@ -45,9 +71,13 @@ export function shownMark(
   text: string,
   learning: string | null,
   waiting: boolean,
+  learner: "ar" | "en" = "ar",
 ): ShownMark | null {
   if (grammar) return grammar;
   if (waiting || !text.trim()) return null;
+  // A learner who learns through English and says a line in English: show it in the language
+  // being learned, as an Arabic line is shown for an Arabic speaker.
+  if (learner === "en" && learning !== "en" && looksEnglish(text)) return "say";
   return learning !== "ar" && hasArabic(text) ? "say" : "check";
 }
 

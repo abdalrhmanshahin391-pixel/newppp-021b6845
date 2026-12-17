@@ -59,6 +59,7 @@ from rita_free_talk_prompt import (
     FREE_TALK_SETTINGS,
     free_talk_greeting,
     free_talk_prompt,
+    parse_learner_language,
 )
 from rita_interruption import RitaUserTurnStartStrategy, gate_mode
 from rita_grammar_mark import RitaGrammarMarkStrip
@@ -435,7 +436,11 @@ def first_messages(
 
     if is_free_talk(body):
         # `board`: where the page shows the grammar board ("side" or "sheet"), for her one line.
-        prompt = free_talk_prompt(parse_target_language(body), board=str(body.get("board", "")))
+        prompt = free_talk_prompt(
+            parse_target_language(body),
+            board=str(body.get("board", "")),
+            learner=parse_learner_language(body),
+        )
         # No Emith requests left: no boards in this call (emith_boards.py). The note comes last, so
         # the prompt and the chat before it are the same as in any other call.
         boards_off = (
@@ -479,6 +484,8 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
     latency = RitaLatencyRecorder(session_id, str(body.get("traceId") or ""))
     latency.session_mark("worker_session_started")
     target = parse_target_language(body)
+    # The learner's own language (Settings on the website): "en" learns through English, never Arabic.
+    learner = parse_learner_language(body)
     free_conversation = is_free_talk(body)
     # The chat beside a lesson's guide (the study page) talks and listens like a free conversation,
     # with its own prompt (rita_study_prompt.py).
@@ -518,6 +525,11 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
     latency.session_mark("daily_transport_created")
 
     languages, speech = stt_speech_context(target)
+    if learner == "en" and target and not english_practice:
+        languages = f"{target['name']} and English"
+        speech = (f"A language learner speaking English and {target['name']}, switching between them "
+                  "often, even inside one sentence. Write both in Latin letters, each word in its "
+                  "own language.")
     if english_practice:
         languages = "English conversation with occasional Jordanian Arabic"
         speech = ("Accented conversational English. Write English and names in Latin script, "
@@ -615,7 +627,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
     explain = {"choice": str(body.get("language", "automatic"))}
 
     def lesson_prompt() -> str:
-        return study_talk_prompt(target, study_voice, explain["choice"])
+        return study_talk_prompt(target, study_voice, explain["choice"], learner)
 
     initial_messages = first_messages(
         body,
@@ -915,12 +927,12 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
     # free conversation it is the grammar board, beside the chat or in a sheet, not below.
     sheet_splitter = RitaSheetSplitter(
         look_below=lambda: (
-            BOARD_LOOK.get(state.reply_language() or "ar", BOARD_LOOK["ar"])
+            BOARD_LOOK.get(state.reply_language() or learner, BOARD_LOOK["ar"])
             if free_conversation
             else {
                 "en": "Have a look below.",
                 "de": "Schau unten.",
-            }.get(state.reply_language() or "ar", "شوف الشرح تحت.")
+            }.get(state.reply_language() or learner, "شوف الشرح تحت.")
         )
     )
 
@@ -1009,12 +1021,13 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
 
     async def greet_learner() -> None:
         # A free conversation opens with Uzywa's welcome, said the moment she can listen (in
-        # Arabic, with its own voice settings; the learner's first turn sets them again).
+        # Arabic, or English for a learner who learns through English, with its own voice
+        # settings; the learner's first turn sets them again).
         if not free_conversation:
             return
         latency.session_mark("greeting_queued")
-        tts.set_turn_language("ar")
-        await say_line(free_talk_greeting(target, resumed=bool(saved_history)))
+        tts.set_turn_language("en" if learner == "en" else "ar")
+        await say_line(free_talk_greeting(target, resumed=bool(saved_history), learner=learner))
 
     install_ready_gate(task.rtvi, ready_gate, ready_released, greet_learner)
 

@@ -99,7 +99,17 @@ export function freeTalkActions(kind: SelectionKind | null, exact: string): Stud
 export function selectionHint(
   kind: SelectionKind | null,
   where: "board" | "chat" = "board",
+  learner: "ar" | "en" = "ar",
 ): string | undefined {
+  if (learner === "en") {
+    if (kind === "word") return "To see how it's built, select a sentence or phrase.";
+    if (kind === "sentence") return "For the meaning or why the form, select a word or phrase in it.";
+    if (kind === "too_long")
+      return where === "chat"
+        ? "That's a big selection: pick one sentence or a shorter part."
+        : "That's a big selection: pick one table or one part.";
+    return undefined;
+  }
   if (kind === "word") return "لتفكيك التركيب، حدّد جملة أو عبارة.";
   if (kind === "sentence") return "للمعنى أو سبب الصيغة، حدّد كلمة أو عبارة داخل الجملة.";
   if (kind === "too_long")
