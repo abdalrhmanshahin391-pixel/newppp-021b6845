@@ -1,12 +1,10 @@
 // How a chat line is written in front of the learner (the free conversation): Uzywa's answer
-// is written in step with her voice, the learner's own words appear quickly in their bubble as
-// they speak. Pure functions, no React, so the pacing can be tested on its own
+// is written word by word as her voice says each word, the learner's own words come into their
+// bubble quickly as they speak. Pure functions, no React, so the pacing can be tested on its own
 // (chat-reveal.test.ts). ChatText.tsx draws the words; ChatReveal.tsx runs the clock.
 //
-// The writing is a smooth edge that moves through the line letter by letter: behind it the
-// letters are full, at it they are still light, ahead of it there is nothing. Words are never
-// cut into pieces (that would break Arabic's joined shapes); a soft mask over each word draws
-// the edge across its letters instead (revealMask).
+// A word appears whole, at the moment it is said, with a short fade (chat-reveal.css). Words are
+// never cut into pieces (that would break Arabic's joined shapes) and never drawn half way.
 
 import { parseParagraph, splitParagraphs, textDirection, type TextDirection } from "./chat-text.ts";
 
@@ -88,20 +86,6 @@ export function revealLength(tokens: RevealToken[]): number {
   return last ? last.start + last.value.length : 0;
 }
 
-/** How many pieces are on screen when the writing has reached `cursor` characters. */
-export function visibleTokenCount(tokens: RevealToken[], cursor: number): number {
-  let count = 0;
-  while (count < tokens.length && tokens[count].start < cursor) count += 1;
-  return count;
-}
-
-/** Where the writing may go once `count` pieces were heard: the end of the last heard piece. */
-export function heardCursor(tokens: RevealToken[], count: number): number {
-  if (count <= 0) return 0;
-  if (count >= tokens.length) return revealLength(tokens);
-  return tokens[count].start;
-}
-
 /**
  * How many pieces of the line the voice has said, from the words it reported. The voice says the
  * same text, so its words mostly match one for one; a word said differently (a number read out)
@@ -176,135 +160,82 @@ export class SpokenTrail {
   }
 }
 
-export type RevealPace = {
-  /** Characters in the line. */
-  total: number;
-  /** As far as the writing may go now (the voice's last word, or all of the learner's words);
-   *  null when nothing says where the voice is: then it moves at `rate` while `running`. */
-  target: number | null;
-  /** The writing may move on its own (the voice is playing, or it is not coming). */
-  running: boolean;
-  /** The line is complete: the rest is written out quickly. */
-  done: boolean;
-  /** Characters a second when no faster catch-up is needed (about the pace of speech). */
-  rate: number;
-  /** A gap to the voice is closed in about this long. */
-  catchUpMs: number;
-  /** Once the line is complete, what is left is written in about this long. */
-  settleMs: number;
-};
-
-/** Uzywa's voice: about the pace she speaks, close to her words, and the rest written fast.
- *  fadeMs: how long a letter takes from light to full behind the writing's edge. */
-export const REPLY_PACE = { rate: 15, catchUpMs: 300, settleMs: 450, fadeMs: 420 } as const;
-/** The learner's words: they were already said, so they come in quickly. */
-export const LEARNER_PACE = { rate: 45, catchUpMs: 180, settleMs: 220, fadeMs: 240 } as const;
 /** A longer answer than this is an explanation: it is written out at once, not with the voice. */
 export const LONG_REPLY_CHARS = 280;
 
-/** The writing after `dtMs` more milliseconds. It never goes back. */
-export function stepReveal(cursor: number, pace: RevealPace, dtMs: number): number {
-  const { total } = pace;
-  if (cursor >= total) return total;
-  // A long gap (a hidden tab) is not a jump: the catch-up speed below closes it.
-  const dt = Math.max(0, Math.min(dtMs, 100)) / 1000;
-  if (pace.done) {
-    // Even pace over the whole line, so the end comes as fast as the start.
-    const speed = Math.max(pace.rate * 3, total / (pace.settleMs / 1000));
-    return Math.min(total, cursor + speed * dt);
+/** How long one word takes to fade in (chat-reveal.css's cx-rv-in). */
+export const WORD_FADE_MS = 160;
+
+export type WordPace = {
+  /** Words the voice has said so far (a count of pieces), or null when it reports nothing. */
+  heard: number | null;
+  /** With no word to follow, the words may move on by themselves at `msPerChar`. */
+  running: boolean;
+  /** The line is complete: what is left comes in quickly, one word after another. */
+  done: boolean;
+  /** About the pace of speech, used only when no word is reported. */
+  msPerChar: number;
+  /** The shortest gap between two words coming in (several heard at once, or catching up). */
+  stepMs: number;
+};
+
+/** Uzywa's voice: about 14 characters a second when nothing says where she is. */
+export const REPLY_PACE = { msPerChar: 70, stepMs: 45 } as const;
+/** The learner's words: they were already said, so they come in quickly. */
+export const LEARNER_PACE = { msPerChar: 0, stepMs: 40 } as const;
+
+/** How many pieces the line may show now, at most (null: it may run to the end). */
+export function wordCap(total: number, pace: WordPace): number | null {
+  if (pace.done) return total;
+  if (pace.heard !== null) return Math.min(total, pace.heard);
+  return pace.running ? null : 0;
+}
+
+/**
+ * How many pieces show after this moment. `shown` pieces show now and the last one came in
+ * `sinceMs` ago. It never goes back: a voice that reports fewer words than are shown is waited for.
+ * A word the voice reached comes in at once (a few at once are spread out by `stepMs`); with no
+ * word to follow, each word waits about as long as it takes to say the one before it.
+ */
+export function stepWords(
+  tokens: RevealToken[],
+  shown: number,
+  pace: WordPace,
+  sinceMs: number,
+): number {
+  const total = tokens.length;
+  if (shown >= total) return total;
+  const cap = wordCap(total, pace);
+  if (cap !== null && shown >= cap) return shown;
+  let wait = pace.stepMs;
+  if (cap === null && shown > 0) {
+    const before = tokens[shown - 1];
+    wait = Math.max(pace.stepMs, before.value.trim().length * pace.msPerChar);
   }
-  // No word to follow: at about the pace of speech, while it may move at all.
-  if (pace.target === null) return pace.running ? Math.min(total, cursor + pace.rate * dt) : cursor;
-  // Close to a known word: catch up with it, never past it.
-  const limit = Math.min(total, pace.target);
-  const gap = limit - cursor;
-  if (gap <= 0) return cursor;
-  const speed = pace.rate + gap / (pace.catchUpMs / 1000);
-  return Math.min(limit, cursor + speed * dt);
+  return sinceMs >= wait ? shown + 1 : shown;
 }
 
 /**
- * Where the letters are full after `dtMs` more: a little behind the writing's edge while it
- * moves (so the newest letters are still light, like ChatGPT), closing up on it when it waits,
- * so a pause in her voice never leaves a word half drawn. It never goes back or past the edge.
+ * Everything Uzywa's voice has said in the current answer, after one bot-output message.
+ * The worker's RTVI protocol 1.x sends each word as she says it (`spoken: true`, one word, timed
+ * by the sound's own clock); protocol 2 sends the whole answer so far (`spoken_progress`). Null:
+ * the message says nothing about what was heard (the model's text before it is spoken).
  */
-export function stepSolid(solid: number, cursor: number, fadeMs: number, dtMs: number): number {
-  if (solid >= cursor) return cursor;
-  const dt = Math.max(0, Math.min(dtMs, 100)) / 1000;
-  const follow = (cursor - solid) * (1 - Math.exp(-dt / (fadeMs / 1000)));
-  // A small floor so the last light letters always arrive.
-  const next = solid + Math.max(follow, 6 * dt);
-  return cursor - next < 0.02 ? cursor : next;
-}
-
-/**
- * The mask that draws the writing's edge across one piece (a word or a chip): full up to
- * `solid`, fading to nothing at `cursor`, from the piece's first letter to its last. Positions are
- * shown characters from the start of the line; `direction` is the way the piece reads (an Arabic
- * word starts on the right). Null when the whole piece is full.
- */
-export function revealMask(
-  start: number,
-  length: number,
-  solid: number,
-  cursor: number,
-  direction: TextDirection,
+export function spokenSoFar(
+  data: {
+    text?: unknown;
+    spoken?: unknown;
+    will_be_spoken?: unknown;
+    spoken_status?: unknown;
+    spoken_progress?: { accumulated_text?: unknown } | null;
+  },
+  before: string,
 ): string | null {
-  if (length <= 0 || start + length <= solid) return null;
-  const at = (x: number) => `${(((x - start) / length) * 100).toFixed(1)}%`;
-  const side = direction === "rtl" ? "left" : "right";
-  return `linear-gradient(to ${side}, #000 ${at(solid)}, transparent ${at(Math.max(cursor, solid))})`;
-}
-
-/** The way a piece reads, for its mask: a foreign chip reads left to right. */
-export function tokenDirection(token: RevealToken): TextDirection {
-  if (token.kind === "foreign") return "ltr";
-  return /\p{L}/u.test(token.value) ? textDirection(token.value) : token.direction;
-}
-
-/** Her voice reaches the browser's ear a little after the word's report (the sound's buffer). */
-export const VOICE_LAG_MS = 120;
-const MIN_RATE = 8;
-const MAX_RATE = 30;
-
-/**
- * Where her voice is in the line, from the times its words were reported. Each report says a
- * word has just started; between reports the voice is taken to move on at her measured pace
- * (characters a second, learned from the reports), never past the end of the last word heard.
- * This is what lets the edge glide with her voice instead of jumping a word at a time.
- */
-export class VoiceClock {
-  rate: number;
-  private start = -1;
-  private at = 0;
-  private end = 0;
-
-  constructor(rate: number = REPLY_PACE.rate) {
-    this.rate = rate;
-  }
-
-  /** The voice started the piece at `start`; what was heard now reaches `end`. */
-  heard(start: number, end: number, now: number) {
-    if (start <= this.start && end <= this.end) return;
-    const when = now + VOICE_LAG_MS;
-    if (this.start >= 0 && start > this.start) {
-      const seconds = (when - this.at) / 1000;
-      // Two words close together (one report with several words) or across a pause say little.
-      if (seconds > 0.06 && seconds < 1.5) {
-        const measured = (start - this.start) / seconds;
-        this.rate = Math.min(MAX_RATE, Math.max(MIN_RATE, this.rate * 0.65 + measured * 0.35));
-      }
-    }
-    if (start > this.start) {
-      this.start = start;
-      this.at = when;
-    }
-    this.end = Math.max(this.end, end);
-  }
-
-  /** Where the voice is now, or null before its first word. */
-  position(now: number): number | null {
-    if (this.start < 0) return null;
-    return Math.min(this.end, this.start + (this.rate * Math.max(0, now - this.at)) / 1000);
-  }
+  if (data.will_be_spoken === false || data.spoken_status === "new") return null;
+  const accumulated = data.spoken_progress?.accumulated_text;
+  if (typeof accumulated === "string") return accumulated.trim() || null;
+  if (data.spoken !== true || typeof data.text !== "string") return null;
+  const word = data.text.trim();
+  if (!word) return null;
+  return before.trim() ? `${before.trim()} ${word}` : word;
 }

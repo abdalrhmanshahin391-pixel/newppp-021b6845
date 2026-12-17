@@ -62,7 +62,7 @@ import {
 import { orbModeFor, type RitaMood } from "@/components/rita-live/RitaStage";
 import { ChatText } from "./ChatText";
 import { ReplyReveal, useLearnerReveal } from "./ChatReveal";
-import { SpokenTrail } from "./chat-reveal";
+import { SpokenTrail, spokenSoFar } from "./chat-reveal";
 import { PhraseDialog } from "./PhraseDialog";
 import { stopPhraseAudio } from "@/lib/phrase-cache";
 import { groupTurns, liveCaption, showCaption } from "./chat-text";
@@ -418,6 +418,9 @@ export function RitaRealtimeV3({
   const [heard, setHeard] = useState<{ id: string; words: string[] } | null>(null);
   const pendingScriptedReply = useRef("");
   const botSpeaking = useRef(false);
+  // Her voice is playing now, from the sound itself (bot started/stopped speaking). The writing
+  // of her answer follows this, not the end of the text-to-speech, which comes before the sound.
+  const [voicePlaying, setVoicePlaying] = useState(false);
   // Some of the current reply has been heard. Until then the learner's turn stays open: if they
   // go on (they had only taken a breath), the worker drops the unheard reply and their words stay
   // in the same bubble.
@@ -1276,6 +1279,7 @@ export function RitaRealtimeV3({
       setConnectionPhase("ended");
       orbLevels.current = { input: 0, output: 0 };
       botSpeaking.current = false;
+      setVoicePlaying(false);
       if (studyRef.current) {
         studyRef.current.bridge.send = null;
         studyRef.current.bridge.onEvent?.("ended");
@@ -1516,6 +1520,7 @@ export function RitaRealtimeV3({
       void metric("imports_ready", performance.now() - sessionStartedAt.current);
       replyAccumulator.current.clear();
       botSpeaking.current = false;
+      setVoicePlaying(false);
       replyHeard.current = false;
       sessionId.current = "";
       metricSeq.current = 0;
@@ -1936,8 +1941,8 @@ export function RitaRealtimeV3({
             onBotOutput: (data) => {
               if (data.will_be_spoken === false) return;
               replyAccumulator.current.beginTts();
-              if (data.spoken_status === "new") return;
-              const audible = data.spoken_progress?.accumulated_text?.trim();
+              // The worker reports each word as it plays; this is all she has said of the answer.
+              const audible = spokenSoFar(data, replyAccumulator.current.spokenText);
               if (!audible) return;
               replyAccumulator.current.reportSpoken(audible);
               // Router replies such as "تمام." use TTSSpeakFrame and emit no LLM
@@ -1956,6 +1961,7 @@ export function RitaRealtimeV3({
             onBotStartedSpeaking: () => {
               cancelFiller();
               botSpeaking.current = true;
+              setVoicePlaying(true);
               // She is heard: whatever the learner says next is a new turn.
               replyHeard.current = true;
               learnerTurn.current.replyStarted();
@@ -2009,6 +2015,7 @@ export function RitaRealtimeV3({
             },
             onBotStoppedSpeaking: () => {
               botSpeaking.current = false;
+              setVoicePlaying(false);
               const interrupted = wasRitaInterrupted(
                 interruptCandidateAt.current,
                 performance.now(),
@@ -2566,7 +2573,7 @@ export function RitaRealtimeV3({
                                 onPhrase={openPhrase}
                                 interruptedAt={message.interruptedAt}
                                 live={message.id === liveReplyId}
-                                speaking={mood === "talking"}
+                                speaking={voicePlaying}
                                 heardWords={heard?.id === message.id ? heard.words : null}
                                 soundOff={soundBlocked}
                               />

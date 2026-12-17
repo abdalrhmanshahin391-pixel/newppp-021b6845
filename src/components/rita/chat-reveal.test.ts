@@ -1,27 +1,21 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
-  heardCursor,
   heardTokenCount,
   LEARNER_PACE,
   REPLY_PACE,
   revealLength,
-  revealMask,
   revealTokens,
   SpokenTrail,
   speechWords,
-  stepReveal,
-  stepSolid,
-  tokenDirection,
-  visibleTokenCount,
-  VOICE_LAG_MS,
-  VoiceClock,
-  type RevealPace,
+  spokenSoFar,
+  stepWords,
+  wordCap,
+  type WordPace,
 } from "./chat-reveal.ts";
 
-const pace = (over: Partial<RevealPace>): RevealPace => ({
-  total: 100,
-  target: null,
+const pace = (over: Partial<WordPace>): WordPace => ({
+  heard: null,
   running: true,
   done: false,
   ...REPLY_PACE,
@@ -88,8 +82,7 @@ test("the voice's words are found in the line, one piece per word", () => {
     heardTokenCount(tokens, speechWords("تمام ساعتها خلينا نعيد ترتيب الاولويات بس")),
     6,
   );
-  assert.equal(heardCursor(tokens, 6), revealLength(tokens));
-  assert.equal(heardCursor(tokens, 1), tokens[1].start);
+  assert.equal(tokens[5].start + tokens[5].value.length, revealLength(tokens));
 });
 
 test("the spoken trail reads both per-sentence and whole-answer reports", () => {
@@ -113,120 +106,78 @@ test("the spoken trail reads both per-sentence and whole-answer reports", () => 
   assert.deepEqual(whole.report("مرحبا"), ["مرحبا"]);
 });
 
-test("the writing waits for the voice, then follows it without going past it", () => {
-  // Not playing yet and no word heard: nothing moves.
-  assert.equal(stepReveal(0, pace({ running: false }), 16), 0);
-  // Playing with no report: about the pace of speech.
-  const free = stepReveal(0, pace({}), 100);
-  assert.ok(free > 1 && free <= 2, `${free}`);
-  // A heard word far ahead: the first new word shows at once, all of them within a second,
-  // and the writing never passes it.
-  let cursor = stepReveal(0, pace({ target: 40 }), 16);
-  assert.ok(cursor > 1.5, `${cursor}`);
-  for (let i = 0; i < 62; i += 1) cursor = stepReveal(cursor, pace({ target: 40 }), 16);
-  assert.equal(cursor, 40);
-  assert.equal(stepReveal(40, pace({ target: 40 }), 16), 40);
-  // It never goes back when the voice reports less.
-  assert.equal(stepReveal(50, pace({ target: 40 }), 16), 50);
+test("before any word is said, nothing shows and the line waits", () => {
+  const tokens = revealTokens("Hallo, wie geht es dir?");
+  assert.equal(wordCap(tokens.length, pace({ running: false })), 0);
+  assert.equal(stepWords(tokens, 0, pace({ running: false }), 10_000), 0);
 });
 
-test("a finished line is written out quickly and a long pause is not a jump", () => {
-  let cursor = 0;
-  let elapsed = 0;
-  while (cursor < 100 && elapsed < 2000) {
-    cursor = stepReveal(cursor, pace({ done: true }), 16);
-    elapsed += 16;
+test("the words never go past what her voice has said", () => {
+  const tokens = revealTokens("Hallo, wie geht es dir?");
+  const heard = pace({ heard: 2 });
+  assert.equal(stepWords(tokens, 0, heard, 1000), 1);
+  assert.equal(stepWords(tokens, 1, heard, 1000), 2);
+  // At the last word she said: wait, however long it takes.
+  assert.equal(stepWords(tokens, 2, heard, 60_000), 2);
+  // She says the next word: it shows at once (after the short gap between words).
+  assert.equal(stepWords(tokens, 2, pace({ heard: 3 }), REPLY_PACE.stepMs), 3);
+  assert.equal(stepWords(tokens, 2, pace({ heard: 3 }), 10), 2);
+});
+
+test("words she said together still come in one after another, quickly", () => {
+  const tokens = revealTokens("eins zwei drei vier");
+  const all = pace({ heard: tokens.length });
+  let shown = 0;
+  let time = 0;
+  while (shown < tokens.length && time < 2000) {
+    time += REPLY_PACE.stepMs;
+    shown = stepWords(tokens, shown, all, REPLY_PACE.stepMs);
   }
-  assert.equal(cursor, 100);
-  assert.ok(elapsed <= REPLY_PACE.settleMs + 50, `${elapsed}`);
-  // A hidden tab for 5s counts as at most 100ms.
-  assert.equal(
-    stepReveal(0, pace({ target: 100 }), 5000),
-    stepReveal(0, pace({ target: 100 }), 100),
-  );
-  assert.ok(stepReveal(0, pace({ target: 100 }), 5000) < 100);
-  // A line that got shorter is never shown past its end.
-  assert.equal(stepReveal(120, pace({}), 16), 100);
+  assert.equal(shown, tokens.length);
+  assert.ok(time <= tokens.length * REPLY_PACE.stepMs);
+});
+
+test("with no word reports, the words come at about her pace while her voice plays", () => {
+  const tokens = revealTokens("Natürlich kann ich das erklären");
+  // The next word waits for the time it takes to say the one before it.
+  const first = tokens[0].value.trim().length * REPLY_PACE.msPerChar;
+  assert.equal(stepWords(tokens, 1, pace({}), first - 1), 1);
+  assert.equal(stepWords(tokens, 1, pace({}), first), 2);
+  assert.equal(stepWords(tokens, 0, pace({}), REPLY_PACE.stepMs), 1);
+});
+
+test("when she has finished, the last words always come in, quickly", () => {
+  const tokens = revealTokens("Ich kann das gern erklären.");
+  const done = pace({ done: true, heard: 2, running: false });
+  assert.equal(wordCap(tokens.length, done), tokens.length);
+  let shown = 2;
+  for (let step = 0; step < tokens.length; step += 1)
+    shown = stepWords(tokens, shown, done, REPLY_PACE.stepMs);
+  assert.equal(shown, tokens.length);
+  assert.equal(stepWords(tokens, tokens.length, done, 0), tokens.length);
 });
 
 test("the learner's words come in faster than Uzywa's", () => {
-  const learner = stepReveal(0, { ...pace({ total: 30 }), ...LEARNER_PACE }, 100);
-  const reply = stepReveal(0, pace({ total: 30 }), 100);
-  assert.ok(learner > reply);
+  assert.ok(LEARNER_PACE.stepMs <= REPLY_PACE.stepMs);
+  assert.equal(LEARNER_PACE.msPerChar, 0);
+  const tokens = revealTokens("ich habe heute gelernt");
+  assert.equal(stepWords(tokens, 1, pace({ ...LEARNER_PACE }), LEARNER_PACE.stepMs), 2);
 });
 
-test("pieces show once the writing reaches their start", () => {
-  const tokens = revealTokens("واحد اثنين ثلاثة");
-  assert.equal(visibleTokenCount(tokens, 0), 0);
-  assert.equal(visibleTokenCount(tokens, 0.5), 1);
-  assert.equal(visibleTokenCount(tokens, tokens[1].start), 1);
-  assert.equal(visibleTokenCount(tokens, tokens[1].start + 0.1), 2);
-  assert.equal(visibleTokenCount(tokens, revealLength(tokens)), 3);
-});
-
-test("the voice clock glides through a word at her pace and waits at the last word heard", () => {
-  const clock = new VoiceClock(15);
-  assert.equal(clock.position(0), null);
-  // Word one starts at 0 and the heard line reaches 6.
-  clock.heard(0, 6, 1000);
-  const t0 = 1000 + VOICE_LAG_MS;
-  assert.equal(clock.position(t0), 0);
-  // Moves on smoothly between reports, never past what was heard.
-  const mid = clock.position(t0 + 200)!;
-  assert.ok(mid > 2.5 && mid < 3.5, `${mid}`);
-  assert.equal(clock.position(t0 + 5000), 6);
-  // Word two starts 300ms later at 6: she speaks 20 characters a second, the clock learns it.
-  clock.heard(6, 13, 1300);
-  assert.ok(clock.rate > 15 && clock.rate < 20, `${clock.rate}`);
-  assert.equal(clock.position(t0 + 300), 6);
-  // A report of nothing new changes nothing; a burst far later does not wreck the pace.
-  clock.heard(6, 13, 1400);
-  assert.equal(clock.position(t0 + 300), 6);
-  clock.heard(40, 50, 9000);
-  assert.ok(clock.rate >= 8 && clock.rate <= 30, `${clock.rate}`);
-});
-
-test("the full letters follow the edge, light behind it, and close up when it waits", () => {
-  // Moving: the full letters stay a little behind, so the newest ones are light.
-  let cursor = 0;
-  let solid = 0;
-  for (let i = 0; i < 60; i += 1) {
-    cursor += 15 * 0.016;
-    solid = stepSolid(solid, cursor, REPLY_PACE.fadeMs, 16);
+test("each word the worker plays adds to what she has said", () => {
+  let said = "";
+  for (const word of ["Hallo,", "wie", "geht's?"]) {
+    said = spokenSoFar({ text: word, spoken: true }, said) ?? said;
   }
-  const band = cursor - solid;
-  assert.ok(band > 3 && band < 9, `${band}`);
-  // Waiting: they catch up within about a second, so no word stays half drawn.
-  let waited = 0;
-  while (solid < cursor && waited < 2000) {
-    solid = stepSolid(solid, cursor, REPLY_PACE.fadeMs, 16);
-    waited += 16;
-  }
-  assert.equal(solid, cursor);
-  assert.ok(waited < 1500, `${waited}`);
-  // Never past the edge.
-  assert.equal(stepSolid(10, 5, REPLY_PACE.fadeMs, 16), 5);
-});
-
-test("the mask sweeps across a word from its first letter in the way it reads", () => {
-  // Full word: no mask.
-  assert.equal(revealMask(0, 5, 5, 8, "rtl"), null);
-  // Arabic reads from the right: the mask runs to the left, full on the right.
+  assert.equal(said, "Hallo, wie geht's?");
+  // The model's text before it is spoken is not her voice.
+  assert.equal(spokenSoFar({ text: "Hallo, wie geht's?", spoken: false }, ""), null);
+  assert.equal(spokenSoFar({ text: "nicht", spoken: true, will_be_spoken: false }, ""), null);
+  assert.equal(spokenSoFar({ text: "  ", spoken: true }, "Hallo"), null);
+  // The newer protocol sends the whole answer so far.
   assert.equal(
-    revealMask(10, 10, 12, 16, "rtl"),
-    "linear-gradient(to left, #000 20.0%, transparent 60.0%)",
+    spokenSoFar({ text: "wie", spoken_progress: { accumulated_text: " Hallo, wie " } }, "x"),
+    "Hallo, wie",
   );
-  // A German chip reads from the left.
-  assert.equal(
-    revealMask(10, 10, 12, 16, "ltr"),
-    "linear-gradient(to right, #000 20.0%, transparent 60.0%)",
-  );
-  // A word inside the light band: its stops lie outside it, so it is evenly light.
-  assert.equal(
-    revealMask(10, 2, 8, 16, "rtl"),
-    "linear-gradient(to left, #000 -100.0%, transparent 300.0%)",
-  );
-  const tokens = revealTokens("قل **Guten Tag** لصاحبك");
-  assert.equal(tokenDirection(tokens.find((t) => t.kind === "foreign")!), "ltr");
-  assert.equal(tokenDirection(tokens[0]), "rtl");
+  assert.equal(spokenSoFar({ text: "wie", spoken_status: "new" }, ""), null);
 });
