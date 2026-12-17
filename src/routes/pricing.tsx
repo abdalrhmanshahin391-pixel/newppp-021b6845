@@ -178,7 +178,7 @@ const SERVICES: { icon: LucideIcon; title: string; text: string }[] = [
   {
     icon: Phone,
     title: "Free conversation",
-    text: "Talk with Uzywa about anything, in Jordanian Arabic and the language you learn. She answers out loud and corrects you kindly.",
+    text: "Talk with Uzywa about anything, in Jordanian Arabic or English and the language you learn. She answers out loud and corrects you kindly.",
   },
   {
     icon: GraduationCap,

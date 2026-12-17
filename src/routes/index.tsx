@@ -9,7 +9,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Speak English or German out loud with Uzywa, an AI voice tutor that answers in Jordanian Arabic. Lessons, books at your level and flashcards in one place.",
+          "Speak English or German out loud with Uzywa, an AI voice tutor that explains in Jordanian Arabic or in English. Lessons, books at your level and flashcards in one place.",
       },
       { property: "og:title", content: "Uzywa: learn a language by speaking it" },
       {

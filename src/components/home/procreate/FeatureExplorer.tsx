@@ -38,7 +38,7 @@ const FEATURES: Feature[] = [
   {
     id: "talk",
     title: "Talk it through",
-    text: "Speak English or German out loud and Uzywa answers in Jordanian Arabic, in a sentence or two. Tap any foreign word in her reply to see what it means and how to say it.",
+    text: "Speak English or German out loud and Uzywa answers in Jordanian Arabic or in English, in a sentence or two. Tap any foreign word in her reply to see what it means and how to say it.",
     to: "/rita-conversations",
     label:
       "A learner asks Uzywa how to say something in German, and taps the answer for its meaning",
