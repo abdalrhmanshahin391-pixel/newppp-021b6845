@@ -542,6 +542,7 @@ export const RadialMenu = forwardRef<
                   type="button"
                   role="menuitem"
                   className="st-more"
+                  aria-label={item.label}
                   aria-disabled={item.disabled || props.busy ? true : undefined}
                   aria-description={item.disabled ? item.disabledReason : undefined}
                   title={item.disabled ? item.disabledReason : item.label}
