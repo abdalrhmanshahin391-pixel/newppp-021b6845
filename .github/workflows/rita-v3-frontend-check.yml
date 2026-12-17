@@ -197,6 +197,7 @@ jobs:
           node --test src/lib/rita-lesson-engine.test.ts
           node --test src/lib/rita-lesson-grader.test.ts
           node --test src/lib/rita-lesson-run.test.ts
+          node --test src/lib/rita-lesson-learner.test.ts
           node --test src/lib/rita-lesson-run.core.test.ts
           node --test src/lib/rita-lesson-edge-sync.test.ts
           node --test src/lib/guides/guide.test.ts

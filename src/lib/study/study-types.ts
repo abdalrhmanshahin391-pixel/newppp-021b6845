@@ -14,6 +14,8 @@ export type StudyLessonData = {
     version: number;
     title: string;
     content: GuideContent;
+    /** The same page in English, for learners who learn through English; null when it has none. */
+    content_en?: GuideContent | null;
     learner_path: string;
     allow_download: boolean;
   };

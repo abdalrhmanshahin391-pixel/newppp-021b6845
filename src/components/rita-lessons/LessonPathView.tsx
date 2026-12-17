@@ -4,6 +4,8 @@ import { useServerFn } from "@tanstack/react-start";
 import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { ContentRequest } from "./admin/PathContentPanel";
 import type { PointerEvent as ReactPointerEvent } from "react";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { pathTitleFor } from "@/lib/path-titles-en";
 import { toast } from "@/lib/toast";
 import {
   ArrowDown,
@@ -287,6 +289,15 @@ export function LessonPathView({
   onLevelChange: (level: Level, keepPosition?: boolean) => void;
 }) {
   const saveFn = useServerFn(adminSavePathLayout);
+  const learnerChoice = useLearnerLanguage().value;
+  // A learner who learns through English reads the units and stops in English (admins edit the originals).
+  const shownItems = useMemo(
+    () =>
+      learnerChoice === "en" && !isAdmin
+        ? items.map((item) => ({ ...item, title: pathTitleFor(item.title, "en") }))
+        : items,
+    [isAdmin, items, learnerChoice],
+  );
   const addFn = useServerFn(adminAddPathItem);
   const deleteItemFn = useServerFn(adminDeletePathItem);
   const renameFn = useServerFn(adminRenamePathItem);
@@ -317,8 +328,8 @@ export function LessonPathView({
   // The server's lists, merged into one road (kept local so a move shows at once).
   useEffect(() => {
     if (!lessons) return;
-    setNodes(mergePath(lessons, items) as Node[]);
-  }, [lessons, items]);
+    setNodes(mergePath(lessons, shownItems) as Node[]);
+  }, [lessons, shownItems]);
 
   function toggleFreeOrder() {
     setFreeOrder((current) => {

@@ -13,7 +13,8 @@ export type { StudyLessonData };
 type Db = SupabaseClient<any, "public", any>;
 
 export type StudyLessonResult =
-  { ok: true; data: StudyLessonData } | { ok: false; reason: "unavailable" | "classic" };
+  | { ok: true; data: StudyLessonData }
+  | { ok: false; reason: "unavailable" | "classic" };
 
 async function isAdmin(db: Db, userId: string): Promise<boolean> {
   const { data } = await db.rpc("has_role", { _user_id: userId, _role: "admin" });
@@ -67,6 +68,14 @@ export async function loadStudyLesson(
   const content = GuideContentSchema.safeParse(guide?.content);
   if (experience !== "study" || !guide || !content.success) return { ok: false, reason: "classic" };
 
+  // The English copy of the page (added beside the Arabic for learners who learn through English).
+  const raw = guide.content as Record<string, unknown> | null;
+  const english = GuideContentSchema.safeParse(raw && typeof raw === "object" ? raw.en : null);
+  const contentEn =
+    english.success && english.data.sections.length === content.data.sections.length
+      ? english.data
+      : null;
+
   const objectives = Array.isArray(lesson.objectives) ? lesson.objectives : [];
   return {
     ok: true,
@@ -91,6 +100,7 @@ export async function loadStudyLesson(
         version: Number(guide.version),
         title: String(guide.title),
         content: content.data,
+        content_en: contentEn,
         learner_path: String(guide.learner_path),
         allow_download: guide.allow_download !== false,
       },
