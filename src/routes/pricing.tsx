@@ -1,5 +1,6 @@
 import { BooksReaderCard } from "@/components/pricing/BooksReaderCard";
 import { EmithTopUpCard } from "@/components/pricing/EmithTopUpCard";
+import { StudyTermPlans } from "@/components/pricing/StudyTermPlans";
 import { listEmithPacks } from "@/lib/emith-packs.functions";
 import { isPaidPlan, mainPack, packPrice, topUpHref, type EmithPack } from "@/lib/emith-packs";
 import { EMITH_BOARD_REQUESTS } from "@/lib/groq-requests";
@@ -17,7 +18,7 @@ import {
   Sparkles,
   type LucideIcon,
 } from "lucide-react";
-import { periodSuffix, planBillingMonths } from "@/lib/plan-billing";
+import { isTermPlanWithoutVoice, periodSuffix, planBillingMonths } from "@/lib/plan-billing";
 import { ProHeader } from "@/components/home/procreate/ProHeader";
 import { OfferRibbon, discountPercent, offerLive } from "@/components/pricing/offer";
 import { myPlanUsage, listPlans, type PlanRow } from "@/lib/plans.functions";
@@ -50,7 +51,8 @@ export const Route = createFileRoute("/pricing")({
       { property: "og:title", content: "Uzywa plans and prices" },
       {
         property: "og:description",
-        content: "Daily calls with your AI voice tutor, path lessons, book study and Emith requests.",
+        content:
+          "Daily calls with your AI voice tutor, path lessons, book study and Emith requests.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: siteUrl("/pricing") },
@@ -227,6 +229,8 @@ const QUESTIONS: {
   a: string | ((pack: EmithPack) => string);
   packs?: boolean;
   topUp?: boolean;
+  /** Shown only while a plan without voice is on sale. */
+  terms?: boolean;
 }[] = [
   {
     q: "Can I start for free?",
@@ -245,6 +249,11 @@ const QUESTIONS: {
     a: (pack) =>
       `Calls go on as usual, without new boards, and Emith's written answers wait until the 1st. Or top up: on a paid plan you can add Emith requests at any time, ${packPrice(pack)} for every ${pack.requests.toLocaleString("en-US")}, as many as you need, and buy again whenever you like. Top-ups are used after your monthly requests and don't expire while you're subscribed.`,
     topUp: true,
+  },
+  {
+    q: "Is there a cheaper plan without calls?",
+    a: "Yes. Lessons and Books is everything in writing: path lessons and exercises, books with Emith beside every page, whiteboard explanations in writing, flashcards and games, with Emith requests every month. It has no calls and no voice on the whiteboard. You pay for 3 months, 7 months or a year at once, and it renews at the end unless you cancel.",
+    terms: true,
   },
   {
     q: "Can I move to a bigger plan?",
@@ -443,9 +452,12 @@ function PricingPage() {
     (p) => (p.billing_kind ?? "monthly") === (lifetime ? "lifetime" : "monthly"),
   );
   const hasPacks = packsVisible && published.some((p) => p.billing_kind === "lifetime");
-  // The Uzywa plans in a row; Books Reader in its own card under them.
-  const ladder = live.filter((p) => p.slug !== BOOKS_READER);
+  // The Uzywa plans in a row; Books Reader in its own card under them; the plans without voice
+  // (3 months, 7 months, a year) in a row of their own, and not in the table.
+  const terms = demo ? [] : live.filter(isTermPlanWithoutVoice);
+  const ladder = live.filter((p) => p.slug !== BOOKS_READER && !isTermPlanWithoutVoice(p));
   const reader = live.find((p) => p.slug === BOOKS_READER);
+  const compared = live.filter((p) => !isTermPlanWithoutVoice(p));
 
   // The biggest yearly saving against a year of the plan's own periods, for the switch's note.
   const recurring = published.filter((p) => (p.billing_kind ?? "monthly") === "monthly");
@@ -460,7 +472,7 @@ function PricingPage() {
   const hasYearly = recurring.some((p) => (p.yearly_cents ?? 0) > 0);
   // Uzywa renews every month; the switch says "Monthly" once every paid plan does.
   const allMonthly = recurring
-    .filter((p) => (p.price_cents ?? 0) > 0)
+    .filter((p) => (p.price_cents ?? 0) > 0 && !isTermPlanWithoutVoice(p))
     .every((p) => planBillingMonths(p) === 1);
 
   const priceOf = (p: FullPlan) =>
@@ -515,7 +527,7 @@ function PricingPage() {
     rows: group.rows.filter((row) => !row.topUp || topUp),
   }));
   const tableColumns = {
-    gridTemplateColumns: `minmax(0, 1.3fr) repeat(${Math.max(live.length, 1)}, minmax(0, 1fr))`,
+    gridTemplateColumns: `minmax(0, 1.3fr) repeat(${Math.max(compared.length, 1)}, minmax(0, 1fr))`,
   };
 
   return (
@@ -533,8 +545,8 @@ function PricingPage() {
               Plans and pricing
             </h1>
             <p className="mt-3 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
-              Every plan has every service. You pick how many minutes of calls a day and how many
-              Emith requests a month. Paid monthly; cancel any time.
+              Pick how many minutes of calls a day and how many Emith requests a month, paid
+              monthly. Or learn in writing, without calls, for less. Cancel any time.
             </p>
           </div>
           {switchOptions.length > 1 && (
@@ -747,6 +759,14 @@ function PricingPage() {
           />
         )}
 
+        {!isLoading && !lifetime && (
+          <StudyTermPlans
+            plans={terms}
+            mySlug={mine?.plan?.slug}
+            onBuy={(p) => buy(p as FullPlan)}
+          />
+        )}
+
         {!isLoading && topUp && !lifetime && live.length > 0 && (
           <EmithTopUpCard
             pack={topUp}
@@ -766,7 +786,7 @@ function PricingPage() {
             <div className="min-w-[760px]">
               <div className="grid" style={tableColumns}>
                 <span />
-                {live.map((p) => (
+                {compared.map((p) => (
                   <span
                     key={p.slug}
                     className="pr-compare-name text-center font-mono text-[11px] uppercase leading-[16.5px] tracking-[0.14em] text-white/40"
@@ -790,7 +810,7 @@ function PricingPage() {
                       <span className="flex h-[50px] items-center pe-4 text-[14px] text-white/85">
                         {row.label}
                       </span>
-                      {live.map((p) => {
+                      {compared.map((p) => {
                         const v = row.value(p);
                         return (
                           <span
@@ -895,24 +915,27 @@ function PricingPage() {
             </p>
           </div>
           <div className="pr-faq border-b border-white/[0.08]">
-            {QUESTIONS.filter((item) => (!item.packs || hasPacks) && (!item.topUp || topUp)).map(
-              (item) => (
-                <details key={item.q} className="group border-t border-white/[0.08]">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-[17px] text-[15px] font-medium leading-[1.5] [&::-webkit-details-marker]:hidden">
-                    {item.q}
-                    <ChevronDown
-                      size={16}
-                      strokeWidth={1.5}
-                      className="shrink-0 text-white/35 transition-transform duration-200 group-open:rotate-180 motion-reduce:transition-none"
-                      aria-hidden
-                    />
-                  </summary>
-                  <p className="max-w-[60ch] pb-5 text-[14px] leading-[1.625] text-white/55">
-                    {typeof item.a === "function" ? (topUp ? item.a(topUp) : "") : item.a}
-                  </p>
-                </details>
-              ),
-            )}
+            {QUESTIONS.filter(
+              (item) =>
+                (!item.packs || hasPacks) &&
+                (!item.topUp || topUp) &&
+                (!item.terms || terms.length > 0),
+            ).map((item) => (
+              <details key={item.q} className="group border-t border-white/[0.08]">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-[17px] text-[15px] font-medium leading-[1.5] [&::-webkit-details-marker]:hidden">
+                  {item.q}
+                  <ChevronDown
+                    size={16}
+                    strokeWidth={1.5}
+                    className="shrink-0 text-white/35 transition-transform duration-200 group-open:rotate-180 motion-reduce:transition-none"
+                    aria-hidden
+                  />
+                </summary>
+                <p className="max-w-[60ch] pb-5 text-[14px] leading-[1.625] text-white/55">
+                  {typeof item.a === "function" ? (topUp ? item.a(topUp) : "") : item.a}
+                </p>
+              </details>
+            ))}
           </div>
         </section>
 

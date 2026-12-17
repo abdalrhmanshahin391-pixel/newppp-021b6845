@@ -1,6 +1,6 @@
 // The pricing page, offline: the real route and its cards, with sample plans shaped like the live
-// ones (Free, Uzywa, Plus, Pro, Max, Books Reader, the Emith top-up). Sign-in, the header and the
-// server calls are fixtures; nothing reaches the network. Saves screenshots at 390, 768, 1194 and
+// ones (Free, Uzywa, Plus, Pro, Max, Books Reader, the three plans without voice, the Emith
+// top-up). Sign-in, the header and the server calls are fixtures; nothing reaches the network. Saves screenshots at 390, 768, 1194 and
 // 1280 to output/pricing-preview and fails on page errors, sideways scrolling or remote requests.
 // Run: PLAYWRIGHT_MODULE=… node scripts/check-pricing-look.mjs   (--serve to open it by hand)
 import { build } from "esbuild";
@@ -55,6 +55,16 @@ const PLANS = [
     0,
     "daily",
     10000,
+  ),
+  // The plans without voice: lessons, books and Emith in writing, for 3 months, 7 months, a year.
+  ...[
+    ["study_3m", "Lessons and Books, 3 months", 2500, 3],
+    ["study_7m", "Lessons and Books, 7 months", 4900, 7],
+    ["study_12m", "Lessons and Books, 1 year", 7900, 12],
+  ].map(([slug, name, cents, months]) =>
+    plan(slug, name, "Lessons, books and Emith in writing. No calls.", cents, 0, "daily", 1000, {
+      billing_months: months,
+    }),
   ),
 ];
 
@@ -212,7 +222,16 @@ try {
     await page.locator(".pr-plan").first().waitFor();
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(600);
-    assert.equal(await page.locator(".pr-plan").count(), 5, "five plan cards");
+    assert.equal(
+      await page.locator(".pr-plan").count(),
+      8,
+      "five plan cards and three without voice",
+    );
+    assert.equal(
+      await page.locator('[aria-labelledby="study-terms-title"] .pr-plan').count(),
+      3,
+      "three plans without voice in their own row",
+    );
     assert.equal(
       await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
       false,
