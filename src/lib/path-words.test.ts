@@ -445,3 +445,35 @@ test("the round's history follows each word and sentence; stars follow the share
   assert.equal(roundStars(7, 10), 2);
   assert.equal(roundStars(3, 10), 1);
 });
+
+test("a learner who learns through English reads the English meanings, Arabic where none", async () => {
+  const { cleanStopWord, cleanStopSentence, wordsForLearner } = await import("./path-words.ts");
+  const hund = cleanStopWord(
+    {
+      word: "Hund",
+      article: "der",
+      meaning: "كلب",
+      meaning_en: "dog",
+      example: "Der Hund schläft.",
+      example_ar: "الكلب نايم.",
+      example_en: "The dog is asleep.",
+    },
+    "de",
+  );
+  const katze = cleanStopWord({ word: "Katze", article: "die", meaning: "قطة" }, "de");
+  const sentence = cleanStopSentence({
+    text: "Wie geht's?",
+    meaning: "كيفك؟",
+    meaning_en: "How are you?",
+  });
+  assert.ok(hund && katze && sentence);
+  const arabic = wordsForLearner([hund, katze], [sentence], "ar");
+  assert.equal(arabic.words[0].meaning, "كلب");
+  const english = wordsForLearner([hund, katze], [sentence], "en");
+  assert.equal(english.words[0].meaning, "dog");
+  assert.equal(english.words[0].example_ar, "The dog is asleep.");
+  assert.equal(english.words[1].meaning, "قطة");
+  assert.equal(english.sentences[0].meaning, "How are you?");
+  // The stored stop is untouched.
+  assert.equal(hund.meaning, "كلب");
+});

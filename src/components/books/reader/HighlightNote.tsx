@@ -10,6 +10,7 @@ import {
   HIGHLIGHT_LIMITS,
   type HighlightColor,
 } from "@/lib/book-highlights";
+import { learnerText as lt } from "@/lib/learner-language";
 
 export function HighlightNote({
   quote,
@@ -59,7 +60,7 @@ export function HighlightNote({
           <Dialog.Content
             className="bkr-hn"
             style={place}
-            dir="rtl"
+            dir={lt("rtl", "ltr")}
             aria-describedby={undefined}
             onOpenAutoFocus={(event) => {
               event.preventDefault();
@@ -78,12 +79,12 @@ export function HighlightNote({
             }}
           >
             <span className="bkr-hn-grab" aria-hidden="true" />
-            <Dialog.Title className="sr-only">الملاحظة</Dialog.Title>
+            <Dialog.Title className="sr-only">{lt("الملاحظة", "Note")}</Dialog.Title>
             <blockquote className="bkr-hn-quote" data-color={color} dir="auto">
               {quote}
             </blockquote>
             <label className="sr-only" htmlFor="bkr-hn-text">
-              الملاحظة
+              {lt("الملاحظة", "Note")}
             </label>
             <textarea
               ref={field}
@@ -92,12 +93,16 @@ export function HighlightNote({
               dir="auto"
               rows={4}
               maxLength={HIGHLIGHT_LIMITS.note}
-              placeholder="اكتب فكرتك عن هالجملة…"
+              placeholder={lt("اكتب فكرتك عن هالجملة…", "Write your thought about this sentence…")}
               value={note}
               onChange={(event) => setNote(event.target.value)}
             />
             <div className="bkr-hn-foot">
-              <div className="bkr-hn-colors" role="radiogroup" aria-label="لون التظليل">
+              <div
+                className="bkr-hn-colors"
+                role="radiogroup"
+                aria-label={lt("لون التظليل", "Highlight colour")}
+              >
                 {HIGHLIGHT_COLORS.map((c) => (
                   <button
                     key={c}
@@ -117,15 +122,15 @@ export function HighlightNote({
                   <button
                     type="button"
                     className="bkr-icon"
-                    aria-label="امسح التظليل"
-                    title="امسح التظليل"
+                    aria-label={lt("امسح التظليل", "Remove the highlight")}
+                    title={lt("امسح التظليل", "Remove the highlight")}
                     onClick={onDelete}
                   >
                     <Trash2 size={17} aria-hidden="true" />
                   </button>
                 )}
                 <button type="button" className="bkr-hn-save" onClick={() => onSave(note, color)}>
-                  حفظ
+                  {lt("حفظ", "Save")}
                 </button>
               </div>
             </div>

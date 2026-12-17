@@ -18,6 +18,7 @@ import { inBookOrder, type Highlight } from "@/lib/book-highlights";
 import type { BookManifest, PageHit } from "@/lib/book-reader-data";
 import { searchBookPages, signPagePaths, snippetParts } from "@/lib/book-reader-data";
 import { chapterAt, outlineIndexAt, tierPath } from "@/lib/books-reader";
+import { learnerText as lt } from "@/lib/learner-language";
 
 const PANEL = 340;
 type Tab = "contents" | "search" | "marks" | "notes";
@@ -200,13 +201,15 @@ export function BookPanel({
   };
 
   const tabs: [Tab, string][] = [
-    ...(hasContents ? ([["contents", "الفهرس"]] as [Tab, string][]) : []),
-    ["search", "بحث"],
-    ["marks", "العلامات"],
-    ["notes", "دفتري"],
+    ...(hasContents ? ([["contents", lt("الفهرس", "Contents")]] as [Tab, string][]) : []),
+    ["search", lt("بحث", "Search")],
+    ["marks", lt("العلامات", "Bookmarks")],
+    ["notes", lt("دفتري", "My notes")],
   ];
   const notes = useMemo(() => (highlights ? inBookOrder(highlights) : null), [highlights]);
-  const label = hasContents ? "الفهرس والبحث" : "بحث وعلامات";
+  const label = hasContents
+    ? lt("الفهرس والبحث", "Contents and search")
+    : lt("بحث وعلامات", "Search and bookmarks");
 
   return (
     <Dialog.Root
@@ -230,7 +233,7 @@ export function BookPanel({
         <Dialog.Content
           className={`bkr-toc${place.sheet ? " is-sheet" : ""}`}
           style={place.sheet ? undefined : { bottom: place.bottom, left: place.left, width: PANEL }}
-          dir="rtl"
+          dir={lt("rtl", "ltr")}
           aria-describedby={undefined}
           onKeyDown={(event) => {
             // Arrows inside the panel never reach the reader's page turning.
@@ -245,11 +248,11 @@ export function BookPanel({
               </Dialog.Title>
               {left && tab === "contents" && <p className="bkr-toc-left">{left}</p>}
             </div>
-            <Dialog.Close className="bkr-icon" aria-label="سكّر">
+            <Dialog.Close className="bkr-icon" aria-label={lt("سكّر", "Close")}>
               <X size={16} aria-hidden="true" />
             </Dialog.Close>
           </div>
-          <div className="bkr-tabs" role="tablist" aria-label="أقسام">
+          <div className="bkr-tabs" role="tablist" aria-label={lt("أقسام", "Sections")}>
             {tabs.map(([id, name]) => (
               <button
                 key={id}
@@ -315,7 +318,7 @@ export function BookPanel({
                 <form className="bkr-search" role="search" onSubmit={search}>
                   <Search size={16} aria-hidden="true" />
                   <label className="sr-only" htmlFor="bkr-search-q">
-                    دوّر بالكتاب
+                    {lt("دوّر بالكتاب", "Search the book")}
                   </label>
                   <input
                     ref={(node) => {
@@ -327,28 +330,41 @@ export function BookPanel({
                     type="search"
                     dir="auto"
                     enterKeyHint="search"
-                    placeholder="دوّر على كلمة بالكتاب"
+                    placeholder={lt("دوّر على كلمة بالكتاب", "Look for a word in the book")}
                     value={query}
                     maxLength={200}
                     onChange={(event) => setQuery(event.target.value)}
                   />
                 </form>
                 <div aria-live="polite">
-                  {found.state === "loading" && <p className="bkr-panel-note">جاري البحث…</p>}
+                  {found.state === "loading" && (
+                    <p className="bkr-panel-note">{lt("جاري البحث…", "Searching…")}</p>
+                  )}
                   {found.state === "missing" && (
-                    <p className="bkr-panel-note">البحث بيشتغل بعد تحديث قاعدة البيانات.</p>
+                    <p className="bkr-panel-note">
+                      {lt("البحث بيشتغل بعد تحديث قاعدة البيانات.", "Search isn't available yet.")}
+                    </p>
                   )}
                   {found.state === "error" && (
-                    <p className="bkr-panel-note">ما زبط البحث. تأكد من النت وجرّب مرة ثانية.</p>
+                    <p className="bkr-panel-note">
+                      {lt(
+                        "ما زبط البحث. تأكد من النت وجرّب مرة ثانية.",
+                        "The search didn't work. Check your connection and try again.",
+                      )}
+                    </p>
                   )}
                   {found.state === "done" && !found.hits.length && (
                     <p className="bkr-panel-note">
-                      ما لقيت «<bdi>{found.query}</bdi>» بهالكتاب.
+                      {lt("ما لقيت «", "No match for “")}
+                      <bdi>{found.query}</bdi>
+                      {lt("» بهالكتاب.", "” in this book.")}
                     </p>
                   )}
                   {found.state === "done" && found.hits.length > 0 && (
                     <p className="bkr-panel-count">
-                      {found.hits.length === 50 ? "أول 50 صفحة" : `${found.hits.length} صفحة`}
+                      {found.hits.length === 50
+                        ? lt("أول 50 صفحة", "First 50 pages")
+                        : lt(`${found.hits.length} صفحة`, `${found.hits.length} pages`)}
                     </p>
                   )}
                 </div>
@@ -369,7 +385,9 @@ export function BookPanel({
                           >
                             {thumb(hit.page)}
                             <span className="bkr-hit-text">
-                              <span className="bkr-hit-page">صفحة {hit.page}</span>
+                              <span className="bkr-hit-page">
+                                {lt("صفحة", "Page")} {hit.page}
+                              </span>
                               <span className="bkr-hit-line" dir="auto">
                                 {parts.map(([text, bold], index) =>
                                   bold ? (
@@ -391,10 +409,18 @@ export function BookPanel({
 
             {tab === "marks" &&
               (bookmarks === null ? (
-                <p className="bkr-panel-note">العلامات بتشتغل بعد تحديث قاعدة البيانات.</p>
+                <p className="bkr-panel-note">
+                  {lt(
+                    "العلامات بتشتغل بعد تحديث قاعدة البيانات.",
+                    "Bookmarks aren't available yet.",
+                  )}
+                </p>
               ) : !bookmarks.length ? (
                 <p className="bkr-panel-note">
-                  ما في علامات بعد. اكبس على أيقونة العلامة تحت لتحفظ الصفحة اللي انت فيها.
+                  {lt(
+                    "ما في علامات بعد. اكبس على أيقونة العلامة تحت لتحفظ الصفحة اللي انت فيها.",
+                    "No bookmarks yet. Tap the bookmark icon below to keep the page you're on.",
+                  )}
                 </p>
               ) : (
                 <ol className="bkr-hits">
@@ -410,7 +436,9 @@ export function BookPanel({
                         >
                           {thumb(n)}
                           <span className="bkr-hit-text">
-                            <span className="bkr-hit-page">صفحة {n}</span>
+                            <span className="bkr-hit-page">
+                              {lt("صفحة", "Page")} {n}
+                            </span>
                             {chapter && (
                               <span className="bkr-hit-line" dir="auto">
                                 {chapter}
@@ -421,7 +449,7 @@ export function BookPanel({
                         <button
                           type="button"
                           className="bkr-icon"
-                          aria-label={`شيل علامة صفحة ${n}`}
+                          aria-label={lt(`شيل علامة صفحة ${n}`, `Remove the bookmark on page ${n}`)}
                           onClick={() => onUnmark(n)}
                         >
                           <X size={15} aria-hidden="true" />
@@ -434,21 +462,31 @@ export function BookPanel({
 
             {tab === "notes" &&
               (notes === null ? (
-                <p className="bkr-panel-note">دفتري بيشتغل بعد تحديث قاعدة البيانات.</p>
+                <p className="bkr-panel-note">
+                  {lt("دفتري بيشتغل بعد تحديث قاعدة البيانات.", "My notes isn't available yet.")}
+                </p>
               ) : !notes.length ? (
                 <div className="bkr-nb-empty">
                   <NotebookPen size={22} aria-hidden="true" />
-                  <p>حدّد جملة، اكبس على الدائرة واختار «ظلّل». تظليلاتك وملاحظاتك بتتجمّع هون.</p>
+                  <p>
+                    {lt(
+                      "حدّد جملة، اكبس على الدائرة واختار «ظلّل». تظليلاتك وملاحظاتك بتتجمّع هون.",
+                      "Select a sentence, tap the circle and choose Highlight. Your highlights and notes gather here.",
+                    )}
+                  </p>
                 </div>
               ) : (
                 <>
                   <div className="bkr-nb-head">
                     <span>
-                      {notes.length} تظليل · {notes.filter((h) => h.note).length} ملاحظة
+                      {lt(
+                        `${notes.length} تظليل · ${notes.filter((h) => h.note).length} ملاحظة`,
+                        `${notes.length} highlights · ${notes.filter((h) => h.note).length} notes`,
+                      )}
                     </span>
                     {notebookLink && (
                       <Link to="/books/notebook" onClick={() => setOpen(false)}>
-                        كل الكتب
+                        {lt("كل الكتب", "All books")}
                       </Link>
                     )}
                   </div>
@@ -467,13 +505,23 @@ export function BookPanel({
                               </span>
                             )}
                           </span>
-                          <span className="bkr-nb-page">ص {h.page}</span>
+                          <span className="bkr-nb-page">
+                            {lt("ص", "p.")} {h.page}
+                          </span>
                         </button>
                         <button
                           type="button"
                           className="bkr-icon"
-                          aria-label={h.note ? "عدّل الملاحظة" : "اكتب ملاحظة"}
-                          title={h.note ? "عدّل الملاحظة" : "اكتب ملاحظة"}
+                          aria-label={
+                            h.note
+                              ? lt("عدّل الملاحظة", "Edit the note")
+                              : lt("اكتب ملاحظة", "Write a note")
+                          }
+                          title={
+                            h.note
+                              ? lt("عدّل الملاحظة", "Edit the note")
+                              : lt("اكتب ملاحظة", "Write a note")
+                          }
                           onClick={() => {
                             setOpen(false);
                             onNote(h);

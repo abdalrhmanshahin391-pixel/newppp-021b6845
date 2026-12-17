@@ -18,6 +18,16 @@ import {
   type PronounceStyle,
 } from "@/lib/rita-phrase";
 import type { LearningItem } from "@/lib/rita-learning";
+import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { learnerText as lt } from "@/lib/learner-language";
+
+/** The failure in the learner's language (the Arabic wording comes from rita-phrase). */
+function failureText(reason: string): string {
+  if (currentLearnerLanguage() !== "en") return explainFailureText(reason);
+  if (reason === "rate_limited" || reason === "gateway_429")
+    return "Too many requests right now. Wait a minute and try again.";
+  return "The meaning didn't load.";
+}
 
 const STYLE_LABEL: Record<PronounceStyle, { label: string; hint: string }> = {
   fast: { label: "Fast", hint: "Natural speed" },
@@ -60,10 +70,13 @@ export function PhraseDialog({
   const readyRef = useRef(onReady);
   readyRef.current = onReady;
   const text = cleanPhrase(phrase);
+  // An English learner's meanings are in English, so they are kept apart from the Arabic ones.
+  const english = currentLearnerLanguage() === "en";
+  const cacheContext = english ? `en|${context ?? ""}` : context;
   const [explanation, setExplanation] = useState<PhraseExplanation | null>(() =>
-    cachedExplanation(text, context),
+    cachedExplanation(text, cacheContext),
   );
-  const [loading, setLoading] = useState(!cachedExplanation(text, context));
+  const [loading, setLoading] = useState(!cachedExplanation(text, cacheContext));
   const [failed, setFailed] = useState(false);
   const [failReason, setFailReason] = useState("");
   const [saved, setSaved] = useState(false);
@@ -95,7 +108,7 @@ export function PhraseDialog({
   );
 
   useEffect(() => {
-    const known = cachedExplanation(text, context);
+    const known = cachedExplanation(text, cacheContext);
     setFailed(false);
     setFailReason("");
     setExplanation(known);
@@ -107,11 +120,13 @@ export function PhraseDialog({
     }
     let cancelled = false;
     setLoading(true);
-    explainFn({ data: { text, context: context || undefined } })
+    explainFn({
+      data: { text, context: context || undefined, learner: english ? "en" : undefined },
+    })
       .then((result) => {
         if (cancelled) return;
         if (result.ok) {
-          rememberExplanation(text, result.explanation, context);
+          rememberExplanation(text, result.explanation, cacheContext);
           readyRef.current?.();
           setExplanation(result.explanation);
         } else {
@@ -124,7 +139,7 @@ export function PhraseDialog({
     return () => {
       cancelled = true;
     };
-  }, [explainFn, text, context, attempt]);
+  }, [explainFn, text, context, cacheContext, english, attempt]);
 
   const lang =
     explanation?.lang === "en"
@@ -192,15 +207,20 @@ export function PhraseDialog({
       <section
         className="st-meaning"
         role="dialog"
-        aria-label="معنى ونطق"
-        dir="rtl"
+        aria-label={lt("معنى ونطق", "Meaning and sound")}
+        dir={lt("rtl", "ltr")}
         aria-busy={loading}
       >
         <header className="st-meaning-head">
           <h2>
-            <Volume2 size={16} aria-hidden="true" /> معنى ونطق
+            <Volume2 size={16} aria-hidden="true" /> {lt("معنى ونطق", "Meaning and sound")}
           </h2>
-          <button ref={closeRef} type="button" onClick={onClose} aria-label="إغلاق معنى ونطق">
+          <button
+            ref={closeRef}
+            type="button"
+            onClick={onClose}
+            aria-label={lt("إغلاق معنى ونطق", "Close")}
+          >
             <X size={18} />
           </button>
         </header>
@@ -210,23 +230,26 @@ export function PhraseDialog({
         <div className="st-meaning-result" role="status" aria-live="polite">
           {loading ? (
             <p className="st-meaning-muted">
-              <Loader2 size={16} className="animate-spin" /> عم نجيب المعنى حسب الجملة…
+              <Loader2 size={16} className="animate-spin" />{" "}
+              {lt("عم نجيب المعنى حسب الجملة…", "Getting the meaning in this sentence…")}
             </p>
           ) : failed ? (
             <p className="st-meaning-muted">
-              تعذّر تحميل المعنى.{" "}
+              {lt("تعذّر تحميل المعنى.", "The meaning didn't load.")}{" "}
               <button
                 type="button"
                 className="st-meaning-retry"
                 onClick={() => setAttempt((count) => count + 1)}
               >
-                جرّب مرة ثانية
+                {lt("جرّب مرة ثانية", "Try again")}
               </button>
             </p>
           ) : explanation ? (
             <>
               <p className="st-meaning-translation">{explanation.translation_ar}</p>
-              <p className="st-meaning-muted">المعنى بهالجملة</p>
+              <p className="st-meaning-muted">
+                {lt("المعنى بهالجملة", "The meaning in this sentence")}
+              </p>
             </>
           ) : null}
         </div>
@@ -250,11 +273,18 @@ export function PhraseDialog({
           ) : (
             <Volume2 size={18} />
           )}
-          {busy ? "عم نجهّز النطق…" : playing ? "إيقاف النطق" : "اسمع النطق"}
+          {busy
+            ? lt("عم نجهّز النطق…", "Getting the sound ready…")
+            : playing
+              ? lt("إيقاف النطق", "Stop")
+              : lt("اسمع النطق", "Listen")}
         </button>
         {audioError && (
           <p className="st-meaning-muted" role="alert">
-            تعذّر تشغيل الصوت. اضغط «اسمع النطق» للمحاولة مجددًا.
+            {lt(
+              "تعذّر تشغيل الصوت. اضغط «اسمع النطق» للمحاولة مجددًا.",
+              "The sound didn't play. Tap Listen to try again.",
+            )}
           </p>
         )}
       </section>
@@ -294,21 +324,21 @@ export function PhraseDialog({
           </button>
         </div>
 
-        <div dir="rtl" lang="ar" className="mt-4 min-h-[88px]">
+        <div dir={lt("rtl", "ltr")} lang={lt("ar", "en")} className="mt-4 min-h-[88px]">
           {loading && (
             <p className="flex items-center gap-2 text-[16px] text-[var(--pp-muted)]">
-              <Loader2 className="animate-spin" size={16} /> جاري التحميل…
+              <Loader2 className="animate-spin" size={16} /> {lt("جاري التحميل…", "Loading…")}
             </p>
           )}
           {!loading && failed && (
             <p className="text-[16px] text-[var(--pp-accent-text)]">
-              {explainFailureText(failReason)}{" "}
+              {failureText(failReason)}{" "}
               <button
                 type="button"
                 className="font-bold underline"
                 onClick={() => setAttempt((count) => count + 1)}
               >
-                حاول مجددًا
+                {lt("حاول مجددًا", "Try again")}
               </button>
             </p>
           )}
@@ -317,7 +347,7 @@ export function PhraseDialog({
               <p className="text-[22px] font-bold leading-8">{explanation.translation_ar}</p>
               {explanation.pronunciation_ar && (
                 <p className="text-[16px] text-[var(--pp-muted)]">
-                  النطق:{" "}
+                  {lt("النطق:", "Sounds like:")}{" "}
                   <span className="font-semibold text-[var(--pp-ink)]">
                     {explanation.pronunciation_ar}
                   </span>
@@ -325,7 +355,10 @@ export function PhraseDialog({
               )}
               {saved && (
                 <p className="text-[14px] font-semibold text-[var(--pp-ink)]">
-                  أُضيفت إلى كلماتك، وتقدر تحوّلها لبطاقة.
+                  {lt(
+                    "أُضيفت إلى كلماتك، وتقدر تحوّلها لبطاقة.",
+                    "Added to your words. You can turn it into a card.",
+                  )}
                 </p>
               )}
               {explanation.tip_ar && (
@@ -365,8 +398,11 @@ export function PhraseDialog({
               ))}
             </div>
             {audioError && (
-              <p dir="rtl" className="mt-2 text-sm font-semibold text-[var(--pp-accent-text)]">
-                تعذّر تشغيل الصوت الآن. حاول مرة ثانية.
+              <p
+                dir={lt("rtl", "ltr")}
+                className="mt-2 text-sm font-semibold text-[var(--pp-accent-text)]"
+              >
+                {lt("تعذّر تشغيل الصوت الآن. حاول مرة ثانية.", "The sound didn't play. Try again.")}
               </p>
             )}
           </div>
