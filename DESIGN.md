@@ -2704,8 +2704,8 @@ Emith alone with the words, or the words alone with a design behind them".
   × at the end; Previous, «03 / 10» and one white pill (Next, then «ابدأ التعلّم») at the bottom.
   Turns with the pill, the arrow keys (flipped right to left), a swipe and Home/End; Esc closes and
   focus goes back to what opened it. One column at every size: drawing above, words centred under
-  it. Everything inside sizes by the window (`cqw`/`cqh`), and a window under 640px tall gets the
-  smaller drawings and type.
+  it. Everything inside sizes by the window (`cqw`/`cqh`), and a window under 640px tall or 480px
+  wide gets the smaller drawings and type.
 - **Opens by itself** (owner, Dec 2026): a signed-out visitor sees it open two seconds after the
   page loads, once per browser, unless the strip was closed or the tour seen. Never on the sign-in,
   sign-up, password, checkout, join, share, legal or admin pages, nor over another open window.

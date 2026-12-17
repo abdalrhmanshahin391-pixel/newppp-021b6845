@@ -885,8 +885,8 @@
   white-space: nowrap;
 }
 
-/* A short window (a small phone, a phone on its side): smaller drawings and type. */
-@container (max-height: 640px) {
+/* A short or narrow window (a phone, a phone on its side): smaller drawings and type. */
+@container (max-height: 640px) or (max-width: 480px) {
   .uzt-cube-art {
     width: min(52cqw, 26cqh, 300px);
   }
