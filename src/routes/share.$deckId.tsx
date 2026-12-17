@@ -13,6 +13,7 @@ import { coverOf, deleteDeck, fetchDeck, saveDeckToMySubjects, setPublished } fr
 export const Route = createFileRoute("/share/$deckId")({
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex" },
       { title: "Shared flashcard deck | Uzywa" },
       {
         name: "description",

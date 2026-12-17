@@ -15,6 +15,7 @@ import { KIND_LABEL, joinByCode, previewInvite, refreshSpace } from "@/lib/space
 export const Route = createFileRoute("/join/$code")({
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex" },
       { title: "Join a classroom or study group | Uzywa" },
       {
         name: "description",

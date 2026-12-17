@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { RequireSignIn } from "@/components/study/RequireSignIn";
 import { WordcraftPage } from "@/components/wordcraft/WordcraftPage";
 import type { Level } from "@/lib/wordcraft/round";
+import { siteUrl } from "@/lib/site";
 
 // The level names only: importing them from the game would put the whole game in every page.
 const LEVEL_IDS: readonly Level[] = ["easy", "medium", "hard"];
@@ -19,7 +20,9 @@ export const Route = createFileRoute("/wordcraft")({
         content:
           "A word-path game for learning English: choose a difficulty, slide across the letters to find four new words, and learn what they mean.",
       },
+      { property: "og:url", content: siteUrl("/wordcraft") },
     ],
+    links: [{ rel: "canonical", href: siteUrl("/wordcraft") }],
   }),
   component: WordcraftRoute,
 });

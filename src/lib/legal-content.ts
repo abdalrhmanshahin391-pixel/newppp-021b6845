@@ -186,7 +186,10 @@ We do not sell your personal data and we do not use it for advertising.
 4. AI processing
 To run practice calls, Emith, the book tools and the study tools, the text you type, the speech you say in calls, the pages you ask about and the notes or files you upload to study from are sent to the AI providers we use to turn speech into text, write replies and turn replies into speech. They process this data to answer your request and return the result to us. Please do not share sensitive personal information, such as health or financial details, in calls or questions.
 
-5. Who we share data with
+5. Signing in with Google
+If you choose "Continue with Google", Google shares with us only your name, your email address and your profile picture, after you agree on Google's own screen. We use them only to create your ${SITE_NAME} account, sign you in and show your name and picture in your profile. We do not ask for access to your Gmail, contacts, calendar or files, we do not sell this data or use it for advertising, and we share it only with the providers that run our sign-in and database. Our use of information received from Google follows the Google API Services User Data Policy, including its Limited Use requirements. You can remove ${SITE_NAME}'s access at any time in your Google Account settings, and you can ask us to delete the data at ${SUPPORT_EMAIL}.
+
+6. Who we share data with
 We share personal data only with service providers that help us run ${SITE_NAME}, under contracts that require them to protect it:
 - our database, authentication and file storage provider;
 - our website hosting and network security provider;
@@ -195,35 +198,35 @@ We share personal data only with service providers that help us run ${SITE_NAME}
 - Paddle, for payments, invoices, tax and refunds.
 We may also disclose data if the law requires it, or to protect our rights, users or the public.
 
-6. International transfers
+7. International transfers
 Our providers may store or process data outside your country, including in the European Union and the United States. Where the law requires it, these transfers are protected by standard contractual clauses or a similar safeguard.
 
-7. How long we keep data
+8. How long we keep data
 - Account and learning data: while your account is open.
 - Practice call transcripts: only your last four conversations; older ones are deleted automatically.
 - After you ask us to delete your account: 30 days, so a mistaken request can be reversed, then erased. We erase it sooner if you ask.
 - Payment and invoice records: as long as tax law requires, normally up to 7 years.
 - Security logs: up to 12 months.
 
-8. Your rights
+9. Your rights
 Depending on where you live, you can ask us to give you a copy of your data, correct it, delete it, limit or object to how we use it, or move it to another service, and you can withdraw consent you gave at any time. Email ${SUPPORT_EMAIL} from the address on your account and we will reply within 30 days. If you are in the European Economic Area or the United Kingdom, you can also complain to your local data protection authority.
 
-9. How to delete your account
+10. How to delete your account
 Email ${SUPPORT_EMAIL} from the address you signed up with, with "Delete my account" in the subject and your username in the message. We confirm the request, stop any active subscription and then erase your account, profile, progress, words, transcripts and uploads. Payment records that tax law requires us to keep are kept for that period only.
 
-10. Cookies and local storage
+11. Cookies and local storage
 We use only what ${SITE_NAME} needs to work: a sign-in token to keep you logged in, local storage for your settings and progress on your device, and simple counts of how features are used. Paddle's checkout uses its own cookies to process payments securely. We do not use advertising or cross-site tracking cookies.
 
-11. Children
+12. Children
 ${SITE_NAME} is for people aged 16 and over, or 13 and over with a parent's or guardian's permission. If we learn that we hold data about a younger child without that permission, we delete it.
 
-12. Security
+13. Security
 Data is encrypted in transit, passwords are hashed, and database access is limited so that each user can reach only their own data. No system is perfectly secure; if a breach affects your data, we will tell you and the authorities as the law requires.
 
-13. Changes to this policy
+14. Changes to this policy
 When we update this policy, we change the date at the top. If a change is important, we tell you by email or in the app before it takes effect.
 
-14. Contact
+15. Contact
 ${SELLER_NAME}
 ${SELLER_CITY}
 Email: ${SUPPORT_EMAIL} (we reply ${SUPPORT_REPLY})`;
