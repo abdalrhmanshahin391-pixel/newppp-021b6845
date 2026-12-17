@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 120" preserveAspectRatio="none">
+<defs><filter id="paint" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="21" result="w"/>
+    <feDisplacementMap in="SourceGraphic" in2="w" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="5" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 .02  0 0 0 0 .01  0 0 0 0 .08  0 0 0 .3 0" result="na"/>
+    <feComposite in="na" in2="d" operator="in" result="grain"/>
+    <feMerge><feMergeNode in="d"/><feMergeNode in="grain"/></feMerge>
+  </filter></defs>
+<g filter="url(#paint)" fill="#070616">
+<path d="M0 120 V70 C40 60 80 74 120 66 C160 58 190 78 230 72 L260 120 Z"/>
+<path d="M1300 120 C1340 80 1400 70 1460 66 C1510 62 1560 72 1600 60 V120 Z"/>
+<path d="M30 70 L36 30 L40 70 Z M60 68 L70 22 L72 68 Z M96 66 L100 40 L106 66 Z M140 64 L150 28 L154 66 Z M190 72 L196 46 L200 72 Z"/>
+<path d="M1340 74 L1346 38 L1352 74 Z M1390 68 L1400 26 L1404 68 Z M1450 66 L1456 34 L1462 66 Z M1510 64 L1518 30 L1522 64 Z M1560 62 L1566 36 L1570 62 Z"/>
+</g>
+</svg>

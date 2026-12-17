@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 450">
+  <defs>
+    <linearGradient id="cloak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a3a86"/>
+      <stop offset=".55" stop-color="#18235a"/>
+      <stop offset="1" stop-color="#0c1133"/>
+    </linearGradient>
+    <linearGradient id="cloakR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22307a"/>
+      <stop offset="1" stop-color="#0b0f30"/>
+    </linearGradient>
+    <linearGradient id="lining" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b6ef0"/>
+      <stop offset="1" stop-color="#1d3797"/>
+    </linearGradient>
+    <linearGradient id="blazer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c3f95"/>
+      <stop offset="1" stop-color="#17215c"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffd7a6"/>
+      <stop offset=".55" stop-color="#f6cdb3"/>
+      <stop offset="1" stop-color="#e7bca8"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b3170"/>
+      <stop offset=".6" stop-color="#151a44"/>
+      <stop offset="1" stop-color="#0b0e2a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="160" cy="236" r="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe7a3" stop-opacity=".9"/>
+      <stop offset=".3" stop-color="#ffbf5c" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="facelight" cx="150" cy="175" r="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc86a" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffc86a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffd78a"/>
+      <stop offset="1" stop-color="#fffaf0"/>
+    </linearGradient>
+  <filter id="paint" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="7" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .22 0" result="na"/>
+      <feComposite in="na" in2="d" operator="in" result="grain"/>
+      <feMerge><feMergeNode in="d"/><feMergeNode in="grain"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#paint)">
+
+  <!-- glow of the book on the world behind her -->
+  
+
+  <!-- cloak, back part flowing to the right -->
+  <path d="M120 182 C96 230 80 323.4 66 415.4 C120 426.4 210 427.9 262 418.6 C286 413.9 304 406.1 314 396.7 C284 356.2 248 282 202 180 Z" fill="url(#cloakR)"/>
+  <path d="M206 196 C236 262 270 346.8 312 396.7 C292 407.6 270 413.9 250 417 C246 362.4 230 300 206 196 Z" fill="url(#lining)" opacity=".85"/>
+
+  <!-- trousers and shoes -->
+  
+  <path d="M130 406.1 C130 399.8 160 399.8 160 406.1 L160 415.4 C150 418.6 134 418.6 128 415.4 Z" fill="#0c1030"/>
+  <path d="M160 406.1 C160 399.8 190 399.8 190 406.1 L192 415.4 C184 418.6 168 418.6 160 415.4 Z" fill="#0c1030"/>
+  <path d="M134 409.2 C140 406.9 150 406.9 156 409.2" stroke="#5c6fd8" stroke-width="2" fill="none" opacity=".6"/>
+
+  <!-- hood resting on the shoulders -->
+  <path d="M104 186 C106 160 130 150 160 152 C190 150 214 160 216 186 C204 176 184 172 160 172 C136 172 116 176 104 186 Z" fill="#1a2566"/>
+  <path d="M104 186 C106 160 130 150 160 152 C190 150 214 160 216 186" stroke="#4d6fe6" stroke-width="2" fill="none" opacity=".6"/>
+  <!-- blazer -->
+  <path d="M124 184 C134 176 186 176 196 184 L204 303.1 L116 303.1 Z" fill="url(#blazer)"/>
+  <!-- shirt -->
+  <path d="M148 180 L172 180 L168 236 L160 244 L152 236 Z" fill="#a9c8ff"/>
+  <path d="M160 194 L156 228 L160 236 L164 228 Z" fill="#2f63e6"/>
+  <!-- lapels -->
+  <path d="M146 178 L160 198 L150 240 L134 196 Z" fill="#22328a"/>
+  <path d="M174 178 L160 198 L170 240 L186 196 Z" fill="#1c2a78"/>
+  <path d="M146 178 L160 198 L174 178" stroke="#7ea6ff" stroke-width="2" fill="none" opacity=".7"/>
+
+  <!-- cloak front panels -->
+  <path d="M124 180 C104 184 94 206 92 240 C88 307.8 80 362.4 70 413.9 C92 418.6 112 420.1 132 418.6 C150 371.8 154 323.4 158 290 C150 250 138 206 140 184 Z" fill="url(#cloak)"/>
+  <path d="M196 180 C214 184 226 206 228 240 C234 300 248 354.6 266 406.1 C246 415.4 216 418.6 190 418.6 C172 371.8 164 323.4 158 290 C168 250 184 206 180 184 Z" fill="url(#cloak)"/>
+  <!-- lining edge at the opening -->
+  <path d="M140 184 C138 206 150 250 158 290 C156 331.2 150 378 146 418.6" stroke="#3d72f5" stroke-width="3" fill="none" opacity=".75"/>
+  <path d="M180 184 C182 206 168 250 158 290" stroke="#3d72f5" stroke-width="3" fill="none" opacity=".55"/>
+  <!-- folds -->
+  <path d="M110 260 C104 315.6 100 362.4 94 413.9" stroke="#0a0e2c" stroke-width="5" fill="none" opacity=".45" stroke-linecap="round"/>
+  <path d="M214 262 C222 315.6 234 362.4 246 412.3" stroke="#0a0e2c" stroke-width="5" fill="none" opacity=".45" stroke-linecap="round"/>
+  <!-- clasp -->
+  <path d="M132 186 L188 186" stroke="#e7c36a" stroke-width="2" opacity=".8"/>
+  <circle cx="134" cy="186" r="4" fill="#f1cf75"/>
+  <circle cx="186" cy="186" r="4" fill="#f1cf75"/>
+
+  <!-- arms -->
+  <path d="M118 188 C102 200 96 230 100 252 C104 266 120 270 136 262 L142 250 C128 250 120 246 118 236 C118 220 124 204 128 194 Z" fill="#1f2d77"/>
+  <path d="M202 188 C218 200 226 228 222 250 C218 266 202 270 186 262 L180 250 C194 250 202 246 202 236 C202 220 196 204 192 194 Z" fill="#1b2870"/>
+  <path d="M118 188 C102 200 96 230 100 252" stroke="#3a5cd8" stroke-width="2" fill="none" opacity=".5"/>
+
+  <!-- the open book -->
+  <path d="M160 254 L106 242 L104 226 L160 238 L216 226 L214 242 Z" fill="#4a1f3c"/>
+  <path d="M160 250 C142 240 124 236 108 238 L107 224 C124 222 144 226 160 236 Z" fill="url(#page)"/>
+  <path d="M160 250 C178 240 196 236 212 238 L213 224 C196 222 176 226 160 236 Z" fill="url(#page)"/>
+  <path d="M116 230 C128 228 140 230 152 236 M116 234 C128 232 140 234 152 240 M168 236 C180 230 192 228 204 230 M168 240 C180 234 192 232 204 234" stroke="#c99a4a" stroke-width="1" fill="none" opacity=".55"/>
+  <!-- hands -->
+  <ellipse cx="132" cy="254" rx="11" ry="8" fill="#f8c99c"/>
+  <ellipse cx="188" cy="254" rx="11" ry="8" fill="#f8c99c"/>
+
+  <!-- neck -->
+  <path d="M152 156 L168 156 L168 180 C163 184 157 184 152 180 Z" fill="#e5b59c"/>
+
+  <!-- hair behind -->
+  <path d="M100 132 C92 86 122 58 160 58 C200 58 230 86 222 132 C220 152 214 166 204 176 C198 164 194 152 194 140 L126 140 C126 154 122 166 114 176 C104 164 100 150 100 132 Z" fill="url(#hair)"/>
+
+  <!-- face -->
+  <path d="M116 100 C114 128 122 150 144 160 C154 165 168 164 178 154 C192 140 198 120 196 100 Z" fill="url(#skin)"/>
+  <path d="M116 100 C114 128 122 150 144 160 C154 165 168 164 178 154 C192 140 198 120 196 100 Z" fill="url(#facelight)"/>
+  <ellipse cx="128" cy="140" rx="8" ry="4.5" fill="#ff8a8a" opacity=".35"/>
+  <ellipse cx="184" cy="140" rx="7" ry="4" fill="#ff8a8a" opacity=".3"/>
+  <!-- eyes, looking down at the book -->
+  <path d="M130 127 C134 123 142 123 146 127" stroke="#141433" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <path d="M168 127 C172 123 180 123 184 127" stroke="#141433" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <path d="M133 128 C136 131 141 131 144 128" stroke="#141433" stroke-width="1.6" fill="none" opacity=".6"/>
+  <path d="M171 128 C174 131 179 131 182 128" stroke="#141433" stroke-width="1.6" fill="none" opacity=".6"/>
+  <!-- mouth -->
+  <path d="M152 147 Q157 151 162 147" stroke="#a04a4a" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- glasses -->
+  <g stroke="#0b0b1c" stroke-width="4.5" fill="#dfe9ff" fill-opacity=".22" stroke-linejoin="round">
+    <rect x="122" y="114" width="31" height="22" rx="5"/>
+    <rect x="161" y="114" width="31" height="22" rx="5"/>
+  </g>
+  <path d="M153 122 L161 122" stroke="#0b0b1c" stroke-width="4"/>
+  <path d="M192 120 L204 117" stroke="#0b0b1c" stroke-width="3.5"/>
+  <path d="M127 132 L135 117 M131 133 L138 120" stroke="#fff6d8" stroke-width="2" opacity=".55"/>
+  <path d="M166 132 L174 117" stroke="#fff6d8" stroke-width="2" opacity=".55"/>
+
+  <!-- bangs and side locks -->
+  <path d="M106 114 C102 78 128 60 162 60 C196 60 216 82 214 114 C208 102 198 94 188 92 C190 102 184 110 178 114 C176 102 168 94 160 92 C158 102 150 110 140 112 C142 102 138 96 132 94 C126 102 118 110 106 114 Z" fill="url(#hair)"/>
+  <path d="M106 108 C100 132 104 154 114 170 C118 152 118 130 118 112 Z" fill="#141a46"/>
+  <path d="M212 106 C218 132 214 156 204 172 C200 152 200 128 200 110 Z" fill="#10153c"/>
+  <!-- shine -->
+  <path d="M134 74 C148 66 168 66 180 72" stroke="#5f72d8" stroke-width="3" fill="none" opacity=".55" stroke-linecap="round"/>
+  <path d="M150 84 L156 78 M152 74 L158 84" stroke="#9fb0ff" stroke-width="2" opacity=".5"/>
+
+  <!-- bun and its blue band -->
+  <circle cx="164" cy="44" r="26" fill="url(#hair)"/>
+  <path d="M150 34 C156 26 168 24 176 30" stroke="#4d5fc8" stroke-width="3" fill="none" opacity=".55" stroke-linecap="round"/>
+  <path d="M140 64 C150 72 180 72 190 62" stroke="#2f63e6" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M144 63 C154 68 176 68 186 60" stroke="#6f9bff" stroke-width="2" fill="none" opacity=".7" stroke-linecap="round"/>
+
+  <!-- moonlight on her right side -->
+  <path d="M220 110 C224 140 214 166 202 176" stroke="#b9b6ff" stroke-width="2" fill="none" opacity=".5"/>
+  
+  <path d="M230 250 C240 315.6 262 362.4 296 399.8" stroke="#9c9cff" stroke-width="2" fill="none" opacity=".35"/>
+</g>
+</svg>

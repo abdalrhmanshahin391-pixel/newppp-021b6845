@@ -1,9 +1,11 @@
 /* ===========================================================================
-   The library at night (Dec 2026, owner's request): an original painted night over a hill of
-   books for the top of /books, and the warm paper page under it. The art is a few still SVG
-   pictures in /media/library (stars, moon, hills, a tower of books with an observatory, a tree
-   with a lantern, loose pages); only opacity and transform move, so the browser composites them
-   and never repaints the picture. Nothing here draws on a canvas.
+   The library at night (Dec 2026, owner's request: a painted storybook night full of mystery and
+   magic, no cream anywhere). The top of /books is an original scene: a library castle on a hill
+   whose great hall has an open book for a roof, a pale moon in drifting cloud, a misty lake,
+   paper lanterns rising, books flying like birds, and Emith on a rock under an old tree, reading a
+   book whose letters float up. The pictures are still SVGs in /media/library, painted once; only
+   opacity and transform move, so the browser just composites them. Nothing draws on a canvas.
+   The page under it is the inside of the library at night: deep ink, gold and candlelight.
    =========================================================================== */
 @font-face {
   font-family: "Uzywa Story";
@@ -24,77 +26,32 @@
     U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/* ── The painted night behind the hero ── */
+/* ── The night behind the hero ── */
 .ln-night {
-  --ln-sky-top: #0d0f2e;
+  --ln-lake: clamp(64px, 7vw, 112px);
   position: absolute;
   inset: 0;
   overflow: hidden;
   pointer-events: none;
   background:
-    radial-gradient(70% 55% at 72% 100%, rgb(255 166 92 / 0.5), transparent 70%),
-    radial-gradient(55% 45% at 18% 96%, rgb(222 120 120 / 0.28), transparent 70%),
-    radial-gradient(45% 40% at 82% 18%, rgb(150 112 230 / 0.28), transparent 72%),
-    linear-gradient(
-      180deg,
-      var(--ln-sky-top) 0%,
-      #191a46 30%,
-      #2f2660 58%,
-      #57376e 80%,
-      #7c4a66 100%
-    );
+    radial-gradient(38% 30% at 16% 88%, rgb(255 170 90 / 0.3), transparent 70%),
+    radial-gradient(40% 34% at 84% 92%, rgb(255 186 110 / 0.22), transparent 70%),
+    radial-gradient(42% 40% at 86% 14%, rgb(170 150 255 / 0.3), transparent 72%),
+    radial-gradient(60% 46% at 50% 100%, rgb(140 70 150 / 0.5), transparent 75%),
+    linear-gradient(180deg, #06071a 0%, #0e0f2f 26%, #1b1a4a 52%, #33265f 76%, #4b2e66 100%);
 }
 .ln-night > * {
   position: absolute;
   display: block;
 }
-/* Soft painted cloud bands that drift a little. */
-.ln-cloud {
-  border-radius: 50%;
-  will-change: transform;
-  animation: ln-drift 46s ease-in-out infinite alternate;
-}
-.ln-cloud.is-a {
-  top: 24%;
-  left: -8%;
-  width: 62%;
-  height: 120px;
-  background: radial-gradient(closest-side, rgb(176 140 232 / 0.26), transparent);
-}
-.ln-cloud.is-b {
-  top: 46%;
-  right: -12%;
-  width: 70%;
-  height: 150px;
-  background: radial-gradient(closest-side, rgb(236 150 168 / 0.22), transparent);
-  animation-duration: 58s;
-  animation-direction: alternate-reverse;
-}
-.ln-cloud.is-c {
-  top: 8%;
-  left: 30%;
-  width: 46%;
-  height: 90px;
-  background: radial-gradient(closest-side, rgb(120 130 230 / 0.2), transparent);
-  animation-duration: 64s;
-}
-@keyframes ln-drift {
-  from {
-    transform: translateX(-3%);
-  }
-  to {
-    transform: translateX(4%);
-  }
-}
-/* Gold stars in three layers that breathe out of step. */
+/* Gold stars in three layers that breathe out of step, quieter behind the words. */
 .ln-stars {
-  inset: 0 0 18%;
+  inset: 0 0 30%;
   background-position: center top;
   background-repeat: repeat-x;
   background-size: 1600px auto;
-  /* Quieter behind the words in the middle. */
-  -webkit-mask-image: radial-gradient(34% 42% at 50% 42%, rgb(0 0 0 / 0.28), #000 100%);
-  mask-image: radial-gradient(34% 42% at 50% 42%, rgb(0 0 0 / 0.28), #000 100%);
+  -webkit-mask-image: radial-gradient(32% 40% at 50% 40%, rgb(0 0 0 / 0.25), #000 100%);
+  mask-image: radial-gradient(32% 40% at 50% 40%, rgb(0 0 0 / 0.25), #000 100%);
   will-change: opacity;
   animation: ln-twinkle 4.2s ease-in-out infinite alternate;
 }
@@ -116,47 +73,155 @@
     opacity: 1;
   }
   to {
-    opacity: 0.35;
+    opacity: 0.3;
   }
 }
+/* The moon, its halo, and the cloud that drifts across it. */
 .ln-moon {
-  top: clamp(20px, 6%, 64px);
-  left: max(1%, calc(50% - 660px));
-  width: clamp(110px, 13vw, 190px);
+  top: clamp(28px, 5vw, 64px);
+  right: max(3%, calc(50% - 630px));
+  width: clamp(104px, 12.5vw, 184px);
   height: auto;
+  filter: drop-shadow(0 0 28px rgb(214 204 255 / 0.55));
 }
-.ln-hills {
-  inset-inline: 0;
-  bottom: 18px;
-  width: 100%;
-  height: clamp(110px, 15vw, 220px);
-}
-.ln-tree {
-  bottom: clamp(30px, 3vw, 48px);
-  left: max(-2%, calc(50% - 700px));
-  width: auto;
-  height: clamp(170px, 23vw, 330px);
-}
-.ln-tower {
-  bottom: clamp(26px, 2.6vw, 40px);
-  right: max(1%, calc(50% - 650px));
-  width: auto;
-  height: clamp(210px, 30vw, 440px);
-}
-/* The lantern on the tree flickers like a flame. */
-.ln-flame {
-  bottom: clamp(30px, 3vw, 48px);
-  left: max(-2%, calc(50% - 700px));
-  height: clamp(170px, 23vw, 330px);
-  aspect-ratio: 340 / 420;
-  background: radial-gradient(
-    21% 17% at 78.2% 51.6%,
-    rgb(255 214 130 / 0.55),
-    rgb(255 170 80 / 0.16) 60%,
-    transparent
-  );
+.ln-halo {
+  top: calc(clamp(28px, 5vw, 64px) - clamp(60px, 7vw, 110px));
+  right: calc(max(3%, calc(50% - 630px)) - clamp(60px, 7vw, 110px));
+  width: calc(clamp(104px, 12.5vw, 184px) + 2 * clamp(60px, 7vw, 110px));
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(196 182 255 / 0.32), rgb(150 130 240 / 0.1) 55%, transparent);
   will-change: opacity;
-  animation: ln-flicker 2.8s ease-in-out infinite;
+  animation: ln-breathe 7s ease-in-out infinite alternate;
+}
+@keyframes ln-breathe {
+  from {
+    opacity: 0.7;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.ln-cloud {
+  border-radius: 50%;
+  will-change: transform;
+  animation: ln-drift 52s ease-in-out infinite alternate;
+}
+.ln-cloud.is-a {
+  top: clamp(70px, 9vw, 130px);
+  right: -6%;
+  width: 46%;
+  height: 54px;
+  background: radial-gradient(closest-side, rgb(120 104 200 / 0.55), transparent);
+}
+.ln-cloud.is-b {
+  top: 34%;
+  left: -10%;
+  width: 60%;
+  height: 120px;
+  background: radial-gradient(closest-side, rgb(150 110 210 / 0.22), transparent);
+  animation-duration: 64s;
+  animation-direction: alternate-reverse;
+}
+.ln-cloud.is-c {
+  top: 10%;
+  left: 24%;
+  width: 40%;
+  height: 80px;
+  background: radial-gradient(closest-side, rgb(100 110 220 / 0.16), transparent);
+  animation-duration: 70s;
+}
+@keyframes ln-drift {
+  from {
+    transform: translateX(-4%);
+  }
+  to {
+    transform: translateX(5%);
+  }
+}
+/* Far mountains, then the lake at the bottom with the castle upside down in it. */
+.ln-ridge {
+  inset-inline: 0;
+  bottom: calc(var(--ln-lake) - 4px);
+  width: 100%;
+  height: clamp(90px, 13vw, 190px);
+}
+.ln-lake {
+  inset-inline: 0;
+  bottom: 0;
+  height: var(--ln-lake);
+  overflow: hidden;
+  background: linear-gradient(180deg, rgb(40 32 86 / 0.6) 0%, #1a1644 30%, #0b0a22 100%);
+}
+.ln-mirror {
+  top: 0;
+  left: max(-70px, calc(50% - 780px));
+  width: auto;
+  height: clamp(300px, 42vw, 600px);
+  opacity: 0.3;
+  transform: scaleY(-1);
+  transform-origin: 50% 0;
+  translate: 0 calc(-100% + clamp(300px, 42vw, 600px) * 0.25);
+  -webkit-mask-image: linear-gradient(90deg, #000 60%, transparent 96%);
+  mask-image: linear-gradient(90deg, #000 60%, transparent 96%);
+}
+.ln-ripple {
+  inset: 0 -20%;
+  background: repeating-linear-gradient(
+    180deg,
+    transparent 0 7px,
+    rgb(190 175 255 / 0.12) 7px 8px,
+    transparent 8px 15px
+  );
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 20%, #000 80%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 20%, #000 80%, transparent);
+  will-change: transform;
+  animation: ln-ripple 9s ease-in-out infinite alternate;
+}
+@keyframes ln-ripple {
+  from {
+    transform: translateX(-3%);
+  }
+  to {
+    transform: translateX(3%);
+  }
+}
+/* The library castle on its hill. */
+.ln-castle {
+  left: max(-70px, calc(50% - 780px));
+  bottom: calc(var(--ln-lake) - clamp(300px, 42vw, 600px) * 0.18);
+  height: clamp(300px, 42vw, 600px);
+  aspect-ratio: 440 / 640;
+}
+.ln-castle img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -webkit-mask-image: linear-gradient(90deg, #000 72%, transparent 99%);
+  mask-image: linear-gradient(90deg, #000 72%, transparent 99%);
+}
+.ln-castle > i {
+  position: absolute;
+  border-radius: 50%;
+  will-change: opacity;
+}
+/* The lantern in the spire and the great hall's windows breathe like candlelight. */
+.ln-beacon {
+  left: 45.4%;
+  top: 33.4%;
+  width: 18%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  background: radial-gradient(closest-side, rgb(255 222 140 / 0.75), rgb(255 170 80 / 0.2) 55%, transparent);
+  animation: ln-flicker 3.2s ease-in-out infinite;
+}
+.ln-hall {
+  left: 30%;
+  top: 62%;
+  width: 40%;
+  height: 16%;
+  background: radial-gradient(closest-side, rgb(255 190 100 / 0.38), transparent);
+  animation: ln-flicker 4.4s ease-in-out infinite reverse;
 }
 @keyframes ln-flicker {
   0%,
@@ -173,106 +238,327 @@
     opacity: 0.95;
   }
 }
-/* Loose pages fly up from the tower, like birds. */
-.ln-page {
-  right: max(8%, calc(50% - 560px));
-  bottom: clamp(200px, 26vw, 400px);
-  width: 30px;
+/* Paper lanterns rise slowly over the lake. */
+.ln-skylamp {
+  bottom: calc(var(--ln-lake) + 20px);
+  width: 20px;
   opacity: 0;
+  filter: drop-shadow(0 0 10px rgb(255 170 80 / 0.8));
   will-change: transform, opacity;
-  animation: ln-fly 16s linear infinite;
+  animation: ln-rise 26s linear infinite;
 }
-.ln-page img {
+.ln-skylamp img {
   display: block;
   width: 100%;
   height: auto;
 }
-.ln-page.is-2 {
-  width: 22px;
-  animation-duration: 19s;
-  animation-delay: -6s;
+.ln-skylamp.is-1 {
+  left: 30%;
 }
-.ln-page.is-3 {
-  width: 18px;
-  animation-duration: 23s;
-  animation-delay: -13s;
+.ln-skylamp.is-2 {
+  left: 46%;
+  width: 14px;
+  animation-duration: 32s;
+  animation-delay: -11s;
 }
-@keyframes ln-fly {
+.ln-skylamp.is-3 {
+  left: 62%;
+  width: 17px;
+  animation-duration: 29s;
+  animation-delay: -20s;
+}
+.ln-skylamp.is-4 {
+  left: 22%;
+  width: 12px;
+  animation-duration: 36s;
+  animation-delay: -5s;
+}
+@keyframes ln-rise {
   0% {
     opacity: 0;
-    transform: translate(0, 0) rotate(-8deg);
+    transform: translate(0, 0);
   }
-  10% {
-    opacity: 0.9;
+  8% {
+    opacity: 0.95;
   }
   50% {
-    transform: translate(-90px, -90px) rotate(10deg);
+    transform: translate(18px, -38vh) rotate(4deg);
   }
-  85% {
+  80% {
     opacity: 0.7;
   }
   100% {
     opacity: 0;
-    transform: translate(-200px, -150px) rotate(-6deg);
+    transform: translate(-10px, -70vh) rotate(-3deg);
   }
 }
-@keyframes ln-fly-short {
+/* Books fly out from the castle like birds, their pages flapping. They keep
+   to the low band of sky under the hero text, so they never cross a word. */
+.ln-book {
+  left: max(10%, calc(50% - 520px));
+  bottom: clamp(130px, 16vw, 240px);
+  width: 46px;
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: ln-fly 18s linear infinite;
+}
+.ln-wings {
+  display: block;
+  will-change: transform;
+  animation: ln-flap 0.9s ease-in-out infinite alternate;
+}
+.ln-wings img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ln-book.is-2 {
+  bottom: clamp(100px, 12vw, 180px);
+  width: 36px;
+  animation-duration: 22s;
+  animation-delay: -8s;
+}
+.ln-book.is-2 .ln-wings {
+  animation-duration: 0.75s;
+}
+.ln-book.is-3 {
+  bottom: clamp(150px, 18vw, 250px);
+  width: 30px;
+  animation-duration: 25s;
+  animation-delay: -15s;
+}
+.ln-book.is-3 .ln-wings {
+  animation-duration: 1.1s;
+}
+@keyframes ln-flap {
+  from {
+    transform: scaleY(1);
+  }
+  to {
+    transform: scaleY(0.62);
+  }
+}
+@keyframes ln-fly {
   0% {
     opacity: 0;
-    transform: translate(0, 0) rotate(-8deg);
+    transform: translate(0, 0) rotate(-6deg);
   }
-  15% {
-    opacity: 0.85;
+  8% {
+    opacity: 0.9;
+  }
+  45% {
+    transform: translate(18vw, -36px) rotate(6deg);
   }
   85% {
-    opacity: 0.6;
+    opacity: 0.75;
   }
   100% {
     opacity: 0;
-    transform: translate(-70px, -36px) rotate(8deg);
+    transform: translate(40vw, -12px) rotate(-4deg);
   }
+}
+/* A band of mist over the water. */
+.ln-mist {
+  inset-inline: -10%;
+  bottom: calc(var(--ln-lake) - 30px);
+  height: 90px;
+  background: radial-gradient(50% 50% at 50% 50%, rgb(170 150 240 / 0.22), transparent 70%);
+  will-change: transform;
+  animation: ln-drift 40s ease-in-out infinite alternate-reverse;
+}
+/* Emith on her rock under the old tree. */
+.ln-perch {
+  right: max(-40px, calc(50% - 750px));
+  bottom: 0;
+  width: clamp(240px, 30vw, 430px);
+  aspect-ratio: 1;
+}
+.ln-perch > * {
+  position: absolute;
+  display: block;
+}
+.ln-ledge {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.ln-emith {
+  left: 37%;
+  bottom: 28.2%;
+  width: 42%;
+  height: auto;
+}
+/* The lantern on the branch, and the light of the book on her face. */
+.ln-lamp {
+  left: 31%;
+  top: 36.4%;
+  width: 30%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(255 214 130 / 0.7), rgb(255 160 70 / 0.2) 55%, transparent);
+  will-change: opacity;
+  animation: ln-flicker 2.8s ease-in-out infinite;
+}
+.ln-read-glow {
+  left: 58%;
+  top: 42%;
+  width: 44%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(255 226 150 / 0.55), rgb(140 220 255 / 0.12) 55%, transparent);
+  will-change: opacity;
+  animation: ln-breathe 3.6s ease-in-out infinite alternate;
+}
+/* Letters of the site's languages float up out of her book and fade. */
+.ln-letters {
+  left: 56%;
+  top: 40%;
+  width: 0;
+  height: 0;
+}
+.ln-letters b {
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #ffe6a6;
+  font-family: "Uzyra Arabic", "Uzywa Story", Georgia, serif;
+  font-size: clamp(13px, 1.4vw, 20px);
+  font-weight: 500;
+  line-height: 1;
+  text-shadow:
+    0 0 8px rgb(255 210 120 / 0.9),
+    0 0 18px rgb(140 220 255 / 0.6);
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: ln-letter 7s ease-out infinite;
+}
+.ln-letters .is-2 {
+  animation-delay: -1.2s;
+  --x: -26px;
+}
+.ln-letters .is-3 {
+  animation-delay: -2.4s;
+  --x: 18px;
+  color: #b9ecff;
+}
+.ln-letters .is-4 {
+  animation-delay: -3.6s;
+  --x: -10px;
+}
+.ln-letters .is-5 {
+  animation-delay: -4.8s;
+  --x: 30px;
+  color: #b9ecff;
+}
+.ln-letters .is-6 {
+  animation-delay: -6s;
+  --x: -34px;
+}
+@keyframes ln-letter {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0) scale(0.6);
+  }
+  15% {
+    opacity: 1;
+  }
+  35% {
+    transform: translate(calc(-50% - 56px + var(--x, 12px) * 0.4), -22px) scale(1);
+  }
+  70% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% - 92px + var(--x, 12px)), -130px) scale(1.1) rotate(-8deg);
+  }
+}
+/* Fireflies and dust of light drifting up. */
+.ln-motes {
+  inset: 30% 0 0;
+  background-image:
+    radial-gradient(2px 2px at 12% 70%, rgb(255 220 140 / 0.9), transparent),
+    radial-gradient(1.5px 1.5px at 28% 40%, rgb(190 230 255 / 0.8), transparent),
+    radial-gradient(2px 2px at 41% 82%, rgb(255 220 140 / 0.8), transparent),
+    radial-gradient(1.5px 1.5px at 58% 55%, rgb(255 220 140 / 0.8), transparent),
+    radial-gradient(2px 2px at 73% 76%, rgb(190 230 255 / 0.85), transparent),
+    radial-gradient(1.5px 1.5px at 86% 46%, rgb(255 220 140 / 0.8), transparent),
+    radial-gradient(2px 2px at 94% 88%, rgb(255 220 140 / 0.8), transparent);
+  will-change: transform, opacity;
+  animation: ln-motes 14s ease-in-out infinite alternate;
+}
+@keyframes ln-motes {
+  from {
+    transform: translateY(0);
+    opacity: 0.9;
+  }
+  to {
+    transform: translateY(-40px);
+    opacity: 0.4;
+  }
+}
+.ln-reeds {
+  inset-inline: 0;
+  bottom: 0;
+  width: 100%;
+  height: clamp(40px, 5vw, 80px);
 }
 /* A fine grain, so the sky reads as paint and not as a flat gradient. */
 .ln-grain {
   inset: 0;
-  opacity: 0.09;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .8 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.08;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .8 0 0 0 0 .8 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
 }
-/* The paper edge where the night meets the page. */
-.ln-deckle {
+/* The night melts into the dark page below. */
+.ln-fade {
   inset-inline: 0;
-  bottom: -1px;
-  width: 100%;
-  height: 26px;
+  bottom: 0;
+  height: 28px;
+  background: linear-gradient(transparent, var(--ln-page, #090a1d));
 }
 
 /* ── The hero's words on the night ── */
 .ph-hero.ph-hero--night {
-  --ph-ink: #fbf3e2;
-  --ph-muted: rgb(236 228 250 / 0.82);
-  background: #0d0f2e;
-  padding-bottom: clamp(190px, 25vw, 330px);
+  --ph-ink: #f3efff;
+  --ph-muted: rgb(222 216 248 / 0.84);
+  background: #06071a;
+  padding-bottom: clamp(230px, 25vw, 360px);
 }
 .ph-hero--night .ph-title {
   font-family: "Uzyra Arabic", "Uzywa Story", Georgia, serif !important;
   font-weight: 500 !important;
   letter-spacing: -0.015em;
-  text-shadow: 0 2px 24px rgb(10 8 40 / 0.6);
+  filter: drop-shadow(0 2px 18px rgb(6 4 30 / 0.7));
+}
+/* Gilded words, like the title on an old cover. */
+.ph-hero--night .ph-word {
+  color: #f6dd9c;
+  background: linear-gradient(180deg, #fff4cf 10%, #f1cd78 55%, #c99540 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding-bottom: 0.08em;
+}
+.ph-hero--night .ph-caret {
+  background: #f1cd78;
 }
 .ph-hero--night .ph-lead {
-  text-shadow: 0 1px 14px rgb(10 8 40 / 0.7);
+  text-shadow: 0 1px 14px rgb(6 4 30 / 0.8);
 }
 .ph-hero--night .ph-kicker {
-  color: #f3d58c;
-  letter-spacing: 0.01em;
+  color: #c9c0ff;
+  letter-spacing: 0.04em;
 }
 .ln-epigraph {
   margin: 14px auto 0;
-  color: #f3d58c;
+  color: #b9ecff;
   font-family: "Uzyra Arabic", "Uzywa Story", Georgia, serif;
   font-size: 17px;
   font-style: italic;
   line-height: 1.5;
+  text-shadow: 0 0 14px rgb(120 200 255 / 0.35);
 }
 [dir="rtl"] .ln-epigraph {
   font-style: normal;
@@ -282,141 +568,318 @@
   content: "✦";
   display: inline-block;
   margin-inline: 10px;
+  color: #f1cd78;
   font-size: 11px;
   font-style: normal;
   vertical-align: 0.15em;
-  opacity: 0.8;
+  opacity: 0.85;
 }
 
+/* Phones: the scene sits under the search, small and quiet. */
 @media (max-width: 760px) {
+  .ln-night {
+    --ln-lake: 58px;
+  }
   .ph-hero.ph-hero--night {
-    padding-bottom: 232px;
+    padding-bottom: 250px;
   }
   .ln-moon {
-    top: 10px;
-    left: -18px;
-    width: 104px;
+    top: 12px;
+    right: 10px;
+    width: 76px;
   }
-  .ln-tower {
-    right: -18px;
-    height: 196px;
+  .ln-halo {
+    top: -38px;
+    right: -40px;
+    width: 156px;
   }
-  .ln-tree,
-  .ln-flame {
-    left: -56px;
-    height: 170px;
+  .ln-castle,
+  .ln-mirror {
+    left: -46px;
+    height: 270px;
   }
-  /* One small page, low and short, so it never crosses the search or the counts. */
-  .ln-page {
-    right: 116px;
-    bottom: 132px;
-    animation-name: ln-fly-short;
+  .ln-castle {
+    bottom: calc(var(--ln-lake) - 48px);
   }
-  .ln-page.is-2,
-  .ln-page.is-3 {
+  .ln-mirror {
+    translate: 0 calc(-100% + 68px);
+  }
+  .ln-ridge {
+    height: 64px;
+  }
+  .ln-perch {
+    right: -26px;
+    width: 216px;
+  }
+  .ln-book.is-3,
+  .ln-skylamp.is-3,
+  .ln-skylamp.is-4,
+  .ln-letters .is-5,
+  .ln-letters .is-6 {
     display: none;
   }
-  .ln-hills {
-    height: 120px;
+  .ln-book,
+  .ln-book.is-2 {
+    bottom: 196px;
+    left: 30%;
+    animation-name: ln-fly-short;
+  }
+  .ln-book.is-2 {
+    bottom: 160px;
+  }
+  .ln-skylamp {
+    bottom: 120px;
+    animation-name: ln-rise-short;
+  }
+  .ln-reeds {
+    height: 34px;
   }
   .ln-epigraph {
     font-size: 15.5px;
   }
 }
-@media (prefers-reduced-motion: reduce) {
-  .ln-cloud,
-  .ln-stars,
-  .ln-flame {
-    animation: none;
+@keyframes ln-fly-short {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(-6deg);
   }
-  .ln-page {
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.6;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(110px, -40px) rotate(6deg);
+  }
+}
+@keyframes ln-rise-short {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0);
+  }
+  15% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(10px, -110px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ln-night *,
+  .ln-night *::before {
+    animation: none !important;
+  }
+  .ln-book,
+  .ln-skylamp,
+  .ln-letters {
     display: none;
   }
 }
 
-/* ── The page under the night: warm paper, ink in deep indigo ── */
+/* ── The page under the night: the library's hall by candlelight, deep ink and old gold ── */
 .lb.lb-night {
-  --lb-ink: #1f1b33;
-  --lb-muted: #6a6079;
-  --lb-line: #e3d6bb;
-  --lb-soft: #efe4cd;
-  --lb-paper: #f6efe0;
-  --lb-paper-lift: #fffaf0;
-  --lb-gold: #8a6420;
+  --lb-ink: #ece8ff;
+  --lb-muted: #aaa3cf;
+  --lb-line: rgb(196 186 255 / 0.17);
+  --lb-soft: rgb(196 186 255 / 0.08);
+  --lb-panel: #14143a;
+  --lb-panel-hi: #1c1c4a;
+  --lb-page: #090a1d;
+  --lb-gold: #e8c46e;
+  --lb-gold-hi: #f6dc9c;
   --lb-story: "Uzyra Arabic", "Uzywa Story", Georgia, serif;
-  background-color: var(--lb-paper);
+  --ln-page: #090a1d;
+  --pp-ink: #ece8ff;
+  --pp-muted: #aaa3cf;
+  --pp-line: rgb(196 186 255 / 0.17);
+  --pp-grey: #14143a;
+  --pp-accent: #e8c46e;
+  --pp-accent-hover: #f6dc9c;
+  --pp-accent-text: #f6dc9c;
+  --pp-accent-soft: rgb(232 196 110 / 0.25);
+  background-color: var(--lb-page);
   background-image:
-    radial-gradient(80% 50% at 50% 0%, rgb(255 236 200 / 0.55), transparent 70%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+    radial-gradient(70% 40% at 50% 0%, rgb(90 60 150 / 0.35), transparent 70%),
+    radial-gradient(40% 30% at 8% 40%, rgb(255 170 90 / 0.06), transparent 70%),
+    radial-gradient(40% 30% at 92% 70%, rgb(140 200 255 / 0.05), transparent 70%),
+    url("/media/library/stars-c.svg");
+  background-repeat: no-repeat, no-repeat, no-repeat, repeat;
+  background-size:
+    auto,
+    auto,
+    auto,
+    1600px auto;
+  color: var(--lb-ink);
+  color-scheme: dark;
+}
+.lb.lb-night .bk-page {
   color: var(--lb-ink);
 }
+
+/* The search on the night: a pane of dark glass with a gold key. */
+.lb.lb-night .ph-hero--night .bk-search {
+  color: var(--lb-ink);
+  border-color: rgb(206 196 255 / 0.3);
+  background: rgb(14 13 42 / 0.84);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.06),
+    0 0 0 6px rgb(160 140 255 / 0.06),
+    0 26px 60px -24px rgb(0 0 0 / 0.9);
+}
+.lb.lb-night .ph-hero--night .bk-search:focus-within {
+  border-color: var(--lb-gold);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.06),
+    0 0 0 6px rgb(232 196 110 / 0.14),
+    0 0 40px rgb(232 196 110 / 0.18);
+}
+.lb.lb-night .bk-field input {
+  color: var(--lb-ink);
+}
+.lb.lb-night .bk-field input::placeholder {
+  color: rgb(206 198 240 / 0.6);
+}
+.lb.lb-night .bk-kbd {
+  border-color: rgb(206 196 255 / 0.28);
+  background: transparent;
+  color: var(--lb-muted);
+}
+.lb.lb-night .bk-clear:hover {
+  background: var(--lb-soft);
+}
+.lb.lb-night .bk-filter {
+  border-color: rgb(206 196 255 / 0.3);
+  background: transparent;
+  color: var(--lb-ink);
+}
+.lb.lb-night .bk-filter:hover {
+  border-color: rgb(206 196 255 / 0.55);
+}
+.lb.lb-night .bk-filter[aria-expanded="true"],
+.lb.lb-night .bk-go {
+  border-color: var(--lb-gold);
+  background: linear-gradient(180deg, #f6dc9c, #e0b65c);
+  color: #1a1530;
+}
+.lb.lb-night .bk-go:hover {
+  background: linear-gradient(180deg, #fbe7b4, #e8c46e);
+}
+.lb.lb-night .bk-badge {
+  background: var(--lb-gold);
+  color: #1a1530;
+}
+.lb.lb-night .bk-filter[aria-expanded="true"] .bk-badge {
+  background: #1a1530;
+  color: var(--lb-gold-hi);
+}
 .lb.lb-night .ph-hero--night .lb-stats {
-  color: rgb(236 228 250 / 0.8);
+  color: rgb(226 220 252 / 0.8);
 }
 .lb.lb-night .ph-hero--night .lb-stats b {
-  color: #f6dc9c;
+  color: var(--lb-gold-hi);
 }
 .lb.lb-night .ph-hero--night .lb-stats > span + span::before {
   background: rgb(246 220 156 / 0.6);
-}
-.lb.lb-night .ph-hero--night .bk-search {
-  color: var(--lb-ink);
-  border-color: transparent;
-  box-shadow:
-    0 1px 2px rgb(10 8 40 / 0.2),
-    0 26px 60px -24px rgb(6 4 30 / 0.85);
-}
-.lb.lb-night .ph-hero--night .bk-search:focus-within {
-  border-color: #f3d58c;
 }
 .lb.lb-night .ph-extra .ln-epigraph {
   margin: -14px auto 24px;
   text-align: center;
 }
 
-/* Category pills over paper */
+/* Ways in: pills of dark glass that stay under the top bar, the chosen one in gold. */
 .lb.lb-night .bk-cats {
-  background: rgb(246 239 224 / 0.88);
+  background: rgb(9 10 29 / 0.82);
 }
 .lb.lb-night .bk-cat,
 .lb.lb-night .bk-opt,
 .lb.lb-night .bk-btn,
 .lb.lb-night .bk-shelf-all,
-.lb.lb-night .bk-empty,
 .lb.lb-night .bk-sort select {
-  background-color: var(--lb-paper-lift);
+  border-color: var(--lb-line);
+  background-color: var(--lb-panel);
+  color: var(--lb-ink);
 }
 .lb.lb-night .bk-cat:hover,
+.lb.lb-night .bk-opt:hover,
 .lb.lb-night .bk-btn:hover,
 .lb.lb-night .bk-shelf-all:hover {
-  background-color: #fff;
-  border-color: #cdbb96;
+  border-color: rgb(206 196 255 / 0.4);
+  background-color: var(--lb-panel-hi);
 }
 .lb.lb-night .bk-cat[aria-pressed="true"],
 .lb.lb-night .bk-opt[aria-pressed="true"],
-.lb.lb-night .bk-btn.is-primary {
-  border-color: var(--lb-ink);
-  background-color: var(--lb-ink);
-  color: #fbf3e2;
+.lb.lb-night .bk-btn.is-primary,
+.lb.lb-night .bk-active-chip {
+  border-color: var(--lb-gold);
+  background: linear-gradient(180deg, #f6dc9c, #e0b65c);
+  color: #1a1530;
+}
+.lb.lb-night .bk-cat[aria-pressed="true"] .bk-cat-n,
+.lb.lb-night .bk-opt[aria-pressed="true"] .bk-opt-n {
+  color: rgb(26 21 48 / 0.7);
 }
 .lb.lb-night .bk-btn.is-primary:hover {
-  background-color: #2c2647;
+  background: linear-gradient(180deg, #fbe7b4, #e8c46e);
+}
+.lb.lb-night .bk-active-chip button:hover {
+  background: rgb(26 21 48 / 0.14);
+}
+.lb.lb-night .bk-cat-dot {
+  box-shadow: 0 0 8px var(--c);
+}
+.lb.lb-night .bk-panel,
+.lb.lb-night .bk-empty,
+.lb.lb-night .bk-preview {
+  border-color: var(--lb-line);
+  background: var(--lb-panel);
+  color: var(--lb-ink);
+}
+.lb.lb-night .bk-empty-text,
+.lb.lb-night .bk-lang-note,
+.lb.lb-night .bk-file-note,
+.lb.lb-night .bk-feature-by,
+.lb.lb-night .bk-sheet-by,
+.lb.lb-night .bk-sheet-text {
+  color: var(--lb-muted);
+}
+.lb.lb-night .bk-skel {
+  background: var(--lb-panel);
+}
+.lb.lb-night .bk-skel::after {
+  background: linear-gradient(90deg, transparent 25%, var(--lb-panel-hi) 50%, transparent 75%);
+}
+.lb.lb-night .lb-arrow {
+  border-color: var(--lb-line);
+  background: rgb(20 20 58 / 0.92);
+  color: var(--lb-ink);
+  box-shadow: 0 10px 24px -12px rgb(0 0 0 / 0.8);
 }
 
-/* Shelves: a storybook heading and a wooden board the books stand on */
+/* Shelves: a gilded storybook heading, and a dark carved board lit by candles. */
 .lb.lb-night .bk-page .bk-shelf-title,
-.lb.lb-night .bk-page .bk-results .bk-shelf-title {
+.lb.lb-night .bk-page .bk-results .bk-shelf-title,
+.lb.lb-night .bk-results-title {
+  color: var(--lb-gold-hi);
   font-family: var(--lb-story) !important;
   font-weight: 500 !important;
   letter-spacing: -0.01em;
 }
 .lb.lb-night .bk-shelf-icon {
-  background: #24204a;
-  color: #f6dc9c;
+  border: 1px solid rgb(232 196 110 / 0.35);
+  background: #1a1640;
+  color: var(--lb-gold-hi);
+  box-shadow: 0 0 16px rgb(232 196 110 / 0.18);
 }
 .lb.lb-night .bk-shelf-count {
   background: var(--lb-soft);
   color: var(--lb-muted);
+}
+.lb.lb-night .bk-row {
+  position: relative;
+  z-index: 1;
 }
 .lb.lb-night .bk-page .bk-board {
   position: relative;
@@ -425,10 +888,11 @@
   margin-top: -24px;
   border: 0;
   border-radius: 3px;
-  background: linear-gradient(180deg, #c99a68 0, #a9764a 3px, #8b5b36 62%, #6c4327 100%);
+  background: linear-gradient(180deg, #6a4430 0, #4a2c1c 3px, #2e1a10 62%, #1b0e08 100%);
   box-shadow:
-    inset 0 1px 0 rgb(255 228 186 / 0.65),
-    0 12px 16px -10px rgb(70 40 16 / 0.55);
+    inset 0 1px 0 rgb(246 210 150 / 0.45),
+    0 -26px 44px -26px rgb(255 176 90 / 0.4),
+    0 14px 20px -10px rgb(0 0 0 / 0.8);
 }
 .lb.lb-night .bk-page .bk-board::after {
   content: "";
@@ -438,22 +902,43 @@
   background: repeating-linear-gradient(
     90deg,
     transparent 0 46px,
-    rgb(60 34 14 / 0.12) 46px 48px,
+    rgb(0 0 0 / 0.2) 46px 48px,
     transparent 48px 120px
   );
-}
-.lb.lb-night .bk-row {
-  position: relative;
-  z-index: 1;
 }
 .lb.lb-night .bk-item-title {
   color: var(--lb-ink);
 }
+.lb.lb-night .bk-item-author {
+  color: var(--lb-muted);
+}
 .lb.lb-night .bk-item:focus-visible {
-  outline-color: var(--lb-ink);
+  outline-color: var(--lb-gold);
+}
+.lb.lb-night .bk-cover {
+  box-shadow:
+    0 1px 1px rgb(0 0 0 / 0.4),
+    0 26px 34px -16px rgb(0 0 0 / 0.9);
+}
+.lb.lb-night .bk-ground {
+  background: radial-gradient(closest-side, rgb(0 0 0 / 0.5), transparent);
+}
+.lb.lb-night .bk-level {
+  background: #f3d58c;
+  color: #1a1530;
+}
+.lb.lb-night .bk-progress {
+  background: var(--lb-line);
 }
 .lb.lb-night .bk-progress i {
   background: var(--lb-gold);
+}
+.lb.lb-night .bk-item-rating {
+  color: var(--lb-gold-hi);
+}
+.lb.lb-night .bk-reset,
+.lb.lb-night .bk-lang-switch {
+  color: var(--lb-gold-hi);
 }
 
 /* ── The book of the week: a small painting with a lantern behind the book ── */
@@ -553,23 +1038,108 @@
   outline-color: #f3d58c;
 }
 
-/* ── The book's window: a page of warm paper ── */
+/* ── The book's window: a dark page with gold, like the inside of an old cover ── */
 .lb.lb-night .bk-sheet,
 .lb.lb-night [dir="rtl"].bk-sheet,
 [dir="rtl"] .lb.lb-night .bk-sheet {
-  border-color: var(--lb-line);
-  background: var(--lb-paper-lift);
+  border: 1px solid rgb(232 196 110 / 0.28);
+  background:
+    radial-gradient(80% 50% at 50% 0%, rgb(120 90 200 / 0.28), transparent 70%),
+    #111133;
+  color: var(--lb-ink);
+  box-shadow: 0 40px 100px -30px rgb(0 0 0 / 0.9);
 }
 .lb.lb-night .bk-sheet-title {
+  color: var(--lb-gold-hi);
   font-family: var(--lb-story) !important;
   font-weight: 500 !important;
 }
+.lb.lb-night .bk-sheet-book::before {
+  background: radial-gradient(closest-side, rgb(255 190 110 / 0.28), transparent);
+}
+.lb.lb-night .bk-sheet .bk-chip,
+.lb.lb-night .bk-sheet .bk-tag {
+  border: 1px solid var(--lb-line);
+  background: var(--lb-soft);
+  color: var(--lb-ink);
+}
+.lb.lb-night .bk-sheet .bk-chip.is-level {
+  border-color: #f3d58c;
+  background: #f3d58c;
+  color: #1a1530;
+}
+.lb.lb-night .bk-rating b {
+  color: var(--lb-ink);
+}
+.lb.lb-night .bk-rate {
+  border-top-color: var(--lb-line);
+}
 .lb.lb-night .bk-sheet-x {
-  background: var(--lb-paper-lift);
+  border-color: var(--lb-line);
+  background: var(--lb-panel);
+  color: var(--lb-ink);
 }
 .lb.lb-night .bk-sheet-x:hover {
-  background: var(--lb-soft);
+  background: var(--lb-panel-hi);
 }
 .lb.lb-night .bk-sheet-back {
-  background: rgb(18 16 46 / 0.45);
+  background: rgb(4 4 16 / 0.62);
+}
+.lb.lb-night .bk-file-admin,
+.lb.lb-night .bk-file-bar {
+  border-color: var(--lb-line);
+  background: var(--lb-panel);
+}
+
+/* ── Your own books, on the same dark shelves ── */
+.lb.lb-night .my-add-box {
+  border-color: rgb(206 196 255 / 0.3);
+  background: rgb(20 20 58 / 0.6);
+  color: var(--lb-ink);
+}
+.lb.lb-night .my-add.is-sending .my-add-box,
+.lb.lb-night .my-progress,
+.lb.lb-night .my-bin {
+  background: var(--lb-panel-hi);
+  color: var(--lb-ink);
+}
+@media (hover: hover) and (pointer: fine) {
+  .lb.lb-night .my-add:hover .my-add-box {
+    border-color: var(--lb-gold);
+    background: rgb(28 28 74 / 0.8);
+  }
+}
+.lb.lb-night .my-progress-track,
+.lb.lb-night .my-read-track {
+  background: var(--lb-line);
+}
+.lb.lb-night .my-read-fill,
+.lb.lb-night .my-progress-fill {
+  background: var(--lb-gold);
+}
+.lb.lb-night .my-unfinished {
+  background: rgb(20 20 58 / 0.85);
+  color: var(--lb-ink);
+}
+.lb.lb-night .my-confirm {
+  border: 1px solid var(--lb-line);
+  background: #111133;
+  color: var(--lb-ink);
+}
+.lb.lb-night .my-message,
+.lb.lb-night .my-private {
+  color: var(--lb-muted);
+}
+.lb.lb-night .my-danger {
+  border-color: #ff8a80;
+  background: transparent;
+  color: #ffb4ab;
+}
+.lb.lb-night .my-danger:hover {
+  background: rgb(255 138 128 / 0.12);
+}
+.lb.lb-night .my-danger.is-solid {
+  border-color: #d9443a;
+  background: #d9443a;
+  color: #fff;
 }

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 260" preserveAspectRatio="none">
+<defs>
+  <linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2f73"/><stop offset="1" stop-color="#231c4e"/></linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241d50"/><stop offset="1" stop-color="#120f30"/></linearGradient>
+  <filter id="paint" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="4" result="w"/>
+    <feDisplacementMap in="SourceGraphic" in2="w" scale="5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="5" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 .02  0 0 0 0 .01  0 0 0 0 .08  0 0 0 .3 0" result="na"/>
+    <feComposite in="na" in2="d" operator="in" result="grain"/>
+    <feMerge><feMergeNode in="d"/><feMergeNode in="grain"/></feMerge>
+  </filter>
+</defs>
+<g filter="url(#paint)">
+<path d="M0 150 L70 118 L120 132 L190 84 L250 120 L330 96 L400 128 L470 74 L540 110 L610 92 L690 126 L760 104 L840 130 L920 88 L990 118 L1070 70 L1140 108 L1210 90 L1290 124 L1360 96 L1440 120 L1520 86 L1600 112 V260 H0 Z" fill="url(#a)"/>
+<path d="M0 196 L90 170 L160 184 L240 158 L330 182 L420 164 L520 190 L610 172 L700 194 L800 176 L900 196 L1000 170 L1100 188 L1200 166 L1300 186 L1400 170 L1500 190 L1600 172 V260 H0 Z" fill="url(#b)"/>
+</g>
+</svg>

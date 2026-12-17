@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+<defs>
+  <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d2666"/><stop offset=".35" stop-color="#18143f"/><stop offset="1" stop-color="#07061a"/></linearGradient>
+  <linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0c0a24"/><stop offset="1" stop-color="#211c52"/></linearGradient>
+  <radialGradient id="warm" cx="130" cy="160" r="170" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffbf66" stop-opacity=".35"/><stop offset="1" stop-color="#ffbf66" stop-opacity="0"/></radialGradient>
+  <filter id="paint" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="13" result="w"/>
+    <feDisplacementMap in="SourceGraphic" in2="w" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="5" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 .02  0 0 0 0 .01  0 0 0 0 .08  0 0 0 .3 0" result="na"/>
+    <feComposite in="na" in2="d" operator="in" result="grain"/>
+    <feMerge><feMergeNode in="d"/><feMergeNode in="grain"/></feMerge>
+  </filter>
+</defs>
+<g filter="url(#paint)">
+  <!-- the old tree: trunk from the back of the rock, a long branch reaching left -->
+  <g fill="none" stroke="url(#t)" stroke-linecap="round">
+    <path d="M372 420 C378 340 346 270 356 200 C364 140 384 96 360 56 C346 34 318 28 292 36" stroke-width="26"/>
+    <path d="M300 36 C250 40 196 42 150 54 C126 60 110 70 96 86" stroke-width="11"/>
+    <path d="M222 42 C206 26 190 18 170 16" stroke-width="5"/>
+    <path d="M340 52 C350 30 352 16 344 4" stroke-width="7"/>
+    <path d="M360 230 C386 212 400 190 404 166" stroke-width="7"/>
+    <path d="M112 76 C102 64 88 60 72 62" stroke-width="4"/>
+  </g>
+  <g fill="#1c1747">
+    <ellipse cx="170" cy="14" rx="16" ry="7" transform="rotate(-12 170 14)"/>
+    <ellipse cx="72" cy="62" rx="15" ry="6" transform="rotate(10 72 62)"/>
+    <ellipse cx="344" cy="6" rx="14" ry="7" transform="rotate(-40 344 6)"/>
+    <ellipse cx="404" cy="162" rx="12" ry="6" transform="rotate(-60 404 162)"/>
+    <ellipse cx="96" cy="92" rx="10" ry="5" transform="rotate(40 96 92)"/>
+  </g>
+  <path d="M292 36 C318 28 346 34 360 56 C384 96 364 140 356 200" stroke="#a79cff" stroke-width="2" fill="none" opacity=".35"/>
+  <!-- the chain and the lantern -->
+  <path d="M130 62 V124" stroke="#0d0b26" stroke-width="2"/>
+  <path d="M118 128 L142 128 L148 136 L112 136 Z" fill="#0f0d2b"/>
+  <path d="M114 136 H146 V170 H114 Z" fill="#ffd27a"/>
+  <path d="M114 136 H146 V170 H114 Z M130 136 V170 M114 153 H146" stroke="#0f0d2b" stroke-width="2.6" fill="none"/>
+  <path d="M112 170 H148 L140 178 H120 Z" fill="#0f0d2b"/>
+  <!-- the rock -->
+  <path d="M0 420 C20 380 46 350 80 322 C104 304 130 300 160 298 L340 294 C370 296 394 310 410 330 L420 340 V420 Z" fill="url(#r)"/>
+  <path d="M160 298 C220 292 290 290 340 294 C370 296 394 310 410 330" stroke="#b7adff" stroke-width="1.8" fill="none" opacity=".4"/>
+  <path d="M90 330 C130 318 170 318 210 320 C260 322 320 318 400 326" stroke="#7d6fd6" stroke-width="2" fill="none" opacity=".35"/>
+  <path d="M70 370 L120 356 M190 384 L250 370 M300 364 L360 376" stroke="#07061a" stroke-width="3" opacity=".5"/>
+  <!-- grass on the lip -->
+  <path d="M84 322 L88 304 L92 322 Z M100 312 L106 290 L110 312 Z M150 300 L154 284 L158 300 Z M372 302 L378 282 L382 304 Z M392 318 L398 298 L402 320 Z" fill="#0f0c2a"/>
+</g>
+</svg>

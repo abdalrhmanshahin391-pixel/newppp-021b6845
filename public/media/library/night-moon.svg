@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs>
+  <radialGradient id="m" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#fbf8ff"/><stop offset=".65" stop-color="#ddd6ff"/><stop offset="1" stop-color="#a99ee6"/></radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="paint" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="9" result="w"/>
+    <feDisplacementMap in="SourceGraphic" in2="w" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="5" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 .02  0 0 0 0 .01  0 0 0 0 .08  0 0 0 .3 0" result="na"/>
+    <feComposite in="na" in2="d" operator="in" result="grain"/>
+    <feMerge><feMergeNode in="d"/><feMergeNode in="grain"/></feMerge>
+  </filter>
+</defs>
+<g filter="url(#paint)">
+  <circle cx="100" cy="100" r="78" fill="url(#m)"/>
+  <g fill="#9d92d8" opacity=".35" filter="url(#soft)">
+    <ellipse cx="78" cy="80" rx="22" ry="16"/><ellipse cx="124" cy="112" rx="26" ry="18"/>
+    <ellipse cx="92" cy="132" rx="14" ry="10"/><ellipse cx="128" cy="70" rx="9" ry="7"/>
+  </g>
+  <circle cx="100" cy="100" r="78" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+</g>
+</svg>
