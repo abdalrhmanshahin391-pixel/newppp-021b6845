@@ -212,7 +212,9 @@ try {
       else await trigger.click();
       let menu;
       if (desktop) {
-        await page.locator('.uz-mp-host[data-state="open"][data-menu="account"]').waitFor();
+        await page
+          .locator('.uz-mp-host[data-state="open"][data-menu="account"]')
+          .waitFor({ state: "attached" });
         menu = page.locator('.uz-mp-pane[data-mp-pane="account"]');
         await page.waitForTimeout(500);
         const bg = await page
@@ -265,7 +267,9 @@ try {
     const page = await context.newPage();
     await page.goto(`${origin}/?lang=ar&who=long`);
     await page.locator(".rh-avatar-btn").click();
-    await page.locator('.uz-mp-host[data-state="open"][data-menu="account"]').waitFor();
+    await page
+      .locator('.uz-mp-host[data-state="open"][data-menu="account"]')
+      .waitFor({ state: "attached" });
     await page.waitForTimeout(500);
     assert.equal(
       (
