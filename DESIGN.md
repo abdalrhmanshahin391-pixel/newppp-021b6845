@@ -1175,31 +1175,22 @@ moment; then one last ring opens out, the book grows to 106% (0.45s) and the scr
 Errors skip it and show the plain message as before. Reduced motion: no field, nothing turns,
 fades only.
 
-**The library at night (Dec 2026, owner's request, `library-night.css` and `LibraryNight.tsx`,
-under `.lb.lb-night`).** A painted storybook mood on top of the home page's look below: an original
-night, not a copy of any book's art (no characters, castles, logos or lettering from anything known).
-- **Top:** `PageHero` with `art` (the painted night replaces the field of marks) and
-  `ph-hero--night`: an indigo-to-dusk sky with soft violet and warm glows, three slow layers of gold
-  stars and sparkles (quieter behind the text), drifting cloud bands, a crescent moon, a hill with a
-  warm rim, a dark tree with a glowing lantern on the start side, a tower of stacked books with lit
-  windows and a little observatory on the end side, three loose pages drifting, a faint grain, and a
-  torn paper edge where the page begins. The title is ivory in Fraunces («Uzywa Story», Latin only;
-  Arabic keeps Uzyra Arabic), the kicker gold, and under the lead a gold line between ✦ marks: «Every
-  book is a lantern you carry into another world.» / «كل كتاب قنديل بتحمله معك لعالم ثاني.»
-  (italic in English only). The search stays the white pill; the counts are ivory with gold numbers.
-- **Cost:** every picture is a still SVG in `public/media/library` drawn once; only opacity and
-  transform move (twinkle, drift, flicker). No canvas on this page any more. On phones the tree,
-  tower and moon shrink and sit lower so the search and counts stay clear.
-- **Page:** warm paper (#f6efe0 with a faint grain), indigo ink; pills, buttons and empty states on
-  lighter paper (#fffaf0); the chosen pill and the main buttons are deep indigo. The sticky category
-  band is paper, blurred.
-- **Book of the week:** a small night painting (indigo to violet, gold stars at the top, a warm
-  lantern glow behind the book) with a thin gilt frame and two ✦ on it; gold tag, Fraunces title,
-  the level chip and «Open the book» in gold.
-- **Shelves:** titles in Fraunces; the icon square deep indigo with a gold icon; the books stand on a
-  wooden board (warm gradient, a light top edge, faint grain lines, a soft shadow) in place of the
-  glass rail.
-- **The book's window:** light paper with a Fraunces title.
+**The library on the sign-in page's black (Dec 2026, the owner's pick, `library-dark.css` and
+`LibraryTea.tsx`, under `.lb.lb-dark`).** Replaces the painted storybook night (removed with its
+pictures). Black, white and greys only, on top of the home page's look below:
+- **Top:** `PageHero` on #0c0c10 with `SplashField` in white marks (the sign-in page's field) as its
+  `art`, a ring opening out every 2.6s from a white line drawing of a cup of tea on two books
+  (`top`), its steam rising slowly in three curls and a soft light breathing under it; the marks stay
+  soft behind the words (`innerRef`). White title, light grey lead, the search the same white pill
+  (dark words, a black «Search», the blue focus ring), the counts in grey with white numbers. No
+  Emith, no epigraph. Reduced motion: no field, the steam still and faint.
+- **Page:** #0c0c10 all the way down. Pills, buttons, chips, tags and selects dark (#17171d with a
+  white hairline); the chosen pill, the main button, the level chip and the active filters white with
+  dark words. The category band is the black, blurred.
+- **Book of the week:** a dark card (#131318, hairline, 32px corners) with the white «Open the book»
+  pill; **shelves** on a faint white rail; the **book's window**, empty states, the reader's own
+  books and the loading boxes dark too. Ratings keep their amber stars.
+- The site's top bar stays the white pill.
 
 **The home page's look (Nov 2026, `library-look.css`, everything under `.lb`).** This sits on top
 of the rules below and replaces their look where they differ:

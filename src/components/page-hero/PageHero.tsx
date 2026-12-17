@@ -3,8 +3,10 @@
 // split into letters), and one muted line under it. Used by /learn, /games and /spaces; the cards
 // under it keep their own look. `children` (optional) sit under the lead, e.g. the join bar on /spaces.
 // `art` (optional) replaces the field of marks with a page's own painted backdrop, and `className`
-// adds a modifier to the section (the library's night sky uses both).
-import { useRef, type CSSProperties, type ReactNode } from "react";
+// adds a modifier to the section. `top` (optional) sits above the kicker, and `innerRef` reaches the
+// block of words (the library uses both: its cup of tea, and the words its field of marks stays
+// quiet around).
+import { useRef, type CSSProperties, type ReactNode, type Ref } from "react";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import { useShown } from "@/components/home/procreate/ag-hooks";
 import { useDotField } from "./useDotField";
@@ -17,6 +19,8 @@ export function PageHero({
   children,
   art,
   className,
+  top,
+  innerRef,
 }: {
   kicker: string;
   title: string;
@@ -24,6 +28,8 @@ export function PageHero({
   children?: ReactNode;
   art?: ReactNode;
   className?: string;
+  top?: ReactNode;
+  innerRef?: Ref<HTMLDivElement>;
 }) {
   const section = useRef<HTMLElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -34,7 +40,8 @@ export function PageHero({
   return (
     <section ref={section} className={className ? `ph-hero ${className}` : "ph-hero"}>
       {art ?? <canvas ref={canvas} className="ph-field" aria-hidden="true" />}
-      <div className="ph-in">
+      {top}
+      <div className="ph-in" ref={innerRef}>
         <p className="ph-kicker">
           <span className="ph-cube" aria-hidden="true">
             <RitaCube levelsRef={levels} mode="idle" label="" />
