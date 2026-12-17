@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LegalPage } from "@/components/LegalPage";
 import { PRIVACY_EN } from "@/lib/legal-content";
+import { siteUrl } from "@/lib/site";
 
 const TITLE = "Privacy Policy — Uzywa";
 const DESCRIPTION =
@@ -15,7 +16,9 @@ export const Route = createFileRoute("/privacy-policy")({
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
+      { property: "og:url", content: siteUrl("/privacy-policy") },
     ],
+    links: [{ rel: "canonical", href: siteUrl("/privacy-policy") }],
   }),
   component: () => (
     <LegalPage

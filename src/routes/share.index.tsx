@@ -39,6 +39,7 @@ export const Route = createFileRoute("/share/")({
   }),
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex" },
       { title: "Shared study materials — flashcards and questions | Uzywa" },
       {
         name: "description",

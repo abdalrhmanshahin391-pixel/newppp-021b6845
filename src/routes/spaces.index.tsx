@@ -16,6 +16,7 @@ import { useMySpaces, type SpaceKind } from "@/lib/spaces";
 export const Route = createFileRoute("/spaces/")({
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex" },
       { title: "Classrooms & study groups | Uzywa" },
       {
         name: "description",

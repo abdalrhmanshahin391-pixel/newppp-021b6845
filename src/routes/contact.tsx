@@ -9,6 +9,7 @@ import {
   SUPPORT_EMAIL,
   SUPPORT_REPLY,
 } from "@/lib/legal-content";
+import { siteUrl } from "@/lib/site";
 
 const TITLE = "Contact — Uzywa";
 const DESCRIPTION =
@@ -23,7 +24,9 @@ export const Route = createFileRoute("/contact")({
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
+      { property: "og:url", content: siteUrl("/contact") },
     ],
+    links: [{ rel: "canonical", href: siteUrl("/contact") }],
   }),
   component: ContactPage,
 });

@@ -48,6 +48,7 @@ import {
 export const Route = createFileRoute("/share/questions/$setId")({
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex" },
       { title: "Shared question set | Uzywa" },
       {
         name: "description",

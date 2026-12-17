@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LegalPage } from "@/components/LegalPage";
 import { REFUND_EN } from "@/lib/legal-content";
+import { siteUrl } from "@/lib/site";
 
 const TITLE = "Refund Policy — Uzywa";
 const DESCRIPTION =
@@ -15,7 +16,9 @@ export const Route = createFileRoute("/refund-policy")({
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
+      { property: "og:url", content: siteUrl("/refund-policy") },
     ],
+    links: [{ rel: "canonical", href: siteUrl("/refund-policy") }],
   }),
   component: () => (
     <LegalPage
