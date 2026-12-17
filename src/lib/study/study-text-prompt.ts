@@ -73,11 +73,14 @@ ${SHEET_MARKER}
 - <what it is and when people use it, with a picture from daily life (a friend, a teacher, a shop)>
 - <why it is used HERE, as the STUDY CONTEXT shows it>
 # ${w.lesson}
-= <a sentence from the STUDY CONTEXT with the word in **bold**> — <its meaning>
+= <a sentence of the language being learned from the STUDY CONTEXT that uses the word, the word in **bold**; never the guide's own note> — <its meaning>
 ${pair}
 ! <the one thing a beginner would still wonder about this word here (see CLEAR THE PUZZLE)>
 (Nothing else. Drop the second "= " line when the context has no sentence that goes with it. Drop the "! " line only when nothing here would puzzle a beginner.)`;
-      return `${w.means} <the main idea in one short, plain sentence, said like a kind teacher to someone who knows nothing; never the guide's own words>
+      const first = target
+        ? "<what the selection says, in plain words (its translation), nothing else>"
+        : "<the main idea in one short, plain sentence, said like a kind teacher to someone who knows nothing; never the guide's own words>";
+      return `${w.means} ${first}
 ${SHEET_MARKER}
 # ${w.idea}
 - <the idea, first step, in the easiest everyday words>
