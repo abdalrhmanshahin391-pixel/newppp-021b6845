@@ -8,11 +8,19 @@ import {
 } from "./study-text-prompt.ts";
 
 test("the code picks each quick helper's shape from the selection", () => {
-  // "Explain it to me" never has a table; a question gets its answer as the pattern.
-  for (const kind of ["word", "phrase", "sentence", "rule", "arabic_only"])
-    assert.doesNotMatch(helperSkeleton("gist", kind, "Woher kommst du?", false), /\|/, kind);
+  // "Explain it to me" teaches (Dec 17 2026): the idea, then a table of the words a beginner needs
+  // (not for a lone word), then the lesson's sentences; a question gets its answer as a pattern.
+  assert.doesNotMatch(helperSkeleton("gist", "word", "du", false), /\|/);
+  for (const kind of ["phrase", "sentence", "rule", "arabic_only", "multi_block"]) {
+    const skeleton = helperSkeleton("gist", kind, "Woher kommst du?", false);
+    assert.match(skeleton, /# الفكرة ببساطة\n/, kind);
+    assert.match(skeleton, /# كلمات لازم تعرفها\n\| الكلمة \| المعنى \|/, kind);
+    assert.match(skeleton, /# شوفها بالدرس\n= /, kind);
+  }
+  assert.match(helperSkeleton("gist", "rule", "x", false), /du AND ich/);
   assert.match(helperSkeleton("gist", "phrase", "Woher kommst du?", false), /usual answer/);
   assert.doesNotMatch(helperSkeleton("gist", "sentence", "Ich heiße Sara.", false), /usual answer/);
+  assert.match(helperSkeleton("gist", "rule", "x", true), /# Words to know\n\| Word \| Meaning \|/);
   assert.match(
     helperSkeleton("each_word", "sentence", "Ich heiße Sara.", false),
     /\| الكلمة \| المعنى \|/,
@@ -53,6 +61,15 @@ test("a quick helper's table always has its head and clean cells", () => {
   );
   assert.equal(words, "يعني: من وين إنت؟\n[[SHEET]]\n| الكلمة | المعنى |\n| Woher | من وين |");
   assert.equal(tidyHelperAnswer("explain", "a\n\nb", false), "a\nb");
+  // «فهّمني»'s words table gets its head too, and its titles stay.
+  assert.equal(
+    tidyHelperAnswer(
+      "gist",
+      "يعني: x\n[[SHEET]]\n# كلمات لازم تعرفها\n| du | إنت |\n# شوفها بالدرس\n= Wie heißt **du**? — شو اسمك؟",
+      false,
+    ),
+    "يعني: x\n[[SHEET]]\n# كلمات لازم تعرفها\n| الكلمة | المعنى |\n| du | إنت |\n# شوفها بالدرس\n= Wie heißt **du**? — شو اسمك؟",
+  );
 });
 
 test("the quick helpers clear up the one thing a beginner would wonder about", () => {
@@ -66,7 +83,12 @@ test("the quick helpers clear up the one thing a beginner would wonder about", (
   });
   assert.match(request.messages[0].content, /CLEAR THE PUZZLE/);
   assert.match(request.messages[0].content, /du is for asking the other person/);
-  assert.match(request.messages[1].content, /\n! <the one thing a beginner would wonder about/);
+  assert.match(request.messages[1].content, /\n! <the one thing that would still puzzle a beginner/);
+  // The biggest puzzle wins (the learner got «und» explained instead of du and ich).
+  assert.match(request.messages[0].content, /beats any small linking word/);
+  assert.match(request.messages[0].content, /TEACH, NEVER REPEAT/);
+  assert.equal(request.max_completion_tokens, 1300);
+  assert.equal(request.reasoning_effort, "low");
   for (const action of ["gist", "summarize_section"] as const)
     for (const kind of ["word", "sentence", "rule"])
       assert.match(helperSkeleton(action, kind, "x", false), /^! </m, `${action} ${kind}`);

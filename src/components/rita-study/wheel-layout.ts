@@ -5,6 +5,8 @@
 /** Space around the wheel: its outer ring of ticks, and the name chip above it. */
 export const WHEEL_TICKS = 22;
 export const WHEEL_CHIP = 46;
+/** The row of smaller tools under the wheel (RadialMenu's `more` items). */
+export const WHEEL_MORE = 58;
 const PAD = 10;
 const MAX_R = 142;
 const MIN_R = 104;
@@ -17,6 +19,8 @@ export type WheelInput = {
   height: number;
   /** Space kept free at the top (the strip that shows the selection). */
   top?: number;
+  /** Space kept free under the wheel (the row of smaller tools). */
+  bottom?: number;
 };
 
 export type WheelFit = {
@@ -34,16 +38,19 @@ const clamp = (value: number, min: number, max: number) =>
 /** The wheel's size and centre: as large as fits (up to 142px), moved inwards when needed. */
 export function fitWheel(input: WheelInput): WheelFit {
   const top = input.top ?? 0;
+  const bottom = input.bottom ?? 0;
   const room = Math.min(
     (input.width - 2 * PAD) / 2 - WHEEL_TICKS,
-    (input.height - top - 2 * PAD - WHEEL_CHIP) / 2 - WHEEL_TICKS,
+    (input.height - top - bottom - 2 * PAD - WHEEL_CHIP) / 2 - WHEEL_TICKS,
   );
   const r1 = Math.round(clamp(room, MIN_R, MAX_R));
   const r0 = Math.max(40, Math.round(r1 * 0.35));
   const reach = r1 + WHEEL_TICKS;
   return {
     cx: Math.round(clamp(input.cx, PAD + reach, input.width - PAD - reach)),
-    cy: Math.round(clamp(input.cy, top + PAD + WHEEL_CHIP + reach, input.height - PAD - reach)),
+    cy: Math.round(
+      clamp(input.cy, top + PAD + WHEEL_CHIP + reach, input.height - PAD - bottom - reach),
+    ),
     r0,
     r1,
   };

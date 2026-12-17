@@ -121,6 +121,24 @@ export function buildStudyContext(
       block && all.find((segment) => segment.block === block)?.section === section;
     if (sameSection(before)) lines.push(`Before: ${blockText(all, before as string)}`);
     if (sameSection(after)) lines.push(`After: ${blockText(all, after as string)}`);
+    if (action === "gist") {
+      // «فهّمني» teaches the idea, so it needs the rest of the page: a rule's own section often
+      // has one example, and the questions with their answers (du asks, ich answers) sit in the
+      // table of the next section on the same slide (Dec 17 2026, a learner got lost on this).
+      const intro = all.find((segment) => segment.seg === "i")?.text;
+      if (intro) lines.push(`Lesson intro: ${intro}`);
+      const index = section ? Number(section.slice(1)) - 1 : -1;
+      const slide = guideSlides(content).find((item) => item.sections.includes(index));
+      const ids = new Set((slide?.sections ?? []).map(sectionId));
+      const listed = new Set([...blocks, before, after]);
+      const page = [
+        ...new Set(all.filter((s) => s.section && ids.has(s.section)).map((s) => s.block)),
+      ].filter((block) => !listed.has(block));
+      if (page.length) {
+        lines.push("Same page of the lesson:");
+        lines.push(...page.map((block) => `- ${blockText(all, block)}`));
+      }
+    }
   }
   const terms = [...new Set(chosen.flatMap((segment) => segment.terms))];
   if (terms.length) lines.push(`Taught terms: ${terms.join(", ")}`);
