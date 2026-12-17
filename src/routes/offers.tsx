@@ -9,6 +9,7 @@ import { useAuth } from "@/hooks/useAuth";
 import { useSiteSettings } from "@/hooks/useSiteSettings";
 import { getPublicOfferMeta, claimOfferAction } from "@/lib/offer-center.functions";
 import { currentProductCopy, productCopyFields } from "@/lib/brand";
+import { siteUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/offers")({
   head: () => ({
@@ -25,7 +26,9 @@ export const Route = createFileRoute("/offers")({
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:url", content: siteUrl("/offers") },
     ],
+    links: [{ rel: "canonical", href: siteUrl("/offers") }],
   }),
   component: OffersPage,
 });

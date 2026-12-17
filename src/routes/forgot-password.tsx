@@ -5,6 +5,7 @@ export const Route = createFileRoute("/forgot-password")({
   ssr: false,
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex" },
       { title: "Reset your password — Uzywa" },
       {
         name: "description",
