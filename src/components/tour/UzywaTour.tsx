@@ -263,7 +263,7 @@ const SLIDES: Slide[] = [
     id: "hello",
     sky: [30, 30, 70, 75],
     kicker: { ar: "جولة بيوزيوا", en: "A quick tour" },
-    title: { ar: "أهلا فيك بيوزيوا", en: "Welcome to Uzywa" },
+    title: { ar: "إيمث، شريكتك في دراستك", en: "Emith, your study partner" },
     body: {
       ar: "بدقيقة وحدة بنفرجيك كيف بتتعلّم لغة وإنت بتحكيها.",
       en: "In one minute, see how you learn a language by speaking it.",
@@ -296,7 +296,7 @@ const SLIDES: Slide[] = [
     id: "emith",
     sky: [50, 20, 50, 85],
     kicker: { ar: "إيمث", en: "Emith" },
-    title: { ar: "إيمث، شريكتك بالدراسة", en: "Emith, your study partner" },
+    title: { ar: "اسأل إيمث عن أي جملة", en: "Ask Emith about any sentence" },
     body: {
       ar: "حدّد أي كلمة أو جملة واضغط على دائرة إيمث، بيفتحلك دولاب فيه:",
       en: "Select any word or sentence and tap Emith's circle. A wheel opens with:",
