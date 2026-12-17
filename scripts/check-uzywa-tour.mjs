@@ -178,7 +178,16 @@ const layout = (page) =>
     const w = innerWidth;
     const h = innerHeight;
     const issues = [];
-    if (tour.scrollWidth > tour.clientWidth + 1) issues.push("tour is wider than the screen");
+    if (tour.scrollWidth > tour.clientWidth + 1) {
+      const wide = [...tour.querySelectorAll("*")]
+        .filter((el) => {
+          const r = el.getBoundingClientRect();
+          return r.width && (r.left < -1 || r.right > w + 1) && !el.closest(".uzt-sky");
+        })
+        .slice(0, 4)
+        .map((el) => el.tagName.toLowerCase() + "." + String(el.className).split(" ")[0]);
+      issues.push("tour is wider than the screen: " + (wide.join(" ") || "?"));
+    }
     for (const [name, r] of [
       ["art", artInner],
       ["copy", copy],
@@ -241,7 +250,17 @@ try {
         (size.name === "laptop" && lang === "en") ||
         (size.name === "laptop" && lang === "ar");
       for (let i = 0; i < SLIDES; i += 1) {
-        await page.waitForTimeout(1100);
+        await page.waitForTimeout(400);
+        // Let the slide's entrance finish (the endless ones, like the voice wave, keep going).
+        await page.evaluate(() =>
+          Promise.all(
+            document
+              .getAnimations()
+              .filter((a) => a.effect?.getTiming().iterations !== Infinity)
+              .map((a) => a.finished.catch(() => {})),
+          ),
+        );
+        await page.waitForTimeout(150);
         const issues = await layout(page);
         assert.deepEqual(issues, [], `${tag} slide ${i + 1}: ${issues.join(", ")}`);
         await shot(page, `${tag}-slide-${String(i + 1).padStart(2, "0")}`, printAll || i === 0);

@@ -82,7 +82,8 @@ function VoiceArt({ lang }: { lang: Lang }) {
         dir={ar ? "rtl" : "ltr"}
         style={{ ["--d" as string]: "0.55s" }}
       >
-        {ar ? "أكيد! وإذا بدك تحكيها أقصر: Water, please." : "Of course! Shorter: Water, please."}
+        {ar ? "أكيد! وإذا بدك تحكيها أقصر: " : "Of course! Shorter: "}
+        <bdi dir="ltr">Water, please.</bdi>
       </p>
       <div className="uzt-voice-foot" style={{ ["--d" as string]: "0.9s" }}>
         <span className="uzt-mini-cube">
@@ -374,7 +375,6 @@ export function UzywaTour({ onClose }: { onClose: () => void }) {
   const lang: Lang = i18n.language?.startsWith("ar") ? "ar" : "en";
   const ar = lang === "ar";
   const dialog = useRef<HTMLDialogElement>(null);
-  const nextRef = useRef<HTMLButtonElement>(null);
   const [index, setIndex] = useState(0);
   const [way, setWay] = useState<"next" | "back">("next");
   const last = SLIDES.length - 1;
@@ -384,7 +384,7 @@ export function UzywaTour({ onClose }: { onClose: () => void }) {
     const el = dialog.current;
     if (!el) return;
     if (!el.open) el.showModal();
-    nextRef.current?.focus({ preventScroll: true });
+    el.focus({ preventScroll: true });
     const root = document.documentElement;
     const before = root.style.overflow;
     root.style.overflow = "hidden";
@@ -563,12 +563,7 @@ export function UzywaTour({ onClose }: { onClose: () => void }) {
               </StartLearningLink>
             </span>
           ) : (
-            <button
-              ref={nextRef}
-              type="button"
-              className="uzt-primary"
-              onClick={() => go(index + 1)}
-            >
+            <button type="button" className="uzt-primary" onClick={() => go(index + 1)}>
               {ar ? "التالي" : "Next"}
               {ar ? (
                 <ArrowLeft size={18} aria-hidden="true" />
