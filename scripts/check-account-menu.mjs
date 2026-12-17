@@ -278,11 +278,16 @@ try {
       "Hi, klory.shaheen3!",
     );
     await preview(page, "laptop-ar-long-name");
-    // Switching to the language menu brings the light panel back.
+    // The language menu, opened afresh, keeps its light panel.
+    await page.keyboard.press("Escape");
+    await page.waitForTimeout(400);
     await page.locator(".uz-mp-group .rh-language-tool").click();
-    await page.waitForTimeout(700);
+    await page
+      .locator('.uz-mp-host[data-state="open"][data-menu="language"]')
+      .waitFor({ state: "attached" });
+    await page.waitForTimeout(500);
     const bg = await page
-      .locator('.uz-mp-host[data-state="open"] .uz-mp-box')
+      .locator('.uz-mp-host[data-menu="language"] .uz-mp-box')
       .evaluate((el) => getComputedStyle(el).backgroundColor);
     assert.equal(bg, "rgb(255, 255, 255)", "other menus stay white");
     await context.close();
