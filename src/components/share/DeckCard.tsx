@@ -1,23 +1,13 @@
 import { Link } from "@tanstack/react-router";
 import { Bookmark, Layers, Star } from "lucide-react";
 import { coverOf, type DeckAuthor, type SharedDeck } from "@/lib/share-decks";
-import { useAvatarUrl, avatarTone } from "@/lib/avatars";
+import { CheerAvatar } from "@/components/brand/CheerAvatar";
 
 export function AuthorChip({ author, size = 28 }: { author: DeckAuthor | null; size?: number }) {
-  const url = useAvatarUrl(author?.avatar_url);
   const name = author?.username ?? "student";
   return (
     <span className="flex min-w-0 items-center gap-2">
-      <span
-        className="grid shrink-0 place-items-center overflow-hidden rounded-full text-[11px] font-black text-white ring-2 ring-white"
-        style={{ height: size, width: size, background: avatarTone(name) }}
-      >
-        {url ? (
-          <img src={url} alt="" className="h-full w-full object-cover" loading="lazy" />
-        ) : (
-          name.charAt(0).toUpperCase()
-        )}
-      </span>
+      <CheerAvatar size={size} className="shrink-0 ring-2 ring-white" />
       <span className="truncate text-[13px] font-bold text-[#2a2933]">@{name}</span>
     </span>
   );

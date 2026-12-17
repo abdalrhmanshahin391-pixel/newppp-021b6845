@@ -412,6 +412,7 @@ export function MenuGroup({
           data-state={active ? "open" : "closed"}
           data-motion={motion ? "on" : "off"}
           data-origin={originSide(align, rtl)}
+          data-menu={shown ?? undefined}
           style={style}
         >
           <div ref={surface} className="uz-mp-surface">

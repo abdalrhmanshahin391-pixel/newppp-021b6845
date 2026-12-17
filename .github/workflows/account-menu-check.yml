@@ -1,0 +1,45 @@
+name: Account menu
+on:
+  pull_request:
+    paths:
+      - "src/components/home/procreate/ProHeader.tsx"
+      - "src/components/header/**"
+      - "src/components/brand/CheerAvatar.tsx"
+      - "src/components/settings/ProfileSettings.tsx"
+      - "src/lib/greeting*"
+      - "public/media/home/emith/emith-cheer-avatar.webp"
+      - "scripts/check-account-menu.mjs"
+      - ".github/workflows/account-menu-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  account:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Types, lint and the hello
+        run: |
+          bunx tsc --noEmit
+          bunx eslint src/components/home/procreate/ProHeader.tsx src/components/brand/CheerAvatar.tsx src/components/settings/ProfileSettings.tsx src/components/spaces/MemberRow.tsx src/components/share/DeckCard.tsx src/lib/greeting.ts scripts/check-account-menu.mjs
+          node --test --experimental-strip-types src/lib/greeting.test.ts
+      - name: The bar, the account menu and Settings, phone / iPad / laptop, Arabic and English
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-account-menu.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-account-menu.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: account-menu-preview
+          path: output/account-menu/*.png
+          if-no-files-found: ignore
+      - name: Production build
+        run: bun run build

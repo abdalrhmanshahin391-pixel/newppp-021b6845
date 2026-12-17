@@ -1,32 +1,20 @@
-import type { CSSProperties } from "react";
 import * as Menu from "@radix-ui/react-dropdown-menu";
 import { MoreHorizontal, ShieldCheck, UserMinus, UserX } from "lucide-react";
-import { useAvatarUrl, avatarTone } from "@/lib/avatars";
+import { CheerAvatar } from "@/components/brand/CheerAvatar";
 import { ROLE_LABEL, type SpaceMember, type SpaceRole } from "@/lib/spaces";
 import { fullDate, timeAgo } from "./time";
 
-/** A person's round picture, or their first letter on their own colour. */
+/** A person's round picture: the same cheering study partner for everyone. */
 export function MemberAvatar({
-  path,
-  name,
   size = 36,
   className = "",
 }: {
-  path: string | null;
-  name: string;
+  path?: string | null;
+  name?: string;
   size?: number;
   className?: string;
 }) {
-  const url = useAvatarUrl(path);
-  return (
-    <span
-      className={`sp-avatar ${className}`}
-      style={{ "--sp-av": `${size}px`, background: avatarTone(name || "student") } as CSSProperties}
-      aria-hidden="true"
-    >
-      {url ? <img src={url} alt="" loading="lazy" /> : (name || "?").charAt(0).toUpperCase()}
-    </span>
-  );
+  return <CheerAvatar size={size} className={`sp-avatar ${className}`} />;
 }
 
 /** Owner in ink, co-owner outlined, member in grey: told apart by words and weight, not colour. */

@@ -1,0 +1,121 @@
+/* The account menu is black, like the call screen and the sign-in pages: the panel under the bar
+   while the account menu is the one showing, its plain card where there is no shared panel, and
+   the phone menu (which is the account menu there). Loaded after styles.css and header-menus.css,
+   and every rule starts at .rh-bar so it outranks the bar's light menu rules. */
+
+/* Everyone's picture in the bar: the same thin light ring the photos had. */
+.rh-bar .uz-cheer-avatar {
+  box-shadow:
+    0 0 0 2px #fff,
+    0 0 0 3px rgb(18 17 23 / 0.14);
+}
+.rh-bar :is(.rh-dark, .uz-mp-pane[data-mp-pane="account"]) .uz-cheer-avatar {
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.22);
+}
+
+/* The shared panel turns black only while it shows the account menu. */
+.rh-bar .uz-mp-box {
+  transition: background-color 200ms ease;
+}
+.rh-bar .uz-mp-host[data-menu="account"] .uz-mp-box {
+  background: #0c0c10;
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 0.1),
+    0 18px 48px -8px rgb(0 0 0 / 0.55);
+}
+.rh-bar .uz-mp-host[data-menu="account"] .uz-mp-hl {
+  background: rgb(255 255 255 / 0.09);
+}
+
+/* The plain card and the phone menu. */
+.rh-bar .rh-card.rh-dark {
+  border: 1px solid rgb(255 255 255 / 0.1);
+  background: #0c0c10;
+  color: #f4f4f6;
+  box-shadow: 0 18px 48px -8px rgb(0 0 0 / 0.55);
+}
+.rh-bar dialog.rh-sheet-wrap:has(.rh-dark) {
+  background: #0c0c10;
+}
+
+/* Words, lines and the role under the hello. */
+.rh-bar :is(.rh-dark, .uz-mp-pane[data-mp-pane="account"]) {
+  color: #f4f4f6;
+}
+.rh-bar :is(.rh-dark, .uz-mp-pane[data-mp-pane="account"]) .rh-who-name {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.rh-bar :is(.rh-dark, .uz-mp-pane[data-mp-pane="account"]) .rh-who .rh-badge {
+  color: rgb(255 255 255 / 0.6);
+}
+.rh-bar :is(.rh-dark, .uz-mp-pane[data-mp-pane="account"]) .rh-rule {
+  background: rgb(255 255 255 / 0.12);
+}
+
+/* Menu rows. In the shared panel the gliding highlight is the hover; elsewhere a soft light row. */
+.rh-bar .uz-mp-pane[data-mp-pane="account"] :is([data-mp-item], .rh-item),
+.rh-bar .uz-mp-pane[data-mp-pane="account"] :is([data-mp-item], .rh-item) svg,
+.rh-bar .rh-dark :is(.rh-item, .rh-item svg, .rh-item-icon, .rh-sheet-links .rh-link),
+.rh-bar .rh-dark .rh-sheet-close {
+  color: #f4f4f6;
+}
+.rh-bar .uz-mp-pane[data-mp-pane="account"] :is([data-mp-item], .rh-item):hover {
+  background: transparent;
+}
+.rh-bar .uz-mp-pane[data-mp-pane="account"] :is([data-mp-item], .rh-item):active {
+  background: rgb(255 255 255 / 0.1);
+}
+.rh-bar .rh-dark :is(.rh-item, .rh-sheet-links .rh-link):hover,
+.rh-bar .rh-dark :is(.rh-item, .rh-sheet-links .rh-link):focus-visible,
+.rh-bar .rh-dark .rh-sheet-close:hover {
+  background: rgb(255 255 255 / 0.09);
+}
+.rh-bar .uz-mp-pane[data-mp-pane="account"] :is([data-mp-item], .rh-item):focus-visible,
+.rh-bar .rh-dark :is(.rh-item, .rh-sheet-links .rh-link, .rh-sheet-close):focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+.rh-bar .rh-dark .rh-sheet-links .rh-link[aria-current="page"] {
+  color: #fff;
+}
+
+/* The minutes card inside the phone menu. */
+.rh-bar .rh-dark .rh-card-inline {
+  border: 1px solid rgb(255 255 255 / 0.14);
+  background: rgb(255 255 255 / 0.04);
+  color: #f4f4f6;
+}
+.rh-bar .rh-dark .rh-offer {
+  background: rgb(255 255 255 / 0.08);
+}
+.rh-bar .rh-dark :is(.rh-note, .rh-item-dim, .rh-meter-val) {
+  color: rgb(255 255 255 / 0.62);
+}
+.rh-bar .rh-dark .rh-meter-val:is([data-level="low"], [data-level="out"]) {
+  color: #fff;
+}
+.rh-bar .rh-dark .rh-track {
+  background: rgb(255 255 255 / 0.14);
+}
+.rh-bar .rh-dark .rh-fill {
+  background: #fff;
+}
+.rh-bar .rh-dark .rh-btn {
+  background: #fff;
+  color: #0c0c10;
+}
+.rh-bar .rh-dark .rh-btn:hover {
+  background: #e9e9ee;
+}
+.rh-bar .rh-dark .rh-btn:focus-visible {
+  outline-color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rh-bar .uz-mp-box {
+    transition: none;
+  }
+}

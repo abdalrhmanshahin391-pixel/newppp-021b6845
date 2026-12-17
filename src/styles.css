@@ -3816,20 +3816,15 @@ body:has(.rh-learn-home) {
   color: #181719;
   font-size: 14px;
 }
-.rh-avatar {
-  position: relative;
-  display: grid;
+/* Everyone's picture: the study partner cheering, hands up, on black. */
+.uz-cheer-avatar {
+  display: inline-block;
   flex: none;
-  place-items: center;
   overflow: hidden;
   border-radius: 50%;
-  color: #fff;
-  font-weight: 800;
-  box-shadow: 0 0 0 2px #2b6df0;
+  background: #0c0c10;
 }
-.rh-avatar-photo {
-  position: absolute;
-  inset: 0;
+.uz-cheer-avatar img {
   display: block;
   width: 100%;
   height: 100%;
@@ -9816,10 +9811,6 @@ html.rita-app,
 .rh-chip-time[data-level="out"] {
   color: #181719;
 }
-.rh-bar .rh-avatar {
-  border-radius: 9px;
-  box-shadow: inset 0 0 0 1px #0001;
-}
 .rh-bar .rh-account-anchor {
   border-inline-start: 1px solid #dedee0;
   padding-inline-start: 8px;
@@ -10042,21 +10033,6 @@ html.rita-app,
   color: #121117;
 }
 
-.rh-bar .rh-avatar,
-.rh-avatar {
-  border-radius: 50%;
-  box-shadow:
-    0 0 0 2px #fff,
-    0 0 0 3px rgb(18 17 23 / 0.12);
-}
-.rh-avatar-photo {
-  object-fit: cover;
-  object-position: 50% 20%;
-  transition: opacity 220ms ease;
-}
-.rh-avatar[data-photo="loading"] .rh-avatar-photo {
-  opacity: 0;
-}
 .rh-bar .rh-account-anchor {
   border-inline-start: 0;
   padding-inline-start: 6px;
@@ -10078,7 +10054,6 @@ html.rita-app,
   color: #8a8994;
 }
 @media (prefers-reduced-motion: reduce) {
-  .rh-avatar-photo,
   .rh-language-tool .rh-chevron {
     transition: none;
   }

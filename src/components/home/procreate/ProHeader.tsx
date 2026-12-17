@@ -19,7 +19,8 @@ import { getSupabase } from "@/integrations/supabase/lazy";
 import { CreditsMeter } from "@/components/CreditsMeter";
 import { HeaderResourcesMenu } from "@/components/header/HeaderResourcesMenu";
 import { MenuGroup, MenuPanel, useMenuTrigger } from "@/components/header/MenuGroup";
-import { avatarTone, useAvatarUrl } from "@/lib/avatars";
+import { CheerAvatar } from "@/components/brand/CheerAvatar";
+import { helloFor } from "@/lib/greeting";
 import { UzyraWordmark } from "@/components/brand/UzyraWordmark";
 import { BRAND_NAME } from "@/lib/brand";
 import { StartLearningLink } from "@/components/StartLearningLink";
@@ -27,6 +28,7 @@ import { LanguageMenu } from "@/components/language/LanguageMenu";
 import { NewsInbox } from "@/components/header/NewsInbox";
 import { TourStrip } from "@/components/tour/TourStrip";
 import { openUzywaTour } from "@/lib/uzywa-tour";
+import "@/components/header/account-menu-dark.css";
 
 const MAIN_LINKS = [
   { to: "/games", en: "Games", ar: "الألعاب" },
@@ -49,57 +51,12 @@ function isHere(pathname: string, to: string) {
   return pathname === to || pathname.startsWith(`${to}/`);
 }
 
-function Avatar({
-  src,
-  initial,
-  tone,
-  size,
-}: {
-  src: string | null | undefined;
-  initial: string;
-  tone: string;
-  size: number;
-}) {
-  // The photo fades in once loaded; one that fails to load shows the initial instead.
-  const [state, setState] = useState<"loading" | "ready" | "failed">("loading");
-  useEffect(() => setState("loading"), [src]);
-  const photo = src && state !== "failed";
-  return (
-    <span
-      className="rh-avatar"
-      data-photo={photo ? state : undefined}
-      style={{ background: tone, width: size, height: size, fontSize: size * 0.42 }}
-    >
-      {photo ? (
-        <img
-          src={src}
-          alt=""
-          className="rh-avatar-photo"
-          decoding="async"
-          draggable={false}
-          ref={(el) => {
-            // Already in the cache (or loaded before hydration): no load event will come.
-            if (el?.complete && el.naturalWidth > 0) setState("ready");
-          }}
-          onLoad={() => setState("ready")}
-          onError={() => setState("failed")}
-        />
-      ) : (
-        initial
-      )}
-    </span>
-  );
-}
-
 /** The avatar button and its menu: who you are, settings, plans, install, admin, log out. */
 function AccountMenu({
   open,
   onOpenChange,
   arabic,
-  avatar,
-  initial,
-  tone,
-  name,
+  greeting,
   role,
   isAdmin,
   isRealAdmin,
@@ -108,10 +65,7 @@ function AccountMenu({
   open: boolean;
   onOpenChange: (open: boolean) => void;
   arabic: boolean;
-  avatar: string | null | undefined;
-  initial: string;
-  tone: string;
-  name: string;
+  greeting: string;
   role: string;
   isAdmin: boolean;
   isRealAdmin: boolean;
@@ -135,7 +89,7 @@ function AccountMenu({
         data-open={open ? "true" : "false"}
         className="rh-avatar-btn"
       >
-        <Avatar src={avatar} initial={initial} tone={tone} size={36} />
+        <CheerAvatar size={36} />
         <ChevronDown size={15} className="rh-chevron" aria-hidden="true" />
       </button>
       <MenuPanel
@@ -144,13 +98,15 @@ function AccountMenu({
         panelId={accountId}
         width={288}
         label="Account"
-        fallbackClassName="rh-card rh-account"
+        fallbackClassName="rh-card rh-account rh-dark"
       >
         <div className="uz-mp-body rh-account-body">
           <div className="rh-who">
-            <Avatar src={avatar} initial={initial} tone={tone} size={44} />
+            <CheerAvatar size={48} />
             <div className="min-w-0">
-              <p className="rh-who-name">{name}</p>
+              <p className="rh-who-name" dir="ltr" lang="en">
+                {greeting}
+              </p>
               <span className="rh-badge">{role}</span>
             </div>
           </div>
@@ -251,15 +207,7 @@ export function ProHeader({
     setMenu((current) => (open ? "resources" : current === "resources" ? null : current));
   }, []);
 
-  const displayName = profile?.username ?? user?.email ?? "";
-  const avatar = useAvatarUrl(
-    (profile as { avatar_url?: string | null } | null)?.avatar_url ?? null,
-  );
-  const tone = avatarTone(user?.id ?? displayName ?? "rita");
-  const initial = (profile?.full_name || profile?.username || user?.email || "?")
-    .charAt(0)
-    .toUpperCase();
-  const name = profile?.full_name || displayName;
+  const greeting = helloFor(profile?.full_name, profile?.username, user?.email);
   const role = isAdmin
     ? t("cms.header.roleAdmin")
     : isGolden
@@ -364,10 +312,7 @@ export function ProHeader({
                   open={menu === "account"}
                   onOpenChange={(open) => setMenu(open ? "account" : null)}
                   arabic={arabic}
-                  avatar={avatar}
-                  initial={initial}
-                  tone={tone}
-                  name={name}
+                  greeting={greeting}
                   role={role}
                   isAdmin={isAdmin}
                   isRealAdmin={isRealAdmin}
@@ -410,11 +355,7 @@ export function ProHeader({
               }}
               className="rh-burger"
             >
-              {user ? (
-                <Avatar src={avatar} initial={initial} tone={tone} size={34} />
-              ) : (
-                <Menu size={22} />
-              )}
+              {user ? <CheerAvatar size={34} /> : <Menu size={22} />}
             </button>
           </div>
         </div>
@@ -429,7 +370,7 @@ export function ProHeader({
               if (event.target === event.currentTarget) setSheet(false);
             }}
           >
-            <div className="rh-card rh-sheet" aria-label="Menu">
+            <div className="rh-card rh-sheet rh-dark" aria-label="Menu">
               <button
                 type="button"
                 className="rh-sheet-close"
@@ -442,9 +383,11 @@ export function ProHeader({
                 <>
                   <div className="rh-rule" />
                   <div className="rh-who">
-                    <Avatar src={avatar} initial={initial} tone={tone} size={40} />
+                    <CheerAvatar size={44} />
                     <div className="min-w-0">
-                      <p className="rh-who-name">{name}</p>
+                      <p className="rh-who-name" dir="ltr" lang="en">
+                        {greeting}
+                      </p>
                       <span className="rh-badge">{role}</span>
                     </div>
                   </div>

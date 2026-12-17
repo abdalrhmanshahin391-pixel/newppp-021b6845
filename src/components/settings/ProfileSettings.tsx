@@ -1,8 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { Camera, Loader2, Trash2 } from "lucide-react";
 import { useAuth, refreshAuthProfile } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/legacy-client";
-import { removeAvatar, uploadAvatar, useAvatarUrl } from "@/lib/avatars";
+import { CheerAvatar } from "@/components/brand/CheerAvatar";
 import { settingsText as t, type SettingsLang } from "@/lib/settings";
 import { SettingsNotice, SettingsRow } from "./SettingsControls";
 
@@ -24,17 +23,10 @@ export function ProfileSettings({
   }));
   const [baseline, setBaseline] = useState(draft);
   const [profileReady, setProfileReady] = useState(!!profile);
-  const [avatar, setAvatar] = useState(
-    (profile as { avatar_url?: string } | null)?.avatar_url ?? null,
-  );
   const [saving, setSaving] = useState(false);
-  const [photoBusy, setPhotoBusy] = useState(false);
   const [message, setMessage] = useState<{ kind: "error" | "success"; text: string } | null>(null);
   const [fieldError, setFieldError] = useState<"username" | "phone" | null>(null);
   const guard = useRef(false);
-  const photoGuard = useRef(false);
-  const picker = useRef<HTMLInputElement>(null);
-  const url = useAvatarUrl(avatar);
   const dirty = JSON.stringify(draft) !== JSON.stringify(baseline);
   useEffect(() => {
     onDirtyChange(dirty);
@@ -46,7 +38,7 @@ export function ProfileSettings({
   }
   async function save(event: FormEvent) {
     event.preventDefault();
-    if (!user || guard.current || photoGuard.current) return;
+    if (!user || guard.current) return;
     guard.current = true;
     setSaving(true);
     setMessage(null);
@@ -82,7 +74,6 @@ export function ProfileSettings({
           username: next.username,
           phone: next.phone || null,
           bio: next.bio || null,
-          avatar_url: avatar,
           updated_at: new Date().toISOString(),
         },
         { onConflict: "id" },
@@ -129,115 +120,23 @@ export function ProfileSettings({
       setSaving(false);
     }
   }
-  async function changePhoto(file: File | null) {
-    if (!user || !profileReady || photoGuard.current || guard.current) return;
-    if (file && (!/image\/(jpeg|png|webp)/.test(file.type) || file.size > 5 * 1024 * 1024)) {
-      setMessage({
-        kind: "error",
-        text: t(
-          lang,
-          "Choose a JPG, PNG or WebP image under 5 MB.",
-          "اختر صورة JPG أو PNG أو WebP بحجم أقل من 5 MB.",
-        ),
-      });
-      return;
-    }
-    photoGuard.current = true;
-    setPhotoBusy(true);
-    setMessage(null);
-    try {
-      const next = file ? await uploadAvatar(user.id, file) : null;
-      const { error } = await supabase
-        .from("profiles")
-        .update({ avatar_url: next, updated_at: new Date().toISOString() })
-        .eq("id", user.id)
-        .select("id")
-        .single();
-      if (error) throw error;
-      const old = avatar;
-      setAvatar(next);
-      await refreshAuthProfile();
-      if (old) await removeAvatar(old);
-      setMessage({
-        kind: "success",
-        text: file
-          ? t(lang, "Photo updated.", "تم تحديث الصورة.")
-          : t(lang, "Photo removed from your profile.", "تمت إزالة صورة الملف الشخصي."),
-      });
-    } catch {
-      setMessage({
-        kind: "error",
-        text: t(
-          lang,
-          "We couldn’t update your photo. Please try again.",
-          "تعذّر تحديث الصورة. جرّب مرة ثانية.",
-        ),
-      });
-    } finally {
-      photoGuard.current = false;
-      setPhotoBusy(false);
-      if (picker.current) picker.current.value = "";
-    }
-  }
   return (
     <>
       <SettingsRow
-        label={t(lang, "Profile photo", "الصورة الشخصية")}
-        hint={t(lang, "JPG, PNG or WebP. Up to 5 MB.", "JPG أو PNG أو WebP، حتى 5 MB.")}
+        label={t(lang, "Profile picture", "الصورة الشخصية")}
+        hint={t(
+          lang,
+          "Every learner on Uzywa has the same cheerful picture.",
+          "كل المتعلّمين على يوزيوا لهم الصورة المبتسمة نفسها.",
+        )}
       >
         <div className="settings-photo-row">
-          <span className="settings-avatar">
-            {url ? (
-              <img src={url} alt={t(lang, "Your profile photo", "صورتك الشخصية")} />
-            ) : (
-              (draft.name || draft.username || "U").slice(0, 1).toUpperCase()
-            )}
-          </span>
-          <input
-            ref={picker}
-            type="file"
-            accept="image/jpeg,image/png,image/webp"
-            hidden
-            aria-label={t(lang, "Choose profile photo", "اختيار صورة شخصية")}
-            onChange={(event) => {
-              const file = event.target.files?.[0];
-              if (file) void changePhoto(file);
-            }}
+          <CheerAvatar
+            size={56}
+            className="settings-avatar"
+            label={t(lang, "Your profile picture", "صورتك الشخصية")}
           />
-          <button
-            type="button"
-            className="settings-button settings-button-secondary"
-            onClick={() => picker.current?.click()}
-            disabled={photoBusy || saving || !profileReady}
-          >
-            {photoBusy ? (
-              <Loader2 size={16} className="settings-spinner" aria-hidden="true" />
-            ) : (
-              <Camera size={16} aria-hidden="true" />
-            )}
-            {t(lang, "Change", "تغيير")}
-          </button>
-          {avatar && (
-            <button
-              type="button"
-              className="settings-icon-button"
-              disabled={photoBusy || saving}
-              onClick={() => void changePhoto(null)}
-              aria-label={t(lang, "Remove profile photo", "إزالة الصورة الشخصية")}
-            >
-              <Trash2 size={18} aria-hidden="true" />
-            </button>
-          )}
         </div>
-        {!profileReady && (
-          <p className="settings-hint">
-            {t(
-              lang,
-              "Save your profile details before adding a photo.",
-              "احفظ معلوماتك أولًا، ثم أضف صورتك.",
-            )}
-          </p>
-        )}
       </SettingsRow>
       <form onSubmit={save}>
         <SettingsRow id="settings-name" label={t(lang, "Full name", "الاسم الكامل")}>
@@ -246,7 +145,7 @@ export function ProfileSettings({
             className="settings-input"
             autoComplete="name"
             dir="auto"
-            readOnly={saving || photoBusy}
+            readOnly={saving}
             value={draft.name}
             maxLength={150}
             onChange={(event) => update("name", event.target.value)}
@@ -257,7 +156,7 @@ export function ProfileSettings({
             id="settings-username"
             className="settings-input"
             autoComplete="username"
-            readOnly={saving || photoBusy}
+            readOnly={saving}
             value={draft.username}
             required
             maxLength={80}
@@ -297,7 +196,7 @@ export function ProfileSettings({
             id="settings-phone"
             type="tel"
             autoComplete="tel"
-            readOnly={saving || photoBusy}
+            readOnly={saving}
             className="settings-input"
             value={draft.phone}
             maxLength={30}
@@ -326,7 +225,7 @@ export function ProfileSettings({
             className="settings-input settings-textarea"
             maxLength={240}
             dir="auto"
-            readOnly={saving || photoBusy}
+            readOnly={saving}
             value={draft.bio}
             aria-describedby="settings-bio-hint"
             onChange={(event) => update("bio", event.target.value)}
@@ -353,7 +252,7 @@ export function ProfileSettings({
           <button
             type="submit"
             className="settings-button settings-button-primary"
-            disabled={saving || photoBusy || (!dirty && profileReady)}
+            disabled={saving || (!dirty && profileReady)}
           >
             {saving && <Loader2 size={16} className="settings-spinner" aria-hidden="true" />}
             {saving ? t(lang, "Saving…", "جاري الحفظ…") : t(lang, "Save changes", "حفظ التغييرات")}
