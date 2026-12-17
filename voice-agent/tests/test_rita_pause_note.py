@@ -65,7 +65,7 @@ def test_the_free_talk_prompt_explains_both_notes_and_marks_every_line():
     prompt = free_talk_prompt({"name": "German"})
     assert PAUSE_NOTE in prompt and LONG_PAUSE_NOTE in prompt
     assert "answer only [[WAIT]]" in prompt
-    assert "Mark every such line, short ones too" in prompt
+    assert "Mark every line of theirs, whatever language it is in, short ones too" in prompt
     assert "never tell them they did not finish" in " ".join(prompt.split())
 
 

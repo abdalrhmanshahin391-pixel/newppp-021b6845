@@ -1,7 +1,7 @@
 // The free conversation's mark under the learner's sentence (Dec 2026): Uzywa starts her reply with
-// [[OK]] when the sentence they said in the language they learn is right, [[FIX]] when it has a
-// real mistake or stops unfinished, and nothing for Arabic or mixed lines. The voice worker keeps
-// the mark out of her voice (rita_grammar_mark.py); the page reads it from the model's text and
+// [[OK]] when the sentence they said is right (judged in the language they said it in: grammar,
+// word order and words), [[FIX]] when it has a real mistake or stops unfinished. The voice worker
+// keeps the mark out of her voice (rita_grammar_mark.py); the page reads it from the model's text and
 // strips it from what it shows and saves. It comes with the reply, so it costs nothing more.
 //
 // Every line shows a mark: a green check when right, and «?» otherwise. «?» covers a mistake
