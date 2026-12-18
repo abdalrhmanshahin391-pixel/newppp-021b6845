@@ -436,7 +436,27 @@ try {
           { timeout: 8000 },
         )
         .catch(() => {});
-      assert.equal(await page.locator(".uz-hood-number [data-count]").innerText(), "75");
+      const hood = await page.evaluate(async () => {
+        const li = document.querySelector(".uz-hood-measured");
+        const r = li.getBoundingClientRect();
+        const t0 = performance.now();
+        const frame = await Promise.race([
+          new Promise((ok) => requestAnimationFrame(() => ok(performance.now() - t0))),
+          new Promise((ok) => setTimeout(() => ok(-1), 1000)),
+        ]);
+        return {
+          top: Math.round(r.top),
+          bottom: Math.round(r.bottom),
+          vh: innerHeight,
+          frameMs: frame,
+          text: li.querySelector("[data-count]")?.textContent,
+        };
+      });
+      assert.equal(
+        hood.text,
+        "75",
+        `${tag}: Under the hood counts to 75 (${JSON.stringify(hood)})`,
+      );
 
       // The order at a glance: the top of each section.
       for (const [selector, name] of [
