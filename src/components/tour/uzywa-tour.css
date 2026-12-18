@@ -1,29 +1,44 @@
-/* The tour of Uzywa: a dark sky with two soft lights that drift from slide to slide, white type,
+/* The tour of Uzywa: a window of dark sky with two soft lights that drift from slide to slide, white type,
    and one small calm drawing per slide in the product's own ink, white and cube blue. */
 .uzt {
+  /* A square window in the middle of the page, never the whole screen. Everything inside sizes
+     itself by the window (cqw, cqh), not by the screen. */
   position: fixed;
   inset: 0;
-  width: 100%;
-  height: 100%;
+  width: min(640px, calc(100cqw - 24px));
+  height: min(680px, calc(100dvh - 32px));
   max-width: none;
   max-height: none;
-  margin: 0;
+  margin: auto;
   padding: 0;
-  border: 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 28px;
   overflow: hidden;
+  container-type: size;
   background: #0b0b0f;
   color: #fff;
   font-family: var(--font-grotesk), Arial, sans-serif;
+  box-shadow:
+    0 32px 90px rgba(0, 0, 0, 0.45),
+    0 2px 10px rgba(0, 0, 0, 0.25);
   -webkit-tap-highlight-color: transparent;
   animation: uzt-open 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 .uzt::backdrop {
-  background: #0b0b0f;
+  background: rgba(10, 10, 14, 0.58);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  animation: uzt-shade 0.4s ease both;
 }
 @keyframes uzt-open {
   from {
     opacity: 0;
-    transform: scale(0.985);
+    transform: translateY(14px) scale(0.97);
+  }
+}
+@keyframes uzt-shade {
+  from {
+    opacity: 0;
   }
 }
 .uzt button {
@@ -44,7 +59,7 @@
 }
 .uzt-light {
   position: absolute;
-  width: 78vmax;
+  width: 78cqmax;
   aspect-ratio: 1;
   border-radius: 50%;
   translate: -50% -50%;
@@ -61,7 +76,7 @@
 .uzt-light-b {
   left: var(--bx);
   top: var(--by);
-  width: 58vmax;
+  width: 58cqmax;
   background: radial-gradient(closest-side, rgba(120, 165, 255, 0.18), rgba(120, 165, 255, 0) 100%);
   animation: uzt-breathe 11s ease-in-out -4s infinite alternate;
 }
@@ -86,10 +101,7 @@
   display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto;
   height: 100%;
-  max-width: 1160px;
-  margin-inline: auto;
-  padding: max(12px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right))
-    max(16px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left));
+  padding: 14px 20px 18px;
 }
 .uzt-steps {
   display: flex;
@@ -186,9 +198,9 @@
   display: grid;
   grid-template-rows: minmax(0, auto) auto;
   align-content: center;
-  gap: clamp(14px, 3vh, 32px);
+  gap: clamp(14px, 3cqh, 32px);
   min-height: 0;
-  padding-block: clamp(8px, 2vh, 24px);
+  padding-block: clamp(8px, 2cqh, 24px);
   text-align: center;
 }
 .uzt[dir="rtl"] .uzt-slide {
@@ -245,7 +257,7 @@
 }
 .uzt-title {
   margin: 10px 0 12px;
-  font-size: clamp(30px, 5.2vw, 58px);
+  font-size: clamp(28px, 6cqw, 40px);
   font-weight: 600;
   line-height: 1.08;
   letter-spacing: -0.025em;
@@ -259,7 +271,7 @@
   max-width: 30em;
   margin: 0 auto;
   color: rgba(255, 255, 255, 0.72);
-  font-size: clamp(15px, 1.5vw, 18px);
+  font-size: clamp(15px, 2.6cqw, 17px);
   line-height: 1.6;
   text-wrap: pretty;
 }
@@ -389,33 +401,7 @@
   background: rgba(255, 255, 255, 0.08);
 }
 
-/* Wide screens: the words on the reading side, the drawing beside them */
-@media (min-width: 900px) and (min-height: 560px) {
-  .uzt-frame {
-    padding-inline: 40px;
-  }
-  .uzt-slide {
-    grid-template-rows: none;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-    align-items: center;
-    gap: 56px;
-    text-align: start;
-  }
-  .uzt-copy {
-    order: -1;
-    max-width: 500px;
-  }
-  .uzt-body {
-    margin: 0;
-  }
-  .uzt-chips {
-    justify-content: flex-start;
-  }
-  .uzt-bottom {
-    padding-top: 16px;
-  }
-}
-@media (max-width: 420px) {
+@container (max-width: 420px) {
   .uzt-end .uzt-again {
     padding: 0 12px;
   }
@@ -434,7 +420,7 @@
   position: relative;
   display: grid;
   place-items: center;
-  width: min(52vw, 34vh, 300px);
+  width: min(52cqw, 34cqh, 300px);
   aspect-ratio: 1;
 }
 .uzt-ring {
@@ -471,7 +457,7 @@
 /* Emith in a pale round light */
 .uzt-emith-art {
   position: relative;
-  width: min(62vw, 36vh, 340px);
+  width: min(62cqw, 36cqh, 340px);
   aspect-ratio: 1;
 }
 .uzt-emith-disc {
@@ -515,7 +501,7 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
-  width: min(86vw, 380px);
+  width: min(86cqw, 380px);
   padding: 18px;
 }
 .uzt-bubble {
@@ -641,7 +627,7 @@
 }
 .uzt-word-pop {
   position: relative;
-  width: min(78vw, 290px);
+  width: min(78cqw, 290px);
   padding: 16px 18px;
   text-align: start;
   animation: uzt-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both;
@@ -677,7 +663,7 @@
 
 /* The lessons' road */
 .uzt-road {
-  width: min(64vw, 30vh, 280px);
+  width: min(64cqw, 30cqh, 280px);
   height: auto;
   overflow: visible;
 }
@@ -748,7 +734,7 @@
 /* Flashcards */
 .uzt-cards {
   position: relative;
-  width: min(78vw, 300px);
+  width: min(78cqw, 300px);
   aspect-ratio: 300 / 230;
 }
 .uzt-flash {
@@ -818,8 +804,8 @@
   position: relative;
   display: flex;
   justify-content: center;
-  width: clamp(34px, 9vw, 44px);
-  height: min(var(--h), 22vh);
+  width: clamp(34px, 9cqw, 44px);
+  height: min(var(--h), 22cqh);
   border-radius: 6px 6px 3px 3px;
   background:
     linear-gradient(
@@ -871,7 +857,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
-  width: min(62vw, 28vh, 250px);
+  width: min(62cqw, 28cqh, 250px);
 }
 .uzt-tile {
   display: grid;
@@ -881,7 +867,7 @@
   border-radius: 16px;
   background: rgba(255, 255, 255, 0.06);
   color: rgba(255, 255, 255, 0.85);
-  font-size: clamp(20px, 3.6vh, 30px);
+  font-size: clamp(20px, 3.6cqh, 30px);
   font-weight: 700;
   animation: uzt-pop 0.5s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s) both;
 }
@@ -899,30 +885,30 @@
   white-space: nowrap;
 }
 
-/* Short screens (a small phone, a phone on its side): smaller drawings and type. */
-@media (max-height: 720px) and (max-width: 899px) {
+/* A short or narrow window (a phone, a phone on its side): smaller drawings and type. */
+@container (max-height: 640px) or (max-width: 480px) {
   .uzt-cube-art {
-    width: min(52vw, 26vh, 300px);
+    width: min(52cqw, 26cqh, 300px);
   }
   .uzt-emith-art {
-    width: min(62vw, 27vh, 340px);
+    width: min(62cqw, 27cqh, 340px);
   }
   .uzt-road {
-    width: min(64vw, 24vh, 280px);
+    width: min(64cqw, 24cqh, 280px);
   }
   .uzt-tiles {
-    width: min(62vw, 24vh, 250px);
+    width: min(62cqw, 24cqh, 250px);
     gap: 7px;
   }
   .uzt-cards {
-    width: min(70vw, 240px);
+    width: min(70cqw, 240px);
   }
   .uzt-book {
-    height: min(var(--h), 18vh);
+    height: min(var(--h), 18cqh);
   }
   .uzt-title {
     margin: 6px 0 8px;
-    font-size: clamp(26px, 7vw, 34px);
+    font-size: clamp(26px, 7cqw, 34px);
   }
   .uzt-body {
     font-size: 15px;

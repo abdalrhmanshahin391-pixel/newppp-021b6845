@@ -1,6 +1,14 @@
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { X } from "lucide-react";
-import { closeStrip, openUzywaTour, stripClosed, TOUR_OPEN_EVENT } from "@/lib/uzywa-tour";
+import { useAuth } from "@/hooks/useAuth";
+import {
+  closeStrip,
+  markAutoOpened,
+  mayAutoOpen,
+  openUzywaTour,
+  stripClosed,
+  TOUR_OPEN_EVENT,
+} from "@/lib/uzywa-tour";
 import "./tour-strip.css";
 
 const UzywaTour = lazy(() => import("./UzywaTour").then((m) => ({ default: m.UzywaTour })));
@@ -57,10 +65,27 @@ export function TourStrip({ arabic }: { arabic: boolean }) {
   );
 }
 
-/** Mounted once for the whole site: opens the tour whenever anything asks for it. */
+/** How long a signed-out visitor sees the page before the tour opens by itself. */
+const AUTO_OPEN_MS = 2000;
+
+/**
+ * Mounted once for the whole site: opens the tour whenever anything asks for it, and once by
+ * itself for a signed-out visitor two seconds after the page opens.
+ */
 export function TourLauncher() {
   const [open, setOpen] = useState(false);
   const returnTo = useRef<HTMLElement | null>(null);
+  const { user, loading } = useAuth();
+  const signedOut = !loading && !user;
+  useEffect(() => {
+    if (!signedOut || open) return;
+    const id = window.setTimeout(() => {
+      if (!mayAutoOpen(window.location.pathname)) return;
+      markAutoOpened();
+      openUzywaTour();
+    }, AUTO_OPEN_MS);
+    return () => window.clearTimeout(id);
+  }, [signedOut, open]);
   useEffect(() => {
     const onOpen = () => {
       returnTo.current = document.activeElement as HTMLElement | null;
