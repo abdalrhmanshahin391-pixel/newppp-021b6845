@@ -350,6 +350,8 @@ export function StudyWhiteboard({
   const [finished, setFinished] = useState(false);
   // The voice time ran out (calls and the board share it): the board stops here.
   const [timeOver, setTimeOver] = useState(false);
+  // The plan has no whiteboard (Uzywa Lite): a kind note and the plans, no "try again".
+  const [notInPlan, setNotInPlan] = useState(false);
   const timeOverRef = useRef(false);
   const [voiceNote, setVoiceNote] = useState("");
   const [expanded, setExpanded] = useState(false);
@@ -418,6 +420,13 @@ export function StudyWhiteboard({
       if (!response.ok) {
         if (mounted.current) {
           if (response.timeOver) stopForTime();
+          if (response.notInPlan) {
+            timeOverRef.current = true;
+            setNotInPlan(true);
+            setHandsFree(false);
+            setAsking(false);
+            return;
+          }
           setProblem(response.message);
         }
         return;
@@ -720,7 +729,21 @@ export function StudyWhiteboard({
           )}
         </div>
         <footer className="wb-footer" ref={footer}>
-          {timeOver && !busy ? (
+          {notInPlan && !busy ? (
+            <div className="wb-status" role="alert">
+              <span>
+                {lt(
+                  "شرح السبورة مش ضمن باقتك. الدروس والكتب وإيمث كلهم معك، والسبورة بتلاقيها بباقات الصوت.",
+                  "Whiteboard explanations aren't in your plan. Lessons, books and Emith are all yours; the whiteboard comes with the plans with voice.",
+                )}
+              </span>
+              <a href="/pricing">{lt("شوف الباقات", "See the plans")}</a>
+              <button type="button" onClick={onClose}>
+                {lt("العودة للدرس", "Back to the lesson")}
+              </button>
+            </div>
+          ) : null}
+          {timeOver && !busy && !notInPlan ? (
             <div className="wb-status" role="alert">
               <span>
                 {lt("خلص وقتك ولا يمكنك الإكمال.", "Your time is used up, so you can't go on.")}
@@ -788,7 +811,7 @@ export function StudyWhiteboard({
               )}
             </div>
           )}
-          {!timeOver && (
+          {!timeOver && !notInPlan && (
             <form
               className="wb-ask"
               dir="ltr"

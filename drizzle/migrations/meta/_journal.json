@@ -323,6 +323,13 @@
       "when": 1797509946483,
       "tag": "0045_no_voice_term_plans",
       "breakpoints": true
+    },
+    {
+      "idx": 46,
+      "version": "7",
+      "when": 1797510006483,
+      "tag": "0046_uzywa_lite_plans",
+      "breakpoints": true
     }
   ]
 }

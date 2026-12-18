@@ -16,7 +16,8 @@ export type PlanFeature =
   | "feature_archive_qgen"
   | "feature_all_in_one"
   | "feature_ai_import"
-  | "feature_review";
+  | "feature_review"
+  | "feature_whiteboard";
 
 const LABEL: Record<QuotaKind, string> = {
   summaries: "summaries",
@@ -48,6 +49,7 @@ const FEATURE_LABEL: Record<PlanFeature, string> = {
   feature_all_in_one: "All-in-One",
   feature_ai_import: "AI import",
   feature_review: "Spaced repetition",
+  feature_whiteboard: "Whiteboard explanations",
 };
 
 /** One lifetime bucket — allowances count down and never reset. */
@@ -127,6 +129,9 @@ async function mergeClaimedOffer(userId: string, plan: PlanRow | null): Promise<
   ]) {
     out[flag] = Boolean((plan as any)[flag]) || Boolean((offerPlan as any)[flag]);
   }
+  // Missing (before its migration) means included, so only two explicit "no"s leave it out.
+  out["feature_whiteboard"] =
+    (plan as any).feature_whiteboard !== false || (offerPlan as any).feature_whiteboard !== false;
   out["name"] = `${(plan as any).name} + ${(offerPlan as any).name}`;
   return out as PlanRow;
 }
@@ -222,6 +227,15 @@ export async function assertFeature(userId: string, feature: PlanFeature) {
       `${FEATURE_LABEL[feature]} is not part of the ${plan.name} plan. Open the Plans page to upgrade.`,
     );
   }
+}
+
+/**
+ * Whether the student's plan includes this tool. A plan without the column (before its migration
+ * ran) includes it, as does an admin; only an explicit `false` leaves it out.
+ */
+export async function planIncludes(userId: string, feature: PlanFeature): Promise<boolean> {
+  const { admin, plan } = await loadPlan(userId);
+  return admin || !plan || plan[feature] !== false;
 }
 
 /** Records a successful use so the counter stays honest. */

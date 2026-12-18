@@ -1,7 +1,7 @@
-// The plans without voice on the pricing page (Dec 2026): lessons, books and Emith in writing,
-// paid for 3 months, 7 months or a year. They sit in a row of their own under the Uzywa plans,
-// in the same cards (24px corners, 16px figure tiles, the pill), so the row of plans with calls
-// keeps its five columns and its table. Every figure comes from the plan in the admin.
+// Uzywa Lite on the pricing page (Dec 2026): lessons, books and Emith in writing, paid for 3
+// months, 7 months or a year, shown under "Without voice" with Books Reader. Same cards as the
+// plans with voice (24px corners, 16px figure tiles, the pill). Every figure comes from the plan
+// in the admin.
 import { Check, Minus } from "lucide-react";
 import { periodSuffix, planBillingMonths } from "@/lib/plan-billing";
 
@@ -20,13 +20,12 @@ type StudyTermPlan = {
 const INCLUDED = [
   "Path lessons and exercises",
   "Books, with Emith beside every page",
-  "Whiteboard explanations, in writing",
   "Flashcards, quizzes and word games",
 ];
 
 const NOT_INCLUDED = [
-  "No calls: free conversation and lessons by voice",
-  "No voice on the whiteboard",
+  "No voice: free conversation and lessons by voice",
+  "No whiteboard explanations",
 ];
 
 const SYMBOL: Record<string, string> = { USD: "$", EUR: "€", GBP: "£", JOD: "JD " };
@@ -60,11 +59,11 @@ export function StudyTermPlans({
         id="study-terms-title"
         className="text-[28px] font-[450] leading-[1.06] tracking-[-0.035em] md:text-[34px]"
       >
-        Lessons and books, no calls
+        Uzywa Lite
       </h2>
       <p className="mt-3 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
-        Everything in writing, for less: lessons, books and Emith. Pay for 3 months, 7 months or a
-        year; it renews at the end unless you cancel.
+        Everything in writing, for less: lessons, books and Emith. Pay once for 3 months, 7 months
+        or a year; it renews at the end unless you cancel.
       </p>
       <div className="mt-8 grid gap-4 md:grid-cols-3">
         {sorted.map((p) => {
