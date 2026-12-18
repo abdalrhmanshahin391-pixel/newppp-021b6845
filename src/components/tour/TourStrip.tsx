@@ -15,16 +15,23 @@ const UzywaTour = lazy(() => import("./UzywaTour").then((m) => ({ default: m.Uzy
 
 /**
  * The thin ink strip above the header that invites a visitor to the tour. It comes in after the
- * page has drawn (it reads this browser's choice first) and shows on every visit until its × is
- * pressed. «Resources» and the phone menu still open the tour after that.
+ * page has drawn and the sign-in is known. A signed-out visitor sees it on every visit, and its ×
+ * hides it only for that visit; a signed-in member keeps it until they press its ×. «Resources»
+ * and the phone menu still open the tour after that.
  */
 export function TourStrip({ arabic }: { arabic: boolean }) {
   const [shown, setShown] = useState(false);
+  const { user, loading } = useAuth();
+  const signedIn = !!user;
   useEffect(() => {
-    if (stripClosed()) return;
+    if (loading) return;
+    if (stripClosed(signedIn)) {
+      setShown(false);
+      return;
+    }
     const id = window.setTimeout(() => setShown(true), 400);
     return () => window.clearTimeout(id);
-  }, []);
+  }, [loading, signedIn]);
 
   return (
     <div className="uz-tour-strip" data-shown={shown} dir={arabic ? "rtl" : "ltr"}>
@@ -53,7 +60,7 @@ export function TourStrip({ arabic }: { arabic: boolean }) {
             className="uz-tour-strip-close"
             aria-label={arabic ? "إخفاء" : "Hide"}
             onClick={() => {
-              closeStrip();
+              closeStrip(signedIn);
               setShown(false);
             }}
           >
@@ -69,8 +76,8 @@ export function TourStrip({ arabic }: { arabic: boolean }) {
 const AUTO_OPEN_MS = 2000;
 
 /**
- * Mounted once for the whole site: opens the tour whenever anything asks for it, and once by
- * itself for a signed-out visitor two seconds after the page opens.
+ * Mounted once for the whole site: opens the tour whenever anything asks for it, and by itself for
+ * a signed-out visitor two seconds after the site opens, once per visit.
  */
 export function TourLauncher() {
   const [open, setOpen] = useState(false);
