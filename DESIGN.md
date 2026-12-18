@@ -57,16 +57,15 @@ feature sections: we used their sizes and timings, not their code, words, icons 
     phase travels one screen width every 7s. It starts when the section's top is 55% down the
     screen and stops off screen or in a hidden tab.
   - **Drift:** the row slides 250px left while the section crosses the screen, tied to the scroll.
-- **Rows:** five features: talk, keep every word, study, lessons, games. Each has a 42px title
+- **Rows:** four features: keep every word, study, lessons, games. (The "Talk it through" row, a
+  drawn chat with a tappable German phrase, was removed in Dec 2026 at the owner's request: free
+  talk now has its own section with the owner's screen recording, see `FeatureVideos` below.) Each has a 42px title
   (28px on phones) that links to the page, a description and a square picture (corners 36px, 24px
   on phones). Desktop: copy in 4 of 12 columns, picture in 6, 120px between rows. Phones: centred,
   copy above the picture.
   - **Letters:** when a title's top is 85% down the screen, its description fades in letter by
     letter: 0.1s each, 0.005s apart.
 - **Pictures:**
-  - **Talk:** on black, the learner's line («كيف أحكي بدي ماي بالألماني؟»), the live cube speaking,
-    then Uzywa's reply. The German in it is a button: it opens its meaning and how to say it (it
-    opens by itself the first time).
   - **Keep every word:** the saved words fill in one by one, then fold into a fanned stack of
     flashcards. The button switches between the list and the cards.
   - **Study:** a real screenshot of the study page (`public/home/features/study.webp`, sample
@@ -2770,30 +2769,25 @@ feels full when it opens.
   sits under the footer, so the footer's last links («Cookie settings» too) scroll clear of it. `scripts/check-emith-tips.mjs` checks it at
   360–1280 in Arabic and English, in Chromium and WebKit.
 
-## The free-talk film on the home page (`FeatureFilm`)
+## The owner's screen recordings on the home page (`FeatureVideos`)
 
-A short film that shows free talk at work, on the home page right after the features section
-(first in the lazy group, before the topics strip). It plays by itself like the explainers on big
-product sites: there is no play, pause, seek or skip, and nothing in it can be pressed. Its one
-button is the "Try free talk" link under it.
+Right after the feature rows, two separate sections, each with one of the owner's own screen
+recordings of the real app (Dec 2026). The recordings are used as they are, not redrawn: the owner
+asked for their videos, not a recreation (a drawn film, `FeatureFilm`, was tried and removed).
 
-- **Look:** the same black card and white star field as the tour (`#0c0c10`, `SplashField`), with a
-  drawn copy of the app inside: chat on the left, the board on the right (on a phone the board is a
-  sheet that slides up over the chat, and the chat steps back while it is up).
-- **Story, one 35 s turn:** the learner asks out loud for philosophy words "on the right"; Uzywa
-  answers and writes a guide on the board (Arabic/English | German table and a "watch out" line);
-  the learner selects the rows, Emith's wheel opens, the pointer presses Flashcards (three cards turn
-  over to their meaning), then Practice (two questions, the right answer turns green); an end card
-  says it all came from one conversation, and the turn starts again.
-- **Under the film:** three chapter names (Free talk, Flashcards, Exercises) with a thin bar that
-  fills with each chapter, and one changing line that says what the chapter shows. They are not
-  buttons.
-- **Timing:** all moments live in `feature-film.ts` (`CUES`, `CHAPTERS`); the component re-draws only
-  at a cue. The film waits while it is off screen or the tab is hidden, and goes on from where it
-  was.
-- **Sizes:** a wide stage (1040 x 620) from 680 px of room, a narrow one (380 x 700) below that,
-  scaled to fit. The pointer is an arrow on the wide stage and a finger dot on the narrow one; its
-  spots (`SPOTS`) match the CSS geometry, and `scripts/check-feature-film.mjs` checks that it lands
-  on the rows, the chips and the right answers.
-- **Words:** in the UI language (Arabic or English), as in the tour. Screen readers get a one-line
-  summary of the film instead of the drawn app.
+- **Free talk:** the learner asks for philosophy words "on the right" and Uzywa writes them on the
+  board. **Flashcards and practice:** the learner selects words on the board, taps Emith, and gets
+  flashcards and multiple-choice practice.
+- **Each section:** a small pill (mic or layers icon), a 42px heading (30px on phones), a short
+  text, three numbered steps and a black "Try free talk" link to `/rita-conversations`, beside the
+  recording in a soft grey frame (32px corners). The second section is mirrored and sits on a light
+  grey band so the two read apart. Under 1024px the copy sits above the recording; on phones the
+  recording takes the full width.
+- **Playback:** muted, looping, inline on iPhone, no controls and nothing to press (it should not
+  look like a player). It loads only as it nears the screen and pauses off screen. If a phone
+  refuses autoplay (Low Power Mode), the first frame stays as a picture.
+- **Files:** `public/home/videos/`, made from the originals with no sound, 30 fps: 960px wide for
+  phones and 1600px for larger screens, each as MP4 (H.264) and WebM (VP9), plus a poster frame.
+  To swap a recording, replace these files from the new original with the same names and sizes.
+- **Words:** in the UI language (Arabic or English).
+- **Check:** `scripts/check-feature-videos.mjs` (Chromium and WebKit in CI).

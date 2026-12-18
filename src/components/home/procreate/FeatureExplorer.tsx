@@ -10,7 +10,6 @@ import {
   Star,
   type LucideIcon,
 } from "lucide-react";
-import { RitaCube } from "@/components/rita-study/RitaCube";
 import { useActiveLanguage } from "@/lib/language-scope";
 import { driftOffset, waveOffset, wavePhase } from "./feature-explorer";
 import { useOnceInView, useReducedMotion } from "./ag-hooks";
@@ -35,16 +34,8 @@ type Feature = {
 };
 
 const FEATURES: Feature[] = [
-  {
-    id: "talk",
-    title: "Talk it through",
-    text: "Speak English or German out loud and Uzywa answers in Jordanian Arabic or in English, in a sentence or two. Tap any foreign word in her reply to see what it means and how to say it.",
-    to: "/rita-conversations",
-    label:
-      "A learner asks Uzywa how to say something in German, and taps the answer for its meaning",
-    live: true,
-    media: <TalkScene />,
-  },
+  // Dec 2026: the "Talk it through" row is gone; free talk has its own section with the owner's
+  // screen recording right after this one (`FeatureVideos`).
   {
     id: "words",
     title: "Keep every word",
@@ -316,79 +307,6 @@ function useSteps(times: number[]) {
     setStep(next);
   };
   return { host, step, setStep: choose };
-}
-
-/**
- * The learner asks in Arabic, Uzywa answers with the German sentence, and the German is a word you
- * can tap: it opens its meaning and how to say it (it opens by itself the first time).
- */
-function TalkScene() {
-  const levels = useRef({ input: 0, output: 0 });
-  const { host, step, setStep } = useSteps([300, 1300, 2700]);
-  const [live, setLive] = useState(false);
-  // Uzywa "speaks" while her line is on screen: a soft, made-up voice level for the cube.
-  useEffect(() => {
-    const el = host.current;
-    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    let raf = 0;
-    const start = performance.now();
-    const tick = (now: number) => {
-      const t = (now - start) / 1000;
-      const syllable = Math.max(0, Math.sin(t * 7.3)) * (0.55 + 0.45 * Math.sin(t * 1.9));
-      levels.current.output = t % 6 < 3.6 ? syllable : 0;
-      raf = requestAnimationFrame(tick);
-    };
-    const io = new IntersectionObserver(([entry]) => {
-      cancelAnimationFrame(raf);
-      raf = 0;
-      setLive(entry.isIntersecting);
-      if (entry.isIntersecting) raf = requestAnimationFrame(tick);
-      else levels.current.output = 0;
-    });
-    io.observe(el);
-    return () => {
-      cancelAnimationFrame(raf);
-      io.disconnect();
-    };
-  }, [host]);
-  const open = step >= 3;
-  return (
-    <div ref={host} className="uz-fx-scene uz-fx-talk" data-step={step}>
-      <p className="uz-fx-bubble uz-fx-me" dir="rtl" lang="ar" data-in={step >= 1 || undefined}>
-        كيف أحكي بدي ماي بالألماني؟
-      </p>
-      <div className="uz-fx-talk-cube">
-        <RitaCube levelsRef={levels} mode="speaking" label="" active={live} />
-      </div>
-      <div className="uz-fx-her-wrap" data-in={step >= 2 || undefined}>
-        <p className="uz-fx-bubble uz-fx-her" dir="rtl" lang="ar">
-          بنقول{" "}
-          <button
-            type="button"
-            className="uz-fx-word-chip"
-            dir="ltr"
-            lang="de"
-            aria-expanded={open}
-            aria-controls="uz-fx-meaning"
-            onClick={() => setStep(open ? 2 : 3)}
-          >
-            Ich möchte Wasser
-          </button>
-        </p>
-        <div id="uz-fx-meaning" className="uz-fx-meaning" data-open={open || undefined}>
-          <p className="uz-fx-meaning-term" lang="de">
-            Ich möchte Wasser
-          </p>
-          <p dir="rtl" lang="ar">
-            بدي ماي
-          </p>
-          <p className="uz-fx-meaning-say" dir="rtl" lang="ar">
-            بتنلفظ: إِش مُوشته ڤاسَر
-          </p>
-        </div>
-      </div>
-    </div>
-  );
 }
 
 // Saved words in the learner's language (English while none is chosen).

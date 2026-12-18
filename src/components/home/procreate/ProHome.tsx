@@ -4,7 +4,9 @@ import { FeatureExplorer } from "./FeatureExplorer";
 import { IntroCard } from "./IntroCard";
 import { UltraHero } from "./UltraHero";
 
-const FeatureFilm = lazy(() => import("./FeatureFilm").then((m) => ({ default: m.FeatureFilm })));
+const FeatureVideos = lazy(() =>
+  import("./FeatureVideos").then((m) => ({ default: m.FeatureVideos })),
+);
 const TopicsStrip = lazy(() => import("./TopicsStrip").then((m) => ({ default: m.TopicsStrip })));
 const AppWindow = lazy(() => import("./AppWindow").then((m) => ({ default: m.AppWindow })));
 const UnderTheHood = lazy(() =>
@@ -15,8 +17,9 @@ const EmithShowcase = lazy(() =>
 );
 
 /**
- * Home page: white surface, ink text, black, white and greys. Uzywa first, then what she does, a
- * film of free talk turning into flashcards and exercises (Dec 2026), the library and how it works, and Emith, Uzywa's study partner, to close. (The «Ask Uzywa anything»
+ * Home page: white surface, ink text, black, white and greys. Uzywa first, then what she does, the
+ * owner's two screen recordings of free talk and of flashcards and practice made from it (Dec
+ * 2026), the library and how it works, and Emith, Uzywa's study partner, to close. (The «Ask Uzywa anything»
  * list, the voice band, the sticker shelf, the questions and the closing invitation were removed in
  * Nov 2026 at the owner's request.)
  */
@@ -29,7 +32,7 @@ export function ProHome() {
       <noscript>
         <style>
           {
-            ".rita-reveal{opacity:1!important;transform:none!important}.uz-ag-ch{visibility:visible!important}.uz-ag-letter{color:inherit!important}.library-shelves .bk-item,.uz-fx-me,.uz-fx-her-wrap,.uz-fx-wordlist li{opacity:1!important;translate:none!important;transform:none!important}"
+            ".rita-reveal{opacity:1!important;transform:none!important}.uz-ag-ch{visibility:visible!important}.uz-ag-letter{color:inherit!important}.library-shelves .bk-item,.uz-fx-wordlist li{opacity:1!important;translate:none!important;transform:none!important}"
           }
         </style>
       </noscript>
@@ -40,7 +43,7 @@ export function ProHome() {
       <FeatureExplorer />
 
       <Suspense fallback={<div className="min-h-[45vh]" aria-hidden="true" />}>
-        <FeatureFilm />
+        <FeatureVideos />
         <TopicsStrip />
         <AppWindow />
         <UnderTheHood />

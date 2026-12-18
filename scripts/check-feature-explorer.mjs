@@ -263,7 +263,7 @@ try {
     await page.screenshot({ path: resolve(out, engine + "-statement-" + width + ".png") });
 
     // The rows: each description waits, then fades in letter by letter from its title.
-    for (let n = 0; n < 5; n++) {
+    for (let n = 0; n < 4; n++) {
       const row = `.uz-fx-row >> nth=${n}`;
       const before = await letters(page, n);
       if ((await page.locator(row).locator(".uz-fx-title").boundingBox()).y > height) {
@@ -289,8 +289,8 @@ try {
       }
       await page.waitForTimeout(early.total * 5 + 300);
       assert.equal((await letters(page, n)).full, early.total, `row ${n}: all in`);
-      if (n < 2) {
-        // The live pictures start once they are well in view (on phones they sit under the text).
+      if (n < 1) {
+        // The live picture start once they are well in view (on phones they sit under the text).
         await page
           .locator(row)
           .locator(".uz-fx-media")
@@ -299,21 +299,6 @@ try {
           });
       }
       if (n === 0) {
-        // Talk: the German opens its meaning by itself, and a tap closes and reopens it.
-        const chip = page.locator(".uz-fx-word-chip");
-        await page.waitForFunction(
-          () =>
-            document.querySelector(".uz-fx-word-chip")?.getAttribute("aria-expanded") === "true",
-          null,
-          { timeout: 6000 },
-        );
-        await chip.click();
-        assert.equal(await chip.getAttribute("aria-expanded"), "false", "a tap closes the meaning");
-        await chip.click();
-        assert.equal(await chip.getAttribute("aria-expanded"), "true", "a tap opens it again");
-        await page.waitForTimeout(300);
-      }
-      if (n === 1) {
         // Words: the list turns into flashcards by itself; the button goes back and forth.
         await page.waitForSelector(".uz-fx-stack[data-shown]", { timeout: 6000 });
         await page.waitForTimeout(700);
@@ -347,11 +332,7 @@ try {
         .evaluate((media) => {
           const box = media.getBoundingClientRect();
           // The study shot runs off the edge on purpose; the drawn panels must fit.
-          return [
-            ...media.querySelectorAll(
-              ".uz-fx-panel, .uz-fx-bubble, .uz-fx-talk-cube, .uz-fx-meaning",
-            ),
-          ].some((el) => {
+          return [...media.querySelectorAll(".uz-fx-panel")].some((el) => {
             const r = el.getBoundingClientRect();
             return (
               r.top < box.top - 0.5 ||
@@ -497,7 +478,7 @@ try {
   await page.waitForTimeout(400);
   assert.deepEqual((await circles(page)).ys, still.ys, "no ripple");
   await page.locator(".uz-fx-row >> nth=2").scrollIntoViewIfNeeded();
-  const all = await letters(page, 4);
+  const all = await letters(page, 3);
   assert.equal(all.full, all.total, "descriptions shown at once, even below the fold");
   assert.equal(await page.locator(".uz-fx-stack[data-shown]").count(), 1, "words shown as cards");
   await page.locator(".uz-lib").scrollIntoViewIfNeeded();
