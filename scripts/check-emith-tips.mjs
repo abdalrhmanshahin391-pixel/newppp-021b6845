@@ -179,6 +179,7 @@ try {
       const open = async (query = "") => {
         const p = await context.newPage();
         p.on("pageerror", (e) => errors.push(e.message));
+        p.on("console", (m) => m.type() === "error" && errors.push("console: " + m.text()));
         await p.goto(`${origin}/?lang=${lang}${query}`);
         await p.waitForTimeout(SETTLE);
         return p;
@@ -187,7 +188,18 @@ try {
 
       // Signed in, no cookie choice yet: the banner, no card, and none after answering it.
       const first = await open();
-      await first.locator("dialog.uz-cookies").waitFor({ state: "visible" });
+      await first
+        .locator("dialog.uz-cookies")
+        .waitFor({ state: "visible", timeout: 8000 })
+        .catch(async (e) => {
+          const body = await first.evaluate(() => document.body.innerHTML.slice(0, 600));
+          throw new Error(
+            `${tag}: no cookie banner. Errors: ${errors.join(" | ")}. Body: ${body}`,
+            {
+              cause: e,
+            },
+          );
+        });
       assert.equal(await first.locator(CARD).count(), 0, `${tag}: no card beside the banner`);
       await first
         .locator("dialog.uz-cookies")
