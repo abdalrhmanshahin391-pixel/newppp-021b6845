@@ -15,8 +15,8 @@ const UzywaTour = lazy(() => import("./UzywaTour").then((m) => ({ default: m.Uzy
 
 /**
  * The thin ink strip above the header that invites a visitor to the tour. It comes in after the
- * page has drawn (it reads this browser's choice first) and stays shut once its × is pressed or
- * the tour was watched to the end. «Resources» and the phone menu still open the tour after that.
+ * page has drawn (it reads this browser's choice first) and shows on every visit until its × is
+ * pressed. «Resources» and the phone menu still open the tour after that.
  */
 export function TourStrip({ arabic }: { arabic: boolean }) {
   const [shown, setShown] = useState(false);

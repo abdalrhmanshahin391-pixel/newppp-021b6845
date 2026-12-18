@@ -29,8 +29,8 @@ function write(key: string) {
   }
 }
 
-/** The strip stays shut once its × was pressed or the tour was seen to its last slide. */
-export const stripClosed = () => read(STRIP_KEY) || read(SEEN_KEY);
+/** The strip shows on every visit until its × is pressed (owner, Dec 2026). */
+export const stripClosed = () => read(STRIP_KEY);
 export const closeStrip = () => write(STRIP_KEY);
 export const markTourSeen = () => write(SEEN_KEY);
 
@@ -55,7 +55,7 @@ const QUIET_PAGES = [
  * the strip or watched the tour, not on the quiet pages, and not over another open window.
  */
 export function mayAutoOpen(pathname: string) {
-  if (read(AUTO_KEY) || stripClosed()) return false;
+  if (read(AUTO_KEY) || read(SEEN_KEY) || stripClosed()) return false;
   if (
     QUIET_PAGES.some(
       (p) => pathname === p || pathname.startsWith(p + "/") || pathname.startsWith(p + "."),

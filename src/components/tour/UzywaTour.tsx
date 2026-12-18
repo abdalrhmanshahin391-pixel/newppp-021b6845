@@ -11,15 +11,17 @@ import { createPortal } from "react-dom";
 import { useTranslation } from "react-i18next";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { UzyraWordmark } from "@/components/brand/UzyraWordmark";
-import { RitaCube } from "@/components/rita-study/RitaCube";
+import { SplashField } from "@/components/language/SplashField";
 import { StartLearningLink } from "@/components/StartLearningLink";
 import { UZYRA_MARK_PATHS, UZYRA_MARK_VIEWBOX } from "@/lib/brand";
 import { markTourSeen } from "@/lib/uzywa-tour";
 import "./uzywa-tour.css";
 
 /**
- * The tour of Uzywa (Dec 2026, the owner's request): ten slides on a dark sky in a square window
- * over the page (the shade around it closes it), that turn with a swipe, the arrows, the keys or the bar of steps at the top. Each slide is either
+ * The tour of Uzywa (Dec 2026, the owner's request): ten slides in a square window over the page
+ * (the shade around it closes it), on the books page's black with its field of white marks ringing
+ * out from each slide's drawing. They turn with a swipe, the arrows, the keys or the bar of steps
+ * at the top. Each slide is either
  * Emith with a few lines, or a few lines with a small calm drawing of the feature behind them,
  * drawn here from the product's own pieces (its cube, its chat bubbles, its wheel's names). No
  * screenshots, so nothing goes stale when a page changes.
@@ -28,8 +30,6 @@ import "./uzywa-tour.css";
 type Lang = "ar" | "en";
 type Slide = {
   id: string;
-  /** Where the two lights in the sky sit for this slide (percent of the screen). */
-  sky: [number, number, number, number];
   kicker: Record<Lang, string>;
   title: Record<Lang, string>;
   body: Record<Lang, string>;
@@ -37,18 +37,21 @@ type Slide = {
   extra?: (lang: Lang) => ReactNode;
 };
 
+/** A ring opens out from the drawing this often, in seconds (the books page's pace). */
+const RING_EVERY_S = 2.6;
+
 const EMITH = (pose: string) => `/media/home/emith/emith-${pose}.webp`;
 
-function CubeArt() {
-  const levels = useRef({ input: 0, output: 0 });
+/** The Uzyra mark in white, with a soft light under it; the field's rings open out from it. */
+function MarkArt() {
   return (
-    <div className="uzt-cube-art" aria-hidden="true">
-      <span className="uzt-ring uzt-ring-1" />
-      <span className="uzt-ring uzt-ring-2" />
-      <span className="uzt-ring uzt-ring-3" />
-      <span className="uzt-cube-box">
-        <RitaCube levelsRef={levels} mode="idle" label="" />
-      </span>
+    <div className="uzt-mark-art" aria-hidden="true">
+      <span className="uzt-mark-glow" />
+      <svg viewBox={UZYRA_MARK_VIEWBOX} focusable="false">
+        {UZYRA_MARK_PATHS.map((d) => (
+          <path key={d.slice(0, 12)} d={d} />
+        ))}
+      </svg>
     </div>
   );
 }
@@ -261,18 +264,16 @@ function TilesArt() {
 const SLIDES: Slide[] = [
   {
     id: "hello",
-    sky: [30, 30, 70, 75],
     kicker: { ar: "جولة بيوزيوا", en: "A quick tour" },
     title: { ar: "إيمث، شريكتك في دراستك", en: "Emith, your study partner" },
     body: {
       ar: "بدقيقة وحدة بنفرجيك كيف بتتعلّم لغة وإنت بتحكيها.",
       en: "In one minute, see how you learn a language by speaking it.",
     },
-    art: () => <CubeArt />,
+    art: () => <MarkArt />,
   },
   {
     id: "talk",
-    sky: [70, 25, 25, 80],
     kicker: { ar: "محادثة بالصوت", en: "Voice conversation" },
     title: { ar: "احكي، ويوزيوا بترد", en: "Talk, and Uzywa answers" },
     body: {
@@ -283,7 +284,6 @@ const SLIDES: Slide[] = [
   },
   {
     id: "words",
-    sky: [25, 70, 75, 30],
     kicker: { ar: "كلمة بكلمة", en: "Word by word" },
     title: { ar: "اضغط على أي كلمة", en: "Tap any word" },
     body: {
@@ -294,7 +294,6 @@ const SLIDES: Slide[] = [
   },
   {
     id: "emith",
-    sky: [50, 20, 50, 85],
     kicker: { ar: "إيمث", en: "Emith" },
     title: { ar: "اسأل إيمث عن أي جملة", en: "Ask Emith about any sentence" },
     body: {
@@ -306,7 +305,6 @@ const SLIDES: Slide[] = [
   },
   {
     id: "lessons",
-    sky: [80, 60, 20, 35],
     kicker: { ar: "الدروس", en: "Lessons" },
     title: { ar: "طريقك، درس بعد درس", en: "Your road, one lesson at a time" },
     body: {
@@ -317,7 +315,6 @@ const SLIDES: Slide[] = [
   },
   {
     id: "board",
-    sky: [35, 80, 65, 20],
     kicker: { ar: "اشرحلي", en: "Explain" },
     title: { ar: "شرح على اللوح", en: "A lesson on the board" },
     body: {
@@ -328,7 +325,6 @@ const SLIDES: Slide[] = [
   },
   {
     id: "review",
-    sky: [20, 35, 80, 70],
     kicker: { ar: "مراجعة", en: "Review" },
     title: { ar: "اللي بتتعلّمه ما بيضيع", en: "Keep what you learn" },
     body: {
@@ -339,7 +335,6 @@ const SLIDES: Slide[] = [
   },
   {
     id: "library",
-    sky: [65, 75, 30, 25],
     kicker: { ar: "المكتبة", en: "Library" },
     title: { ar: "كتب على قد مستواك", en: "Books at your level" },
     body: {
@@ -350,7 +345,6 @@ const SLIDES: Slide[] = [
   },
   {
     id: "games",
-    sky: [40, 25, 60, 80],
     kicker: { ar: "ألعاب", en: "Games" },
     title: { ar: "العب وتعلّم كلمات", en: "Play with words" },
     body: {
@@ -361,7 +355,6 @@ const SLIDES: Slide[] = [
   },
   {
     id: "go",
-    sky: [50, 40, 50, 60],
     kicker: { ar: "جاهز؟", en: "Ready?" },
     title: { ar: "يلّا نبدأ", en: "Let's begin" },
     body: {
@@ -397,8 +390,7 @@ export function UzywaTour({ onClose }: { onClose: () => void }) {
   }, []);
 
   useEffect(() => {
-    // Seen to the end: the strip stays shut from the next page on (not now, so the focus can go
-    // back to it when the tour closes).
+    // Seen to the end: the tour no longer opens by itself in this browser.
     if (index === last) markTourSeen();
     // The Next button gives way to «Start learning» on the last slide: keep the keys working.
     const el = dialog.current;
@@ -450,7 +442,9 @@ export function UzywaTour({ onClose }: { onClose: () => void }) {
   // ends there).
   const downOnShade = useRef(false);
 
-  const [a, b, c, d] = slide.sky;
+  // The field's rings open out from the drawing, and its marks stay soft behind the words.
+  const artRef = useRef<HTMLDivElement>(null);
+  const copyRef = useRef<HTMLDivElement>(null);
   const count = (n: number) => String(n).padStart(2, "0");
 
   return createPortal(
@@ -471,19 +465,14 @@ export function UzywaTour({ onClose }: { onClose: () => void }) {
         if (e.target === e.currentTarget && downOnShade.current) onClose();
       }}
     >
-      <div
-        className="uzt-sky"
-        aria-hidden="true"
-        style={{
-          ["--ax" as string]: `${a}%`,
-          ["--ay" as string]: `${b}%`,
-          ["--bx" as string]: `${c}%`,
-          ["--by" as string]: `${d}%`,
-        }}
-      >
-        <span className="uzt-light uzt-light-a" />
-        <span className="uzt-light uzt-light-b" />
-        <span className="uzt-dots" />
+      <div className="uzt-sky" aria-hidden="true">
+        <SplashField
+          key={slide.id}
+          origin={artRef}
+          quiet={copyRef}
+          tone="white"
+          ringEvery={RING_EVERY_S}
+        />
       </div>
 
       <div className="uzt-frame">
@@ -532,8 +521,10 @@ export function UzywaTour({ onClose }: { onClose: () => void }) {
             aria-roledescription={ar ? "شريحة" : "slide"}
             aria-label={`${index + 1} / ${SLIDES.length}`}
           >
-            <div className="uzt-art">{slide.art(lang)}</div>
-            <div className="uzt-copy">
+            <div className="uzt-art" ref={artRef}>
+              {slide.art(lang)}
+            </div>
+            <div className="uzt-copy" ref={copyRef}>
               <p className="uzt-kicker">{slide.kicker[lang]}</p>
               <h2 className="uzt-title">{slide.title[lang]}</h2>
               <p className="uzt-body">{slide.body[lang]}</p>
