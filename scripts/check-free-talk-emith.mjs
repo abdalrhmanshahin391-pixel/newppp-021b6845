@@ -184,7 +184,9 @@ try {
     assert.deepEqual(slices, ["meaning", "make_cards", "make_mcq", "word_by_word"], "four slices");
     await shot(page, `${size.name}-wheel`);
 
-    await page.locator('.st-wedge[data-service="meaning"]').click();
+    // A slice is clipped to its ring piece, so click its label, not the middle of its box.
+    const meaning = await page.locator('[data-service="meaning"] .st-wedge-in').boundingBox();
+    await page.mouse.click(meaning.x + meaning.width / 2, meaning.y + meaning.height / 2);
     const card = page.locator(".st-meaning");
     await card.waitFor();
     await page.waitForTimeout(800);
