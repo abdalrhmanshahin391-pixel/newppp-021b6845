@@ -939,7 +939,8 @@ function PricingPage() {
             What you can do with Uzywa
           </h2>
           <p className="mt-3 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
-            Every plan has all of it. Bigger plans give more minutes and requests.
+            Every plan with voice has all of it, and bigger plans give more minutes and requests.
+            Without voice you keep book study and path exercises.
           </p>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {SERVICES.map(({ icon: Icon, title, text }) => (
