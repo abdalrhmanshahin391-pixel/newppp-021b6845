@@ -44,6 +44,28 @@ section. We used its numbers and behaviour, not its code or video.
 - **Not taken from the reference:** its product screens and its logo.
 - **Check:** `scripts/check-intro-card.mjs`.
 
+## Home order and the real-look sections (Dec 2026)
+
+The owner asked for the home page to look like the real site, with the most important and newest
+things first. Order (`ProHome.tsx`, checked by `scripts/check-home-page.mjs`): UltraHero → the
+owner's two screen recordings (`FeatureVideos`) → lessons (`HomeLessons`) → library
+(`HomeLibrary`) → games (`HomeGames`) → Emith → the intro film (`IntroCard`) → Under the hood.
+
+- **Removed:** the feature rows (`FeatureExplorer`, drawn mockups of words, lessons and games), the
+  topic stickers (`TopicsStrip`) and the light library preview (`AppWindow`, `LibraryShelves`).
+  They did not look like the site. The sections below replace them; their old notes stay under
+  for history.
+- **Lessons:** drawn for the home page at the owner's wish («design it yourself»), not a
+  screenshot: copy beside a path card on the lessons page's soft blue, level steps A1–C1, unit 1
+  and its stops (words, grammar with audio, reading with clips, review) in Uzywa's blue.
+- **Library:** the black of /books (`.lb.lb-dark`), the cup of tea, the library's heading, three
+  shelves of covers that are really in the library (German stories by Uzywa, German medical books,
+  English classics), and two real screenshots (`public/home/services/book-sheet.webp`,
+  `book-reader.webp`) taken from the live site with no learner data in them.
+- **Games:** a real screenshot of a Wordcraft round (`public/home/services/wordcraft.webp`) and the
+  three game cards of /games (`.uz-play`, their own colours).
+- Screenshots are real captures of the site; replace them with new captures, never drawings.
+
 ## Home feature section (`FeatureExplorer`)
 
 Under the intro card. Its layout and motion follow the reference landing page's statement and

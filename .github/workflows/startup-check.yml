@@ -22,8 +22,6 @@ on:
       - "scripts/check-intro-card.mjs"
       - "src/components/home/procreate/IntroCard.tsx"
       - "src/components/home/procreate/intro-*"
-      - "scripts/check-feature-explorer.mjs"
-      - "src/components/home/procreate/FeatureExplorer.tsx"
       - "src/components/home/procreate/feature-explorer*"
       - "src/components/home/procreate/ag-*"
       - "src/components/home/procreate/UltraHero.tsx"
@@ -35,9 +33,6 @@ on:
       - "src/components/auth/**"
       - "vite.config.ts"
       - "src/assets/fonts/**"
-      - "src/components/home/procreate/AppWindow.tsx"
-      - "src/components/home/procreate/LibraryShelves.tsx"
-      - "src/components/home/procreate/book-window.css"
       - "src/components/home/procreate/UnderTheHood.tsx"
       - "src/components/home/procreate/under-the-hood.css"
       - "src/components/home/procreate/EmithShowcase.tsx"
@@ -107,7 +102,7 @@ jobs:
         run: node scripts/check-guest-routes.mjs
       - name: Home intro card (scroll growth, film beats, catch-up)
         run: node --test src/components/home/procreate/intro-film.test.ts
-      - name: Home feature section (ripple, drift, letter timing)
+      - name: Home letter timing (shared by Under the hood)
         run: node --test src/components/home/procreate/feature-explorer.test.ts
       - name: Animated canvases (phone pixel ratio, frame pacer)
         run: node --test src/lib/render-quality.test.ts
@@ -129,8 +124,6 @@ jobs:
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-free-talk-emith.mjs
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/check-intro-card.mjs
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-intro-card.mjs
-          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/check-feature-explorer.mjs
-          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-feature-explorer.mjs
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-study-help.mjs --check
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-study-help.mjs --check
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/check-learn-navigation.mjs

@@ -1,0 +1,219 @@
+/*
+ * The home page's library (`HomeLibrary`), in the look of /books since Dec 2026: a black card
+ * (#0c0c10, the library's own black, from library-dark.css via `.lb.lb-dark`) 6px from the page
+ * edges with 36px corners, the white cup of tea, the library's heading, three shelves of real covers
+ * on a faint white rail, a real screenshot of a book opened for study, and a white pill to /books.
+ */
+.uz-hl {
+  padding: 6px;
+  background: #fff;
+}
+.uz-hl-card {
+  --uz-hl-font: "Uzyra Arabic", "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
+  overflow: hidden;
+  padding: 96px clamp(16px, 4vw, 56px) 88px;
+  border-radius: 36px;
+  font-family: var(--uz-hl-font);
+}
+.uz-hl-head {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+.uz-hl .lt-tea {
+  margin-bottom: 18px;
+}
+.uz-hl-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: #f5f5f7;
+  font-size: 15px;
+  font-weight: 500;
+}
+.uz-hl-kicker > span {
+  width: 24px !important;
+  height: 24px !important;
+  padding: 5px;
+  border-radius: 8px;
+  background: #3c82f6;
+  color: #fff;
+}
+.uz-hl .uz-hl-title {
+  margin: 14px 0 0;
+  color: #f5f5f7;
+  font-family: inherit;
+  font-size: 54px;
+  font-weight: 450;
+  line-height: 1.04;
+  letter-spacing: -0.95px;
+}
+.uz-hl[lang="ar"] .uz-hl-title {
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+.uz-hl-lead {
+  max-width: 34em;
+  margin: 18px auto 0;
+  color: #a4a4ae;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Shelves: the library's light titles and faint white rail. */
+.uz-hl-shelves {
+  max-width: 1200px;
+  margin: 24px auto 0;
+}
+.uz-hl .bk-shelf {
+  margin-top: 56px;
+}
+.uz-hl .bk-shelf-title {
+  color: #f5f5f7;
+  font-family: var(--uz-hl-font);
+  font-size: 24px !important;
+  font-weight: 450 !important;
+  letter-spacing: -0.02em;
+}
+.uz-hl[lang="ar"] .bk-shelf-title {
+  letter-spacing: 0;
+}
+.uz-hl .bk-shelf-all {
+  text-decoration: none;
+}
+.uz-hl .bk-board {
+  height: 18px;
+  margin-top: -20px;
+  border-top: 1px solid rgb(255 255 255 / 0.16);
+  border-radius: 0;
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.05), transparent);
+  opacity: 1;
+}
+.uz-hl .bk-item {
+  color: #f5f5f7;
+  text-decoration: none;
+  opacity: 0;
+  translate: 0 28px;
+  transition:
+    opacity 0.5s cubic-bezier(0.23, 1, 0.32, 1),
+    translate 0.7s cubic-bezier(0.23, 1, 0.32, 1),
+    transform 220ms cubic-bezier(0.23, 1, 0.32, 1);
+  transition-delay: calc(var(--n, 0) * 70ms), calc(var(--n, 0) * 70ms), 0s;
+}
+.uz-hl-shelves[data-shown] .bk-item {
+  opacity: 1;
+  translate: 0 0;
+}
+.uz-hl .bk-item:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 6px;
+}
+
+/* A book's page and the reader: real screenshots in their own colours, each with a line under it. */
+.uz-hl-study {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+  gap: 28px;
+  align-items: start;
+  max-width: 1200px;
+  margin: 72px auto 0;
+}
+.uz-hl-fig {
+  margin: 0;
+}
+.uz-hl-shot {
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 0.12);
+  border-radius: 24px;
+  background: #131318;
+  box-shadow: 0 30px 60px -30px rgb(0 0 0 / 0.8);
+}
+.uz-hl-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.uz-hl-caption {
+  margin: 18px 4px 0;
+  color: #a4a4ae;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.uz-hl-caption strong {
+  color: #f5f5f7;
+  font-weight: 600;
+}
+@media (width <= 1023px) {
+  .uz-hl-study {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 760px;
+  }
+  .uz-hl-fig-sheet {
+    order: 2;
+  }
+}
+
+.uz-hl-action {
+  display: flex;
+  justify-content: center;
+  margin-top: 48px;
+}
+.uz-hl-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 52px;
+  padding: 0 28px;
+  border-radius: 999px;
+  background: #fff;
+  color: #121212;
+  font-size: 17px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: transform 0.12s ease;
+}
+.uz-hl-cta:active {
+  transform: scale(0.97);
+}
+.uz-hl-cta:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (width <= 767px) {
+  .uz-hl-card {
+    padding: 64px 16px 64px;
+    border-radius: 24px;
+  }
+  .uz-hl .uz-hl-title {
+    font-size: 34px;
+    letter-spacing: -0.68px;
+  }
+  .uz-hl-lead {
+    font-size: 16px;
+  }
+  .uz-hl .bk-shelf {
+    margin-top: 44px;
+  }
+  .uz-hl .bk-shelf-title {
+    font-size: 19px !important;
+  }
+  .uz-hl .bk-row {
+    margin: 0 -16px;
+    padding-inline: 16px;
+    scroll-padding-inline: 16px;
+  }
+  .uz-hl-study {
+    margin-top: 52px;
+  }
+  .uz-hl-shot {
+    border-radius: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .uz-hl .bk-item {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+}
