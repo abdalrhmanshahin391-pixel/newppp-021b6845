@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { currentConsent, setConsent, type CookieChoice } from "@/lib/cookie-consent";
@@ -31,14 +31,8 @@ const COPY = {
 export function CookieBanner({ onDone }: { onDone: (choice: CookieChoice) => void }) {
   const lang = useUiLanguage();
   const copy = COPY[lang];
-  const ref = useRef<HTMLDialogElement>(null);
   // Opened again from «Cookie settings»: say what the choice is now, so a change is a clear act.
   const [previous] = useState(currentConsent);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (el && !el.open) el.show();
-  }, []);
 
   const choose = (choice: CookieChoice) => {
     setConsent(choice);
@@ -46,8 +40,10 @@ export function CookieBanner({ onDone }: { onDone: (choice: CookieChoice) => voi
   };
 
   return (
+    // Rendered open rather than with show(): show() moves focus into the dialog, and the banner
+    // must not pull a visitor away from what they are reading or typing.
     <dialog
-      ref={ref}
+      open
       className="uz-cookies"
       dir={lang === "ar" ? "rtl" : "ltr"}
       aria-labelledby="uz-cookies-title"
