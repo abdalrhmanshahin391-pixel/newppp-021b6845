@@ -101,7 +101,8 @@ export function isSampleDeckId(id: string) {
 
 const SAMPLE_DECK_DETAILS: Record<string, Pick<SharedDeck, "description" | "emoji" | "tags">> = {
   "Sample subject — German A1": {
-    description: "Beginner German: greetings and ordering at a café, with Arabic and English meanings.",
+    description:
+      "Beginner German: greetings and ordering at a café, with Arabic and English meanings.",
     emoji: "💬",
     tags: ["german", "sample", "a1", "vocabulary"],
   },
