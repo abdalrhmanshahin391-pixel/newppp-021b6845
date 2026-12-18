@@ -22,7 +22,7 @@ export const myFreeTalkBudget = createServerFn({ method: "GET" })
   });
 
 /** This month's Emith requests for the signed-in learner, read without taking one. */
-export const myGroqRequests = createServerFn({ method: "GET" })
+export const myEmithRequests = createServerFn({ method: "GET" })
   .middleware([requireSupabaseAuth])
   .handler(async ({ context }): Promise<GroqRequestStatus> => {
     const { data, error } = await (context.supabase as any).rpc("groq_request_status");
@@ -45,5 +45,5 @@ export const myGroqRequests = createServerFn({ method: "GET" })
       "Emith request status unavailable",
       String(error?.message ?? error).slice(0, 200),
     );
-    throw new Error("groq_requests_unavailable");
+    throw new Error("emith_requests_unavailable");
   });

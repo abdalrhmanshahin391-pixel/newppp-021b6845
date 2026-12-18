@@ -4,7 +4,7 @@ import { EMITH_TOP_UP_HREF, emithAlertText, isEmithUsedUp } from "./emith-alerts
 import { GROQ_REQUESTS_USED_TEXT } from "./groq-requests.ts";
 
 test("a request turned away for used-up requests is recognised, however the page got it", () => {
-  assert.equal(isEmithUsedUp({ ok: false, code: "groq_requests_used", message: "x" }), true);
+  assert.equal(isEmithUsedUp({ ok: false, code: "emith_requests_used", message: "x" }), true);
   assert.equal(isEmithUsedUp({ ok: false, reason: "used", message: "x" }), true);
   assert.equal(
     isEmithUsedUp({ ok: false, code: "failed", message: GROQ_REQUESTS_USED_TEXT }),
@@ -20,7 +20,7 @@ test("a request turned away for used-up requests is recognised, however the page
   assert.equal(isEmithUsedUp({ ok: true, text: "hello" }), false);
   assert.equal(isEmithUsedUp(new Error("network")), false);
   assert.equal(isEmithUsedUp(null), false);
-  assert.equal(isEmithUsedUp("groq_requests_used"), false);
+  assert.equal(isEmithUsedUp("emith_requests_used"), false);
 });
 
 test("the used-up text says how to go on", () => {

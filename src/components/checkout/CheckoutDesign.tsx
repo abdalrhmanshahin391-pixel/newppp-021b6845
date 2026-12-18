@@ -34,7 +34,7 @@ type Rung = {
   currency?: string;
   free_talk_seconds: number;
   free_talk_period: "monthly" | "lifetime" | "daily";
-  max_groq_requests?: number | null;
+  max_emith_requests?: number | null;
   /** How often it renews: 1 month, or 3, 7 or 12 for the plans without voice. */
   billing_months?: number;
 };
@@ -440,9 +440,9 @@ export function CheckoutDesign({
   const period = periodWords(plan);
   const [perWord, ...perRest] = period.charge.split(" ");
   const groq =
-    plan?.max_groq_requests === null || plan?.max_groq_requests === undefined
+    plan?.max_emith_requests === null || plan?.max_emith_requests === undefined
       ? "Unlimited"
-      : plan.max_groq_requests.toLocaleString("en-US");
+      : plan.max_emith_requests.toLocaleString("en-US");
 
   // Subtotal, promotion code, tax and total: the same for a plan and a top-up. Paddle's figures
   // once its form is open (tax depends on the buyer's country), our list price before that.

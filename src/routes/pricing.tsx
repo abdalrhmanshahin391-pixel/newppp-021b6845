@@ -84,7 +84,7 @@ type FullPlan = PlanRow & {
   compare_cents?: number | null;
   offer_ends_at?: string | null;
   /** Groq requests a month; null = no cap. */
-  max_groq_requests?: number | null;
+  max_emith_requests?: number | null;
 };
 
 const SYMBOL: Record<string, string> = { USD: "$", EUR: "€", GBP: "£", JOD: "JD " };
@@ -122,9 +122,9 @@ function callsAMonth(p: FullPlan): string {
   return `${minutes.toLocaleString("en-US")} min`;
 }
 
-/** Emith requests a month (counted by `max_groq_requests`), as the card's second figure. */
+/** Emith requests a month (counted by `max_emith_requests`), as the card's second figure. */
 function groqRequests(p: FullPlan): string {
-  const cap = p.max_groq_requests;
+  const cap = p.max_emith_requests;
   return cap === null || cap === undefined ? "Unlimited" : cap.toLocaleString("en-US");
 }
 
