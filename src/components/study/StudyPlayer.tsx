@@ -210,7 +210,8 @@ export function StudyPlayer({
             />
           </div>
         </div>
-        <span className="shrink-0 text-[15px] font-bold tabular-nums text-[#121117]">
+        {/* "1 / 10", never "10 / 1", on an Arabic page. */}
+        <span dir="ltr" className="shrink-0 text-[15px] font-bold tabular-nums text-[#121117]">
           {Math.min(pos + 1, total)} / {total}
         </span>
         {card && (
