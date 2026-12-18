@@ -1,0 +1,232 @@
+/* Emith's tip card (Dec 2026): the books page's black (#0c0c10) with its field of white marks,
+   Emith in a round blue portal, white words and one white pill. It sits where the cookie banner
+   sits: the bottom corner on wider screens (left in English, right in Arabic), a card across the
+   bottom on phones. Non-modal: the page behind stays usable. */
+.uz-tip {
+  position: fixed;
+  inset: auto auto 24px 24px;
+  z-index: 60;
+  isolation: isolate;
+  overflow: hidden;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  width: min(420px, calc(100vw - 48px));
+  margin: 0;
+  padding: 20px 20px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  background: #0c0c10;
+  color: #fff;
+  font-family: var(--font-sans);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.3);
+  animation: uz-tip-in 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.uz-tip[dir="rtl"] {
+  inset: auto 24px 24px auto;
+}
+/* The marks stay faint behind the words, so the tip is always easy to read. */
+.uz-tip > .uz-splash-field {
+  z-index: -1;
+  opacity: 0.55;
+}
+
+/* Emith from the waist up in a deep blue disc with a hairline rim, as in the inbox. */
+.uz-tip-portal {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: radial-gradient(circle at 50% 35%, #5aa0ff 0%, #2b6fe0 55%, #1b3f8f 100%);
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 255, 255, 0.16),
+    0 8px 22px -8px rgba(59, 130, 246, 0.7);
+}
+.uz-tip-portal img {
+  position: absolute;
+  left: 50%;
+  top: 6px;
+  width: 128%;
+  height: auto;
+  max-width: none;
+  transform: translateX(-50%);
+  image-rendering: pixelated;
+  user-select: none;
+  animation: uz-tip-pose 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.uz-tip-words {
+  min-width: 0;
+  /* Room for the × in the top corner. */
+  padding-inline-end: 32px;
+  animation: uz-tip-words 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.uz-tip-topic {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 2px 0 0;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+.uz-tip-topic span:first-child {
+  color: #8eb6ff;
+}
+.uz-tip-text {
+  margin: 6px 0 0;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.uz-tip[dir="rtl"] .uz-tip-text {
+  line-height: 1.75;
+}
+.uz-tip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  margin-top: 14px;
+}
+.uz-tip-go {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #fff;
+  color: #0c0c10;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.12s;
+}
+.uz-tip-go:hover {
+  background: #e6e6ec;
+}
+.uz-tip-go:active,
+.uz-tip-next:active {
+  transform: translateY(1px);
+}
+.uz-tip-next {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.72);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.18s;
+}
+.uz-tip-next:hover {
+  color: #fff;
+}
+.uz-tip-arrow {
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.uz-tip-next:hover .uz-tip-arrow {
+  transform: translateX(2px);
+}
+.uz-tip[dir="rtl"] .uz-tip-arrow {
+  transform: scaleX(-1);
+}
+.uz-tip[dir="rtl"] .uz-tip-next:hover .uz-tip-arrow {
+  transform: scaleX(-1) translateX(2px);
+}
+.uz-tip-close {
+  position: absolute;
+  top: 8px;
+  inset-inline-end: 8px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition:
+    background-color 0.18s,
+    color 0.18s;
+}
+.uz-tip-close:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+.uz-tip :is(a, button):focus-visible {
+  outline: 2px solid #8eafff;
+  outline-offset: 3px;
+}
+
+@keyframes uz-tip-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@keyframes uz-tip-words {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+@keyframes uz-tip-pose {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10%);
+  }
+}
+
+@media (max-width: 560px) {
+  .uz-tip,
+  .uz-tip[dir="rtl"] {
+    inset: auto 12px calc(12px + env(safe-area-inset-bottom)) 12px;
+    width: auto;
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 12px;
+    padding: 16px 16px 12px;
+  }
+  .uz-tip-portal {
+    width: 52px;
+    height: 52px;
+  }
+  .uz-tip-portal img {
+    top: 5px;
+  }
+  .uz-tip-text {
+    font-size: 14.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uz-tip,
+  .uz-tip-words,
+  .uz-tip-portal img {
+    animation: none;
+  }
+  .uz-tip-go,
+  .uz-tip-next,
+  .uz-tip-arrow,
+  .uz-tip-close {
+    transition: none;
+  }
+}
