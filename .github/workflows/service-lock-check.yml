@@ -25,7 +25,7 @@ jobs:
       - name: Types, lint and the access rule
         run: |
           bunx tsc --noEmit
-          bunx eslint src/lib/service-access.ts src/lib/service-access.server.ts src/lib/service-access.functions.ts src/lib/service-access.test.ts src/hooks/useServiceAccess.ts src/components/plan/ServiceLock.tsx scripts/check-service-lock.mjs
+          bunx eslint src/lib/service-access.ts src/lib/service-access.server.ts src/lib/service-access.read.ts src/lib/service-access.test.ts src/hooks/useServiceAccess.ts src/components/plan/ServiceLock.tsx scripts/check-service-lock.mjs
           node --test --experimental-strip-types src/lib/service-access.test.ts
       - name: The lock, phone and laptop, Arabic and English
         run: |

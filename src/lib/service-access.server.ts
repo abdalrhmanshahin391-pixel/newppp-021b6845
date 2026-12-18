@@ -1,16 +1,9 @@
 // Server side of the subscribers-only rule (see service-access.ts). Every request that uses a
 // service asks here first, before any lesson, book page, call or AI answer is given.
-import {
-  SERVICE_LOCKED_TEXT,
-  planIsPaid,
-  serviceAccessOf,
-  type ServiceAccess,
-} from "@/lib/service-access";
+import { SERVICE_LOCKED_TEXT, type ServiceAccess } from "@/lib/service-access";
+import { readServiceAccess, type AnyClient } from "@/lib/service-access.read";
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-type Client = any;
-
-const PRICE_COLUMNS = "price_cents,yearly_cents,once_cents";
+type Client = AnyClient;
 
 /** Reads with the service client when the server has it, with the learner's own client otherwise. */
 async function adminOr(userDb: Client): Promise<Client> {
@@ -30,36 +23,7 @@ async function adminOr(userDb: Client): Promise<Client> {
  * answer is "no access", except for admins.
  */
 export async function serviceAccessFor(userDb: Client, userId: string): Promise<ServiceAccess> {
-  // groq_request_status() is the learner's proven plan (quota_plan_slug) or "unlimited" for admins.
-  const { data: status, error } = await userDb.rpc("groq_request_status");
-  let admin = Boolean(status?.unlimited);
-  if (!admin && error) {
-    const { data: role } = await userDb.rpc("has_role", { _user_id: userId, _role: "admin" });
-    admin = Boolean(role);
-  }
-  if (admin) return serviceAccessOf({ admin: true, provenPlan: null, runningOffer: false });
-
-  const db = await adminOr(userDb);
-  const slug = typeof status?.plan === "string" ? status.plan : "";
-  let provenPlan = null;
-  if (slug) {
-    const { data } = await db.from("plans").select(PRICE_COLUMNS).eq("slug", slug).maybeSingle();
-    provenPlan = data ?? null;
-  }
-
-  let runningOffer = false;
-  if (!planIsPaid(provenPlan)) {
-    const { data: claim } = await db
-      .from("toolkit_claims")
-      .select("id")
-      .eq("user_id", userId)
-      .not("offer_id", "is", null)
-      .or(`expires_at.is.null,expires_at.gt.${new Date().toISOString()}`)
-      .limit(1)
-      .maybeSingle();
-    runningOffer = Boolean(claim);
-  }
-  return serviceAccessOf({ admin, provenPlan, runningOffer });
+  return readServiceAccess(userDb, userId, await adminOr(userDb));
 }
 
 // A "yes" is kept for a minute, so a lesson's many steps do not each ask again. A "no" is never

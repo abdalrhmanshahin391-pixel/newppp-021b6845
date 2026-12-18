@@ -1,8 +1,16 @@
 import { useQuery } from "@tanstack/react-query";
-import { useServerFn } from "@tanstack/react-start";
 import { useAuth } from "@/hooks/useAuth";
-import { myServiceAccess } from "@/lib/service-access.functions";
 import type { ServiceAccess } from "@/lib/service-access";
+
+// Read with the learner's own client: the same facts the server checks (service-access.read.ts),
+// without pulling server code into the page.
+async function readAccess(userId: string): Promise<ServiceAccess> {
+  const [{ getLegacySupabase }, { readMyServiceAccess }] = await Promise.all([
+    import("@/integrations/supabase/lazy"),
+    import("@/lib/service-access.read"),
+  ]);
+  return readMyServiceAccess(await getLegacySupabase(), userId);
+}
 
 export type ServiceAccessState = {
   /** Still finding out (signed in, answer not here yet). */
@@ -18,10 +26,9 @@ export type ServiceAccessState = {
  */
 export function useServiceAccess(): ServiceAccessState {
   const { user, loading: authLoading } = useAuth();
-  const accessFn = useServerFn(myServiceAccess);
   const { data, isLoading, isError } = useQuery({
     queryKey: ["service-access", user?.id ?? "anon"],
-    queryFn: () => accessFn() as Promise<ServiceAccess>,
+    queryFn: () => readAccess(user!.id),
     enabled: !!user,
     staleTime: 60_000,
     retry: 1,
