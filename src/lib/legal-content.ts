@@ -20,7 +20,7 @@ export const SUPPORT_REPLY = "within 2 business days";
 /** Days after any payment (first, renewal or top-up) in which we refund in full, no reason needed. */
 export const REFUND_DAYS = 30;
 export const LEGAL_UPDATED = "16 December 2026";
-export const PRIVACY_UPDATED = "15 December 2026";
+export const PRIVACY_UPDATED = "18 December 2026";
 
 const PADDLE_RESELLER =
   "Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and handles returns.";
@@ -215,7 +215,7 @@ Depending on where you live, you can ask us to give you a copy of your data, cor
 Email ${SUPPORT_EMAIL} from the address you signed up with, with "Delete my account" in the subject and your username in the message. We confirm the request, stop any active subscription and then erase your account, profile, progress, words, transcripts and uploads. Payment records that tax law requires us to keep are kept for that period only.
 
 11. Cookies and local storage
-We use only what ${SITE_NAME} needs to work: a sign-in token to keep you logged in, local storage for your settings and progress on your device, and simple counts of how features are used. Paddle's checkout uses its own cookies to process payments securely. We do not use advertising or cross-site tracking cookies.
+We use only what ${SITE_NAME} needs to work: a sign-in token to keep you logged in, local storage for your settings and progress on your device, and simple counts of how features are used. Paddle's checkout uses its own cookies to process payments securely. We do not use advertising or cross-site tracking cookies. When you first visit, a banner asks whether you accept optional cookies, such as visit counts; the cookies above work either way, and Decline keeps any optional ones off. You can change your choice at any time from Cookie settings at the bottom of every page.
 
 12. Children
 ${SITE_NAME} is for people aged 16 and over, or 13 and over with a parent's or guardian's permission. If we learn that we hold data about a younger child without that permission, we delete it.

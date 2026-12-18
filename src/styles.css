@@ -7345,15 +7345,20 @@ html.rita-app,
   flex-wrap: wrap;
   gap: 0 22px;
 }
-.uz-footer-legal a {
+.uz-footer-legal :is(a, button) {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
   color: var(--uf-muted);
+  font: inherit;
   font-size: 13px;
   text-decoration: none;
+  cursor: pointer;
 }
-.uz-footer-legal a:hover {
+.uz-footer-legal :is(a, button):hover {
   color: var(--uf-paper);
   text-decoration: underline;
   text-underline-offset: 4px;
