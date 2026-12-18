@@ -56,6 +56,7 @@ function SuccessPage() {
             setGranted(true);
             setPolling(false);
             void qc.invalidateQueries({ queryKey: ["my-plan-usage"] });
+            void qc.invalidateQueries({ queryKey: ["service-access"] });
             void qc.invalidateQueries({ queryKey: ["my-subscription"] });
             void qc.invalidateQueries({ queryKey: ["my-payment-methods"] });
           }

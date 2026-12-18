@@ -101,6 +101,7 @@ import { PathStopSheet } from "./PathStopSheet";
 import { useOffscreenStill } from "./useOffscreenStill";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import { learnerText as lt } from "@/lib/learner-language";
+import { useServiceOpen } from "@/components/plan/ServiceLock";
 
 const PathContentPanel = lazy(() => import("./admin/PathContentPanel"));
 
@@ -291,6 +292,7 @@ export function LessonPathView({
   const deleteItemFn = useServerFn(adminDeletePathItem);
   const renameFn = useServerFn(adminRenamePathItem);
   const navigate = useNavigate();
+  const mayOpen = useServiceOpen();
   const lessonStatus = useServerFn(adminSetLessonStatus);
   const [hint, setHint] = useState("");
   // Free order only relaxes the sequencing (any lesson can be opened); it does
@@ -623,6 +625,8 @@ export function LessonPathView({
   const nodeRows = rows.flatMap((r, index) => (r.type === "node" ? [index] : []));
 
   function open(node: Node) {
+    // Without a subscription the path shows, but no stop or lesson opens (admins editing go on).
+    if (!editing && !mayOpen()) return;
     if (node.type === "item" && node.item.kind === "exercises") {
       // Admins manage a stop's content while editing (or when it is still empty); otherwise
       // everyone, admins included, opens the exercises to solve them.

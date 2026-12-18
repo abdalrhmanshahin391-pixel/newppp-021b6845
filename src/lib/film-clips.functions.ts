@@ -69,6 +69,8 @@ export const listClips = createServerFn({ method: "POST" })
     parse(z.object({ ids: z.array(uuid).max(MAX_STOP_CLIPS) }), input),
   )
   .handler(async ({ data, context }): Promise<{ clips: FilmClip[]; pool: ClipPoolEntry[] }> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     if (!data.ids.length) return { clips: [], pool: [] };
     const { data: rows, error } = await context.supabase
       .from("rita_film_clips")

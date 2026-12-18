@@ -256,6 +256,8 @@ export const bookStudyText = createServerFn({ method: "POST" })
     ),
   )
   .handler(async ({ data, context }): Promise<BookTextResult> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const outcome = await resolveBookRequest(context, data, data.action);
     if ("result" in outcome) return outcome.result;
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
@@ -338,6 +340,8 @@ export const bookMakeCards = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => parse(BookInput, data))
   .handler(async ({ data, context }): Promise<BookCardsResult> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const key = await practiceKey();
     if (!key) return NO_KEY;
     const outcome = await resolveBookRequest(context, data, "make_cards");
@@ -364,6 +368,8 @@ export const bookMakeMcq = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => parse(BookInput, data))
   .handler(async ({ data, context }): Promise<BookMcqResult> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const key = await practiceKey();
     if (!key) return NO_KEY;
     const outcome = await resolveBookRequest(context, data, "make_mcq");

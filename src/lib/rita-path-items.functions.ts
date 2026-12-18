@@ -216,6 +216,8 @@ export const getPathItemResources = createServerFn({ method: "GET" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => parse(z.object({ id: uuid }), data))
   .handler(async ({ data, context }): Promise<LearnerResource[]> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const { data: rows, error } = await context.supabase
       .from("rita_path_item_resources")
       .select("id, kind, title, url, file_path, file_size, position")

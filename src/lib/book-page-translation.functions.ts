@@ -30,6 +30,8 @@ export const bookTranslatePage = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => Input.parse(data))
   .handler(async ({ data, context }): Promise<PageTranslationResult> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const unavailable = { ok: false as const, message: "هاي الصفحة مش متاحة هلأ." };
     let pageText = "";
     if (data.own) {

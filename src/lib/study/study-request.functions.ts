@@ -193,6 +193,8 @@ export const studyExplainText = createServerFn({ method: "POST" })
     ),
   )
   .handler(async ({ data, context }): Promise<StudyRequestResult | { ok: true; text: string }> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     if (!TEXT_ACTIONS[data.action])
       return { ok: false, code: "failed", message: "ابدأ مع يوزيوا عشان تعمل هاد بالصوت." };
     const outcome = await resolveRequest(context, { ...data, channel: "text" });
@@ -316,6 +318,8 @@ export const studyExplainReplyText = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => parse(ReplyInput, data))
   .handler(async ({ data, context }): Promise<ReplyRequestResult | { ok: true; text: string }> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const checked = await checkReplyRequest(context, { ...data, channel: "text" });
     if (!checked.ok) return checked;
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
@@ -394,6 +398,8 @@ export const studyAskText = createServerFn({ method: "POST" })
       data,
       context,
     }): Promise<{ ok: true; text: string } | Extract<StudyRequestResult, { ok: false }>> => {
+      // Subscribers only (src/lib/service-access.ts).
+      await (await import("@/lib/service-access.server")).assertServiceAccess(context);
       const question = cleanQuestion(data.question);
       if (!question) return { ok: false, code: "failed", message: "اكتب سؤالك أول." };
       const { loadStudyLesson } = await import("./study-lesson.server");
