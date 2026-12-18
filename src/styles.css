@@ -9825,6 +9825,35 @@ html.rita-app,
   border-radius: 9px;
   box-shadow: inset 0 0 0 1px #0001;
 }
+/* Emith as everyone's picture: her head on a pale blue disc, always round. */
+.rh-bar .rh-avatar.rh-emith,
+.rh-avatar.rh-emith {
+  border-radius: 50%;
+  background: #e7eefd;
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.06);
+}
+.rh-emith-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+}
+/* The account card outside the shared panel: the same black. */
+.rh-bar .rh-card.rh-account {
+  border-color: rgb(255 255 255 / 0.08);
+  background: #0c0c10;
+  color: #fff;
+}
+.rh-bar .rh-card.rh-account :is(.rh-item, .rh-item svg, .rh-who-name) {
+  color: #fff;
+}
+.rh-bar .rh-card.rh-account .rh-who .rh-badge {
+  color: rgb(255 255 255 / 0.7);
+}
+.rh-bar .rh-card.rh-account .rh-item:hover {
+  background: rgb(255 255 255 / 0.1);
+}
 .rh-bar .rh-account-anchor {
   border-inline-start: 1px solid #dedee0;
   padding-inline-start: 8px;

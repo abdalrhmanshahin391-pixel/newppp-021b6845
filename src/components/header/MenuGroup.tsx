@@ -410,6 +410,7 @@ export function MenuGroup({
         <div
           className="uz-mp-host"
           data-state={active ? "open" : "closed"}
+          data-menu={active ?? undefined}
           data-motion={motion ? "on" : "off"}
           data-origin={originSide(align, rtl)}
           style={style}

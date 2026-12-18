@@ -106,6 +106,17 @@ const server = createServer(async (req, res) => {
     res.setHeader("Content-Type", extname(asset.path) === ".svg" ? "image/svg+xml" : "image/webp");
     return res.end(asset.contents);
   }
+  // Emith's picture (the account button) is a public file, not part of the bundle.
+  if (/^\/media\/[\w/.-]+\.webp$/.test(url.pathname) && !url.pathname.includes("..")) {
+    try {
+      const body = await readFile(resolve(root, "public", "." + url.pathname));
+      res.setHeader("Content-Type", "image/webp");
+      return res.end(body);
+    } catch {
+      res.statusCode = 404;
+      return res.end();
+    }
+  }
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   const ar = url.searchParams.get("lang") === "ar";
   const anon = url.searchParams.get("anon") === "1";
@@ -125,6 +136,36 @@ const engine = process.env.BROWSER || "chromium";
 const browser = await pw[engine].launch({ headless: true });
 const errors = [];
 const results = [];
+
+/** A screenshot, also printed small into the log with PRINT_PREVIEW=1 (no artifact download). */
+async function shot(page, name) {
+  await page.screenshot({ path: resolve(out, engine + "-" + name + ".png") });
+  if (process.env.PRINT_PREVIEW && engine === "chromium") {
+    const jpg = await page.screenshot({
+      type: "jpeg",
+      quality: 70,
+      clip: { x: name.startsWith("rtl") ? 0 : 780, y: 0, width: 500, height: 520 },
+    });
+    console.log(`PREVIEW ${name} ${jpg.toString("base64")}`);
+  }
+}
+
+/** The account menu (Dec 18 2026): the books page's black, Emith's head, «Hello, name», the role. */
+async function accountLook(page) {
+  return page.evaluate(() => {
+    const host = document.querySelector('.uz-mp-host[data-menu="account"]');
+    const box = host?.querySelector(".uz-mp-box");
+    const pane = host?.querySelector('[data-mp-pane="account"]');
+    const img = document.querySelector(".rh-avatar-btn .rh-emith img");
+    return {
+      background: box ? getComputedStyle(box).backgroundColor : null,
+      name: pane?.querySelector(".rh-who-name")?.textContent ?? null,
+      role: pane?.querySelector(".rh-badge")?.textContent ?? null,
+      itemColour: pane ? getComputedStyle(pane.querySelector(".rh-item")).color : null,
+      emith: Boolean(img && img.complete && img.naturalWidth > 0),
+    };
+  });
+}
 
 /** Every element of the bar and its menus that is not ink, white or grey. */
 async function colourOffenders(page) {
@@ -337,8 +378,14 @@ try {
       Math.abs(account.right - (trigger.x + trigger.width)) < 3,
       "hangs from the trigger's right edge",
     );
-    await page.screenshot({ path: resolve(out, engine + "-account.png") });
+    await shot(page, "account");
     assert.deepEqual(await colourOffenders(page), [], "the account menu has no colour");
+    const look = await accountLook(page);
+    assert.equal(look.background, "rgb(12, 12, 16)", "the account menu is the books page's black");
+    assert.equal(look.itemColour, "rgb(255, 255, 255)", "its words are white");
+    assert.equal(look.name, "Hello, Sara Ahmad", "it greets the learner by name");
+    assert.equal(look.role, "Admin", "and says whether they are an admin");
+    assert.ok(look.emith, "the account picture is Emith");
 
     // Pressing outside closes it.
     await page.mouse.click(200, 600);
@@ -400,8 +447,9 @@ try {
       "hangs from the trigger's left edge (or the margin)",
     );
     assert.ok(box.right <= 1280, "inside the screen");
-    await page.screenshot({ path: resolve(out, engine + "-rtl-account.png") });
+    await shot(page, "rtl-account");
     assert.deepEqual(await colourOffenders(page), [], "the Arabic account menu has no colour");
+    assert.equal((await accountLook(page)).name, "مرحبا، Sara Ahmad", "the Arabic greeting");
     await page.locator(".rh-credits-chip").hover();
     await page.waitForTimeout(900);
     assert.deepEqual((await state(page)).panes, ["credits*"]);
