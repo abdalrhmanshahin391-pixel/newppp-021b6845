@@ -35,7 +35,10 @@ test("the published policies carry what Paddle reviews", () => {
   );
   assert.match(TERMS_EN, /Abdlarhman Omar Ahmad Shaheen/);
   assert.match(TERMS_EN, /US dollars \(USD\)/);
-  assert.match(TERMS_EN, /renew automatically every month/);
+  assert.match(TERMS_EN, /renew automatically at the end of each billing period/);
+  // Uzywa Lite bills every 3 months, 7 months or year, so the terms must not promise monthly only.
+  assert.match(TERMS_EN, /3 months, 7 months or 1 year for Uzywa Lite/);
+  assert.doesNotMatch(TERMS_EN + REFUND_EN, /trial allowance|end of the month you already paid/);
   assert.match(REFUND_EN, /30 days of any payment/);
   // Paddle turns down refund policies with conditions, so the guarantee has none.
   assert.doesNotMatch(REFUND_EN, /first payment for a plan and|as long as you have not used|if none of its requests/);

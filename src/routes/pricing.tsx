@@ -4,6 +4,7 @@ import { StudyTermPlans } from "@/components/pricing/StudyTermPlans";
 import { listEmithPacks } from "@/lib/emith-packs.functions";
 import { isPaidPlan, mainPack, packPrice, topUpHref, type EmithPack } from "@/lib/emith-packs";
 import { EMITH_BOARD_REQUESTS } from "@/lib/groq-requests";
+import { REFUND_DAYS } from "@/lib/legal-content";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -45,8 +46,7 @@ export const Route = createFileRoute("/pricing")({
       { title: "Uzywa plans and prices: daily voice calls, lessons and books" },
       {
         name: "description",
-        content:
-          "Try Uzywa free with 10 minutes of calls, then choose a monthly plan: minutes with your AI voice tutor every day, path lessons, book study and Emith requests. First payments have a 14-day money-back guarantee.",
+        content: `Choose a plan with daily calls with your AI voice tutor, or Uzywa Lite without voice for 3 months, 7 months or a year: path lessons, book study and Emith requests. Every payment has a ${REFUND_DAYS}-day money-back guarantee.`,
       },
       { property: "og:title", content: "Uzywa plans and prices" },
       {
