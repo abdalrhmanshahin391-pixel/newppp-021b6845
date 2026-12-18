@@ -1,9 +1,9 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Link, type LinkProps } from "@tanstack/react-router";
 import { ArrowRight, X } from "lucide-react";
 import { SplashField } from "@/components/language/SplashField";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
-import { EMITH_TIPS } from "@/lib/emith-tips-content";
+import { EMITH_TIPS, type TipPose } from "@/lib/emith-tips-content";
 import { openUzywaTour } from "@/lib/uzywa-tour";
 import "./emith-tips.css";
 
@@ -24,6 +24,17 @@ const COPY = {
  * cookie banner sits (bottom corner; a card across the bottom on phones), does not take focus and
  * leaves the page usable.
  */
+/** Where Emith's glasses sit in each pose's picture (share of width, share of height). */
+const FACE: Record<TipPose, { x: number; y: number }> = {
+  stand: { x: 0.64, y: 0.418 },
+  think: { x: 0.518, y: 0.428 },
+  idea: { x: 0.479, y: 0.424 },
+  teach: { x: 0.426, y: 0.444 },
+  cheer: { x: 0.528, y: 0.442 },
+  listen: { x: 0.504, y: 0.522 },
+  laptop: { x: 0.542, y: 0.635 },
+};
+
 export function EmithTipCard({
   tip,
   onClose,
@@ -91,6 +102,7 @@ export function EmithTipCard({
             height={694}
             decoding="async"
             draggable={false}
+            style={{ "--fx": FACE[item.pose].x, "--fy": FACE[item.pose].y } as CSSProperties}
           />
         </span>
         <div ref={words} className="uz-tip-words" key={item.id}>

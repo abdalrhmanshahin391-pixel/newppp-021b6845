@@ -45,14 +45,16 @@
     inset 0 0 0 2px rgba(255, 255, 255, 0.16),
     0 8px 22px -8px rgba(59, 130, 246, 0.7);
 }
+/* Each pose puts Emith's glasses at --fx/--fy of the picture (set per pose in EmithTipCard), so
+   the whole head sits in the circle, face a little below the middle, whatever the pose. */
 .uz-tip-portal img {
   position: absolute;
-  left: 50%;
-  top: 6px;
-  width: 128%;
+  left: calc(50% - var(--fx, 0.5) * 110%);
+  /* 134.4% is the picture's height for a 110% width (568 × 694). */
+  top: calc(64% - var(--fy, 0.44) * 134.4%);
+  width: 110%;
   height: auto;
   max-width: none;
-  transform: translateX(-50%);
   image-rendering: pixelated;
   user-select: none;
   animation: uz-tip-pose 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
@@ -192,7 +194,7 @@
 @keyframes uz-tip-pose {
   from {
     opacity: 0;
-    transform: translate(-50%, 10%);
+    transform: translateY(10%);
   }
 }
 
@@ -208,9 +210,6 @@
   .uz-tip-portal {
     width: 52px;
     height: 52px;
-  }
-  .uz-tip-portal img {
-    top: 5px;
   }
   .uz-tip-text {
     font-size: 14.5px;
