@@ -210,7 +210,8 @@ export function StudyPlayer({
             />
           </div>
         </div>
-        <span className="shrink-0 text-[15px] font-bold tabular-nums text-[#121117]">
+        {/* "1 / 10", never "10 / 1", on an Arabic page. */}
+        <span dir="ltr" className="shrink-0 text-[15px] font-bold tabular-nums text-[#121117]">
           {Math.min(pos + 1, total)} / {total}
         </span>
         {card && (
@@ -442,8 +443,11 @@ function Face({
           className="max-h-[58%] w-auto max-w-full rounded-2xl object-contain pointer-events-none"
         />
       )}
+      {/* Each line takes the direction of its own words, so "Guten Morgen!" keeps its "!" at the
+          end on an Arabic page and an Arabic line above an English one both read right. */}
       <p
-        className={`max-w-[46rem] whitespace-pre-wrap px-2 text-[#121117] select-none ${style ? "" : scaleText(text)}`}
+        dir="auto"
+        className={`max-w-[46rem] whitespace-pre-wrap px-2 text-[#121117] select-none [unicode-bidi:plaintext] ${style ? "" : scaleText(text)}`}
         style={styleToCss(style)}
       >
         {text}
