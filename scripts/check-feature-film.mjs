@@ -245,6 +245,8 @@ for (const size of SIZES) {
     await page.clock.pauseAt(start + 1000);
     await page.goto(`${origin}/?lang=${lang}`);
     await page.waitForSelector(".ff-app");
+    // The film starts once it is seen on screen (WebKit reports that a little later than Chromium).
+    await page.waitForSelector(".uz-ff-card[data-playing]");
     await page.evaluate(() => document.fonts.ready);
     const tag = `${size.name}-${lang}`;
 
