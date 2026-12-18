@@ -127,10 +127,20 @@ try {
         await page.waitForTimeout(600);
         const name = `${label}-${engine}-${learn}-${device}-${ui}`;
         await page.screenshot({ path: resolve(out, `${name}-front.png`) });
+        if (process.env.PRINT_PREVIEW) {
+          const jpg = await page.screenshot({ type: "jpeg", quality: 60 });
+          console.log(`PREVIEW ${name}-front ${jpg.toString("base64")}`);
+        }
         const front = await page.locator("body").innerText();
         await page.keyboard.press(" ");
         await page.waitForTimeout(900);
         await page.screenshot({ path: resolve(out, `${name}-back.png`) });
+        // Small copies printed into the job log (PRINT_PREVIEW=1), for readers who can't
+        // download the artifact.
+        if (process.env.PRINT_PREVIEW) {
+          const jpg = await page.screenshot({ type: "jpeg", quality: 60 });
+          console.log(`PREVIEW ${name}-back ${jpg.toString("base64")}`);
+        }
         const back = await page.locator("body").innerText();
         if (label === "after") {
           assert.doesNotMatch(front + back, MEDICAL, `${name}: medical text on the sample cards`);

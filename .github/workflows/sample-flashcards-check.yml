@@ -34,7 +34,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium
       - name: Sample cards, German and English, phone and PC, Arabic and English
-        run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/check-sample-flashcards.mjs
+        run: PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-sample-flashcards.mjs
       - name: The same pictures on main, to compare
         if: github.event_name == 'pull_request'
         continue-on-error: true
@@ -43,7 +43,7 @@ jobs:
           cp scripts/check-sample-flashcards.mjs "$RUNNER_TEMP/before/scripts/"
           ln -s "$GITHUB_WORKSPACE/node_modules" "$RUNNER_TEMP/before/node_modules"
           cd "$RUNNER_TEMP/before"
-          LABEL=before OUT_DIR="$GITHUB_WORKSPACE/output/sample-flashcards" PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/check-sample-flashcards.mjs
+          PRINT_PREVIEW=1 LABEL=before OUT_DIR="$GITHUB_WORKSPACE/output/sample-flashcards" PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/check-sample-flashcards.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
