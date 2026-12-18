@@ -2720,3 +2720,25 @@ Emith alone with the words, or the words alone with a design behind them".
 - The slides load only when the tour opens (`React.lazy`); `scripts/check-uzywa-tour.mjs` checks
   the strip, every slide's fit inside the window, the keys, the swipe, Esc and the opening by
   itself at 360–1280 in Arabic and English.
+
+## Cookie banner (`CookieConsentGate`, `CookieBanner`)
+
+The owner asked (Dec 2026) for a banner that lets a visitor accept or decline cookies.
+
+- **What it covers**: Uzywa itself only keeps what it needs (the sign-in, the language cookie,
+  settings and progress in local storage, the device id after sign-in, Paddle's own cookies while
+  paying); none of that waits for the choice. The choice is for optional scripts added later (for
+  example visit statistics): they must start through `whenOptionalAllowed()` in
+  `src/lib/cookie-consent.ts`, so nothing optional runs before Accept or after Decline.
+- **Look**: the tour's ink (#0b0b0f), white type, the 18px cube face beside «Cookies on Uzywa» /
+  «الكوكيز على يوزيوا», one short paragraph with the privacy policy link. A card 420px wide in the
+  bottom corner (left in English, right in Arabic) with 16px corners; on phones (≤560px) a sheet
+  across the bottom with 24px top corners. Accept (white pill) and Decline (outline pill) are the
+  same size, 44px tall, side by side, so saying no is as easy as saying yes. No ×.
+- **Behaviour**: a non-modal `<dialog>`: the page stays usable and focus is not taken; the tour
+  does not open by itself over it. Shown to anyone who has not chosen, except on the checkout,
+  `/locked`, the admin and the full-screen study and call pages. The choice is kept in local
+  storage (`uz-cookie-consent-v1`, with the time). «Cookie settings» at the bottom of the footer
+  opens it again with «Your choice now: …». Its code loads only when it shows.
+- `scripts/check-cookie-banner.mjs` checks it at 390–1280 in Arabic and English, in Chromium and
+  WebKit.
