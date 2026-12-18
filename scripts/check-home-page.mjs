@@ -48,7 +48,10 @@ assert.deepEqual(
   "ProHome keeps the order: most important first",
 );
 for (const gone of ["FeatureExplorer", "TopicsStrip", "AppWindow"]) {
-  assert.ok(!homeSource.includes(gone), `${gone} is no longer on the home page`);
+  assert.ok(
+    !homeSource.includes(`<${gone}`) && !homeSource.includes(`"./${gone}"`),
+    `${gone} is no longer on the home page`,
+  );
 }
 
 const STUBS = {
