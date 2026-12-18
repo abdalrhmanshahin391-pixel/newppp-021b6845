@@ -2694,13 +2694,14 @@ The owner asked (Dec 2026) for a story-style tour opened from the top: "classy, 
 Emith alone with the words, or the words alone with a design behind them".
 
 - **The strip**: one ink line (#121117, 40px) above the header, white type, a 18px cube face, «جديد
-  على يوزيوا؟ خذ جولة بدقيقة · افتح الجولة» and a ×. It slides in after the page has drawn and stays
-  shut once × is pressed or the tour was seen to its last slide. It sits outside `.rh-bar`, so the
+  على يوزيوا؟ خذ جولة بدقيقة · افتح الجولة» and a ×. It slides in after the page has drawn and shows
+  on every visit until its × is pressed (owner, Dec 2026). It sits outside `.rh-bar`, so the
   bar keeps its ink-only rule. «Resources» and the phone menu sheet keep a «جولة بيوزيوا» item.
 - **The tour**: a square window in the middle of the page (owner, Dec 2026: "not the whole
-  page"), a `<dialog>` at most 640×680 with 28px corners on #0b0b0f, over a dimmed, softly blurred
-  page; pressing the shade closes it. Inside, two soft blue lights that drift to a new
-  place on every slide and a faint dot field. Steps bar on top (tap to jump), the wordmark centred,
+  page"), a `<dialog>` at most 640×680 with 28px corners, over a dimmed, softly blurred page;
+  pressing the shade closes it. Inside, the books page's black (#0c0c10) with its field of white
+  marks (`SplashField`, white), a ring opening out from each slide's drawing every 2.6s and the
+  marks soft behind the words (owner, Dec 2026: "black like the books page"). Steps bar on top (tap to jump), the wordmark centred,
   × at the end; Previous, «03 / 10» and one white pill (Next, then «ابدأ التعلّم») at the bottom.
   Turns with the pill, the arrow keys (flipped right to left), a swipe and Home/End; Esc closes and
   focus goes back to what opened it. One column at every size: drawing above, words centred under
@@ -2710,10 +2711,12 @@ Emith alone with the words, or the words alone with a design behind them".
   page loads, once per browser, unless the strip was closed or the tour seen. Never on the sign-in,
   sign-up, password, checkout, join, share, legal or admin pages, nor over another open window.
 - **Ten slides**, each Emith on a pale round light (idea, teach, cheer; never the backpack pose) or
-  a small drawing made from the product's own pieces: the live cube, chat bubbles with the ✓ mark,
+  a small drawing made from the product's own pieces: the Uzyra mark in white on the first slide
+  (owner's pick, in place of the cube), chat bubbles with the ✓ mark,
   the tap-a-word card, the lessons road, a flashcard, a shelf with levels, letter tiles with the
   mark. No screenshots, so nothing goes stale. The wheel's four names keep their wheel colours as
-  small dots, the only colour besides the cube blue.
+  small dots; the cube blue stays only inside drawings (the voice bubble's cube, the road's current
+  step, the tiles' mark).
 - The slides load only when the tour opens (`React.lazy`); `scripts/check-uzywa-tour.mjs` checks
   the strip, every slide's fit inside the window, the keys, the swipe, Esc and the opening by
   itself at 360–1280 in Arabic and English.

@@ -3,7 +3,7 @@
 // Checks, on a phone, an iPad both ways and a laptop, in Arabic and English: the strip shows and
 // opens the tour as a window in the middle of the page (never the whole screen), the slides turn with the button, the keys (flipped right to left) and a swipe,
 // nothing spills off the screen or runs under the controls, Esc closes it and gives focus back,
-// after the last slide the strip stays shut, and a signed-out visitor sees the tour open by
+// the strip still shows on the next visit (only its × hides it), and a signed-out visitor sees the tour open by
 // itself two seconds after the page loads, once, and never on the sign-in page.
 // PRINT_PREVIEW=1 prints small JPEG copies into the log for readers who can't download artifacts.
 import assert from "node:assert/strict";
@@ -322,15 +322,26 @@ try {
         null,
         { timeout: 3000 },
       );
-      // Seen to the end: from the next page on the strip stays shut.
+      // Seen to the end: the strip still shows on the next visit (only its × hides it).
       await page.reload();
       await page.locator(".rh-bar").waitFor();
-      await page.waitForTimeout(800);
-      assert.equal(
-        await page.locator('.uz-tour-strip[data-shown="true"]').count(),
-        0,
-        `${tag}: the strip stays shut`,
-      );
+      await page.locator('.uz-tour-strip[data-shown="true"]').waitFor({ timeout: 3000 });
+      // The tour is on the books page's black with its field of white marks.
+      if (size.name === "laptop" && lang === "en") {
+        await page.locator(".uz-tour-strip-open").click();
+        await page.locator("dialog.uzt[open] canvas.uz-splash-field").waitFor();
+        const bg = await page
+          .locator("dialog.uzt")
+          .evaluate((el) => getComputedStyle(el).backgroundColor);
+        assert.equal(bg, "rgb(12, 12, 16)", "the tour is black like the books page");
+        assert.equal(
+          (await page.locator(".uzt-mark-art svg path").count()) > 0,
+          true,
+          "the mark on slide one",
+        );
+        await page.locator(".uzt-close").click();
+        await page.locator("dialog.uzt").waitFor({ state: "detached" });
+      }
 
       // Still reachable from the menus: Resources on a wide screen, the menu sheet on a phone.
       if (size.width >= 1024) {
