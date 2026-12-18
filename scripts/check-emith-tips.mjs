@@ -230,7 +230,20 @@ try {
         });
         const text = c.querySelector(".uz-tip-text").getBoundingClientRect();
         const close = c.querySelector(".uz-tip-close").getBoundingClientRect();
+        // Emith's glasses (the pose's --fx/--fy point of the picture) should sit in the circle's
+        // middle band, so her whole head shows.
+        const disc = c.querySelector(".uz-tip-portal").getBoundingClientRect();
+        const pic = c.querySelector(".uz-tip-portal img");
+        const pr = pic.getBoundingClientRect();
+        const fx = parseFloat(pic.style.getPropertyValue("--fx"));
+        const fy = parseFloat(pic.style.getPropertyValue("--fy"));
+        const face = {
+          x: (pr.left + fx * pr.width - disc.left) / disc.width,
+          y: (pr.top + fy * pr.height - disc.top) / disc.height,
+          loaded: pic.complete && pic.naturalWidth > 0,
+        };
         return {
+          face,
           rect: { top: r.top, bottom: r.bottom, left: r.left, right: r.right },
           focusInside: c.contains(document.activeElement),
           targets,
@@ -252,6 +265,10 @@ try {
       for (const t of facts.targets)
         assert.ok(t.h >= 44 && t.w >= 44, `${tag}: ${t.name} ${t.w}x${t.h}`);
       assert.equal(facts.overlap, false, `${tag}: the × keeps clear of the words`);
+      assert.ok(
+        Math.abs(facts.face.x - 0.5) < 0.04 && Math.abs(facts.face.y - 0.64) < 0.04,
+        `${tag}: Emith's face sits in the circle (${JSON.stringify(facts.face)})`,
+      );
       assert.equal(facts.sideways, false, `${tag}: no sideways scroll`);
       assert.equal(facts.dir, lang === "ar" ? "rtl" : "ltr", `${tag}: direction`);
       assert.equal(facts.bg, "rgb(12, 12, 16)", `${tag}: the books page's black`);

@@ -2759,7 +2759,7 @@ feels full when it opens.
   banner's quiet pages, while «Cookie settings» has the banner open, and while an admin's corner
   announcement is on screen. It comes in 1.2s after the page opens.
 - **Look**: the books page's black (#0c0c10) with `SplashField`'s white marks ringing out twice from
-  Emith's round blue portal (64px, 52px on phones; Emith from the waist up, as in the inbox), then
+  Emith's round blue portal (64px, 52px on phones; her whole head, glasses a little below the middle, placed per pose), then
   still and faint behind the words. «Emith's tip · topic» in small grey with the first part blue,
   the tip in white (15px), a white pill to the place the tip talks about when there is one, «Next
   tip →» in grey, and a × in the top corner. A card 420px wide in the bottom corner (left in
