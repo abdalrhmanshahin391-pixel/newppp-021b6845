@@ -83,7 +83,7 @@ const STEPS: Text[] = [
 export function HomeLessons() {
   const lang = useUiLanguage();
   const ar = lang === "ar";
-  const { ref, shown } = useShown<HTMLDivElement>(0.75);
+  const { ref, shown } = useShown<HTMLDivElement>(0.9);
   return (
     <section className="uz-ls" dir={ar ? "rtl" : "ltr"} lang={lang} aria-labelledby="uz-ls-title">
       <div className="uz-ls-wrap">
@@ -134,7 +134,7 @@ export function HomeLessons() {
             <div className="uz-ls-unit" aria-hidden="true">
               <span className="uz-ls-unit-n">1</span>
               <span className="uz-ls-unit-text">
-                <small>{ar ? "الوحدة 1 · 1 من 4" : "Unit 1 · 1 of 4"}</small>
+                <small>{ar ? "الوحدة الأولى · 4 محطات" : "Unit 1 · 4 stops"}</small>
                 <b>{ar ? "التعارف والتحية" : "Introductions and greetings"}</b>
               </span>
               <img

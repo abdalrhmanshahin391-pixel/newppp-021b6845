@@ -283,7 +283,17 @@ try {
       assert.equal(await page.locator(".uz-ls").getAttribute("dir"), lang === "ar" ? "rtl" : "ltr");
       assert.equal(await page.locator(".uz-ls-cta").getAttribute("href"), "/rita-lessons");
       await toMiddle(page, ".uz-ls-media");
-      await page.waitForTimeout(1300);
+      // The stops rise in about a second; a busy runner (WebKit on CI) can take longer.
+      await page
+        .waitForFunction(
+          () => {
+            const stops = [...document.querySelectorAll(".uz-ls-path li")];
+            return stops.length === 4 && stops.every((el) => getComputedStyle(el).opacity === "1");
+          },
+          undefined,
+          { timeout: 8000 },
+        )
+        .catch(() => {});
       const stops = await page
         .locator(".uz-ls-path li")
         .evaluateAll((els) => els.map((el) => Number(getComputedStyle(el).opacity)));
@@ -337,6 +347,16 @@ try {
       const broken = covers.filter((c) => !c.w).map((c) => c.src);
       assert.deepEqual(broken, [], `${tag}: every cover loads`);
       assert.equal(await page.locator(".uz-hl .bk-shelf").count(), 3, `${tag}: three shelves`);
+      await page
+        .waitForFunction(
+          () =>
+            [...document.querySelectorAll(".uz-hl .bk-shelf:first-of-type .bk-item")]
+              .slice(0, 4)
+              .every((el) => getComputedStyle(el).opacity === "1"),
+          undefined,
+          { timeout: 8000 },
+        )
+        .catch(() => {});
       const risen = await page
         .locator(".uz-hl .bk-shelf >> nth=0")
         .locator(".bk-item")
