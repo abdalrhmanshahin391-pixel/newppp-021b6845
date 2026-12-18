@@ -330,6 +330,13 @@
       "when": 1797510006483,
       "tag": "0046_uzywa_lite_plans",
       "breakpoints": true
+    },
+    {
+      "idx": 47,
+      "version": "7",
+      "when": 1797614040770,
+      "tag": "0047_document_plan_whiteboard_switch",
+      "breakpoints": true
     }
   ]
 }
