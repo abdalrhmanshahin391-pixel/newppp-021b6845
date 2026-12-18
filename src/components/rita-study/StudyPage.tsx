@@ -50,7 +50,6 @@ import {
   ringItems,
 } from "./radial-items";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
-import { usePlan } from "@/hooks/usePlan";
 import { GuideFrame, type GuideFrameHandle } from "./GuideFrame";
 import { DEFAULT_ORB, snapToEdge, type OrbPosition } from "./orb-position";
 import { markSelection, readSelection, sectionSegIds, type PageSelection } from "./selection";
@@ -156,7 +155,6 @@ export function StudyPage({
   tabRef.current = wide ? "rita" : tab;
   const lastFocus = useRef("");
   const requests = useStudyRequests({ lessonId: lesson.id, preview, bridge });
-  const plan = usePlan();
   const segments = useMemo(() => guideSegmentMap(guide.content), [guide.content]);
 
   // The learner's selection, kept even when the browser's own selection goes away (an iPhone tap).
@@ -713,23 +711,6 @@ export function StudyPage({
     const sel = selectionRef.current;
     if (action === "explain" && sel) {
       if (!actions.includes("explain")) return;
-      if (!plan.whiteboard) {
-        // Uzywa Lite has no whiteboard: say so kindly and show the plans that have it.
-        setMenuOpen(false);
-        toast(
-          lt(
-            "شرح السبورة مش ضمن باقتك. الدروس والكتب وإيمث كلهم معك.",
-            "Whiteboard explanations aren't in your plan. Lessons, books and Emith are all yours.",
-          ),
-          {
-            action: {
-              label: lt("شوف الباقات", "See the plans"),
-              onClick: () => window.location.assign("/pricing"),
-            },
-          },
-        );
-        return;
-      }
       requests.stop();
       setPhrase(null);
       setMenuOpen(false);
