@@ -70,6 +70,18 @@ test("with storage blocked the choice still holds for the page", () => {
   blocked = false;
 });
 
+test("the answer on this visit counts ahead of a stored one", () => {
+  store.clear();
+  store.set(consent.CONSENT_KEY, JSON.stringify({ choice: "accepted", at: "2026-12-01" }));
+  blocked = true;
+  consent.setConsent("declined");
+  blocked = false;
+  assert.equal(consent.getConsent(), "accepted");
+  assert.equal(consent.currentConsent(), "declined");
+  assert.equal(consent.optionalAllowed(), false);
+  assert.equal(consent.answeredThisVisit(), true);
+});
+
 test("the banner waits on checkout, admin and the full-screen pages only", () => {
   for (const path of ["/", "/learn", "/pricing", "/books/abc", "/privacy-policy", "/login"])
     assert.equal(consent.bannerMayShow(path), true, path);

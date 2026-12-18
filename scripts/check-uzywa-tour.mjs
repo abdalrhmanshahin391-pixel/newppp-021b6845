@@ -3,8 +3,10 @@
 // Checks, on a phone, an iPad both ways and a laptop, in Arabic and English: the strip shows and
 // opens the tour as a window in the middle of the page (never the whole screen), the slides turn with the button, the keys (flipped right to left) and a swipe,
 // nothing spills off the screen or runs under the controls, Esc closes it and gives focus back,
-// the strip still shows on the next visit (only its × hides it), and a signed-out visitor sees the tour open by
-// itself two seconds after the page loads, once, and never on the sign-in page.
+// the strip still shows on the next visit (for a member only its × hides it; for a signed-out
+// visitor the × hides it for that visit only), and a signed-out visitor sees the tour open by
+// itself two seconds after the page loads, on every visit, even with the cookie banner showing,
+// and never on the sign-in page.
 // PRINT_PREVIEW=1 prints small JPEG copies into the log for readers who can't download artifacts.
 import assert from "node:assert/strict";
 import { build } from "esbuild";
@@ -43,7 +45,7 @@ const entry = `
 import React from 'react';import {createRoot} from 'react-dom/client';
 import {ProHeader} from './src/components/home/procreate/ProHeader';
 import {TourLauncher} from './src/components/tour/TourStrip';
-function Page(){return <><ProHeader variant="solid"/><main style={{padding:'80px 24px',height:'140vh',fontFamily:'sans-serif'}}><h1 style={{fontSize:36}}>Games</h1><p>Page content under the bar.</p></main><TourLauncher/></>}
+function Page(){return <><ProHeader variant="solid"/><main style={{padding:'80px 24px',height:'140vh',fontFamily:'sans-serif'}}><h1 style={{fontSize:36}}>Games</h1><p>Page content under the bar.</p></main>{window.__anon?<dialog open className="uz-cookies" style={{position:'fixed',bottom:16,left:16}}>Cookies on Uzywa</dialog>:null}<TourLauncher/></>}
 createRoot(document.getElementById('app')).render(<Page/>);
 `;
 const result = await build({
@@ -358,7 +360,23 @@ try {
     }
   }
 
-  // The × on the strip hides it for good.
+  // A signed-out visitor: the × hides the strip for this visit only; the next visit shows it again.
+  {
+    const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+    const page = await context.newPage();
+    page.on("pageerror", (e) => errors.push(`close anon: ${e.message}`));
+    await page.goto(`${origin}/?lang=en&anon=1`);
+    await page.locator('.uz-tour-strip[data-shown="true"]').waitFor();
+    await page.locator(".uz-tour-strip-close").click();
+    await page.locator('.uz-tour-strip[data-shown="false"]').waitFor();
+    await page.waitForTimeout(2600);
+    assert.equal(await page.locator("dialog.uzt").count(), 0, "closed strip: no tour this visit");
+    await page.reload();
+    await page.locator('.uz-tour-strip[data-shown="true"]').waitFor({ timeout: 3000 });
+    await context.close();
+  }
+
+  // A signed-in member: the × on the strip hides it for good.
   {
     const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     const page = await context.newPage();
@@ -403,11 +421,11 @@ try {
       const t = await page.locator("dialog.uzt").boundingBox();
       await page.mouse.click(Math.max(2, t.x / 2), Math.max(2, t.y / 2));
       await page.locator("dialog.uzt").waitFor({ state: "detached" });
-      // Only once: not again on the next page.
+      // Once per visit: the next visit opens it again, with the strip back too.
       await page.reload();
       await page.locator(".rh-bar").waitFor();
-      await page.waitForTimeout(3200);
-      assert.equal(await page.locator("dialog.uzt").count(), 0, `${tag}: opens by itself once`);
+      await page.locator("dialog.uzt[open]").waitFor({ timeout: 6000 });
+      await page.locator('.uz-tour-strip[data-shown="true"]').waitFor({ timeout: 3000 });
       await context.close();
     }
   }

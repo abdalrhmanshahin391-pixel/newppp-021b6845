@@ -6,6 +6,8 @@
 //
 // The choice is kept in this browser's local storage, the same way the site keeps its other
 // settings, and a «Cookie settings» button in the footer opens the banner again to change it.
+// A signed-out visitor is asked again on every visit (owner, 18 Dec 2026); the answer given on
+// this visit is the one that counts for it, ahead of any stored one.
 
 export type CookieChoice = "accepted" | "declined";
 
@@ -50,9 +52,11 @@ export function setConsent(choice: CookieChoice, now = new Date()) {
   window.dispatchEvent(new CustomEvent<CookieChoice>(CONSENT_EVENT, { detail: choice }));
 }
 
-/** The choice for this page: the stored one, or one made on this page while storage is blocked. */
+/** The choice for this visit: one made on this visit, otherwise the stored one. */
 let memory: CookieChoice | null = null;
-export const currentConsent = () => getConsent() ?? memory;
+export const currentConsent = () => memory ?? getConsent();
+/** Whether the visitor has answered the banner on this visit (opening the site again resets it). */
+export const answeredThisVisit = () => memory !== null;
 
 export const optionalAllowed = () => currentConsent() === "accepted";
 
