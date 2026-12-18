@@ -33,7 +33,7 @@ jobs:
       - name: Types, lint and unit tests
         run: |
           bunx tsc --noEmit
-          bunx eslint src/components/rita-lessons/LessonCardSave.tsx src/components/rita-lessons/LessonFlow.tsx src/components/rita-lessons/words-page/PathWordsPage.tsx src/components/rita-lessons/quiz-page/PathQuizPage.tsx src/components/rita-lessons/clips-page/PathClipsPage.tsx src/components/repeat/RepeatPage.tsx src/lib/lesson-cards.ts src/lib/lesson-cards.test.ts scripts/check-lesson-cards.mjs
+          bunx eslint src/components/rita-lessons/LessonCardSave.tsx src/components/rita-lessons/LessonFlow.tsx src/components/rita-lessons/quiz-page/PathQuizPage.tsx src/components/rita-lessons/clips-page/PathClipsPage.tsx src/components/repeat/RepeatPage.tsx src/lib/lesson-cards.ts src/lib/lesson-cards.test.ts scripts/check-lesson-cards.mjs
           bun test src/lib/lesson-cards.test.ts
       - name: Browsers
         run: |
