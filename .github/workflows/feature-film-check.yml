@@ -1,0 +1,41 @@
+name: Free-talk film
+on:
+  pull_request:
+    paths:
+      - "src/components/home/procreate/FeatureFilm.tsx"
+      - "src/components/home/procreate/feature-film.*"
+      - "src/components/home/procreate/ProHome.tsx"
+      - "scripts/check-feature-film.mjs"
+      - ".github/workflows/feature-film-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  film:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Types
+        run: bunx tsc --noEmit
+      - name: Timeline
+        run: node --test --experimental-strip-types src/components/home/procreate/feature-film.test.ts
+      - name: The film, phone / iPad / laptop, Arabic and English
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-feature-film.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-feature-film.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: feature-film-preview
+          path: output/feature-film/*.png
+          if-no-files-found: ignore
+      - name: Production build
+        run: bun run build

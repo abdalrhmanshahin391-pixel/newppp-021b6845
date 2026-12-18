@@ -2769,3 +2769,31 @@ feels full when it opens.
   code, words and look load only when it shows. While it shows, an empty block as tall as the card
   sits under the footer, so the footer's last links («Cookie settings» too) scroll clear of it. `scripts/check-emith-tips.mjs` checks it at
   360–1280 in Arabic and English, in Chromium and WebKit.
+
+## The free-talk film on the home page (`FeatureFilm`)
+
+A short film that shows free talk at work, on the home page right after the features section
+(first in the lazy group, before the topics strip). It plays by itself like the explainers on big
+product sites: there is no play, pause, seek or skip, and nothing in it can be pressed. Its one
+button is the "Try free talk" link under it.
+
+- **Look:** the same black card and white star field as the tour (`#0c0c10`, `SplashField`), with a
+  drawn copy of the app inside: chat on the left, the board on the right (on a phone the board is a
+  sheet that slides up over the chat, and the chat steps back while it is up).
+- **Story, one 35 s turn:** the learner asks out loud for philosophy words "on the right"; Uzywa
+  answers and writes a guide on the board (Arabic/English | German table and a "watch out" line);
+  the learner selects the rows, Emith's wheel opens, the pointer presses Flashcards (three cards turn
+  over to their meaning), then Practice (two questions, the right answer turns green); an end card
+  says it all came from one conversation, and the turn starts again.
+- **Under the film:** three chapter names (Free talk, Flashcards, Exercises) with a thin bar that
+  fills with each chapter, and one changing line that says what the chapter shows. They are not
+  buttons.
+- **Timing:** all moments live in `feature-film.ts` (`CUES`, `CHAPTERS`); the component re-draws only
+  at a cue. The film waits while it is off screen or the tab is hidden, and goes on from where it
+  was.
+- **Sizes:** a wide stage (1040 x 620) from 680 px of room, a narrow one (380 x 700) below that,
+  scaled to fit. The pointer is an arrow on the wide stage and a finger dot on the narrow one; its
+  spots (`SPOTS`) match the CSS geometry, and `scripts/check-feature-film.mjs` checks that it lands
+  on the rows, the chips and the right answers.
+- **Words:** in the UI language (Arabic or English), as in the tour. Screen readers get a one-line
+  summary of the film instead of the drawn app.

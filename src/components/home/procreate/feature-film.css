@@ -1,0 +1,1371 @@
+/*
+ * The free-talk film (`FeatureFilm`). The section is a black card like the intro card; inside it a
+ * drawn app window plays the story by itself. The stage is drawn at a fixed size (1040×620 for a
+ * laptop, 380×700 for a phone) and scaled to fit, so the sizes below are stage pixels; the
+ * pointer's spots in feature-film.ts follow them.
+ */
+.uz-ff {
+  --ff-ink: #121117;
+  --ff-muted: #6a697c;
+  --ff-line: #dcdce5;
+  --ff-grey: #f4f4f8;
+  --ff-blue: #2b6df0;
+  --ff-blue-text: #2563eb;
+  --ff-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  position: relative;
+  padding: 0 0 clamp(48px, 8vh, 96px);
+  background: #fff;
+  font-family: "Uzyra Arabic", "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
+}
+
+.uz-ff-card {
+  position: relative;
+  width: calc(100% - 12px);
+  margin: 0 auto;
+  padding: clamp(44px, 7vw, 96px) clamp(18px, 5vw, 72px) clamp(36px, 5vw, 64px);
+  overflow: hidden;
+  border-radius: 24px;
+  background: #0c0c10;
+  color: #fff;
+  isolation: isolate;
+}
+@media (width > 768px) {
+  .uz-ff-card {
+    border-radius: 36px;
+  }
+}
+.uz-ff-card:not([data-playing]) * {
+  animation-play-state: paused !important;
+}
+
+.uz-ff-sky {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.uz-ff-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* The words above the film */
+.uz-ff-copy {
+  max-width: 780px;
+}
+.uz-ff-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+  font-size: 14px;
+  color: rgb(255 255 255 / 0.62);
+}
+.uz-ff-kicker i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ff-blue);
+  box-shadow: 0 0 0 4px rgb(43 109 240 / 0.22);
+}
+.uz-ff-title {
+  margin: 0;
+  font-size: clamp(32px, 5.2vw, 60px);
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.uz-ff[lang="ar"] .uz-ff-title {
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+.uz-ff-lead {
+  max-width: 640px;
+  margin: 18px 0 0;
+  font-size: clamp(16px, 1.5vw, 18px);
+  line-height: 1.6;
+  color: rgb(255 255 255 / 0.66);
+}
+
+/* The film's room: the stage is scaled into it */
+.uz-ff-room {
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(32px, 5vw, 56px);
+}
+.uz-ff-viewport {
+  position: relative;
+  flex: none;
+}
+.uz-ff-stage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+  opacity: 0;
+  transition: opacity 0.6s var(--ff-ease);
+  font-family: "Uzyra Arabic", "Figtree", Helvetica, Arial, sans-serif;
+  color: var(--ff-ink);
+  direction: ltr;
+}
+.uz-ff-stage[data-open] {
+  opacity: 1;
+}
+.uz-ff-stage[data-out] {
+  opacity: 0;
+}
+
+/* Under the film: the three chapters, the line for the one playing, the way in */
+.uz-ff-foot {
+  max-width: 1040px;
+  margin: clamp(28px, 4vw, 44px) auto 0;
+}
+.uz-ff-chapters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.uz-ff-bar {
+  display: block;
+  height: 2px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: rgb(255 255 255 / 0.16);
+}
+.uz-ff-bar > span {
+  display: block;
+  height: 100%;
+  background: #fff;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.uz-ff[dir="rtl"] .uz-ff-bar > span {
+  transform-origin: right;
+}
+.uz-ff-chapters li[data-state="done"] .uz-ff-bar > span {
+  transform: scaleX(1);
+}
+.uz-ff-chapters li[data-state="now"] .uz-ff-bar > span {
+  animation: uz-ff-fill var(--len) linear forwards;
+}
+@keyframes uz-ff-fill {
+  to {
+    transform: scaleX(1);
+  }
+}
+.uz-ff-chapter-name {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 15px;
+  color: rgb(255 255 255 / 0.42);
+  transition: color 0.3s var(--ff-ease);
+}
+.uz-ff-chapter-name b {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 12px;
+  font-weight: 500;
+}
+.uz-ff-chapters li[data-state="now"] .uz-ff-chapter-name {
+  color: #fff;
+}
+.uz-ff-line {
+  min-height: 3.2em;
+  max-width: 720px;
+  margin: 18px 0 0;
+  font-size: clamp(17px, 1.8vw, 21px);
+  line-height: 1.55;
+  color: rgb(255 255 255 / 0.88);
+  animation: uz-ff-line-in 0.6s var(--ff-ease) both;
+}
+@keyframes uz-ff-line-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.uz-ff-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  margin-top: 18px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ff-ink);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background 0.2s var(--ff-ease),
+    transform 0.2s var(--ff-ease);
+}
+.uz-ff-cta:hover {
+  background: #e9e9ef;
+}
+.uz-ff-cta:active {
+  transform: translateY(1px);
+}
+.uz-ff-cta:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+@media (width <= 560px) {
+  .uz-ff-chapters {
+    gap: 8px;
+  }
+  .uz-ff-chapter-name {
+    flex-direction: column;
+    gap: 2px;
+    font-size: 13px;
+  }
+}
+
+/* ───────────── The stage: a drawn app window ───────────── */
+.ff-app {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 0.08),
+    0 40px 120px -20px rgb(0 0 0 / 0.6);
+}
+.ff-app p {
+  margin: 0;
+}
+.ff-bar {
+  position: absolute;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 48px;
+  padding: 0 20px;
+  border-bottom: 1px solid var(--ff-line);
+  color: var(--ff-ink);
+}
+.ff-bar-dots {
+  display: flex;
+  gap: 6px;
+}
+.ff-bar-dots i {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--ff-grey);
+}
+.uz-ff-stage[data-layout="narrow"] .ff-bar {
+  height: 44px;
+  padding: 0 16px;
+}
+
+/* The conversation */
+.ff-chat {
+  position: absolute;
+  top: 48px;
+  left: 0;
+  bottom: 0;
+  width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 28px 28px 0;
+  font-size: 17px;
+  line-height: 1.55;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-chat {
+  top: 44px;
+  width: auto;
+  right: 0;
+  gap: 18px;
+  padding: 22px 18px 0;
+  font-size: 15.5px;
+}
+.ff-her {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 0.5s var(--ff-ease),
+    transform 0.5s var(--ff-ease);
+}
+.ff-her[data-in] {
+  opacity: 1;
+  transform: none;
+}
+.ff-her-mark {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--ff-ink);
+  color: #fff;
+}
+.ff-her-mark svg {
+  width: 12px;
+  height: 14px;
+}
+.ff-me-row {
+  display: flex;
+  justify-content: flex-end;
+}
+.ff-me {
+  position: relative;
+  max-width: 84%;
+  padding: 12px 18px;
+  border-radius: 20px;
+  background: var(--ff-ink);
+  color: #fff;
+  opacity: 0;
+  transform: scale(0.94);
+  transform-origin: 100% 100%;
+  transition:
+    opacity 0.35s var(--ff-ease),
+    transform 0.45s var(--ff-ease);
+}
+.ff-chat[dir="rtl"] .ff-me {
+  transform-origin: 0 100%;
+}
+.ff-me[data-in] {
+  opacity: 1;
+  transform: none;
+}
+.ff-me > span:not(.ff-me-ok) {
+  opacity: 0;
+  transition: opacity 0.25s linear;
+}
+.ff-me[data-in] > span:not(.ff-me-ok) {
+  opacity: 1;
+  transition-delay: calc(var(--i) * 0.14s);
+}
+.ff-me-ok {
+  position: absolute;
+  bottom: -8px;
+  inset-inline-end: 14px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #22a35a;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  transform: scale(0);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.ff-me-ok[data-in] {
+  transform: scale(1);
+}
+
+/* Uzywa's card for what she wrote */
+.ff-doc {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--ff-line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 22px -12px rgb(18 17 23 / 0.25);
+}
+.ff-doc-page {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 4px;
+  width: 38px;
+  height: 46px;
+  padding: 8px 7px;
+  border: 1px solid var(--ff-line);
+  border-radius: 6px;
+}
+.ff-doc-page i {
+  height: 3px;
+  border-radius: 2px;
+  background: var(--ff-line);
+}
+.ff-doc-page i:first-child {
+  background: var(--ff-ink);
+}
+.ff-doc-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+.ff-doc-text b {
+  font-size: 14px;
+  letter-spacing: 0.02em;
+}
+.ff-doc-text small {
+  font-size: 12.5px;
+  color: var(--ff-muted);
+}
+.ff-doc-go {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ff-blue-text);
+  white-space: nowrap;
+}
+
+/* The call: what Uzywa hears, and the field */
+.ff-voice {
+  position: absolute;
+  right: 24px;
+  bottom: 22px;
+  left: 24px;
+  padding: 10px 10px 10px;
+  border: 1px solid var(--ff-line);
+  border-radius: 22px;
+  background: #fbfbfd;
+  box-shadow: 0 14px 30px -18px rgb(18 17 23 / 0.3);
+}
+.uz-ff-stage[data-layout="narrow"] .ff-voice {
+  right: 12px;
+  bottom: 14px;
+  left: 12px;
+}
+.ff-voice-wave {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 34px;
+}
+.ff-voice-label {
+  min-width: 70px;
+  font-size: 13px;
+  color: var(--ff-muted);
+  text-align: center;
+}
+.ff-voice-bars {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 22px;
+}
+.ff-voice-bars i {
+  width: 3px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--ff-blue);
+  opacity: 0.35;
+}
+.ff-voice-wave[data-live] .ff-voice-bars i {
+  opacity: 1;
+  animation: ff-bar 0.9s ease-in-out infinite alternate;
+  animation-delay: calc(var(--i) * -0.13s);
+}
+@keyframes ff-bar {
+  from {
+    height: 4px;
+  }
+  to {
+    height: 20px;
+  }
+}
+.ff-voice-field {
+  display: flex;
+  align-items: center;
+  height: 44px;
+  margin-top: 8px;
+  padding: 0 16px;
+  border: 1px solid var(--ff-line);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 14px;
+  color: #a3a2b3;
+}
+.ff-chat[dir="rtl"] .ff-voice-field {
+  direction: rtl;
+}
+
+/* The board */
+.ff-board {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  bottom: 0;
+  left: 520px;
+  border-left: 1px solid var(--ff-line);
+  background: #f6f6f9;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-board {
+  top: 104px;
+  left: 0;
+  border: 0;
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -18px 50px -10px rgb(18 17 23 / 0.35);
+  transform: translateY(105%);
+  transition: transform 0.7s var(--ff-ease);
+}
+.uz-ff-stage[data-layout="narrow"] .ff-board[data-up] {
+  transform: none;
+}
+.ff-tabs {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  left: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  font-size: 13.5px;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-tabs {
+  right: 10px;
+  left: 10px;
+}
+.ff-tab-pen {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--ff-ink);
+  color: #fff;
+}
+.ff-tab-name {
+  font-weight: 600;
+}
+.ff-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  margin-inline-start: auto;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  animation: ff-pop 0.4s var(--ff-ease) both;
+}
+.ff-tab-writing {
+  background: #fff;
+  border: 1px solid var(--ff-line);
+  color: var(--ff-muted);
+}
+.ff-tab-writing i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ff-blue);
+  animation: ff-pulse 0.9s ease-in-out infinite;
+}
+.ff-tab-on {
+  background: var(--ff-ink);
+  color: #fff;
+}
+@keyframes ff-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+}
+@keyframes ff-pulse {
+  50% {
+    opacity: 0.25;
+  }
+}
+
+.ff-paper {
+  position: absolute;
+  top: 52px;
+  right: 14px;
+  bottom: 14px;
+  left: 14px;
+  overflow: hidden;
+  border: 1px solid var(--ff-line);
+  border-radius: 14px;
+  background: #fff
+    repeating-linear-gradient(to bottom, transparent 0 31px, rgb(18 17 23 / 0.045) 31px 32px);
+}
+.uz-ff-stage[data-layout="narrow"] .ff-paper {
+  right: 10px;
+  bottom: 10px;
+  left: 10px;
+}
+.ff-paper > div {
+  position: absolute;
+  inset: 0;
+  transition: opacity 0.45s var(--ff-ease);
+}
+.ff-paper:not([data-state="empty"]) .ff-empty,
+.ff-paper:not([data-state="writing"]) .ff-lines,
+.ff-paper:not([data-state="written"]) .ff-guide {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ff-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 40px;
+  text-align: center;
+}
+.ff-empty-pen {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #e7eefd;
+  color: var(--ff-blue);
+}
+.ff-empty b {
+  font-size: 18px;
+}
+.ff-empty p {
+  max-width: 300px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ff-muted);
+}
+
+.ff-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 26px 20px;
+}
+.ff-lines i {
+  height: 10px;
+  border-radius: 6px;
+  background: #e8e8ef;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.ff-paper[data-state="writing"] .ff-lines i {
+  animation: ff-write 0.9s var(--ff-ease) forwards;
+}
+.ff-lines i:nth-child(1) {
+  width: 62%;
+  height: 16px;
+}
+.ff-lines i:nth-child(2) {
+  width: 88%;
+  animation-delay: 0.25s !important;
+}
+.ff-lines i:nth-child(3) {
+  width: 74%;
+  animation-delay: 0.5s !important;
+}
+.ff-lines i:nth-child(4) {
+  width: 82%;
+  animation-delay: 0.75s !important;
+}
+@keyframes ff-write {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* The written guide: same template as the lessons' guides */
+.ff-guide {
+  padding: 18px 16px;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-guide {
+  padding: 16px 14px;
+}
+.ff-guide-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 26px;
+}
+.ff-guide-head b {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-guide-head {
+  height: 24px;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-guide-head b {
+  font-size: 18px;
+}
+.ff-guide-sub {
+  height: 18px;
+  margin-top: 4px !important;
+  font-size: 13.5px;
+  line-height: 18px;
+  color: var(--ff-muted);
+}
+.uz-ff-stage[data-layout="narrow"] .ff-guide-sub {
+  height: 16px;
+  font-size: 12.5px;
+  line-height: 16px;
+}
+.ff-table {
+  margin-top: 10px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--ff-line);
+  border-radius: 8px;
+}
+.ff-th,
+.ff-tr {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.ff-th {
+  height: 26px;
+}
+.ff-th span {
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ff-muted);
+  background: var(--ff-grey);
+}
+.ff-th span + span {
+  color: #1d7a45;
+  background: #e3f6ea;
+}
+.ff-tr {
+  height: 32px;
+  border-top: 1px solid var(--ff-line);
+  font-size: 15px;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-th {
+  height: 24px;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-tr {
+  height: 30px;
+  font-size: 14px;
+}
+.ff-tr span {
+  display: grid;
+  place-items: center;
+}
+.ff-tr span + span {
+  border-inline-start: 1px solid var(--ff-line);
+}
+.ff-tr em {
+  padding: 1px 7px;
+  border-radius: 6px;
+  font-style: normal;
+  transition:
+    background 0.25s var(--ff-ease),
+    box-shadow 0.25s var(--ff-ease);
+}
+.ff-tr[data-sel] em {
+  background: rgb(43 109 240 / 0.14);
+  box-shadow: 0 0 0 1.5px rgb(43 109 240 / 0.75);
+  transition-delay: calc(var(--i) * 0.16s);
+}
+.ff-paper[data-state="written"] .ff-guide-head,
+.ff-paper[data-state="written"] .ff-guide-sub,
+.ff-paper[data-state="written"] .ff-th,
+.ff-paper[data-state="written"] .ff-tr,
+.ff-paper[data-state="written"] .ff-watch {
+  animation: ff-rise 0.55s var(--ff-ease) both;
+}
+.ff-paper[data-state="written"] .ff-guide-sub {
+  animation-delay: 0.08s;
+}
+.ff-paper[data-state="written"] .ff-th {
+  animation-delay: 0.16s;
+}
+.ff-paper[data-state="written"] .ff-tr {
+  animation-delay: calc(0.24s + var(--i) * 0.11s);
+}
+.ff-paper[data-state="written"] .ff-watch {
+  animation-delay: 0.95s;
+}
+@keyframes ff-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+.ff-watch {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  margin-top: 10px !important;
+  padding: 0 14px;
+  border-radius: 10px;
+  background: var(--ff-grey);
+  font-size: 13.5px;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-watch {
+  height: 36px;
+  margin-top: 12px !important;
+  font-size: 12.5px;
+}
+
+/* Emith and her wheel */
+.ff-emith {
+  position: absolute;
+  top: 490px;
+  left: 860px;
+  width: 0;
+  height: 0;
+  --dx: 102px;
+  --dy: 58px;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-emith {
+  top: 590px;
+  left: 190px;
+  --dx: 104px;
+  --dy: 54px;
+}
+.ff-emith-face {
+  position: absolute;
+  top: -31px;
+  left: -31px;
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  overflow: hidden;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 35%, #4b86f6, #1d4fc4);
+  box-shadow:
+    0 0 0 1px rgb(18 17 23 / 0.08),
+    0 14px 30px -8px rgb(29 79 196 / 0.55);
+  opacity: 0;
+  transform: scale(0.4);
+  transition:
+    opacity 0.3s var(--ff-ease),
+    transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.ff-emith-face img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ff-emith[data-in] .ff-emith-face {
+  opacity: 1;
+  transform: none;
+}
+.ff-emith[data-open] .ff-emith-face {
+  box-shadow:
+    0 0 0 8px rgb(255 255 255 / 0.9),
+    0 0 0 9px rgb(18 17 23 / 0.06),
+    0 18px 40px -8px rgb(29 79 196 / 0.6);
+}
+.ff-chip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--ff-ink);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow:
+    0 0 0 1px rgb(var(--rgb) / 0.55),
+    0 10px 24px -10px rgb(18 17 23 / 0.5);
+  opacity: 0;
+  translate: -50% -50%;
+  transform: scale(0.5);
+  transition:
+    opacity 0.3s var(--ff-ease),
+    transform 0.45s var(--ff-ease),
+    background 0.2s var(--ff-ease),
+    color 0.2s var(--ff-ease);
+}
+.ff-chip svg {
+  color: rgb(var(--rgb));
+}
+.ff-chip-0 {
+  --to: 0px, calc(var(--dy) * -1);
+}
+.ff-chip-1 {
+  --to: var(--dx), 0px;
+}
+.ff-chip-2 {
+  --to: 0px, var(--dy);
+}
+.ff-chip-3 {
+  --to: calc(var(--dx) * -1), 0px;
+}
+.ff-emith[data-open] .ff-chip {
+  opacity: 1;
+  transform: translate(var(--to)) scale(1);
+  transition-delay: calc(var(--i) * 0.06s);
+}
+.ff-emith[data-open] .ff-chip[data-pressed] {
+  background: rgb(var(--rgb));
+  color: var(--ff-ink);
+  transform: translate(var(--to)) scale(1.08);
+  transition-delay: 0s;
+}
+.ff-emith[data-open] .ff-chip[data-pressed] svg {
+  color: var(--ff-ink);
+}
+
+/* The windows: flashcards and exercises */
+.ff-win {
+  position: absolute;
+  top: 90px;
+  left: 556px;
+  width: 450px;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow:
+    0 0 0 1px rgb(18 17 23 / 0.08),
+    0 30px 70px -20px rgb(18 17 23 / 0.45);
+  opacity: 0;
+  transform: translateY(24px) scale(0.97);
+  transition:
+    opacity 0.35s var(--ff-ease),
+    transform 0.55s var(--ff-ease);
+  pointer-events: none;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-win {
+  left: 0;
+  width: 380px;
+  height: 610px;
+  border-radius: 22px 22px 0 0;
+  transform: translateY(60px);
+}
+.ff-win[data-in] {
+  opacity: 1;
+  transform: none;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-win[data-in] {
+  transform: none;
+}
+.ff-win-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 16px;
+  background: var(--ff-ink);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+.ff-win-head svg {
+  color: #ffc95c;
+}
+.ff-win-practice .ff-win-head svg {
+  color: #b79bff;
+}
+.ff-win-x {
+  margin-inline-start: auto;
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.6;
+}
+.ff-win-from {
+  height: 18px;
+  margin: 12px 20px 0 !important;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--ff-muted);
+}
+.ff-count {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 20px;
+  margin: 8px 20px 0;
+  font-size: 13px;
+  color: var(--ff-muted);
+}
+.ff-count-bar {
+  flex: 1;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--ff-grey);
+}
+.ff-count-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--ff-ink);
+  transition: width 0.5s var(--ff-ease);
+}
+.ff-deck {
+  position: relative;
+  height: 260px;
+  margin: 18px 20px 0;
+  perspective: 1200px;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-deck {
+  height: 320px;
+}
+.ff-card {
+  --x: 0px;
+  --s: 1;
+  --ry: 0deg;
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transform: translateX(var(--x)) scale(var(--s)) rotateY(var(--ry));
+  transition:
+    transform 0.7s var(--ff-ease),
+    opacity 0.45s var(--ff-ease);
+}
+.ff-card[data-place="next"] {
+  --x: 48px;
+  --s: 0.94;
+  opacity: 0;
+}
+.ff-card[data-place="gone"] {
+  --x: -70px;
+  --s: 0.94;
+  opacity: 0;
+}
+.ff-card[data-flipped] {
+  --ry: 180deg;
+}
+.ff-card-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 18px;
+  backface-visibility: hidden;
+}
+.ff-card-front {
+  border: 1px solid var(--ff-line);
+  background: #fff;
+  box-shadow: 0 16px 34px -20px rgb(18 17 23 / 0.35);
+}
+.ff-card-back {
+  background: var(--ff-ink);
+  color: #fff;
+  transform: rotateY(180deg);
+}
+.ff-card-face small {
+  font-size: 13px;
+  color: var(--ff-muted);
+}
+.ff-card-back small {
+  color: rgb(255 255 255 / 0.55);
+}
+.ff-card-face b {
+  font-size: 38px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.ff-card-front span {
+  font-size: 13px;
+  color: var(--ff-muted);
+}
+.ff-dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 22px;
+}
+.ff-dots i {
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--ff-line);
+  transition:
+    width 0.3s var(--ff-ease),
+    background 0.3s var(--ff-ease);
+}
+.ff-dots i[data-on] {
+  width: 18px;
+  background: var(--ff-ink);
+}
+
+.ff-making {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 90px !important;
+  font-size: 15px;
+  color: var(--ff-muted);
+}
+.ff-making i {
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--ff-line);
+  border-top-color: var(--ff-ink);
+  border-radius: 50%;
+  animation: ff-spin 0.8s linear infinite;
+}
+@keyframes ff-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.ff-quiz {
+  padding: 16px 20px 0;
+  animation: ff-rise 0.45s var(--ff-ease) both;
+}
+.ff-quiz-step {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 20px;
+  font-size: 13px;
+  color: var(--ff-muted);
+}
+.ff-quiz-dots {
+  display: flex;
+  gap: 5px;
+}
+.ff-quiz-dots i {
+  width: 8px;
+  height: 8px;
+  border: 1.5px solid var(--ff-line);
+  border-radius: 50%;
+}
+.ff-quiz-dots i[data-on] {
+  border-color: var(--ff-blue);
+  background: var(--ff-blue);
+}
+.ff-quiz-q {
+  display: flex;
+  align-items: center;
+  height: 56px;
+  margin-top: 8px !important;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+}
+.ff-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ff-options li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 48px;
+  padding: 0 14px;
+  border: 1.5px solid var(--ff-line);
+  border-radius: 12px;
+  font-size: 15.5px;
+  transition:
+    border-color 0.25s var(--ff-ease),
+    background 0.25s var(--ff-ease);
+}
+.ff-opt-letter {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  background: var(--ff-grey);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ff-muted);
+}
+.ff-options li[data-right] {
+  border-color: #22a35a;
+  background: #ecf9f1;
+}
+.ff-options li[data-right] .ff-opt-letter {
+  background: #22a35a;
+  color: #fff;
+}
+.ff-opt-ok {
+  margin-inline-start: auto;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #1a7f45;
+  animation: ff-pop 0.35s var(--ff-ease) both;
+}
+
+/* The foot of a study window: Back and Next, drawn only */
+.ff-win-foot {
+  position: absolute;
+  right: 20px;
+  bottom: 18px;
+  left: 20px;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px solid var(--ff-line);
+}
+.ff-win-foot span {
+  display: grid;
+  place-items: center;
+  height: 36px;
+  padding: 0 18px;
+  border: 1px solid var(--ff-line);
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ff-muted);
+  transition:
+    background-color 0.35s var(--ff-ease),
+    color 0.35s var(--ff-ease),
+    border-color 0.35s var(--ff-ease);
+}
+.ff-win-foot span[data-ready] {
+  border-color: var(--ff-ink);
+  background: var(--ff-ink);
+  color: #fff;
+}
+
+/* On a phone the board and the windows cover the chat, so the chat steps back */
+.ff-chat {
+  transition: opacity 0.45s var(--ff-ease);
+}
+.uz-ff-stage[data-layout="narrow"] .ff-app:has(.ff-board[data-up]) .ff-chat {
+  opacity: 0;
+}
+
+/* The pointer */
+.ff-pointer {
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  width: 0;
+  height: 0;
+  transition: transform 0.85s cubic-bezier(0.45, 0, 0.2, 1);
+  animation: ff-pop 0.3s var(--ff-ease) both;
+}
+.ff-pointer[data-drag] {
+  transition-duration: 1.15s;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.6, 1);
+}
+.ff-pointer svg {
+  position: absolute;
+  top: -3px;
+  left: -4px;
+  fill: var(--ff-ink);
+  stroke: #fff;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 4px 6px rgb(18 17 23 / 0.3));
+}
+.ff-tap {
+  position: absolute;
+  top: -22px;
+  left: -22px;
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--ff-blue);
+  border-radius: 50%;
+  animation: ff-tap 0.6s var(--ff-ease) forwards;
+}
+@keyframes ff-tap {
+  from {
+    opacity: 0.9;
+    transform: scale(0.2);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+/* On a phone it is a finger, not a mouse */
+.uz-ff-stage[data-layout="narrow"] .ff-pointer svg {
+  display: none;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-pointer::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  left: -14px;
+  width: 28px;
+  height: 28px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: rgb(18 17 23 / 0.42);
+  box-shadow: 0 6px 14px rgb(18 17 23 / 0.3);
+  transition: transform 0.2s var(--ff-ease);
+}
+.uz-ff-stage[data-layout="narrow"] .ff-pointer[data-drag]::before {
+  transform: scale(0.85);
+}
+
+/* The end card */
+.ff-end {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 0 32px;
+  background: #0c0c10;
+  color: #fff;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.7s var(--ff-ease);
+}
+.ff-end[data-in] {
+  opacity: 1;
+}
+.ff-end-mark svg {
+  width: 52px;
+  height: 72px;
+  transform: scale(0.8);
+  transition: transform 1s var(--ff-ease);
+}
+.ff-end[data-in] .ff-end-mark svg {
+  transform: none;
+}
+.ff-end p {
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 0.6s var(--ff-ease) 0.35s,
+    transform 0.6s var(--ff-ease) 0.35s;
+}
+.uz-ff-stage[data-layout="narrow"] .ff-end p {
+  font-size: 26px;
+}
+.ff-end[data-in] p {
+  opacity: 1;
+  transform: none;
+}
