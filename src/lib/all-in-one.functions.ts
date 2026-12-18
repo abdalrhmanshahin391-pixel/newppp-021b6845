@@ -23,6 +23,8 @@ export const aioReadPages = createServerFn({ method: "POST" })
       .parse(d),
   )
   .handler(async ({ data, context }) => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const userId = (context as any).userId as string;
     const { assertFeature, assertQuota } = await import("@/lib/quota.server");
     await assertFeature(userId, "feature_all_in_one");

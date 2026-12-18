@@ -113,6 +113,8 @@ export const studyBoardStep = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => input.parse(data))
   .handler(async ({ data, context }): Promise<Result> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     // The Uzywa Lite plans leave the whiteboard out: refuse before anything is read or counted.
     const { planIncludes } = await import("@/lib/quota.server");
     if (!(await planIncludes(context.userId, "feature_whiteboard")))

@@ -398,6 +398,8 @@ export const getStudyLesson = createServerFn({ method: "GET" })
     parse(z.object({ lessonId: uuid, preview: z.boolean().default(false) }), data),
   )
   .handler(async ({ data, context }): Promise<StudyPageResult> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const { loadStudyLesson } = await import("./study-lesson.server");
     const result = await loadStudyLesson(
       context.supabase,
@@ -416,6 +418,8 @@ export const studyGuideDownload = createServerFn({ method: "POST" })
     parse(z.object({ lessonId: uuid, preview: z.boolean().default(false) }), data),
   )
   .handler(async ({ data, context }): Promise<{ url: string }> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const [{ loadStudyLesson }, { guideFileName }] = await Promise.all([
       import("./study-lesson.server"),
       import("@/lib/guides/guide-record"),

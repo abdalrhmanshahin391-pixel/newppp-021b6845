@@ -337,6 +337,13 @@
       "when": 1797614040770,
       "tag": "0047_document_plan_whiteboard_switch",
       "breakpoints": true
+    },
+    {
+      "idx": 48,
+      "version": "7",
+      "when": 1797615286071,
+      "tag": "0048_services_subscribers_only",
+      "breakpoints": true
     }
   ]
 }

@@ -311,6 +311,8 @@ export const lqGenerate = createServerFn({ method: "POST" })
       .parse(d),
   )
   .handler(async ({ data, context }) => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const supabase = (context as any).supabase;
     const userId = (context as any).userId as string;
     const t = await target(supabase);

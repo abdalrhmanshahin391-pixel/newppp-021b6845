@@ -19,6 +19,10 @@ export const Route = createFileRoute("/api/german/score")({
         });
         const { data: claims, error } = await supabase.auth.getClaims(token);
         if (error || !claims?.claims?.sub) return new Response("Unauthorized", { status: 401 });
+        // Subscribers only (src/lib/service-access.ts).
+        const { serviceRefusal } = await import("@/lib/service-access.server");
+        const refused = await serviceRefusal(token, String(claims.claims.sub));
+        if (refused) return refused;
 
         const key = process.env.LOVABLE_API_KEY;
         if (!key) return new Response("Speech scoring is unavailable", { status: 503 });

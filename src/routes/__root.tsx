@@ -30,6 +30,7 @@ import { TourLauncher } from "@/components/tour/TourStrip";
 import { CookieConsentGate } from "@/components/cookies/CookieConsentGate";
 import { EmithTipsGate } from "@/components/tips/EmithTipsGate";
 import { LearnerViewBar } from "@/components/LearnerViewBar";
+import { ServiceGate, ServiceUpgradeDialog } from "@/components/plan/ServiceLock";
 import { ACTUAL_SIGNIN_EVENT } from "@/lib/actual-signin";
 import { alwaysMotionBootScript } from "@/lib/always-motion";
 import { SITE_NAME, siteUrl } from "@/lib/site";
@@ -401,7 +402,10 @@ function RootComponent() {
           {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
           <NavigationBar />
           <AppScope>
-            <Outlet />
+            {/* Service pages are for subscribers; everyone else sees a note pointing to the plans. */}
+            <ServiceGate>
+              <Outlet />
+            </ServiceGate>
           </AppScope>
           <GlobalFooter />
           <DeferredOverlays />
@@ -409,6 +413,7 @@ function RootComponent() {
           <CookieConsentGate />
           <EmithTipsGate />
           <LearnerViewBar />
+          <ServiceUpgradeDialog />
           <LanguageSplashGate />
         </LanguageProvider>
       </ThemeProvider>
