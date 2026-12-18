@@ -337,7 +337,10 @@ function isOldBoard(boardKey: string) {
   const [subject] = board as { name?: string; subs?: { name?: string }[] }[];
   const subs = (subject?.subs ?? []).map((s) => s?.name);
   return (
-    subject?.name === OLD_SUBJECT && subs.length === 2 && subs[0] === OLD_SUB_A && subs[1] === OLD_SUB_B
+    subject?.name === OLD_SUBJECT &&
+    subs.length === 2 &&
+    subs[0] === OLD_SUB_A &&
+    subs[1] === OLD_SUB_B
   );
 }
 
@@ -350,7 +353,8 @@ function untouched(key: string, fronts: string[] | null) {
   if (list === null) return true;
   if (!Array.isArray(list)) return false;
   const items = list as { id?: unknown; front?: unknown }[];
-  if (fronts) return items.length === fronts.length && items.every((c, i) => c?.front === fronts[i]);
+  if (fronts)
+    return items.length === fronts.length && items.every((c, i) => c?.front === fronts[i]);
   return items.every((item) => typeof item?.id === "string" && item.id.startsWith("demo-"));
 }
 

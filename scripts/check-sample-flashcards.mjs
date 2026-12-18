@@ -62,7 +62,11 @@ const result = await build({
 const source = await readFile(resolve(root, "src/styles.css"), "utf8");
 const compiler = await compile(source, { base: root, onDependency: () => {} });
 const tokens = new Set();
-for (const file of ["src/components/study/StudyPlayer.tsx", "src/components/study/FlipCard.tsx", "src/components/study/FlagButton.tsx"]) {
+for (const file of [
+  "src/components/study/StudyPlayer.tsx",
+  "src/components/study/FlipCard.tsx",
+  "src/components/study/FlagButton.tsx",
+]) {
   const text = await readFile(resolve(root, file), "utf8");
   for (const token of text.match(/[\w!:/.[\]#%(),+-]+/g) || []) tokens.add(token);
 }
@@ -131,13 +135,16 @@ try {
         if (label === "after") {
           assert.doesNotMatch(front + back, MEDICAL, `${name}: medical text on the sample cards`);
           assert.match(front, learn === "de" ? /German A1/ : /English A1/, `${name}: sample title`);
-          assert.match(front, learn === "de" ? /Guten Morgen/ : /I am a student/, `${name}: first card`);
+          assert.match(
+            front,
+            learn === "de" ? /Guten Morgen/ : /I am a student/,
+            `${name}: first card`,
+          );
         }
         await page.close();
       }
     }
   }
-
 } finally {
   await browser.close();
   server.close();

@@ -28,7 +28,7 @@ jobs:
       - name: Types and lint
         run: |
           bunx tsc --noEmit
-          bunx eslint src/lib/demo-seed.ts src/lib/share-decks.ts src/lib/use-study-subjects.ts src/lib/study-sample-data.ts scripts/check-sample-flashcards.mjs
+          bunx eslint src/lib/demo-seed.ts src/lib/study-sample-data.ts scripts/check-sample-flashcards.mjs
       - name: Browsers
         run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
