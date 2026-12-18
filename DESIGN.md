@@ -2766,5 +2766,6 @@ feels full when it opens.
   English, right in Arabic) with 20px corners; on phones (≤560px) a card across the bottom 12px
   from the edges. Every button is at least 44px. Reduced motion: no marks, nothing slides.
 - **Behaviour**: an `<aside>`, not a dialog: focus is not taken and the page stays usable. Its
-  code, words and look load only when it shows. `scripts/check-emith-tips.mjs` checks it at
+  code, words and look load only when it shows. While it shows, an empty block as tall as the card
+  sits under the footer, so the footer's last links («Cookie settings» too) scroll clear of it. `scripts/check-emith-tips.mjs` checks it at
   360–1280 in Arabic and English, in Chromium and WebKit.
