@@ -225,3 +225,41 @@
     transition: none;
   }
 }
+
+/* The account menu (Dec 2026): the books page's black (#0c0c10) with white words and icons, Emith
+   at the top with «مرحبا، …» and whether you are an admin. The shared panel turns black while it
+   shows the account menu and back to white for the others. */
+.uz-mp-box {
+  transition: background-color 200ms var(--mp-ease, ease);
+}
+.uz-mp-host[data-menu="account"] .uz-mp-box {
+  background: #0c0c10;
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 0.08),
+    0 16px 48px -8px rgb(0 0 0 / 0.45);
+}
+.uz-mp-host[data-menu="account"] .uz-mp-hl {
+  background: rgb(255 255 255 / 0.1);
+}
+.uz-mp-group .uz-mp-pane[data-mp-pane="account"] {
+  color: #fff;
+}
+.uz-mp-group .uz-mp-pane[data-mp-pane="account"] :is([data-mp-item], .rh-item),
+.uz-mp-group .uz-mp-pane[data-mp-pane="account"] :is([data-mp-item], .rh-item) svg {
+  color: #fff;
+}
+.uz-mp-group .uz-mp-pane[data-mp-pane="account"] :is([data-mp-item], .rh-item):active {
+  background: rgb(255 255 255 / 0.12);
+}
+.uz-mp-group .uz-mp-pane[data-mp-pane="account"] :is([data-mp-item], .rh-item):focus-visible {
+  outline-color: #fff;
+}
+.uz-mp-group .uz-mp-pane[data-mp-pane="account"] .rh-who-name {
+  color: #fff;
+}
+.uz-mp-group .uz-mp-pane[data-mp-pane="account"] .rh-who .rh-badge {
+  color: rgb(255 255 255 / 0.7);
+}
+.uz-mp-group .uz-mp-pane[data-mp-pane="account"] .rh-rule {
+  background: rgb(255 255 255 / 0.14);
+}
