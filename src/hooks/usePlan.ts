@@ -15,6 +15,8 @@ export type PlanFeatures = {
   lectureQuestions: boolean;
   archiveQuestions: boolean;
   allInOne: boolean;
+  /** Whiteboard explanations (off on the Uzywa Lite plans). */
+  whiteboard: boolean;
   /** Lifetime caps. `null` means unlimited. */
   maxTodoTasks: number | null;
   maxCalendarItems: number | null;
@@ -77,6 +79,7 @@ export function usePlan(): PlanFeatures {
     lectureQuestions: on(plan?.feature_lecture_qgen) && num("max_ai_questions") !== 0,
     archiveQuestions: on(plan?.feature_archive_qgen) && num("max_archive_questions") !== 0,
     allInOne: on(plan?.feature_all_in_one) && num("max_all_in_one_lectures") !== 0,
+    whiteboard: on(plan?.feature_whiteboard),
     maxTodoTasks: num("max_todo_tasks"),
     maxCalendarItems: num("max_calendar_items"),
     maxGroups: num("max_groups"),

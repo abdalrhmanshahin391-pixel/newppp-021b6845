@@ -3470,6 +3470,7 @@ export type Database = {
           feature_archive_qgen: boolean
           feature_lecture_qgen: boolean
           feature_review: boolean
+          feature_whiteboard: boolean
           free_talk_period: string
           free_talk_seconds: number
           highlight: boolean
@@ -3516,6 +3517,7 @@ export type Database = {
           feature_archive_qgen?: boolean
           feature_lecture_qgen?: boolean
           feature_review?: boolean
+          feature_whiteboard?: boolean
           free_talk_period?: string
           free_talk_seconds?: number
           highlight?: boolean
@@ -3561,6 +3563,7 @@ export type Database = {
           feature_archive_qgen?: boolean
           feature_lecture_qgen?: boolean
           feature_review?: boolean
+          feature_whiteboard?: boolean
           free_talk_period?: string
           free_talk_seconds?: number
           highlight?: boolean

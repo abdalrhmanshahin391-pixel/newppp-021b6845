@@ -37,6 +37,8 @@ const planSchema = z.object({
   feature_lecture_qgen: z.boolean().default(true),
   feature_archive_qgen: z.boolean().default(true),
   feature_all_in_one: z.boolean().default(true),
+  /** Whiteboard explanations; left out of the save until the column exists (0046). */
+  feature_whiteboard: z.boolean().optional(),
   perks: z.array(z.string().max(120)).max(12).default([]),
   published: z.boolean(),
   highlight: z.boolean(),

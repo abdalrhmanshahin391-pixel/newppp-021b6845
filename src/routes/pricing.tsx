@@ -252,7 +252,7 @@ const QUESTIONS: {
   },
   {
     q: "Is there a cheaper plan without calls?",
-    a: "Yes. Lessons and Books is everything in writing: path lessons and exercises, books with Emith beside every page, whiteboard explanations in writing, flashcards and games, with Emith requests every month. It has no calls and no voice on the whiteboard. You pay for 3 months, 7 months or a year at once, and it renews at the end unless you cancel.",
+    a: 'Yes. Uzywa Lite is everything in writing: path lessons and exercises, books with Emith beside every page, flashcards and games, with 300 Emith requests every month. It has no voice: no free conversation, no lessons by voice and no whiteboard explanations. You pay for 3 months, 7 months or a year at once, and it renews at the end unless you cancel. Pick "Without voice" at the top to see it.',
     terms: true,
   },
   {
@@ -386,6 +386,13 @@ function PricingPage() {
   const { user } = useAuth();
   const navigate = useNavigate();
   const [billing, setBilling] = useState<Billing>("three_months");
+  // The switch at the top: the plans with voice (calls with Uzywa), or the ones without (Uzywa
+  // Lite and Books Reader). /pricing?voice=without opens on the second.
+  const [voice, setVoice] = useState<"with" | "without">("with");
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("voice") === "without") setVoice("without");
+  }, []);
+  const withoutVoice = voice === "without";
   const usageFn = useServerFn(myPlanUsage);
   const settings = useSiteSettings();
   const saveSettings = useServerFn(updateSiteSettings);
@@ -434,8 +441,8 @@ function PricingPage() {
   const isLoading = !demo && loadingPlans;
   const isAdmin = !!(mine as any)?.is_admin;
   const packsVisible = settings.credit_packs_enabled || isAdmin;
-  const lifetime = billing === "once";
-  const yearly = billing === "yearly";
+  const lifetime = billing === "once" && !withoutVoice;
+  const yearly = billing === "yearly" && !withoutVoice;
 
   const togglePacks = async () => {
     setSavingPacks(true);
@@ -452,15 +459,17 @@ function PricingPage() {
     (p) => (p.billing_kind ?? "monthly") === (lifetime ? "lifetime" : "monthly"),
   );
   const hasPacks = packsVisible && published.some((p) => p.billing_kind === "lifetime");
-  // The Uzywa plans in a row; Books Reader in its own card under them; the plans without voice
-  // (3 months, 7 months, a year) in a row of their own, and not in the table.
-  const terms = demo ? [] : live.filter(isTermPlanWithoutVoice);
+  // With voice: the Uzywa plans in a row and the table. Without voice: Books Reader in its own
+  // card, then Uzywa Lite (3 months, 7 months, a year) in a row of their own.
+  const recurring = published.filter((p) => (p.billing_kind ?? "monthly") === "monthly");
+  const terms = demo
+    ? []
+    : recurring.filter((p) => p.slug !== BOOKS_READER && isTermPlanWithoutVoice(p));
   const ladder = live.filter((p) => p.slug !== BOOKS_READER && !isTermPlanWithoutVoice(p));
-  const reader = live.find((p) => p.slug === BOOKS_READER);
-  const compared = live.filter((p) => !isTermPlanWithoutVoice(p));
+  const reader = recurring.find((p) => p.slug === BOOKS_READER);
+  const compared = live.filter((p) => p.slug !== BOOKS_READER && !isTermPlanWithoutVoice(p));
 
   // The biggest yearly saving against a year of the plan's own periods, for the switch's note.
-  const recurring = published.filter((p) => (p.billing_kind ?? "monthly") === "monthly");
   const yearlySave = Math.max(
     0,
     ...recurring
@@ -498,14 +507,16 @@ function PricingPage() {
 
   const buy = (p: FullPlan) => {
     if (demo) return; // sample plans are not for sale
+    // The plans without voice are sold for their own period only (no yearly or pay-once price).
+    const period: Billing = withoutVoice ? "three_months" : billing;
     if (!user) {
       navigate({
         to: "/register",
-        search: { next: `/checkout?plan=${p.slug}&billing=${billing}` } as any,
+        search: { next: `/checkout?plan=${p.slug}&billing=${period}` } as any,
       });
       return;
     }
-    navigate({ to: "/checkout", search: { plan: p.slug, billing } as any });
+    navigate({ to: "/checkout", search: { plan: p.slug, billing: period } as any });
   };
 
   const switchOptions: { k: Billing; label: string; note?: string }[] = [
@@ -549,7 +560,7 @@ function PricingPage() {
               monthly. Or learn in writing, without calls, for less. Cancel any time.
             </p>
           </div>
-          {switchOptions.length > 1 && (
+          {!withoutVoice && switchOptions.length > 1 && (
             <div
               role="radiogroup"
               aria-label="Billing"
@@ -575,6 +586,40 @@ function PricingPage() {
             </div>
           )}
         </div>
+
+        <div
+          role="radiogroup"
+          aria-label="Voice"
+          className="pr-voice mt-8 grid w-full max-w-[440px] grid-cols-2 rounded-full bg-[var(--pro-card)] p-1"
+        >
+          {(
+            [
+              { k: "with", label: "With voice", Icon: Phone },
+              { k: "without", label: "Without voice", Icon: BookOpen },
+            ] as const
+          ).map(({ k, label, Icon }) => (
+            <button
+              key={k}
+              type="button"
+              role="radio"
+              aria-checked={voice === k}
+              onClick={() => setVoice(k)}
+              className={`flex h-11 items-center justify-center gap-2 rounded-full text-[14.5px] font-medium leading-[20px] transition-colors duration-150 ${
+                voice === k
+                  ? "bg-[var(--pro-page)] text-[var(--pro-ink)] shadow-[0_1px_2px_rgba(18,17,23,0.08)]"
+                  : "text-white/55 hover:text-white/80"
+              }`}
+            >
+              <Icon size={16} strokeWidth={1.75} aria-hidden="true" />
+              {label}
+            </button>
+          ))}
+        </div>
+        <p className="mt-3 max-w-xl text-[13.5px] leading-[1.5] text-white/45">
+          {withoutVoice
+            ? "Lessons, books and Emith in writing, for less. No calls, no voice and no whiteboard."
+            : "Calls with Uzywa every day, the whiteboard, and every study tool."}
+        </p>
 
         {lifetime && (
           <p className="mt-4 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
@@ -614,7 +659,7 @@ function PricingPage() {
           </p>
         )}
 
-        {!isLoading && live.length > 0 && (
+        {!isLoading && !withoutVoice && live.length > 0 && (
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {ladder.map((p) => {
               const priceCents = priceOf(p);
@@ -746,7 +791,13 @@ function PricingPage() {
           </div>
         )}
 
-        {!isLoading && reader && !lifetime && (
+        {!isLoading && withoutVoice && !reader && terms.length === 0 && (
+          <p className="mt-10 rounded-[24px] bg-[var(--pro-card)] p-10 text-center text-[14.5px] text-white/45">
+            The plans without voice aren't on sale yet.
+          </p>
+        )}
+
+        {!isLoading && withoutVoice && reader && (
           <BooksReaderCard
             name={reader.name}
             price={money(reader.price_cents ?? 0, reader.currency)}
@@ -759,7 +810,7 @@ function PricingPage() {
           />
         )}
 
-        {!isLoading && !lifetime && (
+        {!isLoading && withoutVoice && (
           <StudyTermPlans
             plans={terms}
             mySlug={mine?.plan?.slug}
@@ -781,7 +832,7 @@ function PricingPage() {
           />
         )}
 
-        {!isLoading && live.length > 0 && (
+        {!isLoading && !withoutVoice && live.length > 0 && (
           <section aria-label="Compare plans" className="pr-compare mt-16 overflow-x-auto md:mt-20">
             <div className="min-w-[760px]">
               <div className="grid" style={tableColumns}>

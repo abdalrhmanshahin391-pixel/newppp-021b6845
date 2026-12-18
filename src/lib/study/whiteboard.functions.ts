@@ -42,6 +42,10 @@ export type BoardVoiceNote = "on" | "call" | "none" | "over" | "off";
 
 export const BOARD_TIME_OVER_TEXT = "خلص وقتك ولا يمكنك الإكمال.";
 
+/** Said when the plan has no whiteboard (the Uzywa Lite plans): kind, and points to the plans. */
+export const BOARD_NOT_IN_PLAN_TEXT =
+  "شرح السبورة مش ضمن باقتك. باقي الدروس والكتب وإيمث معك، وإذا حابب السبورة بتلاقيها بباقات الصوت.";
+
 type Completion =
   | {
       ok: true;
@@ -52,7 +56,7 @@ type Completion =
   | { ok: false; message: string };
 
 type Result =
-  | { ok: false; message: string; timeOver?: boolean }
+  | { ok: false; message: string; timeOver?: boolean; notInPlan?: boolean }
   | {
       ok: true;
       previewStep: Promise<BoardStep | null>;
@@ -109,6 +113,10 @@ export const studyBoardStep = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => input.parse(data))
   .handler(async ({ data, context }): Promise<Result> => {
+    // The Uzywa Lite plans leave the whiteboard out: refuse before anything is read or counted.
+    const { planIncludes } = await import("@/lib/quota.server");
+    if (!(await planIncludes(context.userId, "feature_whiteboard")))
+      return { ok: false, message: BOARD_NOT_IN_PLAN_TEXT, notInPlan: true };
     const { resolveRitaV3Key } = await import("@/lib/rita-provider-key.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
     if (!key) return { ok: false, message: "خدمة شرح السبورة غير متاحة حاليًا." };

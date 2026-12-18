@@ -838,6 +838,7 @@ function AdminPlansPage() {
                       <Toggle on={plan.feature_lecture_qgen !== false} label="Lecture Lab questions" onClick={() => patch({ feature_lecture_qgen: !(plan.feature_lecture_qgen !== false) })} />
                       <Toggle on={plan.feature_all_in_one !== false} label="All-in-One" onClick={() => patch({ feature_all_in_one: !(plan.feature_all_in_one !== false) })} />
                       <Toggle on={plan.feature_archive_qgen !== false} label="Archive solver" onClick={() => patch({ feature_archive_qgen: !(plan.feature_archive_qgen !== false) })} />
+                      <Toggle on={plan.feature_whiteboard !== false} label="Whiteboard explanations" onClick={() => patch({ feature_whiteboard: !(plan.feature_whiteboard !== false) })} />
                     </div>
                   </Block>
 
