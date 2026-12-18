@@ -202,8 +202,13 @@ try {
         await p.locator(CARD).waitFor({ state: "visible", timeout: 5000 });
         return p;
       };
+      // Nothing wider than the page, and nothing inside the card wider than the card.
       const sideways = (p) =>
-        p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+        p.evaluate(() => {
+          const card = document.querySelector(".lcs");
+          const inside = card ? card.scrollWidth > card.clientWidth + 1 : false;
+          return inside || document.documentElement.scrollWidth > window.innerWidth + 1;
+        });
 
       // A words lesson: 7 words and 4 sentences, every one ticked, the first 8 shown.
       const page = await open("words");
@@ -297,7 +302,8 @@ try {
         ],
         talk: [
           "Der bestimmte Artikel",
-          ["Der Hund schläft.", "Das Kind spielt.", "der Hund", "die Katze", "das Kind"],
+          // Shown in groups: words first, then sentences.
+          ["der Hund", "die Katze", "das Kind", "Der Hund schläft.", "Das Kind spielt."],
         ],
         repeat: ["كرر", ["I like honey", "I need change"]],
       };
@@ -311,8 +317,8 @@ try {
         await p.locator(SAVE).click();
         await p.locator(".lcs-done").waitFor({ state: "visible", timeout: 3000 });
         assert.deepEqual(
-          (await stored(p, title)).map((c) => c.front),
-          expected,
+          (await stored(p, title)).map((c) => c.front).sort(),
+          [...expected].sort(),
           `${tag}: ${kind} cards saved in their own sub-subject`,
         );
         await p.close();

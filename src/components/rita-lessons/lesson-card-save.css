@@ -2,6 +2,8 @@
    the same on every lesson page. Black, white and greys, with the site's blue for the ticks only. */
 .lcs {
   display: grid;
+  /* One column that never grows past the card (the place line does not wrap). */
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
   width: min(640px, 100%);
   margin: 28px auto 0;
@@ -11,6 +13,9 @@
   background: #fff;
   color: var(--pp-ink, #121117);
   text-align: start;
+}
+.lcs > * {
+  min-width: 0;
 }
 .lcs-head {
   display: flex;
@@ -157,6 +162,13 @@
   font-size: 15px;
   font-weight: 650;
   line-height: 1.45;
+}
+/* A meaning in another script still lines up with its word, on the page's own side. */
+.lcs[dir="ltr"] .lcs-item-text bdi {
+  text-align: left;
+}
+.lcs[dir="rtl"] .lcs-item-text bdi {
+  text-align: right;
 }
 .lcs-back {
   overflow-wrap: anywhere;

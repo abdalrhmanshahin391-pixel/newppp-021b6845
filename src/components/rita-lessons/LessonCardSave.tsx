@@ -251,9 +251,11 @@ export function LessonCardSave({
             data-lcs-save=""
           >
             <FolderPlus size={17} aria-hidden="true" />
-            {picked.length === 1
-              ? t("Save 1 card", "احفظ بطاقة وحدة")
-              : t(`Save ${picked.length} cards`, `احفظ ${picked.length} بطاقة`)}
+            {!picked.length
+              ? t("Tick what to save", "علّم على اللي بدك تحفظه")
+              : picked.length === 1
+                ? t("Save 1 card", "احفظ بطاقة وحدة")
+                : t(`Save ${picked.length} cards`, `احفظ ${picked.length} بطاقة`)}
           </button>
         ) : (
           !saved && (
