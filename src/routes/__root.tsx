@@ -28,6 +28,7 @@ import { DeferredOverlays } from "@/components/DeferredOverlays";
 import { AnnouncementBar } from "@/components/AnnouncementBar";
 import { TourLauncher } from "@/components/tour/TourStrip";
 import { CookieConsentGate } from "@/components/cookies/CookieConsentGate";
+import { EmithTipsGate } from "@/components/tips/EmithTipsGate";
 import { LearnerViewBar } from "@/components/LearnerViewBar";
 import { ACTUAL_SIGNIN_EVENT } from "@/lib/actual-signin";
 import { alwaysMotionBootScript } from "@/lib/always-motion";
@@ -406,6 +407,7 @@ function RootComponent() {
           <DeferredOverlays />
           <TourLauncher />
           <CookieConsentGate />
+          <EmithTipsGate />
           <LearnerViewBar />
           <LanguageSplashGate />
         </LanguageProvider>

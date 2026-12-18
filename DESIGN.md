@@ -2742,3 +2742,30 @@ The owner asked (Dec 2026) for a banner that lets a visitor accept or decline co
   opens it again with «Your choice now: …». Its code loads only when it shows.
 - `scripts/check-cookie-banner.mjs` checks it at 390–1280 in Arabic and English, in Chromium and
   WebKit.
+
+## Emith's tips (`EmithTipsGate`, `EmithTipCard`)
+
+The owner asked (18 Dec 2026) for the cookie banner's corner to hold, for signed-in members who
+already answered the banner, a calm card with one light tip from Emith on every visit, so the site
+feels full when it opens.
+
+- **Who and when**: a member signed in when the site opened, who answered the cookie banner on an
+  earlier visit. A visit is one stay in the tab (session storage): pages and reloads keep the same
+  tip; the × hides the card until the site is opened again. Each visit that shows the card moves on
+  to the next tip (16 in `src/lib/emith-tips-content.ts`: the inbox envelope, Emith's wheel and
+  board, a longer password, signing out on shared computers, flashcards a little every day,
+  speaking out loud, the library's levels, games, lessons, exam schedule, groups, shared decks,
+  Emith requests, the tour, mistakes). «Next tip» shows another at once. It waits on the cookie
+  banner's quiet pages, while «Cookie settings» has the banner open, and while an admin's corner
+  announcement is on screen. It comes in 1.2s after the page opens.
+- **Look**: the books page's black (#0c0c10) with `SplashField`'s white marks ringing out twice from
+  Emith's round blue portal (64px, 52px on phones; Emith from the waist up, as in the inbox), then
+  still and faint behind the words. «Emith's tip · topic» in small grey with the first part blue,
+  the tip in white (15px), a white pill to the place the tip talks about when there is one, «Next
+  tip →» in grey, and a × in the top corner. A card 420px wide in the bottom corner (left in
+  English, right in Arabic) with 20px corners; on phones (≤560px) a card across the bottom 12px
+  from the edges. Every button is at least 44px. Reduced motion: no marks, nothing slides.
+- **Behaviour**: an `<aside>`, not a dialog: focus is not taken and the page stays usable. Its
+  code, words and look load only when it shows. While it shows, an empty block as tall as the card
+  sits under the footer, so the footer's last links («Cookie settings» too) scroll clear of it. `scripts/check-emith-tips.mjs` checks it at
+  360–1280 in Arabic and English, in Chromium and WebKit.
