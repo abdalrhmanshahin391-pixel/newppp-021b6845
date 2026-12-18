@@ -434,7 +434,15 @@ try {
       // The number counts up in about 1.5 s; a busy runner (WebKit on CI) can take longer.
       await page
         .waitForFunction(
-          () => document.querySelector(".uz-hood-number [data-count]")?.textContent === "75",
+          () => {
+            // Keep the number in view even if something above it changes height meanwhile.
+            const li = document.querySelector(".uz-hood-measured");
+            const r = li.getBoundingClientRect();
+            if (r.top < 0 || r.top > innerHeight * 0.6) {
+              scrollTo({ top: scrollY + r.top - innerHeight * 0.25, behavior: "instant" });
+            }
+            return li.querySelector("[data-count]")?.textContent === "75";
+          },
           undefined,
           { timeout: 8000 },
         )
@@ -451,6 +459,8 @@ try {
           top: Math.round(r.top),
           bottom: Math.round(r.bottom),
           vh: innerHeight,
+          y: Math.round(scrollY),
+          page: document.documentElement.scrollHeight,
           frameMs: frame,
           text: li.querySelector("[data-count]")?.textContent,
         };
