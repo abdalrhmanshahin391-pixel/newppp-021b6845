@@ -226,8 +226,12 @@ const preview = async (locator, name) => {
 };
 const toMiddle = (page, selector) =>
   page.evaluate((selector) => {
+    // Instant, so a smooth-scroll style on the page cannot leave the jump half done.
     const el = document.querySelector(selector);
-    scrollBy(0, el.getBoundingClientRect().top - innerHeight * 0.25);
+    scrollTo({
+      top: scrollY + el.getBoundingClientRect().top - innerHeight * 0.25,
+      behavior: "instant",
+    });
   }, selector);
 
 const SIZES = [
@@ -426,7 +430,6 @@ try {
       await page.waitForTimeout(3200);
       assert.notEqual(await pose(), p1, `${tag}: Emith changes pose`);
       await preview(page.locator(".uz-emith-card"), `${tag}-emith`);
-      await page.locator(".uz-hood-measured").scrollIntoViewIfNeeded();
       await toMiddle(page, ".uz-hood-measured");
       // The number counts up in about 1.5 s; a busy runner (WebKit on CI) can take longer.
       await page
