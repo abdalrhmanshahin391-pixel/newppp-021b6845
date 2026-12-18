@@ -23,6 +23,9 @@ import {
 } from "@/lib/lesson-cards";
 import "./lesson-card-save.css";
 
+/** A place's name inside a sentence, kept whole when its script differs from the sentence's. */
+const where = (place: LessonCardPlace) => `\u2068${place.subject} / ${place.sub}\u2069`;
+
 /** How many items show before «Show all». */
 const FIRST_SHOWN = 8;
 const KINDS: LessonCardKind[] = ["word", "sentence", "question"];
@@ -188,8 +191,12 @@ export function LessonCardSave({
                             onChange={(event) => toggle(card, event.target.checked)}
                           />
                           <span className="lcs-item-text">
-                            <bdi className="lcs-front">{card.front}</bdi>
-                            <bdi className="lcs-back">{card.back.split("\n")[0]}</bdi>
+                            <bdi className="lcs-front" dir="auto">
+                              {card.front}
+                            </bdi>
+                            <bdi className="lcs-back" dir="auto">
+                              {card.back.split("\n")[0]}
+                            </bdi>
                           </span>
                           {done && (
                             <span className="lcs-tag">
@@ -219,12 +226,12 @@ export function LessonCardSave({
           <span>
             {saved.added
               ? t(
-                  `Saved ${saved.added} ${saved.added === 1 ? "card" : "cards"} in ${saved.subject} / ${saved.sub}.`,
-                  `انحفظت ${saved.added} بطاقة في «${saved.subject} / ${saved.sub}».`,
+                  `Saved ${saved.added} ${saved.added === 1 ? "card" : "cards"} in ${where(saved)}.`,
+                  `انحفظت ${saved.added} بطاقة في «${where(saved)}».`,
                 )
               : t(
-                  `They were already in ${saved.subject} / ${saved.sub}.`,
-                  `كانوا محفوظين من قبل في «${saved.subject} / ${saved.sub}».`,
+                  `They were already in ${where(saved)}.`,
+                  `كانوا محفوظين من قبل في «${where(saved)}».`,
                 )}
             {saved.full
               ? t(
@@ -262,8 +269,8 @@ export function LessonCardSave({
             <p className="lcs-all-saved" role="status">
               <Check size={16} aria-hidden="true" />
               {t(
-                `All of it is already in ${place.subject} / ${place.sub}.`,
-                `كلّه محفوظ من قبل في «${place.subject} / ${place.sub}».`,
+                `All of it is already in ${where(place)}.`,
+                `كلّه محفوظ من قبل في «${where(place)}».`,
               )}
             </p>
           )
