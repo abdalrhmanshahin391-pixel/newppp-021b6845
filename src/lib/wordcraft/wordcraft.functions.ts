@@ -58,6 +58,8 @@ export const wordcraftRound = createServerFn({ method: "POST" })
     return result.data;
   })
   .handler(async ({ data, context }): Promise<RoundResult> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const fallback = (reason: NonNullable<RoundResult["fallback"]>): RoundResult => ({
       round: listRound(data.level, undefined, data.avoid, data.lang),
       fallback: reason,

@@ -208,7 +208,7 @@ const COUNTING: { icon: LucideIcon; title: string; text: string; examples: strin
     examples: [
       "A 10-minute lesson uses 10 minutes",
       "One call lasts up to an hour",
-      "The free plan has 10 minutes, once",
+      "Calls come with a paid plan",
     ],
   },
   {
@@ -233,8 +233,8 @@ const QUESTIONS: {
   terms?: boolean;
 }[] = [
   {
-    q: "Can I start for free?",
-    a: "Yes. The free plan needs no payment. Move to a paid plan when you need more.",
+    q: "Can I use Uzywa without a plan?",
+    a: "You can sign up for free and look around every service and lesson. Opening a lesson, a book, a call or any of the study tools needs a paid plan.",
   },
   {
     q: "How does the daily call time work?",

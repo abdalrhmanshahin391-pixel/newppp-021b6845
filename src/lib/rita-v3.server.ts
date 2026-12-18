@@ -455,6 +455,19 @@ export async function requireRitaV3Access(request: Request) {
       ),
     };
   }
+  // Calls (free conversation, lessons and book study by voice) are for subscribers only
+  // (src/lib/service-access.ts). Admins pass inside the check.
+  const { hasServiceAccess } = await import("@/lib/service-access.server");
+  if (!(await hasServiceAccess(ritaV3UserClient(auth.token), auth.userId))) {
+    const { SERVICE_LOCKED_CODE, SERVICE_LOCKED_TEXT } = await import("@/lib/service-access");
+    return {
+      ok: false as const,
+      response: Response.json(
+        { ok: false, code: SERVICE_LOCKED_CODE, message: SERVICE_LOCKED_TEXT },
+        { status: 402 },
+      ),
+    };
+  }
   return { ok: true as const, auth, allowance };
 }
 

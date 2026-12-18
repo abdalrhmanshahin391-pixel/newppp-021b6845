@@ -35,6 +35,8 @@ export const coachSentence = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => Input.parse(data))
   .handler(async ({ data, context }): Promise<CoachResult> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const en = data.learner === "en";
     const late = en ? LATE_EN : LATE;
     if ((data.sentence.match(/\p{L}/gu)?.length ?? 0) < 2)

@@ -56,6 +56,8 @@ export const explainPhrase = createServerFn({ method: "POST" })
       data,
       context,
     }): Promise<{ ok: true; explanation: PhraseExplanation } | { ok: false; reason: string }> => {
+      // Subscribers only (src/lib/service-access.ts).
+      await (await import("@/lib/service-access.server")).assertServiceAccess(context);
       const phrase = cleanPhrase(data.text).slice(0, MAX_PHRASE_CHARS);
       if (!phrase) return { ok: false, reason: "empty" };
       if (!allowRequest(hits, context.userId, Date.now(), LIMIT, WINDOW_MS)) {
