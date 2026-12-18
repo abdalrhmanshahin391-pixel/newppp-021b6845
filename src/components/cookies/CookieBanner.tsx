@@ -28,11 +28,17 @@ const COPY = {
  * with Accept and Decline side by side, equal in size. It is a non-modal <dialog>: the page stays
  * usable, focus is not taken, and the tour does not open by itself over it.
  */
-export function CookieBanner({ onDone }: { onDone: (choice: CookieChoice) => void }) {
+export function CookieBanner({
+  onDone,
+  showChoice = false,
+}: {
+  onDone: (choice: CookieChoice) => void;
+  /** Opened again from «Cookie settings»: say what the choice is now, so a change is a clear act. */
+  showChoice?: boolean;
+}) {
   const lang = useUiLanguage();
   const copy = COPY[lang];
-  // Opened again from «Cookie settings»: say what the choice is now, so a change is a clear act.
-  const [previous] = useState(currentConsent);
+  const [previous] = useState(() => (showChoice ? currentConsent() : null));
 
   const choose = (choice: CookieChoice) => {
     setConsent(choice);

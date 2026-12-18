@@ -3,8 +3,10 @@
 //  - a first visit shows the banner as an open, non-modal dialog inside the screen, without
 //    taking focus, with Accept and Decline the same size and at least 44px tall;
 //  - nothing optional starts before Accept; Decline saves «declined» and starts nothing;
-//  - after a reload the banner stays away; «Cookie settings» in the footer opens it again with the
-//    current choice, and Accept then starts the optional part once;
+//  - a signed-out visitor sees it again on every visit (a reload is a new visit), without the
+//    stored choice counting ahead of a new one; a signed-in member with a stored choice does not;
+//  - «Cookie settings» in the footer opens it again with the current choice, and Accept then
+//    starts the optional part once;
 //  - no sideways scroll and no page errors.
 // PRINT_PREVIEW=1 prints small JPEG copies into the log for readers who can't download artifacts.
 import assert from "node:assert/strict";
@@ -20,6 +22,7 @@ const out = resolve(root, "output/cookie-banner");
 await mkdir(out, { recursive: true });
 
 const STUBS = {
+  "@/hooks/useAuth": `export const useAuth=()=>({user:window.__signedIn?{id:'u1'}:null,loading:false});`,
   "react-i18next": `export const useTranslation=()=>({t:(k)=>k,i18n:{language:window.__lang||'en'}});`,
   "@tanstack/react-router": `import {createElement} from 'react';
 export const Link=({to,search,children,...r})=>createElement('a',{href:typeof to==='string'?to:'/',onClick:(e)=>e.preventDefault(),...r},children);
@@ -127,8 +130,9 @@ const server = createServer(async (req, res) => {
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   const ar = url.searchParams.get("lang") === "ar";
   const path = url.searchParams.get("path") || "/";
+  const signedIn = url.searchParams.get("signedIn") === "1";
   res.end(
-    `<!doctype html><html lang="${ar ? "ar" : "en"}" dir="${ar ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body><div id="app"></div><script>window.__lang="${ar ? "ar" : "en"}";window.__path=${JSON.stringify(path)};</script><script src="/client.js"></script></body></html>`,
+    `<!doctype html><html lang="${ar ? "ar" : "en"}" dir="${ar ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body><div id="app"></div><script>window.__lang="${ar ? "ar" : "en"}";window.__path=${JSON.stringify(path)};window.__signedIn=${signedIn};</script><script src="/client.js"></script></body></html>`,
   );
 });
 await new Promise((done) => server.listen(0, "127.0.0.1", done));
@@ -218,10 +222,23 @@ try {
       assert.equal(declined.stored, "declined", `${tag}: Decline is saved`);
       assert.equal(declined.started, 0, `${tag}: Decline starts nothing`);
 
-      // A reload stays quiet.
+      // Signed out, the next visit asks again, as on the first visit (no «your choice now» line),
+      // and the earlier Decline still keeps anything optional from starting.
       await page.reload();
+      await banner.waitFor({ state: "visible" });
+      const again = await page.evaluate(() => ({
+        now: document.querySelectorAll(".uz-cookies-now").length,
+        started: window.__optionalStarted,
+      }));
+      assert.equal(again.now, 0, `${tag}: asked again like the first time`);
+      assert.equal(again.started, 0, `${tag}: still nothing optional`);
+      await banner.getByRole("button", { name: lang === "ar" ? "رفض" : "Decline" }).click();
+      await banner.waitFor({ state: "detached" });
+
+      // A signed-in member with a stored choice is not asked again.
+      await page.goto(`${origin}/?lang=${lang}&signedIn=1`);
       await page.waitForTimeout(800);
-      assert.equal(await page.locator("dialog.uz-cookies").count(), 0, `${tag}: no banner again`);
+      assert.equal(await page.locator("dialog.uz-cookies").count(), 0, `${tag}: member not asked`);
 
       // «Cookie settings» in the footer opens it again, with the choice now.
       const settings = page.getByRole("button", {
