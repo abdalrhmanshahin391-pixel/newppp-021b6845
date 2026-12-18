@@ -51,6 +51,7 @@ from pipecat.utils.context.llm_context_summarization import (
 from brand_identity import FREE_CONVERSATION_OPENER, IDENTITY_PROMPT
 from emith_boards import BOARDS_OFF_NOTE, EmithBoards, boards_off_at_start
 from rita_cartesia_tts import RitaCartesiaTTSService
+from rita_rtvi_privacy import browser_safe_rtvi_options
 from uzyra_voice import VOICE_ID as UZYRA_VOICE_ID
 from rita_dialect import RitaSpeechCleaner
 from rita_free_talk_prompt import (
@@ -997,6 +998,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
 
     task = PipelineTask(
         pipeline,
+        **browser_safe_rtvi_options(),
         params=PipelineParams(
             enable_metrics=True,
             enable_usage_metrics=True,

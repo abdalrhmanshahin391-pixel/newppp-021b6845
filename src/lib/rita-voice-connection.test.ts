@@ -101,7 +101,7 @@ test("the start route's refusal codes name the real reason", () => {
   );
   // A refusal that is a network failure keeps the network wording.
   assert.match(
-    says("modal_network_error: The Uzywa website could not reach the Modal voice worker."),
+    says("voice_network_error: The voice connection could not be made. Try again."),
     /تعذّر الاتصال/,
   );
 });
@@ -124,8 +124,15 @@ test("diagnostics keep the refusal code or a coarse kind, never the text", () =>
 
 test("a balance read failure has different guidance from a rejected worker credential", () => {
   const balance = new Error("free_talk_unavailable: Could not reserve voice time.");
-  const worker = new Error("modal_worker_auth_rejected: The voice worker rejected authorization.");
+  const worker = new Error("voice_auth_rejected: The voice service rejected the connection.");
   assert.match(voiceErrorMessage(balance, true), /رصيد الصوت/);
   assert.match(voiceErrorMessage(balance, false), /check your voice time/);
   assert.match(voiceErrorMessage(worker, true), /إعدادات الخدمة/);
+});
+
+test("the neutral start codes the website sends keep their guidance", () => {
+  const says = (text: string) => voiceErrorMessage(new Error(text), true);
+  assert.match(says("voice_start_unavailable: The voice service is not ready right now."), /مش جاهزة/);
+  assert.match(says("voice_start_timeout: The voice service did not answer in time."), /تعذّر الاتصال/);
+  assert.match(says("voice_auth_rejected: The voice service rejected the connection."), /إعدادات الخدمة/);
 });

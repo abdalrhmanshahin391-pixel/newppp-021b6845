@@ -72,7 +72,7 @@ async function groqUsedUp(context: { supabase: any; userId?: string }): Promise<
   const taken = await takeGroqRequestFor(context);
   if (taken.ok) return null;
   return taken.reason === "used"
-    ? { ok: false, code: "groq_requests_used", message: taken.message }
+    ? { ok: false, code: "emith_requests_used", message: taken.message }
     : { ok: false, code: "failed", message: taken.message };
 }
 export type BookTextResult = { ok: true; quote: string; text: string } | Failure;

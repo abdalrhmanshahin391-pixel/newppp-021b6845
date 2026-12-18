@@ -12,7 +12,7 @@ type StudyTermPlan = {
   price_cents: number;
   currency?: string;
   billing_months?: number;
-  max_groq_requests?: number | null;
+  max_emith_requests?: number | null;
   cta_label?: string | null;
   highlight?: boolean;
 };
@@ -69,9 +69,9 @@ export function StudyTermPlans({
         {sorted.map((p) => {
           const mine = mySlug === p.slug;
           const requests =
-            p.max_groq_requests === null || p.max_groq_requests === undefined
+            p.max_emith_requests === null || p.max_emith_requests === undefined
               ? "Unlimited"
-              : p.max_groq_requests.toLocaleString("en-US");
+              : p.max_emith_requests.toLocaleString("en-US");
           return (
             <article
               key={p.slug}

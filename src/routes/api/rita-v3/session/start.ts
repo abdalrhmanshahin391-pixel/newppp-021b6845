@@ -9,7 +9,7 @@ import {
 import { voiceSnapshotFromReservation } from "@/lib/free-talk-time";
 import { createFileRoute } from "@tanstack/react-router";
 import {
-  RITA_V3_MODELS,
+  RITA_V3_PUBLIC_PROOF,
   persistRitaV3Session,
   loadOwnedRitaConversation,
   loadTargetLanguage,
@@ -200,7 +200,6 @@ async function startSession(request: Request): Promise<Response> {
         ok: false,
         code: "modal_not_configured",
         message: "Uzywa v3 needs MODAL_START_TOKEN in the Lovable server runtime.",
-        models: RITA_V3_MODELS,
       },
       { status: 503 },
     );
@@ -351,7 +350,7 @@ async function startSession(request: Request): Promise<Response> {
         status: "failed",
         error_code: failure.code,
         model_proof: {
-          ...RITA_V3_MODELS,
+          ...RITA_V3_PUBLIC_PROOF,
           startDiagnostic: {
             code: failure.code,
             upstreamStatus: failure.upstreamStatus,
@@ -372,7 +371,6 @@ async function startSession(request: Request): Promise<Response> {
           info: failure.message,
           detail: failure.message,
           fallbackUsed: false,
-          models: RITA_V3_MODELS,
         },
         { status: upstream.status >= 400 ? upstream.status : 502 },
       );
@@ -401,10 +399,8 @@ async function startSession(request: Request): Promise<Response> {
         dailyRoom: payload.dailyRoom,
         dailyToken: payload.dailyToken,
         sessionId,
-        providerSessionId: payload.sessionId ?? payload.id ?? null,
         traceId,
         conversationId: conversationId || null,
-        models: RITA_V3_MODELS,
       },
       { headers: { "Cache-Control": "no-store" } },
     );
@@ -431,7 +427,7 @@ async function startSession(request: Request): Promise<Response> {
       status: "failed",
       error_code: code,
       model_proof: {
-        ...RITA_V3_MODELS,
+        ...RITA_V3_PUBLIC_PROOF,
         startDiagnostic: { code },
       },
     }).catch(() => undefined);
@@ -449,7 +445,6 @@ async function startSession(request: Request): Promise<Response> {
         detail: message,
         retryable: true,
         fallbackUsed: false,
-        models: RITA_V3_MODELS,
       },
       { status: timedOut ? 504 : 502 },
     );

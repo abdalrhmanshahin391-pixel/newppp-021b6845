@@ -27,7 +27,7 @@ const plan = (slug, name, tagline, cents, seconds, period, requests, extra = {})
   currency: "USD",
   free_talk_seconds: seconds,
   free_talk_period: period,
-  max_groq_requests: requests,
+  max_emith_requests: requests,
   ...extra,
 });
 const PLANS = [

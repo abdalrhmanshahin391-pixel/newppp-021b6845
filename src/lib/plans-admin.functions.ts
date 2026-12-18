@@ -28,8 +28,8 @@ const planSchema = z.object({
   max_all_in_one_lectures: z.number().int().min(0).nullable().default(null),
   max_all_in_one_questions: z.number().int().min(0).nullable().default(null),
   max_archive_questions: z.number().int().min(0).nullable().default(null),
-  /** Groq requests a month (written answers from Uzywa's model); null = no cap. */
-  max_groq_requests: z.number().int().min(0).nullable().default(null),
+  /** Emith requests a month; null = no cap. */
+  max_emith_requests: z.number().int().min(0).nullable().default(null),
   todo_full: z.boolean(),
   rich_cards: z.boolean(),
   feature_ai_import: z.boolean(),
@@ -69,7 +69,8 @@ export const adminListPlans = createServerFn({ method: "GET" })
     const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
     const { data, error } = await (supabaseAdmin as any).from("plans").select("*").order("sort");
     if (error) throw new Error(error.message);
-    return (data ?? []) as AdminPlan[];
+    const { publicPlan } = await import("@/lib/plan-public.server");
+    return ((data ?? []) as AdminPlan[]).map((plan) => publicPlan(plan));
   });
 
 type Env = "sandbox" | "live";
@@ -482,9 +483,10 @@ export const adminSavePlan = createServerFn({ method: "POST" })
   .handler(async ({ data, context }) => {
     await assertAdmin(context);
     const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
+    const { planColumns } = await import("@/lib/plan-public.server");
     const { error } = await (supabaseAdmin as any)
       .from("plans")
-      .upsert({ ...data, updated_at: new Date().toISOString() }, { onConflict: "slug" });
+      .upsert({ ...planColumns(data), updated_at: new Date().toISOString() }, { onConflict: "slug" });
     if (error) throw new Error(error.message);
 
     // Sync the saved row (it has billing_months, which the form does not send) to the catalog the

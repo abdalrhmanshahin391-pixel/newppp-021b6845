@@ -23,7 +23,7 @@ export function isEmithUsedUp(value: unknown): boolean {
   if (!value || typeof value !== "object") return false;
   const reply = value as { code?: unknown; reason?: unknown; message?: unknown; error?: unknown };
   return (
-    reply.code === "groq_requests_used" ||
+    reply.code === "emith_requests_used" ||
     reply.reason === "used" ||
     reply.message === GROQ_REQUESTS_USED_TEXT ||
     reply.error === GROQ_REQUESTS_USED_TEXT

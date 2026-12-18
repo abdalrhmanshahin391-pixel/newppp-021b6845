@@ -90,7 +90,7 @@ const REFUSALS: Array<[RegExp, string, string]> = [
   ],
   [/lesson_unavailable/i, "هاد الدرس مش متاح هلّق.", "This lesson is not available right now."],
   [
-    /modal_not_configured|free_talk_worker_not_enforcing|voice_start_unavailable|session_storage_failed|secrets_not_ready|agent_not_found|agent_unhealthy|provider_model_unavailable|capacity_unavailable|cold_start_timeout|pipecat_start_failed|pipecat_request_rejected/i,
+    /voice_start_unavailable|session_storage_failed/i,
     "خدمة الصوت مش جاهزة هلّق. جرّب كمان شوي.",
     "The voice service is not ready right now. Try again shortly.",
   ],
@@ -112,7 +112,7 @@ export function voiceErrorMessage(error: unknown, arabic: boolean): string {
       : "Allow microphone access, then reconnect.";
   }
   if (
-    /\b401\b|\b403\b|unauthori|modal_worker_auth_rejected|provider_auth_failed|public_key_rejected|authentication|(?:invalid|missing|rejected)\s+(?:api.?key|credential)/i.test(
+    /\b401\b|\b403\b|unauthori|voice_auth_rejected|authentication|(?:invalid|missing|rejected)\s+(?:api.?key|credential)/i.test(
       raw,
     )
   ) {

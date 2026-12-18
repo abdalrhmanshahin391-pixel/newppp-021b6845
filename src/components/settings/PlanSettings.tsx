@@ -41,7 +41,7 @@ export function PlanSettings({
   const sub = subscription.data;
   const extra = plan as typeof plan & {
     currency?: string | null;
-    max_groq_requests?: number | null;
+    max_emith_requests?: number | null;
   };
   const free = plan.price_cents === 0;
   const lifetime = plan.billing_kind === "lifetime";
@@ -82,9 +82,9 @@ export function PlanSettings({
             ? t(lang, "of calls to try Uzywa", "مكالمات لتجربة يوزيوا")
             : t(lang, "of calls a month", "مكالمات بالشهر"),
     });
-  if (typeof extra.max_groq_requests === "number")
+  if (typeof extra.max_emith_requests === "number")
     figures.push({
-      value: number(extra.max_groq_requests),
+      value: number(extra.max_emith_requests),
       label: t(lang, "Emith requests a month", "طلب من Emith بالشهر"),
     });
   return (

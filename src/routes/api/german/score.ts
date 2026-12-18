@@ -55,7 +55,8 @@ export const Route = createFileRoute("/api/german/score")({
           if (!res.ok) {
             const body = await res.text().catch(() => "");
             console.error("German STT failed", res.status, body.slice(0, 300));
-            return new Response(body || "Transcription failed", { status: res.status });
+            // The speech service's own error text stays in the log above, never in the browser.
+            return new Response("Transcription failed", { status: res.status });
           }
           const json: any = await res.json();
           return Response.json({ text: String(json?.text ?? "") });

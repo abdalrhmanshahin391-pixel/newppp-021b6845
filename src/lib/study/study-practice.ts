@@ -440,7 +440,7 @@ function arabicFailureView(code: string | undefined, message: string): PracticeF
   // No cards from this part (a rule or explanation without examples): questions still work.
   if (code === "no_cards") return { message: NO_CARDS_TEXT, retry: false, alternative: "make_mcq" };
   // This month's Groq requests are used up: trying again cannot help until the month turns.
-  if (code === "groq_requests_used") return { message, retry: false, alternative: null };
+  if (code === "emith_requests_used") return { message, retry: false, alternative: null };
   return { message, retry: true, alternative: null };
 }
 
@@ -454,7 +454,7 @@ const FAILURE_EN: Record<string, string> = {
   no_cards:
     "I couldn't make cards from this part. Rules and explanations without examples don't make good cards.",
   no_questions: "I couldn't make questions from this part. Select a slightly bigger part.",
-  groq_requests_used: "This month's practice requests are used up. They start again next month.",
+  emith_requests_used: "This month's practice requests are used up. They start again next month.",
 };
 
 function englishFailure(code: string | undefined): string {

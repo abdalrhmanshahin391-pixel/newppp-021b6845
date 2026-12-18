@@ -1798,7 +1798,7 @@ export function RitaRealtimeV3({
                 void import("@/lib/emith-alerts").then(async (alerts) => {
                   if (off) alerts.alertEmithUsedUp();
                   await queryClient?.invalidateQueries({
-                    queryKey: ["groq-requests"],
+                    queryKey: ["emith-requests"],
                     refetchType: "all",
                   });
                   if (!off) alerts.alertEmithLow(latestStatus(queryClient));
