@@ -60,6 +60,8 @@ const result = await build({
   write: false,
   format: "iife",
   platform: "browser",
+  // The site's files use the automatic JSX runtime (tsconfig «react-jsx»).
+  jsx: "automatic",
   outdir: resolve(out, "bundle"),
   loader: { ".webp": "file", ".jpg": "file", ".png": "file", ".svg": "file", ".woff2": "file" },
   assetNames: "assets/[name]-[hash]",
