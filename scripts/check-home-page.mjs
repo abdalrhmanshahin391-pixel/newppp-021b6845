@@ -428,7 +428,14 @@ try {
       await preview(page.locator(".uz-emith-card"), `${tag}-emith`);
       await page.locator(".uz-hood-measured").scrollIntoViewIfNeeded();
       await toMiddle(page, ".uz-hood-measured");
-      await page.waitForTimeout(1900);
+      // The number counts up in about 1.5 s; a busy runner (WebKit on CI) can take longer.
+      await page
+        .waitForFunction(
+          () => document.querySelector(".uz-hood-number [data-count]")?.textContent === "75",
+          undefined,
+          { timeout: 8000 },
+        )
+        .catch(() => {});
       assert.equal(await page.locator(".uz-hood-number [data-count]").innerText(), "75");
 
       // The order at a glance: the top of each section.
