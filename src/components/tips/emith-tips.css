@@ -61,7 +61,7 @@
 .uz-tip-words {
   min-width: 0;
   /* Room for the × in the top corner. */
-  padding-inline-end: 32px;
+  padding-inline-end: 40px;
   animation: uz-tip-words 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 .uz-tip-topic {
