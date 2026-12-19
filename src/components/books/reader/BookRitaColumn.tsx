@@ -27,8 +27,8 @@ export type BookAnswer = {
 const title = () => lt("اقرأ، حدّد، واسأل يوزيوا.", "Read, select, and ask Uzywa.");
 const steps = (): string[] =>
   lt("ar", "en") === "en"
-    ? ["Select the text", "Tap the circle", "Explain · meaning and sound · cards"]
-    : ["حدّد النص", "اكبس الدائرة", "اشرح · معنى ونطق · بطاقات"];
+    ? ["Select the text", "Tap the circle", "Explain it · word by word · translate"]
+    : ["حدّد النص", "اكبس الدائرة", "فهّمني · كلمة كلمة · ترجملي"];
 
 export function BookRitaColumn({
   answers,
