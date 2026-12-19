@@ -32,6 +32,32 @@ const SCENARIOS = {
     celebrate: { kind: "up", previous: 1, current: 2, record: false, lost: 0 },
     tracked: true,
   },
+  record: {
+    today: "2026-12-19",
+    days: [
+      ...days.slice(0, 3),
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      ...days.slice(3),
+    ],
+    current: 7,
+    best: 7,
+    activeToday: true,
+    celebrate: { kind: "up", previous: 6, current: 7, record: true, lost: 0 },
+    tracked: true,
+  },
+  back: {
+    today: "2026-12-19",
+    days: [...days.slice(0, 3), "2026-12-19"],
+    current: 1,
+    best: 2,
+    activeToday: true,
+    celebrate: { kind: "restart", previous: 0, current: 1, record: false, lost: 2 },
+    tracked: true,
+  },
   out: {
     today: "2026-12-21",
     days,
@@ -354,6 +380,37 @@ try {
     await page.waitForTimeout(700);
     await preview(page, `out-phone-${lang}-sheet`);
     assert.equal(await page.locator("dialog.uz-streak-cel").count(), 0, `out-${lang}: no pop-up`);
+    await context.close();
+  }
+
+  // The other pop-ups: a week and a new personal best, and coming back after a gap.
+  for (const [scenario, lang, pattern] of [
+    ["record", "ar", /7 أيام على التوالي/],
+    ["record", "en", /7 days in a row/],
+    ["back", "ar", /سلسلة جديدة/],
+  ]) {
+    const context = await browser.newContext({
+      viewport: { width: 390, height: 844 },
+      hasTouch: true,
+      isMobile: true,
+    });
+    const page = await context.newPage();
+    await page.goto(`${origin}/?lang=${lang}&scenario=${scenario}`);
+    const party = page.locator("dialog.uz-streak-cel[open]");
+    await party.waitFor({ timeout: 8000 });
+    await page.waitForTimeout(2200);
+    assert.match(
+      await party.locator(".uzc-title").textContent(),
+      pattern,
+      `${scenario}-${lang}: title`,
+    );
+    if (scenario === "record")
+      assert.equal(
+        await party.locator(".uzc-record").count(),
+        1,
+        `${scenario}-${lang}: new best badge`,
+      );
+    await preview(page, `phone-${lang}-popup-${scenario}`);
     await context.close();
   }
 

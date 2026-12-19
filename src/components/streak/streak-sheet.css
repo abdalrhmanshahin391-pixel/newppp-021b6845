@@ -63,7 +63,14 @@
   }
 }
 
+/* Tablets: still a sheet from the bottom, as in the reference, just not edge to edge. */
 @media (min-width: 640px) {
+  .uzs-panel {
+    max-width: 640px;
+  }
+}
+/* Laptops: a window in the middle. */
+@media (min-width: 1024px) {
   .uz-streak-sheet {
     align-items: center;
     padding: 24px;
@@ -72,7 +79,7 @@
     max-width: 560px;
     border-radius: 28px;
     max-height: calc(100dvh - 48px);
-    padding-bottom: 32px;
+    padding-bottom: 28px;
     box-shadow: 0 24px 70px rgb(0 0 0 / 0.18);
     animation-name: uzs-pop;
   }
@@ -340,6 +347,58 @@
 }
 .uzs-cal td[data-today][data-active] .uzs-day {
   box-shadow: inset 0 0 0 2.5px #d0558e;
+}
+
+/* Short screens (most laptops): tighter, so the whole month fits without scrolling. */
+@media (max-height: 900px) {
+  .uzs-grab {
+    height: 52px;
+  }
+  .uzs-close {
+    top: 14px;
+  }
+  .uzs-title {
+    margin-top: 0;
+  }
+  .uzs-stats {
+    margin-top: 18px;
+  }
+  .uzs-now-num {
+    font-size: clamp(56px, 14vw, 72px);
+  }
+  .uzs-divider {
+    min-height: 78px;
+  }
+  .uzs-hint,
+  .uzs-error {
+    margin-top: 14px;
+  }
+  .uzs-month {
+    margin-top: 20px;
+  }
+  .uzs-cal {
+    margin-top: 8px;
+    border-spacing: 0 4px;
+  }
+  .uzs-cal th {
+    padding-bottom: 4px;
+  }
+  .uzs-cal td {
+    height: 44px;
+  }
+  .uzs-day,
+  .uzs-cal td[data-join-before]::before,
+  .uzs-cal td[data-join-after]::after {
+    width: 40px;
+    height: 40px;
+  }
+  .uzs-cal td[data-join-before]::before,
+  .uzs-cal td[data-join-after]::after {
+    width: 50%;
+  }
+  .uzs-day {
+    font-size: 18px;
+  }
 }
 
 .uz-streak-sheet[dir="rtl"] .uzs-title,
