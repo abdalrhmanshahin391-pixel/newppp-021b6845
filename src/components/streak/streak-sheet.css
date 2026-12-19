@@ -1,0 +1,415 @@
+/* The streak sheet (StreakSheet), after the owner's reference: white, large plain type, the flame
+   and the number beside the personal best, and a month calendar with pink learning days. A bottom
+   sheet on phones; a window in the middle from 640px. */
+
+.uz-streak-sheet {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  color: #181719;
+  font-family: "Uzyra Arabic", "Figtree", "Inter Tight", "Inter", Helvetica, Arial, sans-serif;
+}
+.uz-streak-sheet:not([open]) {
+  display: none;
+}
+.uz-streak-sheet::backdrop {
+  background: rgb(20 20 24 / 0.38);
+  animation: uzs-fade 0.25s ease both;
+}
+.uz-streak-sheet[data-closing]::backdrop {
+  animation: uzs-fade 0.22s ease reverse both;
+}
+@keyframes uzs-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.uzs-panel {
+  position: relative;
+  width: 100%;
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #fff;
+  border-radius: 28px 28px 0 0;
+  padding: 0 clamp(20px, 5vw, 44px) calc(28px + env(safe-area-inset-bottom));
+  box-shadow: 0 -10px 40px rgb(0 0 0 / 0.12);
+  animation: uzs-up 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transition: transform 0.2s ease;
+}
+.uz-streak-sheet[data-closing] .uzs-panel {
+  animation: uzs-down 0.22s ease-in both;
+}
+@keyframes uzs-up {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes uzs-down {
+  to {
+    transform: translateY(100%);
+  }
+}
+
+/* Tablets: still a sheet from the bottom, as in the reference, just not edge to edge. */
+@media (min-width: 640px) {
+  .uzs-panel {
+    max-width: 640px;
+  }
+}
+/* Laptops: a window in the middle. */
+@media (min-width: 1024px) {
+  .uz-streak-sheet {
+    align-items: center;
+    padding: 24px;
+  }
+  .uzs-panel {
+    max-width: 560px;
+    border-radius: 28px;
+    max-height: calc(100dvh - 48px);
+    padding-bottom: 28px;
+    box-shadow: 0 24px 70px rgb(0 0 0 / 0.18);
+    animation-name: uzs-pop;
+  }
+  .uz-streak-sheet[data-closing] .uzs-panel {
+    animation-name: uzs-shrink;
+  }
+  @keyframes uzs-pop {
+    from {
+      opacity: 0;
+      transform: translateY(18px) scale(0.96);
+    }
+  }
+  @keyframes uzs-shrink {
+    to {
+      opacity: 0;
+      transform: translateY(12px) scale(0.97);
+    }
+  }
+}
+
+.uzs-grab {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 64px;
+  margin-inline: calc(-1 * clamp(20px, 5vw, 44px));
+  background: linear-gradient(#fff 70%, rgb(255 255 255 / 0));
+  touch-action: none;
+}
+.uzs-handle {
+  width: 64px;
+  height: 5px;
+  margin-top: 12px;
+  border-radius: 999px;
+  background: #d5d6db;
+}
+.uzs-close {
+  position: absolute;
+  top: 20px;
+  inset-inline-end: clamp(14px, 4vw, 36px);
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #3a3b40;
+  cursor: pointer;
+}
+.uzs-close:hover {
+  background: #f2f2f4;
+}
+.uzs-close:focus-visible,
+.uzs-nav button:focus-visible,
+.uzs-error button:focus-visible {
+  outline: 2px solid #181719;
+  outline-offset: 2px;
+}
+
+.uzs-title {
+  margin: 6px 0 0;
+  font-size: clamp(24px, 5.4vw, 30px);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+.uzs-lead {
+  margin: 10px 0 0;
+  font-size: clamp(15px, 3.6vw, 18px);
+  color: #5d5e66;
+  line-height: 1.6;
+}
+
+.uzs-stats {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 6vw, 56px);
+  margin-top: clamp(22px, 5vw, 34px);
+}
+.uzs-now {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.uzs-now-num {
+  font-family: "Figtree", "Inter Tight", "Inter", Helvetica, Arial, sans-serif;
+  font-size: clamp(64px, 16vw, 84px);
+  font-weight: 800;
+  line-height: 0.9;
+  color: #9a9ba2;
+  font-variant-numeric: tabular-nums;
+}
+.uzs-now[data-lit] .uzs-now-num {
+  color: #181719;
+}
+.uzs-now[data-lit] .uzs-now-flame {
+  filter: drop-shadow(0 4px 10px rgb(255 106 0 / 0.35));
+}
+.uzs-divider {
+  align-self: stretch;
+  width: 1.5px;
+  min-height: 92px;
+  background: #e3e4e8;
+}
+.uzs-best-label {
+  margin: 0;
+  font-size: clamp(16px, 4vw, 20px);
+  font-weight: 700;
+}
+.uzs-best-num {
+  margin: 6px 0 0;
+  font-family: "Figtree", "Inter Tight", "Inter", Helvetica, Arial, sans-serif;
+  font-size: clamp(30px, 7vw, 38px);
+  font-weight: 800;
+  line-height: 1;
+  text-align: start;
+}
+
+.uzs-hint {
+  margin: 20px 0 0;
+  padding: 11px 14px;
+  border-radius: 14px;
+  background: #f5f5f7;
+  color: #4b4c53;
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+.uzs-hint[data-lit] {
+  background: #fff4eb;
+  color: #8a3b0c;
+}
+.uzs-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #fdf0f0;
+  color: #8a1f1f;
+  font-size: 14.5px;
+}
+.uzs-error p {
+  margin: 0;
+}
+.uzs-error button {
+  flex: none;
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 14px;
+  background: #181719;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.uzs-month {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: clamp(28px, 6vw, 44px);
+}
+.uzs-month-name {
+  margin: 0;
+  font-size: clamp(19px, 4.6vw, 23px);
+  font-weight: 800;
+}
+.uzs-nav {
+  display: flex;
+  gap: 18px;
+}
+.uzs-nav button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #1f2024;
+  cursor: pointer;
+}
+.uzs-nav button:hover:not(:disabled) {
+  background: #f2f2f4;
+}
+.uzs-nav button:disabled {
+  color: #c4c5cb;
+  cursor: default;
+}
+
+.uzs-cal {
+  width: 100%;
+  margin-top: 14px;
+  border-collapse: separate;
+  border-spacing: 0 6px;
+  table-layout: fixed;
+  animation: uzs-month-in 0.28s ease both;
+}
+@keyframes uzs-month-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+.uzs-cal th {
+  padding-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b6c74;
+}
+.uzs-cal td {
+  position: relative;
+  height: clamp(44px, 11vw, 56px);
+  padding: 0;
+  text-align: center;
+}
+.uzs-day {
+  position: relative;
+  z-index: 1;
+  display: inline-grid;
+  place-items: center;
+  width: clamp(40px, 10vw, 50px);
+  height: clamp(40px, 10vw, 50px);
+  border-radius: 999px;
+  font-family: "Figtree", "Inter Tight", "Inter", Helvetica, Arial, sans-serif;
+  font-size: clamp(17px, 4.3vw, 21px);
+  color: #4a4c55;
+  font-variant-numeric: tabular-nums;
+}
+.uzs-cal td[data-future] .uzs-day {
+  color: #c9cad0;
+}
+.uzs-cal td[data-active] .uzs-day {
+  background: #fbe3ee;
+  color: #b5175b;
+  font-weight: 600;
+}
+/* Days in a row join into one pill: the cell's own band reaches its neighbour. */
+.uzs-cal td[data-join-before]::before,
+.uzs-cal td[data-join-after]::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  height: clamp(40px, 10vw, 50px);
+  width: 50%;
+  transform: translateY(-50%);
+  background: #fbe3ee;
+}
+.uzs-cal td[data-join-before]::before {
+  inset-inline-start: 0;
+}
+.uzs-cal td[data-join-after]::after {
+  inset-inline-end: 0;
+}
+.uzs-cal td[data-today] .uzs-day {
+  box-shadow: inset 0 0 0 2.5px #e07aa8;
+  color: #c2185b;
+  font-weight: 600;
+}
+.uzs-cal td[data-today][data-active] .uzs-day {
+  box-shadow: inset 0 0 0 2.5px #d0558e;
+}
+
+/* Short screens (most laptops): tighter, so the whole month fits without scrolling. */
+@media (max-height: 900px) {
+  .uzs-grab {
+    height: 52px;
+  }
+  .uzs-close {
+    top: 14px;
+  }
+  .uzs-title {
+    margin-top: 0;
+  }
+  .uzs-stats {
+    margin-top: 18px;
+  }
+  .uzs-now-num {
+    font-size: clamp(56px, 14vw, 72px);
+  }
+  .uzs-divider {
+    min-height: 78px;
+  }
+  .uzs-hint,
+  .uzs-error {
+    margin-top: 14px;
+  }
+  .uzs-month {
+    margin-top: 20px;
+  }
+  .uzs-cal {
+    margin-top: 8px;
+    border-spacing: 0 4px;
+  }
+  .uzs-cal th {
+    padding-bottom: 4px;
+  }
+  .uzs-cal td {
+    height: 44px;
+  }
+  .uzs-day,
+  .uzs-cal td[data-join-before]::before,
+  .uzs-cal td[data-join-after]::after {
+    width: 40px;
+    height: 40px;
+  }
+  .uzs-cal td[data-join-before]::before,
+  .uzs-cal td[data-join-after]::after {
+    width: 50%;
+  }
+  .uzs-day {
+    font-size: 18px;
+  }
+}
+
+.uz-streak-sheet[dir="rtl"] .uzs-title,
+.uz-streak-sheet[dir="rtl"] .uzs-lead {
+  line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uz-streak-sheet::backdrop,
+  .uzs-panel,
+  .uzs-cal {
+    animation: none !important;
+  }
+}

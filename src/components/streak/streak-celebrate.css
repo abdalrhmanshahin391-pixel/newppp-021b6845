@@ -1,0 +1,439 @@
+/* The "your streak went up" pop-up (StreakCelebration): a dark window over the page like the
+   tour's, warmed by the flame. Order of the show: the window rises (0–0.4s), the flame catches with
+   a burst and two rings (0.15–0.9s), embers float up for as long as it is open, the number rolls
+   from yesterday's to today's (0.65s), and the week's row lights up day by day to today. */
+
+.uz-streak-cel {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 16px;
+  border: 0;
+  background: transparent;
+  display: grid;
+  place-items: center;
+  overflow: auto;
+  color: #fff;
+  font-family: "Uzyra Arabic", "Figtree", "Inter Tight", "Inter", Helvetica, Arial, sans-serif;
+}
+.uz-streak-cel:not([open]) {
+  display: none;
+}
+.uz-streak-cel::backdrop {
+  background: rgb(10 9 12 / 0.62);
+  backdrop-filter: blur(3px);
+  animation: uzc-fade 0.3s ease both;
+}
+.uz-streak-cel[data-closing]::backdrop {
+  animation: uzc-fade 0.24s ease reverse both;
+}
+@keyframes uzc-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.uzc-card {
+  position: relative;
+  width: min(420px, 100%);
+  padding: 14px 24px 24px;
+  border-radius: 32px;
+  text-align: center;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(120% 70% at 50% 0%, rgb(255 120 40 / 0.28) 0%, rgb(255 120 40 / 0) 62%),
+    linear-gradient(180deg, #1b1512 0%, #0d0c0f 60%);
+  border: 1px solid rgb(255 255 255 / 0.08);
+  box-shadow:
+    0 30px 80px rgb(0 0 0 / 0.5),
+    inset 0 1px 0 rgb(255 255 255 / 0.06);
+  animation: uzc-rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.uz-streak-cel[data-closing] .uzc-card {
+  animation: uzc-sink 0.24s ease-in both;
+}
+@keyframes uzc-rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.94);
+  }
+}
+@keyframes uzc-sink {
+  to {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+}
+
+.uzc-top {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  z-index: 2;
+}
+.uzc-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.08);
+  color: rgb(255 255 255 / 0.85);
+  cursor: pointer;
+}
+.uzc-icon:hover {
+  background: rgb(255 255 255 / 0.16);
+}
+.uzc-icon:focus-visible,
+.uzc-go:focus-visible,
+.uzc-cal:focus-visible {
+  outline: 2px solid #ffb36b;
+  outline-offset: 3px;
+}
+
+/* The flame's stage. */
+.uzc-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 170px;
+  margin-top: -18px;
+}
+.uzc-glow {
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgb(255 140 50 / 0.55) 0%, rgb(255 90 20 / 0) 68%);
+  animation:
+    uzc-glow-in 0.8s ease-out 0.1s both,
+    uzc-glow-breathe 2.4s ease-in-out 0.9s infinite;
+}
+@keyframes uzc-glow-in {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+}
+@keyframes uzc-glow-breathe {
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+}
+.uzc-ring {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border-radius: 999px;
+  border: 2px solid rgb(255 170 90 / 0.7);
+  opacity: 0;
+  animation: uzc-ring 1.1s cubic-bezier(0.2, 0.7, 0.3, 1) 0.3s both;
+}
+.uzc-ring-2 {
+  animation-delay: 0.5s;
+  border-color: rgb(255 210 140 / 0.45);
+}
+@keyframes uzc-ring {
+  0% {
+    opacity: 0.9;
+    transform: scale(0.4);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.1);
+  }
+}
+.uzc-flame {
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 8px 24px rgb(255 100 20 / 0.55));
+  animation: uzc-ignite 0.85s cubic-bezier(0.34, 1.56, 0.64, 1) 0.15s both;
+}
+@keyframes uzc-ignite {
+  0% {
+    opacity: 0;
+    transform: scale(0.1) translateY(30px);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.18) translateY(-6px);
+  }
+  100% {
+    transform: scale(1) translateY(0);
+  }
+}
+.uzc-burst {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 0;
+  height: 0;
+  z-index: 0;
+}
+.uzc-burst i {
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: radial-gradient(circle, #fff6cf 0%, #ffb02e 60%, #ff5a1f 100%);
+  opacity: 0;
+  animation: uzc-spark 0.9s ease-out 0.35s both;
+}
+.uzc-burst i:nth-child(even) {
+  width: 4px;
+  height: 4px;
+  animation-delay: 0.42s;
+}
+@keyframes uzc-spark {
+  0% {
+    opacity: 1;
+    transform: rotate(var(--a)) translateY(-20px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(var(--a)) translateY(-92px) scale(0.2);
+  }
+}
+.uzc-embers {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.uzc-embers i {
+  position: absolute;
+  bottom: 30px;
+  left: calc(50% + var(--x));
+  width: var(--s);
+  height: var(--s);
+  border-radius: 999px;
+  background: #ffb44a;
+  box-shadow: 0 0 8px 2px rgb(255 140 40 / 0.6);
+  opacity: 0;
+  animation: uzc-ember 2.6s ease-in var(--d) infinite;
+}
+@keyframes uzc-ember {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(1);
+  }
+  15% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(var(--x) * -0.35), -150px) scale(0.3);
+  }
+}
+
+/* The number rolls up from yesterday's to today's. */
+.uzc-count {
+  height: 74px;
+  margin-top: -6px;
+  overflow: hidden;
+  font-family: "Figtree", "Inter Tight", "Inter", Helvetica, Arial, sans-serif;
+  font-size: 68px;
+  font-weight: 800;
+  line-height: 74px;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.uzc-roll {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.7s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+.uzc-roll b {
+  display: block;
+  height: 74px;
+  font-weight: inherit;
+  background: linear-gradient(180deg, #fff 30%, #ffd9a8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.uzc-roll b:first-child {
+  opacity: 0.55;
+}
+.uzc-roll[data-rolled] {
+  transform: translateY(-74px);
+}
+
+.uzc-kicker {
+  margin: 4px 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #ffb36b;
+}
+.uz-streak-cel[lang="en"] .uzc-kicker {
+  text-transform: uppercase;
+}
+.uzc-title {
+  margin: 6px 0 0;
+  font-size: clamp(21px, 5.6vw, 25px);
+  font-weight: 800;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+.uzc-body {
+  margin: 8px auto 0;
+  max-width: 32ch;
+  font-size: 15px;
+  line-height: 1.65;
+  color: rgb(255 255 255 / 0.72);
+  text-wrap: pretty;
+}
+.uzc-record {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 14px 0 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ffcf5a, #ff9a3c);
+  color: #3a1d00;
+  font-size: 13.5px;
+  font-weight: 800;
+  animation: uzc-record 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 1.1s both;
+}
+@keyframes uzc-record {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+
+/* The week: seven small circles, lit day by day up to today. */
+.uzc-week {
+  display: flex;
+  justify-content: center;
+  gap: clamp(6px, 2vw, 10px);
+  margin: 20px 0 0;
+  padding: 12px 10px;
+  list-style: none;
+  border-radius: 20px;
+  background: rgb(255 255 255 / 0.05);
+}
+.uzc-week li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 38px;
+}
+.uzc-week-dot {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.08);
+}
+.uzc-week li[data-active] .uzc-week-dot {
+  background: rgb(255 130 40 / 0.2);
+  box-shadow: inset 0 0 0 1.5px rgb(255 150 60 / 0.55);
+  animation: uzc-day 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  animation-delay: calc(0.75s + var(--i) * 0.07s);
+}
+.uzc-week li[data-today] .uzc-week-dot {
+  background: linear-gradient(180deg, #ff9a3c, #f2421b);
+  box-shadow: 0 0 14px rgb(255 110 30 / 0.6);
+  animation-delay: 1.3s;
+}
+.uzc-week li[data-today] .uz-flame .uz-flame-outer path {
+  fill: #fff;
+}
+@keyframes uzc-day {
+  from {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+}
+.uzc-week-name {
+  font-size: 12px;
+  color: rgb(255 255 255 / 0.55);
+  white-space: nowrap;
+}
+.uzc-week li[data-today] .uzc-week-name {
+  color: #ffb36b;
+  font-weight: 700;
+}
+
+.uzc-actions {
+  display: grid;
+  gap: 8px;
+  margin-top: 20px;
+}
+.uzc-go {
+  height: 52px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ff8f3a 0%, #f2541b 100%);
+  color: #fff;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow:
+    0 8px 24px rgb(242 84 27 / 0.4),
+    inset 0 1px 0 rgb(255 255 255 / 0.25);
+  transition:
+    transform 0.12s ease,
+    filter 0.18s ease;
+}
+.uzc-go:hover {
+  filter: brightness(1.06);
+}
+.uzc-go:active {
+  transform: scale(0.97);
+}
+.uzc-cal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: rgb(255 255 255 / 0.78);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.uzc-cal:hover {
+  background: rgb(255 255 255 / 0.07);
+  color: #fff;
+}
+
+@media (max-height: 640px) {
+  .uzc-stage {
+    height: 130px;
+  }
+  .uzc-flame {
+    width: 84px;
+    height: 105px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uz-streak-cel *,
+  .uz-streak-cel::backdrop {
+    animation: none !important;
+    transition: none !important;
+  }
+  .uzc-embers,
+  .uzc-burst,
+  .uzc-ring {
+    display: none;
+  }
+}

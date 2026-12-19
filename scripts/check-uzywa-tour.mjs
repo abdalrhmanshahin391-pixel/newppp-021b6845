@@ -27,6 +27,7 @@ const STUBS = {
   "@/lib/auth-dialog": `export const openWelcome=()=>{};`,
   "@/hooks/usePlan": `export const usePlan=()=>({data:{plan:{max_flashcards:200,max_ai_questions:50,max_summaries:10,max_todo_tasks:100,max_calendar_items:100,max_groups:3},usage:{flashcards:150,ai_questions:48,summaries:10,todo_tasks:5,calendar_items:3,groups:0},grants:{},offer_name:null,offer_expires_at:null},planName:'Free',isAdmin:false});`,
   "@/hooks/useVoiceTime": `export const useVoiceTime=()=>({seconds:240,isError:false,data:{resetsAt:'2026-12-01T00:00:00Z',limitSeconds:600,unlimited:false,period:'2026-11'}});`,
+  "@/hooks/useDailyStreak": `export const useDailyStreak=()=>({data:{today:'2026-12-19',days:['2026-12-18','2026-12-19'],current:2,best:2,activeToday:true,celebrate:null,tracked:true},isPending:false,isError:false,refetch:()=>{}});`,
   "@/hooks/useGroqRequests": `export const useGroqRequests=()=>({isError:false,data:{unlimited:false,plan:'uzyra',used:120,limit:1000,left:880,period:'2026-11',resetsAt:'2026-12-01T00:00:00Z'}});`,
   "@/hooks/useEmithPack": `export const useEmithPack=()=>({pack:{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD'},href:'/checkout?pack=emith_250'});`,
   "@/hooks/useLearningLanguage": `export const VOICE_SESSION_ERROR='voice-session';
@@ -220,7 +221,12 @@ const windowed = (page) =>
     const issues = [];
     if (t.width >= innerWidth - 8 || t.height >= innerHeight - 8) issues.push("fills the screen");
     if (Math.abs(t.left - (innerWidth - t.right)) > 2) issues.push("not centred across");
-    if (Math.abs(t.top - (innerHeight - t.bottom)) > 2) issues.push("not centred down");
+    if (Math.abs(t.top - (innerHeight - t.bottom)) > 2)
+      issues.push(
+        `not centred down (top ${Math.round(t.top)}, bottom gap ${Math.round(innerHeight - t.bottom)}, ` +
+          `screen ${innerWidth}x${innerHeight}, page ${document.documentElement.scrollWidth} wide, ` +
+          `zoom ${window.visualViewport?.scale ?? 1}, animations ${document.getAnimations().length})`,
+      );
     if (t.width > 642 || t.height > 682) issues.push(`too big: ${t.width}x${t.height}`);
     return issues;
   });
@@ -259,6 +265,10 @@ try {
       await opener.focus();
       await page.keyboard.press("Enter");
       await page.locator("dialog.uzt[open]").waitFor();
+      // Measure the window where it settles, not mid-way through its 0.55s rise.
+      await page
+        .locator("dialog.uzt")
+        .evaluate((el) => Promise.all(el.getAnimations().map((a) => a.finished.catch(() => {}))));
       assert.equal(await current(page), 0);
       {
         const issues = await windowed(page);

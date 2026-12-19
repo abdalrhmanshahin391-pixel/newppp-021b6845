@@ -26,6 +26,7 @@ import { LanguageMenu } from "@/components/language/LanguageMenu";
 import { NewsInbox } from "@/components/header/NewsInbox";
 import { TourStrip } from "@/components/tour/TourStrip";
 import { openUzywaTour } from "@/lib/uzywa-tour";
+import { StreakBadge, StreakHost } from "@/components/streak/StreakBadge";
 
 const MAIN_LINKS = [
   { to: "/games", en: "Games", ar: "الألعاب" },
@@ -276,6 +277,7 @@ export function ProHeader({
   return (
     <>
       <TourStrip arabic={arabic} />
+      {user && !authLoading && <StreakHost arabic={arabic} />}
       <header
         className={`rh-bar ${solid ? "sticky" : "rh-bar-home sticky"} z-50`}
         dir={arabic ? "rtl" : "ltr"}
@@ -321,6 +323,7 @@ export function ProHeader({
               </>
             ) : (
               <>
+                <StreakBadge arabic={arabic} />
                 <CreditsMeter
                   open={menu === "credits"}
                   onOpenChange={(open) => setMenu(open ? "credits" : null)}
@@ -351,6 +354,7 @@ export function ProHeader({
             {!user && !authLoading && (
               <StartLearningLink className="ub-cta">{startLearning}</StartLearningLink>
             )}
+            {user && !authLoading && <StreakBadge arabic={arabic} compact />}
             {user && !authLoading && (
               <NewsInbox
                 compact
