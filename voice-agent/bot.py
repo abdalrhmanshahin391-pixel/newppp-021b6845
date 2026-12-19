@@ -898,9 +898,9 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
         on_heard=on_reply_heard if patience > 0 else None,
     )
 
-    # Each board of a free conversation takes Emith requests, charged once it is written; with none
-    # left, no new boards in this call (emith_boards.py). A lesson's sheet under her words is not a
-    # board and takes nothing.
+    # Each board of a free conversation takes Emith requests by its length, charged once it is
+    # written; with none left, no new boards in this call (emith_boards.py). A lesson's sheet under
+    # her words is not a board and takes nothing.
     emith_boards = (
         EmithBoards(body["freeTalk"], off=boards_off_at_start(body))
         if free_conversation and isinstance(body.get("freeTalk"), dict)
@@ -908,8 +908,8 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
     )
     board_charges: set[asyncio.Task] = set()
 
-    async def charge_board(boards: EmithBoards) -> None:
-        message = await boards.charge()
+    async def charge_board(boards: EmithBoards, chars: int) -> None:
+        message = await boards.charge(chars)
         log = logger.bind(session_id=session_id, trace_id=latency.trace_id or None)
         if message is None:
             log.warning("Uzywa board not charged; boards stay on")
@@ -1235,7 +1235,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
                     item["content"] = f"{item['content'].rstrip()}\n{MARKER_LINE}\n{sheet}"
                     break
             if emith_boards is not None:
-                charging = asyncio.create_task(charge_board(emith_boards))
+                charging = asyncio.create_task(charge_board(emith_boards, len(sheet)))
                 board_charges.add(charging)
                 charging.add_done_callback(board_charges.discard)
         answered_turn = (

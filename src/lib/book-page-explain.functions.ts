@@ -1,13 +1,12 @@
 // «فهّمني الصفحة»: the page the reader is on, explained simply for a total beginner, with no
 // selection (Dec 19 2026). The server reads the page's own text as «ترجم الصفحة» does (a library
 // book's from book_pages with the reader's session; a private book's, or a library book read
-// straight from its PDF, comes with the request), takes 3 Emith requests at once, and answers as a
-// short line and a tidy sheet in Emith's column.
+// straight from its PDF, comes with the request), counts Emith requests by the answer's real
+// tokens (emith-meter.server.ts), and answers as a short line and a tidy sheet in Emith's column.
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import {
-  PAGE_EXPLAIN_COST,
   pageExplainProblem,
   pageExplainRequest,
   pageTextForExplain,
@@ -67,29 +66,31 @@ export const bookExplainPage = createServerFn({ method: "POST" })
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
     if (!key) return { ok: false, message: "يوزيوا مش متاحة هلأ. جرّب كمان شوي." };
-    const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
-    const taken = await takeGroqRequestFor(context, PAGE_EXPLAIN_COST);
-    if (!taken.ok) return { ok: false, message: taken.message };
-    try {
-      const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-        method: "POST",
-        headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-        body: JSON.stringify(
-          pageExplainRequest({ language: data.language, title, page: data.page, text }),
-        ),
-        signal: AbortSignal.timeout(30_000),
-      });
-      if (response.status === 429)
-        return { ok: false, message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
-      if (!response.ok) return { ok: false, message: LATE };
-      const json = await response.json();
-      const answer = String(json?.choices?.[0]?.message?.content ?? "").trim();
-      if (!answer) return { ok: false, message: LATE };
-      return {
-        ok: true,
-        text: tidyHelperAnswer("gist", answer, data.language === "en").slice(0, 5000),
-      };
-    } catch {
-      return { ok: false, message: LATE };
-    }
+    const { startEmithMeter } = await import("@/lib/emith-meter.server");
+    const meter = await startEmithMeter(context, "page_explain");
+    if (!meter.ok) return { ok: false, message: meter.message };
+    return meter.run(async (fetch): Promise<PageExplainResult> => {
+      try {
+        const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+          method: "POST",
+          headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+          body: JSON.stringify(
+            pageExplainRequest({ language: data.language, title, page: data.page, text }),
+          ),
+          signal: AbortSignal.timeout(30_000),
+        });
+        if (response.status === 429)
+          return { ok: false, message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
+        if (!response.ok) return { ok: false, message: LATE };
+        const json = await response.json();
+        const answer = String(json?.choices?.[0]?.message?.content ?? "").trim();
+        if (!answer) return { ok: false, message: LATE };
+        return {
+          ok: true,
+          text: tidyHelperAnswer("gist", answer, data.language === "en").slice(0, 5000),
+        };
+      } catch {
+        return { ok: false, message: LATE };
+      }
+    });
   });

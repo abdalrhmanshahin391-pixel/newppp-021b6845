@@ -22,7 +22,8 @@ export type GroqRequestStatus = {
 export const GROQ_REQUESTS_USED_TEXT =
   "خلصت طلبات Emith تبعتك. اشحن 250 طلب بـ$3 من صفحة الأسعار، أو استنى أول الشهر.";
 
-/** A board Uzywa writes in a free conversation (a rule or a list of words) takes this many. */
+/** What a board in a call took before boards were counted by their tokens (the fallback until the
+ * database file 20261219140000_emith_token_metering.sql is applied). */
 export const EMITH_BOARD_REQUESTS = 5;
 
 /** At or below this share of the month's requests (bought ones counted) the number warns. */

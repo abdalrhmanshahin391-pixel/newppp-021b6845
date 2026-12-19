@@ -1,21 +1,94 @@
 import { currentProductCopy } from "./brand";
 import {
-  Compass, FileText, MoonStar, Sparkles, Languages, Zap, Settings, Type,
-  FolderTree, Users, Smartphone, Ticket, Archive, BookOpen, Video, Package,
-  ListPlus, BarChart3, GraduationCap, Palette, ShieldAlert, LifeBuoy, Info,
-  UsersRound, Server, History, Star, Heart, Flag, Link2, Wrench, Rocket,
-  ListChecks, CalendarDays, Timer, Library, Bell, Gift, Megaphone, Tag, KeyRound, Mail,
+  Compass,
+  FileText,
+  MoonStar,
+  Sparkles,
+  Languages,
+  Zap,
+  Settings,
+  Type,
+  FolderTree,
+  Users,
+  Smartphone,
+  Ticket,
+  Archive,
+  BookOpen,
+  Video,
+  Package,
+  ListPlus,
+  BarChart3,
+  GraduationCap,
+  Palette,
+  ShieldAlert,
+  LifeBuoy,
+  Info,
+  UsersRound,
+  Server,
+  History,
+  Star,
+  Heart,
+  Flag,
+  Link2,
+  Wrench,
+  Rocket,
+  ListChecks,
+  CalendarDays,
+  Timer,
+  Library,
+  Bell,
+  Gift,
+  Megaphone,
+  Tag,
+  KeyRound,
+  Mail,
   type LucideIcon,
 } from "lucide-react";
 
 export const ICONS: Record<string, LucideIcon> = {
-  Compass, FileText, MoonStar, Sparkles, Languages, Zap, Settings, Type,
-  FolderTree, Users, Smartphone, Ticket, Archive, BookOpen, Video, Package,
-  ListPlus, BarChart3, GraduationCap, Palette, ShieldAlert, LifeBuoy, Info,
-  UsersRound, Server, History, Star, Heart, Flag, Link2, Wrench, Rocket,
-  ListChecks, CalendarDays, Timer, Library, Bell, Gift, Megaphone, Tag, KeyRound, Mail,
+  Compass,
+  FileText,
+  MoonStar,
+  Sparkles,
+  Languages,
+  Zap,
+  Settings,
+  Type,
+  FolderTree,
+  Users,
+  Smartphone,
+  Ticket,
+  Archive,
+  BookOpen,
+  Video,
+  Package,
+  ListPlus,
+  BarChart3,
+  GraduationCap,
+  Palette,
+  ShieldAlert,
+  LifeBuoy,
+  Info,
+  UsersRound,
+  Server,
+  History,
+  Star,
+  Heart,
+  Flag,
+  Link2,
+  Wrench,
+  Rocket,
+  ListChecks,
+  CalendarDays,
+  Timer,
+  Library,
+  Bell,
+  Gift,
+  Megaphone,
+  Tag,
+  KeyRound,
+  Mail,
 };
-
 
 export const ICON_NAMES = Object.keys(ICONS);
 
@@ -149,6 +222,13 @@ export const DEFAULT_LAYOUT: HubLayout = {
           labelAr: "مقارنة نماذج إيمث",
           icon: "Sparkles",
         },
+        {
+          id: "/admin/emith-usage",
+          to: "/admin/emith-usage",
+          label: "Emith usage",
+          labelAr: "استهلاك إيمث",
+          icon: "BarChart3",
+        },
       ],
     },
     {
@@ -163,7 +243,6 @@ export const DEFAULT_LAYOUT: HubLayout = {
     },
   ],
 };
-
 
 /**
  * Merge a stored layout over the defaults so newly shipped admin pages
@@ -193,7 +272,6 @@ export function mergeLayout(stored: unknown): HubLayout {
         })),
     }))
     .filter((g) => g.tiles.length > 0);
-
 
   const known = new Set(groups.flatMap((g) => g.tiles.map((x) => x.id ?? x.to)));
 

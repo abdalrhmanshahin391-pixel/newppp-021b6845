@@ -131,9 +131,11 @@ export const studyBoardStep = createServerFn({ method: "POST" })
     const voice = await boardVoice(context.userId);
     if (voice === "over") return { ok: false, message: BOARD_TIME_OVER_TEXT, timeOver: true };
     const speaks = voice === "on";
-    const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
-    const taken = await takeGroqRequestFor(context);
-    if (!taken.ok) return { ok: false, message: taken.message };
+    // Emith requests by the step's real tokens (emith-meter.server.ts), settled when it is done.
+    const { startEmithMeter } = await import("@/lib/emith-meter.server");
+    const meter = await startEmithMeter(context, "whiteboard");
+    if (!meter.ok) return { ok: false, message: meter.message };
+    let meteredFetch: typeof fetch = (url, init) => fetch(url, init);
     const language =
       data.language === "automatic"
         ? data.question && !/[\u0600-\u06ff]/.test(data.question)
@@ -142,7 +144,8 @@ export const studyBoardStep = createServerFn({ method: "POST" })
         : data.language;
     const request = {
       key,
-      fetch: (url: RequestInfo | URL, init?: RequestInit) => fetch(url, init),
+      fetch: (url: RequestInfo | URL, init?: RequestInit) => meteredFetch(url, init),
+      onWasted: () => meter.discardLast(),
       system: ASSISTANT_IDENTITY_PROMPT + "\n" + direction,
       maxTokens: 2400,
       plainReply: plainBoardReply,
@@ -182,6 +185,8 @@ export const studyBoardStep = createServerFn({ method: "POST" })
       if (!asked.ok) return { ok: false, message: PRACTICE_FAILURE_TEXT[asked.reason] };
       let step = readBoardReply(asked.reply, heading);
       if (!step) {
+        // The first answer could not be used: the learner pays only for the one that is.
+        meter.discardLast();
         const retry = await askPracticeModel({
           ...request,
           budgetMs: 10000,
@@ -209,7 +214,11 @@ export const studyBoardStep = createServerFn({ method: "POST" })
         voice: clip.then((result) => result.voice),
       };
     }
-    const completion = complete()
+    const completion = meter
+      .run((fetch) => {
+        meteredFetch = fetch;
+        return complete();
+      })
       .catch((): Completion => ({ ok: false, message: PRACTICE_FAILURE_TEXT.failed }))
       .finally(() => showFirst(null));
     return { ok: true, previewStep, completion };

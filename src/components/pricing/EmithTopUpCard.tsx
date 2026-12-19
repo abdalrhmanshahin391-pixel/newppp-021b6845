@@ -14,14 +14,11 @@ const count = (n: number) => n.toLocaleString("en-US");
 
 export function EmithTopUpCard({
   pack,
-  boardRequests,
   cta,
   note,
   onBuy,
 }: {
   pack: EmithPack;
-  /** Requests one board in a call takes (5). */
-  boardRequests: number;
   cta: string;
   /** A short line for who cannot buy yet (a free plan). */
   note?: string;
@@ -36,7 +33,6 @@ export function EmithTopUpCard({
 
   const total = stepsTotal(pack, steps);
   const price = packPrice(total);
-  const boards = Math.floor(total.requests / Math.max(1, boardRequests));
 
   // A function of the current amount, so quick taps each count.
   const choose = (next: (current: number) => number) => {
@@ -162,7 +158,7 @@ export function EmithTopUpCard({
         <div className="et-foot">
           <p className="et-price">
             <b>{price}</b>
-            <span dir="auto">{count(boards)} boards in calls</span>
+            <span dir="auto">Each answer counts by its real length</span>
           </p>
           <button type="button" className="et-buy" onClick={() => onBuy(steps)}>
             {cta}

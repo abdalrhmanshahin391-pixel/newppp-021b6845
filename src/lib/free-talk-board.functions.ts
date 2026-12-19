@@ -1,11 +1,12 @@
 // The free conversation's study circle (Emith): flashcards and four-option questions from what the
-// learner selected on the grammar board or in the chat, one Emith request each, as in the lessons.
+// learner selected on the grammar board or in the chat, counted by real tokens, as in the lessons.
 // Both are the learner's own conversation (Uzywa wrote the board in their call), so the selection
 // and the lines around it come from the page, capped in length (a whole table of the board fits,
 // laid out in rows: free-talk-emith.ts); the checks on what comes back are the lessons'
 // (study-practice.ts). Nothing is stored.
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
+import type { EmithMeter, EmithTool } from "@/lib/emith-meter.server";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { MAX_PRACTICE_QUOTE } from "@/lib/free-talk-emith";
 import { MAX_CONTEXT_CHARS } from "@/lib/study/study-resolve";
@@ -59,21 +60,31 @@ async function practiceKey(): Promise<string | null> {
 
 const NO_KEY: Failure = { ok: false, code: "no_key", message: PRACTICE_FAILURE_TEXT.no_key };
 
-/** Takes one Emith request; the refusal to send back when none is left. */
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-async function takeRequest(context: { supabase: any; userId?: string }): Promise<Failure | null> {
-  const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
-  const taken = await takeGroqRequestFor(context);
-  if (taken.ok) return null;
-  return taken.reason === "used"
-    ? { ok: false, code: "emith_requests_used", message: taken.message }
-    : { ok: false, code: "failed", message: taken.message };
+/** Emith requests by the answer's real tokens (emith-meter.server.ts); the refusal when none is left. */
+async function emithMeter(
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  context: { supabase: any; userId?: string },
+  tool: EmithTool,
+): Promise<EmithMeter | Failure> {
+  const { startEmithMeter } = await import("@/lib/emith-meter.server");
+  const meter = await startEmithMeter(context, tool);
+  if (meter.ok) return meter;
+  return meter.reason === "used"
+    ? { ok: false, code: "emith_requests_used", message: meter.message }
+    : { ok: false, code: "failed", message: meter.message };
 }
 
-function ask(key: string, system: string, user: string, maxTokens: number, budgetMs?: number) {
-  // Wrapped: the platform's fetch must be called on its own, not as a method of another object.
+function ask(
+  key: string,
+  system: string,
+  user: string,
+  maxTokens: number,
+  budgetMs: number | undefined,
+  meter: { fetch: typeof fetch; wasted: () => void },
+) {
   return askPracticeModel({
-    fetch: (input, init) => fetch(input, init),
+    fetch: meter.fetch,
+    onWasted: meter.wasted,
     key,
     system,
     user,
@@ -91,32 +102,36 @@ export const boardMakeCards = createServerFn({ method: "POST" })
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const key = await practiceKey();
     if (!key) return NO_KEY;
-    const refused = await takeRequest(context);
-    if (refused) return refused;
-    const made = await makeCards({
-      ask: (system, user, budgetMs) =>
-        ask(
-          key,
-          // Dec 2026: "for Arabic selections copy the Arabic phrase" made a board's table of
-          // Arabic | English give Arabic fronts with Arabic meanings. The front is always the
-          // language being learned (cleanCards also drops an Arabic front).
-          system + boardCardLine(data.learner),
-          user,
-          3500,
-          budgetMs,
-        ),
-      quote: data.quote,
-      context: data.context,
-      // Word cards come from the selection only; a sentence card may also be an example sentence
-      // of a selected rule, from the lines around it.
-      checkText: data.style === "terms" ? data.quote : `${data.quote}\n${data.context}`,
-      style: data.style,
-      learner: data.learner,
+    const meter = await emithMeter(context, "talk_board");
+    if (!meter.ok) return meter;
+    return meter.run(async (fetch) => {
+      const metered = { fetch, wasted: meter.discardLast };
+      const made = await makeCards({
+        ask: (system, user, budgetMs) =>
+          ask(
+            key,
+            // Dec 2026: "for Arabic selections copy the Arabic phrase" made a board's table of
+            // Arabic | English give Arabic fronts with Arabic meanings. The front is always the
+            // language being learned (cleanCards also drops an Arabic front).
+            system + boardCardLine(data.learner),
+            user,
+            3500,
+            budgetMs,
+            metered,
+          ),
+        quote: data.quote,
+        context: data.context,
+        // Word cards come from the selection only; a sentence card may also be an example sentence
+        // of a selected rule, from the lines around it.
+        checkText: data.style === "terms" ? data.quote : `${data.quote}\n${data.context}`,
+        style: data.style,
+        learner: data.learner,
+      });
+      if (!made.ok)
+        return { ok: false, code: made.reason, message: PRACTICE_FAILURE_TEXT[made.reason] };
+      if (!made.cards.length) return { ok: false, code: "no_cards", message: NO_CARDS_TEXT };
+      return { ok: true, cards: made.cards };
     });
-    if (!made.ok)
-      return { ok: false, code: made.reason, message: PRACTICE_FAILURE_TEXT[made.reason] };
-    if (!made.cards.length) return { ok: false, code: "no_cards", message: NO_CARDS_TEXT };
-    return { ok: true, cards: made.cards };
   });
 
 /** Questions with four options and one right answer, about the selection. */
@@ -128,18 +143,23 @@ export const boardMakeMcq = createServerFn({ method: "POST" })
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const key = await practiceKey();
     if (!key) return NO_KEY;
-    const refused = await takeRequest(context);
-    if (refused) return refused;
-    const count = mcqCount(data.quote);
-    const asked = await ask(
-      key,
-      mcqSystemPrompt(count, data.learner),
-      practiceUserMessage(data.quote, data.context),
-      4000,
-    );
-    if (!asked.ok)
-      return { ok: false, code: asked.reason, message: PRACTICE_FAILURE_TEXT[asked.reason] };
-    const questions = cleanMcqs(asked.reply, count);
-    if (!questions.length) return { ok: false, code: "no_questions", message: NO_MCQ_TEXT };
-    return { ok: true, questions };
+    const meter = await emithMeter(context, "talk_board");
+    if (!meter.ok) return meter;
+    return meter.run(async (fetch) => {
+      const metered = { fetch, wasted: meter.discardLast };
+      const count = mcqCount(data.quote);
+      const asked = await ask(
+        key,
+        mcqSystemPrompt(count, data.learner),
+        practiceUserMessage(data.quote, data.context),
+        4000,
+        undefined,
+        metered,
+      );
+      if (!asked.ok)
+        return { ok: false, code: asked.reason, message: PRACTICE_FAILURE_TEXT[asked.reason] };
+      const questions = cleanMcqs(asked.reply, count);
+      if (!questions.length) return { ok: false, code: "no_questions", message: NO_MCQ_TEXT };
+      return { ok: true, questions };
+    });
   });

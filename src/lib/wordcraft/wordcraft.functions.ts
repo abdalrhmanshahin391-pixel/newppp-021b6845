@@ -71,29 +71,36 @@ export const wordcraftRound = createServerFn({ method: "POST" })
       console.warn("Wordcraft: no Groq key reachable from the website (GROQ_API_KEY secret).");
       return fallback("no_key");
     }
-    // A round from the model is one Groq request; with none left the game plays a list round.
-    const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
-    const taken = await takeGroqRequestFor(context);
-    if (!taken.ok) return fallback(taken.reason === "used" ? "used_up" : "busy");
-    const theme = THEMES[Math.floor(Math.random() * THEMES.length)];
-    const asked = await askPracticeModel({
-      fetch: (input, init) => fetch(input, init),
-      key,
-      system: roundSystemPrompt(data.lang),
-      user: roundUserMessage(data.level, theme, data.avoid),
-      maxTokens: 3000,
-      budgetMs: 25_000,
-    });
-    if (!asked.ok) return fallback(asked.reason);
-    const candidates = cleanCandidates(asked.reply, data.level, data.lang).filter(
-      (c) => !data.avoid.includes(c.word),
+    // A round from the model counts Emith requests by its real tokens (emith-meter.server.ts); a
+    // list round costs nothing. With none left the game plays a list round.
+    const { startEmithMeter } = await import("@/lib/emith-meter.server");
+    const meter = await startEmithMeter(context, "word_game");
+    if (!meter.ok) return fallback(meter.reason === "used" ? "used_up" : "busy");
+    return meter.run(
+      async (fetch) => {
+        const theme = THEMES[Math.floor(Math.random() * THEMES.length)];
+        const asked = await askPracticeModel({
+          fetch,
+          onWasted: meter.discardLast,
+          key,
+          system: roundSystemPrompt(data.lang),
+          user: roundUserMessage(data.level, theme, data.avoid),
+          maxTokens: 3000,
+          budgetMs: 25_000,
+        });
+        if (!asked.ok) return fallback(asked.reason);
+        const candidates = cleanCandidates(asked.reply, data.level, data.lang).filter(
+          (c) => !data.avoid.includes(c.word),
+        );
+        const round = buildRound(candidates, data.level, "ai", undefined, data.lang);
+        if (!round) {
+          console.warn(
+            `Wordcraft: ${candidates.length} usable AI words for ${data.level} made no good grid.`,
+          );
+          return fallback("no_grid");
+        }
+        return { round };
+      },
+      (result) => !result.fallback,
     );
-    const round = buildRound(candidates, data.level, "ai", undefined, data.lang);
-    if (!round) {
-      console.warn(
-        `Wordcraft: ${candidates.length} usable AI words for ${data.level} made no good grid.`,
-      );
-      return fallback("no_grid");
-    }
-    return { round };
   });

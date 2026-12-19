@@ -202,39 +202,41 @@ export const studyExplainText = createServerFn({ method: "POST" })
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
     if (!key) return { ok: false, code: "failed", message: "يوزيوا مش متاحة هلأ. جرّب كمان شوي." };
-    const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
-    const taken = await takeGroqRequestFor(context);
-    if (!taken.ok) return { ok: false, code: "failed", message: taken.message };
-    try {
-      const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-        method: "POST",
-        headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-        body: JSON.stringify(
-          textRequest({
-            action: data.action,
-            language: data.language,
-            quote: outcome.resolved.quote,
-            context: outcome.resolved.context,
-            kind: outcome.resolved.kind,
-          }),
-        ),
-        signal: AbortSignal.timeout(15_000),
-      });
-      if (response.status === 429)
-        return { ok: false, code: "failed", message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
-      if (!response.ok)
+    const { startEmithMeter } = await import("@/lib/emith-meter.server");
+    const meter = await startEmithMeter(context, "study_text");
+    if (!meter.ok) return { ok: false, code: "failed", message: meter.message };
+    return meter.run(async (fetch) => {
+      try {
+        const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+          method: "POST",
+          headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+          body: JSON.stringify(
+            textRequest({
+              action: data.action,
+              language: data.language,
+              quote: outcome.resolved.quote,
+              context: outcome.resolved.context,
+              kind: outcome.resolved.kind,
+            }),
+          ),
+          signal: AbortSignal.timeout(15_000),
+        });
+        if (response.status === 429)
+          return { ok: false, code: "failed", message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
+        if (!response.ok)
+          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+        const json = await response.json();
+        const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
+        if (!text)
+          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+        return {
+          ok: true,
+          text: tidyHelperAnswer(data.action, text, data.language === "en").slice(0, 3000),
+        };
+      } catch {
         return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-      const json = await response.json();
-      const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
-      if (!text)
-        return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-      return {
-        ok: true,
-        text: tidyHelperAnswer(data.action, text, data.language === "en").slice(0, 3000),
-      };
-    } catch {
-      return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-    }
+      }
+    });
   });
 
 // ---------------------------------------------------------------------------------------------
@@ -256,8 +258,7 @@ const ReplyInput = z.object({
 });
 
 export type ReplyRequestResult =
-  | { ok: true; quote: string; context: string }
-  | Extract<StudyRequestResult, { ok: false }>;
+  { ok: true; quote: string; context: string } | Extract<StudyRequestResult, { ok: false }>;
 
 async function checkReplyRequest(
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -295,9 +296,8 @@ async function checkReplyRequest(
 export const resolveReplyRequest = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => parse(ReplyInput, data))
-  .handler(
-    async ({ data, context }): Promise<ReplyRequestResult> =>
-      checkReplyRequest(context, { ...data, channel: "voice" }),
+  .handler(async ({ data, context }): Promise<ReplyRequestResult> =>
+    checkReplyRequest(context, { ...data, channel: "voice" }),
   );
 
 function replySystemPrompt(language: string): string {
@@ -325,52 +325,54 @@ export const studyExplainReplyText = createServerFn({ method: "POST" })
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
     if (!key) return { ok: false, code: "failed", message: "يوزيوا مش متاحة هلأ. جرّب كمان شوي." };
-    const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
-    const taken = await takeGroqRequestFor(context);
-    if (!taken.ok) return { ok: false, code: "failed", message: taken.message };
-    try {
-      const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-        method: "POST",
-        headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-        body: JSON.stringify(
+    const { startEmithMeter } = await import("@/lib/emith-meter.server");
+    const meter = await startEmithMeter(context, "study_reply");
+    if (!meter.ok) return { ok: false, code: "failed", message: meter.message };
+    return meter.run(async (fetch) => {
+      try {
+        const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+          method: "POST",
+          headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+          body: JSON.stringify(
+            data.action === "explain_reply"
+              ? {
+                  model: "openai/gpt-oss-120b",
+                  temperature: 0.3,
+                  max_completion_tokens: 900,
+                  messages: [
+                    { role: "system", content: replySystemPrompt(data.language) },
+                    {
+                      role: "user",
+                      content: `Selected text: «${checked.quote}»\nYOUR EARLIER ANSWER:\n${checked.context}`,
+                    },
+                  ],
+                }
+              : replyHelperRequest({
+                  action: data.action,
+                  language: data.language,
+                  quote: checked.quote,
+                  context: checked.context,
+                }),
+          ),
+          signal: AbortSignal.timeout(15_000),
+        });
+        if (response.status === 429)
+          return { ok: false, code: "failed", message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
+        if (!response.ok)
+          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+        const json = await response.json();
+        const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
+        if (!text)
+          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+        const tidy =
           data.action === "explain_reply"
-            ? {
-                model: "openai/gpt-oss-120b",
-                temperature: 0.3,
-                max_completion_tokens: 900,
-                messages: [
-                  { role: "system", content: replySystemPrompt(data.language) },
-                  {
-                    role: "user",
-                    content: `Selected text: «${checked.quote}»\nYOUR EARLIER ANSWER:\n${checked.context}`,
-                  },
-                ],
-              }
-            : replyHelperRequest({
-                action: data.action,
-                language: data.language,
-                quote: checked.quote,
-                context: checked.context,
-              }),
-        ),
-        signal: AbortSignal.timeout(15_000),
-      });
-      if (response.status === 429)
-        return { ok: false, code: "failed", message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
-      if (!response.ok)
+            ? text
+            : tidyHelperAnswer(data.action, text, data.language === "en");
+        return { ok: true, text: tidy.slice(0, 3000) };
+      } catch {
         return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-      const json = await response.json();
-      const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
-      if (!text)
-        return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-      const tidy =
-        data.action === "explain_reply"
-          ? text
-          : tidyHelperAnswer(data.action, text, data.language === "en");
-      return { ok: true, text: tidy.slice(0, 3000) };
-    } catch {
-      return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-    }
+      }
+    });
   });
 
 // ---------------------------------------------------------------------------------------------
@@ -435,41 +437,43 @@ export const studyAskText = createServerFn({ method: "POST" })
       const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
       if (!key)
         return { ok: false, code: "failed", message: "يوزيوا مش متاحة هلأ. جرّب كمان شوي." };
-      const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
-      const taken = await takeGroqRequestFor(context);
-      if (!taken.ok) return { ok: false, code: "failed", message: taken.message };
-      try {
-        const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-          method: "POST",
-          headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-          body: JSON.stringify({
-            model: "openai/gpt-oss-120b",
-            temperature: 0.3,
-            max_completion_tokens: 900,
-            messages: [
-              {
-                role: "system",
-                content: `${ASSISTANT_IDENTITY_PROMPT}\n${askInstructions(data.language)}`,
-              },
-              {
-                role: "user",
-                content: `GUIDE:\n${guideBody}\n\n${earlier ? `EARLIER CHAT:\n${earlier}\n\n` : ""}QUESTION: ${question}`,
-              },
-            ],
-          }),
-          signal: AbortSignal.timeout(15_000),
-        });
-        if (response.status === 429)
-          return { ok: false, code: "failed", message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
-        if (!response.ok)
+      const { startEmithMeter } = await import("@/lib/emith-meter.server");
+      const meter = await startEmithMeter(context, "study_ask");
+      if (!meter.ok) return { ok: false, code: "failed", message: meter.message };
+      return meter.run(async (fetch) => {
+        try {
+          const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+            method: "POST",
+            headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+            body: JSON.stringify({
+              model: "openai/gpt-oss-120b",
+              temperature: 0.3,
+              max_completion_tokens: 900,
+              messages: [
+                {
+                  role: "system",
+                  content: `${ASSISTANT_IDENTITY_PROMPT}\n${askInstructions(data.language)}`,
+                },
+                {
+                  role: "user",
+                  content: `GUIDE:\n${guideBody}\n\n${earlier ? `EARLIER CHAT:\n${earlier}\n\n` : ""}QUESTION: ${question}`,
+                },
+              ],
+            }),
+            signal: AbortSignal.timeout(15_000),
+          });
+          if (response.status === 429)
+            return { ok: false, code: "failed", message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
+          if (!response.ok)
+            return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+          const json = await response.json();
+          const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
+          if (!text)
+            return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+          return { ok: true, text: text.slice(0, 3000) };
+        } catch {
           return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-        const json = await response.json();
-        const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
-        if (!text)
-          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-        return { ok: true, text: text.slice(0, 3000) };
-      } catch {
-        return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-      }
+        }
+      });
     },
   );

@@ -3,7 +3,6 @@ import { EmithTopUpCard } from "@/components/pricing/EmithTopUpCard";
 import { StudyTermPlans } from "@/components/pricing/StudyTermPlans";
 import { listEmithPacks } from "@/lib/emith-packs.functions";
 import { isPaidPlan, mainPack, packPrice, topUpHref, type EmithPack } from "@/lib/emith-packs";
-import { EMITH_BOARD_REQUESTS } from "@/lib/groq-requests";
 import { REFUND_DAYS } from "@/lib/legal-content";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
@@ -164,7 +163,7 @@ const COMPARE: {
       { label: "Exercise checks and word games", value: () => true },
       {
         label: "A board in a call (a rule or a word list)",
-        value: (p) => (talks(p) ? `${EMITH_BOARD_REQUESTS} requests` : "—"),
+        value: (p) => (talks(p) ? "By length, usually under 1 request" : "—"),
       },
       {
         label: "Top up when you run out",
@@ -214,11 +213,11 @@ const COUNTING: { icon: LucideIcon; title: string; text: string; examples: strin
   {
     icon: Sparkles,
     title: "Emith requests",
-    text: "Every written answer from Emith, Uzywa's study partner, is one request. In a call, talking never uses requests; a board Uzywa writes for you (a rule or a word list) counts as 5. Requests come back on the 1st of every month (Amman time).",
+    text: "Every written answer from Emith, Uzywa's study partner, counts by its real length: a short answer takes part of a request, a long one a little more. Most answers take less than one. In a call, talking never uses requests; a board Uzywa writes for you (a rule or a word list) counts by its length too. Requests come back on the 1st of every month (Amman time).",
     examples: [
       "Explaining or translating a line in a book",
       "Checking an exercise, a word game round or a whiteboard step",
-      "A board in a call: 5 requests",
+      "A board in a call: by its length, usually well under 1 request",
     ],
   },
 ];
@@ -242,7 +241,7 @@ const QUESTIONS: {
   },
   {
     q: "What is an Emith request?",
-    a: "One written answer from Emith: explaining or translating a line in a book, checking an exercise, a word game round, a whiteboard step. In a call, talking is counted in minutes; a board Uzywa writes for you (a rule or a word list) counts as 5 requests. Requests come back on the 1st of every month.",
+    a: "Emith's written answers: explaining or translating a line in a book, checking an exercise, a word game round, a whiteboard step. Each counts by its real length, so most take less than one request. In a call, talking is counted in minutes; a board Uzywa writes for you (a rule or a word list) counts by its length too. Requests come back on the 1st of every month.",
   },
   {
     q: "What if my Emith requests run out?",
@@ -821,7 +820,6 @@ function PricingPage() {
         {!isLoading && topUp && !lifetime && live.length > 0 && (
           <EmithTopUpCard
             pack={topUp}
-            boardRequests={EMITH_BOARD_REQUESTS}
             cta={subscriber === false ? "Choose a plan first" : "Top up"}
             note={
               subscriber === false

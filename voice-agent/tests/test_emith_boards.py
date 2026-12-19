@@ -78,16 +78,23 @@ def test_a_board_is_charged_once_under_its_name_and_a_failure_is_tried_once_more
     calls = []
 
     async def flaky(grant, action, **kwargs):
-        calls.append((action, kwargs["ref"]))
+        calls.append((action, kwargs["ref"], kwargs.get("chars")))
         if len(calls) == 1:
             raise RuntimeError("quota_control_rejected")
         return {"quotaProtocol": 1, "board": {"taken": 5, "left": 10, "bought": 0}}
 
     boards = EmithBoards({"sessionId": SESSION}, charge=flaky, retry_after=0)
-    message = asyncio.run(boards.charge())
+    message = asyncio.run(boards.charge(312))
     assert message["taken"] == 5
-    # The retry uses the same name, so the site takes the requests once.
-    assert calls == [("board", board_ref(SESSION, 1)), ("board", board_ref(SESSION, 1))]
+    # The retry uses the same name, so the site takes the requests once; the length goes with it.
+    assert calls == [
+        ("board", board_ref(SESSION, 1), 312),
+        ("board", board_ref(SESSION, 1), 312),
+    ]
+    # With no length (or a nonsense one) none is sent, and the site uses its usual board.
+    calls.clear()
+    asyncio.run(EmithBoards({"sessionId": SESSION}, charge=flaky, retry_after=0).charge(0))
+    assert calls[-1][2] is None
 
 
 def test_a_charge_that_keeps_failing_leaves_boards_on():
@@ -146,4 +153,4 @@ def test_the_worker_charges_each_board_of_a_free_conversation():
     assert "await task.rtvi.send_server_message(message)" in setup
     stop = source[source.index('"on_assistant_turn_stopped"') : source.index("answered_turn = (")]
     assert "sheet = sheet_splitter.take_sheet()" in stop
-    assert "asyncio.create_task(charge_board(emith_boards))" in stop
+    assert "asyncio.create_task(charge_board(emith_boards, len(sheet)))" in stop
