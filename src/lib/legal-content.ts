@@ -19,7 +19,7 @@ export const SELLER_CITY = "Amman, Jordan";
 export const SUPPORT_REPLY = "within 2 business days";
 /** Days after any payment (first, renewal or top-up) in which we refund in full, no reason needed. */
 export const REFUND_DAYS = 30;
-export const LEGAL_UPDATED = "16 December 2026";
+export const LEGAL_UPDATED = "18 December 2026";
 export const PRIVACY_UPDATED = "18 December 2026";
 
 const PADDLE_RESELLER =
@@ -52,8 +52,9 @@ You must give accurate details, keep your password private and tell us at ${SUPP
 
 5. Plans, allowances and prices
 Our current plans, what each one includes and their prices are published at ${SITE_DOMAIN}/pricing. The details shown at checkout at the moment you pay are the final description of what you are buying.
-- Free plan: a limited trial allowance of practice call minutes and Emith requests, with no payment and no card required.
-- Paid plans: monthly subscriptions that include a daily allowance of call minutes with Uzywa, a monthly allowance of Emith requests and access to the learning paths and other features listed on the pricing page.
+- Free account: you can create an account and look around the site at no cost and with no card. Lessons, calls, books, Emith and the study tools open only with a paid plan.
+- Plans with voice: monthly subscriptions that include a daily allowance of call minutes with ${SITE_NAME}, a monthly allowance of Emith requests and access to the learning paths and other features listed on the pricing page.
+- ${SITE_NAME} Lite: plans without voice, paid for 3 months, 7 months or 1 year at a time. They include the lessons, books and a monthly allowance of Emith requests, but no calls, free conversation or whiteboard.
 - Books Reader plan: a monthly subscription for the book reader and book study tools.
 - Emith top-ups: one-time purchases of extra Emith requests for subscribers. A top-up does not renew and is not a subscription.
 Unused daily call minutes do not carry over to the next day, and unused monthly allowances do not carry over to the next month, unless the pricing page says otherwise.
@@ -67,20 +68,20 @@ Paddle adds any sales tax, VAT or GST that applies in your country and shows you
 Before you pay, the checkout asks you to agree to these Terms and our Refund Policy.
 
 7. Subscriptions, automatic renewal and cancellation
-Paid plans are subscriptions that renew automatically every month, on the same day of the month you first paid, at the price shown at checkout, until you cancel. Paddle charges the card you used, or the card you later save, at each renewal.
+Paid plans are subscriptions that renew automatically at the end of each billing period, at the price shown at checkout, until you cancel. The billing period is the one shown on the pricing page and at checkout: one month for monthly plans, and 3 months, 7 months or 1 year for ${SITE_NAME} Lite. Paddle charges the card you used, or the card you later save, at each renewal.
 You can cancel at any time in Settings, in the Billing & invoices section, by choosing "Cancel subscription", or by emailing ${SUPPORT_EMAIL}. You do not need to give a reason and there is no cancellation fee.
-When you cancel, no further payments are taken and you keep your plan until the end of the month you already paid for. After that your account moves to the free plan; your account and saved progress stay.
-If a renewal payment fails, Paddle may retry it. If it still fails, your plan can be paused or ended and your account moves to the free plan.
-We may change the price of a plan for future months. If we do, we will email you at least 30 days before the new price applies to you, and you can cancel before then.
+When you cancel, no further payments are taken and you keep your plan until the end of the billing period you already paid for. After that your account becomes a free account; your account and saved progress stay.
+If a renewal payment fails, Paddle may retry it. If it still fails, your plan can be paused or ended and your account becomes a free account.
+We may change the price of a plan for future billing periods. If we do, we will email you at least 30 days before the new price applies to you, and you can cancel before then.
 
 8. Changing your plan
-You can move to a different plan from the pricing page. When you upgrade, the change applies straight away and Paddle charges the difference for the rest of the current month. When you move to a cheaper plan, the change applies straight away and any credit for the unused part of the month is applied by Paddle to your future payments. The checkout shows the amount before you confirm.
+You can move to a different plan from the pricing page. When you upgrade, the change applies straight away and Paddle charges the difference for the rest of the current billing period. When you move to a cheaper plan, the change applies straight away and any credit for the unused part of the period is applied by Paddle to your future payments. The checkout shows the amount before you confirm.
 
 9. Delivery
 ${SITE_NAME} is a digital service and nothing is shipped. Your plan or top-up is added to your account automatically as soon as Paddle confirms the payment, usually within a minute. If your purchase does not appear within 30 minutes, email ${SUPPORT_EMAIL} and we will fix it.
 
 10. Refunds
-Every payment, whether a first payment, a monthly renewal or a top-up, comes with a ${REFUND_DAYS}-day money-back guarantee, with no reason needed. The full policy is in our Refund Policy at ${SITE_DOMAIN}/refund-policy, which forms part of these Terms. Refunds are issued by Paddle to your original payment method.
+Every payment, whether a first payment, a renewal or a top-up, comes with a ${REFUND_DAYS}-day money-back guarantee, with no reason needed. The full policy is in our Refund Policy at ${SITE_DOMAIN}/refund-policy, which forms part of these Terms. Refunds are issued by Paddle to your original payment method.
 
 11. Your content
 You keep ownership of anything you write, say or upload in ${SITE_NAME}, such as your messages, answers and files. You give us a limited permission to store and process it only to run the service for you, for example to transcribe what you say in a call so that Uzywa can reply. We do not sell your content.
@@ -129,18 +130,18 @@ Questions about a charge, invoice or refund can also be sent to Paddle, our Merc
 export const REFUND_EN = `Last updated: ${LEGAL_UPDATED}
 
 1. Summary
-If you are not happy with ${SITE_NAME}, email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of any payment and you will get a full refund of that payment. You do not need to give a reason. This applies to first payments, monthly renewals and Emith top-ups alike.
+If you are not happy with ${SITE_NAME}, email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of any payment and you will get a full refund of that payment. You do not need to give a reason. This applies to first payments, renewals and Emith top-ups alike.
 
 2. Who handles refunds
 ${PADDLE_RESELLER}
 Refunds go back to the card you paid with. You can ask for a refund by emailing us at ${SUPPORT_EMAIL}, or directly from Paddle at paddle.net, where you can look up your order with the email address you used at checkout.
 
 3. ${REFUND_DAYS}-day money-back guarantee
-Every payment for a plan is covered by a ${REFUND_DAYS}-day money-back guarantee, counted from the date of that payment. This includes your first payment and every monthly renewal, and it applies even though ${SITE_NAME} is a digital service that you can use straight away. When a plan payment is refunded, that plan ends and your account moves to the free plan; your account and saved progress stay.
+Every payment for a plan is covered by a ${REFUND_DAYS}-day money-back guarantee, counted from the date of that payment. This includes your first payment and every renewal, and it applies even though ${SITE_NAME} is a digital service that you can use straight away. When a plan payment is refunded, that plan ends and your account becomes a free account; your account and saved progress stay.
 
-4. Monthly renewals
-Each monthly renewal is covered by the same ${REFUND_DAYS}-day guarantee as your first payment. If a renewal charged you after you meant to stop, email us and we will refund it and cancel the plan.
-To avoid future renewals, choose "Cancel subscription" in Settings, in the Billing & invoices section, at any time before the renewal date. You keep your plan until the end of the month you already paid for.
+4. Renewals
+Each renewal, whether monthly or at the end of a ${SITE_NAME} Lite period, is covered by the same ${REFUND_DAYS}-day guarantee as your first payment. If a renewal charged you after you meant to stop, email us and we will refund it and cancel the plan.
+To avoid future renewals, choose "Cancel subscription" in Settings, in the Billing & invoices section, at any time before the renewal date. You keep your plan until the end of the billing period you already paid for.
 
 5. Emith top-ups
 An Emith top-up is covered by the same ${REFUND_DAYS}-day money-back guarantee, counted from the date of purchase. When it is refunded, the top-up's remaining requests are removed from your account.
@@ -150,7 +151,7 @@ After ${REFUND_DAYS} days we still refund in full, whatever the date, when:
 - you were charged twice for the same thing;
 - you paid but the plan or top-up was never added to your account and we could not fix it;
 - a paid feature you bought the plan for was unavailable for a long time and we could not fix it;
-- we close your account without a reason under the Terms, in which case we refund the unused part of the current month.
+- we close your account without a reason under the Terms, in which case we refund the unused part of the current billing period.
 
 7. Cancelling and your rights
 You can cancel future renewals at any time, with no fee and no reason needed. Your legal rights as a consumer are not affected by this policy.
