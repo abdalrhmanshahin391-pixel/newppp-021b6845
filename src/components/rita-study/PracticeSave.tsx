@@ -50,7 +50,9 @@ function errorText(ui: Ui, cause: unknown) {
 /** "1 card", "5 cards" / «بطاقة»، «5 بطاقات». */
 function countWords(ui: Ui, kind: "cards" | "questions", count: number) {
   if (kind === "cards")
-    return count === 1 ? text(ui, "1 card", "بطاقة") : text(ui, `${count} cards`, `${count} بطاقات`);
+    return count === 1
+      ? text(ui, "1 card", "بطاقة")
+      : text(ui, `${count} cards`, `${count} بطاقات`);
   return count === 1
     ? text(ui, "1 question", "سؤال")
     : text(ui, `${count} questions`, `${count} أسئلة`);
@@ -218,7 +220,11 @@ function Actions({
           {busy && <Loader2 size={16} className="animate-spin" aria-hidden="true" />}
           {busy
             ? text(ui, "Saving…", "جارٍ الحفظ…")
-            : text(ui, `Save ${countWords(ui, kind, count)}`, `احفظ ${countWords(ui, kind, count)}`)}
+            : text(
+                ui,
+                `Save ${countWords(ui, kind, count)}`,
+                `احفظ ${countWords(ui, kind, count)}`,
+              )}
         </button>
       </div>
     </>

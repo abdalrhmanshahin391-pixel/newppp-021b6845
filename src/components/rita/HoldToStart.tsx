@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import { UzyraMark } from "@/components/brand/UzyraMark";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
 import {
   endHoldTone,
   holdDoneSound,
@@ -40,6 +41,7 @@ export function HoldToStart({
   label: string;
   rings?: boolean;
 }) {
+  const ui = useUiLanguage();
   const wrap = useRef<HTMLDivElement | null>(null);
   const button = useRef<HTMLButtonElement | null>(null);
   const disc = useRef<HTMLSpanElement | null>(null);
@@ -168,7 +170,11 @@ export function HoldToStart({
           className="uz-hold-btn"
           data-done={done ? "" : undefined}
           disabled={disabled}
-          aria-label={`${label}: اضغط مطوّلاً لبدء المكالمة`}
+          aria-label={
+            ui === "ar"
+              ? `${label}: اضغط مطوّلاً لبدء المكالمة`
+              : `${label}: press and hold to start the call`
+          }
           onPointerDown={(event) => {
             if (event.button !== 0) return;
             event.currentTarget.setPointerCapture(event.pointerId);

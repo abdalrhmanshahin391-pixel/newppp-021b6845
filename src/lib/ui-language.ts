@@ -33,3 +33,8 @@ export function currentUiLanguage(): UiLanguage {
 export function uiText(en: string, ar: string): string {
   return currentUiLanguage() === "ar" ? ar : en;
 }
+
+/** Pick the words for a language: `pickText(ui, english, arabic)`. */
+export function pickText(ui: UiLanguage, en: string, ar: string): string {
+  return ui === "ar" ? ar : en;
+}

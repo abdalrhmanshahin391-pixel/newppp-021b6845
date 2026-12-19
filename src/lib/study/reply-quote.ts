@@ -15,18 +15,41 @@ export function looseText(text: string): string {
 export type ReplyQuoteCheck =
   { ok: true; quote: string; context: string } | { ok: false; message: string };
 
-/** `max`: how long a selection may be (practice takes a whole table of the answer). */
+/**
+ * `max`: how long a selection may be (practice takes a whole table of the answer). `ui`: the
+ * language of the message (the page passes the site's; the server keeps Arabic).
+ */
 export function checkReplyQuote(
   quote: string,
   reply: string,
   max = MAX_SELECTION_CHARS,
+  ui: "ar" | "en" = "ar",
 ): ReplyQuoteCheck {
+  const say = (en: string, ar: string) => (ui === "ar" ? ar : en);
   const clean = quote.replace(/\s+/g, " ").trim();
-  if (!clean || !LETTER.test(clean)) return { ok: false, message: "حدّد كلمة أو جملة من رد يوزيوا." };
-  if (clean.length > max) return { ok: false, message: "حدّد جزء أصغر من الرد." };
+  if (!clean || !LETTER.test(clean))
+    return {
+      ok: false,
+      message: say(
+        "Select a word or sentence from Uzywa's answer.",
+        "حدّد كلمة أو جملة من رد يوزيوا.",
+      ),
+    };
+  if (clean.length > max)
+    return {
+      ok: false,
+      message: say("Select a smaller part of the answer.", "حدّد جزء أصغر من الرد."),
+    };
   const answer = reply.replace(/[ \t]+/g, " ").trim();
   const at = looseText(answer).indexOf(looseText(clean));
-  if (at < 0) return { ok: false, message: "ما لقيت هاد الجزء برد يوزيوا. حدّده مرة ثانية." };
+  if (at < 0)
+    return {
+      ok: false,
+      message: say(
+        "I couldn't find that part in Uzywa's answer. Select it again.",
+        "ما لقيت هاد الجزء برد يوزيوا. حدّده مرة ثانية.",
+      ),
+    };
   if (answer.length <= MAX_REPLY_CONTEXT) return { ok: true, quote: clean, context: answer };
   // `at` is a position in the loose text; close enough to centre the window on the quote.
   const start = Math.max(

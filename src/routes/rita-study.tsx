@@ -1,18 +1,26 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useCallback, useEffect, useState } from "react";
 import { LanguageGate } from "@/components/language/LanguageGate";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { LessonIntro } from "@/components/rita-study/LessonIntro";
 import { StudyPage } from "@/components/rita-study/StudyPage";
 import { useAuth } from "@/hooks/useAuth";
 import { forgetLesson, knownLesson, loadLesson } from "@/lib/study/lesson-entry";
 import type { StudyPageResult } from "@/lib/study/study.functions";
+import { uiText } from "@/lib/ui-language";
+
+type Ui = "en" | "ar";
+const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
 
 type StudySearch = { lesson?: string; preview?: boolean };
 
 export const Route = createFileRoute("/rita-study")({
-  head: () => ({
-    meta: [{ title: "دراسة تفاعلية — Uzywa" }, { name: "robots", content: "noindex" }],
-  }),
+  // The tab's title in the site's language: the root's bootstrap says which (cookie «ysmu-lang»).
+  head: ({ matches }) => {
+    const site = matches[0]?.loaderData as { language?: string } | undefined;
+    const title = site?.language === "ar" ? "دراسة تفاعلية — Uzywa" : "Interactive study — Uzywa";
+    return { meta: [{ title }, { name: "robots", content: "noindex" }] };
+  },
   validateSearch: (search: Record<string, unknown>): StudySearch => {
     const lesson = typeof search.lesson === "string" ? search.lesson.trim() : "";
     // preview=1 is an admin's "preview as a learner": checked on the server, nothing is saved.
@@ -35,6 +43,7 @@ const SLOW_MS = 12_000;
 function RitaStudyRoute() {
   const { lesson, preview } = Route.useSearch();
   const navigate = useNavigate();
+  const ui = useUiLanguage();
   const { user, loading } = useAuth();
   const [result, setResult] = useState<StudyPageResult | null>(null);
   const [error, setError] = useState("");
@@ -65,7 +74,13 @@ function RitaStudyRoute() {
     if (!lesson) return;
     let live = true;
     const slow = window.setTimeout(() => {
-      if (live) setError("الدرس طوّل بالتحميل. تأكد من النت وجرّب كمان مرة.");
+      if (live)
+        setError(
+          uiText(
+            "The lesson is taking a long time to load. Check your connection and try again.",
+            "الدرس طوّل بالتحميل. تأكد من النت وجرّب كمان مرة.",
+          ),
+        );
     }, SLOW_MS);
     loadLesson(lesson, Boolean(preview))
       .then((value) => {
@@ -86,7 +101,11 @@ function RitaStudyRoute() {
       .catch((cause) => {
         if (!live) return;
         window.clearTimeout(slow);
-        setError(cause instanceof Error ? cause.message : "تعذّر فتح الدرس.");
+        setError(
+          cause instanceof Error
+            ? cause.message
+            : uiText("Couldn't open the lesson.", "تعذّر فتح الدرس."),
+        );
       });
     return () => {
       live = false;
@@ -98,11 +117,13 @@ function RitaStudyRoute() {
     return (
       <main
         className="edith-premium flex min-h-screen flex-col items-center justify-center gap-4 p-6 text-center"
-        dir="rtl"
+        dir={ui === "ar" ? "rtl" : "ltr"}
       >
-        <p className="text-[17px] font-semibold">هاد الدرس مش متاح.</p>
+        <p className="text-[17px] font-semibold">
+          {text(ui, "This lesson isn't available.", "هاد الدرس مش متاح.")}
+        </p>
         <Link to="/rita-lessons" className="rita-btn rita-btn-primary">
-          رجوع للدروس
+          {text(ui, "Back to the lessons", "رجوع للدروس")}
         </Link>
       </main>
     );
@@ -112,7 +133,10 @@ function RitaStudyRoute() {
   const failed =
     !user && !loading
       ? ""
-      : error || (result?.status === "unavailable" ? "هاد الدرس مش متاح." : "");
+      : error ||
+        (result?.status === "unavailable"
+          ? text(ui, "This lesson isn't available.", "هاد الدرس مش متاح.")
+          : "");
   const known = knownLesson(lesson);
   const shown = data
     ? {

@@ -16,36 +16,48 @@ const STYLE_NAMES: Record<CoachStyle, string> = {
   slang: "عامّي",
   professional: "رسمي",
 };
+/** The same names on the back of a card saved while the site is in English. */
+const STYLE_NAMES_EN: Record<CoachStyle, string> = {
+  casual: "Everyday",
+  slang: "Casual",
+  professional: "Formal",
+};
 
 const clean = (text: string | null | undefined) => (text ?? "").replace(/\s+/g, " ").trim();
 
 /**
  * The cards one sentence panel saves: its correction (when the sentence had a mistake) and each
  * way that has been opened, in the tabs' order. `say`: the line was said in Arabic, so the front
- * is how it is said and the Arabic line goes on the back.
+ * is how it is said and the Arabic line goes on the back. `ui`: the site's language, which the
+ * back's own labels are written in (the learner's words and Uzywa's notes stay as they are).
  */
 export function coachCards({
   sentence,
   say,
   answers,
+  ui = "en",
 }: {
   sentence: string;
   say: boolean;
   answers: Partial<Record<CoachStyle, CoachAnswer>>;
+  ui?: "en" | "ar";
 }): CardFaces[] {
+  const arabic = ui === "ar";
+  const names = arabic ? STYLE_NAMES : STYLE_NAMES_EN;
   const cards: CardFaces[] = [];
   const said = clean(sentence);
   const first = answers.casual;
   const corrected = clean(first?.corrected);
   if (!say && corrected && corrected.toLowerCase() !== said.toLowerCase()) {
     const why = clean(first?.why);
-    cards.push({ front: corrected, back: [`الصح بدل: ${said}`, why].filter(Boolean).join("\n") });
+    const instead = arabic ? `الصح بدل: ${said}` : `Instead of: ${said}`;
+    cards.push({ front: corrected, back: [instead, why].filter(Boolean).join("\n") });
   }
   for (const style of STYLE_ORDER) {
     const answer = answers[style];
     const version = clean(answer?.version);
     if (!version) continue;
-    const head = say ? `${STYLE_NAMES[style]} · بدل: ${said}` : STYLE_NAMES[style];
+    const head = say ? `${names[style]} · ${arabic ? "بدل" : "instead of"}: ${said}` : names[style];
     const note = clean(answer?.note);
     cards.push({ front: version, back: [head, note].filter(Boolean).join(" · ") });
   }

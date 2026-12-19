@@ -3,6 +3,7 @@ import { useCallback, useEffect, useLayoutEffect, useRef, useState, type ReactNo
 import type { PointerEvent as ReactPointerEvent } from "react";
 import { ChevronLeft, ChevronsRight, PanelRightClose, X } from "lucide-react";
 import { UzyraMark } from "@/components/brand/UzyraMark";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { menuCloseSound, menuOpenSound } from "./tech-sound";
 import {
   clampRect,
@@ -29,6 +30,9 @@ import {
   type Size,
   type SpringParams,
 } from "./window-geometry";
+
+type Ui = "en" | "ar";
+const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
 
 const RADIUS = 26;
 const SPRING = "cubic-bezier(0.32, 0.72, 0, 1)";
@@ -99,7 +103,7 @@ export function FloatingWindow({
   shown,
   onHidden,
   revealSignal = 0,
-  tabLabel = "أظهر النافذة",
+  tabLabel,
   place,
   children,
 }: {
@@ -120,6 +124,7 @@ export function FloatingWindow({
   place?: string;
   children: ReactNode;
 }) {
+  const ui = useUiLanguage();
   const holder = useRef<HTMLDivElement>(null);
   const slider = useRef<HTMLDivElement>(null);
   const motion = useRef<HTMLDivElement>(null);
@@ -605,15 +610,15 @@ export function FloatingWindow({
                 <button
                   type="button"
                   className={place === "book-practice" ? "fw-dock fw-dock-book" : "fw-dock"}
-                  aria-label="زيح النافذة لليمين"
-                  title="زيح النافذة لليمين"
+                  aria-label={text(ui, "Move the window to the right", "زيح النافذة لليمين")}
+                  title={text(ui, "Move the window to the right", "زيح النافذة لليمين")}
                   onPointerDown={(event) => event.stopPropagation()}
                   onClick={() => tuck(0)}
                 >
                   {place === "book-practice" ? (
                     <>
                       <PanelRightClose size={17} aria-hidden="true" />
-                      <span>إلى الجانب</span>
+                      <span>{text(ui, "To the side", "إلى الجانب")}</span>
                     </>
                   ) : (
                     <ChevronsRight size={15} strokeWidth={2.2} aria-hidden="true" />
@@ -636,12 +641,21 @@ export function FloatingWindow({
             <button
               type="button"
               className="fw-grab"
-              aria-label="اسحب النافذة (دبل كليك لتكبيرها)"
+              aria-label={text(
+                ui,
+                "Drag the window (double-click to make it bigger)",
+                "اسحب النافذة (دبل كليك لتكبيرها)",
+              )}
               onPointerDown={(event) => startGesture(event, "move")}
             >
               <span />
             </button>
-            <button type="button" className="fw-x" aria-label="أخفِ النافذة" onClick={hide}>
+            <button
+              type="button"
+              className="fw-x"
+              aria-label={text(ui, "Hide the window", "أخفِ النافذة")}
+              onClick={hide}
+            >
               <X size={13} strokeWidth={2.6} aria-hidden="true" />
             </button>
             {(["tl", "tr", "bl", "br"] as Corner[]).map((corner) => (
@@ -665,7 +679,7 @@ export function FloatingWindow({
           className="fw-tab"
           data-state={tabState}
           style={{ top: tabCenter(rect, area, TAB_HALF) - TAB_HALF }}
-          aria-label={tabLabel}
+          aria-label={tabLabel ?? text(ui, "Show the window", "أظهر النافذة")}
           aria-hidden={tucked ? undefined : true}
           tabIndex={tucked ? 0 : -1}
           onPointerDown={(event) => tabRef.current === "on" && startPull(event, false)}
@@ -703,6 +717,7 @@ export function WindowDots({
   onShow: () => void;
   onClose: () => void;
 }) {
+  const ui = useUiLanguage();
   const [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -738,14 +753,14 @@ export function WindowDots({
             }}
           >
             <X size={14} aria-hidden="true" />
-            سكّرها نهائياً
+            {text(ui, "Close it for good", "سكّرها نهائياً")}
           </button>
         </div>
       )}
       <button
         type="button"
         className="fw-dots"
-        aria-label="النوافذ المخفية"
+        aria-label={text(ui, "Hidden windows", "النوافذ المخفية")}
         aria-expanded={open}
         onClick={() => setOpen((value) => !value)}
       >

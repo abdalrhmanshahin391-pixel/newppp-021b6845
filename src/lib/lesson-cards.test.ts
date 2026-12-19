@@ -15,6 +15,9 @@ const store = new Map<string, string>();
   },
 };
 
+// The site shown in Arabic (<html lang="ar">), as these fixtures are: the suggested names follow it.
+(globalThis as { document?: unknown }).document = { documentElement: { lang: "ar" } };
+
 const lessonCards = await import("./lesson-cards.ts");
 const { readCards } = await import("./use-flashcards.ts");
 const { setLanguageScope } = await import("./language-scope.ts");
@@ -31,6 +34,7 @@ const {
   lastLessonSubject,
   rememberLessonSubject,
   DEFAULT_LESSON_SUBJECT,
+  DEFAULT_LESSON_SUBJECT_EN,
 } = lessonCards;
 
 const word = (w: string, meaning: string, article: "der" | "die" | "das" | null = null) => ({
@@ -67,6 +71,13 @@ test("every word of the lesson and its own sentences become cards", () => {
 });
 
 test("the subject chosen last time is suggested again, with the lesson as its sub-subject", () => {
+  // On an English site the first suggestion is in English; Arabic otherwise.
+  const html = (globalThis as unknown as { document: { documentElement: { lang: string } } })
+    .document.documentElement;
+  html.lang = "en";
+  assert.equal(suggestedPlace(null, "").subject, DEFAULT_LESSON_SUBJECT_EN);
+  assert.equal(suggestedPlace(null, "").sub, "Words");
+  html.lang = "ar";
   assert.deepEqual(suggestedPlace(null, "التحية والوداع"), {
     subject: DEFAULT_LESSON_SUBJECT,
     sub: "التحية والوداع",

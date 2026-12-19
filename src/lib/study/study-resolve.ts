@@ -230,3 +230,11 @@ export const REFUSAL_TEXT: Record<SelectionRefusal["code"], string> = {
   selection_mismatch: "التحديد ما طابق نص الدرس. حدّده مرة ثانية.",
   too_long: "التحديد كبير. حدّد جزء أصغر.",
 };
+
+/** The same refusals for a site shown in English. */
+export const REFUSAL_TEXT_EN: Record<SelectionRefusal["code"], string> = {
+  empty: "Select some text from the lesson.",
+  unknown_piece: "I couldn't find that part in the lesson. Select it again.",
+  selection_mismatch: "The selection didn't match the lesson's text. Select it again.",
+  too_long: "That selection is too long. Select a smaller part.",
+};

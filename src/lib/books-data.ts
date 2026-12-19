@@ -7,6 +7,7 @@
 import { DetailedError, Upload } from "tus-js-client";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { getSupabasePublicConfig } from "@/integrations/supabase/config";
+import { uiText } from "@/lib/ui-language";
 import {
   browseLocal,
   contextOf,
@@ -474,7 +475,10 @@ export async function bookFileLink(path: string, seconds = 600): Promise<string>
   // A starter book's file is served by the site itself (public/starter-books).
   if (isSiteBookFile(path)) return new URL(path, window.location.origin).href;
   const { data, error } = await supabase.storage.from(FILES_BUCKET).createSignedUrl(path, seconds);
-  if (error || !data?.signedUrl) throw new Error("ما قدرنا نفتح الكتاب. جرّب مرة ثانية.");
+  if (error || !data?.signedUrl)
+    throw new Error(
+      uiText("We couldn't open the book. Try again.", "ما قدرنا نفتح الكتاب. جرّب مرة ثانية."),
+    );
   return data.signedUrl;
 }
 
@@ -511,7 +515,7 @@ async function resumableUpload(
 ): Promise<void> {
   const { data } = await supabase.auth.getSession();
   const token = data.session?.access_token;
-  if (!token) throw new Error("لازم تكون مسجّل دخول.");
+  if (!token) throw new Error(uiText("You need to be signed in.", "لازم تكون مسجّل دخول."));
   const { url, publishableKey } = getSupabasePublicConfig();
   await new Promise<void>((resolve, reject) => {
     const upload = new Upload(file, {
@@ -1147,7 +1151,10 @@ export async function rateBook(
   rating: number | null,
 ): Promise<{ rating_count: number; rating_avg: number | null }> {
   const { data, error } = await supabase.rpc("books_rate", { p_book: bookId, p_rating: rating });
-  if (error) throw new Error("ما انحفظ التقييم. جرّب مرة ثانية.");
+  if (error)
+    throw new Error(
+      uiText("Your rating wasn't saved. Try again.", "ما انحفظ التقييم. جرّب مرة ثانية."),
+    );
   const raw = data as { rating_count: number; rating_avg: number | string | null };
   return {
     rating_count: Number(raw.rating_count) || 0,
@@ -1157,7 +1164,10 @@ export async function rateBook(
 
 export async function favoriteBook(bookId: string, on: boolean): Promise<void> {
   const { error } = await supabase.rpc("books_favorite", { p_book: bookId, p_on: on });
-  if (error) throw new Error("ما انحفظت المفضلة. جرّب مرة ثانية.");
+  if (error)
+    throw new Error(
+      uiText("Your favourites weren't saved. Try again.", "ما انحفظت المفضلة. جرّب مرة ثانية."),
+    );
 }
 
 export type Analytics = {

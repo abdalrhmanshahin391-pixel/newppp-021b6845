@@ -13,6 +13,8 @@ import {
   readArabicBlocks,
   type ArabicBlock,
 } from "@/lib/book-page-translation";
+import { getRequestHeader } from "@tanstack/react-start/server";
+import { languageFromCookie, pickText as say, type UiLanguage } from "@/lib/ui-language";
 
 const Input = z.object({
   bookId: z.string().uuid(),
@@ -24,15 +26,20 @@ const Input = z.object({
 export type PageTranslationResult =
   { ok: true; blocks: ArabicBlock[] } | { ok: false; message: string };
 
-const LATE = "تأخرت يوزيوا بالترجمة. جرّب مرة ثانية.";
+const late = (ui: UiLanguage) =>
+  say(ui, "Uzywa took too long to translate. Try again.", "تأخرت يوزيوا بالترجمة. جرّب مرة ثانية.");
 
 export const bookTranslatePage = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => Input.parse(data))
   .handler(async ({ data, context }): Promise<PageTranslationResult> => {
+    const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
     // Subscribers only (src/lib/service-access.ts).
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
-    const unavailable = { ok: false as const, message: "هاي الصفحة مش متاحة هلأ." };
+    const unavailable = {
+      ok: false as const,
+      message: say(ui, "This page isn't available right now.", "هاي الصفحة مش متاحة هلأ."),
+    };
     let pageText = "";
     if (data.own) {
       // Row level security returns the book only to its owner.
@@ -63,7 +70,15 @@ export const bookTranslatePage = createServerFn({ method: "POST" })
 
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
-    if (!key) return { ok: false, message: "يوزيوا مش متاحة هلأ. جرّب كمان شوي." };
+    if (!key)
+      return {
+        ok: false,
+        message: say(
+          ui,
+          "Uzywa isn't available right now. Try again in a bit.",
+          "يوزيوا مش متاحة هلأ. جرّب كمان شوي.",
+        ),
+      };
     const { startEmithMeter } = await import("@/lib/emith-meter.server");
     const meter = await startEmithMeter(context, "page_translate");
     if (!meter.ok) return { ok: false, message: meter.message };
@@ -88,14 +103,21 @@ export const bookTranslatePage = createServerFn({ method: "POST" })
           signal: AbortSignal.timeout(45_000),
         });
         if (response.status === 429)
-          return { ok: false, message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
-        if (!response.ok) return { ok: false, message: LATE };
+          return {
+            ok: false,
+            message: say(
+              ui,
+              "Uzywa is a little busy. Try again in a moment.",
+              "يوزيوا مشغولة شوي. جرّب كمان لحظات.",
+            ),
+          };
+        if (!response.ok) return { ok: false, message: late(ui) };
         const json = await response.json();
         const blocks = readArabicBlocks(String(json?.choices?.[0]?.message?.content ?? ""));
-        if (!blocks.length) return { ok: false, message: LATE };
+        if (!blocks.length) return { ok: false, message: late(ui) };
         return { ok: true, blocks };
       } catch {
-        return { ok: false, message: LATE };
+        return { ok: false, message: late(ui) };
       }
     });
   });

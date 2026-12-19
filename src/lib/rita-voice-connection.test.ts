@@ -58,10 +58,13 @@ test("retry accepts only callbacks belonging to the new session", () => {
 
 test("waiting, failure and idle never announce that Uzywa is listening", () => {
   for (const phase of ["waiting", "failed", "connecting", "idle", "ended"] as const) {
-    assert.doesNotMatch(voiceStateWord(phase, "listening", false), /بسمعك|جاهزة/);
+    assert.doesNotMatch(voiceStateWord(phase, "listening", false, true), /بسمعك|جاهزة/);
+    assert.doesNotMatch(voiceStateWord(phase, "listening", false, false), /Listening/);
   }
-  assert.equal(voiceStateWord("ready", "listening", false), "بسمعك…");
-  assert.equal(voiceStateWord("ready", "listening", true), "المايك مسكّر");
+  assert.equal(voiceStateWord("ready", "listening", false, true), "بسمعك…");
+  assert.equal(voiceStateWord("ready", "listening", true, true), "المايك مسكّر");
+  assert.equal(voiceStateWord("ready", "listening", false, false), "Listening…");
+  assert.equal(voiceStateWord("ready", "listening", true, false), "Mic is off");
 });
 
 test("provider errors become actionable copy without exposing raw URLs or credentials", () => {
@@ -132,7 +135,16 @@ test("a balance read failure has different guidance from a rejected worker crede
 
 test("the neutral start codes the website sends keep their guidance", () => {
   const says = (text: string) => voiceErrorMessage(new Error(text), true);
-  assert.match(says("voice_start_unavailable: The voice service is not ready right now."), /مش جاهزة/);
-  assert.match(says("voice_start_timeout: The voice service did not answer in time."), /تعذّر الاتصال/);
-  assert.match(says("voice_auth_rejected: The voice service rejected the connection."), /إعدادات الخدمة/);
+  assert.match(
+    says("voice_start_unavailable: The voice service is not ready right now."),
+    /مش جاهزة/,
+  );
+  assert.match(
+    says("voice_start_timeout: The voice service did not answer in time."),
+    /تعذّر الاتصال/,
+  );
+  assert.match(
+    says("voice_auth_rejected: The voice service rejected the connection."),
+    /إعدادات الخدمة/,
+  );
 });

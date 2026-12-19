@@ -2,6 +2,7 @@
 // speaking state do to it. Pure, so the rules are tested with node: an answer about another request
 // is ignored, a late one never lands on a newer request, and a call that ends stops a live request.
 import type { RitaAction } from "./study-actions.ts";
+import { uiText } from "../ui-language.ts";
 
 export type RequestState = "resolving" | "sent" | "started" | "done" | "failed" | "cancelled";
 
@@ -20,6 +21,12 @@ export const FIRST_AUDIO_MS = 8_000;
 
 export const LATE_MESSAGE = "تأخرت يوزيوا بالرد. جرّب مرة ثانية.";
 export const REFUSED_MESSAGE = "يوزيوا ما قدرت تجاوب على هالطلب. جرّب مرة ثانية.";
+
+/** LATE_MESSAGE and REFUSED_MESSAGE in the site's language: use these to show them. */
+export const lateMessage = () =>
+  uiText("Uzywa is taking too long to answer. Try again.", LATE_MESSAGE);
+export const refusedMessage = () =>
+  uiText("Uzywa couldn't answer this request. Try again.", REFUSED_MESSAGE);
 
 export function isLive(state: RequestState): boolean {
   return state === "resolving" || state === "sent" || state === "started";
@@ -42,7 +49,7 @@ export function ackStep(
   if (!isLive(current.state)) return null; // already finished: a late ack changes nothing
   if (message.state === "started") return { state: "started", timer: "first_audio" };
   if (message.state === "failed")
-    return { state: "failed", message: REFUSED_MESSAGE, timer: "clear" };
+    return { state: "failed", message: refusedMessage(), timer: "clear" };
   if (message.state === "cancelled") return { state: "cancelled", timer: "clear" };
   return null;
 }

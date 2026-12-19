@@ -85,7 +85,11 @@ export function Picker({
             disabled={!name.trim() || busy}
             onClick={() => void create()}
           >
-            {busy ? <Loader2 size={15} className="animate-spin" aria-hidden="true" /> : text(ui, "Add", "أضف")}
+            {busy ? (
+              <Loader2 size={15} className="animate-spin" aria-hidden="true" />
+            ) : (
+              text(ui, "Add", "أضف")
+            )}
           </button>
           <button
             type="button"
@@ -103,7 +107,9 @@ export function Picker({
             disabled={disabled}
             onChange={(event) => onChoose(event.target.value)}
           >
-            <option value="">{options.length ? text(ui, "Choose…", "اختار…") : text(ui, "None yet", "ما في لسا")}</option>
+            <option value="">
+              {options.length ? text(ui, "Choose…", "اختار…") : text(ui, "None yet", "ما في لسا")}
+            </option>
             {options.map((option) => (
               <option key={option.id} value={option.id}>
                 {option.name}

@@ -36,6 +36,7 @@ const HARNESS = `
 import { createRoot } from "react-dom/client";
 import { ReplyReveal, useLearnerReveal } from "./ChatReveal";
 import { ChatText } from "./ChatText";
+import { LanguageProvider } from "@/components/LanguageProvider";
 
 function Learner({ text, live }) {
   const reveal = useLearnerReveal(text, live);
@@ -46,6 +47,7 @@ let root = null;
 let state = {};
 function draw() {
   root.render(
+    <LanguageProvider initialLang="ar">
     <div dir="rtl" style={{ fontSize: 17, lineHeight: 1.6, padding: 16 }}>
       <div id="reply" style={{ maxWidth: 680 }}>
         {state.reply && <ReplyReveal key={state.reply.key} {...state.reply} />}
@@ -54,7 +56,8 @@ function draw() {
         {state.plain && <ChatText text={state.plain} />}
       </div>
       {state.you && <Learner key="you" {...state.you} />}
-    </div>,
+    </div>
+    </LanguageProvider>,
   );
 }
 window.harness = {
