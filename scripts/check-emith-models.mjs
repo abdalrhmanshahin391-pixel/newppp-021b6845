@@ -165,7 +165,11 @@ try {
     );
     const totals = page.locator('section[aria-label="المجموع"]');
     assert.match(await totals.textContent(), /المجموع لـ 14 من 15 سؤال/, `${size.name}: totals`);
-    assert.match(await totals.textContent(), /الأرخص كلّف \d+% من الحالي/, `${size.name}: share`);
+    assert.match(
+      await totals.textContent(),
+      /الأرخص كلّف \d+% من الحالي، على 13 سؤال جاوب عليه الاثنين/,
+      `${size.name}: share over the questions both answered`,
+    );
     assert.match(
       await page.locator('li[data-case="game_en"]').textContent(),
       /مفتاح إيمث مش موجود/,

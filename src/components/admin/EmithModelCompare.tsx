@@ -67,7 +67,7 @@ function AnswerColumn({ answer }: { answer: EmithCompareAnswer }) {
       )}
       <pre
         dir="auto"
-        className="max-h-96 overflow-auto whitespace-pre-wrap break-words rounded-lg bg-[#f6f6f8] p-3 font-sans text-[13px] leading-6 text-[#121117]"
+        className="max-h-96 overflow-auto whitespace-pre-wrap break-words [unicode-bidi:plaintext] rounded-lg bg-[#f6f6f8] p-3 font-sans text-[13px] leading-6 text-[#121117]"
       >
         {answer.text}
       </pre>
@@ -92,8 +92,13 @@ function Totals({ done }: { done: EmithCompareResult[] }) {
       cut: ok.filter((a) => a.finish === "length").length,
     };
   });
-  const [current, cheaper] = totals;
-  const share = current.cost > 0 ? Math.round((cheaper.cost / current.cost) * 100) : null;
+  // The share compares only the questions both models answered, so a failure on one side does
+  // not make it look cheaper.
+  const both = done.filter((r) => r.answers.length === 2 && r.answers.every((a) => a.ok));
+  const pairCost = (slot: "current" | "cheaper") =>
+    both.reduce((sum, r) => sum + (r.answers.find((a) => a.slot === slot)?.costUsd ?? 0), 0);
+  const share =
+    pairCost("current") > 0 ? Math.round((pairCost("cheaper") / pairCost("current")) * 100) : null;
   return (
     <section
       aria-label="المجموع"
@@ -120,7 +125,7 @@ function Totals({ done }: { done: EmithCompareResult[] }) {
       </div>
       {share !== null && (
         <p className="mt-3 text-sm font-semibold">
-          الأرخص كلّف {share}% من الحالي على نفس الأسئلة.
+          الأرخص كلّف {share}% من الحالي، على {both.length} سؤال جاوب عليه الاثنين.
         </p>
       )}
     </section>
