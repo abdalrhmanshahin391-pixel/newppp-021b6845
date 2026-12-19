@@ -72,6 +72,7 @@ import {RadialMenu} from './src/components/rita-study/RadialMenu';
 import {Highlighter} from 'lucide-react';
 import {bookRingItems} from './src/components/books/reader/book-ring';
 import {PageHelpPills} from './src/components/books/reader/PageHelpPills';
+import {LanguageProvider} from './src/components/LanguageProvider';
 import {BookRitaColumn} from './src/components/books/reader/BookRitaColumn';
 import './src/components/rita-study/study-meaning.css';
 import './src/components/books/reader/book-reader.css';
@@ -114,7 +115,8 @@ function Column(){
     <BookRitaColumn answers={shown} hint="حدّد كلمة أو جملة من الصفحة، وبعدين اكبس على الدائرة." onRetry={()=>{}}/>
   </div>;
 }
-createRoot(document.getElementById('app')).render(view==='pills'?<Pills/>:view==='column'?<Column/>:<Wheel/>);
+// The site in Arabic, as these pictures have always been (the pills follow the site's language).
+createRoot(document.getElementById('app')).render(<LanguageProvider initialLang="ar">{view==='pills'?<Pills/>:view==='column'?<Column/>:<Wheel/>}</LanguageProvider>);
 `;
 
 const result = await build({
