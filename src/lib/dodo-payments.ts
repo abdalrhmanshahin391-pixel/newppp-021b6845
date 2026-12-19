@@ -230,9 +230,14 @@ export async function verifyStandardWebhook(
     return false;
   }
   if (keyBytes.length === 0) return false;
+  // A plain ArrayBuffer copy: Web Crypto's types do not take every Uint8Array.
+  const raw = keyBytes.buffer.slice(
+    keyBytes.byteOffset,
+    keyBytes.byteOffset + keyBytes.byteLength,
+  ) as ArrayBuffer;
   const key = await crypto.subtle.importKey(
     "raw",
-    keyBytes,
+    raw,
     { name: "HMAC", hash: "SHA-256" },
     false,
     ["sign"],
