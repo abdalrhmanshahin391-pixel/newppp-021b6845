@@ -19,7 +19,7 @@ export const SELLER_CITY = "Amman, Jordan";
 export const SUPPORT_REPLY = "within 2 business days";
 /** Days after any payment (first, renewal or top-up) in which we refund in full, no reason needed. */
 export const REFUND_DAYS = 30;
-export const LEGAL_UPDATED = "18 December 2026";
+export const LEGAL_UPDATED = "19 December 2026";
 export const PRIVACY_UPDATED = "18 December 2026";
 
 const PADDLE_RESELLER =
@@ -56,7 +56,8 @@ Our current plans, what each one includes and their prices are published at ${SI
 - Plans with voice: monthly subscriptions that include a daily allowance of call minutes with ${SITE_NAME}, a monthly allowance of Emith requests and access to the learning paths and other features listed on the pricing page.
 - ${SITE_NAME} Lite: plans without voice, paid for 3 months, 7 months or 1 year at a time. They include the lessons, books and a monthly allowance of Emith requests, but no calls, free conversation or whiteboard.
 - Books Reader plan: a monthly subscription for the book reader and book study tools.
-- Emith top-ups: one-time purchases of extra Emith requests for subscribers. A top-up does not renew and is not a subscription.
+- Emith top-ups: one-time purchases of extra Emith requests for subscribers. A top-up does not renew and is not a subscription. Bought requests do not expire; they are used after the month's own requests, and only while you have a paid plan.
+Each written answer from Emith uses part of a request or more, according to its real length, as the pricing page explains. An answer that fails uses nothing. Talking in a call uses call minutes, not requests.
 Unused daily call minutes do not carry over to the next day, and unused monthly allowances do not carry over to the next month, unless the pricing page says otherwise.
 All prices are shown and charged in US dollars (USD).
 
