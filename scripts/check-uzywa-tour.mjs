@@ -221,7 +221,12 @@ const windowed = (page) =>
     const issues = [];
     if (t.width >= innerWidth - 8 || t.height >= innerHeight - 8) issues.push("fills the screen");
     if (Math.abs(t.left - (innerWidth - t.right)) > 2) issues.push("not centred across");
-    if (Math.abs(t.top - (innerHeight - t.bottom)) > 2) issues.push("not centred down");
+    if (Math.abs(t.top - (innerHeight - t.bottom)) > 2)
+      issues.push(
+        `not centred down (top ${Math.round(t.top)}, bottom gap ${Math.round(innerHeight - t.bottom)}, ` +
+          `screen ${innerWidth}x${innerHeight}, page ${document.documentElement.scrollWidth} wide, ` +
+          `zoom ${window.visualViewport?.scale ?? 1}, animations ${document.getAnimations().length})`,
+      );
     if (t.width > 642 || t.height > 682) issues.push(`too big: ${t.width}x${t.height}`);
     return issues;
   });
