@@ -2,7 +2,7 @@
 // sees every service and every lesson, but opens none of them. No lesson, no free conversation,
 // no new flashcards, no Emith, no book, no game. Admins always have everything.
 //
-// "Subscribed" is the same proof the plan allowances use (quota_plan_slug(): a live Paddle
+// "Subscribed" is the same proof the plan allowances use (quota_plan_slug(): a live paid
 // subscription, a one-time purchase or an admin grant of a paid plan), or a special offer an admin
 // handed out that is still running. Kept free of React, server-only and alias imports, so node can
 // test it and the browser, the app server and the SQL rule (20261218190000) agree.

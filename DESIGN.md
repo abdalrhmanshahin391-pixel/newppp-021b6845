@@ -360,11 +360,11 @@ the rail becomes a labelled section picker; forms stack below 560px. Controls ar
 44px high, inputs 16px, with visible keyboard focus and reduced-motion support.
 
 Profile drafts survive section changes, with a warning before leaving Settings. Security fields
-unmount on section changes. Existing auth, avatar storage, plan allowances and Paddle services
+unmount on section changes. Existing auth, avatar storage, plan allowances and payment services
 are reused. Data loads on demand by section, with explicit loading, empty, error and retry states.
 Unknown allowances are never shown as unlimited; extra packs are included in totals. Saved
 cards are distinguished from the payment method attached to a subscription. Invoices open
-Paddle's portal using a fresh session. Confirmation explains that removing a card also stops
+Dodo Payments' invoice or customer portal using a fresh session. Confirmation explains that removing a card also stops
 renewal. Provider confirmation precedes local updates; partial failures stay visible.
 
 ## Study circle: five help services and two practice tools
@@ -684,9 +684,9 @@ Total due today. Right, white: Apple Pay and PayPal buttons, OR, Contact informa
 email), Payment method (Card / Apple Pay / PayPal with joined fields and black radios), Phone number
 with the country's flag, and a black «Pay and subscribe» pill. Google Sans Flex throughout. On phones
 the summary sits on top and folds behind «Details».
-It is look only: nothing is charged or sent; the buttons and codes say payments open soon. When
-Paddle is linked, the card fields move into Paddle's frame (Paddle does not take card numbers from
-our own fields). The Paddle-linked page is in git history at 770d665.
+It is look only: nothing is charged or sent; the buttons and codes say payments open soon. Since Dec 19
+2026 the button «Continue to secure payment» opens Dodo Payments' hosted checkout (Dodo takes the
+card on its own page) and Dodo brings the learner back to /checkout/success.
 
 The same page sells an **Emith top-up** (`/checkout?pack=emith_250&qty=4`, Dec 2026): «Top up
 Emith», the price with the requests beside it («$12.00 / 1,000 requests»), then, in place of the
@@ -697,8 +697,8 @@ two figures («1,000 / Emith requests», «200 / boards in calls»), «They don'
 subscribed. Buy again whenever you like.», and «Pay $12.00» with «It does not renew; buy again
 whenever you like.». Top-ups are for subscribers: signed in on a free plan, an orange note above
 the button says «Top-ups are for subscribers. Choose a plan first…» and the pay button is grey and
-disabled. When Paddle is linked, the pack needs its own one-time price (`emith_packs
-.paddle_price_once`, $3) sold with the quantity; the webhook adds requests × quantity once per
+disabled. The pack has its own one-time Dodo product (`emith_packs
+.dodo_product_test` / `dodo_product_live`, $3) sold with the quantity; the webhook adds requests × quantity once per
 payment (`emith_pack_grant(…, p_quantity)`) and leaves the plan as it is.
 
 ## Learn (`/learn`) and Games (`/games`): the home page's frame
@@ -2747,7 +2747,7 @@ Emith alone with the words, or the words alone with a design behind them".
 The owner asked (Dec 2026) for a banner that lets a visitor accept or decline cookies.
 
 - **What it covers**: Uzywa itself only keeps what it needs (the sign-in, the language cookie,
-  settings and progress in local storage, the device id after sign-in, Paddle's own cookies while
+  settings and progress in local storage, the device id after sign-in, the payment page's own cookies while
   paying); none of that waits for the choice. The choice is for optional scripts added later (for
   example visit statistics): they must start through `whenOptionalAllowed()` in
   `src/lib/cookie-consent.ts`, so nothing optional runs before Accept or after Decline.

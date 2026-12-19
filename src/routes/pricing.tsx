@@ -75,9 +75,6 @@ type FullPlan = PlanRow & {
   feature_all_in_one?: boolean;
   billing_kind?: "monthly" | "lifetime";
   once_cents?: number;
-  paddle_price_monthly?: string | null;
-  paddle_price_yearly?: string | null;
-  paddle_price_once?: string | null;
   ribbon_label?: string | null;
   ribbon_color?: string | null;
   compare_cents?: number | null;

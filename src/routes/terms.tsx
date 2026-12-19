@@ -5,7 +5,7 @@ import { siteUrl } from "@/lib/site";
 
 const TITLE = "Terms of Service — Uzywa";
 const DESCRIPTION =
-  "Uzywa terms of service: plans and prices in USD, monthly renewal, cancellation, refunds through Paddle, and the rules of use.";
+  "Uzywa terms of service: plans and prices in USD, monthly renewal, cancellation, refunds through Dodo Payments, and the rules of use.";
 
 export const Route = createFileRoute("/terms")({
   head: () => ({

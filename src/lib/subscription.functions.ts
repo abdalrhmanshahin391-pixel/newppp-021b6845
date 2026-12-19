@@ -1,18 +1,12 @@
+// The learner's own billing in Settings, with Dodo Payments: their subscription, saved cards,
+// cancelling and resuming renewal, Dodo's customer portal, billing history and invoices, and
+// replacing the card. Every provider id comes from the signed-in owner's own records (rows written
+// by the verified webhook), and a customer is checked against Dodo before anything is read or
+// changed for it. Rows from before Dodo (provider 'paddle') are ignored.
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import type { SupabaseClient } from "@supabase/supabase-js";
-type BillingClient = SupabaseClient;
-type PaddleSavedMethod = {
-  id: string;
-  card?: {
-    type?: string;
-    last4?: string;
-    expiry_month?: number;
-    expiry_year?: number;
-    cardholder_name?: string;
-  };
-};
 import {
   applyBillingChange,
   billingHistory,
@@ -21,10 +15,19 @@ import {
   confirmResume,
   type BillingInvoice,
 } from "./subscription-management";
+import type { PayEnv } from "./dodo-payments";
+import { siteUrl } from "./site";
 
+type BillingClient = SupabaseClient;
+
+/**
+ * A subscription row. For Dodo rows paddle_subscription_id holds Dodo's subscription id (sub_...)
+ * and paddle_customer_id its customer id (cus_...); the column names are historical.
+ */
 export type SubscriptionRow = {
   id: string;
   user_id: string;
+  provider?: string;
   paddle_subscription_id: string;
   paddle_customer_id: string | null;
   product_id: string | null;
@@ -42,6 +45,7 @@ export type SubscriptionRow = {
 export type SavedPaymentMethod = {
   id: string;
   user_id: string;
+  provider?: string;
   paddle_customer_id: string | null;
   paddle_payment_method_id: string | null;
   card_brand: string;
@@ -53,21 +57,42 @@ export type SavedPaymentMethod = {
   created_at: string;
 };
 
+type DodoSavedMethod = {
+  payment_method_id?: string;
+  card?: {
+    card_network?: string | null;
+    last4_digits?: string | null;
+    expiry_month?: string | null;
+    expiry_year?: string | null;
+    card_holder_name?: string | null;
+  } | null;
+};
+
+const envOf = (value: string | null | undefined): PayEnv => (value === "live" ? "live" : "sandbox");
+
+async function dodoFetchFor(env: PayEnv) {
+  const { dodoFetch } = await import("@/lib/dodo.server");
+  return (path: string, init?: RequestInit) => dodoFetch(env, path, init);
+}
+
+/** The owner's newest Dodo subscription row, or null. */
+async function latestSubscription(client: BillingClient, userId: string) {
+  const result = await client
+    .from("subscriptions")
+    .select("*")
+    .eq("user_id", userId)
+    .eq("provider", "dodo")
+    .order("created_at", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+  return result as { data: SubscriptionRow | null; error: unknown };
+}
+
 /** Retrieves the authenticated student's latest subscription. */
 export const getMySubscription = createServerFn({ method: "GET" })
   .middleware([requireSupabaseAuth])
   .handler(async ({ context }) => {
-    const userId = context.userId;
-    const client = context.supabase;
-
-    const { data, error } = await client
-      .from("subscriptions")
-      .select("*")
-      .eq("user_id", userId)
-      .order("created_at", { ascending: false })
-      .limit(1)
-      .maybeSingle();
-
+    const { data, error } = await latestSubscription(context.supabase, context.userId);
     if (error) {
       console.warn("getMySubscription query error:", error);
       throw new Error("Could not load your subscription.");
@@ -82,11 +107,12 @@ export const getMySavedPaymentMethods = createServerFn({ method: "GET" })
     const userId = context.userId;
     const client = context.supabase;
 
-    // 1. Check local table
+    // 1. Cards recorded from verified payments.
     const { data: localCards, error: localErr } = await client
       .from("customer_payment_methods")
       .select("*")
       .eq("user_id", userId)
+      .eq("provider", "dodo")
       .order("created_at", { ascending: false });
 
     if (localErr) throw new Error("Could not load your saved payment methods.");
@@ -94,58 +120,49 @@ export const getMySavedPaymentMethods = createServerFn({ method: "GET" })
       return localCards as SavedPaymentMethod[];
     }
 
-    // 2. If no local cards, check if user has a paddle_customer_id in subscriptions
-    const { data: sub, error: subError } = await client
-      .from("subscriptions")
-      .select("paddle_customer_id, environment")
-      .eq("user_id", userId)
-      .order("created_at", { ascending: false })
-      .limit(1)
-      .maybeSingle();
-
+    // 2. None yet: ask Dodo for the cards of the owner's own customer.
+    const { data: sub, error: subError } = await latestSubscription(client, userId);
     if (subError) throw new Error("Could not check your saved payment methods.");
     if (sub?.paddle_customer_id) {
-      const env: "sandbox" | "live" = sub.environment === "live" ? "live" : "sandbox";
+      const env = envOf(sub.environment);
       try {
-        const { gatewayFetch } = await import("@/lib/paddle.server");
-        const res = await gatewayFetch(
-          env,
-          `/customers/${sub.paddle_customer_id}/payment-methods?status=active`,
+        const fetchProvider = await dodoFetchFor(env);
+        const res = await fetchProvider(
+          `/customers/${encodeURIComponent(sub.paddle_customer_id)}/payment-methods`,
           { signal: AbortSignal.timeout(15_000) },
         );
-        if (!res.ok) throw new Error("Could not load saved payment methods from Paddle.");
-        if (res.ok) {
-          const body = await res.json();
-          const list = (body?.data ?? []) as PaddleSavedMethod[];
-          const savedList: SavedPaymentMethod[] = [];
-
-          for (const item of list) {
-            const cardObj = item?.card;
-            if (cardObj) {
-              const row = {
-                user_id: userId,
-                paddle_customer_id: sub.paddle_customer_id,
-                paddle_payment_method_id: item.id,
-                card_brand: cardObj.type || "card",
-                card_last4: cardObj.last4 || "••••",
-                card_exp_month: cardObj.expiry_month || null,
-                card_exp_year: cardObj.expiry_year || null,
-                cardholder_name: cardObj.cardholder_name || null,
-                environment: env,
-              };
-              const { data: inserted, error: insertError } = await client
-                .from("customer_payment_methods")
-                .insert(row)
-                .select()
-                .maybeSingle();
-              if (insertError) throw new Error("Could not update saved payment methods.");
-              if (inserted) savedList.push(inserted as SavedPaymentMethod);
-            }
-          }
-          if (savedList.length > 0) return savedList;
+        if (!res.ok) throw new Error("Could not load saved payment methods from Dodo.");
+        const body = await res.json();
+        const list = (body?.items ?? []) as DodoSavedMethod[];
+        const savedList: SavedPaymentMethod[] = [];
+        for (const item of list) {
+          const card = item?.card;
+          if (!card || !item.payment_method_id) continue;
+          const month = Number(card.expiry_month);
+          const year = Number(card.expiry_year);
+          const { data: inserted, error: insertError } = await client
+            .from("customer_payment_methods")
+            .insert({
+              user_id: userId,
+              provider: "dodo",
+              paddle_customer_id: sub.paddle_customer_id,
+              paddle_payment_method_id: item.payment_method_id,
+              card_brand: String(card.card_network || "card").toLowerCase(),
+              card_last4: card.last4_digits || "••••",
+              card_exp_month: Number.isInteger(month) && month > 0 ? month : null,
+              card_exp_year:
+                Number.isInteger(year) && year > 0 ? (year < 100 ? 2000 + year : year) : null,
+              cardholder_name: card.card_holder_name || null,
+              environment: env,
+            })
+            .select()
+            .maybeSingle();
+          if (insertError) throw new Error("Could not update saved payment methods.");
+          if (inserted) savedList.push(inserted as SavedPaymentMethod);
         }
+        if (savedList.length > 0) return savedList;
       } catch (e) {
-        console.warn("Syncing paddle payment methods failed:", e);
+        console.warn("Syncing saved cards from Dodo failed:", e);
         throw new Error("Could not load your saved payment methods. Please try again.");
       }
     }
@@ -170,11 +187,9 @@ export const saveCheckoutPaymentMethod = createServerFn({ method: "POST" })
       .parse(d),
   )
   .handler(async ({ data, context }) => {
-    const userId = context.userId;
-    const client = context.supabase;
-
     const row = {
-      user_id: userId,
+      user_id: context.userId,
+      provider: "dodo",
       paddle_customer_id: data.customerId || null,
       paddle_payment_method_id: data.paymentMethodId || null,
       card_brand: data.cardBrand.toLowerCase(),
@@ -184,14 +199,11 @@ export const saveCheckoutPaymentMethod = createServerFn({ method: "POST" })
       cardholder_name: data.cardholderName || null,
       updated_at: new Date().toISOString(),
     };
-
-    // Upsert or insert card
-    const { data: saved, error } = await client
+    const { data: saved, error } = await context.supabase
       .from("customer_payment_methods")
       .insert(row)
       .select()
       .maybeSingle();
-
     if (error) {
       console.warn("saveCheckoutPaymentMethod insert error:", error);
     }
@@ -203,12 +215,13 @@ async function assertOwnedBillingCustomer(
   client: BillingClient,
   userId: string,
   customerId: string,
-  environment: "live" | "sandbox",
+  environment: PayEnv,
 ) {
   const linked = await client
     .from("subscriptions")
     .select("id")
     .eq("user_id", userId)
+    .eq("provider", "dodo")
     .eq("paddle_customer_id", customerId)
     .eq("environment", environment)
     .limit(1)
@@ -216,20 +229,20 @@ async function assertOwnedBillingCustomer(
   if (linked.error) throw new Error("Could not verify your billing account.");
   if (linked.data) return;
   // One-time buyers may have no subscription mapping. Match a current verified
-  // auth email against Paddle, never an editable profile or request field.
+  // auth email against Dodo, never an editable profile or request field.
   const auth = await client.auth.getUser();
   const user = auth.data?.user;
   if (auth.error || user?.id !== userId || !user.email_confirmed_at || !user.email)
     throw new Error("Could not verify your billing account.");
-  const { gatewayFetch } = await import("@/lib/paddle.server");
-  const response = await gatewayFetch(environment, `/customers/${encodeURIComponent(customerId)}`, {
+  const fetchProvider = await dodoFetchFor(environment);
+  const response = await fetchProvider(`/customers/${encodeURIComponent(customerId)}`, {
     signal: AbortSignal.timeout(15_000),
   });
   if (!response.ok) throw new Error("Could not verify your billing account.");
   const body = await response.json();
   if (
-    typeof body?.data?.email !== "string" ||
-    body.data.email.trim().toLowerCase() !== user.email.trim().toLowerCase()
+    typeof body?.email !== "string" ||
+    body.email.trim().toLowerCase() !== user.email.trim().toLowerCase()
   )
     throw new Error("Billing account not found on your account.");
 }
@@ -263,44 +276,32 @@ export const removeSavedPaymentMethod = createServerFn({ method: "POST" })
       .select("*")
       .eq("id", data.cardId)
       .eq("user_id", userId)
+      .eq("provider", "dodo")
       .maybeSingle();
     if (owned.error || !owned.data)
       throw new Error("Saved payment method not found on your account.");
     const card = owned.data as SavedPaymentMethod;
-    const result = await client
-      .from("subscriptions")
-      .select("*")
-      .eq("user_id", userId)
-      .order("created_at", { ascending: false })
-      .limit(1)
-      .maybeSingle();
+    const result = await latestSubscription(client, userId);
     if (result.error) throw new Error("Could not check your subscription.");
-    const sub = result.data as SubscriptionRow | null;
-    const { gatewayFetch } = await import("@/lib/paddle.server");
-    const subEnv = sub?.environment === "live" ? "live" : "sandbox";
-    const cardEnv = card.environment === "live" ? "live" : "sandbox";
+    const sub = result.data;
+    const subFetch = await dodoFetchFor(envOf(sub?.environment));
+    const cardEnv = envOf(card.environment);
+    const cardFetch = await dodoFetchFor(cardEnv);
     if (card.paddle_customer_id && card.paddle_payment_method_id)
       await assertOwnedBillingCustomer(client, userId, card.paddle_customer_id, cardEnv);
+    // A card that still pays for a running plan: renewal stops first, like before.
     const renews = sub && sub.status !== "canceled";
     return applyBillingChange({
       ...(renews
         ? {
-            cancelRenewal: () =>
-              confirmCancellation(
-                (path, init) => gatewayFetch(subEnv, path, init),
-                sub.paddle_subscription_id,
-              ),
+            cancelRenewal: () => confirmCancellation(subFetch, sub.paddle_subscription_id),
             syncCancellation: () => syncCancellation(client, userId, sub),
           }
         : {}),
       removeCard:
         card.paddle_customer_id && card.paddle_payment_method_id
           ? () =>
-              confirmCardRemoval(
-                (path, init) => gatewayFetch(cardEnv, path, init),
-                card.paddle_customer_id!,
-                card.paddle_payment_method_id!,
-              )
+              confirmCardRemoval(cardFetch, card.paddle_customer_id!, card.paddle_payment_method_id!)
           : undefined,
       syncCardRemoval: async () => {
         const deleted = await client
@@ -313,104 +314,11 @@ export const removeSavedPaymentMethod = createServerFn({ method: "POST" })
     });
   });
 
-/** Fresh authenticated portal sessions are created only when the user opens billing. */
-export const createCustomerPortalSession = createServerFn({ method: "POST" })
-  .middleware([requireSupabaseAuth])
-  .handler(async ({ context }) => {
-    const userId = context.userId;
-    const client = context.supabase;
-    const result = await client
-      .from("subscriptions")
-      .select("*")
-      .eq("user_id", userId)
-      .order("created_at", { ascending: false })
-      .limit(1)
-      .maybeSingle();
-    if (result.error) throw new Error("Could not load billing details.");
-    const sub = result.data as SubscriptionRow | null;
-    let customerId = sub?.paddle_customer_id;
-    let environment = sub?.environment;
-    if (!customerId) {
-      const card = await client
-        .from("customer_payment_methods")
-        .select("paddle_customer_id, environment")
-        .eq("user_id", userId)
-        .order("created_at", { ascending: false })
-        .limit(1)
-        .maybeSingle();
-      if (card.error) throw new Error("Could not load billing details.");
-      customerId = card.data?.paddle_customer_id;
-      environment = card.data?.environment;
-    }
-    if (!customerId) return { url: "https://paddle.net" };
-    await assertOwnedBillingCustomer(
-      client,
-      userId,
-      customerId,
-      environment === "live" ? "live" : "sandbox",
-    );
-    const { gatewayFetch } = await import("@/lib/paddle.server");
-    const response = await gatewayFetch(
-      environment === "live" ? "live" : "sandbox",
-      `/customers/${encodeURIComponent(customerId)}/portal-sessions`,
-      {
-        method: "POST",
-        signal: AbortSignal.timeout(15_000),
-        body: JSON.stringify(
-          sub?.paddle_subscription_id ? { subscription_ids: [sub.paddle_subscription_id] } : {},
-        ),
-      },
-    );
-    if (!response.ok) throw new Error("Could not open the payment portal.");
-    const body = await response.json();
-    const url =
-      body?.data?.urls?.general?.overview ||
-      body?.data?.urls?.subscriptions?.[0]?.update_payment_method;
-    if (typeof url !== "string" || !url.startsWith("https://"))
-      throw new Error("Could not open the payment portal.");
-    return { url };
-  });
-
-/** Stop renewal at period end only after Paddle confirms the change. */
-export const cancelSubscription = createServerFn({ method: "POST" })
-  .middleware([requireSupabaseAuth])
-  .inputValidator((data: unknown) =>
-    z.object({ paddleSubscriptionId: z.string().min(1) }).parse(data),
-  )
-  .handler(async ({ data, context }) => {
-    const userId = context.userId;
-    const client = context.supabase;
-    const result = await client
-      .from("subscriptions")
-      .select("*")
-      .eq("paddle_subscription_id", data.paddleSubscriptionId)
-      .eq("user_id", userId)
-      .maybeSingle();
-    if (result.error || !result.data) throw new Error("Subscription not found on your account.");
-    const sub = result.data as SubscriptionRow;
-    const { gatewayFetch } = await import("@/lib/paddle.server");
-    const env = sub.environment === "live" ? "live" : "sandbox";
-    return applyBillingChange({
-      cancelRenewal: () =>
-        confirmCancellation(
-          (path, init) => gatewayFetch(env, path, init),
-          sub.paddle_subscription_id,
-        ),
-      syncCancellation: () => syncCancellation(client, userId, sub),
-    });
-  });
-
-/** The signed-in owner's Paddle customer, from their own records, verified against Paddle. */
+/** The signed-in owner's Dodo customer, from their own records, verified against Dodo. */
 async function ownedBillingCustomer(client: BillingClient, userId: string) {
-  const result = await client
-    .from("subscriptions")
-    .select("*")
-    .eq("user_id", userId)
-    .order("created_at", { ascending: false })
-    .limit(1)
-    .maybeSingle();
+  const result = await latestSubscription(client, userId);
   if (result.error) throw new Error("Could not load billing details.");
-  const sub = result.data as SubscriptionRow | null;
+  const sub = result.data;
   let customerId = sub?.paddle_customer_id ?? null;
   let environment = sub?.environment;
   if (!customerId) {
@@ -418,6 +326,7 @@ async function ownedBillingCustomer(client: BillingClient, userId: string) {
       .from("customer_payment_methods")
       .select("paddle_customer_id, environment")
       .eq("user_id", userId)
+      .eq("provider", "dodo")
       .order("created_at", { ascending: false })
       .limit(1)
       .maybeSingle();
@@ -426,111 +335,157 @@ async function ownedBillingCustomer(client: BillingClient, userId: string) {
     environment = card.data?.environment;
   }
   if (!customerId) return null;
-  const env: "live" | "sandbox" = environment === "live" ? "live" : "sandbox";
+  const env = envOf(environment);
   await assertOwnedBillingCustomer(client, userId, customerId, env);
   return { customerId, env, sub };
 }
 
-/** Billing history (paid, billed, refunded charges) read from Paddle for the owner only. */
+/** Fresh authenticated portal sessions are created only when the user opens billing. */
+export const createCustomerPortalSession = createServerFn({ method: "POST" })
+  .middleware([requireSupabaseAuth])
+  .handler(async ({ context }) => {
+    const owned = await ownedBillingCustomer(context.supabase, context.userId);
+    if (!owned) throw new Error("No billing account yet.");
+    const fetchProvider = await dodoFetchFor(owned.env);
+    const response = await fetchProvider(
+      `/customers/${encodeURIComponent(owned.customerId)}/customer-portal/session`,
+      {
+        method: "POST",
+        signal: AbortSignal.timeout(15_000),
+        body: JSON.stringify({ return_url: siteUrl("/settings?section=plan") }),
+      },
+    );
+    if (!response.ok) throw new Error("Could not open the payment portal.");
+    const body = await response.json();
+    const url = body?.link;
+    if (typeof url !== "string" || !url.startsWith("https://"))
+      throw new Error("Could not open the payment portal.");
+    return { url };
+  });
+
+/** Stop renewal at period end only after Dodo confirms the change. */
+export const cancelSubscription = createServerFn({ method: "POST" })
+  .middleware([requireSupabaseAuth])
+  .inputValidator((data: unknown) =>
+    z.object({ subscriptionId: z.string().min(1).max(100) }).parse(data),
+  )
+  .handler(async ({ data, context }) => {
+    const userId = context.userId;
+    const client = context.supabase;
+    const result = await client
+      .from("subscriptions")
+      .select("*")
+      .eq("paddle_subscription_id", data.subscriptionId)
+      .eq("user_id", userId)
+      .eq("provider", "dodo")
+      .maybeSingle();
+    if (result.error || !result.data) throw new Error("Subscription not found on your account.");
+    const sub = result.data as SubscriptionRow;
+    const fetchProvider = await dodoFetchFor(envOf(sub.environment));
+    return applyBillingChange({
+      cancelRenewal: () => confirmCancellation(fetchProvider, sub.paddle_subscription_id),
+      syncCancellation: () => syncCancellation(client, userId, sub),
+    });
+  });
+
+/** Billing history (paid and refunded payments) read from Dodo for the owner only. */
 export const listMyInvoices = createServerFn({ method: "GET" })
   .middleware([requireSupabaseAuth])
   .handler(async ({ context }): Promise<BillingInvoice[]> => {
     const owned = await ownedBillingCustomer(context.supabase, context.userId);
     if (!owned) return [];
-    const { gatewayFetch } = await import("@/lib/paddle.server");
+    const fetchProvider = await dodoFetchFor(owned.env);
     const query = new URLSearchParams({
       customer_id: owned.customerId,
-      status: "billed,paid,completed,past_due",
-      order_by: "created_at[DESC]",
-      per_page: "24",
+      sort_by: "created_at",
+      sort_order: "desc",
+      page_size: "24",
     });
-    const response = await gatewayFetch(owned.env, `/transactions?${query.toString()}`, {
+    const response = await fetchProvider(`/payments?${query.toString()}`, {
       signal: AbortSignal.timeout(15_000),
     });
     if (!response.ok) throw new Error("Could not load your invoices.");
     const body = await response.json();
-    return billingHistory(body?.data);
+    return billingHistory(body?.items);
   });
 
-/** A short-lived link to one invoice PDF, only for a transaction of the owner's own customer. */
+/** The invoice of one payment, only for a payment of the owner's own customer. */
 export const getMyInvoiceUrl = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) =>
-    z.object({ transactionId: z.string().regex(/^txn_[a-z0-9]+$/) }).parse(data),
+    z.object({ paymentId: z.string().regex(/^pay_[A-Za-z0-9]+$/) }).parse(data),
   )
   .handler(async ({ data, context }) => {
     const owned = await ownedBillingCustomer(context.supabase, context.userId);
     if (!owned) throw new Error("Invoice not found on your account.");
-    const { gatewayFetch } = await import("@/lib/paddle.server");
-    const id = encodeURIComponent(data.transactionId);
-    const tx = await gatewayFetch(owned.env, `/transactions/${id}`, {
+    const fetchProvider = await dodoFetchFor(owned.env);
+    const response = await fetchProvider(`/payments/${encodeURIComponent(data.paymentId)}`, {
       signal: AbortSignal.timeout(15_000),
     });
-    if (!tx.ok) throw new Error("Invoice not found on your account.");
-    const txBody = await tx.json();
-    if (txBody?.data?.customer_id !== owned.customerId)
+    if (!response.ok) throw new Error("Invoice not found on your account.");
+    const payment = await response.json();
+    if (payment?.customer?.customer_id !== owned.customerId)
       throw new Error("Invoice not found on your account.");
-    const response = await gatewayFetch(owned.env, `/transactions/${id}/invoice`, {
-      signal: AbortSignal.timeout(15_000),
-    });
-    if (!response.ok) throw new Error("This invoice is not ready yet.");
-    const body = await response.json();
-    const url = body?.data?.url;
-    if (typeof url !== "string" || !url.startsWith("https://"))
+    const url = payment?.invoice_url;
+    if (typeof url === "string" && url.startsWith("https://")) return { url };
+    // No invoice link on the payment yet: Dodo's customer portal lists every invoice.
+    const portal = await fetchProvider(
+      `/customers/${encodeURIComponent(owned.customerId)}/customer-portal/session`,
+      {
+        method: "POST",
+        signal: AbortSignal.timeout(15_000),
+        body: JSON.stringify({ return_url: siteUrl("/settings?section=plan") }),
+      },
+    );
+    const link = portal.ok ? (await portal.json())?.link : null;
+    if (typeof link !== "string" || !link.startsWith("https://"))
       throw new Error("This invoice is not ready yet.");
-    return { url };
+    return { url: link };
   });
 
-/** Turns automatic renewal back on (removes a scheduled cancellation) once Paddle confirms. */
+/** Turns automatic renewal back on (removes a scheduled cancellation) once Dodo confirms. */
 export const resumeSubscription = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .handler(async ({ context }) => {
-    const result = await context.supabase
-      .from("subscriptions")
-      .select("*")
-      .eq("user_id", context.userId)
-      .order("created_at", { ascending: false })
-      .limit(1)
-      .maybeSingle();
-    const sub = result.data as SubscriptionRow | null;
+    const result = await latestSubscription(context.supabase, context.userId);
+    const sub = result.data;
     if (result.error || !sub?.paddle_subscription_id)
       throw new Error("Subscription not found on your account.");
     if (sub.status === "canceled") throw new Error("This subscription has already ended.");
-    const { gatewayFetch } = await import("@/lib/paddle.server");
-    const env = sub.environment === "live" ? "live" : "sandbox";
-    await confirmResume((path, init) => gatewayFetch(env, path, init), sub.paddle_subscription_id);
-    // The account display follows Paddle's subscription.updated notification.
+    const fetchProvider = await dodoFetchFor(envOf(sub.environment));
+    await confirmResume(fetchProvider, sub.paddle_subscription_id);
+    // The account display follows Dodo's subscription.updated notification.
     return { ok: true as const };
   });
 
 /**
- * A Paddle transaction that replaces the card on the owner's subscription. The browser opens it
- * in Paddle's own form (cards only); Paddle saves the new card and charges nothing now.
+ * A Dodo page where the owner replaces the card on their subscription (cards only). Dodo saves the
+ * new card and brings them back to Settings; nothing is charged now.
  */
 export const startCardUpdate = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .handler(async ({ context }) => {
-    const result = await context.supabase
-      .from("subscriptions")
-      .select("*")
-      .eq("user_id", context.userId)
-      .order("created_at", { ascending: false })
-      .limit(1)
-      .maybeSingle();
-    const sub = result.data as SubscriptionRow | null;
+    const result = await latestSubscription(context.supabase, context.userId);
+    const sub = result.data;
     if (result.error || !sub?.paddle_subscription_id || sub.status === "canceled")
       throw new Error("Subscription not found on your account.");
-    const { gatewayFetch } = await import("@/lib/paddle.server");
-    const env: "live" | "sandbox" = sub.environment === "live" ? "live" : "sandbox";
-    const response = await gatewayFetch(
-      env,
-      `/subscriptions/${encodeURIComponent(sub.paddle_subscription_id)}/update-payment-method-transaction`,
-      { signal: AbortSignal.timeout(15_000) },
+    const fetchProvider = await dodoFetchFor(envOf(sub.environment));
+    const response = await fetchProvider(
+      `/subscriptions/${encodeURIComponent(sub.paddle_subscription_id)}/update-payment-method`,
+      {
+        method: "POST",
+        signal: AbortSignal.timeout(15_000),
+        body: JSON.stringify({
+          type: "new",
+          allowed_payment_method_types: ["credit", "debit"],
+          return_url: siteUrl("/settings?section=plan&card=updated"),
+        }),
+      },
     );
     if (!response.ok) throw new Error("The card form could not open.");
     const body = await response.json();
-    const transactionId = body?.data?.id;
-    if (typeof transactionId !== "string" || !transactionId.startsWith("txn_"))
+    const url = body?.payment_link;
+    if (typeof url !== "string" || !url.startsWith("https://"))
       throw new Error("The card form could not open.");
-    return { transactionId, environment: env };
+    return { url };
   });

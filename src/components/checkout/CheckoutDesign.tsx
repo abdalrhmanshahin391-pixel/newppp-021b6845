@@ -1,9 +1,10 @@
 // The checkout in two halves, like a hosted card checkout, in the home page's language: a dark order
-// summary with the home hero's field of marks (white here) and the payment form on white.
-// The payment form is Paddle's own inline checkout (Paddle is the Merchant of Record and takes the
-// card inside its frame; our page never sees card details). Only cards are offered: credit and
-// debit cards such as Visa and Mastercard; no wallets or PayPal (CARD_ONLY below). The
-// summary on the left follows Paddle's totals (tax and promotion codes included) as they change.
+// summary with the home hero's field of marks (white here) and the payment step on white.
+// Payment happens on Dodo Payments' own secure checkout page (Dodo is the Merchant of Record and
+// takes the card there; our page never sees card details): the button here asks our server for a
+// checkout (startCheckout) and sends the learner to it, and Dodo brings them back to
+// /checkout/success. Only credit and debit cards are offered. Tax is worked out on Dodo's page,
+// from the buyer's country; a promotion code typed here goes with the learner to that page.
 // The same page sells an Emith top-up (?pack=emith_250&qty=4): requests on top of a plan, for
 // subscribers only, in steps of the pack (250 for $3 a step) chosen here with − / +; the plan stays as
 // it is, and the learner may buy again whenever they like.
@@ -13,16 +14,20 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
-import { ArrowLeft, ChevronDown, Loader2, Minus, Plus, X } from "lucide-react";
+import { ArrowLeft, ChevronDown, Loader2, Lock, Minus, Plus, X } from "lucide-react";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import { useDotField } from "@/components/page-hero/useDotField";
 import { useAuth } from "@/hooks/useAuth";
 import { listEmithPacks, myEmithTopUp } from "@/lib/emith-packs.functions";
 import { clampSteps, maxSteps, stepsTotal } from "@/lib/emith-packs";
 import { listPlans } from "@/lib/plans.functions";
-import { getPaddleEnvironment, initializePaddle, onPaddleEvent } from "@/lib/paddle";
-import { money as amount, totalsFromEvent, type CheckoutTotals } from "@/lib/paddle-checkout";
-import { checkoutPrice, switchMyPlan, type NotOnSaleReason } from "@/utils/payments.functions";
+import type { PayEnv } from "@/lib/dodo-payments";
+import {
+  checkoutInfo,
+  startCheckout,
+  switchMyPlan,
+  type NotOnSaleReason,
+} from "@/utils/payments.functions";
 import { periodName, periodWords, planBillingMonths } from "@/lib/plan-billing";
 import "./checkout.css";
 
@@ -43,31 +48,18 @@ const money = (cents: number, currency = "USD") =>
   `${SYMBOL[currency] ?? `${currency} `}${(cents / 100).toFixed(2)}`;
 const shortName = (name: string) => name.replace(/^Uzywa\s+/i, "") || name;
 
-/** The class Paddle draws its inline checkout into (Paddle finds it by class name). */
-const FRAME = "co-paddle-frame";
-
-/** The only payment option the form shows: credit and debit cards (no Apple Pay, Google Pay, PayPal). */
-export const CARD_ONLY = ["card"] as const;
-
-type Phase = "signin" | "loading" | "ready" | "error" | "switch" | "done";
-
-/** Paddle.js error events say what went wrong in a few places. */
-function eventError(data: any, fallback: string): string {
-  const msg =
-    data?.error?.detail || data?.error?.message || data?.detail || data?.message || data?.error;
-  return typeof msg === "string" && msg.trim() ? msg : fallback;
-}
+type Phase = "signin" | "loading" | "ready" | "error" | "switch" | "redirecting";
 
 /** Shown only to admins on the checkout, so the reason a plan can't be sold is visible here. */
 const ADMIN_SALE_HINTS: Record<NotOnSaleReason, string> = {
   no_price:
-    "this plan has no Paddle price saved. Open Admin > Uzywa Prices and press 'Send plans to Paddle', then try again.",
+    "this plan has no Dodo product saved for this payment mode. Open Admin > Plans and press 'Send plans to Dodo', then try again.",
   not_in_catalog:
-    "the saved Paddle price is not in the connected Paddle account. Press 'Send plans to Paddle' in Admin > Uzywa Prices.",
+    "the saved Dodo product is not in the connected Dodo account for this mode. Press 'Send plans to Dodo' in Admin > Plans.",
   inactive:
-    "the Paddle price for this plan is archived. Unarchive it in Paddle, or press 'Send plans to Paddle' in Admin > Uzywa Prices.",
+    "the Dodo product for this plan is archived. Unarchive it in Dodo, or press 'Send plans to Dodo' in Admin > Plans.",
   unreachable:
-    "Paddle refused or did not answer. Check the Paddle API key for this payment mode in the project secrets.",
+    "Dodo refused or did not answer. Check the secrets DODO_PAYMENTS_API_KEY and DODO_PAYMENTS_ENVIRONMENT (the key must belong to that mode).",
 };
 
 export function CheckoutDesign({
@@ -137,17 +129,18 @@ export function CheckoutDesign({
   const [promo, setPromo] = useState("");
   const [promoNote, setPromoNote] = useState("");
 
-  // ------------------------------------------------------------------ Paddle
-  const env = getPaddleEnvironment();
-  const getPrice = useServerFn(checkoutPrice);
+
+  // ------------------------------------------------------------------ Dodo Payments
+  const getInfo = useServerFn(checkoutInfo);
+  const openCheckout = useServerFn(startCheckout);
   const changePlan = useServerFn(switchMyPlan);
+  const [env, setEnv] = useState<PayEnv | null>(null);
   const [phase, setPhase] = useState<Phase>("signin");
   const [error, setError] = useState("");
   const [saleReason, setSaleReason] = useState<NotOnSaleReason | null>(null);
-  const [totals, setTotals] = useState<CheckoutTotals | null>(null);
   const [attempt, setAttempt] = useState(0);
   // Receipts go to this address. It starts as the signed-in account's email and can be changed
-  // here; the form reopens with the new address once the field is left with a valid one.
+  // here; Dodo's page opens with it.
   const [emailDraft, setEmailDraft] = useState("");
   const [receiptEmail, setReceiptEmail] = useState("");
   const [emailNote, setEmailNote] = useState("");
@@ -156,13 +149,8 @@ export function CheckoutDesign({
   const [switchDue, setSwitchDue] = useState<{ cents: number; currency: string } | null>(null);
   const [switching, setSwitching] = useState(false);
   const [samePlan, setSamePlan] = useState(false);
-  // The open checkout's price and the code Paddle accepted, for updates (quantity, promotion code).
-  const openPrice = useRef<string | null>(null);
-  const appliedCode = useRef<string | null>(null);
-  const pendingCode = useRef<string | null>(null);
-  const pendingTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const stepsRef = useRef(steps);
-  stepsRef.current = steps;
+  // The promotion code the learner applied; Dodo checks it when the payment page opens.
+  const [appliedCode, setAppliedCode] = useState<string | null>(null);
 
   const item = pack
     ? topUp
@@ -174,62 +162,6 @@ export function CheckoutDesign({
   const itemKey = item ? `${item.kind}:${item.slug}` : "";
   // A top-up waits until we know this learner may buy one.
   const packReady = !pack || (access.isFetched && !notSubscribed);
-
-  const successPath =
-    item?.kind === "plan" ? `/checkout/success?plan=${item.slug}` : "/checkout/success?pack=1";
-
-  const settlePromo = (note: string) => {
-    if (pendingTimer.current) clearTimeout(pendingTimer.current);
-    pendingTimer.current = null;
-    pendingCode.current = null;
-    setPromoNote(note);
-  };
-
-  // Paddle's events: totals for the summary, the form being ready, codes, completion.
-  useEffect(
-    () =>
-      onPaddleEvent(({ name, data: ev }) => {
-        const next = totalsFromEvent(ev);
-        if (next) setTotals(next);
-        if (name === "checkout.loaded") {
-          setPhase("ready");
-          setError("");
-        }
-        if (next && pendingCode.current) {
-          if (next.discountCode?.toUpperCase() === pendingCode.current) {
-            appliedCode.current = next.discountCode;
-            settlePromo(`Code ${next.discountCode} applied.`);
-          } else if (name !== "checkout.loaded") {
-            settlePromo("That code does not work for this order.");
-          }
-        }
-        if (name === "checkout.discount.removed") appliedCode.current = null;
-        if (name === "checkout.error") {
-          if (pendingCode.current) {
-            settlePromo(eventError(ev, "That code does not work for this order."));
-          } else {
-            setError(eventError(ev, "The payment form could not open. Please try again."));
-            setPhase((p) => (p === "loading" ? "error" : p));
-          }
-        }
-        if (name === "checkout.payment.failed") {
-          setError(
-            eventError(
-              ev,
-              "The payment did not go through. Nothing was charged; please try again.",
-            ),
-          );
-        }
-        if (name === "checkout.completed") {
-          setPhase("done");
-          // Paddle shows its own thank-you inside the frame; then our page confirms the plan.
-          setTimeout(() => {
-            window.location.assign(successPath);
-          }, 1200);
-        }
-      }),
-    [successPath],
-  );
 
   // Start from the account's current email whenever a different account signs in.
   useEffect(() => {
@@ -249,7 +181,7 @@ export function CheckoutDesign({
     setReceiptEmail(next);
   };
 
-  // Open Paddle's form for this plan or top-up (again when the plan or the learner changes).
+  // Check this plan or top-up can be bought (again when the plan or the learner changes).
   useEffect(() => {
     if (authLoading) return;
     if (!user) {
@@ -262,15 +194,10 @@ export function CheckoutDesign({
       setPhase("loading");
       setError("");
       setSaleReason(null);
-      setTotals(null);
       setSwitchDue(null);
       setSamePlan(false);
-      appliedCode.current = null;
-      openPrice.current = null;
       try {
-        const res = await getPrice({
-          data: { kind: item.kind, slug: item.slug, billing, environment: env },
-        });
+        const res = await getInfo({ data: { kind: item.kind, slug: item.slug } });
         if (cancelled) return;
         if (!res.ok) {
           setError(res.error);
@@ -278,12 +205,11 @@ export function CheckoutDesign({
           setPhase("error");
           return;
         }
+        setEnv(res.environment);
         if (item.kind === "plan" && res.currentPlan !== null) {
           setCurrentPlan(res.currentPlan);
           setPhase("switch");
-          const preview = await changePlan({
-            data: { planSlug: item.slug, environment: env, preview: true },
-          });
+          const preview = await changePlan({ data: { planSlug: item.slug, preview: true } });
           if (cancelled) return;
           if (!preview.ok) setError(preview.error);
           else if (preview.samePlan) setSamePlan(true);
@@ -291,42 +217,10 @@ export function CheckoutDesign({
           return;
         }
         setCurrentPlan(null);
-        await initializePaddle(res.environment);
-        if (cancelled) return;
-        try {
-          window.Paddle.Checkout.close();
-        } catch {
-          /* nothing open */
-        }
-        const frame = document.getElementsByClassName(FRAME)[0] as HTMLElement | undefined;
-        if (!frame) throw new Error("Please refresh the page to open the payment form.");
-        frame.innerHTML = "";
-        openPrice.current = res.paddlePriceId;
-        window.Paddle.Checkout.open({
-          items: [
-            { priceId: res.paddlePriceId, quantity: item.kind === "pack" ? stepsRef.current : 1 },
-          ],
-          ...(receiptEmail || user.email
-            ? { customer: { email: receiptEmail || user.email! } }
-            : {}),
-          customData:
-            item.kind === "plan"
-              ? { userId: user.id, planSlug: item.slug }
-              : { userId: user.id, packSlug: item.slug },
-          settings: {
-            displayMode: "inline",
-            variant: "one-page",
-            frameTarget: FRAME,
-            frameInitialHeight: 450,
-            frameStyle: "width:100%; min-width:286px; background-color:transparent; border:none;",
-            allowLogout: false,
-            showAddDiscounts: false,
-            allowedPaymentMethods: [...CARD_ONLY],
-          },
-        });
+        setPhase("ready");
       } catch (err) {
         if (cancelled) return;
-        setError(err instanceof Error ? err.message : "The payment form could not open.");
+        setError(err instanceof Error ? err.message : "The payment step could not open.");
         setPhase("error");
       }
     })();
@@ -334,63 +228,68 @@ export function CheckoutDesign({
       cancelled = true;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [authLoading, user?.id, itemKey, packReady, billing, env, attempt, receiptEmail]);
+  }, [authLoading, user?.id, itemKey, packReady, billing, attempt]);
 
-  // Close Paddle's form when the learner leaves the page.
-  useEffect(
-    () => () => {
-      try {
-        window.Paddle?.Checkout?.close?.();
-      } catch {
-        /* nothing open */
-      }
-    },
-    [],
-  );
-
-  /** Sends the current item, quantity and code to the open form. */
-  const updateOpenCheckout = (discountCode: string | null) => {
-    if (!openPrice.current || phase !== "ready") return false;
-    window.Paddle.Checkout.updateCheckout({
-      items: [{ priceId: openPrice.current, quantity: pack ? stepsRef.current : 1 }],
-      discountCode,
-    });
-    return true;
-  };
-
-  // A top-up's − / + changes the open form's quantity.
+  // Coming back from Dodo's page with the browser's Back button: let the button work again.
   useEffect(() => {
-    if (pack) updateOpenCheckout(appliedCode.current);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [steps]);
+    const onShow = (e: PageTransitionEvent) => {
+      if (e.persisted) setPhase((p) => (p === "redirecting" ? "ready" : p));
+    };
+    window.addEventListener("pageshow", onShow);
+    return () => window.removeEventListener("pageshow", onShow);
+  }, []);
+
+  /** Opens Dodo's secure payment page for this order. */
+  const pay = async () => {
+    if (!item || phase !== "ready") return;
+    setPhase("redirecting");
+    setError("");
+    try {
+      const res = await openCheckout({
+        data: {
+          kind: item.kind,
+          slug: item.slug,
+          quantity: item.kind === "pack" ? steps : 1,
+          ...(receiptEmail ? { email: receiptEmail } : {}),
+          ...(appliedCode ? { discountCode: appliedCode } : {}),
+        },
+      });
+      if (res.ok) {
+        window.location.assign(res.url);
+        return;
+      }
+      if ("badCode" in res) {
+        setAppliedCode(null);
+        setPromoOpen(true);
+        setPromoNote(res.error);
+      } else {
+        setError(res.error);
+        setSaleReason(res.reason ?? null);
+      }
+      setPhase("ready");
+    } catch {
+      setError("The secure payment page could not open. Nothing was charged; please try again.");
+      setPhase("ready");
+    }
+  };
 
   const applyPromo = () => {
     const code = promo.trim().toUpperCase();
     if (!code) return;
     if (!user) return signIn();
-    if (phase !== "ready") {
-      setPromoNote("Wait for the payment form to open, then apply the code.");
+    if (!/^[A-Z0-9_-]{2,32}$/.test(code)) {
+      setPromoNote("That code does not work for this order.");
       return;
     }
-    pendingCode.current = code;
-    setPromoNote("Checking the code…");
-    if (pendingTimer.current) clearTimeout(pendingTimer.current);
-    pendingTimer.current = setTimeout(
-      () => settlePromo("That code does not work for this order."),
-      8000,
-    );
-    updateOpenCheckout(code);
+    setAppliedCode(code);
+    setPromoNote(`Code ${code} will be applied on the payment page.`);
   };
 
   const removePromo = () => {
     setPromoOpen(false);
     setPromo("");
     setPromoNote("");
-    pendingCode.current = null;
-    if (appliedCode.current) {
-      appliedCode.current = null;
-      updateOpenCheckout(null);
-    }
+    setAppliedCode(null);
   };
 
   const confirmSwitch = async () => {
@@ -398,9 +297,7 @@ export function CheckoutDesign({
     setSwitching(true);
     setError("");
     try {
-      const res = await changePlan({
-        data: { planSlug: plan.slug, environment: env, preview: false },
-      });
+      const res = await changePlan({ data: { planSlug: plan.slug, preview: false } });
       if (!res.ok) {
         setError(res.error);
         return;
@@ -443,22 +340,15 @@ export function CheckoutDesign({
       ? "Unlimited"
       : plan.max_emith_requests.toLocaleString("en-US");
 
-  // Subtotal, promotion code, tax and total: the same for a plan and a top-up. Paddle's figures
-  // once its form is open (tax depends on the buyer's country), our list price before that.
+  // Subtotal, promotion code, tax and total: the same for a plan and a top-up. Tax depends on the
+  // buyer's country, so Dodo's payment page works it out (and takes off a promotion code there).
   const orderLines = (listTotal: string) => {
-    const t = phase === "ready" || phase === "done" ? totals : null;
     return (
       <div className="co-lines">
         <div className="co-line">
           <span>Subtotal</span>
-          <span>{t ? amount(t.subtotal, t.currency) : listTotal}</span>
+          <span>{listTotal}</span>
         </div>
-        {t && t.discount > 0 && (
-          <div className="co-line">
-            <span>Discount{t.discountCode ? ` (${t.discountCode})` : ""}</span>
-            <span>{amount(-t.discount, t.currency)}</span>
-          </div>
-        )}
         {phase !== "switch" &&
           (promoOpen ? (
             <div className="co-promo">
@@ -476,7 +366,7 @@ export function CheckoutDesign({
               <button
                 type="button"
                 className="co-promo-apply"
-                disabled={!promo.trim() || Boolean(pendingCode.current)}
+                disabled={!promo.trim() || promo.trim().toUpperCase() === appliedCode}
                 onClick={applyPromo}
               >
                 Apply
@@ -502,15 +392,15 @@ export function CheckoutDesign({
         )}
         <div className="co-line co-muted">
           <span>Tax</span>
-          <span>{t ? amount(t.tax, t.currency) : "Worked out at payment"}</span>
+          <span>Worked out on the payment page</span>
         </div>
         <div className="co-line co-total">
           <span>Total due today</span>
           <span>
             {phase === "switch" && switchDue
               ? money(switchDue.cents, switchDue.currency)
-              : t
-                ? amount(t.total, t.currency)
+              : appliedCode
+                ? `${listTotal} before your code`
                 : listTotal}
           </span>
         </div>
@@ -710,7 +600,7 @@ export function CheckoutDesign({
           )}
 
           <p className="co-powered">
-            Powered by <b>Paddle</b>
+            Powered by <b>Dodo Payments</b>
             <span aria-hidden="true">|</span>
             <Link to="/terms">Terms</Link>
             <Link to="/privacy-policy">Privacy</Link>
@@ -779,7 +669,7 @@ export function CheckoutDesign({
                 <>
                   <p className="co-switch-text">
                     You already pay for {currentName}. We move that subscription to {plan?.name}{" "}
-                    instead of starting a second one, using the card you already gave Paddle.
+                    instead of starting a second one, using the card already on file with Dodo Payments.
                   </p>
                   <p className="co-switch-text">
                     {switchDue
@@ -814,7 +704,7 @@ export function CheckoutDesign({
               )}
               {phase === "loading" && (
                 <p className="co-frame-wait" role="status">
-                  <Loader2 size={18} className="co-spin" /> Opening the secure payment form…
+                  <Loader2 size={18} className="co-spin" /> Getting your order ready…
                 </p>
               )}
               <div className="co-cards" aria-label="Accepted cards">
@@ -831,8 +721,28 @@ export function CheckoutDesign({
                 <Link to="/refund-policy">Refund Policy</Link>, and confirm you have read our{" "}
                 <Link to="/privacy-policy">Privacy Policy</Link>.
               </p>
-              {/* Paddle draws its card form here (cards only, see CARD_ONLY). */}
-              <div className={`${FRAME} co-frame`} data-phase={phase} />
+              {(phase === "ready" || phase === "redirecting") && (
+                <>
+                  <button
+                    type="button"
+                    className="co-paybtn"
+                    disabled={phase === "redirecting" || notSubscribed}
+                    onClick={() => void pay()}
+                  >
+                    {phase === "redirecting" ? (
+                      <Loader2 size={17} className="co-spin" />
+                    ) : (
+                      <Lock size={16} aria-hidden="true" />
+                    )}
+                    Continue to secure payment
+                  </button>
+                  <p className="co-note co-redirect-note">
+                    You enter your card on Dodo Payments’ secure page, then come straight back
+                    here.
+                    {env === "sandbox" ? " Test mode: no real card is charged." : ""}
+                  </p>
+                </>
+              )}
             </>
           )}
 
@@ -862,9 +772,8 @@ export function CheckoutDesign({
           </p>
 
           <p className="co-mor">
-            Our order process is conducted by our online reseller Paddle.com, the Merchant of Record
-            for all our orders. Paddle provides all customer service inquiries and handles returns.
-            Questions? <Link to="/contact">Contact us</Link>.
+            Our order process is conducted by our online reseller Dodo Payments, the Merchant of
+            Record for all our orders. Dodo Payments handles billing, tax and receipts. Questions? <Link to="/contact">Contact us</Link>.
           </p>
         </div>
       </section>

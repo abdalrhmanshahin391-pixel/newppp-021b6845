@@ -780,7 +780,7 @@
   text-align: center;
   animation: co-in 0.3s var(--co-ease);
 }
-/* Cards only: the two marks and one line above Paddle's card form. */
+/* Cards only: the two marks and one line above the button to Dodo's payment page. */
 .co-cards {
   display: flex;
   flex-wrap: wrap;
@@ -954,17 +954,20 @@
   font-size: 13px;
 }
 
-/* ------------------------------------------------------------ Paddle's inline form */
+/* ------------------------------------------------------------ the step to Dodo's payment page */
 .co .co-h-first {
   margin-top: 0;
 }
-/* Paddle draws its own iframe here; it sizes itself as its content grows. */
-.co-frame {
-  min-height: 0;
+.co-pay .co-paybtn {
+  margin-top: 18px;
 }
-.co-frame[data-phase="error"],
-.co-frame[data-phase="signin"] {
-  display: none;
+.co-pay .co-paybtn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.co-redirect-note {
+  margin-top: 12px;
+  text-align: center;
 }
 .co-frame-wait {
   display: flex;

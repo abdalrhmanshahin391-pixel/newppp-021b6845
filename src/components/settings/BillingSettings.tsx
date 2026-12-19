@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
 import { Link } from "@tanstack/react-router";
@@ -14,7 +14,6 @@ import {
   type SavedPaymentMethod,
 } from "@/lib/subscription.functions";
 import type { BillingChangeResult, BillingInvoice } from "@/lib/subscription-management";
-import { initializePaddle, onPaddleEvent } from "@/lib/paddle";
 import {
   settingsDate,
   settingsText as t,
@@ -114,8 +113,6 @@ export function BillingSettings({
   const invoiceUrlFn = useServerFn(getMyInvoiceUrl);
   const [cardBusy, setCardBusy] = useState(false);
   const [invoiceBusy, setInvoiceBusy] = useState<string | null>(null);
-  const stopCardListener = useRef<(() => void) | null>(null);
-  useEffect(() => () => stopCardListener.current?.(), []);
   const [confirm, setConfirm] = useState<"cancel" | SavedPaymentMethod | null>(null);
   const [busy, setBusy] = useState(false);
   const [portalBusy, setPortalBusy] = useState(false);
@@ -171,50 +168,18 @@ export function BillingSettings({
     setCardBusy(true);
     setMessage(null);
     try {
+      // Dodo's own secure page takes the new card, then brings the learner back here.
       const result = await cardUpdateFn();
-      await initializePaddle(result.environment);
-      stopCardListener.current?.();
-      const stop = onPaddleEvent(({ name }) => {
-        if (name === "checkout.completed") {
-          setMessage({
-            kind: "success",
-            text: t(
-              lang,
-              "Your card was replaced. Future renewals will use the new card.",
-              "تغيّرت بطاقتك. التجديدات الجاية رح تنخصم من البطاقة الجديدة.",
-            ),
-          });
-          void refresh();
-        }
-        if (name === "checkout.completed" || name === "checkout.closed") {
-          stop();
-          stopCardListener.current = null;
-        }
-      });
-      stopCardListener.current = stop;
-      window.Paddle.Checkout.open({
-        transactionId: result.transactionId,
-        settings: {
-          displayMode: "overlay",
-          theme: "light",
-          locale: lang === "ar" ? "ar" : "en",
-          allowLogout: false,
-          allowedPaymentMethods: ["card"],
-        },
-      });
-    } catch (error) {
+      window.location.assign(result.url);
+    } catch {
       setMessage({
         kind: "error",
-        text:
-          error instanceof Error && /payment form|Card payments/.test(error.message)
-            ? error.message
-            : t(
-                lang,
-                "The card form couldn’t be opened. Please try again.",
-                "تعذّر فتح نموذج البطاقة. جرّب مرة ثانية.",
-              ),
+        text: t(
+          lang,
+          "The card form couldn’t be opened. Please try again.",
+          "تعذّر فتح نموذج البطاقة. جرّب مرة ثانية.",
+        ),
       });
-    } finally {
       setCardBusy(false);
     }
   }
@@ -226,7 +191,7 @@ export function BillingSettings({
     const tab = window.open("about:blank", "_blank");
     if (tab) tab.opener = null;
     try {
-      const { url } = await invoiceUrlFn({ data: { transactionId: id } });
+      const { url } = await invoiceUrlFn({ data: { paymentId: id } });
       if (tab) tab.location.href = url;
       else window.location.assign(url);
     } catch {
@@ -252,7 +217,7 @@ export function BillingSettings({
     try {
       const result =
         confirm === "cancel"
-          ? await cancelFn({ data: { paddleSubscriptionId: sub!.paddle_subscription_id } })
+          ? await cancelFn({ data: { subscriptionId: sub!.paddle_subscription_id } })
           : await removeFn({ data: { cardId: confirm.id } });
       setMessage({
         kind: result.ok
