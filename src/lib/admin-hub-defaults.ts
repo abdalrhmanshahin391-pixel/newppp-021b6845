@@ -142,6 +142,13 @@ export const DEFAULT_LAYOUT: HubLayout = {
           icon: "Languages",
         },
         t("/admin/ai-keys", "General AI keys", "KeyRound"),
+        {
+          id: "/admin/emith-models",
+          to: "/admin/emith-models",
+          label: "Emith models",
+          labelAr: "مقارنة نماذج إيمث",
+          icon: "Sparkles",
+        },
       ],
     },
     {

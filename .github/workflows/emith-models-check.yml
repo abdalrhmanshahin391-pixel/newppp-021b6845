@@ -1,0 +1,53 @@
+name: Emith models
+on:
+  pull_request:
+    paths:
+      - "src/components/admin/EmithModelCompare.tsx"
+      - "src/lib/emith-compare*"
+      - "src/lib/emith-usage.ts"
+      - "src/lib/study/whiteboard-prompt.ts"
+      - "src/routes/admin.emith-models.tsx"
+      - "scripts/check-emith-models.mjs"
+      - ".github/workflows/emith-models-check.yml"
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "src/components/admin/EmithModelCompare.tsx"
+      - "src/lib/emith-compare*"
+      - "src/lib/emith-usage.ts"
+      - "src/lib/study/whiteboard-prompt.ts"
+      - "src/routes/admin.emith-models.tsx"
+      - "scripts/check-emith-models.mjs"
+      - ".github/workflows/emith-models-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Same request for both models, tokens and cost
+        run: node --test src/lib/emith-compare.server.test.ts src/lib/study/whiteboard.test.ts src/lib/book-helper-prompt.test.ts src/lib/book-page-translation.test.ts
+      - name: Types
+        run: bunx tsc --noEmit
+      - name: The comparison page, phone / iPad / laptop
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-emith-models.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-emith-models.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: emith-models-preview
+          path: output/emith-models/*.png
+          if-no-files-found: ignore
+      - name: Production build
+        run: bun run build
