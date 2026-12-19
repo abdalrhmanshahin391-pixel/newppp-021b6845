@@ -2930,6 +2930,25 @@ export type Database = {
         }
         Relationships: []
       }
+      learner_streak_days: {
+        Row: {
+          created_at: string
+          day: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          day: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          day?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       learning_languages: {
         Row: {
           code: string
@@ -9497,6 +9516,7 @@ export type Database = {
         }
       }
       my_plan_usage: { Args: Record<PropertyKey, never>; Returns: Json }
+      my_service_access: { Args: Record<PropertyKey, never>; Returns: boolean }
       my_spaces: {
         Args: Record<PropertyKey, never>
         Returns: {
@@ -9643,6 +9663,7 @@ export type Database = {
           username: string
         }[]
       }
+      service_access: { Args: { p_user: string }; Returns: boolean }
       set_learning_language: { Args: { p_code: string }; Returns: Json }
       space_can_add_decks: {
         Args: { _space_id: string; _user_id: string }

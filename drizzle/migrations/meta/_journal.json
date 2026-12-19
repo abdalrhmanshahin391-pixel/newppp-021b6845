@@ -344,6 +344,13 @@
       "when": 1797615286071,
       "tag": "0048_services_subscribers_only",
       "breakpoints": true
+    },
+    {
+      "idx": 49,
+      "version": "7",
+      "when": 1797676602235,
+      "tag": "0049_learner_streak_days",
+      "breakpoints": true
     }
   ]
 }
