@@ -19,6 +19,7 @@ import { ArrowLeft, ArrowRight, Check, RotateCcw, Turtle, Volume2, VolumeX, X } 
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { currentLearnerLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { pathTitleFor } from "@/lib/path-titles-en";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import {
   cardSound,
@@ -133,7 +134,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
   }, []);
 
   const stop = useQuery({
-    queryKey: ["path-words-stop", itemId],
+    queryKey: ["path-words-stop", itemId, currentLearnerLanguage()],
     queryFn: async (): Promise<Stop> => {
       const r = await supabase
         .from("rita_path_items")
@@ -142,7 +143,10 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
         .maybeSingle();
       if (r.error) throw r.error;
       const row = r.data as { title: string; language: string | null } | null;
-      return { title: row?.title ?? "", language: row?.language ?? "en" };
+      return {
+        title: pathTitleFor(row?.title ?? "", currentLearnerLanguage()),
+        language: row?.language ?? "en",
+      };
     },
     refetchOnWindowFocus: false,
   });
