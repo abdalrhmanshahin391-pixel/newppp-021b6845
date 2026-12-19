@@ -1531,6 +1531,33 @@
 .bkr-trans > * {
   pointer-events: auto;
 }
+/* «فهّمني الصفحة» sits beside it (Dec 19 2026): the page explained simply in Emith's column, its
+   light green like «فهّمني» on the wheel. On a narrow phone the two pills shrink their labels. */
+.bkr-trans {
+  display: flex;
+  max-width: calc(100% - 24px);
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.bkr-explain-go .bkr-trans-icon {
+  background: rgb(126 224 143);
+  color: #0e1116;
+  box-shadow: 0 0 0 4px rgb(126 224 143 / 0.22);
+}
+@media (max-width: 420px) {
+  .bkr-trans {
+    gap: 6px;
+  }
+  .bkr-trans-go {
+    gap: 6px;
+    padding-inline-start: 10px;
+    font-size: 12.5px;
+  }
+  .bkr-trans-go small {
+    padding-inline: 7px;
+  }
+}
 .bkr-trans-go,
 .bkr-trans-seg {
   border: 1px solid rgb(255 255 255 / 0.12);

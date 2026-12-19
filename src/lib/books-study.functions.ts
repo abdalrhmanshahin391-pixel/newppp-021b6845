@@ -23,6 +23,8 @@ import {
   type StudyCard,
   type StudyMcq,
 } from "@/lib/study/study-practice";
+import { bookHelperRequest, canGist, type BookHelper } from "@/lib/book-helper-prompt";
+import { tidyHelperAnswer } from "@/lib/study/study-text-prompt";
 import {
   PAGE_LIMITS,
   bookSelectionKind,
@@ -36,6 +38,9 @@ const NOT_APPLIED = /could not find|does not exist|schema cache|PGRST20[0-9]|428
 /** The written answers a book page offers (the rest of the lessons' list needs a lesson). */
 export const BOOK_TEXT_ACTIONS = [
   "translate",
+  // Emith's beginner tools (Dec 19 2026): the selection taught simply, and every word's meaning.
+  "gist",
+  "each_word",
   "explain",
   "word_by_word",
   "why_form",
@@ -87,6 +92,7 @@ function parse<S extends z.ZodTypeAny>(schema: S, data: unknown): z.infer<S> {
 
 const WRONG_KIND: Partial<Record<StudyAction, string>> = {
   word_by_word: "حدّد جملة أو عبارة من الصفحة عشان نفكّك تركيبها.",
+  each_word: "حدّد جملة أو عبارة من الصفحة عشان نعطيك معنى كل كلمة فيها.",
   why_form: "حدّد كلمة أو صيغة قصيرة من الصفحة عشان نشرح ليش استخدمها الكاتب هون.",
   compare_arabic: "حدّد عبارة أو جملة من الصفحة عشان نقارنها بالعربي.",
   common_mistake: "حدّد جملة أو عبارة من الصفحة عشان نعرض غلطة مرتبطة فيها.",
@@ -98,7 +104,7 @@ async function resolveBookRequest(
   context: { supabase: any; userId: string },
   data: BookData,
   action: StudyAction | "translate",
-): Promise<{ quote: string; context: string } | { result: Failure }> {
+): Promise<{ quote: string; context: string; kind: string } | { result: Failure }> {
   const unavailable = {
     result: { ok: false, code: "unavailable", message: "هاي الصفحة مش متاحة هلأ." } as Failure,
   };
@@ -152,10 +158,15 @@ async function resolveBookRequest(
       return {
         result: { ok: false, code: "selection", message: "التحديد كبير. حدّد فقرة أو فقرتين." },
       };
-  } else if (kind === "too_long" && !(action === "make_cards" && canMakeCards(found.quote)))
+  } else if (
+    kind === "too_long" &&
+    !(action === "make_cards" && canMakeCards(found.quote)) &&
+    !(action === "gist" && canGist(found.quote))
+  )
     return { result: { ok: false, code: "selection", message: "التحديد كبير. حدّد جزء أصغر." } };
-  // A long paragraph is fine for cards (checked just above); other kind rules do not apply to it.
-  const longCards = kind === "too_long" && action === "make_cards";
+  // A long paragraph is fine for cards and «فهّمني» (checked just above); other kind rules do not
+  // apply to it.
+  const longCards = kind === "too_long" && (action === "make_cards" || action === "gist");
   if (kind === "non_text")
     return { result: { ok: false, code: "selection", message: "حدّد كلمة أو جملة من الصفحة." } };
   if (
@@ -205,7 +216,7 @@ async function resolveBookRequest(
   const where = `From the book «${String(book.title ?? "").slice(0, 200)}»${
     book.author ? ` by ${String(book.author).slice(0, 120)}` : ""
   }, page ${data.page}:`;
-  return { quote: found.quote, context: `${where}\n${found.context}` };
+  return { quote: found.quote, context: `${where}\n${found.context}`, kind };
 }
 
 /**
@@ -266,25 +277,38 @@ export const bookStudyText = createServerFn({ method: "POST" })
     const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
     const taken = await takeGroqRequestFor(context);
     if (!taken.ok) return { ok: false, code: "failed", message: taken.message };
+    const helper: BookHelper | null =
+      data.action === "gist" || data.action === "each_word" ? data.action : null;
     try {
       const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
         method: "POST",
         headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-        body: JSON.stringify({
-          model: "openai/gpt-oss-120b",
-          temperature: data.action === "translate" ? 0.2 : 0.3,
-          max_completion_tokens: data.action === "translate" ? 2400 : 900,
-          messages: [
-            {
-              role: "system",
-              content: bookSystemPrompt(data.action, data.language, outcome.quote),
-            },
-            {
-              role: "user",
-              content: `Selected text: «${outcome.quote}»\nPAGE TEXT:\n${outcome.context}`,
-            },
-          ],
-        }),
+        body: JSON.stringify(
+          helper
+            ? bookHelperRequest({
+                action: helper,
+                language: data.language,
+                quote: outcome.quote,
+                context: outcome.context,
+                // A long paragraph («فهّمني» takes one) is answered as several sentences.
+                kind: outcome.kind === "too_long" ? "multi_block" : outcome.kind,
+              })
+            : {
+                model: "openai/gpt-oss-120b",
+                temperature: data.action === "translate" ? 0.2 : 0.3,
+                max_completion_tokens: data.action === "translate" ? 2400 : 900,
+                messages: [
+                  {
+                    role: "system",
+                    content: bookSystemPrompt(data.action, data.language, outcome.quote),
+                  },
+                  {
+                    role: "user",
+                    content: `Selected text: «${outcome.quote}»\nPAGE TEXT:\n${outcome.context}`,
+                  },
+                ],
+              },
+        ),
         signal: AbortSignal.timeout(data.action === "translate" ? 30_000 : 15_000),
       });
       if (response.status === 429)
@@ -295,7 +319,13 @@ export const bookStudyText = createServerFn({ method: "POST" })
       const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
       if (!text)
         return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-      return { ok: true, quote: outcome.quote, text: text.slice(0, 8000) };
+      return {
+        ok: true,
+        quote: outcome.quote,
+        text: helper
+          ? tidyHelperAnswer(helper, text, data.language === "en").slice(0, 4000)
+          : text.slice(0, 8000),
+      };
     } catch {
       return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
     }
