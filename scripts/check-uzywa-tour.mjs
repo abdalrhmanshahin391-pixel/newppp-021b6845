@@ -265,6 +265,10 @@ try {
       await opener.focus();
       await page.keyboard.press("Enter");
       await page.locator("dialog.uzt[open]").waitFor();
+      // Measure the window where it settles, not mid-way through its 0.55s rise.
+      await page
+        .locator("dialog.uzt")
+        .evaluate((el) => Promise.all(el.getAnimations().map((a) => a.finished.catch(() => {}))));
       assert.equal(await current(page), 0);
       {
         const issues = await windowed(page);
