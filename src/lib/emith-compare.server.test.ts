@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readModelUsage, usageCostUsd } from "./emith-usage.ts";
-import { EMITH_COMPARE_CASES } from "./emith-compare-cases.ts";
+import { EMITH_COMPARE_CASES, EMITH_COMPARE_CHANGED } from "./emith-compare-cases.ts";
 import {
   COMPARE_MODELS,
   compareRequest,
@@ -49,25 +49,42 @@ test("every ready question builds a real request, the same for both models", () 
   assert.ok(compareRequest("board_de").body.messages[0].content.endsWith(WHITEBOARD_DIRECTION));
 });
 
-test("both models get the same request and the answers carry tokens and cost", async () => {
+test("the low-thinking column changes only the tools that send no thinking level", () => {
+  const saving = COMPARE_MODELS.find((m) => m.slot === "saving")!;
+  const changed = EMITH_COMPARE_CASES.filter((c) => saving.change!(compareRequest(c.id).body));
+  assert.deepEqual(
+    changed.map((c) => c.id),
+    EMITH_COMPARE_CHANGED.map((c) => c.id),
+  );
+  for (const c of changed) {
+    const { body } = compareRequest(c.id);
+    const asked = saving.change!(body)!;
+    assert.equal(asked.reasoning_effort, "low", c.id);
+    const { reasoning_effort: _r, ...rest } = asked;
+    assert.deepEqual(rest, body, `${c.id}: nothing else changes`);
+  }
+});
+
+const fakeAnswer = (sent: Record<string, unknown>[]) => async (_url: string, init: RequestInit) => {
+  sent.push(JSON.parse(String(init.body)));
+  return new Response(
+    JSON.stringify({
+      choices: [{ message: { content: '{"a":1}' }, finish_reason: "stop" }],
+      usage: { prompt_tokens: 1000, completion_tokens: 500 },
+    }),
+    { status: 200 },
+  );
+};
+
+test("a changed question goes to both columns with tokens and cost", async () => {
   const sent: Record<string, unknown>[] = [];
-  const fake = async (_url: string, init: RequestInit) => {
-    const body = JSON.parse(String(init.body));
-    sent.push(body);
-    return new Response(
-      JSON.stringify({
-        choices: [{ message: { content: '{"a":1}' }, finish_reason: "stop" }],
-        usage: { prompt_tokens: 1000, completion_tokens: 500 },
-      }),
-      { status: 200 },
-    );
-  };
-  const result = await runCompareCase(fake, "key", "coach_de");
+  const result = await runCompareCase(fakeAnswer(sent), "key", "coach_de");
   assert.equal(sent.length, 2);
-  const { model: m1, ...a } = sent[0];
-  const { model: m2, ...b } = sent[1];
-  assert.deepEqual(a, b);
-  assert.deepEqual([m1, m2].sort(), COMPARE_MODELS.map((m) => m.id).sort());
+  const [current, saving] = sent;
+  assert.equal("reasoning_effort" in current, false);
+  assert.equal(saving.reasoning_effort, "low");
+  const { reasoning_effort: _r, ...savingRest } = saving;
+  assert.deepEqual(savingRest, current);
   for (const answer of result.answers) {
     assert.equal(answer.ok, true);
     assert.equal(answer.text, '{\n  "a": 1\n}');
@@ -77,9 +94,18 @@ test("both models get the same request and the answers carry tokens and cost", a
   }
 });
 
+test("a question whose tool already thinks little is asked once (no money spent twice)", async () => {
+  const sent: Record<string, unknown>[] = [];
+  const result = await runCompareCase(fakeAnswer(sent), "key", "lesson_gist_de");
+  assert.equal(sent.length, 1);
+  const saving = result.answers.find((a) => a.slot === "saving")!;
+  assert.equal(saving.skipped, true);
+  assert.equal(saving.costUsd, 0);
+});
+
 test("a refusal from the provider shows only its status", async () => {
   const fake = async () => new Response("secret provider detail", { status: 500 });
-  const result = await runCompareCase(fake, "key", "mcq_en");
+  const result = await runCompareCase(fake, "key", "coach_en");
   for (const answer of result.answers) {
     assert.equal(answer.ok, false);
     assert.equal(answer.text.includes("secret"), false);

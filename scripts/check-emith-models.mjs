@@ -1,10 +1,12 @@
 // The admin model comparison (/admin/emith-models, EmithModelCompare) on a plain page with fixture
 // answers: no account, database or model is contacted. Checks, at phone, iPad and laptop sizes:
 //  - the empty page lists the 15 ready questions, each with its own «جرّب» button;
-//  - «جرّب كل الأسئلة» asks them one after the other and the totals show both models' cost and
-//    the cheaper one's share of the current one's;
-//  - each answer shows its tokens, cost and time beside the other model's; an answer that ran out
-//    of room and a model that did not answer are marked;
+//  - «جرّب الأسئلة اللي بتتغيّر» asks only the 4 whose tool sends no thinking level, and the
+//    totals show both columns' cost and the low-thinking one's share of the current one's;
+//  - «جرّب كل الأسئلة» asks all of them; a question whose tool already thinks little is asked once
+//    and its second column says so;
+//  - each answer shows its tokens, cost and time beside the other column's; an answer that ran out
+//    of room and a column that did not answer are marked;
 //  - a question the server refuses shows its message;
 //  - no sideways scroll and no page errors.
 // PRINT_PREVIEW=1 prints small JPEG copies into the log for readers who can't download artifacts.
@@ -25,19 +27,23 @@ const SHEET = "الجملة بتحكي إنه بنهاية الأسبوع برو
 const JSONISH = JSON.stringify({ corrected: "Gestern bin ich mit meinem Freund ins Kino gegangen.", why: "بعد Gestern الفعل بيجي ثاني، وبعد mit بنقول meinem، و das Kino مش die Kino.", version: "Gestern war ich mit meinem Freund im Kino.", note: "جملة حلوة ومفهومة!" }, null, 2);
 const LONG = Array.from({ length: 14 }, (_, i) => "فقرة " + (i + 1) + ": توماس عمره 52 سنة وبشتغل معلّم بمدرسة ابتدائية، وأمي اسمها آنا وهي دكتورة بالمستشفى.").join("\\n");
 const ask = { page_translate_de: "Lektion 3: Meine Familie Das ist meine Familie. Mein Vater heißt Thomas…", coach_de: "Gestern ich bin mit mein Freund in die Kino gegangen." };
-const numbers = { current: [1174, 300, 820, 210], cheaper: [1174, 0, 1010, 390] };
-const price = { current: [0.33, 0.17, 0.71], cheaper: [0.17, 0.09, 0.36] };
+const numbers = { current: [520, 0, 1037, 713], saving: [520, 0, 420, 96] };
+const price = { current: [0.33, 0.17, 0.71], saving: [0.33, 0.17, 0.71] };
+const CHANGED = ["page_translate_de", "page_translate_en", "coach_de", "coach_en"];
 export async function run(caseId) {
   await new Promise((done) => setTimeout(done, window.__delay ?? 60));
   if (caseId === window.__refuse) return { ok: false, message: "مفتاح إيمث مش موجود على السيرفر." };
-  const answers = ["current", "cheaper"].map((slot, i) => {
+  const answers = ["current", "saving"].map((slot, i) => {
     const [input, cached, output, reasoning] = numbers[slot];
     const p = price[slot];
-    const failed = slot === "cheaper" && caseId === "mcq_en";
-    const cut = slot === "cheaper" && caseId === "page_translate_en";
+    const label = slot === "current" ? "الحالي" : "بتفكير قليل";
+    if (slot === "saving" && !CHANGED.includes(caseId))
+      return { slot, label, ok: true, skipped: true, text: "نفس إعدادات الحالي، فما انبعت مرة ثانية.", input: 0, cached: 0, output: 0, reasoning: 0, costUsd: 0, ms: 0, finish: null };
+    const failed = slot === "saving" && caseId === "coach_de";
+    const cut = slot === "saving" && caseId === "page_translate_en";
     return {
       slot,
-      label: slot === "current" ? "GPT-OSS 120B (الحالي)" : "GPT-OSS 20B (الأرخص)",
+      label,
       ok: !failed,
       text: failed ? "ما رد (HTTP 503)." : caseId.startsWith("coach") ? JSONISH : caseId.startsWith("page_translate") ? LONG : SHEET,
       input: failed ? 0 : input,
@@ -143,7 +149,7 @@ try {
       );
 
     // 1. Empty: the 15 questions, each with its button.
-    await page.goto(`${origin}/?refuse=game_en`);
+    await page.goto(`${origin}/?refuse=coach_en`);
     await page.locator("li[data-case]").first().waitFor();
     assert.equal(await page.locator("li[data-case]").count(), 15, `${size.name}: 15 questions`);
     assert.equal(
@@ -154,24 +160,28 @@ try {
     await noSideScroll(`${size.name} empty`);
     await preview(page, `${size.name}-empty`);
 
-    // 2. All of them, one after the other.
-    await press(page.getByRole("button", { name: /جرّب كل الأسئلة/ }));
+    // 2. Only the questions that change (the cheap run).
+    await press(page.getByRole("button", { name: /جرّب الأسئلة اللي بتتغيّر \(4\)/ }));
     await page.waitForFunction(
       () =>
-        document.querySelector('section[aria-label="المجموع"]')?.textContent?.includes("14 من 15") &&
-        !document.body.textContent.includes("بيسأل النموذجين"),
+        document.querySelector('section[aria-label="المجموع"]')?.textContent?.includes("3 من 15") &&
+        !document.body.textContent.includes("بيسأل العمودين"),
       null,
       { timeout: 15000 },
     );
     const totals = page.locator('section[aria-label="المجموع"]');
-    assert.match(await totals.textContent(), /المجموع لـ 14 من 15 سؤال/, `${size.name}: totals`);
     assert.match(
       await totals.textContent(),
-      /الأرخص كلّف \d+% من الحالي، على 13 سؤال جاوب عليه الاثنين/,
-      `${size.name}: share over the questions both answered`,
+      /«بتفكير قليل» كلّف \d+% من الحالي، على 2 سؤال انسأل فيه الاثنين/,
+      `${size.name}: share over the questions both columns answered`,
+    );
+    assert.equal(
+      await page.locator('li[data-case="lesson_gist_de"]').getByText("السؤال:").count(),
+      0,
+      `${size.name}: an unchanged question is not asked in the cheap run`,
     );
     assert.match(
-      await page.locator('li[data-case="game_en"]').textContent(),
+      await page.locator('li[data-case="coach_en"]').textContent(),
       /مفتاح إيمث مش موجود/,
       `${size.name}: a refused question says why`,
     );
@@ -181,19 +191,33 @@ try {
       `${size.name}: a cut answer is marked`,
     );
     assert.match(
-      await page.locator('li[data-case="mcq_en"]').textContent(),
+      await page.locator('li[data-case="coach_de"]').textContent(),
       /ما رد/,
-      `${size.name}: a model that did not answer is marked`,
+      `${size.name}: a column that did not answer is marked`,
     );
-    await noSideScroll(`${size.name} done`);
+    await noSideScroll(`${size.name} changed`);
     await page.evaluate(() => scrollTo(0, 0));
     await preview(page, `${size.name}-totals`);
-    await page.locator('li[data-case="coach_de"]').scrollIntoViewIfNeeded();
-    await preview(page, `${size.name}-coach`, { fullPage: false });
-    await page.locator('li[data-case="page_translate_en"]').scrollIntoViewIfNeeded();
-    await preview(page, `${size.name}-cut`);
-    await page.locator('li[data-case="mcq_en"]').scrollIntoViewIfNeeded();
-    await preview(page, `${size.name}-failed`);
+    await page.locator('li[data-case="page_translate_de"]').scrollIntoViewIfNeeded();
+    await preview(page, `${size.name}-side-by-side`);
+
+    // All of them: an unchanged question is asked once and says so.
+    await press(page.getByRole("button", { name: /جرّب كل الأسئلة \(15\)/ }));
+    await page.waitForFunction(
+      () =>
+        document.querySelector('section[aria-label="المجموع"]')?.textContent?.includes("14 من 15") &&
+        !document.body.textContent.includes("بيسأل العمودين"),
+      null,
+      { timeout: 15000 },
+    );
+    assert.match(
+      await page.locator('li[data-case="lesson_gist_de"]').textContent(),
+      /نفس إعدادات الحالي/,
+      `${size.name}: an unchanged question says it was asked once`,
+    );
+    await noSideScroll(`${size.name} all`);
+    await page.locator('li[data-case="lesson_gist_de"]').scrollIntoViewIfNeeded();
+    await preview(page, `${size.name}-asked-once`);
 
     // 3. One question again.
     const again = page.locator('li[data-case="book_gist_de"] button');

@@ -1,7 +1,7 @@
 /**
  * The admin model comparison (Dec 2026): the same question, with exactly the instructions and
- * settings each Emith tool sends today, asked of the model Emith uses and of a cheaper one, so the
- * two answers, their tokens and their real cost can be put side by side. Nothing a learner sees
+ * settings each Emith tool sends today, asked of the model Emith uses and of a variant of it (see
+ * COMPARE_MODELS), so the two answers, their tokens and their real cost can be put side by side. Nothing a learner sees
  * changes, and no Emith requests are taken. Server only: the models, their prices and the key
  * never reach the browser.
  */
@@ -31,23 +31,33 @@ export const CHAT_URL = "https://api.groq.com/openai/v1/chat/completions";
 /** The provider's own price pages, read on this day. */
 export const PRICES_READ_ON = "2026-12-19";
 
+/**
+ * The two columns. "current": the model and settings Emith uses today. "saving" (Dec 19 2026): the
+ * same model with little thinking where a tool does not ask for that yet (the page translation and
+ * the sentence correction send no thinking level, so the model thinks at its default). Its
+ * `change` returns the changed request, or null when the tool already sends the same: then the
+ * column is not asked again, so no money is spent on a repeat. (The cheaper GPT-OSS 20B was tried
+ * on Dec 19 and answered 10 of the 15 questions wrongly, so it is no longer compared.)
+ */
 export const COMPARE_MODELS: {
-  slot: "current" | "cheaper";
+  slot: "current" | "saving";
   id: string;
   label: string;
   price: ModelPrice;
+  change?: (body: Body) => Body | null;
 }[] = [
   {
     slot: "current",
     id: "openai/gpt-oss-120b",
-    label: "GPT-OSS 120B (الحالي)",
+    label: "الحالي",
     price: { input: 0.33, cached: 0.17, output: 0.71 },
   },
   {
-    slot: "cheaper",
-    id: "openai/gpt-oss-20b",
-    label: "GPT-OSS 20B (الأرخص)",
-    price: { input: 0.17, cached: 0.09, output: 0.36 },
+    slot: "saving",
+    id: "openai/gpt-oss-120b",
+    label: "بتفكير قليل",
+    price: { input: 0.33, cached: 0.17, output: 0.71 },
+    change: (body) => (body.reasoning_effort ? null : { ...body, reasoning_effort: "low" }),
   },
 ];
 
@@ -355,7 +365,25 @@ export async function runCompareCase(
 ): Promise<EmithCompareResult> {
   const { body, asked } = compareRequest(caseId);
   const answers = await Promise.all(
-    COMPARE_MODELS.map((model) => askCompareModel(fetcher, key, model, body)),
+    COMPARE_MODELS.map((model) => {
+      const asked = model.change ? model.change(body) : body;
+      if (!asked)
+        return Promise.resolve<EmithCompareAnswer>({
+          slot: model.slot,
+          label: model.label,
+          ok: true,
+          skipped: true,
+          text: "نفس إعدادات الحالي، فما انبعت مرة ثانية.",
+          input: 0,
+          cached: 0,
+          output: 0,
+          reasoning: 0,
+          costUsd: 0,
+          ms: 0,
+          finish: null,
+        });
+      return askCompareModel(fetcher, key, model, asked);
+    }),
   );
   return { caseId, asked, answers, pricesReadOn: PRICES_READ_ON };
 }

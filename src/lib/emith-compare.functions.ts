@@ -1,5 +1,5 @@
 // The admin model comparison (/admin/emith-models): one ready question asked of the model Emith
-// uses and of a cheaper one, with exactly the instructions that tool sends today. Admins only; no
+// uses and of a variant of it (little thinking), with the instructions that tool sends today. Admins only; no
 // Emith requests are taken and nothing a learner sees changes.
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";

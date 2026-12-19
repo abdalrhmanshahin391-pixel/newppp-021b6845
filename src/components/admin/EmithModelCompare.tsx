@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import { Loader2, Play, PlayCircle } from "lucide-react";
 import {
   EMITH_COMPARE_CASES,
+  EMITH_COMPARE_CHANGED,
   type EmithCompareAnswer,
   type EmithCompareCaseId,
   type EmithCompareResult,
@@ -38,7 +39,7 @@ function AnswerColumn({ answer }: { answer: EmithCompareAnswer }) {
           </span>
         )}
       </div>
-      {answer.ok && (
+      {answer.ok && !answer.skipped && (
         <dl className="grid grid-cols-2 gap-x-3 gap-y-1 text-[12px] tabular-nums text-[#55556a]">
           <div>
             <dt className="inline">داخل: </dt>
@@ -80,9 +81,11 @@ function AnswerColumn({ answer }: { answer: EmithCompareAnswer }) {
 
 function Totals({ done }: { done: EmithCompareResult[] }) {
   if (!done.length) return null;
-  const slots = ["current", "cheaper"] as const;
+  const slots = ["current", "saving"] as const;
   const totals = slots.map((slot) => {
-    const answers = done.flatMap((r) => r.answers.filter((a) => a.slot === slot));
+    const answers = done.flatMap((r) =>
+      r.answers.filter((a) => a.slot === slot && !a.skipped),
+    );
     const ok = answers.filter((a) => a.ok);
     const cost = ok.reduce((sum, a) => sum + a.costUsd, 0);
     return {
@@ -95,13 +98,15 @@ function Totals({ done }: { done: EmithCompareResult[] }) {
       cut: ok.filter((a) => a.finish === "length").length,
     };
   });
-  // The share compares only the questions both models answered, so a failure on one side does
-  // not make it look cheaper.
-  const both = done.filter((r) => r.answers.length === 2 && r.answers.every((a) => a.ok));
-  const pairCost = (slot: "current" | "cheaper") =>
+  // The share compares only the questions both columns were asked and answered, so a failure or a
+  // question asked once does not make one side look cheaper.
+  const both = done.filter(
+    (r) => r.answers.length === 2 && r.answers.every((a) => a.ok && !a.skipped),
+  );
+  const pairCost = (slot: "current" | "saving") =>
     both.reduce((sum, r) => sum + (r.answers.find((a) => a.slot === slot)?.costUsd ?? 0), 0);
   const share =
-    pairCost("current") > 0 ? Math.round((pairCost("cheaper") / pairCost("current")) * 100) : null;
+    pairCost("current") > 0 ? Math.round((pairCost("saving") / pairCost("current")) * 100) : null;
   return (
     <section
       aria-label="المجموع"
@@ -128,7 +133,7 @@ function Totals({ done }: { done: EmithCompareResult[] }) {
       </div>
       {share !== null && (
         <p className="mt-3 text-sm font-semibold">
-          الأرخص كلّف {share}% من الحالي، على {both.length} سؤال جاوب عليه الاثنين.
+          «بتفكير قليل» كلّف {share}% من الحالي، على {both.length} سؤال انسأل فيه الاثنين.
         </p>
       )}
     </section>
@@ -137,8 +142,9 @@ function Totals({ done }: { done: EmithCompareResult[] }) {
 
 /**
  * The same ready question, with exactly the instructions each Emith tool sends today, asked of
- * the model Emith uses and of a cheaper one; the two answers side by side with their real tokens
- * and cost. One question at a time, or all of them one after the other.
+ * the model as Emith uses it and with little thinking where a tool does not set it yet; the two
+ * answers side by side with their real tokens and cost. One question at a time, only the
+ * questions that change (cheapest), or all of them one after the other.
  */
 export function EmithModelCompare({
   run,
@@ -147,6 +153,7 @@ export function EmithModelCompare({
 }) {
   const [cases, setCases] = useState<Partial<Record<EmithCompareCaseId, CaseState>>>({});
   const [runningAll, setRunningAll] = useState(false);
+  const [progress, setProgress] = useState({ done: 0, total: 0 });
   const stop = useRef(false);
 
   async function runOne(caseId: EmithCompareCaseId) {
@@ -167,12 +174,14 @@ export function EmithModelCompare({
     }
   }
 
-  async function runAll() {
+  async function runAll(list: readonly { id: EmithCompareCaseId }[]) {
     stop.current = false;
     setRunningAll(true);
-    for (const c of EMITH_COMPARE_CASES) {
+    setProgress({ done: 0, total: list.length });
+    for (const c of list) {
       if (stop.current) break;
       await runOne(c.id);
+      setProgress((p) => ({ ...p, done: p.done + 1 }));
     }
     setRunningAll(false);
   }
@@ -181,30 +190,41 @@ export function EmithModelCompare({
     const s = cases[c.id];
     return s?.state === "done" ? [s.result] : [];
   });
-  const finished = EMITH_COMPARE_CASES.filter((c) => {
-    const s = cases[c.id];
-    return s && s.state !== "running";
-  }).length;
 
   return (
     <div dir="rtl" className="mx-auto max-w-6xl px-4 py-8 text-[#121117] sm:px-5">
       <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">مقارنة نماذج إيمث</h1>
       <p className="mt-2 max-w-3xl text-sm leading-6 text-[#55556a]">
-        نفس السؤال، بنفس تعليمات وإعدادات كل أداة اليوم، للنموذج الحالي وللنموذج الأرخص. التكلفة
-        من التوكنز اللي رجّعها المزوّد، وما بتنخصم أي طلبات ولا بيتغيّر إشي عند المتعلّمين.
+        نفس السؤال، بنفس تعليمات كل أداة اليوم، بالإعدادات الحالية وبتفكير قليل. الأسئلة اللي
+        أداتها ما بتتغيّر بتنسأل مرة وحدة بس. التكلفة من التوكنز اللي رجّعها المزوّد، وما بتنخصم أي
+        طلبات ولا بيتغيّر إشي عند المتعلّمين.
       </p>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <button
           type="button"
-          onClick={() => (runningAll ? (stop.current = true) : void runAll())}
+          onClick={() =>
+            runningAll ? (stop.current = true) : void runAll(EMITH_COMPARE_CHANGED)
+          }
           className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[#121117] px-5 text-sm font-semibold text-white hover:bg-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4a82f3]"
         >
           {runningAll ? <Loader2 size={16} className="animate-spin" /> : <PlayCircle size={16} />}
-          {runningAll ? "وقّف بعد هالسؤال" : `جرّب كل الأسئلة (${EMITH_COMPARE_CASES.length})`}
+          {runningAll
+            ? "وقّف بعد هالسؤال"
+            : `جرّب الأسئلة اللي بتتغيّر (${EMITH_COMPARE_CHANGED.length})`}
         </button>
+        {!runningAll && (
+          <button
+            type="button"
+            onClick={() => void runAll(EMITH_COMPARE_CASES)}
+            className="inline-flex min-h-11 items-center gap-2 rounded-full border-2 border-black/10 bg-white px-5 text-sm font-semibold hover:bg-[#f0f0f3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4a82f3]"
+          >
+            <PlayCircle size={16} />
+            {`جرّب كل الأسئلة (${EMITH_COMPARE_CASES.length})`}
+          </button>
+        )}
         {runningAll && (
           <span className="text-sm tabular-nums text-[#55556a]" aria-live="polite">
-            خلص {finished} من {EMITH_COMPARE_CASES.length}
+            خلص {progress.done} من {progress.total}
           </span>
         )}
       </div>
@@ -241,7 +261,7 @@ export function EmithModelCompare({
               </div>
               {s?.state === "running" && (
                 <p className="mt-3 text-sm text-[#55556a]" aria-live="polite">
-                  بيسأل النموذجين…
+                  بيسأل العمودين…
                 </p>
               )}
               {s?.state === "failed" && (
