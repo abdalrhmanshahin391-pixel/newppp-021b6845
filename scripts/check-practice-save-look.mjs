@@ -31,7 +31,7 @@ setLanguageScope({active:'de',legacy:'de'});
 const back=lang==='ar'?['الصبح','القهوة','الشغل','الغدا','المسا']:['morning','coffee','work','lunch','evening'];
 const fronts=['der Morgen','der Kaffee','die Arbeit','das Mittagessen','der Abend'];
 const view={id:'look',action:'make_cards',status:'ready',questions:[],message:'',
-  cards:fronts.map((front,i)=>({front,back:back[i],note:''})),style:'terms',styles:['terms','sentences'],counts:{terms:5}};
+  cards:fronts.map((front,i)=>({front,back:back[i],note:''})),source:{title:'Mein Tag',quote:'Am Morgen trinke ich Kaffee.'},style:'terms',styles:['terms','sentences'],counts:{terms:5}};
 function Settings(){
   const {lang:site}=useLang();
   return <main className="edith-premium settings-content mx-auto max-w-4xl p-6" dir={site==='ar'?'rtl':'ltr'}>
