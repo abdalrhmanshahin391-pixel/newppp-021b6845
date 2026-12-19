@@ -18,6 +18,8 @@ import {
   wakeAudio,
   type Hearing,
 } from "./repeat-voice";
+import { LessonCardSave } from "@/components/rita-lessons/LessonCardSave";
+import { sentenceCards } from "@/lib/lesson-cards";
 import "./repeat.css";
 
 type Lang = "en" | "ar";
@@ -197,6 +199,7 @@ function End({
 }) {
   const t = (en: string, ar: string) => (lang === "ar" ? ar : en);
   const right = results.filter((r) => r.result === "right").length;
+  const cards = useMemo(() => sentenceCards(results.map((r) => r.sentence)), [results]);
   return (
     <section className="rp-end" aria-labelledby="rp-end-title">
       <span className="rp-end-badge" aria-hidden="true">
@@ -230,6 +233,11 @@ function End({
           {t("Back to games", "رجوع للألعاب")}
         </Link>
       </div>
+      <LessonCardSave
+        cards={cards}
+        title={t("Repeat", "كرر")}
+        heading={t("Keep these sentences", "احفظ هالجمل")}
+      />
     </section>
   );
 }

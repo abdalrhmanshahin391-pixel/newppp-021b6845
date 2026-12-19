@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { SAMPLE_SUBJECTS, type SampleSubject } from "@/lib/study-sample-data";
-import { ensureSampleFlashcards } from "@/lib/demo-seed";
+import type { SampleSubject } from "@/lib/study-sample-data";
+import { ensureSampleFlashcards, replaceOldSampleBoards, sampleBoard } from "@/lib/demo-seed";
 import { isSampleLanguage, useActiveLanguage } from "@/lib/language-scope";
 import { scopedKey } from "@/lib/learning-language";
 
@@ -20,15 +20,17 @@ export type Selection =
 function load(baseKey: string, language: string | null): SampleSubject[] {
   if (typeof window === "undefined") return [];
   const storageKey = scopedKey(baseKey, language);
-  // The cardiology sample belongs to the learner's first space only.
+  // The language sample belongs to the learner's first space only.
   const sample = baseKey === FLASHCARD_SUBJECTS_KEY && isSampleLanguage();
+  // An untouched copy of the old medical sample is swapped for the language sample first.
+  replaceOldSampleBoards();
   try {
     let raw = window.localStorage.getItem(storageKey);
     if (!raw && sample) {
       ensureSampleFlashcards();
       raw = window.localStorage.getItem(storageKey);
     }
-    if (!raw) return sample ? SAMPLE_SUBJECTS : [];
+    if (!raw) return sample ? sampleBoard() : [];
     const parsed = JSON.parse(raw);
     if (Array.isArray(parsed) && parsed.length > 0) {
       return (parsed as SampleSubject[]).map((s) => ({
@@ -38,12 +40,12 @@ function load(baseKey: string, language: string | null): SampleSubject[] {
     }
     if (sample) {
       ensureSampleFlashcards();
-      return SAMPLE_SUBJECTS;
+      return sampleBoard();
     }
   } catch {
     /* ignore */
   }
-  return sample ? SAMPLE_SUBJECTS : [];
+  return sample ? sampleBoard() : [];
 }
 
 function move<T>(list: T[], from: number, to: number): T[] {

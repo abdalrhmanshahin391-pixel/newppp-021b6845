@@ -67,7 +67,7 @@ export function AddSubjectDialog({
             value={name}
             onChange={(e) => setName(e.target.value)}
             onKeyDown={(e) => e.key === "Enter" && submit()}
-            placeholder="e.g. Cardiology"
+            placeholder="e.g. German A1"
             className={inputCls}
           />
         </div>
@@ -154,7 +154,7 @@ export function AddSubSubjectDialog({
               value={name}
               onChange={(e) => setName(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && submit()}
-              placeholder="e.g. Heart failure"
+              placeholder="e.g. Greetings"
               className={inputCls}
             />
           </div>

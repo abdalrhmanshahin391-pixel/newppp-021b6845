@@ -19,8 +19,6 @@ import {
   ChevronRight,
   Eraser,
   Highlighter,
-  Languages,
-  Loader2,
   Maximize2,
   MoveHorizontal,
   StickyNote,
@@ -54,16 +52,13 @@ import {
 import {
   KIND_LABEL,
   LANGUAGE_NAMES,
-  WHEEL_COLORS,
-  WHEEL_REASONS,
   actionItem,
   languageFromId,
   languageItems,
   type RadialItem,
 } from "@/components/rita-study/radial-items";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
-import { MAX_PHRASE_CHARS } from "@/lib/rita-phrase";
-import { availableActions, type PracticeAction, type StudyAction } from "@/lib/study/study-actions";
+import { type PracticeAction, type StudyAction } from "@/lib/study/study-actions";
 import {
   SETTLE_MS,
   aheadCount,
@@ -76,7 +71,6 @@ import {
   nextChapterStart,
   paceSample,
   pageQuote,
-  canMakeCards,
   pickTier,
   prefetchPlan,
   secondsPerPage,
@@ -128,7 +122,9 @@ import {
   type HighlightPlan,
 } from "@/lib/book-highlights";
 import { deviceHighlights, serverHighlights, type NewHighlight } from "@/lib/book-highlights-data";
-import { PAGE_TRANSLATION_COST, translationKey } from "@/lib/book-page-translation";
+import { translationKey } from "@/lib/book-page-translation";
+import { pageOpening } from "@/lib/book-helper-prompt";
+import { bookExplainPage } from "@/lib/book-page-explain.functions";
 import {
   bookTranslatePage,
   type PageTranslationResult,
@@ -139,6 +135,8 @@ import { HighlightNote } from "./HighlightNote";
 import { rangeOffsets } from "./highlight-layer";
 import { BookScrubber } from "./BookScrubber";
 import { BookPanel } from "./BookPanel";
+import { PageHelpPills } from "./PageHelpPills";
+import { BOOK_TOOLS, TRANSLATE_ITEM, bookActions, bookRingItems } from "./book-ring";
 import { BookRitaColumn, type BookAnswer } from "./BookRitaColumn";
 import { useTurnGestures } from "./useTurnGestures";
 import type { MyBookSource } from "@/components/books/mine/my-book-source";
@@ -307,31 +305,22 @@ function wordsQuery(bookId: string, page: number, source?: MyBookSource | null) 
   };
 }
 
-/**
- * The wheel on a book page: three slices. At the top "translate" (a faithful translation of the
- * selection; on a selection in Uzywa's own answers it is "explain" again), then meaning and
- * pronunciation, then flashcards. The other study options belong to the lessons.
- */
-const BOOK_RING: StudyAction[] = ["explain", "meaning", "make_cards"];
-const TRANSLATE_ITEM: RadialItem = {
-  id: "translate",
-  label: "ترجملي",
-  Icon: Languages,
-  color: WHEEL_COLORS.explain,
-};
 const BOOK_PRACTICE_NOTE = "من الجزء اللي حدّدته · بتضل هون طول ما الكتاب مفتوح";
-const BOOK_REASONS: Partial<Record<string, string>> = {
-  ...WHEEL_REASONS,
-  translate: "حدّد كلمة أو جملة أو فقرة من الصفحة",
-};
 
 /**
  * What the reader selected: on the page, or (with `reply`) in one of Uzywa's answers, whose whole
  * text then stands for the page's text in the request (as in the lessons).
  */
 type Picked = { page: number; quote: string; range: Range | null; reply?: string };
-/** An answer in Uzywa's column, with what is needed to ask again. */
-type Answer = BookAnswer & { action: BookTextAction; full: string; reply?: string };
+/**
+ * An answer in Uzywa's column, with what is needed to ask again («فهّمني الصفحة» is about a whole
+ * page, with no selection).
+ */
+type Answer = BookAnswer & {
+  action: BookTextAction | "explain_page";
+  full: string;
+  reply?: string;
+};
 
 /**
  * The lessons' "electronic" selection boxes: blue on the page, dark red in Uzywa's answers. They
@@ -773,22 +762,11 @@ export function BookReader({
 
   // The circle's lines are decoded the first time it opens, so a quick answer finds its line.
   useEffect(() => {
-    if (menuOpen) warmVoiceLines([...BOOK_RING, "translate"]);
+    if (menuOpen) warmVoiceLines([...BOOK_TOOLS, "translate"]);
   }, [menuOpen]);
 
   const kind = picked ? bookSelectionKind(picked.quote) : null;
-  const actions: StudyAction[] = kind
-    ? [
-        ...availableActions(kind).filter(
-          (action) =>
-            BOOK_RING.includes(action) &&
-            (action !== "meaning" ||
-              (/[A-Za-zÀ-ÿ]/.test(picked!.quote) && picked!.quote.length <= MAX_PHRASE_CHARS)),
-        ),
-        // A long paragraph still makes cards (its important words or its sentences).
-        ...(kind === "too_long" && canMakeCards(picked!.quote) ? (["make_cards"] as const) : []),
-      ]
-    : [];
+  const actions: StudyAction[] = picked ? bookActions(picked.quote) : [];
 
   // ---- highlights and notes («ظلّل» on the circle, «دفتري» in the panel) -------------------------
   // A library book's are on the reader's account, a private book's on this device.
@@ -1235,6 +1213,7 @@ export function BookReader({
 
   const highlightItem: RadialItem = {
     id: "highlight",
+    more: true,
     label: "ظلّل",
     Icon: Highlighter,
     color: HIGHLIGHT_RIMS.yellow,
@@ -1269,26 +1248,7 @@ export function BookReader({
       ? highlightRing
       : ringMode === "language"
         ? languageItems(explanation.value)
-        : [
-            ...BOOK_RING.map((action) => {
-              const item =
-                action === "explain" && !picked?.reply ? TRANSLATE_ITEM : actionItem(action);
-              return {
-                ...item,
-                disabled:
-                  item === TRANSLATE_ITEM
-                    ? !picked || !canTranslate(picked.quote)
-                    : !actions.includes(action) || (Boolean(making) && action === "make_cards"),
-                disabledReason:
-                  making && action === "make_cards"
-                    ? "استنّى لحد ما يخلص تجهيز التدريب الحالي"
-                    : kind === "too_long" && item !== TRANSLATE_ITEM && !actions.includes(action)
-                      ? "التحديد كبير على هاد. حدّد جملة أو فقرة قصيرة"
-                      : (BOOK_REASONS[item.id] ?? "حدّد كلمة أو جملة من الصفحة"),
-              };
-            }),
-            highlightItem,
-          ];
+        : [...bookRingItems({ picked, making: Boolean(making) }), highlightItem];
 
   const busy = answers.some((a) => a.state === "loading") || Boolean(making);
   const orbState: OrbState = busy ? "busy" : picked ? "armed" : "idle";
@@ -1497,6 +1457,58 @@ export function BookReader({
   // Pages with words, in a book that is not already right-to-left.
   const canTranslatePage = !rtlBook && Boolean(view?.hasText && words);
 
+  // ---- «فهّمني الصفحة»: the whole page explained simply (3 Emith requests, in Uzywa's column) ----
+  const explainFn = useEmithServerFn(bookExplainPage);
+  async function explainPage(onPage = page, replace?: string) {
+    // A page explained already is shown again, not paid for twice.
+    const done = answers.find(
+      (a) => a.action === "explain_page" && a.page === onPage && a.state !== "failed",
+    );
+    if (done && !replace) {
+      if (!wide) setTab("rita");
+      if (done.state === "done") say("شرح هالصفحة موجود بعمود يوزيوا.", undefined, 3000);
+      return;
+    }
+    const id = crypto.randomUUID();
+    const opening = onPage === page && words ? pageOpening(words.text) : "";
+    const entry: Answer = {
+      id,
+      action: "explain_page",
+      label: "فهّمني الصفحة",
+      quote: opening || `صفحة ${onPage}`,
+      page: onPage,
+      state: "loading",
+      text: "",
+      full: "",
+    };
+    setAnswers((list) =>
+      replace ? list.map((a) => (a.id === replace ? entry : a)) : [...list, entry].slice(-30),
+    );
+    if (!wide) setTab("rita");
+    const settle = (patch: Partial<BookAnswer>) =>
+      setAnswers((list) => list.map((a) => (a.id === id ? { ...a, ...patch } : a)));
+    try {
+      const result = await explainFn({
+        data: {
+          bookId: book.id,
+          page: onPage,
+          language: explanation.value,
+          ...(await ownPage(onPage)),
+        },
+      });
+      settle(
+        result.ok
+          ? { state: "done", text: result.text }
+          : { state: "failed", text: result.message },
+      );
+    } catch {
+      settle({ state: "failed", text: "ما زبطت هالمرة. جرّب مرة ثانية." });
+    }
+  }
+  const explainingHere = answers.some(
+    (a) => a.action === "explain_page" && a.page === page && a.state === "loading",
+  );
+
   const [hit, setHit] = useState<{ page: number; terms: string[] } | null>(null);
   const jumpTo = useCallback(
     (n: number, terms?: string[]) => {
@@ -1601,48 +1613,14 @@ export function BookReader({
           </div>
         </div>
         {canTranslatePage && (
-          <div className="bkr-trans" dir="rtl">
-            {arabicHere?.status === "ready" ? (
-              <div
-                className="bkr-trans-seg"
-                role="group"
-                aria-label="لغة الصفحة"
-                data-on={showArabic ? "ar" : "original"}
-              >
-                <span className="bkr-trans-thumb" aria-hidden="true" />
-                <button
-                  type="button"
-                  aria-pressed={!showArabic}
-                  onClick={() => setShowArabic(false)}
-                >
-                  الأصل
-                </button>
-                <button type="button" aria-pressed={showArabic} onClick={() => setShowArabic(true)}>
-                  العربية
-                </button>
-              </div>
-            ) : (
-              <button
-                type="button"
-                className="bkr-trans-go"
-                disabled={arabicHere?.status === "loading"}
-                onClick={() => void translatePage()}
-                title={`تترجم الصفحة كاملة للعربي، وتحسب ${PAGE_TRANSLATION_COST} طلبات من إيمث`}
-              >
-                <span className="bkr-trans-icon" aria-hidden="true">
-                  {arabicHere?.status === "loading" ? (
-                    <Loader2 size={14} className="animate-spin" />
-                  ) : (
-                    <Languages size={14} />
-                  )}
-                </span>
-                <span>{arabicHere?.status === "loading" ? "عم تترجم…" : "ترجم الصفحة"}</span>
-                {arabicHere?.status !== "loading" && (
-                  <small>{PAGE_TRANSLATION_COST.toLocaleString("ar-EG")} طلبات</small>
-                )}
-              </button>
-            )}
-          </div>
+          <PageHelpPills
+            translation={arabicHere?.status ?? null}
+            showArabic={showArabic}
+            onShowArabic={setShowArabic}
+            onTranslate={() => void translatePage()}
+            explaining={explainingHere}
+            onExplain={() => void explainPage()}
+          />
         )}
         {note && (
           <div className="bkr-note" role="status">
@@ -1814,7 +1792,9 @@ export function BookReader({
         hint={hint}
         onRetry={(answer) => {
           const found = answers.find((a) => a.id === answer.id);
-          if (found) void ask(found.action, found.full, found.page, found.id, found.reply);
+          if (!found) return;
+          if (found.action === "explain_page") void explainPage(found.page, found.id);
+          else void ask(found.action, found.full, found.page, found.id, found.reply);
         }}
       />
     </div>

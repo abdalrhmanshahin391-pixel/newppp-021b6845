@@ -44,6 +44,28 @@ section. We used its numbers and behaviour, not its code or video.
 - **Not taken from the reference:** its product screens and its logo.
 - **Check:** `scripts/check-intro-card.mjs`.
 
+## Home order and the real-look sections (Dec 2026)
+
+The owner asked for the home page to look like the real site, with the most important and newest
+things first. Order (`ProHome.tsx`, checked by `scripts/check-home-page.mjs`): UltraHero → the
+owner's two screen recordings (`FeatureVideos`) → lessons (`HomeLessons`) → library
+(`HomeLibrary`) → games (`HomeGames`) → Emith → the intro film (`IntroCard`) → Under the hood.
+
+- **Removed:** the feature rows (`FeatureExplorer`, drawn mockups of words, lessons and games), the
+  topic stickers (`TopicsStrip`) and the light library preview (`AppWindow`, `LibraryShelves`).
+  They did not look like the site. The sections below replace them; their old notes stay under
+  for history.
+- **Lessons:** drawn for the home page at the owner's wish («design it yourself»), not a
+  screenshot: copy beside a path card on the lessons page's soft blue, level steps A1–C1, unit 1
+  and its stops (words, grammar with audio, reading with clips, review) in Uzywa's blue.
+- **Library:** the black of /books (`.lb.lb-dark`), the cup of tea, the library's heading, three
+  shelves of covers that are really in the library (German stories by Uzywa, German medical books,
+  English classics), and two real screenshots (`public/home/services/book-sheet.webp`,
+  `book-reader.webp`) taken from the live site with no learner data in them.
+- **Games:** a real screenshot of a Wordcraft round (`public/home/services/wordcraft.webp`) and the
+  three game cards of /games (`.uz-play`, their own colours).
+- Screenshots are real captures of the site; replace them with new captures, never drawings.
+
 ## Home feature section (`FeatureExplorer`)
 
 Under the intro card. Its layout and motion follow the reference landing page's statement and
@@ -57,16 +79,15 @@ feature sections: we used their sizes and timings, not their code, words, icons 
     phase travels one screen width every 7s. It starts when the section's top is 55% down the
     screen and stops off screen or in a hidden tab.
   - **Drift:** the row slides 250px left while the section crosses the screen, tied to the scroll.
-- **Rows:** five features: talk, keep every word, study, lessons, games. Each has a 42px title
+- **Rows:** four features: keep every word, study, lessons, games. (The "Talk it through" row, a
+  drawn chat with a tappable German phrase, was removed in Dec 2026 at the owner's request: free
+  talk now has its own section with the owner's screen recording, see `FeatureVideos` below.) Each has a 42px title
   (28px on phones) that links to the page, a description and a square picture (corners 36px, 24px
   on phones). Desktop: copy in 4 of 12 columns, picture in 6, 120px between rows. Phones: centred,
   copy above the picture.
   - **Letters:** when a title's top is 85% down the screen, its description fades in letter by
     letter: 0.1s each, 0.005s apart.
 - **Pictures:**
-  - **Talk:** on black, the learner's line («كيف أحكي بدي ماي بالألماني؟»), the live cube speaking,
-    then Uzywa's reply. The German in it is a button: it opens its meaning and how to say it (it
-    opens by itself the first time).
   - **Keep every word:** the saved words fill in one by one, then fold into a fanned stack of
     flashcards. The button switches between the list and the cards.
   - **Study:** a real screenshot of the study page (`public/home/features/study.webp`, sample
@@ -2769,3 +2790,26 @@ feels full when it opens.
   code, words and look load only when it shows. While it shows, an empty block as tall as the card
   sits under the footer, so the footer's last links («Cookie settings» too) scroll clear of it. `scripts/check-emith-tips.mjs` checks it at
   360–1280 in Arabic and English, in Chromium and WebKit.
+
+## The owner's screen recordings on the home page (`FeatureVideos`)
+
+Right after the feature rows, two separate sections, each with one of the owner's own screen
+recordings of the real app (Dec 2026). The recordings are used as they are, not redrawn: the owner
+asked for their videos, not a recreation (a drawn film, `FeatureFilm`, was tried and removed).
+
+- **Free talk:** the learner asks for philosophy words "on the right" and Uzywa writes them on the
+  board. **Flashcards and practice:** the learner selects words on the board, taps Emith, and gets
+  flashcards and multiple-choice practice.
+- **Each section:** a small pill (mic or layers icon), a 42px heading (30px on phones), a short
+  text, three numbered steps and a black "Try free talk" link to `/rita-conversations`, beside the
+  recording in a soft grey frame (32px corners). The second section is mirrored and sits on a light
+  grey band so the two read apart. Under 1024px the copy sits above the recording; on phones the
+  recording takes the full width.
+- **Playback:** muted, looping, inline on iPhone, no controls and nothing to press (it should not
+  look like a player). It loads only as it nears the screen and pauses off screen. If a phone
+  refuses autoplay (Low Power Mode), the first frame stays as a picture.
+- **Files:** `public/home/videos/`, made from the originals with no sound, 30 fps: 960px wide for
+  phones and 1600px for larger screens, each as MP4 (H.264) and WebM (VP9), plus a poster frame.
+  To swap a recording, replace these files from the new original with the same names and sizes.
+- **Words:** in the UI language (Arabic or English).
+- **Check:** `scripts/check-feature-videos.mjs` (Chromium and WebKit in CI).

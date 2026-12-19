@@ -219,7 +219,7 @@ export function DecksTab({
             className="sp-input"
             value={folderName}
             onChange={(event) => setFolderName(event.target.value)}
-            placeholder="Week 1 · Heart sounds"
+            placeholder="Week 1 · Greetings"
             maxLength={60}
             autoFocus
             dir="auto"

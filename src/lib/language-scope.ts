@@ -97,7 +97,7 @@ export function langKey(base: string): string {
 }
 
 /**
- * Whether sample content may be added to the active language. The cardiology sample is for the
+ * Whether sample content may be added to the active language. The language sample is for the
  * learner's first space only; a language they add later starts empty.
  */
 export function isSampleLanguage(): boolean {
