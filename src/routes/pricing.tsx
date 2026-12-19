@@ -4,7 +4,12 @@ import { EmithTopUpCard } from "@/components/pricing/EmithTopUpCard";
 import { StudyTermPlans } from "@/components/pricing/StudyTermPlans";
 import { listEmithPacks } from "@/lib/emith-packs.functions";
 import { listCallTimePacks, myCallTimeTopUp } from "@/lib/call-time-packs.functions";
-import { mainCallTimePack, timeTopUpHref, type CallTimePack } from "@/lib/call-time-packs";
+import {
+  mainCallTimePack,
+  planHasCallTime,
+  timeTopUpHref,
+  type CallTimePack,
+} from "@/lib/call-time-packs";
 import { isPaidPlan, mainPack, packPrice, topUpHref, type EmithPack } from "@/lib/emith-packs";
 import { REFUND_DAYS } from "@/lib/legal-content";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
@@ -140,8 +145,13 @@ const INCLUDED = [
 /** The comparison table: every value comes from the plan in the admin. */
 const COMPARE: {
   title: string;
-  /** `topUp`: shown only while an Emith top-up is on sale. */
-  rows: { label: string; value: (p: FullPlan) => string | true; topUp?: boolean }[];
+  /** `topUp`: shown only while an Emith top-up is on sale; `time`: while extra call time is. */
+  rows: {
+    label: string;
+    value: (p: FullPlan) => string | true;
+    topUp?: boolean;
+    time?: boolean;
+  }[];
 }[] = [
   {
     title: "Calls with Uzywa",
@@ -154,6 +164,11 @@ const COMPARE: {
       { label: "Free conversation", value: (p) => (talks(p) ? true : "—") },
       { label: "Path lessons by voice", value: (p) => (talks(p) ? true : "—") },
       { label: "Book study with Uzywa by voice", value: (p) => (talks(p) ? true : "—") },
+      {
+        label: "Add extra hours when you run out",
+        value: (p) => (planHasCallTime(p) ? true : "—"),
+        time: true,
+      },
     ],
   },
   {
@@ -578,7 +593,7 @@ function PricingPage() {
   // The table's rows; the top-up row only while a top-up is on sale.
   const compare = COMPARE.map((group) => ({
     ...group,
-    rows: group.rows.filter((row) => !row.topUp || topUp),
+    rows: group.rows.filter((row) => (!row.topUp || topUp) && (!row.time || timePack)),
   }));
   const tableColumns = {
     gridTemplateColumns: `minmax(0, 1.3fr) repeat(${Math.max(compared.length, 1)}, minmax(0, 1fr))`,

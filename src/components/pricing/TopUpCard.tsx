@@ -180,8 +180,9 @@ export function TopUpCard({
           </div>
         </div>
         <p className="et-scale" aria-hidden="true">
-          <span>{scale[0]}</span>
-          <span>{scale[1]}</span>
+          {/* A figure and its unit ("1 h") keep their order on right-to-left pages. */}
+          <span dir="ltr">{scale[0]}</span>
+          <span dir="ltr">{scale[1]}</span>
         </p>
         <div className="et-foot">
           <p className="et-price">
