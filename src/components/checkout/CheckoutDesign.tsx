@@ -17,7 +17,6 @@ import { ArrowLeft, ChevronDown, Loader2, Minus, Plus, X } from "lucide-react";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import { useDotField } from "@/components/page-hero/useDotField";
 import { useAuth } from "@/hooks/useAuth";
-import { EMITH_BOARD_REQUESTS } from "@/lib/groq-requests";
 import { listEmithPacks, myEmithTopUp } from "@/lib/emith-packs.functions";
 import { clampSteps, maxSteps, stepsTotal } from "@/lib/emith-packs";
 import { listPlans } from "@/lib/plans.functions";
@@ -611,8 +610,8 @@ export function CheckoutDesign({
                         <span>Emith requests</span>
                       </div>
                       <div>
-                        <b>{Math.floor(order!.requests / EMITH_BOARD_REQUESTS)}</b>
-                        <span>boards in calls</span>
+                        <b>{"< 1"}</b>
+                        <span>request for most answers</span>
                       </div>
                     </div>
                     <p className="co-muted co-keep">

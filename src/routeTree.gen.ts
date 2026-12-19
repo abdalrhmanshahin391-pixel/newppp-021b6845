@@ -58,6 +58,7 @@ import { Route as AdminRitaVoiceRouteImport } from './routes/admin.rita-voice'
 import { Route as AdminRitaxAnnouncementsRouteImport } from './routes/admin.ritax-announcements'
 import { Route as AdminStudySampleRouteImport } from './routes/admin.study-sample'
 import { Route as AdminEmithModelsRouteImport } from './routes/admin.emith-models'
+import { Route as AdminEmithUsageRouteImport } from './routes/admin.emith-usage'
 import { Route as AdminSupportRouteImport } from './routes/admin.support'
 import { Route as AdminToolkitRouteImport } from './routes/admin.toolkit'
 import { Route as AdminUsersRouteImport } from './routes/admin.users'
@@ -360,6 +361,11 @@ const AdminStudySampleRoute = AdminStudySampleRouteImport.update({
 const AdminEmithModelsRoute = AdminEmithModelsRouteImport.update({
   id: '/admin/emith-models',
   path: '/admin/emith-models',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminEmithUsageRoute = AdminEmithUsageRouteImport.update({
+  id: '/admin/emith-usage',
+  path: '/admin/emith-usage',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminSupportRoute = AdminSupportRouteImport.update({
@@ -695,6 +701,7 @@ export interface FileRoutesByFullPath {
   '/admin/ritax-announcements': typeof AdminRitaxAnnouncementsRoute
   '/admin/study-sample': typeof AdminStudySampleRoute
   '/admin/emith-models': typeof AdminEmithModelsRoute
+  '/admin/emith-usage': typeof AdminEmithUsageRoute
   '/admin/support': typeof AdminSupportRoute
   '/admin/toolkit': typeof AdminToolkitRoute
   '/admin/users': typeof AdminUsersRoute
@@ -801,6 +808,7 @@ export interface FileRoutesByTo {
   '/admin/ritax-announcements': typeof AdminRitaxAnnouncementsRoute
   '/admin/study-sample': typeof AdminStudySampleRoute
   '/admin/emith-models': typeof AdminEmithModelsRoute
+  '/admin/emith-usage': typeof AdminEmithUsageRoute
   '/admin/support': typeof AdminSupportRoute
   '/admin/toolkit': typeof AdminToolkitRoute
   '/admin/users': typeof AdminUsersRoute
@@ -909,6 +917,7 @@ export interface FileRoutesById {
   '/admin/ritax-announcements': typeof AdminRitaxAnnouncementsRoute
   '/admin/study-sample': typeof AdminStudySampleRoute
   '/admin/emith-models': typeof AdminEmithModelsRoute
+  '/admin/emith-usage': typeof AdminEmithUsageRoute
   '/admin/support': typeof AdminSupportRoute
   '/admin/toolkit': typeof AdminToolkitRoute
   '/admin/users': typeof AdminUsersRoute
@@ -1018,6 +1027,7 @@ export interface FileRouteTypes {
     | '/admin/ritax-announcements'
     | '/admin/study-sample'
     | '/admin/emith-models'
+    | '/admin/emith-usage'
     | '/admin/support'
     | '/admin/toolkit'
     | '/admin/users'
@@ -1124,6 +1134,7 @@ export interface FileRouteTypes {
     | '/admin/ritax-announcements'
     | '/admin/study-sample'
     | '/admin/emith-models'
+    | '/admin/emith-usage'
     | '/admin/support'
     | '/admin/toolkit'
     | '/admin/users'
@@ -1231,6 +1242,7 @@ export interface FileRouteTypes {
     | '/admin/ritax-announcements'
     | '/admin/study-sample'
     | '/admin/emith-models'
+    | '/admin/emith-usage'
     | '/admin/support'
     | '/admin/toolkit'
     | '/admin/users'
@@ -1339,6 +1351,7 @@ export interface RootRouteChildren {
   AdminRitaxAnnouncementsRoute: typeof AdminRitaxAnnouncementsRoute
   AdminStudySampleRoute: typeof AdminStudySampleRoute
   AdminEmithModelsRoute: typeof AdminEmithModelsRoute
+  AdminEmithUsageRoute: typeof AdminEmithUsageRoute
   AdminSupportRoute: typeof AdminSupportRoute
   AdminToolkitRoute: typeof AdminToolkitRoute
   AdminUsersRoute: typeof AdminUsersRoute
@@ -1734,6 +1747,13 @@ declare module '@tanstack/react-router' {
       path: '/admin/emith-models'
       fullPath: '/admin/emith-models'
       preLoaderRoute: typeof AdminEmithModelsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/emith-usage': {
+      id: '/admin/emith-usage'
+      path: '/admin/emith-usage'
+      fullPath: '/admin/emith-usage'
+      preLoaderRoute: typeof AdminEmithUsageRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/support': {
@@ -2203,6 +2223,7 @@ const rootRouteChildren: RootRouteChildren = {
   AdminRitaxAnnouncementsRoute: AdminRitaxAnnouncementsRoute,
   AdminStudySampleRoute: AdminStudySampleRoute,
   AdminEmithModelsRoute: AdminEmithModelsRoute,
+  AdminEmithUsageRoute: AdminEmithUsageRoute,
   AdminSupportRoute: AdminSupportRoute,
   AdminToolkitRoute: AdminToolkitRoute,
   AdminUsersRoute: AdminUsersRoute,

@@ -6,6 +6,7 @@
 import { ASSISTANT_IDENTITY_PROMPT } from "@/lib/brand";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
+import type { EmithMeter, EmithTool } from "@/lib/emith-meter.server";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { ACTION_INFO, availableActions, type StudyAction } from "@/lib/study/study-actions";
 import { limitMessage } from "@/lib/study/study-limits";
@@ -71,14 +72,20 @@ type BookData = z.infer<typeof BookInput>;
 
 type Failure = { ok: false; code: string; message: string; retryAfter?: number };
 
-/** This month's Groq requests are used up: the practice window says so, with no retry. */
-async function groqUsedUp(context: { supabase: any; userId?: string }): Promise<Failure | null> {
-  const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
-  const taken = await takeGroqRequestFor(context);
-  if (taken.ok) return null;
-  return taken.reason === "used"
-    ? { ok: false, code: "emith_requests_used", message: taken.message }
-    : { ok: false, code: "failed", message: taken.message };
+/**
+ * Emith requests for one answer, by its real tokens (emith-meter.server.ts); or why not: used up
+ * (the practice window says so, with no retry), too many at once, or the counter unreachable.
+ */
+async function emithMeter(
+  context: { supabase: any; userId?: string },
+  tool: EmithTool,
+): Promise<EmithMeter | Failure> {
+  const { startEmithMeter } = await import("@/lib/emith-meter.server");
+  const meter = await startEmithMeter(context, tool);
+  if (meter.ok) return meter;
+  return meter.reason === "used"
+    ? { ok: false, code: "emith_requests_used", message: meter.message }
+    : { ok: false, code: "failed", message: meter.message };
 }
 export type BookTextResult = { ok: true; quote: string; text: string } | Failure;
 export type BookCardsResult = { ok: true; cards: StudyCard[] } | Failure;
@@ -274,61 +281,63 @@ export const bookStudyText = createServerFn({ method: "POST" })
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
     if (!key) return { ok: false, code: "failed", message: "يوزيوا مش متاحة هلأ. جرّب كمان شوي." };
-    const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
-    const taken = await takeGroqRequestFor(context);
-    if (!taken.ok) return { ok: false, code: "failed", message: taken.message };
+    const { startEmithMeter } = await import("@/lib/emith-meter.server");
+    const meter = await startEmithMeter(context, "book_text");
+    if (!meter.ok) return { ok: false, code: "failed", message: meter.message };
     const helper: BookHelper | null =
       data.action === "gist" || data.action === "each_word" ? data.action : null;
-    try {
-      const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-        method: "POST",
-        headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-        body: JSON.stringify(
-          helper
-            ? bookHelperRequest({
-                action: helper,
-                language: data.language,
-                quote: outcome.quote,
-                context: outcome.context,
-                // A long paragraph («فهّمني» takes one) is answered as several sentences.
-                kind: outcome.kind === "too_long" ? "multi_block" : outcome.kind,
-              })
-            : {
-                model: "openai/gpt-oss-120b",
-                temperature: data.action === "translate" ? 0.2 : 0.3,
-                max_completion_tokens: data.action === "translate" ? 2400 : 900,
-                messages: [
-                  {
-                    role: "system",
-                    content: bookSystemPrompt(data.action, data.language, outcome.quote),
-                  },
-                  {
-                    role: "user",
-                    content: `Selected text: «${outcome.quote}»\nPAGE TEXT:\n${outcome.context}`,
-                  },
-                ],
-              },
-        ),
-        signal: AbortSignal.timeout(data.action === "translate" ? 30_000 : 15_000),
-      });
-      if (response.status === 429)
-        return { ok: false, code: "failed", message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
-      if (!response.ok)
+    return meter.run(async (fetch): Promise<BookTextResult> => {
+      try {
+        const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+          method: "POST",
+          headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+          body: JSON.stringify(
+            helper
+              ? bookHelperRequest({
+                  action: helper,
+                  language: data.language,
+                  quote: outcome.quote,
+                  context: outcome.context,
+                  // A long paragraph («فهّمني» takes one) is answered as several sentences.
+                  kind: outcome.kind === "too_long" ? "multi_block" : outcome.kind,
+                })
+              : {
+                  model: "openai/gpt-oss-120b",
+                  temperature: data.action === "translate" ? 0.2 : 0.3,
+                  max_completion_tokens: data.action === "translate" ? 2400 : 900,
+                  messages: [
+                    {
+                      role: "system",
+                      content: bookSystemPrompt(data.action, data.language, outcome.quote),
+                    },
+                    {
+                      role: "user",
+                      content: `Selected text: «${outcome.quote}»\nPAGE TEXT:\n${outcome.context}`,
+                    },
+                  ],
+                },
+          ),
+          signal: AbortSignal.timeout(data.action === "translate" ? 30_000 : 15_000),
+        });
+        if (response.status === 429)
+          return { ok: false, code: "failed", message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
+        if (!response.ok)
+          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+        const json = await response.json();
+        const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
+        if (!text)
+          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+        return {
+          ok: true,
+          quote: outcome.quote,
+          text: helper
+            ? tidyHelperAnswer(helper, text, data.language === "en").slice(0, 4000)
+            : text.slice(0, 8000),
+        };
+      } catch {
         return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-      const json = await response.json();
-      const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
-      if (!text)
-        return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-      return {
-        ok: true,
-        quote: outcome.quote,
-        text: helper
-          ? tidyHelperAnswer(helper, text, data.language === "en").slice(0, 4000)
-          : text.slice(0, 8000),
-      };
-    } catch {
-      return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
-    }
+      }
+    });
   });
 
 /**
@@ -353,10 +362,12 @@ async function askModel(
   system: string,
   user: string,
   maxTokens: number,
-  budgetMs?: number,
+  budgetMs: number | undefined,
+  meter: { fetch: typeof fetch; wasted: () => void },
 ) {
   return askPracticeModel({
-    fetch: (input, init) => fetch(input, init),
+    fetch: meter.fetch,
+    onWasted: meter.wasted,
     key,
     system,
     user,
@@ -376,21 +387,24 @@ export const bookMakeCards = createServerFn({ method: "POST" })
     if (!key) return NO_KEY;
     const outcome = await resolveBookRequest(context, data, "make_cards");
     if ("result" in outcome) return outcome.result;
-    const usedUp = await groqUsedUp(context);
-    if (usedUp) return usedUp;
-    const made = await makeCards({
-      ask: (system, user, budgetMs) => askModel(key, system, user, 3500, budgetMs),
-      quote: outcome.quote,
-      context: outcome.context,
-      // Cards come from the selection only.
-      checkText: outcome.quote,
-      style: data.style,
-      learner: data.learner,
+    const meter = await emithMeter(context, "book_cards");
+    if (!meter.ok) return meter;
+    return meter.run(async (fetch) => {
+      const ask = { fetch, wasted: meter.discardLast };
+      const made = await makeCards({
+        ask: (system, user, budgetMs) => askModel(key, system, user, 3500, budgetMs, ask),
+        quote: outcome.quote,
+        context: outcome.context,
+        // Cards come from the selection only.
+        checkText: outcome.quote,
+        style: data.style,
+        learner: data.learner,
+      });
+      if (!made.ok)
+        return { ok: false, code: made.reason, message: PRACTICE_FAILURE_TEXT[made.reason] };
+      if (!made.cards.length) return { ok: false, code: "no_cards", message: NO_CARDS_TEXT };
+      return { ok: true, cards: made.cards };
     });
-    if (!made.ok)
-      return { ok: false, code: made.reason, message: PRACTICE_FAILURE_TEXT[made.reason] };
-    if (!made.cards.length) return { ok: false, code: "no_cards", message: NO_CARDS_TEXT };
-    return { ok: true, cards: made.cards };
   });
 
 /** Questions with four options and one right answer, about the selection. */
@@ -404,18 +418,23 @@ export const bookMakeMcq = createServerFn({ method: "POST" })
     if (!key) return NO_KEY;
     const outcome = await resolveBookRequest(context, data, "make_mcq");
     if ("result" in outcome) return outcome.result;
-    const usedUp = await groqUsedUp(context);
-    if (usedUp) return usedUp;
-    const count = mcqCount(outcome.quote);
-    const asked = await askModel(
-      key,
-      mcqSystemPrompt(count, data.learner),
-      practiceUserMessage(outcome.quote, outcome.context),
-      4000,
-    );
-    if (!asked.ok)
-      return { ok: false, code: asked.reason, message: PRACTICE_FAILURE_TEXT[asked.reason] };
-    const questions = cleanMcqs(asked.reply, count);
-    if (!questions.length) return { ok: false, code: "no_questions", message: NO_MCQ_TEXT };
-    return { ok: true, questions };
+    const meter = await emithMeter(context, "book_mcq");
+    if (!meter.ok) return meter;
+    return meter.run(async (fetch) => {
+      const ask = { fetch, wasted: meter.discardLast };
+      const count = mcqCount(outcome.quote);
+      const asked = await askModel(
+        key,
+        mcqSystemPrompt(count, data.learner),
+        practiceUserMessage(outcome.quote, outcome.context),
+        4000,
+        undefined,
+        ask,
+      );
+      if (!asked.ok)
+        return { ok: false, code: asked.reason, message: PRACTICE_FAILURE_TEXT[asked.reason] };
+      const questions = cleanMcqs(asked.reply, count);
+      if (!questions.length) return { ok: false, code: "no_questions", message: NO_MCQ_TEXT };
+      return { ok: true, questions };
+    });
   });

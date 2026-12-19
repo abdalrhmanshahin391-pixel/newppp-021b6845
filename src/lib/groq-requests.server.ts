@@ -34,7 +34,7 @@ type RpcClient = {
 };
 
 /** Whether the learner is an admin, read with their own client (no server-only imports here). */
-async function isAdminLearner(supabase: RpcClient, userId: string): Promise<boolean> {
+export async function isAdminLearner(supabase: RpcClient, userId: string): Promise<boolean> {
   try {
     if (!supabase.from) return false;
     const { data } = await supabase

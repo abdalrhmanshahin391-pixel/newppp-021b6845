@@ -1,5 +1,5 @@
-import {type VoiceTimeSnapshot} from "@/lib/free-talk-time";
-import {VoiceTimeOver} from "@/components/rita/VoiceTimeOver";
+import { type VoiceTimeSnapshot } from "@/lib/free-talk-time";
+import { VoiceTimeOver } from "@/components/rita/VoiceTimeOver";
 import { useServerFn } from "@tanstack/react-start";
 import { myFreeTalkBudget } from "@/lib/free-talk.functions";
 import { Link, useNavigate } from "@tanstack/react-router";
@@ -166,14 +166,26 @@ function YouBubble({
       tabIndex={0}
       aria-label={
         mark === "ok"
-          ? lt("جملتك صح. اكبس لتشوف طرق ثانية تحكيها", "Your sentence is right. Tap to see other ways to say it")
+          ? lt(
+              "جملتك صح. اكبس لتشوف طرق ثانية تحكيها",
+              "Your sentence is right. Tap to see other ways to say it",
+            )
           : mark === "fix"
-            ? lt("جملتك فيها غلطة. اكبس لتشوف الصح", "Your sentence has a mistake. Tap to see the right one")
+            ? lt(
+                "جملتك فيها غلطة. اكبس لتشوف الصح",
+                "Your sentence has a mistake. Tap to see the right one",
+              )
             : mark === "say"
-              ? lt("اكبس لتشوف كيف بتنقال جملتك باللغة اللي بتتعلمها", "Tap to see how to say it in the language you're learning")
+              ? lt(
+                  "اكبس لتشوف كيف بتنقال جملتك باللغة اللي بتتعلمها",
+                  "Tap to see how to say it in the language you're learning",
+                )
               : mark === "check"
                 ? lt("اكبس لتتأكد من جملتك", "Tap to check your sentence")
-                : lt("اكبس لتشوف طرق ثانية تحكي جملتك", "Tap to see other ways to say your sentence")
+                : lt(
+                    "اكبس لتشوف طرق ثانية تحكي جملتك",
+                    "Tap to see other ways to say your sentence",
+                  )
       }
       onClick={(event) => {
         if (document.getSelection()?.toString()) return; // a selection, not a tap
@@ -469,7 +481,10 @@ export function RitaRealtimeV3({
   const botAudioPlaying = useRef(false);
   const [soundBlocked, setSoundBlocked] = useState(false);
   const [active, setActive] = useState(false);
-  const [voiceDeadline, setVoiceDeadline] = useState<{ snapshot: VoiceTimeSnapshot; receivedAt: number } | null>(null);
+  const [voiceDeadline, setVoiceDeadline] = useState<{
+    snapshot: VoiceTimeSnapshot;
+    receivedAt: number;
+  } | null>(null);
   // When this call's time runs out (performance.now() clock); 0 when unknown. The voice server cuts
   // the call at that moment, so a disconnect near it is the time running out, not a failure.
   const voiceDeadlineAt = useRef(0);
@@ -479,7 +494,9 @@ export function RitaRealtimeV3({
   // of the learner's time (not just the one-hour limit of a single call).
   const voiceTimeEnds = useRef(false);
   const readVoiceTime = useServerFn(myFreeTalkBudget);
-  const markVoiceDeadline = (snapshot: VoiceTimeSnapshot & { availableSeconds?: number | null }) => {
+  const markVoiceDeadline = (
+    snapshot: VoiceTimeSnapshot & { availableSeconds?: number | null },
+  ) => {
     if (!snapshot.activeDeadline) return;
     voiceDeadlineAt.current =
       performance.now() + Date.parse(snapshot.activeDeadline) - Date.parse(snapshot.serverNow);
@@ -699,20 +716,23 @@ export function RitaRealtimeV3({
   // The reply's [[OK]] / [[FIX]] mark, read once from the start of the model's text: it goes under
   // the learner's sentence it answers and is saved with that sentence. A right one gets the check
   // with its little pop and the soft ding; a reply without a mark leaves «?» on the line.
-  const readReplyMark = useCallback((reported?: GrammarMark) => {
-    if (markRead.current) return;
-    const text = replyAccumulator.current.generatedText;
-    const mark = reported ?? readGrammarMark(text).mark;
-    const id = markTarget.current;
-    if (!mark || !id || lessonId || studyLessonId) return;
-    markRead.current = true;
-    setMarkWaiting((was) => (was === id ? null : was));
-    saveMark(id, mark);
-    if (mark === "ok" && !sample) {
-      setFreshChecks((was) => new Set(was).add(id));
-      playMarkSound();
-    }
-  }, [lessonId, sample, saveMark, studyLessonId]);
+  const readReplyMark = useCallback(
+    (reported?: GrammarMark) => {
+      if (markRead.current) return;
+      const text = replyAccumulator.current.generatedText;
+      const mark = reported ?? readGrammarMark(text).mark;
+      const id = markTarget.current;
+      if (!mark || !id || lessonId || studyLessonId) return;
+      markRead.current = true;
+      setMarkWaiting((was) => (was === id ? null : was));
+      saveMark(id, mark);
+      if (mark === "ok" && !sample) {
+        setFreshChecks((was) => new Set(was).add(id));
+        playMarkSound();
+      }
+    },
+    [lessonId, sample, saveMark, studyLessonId],
+  );
 
   // The grammar board: a reply that reaches its [[SHEET]] line is writing one; when the model's text
   // ends it is done and shown (on a phone its sheet is already open). A reply that never says it
@@ -1044,7 +1064,6 @@ export function RitaRealtimeV3({
     [sendMetric],
   );
 
-
   const cancelFiller = useCallback(() => {
     if (fillerTimer.current) clearTimeout(fillerTimer.current);
     fillerTimer.current = null;
@@ -1188,7 +1207,12 @@ export function RitaRealtimeV3({
       activeConversationId.current = String(data.id);
       // The place chosen before the start now belongs to this conversation.
       if (cardPlaceRef.current && typeof window !== "undefined")
-        writePlace(window.localStorage, user.id, activeConversationId.current, cardPlaceRef.current);
+        writePlace(
+          window.localStorage,
+          user.id,
+          activeConversationId.current,
+          cardPlaceRef.current,
+        );
       return activeConversationId.current;
     })();
     conversationCreating.current = creating;
@@ -1325,18 +1349,23 @@ export function RitaRealtimeV3({
 
   useEffect(() => {
     if (!active || !voiceDeadline?.snapshot.activeDeadline) return;
-    const remaining = Date.parse(voiceDeadline.snapshot.activeDeadline) - Date.parse(voiceDeadline.snapshot.serverNow) - (performance.now() - voiceDeadline.receivedAt);
-    const timer = window.setTimeout(() => {
-      if (sessionId.current !== voiceDeadline.snapshot.activeSessionId) return;
-      void endLesson(true).finally(() =>
-        deadlineReached(languageRef.current !== "en" || Boolean(studyLessonId)),
-      );
-    }, Math.max(0, remaining));
+    const remaining =
+      Date.parse(voiceDeadline.snapshot.activeDeadline) -
+      Date.parse(voiceDeadline.snapshot.serverNow) -
+      (performance.now() - voiceDeadline.receivedAt);
+    const timer = window.setTimeout(
+      () => {
+        if (sessionId.current !== voiceDeadline.snapshot.activeSessionId) return;
+        void endLesson(true).finally(() =>
+          deadlineReached(languageRef.current !== "en" || Boolean(studyLessonId)),
+        );
+      },
+      Math.max(0, remaining),
+    );
     return () => window.clearTimeout(timer);
   }, [active, voiceDeadline, endLesson]);
 
   useEffect(() => () => void endLesson(), [endLesson]);
-
 
   useEffect(() => {
     // The voice client bundles are large; fetch them while the page is idle so Start is not delayed.
@@ -1451,7 +1480,8 @@ export function RitaRealtimeV3({
         voiceDeadlineAt.current > 0 && performance.now() >= voiceDeadlineAt.current - 5000;
       const message = voiceErrorMessage(
         cause,
-        (Boolean(studyLessonId) || languageRef.current !== "en") && currentLearnerLanguage() !== "en",
+        (Boolean(studyLessonId) || languageRef.current !== "en") &&
+          currentLearnerLanguage() !== "en",
       );
       void metric("voice_connection_failed", undefined, {
         stage,
@@ -1466,7 +1496,9 @@ export function RitaRealtimeV3({
       // The reconnect button shows at once instead of a spinner while the old call closes.
       setStarting(false);
       if (exhausted || atDeadline) {
-        const arabic = (Boolean(studyLessonId) || languageRef.current !== "en") && currentLearnerLanguage() !== "en";
+        const arabic =
+          (Boolean(studyLessonId) || languageRef.current !== "en") &&
+          currentLearnerLanguage() !== "en";
         setConnectionPhase("ended");
         setError("");
         if (exhausted) {
@@ -1695,10 +1727,10 @@ export function RitaRealtimeV3({
                 providerSessionId?: string | null;
               };
               sessionId.current = String(started.sessionId ?? "");
-              if((started as {freeTalk?:VoiceTimeSnapshot}).freeTalk) {
-                const snapshot = (started as {freeTalk:VoiceTimeSnapshot}).freeTalk;
+              if ((started as { freeTalk?: VoiceTimeSnapshot }).freeTalk) {
+                const snapshot = (started as { freeTalk: VoiceTimeSnapshot }).freeTalk;
                 markVoiceDeadline(snapshot);
-                setVoiceDeadline({snapshot,receivedAt:performance.now()});
+                setVoiceDeadline({ snapshot, receivedAt: performance.now() });
               }
               providerSessionId.current = String(started.providerSessionId ?? "");
               if (sessionId.current) flushPendingMetrics(sessionId.current);
@@ -2163,10 +2195,10 @@ export function RitaRealtimeV3({
       if (!sessionId.current && typeof startResult?.sessionId === "string") {
         sessionId.current = startResult.sessionId;
         providerSessionId.current = String(startResult.providerSessionId ?? "");
-        const snapshot = (startResult as {freeTalk?:VoiceTimeSnapshot}).freeTalk;
+        const snapshot = (startResult as { freeTalk?: VoiceTimeSnapshot }).freeTalk;
         if (snapshot) {
           markVoiceDeadline(snapshot);
-          setVoiceDeadline({snapshot,receivedAt:performance.now()});
+          setVoiceDeadline({ snapshot, receivedAt: performance.now() });
         }
         flushPendingMetrics(sessionId.current);
       }
@@ -2352,7 +2384,9 @@ export function RitaRealtimeV3({
   const learningCode = getActiveLanguage();
 
   if (study || freeTalk) {
-    const turns = (freeTalk ? messages : groupTurns(messages)).filter((message) => message.id !== "welcome");
+    const turns = (freeTalk ? messages : groupTurns(messages)).filter(
+      (message) => message.id !== "welcome",
+    );
     // The free conversation opens only when Uzywa can hear (the worker's bot-ready comes once the
     // learner's audio reaches it): until then the start screen stays, its circle turning.
     const callOpen = active && readyForSpeech;
@@ -2428,7 +2462,9 @@ export function RitaRealtimeV3({
         disabled={!readyForSpeech}
         className="uz-rc-icon"
         aria-pressed={muted}
-        aria-label={muted ? lt("شغّل المايك", "Turn the mic on") : lt("سكّر المايك", "Turn the mic off")}
+        aria-label={
+          muted ? lt("شغّل المايك", "Turn the mic on") : lt("سكّر المايك", "Turn the mic off")
+        }
         title={muted ? lt("شغّل المايك", "Turn the mic on") : lt("سكّر المايك", "Turn the mic off")}
       >
         {muted ? (
@@ -2496,7 +2532,10 @@ export function RitaRealtimeV3({
                     {lt("يوزيوا بتستنّاك تحكي.", "Uzywa is waiting for you to speak.")}
                   </p>
                   <p className="ft-empty-text">
-                    {lt("احكي أول جملة بصوتك، أو اكتبها تحت.", "Say your first sentence, or type it below.")}
+                    {lt(
+                      "احكي أول جملة بصوتك، أو اكتبها تحت.",
+                      "Say your first sentence, or type it below.",
+                    )}
                   </p>
                 </div>
               )}
@@ -2671,31 +2710,30 @@ export function RitaRealtimeV3({
               >
                 <span className="uz-rc-spinner" aria-hidden="true" />
               </div>
+            ) : // Before the call there is no message field: the call starts by holding the circle.
+            // A free conversation has no hold: its call starts in the call window (CallWindow),
+            // which opens with the page. Closed without a call, one tap opens it again.
+            freeTalk ? (
+              <button
+                type="button"
+                className="ft-call-again"
+                disabled={historyLoading}
+                onClick={() => {
+                  sawCall.current = false;
+                  setCallWindow(true);
+                  if (!cardPlace) {
+                    autoStarted.current = false;
+                    return;
+                  }
+                  // The tap starts the call itself, so the sound is let through.
+                  autoStarted.current = true;
+                  void startLesson();
+                }}
+              >
+                <Phone size={17} aria-hidden="true" />
+                {lt("اتصل بيوزيوا", "Call Uzywa")}
+              </button>
             ) : (
-              // Before the call there is no message field: the call starts by holding the circle.
-              // A free conversation has no hold: its call starts in the call window (CallWindow),
-              // which opens with the page. Closed without a call, one tap opens it again.
-              freeTalk ? (
-                <button
-                  type="button"
-                  className="ft-call-again"
-                  disabled={historyLoading}
-                  onClick={() => {
-                    sawCall.current = false;
-                    setCallWindow(true);
-                    if (!cardPlace) {
-                      autoStarted.current = false;
-                      return;
-                    }
-                    // The tap starts the call itself, so the sound is let through.
-                    autoStarted.current = true;
-                    void startLesson();
-                  }}
-                >
-                  <Phone size={17} aria-hidden="true" />
-                  {lt("اتصل بيوزيوا", "Call Uzywa")}
-                </button>
-              ) : (
               <HoldToStart
                 onStart={() => void startLesson()}
                 // Halfway through the hold the learner means it: the conversation row (a database
@@ -2712,7 +2750,6 @@ export function RitaRealtimeV3({
                     : lt("اضغط مطوّلاً لتبدأ", "Press and hold to start")
                 }
               />
-              )
             )
           ) : (
             // A white field with a black send, and the call's tools on a black island under it
@@ -2736,7 +2773,11 @@ export function RitaRealtimeV3({
                   {sendButton}
                 </div>
               </div>
-              <div className="ft-island" role="group" aria-label={lt("أدوات المكالمة", "Call tools")}>
+              <div
+                className="ft-island"
+                role="group"
+                aria-label={lt("أدوات المكالمة", "Call tools")}
+              >
                 {micButton}
                 {stopButton}
                 {freeTalk && boardSide === "sheet" && (
@@ -2772,11 +2813,7 @@ export function RitaRealtimeV3({
         </FlyingCube>
 
         {phrase && (
-          <PhraseDialog
-            phrase={phrase}
-            onClose={closePhrase}
-            onPlayingChange={phrasePlaying}
-          />
+          <PhraseDialog phrase={phrase} onClose={closePhrase} onPlayingChange={phrasePlaying} />
         )}
         {freeTalk &&
           coachFor &&
@@ -2790,9 +2827,7 @@ export function RitaRealtimeV3({
                 messageId={message.id}
                 sentence={message.text}
                 mark={message.grammar ?? null}
-                say={
-                  shownMark(null, line, learningCode, false, currentLearnerLanguage()) === "say"
-                }
+                say={shownMark(null, line, learningCode, false, currentLearnerLanguage()) === "say"}
                 explanation={
                   !learningCode ||
                   learningCode === "en" ||
@@ -2833,7 +2868,10 @@ export function RitaRealtimeV3({
         )}
         <VoiceTimeOver
           open={timeOver}
-          arabic={(Boolean(studyLessonId) || languageRef.current !== "en") && currentLearnerLanguage() !== "en"}
+          arabic={
+            (Boolean(studyLessonId) || languageRef.current !== "en") &&
+            currentLearnerLanguage() !== "en"
+          }
           onPlans={() => setTimeOver(false)}
           onDone={() => {
             setTimeOver(false);
@@ -2869,12 +2907,12 @@ export function RitaRealtimeV3({
                 <b>{lt("خلصت طلبات Emith تبعتك", "Your Emith requests have run out")}</b>
                 {emithBoardsOff
                   ? lt(
-                      "المكالمة مكمّلة، بس بدون ألواح جديدة لهالمكالمة. كل لوح بـ5 طلبات.",
-                      "The call goes on, but with no new boards in this call. Each board takes 5 requests.",
+                      "المكالمة مكمّلة، بس بدون ألواح جديدة لهالمكالمة. كل لوح بينحسب حسب طوله.",
+                      "The call goes on, but with no new boards in this call. Each board counts by its length.",
                     )
                   : lt(
-                      "المكالمة بتشتغل عادي، بس بدون ألواح جديدة. كل لوح بـ5 طلبات.",
-                      "The call works as usual, but with no new boards. Each board takes 5 requests.",
+                      "المكالمة بتشتغل عادي، بس بدون ألواح جديدة. كل لوح بينحسب حسب طوله.",
+                      "The call works as usual, but with no new boards. Each board counts by its length.",
                     )}
               </p>
               {/* A new tab: the call goes on here. */}
@@ -3235,11 +3273,7 @@ export function RitaRealtimeV3({
       {exercises && <ExerciseWindow run={lessonRun} />}
 
       {phrase && (
-        <PhraseDialog
-          phrase={phrase}
-          onClose={closePhrase}
-          onPlayingChange={phrasePlaying}
-        />
+        <PhraseDialog phrase={phrase} onClose={closePhrase} onPlayingChange={phrasePlaying} />
       )}
 
       {lesson.result && !resultDismissed && (
@@ -3257,7 +3291,10 @@ export function RitaRealtimeV3({
 
       <VoiceTimeOver
         open={timeOver}
-        arabic={(Boolean(studyLessonId) || languageRef.current !== "en") && currentLearnerLanguage() !== "en"}
+        arabic={
+          (Boolean(studyLessonId) || languageRef.current !== "en") &&
+          currentLearnerLanguage() !== "en"
+        }
         onPlans={() => setTimeOver(false)}
         onDone={() => setTimeOver(false)}
       />

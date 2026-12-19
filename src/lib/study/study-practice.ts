@@ -323,6 +323,8 @@ export type PracticeAsk = {
   now?: () => number;
   wait?: (ms: number) => Promise<void>;
   log?: (message: string) => void;
+  /** An answer came but our own check refused it (no JSON): not charged to the learner. */
+  onWasted?: () => void;
 };
 
 const PRACTICE_MODEL = "openai/gpt-oss-120b";
@@ -390,6 +392,7 @@ export async function askPracticeModel(
         const reply =
           readJson(text) ?? (finish === "stop" ? ask.plainReply?.(text.trim()) : null) ?? null;
         if (reply !== null) return { ok: true, reply };
+        ask.onWasted?.();
         reason = "failed";
         log(`Practice model: no JSON (try ${attempt}, finish ${String(finish)})`);
       }

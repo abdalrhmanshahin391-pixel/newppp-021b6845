@@ -1,12 +1,12 @@
 // «ترجم الصفحة»: the page the reader is on, translated whole into Arabic. The server reads the
 // page's own text (a library book's from book_pages, with the reader's session; a private book's,
-// or a library book read straight from its PDF, comes with the request, as for «ترجملي»), takes
-// 10 Emith requests at once, then asks the same model as «ترجملي» for the page as blocks.
+// or a library book read straight from its PDF, comes with the request, as for «ترجملي»), asks
+// the same model as «ترجملي» for the page as blocks, and counts Emith requests by the answer's
+// real tokens (emith-meter.server.ts).
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import {
-  PAGE_TRANSLATION_COST,
   pageTextForTranslation,
   pageTranslationProblem,
   pageTranslationPrompt,
@@ -64,33 +64,38 @@ export const bookTranslatePage = createServerFn({ method: "POST" })
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
     if (!key) return { ok: false, message: "يوزيوا مش متاحة هلأ. جرّب كمان شوي." };
-    const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
-    const taken = await takeGroqRequestFor(context, PAGE_TRANSLATION_COST);
-    if (!taken.ok) return { ok: false, message: taken.message };
-    try {
-      const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-        method: "POST",
-        headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-        body: JSON.stringify({
-          model: "openai/gpt-oss-120b",
-          temperature: 0.2,
-          max_completion_tokens: 6000,
-          response_format: { type: "json_object" },
-          messages: [
-            { role: "system", content: pageTranslationPrompt() },
-            { role: "user", content: `PAGE TEXT:\n${text}` },
-          ],
-        }),
-        signal: AbortSignal.timeout(45_000),
-      });
-      if (response.status === 429)
-        return { ok: false, message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
-      if (!response.ok) return { ok: false, message: LATE };
-      const json = await response.json();
-      const blocks = readArabicBlocks(String(json?.choices?.[0]?.message?.content ?? ""));
-      if (!blocks.length) return { ok: false, message: LATE };
-      return { ok: true, blocks };
-    } catch {
-      return { ok: false, message: LATE };
-    }
+    const { startEmithMeter } = await import("@/lib/emith-meter.server");
+    const meter = await startEmithMeter(context, "page_translate");
+    if (!meter.ok) return { ok: false, message: meter.message };
+    return meter.run(async (fetch): Promise<PageTranslationResult> => {
+      try {
+        const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+          method: "POST",
+          headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+          body: JSON.stringify({
+            model: "openai/gpt-oss-120b",
+            temperature: 0.2,
+            // Little thinking: the same translation for about half the tokens (tried on the admin
+            // comparison page, Dec 19 2026).
+            reasoning_effort: "low",
+            max_completion_tokens: 6000,
+            response_format: { type: "json_object" },
+            messages: [
+              { role: "system", content: pageTranslationPrompt() },
+              { role: "user", content: `PAGE TEXT:\n${text}` },
+            ],
+          }),
+          signal: AbortSignal.timeout(45_000),
+        });
+        if (response.status === 429)
+          return { ok: false, message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
+        if (!response.ok) return { ok: false, message: LATE };
+        const json = await response.json();
+        const blocks = readArabicBlocks(String(json?.choices?.[0]?.message?.content ?? ""));
+        if (!blocks.length) return { ok: false, message: LATE };
+        return { ok: true, blocks };
+      } catch {
+        return { ok: false, message: LATE };
+      }
+    });
   });
