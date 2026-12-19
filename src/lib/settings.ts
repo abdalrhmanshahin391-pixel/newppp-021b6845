@@ -31,8 +31,8 @@ export const SETTINGS_INFO: Record<
     en: "Languages",
     ar: "اللغات",
     description: [
-      "The language you speak, the one you are learning and the site's language.",
-      "لغتك، واللغة اللي بتتعلمها، ولغة الموقع.",
+      "The language you speak, which the whole site follows, and the one you are learning.",
+      "لغتك، واللي الموقع كله بيمشي عليها، واللغة اللي بتتعلمها.",
     ],
     keywords:
       "language languages learner explain translation english arabic german site لغة لغات لغتي لغتك شرح ترجمة انجليزي إنجليزي عربي ألماني الماني الموقع",

@@ -21,10 +21,10 @@ const OPTIONS: Record<LearnerLanguage, { native: string; en: string; ar: string;
   };
 
 /**
- * «لغتك»: the language the learner speaks, so explanations, translations and Uzywa's help come in
- * it. A radio list of two, in the style of the learning-language picker. Choosing English moves
- * an English learner to German (English speakers learn German here) and offers to show the site
- * in English too; the site's language is never changed without asking.
+ * «لغتك»: the language the learner speaks, so the whole site, explanations, translations and
+ * Uzywa's help come in it. A radio list of two, in the style of the learning-language picker.
+ * Choosing a language also switches the site to it (there is no separate site-language setting),
+ * and choosing English moves an English learner to German (English speakers learn German here).
  */
 export function LearnerLanguagePicker({
   onChosen,
@@ -39,9 +39,10 @@ export function LearnerLanguagePicker({
   const { value, chosen, setValue } = useLearnerLanguage();
   const learning = useLearningLanguage();
   const [announce, setAnnounce] = useState("");
-  const [offerSite, setOfferSite] = useState(false);
 
   async function choose(next: LearnerLanguage) {
+    // The site always follows «لغتك»: even re-picking the ticked language brings the site to it.
+    setLang(next);
     if (next === value && (chosen || !firstTime)) {
       onChosen?.(next);
       return;
@@ -55,14 +56,13 @@ export function LearnerLanguagePicker({
       next === "en"
         ? moved && moveName
           ? text(
-              ui,
+              next,
               `Uzywa will explain in English. You're now learning ${moveName.name_en}.`,
               `يوزيوا رح تشرحلك بالإنجليزي، وصرت تتعلّم ${moveName.name_ar}.`,
             )
-          : text(ui, "Uzywa will explain in English.", "يوزيوا رح تشرحلك بالإنجليزي.")
-        : text(ui, "Uzywa will explain in Arabic.", "يوزيوا رح تشرحلك بالعربي."),
+          : text(next, "Uzywa will explain in English.", "يوزيوا رح تشرحلك بالإنجليزي.")
+        : text(next, "Uzywa will explain in Arabic.", "يوزيوا رح تشرحلك بالعربي."),
     );
-    setOfferSite(next !== ui);
     onChosen?.(next);
   }
 
@@ -103,8 +103,8 @@ export function LearnerLanguagePicker({
                 </span>
                 <span className="mt-0.5 block truncate text-[14px] text-[var(--pp-muted)]">
                   {option === "ar"
-                    ? text(ui, "Explanations in Arabic", "الشرح بالعربي")
-                    : text(ui, "Explanations in English", "الشرح بالإنجليزي")}
+                    ? text(ui, "The site and explanations in Arabic", "الموقع والشرح بالعربي")
+                    : text(ui, "The site and explanations in English", "الموقع والشرح بالإنجليزي")}
                 </span>
               </span>
               <span className="grid size-6 place-items-center" aria-hidden="true">
@@ -121,18 +121,6 @@ export function LearnerLanguagePicker({
       >
         {announce}
       </p>
-      {offerSite ? (
-        <button
-          type="button"
-          className="rita-btn rita-btn-soft rita-btn-sm mt-2"
-          onClick={() => {
-            setLang(value);
-            setOfferSite(false);
-          }}
-        >
-          {value === "en" ? "Show the site in English too" : "اعرض الموقع بالعربي كمان"}
-        </button>
-      ) : null}
     </div>
   );
 }

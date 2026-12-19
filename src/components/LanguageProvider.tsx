@@ -2,6 +2,7 @@ import {
   createContext,
   useCallback,
   useContext,
+  useEffect,
   useLayoutEffect,
   useMemo,
   useState,
@@ -9,6 +10,12 @@ import {
 } from "react";
 import { I18nextProvider } from "react-i18next";
 import { createUiI18n } from "@/i18n";
+import {
+  LEARNER_CHANGED_EVENT,
+  LEARNER_STORAGE_KEY,
+  hasLearnerChoice,
+  parseLearnerLanguage,
+} from "@/lib/learner-language";
 import {
   LANG_STORAGE_KEY,
   languageCookie,
@@ -55,8 +62,31 @@ export function LanguageProvider({
         /* optional */
       }
     }
-    setLang(next);
+    // The site is shown in «لغتك» (the learner's own language) once the learner has chosen one;
+    // there is no separate site-language setting. This also moves learners who had picked a
+    // different site language before onto «لغتك», and the cookie keeps the next load in step.
+    setLang(learnerChoice() ?? next);
   }, [initialLang, setLang]);
+
+  // «لغتك» can change on this page, in another tab or when the account's saved value arrives on a
+  // new device: the site follows each time.
+  useEffect(() => {
+    const follow = () => {
+      const choice = learnerChoice();
+      if (choice && choice !== document.documentElement.lang) setLang(choice);
+    };
+    const onStorage = (event: StorageEvent) => {
+      if (event.key === null || event.key === LEARNER_STORAGE_KEY) follow();
+    };
+    window.addEventListener(LEARNER_CHANGED_EVENT, follow);
+    window.addEventListener("rita-cloud-sync", follow);
+    window.addEventListener("storage", onStorage);
+    return () => {
+      window.removeEventListener(LEARNER_CHANGED_EVENT, follow);
+      window.removeEventListener("rita-cloud-sync", follow);
+      window.removeEventListener("storage", onStorage);
+    };
+  }, [setLang]);
 
   const value = useMemo(
     () => ({ lang, setLang, toggle: () => setLang(lang === "ar" ? "en" : "ar") }),
@@ -67,6 +97,16 @@ export function LanguageProvider({
       <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>
     </I18nextProvider>
   );
+}
+
+/** «لغتك» when this device (or the account, through the sync) has a choice; otherwise null. */
+function learnerChoice(): Lang | null {
+  try {
+    const raw = localStorage.getItem(LEARNER_STORAGE_KEY);
+    return hasLearnerChoice(raw) ? parseLearnerLanguage(raw) : null;
+  } catch {
+    return null;
+  }
 }
 
 export function useLang(): Ctx {

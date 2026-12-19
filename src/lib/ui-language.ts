@@ -13,3 +13,23 @@ export function languageFromCookie(cookie: string | undefined): UiLanguage | nul
 export function languageCookie(lang: UiLanguage, secure: boolean): string {
   return `${LANG_STORAGE_KEY}=${lang}; Path=/; Max-Age=31536000; SameSite=Lax${secure ? "; Secure" : ""}`;
 }
+
+/**
+ * The language the site is shown in right now, outside React (helpers, toasts, thrown errors):
+ * the `<html lang>` that LanguageProvider keeps in step with «لغتك». English outside a browser.
+ * Inside a component, read `useUiLanguage()` instead so the first render matches the server.
+ */
+export function currentUiLanguage(): UiLanguage {
+  try {
+    return typeof document !== "undefined" && document.documentElement.lang.startsWith("ar")
+      ? "ar"
+      : "en";
+  } catch {
+    return "en";
+  }
+}
+
+/** A line in the site's language, outside React: `uiText(english, arabic)`. */
+export function uiText(en: string, ar: string): string {
+  return currentUiLanguage() === "ar" ? ar : en;
+}
