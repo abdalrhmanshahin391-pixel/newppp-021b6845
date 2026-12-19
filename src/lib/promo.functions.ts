@@ -154,47 +154,6 @@ function toPromoCode(d: DodoDiscount, names: Map<string, string>): PromoCode {
   };
 }
 
-/**
- * Whether a discount limited to `restrictTo` (Dodo product ids) applies to a plan: an empty list
- * means every product; otherwise the plan's Dodo product for the payment mode must be listed (a
- * product id or plan slug passed directly also counts). The third and fifth arguments are no
- * longer used and are kept only so older callers still work.
- */
-export async function doesPromoApplyToPlan(
-  restrictTo: string[] | null | undefined,
-  planSlug?: string | null,
-  _billing?: string | null,
-  productId?: string | null,
-  _externalId?: string | null,
-  environment?: Env,
-): Promise<boolean> {
-  if (!restrictTo || restrictTo.length === 0) return true;
-
-  const cleanRestrictions = restrictTo.map((r) => r.trim()).filter(Boolean);
-  if (cleanRestrictions.length === 0) return true;
-
-  if (productId && cleanRestrictions.includes(productId.trim())) return true;
-  if (planSlug && cleanRestrictions.includes(planSlug.trim())) return true;
-
-  if (planSlug) {
-    try {
-      const env = environment ?? (await serverEnv());
-      const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
-      const { data: plan } = await (supabaseAdmin as any)
-        .from("plans")
-        .select("dodo_product_test, dodo_product_live")
-        .eq("slug", planSlug)
-        .maybeSingle();
-      const planProduct = productIdFor(plan, env);
-      if (planProduct && cleanRestrictions.includes(planProduct)) return true;
-    } catch (err) {
-      console.warn("doesPromoApplyToPlan lookup error:", err instanceof Error ? err.message : err);
-    }
-  }
-
-  return false;
-}
-
 /* ---------------------------------------------------------------- admin */
 
 /** The codes in Dodo for the server's payment mode, newest first, with that mode. */

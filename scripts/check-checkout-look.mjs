@@ -201,7 +201,10 @@ try {
     await noSideways("plan");
     await shot(page, `${width}-plan`);
     // A promotion code goes with the learner to Dodo's page.
-    await page.getByRole("button", { name: "Add promotion code" }).click();
+    // On phones the order's lines fold behind "Details".
+    const addCode = page.getByRole("button", { name: "Add promotion code" });
+    if (!(await addCode.isVisible())) await page.getByRole("button", { name: "Details" }).click();
+    await addCode.click();
     await page.getByLabel("Promotion code").fill("welcome10");
     await page.getByRole("button", { name: "Apply" }).click();
     await page.getByText("Code WELCOME10 will be applied on the payment page.").waitFor();
