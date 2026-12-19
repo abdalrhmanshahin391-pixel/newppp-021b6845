@@ -24,6 +24,7 @@ import {
   toLectureQuestions,
 } from "@/lib/study/practice-save";
 import type { StudyCard, StudyMcq } from "@/lib/study/study-practice";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
 
 type Source = { title: string; quote: string };
 type Done = { text: string; to: "/study/lectures" | "/study" };
@@ -32,8 +33,27 @@ function newId() {
   return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
 }
 
-function errorText(cause: unknown) {
-  return cause instanceof Error && cause.message ? cause.message : "ما زبط الحفظ. جرّب مرة ثانية.";
+type Ui = "en" | "ar";
+const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
+
+/** The sub-subject used when none is picked: «عام» in Arabic, "General" in English. */
+const generalName = (ui: Ui) => text(ui, "General", "عام");
+/** Either language's default sub-subject, so a board made in one language is reused in the other. */
+const isGeneral = (name: string) => name === "عام" || name === "General";
+
+function errorText(ui: Ui, cause: unknown) {
+  return cause instanceof Error && cause.message
+    ? cause.message
+    : text(ui, "Saving didn't work. Try again.", "ما زبط الحفظ. جرّب مرة ثانية.");
+}
+
+/** "1 card", "5 cards" / «بطاقة»، «5 بطاقات». */
+function countWords(ui: Ui, kind: "cards" | "questions", count: number) {
+  if (kind === "cards")
+    return count === 1 ? text(ui, "1 card", "بطاقة") : text(ui, `${count} cards`, `${count} بطاقات`);
+  return count === 1
+    ? text(ui, "1 question", "سؤال")
+    : text(ui, `${count} questions`, `${count} أسئلة`);
 }
 
 export function PracticeSave({
@@ -47,29 +67,34 @@ export function PracticeSave({
   questions: StudyMcq[];
   source: Source;
 }) {
+  const ui = useUiLanguage();
   const items = kind === "cards" ? cards : questions;
   const [open, setOpen] = useState(false);
   const [done, setDone] = useState<Done | null>(null);
-  const noun = kind === "cards" ? "البطاقات" : "الأسئلة";
-  const where = kind === "cards" ? "الفلاش كاردز" : "مختبر المحاضرات";
   if (!items.length) return null;
+  const label =
+    kind === "cards"
+      ? text(ui, "Save the cards", "احفظ البطاقات")
+      : text(ui, "Save the questions", "احفظ الأسئلة");
   return (
-    <section className="st-save" aria-label={`احفظ ${noun}`}>
+    <section className="st-save" aria-label={label}>
       {done && !open ? (
         <p className="st-save-done" role="status">
           <Check size={16} aria-hidden="true" />
           <span>{done.text}</span>
           <Link to={done.to} className="st-save-link">
-            افتح
+            {text(ui, "Open", "افتح")}
           </Link>
           <button type="button" className="st-save-again" onClick={() => setOpen(true)}>
-            احفظ بمكان ثاني
+            {text(ui, "Save somewhere else", "احفظ بمكان ثاني")}
           </button>
         </p>
       ) : !open ? (
         <button type="button" className="st-save-open" onClick={() => setOpen(true)}>
           <FolderPlus size={17} aria-hidden="true" />
-          احفظ {noun} في {where}
+          {kind === "cards"
+            ? text(ui, "Save the cards to Flashcards", "احفظ البطاقات في الفلاش كاردز")
+            : text(ui, "Save the questions to Lecture Lab", "احفظ الأسئلة في مختبر المحاضرات")}
         </button>
       ) : kind === "cards" ? (
         <SaveCards
@@ -97,12 +122,14 @@ export function PracticeSave({
   );
 }
 
-/** The ticked list: every item starts ticked; "الكل" ticks or unticks them all. */
+/** The ticked list: every item starts ticked; one button ticks or unticks them all. */
 function Ticks({
+  ui,
   labels,
   chosen,
   onChange,
 }: {
+  ui: Ui;
   labels: { main: string; sub: string }[];
   chosen: Set<number>;
   onChange: (next: Set<number>) => void;
@@ -111,13 +138,13 @@ function Ticks({
   return (
     <fieldset className="st-save-ticks">
       <legend className="st-save-label">
-        شو بدك تحفظ؟
+        {text(ui, "What do you want to save?", "شو بدك تحفظ؟")}
         <button
           type="button"
           className="st-save-all"
           onClick={() => onChange(all ? new Set() : new Set(labels.map((_, index) => index)))}
         >
-          {all ? "شيل الكل" : "اختار الكل"}
+          {all ? text(ui, "Untick all", "شيل الكل") : text(ui, "Tick all", "اختار الكل")}
         </button>
       </legend>
       <ul>
@@ -153,16 +180,18 @@ function Ticks({
 }
 
 function Actions({
+  ui,
+  kind,
   count,
-  noun,
   busy,
   ready,
   error,
   onCancel,
   onSave,
 }: {
+  ui: Ui;
+  kind: "cards" | "questions";
   count: number;
-  noun: string;
   busy: boolean;
   ready: boolean;
   error: string;
@@ -178,7 +207,7 @@ function Actions({
       )}
       <div className="st-save-actions">
         <button type="button" className="rita-btn rita-btn-quiet" onClick={onCancel}>
-          إلغاء
+          {text(ui, "Cancel", "إلغاء")}
         </button>
         <button
           type="button"
@@ -187,10 +216,25 @@ function Actions({
           onClick={onSave}
         >
           {busy && <Loader2 size={16} className="animate-spin" aria-hidden="true" />}
-          {busy ? "جارٍ الحفظ…" : `احفظ ${count} ${noun}`}
+          {busy
+            ? text(ui, "Saving…", "جارٍ الحفظ…")
+            : text(ui, `Save ${countWords(ui, kind, count)}`, `احفظ ${countWords(ui, kind, count)}`)}
         </button>
       </div>
     </>
+  );
+}
+
+/** Shown when a subject is picked but no sub-subject: where the save goes. */
+function DefaultNote({ ui }: { ui: Ui }) {
+  return (
+    <p className="st-save-where">
+      {text(
+        ui,
+        `It'll be saved in «${generalName(ui)}» inside the chosen subject.`,
+        "رح ينحفظ في «عام» داخل المادة المختارة.",
+      )}
+    </p>
   );
 }
 
@@ -210,6 +254,7 @@ function SaveQuestions({
   onCancel: () => void;
   onDone: (done: Done) => void;
 }) {
+  const ui = useUiLanguage();
   const boardFn = useServerFn(lqBoard);
   const addSubjectFn = useServerFn(lqAddSubject);
   const addSubtopicFn = useServerFn(lqAddSubtopic);
@@ -235,7 +280,7 @@ function SaveQuestions({
     return next;
   }
   useEffect(() => {
-    load().catch((cause) => setError(errorText(cause)));
+    load().catch((cause) => setError(errorText(ui, cause)));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -246,21 +291,22 @@ function SaveQuestions({
 
   async function save() {
     let subtopic = subtopics.find((row) =>
-      subtopicId ? row.id === subtopicId : row.name === "عام",
+      subtopicId ? row.id === subtopicId : isGeneral(row.name),
     );
     const subject = board?.subjects.find((row) => row.id === subjectId);
     if (!subject || busy) return;
     const ready = toLectureQuestions(picked(questions, chosen), source.quote);
     if (!ready.length) {
-      setError("ما في سؤال كامل لنحفظه.");
+      setError(text(ui, "There's no complete question to save.", "ما في سؤال كامل لنحفظه."));
       return;
     }
     setBusy(true);
     setError("");
     try {
       if (!subtopic) {
-        const { id } = await addSubtopicFn({ data: { subjectId, name: "عام" } });
-        subtopic = { id, subject_id: subjectId, name: "عام" };
+        const name = generalName(ui);
+        const { id } = await addSubtopicFn({ data: { subjectId, name } });
+        subtopic = { id, subject_id: subjectId, name };
         const created = subtopic;
         setBoard((old) => old && { ...old, subtopics: [...old.subtopics, created] });
         setSubtopicId(id);
@@ -274,11 +320,15 @@ function SaveQuestions({
         },
       });
       onDone({
-        text: `انحفظ ${result.saved === 1 ? "سؤال" : `${result.saved} أسئلة`} في «${subject.name} / ${subtopic.name}»`,
+        text: text(
+          ui,
+          `Saved ${countWords(ui, "questions", result.saved)} to «${subject.name} / ${subtopic.name}»`,
+          `انحفظ ${countWords(ui, "questions", result.saved)} في «${subject.name} / ${subtopic.name}»`,
+        ),
         to: "/study/lectures",
       });
     } catch (cause) {
-      setError(errorText(cause));
+      setError(errorText(ui, cause));
     } finally {
       setBusy(false);
     }
@@ -287,25 +337,31 @@ function SaveQuestions({
   return (
     <div className="st-save-panel">
       <Ticks
+        ui={ui}
         labels={questions.map((q) => ({ main: q.question, sub: q.options[q.answer] ?? "" }))}
         chosen={chosen}
         onChange={setChosen}
       />
       <p className="st-save-where">
-        بتنحفظ بمختبر المحاضرات، وبتقدر تحلّها هناك بوضع الدراسة أو الامتحان.
+        {text(
+          ui,
+          "They're saved to Lecture Lab, where you can solve them in study or exam mode.",
+          "بتنحفظ بمختبر المحاضرات، وبتقدر تحلّها هناك بوضع الدراسة أو الامتحان.",
+        )}
       </p>
       {!board && !error ? (
         <p className="st-save-loading" role="status">
-          <Loader2 size={16} className="animate-spin" aria-hidden="true" /> بنجيب موادك…
+          <Loader2 size={16} className="animate-spin" aria-hidden="true" />{" "}
+          {text(ui, "Loading your subjects…", "بنجيب موادك…")}
         </p>
       ) : (
         <div className="st-save-grid">
           <Picker
-            label="المادة"
+            label={text(ui, "Subject", "المادة")}
             value={subjectId}
             options={board?.subjects ?? []}
-            newLabel="مادة جديدة"
-            placeholder="مثلاً: English Grammar"
+            newLabel={text(ui, "New subject", "مادة جديدة")}
+            placeholder={text(ui, "e.g. English Grammar", "مثلاً: English Grammar")}
             onChoose={(id) => {
               setSubjectId(id);
               setSubtopicId("");
@@ -321,12 +377,12 @@ function SaveQuestions({
             }}
           />
           <Picker
-            label="المادة الفرعية"
+            label={text(ui, "Sub-subject", "المادة الفرعية")}
             value={subtopicId}
             options={subtopics}
             disabled={!subjectId}
-            newLabel="فرعية جديدة"
-            placeholder="مثلاً: Present simple"
+            newLabel={text(ui, "New sub-subject", "فرعية جديدة")}
+            placeholder={text(ui, "e.g. Present simple", "مثلاً: Present simple")}
             onChoose={setSubtopicId}
             onCreate={async (name) => {
               const { id } = await addSubtopicFn({ data: { subjectId, name } });
@@ -342,12 +398,11 @@ function SaveQuestions({
           />
         </div>
       )}
-      {subjectId && !subtopicId && (
-        <p className="st-save-where">رح ينحفظ في «عام» داخل المادة المختارة.</p>
-      )}
+      {subjectId && !subtopicId && <DefaultNote ui={ui} />}
       <Actions
+        ui={ui}
+        kind="questions"
         count={chosen.size}
-        noun={chosen.size === 1 ? "سؤال" : "أسئلة"}
         busy={busy}
         ready={Boolean(subjectId)}
         error={error}
@@ -367,6 +422,7 @@ function SaveCards({
   onCancel: () => void;
   onDone: (done: Done) => void;
 }) {
+  const ui = useUiLanguage();
   // The board of the learning language, the same one the flashcards page shows.
   const board = useStudySubjects();
   const [si, setSi] = useState("");
@@ -379,7 +435,9 @@ function SaveCards({
 
   function save() {
     if (!subject) return;
-    const destination = sub?.name ?? "عام";
+    // No sub-subject picked: reuse the subject's default one in either language, else make it.
+    const destination =
+      sub?.name ?? subject.subs.find((row) => isGeneral(row.name))?.name ?? generalName(ui);
     setBusy(true);
     setError("");
     try {
@@ -392,8 +450,16 @@ function SaveCards({
       if (!kept.length) {
         setError(
           add.length
-            ? `هالمادة الفرعية مليانة (${CARD_LIMIT} بطاقة). اختار وحدة ثانية.`
-            : "كل هالبطاقات موجودة أصلاً بهالمكان.",
+            ? text(
+                ui,
+                `This sub-subject is full (${CARD_LIMIT} cards). Pick another one.`,
+                `هالمادة الفرعية مليانة (${CARD_LIMIT} بطاقة). اختار وحدة ثانية.`,
+              )
+            : text(
+                ui,
+                "All these cards are already in this place.",
+                "كل هالبطاقات موجودة أصلاً بهالمكان.",
+              ),
         );
         return;
       }
@@ -401,14 +467,32 @@ function SaveCards({
         ...existing,
         ...kept.map((card) => ({ id: newId(), front: card.front, back: card.back })),
       ]);
-      if (!saved) throw new Error("تعذّر حفظ البطاقات في مساحة تخزين المتصفح.");
+      if (!saved)
+        throw new Error(
+          text(
+            ui,
+            "Couldn't save the cards in the browser's storage.",
+            "تعذّر حفظ البطاقات في مساحة تخزين المتصفح.",
+          ),
+        );
       const parts = [
-        `انحفظ ${kept.length === 1 ? "بطاقة" : `${kept.length} بطاقات`} في «${subject.name} / ${destination}»`,
+        text(
+          ui,
+          `Saved ${countWords(ui, "cards", kept.length)} to «${subject.name} / ${destination}»`,
+          `انحفظ ${countWords(ui, "cards", kept.length)} في «${subject.name} / ${destination}»`,
+        ),
       ];
-      if (skipped) parts.push(`${skipped} كانت موجودة`);
+      if (skipped)
+        parts.push(
+          text(
+            ui,
+            `${skipped} ${skipped === 1 ? "was" : "were"} already there`,
+            `${skipped} كانت موجودة`,
+          ),
+        );
       onDone({ text: parts.join(" · "), to: "/study" });
     } catch (cause) {
-      setError(errorText(cause));
+      setError(errorText(ui, cause));
     } finally {
       setBusy(false);
     }
@@ -417,18 +501,25 @@ function SaveCards({
   return (
     <div className="st-save-panel">
       <Ticks
+        ui={ui}
         labels={cards.map((card) => ({ main: card.front, sub: card.back }))}
         chosen={chosen}
         onChange={setChosen}
       />
-      <p className="st-save-where">بتنحفظ بصفحة الفلاش كاردز، بلغتك الحالية.</p>
+      <p className="st-save-where">
+        {text(
+          ui,
+          "They're saved to your Flashcards page, in the language you're learning now.",
+          "بتنحفظ بصفحة الفلاش كاردز، بلغتك الحالية.",
+        )}
+      </p>
       <div className="st-save-grid">
         <Picker
-          label="المادة"
+          label={text(ui, "Subject", "المادة")}
           value={si}
           options={board.subjects.map((row, index) => ({ id: String(index), name: row.name }))}
-          newLabel="مادة جديدة"
-          placeholder="مثلاً: Vocabulary"
+          newLabel={text(ui, "New subject", "مادة جديدة")}
+          placeholder={text(ui, "e.g. Vocabulary", "مثلاً: Vocabulary")}
           onChoose={(value) => {
             setSi(value);
             setSj("");
@@ -439,15 +530,15 @@ function SaveCards({
           }}
         />
         <Picker
-          label="المادة الفرعية"
+          label={text(ui, "Sub-subject", "المادة الفرعية")}
           value={sj}
           options={(subject?.subs ?? []).map((row, index) => ({
             id: String(index),
             name: row.name,
           }))}
           disabled={!subject}
-          newLabel="فرعية جديدة"
-          placeholder="مثلاً: Animals"
+          newLabel={text(ui, "New sub-subject", "فرعية جديدة")}
+          placeholder={text(ui, "e.g. Animals", "مثلاً: Animals")}
           onChoose={setSj}
           onCreate={(name) => {
             if (!subject) return;
@@ -455,10 +546,11 @@ function SaveCards({
           }}
         />
       </div>
-      {subject && !sub && <p className="st-save-where">رح ينحفظ في «عام» داخل المادة المختارة.</p>}
+      {subject && !sub && <DefaultNote ui={ui} />}
       <Actions
+        ui={ui}
+        kind="cards"
         count={chosen.size}
-        noun={chosen.size === 1 ? "بطاقة" : "بطاقات"}
         busy={busy}
         ready={Boolean(subject)}
         error={error}

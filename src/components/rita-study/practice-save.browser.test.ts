@@ -83,6 +83,7 @@ import { setLanguageScope } from "@/lib/language-scope";
 import { PracticeSave } from "@/components/rita-study/PracticeSave";
 import { useLearningTray } from "@/components/rita/useLearningTray";
 import { useStudySubjects } from "@/lib/use-study-subjects";
+import { LanguageProvider } from "@/components/LanguageProvider";
 
 const cards = [
   { front: "der Hund", back: "الكلب", note: "die Hunde" },
@@ -128,12 +129,13 @@ function Styles() {
   });
 }
 
+// The site in Arabic (the save panel follows the site's language, which follows «لغتك»).
 function App() {
-  return h("div", { dir: "rtl" },
+  return h(LanguageProvider, { initialLang: "ar" }, h("div", { dir: "rtl" },
     h("section", { id: "cards" }, h(PracticeSave, { kind: "cards", cards, questions: [], source })),
     h("section", { id: "questions" }, h(PracticeSave, { kind: "questions", cards: [], questions, source })),
     h("section", { id: "styles" }, h(Styles)),
-    h(Tray));
+    h(Tray)));
 }
 setLanguageScope({ active: "de", legacy: "de" });
 createRoot(document.getElementById("root")).render(h(App));
