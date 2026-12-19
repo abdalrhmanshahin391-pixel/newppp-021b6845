@@ -27,7 +27,7 @@ jobs:
       - name: Types and lint
         run: |
           bunx tsc --noEmit
-          bunx eslint src/components/LanguageProvider.tsx src/lib/ui-language.ts src/components/language src/components/settings/LanguageSettings.tsx src/components/rita-study/PracticeSave.tsx src/components/rita-study/SavePicker.tsx scripts/check-practice-save-look.mjs
+          bunx eslint src/components/LanguageProvider.tsx src/lib/ui-language.ts src/components/language/LearnerLanguagePicker.tsx src/components/settings/LanguageSettings.tsx src/components/rita-study/PracticeSave.tsx src/components/rita-study/SavePicker.tsx scripts/check-practice-save-look.mjs
       - name: Language provider tests
         run: bun test src/components/LanguageProvider.test.tsx src/lib/learner-language.test.ts
       - name: Browsers
