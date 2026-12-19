@@ -14,7 +14,7 @@ export const Route = createFileRoute("/admin/emith-models")({
   component: EmithModelsPage,
 });
 
-/** Admins: the same Emith question on the current model and a cheaper one, side by side. */
+/** Admins: the same Emith question as Emith asks it today and with little thinking, side by side. */
 function EmithModelsPage() {
   const { isAdmin, loading } = useAuth();
   const navigate = useNavigate();
