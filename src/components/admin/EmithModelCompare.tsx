@@ -67,7 +67,10 @@ function AnswerColumn({ answer }: { answer: EmithCompareAnswer }) {
       )}
       <pre
         dir="auto"
-        className="max-h-96 overflow-auto whitespace-pre-wrap break-words [unicode-bidi:plaintext] rounded-lg bg-[#f6f6f8] p-3 font-sans text-[13px] leading-6 text-[#121117]"
+        // Each line takes its own direction, so a line like [[SHEET]] or a German sentence keeps
+        // its order inside an Arabic answer.
+        style={{ unicodeBidi: "plaintext" }}
+        className="max-h-96 overflow-auto whitespace-pre-wrap break-words rounded-lg bg-[#f6f6f8] p-3 font-sans text-[13px] leading-6 text-[#121117]"
       >
         {answer.text}
       </pre>
