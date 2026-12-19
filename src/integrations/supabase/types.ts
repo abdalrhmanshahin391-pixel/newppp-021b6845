@@ -2118,6 +2118,7 @@ export type Database = {
       emith_board_charges: {
         Row: {
           amount: number
+          amount_milli: number
           created_at: string
           ref: string
           session_id: string
@@ -2126,6 +2127,7 @@ export type Database = {
         ComputedFields: never
         Insert: {
           amount: number
+          amount_milli?: number
           created_at?: string
           ref: string
           session_id: string
@@ -2133,6 +2135,7 @@ export type Database = {
         }
         Update: {
           amount?: number
+          amount_milli?: number
           created_at?: string
           ref?: string
           session_id?: string
@@ -2144,18 +2147,119 @@ export type Database = {
         Row: {
           updated_at: string
           used: number
+          used_milli: number
           user_id: string
         }
         ComputedFields: never
         Insert: {
           updated_at?: string
           used?: number
+          used_milli?: number
           user_id: string
         }
         Update: {
           updated_at?: string
           used?: number
+          used_milli?: number
           user_id?: string
+        }
+        Relationships: []
+      }
+      emith_calls: {
+        Row: {
+          bought_milli: number
+          cached_tokens: number | null
+          charged_milli: number | null
+          cost_usd: number | null
+          created_at: string
+          held_milli: number
+          id: string
+          input_tokens: number | null
+          model_calls: number | null
+          month_milli: number
+          output_tokens: number | null
+          period: string
+          reasoning_tokens: number | null
+          settled_at: string | null
+          status: string
+          tool: string
+          unlimited: boolean
+          unpaid_milli: number
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          bought_milli?: number
+          cached_tokens?: number | null
+          charged_milli?: number | null
+          cost_usd?: number | null
+          created_at?: string
+          held_milli?: number
+          id?: string
+          input_tokens?: number | null
+          model_calls?: number | null
+          month_milli?: number
+          output_tokens?: number | null
+          period: string
+          reasoning_tokens?: number | null
+          settled_at?: string | null
+          status?: string
+          tool: string
+          unlimited?: boolean
+          unpaid_milli?: number
+          user_id: string
+        }
+        Update: {
+          bought_milli?: number
+          cached_tokens?: number | null
+          charged_milli?: number | null
+          cost_usd?: number | null
+          created_at?: string
+          held_milli?: number
+          id?: string
+          input_tokens?: number | null
+          model_calls?: number | null
+          month_milli?: number
+          output_tokens?: number | null
+          period?: string
+          reasoning_tokens?: number | null
+          settled_at?: string | null
+          status?: string
+          tool?: string
+          unlimited?: boolean
+          unpaid_milli?: number
+          user_id?: string
+        }
+        Relationships: []
+      }
+      emith_meter: {
+        Row: {
+          cached_usd_per_m: number
+          id: boolean
+          input_usd_per_m: number
+          output_usd_per_m: number
+          prices_read_on: string
+          request_usd: number
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          cached_usd_per_m?: number
+          id?: boolean
+          input_usd_per_m?: number
+          output_usd_per_m?: number
+          prices_read_on?: string
+          request_usd?: number
+          updated_at?: string
+        }
+        Update: {
+          cached_usd_per_m?: number
+          id?: boolean
+          input_usd_per_m?: number
+          output_usd_per_m?: number
+          prices_read_on?: string
+          request_usd?: number
+          updated_at?: string
         }
         Relationships: []
       }
@@ -2913,6 +3017,7 @@ export type Database = {
           period: string
           updated_at: string
           used: number
+          used_milli: number
           user_id: string
         }
         ComputedFields: never
@@ -2920,12 +3025,14 @@ export type Database = {
           period: string
           updated_at?: string
           used?: number
+          used_milli?: number
           user_id: string
         }
         Update: {
           period?: string
           updated_at?: string
           used?: number
+          used_milli?: number
           user_id?: string
         }
         Relationships: []
@@ -9392,11 +9499,62 @@ export type Database = {
       }
       effective_plan: { Args: { _user_id: string }; Returns: Json }
       effective_plan_slug: { Args: { _user_id: string }; Returns: string }
+      emith_add_bought: {
+        Args: { p_milli: number; p_user: string }
+        Returns: number
+      }
+      emith_add_month: {
+        Args: { p_milli: number; p_period: string; p_user: string }
+        Returns: number
+      }
+      emith_board_charge: {
+        Args: { p_ref: string; p_session: string; p_tokens: number }
+        Returns: Json
+      }
+      emith_board_charge_milli: {
+        Args: {
+          p_milli: number
+          p_ref: string
+          p_session: string
+          p_tokens: number
+        }
+        Returns: Json
+      }
       emith_board_take: {
         Args: { p_amount: number; p_ref: string; p_session: string }
         Returns: Json
       }
       emith_bought_left: { Args: { p_user: string }; Returns: number }
+      emith_bought_left_milli: { Args: { p_user: string }; Returns: number }
+      emith_cost_usd: {
+        Args: { p_cached: number; p_input: number; p_output: number }
+        Returns: number
+      }
+      emith_hold: { Args: { p_tool: string }; Returns: Json }
+      emith_hold_for: {
+        Args: { p_tool: string; p_user: string }
+        Returns: Json
+      }
+      emith_hold_size: { Args: { p_tool: string }; Returns: number }
+      emith_meter_read: { Args: Record<PropertyKey, never>; Returns: Json }
+      emith_meter_set: {
+        Args: {
+          p_cached: number
+          p_input: number
+          p_output: number
+          p_read_on: string
+          p_request_usd: number
+        }
+        Returns: Json
+      }
+      emith_milli_for: {
+        Args: { p_cached: number; p_input: number; p_output: number }
+        Returns: number
+      }
+      emith_month_left_milli: {
+        Args: { p_cap: number; p_period: string; p_user: string }
+        Returns: number
+      }
       emith_pack_grant: {
         Args: {
           p_environment: string
@@ -9407,6 +9565,24 @@ export type Database = {
         }
         Returns: Json
       }
+      emith_rate_take: {
+        Args: { p_calls: number; p_user: string }
+        Returns: undefined
+      }
+      emith_settle: {
+        Args: {
+          p_cached: number
+          p_call: string
+          p_delivered: boolean
+          p_input: number
+          p_model_calls: number
+          p_output: number
+          p_reasoning: number
+          p_user: string
+        }
+        Returns: Json
+      }
+      emith_usage_summary: { Args: { p_since: string }; Returns: Json }
       ensure_lq_default_bucket: {
         Args: Record<PropertyKey, never>
         Returns: Json

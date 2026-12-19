@@ -45,6 +45,8 @@ import { Route as AdminAiKeysRouteImport } from './routes/admin.ai-keys'
 import { Route as AdminBooksRouteImport } from './routes/admin.books'
 import { Route as AdminClipsRouteImport } from './routes/admin.clips'
 import { Route as AdminCurriculaRouteImport } from './routes/admin.curricula'
+import { Route as AdminEmithModelsRouteImport } from './routes/admin.emith-models'
+import { Route as AdminEmithUsageRouteImport } from './routes/admin.emith-usage'
 import { Route as AdminGroupsRouteImport } from './routes/admin.groups'
 import { Route as AdminLanguagesRouteImport } from './routes/admin.languages'
 import { Route as AdminNewsRouteImport } from './routes/admin.news'
@@ -57,8 +59,6 @@ import { Route as AdminPublishRouteImport } from './routes/admin.publish'
 import { Route as AdminRitaVoiceRouteImport } from './routes/admin.rita-voice'
 import { Route as AdminRitaxAnnouncementsRouteImport } from './routes/admin.ritax-announcements'
 import { Route as AdminStudySampleRouteImport } from './routes/admin.study-sample'
-import { Route as AdminEmithModelsRouteImport } from './routes/admin.emith-models'
-import { Route as AdminEmithUsageRouteImport } from './routes/admin.emith-usage'
 import { Route as AdminSupportRouteImport } from './routes/admin.support'
 import { Route as AdminToolkitRouteImport } from './routes/admin.toolkit'
 import { Route as AdminUsersRouteImport } from './routes/admin.users'
@@ -298,6 +298,16 @@ const AdminCurriculaRoute = AdminCurriculaRouteImport.update({
   path: '/admin/curricula',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminEmithModelsRoute = AdminEmithModelsRouteImport.update({
+  id: '/admin/emith-models',
+  path: '/admin/emith-models',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminEmithUsageRoute = AdminEmithUsageRouteImport.update({
+  id: '/admin/emith-usage',
+  path: '/admin/emith-usage',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AdminGroupsRoute = AdminGroupsRouteImport.update({
   id: '/admin/groups',
   path: '/admin/groups',
@@ -356,16 +366,6 @@ const AdminRitaxAnnouncementsRoute = AdminRitaxAnnouncementsRouteImport.update({
 const AdminStudySampleRoute = AdminStudySampleRouteImport.update({
   id: '/admin/study-sample',
   path: '/admin/study-sample',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminEmithModelsRoute = AdminEmithModelsRouteImport.update({
-  id: '/admin/emith-models',
-  path: '/admin/emith-models',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminEmithUsageRoute = AdminEmithUsageRouteImport.update({
-  id: '/admin/emith-usage',
-  path: '/admin/emith-usage',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminSupportRoute = AdminSupportRouteImport.update({
@@ -688,6 +688,8 @@ export interface FileRoutesByFullPath {
   '/admin/books': typeof AdminBooksRoute
   '/admin/clips': typeof AdminClipsRoute
   '/admin/curricula': typeof AdminCurriculaRoute
+  '/admin/emith-models': typeof AdminEmithModelsRoute
+  '/admin/emith-usage': typeof AdminEmithUsageRoute
   '/admin/groups': typeof AdminGroupsRoute
   '/admin/languages': typeof AdminLanguagesRoute
   '/admin/news': typeof AdminNewsRoute
@@ -700,8 +702,6 @@ export interface FileRoutesByFullPath {
   '/admin/rita-voice': typeof AdminRitaVoiceRoute
   '/admin/ritax-announcements': typeof AdminRitaxAnnouncementsRoute
   '/admin/study-sample': typeof AdminStudySampleRoute
-  '/admin/emith-models': typeof AdminEmithModelsRoute
-  '/admin/emith-usage': typeof AdminEmithUsageRoute
   '/admin/support': typeof AdminSupportRoute
   '/admin/toolkit': typeof AdminToolkitRoute
   '/admin/users': typeof AdminUsersRoute
@@ -795,6 +795,8 @@ export interface FileRoutesByTo {
   '/admin/books': typeof AdminBooksRoute
   '/admin/clips': typeof AdminClipsRoute
   '/admin/curricula': typeof AdminCurriculaRoute
+  '/admin/emith-models': typeof AdminEmithModelsRoute
+  '/admin/emith-usage': typeof AdminEmithUsageRoute
   '/admin/groups': typeof AdminGroupsRoute
   '/admin/languages': typeof AdminLanguagesRoute
   '/admin/news': typeof AdminNewsRoute
@@ -807,8 +809,6 @@ export interface FileRoutesByTo {
   '/admin/rita-voice': typeof AdminRitaVoiceRoute
   '/admin/ritax-announcements': typeof AdminRitaxAnnouncementsRoute
   '/admin/study-sample': typeof AdminStudySampleRoute
-  '/admin/emith-models': typeof AdminEmithModelsRoute
-  '/admin/emith-usage': typeof AdminEmithUsageRoute
   '/admin/support': typeof AdminSupportRoute
   '/admin/toolkit': typeof AdminToolkitRoute
   '/admin/users': typeof AdminUsersRoute
@@ -904,6 +904,8 @@ export interface FileRoutesById {
   '/admin/books': typeof AdminBooksRoute
   '/admin/clips': typeof AdminClipsRoute
   '/admin/curricula': typeof AdminCurriculaRoute
+  '/admin/emith-models': typeof AdminEmithModelsRoute
+  '/admin/emith-usage': typeof AdminEmithUsageRoute
   '/admin/groups': typeof AdminGroupsRoute
   '/admin/languages': typeof AdminLanguagesRoute
   '/admin/news': typeof AdminNewsRoute
@@ -916,8 +918,6 @@ export interface FileRoutesById {
   '/admin/rita-voice': typeof AdminRitaVoiceRoute
   '/admin/ritax-announcements': typeof AdminRitaxAnnouncementsRoute
   '/admin/study-sample': typeof AdminStudySampleRoute
-  '/admin/emith-models': typeof AdminEmithModelsRoute
-  '/admin/emith-usage': typeof AdminEmithUsageRoute
   '/admin/support': typeof AdminSupportRoute
   '/admin/toolkit': typeof AdminToolkitRoute
   '/admin/users': typeof AdminUsersRoute
@@ -1014,6 +1014,8 @@ export interface FileRouteTypes {
     | '/admin/books'
     | '/admin/clips'
     | '/admin/curricula'
+    | '/admin/emith-models'
+    | '/admin/emith-usage'
     | '/admin/groups'
     | '/admin/languages'
     | '/admin/news'
@@ -1026,8 +1028,6 @@ export interface FileRouteTypes {
     | '/admin/rita-voice'
     | '/admin/ritax-announcements'
     | '/admin/study-sample'
-    | '/admin/emith-models'
-    | '/admin/emith-usage'
     | '/admin/support'
     | '/admin/toolkit'
     | '/admin/users'
@@ -1121,6 +1121,8 @@ export interface FileRouteTypes {
     | '/admin/books'
     | '/admin/clips'
     | '/admin/curricula'
+    | '/admin/emith-models'
+    | '/admin/emith-usage'
     | '/admin/groups'
     | '/admin/languages'
     | '/admin/news'
@@ -1133,8 +1135,6 @@ export interface FileRouteTypes {
     | '/admin/rita-voice'
     | '/admin/ritax-announcements'
     | '/admin/study-sample'
-    | '/admin/emith-models'
-    | '/admin/emith-usage'
     | '/admin/support'
     | '/admin/toolkit'
     | '/admin/users'
@@ -1229,6 +1229,8 @@ export interface FileRouteTypes {
     | '/admin/books'
     | '/admin/clips'
     | '/admin/curricula'
+    | '/admin/emith-models'
+    | '/admin/emith-usage'
     | '/admin/groups'
     | '/admin/languages'
     | '/admin/news'
@@ -1241,8 +1243,6 @@ export interface FileRouteTypes {
     | '/admin/rita-voice'
     | '/admin/ritax-announcements'
     | '/admin/study-sample'
-    | '/admin/emith-models'
-    | '/admin/emith-usage'
     | '/admin/support'
     | '/admin/toolkit'
     | '/admin/users'
@@ -1338,6 +1338,8 @@ export interface RootRouteChildren {
   AdminBooksRoute: typeof AdminBooksRoute
   AdminClipsRoute: typeof AdminClipsRoute
   AdminCurriculaRoute: typeof AdminCurriculaRoute
+  AdminEmithModelsRoute: typeof AdminEmithModelsRoute
+  AdminEmithUsageRoute: typeof AdminEmithUsageRoute
   AdminGroupsRoute: typeof AdminGroupsRoute
   AdminLanguagesRoute: typeof AdminLanguagesRoute
   AdminNewsRoute: typeof AdminNewsRoute
@@ -1350,8 +1352,6 @@ export interface RootRouteChildren {
   AdminRitaVoiceRoute: typeof AdminRitaVoiceRoute
   AdminRitaxAnnouncementsRoute: typeof AdminRitaxAnnouncementsRoute
   AdminStudySampleRoute: typeof AdminStudySampleRoute
-  AdminEmithModelsRoute: typeof AdminEmithModelsRoute
-  AdminEmithUsageRoute: typeof AdminEmithUsageRoute
   AdminSupportRoute: typeof AdminSupportRoute
   AdminToolkitRoute: typeof AdminToolkitRoute
   AdminUsersRoute: typeof AdminUsersRoute
@@ -1658,6 +1658,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminCurriculaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin/emith-models': {
+      id: '/admin/emith-models'
+      path: '/admin/emith-models'
+      fullPath: '/admin/emith-models'
+      preLoaderRoute: typeof AdminEmithModelsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/emith-usage': {
+      id: '/admin/emith-usage'
+      path: '/admin/emith-usage'
+      fullPath: '/admin/emith-usage'
+      preLoaderRoute: typeof AdminEmithUsageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/admin/groups': {
       id: '/admin/groups'
       path: '/admin/groups'
@@ -1740,20 +1754,6 @@ declare module '@tanstack/react-router' {
       path: '/admin/study-sample'
       fullPath: '/admin/study-sample'
       preLoaderRoute: typeof AdminStudySampleRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/emith-models': {
-      id: '/admin/emith-models'
-      path: '/admin/emith-models'
-      fullPath: '/admin/emith-models'
-      preLoaderRoute: typeof AdminEmithModelsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/emith-usage': {
-      id: '/admin/emith-usage'
-      path: '/admin/emith-usage'
-      fullPath: '/admin/emith-usage'
-      preLoaderRoute: typeof AdminEmithUsageRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/support': {
@@ -2210,6 +2210,8 @@ const rootRouteChildren: RootRouteChildren = {
   AdminBooksRoute: AdminBooksRoute,
   AdminClipsRoute: AdminClipsRoute,
   AdminCurriculaRoute: AdminCurriculaRoute,
+  AdminEmithModelsRoute: AdminEmithModelsRoute,
+  AdminEmithUsageRoute: AdminEmithUsageRoute,
   AdminGroupsRoute: AdminGroupsRoute,
   AdminLanguagesRoute: AdminLanguagesRoute,
   AdminNewsRoute: AdminNewsRoute,
@@ -2222,8 +2224,6 @@ const rootRouteChildren: RootRouteChildren = {
   AdminRitaVoiceRoute: AdminRitaVoiceRoute,
   AdminRitaxAnnouncementsRoute: AdminRitaxAnnouncementsRoute,
   AdminStudySampleRoute: AdminStudySampleRoute,
-  AdminEmithModelsRoute: AdminEmithModelsRoute,
-  AdminEmithUsageRoute: AdminEmithUsageRoute,
   AdminSupportRoute: AdminSupportRoute,
   AdminToolkitRoute: AdminToolkitRoute,
   AdminUsersRoute: AdminUsersRoute,
