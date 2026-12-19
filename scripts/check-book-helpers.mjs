@@ -283,7 +283,8 @@ try {
       for (const id of ["gist", "each_word", "translate"])
         assert.equal(await enabled(page, id), true, `${name}: ${id} works on a sentence`);
       await preview(page, name);
-      await page.locator('[data-service="gist"]').first().click();
+      // The slice's own label (the middle of its box is the circle, under the wheel's centre).
+      await page.locator('[data-service="gist"] .st-wedge-in').first().click();
       assert.equal(await page.evaluate(() => window.qaPicked), "gist", `${name}: «فهّمني» picks`);
       await done(name);
     }
