@@ -41,7 +41,11 @@ export function LanguageProvider({
       document.documentElement.lang = next;
       document.documentElement.dir = next === "ar" ? "rtl" : "ltr";
       void i18n.changeLanguage(next);
-      document.cookie = languageCookie(next, location.protocol === "https:");
+      try {
+        document.cookie = languageCookie(next, location.protocol === "https:");
+      } catch {
+        /* A document without an origin (about:blank, a sandboxed frame) refuses cookies. */
+      }
       try {
         localStorage.setItem(LANG_STORAGE_KEY, next);
       } catch {
