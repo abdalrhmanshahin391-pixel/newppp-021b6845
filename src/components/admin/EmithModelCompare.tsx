@@ -65,15 +65,15 @@ function AnswerColumn({ answer }: { answer: EmithCompareAnswer }) {
           </div>
         </dl>
       )}
-      <pre
-        dir="auto"
-        // Each line takes its own direction, so a line like [[SHEET]] or a German sentence keeps
-        // its order inside an Arabic answer.
-        style={{ unicodeBidi: "plaintext" }}
-        className="max-h-96 overflow-auto whitespace-pre-wrap break-words rounded-lg bg-[#f6f6f8] p-3 font-sans text-[13px] leading-6 text-[#121117]"
-      >
-        {answer.text}
-      </pre>
+      {/* One block per line, each with its own direction, so a line like [[SHEET]] or a German
+          sentence keeps its order inside an Arabic answer. */}
+      <div className="max-h-96 overflow-auto break-words rounded-lg bg-[#f6f6f8] p-3 text-[13px] leading-6 text-[#121117]">
+        {answer.text.split("\n").map((line, i) => (
+          <div key={i} dir="auto" className="min-h-6 whitespace-pre-wrap">
+            {line}
+          </div>
+        ))}
+      </div>
     </div>
   );
 }
