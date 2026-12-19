@@ -313,6 +313,7 @@ try {
       const boxes = await page
         .locator(".bkr-trans > *")
         .evaluateAll((els) => els.map((el) => el.getBoundingClientRect().top));
+      await preview(page, name + "-first");
       assert.equal(boxes.length, 2, `${name}: two pills`);
       assert.ok(Math.abs(boxes[0] - boxes[1]) < 2, `${name}: one row`);
       if (!state) {
