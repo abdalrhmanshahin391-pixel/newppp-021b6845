@@ -129,7 +129,6 @@ export function CheckoutDesign({
   const [promo, setPromo] = useState("");
   const [promoNote, setPromoNote] = useState("");
 
-
   // ------------------------------------------------------------------ Dodo Payments
   const getInfo = useServerFn(checkoutInfo);
   const openCheckout = useServerFn(startCheckout);
@@ -669,7 +668,8 @@ export function CheckoutDesign({
                 <>
                   <p className="co-switch-text">
                     You already pay for {currentName}. We move that subscription to {plan?.name}{" "}
-                    instead of starting a second one, using the card already on file with Dodo Payments.
+                    instead of starting a second one, using the card already on file with Dodo
+                    Payments.
                   </p>
                   <p className="co-switch-text">
                     {switchDue
@@ -737,8 +737,7 @@ export function CheckoutDesign({
                     Continue to secure payment
                   </button>
                   <p className="co-note co-redirect-note">
-                    You enter your card on Dodo Payments’ secure page, then come straight back
-                    here.
+                    You enter your card on Dodo Payments’ secure page, then come straight back here.
                     {env === "sandbox" ? " Test mode: no real card is charged." : ""}
                   </p>
                 </>
@@ -773,7 +772,8 @@ export function CheckoutDesign({
 
           <p className="co-mor">
             Our order process is conducted by our online reseller Dodo Payments, the Merchant of
-            Record for all our orders. Dodo Payments handles billing, tax and receipts. Questions? <Link to="/contact">Contact us</Link>.
+            Record for all our orders. Dodo Payments handles billing, tax and receipts. Questions?{" "}
+            <Link to="/contact">Contact us</Link>.
           </p>
         </div>
       </section>

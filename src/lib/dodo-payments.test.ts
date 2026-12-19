@@ -41,7 +41,10 @@ test("a plan's price renews on its own period; a year is a year", () => {
   const year = recurringPrice({ price_cents: 7900, billing_months: 12 });
   assert.deepEqual([year.payment_frequency_count, year.payment_frequency_interval], [1, "Year"]);
   // Never a subscription that ends after one period.
-  assert.deepEqual([year.subscription_period_count, year.subscription_period_interval], [20, "Year"]);
+  assert.deepEqual(
+    [year.subscription_period_count, year.subscription_period_interval],
+    [20, "Year"],
+  );
 });
 
 test("a product read back matches only with the same price, currency and period", () => {
@@ -69,10 +72,33 @@ test("Dodo's subscription states map to the site's", () => {
 
 test("billing history keeps paid and refunded payments, newest first", () => {
   const rows = billingHistory([
-    { payment_id: "pay_1", status: "succeeded", total_amount: 2300, currency: "usd", created_at: "2026-12-01T00:00:00Z", subscription_id: "sub_1" },
-    { payment_id: "pay_2", status: "failed", total_amount: 2300, created_at: "2026-12-02T00:00:00Z" },
-    { payment_id: "pay_3", status: "succeeded", refund_status: "full", total_amount: 300, created_at: "2026-12-03T00:00:00Z" },
-    { payment_id: "pay_4", status: "succeeded", total_amount: 0, created_at: "2026-12-04T00:00:00Z" },
+    {
+      payment_id: "pay_1",
+      status: "succeeded",
+      total_amount: 2300,
+      currency: "usd",
+      created_at: "2026-12-01T00:00:00Z",
+      subscription_id: "sub_1",
+    },
+    {
+      payment_id: "pay_2",
+      status: "failed",
+      total_amount: 2300,
+      created_at: "2026-12-02T00:00:00Z",
+    },
+    {
+      payment_id: "pay_3",
+      status: "succeeded",
+      refund_status: "full",
+      total_amount: 300,
+      created_at: "2026-12-03T00:00:00Z",
+    },
+    {
+      payment_id: "pay_4",
+      status: "succeeded",
+      total_amount: 0,
+      created_at: "2026-12-04T00:00:00Z",
+    },
     { nope: true },
   ]);
   assert.deepEqual(
@@ -108,12 +134,23 @@ test("a webhook signed with the endpoint key passes; anything else fails", async
   assert.equal(await verifyStandardWebhook(headers, body + " ", SECRET, now), false);
   assert.equal(await verifyStandardWebhook({ ...headers, id: "msg_2" }, body, SECRET, now), false);
   assert.equal(
-    await verifyStandardWebhook(headers, body, `whsec_${Buffer.from("other").toString("base64")}`, now),
+    await verifyStandardWebhook(
+      headers,
+      body,
+      `whsec_${Buffer.from("other").toString("base64")}`,
+      now,
+    ),
     false,
   );
-  assert.equal(await verifyStandardWebhook({ ...headers, signature: `v2,${good}` }, body, SECRET, now), false);
+  assert.equal(
+    await verifyStandardWebhook({ ...headers, signature: `v2,${good}` }, body, SECRET, now),
+    false,
+  );
   assert.equal(await verifyStandardWebhook(headers, body, SECRET, now + 301), false);
   assert.equal(await verifyStandardWebhook(headers, body, SECRET, now - 301), false);
-  assert.equal(await verifyStandardWebhook({ ...headers, signature: null }, body, SECRET, now), false);
+  assert.equal(
+    await verifyStandardWebhook({ ...headers, signature: null }, body, SECRET, now),
+    false,
+  );
   assert.equal(await verifyStandardWebhook(headers, body, "", now), false);
 });

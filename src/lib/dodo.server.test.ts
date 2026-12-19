@@ -44,7 +44,11 @@ test("rejects paths that could send the API key to another host", async () => {
     return Response.json({});
   };
   try {
-    for (const path of ["https://example.com/products", "//example.com/products", "/\\example.com/products"]) {
+    for (const path of [
+      "https://example.com/products",
+      "//example.com/products",
+      "/\\example.com/products",
+    ]) {
       await assert.rejects(dodoFetch("live", path), /Invalid payment API request/);
     }
     assert.equal(calls, 0);
@@ -63,7 +67,10 @@ test("without an API key nothing is sent", async () => {
     return Response.json({});
   };
   try {
-    await assert.rejects(dodoFetch("sandbox", "/products"), /DODO_PAYMENTS_API_KEY is not configured/);
+    await assert.rejects(
+      dodoFetch("sandbox", "/products"),
+      /DODO_PAYMENTS_API_KEY is not configured/,
+    );
     assert.equal(calls, 0);
   } finally {
     globalThis.fetch = originalFetch;

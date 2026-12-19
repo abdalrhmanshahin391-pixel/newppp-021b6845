@@ -102,12 +102,13 @@ export async function switchMyPlan(input){await wait();q().calls.push(['switchMy
 const source = await readFile(resolve(root, "src/styles.css"), "utf8");
 const compiler = await compile(source, { base: root, onDependency: () => {} });
 const candidates = new Set();
-for (const token of (await readFile(resolve(root, "src/components/checkout/CheckoutDesign.tsx"), "utf8")).match(
-  /[\w!:/.[\]#%(),+-]+/g,
-) ?? [])
+for (const token of (
+  await readFile(resolve(root, "src/components/checkout/CheckoutDesign.tsx"), "utf8")
+).match(/[\w!:/.[\]#%(),+-]+/g) ?? [])
   candidates.add(token);
 const css =
-  compiler.build([...candidates]) + bundle.outputFiles.find((file) => file.path.endsWith(".css")).text;
+  compiler.build([...candidates]) +
+  bundle.outputFiles.find((file) => file.path.endsWith(".css")).text;
 
 const server = createServer(async (req, res) => {
   const url = new URL(req.url, "http://localhost");
@@ -242,7 +243,10 @@ try {
     await page4.goto(origin + "/checkout?plan=uzyra_pro&paying=1");
     await page4.getByRole("heading", { name: "Change your plan" }).waitFor();
     await page4.getByText("Due today: $3.50").waitFor();
-    assert.equal(await page4.getByRole("button", { name: "Continue to secure payment" }).count(), 0);
+    assert.equal(
+      await page4.getByRole("button", { name: "Continue to secure payment" }).count(),
+      0,
+    );
     await page4.waitForTimeout(300);
     await shot(page4, `${width}-switch`);
     await page4.close();

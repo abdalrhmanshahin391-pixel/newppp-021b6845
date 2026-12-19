@@ -41,7 +41,7 @@ export async function dodoFetch(env: PayEnv, path: string, init?: RequestInit): 
 }
 
 /** A JSON request to Dodo that throws a short error (with Dodo's status) when it fails. */
-export async function dodoJson<T = any>(
+export async function dodoJson<T = unknown>(
   env: PayEnv,
   path: string,
   init?: RequestInit & { timeoutMs?: number },
@@ -50,7 +50,9 @@ export async function dodoJson<T = any>(
   const response = await dodoFetch(env, path, { ...rest, signal: AbortSignal.timeout(timeoutMs) });
   const text = await response.text();
   if (!response.ok) {
-    const err = new Error(`Dodo ${rest.method ?? "GET"} ${path.split("?")[0]} failed (${response.status})`);
+    const err = new Error(
+      `Dodo ${rest.method ?? "GET"} ${path.split("?")[0]} failed (${response.status})`,
+    );
     (err as Error & { status?: number; detail?: string }).status = response.status;
     (err as Error & { status?: number; detail?: string }).detail = text.slice(0, 300);
     throw err;
@@ -79,7 +81,7 @@ export function dodoDetail(error: unknown): string {
 export async function verifyDodoWebhook(req: Request): Promise<{
   id: string;
   type: string;
-  data: Record<string, any>;
+  data: Record<string, unknown>;
 }> {
   const body = await req.text();
   const id = req.headers.get("webhook-id");
@@ -96,5 +98,5 @@ export async function verifyDodoWebhook(req: Request): Promise<{
   const event = JSON.parse(body) as { type?: unknown; data?: unknown };
   if (typeof event?.type !== "string" || !event.data || typeof event.data !== "object")
     throw new Error("Webhook body is not a Dodo event");
-  return { id, type: event.type, data: event.data as Record<string, any> };
+  return { id, type: event.type, data: event.data as Record<string, unknown> };
 }

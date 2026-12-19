@@ -301,7 +301,11 @@ export const removeSavedPaymentMethod = createServerFn({ method: "POST" })
       removeCard:
         card.paddle_customer_id && card.paddle_payment_method_id
           ? () =>
-              confirmCardRemoval(cardFetch, card.paddle_customer_id!, card.paddle_payment_method_id!)
+              confirmCardRemoval(
+                cardFetch,
+                card.paddle_customer_id!,
+                card.paddle_payment_method_id!,
+              )
           : undefined,
       syncCardRemoval: async () => {
         const deleted = await client

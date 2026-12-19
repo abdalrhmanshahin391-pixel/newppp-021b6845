@@ -1,6 +1,6 @@
 // Dodo Payments notifications: payments and subscriptions change what a learner can use.
-// Register https://www.uzywa.com/api/public/payments/webhook in Dodo (Developer > Webhooks) for the
-// events below; its signing key goes in the server secret DODO_PAYMENTS_WEBHOOK_KEY. Every event
+// Register the site's /api/public/payments/webhook (on the main domain, not www, which redirects) in
+// Dodo (Developer > Webhooks) for the events below; its signing key goes in the server secret DODO_PAYMENTS_WEBHOOK_KEY. Every event
 // is checked against that key (Standard Webhooks) before anything changes, and every change is
 // safe to repeat, because Dodo retries a delivery that did not answer 2xx.
 import { createFileRoute } from "@tanstack/react-router";
