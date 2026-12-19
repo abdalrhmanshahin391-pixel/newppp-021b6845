@@ -157,7 +157,7 @@ export type SyncResult = {
  */
 async function sendProductToDodo(args: {
   env: Env;
-  table: "plans" | "emith_packs";
+  table: "plans" | "emith_packs" | "call_time_packs";
   slug: string;
   label: string;
   savedId: string | null;
@@ -304,6 +304,39 @@ async function syncEmithPackToDodo(pack: Record<string, any>, env: Env): Promise
     description: `${pack.requests} Emith requests for every step, on top of a plan`,
     price: oneTimePrice(pack),
     metadata: { packSlug: String(pack.slug) },
+    priceWords: `${amount(cents, String(pack.currency ?? "USD"))} a step`,
+  });
+}
+
+/**
+ * Extra call time (call_time_packs) as a one-time Dodo product: one step (an hour) of the pack; the
+ * webhook grants the hours times the quantity bought. Kept in step like the Emith top-up.
+ */
+async function syncCallTimeToDodo(pack: Record<string, any>, env: Env): Promise<SyncResult> {
+  const hours = Number(pack.seconds ?? 0) / 3600;
+  const time =
+    hours === 1 ? "1 hour" : `${Number.isInteger(hours) ? hours : hours.toFixed(1)} hours`;
+  const label = `${pack.name} (${time} of calls)`;
+  if (pack.active === false) {
+    return {
+      done: [`${label}: switched off, so its Dodo product was left as it is`],
+      failed: [],
+      env,
+      updatedPriceIds: {},
+    };
+  }
+  const cents = Number(pack.price_cents ?? 0);
+  if (cents <= 0) return { done: [], failed: [], env, updatedPriceIds: {} };
+  return await sendProductToDodo({
+    env,
+    table: "call_time_packs",
+    slug: String(pack.slug),
+    label,
+    savedId: productIdFor(pack, env),
+    name: label,
+    description: `${time} of calls with Uzywa for every step, on top of a plan with calls`,
+    price: oneTimePrice(pack),
+    metadata: { timeSlug: String(pack.slug) },
     priceWords: `${amount(cents, String(pack.currency ?? "USD"))} a step`,
   });
 }
@@ -566,6 +599,19 @@ export const adminSendAllToDodo = createServerFn({ method: "POST" })
         slug: pack.slug,
         name: pack.name,
         sync: await syncEmithPackToDodo(pack, env),
+      });
+    }
+    // Extra call time too (none before 20261219210000_call_time_top_up.sql: nothing to send).
+    const { data: timePacks } = await (supabaseAdmin as any)
+      .from("call_time_packs")
+      .select("*")
+      .eq("active", true)
+      .order("sort");
+    for (const pack of timePacks ?? []) {
+      results.push({
+        slug: pack.slug,
+        name: pack.name,
+        sync: await syncCallTimeToDodo(pack, env),
       });
     }
     return { ok: true, env, mode: modeName(env), results };

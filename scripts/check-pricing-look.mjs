@@ -1,6 +1,7 @@
 // The pricing page, offline: the real route and its cards, with sample plans shaped like the live
 // ones (Free, Uzywa, Plus, Pro, Max, Books Reader, the three Uzywa Lite plans, the Emith
-// top-up), first "With voice", then "Without voice". Sign-in, the header and the server calls are fixtures; nothing reaches the network. Saves screenshots at 390, 768, 1194 and
+// top-up, extra call time), first "With voice", then "Without voice". The two add-on cards are also
+// saved on their own, left-to-right and right-to-left (the site's Arabic direction). Sign-in, the header and the server calls are fixtures; nothing reaches the network. Saves screenshots at 390, 768, 1194 and
 // 1280 to output/pricing-preview and fails on page errors, sideways scrolling or remote requests.
 // Run: PLAYWRIGHT_MODULE=… node scripts/check-pricing-look.mjs   (--serve to open it by hand)
 import { build } from "esbuild";
@@ -128,6 +129,8 @@ const wait=()=>new Promise(r=>setTimeout(r,20));
 export async function listPlans(){await wait();return structuredClone(window.qaData.plans)}
 export async function myPlanUsage(){await wait();return window.qaData.signedIn?{plan:window.qaData.plans[0],is_admin:false}:null}
 export async function listEmithPacks(){await wait();return [{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD',max_quantity:20,active:true}]}
+export async function listCallTimePacks(){await wait();return [{slug:'call_hour',name:'Call time top-up',seconds:3600,price_cents:300,currency:'USD',max_quantity:20}]}
+export async function myCallTimeTopUp(){await wait();return {canBuy:true,boughtSeconds:0}}
 export async function updateSiteSettings(){return {}}
 `,
           };
@@ -232,6 +235,39 @@ try {
       false,
       `${engine} ${width} sideways scroll`,
     );
+    // The two add-ons with voice: the Emith top-up, then extra call time in the same card.
+    assert.equal(await page.locator(".et").count(), 2, "Emith top-up and extra call time");
+    const timeCard = page.locator(".et").nth(1);
+    assert.equal(
+      (await timeCard.getByRole("heading", { level: 2 }).textContent())?.trim(),
+      "Extra call time",
+    );
+    await timeCard.getByRole("button", { name: "One hour more" }).click();
+    await timeCard.getByRole("button", { name: "One hour more" }).click();
+    assert.equal((await timeCard.locator(".et-amount b").textContent())?.trim(), "3");
+    assert.equal((await timeCard.locator(".et-price b").textContent())?.trim(), "$9");
+    assert.equal(await timeCard.locator('.et-bars i[data-on="true"]').count(), 3);
+    await page.waitForTimeout(1000);
+    for (const dir of ["ltr", "rtl"]) {
+      await page.evaluate((d) => (document.documentElement.dir = d), dir);
+      await page.waitForTimeout(150);
+      for (const [name, card] of [
+        ["emith", page.locator(".et").nth(0)],
+        ["time", timeCard],
+      ]) {
+        await card.scrollIntoViewIfNeeded();
+        await card.screenshot({ path: resolve(out, `${engine}-${width}-${name}-${dir}.png`) });
+        if (process.env.PRINT_PREVIEW && engine === "chromium") {
+          const jpg = await card.screenshot({ type: "jpeg", quality: 70 });
+          console.log(`PREVIEW ${width}-${name}-${dir} ${jpg.toString("base64")}`);
+        }
+      }
+    }
+    await page.evaluate(() => {
+      document.documentElement.dir = "ltr";
+      scrollTo(0, 0);
+    });
+    await page.waitForTimeout(150);
     // The page is dark and the plan text is light.
     const bg = await page.evaluate(
       () => getComputedStyle(document.querySelector(".pr-dark")).backgroundColor,
@@ -258,6 +294,8 @@ try {
     assert.equal(await page.locator(".pr-plan").count(), 3, "only Uzywa Lite in cards");
     assert.equal(await page.locator(".br").count(), 1, "Books Reader without voice");
     assert.equal(await page.locator(".pr-compare").count(), 0, "no table without voice");
+    // Without voice the plans have no calls, so no extra call time there.
+    assert.equal(await page.locator(".et").count(), 1, "only the Emith top-up without voice");
     assert.equal(
       await page.getByRole("radiogroup", { name: "Billing" }).count(),
       0,

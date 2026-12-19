@@ -47,6 +47,18 @@ async function packForProduct(productId: string | null | undefined, env: PayEnv)
   return (data ?? null) as { slug: string } | null;
 }
 
+/** Extra call time bought with this product (call_time_packs), or null. */
+async function timeForProduct(productId: string | null | undefined, env: PayEnv) {
+  if (!productId) return null;
+  const { data } = await db()
+    .from("call_time_packs")
+    .select("slug")
+    .eq(productColumn(env), productId)
+    .limit(1)
+    .maybeSingle();
+  return (data ?? null) as { slug: string } | null;
+}
+
 async function putOnPlan(userId: string, slug: string) {
   const { error } = await db().rpc("activate_user_plan", { _user_id: userId, _plan_slug: slug });
   if (error) {
@@ -81,6 +93,28 @@ async function grantEmithPack(
     ...(steps > 1 ? { p_quantity: steps } : {}),
   });
   if (error) throw new Error(`Emith top-up not recorded: ${error.message}`);
+}
+
+/**
+ * Extra call time paid for: the pack's hours times the steps bought, once per payment
+ * (call_time_grant is keyed on the payment id). The learner's plan stays as it is.
+ */
+async function grantCallTime(
+  userId: string,
+  slug: string,
+  paymentId: string,
+  env: PayEnv,
+  quantity: number,
+) {
+  const steps = Number.isInteger(quantity) && quantity > 1 ? quantity : 1;
+  const { error } = await db().rpc("call_time_grant", {
+    p_user: userId,
+    p_pack: slug,
+    p_transaction: paymentId,
+    p_environment: env,
+    p_quantity: steps,
+  });
+  if (error) throw new Error(`Call time not recorded: ${error.message}`);
 }
 
 /** The row we stored for a Dodo subscription (its learner and plan). */
@@ -200,7 +234,10 @@ async function upsertSubscription(sub: any, env: PayEnv, userIdHint?: string | n
     await putOnPlan(userId, planSlug);
 }
 
-/** A payment went through: an Emith top-up is granted; a subscription payment confirms its plan. */
+/**
+ * A payment went through: an Emith top-up or extra call time is granted; a subscription payment
+ * confirms its plan.
+ */
 async function handlePaymentSucceeded(payment: any, env: PayEnv) {
   const paymentId = metaString(payment?.payment_id);
   const userId = metaString(payment?.metadata?.userId);
@@ -212,9 +249,14 @@ async function handlePaymentSucceeded(payment: any, env: PayEnv) {
   const cart = Array.isArray(payment?.product_cart) ? payment.product_cart : [];
   if (!subscriptionId) {
     for (const line of cart) {
-      const pack = await packForProduct(metaString(line?.product_id), env);
-      if (pack)
+      const productId = metaString(line?.product_id);
+      const pack = await packForProduct(productId, env);
+      if (pack) {
         await grantEmithPack(userId, pack.slug, paymentId, env, Number(line?.quantity ?? 1));
+        continue;
+      }
+      const time = await timeForProduct(productId, env);
+      if (time) await grantCallTime(userId, time.slug, paymentId, env, Number(line?.quantity ?? 1));
     }
   } else if (!(await storedSubscription(subscriptionId, env))) {
     // The first payment of a subscription can arrive before subscription.active: link the

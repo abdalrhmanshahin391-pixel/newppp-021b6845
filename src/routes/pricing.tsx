@@ -1,7 +1,10 @@
 import { BooksReaderCard } from "@/components/pricing/BooksReaderCard";
+import { CallTimeTopUpCard } from "@/components/pricing/CallTimeTopUpCard";
 import { EmithTopUpCard } from "@/components/pricing/EmithTopUpCard";
 import { StudyTermPlans } from "@/components/pricing/StudyTermPlans";
 import { listEmithPacks } from "@/lib/emith-packs.functions";
+import { listCallTimePacks, myCallTimeTopUp } from "@/lib/call-time-packs.functions";
+import { mainCallTimePack, timeTopUpHref, type CallTimePack } from "@/lib/call-time-packs";
 import { isPaidPlan, mainPack, packPrice, topUpHref, type EmithPack } from "@/lib/emith-packs";
 import { REFUND_DAYS } from "@/lib/legal-content";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
@@ -33,12 +36,14 @@ import { siteUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/pricing")({
   loader: async () => {
-    // The Emith top-up is read beside the plans; none on sale (or none readable) hides its card.
-    const [plans, packs] = await Promise.all([
+    // The Emith top-up and extra call time are read beside the plans; none on sale (or none
+    // readable) hides their cards.
+    const [plans, packs, timePacks] = await Promise.all([
       (listPlans() as Promise<FullPlan[]>).catch(() => undefined),
       listEmithPacks().catch(() => [] as EmithPack[]),
+      listCallTimePacks().catch(() => [] as CallTimePack[]),
     ]);
-    return { plans, packs };
+    return { plans, packs, timePacks };
   },
   head: () => ({
     meta: [
@@ -223,6 +228,8 @@ const COUNTING: { icon: LucideIcon; title: string; text: string; examples: strin
 const QUESTIONS: {
   q: string;
   a: string | ((pack: EmithPack) => string);
+  /** An answer about extra call time, shown only while it is on sale. */
+  time?: (pack: CallTimePack) => string;
   packs?: boolean;
   topUp?: boolean;
   /** Shown only while a plan without voice is on sale. */
@@ -235,6 +242,12 @@ const QUESTIONS: {
   {
     q: "How does the daily call time work?",
     a: "Each plan has its own minutes a day. Free conversation, path lessons and book study all use the same time, counted from when a call starts until it ends. It comes back whole every day at midnight (Amman time); minutes you don't use are not carried over.",
+  },
+  {
+    q: "What if my call minutes run out?",
+    a: "",
+    time: (pack) =>
+      `They come back at midnight (Amman time). Or add extra call time: on a plan with calls you can buy hours at any time, ${packPrice(pack)} for every ${pack.seconds === 3600 ? "hour" : `${Math.round(pack.seconds / 60)} minutes`}, as many as you need, and buy again whenever you like. Extra time is used after your plan's daily minutes, never expires, and works while you're on a plan with calls. Books Reader and Uzywa Lite have no calls, so they can't add time.`,
   },
   {
     q: "What is an Emith request?",
@@ -432,6 +445,24 @@ function PricingPage() {
   });
   const topUp = mainPack(packs);
 
+  // Extra call time on sale, and whether this learner may buy it (a paid plan with calls: not
+  // Books Reader or Uzywa Lite). The server decides; null while that is not known.
+  const fetchTimePacks = useServerFn(listCallTimePacks);
+  const { data: timePacks } = useQuery({
+    queryKey: ["call-time-packs"],
+    initialData: loaderData?.timePacks,
+    staleTime: 60_000,
+    queryFn: () => fetchTimePacks(),
+  });
+  const timePack = mainCallTimePack(timePacks);
+  const fetchTimeAccess = useServerFn(myCallTimeTopUp);
+  const { data: timeAccess } = useQuery({
+    queryKey: ["call-time-top-up", user?.id ?? "anon"],
+    enabled: Boolean(user && timePack),
+    queryFn: () => fetchTimeAccess(),
+  });
+  const canBuyTime = user ? (timeAccess ? timeAccess.canBuy : null) : null;
+
   const plans = demo ? DEMO_PLANS : (realPlans ?? []);
   const showPlansError = !demo && plansError && !realPlans;
   const isLoading = !demo && loadingPlans;
@@ -498,6 +529,22 @@ function PricingPage() {
     navigate({
       to: "/checkout",
       search: (steps > 1 ? { pack: topUp.slug, qty: steps } : { pack: topUp.slug }) as any,
+    });
+  };
+
+  const buyTime = (steps: number) => {
+    if (demo || !timePack) return;
+    if (!user) {
+      navigate({ to: "/register", search: { next: timeTopUpHref(timePack, steps) } as any });
+      return;
+    }
+    if (canBuyTime === false) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    navigate({
+      to: "/checkout",
+      search: (steps > 1 ? { time: timePack.slug, qty: steps } : { time: timePack.slug }) as any,
     });
   };
 
@@ -827,6 +874,19 @@ function PricingPage() {
           />
         )}
 
+        {!isLoading && timePack && !lifetime && !withoutVoice && live.length > 0 && (
+          <CallTimeTopUpCard
+            pack={timePack}
+            cta={canBuyTime === false ? "Choose a plan with calls" : "Add time"}
+            note={
+              canBuyTime === false
+                ? "Extra call time opens with any plan that has calls. Books Reader and Uzywa Lite have no calls."
+                : undefined
+            }
+            onBuy={buyTime}
+          />
+        )}
+
         {!isLoading && !withoutVoice && live.length > 0 && (
           <section aria-label="Compare plans" className="pr-compare mt-16 overflow-x-auto md:mt-20">
             <div className="min-w-[760px]">
@@ -966,6 +1026,7 @@ function PricingPage() {
               (item) =>
                 (!item.packs || hasPacks) &&
                 (!item.topUp || topUp) &&
+                (!item.time || timePack) &&
                 (!item.terms || terms.length > 0),
             ).map((item) => (
               <details key={item.q} className="group border-t border-white/[0.08]">
@@ -979,7 +1040,15 @@ function PricingPage() {
                   />
                 </summary>
                 <p className="max-w-[60ch] pb-5 text-[14px] leading-[1.625] text-white/55">
-                  {typeof item.a === "function" ? (topUp ? item.a(topUp) : "") : item.a}
+                  {item.time
+                    ? timePack
+                      ? item.time(timePack)
+                      : ""
+                    : typeof item.a === "function"
+                      ? topUp
+                        ? item.a(topUp)
+                        : ""
+                      : item.a}
                 </p>
               </details>
             ))}

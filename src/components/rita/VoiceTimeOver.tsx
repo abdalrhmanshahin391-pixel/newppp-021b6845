@@ -75,6 +75,12 @@ export function VoiceTimeOver({
                 ? "انتهى وقت المكالمات تبعك، فسكّرنا المكالمة. "
                 : "Your call time has run out, so the call has ended. "}
             {when}
+            {/* A plan with calls can add extra call time (call_time_packs) on the plans page. */}
+            {!noCalls &&
+              budget?.unlimited !== true &&
+              (arabic
+                ? " وإذا بدك تكمّل هلّق، بتقدر تزيد ساعات إضافية من صفحة الخطط."
+                : " To keep talking now, add extra call time on the plans page.")}
           </Dialog.Description>
           <div className="mt-6 flex flex-wrap gap-2">
             <Link to="/pricing" className="rita-btn rita-btn-primary" onClick={onPlans}>

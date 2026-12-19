@@ -31,7 +31,13 @@ const notOnSale = (reason: NotOnSaleReason) =>
   }) as const;
 
 type NotSold = { ok: false; error: string; reason?: NotOnSaleReason };
-type Product = { productId: string; amountCents?: number; currency?: string };
+type Product = {
+  productId: string;
+  amountCents?: number;
+  currency?: string;
+  /** For a top-up: the most steps one payment may buy (the grant refuses more). */
+  maxQuantity?: number;
+};
 
 async function dodo() {
   return await import("@/lib/dodo.server");
@@ -62,7 +68,7 @@ async function lookupProduct(
   }
 }
 
-type Item = { kind: "plan" | "pack"; slug: string };
+type Item = { kind: "plan" | "pack" | "time"; slug: string };
 
 /** The stored Dodo product of a plan or top-up in `env`, checked against Dodo's catalog. */
 async function productFor(
@@ -71,6 +77,7 @@ async function productFor(
 ): Promise<{ ok: true; product: Product } | NotSold> {
   const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
   let stored: string | null = null;
+  let maxQuantity: number | undefined;
   if (item.kind === "plan") {
     const { data } = await (supabaseAdmin as any)
       .from("plans")
@@ -81,19 +88,38 @@ async function productFor(
       return { ok: false, error: "That plan is not on sale." };
     stored = productIdFor(data, env);
   } else {
+    // An Emith top-up (emith_packs) or extra call time (call_time_packs).
     const { data } = await (supabaseAdmin as any)
-      .from("emith_packs")
-      .select("slug, active, dodo_product_test, dodo_product_live")
+      .from(item.kind === "time" ? "call_time_packs" : "emith_packs")
+      .select("*")
       .eq("slug", item.slug)
       .maybeSingle();
     if (!data || data.active === false) return { ok: false, error: "That top-up is not on sale." };
     stored = productIdFor(data, env);
+    const most = Number(data.max_quantity);
+    if (Number.isInteger(most) && most >= 1) maxQuantity = most;
   }
   if (!stored) {
     console.error(`Checkout: ${item.kind} ${item.slug} has no Dodo product saved (${env}).`);
     return notOnSale("no_price");
   }
-  return await lookupProduct(env, stored);
+  const found = await lookupProduct(env, stored);
+  if (found.ok && maxQuantity) found.product.maxQuantity = maxQuantity;
+  return found;
+}
+
+const CALL_TIME_PLANS_ONLY =
+  "Extra call time is for plans with calls. Choose a plan with calls first, then come back for more time.";
+
+/** May this learner buy extra call time now (call_time_can_buy: a paid plan with calls, or an admin). */
+async function mayBuyCallTime(userId: string): Promise<boolean> {
+  const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
+  const { data, error } = await (supabaseAdmin as any).rpc("call_time_can_buy", { p_user: userId });
+  if (error) {
+    console.error("Call time check failed:", error.message);
+    return false;
+  }
+  return data === true;
 }
 
 type Running = {
@@ -163,7 +189,7 @@ export const checkoutInfo = createServerFn({ method: "POST" })
   .inputValidator((d: unknown) =>
     z
       .object({
-        kind: z.enum(["plan", "pack"]),
+        kind: z.enum(["plan", "pack", "time"]),
         slug: z.string().regex(/^[a-z0-9_]{2,40}$/),
       })
       .parse(d),
@@ -197,7 +223,7 @@ export type CheckoutStart =
   | { ok: false; error: string; badCode: true };
 
 /**
- * Opens Dodo's hosted checkout for a plan or an Emith top-up and returns its address. The learner's
+ * Opens Dodo's hosted checkout for a plan, an Emith top-up or extra call time and returns its address. The learner's
  * id and what they buy go in the session's metadata, which Dodo puts on the payment and the
  * subscription; the webhook trusts only those and the product actually paid for.
  */
@@ -206,7 +232,7 @@ export const startCheckout = createServerFn({ method: "POST" })
   .inputValidator((d: unknown) =>
     z
       .object({
-        kind: z.enum(["plan", "pack"]),
+        kind: z.enum(["plan", "pack", "time"]),
         slug: z.string().regex(/^[a-z0-9_]{2,40}$/),
         quantity: z.number().int().min(1).max(100).default(1),
         email: z.string().email().max(200).optional(),
@@ -222,8 +248,18 @@ export const startCheckout = createServerFn({ method: "POST" })
   .handler(async ({ data, context }): Promise<CheckoutStart> => {
     const { dodoEnvironment, dodoJson, dodoStatus, dodoDetail } = await dodo();
     const env = dodoEnvironment();
+    // Extra call time is only for learners whose paid plan has calls (not Books Reader or Uzywa
+    // Lite); the database decides, from the plan this learner really pays for.
+    if (data.kind === "time" && !(await mayBuyCallTime(context.userId)))
+      return { ok: false, error: CALL_TIME_PLANS_ONLY };
     const found = await productFor(data, env);
     if (!found.ok) return found;
+    if (
+      data.kind !== "plan" &&
+      found.product.maxQuantity &&
+      data.quantity > found.product.maxQuantity
+    )
+      return { ok: false, error: `You can buy up to ${found.product.maxQuantity} at once.` };
     if (data.kind === "plan") {
       const running = await runningSubscription(context.supabase, context.userId, env);
       if (running)
@@ -240,21 +276,29 @@ export const startCheckout = createServerFn({ method: "POST" })
       email = auth.data?.user?.email ?? undefined;
     }
     const base = returnBase();
+    const qty = data.quantity > 1 ? `&qty=${data.quantity}` : "";
     const success =
-      data.kind === "plan" ? `/checkout/success?plan=${data.slug}` : "/checkout/success?pack=1";
+      data.kind === "plan"
+        ? `/checkout/success?plan=${data.slug}`
+        : data.kind === "time"
+          ? "/checkout/success?time=1"
+          : "/checkout/success?pack=1";
     const back =
       data.kind === "plan"
         ? `/checkout?plan=${data.slug}`
-        : `/checkout?pack=${data.slug}${data.quantity > 1 ? `&qty=${data.quantity}` : ""}`;
+        : data.kind === "time"
+          ? `/checkout?time=${data.slug}${qty}`
+          : `/checkout?pack=${data.slug}${qty}`;
     const metadata: Record<string, string> = { userId: context.userId, kind: data.kind };
     if (data.kind === "plan") metadata.planSlug = data.slug;
+    else if (data.kind === "time") metadata.timeSlug = data.slug;
     else metadata.packSlug = data.slug;
 
     const body: Record<string, unknown> = {
       product_cart: [
         {
           product_id: found.product.productId,
-          quantity: data.kind === "pack" ? data.quantity : 1,
+          quantity: data.kind === "plan" ? 1 : data.quantity,
         },
       ],
       ...(email ? { customer: { email } } : {}),

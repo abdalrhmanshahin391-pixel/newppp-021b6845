@@ -57,6 +57,7 @@ Our current plans, what each one includes and their prices are published at ${SI
 - ${SITE_NAME} Lite: plans without voice, paid for 3 months, 7 months or 1 year at a time. They include the lessons, books and a monthly allowance of Emith requests, but no calls, free conversation or whiteboard.
 - Books Reader plan: a monthly subscription for the book reader and book study tools.
 - Emith top-ups: one-time purchases of extra Emith requests for subscribers. A top-up does not renew and is not a subscription.
+- Extra call time: one-time purchases of extra hours of calls with ${SITE_NAME}, for subscribers to a plan with calls (not Books Reader or ${SITE_NAME} Lite). It is used after the plan's own call minutes, does not expire while you are on a plan with calls, does not renew and is not a subscription.
 Unused daily call minutes do not carry over to the next day, and unused monthly allowances do not carry over to the next month, unless the pricing page says otherwise.
 All prices are shown and charged in US dollars (USD).
 
@@ -130,7 +131,7 @@ Questions about a charge, invoice or refund can also be answered by Dodo Payment
 export const REFUND_EN = `Last updated: ${LEGAL_UPDATED}
 
 1. Summary
-If you are not happy with ${SITE_NAME}, email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of any payment and you will get a full refund of that payment. You do not need to give a reason. This applies to first payments, renewals and Emith top-ups alike.
+If you are not happy with ${SITE_NAME}, email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of any payment and you will get a full refund of that payment. You do not need to give a reason. This applies to first payments, renewals, Emith top-ups and extra call time alike.
 
 2. Who handles refunds
 ${RESELLER}
@@ -144,7 +145,7 @@ Each renewal, whether monthly or at the end of a ${SITE_NAME} Lite period, is co
 To avoid future renewals, choose "Cancel subscription" in Settings, in the Billing & invoices section, at any time before the renewal date. You keep your plan until the end of the billing period you already paid for.
 
 5. Emith top-ups
-An Emith top-up is covered by the same ${REFUND_DAYS}-day money-back guarantee, counted from the date of purchase. When it is refunded, the top-up's remaining requests are removed from your account.
+An Emith top-up is covered by the same ${REFUND_DAYS}-day money-back guarantee, counted from the date of purchase. When it is refunded, the top-up's remaining requests are removed from your account. The same applies to extra call time: when it is refunded, its remaining time is removed from your account.
 
 6. After ${REFUND_DAYS} days
 After ${REFUND_DAYS} days we still refund in full, whatever the date, when:

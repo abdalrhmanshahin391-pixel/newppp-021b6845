@@ -815,6 +815,135 @@ try {
   await exec("reset role");
   await exec("revoke select on public.user_roles from authenticated");
   await exec("set request.jwt.claim.sub = ''");
+
+  // Call time top-ups: extra hours on top of a plan with calls, used after the plan's own time.
+  const callTime = await readFile(
+    new URL("../supabase/migrations/20261219210000_call_time_top_up.sql", import.meta.url),
+    "utf8",
+  );
+  await db.exec(callTime);
+  await db.exec(callTime);
+  checks++;
+  await exec(
+    "insert into public.plans(slug,price_cents,free_talk_seconds,free_talk_period) values('talk_day',2300,600,'daily'),('books_reader',1700,0,'daily'),('lite_3m',2500,0,'daily') on conflict(slug) do update set price_cents=excluded.price_cents,free_talk_seconds=excluded.free_talk_seconds,free_talk_period=excluded.free_talk_period",
+  );
+  for (const [n, slug] of [
+    [601, "talk_day"],
+    [602, "books_reader"],
+    [603, null],
+    [604, "lite_3m"],
+  ]) {
+    await exec("insert into auth.users values($1,now())", [id(n)]);
+    if (slug) {
+      await exec(
+        `insert into public.user_plans values('${id(n)}','${slug}') on conflict(user_id) do update set plan_slug=excluded.plan_slug`,
+      );
+      await exec(
+        `insert into public.subscriptions(user_id,plan_slug,status,current_period_end,environment) values('${id(n)}','${slug}','active',now()+interval '20 days','live')`,
+      );
+    }
+  }
+  const canBuy = (n) => `select public.call_time_can_buy('${id(n)}')`;
+  await expect(canBuy(601), true);
+  await expect(canBuy(602), false); // Books Reader has no calls
+  await expect(canBuy(603), false); // the free plan
+  await expect(canBuy(604), false); // a plan without voice
+  await expect(canBuy(1), true); // admin
+  const grant = (n, tx, env, qty, field) =>
+    `select public.call_time_grant('${id(n)}','call_hour','${tx}','${env}',${qty})->>'${field}'`;
+  await expect(grant(601, "call-tx-1", "live", 2, "seconds"), "7200");
+  await expect(grant(601, "call-tx-1", "live", 2, "granted"), "false"); // once per payment
+  await expect(grant(601, "call-tx-2", "sandbox", 1, "bought"), "7200"); // test payments add nothing
+  await denied(grant(601, "call-tx-3", "live", 21, "seconds"), "call_time_bad_quantity");
+  await denied(
+    `select public.call_time_grant('${id(601)}','nope_pack','call-tx-4','live',1)`,
+    "call_time_unknown",
+  );
+  const budget = (n, field) => `select public.free_talk_budget('${id(n)}')->>'${field}'`;
+  await expect(budget(601, "limitSeconds"), "600");
+  await expect(budget(601, "availableSeconds"), "7800");
+  await expect(budget(601, "boughtSeconds"), "7200");
+  // A call holds up to an hour of the plan's time and the bought time together.
+  for (let n = 651; n <= 660; n++)
+    await exec("insert into public.rita_v3_sessions values($1,$2)", [id(n), id(601)]);
+  await expect(
+    `select (public.free_talk_reserve('${id(601)}','${id(651)}')->>'reservedSeconds')::int`,
+    3600,
+  );
+  // While the call is open, its whole reservation shows as used; bought usage is not written yet.
+  await expect(budget(601, "boughtSeconds"), "4200");
+  await expect(`select count(*)::int from public.call_time_bought_usage`, 0);
+  // It ends after 1,000 seconds: 600 from the plan, 400 from bought time.
+  await exec(
+    `update public.free_talk_sessions set active_at=created_at,charged_seconds=1000,state='closed',closed_at=clock_timestamp() where id='${id(651)}'`,
+  );
+  await expect(
+    `select seconds::int from public.call_time_bought_usage where user_id='${id(601)}'`,
+    400,
+  );
+  await expect(budget(601, "availableSeconds"), "6800");
+  await expect(budget(601, "boughtSeconds"), "6800");
+  // A whiteboard clip takes from bought time too, by its length.
+  await expect(
+    `select public.voice_board_charge('${id(601)}',2500,'call-time-clip-1')->>'charged'`,
+    "true",
+  );
+  await expect(
+    `select seconds::int from public.call_time_bought_usage where user_id='${id(601)}'`,
+    403,
+  );
+  await expect(budget(601, "boughtSeconds"), "6797");
+  // Another day's calls past that day's allowance: kept per day, never more than was bought.
+  await exec(
+    `insert into public.free_talk_sessions(id,user_id,period_key,reserved_seconds,charged_seconds,created_at,deadline,state,room_name) values('${id(652)}','${id(601)}','2000-01-01',3600,3600,now()-interval '2 hours',now()-interval '1 hour','reserved','uzq-${"d".repeat(32)}')`,
+  );
+  await exec(`update public.free_talk_sessions set state='closed' where id='${id(652)}'`);
+  await expect(
+    `select seconds::int from public.call_time_bought_usage where user_id='${id(601)}' and period_key='2000-01-01'`,
+    3000,
+  );
+  await expect(budget(601, "boughtSeconds"), "3797");
+  await expect(budget(601, "availableSeconds"), "3797");
+  await exec(
+    `insert into public.free_talk_sessions(id,user_id,period_key,reserved_seconds,charged_seconds,created_at,deadline,state,room_name) values('${id(653)}','${id(601)}','2000-01-02',3600,3600,now()-interval '2 hours',now()-interval '1 hour','reserved','uzq-${"e".repeat(32)}'),('${id(654)}','${id(601)}','2000-01-02',3600,3600,now()-interval '4 hours',now()-interval '3 hours','reserved','uzq-${"f".repeat(32)}')`,
+  );
+  await exec(
+    `update public.free_talk_sessions set state='closed' where id in ('${id(653)}','${id(654)}')`,
+  );
+  await expect(
+    `select sum(seconds)::int from public.call_time_bought_usage where user_id='${id(601)}'`,
+    7200,
+  );
+  await expect(budget(601, "boughtSeconds"), "0");
+  await expect(budget(601, "availableSeconds"), "0");
+  await denied(`select public.free_talk_reserve('${id(601)}','${id(655)}')`, "free_talk_exhausted");
+  // More time bought: usable at once.
+  await expect(grant(601, "call-tx-5", "live", 1, "bought"), "3600");
+  await expect(budget(601, "availableSeconds"), "3600");
+  // Bought time waits while the learner is on a plan without calls, and comes back with one.
+  await exec(`update public.user_plans set plan_slug='books_reader' where user_id='${id(601)}'`);
+  await exec(`update public.subscriptions set plan_slug='books_reader' where user_id='${id(601)}'`);
+  await expect(budget(601, "availableSeconds"), "0");
+  await expect(budget(601, "boughtSeconds"), "3600");
+  await expect(budget(601, "boughtUsable"), "false");
+  await exec(`update public.user_plans set plan_slug='talk_day' where user_id='${id(601)}'`);
+  await exec(`update public.subscriptions set plan_slug='talk_day' where user_id='${id(601)}'`);
+  await expect(budget(601, "availableSeconds"), "3600");
+  // Learners without calls: a purchase that reached them anyway adds no call time.
+  await expect(grant(602, "call-tx-6", "live", 1, "seconds"), "3600");
+  await expect(budget(602, "availableSeconds"), "0");
+  // Who may call what: the learner reads only their own status; the rest is the server's.
+  await expect(
+    `select has_function_privilege('authenticated','public.call_time_top_up_mine()','EXECUTE') and not has_function_privilege('anon','public.call_time_top_up_mine()','EXECUTE') and not has_function_privilege('authenticated','public.call_time_grant(uuid, text, text, text, integer)','EXECUTE') and not has_function_privilege('authenticated','public.call_time_can_buy(uuid)','EXECUTE') and not has_function_privilege('authenticated','public.call_time_record_use(uuid, text)','EXECUTE') and not has_table_privilege('authenticated','public.call_time_purchases','SELECT') and not has_table_privilege('authenticated','public.call_time_bought_usage','INSERT') and not has_table_privilege('authenticated','public.call_time_packs','SELECT')`,
+  );
+  await exec(`set request.jwt.claim.sub = '${id(601)}'`);
+  await exec("set role authenticated");
+  await expect("select public.call_time_top_up_mine()->>'canBuy'", "true");
+  await expect("select public.call_time_top_up_mine()->>'boughtSeconds'", "3600");
+  await exec(`set request.jwt.claim.sub = '${id(604)}'`);
+  await expect("select public.call_time_top_up_mine()->>'canBuy'", "false");
+  await exec("reset role");
+  await exec("set request.jwt.claim.sub = ''");
   console.log(
     `PASS: ${checks} database quota checks (${isolatedUrl ? "PostgreSQL with independent concurrent connections" : "isolated PGlite; parallel requests serialized by runtime"}).`,
   );
