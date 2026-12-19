@@ -36,6 +36,32 @@
   padding-inline: 10px 12px;
   font-size: 16px;
 }
+/* Phones: the flame joins four other things in the bar (the name, the envelope, the language and
+   the menu), so the bar tightens a little to keep every one of them on screen down to 360px. */
+@media (max-width: 420px) {
+  .rh-bar .rh-actions {
+    gap: 4px;
+  }
+  .rh-bar .uz-header-shell {
+    padding-inline: 6px;
+  }
+  .uz-streak-btn[data-compact],
+  [dir="rtl"] .uz-streak-btn[data-compact] {
+    min-width: 0;
+    padding-inline: 8px;
+    gap: 2px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 380px) {
+  .rh-bar .rh-language-tool {
+    padding-inline: 4px;
+    gap: 5px;
+  }
+  .rh-bar .rh-burger {
+    width: 40px;
+  }
+}
 .uz-streak-btn[data-lit] {
   color: #e8590c;
   border-color: #ffd8bd;

@@ -284,6 +284,18 @@ try {
         clip: { x: 0, y: 0, width: size.width, height: Math.min(110, size.height) },
       });
 
+      // Everything in the bar stays on screen (the flame makes the phone bar fuller).
+      const spill = await page.evaluate(() =>
+        [...document.querySelectorAll(".rh-bar .rh-logo, .rh-bar .rh-actions > *")]
+          .filter((el) => el.getBoundingClientRect().width > 0)
+          .filter((el) => {
+            const r = el.getBoundingClientRect();
+            return r.left < -0.5 || r.right > innerWidth + 0.5;
+          })
+          .map((el) => el.className || el.tagName),
+      );
+      assert.deepEqual(spill, [], `${label}: the whole bar fits the screen`);
+
       // 3. Tapping it opens the sheet.
       await press(badge);
       const sheet = page.locator("dialog.uz-streak-sheet[open]");
