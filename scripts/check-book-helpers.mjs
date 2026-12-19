@@ -273,7 +273,7 @@ try {
       await page.locator(".st-wheel-more .st-more").first().waitFor();
       await page.waitForTimeout(700);
       const slices = await page
-        .locator(".st-wheel [data-service]")
+        .locator(".st-wheel [data-service]:not(.st-more)")
         .evaluateAll((els) => els.map((el) => el.getAttribute("data-service")));
       assert.deepEqual(slices, ["gist", "each_word", "translate", "meaning"], `${name}: slices`);
       const extras = await page
