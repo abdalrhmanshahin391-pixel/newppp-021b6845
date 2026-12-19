@@ -135,6 +135,7 @@ export const studyBoardStep = createServerFn({ method: "POST" })
     const { startEmithMeter } = await import("@/lib/emith-meter.server");
     const meter = await startEmithMeter(context, "whiteboard");
     if (!meter.ok) return { ok: false, message: meter.message };
+    const discardLast = meter.discardLast;
     let meteredFetch: typeof fetch = (url, init) => fetch(url, init);
     const language =
       data.language === "automatic"
@@ -145,7 +146,7 @@ export const studyBoardStep = createServerFn({ method: "POST" })
     const request = {
       key,
       fetch: (url: RequestInfo | URL, init?: RequestInit) => meteredFetch(url, init),
-      onWasted: () => meter.discardLast(),
+      onWasted: discardLast,
       system: ASSISTANT_IDENTITY_PROMPT + "\n" + direction,
       maxTokens: 2400,
       plainReply: plainBoardReply,
@@ -186,7 +187,7 @@ export const studyBoardStep = createServerFn({ method: "POST" })
       let step = readBoardReply(asked.reply, heading);
       if (!step) {
         // The first answer could not be used: the learner pays only for the one that is.
-        meter.discardLast();
+        discardLast();
         const retry = await askPracticeModel({
           ...request,
           budgetMs: 10000,

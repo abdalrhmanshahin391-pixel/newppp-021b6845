@@ -66,6 +66,8 @@ export const EMITH_LEGACY_AMOUNT: Record<EmithTool, number> = {
   call_board: 5,
 };
 
+type Fetch = typeof globalThis.fetch;
+
 type Rpc = (
   name: string,
   args?: Record<string, unknown>,
@@ -99,7 +101,7 @@ export type EmithMeter = {
    * Ask the model with the metered fetch, then settle. The learner pays only when the result was
    * delivered: `{ ok: true }`, or what `delivered` says for results of another shape.
    */
-  run<T>(work: (fetch: typeof fetch) => Promise<T>, delivered?: (result: T) => boolean): Promise<T>;
+  run<T>(work: (fetch: Fetch) => Promise<T>, delivered?: (result: T) => boolean): Promise<T>;
 };
 
 const errorText = (error: unknown) => String((error as { message?: unknown })?.message ?? error);
@@ -186,7 +188,7 @@ export async function startEmithMeter(
   tool: EmithTool,
   deps: {
     settle?: SettleRpc;
-    fetch?: typeof fetch;
+    fetch?: Fetch;
     log?: (message: string, detail?: unknown) => void;
   } = {},
 ): Promise<EmithMeter | EmithMeterRefusal> {
@@ -219,7 +221,7 @@ export async function startEmithMeter(
 
   const callId = typeof hold.id === "string" ? hold.id : null;
   const settle = deps.settle ?? defaultSettle;
-  const baseFetch = deps.fetch ?? ((input, init) => fetch(input, init));
+  const baseFetch: Fetch = deps.fetch ?? ((input, init) => fetch(input, init));
   // Every answer the model gave: its tokens (read in the background) and whether it is charged.
   const answers: {
     usage: Promise<EmithUsage | null>;
@@ -228,7 +230,7 @@ export async function startEmithMeter(
   }[] = [];
   let calls = 0;
 
-  const meteredFetch: typeof fetch = async (input, init) => {
+  const meteredFetch: Fetch = async (input, init) => {
     calls += 1;
     const response = await baseFetch(input, init);
     // A refused or failed call is not charged (the provider does not bill it either).
