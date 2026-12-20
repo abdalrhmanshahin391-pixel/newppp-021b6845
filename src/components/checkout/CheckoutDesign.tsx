@@ -599,7 +599,7 @@ export function CheckoutDesign({
                     </button>
                     <small>
                       {money(timePack.price_cents, timePack.currency)} for every{" "}
-                      {hoursWords(timePack.seconds)}
+                      {timePack.seconds === 3600 ? "hour" : hoursWords(timePack.seconds)}
                     </small>
                   </div>
                   <div className="co-item">
