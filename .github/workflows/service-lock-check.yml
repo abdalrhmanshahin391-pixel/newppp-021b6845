@@ -5,7 +5,6 @@ on:
       - "src/lib/service-access*"
       - "src/hooks/useServiceAccess.ts"
       - "src/components/plan/**"
-      - "src/lib/plans-from*"
       - "src/routes/__root.tsx"
       - "scripts/check-service-lock.mjs"
       - ".github/workflows/service-lock-check.yml"
@@ -26,8 +25,8 @@ jobs:
       - name: Types, lint and the access rule
         run: |
           bunx tsc --noEmit
-          bunx eslint src/lib/service-access.ts src/lib/service-access.server.ts src/lib/service-access.read.ts src/lib/service-access.test.ts src/hooks/useServiceAccess.ts src/components/plan/ServiceLock.tsx src/components/plan/usePlansFrom.ts src/lib/plans-from.ts src/lib/plans-from.test.ts scripts/check-service-lock.mjs
-          node --test --experimental-strip-types src/lib/service-access.test.ts src/lib/plans-from.test.ts
+          bunx eslint src/lib/service-access.ts src/lib/service-access.server.ts src/lib/service-access.read.ts src/lib/service-access.test.ts src/hooks/useServiceAccess.ts src/components/plan/ServiceLock.tsx scripts/check-service-lock.mjs
+          node --test --experimental-strip-types src/lib/service-access.test.ts
       - name: The lock, phone, iPad and laptop, Arabic and English
         run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1

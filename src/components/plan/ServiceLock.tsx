@@ -3,36 +3,48 @@
 // to the plans instead. The server refuses the same requests on its own, so this is the polite half.
 import { useEffect, useSyncExternalStore, type ReactNode } from "react";
 import { Link, useRouter, useRouterState } from "@tanstack/react-router";
-import { ArrowRight, X } from "lucide-react";
+import { ArrowRight, BookOpen, GraduationCap, Layers, Mic, Sparkles, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { useServiceAccess } from "@/hooks/useServiceAccess";
 import { isServicePath } from "@/lib/service-access";
-import { usePlansFrom } from "./usePlansFrom";
 import "./service-lock.css";
 
 type Lang = "en" | "ar";
 
 // Emith (the site's pixel-art study partner) says it, warmly: everything is waiting, the plans are
-// kind to the pocket, and nobody is being told off for looking around.
+// kind to the pocket, and nobody is being told off for looking around. No price is named here
+// (owner's choice); the plans page has them.
 const COPY = {
   kicker: { ar: "إيمث هون", en: "Emith here" },
   title: { ar: "خلّينا نفتحلك كل إشي", en: "Let's open everything up for you" },
   body: {
-    ar: "لما تشترك بيصير كل إشي إلك: الدروس، المحادثة الحرة مع يوزيوا، الفلاش كاردز، الكتب، وأنا معك كل ما علقت.",
-    en: "Subscribe and it's all yours: lessons, free talk with Uzywa, flashcards, books, and me whenever you get stuck.",
+    ar: "اشترك مرة وحدة وبيصير يوزيوا كله إلك، وأنا معك كل ما علقت.",
+    en: "Subscribe once and all of Uzywa is yours, with me by your side whenever you get stuck.",
   },
-  from: (price: string) => ({
-    ar: `الخطط بتبلّش من ${price} بالشهر`,
-    en: `Plans start at ${price} a month`,
-  }),
-  friendly: { ar: "أسعار لطيفة وخطط على قدّك", en: "Friendly prices, a plan for every pocket" },
-  fit: { ar: "اختار اللي بناسبك", en: "Pick the one that suits you" },
+  perks: {
+    lessons: { ar: "دروس قصيرة", en: "Short lessons" },
+    talk: { ar: "احكي مع يوزيوا", en: "Free talk with Uzywa" },
+    cards: { ar: "فلاش كاردز", en: "Flashcards" },
+    books: { ar: "كتب وقراءة", en: "Books to read" },
+  },
+  value: {
+    ar: "أسعار لطيفة، وفي خطة على قدّ كل جيبة.",
+    en: "Friendly prices, with a plan for every pocket.",
+  },
+  hello: { ar: "أهلين!", en: "Hi there!" },
   plans: { ar: "شوف الخطط", en: "See the plans" },
   later: { ar: "بعدين", en: "Maybe later" },
   back: { ar: "رجوع", en: "Go back" },
   close: { ar: "إغلاق", en: "Close" },
 } as const;
+
+const PERKS = [
+  { key: "lessons", Icon: GraduationCap },
+  { key: "talk", Icon: Mic },
+  { key: "cards", Icon: Layers },
+  { key: "books", Icon: BookOpen },
+] as const;
 
 /** Emith waving hello (the same artwork as her tips and the home page). */
 const EMITH_WAVE = "/media/home/emith/emith-wave.webp";
@@ -55,29 +67,28 @@ export function openServiceUpgrade() {
 }
 
 /**
- * The note itself, the same in the dialog and on a locked page: the books page's black with
- * Emith waving out of a blue glow and a faint field of marks, a warm line from her, the starting
- * price, a white pill to the plans and a quiet way out.
+ * The note itself, the same in the dialog and on a locked page: a wide card with two sides. On one
+ * side Emith waves out of a blue glow over a faint field of marks; on the other her warm line, what
+ * opens up, a word on the prices, a white pill to the plans and a quiet way out. On a phone the
+ * two sides stack, Emith on top.
  */
 function Note({
   lang,
   primary,
   secondary,
   headingId,
-  price,
 }: {
   lang: Lang;
   primary: ReactNode;
   secondary: ReactNode;
   headingId: string;
-  price: string | null;
 }) {
-  const priceLine = price ? COPY.from(price)[lang] : COPY.friendly[lang];
   return (
     <div className="uz-lock" dir={lang === "ar" ? "rtl" : "ltr"}>
       <div className="uz-lock-stage" aria-hidden="true">
         <span className="uz-lock-marks" />
         <span className="uz-lock-glow" />
+        <span className="uz-lock-floor" />
         <img
           className="uz-lock-emith"
           src={EMITH_WAVE}
@@ -87,17 +98,30 @@ function Note({
           decoding="async"
           draggable={false}
         />
-        <span className="uz-lock-hello">{lang === "ar" ? "أهلين!" : "Hi there!"}</span>
+        <span className="uz-lock-hello">{COPY.hello[lang]}</span>
       </div>
       <div className="uz-lock-words">
-        <p className="uz-lock-kicker">{COPY.kicker[lang]}</p>
+        <p className="uz-lock-kicker">
+          <span className="uz-lock-dot" aria-hidden="true" />
+          {COPY.kicker[lang]}
+        </p>
         <h2 id={headingId} className="uz-lock-title">
           {COPY.title[lang]}
         </h2>
         <p className="uz-lock-body">{COPY.body[lang]}</p>
-        <p className="uz-lock-price" data-has-price={price ? "true" : "false"}>
-          <span className="uz-lock-price-main">{priceLine}</span>
-          <span className="uz-lock-price-fit">{COPY.fit[lang]}</span>
+        <ul className="uz-lock-perks">
+          {PERKS.map(({ key, Icon }) => (
+            <li key={key}>
+              <span className="uz-lock-perk-icon" aria-hidden="true">
+                <Icon size={16} />
+              </span>
+              {COPY.perks[key][lang]}
+            </li>
+          ))}
+        </ul>
+        <p className="uz-lock-value">
+          <Sparkles size={16} aria-hidden="true" />
+          <span>{COPY.value[lang]}</span>
         </p>
         <div className="uz-lock-actions">
           {primary}
@@ -125,7 +149,6 @@ export function ServiceUpgradeDialog() {
     () => false,
   );
   const lang = useUiLanguage();
-  const price = usePlansFrom(shown);
   useEffect(() => {
     if (!shown) return;
     const onKey = (event: KeyboardEvent) => {
@@ -156,7 +179,6 @@ export function ServiceUpgradeDialog() {
         <Note
           lang={lang}
           headingId="service-lock-title"
-          price={price}
           primary={
             <Link to="/pricing" className="uz-lock-go" onClick={() => setOpen(false)} autoFocus>
               <PlansLabel lang={lang} />
@@ -177,11 +199,10 @@ export function ServiceUpgradeDialog() {
 function LockedServicePage() {
   const lang = useUiLanguage();
   const router = useRouter();
-  const price = usePlansFrom(true);
   return (
     <div className="min-h-screen bg-background text-foreground" data-service-lock="page">
       <SiteHeader />
-      <main className="mx-auto grid max-w-md place-items-center px-4 py-16 md:py-24">
+      <main className="mx-auto grid max-w-4xl place-items-center px-4 py-12 md:py-20">
         <section
           aria-labelledby="service-lock-page-title"
           className="uz-lock-card uz-lock-card-page"
@@ -189,8 +210,7 @@ function LockedServicePage() {
           <Note
             lang={lang}
             headingId="service-lock-page-title"
-            price={price}
-            primary={
+              primary={
               <Link to="/pricing" className="uz-lock-go">
                 <PlansLabel lang={lang} />
               </Link>
