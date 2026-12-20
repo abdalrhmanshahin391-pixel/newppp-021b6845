@@ -1,7 +1,7 @@
 // The pricing page, offline: the real route and its cards, with sample plans shaped like the live
 // ones (Free, Uzywa, Plus, Pro, Max, Books Reader, the three Uzywa Lite plans, the Emith
 // top-up, extra call time), first "With voice", then "Without voice". The two add-on cards are also
-// saved on their own, left-to-right and right-to-left (the site's Arabic direction). Sign-in, the header and the server calls are fixtures; nothing reaches the network. Saves screenshots at 390, 768, 1194 and
+// saved on their own, in English and in Arabic. Sign-in, the header and the server calls are fixtures; nothing reaches the network. Saves screenshots at 390, 768, 1194 and
 // 1280 to output/pricing-preview and fails on page errors, sideways scrolling or remote requests.
 // Run: PLAYWRIGHT_MODULE=… node scripts/check-pricing-look.mjs   (--serve to open it by hand)
 import { build } from "esbuild";
@@ -249,25 +249,18 @@ try {
     assert.equal((await timeCard.locator(".et-price b").textContent())?.trim(), "$9");
     assert.equal(await timeCard.locator('.et-bars i[data-on="true"]').count(), 3);
     await page.waitForTimeout(1000);
-    for (const dir of ["ltr", "rtl"]) {
-      await page.evaluate((d) => (document.documentElement.dir = d), dir);
-      await page.waitForTimeout(150);
-      for (const [name, card] of [
-        ["emith", page.locator(".et").nth(0)],
-        ["time", timeCard],
-      ]) {
-        await card.scrollIntoViewIfNeeded();
-        await card.screenshot({ path: resolve(out, `${engine}-${width}-${name}-${dir}.png`) });
-        if (process.env.PRINT_PREVIEW && engine === "chromium") {
-          const jpg = await card.screenshot({ type: "jpeg", quality: 70 });
-          console.log(`PREVIEW ${width}-${name}-${dir} ${jpg.toString("base64")}`);
-        }
+    for (const [name, card] of [
+      ["emith", page.locator(".et").nth(0)],
+      ["time", timeCard],
+    ]) {
+      await card.scrollIntoViewIfNeeded();
+      await card.screenshot({ path: resolve(out, `${engine}-${width}-${name}.png`) });
+      if (process.env.PRINT_PREVIEW && engine === "chromium") {
+        const jpg = await card.screenshot({ type: "jpeg", quality: 70 });
+        console.log(`PREVIEW ${width}-${name} ${jpg.toString("base64")}`);
       }
     }
-    await page.evaluate(() => {
-      document.documentElement.dir = "ltr";
-      scrollTo(0, 0);
-    });
+    await page.evaluate(() => scrollTo(0, 0));
     await page.waitForTimeout(150);
     // The page is dark and the plan text is light.
     const bg = await page.evaluate(
@@ -355,6 +348,27 @@ try {
       console.log(`PREVIEW ${width}-ar-emith-cost ${jpg.toString("base64")}`);
       const top = await page.screenshot({ type: "jpeg", quality: 62 });
       console.log(`PREVIEW ${width}-ar-top ${top.toString("base64")}`);
+    }
+    // The two add-ons in Arabic too.
+    const arTime = page.locator(".et").nth(1);
+    assert.equal(
+      (await arTime.getByRole("heading", { level: 2 }).textContent())?.trim(),
+      "وقت مكالمات إضافي",
+    );
+    await arTime.getByRole("button", { name: "ساعة أكثر" }).click();
+    await arTime.getByRole("button", { name: "ساعة أكثر" }).click();
+    assert.equal((await arTime.locator(".et-price b").textContent())?.trim(), "$9");
+    await page.waitForTimeout(1000);
+    for (const [name, card] of [
+      ["emith", page.locator(".et").nth(0)],
+      ["time", arTime],
+    ]) {
+      await card.scrollIntoViewIfNeeded();
+      await card.screenshot({ path: resolve(out, `${engine}-${width}-ar-${name}.png`) });
+      if (process.env.PRINT_PREVIEW && engine === "chromium") {
+        const jpg = await card.screenshot({ type: "jpeg", quality: 70 });
+        console.log(`PREVIEW ${width}-ar-${name} ${jpg.toString("base64")}`);
+      }
     }
     assert.deepEqual(errors, [], `${engine} ${width} page errors in Arabic`);
     await page.close();

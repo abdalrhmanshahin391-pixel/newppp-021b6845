@@ -4,10 +4,17 @@
 // add-on, the text in the middle, and a white builder at the end: − / + around the amount, a meter
 // of steps (tap, drag or use the keys), the price that follows it, and the ink pill. Emith cheers on
 // hover and when the amount changes. Tablets: Emith peeks over the top end corner; phones: the
-// builder drops under the text.
+// builder drops under the text. The words come in the site's language (English or Arabic).
 import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { ArrowRight, Check, Minus, Plus } from "lucide-react";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
 import "./emith-top-up-card.css";
+
+/** The card's own two words, in English and Arabic. */
+const OWN = {
+  addOn: { en: "Add-on", ar: "إضافة" },
+  howMany: { en: "How many?", ar: "قديش؟" },
+};
 
 export type TopUpCardProps = {
   /** Emith's pose at rest; she switches to the cheer pose on hover and when the amount changes. */
@@ -63,6 +70,7 @@ export function TopUpCard({
   cta,
   onBuy,
 }: TopUpCardProps) {
+  const lang = useUiLanguage();
   const ids = useId();
   const nameId = `${ids}-name`;
   const howId = `${ids}-how`;
@@ -106,7 +114,7 @@ export function TopUpCard({
         <p className="et-kicker">
           <span className="et-pill">
             {icon}
-            Add-on
+            {OWN.addOn[lang]}
           </span>
           <span className="et-quiet">{audience}</span>
         </p>
@@ -130,7 +138,7 @@ export function TopUpCard({
       <div className="et-panel">
         <p className="et-panel-head">
           <span id={howId} dir="auto">
-            How many?
+            {OWN.howMany[lang]}
           </span>
           <span dir="auto">{perStep}</span>
         </p>
@@ -180,9 +188,9 @@ export function TopUpCard({
           </div>
         </div>
         <p className="et-scale" aria-hidden="true">
-          {/* A figure and its unit ("1 h") keep their order on right-to-left pages. */}
-          <span dir="ltr">{scale[0]}</span>
-          <span dir="ltr">{scale[1]}</span>
+          {/* A figure and its unit ("1 h", "20 ساعة") keep their order on either side. */}
+          <span dir="auto">{scale[0]}</span>
+          <span dir="auto">{scale[1]}</span>
         </p>
         <div className="et-foot">
           <p className="et-price">

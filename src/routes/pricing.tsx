@@ -886,29 +886,11 @@ function PricingPage() {
         )}
 
         {!isLoading && topUp && !lifetime && live.length > 0 && (
-          <EmithTopUpCard
-            pack={topUp}
-            cta={subscriber === false ? "Choose a plan first" : "Top up"}
-            note={
-              subscriber === false
-                ? "You're on the free plan: top-ups open with any paid plan."
-                : undefined
-            }
-            onBuy={buyTopUp}
-          />
+          <EmithTopUpCard pack={topUp} blocked={subscriber === false} onBuy={buyTopUp} />
         )}
 
         {!isLoading && timePack && !lifetime && !withoutVoice && live.length > 0 && (
-          <CallTimeTopUpCard
-            pack={timePack}
-            cta={canBuyTime === false ? "Choose a plan with calls" : "Add time"}
-            note={
-              canBuyTime === false
-                ? "Extra call time opens with any plan that has calls. Books Reader and Uzywa Lite have no calls."
-                : undefined
-            }
-            onBuy={buyTime}
-          />
+          <CallTimeTopUpCard pack={timePack} blocked={canBuyTime === false} onBuy={buyTime} />
         )}
 
         {!isLoading && !withoutVoice && live.length > 0 && (
