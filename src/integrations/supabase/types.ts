@@ -1771,7 +1771,6 @@ export type Database = {
           paddle_payment_method_id: string | null
           updated_at: string
           user_id: string
-          provider: string
         }
         ComputedFields: never
         Insert: {
@@ -1788,7 +1787,6 @@ export type Database = {
           paddle_payment_method_id?: string | null
           updated_at?: string
           user_id: string
-          provider?: string
         }
         Update: {
           card_brand?: string
@@ -1804,7 +1802,6 @@ export type Database = {
           paddle_payment_method_id?: string | null
           updated_at?: string
           user_id?: string
-          provider?: string
         }
         Relationships: []
       }
@@ -2312,8 +2309,6 @@ export type Database = {
           slug: string
           sort: number
           updated_at: string
-          dodo_product_live: string | null
-          dodo_product_test: string | null
         }
         ComputedFields: never
         Insert: {
@@ -2327,8 +2322,6 @@ export type Database = {
           slug: string
           sort?: number
           updated_at?: string
-          dodo_product_live?: string | null
-          dodo_product_test?: string | null
         }
         Update: {
           active?: boolean
@@ -2341,8 +2334,6 @@ export type Database = {
           slug?: string
           sort?: number
           updated_at?: string
-          dodo_product_live?: string | null
-          dodo_product_test?: string | null
         }
         Relationships: []
       }
@@ -3638,8 +3629,6 @@ export type Database = {
           todo_full: boolean
           updated_at: string
           yearly_cents: number
-          dodo_product_live: string | null
-          dodo_product_test: string | null
         }
         ComputedFields: never
         Insert: {
@@ -3687,8 +3676,6 @@ export type Database = {
           todo_full?: boolean
           updated_at?: string
           yearly_cents?: number
-          dodo_product_live?: string | null
-          dodo_product_test?: string | null
         }
         Update: {
           billing_kind?: string
@@ -3735,8 +3722,6 @@ export type Database = {
           todo_full?: boolean
           updated_at?: string
           yearly_cents?: number
-          dodo_product_live?: string | null
-          dodo_product_test?: string | null
         }
         Relationships: []
       }
@@ -8083,7 +8068,6 @@ export type Database = {
           status: string
           updated_at: string
           user_id: string
-          provider: string
         }
         ComputedFields: never
         Insert: {
@@ -8101,7 +8085,6 @@ export type Database = {
           status?: string
           updated_at?: string
           user_id: string
-          provider?: string
         }
         Update: {
           cancel_at_period_end?: boolean | null
@@ -8118,7 +8101,6 @@ export type Database = {
           status?: string
           updated_at?: string
           user_id?: string
-          provider?: string
         }
         Relationships: []
       }
