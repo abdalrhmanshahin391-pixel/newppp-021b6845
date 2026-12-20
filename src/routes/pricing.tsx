@@ -132,6 +132,12 @@ const INCLUDED = [
   "Path exercises",
 ];
 
+/** The free account opens no service (subscribers only), so its card says that plainly. */
+const FREE_INCLUDED = [
+  "Look around every service and lesson",
+  "Lessons, calls, books and Emith open with a paid plan",
+];
+
 /** The comparison table: every value comes from the plan in the admin. */
 const COMPARE: {
   title: string;
@@ -744,7 +750,7 @@ function PricingPage() {
                   </dl>
 
                   <ul className="mb-8 mt-6 grid gap-2.5">
-                    {INCLUDED.map((text) => (
+                    {(priceCents === 0 ? FREE_INCLUDED : INCLUDED).map((text) => (
                       <li
                         key={text}
                         className="flex items-start gap-3 text-[14px] leading-[1.5] text-white/85"
