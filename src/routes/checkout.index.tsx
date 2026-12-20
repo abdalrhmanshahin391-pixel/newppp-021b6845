@@ -67,7 +67,7 @@ function CheckoutFallback() {
   );
 }
 
-// The payment form is Paddle's inline checkout inside our page (see CheckoutDesign).
+// The order is shown here; the card is taken on Dodo Payments' secure page (see CheckoutDesign).
 function CheckoutPage() {
   const { plan, pack, qty, billing } = Route.useSearch();
   return <CheckoutDesign slug={plan} pack={pack} qty={qty} billing={billing} />;

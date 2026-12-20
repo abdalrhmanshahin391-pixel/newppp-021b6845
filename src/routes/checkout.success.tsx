@@ -123,7 +123,7 @@ function SuccessPage() {
         <p className="mt-4 text-[16px] leading-[1.6] text-white/50">
           {isFree
             ? "Congratulations! Your plan has been unlocked and added to your Uzywa account with zero payment required."
-            : "Thank you — a receipt is on its way to your email from Paddle, our payment partner."}
+            : "Thank you — a receipt is on its way to your email from Dodo Payments, our payment partner."}
         </p>
 
         <div className="mt-9 rounded-[28px] border border-white/10 bg-[#0b0b0f] p-7 text-left">

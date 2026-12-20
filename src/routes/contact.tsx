@@ -62,16 +62,13 @@ function ContactPage() {
           <CreditCard size={22} aria-hidden="true" />
           <h2 id="contact-billing">Payments and refunds</h2>
           <p>
-            Our order process is conducted by our online reseller Paddle.com. Paddle.com is the
-            Merchant of Record for all our orders. Paddle provides all customer service inquiries
-            and handles returns.
+            Our order process is conducted by our online reseller Dodo Payments. Dodo Payments is
+            the Merchant of Record for all our orders. Dodo Payments handles billing, payment, tax
+            and receipts, and processes refunds.
           </p>
           <p>
-            Ask us by email, or find your order at{" "}
-            <a href="https://paddle.net" target="_blank" rel="noopener noreferrer">
-              paddle.net
-            </a>
-            . Any payment can be refunded in full within {REFUND_DAYS} days, no reason needed.
+            Ask us by email, or answer the receipt email from Dodo Payments. Any payment can be
+            refunded in full within {REFUND_DAYS} days, no reason needed.
           </p>
         </section>
         <section className="legal-card" aria-labelledby="contact-who">

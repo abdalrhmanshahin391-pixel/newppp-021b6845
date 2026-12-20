@@ -15,23 +15,17 @@ const PAGES = {
 type LegalPath = keyof typeof PAGES;
 
 const LINKABLE = new RegExp(
-  `(${SUPPORT_EMAIL.replace(/\./g, "\\.")}|${SITE_DOMAIN.replace(/\./g, "\\.")}/(?:terms|privacy-policy|refund-policy|pricing|contact)|paddle\\.net)`,
+  `(${SUPPORT_EMAIL.replace(/\./g, "\\.")}|${SITE_DOMAIN.replace(/\./g, "\\.")}/(?:terms|privacy-policy|refund-policy|pricing|contact))`,
   "g",
 );
 
-/** Makes the support email, our own policy pages and paddle.net clickable inside legal text. */
+/** Makes the support email and our own policy pages clickable inside legal text. */
 function linkify(text: string): ReactNode[] {
   return text.split(LINKABLE).map((part, i) => {
     if (i % 2 === 0) return part;
     if (part === SUPPORT_EMAIL)
       return (
         <a key={i} href={`mailto:${SUPPORT_EMAIL}`} dir="ltr">
-          {part}
-        </a>
-      );
-    if (part === "paddle.net")
-      return (
-        <a key={i} href="https://paddle.net" target="_blank" rel="noopener noreferrer">
           {part}
         </a>
       );
@@ -98,11 +92,7 @@ export function LegalHelp() {
         <h2>Questions about this page?</h2>
         <p>
           Email <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>. We reply {SUPPORT_REPLY}.
-          For a charge or invoice you can also use{" "}
-          <a href="https://paddle.net" target="_blank" rel="noopener noreferrer">
-            paddle.net
-          </a>
-          .
+          For a charge or invoice you can also answer the receipt email from Dodo Payments.
         </p>
       </div>
     </section>

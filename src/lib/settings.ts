@@ -73,7 +73,7 @@ export const SETTINGS_INFO: Record<
       "إدارة وسائل الدفع والفواتير والتجديد التلقائي.",
     ],
     keywords:
-      "billing invoice payment card cancel receipt paddle دفع فاتورة فواتير بطاقة إلغاء ايقاف إيصال",
+      "billing invoice payment card cancel receipt dodo دفع فاتورة فواتير بطاقة إلغاء ايقاف إيصال",
   },
 };
 export function settingsSection(value: unknown): SettingsSection {

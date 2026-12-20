@@ -1,8 +1,24 @@
 import { createServerFn } from "@tanstack/react-start";
-import { billingCycle as planBillingCycle, periodName, periodWords } from "./plan-billing";
+import { periodName, periodWords } from "./plan-billing";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { z } from "zod";
-import { getPaddleEnvironment } from "@/lib/paddle";
+import {
+  oneTimePrice,
+  priceMatches,
+  productColumn,
+  productIdFor,
+  recurringPrice,
+  type PayEnv,
+} from "@/lib/dodo-payments";
+
+/** A Dodo product id typed or pasted in the admin form (pdt_...); blank means none. */
+const dodoProductId = z
+  .string()
+  .trim()
+  .max(80)
+  .nullable()
+  .default(null)
+  .transform((v) => (v ? v : null));
 
 const planSchema = z.object({
   slug: z.string().min(1).max(40).regex(/^[a-z0-9-]+$/),
@@ -13,9 +29,9 @@ const planSchema = z.object({
   currency: z.string().min(1).max(6).default("USD"),
   billing_kind: z.enum(["monthly", "lifetime"]).default("monthly"),
   once_cents: z.number().int().min(0).max(10_000_000).default(0),
-  paddle_price_monthly: z.string().max(80).nullable().default(null),
-  paddle_price_yearly: z.string().max(80).nullable().default(null),
-  paddle_price_once: z.string().max(80).nullable().default(null),
+  /** The plan's Dodo product in test mode and in live mode (one id per mode). */
+  dodo_product_test: dodoProductId,
+  dodo_product_live: dodoProductId,
   cta_label: z.string().max(40).nullable().default(null),
   free_talk_seconds: z.number().int().min(0).max(3600000).default(0),
   free_talk_period: z.enum(["monthly", "lifetime", "daily"]).default("monthly"),
@@ -73,279 +89,268 @@ export const adminListPlans = createServerFn({ method: "GET" })
     return ((data ?? []) as AdminPlan[]).map((plan) => publicPlan(plan));
   });
 
-type Env = "sandbox" | "live";
+type Env = PayEnv;
 
-/**
- * The catalog the site sells from: the same answer as the checkout page (build-time settings), so
- * the prices synced here are the ones the payment form opens.
- */
-export function getActiveServerPaddleEnv(): Env {
-  return getPaddleEnvironment();
+/** Dodo's own name for a payment mode: "sandbox" is Dodo's test mode. */
+function modeName(env: Env): "test" | "live" {
+  return env === "live" ? "live" : "test";
 }
 
-/**
- * A price from the catalog of `env`, or null when it is not there. Each plan keeps one id per
- * column, so after switching from test to live the stored test id is simply not found in live and a
- * live price is made (and stored) in its place.
- */
-async function findPrice(env: Env, id: string): Promise<any | null> {
+/** "15.00 USD" from cents. */
+function amount(cents: number, currency: string): string {
+  return `${(Number(cents) / 100).toFixed(2)} ${String(currency).toUpperCase()}`;
+}
+
+/** The server's own payment mode (DODO_PAYMENTS_ENVIRONMENT); the browser never picks it. */
+async function serverDodoEnv(): Promise<Env> {
+  const { dodoEnvironment } = await import("@/lib/dodo.server");
+  return dodoEnvironment();
+}
+
+/** A product as Dodo returns it (only the parts used here). */
+type DodoProduct = {
+  product_id: string;
+  name?: string | null;
+  description?: string | null;
+  price?: Record<string, unknown> | null;
+};
+
+type WantedPrice = ReturnType<typeof recurringPrice> | ReturnType<typeof oneTimePrice>;
+
+/** How a Dodo price renews, in words: "every 3 months", "every year" or "one-time". */
+function dodoPeriodWords(price: Record<string, unknown> | null | undefined): string {
+  if (!price) return "no price";
+  if (price.type === "one_time_price") return "one-time";
+  const count = Number(price.payment_frequency_count ?? 1);
+  const unit = String(price.payment_frequency_interval ?? "Month").toLowerCase();
+  return count === 1 ? `every ${unit}` : `every ${count} ${unit}s`;
+}
+
+/** A product in `env`'s catalog, or null when Dodo does not know the id (404). */
+async function getDodoProduct(env: Env, id: string): Promise<DodoProduct | null> {
+  const { dodoJson, dodoStatus } = await import("@/lib/dodo.server");
   try {
-    const isPri = id.startsWith("pri_");
-    const found = isPri
-      ? await pay(env, `/prices/${encodeURIComponent(id)}`)
-      : await pay(env, `/prices?external_id=${encodeURIComponent(id)}`);
-    const price = isPri ? found?.data : found?.data?.[0];
-    return price?.id ? price : null;
-  } catch {
-    return null;
+    const product = await dodoJson<DodoProduct>(env, `/products/${encodeURIComponent(id)}`);
+    return product?.product_id ? product : null;
+  } catch (err) {
+    if (dodoStatus(err) === 404) return null;
+    throw err;
   }
 }
 
-async function pay(env: Env, path: string, init?: RequestInit) {
-  const { gatewayFetch } = await import("@/lib/paddle.server");
-  const res = await gatewayFetch(env, path, init);
-  const text = await res.text();
-  let body: any = null;
-  try {
-    body = text ? JSON.parse(text) : null;
-  } catch {
-    body = null;
-  }
-  if (!res.ok) {
-    const detail =
-      body?.error?.detail ||
-      body?.error?.message ||
-      body?.message ||
-      `Payment catalog request failed (${res.status})`;
-    throw new Error(detail);
-  }
-  return body;
-}
+/** New product ids by column, as saved to the row (dodo_product_test or dodo_product_live). */
+export type DodoProductIds = Partial<Record<"dodo_product_test" | "dodo_product_live", string>>;
 
 export type SyncResult = {
   done: string[];
   failed: { id: string; reason: string }[];
   env: Env;
-  updatedPriceIds?: Record<string, string>;
+  /** Product ids made by this sync and saved to the row. */
+  updatedPriceIds?: DodoProductIds;
 };
 
 /**
- * Keeps one published paid plan's monthly price in the catalog the site sells from, so the amount
- * and renewal period a learner is charged always match the pricing page.
- *
- * Only what the pricing page sells is touched: a hidden plan is skipped (its prices are left exactly
- * as they are, so anyone still subscribed to it keeps renewing), and no yearly, 3-month migration or
- * one-time "lifetime" prices are made any more. Nothing is archived here: archiving a price that has
- * subscribers is done by hand in Paddle, never by this code.
+ * Makes one product in Dodo match what the website sells: reads the saved product of this mode,
+ * leaves it alone when its name and price already match, updates it when they differ, and makes a
+ * new product (saved to the row's column for this mode) when none is saved or Dodo does not know it.
+ * Existing subscribers are never moved by this code.
  */
-async function syncPlanToPaddle(plan: AdminPlan, env: Env): Promise<SyncResult> {
+async function sendProductToDodo(args: {
+  env: Env;
+  table: "plans" | "emith_packs";
+  slug: string;
+  label: string;
+  savedId: string | null;
+  name: string;
+  description: string;
+  price: WantedPrice;
+  metadata: Record<string, string>;
+  priceWords: string;
+}): Promise<SyncResult> {
+  const { env, table, slug, label, savedId, name, description, price, metadata, priceWords } = args;
   const done: string[] = [];
   const failed: { id: string; reason: string }[] = [];
-  const updatedPriceIds: Record<string, string> = {};
-
-  if (!plan.published) {
-    done.push(`${plan.name}: hidden from the pricing page, so its Paddle prices were left as they are`);
-    return { done, failed, env, updatedPriceIds };
-  }
-  if ((plan.billing_kind ?? "monthly") === "lifetime") {
-    failed.push({
-      id: plan.name,
-      reason: "One-time packs are no longer sent to Paddle. Make it a monthly plan, or hide it.",
-    });
-    return { done, failed, env, updatedPriceIds };
-  }
-  const cents = plan.price_cents ?? 0;
-  if (cents <= 0) return { done, failed, env, updatedPriceIds };
-
-  const renews = periodWords(plan).renews;
-  const billingCycle = planBillingCycle(plan);
-  const name = `${plan.name} (${renews.charAt(0).toUpperCase()}${renews.slice(1)})`;
-  const description = `${plan.name}, billed ${renews}`;
-  const currency = plan.currency.toUpperCase();
-  const period = periodName(plan);
-  const label = `${period.charAt(0).toUpperCase()}${period.slice(1)} subscription`;
+  const updatedPriceIds: DodoProductIds = {};
+  const mode = modeName(env);
 
   try {
-    const existing: any = plan.paddle_price_monthly
-      ? await findPrice(env, plan.paddle_price_monthly)
-      : null;
-    let productId: string | null = existing?.product_id ?? null;
+    const { dodoJson } = await import("@/lib/dodo.server");
+    const existing = savedId ? await getDodoProduct(env, savedId) : null;
 
-    // A plan with no product yet gets its own new product. The catalog is never searched by name,
-    // so an older product that happens to share the name is not reused.
-    if (!productId) {
-      const created = await pay(env, "/products", {
-        method: "POST",
-        body: JSON.stringify({
-          name: plan.name,
-          description: plan.tagline || plan.name,
-          tax_category: "standard",
-        }),
-      });
-      productId = created?.data?.id ?? null;
-      if (!productId) throw new Error(`Paddle did not return a product for "${plan.name}"`);
-      done.push(`Created product "${plan.name}" in Paddle (${productId})`);
-    }
-
-    const sameCycle =
-      existing?.billing_cycle?.interval === billingCycle.interval &&
-      existing?.billing_cycle?.frequency === billingCycle.frequency;
-
-    if (existing?.id && sameCycle) {
-      await pay(env, `/prices/${existing.id}`, {
+    if (existing) {
+      if (priceMatches(existing, price) && (existing.name ?? "") === name) {
+        done.push(
+          `${label}: already in sync with Dodo (${mode}), ${priceWords} (${existing.product_id})`,
+        );
+        return { done, failed, env, updatedPriceIds };
+      }
+      await dodoJson(env, `/products/${encodeURIComponent(existing.product_id)}`, {
         method: "PATCH",
-        body: JSON.stringify({
-          name,
-          description,
-          unit_price: { amount: String(cents), currency_code: currency },
-          status: "active",
-        }),
+        body: JSON.stringify({ name, description, price, tax_category: "edtech" }),
       });
-      done.push(`${label}: $${(cents / 100).toFixed(2)} ${currency} (${existing.id})`);
-    } else {
-      // No price yet, or the renewal period changed (Paddle cannot change it on a price): make a new
-      // price. The old one is left as it is for anyone already subscribed to it.
-      const created = await pay(env, "/prices", {
-        method: "POST",
-        body: JSON.stringify({
-          product_id: productId,
-          name,
-          description,
-          unit_price: { amount: String(cents), currency_code: currency },
-          billing_cycle: billingCycle,
-        }),
-      });
-      const priceId = created?.data?.id;
-      if (!priceId) throw new Error("Paddle did not return a price id");
-      updatedPriceIds.paddle_price_monthly = priceId;
-      done.push(
-        existing?.id
-          ? `${label}: renewal period changed, created ${priceId} ($${(cents / 100).toFixed(2)}); ${existing.id} was left for current subscribers`
-          : `${label}: created ${priceId} ($${(cents / 100).toFixed(2)}) in Paddle (${env})`,
-      );
+      done.push(`${label}: updated in Dodo (${mode}) to ${priceWords} (${existing.product_id})`);
+      return { done, failed, env, updatedPriceIds };
     }
 
-    await pay(env, `/products/${productId}`, {
-      method: "PATCH",
-      body: JSON.stringify({ name: plan.name, description: plan.tagline || plan.name }),
-    }).catch(() => null);
-  } catch (err: any) {
-    failed.push({ id: label, reason: err?.message || "Paddle update failed" });
-  }
+    // No product saved for this mode, or Dodo does not know the saved id (for example a test-mode
+    // id while the site runs live): make a new product. The catalog is never searched by name, so
+    // an older product that happens to share the name is not reused.
+    const created = await dodoJson<DodoProduct>(env, "/products", {
+      method: "POST",
+      body: JSON.stringify({ name, description, price, tax_category: "edtech", metadata }),
+    });
+    const productId = created?.product_id;
+    if (!productId) throw new Error(`Dodo did not return a product for "${name}"`);
+    const column = productColumn(env);
+    updatedPriceIds[column] = productId;
+    done.push(
+      savedId
+        ? `${label}: ${savedId} was not found in Dodo (${mode}), so created ${productId} at ${priceWords}`
+        : `${label}: created ${productId} in Dodo (${mode}) at ${priceWords}`,
+    );
 
-  if (Object.keys(updatedPriceIds).length > 0) {
-    try {
-      const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
-      await (supabaseAdmin as any).from("plans").update(updatedPriceIds).eq("slug", plan.slug);
-    } catch (dbErr: any) {
-      console.warn("Could not save new price IDs to Supabase:", dbErr?.message);
+    const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
+    const { error } = await (supabaseAdmin as any)
+      .from(table)
+      .update({ [column]: productId, updated_at: new Date().toISOString() })
+      .eq("slug", slug);
+    if (error) {
+      failed.push({
+        id: label,
+        reason: `Created in Dodo (${productId}) but not saved here: ${error.message}`,
+      });
     }
+  } catch (err) {
+    const { dodoDetail } = await import("@/lib/dodo.server");
+    failed.push({ id: label, reason: dodoDetail(err) || "Dodo update failed" });
   }
-
   return { done, failed, env, updatedPriceIds };
 }
 
 /**
- * An Emith top-up (emith_packs) as a one-time Paddle price: one step of the pack, bought in a
- * quantity of 1..max_quantity steps (the webhook grants requests times the quantity). Creates the
- * product and price when missing, keeps the amount and the quantity range in step, and stores the
- * price id in emith_packs.paddle_price_once.
+ * Keeps one published paid plan's product in Dodo (in the server's payment mode) in step with the
+ * pricing page, so the amount and renewal period a learner is charged always match it.
+ *
+ * Only what the pricing page sells is touched: a hidden plan is skipped (its product is left
+ * exactly as it is), a free plan is not sent, and one-time "lifetime" plans are not sold through
+ * Dodo. Nothing is archived or deleted here; that is done by hand in Dodo, never by this code.
  */
-async function syncEmithPackToPaddle(pack: Record<string, any>, env: Env): Promise<SyncResult> {
-  const done: string[] = [];
-  const failed: { id: string; reason: string }[] = [];
-  const label = `${pack.name} (${pack.requests} requests)`;
-  const cents = Number(pack.price_cents ?? 0);
-  const currency = String(pack.currency ?? "USD").toUpperCase();
-  const maxQty = Math.min(100, Math.max(1, Math.floor(Number(pack.max_quantity ?? 20)) || 20));
-  const quantity = { minimum: 1, maximum: maxQty };
-  if (cents <= 0) return { done, failed, env };
-  try {
-    const existing = pack.paddle_price_once ? await findPrice(env, pack.paddle_price_once) : null;
-    if (existing?.id && !existing.billing_cycle) {
-      await pay(env, `/prices/${existing.id}`, {
-        method: "PATCH",
-        body: JSON.stringify({
-          description: label,
-          unit_price: { amount: String(cents), currency_code: currency },
-          quantity,
-          status: "active",
-        }),
-      });
-      done.push(`${label}: Updated ${existing.id} to $${(cents / 100).toFixed(2)} a step`);
-      return { done, failed, env };
-    }
-    const product = await pay(env, "/products", {
-      method: "POST",
-      body: JSON.stringify({
-        name: pack.name,
-        description: `${pack.requests} Emith requests for every step, on top of a plan`,
-        tax_category: "standard",
-      }),
-    });
-    const productId = product?.data?.id;
-    if (!productId) throw new Error("Paddle did not return a product id");
-    const created = await pay(env, "/prices", {
-      method: "POST",
-      body: JSON.stringify({
-        product_id: productId,
-        name: pack.name,
-        description: label,
-        unit_price: { amount: String(cents), currency_code: currency },
-        quantity,
-      }),
-    });
-    const priceId = created?.data?.id;
-    if (!priceId) throw new Error("Paddle did not return a price id");
-    const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
-    const { error } = await (supabaseAdmin as any)
-      .from("emith_packs")
-      .update({ paddle_price_once: priceId, updated_at: new Date().toISOString() })
-      .eq("slug", pack.slug);
-    if (error) throw new Error(`Saved in Paddle (${priceId}) but not here: ${error.message}`);
-    done.push(`${label}: Created ${priceId} ($${(cents / 100).toFixed(2)} a step) in Paddle (${env})`);
-  } catch (e: any) {
-    failed.push({ id: label, reason: e?.message || "Paddle update failed" });
+async function syncPlanToDodo(plan: AdminPlan, env: Env): Promise<SyncResult> {
+  if (!plan.published) {
+    return {
+      done: [`${plan.name}: hidden from the pricing page, so its Dodo product was left as it is`],
+      failed: [],
+      env,
+      updatedPriceIds: {},
+    };
   }
-  return { done, failed, env, updatedPriceIds: {} };
+  if ((plan.billing_kind ?? "monthly") === "lifetime") {
+    return {
+      done: [],
+      failed: [
+        {
+          id: plan.name,
+          reason: "One-time packs are not sent to Dodo. Make it a recurring plan, or hide it.",
+        },
+      ],
+      env,
+      updatedPriceIds: {},
+    };
+  }
+  const cents = plan.price_cents ?? 0;
+  if (cents <= 0) return { done: [], failed: [], env, updatedPriceIds: {} };
+
+  const renews = periodWords(plan).renews;
+  const period = periodName(plan);
+  const label = `${period.charAt(0).toUpperCase()}${period.slice(1)} subscription`;
+  return await sendProductToDodo({
+    env,
+    table: "plans",
+    slug: plan.slug,
+    label,
+    savedId: productIdFor(plan, env),
+    name: plan.name,
+    description: plan.tagline || `${plan.name}, billed ${renews}`,
+    price: recurringPrice(plan),
+    metadata: { planSlug: plan.slug },
+    priceWords: `${amount(cents, plan.currency)} ${renews}`,
+  });
 }
 
-export type PaddleTargetInspection = {
-  key: "monthly" | "yearly" | "once";
+/**
+ * An Emith top-up (emith_packs) as a one-time Dodo product: one step of the pack (the webhook
+ * grants requests times the quantity bought). Creates the product when missing, keeps its name and
+ * amount in step, and stores the id in the pack's column for the server's payment mode.
+ */
+async function syncEmithPackToDodo(pack: Record<string, any>, env: Env): Promise<SyncResult> {
+  const label = `${pack.name} (${pack.requests} requests)`;
+  if (pack.active === false) {
+    return {
+      done: [`${label}: switched off, so its Dodo product was left as it is`],
+      failed: [],
+      env,
+      updatedPriceIds: {},
+    };
+  }
+  const cents = Number(pack.price_cents ?? 0);
+  if (cents <= 0) return { done: [], failed: [], env, updatedPriceIds: {} };
+  return await sendProductToDodo({
+    env,
+    table: "emith_packs",
+    slug: String(pack.slug),
+    label,
+    savedId: productIdFor(pack, env),
+    name: label,
+    description: `${pack.requests} Emith requests for every step, on top of a plan`,
+    price: oneTimePrice(pack),
+    metadata: { packSlug: String(pack.slug) },
+    priceWords: `${amount(cents, String(pack.currency ?? "USD"))} a step`,
+  });
+}
+
+export type DodoProductInspection = {
+  key: "product";
   label: string;
   configuredId: string;
   expectedCents: number;
   currency: string;
-  foundInPaddle: boolean;
-  paddlePriceId?: string;
-  paddleCents?: number;
-  paddleCurrency?: string;
-  paddleStatus?: string;
-  billingCycle?: { interval: string; frequency: number } | null;
+  foundInDodo: boolean;
+  dodoProductId?: string;
+  dodoName?: string;
+  dodoCents?: number;
+  dodoCurrency?: string;
+  /** How Dodo's price renews, in words ("every 3 months"). */
+  dodoPeriod?: string;
   status: "in_sync" | "desynced" | "not_found" | "error";
   message: string;
 };
 
-export type PaddlePlanInspection = {
+export type DodoPlanInspection = {
   slug: string;
   name: string;
   activeEnv: Env;
-  targets: PaddleTargetInspection[];
-  overallStatus: "in_sync" | "desynced" | "not_found" | "not_configured";
+  /** Dodo's name for activeEnv. */
+  mode: "test" | "live";
+  /** At most one: a plan has one product in each payment mode. */
+  targets: DodoProductInspection[];
+  overallStatus: "in_sync" | "desynced" | "not_found" | "not_configured" | "error";
+  /** Why there is nothing to compare, when overallStatus is "not_configured". */
+  note: string;
 };
 
-/** Inspect real-time prices directly from the Paddle API. */
-export const adminInspectPaddlePrices = createServerFn({ method: "POST" })
+/** Reads the selected plan's product straight from Dodo, in the server's payment mode. */
+export const adminInspectDodoProducts = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((d: unknown) =>
     z
       .object({
         slug: z.string().min(1),
-        environment: z.enum(["sandbox", "live", "auto"]).default("auto"),
+        // Kept for older callers; the mode is always the server's own.
+        environment: z.literal("auto").optional(),
       })
       .parse(d),
   )
-  .handler(async ({ data, context }): Promise<PaddlePlanInspection> => {
+  .handler(async ({ data, context }): Promise<DodoPlanInspection> => {
     await assertAdmin(context);
     const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
     const { data: row, error } = await (supabaseAdmin as any)
@@ -356,127 +361,103 @@ export const adminInspectPaddlePrices = createServerFn({ method: "POST" })
     if (error || !row) throw new Error("Plan not found");
 
     const plan = row as AdminPlan;
-    const env: Env = data.environment === "auto" ? getActiveServerPaddleEnv() : data.environment;
+    const env = await serverDodoEnv();
+    const mode = modeName(env);
+    const base = { slug: plan.slug, name: plan.name, activeEnv: env, mode };
 
-    const list: { key: "monthly" | "yearly" | "once"; label: string; id: string | null; cents: number }[] = [
-      {
-        key: "monthly",
-        label: `${periodName(plan).replace(/^./, (c) => c.toUpperCase())} Subscription`,
-        id: plan.paddle_price_monthly,
-        cents: plan.price_cents,
-      },
-      { key: "yearly", label: "Yearly Subscription", id: plan.paddle_price_yearly, cents: plan.yearly_cents },
-      { key: "once", label: "One-Time Pack", id: plan.paddle_price_once, cents: plan.once_cents },
-    ];
+    if ((plan.billing_kind ?? "monthly") === "lifetime") {
+      return {
+        ...base,
+        targets: [],
+        overallStatus: "not_configured",
+        note: "One-time packs are not sold through Dodo.",
+      };
+    }
+    if ((plan.price_cents ?? 0) <= 0) {
+      return {
+        ...base,
+        targets: [],
+        overallStatus: "not_configured",
+        note: "Free plan: nothing is sent to Dodo.",
+      };
+    }
+    const configuredId = productIdFor(plan, env);
+    if (!configuredId) {
+      return {
+        ...base,
+        targets: [],
+        overallStatus: "not_configured",
+        note: `No Dodo product is saved for ${mode} mode yet.`,
+      };
+    }
 
-    const targets: PaddleTargetInspection[] = [];
+    const period = periodName(plan);
+    const label = `${period.charAt(0).toUpperCase()}${period.slice(1)} subscription`;
+    const wanted = recurringPrice(plan);
+    const expectedCents = plan.price_cents;
+    const siteWords = `${amount(expectedCents, plan.currency)} ${periodWords(plan).renews}`;
+    let target: DodoProductInspection;
 
-    for (const item of list) {
-      if (!item.id) continue;
-      const expectedCents = item.cents;
-      try {
-        const isPri = item.id.startsWith("pri_");
-        const res = isPri
-          ? await pay(env, `/prices/${encodeURIComponent(item.id)}`)
-          : await pay(env, `/prices?external_id=${encodeURIComponent(item.id)}`);
-
-        const price = isPri ? res?.data : res?.data?.[0];
-        if (!price || !price.id) {
-          targets.push({
-            key: item.key,
-            label: item.label,
-            configuredId: item.id,
-            expectedCents,
-            currency: plan.currency,
-            foundInPaddle: false,
-            status: "not_found",
-            message: `Not found in Paddle (${env}) catalog`,
-          });
-          continue;
-        }
-
-        const paddleCents = price.unit_price?.amount ? Number(price.unit_price.amount) : 0;
-        const paddleCurrency = price.unit_price?.currency_code || plan.currency;
-        const billingCycle = price.billing_cycle ?? null;
-
-        const expectedCycle =
-          item.key === "monthly"
-            ? planBillingCycle(plan)
-            : item.key === "yearly"
-              ? { interval: "year", frequency: 1 }
-              : null;
-
-        const cycleMatches =
-          (!expectedCycle && !billingCycle) ||
-          (Boolean(expectedCycle) &&
-            Boolean(billingCycle) &&
-            billingCycle?.interval === expectedCycle?.interval &&
-            billingCycle?.frequency === expectedCycle?.frequency);
-
-        const inSync = paddleCents === expectedCents && cycleMatches;
-
-        let message = "";
-        if (inSync) {
-          const cycleLabel = expectedCycle
-            ? item.key === "monthly"
-              ? periodWords(plan).renews
-              : "yearly"
-            : "one-time";
-          message = `In sync ($${(paddleCents / 100).toFixed(2)} ${paddleCurrency} ${cycleLabel})`;
-        } else if (!cycleMatches && billingCycle?.frequency === 1 && billingCycle?.interval === "month") {
-          message = `Desynced: Paddle has legacy 1-Month ($${(paddleCents / 100).toFixed(2)}/mo). Website requires ${periodName(plan)} ($${(expectedCents / 100).toFixed(2)})`;
-        } else {
-          message = `Desynced: Paddle has $${(paddleCents / 100).toFixed(2)} ${paddleCurrency}, website has $${(expectedCents / 100).toFixed(2)} ${plan.currency}`;
-        }
-
-        targets.push({
-          key: item.key,
-          label: item.label,
-          configuredId: item.id,
+    try {
+      const product = await getDodoProduct(env, configuredId);
+      if (!product) {
+        target = {
+          key: "product",
+          label,
+          configuredId,
           expectedCents,
           currency: plan.currency,
-          foundInPaddle: true,
-          paddlePriceId: price.id,
-          paddleCents,
-          paddleCurrency,
-          paddleStatus: price.status,
-          billingCycle,
-          status: inSync ? "in_sync" : "desynced",
-          message,
-        });
-      } catch (err: any) {
-        targets.push({
-          key: item.key,
-          label: item.label,
-          configuredId: item.id,
+          foundInDodo: false,
+          status: "not_found",
+          message: `Not found in Dodo (${mode} mode)`,
+        };
+      } else {
+        const price = product.price ?? null;
+        const dodoCents = Number(price?.price ?? 0);
+        const dodoCurrency = String(price?.currency ?? plan.currency).toUpperCase();
+        const dodoPeriod = dodoPeriodWords(price);
+        const priceOk = priceMatches(product, wanted);
+        const nameOk = (product.name ?? "") === plan.name;
+        const dodoWords = `${amount(dodoCents, dodoCurrency)} ${dodoPeriod}`;
+        target = {
+          key: "product",
+          label,
+          configuredId,
           expectedCents,
           currency: plan.currency,
-          foundInPaddle: false,
-          status: "error",
-          message: err?.message || "Paddle lookup failed",
-        });
+          foundInDodo: true,
+          dodoProductId: product.product_id,
+          dodoName: product.name ?? undefined,
+          dodoCents,
+          dodoCurrency,
+          dodoPeriod,
+          status: priceOk && nameOk ? "in_sync" : "desynced",
+          message:
+            priceOk && nameOk
+              ? `In sync (${dodoWords})`
+              : !priceOk
+                ? `Desynced: Dodo has ${dodoWords}, website has ${siteWords}`
+                : `Desynced: Dodo calls it "${product.name ?? ""}", website calls it "${plan.name}"`,
+        };
       }
+    } catch (err) {
+      const { dodoDetail } = await import("@/lib/dodo.server");
+      target = {
+        key: "product",
+        label,
+        configuredId,
+        expectedCents,
+        currency: plan.currency,
+        foundInDodo: false,
+        status: "error",
+        message: dodoDetail(err) || "Dodo lookup failed",
+      };
     }
 
-    let overallStatus: PaddlePlanInspection["overallStatus"] = "in_sync";
-    if (targets.length === 0) {
-      overallStatus = "not_configured";
-    } else if (targets.some((t) => t.status === "desynced")) {
-      overallStatus = "desynced";
-    } else if (targets.some((t) => t.status === "not_found" || t.status === "error")) {
-      overallStatus = "not_found";
-    }
-
-    return {
-      slug: plan.slug,
-      name: plan.name,
-      activeEnv: env,
-      targets,
-      overallStatus,
-    };
+    return { ...base, targets: [target], overallStatus: target.status, note: "" };
   });
 
-/** Create or update one plan, and keep the payment catalog in step. */
+/** Create or update one plan, and keep its Dodo product in step. */
 export const adminSavePlan = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((d: unknown) => planSchema.parse(d))
@@ -489,35 +470,37 @@ export const adminSavePlan = createServerFn({ method: "POST" })
       .upsert({ ...planColumns(data), updated_at: new Date().toISOString() }, { onConflict: "slug" });
     if (error) throw new Error(error.message);
 
-    // Sync the saved row (it has billing_months, which the form does not send) to the catalog the
-    // site sells from. Only that one: each price column holds one environment's id.
-    const env = getActiveServerPaddleEnv();
+    // Sync the saved row (it has billing_months, which the form does not send) to Dodo in the
+    // server's payment mode. Only that mode: each product column holds one mode's id.
+    let env: Env = "sandbox";
     let sync: SyncResult = { done: [], failed: [], env };
     try {
+      env = await serverDodoEnv();
       const { data: saved } = await (supabaseAdmin as any)
         .from("plans")
         .select("*")
         .eq("slug", data.slug)
         .maybeSingle();
-      sync = await syncPlanToPaddle((saved ?? data) as AdminPlan, env);
+      sync = await syncPlanToDodo((saved ?? data) as AdminPlan, env);
     } catch (e: any) {
       sync = {
         done: [],
-        failed: [{ id: "all", reason: e?.message || "Catalog unreachable" }],
+        failed: [{ id: "all", reason: e?.message || "Dodo unreachable" }],
         env,
       };
     }
     return { ok: true, sync };
   });
 
-/** Re-send one plan's prices to the payment catalog on demand. */
+/** Re-send one plan to Dodo on demand, in the server's payment mode. */
 export const adminSyncPlanPrices = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((d: unknown) =>
     z
       .object({
         slug: z.string().min(1),
-        environment: z.enum(["sandbox", "live", "auto"]).default("auto"),
+        // Kept for older callers; the mode is always the server's own.
+        environment: z.literal("auto").optional(),
       })
       .parse(d),
   )
@@ -532,15 +515,15 @@ export const adminSyncPlanPrices = createServerFn({ method: "POST" })
     if (error) throw new Error(error.message);
     if (!row) throw new Error("That plan no longer exists.");
 
-    const env: Env = data.environment === "auto" ? getActiveServerPaddleEnv() : data.environment;
-    return await syncPlanToPaddle(row as AdminPlan, env);
+    const env = await serverDodoEnv();
+    return await syncPlanToDodo(row as AdminPlan, env);
   });
 
 /**
- * Sends every plan on the pricing page, and every active Emith top-up, to the catalog the site
- * sells from. Hidden plans are not touched. Runs only when the admin presses the button.
+ * Sends every plan on the pricing page, and every active Emith top-up, to Dodo in the server's
+ * payment mode. Hidden plans are not touched. Runs only when the admin presses the button.
  */
-export const adminReconcileAllPaddlePrices = createServerFn({ method: "POST" })
+export const adminSendAllToDodo = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .handler(async ({ context }) => {
     await assertAdmin(context);
@@ -553,12 +536,12 @@ export const adminReconcileAllPaddlePrices = createServerFn({ method: "POST" })
       .order("sort");
     if (error) throw new Error(error.message);
 
-    const env = getActiveServerPaddleEnv();
+    const env = await serverDodoEnv();
     const results: Array<{ slug: string; name: string; sync: SyncResult }> = [];
 
     for (const row of rows ?? []) {
       try {
-        const sync = await syncPlanToPaddle(row as AdminPlan, env);
+        const sync = await syncPlanToDodo(row as AdminPlan, env);
         results.push({ slug: row.slug, name: row.name, sync });
       } catch (e: any) {
         results.push({
@@ -566,7 +549,7 @@ export const adminReconcileAllPaddlePrices = createServerFn({ method: "POST" })
           name: row.name,
           sync: {
             done: [],
-            failed: [{ id: row.slug, reason: e?.message || "Reconciliation failed" }],
+            failed: [{ id: row.slug, reason: e?.message || "Sending to Dodo failed" }],
             env,
           },
         });
@@ -582,10 +565,10 @@ export const adminReconcileAllPaddlePrices = createServerFn({ method: "POST" })
       results.push({
         slug: pack.slug,
         name: pack.name,
-        sync: await syncEmithPackToPaddle(pack, env),
+        sync: await syncEmithPackToDodo(pack, env),
       });
     }
-    return { ok: true, env, results };
+    return { ok: true, env, mode: modeName(env), results };
   });
 
 /** Delete a plan; students on it fall back to Starter. */

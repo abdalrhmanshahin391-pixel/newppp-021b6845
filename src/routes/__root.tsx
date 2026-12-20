@@ -151,7 +151,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "dns-prefetch", href: "https://cdn.paddle.com" },
       // The site's Arabic face (regular), so Arabic text does not first show in the system font.
       // Only for a page shown in Arabic: elsewhere it is 72 KB fetched early that nothing uses.
       ...(loaderData?.language === "ar"

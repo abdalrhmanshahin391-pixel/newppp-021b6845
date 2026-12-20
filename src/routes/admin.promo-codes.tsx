@@ -20,11 +20,12 @@ import { guardRedirect } from "@/lib/guard-redirect";
 import {
   adminCreateDiscount,
   adminListDiscounts,
-  adminListPaddlePrices,
+  adminListDodoProducts,
   adminUpdateDiscount,
 } from "@/lib/promo.functions";
 import { adminListPlans } from "@/lib/plans-admin.functions";
-import { getPaddleEnvironment } from "@/lib/paddle";
+import { productIdFor, type PayEnv } from "@/lib/dodo-payments";
+import { periodName, periodSuffix } from "@/lib/plan-billing";
 
 export const Route = createFileRoute("/admin/promo-codes")({
   head: () => ({
@@ -41,8 +42,6 @@ export const Route = createFileRoute("/admin/promo-codes")({
   component: PromoCodesPage,
 });
 
-type Env = "sandbox" | "live";
-
 const SYMBOL: Record<string, string> = { USD: "$", EUR: "€", GBP: "£", JOD: "JD " };
 const money = (cents: number, currency = "USD") =>
   `${SYMBOL[currency] ?? `${currency} `}${(cents / 100).toFixed(cents % 100 === 0 ? 0 : 2)}`;
@@ -51,13 +50,12 @@ function PromoCodesPage() {
   const { isAdmin, loading } = useAuth();
   const navigate = useNavigate();
   const qc = useQueryClient();
-  const [env, setEnv] = useState<Env>(() => getPaddleEnvironment());
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [showAdvanced, setShowAdvanced] = useState(false);
 
   const list = useServerFn(adminListDiscounts);
   const listPlans = useServerFn(adminListPlans);
-  const listPrices = useServerFn(adminListPaddlePrices);
+  const listProducts = useServerFn(adminListDodoProducts);
   const create = useServerFn(adminCreateDiscount);
   const update = useServerFn(adminUpdateDiscount);
 
@@ -65,9 +63,10 @@ function PromoCodesPage() {
     if (!loading && !isAdmin) guardRedirect(navigate);
   }, [loading, isAdmin, navigate]);
 
+  // The payment mode is the server's own (DODO_PAYMENTS_ENVIRONMENT); the page only shows it.
   const codes = useQuery({
-    queryKey: ["promo-codes", env],
-    queryFn: () => list({ data: { environment: env } }),
+    queryKey: ["promo-codes"],
+    queryFn: () => list({ data: {} }),
     enabled: isAdmin,
   });
 
@@ -77,11 +76,16 @@ function PromoCodesPage() {
     enabled: isAdmin,
   });
 
-  const { data: paddlePrices = [] } = useQuery({
-    queryKey: ["admin-paddle-prices", env],
-    queryFn: () => listPrices({ data: { environment: env } }),
+  const products = useQuery({
+    queryKey: ["admin-dodo-products"],
+    queryFn: () => listProducts({ data: {} }),
     enabled: isAdmin,
   });
+  const dodoProducts = products.data?.products ?? [];
+
+  const env: PayEnv | null = codes.data?.env ?? products.data?.env ?? null;
+  const modeLabel = env === "live" ? "live" : env === "sandbox" ? "test" : "…";
+  const codeList = codes.data?.codes ?? [];
 
   const [selectedTargetKey, setSelectedTargetKey] = useState("all");
   const [planDropdownOpen, setPlanDropdownOpen] = useState(false);
@@ -103,75 +107,48 @@ function PromoCodesPage() {
     const list: Array<{
       key: string;
       label: string;
+      planSlug: string | null;
       planName: string;
-      interval: "All" | "3 Months" | "Yearly" | "One-Time";
+      interval: string;
       priceFormatted: string;
-      paddlePriceId: string | null;
-      category: "all" | "three_months" | "yearly" | "once";
+      dodoProductId: string | null;
+      category: "all" | "plan";
     }> = [
       {
         key: "all",
         label: "All plans (Universal)",
+        planSlug: null,
         planName: "All plans",
         interval: "All",
         priceFormatted: "Any plan",
-        paddlePriceId: null,
+        dodoProductId: null,
         category: "all",
       },
     ];
 
-    // 3-Month Subscription Plans
+    // Subscription plans: one Dodo product per plan in each payment mode.
     plans
       .filter((p) => (p.billing_kind ?? "monthly") !== "lifetime" && p.price_cents > 0)
       .forEach((p) => {
+        const period = periodName(p);
+        const interval = `${period.charAt(0).toUpperCase()}${period.slice(1)}`;
         list.push({
-          key: `${p.slug}:three_months`,
-          label: `${p.name} — 3 Months`,
+          key: `plan:${p.slug}`,
+          label: `${p.name} — ${interval}`,
+          planSlug: p.slug,
           planName: p.name,
-          interval: "3 Months",
-          priceFormatted: `${money(p.price_cents, p.currency)} / 3 mo`,
-          paddlePriceId: p.paddle_price_monthly,
-          category: "three_months",
-        });
-      });
-
-    // Yearly Subscription Plans
-    plans
-      .filter((p) => (p.billing_kind ?? "monthly") !== "lifetime" && p.yearly_cents > 0)
-      .forEach((p) => {
-        list.push({
-          key: `${p.slug}:yearly`,
-          label: `${p.name} — Yearly`,
-          planName: p.name,
-          interval: "Yearly",
-          priceFormatted: `${money(p.yearly_cents, p.currency)} / year`,
-          paddlePriceId: p.paddle_price_yearly,
-          category: "yearly",
-        });
-      });
-
-    // One-time Credit Packs
-    plans
-      .filter((p) => (p.billing_kind ?? "monthly") === "lifetime" && (p.once_cents ?? 0) > 0)
-      .forEach((p) => {
-        list.push({
-          key: `${p.slug}:once`,
-          label: `${p.name} — One-Time Pack`,
-          planName: p.name,
-          interval: "One-Time",
-          priceFormatted: `${money(p.once_cents ?? 0, p.currency)} once`,
-          paddlePriceId: p.paddle_price_once,
-          category: "once",
+          interval,
+          priceFormatted: `${money(p.price_cents, p.currency)}${periodSuffix(p)}`,
+          dodoProductId: env ? productIdFor(p, env) : null,
+          category: "plan",
         });
       });
 
     return list;
-  }, [plans]);
+  }, [plans, env]);
 
   const selectedTarget = planOptions.find((o) => o.key === selectedTargetKey) || planOptions[0]!;
-  const threeMonthsOptions = planOptions.filter((o) => o.category === "three_months");
-  const yearlyOptions = planOptions.filter((o) => o.category === "yearly");
-  const onceOptions = planOptions.filter((o) => o.category === "once");
+  const subscriptionOptions = planOptions.filter((o) => o.category === "plan");
 
   const [form, setForm] = useState({
     code: "",
@@ -192,14 +169,12 @@ function PromoCodesPage() {
     }
 
     const target = planOptions.find((o) => o.key === selectedTargetKey);
-    const restrictTo =
-      target && target.key !== "all" && target.paddlePriceId
-        ? [target.paddlePriceId]
-        : [];
+    // The server turns a plan into its Dodo product for the current payment mode.
+    const restrictTo = target && target.key !== "all" && target.planSlug ? [target.planSlug] : [];
 
-    if (selectedTargetKey !== "all" && (!target || !target.paddlePriceId)) {
+    if (selectedTargetKey !== "all" && (!target || (env && !target.dodoProductId))) {
       toast.error(
-        `The selected plan (${target?.planName || "plan"}) does not have a checkout price ID set yet. Please set one in Admin > Plans first.`,
+        `${target?.planName || "The selected plan"} has no Dodo product in ${modeLabel} mode yet. Send plans to Dodo first in Admin > Plans.`,
       );
       return;
     }
@@ -213,7 +188,6 @@ function PromoCodesPage() {
 
       await create({
         data: {
-          environment: env,
           code: cleanCode,
           description,
           type: form.type,
@@ -241,7 +215,7 @@ function PromoCodesPage() {
       });
       setSelectedTargetKey("all");
       setShowAdvanced(false);
-      qc.invalidateQueries({ queryKey: ["promo-codes", env] });
+      qc.invalidateQueries({ queryKey: ["promo-codes"] });
     } catch (err) {
       toast.error(err instanceof Error ? err.message : "Could not create that code");
     } finally {
@@ -259,8 +233,8 @@ function PromoCodesPage() {
 
   const act = async (id: string, patch: Record<string, unknown>) => {
     try {
-      await update({ data: { environment: env, id, ...(patch as any) } });
-      qc.invalidateQueries({ queryKey: ["promo-codes", env] });
+      await update({ data: { id, ...(patch as any) } });
+      qc.invalidateQueries({ queryKey: ["promo-codes"] });
     } catch (e) {
       toast.error(e instanceof Error ? e.message : "Could not update that code");
     }
@@ -270,7 +244,7 @@ function PromoCodesPage() {
     <div className="min-h-screen bg-white text-[#121117]">
       <SiteHeader />
       <main className="mx-auto max-w-4xl px-4 py-12 md:px-8">
-        {/* Header & Mode Switch */}
+        {/* Header & payment mode (set on the server) */}
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
             <span className="inline-flex items-center gap-2 rounded-full border border-black/[0.08] bg-white/70 px-4 py-1.5 text-[11px] font-black uppercase tracking-[0.2em] text-[#8a5200]">
@@ -282,17 +256,12 @@ function PromoCodesPage() {
             </p>
           </div>
           <div className="inline-flex rounded-full border border-black/[0.08] bg-white p-1 shadow-sm">
-            {(["sandbox", "live"] as Env[]).map((e) => (
-              <button
-                key={e}
-                onClick={() => setEnv(e)}
-                className={`rounded-full px-4 py-1.5 text-[13px] font-black transition-colors ${
-                  env === e ? "bg-[#121117] text-white" : "text-[#54546a] hover:bg-black/[0.05]"
-                }`}
-              >
-                {e === "sandbox" ? "Test mode" : "Live mode"}
-              </button>
-            ))}
+            <span
+              className="rounded-full bg-[#121117] px-4 py-1.5 text-[13px] font-black text-white"
+              title="Set on the server (DODO_PAYMENTS_ENVIRONMENT)"
+            >
+              Dodo {modeLabel} mode
+            </span>
           </div>
         </div>
 
@@ -413,13 +382,7 @@ function PromoCodesPage() {
                         Uzywa {selectedTarget.planName}
                       </span>
                       <span
-                        className={`rounded-full px-2.5 py-0.5 text-[11px] font-black shrink-0 ${
-                          selectedTarget.category === "three_months"
-                            ? "bg-amber-100 text-amber-900 border border-amber-200"
-                            : selectedTarget.category === "yearly"
-                              ? "bg-emerald-100 text-emerald-900 border border-emerald-200"
-                              : "bg-blue-100 text-blue-900 border border-blue-200"
-                        }`}
+                        className="rounded-full px-2.5 py-0.5 text-[11px] font-black shrink-0 bg-amber-100 text-amber-900 border border-amber-200"
                       >
                         {selectedTarget.interval}
                       </span>
@@ -463,14 +426,14 @@ function PromoCodesPage() {
                     {selectedTargetKey === "all" && <Check size={16} className="text-[#1a4ba8]" />}
                   </button>
 
-                  {/* 3-Month Plans */}
-                  {threeMonthsOptions.length > 0 && (
+                  {/* Subscription Plans */}
+                  {subscriptionOptions.length > 0 && (
                     <>
                       <div className="my-2 border-t border-black/[0.06]" />
                       <p className="px-3 py-1 text-[10.5px] font-black uppercase tracking-wider text-[#9a9aab]">
-                        3-Month Subscription Plans
+                        Subscription Plans
                       </p>
-                      {threeMonthsOptions.map((opt) => (
+                      {subscriptionOptions.map((opt) => (
                         <button
                           key={opt.key}
                           type="button"
@@ -485,76 +448,11 @@ function PromoCodesPage() {
                           <div className="flex items-center gap-2.5">
                             <span className="text-[13.5px] font-bold text-[#121117]">Uzywa {opt.planName}</span>
                             <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[10.5px] font-black text-amber-900 border border-amber-200">
-                              3 Months
+                              {opt.interval}
                             </span>
-                          </div>
-                          <div className="flex items-center gap-2">
-                            <span className="text-[12px] font-semibold text-[#6a697c]">{opt.priceFormatted}</span>
-                            {selectedTargetKey === opt.key && <Check size={15} className="text-[#1a4ba8]" />}
-                          </div>
-                        </button>
-                      ))}
-                    </>
-                  )}
-
-                  {/* Yearly Plans */}
-                  {yearlyOptions.length > 0 && (
-                    <>
-                      <div className="my-2 border-t border-black/[0.06]" />
-                      <p className="px-3 py-1 text-[10.5px] font-black uppercase tracking-wider text-[#9a9aab]">
-                        Yearly Subscription Plans
-                      </p>
-                      {yearlyOptions.map((opt) => (
-                        <button
-                          key={opt.key}
-                          type="button"
-                          onClick={() => {
-                            setSelectedTargetKey(opt.key);
-                            setPlanDropdownOpen(false);
-                          }}
-                          className={`flex w-full items-center justify-between rounded-xl px-3 py-2 text-left transition-colors ${
-                            selectedTargetKey === opt.key ? "bg-[#f4f4f8]" : "hover:bg-black/[0.04]"
-                          }`}
-                        >
-                          <div className="flex items-center gap-2.5">
-                            <span className="text-[13.5px] font-bold text-[#121117]">Uzywa {opt.planName}</span>
-                            <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10.5px] font-black text-emerald-900 border border-emerald-200">
-                              Yearly
-                            </span>
-                          </div>
-                          <div className="flex items-center gap-2">
-                            <span className="text-[12px] font-semibold text-[#6a697c]">{opt.priceFormatted}</span>
-                            {selectedTargetKey === opt.key && <Check size={15} className="text-[#1a4ba8]" />}
-                          </div>
-                        </button>
-                      ))}
-                    </>
-                  )}
-
-                  {/* One-Time Packs */}
-                  {onceOptions.length > 0 && (
-                    <>
-                      <div className="my-2 border-t border-black/[0.06]" />
-                      <p className="px-3 py-1 text-[10.5px] font-black uppercase tracking-wider text-[#9a9aab]">
-                        One-Time Credit Packs
-                      </p>
-                      {onceOptions.map((opt) => (
-                        <button
-                          key={opt.key}
-                          type="button"
-                          onClick={() => {
-                            setSelectedTargetKey(opt.key);
-                            setPlanDropdownOpen(false);
-                          }}
-                          className={`flex w-full items-center justify-between rounded-xl px-3 py-2 text-left transition-colors ${
-                            selectedTargetKey === opt.key ? "bg-[#f4f4f8]" : "hover:bg-black/[0.04]"
-                          }`}
-                        >
-                          <div className="flex items-center gap-2.5">
-                            <span className="text-[13.5px] font-bold text-[#121117]">Uzywa {opt.planName}</span>
-                            <span className="rounded-full bg-blue-100 px-2 py-0.5 text-[10.5px] font-black text-blue-900 border border-blue-200">
-                              Pack
-                            </span>
+                            {env && !opt.dodoProductId && (
+                              <span className="text-[10.5px] font-bold text-[#b3213f]">Not in Dodo yet</span>
+                            )}
                           </div>
                           <div className="flex items-center gap-2">
                             <span className="text-[12px] font-semibold text-[#6a697c]">{opt.priceFormatted}</span>
@@ -634,7 +532,7 @@ function PromoCodesPage() {
             {/* Create CTA */}
             <div className="mt-6 flex items-center justify-between border-t border-black/[0.06] pt-5">
               <span className="text-[13px] font-semibold text-[#54546a]">
-                Ready to publish in Paddle ({env === "sandbox" ? "Test" : "Live"})
+                Ready to publish in Dodo ({modeLabel})
               </span>
               <button
                 type="submit"
@@ -657,7 +555,7 @@ function PromoCodesPage() {
           <div className="flex items-center justify-between">
             <h2 className="font-display text-xl font-black">All active & past codes</h2>
             <span className="text-[13px] font-bold text-[#54546a]">
-              {(codes.data?.length ?? 0)} code{(codes.data?.length ?? 0) === 1 ? "" : "s"}
+              {codeList.length} code{codeList.length === 1 ? "" : "s"}
             </span>
           </div>
 
@@ -667,58 +565,29 @@ function PromoCodesPage() {
             <p className="mt-4 text-[#b3213f]">
               {(codes.error as Error).message || "Could not load codes."}
             </p>
-          ) : (codes.data?.length ?? 0) === 0 ? (
+          ) : codeList.length === 0 ? (
             <div className="mt-4 rounded-2xl border border-dashed border-black/15 bg-white/40 p-8 text-center text-[#54546a]">
-              No promo codes found in {env === "sandbox" ? "Test mode" : "Live mode"}. Create one above!
+              No promo codes found in Dodo {modeLabel} mode. Create one above!
             </div>
           ) : (
             <div className="mt-4 space-y-3">
-              {codes.data!.map((d) => {
+              {codeList.map((d) => {
                 const badge = (() => {
-                  if (!d.restrict_to || d.restrict_to.length === 0) {
+                  if (d.restrict_to.length === 0) {
                     return (
                       <span className="hidden rounded-full bg-black/[0.05] px-2.5 py-0.5 text-[11px] font-bold text-[#54546a] sm:inline-block">
                         All plans
                       </span>
                     );
                   }
-                  const id = d.restrict_to[0]!;
-                  const pp = paddlePrices.find((p) => p.id === id || p.externalId === id);
-                  const extId = pp?.externalId || id;
-                  const matchedPlan = plans.find(
-                    (p) =>
-                      p.paddle_price_monthly === extId ||
-                      p.paddle_price_yearly === extId ||
-                      p.paddle_price_once === extId ||
-                      p.paddle_price_monthly === id ||
-                      p.paddle_price_yearly === id ||
-                      p.paddle_price_once === id,
-                  );
-                  if (matchedPlan) {
-                    const is3m =
-                      matchedPlan.paddle_price_monthly === extId ||
-                      matchedPlan.paddle_price_monthly === id;
-                    const isYearly =
-                      matchedPlan.paddle_price_yearly === extId ||
-                      matchedPlan.paddle_price_yearly === id;
-                    const intervalLabel = is3m ? "3 Months" : isYearly ? "Yearly" : "Pack";
-                    const bgClass = is3m
-                      ? "bg-amber-100 text-amber-900 border border-[#f5b942]/70"
-                      : isYearly
-                        ? "bg-emerald-100 text-emerald-900 border border-[#7bc280]/70"
-                        : "bg-blue-100 text-blue-900 border border-[#a9c4f9]/70";
-
-                    return (
-                      <span
-                        className={`hidden rounded-full px-2.5 py-0.5 text-[11px] font-black sm:inline-block ${bgClass}`}
-                      >
-                        {matchedPlan.name} · {intervalLabel}
-                      </span>
-                    );
-                  }
+                  const names = d.restrict_to.map((id, i) => {
+                    const known = d.restricted_names[i];
+                    if (known && known !== id) return known;
+                    return dodoProducts.find((p) => p.id === id)?.name ?? id;
+                  });
                   return (
-                    <span className="hidden rounded-full bg-amber-50 border border-amber-200 px-2.5 py-0.5 text-[11px] font-bold text-amber-800 sm:inline-block">
-                      Single plan
+                    <span className="hidden rounded-full bg-amber-100 text-amber-900 border border-[#f5b942]/70 px-2.5 py-0.5 text-[11px] font-black sm:inline-block">
+                      {names.join(", ")}
                     </span>
                   );
                 })();
@@ -746,8 +615,8 @@ function PromoCodesPage() {
                       </button>
                       <span className="rounded-full bg-[#f4f4f8] px-3 py-1 text-[12px] font-black text-[#1a4ba8]">
                         {d.type === "percentage"
-                          ? `${d.amount}% off`
-                          : `$${(Number(d.amount) / 100).toFixed(2)} off`}
+                          ? `${d.percent ?? 0}% off`
+                          : `$${((d.amountCents ?? 0) / 100).toFixed(2)} off`}
                       </span>
                       {badge}
                     </div>
@@ -768,34 +637,24 @@ function PromoCodesPage() {
                           : "bg-black/[0.06] text-[#54546a]"
                       }`}
                     >
-                      {d.status}
+                      {d.status === "used_up" ? "used up" : d.status}
                     </span>
 
-                    {d.status === "active" && (
-                      <div className="flex items-center gap-1.5">
-                        <button
-                          type="button"
-                          onClick={() =>
-                            act(d.id, { enabled_for_checkout: !d.enabled_for_checkout })
-                          }
-                          className="rounded-full border border-black/10 px-3 py-1 text-[12px] font-bold text-[#54546a] transition-colors hover:bg-black/[0.05]"
-                        >
-                          {d.enabled_for_checkout ? "Pause" : "Resume"}
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => {
-                            if (!confirm(`Archive ${d.code}? Students will no longer be able to use it.`))
-                              return;
-                            act(d.id, { status: "archived" });
-                          }}
-                          className="grid h-8 w-8 place-items-center rounded-xl text-[#6a697c] transition-colors hover:bg-red-50 hover:text-red-600"
-                          title="Archive code"
-                        >
-                          <Archive size={15} />
-                        </button>
-                      </div>
-                    )}
+                    {/* Dodo has no pause switch; archiving removes the code for good. */}
+                    <div className="flex items-center gap-1.5">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          if (!confirm(`Archive ${d.code}? Students will no longer be able to use it.`))
+                            return;
+                          act(d.id, { status: "archived" });
+                        }}
+                        className="grid h-8 w-8 place-items-center rounded-xl text-[#6a697c] transition-colors hover:bg-red-50 hover:text-red-600"
+                        title="Archive code"
+                      >
+                        <Archive size={15} />
+                      </button>
+                    </div>
                   </div>
                 </div>
               );
