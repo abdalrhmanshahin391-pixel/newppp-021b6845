@@ -48,6 +48,7 @@ test("the footer renders real navigation and legal destinations in both directio
       "/terms",
       "/privacy-policy",
       "/refund-policy",
+      "/copyright",
       "/contact",
       "/settings?section=account",
       "/register",
