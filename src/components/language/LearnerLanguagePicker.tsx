@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { Check } from "lucide-react";
-import { useLang } from "@/components/LanguageProvider";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { useLearningLanguage } from "@/hooks/useLearningLanguage";
@@ -23,8 +22,8 @@ const OPTIONS: Record<LearnerLanguage, { native: string; en: string; ar: string;
 /**
  * «لغتك»: the language the learner speaks, so explanations, translations and Uzywa's help come in
  * it. A radio list of two, in the style of the learning-language picker. Choosing English moves
- * an English learner to German (English speakers learn German here) and offers to show the site
- * in English too; the site's language is never changed without asking.
+ * an English learner to German (English speakers learn German here). The site itself stays in
+ * English whatever is picked here.
  */
 export function LearnerLanguagePicker({
   onChosen,
@@ -35,11 +34,9 @@ export function LearnerLanguagePicker({
   firstTime?: boolean;
 }) {
   const ui = useUiLanguage();
-  const { setLang } = useLang();
   const { value, chosen, setValue } = useLearnerLanguage();
   const learning = useLearningLanguage();
   const [announce, setAnnounce] = useState("");
-  const [offerSite, setOfferSite] = useState(false);
 
   async function choose(next: LearnerLanguage) {
     if (next === value && (chosen || !firstTime)) {
@@ -62,7 +59,6 @@ export function LearnerLanguagePicker({
           : text(ui, "Uzywa will explain in English.", "يوزيوا رح تشرحلك بالإنجليزي.")
         : text(ui, "Uzywa will explain in Arabic.", "يوزيوا رح تشرحلك بالعربي."),
     );
-    setOfferSite(next !== ui);
     onChosen?.(next);
   }
 
@@ -121,18 +117,6 @@ export function LearnerLanguagePicker({
       >
         {announce}
       </p>
-      {offerSite ? (
-        <button
-          type="button"
-          className="rita-btn rita-btn-soft rita-btn-sm mt-2"
-          onClick={() => {
-            setLang(value);
-            setOfferSite(false);
-          }}
-        >
-          {value === "en" ? "Show the site in English too" : "اعرض الموقع بالعربي كمان"}
-        </button>
-      ) : null}
     </div>
   );
 }

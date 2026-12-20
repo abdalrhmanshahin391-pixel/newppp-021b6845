@@ -1,6 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
-import { getRequestHeader } from "@tanstack/react-start/server";
-import { languageFromCookie, type UiLanguage } from "./ui-language";
+import { SITE_LANGUAGE, type UiLanguage } from "./ui-language";
 
 export type SettingsRow = Record<string, string | number | boolean | null>;
 
@@ -16,7 +15,8 @@ export type BootstrapPayload = {
  */
 export const getSiteBootstrap = createServerFn({ method: "GET" }).handler(
   async (): Promise<BootstrapPayload> => {
-    const language = languageFromCookie(getRequestHeader("cookie")) ?? "en";
+    // The site is always English; an old Arabic cookie no longer changes the first frame.
+    const language = SITE_LANGUAGE;
     try {
       const { loadSiteBootstrap } = await import("./site-bootstrap.server");
       return { ...(await loadSiteBootstrap()), language };

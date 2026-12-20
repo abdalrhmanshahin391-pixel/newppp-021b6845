@@ -1,0 +1,307 @@
+/* The subscribers note (Dec 2026): Emith's tip card look, made bigger. The books page's black
+   (#0c0c10), a faint field of white marks over a blue glow, Emith waving at the top, white words,
+   one white pill to the plans and a quiet way out. The same card in the dialog and on a locked
+   service page. */
+.uz-lock-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  overflow-y: auto;
+  background: rgba(6, 6, 10, 0.62);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  animation: uz-lock-fade 0.2s ease-out both;
+}
+
+.uz-lock-card {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 28px;
+  background: #0c0c10;
+  color: #fff;
+  font-family: var(--font-sans);
+  box-shadow:
+    0 30px 80px -20px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(0, 0, 0, 0.2);
+  animation: uz-lock-in 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.uz-lock-card-page {
+  box-shadow: 0 24px 60px -24px rgba(12, 12, 16, 0.45);
+}
+
+.uz-lock-close {
+  position: absolute;
+  inset-inline-end: 14px;
+  top: 14px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  transition:
+    background-color 0.18s,
+    color 0.18s;
+}
+.uz-lock-close:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+.uz-lock-close:focus-visible,
+.uz-lock-go:focus-visible,
+.uz-lock-later:focus-visible {
+  outline: 2px solid #8eb6ff;
+  outline-offset: 3px;
+}
+
+/* Emith's stage: a blue glow rising from the bottom, marks fading out to the edges. */
+.uz-lock-stage {
+  position: relative;
+  height: 184px;
+  overflow: hidden;
+}
+.uz-lock-glow {
+  position: absolute;
+  inset: auto 50% -120px auto;
+  width: 340px;
+  height: 300px;
+  translate: 50% 0;
+  border-radius: 999px;
+  background: radial-gradient(
+    closest-side,
+    rgba(90, 160, 255, 0.95) 0%,
+    rgba(43, 111, 224, 0.75) 45%,
+    rgba(27, 63, 143, 0.35) 75%,
+    rgba(27, 63, 143, 0) 100%
+  );
+  filter: blur(2px);
+}
+.uz-lock-marks {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.55) 1px, transparent 1.4px);
+  background-size: 18px 18px;
+  background-position: center;
+  opacity: 0.35;
+  -webkit-mask-image: radial-gradient(ellipse 70% 90% at 50% 100%, #000 20%, transparent 75%);
+  mask-image: radial-gradient(ellipse 70% 90% at 50% 100%, #000 20%, transparent 75%);
+}
+.uz-lock-emith {
+  position: absolute;
+  bottom: -26px;
+  left: 50%;
+  width: 168px;
+  height: auto;
+  max-width: none;
+  translate: -50% 0;
+  image-rendering: pixelated;
+  user-select: none;
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.35));
+  animation: uz-lock-rise 0.5s 0.08s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+/* A small speech bubble beside her head. */
+.uz-lock-hello {
+  position: absolute;
+  top: 30px;
+  left: calc(50% + 62px);
+  padding: 7px 12px;
+  border-radius: 14px 14px 14px 4px;
+  background: #fff;
+  color: #0c0c10;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  box-shadow: 0 8px 20px -8px rgba(0, 0, 0, 0.5);
+  animation: uz-lock-pop 0.4s 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.uz-lock[dir="rtl"] .uz-lock-hello {
+  left: auto;
+  right: calc(50% + 62px);
+  border-radius: 14px 14px 4px 14px;
+}
+
+.uz-lock-words {
+  position: relative;
+  padding: 22px 28px 26px;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0) 60%);
+}
+.uz-lock-kicker {
+  margin: 0;
+  color: #8eb6ff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.uz-lock-title {
+  margin: 6px 0 0;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.uz-lock-body {
+  margin: 10px auto 0;
+  max-width: 36ch;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 15px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.uz-lock[dir="rtl"] .uz-lock-body {
+  line-height: 1.8;
+}
+
+/* The price, as a soft pill: the cheapest monthly plan, or a friendly line while it loads. */
+.uz-lock-price {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  margin: 18px auto 0;
+  padding: 12px 18px;
+  max-width: 320px;
+  border: 1px solid rgba(142, 182, 255, 0.28);
+  border-radius: 18px;
+  background: rgba(59, 130, 246, 0.12);
+}
+.uz-lock-price-main {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+.uz-lock-price-fit {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.uz-lock-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+}
+.uz-lock-go {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: #fff;
+  color: #0c0c10;
+  font-size: 16px;
+  font-weight: 800;
+  text-decoration: none;
+  transition:
+    background-color 0.18s,
+    transform 0.12s;
+}
+.uz-lock-go:hover {
+  background: #e8e8ee;
+}
+.uz-lock-go:active,
+.uz-lock-later:active {
+  transform: translateY(1px);
+}
+.uz-lock-arrow {
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.uz-lock-go:hover .uz-lock-arrow {
+  transform: translateX(3px);
+}
+.uz-lock[dir="rtl"] .uz-lock-arrow {
+  transform: scaleX(-1);
+}
+.uz-lock[dir="rtl"] .uz-lock-go:hover .uz-lock-arrow {
+  transform: scaleX(-1) translateX(3px);
+}
+.uz-lock-later {
+  min-height: 46px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 0.18s;
+}
+.uz-lock-later:hover {
+  color: #fff;
+}
+
+@media (max-width: 400px) {
+  .uz-lock-stage {
+    height: 164px;
+  }
+  .uz-lock-emith {
+    width: 150px;
+  }
+  .uz-lock-hello {
+    left: calc(50% + 52px);
+  }
+  .uz-lock[dir="rtl"] .uz-lock-hello {
+    right: calc(50% + 52px);
+  }
+  .uz-lock-words {
+    padding: 20px 20px 22px;
+  }
+  .uz-lock-title {
+    font-size: 23px;
+  }
+}
+
+@keyframes uz-lock-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes uz-lock-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+}
+@keyframes uz-lock-rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+@keyframes uz-lock-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6) translateY(6px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .uz-lock-backdrop,
+  .uz-lock-card,
+  .uz-lock-emith,
+  .uz-lock-hello {
+    animation: none;
+  }
+}
