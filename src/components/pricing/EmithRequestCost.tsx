@@ -70,7 +70,10 @@ const COPY = {
     ar: "إيمث بتحسب كل جواب حسب طوله الحقيقي. الجواب القصير بياخد جزء صغير من الطلب، والطويل بياخد أكثر شوي، وأغلب الأجوبة بتاخد أقل من طلب.",
     en: "Emith counts each answer by its real length. A short answer takes a small part of a request, a long one a little more, and most answers take less than one.",
   },
-  split: { ar: "طلب واحد ممكن يكفي لـ", en: "One request can cover" },
+  split: {
+    ar: "طلب واحد ممكن يكفي لهدول مع بعض",
+    en: "One request can cover all of these together",
+  },
   tools: { ar: "قديش بياخد كل جواب تقريباً", en: "About how much each answer takes" },
   scale: {
     ar: ["0", "نص طلب", "طلب كامل"],
