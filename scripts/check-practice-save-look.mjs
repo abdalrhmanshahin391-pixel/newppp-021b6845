@@ -179,7 +179,9 @@ try {
     const mine = page.getByRole("radiogroup", { name: "Your language" });
     await mine.waitFor({ timeout: 15000 });
     await page.waitForTimeout(300);
-    for (const pick of ["ar", "en"]) {
+    // Arabic is the default before any pick, and re-picking the ticked language saves nothing, so
+    // English is picked first and then Arabic.
+    for (const pick of ["en", "ar"]) {
       await mine.locator(`[data-value=${pick}]`).click();
       await page.waitForFunction(
         (want) => JSON.parse(localStorage.getItem("rita_learner_language") || "null") === want,
