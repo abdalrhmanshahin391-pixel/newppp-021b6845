@@ -1,5 +1,6 @@
 import { BooksReaderCard } from "@/components/pricing/BooksReaderCard";
 import { EmithTopUpCard } from "@/components/pricing/EmithTopUpCard";
+import { EmithRequestCost } from "@/components/pricing/EmithRequestCost";
 import { StudyTermPlans } from "@/components/pricing/StudyTermPlans";
 import { listEmithPacks } from "@/lib/emith-packs.functions";
 import { isPaidPlan, mainPack, packPrice, topUpHref, type EmithPack } from "@/lib/emith-packs";
@@ -622,6 +623,8 @@ function PricingPage() {
             ? "Lessons, books and Emith in writing, for less. No calls, no voice and no whiteboard."
             : "Calls with Uzywa every day, the whiteboard, and every study tool."}
         </p>
+
+        <EmithRequestCost voice={!withoutVoice} />
 
         {lifetime && (
           <p className="mt-4 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
