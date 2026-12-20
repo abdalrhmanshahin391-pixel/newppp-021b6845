@@ -175,9 +175,9 @@
   margin: 14px 0 0;
   color: #fff;
   font-family: var(--font-display);
-  font-size: 32px;
+  font-size: 30px;
   font-weight: 800;
-  line-height: 1.1;
+  line-height: 1.12;
   letter-spacing: -0.025em;
   text-wrap: balance;
 }
@@ -330,8 +330,9 @@
     width: 164px;
   }
   .uz-lock-hello {
-    top: 28px;
-    inset-inline-start: 20px;
+    top: 24px;
+    inset-inline-start: 14px;
+    padding: 7px 12px;
     font-size: 13px;
   }
   .uz-lock-words {

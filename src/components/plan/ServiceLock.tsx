@@ -30,7 +30,7 @@ const COPY = {
   },
   value: {
     ar: "أسعار لطيفة، وفي خطة على قدّ كل جيبة.",
-    en: "Friendly prices, with a plan for every pocket.",
+    en: "Friendly prices, and a plan for every pocket.",
   },
   hello: { ar: "أهلين!", en: "Hi there!" },
   plans: { ar: "شوف الخطط", en: "See the plans" },
