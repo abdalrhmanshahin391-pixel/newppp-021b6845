@@ -18,6 +18,8 @@ export const SELLER_NAME = "Abdlarhman Omar Ahmad Shaheen";
 export const SELLER_CITY = "Amman, Jordan";
 export const SUPPORT_REPLY = "within 2 business days";
 /** Days after any payment (first, renewal or top-up) in which we refund in full, no reason needed. */
+// The owner's choice (Dec 20 2026): 14 days. Requests come to us by email; Dodo Payments lets the
+// seller issue a refund for 30 days from the payment.
 export const REFUND_DAYS = 14;
 export const LEGAL_UPDATED = "20 December 2026";
 export const PRIVACY_UPDATED = "19 December 2026";
@@ -44,6 +46,7 @@ ${SITE_NAME} is an online language-learning service, delivered in your web brows
 - Emith, a written AI assistant that answers your questions about grammar, words and texts.
 - Word lists, flashcards and review tools that track your progress.
 - Study tools that turn notes, lectures and PDFs you upload into flashcards, short summaries and practice questions.
+Everything in ${SITE_NAME} is software you use on your own, at any time. There are no live classes, no human teachers or tutors, and no one-to-one sessions with a person. The voice in calls is a computer-generated voice; it does not copy or imitate any real person.
 ${SITE_NAME} is a learning aid. It is not a school or university and does not award recognised certificates, credits or exam results.
 
 4. Your account
@@ -148,11 +151,12 @@ To avoid future renewals, choose "Cancel subscription" in Settings, in the Billi
 An Emith top-up is covered by the same ${REFUND_DAYS}-day money-back guarantee, counted from the date of purchase. When it is refunded, the top-up's remaining requests are removed from your account.
 
 6. After ${REFUND_DAYS} days
-After ${REFUND_DAYS} days we still refund in full, whatever the date, when:
+After ${REFUND_DAYS} days, and up to 30 days after the payment, we still refund in full when:
 - you were charged twice for the same thing;
 - you paid but the plan or top-up was never added to your account and we could not fix it;
 - a paid feature you bought the plan for was unavailable for a long time and we could not fix it;
 - we close your account without a reason under the Terms, in which case we refund the unused part of the current billing period.
+We tell you when we issue such a refund. A request made after 30 days is answered by email, and we help however we can.
 
 7. Cancelling and your rights
 You can cancel future renewals at any time, with no fee and no reason needed. Your legal rights as a consumer are not affected by this policy.
