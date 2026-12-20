@@ -24,6 +24,7 @@ import {
 } from "@/lib/lesson-path-cache";
 
 import { CEFR, type Level } from "@/lib/rita-path-levels";
+import { uiText } from "@/lib/ui-language";
 
 const UUID = /^[0-9a-f-]{36}$/i;
 
@@ -75,7 +76,11 @@ function RitaLessonsPage() {
         await loadLessonPath(lessonPathKey(userId, language), () => pathFn({ data: { language } })),
       );
     } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "تعذّر تحميل الدروس.");
+      setError(
+        cause instanceof Error
+          ? cause.message
+          : uiText("Couldn't load the lessons.", "تعذّر تحميل الدروس."),
+      );
     }
   }, [pathFn, language, show, userId]);
 

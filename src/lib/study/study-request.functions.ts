@@ -7,7 +7,12 @@ import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { ACTION_INFO, RITA_ACTIONS, availableActions, type StudyAction } from "./study-actions";
 import { limitMessage, MAX_NOTE_CHARS } from "./study-limits";
-import { MAX_REQUEST_SEGMENTS, REFUSAL_TEXT, resolveSelection } from "./study-resolve";
+import {
+  MAX_REQUEST_SEGMENTS,
+  REFUSAL_TEXT,
+  REFUSAL_TEXT_EN,
+  resolveSelection,
+} from "./study-resolve";
 import { checkReplyQuote } from "./reply-quote";
 import { SHEET_MARKER } from "@/lib/rita-sheet";
 import { ASSISTANT_IDENTITY_PROMPT } from "@/lib/brand";
@@ -24,6 +29,8 @@ import {
   guideText,
   recentChat,
 } from "./lesson-question";
+import { getRequestHeader } from "@tanstack/react-start/server";
+import { languageFromCookie, pickText as say, type UiLanguage } from "@/lib/ui-language";
 
 const NOT_APPLIED = /could not find|does not exist|schema cache|PGRST20[0-9]|42883|42P01/i;
 
@@ -59,6 +66,7 @@ function parse<S extends z.ZodTypeAny>(schema: S, data: unknown): z.infer<S> {
 
 /** Counts one request against the limits; returns the refusal to send back, or null. */
 async function takeQuota(
+  ui: UiLanguage,
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   context: { supabase: any; userId: string },
   args: {
@@ -97,10 +105,18 @@ async function takeQuota(
       return {
         ok: false,
         code: "rate_limited",
-        message: limitMessage(quota.scope === "day" ? "day" : "minute"),
+        message: limitMessage(quota.scope === "day" ? "day" : "minute", ui),
         retryAfter: Number(quota.retry_after) || 60,
       };
-    return { ok: false, code: "failed", message: "ما قدرت أبعث الطلب. جرّب كمان شوي." };
+    return {
+      ok: false,
+      code: "failed",
+      message: say(
+        ui,
+        "I couldn't send the request. Try again in a bit.",
+        "ما قدرت أبعث الطلب. جرّب كمان شوي.",
+      ),
+    };
   }
   return null;
 }
@@ -112,6 +128,14 @@ const WRONG_KIND: Partial<Record<StudyAction, string>> = {
   why_form: "حدّد كلمة أو صيغة قصيرة من الدرس عشان نشرح ليش استخدمناها هون.",
   each_word: "حدّد جملة أو عبارة بالألماني من الدرس عشان نترجم كل كلمة فيها.",
 };
+const WRONG_KIND_EN: Partial<Record<StudyAction, string>> = {
+  word_by_word: "Select a sentence or phrase from the lesson so we can break down how it's built.",
+  common_mistake:
+    "Select a rule or sentence from the lesson so we can show a mistake related to it.",
+  why_form: "Select a word or short form from the lesson so we can explain why we used it here.",
+  each_word:
+    "Select a German sentence or phrase from the lesson so we can translate each word in it.",
+};
 
 /**
  * Checks the lesson and the selection on the server and counts the request (shared with the
@@ -121,6 +145,7 @@ export async function resolveRequest(
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   context: { supabase: any; userId: string },
   data: Omit<RequestData, "action"> & { action: StudyAction },
+  ui: UiLanguage,
 ) {
   const { loadStudyLesson } = await import("./study-lesson.server");
   const loaded = await loadStudyLesson(
@@ -131,24 +156,33 @@ export async function resolveRequest(
   );
   if (!loaded.ok)
     return {
-      result: { ok: false, code: "unavailable", message: "هاد الدرس مش متاح هلأ." } as const,
+      result: {
+        ok: false,
+        code: "unavailable",
+        message: say(ui, "This lesson isn't available right now.", "هاد الدرس مش متاح هلأ."),
+      } as const,
     };
   const { lesson, guide, preview } = loaded.data;
   const objectives = lesson.objectives.map((item) => item.text || item.text_ar).filter(Boolean);
   const resolved = resolveSelection(guide.content, data.selection, data.action, objectives);
   if (!resolved.ok)
     return {
-      result: { ok: false, code: "selection", message: REFUSAL_TEXT[resolved.code] } as const,
+      result: {
+        ok: false,
+        code: "selection",
+        message: say(ui, REFUSAL_TEXT_EN[resolved.code], REFUSAL_TEXT[resolved.code]),
+      } as const,
     };
 
   const wrongKind = WRONG_KIND[data.action];
   if (wrongKind && !availableActions(resolved.kind).includes(data.action)) {
-    return { result: { ok: false, code: "selection", message: wrongKind } as const };
+    const message = say(ui, WRONG_KIND_EN[data.action] ?? wrongKind, wrongKind);
+    return { result: { ok: false, code: "selection", message } as const };
   }
 
   // Previews by an admin save nothing and count nothing.
   if (!preview) {
-    const refused = await takeQuota(context, {
+    const refused = await takeQuota(ui, context, {
       requestId: data.requestId,
       lessonId: lesson.id,
       guideId: guide.id,
@@ -168,7 +202,8 @@ export const resolveStudyRequest = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => parse(RequestInput, data))
   .handler(async ({ data, context }): Promise<StudyRequestResult> => {
-    const outcome = await resolveRequest(context, data);
+    const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
+    const outcome = await resolveRequest(context, data, ui);
     if ("result" in outcome) return outcome.result as StudyRequestResult;
     const { resolved } = outcome;
     return {
@@ -193,15 +228,33 @@ export const studyExplainText = createServerFn({ method: "POST" })
     ),
   )
   .handler(async ({ data, context }): Promise<StudyRequestResult | { ok: true; text: string }> => {
+    const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
     // Subscribers only (src/lib/service-access.ts).
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     if (!TEXT_ACTIONS[data.action])
-      return { ok: false, code: "failed", message: "ابدأ مع يوزيوا عشان تعمل هاد بالصوت." };
-    const outcome = await resolveRequest(context, { ...data, channel: "text" });
+      return {
+        ok: false,
+        code: "failed",
+        message: say(
+          ui,
+          "Start with Uzywa to do this by voice.",
+          "ابدأ مع يوزيوا عشان تعمل هاد بالصوت.",
+        ),
+      };
+    const outcome = await resolveRequest(context, { ...data, channel: "text" }, ui);
     if ("result" in outcome) return outcome.result as StudyRequestResult;
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
-    if (!key) return { ok: false, code: "failed", message: "يوزيوا مش متاحة هلأ. جرّب كمان شوي." };
+    if (!key)
+      return {
+        ok: false,
+        code: "failed",
+        message: say(
+          ui,
+          "Uzywa isn't available right now. Try again in a bit.",
+          "يوزيوا مش متاحة هلأ. جرّب كمان شوي.",
+        ),
+      };
     const { startEmithMeter } = await import("@/lib/emith-meter.server");
     const meter = await startEmithMeter(context, "study_text");
     if (!meter.ok) return { ok: false, code: "failed", message: meter.message };
@@ -222,19 +275,51 @@ export const studyExplainText = createServerFn({ method: "POST" })
           signal: AbortSignal.timeout(15_000),
         });
         if (response.status === 429)
-          return { ok: false, code: "failed", message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
+          return {
+            ok: false,
+            code: "failed",
+            message: say(
+              ui,
+              "Uzywa is a little busy. Try again in a moment.",
+              "يوزيوا مشغولة شوي. جرّب كمان لحظات.",
+            ),
+          };
         if (!response.ok)
-          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+          return {
+            ok: false,
+            code: "failed",
+            message: say(
+              ui,
+              "Uzywa took too long to answer. Try again.",
+              "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+            ),
+          };
         const json = await response.json();
         const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
         if (!text)
-          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+          return {
+            ok: false,
+            code: "failed",
+            message: say(
+              ui,
+              "Uzywa took too long to answer. Try again.",
+              "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+            ),
+          };
         return {
           ok: true,
           text: tidyHelperAnswer(data.action, text, data.language === "en").slice(0, 3000),
         };
       } catch {
-        return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+        return {
+          ok: false,
+          code: "failed",
+          message: say(
+            ui,
+            "Uzywa took too long to answer. Try again.",
+            "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+          ),
+        };
       }
     });
   });
@@ -264,6 +349,7 @@ async function checkReplyRequest(
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   context: { supabase: any; userId: string },
   data: z.infer<typeof ReplyInput>,
+  ui: UiLanguage,
 ): Promise<ReplyRequestResult> {
   const { loadStudyLesson } = await import("./study-lesson.server");
   const loaded = await loadStudyLesson(
@@ -272,12 +358,17 @@ async function checkReplyRequest(
     data.lessonId,
     data.preview,
   );
-  if (!loaded.ok) return { ok: false, code: "unavailable", message: "هاد الدرس مش متاح هلأ." };
+  if (!loaded.ok)
+    return {
+      ok: false,
+      code: "unavailable",
+      message: say(ui, "This lesson isn't available right now.", "هاد الدرس مش متاح هلأ."),
+    };
   const checked = checkReplyQuote(data.quote, data.reply);
   if (!checked.ok) return { ok: false, code: "selection", message: checked.message };
   const { lesson, guide, preview } = loaded.data;
   if (!preview) {
-    const refused = await takeQuota(context, {
+    const refused = await takeQuota(ui, context, {
       requestId: data.requestId,
       lessonId: lesson.id,
       guideId: guide.id,
@@ -297,7 +388,11 @@ export const resolveReplyRequest = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => parse(ReplyInput, data))
   .handler(async ({ data, context }): Promise<ReplyRequestResult> =>
-    checkReplyRequest(context, { ...data, channel: "voice" }),
+    checkReplyRequest(
+      context,
+      { ...data, channel: "voice" },
+      languageFromCookie(getRequestHeader("cookie")) ?? "en",
+    ),
   );
 
 function replySystemPrompt(language: string): string {
@@ -318,13 +413,23 @@ export const studyExplainReplyText = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => parse(ReplyInput, data))
   .handler(async ({ data, context }): Promise<ReplyRequestResult | { ok: true; text: string }> => {
+    const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
     // Subscribers only (src/lib/service-access.ts).
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
-    const checked = await checkReplyRequest(context, { ...data, channel: "text" });
+    const checked = await checkReplyRequest(context, { ...data, channel: "text" }, ui);
     if (!checked.ok) return checked;
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
-    if (!key) return { ok: false, code: "failed", message: "يوزيوا مش متاحة هلأ. جرّب كمان شوي." };
+    if (!key)
+      return {
+        ok: false,
+        code: "failed",
+        message: say(
+          ui,
+          "Uzywa isn't available right now. Try again in a bit.",
+          "يوزيوا مش متاحة هلأ. جرّب كمان شوي.",
+        ),
+      };
     const { startEmithMeter } = await import("@/lib/emith-meter.server");
     const meter = await startEmithMeter(context, "study_reply");
     if (!meter.ok) return { ok: false, code: "failed", message: meter.message };
@@ -357,20 +462,52 @@ export const studyExplainReplyText = createServerFn({ method: "POST" })
           signal: AbortSignal.timeout(15_000),
         });
         if (response.status === 429)
-          return { ok: false, code: "failed", message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
+          return {
+            ok: false,
+            code: "failed",
+            message: say(
+              ui,
+              "Uzywa is a little busy. Try again in a moment.",
+              "يوزيوا مشغولة شوي. جرّب كمان لحظات.",
+            ),
+          };
         if (!response.ok)
-          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+          return {
+            ok: false,
+            code: "failed",
+            message: say(
+              ui,
+              "Uzywa took too long to answer. Try again.",
+              "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+            ),
+          };
         const json = await response.json();
         const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
         if (!text)
-          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+          return {
+            ok: false,
+            code: "failed",
+            message: say(
+              ui,
+              "Uzywa took too long to answer. Try again.",
+              "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+            ),
+          };
         const tidy =
           data.action === "explain_reply"
             ? text
             : tidyHelperAnswer(data.action, text, data.language === "en");
         return { ok: true, text: tidy.slice(0, 3000) };
       } catch {
-        return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+        return {
+          ok: false,
+          code: "failed",
+          message: say(
+            ui,
+            "Uzywa took too long to answer. Try again.",
+            "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+          ),
+        };
       }
     });
   });
@@ -400,10 +537,16 @@ export const studyAskText = createServerFn({ method: "POST" })
       data,
       context,
     }): Promise<{ ok: true; text: string } | Extract<StudyRequestResult, { ok: false }>> => {
+      const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
       // Subscribers only (src/lib/service-access.ts).
       await (await import("@/lib/service-access.server")).assertServiceAccess(context);
       const question = cleanQuestion(data.question);
-      if (!question) return { ok: false, code: "failed", message: "اكتب سؤالك أول." };
+      if (!question)
+        return {
+          ok: false,
+          code: "failed",
+          message: say(ui, "Write your question first.", "اكتب سؤالك أول."),
+        };
       const { loadStudyLesson } = await import("./study-lesson.server");
       const loaded = await loadStudyLesson(
         context.supabase,
@@ -411,10 +554,15 @@ export const studyAskText = createServerFn({ method: "POST" })
         data.lessonId,
         data.preview,
       );
-      if (!loaded.ok) return { ok: false, code: "unavailable", message: "هاد الدرس مش متاح هلأ." };
+      if (!loaded.ok)
+        return {
+          ok: false,
+          code: "unavailable",
+          message: say(ui, "This lesson isn't available right now.", "هاد الدرس مش متاح هلأ."),
+        };
       const { lesson, guide, preview } = loaded.data;
       if (!preview) {
-        const refused = await takeQuota(context, {
+        const refused = await takeQuota(ui, context, {
           requestId: data.requestId,
           lessonId: lesson.id,
           guideId: guide.id,
@@ -436,7 +584,15 @@ export const studyAskText = createServerFn({ method: "POST" })
       const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
       const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
       if (!key)
-        return { ok: false, code: "failed", message: "يوزيوا مش متاحة هلأ. جرّب كمان شوي." };
+        return {
+          ok: false,
+          code: "failed",
+          message: say(
+            ui,
+            "Uzywa isn't available right now. Try again in a bit.",
+            "يوزيوا مش متاحة هلأ. جرّب كمان شوي.",
+          ),
+        };
       const { startEmithMeter } = await import("@/lib/emith-meter.server");
       const meter = await startEmithMeter(context, "study_ask");
       if (!meter.ok) return { ok: false, code: "failed", message: meter.message };
@@ -463,16 +619,48 @@ export const studyAskText = createServerFn({ method: "POST" })
             signal: AbortSignal.timeout(15_000),
           });
           if (response.status === 429)
-            return { ok: false, code: "failed", message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
+            return {
+              ok: false,
+              code: "failed",
+              message: say(
+                ui,
+                "Uzywa is a little busy. Try again in a moment.",
+                "يوزيوا مشغولة شوي. جرّب كمان لحظات.",
+              ),
+            };
           if (!response.ok)
-            return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+            return {
+              ok: false,
+              code: "failed",
+              message: say(
+                ui,
+                "Uzywa took too long to answer. Try again.",
+                "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+              ),
+            };
           const json = await response.json();
           const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
           if (!text)
-            return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+            return {
+              ok: false,
+              code: "failed",
+              message: say(
+                ui,
+                "Uzywa took too long to answer. Try again.",
+                "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+              ),
+            };
           return { ok: true, text: text.slice(0, 3000) };
         } catch {
-          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+          return {
+            ok: false,
+            code: "failed",
+            message: say(
+              ui,
+              "Uzywa took too long to answer. Try again.",
+              "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+            ),
+          };
         }
       });
     },

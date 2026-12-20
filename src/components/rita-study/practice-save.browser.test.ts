@@ -83,6 +83,8 @@ import { setLanguageScope } from "@/lib/language-scope";
 import { PracticeSave } from "@/components/rita-study/PracticeSave";
 import { useLearningTray } from "@/components/rita/useLearningTray";
 import { useStudySubjects } from "@/lib/use-study-subjects";
+import { I18nextProvider } from "react-i18next";
+import { createUiI18n } from "@/i18n";
 
 const cards = [
   { front: "der Hund", back: "الكلب", note: "die Hunde" },
@@ -128,12 +130,17 @@ function Styles() {
   });
 }
 
+// The save panel follows the site's language. The site is always English now, but this test has
+// always read the Arabic words, so it renders the panel in Arabic directly (no LanguageProvider,
+// which would put the page back in English).
+document.documentElement.lang = "ar";
+const arabic = createUiI18n("ar");
 function App() {
-  return h("div", { dir: "rtl" },
+  return h(I18nextProvider, { i18n: arabic }, h("div", { dir: "rtl" },
     h("section", { id: "cards" }, h(PracticeSave, { kind: "cards", cards, questions: [], source })),
     h("section", { id: "questions" }, h(PracticeSave, { kind: "questions", cards: [], questions, source })),
     h("section", { id: "styles" }, h(Styles)),
-    h(Tray));
+    h(Tray)));
 }
 setLanguageScope({ active: "de", legacy: "de" });
 createRoot(document.getElementById("root")).render(h(App));

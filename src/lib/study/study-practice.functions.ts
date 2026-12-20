@@ -21,6 +21,8 @@ import {
   type StudyCard,
   type StudyMcq,
 } from "./study-practice";
+import { getRequestHeader } from "@tanstack/react-start/server";
+import { languageFromCookie, type UiLanguage } from "@/lib/ui-language";
 
 const PracticeInput = z.object({
   lessonId: z.string().uuid(),
@@ -105,15 +107,16 @@ export const studyMakeCards = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator(parse)
   .handler(async ({ data, context }): Promise<CardsResult> => {
+    const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
     // Subscribers only (src/lib/service-access.ts).
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const key = await practiceKey();
     if (!key) return NO_KEY;
-    const outcome = await resolveRequest(context, {
-      ...data,
-      action: "make_cards",
-      channel: "text",
-    });
+    const outcome = await resolveRequest(
+      context,
+      { ...data, action: "make_cards", channel: "text" },
+      ui,
+    );
     if ("result" in outcome) return outcome.result as Failure;
     const meter = await emithMeter(context, "cards");
     if (!meter.ok) return meter;
@@ -143,15 +146,16 @@ export const studyMakeMcq = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator(parse)
   .handler(async ({ data, context }): Promise<McqResult> => {
+    const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
     // Subscribers only (src/lib/service-access.ts).
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const key = await practiceKey();
     if (!key) return NO_KEY;
-    const outcome = await resolveRequest(context, {
-      ...data,
-      action: "make_mcq",
-      channel: "text",
-    });
+    const outcome = await resolveRequest(
+      context,
+      { ...data, action: "make_mcq", channel: "text" },
+      ui,
+    );
     if ("result" in outcome) return outcome.result as Failure;
     const meter = await emithMeter(context, "mcq");
     if (!meter.ok) return meter;

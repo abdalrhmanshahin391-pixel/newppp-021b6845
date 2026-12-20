@@ -49,7 +49,7 @@ import type { LearningItem } from "@/lib/rita-learning";
 import type { PracticeAction, SelectionKind, StudyAction } from "@/lib/study/study-actions";
 import {
   cardStylesFor,
-  PRACTICE_NOTE,
+  practiceNote,
   practiceTitle,
   type CardStyle,
   type StudyCard,
@@ -610,8 +610,8 @@ export function FreeTalkEmith({
             orbButton.current?.focus({ preventScroll: true });
           }}
         >
-          <div className="edith-premium st-practice-window" dir="rtl">
-            <p className="st-practice-window-note">{PRACTICE_NOTE}</p>
+          <div className="edith-premium st-practice-window" dir={learner.t("rtl", "ltr")}>
+            <p className="st-practice-window-note">{practiceNote(learner.value)}</p>
             <StudyPracticeBody
               key={practiceView.id}
               view={practiceView}

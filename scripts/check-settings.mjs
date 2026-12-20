@@ -218,6 +218,12 @@ async function section(page, key, lang = "en") {
 async function screenshot(page, name) {
   await page.evaluate(() => document.fonts.ready);
   await page.screenshot({ path: resolve(out, engine + "-" + name + ".png"), fullPage: true });
+  // Small copies of the Languages section in the job log (PRINT_PREVIEW=1), for readers who
+  // can't download the artifact.
+  if (process.env.PRINT_PREVIEW && name.endsWith("-languages") && engine === "chromium") {
+    const jpg = await page.screenshot({ type: "jpeg", quality: 60, fullPage: true });
+    console.log(`PREVIEW ${name} ${jpg.toString("base64")}`);
+  }
 }
 try {
   for (const width of [390, 768, 1280])

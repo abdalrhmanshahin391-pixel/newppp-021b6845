@@ -4,6 +4,7 @@ import { splitSheet } from "@/lib/rita-sheet";
 import { parseParagraph, splitParagraphs, textDirection, type ChatSegment } from "./chat-text";
 import { revealTokens } from "./chat-reveal";
 import { RitaSheet } from "./RitaSheet";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
 import "./chat-reveal.css";
 
 /** A line being written: how many of its pieces show, and from which piece on they fade in
@@ -34,6 +35,7 @@ export function ChatText({
    */
   reveal?: ChatReveal;
 }) {
+  const ui = useUiLanguage();
   // A long answer: the spoken sentence, then the written sheet laid out like the guide.
   const { speech, sheet } = splitSheet(text);
   if (sheet || speech !== text) {
@@ -53,7 +55,9 @@ export function ChatText({
       <div className={className}>
         {heard && <ChatText text={heard} onPhrase={onPhrase} />}
         <div className="mt-1 border-l-2 border-[var(--pp-line)] pl-3 opacity-45">
-          <span className="mb-1 block text-xs font-semibold">توقفت هنا</span>
+          <span className="mb-1 block text-xs font-semibold">
+            {ui === "ar" ? "توقفت هنا" : "Stopped here"}
+          </span>
           <ChatText text={unheard} onPhrase={onPhrase} />
         </div>
       </div>

@@ -9,7 +9,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import {
   HIGHLIGHT_COLORS,
-  HIGHLIGHT_COLOR_NAMES,
+  highlightColorName,
   inBookOrder,
   type Highlight,
   type HighlightColor,
@@ -111,7 +111,7 @@ export function NotebookPage({ enabled }: { enabled: boolean }) {
           {all.length > 0 && (
             <p className="nbp-count">
               {t(
-                `${all.length} highlights · ${notes} notes · ${groups.length} ${groups.length === 1 ? "book" : "books"}`,
+                `${all.length} ${all.length === 1 ? "highlight" : "highlights"} · ${notes} ${notes === 1 ? "note" : "notes"} · ${groups.length} ${groups.length === 1 ? "book" : "books"}`,
                 `${all.length} تظليل · ${notes} ملاحظة · ${groups.length} ${groups.length === 1 ? "كتاب" : "كتب"}`,
               )}
             </p>
@@ -138,8 +138,8 @@ export function NotebookPage({ enabled }: { enabled: boolean }) {
                 className="nbp-dot"
                 data-color={c}
                 aria-pressed={filter === c}
-                aria-label={HIGHLIGHT_COLOR_NAMES[c]}
-                title={HIGHLIGHT_COLOR_NAMES[c]}
+                aria-label={highlightColorName(c, ui)}
+                title={highlightColorName(c, ui)}
                 onClick={() => setFilter(filter === c ? "all" : c)}
               />
             ))}
@@ -228,6 +228,7 @@ export function NotebookPage({ enabled }: { enabled: boolean }) {
 }
 
 function Row({ h }: { h: Highlight }) {
+  const ui = useUiLanguage();
   return (
     <>
       <span className="bkr-nb-bar" aria-hidden="true" />
@@ -241,7 +242,7 @@ function Row({ h }: { h: Highlight }) {
           </span>
         )}
       </span>
-      <span className="bkr-nb-page">ص {h.page}</span>
+      <span className="bkr-nb-page">{ui === "ar" ? `ص ${h.page}` : `p. ${h.page}`}</span>
     </>
   );
 }

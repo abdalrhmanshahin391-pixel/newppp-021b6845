@@ -387,7 +387,10 @@ export function LibraryPage({
           ? levels[0]
           : `${levels[0]}–${levels[levels.length - 1]}`
         : null,
-      label: t(`${total} books in the library`, `${total} كتاب بالمكتبة`),
+      label: t(
+        `${total} ${total === 1 ? "book" : "books"} in the library`,
+        `${total} كتاب بالمكتبة`,
+      ),
     };
   }, [discover.data?.total, facetsOnly.data, ui]);
 
@@ -1171,7 +1174,7 @@ function Featured({
           <span className="bk-chip is-level">{book.level}</span>
           {book.pages && (
             <span className="bk-chip">
-              {book.pages} {t("pages", "صفحة")}
+              {book.pages} {t(book.pages === 1 ? "page" : "pages", "صفحة")}
             </span>
           )}
           {hours && (

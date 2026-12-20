@@ -227,7 +227,7 @@ export function BookSheet({
             <span className="bk-chip is-level">{book.level}</span>
             {book.pages && (
               <span className="bk-chip">
-                {book.pages} {t("pages", "صفحة")}
+                {book.pages} {t(book.pages === 1 ? "page" : "pages", "صفحة")}
               </span>
             )}
             {hours && (

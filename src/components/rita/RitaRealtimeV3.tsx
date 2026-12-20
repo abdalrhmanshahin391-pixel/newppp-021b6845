@@ -2393,7 +2393,12 @@ export function RitaRealtimeV3({
     const chatting = freeTalk
       ? callOpen || turns.length > 0
       : active || starting || turns.length > 0;
-    const stateWord = voiceStateWord(historyLoading ? "connecting" : connectionPhase, mood, muted);
+    const stateWord = voiceStateWord(
+      historyLoading ? "connecting" : connectionPhase,
+      mood,
+      muted,
+      lt("ar", "en") === "ar",
+    );
     const callWindowState: CallWindowState = !cardPlace
       ? "pick"
       : connectionPhase === "failed"
@@ -3162,7 +3167,7 @@ export function RitaRealtimeV3({
                 <div className="rounded-2xl bg-[var(--pp-accent-soft)] px-4 py-3 text-[15px] font-semibold text-[var(--pp-accent-text)]">
                   {lesson.error}{" "}
                   <Link to="/rita-lessons" className="underline">
-                    العودة إلى المسار
+                    {lt("العودة إلى المسار", "Back to the path")}
                   </Link>
                 </div>
               )}
@@ -3226,7 +3231,7 @@ export function RitaRealtimeV3({
                   {historyLoading
                     ? "Loading conversation…"
                     : lessonId
-                      ? "ابدأ الدرس مع يوزيوا"
+                      ? lt("ابدأ الدرس مع يوزيوا", "Start the lesson with Uzywa")
                       : "Start talking"}
                 </button>
               </div>

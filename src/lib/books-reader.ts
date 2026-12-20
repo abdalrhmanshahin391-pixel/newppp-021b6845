@@ -556,14 +556,24 @@ export function secondsPerPage(samples: number[]): number | null {
   return recent.reduce((sum, s) => sum + s, 0) / recent.length;
 }
 
-/** "باقي ≈ 6 دقايق بالفصل" and the like, or null when there is nothing to say. */
+/**
+ * "باقي ≈ 6 دقايق بالفصل" ("≈ 6 minutes left in the chapter") and the like, in the site's
+ * language, or null when there is nothing to say.
+ */
 export function minutesLeftLabel(
   pagesLeft: number,
   perPage: number | null,
   toEnd: boolean,
+  ui: "en" | "ar",
 ): string | null {
   if (perPage === null || pagesLeft < 1) return null;
   const minutes = Math.round((pagesLeft * perPage) / 60);
+  if (ui === "en") {
+    const place = toEnd ? "in the book" : "in the chapter";
+    if (minutes < 1) return `Under a minute left ${place}`;
+    if (minutes === 1) return `≈ 1 minute left ${place}`;
+    return `≈ ${minutes} minutes left ${place}`;
+  }
   const where = toEnd ? "للآخر" : "بالفصل";
   if (minutes < 1) return `باقي أقل من دقيقة ${where}`;
   if (minutes === 1) return `باقي ≈ دقيقة ${where}`;

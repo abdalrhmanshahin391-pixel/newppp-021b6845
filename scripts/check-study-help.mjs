@@ -548,7 +548,10 @@ if (process.argv.includes("--check")) {
         await page.evaluate(() => {
           window.qaAudio = [];
         });
-        const hold = page.getByRole("button", { name: /اضغط مطوّلاً لبدء المكالمة/ });
+        // The hold button's name follows the site's language.
+        const hold = page.getByRole("button", {
+          name: lang === "ar" ? /اضغط مطوّلاً لبدء المكالمة/ : /press and hold to start the call/,
+        });
         await hold.scrollIntoViewIfNeeded();
         const box = await hold.boundingBox();
         await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);

@@ -12,6 +12,10 @@ import { renderGuideHtml } from "@/lib/guides/guide-html";
 import { guideSlides, type GuideContent } from "@/lib/guides/guide-content";
 import { packPages, pageSlides, type GuidePart } from "@/lib/guides/guide-pages";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
+
+type Ui = "en" | "ar";
+const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
 
 /** The frame's width before it is fitted to its pane (the sheet inside is at most 640px). */
 const START_WIDTH = 664;
@@ -121,6 +125,7 @@ export const GuideFrame = forwardRef<
 
   // A learner who learns through English reads the guide without its Arabic note.
   const learner = useLearnerLanguage().value;
+  const ui = useUiLanguage();
   const html = useMemo(() => {
     const origin = typeof window === "undefined" ? "" : window.location.origin;
     const shown =
@@ -546,7 +551,7 @@ export const GuideFrame = forwardRef<
       <div ref={stage} className="st-stage" style={{ width: START_WIDTH, height: height.current }}>
         <iframe
           ref={frame}
-          title={`ملف الدرس: ${title}`}
+          title={text(ui, `Lesson file: ${title}`, `ملف الدرس: ${title}`)}
           srcDoc={html}
           // No allow-scripts: the guide never runs code. Same origin so the page can read and set the
           // selection from outside. (Safari then runs no listener inside the frame at all, so all
@@ -560,12 +565,12 @@ export const GuideFrame = forwardRef<
         <div ref={hit} className="st-hit" />
       </div>
       {pageTitles.length > 1 && (
-        <nav className="st-slides" aria-label="صفحات الدرس">
+        <nav className="st-slides" aria-label={text(ui, "Lesson pages", "صفحات الدرس")}>
           <button
             type="button"
             onClick={() => showSlide(slide - 1)}
             disabled={slide === 0}
-            aria-label="الصفحة السابقة"
+            aria-label={text(ui, "Previous page", "الصفحة السابقة")}
           >
             <ChevronLeft size={18} aria-hidden="true" />
           </button>
@@ -579,7 +584,7 @@ export const GuideFrame = forwardRef<
             type="button"
             onClick={() => showSlide(slide + 1)}
             disabled={slide >= pageTitles.length - 1}
-            aria-label="الصفحة الجاية"
+            aria-label={text(ui, "Next page", "الصفحة الجاية")}
           >
             <ChevronRight size={18} aria-hidden="true" />
           </button>

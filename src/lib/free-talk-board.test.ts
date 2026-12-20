@@ -167,5 +167,6 @@ test("a learner who learns through English gets the circle in English", () => {
   // The answer is in English already, so no language is named.
   assert.equal(circleLine("why_form", "gehst", "en", "en"), "[Why this form?] «gehst»");
   assert.equal(boardSuggestions("de", "en")[0], "Explain der, die, das");
+  assert.equal(boardSuggestions("en", "en")[0], "Explain the present simple");
   assert.equal(boardSuggestions("de")[0], "اشرحلي Akkusativ");
 });

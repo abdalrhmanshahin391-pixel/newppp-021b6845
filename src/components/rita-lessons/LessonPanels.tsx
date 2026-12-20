@@ -16,6 +16,17 @@ import { KIND_LABEL_AR, formatBytes, type ResourceKind } from "@/lib/rita-resour
 import type { ObjectiveState } from "@/lib/rita-curriculum";
 import type { LessonSession } from "@/lib/rita-curriculum.functions";
 import { LessonImage, LessonStars } from "./LessonArt";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
+
+type Ui = "en" | "ar";
+const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
+const dirOf = (ui: Ui) => (ui === "ar" ? "rtl" : "ltr");
+
+const KIND_LABEL_EN: Record<ResourceKind, string> = {
+  pdf: "PDF file",
+  link: "Link",
+  video: "Video",
+};
 
 /** The lesson's goals, ticked off as the learner shows each one. */
 export function LessonObjectivesPanel({
@@ -31,10 +42,11 @@ export function LessonObjectivesPanel({
   checking: boolean;
   justMet: string[];
 }) {
+  const ui = useUiLanguage();
   const goals = session.lesson.objectives;
   const met = goals.filter((goal) => objectives[goal.id]?.met).length;
   return (
-    <section dir="rtl" className="rounded-2xl bg-[var(--pp-grey)] p-4">
+    <section dir={dirOf(ui)} className="rounded-2xl bg-[var(--pp-grey)] p-4">
       <div className="flex items-center gap-3">
         <LessonImage
           src={session.lesson.image_url}
@@ -42,7 +54,9 @@ export function LessonObjectivesPanel({
           className="h-14 w-14 shrink-0 border-2 border-white shadow"
         />
         <div className="min-w-0 flex-1">
-          <p className="text-xs font-semibold text-[var(--pp-accent-text)]">درس اليوم</p>
+          <p className="text-xs font-semibold text-[var(--pp-accent-text)]">
+            {text(ui, "Today's lesson", "درس اليوم")}
+          </p>
           <h2 className="truncate text-lg font-bold">
             {session.lesson.title || session.lesson.title_ar}
           </h2>
@@ -54,7 +68,9 @@ export function LessonObjectivesPanel({
           <p className="text-2xl font-bold text-[var(--pp-ink)]">
             {met}/{goals.length}
           </p>
-          <p className="text-[10px] font-bold text-[var(--pp-muted)]">أهداف</p>
+          <p className="text-[10px] font-bold text-[var(--pp-muted)]">
+            {text(ui, "Goals", "أهداف")}
+          </p>
         </div>
       </div>
       <div className="mt-3 h-2 overflow-hidden rounded-full bg-[var(--pp-line)]">
@@ -103,7 +119,9 @@ export function LessonObjectivesPanel({
       </ul>
       <p className="mt-3 flex items-center gap-1.5 text-xs font-bold text-[var(--pp-muted)]">
         {checking && <Loader2 size={12} className="animate-spin" />}
-        {checking ? "يوزيوا تراجع إجابتك…" : `النتيجة حتى الآن: ${score}%`}
+        {checking
+          ? text(ui, "Uzywa is checking your answer…", "يوزيوا تراجع إجابتك…")
+          : text(ui, `Score so far: ${score}%`, `النتيجة حتى الآن: ${score}%`)}
       </p>
     </section>
   );
@@ -127,8 +145,15 @@ export function LessonResultCard({
   onRetry: () => void;
   onClose: () => void;
 }) {
+  const ui = useUiLanguage();
   const praise =
-    stars === 3 ? "ممتاز!" : stars === 2 ? "عمل رائع!" : stars === 1 ? "أحسنت!" : "أكملت الدرس!";
+    stars === 3
+      ? text(ui, "Excellent!", "ممتاز!")
+      : stars === 2
+        ? text(ui, "Great work!", "عمل رائع!")
+        : stars === 1
+          ? text(ui, "Well done!", "أحسنت!")
+          : text(ui, "Lesson complete!", "أكملت الدرس!");
   const closeRef = useRef<HTMLButtonElement>(null);
   // The latest onClose without re-running the effect: the parent passes a new function each render,
   // and focus must move to the cross once, when the card opens.
@@ -153,14 +178,14 @@ export function LessonResultCard({
       }}
     >
       <section
-        dir="rtl"
+        dir={dirOf(ui)}
         className="relative w-full max-w-sm rounded-2xl bg-white p-6 text-center shadow-2xl"
       >
         <button
           ref={closeRef}
           type="button"
           onClick={onClose}
-          aria-label="إغلاق"
+          aria-label={text(ui, "Close", "إغلاق")}
           className="absolute start-3 top-3 grid h-10 w-10 place-items-center rounded-full text-[var(--pp-muted)] transition-colors hover:bg-[var(--pp-grey)]"
         >
           <X size={20} aria-hidden="true" />
@@ -169,7 +194,9 @@ export function LessonResultCard({
         <h2 id="lesson-result-title" className="mt-3 text-3xl font-bold text-[var(--pp-ink)]">
           {praise}
         </h2>
-        <p className="mt-1 font-bold text-[var(--pp-muted)]">حققت كل أهداف الدرس</p>
+        <p className="mt-1 font-bold text-[var(--pp-muted)]">
+          {text(ui, "You met every goal of the lesson", "حققت كل أهداف الدرس")}
+        </p>
         <p className="mt-4 text-5xl font-bold text-[var(--pp-ink)]">{score}%</p>
         <div className="mt-6 space-y-2">
           {nextLessonId ? (
@@ -179,11 +206,11 @@ export function LessonResultCard({
               className="rita-btn rita-btn-primary !flex !w-full !self-stretch"
               onClick={onClose}
             >
-              الدرس التالي
+              {text(ui, "Next lesson", "الدرس التالي")}
             </Link>
           ) : (
             <p className="rounded-2xl bg-[var(--pp-grey)] py-3 text-sm font-bold text-[var(--pp-accent-text)]">
-              أنهيت كل الدروس المتاحة 🎉
+              {text(ui, "You finished every lesson available 🎉", "أنهيت كل الدروس المتاحة 🎉")}
             </p>
           )}
           <button
@@ -191,21 +218,23 @@ export function LessonResultCard({
             onClick={onClose}
             className="rita-btn rita-btn-secondary !flex !w-full !items-center !justify-center !gap-2 !self-stretch"
           >
-            <MessageSquareText size={16} aria-hidden="true" /> راجع المحادثة
+            <MessageSquareText size={16} aria-hidden="true" />{" "}
+            {text(ui, "Review the conversation", "راجع المحادثة")}
           </button>
           <Link
             to="/rita-lessons"
             className="rita-btn rita-btn-quiet !flex !w-full !self-stretch"
             onClick={onClose}
           >
-            العودة إلى المسار
+            {text(ui, "Back to the path", "العودة إلى المسار")}
           </Link>
           <button
             type="button"
             onClick={onRetry}
             className="flex w-full items-center justify-center gap-1.5 py-2 text-sm font-bold text-[var(--pp-muted)]"
           >
-            <RotateCcw size={14} /> أعد الدرس لتحسين نتيجتك
+            <RotateCcw size={14} />{" "}
+            {text(ui, "Redo the lesson to improve your score", "أعد الدرس لتحسين نتيجتك")}
           </button>
         </div>
       </section>
@@ -223,11 +252,12 @@ export function LessonResultChip({
   stars: number;
   onOpen: () => void;
 }) {
+  const ui = useUiLanguage();
   return (
     <button
       type="button"
       onClick={onOpen}
-      dir="rtl"
+      dir={dirOf(ui)}
       className="flex w-full items-center gap-2 rounded-2xl bg-[var(--pp-accent-soft)] px-4 py-3 text-start text-[15px] font-bold text-[var(--pp-accent-text)]"
     >
       <span className="flex items-center gap-0.5" aria-hidden="true">
@@ -235,8 +265,10 @@ export function LessonResultChip({
           <Star key={index} size={15} fill="currentColor" />
         ))}
       </span>
-      <span className="me-auto">أنهيت الدرس · {score}%</span>
-      <span className="underline">عرض النتيجة</span>
+      <span className="me-auto">
+        {text(ui, "Lesson done", "أنهيت الدرس")} · {score}%
+      </span>
+      <span className="underline">{text(ui, "See the result", "عرض النتيجة")}</span>
     </button>
   );
 }
@@ -249,20 +281,22 @@ const RESOURCE_ICON: Record<ResourceKind, typeof FileText> = {
 
 /** Study material the teacher attached to the lesson. Optional: the lesson never waits for it. */
 export function LessonResourcesPanel({ session }: { session: LessonSession }) {
+  const ui = useUiLanguage();
   const resources = session.resources ?? [];
   if (resources.length === 0) return null;
+  const kindLabel = ui === "ar" ? KIND_LABEL_AR : KIND_LABEL_EN;
   return (
     <section
-      dir="rtl"
+      dir={dirOf(ui)}
       aria-labelledby="lesson-resources-heading"
       className="rounded-2xl bg-[var(--pp-grey)] p-4"
     >
       <div className="flex items-baseline justify-between gap-2">
         <h2 id="lesson-resources-heading" className="text-base font-bold">
-          مراجع الدرس
+          {text(ui, "Lesson resources", "مراجع الدرس")}
         </h2>
         <p className="text-xs font-semibold text-[var(--pp-muted)]">
-          اختيارية — تفتح في صفحة جديدة
+          {text(ui, "Optional — they open in a new page", "اختيارية — تفتح في صفحة جديدة")}
         </p>
       </div>
       <ul className="mt-3 space-y-2">
@@ -270,8 +304,8 @@ export function LessonResourcesPanel({ session }: { session: LessonSession }) {
           const Icon = RESOURCE_ICON[resource.kind];
           const meta =
             resource.kind === "pdf" && resource.size
-              ? `${KIND_LABEL_AR.pdf} · ${formatBytes(resource.size)}`
-              : `${KIND_LABEL_AR[resource.kind]}${resource.host ? ` · ${resource.host}` : ""}`;
+              ? `${kindLabel.pdf} · ${formatBytes(resource.size)}`
+              : `${kindLabel[resource.kind]}${resource.host ? ` · ${resource.host}` : ""}`;
           return (
             <li key={resource.id}>
               <a
@@ -300,7 +334,9 @@ export function LessonResourcesPanel({ session }: { session: LessonSession }) {
                   </span>
                 </span>
                 <ExternalLink size={16} aria-hidden="true" className="shrink-0" />
-                <span className="sr-only">(يفتح في تبويب جديد)</span>
+                <span className="sr-only">
+                  {text(ui, "(opens in a new tab)", "(يفتح في تبويب جديد)")}
+                </span>
               </a>
             </li>
           );

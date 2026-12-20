@@ -72,6 +72,8 @@ import {RadialMenu} from './src/components/rita-study/RadialMenu';
 import {Highlighter} from 'lucide-react';
 import {bookRingItems} from './src/components/books/reader/book-ring';
 import {PageHelpPills} from './src/components/books/reader/PageHelpPills';
+import {I18nextProvider} from 'react-i18next';
+import {createUiI18n} from './src/i18n';
 import {BookRitaColumn} from './src/components/books/reader/BookRitaColumn';
 import './src/components/rita-study/study-meaning.css';
 import './src/components/books/reader/book-reader.css';
@@ -114,7 +116,9 @@ function Column(){
     <BookRitaColumn answers={shown} hint="حدّد كلمة أو جملة من الصفحة، وبعدين اكبس على الدائرة." onRetry={()=>{}}/>
   </div>;
 }
-createRoot(document.getElementById('app')).render(view==='pills'?<Pills/>:view==='column'?<Column/>:<Wheel/>);
+// In Arabic, as these pictures have always been (the pills follow the site's language). The site
+// itself is always English now, so the Arabic words are set directly, not through LanguageProvider.
+createRoot(document.getElementById('app')).render(<I18nextProvider i18n={createUiI18n('ar')}>{view==='pills'?<Pills/>:view==='column'?<Column/>:<Wheel/>}</I18nextProvider>);
 `;
 
 const result = await build({

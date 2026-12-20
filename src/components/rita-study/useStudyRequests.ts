@@ -1,9 +1,10 @@
 import { useEmithServerFn } from "@/hooks/useEmithServerFn";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { toast } from "@/lib/toast";
+import { uiText } from "@/lib/ui-language";
 import type { StudyBridge } from "@/components/rita/RitaRealtimeV3";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
-import { ACTION_INFO, type RitaAction } from "@/lib/study/study-actions";
+import { ACTION_INFO, actionLabel, type RitaAction } from "@/lib/study/study-actions";
 import {
   resolveReplyRequest,
   resolveStudyRequest,
@@ -13,7 +14,7 @@ import {
 import {
   ACK_MS,
   FIRST_AUDIO_MS,
-  LATE_MESSAGE,
+  lateMessage,
   ackStep,
   isLive,
   ritaEventStep,
@@ -23,6 +24,14 @@ import {
 } from "@/lib/study/study-request-state";
 
 export type { ActiveRequest };
+
+const notConnected = () =>
+  uiText(
+    "Uzywa isn't connected. Press “Start with Uzywa”.",
+    "يوزيوا مش متصلة. اكبس «ابدأ مع يوزيوا».",
+  );
+const notSent = () =>
+  uiText("I couldn't send the request. Try again.", "ما قدرت أبعث الطلب. جرّب مرة ثانية.");
 
 export type SelectionRef = { segIds: string[]; exact: string; parts?: string[] };
 
@@ -80,7 +89,7 @@ export function useStudyRequests({
       update(current.id, { state: step.state, ...(step.message ? { message: step.message } : {}) });
       if (step.timer === "first_audio") {
         const id = current.id;
-        timer.current = window.setTimeout(() => fail(id, LATE_MESSAGE), FIRST_AUDIO_MS);
+        timer.current = window.setTimeout(() => fail(id, lateMessage()), FIRST_AUDIO_MS);
       }
     },
     [fail, update],
@@ -114,7 +123,12 @@ export function useStudyRequests({
     async (action: RitaAction, selection: SelectionRef): Promise<boolean> => {
       const voice = Boolean(bridge.send);
       if (ACTION_INFO[action].voiceOnly && !voice) {
-        toast.message("ابدأ مع يوزيوا أول، وبعدين اشرحلها بصوتك.");
+        toast.message(
+          uiText(
+            "Start with Uzywa first, then explain it out loud.",
+            "ابدأ مع يوزيوا أول، وبعدين اشرحلها بصوتك.",
+          ),
+        );
         return false;
       }
       // A new request replaces the old one.
@@ -152,7 +166,7 @@ export function useStudyRequests({
             if (result.code === "rate_limited") toast.message(result.message);
             return false;
           }
-          bridge.post?.("you", `[${ACTION_INFO[action].label}] «${result.quote.slice(0, 160)}»`);
+          bridge.post?.("you", `[${actionLabel(action)}] «${result.quote.slice(0, 160)}»`);
           const sent = bridge.send?.("rita-study-action", {
             request_id: id,
             action,
@@ -160,14 +174,14 @@ export function useStudyRequests({
             context: result.context,
           });
           if (!sent) {
-            fail(id, "يوزيوا مش متصلة. اكبس «ابدأ مع يوزيوا».");
+            fail(id, notConnected());
             return false;
           }
           update(id, { state: "sent", quote: result.quote });
-          timer.current = window.setTimeout(() => fail(id, LATE_MESSAGE), ACK_MS);
+          timer.current = window.setTimeout(() => fail(id, lateMessage()), ACK_MS);
           return true;
         }
-        bridge.post?.("you", `[${ACTION_INFO[action].label}] «${selection.exact.slice(0, 160)}»`);
+        bridge.post?.("you", `[${actionLabel(action)}] «${selection.exact.slice(0, 160)}»`);
         const key = [lessonId, action, language, selection.segIds.join(","), selection.exact].join(
           "\u0001",
         );
@@ -191,7 +205,7 @@ export function useStudyRequests({
         update(id, { state: "done" });
         return true;
       } catch {
-        fail(id, "ما قدرت أبعث الطلب. جرّب مرة ثانية.");
+        fail(id, notSent());
         return false;
       }
     },
@@ -235,7 +249,7 @@ export function useStudyRequests({
         language,
         action,
       };
-      const label = ACTION_INFO[action].label;
+      const label = actionLabel(action);
       // The same tap on the same words shows the answer again, with no new request.
       const key = ["reply", lessonId, action, language, selection.exact].join("\u0001");
       const known = voice ? undefined : answers.current.get(key);
@@ -271,14 +285,14 @@ export function useStudyRequests({
           context: "context" in result ? result.context : "",
         });
         if (!sent) {
-          fail(id, "يوزيوا مش متصلة. اكبس «ابدأ مع يوزيوا».");
+          fail(id, notConnected());
           return false;
         }
         update(id, { state: "sent" });
-        timer.current = window.setTimeout(() => fail(id, LATE_MESSAGE), ACK_MS);
+        timer.current = window.setTimeout(() => fail(id, lateMessage()), ACK_MS);
         return true;
       } catch {
-        fail(id, "ما قدرت أبعث الطلب. جرّب مرة ثانية.");
+        fail(id, notSent());
         return false;
       }
     },
@@ -299,11 +313,13 @@ export function useStudyRequests({
             note: note || undefined,
           },
         });
-        if (result.ok) toast.success("وصل البلاغ. شكرًا!");
+        if (result.ok) toast.success(uiText("Report received. Thank you!", "وصل البلاغ. شكرًا!"));
         else toast.error(result.message);
         return result.ok;
       } catch {
-        toast.error("ما وصل البلاغ. جرّب مرة ثانية.");
+        toast.error(
+          uiText("The report didn't go through. Try again.", "ما وصل البلاغ. جرّب مرة ثانية."),
+        );
         return false;
       }
     },
