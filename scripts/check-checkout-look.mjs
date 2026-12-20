@@ -257,6 +257,9 @@ try {
     await page5.goto(origin + "/checkout?time=call_hour&qty=3");
     await page5.getByRole("button", { name: "Continue to secure payment" }).waitFor();
     await page5.getByRole("heading", { level: 1, name: "Add call time" }).waitFor();
+    // On phones the order's details are folded under "Details".
+    const fold = page5.getByRole("button", { name: "Details" });
+    if (await fold.isVisible()) await fold.click();
     await page5.getByText("3 hours of calls").waitFor();
     assert.match(await page5.locator(".co-price-num").innerText(), /\$9\.00/);
     await page5.evaluate(() => document.fonts.ready);
