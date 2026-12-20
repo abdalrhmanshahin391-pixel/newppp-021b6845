@@ -18,8 +18,8 @@ export const SELLER_NAME = "Abdlarhman Omar Ahmad Shaheen";
 export const SELLER_CITY = "Amman, Jordan";
 export const SUPPORT_REPLY = "within 2 business days";
 /** Days after any payment (first, renewal or top-up) in which we refund in full, no reason needed. */
-export const REFUND_DAYS = 30;
-export const LEGAL_UPDATED = "19 December 2026";
+export const REFUND_DAYS = 14;
+export const LEGAL_UPDATED = "20 December 2026";
 export const PRIVACY_UPDATED = "19 December 2026";
 
 const RESELLER =

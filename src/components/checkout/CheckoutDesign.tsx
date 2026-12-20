@@ -29,6 +29,7 @@ import {
   type NotOnSaleReason,
 } from "@/utils/payments.functions";
 import { periodName, periodWords, planBillingMonths } from "@/lib/plan-billing";
+import { REFUND_DAYS } from "@/lib/legal-content";
 import "./checkout.css";
 
 type Rung = {
@@ -764,10 +765,10 @@ export function CheckoutDesign({
 
           <p className="co-legal">
             {pack
-              ? "You are charged once for this top-up. It does not renew; buy again whenever you like. You can get a full refund within 30 days, no reason needed."
+              ? `You are charged once for this top-up. It does not renew; buy again whenever you like. You can get a full refund within ${REFUND_DAYS} days, no reason needed.`
               : monthly
-                ? "Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within 30 days, no reason needed."
-                : `Your plan renews ${period.renews} at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the period you paid for. Every payment can be refunded in full within 30 days, no reason needed.`}
+                ? `Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`
+                : `Your plan renews ${period.renews} at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the period you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`}
           </p>
 
           <p className="co-mor">
