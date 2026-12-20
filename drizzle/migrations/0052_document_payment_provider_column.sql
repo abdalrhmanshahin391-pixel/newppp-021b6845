@@ -1,0 +1,2 @@
+COMMENT ON COLUMN public.subscriptions.provider IS 'Whose ids this row holds: paddle (history, ignored by the site) or dodo.';
+COMMENT ON COLUMN public.customer_payment_methods.provider IS 'Whose ids this row holds: paddle (history, ignored by the site) or dodo.';

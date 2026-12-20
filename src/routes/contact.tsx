@@ -67,7 +67,8 @@ function ContactPage() {
             and receipts, and processes refunds.
           </p>
           <p>
-            Ask us by email, or answer the receipt email from Dodo Payments. Any payment can be refunded in full within {REFUND_DAYS} days, no reason needed.
+            Ask us by email, or answer the receipt email from Dodo Payments. Any payment can be
+            refunded in full within {REFUND_DAYS} days, no reason needed.
           </p>
         </section>
         <section className="legal-card" aria-labelledby="contact-who">

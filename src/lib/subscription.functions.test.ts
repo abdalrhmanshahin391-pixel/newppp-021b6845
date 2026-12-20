@@ -48,9 +48,7 @@ const handlers = (await import(
     context: unknown;
   }) => Promise<{ url: string }>;
   resumeSubscription: (input: { context: unknown }) => Promise<{ ok: true }>;
-  startCardUpdate: (input: {
-    context: unknown;
-  }) => Promise<{ url: string }>;
+  startCardUpdate: (input: { context: unknown }) => Promise<{ url: string }>;
 };
 const owner = "11111111-1111-4111-8111-111111111111";
 const cardId = "22222222-2222-4222-8222-222222222222";

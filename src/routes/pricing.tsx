@@ -1,6 +1,7 @@
 import { BooksReaderCard } from "@/components/pricing/BooksReaderCard";
 import { CallTimeTopUpCard } from "@/components/pricing/CallTimeTopUpCard";
 import { EmithTopUpCard } from "@/components/pricing/EmithTopUpCard";
+import { EmithRequestCost } from "@/components/pricing/EmithRequestCost";
 import { StudyTermPlans } from "@/components/pricing/StudyTermPlans";
 import { listEmithPacks } from "@/lib/emith-packs.functions";
 import { listCallTimePacks, myCallTimeTopUp } from "@/lib/call-time-packs.functions";
@@ -140,6 +141,12 @@ const INCLUDED = [
   "Path lessons by voice",
   "Book study with Uzywa",
   "Path exercises",
+];
+
+/** The free account opens no service (subscribers only), so its card says that plainly. */
+const FREE_INCLUDED = [
+  "Look around every service and lesson",
+  "Lessons, calls, books and Emith open with a paid plan",
 ];
 
 /** The comparison table: every value comes from the plan in the admin. */
@@ -679,6 +686,8 @@ function PricingPage() {
             : "Calls with Uzywa every day, the whiteboard, and every study tool."}
         </p>
 
+        <EmithRequestCost voice={!withoutVoice} />
+
         {lifetime && (
           <p className="mt-4 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
             Yours for life. Use them at your own pace; when a pack runs out, buy it again and the
@@ -806,7 +815,7 @@ function PricingPage() {
                   </dl>
 
                   <ul className="mb-8 mt-6 grid gap-2.5">
-                    {INCLUDED.map((text) => (
+                    {(priceCents === 0 ? FREE_INCLUDED : INCLUDED).map((text) => (
                       <li
                         key={text}
                         className="flex items-start gap-3 text-[14px] leading-[1.5] text-white/85"

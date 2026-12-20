@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as BooksRouteImport } from './routes/books'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CopyrightRouteImport } from './routes/copyright'
 import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as GamesRouteImport } from './routes/games'
 import { Route as LockedRouteImport } from './routes/locked'
@@ -134,6 +135,11 @@ const BooksRoute = BooksRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CopyrightRoute = CopyrightRouteImport.update({
+  id: '/copyright',
+  path: '/copyright',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
@@ -657,6 +663,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/books': typeof BooksRoute
   '/contact': typeof ContactRoute
+  '/copyright': typeof CopyrightRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/games': typeof GamesRoute
   '/locked': typeof LockedRoute
@@ -765,6 +772,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/books': typeof BooksRoute
   '/contact': typeof ContactRoute
+  '/copyright': typeof CopyrightRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/games': typeof GamesRoute
   '/locked': typeof LockedRoute
@@ -873,6 +881,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/books': typeof BooksRoute
   '/contact': typeof ContactRoute
+  '/copyright': typeof CopyrightRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/games': typeof GamesRoute
   '/locked': typeof LockedRoute
@@ -983,6 +992,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/books'
     | '/contact'
+    | '/copyright'
     | '/forgot-password'
     | '/games'
     | '/locked'
@@ -1091,6 +1101,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/books'
     | '/contact'
+    | '/copyright'
     | '/forgot-password'
     | '/games'
     | '/locked'
@@ -1198,6 +1209,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/books'
     | '/contact'
+    | '/copyright'
     | '/forgot-password'
     | '/games'
     | '/locked'
@@ -1307,6 +1319,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   BooksRoute: typeof BooksRoute
   ContactRoute: typeof ContactRoute
+  CopyrightRoute: typeof CopyrightRoute
   ForgotPasswordRoute: typeof ForgotPasswordRoute
   GamesRoute: typeof GamesRoute
   LockedRoute: typeof LockedRoute
@@ -1432,6 +1445,13 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/copyright': {
+      id: '/copyright'
+      path: '/copyright'
+      fullPath: '/copyright'
+      preLoaderRoute: typeof CopyrightRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/forgot-password': {
@@ -2178,6 +2198,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   BooksRoute: BooksRoute,
   ContactRoute: ContactRoute,
+  CopyrightRoute: CopyrightRoute,
   ForgotPasswordRoute: ForgotPasswordRoute,
   GamesRoute: GamesRoute,
   LockedRoute: LockedRoute,

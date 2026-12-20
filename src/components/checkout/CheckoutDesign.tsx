@@ -33,6 +33,7 @@ import {
   type NotOnSaleReason,
 } from "@/utils/payments.functions";
 import { periodName, periodWords, planBillingMonths } from "@/lib/plan-billing";
+import { REFUND_DAYS } from "@/lib/legal-content";
 import "./checkout.css";
 
 type Rung = {
@@ -155,7 +156,6 @@ export function CheckoutDesign({
   const [promoOpen, setPromoOpen] = useState(false);
   const [promo, setPromo] = useState("");
   const [promoNote, setPromoNote] = useState("");
-
 
   // ------------------------------------------------------------------ Dodo Payments
   const getInfo = useServerFn(checkoutInfo);
@@ -796,7 +796,8 @@ export function CheckoutDesign({
                 <>
                   <p className="co-switch-text">
                     You already pay for {currentName}. We move that subscription to {plan?.name}{" "}
-                    instead of starting a second one, using the card already on file with Dodo Payments.
+                    instead of starting a second one, using the card already on file with Dodo
+                    Payments.
                   </p>
                   <p className="co-switch-text">
                     {switchDue
@@ -864,8 +865,7 @@ export function CheckoutDesign({
                     Continue to secure payment
                   </button>
                   <p className="co-note co-redirect-note">
-                    You enter your card on Dodo Payments’ secure page, then come straight back
-                    here.
+                    You enter your card on Dodo Payments’ secure page, then come straight back here.
                     {env === "sandbox" ? " Test mode: no real card is charged." : ""}
                   </p>
                 </>
@@ -892,15 +892,16 @@ export function CheckoutDesign({
 
           <p className="co-legal">
             {pack || wantsTime
-              ? "You are charged once for this top-up. It does not renew; buy again whenever you like. You can get a full refund within 30 days, no reason needed."
+              ? `You are charged once for this top-up. It does not renew; buy again whenever you like. You can get a full refund within ${REFUND_DAYS} days, no reason needed.`
               : monthly
-                ? "Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within 30 days, no reason needed."
-                : `Your plan renews ${period.renews} at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the period you paid for. Every payment can be refunded in full within 30 days, no reason needed.`}
+                ? `Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`
+                : `Your plan renews ${period.renews} at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the period you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`}
           </p>
 
           <p className="co-mor">
             Our order process is conducted by our online reseller Dodo Payments, the Merchant of
-            Record for all our orders. Dodo Payments handles billing, tax and receipts. Questions? <Link to="/contact">Contact us</Link>.
+            Record for all our orders. Dodo Payments handles billing, tax and receipts. Questions?{" "}
+            <Link to="/contact">Contact us</Link>.
           </p>
         </div>
       </section>

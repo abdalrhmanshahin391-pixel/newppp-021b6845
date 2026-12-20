@@ -10,6 +10,7 @@ const PAGES = {
   "/terms": "Terms of Service",
   "/privacy-policy": "Privacy Policy",
   "/refund-policy": "Refund Policy",
+  "/copyright": "Copyright",
   "/contact": "Contact",
 } as const;
 type LegalPath = keyof typeof PAGES;

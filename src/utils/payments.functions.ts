@@ -7,7 +7,7 @@ import { getRequestHeader } from "@tanstack/react-start/server";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { productIdFor, type PayEnv } from "@/lib/dodo-payments";
-import { siteUrl } from "@/lib/site";
+import { SITE_DOMAIN, siteUrl } from "@/lib/site";
 
 /**
  * Why a plan could not be sold. The learner sees a plain message; the reason lets an admin see on
@@ -147,16 +147,19 @@ async function runningSubscription(
   return (data ?? null) as Running | null;
 }
 
-/** Where Dodo sends the learner back: this site's own address (also on a Lovable preview). */
-function returnBase(): string {
-  const origin = getRequestHeader("origin") ?? "";
+/**
+ * Where Dodo sends the learner back: the page's own address when it is this site (also a Lovable
+ * preview), else the site's main address. The origin is read inside the handler, so the server-only
+ * request helper never reaches the browser's bundle.
+ */
+function returnBase(origin: string): string {
   try {
     const url = new URL(origin);
     const host = url.hostname;
     const ours =
       url.protocol === "https:" &&
-      (host === "uzywa.com" ||
-        host.endsWith(".uzywa.com") ||
+      (host === SITE_DOMAIN ||
+        host.endsWith(`.${SITE_DOMAIN}`) ||
         host.endsWith(".lovable.app") ||
         host.endsWith(".lovableproject.com"));
     if (ours) return url.origin;
@@ -223,9 +226,9 @@ export type CheckoutStart =
   | { ok: false; error: string; badCode: true };
 
 /**
- * Opens Dodo's hosted checkout for a plan, an Emith top-up or extra call time and returns its address. The learner's
- * id and what they buy go in the session's metadata, which Dodo puts on the payment and the
- * subscription; the webhook trusts only those and the product actually paid for.
+ * Opens Dodo's hosted checkout for a plan, an Emith top-up or extra call time and returns its
+ * address. The learner's id and what they buy go in the session's metadata, which Dodo puts on the
+ * payment and the subscription; the webhook trusts only those and the product actually paid for.
  */
 export const startCheckout = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
@@ -275,7 +278,7 @@ export const startCheckout = createServerFn({ method: "POST" })
       const auth = await context.supabase.auth.getUser();
       email = auth.data?.user?.email ?? undefined;
     }
-    const base = returnBase();
+    const base = returnBase(getRequestHeader("origin") ?? "");
     const qty = data.quantity > 1 ? `&qty=${data.quantity}` : "";
     const success =
       data.kind === "plan"

@@ -20,7 +20,11 @@ type ProductIds = {
 
 /** The payment mode from the server setting DODO_PAYMENTS_ENVIRONMENT ("live_mode" or test). */
 export function payEnvFromSetting(value: string | undefined | null): PayEnv {
-  return String(value ?? "").trim().toLowerCase() === "live_mode" ? "live" : "sandbox";
+  return String(value ?? "")
+    .trim()
+    .toLowerCase() === "live_mode"
+    ? "live"
+    : "sandbox";
 }
 
 /** The Dodo product saved for a plan or top-up in this payment mode, or null when none is set. */
@@ -235,13 +239,9 @@ export async function verifyStandardWebhook(
     keyBytes.byteOffset,
     keyBytes.byteOffset + keyBytes.byteLength,
   ) as ArrayBuffer;
-  const key = await crypto.subtle.importKey(
-    "raw",
-    raw,
-    { name: "HMAC", hash: "SHA-256" },
-    false,
-    ["sign"],
-  );
+  const key = await crypto.subtle.importKey("raw", raw, { name: "HMAC", hash: "SHA-256" }, false, [
+    "sign",
+  ]);
   const mac = await crypto.subtle.sign(
     "HMAC",
     key,
