@@ -87,9 +87,7 @@ function Note({
           decoding="async"
           draggable={false}
         />
-        <span className="uz-lock-hello">
-          {lang === "ar" ? "أهلين!" : "Hi there!"}
-        </span>
+        <span className="uz-lock-hello">{lang === "ar" ? "أهلين!" : "Hi there!"}</span>
       </div>
       <div className="uz-lock-words">
         <p className="uz-lock-kicker">{COPY.kicker[lang]}</p>

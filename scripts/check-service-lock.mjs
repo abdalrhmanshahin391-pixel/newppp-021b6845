@@ -113,8 +113,7 @@ for (const name of await readdir(resolve(root, "src/components/plan"))) {
 }
 // The note's own stylesheet (service-lock.css), bundled by esbuild next to the script.
 const ownCss = result.outputFiles.find((f) => f.path.endsWith(".css"))?.text ?? "";
-const css =
-  compiler.build([...tokens]) + ownCss + `body{margin:0;background:#fff;color:#121117}`;
+const css = compiler.build([...tokens]) + ownCss + `body{margin:0;background:#fff;color:#121117}`;
 const js = result.outputFiles.find((f) => f.path.endsWith(".js")).text;
 
 const server = createServer((req, res) => {
