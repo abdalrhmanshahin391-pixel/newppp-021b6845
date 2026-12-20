@@ -17,6 +17,17 @@ import { useEmithPack } from "@/hooks/useEmithPack";
 import { boughtLeft, groqRequestLevel } from "@/lib/groq-requests";
 import { isPaidPlan, packPrice } from "@/lib/emith-packs";
 import { voiceTimeLabel } from "@/lib/free-talk-time";
+import { hoursWords } from "@/lib/call-time-packs";
+
+/** "ساعة", "ساعتين", "3 ساعات", "30 دقيقة" for the extra call time line. */
+function arabicHours(seconds: number): string {
+  const minutes = Math.round(seconds / 60);
+  const h = Math.floor(minutes / 60);
+  const m = minutes % 60;
+  if (h === 0) return `${m} دقيقة`;
+  const hours = h === 1 ? "ساعة" : h === 2 ? "ساعتين" : h <= 10 ? `${h} ساعات` : `${h} ساعة`;
+  return m ? `${hours} و${m} دقيقة` : hours;
+}
 import { SettingsFailure, SettingsLoading, SettingsNotice, SettingsRow } from "./SettingsControls";
 
 export function PlanSettings({
@@ -327,6 +338,8 @@ function PlanAllowances({
   const r = requests.data;
   const capped = !!r && !r.unlimited && r.limit !== null && r.left !== null;
   const noTime = !!voice.data && !voice.data.unlimited && !voice.data.limitSeconds;
+  // Extra call time bought on top of the plan (used after the plan's own minutes).
+  const extraTime = Math.max(0, Number(voice.data?.boughtSeconds ?? 0) || 0);
   return (
     <>
       <div className="settings-usage-row">
@@ -351,6 +364,8 @@ function PlanAllowances({
           {voice.data?.resetsAt &&
             !noTime &&
             ` · ${t(lang, "Renews", "يتجدد")} ${settingsDate(voice.data.resetsAt, lang)}`}
+          {extraTime > 0 &&
+            ` · ${t(lang, `${hoursWords(extraTime)} of extra time`, `${arabicHours(extraTime)} وقت إضافي`)}`}
         </p>
       </div>
       <div className="settings-usage-row">

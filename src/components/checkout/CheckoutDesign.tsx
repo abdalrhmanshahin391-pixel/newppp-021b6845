@@ -8,6 +8,8 @@
 // The same page sells an Emith top-up (?pack=emith_250&qty=4): requests on top of a plan, for
 // subscribers only, in steps of the pack (250 for $3 a step) chosen here with − / +; the plan stays as
 // it is, and the learner may buy again whenever they like.
+// It also sells extra call time (?time=call_hour&qty=3): hours of calls on top of a plan with calls
+// (not Books Reader or Uzywa Lite), an hour for $3 a step, chosen the same way.
 // A learner who already pays for a plan and picks another one is not sold a second subscription:
 // the page shows what is due today and changes the running subscription instead (switchMyPlan).
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -20,6 +22,8 @@ import { useDotField } from "@/components/page-hero/useDotField";
 import { useAuth } from "@/hooks/useAuth";
 import { listEmithPacks, myEmithTopUp } from "@/lib/emith-packs.functions";
 import { clampSteps, maxSteps, stepsTotal } from "@/lib/emith-packs";
+import { listCallTimePacks, myCallTimeTopUp } from "@/lib/call-time-packs.functions";
+import { hoursFigure, hoursWords, timeStepsTotal } from "@/lib/call-time-packs";
 import { listPlans } from "@/lib/plans.functions";
 import type { PayEnv } from "@/lib/dodo-payments";
 import {
@@ -66,11 +70,14 @@ const ADMIN_SALE_HINTS: Record<NotOnSaleReason, string> = {
 export function CheckoutDesign({
   slug,
   pack = "",
+  time = "",
   qty = 1,
   billing = "three_months",
 }: {
   slug: string;
   pack?: string;
+  /** Extra call time (call_time_packs) instead of a plan. */
+  time?: string;
   /** Steps of the top-up asked for (from the pricing page); changed here with − / +. */
   qty?: number;
   /** The period asked for on the pricing page (Uzywa plans are monthly). */
@@ -99,12 +106,31 @@ export function CheckoutDesign({
     queryFn: () => fetchTopUp(),
   });
   const topUp = pack ? (packs.data ?? []).find((p) => p.slug === pack) : undefined;
+  // Extra call time instead: what is sold, and whether this learner's plan has calls.
+  const wantsTime = Boolean(time && !pack);
+  const fetchTimePacks = useServerFn(listCallTimePacks);
+  const fetchTimeAccess = useServerFn(myCallTimeTopUp);
+  const timePacks = useQuery({
+    queryKey: ["call-time-packs"],
+    staleTime: 60_000,
+    enabled: wantsTime,
+    queryFn: () => fetchTimePacks(),
+  });
+  const timeAccess = useQuery({
+    queryKey: ["call-time-top-up", user?.id ?? "anon"],
+    enabled: Boolean(wantsTime && user),
+    queryFn: () => fetchTimeAccess(),
+  });
+  const timePack = wantsTime ? (timePacks.data ?? []).find((p) => p.slug === time) : undefined;
   const [stepsAsked, setSteps] = useState(qty);
-  const steps = topUp ? clampSteps(topUp, stepsAsked) : 1;
+  const sold = topUp ?? timePack;
+  const steps = sold ? clampSteps(sold, stepsAsked) : 1;
   const order = topUp ? stepsTotal(topUp, steps) : null;
-  // Signed in on a free plan: top-ups are for subscribers.
+  const timeOrder = timePack ? timeStepsTotal(timePack, steps) : null;
+  // Signed in on a free plan: top-ups are for subscribers; call time for plans with calls.
   const notSubscribed = Boolean(topUp && user && access.data && !access.data.canBuy);
-  const isLoading = pack ? packs.isLoading : plansLoading;
+  const noCallPlan = Boolean(timePack && user && timeAccess.data && !timeAccess.data.canBuy);
+  const isLoading = pack ? packs.isLoading : wantsTime ? timePacks.isLoading : plansLoading;
   // The paid plans with daily call time, cheapest first: Uzywa, Plus, Pro, Max. Books Reader (no
   // calls) can be bought here too, but is not one of the switcher's steps.
   const paid = useMemo(() => (data ?? []).filter((p) => p.price_cents > 0), [data]);
@@ -117,7 +143,8 @@ export function CheckoutDesign({
   );
   const plan = paid.find((p) => p.slug === slug) ?? rungs[0];
   const onLadder = Boolean(plan && rungs.some((p) => p.slug === plan.slug));
-  const currency = (pack ? topUp?.currency : plan?.currency) ?? "USD";
+  const currency =
+    (pack ? topUp?.currency : wantsTime ? timePack?.currency : plan?.currency) ?? "USD";
   const price = plan ? money(plan.price_cents, currency) : "";
 
   const summary = useRef<HTMLElement>(null);
@@ -156,12 +183,20 @@ export function CheckoutDesign({
     ? topUp
       ? ({ kind: "pack", slug: topUp.slug } as const)
       : null
-    : plan
-      ? ({ kind: "plan", slug: plan.slug } as const)
-      : null;
+    : wantsTime
+      ? timePack
+        ? ({ kind: "time", slug: timePack.slug } as const)
+        : null
+      : plan
+        ? ({ kind: "plan", slug: plan.slug } as const)
+        : null;
   const itemKey = item ? `${item.kind}:${item.slug}` : "";
   // A top-up waits until we know this learner may buy one.
-  const packReady = !pack || (access.isFetched && !notSubscribed);
+  const packReady = pack
+    ? access.isFetched && !notSubscribed
+    : wantsTime
+      ? timeAccess.isFetched && !noCallPlan
+      : true;
 
   // Start from the account's current email whenever a different account signs in.
   useEffect(() => {
@@ -249,7 +284,7 @@ export function CheckoutDesign({
         data: {
           kind: item.kind,
           slug: item.slug,
-          quantity: item.kind === "pack" ? steps : 1,
+          quantity: item.kind === "plan" ? 1 : steps,
           ...(receiptEmail ? { email: receiptEmail } : {}),
           ...(appliedCode ? { discountCode: appliedCode } : {}),
         },
@@ -316,7 +351,9 @@ export function CheckoutDesign({
       search: {
         next: pack
           ? `/checkout?pack=${pack}${steps > 1 ? `&qty=${steps}` : ""}`
-          : `/checkout?plan=${plan?.slug ?? slug}`,
+          : wantsTime
+            ? `/checkout?time=${time}${steps > 1 ? `&qty=${steps}` : ""}`
+            : `/checkout?plan=${plan?.slug ?? slug}`,
       } as never,
     });
 
@@ -424,7 +461,7 @@ export function CheckoutDesign({
             <span className="co-brand-name">Uzywa</span>
           </div>
 
-          {isLoading && !(pack ? topUp : plan) ? (
+          {isLoading && !(pack ? topUp : wantsTime ? timePack : plan) ? (
             <div className="co-skeleton" aria-label="Loading your order" />
           ) : pack ? (
             !topUp ? (
@@ -509,6 +546,89 @@ export function CheckoutDesign({
                     </p>
                   </div>
                   {orderLines(money(order!.price_cents, order!.currency))}
+                </div>
+              </>
+            )
+          ) : wantsTime ? (
+            !timePack ? (
+              <p className="co-empty">
+                Extra call time is not on sale right now. <Link to="/pricing">See the plans</Link>.
+              </p>
+            ) : (
+              <>
+                <h1 className="co-sub">Add call time</h1>
+                <div className="co-price-row">
+                  <p className="co-price">
+                    <span key={timeOrder!.price_cents} className="co-price-num">
+                      {money(timeOrder!.price_cents, timeOrder!.currency)}
+                    </span>
+                    <span className="co-per">
+                      {hoursFigure(timeOrder!.seconds)}
+                      <br />
+                      {timeOrder!.seconds === 3600 ? "hour" : "hours"}
+                    </span>
+                  </p>
+                  <button
+                    type="button"
+                    className="co-details"
+                    aria-expanded={details}
+                    onClick={() => setDetails((v) => !v)}
+                  >
+                    Details <ChevronDown size={16} />
+                  </button>
+                </div>
+
+                <div className="co-more">
+                  <div className="co-qty" role="group" aria-label="How many hours of calls">
+                    <button
+                      type="button"
+                      aria-label={`${hoursWords(timePack.seconds)} less`}
+                      disabled={steps <= 1}
+                      onClick={() => setSteps(steps - 1)}
+                    >
+                      <Minus size={16} aria-hidden="true" />
+                    </button>
+                    <span aria-live="polite">{hoursWords(timeOrder!.seconds)}</span>
+                    <button
+                      type="button"
+                      aria-label={`${hoursWords(timePack.seconds)} more`}
+                      disabled={steps >= maxSteps(timePack)}
+                      onClick={() => setSteps(steps + 1)}
+                    >
+                      <Plus size={16} aria-hidden="true" />
+                    </button>
+                    <small>
+                      {money(timePack.price_cents, timePack.currency)} for every{" "}
+                      {timePack.seconds === 3600 ? "hour" : hoursWords(timePack.seconds)}
+                    </small>
+                  </div>
+                  <div className="co-item">
+                    <div className="co-item-top">
+                      <div>
+                        <p className="co-item-name">{hoursWords(timeOrder!.seconds)} of calls</p>
+                        <p className="co-muted">A top-up, your plan stays the same</p>
+                        <p className="co-muted">Used after your plan's daily minutes</p>
+                      </div>
+                      <span className="co-item-price">
+                        {money(timeOrder!.price_cents, timeOrder!.currency)}
+                      </span>
+                    </div>
+                    <div className="co-figs">
+                      <div>
+                        <b>{hoursFigure(timeOrder!.seconds)} h</b>
+                        <span>of calls with Uzywa</span>
+                      </div>
+                      <div>
+                        <b>All calls</b>
+                        <span>free talk, lessons and books</span>
+                      </div>
+                    </div>
+                    <p className="co-muted co-keep">
+                      It doesn't expire while you're on a plan with calls. Buy again whenever you
+                      like.
+                    </p>
+                  </div>
+                  {orderLines(money(timeOrder!.price_cents, timeOrder!.currency))}
                 </div>
               </>
             )
@@ -612,6 +732,13 @@ export function CheckoutDesign({
       {/* ------------------------------------------------------------ the form, white */}
       <section className="co-pay">
         <div className="co-pay-in">
+          {noCallPlan && (
+            <p className="co-only" role="note">
+              Extra call time is for plans with calls. Books Reader and Uzywa Lite have no calls.{" "}
+              <Link to="/pricing">Choose a plan with calls</Link> first, then come back for more
+              time.
+            </p>
+          )}
           {notSubscribed && (
             <p className="co-only" role="note">
               Top-ups are for subscribers. <Link to="/pricing">Choose a plan</Link> first, then come
@@ -700,7 +827,7 @@ export function CheckoutDesign({
           ) : (
             <>
               <h2 className="co-h">Payment</h2>
-              {phase === "signin" && !authLoading && (
+              {phase === "signin" && !authLoading && !user && (
                 <p className="co-note">Sign in first, then the secure payment form opens here.</p>
               )}
               {phase === "loading" && (
@@ -727,7 +854,7 @@ export function CheckoutDesign({
                   <button
                     type="button"
                     className="co-paybtn"
-                    disabled={phase === "redirecting" || notSubscribed}
+                    disabled={phase === "redirecting" || notSubscribed || noCallPlan}
                     onClick={() => void pay()}
                   >
                     {phase === "redirecting" ? (
@@ -764,7 +891,7 @@ export function CheckoutDesign({
           )}
 
           <p className="co-legal">
-            {pack
+            {pack || wantsTime
               ? `You are charged once for this top-up. It does not renew; buy again whenever you like. You can get a full refund within ${REFUND_DAYS} days, no reason needed.`
               : monthly
                 ? `Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`

@@ -1,5 +1,5 @@
-// The checkout page with Dodo Payments, offline: the real CheckoutDesign with sample plans and the
-// Emith top-up. Sign-in and the server calls are fixtures; nothing reaches the network or Dodo.
+// The checkout page with Dodo Payments, offline: the real CheckoutDesign with sample plans, the
+// Emith top-up and extra call time. Sign-in and the server calls are fixtures; nothing reaches the network or Dodo.
 // Checks that the order opens in test mode with the "Continue to secure payment" button, that the
 // button asks the server for a Dodo checkout with the right item, quantity, email and code and then
 // goes to the address it returns, and that a paying learner sees "Change your plan" instead.
@@ -47,10 +47,10 @@ import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@t
 import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {CheckoutDesign} from './src/components/checkout/CheckoutDesign';
 const params=new URLSearchParams(location.search);
-window.qaData={plans:${JSON.stringify(PLANS)},paying:params.get('paying')==='1',calls:[]};
+window.qaData={plans:${JSON.stringify(PLANS)},paying:params.get('paying')==='1',noCalls:params.get('nocalls')==='1',calls:[]};
 const client=new QueryClient({defaultOptions:{queries:{retry:false,refetchOnWindowFocus:false}}});
 const rootRoute=createRootRoute({component:()=> <QueryClientProvider client={client}><Outlet/></QueryClientProvider>});
-const checkout=createRoute({getParentRoute:()=>rootRoute,path:'/checkout',validateSearch:(s)=>s,component:()=>{const s=new URLSearchParams(location.search);return <CheckoutDesign slug={s.get('plan')||''} pack={s.get('pack')||''} qty={Number(s.get('qty')||1)}/>}});
+const checkout=createRoute({getParentRoute:()=>rootRoute,path:'/checkout',validateSearch:(s)=>s,component:()=>{const s=new URLSearchParams(location.search);return <CheckoutDesign slug={s.get('plan')||''} pack={s.get('pack')||''} time={s.get('time')||''} qty={Number(s.get('qty')||1)}/>}});
 const stub=(path)=>createRoute({getParentRoute:()=>rootRoute,path,component:()=> <h1>Preview {path}</h1>});
 const router=createRouter({routeTree:rootRoute.addChildren([checkout,stub('/'),stub('/pricing'),stub('/login'),stub('/settings'),stub('/terms'),stub('/privacy-policy'),stub('/refund-policy'),stub('/contact'),stub('/dodo-fixture')])});
 createRoot(document.getElementById('app')).render(<RouterProvider router={router}/>);
@@ -88,6 +88,8 @@ const q=()=>window.qaData;
 export async function listPlans(){await wait();return structuredClone(q().plans)}
 export async function listEmithPacks(){await wait();return [{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD',max_quantity:20,active:true}]}
 export async function myEmithTopUp(){await wait();return {canBuy:true,bought:0}}
+export async function listCallTimePacks(){await wait();return [{slug:'call_hour',name:'Call time top-up',seconds:3600,price_cents:300,currency:'USD',max_quantity:20}]}
+export async function myCallTimeTopUp(){await wait();return {canBuy:!q().noCalls,boughtSeconds:0}}
 export async function checkoutInfo(input){await wait();q().calls.push(['checkoutInfo',input.data]);return {ok:true,environment:'sandbox',currentPlan:q().paying&&input.data.kind==='plan'?'uzyra':null}}
 export async function startCheckout(input){await wait();q().calls.push(['startCheckout',input.data]);sessionStorage.setItem('qaStarted',JSON.stringify(input.data));return {ok:true,url:'/dodo-fixture'}}
 export async function switchMyPlan(input){await wait();q().calls.push(['switchMyPlan',input.data]);return input.data.planSlug==='uzyra'?{ok:true,done:false,dueTodayCents:0,currency:'USD',samePlan:true}:{ok:true,done:!input.data.preview,dueTodayCents:350,currency:'USD'}}
@@ -182,6 +184,12 @@ try {
     page.on("request", (r) => {
       if (!r.url().startsWith(origin) && !r.url().startsWith("data:")) remote.push(r.url());
     });
+    const noSidewaysOn = async (p, what) =>
+      assert.equal(
+        await p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
+        false,
+        `${engine} ${width} ${what} sideways scroll`,
+      );
     const noSideways = async (what) =>
       assert.equal(
         await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
@@ -239,6 +247,49 @@ try {
       email: "learner@example.com",
     });
     await page3.close();
+
+    // Extra call time: three hours, $9, sent to Dodo as three steps of the hour.
+    const page5 = await browser.newPage({ viewport: { width, height: 900 } });
+    page5.on("pageerror", (error) => errors.push(error.message));
+    page5.on("request", (r) => {
+      if (!r.url().startsWith(origin) && !r.url().startsWith("data:")) remote.push(r.url());
+    });
+    await page5.goto(origin + "/checkout?time=call_hour&qty=3");
+    await page5.getByRole("button", { name: "Continue to secure payment" }).waitFor();
+    await page5.getByRole("heading", { level: 1, name: "Add call time" }).waitFor();
+    // On phones the order's details are folded under "Details".
+    const fold = page5.getByRole("button", { name: "Details" });
+    if (await fold.isVisible()) await fold.click();
+    await page5.getByText("3 hours of calls").waitFor();
+    assert.match(await page5.locator(".co-price-num").innerText(), /\$9\.00/);
+    await page5.evaluate(() => document.fonts.ready);
+    await page5.waitForTimeout(400);
+    await noSidewaysOn(page5, "call time");
+    await shot(page5, `${width}-calltime`);
+    await page5.getByRole("button", { name: "1 hour more" }).click();
+    await page5.getByText("4 hours of calls").waitFor();
+    await page5.getByRole("button", { name: "Continue to secure payment" }).click();
+    await page5.waitForURL(/\/dodo-fixture$/);
+    assert.deepEqual(JSON.parse(await page5.evaluate(() => sessionStorage.getItem("qaStarted"))), {
+      kind: "time",
+      slug: "call_hour",
+      quantity: 4,
+      email: "learner@example.com",
+    });
+    await page5.close();
+
+    // A learner whose plan has no calls (Books Reader, Uzywa Lite): told why, and cannot pay.
+    const page6 = await browser.newPage({ viewport: { width, height: 900 } });
+    page6.on("pageerror", (error) => errors.push(error.message));
+    await page6.goto(origin + "/checkout?time=call_hour&nocalls=1");
+    await page6.getByText("Extra call time is for plans with calls.").waitFor();
+    await page6.waitForTimeout(300);
+    assert.equal(
+      await page6.getByRole("button", { name: "Continue to secure payment" }).count(),
+      0,
+    );
+    await shot(page6, `${width}-calltime-nocalls`);
+    await page6.close();
 
     // A learner who already pays: the plan changes instead of a second subscription.
     const page4 = await browser.newPage({ viewport: { width, height: 900 } });
