@@ -33,9 +33,6 @@ export type PlanRow = {
   sort: number;
   billing_kind?: "monthly" | "lifetime";
   once_cents?: number;
-  paddle_price_monthly?: string | null;
-  paddle_price_yearly?: string | null;
-  paddle_price_once?: string | null;
 };
 
 export type PlanUsage = {

@@ -1,61 +1,23 @@
-// The checkout's server side: which Paddle price a purchase uses (read from our own tables, never
-// from the browser), and plan changes for learners who already pay for a subscription.
+// The checkout's server side, with Dodo Payments: which Dodo product a purchase uses (read from our
+// own tables, never from the browser), the hosted Dodo checkout a purchase opens, and plan changes
+// for learners who already pay for a subscription. The payment mode (test or live) is a server
+// setting (DODO_PAYMENTS_ENVIRONMENT), so the browser cannot choose it.
 import { createServerFn } from "@tanstack/react-start";
+import { getRequestHeader } from "@tanstack/react-start/server";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
-import type { PaddleEnv } from "@/lib/paddle.server";
-import { planPriceId } from "@/lib/paddle-checkout";
-
-const envSchema = z.enum(["sandbox", "live"]);
-
-type PaddlePrice = { id: string; amountCents?: number; currency?: string; status?: string };
+import { productIdFor, type PayEnv } from "@/lib/dodo-payments";
+import { SITE_DOMAIN, siteUrl } from "@/lib/site";
 
 /**
  * Why a plan could not be sold. The learner sees a plain message; the reason lets an admin see on
  * the checkout page what to fix (see CheckoutDesign).
- * - no_price: the plan has no Paddle price saved (press "Send plans to Paddle" in Admin > Uzywa Prices).
- * - not_in_catalog: the saved price is not in the connected Paddle account for this environment.
- * - inactive: the price exists but is archived in Paddle.
- * - unreachable: Paddle could not be reached or refused our API key.
+ * - no_price: the plan has no Dodo product saved for this payment mode (Admin > Plans > Send plans to Dodo).
+ * - not_in_catalog: the saved product is not in the connected Dodo account for this mode.
+ * - inactive: the product is archived in Dodo.
+ * - unreachable: Dodo could not be reached, or refused the API key.
  */
 export type NotOnSaleReason = "no_price" | "not_in_catalog" | "inactive" | "unreachable";
-type Lookup = { price: PaddlePrice } | { missing: "not_in_catalog" | "unreachable" };
-
-async function paddleFetch(env: PaddleEnv, path: string, init?: RequestInit) {
-  const { gatewayFetch } = await import("@/lib/paddle.server");
-  return gatewayFetch(env, path, init);
-}
-
-/** One price from the Paddle catalog of `env`, or why it could not be found. Never throws. */
-async function lookupPrice(env: PaddleEnv, priceId: string): Promise<Lookup> {
-  try {
-    const isPri = priceId.startsWith("pri_");
-    const path = isPri
-      ? `/prices/${encodeURIComponent(priceId)}`
-      : `/prices?external_id=${encodeURIComponent(priceId)}`;
-    const response = await paddleFetch(env, path, { signal: AbortSignal.timeout(15_000) });
-    const text = await response.text();
-    if (!response.ok) {
-      console.error(`Payments lookup failed (${response.status}) in ${env}: ${text.slice(0, 200)}`);
-      return { missing: response.status === 404 ? "not_in_catalog" : "unreachable" };
-    }
-    const body = JSON.parse(text) as { data?: any };
-    const price = isPri ? body.data : body.data?.[0];
-    if (!price?.id) return { missing: "not_in_catalog" };
-    const amount = price.unit_price?.amount;
-    return {
-      price: {
-        id: price.id,
-        amountCents: amount ? Number(amount) : undefined,
-        currency: price.unit_price?.currency_code,
-        status: price.status,
-      },
-    };
-  } catch (error) {
-    console.error(`Payments lookup crashed in ${env}:`, error);
-    return { missing: "unreachable" };
-  }
-}
 
 const NOT_SET_UP =
   "Payments for this plan aren’t switched on yet. Please contact support and we’ll sort it out.";
@@ -68,33 +30,89 @@ const notOnSale = (reason: NotOnSaleReason) =>
     reason,
   }) as const;
 
-export type CheckoutPrice =
-  | {
-      ok: true;
-      paddlePriceId: string;
-      environment: PaddleEnv;
-      amountCents?: number;
-      currency?: string;
-      /**
-       * The plan of a subscription that is already running ("" when its plan is unknown), or null.
-       * A plan bought then changes that subscription instead of starting a second one.
-       */
-      currentPlan: string | null;
-    }
-  | { ok: false; error: string; reason?: NotOnSaleReason };
+type NotSold = { ok: false; error: string; reason?: NotOnSaleReason };
+type Product = { productId: string; amountCents?: number; currency?: string };
 
-type Running = { paddle_subscription_id: string; plan_slug: string | null; status: string };
+async function dodo() {
+  return await import("@/lib/dodo.server");
+}
 
-/** The learner's running subscription in `env` (active, trialing or past due), if any. */
+/** One product from the Dodo catalog of `env`, or why it could not be used. Never throws. */
+async function lookupProduct(
+  env: PayEnv,
+  productId: string,
+): Promise<{ ok: true; product: Product } | NotSold> {
+  const { dodoJson, dodoStatus } = await dodo();
+  try {
+    const p = await dodoJson<any>(env, `/products/${encodeURIComponent(productId)}`);
+    if (!p?.product_id) return notOnSale("not_in_catalog");
+    if (p.is_archived === true || p.archived === true) return notOnSale("inactive");
+    return {
+      ok: true,
+      product: {
+        productId: p.product_id,
+        amountCents: Number.isFinite(Number(p?.price?.price)) ? Number(p.price.price) : undefined,
+        currency: typeof p?.price?.currency === "string" ? p.price.currency : undefined,
+      },
+    };
+  } catch (error) {
+    const status = dodoStatus(error);
+    console.error(`Payments lookup failed (${status ?? "no answer"}) in ${env}.`);
+    return notOnSale(status === 404 || status === 422 ? "not_in_catalog" : "unreachable");
+  }
+}
+
+type Item = { kind: "plan" | "pack"; slug: string };
+
+/** The stored Dodo product of a plan or top-up in `env`, checked against Dodo's catalog. */
+async function productFor(
+  item: Item,
+  env: PayEnv,
+): Promise<{ ok: true; product: Product } | NotSold> {
+  const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
+  let stored: string | null = null;
+  if (item.kind === "plan") {
+    const { data } = await (supabaseAdmin as any)
+      .from("plans")
+      .select("slug, published, price_cents, dodo_product_test, dodo_product_live")
+      .eq("slug", item.slug)
+      .maybeSingle();
+    if (!data || data.published === false || !(Number(data.price_cents) > 0))
+      return { ok: false, error: "That plan is not on sale." };
+    stored = productIdFor(data, env);
+  } else {
+    const { data } = await (supabaseAdmin as any)
+      .from("emith_packs")
+      .select("slug, active, dodo_product_test, dodo_product_live")
+      .eq("slug", item.slug)
+      .maybeSingle();
+    if (!data || data.active === false) return { ok: false, error: "That top-up is not on sale." };
+    stored = productIdFor(data, env);
+  }
+  if (!stored) {
+    console.error(`Checkout: ${item.kind} ${item.slug} has no Dodo product saved (${env}).`);
+    return notOnSale("no_price");
+  }
+  return await lookupProduct(env, stored);
+}
+
+type Running = {
+  paddle_subscription_id: string;
+  plan_slug: string | null;
+  status: string;
+};
+
+/** The learner's running Dodo subscription in `env` (active or past due), if any. */
 async function runningSubscription(
   client: any,
   userId: string,
-  env: PaddleEnv,
+  env: PayEnv,
 ): Promise<Running | null> {
   const { data } = await client
     .from("subscriptions")
     .select("paddle_subscription_id, plan_slug, status")
     .eq("user_id", userId)
+    .eq("provider", "dodo")
     .eq("environment", env)
     .in("status", ["active", "trialing", "past_due"])
     .order("updated_at", { ascending: false })
@@ -103,82 +121,177 @@ async function runningSubscription(
   return (data ?? null) as Running | null;
 }
 
-/** The stored Paddle price of a plan or top-up, checked against Paddle's catalog. */
-async function priceFor(
-  item: { kind: "plan" | "pack"; slug: string },
-  billing: string | undefined,
-  env: PaddleEnv,
-): Promise<{ ok: true; price: PaddlePrice } | { ok: false; error: string; reason?: NotOnSaleReason }> {
-  const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
-  let stored: string | null = null;
-  if (item.kind === "plan") {
-    const { data } = await (supabaseAdmin as any)
-      .from("plans")
-      .select(
-        "slug, published, billing_kind, paddle_price_monthly, paddle_price_yearly, paddle_price_once",
-      )
-      .eq("slug", item.slug)
-      .maybeSingle();
-    if (!data || data.published === false) return { ok: false, error: "That plan is not on sale." };
-    stored = planPriceId(data, billing);
-  } else {
-    const { data } = await (supabaseAdmin as any)
-      .from("emith_packs")
-      .select("slug, active, paddle_price_once")
-      .eq("slug", item.slug)
-      .maybeSingle();
-    if (!data || data.active === false) return { ok: false, error: "That top-up is not on sale." };
-    stored = data.paddle_price_once ?? null;
+/**
+ * Where Dodo sends the learner back: the page's own address when it is this site (also a Lovable
+ * preview), else the site's main address. The origin is read inside the handler, so the server-only
+ * request helper never reaches the browser's bundle.
+ */
+function returnBase(origin: string): string {
+  try {
+    const url = new URL(origin);
+    const host = url.hostname;
+    const ours =
+      url.protocol === "https:" &&
+      (host === SITE_DOMAIN ||
+        host.endsWith(`.${SITE_DOMAIN}`) ||
+        host.endsWith(".lovable.app") ||
+        host.endsWith(".lovableproject.com"));
+    if (ours) return url.origin;
+  } catch {
+    /* no usable origin */
   }
-  if (!stored) {
-    console.error(`Checkout: ${item.kind} ${item.slug} has no Paddle price saved (${env}).`);
-    return notOnSale("no_price");
-  }
-  // Only the environment the page runs in: a test page never opens a live charge, or the reverse.
-  const found = await lookupPrice(env, stored);
-  if ("missing" in found) {
-    console.error(`Checkout: price ${stored} for ${item.slug} is ${found.missing} in ${env}.`);
-    return notOnSale(found.missing);
-  }
-  if (found.price.status && found.price.status !== "active") return notOnSale("inactive");
-  return { ok: true, price: found.price };
+  return siteUrl("/").replace(/\/$/, "");
 }
 
+export type CheckoutInfo =
+  | {
+      ok: true;
+      environment: PayEnv;
+      amountCents?: number;
+      currency?: string;
+      /**
+       * The plan of a subscription that is already running ("" when its plan is unknown), or null.
+       * A plan bought then changes that subscription instead of starting a second one.
+       */
+      currentPlan: string | null;
+    }
+  | NotSold;
+
 /**
- * The Paddle price the checkout opens for a plan or an Emith top-up, in the page's environment.
- * Never throws: the checkout shows a calm message instead of breaking.
+ * Whether a plan or top-up can be bought now, in which payment mode, and whether this learner
+ * already pays for a plan. Never throws: the checkout shows a calm message instead of breaking.
  */
-export const checkoutPrice = createServerFn({ method: "POST" })
+export const checkoutInfo = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((d: unknown) =>
     z
       .object({
         kind: z.enum(["plan", "pack"]),
         slug: z.string().regex(/^[a-z0-9_]{2,40}$/),
-        billing: z.string().max(20).optional(),
-        environment: envSchema,
       })
       .parse(d),
   )
-  .handler(async ({ data, context }): Promise<CheckoutPrice> => {
+  .handler(async ({ data, context }): Promise<CheckoutInfo> => {
     try {
-      const found = await priceFor(data, data.billing, data.environment);
+      const { dodoEnvironment } = await dodo();
+      const env = dodoEnvironment();
+      const found = await productFor(data, env);
       if (!found.ok) return found;
       const current =
         data.kind === "plan"
-          ? await runningSubscription(context.supabase, context.userId, data.environment)
+          ? await runningSubscription(context.supabase, context.userId, env)
           : null;
       return {
         ok: true,
-        paddlePriceId: found.price.id,
-        environment: data.environment,
-        amountCents: found.price.amountCents,
-        currency: found.price.currency,
+        environment: env,
+        amountCents: found.product.amountCents,
+        currency: found.product.currency,
         currentPlan: current ? (current.plan_slug ?? "") : null,
       };
     } catch (error) {
-      console.error("checkoutPrice failed:", error);
+      console.error("checkoutInfo failed:", error);
       return notOnSale("unreachable");
+    }
+  });
+
+export type CheckoutStart =
+  | { ok: true; url: string }
+  | NotSold
+  | { ok: false; error: string; badCode: true };
+
+/**
+ * Opens Dodo's hosted checkout for a plan or an Emith top-up and returns its address. The learner's
+ * id and what they buy go in the session's metadata, which Dodo puts on the payment and the
+ * subscription; the webhook trusts only those and the product actually paid for.
+ */
+export const startCheckout = createServerFn({ method: "POST" })
+  .middleware([requireSupabaseAuth])
+  .inputValidator((d: unknown) =>
+    z
+      .object({
+        kind: z.enum(["plan", "pack"]),
+        slug: z.string().regex(/^[a-z0-9_]{2,40}$/),
+        quantity: z.number().int().min(1).max(100).default(1),
+        email: z.string().email().max(200).optional(),
+        discountCode: z
+          .string()
+          .trim()
+          .toUpperCase()
+          .regex(/^[A-Z0-9_-]{2,32}$/)
+          .optional(),
+      })
+      .parse(d),
+  )
+  .handler(async ({ data, context }): Promise<CheckoutStart> => {
+    const { dodoEnvironment, dodoJson, dodoStatus, dodoDetail } = await dodo();
+    const env = dodoEnvironment();
+    const found = await productFor(data, env);
+    if (!found.ok) return found;
+    if (data.kind === "plan") {
+      const running = await runningSubscription(context.supabase, context.userId, env);
+      if (running)
+        return {
+          ok: false,
+          error: "You already pay for a plan. Refresh this page to change it instead.",
+        };
+    }
+
+    // The receipt address: the one typed on the checkout page, else the account's own.
+    let email = data.email;
+    if (!email) {
+      const auth = await context.supabase.auth.getUser();
+      email = auth.data?.user?.email ?? undefined;
+    }
+    const base = returnBase(getRequestHeader("origin") ?? "");
+    const success =
+      data.kind === "plan" ? `/checkout/success?plan=${data.slug}` : "/checkout/success?pack=1";
+    const back =
+      data.kind === "plan"
+        ? `/checkout?plan=${data.slug}`
+        : `/checkout?pack=${data.slug}${data.quantity > 1 ? `&qty=${data.quantity}` : ""}`;
+    const metadata: Record<string, string> = { userId: context.userId, kind: data.kind };
+    if (data.kind === "plan") metadata.planSlug = data.slug;
+    else metadata.packSlug = data.slug;
+
+    const body: Record<string, unknown> = {
+      product_cart: [
+        {
+          product_id: found.product.productId,
+          quantity: data.kind === "pack" ? data.quantity : 1,
+        },
+      ],
+      ...(email ? { customer: { email } } : {}),
+      return_url: `${base}${success}`,
+      cancel_url: `${base}${back}`,
+      metadata,
+      // Credit and debit cards only, as the checkout page says.
+      allowed_payment_method_types: ["credit", "debit"],
+      feature_flags: { allow_discount_code: true },
+      ...(data.discountCode ? { discount_codes: [data.discountCode] } : {}),
+    };
+    try {
+      const session = await dodoJson<any>(env, "/checkouts", {
+        method: "POST",
+        body: JSON.stringify(body),
+        timeoutMs: 20_000,
+      });
+      const url = session?.checkout_url;
+      if (typeof url !== "string" || !url.startsWith("https://")) {
+        console.error("Checkout session came back without a checkout address.");
+        return notOnSale("unreachable");
+      }
+      return { ok: true, url };
+    } catch (error) {
+      const status = dodoStatus(error);
+      const detail = dodoDetail(error);
+      console.error(`Checkout session failed (${status ?? "no answer"}): ${detail}`);
+      if (
+        data.discountCode &&
+        (status === 400 || status === 404 || status === 422) &&
+        /discount|code/i.test(detail)
+      )
+        return { ok: false, error: "That code does not work for this order.", badCode: true };
+      return notOnSale(status === 404 || status === 422 ? "not_in_catalog" : "unreachable");
     }
   });
 
@@ -188,9 +301,9 @@ export type PlanSwitch =
 
 /**
  * Moves a paying learner's running subscription to another plan instead of starting a second one.
- * With `preview` it only asks Paddle what is due today; otherwise Paddle charges the difference on
- * the card it already has (prorated now), and nothing changes if that payment fails. The plan
- * itself changes when Paddle's subscription.updated webhook arrives.
+ * With `preview` it only asks Dodo what is due today; otherwise Dodo charges the difference on the
+ * card it already has (prorated now), and nothing changes if that payment fails. The plan itself
+ * changes when Dodo's subscription.plan_changed webhook arrives.
  */
 export const switchMyPlan = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
@@ -198,36 +311,45 @@ export const switchMyPlan = createServerFn({ method: "POST" })
     z
       .object({
         planSlug: z.string().regex(/^[a-z0-9_]{2,40}$/),
-        environment: envSchema,
         preview: z.boolean().default(true),
       })
       .parse(d),
   )
   .handler(async ({ data, context }): Promise<PlanSwitch> => {
-    const sub = await runningSubscription(context.supabase, context.userId, data.environment);
+    const { dodoEnvironment, dodoJson, dodoDetail } = await dodo();
+    const env = dodoEnvironment();
+    const sub = await runningSubscription(context.supabase, context.userId, env);
     if (!sub) return { ok: false, error: "You have no running subscription to change." };
     if (sub.plan_slug === data.planSlug)
       return { ok: true, done: false, dueTodayCents: 0, currency: "USD", samePlan: true };
-    const found = await priceFor({ kind: "plan", slug: data.planSlug }, undefined, data.environment);
+    const found = await productFor({ kind: "plan", slug: data.planSlug }, env);
     if (!found.ok) return found;
 
-    const path = `/subscriptions/${encodeURIComponent(sub.paddle_subscription_id)}${
-      data.preview ? "/preview" : ""
-    }`;
-    const response = await paddleFetch(data.environment, path, {
-      method: "PATCH",
-      signal: AbortSignal.timeout(20_000),
-      body: JSON.stringify({
-        items: [{ price_id: found.price.id, quantity: 1 }],
-        proration_billing_mode: "prorated_immediately",
-        on_payment_failure: "prevent_change",
-        // Renewals carry this, so the webhook keeps matching the subscription to its new plan.
-        custom_data: { userId: context.userId, planSlug: data.planSlug },
-      }),
-    }).catch(() => null);
-    const text = response ? await response.text() : "";
-    if (!response?.ok) {
-      console.error(`Plan switch failed (${response?.status}): ${text.slice(0, 300)}`);
+    const id = encodeURIComponent(sub.paddle_subscription_id);
+    const body = {
+      product_id: found.product.productId,
+      quantity: 1,
+      proration_billing_mode: "prorated_immediately",
+      on_payment_failure: "prevent_change",
+      // Kept on the subscription, so the webhook keeps matching it to its learner and new plan.
+      metadata: { userId: context.userId, kind: "plan", planSlug: data.planSlug },
+    };
+    try {
+      const res = await dodoJson<any>(
+        env,
+        `/subscriptions/${id}/change-plan${data.preview ? "/preview" : ""}`,
+        { method: "POST", body: JSON.stringify(body), timeoutMs: 20_000 },
+      );
+      const summary = res?.immediate_charge?.summary;
+      const due = Number(summary?.total_amount ?? 0);
+      return {
+        ok: true,
+        done: !data.preview,
+        dueTodayCents: Number.isFinite(due) ? due : 0,
+        currency: String(summary?.currency ?? found.product.currency ?? "USD").toUpperCase(),
+      };
+    } catch (error) {
+      console.error(`Plan switch failed: ${dodoDetail(error)}`);
       return {
         ok: false,
         error: data.preview
@@ -235,18 +357,4 @@ export const switchMyPlan = createServerFn({ method: "POST" })
           : "Your card was not charged and your plan did not change. Please try again, or update your card in Settings.",
       };
     }
-    let body: any = null;
-    try {
-      body = JSON.parse(text);
-    } catch {
-      body = null;
-    }
-    const totals = body?.data?.immediate_transaction?.details?.totals;
-    const due = Number(totals?.grand_total ?? totals?.total ?? 0);
-    return {
-      ok: true,
-      done: !data.preview,
-      dueTodayCents: Number.isFinite(due) ? due : 0,
-      currency: String(body?.data?.currency_code ?? totals?.currency_code ?? "USD"),
-    };
   });

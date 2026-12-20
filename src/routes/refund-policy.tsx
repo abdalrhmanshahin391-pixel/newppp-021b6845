@@ -4,7 +4,7 @@ import { REFUND_DAYS, REFUND_EN } from "@/lib/legal-content";
 import { siteUrl } from "@/lib/site";
 
 const TITLE = "Refund Policy — Uzywa";
-const DESCRIPTION = `Uzywa refund policy: a ${REFUND_DAYS}-day money-back guarantee on every payment, first payments, renewals and top-ups alike, refunded through Paddle.`;
+const DESCRIPTION = `Uzywa refund policy: a ${REFUND_DAYS}-day money-back guarantee on every payment, first payments, renewals and top-ups alike, refunded through Dodo Payments.`;
 
 export const Route = createFileRoute("/refund-policy")({
   head: () => ({

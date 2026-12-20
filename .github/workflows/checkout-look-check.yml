@@ -1,0 +1,49 @@
+name: Checkout with Dodo Payments
+on:
+  pull_request:
+    paths:
+      - "src/components/checkout/**"
+      - "src/routes/checkout*"
+      - "src/utils/payments.functions.ts"
+      - "src/routes/api/public/payments/**"
+      - "src/lib/dodo*"
+      - "src/lib/plans-admin.functions.ts"
+      - "src/lib/promo.functions.ts"
+      - "src/routes/admin.plans.tsx"
+      - "src/routes/admin.promo-codes.tsx"
+      - "scripts/check-checkout-look.mjs"
+      - ".github/workflows/checkout-look-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checkout:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Dodo helpers and transport
+        run: node --test src/lib/dodo-payments.test.ts src/lib/dodo.server.test.ts
+      - name: Types and lint
+        run: |
+          bunx tsc --noEmit
+          bunx eslint src/components/checkout src/lib/dodo-payments.ts src/lib/dodo-payments.test.ts src/lib/dodo.server.ts src/lib/dodo.server.test.ts scripts/check-checkout-look.mjs
+      - name: Checkout offline, screenshots at 390 and 1280
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-checkout-look.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-checkout-look.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: checkout-preview
+          path: output/checkout-preview/*.png
+          if-no-files-found: ignore
+      - name: Production build
+        run: bun run build

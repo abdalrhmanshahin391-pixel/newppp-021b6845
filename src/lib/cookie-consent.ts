@@ -1,5 +1,5 @@
 // The visitor's cookie choice (Dec 2026). Uzywa itself only keeps what it needs to work (the
-// sign-in, the language, settings and progress on this device, Paddle's own cookies while paying),
+// sign-in, the language, settings and progress on this device, the payment page's own cookies while paying),
 // and none of that waits for this choice. The choice is for anything optional added later, such as
 // visit statistics: such a script must start through whenOptionalAllowed(), so it never runs
 // before Accept and stops being added after Decline.

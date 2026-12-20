@@ -1,7 +1,12 @@
+// Dodo Payments notifications: payments and subscriptions change what a learner can use.
+// Register the site's /api/public/payments/webhook (on the main domain, not www, which redirects) in
+// Dodo (Developer > Webhooks) for the events below; its signing key goes in the server secret DODO_PAYMENTS_WEBHOOK_KEY. Every event
+// is checked against that key (Standard Webhooks) before anything changes, and every change is
+// safe to repeat, because Dodo retries a delivery that did not answer 2xx.
 import { createFileRoute } from "@tanstack/react-router";
 import { createClient } from "@supabase/supabase-js";
-import { verifyWebhook, EventName, type PaddleEnv } from "@/lib/paddle.server";
 import { getSupabasePublicConfig } from "@/integrations/supabase/config";
+import { metaString, productColumn, statusFromDodo, type PayEnv } from "@/lib/dodo-payments";
 
 let _supabase: ReturnType<typeof createClient> | null = null;
 function getSupabase() {
@@ -15,217 +20,88 @@ function getSupabase() {
   }
   return _supabase;
 }
+// eslint-disable-next-line @typescript-eslint/no-explicit-any -- tables outside the typed schema
+const db = () => getSupabase() as any;
 
-const GRANT_COLUMNS = [
-  ["flashcards", "max_flashcards"],
-  ["ai_questions", "max_ai_questions"],
-  ["summaries", "max_summaries"],
-  ["todo_tasks", "max_todo_tasks"],
-  ["calendar_items", "max_calendar_items"],
-  ["all_in_one_lectures", "max_all_in_one_lectures"],
-  ["all_in_one_questions", "max_all_in_one_questions"],
-  ["archive_questions", "max_archive_questions"],
-  ["groups", "max_groups"],
-] as const;
-
-/** Finds the plan a purchased price belongs to, by its price id or slug. */
-async function planForPrice(priceId?: string | null, planSlug?: string | null) {
-  const db = getSupabase();
-  if (!priceId) return null;
-  const { data } = await (db as any)
+/** The plan a Dodo product belongs to in this payment mode, or null. */
+async function planForProduct(productId: string | null | undefined, env: PayEnv) {
+  if (!productId) return null;
+  const { data } = await db()
     .from("plans")
-    .select("*")
-    .or(
-      `paddle_price_monthly.eq.${priceId},paddle_price_yearly.eq.${priceId},paddle_price_once.eq.${priceId}`,
-    )
-    .maybeSingle();
-  // The price is what was paid, so it decides the plan. A different slug in the checkout's
-  // custom data (sent by the browser) is only logged: refusing would leave a paying learner on the
-  // free plan while Paddle retries the event.
-  if (data && planSlug && data.slug !== planSlug)
-    console.warn(`Payment for ${data.slug} arrived with custom plan ${planSlug}; using the price.`);
-  return data as Record<string, any> | null;
-}
-
-/** An Emith top-up bought with this price (emith_packs), or null. */
-async function emithPackForPrice(priceId?: string | null) {
-  if (!priceId) return null;
-  const { data } = await (getSupabase() as any)
-    .from("emith_packs")
     .select("slug")
-    .eq("paddle_price_once", priceId)
+    .eq(productColumn(env), productId)
+    .limit(1)
     .maybeSingle();
   return (data ?? null) as { slug: string } | null;
 }
 
+/** An Emith top-up bought with this product (emith_packs), or null. */
+async function packForProduct(productId: string | null | undefined, env: PayEnv) {
+  if (!productId) return null;
+  const { data } = await db()
+    .from("emith_packs")
+    .select("slug")
+    .eq(productColumn(env), productId)
+    .limit(1)
+    .maybeSingle();
+  return (data ?? null) as { slug: string } | null;
+}
+
+async function putOnPlan(userId: string, slug: string) {
+  const { error } = await db().rpc("activate_user_plan", { _user_id: userId, _plan_slug: slug });
+  if (error) {
+    console.warn("RPC activate_user_plan error, trying direct upsert:", error);
+    const res = await db()
+      .from("user_plans")
+      .upsert(
+        { user_id: userId, plan_slug: slug, updated_at: new Date().toISOString() },
+        { onConflict: "user_id" },
+      );
+    if (res.error) throw new Error(`Plan not recorded: ${res.error.message}`);
+  }
+}
+
 /**
- * An Emith top-up paid for: its requests times the steps bought (the item's quantity), once per
- * payment (emith_pack_grant). The learner's plan stays as it is. One step is sent without a
- * quantity, so it works before 20261210150000_emith_top_up_any_amount.sql too.
+ * An Emith top-up paid for: its requests times the steps bought, once per payment
+ * (emith_pack_grant is keyed on the payment id). The learner's plan stays as it is.
  */
 async function grantEmithPack(
   userId: string,
   slug: string,
-  transactionId: string,
-  env: PaddleEnv,
+  paymentId: string,
+  env: PayEnv,
   quantity: number,
 ) {
   const steps = Number.isInteger(quantity) && quantity > 1 ? quantity : 1;
-  const { error } = await (getSupabase() as any).rpc("emith_pack_grant", {
+  const { error } = await db().rpc("emith_pack_grant", {
     p_user: userId,
     p_pack: slug,
-    p_transaction: transactionId,
+    p_transaction: paymentId,
     p_environment: env,
     ...(steps > 1 ? { p_quantity: steps } : {}),
   });
   if (error) throw new Error(`Emith top-up not recorded: ${error.message}`);
 }
 
-async function putOnPlan(userId: string, slug: string) {
-  const db = getSupabase();
-  const { error } = await (db as any).rpc("activate_user_plan", {
-    _user_id: userId,
-    _plan_slug: slug,
-  });
-  if (error) {
-    console.warn("RPC activate_user_plan error, trying direct upsert:", error);
-    await (db as any)
-      .from("user_plans")
-      .upsert(
-        { user_id: userId, plan_slug: slug, updated_at: new Date().toISOString() },
-        { onConflict: "user_id" },
-      );
-  }
-}
-
-/** A one-time pack: add its allowances on top of whatever the student had. */
-async function grantPack(
-  userId: string,
-  plan: Record<string, any>,
-  transactionId: string,
-  env: PaddleEnv,
-) {
-  const row: Record<string, unknown> = {
-    user_id: userId,
-    plan_slug: plan.slug,
-    transaction_id: transactionId,
-    environment: env,
-  };
-  for (const [grantCol, planCol] of GRANT_COLUMNS) {
-    row[grantCol] = Number(plan[planCol] ?? 0);
-  }
-  // transaction_id is unique, so a replayed event cannot grant credits twice.
-  await (getSupabase() as any)
-    .from("plan_credit_grants")
-    .upsert(row, { onConflict: "transaction_id", ignoreDuplicates: true });
-  await putOnPlan(userId, plan.slug);
-}
-
-async function recordWebhookPaymentMethod(userId: string, data: any, env: PaddleEnv) {
-  try {
-    const payment = data?.payments?.[0] || data?.payment;
-    const details = payment?.method_details;
-    const card = details?.card;
-    const customerId = data?.customerId || data?.customer_id;
-    const paymentMethodId = payment?.payment_method_id || payment?.paymentMethodId;
-
-    if (card && (details?.type === "card" || details?.type === "apple_pay" || card?.last4)) {
-      const db = getSupabase();
-      await (db as any).from("customer_payment_methods").insert({
-        user_id: userId,
-        paddle_customer_id: customerId || null,
-        paddle_payment_method_id: paymentMethodId || null,
-        card_brand: (card.type || "card").toLowerCase(),
-        card_last4: card.last4 || "••••",
-        card_exp_month: card.expiry_month || null,
-        card_exp_year: card.expiry_year || null,
-        cardholder_name: card.cardholder_name || null,
-        environment: env,
-      });
-    }
-  } catch (err) {
-    console.warn("recordWebhookPaymentMethod error:", err);
-  }
-}
-
-async function handleTransactionCompleted(data: any, env: PaddleEnv) {
-  const userId = data?.customData?.userId;
-  if (!userId) return;
-  const item = data?.items?.[0];
-  const priceId = item?.price?.id || item?.price?.importMeta?.externalId;
-  const planSlug = data?.customData?.planSlug;
-
-  // An Emith top-up adds requests and never changes the plan.
-  const pack = await emithPackForPrice(priceId);
-  if (pack) {
-    await grantEmithPack(userId, pack.slug, data.id, env, Number(item?.quantity ?? 1));
-    await recordWebhookPaymentMethod(userId, data, env);
-    return;
-  }
-
-  const plan = await planForPrice(priceId, planSlug);
-  const targetSlug = plan?.slug;
-  if (!targetSlug) return;
-
-  if (plan?.billing_kind === "lifetime") {
-    await grantPack(userId, plan, data.id, env);
-  } else {
-    await putOnPlan(userId, targetSlug);
-  }
-
-  await recordWebhookPaymentMethod(userId, data, env);
-}
-
-async function handleSubscriptionCreated(data: any, env: PaddleEnv) {
-  const userId = data?.customData?.userId;
-  const item = data?.items?.[0];
-  const priceId = item?.price?.id || item?.price?.importMeta?.externalId;
-  const productId = item?.product?.id || item?.product?.importMeta?.externalId;
-  const planSlug = data?.customData?.planSlug;
-  if (!userId) return;
-
-  const plan = await planForPrice(priceId, planSlug);
-  const targetSlug = plan?.slug;
-
-  await (getSupabase() as any).from("subscriptions").upsert(
-    {
-      user_id: userId,
-      paddle_subscription_id: data.id,
-      paddle_customer_id: data.customerId,
-      product_id: productId ?? null,
-      price_id: priceId ?? null,
-      plan_slug: targetSlug ?? null,
-      status: data.status,
-      current_period_start: data.currentBillingPeriod?.startsAt,
-      current_period_end: data.currentBillingPeriod?.endsAt,
-      environment: env,
-      updated_at: new Date().toISOString(),
-    },
-    { onConflict: "paddle_subscription_id" },
-  );
-
-  if (targetSlug) await putOnPlan(userId, targetSlug);
-
-  await recordWebhookPaymentMethod(userId, data, env);
-}
-
-/** The row we stored for a Paddle subscription (its learner and plan). */
-async function storedSubscription(subscriptionId: string, env: PaddleEnv) {
-  const { data } = await (getSupabase() as any)
+/** The row we stored for a Dodo subscription (its learner and plan). */
+async function storedSubscription(subscriptionId: string, env: PayEnv) {
+  const { data } = await db()
     .from("subscriptions")
-    .select("user_id, plan_slug")
+    .select("user_id, plan_slug, status")
+    .eq("provider", "dodo")
     .eq("paddle_subscription_id", subscriptionId)
     .eq("environment", env)
     .maybeSingle();
-  return (data ?? null) as { user_id: string; plan_slug: string | null } | null;
+  return (data ?? null) as { user_id: string; plan_slug: string | null; status: string } | null;
 }
 
 /** A subscription ended: the plan of another one still running, else the free plan. */
-async function planAfterEnd(userId: string, env: PaddleEnv) {
-  const { data } = await (getSupabase() as any)
+async function planAfterEnd(userId: string, env: PayEnv) {
+  const { data } = await db()
     .from("subscriptions")
     .select("plan_slug")
     .eq("user_id", userId)
+    .eq("provider", "dodo")
     .eq("environment", env)
     .in("status", ["active", "trialing"])
     .not("plan_slug", "is", null)
@@ -235,72 +111,148 @@ async function planAfterEnd(userId: string, env: PaddleEnv) {
   await putOnPlan(userId, data?.plan_slug ?? "starter");
 }
 
+/** The card a payment used, shown in Settings (no full card number ever reaches us). */
+async function recordCard(userId: string, payment: any, env: PayEnv) {
+  try {
+    const last4 = metaString(payment?.card_last_four);
+    if (!last4) return;
+    const customerId = metaString(payment?.customer?.customer_id);
+    const methodId = metaString(payment?.payment_method_id);
+    if (methodId) {
+      const { data: existing } = await db()
+        .from("customer_payment_methods")
+        .select("id")
+        .eq("user_id", userId)
+        .eq("provider", "dodo")
+        .eq("paddle_payment_method_id", methodId)
+        .limit(1)
+        .maybeSingle();
+      if (existing) return;
+    }
+    const month = Number(payment?.card_exp_month);
+    const year = Number(payment?.card_exp_year);
+    await db()
+      .from("customer_payment_methods")
+      .insert({
+        user_id: userId,
+        provider: "dodo",
+        paddle_customer_id: customerId,
+        paddle_payment_method_id: methodId,
+        card_brand: String(payment?.card_network || "card").toLowerCase(),
+        card_last4: last4,
+        card_exp_month: Number.isInteger(month) && month > 0 ? month : null,
+        card_exp_year:
+          Number.isInteger(year) && year > 0 ? (year < 100 ? 2000 + year : year) : null,
+        cardholder_name: metaString(payment?.card_holder_name),
+        environment: env,
+      });
+  } catch (err) {
+    console.warn("Recording the card failed:", err);
+  }
+}
+
 /**
- * Renewals, plan changes (a new price from Paddle's portal) and status changes. A new plan takes
- * effect at once: its minutes and requests follow the plan (see quota_plan_slug()).
+ * Saves (or refreshes) a Dodo subscription for a learner and puts them on its plan while it runs.
+ * The plan comes from the product paid for; the slug in the metadata is only a cross-check.
  */
-async function handleSubscriptionUpdated(data: any, env: PaddleEnv) {
-  const item = data?.items?.[0];
-  const priceId = item?.price?.id || item?.price?.importMeta?.externalId;
-  const plan = priceId ? await planForPrice(priceId, null).catch(() => null) : null;
-  const stored = await storedSubscription(data.id, env);
-  const update: Record<string, unknown> = {
-    status: data.status,
-    current_period_start: data.currentBillingPeriod?.startsAt,
-    current_period_end: data.currentBillingPeriod?.endsAt,
-    cancel_at_period_end: data.scheduledChange?.action === "cancel",
+async function upsertSubscription(sub: any, env: PayEnv, userIdHint?: string | null) {
+  const subscriptionId = metaString(sub?.subscription_id);
+  if (!subscriptionId) return;
+  const stored = await storedSubscription(subscriptionId, env);
+  const userId = metaString(sub?.metadata?.userId) ?? userIdHint ?? stored?.user_id ?? null;
+  if (!userId) {
+    console.warn(`Subscription ${subscriptionId} has no learner in its metadata; skipped.`);
+    return;
+  }
+  const status = statusFromDodo(sub?.status) ?? stored?.status ?? null;
+  // "pending" before the first payment: nothing to record yet.
+  if (!status) return;
+  const productId = metaString(sub?.product_id);
+  const plan = await planForProduct(productId, env);
+  const metaPlan = metaString(sub?.metadata?.planSlug);
+  if (plan && metaPlan && plan.slug !== metaPlan)
+    console.warn(
+      `Subscription for ${plan.slug} arrived with metadata plan ${metaPlan}; using the product.`,
+    );
+  const planSlug = plan?.slug ?? stored?.plan_slug ?? null;
+  const row: Record<string, unknown> = {
+    user_id: userId,
+    provider: "dodo",
+    paddle_subscription_id: subscriptionId,
+    paddle_customer_id: metaString(sub?.customer?.customer_id),
+    product_id: productId,
+    price_id: productId,
+    plan_slug: planSlug,
+    status,
+    current_period_start: sub?.previous_billing_date ?? null,
+    current_period_end: sub?.next_billing_date ?? null,
+    cancel_at_period_end: sub?.cancel_at_next_billing_date === true,
+    environment: env,
     updated_at: new Date().toISOString(),
   };
-  if (plan?.slug) {
-    update.plan_slug = plan.slug;
-    update.price_id = priceId;
+  const { error } = await db()
+    .from("subscriptions")
+    .upsert(row, { onConflict: "paddle_subscription_id" });
+  if (error) throw new Error(`Subscription not recorded: ${error.message}`);
+
+  if (status === "canceled") await planAfterEnd(userId, env);
+  else if ((status === "active" || status === "past_due") && planSlug)
+    await putOnPlan(userId, planSlug);
+}
+
+/** A payment went through: an Emith top-up is granted; a subscription payment confirms its plan. */
+async function handlePaymentSucceeded(payment: any, env: PayEnv) {
+  const paymentId = metaString(payment?.payment_id);
+  const userId = metaString(payment?.metadata?.userId);
+  if (!paymentId || !userId) {
+    console.warn(`Payment ${paymentId ?? "?"} has no learner in its metadata; skipped.`);
+    return;
   }
-  await (getSupabase() as any)
-    .from("subscriptions")
-    .update(update)
-    .eq("paddle_subscription_id", data.id)
-    .eq("environment", env);
-
-  const userId = data?.customData?.userId || stored?.user_id;
-  if (!userId) return;
-  if (data.status === "canceled") await planAfterEnd(userId, env);
-  else if (
-    plan?.slug &&
-    plan.slug !== stored?.plan_slug &&
-    (data.status === "active" || data.status === "trialing")
-  )
-    await putOnPlan(userId, plan.slug);
+  const subscriptionId = metaString(payment?.subscription_id);
+  const cart = Array.isArray(payment?.product_cart) ? payment.product_cart : [];
+  if (!subscriptionId) {
+    for (const line of cart) {
+      const pack = await packForProduct(metaString(line?.product_id), env);
+      if (pack)
+        await grantEmithPack(userId, pack.slug, paymentId, env, Number(line?.quantity ?? 1));
+    }
+  } else if (!(await storedSubscription(subscriptionId, env))) {
+    // The first payment of a subscription can arrive before subscription.active: link the
+    // subscription to its learner now, from what Dodo says about it.
+    try {
+      const { dodoJson } = await import("@/lib/dodo.server");
+      const sub = await dodoJson<any>(env, `/subscriptions/${encodeURIComponent(subscriptionId)}`);
+      await upsertSubscription(sub, env, userId);
+    } catch (err) {
+      console.warn(`Could not read subscription ${subscriptionId} yet:`, err);
+    }
+  }
+  await recordCard(userId, payment, env);
 }
 
-async function handleSubscriptionCanceled(data: any, env: PaddleEnv) {
-  const stored = await storedSubscription(data.id, env);
-  await (getSupabase() as any)
-    .from("subscriptions")
-    .update({ status: "canceled", updated_at: new Date().toISOString() })
-    .eq("paddle_subscription_id", data.id)
-    .eq("environment", env);
-
-  const userId = data?.customData?.userId || stored?.user_id;
-  if (userId) await planAfterEnd(userId, env);
-}
-
-async function handleWebhook(req: Request, env: PaddleEnv) {
-  const event = await verifyWebhook(req, env);
-  switch (event.eventType) {
-    case EventName.TransactionCompleted:
-      await handleTransactionCompleted(event.data, env);
+async function handleWebhook(req: Request) {
+  const { verifyDodoWebhook, dodoEnvironment } = await import("@/lib/dodo.server");
+  const event = await verifyDodoWebhook(req);
+  const env = dodoEnvironment();
+  switch (event.type) {
+    case "payment.succeeded":
+      await handlePaymentSucceeded(event.data, env);
       break;
-    case EventName.SubscriptionCreated:
-      await handleSubscriptionCreated(event.data, env);
-      break;
-    case EventName.SubscriptionUpdated:
-      await handleSubscriptionUpdated(event.data, env);
-      break;
-    case EventName.SubscriptionCanceled:
-      await handleSubscriptionCanceled(event.data, env);
+    case "subscription.active":
+    case "subscription.renewed":
+    case "subscription.plan_changed":
+    case "subscription.updated":
+    case "subscription.on_hold":
+    case "subscription.past_due":
+    case "subscription.paused":
+    case "subscription.unpaused":
+    case "subscription.cancelled":
+    case "subscription.expired":
+    case "subscription.failed":
+      await upsertSubscription(event.data, env);
       break;
     default:
-      console.log("Unhandled payments event:", event.eventType);
+      console.log("Unhandled payments event:", event.type);
   }
 }
 
@@ -308,13 +260,11 @@ export const Route = createFileRoute("/api/public/payments/webhook")({
   server: {
     handlers: {
       POST: async ({ request }) => {
-        const url = new URL(request.url);
-        const env = (url.searchParams.get("env") || "sandbox") as PaddleEnv;
         try {
-          await handleWebhook(request, env);
+          await handleWebhook(request);
           return Response.json({ received: true });
         } catch (e) {
-          console.error("Payments webhook error:", e);
+          console.error("Payments webhook error:", e instanceof Error ? e.message : e);
           return new Response("Webhook error", { status: 400 });
         }
       },
