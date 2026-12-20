@@ -2,6 +2,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { periodName, periodWords } from "./plan-billing";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { z } from "zod";
+import { currentProductCopy } from "@/lib/brand";
 import {
   oneTimePrice,
   priceMatches,
@@ -21,7 +22,11 @@ const dodoProductId = z
   .transform((v) => (v ? v : null));
 
 const planSchema = z.object({
-  slug: z.string().min(1).max(40).regex(/^[a-z0-9-]+$/),
+  slug: z
+    .string()
+    .min(1)
+    .max(40)
+    .regex(/^[a-z0-9-]+$/),
   name: z.string().min(1).max(60),
   tagline: z.string().max(200).default(""),
   price_cents: z.number().int().min(0).max(1_000_000),
@@ -269,8 +274,9 @@ async function syncPlanToDodo(plan: AdminPlan, env: Env): Promise<SyncResult> {
     slug: plan.slug,
     label,
     savedId: productIdFor(plan, env),
-    name: plan.name,
-    description: plan.tagline || `${plan.name}, billed ${renews}`,
+    // The public name (old rows still say Uzyra), so Dodo's checkout shows the site's own brand.
+    name: currentProductCopy(plan.name),
+    description: currentProductCopy(plan.tagline || `${plan.name}, billed ${renews}`),
     price: recurringPrice(plan),
     metadata: { planSlug: plan.slug },
     priceWords: `${amount(cents, plan.currency)} ${renews}`,
@@ -450,7 +456,7 @@ export const adminInspectDodoProducts = createServerFn({ method: "POST" })
         const dodoCurrency = String(price?.currency ?? plan.currency).toUpperCase();
         const dodoPeriod = dodoPeriodWords(price);
         const priceOk = priceMatches(product, wanted);
-        const nameOk = (product.name ?? "") === plan.name;
+        const nameOk = (product.name ?? "") === currentProductCopy(plan.name);
         const dodoWords = `${amount(dodoCents, dodoCurrency)} ${dodoPeriod}`;
         target = {
           key: "product",
@@ -470,7 +476,7 @@ export const adminInspectDodoProducts = createServerFn({ method: "POST" })
               ? `In sync (${dodoWords})`
               : !priceOk
                 ? `Desynced: Dodo has ${dodoWords}, website has ${siteWords}`
-                : `Desynced: Dodo calls it "${product.name ?? ""}", website calls it "${plan.name}"`,
+                : `Desynced: Dodo calls it "${product.name ?? ""}", website calls it "${currentProductCopy(plan.name)}"`,
         };
       }
     } catch (err) {
@@ -500,7 +506,10 @@ export const adminSavePlan = createServerFn({ method: "POST" })
     const { planColumns } = await import("@/lib/plan-public.server");
     const { error } = await (supabaseAdmin as any)
       .from("plans")
-      .upsert({ ...planColumns(data), updated_at: new Date().toISOString() }, { onConflict: "slug" });
+      .upsert(
+        { ...planColumns(data), updated_at: new Date().toISOString() },
+        { onConflict: "slug" },
+      );
     if (error) throw new Error(error.message);
 
     // Sync the saved row (it has billing_months, which the form does not send) to Dodo in the
@@ -649,8 +658,10 @@ async function exactStudent(admin: any, raw: string) {
     .or(`email.eq.${q},username.eq.${q}`)
     .limit(2);
   if (error) throw new Error(error.message);
-  if (!rows?.length) throw new Error(`No exact account matches “${raw.trim()}”. Check the full username or email.`);
-  if (rows.length > 1) throw new Error("More than one account matched. Use the complete email address.");
+  if (!rows?.length)
+    throw new Error(`No exact account matches “${raw.trim()}”. Check the full username or email.`);
+  if (rows.length > 1)
+    throw new Error("More than one account matched. Use the complete email address.");
   return rows[0];
 }
 
@@ -664,8 +675,19 @@ export const adminFindGrantStudent = createServerFn({ method: "GET" })
     const admin = supabaseAdmin as any;
     const student = await exactStudent(admin, data.query);
     const [{ data: paid }, { data: manual }] = await Promise.all([
-      admin.from("user_plans").select("plan_slug, updated_at").eq("user_id", student.id).maybeSingle(),
-      admin.from("manual_plan_grants").select("id, plan_slug, starts_at, expires_at, overrides_paid").eq("user_id", student.id).is("revoked_at", null).order("granted_at", { ascending: false }).limit(1).maybeSingle(),
+      admin
+        .from("user_plans")
+        .select("plan_slug, updated_at")
+        .eq("user_id", student.id)
+        .maybeSingle(),
+      admin
+        .from("manual_plan_grants")
+        .select("id, plan_slug, starts_at, expires_at, overrides_paid")
+        .eq("user_id", student.id)
+        .is("revoked_at", null)
+        .order("granted_at", { ascending: false })
+        .limit(1)
+        .maybeSingle(),
     ]);
     return { student, paid: paid ?? null, manual: manual ?? null };
   });
@@ -696,9 +718,17 @@ export const adminCreatePlanGrant = createServerFn({ method: "POST" })
   });
 
 export type ManualPlanGrant = {
-  id: string; user_id: string; plan_slug: string; starts_at: string; expires_at: string | null;
-  reason: string; overrides_paid: boolean; granted_at: string; revoked_at: string | null;
-  revoke_reason: string | null; student: { full_name: string; username: string; email: string } | null;
+  id: string;
+  user_id: string;
+  plan_slug: string;
+  starts_at: string;
+  expires_at: string | null;
+  reason: string;
+  overrides_paid: boolean;
+  granted_at: string;
+  revoked_at: string | null;
+  revoke_reason: string | null;
+  student: { full_name: string; username: string; email: string } | null;
 };
 
 /** Recent manual-access history, including expired and revoked entries. */
@@ -710,7 +740,9 @@ export const adminListPlanGrants = createServerFn({ method: "GET" })
     const admin = supabaseAdmin as any;
     const { data, error } = await admin
       .from("manual_plan_grants")
-      .select("id,user_id,plan_slug,starts_at,expires_at,reason,overrides_paid,granted_at,revoked_at,revoke_reason")
+      .select(
+        "id,user_id,plan_slug,starts_at,expires_at,reason,overrides_paid,granted_at,revoked_at,revoke_reason",
+      )
       .order("granted_at", { ascending: false })
       .limit(200);
     if (error) throw new Error(error.message);
@@ -719,18 +751,29 @@ export const adminListPlanGrants = createServerFn({ method: "GET" })
       ? await admin.from("profiles").select("id,full_name,username,email").in("id", ids)
       : { data: [] };
     const byId = new Map((people ?? []).map((person: any) => [person.id, person]));
-    return (data ?? []).map((row: any) => ({ ...row, student: byId.get(row.user_id) ?? null })) as ManualPlanGrant[];
+    return (data ?? []).map((row: any) => ({
+      ...row,
+      student: byId.get(row.user_id) ?? null,
+    })) as ManualPlanGrant[];
   });
 
 export const adminRevokePlanGrant = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((d: unknown) => z.object({ id: z.string().uuid(), reason: z.string().trim().max(500).default("") }).parse(d))
+  .inputValidator((d: unknown) =>
+    z.object({ id: z.string().uuid(), reason: z.string().trim().max(500).default("") }).parse(d),
+  )
   .handler(async ({ data, context }) => {
     await assertAdmin(context);
     const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
-    const { error } = await (supabaseAdmin as any).from("manual_plan_grants").update({
-      revoked_at: new Date().toISOString(), revoked_by: (context as any).userId, revoke_reason: data.reason,
-    }).eq("id", data.id).is("revoked_at", null);
+    const { error } = await (supabaseAdmin as any)
+      .from("manual_plan_grants")
+      .update({
+        revoked_at: new Date().toISOString(),
+        revoked_by: (context as any).userId,
+        revoke_reason: data.reason,
+      })
+      .eq("id", data.id)
+      .is("revoked_at", null);
     if (error) throw new Error(error.message);
     return { ok: true };
   });

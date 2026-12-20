@@ -3,6 +3,7 @@
 //   DODO_PAYMENTS_API_KEY        the API key of the mode below (a test key while testing)
 //   DODO_PAYMENTS_WEBHOOK_KEY    the signing key of the webhook endpoint registered in Dodo
 //   DODO_PAYMENTS_ENVIRONMENT    "test_mode" (default) or "live_mode"
+import { readServerRuntimeSecret } from "./config.server.ts";
 import { payEnvFromSetting, verifyStandardWebhook, type PayEnv } from "./dodo-payments.ts";
 
 export type { PayEnv };
@@ -12,15 +13,17 @@ const DODO_API_BASE_URLS: Record<PayEnv, string> = {
   live: "https://live.dodopayments.com",
 };
 
+// Lovable Cloud gives secrets to the Worker per request (config.server.ts), not in process.env,
+// so read them the same way as every other server secret.
 const getEnv = (key: string): string => {
-  const value = process.env[key];
-  if (!value || !value.trim()) throw new Error(`${key} is not configured`);
-  return value.trim();
+  const value = readServerRuntimeSecret(key);
+  if (!value) throw new Error(`${key} is not configured`);
+  return value;
 };
 
 /** The payment mode every checkout runs in, from DODO_PAYMENTS_ENVIRONMENT (test by default). */
 export function dodoEnvironment(): PayEnv {
-  return payEnvFromSetting(process.env["DODO_PAYMENTS_ENVIRONMENT"]);
+  return payEnvFromSetting(readServerRuntimeSecret("DODO_PAYMENTS_ENVIRONMENT"));
 }
 
 /**
@@ -37,7 +40,14 @@ export async function dodoFetch(env: PayEnv, path: string, init?: RequestInit): 
   const headers = new Headers(init?.headers);
   headers.set("Content-Type", "application/json");
   headers.set("Authorization", `Bearer ${getEnv("DODO_PAYMENTS_API_KEY")}`);
-  return fetch(url, { ...init, headers, redirect: "error" });
+  // Cloudflare Workers refuse redirect: "error" (it needs a compatibility flag), so redirects are
+  // not followed ("manual") and any redirect answer is treated as a failure: the key never leaves
+  // Dodo's own host.
+  const response = await fetch(url, { ...init, headers, redirect: "manual" });
+  if (response.type === "opaqueredirect" || (response.status >= 300 && response.status < 400)) {
+    throw new Error("Payment API answered with a redirect");
+  }
+  return response;
 }
 
 /** A JSON request to Dodo that throws a short error (with Dodo's status) when it fails. */

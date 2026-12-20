@@ -4,24 +4,19 @@
 // is checked against that key (Standard Webhooks) before anything changes, and every change is
 // safe to repeat, because Dodo retries a delivery that did not answer 2xx.
 import { createFileRoute } from "@tanstack/react-router";
-import { createClient } from "@supabase/supabase-js";
-import { getSupabasePublicConfig } from "@/integrations/supabase/config";
 import { metaString, productColumn, statusFromDodo, type PayEnv } from "@/lib/dodo-payments";
 
-let _supabase: ReturnType<typeof createClient> | null = null;
-function getSupabase() {
-  if (!_supabase) {
-    const { url } = getSupabasePublicConfig();
-    const key = process.env["SUPABASE_SERVICE_ROLE_KEY"];
-    if (!url || !key) {
-      throw new Error("Missing SUPABASE_SERVICE_ROLE_KEY for payment webhook");
-    }
-    _supabase = createClient(url, key, { auth: { persistSession: false } });
+// The service-role client, with the key Lovable Cloud gives the Worker per request.
+let _db: unknown = null;
+async function loadDb() {
+  if (!_db) {
+    const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
+    _db = supabaseAdmin;
   }
-  return _supabase;
+  return _db;
 }
 // eslint-disable-next-line @typescript-eslint/no-explicit-any -- tables outside the typed schema
-const db = () => getSupabase() as any;
+const db = () => _db as any;
 
 /** The plan a Dodo product belongs to in this payment mode, or null. */
 async function planForProduct(productId: string | null | undefined, env: PayEnv) {
@@ -276,6 +271,7 @@ async function handleWebhook(req: Request) {
   const { verifyDodoWebhook, dodoEnvironment } = await import("@/lib/dodo.server");
   const event = await verifyDodoWebhook(req);
   const env = dodoEnvironment();
+  await loadDb();
   switch (event.type) {
     case "payment.succeeded":
       await handlePaymentSucceeded(event.data, env);
