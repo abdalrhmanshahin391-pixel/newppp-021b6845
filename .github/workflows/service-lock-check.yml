@@ -4,7 +4,7 @@ on:
     paths:
       - "src/lib/service-access*"
       - "src/hooks/useServiceAccess.ts"
-      - "src/components/plan/ServiceLock.tsx"
+      - "src/components/plan/**"
       - "src/routes/__root.tsx"
       - "scripts/check-service-lock.mjs"
       - ".github/workflows/service-lock-check.yml"
@@ -27,7 +27,7 @@ jobs:
           bunx tsc --noEmit
           bunx eslint src/lib/service-access.ts src/lib/service-access.server.ts src/lib/service-access.read.ts src/lib/service-access.test.ts src/hooks/useServiceAccess.ts src/components/plan/ServiceLock.tsx scripts/check-service-lock.mjs
           node --test --experimental-strip-types src/lib/service-access.test.ts
-      - name: The lock, phone and laptop, Arabic and English
+      - name: The lock, phone, iPad and laptop, Arabic and English
         run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit

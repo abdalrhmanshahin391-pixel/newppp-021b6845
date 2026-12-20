@@ -221,7 +221,8 @@ async function screenshot(page, name) {
 }
 try {
   for (const width of [390, 768, 1280])
-    for (const lang of ["en", "ar"]) {
+    // The site is always in English (no site-language switch since Dec 20 2026).
+    for (const lang of ["en"]) {
       const page = await browser.newPage({
         viewport: { width, height: 900 },
         reducedMotion: "reduce",
@@ -236,7 +237,7 @@ try {
       await page.locator("#settings-name").waitFor();
       for (const key of Object.keys(names)) {
         if (key !== "account") await section(page, key, lang);
-        if (key === "security" && lang === "ar") {
+        if (key === "security") {
           const input = page.locator("#settings-current-password");
           const control = page.locator(".settings-password").first().getByRole("button");
           await input.fill("fixture-visible-password");
@@ -387,13 +388,13 @@ try {
     viewport: { width: 390, height: 900 },
     reducedMotion: "reduce",
   });
-  await long.goto(origin + "/settings?section=plan&scenario=long&lang=ar");
+  await long.goto(origin + "/settings?section=plan&scenario=long&lang=en");
   await long.locator(".settings-plan-card").waitFor();
   assert.equal(
     await long.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
     false,
   );
-  await screenshot(long, "long-ar");
+  await screenshot(long, "long");
   await long.close();
   const signedOut = await browser.newPage();
   await signedOut.goto(origin + "/settings?section=billing&scenario=signedout");
