@@ -1,10 +1,13 @@
 // The checkout in two halves, like a hosted card checkout, in the home page's language: a dark order
 // summary with the home hero's field of marks (white here) and the payment step on white.
-// Payment happens on Dodo Payments' own secure checkout page (Dodo is the Merchant of Record and
-// takes the card there; our page never sees card details): the button here asks our server for a
-// checkout (startCheckout) and sends the learner to it, and Dodo brings them back to
-// /checkout/success. Only credit and debit cards are offered. Tax is worked out on Dodo's page,
-// from the buyer's country; a promotion code typed here goes with the learner to that page.
+// The card is taken by Dodo Payments' secure form, shown inside the white half of this page (Dodo's
+// inline checkout, in our colours: CHECKOUT_LOOK). Dodo is the Merchant of Record; the form is
+// Dodo's own frame, so our page never sees card details. Our server opens a checkout for the order
+// (startCheckout) and the form loads it; after paying, Dodo brings the learner to
+// /checkout/success, and the webhook gives what was bought. Only credit and debit cards are
+// offered. Tax comes from the buyer's country: the form tells us the figures (checkout.breakdown)
+// and the summary shows them. A promotion code typed here opens the form again with the code.
+// If the form cannot load, a button opens the same checkout as Dodo's own page instead.
 // The same page sells an Emith top-up (?pack=emith_250&qty=4): requests on top of a plan, for
 // subscribers only, in steps of the pack (250 for $3 a step) chosen here with − / +; the plan stays as
 // it is, and the learner may buy again whenever they like.
@@ -30,6 +33,7 @@ import {
   checkoutInfo,
   startCheckout,
   switchMyPlan,
+  type CheckoutStart,
   type NotOnSaleReason,
 } from "@/utils/payments.functions";
 import { periodName, periodWords, planBillingMonths } from "@/lib/plan-billing";
@@ -54,6 +58,46 @@ const money = (cents: number, currency = "USD") =>
 const shortName = (name: string) => name.replace(/^Uzywa\s+/i, "") || name;
 
 type Phase = "signin" | "loading" | "ready" | "error" | "switch" | "redirecting";
+
+/**
+ * Dodo's form in this page: being prepared, loading, shown, being paid, or (when it cannot load)
+ * replaced by a button to Dodo's own page.
+ */
+type Frame = "off" | "creating" | "loading" | "open" | "paying" | "fallback";
+/** The totals Dodo's form works out for the buyer's country (cents, in `currency`). */
+type Breakdown = {
+  subTotal: number;
+  discount: number;
+  tax: number;
+  total: number;
+  currency: string;
+};
+type DodoCheckoutSdk = (typeof import("dodopayments-checkout"))["DodoPayments"];
+
+const FRAME_ID = "co-dodo";
+/** How long the form may take to show before the button to Dodo's own page is offered. */
+const FRAME_WAIT_MS = 20_000;
+
+const cents = (value: unknown) => {
+  const n = Number(value);
+  return Number.isFinite(n) ? Math.round(n) : 0;
+};
+
+/** The figures in a checkout.breakdown event, or null when they are not there. */
+function readBreakdown(data: Record<string, unknown> | undefined): Breakdown | null {
+  const m = (data?.message ?? data) as Record<string, unknown> | undefined;
+  if (!m || typeof m !== "object") return null;
+  const currency = String(m.finalTotalCurrency ?? m.currency ?? "").toUpperCase();
+  if (!/^[A-Z]{3}$/.test(currency)) return null;
+  const total = cents(m.finalTotal ?? m.total);
+  return {
+    subTotal: cents(m.subTotal),
+    discount: cents(m.discount),
+    tax: cents(m.tax),
+    total,
+    currency,
+  };
+}
 
 /** Shown only to admins on the checkout, so the reason a plan can't be sold is visible here. */
 const ADMIN_SALE_HINTS: Record<NotOnSaleReason, string> = {
@@ -166,11 +210,13 @@ export function CheckoutDesign({
   const [error, setError] = useState("");
   const [saleReason, setSaleReason] = useState<NotOnSaleReason | null>(null);
   const [attempt, setAttempt] = useState(0);
-  // Receipts go to this address. It starts as the signed-in account's email and can be changed
-  // here; Dodo's page opens with it.
-  const [emailDraft, setEmailDraft] = useState("");
-  const [receiptEmail, setReceiptEmail] = useState("");
-  const [emailNote, setEmailNote] = useState("");
+  // Dodo's form in the white half (see Frame), the session it shows and the totals it reports.
+  const [frame, setFrame] = useState<Frame>("off");
+  const [frameError, setFrameError] = useState("");
+  const [frameAttempt, setFrameAttempt] = useState(0);
+  const [sessionUrl, setSessionUrl] = useState<string | null>(null);
+  const [breakdown, setBreakdown] = useState<Breakdown | null>(null);
+  const sdk = useRef<DodoCheckoutSdk | null>(null);
   // A running subscription, when this learner already pays for a plan.
   const [currentPlan, setCurrentPlan] = useState<string | null>(null);
   const [switchDue, setSwitchDue] = useState<{ cents: number; currency: string } | null>(null);
@@ -197,24 +243,6 @@ export function CheckoutDesign({
     : wantsTime
       ? timeAccess.isFetched && !noCallPlan
       : true;
-
-  // Start from the account's current email whenever a different account signs in.
-  useEffect(() => {
-    setEmailDraft(user?.email ?? "");
-    setReceiptEmail(user?.email ?? "");
-    setEmailNote("");
-  }, [user?.id, user?.email]);
-
-  const commitEmail = () => {
-    const next = emailDraft.trim();
-    if (next === receiptEmail) return setEmailNote("");
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(next)) {
-      setEmailNote("Enter a valid email address for your receipt.");
-      return;
-    }
-    setEmailNote("");
-    setReceiptEmail(next);
-  };
 
   // Check this plan or top-up can be bought (again when the plan or the learner changes).
   useEffect(() => {
@@ -274,18 +302,135 @@ export function CheckoutDesign({
     return () => window.removeEventListener("pageshow", onShow);
   }, []);
 
-  /** Opens Dodo's secure payment page for this order. */
-  const pay = async () => {
+  // A refusal from our server or Dodo: a bad promotion code goes back to the code field; anything
+  // else is shown (with the reason, for admins).
+  const refused = (res: Exclude<CheckoutStart, { ok: true }>) => {
+    if ("badCode" in res) {
+      setAppliedCode(null);
+      setPromoOpen(true);
+      setPromoNote(res.error);
+      setFrameAttempt((n) => n + 1);
+    } else {
+      setError(res.error);
+      setSaleReason(res.reason ?? null);
+    }
+  };
+
+  // Dodo's form, in the white half: a checkout for this order (again when the order, the number
+  // of steps or the code changes), loaded into #co-dodo. It reports when it is shown, the totals,
+  // errors and the move to the success page; a form that does not show leaves a button instead.
+  const quantity = item?.kind === "plan" ? 1 : steps;
+  const frameWanted = phase === "ready" && Boolean(item) && !notSubscribed && !noCallPlan;
+  useEffect(() => {
+    if (!frameWanted || !item) {
+      setFrame("off");
+      return;
+    }
+    let cancelled = false;
+    let watchdog: ReturnType<typeof setTimeout> | undefined;
+    setFrame("creating");
+    setFrameError("");
+    setBreakdown(null);
+    setSessionUrl(null);
+    // A short pause, so tapping − / + several times opens one checkout, not one per tap.
+    const start = setTimeout(async () => {
+      try {
+        const res = await openCheckout({
+          data: {
+            kind: item.kind,
+            slug: item.slug,
+            quantity,
+            ...(appliedCode ? { discountCode: appliedCode } : {}),
+          },
+        });
+        if (cancelled) return;
+        if (!res.ok) {
+          refused(res);
+          setFrame("off");
+          return;
+        }
+        setSessionUrl(res.url);
+        if (appliedCode) setPromoNote(`Code ${appliedCode} is applied.`);
+        setFrame("loading");
+        const { DodoPayments } = await import("dodopayments-checkout");
+        if (cancelled) return;
+        sdk.current = DodoPayments;
+        DodoPayments.Initialize({
+          mode: res.mode,
+          displayType: "inline",
+          onEvent: (event) => {
+            if (cancelled) return;
+            switch (event.event_type) {
+              case "checkout.opened":
+              case "checkout.form_ready":
+                setFrame((f) => (f === "loading" ? "open" : f));
+                break;
+              case "checkout.breakdown": {
+                const next = readBreakdown(event.data);
+                if (next) setBreakdown(next);
+                break;
+              }
+              case "checkout.error": {
+                const m = (event.data?.message ?? "") as unknown;
+                setFrameError(
+                  typeof m === "string" && m.length < 200
+                    ? m
+                    : "The payment did not go through. Nothing was charged; please try again.",
+                );
+                break;
+              }
+              case "checkout.redirect":
+                setFrame("paying");
+                break;
+              case "checkout.link_expired":
+                setFrameAttempt((n) => n + 1);
+                break;
+            }
+          },
+        });
+        DodoPayments.Checkout.open({
+          checkoutUrl: res.url,
+          elementId: FRAME_ID,
+          options: {
+            showTimer: false,
+            payButtonText: item.kind === "plan" ? "Subscribe" : "Pay",
+          },
+        });
+        watchdog = setTimeout(() => {
+          if (!cancelled) setFrame((f) => (f === "loading" ? "fallback" : f));
+        }, FRAME_WAIT_MS);
+      } catch {
+        if (!cancelled) setFrame("fallback");
+      }
+    }, 350);
+    return () => {
+      cancelled = true;
+      clearTimeout(start);
+      clearTimeout(watchdog);
+      try {
+        if (sdk.current?.Checkout.isOpen()) sdk.current.Checkout.close();
+      } catch {
+        // Already gone.
+      }
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [frameWanted, itemKey, quantity, appliedCode, frameAttempt, user?.id]);
+
+  /** When the form cannot show: the same checkout as Dodo's own page. */
+  const payOnDodo = async () => {
     if (!item || phase !== "ready") return;
     setPhase("redirecting");
     setError("");
     try {
+      if (sessionUrl) {
+        window.location.assign(sessionUrl);
+        return;
+      }
       const res = await openCheckout({
         data: {
           kind: item.kind,
           slug: item.slug,
-          quantity: item.kind === "plan" ? 1 : steps,
-          ...(receiptEmail ? { email: receiptEmail } : {}),
+          quantity,
           ...(appliedCode ? { discountCode: appliedCode } : {}),
         },
       });
@@ -293,14 +438,7 @@ export function CheckoutDesign({
         window.location.assign(res.url);
         return;
       }
-      if ("badCode" in res) {
-        setAppliedCode(null);
-        setPromoOpen(true);
-        setPromoNote(res.error);
-      } else {
-        setError(res.error);
-        setSaleReason(res.reason ?? null);
-      }
+      refused(res);
       setPhase("ready");
     } catch {
       setError("The secure payment page could not open. Nothing was charged; please try again.");
@@ -317,7 +455,7 @@ export function CheckoutDesign({
       return;
     }
     setAppliedCode(code);
-    setPromoNote(`Code ${code} will be applied on the payment page.`);
+    setPromoNote(`Checking code ${code}…`);
   };
 
   const removePromo = () => {
@@ -427,18 +565,32 @@ export function CheckoutDesign({
             {promoNote}
           </p>
         )}
-        <div className="co-line co-muted">
-          <span>Tax</span>
-          <span>Worked out on the payment page</span>
-        </div>
+        {phase !== "switch" && breakdown && breakdown.discount > 0 && (
+          <div className="co-line">
+            <span>Discount</span>
+            <span>−{money(breakdown.discount, breakdown.currency)}</span>
+          </div>
+        )}
+        {phase !== "switch" && (
+          <div className={breakdown ? "co-line" : "co-line co-muted"}>
+            <span>Tax</span>
+            <span>
+              {breakdown
+                ? money(breakdown.tax, breakdown.currency)
+                : "Worked out from your country"}
+            </span>
+          </div>
+        )}
         <div className="co-line co-total">
           <span>Total due today</span>
           <span>
             {phase === "switch" && switchDue
               ? money(switchDue.cents, switchDue.currency)
-              : appliedCode
-                ? `${listTotal} before your code`
-                : listTotal}
+              : breakdown
+                ? money(breakdown.total, breakdown.currency)
+                : appliedCode
+                  ? `${listTotal} before your code`
+                  : listTotal}
           </span>
         </div>
       </div>
@@ -746,39 +898,16 @@ export function CheckoutDesign({
             </p>
           )}
 
-          <h2 className="co-h co-h-first">Contact information</h2>
-          <div className="co-email">
-            <label htmlFor="co-email-input">Email</label>
-            {user ? (
-              <input
-                id="co-email-input"
-                className="co-email-v"
-                type="email"
-                inputMode="email"
-                autoComplete="email"
-                spellCheck={false}
-                value={emailDraft}
-                onChange={(e) => setEmailDraft(e.target.value)}
-                onBlur={commitEmail}
-                onKeyDown={(e) => {
-                  if (e.key === "Enter") {
-                    e.preventDefault();
-                    commitEmail();
-                  }
-                }}
-                aria-describedby="co-email-hint"
-                aria-invalid={emailNote ? true : undefined}
-              />
-            ) : (
-              <button type="button" className="co-signin" onClick={signIn}>
-                {authLoading ? "…" : "Sign in to continue"}
-              </button>
-            )}
-          </div>
-          {user && (
-            <p id="co-email-hint" className="co-email-hint" role={emailNote ? "alert" : undefined}>
-              {emailNote || "Your receipt and invoice go to this address. You can change it."}
-            </p>
+          {!user && (
+            <>
+              <h2 className="co-h co-h-first">Contact information</h2>
+              <div className="co-email">
+                <label>Email</label>
+                <button type="button" className="co-signin" onClick={signIn}>
+                  {authLoading ? "…" : "Sign in to continue"}
+                </button>
+              </div>
+            </>
           )}
 
           {phase === "switch" ? (
@@ -826,36 +955,50 @@ export function CheckoutDesign({
             </div>
           ) : (
             <>
-              <h2 className="co-h">Payment</h2>
+              <h2 className={user ? "co-h co-h-first" : "co-h"}>Payment</h2>
               {phase === "signin" && !authLoading && !user && (
                 <p className="co-note">Sign in first, then the secure payment form opens here.</p>
               )}
-              {phase === "loading" && (
-                <p className="co-frame-wait" role="status">
-                  <Loader2 size={18} className="co-spin" /> Getting your order ready…
-                </p>
-              )}
-              <div className="co-cards" aria-label="Accepted cards">
-                <span className="co-card-chip co-card-visa">VISA</span>
-                <span className="co-card-chip co-card-mc" aria-label="Mastercard">
-                  <i aria-hidden="true" />
-                  <i aria-hidden="true" />
-                  Mastercard
-                </span>
-                <span className="co-cards-text">Credit and debit cards only</span>
-              </div>
               <p className="co-agree">
                 By paying, you agree to our <Link to="/terms">Terms of Service</Link> and{" "}
                 <Link to="/refund-policy">Refund Policy</Link>, and confirm you have read our{" "}
                 <Link to="/privacy-policy">Privacy Policy</Link>.
+                {env === "sandbox" ? " Test mode: no real card is charged." : ""}
               </p>
-              {(phase === "ready" || phase === "redirecting") && (
+              {(phase === "loading" ||
+                frame === "creating" ||
+                frame === "loading" ||
+                frame === "paying") && (
+                <p className="co-frame-wait" role="status">
+                  <Loader2 size={18} className="co-spin" />{" "}
+                  {frame === "paying"
+                    ? "Finishing your payment…"
+                    : "Opening the secure payment form…"}
+                </p>
+              )}
+              {/* Dodo's form goes here (its own frame: card details never reach our page). */}
+              <div
+                id={FRAME_ID}
+                className="co-dodo"
+                data-state={frame}
+                hidden={!(frame === "loading" || frame === "open" || frame === "paying")}
+              />
+              {frameError && (
+                <p className="co-note co-note-error" role="alert">
+                  {frameError}
+                </p>
+              )}
+              {frame === "fallback" && (phase === "ready" || phase === "redirecting") && (
                 <>
+                  <p className="co-note">
+                    The payment form did not load here. You can pay on Dodo Payments’ secure page
+                    instead, then come straight back.
+                  </p>
                   <button
                     type="button"
                     className="co-paybtn"
                     disabled={phase === "redirecting" || notSubscribed || noCallPlan}
-                    onClick={() => void pay()}
+                    onClick={() => void payOnDodo()}
                   >
                     {phase === "redirecting" ? (
                       <Loader2 size={17} className="co-spin" />
@@ -864,10 +1007,6 @@ export function CheckoutDesign({
                     )}
                     Continue to secure payment
                   </button>
-                  <p className="co-note co-redirect-note">
-                    You enter your card on Dodo Payments’ secure page, then come straight back here.
-                    {env === "sandbox" ? " Test mode: no real card is charged." : ""}
-                  </p>
                 </>
               )}
             </>

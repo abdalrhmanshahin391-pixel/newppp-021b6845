@@ -27,6 +27,53 @@ export function payEnvFromSetting(value: string | undefined | null): PayEnv {
     : "sandbox";
 }
 
+/**
+ * How Dodo's payment form looks, sent with every checkout session (customization): light, with
+ * the checkout page's own colours (checkout.css: ink #121212, grey #6b6b73, lines #e4e4e7, the
+ * pale field #f6f6f7, a black pay button) and its 10px corners, so the form inside our page, and
+ * Dodo's own page when it is used, read as ours. Only plain colour values and a px radius: Dodo
+ * refuses anything else.
+ */
+export const CHECKOUT_LOOK = {
+  theme: "light",
+  theme_config: {
+    radius: "10px",
+    light: {
+      bg_primary: "#ffffff",
+      bg_secondary: "#f6f6f7",
+      border_primary: "#e4e4e7",
+      border_secondary: "#e4e4e7",
+      button_primary: "#121212",
+      button_primary_hover: "#000000",
+      button_text_primary: "#ffffff",
+      button_secondary: "#f4f4f5",
+      button_secondary_hover: "#e4e4e7",
+      button_text_secondary: "#121212",
+      input_focus_border: "#121212",
+      text_primary: "#121212",
+      text_secondary: "#6b6b73",
+      text_placeholder: "#a1a1aa",
+      text_error: "#b91c1c",
+      text_success: "#15803d",
+    },
+  },
+} as const;
+
+/** Dodo's checkout address for a session, checked: https on Dodo's own checkout host. */
+export function dodoCheckoutUrl(value: unknown): string | null {
+  if (typeof value !== "string") return null;
+  try {
+    const url = new URL(value);
+    const host = url.hostname;
+    if (url.protocol !== "https:") return null;
+    if (host !== "checkout.dodopayments.com" && host !== "test.checkout.dodopayments.com")
+      return null;
+    return url.toString();
+  } catch {
+    return null;
+  }
+}
+
 /** The Dodo product saved for a plan or top-up in this payment mode, or null when none is set. */
 export function productIdFor(row: ProductIds | null | undefined, env: PayEnv): string | null {
   const raw = env === "live" ? row?.dodo_product_live : row?.dodo_product_test;

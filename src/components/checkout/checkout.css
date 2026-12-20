@@ -1027,3 +1027,16 @@
   font-size: 13px;
   color: var(--co-muted);
 }
+
+/* Dodo's payment form (its own frame), in the white half. */
+.co-dodo {
+  margin-top: 4px;
+  min-height: 360px;
+}
+.co-dodo[hidden] {
+  display: none;
+}
+.co-dodo iframe {
+  width: 100%;
+  border: 0;
+}
