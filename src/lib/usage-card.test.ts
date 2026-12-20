@@ -1,6 +1,14 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { allowanceWords, chipView, meter, money, startingPrice, timeWords } from "./usage-card.ts";
+import {
+  allowanceWords,
+  chipView,
+  meter,
+  money,
+  perWords,
+  startingPrice,
+  timeWords,
+} from "./usage-card.ts";
 
 test("time reads as a person says it", () => {
   assert.equal(timeWords(0), "0 min");
@@ -11,6 +19,8 @@ test("time reads as a person says it", () => {
   assert.equal(timeWords(3600 + 5 * 60, "ar"), "١ س ٥ د");
   assert.equal(allowanceWords(1800, "daily"), "30 min a day");
   assert.equal(allowanceWords(7200, "monthly"), "2 h a month");
+  assert.equal(`${timeWords(1800)} of calls${perWords("daily")}`, "30 min of calls a day");
+  assert.equal(perWords("lifetime"), "");
 });
 
 test("meters fill and warn at a fifth", () => {

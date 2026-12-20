@@ -32,6 +32,13 @@ export function timeWords(seconds: number, lang: Lang = "en"): string {
   return m ? `${h} h ${String(m).padStart(2, "0")} min` : `${h} h`;
 }
 
+/** How often an allowance comes back: " a day", " a month", or nothing for a lifetime one. */
+export function perWords(period: string | null | undefined, lang: Lang = "en"): string {
+  if (period === "lifetime") return "";
+  if (lang === "ar") return period === "daily" ? " باليوم" : " بالشهر";
+  return period === "daily" ? " a day" : " a month";
+}
+
 /** A plan's call time allowance as words: "30 min a day", "2 h a month". */
 export function allowanceWords(
   seconds: number,

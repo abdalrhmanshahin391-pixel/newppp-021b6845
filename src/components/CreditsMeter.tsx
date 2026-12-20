@@ -10,7 +10,14 @@ import { useDismiss } from "@/components/header/useDismiss";
 import { MenuPanel, useInMenuGroup, useMenuTrigger } from "@/components/header/MenuGroup";
 import { boughtLeft, groqRequestLevel, totalLeft } from "@/lib/groq-requests";
 import { isPaidPlan } from "@/lib/emith-packs";
-import { allowanceWords, chipView, meter, timeWords, type MeterLevel } from "@/lib/usage-card";
+import {
+  allowanceWords,
+  chipView,
+  meter,
+  perWords,
+  timeWords,
+  type MeterLevel,
+} from "@/lib/usage-card";
 import "./usage-card.css";
 
 const EMITH_FACE = "/media/home/emith/emith-avatar.webp";
@@ -116,7 +123,7 @@ export function CreditsMeter({
   const includes = [
     talkSeconds > 0
       ? tr(
-          `${allowanceWords(talkSeconds, row?.free_talk_period, "en")} of calls`,
+          `${timeWords(talkSeconds, "en")} of calls${perWords(row?.free_talk_period, "en")}`,
           `مكالمات ${allowanceWords(talkSeconds, row?.free_talk_period, "ar")}`,
         )
       : null,

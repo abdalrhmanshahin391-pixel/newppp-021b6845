@@ -574,9 +574,17 @@ try {
     await page.screenshot({ path: resolve(out, engine + "-usage-" + name + ".png") });
     if (!process.env.PRINT_PREVIEW || engine !== "chromium") return;
     const size = page.viewportSize();
+    // Around the open panel and the chip above it, whatever the panel's place under the bar.
+    const box = full ? null : await page.locator(".uz-mp-surface").first().boundingBox();
+    const left = box ? Math.max(0, Math.min(box.x - 40, size.width - 520)) : 0;
     const clip = full
       ? { x: 0, y: 0, width: size.width, height: size.height }
-      : { x: size.width - 520, y: 0, width: 520, height: Math.min(size.height, 760) };
+      : {
+          x: left,
+          y: 0,
+          width: Math.min(520, size.width - left),
+          height: Math.min(size.height, Math.ceil((box?.y ?? 0) + (box?.height ?? 600) + 40)),
+        };
     const jpg = await page.screenshot({ type: "jpeg", quality: 72, clip });
     console.log(`PREVIEW usage-${name} ${jpg.toString("base64")}`);
   }
