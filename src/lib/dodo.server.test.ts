@@ -27,7 +27,7 @@ for (const [environment, origin] of [
       const headers = new Headers(call.init?.headers);
       assert.equal(headers.get("Authorization"), "Bearer test-only-not-a-provider-credential");
       assert.equal(headers.get("X-Request-Id"), "transport-test");
-      assert.equal(call.init?.redirect, "error");
+      assert.equal(call.init?.redirect, "manual");
     } finally {
       globalThis.fetch = originalFetch;
       if (original === undefined) delete process.env[KEY];
@@ -88,5 +88,20 @@ test("payments stay in test mode unless the server is set to live_mode", () => {
   } finally {
     if (original === undefined) delete process.env["DODO_PAYMENTS_ENVIRONMENT"];
     else process.env["DODO_PAYMENTS_ENVIRONMENT"] = original;
+  }
+});
+
+test("a redirect from the payment API is refused, never followed", async () => {
+  const original = process.env[KEY];
+  const originalFetch = globalThis.fetch;
+  process.env[KEY] = "test-only-not-a-provider-credential";
+  globalThis.fetch = async () =>
+    new Response(null, { status: 302, headers: { Location: "https://example.com/" } });
+  try {
+    await assert.rejects(dodoFetch("sandbox", "/products"), /redirect/);
+  } finally {
+    globalThis.fetch = originalFetch;
+    if (original === undefined) delete process.env[KEY];
+    else process.env[KEY] = original;
   }
 });

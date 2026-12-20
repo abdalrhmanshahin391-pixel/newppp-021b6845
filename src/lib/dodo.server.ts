@@ -40,7 +40,14 @@ export async function dodoFetch(env: PayEnv, path: string, init?: RequestInit): 
   const headers = new Headers(init?.headers);
   headers.set("Content-Type", "application/json");
   headers.set("Authorization", `Bearer ${getEnv("DODO_PAYMENTS_API_KEY")}`);
-  return fetch(url, { ...init, headers, redirect: "error" });
+  // Cloudflare Workers refuse redirect: "error" (it needs a compatibility flag), so redirects are
+  // not followed ("manual") and any redirect answer is treated as a failure: the key never leaves
+  // Dodo's own host.
+  const response = await fetch(url, { ...init, headers, redirect: "manual" });
+  if (response.type === "opaqueredirect" || (response.status >= 300 && response.status < 400)) {
+    throw new Error("Payment API answered with a redirect");
+  }
+  return response;
 }
 
 /** A JSON request to Dodo that throws a short error (with Dodo's status) when it fails. */
