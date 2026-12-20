@@ -884,164 +884,181 @@ export function CheckoutDesign({
       {/* ------------------------------------------------------------ the form, white */}
       <section className="co-pay">
         <div className="co-pay-in">
-          {noCallPlan && (
-            <p className="co-only" role="note">
-              Extra call time is for plans with calls. Books Reader and Uzywa Lite have no calls.{" "}
-              <Link to="/pricing">Choose a plan with calls</Link> first, then come back for more
-              time.
-            </p>
-          )}
-          {notSubscribed && (
-            <p className="co-only" role="note">
-              Top-ups are for subscribers. <Link to="/pricing">Choose a plan</Link> first, then come
-              back for more Emith requests.
-            </p>
-          )}
-
-          {!user && (
-            <>
-              <h2 className="co-h co-h-first">Contact information</h2>
-              <div className="co-email">
-                <label>Email</label>
-                <button type="button" className="co-signin" onClick={signIn}>
-                  {authLoading ? "…" : "Sign in to continue"}
-                </button>
-              </div>
-            </>
-          )}
-
-          {phase === "switch" ? (
-            <div className="co-switch">
-              <h2 className="co-h">Change your plan</h2>
-              {samePlan ? (
-                <p className="co-note">
-                  You are already on {plan?.name}.{" "}
-                  <Link to="/settings" search={{ section: "plan" } as never}>
-                    See your plan
-                  </Link>
-                  .
-                </p>
-              ) : (
-                <>
-                  <p className="co-switch-text">
-                    You already pay for {currentName}. We move that subscription to {plan?.name}{" "}
-                    instead of starting a second one, using the card already on file with Dodo
-                    Payments.
-                  </p>
-                  <p className="co-switch-text">
-                    {switchDue
-                      ? switchDue.cents > 0
-                        ? monthly
-                          ? `Due today: ${money(switchDue.cents, switchDue.currency)} for the rest of this month. Then ${price} every month.`
-                          : `Due today: ${money(switchDue.cents, switchDue.currency)}. Then ${price} ${period.renews}.`
-                        : monthly
-                          ? `Nothing is due today; the rest of this month counts toward ${plan?.name}. Then ${price} every month.`
-                          : `Nothing is due today. Then ${price} ${period.renews}.`
-                      : error
-                        ? ""
-                        : "Working out what is due today…"}
-                  </p>
-                  <button
-                    type="button"
-                    className="co-paybtn"
-                    disabled={!switchDue || switching}
-                    onClick={() => void confirmSwitch()}
-                  >
-                    {switching ? <Loader2 size={17} className="co-spin" /> : null}
-                    Switch to {plan ? shortName(plan.name) : ""}
-                  </button>
-                </>
-              )}
+          {notSubscribed || noCallPlan ? (
+            // Not for this learner: no payment form at all, only the way to a plan (the server
+            // refuses the payment as well).
+            <div className="co-locked" role="note">
+              <p className="co-locked-kicker">
+                {notSubscribed ? "Emith top-up" : "Extra call time"}
+              </p>
+              <h2 className="co-locked-title">
+                {notSubscribed
+                  ? "Top-ups are for subscribers"
+                  : "Extra call time is for plans with calls"}
+              </h2>
+              <p className="co-locked-text">
+                {notSubscribed
+                  ? "Choose a plan first. Then you can add Emith requests whenever you need more."
+                  : "Books Reader and Uzywa Lite have no calls. Choose a plan with calls first, then add time whenever you need more."}
+              </p>
+              <Link to="/pricing" className="co-paybtn co-locked-go">
+                See the plans
+              </Link>
             </div>
           ) : (
             <>
-              <h2 className={user ? "co-h co-h-first" : "co-h"}>Payment</h2>
-              {phase === "signin" && !authLoading && !user && (
-                <p className="co-note">Sign in first, then the secure payment form opens here.</p>
-              )}
-              <p className="co-agree">
-                By paying, you agree to our <Link to="/terms">Terms of Service</Link> and{" "}
-                <Link to="/refund-policy">Refund Policy</Link>, and confirm you have read our{" "}
-                <Link to="/privacy-policy">Privacy Policy</Link>.
-                {env === "sandbox" ? " Test mode: no real card is charged." : ""}
-              </p>
-              {(phase === "loading" ||
-                frame === "creating" ||
-                frame === "loading" ||
-                frame === "paying") && (
-                <p className="co-frame-wait" role="status">
-                  <Loader2 size={18} className="co-spin" />{" "}
-                  {frame === "paying"
-                    ? "Finishing your payment…"
-                    : "Opening the secure payment form…"}
-                </p>
-              )}
-              {/* Dodo's form goes here (its own frame: card details never reach our page). */}
-              <div
-                id={FRAME_ID}
-                className="co-dodo"
-                data-state={frame}
-                hidden={!(frame === "loading" || frame === "open" || frame === "paying")}
-              />
-              {frameError && (
-                <p className="co-note co-note-error" role="alert">
-                  {frameError}
-                </p>
-              )}
-              {frame === "fallback" && (phase === "ready" || phase === "redirecting") && (
+              {!user && (
                 <>
-                  <p className="co-note">
-                    The payment form did not load here. You can pay on Dodo Payments’ secure page
-                    instead, then come straight back.
-                  </p>
-                  <button
-                    type="button"
-                    className="co-paybtn"
-                    disabled={phase === "redirecting" || notSubscribed || noCallPlan}
-                    onClick={() => void payOnDodo()}
-                  >
-                    {phase === "redirecting" ? (
-                      <Loader2 size={17} className="co-spin" />
-                    ) : (
-                      <Lock size={16} aria-hidden="true" />
-                    )}
-                    Continue to secure payment
-                  </button>
+                  <h2 className="co-h co-h-first">Contact information</h2>
+                  <div className="co-email">
+                    <label>Email</label>
+                    <button type="button" className="co-signin" onClick={signIn}>
+                      {authLoading ? "…" : "Sign in to continue"}
+                    </button>
+                  </div>
                 </>
               )}
+
+              {phase === "switch" ? (
+                <div className="co-switch">
+                  <h2 className="co-h">Change your plan</h2>
+                  {samePlan ? (
+                    <p className="co-note">
+                      You are already on {plan?.name}.{" "}
+                      <Link to="/settings" search={{ section: "plan" } as never}>
+                        See your plan
+                      </Link>
+                      .
+                    </p>
+                  ) : (
+                    <>
+                      <p className="co-switch-text">
+                        You already pay for {currentName}. We move that subscription to {plan?.name}{" "}
+                        instead of starting a second one, using the card already on file with Dodo
+                        Payments.
+                      </p>
+                      <p className="co-switch-text">
+                        {switchDue
+                          ? switchDue.cents > 0
+                            ? monthly
+                              ? `Due today: ${money(switchDue.cents, switchDue.currency)} for the rest of this month. Then ${price} every month.`
+                              : `Due today: ${money(switchDue.cents, switchDue.currency)}. Then ${price} ${period.renews}.`
+                            : monthly
+                              ? `Nothing is due today; the rest of this month counts toward ${plan?.name}. Then ${price} every month.`
+                              : `Nothing is due today. Then ${price} ${period.renews}.`
+                          : error
+                            ? ""
+                            : "Working out what is due today…"}
+                      </p>
+                      <button
+                        type="button"
+                        className="co-paybtn"
+                        disabled={!switchDue || switching}
+                        onClick={() => void confirmSwitch()}
+                      >
+                        {switching ? <Loader2 size={17} className="co-spin" /> : null}
+                        Switch to {plan ? shortName(plan.name) : ""}
+                      </button>
+                    </>
+                  )}
+                </div>
+              ) : (
+                <>
+                  <h2 className={user ? "co-h co-h-first" : "co-h"}>Payment</h2>
+                  {phase === "signin" && !authLoading && !user && (
+                    <p className="co-note">
+                      Sign in first, then the secure payment form opens here.
+                    </p>
+                  )}
+                  <p className="co-agree">
+                    By paying, you agree to our <Link to="/terms">Terms of Service</Link> and{" "}
+                    <Link to="/refund-policy">Refund Policy</Link>, and confirm you have read our{" "}
+                    <Link to="/privacy-policy">Privacy Policy</Link>.
+                    {env === "sandbox" ? " Test mode: no real card is charged." : ""}
+                  </p>
+                  {(phase === "loading" ||
+                    frame === "creating" ||
+                    frame === "loading" ||
+                    frame === "paying") && (
+                    <p className="co-frame-wait" role="status">
+                      <Loader2 size={18} className="co-spin" />{" "}
+                      {frame === "paying"
+                        ? "Finishing your payment…"
+                        : "Opening the secure payment form…"}
+                    </p>
+                  )}
+                  {/* Dodo's form goes here (its own frame: card details never reach our page). */}
+                  <div
+                    id={FRAME_ID}
+                    className="co-dodo"
+                    data-state={frame}
+                    hidden={!(frame === "loading" || frame === "open" || frame === "paying")}
+                  />
+                  {frameError && (
+                    <p className="co-note co-note-error" role="alert">
+                      {frameError}
+                    </p>
+                  )}
+                  {frame === "fallback" && (phase === "ready" || phase === "redirecting") && (
+                    <>
+                      <p className="co-note">
+                        The payment form did not load here. You can pay on Dodo Payments’ secure
+                        page instead, then come straight back.
+                      </p>
+                      <button
+                        type="button"
+                        className="co-paybtn"
+                        disabled={phase === "redirecting" || notSubscribed || noCallPlan}
+                        onClick={() => void payOnDodo()}
+                      >
+                        {phase === "redirecting" ? (
+                          <Loader2 size={17} className="co-spin" />
+                        ) : (
+                          <Lock size={16} aria-hidden="true" />
+                        )}
+                        Continue to secure payment
+                      </button>
+                    </>
+                  )}
+                </>
+              )}
+
+              {error && (
+                <div className="co-note co-note-error" role="alert">
+                  <p>{error}</p>
+                  {isAdmin && saleReason && (
+                    <p className="co-admin-hint">
+                      Admin: {ADMIN_SALE_HINTS[saleReason]} (payment mode:{" "}
+                      {env === "live" ? "live" : "test"})
+                    </p>
+                  )}
+                  {phase === "error" && (
+                    <button
+                      type="button"
+                      className="co-retry"
+                      onClick={() => setAttempt((n) => n + 1)}
+                    >
+                      Try again
+                    </button>
+                  )}
+                </div>
+              )}
+
+              <p className="co-legal">
+                {pack || wantsTime
+                  ? `You are charged once for this top-up. It does not renew; buy again whenever you like. You can get a full refund within ${REFUND_DAYS} days, no reason needed.`
+                  : monthly
+                    ? `Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`
+                    : `Your plan renews ${period.renews} at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the period you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`}
+              </p>
+
+              <p className="co-mor">
+                Our order process is conducted by our online reseller Dodo Payments, the Merchant of
+                Record for all our orders. Dodo Payments handles billing, tax and receipts.
+                Questions? <Link to="/contact">Contact us</Link>.
+              </p>
             </>
           )}
-
-          {error && (
-            <div className="co-note co-note-error" role="alert">
-              <p>{error}</p>
-              {isAdmin && saleReason && (
-                <p className="co-admin-hint">
-                  Admin: {ADMIN_SALE_HINTS[saleReason]} (payment mode:{" "}
-                  {env === "live" ? "live" : "test"})
-                </p>
-              )}
-              {phase === "error" && (
-                <button type="button" className="co-retry" onClick={() => setAttempt((n) => n + 1)}>
-                  Try again
-                </button>
-              )}
-            </div>
-          )}
-
-          <p className="co-legal">
-            {pack || wantsTime
-              ? `You are charged once for this top-up. It does not renew; buy again whenever you like. You can get a full refund within ${REFUND_DAYS} days, no reason needed.`
-              : monthly
-                ? `Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`
-                : `Your plan renews ${period.renews} at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the period you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`}
-          </p>
-
-          <p className="co-mor">
-            Our order process is conducted by our online reseller Dodo Payments, the Merchant of
-            Record for all our orders. Dodo Payments handles billing, tax and receipts. Questions?{" "}
-            <Link to="/contact">Contact us</Link>.
-          </p>
         </div>
       </section>
     </div>

@@ -746,6 +746,38 @@
   cursor: not-allowed;
 }
 /* A top-up asked for on a free plan: top-ups are for subscribers (first thing in the form). */
+/* A top-up this learner may not buy: no form, only the way to a plan. */
+.co-locked {
+  display: grid;
+  gap: 12px;
+  padding: 8px 0 24px;
+  text-align: center;
+}
+.co-locked-kicker {
+  margin: 0;
+  color: #6b6b75;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.co-locked-title {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.co-locked-text {
+  margin: 0 0 8px;
+  color: #55555e;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.co-locked-go {
+  text-decoration: none;
+}
+
 .co-only {
   margin: 0 0 24px;
   padding: 12px 14px;

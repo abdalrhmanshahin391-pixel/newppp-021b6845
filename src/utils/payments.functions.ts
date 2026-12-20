@@ -108,6 +108,9 @@ async function productFor(
   return found;
 }
 
+const EMITH_TOP_UP_SUBSCRIBERS_ONLY =
+  "Emith top-ups are for subscribers. Choose a plan first, then come back for more Emith requests.";
+
 const CALL_TIME_PLANS_ONLY =
   "Extra call time is for plans with calls. Choose a plan with calls first, then come back for more time.";
 
@@ -261,6 +264,13 @@ export const startCheckout = createServerFn({ method: "POST" })
     // Lite); the database decides, from the plan this learner really pays for.
     if (data.kind === "time" && !(await mayBuyCallTime(context.userId)))
       return { ok: false, error: CALL_TIME_PLANS_ONLY };
+    // Emith top-ups are for subscribers (any paid plan, Books Reader too) and admins, never the
+    // free plan: the same check as the checkout page's, made here so a link cannot skip it.
+    if (data.kind === "pack") {
+      const { emithTopUpAccess } = await import("@/lib/emith-top-up.server");
+      if (!(await emithTopUpAccess(context.supabase)).canBuy)
+        return { ok: false, error: EMITH_TOP_UP_SUBSCRIBERS_ONLY };
+    }
     const found = await productFor(data, env);
     if (!found.ok) return found;
     if (

@@ -13,9 +13,9 @@ import {
 import type { SettingsData } from "./settings-data";
 import { useVoiceTime } from "@/hooks/useVoiceTime";
 import { useGroqRequests } from "@/hooks/useGroqRequests";
-import { useEmithPack } from "@/hooks/useEmithPack";
+import { useEmithTopUp } from "@/hooks/useUsageOffers";
 import { boughtLeft, groqRequestLevel } from "@/lib/groq-requests";
-import { isPaidPlan, packPrice } from "@/lib/emith-packs";
+import { packPrice } from "@/lib/emith-packs";
 import { voiceTimeLabel } from "@/lib/free-talk-time";
 import { hoursWords } from "@/lib/call-time-packs";
 
@@ -181,7 +181,7 @@ export function PlanSettings({
           </p>
         </SettingsRow>
       )}
-      <EmithTopUpRow lang={lang} paid={isPaidPlan(plan)} />
+      <EmithTopUpRow lang={lang} />
       <SettingsRow label={t(lang, "Allowances", "رصيد الخدمات")}>
         <Link to="/settings" search={{ section: "usage" }} className="settings-text-link">
           {t(lang, "See what is left this month", "شوف شو ضايل هالشهر")}
@@ -414,9 +414,10 @@ function PlanAllowances({
  * left, and the button. Top-ups are for subscribers; a free plan is pointed to the plans. Hidden for
  * unlimited accounts and while no top-up is on sale.
  */
-function EmithTopUpRow({ lang, paid }: { lang: SettingsLang; paid: boolean }) {
+function EmithTopUpRow({ lang }: { lang: SettingsLang }) {
   const requests = useGroqRequests();
-  const { pack } = useEmithPack();
+  // Whether this learner may buy one is the server's answer (a paid plan or an admin).
+  const { pack, canBuy: paid } = useEmithTopUp();
   const r = requests.data;
   if (!pack || !r || r.unlimited || r.limit === null || r.left === null) return null;
   const format = (n: number) => n.toLocaleString(lang === "ar" ? "ar-JO" : "en-US");
