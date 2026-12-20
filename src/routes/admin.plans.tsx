@@ -29,18 +29,20 @@ import {
   adminCreatePlanGrant,
   adminDeletePlan,
   adminFindGrantStudent,
-  adminInspectPaddlePrices,
+  adminInspectDodoProducts,
   adminListPlans,
   adminListPlanGrants,
-  adminReconcileAllPaddlePrices,
   adminRevokePlanGrant,
   adminSavePlan,
+  adminSendAllToDodo,
   adminSyncPlanPrices,
   type AdminPlan,
+  type DodoPlanInspection,
+  type DodoProductIds,
   type ManualPlanGrant,
-  type PaddlePlanInspection,
   type SyncResult,
 } from "@/lib/plans-admin.functions";
+import { productIdFor, type PayEnv } from "@/lib/dodo-payments";
 import { OfferRibbon, discountPercent, offerLive } from "@/components/pricing/offer";
 
 export const Route = createFileRoute("/admin/plans")({
@@ -78,9 +80,8 @@ function blank(sort: number, n: number): AdminPlan {
     currency: "USD",
     billing_kind: "monthly",
     once_cents: 0,
-    paddle_price_monthly: null,
-    paddle_price_yearly: null,
-    paddle_price_once: null,
+    dodo_product_test: null,
+    dodo_product_live: null,
     cta_label: null,
     free_talk_seconds: 0,
     free_talk_period: "monthly",
@@ -115,6 +116,18 @@ function blank(sort: number, n: number): AdminPlan {
 const money = (cents: number, currency = "USD") =>
   `${(cents / 100).toLocaleString(undefined, { maximumFractionDigits: 2 })} ${currency}`;
 
+/** Dodo's name for a payment mode ("sandbox" is Dodo's test mode). */
+const modeName = (env: string | null | undefined) => (env === "live" ? "live" : "test");
+
+/**
+ * Whether a plan has its Dodo product: in the server's mode when the page knows it, otherwise in
+ * either mode.
+ */
+const hasDodoProduct = (
+  p: Pick<AdminPlan, "dodo_product_test" | "dodo_product_live">,
+  env: PayEnv | null | undefined,
+) => (env ? !!productIdFor(p, env) : !!productIdFor(p, "sandbox") || !!productIdFor(p, "live"));
+
 function AdminPlansPage() {
   const { isAdmin, loading } = useAuth();
   const navigate = useNavigate();
@@ -122,8 +135,8 @@ function AdminPlansPage() {
   const list = useServerFn(adminListPlans);
   const save = useServerFn(adminSavePlan);
   const syncPrices = useServerFn(adminSyncPlanPrices);
-  const inspectPaddle = useServerFn(adminInspectPaddlePrices);
-  const reconcileAll = useServerFn(adminReconcileAllPaddlePrices);
+  const inspectDodo = useServerFn(adminInspectDodoProducts);
+  const sendAll = useServerFn(adminSendAllToDodo);
   const remove = useServerFn(adminDeletePlan);
   const findStudent = useServerFn(adminFindGrantStudent);
   const createGrant = useServerFn(adminCreatePlanGrant);
@@ -146,23 +159,24 @@ function AdminPlansPage() {
     if (!loading && !isAdmin) guardRedirect(navigate);
   }, [loading, isAdmin, navigate]);
 
-  // Sends the plans on the pricing page (and the Emith top-ups) to Paddle. Only on a press: opening
-  // this page never changes the Paddle catalog, and hidden plans are never touched.
-  async function sendAllToPaddle() {
+  // Sends the plans on the pricing page (and the Emith top-ups) to Dodo. Only on a press: opening
+  // this page never changes the Dodo catalog, and hidden plans are never touched.
+  async function sendAllToDodo() {
     setBusy(true);
     try {
-      const res = (await reconcileAll({})) as {
+      const res = (await sendAll({})) as {
         ok: boolean;
         env: string;
         results: Array<{ slug: string; name: string; sync: SyncResult }>;
       };
+      const mode = modeName(res.env);
       const failed = res.results.flatMap((r) => r.sync.failed.map((f) => `${r.name}: ${f.reason}`));
-      if (failed.length > 0) toast.error(`Paddle (${res.env}): ${failed.join("; ")}`);
-      else toast.success(`Paddle (${res.env}) now has every plan on the pricing page and the top-ups.`);
+      if (failed.length > 0) toast.error(`Dodo (${mode} mode): ${failed.join("; ")}`);
+      else toast.success(`Dodo (${mode} mode) now has every plan on the pricing page and the top-ups.`);
       await qc.invalidateQueries({ queryKey: ["admin-plans"] });
-      await qc.invalidateQueries({ queryKey: ["admin-paddle-inspect"] });
+      await qc.invalidateQueries({ queryKey: ["admin-dodo-inspect"] });
     } catch (e: any) {
-      toast.error(e?.message || "Could not reach Paddle");
+      toast.error(e?.message || "Could not reach Dodo");
     } finally {
       setBusy(false);
     }
@@ -192,15 +206,15 @@ function AdminPlansPage() {
   const dirty = plan ? saved[plan.slug] !== JSON.stringify(plan) : false;
 
   const {
-    data: paddleInspection,
+    data: dodoInspection,
     isLoading: inspectLoading,
     isFetching: inspectFetching,
     refetch: refetchInspection,
   } = useQuery({
-    queryKey: ["admin-paddle-inspect", plan?.slug],
+    queryKey: ["admin-dodo-inspect", plan?.slug],
     queryFn: () =>
       plan?.slug
-        ? (inspectPaddle({ data: { slug: plan.slug } }) as Promise<PaddlePlanInspection>)
+        ? (inspectDodo({ data: { slug: plan.slug } }) as Promise<DodoPlanInspection>)
         : null,
     enabled: isAdmin && !!plan?.slug,
     staleTime: 10_000,
@@ -208,6 +222,8 @@ function AdminPlansPage() {
 
   const patch = (p: Partial<AdminPlan>) =>
     setDrafts((d) => d.map((row) => (row.slug === selected ? { ...row, ...p } : row)));
+  // The server's payment mode, once the selected plan's Dodo check has answered.
+  const activeEnv = dodoInspection?.activeEnv ?? null;
 
   const persist = async (row: AdminPlan, quiet = false) => {
     const res = (await save({ data: row })) as {
@@ -215,7 +231,7 @@ function AdminPlansPage() {
         done: string[];
         failed: Array<{ id: string; reason: string }>;
         env?: string;
-        updatedPriceIds?: Record<string, string>;
+        updatedPriceIds?: DodoProductIds;
       };
     };
     if (res?.sync?.updatedPriceIds && Object.keys(res.sync.updatedPriceIds).length > 0) {
@@ -224,17 +240,17 @@ function AdminPlansPage() {
     setSaved((s) => ({ ...s, [row.slug]: JSON.stringify(row) }));
     await qc.invalidateQueries({ queryKey: ["plans"] });
     if (!quiet) {
-      const done = res?.sync?.done?.length ?? 0;
+      const done = res?.sync?.done ?? [];
       toast.success(
-        done > 0
-          ? `${row.name} saved — new price and 3-month cycle synced to Paddle (${res?.sync?.env ?? "live"}) for new buyers`
+        done.length > 0
+          ? `${row.name} saved. Dodo (${modeName(res?.sync?.env)} mode): ${done.join(", ")}`
           : `${row.name} saved`,
       );
       if (res?.sync?.failed?.length) {
         const failedMsg = res.sync.failed
           .map((f: any) => (typeof f === "string" ? f : `${f.id}: ${f.reason}`))
           .join(", ");
-        toast.error(`Checkout price not updated in Paddle: ${failedMsg}`);
+        toast.error(`Checkout product not updated in Dodo: ${failedMsg}`);
       }
     }
     void refetchInspection();
@@ -248,17 +264,15 @@ function AdminPlansPage() {
         done: string[];
         failed: Array<{ id: string; reason: string }>;
         env: string;
-        updatedPriceIds?: Record<string, string>;
+        updatedPriceIds?: DodoProductIds;
       };
       if (r?.updatedPriceIds && Object.keys(r.updatedPriceIds).length > 0) {
         patch(r.updatedPriceIds);
       }
       if (r.done?.length) {
-        toast.success(
-          `Live Paddle catalog updated (${r.env} mode): ${r.done.join(", ")}`,
-        );
+        toast.success(`Dodo (${modeName(r.env)} mode): ${r.done.join(", ")}`);
       } else if (!r.failed?.length) {
-        toast.info("No prices needed updating — all prices and 3-month cycles are synchronized.");
+        toast.info("Nothing was sent to Dodo (a free plan has no Dodo product).");
       }
       if (r.failed?.length) {
         const failedMsg = r.failed
@@ -368,27 +382,28 @@ function AdminPlansPage() {
           </button>
         </header>
 
-        {/* Send the pricing page's plans to Paddle, only when pressed */}
+        {/* Send the pricing page's plans to Dodo, only when pressed */}
         <div className="mt-6 flex flex-col items-start justify-between gap-4 rounded-2xl border-2 border-[#4a82f3]/40 bg-[#f4f4f8] p-4 sm:flex-row sm:items-center shadow-sm">
           <div className="flex items-center gap-3">
             <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[#4a82f3] text-white">
               <Zap size={20} />
             </span>
             <div>
-              <p className="text-sm font-black text-[#121117]">Paddle catalog</p>
+              <p className="text-sm font-black text-[#121117]">Dodo catalog</p>
               <p className="text-xs font-semibold text-[#4b4a5c]">
-                Sends every plan shown on the pricing page, and the Emith top-ups, to Paddle with its
-                monthly price. Hidden plans are left as they are.
+                Sends every plan shown on the pricing page, and the Emith top-ups, to Dodo with its
+                price and renewal period, in the site's current payment mode
+                {activeEnv ? ` (${modeName(activeEnv)} mode)` : ""}. Hidden plans are left as they are.
               </p>
             </div>
           </div>
           <button
             type="button"
             disabled={busy}
-            onClick={() => void sendAllToPaddle()}
+            onClick={() => void sendAllToDodo()}
             className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#121117] px-5 py-2.5 text-xs font-black text-white shadow transition-all hover:bg-black hover:shadow-md active:scale-95 disabled:opacity-60"
           >
-            Send plans to Paddle <ArrowRight size={14} />
+            Send plans to Dodo <ArrowRight size={14} />
           </button>
         </div>
 
@@ -424,10 +439,7 @@ function AdminPlansPage() {
                     )}
                     {rows.map(({ p, i }) => {
                       const on = p.slug === selected;
-                      const onSale =
-                        (p.billing_kind ?? "monthly") === "lifetime"
-                          ? !!p.paddle_price_once
-                          : !!p.paddle_price_monthly;
+                      const onSale = hasDodoProduct(p, activeEnv);
                       return (
                         <li key={p.slug}>
                           <div
@@ -573,17 +585,9 @@ function AdminPlansPage() {
                     </section>
                     {(plan.billing_kind ?? "monthly") === "lifetime" ? (
                       <>
-                    <div className="grid gap-3 sm:grid-cols-3">
+                    <div className="grid gap-3 sm:grid-cols-2">
                           <Field label="One-time price">
                             <Money value={plan.once_cents} onChange={(v) => patch({ once_cents: v ?? 0 })} />
-                          </Field>
-                          <Field label="Checkout price id">
-                            <input
-                              className={input}
-                              placeholder="pack_study_once"
-                              value={plan.paddle_price_once ?? ""}
-                              onChange={(e) => patch({ paddle_price_once: e.target.value || null })}
-                            />
                           </Field>
                           <Field label="Currency">
                             <select
@@ -599,7 +603,8 @@ function AdminPlansPage() {
                         </div>
                         <p className="text-[12.5px] font-semibold text-[#9a9aab]">
                           Students pay this once and keep the credits for good. 3-Month and
-                          yearly prices are ignored for a pack.
+                          yearly prices are ignored for a pack. One-time packs are not sent to Dodo;
+                          to sell one, make it a recurring plan.
                         </p>
                       </>
                     ) : (
@@ -624,23 +629,27 @@ function AdminPlansPage() {
                           </Field>
                         </div>
                         <div className="grid gap-3 sm:grid-cols-2">
-                          <Field label="3-Month checkout price id">
+                          <Field label="Dodo product (test mode)">
                             <input
                               className={input}
-                              placeholder="pro_3_months"
-                              value={plan.paddle_price_monthly ?? ""}
-                              onChange={(e) => patch({ paddle_price_monthly: e.target.value || null })}
+                              placeholder="pdt_..."
+                              value={plan.dodo_product_test ?? ""}
+                              onChange={(e) => patch({ dodo_product_test: e.target.value.trim() || null })}
                             />
                           </Field>
-                          <Field label="Yearly checkout price id">
+                          <Field label="Dodo product (live mode)">
                             <input
                               className={input}
-                              placeholder="pro_yearly"
-                              value={plan.paddle_price_yearly ?? ""}
-                              onChange={(e) => patch({ paddle_price_yearly: e.target.value || null })}
+                              placeholder="pdt_..."
+                              value={plan.dodo_product_live ?? ""}
+                              onChange={(e) => patch({ dodo_product_live: e.target.value.trim() || null })}
                             />
                           </Field>
                         </div>
+                        <p className="text-[12.5px] font-semibold text-[#9a9aab]">
+                          "Send plans to Dodo" fills the current mode's product automatically. You can
+                          also paste a product id from the Dodo dashboard (it starts with pdt_).
+                        </p>
                         <p className="text-[12.5px] font-semibold text-[#9a9aab]">
                           Type real money, e.g. 15.00 for 3 months. Yearly works out at{" "}
                           <strong className="text-[#4b4a5c]">
@@ -653,20 +662,20 @@ function AdminPlansPage() {
 
                     {(() => {
                       const lifetime = (plan.billing_kind ?? "monthly") === "lifetime";
-                      const paid = lifetime ? (plan.once_cents ?? 0) > 0 : (plan.price_cents ?? 0) > 0;
-                      const idSet = lifetime ? !!plan.paddle_price_once : !!plan.paddle_price_monthly;
-                      if (!paid || idSet) return null;
+                      const paid = !lifetime && (plan.price_cents ?? 0) > 0;
+                      if (!paid || hasDodoProduct(plan, activeEnv)) return null;
                       return (
                         <p className="rounded-2xl bg-[#f4f4f8] px-4 py-3 text-[12.5px] font-bold text-[#b3213f]">
-                          This plan has a price but no checkout price id, so nobody can buy it yet.
-                          Add the id above.
+                          This plan has a price but no Dodo product
+                          {activeEnv ? ` in ${modeName(activeEnv)} mode` : ""}, so nobody can buy it
+                          yet. Press "Send plans to Dodo" or paste the product id above.
                         </p>
                       );
                     })()}
 
-                    <PaddleCoordinationPanel
+                    <DodoCoordinationPanel
                       plan={plan}
-                      inspection={paddleInspection}
+                      inspection={dodoInspection}
                       loading={inspectLoading || inspectFetching}
                       onRefresh={() => void refetchInspection()}
                       onSync={onSyncPrices}
@@ -870,7 +879,7 @@ function AdminPlansPage() {
                         className="inline-flex items-center justify-center gap-2 rounded-full border border-black/10 px-4 py-2.5 text-[14px] font-black text-[#121117] hover:bg-black/5 disabled:opacity-60"
                       >
                         <RefreshCw size={14} className={busy ? "animate-spin" : ""} />
-                        Sync to Paddle ({paddleInspection?.activeEnv ?? "live"})
+                        Sync to Dodo{activeEnv ? ` (${modeName(activeEnv)})` : ""}
                       </button>
                       <button
                         type="button"
@@ -1166,7 +1175,7 @@ function Toggle({ on, label: text, onClick }: { on: boolean; label: string; onCl
   );
 }
 
-function PaddleCoordinationPanel({
+function DodoCoordinationPanel({
   plan,
   inspection,
   loading,
@@ -1176,62 +1185,63 @@ function PaddleCoordinationPanel({
   busy,
 }: {
   plan: AdminPlan;
-  inspection: PaddlePlanInspection | null | undefined;
+  inspection: DodoPlanInspection | null | undefined;
   loading: boolean;
   onRefresh: () => void;
   onSync: () => void;
   onAdoptPrice: (field: "price_cents" | "yearly_cents" | "once_cents", cents: number) => void;
   busy: boolean;
 }) {
-  const env = inspection?.activeEnv ?? "live";
-  const vendorDashboardUrl =
-    env === "sandbox"
-      ? "https://sandbox-vendors.paddle.com/prices"
-      : "https://vendors.paddle.com/prices";
+  const env = inspection?.activeEnv ?? null;
+  const mode = modeName(env);
+  // One dashboard for both modes, with a Test/Live switch at the top.
+  const dashboardUrl = "https://app.dodopayments.com/products";
 
   return (
     <div className="mt-4 rounded-2xl border border-black/10 bg-[#ffffff] p-4">
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-black/[0.06] pb-3">
         <div className="flex items-center gap-2">
           <span className="text-[11.5px] font-black uppercase tracking-[0.16em] text-[#4b4a5c]">
-            Paddle Catalog Coordination
+            Dodo Catalog
           </span>
-          <span
-            className={`rounded-full px-2.5 py-0.5 text-[10.5px] font-extrabold uppercase tracking-wider ${
-              env === "live"
-                ? "border border-[#2e7d32]/20 bg-[#e8f5e9] text-[#2e7d32]"
-                : "border border-[#b26b00]/20 bg-[#f4f4f8] text-[#b26b00]"
-            }`}
-          >
-            {env === "live" ? "● Live Production" : "● Sandbox"}
-          </span>
+          {env && (
+            <span
+              className={`rounded-full px-2.5 py-0.5 text-[10.5px] font-extrabold uppercase tracking-wider ${
+                env === "live"
+                  ? "border border-[#2e7d32]/20 bg-[#e8f5e9] text-[#2e7d32]"
+                  : "border border-[#b26b00]/20 bg-[#f4f4f8] text-[#b26b00]"
+              }`}
+            >
+              {env === "live" ? "● Live mode" : "● Test mode"}
+            </span>
+          )}
         </div>
         <div className="flex items-center gap-2">
           <button
             type="button"
             onClick={onRefresh}
             disabled={loading || busy}
-            aria-label="Refresh Paddle Status"
+            aria-label="Refresh Dodo Status"
             className="inline-flex items-center gap-1.5 rounded-full border border-black/10 bg-white px-2.5 py-1 text-[11.5px] font-bold text-[#4b4a5c] hover:bg-black/5 disabled:opacity-50"
           >
             <RefreshCw size={12} className={loading ? "animate-spin" : ""} />
             Refresh
           </button>
           <a
-            href={vendorDashboardUrl}
+            href={dashboardUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 rounded-full border border-black/10 bg-white px-2.5 py-1 text-[11.5px] font-bold text-[#4b4a5c] hover:bg-black/5"
           >
             <ExternalLink size={12} />
-            Paddle Dashboard
+            Dodo Dashboard
           </a>
         </div>
       </div>
 
       {loading && !inspection && (
         <div className="py-4 text-center text-[12.5px] font-semibold text-[#6a697c]">
-          Checking Paddle catalog prices…
+          Checking the plan's Dodo product…
         </div>
       )}
 
@@ -1239,9 +1249,9 @@ function PaddleCoordinationPanel({
         <div className="mt-3 flex items-start gap-2.5 rounded-xl bg-[#f4f4f8] p-3 text-[12.5px] font-bold text-[#2e7d32]">
           <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-[#2e7d32]" />
           <div>
-            <p>In Sync: Website and Paddle prices match perfectly ({env} mode).</p>
+            <p>In sync: the website and Dodo have the same name, price and period ({mode} mode).</p>
             <p className="text-[11.5px] font-normal text-[#256528]">
-              Students checking out will be charged the exact prices listed on this card.
+              Students checking out will be charged the exact price listed on this card.
             </p>
           </div>
         </div>
@@ -1252,11 +1262,11 @@ function PaddleCoordinationPanel({
           <div className="flex items-start gap-2.5 text-[#8a5200]">
             <AlertTriangle size={18} className="mt-0.5 shrink-0 text-[#8a5200]" />
             <div>
-              <p className="text-[13px] font-black">Paddle Desync / Legacy Cycle Detected!</p>
+              <p className="text-[13px] font-black">Dodo's product differs from this plan</p>
               <p className="mt-0.5 text-[12px] font-medium text-[#6b4000]">
-                Paddle has an outdated price or is still set to the legacy 1-month cycle. Syncing will
-                automatically create a 3-Month recurring subscription in Paddle ({money(plan.price_cents, plan.currency)}),
-                retire the old 1-month price, and update your catalog.
+                Syncing updates the Dodo product ({mode} mode) to this plan's name and price (
+                {money(plan.price_cents, plan.currency)}) for new buyers. Current subscribers are
+                not moved.
               </p>
             </div>
           </div>
@@ -1268,7 +1278,7 @@ function PaddleCoordinationPanel({
               className="inline-flex items-center gap-1.5 rounded-full bg-[#8a5200] px-3.5 py-1.5 text-[12px] font-black text-white hover:bg-[#8a5200] disabled:opacity-60"
             >
               <Sparkles size={13} />
-              Migrate to 3-Month & Sync to Live Paddle
+              Sync to Dodo ({mode})
             </button>
           </div>
         </div>
@@ -1278,101 +1288,108 @@ function PaddleCoordinationPanel({
         <div className="mt-3 flex items-start gap-2.5 rounded-xl bg-[#f4f4f8] p-3 text-[12px] font-medium text-[#1a4ba8]">
           <AlertTriangle size={16} className="mt-0.5 shrink-0 text-[#54546a]" />
           <div>
-            <p className="font-bold text-[#153a82]">Checkout price ID not found in Paddle catalog</p>
+            <p className="font-bold text-[#153a82]">Dodo product not found ({mode} mode)</p>
             <p className="mt-0.5 text-[11.5px] text-[#54546a]">
-              Verify that the price ID (pri_... or external ID) exists in your Paddle{" "}
+              Check that the product id (pdt_...) exists in the{" "}
               <a
-                href={vendorDashboardUrl}
+                href={dashboardUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="font-bold underline"
               >
-                vendor catalog
-              </a>
-              . You can also click "Sync to Paddle" to send your price.
+                Dodo dashboard
+              </a>{" "}
+              in {mode} mode, or click "Sync to Dodo" to make a new product.
             </p>
           </div>
         </div>
       )}
 
+      {inspection && inspection.overallStatus === "not_configured" && (
+        <div className="mt-3 flex items-start gap-2.5 rounded-xl bg-[#f4f4f8] p-3 text-[12px] font-medium text-[#54546a]">
+          <AlertTriangle size={16} className="mt-0.5 shrink-0 text-[#54546a]" />
+          <p>{inspection.note}</p>
+        </div>
+      )}
+
+      {inspection && inspection.overallStatus === "error" && (
+        <div className="mt-3 flex items-start gap-2.5 rounded-xl bg-[#f4f4f8] p-3 text-[12px] font-medium text-[#b3213f]">
+          <AlertTriangle size={16} className="mt-0.5 shrink-0" />
+          <p>Could not read the product from Dodo ({mode} mode).</p>
+        </div>
+      )}
+
       {inspection && inspection.targets.length > 0 && (
         <div className="mt-3 divide-y divide-black/[0.05] rounded-xl border border-black/[0.07] bg-white">
-          {inspection.targets.map((t) => {
-            const fieldKey =
-              t.key === "monthly"
-                ? "price_cents"
-                : t.key === "yearly"
-                  ? "yearly_cents"
-                  : "once_cents";
-            return (
-              <div
-                key={t.key}
-                className="flex flex-wrap items-center justify-between gap-3 p-3 text-[12.5px]"
-              >
-                <div>
-                  <div className="flex items-center gap-2">
-                    <span className="font-black text-[#121117]">{t.label}</span>
-                    <span className="font-mono text-[11px] text-[#6a697c]">({t.configuredId})</span>
-                  </div>
-                  <div className="mt-0.5 flex flex-wrap items-center gap-2 text-[12px]">
-                    <span className="font-bold text-[#4b4a5c]">
-                      Site: {money(t.expectedCents, t.currency)}
-                    </span>
-                    <span>→</span>
-                    <span
-                      className={`font-black ${
-                        t.status === "in_sync"
-                          ? "text-[#2e7d32]"
-                          : t.status === "desynced"
-                            ? "text-[#8a5200]"
-                            : "text-[#6a697c]"
-                      }`}
-                    >
-                      Paddle:{" "}
-                      {t.paddleCents !== undefined
-                        ? money(t.paddleCents, t.paddleCurrency || t.currency)
-                        : "Not in catalog"}
-                    </span>
-                  </div>
-                </div>
-
+          {inspection.targets.map((t) => (
+            <div
+              key={t.key}
+              className="flex flex-wrap items-center justify-between gap-3 p-3 text-[12.5px]"
+            >
+              <div>
                 <div className="flex items-center gap-2">
-                  {t.status === "in_sync" && (
-                    <span className="inline-flex items-center gap-1 rounded-full bg-[#e8f5e9] px-2.5 py-1 text-[11px] font-black text-[#2e7d32]">
-                      <Check size={12} /> In Sync
-                    </span>
-                  )}
-                  {t.status === "desynced" && (
-                    <div className="flex items-center gap-1.5">
+                  <span className="font-black text-[#121117]">{t.label}</span>
+                  <span className="font-mono text-[11px] text-[#6a697c]">({t.configuredId})</span>
+                </div>
+                <div className="mt-0.5 flex flex-wrap items-center gap-2 text-[12px]">
+                  <span className="font-bold text-[#4b4a5c]">
+                    Site: {money(t.expectedCents, t.currency)}
+                  </span>
+                  <span>→</span>
+                  <span
+                    className={`font-black ${
+                      t.status === "in_sync"
+                        ? "text-[#2e7d32]"
+                        : t.status === "desynced"
+                          ? "text-[#8a5200]"
+                          : "text-[#6a697c]"
+                    }`}
+                  >
+                    Dodo:{" "}
+                    {t.dodoCents !== undefined
+                      ? `${money(t.dodoCents, t.dodoCurrency || t.currency)}${t.dodoPeriod ? ` ${t.dodoPeriod}` : ""}`
+                      : "Not in catalog"}
+                  </span>
+                </div>
+                <p className="mt-0.5 text-[11.5px] text-[#6a697c]">{t.message}</p>
+              </div>
+
+              <div className="flex items-center gap-2">
+                {t.status === "in_sync" && (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-[#e8f5e9] px-2.5 py-1 text-[11px] font-black text-[#2e7d32]">
+                    <Check size={12} /> In Sync
+                  </span>
+                )}
+                {t.status === "desynced" && (
+                  <div className="flex items-center gap-1.5">
+                    <button
+                      type="button"
+                      disabled={busy}
+                      onClick={onSync}
+                      className="rounded-full bg-[#121117] px-2.5 py-1 text-[11px] font-black text-white hover:bg-black disabled:opacity-50"
+                    >
+                      Push {money(t.expectedCents, t.currency)} to Dodo
+                    </button>
+                    {t.dodoCents !== undefined && t.dodoCents !== t.expectedCents && (
                       <button
                         type="button"
                         disabled={busy}
-                        onClick={onSync}
-                        className="rounded-full bg-[#121117] px-2.5 py-1 text-[11px] font-black text-white hover:bg-black disabled:opacity-50"
+                        onClick={() => onAdoptPrice("price_cents", t.dodoCents!)}
+                        className="rounded-full border border-black/10 bg-white px-2.5 py-1 text-[11px] font-black text-[#4b4a5c] hover:bg-black/5"
                       >
-                        Push {money(t.expectedCents, t.currency)} to Paddle
+                        Use Dodo’s {money(t.dodoCents, t.dodoCurrency || t.currency)}
                       </button>
-                      {t.paddleCents !== undefined && (
-                        <button
-                          type="button"
-                          disabled={busy}
-                          onClick={() => onAdoptPrice(fieldKey, t.paddleCents!)}
-                          className="rounded-full border border-black/10 bg-white px-2.5 py-1 text-[11px] font-black text-[#4b4a5c] hover:bg-black/5"
-                        >
-                          Use Paddle’s {money(t.paddleCents, t.paddleCurrency || t.currency)}
-                        </button>
-                      )}
-                    </div>
-                  )}
-                  {t.status === "not_found" && (
-                    <span className="rounded-full bg-[#f4f4f8] px-2.5 py-1 text-[11px] font-bold text-[#6a697c]">
-                      ID Missing
-                    </span>
-                  )}
-                </div>
+                    )}
+                  </div>
+                )}
+                {t.status === "not_found" && (
+                  <span className="rounded-full bg-[#f4f4f8] px-2.5 py-1 text-[11px] font-bold text-[#6a697c]">
+                    ID Missing
+                  </span>
+                )}
               </div>
-            );
-          })}
+            </div>
+          ))}
         </div>
       )}
     </div>

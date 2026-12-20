@@ -1,7 +1,7 @@
 /**
  * How often a plan's subscription renews, from `plans.billing_months`: Uzywa every month, the
  * older plans every 3 months (the column's default), and the plans without voice every 3, 7 or 12
- * months (0045_no_voice_term_plans.sql). Pure, so the pricing page, the checkout and the Paddle
+ * months (0045_no_voice_term_plans.sql). Pure, so the pricing page, the checkout and the Dodo
  * catalog sync in Admin > Uzywa Prices read it the same way.
  */
 export function planBillingMonths(plan: unknown): number {
@@ -29,7 +29,7 @@ export function periodName(plan: unknown): string {
   return months === 1 ? "monthly" : months === 12 ? "yearly" : `${months}-month`;
 }
 
-/** The renewal period sent to Paddle (and Dodo): a year as a year, anything else in months. */
+/** The renewal period: a year as a year, anything else in months. */
 export function billingCycle(plan: unknown): { interval: "month" | "year"; frequency: number } {
   const months = planBillingMonths(plan);
   return months === 12
