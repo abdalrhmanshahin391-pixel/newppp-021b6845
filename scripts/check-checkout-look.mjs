@@ -1,8 +1,11 @@
 // The checkout page with Dodo Payments, offline: the real CheckoutDesign with sample plans, the
 // Emith top-up and extra call time. Sign-in and the server calls are fixtures; nothing reaches the network or Dodo.
-// Checks that the order opens in test mode with the "Continue to secure payment" button, that the
-// button asks the server for a Dodo checkout with the right item, quantity, email and code and then
-// goes to the address it returns, and that a paying learner sees "Change your plan" instead.
+// Checks that the order opens in test mode with Dodo's payment form inside the white half (a
+// stand-in for Dodo's frame here, drawn by the fixture: the real form only loads with a real Dodo
+// session), that the page asks the server for a Dodo checkout with the right item, quantity and
+// code and loads it inline, that the totals the form reports (tax, discount) show in the summary,
+// that a form that cannot load leaves "Continue to secure payment" to Dodo's own page, and that a
+// paying learner sees "Change your plan" instead.
 // Saves screenshots at 390 and 1280 to output/checkout-preview; fails on page errors, sideways
 // scrolling or remote requests.
 // Run: PLAYWRIGHT_MODULE=… node scripts/check-checkout-look.mjs   (--serve to open it by hand)
@@ -47,7 +50,7 @@ import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@t
 import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {CheckoutDesign} from './src/components/checkout/CheckoutDesign';
 const params=new URLSearchParams(location.search);
-window.qaData={plans:${JSON.stringify(PLANS)},paying:params.get('paying')==='1',noCalls:params.get('nocalls')==='1',calls:[]};
+window.qaData={plans:${JSON.stringify(PLANS)},paying:params.get('paying')==='1',noCalls:params.get('nocalls')==='1',noFrame:params.get('noframe')==='1',calls:[]};
 const client=new QueryClient({defaultOptions:{queries:{retry:false,refetchOnWindowFocus:false}}});
 const rootRoute=createRootRoute({component:()=> <QueryClientProvider client={client}><Outlet/></QueryClientProvider>});
 const checkout=createRoute({getParentRoute:()=>rootRoute,path:'/checkout',validateSearch:(s)=>s,component:()=>{const s=new URLSearchParams(location.search);return <CheckoutDesign slug={s.get('plan')||''} pack={s.get('pack')||''} time={s.get('time')||''} qty={Number(s.get('qty')||1)}/>}});
@@ -71,12 +74,39 @@ const bundle = await build({
       name: "offline-checkout-boundaries",
       setup(b) {
         b.onResolve(
-          { filter: /(^@tanstack\/react-start$|[\\/]useAuth$|\.functions$)/ },
+          {
+            filter: /(^@tanstack\/react-start$|^dodopayments-checkout$|[\\/]useAuth$|\.functions$)/,
+          },
           (args) => ({ path: args.path, namespace: "fixture" }),
         );
         b.onLoad({ filter: /.*/, namespace: "fixture" }, ({ path }) => {
           if (path === "@tanstack/react-start")
             return { contents: "export const useServerFn=f=>f;" };
+          // Dodo's checkout script, offline: records what the page asks for and draws a labelled
+          // stand-in for Dodo's form, then reports what Dodo's form reports (opened, totals).
+          if (path === "dodopayments-checkout")
+            return {
+              contents: `
+let cfg=null,open=false;
+export const DodoPayments={
+  Initialize(c){cfg=c;window.qaData.calls.push(['Initialize',{mode:c.mode,displayType:c.displayType}])},
+  Checkout:{
+    open(o){
+      window.qaData.calls.push(['open',o]);
+      if(window.qaData.noFrame) throw new Error('offline');
+      const box=document.getElementById(o.elementId);
+      box.innerHTML='<div class="qa-dodo"><p class="qa-dodo-tag">Dodo Payments form (stand-in in this offline preview)</p><label>Email<span>learner@example.com</span></label><label>Card information<span>1234 1234 1234 1234</span><span class="qa-row"><span>MM / YY</span><span>CVC</span></span></label><label>Country<span>Jordan</span></label><button type="button">'+(o.options&&o.options.payButtonText||'Pay')+'</button></div>';
+      open=true;
+      const code=(o.checkoutUrl.match(/code=([A-Z0-9_-]+)/)||[])[1];
+      const sub=Number((o.checkoutUrl.match(/cents=(\\d+)/)||[])[1]||0);
+      const discount=code?Math.round(sub*0.1):0;
+      setTimeout(()=>{cfg.onEvent({event_type:'checkout.opened'});cfg.onEvent({event_type:'checkout.breakdown',data:{message:{subTotal:sub,discount,tax:0,total:sub-discount,finalTotal:sub-discount,currency:'USD',finalTotalCurrency:'USD'}}})},30);
+    },
+    isOpen(){return open},
+    close(){open=false},
+  },
+};`,
+            };
           if (path.endsWith("useAuth"))
             return {
               contents: `export function useAuth(){return {user:{id:'u1',email:'learner@example.com'},profile:null,loading:false,isAdmin:false}}`,
@@ -91,7 +121,8 @@ export async function myEmithTopUp(){await wait();return {canBuy:true,bought:0}}
 export async function listCallTimePacks(){await wait();return [{slug:'call_hour',name:'Call time top-up',seconds:3600,price_cents:300,currency:'USD',max_quantity:20}]}
 export async function myCallTimeTopUp(){await wait();return {canBuy:!q().noCalls,boughtSeconds:0}}
 export async function checkoutInfo(input){await wait();q().calls.push(['checkoutInfo',input.data]);return {ok:true,environment:'sandbox',currentPlan:q().paying&&input.data.kind==='plan'?'uzyra':null}}
-export async function startCheckout(input){await wait();q().calls.push(['startCheckout',input.data]);sessionStorage.setItem('qaStarted',JSON.stringify(input.data));return {ok:true,url:'/dodo-fixture'}}
+const price=(d)=>d.kind==='plan'?(q().plans.find(p=>p.slug===d.slug)||{price_cents:0}).price_cents:300*d.quantity;
+export async function startCheckout(input){await wait();q().calls.push(['startCheckout',input.data]);sessionStorage.setItem('qaStarted',JSON.stringify(input.data));return {ok:true,mode:'test',url:'/dodo-fixture?cents='+price(input.data)+(input.data.discountCode?'&code='+input.data.discountCode:'')}}
 export async function switchMyPlan(input){await wait();q().calls.push(['switchMyPlan',input.data]);return input.data.planSlug==='uzyra'?{ok:true,done:false,dueTodayCents:0,currency:'USD',samePlan:true}:{ok:true,done:!input.data.preview,dueTodayCents:350,currency:'USD'}}
 `,
           };
@@ -151,7 +182,7 @@ const server = createServer(async (req, res) => {
   }
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   res.end(
-    '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"></head><body style="margin:0"><div id="app"></div><script src="/client.js"></script></body></html>',
+    '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><style>.qa-dodo{display:grid;gap:14px;padding:18px;border:1px dashed #a1a1aa;border-radius:10px;font:15px/1.4 sans-serif;color:#121212}.qa-dodo-tag{margin:0;color:#6b6b73;font-size:12px}.qa-dodo label{display:grid;gap:6px;color:#6b6b73;font-size:13px}.qa-dodo label>span{padding:13px 14px;border:1px solid #e4e4e7;border-radius:10px;background:#f6f6f7;color:#a1a1aa;font-size:15px}.qa-dodo .qa-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0!important;border:0!important;background:none!important}.qa-dodo .qa-row span{padding:13px 14px;border:1px solid #e4e4e7;border-radius:10px;background:#f6f6f7}.qa-dodo button{height:50px;border:0;border-radius:10px;background:#121212;color:#fff;font-size:16px}</style></head><body style="margin:0"><div id="app"></div><script src="/client.js"></script></body></html>',
   );
 });
 await new Promise((done) =>
@@ -197,35 +228,65 @@ try {
         `${engine} ${width} ${what} sideways scroll`,
       );
 
-    // A plan: the order, then the button to Dodo's page, in test mode.
+    const lastCall = (p, name) =>
+      p.evaluate((n) => window.qaData.calls.filter((c) => c[0] === n).at(-1)?.[1] ?? null, name);
+    const formShown = (p) => p.locator('#co-dodo[data-state="open"] .qa-dodo').waitFor();
+
+    // A plan: the order, then Dodo's form inside the page, in test mode.
     await page.goto(origin + "/checkout?plan=uzyra_plus");
-    const pay = page.getByRole("button", { name: "Continue to secure payment" });
-    await pay.waitFor();
+    await formShown(page);
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(500);
-    assert.match(await page.locator(".co-redirect-note").innerText(), /Test mode/);
+    assert.match(await page.locator(".co-agree").innerText(), /Test mode/);
     assert.match(await page.locator(".co-powered").innerText(), /Dodo Payments/);
     assert.equal(await page.getByText(/Paddle/).count(), 0, "no Paddle left on the page");
-    await noSideways("plan");
-    await shot(page, `${width}-plan`);
-    // A promotion code goes with the learner to Dodo's page.
-    // On phones the order's lines fold behind "Details".
-    const addCode = page.getByRole("button", { name: "Add promotion code" });
-    if (!(await addCode.isVisible())) await page.getByRole("button", { name: "Details" }).click();
-    await addCode.click();
-    await page.getByRole("textbox", { name: "Promotion code" }).fill("welcome10");
-    await page.getByRole("button", { name: "Apply" }).click();
-    await page.getByText("Code WELCOME10 will be applied on the payment page.").waitFor();
-    await pay.click();
-    await page.waitForURL(/\/dodo-fixture$/);
-    assert.deepEqual(JSON.parse(await page.evaluate(() => sessionStorage.getItem("qaStarted"))), {
+    assert.deepEqual(await lastCall(page, "Initialize"), { mode: "test", displayType: "inline" });
+    const opened = await lastCall(page, "open");
+    assert.equal(opened.elementId, "co-dodo");
+    assert.equal(opened.options.payButtonText, "Subscribe");
+    assert.deepEqual(await lastCall(page, "startCheckout"), {
       kind: "plan",
       slug: "uzyra_plus",
       quantity: 1,
-      email: "learner@example.com",
+    });
+    assert.equal(
+      await page.getByRole("button", { name: "Continue to secure payment" }).count(),
+      0,
+      "no button to Dodo's own page while the form shows",
+    );
+    await noSideways("plan");
+    await shot(page, `${width}-plan`);
+    // The totals Dodo's form works out show in the summary.
+    // On phones the order's lines fold behind "Details".
+    const addCode = page.getByRole("button", { name: "Add promotion code" });
+    if (!(await addCode.isVisible())) await page.getByRole("button", { name: "Details" }).click();
+    assert.match(await page.locator(".co-total").first().innerText(), /\$30\.00/);
+    // A promotion code opens the form again with the code, and the discount shows.
+    await addCode.click();
+    await page.getByRole("textbox", { name: "Promotion code" }).fill("welcome10");
+    await page.getByRole("button", { name: "Apply" }).click();
+    await page.getByText("Code WELCOME10 is applied.").waitFor();
+    await page.getByText("−$3.00").first().waitFor();
+    assert.match(await page.locator(".co-total").first().innerText(), /\$27\.00/);
+    assert.deepEqual(await lastCall(page, "startCheckout"), {
+      kind: "plan",
+      slug: "uzyra_plus",
+      quantity: 1,
       discountCode: "WELCOME10",
     });
     await page.close();
+
+    // When the form cannot load, the same checkout opens as Dodo's own page instead.
+    const page2 = await browser.newPage({ viewport: { width, height: 900 } });
+    page2.on("pageerror", (error) => errors.push(error.message));
+    await page2.goto(origin + "/checkout?plan=uzyra&noframe=1");
+    const pay = page2.getByRole("button", { name: "Continue to secure payment" });
+    await pay.waitFor();
+    await page2.getByText("The payment form did not load here.").waitFor();
+    await shot(page2, `${width}-plan-fallback`);
+    await pay.click();
+    await page2.waitForURL(/\/dodo-fixture\?cents=2300$/);
+    await page2.close();
 
     // An Emith top-up: four steps of 250 requests.
     const page3 = await browser.newPage({ viewport: { width, height: 900 } });
@@ -234,18 +295,16 @@ try {
       if (!r.url().startsWith(origin) && !r.url().startsWith("data:")) remote.push(r.url());
     });
     await page3.goto(origin + "/checkout?pack=emith_250&qty=4");
-    await page3.getByRole("button", { name: "Continue to secure payment" }).waitFor();
+    await formShown(page3);
     await page3.evaluate(() => document.fonts.ready);
     await page3.waitForTimeout(400);
     await shot(page3, `${width}-topup`);
-    await page3.getByRole("button", { name: "Continue to secure payment" }).click();
-    await page3.waitForURL(/\/dodo-fixture$/);
-    assert.deepEqual(JSON.parse(await page3.evaluate(() => sessionStorage.getItem("qaStarted"))), {
+    assert.deepEqual(await lastCall(page3, "startCheckout"), {
       kind: "pack",
       slug: "emith_250",
       quantity: 4,
-      email: "learner@example.com",
     });
+    assert.equal((await lastCall(page3, "open")).options.payButtonText, "Pay");
     await page3.close();
 
     // Extra call time: three hours, $9, sent to Dodo as three steps of the hour.
@@ -255,7 +314,7 @@ try {
       if (!r.url().startsWith(origin) && !r.url().startsWith("data:")) remote.push(r.url());
     });
     await page5.goto(origin + "/checkout?time=call_hour&qty=3");
-    await page5.getByRole("button", { name: "Continue to secure payment" }).waitFor();
+    await formShown(page5);
     await page5.getByRole("heading", { level: 1, name: "Add call time" }).waitFor();
     // On phones the order's details are folded under "Details".
     const fold = page5.getByRole("button", { name: "Details" });
@@ -268,13 +327,15 @@ try {
     await shot(page5, `${width}-calltime`);
     await page5.getByRole("button", { name: "1 hour more" }).click();
     await page5.getByText("4 hours of calls").waitFor();
-    await page5.getByRole("button", { name: "Continue to secure payment" }).click();
-    await page5.waitForURL(/\/dodo-fixture$/);
-    assert.deepEqual(JSON.parse(await page5.evaluate(() => sessionStorage.getItem("qaStarted"))), {
+    // The form opens again for four hours.
+    await page5.waitForFunction(() =>
+      window.qaData.calls.some((c) => c[0] === "startCheckout" && c[1].quantity === 4),
+    );
+    await formShown(page5);
+    assert.deepEqual(await lastCall(page5, "startCheckout"), {
       kind: "time",
       slug: "call_hour",
       quantity: 4,
-      email: "learner@example.com",
     });
     await page5.close();
 
@@ -288,6 +349,8 @@ try {
       await page6.getByRole("button", { name: "Continue to secure payment" }).count(),
       0,
     );
+    assert.equal(await lastCall(page6, "startCheckout"), null, "no checkout is opened");
+    assert.equal(await page6.locator("#co-dodo").isVisible(), false);
     await shot(page6, `${width}-calltime-nocalls`);
     await page6.close();
 
@@ -302,6 +365,7 @@ try {
       0,
     );
     await page4.waitForTimeout(300);
+    assert.equal(await lastCall(page4, "startCheckout"), null, "no second subscription");
     await shot(page4, `${width}-switch`);
     await page4.close();
 

@@ -2,7 +2,9 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHmac } from "node:crypto";
 import {
+  CHECKOUT_LOOK,
   billingHistory,
+  dodoCheckoutUrl,
   money,
   oneTimePrice,
   payEnvFromSetting,
@@ -153,4 +155,32 @@ test("a webhook signed with the endpoint key passes; anything else fails", async
     false,
   );
   assert.equal(await verifyStandardWebhook(headers, body, "", now), false);
+});
+
+test("only Dodo's own checkout addresses are loaded or opened", () => {
+  assert.equal(
+    dodoCheckoutUrl("https://test.checkout.dodopayments.com/session/cks_1"),
+    "https://test.checkout.dodopayments.com/session/cks_1",
+  );
+  assert.equal(
+    dodoCheckoutUrl("https://checkout.dodopayments.com/session/cks_2"),
+    "https://checkout.dodopayments.com/session/cks_2",
+  );
+  for (const bad of [
+    "http://checkout.dodopayments.com/session/x",
+    "https://checkout.dodopayments.com.evil.example/session/x",
+    "https://evil.example/https://checkout.dodopayments.com",
+    "javascript:alert(1)",
+    "",
+    null,
+    42,
+  ])
+    assert.equal(dodoCheckoutUrl(bad), null, String(bad));
+});
+
+test("the checkout look sends only plain colours and a px radius", () => {
+  assert.equal(CHECKOUT_LOOK.theme, "light");
+  assert.match(CHECKOUT_LOOK.theme_config.radius, /^\d+px$/);
+  for (const [key, value] of Object.entries(CHECKOUT_LOOK.theme_config.light))
+    assert.match(value, /^#[0-9a-f]{6}$/, key);
 });

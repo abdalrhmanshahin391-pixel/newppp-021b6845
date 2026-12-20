@@ -6,7 +6,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { getRequestHeader } from "@tanstack/react-start/server";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
-import { productIdFor, type PayEnv } from "@/lib/dodo-payments";
+import { CHECKOUT_LOOK, dodoCheckoutUrl, productIdFor, type PayEnv } from "@/lib/dodo-payments";
 import { SITE_DOMAIN, siteUrl } from "@/lib/site";
 
 /**
@@ -221,7 +221,13 @@ export const checkoutInfo = createServerFn({ method: "POST" })
   });
 
 export type CheckoutStart =
-  | { ok: true; url: string }
+  | {
+      ok: true;
+      /** Dodo's checkout for this order: shown inside our page, or opened as Dodo's own page. */
+      url: string;
+      /** Dodo's mode for its checkout script ("test" or "live"). */
+      mode: "test" | "live";
+    }
   | NotSold
   | { ok: false; error: string; badCode: true };
 
@@ -310,21 +316,42 @@ export const startCheckout = createServerFn({ method: "POST" })
       metadata,
       // Credit and debit cards only, as the checkout page says.
       allowed_payment_method_types: ["credit", "debit"],
-      feature_flags: { allow_discount_code: true },
+      // The price in the currency our page shows (dollars), not converted by the buyer's
+      // country, so Dodo's total matches ours.
+      billing_currency: (found.product.currency ?? "USD").toUpperCase(),
+      feature_flags: { allow_discount_code: true, allow_currency_selection: false },
       ...(data.discountCode ? { discount_codes: [data.discountCode] } : {}),
+      // Dodo's form in our page's colours (light, black pay button, 10px corners).
+      customization: CHECKOUT_LOOK,
     };
-    try {
+    const mode = env === "live" ? "live" : "test";
+    const create = async (payload: Record<string, unknown>) => {
       const session = await dodoJson<any>(env, "/checkouts", {
         method: "POST",
-        body: JSON.stringify(body),
+        body: JSON.stringify(payload),
         timeoutMs: 20_000,
       });
-      const url = session?.checkout_url;
-      if (typeof url !== "string" || !url.startsWith("https://")) {
-        console.error("Checkout session came back without a checkout address.");
+      return dodoCheckoutUrl(session?.checkout_url);
+    };
+    try {
+      let url: string | null;
+      try {
+        url = await create(body);
+      } catch (error) {
+        // A look Dodo does not take must never stop a payment: try once more in Dodo's own look.
+        const status = dodoStatus(error);
+        if (status !== 400 && status !== 422) throw error;
+        if (data.discountCode && /discount|code/i.test(dodoDetail(error))) throw error;
+        console.warn(`Checkout look refused (${status}): ${dodoDetail(error)}; using Dodo's own.`);
+        const plain = { ...body };
+        delete plain.customization;
+        url = await create(plain);
+      }
+      if (!url) {
+        console.error("Checkout session came back without a Dodo checkout address.");
         return notOnSale("unreachable");
       }
-      return { ok: true, url };
+      return { ok: true, url, mode };
     } catch (error) {
       const status = dodoStatus(error);
       const detail = dodoDetail(error);
