@@ -75,10 +75,11 @@ import {createRoot} from 'react-dom/client';
 import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@tanstack/react-router';
 import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {Route as Pricing} from './src/routes/pricing';
+import {LanguageProvider} from './src/components/LanguageProvider';
 const params=new URLSearchParams(location.search);
 window.qaData={plans:${JSON.stringify(PLANS)},signedIn:params.get('user')==='1'};
 const client=new QueryClient({defaultOptions:{queries:{retry:false,refetchOnWindowFocus:false}}});
-const rootRoute=createRootRoute({component:()=> <QueryClientProvider client={client}><Outlet/></QueryClientProvider>});
+const rootRoute=createRootRoute({component:()=> <LanguageProvider initialLang={params.get('lang')==='ar'?'ar':'en'}><QueryClientProvider client={client}><Outlet/></QueryClientProvider></LanguageProvider>});
 const pricing=Pricing.update({id:'/pricing',path:'/pricing',getParentRoute:()=>rootRoute});
 const stub=(path)=>createRoute({getParentRoute:()=>rootRoute,path,component:()=> <h1>Preview {path}</h1>});
 const router=createRouter({routeTree:rootRoute.addChildren([pricing,stub('/'),stub('/register'),stub('/study'),stub('/checkout'),stub('/settings')])});
@@ -237,6 +238,15 @@ try {
       () => getComputedStyle(document.querySelector(".pr-dark")).backgroundColor,
     );
     assert.equal(bg, "rgb(12, 12, 16)");
+    // «Not every Emith answer takes a whole request», under the voice switch, before the plans.
+    const cost = page.locator(".pr-ec");
+    assert.equal(await cost.count(), 1, "the Emith request box");
+    assert.equal(await cost.locator(".pr-ec-row").count(), 6, "six tools with voice");
+    await cost.screenshot({ path: resolve(out, `${engine}-${width}-emith-cost.png`) });
+    if (process.env.PRINT_PREVIEW && engine === "chromium" && (width === 390 || width === 1280)) {
+      const jpg = await cost.screenshot({ type: "jpeg", quality: 70 });
+      console.log(`PREVIEW ${width}-emith-cost ${jpg.toString("base64")}`);
+    }
     await page.screenshot({ path: resolve(out, `${engine}-${width}-top.png`) });
     await page.screenshot({ path: resolve(out, `${engine}-${width}-full.png`), fullPage: true });
     // Small copies that can be printed into the job log (PRINT_PREVIEW=1), for readers who can't
@@ -258,6 +268,7 @@ try {
     assert.equal(await page.locator(".pr-plan").count(), 3, "only Uzywa Lite in cards");
     assert.equal(await page.locator(".br").count(), 1, "Books Reader without voice");
     assert.equal(await page.locator(".pr-compare").count(), 0, "no table without voice");
+    assert.equal(await page.locator(".pr-ec .pr-ec-row").count(), 5, "no call board without voice");
     assert.equal(
       await page.getByRole("radiogroup", { name: "Billing" }).count(),
       0,
@@ -280,6 +291,34 @@ try {
       }
     assert.deepEqual(errors, [], `${engine} ${width} page errors`);
     assert.deepEqual(remote, [], `${engine} ${width} remote requests`);
+    await page.close();
+  }
+  // The site in Arabic: the box in Arabic, right to left, at phone and laptop size.
+  for (const width of [390, 1280]) {
+    const page = await browser.newPage({ viewport: { width, height: 900 } });
+    const errors = [];
+    page.on("pageerror", (error) => errors.push(error.message));
+    await page.goto(origin + "/pricing?lang=ar");
+    const cost = page.locator(".pr-ec");
+    await cost.waitFor();
+    await page.evaluate(() => document.fonts.ready);
+    await page.waitForTimeout(400);
+    assert.equal(await cost.getAttribute("dir"), "rtl", "the box right to left in Arabic");
+    assert.match(await cost.locator("h2").innerText(), /طلب كامل/, "the box in Arabic");
+    assert.equal(
+      await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
+      false,
+      `${engine} ${width} sideways scroll in Arabic`,
+    );
+    await cost.screenshot({ path: resolve(out, `${engine}-${width}-ar-emith-cost.png`) });
+    await page.screenshot({ path: resolve(out, `${engine}-${width}-ar-top.png`) });
+    if (process.env.PRINT_PREVIEW && engine === "chromium") {
+      const jpg = await cost.screenshot({ type: "jpeg", quality: 70 });
+      console.log(`PREVIEW ${width}-ar-emith-cost ${jpg.toString("base64")}`);
+      const top = await page.screenshot({ type: "jpeg", quality: 62 });
+      console.log(`PREVIEW ${width}-ar-top ${top.toString("base64")}`);
+    }
+    assert.deepEqual(errors, [], `${engine} ${width} page errors in Arabic`);
     await page.close();
   }
   console.log(`Pricing preview checked in ${engine}; screenshots in output/pricing-preview.`);
