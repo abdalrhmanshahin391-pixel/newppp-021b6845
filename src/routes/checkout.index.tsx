@@ -26,7 +26,9 @@ export const Route = createFileRoute("/checkout/")({
     plan: typeof s.plan === "string" ? s.plan : "",
     // An Emith top-up (emith_packs), bought on top of a plan.
     pack: typeof s.pack === "string" && /^[a-z0-9_]{3,40}$/.test(s.pack) ? s.pack : "",
-    // Steps of the top-up (250 requests each); kept inside the pack's range by the page.
+    // Extra call time (call_time_packs), bought on top of a plan with calls.
+    time: typeof s.time === "string" && /^[a-z0-9_]{3,40}$/.test(s.time) ? s.time : "",
+    // Steps of the top-up (250 requests, or an hour of calls, each); kept inside the pack's range.
     qty: Math.min(100, Math.max(1, Math.floor(Number(s.qty)) || 1)),
     billing: s.billing === "yearly" || s.billing === "once" ? s.billing : "three_months",
   }),
@@ -67,8 +69,8 @@ function CheckoutFallback() {
   );
 }
 
-// The payment form is Paddle's inline checkout inside our page (see CheckoutDesign).
+// The order is shown here; the card is taken on Dodo Payments' secure page (see CheckoutDesign).
 function CheckoutPage() {
-  const { plan, pack, qty, billing } = Route.useSearch();
-  return <CheckoutDesign slug={plan} pack={pack} qty={qty} billing={billing} />;
+  const { plan, pack, time, qty, billing } = Route.useSearch();
+  return <CheckoutDesign slug={plan} pack={pack} time={time} qty={qty} billing={billing} />;
 }

@@ -30,12 +30,14 @@ export const Route = createFileRoute("/checkout/success")({
     free: search.free === "true" || search.free === true,
     // An Emith top-up was bought: requests are added, the plan stays as it is.
     pack: search.pack === "1" || search.pack === 1 || search.pack === true,
+    // Extra call time (call_time_packs).
+    time: search.time === "1" || search.time === 1 || search.time === true,
   }),
   component: SuccessPage,
 });
 
 function SuccessPage() {
-  const { plan: slug, free: isFree, pack: isPack } = Route.useSearch();
+  const { plan: slug, free: isFree, pack: isPack, time: isTime } = Route.useSearch();
   const { user } = useAuth();
   const qc = useQueryClient();
   const [polling, setPolling] = useState(true);
@@ -123,7 +125,7 @@ function SuccessPage() {
         <p className="mt-4 text-[16px] leading-[1.6] text-white/50">
           {isFree
             ? "Congratulations! Your plan has been unlocked and added to your Uzywa account with zero payment required."
-            : "Thank you — a receipt is on its way to your email from Paddle, our payment partner."}
+            : "Thank you — a receipt is on its way to your email from Dodo Payments, our payment partner."}
         </p>
 
         <div className="mt-9 rounded-[28px] border border-white/10 bg-[#0b0b0f] p-7 text-left">
@@ -134,7 +136,11 @@ function SuccessPage() {
           ) : granted ? (
             <div className="grid gap-4">
               <p className="text-[15.5px] font-semibold text-white">
-                {isPack ? "Your Emith requests are added." : "Your plan is ready."}
+                {isTime
+                  ? "Your extra call time is added. It's used after your plan's daily minutes."
+                  : isPack
+                    ? "Your Emith requests are added."
+                    : "Your plan is ready."}
               </p>
               <Link to="/" className="rita-btn rita-btn-primary gap-2 self-start">
                 Go to Home <ArrowRight className="h-4 w-4" />

@@ -5,8 +5,8 @@ import { SettingsRow } from "./SettingsControls";
 
 /**
  * Settings → Languages: the learner's own language («لغتك», what Uzywa explains and translates
- * in, and the language the whole site is shown in) and the language being learned. Each saves on
- * its own, the moment it is picked, so this section has nothing to save and never blocks leaving.
+ * in) and the language being learned. The site itself is always in English (no switch). Each saves on its own,
+ * the moment it is picked, so this section has nothing to save and never blocks leaving.
  */
 export function LanguageSettings({ lang }: { lang: SettingsLang }) {
   return (
@@ -15,8 +15,8 @@ export function LanguageSettings({ lang }: { lang: SettingsLang }) {
         label={t(lang, "Your language", "لغتك")}
         hint={t(
           lang,
-          "Uzywa shows the whole site in it, and explains, translates and builds your flashcards in it. Words in the language you learn stay as they are.",
-          "يوزيوا بتعرض الموقع كله فيها، وبتشرح وبتترجم وبتعمل بطاقاتك فيها. الكلمات باللغة اللي بتتعلمها بتضل زي ما هي.",
+          "Uzywa explains, translates and builds your flashcards in it. Words in the language you learn stay as they are.",
+          "يوزيوا بتشرح وبتترجم وبتعمل بطاقاتك فيها. الكلمات باللغة اللي بتتعلمها بتضل زي ما هي.",
         )}
       >
         <LearnerLanguagePicker />

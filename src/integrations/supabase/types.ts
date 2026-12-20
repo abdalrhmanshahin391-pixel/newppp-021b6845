@@ -1769,6 +1769,7 @@ export type Database = {
           is_default: boolean | null
           paddle_customer_id: string | null
           paddle_payment_method_id: string | null
+          provider: string
           updated_at: string
           user_id: string
         }
@@ -1785,6 +1786,7 @@ export type Database = {
           is_default?: boolean | null
           paddle_customer_id?: string | null
           paddle_payment_method_id?: string | null
+          provider?: string
           updated_at?: string
           user_id: string
         }
@@ -1800,6 +1802,7 @@ export type Database = {
           is_default?: boolean | null
           paddle_customer_id?: string | null
           paddle_payment_method_id?: string | null
+          provider?: string
           updated_at?: string
           user_id?: string
         }
@@ -2301,6 +2304,8 @@ export type Database = {
         Row: {
           active: boolean
           currency: string
+          dodo_product_live: string | null
+          dodo_product_test: string | null
           max_quantity: number
           name: string
           paddle_price_once: string | null
@@ -2314,6 +2319,8 @@ export type Database = {
         Insert: {
           active?: boolean
           currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
           max_quantity?: number
           name: string
           paddle_price_once?: string | null
@@ -2326,6 +2333,8 @@ export type Database = {
         Update: {
           active?: boolean
           currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
           max_quantity?: number
           name?: string
           paddle_price_once?: string | null
@@ -3591,6 +3600,8 @@ export type Database = {
           created_at: string
           cta_label: string
           currency: string
+          dodo_product_live: string | null
+          dodo_product_test: string | null
           feature_ai_import: boolean
           feature_all_in_one: boolean
           feature_archive_qgen: boolean
@@ -3638,6 +3649,8 @@ export type Database = {
           created_at?: string
           cta_label?: string
           currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
           feature_ai_import?: boolean
           feature_all_in_one?: boolean
           feature_archive_qgen?: boolean
@@ -3684,6 +3697,8 @@ export type Database = {
           created_at?: string
           cta_label?: string
           currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
           feature_ai_import?: boolean
           feature_all_in_one?: boolean
           feature_archive_qgen?: boolean
@@ -8065,6 +8080,7 @@ export type Database = {
           plan_slug: string | null
           price_id: string | null
           product_id: string | null
+          provider: string
           status: string
           updated_at: string
           user_id: string
@@ -8082,6 +8098,7 @@ export type Database = {
           plan_slug?: string | null
           price_id?: string | null
           product_id?: string | null
+          provider?: string
           status?: string
           updated_at?: string
           user_id: string
@@ -8098,6 +8115,7 @@ export type Database = {
           plan_slug?: string | null
           price_id?: string | null
           product_id?: string | null
+          provider?: string
           status?: string
           updated_at?: string
           user_id?: string

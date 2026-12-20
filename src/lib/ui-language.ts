@@ -1,6 +1,9 @@
 export type UiLanguage = "en" | "ar";
 export const LANG_STORAGE_KEY = "ysmu-lang";
 
+/** The language the site is shown in, always (there is no site-language switch). */
+export const SITE_LANGUAGE: UiLanguage = "en";
+
 export function languageFromCookie(cookie: string | undefined): UiLanguage | null {
   const value = cookie
     ?.split(";")
@@ -16,7 +19,7 @@ export function languageCookie(lang: UiLanguage, secure: boolean): string {
 
 /**
  * The language the site is shown in right now, outside React (helpers, toasts, thrown errors):
- * the `<html lang>` that LanguageProvider keeps in step with «لغتك». English outside a browser.
+ * the `<html lang>` that LanguageProvider sets (English, SITE_LANGUAGE). English outside a browser.
  * Inside a component, read `useUiLanguage()` instead so the first render matches the server.
  */
 export function currentUiLanguage(): UiLanguage {

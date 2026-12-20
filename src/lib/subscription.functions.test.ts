@@ -4,7 +4,7 @@ import { build } from "esbuild";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// Exercise the actual authenticated handlers with a fake owner-scoped database and Paddle.
+// Exercise the actual authenticated handlers with a fake owner-scoped database and Dodo Payments.
 // No credentials, network requests, real card deletion or subscription changes are involved.
 const root = fileURLToPath(new URL("../../", import.meta.url));
 const compiled = await build({
@@ -19,7 +19,7 @@ const compiled = await build({
       name: "billing-test-boundaries",
       setup(builder) {
         builder.onResolve(
-          { filter: /(^@tanstack\/react-start$|legacy-auth-middleware$|paddle\.server$)/ },
+          { filter: /(^@tanstack\/react-start$|legacy-auth-middleware$|dodo\.server$)/ },
           (args) => ({ path: args.path, namespace: "test-boundary" }),
         );
         builder.onLoad({ filter: /.*/, namespace: "test-boundary" }, ({ path }) => ({
@@ -28,7 +28,7 @@ const compiled = await build({
               ? "export function createServerFn(){let validate=x=>x;const chain={middleware:()=>chain,inputValidator(fn){validate=fn;return chain},handler:fn=>async args=>fn({...args,data:validate(args.data)})};return chain}"
               : path.endsWith("legacy-auth-middleware")
                 ? "export const requireSupabaseAuth={};"
-                : "export const gatewayFetch=(...args)=>globalThis.__settingsBillingGateway(...args);",
+                : "export const dodoFetch=(...args)=>globalThis.__settingsBillingGateway(...args);",
         }));
       },
     },
@@ -48,9 +48,7 @@ const handlers = (await import(
     context: unknown;
   }) => Promise<{ url: string }>;
   resumeSubscription: (input: { context: unknown }) => Promise<{ ok: true }>;
-  startCardUpdate: (input: {
-    context: unknown;
-  }) => Promise<{ transactionId: string; environment: string }>;
+  startCardUpdate: (input: { context: unknown }) => Promise<{ url: string }>;
 };
 const owner = "11111111-1111-4111-8111-111111111111";
 const cardId = "22222222-2222-4222-8222-222222222222";
@@ -60,21 +58,23 @@ function setup(providerFails = false, owned = true) {
     card: {
       id: cardId,
       user_id: owned ? owner : "another-owner",
-      paddle_customer_id: "ctm_owned",
-      paddle_payment_method_id: "pmt_owned",
+      provider: "dodo",
+      paddle_customer_id: "cus_owned",
+      paddle_payment_method_id: "pm_owned",
       environment: "sandbox",
     },
     sub: {
       id: "row-owned",
       user_id: owner,
+      provider: "dodo",
       paddle_subscription_id: "sub_owned",
-      paddle_customer_id: "ctm_owned" as string | null,
+      paddle_customer_id: "cus_owned" as string | null,
       status: "active",
       environment: "sandbox",
       cancel_at_period_end: false,
     },
     providerEmail: "owner@example.com",
-    txCustomer: "ctm_owned",
+    txCustomer: "cus_owned",
     rpcCalls: 0,
     deletes: 0,
     paths: [] as string[],
@@ -84,32 +84,32 @@ function setup(providerFails = false, owned = true) {
     state.paths.push(path);
     state.environments.push(environment);
     if (providerFails) return new Response("failure", { status: 503 });
-    if (!init?.method && path.startsWith("/customers/"))
-      return Response.json({ data: { email: state.providerEmail } });
-    if (!init?.method && path.startsWith("/transactions?"))
+    if (!init?.method && /^\/customers\/[^/]+$/.test(path))
+      return Response.json({ customer_id: "cus_x", email: state.providerEmail });
+    if (!init?.method && path.startsWith("/payments?"))
       return Response.json({
-        data: [
+        items: [
           {
-            id: "txn_paid",
-            status: "completed",
-            billed_at: "2026-11-01T00:00:00Z",
-            currency_code: "USD",
-            details: { totals: { grand_total: "2300" } },
+            payment_id: "pay_paid",
+            status: "succeeded",
+            created_at: "2026-11-01T00:00:00Z",
+            currency: "USD",
+            total_amount: 2300,
           },
         ],
       });
-    if (!init?.method && /^\/transactions\/txn_[a-z0-9]+$/.test(path))
-      return Response.json({ data: { customer_id: state.txCustomer } });
-    if (path.endsWith("/invoice"))
-      return Response.json({ data: { url: "https://invoice.paddle.com/fixture.pdf" } });
-    if (path.endsWith("/update-payment-method-transaction"))
-      return Response.json({ data: { id: "txn_cardupdate" } });
-    if (init?.method === "PATCH")
-      return Response.json({ data: { status: "active", scheduled_change: null } });
-    if (path.endsWith("/portal-sessions"))
+    if (!init?.method && /^\/payments\/pay_[A-Za-z0-9]+$/.test(path))
       return Response.json({
-        data: { urls: { general: { overview: "https://customer.paddle.com/fixture" } } },
+        payment_id: path.split("/").pop(),
+        customer: { customer_id: state.txCustomer },
+        invoice_url: "https://test.dodopayments.com/invoices/fixture.pdf",
       });
+    if (path.endsWith("/update-payment-method"))
+      return Response.json({ payment_link: "https://test.checkout.dodopayments.com/fixture" });
+    if (init?.method === "PATCH")
+      return Response.json({ status: "active", cancel_at_next_billing_date: false });
+    if (path.endsWith("/customer-portal/session"))
+      return Response.json({ link: "https://customer.dodopayments.com/fixture" });
     return new Response(null, { status: 204 });
   };
   (
@@ -175,21 +175,21 @@ test("client-supplied customer and payment IDs never control a provider deletion
   const result = await handlers.removeSavedPaymentMethod({
     data: {
       cardId,
-      paddleCustomerId: "ctm_foreign",
-      paddlePaymentMethodId: "pmt_foreign",
-      paddleSubscriptionId: "sub_foreign",
+      customerId: "cus_foreign",
+      paymentMethodId: "pm_foreign",
+      subscriptionId: "sub_foreign",
     },
     context,
   });
   assert.equal(result.ok, true);
   assert.equal(state.deletes, 1);
   assert.deepEqual(state.paths, [
-    "/subscriptions/sub_owned/cancel",
-    "/customers/ctm_owned/payment-methods/pmt_owned",
+    "/subscriptions/sub_owned",
+    "/customers/cus_owned/payment-methods/pm_owned",
   ]);
   assert.deepEqual(state.environments, ["sandbox", "sandbox"]);
 });
-test("the handler does not mutate local billing state when Paddle cannot confirm cancellation", async () => {
+test("the handler does not mutate local billing state when Dodo cannot confirm cancellation", async () => {
   const { state, context } = setup(true);
   const result = await handlers.removeSavedPaymentMethod({ data: { cardId }, context });
   assert.equal(result.ok, false);
@@ -201,7 +201,7 @@ test("the handler does not mutate local billing state when Paddle cannot confirm
 test("a subscription outside the authenticated account cannot be cancelled", async () => {
   const { state, context } = setup();
   await assert.rejects(
-    handlers.cancelSubscription({ data: { paddleSubscriptionId: "sub_foreign" }, context }),
+    handlers.cancelSubscription({ data: { subscriptionId: "sub_foreign" }, context }),
     /not found on your account/,
   );
   assert.deepEqual(state.paths, []);
@@ -210,13 +210,13 @@ test("a subscription outside the authenticated account cannot be cancelled", asy
 
 test("a forged provider customer in an owned card row cannot delete a foreign card", async () => {
   const { state, context } = setup();
-  state.card.paddle_customer_id = "ctm_foreign";
+  state.card.paddle_customer_id = "cus_foreign";
   state.providerEmail = "someone-else@example.com";
   await assert.rejects(
     handlers.removeSavedPaymentMethod({ data: { cardId }, context }),
     /not found/,
   );
-  assert.deepEqual(state.paths, ["/customers/ctm_foreign"]);
+  assert.deepEqual(state.paths, ["/customers/cus_foreign"]);
   assert.equal(state.rpcCalls, 0);
   assert.equal(state.deletes, 0);
 });
@@ -224,51 +224,54 @@ test("a forged provider customer in an owned card row cannot delete a foreign ca
 test("a card row cannot create a portal session for another provider customer", async () => {
   const { state, context } = setup();
   state.sub.paddle_customer_id = null;
-  state.card.paddle_customer_id = "ctm_foreign";
+  state.card.paddle_customer_id = "cus_foreign";
   state.providerEmail = "someone-else@example.com";
   await assert.rejects(handlers.createCustomerPortalSession({ context }), /not found/);
-  assert.deepEqual(state.paths, ["/customers/ctm_foreign"]);
+  assert.deepEqual(state.paths, ["/customers/cus_foreign"]);
 });
 
 test("a verified buyer without a customer mapping can open their own payment portal", async () => {
   const { state, context } = setup();
   state.sub.paddle_customer_id = null;
   const result = await handlers.createCustomerPortalSession({ context });
-  assert.equal(result.url, "https://customer.paddle.com/fixture");
-  assert.deepEqual(state.paths, ["/customers/ctm_owned", "/customers/ctm_owned/portal-sessions"]);
+  assert.equal(result.url, "https://customer.dodopayments.com/fixture");
+  assert.deepEqual(state.paths, [
+    "/customers/cus_owned",
+    "/customers/cus_owned/customer-portal/session",
+  ]);
 });
 
-test("billing history is read only for the verified owner's Paddle customer", async () => {
+test("billing history is read only for the verified owner's Dodo customer", async () => {
   const { state, context } = setup();
   const rows = await handlers.listMyInvoices({ context });
   assert.deepEqual(
     rows.map((r) => r.id),
-    ["txn_paid"],
+    ["pay_paid"],
   );
-  assert.ok(state.paths.every((p) => !p.includes("ctm_foreign")));
-  assert.ok(state.paths.some((p) => p.startsWith("/transactions?customer_id=ctm_owned")));
+  assert.ok(state.paths.every((p) => !p.includes("cus_foreign")));
+  assert.ok(state.paths.some((p) => p.startsWith("/payments?customer_id=cus_owned")));
 });
 
 test("an invoice of another customer is never handed out", async () => {
   const { state, context } = setup();
-  state.txCustomer = "ctm_foreign";
+  state.txCustomer = "cus_foreign";
   await assert.rejects(
-    handlers.getMyInvoiceUrl({ data: { transactionId: "txn_foreign" }, context }),
+    handlers.getMyInvoiceUrl({ data: { paymentId: "pay_foreign" }, context }),
     /not found on your account/,
   );
-  assert.ok(!state.paths.some((p) => p.endsWith("/invoice")));
-  state.txCustomer = "ctm_owned";
-  const own = await handlers.getMyInvoiceUrl({ data: { transactionId: "txn_paid" }, context });
-  assert.equal(own.url, "https://invoice.paddle.com/fixture.pdf");
+  assert.ok(!state.paths.some((p) => p.endsWith("/customer-portal/session")));
+  state.txCustomer = "cus_owned";
+  const own = await handlers.getMyInvoiceUrl({ data: { paymentId: "pay_paid" }, context });
+  assert.equal(own.url, "https://test.dodopayments.com/invoices/fixture.pdf");
 });
 
 test("resuming renewal and updating the card use the owner's own subscription", async () => {
   const { state, context } = setup();
   assert.deepEqual(await handlers.resumeSubscription({ context }), { ok: true });
   const card = await handlers.startCardUpdate({ context });
-  assert.equal(card.transactionId, "txn_cardupdate");
+  assert.equal(card.url, "https://test.checkout.dodopayments.com/fixture");
   assert.deepEqual(state.paths, [
     "/subscriptions/sub_owned",
-    "/subscriptions/sub_owned/update-payment-method-transaction",
+    "/subscriptions/sub_owned/update-payment-method",
   ]);
 });

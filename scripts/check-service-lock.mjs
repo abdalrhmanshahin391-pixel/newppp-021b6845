@@ -14,7 +14,7 @@ import assert from "node:assert/strict";
 import { build } from "esbuild";
 import { compile } from "@tailwindcss/node";
 import { readFile, readdir, mkdir } from "node:fs/promises";
-import { resolve, extname } from "node:path";
+import { resolve, extname, normalize } from "node:path";
 import { createServer } from "node:http";
 
 const root = process.cwd();
@@ -109,7 +109,9 @@ for (const name of await readdir(resolve(root, "src/components/plan"))) {
   const text = await readFile(resolve(root, "src/components/plan", name), "utf8");
   for (const token of text.match(/[\w!:/.[\]#%(),+-]+/g) || []) tokens.add(token);
 }
-const css = compiler.build([...tokens]) + `body{margin:0;background:#fff;color:#121117}`;
+// The note's own stylesheet (service-lock.css), bundled by esbuild next to the script.
+const ownCss = result.outputFiles.find((f) => f.path.endsWith(".css"))?.text ?? "";
+const css = compiler.build([...tokens]) + ownCss + `body{margin:0;background:#fff;color:#121117}`;
 const js = result.outputFiles.find((f) => f.path.endsWith(".js")).text;
 
 const server = createServer((req, res) => {
@@ -121,6 +123,18 @@ const server = createServer((req, res) => {
   if (url.pathname === "/client.js") {
     res.setHeader("Content-Type", "text/javascript");
     return res.end(js);
+  }
+  // Emith's real artwork from public/media.
+  if (url.pathname.startsWith("/media/")) {
+    const file = resolve(root, "public", normalize(url.pathname).replace(/^[/\\]+/, ""));
+    if (!file.startsWith(resolve(root, "public"))) return res.writeHead(404).end();
+    return readFile(file).then(
+      (data) => {
+        res.setHeader("Content-Type", file.endsWith(".webp") ? "image/webp" : "image/png");
+        res.end(data);
+      },
+      () => res.writeHead(404).end(),
+    );
   }
   const ar = url.searchParams.get("lang") === "ar";
   const path = url.searchParams.get("path") || "/learn";
@@ -147,6 +161,7 @@ const shot = async (page, name) => {
 
 const SIZES = [
   { name: "phone", width: 390, height: 844, touch: true },
+  { name: "ipad", width: 834, height: 1194, touch: true },
   { name: "laptop", width: 1280, height: 800, touch: false },
 ];
 const DIALOG = '[data-service-lock="dialog"]';
@@ -185,12 +200,15 @@ try {
         await learn.locator(`[data-card="${to}"]`).click();
         await learn.locator(DIALOG).waitFor({ state: "visible", timeout: 3000 });
         assert.deepEqual(await went(learn), [], `${tag}: ${to} did not open`);
-        if (i === 0) await shot(learn, `${tag}-note`);
+        if (i === 0) {
+          await learn.waitForTimeout(900); // Emith and the bubble finish arriving
+          await shot(learn, `${tag}-note`);
+        }
         // Close it three ways in turn.
         if (i % 3 === 0) await learn.keyboard.press("Escape");
         else if (i % 3 === 1)
           await learn
-            .locator(`${DIALOG} button`, { hasText: lang === "ar" ? "مش هلأ" : "Not now" })
+            .locator(`${DIALOG} button`, { hasText: lang === "ar" ? "بعدين" : "Maybe later" })
             .click();
         else await learn.mouse.click(5, 5);
         await learn.locator(DIALOG).waitFor({ state: "detached", timeout: 3000 });
@@ -201,6 +219,20 @@ try {
       const plans = learn.locator(`${DIALOG} a[href="/pricing"]`);
       assert.equal(await plans.count(), 1, `${tag}: the note links to the plans`);
       assert.equal(await sideways(learn), false, `${tag}: no sideways scroll with the note`);
+      // Emith is there (the real artwork loaded), and no price is named (owner's choice).
+      await learn.waitForFunction(
+        (sel) => {
+          const img = document.querySelector(sel + " .uz-lock-emith");
+          return img instanceof HTMLImageElement && img.complete && img.naturalWidth > 0;
+        },
+        DIALOG,
+        { timeout: 5000 },
+      );
+      assert.doesNotMatch(await learn.locator(DIALOG).innerText(), /\$\s?\d/);
+      // The whole card fits on the screen, so "See the plans" is never off the bottom.
+      const card = await learn.locator(`${DIALOG} .uz-lock-card`).boundingBox();
+      assert.ok(card && card.y >= 0 && card.y + card.height <= size.height, `${tag}: card fits`);
+      checks += 3;
       await learn.keyboard.press("Escape");
       // A lesson started by code does not start.
       await learn.locator("[data-start]").click();
@@ -222,7 +254,10 @@ try {
         assert.equal(await page.locator(SERVICE).count(), 0, `${tag}: ${path} stays closed`);
         assert.equal(await page.locator(`${LOCKED_PAGE} a[href="/pricing"]`).count(), 1);
         assert.equal(await sideways(page), false, `${tag}: ${path} no sideways scroll`);
-        if (path === "/rita-live") await shot(page, `${tag}-locked-page`);
+        if (path === "/rita-live") {
+          await page.waitForTimeout(700);
+          await shot(page, `${tag}-locked-page`);
+        }
         await page.close();
         checks += 3;
       }

@@ -4,6 +4,7 @@ import { useLessonPath } from "@/components/learn/useLessonPath";
 import { useAuth } from "@/hooks/useAuth";
 import { useLearningLanguage } from "@/hooks/useLearningLanguage";
 import { LanguageChooserCard } from "@/components/language/LanguagePicker";
+import { useAutoLanguageFailed } from "@/components/language/AutoLearningLanguage";
 import { useStudyOverview } from "@/lib/use-review";
 import { lessonsDone } from "@/lib/learn-home";
 import { PageHero } from "@/components/page-hero/PageHero";
@@ -17,6 +18,8 @@ export function LearnHome() {
   const overview = useStudyOverview();
   const lessons = useLessonPath(Boolean(user));
   const learning = useLearningLanguage();
+  // A new account gets its learning language quietly; the chooser only shows if that failed.
+  const autoFailed = useAutoLanguageFailed();
   const path = lessonsDone(lessons.lessons);
   const chips: { flashcards: Bi | null; lessons: Bi | null } = {
     flashcards:
@@ -41,7 +44,7 @@ export function LearnHome() {
         }
       />
       <main className="uz-learn-main">
-        {user && learning.ready && learning.code === null ? (
+        {user && learning.ready && learning.code === null && autoFailed ? (
           <div className="mb-10">
             <LanguageChooserCard />
           </div>

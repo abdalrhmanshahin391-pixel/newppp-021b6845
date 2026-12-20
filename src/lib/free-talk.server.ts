@@ -9,6 +9,8 @@ export type FreeTalkBudget = {
   /** What is free now (an open call's reservation excluded). */
   availableSeconds: number | null;
   limitSeconds: number | null;
+  /** Extra call time bought and still left (20261219210000), counted in availableSeconds. */
+  boughtSeconds?: number | null;
   period: string;
   resetsAt: string | null;
   serverNow: string;

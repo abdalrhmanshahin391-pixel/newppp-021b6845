@@ -22,7 +22,7 @@ const params=new URLSearchParams(location.search), lang=params.get('lang')==='ar
 const user={id:'11111111-1111-4111-8111-111111111111',email:'laith@example.com',user_metadata:{},app_metadata:{provider:'email',providers:['email']}};
 const profile={id:user.id,full_name:scenario==='long'?'Laith اسم طويل '.repeat(20):'Laith Ahmad',username:'laith',phone:'+962790000000',email:user.email,bio:'Learning English and German.',avatar_url:null};
 const plan={id:'plan',name:scenario==='long'?'Student membership '.repeat(24):'Student Plus',price_cents:1200,billing_kind:'monthly',rich_cards:true,todo_full:true,feature_lecture_qgen:true,feature_archive_qgen:true,feature_all_in_one:true,max_flashcards:100,max_summaries:0,max_ai_questions:100,max_archive_questions:null,max_all_in_one_lectures:20};
-window.qaData={user,profile,signedOut:scenario==='signedout',delay:scenario==='loading'?1200:40,fail:scenario==='error'?['myPlanUsage','getMySubscription','getMySavedPaymentMethods','listMyInvoices']:[],calls:[],authCalls:0,saveFailed:false,billingFailure:null,plan:{plan,usage:{flashcards:40,summaries:0,ai_questions:12,archive_questions:5,all_in_one_lectures:3,todo_tasks:0,calendar_items:0,all_in_one_questions:0,groups:0},grants:{flashcards:20},offer_name:'Extra study credits',offer_expires_at:'2030-12-01T00:00:00Z'},subscription:{id:'sub-row',user_id:user.id,paddle_subscription_id:'sub_fixture',paddle_customer_id:'ctm_fixture',status:'active',current_period_end:'2030-12-01T00:00:00Z',cancel_at_period_end:false},cards:[{id:'22222222-2222-4222-8222-222222222222',user_id:user.id,card_brand:'visa',card_last4:'4242',card_exp_month:12,card_exp_year:2030}],invoices:[{id:'txn_fixture2',date:'2030-11-01T00:00:00Z',status:'paid',totalCents:2300,currency:'USD',invoiceNumber:'2030-1001',description:'Uzywa monthly'},{id:'txn_fixture1',date:'2030-10-01T00:00:00Z',status:'refunded',totalCents:2300,currency:'USD',invoiceNumber:'2030-0901',description:'Uzywa monthly'}]};
+window.qaData={user,profile,signedOut:scenario==='signedout',delay:scenario==='loading'?1200:40,fail:scenario==='error'?['myPlanUsage','getMySubscription','getMySavedPaymentMethods','listMyInvoices']:[],calls:[],authCalls:0,saveFailed:false,billingFailure:null,plan:{plan,usage:{flashcards:40,summaries:0,ai_questions:12,archive_questions:5,all_in_one_lectures:3,todo_tasks:0,calendar_items:0,all_in_one_questions:0,groups:0},grants:{flashcards:20},offer_name:'Extra study credits',offer_expires_at:'2030-12-01T00:00:00Z'},subscription:{id:'sub-row',user_id:user.id,paddle_subscription_id:'sub_fixture',paddle_customer_id:'cus_fixture',status:'active',current_period_end:'2030-12-01T00:00:00Z',cancel_at_period_end:false},cards:[{id:'22222222-2222-4222-8222-222222222222',user_id:user.id,card_brand:'visa',card_last4:'4242',card_exp_month:12,card_exp_year:2030}],invoices:[{id:'pay_fixture2',date:'2030-11-01T00:00:00Z',status:'paid',totalCents:2300,currency:'USD',invoiceNumber:'2030-1001',description:'Uzywa monthly'},{id:'pay_fixture1',date:'2030-10-01T00:00:00Z',status:'refunded',totalCents:2300,currency:'USD',invoiceNumber:'2030-0901',description:'Uzywa monthly'}]};
 if(scenario==='free'){window.qaData.subscription=null;window.qaData.cards=[];window.qaData.invoices=[];plan.name='Free';plan.price_cents=0;window.qaData.plan.offer_name=null;}
 if(scenario==='oauth')user.app_metadata={provider:'google',providers:['google']};
 const client=new QueryClient({defaultOptions:{queries:{retry:false,refetchOnWindowFocus:false}}});
@@ -52,7 +52,7 @@ const bundle = await build({
         b.onResolve(
           {
             filter:
-              /(^@tanstack\/react-start$|[\\/]useAuth$|[\\/]useSiteSettings$|[\\/]SiteHeader$|[\\/]avatars$|[\\/]legacy-client$|[\\/]lib[\\/]paddle$|\.functions$)/,
+              /(^@tanstack\/react-start$|[\\/]useAuth$|[\\/]useSiteSettings$|[\\/]SiteHeader$|[\\/]avatars$|[\\/]legacy-client$|\.functions$)/,
           },
           (args) => ({ path: args.path, namespace: "fixture" }),
         );
@@ -62,11 +62,6 @@ const bundle = await build({
           if (path.endsWith("useAuth"))
             return {
               contents: `export function useAuth(){const q=window.qaData;return {user:q.signedOut?null:q.user,profile:q.signedOut?null:q.profile,loading:false,isRealAdmin:false,isGolden:false,isCommittee:false}};export const refreshAuthProfile=async()=>{};`,
-            };
-          if (path.endsWith("lib/paddle"))
-            return {
-              contents:
-                "export const initializePaddle=async()=>{};export const onPaddleEvent=()=>()=>{};",
             };
           if (path.endsWith("useSiteSettings"))
             return { contents: "export const useSiteSettings=()=>({offers_page_enabled:true});" };
@@ -103,7 +98,7 @@ const bundle = await build({
             contents: names
               .map(
                 (name) =>
-                  `export async function ${name}(input){const q=window.qaData;q.calls.push('${name}');await new Promise(r=>setTimeout(r,q.delay));if(q.fail.includes('${name}'))throw Error('Offline fixture failure');if('${name}'==='myPlanUsage')return structuredClone(q.plan);if('${name}'==='getMySubscription')return structuredClone(q.subscription);if('${name}'==='getMySavedPaymentMethods')return structuredClone(q.cards);if('${name}'==='createCustomerPortalSession')return {url:'/portal-fixture'};if('${name}'==='listMyInvoices')return structuredClone(q.invoices);if('${name}'==='getMyInvoiceUrl')return {url:'/invoice-fixture'};if('${name}'==='startCardUpdate')return {transactionId:'txn_fixture',environment:'sandbox'};if('${name}'==='resumeSubscription'){if(q.subscription)q.subscription.cancel_at_period_end=false;return {ok:true}}if('${name}'==='myFreeTalkBudget')return {enabled:true,unlimited:false,plan:'uzyra',limitSeconds:1800,availableSeconds:1500,remainingSeconds:1500,period:'2030-11-30',resetsAt:'2030-12-01T00:00:00Z',serverNow:'2030-11-30T12:00:00Z',activeSessionId:null,activeDeadline:null};if('${name}'==='myEmithRequests')return {unlimited:false,plan:'uzyra',used:120,limit:1000,left:880,period:'2030-11',resetsAt:'2030-12-01T00:00:00Z'};if('${name}'==='listEmithPacks')return [{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD'}];if(q.billingFailure)return {ok:false,code:q.billingFailure,renewalStopped:false,cardRemoved:false};if(q.subscription)q.subscription.cancel_at_period_end=true;if('${name}'==='removeSavedPaymentMethod'){q.lastRemoveInput=input.data;q.cards=q.cards.filter(c=>c.id!==input.data.cardId);return {ok:true,renewalStopped:!!q.subscription,cardRemoved:true}}return {ok:true,renewalStopped:true,cardRemoved:false}}`,
+                  `export async function ${name}(input){const q=window.qaData;q.calls.push('${name}');await new Promise(r=>setTimeout(r,q.delay));if(q.fail.includes('${name}'))throw Error('Offline fixture failure');if('${name}'==='myPlanUsage')return structuredClone(q.plan);if('${name}'==='getMySubscription')return structuredClone(q.subscription);if('${name}'==='getMySavedPaymentMethods')return structuredClone(q.cards);if('${name}'==='createCustomerPortalSession')return {url:'/portal-fixture'};if('${name}'==='listMyInvoices')return structuredClone(q.invoices);if('${name}'==='getMyInvoiceUrl')return {url:'/invoice-fixture'};if('${name}'==='startCardUpdate')return {url:'/card-fixture'};if('${name}'==='resumeSubscription'){if(q.subscription)q.subscription.cancel_at_period_end=false;return {ok:true}}if('${name}'==='myFreeTalkBudget')return {enabled:true,unlimited:false,plan:'uzyra',limitSeconds:1800,availableSeconds:1500,remainingSeconds:1500,period:'2030-11-30',resetsAt:'2030-12-01T00:00:00Z',serverNow:'2030-11-30T12:00:00Z',activeSessionId:null,activeDeadline:null};if('${name}'==='myEmithRequests')return {unlimited:false,plan:'uzyra',used:120,limit:1000,left:880,period:'2030-11',resetsAt:'2030-12-01T00:00:00Z'};if('${name}'==='listEmithPacks')return [{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD'}];if(q.billingFailure)return {ok:false,code:q.billingFailure,renewalStopped:false,cardRemoved:false};if(q.subscription)q.subscription.cancel_at_period_end=true;if('${name}'==='removeSavedPaymentMethod'){q.lastRemoveInput=input.data;q.cards=q.cards.filter(c=>c.id!==input.data.cardId);return {ok:true,renewalStopped:!!q.subscription,cardRemoved:true}}return {ok:true,renewalStopped:true,cardRemoved:false}}`,
               )
               .join("\n"),
           };
@@ -232,7 +227,8 @@ async function screenshot(page, name) {
 }
 try {
   for (const width of [390, 768, 1280])
-    for (const lang of ["en", "ar"]) {
+    // The site is always in English (no site-language switch since Dec 20 2026).
+    for (const lang of ["en"]) {
       const page = await browser.newPage({
         viewport: { width, height: 900 },
         reducedMotion: "reduce",
@@ -247,7 +243,7 @@ try {
       await page.locator("#settings-name").waitFor();
       for (const key of Object.keys(names)) {
         if (key !== "account") await section(page, key, lang);
-        if (key === "security" && lang === "ar") {
+        if (key === "security") {
           const input = page.locator("#settings-current-password");
           const control = page.locator(".settings-password").first().getByRole("button");
           await input.fill("fixture-visible-password");
@@ -398,13 +394,13 @@ try {
     viewport: { width: 390, height: 900 },
     reducedMotion: "reduce",
   });
-  await long.goto(origin + "/settings?section=plan&scenario=long&lang=ar");
+  await long.goto(origin + "/settings?section=plan&scenario=long&lang=en");
   await long.locator(".settings-plan-card").waitFor();
   assert.equal(
     await long.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
     false,
   );
-  await screenshot(long, "long-ar");
+  await screenshot(long, "long");
   await long.close();
   const signedOut = await browser.newPage();
   await signedOut.goto(origin + "/settings?section=billing&scenario=signedout");

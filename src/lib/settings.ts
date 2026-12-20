@@ -31,8 +31,8 @@ export const SETTINGS_INFO: Record<
     en: "Languages",
     ar: "اللغات",
     description: [
-      "The language you speak, which the whole site follows, and the one you are learning.",
-      "لغتك، واللي الموقع كله بيمشي عليها، واللغة اللي بتتعلمها.",
+      "The language you speak and the one you are learning.",
+      "لغتك واللغة اللي بتتعلمها.",
     ],
     keywords:
       "language languages learner explain translation english arabic german site لغة لغات لغتي لغتك شرح ترجمة انجليزي إنجليزي عربي ألماني الماني الموقع",
@@ -73,7 +73,7 @@ export const SETTINGS_INFO: Record<
       "إدارة وسائل الدفع والفواتير والتجديد التلقائي.",
     ],
     keywords:
-      "billing invoice payment card cancel receipt paddle دفع فاتورة فواتير بطاقة إلغاء ايقاف إيصال",
+      "billing invoice payment card cancel receipt dodo دفع فاتورة فواتير بطاقة إلغاء ايقاف إيصال",
   },
 };
 export function settingsSection(value: unknown): SettingsSection {

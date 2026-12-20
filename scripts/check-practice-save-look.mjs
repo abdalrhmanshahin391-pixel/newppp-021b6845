@@ -1,9 +1,10 @@
-// One language setting: Settings → Languages (the real LanguageSettings, with no site-language row)
-// and the flashcards save panel in the lesson's practice window (the real FloatingWindow,
-// StudyPracticeBody and PracticeSave), in English and Arabic, on a phone and a PC. The site's
-// language comes from LanguageProvider, as on the site; picking «لغتك» switches the whole site,
-// and the English pictures must show no Arabic outside the cards' own words. Offline: Lecture Lab is a fixture, nothing is saved anywhere
-// but this browser's storage. With PRINT_PREVIEW=1 small copies are printed into the job log.
+// English site, no Arabic left: Settings → Languages (the real LanguageSettings, with no
+// site-language row) and the flashcards save panel in the lesson's practice window (the real
+// FloatingWindow, StudyPracticeBody and PracticeSave), on a phone and a PC. The site is always in
+// English (LanguageProvider, as on the site): picking Arabic as «Your language» changes what Uzywa
+// explains in, never the site, and the save panel must show no Arabic outside the cards' own words.
+// Offline: Lecture Lab is a fixture, nothing is saved anywhere but this browser's storage. With
+// PRINT_PREVIEW=1 small copies are printed into the job log.
 import { build } from "esbuild";
 import { compile } from "@tailwindcss/node";
 import { readFile, readdir, mkdir } from "node:fs/promises";
@@ -51,7 +52,7 @@ function App(){
   </div>;
 }
 localStorage.setItem('uzyra-study-sound','off');
-createRoot(document.getElementById('app')).render(<LanguageProvider initialLang={lang}><App/></LanguageProvider>);
+createRoot(document.getElementById('app')).render(<LanguageProvider><App/></LanguageProvider>);
 `;
 
 const result = await build({
@@ -165,85 +166,65 @@ async function shot(page, name) {
   }
 }
 try {
-  // Settings → Languages: «لغتك» and the learning language only, and picking «لغتك» moves the site.
+  // Settings → Languages: «Your language» and the learning language only. Picking Arabic as «Your
+  // language» is saved, and the site stays English, left to right.
   for (const [device, width, height] of [
     ["phone", 390, 844],
     ["pc", 1280, 800],
   ]) {
-    for (const lang of ["en", "ar"]) {
-      const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
-      const errors = [];
-      page.on("pageerror", (error) => errors.push(error.message));
-      await page.goto(`${origin}/?page=settings&lang=${lang}`);
-      const mine = page.getByRole("radiogroup", { name: lang === "en" ? "Your language" : "لغتك" });
-      await mine.waitFor({ timeout: 15000 });
+    const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
+    const errors = [];
+    page.on("pageerror", (error) => errors.push(error.message));
+    await page.goto(`${origin}/?page=settings&lang=en`);
+    const mine = page.getByRole("radiogroup", { name: "Your language" });
+    await mine.waitFor({ timeout: 15000 });
+    await page.waitForTimeout(300);
+    for (const pick of ["ar", "en"]) {
+      await mine.locator(`[data-value=${pick}]`).click();
+      await page.waitForFunction(
+        (want) => JSON.parse(localStorage.getItem("rita_learner_language") || "null") === want,
+        pick,
+      );
       await page.waitForTimeout(300);
-      // Each language's own picture shows that language ticked, as a learner who chose it sees it.
-      await mine.locator(`[data-value=${lang}]`).click();
-      await page.waitForTimeout(300);
-      await shot(page, `${device}-${lang}-settings-languages`);
+      if (pick === "ar") await shot(page, `${device}-settings-languages`);
+      assert.equal(await page.evaluate(() => document.documentElement.lang), "en");
+      assert.equal(await page.evaluate(() => document.documentElement.dir), "ltr");
+      await page.getByRole("heading", { name: "Languages" }).waitFor();
       const body = await page.locator("main").innerText();
-      assert.doesNotMatch(body, /Site language|لغة الموقع/, `${device} ${lang}: site-language row`);
-      assert.equal(await page.evaluate(() => document.documentElement.lang), lang);
-      // Picking the other language switches the whole site, with its direction, at once.
-      const other = lang === "en" ? "ar" : "en";
-      await mine.locator(`[data-value=${other}]`).click();
-      await page.waitForFunction((want) => document.documentElement.lang === want, other);
-      assert.equal(
-        await page.evaluate(() => document.documentElement.dir),
-        other === "ar" ? "rtl" : "ltr",
-      );
-      await page.getByRole("heading", { name: other === "ar" ? "اللغات" : "Languages" }).waitFor();
-      assert.equal(
-        await page.evaluate(() => JSON.parse(localStorage.getItem("rita_learner_language"))),
-        other,
-      );
-      assert.deepEqual(errors, []);
-      await page.close();
+      assert.doesNotMatch(body, /Site language|لغة الموقع/, `${device}: site-language row`);
     }
+    assert.deepEqual(errors, []);
+    await page.close();
   }
 
   for (const [device, width, height] of [
     ["phone", 390, 844],
     ["pc", 1280, 800],
   ]) {
-    for (const lang of ["en", "ar"]) {
-      const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
-      const errors = [];
-      page.on("pageerror", (error) => errors.push(error.message));
-      await page.goto(`${origin}/?lang=${lang}`);
-      const opener = page.getByRole("button", {
-        name: lang === "en" ? "Save the cards to Flashcards" : "احفظ البطاقات في الفلاش كاردز",
-      });
-      await opener.waitFor({ timeout: 15000 });
-      await opener.click();
-      await page.locator(".st-save-panel").waitFor();
-      await page.locator(".st-save-panel").scrollIntoViewIfNeeded();
-      await page.waitForTimeout(500);
-      await shot(page, `${device}-${lang}-save-dialog`);
-      assert.equal(
-        await page.evaluate(() => document.documentElement.dir),
-        lang === "ar" ? "rtl" : "ltr",
-      );
-      // The save panel and the window note follow the site; only the cards keep their words.
-      const panelText = await page.locator(".st-save-panel").innerText();
-      if (lang === "en") {
-        const words = panelText.replace(/morning|coffee|work|lunch|evening/g, "");
-        assert.doesNotMatch(
-          words.replace(/der Morgen|der Kaffee|die Arbeit|das Mittagessen|der Abend/g, ""),
-          ARABIC,
-          `${device}: Arabic left in the English save panel: ${panelText}`,
-        );
-        assert.match(panelText, /Save 5 cards/);
-        assert.match(panelText, /Cancel/);
-        const note = await page.locator(".st-practice-window-note").innerText();
-        assert.doesNotMatch(note, ARABIC, `${device}: Arabic note in English: ${note}`);
-      } else {
-        assert.match(panelText, /احفظ 5 بطاقات/);
-      }
-      assert.deepEqual(errors, []);
-      await page.close();
-    }
+    const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
+    const errors = [];
+    page.on("pageerror", (error) => errors.push(error.message));
+    await page.goto(`${origin}/?lang=en`);
+    const opener = page.getByRole("button", { name: "Save the cards to Flashcards" });
+    await opener.waitFor({ timeout: 15000 });
+    await opener.click();
+    await page.locator(".st-save-panel").waitFor();
+    await page.locator(".st-save-panel").scrollIntoViewIfNeeded();
+    await page.waitForTimeout(500);
+    await shot(page, `${device}-save-dialog`);
+    assert.equal(await page.evaluate(() => document.documentElement.dir), "ltr");
+    // Only the cards keep their own words; everything else in the panel and the note is English.
+    const panelText = await page.locator(".st-save-panel").innerText();
+    const words = panelText
+      .replace(/morning|coffee|work|lunch|evening/g, "")
+      .replace(/der Morgen|der Kaffee|die Arbeit|das Mittagessen|der Abend/g, "");
+    assert.doesNotMatch(words, ARABIC, `${device}: Arabic left in the save panel: ${panelText}`);
+    assert.match(panelText, /Save 5 cards/);
+    assert.match(panelText, /Cancel/);
+    const note = await page.locator(".st-practice-window-note").innerText();
+    assert.doesNotMatch(note, ARABIC, `${device}: Arabic in the window note: ${note}`);
+    assert.deepEqual(errors, []);
+    await page.close();
   }
 } finally {
   await browser.close();

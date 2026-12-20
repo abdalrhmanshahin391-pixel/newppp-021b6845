@@ -22,6 +22,7 @@ import { LanguageProvider } from "@/components/LanguageProvider";
 import { LearningLanguageScope } from "@/components/language/LearningLanguageScope";
 import { SiteFooter } from "@/components/SiteFooter";
 import { LanguageSplashGate } from "@/components/language/LanguageSplashGate";
+import { AutoLearningLanguage } from "@/components/language/AutoLearningLanguage";
 import { useAuth } from "@/hooks/useAuth";
 import { setAuthNavigator } from "@/lib/auth-dialog";
 import { DeferredOverlays } from "@/components/DeferredOverlays";
@@ -151,7 +152,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "dns-prefetch", href: "https://cdn.paddle.com" },
       // The site's Arabic face (regular), so Arabic text does not first show in the system font.
       // Only for a page shown in Arabic: elsewhere it is 72 KB fetched early that nothing uses.
       ...(loaderData?.language === "ar"
@@ -394,7 +394,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <ThemeProvider>
-        <LanguageProvider initialLang={boot?.language}>
+        <LanguageProvider>
           <PresenceTracker />
           <LearningLanguageScope />
           <DeviceTracker />
@@ -415,6 +415,7 @@ function RootComponent() {
           <LearnerViewBar />
           <ServiceUpgradeDialog />
           <LanguageSplashGate />
+          <AutoLearningLanguage />
         </LanguageProvider>
       </ThemeProvider>
     </QueryClientProvider>

@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { Check } from "lucide-react";
-import { useLang } from "@/components/LanguageProvider";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { useLearningLanguage } from "@/hooks/useLearningLanguage";
@@ -21,10 +20,10 @@ const OPTIONS: Record<LearnerLanguage, { native: string; en: string; ar: string;
   };
 
 /**
- * «لغتك»: the language the learner speaks, so the whole site, explanations, translations and
- * Uzywa's help come in it. A radio list of two, in the style of the learning-language picker.
- * Choosing a language also switches the site to it (there is no separate site-language setting),
- * and choosing English moves an English learner to German (English speakers learn German here).
+ * «لغتك»: the language the learner speaks, so explanations, translations and Uzywa's help come in
+ * it. A radio list of two, in the style of the learning-language picker. Choosing English moves
+ * an English learner to German (English speakers learn German here). The site itself stays in
+ * English whatever is picked here.
  */
 export function LearnerLanguagePicker({
   onChosen,
@@ -35,14 +34,11 @@ export function LearnerLanguagePicker({
   firstTime?: boolean;
 }) {
   const ui = useUiLanguage();
-  const { setLang } = useLang();
   const { value, chosen, setValue } = useLearnerLanguage();
   const learning = useLearningLanguage();
   const [announce, setAnnounce] = useState("");
 
   async function choose(next: LearnerLanguage) {
-    // The site always follows «لغتك»: even re-picking the ticked language brings the site to it.
-    setLang(next);
     if (next === value && (chosen || !firstTime)) {
       onChosen?.(next);
       return;
@@ -56,12 +52,12 @@ export function LearnerLanguagePicker({
       next === "en"
         ? moved && moveName
           ? text(
-              next,
+              ui,
               `Uzywa will explain in English. You're now learning ${moveName.name_en}.`,
               `يوزيوا رح تشرحلك بالإنجليزي، وصرت تتعلّم ${moveName.name_ar}.`,
             )
-          : text(next, "Uzywa will explain in English.", "يوزيوا رح تشرحلك بالإنجليزي.")
-        : text(next, "Uzywa will explain in Arabic.", "يوزيوا رح تشرحلك بالعربي."),
+          : text(ui, "Uzywa will explain in English.", "يوزيوا رح تشرحلك بالإنجليزي.")
+        : text(ui, "Uzywa will explain in Arabic.", "يوزيوا رح تشرحلك بالعربي."),
     );
     onChosen?.(next);
   }
@@ -103,8 +99,8 @@ export function LearnerLanguagePicker({
                 </span>
                 <span className="mt-0.5 block truncate text-[14px] text-[var(--pp-muted)]">
                   {option === "ar"
-                    ? text(ui, "The site and explanations in Arabic", "الموقع والشرح بالعربي")
-                    : text(ui, "The site and explanations in English", "الموقع والشرح بالإنجليزي")}
+                    ? text(ui, "Explanations in Arabic", "الشرح بالعربي")
+                    : text(ui, "Explanations in English", "الشرح بالإنجليزي")}
                 </span>
               </span>
               <span className="grid size-6 place-items-center" aria-hidden="true">

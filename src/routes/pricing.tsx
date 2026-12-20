@@ -1,7 +1,16 @@
 import { BooksReaderCard } from "@/components/pricing/BooksReaderCard";
+import { CallTimeTopUpCard } from "@/components/pricing/CallTimeTopUpCard";
 import { EmithTopUpCard } from "@/components/pricing/EmithTopUpCard";
+import { EmithRequestCost } from "@/components/pricing/EmithRequestCost";
 import { StudyTermPlans } from "@/components/pricing/StudyTermPlans";
 import { listEmithPacks } from "@/lib/emith-packs.functions";
+import { listCallTimePacks, myCallTimeTopUp } from "@/lib/call-time-packs.functions";
+import {
+  mainCallTimePack,
+  planHasCallTime,
+  timeTopUpHref,
+  type CallTimePack,
+} from "@/lib/call-time-packs";
 import { isPaidPlan, mainPack, packPrice, topUpHref, type EmithPack } from "@/lib/emith-packs";
 import { REFUND_DAYS } from "@/lib/legal-content";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
@@ -33,12 +42,14 @@ import { siteUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/pricing")({
   loader: async () => {
-    // The Emith top-up is read beside the plans; none on sale (or none readable) hides its card.
-    const [plans, packs] = await Promise.all([
+    // The Emith top-up and extra call time are read beside the plans; none on sale (or none
+    // readable) hides their cards.
+    const [plans, packs, timePacks] = await Promise.all([
       (listPlans() as Promise<FullPlan[]>).catch(() => undefined),
       listEmithPacks().catch(() => [] as EmithPack[]),
+      listCallTimePacks().catch(() => [] as CallTimePack[]),
     ]);
-    return { plans, packs };
+    return { plans, packs, timePacks };
   },
   head: () => ({
     meta: [
@@ -75,9 +86,6 @@ type FullPlan = PlanRow & {
   feature_all_in_one?: boolean;
   billing_kind?: "monthly" | "lifetime";
   once_cents?: number;
-  paddle_price_monthly?: string | null;
-  paddle_price_yearly?: string | null;
-  paddle_price_once?: string | null;
   ribbon_label?: string | null;
   ribbon_color?: string | null;
   compare_cents?: number | null;
@@ -135,11 +143,22 @@ const INCLUDED = [
   "Path exercises",
 ];
 
+/** The free account opens no service (subscribers only), so its card says that plainly. */
+const FREE_INCLUDED = [
+  "Look around every service and lesson",
+  "Lessons, calls, books and Emith open with a paid plan",
+];
+
 /** The comparison table: every value comes from the plan in the admin. */
 const COMPARE: {
   title: string;
-  /** `topUp`: shown only while an Emith top-up is on sale. */
-  rows: { label: string; value: (p: FullPlan) => string | true; topUp?: boolean }[];
+  /** `topUp`: shown only while an Emith top-up is on sale; `time`: while extra call time is. */
+  rows: {
+    label: string;
+    value: (p: FullPlan) => string | true;
+    topUp?: boolean;
+    time?: boolean;
+  }[];
 }[] = [
   {
     title: "Calls with Uzywa",
@@ -152,6 +171,11 @@ const COMPARE: {
       { label: "Free conversation", value: (p) => (talks(p) ? true : "—") },
       { label: "Path lessons by voice", value: (p) => (talks(p) ? true : "—") },
       { label: "Book study with Uzywa by voice", value: (p) => (talks(p) ? true : "—") },
+      {
+        label: "Add extra hours when you run out",
+        value: (p) => (planHasCallTime(p) ? true : "—"),
+        time: true,
+      },
     ],
   },
   {
@@ -226,6 +250,8 @@ const COUNTING: { icon: LucideIcon; title: string; text: string; examples: strin
 const QUESTIONS: {
   q: string;
   a: string | ((pack: EmithPack) => string);
+  /** An answer about extra call time, shown only while it is on sale. */
+  time?: (pack: CallTimePack) => string;
   packs?: boolean;
   topUp?: boolean;
   /** Shown only while a plan without voice is on sale. */
@@ -238,6 +264,12 @@ const QUESTIONS: {
   {
     q: "How does the daily call time work?",
     a: "Each plan has its own minutes a day. Free conversation, path lessons and book study all use the same time, counted from when a call starts until it ends. It comes back whole every day at midnight (Amman time); minutes you don't use are not carried over.",
+  },
+  {
+    q: "What if my call minutes run out?",
+    a: "",
+    time: (pack) =>
+      `They come back at midnight (Amman time). Or add extra call time: on a plan with calls you can buy hours at any time, ${packPrice(pack)} for every ${pack.seconds === 3600 ? "hour" : `${Math.round(pack.seconds / 60)} minutes`}, as many as you need, and buy again whenever you like. Extra time is used after your plan's daily minutes, never expires, and works while you're on a plan with calls. Books Reader and Uzywa Lite have no calls, so they can't add time.`,
   },
   {
     q: "What is an Emith request?",
@@ -435,6 +467,24 @@ function PricingPage() {
   });
   const topUp = mainPack(packs);
 
+  // Extra call time on sale, and whether this learner may buy it (a paid plan with calls: not
+  // Books Reader or Uzywa Lite). The server decides; null while that is not known.
+  const fetchTimePacks = useServerFn(listCallTimePacks);
+  const { data: timePacks } = useQuery({
+    queryKey: ["call-time-packs"],
+    initialData: loaderData?.timePacks,
+    staleTime: 60_000,
+    queryFn: () => fetchTimePacks(),
+  });
+  const timePack = mainCallTimePack(timePacks);
+  const fetchTimeAccess = useServerFn(myCallTimeTopUp);
+  const { data: timeAccess } = useQuery({
+    queryKey: ["call-time-top-up", user?.id ?? "anon"],
+    enabled: Boolean(user && timePack),
+    queryFn: () => fetchTimeAccess(),
+  });
+  const canBuyTime = user ? (timeAccess ? timeAccess.canBuy : null) : null;
+
   const plans = demo ? DEMO_PLANS : (realPlans ?? []);
   const showPlansError = !demo && plansError && !realPlans;
   const isLoading = !demo && loadingPlans;
@@ -504,6 +554,22 @@ function PricingPage() {
     });
   };
 
+  const buyTime = (steps: number) => {
+    if (demo || !timePack) return;
+    if (!user) {
+      navigate({ to: "/register", search: { next: timeTopUpHref(timePack, steps) } as any });
+      return;
+    }
+    if (canBuyTime === false) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    navigate({
+      to: "/checkout",
+      search: (steps > 1 ? { time: timePack.slug, qty: steps } : { time: timePack.slug }) as any,
+    });
+  };
+
   const buy = (p: FullPlan) => {
     if (demo) return; // sample plans are not for sale
     // The plans without voice are sold for their own period only (no yearly or pay-once price).
@@ -534,7 +600,7 @@ function PricingPage() {
   // The table's rows; the top-up row only while a top-up is on sale.
   const compare = COMPARE.map((group) => ({
     ...group,
-    rows: group.rows.filter((row) => !row.topUp || topUp),
+    rows: group.rows.filter((row) => (!row.topUp || topUp) && (!row.time || timePack)),
   }));
   const tableColumns = {
     gridTemplateColumns: `minmax(0, 1.3fr) repeat(${Math.max(compared.length, 1)}, minmax(0, 1fr))`,
@@ -619,6 +685,8 @@ function PricingPage() {
             ? "Lessons, books and Emith in writing, for less. No calls, no voice and no whiteboard."
             : "Calls with Uzywa every day, the whiteboard, and every study tool."}
         </p>
+
+        <EmithRequestCost voice={!withoutVoice} />
 
         {lifetime && (
           <p className="mt-4 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
@@ -747,7 +815,7 @@ function PricingPage() {
                   </dl>
 
                   <ul className="mb-8 mt-6 grid gap-2.5">
-                    {INCLUDED.map((text) => (
+                    {(priceCents === 0 ? FREE_INCLUDED : INCLUDED).map((text) => (
                       <li
                         key={text}
                         className="flex items-start gap-3 text-[14px] leading-[1.5] text-white/85"
@@ -818,16 +886,11 @@ function PricingPage() {
         )}
 
         {!isLoading && topUp && !lifetime && live.length > 0 && (
-          <EmithTopUpCard
-            pack={topUp}
-            cta={subscriber === false ? "Choose a plan first" : "Top up"}
-            note={
-              subscriber === false
-                ? "You're on the free plan: top-ups open with any paid plan."
-                : undefined
-            }
-            onBuy={buyTopUp}
-          />
+          <EmithTopUpCard pack={topUp} blocked={subscriber === false} onBuy={buyTopUp} />
+        )}
+
+        {!isLoading && timePack && !lifetime && !withoutVoice && live.length > 0 && (
+          <CallTimeTopUpCard pack={timePack} blocked={canBuyTime === false} onBuy={buyTime} />
         )}
 
         {!isLoading && !withoutVoice && live.length > 0 && (
@@ -969,6 +1032,7 @@ function PricingPage() {
               (item) =>
                 (!item.packs || hasPacks) &&
                 (!item.topUp || topUp) &&
+                (!item.time || timePack) &&
                 (!item.terms || terms.length > 0),
             ).map((item) => (
               <details key={item.q} className="group border-t border-white/[0.08]">
@@ -982,7 +1046,15 @@ function PricingPage() {
                   />
                 </summary>
                 <p className="max-w-[60ch] pb-5 text-[14px] leading-[1.625] text-white/55">
-                  {typeof item.a === "function" ? (topUp ? item.a(topUp) : "") : item.a}
+                  {item.time
+                    ? timePack
+                      ? item.time(timePack)
+                      : ""
+                    : typeof item.a === "function"
+                      ? topUp
+                        ? item.a(topUp)
+                        : ""
+                      : item.a}
                 </p>
               </details>
             ))}
