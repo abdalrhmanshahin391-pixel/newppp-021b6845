@@ -210,7 +210,7 @@ function LockedServicePage() {
           <Note
             lang={lang}
             headingId="service-lock-page-title"
-              primary={
+            primary={
               <Link to="/pricing" className="uz-lock-go">
                 <PlansLabel lang={lang} />
               </Link>
