@@ -1,5 +1,4 @@
 import { useRef, useState, type FormEvent } from "react";
-import { Link } from "@tanstack/react-router";
 import { Eye, EyeOff, Loader2 } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/legacy-client";
@@ -72,6 +71,75 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
   const [invalid, setInvalid] = useState<string | null>(null);
   const guard = useRef(false);
   const [message, setMessage] = useState<{ kind: "error" | "success"; text: string } | null>(null);
+  const [reset, setReset] = useState<{ kind: "error" | "success"; text: string } | null>(null);
+  const [sendingReset, setSendingReset] = useState(false);
+  // Signed in already: send the reset link to this account's own address right here. The
+  // stand-alone reset page is for signed-out visitors and sends signed-in ones back to the app.
+  async function sendResetLink() {
+    const email = user?.email?.trim().toLowerCase();
+    if (sendingReset) return;
+    setReset(null);
+    if (!email) {
+      setReset({
+        kind: "error",
+        text: t(
+          lang,
+          "Your account has no email address to send a reset link to.",
+          "حسابك ما فيه بريد إلكتروني نبعتله رابط إعادة التعيين.",
+        ),
+      });
+      return;
+    }
+    setSendingReset(true);
+    try {
+      const { error } = await supabase.auth.resetPasswordForEmail(email, {
+        redirectTo: `${window.location.origin}/reset-password`,
+      });
+      if (error) throw error;
+      setReset({
+        kind: "success",
+        text: t(
+          lang,
+          `We sent a reset link to ${email}. Open it to choose a new password.`,
+          `بعتنا رابط إعادة تعيين كلمة المرور على ${email}. افتحه واختار كلمة مرور جديدة.`,
+        ),
+      });
+    } catch (error) {
+      const detail = (error as { message?: string } | null)?.message?.toLowerCase() ?? "";
+      setReset({
+        kind: "error",
+        text: /rate|seconds|too many/.test(detail)
+          ? t(
+              lang,
+              "A reset link was sent a moment ago. Please wait a minute before asking for another.",
+              "انبعت رابط قبل شوي. استنى دقيقة قبل ما تطلب رابط ثاني.",
+            )
+          : t(
+              lang,
+              "We couldn’t send the reset link. Please try again.",
+              "ما قدرنا نبعت رابط إعادة التعيين. جرّب مرة ثانية.",
+            ),
+      });
+    } finally {
+      setSendingReset(false);
+    }
+  }
+  const resetButton = (className: string, label: string) => (
+    <button
+      type="button"
+      className={className}
+      disabled={sendingReset}
+      aria-busy={sendingReset || undefined}
+      onClick={() => void sendResetLink()}
+    >
+      {sendingReset ? t(lang, "Sending…", "جاري الإرسال…") : label}
+    </button>
+  );
+  const resetNotice = reset && (
+    <SettingsNotice id="settings-reset-message" kind={reset.kind}>
+      {reset.text}
+    </SettingsNotice>
+  );
   const hasPassword =
     user?.app_metadata?.provider === "email" || user?.app_metadata?.providers?.includes("email");
   async function submit(event: FormEvent) {
@@ -165,13 +233,15 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
         <p>
           {t(
             lang,
-            "You can use the password recovery page to set up or recover email sign-in.",
-            "يمكنك استخدام صفحة استعادة كلمة المرور لإعداد أو استعادة الدخول بالبريد.",
+            "We can email you a link to set a password for email sign-in.",
+            "منبعتلك رابط على بريدك لتحط كلمة مرور للدخول بالبريد.",
           )}
         </p>
-        <Link to="/forgot-password" className="settings-button settings-button-secondary">
-          {t(lang, "Password recovery", "استعادة كلمة المرور")}
-        </Link>
+        {resetButton(
+          "settings-button settings-button-secondary",
+          t(lang, "Email me a password link", "ابعتلي رابط كلمة المرور"),
+        )}
+        {resetNotice}
       </SettingsRow>
     );
   return (
@@ -238,10 +308,9 @@ export function SecuritySettings({ lang }: { lang: SettingsLang }) {
           {message.text}
         </SettingsNotice>
       )}
+      {resetNotice}
       <div className="settings-actions">
-        <Link to="/forgot-password" className="settings-text-link">
-          {t(lang, "Forgot your password?", "نسيت كلمة المرور؟")}
-        </Link>
+        {resetButton("settings-text-link", t(lang, "Forgot your password?", "نسيت كلمة المرور؟"))}
         <button type="submit" className="settings-button settings-button-primary" disabled={busy}>
           {busy && <Loader2 size={16} className="settings-spinner" aria-hidden="true" />}
           {busy
