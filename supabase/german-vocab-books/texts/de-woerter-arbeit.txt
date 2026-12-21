@@ -1,0 +1,485 @@
+# Berufe | المهن
+> أسماء المهن وكيف تقول ماذا تعمل.
+W der Beruf, die Berufe | المهنة | Was sind Sie von Beruf? | ما مهنتك؟
+W der Arzt / die Ärztin | الطبيب / الطبيبة | Meine Schwester ist Ärztin in einer Klinik. | أختي طبيبة في عيادة.
+W der Krankenpfleger / die Krankenpflegerin | الممرّض / الممرّضة | Krankenpfleger werden überall gesucht. | الممرّضون مطلوبون في كل مكان.
+W der Ingenieur / die Ingenieurin | المهندس / المهندسة | Er arbeitet als Ingenieur bei einer Autofirma. | يعمل مهندساً في شركة سيارات.
+W der Lehrer / die Lehrerin | المعلّم / المعلّمة | Die Lehrerin erklärt sehr geduldig. | المعلّمة تشرح بصبر كبير.
+W der Verkäufer / die Verkäuferin | البائع / البائعة | Der Verkäufer berät die Kunden. | البائع يقدّم النصيحة للزبائن.
+W der Koch / die Köchin | الطبّاخ / الطبّاخة | Der Koch bereitet das Essen vor. | الطبّاخ يحضّر الطعام.
+W der Elektriker / die Elektrikerin | الكهربائي | Der Elektriker repariert die Leitung. | الكهربائي يصلح الخط الكهربائي.
+W der Fahrer / die Fahrerin | السائق / السائقة | Sie arbeitet als Busfahrerin. | تعمل سائقة حافلة.
+W der Programmierer / die Programmiererin | المبرمج / المبرمجة | Programmierer arbeiten oft im Homeoffice. | المبرمجون يعملون كثيراً من البيت.
+W der Handwerker / die Handwerkerin | الحِرَفي (الصنايعي) | Gute Handwerker sind schwer zu finden. | من الصعب أن تجد حرفيين جيدين.
+W selbstständig | يعمل لحسابه الخاص | Mein Vater ist selbstständig. Er hat eine eigene Firma. | أبي يعمل لحسابه الخاص. عنده شركة خاصة.
+W arbeiten als | يعمل بوظيفة | Ich arbeite als Kellner in einem Hotel. | أعمل نادلاً في فندق.
+P Was machen Sie beruflich? | ماذا تعمل؟
+P Ich bin Student und arbeite nebenbei. | أنا طالب وأعمل بجانب الدراسة.
+P Ich bin gerade auf Jobsuche. | أنا أبحث عن عمل حالياً.
+P In meinem Heimatland war ich Apotheker. | في بلدي كنت صيدلانياً.
+D Frau Berg: Und was machen Sie beruflich, Herr Haddad? | السيدة بيرغ: وماذا تعمل يا سيد حداد؟
+D Herr Haddad: Ich bin Elektriker. Im Moment suche ich eine Stelle. | السيد حداد: أنا كهربائي. حالياً أبحث عن وظيفة.
+D Frau Berg: Elektriker werden doch überall gesucht! | السيدة بيرغ: الكهربائيون مطلوبون في كل مكان!
+D Herr Haddad: Ja, aber meine Ausbildung muss noch anerkannt werden. | السيد حداد: نعم، لكن شهادتي يجب أن يتم الاعتراف بها أولاً.
+T أغلب أسماء المهن لها صيغة للمؤنث تنتهي بـ -in: der Lehrer و die Lehrerin. وفي الإعلانات ترى أحياناً (m/w/d) أي ذكر أو أنثى أو غير ذلك، يعني أن الوظيفة للجميع.
+
+# Die Arbeitssuche | البحث عن عمل
+> كيف تجد وظيفة وتفهم إعلانات العمل.
+W die Stelle, die Stellen | الوظيفة (الشاغرة) | Die Firma hat eine freie Stelle. | الشركة عندها وظيفة شاغرة.
+W die Stellenanzeige, die Stellenanzeigen | إعلان الوظيفة | Ich lese jeden Tag Stellenanzeigen. | أقرأ إعلانات الوظائف كل يوم.
+W suchen | يبحث | Wir suchen ab sofort einen Lagerhelfer. | نبحث فوراً عن عامل مساعد في المخزن.
+W die Vollzeit | دوام كامل | Die Stelle ist in Vollzeit, 40 Stunden pro Woche. | الوظيفة بدوام كامل، 40 ساعة في الأسبوع.
+W die Teilzeit | دوام جزئي | Ich möchte lieber in Teilzeit arbeiten. | أفضّل أن أعمل بدوام جزئي.
+W der Minijob, die Minijobs | عمل صغير براتب قليل | Viele Studenten haben einen Minijob. | كثير من الطلاب عندهم عمل صغير.
+W befristet | محدّد المدة | Der Vertrag ist auf ein Jahr befristet. | العقد محدد بسنة واحدة.
+W unbefristet | غير محدّد المدة (دائم) | Ich suche eine unbefristete Stelle. | أبحث عن وظيفة دائمة.
+W die Erfahrung, die Erfahrungen | الخبرة | Haben Sie Erfahrung in der Pflege? | هل عندك خبرة في التمريض؟
+W die Kenntnisse (Plural) | المعارف / الإلمام | Gute Deutschkenntnisse sind erforderlich. | معرفة جيدة بالألمانية مطلوبة.
+W die Agentur für Arbeit | وكالة العمل (مكتب العمل) | Die Agentur für Arbeit hilft bei der Jobsuche. | وكالة العمل تساعد في البحث عن عمل.
+W das Praktikum, die Praktika | التدريب العملي | Ich mache ein Praktikum bei einer Bank. | أقوم بتدريب عملي في بنك.
+W die Voraussetzung, die Voraussetzungen | الشرط / المتطلّب | Ein Führerschein ist Voraussetzung. | رخصة القيادة شرط.
+P Ist die Stelle noch frei? | هل الوظيفة ما زالت شاغرة؟
+P Ich interessiere mich für die Stelle als Verkäufer. | أنا مهتم بوظيفة البائع.
+P Ab wann wird jemand gesucht? | من متى تحتاجون شخصاً؟
+P Wie viele Stunden pro Woche sind es? | كم ساعة في الأسبوع؟
+D Berater: Welche Arbeit suchen Sie denn? | المستشار: أي عمل تبحث عنه؟
+D Rami: Etwas in der Logistik, am liebsten in Vollzeit. | رامي: شيء في مجال اللوجستيات، ويُفضّل بدوام كامل.
+D Berater: Haben Sie einen Staplerschein? | المستشار: هل عندك رخصة قيادة الرافعة؟
+D Rami: Noch nicht. Kann ich den hier machen? | رامي: ليس بعد. هل يمكنني أن آخذها هنا؟
+T اقرأ في الإعلان قسمين: Ihre Aufgaben أي المهام المطلوبة منك، وIhr Profil أي ما يجب أن يكون عندك من شهادات وخبرة. وقسم Wir bieten يقول ما تقدّمه الشركة لك.
+
+# Die Bewerbung | طلب التوظيف
+> الأوراق التي ترسلها عندما تتقدم إلى وظيفة.
+W die Bewerbung, die Bewerbungen | طلب التوظيف | Ich habe schon zehn Bewerbungen geschrieben. | كتبت عشرة طلبات توظيف حتى الآن.
+W sich bewerben um | يتقدّم إلى (وظيفة) | Ich bewerbe mich um die Stelle als Pflegehelfer. | أتقدّم إلى وظيفة مساعد تمريض.
+W der Lebenslauf, die Lebensläufe | السيرة الذاتية | Der Lebenslauf sollte nicht länger als zwei Seiten sein. | يجب ألا تكون السيرة الذاتية أطول من صفحتين.
+W das Anschreiben, die Anschreiben | رسالة التقديم | Im Anschreiben erklären Sie, warum Sie passen. | في رسالة التقديم تشرح لماذا أنت مناسب.
+W das Zeugnis, die Zeugnisse | الشهادة (المدرسية أو شهادة العمل) | Bitte schicken Sie auch Ihre Zeugnisse. | أرسل شهاداتك أيضاً من فضلك.
+W der Abschluss, die Abschlüsse | المؤهّل (الشهادة النهائية) | Ich habe einen Abschluss in Informatik. | عندي شهادة في علم الحاسوب.
+W die Ausbildung, die Ausbildungen | التدريب المهني | Er macht eine Ausbildung zum Mechatroniker. | يقوم بتدريب مهني ليصبح فني ميكاترونيك.
+W die Anerkennung | الاعتراف (بالشهادة) | Die Anerkennung meines Diploms dauert drei Monate. | الاعتراف بشهادتي يستغرق ثلاثة أشهر.
+W die Stärke, die Stärken | نقطة القوة | Meine Stärke ist Teamarbeit. | نقطة قوتي هي العمل في فريق.
+W zuverlässig | موثوق / يُعتمد عليه | Ich bin zuverlässig und pünktlich. | أنا موثوق وملتزم بالمواعيد.
+W die Absage, die Absagen | الرفض | Leider habe ich eine Absage bekommen. | للأسف وصلني رفض.
+W die Zusage, die Zusagen | القبول | Endlich eine Zusage! | أخيراً جاء القبول!
+P Hiermit bewerbe ich mich um die Stelle als ... | بهذا أتقدّم إلى وظيفة ...
+P Ich freue mich auf ein persönliches Gespräch. | أتطلّع إلى مقابلة شخصية.
+P Anbei finden Sie meinen Lebenslauf. | تجد مرفقاً سيرتي الذاتية.
+P Mit freundlichen Grüßen | مع أطيب التحيات (في نهاية الرسالة)
+D Lisa: Kannst du meinen Lebenslauf lesen? | ليزا: هل يمكنك أن تقرأ سيرتي الذاتية؟
+D Faris: Klar. Hmm, hier fehlt ein Foto, und die Daten sind nicht sortiert. | فارس: طبعاً. هممم، هنا تنقص صورة، والتواريخ غير مرتّبة.
+D Lisa: Wie sortiert man sie? | ليزا: كيف أرتّبها؟
+D Faris: Die neueste Stelle steht oben. | فارس: الوظيفة الأحدث تكون في الأعلى.
+T السيرة الذاتية الألمانية تكون عادةً في جدول واضح، مرتبة من الأحدث إلى الأقدم، مع التاريخ والتوقيع في الأسفل. والصورة ليست إلزامية، لكن كثيرين يضعونها.
+
+# Das Vorstellungsgespräch | مقابلة العمل
+> أسئلة وأجوبة مهمة في المقابلة.
+W das Vorstellungsgespräch, die Vorstellungsgespräche | مقابلة العمل | Morgen habe ich ein Vorstellungsgespräch. | غداً عندي مقابلة عمل.
+W einladen (lädt ein) | يدعو | Wir möchten Sie zu einem Gespräch einladen. | نود أن ندعوك إلى مقابلة.
+W der Personalchef / die Personalchefin | مدير شؤون الموظفين | Die Personalchefin stellt viele Fragen. | مديرة شؤون الموظفين تسأل أسئلة كثيرة.
+W die Firma, die Firmen | الشركة | Was wissen Sie über unsere Firma? | ماذا تعرف عن شركتنا؟
+W die Aufgabe, die Aufgaben | المهمة | Welche Aufgaben hätte ich? | ما هي المهام التي ستكون لي؟
+W die Schwäche, die Schwächen | نقطة الضعف | Meine Schwäche: Ich bin manchmal zu ungeduldig. | نقطة ضعفي: أحياناً أكون قليل الصبر.
+W überzeugen | يقنع | Sie hat im Gespräch alle überzeugt. | أقنعت الجميع في المقابلة.
+W die Gehaltsvorstellung, die Gehaltsvorstellungen | الراتب المتوقَّع | Was ist Ihre Gehaltsvorstellung? | ما الراتب الذي تتوقعه؟
+W die Probezeit | فترة التجربة | Die Probezeit dauert sechs Monate. | فترة التجربة تستمر ستة أشهر.
+W anfangen (fängt an) | يبدأ | Wann können Sie anfangen? | متى يمكنك أن تبدأ؟
+W belastbar | يتحمّل الضغط | Wir suchen jemanden, der belastbar ist. | نبحث عن شخص يتحمّل الضغط.
+W die Rückmeldung | الرد (الإفادة) | Sie bekommen nächste Woche eine Rückmeldung. | ستصلك إفادة الأسبوع القادم.
+P Erzählen Sie etwas über sich. | حدّثنا عن نفسك.
+P Warum möchten Sie bei uns arbeiten? | لماذا تريد أن تعمل عندنا؟
+P Ich arbeite gern im Team. | أحب العمل ضمن فريق.
+P Darf ich auch eine Frage stellen? | هل يمكنني أن أطرح سؤالاً أيضاً؟
+D Frau Lang: Warum haben Sie sich bei uns beworben? | السيدة لانغ: لماذا تقدّمت إلينا؟
+D Bewerberin: Ihre Firma ist bekannt für gute Ausbildung, und ich möchte mich weiterentwickeln. | المتقدّمة: شركتكم معروفة بالتدريب الجيد، وأريد أن أتطوّر.
+D Frau Lang: Und wann könnten Sie anfangen? | السيدة لانغ: ومتى يمكنك أن تبدئي؟
+D Bewerberin: Ab dem ersten des nächsten Monats. | المتقدّمة: من بداية الشهر القادم.
+T كن في الموعد تماماً، بل قبل خمس إلى عشر دقائق. وفي آخر المقابلة اسأل سؤالاً أو سؤالين عن العمل، فهذا يُظهر اهتمامك.
+
+# Der Arbeitsvertrag | عقد العمل
+> كلمات تجدها في العقد قبل أن توقّع.
+W der Arbeitsvertrag, die Arbeitsverträge | عقد العمل | Lesen Sie den Arbeitsvertrag genau durch. | اقرأ عقد العمل بدقة.
+W der Arbeitgeber, die Arbeitgeber | صاحب العمل | Mein Arbeitgeber zahlt die Fahrkarte. | صاحب العمل يدفع تذكرة المواصلات.
+W der Arbeitnehmer, die Arbeitnehmer | الموظف / العامل | Arbeitnehmer haben in Deutschland viele Rechte. | للعمال في ألمانيا حقوق كثيرة.
+W die Arbeitszeit, die Arbeitszeiten | ساعات العمل | Die Arbeitszeit ist von 8 bis 16:30 Uhr. | ساعات العمل من الثامنة حتى الرابعة والنصف.
+W der Urlaubsanspruch | الحق في الإجازة | Der Urlaubsanspruch beträgt 28 Tage. | الحق في الإجازة 28 يوماً.
+W die Kündigungsfrist, die Kündigungsfristen | مهلة إنهاء العقد | Die Kündigungsfrist ist vier Wochen. | مهلة إنهاء العقد أربعة أسابيع.
+W der Beginn | البداية | Beginn des Arbeitsverhältnisses: 1. April. | بداية علاقة العمل: 1 نيسان (أبريل).
+W die Tätigkeit, die Tätigkeiten | النشاط / العمل المطلوب | Ihre Tätigkeit umfasst Beratung und Verkauf. | عملك يشمل تقديم النصيحة والبيع.
+W die Überstunde, die Überstunden | ساعة العمل الإضافية | Überstunden werden extra bezahlt. | الساعات الإضافية تُدفع بشكل منفصل.
+W der Tarifvertrag, die Tarifverträge | الاتفاقية الجماعية للأجور | Wir zahlen nach Tarifvertrag. | ندفع حسب الاتفاقية الجماعية للأجور.
+W die Unterschrift, die Unterschriften | التوقيع | Hier fehlt noch Ihre Unterschrift. | هنا ينقص توقيعك.
+W gelten | يسري / يكون صالحاً | Der Vertrag gilt ab Montag. | العقد يسري من يوم الإثنين.
+P Darf ich den Vertrag mit nach Hause nehmen? | هل يمكنني أن آخذ العقد معي إلى البيت؟
+P Was bedeutet dieser Satz genau? | ماذا تعني هذه الجملة بالضبط؟
+P Ist das ein Bruttogehalt? | هل هذا الراتب قبل الخصومات؟
+P Wie lange ist die Probezeit? | كم مدة فترة التجربة؟
+D Chefin: Hier ist Ihr Vertrag. Bitte prüfen Sie alles. | المديرة: هذا عقدك. افحص كل شيء من فضلك.
+D Ahmad: Danke. Hier steht 38 Stunden. Sind Überstunden normal? | أحمد: شكراً. هنا مكتوب 38 ساعة. هل الساعات الإضافية أمر عادي؟
+D Chefin: Selten. Und wenn, dann bekommen Sie Freizeitausgleich. | المديرة: نادراً. وإذا حصلت، تأخذ مقابلها وقت راحة.
+D Ahmad: Gut, dann unterschreibe ich morgen. | أحمد: جيد، إذن سأوقّع غداً.
+T لا توقّع عقداً لا تفهمه. يحق لك أن تأخذه إلى البيت وتسأل عنه. وفي ألمانيا يوجد حد أدنى للأجور اسمه Mindestlohn، ولا يجوز أن يدفع صاحب العمل أقل منه.
+
+# Gehalt und Lohn | الراتب والأجر
+> فهم ورقة الراتب والضرائب.
+W das Gehalt, die Gehälter | الراتب الشهري | Das Gehalt kommt immer am Monatsende. | الراتب يصل دائماً في آخر الشهر.
+W der Lohn, die Löhne | الأجر (بالساعة غالباً) | Der Lohn beträgt 14 Euro pro Stunde. | الأجر 14 يورو في الساعة.
+W brutto | قبل الخصومات (إجمالي) | Ich verdiene 3000 Euro brutto. | أكسب 3000 يورو قبل الخصومات.
+W netto | بعد الخصومات (صافي) | Netto bleiben etwa 2000 Euro. | بعد الخصومات يبقى حوالي 2000 يورو.
+W verdienen | يكسب (مالاً) | In diesem Beruf verdient man gut. | في هذه المهنة يكسب المرء جيداً.
+W die Steuer, die Steuern | الضريبة | Ein großer Teil geht an Steuern. | جزء كبير يذهب للضرائب.
+W die Sozialversicherung | التأمينات الاجتماعية | Die Sozialversicherung zahlen Arbeitgeber und Arbeitnehmer zusammen. | التأمينات الاجتماعية يدفعها صاحب العمل والموظف معاً.
+W die Krankenkasse, die Krankenkassen | صندوق التأمين الصحي | Bei welcher Krankenkasse sind Sie? | في أي صندوق تأمين صحي أنت؟
+W die Lohnabrechnung, die Lohnabrechnungen | كشف الراتب | Auf der Lohnabrechnung stehen alle Abzüge. | في كشف الراتب تجد كل الخصومات.
+W der Abzug, die Abzüge | الخصم | Die Abzüge sind ziemlich hoch. | الخصومات مرتفعة نوعاً ما.
+W die Gehaltserhöhung, die Gehaltserhöhungen | زيادة الراتب | Ich möchte nach einer Gehaltserhöhung fragen. | أريد أن أطلب زيادة في الراتب.
+W das Weihnachtsgeld | راتب إضافي في عيد الميلاد | Im November gibt es Weihnachtsgeld. | في تشرين الثاني (نوفمبر) يأتي راتب الميلاد الإضافي.
+W die Steuer-ID | الرقم الضريبي الشخصي | Für die Anmeldung brauchen wir Ihre Steuer-ID. | من أجل التسجيل نحتاج رقمك الضريبي.
+P Wie viel verdient man ungefähr? | كم يكسب المرء تقريباً؟
+P Mein Gehalt ist noch nicht gekommen. | راتبي لم يصل بعد.
+P Ich verstehe meine Abrechnung nicht. | لا أفهم كشف راتبي.
+P Ich habe seit zwei Jahren keine Erhöhung bekommen. | لم أحصل على زيادة منذ سنتين.
+D Jana: Wie war das Gespräch mit dem Chef? | يانا: كيف كانت المحادثة مع المدير؟
+D Tarek: Gut! Ich bekomme ab Januar zehn Prozent mehr. | طارق: جيدة! سأحصل على عشرة بالمئة أكثر من كانون الثاني (يناير).
+D Jana: Glückwunsch! Brutto oder netto? | يانا: مبروك! قبل الخصومات أم بعدها؟
+D Tarek: Brutto natürlich. Aber das ist trotzdem viel. | طارق: قبل الخصومات طبعاً. لكنه مع ذلك كثير.
+T في ألمانيا الفرق بين brutto وnetto كبير، لأن الضرائب والتأمين الصحي والتقاعد والبطالة تُخصم مباشرة من الراتب. عند مقارنة العروض اسأل دائماً عن المبلغ brutto في السنة.
+
+# Arbeitszeit und Urlaub | ساعات العمل والإجازة
+> الدوام والورديات والإجازات.
+W der Feierabend | نهاية الدوام | Um fünf habe ich Feierabend. | الساعة الخامسة ينتهي دوامي.
+W die Pause, die Pausen | الاستراحة | Wir machen eine halbe Stunde Mittagspause. | نأخذ نصف ساعة استراحة غداء.
+W die Schicht, die Schichten | الوردية (المناوبة) | Diese Woche habe ich Nachtschicht. | هذا الأسبوع عندي وردية ليلية.
+W der Schichtdienst | العمل بالورديات | Im Krankenhaus gibt es Schichtdienst. | في المستشفى يوجد عمل بالورديات.
+W die Gleitzeit | الدوام المرن | Mit Gleitzeit kann ich zwischen 7 und 9 anfangen. | مع الدوام المرن يمكنني أن أبدأ بين السابعة والتاسعة.
+W das Homeoffice | العمل من البيت | Freitags arbeite ich im Homeoffice. | أيام الجمعة أعمل من البيت.
+W der Urlaub | الإجازة | Ich nehme im August zwei Wochen Urlaub. | سآخذ أسبوعين إجازة في آب (أغسطس).
+W der Urlaubsantrag, die Urlaubsanträge | طلب الإجازة | Hast du deinen Urlaubsantrag schon abgegeben? | هل قدّمت طلب إجازتك؟
+W genehmigen | يوافق على | Der Chef hat meinen Urlaub genehmigt. | المدير وافق على إجازتي.
+W der Feiertag, die Feiertage | العطلة الرسمية | Am Montag ist ein Feiertag. | يوم الإثنين عطلة رسمية.
+W der Brückentag, die Brückentage | يوم بين عطلتين | Viele nehmen den Brückentag frei. | كثيرون يأخذون اليوم الذي بين العطلتين إجازة.
+W die Vertretung, die Vertretungen | البديل (الذي يقوم بالعمل مكانك) | Wer ist deine Vertretung im Urlaub? | من سيقوم بعملك أثناء إجازتك؟
+P Ich habe heute frei. | عندي إجازة اليوم.
+P Kann ich am Freitag früher gehen? | هل يمكنني أن أخرج مبكراً يوم الجمعة؟
+P Können wir die Schicht tauschen? | هل يمكننا أن نبدّل الوردية؟
+P Schönen Feierabend! | مساء سعيد بعد الدوام!
+D Mona: Kannst du am Samstag meine Schicht übernehmen? | منى: هل يمكنك أن تأخذ ورديتي يوم السبت؟
+D Paul: Hmm, Früh- oder Spätschicht? | باول: هممم، الوردية الصباحية أم المسائية؟
+D Mona: Frühschicht, von sechs bis zwei. | منى: الصباحية، من السادسة حتى الثانية.
+D Paul: Okay, aber dann übernimmst du meinen Sonntag. | باول: حسناً، لكن عندها تأخذين يوم الأحد عني.
+T كلمة Feierabend ليس لها ترجمة دقيقة: هي الوقت بعد انتهاء العمل. والألمان يحترمونه كثيراً، فلا تتصل بزميل في شأن العمل في المساء إلا في حالة طارئة.
+
+# Krank sein | المرض والعمل
+> ماذا تفعل عندما تمرض ولا تستطيع أن تعمل.
+W sich krankmelden (meldet sich krank) | يبلّغ عن مرضه | Ich muss mich heute krankmelden. | يجب أن أبلّغ عن مرضي اليوم.
+W die Krankmeldung, die Krankmeldungen | الإبلاغ عن المرض | Schicken Sie die Krankmeldung an die Personalabteilung. | أرسل الإبلاغ عن المرض إلى قسم شؤون الموظفين.
+W die Arbeitsunfähigkeitsbescheinigung | الشهادة الطبية بعدم القدرة على العمل | Ab dem dritten Tag brauchen Sie eine Arbeitsunfähigkeitsbescheinigung. | من اليوم الثالث تحتاج شهادة طبية.
+W krankgeschrieben sein | عنده إجازة مرضية | Ich bin bis Freitag krankgeschrieben. | عندي إجازة مرضية حتى الجمعة.
+W der Arbeitsunfall, die Arbeitsunfälle | حادث عمل | Einen Arbeitsunfall müssen Sie sofort melden. | حادث العمل يجب أن تبلّغ عنه فوراً.
+W die Lohnfortzahlung | استمرار دفع الراتب | Sechs Wochen lang gibt es Lohnfortzahlung. | لمدة ستة أسابيع يستمر دفع الراتب.
+W gesund / krank | سليم / مريض | Bleib zu Hause, bis du wieder gesund bist. | ابقَ في البيت حتى تتعافى.
+W ansteckend | معدٍ | Die Grippe ist sehr ansteckend. | الإنفلونزا معدية جداً.
+W der Betriebsarzt / die Betriebsärztin | طبيب الشركة | Die Betriebsärztin macht einen Gesundheitscheck. | طبيبة الشركة تقوم بفحص صحي.
+W sich erholen | يتعافى / يرتاح | Erhol dich gut! | أتمنى لك تعافياً سريعاً!
+W ausfallen (fällt aus) | يغيب (عن العمل) | Heute fallen drei Kollegen aus. | اليوم ثلاثة زملاء غائبون.
+W der Stress | الضغط النفسي | Zu viel Stress macht krank. | الضغط الكثير يُمرض.
+P Mir geht es nicht gut, ich komme heute nicht. | لست بخير، لن آتي اليوم.
+P Ich war beim Arzt und bin bis Mittwoch krankgeschrieben. | كنت عند الطبيب وعندي إجازة مرضية حتى الأربعاء.
+P Ich schicke die Bescheinigung per E-Mail. | سأرسل الشهادة بالبريد الإلكتروني.
+P Wer übernimmt meine Termine? | من سيأخذ مواعيدي؟
+D Bilal: Guten Morgen, Frau Kurz. Ich habe hohes Fieber und kann nicht kommen. | بلال: صباح الخير يا سيدة كورتس. عندي حرارة عالية ولا أستطيع أن آتي.
+D Frau Kurz: Oh, gute Besserung! Gehen Sie zum Arzt? | السيدة كورتس: أوه، شفاك الله! هل ستذهب إلى الطبيب؟
+D Bilal: Ja, heute Vormittag. | بلال: نعم، قبل الظهر اليوم.
+D Frau Kurz: Gut. Schicken Sie mir dann bitte die Krankschreibung. | السيدة كورتس: جيد. أرسل لي الإجازة المرضية بعد ذلك من فضلك.
+T بلّغ عن مرضك صباح اليوم الأول قبل بداية الدوام، بالهاتف أو كما تطلب شركتك. وفي ألمانيا يرى صاحب العمل الإجازة المرضية إلكترونياً في كثير من الحالات، لكن اسأل كيف يريدون ذلك عندكم.
+
+# Im Büro | في المكتب
+> أدوات المكتب والأعمال اليومية فيه.
+W das Büro, die Büros | المكتب | Mein Büro ist im zweiten Stock. | مكتبي في الطابق الثاني.
+W der Schreibtisch, die Schreibtische | طاولة المكتب | Auf meinem Schreibtisch liegen viele Akten. | على طاولتي ملفات كثيرة.
+W die Akte, die Akten | الملف | Legen Sie die Akte bitte in den Schrank. | ضع الملف في الخزانة من فضلك.
+W der Drucker, die Drucker | الطابعة | Der Drucker hat kein Papier mehr. | الطابعة لم يبقَ فيها ورق.
+W ausdrucken (druckt aus) | يطبع | Kannst du mir das Dokument ausdrucken? | هل يمكنك أن تطبع لي المستند؟
+W der Kopierer, die Kopierer | آلة النسخ | Der Kopierer ist schon wieder kaputt. | آلة النسخ معطّلة مرة أخرى.
+W die Unterlage, die Unterlagen | المستند | Ich brauche die Unterlagen bis morgen. | أحتاج المستندات حتى الغد.
+W ablegen (legt ab) | يحفظ (في الأرشيف) | Bitte legen Sie die Rechnungen ab. | احفظ الفواتير في الأرشيف من فضلك.
+W der Ordner, die Ordner | الملف الكرتوني / المجلد | Die Verträge sind im blauen Ordner. | العقود في الملف الأزرق.
+W die Abteilung, die Abteilungen | القسم | Ich arbeite in der Buchhaltung, das ist eine kleine Abteilung. | أعمل في المحاسبة، وهو قسم صغير.
+W der Empfang | الاستقبال | Ihr Besuch wartet am Empfang. | زائرك ينتظر في الاستقبال.
+W der Besprechungsraum, die Besprechungsräume | غرفة الاجتماعات | Ich habe den Besprechungsraum gebucht. | حجزت غرفة الاجتماعات.
+P Wo finde ich Papier für den Drucker? | أين أجد ورقاً للطابعة؟
+P Ich bin gleich wieder da. | سأعود حالاً.
+P Störe ich gerade? | هل أزعجك الآن؟
+P Können Sie das bitte bis heute Abend erledigen? | هل يمكنك أن تنجز هذا حتى المساء من فضلك؟
+D Neue Kollegin: Entschuldigung, wo ist die Küche? | زميلة جديدة: عفواً، أين المطبخ؟
+D Herr Roth: Den Flur entlang, letzte Tür rechts. Kaffee ist kostenlos. | السيد روت: على طول الممر، آخر باب على اليمين. القهوة مجانية.
+D Neue Kollegin: Super, danke! Und der Drucker? | الزميلة الجديدة: ممتاز، شكراً! والطابعة؟
+D Herr Roth: Gleich daneben. Sie brauchen Ihren Mitarbeiterausweis. | السيد روت: بجانبه مباشرة. تحتاجين بطاقة الموظف.
+T في المكاتب الألمانية يستعمل الزملاء غالباً Sie وأسماء العائلة، إلا إذا عُرض عليك du. وفي شركات كثيرة حديثة يقول الجميع du من اليوم الأول. انتظر لترى كيف يتكلم الآخرون.
+
+# Kollegen und Team | الزملاء والفريق
+> العلاقات في مكان العمل.
+W der Kollege / die Kollegin | الزميل / الزميلة | Meine Kollegen sind sehr hilfsbereit. | زملائي يحبون المساعدة كثيراً.
+W der Chef / die Chefin | المدير / المديرة | Die Chefin ist streng, aber fair. | المديرة صارمة لكنها عادلة.
+W der Vorgesetzte, die Vorgesetzten | المسؤول المباشر | Sprechen Sie zuerst mit Ihrem Vorgesetzten. | تكلّم أولاً مع مسؤولك المباشر.
+W das Team, die Teams | الفريق | Unser Team besteht aus sechs Personen. | فريقنا مكوّن من ستة أشخاص.
+W zusammenarbeiten (arbeitet zusammen) | يتعاون / يعمل مع | Wir arbeiten eng mit der IT zusammen. | نعمل بشكل قريب مع قسم تقنية المعلومات.
+W unterstützen | يدعم / يساعد | Kannst du mich bei dem Projekt unterstützen? | هل يمكنك أن تساعدني في المشروع؟
+W der Mitarbeiter / die Mitarbeiterin | الموظف / الموظفة | Die Firma hat 200 Mitarbeiter. | الشركة فيها 200 موظف.
+W einarbeiten (arbeitet ein) | يدرّب موظفاً جديداً | Frau Koch arbeitet Sie in den ersten Wochen ein. | السيدة كوخ ستدرّبك في الأسابيع الأولى.
+W die Stimmung | الجو العام / المزاج | Die Stimmung im Team ist super. | الجو في الفريق رائع.
+W sich verstehen mit | يتفاهم مع | Ich verstehe mich gut mit meinen Kollegen. | أتفاهم جيداً مع زملائي.
+W der Betriebsrat | مجلس العمال (ممثلو الموظفين) | Bei Problemen hilft der Betriebsrat. | عند المشاكل يساعد مجلس العمال.
+W duzen / siezen | يخاطب بـ du / يخاطب بـ Sie | In unserer Firma duzen sich alle. | في شركتنا يخاطب الجميع بعضهم بـ du.
+P Darf ich Ihnen helfen? | هل يمكنني أن أساعدك؟
+P Wollen wir uns duzen? | هل نخاطب بعضنا بـ du؟
+P Gehst du mit in die Kantine? | هل تأتي معنا إلى مطعم العمل؟
+P Danke für deine Hilfe! | شكراً على مساعدتك!
+D Kollege: Hallo, du bist neu hier, oder? Ich bin Felix. | زميل: مرحباً، أنت جديد هنا، أليس كذلك؟ أنا فيليكس.
+D Nadia: Ja, heute ist mein erster Tag. Ich heiße Nadia. | نادية: نعم، اليوم يومي الأول. اسمي نادية.
+D Kollege: Willkommen! Wenn du Fragen hast, komm einfach zu mir. | الزميل: أهلاً بك! إذا كانت عندك أسئلة، تعالي إليّ ببساطة.
+D Nadia: Das ist sehr nett, danke! | نادية: هذا لطيف جداً، شكراً!
+T عرض du يأتي عادة من الأكبر سناً أو من المدير. وفي يوم عيد ميلادك، العادة في كثير من الشركات أن تحضر أنت كعكة أو حلوى للزملاء.
+
+# Besprechungen | الاجتماعات
+> كيف تشارك في الاجتماع وتقول رأيك.
+W die Besprechung, die Besprechungen | الاجتماع | Die Besprechung beginnt um zehn. | الاجتماع يبدأ الساعة العاشرة.
+W die Tagesordnung, die Tagesordnungen | جدول الأعمال | Was steht heute auf der Tagesordnung? | ما المكتوب على جدول الأعمال اليوم؟
+W das Protokoll, die Protokolle | محضر الاجتماع | Wer schreibt heute das Protokoll? | من يكتب محضر الاجتماع اليوم؟
+W der Vorschlag, die Vorschläge | الاقتراح | Ich habe einen Vorschlag. | عندي اقتراح.
+W vorschlagen (schlägt vor) | يقترح | Ich schlage vor, dass wir einen Test machen. | أقترح أن نقوم بتجربة.
+W die Meinung, die Meinungen | الرأي | Meiner Meinung nach ist das zu teuer. | برأيي هذا غالٍ جداً.
+W zustimmen (stimmt zu) | يوافق | Da stimme ich Ihnen zu. | أوافقك في هذا.
+W widersprechen | يعترض | Darf ich kurz widersprechen? | هل يمكنني أن أعترض قليلاً؟
+W entscheiden | يقرّر | Wir müssen heute noch entscheiden. | يجب أن نقرّر اليوم.
+W die Entscheidung, die Entscheidungen | القرار | Die Entscheidung fällt nächste Woche. | القرار سيُتخذ الأسبوع القادم.
+W der Punkt, die Punkte | النقطة (البند) | Kommen wir zum nächsten Punkt. | لننتقل إلى النقطة التالية.
+W verschieben | يؤجّل | Wir verschieben das Meeting auf Donnerstag. | نؤجّل الاجتماع إلى الخميس.
+P Darf ich kurz etwas sagen? | هل يمكنني أن أقول شيئاً بسرعة؟
+P Das sehe ich anders. | أرى الأمر بشكل مختلف.
+P Können Sie das noch einmal erklären? | هل يمكنك أن تشرح ذلك مرة أخرى؟
+P Fassen wir zusammen: ... | لنلخّص: ...
+D Leiterin: Gibt es noch Fragen zu Punkt drei? | المديرة: هل توجد أسئلة أخرى عن النقطة الثالثة؟
+D Omar: Ja. Wie viel Zeit haben wir für das Projekt? | عمر: نعم. كم من الوقت عندنا للمشروع؟
+D Leiterin: Bis Ende März. Ist das realistisch? | المديرة: حتى نهاية آذار (مارس). هل هذا واقعي؟
+D Omar: Ehrlich gesagt nur, wenn wir eine Person mehr bekommen. | عمر: بصراحة فقط إذا حصلنا على شخص إضافي.
+T في الاجتماعات الألمانية يقول الناس رأيهم بشكل مباشر، وهذا ليس قلة أدب. ويمكنك أن تبدأ بعبارات مثل Ich finde أو Meiner Meinung nach لتجعل الكلام لطيفاً.
+
+# Telefonieren im Beruf | المكالمات في العمل
+> جمل جاهزة لترد على الهاتف وتحوّل المكالمات.
+W das Telefonat, die Telefonate | المكالمة | Ich habe gleich ein wichtiges Telefonat. | عندي بعد قليل مكالمة مهمة.
+W verbinden | يحوّل (المكالمة) | Einen Moment, ich verbinde Sie. | لحظة، سأحوّلك.
+W zurückrufen (ruft zurück) | يعاود الاتصال | Frau Weiß ruft Sie in einer Stunde zurück. | السيدة فايس ستعاود الاتصال بك بعد ساعة.
+W ausrichten (richtet aus) | يبلّغ رسالة | Kann ich etwas ausrichten? | هل أبلّغه شيئاً؟
+W besetzt | مشغول | Die Leitung ist besetzt. | الخط مشغول.
+W die Durchwahl, die Durchwahlen | الرقم الداخلي المباشر | Meine Durchwahl ist 245. | رقمي الداخلي 245.
+W die Rückfrage, die Rückfragen | الاستفسار | Bei Rückfragen rufen Sie mich gern an. | إذا كان عندك استفسار اتصل بي.
+W buchstabieren | يتهجّى | Können Sie Ihren Namen buchstabieren? | هل يمكنك أن تتهجّى اسمك؟
+W wiederholen | يكرّر | Könnten Sie die Nummer wiederholen? | هل يمكنك أن تكرّر الرقم؟
+W erreichbar | يمكن الوصول إليه | Ich bin bis 17 Uhr erreichbar. | يمكن الوصول إليّ حتى الساعة الخامسة.
+W die Warteschleife | الانتظار على الخط | Ich hänge seit zehn Minuten in der Warteschleife. | أنا أنتظر على الخط منذ عشر دقائق.
+W der Anruf, die Anrufe | الاتصال | Danke für Ihren Anruf. | شكراً لاتصالك.
+P Firma Schmidt, Sie sprechen mit Ali Hassan. Was kann ich für Sie tun? | شركة شميت، معك علي حسن. كيف يمكنني أن أساعدك؟
+P Herr Braun ist gerade in einer Besprechung. | السيد براون في اجتماع الآن.
+P Worum geht es, bitte? | بخصوص ماذا من فضلك؟
+P Auf Wiederhören! | إلى اللقاء! (في نهاية المكالمة)
+D Anruferin: Guten Tag, ich möchte Herrn Braun sprechen. | المتصلة: نهارك سعيد، أريد أن أكلم السيد براون.
+D Ali: Er ist leider nicht da. Kann er Sie zurückrufen? | علي: للأسف هو غير موجود. هل يمكنه أن يعاود الاتصال بك؟
+D Anruferin: Ja, gern. Meine Nummer ist 0711 48 22 90. | المتصلة: نعم، بكل سرور. رقمي 0711 48 22 90.
+D Ali: Ich wiederhole: 0711 48 22 90. Ich richte es ihm aus. | علي: أكرّر: 0711 48 22 90. سأبلّغه.
+T في الهاتف يقولون Auf Wiederhören وليس Auf Wiedersehen، لأنك «تسمع» الشخص ولا «تراه». ولتهجئة اسمك تستعمل الكلمات: A wie Anton، B wie Berta، وهكذا.
+
+# E-Mails schreiben | كتابة الإيميلات
+> بداية الرسالة ونهايتها وعبارات مفيدة.
+W die E-Mail, die E-Mails | البريد الإلكتروني (الإيميل) | Ich schreibe Ihnen gleich eine E-Mail. | سأكتب لك إيميل حالاً.
+W der Betreff | الموضوع (في الإيميل) | Schreib im Betreff, worum es geht. | اكتب في الموضوع ما الأمر.
+W der Anhang, die Anhänge | المرفق | Im Anhang finden Sie das Angebot. | تجد العرض في المرفق.
+W weiterleiten (leitet weiter) | يعيد التوجيه | Kannst du mir die Mail weiterleiten? | هل يمكنك أن تعيد توجيه الإيميل إليّ؟
+W antworten | يردّ | Bitte antworten Sie bis Freitag. | ردّ حتى يوم الجمعة من فضلك.
+W in Kopie (cc) | نسخة إلى | Ich setze den Chef in Kopie. | أضع المدير في نسخة.
+W die Anfrage, die Anfragen | الطلب / الاستفسار | Vielen Dank für Ihre Anfrage. | شكراً جزيلاً على طلبك.
+W bestätigen | يؤكّد | Bitte bestätigen Sie den Termin. | أكّد الموعد من فضلك.
+W die Bestätigung, die Bestätigungen | التأكيد | Ich habe noch keine Bestätigung bekommen. | لم يصلني تأكيد بعد.
+W die Abwesenheitsnotiz | رسالة الغياب الآلية | Ich bin im Urlaub, meine Abwesenheitsnotiz ist an. | أنا في إجازة، ورسالة الغياب الآلية مفعّلة.
+W dringend | عاجل | Die Sache ist dringend. | الأمر عاجل.
+W sich melden | يتواصل / يردّ | Ich melde mich morgen bei Ihnen. | سأتواصل معك غداً.
+P Sehr geehrte Damen und Herren, | السيدات والسادة المحترمون، (بداية رسمية)
+P Sehr geehrte Frau Becker, / Sehr geehrter Herr Becker, | السيدة بيكر المحترمة، / السيد بيكر المحترم،
+P Vielen Dank für Ihre schnelle Antwort. | شكراً جزيلاً على ردّك السريع.
+P Für Rückfragen stehe ich gern zur Verfügung. | أنا جاهز لأي استفسار.
+P Viele Grüße / Mit freundlichen Grüßen | تحياتي / مع أطيب التحيات
+D Lea: Hast du dem Kunden schon geantwortet? | ليا: هل رددت على الزبون؟
+D Malik: Noch nicht. Ich warte auf die Preise von der Buchhaltung. | مالك: ليس بعد. أنتظر الأسعار من المحاسبة.
+D Lea: Schreib ihm kurz, dass er die Antwort morgen bekommt. | ليا: اكتب له باختصار أنه سيحصل على الرد غداً.
+D Malik: Gute Idee, mache ich sofort. | مالك: فكرة جيدة، سأفعل ذلك فوراً.
+T بعد التحية في أول الإيميل تضع فاصلة، والسطر التالي يبدأ بحرف صغير إلا إذا كانت الكلمة اسماً. مثال: Sehr geehrte Frau Becker, ثم في السطر التالي: vielen Dank für ...
+
+# Computer und Technik | الحاسوب والتقنية
+> كلمات تحتاجها كل يوم أمام الشاشة.
+W der Computer, die Computer | الحاسوب | Mein Computer ist sehr langsam. | حاسوبي بطيء جداً.
+W der Bildschirm, die Bildschirme | الشاشة | Ich arbeite mit zwei Bildschirmen. | أعمل بشاشتين.
+W die Tastatur, die Tastaturen | لوحة المفاتيح | Die deutsche Tastatur hat ä, ö und ü. | لوحة المفاتيح الألمانية فيها ä وö وü.
+W sich anmelden / sich einloggen | يسجّل الدخول | Ich kann mich nicht anmelden. | لا أستطيع أن أسجّل الدخول.
+W speichern | يحفظ | Hast du die Datei gespeichert? | هل حفظت الملف؟
+W die Datei, die Dateien | الملف (الإلكتروني) | Die Datei ist zu groß für eine E-Mail. | الملف كبير جداً على الإيميل.
+W hochladen (lädt hoch) | يرفع (ملفاً إلى الإنترنت) | Ich lade die Datei in die Cloud hoch. | أرفع الملف إلى السحابة.
+W löschen | يحذف | Ich habe aus Versehen alles gelöscht! | حذفت كل شيء بالخطأ!
+W installieren | يثبّت (برنامجاً) | Die IT installiert das Programm. | قسم التقنية يثبّت البرنامج.
+W das Update, die Updates | التحديث | Der Computer macht gerade ein Update. | الحاسوب يقوم بتحديث الآن.
+W abstürzen (stürzt ab) | يتعطّل فجأة (يعلق) | Das Programm ist schon wieder abgestürzt. | البرنامج تعطّل مرة أخرى.
+W die Videokonferenz, die Videokonferenzen | مكالمة الفيديو (الاجتماع عن بُعد) | Die Videokonferenz startet um neun. | الاجتماع بالفيديو يبدأ الساعة التاسعة.
+W das Mikrofon, die Mikrofone | الميكروفون | Dein Mikrofon ist aus. | الميكروفون عندك مغلق.
+P Ich habe mein Passwort vergessen. | نسيت كلمة السر.
+P Kannst du deinen Bildschirm teilen? | هل يمكنك أن تشارك شاشتك؟
+P Ich höre dich nicht. | لا أسمعك.
+P Hast du es schon mit Neustarten versucht? | هل جرّبت إعادة التشغيل؟
+D Sarah: Hilfe, mein Computer reagiert nicht mehr! | سارة: النجدة، حاسوبي لا يستجيب!
+D IT-Mitarbeiter: Haben Sie schon neu gestartet? | موظف التقنية: هل أعدتِ التشغيل؟
+D Sarah: Ja, zweimal. Jetzt kommt eine Fehlermeldung. | سارة: نعم، مرتين. والآن تظهر رسالة خطأ.
+D IT-Mitarbeiter: Okay, ich schaue mir das gleich an. | موظف التقنية: حسناً، سأنظر في الأمر حالاً.
+T كثير من كلمات الحاسوب إنجليزية في الألمانية: der Laptop وdas Update وdas Meeting. والأفعال تأخذ نهاية ألمانية: updaten، downloaden، gegoogelt.
+
+# Aufgaben und Projekte | المهام والمشاريع
+> التخطيط والمواعيد النهائية وتوزيع العمل.
+W das Projekt, die Projekte | المشروع | Das Projekt dauert sechs Monate. | المشروع يستمر ستة أشهر.
+W die Frist, die Fristen | الموعد النهائي | Die Frist ist nächsten Montag. | الموعد النهائي يوم الإثنين القادم.
+W der Termin, die Termine | الموعد | Ich habe heute drei Termine. | عندي ثلاثة مواعيد اليوم.
+W planen | يخطّط | Wir planen das neue Projekt gemeinsam. | نخطّط للمشروع الجديد معاً.
+W erledigen | ينجز | Das erledige ich sofort. | سأنجز ذلك فوراً.
+W verantwortlich für | مسؤول عن | Wer ist verantwortlich für die Bestellung? | من المسؤول عن الطلبية؟
+W verteilen | يوزّع | Die Chefin verteilt die Aufgaben. | المديرة توزّع المهام.
+W die Priorität, die Prioritäten | الأولوية | Dieser Auftrag hat höchste Priorität. | هذه الطلبية لها الأولوية القصوى.
+W der Zeitplan, die Zeitpläne | الجدول الزمني | Wir liegen gut im Zeitplan. | نحن ملتزمون بالجدول الزمني.
+W fertig | جاهز / منتهٍ | Bis wann muss das fertig sein? | حتى متى يجب أن يكون جاهزاً؟
+W der Auftrag, die Aufträge | الطلبية / المهمة | Wir haben einen großen Auftrag bekommen. | حصلنا على طلبية كبيرة.
+W das Ziel, die Ziele | الهدف | Unser Ziel ist, schneller zu liefern. | هدفنا أن نسلّم بسرعة أكبر.
+P Wie weit bist du mit dem Bericht? | إلى أين وصلت في التقرير؟
+P Das schaffe ich nicht bis morgen. | لن أستطيع إنجاز ذلك حتى الغد.
+P Kannst du das übernehmen? | هل يمكنك أن تتولّى هذا؟
+P Ich kümmere mich darum. | سأهتم بالأمر.
+D Projektleiter: Wie ist der Stand beim Kunden Meyer? | مدير المشروع: ما وضع الزبون ماير؟
+D Hana: Das Angebot ist fertig. Ich schicke es heute raus. | هناء: العرض جاهز. سأرسله اليوم.
+D Projektleiter: Sehr gut. Und die Präsentation? | مدير المشروع: جيد جداً. والعرض التقديمي؟
+D Hana: Daran arbeite ich noch. Bis Donnerstag ist sie fertig. | هناء: ما زلت أعمل عليه. سيكون جاهزاً حتى الخميس.
+T إذا عرفت أنك لن تنهي عملك في الموعد، قل ذلك مبكراً. هذا في ألمانيا أفضل بكثير من التأخير بدون كلام.
+
+# Kunden und Service | الزبائن والخدمة
+> كيف تخدم الزبون وتتعامل مع الشكاوى.
+W der Kunde / die Kundin | الزبون / الزبونة | Der Kunde ist König. | الزبون ملك.
+W beraten | يقدّم النصيحة / يستشير | Darf ich Sie beraten? | هل يمكنني أن أنصحك؟
+W die Beschwerde, die Beschwerden | الشكوى | Wir nehmen jede Beschwerde ernst. | نأخذ كل شكوى على محمل الجد.
+W sich beschweren über | يشتكي من | Der Gast beschwert sich über das Essen. | الضيف يشتكي من الطعام.
+W die Lieferung, die Lieferungen | التوصيل / الشحنة | Die Lieferung kommt morgen an. | الشحنة ستصل غداً.
+W liefern | يسلّم / يوصل | Wir liefern innerhalb von drei Tagen. | نوصل خلال ثلاثة أيام.
+W die Bestellung, die Bestellungen | الطلب (الشراء) | Ihre Bestellung ist unterwegs. | طلبك في الطريق.
+W der Preis, die Preise | السعر | Die Preise sind gestiegen. | الأسعار ارتفعت.
+W der Rabatt, die Rabatte | الخصم | Für Stammkunden gibt es zehn Prozent Rabatt. | للزبائن الدائمين يوجد خصم عشرة بالمئة.
+W reklamieren | يعترض على منتج معيب | Ich möchte diese Ware reklamieren. | أريد أن أعترض على هذه البضاعة.
+W zufrieden | راضٍ | Sind Sie mit unserem Service zufrieden? | هل أنت راضٍ عن خدمتنا؟
+W freundlich | لطيف / ودود | Bleiben Sie immer freundlich, auch wenn es schwer ist. | ابقَ لطيفاً دائماً حتى عندما يكون الأمر صعباً.
+P Wie kann ich Ihnen helfen? | كيف يمكنني أن أساعدك؟
+P Das tut mir sehr leid. Ich kläre das sofort. | أنا آسف جداً. سأوضّح الأمر فوراً.
+P Haben Sie die Bestellnummer? | هل معك رقم الطلب؟
+P Wir schicken Ihnen kostenlos Ersatz. | سنرسل لك بديلاً مجاناً.
+D Kunde: Die Waschmaschine ist erst zwei Wochen alt und schon kaputt! | الزبون: الغسالة عمرها أسبوعان فقط ومعطّلة!
+D Mitarbeiterin: Das tut mir leid. Haben Sie den Kassenbon dabei? | الموظفة: أنا آسفة. هل معك إيصال الشراء؟
+D Kunde: Ja, hier. | الزبون: نعم، تفضّلي.
+D Mitarbeiterin: Danke. Ein Techniker kommt am Donnerstag zu Ihnen. | الموظفة: شكراً. سيأتيك فني يوم الخميس.
+T في ألمانيا تحصل على Gewährleistung لمدة سنتين على البضاعة الجديدة: إذا كان فيها عيب، يجب على البائع أن يصلحها أو يبدّلها.
+
+# Zahlen und Präsentationen | الأرقام والعروض التقديمية
+> كيف تعرض نتائج العمل وتتكلم عن الأرقام.
+W die Präsentation, die Präsentationen | العرض التقديمي | Morgen halte ich eine Präsentation. | غداً سأقدّم عرضاً.
+W die Folie, die Folien | الشريحة | Auf der nächsten Folie sehen Sie die Zahlen. | في الشريحة التالية ترون الأرقام.
+W die Grafik, die Grafiken | الرسم البياني | Die Grafik zeigt den Umsatz. | الرسم البياني يُظهر المبيعات.
+W der Umsatz, die Umsätze | المبيعات (الإيرادات) | Der Umsatz ist um fünf Prozent gestiegen. | المبيعات ارتفعت خمسة بالمئة.
+W der Gewinn, die Gewinne | الربح | Der Gewinn war dieses Jahr niedriger. | الربح كان أقل هذه السنة.
+W die Kosten (Plural) | التكاليف | Wir müssen die Kosten senken. | يجب أن نخفّض التكاليف.
+W steigen | يرتفع | Die Preise steigen jedes Jahr. | الأسعار ترتفع كل سنة.
+W sinken | ينخفض | Die Zahl der Beschwerden ist gesunken. | عدد الشكاوى انخفض.
+W der Bericht, die Berichte | التقرير | Der Bericht muss bis Freitag fertig sein. | التقرير يجب أن يكون جاهزاً حتى الجمعة.
+W das Ergebnis, die Ergebnisse | النتيجة | Die Ergebnisse sind sehr gut. | النتائج جيدة جداً.
+W der Vergleich, die Vergleiche | المقارنة | Im Vergleich zum Vorjahr haben wir mehr Kunden. | مقارنة بالسنة الماضية عندنا زبائن أكثر.
+W ungefähr | تقريباً | Wir haben ungefähr 300 Kunden. | عندنا تقريباً 300 زبون.
+P Ich möchte Ihnen heute ... vorstellen. | أريد أن أعرض عليكم اليوم ...
+P Wie Sie hier sehen können, ... | كما ترون هنا ...
+P Zum Schluss möchte ich sagen, ... | في الختام أريد أن أقول ...
+P Vielen Dank für Ihre Aufmerksamkeit. | شكراً جزيلاً على انتباهكم.
+D Zuhörer: Können Sie die Zahl noch einmal erklären? | مستمع: هل يمكنك أن تشرح الرقم مرة أخرى؟
+D Referentin: Gern. Wir hatten 2000 Bestellungen, jetzt sind es 2400. | المقدّمة: بكل سرور. كان عندنا 2000 طلب، والآن صارت 2400.
+D Zuhörer: Also ein Plus von zwanzig Prozent? | المستمع: إذن زيادة بنسبة عشرين بالمئة؟
+D Referentin: Genau. | المقدّمة: بالضبط.
+T في الألمانية تُكتب الفاصلة العشرية فاصلة وليس نقطة: 2,5 Prozent. والنقطة تُستعمل للآلاف: 1.000 Euro تعني ألف يورو.
+
+# Probleme und Konflikte | المشاكل والخلافات
+> كيف تشرح مشكلة وتحلّها بهدوء.
+W das Problem, die Probleme | المشكلة | Wir haben ein Problem mit der Lieferung. | عندنا مشكلة في الشحنة.
+W der Konflikt, die Konflikte | الخلاف | Konflikte sollte man früh ansprechen. | يجب الكلام عن الخلافات مبكراً.
+W der Fehler, die Fehler | الخطأ | Das war mein Fehler, entschuldigung. | كان هذا خطئي، آسف.
+W die Lösung, die Lösungen | الحل | Wir finden bestimmt eine Lösung. | سنجد حلاً بالتأكيد.
+W lösen | يحل | Wie können wir das Problem lösen? | كيف يمكننا أن نحل المشكلة؟
+W ansprechen (spricht an) | يطرح (موضوعاً) | Ich möchte ein Thema ansprechen. | أريد أن أطرح موضوعاً.
+W die Kritik | الانتقاد | Ich nehme die Kritik ernst. | آخذ الانتقاد على محمل الجد.
+W sich entschuldigen | يعتذر | Ich möchte mich für die Verspätung entschuldigen. | أريد أن أعتذر عن التأخير.
+W das Missverständnis, die Missverständnisse | سوء الفهم | Das war nur ein Missverständnis. | كان ذلك مجرد سوء فهم.
+W unfair | غير عادل | Ich finde die Entscheidung unfair. | أجد القرار غير عادل.
+W der Kompromiss, die Kompromisse | الحل الوسط | Lass uns einen Kompromiss finden. | لنجد حلاً وسطاً.
+W ruhig bleiben | يبقى هادئاً | Bitte bleiben Sie ruhig. | ابقَ هادئاً من فضلك.
+P Können wir kurz unter vier Augen sprechen? | هل يمكن أن نتكلم قليلاً على انفراد؟
+P Ich glaube, da gibt es ein Missverständnis. | أظن أن هناك سوء فهم.
+P Wie sehen Sie das? | كيف ترى الأمر؟
+P Das kommt nicht wieder vor. | لن يتكرّر ذلك.
+D Jonas: Du hast die Zahlen schon wieder zu spät geschickt. | يوناس: أرسلت الأرقام متأخراً مرة أخرى.
+D Amal: Ich weiß. Ich bekomme sie selbst erst am Nachmittag. | أمل: أعرف. أنا نفسي لا أحصل عليها إلا بعد الظهر.
+D Jonas: Ach so. Dann reden wir mit der Buchhaltung. | يوناس: آه، فهمت. إذن نتكلم مع المحاسبة.
+D Amal: Ja, das ist eine gute Lösung. | أمل: نعم، هذا حل جيد.
+T استعمل جملاً تبدأ بـ Ich بدل جمل تبدأ بـ Du عند الخلاف: Ich habe das Gefühl, dass ... أفضل من Du machst immer ... فهذا يجعل الحديث أهدأ.
+
+# Arbeiten im Krankenhaus | العمل في المستشفى
+> كلمات للأطباء والممرّضين والعاملين في الصحة.
+W das Krankenhaus, die Krankenhäuser | المستشفى | Sie arbeitet seit drei Jahren im Krankenhaus. | تعمل في المستشفى منذ ثلاث سنوات.
+W die Station, die Stationen | القسم (في المستشفى) | Ich arbeite auf der Kinderstation. | أعمل في قسم الأطفال.
+W der Patient / die Patientin | المريض / المريضة | Der Patient in Zimmer 12 hat Schmerzen. | المريض في الغرفة 12 عنده ألم.
+W die Visite, die Visiten | جولة الأطباء على المرضى | Die Visite beginnt um acht Uhr. | جولة الأطباء تبدأ الساعة الثامنة.
+W die Übergabe, die Übergaben | التسليم بين الورديات | Bei der Übergabe besprechen wir jeden Patienten. | عند التسليم نناقش كل مريض.
+W die Notaufnahme | قسم الطوارئ | Er wurde in die Notaufnahme gebracht. | نُقل إلى قسم الطوارئ.
+W der Blutdruck | ضغط الدم | Ich messe jetzt Ihren Blutdruck. | سأقيس ضغط دمك الآن.
+W die Spritze, die Spritzen | الحقنة | Sie bekommen eine Spritze gegen die Schmerzen. | ستأخذ حقنة ضد الألم.
+W die Untersuchung, die Untersuchungen | الفحص | Die Untersuchung dauert zehn Minuten. | الفحص يستغرق عشر دقائق.
+W die Diagnose, die Diagnosen | التشخيص | Die Diagnose ist noch nicht klar. | التشخيص ليس واضحاً بعد.
+W dokumentieren | يوثّق | Alles muss genau dokumentiert werden. | يجب توثيق كل شيء بدقة.
+W der Bereitschaftsdienst | المناوبة | Am Wochenende habe ich Bereitschaftsdienst. | في نهاية الأسبوع عندي مناوبة.
+W die Approbation | ترخيص مزاولة الطب | Für die Approbation brauche ich die Fachsprachprüfung. | من أجل ترخيص مزاولة الطب أحتاج امتحان اللغة الطبية.
+P Wo tut es Ihnen weh? | أين يؤلمك؟
+P Haben Sie Allergien? | هل عندك حساسية من شيء؟
+P Nehmen Sie regelmäßig Medikamente? | هل تأخذ أدوية بشكل منتظم؟
+P Ich bin gleich wieder bei Ihnen. | سأعود إليك حالاً.
+D Ärztin: Guten Morgen, Herr Lang. Wie haben Sie geschlafen? | الطبيبة: صباح الخير يا سيد لانغ. كيف نمت؟
+D Patient: Nicht so gut. Die Wunde tut noch weh. | المريض: ليس جيداً. الجرح ما زال يؤلمني.
+D Ärztin: Auf einer Skala von eins bis zehn? | الطبيبة: على مقياس من واحد إلى عشرة؟
+D Patient: Ungefähr sechs. | المريض: حوالي ستة.
+T الأطباء الأجانب في ألمانيا يحتاجون غالباً إلى Fachsprachprüfung، وهو امتحان لغة طبية فيه محادثة مع مريض، وكتابة تقرير، وحديث مع طبيب زميل.
+
+# Kündigung und neuer Job | الاستقالة والعمل الجديد
+> إنهاء العمل والتطوّر في المهنة.
+W kündigen | يستقيل / يُنهي العقد | Ich habe meinen Job gekündigt. | استقلت من عملي.
+W die Kündigung, die Kündigungen | الاستقالة / إنهاء العقد | Die Kündigung muss schriftlich sein. | الاستقالة يجب أن تكون مكتوبة.
+W entlassen | يفصل (من العمل) | Die Firma musste zwanzig Mitarbeiter entlassen. | الشركة اضطرت أن تفصل عشرين موظفاً.
+W arbeitslos | عاطل عن العمل | Er ist seit drei Monaten arbeitslos. | هو عاطل عن العمل منذ ثلاثة أشهر.
+W das Arbeitslosengeld | إعانة البطالة | Ich habe Arbeitslosengeld beantragt. | قدّمت طلباً لإعانة البطالة.
+W das Arbeitszeugnis, die Arbeitszeugnisse | شهادة العمل | Bitte schicken Sie mir ein Arbeitszeugnis. | أرسل لي شهادة عمل من فضلك.
+W wechseln | يغيّر / ينتقل | Ich möchte die Branche wechseln. | أريد أن أنتقل إلى مجال آخر.
+W die Weiterbildung, die Weiterbildungen | التدريب المستمر | Die Firma bezahlt meine Weiterbildung. | الشركة تدفع تكاليف تدريبي.
+W die Karriere, die Karrieren | المسيرة المهنية | Sie hat eine tolle Karriere gemacht. | حقّقت مسيرة مهنية رائعة.
+W befördern | يرقّي | Er wurde zum Teamleiter befördert. | تمت ترقيته إلى قائد فريق.
+W der Abschied | الوداع | Zum Abschied gab es Kuchen. | في الوداع كان هناك كعك.
+W die Rente | التقاعد / راتب التقاعد | Mein Kollege geht nächstes Jahr in Rente. | زميلي سيتقاعد السنة القادمة.
+P Hiermit kündige ich meinen Arbeitsvertrag fristgerecht zum 31. Mai. | بهذا أنهي عقد عملي في الموعد المحدد في 31 أيار (مايو).
+P Ich suche eine neue Herausforderung. | أبحث عن تحدٍّ جديد.
+P Vielen Dank für die gute Zusammenarbeit. | شكراً جزيلاً على التعاون الجيد.
+P Ich bleibe gern in Kontakt. | يسعدني أن نبقى على تواصل.
+D Chef: Sie wollen uns verlassen? Das ist schade. | المدير: تريد أن تتركنا؟ هذا مؤسف.
+D Yasin: Ja, ich habe ein Angebot aus München bekommen. | ياسين: نعم، وصلني عرض من ميونخ.
+D Chef: Ich verstehe. Wir schreiben Ihnen ein gutes Zeugnis. | المدير: أفهم. سنكتب لك شهادة جيدة.
+D Yasin: Danke, ich habe hier sehr viel gelernt. | ياسين: شكراً، تعلّمت هنا الكثير جداً.
+T شهادة العمل Arbeitszeugnis مكتوبة بلغة لطيفة دائماً، لكن فيها «شيفرة»: عبارة stets zu unserer vollsten Zufriedenheit تعني ممتاز، وzu unserer Zufriedenheit فقط تعني متوسط.

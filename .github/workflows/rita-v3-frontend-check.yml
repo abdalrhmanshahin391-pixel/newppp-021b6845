@@ -108,6 +108,10 @@ on:
       - "scripts/german-medical-books/**"
       - "supabase/german-medical-books/**"
       - "drizzle/migrations/0042_books_german_medical.sql"
+      - "scripts/build-german-vocab-books-sql.*"
+      - "scripts/german-vocab-books/**"
+      - "supabase/german-vocab-books/**"
+      - "drizzle/migrations/0054_books_german_vocab.sql"
       - "scripts/test-books-db.sh"
       - "scripts/test-user-books-concurrency.sh"
       - "scripts/test-books-public-read-db.sh"
@@ -166,6 +170,7 @@ jobs:
           node --test src/lib/books-starter.test.ts
           node --test src/lib/books-german.test.ts
           node --test src/lib/books-german-medical.test.ts
+          node --test src/lib/books-german-vocab.test.ts
           node --test src/lib/starter-book-files.test.ts
           node --test src/lib/books-reader.test.ts
           node --test src/lib/book-highlights.test.ts
