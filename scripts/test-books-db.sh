@@ -15,12 +15,14 @@ run -f supabase/tests/books/00_books_stub.sql
 STARTER=supabase/migrations/20261117120000_books_starter_library.sql
 GERMAN=supabase/migrations/20261212180000_books_german_library.sql
 GERMAN_MEDICAL=supabase/migrations/20261216190000_books_german_medical.sql
+GERMAN_VOCAB=supabase/migrations/20261221100000_books_german_vocab.sql
 USER_BOOKS=supabase/migrations/20261118130000_books_user_library.sql
 for migration in supabase/migrations/*books*.sql; do
   # The starter shelf is data, not rules: it goes in after the rule tests, which count books.
   [ "${migration}" = "${STARTER}" ] && continue
   [ "${migration}" = "${GERMAN}" ] && continue
   [ "${migration}" = "${GERMAN_MEDICAL}" ] && continue
+  [ "${migration}" = "${GERMAN_VOCAB}" ] && continue
   # This migration sets explicit API privileges; apply it after the legacy stub grants.
   [ "${migration}" = "${USER_BOOKS}" ] && continue
   run -f "${migration}"
@@ -46,11 +48,16 @@ run -f "${GERMAN}"
 run -f "${GERMAN}"
 echo "== supabase/tests/books/85_books_german_library_test.sql"
 run -f supabase/tests/books/85_books_german_library_test.sql
-# The German medical shelf (37 Wikibooks) goes in last, run twice, then its checks.
+# The German medical shelf (37 Wikibooks), run twice, then its checks.
 run -f "${GERMAN_MEDICAL}"
 run -f "${GERMAN_MEDICAL}"
 echo "== supabase/tests/books/86_books_german_medical_test.sql"
 run -f supabase/tests/books/86_books_german_medical_test.sql
+# The vocabulary shelf (3 word books) goes in last, run twice, then its checks.
+run -f "${GERMAN_VOCAB}"
+run -f "${GERMAN_VOCAB}"
+echo "== supabase/tests/books/87_books_german_vocab_test.sql"
+run -f supabase/tests/books/87_books_german_vocab_test.sql
 
 echo "== supabase/tests/books/90_books_user_library_test.sql"
 run -f "${USER_BOOKS}"
