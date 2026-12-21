@@ -550,10 +550,10 @@ export function bookFilm(): Film {
       // the sleeve over the wrist
       const c = cuff(a, 25),
         c2 = cuff(a, 25.5, 14);
-      S.mask([...c, ...c2.slice().reverse()], 0.8);
       S.mask([...a.outer.slice(-14), ...a.inner.slice(-8).reverse()], 0.7);
       S.line(a.outer.slice(-22), 4.8, 0.7);
       S.line(a.inFore, 4.6, 0.72);
+      S.mask([...c, ...c2.slice().reverse()], 0.8);
       S.line(c, 4.4, 0.76);
       S.line(c2, 3, 0.78);
     }
