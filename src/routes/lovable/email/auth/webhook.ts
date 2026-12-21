@@ -7,13 +7,14 @@ import { MagicLinkEmail } from '@/lib/email-templates/magic-link'
 import { RecoveryEmail } from '@/lib/email-templates/recovery'
 import { EmailChangeEmail } from '@/lib/email-templates/email-change'
 import { ReauthenticationEmail } from '@/lib/email-templates/reauthentication'
-import { SITE_NAME, SITE_URL } from '@/lib/site'
+import { SITE_DOMAIN, SITE_NAME, SITE_URL } from '@/lib/site'
 
 // Configuration. The name and the links in every email come from the site config.
-// The sending domain must be one that is verified for email in Lovable Cloud. It stays on the
-// old domain until SITE_DOMAIN is verified there; then set it to SITE_DOMAIN.
-const SENDER_DOMAIN = "ritajet.com"
-const FROM_DOMAIN = SENDER_DOMAIN
+// SENDER_DOMAIN must be exactly the domain set up and Active under More > Emails in Lovable
+// (Lovable suggests the notify subdomain). With "Show as sent from @domain" turned on there,
+// the From line can use the site's own domain.
+const SENDER_DOMAIN = `notify.${SITE_DOMAIN}`
+const FROM_DOMAIN = SITE_DOMAIN
 
 // The SDK handler owns verification, dispatch, and retry semantics; this file
 // owns only the email decisions: subjects, templates, and per-type props.
@@ -59,7 +60,7 @@ const createHandler = () => createAuthEmailHandler({
         }),
     },
     email_change: {
-      subject: 'Confirm your new email',
+      subject: 'Confirm your new email for Uzywa',
       render: (data) =>
         React.createElement(EmailChangeEmail, {
           siteName: SITE_NAME,
@@ -70,7 +71,7 @@ const createHandler = () => createAuthEmailHandler({
         }),
     },
     reauthentication: {
-      subject: 'Your verification code',
+      subject: 'Your Uzywa verification code',
       render: (data) =>
         React.createElement(ReauthenticationEmail, { token: data.token ?? '' }),
     },

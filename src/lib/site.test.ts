@@ -33,8 +33,6 @@ const ALLOWED_OLD_NAME = [
   /"ritajet\.people"/,
   // Banner rows saved with the old absolute link (see the SQL note in the pull request).
   /https:\/\/www\.ritajet\.com\/offers/,
-  // Email can only be sent from a domain verified in Lovable Cloud email.
-  /SENDER_DOMAIN = "ritajet\.com"/,
   // Turns old saved copy that says RitaJet into the current name.
   /Rita\(\?:Jet\|X\)/,
 ];
