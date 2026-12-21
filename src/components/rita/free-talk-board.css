@@ -472,7 +472,7 @@
   }
 }
 
-/* Empty: a quiet ruled page with the brand at the top, and three rules to ask for. */
+/* Empty: a ruled page with the brand at the top, and Emith's films on it (EmithBoardFilm.tsx). */
 .ft-board-empty {
   display: flex;
   height: 100%;
@@ -511,72 +511,28 @@
   border-radius: 6px;
   background: #eceef3;
 }
-.ft-board-empty-body {
-  display: flex;
+/* She stands on the paper's bottom edge, as wide as the paper up to 620px. */
+.ft-board-film {
+  position: relative;
   flex: 1;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 28px 28px 40px;
-  text-align: center;
+  min-height: 240px;
 }
-.ft-board-empty-icon {
-  display: grid;
-  width: 60px;
-  height: 60px;
-  margin-bottom: 14px;
-  place-items: center;
-  border-radius: 20px;
-  background: #eaf1ff;
-  color: #2b6df0;
+.ft-board-film svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: min(100%, 620px);
+  height: 100%;
+  margin-inline: auto;
 }
-.ft-board-empty-body h2 {
-  margin: 0;
-  color: #121212;
-  font-size: 18px;
-  font-weight: 800;
+/* On a phone's sheet she stands clear of the call's pill; where the picture cuts her figure, it fades
+   out instead of ending in a straight line. */
+.ft-board-drawer .ft-board-film svg {
+  height: calc(100% - 64px);
 }
-.ft-board-empty-body > p {
-  max-width: 340px;
-  margin: 8px 0 18px;
-  color: #5f5f66;
-  font-size: 14px;
-  line-height: 1.75;
-}
-.ft-board-asks {
-  display: flex;
-  max-width: 400px;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px;
-}
-.ft-board-ask {
-  min-height: 36px;
-  padding: 0 14px;
-  border-radius: 999px;
-  background: #fff;
-  box-shadow: 0 0 0 1px #dcdce5;
-  color: #121212;
-  font-size: 13.5px;
-  font-weight: 600;
-  transition:
-    box-shadow 160ms ease,
-    transform 120ms cubic-bezier(0.23, 1, 0.32, 1);
-}
-.ft-board-ask:not(:disabled):hover {
-  box-shadow: 0 0 0 1px #121212;
-}
-.ft-board-ask:not(:disabled):active {
-  transform: scale(0.97);
-}
-.ft-board-ask:disabled {
-  cursor: default;
-  opacity: 0.55;
-}
-.ft-board-empty-body .ft-board-later {
-  margin: 12px 0 0;
-  color: #8a8f99;
-  font-size: 12.5px;
+.ft-board-drawer .ft-board-film svg[data-cut] {
+  -webkit-mask-image: linear-gradient(to top, transparent, #000 56px);
+  mask-image: linear-gradient(to top, transparent, #000 56px);
 }
 /* A board the guide template could not lay out: Uzywa's sheet as she wrote it. */
 .ft-board-plain {

@@ -333,26 +333,6 @@ export function hasBoardMarker(text: string): boolean {
   return /\[\[\s*sheet\s*\]\]/i.test(text);
 }
 
-/** What the empty board offers to ask for, in the language being learned: two rules and words. */
-export function boardSuggestions(learning: string | null, learner: "ar" | "en" = "ar"): string[] {
-  if (learner === "en") {
-    if (learning === "de")
-      return ["Explain der, die, das", "When do I use the Akkusativ?", "German kitchen words"];
-    if (learning === "en" || !learning)
-      return ["Explain the present simple", "since or for?", "Kitchen words"];
-    return [
-      "Explain the most useful rule for beginners",
-      "How do I ask a question?",
-      "Words for beginners",
-    ];
-  }
-  if (learning === "de")
-    return ["اشرحلي Akkusativ", "der, die, das: كيف بعرف؟", "كلمات ألماني عن المطبخ"];
-  if (learning === "en" || !learning)
-    return ["اشرحلي present simple", "الفرق بين since و for", "كلمات عن المطبخ"];
-  return ["اشرحلي أهم قاعدة للمبتدئين", "كيف بسأل سؤال؟", "كلمات للمبتدئين"];
-}
-
 /**
  * The board's circle slices that Uzywa answers aloud in the call, with the label she reads in the
  * request line ("[ليش هيك؟] «works»", see the free-talk prompt). Their places on the wheel are the

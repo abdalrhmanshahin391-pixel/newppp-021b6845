@@ -2898,8 +2898,6 @@ export function RitaRealtimeV3({
         activeId={activeBoard}
         onActive={setActiveBoard}
         side={boardSide}
-        live={active && readyForSpeech}
-        onAsk={(text) => void sendLine(text)}
         learning={learningCode}
         onSelection={setBoardPick}
         holdRef={emithHold}
