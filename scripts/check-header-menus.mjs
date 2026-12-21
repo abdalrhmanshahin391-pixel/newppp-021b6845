@@ -575,7 +575,7 @@ try {
     if (!process.env.PRINT_PREVIEW || engine !== "chromium") return;
     const size = page.viewportSize();
     // Around the open panel and the chip above it, whatever the panel's place under the bar.
-    const box = full ? null : await page.locator(".uz-mp-surface").first().boundingBox();
+    const box = full ? null : await page.locator(`${OPEN} .uz-mp-surface`).boundingBox();
     const left = box ? Math.max(0, Math.min(box.x - 40, size.width - 520)) : 0;
     const clip = full
       ? { x: 0, y: 0, width: size.width, height: size.height }
