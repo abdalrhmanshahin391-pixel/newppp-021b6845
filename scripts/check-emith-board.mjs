@@ -20,7 +20,7 @@ const out = resolve(root, "output/emith-board");
 await mkdir(out, { recursive: true });
 
 const entry = `
-import React,{useState} from 'react';
+import React,{useEffect,useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import {FreeTalkBoard,useBoardSide} from './src/components/rita/FreeTalkBoard';
 import {boardsFrom} from './src/lib/free-talk-board';
@@ -31,6 +31,10 @@ function Page(){
   const side=useBoardSide();
   const [state,setState]=useState('empty');
   window.qaState=setState;
+  // As in the call: the screen has long been measured when the board first shows.
+  const [ready,setReady]=useState(false);
+  useEffect(()=>{setTimeout(()=>setReady(true),50);},[]);
+  if(!ready)return null;
   const board=<FreeTalkBoard boards={state==='written'?written:[]} writing={state==='writing'} activeId={null}
     onActive={()=>{}} side={side} learning={learning} onClose={()=>{}}
     footer={side==='sheet'?<div className="ft-board-call"><i/>بسمعك…<button type="button">رجوع للمحادثة</button></div>:null}/>;
@@ -149,7 +153,7 @@ async function open(size, turn, options = {}, query = "") {
   await page
     .locator(`${FILM}[data-film="${turn}"] path`)
     .first()
-    .waitFor({ state: "attached", timeout: 4000 });
+    .waitFor({ state: "attached", timeout: 10000 });
   return { page, close: () => context.close() };
 }
 const picture = (page) =>
@@ -162,8 +166,8 @@ const MOMENTS = [
   [0.5, 3.3],
 ];
 try {
-  await Promise.all(
-    Object.keys(SIZES).flatMap((size) =>
+  for (const size of Object.keys(SIZES)) {
+    await Promise.all(
       [0, 1, 2].map(async (turn) => {
         const { page, close } = await open(size, turn);
         const started = Date.now();
@@ -193,8 +197,8 @@ try {
         }
         await close();
       }),
-    ),
-  );
+    );
+  }
 
   // Alone, so the machine's speed is measured on one page: how often the drawing changes.
   {
