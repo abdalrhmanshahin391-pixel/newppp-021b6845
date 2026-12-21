@@ -142,7 +142,7 @@ export function CreditsMeter({
       level={unlimitedCalls ? "ok" : call.level}
       flag={unlimitedCalls ? null : flag(call.level)}
       share={unlimitedCalls ? 1 : meter(ownLeft, limit).share}
-      big={unlimitedCalls ? tr("Unlimited", "بلا حد") : timeWords(callLeft, lang)}
+      big={unlimitedCalls ? tr("Unlimited", "بلا حد") : timeWords(ownLeft, lang)}
       of={
         unlimitedCalls
           ? null
