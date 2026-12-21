@@ -1,0 +1,1 @@
+COMMENT ON TABLE public.call_time_packs IS 'Call time top-ups on sale: extra hours of calls bought on top of a plan. Read and written by the site server only.';

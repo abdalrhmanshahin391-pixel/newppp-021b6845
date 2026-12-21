@@ -1474,6 +1474,105 @@ export type Database = {
           },
         ]
       }
+      call_time_bought_usage: {
+        Row: {
+          period_key: string
+          seconds: number
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          period_key: string
+          seconds?: number
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          period_key?: string
+          seconds?: number
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      call_time_packs: {
+        Row: {
+          active: boolean
+          currency: string
+          dodo_product_live: string | null
+          dodo_product_test: string | null
+          max_quantity: number
+          name: string
+          price_cents: number
+          seconds: number
+          slug: string
+          sort: number
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          active?: boolean
+          currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
+          max_quantity?: number
+          name: string
+          price_cents: number
+          seconds: number
+          slug: string
+          sort?: number
+          updated_at?: string
+        }
+        Update: {
+          active?: boolean
+          currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
+          max_quantity?: number
+          name?: string
+          price_cents?: number
+          seconds?: number
+          slug?: string
+          sort?: number
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      call_time_purchases: {
+        Row: {
+          created_at: string
+          environment: string
+          id: string
+          pack_slug: string
+          quantity: number
+          seconds: number
+          transaction_id: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          environment: string
+          id?: string
+          pack_slug: string
+          quantity?: number
+          seconds: number
+          transaction_id: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          environment?: string
+          id?: string
+          pack_slug?: string
+          quantity?: number
+          seconds?: number
+          transaction_id?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       card_flags: {
         Row: {
           card_id: string
@@ -3640,8 +3739,9 @@ export type Database = {
           todo_full: boolean
           updated_at: string
           yearly_cents: number
+          call_time_plan_ok: boolean | null
         }
-        ComputedFields: never
+        ComputedFields: "call_time_plan_ok"
         Insert: {
           billing_kind?: string
           billing_months?: number
@@ -9476,6 +9576,33 @@ export type Database = {
         Args: { _kind: string; _n?: number; _user_id: string }
         Returns: undefined
       }
+      call_time_bought_left: { Args: { p_user: string }; Returns: number }
+      call_time_bought_total: { Args: { p_user: string }; Returns: number }
+      call_time_can_buy: { Args: { p_user: string }; Returns: boolean }
+      call_time_grant: {
+        Args: {
+          p_environment: string
+          p_pack: string
+          p_quantity?: number
+          p_transaction: string
+          p_user: string
+        }
+        Returns: Json
+      }
+      call_time_plan_ok: {
+        Args: {
+          p_plan: Omit<
+            Database["public"]["Tables"]["plans"]["Row"],
+            Database["public"]["Tables"]["plans"]["ComputedFields"]
+          >
+        }
+        Returns: boolean
+      }
+      call_time_record_use: {
+        Args: { p_key: string; p_user: string }
+        Returns: undefined
+      }
+      call_time_top_up_mine: { Args: Record<PropertyKey, never>; Returns: Json }
       can_access_committee_subject: {
         Args: { _subject_id: string }
         Returns: boolean
