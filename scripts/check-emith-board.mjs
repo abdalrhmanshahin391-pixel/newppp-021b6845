@@ -73,7 +73,11 @@ const result = await build({
 const source = await readFile(resolve(root, "src/styles.css"), "utf8");
 const compiler = await compile(source, { base: root, onDependency: () => {} });
 const tokens = new Set();
-for (const directory of ["src/components/rita-study", "src/components/rita"]) {
+for (const directory of [
+  "src/components/rita-study",
+  "src/components/rita",
+  "src/components/brand",
+]) {
   for (const name of await readdir(resolve(root, directory))) {
     if (!name.endsWith(".tsx")) continue;
     const text = await readFile(resolve(root, directory, name), "utf8");
@@ -142,7 +146,10 @@ async function open(size, turn, options = {}, query = "") {
   const page = await context.newPage();
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto(origin + "/" + query);
-  await page.locator(`${FILM}[data-film="${turn}"] path`).first().waitFor({ state: "attached" });
+  await page
+    .locator(`${FILM}[data-film="${turn}"] path`)
+    .first()
+    .waitFor({ state: "attached", timeout: 4000 });
   return { page, close: () => context.close() };
 }
 const picture = (page) =>

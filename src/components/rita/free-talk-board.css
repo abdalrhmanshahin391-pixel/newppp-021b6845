@@ -531,8 +531,8 @@
   height: calc(100% - 64px);
 }
 .ft-board-drawer .ft-board-film svg[data-cut] {
-  -webkit-mask-image: linear-gradient(to top, transparent, #000 56px);
-  mask-image: linear-gradient(to top, transparent, #000 56px);
+  -webkit-mask-image: linear-gradient(to top, transparent, #000 36px);
+  mask-image: linear-gradient(to top, transparent, #000 36px);
 }
 /* A board the guide template could not lay out: Uzywa's sheet as she wrote it. */
 .ft-board-plain {
