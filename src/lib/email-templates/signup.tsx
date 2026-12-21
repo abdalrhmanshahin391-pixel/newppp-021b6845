@@ -1,30 +1,9 @@
 import * as React from 'react'
 
-import {
-  Body,
-  Button,
-  Container,
-  Head,
-  Heading,
-  Hr,
-  Html,
-  Link,
-  Preview,
-  Text,
-} from '@react-email/components'
+import { Button, Text } from '@react-email/components'
 
-import {
-  brandBar,
-  brandName,
-  button,
-  container,
-  footer,
-  h1,
-  hr,
-  link,
-  main,
-  text,
-} from './brand'
+import { button, small, strong, text } from './brand'
+import { BrandedEmail, FallbackLink } from './layout'
 
 interface SignupEmailProps {
   siteName: string
@@ -33,49 +12,25 @@ interface SignupEmailProps {
   confirmationUrl: string
 }
 
-export const SignupEmail = ({
-  siteName,
-  siteUrl,
-  recipient,
-  confirmationUrl,
-}: SignupEmailProps) => (
-  <Html lang="en" dir="ltr">
-    <Head />
-    <Preview>Verify your email to activate your {siteName} account</Preview>
-    <Body style={main}>
-      <Container style={container}>
-        <div style={brandBar}>
-          <Text style={brandName}>{siteName}</Text>
-        </div>
-        <Heading style={h1}>Verify your email</Heading>
-        <Text style={text}>
-          Welcome to {siteName}. Confirm {recipient} to activate your account and
-          start studying.
-        </Text>
-        <Button style={button} href={confirmationUrl}>
-          Verify my email
-        </Button>
-        <Text style={{ ...text, margin: '22px 0 0', fontSize: '13px' }}>
-          Button not working? Open this link:{' '}
-          <Link href={confirmationUrl} style={link}>
-            {confirmationUrl}
-          </Link>
-        </Text>
-        <Text style={{ ...text, margin: '18px 0 0', fontSize: '13px' }}>
-          Don&apos;t see this email in your inbox next time? Please check your spam or junk
-          folder and mark it as &quot;Not spam&quot; so our emails reach you.
-        </Text>
-        <Hr style={hr} />
-        <Text style={footer}>
-          If you didn&apos;t create an account, you can safely ignore this email.
-          <br />
-          <Link href={siteUrl} style={{ ...link, color: '#93a5ae' }}>
-            {siteName}
-          </Link>
-        </Text>
-      </Container>
-    </Body>
-  </Html>
+export const SignupEmail = ({ siteName, recipient, confirmationUrl }: SignupEmailProps) => (
+  <BrandedEmail
+    preview={`Confirm your email to start learning with ${siteName}`}
+    heading="Confirm your email"
+    footerNote="If you didn't create an account, you can ignore this email."
+  >
+    <Text style={text}>
+      Welcome to {siteName}. Confirm <span style={strong}>{recipient}</span> to activate your
+      account and start learning.
+    </Text>
+    <Button style={button} href={confirmationUrl}>
+      Verify my email
+    </Button>
+    <FallbackLink url={confirmationUrl} />
+    <Text style={small}>
+      Can&apos;t find our emails next time? Check your spam folder and mark this one as
+      &quot;Not spam&quot; so the next ones reach your inbox.
+    </Text>
+  </BrandedEmail>
 )
 
 export default SignupEmail
