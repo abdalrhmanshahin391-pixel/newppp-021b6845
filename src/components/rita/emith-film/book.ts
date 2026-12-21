@@ -17,6 +17,7 @@ import {
   sheet,
   star,
   LETTERS,
+  desk,
   letter,
   type Film,
   type Letter,
@@ -26,6 +27,7 @@ import { track, spring, speed, type Key } from "./time.ts";
 
 /* ---------- 1. she reads, catches you looking, hides, then pops out ---------- */
 export function bookFilm(): Film {
+  const DESK = 545;
   const T = 10,
     S0 = 1.12,
     X = 250,
@@ -238,10 +240,11 @@ export function bookFilm(): Film {
       shake = laugh * Math.sin(t * TAU * 4.2) * 2.4;
     const hy = Y + dk * 34 + br * 0.8 + shake * 0.6,
       bodyY = Y + dk * 22 + br * 1.3 + shake;
-    const B = (p: Pt): Pt => [X + (p[0] - 192) * S0, bodyY + (p[1] - 300) * S0];
+    // nothing of her reaches under the desk
+    const B = (p: Pt): Pt => [X + (p[0] - 192) * S0, Math.min(bodyY + (p[1] - 300) * S0, DESK + 6)];
     // the book
     const bx = 250 + roll(t) * -0.6,
-      by = 338 + dn * 74 + br * 1.2 + shake * 0.7,
+      by = 338 + dn * 56 + br * 1.2 + shake * 0.7,
       tilt = (-1.6 + 1.6 * Math.sin((t * TAU) / 5) + roll(t) * 0.25) * RAD,
       lay = clamp(dn, 0, 1.2),
       H = 184 - 50 * lay,
@@ -270,7 +273,7 @@ export function bookFilm(): Film {
       };
       const wrist = L([-30, 60]),
         sh = B([192 + s * 84, 366]),
-        el: Pt = [250 + s * (196 - 8 * lay), 520 + dn * 8 + br];
+        el: Pt = [250 + s * (194 + 10 * lay), 518 + br];
       return {
         s,
         L,
@@ -302,8 +305,8 @@ export function bookFilm(): Film {
     S.line(trace("M174 284 C174 296 173 302 172 312").map(B), 4.8, 0.5);
     S.line(trace("M208 284 C208 294 209 302 210 312").map(B), 4.8, 0.5);
     S.line(trace("M172 312 L191 336 L210 312").map(B), 3.6, 0.55);
-    S.line(trace("M158 322 C166 352 178 384 187 414 C189 440 189 460 189 490").map(B), 4.8, 0.6);
-    S.line(trace("M226 322 C218 352 206 384 197 414 C195 440 195 460 195 490").map(B), 4.8, 0.62);
+    S.line(trace("M158 322 C166 352 178 384 187 414 C189 440 189 460 189 516").map(B), 4.8, 0.6);
+    S.line(trace("M226 322 C218 352 206 384 197 414 C195 440 195 460 195 516").map(B), 4.8, 0.62);
     S.line(trace("M158 322 C152 330 149 338 148 344 L165 350").map(B), 3.6, 0.6);
     S.line(trace("M226 322 C232 330 235 338 236 344 L219 350").map(B), 3.6, 0.62);
 
@@ -554,7 +557,9 @@ export function bookFilm(): Film {
       S.line(c, 4.4, 0.76);
       S.line(c2, 3, 0.78);
     }
+    S.id = 860;
+    desk(S, 6, 494, DESK, 0.9);
     return S.layers;
   }
-  return { T, still: 5.6, box: [0, 0, 500, 500], cut: true, scene };
+  return { T, still: 5.6, box: [0, 26, 500, 540], scene };
 }

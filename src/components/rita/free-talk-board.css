@@ -34,6 +34,7 @@
   max-width: calc(100% - 380px);
   min-height: 0;
   background: #f4f4f8;
+  transition: background-color 240ms ease;
   direction: rtl;
   animation: ft-board-in 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
@@ -472,46 +473,18 @@
   }
 }
 
-/* Empty: a ruled page with the brand at the top, and Emith's films on it (EmithBoardFilm.tsx). */
+/* Empty: plain white from edge to edge, with Emith in the middle (EmithBoardFilm.tsx). The page
+   itself comes once something is asked. */
 .ft-board-empty {
   display: flex;
   height: 100%;
-  padding: 2px 16px 16px;
-}
-.ft-board-sheet {
-  position: relative;
-  display: flex;
-  flex: 1;
-  flex-direction: column;
   overflow: auto;
-  border-radius: 10px;
-  background-color: #fff;
-  background-image: repeating-linear-gradient(to bottom, transparent 0 33px, #eef0f6 33px 34px);
-  background-position: 0 70px;
-  box-shadow:
-    0 1px 2px rgb(18 17 23 / 0.06),
-    0 8px 24px rgb(18 17 23 / 0.08);
-  animation: ft-board-rise 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  padding: 0 16px;
 }
-.ft-board-sheet-head {
-  display: flex;
-  flex: none;
-  align-items: center;
-  justify-content: space-between;
-  margin: 0 24px;
-  padding: 22px 0 14px;
-  border-bottom: 1px solid #dcdce5;
+:is(.ft-board-side, .ft-board-drawer):has(.ft-board-empty) {
   background: #fff;
-  color: #121212;
-  direction: ltr;
 }
-.ft-board-sheet-head i {
-  width: 44%;
-  height: 14px;
-  border-radius: 6px;
-  background: #eceef3;
-}
-/* She stands on the paper's bottom edge, as wide as the paper up to 620px. */
+/* As wide as the board, up to 620px. */
 .ft-board-film {
   position: relative;
   flex: 1;
@@ -522,17 +495,8 @@
   inset: 0;
   display: block;
   width: min(100%, 620px);
-  height: 100%;
+  height: calc(100% - 40px);
   margin-inline: auto;
-}
-/* On a phone's sheet she stands clear of the call's pill; where the picture cuts her figure, it fades
-   out instead of ending in a straight line. */
-.ft-board-drawer .ft-board-film svg {
-  height: calc(100% - 64px);
-}
-.ft-board-drawer .ft-board-film svg[data-cut] {
-  -webkit-mask-image: linear-gradient(to top, transparent, #000 36px);
-  mask-image: linear-gradient(to top, transparent, #000 36px);
 }
 /* A board the guide template could not lay out: Uzywa's sheet as she wrote it. */
 .ft-board-plain {
@@ -720,7 +684,6 @@
   .ft-board-drawer,
   .ft-board-scrim,
   .ft-board-paper,
-  .ft-board-sheet,
   .ft-board-card {
     animation: ft-fade 200ms ease-out both;
   }

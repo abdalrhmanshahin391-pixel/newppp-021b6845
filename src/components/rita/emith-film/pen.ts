@@ -9,8 +9,6 @@ export type Film = {
   T: number;
   still: number;
   box: [number, number, number, number];
-  /** Its bottom edge cuts her figure (she stands behind it), so it sits on the paper's own edge. */
-  cut: boolean;
   scene: (t: number, seed?: number, intro?: number) => Layer[];
 };
 
@@ -262,6 +260,17 @@ export function sheet(seed: number, intro: number, amp: number) {
   return S;
 }
 export type Sheet = ReturnType<typeof sheet>;
+
+/* the desk she is behind: a long white top with round ends, so the picture ends on something */
+export function desk(S: Sheet, x0: number, x1: number, y: number, o: number) {
+  const h = 13;
+  const top = trace(
+    `M${x0 + 6} ${y} L${x1 - 6} ${y} C${x1 + 3} ${y} ${x1 + 3} ${y + h} ${x1 - 6} ${y + h} L${x0 + 6} ${y + h} C${x0 - 3} ${y + h} ${x0 - 3} ${y} ${x0 + 6} ${y}`,
+    9,
+  );
+  S.mask(top, o);
+  S.line(top, 4.4, o, "ink", 0, 1, 0.9);
+}
 
 /* small blue stars and drawn letters */
 export const STAR = trace(

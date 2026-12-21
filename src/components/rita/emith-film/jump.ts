@@ -769,5 +769,5 @@ export function jumpFilm(): Film {
     }
     return S.layers;
   }
-  return { T, still: 3.3, box: [-2, 1, 476, 476], cut: false, scene };
+  return { T, still: 3.3, box: [-2, 1, 476, 476], scene };
 }

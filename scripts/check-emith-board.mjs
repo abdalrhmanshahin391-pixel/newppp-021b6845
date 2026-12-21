@@ -1,7 +1,8 @@
 // Emith on the free conversation's empty board (EmithBoardFilm in the real FreeTalkBoard), on a
 // stand-in call page: no account, voice or database is contacted. Checks, in a wide board and in a
 // phone's sheet:
-//  - the paper is white and shows one of the three films, inside the paper, with no words over it;
+//  - the board is plain white (no ruled page yet) with one of the three films in its middle, and no
+//    words over it;
 //  - the drawing moves, and the film gives way to the next one by itself;
 //  - each opening starts with the next film;
 //  - she writes «Hallo» to a German learner and «Hello» to others;
@@ -172,23 +173,34 @@ try {
         const { page, close } = await open(size, turn);
         const started = Date.now();
         const look = await page.evaluate((film) => {
-          const paper = document.querySelector(".ft-board-sheet");
-          const art = document.querySelector(film).getBoundingClientRect();
-          const box = paper.getBoundingClientRect();
-          const cs = getComputedStyle(paper);
+          const empty = document.querySelector(".ft-board-empty");
+          const svg = document.querySelector(film);
+          const art = svg.getBoundingClientRect();
+          const box = empty.getBoundingClientRect();
+          const frame = empty.closest(".ft-board-side, .ft-board-drawer");
           return {
-            paper: cs.backgroundColor,
+            ground: getComputedStyle(frame).backgroundColor,
+            page: getComputedStyle(empty).backgroundImage,
             inside:
               art.left >= box.left - 1 &&
               art.right <= box.right + 1 &&
               art.bottom <= box.bottom + 1,
             size: Math.min(art.width, art.height),
-            scrolls: paper.scrollHeight > paper.clientHeight + 1,
+            // The picture is centred in the svg's box, and the box in the board.
+            fit: svg.getAttribute("preserveAspectRatio"),
+            across: Math.abs(art.left + art.right - box.left - box.right) / 2,
+            down: Math.abs(art.top + art.bottom - box.top - box.bottom) / 2,
+            scrolls: empty.scrollHeight > empty.clientHeight + 1,
             sideways: document.documentElement.scrollWidth > innerWidth,
             words: document.querySelectorAll(".ft-board-empty button").length,
           };
         }, FILM);
-        assert.equal(look.paper, "rgb(255, 255, 255)", "white paper");
+        assert.equal(look.ground, "rgb(255, 255, 255)", "a white board");
+        assert.equal(look.page, "none", "no ruled lines");
+        assert.ok(
+          look.fit === "xMidYMid meet" && look.across < 2 && look.down <= 20,
+          `${size}: in the middle: ${JSON.stringify(look)}`,
+        );
         assert.ok(look.inside && look.size > 280, `${size}: she fits: ${JSON.stringify(look)}`);
         assert.ok(!look.scrolls && !look.sideways && !look.words, JSON.stringify(look));
         for (const at of MOMENTS[turn]) {
@@ -226,9 +238,13 @@ try {
     await page.evaluate(() => window.qaState("writing"));
     await page.locator(".ft-board-writing").waitFor();
     assert.equal(await page.locator(FILM).count(), 0, "no drawing while she writes");
+    await page.waitForTimeout(700);
+    await shot(page, "ipad-writing");
     await page.evaluate(() => window.qaState("written"));
     await page.locator('.ft-board-tab[aria-selected="true"]').waitFor();
     assert.equal(await page.locator(FILM).count(), 0, "no drawing on a written board");
+    await page.waitForTimeout(1800);
+    await shot(page, "ipad-written");
     // The next opening starts with the next film.
     await page.reload();
     await page.locator(`${FILM}[data-film="0"] path`).first().waitFor({ state: "attached" });

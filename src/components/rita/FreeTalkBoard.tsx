@@ -24,7 +24,6 @@ import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { readLearnerLanguage } from "@/lib/learner-language";
 import { BOARD_MAX_PIECES } from "@/lib/free-talk-emith";
 import { renderGuideHtml } from "@/lib/guides/guide-html";
-import { UzyraWordmark } from "@/components/brand/UzyraWordmark";
 import { EmithBoardFilm } from "./EmithBoardFilm";
 import type { BoardPick } from "./FreeTalkEmith";
 import { RitaSheet } from "./RitaSheet";
@@ -298,23 +297,17 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
           </div>
         ) : (
           <div className="ft-board-empty">
-            <div className="ft-board-sheet">
-              <div className="ft-board-sheet-head" aria-hidden="true">
-                <i />
-                <UzyraWordmark size={11} />
-              </div>
-              {/* What the board is for, for a screen reader; everyone else sees Emith. */}
-              <div className="sr-only">
-                <h2>{t("هون بتنكتب القواعد والكلمات", "Rules and words are written here")}</h2>
-                <p>
-                  {t(
-                    "اطلب من يوزيوا تشرحلك قاعدة أو تعطيك كلمات عن أي موضوع، وبتكتبها هون مرتبة زي الدروس. حدّد أي جزء منها، أو من المحادثة، واكبس على إيمث.",
-                    "Ask Uzywa to explain a rule or give you words on any topic, and she writes them here, laid out like the lessons. Select any part of it, or of the chat, and tap Emith.",
-                  )}
-                </p>
-              </div>
-              <EmithBoardFilm learning={learning} />
+            {/* What the board is for, for a screen reader; everyone else sees Emith. */}
+            <div className="sr-only">
+              <h2>{t("هون بتنكتب القواعد والكلمات", "Rules and words are written here")}</h2>
+              <p>
+                {t(
+                  "اطلب من يوزيوا تشرحلك قاعدة أو تعطيك كلمات عن أي موضوع، وبتكتبها هون مرتبة زي الدروس. حدّد أي جزء منها، أو من المحادثة، واكبس على إيمث.",
+                  "Ask Uzywa to explain a rule or give you words on any topic, and she writes them here, laid out like the lessons. Select any part of it, or of the chat, and tap Emith.",
+                )}
+              </p>
             </div>
+            <EmithBoardFilm learning={learning} />
           </div>
         )}
       </div>

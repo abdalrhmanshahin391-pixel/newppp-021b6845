@@ -15,11 +15,13 @@ import {
   mod,
   trace,
   through,
+  desk,
   disc,
   ink,
   sheet,
   star,
   letter,
+  type Fill,
   type Film,
   type Pt,
 } from "./pen.ts";
@@ -330,8 +332,8 @@ export function glassFilm(hello: "Hallo" | "Hello"): Film {
             [214, 386],
             [217, 424],
             [228, 470],
-            [234, 540],
-            [86, 540],
+            [234, 514],
+            [86, 514],
             [92, 470],
             [103, 424],
             [106, 386],
@@ -356,7 +358,7 @@ export function glassFilm(hello: "Hallo" | "Hello"): Film {
           [106, 386],
           [103, 424],
           [92, 470],
-          [86, 540],
+          [86, 514],
         ],
         7,
       ).map(J),
@@ -371,15 +373,15 @@ export function glassFilm(hello: "Hallo" | "Hello"): Film {
           [214, 386],
           [217, 424],
           [228, 470],
-          [234, 540],
+          [234, 514],
         ],
         7,
       ).map(J),
       4.4,
       0.66,
     );
-    S.line(trace("M131 255 C138 285 147 318 154.5 348 C156 396 155 450 154 540").map(J), 4.1, 0.58);
-    S.line(trace("M189 255 C182 285 173 318 165.5 348 C164 396 165 450 166 540").map(J), 4.1, 0.58);
+    S.line(trace("M131 255 C138 285 147 318 154.5 348 C156 396 155 450 154 514").map(J), 4.1, 0.58);
+    S.line(trace("M189 255 C182 285 173 318 165.5 348 C164 396 165 450 166 514").map(J), 4.1, 0.58);
     S.line(trace("M131 255 C126 262 123 269 122 275 L137 281").map(J), 3.5, 0.56);
     S.line(trace("M189 255 C194 262 197 269 198 275 L183 281").map(J), 3.5, 0.56);
     S.line(
@@ -757,7 +759,34 @@ export function glassFilm(hello: "Hallo" | "Hello"): Film {
           );
         }
     }
+    // a desk in front of her, with two books on it
+    S.id = 860;
+    desk(S, 12, 500, 508, 0.9);
+    const books: [number, number, number, Fill][] = [
+      [330, 452, 490, "blue"],
+      [344, 440, 472, "bg"],
+    ];
+    for (const [x0, x1, y, fill] of books) {
+      const cover = trace(
+        `M${x1} ${y} L${x0 + 5} ${y} C${x0 - 3} ${y} ${x0 - 3} ${y + 17} ${x0 + 5} ${y + 17} L${x1} ${y + 17} L${x1} ${y}`,
+      );
+      S.mask(cover, 0.92, fill);
+      S.line(cover, 3.8, 0.92, "ink", 0, 1, 0.9);
+      S.line(
+        [
+          [x0 + 17, y + 1],
+          [x0 + 16, y + 9],
+          [x0 + 17, y + 16],
+        ],
+        2.6,
+        0.95,
+        fill === "blue" ? "white" : "blue",
+        0,
+        1,
+        0.9,
+      );
+    }
     return S.layers;
   }
-  return { T, still: 5.5, box: [-6, -4, 522, 522], cut: true, scene };
+  return { T, still: 5.5, box: [-6, 26, 522, 502], scene };
 }

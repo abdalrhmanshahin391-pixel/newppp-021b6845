@@ -43,7 +43,6 @@ export function EmithBoardFilm({ learning }: { learning: string | null }) {
           const show = () => {
             svg.setAttribute("viewBox", film.box.join(" "));
             svg.dataset.film = String(turn);
-            svg.toggleAttribute("data-cut", film.cut);
           };
           const draw = (clock: number) => {
             const layers = filmFrame(film, clock);
@@ -101,7 +100,7 @@ export function EmithBoardFilm({ learning }: { learning: string | null }) {
 
   return (
     <div className="ft-board-film" aria-hidden="true">
-      <svg ref={art} viewBox="0 0 500 500" preserveAspectRatio="xMidYMax meet" />
+      <svg ref={art} viewBox="0 0 500 500" preserveAspectRatio="xMidYMid meet" />
     </div>
   );
 }
