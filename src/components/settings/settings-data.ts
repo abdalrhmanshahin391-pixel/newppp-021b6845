@@ -16,7 +16,7 @@ export function useSettingsData(userId: string | undefined, section: SettingsSec
   const plan = useQuery({
     queryKey: ["my-plan-usage", userId ?? "anon"],
     queryFn: () => planFn({}) as Promise<PlanUsage>,
-    enabled: !!userId && (section === "plan" || section === "usage"),
+    enabled: !!userId && section === "plan",
     staleTime: 60_000,
   });
   const subscription = useQuery({

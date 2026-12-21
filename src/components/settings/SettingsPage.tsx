@@ -183,7 +183,7 @@ export function SettingsPage({ section }: { section: SettingsSection }) {
               {section === "plan" && (
                 <PlanSettings lang={lang} query={data.plan} subscription={data.subscription} />
               )}
-              {section === "usage" && <UsageSettings lang={lang} query={data.plan} />}
+              {section === "usage" && <UsageSettings lang={lang} />}
               {section === "billing" && (
                 <BillingSettings
                   lang={lang}
