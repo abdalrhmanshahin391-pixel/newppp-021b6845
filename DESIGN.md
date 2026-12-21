@@ -2609,10 +2609,19 @@ Where it is:
   is never mounted again.
 
 The board's states:
-- Empty (call started, nothing asked yet): a white ruled page with the Uzywa mark, a pen in a blue
-  tile, «هون بتنكتب القواعد والكلمات», one line on how it works (any part of it, or of the chat,
-  goes to Emith), and three things to ask for in the language being learned: two rules and a word
-  list («كلمات عن المطبخ») (white pills; a tap sends the line to Uzywa; dimmed with no call).
+- Empty (call started, nothing asked yet): a ruled notebook page from edge to edge (white, rules
+  #dfe4f0 every 34px, a pale blue #c3d5fb margin 44px from the left, 28px on a phone; the owner's
+  pick), with Emith in the middle (`EmithBoardFilm`, Dec 2026, the owner's pick; she took the place
+  of a pen, a heading, a line and three things to ask for; a screen reader still gets the heading
+  and the line). Her figure is filled white, so the rules pass behind her. Three hand-drawn films
+  take turns, always facing the learner: she peeks over a blue book, hides and pops out with a laugh
+  and a wink; she writes «Hallo» (a German learner) or «Hello» in the air and blows it away; she
+  waits for an answer and jumps when it is right. In the first two she is behind a desk, so no
+  picture ends in a cut figure. Each draws itself in (2.3s), plays once (8 to 11s), rubs itself out
+  and gives way to the next; each opening starts with the next one. Light only: ink #121212 lines
+  and Uzywa's blue #2b6df0 on white, up to 620px wide. The lines are worked out in code
+  (`src/components/rita/emith-film/`, no pictures, no library), fetched only when an empty board
+  shows. The moment Uzywa starts writing they are gone. Reduced motion: one still picture.
 - Writing: a «عم تكتب…» tab with a pulsing dot, and a page whose lines draw themselves in.
 - Written: the guide on the grey page, rising 12px and its parts settling in order (the guide's
   `reveal` option; nothing moves with reduced motion). Each rule of the call is a tab (ink when

@@ -1,0 +1,45 @@
+name: Emith on the empty board
+on:
+  pull_request:
+    paths:
+      - "src/components/rita/emith-film/**"
+      - "src/components/rita/EmithBoardFilm.tsx"
+      - "src/components/rita/FreeTalkBoard.tsx"
+      - "src/components/rita/free-talk-board.css"
+      - "src/lib/free-talk-board*"
+      - "scripts/check-emith-board.mjs"
+      - ".github/workflows/emith-board-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  board:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Types, lint and the films' own tests
+        run: |
+          bunx tsc --noEmit
+          bunx eslint src/components/rita/emith-film src/components/rita/EmithBoardFilm.tsx src/components/rita/FreeTalkBoard.tsx src/lib/free-talk-board.ts src/lib/free-talk-board.test.ts scripts/check-emith-board.mjs
+          node --test --experimental-strip-types src/components/rita/emith-film/films.test.ts src/lib/free-talk-board.test.ts
+      - name: The board, phone / iPad / laptop, Chromium and WebKit
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs"
+          PRINT_PREVIEW=1 node scripts/check-emith-board.mjs
+          BROWSER=webkit PRINT_PREVIEW=1 node scripts/check-emith-board.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: emith-board-preview
+          path: output/emith-board/*.png
+          if-no-files-found: ignore
+      - name: Production build
+        run: bun run build
