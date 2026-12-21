@@ -9,8 +9,6 @@ on:
       - "src/lib/free-talk-board*"
       - "scripts/check-emith-board.mjs"
       - ".github/workflows/emith-board-check.yml"
-  push:
-    branches: ["claude/project-thread-mbc4c0"]
   workflow_dispatch:
 permissions:
   contents: read
