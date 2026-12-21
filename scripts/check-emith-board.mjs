@@ -1,8 +1,8 @@
 // Emith on the free conversation's empty board (EmithBoardFilm in the real FreeTalkBoard), on a
 // stand-in call page: no account, voice or database is contacted. Checks, in a wide board and in a
 // phone's sheet:
-//  - the board is plain white (no ruled page yet) with one of the three films in its middle, and no
-//    words over it;
+//  - the board is a white ruled page from edge to edge with one of the three films in its middle, and
+//    no words over it; the ruled page goes with the drawing;
 //  - the drawing moves, and the film gives way to the next one by itself;
 //  - each opening starts with the next film;
 //  - she writes «Hallo» to a German learner and «Hello» to others;
@@ -180,7 +180,7 @@ try {
           const frame = empty.closest(".ft-board-side, .ft-board-drawer");
           return {
             ground: getComputedStyle(frame).backgroundColor,
-            page: getComputedStyle(empty).backgroundImage,
+            lines: getComputedStyle(frame).backgroundImage,
             inside:
               art.left >= box.left - 1 &&
               art.right <= box.right + 1 &&
@@ -195,8 +195,8 @@ try {
             words: document.querySelectorAll(".ft-board-empty button").length,
           };
         }, FILM);
-        assert.equal(look.ground, "rgb(255, 255, 255)", "a white board");
-        assert.equal(look.page, "none", "no ruled lines");
+        assert.equal(look.ground, "rgb(255, 255, 255)", "white paper");
+        assert.match(look.lines, /repeating-linear-gradient/, "ruled lines behind her");
         assert.ok(
           look.fit === "xMidYMid meet" && look.across < 2 && look.down <= 20,
           `${size}: in the middle: ${JSON.stringify(look)}`,
@@ -243,6 +243,11 @@ try {
     await page.evaluate(() => window.qaState("written"));
     await page.locator('.ft-board-tab[aria-selected="true"]').waitFor();
     assert.equal(await page.locator(FILM).count(), 0, "no drawing on a written board");
+    assert.equal(
+      await page.locator(".ft-board-side").evaluate((el) => getComputedStyle(el).backgroundImage),
+      "none",
+      "the ruled page goes with the drawing",
+    );
     await page.waitForTimeout(1800);
     await shot(page, "ipad-written");
     // The next opening starts with the next film.

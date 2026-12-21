@@ -1,7 +1,7 @@
 // Emith on the free conversation's empty board (Dec 2026, the owner's pick): three short hand-drawn
 // films that take turns until something is written there. She peeks over a book; she writes hello in
 // the air and blows it away; she waits for an answer and jumps when it is right. Dark lines and
-// Uzywa's blue on the white paper, always facing the learner. Each time a board opens empty it
+// Uzywa's blue on the ruled paper, always facing the learner. Each time a board opens empty it
 // starts with the next film. Reduced motion: one still picture.
 import { useEffect, useRef } from "react";
 import type { Fill } from "./emith-film/films.ts";

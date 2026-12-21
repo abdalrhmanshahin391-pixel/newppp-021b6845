@@ -2609,10 +2609,11 @@ Where it is:
   is never mounted again.
 
 The board's states:
-- Empty (call started, nothing asked yet): plain white from edge to edge, no page yet (the owner's
-  word: the page comes once something is asked), with Emith in the middle (`EmithBoardFilm`, Dec
-  2026, the owner's pick; she took the place of a ruled page with a pen, a heading, a line and three
-  things to ask for; a screen reader still gets the heading and the line). Three hand-drawn films
+- Empty (call started, nothing asked yet): a ruled notebook page from edge to edge (white, rules
+  #dfe4f0 every 34px, a pale blue #c3d5fb margin 44px from the left, 28px on a phone; the owner's
+  pick), with Emith in the middle (`EmithBoardFilm`, Dec 2026, the owner's pick; she took the place
+  of a pen, a heading, a line and three things to ask for; a screen reader still gets the heading
+  and the line). Her figure is filled white, so the rules pass behind her. Three hand-drawn films
   take turns, always facing the learner: she peeks over a blue book, hides and pops out with a laugh
   and a wink; she writes «Hallo» (a German learner) or «Hello» in the air and blows it away; she
   waits for an answer and jumps when it is right. In the first two she is behind a desk, so no

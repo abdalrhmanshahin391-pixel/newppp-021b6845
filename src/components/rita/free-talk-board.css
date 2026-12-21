@@ -473,8 +473,8 @@
   }
 }
 
-/* Empty: plain white from edge to edge, with Emith in the middle (EmithBoardFilm.tsx). The page
-   itself comes once something is asked. */
+/* Empty: a ruled notebook page from edge to edge, with Emith in the middle (EmithBoardFilm.tsx); her
+   figure is filled white, so the lines pass behind her. */
 .ft-board-empty {
   display: flex;
   height: 100%;
@@ -482,7 +482,20 @@
   padding: 0 16px;
 }
 :is(.ft-board-side, .ft-board-drawer):has(.ft-board-empty) {
-  background: #fff;
+  --ft-margin: 44px;
+  background-color: #fff;
+  /* The margin on the left, as on a page for a language written from there; then the rules. */
+  background-image:
+    linear-gradient(
+      to right,
+      transparent var(--ft-margin),
+      #c3d5fb var(--ft-margin) calc(var(--ft-margin) + 1.5px),
+      transparent calc(var(--ft-margin) + 1.5px)
+    ),
+    repeating-linear-gradient(to bottom, transparent 0 33px, #dfe4f0 33px 34px);
+}
+.ft-board-drawer:has(.ft-board-empty) {
+  --ft-margin: 28px;
 }
 /* As wide as the board, up to 620px. */
 .ft-board-film {
