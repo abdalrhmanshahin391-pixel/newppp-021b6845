@@ -108,10 +108,7 @@ export function PaidHall({
                 "Written by us and found only here. Buy one once and it stays yours.",
                 "كتبناها إحنا وما بتلاقيها إلا هون. بتشتري الكتاب مرة وحدة وبيضل إلك.",
               )
-            : t(
-                "Written by us and found only here.",
-                "كتبناها إحنا، وما بتلاقيها إلا هون.",
-              )}
+            : t("Written by us and found only here.", "كتبناها إحنا، وما بتلاقيها إلا هون.")}
         </p>
       </header>
 
@@ -228,9 +225,7 @@ export function PaidHall({
           <li>
             <Feather size={22} aria-hidden="true" />
             <b>{t("Written by Uzywa", "من كتابة يوزيوا")}</b>
-            <span>
-              {t("You won't find them anywhere else.", "ما بتلاقيها بأي مكان ثاني.")}
-            </span>
+            <span>{t("You won't find them anywhere else.", "ما بتلاقيها بأي مكان ثاني.")}</span>
           </li>
           <li>
             {sold ? (
@@ -238,10 +233,15 @@ export function PaidHall({
             ) : (
               <TabletSmartphone size={22} aria-hidden="true" />
             )}
-            <b>{sold ? t("Buy it once", "بتشتريه مرة وحدة") : t("On every device", "على كل أجهزتك")}</b>
+            <b>
+              {sold ? t("Buy it once", "بتشتريه مرة وحدة") : t("On every device", "على كل أجهزتك")}
+            </b>
             <span>
               {sold
-                ? t("No renewal, and no plan needed to read.", "بدون تجديد، وبتقرأه حتى بدون اشتراك.")
+                ? t(
+                    "No renewal, and no plan needed to read.",
+                    "بدون تجديد، وبتقرأه حتى بدون اشتراك.",
+                  )
                 : t("Phone, tablet or laptop.", "موبايل، تابلت أو لابتوب.")}
             </span>
           </li>

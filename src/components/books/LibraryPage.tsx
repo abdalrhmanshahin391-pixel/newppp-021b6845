@@ -265,8 +265,7 @@ export function LibraryPage({
   const learningCount = learning && shelves ? booksIn(shelves, learning) : 0;
   const showLearning = Boolean(learning) && !everyLanguage && learningCount > 0;
   const onShelf = (book: Book) =>
-    !paidBooks.some((paid) => paid.id === book.id) &&
-    (!showLearning || book.language === learning);
+    !paidBooks.some((paid) => paid.id === book.id) && (!showLearning || book.language === learning);
   const go = (patch: Partial<BrowseState>) => onState({ ...state, page: 1, ...patch });
   const fresh = (patch: Partial<BrowseState> = {}) =>
     onState({ ...NO_BROWSE, size: state.size, ...patch });
@@ -774,7 +773,11 @@ export function LibraryPage({
                 </Active>
               ))}
               {state.len.map((v) => (
-                <Active key={v} onRemove={() => onState(toggleValue(state, "len", v))} label={remove}>
+                <Active
+                  key={v}
+                  onRemove={() => onState(toggleValue(state, "len", v))}
+                  label={remove}
+                >
                   {lengthWords[v][0]}
                 </Active>
               ))}
@@ -863,9 +866,7 @@ export function LibraryPage({
                   </p>
                 )}
                 <DiscoverShelves
-                  data={
-                    showLearning && learning ? discoverIn(shelves, learning) : shelves
-                  }
+                  data={showLearning && learning ? discoverIn(shelves, learning) : shelves}
                   fetching={discover.isFetching}
                   byId={byId}
                   ui={ui}
@@ -913,7 +914,10 @@ export function LibraryPage({
                   {result && (
                     <span className="bk-shelf-count" aria-live="polite">
                       {result.total}{" "}
-                      {t(result.total === 1 ? "book" : "books", result.total === 1 ? "كتاب" : "كتب")}
+                      {t(
+                        result.total === 1 ? "book" : "books",
+                        result.total === 1 ? "كتاب" : "كتب",
+                      )}
                     </span>
                   )}
                 </div>
