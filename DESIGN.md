@@ -48,7 +48,7 @@ section. We used its numbers and behaviour, not its code or video.
 
 The owner asked for the home page to look like the real site, with the most important and newest
 things first. Order (`ProHome.tsx`, checked by `scripts/check-home-page.mjs`): UltraHero → the
-owner's two screen recordings (`FeatureVideos`) → lessons (`HomeLessons`) → library
+owner's three screen recordings (`FeatureVideos`) → lessons (`HomeLessons`) → library
 (`HomeLibrary`) → games (`HomeGames`) → Emith → the intro film (`IntroCard`) → Under the hood.
 
 - **Removed:** the feature rows (`FeatureExplorer`, drawn mockups of words, lessons and games), the
@@ -2802,23 +2802,26 @@ feels full when it opens.
 
 ## The owner's screen recordings on the home page (`FeatureVideos`)
 
-Right after the feature rows, two separate sections, each with one of the owner's own screen
+Right after the hero, three separate sections, each with one of the owner's own screen
 recordings of the real app (Dec 2026). The recordings are used as they are, not redrawn: the owner
 asked for their videos, not a recreation (a drawn film, `FeatureFilm`, was tried and removed).
 
 - **Free talk:** the learner asks for philosophy words "on the right" and Uzywa writes them on the
-  board. **Flashcards and practice:** the learner selects words on the board, taps Emith, and gets
-  flashcards and multiple-choice practice.
-- **Each section:** a small pill (mic or layers icon), a 42px heading (30px on phones), a short
+  board, after Emith's drawings on the empty board. **Flashcards:** the learner selects words on the
+  board, taps Emith and flips the cards (the first recording, kept as it was; its last seconds also
+  show practice). **Questions:** the same selection turned into multiple-choice questions, with the
+  answer explained and saving to Lecture Lab.
+- **Each section:** a small pill (mic, layers or checklist icon), a 42px heading (30px on phones), a short
   text, three numbered steps and a black "Try free talk" link to `/rita-conversations`, beside the
   recording in a soft grey frame (32px corners). The second section is mirrored and sits on a light
-  grey band so the two read apart. Under 1024px the copy sits above the recording; on phones the
+  grey band so the three read apart. Under 1024px the copy sits above the recording; on phones the
   recording takes the full width.
 - **Playback:** muted, looping, inline on iPhone, no controls and nothing to press (it should not
   look like a player). It loads only as it nears the screen and pauses off screen. If a phone
   refuses autoplay (Low Power Mode), the first frame stays as a picture.
 - **Files:** `public/home/videos/`, made from the originals with no sound, 30 fps: 960px wide for
   phones and 1600px for larger screens, each as MP4 (H.264) and WebM (VP9), plus a poster frame.
-  To swap a recording, replace these files from the new original with the same names and sizes.
+  The iPad's status bar and Safari's address are cropped off the top. To swap a recording, add the
+  new files under a new name and delete the old ones, so no browser keeps showing an old copy.
 - **Words:** in the UI language (Arabic or English).
 - **Check:** `scripts/check-feature-videos.mjs` (Chromium and WebKit in CI).

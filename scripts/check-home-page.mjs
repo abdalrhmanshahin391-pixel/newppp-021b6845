@@ -476,6 +476,7 @@ try {
         [".uz-ultra", "1-hero"],
         ["section.uz-fv >> nth=0", "2-free-talk"],
         ["section.uz-fv >> nth=1", "3-cards-practice"],
+        ["section.uz-fv >> nth=2", "4-questions"],
       ]) {
         await page.locator(selector).scrollIntoViewIfNeeded();
         await page.waitForTimeout(500);
