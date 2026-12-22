@@ -1,0 +1,209 @@
+@unit 1 | التعارف والتحية | Greetings and introductions
+
+@words W1 | التحية والوداع | Hello and goodbye
+bonjour | مرحبًا، صباح الخير | hello, good morning | Bonjour, je suis Lina. | مرحبًا، أنا لينا. | Hello, I'm Lina. | 👋
+bonsoir | مساء الخير | good evening | Bonsoir, madame ! | مساء الخير يا سيدتي! | Good evening, madam! | 🌆
+salut | أهلًا (مع الأصدقاء) | hi (with friends) | Salut, Omar ! | أهلًا يا عمر! | Hi, Omar! | 🙌
+au revoir | مع السلامة | goodbye | Au revoir, monsieur ! | مع السلامة يا سيدي! | Goodbye, sir! | 🚶
+à bientôt | إلى لقاء قريب | see you soon | À bientôt, Claire ! | إلى لقاء قريب يا كلير! | See you soon, Claire! | 📅
+à demain | إلى الغد | see you tomorrow | À demain, Paul ! | إلى الغد يا بول! | See you tomorrow, Paul! | 🌅
+merci | شكرًا | thank you | Merci, madame. | شكرًا يا سيدتي. | Thank you, madam. | 🙏
+s'il te plaît | من فضلك (لصديق) | please (to a friend) | Un café, s'il te plaît. | قهوة من فضلك. | A coffee, please. | 🤲
+s'il vous plaît | من فضلك (رسمي) | please (formal) | Votre nom, s'il vous plaît ? | اسم حضرتك من فضلك؟ | Your name, please? | 🤝
+oui | نعم | yes | Oui, je suis Omar. | نعم، أنا عمر. | Yes, I'm Omar. | ✅
+non | لا | no | Non, je suis Paul. | لا، أنا بول. | No, I'm Paul. | ❌
+pardon | عفوًا، آسف | sorry, excuse me | Pardon, monsieur ! | عفوًا يا سيدي! | Sorry, sir! | 🙇
+* {Bonjour}, ça va ? | مرحبًا، كيف الحال؟ | Hello, how are you?
+* Ça va {bien}, merci. | بخير، شكرًا. | I'm fine, thank you.
+* Bonsoir, je {suis} Claire. | مساء الخير، أنا كلير. | Good evening, I'm Claire.
+* {Merci} beaucoup, monsieur. | شكرًا جزيلًا يا سيدي. | Thank you very much, sir.
+* Bonne {nuit}, maman ! | ليلة سعيدة يا أمي! | Good night, Mum!
+* Au revoir et à {bientôt} ! | مع السلامة وإلى لقاء قريب! | Goodbye and see you soon!
+
+@lesson S1 | Se présenter | عرّف بنفسك | Introducing yourself
+intro | نتعلّم كيف نُحيّي الناس، ونقول اسمنا، ونسأل عن اسم الآخر، ونسأل عن الحال. | We learn to greet people, say our name, ask someone's name and ask how they are.
+sum | صرنا نقول: Bonjour, je m'appelle… ونسأل: Comment tu t'appelles ? وÇa va ? | We can say: Bonjour, je m'appelle… and ask: Comment tu t'appelles ? and Ça va ?
+# Je m'appelle Lina. | اسمي لينا | My name is Lina
+rule | لنقول اسمنا: Je m'appelle ثم الاسم. ويمكن أيضًا: Je suis ثم الاسم. | To say your name: Je m'appelle + name. You can also say: Je suis + name.
+rule | نسأل صديقًا: Comment tu t'appelles ? | Ask a friend: Comment tu t'appelles ?
+rule | نسأل شخصًا لا نعرفه بأدب: Comment vous appelez-vous ? | Ask someone you don't know politely: Comment vous appelez-vous ?
+- Je m'appelle Lina. | اسمي لينا. | My name is Lina.
+- Comment tu t'appelles ? | ما اسمك؟ (لصديق) | What's your name? (to a friend)
+- Comment vous appelez-vous ? | ما اسم حضرتك؟ | What's your name? (formal)
+- Et toi ? | وأنت؟ | And you? (to a friend)
+- Et vous ? | وحضرتك؟ | And you? (formal)
+- Enchanté ! | تشرّفنا! | Nice to meet you!
+> Bonjour, je m'appelle Omar. | مرحبًا، اسمي عمر. | Hello, my name is Omar.
+> Moi, c'est Claire. Et toi ? | أنا كلير. وأنت؟ | I'm Claire. And you?
+? Je ___ Lina. | m'appelle / t'appelles / s'appelle | مع je نقول: je m'appelle. | With je we say: je m'appelle.
+? Comment tu ___ ? | t'appelles / m'appelle / s'appelle | مع tu نقول: tu t'appelles. | With tu we say: tu t'appelles.
+? ___ tu t'appelles ? | Comment / Bonjour / Merci | Comment تعني: كيف / ما. | Comment asks “how / what”.
+? Bonjour, je ___ Paul. | suis / vas / vais | Je suis Paul = أنا بول. | Je suis Paul = I am Paul.
+? Moi, c'est Hugo. Et ___ ? | toi / tu / je | بعد Et نقول toi لا tu. | After Et we say toi, not tu.
+? Je m'appelle Sara. – ___ ! | Enchanté / Au revoir / Bonne nuit | Enchanté = تشرّفنا. | Enchanté = nice to meet you.
+# Ça va ? | كيف الحال؟ | How are you?
+rule | Ça va ? سؤال عن الحال، والجواب: Ça va, merci. أو Ça va bien. | Ça va ? asks how someone is. Answer: Ça va, merci. or Ça va bien.
+rule | بشكل رسمي نسأل: Comment allez-vous ? والجواب: Je vais bien, merci. | Formally we ask: Comment allez-vous ? Answer: Je vais bien, merci.
+- Ça va ? | كيف الحال؟ | How are you?
+- Ça va bien, merci. | بخير، شكرًا. | I'm fine, thanks.
+- Comment allez-vous ? | كيف حال حضرتك؟ | How are you? (formal)
+- Très bien, et vous ? | بخير جدًا، وحضرتك؟ | Very well, and you?
+- Comme ci, comme ça. | نصف نصف. | So-so.
+- Ça ne va pas. | لست بخير. | I'm not well.
+> Salut Omar, ça va bien ? | أهلًا عمر، هل أنت بخير؟ | Hi Omar, are you well?
+> Je vais très bien, merci. | أنا بخير جدًا، شكرًا. | I'm very well, thank you.
+? Salut, ___ va ? | ça / je / tu | نقول دائمًا: Ça va ? | We always say: Ça va ?
+? Ça va ___, merci. | bien / bonjour / oui | bien = بخير. | bien = well, fine.
+? Comment ___-vous ? | allez / va / vais | مع vous: Comment allez-vous ? | With vous: Comment allez-vous ?
+? Je ___ bien, merci. | vais / va / allez | مع je: je vais bien. | With je: je vais bien.
+? Très bien, et ___, madame ? | vous / toi / tu | مع madame نستعمل vous. | With madame we use vous.
+? Ça va ? – Oui, ça va, ___. | merci / pardon / salut | بعد الجواب نشكر: merci. | After the answer we thank: merci.
+
+@words W2 | الحروف والأصوات والتهجئة | Letters, sounds and spelling
+le nom | الاسم، اسم العائلة | name, surname | Mon nom est Haddad. | اسم عائلتي حداد. | My surname is Haddad. | 🪪
+le prénom | الاسم الأول | first name | Mon prénom est Nour. | اسمي الأول نور. | My first name is Nour. | 👤
+une lettre | حرف | letter | C'est une lettre. | هذا حرف. | It's a letter. | 🔤
+un accent | علامة على الحرف (é, è, ê) | accent (é, è, ê) | Il y a un accent sur le e. | توجد علامة على حرف e. | There is an accent on the e. | ✍️
+un café | قهوة (é تُلفظ مثل ay قصيرة) | coffee (é sounds like “ay”) | Un café, s'il vous plaît. | قهوة من فضلك. | A coffee, please. | ☕
+une école | مدرسة (é في أول الكلمة) | school (starts with é) | L'école est grande. | المدرسة كبيرة. | The school is big. | 🏫
+la mère | الأم (è صوت مفتوح) | mother (è is an open sound) | Ma mère s'appelle Rana. | اسم أمي رنا. | My mother's name is Rana. | 👩
+le garçon | الولد (ç تُلفظ س) | boy (ç sounds like s) | Le garçon s'appelle Paul. | اسم الولد بول. | The boy's name is Paul. | 👦
+la rue | الشارع (u صوت بين أو وإي) | street (u is said with round lips) | La rue est belle. | الشارع جميل. | The street is beautiful. | 🛣️
+trois | ثلاثة (oi تُلفظ وا) | three (oi sounds like “wa”) | Il a trois ans. | عمره ثلاث سنوات. | He is three years old. | 3️⃣
+le chat | القط (ch تُلفظ ش) | cat (ch sounds like “sh”) | Le chat est noir. | القط أسود. | The cat is black. | 🐱
+épeler | يتهجّى | to spell | Tu peux épeler, s'il te plaît ? | هل يمكنك أن تتهجّى من فضلك؟ | Can you spell it, please? | 🔡
+* Mon {prénom} est Omar. | اسمي الأول عمر. | My first name is Omar.
+* Comment ça {s'écrit} ? | كيف تُكتب؟ | How is it spelled?
+* {Ça} s'écrit H-U-G-O. | تُكتب: H-U-G-O. | It's spelled H-U-G-O.
+* C'est avec un {accent} ? | هل هي مع علامة؟ | Is it with an accent?
+* Je m'appelle Zoé, avec un {accent}. | اسمي زوي، مع علامة على الحرف. | My name is Zoé, with an accent.
+* Vous pouvez {épeler} votre nom ? | هل يمكن لحضرتك تهجئة اسمك؟ | Can you spell your name?
+
+@lesson G1 | Être : je suis, tu es, il est | فعل الكون être | The verb être (to be)
+intro | être (يكون) أهم فعل في الفرنسية. في العربية نقول «أنا طالب» بلا فعل، لكن في الفرنسية الفعل ضروري: Je suis étudiant. | être (to be) is the most important verb in French: je suis = I am. It changes with each person.
+sum | فعل être: je suis، tu es، il/elle est، nous sommes، vous êtes، ils/elles sont. | The verb être: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont.
+# je, tu, il, elle | أنا، أنت، هو، هي | I, you, he, she
+rule | مع المفرد: je suis، tu es، il est، elle est. | In the singular: je suis, tu es, il est, elle est.
+rule | on تعني «نحن» في الكلام اليومي، وتأخذ est: on est prêts. | on means “we” in everyday speech and takes est: on est prêts.
+- je suis | أنا (أكون) | I am
+- tu es | أنت | you are
+- il est | هو | he is
+- elle est | هي | she is
+- on est | نحن (في الكلام اليومي) | we are (everyday speech)
+> Je suis étudiant à Amman. | أنا طالب في عمّان. | I am a student in Amman.
+> Elle est professeure de français. | هي معلّمة لغة فرنسية. | She is a French teacher.
+? Je ___ étudiant. | suis / es / est | je suis. | je suis.
+? Tu ___ de Paris ? | es / est / suis | tu es. | tu es.
+? Il ___ médecin. | est / es / sont | il est. | il est.
+? Lina ___ jordanienne. | est / es / suis | Lina = elle، إذن: est. | Lina = elle, so: est.
+? Omar, tu ___ prêt ? | es / est / êtes | نخاطب عمر بـ tu: tu es. | We talk to Omar with tu: tu es.
+? Paul et moi, on ___ amis. | est / es / suis | on تأخذ est دائمًا. | on always takes est.
+# nous, vous, ils, elles | نحن، أنتم، هم، هن | we, you, they
+rule | مع الجمع: nous sommes، vous êtes، ils sont، elles sont. | In the plural: nous sommes, vous êtes, ils sont, elles sont.
+rule | ils لمجموعة رجال أو مجموعة مختلطة، وelles لمجموعة نساء فقط. | ils is for men or a mixed group; elles is for women only.
+- nous sommes | نحن | we are
+- vous êtes | أنتم / حضرتك | you are (plural or formal)
+- ils sont | هم | they are (men or mixed)
+- elles sont | هن | they are (women)
+- Vous êtes prêts ? | هل أنتم جاهزون؟ | Are you ready?
+> Nous sommes en classe. | نحن في الصف. | We are in class.
+> Paul et Claire sont français. | بول وكلير فرنسيان. | Paul and Claire are French.
+? Nous ___ amis. | sommes / êtes / sont | nous sommes. | nous sommes.
+? Vous ___ madame Martin ? | êtes / sommes / es | vous êtes. | vous êtes.
+? Paul et Hugo ___ en classe. | sont / est / sommes | Paul et Hugo = ils، إذن: sont. | Paul et Hugo = ils, so: sont.
+? Emma et Claire sont ici : ___ sont ici. | elles / ils / nous | امرأتان: elles. | Two women: elles.
+? Omar et Lina sont à Paris : ___ sont à Paris. | ils / elles / vous | مجموعة مختلطة: ils. | A mixed group: ils.
+? Toi et Omar, vous ___ en retard ! | êtes / sont / sommes | أنت وعمر = vous. | You and Omar = vous.
+
+@lesson G2 | Tu ou vous ? | tu أم vous؟ | tu or vous?
+intro | في الفرنسية كلمتان لمخاطبة شخص واحد: tu للأصدقاء والعائلة، وvous للاحترام ولمن لا نعرفه. | French has two words for “you”: tu for friends and family, vous for respect and people you don't know.
+sum | tu مع الأصدقاء والعائلة، vous للرسمي وللجمع. ومعهما: s'il te plaît / s'il vous plaît. | tu with friends and family, vous for formal and for groups. With them: s'il te plaît / s'il vous plaît.
+# Avec qui ? | مع من؟ | With whom?
+rule | tu: صديق، أخ، طفل، زميل في الصف. | tu: a friend, a brother or sister, a child, a classmate.
+rule | vous: شخص لا نعرفه، المدير، البائع، الطبيب. وأيضًا أكثر من شخص. | vous: a stranger, the boss, a shop assistant, a doctor. Also more than one person.
+- Tu es étudiant ? | هل أنت طالب؟ (لصديق) | Are you a student? (to a friend)
+- Vous êtes étudiant ? | هل حضرتك طالب؟ | Are you a student? (formal)
+- monsieur | سيد، سيدي | sir, Mr
+- madame | سيدة، سيدتي | madam, Mrs
+- les enfants | الأطفال | the children
+> Pardon madame, vous êtes française ? | عفوًا سيدتي، هل حضرتك فرنسية؟ | Excuse me madam, are you French?
+> Les enfants, vous êtes prêts ? | يا أطفال، هل أنتم جاهزون؟ | Children, are you ready?
+? Bonjour monsieur, ___ êtes le directeur ? | vous / tu / je | شخص رسمي: vous. | A formal person: vous.
+? Salut Hugo, ___ es en classe ? | tu / vous / il | صديق: tu. | A friend: tu.
+? Paul et Emma, ___ êtes où ? | vous / tu / elles | شخصان: vous. | Two people: vous.
+? Maman, ___ es là ? | tu / vous / nous | مع العائلة: tu. | With family: tu.
+? Docteur, vous ___ là demain ? | êtes / es / est | vous êtes. | vous êtes.
+? Pardon ___, vous êtes de Lyon ? | madame / maman / salut | مع vous نقول madame. | With vous we say madame.
+# S'il te plaît, s'il vous plaît | من فضلك | Please
+rule | الكلمات الصغيرة تتبع tu أو vous: s'il te plaît / s'il vous plaît، et toi / et vous. | Small words follow tu or vous: s'il te plaît / s'il vous plaît, et toi / et vous.
+rule | Salut للأصدقاء فقط، وBonjour تصلح للجميع. | Salut is for friends only; Bonjour works with everyone.
+- s'il te plaît | من فضلك (مع tu) | please (with tu)
+- s'il vous plaît | من فضلك (مع vous) | please (with vous)
+- ton nom | اسمك (مع tu) | your name (with tu)
+- votre nom | اسم حضرتك (مع vous) | your name (with vous)
+- Bonne journée ! | نهارك سعيد! | Have a good day!
+> Votre nom, s'il vous plaît ? | اسم حضرتك من فضلك؟ | Your name, please?
+> Merci madame, et bonne journée ! | شكرًا سيدتي، ونهارك سعيد! | Thank you madam, and have a good day!
+? Un café, monsieur, s'il ___ plaît. | vous / te / tu | مع monsieur: s'il vous plaît. | With monsieur: s'il vous plaît.
+? Omar, un stylo, s'il ___ plaît ! | te / vous / toi | مع صديق: s'il te plaît. | With a friend: s'il te plaît.
+? Je vais bien, madame. Et ___ ? | vous / toi / te | رسمي: et vous ? | Formal: et vous ?
+? Monsieur, ___ nom, s'il vous plaît ? | votre / ton / tu | مع vous: votre. | With vous: votre.
+? Hugo, c'est quoi ___ nom ? | ton / votre / toi | مع tu: ton. | With tu: ton.
+? ___, monsieur le directeur ! | Bonjour / Salut / Toi | مع المدير: Bonjour. | With the director: Bonjour.
+
+@lesson R1 | Lecture : Le premier jour | نص للقراءة: اليوم الأول | Reading: The first day
+intro | لينا في أول يوم في دورة الفرنسية. نقرأ الحوار ونفهم من يتكلم وكيف يتعارفون. | It is Lina's first day in the French course. We read the dialogue and see how people meet.
+sum | فهمنا حوار اليوم الأول، وصرنا نستعمل جمله لنتعارف. | We understood the first-day dialogue and can reuse its sentences to meet people.
+# En classe | في الصف | In class
+rule | اقرأ الحوار سطرًا سطرًا. لاحظ متى يقولون tu ومتى يقولون vous. | Read the dialogue line by line. Notice when they say tu and when they say vous.
+- la classe | الصف | class, classroom
+- je suis en retard | أنا متأخر | I'm late
+- ce n'est pas grave | لا بأس | it doesn't matter
+- à côté de moi | بجانبي | next to me
+> Lina : Bonjour, madame. Je suis en retard, pardon ! | لينا: صباح الخير سيدتي. أنا متأخرة، عفوًا! | Lina: Hello, madam. I'm late, sorry!
+> Mme Martin : Ce n'est pas grave. Comment vous appelez-vous ? | السيدة مارتان: لا بأس. ما اسم حضرتك؟ | Mrs Martin: It doesn't matter. What's your name?
+> Lina : Je m'appelle Lina Haddad. | لينا: اسمي لينا حداد. | Lina: My name is Lina Haddad.
+> Mme Martin : Bienvenue, Lina ! Voici Omar. | السيدة مارتان: أهلًا وسهلًا يا لينا! هذا عمر. | Mrs Martin: Welcome, Lina! This is Omar.
+> Omar : Salut Lina ! Tu es à côté de moi. Ça va ? | عمر: أهلًا لينا! أنت بجانبي. كيف الحال؟ | Omar: Hi Lina! You're next to me. How are you?
+> Lina : Ça va bien, merci. Et toi ? | لينا: بخير، شكرًا. وأنت؟ | Lina: I'm fine, thanks. And you?
+? Lina est en ___. | retard / avance / vacances | Lina: Je suis en retard. | Lina: Je suis en retard.
+? La professeure s'appelle Mme ___. | Martin / Haddad / Claire | Mme Martin. | Mme Martin.
+? Le nom de Lina est ___. | Haddad / Martin / Omar | Je m'appelle Lina Haddad. | Je m'appelle Lina Haddad.
+? Omar est à côté de ___. | Lina / Mme Martin / Paul | Tu es à côté de moi. | Tu es à côté de moi.
+? Mme Martin dit « ___ » à Lina. | vous / tu / toi | Comment vous appelez-vous ? | Comment vous appelez-vous ?
+? Omar dit « ___ » à Lina. | tu / vous / madame | Tu es à côté de moi. | Tu es à côté de moi.
+# On parle comme Lina et Omar | نتكلم مثل لينا وعمر | Let's talk like Lina and Omar
+rule | نستعمل جمل الحوار: نعتذر عن التأخر، ونقدّم شخصًا بـ Voici، ونسأل عن الحال. | We reuse the dialogue: say sorry for being late, introduce someone with Voici, ask how they are.
+- Bienvenue ! | أهلًا وسهلًا! | Welcome!
+- Voici Omar. | هذا عمر. | This is Omar.
+- Pardon ! | عفوًا! | Sorry!
+- Et toi ? | وأنت؟ | And you?
+> Pardon, je suis en retard. | عفوًا، أنا متأخر. | Sorry, I'm late.
+> Voici Claire, elle est française. | هذه كلير، هي فرنسية. | This is Claire, she is French.
+> Bienvenue en classe, Omar ! | أهلًا بك في الصف يا عمر! | Welcome to the class, Omar!
+? ___ Paul, il est français. | Voici / Pardon / Merci | Voici = هذا / هذه (للتقديم). | Voici = this is (to introduce).
+? Je suis en ___, pardon ! | retard / classe / bien | en retard = متأخر. | en retard = late.
+? Ce n'est pas ___. | grave / bien / retard | Ce n'est pas grave = لا بأس. | Ce n'est pas grave = it doesn't matter.
+? ___, Lina ! Entrez ! | Bienvenue / Au revoir / Bonne nuit | Bienvenue = أهلًا وسهلًا. | Bienvenue = welcome.
+? Ça va bien, merci. Et ___ ? | toi / tu / te | Et toi ? | Et toi ?
+
+@lesson Q1 | Révision : unité 1 | مراجعة الوحدة 1 | Review: unit 1
+intro | مراجعة التحيات والتعارف، وفعل être، والفرق بين tu وvous. | Review of greetings, introductions, the verb être, and tu or vous.
+sum | راجعنا الوحدة 1. التالي: البلاد والجنسيات والأرقام. | Unit 1 reviewed. Next: countries, nationalities and numbers.
+words
+# Être, tu et vous | être وtu وvous | être, tu and vous
+rule | تذكّر صور être الست، واختر tu أو vous حسب الشخص. | Remember the six forms of être, and choose tu or vous for the person.
+- je suis, tu es | أنا، أنت | I am, you are
+- il est, elle est | هو، هي | he is, she is
+- nous sommes, vous êtes | نحن، أنتم | we are, you are
+- ils sont, elles sont | هم، هن | they are
+> Vous êtes monsieur Haddad ? | هل حضرتك السيد حداد؟ | Are you Mr Haddad?
+> Nous sommes amis, on dit « tu ». | نحن أصدقاء، نقول «tu». | We are friends, we say “tu”.
+? Bonjour, je ___ Nour. | m'appelle / s'appelle / t'appelles | je m'appelle. | je m'appelle.
+? Ils ___ de Marseille. | sont / est / êtes | ils sont. | ils sont.
+? Elle ___ en classe. | est / es / sont | elle est. | elle est.
+? Nous ___ en retard ! | sommes / sont / êtes | nous sommes. | nous sommes.
+? Madame, comment allez-___ ? | vous / tu / toi | رسمي: vous. | Formal: vous.
+? Il est vingt-deux heures. ___, monsieur ! | Bonsoir / Bonjour / Merci | الساعة العاشرة مساءً: Bonsoir. | It's 10 p.m.: Bonsoir.
+? À ___, Paul ! On est en classe demain. | demain / merci / bien | À demain = إلى الغد. | À demain = see you tomorrow.
+? Tu ___ prête, Emma ? | es / est / suis | tu es. | tu es.

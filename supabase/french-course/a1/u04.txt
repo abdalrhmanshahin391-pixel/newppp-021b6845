@@ -1,0 +1,206 @@
+@unit 4 | الأشياء من حولي | Things around me
+
+@words W1 | في الصف والحقيبة | In class and in my bag
+un livre | كتاب | book | C'est un livre de français. | هذا كتاب فرنسي. | It's a French book. | 📕
+un cahier | دفتر | notebook | Mon cahier est bleu. | دفتري أزرق. | My notebook is blue. | 📓
+un stylo | قلم حبر | pen | Tu as un stylo ? | هل معك قلم؟ | Do you have a pen? | 🖊️
+un crayon | قلم رصاص | pencil | Le crayon est sur la table. | قلم الرصاص على الطاولة. | The pencil is on the table. | ✏️
+une gomme | ممحاة | rubber, eraser | Voici une gomme. | هذه ممحاة. | Here is an eraser. | 🧽
+un sac | حقيبة | bag | Mon sac est lourd. | حقيبتي ثقيلة. | My bag is heavy. | 🎒
+une table | طاولة | table | La table est grande. | الطاولة كبيرة. | The table is big. | 🪵
+une chaise | كرسي | chair | Il y a une chaise ici. | يوجد كرسي هنا. | There is a chair here. | 🪑
+un ordinateur | حاسوب | computer | Mon ordinateur est vieux. | حاسوبي قديم. | My computer is old. | 💻
+une fenêtre | نافذة | window | La fenêtre est ouverte. | النافذة مفتوحة. | The window is open. | 🪟
+une porte | باب | door | La porte est fermée. | الباب مغلق. | The door is closed. | 🚪
+le tableau | اللوح | board | Regardez le tableau. | انظروا إلى اللوح. | Look at the board. | 🧑‍🏫
+* Qu'est-ce que {c'est} ? | ما هذا؟ | What is this?
+* C'est {un} dictionnaire. | هذا قاموس. | It's a dictionary.
+* Il y a des {livres} dans mon sac. | توجد كتب في حقيبتي. | There are books in my bag.
+* Où est mon {stylo} ? | أين قلمي؟ | Where is my pen?
+* {Ouvrez} vos livres, s'il vous plaît. | افتحوا كتبكم من فضلكم. | Open your books, please.
+* La {fenêtre} est à gauche. | النافذة على اليسار. | The window is on the left.
+
+@lesson S1 | Qu'est-ce que c'est ? | ما هذا؟ | What is this?
+intro | نسأل عن اسم الأشياء بالفرنسية، ونفهم كلام المعلّم في الصف. | We ask what things are called in French and understand what the teacher says in class.
+sum | صرنا نسأل Qu'est-ce que c'est ? ونجيب C'est un… / C'est une… | We can ask Qu'est-ce que c'est ? and answer C'est un… / C'est une…
+# C'est un livre. | هذا كتاب | It's a book
+rule | السؤال: Qu'est-ce que c'est ? والجواب: C'est un livre. وللجمع: Ce sont des livres. | Question: Qu'est-ce que c'est ? Answer: C'est un livre. Plural: Ce sont des livres.
+rule | لنسأل عن كلمة: Comment on dit … en français ? | To ask for a word: Comment on dit … en français ?
+- Qu'est-ce que c'est ? | ما هذا؟ | What is this?
+- C'est un sac. | هذه حقيبة. | It's a bag.
+- Ce sont des clés. | هذه مفاتيح. | These are keys.
+- Comment on dit ça en français ? | كيف نقول هذا بالفرنسية؟ | How do you say this in French?
+- Qui est-ce ? | من هذا؟ | Who is it?
+> Qu'est-ce que c'est ? C'est un dictionnaire. | ما هذا؟ هذا قاموس. | What is this? It's a dictionary.
+> Ce sont des livres de français. | هذه كتب فرنسية. | These are French books.
+? Qu'est-ce que ___ ? | c'est / tu / est | Qu'est-ce que c'est ? | Qu'est-ce que c'est ?
+? C'est ___ stylo. | un / une / des | stylo مذكر: un. | stylo is masculine: un.
+? C'est ___ chaise. | une / un / des | chaise مؤنث: une. | chaise is feminine: une.
+? Ce ___ des clés. | sont / est / êtes | جمع: Ce sont. | Plural: Ce sont.
+? Comment on ___ « table » en arabe ? | dit / dis / disent | on dit = نقول. | on dit = we say.
+? Qui est-ce ? – C'est ___. | Omar / un sac / une gomme | Qui تسأل عن شخص. | Qui asks about a person.
+# En classe | في الصف | In class
+rule | هذه جمل يقولها المعلّم كل يوم: Écoutez ! Répétez ! Lisez ! | Your teacher says these every day: Écoutez ! Répétez ! Lisez !
+rule | وهذه جمل يقولها الطالب: Je ne comprends pas. Vous pouvez répéter ? | And the student says: Je ne comprends pas. Vous pouvez répéter ?
+- Écoutez ! | استمعوا! | Listen!
+- Répétez ! | أعيدوا! | Repeat!
+- Ouvrez le livre. | افتحوا الكتاب. | Open the book.
+- Vous pouvez répéter ? | هل يمكنك أن تعيد؟ | Can you repeat?
+- Je ne sais pas. | لا أعرف. | I don't know.
+> Pardon, vous pouvez répéter, s'il vous plaît ? | عفوًا، هل يمكنك أن تعيد من فضلك؟ | Sorry, can you repeat, please?
+> Ouvrez le livre à la page dix. | افتحوا الكتاب على الصفحة العاشرة. | Open the book at page ten.
+? ___ le livre à la page vingt. | Ouvrez / Écoutez / Répétez | نفتح الكتاب: Ouvrez. | We open a book: Ouvrez.
+? Vous ___ répéter, s'il vous plaît ? | pouvez / peut / êtes | vous pouvez. | vous pouvez.
+? Je ne ___ pas. | sais / sait / savez | je ne sais pas. | je ne sais pas.
+? ___ le dialogue sur l'ordinateur. | Écoutez / Ouvrez / Fermez | نستمع إلى الحوار: Écoutez. | We listen to a dialogue: Écoutez.
+? Qu'est-ce que ça ___ dire ? | veut / peut / fait | ça veut dire = يعني. | ça veut dire = it means.
+? Page ___, s'il vous plaît. | douze / bleu / ouvert | بعد page رقم. | After page comes a number.
+
+@words W2 | الألوان والأشياء اليومية | Colours and everyday things
+rouge | أحمر | red | La voiture est rouge. | السيارة حمراء. | The car is red. | 🔴
+bleu | أزرق | blue | Le ciel est bleu. | السماء زرقاء. | The sky is blue. | 🔵
+vert | أخضر | green | L'arbre est vert. | الشجرة خضراء. | The tree is green. | 🟢
+jaune | أصفر | yellow | Le citron est jaune. | الليمونة صفراء. | The lemon is yellow. | 🟡
+noir | أسود | black | Mon chat est noir. | قطي أسود. | My cat is black. | ⚫
+blanc | أبيض (لا نلفظ c) | white (silent c) | Le papier est blanc. | الورق أبيض. | The paper is white. | ⚪
+un téléphone | هاتف | phone | Mon téléphone est noir. | هاتفي أسود. | My phone is black. | 📱
+une clé | مفتاح | key | Où est la clé ? | أين المفتاح؟ | Where is the key? | 🔑
+un parapluie | مظلة | umbrella | J'ai un parapluie rouge. | عندي مظلة حمراء. | I have a red umbrella. | ☂️
+une montre | ساعة يد | watch | Ta montre est belle. | ساعتك جميلة. | Your watch is beautiful. | ⌚
+un portefeuille | محفظة | wallet | Mon portefeuille est dans le sac. | محفظتي في الحقيبة. | My wallet is in the bag. | 👛
+une bouteille | زجاجة | bottle | C'est une bouteille d'eau. | هذه زجاجة ماء. | It's a bottle of water. | 🍼
+* De quelle {couleur} est ton sac ? | ما لون حقيبتك؟ | What colour is your bag?
+* Ma montre est {noire}. | ساعتي سوداء. | My watch is black.
+* J'ai une clé {dans} mon sac. | معي مفتاح في حقيبتي. | I have a key in my bag.
+* C'est le {téléphone} de Paul. | هذا هاتف بول. | It's Paul's phone.
+* La porte est {blanche}. | الباب أبيض. | The door is white.
+* Mes {clés} sont sur la table. | مفاتيحي على الطاولة. | My keys are on the table.
+
+@lesson G1 | Un, une, des / le, la, les | أدوات النكرة والتعريف | Indefinite and definite articles
+intro | كل اسم في الفرنسية مذكر أو مؤنث، ونضع قبله أداة. un / une / des للنكرة، وle / la / les للتعريف مثل «الـ». | Every French noun is masculine or feminine and needs an article: un / une / des (a, some) or le / la / les (the).
+sum | نكرة: un، une، des. تعريف: le، la، l'، les. احفظ الاسم دائمًا مع أداته. | Indefinite: un, une, des. Definite: le, la, l', les. Always learn a noun with its article.
+# un, une, des | نكرة | a, an, some
+rule | un مع المذكر، une مع المؤنث، des مع الجمع: un livre، une table، des livres. | un for masculine, une for feminine, des for plural: un livre, une table, des livres.
+rule | الجمع غالبًا بإضافة s لا يُلفظ، فنسمع الفرق في الأداة: un livre / des livres. | The plural usually adds a silent s, so you hear the difference in the article: un livre / des livres.
+- un sac | حقيبة | a bag
+- une clé | مفتاح | a key
+- des sacs | حقائب | (some) bags
+- des clés | مفاتيح | (some) keys
+- un ami | صديق | a friend
+> J'ai un stylo et une gomme. | معي قلم وممحاة. | I have a pen and an eraser.
+> Il y a des photos sur la table. | توجد صور على الطاولة. | There are photos on the table.
+? C'est ___ montre. | une / un / des | montre مؤنث. | montre is feminine.
+? C'est ___ parapluie. | un / une / des | parapluie مذكر. | parapluie is masculine.
+? J'ai ___ livres. | des / un / une | جمع: des. | Plural: des.
+? Tu as ___ ordinateur ? | un / une / des | ordinateur مذكر. | ordinateur is masculine.
+? Ce sont ___ étudiantes. | des / une / un | بعد Ce sont: des. | After Ce sont: des.
+? Il y a ___ fenêtre dans la classe. | une / un / des | fenêtre مؤنث مفرد. | fenêtre is feminine singular.
+# le, la, l', les | «الـ» التعريف | the
+rule | le مع المذكر، la مع المؤنث، les مع الجمع. وقبل حرف علة أو h: l' : l'école، l'homme. | le masculine, la feminine, les plural. Before a vowel or h: l': l'école, l'homme.
+rule | أول مرة نقول un، ثم عندما نعرف الشيء نقول le: C'est un sac. Le sac est noir. | First mention: un. When we know which one: le. C'est un sac. Le sac est noir.
+- le livre | الكتاب | the book
+- la porte | الباب | the door
+- l'école | المدرسة | the school
+- l'ordinateur | الحاسوب | the computer
+- les clés | المفاتيح | the keys
+> Voici un sac. Le sac est noir. | هذه حقيبة. الحقيبة سوداء. | Here is a bag. The bag is black.
+> L'école de ma fille est petite. | مدرسة ابنتي صغيرة. | My daughter's school is small.
+? ___ porte est fermée. | La / Le / Les | porte مؤنث. | porte is feminine.
+? ___ tableau est noir. | Le / La / Les | tableau مذكر. | tableau is masculine.
+? ___ clés sont dans le sac. | Les / La / Le | جمع: Les. | Plural: Les.
+? ___ de Nour est grande. | L'école / La école / Le école | قبل حرف علة: l'. | Before a vowel: l'.
+? C'est un chat. ___ chat s'appelle Mimi. | Le / Un / La | صرنا نعرف القط: Le. | Now we know the cat: Le.
+? ___ enfants sont en classe. | Les / Le / La | جمع: Les. | Plural: Les.
+
+@lesson G2 | Il y a | يوجد: il y a | There is, there are
+intro | il y a تعني «يوجد» للمفرد والجمع معًا، وللنفي نقول il n'y a pas de. | il y a means “there is” and “there are”. The negative is il n'y a pas de.
+sum | il y a + اسم للمفرد والجمع. النفي: il n'y a pas de. والمكان: dans، sur، sous. | il y a + noun, singular or plural. Negative: il n'y a pas de. Place: dans, sur, sous.
+# Il y a un livre sur la table. | يوجد كتاب على الطاولة | There is a book on the table
+rule | il y a لا تتغيّر: Il y a un livre. Il y a dix livres. | il y a never changes: Il y a un livre. Il y a dix livres.
+rule | للمكان: dans (في)، sur (على)، sous (تحت). | For place: dans (in), sur (on), sous (under).
+- Il y a un chat. | يوجد قط. | There is a cat.
+- Il y a dix chaises. | توجد عشرة كراسي. | There are ten chairs.
+- dans le sac | في الحقيبة | in the bag
+- sur la table | على الطاولة | on the table
+- sous la chaise | تحت الكرسي | under the chair
+> Il y a un ordinateur sur la table. | يوجد حاسوب على الطاولة. | There is a computer on the table.
+> Il y a trois livres dans mon sac. | توجد ثلاثة كتب في حقيبتي. | There are three books in my bag.
+? Il y ___ un sac ici. | a / est / ont | il y a. | il y a.
+? Il y a ___ fenêtres. | trois / une / la | fenêtres جمع. | fenêtres is plural.
+? Le stylo est ___ le sac. | dans / avec / à | في الحقيبة: dans. | In the bag: dans.
+? Le livre est ouvert ___ la table. | sur / sous / de | الكتاب المفتوح على الطاولة: sur. | The open book is on the table: sur.
+? Le chat dort ___ la chaise, on ne voit pas sa tête. | sous / en / de | لا نراه: تحت الكرسي، sous. | We can't see it: under the chair, sous.
+? Dans la classe, il y a ___ étudiants. | vingt / un / le | étudiants جمع. | étudiants is plural.
+# Il n'y a pas de… | لا يوجد… | There isn't, there aren't
+rule | في النفي تصير un / une / des كلها de: Il n'y a pas de chaise. | In the negative, un / une / des all become de: Il n'y a pas de chaise.
+rule | قبل حرف علة: d': Il n'y a pas d'ordinateur. | Before a vowel: d': Il n'y a pas d'ordinateur.
+rule | السؤال: Il y a un café ici ? أو Est-ce qu'il y a un café ici ? | Question: Il y a un café ici ? or Est-ce qu'il y a un café ici ?
+- Il n'y a pas de table. | لا توجد طاولة. | There is no table.
+- Il n'y a pas d'eau. | لا يوجد ماء. | There is no water.
+- Il y a un café ici ? | هل يوجد مقهى هنا؟ | Is there a café here?
+- Non, il n'y a pas de café. | لا، لا يوجد مقهى. | No, there is no café.
+> Il n'y a pas de fenêtre dans ma chambre. | لا توجد نافذة في غرفتي. | There is no window in my room.
+> Est-ce qu'il y a une école ici ? | هل توجد مدرسة هنا؟ | Is there a school here?
+? Il n'y a pas ___ chaise. | de / une / la | في النفي: de. | In the negative: de.
+? Il n'y a pas ___ ici. | d'ordinateur / de ordinateur / un ordinateur | قبل حرف علة: d'. | Before a vowel: d'.
+? Il ___ pas de porte. | n'y a / y a / n'a | il n'y a pas. | il n'y a pas.
+? Est-ce ___ y a un parking ? | qu'il / que / il | Est-ce qu'il y a… ? | Est-ce qu'il y a… ?
+? Il y a ___ café dans la rue ? | un / de / d' | في الإثبات والسؤال: un. | In a plain question: un.
+? Il n'y a pas ___ livres dans le sac. | de / des / les | des تصير de. | des becomes de.
+
+@lesson R1 | Lecture : Ma chambre | نص للقراءة: غرفتي | Reading: My room
+intro | كلير تصف غرفتها في ليون: ماذا يوجد فيها، وما الألوان، وأين الأشياء. | Claire describes her room in Lyon: what is in it, the colours and where things are.
+sum | فهمنا وصف غرفة كلير، وصرنا نصف غرفتنا بـ il y a والألوان. | We understood Claire's room and can describe ours with il y a and colours.
+# La chambre de Claire | غرفة كلير | Claire's room
+rule | اقرأ النص وتخيّل الغرفة: ماذا على المكتب؟ وماذا تحت السرير؟ | Read the text and picture the room: what is on the desk? What is under the bed?
+- le lit | السرير | the bed
+- le bureau | المكتب | the desk
+- le mur | الحائط | the wall
+- une plante | نبتة | a plant
+> Ma chambre est petite, mais elle est belle. | غرفتي صغيرة لكنها جميلة. | My room is small, but it's beautiful.
+> Les murs sont blancs et la porte est bleue. | الحيطان بيضاء والباب أزرق. | The walls are white and the door is blue.
+> Il y a un lit, un bureau et une chaise rouge. | يوجد سرير ومكتب وكرسي أحمر. | There is a bed, a desk and a red chair.
+> Sur le bureau, il y a mon ordinateur et des livres. | على المكتب حاسوبي وكتب. | On the desk there are my computer and some books.
+> Il y a une plante verte devant la fenêtre. | توجد نبتة خضراء أمام النافذة. | There is a green plant in front of the window.
+> Et sous le lit ? Il y a mon chat, bien sûr ! | وتحت السرير؟ قطي طبعًا! | And under the bed? My cat, of course!
+? La chambre de Claire est ___. | petite / grande / bleue | Ma chambre est petite. | Ma chambre est petite.
+? La porte est ___. | bleue / blanche / rouge | la porte est bleue. | la porte est bleue.
+? La chaise est ___. | rouge / verte / noire | une chaise rouge. | une chaise rouge.
+? L'ordinateur est sur le ___. | bureau / lit / mur | Sur le bureau. | Sur le bureau.
+? La plante est devant la ___. | fenêtre / porte / chaise | devant la fenêtre. | devant la fenêtre.
+? Le chat est ___ le lit. | sous / sur / devant | Et sous le lit ? | Et sous le lit ?
+# Décrire ma chambre | وصف غرفتي | Describing my room
+rule | اللون يأتي بعد الاسم ويتبع جنسه: un mur blanc، une porte blanche. | The colour comes after the noun and agrees with it: un mur blanc, une porte blanche.
+rule | rouge وjaune لا تتغيّران في المؤنث. | rouge and jaune do not change in the feminine.
+- un mur blanc | حائط أبيض | a white wall
+- une porte blanche | باب أبيض | a white door
+- une chaise verte | كرسي أخضر | a green chair
+- un sac rouge | حقيبة حمراء | a red bag
+> Il y a une chaise verte devant le bureau. | يوجد كرسي أخضر أمام المكتب. | There is a green chair in front of the desk.
+> Les murs de ma chambre sont jaunes. | حيطان غرفتي صفراء. | The walls of my room are yellow.
+? C'est une porte ___. | blanche / blanc / blancs | porte مؤنث: blanche. | porte is feminine: blanche.
+? J'ai un stylo ___. | noir / noire / noires | stylo مذكر: noir. | stylo is masculine: noir.
+? Les murs sont ___. | bleus / bleu / bleue | murs جمع مذكر. | murs is masculine plural.
+? Il y a une plante ___. | verte / vert / verts | plante مؤنث: verte. | plante is feminine: verte.
+? La voiture de Paul est ___. | rouge / rouges / noir | rouge لا تتغيّر، والمفرد بلا s. | rouge stays the same; singular has no s.
+
+@lesson Q1 | Révision : unité 4 | مراجعة الوحدة 4 | Review: unit 4
+intro | مراجعة أشياء الصف والألوان، والأدوات un وle، وil y a. | Review of classroom things and colours, the articles un and le, and il y a.
+sum | راجعنا الوحدة 4. التالي: اليوم والعمل مع أفعال -er. | Unit 4 reviewed. Next: my day and jobs with -er verbs.
+words
+# Les articles et il y a | الأدوات وil y a | Articles and il y a
+rule | الجديد أو غير المحدد: un، une، des. المعروف: le، la، l'، les. وفي النفي: de. | New or not specific: un, une, des. Known: le, la, l', les. In the negative: de.
+- un livre, le livre | كتاب، الكتاب | a book, the book
+- une clé, la clé | مفتاح، المفتاح | a key, the key
+- des sacs, les sacs | حقائب، الحقائب | bags, the bags
+- pas de livre | لا كتاب | no book
+> Où est la clé de la voiture ? | أين مفتاح السيارة؟ | Where is the car key?
+> Il n'y a pas de clé sur la table. | لا يوجد مفتاح على الطاولة. | There is no key on the table.
+? Qu'est-ce que c'est ? – C'est ___ gomme. | une / un / des | gomme مؤنث. | gomme is feminine.
+? ___ s'appelle Sami. | L'homme / Le homme / La homme | قبل h: l'homme. | Before h: l'homme.
+? Il y a ___ crayons dans le sac. | des / un / une | جمع: des. | Plural: des.
+? Il n'y a pas ___ stylo ici. | de / un / le | في النفي: de. | In the negative: de.
+? Ma montre est ___. | blanche / blanc / blancs | montre مؤنث. | montre is feminine.
+? Ouvrez ___ livre à la page trois. | le / la / les | livre مذكر. | livre is masculine.
+? ___ des photos de famille. | Ce sont / C'est / Il est | جمع: Ce sont. | Plural: Ce sont.
+? De quelle ___ est ta voiture ? | couleur / clé / page | نسأل عن اللون. | We ask about the colour.
