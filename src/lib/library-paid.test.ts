@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { browseLocal, NO_BROWSE, searchFromState, stateFromSearch, modeOf } from "./books.ts";
 import type { Book, BrowseState } from "./books.ts";
-import { regularDiscover, regularFacets, regularResult } from "./library-paid.ts";
+import { paidShelves, regularDiscover, regularFacets, regularResult } from "./library-paid.ts";
 
 const WORDS = "11111111-1111-4111-8111-111111111111";
 const NOVELS = "22222222-2222-4222-8222-222222222222";
@@ -104,4 +104,17 @@ test("the paid side has an address of its own", () => {
   assert.equal(modeOf(state), "paid");
   assert.deepEqual(searchFromState(state), { view: "paid" });
   assert.equal(stateFromSearch({ view: "other" }).view, null);
+});
+
+test("the paid side has a row for each category, then the books without one", () => {
+  const loose = book("paid-3", "33333333-3333-4333-8333-333333333333");
+  const rows = paidShelves([loose, ...paid], [{ id: NOVELS }, { id: WORDS }]);
+  assert.deepEqual(
+    rows.map((row) => [row.category?.id ?? null, list(row.books)]),
+    [
+      [WORDS, ["paid-1", "paid-2"]],
+      [null, ["paid-3"]],
+    ],
+  );
+  assert.deepEqual(paidShelves([], [{ id: WORDS }]), []);
 });

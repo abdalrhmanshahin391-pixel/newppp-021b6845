@@ -1215,24 +1215,20 @@ pictures). Black, white and greys only, on top of the home page's look below:
   books and the loading boxes dark too. Ratings keep their amber stars.
 - The site's top bar stays the white pill.
 
-**Regular and paid books (Dec 2026, the owner's request, `PaidBooks.tsx`, `paid-books.css`, under
-`.pw` and `.pd`).** Once a book is for sale the library has two sides, and two large buttons at the
-very top (one pill, 520px) go between them: «Regular books» fills white, «Paid books» fills with gold.
-The paid side has its own address (`/books?view=paid`). A paid book is on its own side only: shelves,
-lists, totals and filter counts on the regular side leave it out (`library-paid.ts`); a search and the
-favourites find it and mark it «Paid» once it is locked. With nothing for sale there are no buttons.
-- **The hall:** the library's black with warm light from above and faint fluting on the wall. Uzywa's
-  mark in a gold ring between two lines, «Books worth keeping.», one line, then the books: each stands
-  in an arched niche (the covers' own opening, two fine gold lines) under a soft lamp, in the colour of
-  its cloth, on a stone plinth with its name in gold. Two in a row from 700px, three from 1000px. Under
-  the niche: the Arabic name, level and pages, the price large, then «Buy the book» and «About the
-  book»; «Yours» with «Open the book» when bought; only «Open the book» while it is not locked. Three
-  short facts close the page.
-- **Gold is for what is sold and nothing else:** foil gradient `#b78a45 → #f1d9a2 → #a87d3c` on the
-  buttons with dark words, `#dcb974` lines, `#f7e6bd` prices. The book's window takes the same gold on
-  this side. No price shows before the owner sets one, and none is ever made up.
-- **Motion:** the lamps come on one after another and the books rise 18px (once); a book lifts 8px
-  under the pointer. Reduced motion: still.
+**Regular and paid books (Dec 2026, the owner's request, `PaidBooks.tsx`, `paid-books.css`).** Once a
+book is for sale the library has two sides, and two large buttons at the very top (one dark pill,
+520px, the open side white) go between them. The paid side (`/books?view=paid`) is the same black
+page and the same rows as the regular one, with its own title and no search or category pills: the
+owner turned down a gold hall with arches, so no design of its own, no gold, no colour. A paid book is
+on its own side only: shelves, lists, totals and filter counts on the regular side leave it out
+(`library-paid.ts`); a search and the favourites find it, with its price on it. With nothing for sale
+there are no buttons.
+- **The price is the one difference:** a white paper tag, cut to a point with a hole, over the outer
+  edge of the cover (18px bold figures; it lifts with the book). A bought book's tag is a tick and
+  «Yours». Under the title: the Arabic name, then one line, «Pay once, keep it», «Open it any time» or
+  «Opens with your plan». A book that is not locked yet has no tag, even when a price is set, so no
+  price shows for something that is not sold; none is ever made up. The book's window shows the price
+  and «Buy the book» in place of the reading buttons.
 - **Covers without words** (`scripts/german-vocab-books/build_covers.mjs`): woven cloth (green, blue,
   wine), gold foil lines and corner ornaments, and a paper-cut scene in an arched opening; Uzywa's mark
   in a gold ring at the foot. The title is always text beside the cover, never on it.

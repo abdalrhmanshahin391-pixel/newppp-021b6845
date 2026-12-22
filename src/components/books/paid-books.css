@@ -1,21 +1,10 @@
 /* ===========================================================================
-   The paid side of the library (PaidBooks.tsx), on the library's black. Regular books keep white
-   as their accent; everything that is sold is in the gold foil of the covers: the second button,
-   the hall's lines, prices and buttons. Each book stands in an arched niche (the covers' own
-   opening) under a warm light, in the colour of its cloth, on a stone plinth with its name cut in
-   gold. Nothing else on the page has a colour.
+   The paid books of the library (PaidBooks.tsx): the two buttons at the top, and the price on a
+   book. Everything else on the paid side is the library's own page (library-dark.css): black, white
+   and greys, the same rows.
    =========================================================================== */
-.pw,
-.pd,
-.lb-paid,
-.bk-paid {
-  --gold: #dcb974;
-  --gold-hi: #f7e6bd;
-  --gold-lo: #a37a3a;
-  --foil: linear-gradient(104deg, #b78a45, #f1d9a2 32%, #d8b36a 56%, #e9cc8e 74%, #a87d3c);
-}
 
-/* ── The two buttons ── */
+/* ── The two buttons: one dark pill, the open side white ── */
 .pw-bar {
   position: absolute;
   inset: 24px 16px auto;
@@ -38,39 +27,22 @@
   border: 1px solid rgb(255 255 255 / 0.14);
   border-radius: 999px;
   background: rgb(19 19 24 / 0.92);
-  box-shadow: 0 24px 50px -28px #000;
   font-family: var(--lb-font);
 }
-.pw[data-paid] {
-  border-color: rgb(220 185 116 / 0.42);
-}
-/* The filled half: white on the regular side, gold on the paid side. */
 .pw-thumb {
   position: absolute;
   inset-block: 5px;
   inset-inline-start: 5px;
   width: calc(50% - 5px);
-  overflow: hidden;
   border-radius: 999px;
   background: #fff;
-  transition: translate 460ms var(--lb-ease);
-}
-.pw-thumb::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: var(--foil);
-  opacity: 0;
-  transition: opacity 320ms ease;
+  transition: translate 420ms var(--lb-ease);
 }
 .pw[data-paid] .pw-thumb {
   translate: 100% 0;
 }
-.pw[dir="rtl"][data-paid] .pw-thumb {
+[dir="rtl"] .pw[data-paid] .pw-thumb {
   translate: -100% 0;
-}
-.pw[data-paid] .pw-thumb::after {
-  opacity: 1;
 }
 .pw-way {
   position: relative;
@@ -97,430 +69,66 @@
   line-height: 1.4;
   transition: color 260ms ease;
 }
-.pw-way.is-paid b {
-  color: var(--gold);
-  transition: color 260ms ease;
-}
-.pw-way[aria-pressed="true"],
-.pw-way.is-paid[aria-pressed="true"] b {
+.pw-way[aria-pressed="true"] {
   color: #121212;
 }
 .pw-way[aria-pressed="true"] span {
   color: #55555d;
 }
-.pw-way.is-paid[aria-pressed="true"] span {
-  color: #46320f;
-}
 .pw-way:focus-visible {
   outline: 2px solid #8db4ff;
   outline-offset: 3px;
 }
-@media (hover: hover) {
-  .pw-way[aria-pressed="false"]:hover {
-    color: #fff;
-  }
-  .pw-way.is-paid[aria-pressed="false"]:hover b {
-    color: var(--gold-hi);
-  }
-}
 
-/* A book that is sold, when a search or the favourites bring it up among the regular ones. */
-.bk-paid {
-  margin-top: 4px;
-  padding: 2px 9px;
-  border: 1px solid rgb(220 185 116 / 0.5);
-  border-radius: 999px;
-  color: var(--gold);
-  font-size: 12px;
-  font-weight: 500;
-}
-
-/* ── The hall ── */
-.pd {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-  padding: 134px 24px 96px;
-  color: #f5f5f7;
-  font-family: var(--lb-font);
-}
-/* Warm light from above, and the wall's fluting fading into the dark. */
-.pd::before,
-.pd::after {
-  content: "";
+/* ── The price tag: white paper, cut to a point with a hole, over the cover's outer edge ── */
+.pt {
   position: absolute;
-  z-index: -1;
-  pointer-events: none;
-}
-.pd::before {
-  inset: 0 0 auto;
-  height: 900px;
-  background:
-    radial-gradient(46% 330px at 50% 0, rgb(236 200 132 / 0.2), transparent),
-    radial-gradient(90% 760px at 50% 0, rgb(180 134 66 / 0.14), transparent);
-}
-.pd::after {
-  inset: 0;
-  background: repeating-linear-gradient(
-    90deg,
-    transparent 0 34px,
-    rgb(255 236 200 / 0.035) 34px 35px,
-    rgb(0 0 0 / 0.35) 35px 37px
-  );
-  background-position: 50% 0;
-  -webkit-mask-image: linear-gradient(#000, rgb(0 0 0 / 0.55) 60%, transparent);
-  mask-image: linear-gradient(#000, rgb(0 0 0 / 0.55) 60%, transparent);
-}
-.pd-head {
-  max-width: 760px;
-  margin: 0 auto;
-  text-align: center;
-}
-.pd-orn {
-  direction: ltr;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  color: var(--gold);
-}
-.pd-orn > span {
-  display: grid;
-  place-items: center;
-  width: 46px;
-  height: 46px;
-  border: 1px solid var(--gold);
-  border-radius: 50%;
-  outline: 1px solid rgb(220 185 116 / 0.35);
-  outline-offset: 4px;
-}
-.pd-orn i {
-  width: clamp(56px, 14vw, 150px);
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--gold));
-}
-.pd-orn i:last-child {
-  transform: scaleX(-1);
-}
-.lb .pd .pd-title {
-  margin: 26px 0 0;
-  color: #fff;
-  font:
-    420 clamp(36px, 5.6vw, 68px) / 1.08 "Uzyra Arabic",
-    "Google Sans Flex",
-    "Figtree",
-    sans-serif !important;
-  letter-spacing: -0.035em;
-  text-wrap: balance;
-}
-[lang="ar"] .lb .pd .pd-title,
-.lb .pd[dir="rtl"] .pd-title {
-  line-height: 1.3 !important;
-  letter-spacing: 0;
-}
-.pd-lead {
-  max-width: 46ch;
-  margin: 16px auto 0;
-  color: #c3bfb6;
-  font-size: 18px;
-  line-height: 1.6;
-  text-wrap: balance;
-}
-
-/* ── The niches ── */
-.pd-bays {
-  display: grid;
-  gap: 64px;
-  max-width: 1080px;
-  margin: 56px auto 0;
-  padding: 0;
-  list-style: none;
-}
-.pd-bay {
-  display: grid;
-  justify-items: center;
-  align-content: start;
-  min-width: 0;
-}
-.pd-niche {
-  --edge: 230px;
-  position: relative;
-  display: grid;
-  align-content: end;
-  justify-items: center;
-  overflow: hidden;
-  isolation: isolate;
-  width: min(100%, 440px);
-  height: 520px;
-  border: 1.5px solid transparent;
-  border-radius: var(--edge) var(--edge) 10px 10px;
-  background:
-    radial-gradient(
-        74% 50% at 50% 56%,
-        color-mix(in srgb, var(--cloth, #a67c3a) 88%, #000),
-        color-mix(in srgb, var(--cloth, #a67c3a) 34%, transparent) 60%,
-        transparent
-      )
-      padding-box,
-    linear-gradient(180deg, #100e12, #0b0a0d) padding-box,
-    linear-gradient(180deg, var(--gold-hi), var(--gold-lo) 46%, rgb(163 122 58 / 0.35)) border-box;
-}
-/* The depth of the opening, and a second fine line inside it. */
-.pd-niche::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: inherit;
-  box-shadow:
-    inset 0 40px 60px -14px rgb(0 0 0 / 0.75),
-    inset 34px 0 50px -22px rgb(0 0 0 / 0.85),
-    inset -34px 0 50px -22px rgb(0 0 0 / 0.85);
-}
-.pd-niche::after {
-  content: "";
-  position: absolute;
-  inset: 11px 11px 0;
-  z-index: -1;
-  border: 1px solid rgb(220 185 116 / 0.32);
-  border-bottom: 0;
-  border-radius: calc(var(--edge) - 11px) calc(var(--edge) - 11px) 0 0;
-}
-/* The lamp's light, falling on the book (the cone is cut first, then softened). */
-.pd-beam {
-  position: absolute;
-  inset: -20px 0 60px;
-  z-index: -1;
-  filter: blur(18px);
-  mix-blend-mode: screen;
-  animation: pd-light 1.5s ease-out calc(var(--i, 0) * 220ms + 150ms) backwards;
-}
-.pd-beam::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgb(255 240 208 / 0.8),
-    rgb(255 228 176 / 0.3) 50%,
-    rgb(255 226 170 / 0.12) 90%,
-    transparent
-  );
-  clip-path: polygon(43% 0, 57% 0, 96% 100%, 4% 100%);
-}
-@keyframes pd-light {
-  from {
-    opacity: 0;
-  }
-}
-.pd-book {
-  position: relative;
-  z-index: 1;
-  display: block;
-  margin-bottom: -4px;
-  padding: 0;
-  border: 0;
-  border-radius: 8px;
-  background: none;
-  cursor: pointer;
-  transition: transform 520ms var(--lb-ease);
-  animation: pd-rise 1.1s var(--lb-ease) calc(var(--i, 0) * 220ms + 100ms) backwards;
-}
-@keyframes pd-rise {
-  from {
-    opacity: 0;
-    translate: 0 18px;
-  }
-}
-.pd-book:focus-visible {
-  outline: 2px solid var(--gold-hi);
-  outline-offset: 10px;
-}
-.pd-book .bk-book {
-  --w: 210px;
-}
-.pd-book .bk-cover {
-  box-shadow:
-    0 1px 1px rgb(0 0 0 / 0.3),
-    0 0 46px -6px rgb(255 226 170 / 0.26);
-}
-.pd-book .bk-ground {
-  display: none;
-}
-/* The plinth: a lit top the book stands on, and a dark stone front with the name in gold. */
-.pd-plinth {
-  position: relative;
-  width: 100%;
-  padding-top: 26px;
-}
-.pd-plinth::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 auto;
-  height: 26px;
-  background:
-    radial-gradient(34% 90% at 50% 20%, rgb(0 0 0 / 0.75), transparent),
-    linear-gradient(180deg, #1c1917, #4d453b);
-  clip-path: polygon(11% 0, 89% 0, 100% 100%, 0 100%);
-}
-.lb .pd .pd-name {
-  display: grid;
-  place-items: center;
-  min-height: 74px;
-  margin: 0;
-  padding: 10px 26px;
-  border-top: 1.5px solid var(--gold);
-  background: linear-gradient(180deg, #221e1b, #131113);
-  color: var(--gold-hi);
-  font:
-    500 21px / 1.25 "Uzyra Arabic",
-    "Google Sans Flex",
-    "Figtree",
-    sans-serif !important;
-  letter-spacing: 0;
-  text-align: center;
-  text-wrap: balance;
-}
-@supports (-webkit-background-clip: text) {
-  .lb .pd .pd-name {
-    background:
-      var(--foil) text,
-      linear-gradient(180deg, #221e1b, #131113) border-box;
-    -webkit-text-fill-color: transparent;
-  }
-}
-
-/* ── Under each niche ── */
-.pd-info {
-  width: min(100%, 440px);
-  padding-top: 24px;
-  text-align: center;
-}
-.pd-alt {
-  color: #fff;
-  font-size: 21px;
-  font-weight: 500;
-  line-height: 1.45;
-}
-.pd-facts {
-  display: flex;
-  justify-content: center;
-  gap: 8px 14px;
-  margin-top: 6px;
-  color: #b6b1a7;
-  font-size: 16px;
-}
-.pd-facts span + span::before {
-  content: "";
-  display: inline-block;
-  width: 4px;
-  height: 4px;
-  margin-inline-end: 14px;
-  border-radius: 50%;
-  background: var(--gold-lo);
-  vertical-align: middle;
-}
-.pd-price {
-  margin-top: 18px;
-  color: var(--gold-hi);
-  font-size: 46px;
-  font-weight: 420;
-  letter-spacing: -0.03em;
-  line-height: 1;
-}
-.pd-yours {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 46px;
-  margin-top: 18px;
-  color: var(--gold-hi);
-  font-size: 20px;
-  font-weight: 500;
-}
-.pd-act {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-  margin-top: 22px;
-}
-.pd-btn,
-.lb-paid .bk-sheet .bk-btn.is-primary {
+  top: 14px;
+  right: -12px;
+  z-index: 3;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 9px;
-  min-height: 54px;
-  padding-inline: 28px;
-  border: 0;
-  border-radius: 999px;
-  background: var(--foil);
-  background-size: 160% 100%;
-  color: #1d1505;
-  font-family: var(--lb-font);
-  font-size: 17px;
-  font-weight: 550;
-  white-space: nowrap;
-  cursor: pointer;
-  transition: background-position 520ms var(--lb-ease);
-}
-.lb.lb-paid.lb-dark .bk-sheet .bk-btn.is-primary {
-  background: var(--foil);
-  background-size: 160% 100%;
-  color: #1d1505;
-}
-.pd-btn.is-quiet {
-  border: 1px solid rgb(220 185 116 / 0.42);
-  background: transparent;
-  color: var(--gold-hi);
-}
-.pd-btn:focus-visible {
-  outline: 2px solid var(--gold-hi);
-  outline-offset: 3px;
-}
-.lb-paid .bk-sheet .bk-price b {
-  color: var(--gold-hi);
-}
-.pd-none {
-  display: grid;
-  justify-items: center;
-  gap: 18px;
-  margin: 72px auto 40px;
-  color: #c3bfb6;
-  font-size: 18px;
-}
-
-/* ── What buying means ── */
-.pd-terms {
-  display: grid;
-  gap: 28px;
-  max-width: 1080px;
-  margin: 88px auto 0;
-  padding: 36px 0 0;
-  border-top: 1px solid rgb(220 185 116 / 0.28);
-  list-style: none;
-}
-.pd-terms li {
-  display: grid;
-  justify-items: center;
   gap: 4px;
-  text-align: center;
+  height: 34px;
+  padding: 0 12px 0 25px;
+  background: radial-gradient(circle at 13px 50%, transparent 3px, #fff 3.6px);
+  clip-path: polygon(0 50%, 11px 0, 100% 0, 100% 100%, 11px 100%);
+  color: #121212;
+  direction: ltr;
+  font:
+    700 18px/1 "Google Sans Flex",
+    "Uzyra Arabic",
+    "Figtree",
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
 }
-.pd-terms svg {
-  margin-bottom: 8px;
-  color: var(--gold);
-  stroke-width: 1.5;
+.pt[data-state="yours"] {
+  font-size: 14px;
+  letter-spacing: 0;
 }
-.pd-terms b {
-  font-size: 18px;
-  font-weight: 500;
+.pt-note {
+  width: 100%;
+  margin-top: 5px;
+  color: #f5f5f7;
+  font:
+    500 13px/1.4 "Uzyra Arabic",
+    "Google Sans Flex",
+    "Figtree",
+    sans-serif;
+  text-align: start;
 }
-.pd-terms span {
-  color: #b6b1a7;
-  font-size: 16px;
-  line-height: 1.5;
+/* A paid book says what it is in Arabic under its German name: both whole, never cut short, and
+   level with its neighbours. */
+.lb .bk-item:has(.pt-note) {
+  align-content: start;
+}
+.lb .bk-item:has(.pt-note) .bk-item-title {
+  max-height: none;
+  -webkit-line-clamp: 4;
+}
+.lb .bk-item-author.is-what {
+  white-space: normal;
 }
 
 /* The price in the book's own window (BookSheet). */
@@ -541,48 +149,12 @@
   font-size: 15px;
 }
 
-@media (hover: hover) {
-  .pd-book:hover {
-    transform: translateY(-8px);
-  }
-  .pd-btn:hover {
-    background-position: 100% 0;
-  }
-  .pd-btn.is-quiet:hover {
-    border-color: var(--gold);
-  }
-}
-@media (min-width: 700px) {
-  .pd-bays:not([data-count="1"]) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 64px 36px;
-  }
-  .pd-bays[data-count="3"] > :last-child {
-    grid-column: 1 / -1;
-  }
-  .pd-terms {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-@media (min-width: 1000px) {
-  .pd-bays[data-count="3"] {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    max-width: 1200px;
-  }
-  .pd-bays[data-count="3"] > :last-child {
-    grid-column: auto;
-  }
-}
 @media (max-width: 699px) {
   .pw-bar {
     top: 18px;
   }
-  .lb.lb-dark .lb-top[data-ways] .ph-hero,
-  .pd {
+  .lb.lb-dark .lb-top[data-ways] .ph-hero {
     padding-top: 116px;
-  }
-  .pd {
-    padding-inline: 16px;
   }
   .pw-way {
     min-height: 58px;
@@ -590,26 +162,9 @@
   .pw-way b {
     font-size: 16px;
   }
-  .pd-bays {
-    margin-top: 40px;
-  }
-  .pd-niche {
-    --edge: 180px;
-    width: min(100%, 360px);
-    height: 456px;
-  }
-  .pd-book .bk-book {
-    --w: 184px;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
-  .pw-thumb,
-  .pd-book,
-  .pd-btn {
+  .pw-thumb {
     transition: none;
-  }
-  .pd-beam,
-  .pd-book {
-    animation: none;
   }
 }

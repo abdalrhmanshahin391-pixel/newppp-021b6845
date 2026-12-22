@@ -1,4 +1,4 @@
-import { useState, type ReactElement } from "react";
+import { useState, type ReactElement, type ReactNode } from "react";
 import { UzyraMark } from "@/components/brand/UzyraMark";
 import { CATEGORY_COLORS, type Book, type CategoryColor, type CategoryIcon } from "@/lib/books";
 
@@ -53,6 +53,7 @@ export function BookObject({
   size = "md",
   showLevel = true,
   progress,
+  tag,
 }: {
   book: Pick<Book, "title" | "author" | "cover_url" | "level">;
   color?: CategoryColor;
@@ -60,6 +61,8 @@ export function BookObject({
   showLevel?: boolean;
   /** 0–100: how far the reader got (a thin bar under the book). */
   progress?: number;
+  /** Something fixed to the cover that moves with it (a price tag). */
+  tag?: ReactNode;
 }) {
   const [failed, setFailed] = useState(false);
   const tone = CATEGORY_COLORS[color];
@@ -93,6 +96,7 @@ export function BookObject({
           )}
         </span>
         {showLevel && <span className="bk-level">{book.level}</span>}
+        {tag}
       </span>
       {progress !== undefined && progress > 0 && (
         <span className="bk-progress" aria-hidden="true">

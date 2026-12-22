@@ -1,11 +1,12 @@
 // The regular side of the library, once some books are sold one by one: the same shelves, lists and
-// counts without the paid books, which have a side of their own (PaidBooks.tsx). A search and the
+// counts without the paid books, which have a side of their own (PaidBooks.tsx, in rows from `paidShelves`). A search and the
 // favourites still find them. Pure: no DOM, no network. The database's answers count every
 // published book, so a list's total and its filter counts lose the paid books that match it too.
 import {
   browseLocal,
   modeOf,
   type Book,
+  type BookCategory,
   type BrowseResult,
   type BrowseState,
   type Facets,
@@ -89,4 +90,21 @@ export function regularResult<R extends BrowseResult>(
     total: Math.max(items.length, result.total - theirs),
     facets: regularFacets(result.facets, paid, state),
   };
+}
+
+/** The paid side's rows: one per category in the library's order, then books without one. */
+export function paidShelves<C extends Pick<BookCategory, "id">>(
+  paid: Book[],
+  categories: C[],
+): { category: C | null; books: Book[] }[] {
+  const rows: { category: C | null; books: Book[] }[] = categories.map((category) => ({
+    category,
+    books: paid.filter((book) => book.category_id === category.id),
+  }));
+  const known = new Set(categories.map((c) => c.id));
+  rows.push({
+    category: null,
+    books: paid.filter((book) => !book.category_id || !known.has(book.category_id)),
+  });
+  return rows.filter((row) => row.books.length > 0);
 }

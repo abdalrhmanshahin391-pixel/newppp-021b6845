@@ -396,48 +396,53 @@ try {
       // (buy one, open the other).
       const look = async (what) => {
         await page.evaluate(() => document.fonts.ready);
-        await page.waitForTimeout(2400);
-        assert.equal(await page.locator(".pd-bay .pd-book").count(), 2, `${name}: ${what}: books`);
+        await page.waitForTimeout(1800);
+        assert.equal(await page.locator(".bk-shelf .bk-item").count(), 2, `${name}: ${what}: books`);
         assert.equal(
           await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
           false,
           `${name}: ${what}: sideways scroll`,
         );
-        // Every name on its plinth, every button on the page and big enough for a finger.
-        const boxes = await page.locator(".pd-name, .pd-btn, .pw-way").evaluateAll((all) =>
+        // The same black page as the regular side, and every tag whole on the page.
+        assert.equal(await page.locator(".lt-tea svg").count(), 1, `${name}: ${what}: same page`);
+        const tags = await page.locator(".pt, .pw-thumb").evaluateAll((all) =>
           all.map((el) => {
             const box = el.getBoundingClientRect();
-            return { left: box.left, right: box.right, height: box.height };
+            return { left: box.left, right: box.right, width: box.width };
           }),
         );
-        for (const box of boxes)
+        for (const box of tags)
           assert.ok(
-            box.left >= 0 && box.right <= width && box.height >= 44,
+            box.left >= 0 && box.right <= width && box.width > 40,
             `${name}: ${what}: ${JSON.stringify(box)}`,
           );
         await page.screenshot({ path: resolve(out, `${name}-${what}.png`), fullPage: true });
         if (process.env.PRINT_PREVIEW && engine === "chromium") {
-          const jpg = await page.screenshot({ type: "jpeg", quality: 72, fullPage: true });
+          const jpg = await page.screenshot({ type: "jpeg", quality: 78, fullPage: true });
           console.log(`PREVIEW ${name}-${what} ${jpg.toString("base64")}`);
         }
       };
       await ways.nth(1).click();
       await page.waitForURL(/view=paid/);
       assert.equal(await ways.nth(1).getAttribute("aria-pressed"), "true", `${name}: paid`);
-      assert.equal(await page.locator(".bk-shelf, .bk-search").count(), 0, `${name}: paid alone`);
-      assert.equal(await page.locator(".pd-price").count(), 0, `${name}: no price yet`);
+      await page.locator(".pt-note").first().waitFor();
+      assert.equal(await page.locator(".pt").count(), 0, `${name}: no price while it opens`);
       await look("paid-open");
       await ways.nth(0).click();
-      await page.locator(".bk-shelf").first().waitFor();
-      // A search finds a paid book too, and says that it is one.
+      await page.locator(".bk-feature").waitFor();
+      // A search finds a paid book too, with its price on it.
       await page.goto(`${origin}/books?ui=${lang}&store=buy&q=jeden`);
-      await page.locator(".bk-results .bk-paid").waitFor();
+      await page.locator('.bk-results .pt[data-state="buy"]').waitFor();
       await page.goto(`${origin}/books?ui=${lang}&store=buy&view=paid`);
-      await page.locator(".pd-price").waitFor();
-      assert.match(await page.locator(".pd-price").innerText(), /\$9/, `${name}: the price`);
-      assert.equal(await page.locator(".pd-yours").count(), 1, `${name}: the bought one`);
+      await page.locator('.pt[data-state="buy"]').waitFor();
+      assert.equal(
+        await page.locator('.pt[data-state="buy"]').innerText(),
+        "$9",
+        `${name}: the price`,
+      );
+      assert.equal(await page.locator('.pt[data-state="yours"]').count(), 1, `${name}: bought`);
       await look("paid-buy");
-      await page.locator(".pd-book").first().click();
+      await page.locator(".bk-shelf .bk-item").first().click();
       await page.locator(".bk-sheet .bk-price").waitFor();
       await page.waitForTimeout(400);
       await page.screenshot({ path: resolve(out, `${name}-paid-sheet.png`) });
@@ -445,8 +450,7 @@ try {
         const jpg = await page.screenshot({ type: "jpeg", quality: 66 });
         console.log(`PREVIEW ${name}-paid-sheet ${jpg.toString("base64")}`);
       }
-      await page.keyboard.press("Escape");
-      await page.locator(".pd-btn").first().click();
+      await page.locator(".bk-sheet .bk-btn.is-primary").click();
       await page.waitForURL(/\/checkout\?.*book=woerter_alltag/);
       assert.deepEqual(errors, [], `${name}: page errors`);
       assert.deepEqual(remote, [], `${name}: remote requests`);
