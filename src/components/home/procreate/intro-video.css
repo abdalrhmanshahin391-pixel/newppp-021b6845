@@ -1,0 +1,189 @@
+/* Right under the home hero: the film that introduces Uzywa, in a card that grows with the scroll. */
+.uz-intro {
+  --intro-font: "Uzyra Arabic", "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
+  position: relative;
+  padding: 0 0 clamp(24px, 4vh, 48px);
+  background: #fff;
+  font-family: var(--intro-font);
+}
+/* As wide as the page, but never taller than the screen under the top bar: the whole film shows. */
+.uz-intro-card {
+  position: relative;
+  width: min(100% - 12px, (100vh - 88px) * 16 / 9);
+  width: min(100% - 12px, (100svh - 88px) * 16 / 9);
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 24px;
+  /* The film's first blue, for the moment before its poster is in. */
+  background: #3a7ef5;
+  color: #fff;
+  transform-origin: 50% 50%;
+  will-change: transform;
+  isolation: isolate;
+}
+@media (width > 768px) {
+  .uz-intro-card {
+    border-radius: 36px;
+  }
+}
+/* A phone on its side: every pixel of the height. */
+@media (height <= 500px) and (orientation: landscape) {
+  .uz-intro-card {
+    width: min(100% - 12px, (100svh - 16px) * 16 / 9);
+  }
+}
+/* A phone held upright gets the film's tall cut (the same query as TALL in IntroVideo.tsx). */
+@media (max-width: 767px) and (orientation: portrait) {
+  .uz-intro-card {
+    width: min(100% - 12px, (100vh - 88px) * 9 / 16);
+    width: min(100% - 12px, (100svh - 88px) * 9 / 16);
+    aspect-ratio: 9 / 16;
+  }
+}
+.uz-intro-stage {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.uz-intro-card[data-pill] .uz-intro-stage {
+  cursor: none;
+}
+.uz-intro-poster,
+.uz-intro-film {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* The film shows once its first frame is drawn; until then the poster stands in. */
+.uz-intro-film {
+  opacity: 0;
+  pointer-events: none;
+}
+.uz-intro-film[data-drawn] {
+  opacity: 1;
+}
+.uz-intro-film::-webkit-media-controls,
+.uz-intro-film::-webkit-media-controls-start-playback-button,
+.uz-intro-film::-webkit-media-controls-overlay-play-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
+
+/* The corner buttons: the sound (a white pill with its words while it is off) and pause. */
+.uz-intro-sound,
+.uz-intro-toggle {
+  position: absolute;
+  bottom: 22px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  min-width: 48px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: rgb(18 18 18 / 0.72);
+  color: #fff;
+  cursor: pointer;
+}
+.uz-intro-sound {
+  inset-inline-start: 22px;
+  gap: 10px;
+  transition: opacity 0.2s;
+}
+.uz-intro-sound:not([data-on]) {
+  padding: 0 20px 0 16px;
+  background: #fff;
+  color: #121212;
+  box-shadow: 0 8px 28px rgb(18 18 18 / 0.22);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+.uz-intro[dir="rtl"] .uz-intro-sound:not([data-on]) {
+  padding: 0 16px 0 20px;
+}
+.uz-intro-toggle {
+  inset-inline-end: 22px;
+}
+.uz-intro-sound:focus-visible,
+.uz-intro-toggle:focus-visible {
+  outline: 2px solid #121212;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #fff;
+}
+/* On a mouse the pointer itself says it: the corner pill steps aside until the pointer nears it. */
+.uz-intro-card[data-pill] .uz-intro-sound:not(:focus-visible) {
+  opacity: 0;
+}
+@media (width <= 767px) {
+  .uz-intro-sound,
+  .uz-intro-toggle {
+    bottom: 14px;
+    height: 44px;
+    min-width: 44px;
+  }
+  .uz-intro-sound {
+    inset-inline-start: 14px;
+  }
+  .uz-intro-toggle {
+    inset-inline-end: 14px;
+  }
+}
+
+/* The pointer as a "Play with sound" pill (mouse and trackpad only). */
+.uz-intro-pill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 3;
+  pointer-events: none;
+  will-change: transform;
+}
+.uz-intro-pill-body {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 24px 16px 16px;
+  border: 1px solid rgb(0 0 0 / 0.12);
+  border-radius: 999px;
+  background: #fff;
+  color: #121212;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0);
+  transition:
+    transform 0.2s cubic-bezier(0.55, 0.085, 0.68, 0.53),
+    opacity 0.2s cubic-bezier(0.55, 0.085, 0.68, 0.53);
+}
+.uz-intro[dir="rtl"] .uz-intro-pill-body {
+  padding: 16px 16px 16px 24px;
+}
+.uz-intro-card[data-pill] .uz-intro-pill-body {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  transition:
+    transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    opacity 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+@media not ((hover: hover) and (pointer: fine)) {
+  .uz-intro-pill {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uz-intro-card {
+    transform: none !important;
+  }
+}
