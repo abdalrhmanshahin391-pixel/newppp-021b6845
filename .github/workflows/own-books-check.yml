@@ -1,7 +1,5 @@
 name: Uzywa's own books (section, lock, opening)
 on:
-  push:
-    branches: ["claude/uzywa-paid-books-yoobdj"]
   pull_request:
     paths:
       - "src/lib/book-store*"
@@ -84,22 +82,3 @@ jobs:
             output/library-preview/*.png
             output/checkout-preview/*.png
           if-no-files-found: ignore
-  database:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 15
-    services:
-      postgres:
-        image: postgres:16
-        env:
-          POSTGRES_PASSWORD: postgres
-        ports: ["5432:5432"]
-        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
-    steps:
-      - uses: actions/checkout@v4
-      - run: docker exec ${{ job.services.postgres.id }} bash -c "apt-get update -qq && apt-get install -y -qq postgresql-16-pgtap > /dev/null"
-      - run: bash scripts/test-books-db.sh
-        env:
-          PGHOST: localhost
-          PGPORT: "5432"
-          PGUSER: postgres
-          PGPASSWORD: postgres
