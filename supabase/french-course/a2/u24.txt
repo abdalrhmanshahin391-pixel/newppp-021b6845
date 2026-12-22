@@ -1,0 +1,205 @@
+@unit 24 | وقت الفراغ والثقافة | Free time and culture
+
+@words W1 | الرياضة والنوادي | Sport and clubs
+un joueur | لاعب | player | Ce joueur court très vite. | هذا اللاعب يركض بسرعة كبيرة. | This player runs very fast. | 🏃
+un entraîneur | مدرب | coach | Notre entraîneur est patient. | مدربنا صبور. | Our coach is patient. | 📣
+un terrain | ملعب | pitch, court | Le terrain est mouillé. | الملعب مبلل. | The pitch is wet. | 🏟️
+un ballon | كرة | ball | Il a reçu un ballon neuf. | حصل على كرة جديدة. | He got a new ball. | ⚽
+le basket | كرة السلة | basketball | Le basket est un sport rapide. | كرة السلة رياضة سريعة. | Basketball is a fast sport. | 🏀
+l'équitation | ركوب الخيل | horse riding | Elle fait de l'équitation. | تمارس ركوب الخيل. | She goes horse riding. | 🐎
+l'escalade | التسلق | climbing | L'escalade demande du courage. | التسلق يحتاج إلى شجاعة. | Climbing takes courage. | 🧗
+une course | سباق | race | Il a gagné une course de dix kilomètres. | فاز بسباق عشرة كيلومترات. | He won a ten-kilometre race. | 🏁
+un membre | عضو | member | Je suis un membre du club. | أنا عضو في النادي. | I'm a member of the club. | 🪪
+s'inscrire | يسجّل في | to sign up | On peut s'inscrire en ligne. | يمكننا التسجيل على الإنترنت. | You can sign up online. | ✍️
+participer | يشارك | to take part | Tu veux participer au tournoi ? | هل تريد المشاركة في البطولة؟ | Do you want to take part in the tournament? | 🙋
+gratuit | مجاني | free (of charge) | Le premier cours est gratuit. | الدرس الأول مجاني. | The first class is free. | 🆓
+* Je me suis {inscrit} au club de natation. | سجّلت في نادي السباحة. | I joined the swimming club.
+* Notre {équipe} a perdu trois à deux. | خسر فريقنا ثلاثة مقابل اثنين. | Our team lost three to two.
+* Il joue au {basket} depuis dix ans. | يلعب كرة السلة منذ عشر سنوات. | He has been playing basketball for ten years.
+* L'{entraîneur} nous donne des conseils. | المدرب يعطينا نصائح. | The coach gives us advice.
+* La {course} commence à huit heures. | يبدأ السباق في الثامنة. | The race starts at eight.
+* Les enfants jouent sur le {terrain} de l'école. | يلعب الأطفال في ملعب المدرسة. | The children are playing on the school pitch.
+
+@lesson S1 | Proposer une sortie | نقترح نزهة أو سهرة | Suggesting an outing
+intro | نقترح خروجًا، ونناقش الخيارات، ونحجز التذاكر. | We suggest going out, discuss the choices and book tickets.
+sum | Et si on allait au théâtre ? – Pourquoi pas ! Il reste des places ? | Et si on allait au théâtre ? – Pourquoi pas ! Il reste des places ?
+# Et si on allait au théâtre ? | ما رأيك أن نذهب إلى المسرح؟ | How about going to the theatre?
+rule | نقترح بـ Et si on + imparfait: Et si on allait au concert ? | We suggest with Et si on + imparfait: Et si on allait au concert ?
+rule | الرد: Pourquoi pas ! Ça dépend. Je préférerais… | Answers: Pourquoi pas ! Ça dépend. Je préférerais…
+- Et si on sortait ? | ما رأيك أن نخرج؟ | How about going out?
+- Pourquoi pas ! | لمَ لا! | Why not!
+- Ça dépend. | حسب. | It depends.
+- Ça ne me dit rien. | لا رغبة لي في ذلك. | I don't feel like it.
+- Je préférerais… | أفضّل... | I'd rather…
+> Et si on prenait des billets pour samedi ? | ما رأيك أن نأخذ تذاكر ليوم السبت؟ | How about getting tickets for Saturday?
+> Le musée ? Ça ne me dit rien, je préférerais marcher. | المتحف؟ لا رغبة لي، أفضّل المشي. | The museum? I don't feel like it, I'd rather walk.
+? Et si on ___ au cinéma ? | allait / va / ira | Et si on + imparfait. | Et si on + imparfait.
+? – On sort ce soir ? – ___ pas, bonne idée ! | Pourquoi / Comment / Combien | Pourquoi pas = لمَ لا. | Pourquoi pas = why not.
+? Ça ___ : c'est à quelle heure ? | dépend / dépends / dit | Ça dépend = حسب. | Ça dépend = it depends.
+? Le football ? Ça ne me ___ rien. | dit / dis / dire | Ça ne me dit rien. | Ça ne me dit rien.
+? Et si on ___ une pizza ? | mangeait / mange / mangera | Et si on + imparfait. | Et si on + imparfait.
+? Je ___ rester à la maison ce soir. | préférerais / préférerait / préférer | je: -ais. | je: -ais.
+# Il reste des places ? | هل بقيت أماكن؟ | Are there any seats left?
+rule | Il reste + اسم = بقي: Il reste deux places. Il ne reste plus de places. | Il reste + noun = there is … left: Il reste deux places. Il ne reste plus de places.
+rule | الأسعار: plein tarif (كامل)، tarif réduit (مخفّض للطلاب). | Prices: plein tarif (full price), tarif réduit (reduced, for students).
+- Il reste deux places. | بقي مكانان. | There are two seats left.
+- C'est complet. | لا توجد أماكن. | It's sold out.
+- tarif réduit | سعر مخفّض | reduced price
+- au premier rang | في الصف الأول | in the front row
+> Deux places au tarif étudiant, s'il vous plaît. | تذكرتان بسعر الطلاب من فضلك. | Two student tickets, please.
+> Désolé, il ne reste plus de places pour ce soir. | آسف، لم تبقَ أماكن لهذا المساء. | Sorry, there are no seats left for tonight.
+? Il ___ encore dix places. | reste / restent / rester | الفاعل il دائمًا: il reste. | Always il: il reste.
+? Je suis étudiant : il y a un tarif ___ ? | réduit / réduite / complet | tarif مذكر: réduit. | tarif is masculine: réduit.
+? Il ne reste ___ de billets. | plus / rien / jamais | لم يبقَ: ne … plus. | None left: ne … plus.
+? Désolé, le spectacle est ___. | complet / gratuit / réduit | لا أماكن: complet. | No seats: complet.
+? On était ___ premier rang ! | au / en / dans | au premier rang. | au premier rang.
+? Deux places ___ samedi, s'il vous plaît. | pour / par / depuis | لموعد: pour samedi. | For a date: pour samedi.
+
+@words W2 | الثقافة والفن | Culture and art
+le théâtre | المسرح | theatre | Le théâtre est plein ce soir. | المسرح ممتلئ هذا المساء. | The theatre is full tonight. | 🎭
+une pièce de théâtre | مسرحية | play | On joue une pièce de théâtre arabe. | يعرضون مسرحية عربية. | They're putting on an Arabic play. | 📜
+un acteur | ممثل | actor | Cet acteur est célèbre. | هذا الممثل مشهور. | This actor is famous. | 🎬
+un chanteur | مغنٍّ | singer | C'est mon chanteur préféré. | هذا مغنيّ المفضل. | He's my favourite singer. | 🎤
+une peinture | لوحة مرسومة | painting | J'ai vu une peinture de Monet. | رأيت لوحة لمونيه. | I saw a painting by Monet. | 🖼️
+un peintre | رسّام | painter | Son père était un peintre connu. | كان أبوه رسامًا معروفًا. | His father was a well-known painter. | 🎨
+un roman | رواية | novel | Je lis un roman policier. | أقرأ رواية بوليسية. | I'm reading a crime novel. | 📕
+un écrivain | كاتب | writer | Camus est un écrivain célèbre. | كامو كاتب مشهور. | Camus is a famous writer. | ✒️
+le public | الجمهور | audience | Le public applaudit. | الجمهور يصفّق. | The audience is clapping. | 👏
+l'entracte | استراحة العرض | interval | L'entracte dure un quart d'heure. | تدوم الاستراحة ربع ساعة. | The interval lasts a quarter of an hour. | ⏸️
+applaudir | يصفّق | to clap | Tout le monde commence à applaudir. | يبدأ الجميع بالتصفيق. | Everyone starts to clap. | 👏
+célèbre | مشهور | famous | Pétra est un lieu célèbre. | البتراء مكان مشهور. | Petra is a famous place. | 🌟
+* J'ai lu ce {roman} en deux jours. | قرأت هذه الرواية في يومين. | I read this novel in two days.
+* Le {public} a applaudi pendant cinq minutes. | صفّق الجمهور خمس دقائق. | The audience clapped for five minutes.
+* Ce {tableau} coûte une fortune. | هذه اللوحة تكلّف ثروة. | This painting costs a fortune.
+* L'{exposition} est ouverte jusqu'en juin. | المعرض مفتوح حتى حزيران. | The exhibition is open until June.
+* La {pièce} dure deux heures avec l'entracte. | تدوم المسرحية ساعتين مع الاستراحة. | The play lasts two hours with the interval.
+* Ce {chanteur} vient à Amman en mai. | يأتي هذا المغني إلى عمّان في أيار. | This singer is coming to Amman in May.
+
+@lesson G1 | Depuis, pendant, il y a | منذ، خلال، قبل | Since/for, during/for, ago
+intro | ثلاث كلمات للوقت يخلط بينها الجميع. السر هو السؤال: هل الأمر مستمر أم انتهى؟ | Three time words everyone mixes up. The key question: is it still going on, or is it over?
+sum | depuis + حاضر: مستمر. pendant: مدة كاملة. il y a + ماضٍ: قبل. | depuis + present: still going on. pendant: a whole length of time. il y a + past: ago.
+# J'habite ici depuis deux ans. | أسكن هنا منذ سنتين | I've lived here for two years
+rule | depuis مع فعل في المضارع: الشيء بدأ في الماضي وما زال مستمرًا. | depuis with a present-tense verb: it started in the past and is still going on.
+rule | depuis + مدة (deux ans) أو + بداية (2020، lundi). | depuis + a length of time (deux ans) or a starting point (2020, lundi).
+rule | السؤال: Depuis quand ? Depuis combien de temps ? | The question: Depuis quand ? Depuis combien de temps ?
+- depuis lundi | منذ الاثنين | since Monday
+- depuis trois mois | منذ ثلاثة أشهر | for three months
+- Depuis quand ? | منذ متى؟ | Since when?
+- depuis longtemps | منذ وقت طويل | for a long time
+> Je joue de la guitare depuis l'âge de dix ans. | أعزف الغيتار منذ كان عمري عشر سنوات. | I've been playing the guitar since I was ten.
+> Ils se connaissent depuis longtemps. | يعرفون بعضهم منذ وقت طويل. | They've known each other for a long time.
+? J'___ le français depuis six mois. | apprends / ai appris / apprendrai | مستمر: مضارع. | Still going on: present.
+? Elle est membre du club ___ 2019. | depuis / pendant / il y a | منذ وما زالت: depuis. | Since, and still is: depuis.
+? Depuis ___ de temps est-ce que tu attends ? | combien / quand / comment | عن المدة: combien de temps. | About the length: combien de temps.
+? Nous ___ mariés depuis dix ans. | sommes / avons / serons | مستمر: مضارع. | Still going on: present.
+? Il pleut ___ hier soir. | depuis / pendant / dans | بدأ وما زال: depuis. | It started and still is: depuis.
+? ___ quand est-ce que tu es là ? – Depuis midi. | Depuis / Pendant / Dans | السؤال مع depuis. | The question uses depuis.
+# pendant deux heures, il y a deux heures | لمدة ساعتين، قبل ساعتين | For two hours, two hours ago
+rule | pendant + مدة لها بداية ونهاية: J'ai couru pendant une heure. | pendant + a length with a start and an end: J'ai couru pendant une heure.
+rule | il y a + مدة + ماضٍ = قبل: Je l'ai vu il y a deux jours. | il y a + time + past = ago: Je l'ai vu il y a deux jours.
+rule | pour + مدة في المستقبل: Je pars pour une semaine. | pour + a planned length of time: Je pars pour une semaine.
+- pendant une heure | لمدة ساعة | for an hour
+- pendant les vacances | خلال العطلة | during the holidays
+- il y a une heure | قبل ساعة | an hour ago
+- pour une semaine | لأسبوع (خطة) | for a week (planned)
+> Pendant l'entracte, nous avons bu un café. | خلال الاستراحة شربنا قهوة. | During the interval we had a coffee.
+> Ce théâtre a ouvert il y a cent ans. | افتُتح هذا المسرح قبل مئة سنة. | This theatre opened a hundred years ago.
+? J'ai attendu le bus ___ vingt minutes. | pendant / depuis / il y a | مدة انتهت: pendant. | A length that is over: pendant.
+? Il a acheté ce tableau ___ trois ans. | il y a / depuis / pendant | قبل، والفعل حدث مرة: il y a. | Ago, a single event: il y a.
+? Elle a vécu à Paris ___ cinq ans, puis elle est rentrée. | pendant / depuis / il y a | انتهت المدة: pendant. | The time is over: pendant.
+? Demain, je pars à Aqaba ___ trois jours. | pour / depuis / il y a | خطة: pour. | A plan: pour.
+? ___ le film, éteignez vos téléphones. | Pendant / Depuis / Il y a | خلال: pendant. | During: pendant.
+? Je l'ai rencontré ___ deux semaines. | il y a / depuis / dans | قبل: il y a. | Ago: il y a.
+
+@lesson G2 | Le pronom y | الضمير y: هناك | The pronoun y
+intro | y ضمير صغير يحل محل مكان: Tu vas au club ? – J'y vais. ويحل أيضًا محل à + شيء. | y is a tiny pronoun that replaces a place: Tu vas au club ? – J'y vais. It also replaces à + a thing.
+sum | y قبل الفعل: j'y vais، je n'y vais pas، j'y suis allé، je vais y aller. الأمر: Vas-y ! | y goes before the verb: j'y vais, je n'y vais pas, j'y suis allé, je vais y aller. Command: Vas-y !
+# J'y vais. | أذهب إليه | I'm going there
+rule | y = à / dans / sur / en / chez + مكان: Tu habites à Lyon ? – Oui، j'y habite. | y = à / dans / sur / en / chez + place: Tu habites à Lyon ? – Oui, j'y habite.
+rule | قبل الفعل، وفي الماضي قبل être أو avoir: J'y suis allé hier. | Before the verb, and in the past before être or avoir: J'y suis allé hier.
+rule | النفي: Je n'y vais jamais. | Negative: Je n'y vais jamais.
+- J'y vais. | أذهب إلى هناك. | I'm going there.
+- On y va ! | هيا بنا! | Let's go!
+- Je n'y vais plus. | لم أعد أذهب إلى هناك. | I don't go there any more.
+- Il y est allé. | ذهب إلى هناك. | He went there.
+> Le musée ? Nous y allons chaque dimanche. | المتحف؟ نذهب إليه كل أحد. | The museum? We go there every Sunday.
+> Tu connais Pétra ? – Oui, j'y suis allée deux fois. | هل تعرف البتراء؟ – نعم، ذهبت إليها مرتين. | Do you know Petra? – Yes, I've been there twice.
+? Tu vas au théâtre ? – Oui, ___. | j'y vais / je vais y / je le vais | y قبل الفعل. | y goes before the verb.
+? Le club ? Je n'___ plus. | y vais / vais y / le vais | النفي حول y والفعل. | The negative goes around y and the verb.
+? Paris ? Elle y ___ allée en mai. | est / a / va | aller مع être. | aller takes être.
+? Il est tard : on ___ va ? | y / en / là | العبارة: On y va. | The phrase: On y va.
+? Tu habites chez tes parents ? – Oui, ___. | j'y habite / j'en habite / je les habite | chez + مكان: y. | chez + place: y.
+? Vous êtes allés en Italie ? – Non, nous n'y ___ jamais allés. | sommes / avons / êtes | nous sommes allés. | nous sommes allés.
+# J'y pense. Vas-y ! | أفكّر فيه. هيا! | I'm thinking about it. Go on!
+rule | y = à + شيء: penser à، participer à، jouer à، répondre à: J'y pense. | y = à + a thing: penser à, participer à, jouer à, répondre à: J'y pense.
+rule | للأشخاص لا نستعمل y: Je pense à lui. Je lui réponds. | Not for people: Je pense à lui. Je lui réponds.
+rule | مع مصدر: قبل المصدر: Je vais y aller. ومع الأمر: Vas-y ! Allons-y ! | With an infinitive, before it: Je vais y aller. With a command: Vas-y ! Allons-y !
+- J'y pense. | أفكّر فيه. | I'm thinking about it.
+- J'y participe. | أشارك فيه. | I'm taking part in it.
+- Je vais y aller. | سأذهب إلى هناك. | I'm going to go there.
+- Vas-y ! | هيا، تفضّل! | Go on!
+> Le tournoi ? J'y participe chaque année. | البطولة؟ أشارك فيها كل سنة. | The tournament? I take part every year.
+> Tu veux aller à l'exposition ? – Oui, on peut y aller demain. | هل تريد الذهاب إلى المعرض؟ – نعم، يمكننا الذهاب غدًا. | Do you want to go to the exhibition? – Yes, we can go tomorrow.
+? Tu penses à ton avenir ? – Oui, ___ souvent. | j'y pense / je le pense / je lui pense | penser à + شيء: y. | penser à + a thing: y.
+? Le concert ? Je vais ___. | y aller / aller y / l'aller | y قبل المصدر. | y goes before the infinitive.
+? C'est ton tour : ___ ! | vas-y / y vas / va-y | الأمر مع y: Vas-y. | Command with y: Vas-y.
+? Tu as répondu à la question ? – Oui, ___ répondu. | j'y ai / je lui ai / je l'ai | répondre à + شيء: y. | répondre à + a thing: y.
+? Tu as répondu à Paul ? – Oui, ___ répondu. | je lui ai / j'y ai / je l'ai | شخص: lui. | A person: lui.
+? Les enfants, le bus est là : ___ ! | allons-y / y allons / allons-nous | الأمر مع y: Allons-y. | Command with y: Allons-y.
+
+@lesson R1 | La lettre de Marseille (6) : La photo de la chorale | رسالة مرسيليا (6): صورة الكورال | The letter from Marseille (6)
+intro | هوغو يزور مكتبة الميناء يوم السبت ويكتب إلى لينا كل شيء. | Hugo visits the harbour bookshop on Saturday and writes everything to Lina.
+sum | عند صاحب المكتبة صورة للكورال من سنة 1980، وفيها امرأة بوشاح أحمر. | The bookseller has a photo of the choir from 1980, with a woman in a red scarf.
+# Le message d'Hugo | رسالة هوغو | Hugo's message
+rule | اقرأ وابحث عن y وdepuis وpendant وil y a. ماذا يحل y محل كل مرة؟ | Read and find y, depuis, pendant and il y a. What does y replace each time?
+- l'étagère | الرف | the shelf
+- un foulard | وشاح خفيف | a scarf
+- au dos | على الظهر | on the back
+- se perdre de vue | يفقد الاتصال | to lose touch
+> Salut Lina ! Ta librairie du port, j'y suis resté pendant deux heures ! | مرحبًا لينا! مكتبة الميناء، بقيت فيها ساعتين! | Hi Lina! Your harbour bookshop, I stayed there for two hours!
+> Le libraire, monsieur Roche, y travaille depuis cinquante ans. | صاحب المكتبة، السيد روش، يعمل فيها منذ خمسين سنة. | The bookseller, Monsieur Roche, has worked there for fifty years.
+> Sur une étagère, il garde une photo de la chorale, prise en 1980. | على رفّ يحتفظ بصورة للكورال التُقطت سنة 1980. | On a shelf he keeps a photo of the choir, taken in 1980.
+> « Madeleine, c'est la femme au foulard rouge », m'a-t-il dit. | قال لي: «مادلين هي المرأة ذات الوشاح الأحمر». | “Madeleine is the woman with the red scarf,” he told me.
+> « La chorale s'est arrêtée il y a vingt ans et on s'est perdus de vue. » | «توقف الكورال قبل عشرين سنة وفقدنا الاتصال». | “The choir stopped twenty years ago and we lost touch.”
+> Je t'envoie la photo. Regarde bien au dos : il y a un prénom et un numéro ! | أرسل لك الصورة. انظري جيدًا إلى ظهرها: يوجد اسم ورقم! | I'm sending you the photo. Look carefully at the back: there's a first name and a number!
+? Hugo est resté à la librairie ___. | deux heures / cinq minutes / deux jours | pendant deux heures. | pendant deux heures.
+? M. Roche y travaille depuis ___ ans. | cinquante / vingt / quinze | depuis cinquante ans. | depuis cinquante ans.
+? La photo date de ___. | 1980 / 1974 / 2000 | prise en 1980. | prise en 1980.
+? Madeleine porte ___ rouge. | un foulard / une robe / un chapeau | la femme au foulard rouge. | la femme au foulard rouge.
+? La chorale n'existe plus depuis ___ ans. | vingt / cinquante / deux | s'est arrêtée il y a vingt ans. | s'est arrêtée il y a vingt ans.
+? Au dos de la photo, il y a ___. | un prénom et un numéro / une adresse / un dessin | il y a un prénom et un numéro. | il y a un prénom et un numéro.
+# Décrire une photo | نصف صورة | Describing a photo
+rule | نصف شخصًا بـ à + شيء يلبسه: la femme au foulard rouge، l'homme aux lunettes. | We describe someone with à + what they wear: la femme au foulard rouge, l'homme aux lunettes.
+rule | الأماكن: au premier plan، au fond، à gauche، au milieu. | Places: au premier plan, au fond, à gauche, au milieu.
+- l'homme aux lunettes | الرجل ذو النظارة | the man with glasses
+- au premier plan | في المقدمة | in the foreground
+- au fond | في الخلف | in the background
+- pris en 1980 | التُقط سنة 1980 | taken in 1980
+> Au fond, on voit le port et des bateaux. | في الخلف نرى الميناء والقوارب. | In the background you can see the harbour and boats.
+> Qui est la fille au pull vert ? | من هي الفتاة ذات الكنزة الخضراء؟ | Who's the girl in the green jumper?
+? C'est l'homme ___ chapeau noir. | au / à la / du | chapeau مذكر: au. | chapeau is masculine: au.
+? Tu vois la dame ___ cheveux blancs ? | aux / au / des | جمع: aux. | Plural: aux.
+? Au ___ plan, il y a deux enfants. | premier / première / fond | العبارة: au premier plan. | The phrase: au premier plan.
+? Regarde ___ dos de la carte. | au / en / du | على الظهر: au dos. | On the back: au dos.
+? La photo a été prise ___ 1980. | en / il y a / depuis | السنة مع en. | Years go with en.
+
+@lesson Q1 | Révision : unité 24 | مراجعة الوحدة 24 | Review: unit 24
+intro | مراجعة الرياضة والثقافة، وكلمات الوقت، والضمير y. | Review of sport, culture, time words and the pronoun y.
+sum | راجعنا الوحدة 24. التالي: الموضة ووصف الناس والظروف. | Unit 24 reviewed. Next: fashion, describing people and adverbs.
+words
+# Le temps et le lieu | الزمان والمكان | Time and place
+rule | مستمر: depuis. مدة: pendant. قبل: il y a. مكان أو à + شيء: y. | Still going on: depuis. A length: pendant. Ago: il y a. A place or à + thing: y.
+- J'y habite. | أسكن هناك. | I live there.
+- depuis hier | منذ أمس | since yesterday
+- pendant la nuit | خلال الليل | during the night
+- il y a dix ans | قبل عشر سنوات | ten years ago
+> La salle de sport ? J'y vais depuis janvier. | صالة الرياضة؟ أذهب إليها منذ كانون الثاني. | The gym? I've been going since January.
+> Pendant le match, l'entraîneur a crié tout le temps. | خلال المباراة كان المدرب يصرخ طوال الوقت. | During the match the coach shouted the whole time.
+? Je ___ ce chanteur depuis des années. | connais / ai connu / connaîtrai | مستمر: مضارع. | Still going on: present.
+? Le stade ? On y ___ à pied. | va / vas / aller | on y va. | on y va.
+? J'ai dormi ___ dix heures cette nuit. | pendant / depuis / il y a | مدة انتهت: pendant. | A length that is over: pendant.
+? Et si on ___ un bon film ? | regardait / regarde / regardera | Et si on + imparfait. | Et si on + imparfait.
+? Elle s'est ___ au club d'escalade. | inscrite / inscrit / inscrire | مؤنث مع être. | Feminine with être.
+? Il a écrit son premier roman ___ vingt ans. | il y a / depuis / dans | قبل: il y a. | Ago: il y a.
+? Le public ___ à la fin du concert. | applaudit / applaudis / applaudissent | le public مفرد. | le public is singular.
+? Mon travail ? ___ même la nuit ! | J'y pense / Je le pense / Je lui pense | penser à: y. | penser à: y.

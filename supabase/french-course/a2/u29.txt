@@ -1,0 +1,202 @@
+@unit 29 | تعلّم اللغات والعالم | Learning languages and the world
+
+@words W1 | تعلّم لغة | Learning a language
+une traduction | ترجمة | translation | C'est une traduction de l'arabe. | هذه ترجمة من العربية. | It's a translation from Arabic. | 🔤
+un accent | لهجة، نبرة | accent | Tu as un accent charmant. | لهجتك جميلة. | You have a charming accent. | 🗣️
+la prononciation | اللفظ | pronunciation | La prononciation est difficile. | اللفظ صعب. | The pronunciation is difficult. | 👄
+le vocabulaire | المفردات | vocabulary | J'apprends le vocabulaire par thème. | أتعلم المفردات حسب الموضوع. | I learn vocabulary by topic. | 📒
+la grammaire | القواعد | grammar | La grammaire me fait peur. | القواعد تخيفني. | Grammar scares me. | 📐
+un niveau | مستوى | level | Il a un niveau élevé. | مستواه عالٍ. | He has a high level. | 📈
+un examen | امتحان | exam | Je passe un examen lundi. | أقدّم امتحانًا يوم الاثنين. | I'm taking an exam on Monday. | 📝
+un diplôme | شهادة | diploma, degree | Elle a un diplôme de français. | عندها شهادة في الفرنسية. | She has a diploma in French. | 🎓
+une note | علامة | mark, grade | Il a eu une note trop basse. | حصل على علامة منخفضة جدًا. | He got a very low mark. | 💯
+traduire | يترجم | to translate | Tu peux traduire ce mot ? | هل يمكنك ترجمة هذه الكلمة؟ | Can you translate this word? | 🔁
+corriger | يصحح | to correct | Le professeur doit corriger les copies. | على الأستاذ أن يصحح الأوراق. | The teacher has to mark the papers. | 🖍️
+réussir | ينجح | to succeed, to pass | Tu vas réussir, j'en suis sûr ! | ستنجح، أنا متأكد! | You'll pass, I'm sure! | 🏆
+* J'ai {réussi} mon examen ! | نجحت في امتحاني! | I passed my exam!
+* Elle parle avec un petit {accent} du sud. | تتكلم بلهجة جنوبية خفيفة. | She speaks with a slight southern accent.
+* {Corrigez}-moi si je me trompe. | صححوا لي إن أخطأت. | Correct me if I'm wrong.
+* Mon {niveau} de français est meilleur cette année. | مستواي في الفرنسية أفضل هذه السنة. | My level of French is better this year.
+* Cette {traduction} n'est pas exacte. | هذه الترجمة ليست دقيقة. | This translation isn't accurate.
+* J'écris le {vocabulaire} de la leçon dans un cahier. | أكتب مفردات الدرس في دفتر. | I write the lesson's vocabulary in a notebook.
+
+@lesson S1 | Parler de son apprentissage | نتكلم عن تعلّمنا | Talking about your learning
+intro | نحكي كيف نتعلم لغة، وما هو صعب، ونتبادل النصائح. | We say how we learn a language, what's hard, and share tips.
+sum | Ça fait un an que j'apprends le français. J'ai du mal à prononcer le « r ». | Ça fait un an que j'apprends le français. J'ai du mal à prononcer le « r ».
+# Ça fait un an que… | منذ سنة وأنا... | I've been … for a year
+rule | Ça fait + مدة + que + مضارع = منذ: Ça fait un an que j'apprends. | Ça fait + time + que + present = for: Ça fait un an que j'apprends.
+rule | الصعوبة: avoir du mal à + مصدر. السهولة: être doué pour. | Difficulty: avoir du mal à + infinitive. Talent: être doué pour.
+- Ça fait un mois que… | منذ شهر و… | for a month now
+- avoir du mal à | يجد صعوبة في | to find it hard to
+- être doué pour | موهوب في | to be gifted at
+- par cœur | عن ظهر قلب | by heart
+- Ça veut dire quoi ? | ماذا يعني هذا؟ | What does it mean?
+> Ça fait six mois que je suis ce cours. | منذ ستة أشهر وأنا أتابع هذا الدرس. | I've been taking this class for six months.
+> J'ai du mal à comprendre les gens qui parlent vite. | أجد صعوبة في فهم من يتكلم بسرعة. | I find it hard to understand people who talk fast.
+? Ça ___ deux ans que j'habite ici. | fait / est / a | Ça fait + مدة + que. | Ça fait + time + que.
+? J'ai du ___ à prononcer ce mot. | mal / mauvais / problème | العبارة: avoir du mal à. | The phrase: avoir du mal à.
+? Elle est ___ pour les langues. | douée / doué / douer | مؤنث: douée. | Feminine: douée.
+? J'ai appris ce poème par ___. | cœur / tête / esprit | عن ظهر قلب: par cœur. | By heart: par cœur.
+? « Bonheur », ça ___ dire quoi ? | veut / va / fait | يعني: vouloir dire. | To mean: vouloir dire.
+? Ça fait un an que j'___ le français. | apprends / apprendrai / apprendre | مستمر: مضارع. | Still going on: present.
+# Des conseils pour apprendre | نصائح للتعلم | Tips for learning
+rule | ننصح: Tu devrais… Essaie de… N'aie pas peur de… | We advise: Tu devrais… Essaie de… N'aie pas peur de…
+rule | plus … plus … = كلما ... زاد...: Plus je lis، plus je comprends. | plus … plus … = the more… the more…: Plus je lis, plus je comprends.
+- faire des progrès | يتقدم | to make progress
+- à haute voix | بصوت مسموع | aloud
+- se tromper | يخطئ | to make a mistake
+- Plus je lis, plus j'apprends. | كلما قرأت أكثر تعلمت أكثر. | The more I read, the more I learn.
+> N'aie pas peur de te tromper, tout le monde se trompe. | لا تخف من الخطأ، الجميع يخطئون. | Don't be afraid to make mistakes, everyone does.
+> Lis un peu à haute voix chaque jour. | اقرأ قليلًا بصوت مسموع كل يوم. | Read a little aloud every day.
+? N'___ pas peur de parler ! | aie / as / avoir | أمر avoir مع tu: aie. | The tu command of avoir: aie.
+? ___ je parle, plus j'ai confiance. | Plus / Très / Trop | plus … plus. | plus … plus.
+? Bravo, tu as fait des ___ ! | progrès / erreurs / défauts | faire des progrès. | faire des progrès.
+? Je me ___ souvent, mais je continue. | trompe / trompes / tromper | je me trompe. | je me trompe.
+? Lisez le texte à ___ voix. | haute / haut / hauts | voix مؤنث: à haute voix. | voix is feminine: à haute voix.
+? Essaie ___ regarder des films sans traduction. | de / à / pour | essayer de. | essayer de.
+
+@words W2 | العالم والثقافات | The world and its cultures
+une culture | ثقافة | culture | Chaque pays a une culture riche. | لكل بلد ثقافة غنية. | Every country has a rich culture. | 🌐
+un symbole | رمز | symbol | L'olivier est un symbole de paix. | شجرة الزيتون رمز للسلام. | The olive tree is a symbol of peace. | 🕊️
+un étranger | أجنبي | foreigner | Il ne se sent plus un étranger ici. | لم يعد يشعر أنه أجنبي هنا. | He no longer feels like a foreigner here. | 🌍
+un habitant | ساكن | inhabitant | Un habitant du village nous a guidés. | أرشدنا أحد سكان القرية. | One of the villagers guided us. | 🧑‍🌾
+une capitale | عاصمة | capital city | Amman est une capitale animée. | عمّان عاصمة نابضة بالحياة. | Amman is a lively capital. | 🏙️
+le drapeau | العَلَم | flag | Le drapeau français a trois couleurs. | العلم الفرنسي له ثلاثة ألوان. | The French flag has three colours. | 🇫🇷
+la politesse | التهذيب | politeness | La politesse ouvre toutes les portes. | التهذيب يفتح كل الأبواب. | Politeness opens every door. | 🙏
+accueillir | يستقبل، يرحب بـ | to welcome | Nous sommes contents de vous accueillir. | يسعدنا أن نستقبلكم. | We're happy to welcome you. | 🤗
+découvrir | يكتشف | to discover | Je veux découvrir l'Afrique. | أريد أن أكتشف أفريقيا. | I want to discover Africa. | 🧭
+s'habituer | يتعوّد | to get used to | On finit par s'habituer au froid. | نتعود على البرد في النهاية. | You end up getting used to the cold. | 🔄
+différent | مختلف | different | C'est un monde différent. | هذا عالم مختلف. | It's a different world. | 🔀
+mondial | عالمي | worldwide | C'est un problème mondial. | هذه مشكلة عالمية. | It's a worldwide problem. | 🗺️
+* J'ai {découvert} un petit café près de la gare. | اكتشفت مقهى صغيرًا قرب المحطة. | I discovered a little café near the station.
+* Les {habitants} de l'île sont très gentils. | سكان الجزيرة لطيفون جدًا. | The inhabitants of the island are very kind.
+* Ils nous ont {accueillis} avec du thé à la menthe. | استقبلونا بالشاي بالنعناع. | They welcomed us with mint tea.
+* Je me suis {habituée} à la vie en ville. | تعودت على حياة المدينة. | I've got used to city life.
+* En France, le petit-déjeuner est {différent}. | في فرنسا الفطور مختلف. | In France, breakfast is different.
+* La {politesse} est la même partout : un sourire ! | التهذيب واحد في كل مكان: ابتسامة! | Politeness is the same everywhere: a smile!
+
+@lesson G1 | Le gérondif | في أثناء القيام بالفعل: en + ant | Doing two things: en + -ant
+intro | en + فعل ينتهي بـ -ant: نقول كيف نفعل شيئًا أو ماذا نفعل في الوقت نفسه. | en + a verb in -ant tells how you do something or what you do at the same time.
+sum | nous parlons ← en parlant. الشاذ: en étant، en ayant، en sachant. الفاعل واحد. | nous parlons → en parlant. Irregular: en étant, en ayant, en sachant. Both actions have the same subject.
+# en parlant, en écoutant | وهو يتكلم، وهو يستمع | While talking, while listening
+rule | نأخذ فعل nous، نحذف -ons ونضيف -ant: nous lisons ← en lisant. | Take the nous form, drop -ons and add -ant: nous lisons → en lisant.
+rule | الشاذة: être ← en étant، avoir ← en ayant، savoir ← en sachant. | Irregular: être → en étant, avoir → en ayant, savoir → en sachant.
+- en lisant | وهو يقرأ | while reading
+- en mangeant | وهو يأكل | while eating
+- en faisant | وهو يعمل | while doing
+- en étant patient | بأن يكون صبورًا | by being patient
+> J'écoute la radio en cuisinant. | أستمع إلى الراديو وأنا أطبخ. | I listen to the radio while cooking.
+> Ne téléphone pas en conduisant ! | لا تتكلم على الهاتف وأنت تقود! | Don't phone while driving!
+? Il chante en ___ la vaisselle. | faisant / fait / faire | nous faisons ← faisant. | nous faisons → faisant.
+? Elle lit en ___ le bus. | attendant / attend / attendre | nous attendons ← attendant. | nous attendons → attendant.
+? nous finissons → en ___ | finissant / finant / finir | nous finissons ← finissant. | nous finissons → finissant.
+? Ne parle pas en ___ ! | mangeant / mange / mangé | nous mangeons ← mangeant. | nous mangeons → mangeant.
+? En ___ calme, tu réussiras. | étant / êtant / être | être ← étant. | être → étant.
+? Ils sont partis ___ riant. | en / de / à | gérondif: en + ant. | gérondif: en + -ant.
+# en travaillant beaucoup | بالعمل الكثير | By working hard
+rule | en + -ant يعني أيضًا «عن طريق»: On apprend en faisant des erreurs. | en + -ant also means “by”: On apprend en faisant des erreurs.
+rule | الضمائر تأتي بين en والفعل: en me levant، en le lisant. | Pronouns go between en and the verb: en me levant, en le lisant.
+- en travaillant | بالعمل | by working
+- en se levant tôt | بالاستيقاظ المبكر | by getting up early
+- en y pensant | عندما أفكر في الأمر | thinking about it
+- tout en souriant | وهو يبتسم في الوقت نفسه | while smiling
+> Elle a appris le français en regardant des films. | تعلمت الفرنسية بمشاهدة الأفلام. | She learned French by watching films.
+> Je me suis fait mal en tombant du vélo. | آذيت نفسي عندما وقعت عن الدراجة. | I hurt myself falling off my bike.
+? Comment as-tu maigri ? – En ___ plus. | marchant / marche / marcher | en + -ant. | en + -ant.
+? Tu gagneras du temps en ___ le métro. | prenant / prendant / prendre | nous prenons ← prenant. | nous prenons → prenant.
+? Je me détends en ___ de la musique. | écoutant / écouter / écoute | en + -ant. | en + -ant.
+? Il s'est coupé en ___. | se rasant / rasant se / se raser | الضمير بعد en مباشرة. | The pronoun comes right after en.
+? On devient meilleur en ___ ses erreurs. | corrigeant / corrige / corriger | nous corrigeons ← corrigeant. | nous corrigeons → corrigeant.
+? En ___ ses enfants, elle a pleuré de joie. | voyant / vu / voir | nous voyons ← voyant. | nous voyons → voyant.
+
+@lesson G2 | Savoir ou connaître ? | savoir أم connaître؟ | Savoir or connaître?
+intro | كلاهما «يعرف». savoir للمعلومة والمهارة، وconnaître للشخص والمكان والشيء. | Both mean “to know”. savoir is for facts and skills, connaître for people, places and things.
+sum | Je sais nager. Je sais où il habite. Je connais Paul. Je connais bien Paris. | Je sais nager. Je sais où il habite. Je connais Paul. Je connais bien Paris.
+# Je sais nager. Je connais Paul. | أعرف السباحة. أعرف بول. | I can swim. I know Paul.
+rule | savoir + مصدر = مهارة تعلمناها: Il sait conduire. | savoir + infinitive = a skill you learned: Il sait conduire.
+rule | savoir + que، où، quand، si: Je sais où elle habite. | savoir + que, où, quand, si: Je sais où elle habite.
+rule | connaître + اسم: شخص، مكان، أغنية: Tu connais cette ville ? | connaître + noun: a person, a place, a song: Tu connais cette ville ?
+- je sais, nous savons | أعرف، نعرف (معلومة) | I know, we know (a fact)
+- je connais, il connaît | أعرف، يعرف (شخصًا أو مكانًا) | I know, he knows (a person or place)
+- Je ne sais pas. | لا أعرف. | I don't know.
+- faire connaissance | يتعرّف على | to get to know
+> Vous savez à quelle heure ça commence ? | هل تعرفون في أي ساعة يبدأ؟ | Do you know what time it starts?
+> Je connais un bon dentiste dans ce quartier. | أعرف طبيب أسنان جيدًا في هذا الحي. | I know a good dentist in this neighbourhood.
+? Tu ___ où sont mes clés ? | sais / connais / sait | savoir + où. | savoir + où.
+? Vous ___ mon frère ? | connaissez / savez / connaît | شخص: connaître. | A person: connaître.
+? Elle ne ___ pas nager. | sait / connaît / savoir | مهارة: savoir. | A skill: savoir.
+? Il ne ___ pas cette chanson. | connaît / sait / connaissent | شيء + اسم: connaître. | A thing, with a noun: connaître.
+? Nous ___ que tu as raison. | savons / connaissons / savez | savoir + que. | savoir + que.
+? Ils ___ bien l'Égypte. | connaissent / savent / connaît | مكان: connaître. | A place: connaître.
+# savoir ou pouvoir ? | أعرف أم أستطيع؟ | Can: savoir or pouvoir?
+rule | savoir = أعرف كيف. pouvoir = الظروف تسمح: Je sais nager، mais je ne peux pas aujourd'hui. | savoir = know how. pouvoir = circumstances allow: Je sais nager, mais je ne peux pas aujourd'hui.
+rule | في الماضي: j'ai su = علمت. j'ai connu = تعرفت على. | In the past: j'ai su = I found out. j'ai connu = I met, I got to know.
+- savoir conduire | يعرف القيادة | to know how to drive
+- pouvoir conduire | يستطيع أن يقود الآن | to be able to drive now
+- J'ai connu Rana à Paris. | تعرفت على رنا في باريس. | I met Rana in Paris.
+- J'ai su la nouvelle hier. | علمت بالخبر أمس. | I heard the news yesterday.
+> Mon père sait conduire, mais il ne peut pas : il a mal au dos. | أبي يعرف القيادة لكنه لا يستطيع: ظهره يؤلمه. | My father can drive, but he's not able to: his back hurts.
+> Nous nous sommes connus à l'université. | تعرفنا على بعضنا في الجامعة. | We met at university.
+? Il a cinq ans et il ___ déjà lire ! | sait / connaît / savent | مهارة: savoir. | A skill: savoir.
+? Je ___ venir ce soir, je travaille. | ne peux pas / ne sais pas / ne connais pas | الظروف لا تسمح: pouvoir. | Circumstances don't allow it: pouvoir.
+? Où as-tu ___ ton mari ? | connu / su / pu | تعرفتِ عليه: connu. | Met him: connu.
+? Comment as-tu ___ que j'étais là ? | su / connu / pu | savoir + que. | savoir + que.
+? Tu ___ faire du ski ? – Oui, j'ai appris petit. | sais / connais / peut | مهارة: savoir. | A skill: savoir.
+? Le magasin est fermé, on ne ___ pas entrer. | peut / sait / connaît | غير مسموح الآن: pouvoir. | Not possible now: pouvoir.
+
+@lesson R1 | La lettre de Marseille (11) : Les mots reviennent | رسالة مرسيليا (11): الكلمات تعود | The letter from Marseille (11)
+intro | الجدة لم تتكلم الفرنسية منذ خمسين سنة. والآن تتمرن كل صباح. | Grandma hasn't spoken French for fifty years. Now she practises every morning.
+sum | الكلمات القديمة تعود واحدة بعد أخرى، والحقيبة جاهزة. | The old words come back one by one, and the suitcase is ready.
+# Le cahier bleu | الدفتر الأزرق | The blue notebook
+rule | اقرأ وابحث عن en + -ant، وعن savoir وconnaître. | Read and find en + -ant, savoir and connaître.
+- un cahier | دفتر | a notebook
+- répéter | يكرر | to repeat
+- rouler les « r » | يلفظ الراء مكررة | to roll one's r's
+- la valise | الحقيبة | the suitcase
+> Chaque matin, Teta répète ses phrases en buvant son café. | كل صباح تكرر تيتا جملها وهي تشرب قهوتها. | Every morning Teta repeats her sentences while drinking her coffee.
+> « Je ne sais plus parler », dit-elle… en français ! | تقول: «لم أعد أعرف الكلام»... بالفرنسية! | “I can't speak any more,” she says… in French!
+> Elle a gardé le cahier que Madeleine lui avait donné. | احتفظت بالدفتر الذي أعطتها إياه مادلين. | She has kept the notebook Madeleine had given her.
+> En le lisant, elle retrouve les mots, un par un. | وهي تقرؤه تستعيد الكلمات واحدة واحدة. | Reading it, she finds the words again, one by one.
+> « Madeleine se moquait de mes "r", dit-elle en riant. Je les roulais ! » | «كانت مادلين تضحك على الراء عندي»، تقول وهي تضحك، «كنت أكررها!» | “Madeleine made fun of my r's,” she says, laughing. “I rolled them!”
+> Sa valise est prête depuis une semaine. Le vol est dans dix jours. | حقيبتها جاهزة منذ أسبوع. والرحلة بعد عشرة أيام. | Her suitcase has been ready for a week. The flight is in ten days.
+? Teta répète ses phrases ___. | en buvant son café / en marchant / en cuisinant | en buvant son café. | en buvant son café.
+? Le cahier vient de ___. | Madeleine / Lina / Lucie | le cahier que Madeleine lui avait donné. | le cahier que Madeleine lui avait donné.
+? En lisant le cahier, elle retrouve ___. | les mots / ses clés / une photo | elle retrouve les mots. | elle retrouve les mots.
+? Madeleine se moquait de ses ___. | « r » / « u » / « p » | Je les roulais ! | Je les roulais !
+? Sa valise est prête depuis ___. | une semaine / dix jours / un mois | depuis une semaine. | depuis une semaine.
+? Elles partent dans ___ jours. | dix / sept / deux | Le vol est dans dix jours. | Le vol est dans dix jours.
+# Un par un | واحدة واحدة | One by one
+rule | نرتب التعلم: d'abord، petit à petit، à la fin. | Stages of learning: d'abord, petit à petit, à la fin.
+rule | re- + فعل = يستعيد أو يعيد: retrouver، relire، réapprendre. | re- + verb = again: retrouver, relire, réapprendre.
+- un par un | واحدًا واحدًا | one by one
+- petit à petit | شيئًا فشيئًا | little by little
+- retrouver | يستعيد، يجد ثانية | to find again
+- être prêt | جاهز | to be ready
+> Petit à petit, je m'habitue à cette langue. | شيئًا فشيئًا أتعود على هذه اللغة. | Little by little I'm getting used to this language.
+> Les invités sont arrivés un par un. | وصل الضيوف واحدًا بعد آخر. | The guests arrived one by one.
+? Petit ___ petit, tu feras des progrès. | à / par / en | العبارة: petit à petit. | The phrase: petit à petit.
+? J'ai ___ mes lunettes sous le lit ! | retrouvé / réappris / relu | وجدتها ثانية: retrouvé. | Found them again: retrouvé.
+? Prenez les questions une ___ une. | par / de / en | واحدة واحدة: une par une. | One by one: une par une.
+? Il est entré en ___ : « Bonne nouvelle ! » | souriant / sourire / sourit | en + -ant. | en + -ant.
+? Elle ___ prête depuis une heure et elle attend. | est / sera / serait | مستمر: مضارع. | Still going on: present.
+
+@lesson Q1 | Révision : unité 29 | مراجعة الوحدة 29 | Review: unit 29
+intro | مراجعة تعلّم اللغات والثقافات، وen + -ant، وsavoir وconnaître. | Review of languages, cultures, en + -ant, savoir and connaître.
+sum | راجعنا الوحدة 29. التالي: البريد والبنك والطلبات الرسمية. | Unit 29 reviewed. Next: the post office, the bank and formal requests.
+words
+# Comment tu apprends ? | كيف تتعلم؟ | How do you learn?
+rule | en + -ant: كيف ومتى. savoir: معلومة أو مهارة. connaître: شخص أو مكان. | en + -ant: how and when. savoir: a fact or a skill. connaître: a person or a place.
+- en voyageant | بالسفر | by travelling
+- Je sais que oui. | أعرف أن نعم. | I know it's so.
+- Je la connais bien. | أعرفها جيدًا. | I know her well.
+- Ça s'apprend. | هذا يُتعلَّم. | It can be learned.
+> On découvre un pays en parlant avec ses habitants. | نكتشف البلد بالكلام مع سكانه. | You discover a country by talking to its people.
+> Je connais ce mot, mais je ne sais pas le prononcer. | أعرف هذه الكلمة لكنني لا أعرف كيف ألفظها. | I know this word but I can't pronounce it.
+? J'améliore mon accent en ___ les acteurs. | imitant / imiter / imite | en + -ant. | en + -ant.
+? Tu ___ parler combien de langues ? | sais / connais / sait | مهارة: savoir. | A skill: savoir.
+? Je ne ___ personne à cette fête. | connais / sais / connaît | شخص: connaître. | A person: connaître.
+? J'ai du mal ___ comprendre cet accent. | à / de / pour | avoir du mal à. | avoir du mal à.
+? Elle a ___ son examen avec 18 sur 20 ! | réussi / raté / corrigé | علامة عالية: réussi. | A high mark: réussi.
+? En ___ des amis étrangers, on apprend vite. | ayant / avant / avoir | avoir ← ayant. | avoir → ayant.
+? Vous vous êtes habitués ___ climat ? | au / du / le | s'habituer à + le = au. | s'habituer à + le = au.
+? Berlin est la ___ de l'Allemagne. | capitale / habitante / culture | عاصمة: capitale. | Capital city: capitale.

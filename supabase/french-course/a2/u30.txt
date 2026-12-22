@@ -1,0 +1,204 @@
+@unit 30 | البريد والبنك والخدمات | Post, bank and services
+
+@words W1 | البريد والبنك | The post office and the bank
+un colis | طرد | parcel | Un colis est arrivé pour toi. | وصل طرد لك. | A parcel has arrived for you. | 📦
+un timbre | طابع بريد | stamp | Il faut un timbre pour l'étranger. | يلزم طابع للخارج. | You need a stamp for abroad. | 📮
+une enveloppe | ظرف | envelope | Mets la lettre dans une enveloppe. | ضع الرسالة في ظرف. | Put the letter in an envelope. | ✉️
+un guichet | شبّاك الخدمة | counter | Allez au fond, il y a un guichet libre. | اذهبوا إلى الخلف، يوجد شباك فارغ. | Go to the back, there's a free counter. | 🪟
+un compte | حساب | account | J'ai ouvert un compte à la banque. | فتحت حسابًا في البنك. | I've opened a bank account. | 🏦
+un distributeur | صراف آلي | cash machine | Il y a un distributeur près d'ici ? | هل يوجد صراف آلي قريب من هنا؟ | Is there a cash machine near here? | 🏧
+un virement | تحويل بنكي | bank transfer | Je vais faire un virement. | سأعمل تحويلًا بنكيًا. | I'm going to make a transfer. | 💸
+des espèces | نقود كاش | cash | Vous avez des espèces ? | هل معكم نقود كاش؟ | Do you have cash? | 💵
+retirer | يسحب | to withdraw | Je voudrais retirer cent euros. | أريد سحب مئة يورو. | I'd like to withdraw a hundred euros. | 🤲
+déposer | يودع، يضع | to pay in, to drop off | On peut déposer un chèque ici. | يمكن إيداع شيك هنا. | You can pay in a cheque here. | 📥
+signer | يوقّع | to sign | Il faut signer en bas. | يجب التوقيع في الأسفل. | You have to sign at the bottom. | ✍️
+faire la queue | يقف في الطابور | to queue | Je déteste faire la queue. | أكره الوقوف في الطابور. | I hate queuing. | 🧍‍♂️
+* J'ai {retiré} de l'argent au distributeur. | سحبت مالًا من الصراف الآلي. | I withdrew money from the cash machine.
+* Vous payez par carte ou en {espèces} ? | هل تدفعون بالبطاقة أم كاش؟ | Are you paying by card or in cash?
+* Combien coûte un {timbre} pour la Jordanie ? | كم سعر الطابع إلى الأردن؟ | How much is a stamp for Jordan?
+* {Signez} ici, s'il vous plaît. | وقّعوا هنا من فضلكم. | Sign here, please.
+* Mon {colis} pèse trois kilos. | طردي يزن ثلاثة كيلوغرامات. | My parcel weighs three kilos.
+* Le {virement} arrivera demain matin. | سيصل التحويل صباح الغد. | The transfer will arrive tomorrow morning.
+
+@lesson S1 | Au guichet | عند الشبّاك | At the counter
+intro | نرسل طردًا، ونفتح حسابًا، ونملأ استمارة. | We send a parcel, open an account and fill in a form.
+sum | Je voudrais envoyer ce colis en Jordanie. / Vous pouvez remplir ce formulaire ? | Je voudrais envoyer ce colis en Jordanie. / Vous pouvez remplir ce formulaire ?
+# Envoyer un colis | إرسال طرد | Sending a parcel
+rule | نطلب: Je voudrais envoyer ce colis en Jordanie، en recommandé. | We ask: Je voudrais envoyer ce colis en Jordanie, en recommandé.
+rule | المدة: Ça met combien de temps ? – Ça met une semaine. | How long: Ça met combien de temps ? – Ça met une semaine.
+- en recommandé | بريد مسجّل | by registered post
+- l'expéditeur | المرسِل | the sender
+- le destinataire | المستلِم | the recipient
+- Ça met combien de temps ? | كم يستغرق ذلك؟ | How long does it take?
+- le code postal | الرمز البريدي | the postcode
+> Écrivez le nom du destinataire et son code postal. | اكتبوا اسم المستلم ورمزه البريدي. | Write the recipient's name and postcode.
+> Votre colis arrivera avant vendredi. | سيصل طردكم قبل يوم الجمعة. | Your parcel will arrive before Friday.
+? Je voudrais ___ ce colis à Amman. | envoyer / envoie / envoyé | بعد je voudrais مصدر. | After je voudrais, an infinitive.
+? Ça ___ combien de temps ? – Trois jours. | met / fait / va | المدة: Ça met. | Time needed: Ça met.
+? Celui qui reçoit la lettre, c'est le ___. | destinataire / expéditeur / facteur | المستلم: le destinataire. | The one who receives: le destinataire.
+? C'est important, envoyez-le en ___. | recommandé / colis / timbre | بريد مسجل: en recommandé. | Registered: en recommandé.
+? N'oubliez pas le ___ postal. | code / compte / mot | العبارة: code postal. | The phrase: code postal.
+? Il faut combien de ___ sur cette enveloppe ? | timbres / guichets / comptes | على الظرف: timbres. | On an envelope: timbres.
+# À la banque | في البنك | At the bank
+rule | فتح حساب: Il faut une pièce d'identité et un justificatif de domicile. | Opening an account: Il faut une pièce d'identité et un justificatif de domicile.
+rule | remplir un formulaire = يملأ استمارة. signer = يوقّع. | remplir un formulaire = to fill in a form. signer = to sign.
+- une pièce d'identité | وثيقة هوية | an ID document
+- un justificatif de domicile | إثبات عنوان السكن | proof of address
+- remplir un formulaire | يملأ استمارة | to fill in a form
+- la carte est bloquée | البطاقة موقوفة | the card is blocked
+> Ma carte est bloquée, qu'est-ce que je dois faire ? | بطاقتي موقوفة، ماذا يجب أن أفعل؟ | My card is blocked, what should I do?
+> Remplissez ce formulaire, puis signez en bas. | املؤوا هذه الاستمارة ثم وقّعوا في الأسفل. | Fill in this form, then sign at the bottom.
+? Vous devez ___ ce formulaire. | remplir / remplissez / rempli | بعد devoir مصدر. | After devoir, an infinitive.
+? Vous avez une ___ d'identité ? | pièce / feuille / place | العبارة: pièce d'identité. | The phrase: pièce d'identité.
+? Ma carte est ___ depuis hier. | bloquée / bloqué / bloquer | carte مؤنث. | carte is feminine.
+? Je voudrais ouvrir un ___, s'il vous plaît. | compte / colis / timbre | في البنك: un compte. | At a bank: un compte.
+? Il y a trop de monde, il faut faire la ___. | queue / fête / caisse | الطابور: la queue. | The queue: la queue.
+? Je n'ai pas de carte, je paie en ___. | espèces / monnaies / guichet | نقود: en espèces. | Cash: en espèces.
+
+@words W2 | الخدمات والتصليح | Services and repairs
+une panne | عطل | breakdown | On a eu une panne sur la route. | تعطلت السيارة في الطريق. | We broke down on the road. | 🚨
+un garage | كراج تصليح | garage | Ma voiture est dans un garage. | سيارتي في كراج تصليح. | My car is in a garage. | 🔧
+un outil | أداة | tool | Il me manque un outil. | تنقصني أداة. | I'm missing a tool. | 🛠️
+une pile | بطارية صغيرة | battery | La télécommande a besoin d'une pile. | جهاز التحكم يحتاج إلى بطارية. | The remote needs a battery. | 🔋
+une ampoule | لمبة | light bulb | Il faut changer une ampoule. | يجب تغيير لمبة. | A bulb needs changing. | 💡
+la police | الشرطة | police | Il a appelé la police. | اتصل بالشرطة. | He called the police. | 👮
+un voleur | سارق | thief | Un voleur a pris mon vélo. | سرق لص دراجتي. | A thief took my bike. | 🦹
+un témoin | شاهد | witness | Il y a un témoin de l'accident. | يوجد شاهد على الحادث. | There's a witness to the accident. | 👁️
+réparer | يصلّح | to repair | Tu sais réparer une montre ? | هل تعرف تصليح الساعات؟ | Can you repair a watch? | 🔩
+voler | يسرق | to steal | Il a essayé de voler un sac. | حاول أن يسرق حقيبة. | He tried to steal a bag. | 👜
+perdu | ضائع | lost | J'ai trouvé un chien perdu. | وجدت كلبًا ضائعًا. | I found a lost dog. | 🐕
+prudent | حذر | careful | Sois prudent sur la route. | كن حذرًا في الطريق. | Be careful on the road. | 🚸
+* On m'a {volé} mon téléphone dans le bus. | سُرق هاتفي في الحافلة. | My phone was stolen on the bus.
+* Le garagiste a {réparé} les freins. | أصلح الميكانيكي الفرامل. | The mechanic repaired the brakes.
+* L'ascenseur est en {panne} depuis lundi. | المصعد معطل منذ الاثنين. | The lift has been out of order since Monday.
+* La {police} a retrouvé mon vélo ! | وجدت الشرطة دراجتي! | The police found my bike!
+* Il y a un bureau des objets {perdus} à la gare. | يوجد مكتب للأغراض الضائعة في المحطة. | There's a lost property office at the station.
+* Tu as une {ampoule} pour cette lampe ? | هل عندك لمبة لهذا المصباح؟ | Do you have a bulb for this lamp?
+
+@lesson G1 | Le conditionnel de politesse | الشرط للطلب المهذب | The polite conditional
+intro | نكتب ونطلب رسميًا: Je souhaiterais، Auriez-vous، Pourriez-vous. ونبدأ رسالة رسمية وننهيها. | We write and ask formally: Je souhaiterais, Auriez-vous, Pourriez-vous. Then we open and close a formal letter.
+sum | Pourriez-vous m'indiquer… ? Auriez-vous… ? Je souhaiterais… Cordialement. | Pourriez-vous m'indiquer… ? Auriez-vous… ? Je souhaiterais… Cordialement.
+# Pourriez-vous… ? Auriez-vous… ? | هل يمكنكم...؟ هل عندكم...؟ | Could you…? Would you have…?
+rule | نقلب الفعل والضمير: Pourriez-vous m'aider ? Auriez-vous une minute ? | We swap verb and pronoun: Pourriez-vous m'aider ? Auriez-vous une minute ?
+rule | للرغبة: Je voudrais، J'aimerais، Je souhaiterais (رسمي). | For a wish: Je voudrais, J'aimerais, Je souhaiterais (formal).
+- Pourriez-vous… ? | هل يمكنكم…؟ | Could you…?
+- Auriez-vous… ? | هل عندكم…؟ | Would you have…?
+- Je souhaiterais… | أرغب في... | I would like…
+- Seriez-vous d'accord ? | هل توافقون؟ | Would you agree?
+> Auriez-vous un stylo, s'il vous plaît ? | هل عندكم قلم من فضلكم؟ | Would you have a pen, please?
+> Je souhaiterais prendre rendez-vous avec un conseiller. | أرغب في أخذ موعد مع مستشار. | I would like to make an appointment with an adviser.
+? ___-vous me donner votre adresse ? | Pourriez / Pourrais / Pourrait | vous: -iez. | vous: -iez.
+? ___-vous une enveloppe ? | Auriez / Aurais / Aurions | avoir مع vous: auriez. | avoir with vous: auriez.
+? Je ___ parler au directeur. | souhaiterais / souhaiterait / souhaiter | je: -ais. | je: -ais.
+? Seriez-vous ___ pour lundi ? | d'accord / accord / l'accord | être d'accord. | être d'accord.
+? Nous ___ réserver une salle. | aimerions / aimeriez / aimerais | nous: -ions. | nous: -ions.
+? Pourriez-vous m'___ le bon guichet ? | indiquer / indiquez / indiqué | بعد pouvoir مصدر. | After pouvoir, an infinitive.
+# Une lettre officielle | رسالة رسمية | A formal letter
+rule | البداية: Madame، Monsieur، — بلا Bonjour وبلا اسم إن لم نعرفه. | Opening: Madame, Monsieur, — no Bonjour, and no name if we don't know it.
+rule | السبب: Je vous écris pour… / au sujet de… | The reason: Je vous écris pour… / au sujet de…
+rule | النهاية: Je vous remercie d'avance. Cordialement، | Closing: Je vous remercie d'avance. Cordialement,
+- Madame, Monsieur, | السادة المحترمون، | Dear Sir or Madam,
+- au sujet de | بخصوص | about, regarding
+- Merci d'avance. | شكرًا مسبقًا. | Thank you in advance.
+- Cordialement, | مع التحية، | Kind regards,
+- ci-joint | مرفق | attached
+> Je vous écris au sujet de ma commande du 3 mars. | أكتب إليكم بخصوص طلبي بتاريخ 3 آذار. | I am writing about my order of 3 March.
+> Vous trouverez ci-joint une copie de ma facture. | تجدون مرفقًا نسخة عن فاتورتي. | Please find attached a copy of my bill.
+? Je vous écris au ___ de mon abonnement. | sujet / guichet / titre | بخصوص: au sujet de. | About: au sujet de.
+? Je vous remercie d'___. | avance / avant / abord | مسبقًا: d'avance. | In advance: d'avance.
+? À la fin d'un courriel poli : ___, | Cordialement / Bisous / Salut | رسمي: Cordialement. | Formal: Cordialement.
+? Vous trouverez ___-joint mon CV. | ci / si / ça | مرفق: ci-joint. | Attached: ci-joint.
+? Je vous écris ___ demander un renseignement. | pour / de / à | السبب: pour + مصدر. | The reason: pour + infinitive.
+? On ne sait pas qui va lire : « ___, » | Madame, Monsieur / Chers amis / Salut tout le monde | رسمي وبلا اسم. | Formal, with no name.
+
+@lesson G2 | Celui-ci, lequel ? | هذا، أيّهما؟ | This one, which one?
+intro | كي لا نكرر الاسم نقول «هذا، ذاك، الذي»، ونسأل «أيّهما؟». | To avoid repeating a noun we say “this one, the one that”, and we ask “which one?”.
+sum | celui-ci، celle-là، ceux de Paul، celles qui sont ici. Lequel ? Laquelle ? | celui-ci, celle-là, ceux de Paul, celles qui sont ici. Lequel ? Laquelle ?
+# celui-ci, celle-là | هذا، تلك | This one, that one
+rule | مذكر celui، مؤنث celle، جمع ceux وcelles. | Masculine celui, feminine celle, plural ceux and celles.
+rule | لا يأتي وحده: -ci أو -là، أو de، أو qui / que. | It never stands alone: add -ci or -là, or de, or qui / que.
+rule | celui de Paul = الذي لبول. celle qui parle = التي تتكلم. | celui de Paul = Paul's. celle qui parle = the one who is speaking.
+- celui-ci | هذا | this one
+- celle-là | تلك | that one
+- ceux de mon frère | التي لأخي | my brother's (ones)
+- celle que je préfère | التي أفضّلها | the one I prefer
+> Quel colis ? – Celui qui est sur la table. | أي طرد؟ – الذي على الطاولة. | Which parcel? – The one on the table.
+> Ma voiture est vieille, celle de ma sœur est neuve. | سيارتي قديمة وسيارة أختي جديدة. | My car is old, my sister's is new.
+? Quel stylo veux-tu ? – ___-ci. | Celui / Celle / Ceux | stylo مذكر: celui. | stylo is masculine: celui.
+? Cette veste est jolie, mais je préfère ___-là. | celle / celui / celles | veste مؤنث: celle. | veste is feminine: celle.
+? Mes lunettes sont là. Où sont ___ de papa ? | celles / ceux / celle | lunettes مؤنث جمع. | lunettes is feminine plural.
+? Mes gants sont trop petits, je prends ___ de Sami. | ceux / celui / celles | gants مذكر جمع. | gants is masculine plural.
+? Celui-là, c'est l'outil ___ je cherche ! | que / qui / de | بعده فاعل: que. | A subject follows: que.
+? Le meilleur film ? C'est celui ___ finit bien. | qui / que / de | بعده فعل: qui. | A verb follows: qui.
+# Lequel ? Laquelle ? | أيّهما؟ | Which one?
+rule | السؤال: lequel، laquelle، lesquels، lesquelles — بلا اسم بعدها. | The question: lequel, laquelle, lesquels, lesquelles — with no noun after it.
+rule | مع اسم: quel. بلا اسم: lequel: Quel sac ? – Lequel ? | With a noun: quel. Without: lequel: Quel sac ? – Lequel ?
+- Lequel ? | أيّهما؟ (مذكر) | Which one? (masculine)
+- Laquelle ? | أيّهما؟ (مؤنث) | Which one? (feminine)
+- Lesquels ? | أيّها؟ (جمع) | Which ones?
+- l'un ou l'autre | أحدهما | one or the other
+> J'ai deux billets, tu veux lequel ? | عندي تذكرتان، أيّهما تريد؟ | I have two tickets, which one do you want?
+> Laquelle de ces écoles est la plus proche ? | أي من هذه المدارس هي الأقرب؟ | Which of these schools is the nearest?
+? Il y a deux guichets. ___ est ouvert ? | Lequel / Laquelle / Quel | مذكر وبلا اسم بعده. | Masculine, with no noun after it.
+? ___ de ces robes préfères-tu ? | Laquelle / Quelle / Lequel | مؤنث وبعده de. | Feminine, followed by de.
+? ___ timbre voulez-vous ? | Quel / Lequel / Quelle | قبل اسم: quel. | Before a noun: quel.
+? J'ai lu trois livres de lui. – ___ ? | Lesquels / Lesquelles / Lequel | مذكر جمع. | Masculine plural.
+? Voici deux clés : ___ ouvre la porte ? | laquelle / lequel / quelle | clé مؤنث. | clé is feminine.
+? Mes amies viennent. – ___ ? – Rana et Nour. | Lesquelles / Lesquels / Laquelle | مؤنث جمع. | Feminine plural.
+
+@lesson R1 | La lettre de Marseille (12) : L'autre moitié | رسالة مرسيليا (12): النصف الآخر | The letter from Marseille (12)
+intro | قبل السفر بأسبوع يصل طرد صغير من مرسيليا. ماذا فيه؟ | A week before the trip a small parcel comes from Marseille. What's inside?
+sum | في الطرد نصف صورة. والنصف الآخر كان في علبة الجدة الزرقاء. | The parcel holds half a photo. The other half was in Grandma's blue box.
+# Le petit colis | الطرد الصغير | The little parcel
+rule | اقرأ وابحث عن celui وcelle وlaquelle، وعلى ماذا تعود. | Read and find celui, celle and laquelle, and what they stand for.
+- déchirer | يمزّق | to tear
+- la moitié | النصف | half
+- recoller | يلصق ثانية | to stick back together
+- une promesse | وعد | a promise
+> Le facteur apporte un petit colis. L'expéditeur : M. Aubert, Marseille. | يحضر ساعي البريد طردًا صغيرًا. المرسل: م. أوبير، مرسيليا. | The postman brings a small parcel. Sender: M. Aubert, Marseille.
+> Dedans, il y a une enveloppe, et dans l'enveloppe, une moitié de photo. | في داخله ظرف، وفي الظرف نصف صورة. | Inside there's an envelope, and in the envelope, half a photo.
+> « Laquelle ? » demande Teta. Elle met ses lunettes, celles des grands jours. | «أيّ صورة؟» تسأل تيتا. وتلبس نظارتها، تلك التي للأيام المهمة. | “Which one?” asks Teta. She puts on her glasses, the ones for special days.
+> Elle ouvre la boîte bleue et prend l'autre moitié : celle qu'elle a gardée. | تفتح العلبة الزرقاء وتأخذ النصف الآخر: الذي احتفظت به. | She opens the blue box and takes the other half: the one she kept.
+> Deux jeunes femmes au bord de la mer Morte, en 1972. | شابتان على شاطئ البحر الميت سنة 1972. | Two young women by the Dead Sea, in 1972.
+> « On l'avait déchirée le jour de son départ. C'était une promesse. » | «مزّقناها يوم سفرها. كان ذلك وعدًا». | “We tore it the day she left. It was a promise.”
+? Dans le colis, il y a une moitié de ___. | photo / lettre / carte | une moitié de photo. | une moitié de photo.
+? Qui a envoyé le colis ? – ___. | M. Aubert / M. Roche / Paul | L'expéditeur : M. Aubert. | L'expéditeur : M. Aubert.
+? L'autre moitié était dans ___. | la boîte bleue / une enveloppe / la valise | Elle ouvre la boîte bleue. | Elle ouvre la boîte bleue.
+? La photo date de ___. | 1972 / 1974 / 1980 | en 1972. | en 1972.
+? Sur la photo, elles sont près de ___. | la mer Morte / la tour Eiffel / la gare | au bord de la mer Morte. | au bord de la mer Morte.
+? Elles ont déchiré la photo le jour ___. | du départ / du mariage / de l'examen | le jour de son départ. | le jour de son départ.
+# Les deux moitiés | النصفان | The two halves
+rule | الكسور: la moitié، un tiers، un quart. la moitié de + اسم. | Fractions: la moitié, un tiers, un quart. la moitié de + noun.
+rule | l'un … l'autre = أحدهما ... الآخر: L'une rit، l'autre pleure. | l'un … l'autre = one… the other: L'une rit, l'autre pleure.
+- la moitié du gâteau | نصف الكعكة | half the cake
+- un tiers | ثلث | a third
+- un quart | ربع | a quarter
+- tenir sa promesse | يفي بوعده | to keep one's promise
+> La moitié des élèves viennent en bus. | نصف الطلاب يأتون بالحافلة. | Half the pupils come by bus.
+> Il a tenu sa promesse : il est revenu. | وفى بوعده: عاد. | He kept his promise: he came back.
+? Quatre parts sur huit, c'est la ___ de la pizza. | moitié / tiers / quart | أربعة من ثمانية: la moitié. | Four out of eight: la moitié.
+? Il a ___ sa promesse. | tenu / pris / mis | العبارة: tenir sa promesse. | The phrase: tenir sa promesse.
+? Quinze minutes, c'est un ___ d'heure. | quart / tiers / demi | خمس عشرة دقيقة: un quart d'heure. | Fifteen minutes: un quart d'heure.
+? J'ai deux sœurs : l'une est médecin, ___ est avocate. | l'autre / l'une / les autres | l'une … l'autre. | l'une … l'autre.
+? Ces lunettes sont ___ de mon grand-père. | celles / ceux / celle | lunettes مؤنث جمع. | lunettes is feminine plural.
+
+@lesson Q1 | Révision : unité 30 | مراجعة الوحدة 30 | Review: unit 30
+intro | مراجعة البريد والبنك والخدمات والطلب الرسمي وcelui وlequel. | Review of the post office, the bank, services, formal requests, celui and lequel.
+sum | راجعنا الوحدة 30. التالي: العلاقات والمشاعر، والأفعال المنعكسة في الماضي. | Unit 30 reviewed. Next: relationships, feelings and reflexive verbs in the past.
+words
+# Un service parfait | خدمة ممتازة | Perfect service
+rule | طلب رسمي: pourriez-vous. بلا تكرار: celui، celle. سؤال: lequel. | A formal request: pourriez-vous. No repeating: celui, celle. A question: lequel.
+- celui de gauche | الذي على اليسار | the one on the left
+- ceux-là | أولئك، تلك (جمع مذكر) | those ones
+- Lequel est à toi ? | أيّهما لك؟ | Which one is yours?
+- J'aimerais savoir… | أودّ أن أعرف... | I'd like to know…
+> Pourriez-vous me dire où se trouve le bureau des objets perdus ? | هل يمكنكم أن تقولوا لي أين مكتب الأغراض الضائعة؟ | Could you tell me where the lost property office is?
+> Ces deux forfaits ? Celui-ci est moins cher. | هاتان الباقتان؟ هذه أرخص. | These two plans? This one is cheaper.
+? ___-vous m'aider à remplir ce formulaire ? | Pourriez / Pourrions / Pourrais | vous: -iez. | vous: -iez.
+? Quelle ampoule ? – ___ de la cuisine. | Celle / Celui / Celles | ampoule مؤنث. | ampoule is feminine.
+? Voilà deux garages, ___ est le moins cher ? | lequel / laquelle / quel | garage مذكر وبلا اسم بعده. | garage is masculine, no noun follows.
+? Je dois ___ de l'argent au distributeur. | retirer / signer / voler | نسحب المال: retirer. | We withdraw money: retirer.
+? L'ascenseur est en ___, prenez l'escalier. | panne / garage / pile | معطل: en panne. | Out of order: en panne.
+? Je vous ___ d'avance de votre aide. | remercie / remercies / remercier | je remercie. | je remercie.
+? Mon vélo ne marche plus, tu peux le ___ ? | réparer / retirer / déposer | لا يعمل: réparer. | It's broken: réparer.
+? Mettez la lettre dans une ___ et un timbre dessus. | enveloppe / ampoule / panne | للرسالة: enveloppe. | For a letter: enveloppe.

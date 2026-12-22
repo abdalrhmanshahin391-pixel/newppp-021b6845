@@ -1,0 +1,204 @@
+@unit 23 | الشغل والمكتب | Work and the office
+
+@words W1 | الحياة في المكتب | Office life
+un patron | مدير، صاحب العمل | boss | C'est un patron exigeant. | هو مدير كثير المطالب. | He's a demanding boss. | 👔
+un dossier | ملف | file | Il me manque un dossier. | ينقصني ملف. | I'm missing a file. | 📁
+un courriel | بريد إلكتروني | email | J'écris un courriel au directeur. | أكتب بريدًا إلكترونيًا للمدير. | I'm writing an email to the director. | 📧
+une imprimante | طابعة | printer | Il faut une nouvelle imprimante. | يلزم طابعة جديدة. | We need a new printer. | 🖨️
+un écran | شاشة | screen | J'ai besoin d'un écran plus grand. | أحتاج إلى شاشة أكبر. | I need a bigger screen. | 🖥️
+un clavier | لوحة مفاتيح | keyboard | Ce clavier est en arabe. | لوحة المفاتيح هذه بالعربية. | This keyboard is in Arabic. | ⌨️
+un salaire | راتب | salary | Il a un bon salaire. | راتبه جيد. | He has a good salary. | 💰
+un contrat | عقد | contract | Elle a signé un contrat. | وقّعت عقدًا. | She signed a contract. | 📜
+un horaire | جدول الدوام | schedule | C'est un horaire difficile. | هذا دوام صعب. | It's a difficult schedule. | 🗓️
+un congé | إجازة | day off, leave | Je prends un congé vendredi. | آخذ إجازة يوم الجمعة. | I'm taking Friday off. | 🌴
+envoyer | يرسل | to send | Je dois envoyer ce colis. | يجب أن أرسل هذا الطرد. | I have to send this parcel. | 📤
+imprimer | يطبع | to print | Tu peux imprimer cette page ? | هل يمكنك طباعة هذه الصفحة؟ | Can you print this page? | 📄
+* Je t'{envoie} le dossier par courriel. | أرسل لك الملف بالبريد الإلكتروني. | I'll send you the file by email.
+* L'{imprimante} est encore en panne ! | الطابعة معطلة مرة أخرى! | The printer has broken down again!
+* La {réunion} est reportée à jeudi. | تأجّل الاجتماع إلى الخميس. | The meeting has been moved to Thursday.
+* Elle a demandé une augmentation de {salaire}. | طلبت زيادة في الراتب. | She asked for a pay rise.
+* Mon {collègue} est en congé cette semaine. | زميلي في إجازة هذا الأسبوع. | My colleague is on leave this week.
+* Le {patron} arrive toujours le premier. | المدير يصل دائمًا أولًا. | The boss always arrives first.
+
+@lesson S1 | Au téléphone | على الهاتف | On the phone
+intro | نتصل بشركة، ونطلب شخصًا، ونترك رسالة، بكلمات رسمية وبسيطة. | We call a company, ask for someone and leave a message, politely and simply.
+sum | Je voudrais parler à madame Petit. – Ne quittez pas. / Je peux laisser un message ? | Je voudrais parler à madame Petit. – Ne quittez pas. / Je peux laisser un message ?
+# Je voudrais parler à… | أودّ التحدث مع... | I'd like to speak to…
+rule | نبدأ: Allô، bonjour، Omar Haddad à l'appareil. Je voudrais parler à… | We start: Allô, bonjour, Omar Haddad à l'appareil. Je voudrais parler à…
+rule | الرد: C'est de la part de qui ? (من المتصل؟) Ne quittez pas. (ابقَ على الخط.) | The reply: C'est de la part de qui ? (Who's calling?) Ne quittez pas. (Hold the line.)
+- à l'appareil | يتكلم، على الهاتف | speaking
+- C'est de la part de qui ? | من المتصل؟ | Who's calling?
+- Ne quittez pas. | ابقَ على الخط. | Hold the line.
+- La ligne est occupée. | الخط مشغول. | The line is busy.
+- Je vous la passe. | أحوّلك إليها. | I'll put you through to her.
+> Allô, bonjour, je voudrais parler au service clients, s'il vous plaît. | ألو، مرحبًا، أودّ التحدث مع خدمة الزبائن من فضلك. | Hello, I'd like to speak to customer service, please.
+> Un instant, je vous la passe. Ne quittez pas. | لحظة، أحوّلك إليها. ابقَ على الخط. | One moment, I'll put you through to her. Hold the line.
+? Bonjour, je voudrais ___ à monsieur Martin. | parler / parle / parlé | بعد je voudrais مصدر. | After je voudrais, an infinitive.
+? Bonjour, Rana Haddad à l'___. | appareil / écran / horaire | العبارة: à l'appareil. | The phrase: à l'appareil.
+? C'est de la ___ de qui ? | part / place / porte | من المتصل: de la part de qui. | Who's calling: de la part de qui.
+? Un instant, ne ___ pas. | quittez / partez / sortez | على الهاتف: Ne quittez pas. | On the phone: Ne quittez pas.
+? Sa ligne est ___, rappelez plus tard. | occupée / occupé / occupés | ligne مؤنث: occupée. | ligne is feminine: occupée.
+? Madame Petit ? Je vous ___ passe. | la / le / lui | madame Petit: la. | madame Petit: la.
+# Laisser un message | نترك رسالة | Leaving a message
+rule | الشخص غير موجود: Elle est absente. Elle est en réunion. | The person isn't there: Elle est absente. Elle est en réunion.
+rule | نترك رسالة: Je peux laisser un message ? Dites-lui de me rappeler. | Leaving a message: Je peux laisser un message ? Dites-lui de me rappeler.
+- Elle est absente. | هي غير موجودة. | She's not in.
+- laisser un message | يترك رسالة | to leave a message
+- rappeler | يعاود الاتصال | to call back
+- C'est urgent. | الأمر مستعجل. | It's urgent.
+> Dites-lui que j'ai appelé, s'il vous plaît. | قل له إنني اتصلت من فضلك. | Please tell him I called.
+> Il est en réunion jusqu'à onze heures, vous pouvez rappeler ? | هو في اجتماع حتى الحادية عشرة، هل يمكنك أن تعاود الاتصال؟ | He's in a meeting until eleven, can you call back?
+? Est-ce que je peux ___ un message ? | laisser / quitter / partir | نترك رسالة: laisser. | We leave a message: laisser.
+? Le directeur est ___, il revient lundi. | absent / absente / présent | ليس هنا ومذكر: absent. | Not here, masculine: absent.
+? Dites-___ de me rappeler, s'il vous plaît. | lui / le / la | dire à: lui. | dire à: lui.
+? Je vous ___ demain matin. | rappellerai / rappellera / rappeler | je: -ai. | je: -ai.
+? C'est très ___ ! Il doit me rappeler tout de suite. | urgent / absent / occupé | يجب حالًا: مستعجل. | Right away: urgent.
+? Elle est ___ réunion. | en / à la / au | العبارة: en réunion. | The phrase: en réunion.
+
+@words W2 | المهن والتدريب | Jobs and training
+un stage | تدريب عملي | internship | Il fait un stage dans une banque. | يتدرب في بنك. | He's doing an internship in a bank. | 🎓
+une formation | دورة تدريبية | training course | C'est une formation de six mois. | هذه دورة ستة أشهر. | It's a six-month course. | 📚
+un candidat | مرشّح، متقدّم للعمل | applicant | Le candidat est très motivé. | المتقدّم متحمس جدًا. | The applicant is very motivated. | 🙋
+une annonce | إعلان | advertisement | J'ai répondu à une annonce. | أجبت على إعلان. | I answered an advertisement. | 📰
+un entretien | مقابلة عمل | interview | J'ai un entretien demain. | عندي مقابلة غدًا. | I have an interview tomorrow. | 🤝
+un avocat | محامٍ | lawyer | Son fils est un avocat connu. | ابنه محامٍ معروف. | His son is a well-known lawyer. | ⚖️
+un pompier | رجل إطفاء | firefighter | Il rêve d'être un pompier. | يحلم أن يكون رجل إطفاء. | He dreams of being a firefighter. | 🚒
+un coiffeur | حلاق | hairdresser | Je connais un coiffeur excellent. | أعرف حلاقًا ممتازًا. | I know an excellent hairdresser. | 💇
+un plombier | سبّاك | plumber | Il faut appeler un plombier. | يجب الاتصال بسباك. | We need to call a plumber. | 🔧
+un journaliste | صحفي | journalist | Un journaliste pose des questions. | صحفي يطرح أسئلة. | A journalist is asking questions. | 🎙️
+embaucher | يوظّف | to hire | L'usine va embaucher dix personnes. | سيوظف المصنع عشرة أشخاص. | The factory is going to hire ten people. | ✍️
+responsable | مسؤول | responsible, in charge | Elle est responsable du magasin. | هي مسؤولة عن المحل. | She's in charge of the shop. | 🗝️
+* C'est une amie qui {travaille} à la mairie. | هي صديقة تعمل في البلدية. | She's a friend who works at the town hall.
+* L'{entretien} a duré vingt minutes. | استغرقت المقابلة عشرين دقيقة. | The interview lasted twenty minutes.
+* Ils ont {embauché} deux nouveaux vendeurs. | وظّفوا بائعين جديدين. | They hired two new salespeople.
+* Le {plombier} arrive à neuf heures. | يصل السباك في التاسعة. | The plumber is coming at nine.
+* Je cherche un {stage} pour l'été. | أبحث عن تدريب للصيف. | I'm looking for an internship for the summer.
+* L'{annonce} que j'ai lue est intéressante. | الإعلان الذي قرأته مثير للاهتمام. | The advert I read is interesting.
+
+@lesson G1 | Les pronoms relatifs qui et que | الذي والتي: qui وque | Who, which, that: qui and que
+intro | نربط جملتين بكلمة واحدة: qui (الفاعل) وque (المفعول به). كلاهما يعني «الذي، التي، الذين». | We join two sentences with one word: qui (subject) and que (object). Both can mean “who, which, that”.
+sum | qui + فعل: un ami qui parle. que + فاعل + فعل: un ami que je connais. | qui + verb: un ami qui parle. que + subject + verb: un ami que je connais.
+# un homme qui parle | رجل يتكلم | A man who is speaking
+rule | qui يحل محل الفاعل، وبعده فعل مباشرة: J'ai un collègue qui parle chinois. | qui replaces the subject; a verb comes right after it: J'ai un collègue qui parle chinois.
+rule | qui للأشخاص والأشياء، ولا يُحذف حرفه: un film qui est long. | qui is for people and things and never loses its i: un film qui est long.
+rule | الفعل يتبع الاسم الذي قبل qui: les gens qui travaillent. | The verb agrees with the noun before qui: les gens qui travaillent.
+- un ami qui m'aide | صديق يساعدني | a friend who helps me
+- la femme qui entre | المرأة التي تدخل | the woman who is coming in
+- un bureau qui est vide | مكتب فارغ | an office that is empty
+- les gens qui attendent | الناس الذين ينتظرون | the people who are waiting
+> Je cherche une entreprise qui embauche des jeunes. | أبحث عن شركة توظّف الشباب. | I'm looking for a company that hires young people.
+> C'est l'imprimante qui ne marche pas. | هذه هي الطابعة التي لا تعمل. | That's the printer that doesn't work.
+? J'ai une sœur ___ est avocate. | qui / que / où | بعده فعل: qui. | A verb follows: qui.
+? Le monsieur qui ___ là est mon patron. | est / sont / a | مفرد: est. | Singular: est.
+? Ce sont des collègues qui ___ beaucoup. | travaillent / travaille / travailler | جمع: travaillent. | Plural: travaillent.
+? Prends le dossier ___ est sur la table. | qui / que / qu' | qui لا يفقد حرفه أبدًا. | qui never loses its i.
+? C'est moi ___ ai fermé la porte. | qui / que / où | بعده فعل: qui. | A verb follows: qui.
+? Il y a trois candidats ___ attendent. | qui / que / lui | بعده فعل: qui. | A verb follows: qui.
+# un homme que je connais | رجل أعرفه | A man I know
+rule | que يحل محل المفعول به، وبعده فاعل: le livre que je lis. | que replaces the object; a subject comes after it: le livre que je lis.
+rule | قبل حرف علة: qu': l'homme qu'elle aime. | Before a vowel: qu': l'homme qu'elle aime.
+rule | في الإنجليزية قد نحذفها، وفي الفرنسية لا: le film que j'ai vu. | English can drop it, French never can: le film que j'ai vu.
+- le film que je regarde | الفيلم الذي أشاهده | the film I'm watching
+- la photo que tu as prise | الصورة التي التقطتها | the photo you took
+- le livre qu'il cherche | الكتاب الذي يبحث عنه | the book he's looking for
+- les gens que nous invitons | الناس الذين ندعوهم | the people we invite
+> Le collègue que tu as rencontré est très sympa. | الزميل الذي قابلته لطيف جدًا. | The colleague you met is very nice.
+> C'est une chanson que tout le monde connaît. | هذه أغنية يعرفها الجميع. | It's a song everyone knows.
+? Le courriel ___ j'ai reçu est en anglais. | que / qui / qu' | بعده فاعل: que. | A subject follows: que.
+? C'est le stage ___ voulait faire. | qu'il / que il / qui | قبل حرف علة: qu'. | Before a vowel: qu'.
+? La robe ___ porte est belle. | qu'elle / que elle / qui elle | بعده elle: qu'. | elle follows: qu'.
+? Voilà le livre ___ m'a beaucoup aidé. | qui / que / qu' | بعده فعل (m'a aidé): qui. | A verb follows (m'a aidé): qui.
+? Le candidat ___ nous avons choisi commence lundi. | que / qui / où | بعده فاعل: que. | A subject follows: que.
+? J'aime les gens ___ rient souvent. | qui / que / lesquels | بعده فعل: qui. | A verb follows: qui.
+
+@lesson G2 | Le pronom relatif où | حيث وعندما: où | Where and when: où
+intro | où تعني «حيث» للمكان، وأيضًا «الذي فيه» للزمان: le jour où. ثم نتعلم c'est … qui / que للتأكيد. | où means “where” for places and also “when” after a time word: le jour où. Then c'est … qui / que to stress something.
+sum | la ville où je suis né، le jour où je suis arrivé. C'est Paul qui a gagné. | la ville où je suis né, le jour où je suis arrivé. C'est Paul qui a gagné.
+# la ville où j'habite | المدينة التي أسكن فيها | The town where I live
+rule | للمكان: le café où nous mangeons = المقهى الذي نأكل فيه. | For a place: le café où nous mangeons = the café where we eat.
+rule | للزمان أيضًا: le jour où، l'année où، au moment où. لا نستعمل quand هنا. | For time too: le jour où, l'année où, au moment où. Don't use quand here.
+- le bureau où je travaille | المكتب الذي أعمل فيه | the office where I work
+- le jour où | اليوم الذي | the day when
+- l'année où | السنة التي | the year when
+- au moment où | في اللحظة التي | at the moment when
+> C'est l'école où ma mère a étudié. | هذه المدرسة التي درست فيها أمي. | This is the school where my mother studied.
+> Je me souviens du jour où j'ai commencé ici. | أتذكر اليوم الذي بدأت فيه هنا. | I remember the day I started here.
+? Le village ___ je suis né est petit. | où / que / qui | المكان: où. | A place: où.
+? C'est l'année ___ nous nous sommes mariés. | où / quand / que | بعد l'année: où. | After l'année: où.
+? Le restaurant ___ nous aimons est fermé. | que / où / qui | نحب المطعم نفسه (مفعول): que. | We love the restaurant itself (object): que.
+? Le restaurant ___ nous mangeons est bon. | où / que / qui | نأكل فيه (مكان): où. | We eat there (place): où.
+? Au moment ___ il est entré, j'ai ri. | où / quand / qui | au moment où. | au moment où.
+? La maison ___ est au coin est à vendre. | qui / où / que | بعده فعل: qui. | A verb follows: qui.
+# C'est Paul qui a gagné. | بول هو الذي فاز | It's Paul who won
+rule | للتأكيد على الفاعل: C'est… qui: C'est moi qui paie. | To stress the subject: C'est… qui: C'est moi qui paie.
+rule | للتأكيد على غيره: C'est… que: C'est demain que je pars. | To stress anything else: C'est… que: C'est demain que je pars.
+rule | الفعل يتبع الشخص: C'est moi qui ai… C'est vous qui avez… | The verb follows the person: C'est moi qui ai… C'est vous qui avez…
+- C'est moi qui paie. | أنا الذي أدفع. | I'm the one paying.
+- C'est lui que je cherche. | هو الذي أبحث عنه. | He's the one I'm looking for.
+- C'est ici que j'habite. | هنا أسكن. | This is where I live.
+- C'est toi qui as raison. | أنت على حق. | You're the one who's right.
+> Ce n'est pas moi qui ai cassé l'imprimante ! | لست أنا من كسر الطابعة! | I'm not the one who broke the printer!
+> C'est à Lyon que l'entretien a lieu. | المقابلة في ليون تحديدًا. | It's in Lyon that the interview takes place.
+? C'est toi ___ as envoyé ce courriel ? | qui / que / où | التأكيد على الفاعل: qui. | Stressing the subject: qui.
+? C'est demain ___ je commence. | que / qui / où | التأكيد على الوقت: que. | Stressing the time: que.
+? C'est moi qui ___ la clé. | ai / a / as | الفعل يتبع moi: j'ai. | The verb follows moi: j'ai.
+? C'est vous qui ___ le nouveau stagiaire ? | êtes / est / sont | الفعل يتبع vous: êtes. | The verb follows vous: êtes.
+? C'est ce poste ___ je veux ! | que / qui / où | مفعول وبعده فاعل: que. | The object, a subject follows: que.
+? C'est ma collègue qui ___ la réunion. | prépare / prépares / préparent | الفعل يتبع ma collègue. | The verb follows ma collègue.
+
+@lesson R1 | La lettre de Marseille (5) : L'appel | رسالة مرسيليا (5): الاتصال | The letter from Marseille (5)
+intro | لينا تعمل في مكتب ترجمة في عمّان. في استراحة الغداء تتصل بمكتبة الميناء. | Lina works in a translation office in Amman. In her lunch break she calls the harbour bookshop.
+sum | صاحب المكتبة يتذكر مادلين، وهوغو أخو بول سيزوره يوم السبت. | The bookseller remembers Madeleine, and Paul's brother Hugo will visit him on Saturday.
+# L'appel | الاتصال | The call
+rule | اقرأ وابحث عن qui وque وoù، وقل على ماذا يعود كل واحد. | Read and find qui, que and où, and say what each one stands for.
+- un libraire | صاحب مكتبة | a bookseller
+- raccrocher | يغلق الخط | to hang up
+- une chorale | كورال | a choir
+- le frère | الأخ | the brother
+> À midi, j'appelle la librairie du port. C'est un vieux monsieur qui répond. | عند الظهر أتصل بمكتبة الميناء. يجيب رجل عجوز. | At noon I call the harbour bookshop. An old man answers.
+> « Madeleine ? La maîtresse d'école qui chantait si bien ? Bien sûr ! » | «مادلين؟ المعلمة التي كانت تغني بشكل رائع؟ طبعًا!» | “Madeleine? The schoolteacher who sang so well? Of course!”
+> « Elle venait ici le samedi, avec la chorale où ma femme chantait. » | «كانت تأتي هنا يوم السبت مع الكورال الذي كانت زوجتي تغني فيه». | “She came here on Saturdays with the choir my wife sang in.”
+> Et puis la ligne coupe. Je rappelle : c'est occupé, encore et encore. | ثم ينقطع الخط. أعاود الاتصال: مشغول، مرة بعد مرة. | And then the line goes dead. I call back: busy, again and again.
+> Je raconte tout à Paul, le collègue qui travaille en face de moi. | أحكي كل شيء لبول، الزميل الذي يعمل أمامي. | I tell Paul everything, the colleague who works opposite me.
+> « J'ai un frère à Marseille, dit-il. Hugo ira voir ton libraire samedi. » | يقول: «عندي أخ في مرسيليا. سيذهب هوغو ليرى صاحب المكتبة يوم السبت». | “My brother lives in Marseille,” he says. “Hugo will visit your bookseller on Saturday.”
+? C'est ___ qui répond au téléphone. | un vieux monsieur / une jeune femme / Madeleine | C'est un vieux monsieur qui répond. | C'est un vieux monsieur qui répond.
+? Madeleine ___ très bien. | chantait / cuisinait / dessinait | qui chantait si bien. | qui chantait si bien.
+? Elle venait à la librairie le ___. | samedi / vendredi / dimanche | Elle venait ici le samedi. | Elle venait ici le samedi.
+? Lina rappelle, mais la ligne est ___. | occupée / gratuite / nouvelle | c'est occupé. | c'est occupé.
+? Paul est ___ de Lina. | un collègue / un cousin / le patron | Paul, le collègue. | Paul, le collègue.
+? Hugo habite à ___. | Marseille / Amman / Paris | J'ai un frère à Marseille. | J'ai un frère à Marseille.
+# Présenter quelqu'un | نعرّف بشخص | Introducing someone
+rule | نعرّف بشخص بجملة فيها qui أو que: C'est l'homme qui… / que… | We introduce someone with qui or que: C'est l'homme qui… / que…
+rule | si + ظرف = جدًا، إلى هذه الدرجة: Elle chante si bien ! | si + adverb = so: Elle chante si bien !
+- en face de moi | أمامي | opposite me
+- encore et encore | مرة بعد مرة | again and again
+- si bien | بشكل رائع | so well
+- La ligne a coupé. | انقطع الخط. | The line went dead.
+> C'est la collègue qui m'a tout appris. | هي الزميلة التي علّمتني كل شيء. | She's the colleague who taught me everything.
+> Il parle si vite que je ne comprends rien. | يتكلم بسرعة كبيرة حتى إنني لا أفهم شيئًا. | He speaks so fast that I understand nothing.
+? C'est le monsieur ___ j'ai parlé hier au téléphone. | avec qui / que / où | نتكلم مع شخص: avec qui. | We speak with a person: avec qui.
+? Tu cuisines ___ bien ! | si / beaucoup / trop de | إلى هذه الدرجة: si bien. | To such a degree: si bien.
+? Il a ___ sans dire au revoir. | raccroché / rappelé / répondu | أنهى المكالمة: raccrocher. | Ended the call: raccrocher.
+? C'est une femme ___ tout le quartier aime. | que / qui / où | بعده فاعل: que. | A subject follows: que.
+? Mon bureau est ___ face de la fenêtre. | en / à / sur | العبارة: en face de. | The phrase: en face de.
+
+@lesson Q1 | Révision : unité 23 | مراجعة الوحدة 23 | Review: unit 23
+intro | مراجعة المكتب والهاتف والمهن، وqui وque وoù. | Review of the office, the phone, jobs, and qui, que and où.
+sum | راجعنا الوحدة 23. التالي: وقت الفراغ والثقافة، وdepuis وpendant وy. | Unit 23 reviewed. Next: free time and culture, with depuis, pendant and y.
+words
+# qui, que ou où ? | أيّها نختار؟ | Which one?
+rule | بعده فعل: qui. بعده فاعل: que. مكان أو زمان: où. | A verb follows: qui. A subject follows: que. A place or time: où.
+- celui qui parle | الذي يتكلم | the one who is speaking
+- le poste que je veux | الوظيفة التي أريدها | the job I want
+- le jour où il part | اليوم الذي يغادر فيه | the day he leaves
+- C'est elle qui décide. | هي التي تقرر. | She's the one who decides.
+> L'entreprise où il travaille a deux cents employés. | الشركة التي يعمل فيها عندها مئتا موظف. | The company he works for has two hundred employees.
+> J'ai gardé le contrat que vous m'avez envoyé. | احتفظت بالعقد الذي أرسلتموه لي. | I kept the contract you sent me.
+? C'est un métier ___ me plaît beaucoup. | qui / que / où | بعده فعل: qui. | A verb follows: qui.
+? L'écran ___ j'ai acheté est trop petit. | que / qui / où | بعده فاعل: que. | A subject follows: que.
+? La ville ___ il fait son stage est loin. | où / que / qui | مكان: où. | A place: où.
+? Ne quittez pas, je vous ___ passe : c'est monsieur Martin. | le / lui / les | monsieur Martin: le. | monsieur Martin: le.
+? J'ai un ___ demain : je veux absolument ce travail. | entretien / congé / clavier | للحصول على عمل: entretien. | To get a job: entretien.
+? C'est nous qui ___ responsables du projet. | sommes / sont / êtes | الفعل يتبع nous. | The verb follows nous.
+? Il y a de l'eau partout ! Appelle le ___ ! | plombier / coiffeur / avocat | الماء: السباك. | Water: the plumber.
+? Je voudrais ___ un message pour madame Petit. | laisser / quitter / raccrocher | نترك رسالة: laisser. | We leave a message: laisser.

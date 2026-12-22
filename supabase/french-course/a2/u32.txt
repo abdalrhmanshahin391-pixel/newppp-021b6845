@@ -1,0 +1,197 @@
+@unit 32 | مراجعة A2 والاختبار | A2 review and final test
+
+@words W1 | ربط الأفكار | Linking ideas
+pourtant | مع ذلك | yet, however | Il est tard, pourtant je n'ai pas sommeil. | الوقت متأخر، ومع ذلك لست نعسانًا. | It's late, yet I'm not sleepy. | ↔️
+cependant | غير أن | however | C'est cher, cependant la qualité est bonne. | هذا غالٍ، غير أن الجودة جيدة. | It's expensive; however, the quality is good. | ⚖️
+puisque | بما أن | since, as | Puisque tu es là, aide-moi ! | بما أنك هنا، ساعدني! | Since you're here, help me! | 🔗
+c'est pourquoi | لهذا السبب | that's why | Il pleut, c'est pourquoi je reste ici. | إنها تمطر، لهذا أبقى هنا. | It's raining, that's why I'm staying here. | ➡️
+ensuite | بعد ذلك | then, next | On mange, ensuite on sort. | نأكل ثم نخرج بعد ذلك. | We'll eat, then we'll go out. | ⏭️
+enfin | أخيرًا | finally | Vous voilà enfin ! | ها أنتم أخيرًا! | Here you are at last! | 🏁
+surtout | خصوصًا | especially | J'aime les fruits, surtout les fraises. | أحب الفواكه، خصوصًا الفراولة. | I like fruit, especially strawberries. | ⭐
+par exemple | مثلًا | for example | Un sport, par exemple le tennis. | رياضة، التنس مثلًا. | A sport, tennis for example. | 💡
+en général | عمومًا | in general | En général, je dîne à huit heures. | عمومًا أتعشى في الثامنة. | In general, I have dinner at eight. | 📊
+au lieu de | بدلًا من | instead of | Lis au lieu de regarder la télé. | اقرأ بدلًا من مشاهدة التلفاز. | Read instead of watching TV. | 🔄
+malgré | رغم | despite | Malgré la pluie, on est sortis. | رغم المطر خرجنا. | Despite the rain, we went out. | ☔
+sauf | ما عدا | except | Ouvert tous les jours sauf le lundi. | مفتوح كل يوم ما عدا الاثنين. | Open every day except Monday. | 🚫
+* Je suis fatigué, {pourtant} j'ai bien dormi. | أنا متعب، مع أنني نمت جيدًا. | I'm tired, yet I slept well.
+* {Puisque} le musée est fermé, allons au parc. | بما أن المتحف مغلق، فلنذهب إلى الحديقة. | Since the museum is closed, let's go to the park.
+* Tout le monde est venu, {sauf} Paul. | جاء الجميع ما عدا بول. | Everyone came except Paul.
+* {Malgré} le bruit, le bébé dort. | رغم الضجيج ينام الطفل. | Despite the noise, the baby is asleep.
+* D'abord la soupe, {ensuite} le poisson. | الشوربة أولًا، وبعد ذلك السمك. | First the soup, then the fish.
+* Prends le bus {au lieu} de la voiture. | خذ الحافلة بدلًا من السيارة. | Take the bus instead of the car.
+
+@lesson S1 | Raconter et donner son avis | نحكي ونعطي رأينا | Telling a story and giving your opinion
+intro | نجمع ما تعلمناه في A2: نحكي قصة قصيرة، ونوافق أو نعارض بأدب. | We bring A2 together: we tell a short story, and agree or disagree politely.
+sum | D'abord… Ensuite… Enfin… / À mon avis… / Je ne suis pas d'accord, parce que… | D'abord… Ensuite… Enfin… / À mon avis… / Je ne suis pas d'accord, parce que…
+# Raconter une histoire | نحكي قصة | Telling a story
+rule | الوصف والعادة: imparfait. الحدث: passé composé. | Description and habit: imparfait. The event: passé composé.
+rule | الترتيب: d'abord، ensuite، puis، enfin. والمفاجأة: tout à coup. | Order: d'abord, ensuite, puis, enfin. A surprise: tout à coup.
+- Il faisait nuit. | كان الليل قد حلّ. | It was night.
+- Tout à coup… | فجأة... | Suddenly…
+- Finalement… | في النهاية... | In the end…
+- C'était incroyable ! | كان أمرًا لا يُصدَّق! | It was incredible!
+> Je marchais dans la rue quand j'ai entendu mon nom. | كنت أمشي في الشارع عندما سمعت اسمي. | I was walking down the street when I heard my name.
+> Finalement, tout s'est bien passé. | في النهاية مرّ كل شيء على خير. | In the end, everything went well.
+? Il ___ froid et la rue était vide. | faisait / a fait / fera | وصف: imparfait. | A description: imparfait.
+? Je lisais quand, tout à coup, le téléphone ___. | a sonné / sonnait / sonnera | الحدث: passé composé. | The event: passé composé.
+? D'abord on mange, ___ on parle. | ensuite / malgré / sauf | الترتيب: ensuite. | Order: ensuite.
+? ___ à coup, la lumière s'est éteinte. | Tout / Tous / Toute | فجأة: tout à coup. | Suddenly: tout à coup.
+? Quand j'étais petit, nous ___ chaque été à la mer. | allions / sommes allés / irons | عادة: imparfait. | A habit: imparfait.
+? Hier, elle ___ son sac dans le train. | a oublié / oubliait / oubliera | حدث مرة: passé composé. | One event: passé composé.
+# Donner son avis | نعطي رأينا | Giving your opinion
+rule | الرأي: À mon avis… Je trouve que… Je pense que… | Your opinion: À mon avis… Je trouve que… Je pense que…
+rule | نوافق: Je suis d'accord avec toi. نعارض: Je ne suis pas de cet avis. | Agreeing: Je suis d'accord avec toi. Disagreeing: Je ne suis pas de cet avis.
+- Je trouve que… | أجد أن... | I find that…
+- Tu as raison. | معك حق. | You're right.
+- Je ne suis pas d'accord. | لا أوافق. | I don't agree.
+- d'un côté… de l'autre… | من جهة... ومن جهة أخرى... | on the one hand… on the other…
+> D'un côté, la ville est pratique ; de l'autre, elle est bruyante. | من جهة المدينة عملية، ومن جهة أخرى مليئة بالضجيج. | On the one hand, the city is handy; on the other, it's noisy.
+> Je trouve que ce livre est meilleur que le film. | أجد أن هذا الكتاب أفضل من الفيلم. | I find this book better than the film.
+? À ___ avis, tu devrais accepter. | mon / ma / moi | avis مذكر. | avis is masculine.
+? Je suis d'accord ___ toi. | avec / à / pour | d'accord avec. | d'accord avec.
+? Je trouve ___ c'est une bonne idée. | que / qui / de | trouver que. | trouver que.
+? C'est vrai, tu as ___ ! | raison / tort / envie | صحيح: avoir raison. | True: avoir raison.
+? D'un côté, c'est cher ; de ___, c'est solide. | l'autre / les autres / l'une | d'un côté … de l'autre. | d'un côté … de l'autre.
+? Je ne suis pas ___ cet avis. | de / à / avec | être de cet avis. | être de cet avis.
+
+@words W2 | الأحلام والمشاريع | Dreams and plans
+un rêve | حلم | dream | C'est un rêve d'enfant. | هذا حلم من الطفولة. | It's a childhood dream. | 💭
+un projet | مشروع | plan, project | J'ai un projet pour cet été. | عندي مشروع لهذا الصيف. | I have a plan for this summer. | 📋
+un but | هدف | goal | Son but est de parler sans peur. | هدفه أن يتكلم بلا خوف. | His goal is to speak without fear. | 🎯
+la chance | الحظ | luck | La chance est avec nous ! | الحظ معنا! | Luck is on our side! | 🍀
+un choix | خيار | choice | C'est un choix difficile. | هذا خيار صعب. | It's a difficult choice. | 🔀
+un effort | جهد | effort | Encore un effort, on arrive ! | جهد أخير، وصلنا! | One more effort, we're nearly there! | 💪
+une réussite | نجاح | success | La fête est une réussite. | الحفلة ناجحة. | The party is a success. | 🏆
+l'avenir | المستقبل | the future | Tu penses à l'avenir ? | هل تفكر في المستقبل؟ | Do you think about the future? | 🔮
+espérer | يأمل | to hope | On peut toujours espérer. | يمكننا دائمًا أن نأمل. | One can always hope. | 🤞
+réaliser | يحقق | to achieve, to carry out | Elle veut réaliser son rêve. | تريد أن تحقق حلمها. | She wants to make her dream come true. | ✨
+abandonner | يتخلى، يستسلم | to give up | Il ne faut pas abandonner. | يجب ألا نستسلم. | You mustn't give up. | 🏳️
+capable | قادر | able, capable | Tu es capable de réussir. | أنت قادر على النجاح. | You're capable of succeeding. | 🦸
+* J'{espère} que tu viendras. | آمل أن تأتي. | I hope you'll come.
+* Elle a {réalisé} son rêve : elle est pilote. | حققت حلمها: هي طيارة. | She made her dream come true: she's a pilot.
+* Quels sont tes {projets} pour l'année prochaine ? | ما هي مشاريعك للسنة القادمة؟ | What are your plans for next year?
+* N'{abandonne} pas, tu y es presque ! | لا تستسلم، كدت تصل! | Don't give up, you're almost there!
+* J'ai eu de la {chance} : il restait une place. | حالفني الحظ: بقي مكان واحد. | I was lucky: there was one seat left.
+* Avec un peu d'{effort}, tout est possible. | بقليل من الجهد كل شيء ممكن. | With a little effort, everything is possible.
+
+@lesson G1 | Les connecteurs | أدوات الربط | Linking words
+intro | نربط الجمل بمعنى واضح: السبب، النتيجة، التعارض، المثال. | We link sentences with a clear meaning: cause, result, contrast, example.
+sum | السبب: parce que، puisque، comme. النتيجة: donc، alors. التعارض: mais، pourtant. | Cause: parce que, puisque, comme. Result: donc, alors. Contrast: mais, pourtant.
+# parce que, comme, donc | لأن، بما أن، إذن | Because, as, so
+rule | parce que يجيب عن pourquoi. comme يأتي في أول الجملة. | parce que answers pourquoi. comme comes at the start of the sentence.
+rule | النتيجة: donc، alors، c'est pourquoi. | The result: donc, alors, c'est pourquoi.
+rule | مع اسم: à cause de، grâce à. مع جملة: parce que. | With a noun: à cause de, grâce à. With a sentence: parce que.
+- comme il pleut | بما أنها تمطر | as it's raining
+- parce qu'il pleut | لأنها تمطر | because it's raining
+- à cause de la pluie | بسبب المطر | because of the rain
+- donc je reste | إذن أبقى | so I'm staying
+> Comme il n'y avait plus de bus, je suis rentré à pied. | بما أنه لم تبقَ حافلات، عدت مشيًا. | As there were no more buses, I walked home.
+> Je n'ai pas de voiture, donc je prends le métro. | ليس عندي سيارة، لذلك آخذ المترو. | I don't have a car, so I take the metro.
+? ___ il était malade, il est resté au lit. | Comme / Parce que / Donc | في أول الجملة: Comme. | At the start: Comme.
+? Je mange ___ j'ai faim. | parce que / à cause de / donc | قبل جملة: parce que. | Before a sentence: parce que.
+? Il est resté à la maison à ___ de la neige. | cause / grâce / parce que | قبل اسم: à cause de. | Before a noun: à cause de.
+? J'ai perdu ma clé, ___ je ne peux pas entrer. | donc / parce que / comme | النتيجة: donc. | The result: donc.
+? ___ tu sais tout, réponds ! | Puisque / Donc / Pourtant | السبب معروف: puisque. | A known reason: puisque.
+? Il a neigé, c'est ___ l'école est fermée. | pourquoi / parce que / pour | لهذا السبب: c'est pourquoi. | That's why: c'est pourquoi.
+# mais, pourtant, malgré | لكن، مع ذلك، رغم | But, yet, despite
+rule | التعارض: mais، pourtant، cependant + جملة. malgré + اسم. | Contrast: mais, pourtant, cependant + sentence. malgré + noun.
+rule | au lieu de + مصدر أو اسم = بدلًا من. | au lieu de + infinitive or noun = instead of.
+- malgré le froid | رغم البرد | despite the cold
+- pourtant | مع ذلك | yet
+- au lieu de dormir | بدلًا من النوم | instead of sleeping
+- même si | حتى لو، مع أن | even if, even though
+> Même si c'est difficile, je continue. | حتى لو كان صعبًا أستمر. | Even if it's hard, I carry on.
+> Il a joué au lieu de faire ses devoirs. | لعب بدلًا من أن يحل واجباته. | He played instead of doing his homework.
+? ___ la chaleur, ils ont couru dix kilomètres. | Malgré / Pourtant / Même si | قبل اسم: malgré. | Before a noun: malgré.
+? Il a beaucoup travaillé, ___ il a raté l'examen. | pourtant / donc / puisque | تعارض: pourtant. | A contrast: pourtant.
+? Viens avec nous au lieu ___ rester seul. | de / à / que | au lieu de. | au lieu de.
+? ___ si tu es fatigué, viens cinq minutes. | Même / Malgré / Pourtant | حتى لو: même si. | Even if: même si.
+? J'aime tous les légumes, ___ les carottes : je les déteste. | sauf / surtout / même | أكرهها: sauf. | I hate them: sauf.
+? J'adore les desserts, ___ le chocolat ! | surtout / sauf / malgré | أحبه أكثر: surtout. | Loved most: surtout.
+
+@lesson G2 | Les temps et les pronoms | الأزمنة والضمائر | Tenses and pronouns
+intro | جولة أخيرة على كل أزمنة A2 وعلى مكان الضمائر الصغيرة. | A last tour of all the A2 tenses and where the small pronouns go.
+sum | imparfait، passé composé، futur، conditionnel. والضمائر: le، lui، y، en قبل الفعل. | imparfait, passé composé, futur, conditionnel. And the pronouns le, lui, y, en before the verb.
+# Cinq temps | خمسة أزمنة | Five tenses
+rule | je parle، j'ai parlé، je parlais، je parlerai، je parlerais. | je parle, j'ai parlé, je parlais, je parlerai, je parlerais.
+rule | المستقبل -ai، والشرط -ais: je viendrai (سآتي)، je viendrais (كنت آتي). | Future -ai, conditional -ais: je viendrai (I will come), je viendrais (I would come).
+- je faisais | كنت أفعل | I was doing, I used to do
+- j'ai fait | فعلت | I did
+- je ferai | سأفعل | I will do
+- je ferais | كنت أفعل (شرط) | I would do
+> Avant, je prenais le bus ; maintenant, je marche. | كنت آخذ الحافلة، والآن أمشي. | I used to take the bus; now I walk.
+> L'année prochaine, je ferai le tour de la Jordanie. | السنة القادمة سأتجول في كل الأردن. | Next year I'll travel round Jordan.
+? Avant, elle ___ dans une banque. | travaillait / travaillera / travaillerait | ماضٍ مستمر: imparfait. | A past situation: imparfait.
+? Demain, nous ___ au marché. | irons / allions / irions | مستقبل: irons. | Future: irons.
+? À ta place, je ___ un taxi. | prendrais / prendrait / prendriez | نصيحة: je … -ais. | Advice: je … -ais.
+? La semaine dernière, ils ___ une maison. | ont acheté / achetaient / achèteront | حدث واحد: passé composé. | A single event: passé composé.
+? Si tu veux, je t'___ demain. | aiderai / aidais / ai aidé | si + حاضر ← مستقبل. | si + present → future.
+? Quand elle sera grande, elle ___ médecin. | deviendra / devenait / devient | quand + futur، ثم futur. | quand + futur, then futur.
+# le, lui, y, en | أي ضمير؟ | Which pronoun?
+rule | le، la، les: مفعول مباشر. lui، leur: à + شخص. y: مكان. en: كمية أو de. | le, la, les: direct object. lui, leur: à + person. y: a place. en: an amount or de.
+rule | كلها قبل الفعل، إلا في الأمر المثبت: Prends-le ! Parle-lui ! | All go before the verb, except in positive commands: Prends-le ! Parle-lui !
+- Je le vois. | أراه. | I see him.
+- Je lui parle. | أكلمه أو أكلمها. | I talk to him or her.
+- J'y vais. | أذهب إلى هناك. | I'm going there.
+- J'en prends deux. | آخذ منها اثنين. | I'll take two.
+> Ta mère ? Je lui ai téléphoné ce matin. | أمك؟ اتصلت بها هذا الصباح. | Your mother? I phoned her this morning.
+> Des timbres ? Il m'en faut quatre. | طوابع؟ يلزمني أربعة. | Stamps? I need four.
+? Mes voisins ? Je ___ parle souvent. | leur / les / lui | parler à + جمع: leur. | parler à + plural: leur.
+? Ce livre ? Je ___ deux fois. | l'ai lu / lui ai lu / ai le lu | مفعول مباشر قبل avoir: l'. | A direct object before avoir: l'.
+? La poste ? ___ maintenant. | J'y vais / J'en vais / Je la vais | مكان: y. | A place: y.
+? Du café ? Oui, ___ encore un peu ! | donnez-m'en / donnez-le / donnez-lui | كمية: en. | An amount: en.
+? Lina est triste, parle-___ ! | lui / la / elle | parler à + شخص: lui. | parler à + person: lui.
+? Voilà ta sœur, tu ___ vois ? | la / lui / le | مفعول مباشر مؤنث: la. | Feminine direct object: la.
+
+@lesson Q1 | Révision : unité 32 | مراجعة الوحدة 32 | Review: unit 32
+intro | مراجعة أدوات الربط والأزمنة قبل الاختبار النهائي. | Review of linking words and tenses before the final test.
+sum | أنت جاهز للاختبار النهائي لمستوى A2! | You're ready for the A2 final test!
+words
+# Tout ensemble | كل شيء معًا | All together
+rule | سبب، نتيجة، تعارض: parce que، donc، pourtant. الوصف imparfait والحدث passé composé. | Cause, result, contrast: parce que, donc, pourtant. Description: imparfait; event: passé composé.
+- J'en suis capable. | أنا قادر على ذلك. | I'm capable of it.
+- Bon courage ! | بالتوفيق! | Good luck, keep going!
+- On y est presque. | كدنا نصل. | We're almost there.
+- Bravo à tous ! | أحسنتم جميعًا! | Well done, everyone!
+> Malgré les difficultés, elle a réalisé son projet. | رغم الصعوبات حققت مشروعها. | Despite the difficulties, she carried out her plan.
+> J'espère que nous nous reverrons bientôt. | آمل أن نلتقي ثانية قريبًا. | I hope we'll see each other again soon.
+? C'était un ___ d'enfant : voir la mer. | rêve / défaut / virement | حلم: un rêve. | A dream: un rêve.
+? ___ il fait beau, on mange dehors. | Comme / Donc / Malgré | السبب في أول الجملة: Comme. | The reason first: Comme.
+? Il dormait quand nous ___. | sommes arrivés / arriverons / arriverions | الحدث: passé composé. | The event: passé composé.
+? J'espère que tu ___ ton examen. | réussiras / réussirais / réussissais | espérer que + futur. | espérer que + futur.
+? Tu es capable ___ le faire. | de / à / pour | capable de. | capable de.
+? Prends l'escalier au ___ de l'ascenseur. | lieu / milieu / fond | بدلًا من: au lieu de. | Instead of: au lieu de.
+? Ouvert tous les jours, ___ le dimanche : le dimanche, on dort ! | sauf / surtout / avec | ما عدا: sauf. | Except: sauf.
+? N'___ pas maintenant, tu as presque fini ! | abandonne / abandonnes / abandonner | أمر tu بلا s. | The tu command has no -s.
+
+@lesson Q2 | Test final A2 | الاختبار النهائي A2 | A2 final test
+intro | خمس وعشرون دقيقة تقريبًا. اقرأ كل جملة كاملة قبل أن تختار. | About twenty-five minutes. Read each sentence to the end before you choose.
+sum | مبروك! أنهيت مستوى A2. إذا كانت أكثر أجوبتك صحيحة فابدأ B1، وإلا فارجع إلى الوحدات التي أخطأت فيها. | Congratulations, you've finished A2! If most of your answers were right, start B1. If not, go back to the units where you made mistakes.
+# Grammaire | القواعد | Grammar
+rule | راجع بسرعة: imparfait، futur، conditionnel، الضمائر، qui وque وoù. | A quick reminder: imparfait, futur, conditionnel, pronouns, qui, que and où.
+- Il faisait beau. | كان الطقس جميلًا. | The weather was nice.
+- Je lui en parlerai. | سأكلمه عن ذلك. | I'll talk to him about it.
+- C'est elle qui décide. | هي التي تقرر. | She's the one who decides.
+> Quand j'étais enfant, nous passions l'été chez mes grands-parents. | عندما كنت طفلًا كنا نقضي الصيف عند جدّيّ. | When I was a child we spent the summer at my grandparents'.
+? Quand j'étais petit, mon père ___ la table. | mettait / mettra / mettrait | عادة في الماضي: imparfait. | A past habit: imparfait.
+? L'homme ___ parle avec Nour est mon oncle. | qui / que / où | بعده فعل: qui. | A verb follows: qui.
+? C'est le quartier ___ j'ai grandi. | où / que / qui | مكان: où. | A place: où.
+? Cette tarte est ___ que l'autre. | meilleure / mieux / meilleur | tarte مؤنث: meilleure. | tarte is feminine: meilleure.
+? J'apprends le français ___ deux ans. | depuis / pendant / il y a | مستمر: depuis. | Still going on: depuis.
+? S'il ___ demain, nous resterons à la maison. | pleut / pleuvra / pleuvrait | بعد si مضارع. | Present after si.
+? Elles se sont ___ dans le train. | rencontrées / rencontrés / rencontrée | مؤنث جمع. | Feminine plural.
+? Il est entré sans ___ bonjour. | dire / dit / disant | sans + مصدر. | sans + infinitive.
+# Vie quotidienne | الحياة اليومية | Everyday life
+rule | تخيّل الموقف: هل الكلام رسمي أم مع صديق؟ | Picture the situation: is it formal, or are you with a friend?
+- Pourriez-vous m'aider ? | هل يمكنكم مساعدتي؟ | Could you help me?
+- Ça me va ? | هل يليق بي؟ | Does it suit me?
+- Il manque un bouton. | ينقص زر. | There's a button missing.
+> Bonjour, je vous appelle au sujet de l'appartement à louer. | مرحبًا، أتصل بكم بخصوص الشقة المعروضة للإيجار. | Hello, I'm calling about the flat for rent.
+? Le ___ est de combien par mois ? | loyer / locataire / meuble | مبلغ شهري للسكن: loyer. | The monthly housing cost: loyer.
+? Allô ? Ne ___ pas, je vous passe madame Petit. | quittez / partez / raccrochez | على الهاتف: Ne quittez pas. | On the phone: Ne quittez pas.
+? Tu tousses beaucoup, tu ___ voir un médecin. | devrais / devrait / voudrais | نصيحة: tu devrais. | Advice: tu devrais.
+? Ce pull a un trou, je voudrais l'___. | échanger / essayer / accrocher | فيه عيب: échanger. | It's faulty: échanger.
+? Le vol est annulé à ___ de l'orage. | cause / grâce / part | سبب سيئ: à cause de. | A bad cause: à cause de.
+? ___-vous m'indiquer la gare, s'il vous plaît ? | Pourriez / Pourrais / Pourrait | vous: -iez. | vous: -iez.
+? Et si on ___ au théâtre samedi ? | allait / ira / aller | Et si on + imparfait. | Et si on + imparfait.
+? Je vous remercie d'avance. ___, Omar Haddad | Cordialement / À table / Au secours | نهاية رسالة رسمية. | The end of a formal letter.

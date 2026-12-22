@@ -1,0 +1,203 @@
+@unit 31 | العلاقات والمشاعر | Relationships and feelings
+
+@words W1 | المشاعر | Feelings
+la joie | الفرح | joy | Quelle joie de te voir ! | يا لفرحتي برؤيتك! | What a joy to see you! | 😊
+la colère | الغضب | anger | La colère ne sert à rien. | الغضب لا ينفع. | Anger is no use. | 😠
+la tristesse | الحزن | sadness | On voit la tristesse dans ses yeux. | نرى الحزن في عينيه. | You can see the sadness in his eyes. | 😢
+la confiance | الثقة | trust, confidence | La confiance est la base de l'amitié. | الثقة أساس الصداقة. | Trust is the basis of friendship. | 🤝
+un souci | همّ، قلق | worry | J'ai un souci avec ma voiture. | عندي مشكلة مع سيارتي. | I've got a problem with my car. | 😟
+amoureux | واقع في الحب | in love | Il est amoureux depuis le lycée. | هو واقع في الحب منذ المدرسة الثانوية. | He's been in love since high school. | 😍
+jaloux | غيور | jealous | Mon petit frère est jaloux. | أخي الصغير غيور. | My little brother is jealous. | 😒
+déçu | خائب الأمل | disappointed | Je suis déçu par ce film. | خاب أملي بهذا الفيلم. | I'm disappointed by this film. | 😞
+fier | فخور | proud | Ton père est fier de toi. | أبوك فخور بك. | Your father is proud of you. | 🥇
+ému | متأثر | moved | Il était très ému à la fin. | كان متأثرًا جدًا في النهاية. | He was very moved at the end. | 🥹
+manquer | يفتقد | to miss | Tu vas me manquer. | سأشتاق إليك. | I'm going to miss you. | 💔
+s'inquiéter | يقلق | to worry | Elle a tort de s'inquiéter. | هي مخطئة في قلقها. | She's wrong to worry. | 😰
+* Ne {t'inquiète} pas, tout va bien. | لا تقلق، كل شيء بخير. | Don't worry, everything's fine.
+* Mes amis me {manquent} beaucoup. | أشتاق إلى أصدقائي كثيرًا. | I miss my friends a lot.
+* Elle est très {fière} de son fils. | هي فخورة جدًا بابنها. | She's very proud of her son.
+* J'ai {confiance} en toi. | أثق بك. | I trust you.
+* Nous étions {déçus} par l'hôtel. | خاب أملنا بالفندق. | We were disappointed by the hotel.
+* Il a crié de {joie}. | صرخ من الفرح. | He shouted for joy.
+
+@lesson S1 | Se réconcilier | المصالحة | Making up
+intro | خلاف صغير مع صديق: نقول ما أزعجنا، ونعتذر، ونتصالح. | A small argument with a friend: we say what upset us, apologise and make up.
+sum | Je suis désolé, je ne voulais pas te blesser. – Ce n'est pas grave, n'en parlons plus. | Je suis désolé, je ne voulais pas te blesser. – Ce n'est pas grave, n'en parlons plus.
+# Qu'est-ce qui ne va pas ? | ما الأمر؟ | What's wrong?
+rule | نقول المشكلة: Ça m'énerve. Ça me rend triste. J'en ai assez. | Saying what's wrong: Ça m'énerve. Ça me rend triste. J'en ai assez.
+rule | rendre + صفة = يجعله: La musique me rend heureux. | rendre + adjective = to make: La musique me rend heureux.
+- Ça m'énerve. | هذا يغضبني. | It annoys me.
+- J'en ai assez. | طفح الكيل. | I've had enough.
+- se disputer | يتشاجر | to argue
+- être en colère contre | غاضب من | to be angry with
+- Ça me fait de la peine. | هذا يحزنني. | It makes me sad.
+> Tu es en colère contre moi ? – Oui, tu n'as pas appelé ! | هل أنت غاضب مني؟ – نعم، لم تتصل! | Are you angry with me? – Yes, you didn't call!
+> Cette nouvelle m'a rendu très triste. | هذا الخبر أحزنني كثيرًا. | This news made me very sad.
+? Elle est en colère ___ son frère. | contre / avec / sur | en colère contre. | en colère contre.
+? Le soleil me ___ heureux. | rend / fait / met | rendre + صفة. | rendre + adjective.
+? Encore ce bruit ! ___ assez ! | J'en ai / J'y ai / Je l'ai | العبارة: J'en ai assez. | The phrase: J'en ai assez.
+? Ils se sont ___ hier, ils ne se parlent plus. | disputés / amusés / mariés | تشاجرا: se disputer. | They argued: se disputer.
+? Ça ___, ces publicités ! | m'énerve / me énerve / m'énervent | me ← m' قبل حرف علة. | me → m' before a vowel.
+? Ça me fait de ___ peine de te voir pleurer. | la / le / une | العبارة: faire de la peine. | The phrase: faire de la peine.
+# Je suis désolé. | أنا آسف | I'm sorry
+rule | نعتذر: Je suis désolé de + مصدر. Excuse-moi. Je ne voulais pas… | Apologising: Je suis désolé de + infinitive. Excuse-moi. Je ne voulais pas…
+rule | نسامح: Ce n'est pas grave. N'en parlons plus. Je te pardonne. | Forgiving: Ce n'est pas grave. N'en parlons plus. Je te pardonne.
+- C'est ma faute. | هذا خطئي. | It's my fault.
+- Ce n'est pas grave. | لا بأس. | It doesn't matter.
+- Je te pardonne. | أسامحك. | I forgive you.
+- faire la paix | يتصالح | to make peace
+> Excuse-moi, c'est ma faute, j'aurais dû appeler. | سامحني، هذا خطئي، كان عليّ أن أتصل. | I'm sorry, it's my fault, I should have called.
+> Allez, on fait la paix ? | هيا، هل نتصالح؟ | Come on, shall we make up?
+? Je suis désolé ___ en retard. | d'être / à être / en être | désolé de ← d'. | désolé de → d'.
+? C'est ma ___, pardon. | faute / peine / paix | خطئي: ma faute. | My fault: ma faute.
+? Ce n'est pas ___, ça arrive ! | grave / faux / juste | لا بأس: pas grave. | It doesn't matter: pas grave.
+? Je ___ te faire peur. | ne voulais pas / voulais ne pas / ne pas voulais | النفي حول الفعل. | The negative goes around the verb.
+? On ne se dispute plus : on a fait la ___. | paix / fête / queue | تصالحنا: faire la paix. | We made up: faire la paix.
+? Je te ___, mais ne recommence pas ! | pardonne / pardonnes / pardonner | je pardonne. | je pardonne.
+
+@words W2 | أحداث الحياة والعائلة | Life events and family
+un couple | زوجان | couple | C'est un couple très uni. | هذان زوجان مترابطان جدًا. | They're a very close couple. | 💑
+une naissance | ولادة | birth | On attend une naissance dans la famille. | ننتظر ولادة في العائلة. | We're expecting a birth in the family. | 👶
+un divorce | طلاق | divorce | Un divorce, c'est toujours difficile. | الطلاق صعب دائمًا. | A divorce is always difficult. | 📄
+la mort | الموت | death | La mort de son chien l'a rendu triste. | أحزنه موت كلبه. | The death of his dog made him sad. | 🕯️
+la vieillesse | الشيخوخة | old age | La vieillesse a aussi ses joies. | للشيخوخة أفراحها أيضًا. | Old age has its joys too. | 👵
+la jeunesse | الشباب | youth | Dans ma jeunesse, je dansais beaucoup. | في شبابي كنت أرقص كثيرًا. | In my youth I danced a lot. | 🕺
+un adulte | بالغ | adult | Il faut un adulte avec les enfants. | يجب أن يكون مع الأطفال شخص بالغ. | There must be an adult with the children. | 🧑
+la retraite | التقاعد | retirement | Mon père est à la retraite. | أبي متقاعد. | My father is retired. | 🌴
+vieillir | يكبر في السن | to grow old | Je voudrais vieillir avec toi. | أودّ أن أكبر في السن معك. | I'd like to grow old with you. | 👴
+se fiancer | يخطب | to get engaged | Ils viennent de se fiancer. | خُطبا قبل قليل. | They've just got engaged. | 💍
+soutenir | يدعم | to support | Je serai là pour te soutenir. | سأكون هنا لأدعمك. | I'll be there to support you. | 🤗
+se séparer | ينفصل | to separate | Ils ont décidé de se séparer. | قررا أن ينفصلا. | They decided to separate. | ↔️
+* J'ai {grandi} dans un village au bord de la mer. | كبرت في قرية على شاطئ البحر. | I grew up in a village by the sea.
+* Ses amis l'ont beaucoup {soutenu}. | دعمه أصدقاؤه كثيرًا. | His friends supported him a lot.
+* Nous avons {fêté} la {naissance} de Yara. | احتفلنا بولادة يارا. | We celebrated Yara's birth.
+* Il prendra sa {retraite} dans deux ans. | سيتقاعد بعد سنتين. | He'll retire in two years.
+* Ce {couple} est marié depuis cinquante ans. | هذان الزوجان متزوجان منذ خمسين سنة. | This couple has been married for fifty years.
+* Les {adultes} paient plein tarif. | البالغون يدفعون السعر الكامل. | Adults pay full price.
+
+@lesson G1 | Les verbes pronominaux au passé | الأفعال المنعكسة في الماضي | Reflexive verbs in the past
+intro | كل فعل مع se يأخذ être في الماضي: Je me suis levé. Ils se sont rencontrés. | Every verb with se takes être in the past: Je me suis levé. Ils se sont rencontrés.
+sum | Je me suis levé(e). Ils se sont mariés. النفي: Je ne me suis pas inquiété. | Je me suis levé(e). Ils se sont mariés. Negative: Je ne me suis pas inquiété.
+# Je me suis levé tôt. | نهضت مبكرًا | I got up early
+rule | me suis، t'es، s'est، nous sommes، vous êtes، se sont + اسم المفعول. | me suis, t'es, s'est, nous sommes, vous êtes, se sont + participle.
+rule | اسم المفعول يتبع الفاعل عادةً: Elle s'est réveillée. | The participle usually agrees with the subject: Elle s'est réveillée.
+rule | النفي يحيط بـ se + être: Il ne s'est pas levé. | The negative goes around se + être: Il ne s'est pas levé.
+- je me suis reposé | ارتحت | I rested
+- elle s'est inquiétée | قلقت | she got worried
+- nous nous sommes amusés | استمتعنا | we had fun
+- il ne s'est pas réveillé | لم يستيقظ | he didn't wake up
+> Lina s'est couchée à minuit et s'est levée à six heures. | نامت لينا عند منتصف الليل ونهضت في السادسة. | Lina went to bed at midnight and got up at six.
+> Nous ne nous sommes pas ennuyés une minute. | لم نشعر بالملل دقيقة واحدة. | We weren't bored for a minute.
+? Je me ___ trompé de porte. | suis / ai / es | المنعكس مع être. | Reflexives take être.
+? Elle s'est ___ tard. | réveillée / réveillé / réveiller | الفاعل elle: ـée. | The subject is elle: -ée.
+? Ils ___ amusés à la fête. | se sont / s'ont / se ont | ils se sont. | ils se sont.
+? Tu ___ bien reposé, Omar ? | t'es / t'as / te es | tu t'es. | tu t'es.
+? Il ___ pas inquiété. | ne s'est / se n'est / n'est se | النفي حول se + être. | The negative goes around se + être.
+? Rana et Nour, vous vous êtes ___ ? | perdues / perdue / perdus | جمع مؤنث: ـues. | Feminine plural: -ues.
+# Ils se sont rencontrés à Paris. | التقيا في باريس | They met in Paris
+rule | se = «بعضهم بعضًا» أيضًا: Ils se sont regardés. | se also means “each other”: Ils se sont regardés.
+rule | بلا مطابقة إذا كان الفعل مع à: parler à، écrire à: Ils se sont parlé. | No agreement if the verb takes à: parler à, écrire à: Ils se sont parlé.
+rule | بلا مطابقة إذا جاء مفعول بعد الفعل: Elle s'est lavé les mains. | No agreement if an object follows: Elle s'est lavé les mains.
+- Ils se sont mariés. | تزوجا. | They got married.
+- Ils se sont embrassés. | تعانقا. | They hugged.
+- Elles se sont écrit. | كتبتا لبعضهما. | They wrote to each other.
+- Elle s'est coupé le doigt. | جرحت إصبعها. | She cut her finger.
+> Mes parents se sont rencontrés dans un train. | التقى والداي في قطار. | My parents met on a train.
+> Elles se sont téléphoné tous les soirs. | اتصلتا ببعضهما كل مساء. | They phoned each other every evening.
+? Paul et Emma se sont ___ en juin. | mariés / marié / mariées | جمع مختلط: ـés. | A mixed plural: -és.
+? Elles se sont ___ pendant des heures. | parlé / parlées / parler | parler à: بلا مطابقة. | parler à: no agreement.
+? Elle s'est ___ les cheveux. | lavé / lavée / lavés | المفعول بعد الفعل: بلا مطابقة. | An object follows: no agreement.
+? Nous nous ___ rencontrés à l'université. | sommes / avons / sont | nous nous sommes. | nous nous sommes.
+? Les deux sœurs se sont ___. | embrassées / embrassés / embrassée | مؤنث جمع. | Feminine plural.
+? Ils se sont ___ des lettres. | écrit / écrits / écrites | المفعول بعد الفعل: بلا مطابقة. | An object follows: no agreement.
+
+@lesson G2 | Le mien, la tienne | خاصتي، خاصتك | Mine, yours
+intro | بدل أن نكرر «كتابي وكتابك» نقول «كتابي وكتابك = le mien et le tien». | Instead of repeating “my book and your book”, say le mien et le tien: mine and yours.
+sum | le mien، la mienne، les miens. le nôtre، le vôtre، le leur مع ^ على o في nôtre وvôtre. | le mien, la mienne, les miens. le nôtre, le vôtre, le leur, with a hat on nôtre and vôtre.
+# le mien, le tien, le sien | خاصتي، خاصتك، خاصته | Mine, yours, his or hers
+rule | يتبع الشيء لا صاحبه: ma valise ← la mienne، حتى لو كان المتكلم رجلًا. | It agrees with the thing, not the owner: ma valise → la mienne, even if a man says it.
+rule | le mien، la mienne، les miens، les miennes. وكذلك tien وsien. | le mien, la mienne, les miens, les miennes. The same with tien and sien.
+- le mien | خاصتي (مذكر) | mine (masculine thing)
+- la tienne | خاصتك (مؤنث) | yours (feminine thing)
+- les siens | خاصته أو خاصتها (جمع) | his, hers (plural)
+- À qui est ce sac ? | لمن هذه الحقيبة؟ | Whose bag is this?
+> Ce n'est pas ta veste, c'est la mienne ! | هذه ليست سترتك، إنها سترتي! | That's not your jacket, it's mine!
+> Mes clés sont ici. Où sont les tiennes ? | مفاتيحي هنا. أين مفاتيحك؟ | My keys are here. Where are yours?
+? Ce stylo est à moi, c'est ___. | le mien / mon / la mienne | stylo مذكر: le mien. | stylo is masculine: le mien.
+? Ma chambre est petite, ___ est grande. | la tienne / ta / le tien | chambre مؤنث: la tienne. | chambre is feminine: la tienne.
+? Paul a pris ses gants et j'ai pris ___. | les miens / mes / les miennes | gants مذكر جمع. | gants is masculine plural.
+? Mes photos sont floues, ___ sont belles, Lina ! | les tiennes / tes / les tiens | photos مؤنث جمع. | photos is feminine plural.
+? À ___ est ce parapluie ? | qui / que / quel | لمن: à qui. | Whose: à qui.
+? C'est la voiture de Rana ? – Oui, c'est ___. | la sienne / le sien / sa | voiture مؤنث: la sienne. | voiture is feminine: la sienne.
+# le nôtre, le vôtre, le leur | خاصتنا، خاصتكم، خاصتهم | Ours, yours, theirs
+rule | le nôtre، la nôtre، les nôtres. le vôtre، les vôtres. le leur، la leur، les leurs. | le nôtre, la nôtre, les nôtres. le vôtre, les vôtres. le leur, la leur, les leurs.
+rule | notre maison بلا علامة، وla nôtre مع ^. | notre maison has no hat, la nôtre has one.
+- la nôtre | خاصتنا | ours
+- les vôtres | خاصتكم (جمع) | yours (plural)
+- le leur | خاصتهم | theirs
+- À la vôtre ! | في صحتكم! | Cheers!
+> Votre jardin est plus grand que le nôtre. | حديقتكم أكبر من حديقتنا. | Your garden is bigger than ours.
+> Nos enfants jouent avec les leurs. | أولادنا يلعبون مع أولادهم. | Our children play with theirs.
+? Leur maison est vieille, ___ est neuve. | la nôtre / notre / le nôtre | مؤنث وبلا اسم بعده. | Feminine, with no noun after it.
+? Notre train part à midi, et ___ ? | le vôtre / votre / la vôtre | train مذكر. | train is masculine.
+? Nos voisins ont un chien. ___ est gros ! | Le leur / Leur / La leur | chien مذكر وبلا اسم بعده. | chien is masculine, no noun after it.
+? ___ professeur est sympa. | Notre / Nôtre / Le nôtre | قبل اسم: notre بلا ^. | Before a noun: notre, no hat.
+? Vos billets sont là, et ___ sont ici. | les nôtres / nos / le nôtre | جمع: les nôtres. | Plural: les nôtres.
+? Ma famille est grande. Et ___, monsieur ? | la vôtre / votre / le vôtre | famille مؤنث. | famille is feminine.
+
+@lesson R1 | La lettre de Marseille (13) : Le quai | رسالة مرسيليا (13): على الرصيف | The letter from Marseille (13)
+intro | الثاني عشر من أيار. الطائرة تهبط في مرسيليا، ومادلين تنتظر. | The twelfth of May. The plane lands in Marseille and Madeleine is waiting.
+sum | التقت المرأتان بعد خمسين سنة، واجتمع نصفا الصورة. | The two women meet after fifty years, and the two halves of the photo are together again.
+# Les retrouvailles | اللقاء | The reunion
+rule | اقرأ وابحث عن الأفعال المنعكسة في الماضي، ثم عن le mien وla mienne. | Read and find the reflexive verbs in the past, then le mien and la mienne.
+- s'approcher | يقترب | to come closer
+- se serrer dans les bras | يتعانق | to hug
+- une ride | تجعيدة | a wrinkle
+- se tenir la main | يمسك بيد الآخر | to hold hands
+> Teta s'est réveillée à quatre heures. Elle a mis sa plus belle robe. | استيقظت تيتا في الرابعة. ولبست أجمل فستان عندها. | Teta woke up at four. She put on her most beautiful dress.
+> À la sortie, une dame au foulard rouge s'est approchée lentement. | عند المخرج اقتربت ببطء سيدة بوشاح أحمر. | At the exit a lady in a red scarf slowly came closer.
+> Elles se sont regardées. Personne n'a parlé. | نظرتا إلى بعضهما. ولم يتكلم أحد. | They looked at each other. Nobody spoke.
+> Madeleine a sorti une moitié de photo. « Voici la mienne. » | أخرجت مادلين نصف صورة. «هذا نصفي». | Madeleine took out half a photo. “Here's mine.”
+> « Et voici la mienne », a répondu Teta. Leurs mains tremblaient. | أجابت تيتا: «وهذا نصفي». كانت يداهما ترتجفان. | “And here's mine,” Teta answered. Their hands were trembling.
+> Puis elles se sont serrées dans les bras, longtemps, sans un mot. | ثم تعانقتا طويلًا بلا كلمة. | Then they hugged for a long time, without a word.
+? Teta s'est réveillée à ___ heures. | quatre / six / dix | à quatre heures. | à quatre heures.
+? Madeleine portait ___. | un foulard rouge / une robe jaune / un chapeau | une dame au foulard rouge. | une dame au foulard rouge.
+? D'abord, elles se sont ___. | regardées / téléphoné / disputées | Elles se sont regardées. | Elles se sont regardées.
+? Madeleine a sorti une moitié de ___. | photo / gâteau / lettre | une moitié de photo. | une moitié de photo.
+? Leurs mains ___. | tremblaient / étaient froides / étaient vides | Leurs mains tremblaient. | Leurs mains tremblaient.
+? Elles se sont serrées dans les bras ___. | longtemps / une seconde / en criant | longtemps, sans un mot. | longtemps, sans un mot.
+# Dire l'émotion | نصف التأثر | Describing emotion
+rule | المشاعر مع de: pleurer de joie، trembler de froid، mourir de faim. | Feelings with de: pleurer de joie, trembler de froid, mourir de faim.
+rule | sans + مصدر أو اسم: sans parler، sans un mot. | sans + infinitive or noun: sans parler, sans un mot.
+- pleurer de joie | يبكي من الفرح | to cry with joy
+- sans un mot | بلا كلمة | without a word
+- sans parler | بلا كلام | without speaking
+- enfin réunis | مجتمعون أخيرًا | together at last
+> Elle est partie sans dire au revoir. | ذهبت من دون أن تودّع أحدًا. | She left without saying goodbye.
+> Je meurs de faim, on mange quand ? | أموت من الجوع، متى نأكل؟ | I'm starving, when do we eat?
+? Elle tremble ___ froid. | de / avec / par | السبب مع de. | The cause goes with de.
+? Il est sorti sans ___ la porte. | fermer / ferme / fermé | sans + مصدر. | sans + infinitive.
+? Ils pleuraient ___ joie. | de / à / pour | pleurer de joie. | pleurer de joie.
+? Teta s'est ___ de son amie. | approchée / approché / approcher | الفاعل مؤنث. | The subject is feminine.
+? Les deux amies se tiennent ___ main. | la / leur / une | العبارة: se tenir la main. | The phrase: se tenir la main.
+
+@lesson Q1 | Révision : unité 31 | مراجعة الوحدة 31 | Review: unit 31
+intro | مراجعة المشاعر والعلاقات، والأفعال المنعكسة، وle mien. | Review of feelings, relationships, reflexive verbs and le mien.
+sum | راجعنا الوحدة 31. التالي: الوحدة الأخيرة في A2: الربط والمراجعة والامتحان. | Unit 31 reviewed. Next: the last unit of A2, with linking words, review and the test.
+words
+# Des histoires de famille | قصص عائلية | Family stories
+rule | المنعكس مع être. بلا مطابقة مع parler à وécrire à. le mien يتبع الشيء. | Reflexives take être. No agreement with parler à, écrire à. le mien agrees with the thing.
+- Tu me manques. | أشتاق إليك. | I miss you.
+- On s'est revus. | التقينا ثانية. | We saw each other again.
+- C'est le leur. | هذا لهم. | It's theirs.
+- fier de toi | فخور بك | proud of you
+> Ils se sont fiancés au printemps et mariés en automne. | خُطبا في الربيع وتزوجا في الخريف. | They got engaged in spring and married in autumn.
+> Mes parents habitent loin, les siens habitent à côté. | أهلي يسكنون بعيدًا، وأهله يسكنون بجانبنا. | My parents live far away, his live next door.
+? Ma sœur s'est ___ pour son examen. | inquiétée / inquiété / inquiéter | الفاعل مؤنث: ـée. | Feminine subject: -ée.
+? Mon pays me ___ beaucoup. | manque / manques / manquent | الفاعل mon pays. | The subject is mon pays.
+? Ce n'est pas mon sac. ___ est noir. | Le mien / Mon / La mienne | sac مذكر وبلا اسم بعده. | sac is masculine, no noun after it.
+? Ils se ___ disputés pour rien. | sont / ont / son | المنعكس مع être. | Reflexives take être.
+? Elle est ___ de ses enfants. | fière / fier / fières | مؤنث مفرد: fière. | Feminine singular: fière.
+? Elles se sont ___ pendant vingt ans sans se voir. | écrit / écrites / écrire | écrire à: بلا مطابقة. | écrire à: no agreement.
+? Je suis ___ : tout le monde a oublié mon anniversaire. | déçu / fier / amoureux | نسوا عيد ميلادي: déçu. | They forgot my birthday: déçu.
+? J'ai ___ en toi, tu dis toujours la vérité. | confiance / colère / tristesse | أثق بك: avoir confiance. | I trust you: avoir confiance.

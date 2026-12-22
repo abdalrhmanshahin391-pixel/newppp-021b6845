@@ -1,0 +1,204 @@
+@unit 22 | الصحة والحركة | Health and movement
+
+@words W1 | الإصابات والعلاج | Injuries and treatment
+une blessure | جرح، إصابة | injury | C'est une blessure légère. | هذه إصابة خفيفة. | It's a minor injury. | 🩹
+un accident | حادث | accident | Il a eu un accident de vélo. | تعرّض لحادث دراجة. | He had a bike accident. | 💥
+les urgences | الطوارئ | emergency department | On est allés aux urgences. | ذهبنا إلى الطوارئ. | We went to A&E. | 🚑
+le sang | الدم | blood | Elle a peur du sang. | هي تخاف من الدم. | She's afraid of blood. | 🩸
+un os | عظم | bone | Il s'est cassé un os. | كُسر عنده عظم. | He broke a bone. | 🦴
+le genou | الركبة | knee | Mon genou est gonflé. | ركبتي منتفخة. | My knee is swollen. | 🦵
+la cheville | الكاحل | ankle | Je me suis tordu la cheville. | التوى كاحلي. | I twisted my ankle. | 🦶
+un pansement | لصقة جروح، ضماد | plaster, dressing | Mets un pansement sur ton doigt. | ضع لصقة على إصبعك. | Put a plaster on your finger. | 🩹
+une piqûre | حقنة | injection | L'infirmier fait une piqûre. | الممرض يعطي حقنة. | The nurse gives an injection. | 💉
+une radio | صورة أشعة | X-ray | Il faut faire une radio. | يجب عمل صورة أشعة. | You need an X-ray. | 🩻
+guérir | يشفى | to recover | Tu vas guérir vite. | ستشفى بسرعة. | You're going to recover quickly. | 🌤️
+se blesser | يُصاب، ينجرح | to hurt oneself | Il va se blesser avec ce couteau ! | سينجرح بهذه السكين! | He's going to hurt himself with that knife! | ⚠️
+* Elle s'est {blessée} en jouant au tennis. | أُصيبت وهي تلعب التنس. | She hurt herself playing tennis.
+* Le médecin a regardé la {radio}. | نظر الطبيب إلى صورة الأشعة. | The doctor looked at the X-ray.
+* Mon {genou} me fait mal quand je cours. | ركبتي تؤلمني عندما أركض. | My knee hurts when I run.
+* Il est tombé et il s'est {cassé} le bras. | وقع فانكسرت ذراعه. | He fell and broke his arm.
+* Ce n'est pas grave, juste un {pansement} ! | ليس الأمر خطيرًا، فقط لصقة! | It's nothing serious, just a plaster!
+* Il est resté deux heures aux {urgences}. | بقي ساعتين في الطوارئ. | He spent two hours in A&E.
+
+@lesson S1 | Que s'est-il passé ? | ماذا حصل؟ | What happened?
+intro | نشرح حادثًا بسيطًا، ونطلب المساعدة، ونتصل بالطوارئ. | We explain a small accident, ask for help and call the emergency services.
+sum | Je suis tombé et j'ai mal au genou. – Ne bougez pas, j'appelle une ambulance. | Je suis tombé et j'ai mal au genou. – Ne bougez pas, j'appelle une ambulance.
+# Au secours ! | النجدة! | Help!
+rule | للنجدة: Au secours ! أو À l'aide ! رقم الطوارئ في أوروبا: 112. | To call for help: Au secours ! or À l'aide ! The emergency number in Europe is 112.
+rule | نشرح: Il y a eu un accident. Il ne peut pas marcher. | We explain: Il y a eu un accident. Il ne peut pas marcher.
+- Au secours ! | النجدة! | Help!
+- Appelez une ambulance ! | اتصلوا بالإسعاف! | Call an ambulance!
+- Il saigne. | هو ينزف. | He's bleeding.
+- Ne bougez pas. | لا تتحرك. | Don't move.
+- Ça fait mal ? | هل يؤلم؟ | Does it hurt?
+> Allô, le 112 ? Mon père est tombé dans l'escalier. | ألو، 112؟ وقع أبي على الدرج. | Hello, 112? My father has fallen down the stairs.
+> Restez calme, l'ambulance arrive dans cinq minutes. | ابقَ هادئًا، تصل سيارة الإسعاف بعد خمس دقائق. | Stay calm, the ambulance will be there in five minutes.
+? ___ secours ! Il y a eu un accident ! | Au / À / En | العبارة: Au secours. | The phrase: Au secours.
+? Il y a ___ un accident devant l'école. | eu / été / fait | il y a eu. | il y a eu.
+? Ne ___ pas, monsieur, je vais vous aider. | bougez / bouge / bouger | الأمر مع vous. | Imperative with vous.
+? Vite, appelez une ___ ! | ambulance / blessure / radio | للمصاب: ambulance. | For someone injured: ambulance.
+? Il s'est coupé le doigt et il ___. | saigne / tousse / bouge | الجرح ينزف: saigner. | A cut bleeds: saigner.
+? Ça vous ___ mal ici ? | fait / est / met | faire mal. | faire mal.
+# Je suis tombé dans l'escalier. | وقعت على الدرج | I fell down the stairs
+rule | نحكي الحادث بالماضي: Je me suis cassé le bras. Je me suis coupé. | We tell the accident in the past: Je me suis cassé le bras. Je me suis coupé.
+rule | أعضاء الجسم مع أداة التعريف لا مع الملكية: le bras، la jambe. | Parts of the body take the article, not “my”: le bras, la jambe.
+- Je me suis coupé. | جرحت نفسي. | I cut myself.
+- Je me suis brûlé. | احترقت. | I burned myself.
+- Je me suis cassé la jambe. | انكسرت ساقي. | I broke my leg.
+- J'ai glissé. | انزلقت. | I slipped.
+> J'ai glissé sur le sol mouillé et je suis tombée. | انزلقت على الأرض المبللة ووقعت. | I slipped on the wet floor and fell.
+> Sami s'est brûlé la main avec de l'eau chaude. | أحرق سامي يده بالماء الساخن. | Sami burned his hand with hot water.
+? Je me ___ coupé le doigt. | suis / ai / es | المنعكس مع être. | Reflexives take être.
+? Il s'est cassé ___. | la jambe / le jambe / de jambe | jambe مؤنث، مع أداة التعريف. | jambe is feminine, with the article.
+? Elle a ___ sur le sol mouillé. | glissé / brûlé / coupé | أرض مبللة: glisser. | A wet floor: glisser.
+? Tu t'es ___ avec le four ? | brûlé / glissé / cassé | الفرن: se brûler. | The oven: se brûler.
+? Hier, ils ___ tombés du bus. | sont / ont / vont | tomber مع être. | tomber takes être.
+? Il ne peut plus ___, il a trop mal au pied. | marcher / marche / marché | بعد pouvoir مصدر. | After pouvoir, an infinitive.
+
+@words W2 | الرياضة والحياة الصحية | Exercise and healthy living
+la course à pied | الجري | running | La course à pied me détend. | الجري يريحني. | Running relaxes me. | 🏃
+la marche | المشي | walking | La marche est bonne pour le cœur. | المشي مفيد للقلب. | Walking is good for the heart. | 🚶
+la piscine | المسبح | swimming pool | La piscine ouvre à midi. | يفتح المسبح عند الظهر. | The pool opens at noon. | 🏊
+un entraînement | تدريب | training session | J'ai un entraînement ce soir. | عندي تدريب هذا المساء. | I have training tonight. | 🏋️
+une habitude | عادة | habit | C'est une mauvaise habitude. | هذه عادة سيئة. | It's a bad habit. | 🔁
+le stress | التوتر | stress | Le stress empêche de dormir. | التوتر يمنع النوم. | Stress stops you sleeping. | 😰
+le sommeil | النوم | sleep | Le sommeil est important. | النوم مهم. | Sleep is important. | 😴
+bouger | يتحرك | to move | Il faut bouger tous les jours. | يجب أن نتحرك كل يوم. | You should move every day. | 🤸
+éviter | يتجنب | to avoid | Il faut éviter le sucre. | يجب تجنب السكر. | You should avoid sugar. | 🚫
+se détendre | يسترخي | to relax | Elle prend un bain pour se détendre. | تأخذ حمامًا لتسترخي. | She has a bath to relax. | 🛀
+équilibré | متوازن | balanced | Le petit-déjeuner doit être équilibré. | يجب أن يكون الفطور متوازنًا. | Breakfast should be balanced. | ⚖️
+sain | صحي | healthy | C'est un plat simple et sain. | هذا طبق بسيط وصحي. | It's a simple, healthy dish. | 🥗
+* Tu devrais dormir plus, tu as l'air {fatigué}. | عليك أن تنام أكثر، تبدو متعبًا. | You should sleep more, you look tired.
+* Je vais à la {piscine} deux fois par semaine. | أذهب إلى المسبح مرتين في الأسبوع. | I go to the pool twice a week.
+* La {marche} est le sport le plus simple. | المشي أبسط رياضة. | Walking is the simplest sport.
+* Il essaie d'{éviter} les boissons sucrées. | يحاول أن يتجنب المشروبات المحلاة. | He tries to avoid sugary drinks.
+* Elle a pris l'{habitude} de se lever tôt. | تعوّدت أن تنهض مبكرًا. | She got into the habit of getting up early.
+* Un repas {équilibré}, c'est important. | الوجبة المتوازنة مهمة. | A balanced meal is important.
+
+@lesson G1 | Le conditionnel pour conseiller | الشرط للنصيحة المهذبة | The conditional for advice
+intro | بدل «يجب» القوية نقول «من الأفضل أن»: Tu devrais dormir. Je voudrais… Ce serait bien. | Instead of a strong “must”, we say “you should”: Tu devrais dormir. Je voudrais… Ce serait bien.
+sum | جذر المستقبل + نهايات imparfait: tu devrais، je voudrais، vous pourriez، ce serait. | Future stem + imparfait endings: tu devrais, je voudrais, vous pourriez, ce serait.
+# Tu devrais te reposer. | عليك أن ترتاح | You should rest
+rule | الجذر من المستقبل والنهايات من imparfait: devr- + -ais ← je devrais. | The stem of the future and the endings of the imparfait: devr- + -ais → je devrais.
+rule | للنصيحة: tu devrais، vous devriez + مصدر. وللنفي: tu ne devrais pas. | For advice: tu devrais, vous devriez + infinitive. Negative: tu ne devrais pas.
+rule | أخف من ذلك: tu pourrais (يمكنك أن…). | Softer still: tu pourrais (you could…).
+- tu devrais | عليك أن (نصيحة) | you should
+- vous devriez | عليكم أن (نصيحة) | you should (plural or polite)
+- tu pourrais | يمكنك أن (اقتراح) | you could
+- tu ne devrais pas | لا يحسن بك أن | you shouldn't
+> Tu devrais voir un médecin, ça dure depuis trop longtemps. | عليك أن ترى طبيبًا، الأمر مستمر منذ وقت طويل. | You should see a doctor, it's been going on too long.
+> Vous pourriez marcher un peu après le dîner. | يمكنكم أن تمشوا قليلًا بعد العشاء. | You could walk a little after dinner.
+? Tu ___ dormir plus. | devrais / devrait / devraient | tu: -ais. | tu: -ais.
+? Vous ___ arrêter de fumer. | devriez / devrais / devrions | vous: -iez. | vous: -iez.
+? Il ne ___ pas courir avec ce genou. | devrait / devrais / devoir | il: -ait. | il: -ait.
+? Nous ___ faire une pause, non ? | pourrions / pourriez / pourraient | nous: -ions. | nous: -ions.
+? Tu devrais ___ une radio. | faire / fais / fait | بعد devoir مصدر. | After devoir, an infinitive.
+? Tes parents ___ venir avec nous. | pourraient / pourrait / pourrais | ils: -aient. | ils: -aient.
+# À ta place, je… | لو كنت مكانك... | If I were you, I…
+rule | À ta place + conditionnel: À ta place، j'irais aux urgences. | À ta place + conditional: À ta place, j'irais aux urgences.
+rule | Ce serait bien de + مصدر = من الجيد أن. | Ce serait bien de + infinitive = it would be good to.
+rule | الجذور الشاذة نفسها: ser-، aur-، ir-، fer-، prendr-. | The same irregular stems: ser-, aur-, ir-, fer-, prendr-.
+- À ta place | لو كنت مكانك | if I were you
+- je prendrais | كنت آخذ | I would take
+- j'irais | كنت أذهب | I would go
+- ce serait bien | سيكون جيدًا | it would be good
+> À ta place, je resterais au lit aujourd'hui. | لو كنت مكانك لبقيت في السرير اليوم. | If I were you, I'd stay in bed today.
+> Ce serait mieux de téléphoner avant. | من الأفضل الاتصال قبل ذلك. | It would be better to phone first.
+? À ta place, je ___ un médecin. | verrais / verrait / verriez | voir ← verr- + ais. | voir → verr- + ais.
+? À votre place, nous ___ le train. | prendrions / prendriez / prendraient | nous: -ions. | nous: -ions.
+? Ce ___ bien de faire du sport ensemble. | serait / seraient / serais | ce: -ait. | ce: -ait.
+? À ta ___, je dirais la vérité. | place / plage / tête | العبارة: À ta place. | The phrase: À ta place.
+? À ta place, je ___ plus d'eau. | boirais / boirait / boiriez | je: -ais. | je: -ais.
+? Ce serait mieux ___ partir maintenant. | de / à / pour | ce serait mieux de. | ce serait mieux de.
+
+@lesson G2 | Venir de, être en train de, aller | قبل قليل، الآن، بعد قليل | Just now, right now, soon
+intro | ثلاث عبارات تحدد الوقت بدقة: حصل للتو، يحصل الآن، سيحصل بعد قليل. | Three phrases that place an action exactly: it has just happened, it is happening, it is about to happen.
+sum | Je viens de manger. Je suis en train de manger. Je vais manger. | Je viens de manger. Je suis en train de manger. Je vais manger.
+# Je viens de… | فعلتُ للتو | I have just…
+rule | venir de + مصدر = حصل قبل لحظات: Je viens de rentrer. | venir de + infinitive = it happened a moment ago: Je viens de rentrer.
+rule | قبل حرف علة: d': Il vient d'arriver. | Before a vowel: d': Il vient d'arriver.
+rule | لا نخلط: Je viens de Paris (مكان)، Je viens de manger (فعل). | Don't mix them up: Je viens de Paris (a place), Je viens de manger (an action).
+- Je viens de manger. | أكلت للتو. | I've just eaten.
+- Il vient d'arriver. | وصل للتو. | He's just arrived.
+- Nous venons de finir. | انتهينا للتو. | We've just finished.
+- Ils viennent de partir. | غادروا للتو. | They've just left.
+> Le médecin vient de sortir, il revient dans dix minutes. | خرج الطبيب للتو، سيعود بعد عشر دقائق. | The doctor has just gone out, he'll be back in ten minutes.
+> Je viens de courir cinq kilomètres ! | ركضت للتو خمسة كيلومترات! | I've just run five kilometres!
+? Je viens ___ parler au docteur. | de / à / pour | venir de + مصدر. | venir de + infinitive.
+? Elle ___ de se réveiller. | vient / va / est | قبل لحظات: elle vient de. | A moment ago: elle vient de.
+? Le train vient ___. | d'arriver / de arriver / arriver | قبل حرف علة: d'. | Before a vowel: d'.
+? Vous ___ de manger ? Alors, pas de natation ! | venez / allez / venir | vous venez de. | vous venez de.
+? Ils ___ de se marier, il y a une semaine. | viennent / vont / vient | ils viennent de. | ils viennent de.
+? Je n'ai plus faim, je viens de ___. | déjeuner / déjeune / déjeuné | بعد venir de مصدر. | After venir de, an infinitive.
+# Maintenant, tout à l'heure | الآن وقبله وبعده | Before, now and after
+rule | être en train de + مصدر = الآن. aller + مصدر = بعد قليل. | être en train de + infinitive = right now. aller + infinitive = soon.
+rule | tout à l'heure = بعد قليل أو قبل قليل، والفعل يوضح. | tout à l'heure = in a while or a while ago; the verb tells you which.
+- Je suis en train de lire. | أنا أقرأ الآن. | I'm reading right now.
+- Je vais lire. | سأقرأ. | I'm going to read.
+- être sur le point de | على وشك أن | to be about to
+- tout de suite | حالًا | right away
+> Attends, je suis en train de téléphoner. | انتظر، أنا أتكلم على الهاتف الآن. | Wait, I'm on the phone.
+> À tout à l'heure ! On va commencer sans toi. | إلى اللقاء بعد قليل! سنبدأ بدونك. | See you in a while! We're going to start without you.
+? Chut ! Le bébé est en ___ de dormir. | train / tour / cours | en train de = الآن. | en train de = right now.
+? Le cours a commencé il y a une minute : il ___ de commencer. | vient / va / est | قبل لحظات: vient de. | A moment ago: vient de.
+? Regarde le ciel, il ___ pleuvoir. | va / vient / est | بعد قليل: va. | Soon: va.
+? Je suis sur le ___ de partir. | point / pont / moment | على وشك: sur le point de. | About to: sur le point de.
+? Tu peux m'aider ? – Oui, tout de ___ ! | suite / train / même | حالًا: tout de suite. | Right away: tout de suite.
+? Nous sommes en train ___ dîner, rappelle plus tard. | de / à / pour | en train de. | en train de.
+
+@lesson R1 | La lettre de Marseille (4) : Une mauvaise nouvelle | رسالة مرسيليا (4): خبر سيئ | The letter from Marseille (4)
+intro | الجدة وقعت في المطبخ. وفي المستشفى تقول لينا شيئًا يغيّر الخطة. | Grandma has fallen in the kitchen. At the hospital she says something that changes the plan.
+sum | الجدة بخير، لكنها تتمنى أن ترى مادلين مرة أخرى. لينا ستسأل في مكتبة الميناء. | Grandma is fine, but she wishes to see Madeleine once more. Lina will ask at the harbour bookshop.
+# Une mauvaise nouvelle | خبر سيئ | Bad news
+rule | اقرأ وابحث عن venir de وdevoir: من نصح من؟ وبماذا؟ | Read and find venir de and devoir: who gives advice to whom, and what is it?
+- la hanche | الورك | the hip
+- chuchoter | يهمس | to whisper
+- le courage | الشجاعة | courage
+- une fois encore | مرة أخرى | once more
+> Mon téléphone sonne. C'est ma mère : « Teta vient de tomber dans la cuisine ! » | يرن هاتفي. إنها أمي: «تيتا وقعت للتو في المطبخ!» | My phone rings. It's my mother: “Teta has just fallen in the kitchen!”
+> À l'hôpital, le médecin est en train de regarder la radio. | في المستشفى الطبيب ينظر الآن إلى صورة الأشعة. | At the hospital the doctor is looking at the X-ray.
+> « Rien de cassé, dit-il, mais elle devrait se reposer un mois. » | يقول: «لا كسور، لكن عليها أن ترتاح شهرًا». | “Nothing broken,” he says, “but she should rest for a month.”
+> Teta me prend la main et chuchote : « Lina, je voudrais la revoir, une fois encore. » | تيتا تمسك يدي وتهمس: «لينا، أودّ أن أراها مرة أخرى». | Teta takes my hand and whispers, “Lina, I'd like to see her once more.”
+> « À ta place, dit ma mère, j'appellerais cette librairie. » | تقول أمي: «لو كنت مكانك لاتصلت بتلك المكتبة». | “If I were you,” says my mother, “I'd call that bookshop.”
+> Elle a raison. Je vais le faire demain matin. | معها حق. سأفعل ذلك صباح الغد. | She's right. I'm going to do it tomorrow morning.
+? La grand-mère est tombée dans ___. | la cuisine / l'escalier / la rue | tomber dans la cuisine. | tomber dans la cuisine.
+? À la radio, il n'y a rien de ___. | cassé / normal / nouveau | « Rien de cassé ». | « Rien de cassé ».
+? Elle devrait se reposer ___. | un mois / une semaine / un an | se reposer un mois. | se reposer un mois.
+? Salma voudrait ___. | revoir Madeleine / rentrer en France / voir la mer | je voudrais la revoir. | je voudrais la revoir.
+? La mère de Lina conseille d'appeler ___. | la librairie / le médecin / la mairie | j'appellerais cette librairie. | j'appellerais cette librairie.
+? Lina va le faire ___. | demain matin / tout de suite / ce soir | Je vais le faire demain matin. | Je vais le faire demain matin.
+# Souhaiter et conseiller | نتمنى وننصح | Wishing and advising
+rule | أمنية: je voudrais، j'aimerais. نصيحة: tu devrais، à ta place. | A wish: je voudrais, j'aimerais. Advice: tu devrais, à ta place.
+rule | re- = مرة أخرى: revoir، refaire، relire. | re- = again: revoir, refaire, relire.
+- revoir | يرى مرة أخرى | to see again
+- refaire | يعيد عمل شيء | to do again
+- avoir raison | على حق | to be right
+- avoir tort | مخطئ | to be wrong
+> J'aimerais relire cette lettre. | أودّ أن أقرأ هذه الرسالة مرة أخرى. | I'd like to read this letter again.
+> Tu as raison, je devrais lui parler. | معك حق، عليّ أن أكلمه. | You're right, I should talk to him.
+? J'ai adoré ce film, je voudrais le ___. | revoir / rentrer / recevoir | يرى مرة أخرى: revoir. | To see again: revoir.
+? Tu dis que 2 + 2 = 5 ? Tu as ___ ! | tort / raison / peur | خطأ: avoir tort. | Wrong: avoir tort.
+? J'___ visiter Marseille un jour. | aimerais / aimerait / aimait | أمنية: j'aimerais. | A wish: j'aimerais.
+? À ta place, je ___ mes devoirs maintenant. | ferais / ferait / faisait | je: -ais. | je: -ais.
+? Mon exercice est faux, je dois le ___. | refaire / défaire / satisfaire | مرة أخرى: refaire. | Again: refaire.
+
+@lesson Q1 | Révision : unité 22 | مراجعة الوحدة 22 | Review: unit 22
+intro | مراجعة الإصابات والحياة الصحية والنصائح والأزمنة القريبة. | Review of injuries, healthy living, advice and the near past and future.
+sum | راجعنا الوحدة 22. التالي: العمل والمكتب، والضمائر qui وque وoù. | Unit 22 reviewed. Next: work and the office, and qui, que and où.
+words
+# Conseiller un ami | ننصح صديقًا | Advising a friend
+rule | tu devrais + مصدر. à ta place + conditionnel. venir de + مصدر للماضي القريب. | tu devrais + infinitive. à ta place + conditional. venir de + infinitive for the recent past.
+- Tu devrais essayer. | عليك أن تجرب. | You should try.
+- Je viens d'essayer. | جربت للتو. | I've just tried.
+- Ce serait dommage. | ستكون خسارة. | It would be a pity.
+- Fais attention ! | انتبه! | Be careful!
+> Vous devriez prendre l'escalier : c'est bon pour le cœur ! | عليكم أن تصعدوا الدرج: هذا مفيد للقلب! | You should take the stairs: it's good for your heart!
+> Elle vient de commencer un nouvel entraînement. | بدأت للتو تدريبًا جديدًا. | She has just started a new training programme.
+? Tu ___ éviter le café le soir. | devrais / devrait / devoir | tu: -ais. | tu: -ais.
+? Il vient ___ rentrer de l'entraînement. | de / à / pour | venir de + مصدر. | venir de + infinitive.
+? À ta place, je n'___ pas à la piscine avec cette blessure. | irais / irait / iriez | je: -ais. | je: -ais.
+? Elle s'est ___ la cheville. | tordu / tordue / tordus | المفعول la cheville بعد الفعل: بلا مطابقة. | The object la cheville follows: no agreement.
+? Vous ___ bouger un peu plus, dit le médecin. | devriez / devriiez / devrions | vous: -iez. | vous: -iez.
+? Le ___ est mauvais pour le sommeil. | stress / genou / pansement | التوتر يضر النوم. | Stress is bad for sleep.
+? Elle est en train de ___ un pansement. | mettre / met / mis | بعد de مصدر. | After de, an infinitive.
+? Il s'est blessé : on l'emmène aux ___. | urgences / habitudes / cheville | للمصاب: les urgences. | For an injury: les urgences.

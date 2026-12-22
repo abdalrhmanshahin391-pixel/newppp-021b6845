@@ -1,0 +1,203 @@
+@unit 28 | الإعلام والطلبات المهذبة | Media and polite requests
+
+@words W1 | الأخبار والإنترنت | News and the Internet
+une information | معلومة، خبر | piece of information | C'est une information importante. | هذه معلومة مهمة. | It's an important piece of information. | ℹ️
+une chaîne | قناة | channel | Je regarde une chaîne arabe. | أشاهد قناة عربية. | I watch an Arabic channel. | 📺
+une publicité | إعلان تجاري | advert | Encore une publicité ! | إعلان آخر! | Another advert! | 📢
+un article | مقال | article | J'ai lu un article sur Pétra. | قرأت مقالًا عن البتراء. | I read an article about Petra. | 📄
+un titre | عنوان مقال | title, headline | Ce journal a un titre amusant. | عنوان هذه الجريدة مسلٍّ. | This newspaper has a funny headline. | 🔠
+un réseau social | شبكة تواصل | social network | C'est un réseau social populaire. | هذه شبكة تواصل مشهورة. | It's a popular social network. | 📱
+un lien | رابط | link | Je t'ai envoyé un lien. | أرسلت لك رابطًا. | I sent you a link. | 🔗
+un mot de passe | كلمة سر | password | Choisis un mot de passe difficile. | اختر كلمة سر صعبة. | Choose a difficult password. | 🔒
+un abonnement | اشتراك | subscription | Il a pris un abonnement d'un an. | أخذ اشتراكًا لسنة. | He took out a one-year subscription. | 🗞️
+télécharger | يحمّل، ينزّل | to download | Tu peux télécharger l'application. | يمكنك تنزيل التطبيق. | You can download the app. | ⬇️
+allumer | يشغّل | to turn on | Tu veux bien allumer la radio ? | هل تشغّل الراديو من فضلك؟ | Would you turn on the radio? | 🔛
+éteindre | يطفئ | to turn off | N'oublie pas d'éteindre ton ordinateur. | لا تنسَ أن تطفئ حاسوبك. | Don't forget to turn off your computer. | 📴
+* La même {publicité} passe toutes les dix minutes. | الإعلان نفسه يُعرض كل عشر دقائق. | The same advert is on every ten minutes.
+* J'ai oublié mon {mot} de passe. | نسيت كلمة السر. | I've forgotten my password.
+* {Éteignez} vos téléphones, s'il vous plaît. | أطفئوا هواتفكم من فضلكم. | Turn off your phones, please.
+* Il a {téléchargé} dix chansons. | نزّل عشر أغانٍ. | He downloaded ten songs.
+* N'ouvre pas ce {lien}, c'est dangereux ! | لا تفتح هذا الرابط، إنه خطر! | Don't open that link, it's dangerous!
+* Le {titre} de l'article est en première page. | عنوان المقال في الصفحة الأولى. | The headline of the article is on the front page.
+
+@lesson S1 | Demander poliment | الطلب المهذب | Asking politely
+intro | نطلب خدمة بلطف، ونقبل أو نرفض بلا إحراج. | We ask for a favour kindly, and accept or refuse without embarrassment.
+sum | Est-ce que tu pourrais m'aider ? – Bien sûr ! / Désolé, je ne peux pas maintenant. | Est-ce que tu pourrais m'aider ? – Bien sûr ! / Désolé, je ne peux pas maintenant.
+# Tu pourrais m'aider ? | هل يمكنك أن تساعدني؟ | Could you help me?
+rule | الأخف لطفًا: Tu peux… ? والألطف: Tu pourrais… ? Vous pourriez… ? | Neutral: Tu peux… ? More polite: Tu pourrais… ? Vous pourriez… ?
+rule | Ça te dérange si… ? = هل يزعجك إن…؟ | Ça te dérange si… ? = do you mind if…?
+- Tu pourrais… ? | هل يمكنك أن…؟ | Could you…?
+- Ça vous dérange si… ? | هل يزعجكم إن…؟ | Do you mind if…?
+- Pas du tout. | أبدًا. | Not at all.
+- un service | خدمة، معروف | a favour
+- C'est gentil. | هذا لطف منك. | That's kind.
+> Vous pourriez baisser le son, s'il vous plaît ? | هل يمكنكم خفض الصوت من فضلكم؟ | Could you turn the sound down, please?
+> Ça te dérange si j'ouvre la fenêtre ? – Pas du tout ! | هل يزعجك إن فتحت النافذة؟ – أبدًا! | Do you mind if I open the window? – Not at all!
+? Vous ___ parler plus fort, s'il vous plaît ? | pourriez / pourrais / pourrait | vous: -iez. | vous: -iez.
+? Tu peux me rendre un ___ ? | service / lien / titre | معروف: rendre un service. | A favour: rendre un service.
+? Ça vous ___ si je m'assieds ici ? | dérange / déranges / déranger | ça: مفرد غائب. | ça: third person singular.
+? – Ça te dérange ? – Pas du ___ ! | tout / rien / plus | أبدًا: pas du tout. | Not at all: pas du tout.
+? Tu ___ me prêter ta tablette ? | pourrais / pourrait / pourriez | tu: -ais. | tu: -ais.
+? Merci, c'est très ___ de votre part. | gentil / gentille / gentiment | c'est + صفة مذكرة. | c'est + masculine adjective.
+# Accepter ou refuser | نقبل أو نرفض | Accepting or refusing
+rule | نقبل: Bien sûr ! Avec plaisir ! نرفض: Désolé، ce n'est pas possible. | Accept: Bien sûr ! Avec plaisir ! Refuse: Désolé, ce n'est pas possible.
+rule | نعطي سببًا: J'aimerais bien، mais je dois travailler. | Give a reason: J'aimerais bien, mais je dois travailler.
+- Bien sûr ! | طبعًا! | Of course!
+- J'aimerais bien, mais… | أودّ ذلك، لكن... | I'd love to, but…
+- Ce n'est pas possible. | هذا غير ممكن. | It's not possible.
+- une autre fois | في مرة أخرى | another time
+> J'aimerais bien venir, mais je garde mon petit frère. | أودّ أن آتي، لكنني أعتني بأخي الصغير. | I'd love to come, but I'm looking after my little brother.
+> Pas de problème, on se verra une autre fois ! | لا مشكلة، نلتقي في مرة أخرى! | No problem, we'll meet another time!
+? Tu m'aides ? – ___ plaisir ! | Avec / Sans / Pour | بكل سرور: Avec plaisir. | With pleasure: Avec plaisir.
+? J'aimerais ___, mais je suis malade. | venir / viens / venu | بعد j'aimerais مصدر. | After j'aimerais, an infinitive.
+? Désolé, ce n'est pas ___ aujourd'hui. | possible / possibles / possiblement | هذا غير ممكن. | It's not possible.
+? Pas aujourd'hui, mais une autre ___ ! | fois / jour / temps | في مرة أخرى: une autre fois. | Another time: une autre fois.
+? Je peux entrer ? – Bien ___ ! | sûr / sûre / sur | طبعًا: bien sûr. | Of course: bien sûr.
+? Je ne peux pas, je ___ finir ce travail. | dois / doit / devoir | je dois. | je dois.
+
+@words W2 | الكلام والتواصل | Talking and communicating
+une réponse | جواب | answer | J'attends une réponse. | أنتظر جوابًا. | I'm waiting for an answer. | 💬
+un avis | رأي | opinion | Donne-moi un avis honnête. | أعطني رأيًا صادقًا. | Give me an honest opinion. | 💭
+un conseil | نصيحة | piece of advice | Je peux te donner un conseil ? | هل يمكنني أن أعطيك نصيحة؟ | Can I give you some advice? | 💡
+une erreur | خطأ | mistake | Tout le monde fait une erreur un jour. | كل إنسان يخطئ يومًا ما. | Everyone makes a mistake some day. | ✖️
+la vérité | الحقيقة | truth | Dis-moi la vérité. | قل لي الحقيقة. | Tell me the truth. | ⚖️
+une excuse | عذر | excuse | Il a toujours une excuse ! | عنده عذر دائمًا! | He always has an excuse! | 🙇
+discuter | يتناقش، يتبادل الحديث | to chat, to discuss | On peut discuter cinq minutes ? | هل يمكننا أن نتحدث خمس دقائق؟ | Can we talk for five minutes? | 🗨️
+promettre | يعد | to promise | Je ne peux rien promettre. | لا أستطيع أن أعد بشيء. | I can't promise anything. | 🤞
+refuser | يرفض | to refuse | Il va refuser ton idée. | سيرفض فكرتك. | He's going to refuse your idea. | 🙅
+accepter | يقبل | to accept | Je suis heureux d'accepter ce travail. | يسعدني أن أقبل هذا العمل. | I'm happy to accept this job. | 🙆
+proposer | يقترح | to suggest | Je voudrais proposer autre chose. | أودّ أن أقترح شيئًا آخر. | I'd like to suggest something else. | 💁
+expliquer | يشرح | to explain | Vous pouvez expliquer cette règle ? | هل يمكنكم شرح هذه القاعدة؟ | Can you explain this rule? | 👩‍🏫
+* Il a {promis} de téléphoner ce soir. | وعد أن يتصل هذا المساء. | He promised to phone this evening.
+* Ma grand-mère nous {raconte} des histoires. | جدتي تحكي لنا قصصًا. | My grandmother tells us stories.
+* À mon {avis}, c'est trop cher. | برأيي هذا غالٍ جدًا. | In my opinion it's too expensive.
+* Le professeur a {expliqué} la leçon deux fois. | شرح الأستاذ الدرس مرتين. | The teacher explained the lesson twice.
+* Elle a {accepté} notre invitation. | قبلت دعوتنا. | She accepted our invitation.
+* Merci pour ce bon {conseil}. | شكرًا على هذه النصيحة الجيدة. | Thanks for this good advice.
+
+@lesson G1 | Verbe + à, de ou rien | فعل + à أو de أو بلا حرف | Verb + à, de or nothing
+intro | بعد بعض الأفعال نضع à أو de قبل المصدر. نحفظ الحرف مع الفعل كأنهما كلمة واحدة. | After some verbs we put à or de before the infinitive. Learn the verb and its little word together.
+sum | بلا حرف: vouloir، pouvoir، aimer. مع à: commencer، aider، apprendre. مع de: finir، oublier، décider. | Nothing: vouloir, pouvoir, aimer. With à: commencer, aider, apprendre. With de: finir, oublier, décider.
+# commencer à, aider à | يبدأ بـ، يساعد على | To start to, to help to
+rule | مع à: commencer à، apprendre à، aider à، réussir à، continuer à. | With à: commencer à, apprendre à, aider à, réussir à, continuer à.
+rule | بلا حرف: aimer، vouloir، devoir، pouvoir، savoir، espérer. | With nothing: aimer, vouloir, devoir, pouvoir, savoir, espérer.
+- apprendre à conduire | يتعلم القيادة | to learn to drive
+- aider à porter | يساعد في الحمل | to help carry
+- réussir à dormir | ينجح في النوم | to manage to sleep
+- espérer venir | يأمل أن يأتي | to hope to come
+> Mon fils commence à lire tout seul. | بدأ ابني يقرأ وحده. | My son is starting to read by himself.
+> Je n'ai pas réussi à ouvrir ce fichier. | لم أنجح في فتح هذا الملف. | I didn't manage to open this file.
+? Il commence ___ pleuvoir. | à / pour / sur | commencer à. | commencer à.
+? J'apprends ___ nager. | à / de / pour | apprendre à. | apprendre à.
+? Tu peux m'aider ___ traduire cette phrase ? | à / de / sur | aider à. | aider à.
+? Elle ___ sortir ce soir. | veut / veut de / veut à | vouloir بلا حرف. | vouloir takes nothing.
+? Enfin, j'ai réussi ___ le joindre ! | à / de / pour | réussir à. | réussir à.
+? Nous ___ vous revoir bientôt. | espérons / espérons à / espérons de | espérer بلا حرف. | espérer takes nothing.
+# oublier de, décider de | ينسى أن، يقرر أن | To forget to, to decide to
+rule | مع de: finir de، oublier de، décider de، essayer de، arrêter de، promettre de. | With de: finir de, oublier de, décider de, essayer de, arrêter de, promettre de.
+rule | مع شخص: demander à quelqu'un de، dire à quelqu'un de، permettre à… de. | With a person: demander à quelqu'un de, dire à quelqu'un de, permettre à… de.
+rule | النفي كله قبل المصدر: Il m'a dit de ne pas ouvrir. | The whole negative goes before the infinitive: Il m'a dit de ne pas ouvrir.
+- essayer de comprendre | يحاول أن يفهم | to try to understand
+- arrêter de fumer | يتوقف عن التدخين | to stop smoking
+- décider de partir | يقرر أن يغادر | to decide to leave
+- demander à Paul de venir | يطلب من بول أن يأتي | to ask Paul to come
+> J'ai oublié d'éteindre le four ! | نسيت أن أطفئ الفرن! | I forgot to turn off the oven!
+> Elle a demandé à ses enfants de ne pas crier. | طلبت من أولادها ألا يصرخوا. | She asked her children not to shout.
+? N'oublie pas ___ du pain. | d'acheter / à acheter / pour acheter | oublier de ← d'. | oublier de → d'.
+? Il a décidé ___ changer de travail. | de / à / pour | décider de. | décider de.
+? J'ai dit ___ Lina de m'attendre. | à / de / pour | dire à quelqu'un de. | dire à quelqu'un de.
+? Essaie ___ dormir un peu. | de / à / pour | essayer de. | essayer de.
+? Le médecin m'a dit de ___ courir. | ne pas / pas ne / ne | النفي كله قبل المصدر. | The whole negative before the infinitive.
+? Tu as fini ___ manger ? | de / à / sur | finir de. | finir de.
+
+@lesson G2 | Ne… plus, jamais, rien, que | لم يعد، أبدًا، لا شيء، فقط | No longer, never, nothing, only
+intro | النفي ليس pas فقط. نتعلم كيف نقول: لم يعد، أبدًا، لا أحد، فقط، لا هذا ولا ذاك. | Negatives go beyond pas. We learn no longer, never, nobody, only, neither… nor.
+sum | ne … plus، jamais، rien، personne، que. وفي الماضي: Je n'ai rien vu. Je n'ai vu personne. | ne … plus, jamais, rien, personne, que. In the past: Je n'ai rien vu. Je n'ai vu personne.
+# Je ne fume plus. | لم أعد أدخن | I don't smoke any more
+rule | encore (ما زال) ≠ ne … plus (لم يعد). déjà ≠ ne … pas encore (ليس بعد). | encore (still) ≠ ne … plus (no longer). déjà ≠ ne … pas encore (not yet).
+rule | في الماضي: rien وjamais وplus قبل اسم المفعول، وpersonne بعده. | In the past, rien, jamais and plus go before the participle, personne after it.
+- ne … plus | لم يعد | no longer
+- ne … pas encore | ليس بعد | not yet
+- Je n'ai rien dit. | لم أقل شيئًا. | I said nothing.
+- Je n'ai vu personne. | لم أرَ أحدًا. | I saw nobody.
+> Il n'est jamais allé à l'étranger. | لم يذهب إلى الخارج أبدًا. | He has never been abroad.
+> Nous n'avons pas encore reçu la réponse. | لم نستلم الجواب بعد. | We haven't received the answer yet.
+? Tu fumes encore ? – Non, je ne fume ___. | plus / rien / encore | عكس encore: ne … plus. | The opposite of encore: ne … plus.
+? Tu as déjà mangé ? – Non, pas ___. | encore / plus / déjà | ليس بعد: pas encore. | Not yet: pas encore.
+? La rue était vide, je n'ai vu ___. | personne / quelqu'un / chacun | لا أحد: personne. | Nobody: personne.
+? Il ___ dit, il est resté silencieux. | n'a rien / n'a dit rien / rien n'a | rien قبل اسم المفعول. | rien goes before the participle.
+? Elle n'a ___ pris l'avion, c'est la première fois. | jamais / toujours / plus | أول مرة: ne … jamais. | The first time: ne … jamais.
+? Merci, je n'ai ___ faim. | plus / rien / personne | لم أعد جائعًا: ne … plus. | No longer hungry: ne … plus.
+# Je n'ai que dix euros. | عندي عشرة يورو فقط | I only have ten euros
+rule | ne … que = فقط (ليست نفيًا): Je n'ai que dix euros = J'ai seulement dix euros. | ne … que = only (not a negative): Je n'ai que dix euros = J'ai seulement dix euros.
+rule | ne … ni … ni = لا هذا ولا ذاك: Il ne boit ni thé ni café. | ne … ni … ni = neither… nor: Il ne boit ni thé ni café.
+rule | non plus = ولا أنا أيضًا: Moi non plus. | non plus = me neither: Moi non plus.
+- ne … que | فقط | only
+- ni… ni… | لا... ولا... | neither… nor…
+- Moi non plus. | ولا أنا. | Me neither.
+- Moi si. | أما أنا فبلى. | I do, though.
+> Il ne reste que deux pages à lire. | بقيت صفحتان فقط للقراءة. | There are only two pages left to read.
+> Je n'aime ni le froid ni la pluie. | لا أحب البرد ولا المطر. | I like neither the cold nor the rain.
+? Je n'ai ___ cinq minutes, dépêche-toi ! | que / pas / rien | فقط: ne … que. | Only: ne … que.
+? Il ne mange ni viande ___ poisson. | ni / et / ou | ni … ni. | ni … ni.
+? Je n'aime pas le bruit. – Moi ___ plus. | non / aussi / ne | ولا أنا: moi non plus. | Me neither: moi non plus.
+? Elle ne parle ___ : pas un mot d'anglais. | qu'arabe / pas arabe / ni arabe | العربية فقط: ne … qu'. | Only Arabic: ne … qu'.
+? Je n'ai pas de voiture. – Moi ___, elle est là-bas. | si / non / pas | عكس ذلك: moi si. | The opposite: moi si.
+? Ce n'est ni ton erreur ___ la mienne. | ni / pas / non | ni … ni. | ni … ni.
+
+@lesson R1 | La lettre de Marseille (10) : L'appel vidéo | رسالة مرسيليا (10): مكالمة الفيديو | The letter from Marseille (10)
+intro | قبل السفر بأسبوعين تصل رسالة إلى لينا من رقم لا تعرفه. | Two weeks before the trip Lina gets a message from a number she doesn't know.
+sum | إنه حفيد مادلين. والمرأتان تريان بعضهما على الشاشة بعد خمسين سنة. | It's Madeleine's grandson. After fifty years, the two women see each other on a screen.
+# Un numéro inconnu | رقم غير معروف | An unknown number
+rule | اقرأ وابحث عن أفعال مع à أو de، وعن كل نفي. | Read and find verbs with à or de, and every negative.
+- le petit-fils | الحفيد | the grandson
+- trembler | يرتجف | to tremble
+- se taire | يسكت | to fall silent
+- l'écran | الشاشة | the screen
+> « Bonjour, je m'appelle Théo. Je suis le petit-fils de Madeleine. » | «مرحبًا، اسمي تيو. أنا حفيد مادلين». | “Hello, my name is Théo. I'm Madeleine's grandson.”
+> « La fleuriste lui a parlé de vous. Depuis, elle n'arrive plus à dormir. » | «كلّمتها بائعة الزهور عنكما. ومنذ ذلك لم تعد تستطيع النوم». | “The florist told her about you. Since then she hasn't been able to sleep.”
+> « Elle m'a demandé de vous appeler. Vous êtes libres ce soir ? » | «طلبت مني أن أتصل بكما. هل أنتما متفرغتان هذا المساء؟» | “She asked me to call you. Are you free this evening?”
+> À vingt heures, l'écran s'allume. Une dame, un foulard rouge. | في الثامنة مساءً تضيء الشاشة. سيدة ووشاح أحمر. | At eight o'clock the screen lights up. A lady, a red scarf.
+> Personne ne parle. On n'entend que l'horloge. | لا أحد يتكلم. لا نسمع إلا الساعة. | Nobody speaks. You can only hear the clock.
+> Puis Teta commence à chanter, tout bas, et Madeleine continue. | ثم تبدأ تيتا بالغناء بصوت خافت، وتكمل مادلين. | Then Teta starts to sing, very softly, and Madeleine carries on.
+? Théo est ___ de Madeleine. | le petit-fils / le fils / le voisin | le petit-fils de Madeleine. | le petit-fils de Madeleine.
+? Madeleine n'arrive plus à ___. | dormir / marcher / manger | elle n'arrive plus à dormir. | elle n'arrive plus à dormir.
+? Qui a demandé à Théo d'appeler ? – ___. | Madeleine / Lucie / Hugo | Elle m'a demandé de vous appeler. | Elle m'a demandé de vous appeler.
+? L'appel est à ___ heures. | vingt / dix / douze | À vingt heures. | À vingt heures.
+? Au début, personne ne ___. | parle / chante / dort | Personne ne parle. | Personne ne parle.
+? Teta commence à ___. | chanter / pleurer / lire | Teta commence à chanter. | Teta commence à chanter.
+# arriver à, continuer à | يستطيع أن، يستمر | To manage to, to carry on
+rule | arriver à + مصدر = يستطيع: Je n'arrive pas à ouvrir la porte. | arriver à + infinitive = to manage to: Je n'arrive pas à ouvrir la porte.
+rule | parler à quelqu'un de quelque chose = يكلم أحدًا عن شيء. | parler à quelqu'un de quelque chose = to talk to someone about something.
+- Je n'y arrive pas. | لا أستطيع. | I can't manage it.
+- continuer à chanter | يستمر في الغناء | to go on singing
+- parler de vous | يتكلم عنكم | to talk about you
+- tout bas | بصوت خافت | very softly
+> Tu arrives à lire cette petite écriture ? | هل تستطيع قراءة هذا الخط الصغير؟ | Can you manage to read this tiny writing?
+> Il m'a parlé de son projet pendant une heure. | كلّمني عن مشروعه ساعة كاملة. | He talked to me about his project for an hour.
+? Je n'arrive pas ___ fermer ma valise. | à / de / pour | arriver à. | arriver à.
+? Elle parle toujours ___ ses enfants : elle est très fière. | de / par / sur | تتكلم عنهم: parler de. | To talk about: parler de.
+? Aide-moi, je ___ pas ! | n'y arrive / n'en arrive / ne l'arrive | arriver à ← y. | arriver à → y.
+? Malgré la pluie, ils continuent ___ jouer. | à / pour / sur | continuer à. | continuer à.
+? Chut ! Parle tout ___, le bébé dort. | bas / haut / fort | بصوت خافت: tout bas. | Softly: tout bas.
+
+@lesson Q1 | Révision : unité 28 | مراجعة الوحدة 28 | Review: unit 28
+intro | مراجعة الإعلام والطلبات المهذبة والأفعال مع à وde والنفي. | Review of the media, polite requests, verbs with à and de, and negatives.
+sum | راجعنا الوحدة 28. التالي: تعلّم اللغات، والفعلان savoir وconnaître. | Unit 28 reviewed. Next: learning languages, savoir and connaître.
+words
+# à, de ou rien ? | أي حرف؟ | Which little word?
+rule | à: commencer، aider، réussir. de: oublier، essayer، décider. بلا: vouloir، pouvoir، aimer. | à: commencer, aider, réussir. de: oublier, essayer, décider. Nothing: vouloir, pouvoir, aimer.
+- Il a refusé de payer. | رفض أن يدفع. | He refused to pay.
+- Je t'invite à dîner. | أدعوك إلى العشاء. | I'm inviting you to dinner.
+- Je n'ai rien à dire. | ليس عندي ما أقوله. | I have nothing to say.
+- Ne dis rien ! | لا تقل شيئًا! | Don't say anything!
+> Il m'a proposé de partager son abonnement. | اقترح عليّ أن نتشارك اشتراكه. | He suggested sharing his subscription.
+> Je n'ai plus de batterie, je ne peux pas télécharger la carte. | لم تبقَ بطارية، لا أستطيع تنزيل الخريطة. | I have no battery left, I can't download the map.
+? J'essaie ___ me souvenir du mot de passe. | de / à / pour | essayer de. | essayer de.
+? Elle nous aide ___ choisir un titre. | à / de / par | aider à. | aider à.
+? Vous ___ m'expliquer cet article, s'il vous plaît ? | pourriez / pourrions / pourrait | vous: -iez. | vous: -iez.
+? Il n'a ___ dit la vérité, pas une seule fois. | jamais / toujours / encore | ولا مرة: ne … jamais. | Not once: ne … jamais.
+? Il promet toujours ___ à l'heure. | d'arriver / à arriver / pour arriver | promettre de ← d'. | promettre de → d'.
+? Le film est fini, tu peux ___ la télé. | éteindre / allumer / raconter | انتهى: éteindre. | It's over: éteindre.
+? Je suis seul ici, je ne connais ___. | personne / quelqu'un / chacun | لا أحد: personne. | Nobody: personne.
+? Cette chaîne ne passe ___ des films : pas d'informations, pas de sport. | que / pas / jamais | فقط: ne … que. | Only: ne … que.
