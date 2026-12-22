@@ -34,7 +34,7 @@ rule | المدة: Ça met combien de temps ? – Ça met une semaine. | How lon
 > Écrivez le nom du destinataire et son code postal. | اكتبوا اسم المستلم ورمزه البريدي. | Write the recipient's name and postcode.
 > Votre colis arrivera avant vendredi. | سيصل طردكم قبل يوم الجمعة. | Your parcel will arrive before Friday.
 ? Je voudrais ___ ce colis à Amman. | envoyer / envoie / envoyé | بعد je voudrais مصدر. | After je voudrais, an infinitive.
-? Ça ___ combien de temps ? – Trois jours. | met / fait / va | المدة: Ça met. | Time needed: Ça met.
+? Mon colis ___ combien de temps pour arriver ? | met / fait / va | المدة: Ça met. | Time needed: Ça met.
 ? Celui qui reçoit la lettre, c'est le ___. | destinataire / expéditeur / facteur | المستلم: le destinataire. | The one who receives: le destinataire.
 ? C'est important, envoyez-le en ___. | recommandé / colis / timbre | بريد مسجل: en recommandé. | Registered: en recommandé.
 ? N'oubliez pas le ___ postal. | code / compte / mot | العبارة: code postal. | The phrase: code postal.

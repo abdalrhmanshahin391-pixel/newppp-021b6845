@@ -33,7 +33,7 @@ rule | rendre + صفة = يجعله: La musique me rend heureux. | rendre + adje
 - Ça me fait de la peine. | هذا يحزنني. | It makes me sad.
 > Tu es en colère contre moi ? – Oui, tu n'as pas appelé ! | هل أنت غاضب مني؟ – نعم، لم تتصل! | Are you angry with me? – Yes, you didn't call!
 > Cette nouvelle m'a rendu très triste. | هذا الخبر أحزنني كثيرًا. | This news made me very sad.
-? Elle est en colère ___ son frère. | contre / avec / sur | en colère contre. | en colère contre.
+? Elle est en colère ___ son frère. | contre / de / sur | en colère contre. | en colère contre.
 ? Le soleil me ___ heureux. | rend / fait / met | rendre + صفة. | rendre + adjective.
 ? Encore ce bruit ! ___ assez ! | J'en ai / J'y ai / Je l'ai | العبارة: J'en ai assez. | The phrase: J'en ai assez.
 ? Ils se sont ___ hier, ils ne se parlent plus. | disputés / amusés / mariés | تشاجرا: se disputer. | They argued: se disputer.

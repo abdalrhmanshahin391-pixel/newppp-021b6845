@@ -33,11 +33,11 @@ rule | الرد: Pourquoi pas ! Ça dépend. Je préférerais… | Answers: Pour
 - Je préférerais… | أفضّل... | I'd rather…
 > Et si on prenait des billets pour samedi ? | ما رأيك أن نأخذ تذاكر ليوم السبت؟ | How about getting tickets for Saturday?
 > Le musée ? Ça ne me dit rien, je préférerais marcher. | المتحف؟ لا رغبة لي، أفضّل المشي. | The museum? I don't feel like it, I'd rather walk.
-? Et si on ___ au cinéma ? | allait / va / ira | Et si on + imparfait. | Et si on + imparfait.
+? Et si on ___ au cinéma ? | allait / ira / aller | Et si on + imparfait. | Et si on + imparfait.
 ? – On sort ce soir ? – ___ pas, bonne idée ! | Pourquoi / Comment / Combien | Pourquoi pas = لمَ لا. | Pourquoi pas = why not.
 ? Ça ___ : c'est à quelle heure ? | dépend / dépends / dit | Ça dépend = حسب. | Ça dépend = it depends.
 ? Le football ? Ça ne me ___ rien. | dit / dis / dire | Ça ne me dit rien. | Ça ne me dit rien.
-? Et si on ___ une pizza ? | mangeait / mange / mangera | Et si on + imparfait. | Et si on + imparfait.
+? Et si on ___ une pizza ? | mangeait / mangera / manger | Et si on + imparfait. | Et si on + imparfait.
 ? Je ___ rester à la maison ce soir. | préférerais / préférerait / préférer | je: -ais. | je: -ais.
 # Il reste des places ? | هل بقيت أماكن؟ | Are there any seats left?
 rule | Il reste + اسم = بقي: Il reste deux places. Il ne reste plus de places. | Il reste + noun = there is … left: Il reste deux places. Il ne reste plus de places.
@@ -50,7 +50,7 @@ rule | الأسعار: plein tarif (كامل)، tarif réduit (مخفّض للط
 > Désolé, il ne reste plus de places pour ce soir. | آسف، لم تبقَ أماكن لهذا المساء. | Sorry, there are no seats left for tonight.
 ? Il ___ encore dix places. | reste / restent / rester | الفاعل il دائمًا: il reste. | Always il: il reste.
 ? Je suis étudiant : il y a un tarif ___ ? | réduit / réduite / complet | tarif مذكر: réduit. | tarif is masculine: réduit.
-? Il ne reste ___ de billets. | plus / rien / jamais | لم يبقَ: ne … plus. | None left: ne … plus.
+? Il ne reste ___ de billets. | plus / rien / encore | لم يبقَ: ne … plus. | None left: ne … plus.
 ? Désolé, le spectacle est ___. | complet / gratuit / réduit | لا أماكن: complet. | No seats: complet.
 ? On était ___ premier rang ! | au / en / dans | au premier rang. | au premier rang.
 ? Deux places ___ samedi, s'il vous plaît. | pour / par / depuis | لموعد: pour samedi. | For a date: pour samedi.
@@ -198,7 +198,7 @@ rule | مستمر: depuis. مدة: pendant. قبل: il y a. مكان أو à + �
 ? Je ___ ce chanteur depuis des années. | connais / ai connu / connaîtrai | مستمر: مضارع. | Still going on: present.
 ? Le stade ? On y ___ à pied. | va / vas / aller | on y va. | on y va.
 ? J'ai dormi ___ dix heures cette nuit. | pendant / depuis / il y a | مدة انتهت: pendant. | A length that is over: pendant.
-? Et si on ___ un bon film ? | regardait / regarde / regardera | Et si on + imparfait. | Et si on + imparfait.
+? Et si on ___ un bon film ? | regardait / regardera / regarder | Et si on + imparfait. | Et si on + imparfait.
 ? Elle s'est ___ au club d'escalade. | inscrite / inscrit / inscrire | مؤنث مع être. | Feminine with être.
 ? Il a écrit son premier roman ___ vingt ans. | il y a / depuis / dans | قبل: il y a. | Ago: il y a.
 ? Le public ___ à la fin du concert. | applaudit / applaudis / applaudissent | le public مفرد. | le public is singular.

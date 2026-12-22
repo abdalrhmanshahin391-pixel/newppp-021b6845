@@ -55,7 +55,7 @@ rule | الملابس والنظارة: porter: Il porte une barbe et des lunett
 ? Mon oncle ___ une barbe blanche. | porte / va / est | اللحية مع porter. | A beard goes with porter.
 ? Tu ressembles ___ ta mère. | à / de / comme | ressembler à. | ressembler à.
 ? Elle a les cheveux ___. | courts / court / courte | cheveux مذكر جمع. | cheveux is masculine plural.
-? Il ne mange pas beaucoup, il est très ___. | mince / frisé / large | نحيف: mince. | Slim: mince.
+? Ces pantalons sont trop larges pour lui : il est ___. | mince / frisé / large | نحيف: mince. | Slim: mince.
 
 @words W2 | الشخصية والطباع | Personality and character
 timide | خجول | shy | Mon fils est un peu timide. | ابني خجول قليلًا. | My son is a little shy. | 🙈
@@ -126,7 +126,7 @@ rule | مع الاسم + de: trop de sel، assez d'argent. ومع الفعل ب�
 - pas assez de temps | الوقت لا يكفي | not enough time
 > Cette valise est trop lourde pour moi. | هذه الحقيبة ثقيلة جدًا عليّ. | This suitcase is too heavy for me.
 > Tu n'as pas assez dormi. | لم تنم بما يكفي. | You haven't slept enough.
-? Je ne peux pas l'acheter, c'est ___ cher ! | trop / assez / moins | أكثر من اللازم: trop. | More than I can pay: trop.
+? Je ne peux pas l'acheter, c'est ___ cher ! | trop / peu / moins | أكثر من اللازم: trop. | More than I can pay: trop.
 ? Il a dix-huit ans, il est ___ grand pour voter. | assez / trop / peu | كافٍ: assez. | Enough: assez.
 ? Il y a trop ___ monde ici. | de / du / des | مع الاسم: trop de. | With a noun: trop de.
 ? Il est trop tard ___ sortir. | pour / de / à | trop… pour + مصدر. | trop… pour + infinitive.

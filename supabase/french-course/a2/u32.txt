@@ -107,7 +107,7 @@ rule | au lieu de + مصدر أو اسم = بدلًا من. | au lieu de + infin
 ? Viens avec nous au lieu ___ rester seul. | de / à / que | au lieu de. | au lieu de.
 ? ___ si tu es fatigué, viens cinq minutes. | Même / Malgré / Pourtant | حتى لو: même si. | Even if: même si.
 ? J'aime tous les légumes, ___ les carottes : je les déteste. | sauf / surtout / même | أكرهها: sauf. | I hate them: sauf.
-? J'adore les desserts, ___ le chocolat ! | surtout / sauf / malgré | أحبه أكثر: surtout. | Loved most: surtout.
+? J'adore les desserts, ___ la mousse au chocolat : c'est la meilleure ! | surtout / sauf / malgré | أحبه أكثر: surtout. | Loved most: surtout.
 
 @lesson G2 | Les temps et les pronoms | الأزمنة والضمائر | Tenses and pronouns
 intro | جولة أخيرة على كل أزمنة A2 وعلى مكان الضمائر الصغيرة. | A last tour of all the A2 tenses and where the small pronouns go.

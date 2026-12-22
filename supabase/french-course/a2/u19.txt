@@ -90,7 +90,7 @@ rule | -ais و-ait و-aient لها اللفظ نفسه. | -ais, -ait and -aient 
 - ils venaient | كانوا يأتون | they used to come
 > Le dimanche, ma mère préparait un gâteau. | يوم الأحد كانت أمي تحضّر كعكة. | On Sundays my mother used to make a cake.
 > Vous preniez le bus pour aller à l'école ? | هل كنتم تركبون الحافلة إلى المدرسة؟ | Did you take the bus to school?
-? Nous ___ dans un petit village. | habitions / habitons / habitaient | nous -ions. | nous -ions.
+? Avant, nous ___ dans un petit village. | habitions / habitons / habitaient | nous -ions. | nous -ions.
 ? Tous les matins, il ___ un café. | prenait / prenais / prenaient | il -ait. | il -ait.
 ? Mes parents ___ beaucoup. | travaillaient / travaillait / travaillions | ils -aient. | ils -aient.
 ? Tu ___ de la natation ? | faisais / faisait / fesais | tu -ais، والجذر fais-. | tu -ais, stem fais-.
@@ -125,11 +125,11 @@ rule | شيئان معًا في الوقت نفسه: pendant que + imparfait. | 
 - Elle chantait pendant que je cuisinais. | كانت تغني بينما كنت أطبخ. | She was singing while I was cooking.
 > Nous mangions quand le téléphone a sonné. | كنا نأكل عندما رن الهاتف. | We were eating when the phone rang.
 > Il faisait nuit et, soudain, nous avons vu une lumière. | كان الوقت ليلًا وفجأة رأينا ضوءًا. | It was dark and suddenly we saw a light.
-? Je ___ une douche quand tu as appelé. | prenais / ai pris / prends | الشيء المستمر: imparfait. | What was going on: imparfait.
+? Je ___ une douche quand tu as appelé. | prenais / prendrai / prends | الشيء المستمر: imparfait. | What was going on: imparfait.
 ? Nous marchions quand il ___ à pleuvoir. | a commencé / commençait / commence | الحدث: passé composé. | The event: passé composé.
-? Il dormait pendant que je ___. | travaillais / ai travaillé / travaille | شيئان معًا: imparfait. | Two things together: imparfait.
+? Il dormait pendant que je ___. | travaillais / travaillerai / travaille | شيئان معًا: imparfait. | Two things together: imparfait.
 ? Soudain, la lumière ___. | s'est éteinte / s'éteignait / s'éteindre | soudain: حدث. | soudain: an event.
-? Il ___ beau, alors nous sommes sortis. | faisait / a fait / fait | الوصف والإطار: imparfait. | The setting: imparfait.
+? Il ___ beau, alors nous sommes sortis. | faisait / fera / fait | الوصف والإطار: imparfait. | The setting: imparfait.
 ? Elle regardait la télé quand on ___ à la porte. | a frappé / frappait / frappe | الحدث الذي قطع: passé composé. | The interrupting event: passé composé.
 # Avant… et un jour… | قبلُ... ويومًا ما... | Before… and one day…
 rule | عادة أو حال قديم: avant، d'habitude، tous les jours + imparfait. | Old habits: avant, d'habitude, tous les jours + imparfait.
@@ -144,7 +144,7 @@ rule | تغيير أو مرة واحدة: un jour، hier، en 2015، une fois + 
 ? Un jour, elle ___ une lettre. | a reçu / recevait / reçoit | مرة واحدة: passé composé. | A single time: passé composé.
 ? D'habitude, il ___ à huit heures. | arrivait / est arrivé / arrivé | عادة في الماضي: imparfait. | A past habit: imparfait.
 ? En 2010, nous ___ cette maison. | avons acheté / achetions / achetons | حدث في سنة محددة. | An event in a given year.
-? Quand il était jeune, il ___ les cheveux longs. | avait / a eu / a | وصف: imparfait. | Description: imparfait.
+? Quand il était jeune, il ___ les cheveux longs. | avait / aura / a | وصف: imparfait. | Description: imparfait.
 ? Hier soir, je ___ à neuf heures. | me suis couché / me couchais / me couche | حدث أمس: passé composé. | An event yesterday: passé composé.
 
 @lesson R1 | La lettre de Marseille (1) : La boîte bleue | رسالة مرسيليا (1): العلبة الزرقاء | The letter from Marseille (1)
@@ -181,7 +181,7 @@ rule | devenir (يصبح) مع être: Elle est devenue pâle. | devenir (to beco
 ? Il ___ devenu tout rouge. | est / a / ait | devenir مع être. | devenir takes être.
 ? Elle cuisinait et, ___, on a sonné. | soudain / toujours / d'habitude | الحدث المفاجئ. | The sudden event.
 ? J'ai ouvert la boîte. ___, il y avait une clé. | Dedans / Dehors / Demain | في الداخل: dedans. | Inside: dedans.
-? J'ai ___ : « Où est la lettre ? » | demandé / répondu / écouté | السؤال: demander. | A question: demander.
+? J'ai ___ : « Où est la lettre ? » | demandé / oublié / écouté | السؤال: demander. | A question: demander.
 
 @lesson Q1 | Révision : unité 19 | مراجعة الوحدة 19 | Review: unit 19
 intro | مراجعة الطفولة والذكريات، وزمني الماضي. | Review of childhood, memories and the two past tenses.
@@ -195,11 +195,11 @@ rule | اسأل: كيف كان الحال؟ imparfait. ماذا حصل؟ passé 
 - J'ai gagné une fois. | فزت مرة. | I won once.
 > Quand nous étions enfants, notre grand-père nous racontait des histoires. | عندما كنا أطفالًا كان جدنا يحكي لنا القصص. | When we were children, our grandfather used to tell us stories.
 > Je cherchais mes clés quand tu es arrivé. | كنت أبحث عن مفاتيحي عندما وصلت. | I was looking for my keys when you arrived.
-? Quand il était petit, il ___ peur des chiens. | avait / a eu / était | وصف في الماضي: imparfait. | Description in the past: imparfait.
+? Quand il était petit, il ___ peur des chiens. | avait / aura / était | وصف في الماضي: imparfait. | Description in the past: imparfait.
 ? Hier, elle ___ son sac dans le bus. | a oublié / oubliait / oublie | حدث حصل مرة. | An event that happened once.
-? Nous ___ au marché tous les vendredis. | allions / sommes allés / allons | عادة في الماضي: imparfait. | A past habit: imparfait.
+? À cette époque, nous ___ au marché tous les vendredis. | allions / sommes allés / allons | عادة في الماضي: imparfait. | A past habit: imparfait.
 ? Je me souviens ___ ce village. | de / à / pour | se souvenir de. | se souvenir de.
 ? Il y ___ un grand arbre devant la maison. | avait / était / avaient | كان يوجد: il y avait. | There was: il y avait.
 ? Ils dormaient quand l'orage ___. | a commencé / commençait / commence | الحدث: passé composé. | The event: passé composé.
 ? ___, il n'y avait pas d'ordinateurs. | Autrefois / Bientôt / Demain | الماضي البعيد: autrefois. | Long ago: autrefois.
-? Vous ___ quel âge en 2010 ? | aviez / étiez / avez eu | العمر مع avoir، imparfait. | Age with avoir, imparfait.
+? Vous ___ quel âge en 2010 ? | aviez / étiez / aurez | العمر مع avoir، imparfait. | Age with avoir, imparfait.

@@ -102,7 +102,7 @@ rule | الضمائر تأتي بين en والفعل: en me levant، en le lisa
 - tout en souriant | وهو يبتسم في الوقت نفسه | while smiling
 > Elle a appris le français en regardant des films. | تعلمت الفرنسية بمشاهدة الأفلام. | She learned French by watching films.
 > Je me suis fait mal en tombant du vélo. | آذيت نفسي عندما وقعت عن الدراجة. | I hurt myself falling off my bike.
-? Comment as-tu maigri ? – En ___ plus. | marchant / marche / marcher | en + -ant. | en + -ant.
+? Comment restes-tu en forme ? – En ___ beaucoup. | marchant / marche / marcher | en + -ant. | en + -ant.
 ? Tu gagneras du temps en ___ le métro. | prenant / prendant / prendre | nous prenons ← prenant. | nous prenons → prenant.
 ? Je me détends en ___ de la musique. | écoutant / écouter / écoute | en + -ant. | en + -ant.
 ? Il s'est coupé en ___. | se rasant / rasant se / se raser | الضمير بعد en مباشرة. | The pronoun comes right after en.
@@ -125,7 +125,7 @@ rule | connaître + اسم: شخص، مكان، أغنية: Tu connais cette vil
 ? Tu ___ où sont mes clés ? | sais / connais / sait | savoir + où. | savoir + où.
 ? Vous ___ mon frère ? | connaissez / savez / connaît | شخص: connaître. | A person: connaître.
 ? Elle ne ___ pas nager. | sait / connaît / savoir | مهارة: savoir. | A skill: savoir.
-? Il ne ___ pas cette chanson. | connaît / sait / connaissent | شيء + اسم: connaître. | A thing, with a noun: connaître.
+? Il ne ___ pas ce quartier. | connaît / sait / connaissent | شيء + اسم: connaître. | A thing, with a noun: connaître.
 ? Nous ___ que tu as raison. | savons / connaissons / savez | savoir + que. | savoir + que.
 ? Ils ___ bien l'Égypte. | connaissent / savent / connaît | مكان: connaître. | A place: connaître.
 # savoir ou pouvoir ? | أعرف أم أستطيع؟ | Can: savoir or pouvoir?

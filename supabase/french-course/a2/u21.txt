@@ -33,7 +33,7 @@ rule | المساحة بالمتر المربع: Il fait soixante mètres carré
 - C'est bien situé. | موقعها جيد. | It's in a good location.
 > L'appartement fait cinquante mètres carrés et il est très lumineux. | الشقة خمسون مترًا مربعًا وهي مضيئة جدًا. | The flat is fifty square metres and very bright.
 > Est-ce que le chauffage est compris dans le loyer ? | هل التدفئة مشمولة في الإيجار؟ | Is the heating included in the rent?
-? Le loyer est ___ combien ? | de / à / par | السؤال عن السعر: de combien. | Asking the price: de combien.
+? Le loyer est ___ combien ? | de / en / par | السؤال عن السعر: de combien. | Asking the price: de combien.
 ? Les charges sont ___ dans le loyer ? | comprises / compris / comprise | charges مؤنث جمع. | charges is feminine plural.
 ? L'appartement ___ soixante mètres carrés. | fait / a / va | المساحة مع faire. | Size goes with faire.
 ? Il est ___ quand ? – Le 1er mars. | libre / facile / absent | متى يصبح متاحًا: libre. | Available when: libre.

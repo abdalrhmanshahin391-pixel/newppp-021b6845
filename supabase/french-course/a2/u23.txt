@@ -178,7 +178,7 @@ rule | si + ظرف = جدًا، إلى هذه الدرجة: Elle chante si bien 
 > Il parle si vite que je ne comprends rien. | يتكلم بسرعة كبيرة حتى إنني لا أفهم شيئًا. | He speaks so fast that I understand nothing.
 ? C'est le monsieur ___ j'ai parlé hier au téléphone. | avec qui / que / où | نتكلم مع شخص: avec qui. | We speak with a person: avec qui.
 ? Tu cuisines ___ bien ! | si / beaucoup / trop de | إلى هذه الدرجة: si bien. | To such a degree: si bien.
-? Il a ___ sans dire au revoir. | raccroché / rappelé / répondu | أنهى المكالمة: raccrocher. | Ended the call: raccrocher.
+? À la fin de l'appel, il a ___ sans dire au revoir. | raccroché / rappelé / répondu | أنهى المكالمة: raccrocher. | Ended the call: raccrocher.
 ? C'est une femme ___ tout le quartier aime. | que / qui / où | بعده فاعل: que. | A subject follows: que.
 ? Mon bureau est ___ face de la fenêtre. | en / à / sur | العبارة: en face de. | The phrase: en face de.
 

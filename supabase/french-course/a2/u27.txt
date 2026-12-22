@@ -90,7 +90,7 @@ rule | للعادة نستعمل المضارع: Quand il pleut، je prends le b
 ? Quand tu ___ à la gare, appelle-moi. | seras / étais / serait | مستقبل: seras. | Future: seras.
 ? Quand Nour aura dix-huit ans, elle ___ conduire. | pourra / pouvait / a pu | الفعل الثاني مستقبل أيضًا. | The second verb is future too.
 ? Quand nous ___ le temps, nous viendrons. | aurons / avons eu / avions | مستقبل: aurons. | Future: aurons.
-? Chaque fois, quand il ___, je reste chez moi. | pleut / pleuvra / pleuvoir | عادة: مضارع. | A habit: present.
+? En hiver, quand il ___, je reste toujours chez moi. | pleut / pleuvra / pleuvoir | عادة: مضارع. | A habit: present.
 ? Quand vous ___ Lina, dites-lui bonjour. | verrez / voyiez / verront | vous verrez. | vous verrez.
 ? Je t'___ quand j'arriverai. | appellerai / appelais / ai appelé | مستقبل: appellerai. | Future: appellerai.
 # Dès que, pendant que | حالما، بينما | As soon as, while

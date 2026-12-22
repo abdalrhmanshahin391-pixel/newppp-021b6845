@@ -138,7 +138,7 @@ rule | non plus = ولا أنا أيضًا: Moi non plus. | non plus = me neithe
 - Moi si. | أما أنا فبلى. | I do, though.
 > Il ne reste que deux pages à lire. | بقيت صفحتان فقط للقراءة. | There are only two pages left to read.
 > Je n'aime ni le froid ni la pluie. | لا أحب البرد ولا المطر. | I like neither the cold nor the rain.
-? Je n'ai ___ cinq minutes, dépêche-toi ! | que / pas / rien | فقط: ne … que. | Only: ne … que.
+? Je n'ai ___ cinq minutes, dépêche-toi ! | que / rien / personne | فقط: ne … que. | Only: ne … que.
 ? Il ne mange ni viande ___ poisson. | ni / et / ou | ni … ni. | ni … ni.
 ? Je n'aime pas le bruit. – Moi ___ plus. | non / aussi / ne | ولا أنا: moi non plus. | Me neither: moi non plus.
 ? Elle ne parle ___ : pas un mot d'anglais. | qu'arabe / pas arabe / ni arabe | العربية فقط: ne … qu'. | Only Arabic: ne … qu'.
@@ -200,4 +200,4 @@ rule | à: commencer، aider، réussir. de: oublier، essayer، décider. بل�
 ? Il promet toujours ___ à l'heure. | d'arriver / à arriver / pour arriver | promettre de ← d'. | promettre de → d'.
 ? Le film est fini, tu peux ___ la télé. | éteindre / allumer / raconter | انتهى: éteindre. | It's over: éteindre.
 ? Je suis seul ici, je ne connais ___. | personne / quelqu'un / chacun | لا أحد: personne. | Nobody: personne.
-? Cette chaîne ne passe ___ des films : pas d'informations, pas de sport. | que / pas / jamais | فقط: ne … que. | Only: ne … que.
+? Cette chaîne ne passe ___ des films : pas d'informations, pas de sport. | que / rien / personne | فقط: ne … que. | Only: ne … que.

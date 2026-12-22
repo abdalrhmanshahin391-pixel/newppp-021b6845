@@ -124,11 +124,11 @@ rule | لا نخلط: Je viens de Paris (مكان)، Je viens de manger (فعل)
 - Ils viennent de partir. | غادروا للتو. | They've just left.
 > Le médecin vient de sortir, il revient dans dix minutes. | خرج الطبيب للتو، سيعود بعد عشر دقائق. | The doctor has just gone out, he'll be back in ten minutes.
 > Je viens de courir cinq kilomètres ! | ركضت للتو خمسة كيلومترات! | I've just run five kilometres!
-? Je viens ___ parler au docteur. | de / à / pour | venir de + مصدر. | venir de + infinitive.
+? Je viens ___ finir mon travail, je suis libre ! | de / à / en | venir de + مصدر. | venir de + infinitive.
 ? Elle ___ de se réveiller. | vient / va / est | قبل لحظات: elle vient de. | A moment ago: elle vient de.
 ? Le train vient ___. | d'arriver / de arriver / arriver | قبل حرف علة: d'. | Before a vowel: d'.
 ? Vous ___ de manger ? Alors, pas de natation ! | venez / allez / venir | vous venez de. | vous venez de.
-? Ils ___ de se marier, il y a une semaine. | viennent / vont / vient | ils viennent de. | ils viennent de.
+? Ils ___ de se marier : regarde leurs bagues ! | viennent / vont / vient | ils viennent de. | ils viennent de.
 ? Je n'ai plus faim, je viens de ___. | déjeuner / déjeune / déjeuné | بعد venir de مصدر. | After venir de, an infinitive.
 # Maintenant, tout à l'heure | الآن وقبله وبعده | Before, now and after
 rule | être en train de + مصدر = الآن. aller + مصدر = بعد قليل. | être en train de + infinitive = right now. aller + infinitive = soon.
