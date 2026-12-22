@@ -382,7 +382,7 @@ async function syncBookToDodo(row: Record<string, any>, env: Env): Promise<SyncR
   });
 }
 
-/** Every book of the section (none before 20261222130000_books_store.sql: nothing to send). */
+/** Every book of the section (none before 20261222100000_book_store.sql: nothing to send). */
 async function syncBooksToDodo(
   env: Env,
 ): Promise<{ slug: string; name: string; sync: SyncResult }[]> {

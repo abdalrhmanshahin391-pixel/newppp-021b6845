@@ -1,4 +1,4 @@
--- Library: Uzywa's own books, sold one by one (migration 20261222130000). The runner applied it
+-- Library: Uzywa's own books, sold one by one (migration 20261222100000). The runner applied it
 -- twice after the vocabulary shelf (pgTAP). Runs from the repository root.
 \set ON_ERROR_STOP on
 begin;

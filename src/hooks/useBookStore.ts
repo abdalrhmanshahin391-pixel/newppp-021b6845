@@ -9,7 +9,7 @@ const NOTHING: StoreItem[] = [];
 
 /**
  * The books of the «Uzywa books» section, with their price and lock and which ones the signed-in
- * learner bought. Empty before the database has the section (20261222130000_books_store.sql).
+ * learner bought. Empty before the database has the section (20261222100000_book_store.sql).
  */
 async function readBookStore(): Promise<StoreItem[]> {
   const { getLegacySupabase } = await import("@/integrations/supabase/lazy");

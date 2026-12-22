@@ -42,7 +42,7 @@ export const Route = createFileRoute("/api/books/file")({
 
         const { data: state, error: stateError } = await db.rpc("my_book_state", { p_book: id });
         if (stateError) {
-          // Before 20261222130000_books_store.sql nothing is sold: the library's own rule.
+          // Before 20261222100000_book_store.sql nothing is sold: the library's own rule.
           if (!/PGRST202|42883/.test(stateError.code ?? "")) {
             console.error("Own book: access not read:", stateError.message.slice(0, 200));
             return refuse(503, "book_unavailable");

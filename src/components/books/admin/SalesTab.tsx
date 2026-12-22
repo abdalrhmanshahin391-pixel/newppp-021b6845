@@ -79,7 +79,7 @@ export function SalesTab({ books, busy, run }: { books: Book[]; busy: string; ru
   if (!sales.data)
     return (
       <Notice>
-        قسم الكتب للبيع بيشتغل بعد ما يتطبّق تحديث قاعدة البيانات ‏20261222130000 (‏books_store).
+        قسم الكتب للبيع بيشتغل بعد ما يتطبّق تحديث قاعدة البيانات ‏20261222100000 (‏book_store).
       </Notice>
     );
   const rows = sales.data;

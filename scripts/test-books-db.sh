@@ -16,7 +16,7 @@ STARTER=supabase/migrations/20261117120000_books_starter_library.sql
 GERMAN=supabase/migrations/20261212180000_books_german_library.sql
 GERMAN_MEDICAL=supabase/migrations/20261216190000_books_german_medical.sql
 GERMAN_VOCAB=supabase/migrations/20261221100000_books_german_vocab.sql
-STORE=supabase/migrations/20261222130000_books_store.sql
+STORE=supabase/migrations/20261222100000_book_store.sql
 USER_BOOKS=supabase/migrations/20261118130000_books_user_library.sql
 for migration in supabase/migrations/*books*.sql; do
   # The starter shelf is data, not rules: it goes in after the rule tests, which count books.

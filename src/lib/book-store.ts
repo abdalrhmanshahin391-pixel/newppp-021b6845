@@ -1,4 +1,4 @@
-// Uzywa's own books, sold one by one (20261222130000_books_store.sql): a section of the library
+// Uzywa's own books, sold one by one (20261222100000_book_store.sql): a section of the library
 // for books written by Uzywa. Each has a price and one switch, `locked`: unlocked it opens like any
 // other book of the library; locked, only an admin and whoever bought it can open it (a
 // subscription is not enough), and it stays theirs. Pure parts, tested with node.

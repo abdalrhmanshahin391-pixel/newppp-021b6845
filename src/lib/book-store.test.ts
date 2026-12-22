@@ -89,10 +89,10 @@ test("a reading address names its book", () => {
 
 test("both copies of the migration are the same, and it sets no price", () => {
   const sql = readFileSync(
-    new URL("supabase/migrations/20261222130000_books_store.sql", root),
+    new URL("supabase/migrations/20261222100000_book_store.sql", root),
     "utf8",
   );
-  assert.equal(readFileSync(new URL("drizzle/migrations/0056_books_store.sql", root), "utf8"), sql);
+  assert.equal(readFileSync(new URL("drizzle/migrations/0056_book_store.sql", root), "utf8"), sql);
   assert.match(sql, /insert into public\.book_products \(book_id, slug, sort\)/);
   assert.doesNotMatch(sql.replace(/--.*$/gm, ""), /\bcron\b|pg_sleep|http_post/i);
 });

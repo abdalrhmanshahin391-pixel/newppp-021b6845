@@ -1,3 +1,4 @@
+-- ===== 2) قسم الكتب للبيع =====
 -- Uzywa's own books, sold one by one (Dec 2026): a section of the library for books written by
 -- Uzywa that a learner buys once and keeps. Safe to run more than once. Needs the library updates
 -- (status, import key, cards). The Dodo product columns work as in 20261219200000_dodo_payments.sql.
