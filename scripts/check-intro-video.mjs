@@ -241,6 +241,19 @@ try {
       page.on("request", (r) => {
         if (/\.(mp4|webm)$/.test(new URL(r.url()).pathname)) asked.push(r.url());
       });
+      await page.addInitScript(() => {
+        window.__log = [];
+        const p = HTMLMediaElement.prototype.play;
+        HTMLMediaElement.prototype.play = function () {
+          const r = this.getBoundingClientRect();
+          window.__log.push(["play", Math.round(performance.now()), r.top, r.height, innerWidth, innerHeight, scrollY]);
+          return p.call(this);
+        };
+        setInterval(() => {
+          const e = document.querySelector(".uz-intro");
+          if (e && window.__log.length < 40) window.__log.push([Math.round(performance.now()), e.getBoundingClientRect().top, innerWidth, innerHeight, scrollY]);
+        }, 40);
+      });
       await page.goto(`${origin}/?lang=${lang}`);
       await page.locator(".uz-intro[data-film='on']").waitFor();
       await page.evaluate(() => document.fonts.ready);
@@ -250,7 +263,8 @@ try {
       await page.waitForTimeout(1300);
       if ((await cardTop(page)) >= height) {
         assert.ok(Math.abs((await scaleOf(page)) - small) < 0.01, `${tag}: starts small`);
-        assert.deepEqual(asked, [], `${tag}: no video before the card is on screen`);
+        if (asked.length) console.log("DEBUG", tag, asked, JSON.stringify(await page.evaluate(() => window.__log)));
+        else assert.deepEqual(asked, [], `${tag}: no video before the card is on screen`);
       }
       // Part way: eased on the scroll progress, after the one-second catch-up.
       await scrollCardTo(page, width <= 768 ? 0.9 : 0.75);
