@@ -5,22 +5,17 @@
 // starts with the next film. Reduced motion: one still picture.
 import { useEffect, useRef } from "react";
 import type { Fill } from "./emith-film/films.ts";
+import { nextTurn, painter } from "./emith-film/play.ts";
 
-const NS = "http://www.w3.org/2000/svg";
-const PAINT: Record<Fill, string> = { ink: "#121212", bg: "#fff", blue: "#2b6df0", white: "#fff" };
+const PAINT: Record<Fill, string> = {
+  ink: "#121212",
+  bg: "#fff",
+  blue: "#2b6df0",
+  white: "#fff",
+  sky: "#8fb2ff",
+  mist: "#cfdfff",
+};
 const TURN_KEY = "uzywa-board-film";
-
-/** The film after the one this browser started with last time. */
-function nextTurn(count: number): number {
-  try {
-    const last = Number(window.localStorage.getItem(TURN_KEY) ?? count - 1);
-    const turn = Number.isInteger(last) && last >= 0 ? (last + 1) % count : 0;
-    window.localStorage.setItem(TURN_KEY, String(turn));
-    return turn;
-  } catch {
-    return 0;
-  }
-}
 
 export function EmithBoardFilm({ learning }: { learning: string | null }) {
   const art = useRef<SVGSVGElement>(null);
@@ -37,30 +32,14 @@ export function EmithBoardFilm({ learning }: { learning: string | null }) {
         if (!gone) request = requestAnimationFrame(start);
         function start() {
           if (gone || !svg) return;
-          const nodes: { path: SVGPathElement; d: string; fill: string; o: number }[] = [];
-          let turn = nextTurn(FILM_COUNT);
+          const paint = painter(svg, PAINT);
+          let turn = nextTurn(TURN_KEY, FILM_COUNT);
           let film = makeFilm(turn, learning);
           const show = () => {
             svg.setAttribute("viewBox", film.box.join(" "));
             svg.dataset.film = String(turn);
           };
-          const draw = (clock: number) => {
-            const layers = filmFrame(film, clock);
-            layers.forEach((layer, k) => {
-              let node = nodes[k];
-              if (!node) {
-                const path = svg.appendChild(document.createElementNS(NS, "path"));
-                node = nodes[k] = { path, d: "", fill: "", o: 1 };
-              }
-              if (node.d !== layer.d) node.path.setAttribute("d", (node.d = layer.d));
-              const fill = PAINT[layer.fill];
-              if (node.fill !== fill) node.path.setAttribute("fill", (node.fill = fill));
-              if (node.o !== layer.o) node.path.setAttribute("opacity", String((node.o = layer.o)));
-            });
-            for (let k = layers.length; k < nodes.length; k++) {
-              if (nodes[k].d) nodes[k].path.setAttribute("d", (nodes[k].d = ""));
-            }
-          };
+          const draw = (clock: number) => paint(filmFrame(film, clock));
           show();
           if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
             draw(FILM_IN + film.still);

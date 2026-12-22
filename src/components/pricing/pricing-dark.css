@@ -78,6 +78,46 @@
   pointer-events: none;
 }
 
+/* Emith beside the title (EmithPricingFilm): she stands behind the card under it, so the picture's
+   lower edge is the card's upper edge (the card's 32px margin, and 1px under its line). On a phone
+   she is between the words and the card. Its place is kept from the start, so nothing jumps. */
+.pr-hero {
+  position: relative;
+}
+.pr-film {
+  position: relative;
+  width: min(80%, 290px);
+  aspect-ratio: 594 / 492;
+  margin: 14px auto -33px;
+  pointer-events: none;
+}
+.pr-film svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+@media (min-width: 768px) {
+  .pr-film {
+    position: absolute;
+    inset-block-end: -33px;
+    inset-inline-end: 0;
+    width: calc(100% - 452px);
+    margin: 0;
+  }
+}
+/* An upright iPad: the words keep to the switch's width beside her. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .pr-hero > :not(.pr-film) {
+    max-width: 440px;
+  }
+}
+@media (min-width: 1024px) {
+  .pr-film {
+    width: min(530px, calc(100% - 592px));
+  }
+}
+
 /* The billing switch (shown only when there is a choice). */
 .pr-dark [role="radiogroup"] {
   border: 1px solid var(--pr-edge);

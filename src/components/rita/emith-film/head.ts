@@ -65,6 +65,8 @@ export type Pose = {
   stretch?: number;
   pupil?: number;
   band?: number;
+  /** Steam on her glasses, from the bottom up: 0 clear, 1 all over. */
+  fog?: number;
 };
 export function head(S: Sheet, f: Pose, o = 0) {
   const id0 = S.id; // each line keeps its own wobble, whatever else is drawn
@@ -170,6 +172,22 @@ export function head(S: Sheet, f: Pose, o = 0) {
       S.line(q.map(e), 3.5 * th, 0);
     }
   });
+  const fog = f.fog || 0;
+  if (fog > 0.01)
+    for (const g of [0, 1]) {
+      const top = 234 - 44 * fog;
+      S.add(
+        poly(
+          GLASSES[g].p
+            .map(([x, y]): Pt => [
+              x,
+              Math.max(y, top + (fog < 0.98 ? 1.8 * Math.sin(x * 0.3 + fog * 9) : 0)),
+            ])
+            .map(face),
+        ),
+        "mist",
+      );
+    }
   S.id = id0 + 40;
   GLASSES.forEach((l, i) => S.line(l.p.map(face), l.w * th, o + 0.4 + 0.03 * i));
   S.line(NOSE.map(at(1.3)), 3.4 * th, o + 0.5);
