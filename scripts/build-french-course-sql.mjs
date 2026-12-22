@@ -73,7 +73,8 @@ export function parseUnit(source, where) {
     if (!line || line.startsWith("//")) continue;
     const cells = (text) => text.split(" | ").map((cell) => cell.trim());
     const need = (list, count) => {
-      if (list.length !== count || list.some((cell) => !cell)) fail(line, `needs ${count} filled parts`);
+      if (list.length !== count || list.some((cell) => !cell))
+        fail(line, `needs ${count} filled parts`);
       return list;
     };
     if (line.startsWith("@unit ")) {
@@ -132,7 +133,8 @@ export function parseUnit(source, where) {
         const options = choices.split(" / ").map((option) => french(option.trim()));
         if (prompt.split("___").length !== 2) fail(line, "needs one ___");
         if (options.length < 2 || options.length > 4) fail(line, "needs 2 to 4 options");
-        if (new Set(options.map(same)).size !== options.length) fail(line, "two options are the same");
+        if (new Set(options.map(same)).size !== options.length)
+          fail(line, "two options are the same");
         part.questions.push({ prompt: french(prompt), options, ar, en });
       } else fail(line, "is not understood");
     } else fail(line, "is outside a stop or a lesson");
@@ -239,9 +241,7 @@ function buildPart(part, index, page, lesson, seed) {
     const next = [];
     for (let i = 0; i < examples.length; i += 2) {
       const [a, b] = [examples[i], examples[i + 1]];
-      next.push(
-        b ? { fr: `${a.fr} ${b.fr}`, ar: `${a.ar} ${b.ar}`, en: `${a.en} ${b.en}` } : a,
-      );
+      next.push(b ? { fr: `${a.fr} ${b.fr}`, ar: `${a.ar} ${b.ar}`, en: `${a.en} ${b.en}` } : a);
     }
     examples = next;
   }
@@ -514,7 +514,9 @@ function buildWords(unit, block, level) {
 function reasonLines(ar, en) {
   if (!/[\u0600-\u06ff]/.test(ar)) return en;
   const arabic = ar.replace(/ ← /g, (arrow, at) => {
-    const before = ar.slice(0, at).match(/[\u0600-\u06ffA-Za-zÀ-ÿœŒ](?=[^\u0600-\u06ffA-Za-zÀ-ÿœŒ]*$)/)?.[0];
+    const before = ar
+      .slice(0, at)
+      .match(/[\u0600-\u06ffA-Za-zÀ-ÿœŒ](?=[^\u0600-\u06ffA-Za-zÀ-ÿœŒ]*$)/)?.[0];
     const after = ar.slice(at + 3).match(/[\u0600-\u06ffA-Za-zÀ-ÿœŒ]/)?.[0];
     const latin = (letter) => letter && !/[\u0600-\u06ff]/.test(letter);
     return latin(before) && latin(after) ? " → " : arrow;

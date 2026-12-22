@@ -1,11 +1,7 @@
 // Browser-side memory for the "tap a word" window, so a phrase is fetched once
 // per device: explanations live in localStorage, audio in Cache Storage, and
 // both are also kept in memory for the current page.
-import {
-  normalizePhrase,
-  type PhraseExplanation,
-  type PronounceStyle,
-} from "./rita-phrase.ts";
+import { normalizePhrase, type PhraseExplanation, type PronounceStyle } from "./rita-phrase.ts";
 
 const EXPLAIN_PREFIX = "rita.phrase.v1:";
 const INDEX_KEY = "rita.phrase.v1:index";
@@ -191,7 +187,8 @@ let speaking = false;
 /** The browser's own voice, for a language without a recorded one; false when it has none. */
 export function speakPhrase(text: string, tag: string, rate: number): Promise<boolean> {
   stopPhraseAudio();
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return Promise.resolve(false);
+  if (typeof window === "undefined" || !("speechSynthesis" in window))
+    return Promise.resolve(false);
   return new Promise((resolve) => {
     const said = new SpeechSynthesisUtterance(text);
     said.lang = tag;

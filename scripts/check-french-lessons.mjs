@@ -201,11 +201,16 @@ const bundle = await build({
             readFile(`${args.path}.tsx`, "utf8"),
           );
           const names = new Set(
-            [...text.matchAll(/^export (?:async )?(?:const|function|class) (\w+)/gm)].map((m) => m[1]),
+            [...text.matchAll(/^export (?:async )?(?:const|function|class) (\w+)/gm)].map(
+              (m) => m[1],
+            ),
           );
           for (const [, list] of text.matchAll(/^export \{([^}]+)\}/gm))
             for (const name of list.split(",")) {
-              const clean = name.trim().split(/\s+as\s+/).pop();
+              const clean = name
+                .trim()
+                .split(/\s+as\s+/)
+                .pop();
               if (clean && !clean.startsWith("type ")) names.add(clean);
             }
           return {
@@ -249,12 +254,18 @@ const css =
   "body{margin:0;background:#fff}";
 const js = bundle.outputFiles.find((file) => file.path.endsWith(".js")).text;
 
-const TYPES = { ".woff2": "font/woff2", ".svg": "image/svg+xml", ".webp": "image/webp", ".png": "image/png" };
+const TYPES = {
+  ".woff2": "font/woff2",
+  ".svg": "image/svg+xml",
+  ".webp": "image/webp",
+  ".png": "image/png",
+};
 const server = createServer(async (req, res) => {
   const url = new URL(req.url, "http://localhost");
-  if (url.pathname === "/client.css") return res.setHeader("Content-Type", "text/css"), res.end(css);
+  if (url.pathname === "/client.css")
+    return (res.setHeader("Content-Type", "text/css"), res.end(css));
   if (url.pathname === "/client.js")
-    return res.setHeader("Content-Type", "text/javascript"), res.end(js);
+    return (res.setHeader("Content-Type", "text/javascript"), res.end(js));
   if (extname(url.pathname)) {
     const name = url.pathname.replace(/^\/assets\/fonts\//, "");
     const file =
@@ -329,7 +340,11 @@ const LOOKS = {
   async path(page, tag, lang) {
     const heading = course.titles[course.layout[0].title];
     await page
-      .getByText(lang === "en" ? heading.replace(/^Unit \d+: /, "") : course.layout[0].title.replace(/^[^:]+: /, ""))
+      .getByText(
+        lang === "en"
+          ? heading.replace(/^Unit \d+: /, "")
+          : course.layout[0].title.replace(/^[^:]+: /, ""),
+      )
       .first()
       .waitFor({ timeout: 8000 });
     await shot(page, tag);
