@@ -1011,6 +1011,92 @@ export type Database = {
           },
         ]
       }
+      book_products: {
+        Row: {
+          active: boolean
+          book_id: string
+          currency: string
+          dodo_product_live: string | null
+          dodo_product_test: string | null
+          locked: boolean
+          price_cents: number | null
+          slug: string
+          sort: number
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          active?: boolean
+          book_id: string
+          currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
+          locked?: boolean
+          price_cents?: number | null
+          slug: string
+          sort?: number
+          updated_at?: string
+        }
+        Update: {
+          active?: boolean
+          book_id?: string
+          currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
+          locked?: boolean
+          price_cents?: number | null
+          slug?: string
+          sort?: number
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "book_products_book_id_fkey"
+            columns: ["book_id"]
+            isOneToOne: true
+            referencedRelation: "book_featured_now"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "book_products_book_id_fkey"
+            columns: ["book_id"]
+            isOneToOne: true
+            referencedRelation: "books"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      book_purchases: {
+        Row: {
+          book_id: string
+          created_at: string
+          environment: string
+          id: string
+          slug: string
+          transaction_id: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          book_id: string
+          created_at?: string
+          environment: string
+          id?: string
+          slug: string
+          transaction_id: string
+          user_id: string
+        }
+        Update: {
+          book_id?: string
+          created_at?: string
+          environment?: string
+          id?: string
+          slug?: string
+          transaction_id?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       book_ratings: {
         Row: {
           book_id: string
@@ -9401,6 +9487,14 @@ export type Database = {
         }
         Returns: Json
       }
+      book_bought: {
+        Args: { p_book: string; p_user: string }
+        Returns: boolean
+      }
+      book_can_buy: {
+        Args: { p_slug: string; p_user: string }
+        Returns: string
+      }
       book_card: {
         Args: {
           b: Omit<
@@ -9462,6 +9556,10 @@ export type Database = {
         }
         Returns: undefined
       }
+      book_of_file: {
+        Args: { p_bucket: string; p_name: string }
+        Returns: string
+      }
       book_publish_issues: {
         Args: {
           b: Omit<
@@ -9471,8 +9569,29 @@ export type Database = {
         }
         Returns: string[]
       }
+      book_purchase_grant: {
+        Args: {
+          p_environment: string
+          p_slug: string
+          p_transaction: string
+          p_user: string
+        }
+        Returns: Json
+      }
       book_rating_mean: { Args: Record<PropertyKey, never>; Returns: number }
       book_search_norm: { Args: { p: string }; Returns: string }
+      book_state: { Args: { p_book: string; p_user: string }; Returns: string }
+      book_store: { Args: Record<PropertyKey, never>; Returns: Json }
+      book_store_admin: { Args: Record<PropertyKey, never>; Returns: Json }
+      book_store_save: {
+        Args: {
+          p_active: boolean
+          p_book: string
+          p_locked: boolean
+          p_price_cents: number
+        }
+        Returns: undefined
+      }
       books_analytics: { Args: { p_days?: number }; Returns: Json }
       books_browse: {
         Args: {
@@ -9836,6 +9955,8 @@ export type Database = {
           isSetofReturn: true
         }
       }
+      my_book_not_locked: { Args: { p_book: string }; Returns: boolean }
+      my_book_state: { Args: { p_book: string }; Returns: string }
       my_plan_usage: { Args: Record<PropertyKey, never>; Returns: Json }
       my_service_access: { Args: Record<PropertyKey, never>; Returns: boolean }
       my_spaces: {
