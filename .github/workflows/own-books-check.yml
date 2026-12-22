@@ -1,7 +1,5 @@
 name: Uzywa's own books (section, lock, opening)
 on:
-  push:
-    branches: ["claude/uzywa-paid-books-yoobdj"]
   pull_request:
     paths:
       - "src/lib/library-paid*"
