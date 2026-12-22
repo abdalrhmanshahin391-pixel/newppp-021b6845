@@ -797,7 +797,7 @@ day (`free_talk_seconds`, `free_talk_period = 'daily'`) and Groq AI requests a m
   and #2b6df0, here with a 5px white edge like a sticker so she reads on the dark page; what floats
   round her is #8fb2ff. Up to 530px wide on a laptop and a lying iPad; about 320px on an upright iPad
   (the words keep to 440px beside her); on a phone 290px, between the words and the card. Mirrored
-  place in Arabic. Decorative (hidden from screen readers), fetched after the page, its place kept
+  place right to left. Decorative (hidden from screen readers), fetched after the page, its place kept
   from the start, stopped while off the screen; each visit starts with the other film. Reduced motion:
   one still picture. The billing switch, when there is a choice, sits under the lead.
 - A one-line lead under «Plans and pricing»; the billing switch only when there is a choice.

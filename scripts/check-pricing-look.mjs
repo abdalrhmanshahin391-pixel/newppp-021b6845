@@ -1,7 +1,7 @@
 // The pricing page, offline: the real route and its cards, with sample plans shaped like the live
 // ones (Free, Uzywa, Plus, Pro, Max, Books Reader, the three Uzywa Lite plans, the Emith
 // top-up, extra call time), first "With voice", then "Without voice". The two add-on cards are also
-// saved on their own, in English and in Arabic. Then Emith's two films beside the title. Sign-in, the header and the server calls are fixtures; nothing reaches the network. Saves screenshots at 390, 768, 1194 and
+// saved on their own. Then Emith's two films beside the title. Sign-in, the header and the server calls are fixtures; nothing reaches the network. Saves screenshots at 390, 768, 1194 and
 // 1280 to output/pricing-preview and fails on page errors, sideways scrolling or remote requests.
 // Run: PLAYWRIGHT_MODULE=… node scripts/check-pricing-look.mjs   (--serve to open it by hand)
 import { build } from "esbuild";
@@ -324,60 +324,21 @@ try {
     assert.deepEqual(remote, [], `${engine} ${width} remote requests`);
     await page.close();
   }
-  // The site in Arabic: the box in Arabic, right to left, at phone and laptop size.
-  for (const width of [390, 1280]) {
-    const page = await browser.newPage({ viewport: { width, height: 900 } });
-    const errors = [];
-    page.on("pageerror", (error) => errors.push(error.message));
+  // The site is English only (Dec 2026): an old Arabic link still opens it in English, left to right.
+  {
+    const page = await browser.newPage({ viewport: { width: 390, height: 900 } });
     await page.goto(origin + "/pricing?lang=ar");
     const cost = page.locator(".pr-ec");
     await cost.waitFor();
-    await page.evaluate(() => document.fonts.ready);
-    await page.waitForTimeout(400);
-    assert.equal(await cost.getAttribute("dir"), "rtl", "the box right to left in Arabic");
-    assert.match(await cost.locator("h2").innerText(), /طلب كامل/, "the box in Arabic");
-    assert.equal(
-      await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
-      false,
-      `${engine} ${width} sideways scroll in Arabic`,
-    );
-    await cost.screenshot({ path: resolve(out, `${engine}-${width}-ar-emith-cost.png`) });
-    await page.screenshot({ path: resolve(out, `${engine}-${width}-ar-top.png`) });
-    if (process.env.PRINT_PREVIEW && engine === "chromium") {
-      const jpg = await cost.screenshot({ type: "jpeg", quality: 70 });
-      console.log(`PREVIEW ${width}-ar-emith-cost ${jpg.toString("base64")}`);
-      const top = await page.screenshot({ type: "jpeg", quality: 62 });
-      console.log(`PREVIEW ${width}-ar-top ${top.toString("base64")}`);
-    }
-    // The two add-ons in Arabic too.
-    const arTime = page.locator(".et").nth(1);
-    assert.equal(
-      (await arTime.getByRole("heading", { level: 2 }).textContent())?.trim(),
-      "وقت مكالمات إضافي",
-    );
-    await arTime.getByRole("button", { name: "ساعة أكثر" }).click();
-    await arTime.getByRole("button", { name: "ساعة أكثر" }).click();
-    assert.equal((await arTime.locator(".et-price b").textContent())?.trim(), "$9");
-    await page.waitForTimeout(1000);
-    for (const [name, card] of [
-      ["emith", page.locator(".et").nth(0)],
-      ["time", arTime],
-    ]) {
-      await card.scrollIntoViewIfNeeded();
-      await card.screenshot({ path: resolve(out, `${engine}-${width}-ar-${name}.png`) });
-      if (process.env.PRINT_PREVIEW && engine === "chromium") {
-        const jpg = await card.screenshot({ type: "jpeg", quality: 70 });
-        console.log(`PREVIEW ${width}-ar-${name} ${jpg.toString("base64")}`);
-      }
-    }
-    assert.deepEqual(errors, [], `${engine} ${width} page errors in Arabic`);
+    assert.equal(await cost.getAttribute("dir"), "ltr", "the box in English");
+    assert.equal(await page.evaluate(() => document.documentElement.dir), "ltr");
     await page.close();
   }
   // Emith beside the title (EmithPricingFilm): she stands on the card's edge, clear of the words;
   // she moves, ducks and comes back with the other film; still off the screen and with reduced motion.
   const FILM = ".pr-film svg";
   const LINES = `${FILM} g g path`;
-  const openFilm = async (width, height, turn, query = "", options = {}) => {
+  const openFilm = async (width, height, turn, options = {}) => {
     const context = await browser.newContext({ viewport: { width, height }, ...options });
     await context.addInitScript(
       (last) => localStorage.setItem("uzywa-pricing-film", String(last)),
@@ -386,7 +347,7 @@ try {
     const page = await context.newPage();
     const errors = [];
     page.on("pageerror", (error) => errors.push(error.message));
-    await page.goto(origin + "/pricing" + query);
+    await page.goto(origin + "/pricing");
     await page.locator(`${FILM}[data-film="${turn}"] g g path`).first().waitFor({
       state: "attached",
     });
@@ -445,22 +406,24 @@ try {
   ];
   const SIZES = [
     ["phone", 390, 844, ""],
-    ["phone-ar", 390, 844, "?lang=ar"],
+    ["phone-rtl", 390, 844, "rtl"],
     ["upright", 820, 1180, ""],
     ["ipad", 1194, 834, ""],
-    ["ipad-ar", 1194, 834, "?lang=ar"],
+    ["ipad-rtl", 1194, 834, "rtl"],
     ["laptop", 1440, 860, ""],
   ];
   for (const turn of [0, 1])
     await Promise.all(
-      SIZES.map(async ([name, width, height, query]) => {
-        const { page, until, close } = await openFilm(width, height, turn, query);
+      SIZES.map(async ([name, width, height, dir]) => {
+        const { page, until, close } = await openFilm(width, height, turn);
+        // Right to left, her place is mirrored.
+        if (dir) await page.evaluate((to) => (document.documentElement.dir = to), dir);
         const look = await place(page);
         const told = `${engine} ${name}: ${JSON.stringify(look)}`;
         assert.ok(look.inside && !look.sideways && look.over === 0, told);
         assert.ok(Math.abs(look.gap + 1) < 1.5, "she stands on the card: " + told);
         assert.ok(look.width > (width < 1000 ? 250 : 500), told);
-        if (width >= 768) assert.equal(look.side, query ? "left" : "right", told);
+        if (width >= 768) assert.equal(look.side, dir ? "left" : "right", told);
         for (const at of name.startsWith("ipad") ? MOMENTS[turn] : MOMENTS[turn].slice(0, 1)) {
           await until(at);
           await keep(page, `${name}-${turn + 1}-${at}`);
@@ -516,7 +479,7 @@ try {
     await close();
   }
   for (const turn of [0, 1]) {
-    const { page, close } = await openFilm(1194, 834, turn, "", { reducedMotion: "reduce" });
+    const { page, close } = await openFilm(1194, 834, turn, { reducedMotion: "reduce" });
     const first = await picture(page);
     assert.ok(first.length > 5000, "a full picture");
     await page.waitForTimeout(700);
