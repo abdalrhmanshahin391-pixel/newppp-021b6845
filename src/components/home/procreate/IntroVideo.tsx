@@ -43,7 +43,8 @@ const WORDS = {
  * On a mouse, the pointer becomes a "Play with sound" pill. When the film ends with its sound on,
  * it goes on silently from the start.
  *
- * Nothing is downloaded but the poster until the card is on screen. Reduced motion (or Save-Data):
+ * Nothing is downloaded but the poster until the card is on screen (the video has no files before
+ * that: not every browser keeps to `preload="none"`). Reduced motion (or Save-Data):
  * no growing and nothing plays by itself; the poster waits for a press.
  */
 export function IntroVideo() {
@@ -60,6 +61,8 @@ export function IntroVideo() {
   const heard = useRef(false);
   const [still, setStill] = useState(false);
   const [tall, setTall] = useState<boolean | null>(null);
+  /** The card has come on screen: from here on the video has its files. */
+  const [reached, setReached] = useState(false);
   const [playing, setPlaying] = useState(true);
   const [sound, setSound] = useState(false);
   const [drawn, setDrawn] = useState(false);
@@ -89,7 +92,7 @@ export function IntroVideo() {
   const run = useRef(() => {});
   run.current = () => {
     const video = film.current;
-    if (!video) return;
+    if (!video?.childElementCount) return;
     if (!wanted.current || !inView.current || document.hidden) {
       video.pause();
       return;
@@ -122,6 +125,7 @@ export function IntroVideo() {
     if (!el || !video || tall === null) return;
     const seen = new IntersectionObserver(
       ([entry]) => {
+        if (entry.isIntersecting) setReached(true);
         const share = entry.intersectionRatio;
         const next = entry.isIntersecting && (inView.current ? share > 0.15 : share >= 0.35);
         if (next === inView.current) return;
@@ -141,11 +145,16 @@ export function IntroVideo() {
     };
   }, [tall]);
 
+  // The files are in: start, if the card is already far enough up the screen.
+  useEffect(() => {
+    if (reached) run.current();
+  }, [reached]);
+
   // A phone turned on its side: the other cut carries on from the same moment.
   const loaded = useRef<boolean | null>(null);
   useEffect(() => {
     const video = film.current;
-    if (!video || tall === null) return;
+    if (!video || !reached || tall === null) return;
     const turned = loaded.current !== null && loaded.current !== tall;
     loaded.current = tall;
     if (!turned) return;
@@ -155,7 +164,7 @@ export function IntroVideo() {
     if (at > 0) {
       video.addEventListener("loadedmetadata", () => (video.currentTime = at), { once: true });
     }
-  }, [tall]);
+  }, [reached, tall]);
 
   // The card grows with the scroll and catches up over a second; the pointer's pill follows.
   useEffect(() => {
@@ -353,7 +362,7 @@ export function IntroVideo() {
             onPlaying={() => setDrawn(true)}
             onEnded={onEnded}
           >
-            {tall !== null && (
+            {reached && tall !== null && (
               <>
                 <source key={`${base}.mp4`} src={`${base}.mp4`} type="video/mp4" />
                 <source
