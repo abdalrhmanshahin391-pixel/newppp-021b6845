@@ -1,0 +1,205 @@
+@unit 34 | الدراسة والتدريب | Studies and training
+
+@words W1 | الجامعة والدراسة | University and studies
+une formation | تأهيل، دراسة مهنية | training, course | Il suit une formation d'infirmier. | يدرس ليصبح ممرضًا. | He's training to be a nurse. | 🎓
+une matière | مادة دراسية | school subject | L'histoire est une matière passionnante. | التاريخ مادة شيّقة. | History is a fascinating subject. | 📚
+un devoir | واجب | homework, duty | J'ai un devoir à rendre demain. | عندي واجب يجب تسليمه غدًا. | I have homework to hand in tomorrow. | 📝
+une bourse | منحة دراسية | scholarship, grant | Elle a obtenu une bourse d'études. | حصلت على منحة دراسية. | She got a scholarship. | 💶
+les frais d'inscription | رسوم التسجيل | registration fees | Les frais d'inscription ont augmenté. | ارتفعت رسوم التسجيل. | Registration fees have gone up. | 🧾
+la rentrée | بداية العام الدراسي | start of the school year | La rentrée a lieu en septembre. | تبدأ الدراسة في أيلول. | The school year starts in September. | 🎒
+un cours du soir | درس مسائي | evening class | Je suis un cours du soir en anglais. | أتابع درسًا مسائيًا في الإنجليزية. | I'm taking an evening class in English. | 🌙
+une réponse | جواب | answer | Il attend une réponse de l'université. | ينتظر جوابًا من الجامعة. | He's waiting for an answer from the university. | 📩
+réviser | يراجع | to revise | Je dois réviser pour l'examen. | عليّ أن أراجع من أجل الامتحان. | I have to revise for the exam. | 🔁
+échouer | يرسب، يفشل | to fail | On peut échouer et recommencer. | يمكن أن نفشل ونبدأ من جديد. | You can fail and start again. | 📉
+obtenir | يحصل على | to obtain | Il espère obtenir son diplôme en juin. | يأمل أن يحصل على شهادته في حزيران. | He hopes to get his degree in June. | 🏅
+exigeant | صارم، كثير المطالب | demanding | Ce professeur est exigeant mais juste. | هذا الأستاذ صارم لكنه عادل. | This teacher is demanding but fair. | 📏
+* J'ai {échoué} une fois, puis j'ai réussi. | فشلت مرة ثم نجحت. | I failed once, then I passed.
+* Sa {matière} préférée, c'est la physique. | مادته المفضلة هي الفيزياء. | His favourite subject is physics.
+* Avec cette {bourse}, je peux étudier à Lyon. | بهذه المنحة أستطيع أن أدرس في ليون. | With this scholarship I can study in Lyon.
+* Nous avons {révisé} toute la nuit. | راجعنا طوال الليل. | We revised all night.
+* C'est bientôt la {rentrée} ! | اقتربت بداية العام الدراسي! | It's nearly back-to-school time!
+* Elle a {obtenu} la meilleure note. | حصلت على أفضل علامة. | She got the best mark.
+
+@lesson S1 | Choisir ses études | اختيار الدراسة | Choosing what to study
+intro | نتكلم عن خياراتنا: ماذا ندرس؟ ولماذا؟ وماذا نفعل إذا غيّرنا رأينا؟ | We talk about our choices: what to study, why, and what to do if we change our mind.
+sum | Je voudrais m'inscrire en droit. / Je me suis réorienté. / Ça ouvre des portes. | Je voudrais m'inscrire en droit. / Je me suis réorienté. / Ça ouvre des portes.
+# Qu'est-ce que tu fais comme études ? | ماذا تدرس؟ | What are you studying?
+rule | التخصص مع en: être en droit، en médecine. أو مع faire: faire des études de droit. | The field with en: être en droit, en médecine. Or with faire: faire des études de droit.
+rule | السنة: Je suis en deuxième année. | The year: Je suis en deuxième année.
+- être en deuxième année | في السنة الثانية | to be in second year
+- faire des études de droit | يدرس الحقوق | to study law
+- s'inscrire à la fac | يسجّل في الجامعة | to enrol at university
+- un cursus | مسار دراسي | a course of study
+- se réorienter | يغيّر تخصصه | to change course
+> Je suis en troisième année de médecine. | أنا في السنة الثالثة في الطب. | I'm in my third year of medicine.
+> J'ai commencé en biologie, puis je me suis réorienté. | بدأت بالأحياء ثم غيّرت تخصصي. | I started in biology, then I changed course.
+? Je suis ___ deuxième année. | en / à / sur | السنة الدراسية مع en. | The year of study goes with en.
+? Elle ___ des études de droit. | fait / va / est | العبارة: faire des études de. | The phrase: faire des études de.
+? Il veut s'inscrire ___ la fac de lettres. | à / en / sur | s'inscrire à. | s'inscrire à.
+? La biologie ne me plaisait plus, je me suis ___. | réorienté / inscrit / révisé | غيّر التخصص: se réorienter. | To change course: se réorienter.
+? Vous êtes en ___ année ? – En première ! | quelle / quel / combien | année مؤنث: quelle. | année is feminine: quelle.
+? Les études de médecine ___ longtemps. | durent / dure / durer | الفاعل جمع. | The subject is plural.
+# Pour quoi faire ? | ماذا ستفعل بها؟ | What for?
+rule | الهدف: Je voudrais devenir… Ça mène à… Il y a des débouchés. | The aim: Je voudrais devenir… Ça mène à… Il y a des débouchés.
+rule | الحماس: être passionné par، s'intéresser à. | Enthusiasm: être passionné par, s'intéresser à.
+- des débouchés | فرص عمل بعد الدراسة | job prospects
+- Ça mène à quoi ? | إلى ماذا تؤدي؟ | What does it lead to?
+- s'intéresser à | يهتم بـ | to be interested in
+- être passionné par | شغوف بـ | to be passionate about
+> C'est une formation courte avec beaucoup de débouchés. | هذه دراسة قصيرة وفرص العمل بعدها كثيرة. | It's a short course with plenty of job prospects.
+> Elle s'intéresse à l'histoire depuis l'enfance. | تهتم بالتاريخ منذ الطفولة. | She has been interested in history since childhood.
+? Je m'intéresse ___ l'informatique. | à / de / pour | s'intéresser à. | s'intéresser à.
+? Il est passionné ___ la mer. | par / à / en | passionné par. | passionné par.
+? Avec ce diplôme, il y a beaucoup de ___. | débouchés / lacunes / rentrées | فرص عمل: débouchés. | Job prospects: débouchés.
+? Je voudrais ___ professeur. | devenir / devient / devenu | بعد je voudrais مصدر. | After je voudrais, an infinitive.
+? Cette formation offre plusieurs ___. | débouchés / débouché / déboucher | بعد plusieurs جمع. | After plusieurs, a plural.
+? Ça ___ à quel métier, ces études ? | mène / mènes / mener | إلى ماذا تؤدي: mener à. | What it leads to: mener à.
+
+@words W2 | التعلم والتقدم | Learning and progress
+une compétence | مهارة، كفاءة | skill | Parler arabe est une compétence utile. | التكلم بالعربية مهارة مفيدة. | Speaking Arabic is a useful skill. | 🧩
+une méthode | طريقة | method | Trouve une méthode qui te convient. | جد طريقة تناسبك. | Find a method that suits you. | 🧭
+un résultat | نتيجة | result | C'est un résultat encourageant. | هذه نتيجة مشجعة. | It's an encouraging result. | 📊
+une lacune | نقص في المعرفة | gap (in knowledge) | J'ai une lacune en grammaire. | عندي نقص في القواعد. | I have a gap in my grammar. | 🕳️
+un soutien | دعم | support | Elle cherche un soutien en maths. | تبحث عن دعم في الرياضيات. | She's looking for extra help in maths. | 🤝
+la concentration | التركيز | concentration | Le bruit gêne la concentration. | الضجيج يعيق التركيز. | Noise disturbs concentration. | 🎯
+progresser | يتقدم | to make progress | Tu vas progresser rapidement. | ستتقدم بسرعة. | You'll make progress quickly. | 📈
+retenir | يحفظ، يتذكر | to remember, to retain | Je n'arrive pas à retenir ces dates. | لا أستطيع حفظ هذه التواريخ. | I can't remember these dates. | 🧠
+se décourager | يفقد الحماس | to get discouraged | Il ne faut pas se décourager. | يجب ألا نفقد الحماس. | You mustn't get discouraged. | 😮‍💨
+s'améliorer | يتحسن | to improve | Son accent va s'améliorer. | ستتحسن لهجته. | His accent will improve. | ✨
+doué | موهوب | gifted | Son frère est doué en dessin. | أخوه موهوب في الرسم. | His brother is gifted at drawing. | 🎨
+approfondi | معمّق | in-depth | C'est un travail approfondi. | هذا عمل معمّق. | It's an in-depth piece of work. | 🔬
+* Mes {résultats} se sont {améliorés}. | تحسنت نتائجي. | My results have improved.
+* Il a {progressé} grâce à une bonne {méthode}. | تقدّم بفضل طريقة جيدة. | He made progress thanks to a good method.
+* Je {retiens} mieux en écrivant. | أحفظ أفضل عندما أكتب. | I remember better when I write things down.
+* Elle s'est {découragée} après deux semaines. | فقدت حماسها بعد أسبوعين. | She got discouraged after two weeks.
+* Cette {compétence} est très demandée. | هذه المهارة مطلوبة جدًا. | This skill is in great demand.
+* Sans {concentration}, on n'apprend rien. | بلا تركيز لا نتعلم شيئًا. | Without concentration you learn nothing.
+
+@lesson G1 | Le subjonctif : la formation | صيغة subjonctif: كيف نبنيها | The subjunctive: how to form it
+intro | بعد «يجب أن» و«أريد أن» يتغيّر شكل الفعل الثاني، كالمضارع المنصوب بعد «أن». | After phrases like “it is necessary that”, the second verb changes form. This is the subjunctive.
+sum | جذر ils + e، es، e، ions، iez، ent: que je parle، que tu finisses. الشاذ: sois، aie، aille، fasse. | The ils stem + e, es, e, ions, iez, ent: que je parle, que tu finisses. Irregular: sois, aie, aille, fasse.
+# que je parle, que tu finisses | أن أتكلم، أن تنهي | that I speak, that you finish
+rule | نأخذ ils في المضارع ونحذف -ent: ils finissent ← finiss- + e ← que je finisse. | Take the ils form and drop -ent: ils finissent → finiss- + e → que je finisse.
+rule | النهايات: -e، -es، -e، -ions، -iez، -ent. | Endings: -e, -es, -e, -ions, -iez, -ent.
+rule | مع nous وvous يشبه imparfait: que nous prenions، que vous veniez. | With nous and vous it looks like the imparfait: que nous prenions, que vous veniez.
+- que je parte | أن أغادر | that I leave
+- que tu prennes | أن تأخذ | that you take
+- qu'il vienne | أن يأتي | that he come
+- que nous finissions | أن ننهي | that we finish
+- que vous buviez | أن تشربوا | that you drink
+> Il faut que tu prennes le bus de sept heures. | يجب أن تأخذ حافلة السابعة. | You have to take the seven o'clock bus.
+> Il faut que nous finissions ce projet ce soir. | يجب أن ننهي هذا المشروع هذا المساء. | We have to finish this project tonight.
+? Il faut que je ___ maintenant. | parte / pars / partir | ils partent ← parte. | ils partent → parte.
+? Il faut que tu ___ ce livre. | lises / lis / lire | ils lisent ← lises. | ils lisent → lises.
+? Il faut qu'elle ___ ce médicament. | prenne / prend / prendre | ils prennent ← prenne. | ils prennent → prenne.
+? Il faut que nous ___ plus tôt. | venions / venons / venir | nous: -ions. | nous: -ions.
+? Il faut que vous ___ la porte. | fermiez / fermez / fermer | vous: -iez. | vous: -iez.
+? Il faut qu'ils ___ la vérité. | disent / diront / dire | ils: -ent. | ils: -ent.
+# que je sois, que j'aie, que j'aille | أكون، يكون عندي، أذهب | be, have, go
+rule | être: sois، sois، soit، soyons، soyez، soient. avoir: aie، aies، ait، ayons، ayez، aient. | être: sois, sois, soit, soyons, soyez, soient. avoir: aie, aies, ait, ayons, ayez, aient.
+rule | aller: que j'aille. faire: que je fasse. pouvoir: que je puisse. savoir: que je sache. | aller: que j'aille. faire: que je fasse. pouvoir: que je puisse. savoir: que je sache.
+- que je sois | أن أكون | that I be
+- qu'il ait | أن يكون عنده | that he have
+- que tu ailles | أن تذهب | that you go
+- que nous fassions | أن نفعل | that we do
+- qu'elle puisse | أن تستطيع | that she be able to
+> Il faut que je sois à l'université à neuf heures. | يجب أن أكون في الجامعة في التاسعة. | I have to be at the university at nine.
+> Il faut que tu ailles voir le directeur. | يجب أن تذهب لترى المدير. | You need to go and see the director.
+? Il faut que tu ___ patient. | sois / es / soit | être مع tu: sois. | être with tu: sois.
+? Il faut qu'elle ___ du courage. | ait / a / aie | avoir مع elle: ait. | avoir with elle: ait.
+? Il faut que j'___ à la banque. | aille / vais / aie | aller: que j'aille. | aller: que j'aille.
+? Il faut que vous ___ attention. | fassiez / faites / faisiez | faire ← fass-. | faire → fass-.
+? Il faut que tout le monde ___ entendre. | puisse / peut / puissent | tout le monde مفرد. | tout le monde is singular.
+? Il faut que vous ___ à l'heure. | soyez / êtes / soyiez | être مع vous: soyez. | être with vous: soyez.
+
+@lesson G2 | Vouloir que, il faut que | أريد أن، يجب أن | Wanting and needing
+intro | متى نستعمل subjonctif؟ عندما يريد شخص أو يطلب أن يفعل شخص آخر شيئًا. | When do we use it? When one person wants or asks for someone else to do something.
+sum | Je veux que tu viennes. شخصان ← que + subjonctif. شخص واحد ← مصدر: Je veux venir. | Je veux que tu viennes. Two people → que + subjonctif. One person → infinitive: Je veux venir.
+# Je veux que tu viennes. | أريد أن تأتي | I want you to come
+rule | الإرادة: vouloir que، souhaiter que، aimer mieux que، demander que + subjonctif. | Will: vouloir que, souhaiter que, aimer mieux que, demander que + subjonctif.
+rule | فاعل واحد = مصدر: Je veux partir. فاعلان = que: Je veux que tu partes. | One subject = infinitive: Je veux partir. Two subjects = que: Je veux que tu partes.
+- Je veux partir. | أريد أن أغادر. | I want to leave.
+- Je veux que tu partes. | أريد أن تغادر أنت. | I want you to leave.
+- Elle souhaite que… | تتمنى أن... | She would like … to
+- J'aimerais que… | أودّ أن... | I'd like … to
+> Mes parents veulent que je fasse des études. | يريد والداي أن أدرس في الجامعة. | My parents want me to go to university.
+> J'aimerais que tu m'expliques cette règle. | أودّ أن تشرح لي هذه القاعدة. | I'd like you to explain this rule to me.
+? Je veux que tu ___ avec moi. | viennes / viens / venir | فاعلان: que + subjonctif. | Two subjects: que + subjonctif.
+? Je veux ___ tôt demain. | me lever / que je me lève / me lève | فاعل واحد: مصدر. | One subject: infinitive.
+? Le professeur demande que nous ___ à l'heure. | soyons / sommes / être | demander que + subjonctif. | demander que + subjonctif.
+? Elle souhaite que son fils ___ médecin. | devienne / devient / devenir | souhaiter que + subjonctif. | souhaiter que + subjonctif.
+? Nous voulons ___ la vérité. | savoir / que nous sachions / sachions | فاعل واحد: مصدر. | One subject: infinitive.
+? J'aimerais que vous ___ moins de bruit. | fassiez / faites / faire | aimer que + subjonctif. | aimer que + subjonctif.
+# Il est important que… | من المهم أن... | It is important that…
+rule | الضرورة: il faut que، il est important que، il vaut mieux que + subjonctif. | Necessity: il faut que, il est important que, il vaut mieux que + subjonctif.
+rule | للجميع بلا شخص محدد: il faut + مصدر: Il faut réviser. | For people in general: il faut + infinitive: Il faut réviser.
+- il est important que | من المهم أن | it's important that
+- il vaut mieux que | من الأفضل أن | it's better that
+- il est temps que | حان الوقت أن | it's time that
+- il suffit que | يكفي أن | it's enough that
+> Il vaut mieux que tu attendes la réponse. | من الأفضل أن تنتظر الجواب. | You'd better wait for the answer.
+> Il est temps que nous rentrions. | حان الوقت أن نعود. | It's time we went home.
+? Il est important que tu ___ tous les jours. | révises / réviser / réviseras | il est important que + subjonctif. | il est important que + subjonctif.
+? Il vaut mieux ___ avant de répondre. | réfléchir / que réfléchir / réfléchisse | كلام عام: مصدر. | In general: infinitive.
+? Il est temps que tu ___ une décision. | prennes / prends / prendre | il est temps que + subjonctif. | il est temps que + subjonctif.
+? Il suffit que vous ___ ici. | signiez / signez / signer | vous: -iez. | vous: -iez.
+? Il faut ___ pour réussir. | travailler / que travailler / travaille | كلام عام: مصدر. | In general: infinitive.
+? Il faut que nous ___ une solution. | trouvions / trouvons / trouver | nous: -ions. | nous: -ions.
+
+@lesson R1 | Le phare de Kerlann (2) : La mairie | منارة كيرلان (2): البلدية | The Kerlann lighthouse (2)
+intro | رئيسة البلدية تستقبل ياسمين بابتسامة، ثم تطلب منها شيئًا غريبًا. | The mayor welcomes Yasmine with a smile, then asks her for something odd.
+sum | لا يريدون أن تسأل عن سنة 1987. لكن صورة على الجدار تقول شيئًا آخر. | They don't want her asking about 1987. But a photo on the wall tells another story.
+# Chez la maire | عند رئيسة البلدية | At the mayor's office
+rule | اقرأ وابحث عن que + subjonctif: من يريد؟ وماذا يريد؟ | Read and find que + subjonctif: who wants what?
+- la maire | رئيسة البلدية | the mayor
+- remuer le passé | ينبش الماضي | to rake up the past
+- un cadre | إطار صورة | a frame
+- effacer | يمحو | to erase
+> Anne Morvan, la maire, a offert un café à Yasmine. | قدّمت آن مورفان، رئيسة البلدية، قهوة لياسمين. | Anne Morvan, the mayor, offered Yasmine a coffee.
+> « Je suis ravie que vous écriviez sur notre île », a-t-elle dit. | قالت: «يسعدني أن تكتبي عن جزيرتنا». | “I'm delighted you're writing about our island,” she said.
+> « Mais il vaut mieux que vous ne parliez pas de 1987. » | «لكن من الأفضل ألا تتكلمي عن سنة 1987». | “But it's better if you don't mention 1987.”
+> « Pourquoi ? – Il faut que les gens vivent en paix. À quoi bon remuer le passé ? » | «لماذا؟ – يجب أن يعيش الناس بسلام. ما الفائدة من نبش الماضي؟» | “Why?” “People must live in peace. What's the point of raking up the past?”
+> Au mur, il y avait une vieille photo : trois hommes devant le phare. | على الجدار كانت صورة قديمة: ثلاثة رجال أمام المنارة. | On the wall there was an old photo: three men in front of the lighthouse.
+> Sous le cadre, on lisait seulement deux noms. Quelqu'un avait effacé le troisième. | تحت الإطار اسمان فقط. كان أحدهم قد محا الثالث. | Under the frame there were only two names. Someone had rubbed out the third.
+> « Votre bateau part samedi, a dit la maire. Il faut que vous le preniez. » | قالت رئيسة البلدية: «سفينتك تغادر يوم السبت. يجب أن تركبيها». | “Your boat leaves on Saturday,” said the mayor. “You need to be on it.”
+? Anne Morvan est ___ de l'île. | la maire / la gardienne / la journaliste | Anne Morvan, la maire. | Anne Morvan, la maire.
+? La maire préfère que Yasmine ne parle pas ___. | de 1987 / du café / des touristes | que vous ne parliez pas de 1987. | que vous ne parliez pas de 1987.
+? Sur la photo, on voit ___. | trois hommes / deux femmes / un bateau | trois hommes devant le phare. | trois hommes devant le phare.
+? Sous la photo, il y a ___ noms. | deux / trois / onze | seulement deux noms. | seulement deux noms.
+? Quelqu'un a ___ le troisième nom. | effacé / ajouté / oublié | avait effacé le troisième. | avait effacé le troisième.
+? La maire veut que Yasmine parte ___. | samedi / vendredi / dimanche | Votre bateau part samedi. | Votre bateau part samedi.
+# Demander sans ordonner | نطلب بلا أمر | Asking without ordering
+rule | ألطف من Il faut: Il vaudrait mieux que… Ce serait bien que… | Softer than Il faut: Il vaudrait mieux que… Ce serait bien que…
+rule | À quoi bon + مصدر ? = ما الفائدة من...؟ | À quoi bon + infinitive ? = what's the point of…?
+- il vaudrait mieux que | من الأفضل أن (ألطف) | it would be better if
+- À quoi bon ? | ما الفائدة؟ | What's the point?
+- être ravi que | سعيد جدًا أن | to be delighted that
+- vivre en paix | يعيش بسلام | to live in peace
+> Ce serait bien que tu lui téléphones. | سيكون جيدًا أن تتصل به. | It would be good if you called him.
+> À quoi bon se fâcher ? | ما الفائدة من الغضب؟ | What's the point of getting angry?
+? À ___ bon attendre ? | quoi / qui / que | العبارة: à quoi bon. | The phrase: à quoi bon.
+? Il vaudrait mieux que tu ___ la vérité. | dises / dis / diras | que + subjonctif. | que + subjonctif.
+? Je suis ravi que vous ___ là. | soyez / êtes / serez | المشاعر + que + subjonctif. | Feelings + que + subjonctif.
+? Il n'aime pas ___ le passé. | remuer / remue / remué | بعد aimer مصدر. | After aimer, an infinitive.
+? Quelqu'un a ___ mon nom de la liste ! | effacé / offert / vécu | محا: effacer. | Rubbed out: effacer.
+
+@lesson Q1 | Révision : unité 34 | مراجعة الوحدة 34 | Review: unit 34
+intro | مراجعة الدراسة وsubjonctif بعد الإرادة والضرورة. | Review of studies and the subjonctif after will and necessity.
+sum | راجعنا الوحدة 34. التالي: الأحلام والمال، وsi + imparfait. | Unit 34 reviewed. Next: dreams and money, with si + imparfait.
+words
+# Subjonctif ou infinitif ? | أي صيغة؟ | Which form?
+rule | فاعلان: que + subjonctif. فاعل واحد أو كلام عام: مصدر. | Two subjects: que + subjonctif. One subject or a general statement: infinitive.
+- Je veux que tu saches. | أريد أن تعرف. | I want you to know.
+- Je veux savoir. | أريد أن أعرف. | I want to know.
+- Il faut que ça marche ! | يجب أن ينجح هذا! | It has to work!
+- Il faut essayer. | يجب أن نجرب. | You have to try.
+> Il est important que chacun ait sa chance. | من المهم أن تكون لكل واحد فرصته. | It's important that everyone has a chance.
+> J'aimerais que nous allions voir cette école ensemble. | أودّ أن نذهب معًا لنرى هذه المدرسة. | I'd like us to go and see this school together.
+? Il faut que tu ___ tes devoirs. | fasses / fais / faire | faire ← fass-. | faire → fass-.
+? Je voudrais que mes enfants ___ heureux. | soient / sont / être | être مع ils: soient. | être with ils: soient.
+? Elle a ___ une bourse pour étudier au Canada. | obtenu / échoué / révisé | حصلت على: obtenu. | Got: obtenu.
+? Il veut ___ avocat. | devenir / qu'il devienne / devienne | فاعل واحد: مصدر. | One subject: infinitive.
+? Tu t'intéresses ___ l'art ? | à / de / en | s'intéresser à. | s'intéresser à.
+? Il faut qu'on ___ : il est tard. | y aille / y va / y aller | aller: qu'on aille. | aller: qu'on aille.
+? J'ai raté le premier test, mais mes notes se sont ___. | améliorées / amélioré / améliorer | notes مؤنث جمع مع être. | notes is feminine plural, with être.
+? Il vaut mieux que vous ___ la réponse. | attendiez / attendez / attendre | vous: -iez. | vous: -iez.

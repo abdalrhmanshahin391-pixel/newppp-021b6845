@@ -1,0 +1,197 @@
+@unit 48 | مراجعة B1 والاختبار | B1 review and final test
+
+@words W1 | أدوات الربط | Linking words
+en effet | فعلًا، لأن | indeed | Il est absent ; en effet, il est malade. | هو غائب، فعلًا هو مريض. | He's away; he is in fact ill. | ✔️
+d'ailleurs | وبالمناسبة، ثم إن | besides, by the way | Je n'ai pas faim ; d'ailleurs, il est tard. | لست جائعًا، ثم إن الوقت متأخر. | I'm not hungry; besides, it's late. | ➕
+en revanche | في المقابل | on the other hand | Il lit peu ; en revanche, il écrit beaucoup. | يقرأ قليلًا، وفي المقابل يكتب كثيرًا. | He reads little; on the other hand, he writes a lot. | ↔️
+par conséquent | وبالتالي | consequently | Il a menti ; par conséquent, je pars. | كذب، وبالتالي سأرحل. | He lied; consequently, I'm leaving. | ➡️
+non seulement | ليس فقط | not only | C'est non seulement beau, mais aussi utile. | هذا ليس جميلًا فقط بل مفيد أيضًا. | It's not only beautiful but also useful. | 🔗
+quant à | أما بالنسبة إلى | as for | Paul part ; quant à moi, je reste. | بول يغادر، أما أنا فأبقى. | Paul is leaving; as for me, I'm staying. | 👉
+tant que | طالما | as long as | Reste tant que tu veux. | ابقَ طالما تريد. | Stay as long as you like. | ⏳
+à mesure que | كلما، بالتدريج مع | as | Le vent tombe à mesure que la nuit avance. | تهدأ الريح كلما تقدم الليل. | The wind drops as the night goes on. | 📈
+notamment | خصوصًا، ومنها | notably, in particular | Il aime l'art, notamment la peinture. | يحب الفن، وخصوصًا الرسم. | He loves art, painting in particular. | 🔍
+autrement dit | بعبارة أخرى | in other words | Il a refusé ; autrement dit, c'est fini. | رفض، بعبارة أخرى انتهى الأمر. | He refused; in other words, it's over. | 🗣️
+pourvu que | بشرط أن، عسى أن | provided that | Viens, pourvu que tu sois calme. | تعال بشرط أن تكون هادئًا. | Come, provided you're calm. | 🤞
+en résumé | باختصار | in short | En résumé, tout le monde est d'accord. | باختصار الجميع متفقون. | In short, everyone agrees. | 📝
+* {Quant} à ta sœur, elle a tout compris. | أما أختك فقد فهمت كل شيء. | As for your sister, she understood everything.
+* {Tant} que je vivrai, je me souviendrai. | سأتذكر طالما أنا حي. | As long as I live, I'll remember.
+* Il parle plusieurs langues, {notamment} le turc. | يتكلم عدة لغات، ومنها التركية. | He speaks several languages, Turkish in particular.
+* Le magasin est petit ; {en revanche}, il est bon marché. | المحل صغير، وفي المقابل هو رخيص. | The shop is small; on the other hand, it's cheap.
+* La route est bloquée ; {par conséquent}, nous serons en retard. | الطريق مغلق، وبالتالي سنتأخر. | The road is blocked; we'll therefore be late.
+* {En résumé}, il faut agir vite. | باختصار يجب أن نتصرف بسرعة. | In short, we must act fast.
+
+@lesson S1 | Faire un exposé | تقديم عرض | Giving a talk
+intro | نقدّم موضوعًا أمام الناس: مقدمة، نقاط واضحة، خاتمة، وأسئلة. | We give a short talk: introduction, clear points, conclusion and questions.
+sum | Je vais vous parler de… / Premièrement… Deuxièmement… / Pour conclure… / Merci de votre attention. | Je vais vous parler de… / Premièrement… Deuxièmement… / Pour conclure… / Merci de votre attention.
+# Commencer et structurer | نبدأ وننظم | Starting and structuring
+rule | المقدمة: Je vais vous parler de… Mon exposé comporte trois parties. | The introduction: Je vais vous parler de… Mon exposé comporte trois parties.
+rule | الانتقال: Passons maintenant à… Venons-en à… | Moving on: Passons maintenant à… Venons-en à…
+- un exposé | عرض شفهي | a talk
+- comporter | يتضمن | to consist of
+- premièrement | أولًا | firstly
+- passons à | لننتقل إلى | let's move on to
+- comme je l'ai dit | كما قلت | as I said
+> Mon exposé comporte deux parties : les causes et les solutions. | يتضمن عرضي قسمين: الأسباب والحلول. | My talk has two parts: the causes and the solutions.
+> Passons maintenant au deuxième point. | لننتقل الآن إلى النقطة الثانية. | Let's now move on to the second point.
+? Je vais vous parler ___ réchauffement climatique. | du / au / le | parler de + le = du. | parler de + le = du.
+? Mon exposé ___ trois parties. | comporte / comportent / comporter | الفاعل mon exposé. | The subject is mon exposé.
+? Passons maintenant ___ deuxième point. | au / du / le | passer à + le = au. | passer à + le = au.
+? ___, je présenterai le problème ; deuxièmement, les solutions. | Premièrement / Enfin / Pourtant | الترتيب: premièrement. | Order: premièrement.
+? Comme je ___ dit, le temps presse. | l'ai / le / lui ai | العبارة: comme je l'ai dit. | The phrase: comme je l'ai dit.
+? Ce graphique ___ que les prix augmentent. | montre / montrent / montré | الفاعل ce graphique. | The subject is ce graphique.
+# Conclure et répondre | نختم ونجيب | Concluding and answering
+rule | الخاتمة: Pour conclure… En résumé… Merci de votre attention. | The ending: Pour conclure… En résumé… Merci de votre attention.
+rule | الأسئلة: Avez-vous des questions ? C'est une bonne question. Je n'ai pas la réponse. | Questions: Avez-vous des questions ? C'est une bonne question. Je n'ai pas la réponse.
+- pour conclure | ختامًا | to conclude
+- Merci de votre attention. | شكرًا على انتباهكم. | Thank you for your attention.
+- revenir sur un point | يعود إلى نقطة | to go back to a point
+- avoir le trac | يخاف من الجمهور | to have stage fright
+> Pour conclure, je dirais que chacun peut agir. | ختامًا أقول إن كل واحد يستطيع أن يعمل. | To conclude, I'd say that everyone can do something.
+> J'ai toujours le trac avant de parler en public. | أخاف دائمًا قبل الكلام أمام الجمهور. | I always get stage fright before speaking in public.
+? Merci ___ votre attention. | de / à / par | العبارة: merci de votre attention. | The phrase: merci de votre attention.
+? Pour ___, je répéterai une seule idée. | conclure / conclus / conclu | pour + مصدر. | pour + infinitive.
+? Pouvez-vous revenir ___ ce point ? | sur / de / pour | العبارة: revenir sur. | The phrase: revenir sur.
+? J'ai le ___ : mes mains tremblent ! | trac / truc / choc | الخوف من الجمهور: le trac. | Stage fright: le trac.
+? Avez-vous ___ questions ? | des / de / du | جمع غير محدد: des. | An indefinite plural: des.
+? C'est une question à ___ je n'avais pas pensé. | laquelle / lequel / que | question مؤنث. | question is feminine.
+
+@words W2 | النقاش والأفكار | Debate and ideas
+un argument | حجة | argument, point | C'est un argument convaincant. | هذه حجة مقنعة. | It's a convincing argument. | 💪
+un exemple | مثال | example | Donnez un exemple précis. | أعطوا مثالًا دقيقًا. | Give a specific example. | 📌
+une cause | سبب | cause | Le stress est une cause fréquente. | التوتر سبب شائع. | Stress is a common cause. | 🔥
+un effet | أثر | effect | La loi a eu un effet immédiat. | كان للقانون أثر فوري. | The law had an immediate effect. | 🎯
+un débat | نقاش | debate | On a organisé un débat à l'école. | نظمنا نقاشًا في المدرسة. | We organised a debate at school. | 🗣️
+un sondage | استطلاع | opinion poll | D'après un sondage, les gens lisent moins. | بحسب استطلاع، يقرأ الناس أقل. | According to a poll, people are reading less. | 📊
+un compromis | حل وسط | compromise | Il faut trouver un compromis. | يجب إيجاد حل وسط. | We need to find a compromise. | 🤝
+analyser | يحلل | to analyse | Il faut analyser les résultats. | يجب تحليل النتائج. | The results must be analysed. | 🔬
+critiquer | ينتقد | to criticise | Il est facile de critiquer. | من السهل أن ننتقد. | It's easy to criticise. | 👎
+approuver | يوافق على | to approve of | Je ne peux pas approuver ce choix. | لا أستطيع أن أوافق على هذا الخيار. | I can't approve of this choice. | 👍
+souligner | يشدد على | to stress, to underline | Je voudrais souligner un point. | أودّ أن أشدد على نقطة. | I'd like to stress one point. | ✍️
+pertinent | في محله | relevant | Votre exemple est pertinent. | مثالكم في محله. | Your example is relevant. | 🧷
+* Quels sont vos {arguments} ? | ما هي حججكم؟ | What are your arguments?
+* Nous avons {analysé} deux cents réponses. | حللنا مئتي جواب. | We analysed two hundred answers.
+* Le {débat} a duré jusqu'à minuit. | دام النقاش حتى منتصف الليل. | The debate went on until midnight.
+* Ses parents n'{approuvent} pas son choix. | لا يوافق والداه على خياره. | His parents don't approve of his choice.
+* Il {critique} tout, mais il ne propose rien. | ينتقد كل شيء لكنه لا يقترح شيئًا. | He criticises everything but suggests nothing.
+* Les {effets} se voient déjà. | الآثار ظاهرة من الآن. | The effects can already be seen.
+
+@lesson G1 | Les connecteurs logiques | أدوات الربط المنطقية | Logical connectors
+intro | نص جيد = أفكار مربوطة. نراجع السبب والنتيجة والتعارض والإضافة. | A good text is a chain of linked ideas. We review cause, result, contrast and addition.
+sum | السبب: car، puisque، en effet. النتيجة: donc، c'est pourquoi، par conséquent. التعارض: cependant، en revanche. | Cause: car, puisque, en effet. Result: donc, c'est pourquoi, par conséquent. Contrast: cependant, en revanche.
+# Cause et conséquence | السبب والنتيجة | Cause and result
+rule | السبب: car (كتابة)، puisque (سبب معروف)، étant donné que، en raison de + اسم. | Cause: car (written), puisque (a known reason), étant donné que, en raison de + noun.
+rule | النتيجة: donc، c'est pourquoi، par conséquent، si bien que. | Result: donc, c'est pourquoi, par conséquent, si bien que.
+- en raison de | بسبب (رسمي) | owing to
+- étant donné que | نظرًا لأن | given that
+- car | لأن (في الكتابة) | for, because
+- si bien que | بحيث أن | so that, with the result that
+> En raison de la grève, les écoles resteront fermées. | بسبب الإضراب ستبقى المدارس مغلقة. | Owing to the strike, schools will stay closed.
+> Étant donné qu'il neige, nous reportons le voyage. | نظرًا لأنها تثلج نؤجل الرحلة. | Given that it's snowing, we're postponing the trip.
+? Le musée est fermé ___ raison des travaux. | en / à / par | العبارة: en raison de. | The phrase: en raison de.
+? ___ tu connais la réponse, dis-la ! | Puisque / Donc / Malgré | سبب معروف: puisque. | A known reason: puisque.
+? Il n'a pas payé, c'est ___ on a coupé l'eau. | pourquoi / parce que / donc | النتيجة: c'est pourquoi. | The result: c'est pourquoi.
+? Il parlait trop bas, si bien ___ personne n'a entendu. | que / de / pour | العبارة: si bien que. | The phrase: si bien que.
+? Je ne viendrai pas, ___ je suis malade. | car / donc / pourtant | السبب: car. | The cause: car.
+? Étant ___ que la salle est petite, il faut réserver. | donné / donnée / donner | العبارة: étant donné que. | The phrase: étant donné que.
+# Opposer et ajouter | نعارض ونضيف | Contrasting and adding
+rule | التعارض: cependant، toutefois، en revanche، alors que. | Contrast: cependant, toutefois, en revanche, alors que.
+rule | الإضافة: de plus، par ailleurs، non seulement … mais aussi. | Addition: de plus, par ailleurs, non seulement … mais aussi.
+- toutefois | غير أن | however
+- par ailleurs | ومن جهة أخرى، أيضًا | in addition
+- non seulement… mais aussi | ليس فقط... بل أيضًا | not only… but also
+- soit… soit… | إما... وإما... | either… or…
+> Il est non seulement intelligent, mais aussi très modeste. | ليس ذكيًا فقط بل متواضع جدًا أيضًا. | He's not only clever but also very modest.
+> On peut y aller soit en bus, soit à pied. | يمكننا الذهاب إما بالحافلة وإما مشيًا. | We can go either by bus or on foot.
+? Elle est non ___ belle, mais aussi intelligente. | seulement / seule / seul | العبارة: non seulement. | The phrase: non seulement.
+? Je n'aime pas le thé ; en ___, j'adore le café. | revanche / effet / résumé | تعارض: en revanche. | A contrast: en revanche.
+? Tu peux venir soit lundi, ___ mardi. | soit / ni / sinon | soit … soit. | soit … soit.
+? Le prix est bas ; ___, la qualité est mauvaise. | cependant / donc / car | تعارض: cependant. | A contrast: cependant.
+? Il travaille ___ que les autres s'amusent. | alors / puis / pour | تعارض: alors que. | A contrast: alors que.
+? C'est loin ; de ___, il pleut. | plus / même / quoi | إضافة: de plus. | Adding: de plus.
+
+@lesson G2 | Bilan : indicatif, subjonctif, conditionnel | خلاصة الصيغ الثلاث | Round-up: three moods
+intro | نراجع أهم ما في B1: متى أي صيغة؟ | We review the heart of B1: which mood when?
+sum | يقين: indicatif. شك وإرادة وشعور: subjonctif. خيال وندم وأدب: conditionnel. | Certainty: indicative. Doubt, will, feeling: subjonctif. Imagination, regret, politeness: conditional.
+# Quel mode ? | أي صيغة؟ | Which mood?
+rule | subjonctif بعد: il faut que، vouloir que، bien que، pour que، avant que، douter que. | subjonctif after: il faut que, vouloir que, bien que, pour que, avant que, douter que.
+rule | indicatif بعد: penser que، espérer que، parce que، dès que، même si، après que. | indicative after: penser que, espérer que, parce que, dès que, même si, après que.
+- bien qu'il soit tard | مع أن الوقت متأخر | although it's late
+- même s'il est tard | حتى لو كان الوقت متأخرًا | even if it's late
+- avant qu'il parte | قبل أن يغادر | before he leaves
+- dès qu'il partira | حالما يغادر | as soon as he leaves
+> Bien que je le connaisse depuis longtemps, il me surprend toujours. | مع أنني أعرفه منذ وقت طويل ما زال يفاجئني. | Although I've known him for a long time, he still surprises me.
+> J'espère qu'elle comprendra, même si c'est difficile. | آمل أن تفهم، حتى لو كان ذلك صعبًا. | I hope she'll understand, even if it's difficult.
+? Il faut que vous ___ patients. | soyez / êtes / serez | il faut que + subjonctif. | il faut que + subjonctif.
+? J'espère que vous ___ patients. | serez / soyez / seriez | espérer que + futur. | espérer que + futur.
+? Pars avant qu'il ___ trop tard. | soit / est / sera | avant que + subjonctif. | avant que + subjonctif.
+? Même si tu ___ fatigué, viens. | es / sois / serais | même si + indicatif. | même si + indicative.
+? Je doute qu'elle le ___. | sache / sait / saura | douter que + subjonctif. | douter que + subjonctif.
+? Je t'appelle dès que j'___ des nouvelles. | aurai / aie / aurais | dès que + futur. | dès que + futur.
+# Les si, le passé, le style indirect | si والماضي ونقل الكلام | Si, the past and reported speech
+rule | si + présent ← futur. وفي الخيال: si + imparfait ← conditionnel. وفي الماضي: si + PQP ← conditionnel passé. | si + present → futur. Imaginary: si + imparfait → conditional. Past: si + pluperfect → past conditional.
+rule | الكلام المنقول في الماضي: qu'il venait، qu'il était venu، qu'il viendrait. | Reported in the past: qu'il venait, qu'il était venu, qu'il viendrait.
+- si tu viens, on ira | إن جئت سنذهب | if you come, we'll go
+- si tu venais, on irait | لو جئت لذهبنا | if you came, we'd go
+- si tu étais venu, on serait allés | لو كنت قد جئت لكنا ذهبنا | if you'd come, we'd have gone
+- Il a dit qu'il viendrait. | قال إنه سيأتي. | He said he would come.
+> Si j'avais su que c'était si beau, je serais venue plus tôt. | لو عرفت أن المكان جميل هكذا لجئت أبكر. | If I'd known it was so beautiful, I'd have come sooner.
+> Elle m'a dit qu'elle avait déjà mangé. | قالت لي إنها كانت قد أكلت. | She told me she had already eaten.
+? Si j'avais une voiture, je t'___. | emmènerais / emmènerai / emmenais | si + imparfait ← conditionnel. | si + imparfait → conditional.
+? Si elle ___ arrivée à l'heure, elle aurait vu le début. | était / avait / serait | arriver مع être، وplus-que-parfait. | arriver takes être, in the pluperfect.
+? Il a promis qu'il ___ demain. | téléphonerait / téléphone / téléphonait | futur ← conditionnel. | futur → conditional.
+? S'il ___ beau, nous irons au lac. | fait / fera / ferait | irons ← si + présent. | irons → si + present.
+? Elle m'a demandé si j'___ vu son chat. | avais / aurai / aie | passé composé ← plus-que-parfait. | passé composé → pluperfect.
+? Tu ___ dû me le dire hier ! | aurais / auras / serais | لوم: tu aurais dû. | Blame: tu aurais dû.
+
+@lesson Q1 | Révision : unité 48 | مراجعة الوحدة 48 | Review: unit 48
+intro | مراجعة أدوات الربط والصيغ قبل الاختبار النهائي. | Review of connectors and moods before the final test.
+sum | أنت جاهز للاختبار النهائي لمستوى B1! | You're ready for the B1 final test!
+words
+# Tout ensemble | كل شيء معًا | All together
+rule | سبب، نتيجة، تعارض، إضافة: en effet، par conséquent، en revanche، d'ailleurs. | Cause, result, contrast, addition: en effet, par conséquent, en revanche, d'ailleurs.
+- quant à moi | أما أنا | as for me
+- tant mieux ! | هذا أفضل! | so much the better!
+- tant pis ! | لا بأس، خسارة! | too bad!
+- autrement dit | بعبارة أخرى | in other words
+> Il n'y a plus de places ? Tant pis, on ira une autre fois. | لم تبقَ أماكن؟ لا بأس، نذهب في مرة أخرى. | No seats left? Too bad, we'll go another time.
+> Le projet est cher ; en revanche, il créera des emplois. | المشروع مكلف، وفي المقابل سيخلق فرص عمل. | The project is expensive; on the other hand, it will create jobs.
+? ___ à moi, je préfère attendre. | Quant / Quand / Tant | أما أنا: quant à moi. | As for me: quant à moi.
+? Tu as gagné ? Tant ___ ! | mieux / pis / plus | خبر جيد: tant mieux. | Good news: tant mieux.
+? Il a plu, ___ conséquent le match est annulé. | par / en / de | العبارة: par conséquent. | The phrase: par conséquent.
+? D'après un ___, 60 % des gens sont contre. | sondage / débat / compromis | استطلاع: un sondage. | A poll: un sondage.
+? Bien qu'il ___ tort, il insiste. | ait / a / aura | bien que + subjonctif. | bien que + subjonctif.
+? Reste ici ___ que tu veux. | tant / tout / plus | طالما: tant que. | As long as: tant que.
+? Il a refusé, ___ dit : c'est non. | autrement / autre / par contre | بعبارة أخرى: autrement dit. | In other words: autrement dit.
+? Votre remarque est très ___, merci. | pertinente / pertinent / pertinents | remarque مؤنث. | remarque is feminine.
+
+@lesson Q2 | Test final B1 | الاختبار النهائي B1 | B1 final test
+intro | ثلاثون دقيقة تقريبًا. اقرأ كل جملة كاملة قبل أن تختار. | About thirty minutes. Read each sentence to the end before you choose.
+sum | مبروك! أنهيت مستوى B1. إذا كانت أكثر أجوبتك صحيحة فابدأ B2، وإلا فارجع إلى الوحدات التي أخطأت فيها. | Congratulations, you've finished B1! If most of your answers were right, start B2. If not, go back to the units where you made mistakes.
+# Grammaire | القواعد | Grammar
+rule | راجع بسرعة: subjonctif، conditionnel، plus-que-parfait، dont وlequel، الضمائر. | A quick reminder: subjonctif, conditional, pluperfect, dont and lequel, pronouns.
+- Il me l'a donné. | أعطاني إياه. | He gave it to me.
+- la raison pour laquelle | السبب الذي من أجله | the reason why
+- après avoir lu | بعد أن قرأ | after reading
+> C'est un souvenir dont je ne parle jamais, bien qu'il soit beau. | هذه ذكرى لا أتكلم عنها أبدًا مع أنها جميلة. | It's a memory I never talk about, although it's a lovely one.
+? Quand je suis arrivé, le film ___ déjà commencé. | avait / a / aura | commencer: كان قد بدأ. | It had started before: pluperfect.
+? C'est l'outil ___ j'ai besoin. | dont / que / auquel | avoir besoin de: dont. | avoir besoin de: dont.
+? Paul veut mon livre ? Je ___ déjà prêté. | le lui ai / lui l'ai / l'ai lui | le قبل lui، ثم avoir. | le before lui, then avoir.
+? Après ___ rentrés, ils ont dîné. | être / avoir / étant | rentrer مع être. | rentrer takes être.
+? Les chansons qu'elle a ___ sont tristes. | écrites / écrit / écrits | chansons مؤنث جمع قبل الفعل. | chansons, feminine plural, comes before.
+? Je suis content que tu ___ venir. | puisses / peux / pourras | شعور + que + subjonctif. | Feeling + que + subjonctif.
+? Si tu m'avais écouté, tu n'___ pas perdu ton argent. | aurais / avais / auras | النتيجة: conditionnel passé. | The result: past conditional.
+? Le pont a été détruit ___ une inondation. | par / de / avec | الفاعل الحقيقي مع par. | The doer comes after par.
+# Vie et société | الحياة والمجتمع | Life and society
+rule | تخيّل الموقف: من يتكلم؟ وماذا يريد؟ | Picture the situation: who is speaking, and what do they want?
+- J'ai un empêchement. | عندي ظرف طارئ. | Something's come up.
+- faire une réclamation | يقدّم شكوى | to make a complaint
+- Ça vaut le coup. | يستحق الأمر. | It's worth it.
+> Madame, je vous écris au sujet de l'offre d'emploi parue lundi. | سيدتي، أكتب إليكم بخصوص عرض العمل المنشور يوم الاثنين. | Dear Madam, I am writing about the job advertised on Monday.
+? Votre ___ nous intéresse : pouvez-vous venir à un entretien ? | candidature / amende / grève | للتوظيف: candidature. | For a job: candidature.
+? Il est interdit ___ se garer ici. | de / à / que | il est interdit de. | il est interdit de.
+? Je n'ai pas les ___ de partir en vacances cette année. | moyens / dettes / budgets | القدرة المالية: les moyens. | To afford it: les moyens.
+? Ce n'est pas vrai, ce n'est qu'une ___. | rumeur / preuve / source | خبر غير صحيح: rumeur. | Not true: rumeur.
+? On doit ___ la réunion : la salle est fermée. | repousser / dépendre / gaspiller | نؤجل: repousser. | Put off: repousser.
+? Il s'est ___ voler son portefeuille. | fait / faire / faite | se faire + مصدر. | se faire + infinitive.
+? L'incendie est fini, il n'y a pas de ___. | victimes / horloges / rôles | لم يُصب أحد: pas de victimes. | Nobody hurt: pas de victimes.
+? Elle m'a remonté le ___ quand j'étais triste. | moral / silence / hasard | العبارة: remonter le moral. | The phrase: remonter le moral.

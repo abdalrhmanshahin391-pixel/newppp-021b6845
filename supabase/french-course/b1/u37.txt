@@ -1,0 +1,204 @@
+@unit 37 | تنظيم الوقت | Organising your time
+
+@words W1 | الوقت والتنظيم | Time and organisation
+un agenda | مفكرة مواعيد | diary, planner | Je note tout dans un agenda. | أكتب كل شيء في مفكرة. | I write everything down in a diary. | 📓
+une priorité | أولوية | priority | Ma santé est une priorité. | صحتي أولوية. | My health is a priority. | 🥇
+un délai | مهلة | deadline, time allowed | On m'a donné un délai de trois jours. | أُعطيت مهلة ثلاثة أيام. | I was given three days. | ⏳
+une étape | مرحلة | stage, step | C'est une étape importante. | هذه مرحلة مهمة. | It's an important stage. | 🪜
+une tâche | مهمة | task | Il reste une tâche à finir. | بقيت مهمة يجب إنهاؤها. | There's one task left to finish. | ☑️
+un retardataire | متأخر | latecomer | On attend encore un retardataire. | ما زلنا ننتظر متأخرًا. | We're still waiting for a latecomer. | 🏃
+gérer | يدير، يتدبر | to manage | Elle sait gérer son temps. | تعرف كيف تدير وقتها. | She knows how to manage her time. | 🧮
+repousser | يؤجل | to postpone | On va repousser la réunion. | سنؤجل الاجتماع. | We're going to postpone the meeting. | ⏭️
+prévoir | يخطط، يتوقع | to plan, to foresee | Il faut prévoir un parapluie. | يجب أن نحسب حساب مظلة. | You should plan for an umbrella. | 🗓️
+se dépêcher | يسرع | to hurry | Il a horreur de se dépêcher. | يكره أن يسرع. | He hates to hurry. | 💨
+débordé | غارق في العمل | overwhelmed | Je suis débordé en ce moment. | أنا غارق في العمل هذه الأيام. | I'm swamped at the moment. | 🌊
+ponctuel | دقيق في مواعيده | punctual | Il est toujours ponctuel. | هو دائمًا دقيق في مواعيده. | He's always punctual. | ⌚
+* Nous avons {repoussé} le départ d'une semaine. | أجّلنا السفر أسبوعًا. | We postponed the departure by a week.
+* {Dépêche}-toi, le bus arrive ! | أسرع، الحافلة تصل! | Hurry up, the bus is coming!
+* La première {étape}, c'est de faire une liste. | المرحلة الأولى هي كتابة قائمة. | The first step is to make a list.
+* Elle est {débordée} : elle a deux emplois. | هي غارقة في العمل: عندها وظيفتان. | She's overwhelmed: she has two jobs.
+* Tout s'est passé comme {prévu}. | مرّ كل شيء كما خُطّط له. | Everything went as planned.
+* Le {délai} est trop court. | المهلة قصيرة جدًا. | The deadline is too short.
+
+@lesson S1 | Organiser sa semaine | تنظيم الأسبوع | Organising your week
+intro | نتفق على موعد مع أشخاص مشغولين، ونؤجل، ونعتذر عن التأخير. | We fix a time with busy people, postpone, and apologise for being late.
+sum | Ça t'arrangerait jeudi ? / J'ai un empêchement. / On peut décaler d'une heure ? | Ça t'arrangerait jeudi ? / J'ai un empêchement. / On peut décaler d'une heure ?
+# Trouver un créneau | نجد وقتًا مناسبًا | Finding a slot
+rule | نقترح: Ça t'arrange jeudi ? أو بلطف أكثر: Ça vous arrangerait ? | Suggesting: Ça t'arrange jeudi ? Or, more politely: Ça vous arrangerait ?
+rule | نحدد: en début de semaine، en fin de journée، d'ici vendredi. | Being precise: en début de semaine, en fin de journée, d'ici vendredi.
+- un créneau | وقت فارغ | a slot
+- Ça m'arrange. | هذا يناسبني. | That suits me.
+- en fin de journée | في آخر النهار | at the end of the day
+- d'ici vendredi | من الآن حتى الجمعة | by Friday
+- un jour sur deux | يومًا بعد يوم | every other day
+> J'ai un créneau mardi en fin de journée, ça vous arrangerait ? | عندي وقت فارغ يوم الثلاثاء آخر النهار، هل يناسبكم؟ | I have a slot on Tuesday late afternoon, would that suit you?
+> Il me faut ta réponse d'ici vendredi. | أحتاج إلى جوابك قبل يوم الجمعة. | I need your answer by Friday.
+? Ça t'___ lundi matin ? | arrange / arranges / arranger | ça: مفرد غائب. | ça: third person singular.
+? Je suis libre en ___ de semaine, lundi ou mardi. | début / fin / milieu | الاثنين والثلاثاء: début. | Monday or Tuesday: début.
+? Vous avez un ___ demain ? Une demi-heure suffit. | créneau / retard / souci | وقت فارغ: un créneau. | A free slot: un créneau.
+? Il travaille un jour ___ deux. | sur / de / par | العبارة: un jour sur deux. | The phrase: un jour sur deux.
+? Rends-moi le livre d'___ dimanche. | ici / avant / là | حتى الأحد: d'ici dimanche. | By Sunday: d'ici dimanche.
+? Jeudi ? Oui, ça m'___ très bien. | arrange / organise / prévoit | يناسبني: ça m'arrange. | It suits me: ça m'arrange.
+# J'ai un empêchement | عندي ظرف طارئ | Something's come up
+rule | نعتذر: J'ai un empêchement. On peut décaler ? Je serai en retard de dix minutes. | Apologising: J'ai un empêchement. On peut décaler ? Je serai en retard de dix minutes.
+rule | avancer (نقدّم) ≠ repousser، décaler (نؤجل، نغيّر الوقت). | avancer (bring forward) ≠ repousser, décaler (put back, shift).
+- un empêchement | ظرف طارئ | something that prevents you
+- décaler | يغيّر الموعد | to shift, to move
+- avancer | يقدّم الموعد | to bring forward
+- prévenir | يُعلم مسبقًا | to let know in advance
+> Désolé, j'ai un empêchement, on peut décaler d'une heure ? | آسف، عندي ظرف طارئ، هل يمكننا التأخير ساعة؟ | Sorry, something's come up, can we push it back an hour?
+> Préviens-moi si tu es en retard. | أعلمني إذا تأخرت. | Let me know if you're running late.
+? Je serai en retard ___ dix minutes. | de / à / par | en retard de. | en retard de.
+? La réunion est à 9 h au lieu de 10 h : elle est ___. | avancée / repoussée / annulée | قبل موعدها: avancée. | Earlier than planned: avancée.
+? Elle ne peut pas venir, elle a un ___. | empêchement / créneau / agenda | ظرف طارئ: un empêchement. | Something came up: un empêchement.
+? ___-moi si tu ne viens pas ! | Préviens / Prévois / Reviens | أعلمني: préviens-moi. | Let me know: préviens-moi.
+? On peut décaler ___ ? | d'une heure / par une heure / en une heure | décaler de ← d'. | décaler de → d'.
+? Il arrive toujours à l'heure, il est ___. | ponctuel / débordé / retardataire | دقيق في مواعيده. | He's punctual.
+
+@words W2 | العادات والراحة | Habits and rest
+le quotidien | الحياة اليومية | daily life | Le quotidien peut être fatigant. | قد تكون الحياة اليومية متعبة. | Daily life can be tiring. | 🔁
+une pause | استراحة | break | On fait une pause à dix heures. | نأخذ استراحة في العاشرة. | We take a break at ten. | ☕
+un loisir | هواية، نشاط وقت الفراغ | leisure activity | La pêche est un loisir calme. | صيد السمك هواية هادئة. | Fishing is a quiet hobby. | 🎣
+le rythme | الإيقاع | pace, rhythm | Le rythme de la ville me fatigue. | إيقاع المدينة يتعبني. | The pace of the city tires me. | 🥁
+l'équilibre | التوازن | balance | L'équilibre entre travail et famille est difficile. | التوازن بين العمل والعائلة صعب. | Balance between work and family is hard. | ⚖️
+une insomnie | أرق | insomnia, sleepless night | Il a souvent une insomnie. | يصيبه الأرق كثيرًا. | He often has a sleepless night. | 🌙
+ralentir | يبطئ | to slow down | Le médecin lui conseille de ralentir. | ينصحه الطبيب أن يخفف السرعة. | The doctor advises him to slow down. | 🐢
+profiter de | يستمتع بـ، يستغل | to make the most of | Il faut profiter de chaque instant. | يجب الاستمتاع بكل لحظة. | You should make the most of every moment. | 🌞
+s'ennuyer | يشعر بالملل | to be bored | On ne peut pas s'ennuyer ici. | لا يمكن أن نملّ هنا. | You can't be bored here. | 🥱
+se plaindre | يشتكي | to complain | Elle passe son temps à se plaindre. | تقضي وقتها في الشكوى. | She spends her time complaining. | 😤
+épuisé | منهك | exhausted | Je suis épuisé ce soir. | أنا منهك هذا المساء. | I'm exhausted tonight. | 😩
+détendu | مسترخٍ | relaxed | Il a l'air détendu. | يبدو مسترخيًا. | He looks relaxed. | 😌
+* Nous avons {profité} du soleil. | استمتعنا بالشمس. | We made the most of the sun.
+* Il se {plaint} toujours du bruit. | يشتكي دائمًا من الضجيج. | He's always complaining about the noise.
+* Je me suis {ennuyé} pendant le film. | شعرت بالملل خلال الفيلم. | I was bored during the film.
+* {Ralentis}, tu conduis trop vite ! | أبطئ، تقود بسرعة كبيرة! | Slow down, you're driving too fast!
+* Après la course, ils étaient {épuisés}. | بعد السباق كانوا منهكين. | After the race they were exhausted.
+* Une {pause} de dix minutes, ça fait du bien. | استراحة عشر دقائق مفيدة. | A ten-minute break does you good.
+
+@lesson G1 | Avant de, après avoir, dès que | قبل أن، بعد أن، حالما | Before, after, as soon as
+intro | نرتب فعلين في الوقت: قبل أن أنام، بعد أن أكلت، حالما يصل. | We put two actions in order: before going to bed, after eating, as soon as he arrives.
+sum | avant de + مصدر. après avoir / être + اسم مفعول. avant que + subjonctif. | avant de + infinitive. après avoir / être + participle. avant que + subjonctif.
+# avant de partir, après avoir mangé | قبل أن أغادر، بعد أن أكلت | Before leaving, after eating
+rule | فاعل واحد: avant de + مصدر: Je bois un café avant de partir. | One subject: avant de + infinitive: Je bois un café avant de partir.
+rule | après + avoir أو être + اسم المفعول: après avoir mangé، après être sorti. | après + avoir or être + participle: après avoir mangé, après être sorti.
+rule | المنعكس: après m'être levé، avant de me coucher. | Reflexive: après m'être levé, avant de me coucher.
+- avant de dormir | قبل النوم | before sleeping
+- après avoir lu | بعد أن قرأ | after reading
+- après être rentré | بعد أن عاد | after coming home
+- avant de me coucher | قبل أن أنام | before I go to bed
+> Lave-toi les mains avant de manger. | اغسل يديك قبل أن تأكل. | Wash your hands before eating.
+> Après avoir fini ses devoirs, il est sorti jouer. | بعد أن أنهى واجباته خرج ليلعب. | After finishing his homework, he went out to play.
+? Relis ta lettre avant ___ l'envoyer. | de / que / à | avant de + مصدر. | avant de + infinitive.
+? Après ___ mangé, ils ont dansé. | avoir / être / ayant | manger مع avoir. | manger takes avoir.
+? Après ___ arrivée à l'hôtel, elle a dormi. | être / avoir / étant | arriver مع être. | arriver takes être.
+? Avant de ___, éteins la lumière. | sortir / sors / sorti | avant de + مصدر. | avant de + infinitive.
+? Après avoir ___ la lettre, il a pleuré. | lu / lire / lisant | après avoir + اسم مفعول. | après avoir + participle.
+? Après s'___ reposés, ils sont repartis. | être / avoir / est | المنعكس مع être. | Reflexives take être.
+# avant que, jusqu'à ce que, dès que | قبل أن، حتى، حالما | Before, until, as soon as
+rule | فاعلان: avant que، jusqu'à ce que + subjonctif: Pars avant qu'il vienne. | Two subjects: avant que, jusqu'à ce que + subjonctif: Pars avant qu'il vienne.
+rule | dès que، après que، pendant que + indicatif: Dès qu'il est arrivé، on a mangé. | dès que, après que, pendant que + indicative: Dès qu'il est arrivé, on a mangé.
+- avant que tu partes | قبل أن تغادر | before you leave
+- jusqu'à ce qu'il dorme | حتى ينام | until he's asleep
+- dès que je peux | حالما أستطيع | as soon as I can
+- après qu'il est parti | بعد أن غادر | after he left
+> Rentrons avant qu'il fasse nuit. | لنعد قبل أن يحلّ الليل. | Let's go home before it gets dark.
+> Reste ici jusqu'à ce que je revienne. | ابقَ هنا حتى أعود. | Stay here until I come back.
+? Range ta chambre avant que ta mère ___ la voir ! | vienne / viendra / vient | avant que + subjonctif. | avant que + subjonctif.
+? J'attendrai jusqu'à ce que tu ___ prêt. | sois / es / seras | jusqu'à ce que + subjonctif. | jusqu'à ce que + subjonctif.
+? Dès que le soleil se ___, les oiseaux chantent. | lève / lèverait / lever | dès que + indicatif. | dès que + indicative.
+? Partons avant qu'il ___ trop tard. | soit / est / sera | avant que + subjonctif. | avant que + subjonctif.
+? Je t'aiderai ___ ce que tu comprennes. | jusqu'à / avant / dès | حتى: jusqu'à ce que. | Until: jusqu'à ce que.
+? Pendant que je ___ la valise, appelle un taxi. | fais / fasse / faire | pendant que + indicatif. | pendant que + indicative.
+
+@lesson G2 | Exprimer la probabilité | نعبّر عن الاحتمال | Expressing probability
+intro | هل الأمر أكيد أم محتمل أم مستبعد؟ لكل درجة عبارة. | Certain, likely or unlikely? Each degree has its own phrase.
+sum | sûrement، sans doute (على الأغلب)، peut-être، il doit être… (لا بد أنه). | sûrement, sans doute (probably), peut-être, il doit être… (he must be).
+# sans doute, peut-être | على الأغلب، ربما | Probably, maybe
+rule | انتبه: sans doute = على الأغلب. sans aucun doute = بلا شك. | Careful: sans doute = probably. sans aucun doute = without a doubt.
+rule | peut-être بعد الفعل: Il viendra peut-être. أو في الأول مع que: Peut-être qu'il viendra. | peut-être after the verb: Il viendra peut-être. Or first, with que: Peut-être qu'il viendra.
+- sûrement | بالتأكيد تقريبًا | surely, almost certainly
+- sans doute | على الأغلب | probably
+- peut-être | ربما | maybe
+- sans aucun doute | بلا أي شك | without a doubt
+> Elle est sans doute dans le métro, elle ne répond pas. | على الأغلب هي في المترو، لا تجيب. | She's probably on the metro, she's not answering.
+> Peut-être que je me trompe. | ربما أكون مخطئًا. | Maybe I'm wrong.
+? ___ a oublié. | Peut-être qu'il / Peut-être il / Peut-être que | في أول الجملة: peut-être que. | At the start: peut-être que.
+? Il est ___ doute malade, il ne vient jamais en retard. | sans / avec / en | على الأغلب: sans doute. | Probably: sans doute.
+? C'est le meilleur, sans ___ doute ! | aucun / rien / plus | بلا أي شك: sans aucun doute. | Without a doubt: sans aucun doute.
+? On ira ___ à la mer, je ne sais pas encore. | peut-être / sûrement / toujours | لا أعرف بعد: peut-être. | Not sure yet: peut-être.
+? Il a étudié jour et nuit : il va ___ réussir ! | sûrement / rarement / mal | احتمال كبير: sûrement. | Very likely: sûrement.
+? « Il viendra sans doute » : c'est ___. | probable / certain / impossible | sans doute = على الأغلب. | sans doute = probably.
+# Il doit être malade. | لا بد أنه مريض | He must be ill
+rule | devoir للاستنتاج: Il doit être tard. وللماضي: Il a dû oublier. | devoir for a deduction: Il doit être tard. In the past: Il a dû oublier.
+rule | risquer de + مصدر = قد يحصل شيء سيئ: Il risque de pleuvoir. | risquer de + infinitive = something bad may happen: Il risque de pleuvoir.
+rule | avoir des chances de + مصدر = قد يحصل شيء جيد. | avoir des chances de + infinitive = something good may happen.
+- Il doit dormir. | لا بد أنه نائم. | He must be asleep.
+- Elle a dû partir. | لا بد أنها غادرت. | She must have left.
+- Ça risque de casser. | قد ينكسر. | It might break.
+- Tu as des chances de gagner. | عندك فرصة للفوز. | You stand a chance of winning.
+> Il n'y a personne : ils ont dû sortir. | لا يوجد أحد: لا بد أنهم خرجوا. | There's nobody here: they must have gone out.
+> Dépêche-toi, on risque de rater le train. | أسرع، قد يفوتنا القطار. | Hurry, we might miss the train.
+? Il ne répond pas, il ___ dormir. | doit / dois / devoir | استنتاج: il doit. | A deduction: il doit.
+? Mes clés ? J'ai ___ les oublier au bureau. | dû / devoir / doit | استنتاج في الماضي: j'ai dû. | A past deduction: j'ai dû.
+? Attention, ce verre risque ___ tomber ! | de / à / pour | risquer de. | risquer de.
+? Elle a des ___ d'obtenir le poste : elle est très bonne. | chances / risques / délais | شيء جيد: des chances. | Something good: des chances.
+? Mets un manteau, tu ___ d'avoir froid. | risques / risque / risquer | tu risques. | tu risques.
+? Ils ont ___ se tromper de rue, ils sont en retard. | dû / doit / devoir | استنتاج: ils ont dû. | A deduction: ils ont dû.
+
+@lesson R1 | Le phare de Kerlann (5) : Là-haut | منارة كيرلان (5): في الأعلى | The Kerlann lighthouse (5)
+intro | قبل منتصف الليل تصعد ياسمين وحدها إلى المنارة. | Before midnight Yasmine climbs the lighthouse alone.
+sum | في الأعلى حرفان منقوشان وتاريخ: «A.M. 12.11.87». من يكون؟ | At the top, two letters and a date are carved: “A.M. 12.11.87”. Who could it be?
+# Deux cent sept marches | مئتان وسبع درجات | Two hundred and seven steps
+rule | اقرأ ورتّب الأفعال: ماذا حصل قبل؟ وماذا حصل بعد؟ | Read and put the actions in order: what came before, what came after?
+- une marche | درجة | a step
+- une lampe de poche | مصباح يدوي | a torch
+- graver | ينقش | to carve
+- le bois | الخشب | wood
+> Avant de monter, Yasmine a vérifié sa lampe de poche. | قبل أن تصعد تأكدت ياسمين من مصباحها اليدوي. | Before going up, Yasmine checked her torch.
+> Elle a attendu jusqu'à ce que le village dorme. | انتظرت حتى نامت القرية. | She waited until the village was asleep.
+> Deux cent sept marches. Après les avoir comptées, elle a ouvert la dernière porte. | مئتان وسبع درجات. بعد أن عدّتها فتحت الباب الأخير. | Two hundred and seven steps. After counting them, she opened the last door.
+> Le vent faisait trembler les vitres. La grande lampe tournait lentement. | كانت الريح تهز الزجاج. وكان المصباح الكبير يدور ببطء. | The wind made the panes shake. The great lamp turned slowly.
+> Sous la table du gardien, quelque chose était gravé dans le bois. | تحت طاولة الحارس كان شيء منقوشًا في الخشب. | Under the keeper's table something was carved in the wood.
+> Deux lettres et une date : « A.M. 12.11.87 ». | حرفان وتاريخ: «A.M. 12.11.87». | Two letters and a date: “A.M. 12.11.87”.
+> Le gardien s'appelait Yann Le Goff. Alors, qui était A.M. ? | كان اسم الحارس يان لو غوف. فمن هو A.M.؟ | The keeper's name was Yann Le Goff. So who was A.M.?
+? Avant de monter, Yasmine a vérifié ___. | sa lampe / l'heure / la porte | sa lampe de poche. | sa lampe de poche.
+? Elle a attendu que le village ___. | dorme / mange / sorte | jusqu'à ce que le village dorme. | jusqu'à ce que le village dorme.
+? Le phare a ___ marches. | 207 / 270 / 127 | Deux cent sept marches. | Deux cent sept marches.
+? La grande lampe ___ lentement. | tournait / tombait / montait | La grande lampe tournait. | La grande lampe tournait.
+? L'inscription était ___. | sous la table / sur la porte / au mur | Sous la table du gardien. | Sous la table du gardien.
+? « A.M. » : ce ne sont pas les initiales ___. | du gardien / de la maire / d'Anne Morvan | Yann Le Goff ≠ A.M. | Yann Le Goff ≠ A.M.
+# Raconter dans l'ordre | نحكي بالترتيب | Telling things in order
+rule | après + avoir مع ضمير: après l'avoir lu، après les avoir comptées. | après + avoir with a pronoun: après l'avoir lu, après les avoir comptées.
+rule | faire + مصدر = يجعل: Le vent fait trembler les vitres. | faire + infinitive = to make: Le vent fait trembler les vitres.
+- après l'avoir vu | بعد أن رآه | after seeing him
+- faire rire | يُضحك | to make laugh
+- les initiales | الحروف الأولى | the initials
+- à minuit pile | في منتصف الليل تمامًا | at midnight sharp
+> Après l'avoir écoutée, j'ai compris sa peur. | بعد أن استمعت إليها فهمت خوفها. | After listening to her, I understood her fear.
+> Cette histoire me fait toujours rire. | هذه القصة تضحكني دائمًا. | That story always makes me laugh.
+? Après ___, il a jeté le journal. | l'avoir lu / le avoir lu / avoir le lu | l' قبل avoir. | l' before avoir.
+? Le clown fait ___ les enfants. | rire / rient / riant | faire + مصدر. | faire + infinitive.
+? Le train part à midi ___, ne sois pas en retard ! | pile / face / plein | تمامًا: pile. | On the dot: pile.
+? Avant de ___ coucher, il lit. | se / s' / le | المنعكس: se coucher. | Reflexive: se coucher.
+? Ses ___ sont N.H. : Nour Haddad. | initiales / marches / vitres | الحروف الأولى: initiales. | First letters: initiales.
+
+@lesson Q1 | Révision : unité 37 | مراجعة الوحدة 37 | Review: unit 37
+intro | مراجعة تنظيم الوقت والترتيب والاحتمال. | Review of organising time, sequence and probability.
+sum | راجعنا الوحدة 37. التالي: التاريخ والأحداث، والمبني للمجهول. | Unit 37 reviewed. Next: history and events, with the passive.
+words
+# Avant, après, peut-être | قبل، بعد، ربما | Before, after, maybe
+rule | avant de + مصدر. après avoir / être. avant que + subjonctif. doit / a dû للاستنتاج. | avant de + infinitive. après avoir / être. avant que + subjonctif. doit / a dû for deductions.
+- avant de répondre | قبل أن يجيب | before answering
+- après être sorti | بعد أن خرج | after going out
+- avant qu'il soit trop tard | قبل فوات الأوان | before it's too late
+- Il a dû pleuvoir. | لا بد أنها أمطرت. | It must have rained.
+> Après avoir hésité, elle a fini par accepter. | بعد أن ترددت وافقت في النهاية. | After hesitating, she finally accepted.
+> Il doit y avoir une erreur dans la facture. | لا بد من وجود خطأ في الفاتورة. | There must be a mistake in the bill.
+? Prends une pause avant ___ continuer. | de / que / à | avant de + مصدر. | avant de + infinitive.
+? Après ___ tombé, il a eu mal au dos. | être / avoir / étant | tomber مع être. | tomber takes être.
+? Finissons avant que les invités ___. | arrivent / arriveront / sont arrivés | avant que + subjonctif. | avant que + subjonctif.
+? Le sol est mouillé, il a ___ pleuvoir. | dû / doit / devoir | استنتاج في الماضي: a dû. | A past deduction: a dû.
+? Je n'ai pas une minute, je suis ___ ! | débordé / détendu / ponctuel | غارق في العمل: débordé. | Swamped: débordé.
+? Il se ___ tout le temps de son travail. | plaint / plaigne / plaindre | il se plaint. | il se plaint.
+? On va ___ la réunion à demain : le directeur est absent. | repousser / avancer / ralentir | نؤجل إلى الغد: repousser. | Put off till tomorrow: repousser.
+? Ne cours pas, tu risques ___ glisser. | de / à / que | risquer de. | risquer de.

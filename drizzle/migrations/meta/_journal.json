@@ -421,6 +421,13 @@
       "when": 1798020002000,
       "tag": "0059_french_a1_direction",
       "breakpoints": true
+    },
+    {
+      "idx": 60,
+      "version": "7",
+      "when": 1798020003000,
+      "tag": "0060_french_b1",
+      "breakpoints": true
     }
   ]
 }

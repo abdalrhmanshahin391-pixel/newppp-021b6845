@@ -1,0 +1,205 @@
+@unit 38 | التاريخ والأحداث | History and events
+
+@words W1 | التاريخ والتراث | History and heritage
+un roi | ملك | king | Un roi a construit ce château. | بنى ملك هذه القلعة. | A king built this castle. | 👑
+une guerre | حرب | war | La ville a été détruite pendant une guerre. | دُمّرت المدينة خلال حرب. | The city was destroyed in a war. | ⚔️
+la paix | السلام | peace | Tout le monde veut la paix. | الجميع يريد السلام. | Everyone wants peace. | 🕊️
+un monument | معلم أثري | monument | On visite un monument chaque dimanche. | نزور معلمًا كل يوم أحد. | We visit a monument every Sunday. | 🏰
+le patrimoine | التراث | heritage | Il faut protéger le patrimoine. | يجب حماية التراث. | We must protect our heritage. | 🏛️
+une découverte | اكتشاف | discovery | C'est une découverte importante. | هذا اكتشاف مهم. | It's an important discovery. | 🔭
+une ruine | أطلال | ruin | Ce château n'est plus qu'une ruine. | لم تعد هذه القلعة إلا أطلالًا. | This castle is nothing but a ruin now. | 🧱
+une époque | حقبة، عصر | period, era | C'était une époque difficile. | كانت حقبة صعبة. | It was a difficult time. | 🕰️
+construire | يبني | to build | On va construire un pont. | سنبني جسرًا. | They're going to build a bridge. | 🏗️
+détruire | يدمّر | to destroy | Le feu peut tout détruire. | يمكن للنار أن تدمّر كل شيء. | Fire can destroy everything. | 🔥
+inventer | يخترع | to invent | Il aime inventer des histoires. | يحب اختراع القصص. | He likes inventing stories. | 💡
+sauver | ينقذ | to save, to rescue | Les pompiers ont pu sauver le chat. | استطاع رجال الإطفاء إنقاذ القط. | The firefighters managed to save the cat. | 🛟
+* Ce pont a été {construit} par les Romains. | بنى الرومان هذا الجسر. | This bridge was built by the Romans.
+* L'église a été {détruite} en 1944. | دُمّرت الكنيسة سنة 1944. | The church was destroyed in 1944.
+* Qui a {inventé} le téléphone ? | من اخترع الهاتف؟ | Who invented the telephone?
+* Pétra fait partie du {patrimoine} mondial. | البتراء جزء من التراث العالمي. | Petra is a World Heritage site.
+* Un chien a {sauvé} l'enfant. | أنقذ كلب الطفل. | A dog saved the child.
+* À cette {époque}, on voyageait à cheval. | في ذلك العصر كان الناس يسافرون على الخيل. | In those days people travelled on horseback.
+
+@lesson S1 | Visite guidée | جولة مع مرشد | A guided tour
+intro | نشرح تاريخ مكان لضيوفنا: متى بُني؟ ومن بناه؟ وماذا حصل فيه؟ | We explain the history of a place to visitors: when it was built, by whom, and what happened there.
+sum | Ce château date du XIIe siècle. / Il a été construit par… / La légende raconte que… | Ce château date du XIIe siècle. / Il a été construit par… / La légende raconte que…
+# Ce château date de… | هذه القلعة تعود إلى... | This castle dates from…
+rule | التاريخ: dater de: Ce mur date du XIIe siècle. القرون بالأرقام الرومانية. | Dates: dater de: Ce mur date du XIIe siècle. Centuries use Roman numerals.
+rule | au XIXe siècle = في القرن التاسع عشر. en 1850، vers 1850 (حوالي). | au XIXe siècle = in the 19th century. en 1850, vers 1850 (around).
+- dater de | يعود إلى تاريخ | to date from
+- au Moyen Âge | في العصور الوسطى | in the Middle Ages
+- vers 1850 | حوالي سنة 1850 | around 1850
+- avant Jésus-Christ | قبل الميلاد | BC
+- la légende raconte que | تحكي الأسطورة أن | legend has it that
+> Cette tour date du Moyen Âge et elle a été restaurée vers 1850. | يعود هذا البرج إلى العصور الوسطى ورُمّم حوالي سنة 1850. | This tower dates from the Middle Ages and was restored around 1850.
+> La légende raconte qu'un trésor est caché sous ces pierres. | تحكي الأسطورة أن كنزًا مخبأ تحت هذه الحجارة. | Legend has it that a treasure is hidden under these stones.
+? Ce temple date ___ premier siècle. | du / au / en | dater de + le = du. | dater de + le = du.
+? ___ XIXe siècle, cette rue n'existait pas. | Au / En / Dans | القرن مع au. | Centuries go with au.
+? Le musée a ouvert ___ 1920, on ne sait pas la date exacte. | vers / depuis / dans | حوالي: vers. | Around: vers.
+? La légende ___ que le roi dort ici. | raconte / racontes / raconter | الفاعل la légende. | The subject is la légende.
+? Suivez le ___, la visite commence ! | guide / roi / siècle | من يشرح: le guide. | The person who explains: le guide.
+? Pétra a été construite plusieurs siècles ___ Jésus-Christ. | avant / devant / il y a | قبل الميلاد: avant Jésus-Christ. | BC: avant Jésus-Christ.
+# Poser des questions au guide | نسأل المرشد | Asking the guide questions
+rule | نسأل: Qui a fait construire ce palais ? À quoi servait cette salle ? | Asking: Qui a fait construire ce palais ? À quoi servait cette salle ?
+rule | servir à + مصدر = يُستعمل لـ: Ça servait à garder l'eau. | servir à + infinitive = to be used for: Ça servait à garder l'eau.
+- À quoi ça sert ? | ما فائدته؟ | What is it for?
+- Ça sert à… | يُستعمل لـ... | It's used for…
+- faire partie de | يكون جزءًا من | to be part of
+- avoir lieu | يحدث | to take place
+> Cette pièce servait à garder les armes. | كانت هذه الغرفة تُستعمل لحفظ الأسلحة. | This room was used for storing weapons.
+> La bataille a eu lieu dans cette plaine. | حدثت المعركة في هذا السهل. | The battle took place on this plain.
+? À quoi ___ cette pièce autrefois ? | servait / servais / servir | الفاعل cette pièce. | The subject is cette pièce.
+? Cette salle servait ___ recevoir les invités. | à / de / en | servir à. | servir à.
+? La fête a eu ___ dans la cour. | lieu / place / part | حدث: avoir lieu. | To take place: avoir lieu.
+? Ce jardin fait ___ du château. | partie / part / parti | جزء من: faire partie de. | To be part of: faire partie de.
+? Qui a fait ___ ce palais ? – Le roi. | construire / construit / construisait | faire + مصدر. | faire + infinitive.
+? La cérémonie aura ___ à midi. | lieu / partie / temps | العبارة: avoir lieu. | The phrase: avoir lieu.
+
+@words W2 | الحوادث والأخبار | Incidents and news stories
+un incendie | حريق | fire | Un incendie a détruit la forêt. | دمّر حريق الغابة. | A fire destroyed the forest. | 🔥
+un naufrage | غرق سفينة | shipwreck | Le film raconte un naufrage. | يحكي الفيلم عن غرق سفينة. | The film is about a shipwreck. | 🚢
+un sauvetage | عملية إنقاذ | rescue | On prépare un sauvetage en mer. | تُحضَّر عملية إنقاذ في البحر. | A sea rescue is being prepared. | 🛟
+une victime | ضحية | victim | Il n'y a pas une seule victime. | لا توجد ضحية واحدة. | There isn't a single victim. | 🚑
+un coupable | مذنب | culprit | La police cherche un coupable. | تبحث الشرطة عن مذنب. | The police are looking for a culprit. | 🕵️
+une enquête | تحقيق | investigation | Une enquête a été ouverte. | فُتح تحقيق. | An investigation has been opened. | 🔎
+un équipage | طاقم | crew | Ce bateau a un équipage de dix hommes. | لهذه السفينة طاقم من عشرة رجال. | This boat has a crew of ten men. | ⚓
+arrêter | يوقف، يعتقل | to arrest, to stop | La police va arrêter le voleur. | ستعتقل الشرطة السارق. | The police are going to arrest the thief. | 🚓
+accuser | يتهم | to accuse | On ne peut pas accuser sans preuve. | لا يمكن أن نتهم بلا دليل. | You can't accuse without proof. | 👉
+se produire | يحدث | to happen | Cela peut se produire partout. | يمكن أن يحدث هذا في أي مكان. | It can happen anywhere. | ⚡
+grave | خطير | serious | C'est un accident grave. | هذا حادث خطير. | It's a serious accident. | 🆘
+mystérieux | غامض | mysterious | Il a reçu un appel mystérieux. | تلقى اتصالًا غامضًا. | He got a mysterious call. | 🗝️
+* L'{incendie} s'est déclaré pendant la nuit. | اندلع الحريق خلال الليل. | The fire broke out during the night.
+* Le voleur a été {arrêté} à l'aéroport. | اعتُقل السارق في المطار. | The thief was arrested at the airport.
+* Il a été {accusé} à tort. | اتُّهم ظلمًا. | He was wrongly accused.
+* L'{enquête} a duré deux ans. | دام التحقيق سنتين. | The investigation lasted two years.
+* L'accident s'est {produit} vers minuit. | حدث الحادث حوالي منتصف الليل. | The accident happened around midnight.
+* L'{équipage} a été sauvé par un pêcheur. | أنقذ صياد الطاقم. | The crew was rescued by a fisherman.
+
+@lesson G1 | La voix passive | المبني للمجهول | The passive
+intro | عندما يهمّنا ما حصل أكثر من الذي فعله نستعمل المبني للمجهول: Le pont a été construit. | When what happened matters more than who did it, we use the passive: Le pont a été construit.
+sum | être في الزمن المناسب + اسم المفعول المطابق + par: Elle est lue par tous. | être in the right tense + agreeing participle + par: Elle est lue par tous.
+# Le pont a été construit. | بُني الجسر | The bridge was built
+rule | être + اسم المفعول، ويطابق الفاعل: La lettre est écrite. Les murs sont peints. | être + participle, agreeing with the subject: La lettre est écrite. Les murs sont peints.
+rule | الزمن في être: est (الآن)، a été (الماضي)، était، sera (المستقبل). | The tense is in être: est (now), a été (past), était, sera (future).
+rule | الفاعل الحقيقي مع par: Il a été sauvé par un chien. | The doer comes after par: Il a été sauvé par un chien.
+- est écrit | مكتوب | is written
+- a été écrit | كُتب | was written
+- sera écrit | سيُكتب | will be written
+- par un ami | من قِبل صديق | by a friend
+> Ce roman a été traduit en vingt langues. | تُرجمت هذه الرواية إلى عشرين لغة. | This novel has been translated into twenty languages.
+> Les résultats seront publiés lundi. | ستُنشر النتائج يوم الاثنين. | The results will be published on Monday.
+? Cette maison ___ construite en 1900. | a été / a / est été | ماضٍ: a été + اسم مفعول. | Past: a été + participle.
+? Les billets sont ___ en ligne. | vendus / vendu / vendre | billets مذكر جمع. | billets is masculine plural.
+? Le tableau a été peint ___ une femme. | par / de / avec | الفاعل الحقيقي مع par. | The doer comes after par.
+? Demain, la route ___ fermée. | sera / a été / était | مستقبل: sera. | Future: sera.
+? La lettre a été ___ par Nour. | écrite / écrit / écrire | lettre مؤنث. | lettre is feminine.
+? Nous ___ été invités au mariage. | avons / sommes / étions | être في الماضي مع avoir: avons été. | être in the past takes avoir: avons été.
+# On, se : d'autres façons | طرق أخرى: on وse | Other ways: on and se
+rule | في الكلام اليومي نفضّل on: On a volé mon sac = Mon sac a été volé. | Everyday speech prefers on: On a volé mon sac = Mon sac a été volé.
+rule | se + فعل للعادة العامة: Ça se mange froid. Ce mot se prononce « ui ». | se + verb for general facts: Ça se mange froid. Ce mot se prononce « ui ».
+- On m'a volé mon sac. | سُرقت حقيبتي. | My bag was stolen.
+- Ça se boit chaud. | يُشرب ساخنًا. | You drink it hot.
+- Ça ne se dit pas. | لا يقال هذا. | You don't say that.
+- Ça se voit. | هذا واضح. | It shows.
+> On a fermé le musée à cause des travaux. | أُغلق المتحف بسبب الأشغال. | The museum has been closed because of building work.
+> Ce gâteau se mange froid, avec un peu de crème. | تؤكل هذه الكعكة باردة مع قليل من الكريما. | This cake is eaten cold, with a little cream.
+? ___ a retrouvé ton chien ! | On / Se / Y | بلا فاعل محدد: on. | No specific doer: on.
+? Ce plat ___ mange avec du riz. | se / s'est / on | عادة عامة: se mange. | A general fact: se mange.
+? On m'a ___ mon téléphone. | volé / volée / voler | مع avoir بلا مطابقة هنا. | With avoir, no agreement here.
+? Ce mot ___ avec deux « l ». | s'écrit / se écrit / on écrit | se ← s' قبل حرف علة. | se → s' before a vowel.
+? « Mon vélo a été volé » = « ___ mon vélo ». | On a volé / On est volé / S'est volé | on + فعل مبني للمعلوم. | on + an active verb.
+? Ça ne se ___ pas devant les invités ! | dit / dis / dire | ça: مفرد غائب. | ça: third person singular.
+
+@lesson G2 | Faire + infinitif | يجعل أحدًا يفعل | Having something done
+intro | «قصصت شعري عند الحلاق»: بالفرنسية نقول إننا جعلنا غيرنا يفعل: Je me fais couper les cheveux. | When someone else does it for you: Je me fais couper les cheveux = I have my hair cut.
+sum | faire + مصدر: Je fais réparer ma voiture. se faire + مصدر: Il s'est fait voler son sac. | faire + infinitive: Je fais réparer ma voiture. se faire + infinitive: Il s'est fait voler son sac.
+# Je fais réparer ma voiture. | أصلّح سيارتي عند غيري | I'm having my car repaired
+rule | faire + مصدر = شخص آخر يعمل ذلك لي: Je fais réparer ma montre. | faire + infinitive = someone else does it for me: Je fais réparer ma montre.
+rule | faire + مصدر = يجعل، يسبب: Ce film m'a fait pleurer. | faire + infinitive = to make, to cause: Ce film m'a fait pleurer.
+rule | الضمير قبل faire: Je la fais réparer. وfait لا يتغير: Je les ai fait venir. | The pronoun goes before faire: Je la fais réparer. fait never changes: Je les ai fait venir.
+- faire construire | يبني (بأيدي غيره) | to have built
+- faire attendre | يجعله ينتظر | to keep waiting
+- faire peur | يخيف | to frighten
+- Fais voir ! | أرني! | Let me see!
+> Ils font construire une maison près du lac. | يبنون بيتًا قرب البحيرة. | They're having a house built near the lake.
+> Désolé de vous avoir fait attendre. | آسف لأنني جعلتكم تنتظرون. | Sorry to have kept you waiting.
+? Ma montre est cassée, je vais la faire ___. | réparer / réparée / répare | faire + مصدر. | faire + infinitive.
+? Cette chanson me ___ danser ! | fait / fais / fasse | الفاعل cette chanson. | The subject is cette chanson.
+? Elle a ___ venir le médecin. | fait / faite / faire | fait + مصدر لا يتغير. | fait + infinitive never changes.
+? Tu m'as fait ___ ! | rire / ri / riais | faire + مصدر. | faire + infinitive.
+? Le toit fuit ? Il faut ___ réparer. | le faire / faire le / lui faire | الضمير قبل faire. | The pronoun goes before faire.
+? Ne ___ pas attendre tes amis ! | fais / fait / faire | الأمر مع tu: fais. | The tu command: fais.
+# Il s'est fait voler son sac. | سُرقت حقيبته | He had his bag stolen
+rule | se faire + مصدر: خدمة نطلبها: Je me fais couper les cheveux. | se faire + infinitive: a service you ask for: Je me fais couper les cheveux.
+rule | أو شيء سيئ يصيبنا: Elle s'est fait mordre par un chien. | Or something bad that happens to you: Elle s'est fait mordre par un chien.
+rule | laisser + مصدر = يدع: Laisse-moi dormir ! | laisser + infinitive = to let: Laisse-moi dormir !
+- se faire couper les cheveux | يقص شعره عند الحلاق | to have one's hair cut
+- se faire voler | يُسرق منه | to have … stolen
+- se faire mal | يؤذي نفسه | to hurt oneself
+- laisser tomber | يُسقط، يتخلى | to drop
+> Je me suis fait voler mon portefeuille dans le train. | سُرقت محفظتي في القطار. | I had my wallet stolen on the train.
+> Laisse-le parler ! | دعه يتكلم! | Let him speak!
+? Il s'est fait ___ les cheveux. | couper / coupé / coupés | se faire + مصدر. | se faire + infinitive.
+? Elle s'est ___ voler son vélo. | fait / faite / faire | fait + مصدر لا يتغير. | fait + infinitive never changes.
+? ___-moi partir, je suis pressé ! | Laisse / Laisses / Laisser | يدع: laisser. | To let: laisser.
+? Je ___ fais livrer mes courses. | me / se / moi | je me fais. | je me fais.
+? Il a laissé ___ l'assiette. | tomber / tombé / tombe | laisser + مصدر. | laisser + infinitive.
+? Tu vas te faire ___ ! Range tout avant midi. | gronder / grondé / grondes | se faire + مصدر. | se faire + infinitive.
+
+@lesson R1 | Le phare de Kerlann (6) : L'archive | منارة كيرلان (6): الأرشيف | The Kerlann lighthouse (6)
+intro | ياسمين تبحث في أرشيف الجريدة عن ليلة 12 تشرين الثاني 1987. | Yasmine searches the newspaper archive for the night of 12 November 1987.
+sum | غرقت سفينة صيد في تلك الليلة، وأُنقذ طاقمها. لكن لا أحد ذكر المنارة. | A fishing boat sank that night and its crew was rescued. But nobody mentioned the light.
+# Un article oublié | مقال منسي | A forgotten article
+rule | اقرأ وابحث عن المبني للمجهول: ماذا حصل؟ ومن فعله؟ | Read and find the passives: what was done, and by whom?
+- un rocher | صخرة | a rock
+- la une | الصفحة الأولى | the front page
+- faire demi-tour | يعود أدراجه | to turn back
+- une panne | عطل | a breakdown
+> L'archive a été trouvée par Paul, un collègue du journal. | عثر بول، زميل في الجريدة، على الأرشيف. | The archive was found by Paul, a colleague at the paper.
+> 13 novembre 1987. À la une : « Naufrage devant Kerlann ». | 13 تشرين الثاني 1987. في الصفحة الأولى: «غرق سفينة أمام كيرلان». | 13 November 1987. On the front page: “Shipwreck off Kerlann”.
+> « L'Étoile de mer a été jetée sur les rochers à 2 h 15. » | «قُذفت سفينة نجمة البحر على الصخور في الساعة 2:15». | “The Étoile de mer was thrown onto the rocks at 2.15 a.m.”
+> « Les quatre hommes de l'équipage ont été sauvés. » | «أُنقذ رجال الطاقم الأربعة». | “The four men of the crew were rescued.”
+> « Par qui ? On ne le sait pas. Un homme est venu à la nage, puis il a disparu. » | «من أنقذهم؟ لا نعرف. جاء رجل سباحةً ثم اختفى». | “By whom? No one knows. A man swam out to them, then vanished.”
+> Dans l'article, le phare n'était pas mentionné. Pas une ligne. | لم تُذكر المنارة في المقال. ولا سطر واحد. | The lighthouse wasn't mentioned in the article. Not one line.
+> « Bizarre, a dit Paul. Quelqu'un a dû demander au journal de se taire. » | «غريب»، قال بول، «لا بد أن أحدهم طلب من الجريدة أن تسكت». | “Odd,” said Paul. “Someone must have asked the paper to keep quiet.”
+? L'archive a été trouvée par ___. | Paul / Malo / la maire | par Paul, un collègue. | par Paul, un collègue.
+? Le bateau s'appelait ___. | L'Étoile de mer / Kerlann / Le Goff | L'Étoile de mer. | L'Étoile de mer.
+? L'accident a eu lieu à ___. | 2 h 15 / 14 h 15 / minuit | à 2 h 15. | à 2 h 15.
+? L'équipage a été ___. | sauvé / arrêté / accusé | ont été sauvés. | ont été sauvés.
+? L'homme mystérieux est venu ___. | à la nage / en bateau / à pied | Un homme est venu à la nage. | Un homme est venu à la nage.
+? Le journal ne parle pas ___. | du phare / du bateau / de l'équipage | le phare n'était pas mentionné. | le phare n'était pas mentionné.
+# Lire la presse | نقرأ الجريدة | Reading the news
+rule | عناوين الأخبار تُسقط être: « Trois hommes sauvés en mer ». | Headlines drop être: « Trois hommes sauvés en mer ».
+rule | الاسم بدل الفعل: sauver ← un sauvetage، découvrir ← une découverte. | Nouns replace verbs: sauver → un sauvetage, découvrir → une découverte.
+- à la une | في الصفحة الأولى | on the front page
+- à la nage | سباحةً | by swimming
+- pas une ligne | ولا سطر | not a single line
+- faire la une | يتصدر الأخبار | to make the headlines
+> « Un incendie dans un hôtel : aucune victime. » | «حريق في فندق: لا ضحايا». | “Hotel fire: no victims.”
+> Cette découverte a fait la une de tous les journaux. | تصدّر هذا الاكتشاف كل الجرائد. | This discovery made the front page of every paper.
+? « Un voleur ___ à la gare » (titre) | arrêté / arrêter / arrête | العنوان بلا être: اسم مفعول. | A headline without être: a participle.
+? sauver → un ___ | sauvetage / sauvement / sauvation | الاسم: un sauvetage. | The noun: un sauvetage.
+? Il est arrivé à la ___, tout mouillé. | nage / mer / natation | سباحةً: à la nage. | By swimming: à la nage.
+? Cette histoire a fait la ___ des journaux. | une / première / page | العبارة: faire la une. | The phrase: faire la une.
+? Quelqu'un a ___ se tromper : ce n'est pas la bonne date. | dû / doit / devoir | استنتاج في الماضي. | A past deduction.
+
+@lesson Q1 | Révision : unité 38 | مراجعة الوحدة 38 | Review: unit 38
+intro | مراجعة التاريخ والأخبار، والمبني للمجهول، وfaire + مصدر. | Review of history, the news, the passive and faire + infinitive.
+sum | راجعنا الوحدة 38. التالي: عالم العمل، والضمير dont. | Unit 38 reviewed. Next: the world of work and the pronoun dont.
+words
+# Qui a fait quoi ? | من فعل ماذا؟ | Who did what?
+rule | المجهول: être + اسم المفعول + par. on للكلام اليومي. faire + مصدر: غيري يعمل. | Passive: être + participle + par. on in everyday speech. faire + infinitive: someone else does it.
+- La porte est ouverte. | الباب مفتوح. | The door is open.
+- On a ouvert la porte. | فُتح الباب. | Someone opened the door.
+- J'ai fait ouvrir la porte. | جعلتهم يفتحون الباب. | I had the door opened.
+- Ça s'ouvre comme ça. | يُفتح هكذا. | It opens like this.
+> Le trésor n'a jamais été retrouvé. | لم يُعثر على الكنز أبدًا. | The treasure has never been found.
+> Nous avons fait repeindre toute la maison. | أعدنا دهن البيت كله. | We had the whole house repainted.
+? Les victimes ont ___ transportées à l'hôpital. | été / étés / étaient | مجهول في الماضي: ont été. | Passive in the past: ont été.
+? Ce château a été détruit ___ un incendie. | par / de / à | الفاعل الحقيقي مع par. | The doer comes after par.
+? Je dois faire ___ mes lunettes. | réparer / réparées / réparez | faire + مصدر. | faire + infinitive.
+? Les murs seront ___ en blanc. | peints / peint / peintes | murs مذكر جمع. | murs is masculine plural.
+? La police a ouvert une ___. | enquête / victime / époque | تحقيق: une enquête. | An investigation: une enquête.
+? Ce fromage ___ mange avec du miel. | se / s'est / est | عادة عامة: se mange. | A general fact: se mange.
+? Il s'est fait ___ par un chien. | mordre / mordu / mord | se faire + مصدر. | se faire + infinitive.
+? La fête a ___ lieu malgré la pluie. | eu / été / fait | avoir lieu ← a eu lieu. | avoir lieu → a eu lieu.

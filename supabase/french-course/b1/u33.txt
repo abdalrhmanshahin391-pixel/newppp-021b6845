@@ -1,0 +1,202 @@
+@unit 33 | ذكريات ورحلات | Memories and journeys
+
+@words W1 | تجارب السفر | Travel experiences
+une aventure | مغامرة | adventure | Ce voyage a été une aventure ! | كانت هذه الرحلة مغامرة! | That trip was an adventure! | 🧭
+un itinéraire | مسار الرحلة | itinerary, route | On a préparé un itinéraire précis. | حضّرنا مسارًا دقيقًا. | We prepared a precise route. | 🗺️
+un séjour | إقامة | stay | On a réservé un séjour de dix jours. | حجزنا إقامة عشرة أيام. | We've booked a ten-day stay. | 🏨
+une traversée | عبور بالبحر | crossing | C'est une traversée de deux heures. | هذا عبور من ساعتين. | It's a two-hour crossing. | ⛴️
+un phare | منارة | lighthouse | On voit un phare au loin. | نرى منارة من بعيد. | You can see a lighthouse in the distance. | 🗼
+une tempête | عاصفة | storm | Une tempête est annoncée ce soir. | أُعلن عن عاصفة هذا المساء. | A storm is forecast tonight. | 🌬️
+débarquer | ينزل من السفينة | to disembark, to land | Les passagers vont débarquer. | سينزل الركاب. | The passengers are about to disembark. | 🛬
+s'égarer | يضلّ الطريق | to get lost | Il est facile de s'égarer ici. | من السهل أن نضلّ الطريق هنا. | It's easy to get lost here. | 🌫️
+dépaysé | يشعر بالغربة والتغيير | out of one's element | Au début, il était complètement dépaysé. | في البداية كان يشعر بغربة تامة. | At first he felt completely out of his element. | 😵‍💫
+isolé | معزول | isolated | C'est un village isolé. | هذه قرية معزولة. | It's an isolated village. | 🏚️
+accueillant | مضياف | welcoming | Son père est très accueillant. | أبوه مضياف جدًا. | His father is very welcoming. | 🤗
+inoubliable | لا يُنسى | unforgettable | C'était un moment inoubliable. | كانت لحظة لا تُنسى. | It was an unforgettable moment. | 💫
+* La {traversée} a été annulée à cause du vent. | أُلغي العبور بسبب الريح. | The crossing was cancelled because of the wind.
+* Le {phare} est visible à trente kilomètres. | تُرى المنارة من بُعد ثلاثين كيلومترًا. | The lighthouse can be seen from thirty kilometres away.
+* Nous nous sommes {égarés} dans la vieille ville. | ضللنا الطريق في المدينة القديمة. | We got lost in the old town.
+* Les habitants de l'île sont {accueillants}. | سكان الجزيرة مضيافون. | The islanders are welcoming.
+* Pendant la {tempête}, personne n'est sorti. | خلال العاصفة لم يخرج أحد. | During the storm nobody went out.
+* Mon {séjour} en Bretagne m'a changé. | إقامتي في بريتاني غيّرتني. | My stay in Brittany changed me.
+
+@lesson S1 | Raconter un voyage | نحكي عن رحلة | Telling a travel story
+intro | نحكي رحلة لم تسر كما خططنا: البداية، المفاجأة، النهاية. | We tell the story of a trip that didn't go to plan: the start, the surprise, the ending.
+sum | Tout avait bien commencé… Et là, surprise ! Finalement, on s'en est sortis. | Tout avait bien commencé… Et là, surprise ! Finalement, on s'en est sortis.
+# Tu ne devineras jamais ! | لن تحزر أبدًا! | You'll never guess!
+rule | نشد انتباه السامع: Tu ne devineras jamais ce qui m'est arrivé ! | Catching the listener's attention: Tu ne devineras jamais ce qui m'est arrivé !
+rule | نروي بالترتيب: au début، et là، du coup (إذن، كلام يومي)، finalement. | Telling it in order: au début, et là, du coup (so, everyday speech), finalement.
+- Il m'est arrivé un truc. | حصل معي شيء. | Something happened to me.
+- et là… | وعندها... | and then…
+- du coup | إذن (كلام يومي) | so (everyday speech)
+- On s'en est sortis. | خرجنا من المشكلة. | We got through it.
+- un imprévu | أمر غير متوقع | something unexpected
+> On devait dormir à l'hôtel, et là, plus de chambres ! | كان من المفترض أن ننام في الفندق، وعندها لا غرف! | We were supposed to sleep at the hotel, and then: no rooms left!
+> Du coup, on a passé la nuit dans la voiture. | فقضينا الليلة في السيارة. | So we spent the night in the car.
+? Tu ne ___ jamais ce qui m'est arrivé ! | devineras / devinera / deviner | النهاية مع tu: -ras. | tu: -ras.
+? Il m'est ___ une chose bizarre hier. | arrivé / arrivée / passé | il m'est arrivé لا يتغير. | il m'est arrivé never changes.
+? Il n'y avait plus de train, du ___ on a marché. | coup / soir / bruit | إذن: du coup. | So: du coup.
+? C'était dur, mais on s'___ est sortis. | en / y / le | العبارة: s'en sortir. | The phrase: s'en sortir.
+? Tout était prévu, mais il y a eu un ___. | imprévu / itinéraire / retour | غير متوقع: un imprévu. | Unexpected: un imprévu.
+? On ___ partir à huit heures, mais la voiture est tombée en panne. | devait / devra / devrait | كان من المفترض: devait. | Was supposed to: devait.
+# Réagir à une histoire | نتفاعل مع القصة | Reacting to a story
+rule | نُظهر الاهتمام: Ah bon ? C'est pas vrai ! Et alors ? | Showing interest: Ah bon ? C'est pas vrai ! Et alors ?
+rule | في الكلام اليومي قد تسقط ne: C'est pas grave. وفي الكتابة نضعها دائمًا. | In everyday speech ne often drops: C'est pas grave. In writing, always keep it.
+- Ah bon ? | حقًا؟ | Really?
+- C'est pas vrai ! | غير معقول! | No way!
+- Et alors ? | وماذا حصل بعدها؟ | And then what?
+- Quelle galère ! | يا لها من ورطة! | What a nightmare!
+> Vous avez dormi dehors ? C'est pas vrai ! | نمتم في الخارج؟ غير معقول! | You slept outside? No way!
+> Quelle galère ! Et alors, vous avez fait quoi ? | يا لها من ورطة! وماذا فعلتم؟ | What a nightmare! So what did you do?
+? – J'ai rencontré un acteur ! – Ah ___ ? | bon / bonne / beau | التعجب: Ah bon ? | Surprise: Ah bon ?
+? Trois heures de retard ? Quelle ___ ! | galère / chance / traversée | موقف صعب: quelle galère. | A bad situation: quelle galère.
+? Et ___ ? Raconte la suite ! | alors / sinon / pourtant | نسأل عن الباقي: Et alors ? | Asking for the rest: Et alors ?
+? À l'écrit : « Ce ___ pas vrai. » | n'est / est / n'ai | في الكتابة نضع ne. | In writing, keep ne.
+? C'est une histoire ___ ! | incroyable / incroyables / croire | صفة مفرد. | A singular adjective.
+? Raconte-moi tout, je t'___ ! | écoute / écoutes / écouter | je t'écoute. | je t'écoute.
+
+@words W2 | الذاكرة والماضي | Memory and the past
+la mémoire | الذاكرة | memory | La mémoire a besoin d'exercice. | الذاكرة تحتاج إلى تمرين. | Memory needs exercise. | 🧠
+la nostalgie | الحنين | nostalgia | La nostalgie arrive le soir. | يأتي الحنين في المساء. | Nostalgia comes in the evening. | 🌆
+un journal intime | مذكرات يومية | diary | Elle tient un journal intime. | تكتب مذكراتها اليومية. | She keeps a diary. | 📔
+une trace | أثر | trace | Il a disparu sans laisser une trace. | اختفى بلا أثر. | He vanished without a trace. | 👣
+un événement | حدث | event | Un événement a changé sa vie. | حدثٌ غيّر حياته. | One event changed his life. | 📌
+un siècle | قرن | century | Ce pont a plus d'un siècle. | عمر هذا الجسر أكثر من قرن. | This bridge is more than a century old. | 🏛️
+disparaître | يختفي | to disappear | Ces métiers vont disparaître. | ستختفي هذه المهن. | These jobs are going to disappear. | 🌫️
+rappeler | يذكّر | to remind | Ça doit te rappeler ton enfance ! | لا بد أن هذا يذكّرك بطفولتك! | That must remind you of your childhood! | 🔔
+quitter | يغادر، يترك | to leave | Elle a dû quitter son pays. | اضطرت إلى مغادرة بلدها. | She had to leave her country. | 🚪
+ancien | قديم، سابق | old, former | C'est un ancien élève de l'école. | هو طالب سابق في المدرسة. | He's a former pupil of the school. | ⏳
+la veille | اليوم السابق | the day before | La veille, il avait plu. | في اليوم السابق كان المطر قد هطل. | It had rained the day before. | 📅
+le lendemain | اليوم التالي | the next day | Le lendemain, nous sommes repartis. | في اليوم التالي رحلنا ثانية. | The next day we set off again. | ➡️
+* Cette chanson me {rappelle} mon enfance. | هذه الأغنية تذكّرني بطفولتي. | This song reminds me of my childhood.
+* Son nom a {disparu} de la liste. | اختفى اسمه من القائمة. | His name has disappeared from the list.
+* J'ai la {nostalgie} des étés chez ma grand-mère. | عندي حنين إلى أصياف بيت جدتي. | I'm nostalgic for the summers at my grandmother's.
+* Il a {quitté} l'île en 1987. | غادر الجزيرة سنة 1987. | He left the island in 1987.
+* Le {lendemain}, tout le village savait. | في اليوم التالي كانت القرية كلها تعرف. | The next day the whole village knew.
+* C'est un {événement} dont on parle encore. | هذا حدث ما زال الناس يتكلمون عنه. | It's an event people still talk about.
+
+@lesson G1 | Le plus-que-parfait | الماضي قبل الماضي: كان قد فعل | The pluperfect: had done
+intro | عندما نحكي عن الماضي ونعود إلى ما حصل قبله نستعمل plus-que-parfait: كان قد غادر. | When you're telling a past story and step back to something earlier, use the plus-que-parfait: he had left.
+sum | avoir / être في imparfait + اسم المفعول: j'avais mangé، elle était partie. | avoir / être in the imparfait + participle: j'avais mangé, elle était partie.
+# J'avais oublié | كنت قد نسيت | I had forgotten
+rule | avais، avais، avait، avions، aviez، avaient + اسم المفعول: j'avais fini. | avais, avais, avait, avions, aviez, avaient + participle: j'avais fini.
+rule | الأفعال التي تأخذ être تبقى معه: elle était partie، ils s'étaient levés. | Verbs that take être keep it: elle était partie, ils s'étaient levés.
+- j'avais mangé | كنت قد أكلت | I had eaten
+- tu avais vu | كنت قد رأيت | you had seen
+- elle était sortie | كانت قد خرجت | she had gone out
+- nous nous étions perdus | كنا قد تهنا | we had got lost
+> Je n'avais jamais vu la mer avant ce voyage. | لم أكن قد رأيت البحر أبدًا قبل هذه الرحلة. | I had never seen the sea before that trip.
+> Quand je suis arrivé, ils étaient déjà partis. | عندما وصلت كانوا قد ذهبوا. | When I arrived, they had already left.
+? J'étais fatigué : j'___ mal dormi. | avais / étais / aurai | dormir مع avoir: j'avais dormi. | dormir takes avoir: j'avais dormi.
+? Le bus ___ déjà parti quand nous sommes arrivés. | était / avait / sera | partir مع être. | partir takes être.
+? Nous n'___ rien mangé depuis la veille. | avions / étions / avons | avoir في imparfait: avions. | avoir in the imparfait: avions.
+? Elle s'___ couchée tôt, alors elle était en forme. | était / avait / est | المنعكس مع être: s'était. | Reflexives take être: s'était.
+? Il a retrouvé la clé qu'il avait ___. | perdue / perdre / perdrait | بعد avait اسم مفعول. | After avait, a participle.
+? Vous ___ réservé avant de venir ? | aviez / étiez / avait | vous aviez. | vous aviez.
+# D'abord l'un, puis l'autre | أيهما حصل أولًا؟ | Which came first?
+rule | الأقدم: plus-que-parfait. الذي بعده: passé composé: Il a raté l'examen، il n'avait pas révisé. | The earlier action: plus-que-parfait. The later: passé composé: Il a raté l'examen, il n'avait pas révisé.
+rule | كلمات مساعدة: déjà، la veille، l'année précédente. | Helpful words: déjà, la veille, l'année précédente.
+- déjà | سابقًا، قد | already
+- pas encore | ليس بعد | not yet
+- la semaine précédente | الأسبوع السابق | the week before
+- deux jours plus tôt | قبل ذلك بيومين | two days earlier
+> Elle a rendu le livre que je lui avais prêté. | أعادت الكتاب الذي كنت قد أعرتها إياه. | She gave back the book I had lent her.
+> La rue était mouillée : il avait plu. | كان الشارع مبللًا: كان المطر قد هطل. | The street was wet: it had rained.
+? Il pleurait parce qu'il ___ son chat. | avait perdu / perdra / perdrait | حصل قبل البكاء. | It happened before the crying.
+? Quand le film a commencé, nous ___ nos places. | avions trouvé / trouverons / trouvons | حصل قبل بداية الفيلم. | It happened before the film started.
+? J'ai reconnu l'homme que j'___ la veille. | avais rencontré / ai rencontré / rencontrerai | اليوم السابق: plus-que-parfait. | The day before: plus-que-parfait.
+? Il ne savait pas nager : il n'___ jamais appris. | avait / était / a eu | avoir + appris. | avoir + appris.
+? Les voisins ___ partis deux jours plus tôt. | étaient / avaient / seront | partir مع être. | partir takes être.
+? Elle m'a montré la photo qu'elle ___ en Italie. | avait prise / prendra / prenne | صورة أقدم من لحظة العرض. | The photo is older than the showing.
+
+@lesson G2 | Les temps du récit | أزمنة القصة | The tenses of a story
+intro | قصة واحدة وثلاثة أزمنة: الصورة، الحدث، وما قبل الحدث. | One story, three tenses: the scene, the event, and what came before.
+sum | imparfait للصورة، passé composé للحدث، plus-que-parfait لما قبله. | imparfait for the scene, passé composé for the event, plus-que-parfait for what came before.
+# La scène, l'action, l'avant | الصورة والحدث وما قبله | Scene, action, background
+rule | الصورة: il faisait nuit. الحدث: j'ai entendu un cri. ما قبله: quelqu'un était entré. | The scene: il faisait nuit. The event: j'ai entendu un cri. Before: quelqu'un était entré.
+rule | passé simple (il arriva، ils virent) تجده في الكتب فقط: نفهمه ولا نقوله. | The passé simple (il arriva, ils virent) is only for books: understand it, don't say it.
+- il arriva | وصل (في الكتب) | he arrived (in books)
+- elle fut | كانت (في الكتب) | she was (in books)
+- ils virent | رأوا (في الكتب) | they saw (in books)
+- il dit | قال (في الكتب) | he said (in books)
+> Il faisait nuit. Soudain, j'ai entendu un bruit : quelqu'un avait ouvert la porte. | كان الليل. فجأة سمعت صوتًا: أحدهم كان قد فتح الباب. | It was dark. Suddenly I heard a noise: someone had opened the door.
+> « Le roi entra et tout le monde se tut. » | «دخل الملك وسكت الجميع». | “The king came in and everyone fell silent.”
+? Il ___ nuit et la mer était calme. | faisait / avait fait / fera | الصورة: imparfait. | The scene: imparfait.
+? Tout à coup, une lumière ___ sur l'eau. | est apparue / apparaissait / apparaîtra | الحدث: passé composé. | The event: passé composé.
+? Il n'avait plus d'argent : il ___ tout dépensé. | avait / était / aura | ما قبل ذلك: avait dépensé. | What came before: avait dépensé.
+? « Il ouvrit la lettre » veut dire : il ___ la lettre. | a ouvert / ouvrira / ouvre | ouvrit = a ouvert. | ouvrit = a ouvert.
+? « Ils furent contents » : c'est le verbe ___. | être / faire / avoir | furent من être. | furent comes from être.
+? Hier, pendant que je dormais, quelqu'un ___ mon vélo. | a volé / volera / vole | الحدث: passé composé. | The event: passé composé.
+# Organiser son récit | ترتيب الحكاية | Shaping your story
+rule | نبدأ بالإطار: C'était en 1987، un soir de novembre. | Start with the setting: C'était en 1987, un soir de novembre.
+rule | نربط: pendant ce temps، au même moment، peu après، depuis ce jour-là. | Link the steps: pendant ce temps, au même moment, peu après, depuis ce jour-là.
+- pendant ce temps | في هذه الأثناء | meanwhile
+- au même moment | في اللحظة نفسها | at the same moment
+- peu après | بعد قليل | shortly afterwards
+- depuis ce jour-là | منذ ذلك اليوم | since that day
+> Peu après, la lumière s'est rallumée. | بعد قليل عاد الضوء. | Shortly afterwards the light came back on.
+> Depuis ce jour-là, il n'a plus jamais pris la mer. | منذ ذلك اليوم لم يركب البحر أبدًا. | Since that day he has never gone to sea again.
+? Je cuisinais ; pendant ce ___, il mettait la table. | temps / soir / tour | في هذه الأثناء: pendant ce temps. | Meanwhile: pendant ce temps.
+? Peu ___, le téléphone a sonné. | après / ensuite / puis | بعد قليل: peu après. | Shortly after: peu après.
+? Depuis ce jour-___, elle a peur des chiens. | là / ci / ça | منذ ذلك اليوم: ce jour-là. | Since that day: ce jour-là.
+? C'___ un soir d'hiver, en 1950. | était / a / avait | الإطار: c'était. | The setting: c'était.
+? Au même ___, la porte s'est ouverte. | moment / heure / époque | في اللحظة نفسها. | At the same moment.
+? D'abord il a ri, ___ il a compris. | puis / pendant / depuis | الترتيب: puis. | Order: puis.
+
+@lesson R1 | Le phare de Kerlann (1) : L'arrivée | منارة كيرلان (1): الوصول | The Kerlann lighthouse (1)
+intro | ياسمين صحفية شابة. تصل إلى جزيرة صغيرة في بريتاني لتكتب عن منارة ستُغلق. | Yasmine is a young journalist. She arrives on a small island in Brittany to write about a lighthouse that is about to close.
+sum | في ليلة من سنة 1987 انطفأت المنارة إحدى عشرة دقيقة. ولا أحد يريد أن يتكلم عن ذلك. | One night in 1987 the light went out for eleven minutes. Nobody wants to talk about it.
+# L'arrivée | الوصول | The arrival
+rule | اقرأ وابحث عن الأزمنة الثلاثة: الصورة، الحدث، وما قبله. | Read and find the three tenses: the scene, the events, and what had happened before.
+- un gardien de phare | حارس منارة | a lighthouse keeper
+- s'éteindre | ينطفئ | to go out (a light)
+- hausser les épaules | يهز كتفيه | to shrug
+- le quai | رصيف الميناء | the quay
+> Le bateau est arrivé à Kerlann à la nuit tombante. Il pleuvait. | وصلت السفينة إلى كيرلان عند هبوط الليل. كان المطر يهطل. | The boat reached Kerlann at nightfall. It was raining.
+> Sur le quai, personne n'attendait Yasmine, sauf un chien. | على الرصيف لم يكن أحد ينتظر ياسمين إلا كلب. | On the quay nobody was waiting for Yasmine except a dog.
+> Son journal lui avait demandé un article simple : on allait fermer le phare. | كانت جريدتها قد طلبت منها مقالًا بسيطًا: المنارة ستُغلق. | Her paper had asked her for a simple article: the lighthouse was going to close.
+> Mais dans le train, elle avait lu une phrase étrange : | لكنها كانت قد قرأت في القطار جملة غريبة: | But on the train she had read a strange sentence:
+> « Une nuit de 1987, le phare s'est éteint pendant onze minutes. » | «في ليلة من سنة 1987 انطفأت المنارة إحدى عشرة دقيقة». | “One night in 1987 the lighthouse went dark for eleven minutes.”
+> Le lendemain, elle a posé la question au café. Le patron a haussé les épaules. | في اليوم التالي سألت في المقهى. فهزّ صاحبه كتفيه. | The next day she asked about it at the café. The owner shrugged.
+> « Le gardien est parti cette année-là, a-t-il dit. On n'en parle pas. » | قال: «غادر الحارس في تلك السنة. نحن لا نتكلم عن ذلك». | “The keeper left that year,” he said. “We don't talk about it.”
+? Quand Yasmine est arrivée, il ___. | pleuvait / neigeait / faisait beau | Il pleuvait. | Il pleuvait.
+? Sur le quai, il y avait seulement ___. | un chien / le patron / le gardien | personne, sauf un chien. | personne, sauf un chien.
+? Yasmine est venue pour ___. | écrire un article / acheter le phare / retrouver son père | Son journal lui avait demandé un article. | Son journal lui avait demandé un article.
+? Le phare s'est éteint pendant ___ minutes. | onze / sept / vingt | pendant onze minutes. | pendant onze minutes.
+? Le patron du café ___. | ne veut pas en parler / raconte tout / était gardien | On n'en parle pas. | On n'en parle pas.
+? Le gardien a quitté l'île ___. | en 1987 / en 1950 / en 2007 | Le gardien est parti cette année-là. | Le gardien est parti cette année-là.
+# Les mots du récit | كلمات القصة | Story words
+rule | cette année-là، ce soir-là: نضيف -là عندما نحكي عن زمن بعيد. | cette année-là, ce soir-là: add -là when the story is set in a time gone by.
+rule | في القصص نقلب الفعل والفاعل بعد الكلام: dit-elle، a-t-il répondu. | In stories, verb and subject swap after speech: dit-elle, a-t-il répondu.
+- à la nuit tombante | عند هبوط الليل | at nightfall
+- ce soir-là | في ذلك المساء | that evening
+- a-t-il répondu | أجاب | he answered
+- étrange | غريب | strange
+> « Je ne sais rien », a-t-elle répondu. | أجابت: «لا أعرف شيئًا». | “I don't know anything,” she answered.
+> Ce soir-là, la mer était noire. | في ذلك المساء كان البحر أسود. | That evening the sea was black.
+? « Partez ! » ___-il crié. | a-t / a / t'a | بين حرفي علة نضيف t. | Between two vowels, add a t.
+? Cette année-___, il n'a pas neigé. | là / ci / de | زمن بعيد: cette année-là. | A distant time: cette année-là.
+? La lampe s'est ___ toute seule. | éteinte / éteindre / éteint | lampe مؤنث مع être. | lampe is feminine, with être.
+? Il n'a pas répondu, il a ___ les épaules. | haussé / cassé / posé | العبارة: hausser les épaules. | The phrase: hausser les épaules.
+? Le bateau est arrivé à la nuit ___. | tombante / tombant / tombantes | العبارة: à la nuit tombante. | The phrase: à la nuit tombante.
+
+@lesson Q1 | Révision : unité 33 | مراجعة الوحدة 33 | Review: unit 33
+intro | مراجعة السفر والذاكرة وأزمنة القصة. | Review of travel, memory and the tenses of a story.
+sum | راجعنا الوحدة 33. التالي: الدراسة، وبداية subjonctif. | Unit 33 reviewed. Next: studies, and the start of the subjonctif.
+words
+# Trois temps, une histoire | ثلاثة أزمنة وقصة واحدة | Three tenses, one story
+rule | الصورة: imparfait. الحدث: passé composé. قبل الحدث: plus-que-parfait. | Scene: imparfait. Event: passé composé. Before the event: plus-que-parfait.
+- Il faisait froid. | كان الجو باردًا. | It was cold.
+- J'ai frappé. | طرقت الباب. | I knocked.
+- Elle était déjà sortie. | كانت قد خرجت. | She had already gone out.
+- Tout avait changé. | كان كل شيء قد تغيّر. | Everything had changed.
+> Quand je suis revenu au village, l'école avait disparu. | عندما عدت إلى القرية كانت المدرسة قد اختفت. | When I went back to the village, the school had disappeared.
+> Elle m'a rappelé une histoire que j'avais oubliée. | ذكّرتني بقصة كنت قد نسيتها. | She reminded me of a story I had forgotten.
+? Il avait froid parce qu'il ___ son manteau. | avait oublié / oubliera / oublie | حصل قبل ذلك. | It happened earlier.
+? Nous dormions quand la tempête ___. | a commencé / commencera / commence | الحدث: passé composé. | The event: passé composé.
+? Ces photos me ___ mon village. | rappellent / rappelle / rappeler | الفاعل جمع. | The subject is plural.
+? Elle ___ déjà partie quand j'ai appelé. | était / avait / a | partir مع être. | partir takes être.
+? Il a disparu sans laisser de ___. | trace / séjour / siècle | بلا أثر: sans laisser de trace. | Without a trace.
+? Les gens d'ici sont chaleureux et ___. | accueillants / isolés / dépaysés | يستقبلون الناس جيدًا. | They welcome people warmly.
+? Le 3 mai, j'ai pris le train ; ___, le 4, j'étais à Nice. | le lendemain / la veille / autrefois | اليوم التالي: le lendemain. | The next day: le lendemain.
+? Je n'___ jamais entendu cette langue avant ce jour-là. | avais / étais / aurai | avoir + entendu. | avoir + entendu.
