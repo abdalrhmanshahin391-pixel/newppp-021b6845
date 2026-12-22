@@ -91,7 +91,7 @@ rule | on تعني «نحن» في الكلام اليومي، وتأخذ est: o
 - elle est | هي | she is
 - on est | نحن (في الكلام اليومي) | we are (everyday speech)
 > Je suis étudiant à Amman. | أنا طالب في عمّان. | I am a student in Amman.
-> Elle est professeure de français. | هي معلّمة لغة فرنسية. | She is a French teacher.
+> Elle est professeure et on est amies. | هي معلّمة ونحن صديقتان. | She is a teacher and we are friends.
 ? Je ___ étudiant. | suis / es / est | je suis. | je suis.
 ? Tu ___ de Paris ? | es / est / suis | tu es. | tu es.
 ? Il ___ médecin. | est / es / sont | il est. | il est.
