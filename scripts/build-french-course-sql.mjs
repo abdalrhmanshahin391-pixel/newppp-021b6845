@@ -28,9 +28,9 @@ export const SOURCE = join(root, "supabase", "french-course");
 export const LEVELS = {
   a1: { units: [1, 18], migration: "20261223100000_french_a1", drizzle: "0057_french_a1" },
   a2: { units: [19, 32], migration: "20261223110000_french_a2", drizzle: "0058_french_a2" },
-  b1: { units: [33, 48], migration: "20261223120000_french_b1", drizzle: "0059_french_b1" },
-  b2: { units: [49, 64], migration: "20261223130000_french_b2", drizzle: "0060_french_b2" },
-  c1: { units: [65, 80], migration: "20261223140000_french_c1", drizzle: "0061_french_c1" },
+  b1: { units: [33, 48], migration: "20261223120000_french_b1", drizzle: "0060_french_b1" },
+  b2: { units: [49, 64], migration: "20261223130000_french_b2", drizzle: "0061_french_b2" },
+  c1: { units: [65, 80], migration: "20261223140000_french_c1", drizzle: "0062_french_c1" },
 };
 
 const NBSP = "\u00a0";
@@ -267,14 +267,21 @@ function buildPart(part, index, page, lesson, seed) {
 const ARABIC_LETTER = /[\u0600-\u06ff]/;
 const ANY_LETTER = /[\u0600-\u06ffA-Za-zÀ-ÿœŒ]/;
 
-/** Arabic shown as plain text: an arrow between two French words runs left to right there. */
+/**
+ * Arabic shown as plain text: an arrow between two French words runs left to right there, and the
+ * hyphen of an ending (-ons, parl-) and the mark that closes a French question stay on their side.
+ */
 function plainArabic(ar) {
-  return ar.replace(/ ← /g, (arrow, at) => {
-    const before = [...ar.slice(0, at)].reverse().find((letter) => ANY_LETTER.test(letter));
-    const after = [...ar.slice(at + 3)].find((letter) => ANY_LETTER.test(letter));
-    const latin = (letter) => letter && !ARABIC_LETTER.test(letter);
-    return latin(before) && latin(after) ? " → " : arrow;
-  });
+  return ar
+    .replace(/ ← /g, (arrow, at) => {
+      const before = [...ar.slice(0, at)].reverse().find((letter) => ANY_LETTER.test(letter));
+      const after = [...ar.slice(at + 3)].find((letter) => ANY_LETTER.test(letter));
+      const latin = (letter) => letter && !ARABIC_LETTER.test(letter);
+      return latin(before) && latin(after) ? " → " : arrow;
+    })
+    .replace(/(^|[^A-Za-zÀ-ÿœŒ0-9_])-(?=[A-Za-zÀ-ÿœŒ])/g, "$1\u200e-")
+    .replace(/([A-Za-zÀ-ÿœŒ])-(?![A-Za-zÀ-ÿœŒ0-9_])/g, "$1-\u200e")
+    .replace(/[A-Za-zÀ-ÿœŒ](?:[\s\u00a0\u202f]*[?!…])+/g, "$&\u200e");
 }
 
 /** Arabic on the study page, whose blocks read left to right: the line keeps its own direction. */
