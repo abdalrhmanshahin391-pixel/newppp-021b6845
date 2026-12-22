@@ -1,0 +1,202 @@
+@unit 44 | الصحة والمخاطر | Health and risks
+
+@words W1 | في المستشفى | At the hospital
+une opération | عملية جراحية | operation | C'est une opération courante. | هذه عملية شائعة. | It's a common operation. | 🏥
+un traitement | علاج | treatment | Il suit un traitement depuis un mois. | يتابع علاجًا منذ شهر. | He's been having treatment for a month. | 💊
+un symptôme | عَرَض مرضي | symptom | La fièvre est un symptôme. | الحمى عَرَض. | Fever is a symptom. | 🌡️
+un vaccin | لقاح | vaccine | On a trouvé un vaccin. | وُجد لقاح. | A vaccine has been found. | 💉
+une douleur | ألم | pain | J'ai une douleur au dos. | عندي ألم في الظهر. | I have a pain in my back. | ⚡
+un chirurgien | جرّاح | surgeon | Son oncle est un chirurgien connu. | عمه جرّاح معروف. | His uncle is a well-known surgeon. | 🔪
+une allergie | حساسية | allergy | Elle a une allergie au lait. | عندها حساسية من الحليب. | She has a milk allergy. | 🥛
+soigner | يعالج | to treat | Les infirmiers vont te soigner. | سيعالجك الممرضون. | The nurses will treat you. | 🩺
+s'évanouir | يُغمى عليه | to faint | Elle a peur de s'évanouir. | تخاف أن يُغمى عليها. | She's afraid of fainting. | 😵
+avaler | يبتلع | to swallow | Je n'arrive pas à avaler ce comprimé. | لا أستطيع أن أبتلع هذه الحبة. | I can't swallow this tablet. | 👅
+contagieux | معدٍ | contagious | Ce virus est très contagieux. | هذا الفيروس معدٍ جدًا. | This virus is very contagious. | 🦠
+enceinte | حامل | pregnant | Sa sœur est enceinte de six mois. | أخته حامل في الشهر السادس. | His sister is six months pregnant. | 🤰
+* Il a été {soigné} à l'hôpital de Zarqa. | عولج في مستشفى الزرقاء. | He was treated at Zarqa hospital.
+* Elle s'est {évanouie} à cause de la chaleur. | أُغمي عليها بسبب الحر. | She fainted because of the heat.
+* La {douleur} a disparu après deux jours. | اختفى الألم بعد يومين. | The pain disappeared after two days.
+* Quels sont vos {symptômes} ? | ما هي الأعراض عندكم؟ | What are your symptoms?
+* Le {chirurgien} a opéré pendant six heures. | أجرى الجرّاح العملية ست ساعات. | The surgeon operated for six hours.
+* Restez chez vous : c'est {contagieux}. | ابقوا في بيوتكم: هذا معدٍ. | Stay at home: it's contagious.
+
+@lesson S1 | Chez le spécialiste | عند الطبيب المختص | Seeing a specialist
+intro | نشرح حالتنا بدقة، ونفهم تعليمات الطبيب، ونطمئن على مريض. | We explain our condition precisely, understand the doctor's instructions and ask after a patient.
+sum | J'ai mal depuis une semaine. / Vous êtes allergique à quelque chose ? / Il est hors de danger. | J'ai mal depuis une semaine. / Vous êtes allergique à quelque chose ? / Il est hors de danger.
+# Expliquer précisément | نشرح بدقة | Explaining precisely
+rule | متى وأين وكيف: Ça me prend ici. Ça fait mal quand j'appuie. | When, where, how: Ça me prend ici. Ça fait mal quand j'appuie.
+rule | التاريخ المرضي: J'ai déjà été opéré. Je suis allergique à… | Medical history: J'ai déjà été opéré. Je suis allergique à…
+- Ça fait mal quand… | يؤلمني عندما... | It hurts when…
+- être allergique à | عنده حساسية من | to be allergic to
+- avoir des vertiges | يشعر بدوار | to feel dizzy
+- une ordonnance | وصفة طبية | a prescription
+- un effet secondaire | أثر جانبي | a side effect
+> J'ai des vertiges quand je me lève trop vite. | أشعر بدوار عندما أنهض بسرعة. | I feel dizzy when I get up too quickly.
+> Ce médicament a des effets secondaires, lisez bien la notice. | لهذا الدواء آثار جانبية، اقرؤوا النشرة جيدًا. | This medicine has side effects, read the leaflet carefully.
+? Ça fait mal quand j'___ ici. | appuie / appuyer / appuies | je: j'appuie. | je: j'appuie.
+? Je suis allergique ___ poussière. | à la / de la / la | allergique à. | allergique à.
+? Le médecin m'a fait une ___ pour la pharmacie. | ordonnance / réclamation / facture | وصفة: une ordonnance. | A prescription: une ordonnance.
+? J'ai la tête qui tourne : j'ai des ___. | vertiges / vaccins / notices | دوار: des vertiges. | Dizziness: des vertiges.
+? J'ai déjà ___ opéré du genou. | été / eu / fait | مجهول في الماضي: j'ai été opéré. | Passive in the past: j'ai été opéré.
+? Ce médicament a un effet ___ : il endort. | secondaire / seconde / deuxième | العبارة: effet secondaire. | The phrase: effet secondaire.
+# Prendre des nouvelles | نسأل عن الحال | Asking after someone
+rule | نسأل: Comment va-t-il ? Il va mieux ? Il est hors de danger ? | Asking: Comment va-t-il ? Il va mieux ? Il est hors de danger ?
+rule | التحسن: se remettre de، reprendre des forces. التدهور: aller de plus en plus mal. | Getting better: se remettre de, reprendre des forces. Getting worse: aller de plus en plus mal.
+- hors de danger | خارج الخطر | out of danger
+- se remettre | يتعافى | to recover
+- reprendre des forces | يستعيد قوته | to get one's strength back
+- prendre des nouvelles | يسأل عن الحال | to ask after someone
+> Elle se remet doucement de son opération. | تتعافى ببطء من عمليتها. | She's slowly recovering from her operation.
+> Il est hors de danger, mais il doit rester une semaine. | هو خارج الخطر لكن عليه أن يبقى أسبوعًا. | He's out of danger, but he has to stay a week.
+? Comment ___-t-il ce matin ? | va / vas / est | aller للحال: comment va-t-il. | aller for health: comment va-t-il.
+? Il est ___ de danger, soyez tranquilles. | hors / dehors / sorti | العبارة: hors de danger. | The phrase: hors de danger.
+? Elle s'est bien ___ de sa grippe. | remise / remis / remettre | الفاعل مؤنث. | The subject is feminine.
+? Mange, il faut ___ des forces ! | reprendre / rendre / comprendre | العبارة: reprendre des forces. | The phrase: reprendre des forces.
+? Il ne va pas mieux, il va de plus en plus ___. | mal / mauvais / bien | aller mal. | aller mal.
+? Je t'appelle pour ___ de tes nouvelles. | prendre / faire / mettre | العبارة: prendre des nouvelles. | The phrase: prendre des nouvelles.
+
+@words W2 | الخطر والسلامة | Danger and safety
+la sécurité | السلامة | safety, security | La sécurité passe avant tout. | السلامة قبل كل شيء. | Safety comes first. | 🦺
+un témoin | شاهد | witness | La police a trouvé un témoin. | وجدت الشرطة شاهدًا. | The police have found a witness. | 👁️
+un choc | صدمة، اصطدام | shock, impact | C'était un choc pour nous tous. | كانت صدمة لنا جميعًا. | It was a shock for us all. | 💥
+le hasard | الصدفة | chance | Le hasard fait bien les choses. | الصدفة ترتب الأمور أحيانًا. | Chance works things out well. | 🎲
+un réflexe | ردة فعل سريعة | reflex | Il a eu un réflexe incroyable. | كانت عنده ردة فعل مذهلة. | He had an incredible reflex. | ⚡
+une ambulance | سيارة إسعاف | ambulance | Une ambulance est en route. | سيارة إسعاف في الطريق. | An ambulance is on its way. | 🚑
+freiner | يفرمل | to brake | Il n'a pas eu le temps de freiner. | لم يكن عنده وقت ليفرمل. | He didn't have time to brake. | 🛑
+glisser | ينزلق | to slip | Attention, on peut glisser ici. | انتبه، يمكن أن ننزلق هنا. | Careful, you can slip here. | 🧊
+se noyer | يغرق | to drown | Il a failli se noyer. | كاد يغرق. | He nearly drowned. | 🌊
+renverser | يدهس، يقلب | to knock over, to run over | Une voiture a failli le renverser. | كادت سيارة تدهسه. | A car nearly ran him over. | 🚗
+prudemment | بحذر | carefully | Roule prudemment, il pleut. | قُد بحذر، إنها تمطر. | Drive carefully, it's raining. | 🐢
+indemne | سالم، بلا أذى | unharmed | Le conducteur est sorti indemne. | خرج السائق سالمًا. | The driver came out unharmed. | 🍀
+* Le {témoin} a tout raconté. | حكى الشاهد كل شيء. | The witness told everything.
+* La voiture a {freiné} trop tard. | فرملت السيارة متأخرة جدًا. | The car braked too late.
+* J'ai {glissé} sur une feuille mouillée. | انزلقت على ورقة شجر مبللة. | I slipped on a wet leaf.
+* Par {hasard}, un médecin passait par là. | صدفةً كان طبيب يمر من هناك. | By chance, a doctor was passing.
+* Un vélo a {renversé} une vieille dame. | صدمت دراجة سيدة عجوزًا. | A bike knocked over an old lady.
+* L'{ambulance} est arrivée en cinq minutes. | وصلت سيارة الإسعاف في خمس دقائق. | The ambulance arrived in five minutes.
+
+@lesson G1 | Si + plus-que-parfait | لو كان قد حصل... | If it had happened…
+intro | «لو كنت قد فرملت لما وقع الحادث»: شرط مستحيل لأن الماضي انتهى. | “If I had braked, there wouldn't have been an accident”: impossible now, because the past is over.
+sum | si + plus-que-parfait، ثم conditionnel passé: Si j'avais su, je serais venu. | si + plus-que-parfait, then past conditional: Si j'avais su, je serais venu.
+# Si j'avais su, je serais venu. | لو كنت أعرف لأتيت | If I'd known, I'd have come
+rule | si + plus-que-parfait ← conditionnel passé: Si tu avais appelé، j'aurais répondu. | si + plus-que-parfait → past conditional: Si tu avais appelé, j'aurais répondu.
+rule | القاعدة نفسها: لا conditionnel بعد si. | Same rule as ever: no conditional after si.
+- si j'avais su | لو كنت أعرف | if I had known
+- je serais venu | لأتيت | I would have come
+- si tu m'avais dit | لو قلت لي | if you had told me
+- s'il n'avait pas plu | لو لم تمطر | if it hadn't rained
+> S'il avait mis sa ceinture, il n'aurait pas été blessé. | لو وضع حزامه لما أُصيب. | If he had worn his seat belt, he wouldn't have been hurt.
+> Si nous étions partis plus tôt, nous aurions vu le spectacle. | لو غادرنا أبكر لرأينا العرض. | If we had left earlier, we'd have seen the show.
+? Si tu m'___ appelé, je t'aurais aidé. | avais / aurais / as | بعد si: plus-que-parfait. | After si: plus-que-parfait.
+? Si j'avais eu ton numéro, je t'___ prévenu. | aurais / avais / aurai | النتيجة: conditionnel passé. | The result: past conditional.
+? S'il avait freiné, il n'___ pas eu d'accident. | aurait / avait / aura | النتيجة: conditionnel passé. | The result: past conditional.
+? Si nous ___ restés, nous aurions raté le train. | étions / serions / avions | rester مع être، وبعد si: étions. | rester takes être; after si: étions.
+? Elle serait venue si elle ___ su. | avait / aurait / était | بعد si: plus-que-parfait. | After si: plus-que-parfait.
+? Si vous étiez arrivés à l'heure, nous ___ partis ensemble. | serions / étions / aurions | partir مع être: serions partis. | partir takes être: serions partis.
+# Hier et aujourd'hui | أمس واليوم معًا | Yesterday and today
+rule | سبب في الماضي ونتيجة الآن: Si j'avais dormi، je ne serais pas fatigué maintenant. | A past cause, a present result: Si j'avais dormi, je ne serais pas fatigué maintenant.
+rule | sans + اسم يعوّض si: Sans toi، je serais tombé. | sans + noun can replace si: Sans toi, je serais tombé.
+- maintenant, je serais… | لكنت الآن... | now I would be…
+- sans ton aide | لولا مساعدتك | without your help
+- grâce à toi | بفضلك | thanks to you
+- heureusement que | لحسن الحظ أن | thank goodness
+> Si j'avais étudié la médecine, je serais médecin aujourd'hui. | لو درست الطب لكنت طبيبًا اليوم. | If I'd studied medicine, I'd be a doctor today.
+> Sans ce témoin, on n'aurait jamais su la vérité. | لولا هذا الشاهد لما عرفنا الحقيقة أبدًا. | Without this witness, we'd never have known the truth.
+? Si j'avais mieux dormi, je ___ en forme maintenant. | serais / étais / serai | نتيجة الآن: conditionnel. | A result now: conditional.
+? ___ ton aide, j'aurais abandonné. | Sans / Avec / Si | لولا: sans. | Without: sans.
+? Si tu n'avais pas tout mangé, il ___ encore du gâteau. | resterait / restait / restera | نتيجة الآن: conditionnel. | A result now: conditional.
+? Heureusement ___ tu étais là ! | que / de / si | heureusement que. | heureusement que.
+? Si elle n'___ pas tombée, elle jouerait ce soir. | était / avait / serait | tomber مع être: était tombée. | tomber takes être: était tombée.
+? Sans la pluie, nous ___ mangé dehors. | aurions / avions / aurons | sans = si: conditionnel passé. | sans = si: past conditional.
+
+@lesson G2 | Si … que, tellement … que | إلى درجة أن | So … that
+intro | نربط السبب بالنتيجة القوية: متعب إلى درجة أنه نام واقفًا. | We link a cause to a strong result: so tired that he fell asleep standing up.
+sum | si / tellement + صفة + que. tant / tellement + فعل + que. tant de / tellement de + اسم + que. | si / tellement + adjective + que. tant / tellement with a verb. tant de / tellement de + noun + que.
+# si fatigué que… | متعب إلى درجة أن... | So tired that…
+rule | si أو tellement + صفة أو ظرف + que: Il parle si vite que je ne comprends pas. | si or tellement + adjective or adverb + que: Il parle si vite que je ne comprends pas.
+rule | assez / trop … pour + مصدر: Il est trop jeune pour conduire. | assez / trop … pour + infinitive: Il est trop jeune pour conduire.
+- si beau que | جميل إلى درجة أن | so beautiful that
+- tellement froid que | بارد إلى درجة أن | so cold that
+- si bien que | بحيث أن | with the result that
+- trop loin pour | أبعد من أن | too far to
+> Il faisait tellement noir qu'on ne voyait pas nos pieds. | كان الظلام شديدًا حتى إننا لم نكن نرى أقدامنا. | It was so dark we couldn't see our feet.
+> Elle était si émue qu'elle ne pouvait plus parler. | كانت متأثرة إلى درجة أنها لم تعد تستطيع الكلام. | She was so moved she couldn't speak any more.
+? Il est ___ grand qu'il touche le plafond. | si / tant / très | si + صفة + que. | si + adjective + que.
+? Elle parle tellement vite ___ personne ne la comprend. | que / de / pour | tellement … que. | tellement … que.
+? Cette valise est trop lourde ___ la porter seul. | pour / que / de | trop … pour + مصدر. | trop … pour + infinitive.
+? Le film était ___ long que je me suis endormi. | tellement / tant / beaucoup | tellement + صفة. | tellement + adjective.
+? Il a couru si vite ___ gagné. | qu'il a / que il a / qui a | si … que، وque ← qu'. | si … que, and que → qu'.
+? Il neigeait, si ___ que la route était fermée. | bien / bon / tant | بحيث أن: si bien que. | With the result that: si bien que.
+# tant de bruit que… | ضجيج كثير إلى درجة أن... | So much noise that…
+rule | مع الفعل: Il a tant ri qu'il a pleuré. Il travaille tellement qu'il est malade. | With a verb: Il a tant ri qu'il a pleuré. Il travaille tellement qu'il est malade.
+rule | مع الاسم: tant de، tellement de + اسم: Il y avait tant de monde que… | With a noun: tant de, tellement de + noun: Il y avait tant de monde que…
+- J'ai tant ri ! | ضحكت كثيرًا جدًا! | I laughed so much!
+- tant de monde | ناس كثيرون جدًا | so many people
+- tellement de travail | عمل كثير جدًا | so much work
+- à tel point que | إلى حد أن | to such an extent that
+> Il y avait tant de bruit que je n'ai rien entendu. | كان الضجيج كثيرًا حتى إنني لم أسمع شيئًا. | There was so much noise that I heard nothing.
+> Elle travaille tellement qu'elle oublie de manger. | تعمل كثيرًا حتى إنها تنسى أن تأكل. | She works so much that she forgets to eat.
+? Il y avait tellement ___ monde qu'on ne pouvait pas entrer. | de / du / des | tellement de + اسم. | tellement de + noun.
+? J'ai ___ mangé que j'ai mal au ventre. | tant / si / très | مع الفعل: tant. | With a verb: tant.
+? Il a ___ de travail qu'il ne dort plus. | tant / si / très | tant de + اسم. | tant de + noun.
+? Elle a tant pleuré ___ ses yeux sont rouges. | que / de / si | tant … que. | tant … que.
+? Le vent soufflait, à tel ___ qu'un arbre est tombé. | point / fois / moment | العبارة: à tel point que. | The phrase: à tel point que.
+? Tu m'as ___ manqué ! | tellement / si / très | مع الفعل: tellement. | With a verb: tellement.
+
+@lesson R1 | Le phare de Kerlann (12) : La cabane | منارة كيرلان (12): الكوخ | The Kerlann lighthouse (12)
+intro | المفتاح الصدئ يفتح كوخ الحارس القديم. ياسمين وآن تدخلان معًا. | The rusty key opens the keeper's old hut. Yasmine and Anne go in together.
+sum | الصفحة الناقصة هناك. قطعها يان بنفسه ليحمي آلان. | The missing page is there. Yann had cut it out himself, to protect Alan.
+# La page du 12 novembre | صفحة 12 تشرين الثاني | The page for 12 November
+rule | اقرأ وابحث عن si + plus-que-parfait، وعن si … que. | Read and find si + plus-que-parfait, and si … que.
+- une cabane | كوخ | a hut
+- la poussière | الغبار | dust
+- plier | يطوي | to fold
+- un garçon | صبي، شاب صغير | a boy
+> La serrure était si rouillée qu'il a fallu dix minutes pour ouvrir. | كان القفل صدئًا إلى درجة أن فتحه احتاج عشر دقائق. | The lock was so rusty that it took ten minutes to open.
+> Sous la poussière, il y avait une table, un lit et un livre sur les étoiles. | تحت الغبار كانت طاولة وسرير وكتاب عن النجوم. | Under the dust there was a table, a bed and a book about the stars.
+> Une feuille pliée est tombée du livre. L'écriture de Yann. | سقطت من الكتاب ورقة مطوية. خط يان. | A folded sheet fell out of the book. Yann's handwriting.
+> « 12 novembre. Fièvre. J'ai laissé le petit seul. C'est ma faute, pas la sienne. » | «12 تشرين الثاني. حمّى. تركت الصغير وحده. هذا خطئي وليس خطأه». | “12 November. Fever. I left the boy on his own. It's my fault, not his.”
+> « S'il avait eu quelqu'un avec lui, il n'aurait pas dormi. » | «لو كان معه أحد لما نام». | “If he had had someone with him, he wouldn't have slept.”
+> « Un garçon de dix-neuf ans ne doit pas payer pour ça toute sa vie. » | «يجب ألا يدفع شاب في التاسعة عشرة ثمن ذلك طوال حياته». | “A boy of nineteen mustn't pay for that all his life.”
+> Anne pleurait. « Si j'avais lu cette page, je l'aurais cherché », a-t-elle dit. | كانت آن تبكي. قالت: «لو قرأت هذه الصفحة لبحثت عنه». | Anne was crying. “If I had read this page, I'd have looked for him,” she said.
+? La serrure était très ___. | rouillée / neuve / petite | si rouillée que… | si rouillée que…
+? La feuille était cachée ___. | dans un livre / sous le lit / dans la table | est tombée du livre. | est tombée du livre.
+? C'est ___ qui avait coupé la page. | Yann / Alan / Anne | L'écriture de Yann. | L'écriture de Yann.
+? Yann pense que la faute est ___. | la sienne / celle d'Alan / celle du maire | C'est ma faute, pas la sienne. | C'est ma faute, pas la sienne.
+? Le livre parlait ___. | des étoiles / de la mer / des bateaux | un livre sur les étoiles. | un livre sur les étoiles.
+? Si Anne avait lu la page, elle ___ Yann. | aurait cherché / aurait accusé / aurait oublié | je l'aurais cherché. | je l'aurais cherché.
+# Imaginer un autre passé | نتخيل ماضيًا آخر | Imagining a different past
+rule | للندم: Si seulement j'avais su ! وللوم: Si tu m'avais écouté… | Regret: Si seulement j'avais su ! Blame: Si tu m'avais écouté…
+rule | il faut + وقت = يحتاج إلى: Il a fallu dix minutes. | il faut + time = it takes: Il a fallu dix minutes.
+- Si seulement j'avais su ! | يا ليتني كنت أعرف! | If only I'd known!
+- Il a fallu une heure. | احتاج الأمر ساعة. | It took an hour.
+- payer pour les autres | يدفع ثمن أخطاء غيره | to pay for other people
+- toute sa vie | طوال حياته | all his life
+> Si seulement nous avions pris une photo ! | يا ليتنا التقطنا صورة! | If only we'd taken a photo!
+> Il a fallu trois jours pour réparer le toit. | احتاج إصلاح السقف ثلاثة أيام. | It took three days to repair the roof.
+? Si seulement tu m'___ dit la vérité ! | avais / aurais / as | Si seulement + plus-que-parfait. | Si seulement + plus-que-parfait.
+? Il a ___ deux heures pour trouver un taxi. | fallu / falloir / faut | il faut ← il a fallu. | il faut → il a fallu.
+? Il a vécu ici ___ sa vie. | toute / tout / tous | vie مؤنث. | vie is feminine.
+? Ce n'est pas ma faute, c'est ___. | la sienne / sa / le sien | faute مؤنث وبلا اسم بعده. | faute is feminine, no noun after it.
+? Si j'avais écouté mes parents, j'___ étudié le droit. | aurais / avais / aurai | النتيجة: conditionnel passé. | The result: past conditional.
+
+@lesson Q1 | Révision : unité 44 | مراجعة الوحدة 44 | Review: unit 44
+intro | مراجعة الصحة والخطر، وsi + plus-que-parfait، وsi … que. | Review of health and danger, si + plus-que-parfait and si … que.
+sum | راجعنا الوحدة 44. التالي: السينما والفن، ومطابقة اسم المفعول مع avoir. | Unit 44 reviewed. Next: cinema and art, and agreement with avoir.
+words
+# Trois sortes de si | ثلاثة أنواع من si | Three kinds of si
+rule | ممكن: si + présent ← futur. خيال: si + imparfait ← conditionnel. ماضٍ انتهى: si + plus-que-parfait ← conditionnel passé. | si + présent → futur. si + imparfait → conditional. si + plus-que-parfait → past conditional.
+- si je peux | إن استطعت | if I can
+- si je pouvais | لو كنت أستطيع | if I could
+- si j'avais pu | لو كنت قد استطعت | if I'd been able to
+- tellement que | كثيرًا إلى درجة أن | so much that
+> Si on avait vérifié les freins, rien ne serait arrivé. | لو فُحصت الفرامل لما حصل شيء. | If the brakes had been checked, nothing would have happened.
+> Il avait tellement mal qu'il ne pouvait plus marcher. | كان يتألم إلى درجة أنه لم يعد يستطيع المشي. | He was in so much pain that he could no longer walk.
+? Si j'avais su, je n'___ rien dit. | aurais / avais / aurai | النتيجة: conditionnel passé. | The result: past conditional.
+? Si tu ___ plus de sport, tu te sentirais mieux. | faisais / ferais / feras | sentirais ← imparfait بعد si. | sentirais → imparfait after si.
+? Le café était ___ chaud que je me suis brûlé. | si / tant / beaucoup | si + صفة. | si + adjective.
+? Il y avait tant ___ voitures qu'on est rentrés à pied. | de / des / que | tant de + اسم. | tant de + noun.
+? Elle a eu un accident, mais elle est sortie ___. | indemne / contagieuse / enceinte | بلا أذى: indemne. | Unharmed: indemne.
+? Tu as de la fièvre ? C'est un ___ de la grippe. | symptôme / vaccin / témoin | عَرَض: symptôme. | A sign of illness: symptôme.
+? Sans ta carte, nous nous ___ perdus. | serions / aurions / étions | المنعكس مع être، conditionnel passé. | Reflexive with être, past conditional.
+? Si vous étiez venus, vous ___ ri ! | auriez / aviez / seriez | rire مع avoir. | rire takes avoir.

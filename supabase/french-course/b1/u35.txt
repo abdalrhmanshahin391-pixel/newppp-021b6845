@@ -1,0 +1,204 @@
+@unit 35 | الأحلام والمال | Dreams and money
+
+@words W1 | المال والميزانية | Money and budget
+un budget | ميزانية | budget | Il faut faire un budget chaque mois. | يجب إعداد ميزانية كل شهر. | You should make a budget every month. | 📊
+un prêt | قرض | loan | Elle a demandé un prêt à la banque. | طلبت قرضًا من البنك. | She asked the bank for a loan. | 🏦
+une dette | دَين | debt | Il a remboursé une dette ancienne. | سدّد دينًا قديمًا. | He paid off an old debt. | 📉
+un impôt | ضريبة | tax | Tout le monde paie un impôt. | الجميع يدفع ضريبة. | Everyone pays a tax. | 🧾
+une assurance | تأمين | insurance | Il faut une assurance pour conduire. | يلزم تأمين لقيادة السيارة. | You need insurance to drive. | 🛡️
+un héritage | ميراث | inheritance | Cette maison est un héritage de famille. | هذا البيت ميراث عائلي. | This house is a family inheritance. | 🏡
+gagner sa vie | يكسب رزقه | to earn one's living | Il est difficile de gagner sa vie ainsi. | من الصعب كسب الرزق هكذا. | It's hard to earn a living that way. | 💼
+gaspiller | يبذّر | to waste | Il ne faut pas gaspiller l'eau. | يجب عدم تبذير الماء. | You mustn't waste water. | 🚰
+investir | يستثمر | to invest | Elle veut investir dans un restaurant. | تريد أن تستثمر في مطعم. | She wants to invest in a restaurant. | 📈
+partager | يتقاسم | to share | On peut partager les frais. | يمكننا تقاسم المصاريف. | We can share the costs. | 🤝
+riche | غني | rich | On peut être heureux sans être riche. | يمكن أن نكون سعداء بلا غنى. | You can be happy without being rich. | 💎
+économe | مقتصد | thrifty | Ma grand-mère était très économe. | كانت جدتي مقتصدة جدًا. | My grandmother was very thrifty. | 🐜
+* On a {partagé} l'addition en trois. | قسمنا الحساب على ثلاثة. | We split the bill three ways.
+* Son {prêt} sera remboursé dans dix ans. | سيُسدَّد قرضه بعد عشر سنوات. | His loan will be paid off in ten years.
+* Il a {gaspillé} tout son argent. | بذّر كل ماله. | He wasted all his money.
+* Mon {budget} vacances est limité. | ميزانية عطلتي محدودة. | My holiday budget is limited.
+* Elle n'a plus aucune {dette}. | لم يعد عليها أي دين. | She has no debts any more.
+* Les plus {riches} paient plus d'{impôts}. | الأغنى يدفعون ضرائب أكثر. | The richest pay more tax.
+
+@lesson S1 | Et toi, tu ferais quoi ? | وأنت، ماذا كنت تفعل؟ | What would you do?
+intro | نتخيل ونحلم وننصح: لو كان عندنا مال أو وقت، ماذا كنا نفعل؟ | We imagine, dream and advise: if we had money or time, what would we do?
+sum | Si j'avais le temps… / À ta place, je… / Ça ne vaut pas le coup. | Si j'avais le temps… / À ta place, je… / Ça ne vaut pas le coup.
+# Imaginer | نتخيل | Imagining
+rule | نفتح باب الخيال: Imagine que tu gagnes au loto… Et si tu pouvais tout changer ? | Opening the door: Imagine que tu gagnes au loto… Et si tu pouvais tout changer ?
+rule | نجيب بـ conditionnel: Je voyagerais. J'aiderais ma famille. | We answer with the conditional: Je voyagerais. J'aiderais ma famille.
+- gagner au loto | يربح اليانصيب | to win the lottery
+- Je m'achèterais… | كنت أشتري لنفسي... | I'd buy myself…
+- J'arrêterais de travailler. | كنت أتوقف عن العمل. | I'd stop working.
+- Ça me ferait rêver ! | كان ذلك حلمًا! | I'd love that!
+- avoir les moyens | عنده القدرة المالية | to be able to afford it
+> Moi, j'ouvrirais une petite librairie au bord de la mer. | أنا كنت أفتح مكتبة صغيرة على شاطئ البحر. | I'd open a little bookshop by the sea.
+> On n'a pas les moyens d'acheter une maison. | لا نملك المال الكافي لشراء بيت. | We can't afford to buy a house.
+? Avec un million, je ___ le tour du monde. | ferais / ferait / faisait | je: -ais في conditionnel. | je: -ais in the conditional.
+? Tu ___ quoi, toi, avec tout cet argent ? | ferais / ferait / faire | tu: -ais. | tu: -ais.
+? Nous n'avons pas les ___ de partir cet été. | moyens / budgets / prêts | القدرة المالية: les moyens. | Being able to afford: les moyens.
+? Avec un million, il ___ de travailler et il dormirait. | arrêterait / arrête / arrêtera | مثل dormirait: conditionnel. | Like dormirait: conditional.
+? Elle rêve de gagner ___ loto. | au / le / en | gagner au loto. | gagner au loto.
+? Vous ___ où, si vous pouviez choisir ? | habiteriez / habiterez / habitiez | vous: -riez. | vous: -riez.
+# Ça vaut le coup ? | هل يستحق؟ | Is it worth it?
+rule | الثمن والقيمة: Ça vaut le coup = يستحق. C'est donné ! = رخيص جدًا. | Price and value: Ça vaut le coup = it's worth it. C'est donné ! = it's a bargain.
+rule | نوازن: d'une part… d'autre part… | Weighing up: d'une part… d'autre part…
+- Ça vaut le coup. | يستحق الأمر. | It's worth it.
+- C'est donné ! | هذا رخيص جدًا! | It's a bargain!
+- Ça coûte les yeux de la tête. | يكلّف ثروة. | It costs an arm and a leg.
+- faire attention à ses dépenses | ينتبه لمصاريفه | to watch one's spending
+> Ce téléphone coûte les yeux de la tête ! | هذا الهاتف يكلّف ثروة! | This phone costs an arm and a leg!
+> Cinq euros le billet ? À ce prix-là, c'est donné ! | خمسة يورو للتذكرة؟ بهذا السعر هي رخيصة جدًا! | Five euros a ticket? At that price it's a bargain!
+? Vas-y, ça vaut le ___ ! | coup / cou / coût | العبارة: valoir le coup. | The phrase: valoir le coup.
+? Ça coûte les ___ de la tête. | yeux / cheveux / dents | العبارة: les yeux de la tête. | The phrase: les yeux de la tête.
+? Deux euros seulement ? C'est ___ ! | donné / cher / payé | رخيص جدًا: c'est donné. | Very cheap: c'est donné.
+? D'une part c'est utile, d'___ part c'est cher. | autre / une / autres | d'une part … d'autre part. | d'une part … d'autre part.
+? Je fais attention ___ mes dépenses. | à / de / sur | faire attention à. | faire attention à.
+? Ce film ? Il ne ___ pas le coup. | vaut / va / veut | valoir le coup. | valoir le coup.
+
+@words W2 | الأحلام والقرارات | Dreams and decisions
+un défi | تحدٍّ | challenge | Apprendre le chinois, c'est un défi ! | تعلّم الصينية تحدٍّ! | Learning Chinese is a challenge! | 🧗
+un risque | مخاطرة، خطر | risk | C'est un risque à prendre. | هذه مخاطرة يجب أن نأخذها. | It's a risk worth taking. | 🎲
+une occasion | فرصة | opportunity | C'est une occasion unique. | هذه فرصة فريدة. | It's a unique opportunity. | 🚪
+une décision | قرار | decision | Il faut prendre une décision. | يجب اتخاذ قرار. | We have to make a decision. | ⚖️
+un regret | ندم | regret | Je n'ai pas un seul regret. | ليس عندي ندم واحد. | I don't have a single regret. | 😔
+le bonheur | السعادة | happiness | Le bonheur est dans les petites choses. | السعادة في الأشياء الصغيرة. | Happiness is in the little things. | 🌻
+la liberté | الحرية | freedom | La liberté n'a pas de prix. | الحرية لا تُقدَّر بثمن. | Freedom is priceless. | 🕊️
+imaginer | يتخيل | to imagine | Tu peux imaginer sa surprise ! | يمكنك أن تتخيل دهشته! | You can imagine his surprise! | 💭
+hésiter | يتردد | to hesitate | Appelez-moi sans hésiter. | اتصلوا بي بلا تردد. | Call me without hesitating. | 🤔
+oser | يجرؤ | to dare | Il faut oser changer de vie. | يجب أن نجرؤ على تغيير حياتنا. | You have to dare to change your life. | 🔥
+regretter | يندم | to regret | Tu vas regretter ce choix. | ستندم على هذا الخيار. | You're going to regret this choice. | 😣
+ambitieux | طموح | ambitious | C'est un projet ambitieux. | هذا مشروع طموح. | It's an ambitious project. | 🚀
+* J'ai longtemps {hésité} avant d'accepter. | ترددت طويلًا قبل أن أقبل. | I hesitated for a long time before accepting.
+* Elle n'a pas {osé} poser la question. | لم تجرؤ على طرح السؤال. | She didn't dare ask the question.
+* Je ne {regrette} rien. | لا أندم على شيء. | I regret nothing.
+* Il a pris la bonne {décision}. | اتخذ القرار الصحيح. | He made the right decision.
+* Ne rate pas cette {occasion} ! | لا تضيّع هذه الفرصة! | Don't miss this opportunity!
+* Courir un marathon, quel {défi} ! | أن تركض ماراثونًا، يا له من تحدٍّ! | Running a marathon, what a challenge!
+
+@lesson G1 | Si + imparfait, conditionnel | لو كان... لكان | If I had…, I would…
+intro | «لو كان عندي وقت لسافرت»: شيء غير حقيقي الآن. si + imparfait ثم conditionnel. | “If I had time, I'd travel”: something that isn't real now. si + imparfait, then the conditional.
+sum | Si j'avais le temps, je voyagerais. لا conditionnel بعد si أبدًا. | Si j'avais le temps, je voyagerais. Never the conditional after si.
+# Si j'avais le temps, je voyagerais. | لو كان عندي وقت لسافرت | If I had time, I'd travel
+rule | si + imparfait، ثم conditionnel: Si j'étais riche، j'aiderais tout le monde. | si + imparfait, then conditional: Si j'étais riche, j'aiderais tout le monde.
+rule | ممكن حقًا: si + présent + futur. خيال: si + imparfait + conditionnel. | Really possible: si + présent + futur. Imaginary: si + imparfait + conditionnel.
+rule | القاعدة الذهبية: لا «-rais» بعد si. | The golden rule: no “-rais” after si.
+- si j'étais toi | لو كنت مكانك | if I were you
+- si on pouvait | لو كنا نستطيع | if we could
+- si tu savais ! | لو تعرف! | if only you knew!
+- s'il faisait beau | لو كان الطقس جميلًا | if the weather were nice
+> Si nous habitions à la campagne, nous aurions un chien. | لو كنا نسكن في الريف لكان عندنا كلب. | If we lived in the country, we'd have a dog.
+> Tu parlerais mieux si tu avais moins peur. | كنت ستتكلم أفضل لو كنت أقل خوفًا. | You'd speak better if you were less afraid.
+? Si j'___ riche, j'achèterais une île. | étais / serais / serai | بعد si: imparfait. | After si: imparfait.
+? Si tu ___ plus, tu serais moins fatigué. | dormais / dormirais / dormiras | بعد si: imparfait. | After si: imparfait.
+? Si nous avions une voiture, nous ___ à la mer. | irions / allions / irons | النتيجة: conditionnel. | The result: conditional.
+? Elle ___ contente si tu venais. | serait / était / soit | النتيجة: conditionnel. | The result: conditional.
+? Si les gens ___ la vérité, ils seraient en colère. | savaient / sauraient / sauront | بعد si: imparfait. | After si: imparfait.
+? Je ___ ce métier si je pouvais. | choisirais / choisissais / choisisse | النتيجة: conditionnel. | The result: conditional.
+# Possible ou imaginaire ? | ممكن أم خيالي؟ | Possible or imaginary?
+rule | انظر إلى الفعل الثاني: futur ← présent بعد si. conditionnel ← imparfait بعد si. | Look at the second verb: futur → présent after si. Conditional → imparfait after si.
+rule | الترتيب حر: Je viendrais si je pouvais = Si je pouvais، je viendrais. | The order is free: Je viendrais si je pouvais = Si je pouvais, je viendrais.
+- si je peux, je viendrai | إن استطعت سآتي | if I can, I'll come
+- si je pouvais, je viendrais | لو كنت أستطيع لأتيت | if I could, I'd come
+- sauf si | إلا إذا | unless
+- comme si | كأن | as if
+> Il me parle comme si j'étais un enfant. | يكلمني كأنني طفل. | He talks to me as if I were a child.
+> On ira à pied, sauf s'il pleut. | سنذهب مشيًا إلا إذا أمطرت. | We'll walk, unless it rains.
+? Si tu ___ demain, je te montrerai la ville. | viens / venais / viendras | montrerai = futur ← présent. | montrerai = futur → présent.
+? Si tu ___ ici, on se verrait souvent. | habitais / habites / habiterais | verrait = conditionnel ← imparfait. | verrait = conditional → imparfait.
+? Il court comme si un chien le ___. | suivait / suivrait / suivra | comme si + imparfait. | comme si + imparfait.
+? S'il fait beau, nous ___ dehors. | mangerons / mangerions / mangions | si + présent ← futur. | si + present → futur.
+? Je sortirai, ___ si je suis malade. | sauf / comme / ainsi | إلا إذا: sauf si. | Unless: sauf si.
+? Si on n'avait pas d'examen, on ___ au cinéma. | irait / ira / allait | النتيجة: conditionnel. | The result: conditional.
+
+@lesson G2 | Exprimer un souhait | نعبّر عن أمنية | Expressing a wish
+intro | نتمنى لأنفسنا وللآخرين، ونتأسف على ما ليس موجودًا. | We make wishes for ourselves and others, and regret what isn't so.
+sum | J'aimerais voyager. J'aimerais que tu viennes. Si seulement j'avais le temps ! Vivement dimanche ! | J'aimerais voyager. J'aimerais que tu viennes. Si seulement j'avais le temps ! Vivement dimanche !
+# J'aimerais, je rêve de | أودّ، أحلم بـ | I'd like, I dream of
+rule | لنفسي: J'aimerais + مصدر. لغيري: J'aimerais que + subjonctif. | For myself: J'aimerais + infinitive. For someone else: J'aimerais que + subjonctif.
+rule | espérer que + indicatif (futur): J'espère que tu viendras. | espérer que + indicative (futur): J'espère que tu viendras.
+rule | rêver de + مصدر: Je rêve de vivre à la mer. | rêver de + infinitive: Je rêve de vivre à la mer.
+- J'aimerais partir. | أودّ أن أسافر. | I'd like to go away.
+- J'aimerais que tu partes. | أودّ أن تسافر أنت. | I'd like you to go.
+- J'espère que tu iras. | آمل أن تذهب. | I hope you'll go.
+- avoir envie de | يرغب في | to feel like
+> Je rêve d'avoir un jardin plein de citronniers. | أحلم بحديقة مليئة بأشجار الليمون. | I dream of having a garden full of lemon trees.
+> J'espère que nous nous reverrons. | آمل أن نلتقي ثانية. | I hope we'll meet again.
+? J'aimerais que vous ___ ma famille. | rencontriez / rencontrez / rencontrerez | aimerais que + subjonctif. | aimerais que + subjonctif.
+? J'espère que tu ___ bientôt mieux. | iras / ailles / irais | espérer que + futur. | espérer que + futur.
+? Elle rêve ___ devenir pilote. | de / à / que | rêver de. | rêver de.
+? J'aimerais ___ plus de temps libre. | avoir / que j'aie / ai | فاعل واحد: مصدر. | One subject: infinitive.
+? Tu as ___ de sortir ce soir ? | envie / souhait / rêve | يرغب في: avoir envie de. | To feel like: avoir envie de.
+? Il souhaite que son projet ___. | réussisse / réussit / réussira | souhaiter que + subjonctif. | souhaiter que + subjonctif.
+# Si seulement… ! | يا ليت...! | If only…!
+rule | الأمنية المستحيلة الآن: Si seulement + imparfait ! | An impossible wish now: Si seulement + imparfait !
+rule | Vivement + اسم ! = متى يأتي...! Pourvu que + subjonctif = عسى أن. | Vivement + noun ! = I can't wait for… Pourvu que + subjonctif = let's hope that.
+- Si seulement j'étais là ! | يا ليتني كنت هناك! | If only I were there!
+- Vivement les vacances ! | متى تأتي العطلة! | I can't wait for the holidays!
+- Pourvu qu'il vienne ! | عسى أن يأتي! | Let's hope he comes!
+- Dommage que… | خسارة أن... | It's a pity that…
+> Si seulement je parlais cinq langues ! | يا ليتني أتكلم خمس لغات! | If only I spoke five languages!
+> Pourvu qu'il ne pleuve pas samedi ! | عسى ألا تمطر يوم السبت! | Let's hope it doesn't rain on Saturday!
+? Si seulement j'___ plus de temps ! | avais / aurais / aurai | Si seulement + imparfait. | Si seulement + imparfait.
+? ___ les vacances ! Je suis épuisé. | Vivement / Vite / Rapidement | العبارة: Vivement… ! | The phrase: Vivement… !
+? Pourvu que le train ___ à l'heure ! | soit / est / serait | pourvu que + subjonctif. | pourvu que + subjonctif.
+? Si seulement il ___ moins froid ! | faisait / ferait / fera | Si seulement + imparfait. | Si seulement + imparfait.
+? Dommage que tu ne ___ pas venir. | puisses / peux / pourras | dommage que + subjonctif. | dommage que + subjonctif.
+? ___ que tout se passe bien ! | Pourvu / Vivement / Seulement | عسى أن: pourvu que. | Let's hope: pourvu que.
+
+@lesson R1 | Le phare de Kerlann (3) : Le carnet | منارة كيرلان (3): الدفتر | The Kerlann lighthouse (3)
+intro | نادل المقهى الشاب يعطي ياسمين فكرة. | The young waiter at the café gives Yasmine an idea.
+sum | كان الحارس يكتب كل شيء في دفتر. والدفتر في متحف الجزيرة الصغير. | The keeper wrote everything in a log book. It's in the island's little museum.
+# Si j'étais vous | لو كنت مكانك | If I were you
+rule | اقرأ وابحث عن si + imparfait والنتيجة في conditionnel. | Read and find si + imparfait and the result in the conditional.
+- un carnet de bord | دفتر يومي للمنارة | a log book
+- noter | يدوّن | to write down
+- chuchoter | يهمس | to whisper
+- fermer les yeux sur | يتغاضى عن | to turn a blind eye to
+> Le soir, Malo, le jeune serveur, a posé un thé devant Yasmine. | في المساء وضع مالو، النادل الشاب، شايًا أمام ياسمين. | In the evening Malo, the young waiter, put a tea in front of Yasmine.
+> « Si j'étais vous, a-t-il chuchoté, j'irais au musée de la mer. » | همس: «لو كنت مكانك لذهبت إلى متحف البحر». | “If I were you,” he whispered, “I'd go to the sea museum.”
+> « Un gardien note tout : l'heure, le vent, les bateaux. » | «الحارس يدوّن كل شيء: الساعة والريح والسفن». | “A keeper writes everything down: the time, the wind, the boats.”
+> « Si vous lisiez son carnet de bord, vous sauriez tout. » | «لو قرأتِ دفتر المنارة لعرفتِ كل شيء». | “If you read his log book, you'd know everything.”
+> « Et pourquoi personne ne l'a lu ? – Parce que ça ferait mal à quelqu'un. » | «ولماذا لم يقرأه أحد؟ – لأن ذلك كان سيؤلم أحدًا». | “And why hasn't anyone read it?” “Because it would hurt somebody.”
+> « À qui ? » Malo a regardé la photo derrière le bar. | «من؟» نظر مالو إلى الصورة خلف البار. | “Who?” Malo looked at the photo behind the bar.
+> « Si je vous le disais, je perdrais mon travail. » | «لو قلت لك لخسرت عملي». | “If I told you, I'd lose my job.”
+? Malo est ___. | serveur / gardien / pêcheur | Malo, le jeune serveur. | Malo, le jeune serveur.
+? Il conseille à Yasmine d'aller ___. | au musée / à la mairie / au phare | j'irais au musée de la mer. | j'irais au musée de la mer.
+? Le gardien écrivait tout dans ___. | son carnet / un journal / une lettre | son carnet de bord. | son carnet de bord.
+? Le carnet pourrait ___ quelqu'un. | faire mal à / faire rire / rendre riche | ça ferait mal à quelqu'un. | ça ferait mal à quelqu'un.
+? Malo a peur de perdre ___. | son travail / sa maison / son argent | je perdrais mon travail. | je perdrais mon travail.
+? Derrière le bar, il y a ___. | une photo / une porte / un carnet | la photo derrière le bar. | la photo derrière le bar.
+# Donner un conseil discret | نصيحة بلطف | A discreet piece of advice
+rule | Si j'étais vous = À votre place + conditionnel. | Si j'étais vous = À votre place + conditional.
+rule | conditionnel للخبر غير المؤكد أيضًا: Il serait malade = يقال إنه مريض. | The conditional also marks unconfirmed news: Il serait malade = he is said to be ill.
+- Si j'étais vous | لو كنت مكانكم | if I were you
+- Il serait à Paris. | يقال إنه في باريس. | He is said to be in Paris.
+- entre nous | بيني وبينك | between you and me
+- ne le dites à personne | لا تقل لأحد | don't tell anyone
+> Entre nous, je n'achèterais pas cette voiture. | بيني وبينك، ما كنت لأشتري هذه السيارة. | Between you and me, I wouldn't buy that car.
+> D'après le journal, le voleur serait un ancien employé. | بحسب الجريدة، يقال إن السارق موظف سابق. | According to the paper, the thief is thought to be a former employee.
+? Si j'___ vous, je partirais ce soir. | étais / serais / suis | بعد si: imparfait. | After si: imparfait.
+? D'après la radio, il y ___ dix blessés. | aurait / auraient / ait | خبر غير مؤكد: conditionnel. | Unconfirmed news: conditional.
+? ___ nous, il a tort. | Entre / Parmi / Sur | بيني وبينك: entre nous. | Between us: entre nous.
+? Ne le dites à ___ ! | personne / quelqu'un / rien | لا أحد: ne … personne. | Nobody: ne … personne.
+? « Viens », a-t-il ___ tout bas. | chuchoté / crié / noté | بصوت خافت: chuchoter. | Softly: chuchoter.
+
+@lesson Q1 | Révision : unité 35 | مراجعة الوحدة 35 | Review: unit 35
+intro | مراجعة المال والأحلام وsi + imparfait والأمنيات. | Review of money, dreams, si + imparfait and wishes.
+sum | راجعنا الوحدة 35. التالي: الآراء والإعلام، وje pense que أم je ne pense pas que. | Unit 35 reviewed. Next: opinions and the media, je pense que or je ne pense pas que.
+words
+# Rêver et conseiller | نحلم وننصح | Dreaming and advising
+rule | si + imparfait ← conditionnel. espérer que ← futur. aimerais que، pourvu que ← subjonctif. | si + imparfait → conditional. espérer que → futur. aimerais que, pourvu que → subjonctif.
+- Si je pouvais ! | لو كنت أستطيع! | If only I could!
+- J'oserais. | كنت أجرؤ. | I'd dare.
+- Ce serait génial. | سيكون رائعًا. | It would be great.
+- Pourvu que ça dure ! | عسى أن يدوم! | Long may it last!
+> Si tout le monde partageait, personne n'aurait faim. | لو تقاسم الجميع لما جاع أحد. | If everyone shared, nobody would go hungry.
+> Je n'hésiterais pas une seconde à ta place. | لو كنت مكانك لما ترددت ثانية. | I wouldn't hesitate for a second if I were you.
+? Si tu ___ moins de café, tu dormirais mieux. | buvais / boirais / boiras | بعد si: imparfait. | After si: imparfait.
+? Je ___ plus souvent si les billets étaient moins chers. | voyagerais / voyagerai / voyageais | النتيجة: conditionnel. | The result: conditional.
+? J'espère qu'il ___ la bonne décision. | prendra / prenne / prendrait | espérer que + futur. | espérer que + futur.
+? Pourvu que nous ___ gagner ! | puissions / pouvons / pourrons | pourvu que + subjonctif. | pourvu que + subjonctif.
+? Éteins la lumière, tu ___ l'électricité ! | gaspilles / investis / partages | تبذّر: gaspiller. | To waste: gaspiller.
+? Il a ___ longtemps, puis il a dit oui. | hésité / osé / imaginé | تردد: hésiter. | To hesitate: hésiter.
+? Il parle comme s'il ___ le patron. | était / serait / soit | comme si + imparfait. | comme si + imparfait.
+? C'est la chance de ta vie : saisis cette ___ ! | occasion / dette / assurance | فرصة: occasion. | An opportunity: occasion.

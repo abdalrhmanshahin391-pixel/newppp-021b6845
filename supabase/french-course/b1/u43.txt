@@ -1,0 +1,202 @@
+@unit 43 | المشاعر والندم | Feelings and regrets
+
+@words W1 | مشاعر قوية | Strong feelings
+la honte | الخجل، العار | shame | La honte l'empêche de parler. | الخجل يمنعه من الكلام. | Shame stops him from speaking. | 😳
+la fierté | الفخر | pride | On lit la fierté dans ses yeux. | نقرأ الفخر في عينيه. | You can see the pride in his eyes. | 🦚
+la jalousie | الغيرة | jealousy | La jalousie peut tout casser. | قد تكسر الغيرة كل شيء. | Jealousy can ruin everything. | 🟢
+l'angoisse | القلق الشديد | anxiety, dread | L'angoisse disparaît le matin. | يختفي القلق في الصباح. | The anxiety goes away in the morning. | 😨
+le soulagement | الارتياح | relief | Le soulagement se lit sur son visage. | يظهر الارتياح على وجهه. | You can see the relief on his face. | 😮‍💨
+l'espoir | الأمل | hope | Il ne faut jamais perdre l'espoir. | يجب ألا نفقد الأمل أبدًا. | You must never lose hope. | 🌅
+un chagrin | حزن عميق | grief, sorrow | Elle cache un chagrin d'amour. | تخفي حزنًا بسبب الحب. | She's hiding a broken heart. | 💔
+supporter | يتحمّل | to bear, to stand | Je ne peux pas supporter ce bruit. | لا أستطيع أن أتحمل هذا الضجيج. | I can't stand this noise. | 😖
+craindre | يخشى | to fear | Tu n'as rien à craindre. | ليس عندك ما تخشاه. | You have nothing to fear. | 😰
+rassurer | يطمئن | to reassure | Elle essaie de me rassurer. | تحاول أن تطمئنني. | She's trying to reassure me. | 🤗
+surprenant | مدهش | surprising | C'est un résultat surprenant. | هذه نتيجة مدهشة. | It's a surprising result. | 😲
+sensible | حساس | sensitive | Son fils est très sensible. | ابنه حساس جدًا. | His son is very sensitive. | 🌸
+* J'ai {honte} de ce que j'ai dit. | أخجل مما قلته. | I'm ashamed of what I said.
+* Quel {soulagement}, tout le monde va bien ! | يا للارتياح، الجميع بخير! | What a relief, everyone's fine!
+* Il {craint} le froid. | يخشى البرد. | He can't take the cold.
+* Tes paroles m'ont {rassuré}. | طمأنني كلامك. | Your words reassured me.
+* Il reste un peu d'{espoir}. | بقي قليل من الأمل. | There's still a little hope.
+* Elle ne {supporte} plus la ville. | لم تعد تتحمل المدينة. | She can't stand the city any more.
+
+@lesson S1 | Consoler quelqu'un | نواسي شخصًا | Comforting someone
+intro | صديق حزين أمامنا: ماذا نقول؟ وماذا نتجنب أن نقول؟ | A friend is sad: what do we say, and what do we avoid saying?
+sum | Je comprends ce que tu ressens. / Je suis là si tu as besoin de parler. / Ça va passer. | Je comprends ce que tu ressens. / Je suis là si tu as besoin de parler. / Ça va passer.
+# Trouver les mots | نجد الكلمات المناسبة | Finding the words
+rule | نُظهر أننا نفهم: Je comprends. Ça doit être dur. Je suis vraiment désolé pour toi. | Showing you understand: Je comprends. Ça doit être dur. Je suis vraiment désolé pour toi.
+rule | نعرض المساعدة: Je suis là. Tu veux en parler ? | Offering help: Je suis là. Tu veux en parler ?
+- Ça doit être dur. | لا بد أن هذا صعب. | It must be hard.
+- Tu veux en parler ? | هل تريد أن تتكلم عن ذلك؟ | Do you want to talk about it?
+- remonter le moral | يرفع المعنويات | to cheer up
+- ressentir | يشعر بـ | to feel
+- prendre sur soi | يتمالك نفسه | to keep one's composure
+> Je suis là si tu as envie d'en parler. | أنا هنا إن رغبت في الكلام عن ذلك. | I'm here if you feel like talking about it.
+> Son message m'a remonté le moral. | رفعت رسالته معنوياتي. | His message cheered me up.
+? Tu veux ___ parler ? Je t'écoute. | en / y / le | parler de ← en. | parler de → en.
+? Ça ___ être difficile pour toi. | doit / dois / devoir | استنتاج: ça doit être. | A deduction: ça doit être.
+? Cette bonne nouvelle m'a remonté le ___. | moral / cœur / courage | العبارة: remonter le moral. | The phrase: remonter le moral.
+? Je comprends ce que tu ___. | ressens / ressent / ressentir | tu ressens. | tu ressens.
+? Je suis vraiment désolé ___ toi. | pour / de / avec | désolé pour quelqu'un. | désolé pour quelqu'un.
+? Ne t'inquiète pas, ça va ___. | passer / passe / passé | سيمرّ: ça va passer. | It'll pass: ça va passer.
+# Encourager | نشجّع | Encouraging
+rule | نشجع: Courage ! Tiens bon ! Tu vas y arriver ! | Encouraging: Courage ! Tiens bon ! Tu vas y arriver !
+rule | نتجنب: Ce n'est rien. Il y a pire. لأنها تصغّر ألم الآخر. | Avoid: Ce n'est rien. Il y a pire. They make light of the other person's pain.
+- Tiens bon ! | اصمد! | Hang in there!
+- Tu vas y arriver. | ستنجح في ذلك. | You'll manage it.
+- Ça ira mieux demain. | سيكون الأمر أفضل غدًا. | It'll be better tomorrow.
+- garder espoir | يحتفظ بالأمل | to keep hoping
+> Tiens bon, le plus dur est passé. | اصمد، الأصعب انتهى. | Hang in there, the worst is over.
+> Tu vas y arriver, j'en suis sûre. | ستنجح في ذلك، أنا متأكدة. | You'll manage, I'm sure of it.
+? ___ bon, c'est bientôt fini ! | Tiens / Tenir / Tient | أمر tenir مع tu: tiens. | The tu command of tenir: tiens.
+? Tu vas ___ arriver ! | y / en / le | arriver à ← y. | arriver à → y.
+? Ça ___ mieux demain. | ira / iras / irai | aller mieux ← ça ira mieux. | aller mieux → ça ira mieux.
+? Il faut garder ___. | espoir / espérer / espère | العبارة: garder espoir. | The phrase: garder espoir.
+? Le plus ___ est passé. | dur / durs / dures | le plus dur = الأصعب. | le plus dur = the hardest part.
+? Tu peux compter ___ moi. | sur / à / avec | compter sur. | compter sur.
+
+@words W2 | الأخطاء والندم | Mistakes and regrets
+le remords | تأنيب الضمير | remorse | Le remords l'empêche de dormir. | تأنيب الضمير يمنعه من النوم. | Remorse keeps him awake. | 😔
+une faute | خطأ، ذنب | fault, wrong | Il a reconnu une faute grave. | اعترف بخطأ كبير. | He admitted a serious wrong. | ❗
+une conséquence | نتيجة، عاقبة | consequence | Chaque geste a une conséquence. | لكل فعل نتيجة. | Every act has a consequence. | 🎯
+une seconde chance | فرصة ثانية | second chance | Tout le monde mérite une seconde chance. | الجميع يستحق فرصة ثانية. | Everyone deserves a second chance. | 🔁
+la conscience | الضمير | conscience | J'ai la conscience tranquille. | ضميري مرتاح. | My conscience is clear. | 💭
+réparer une erreur | يصحح خطأ | to put a mistake right | Il est encore temps de réparer une erreur. | ما زال هناك وقت لتصحيح خطأ. | There's still time to put a mistake right. | 🩹
+s'excuser | يعتذر | to apologise | Il refuse de s'excuser. | يرفض أن يعتذر. | He refuses to apologise. | 🙇
+se tromper | يخطئ | to be mistaken | Tout le monde peut se tromper. | يمكن للجميع أن يخطئ. | Anyone can be mistaken. | 🤦
+reprocher | يلوم | to reproach | Qu'est-ce que tu peux me reprocher ? | على ماذا يمكنك أن تلومني؟ | What can you blame me for? | 👉
+assumer | يتحمّل المسؤولية | to take responsibility for | Il doit assumer ses choix. | عليه أن يتحمل مسؤولية خياراته. | He must take responsibility for his choices. | 🏋️
+irréparable | لا يمكن إصلاحه | irreparable | Rien n'est irréparable. | لا شيء يستحيل إصلاحه. | Nothing is beyond repair. | 🕳️
+impardonnable | لا يُغتفر | unforgivable | C'est une erreur impardonnable. | هذا خطأ لا يُغتفر. | It's an unforgivable mistake. | 😞
+* Il s'est {excusé} devant toute la classe. | اعتذر أمام كل الصف. | He apologised in front of the whole class.
+* Je me suis {trompé} de date. | أخطأت في التاريخ. | I got the date wrong.
+* Elle lui {reproche} son silence. | تلومه على صمته. | She reproaches him for his silence.
+* J'{assume} toutes mes erreurs. | أتحمل مسؤولية كل أخطائي. | I take responsibility for all my mistakes.
+* On ne mesure pas toujours les {conséquences}. | لا نقدّر دائمًا العواقب. | We don't always weigh up the consequences.
+* Je ne me sens pas {coupable}. | لا أشعر بالذنب. | I don't feel guilty.
+
+@lesson G1 | Le subjonctif des sentiments | subjonctif بعد المشاعر | The subjunctive after feelings
+intro | بعد كل شعور مع que نستعمل subjonctif، حتى لو كان الأمر حقيقيًا: Je suis content que tu sois là. | After any feeling + que we use the subjonctif, even if the fact is real: Je suis content que tu sois là.
+sum | être content / triste / surpris que، avoir peur que، regretter que + subjonctif. فاعل واحد: de + مصدر. | être content / triste / surpris que, avoir peur que, regretter que + subjonctif. One subject: de + infinitive.
+# Je suis content que tu sois là. | أنا سعيد لأنك هنا | I'm glad you're here
+rule | شعور + que + subjonctif: Je suis triste qu'il parte. Ça m'étonne qu'il soit absent. | Feeling + que + subjonctif: Je suis triste qu'il parte. Ça m'étonne qu'il soit absent.
+rule | فاعل واحد: de + مصدر: Je suis content de partir. | One subject: de + infinitive: Je suis content de partir.
+- être content que | سعيد لأن | to be glad that
+- avoir peur que | يخاف أن | to be afraid that
+- ça m'étonne que | يدهشني أن | I'm surprised that
+- quel dommage que | يا للخسارة أن | what a pity that
+> J'ai peur qu'il soit trop tard. | أخاف أن يكون الوقت قد فات. | I'm afraid it's too late.
+> Ça m'étonne que personne ne réponde. | يدهشني ألا يجيب أحد. | I'm surprised nobody's answering.
+? Je suis heureux que tu ___ réussi. | aies / as / auras | شعور + que + subjonctif. | Feeling + que + subjonctif.
+? J'ai peur qu'il ___ malade. | soit / est / sera | avoir peur que + subjonctif. | avoir peur que + subjonctif.
+? Je suis triste ___ partir. | de / que / que je | فاعل واحد: de + مصدر. | One subject: de + infinitive.
+? Ça m'énerve qu'il ___ toujours en retard ! | soit / est / sera | شعور + que + subjonctif. | Feeling + que + subjonctif.
+? Elle regrette que vous ne ___ pas venir. | puissiez / pouvez / pourrez | regretter que + subjonctif. | regretter que + subjonctif.
+? Nous sommes ravis ___ vous connaître. | de / que / à | فاعل واحد: de + مصدر. | One subject: de + infinitive.
+# que tu aies fait, qu'il soit venu | أن تكون قد فعلت | that you did, that he came
+rule | للماضي: aie، aies، ait… أو sois، soit… + اسم المفعول: qu'il ait compris، qu'elle soit partie. | For the past: aie, aies, ait… or sois, soit… + participle: qu'il ait compris, qu'elle soit partie.
+rule | الحدث سابق للشعور: Je suis content que tu sois venu. | The event came before the feeling: Je suis content que tu sois venu.
+- que tu aies compris | أن تكون قد فهمت | that you understood
+- qu'il soit parti | أن يكون قد غادر | that he left
+- que nous ayons gagné | أن نكون قد فزنا | that we won
+- qu'elles soient venues | أن يكنّ قد جئن | that they came
+> Je suis désolé que tu aies attendu si longtemps. | آسف لأنك انتظرت طويلًا هكذا. | I'm sorry you waited so long.
+> Elle est surprise qu'ils soient déjà rentrés. | هي متفاجئة لأنهم عادوا. | She's surprised they've already come home.
+? Je suis content que tu ___ venu. | sois / aies / es | venir مع être: que tu sois venu. | venir takes être: que tu sois venu.
+? C'est dommage qu'il ___ raté son train. | ait / soit / a | rater مع avoir: qu'il ait raté. | rater takes avoir: qu'il ait raté.
+? J'ai peur qu'elle ___ tombée. | soit / ait / est | tomber مع être. | tomber takes être.
+? Ça me touche que vous ___ pensé à moi. | ayez / avez / soyez | penser مع avoir: que vous ayez pensé. | penser takes avoir: que vous ayez pensé.
+? Il est fâché que nous ___ sans lui. | soyons partis / sommes partis / partirons | شعور + que + subjonctif. | Feeling + que + subjonctif.
+? Je regrette qu'ils n'___ rien dit. | aient / ont / soient | dire مع avoir: qu'ils aient dit. | dire takes avoir: qu'ils aient dit.
+
+@lesson G2 | Le conditionnel passé | الشرط في الماضي: كان يجب أن | The past conditional: should have
+intro | «كان عليّ أن أقول الحقيقة»: ندم أو لوم على ما لم يحصل. | “I should have told the truth”: regret or blame about what didn't happen.
+sum | aurais / serais + اسم المفعول: j'aurais dû، tu aurais pu، j'aurais aimé، elle serait venue. | aurais / serais + participle: j'aurais dû, tu aurais pu, j'aurais aimé, elle serait venue.
+# J'aurais dû… | كان عليّ أن... | I should have…
+rule | الشكل: avoir أو être في conditionnel + اسم المفعول: j'aurais dit، je serais parti. | Form: avoir or être in the conditional + participle: j'aurais dit, je serais parti.
+rule | الندم: J'aurais dû + مصدر. واللوم: Tu aurais dû / pu + مصدر. | Regret: J'aurais dû + infinitive. Blame: Tu aurais dû / pu + infinitive.
+- j'aurais dû appeler | كان عليّ أن أتصل | I should have called
+- tu aurais pu m'aider | كان بإمكانك أن تساعدني | you could have helped me
+- je n'aurais pas dû | ما كان عليّ أن | I shouldn't have
+- il aurait fallu | كان يجب | it would have been necessary
+> J'aurais dû t'écouter, tu avais raison. | كان عليّ أن أستمع إليك، كنت على حق. | I should have listened to you, you were right.
+> Tu aurais pu me prévenir ! | كان بإمكانك أن تُعلمني! | You could have told me!
+? J'___ dû partir plus tôt. | aurais / serais / aurai | devoir مع avoir: j'aurais dû. | devoir takes avoir: j'aurais dû.
+? Tu aurais ___ me le dire ! | pu / pouvoir / peux | بعد aurais اسم مفعول. | After aurais, a participle.
+? Nous n'aurions pas dû ___ si tard. | rentrer / rentré / rentrés | بعد dû مصدر. | After dû, an infinitive.
+? Vous ___ dû réserver. | auriez / serez / aurez | vous: auriez. | vous: auriez.
+? Elle ___ dû venir avec nous, c'était génial. | aurait / serait / aura | devoir مع avoir. | devoir takes avoir.
+? Il aurait ___ appeler un médecin tout de suite. | fallu / falloir / fallait | il faut ← il aurait fallu. | il faut → il aurait fallu.
+# J'aurais aimé… | كنت أودّ أن... | I would have liked…
+rule | أمنية لم تتحقق: J'aurais aimé، j'aurais voulu + مصدر. | A wish that didn't come true: J'aurais aimé, j'aurais voulu + infinitive.
+rule | خبر غير مؤكد: Deux hommes auraient disparu = يقال إن رجلين اختفيا. | Unconfirmed news: Deux hommes auraient disparu = two men are reported missing.
+rule | أفعال être: je serais venu، elle se serait trompée. | être verbs: je serais venu, elle se serait trompée.
+- j'aurais aimé te voir | كنت أودّ أن أراك | I'd have liked to see you
+- je serais venu | كنت سآتي | I would have come
+- il aurait disparu | يقال إنه اختفى | he is reported to have vanished
+- ça aurait été mieux | كان ذلك سيكون أفضل | it would have been better
+> J'aurais aimé connaître mon grand-père. | كنت أودّ أن أعرف جدي. | I'd have liked to know my grandfather.
+> D'après la radio, l'incendie aurait fait dix victimes. | بحسب الراديو، يقال إن الحريق أوقع عشر ضحايا. | According to the radio, the fire is thought to have claimed ten victims.
+? Avec plaisir, je ___ venu, mais j'étais malade. | serais / aurais / serai | venir مع être. | venir takes être.
+? J'aurais ___ être médecin. | aimé / aimer / aimais | بعد aurais اسم مفعول. | After aurais, a participle.
+? D'après le journal, le voleur ___ quitté le pays. | aurait / aurais / serait | خبر غير مؤكد، وquitter مع avoir. | Unconfirmed news; quitter takes avoir.
+? Sans toi, nous nous ___ perdus. | serions / aurions / sommes | المنعكس مع être. | Reflexives take être.
+? Ça aurait ___ plus simple de téléphoner. | été / être / était | être ← été. | être → été.
+? J'aurais voulu te ___ plus tôt. | parler / parlé / parlais | بعد voulu مصدر. | After voulu, an infinitive.
+
+@lesson R1 | Le phare de Kerlann (11) : L'aveu | منارة كيرلان (11): الاعتراف | The Kerlann lighthouse (11)
+intro | في المساء تأتي رئيسة البلدية آن مورفان وحدها إلى المقهى. | In the evening the mayor, Anne Morvan, comes to the café alone.
+sum | كان آلان وحده في المنارة تلك الليلة. وقد نام. والحارس قال إن الخطأ خطؤه هو. | Alan was alone in the lighthouse that night. He fell asleep. The keeper took the blame.
+# L'aveu | الاعتراف | The confession
+rule | اقرأ وابحث عن الندم: j'aurais dû، je regrette، j'ai honte. | Read and find the regrets: j'aurais dû, je regrette, j'ai honte.
+- s'endormir | ينام، يغفو | to fall asleep
+- le remplacer | يحل محله | to stand in for him
+- prendre la faute | يتحمل الذنب | to take the blame
+- la prison | السجن | prison
+> Anne a posé la clé rouillée sur la table. « C'est moi qui l'ai prise. J'ai honte. » | وضعت آن المفتاح الصدئ على الطاولة. «أنا التي أخذته. أنا خجلة». | Anne put the rusty key on the table. “I'm the one who took it. I'm ashamed.”
+> « Cette nuit-là, Yann avait de la fièvre. Alan le remplaçait, tout seul. » | «في تلك الليلة كان يان محمومًا. وكان آلان يحل محله وحده». | “That night Yann had a fever. Alan was standing in for him, all alone.”
+> « La lampe est tombée en panne et mon frère s'était endormi. » | «تعطل المصباح وكان أخي قد نام». | “The lamp broke down, and my brother had fallen asleep.”
+> « Yann l'a rallumée, puis il a couru vers la mer. » | «أعاد يان تشغيله ثم ركض نحو البحر». | “Yann got it going again, then ran down to the sea.”
+> « Le lendemain, il a dit à tout le monde : c'est ma faute. Et il est parti. » | «في اليوم التالي قال للجميع: هذا خطئي. ورحل». | “The next day he told everyone: it's my fault. And he left.”
+> « Et vous n'avez rien dit ? – J'aurais dû. J'avais peur qu'Alan aille en prison. » | «وأنتِ لم تقولي شيئًا؟ – كان عليّ ذلك. كنت أخاف أن يذهب آلان إلى السجن». | “And you said nothing?” “I should have. I was afraid Alan would go to prison.”
+? Qui a pris la clé ? – ___. | Anne / Malo / Alan | C'est moi qui l'ai prise. | C'est moi qui l'ai prise.
+? Cette nuit-là, Yann était ___. | malade / en mer / à Brest | Yann avait de la fièvre. | Yann avait de la fièvre.
+? Alan s'est ___. | endormi / enfui / blessé | mon frère s'était endormi. | mon frère s'était endormi.
+? Qui a rallumé la lampe ? – ___. | Yann / Alan / Anne | Yann l'a rallumée. | Yann l'a rallumée.
+? Yann a dit que c'était ___ faute. | sa / leur / notre | « c'est ma faute » ← sa faute. | « c'est ma faute » → sa faute.
+? Anne avait peur que son frère aille ___. | en prison / en mer / à l'hôpital | J'avais peur qu'Alan aille en prison. | J'avais peur qu'Alan aille en prison.
+# Avouer et regretter | نعترف ونندم | Owning up and being sorry
+rule | نعترف: C'est moi qui l'ai fait. Je l'avoue. Je le regrette. | Owning up: C'est moi qui l'ai fait. Je l'avoue. Je le regrette.
+rule | avoir honte de، avoir peur de + مصدر. مع que: subjonctif. | avoir honte de, avoir peur de + infinitive. With que: subjonctif.
+- Je l'avoue. | أعترف بذلك. | I admit it.
+- avoir honte de | يخجل من | to be ashamed of
+- Je n'ai pas osé. | لم أجرؤ. | I didn't dare.
+- prendre la défense de | يدافع عن | to stand up for
+> J'ai honte d'avoir menti à mes parents. | أخجل لأنني كذبت على والديّ. | I'm ashamed of having lied to my parents.
+> Je voulais tout te dire, mais je n'ai pas osé. | أردت أن أقول لك كل شيء لكنني لم أجرؤ. | I wanted to tell you everything but I didn't dare.
+? C'est moi qui l'___ cassé. | ai / a / est | الفعل يتبع moi: ai. | The verb follows moi: ai.
+? J'ai honte ___ ton anniversaire. | d'avoir oublié / à avoir oublié / pour avoir oublié | avoir honte de. | avoir honte de.
+? Il s'est ___ devant la télé. | endormi / endormir / endormie | اسم مفعول مذكر. | A masculine participle.
+? J'avais peur que tu ___ en colère. | sois / es / seras | avoir peur que + subjonctif. | avoir peur que + subjonctif.
+? Je n'ai pas ___ lui dire la vérité. | osé / oser / osais | بعد n'ai pas اسم مفعول. | After n'ai pas, a participle.
+
+@lesson Q1 | Révision : unité 43 | مراجعة الوحدة 43 | Review: unit 43
+intro | مراجعة المشاعر والندم، وsubjonctif، والشرط في الماضي. | Review of feelings and regrets, the subjonctif and the past conditional.
+sum | راجعنا الوحدة 43. التالي: لو كان حصل شيء آخر... si + plus-que-parfait. | Unit 43 reviewed. Next: if things had gone differently… si + plus-que-parfait.
+words
+# Le cœur et la raison | القلب والعقل | Heart and mind
+rule | شعور + que + subjonctif. فاعل واحد: de + مصدر. ندم: j'aurais dû، j'aurais aimé. | Feeling + que + subjonctif. One subject: de + infinitive. Regret: j'aurais dû, j'aurais aimé.
+- Je suis fier de toi. | أنا فخور بك. | I'm proud of you.
+- Je regrette d'être venu. | أندم لأنني جئت. | I'm sorry I came.
+- Tu aurais dû me croire. | كان عليك أن تصدقني. | You should have believed me.
+- Ça m'a fait de la peine. | أحزنني ذلك. | It made me sad.
+> Je suis soulagé que tout se soit bien passé. | أنا مرتاح لأن كل شيء مرّ على خير. | I'm relieved that everything went well.
+> On aurait dû partir avant la nuit. | كان علينا أن نغادر قبل الليل. | We should have left before dark.
+? Je suis désolé que tu ___ triste. | sois / es / seras | شعور + que + subjonctif. | Feeling + que + subjonctif.
+? Tu n'___ pas dû lui parler comme ça. | aurais / serais / auras | devoir مع avoir. | devoir takes avoir.
+? Elle est contente ___ retrouver sa famille. | de / que / à | فاعل واحد: de + مصدر. | One subject: de + infinitive.
+? Je suis surpris qu'il ___ accepté si vite. | ait / a / soit | accepter مع avoir + subjonctif. | accepter takes avoir, in the subjonctif.
+? Il s'est ___ : il m'a offert des fleurs. | excusé / trompé / reproché | اعتذر: s'excuser. | Apologised: s'excuser.
+? J'aurais ___ vivre à cette époque. | aimé / aimer / aimant | بعد aurais اسم مفعول. | After aurais, a participle.
+? Ouf ! Quel ___ ! | soulagement / chagrin / remords | راحة: soulagement. | Relief: soulagement.
+? Il doit ___ les conséquences de ses actes. | assumer / rassurer / craindre | يتحمل المسؤولية: assumer. | Take responsibility: assumer.

@@ -1,0 +1,204 @@
+@unit 47 | المدن والكلمات | Cities and words
+
+@words W1 | الحياة في المدينة | City life
+un piéton | ماشٍ في الشارع | pedestrian | Un piéton traverse sans regarder. | يقطع ماشٍ الشارع بلا أن ينظر. | A pedestrian is crossing without looking. | 🚶
+un embouteillage | أزمة سير | traffic jam | On est bloqués dans un embouteillage. | نحن عالقون في أزمة سير. | We're stuck in a traffic jam. | 🚗
+un trottoir | رصيف | pavement | Une moto est garée sur un trottoir. | دراجة نارية واقفة على رصيف. | A motorbike is parked on a pavement. | 🧱
+un gratte-ciel | ناطحة سحاب | skyscraper | On construit un gratte-ciel. | يبنون ناطحة سحاب. | They're building a skyscraper. | 🏙️
+un centre commercial | مركز تسوق | shopping centre | Il y a un centre commercial près d'ici. | يوجد مركز تسوق قريب. | There's a shopping centre nearby. | 🛍️
+un espace vert | مساحة خضراء | green space | La ville a besoin d'un espace vert. | تحتاج المدينة إلى مساحة خضراء. | The town needs a green space. | 🌳
+la foule | الحشد | crowd | Je me perds dans la foule. | أضيع في الحشد. | I get lost in the crowd. | 👥
+circuler | يسير، يتنقل | to circulate, to drive around | On ne peut plus circuler ici. | لم يعد السير ممكنًا هنا. | You can't drive here any more. | 🔄
+emménager | ينتقل إلى بيت جديد | to move in | Nous allons emménager en mars. | سننتقل إلى بيتنا الجديد في آذار. | We're moving in in March. | 📦
+rénover | يجدّد | to renovate | Ils vont rénover le vieux marché. | سيجدّدون السوق القديم. | They're going to renovate the old market. | 🔨
+animé | مليء بالحركة | lively | C'est un quartier animé. | هذا حي مليء بالحركة. | It's a lively neighbourhood. | 🎶
+peuplé | مأهول بالسكان | populated | C'est un pays très peuplé. | هذا بلد كثير السكان. | It's a densely populated country. | 🌆
+* Il y a des {embouteillages} tous les matins. | توجد أزمات سير كل صباح. | There are traffic jams every morning.
+* Les {piétons} doivent marcher sur le {trottoir}. | على المشاة أن يمشوا على الرصيف. | Pedestrians must walk on the pavement.
+* Nous avons {emménagé} samedi dernier. | انتقلنا إلى بيتنا الجديد السبت الماضي. | We moved in last Saturday.
+* La {foule} attendait devant le stade. | كان الحشد ينتظر أمام الملعب. | The crowd was waiting outside the stadium.
+* Cette rue est très {animée} le soir. | هذا الشارع مليء بالحركة مساءً. | This street is very lively in the evening.
+* L'immeuble a été {rénové} l'an dernier. | جُدّدت العمارة السنة الماضية. | The building was renovated last year.
+
+@lesson S1 | Ville ou campagne ? | المدينة أم الريف؟ | Town or country?
+intro | نقارن بين مكانين للعيش، ونعطي حججًا، ونصل إلى خلاصة. | We compare two places to live, give arguments and reach a conclusion.
+sum | D'un côté… de l'autre… / L'avantage, c'est que… / Tout compte fait, je préfère… | D'un côté… de l'autre… / L'avantage, c'est que… / Tout compte fait, je préfère…
+# Peser le pour et le contre | نزن الإيجابيات والسلبيات | Weighing the pros and cons
+rule | نعرض الحجج: L'avantage، c'est que… Le problème، c'est que… | Setting out arguments: L'avantage, c'est que… Le problème, c'est que…
+rule | نضيف: de plus، en plus، sans compter que. | Adding: de plus, en plus, sans compter que.
+- peser le pour et le contre | يزن الإيجابيات والسلبيات | to weigh the pros and cons
+- de plus | علاوة على ذلك | moreover
+- sans compter que | ناهيك عن أن | not to mention that
+- avoir accès à | يستطيع الوصول إلى | to have access to
+- la qualité de vie | جودة الحياة | quality of life
+> En ville, on a accès à tout, sans compter que les transports sont pratiques. | في المدينة نصل إلى كل شيء، ناهيك عن أن المواصلات عملية. | In town you have access to everything, not to mention the handy transport.
+> Le problème, c'est que les loyers augmentent chaque année. | المشكلة أن الإيجارات ترتفع كل سنة. | The problem is that rents go up every year.
+? L'avantage, c'est ___ tout est à côté. | que / de / qui | c'est que + جملة. | c'est que + sentence.
+? Avant de décider, il faut peser le pour et le ___. | contre / contraire / moins | العبارة: le pour et le contre. | The phrase: le pour et le contre.
+? À la campagne, on n'a pas toujours accès ___ médecin. | à un / d'un / un | avoir accès à. | avoir accès à.
+? C'est cher ; de ___, c'est bruyant. | plus / trop / mieux | نضيف حجة: de plus. | Adding a point: de plus.
+? La qualité ___ vie est meilleure ici. | de / de la / à | العبارة: la qualité de vie. | The phrase: la qualité de vie.
+? C'est loin, sans ___ qu'il n'y a pas de bus. | compter / parler / penser | العبارة: sans compter que. | The phrase: sans compter que.
+# Conclure | نستنتج | Reaching a conclusion
+rule | الخلاصة: Tout compte fait… Finalement… En fin de compte… | Conclusion: Tout compte fait… Finalement… En fin de compte…
+rule | التفضيل: Je préfère A à B. J'aime mieux… | Preference: Je préfère A à B. J'aime mieux…
+- tout compte fait | بعد حساب كل شيء | all things considered
+- en fin de compte | في نهاية الأمر | in the end
+- préférer … à … | يفضّل ... على ... | to prefer … to …
+- Ça m'est égal. | لا فرق عندي. | I don't mind.
+> Tout compte fait, je préfère la campagne à la ville. | بعد حساب كل شيء أفضّل الريف على المدينة. | All things considered, I prefer the country to the town.
+> La mer ou la montagne ? Ça m'est égal, choisis ! | البحر أم الجبل؟ لا فرق عندي، اختر أنت! | Sea or mountains? I don't mind, you choose!
+? Je préfère le train ___ l'avion. | à / que / de | préférer … à. | préférer … à.
+? Tout compte ___, on est bien ici. | fait / fini / faire | العبارة: tout compte fait. | The phrase: tout compte fait.
+? Thé ou café ? Ça m'est ___. | égal / pareille / même | لا فرق: ça m'est égal. | No preference: ça m'est égal.
+? En fin de ___, il avait raison. | compte / conte / temps | العبارة: en fin de compte. | The phrase: en fin de compte.
+? J'aime ___ vivre au centre-ville. | mieux / meilleur / meilleure | العبارة: aimer mieux. | The phrase: aimer mieux.
+? Je préfère les petits villages ___ grandes villes. | aux / que les / des | préférer … à + les = aux. | préférer … à + les = aux.
+
+@words W2 | اللغة والكلمات | Language and words
+un proverbe | مَثَل | proverb | Ma mère a un proverbe pour tout. | عند أمي مَثَل لكل شيء. | My mother has a proverb for everything. | 📜
+une expression | تعبير | expression | C'est une expression familière. | هذا تعبير عامّي. | It's a colloquial expression. | 💬
+un discours | خطاب | speech | Le maire a fait un discours trop long. | ألقى رئيس البلدية خطابًا طويلًا جدًا. | The mayor gave a speech that was too long. | 🎤
+une cérémonie | احتفال رسمي | ceremony | Il y aura une cérémonie au port. | سيكون احتفال في الميناء. | There'll be a ceremony at the harbour. | 🎗️
+un hommage | تكريم | tribute | C'est un hommage aux pêcheurs. | هذا تكريم للصيادين. | It's a tribute to the fishermen. | 💐
+le sens | المعنى، الاتجاه | meaning, direction | Je ne comprends pas le sens de ce mot. | لا أفهم معنى هذه الكلمة. | I don't understand the meaning of this word. | 🧭
+prononcer | يلفظ | to pronounce | Comment faut-il prononcer ce nom ? | كيف يجب لفظ هذا الاسم؟ | How do you pronounce this name? | 👄
+signifier | يعني | to mean | Que peut signifier ce silence ? | ماذا يمكن أن يعني هذا الصمت؟ | What could this silence mean? | 🤔
+résumer | يلخّص | to summarise | Tu peux résumer l'article ? | هل يمكنك أن تلخص المقال؟ | Can you summarise the article? | ✂️
+citer | يذكر، يستشهد بـ | to quote, to name | Peux-tu citer trois villes françaises ? | هل يمكنك أن تذكر ثلاث مدن فرنسية؟ | Can you name three French cities? | 🔖
+courant | شائع | common | C'est un mot très courant. | هذه كلمة شائعة جدًا. | It's a very common word. | 🌊
+étonnant | مدهش | astonishing | C'est un résultat étonnant. | هذه نتيجة مدهشة. | It's an astonishing result. | 😮
+* Que {signifie} ce panneau ? | ماذا تعني هذه اللافتة؟ | What does this sign mean?
+* Il a {cité} un {proverbe} arabe. | استشهد بمَثَل عربي. | He quoted an Arabic proverb.
+* Son {discours} a duré une heure. | دام خطابه ساعة. | His speech lasted an hour.
+* Cette {expression} n'a pas le même {sens} ici. | هذا التعبير ليس له المعنى نفسه هنا. | This expression doesn't have the same meaning here.
+* On ne {prononce} pas le « t » final. | لا نلفظ التاء الأخيرة. | You don't pronounce the final t.
+* La {cérémonie} commence à midi. | يبدأ الاحتفال عند الظهر. | The ceremony starts at noon.
+
+@lesson G1 | Les questions indirectes et infinitives | أسئلة داخل الجملة | Questions inside sentences
+intro | لا نعرف ماذا نفعل، أين نذهب، إن كنا على حق: سؤال داخل جملة أخرى. | Not knowing what to do, where to go, whether we're right: a question tucked inside another sentence.
+sum | Je ne sais pas quoi faire. Dis-moi où aller. Je me demande si c'est vrai. | Je ne sais pas quoi faire. Dis-moi où aller. Je me demande si c'est vrai.
+# Je ne sais pas quoi faire. | لا أعرف ماذا أفعل | I don't know what to do
+rule | الفاعل نفسه: كلمة السؤال + مصدر: Je ne sais pas où aller، comment faire، à qui parler. | Same subject: question word + infinitive: Je ne sais pas où aller, comment faire, à qui parler.
+rule | «ماذا» قبل المصدر = quoi: Je ne sais pas quoi dire. | “What” before an infinitive = quoi: Je ne sais pas quoi dire.
+- quoi faire | ماذا أفعل | what to do
+- où aller | أين أذهب | where to go
+- comment faire | كيف أفعل | how to do it
+- à qui parler | مع من أتكلم | who to talk to
+> Il y a tant de choix que je ne sais pas quoi prendre. | الخيارات كثيرة حتى إنني لا أعرف ماذا آخذ. | There's so much choice I don't know what to have.
+> Expliquez-moi comment aller à la gare. | اشرحوا لي كيف أذهب إلى المحطة. | Explain to me how to get to the station.
+? Je ne sais pas ___ dire. | quoi / que / ce que | قبل المصدر: quoi. | Before an infinitive: quoi.
+? Dis-moi à ___ parler. | qui / quoi / quel | شخص: à qui. | A person: à qui.
+? Je ne sais plus où ___ mes clés. | chercher / cherche / je cherche | كلمة سؤال + مصدر. | Question word + infinitive.
+? Montre-moi ___ faire ce nœud. | comment / combien / pourquoi | الطريقة: comment. | The way: comment.
+? Elle hésite, elle ne sait pas ___ choisir. | laquelle / quelle / que | بلا اسم بعده: laquelle. | No noun after it: laquelle.
+? Nous ne savons pas ___ remercier. | comment vous / vous comment / comment à vous | كلمة السؤال أولًا ثم الضمير. | The question word first, then the pronoun.
+# Je me demande si… | أتساءل إن كان... | I wonder if…
+rule | si لنعم أو لا، والزمن حر: Je me demande s'il viendra. هنا si + futur صحيح. | si for yes/no, any tense: Je me demande s'il viendra. Here si + futur is correct.
+rule | ce qui، ce que للأشياء، qui للأشخاص: J'ignore qui a appelé. | ce qui, ce que for things, qui for people: J'ignore qui a appelé.
+- se demander | يتساءل | to wonder
+- ignorer | يجهل | not to know
+- savoir si | يعرف إن كان | to know whether
+- peu importe | لا يهم | it doesn't matter
+> On ignore encore ce qui a causé l'incendie. | ما زلنا نجهل سبب الحريق. | We still don't know what caused the fire.
+> Peu importe qui a gagné, l'essentiel est de participer. | لا يهم من فاز، المهم المشاركة. | It doesn't matter who won, taking part is what counts.
+? Je me demande ___ viendra. | s'il / si il / qu'il | si + il: s'il. | si + il: s'il.
+? J'ignore ___ a cassé la vitre. | qui / ce qui / que | شخص: qui. | A person: qui.
+? Personne ne sait ___ s'est passé. | ce qui / ce que / qui | شيء فاعل: ce qui. | A thing as subject: ce qui.
+? Je ne sais pas si nous ___ le temps demain. | aurons / ayons / ayez | هنا si + futur صحيح. | Here si + futur is correct.
+? Elle se ___ si elle a bien fait. | demande / ignore / sait | يتساءل: se demander. | To wonder: se demander.
+? Dites-moi ___ vous pensez. | ce que / qu'est-ce que / ce qui | qu'est-ce que ← ce que. | qu'est-ce que → ce que.
+
+@lesson G2 | La formation des mots | كيف تتكوّن الكلمات | How words are built
+intro | من كلمة واحدة نصنع خمسًا: laver، lavage، laveur، relaver، lavable. | From one word we can make five: laver, lavage, laveur, relaver, lavable.
+sum | re- (ثانية)، dé- (العكس)، in- (نفي)، -able (يمكن)، -tion / -ment / -age (اسم)، -eur (فاعل). | re- (again), dé- (undo), in- (not), -able (can be), -tion / -ment / -age (noun), -eur (doer).
+# re-, dé-, in- | في أول الكلمة | At the front of the word
+rule | re- = مرة أخرى: relire. dé- = العكس: démonter، décharger. | re- = again: relire. dé- = undo: démonter, décharger.
+rule | in-، im-، il-، ir- = نفي: inutile، impossible، illégal، irresponsable. | in-, im-, il-, ir- = not: inutile, impossible, illégal, irresponsable.
+- relire | يقرأ ثانية | to reread
+- décharger | يفرّغ | to unload
+- injuste | غير عادل | unfair
+- impatient | قليل الصبر | impatient
+- malheureux | تعيس | unhappy
+> Il faut refaire ce test, il est illisible. | يجب إعادة هذا الاختبار، لا يمكن قراءته. | This test must be redone, it's illegible.
+> On a démonté la vieille armoire pour la transporter. | فككنا الخزانة القديمة لننقلها. | We took the old wardrobe apart to move it.
+? lire une deuxième fois = ___ | relire / délire / illire | مرة أخرى: re-. | Again: re-.
+? Le contraire de « légal » : ___. | illégal / inlégal / délégal | قبل l: il-. | Before l: il-.
+? Le contraire de « monter un meuble » : le ___. | démonter / remonter / inmonter | العكس: dé-. | Undoing: dé-.
+? Il ne sait pas attendre : il est ___. | impatient / inpatient / dépatient | قبل p: im-. | Before p: im-.
+? Ton écriture est ___, je n'arrive pas à la lire ! | illisible / lisible / relue | لا يمكن قراءته: illisible. | Can't be read: illisible.
+? Ce n'est pas juste, c'est ___ ! | injuste / déjuste / malheureux | نفي: in-. | Not: in-.
+# -able, -tion, -eur | في آخر الكلمة | At the end of the word
+rule | -able = يمكن أن: lavable، buvable. -eur، -euse = من يفعل: vendeur، vendeuse. | -able = can be: lavable, buvable. -eur, -euse = the person who does it: vendeur, vendeuse.
+rule | أسماء من أفعال: -tion (مؤنث): une organisation. -ment، -age (مذكر): un changement، un mariage. | Nouns from verbs: -tion (feminine): une organisation. -ment, -age (masculine): un changement, un mariage.
+- lavable | قابل للغسل | washable
+- un changement | تغيير | a change
+- une organisation | تنظيم | an organisation
+- une vendeuse | بائعة | a saleswoman
+- un atterrissage | هبوط | a landing
+> Ce pull est lavable à la main seulement. | هذه الكنزة تُغسل باليد فقط. | This jumper is hand-washable only.
+> Le changement d'horaire a surpris les voyageurs. | فاجأ تغيير الموعد المسافرين. | The timetable change surprised the travellers.
+? Qui se lave facilement = ___ | lavable / lavage / laveur | يمكن غسله: -able. | Can be washed: -able.
+? changer → un ___ | changement / changeur / changeable | اسم: un changement. | The noun: un changement.
+? organiser → une ___ | organisation / organisement / organisage | اسم مؤنث: -tion. | A feminine noun: -tion.
+? Une femme qui danse est une ___. | danseuse / danseur / dansable | مؤنث: -euse. | Feminine: -euse.
+? Les noms en « -tion » sont ___. | féminins / masculins / pluriels | une nation، une question. | une nation, une question.
+? Cette eau n'est pas ___ : n'en bois pas ! | potable / buveuse / boisson | صالحة للشرب: potable. | Safe to drink: potable.
+
+@lesson R1 | Le phare de Kerlann (15) : Onze minutes | منارة كيرلان (15): إحدى عشرة دقيقة | The Kerlann lighthouse (15)
+intro | يوم احتفال في كيرلان. والمقال نُشر هذا الصباح. | A day of celebration in Kerlann. The article came out this morning.
+sum | لن تُغلق المنارة، ستصير متحفًا. وآلان هو من يشعلها هذا المساء. | The lighthouse won't close, it will become a museum. And it's Alan who lights it tonight.
+# La lumière | الضوء | The light
+rule | اقرأ القصة حتى آخرها، ثم لخصها بثلاث جمل. | Read the story to the end, then sum it up in three sentences.
+- une plaque | لوحة تذكارية | a plaque
+- applaudir | يصفّق | to applaud
+- l'interrupteur | مفتاح الكهرباء | the switch
+- s'allumer | يشتعل | to light up
+> « Onze minutes. » C'était le titre de l'article. Tout le monde l'avait lu. | «إحدى عشرة دقيقة». كان هذا عنوان المقال. وكان الجميع قد قرأه. | “Eleven minutes.” That was the headline. Everyone had read it.
+> Des lecteurs avaient écrit de partout : il ne fallait pas fermer le phare. | كان قرّاء قد كتبوا من كل مكان: يجب ألا تُغلق المنارة. | Readers had written from all over: the lighthouse must not close.
+> Sur le quai, Loïc et Yann se sont regardés sans savoir quoi dire. | على الرصيف نظر لويك ويان إلى بعضهما ولم يعرفا ماذا يقولان. | On the quay, Loïc and Yann looked at each other, not knowing what to say.
+> Anne Morvan a demandé pardon devant toute l'île. | طلبت آن مورفان السماح أمام الجزيرة كلها. | Anne Morvan asked for forgiveness in front of the whole island.
+> Sur la photo de la mairie, on a réécrit le troisième nom. | على صورة البلدية كُتب الاسم الثالث من جديد. | On the photo in the town hall, the third name was written back in.
+> À la nuit tombante, Alan est monté. Deux cent sept marches. | عند هبوط الليل صعد آلان. مئتان وسبع درجات. | At nightfall Alan went up. Two hundred and seven steps.
+> Et la lumière s'est allumée. Cette fois, personne ne dormait. | واشتعل الضوء. وهذه المرة لم يكن أحد نائمًا. | And the light came on. This time, nobody was asleep.
+? L'article s'appelle ___. | « Onze minutes » / « Le phare » / « La vérité » | C'était le titre de l'article. | C'était le titre de l'article.
+? Les lecteurs voulaient ___ le phare. | garder / fermer / vendre | il ne fallait pas fermer le phare. | il ne fallait pas fermer le phare.
+? Anne a ___ devant toute l'île. | demandé pardon / quitté la mairie / accusé Yann | a demandé pardon. | a demandé pardon.
+? Sur la photo, on a ___ le troisième nom. | réécrit / effacé / oublié | on a réécrit le troisième nom. | on a réécrit le troisième nom.
+? C'est ___ qui allume le phare ce soir-là. | Alan / Yann / Malo | Alan est monté. | Alan est monté.
+? Le phare a ___ marches. | 207 / 217 / 107 | Deux cent sept marches. | Deux cent sept marches.
+# Résumer une histoire | نلخص قصة | Summing up a story
+rule | نلخص في الحاضر: Yasmine arrive sur une île. Elle découvre que… | We sum up in the present: Yasmine arrive sur une île. Elle découvre que…
+rule | il s'agit de = يتعلق الأمر بـ: Il s'agit d'un vieux secret. | il s'agit de = it's about: Il s'agit d'un vieux secret.
+- il s'agit de | يتعلق الأمر بـ | it's about
+- d'abord, puis, enfin | أولًا، ثم، أخيرًا | first, then, finally
+- la morale de l'histoire | العبرة من القصة | the moral of the story
+- demander pardon | يطلب السماح | to ask for forgiveness
+> Il s'agit d'un homme qui se sacrifie pour un autre. | تدور القصة حول رجل يضحي بنفسه من أجل آخر. | It's about a man who sacrifices himself for another.
+> À la fin, tout le village comprend ce qu'il a fait. | في النهاية تفهم القرية كلها ما فعله. | In the end the whole village understands what he did.
+? De quoi s'___-il ? – D'un secret. | agit / agis / agir | il s'agit de. | il s'agit de.
+? Il ___ d'une histoire vraie. | s'agit / est / parle | il s'agit de. | il s'agit de.
+? Elle a demandé ___ à son ami. | pardon / désolée / excuse | العبارة: demander pardon. | The phrase: demander pardon.
+? La lampe s'est ___ toute seule. | allumée / allumé / allumer | lampe مؤنث مع être. | lampe is feminine, with être.
+? Ils sont partis sans ___ pourquoi. | dire / dit / disant | sans + مصدر. | sans + infinitive.
+
+@lesson Q1 | Révision : unité 47 | مراجعة الوحدة 47 | Review: unit 47
+intro | مراجعة المدينة، والأسئلة داخل الجملة، وتكوين الكلمات. | Review of the city, embedded questions and word building.
+sum | راجعنا الوحدة 47. التالي: الوحدة الأخيرة في B1: الربط والاختبار. | Unit 47 reviewed. Next: the last unit of B1, with linking words and the test.
+words
+# Fabriquer des mots | نصنع كلمات | Making words
+rule | quoi + مصدر، ce que + فاعل. re- ثانية، dé- عكس، in- نفي، -able يمكن. | quoi + infinitive, ce que + subject. re- again, dé- undo, in- not, -able can be.
+- je ne sais pas comment | لا أعرف كيف | I don't know how
+- inoubliable | لا يُنسى | unforgettable
+- redécouvrir | يكتشف ثانية | to rediscover
+- un rêveur | حالم | a dreamer
+> Les habitants se demandent quand le pont sera rouvert. | يتساءل السكان متى سيُفتح الجسر ثانية. | The locals are wondering when the bridge will reopen.
+> C'est un quartier rénové, animé et agréable. | هذا حي مجدَّد ومليء بالحركة ومريح. | It's a renovated, lively, pleasant neighbourhood.
+? Je ne sais pas ___ mettre pour la fête. | quoi / ce que / que | قبل المصدر: quoi. | Before an infinitive: quoi.
+? On ignore ___ il est parti. | pourquoi / parce que / donc | السبب: pourquoi. | The reason: pourquoi.
+? un souvenir qu'on n'oublie pas = un souvenir ___ | inoubliable / oublié / oubliable | لا يُنسى: in- + -able. | Can't be forgotten: in- + -able.
+? Je préfère la marche ___ la course. | à / que / de | préférer … à. | préférer … à.
+? À huit heures, il y a toujours un ___ sur ce pont. | embouteillage / trottoir / proverbe | أزمة سير: embouteillage. | Traffic: embouteillage.
+? Dans ce livre, il s'agit ___ jeune roi. | d'un / à un / un | il s'agit de. | il s'agit de.
+? Peux-tu ___ ce long texte en trois phrases ? | résumer / prononcer / circuler | نختصر: résumer. | To shorten: résumer.
+? réparer → une ___ | réparation / réparement / réparage | اسم مؤنث: -tion. | A feminine noun: -tion.

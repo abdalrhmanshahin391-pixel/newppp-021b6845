@@ -1,0 +1,202 @@
+@unit 45 | السينما والفن | Cinema and art
+
+@words W1 | الأفلام والقصص | Films and stories
+un réalisateur | مخرج | film director | C'est un réalisateur libanais. | هو مخرج لبناني. | He's a Lebanese director. | 🎬
+un personnage | شخصية | character | Le héros est un personnage courageux. | البطل شخصية شجاعة. | The hero is a brave character. | 🦸
+une scène | مشهد، خشبة المسرح | scene, stage | C'est une scène très drôle. | هذا مشهد مضحك جدًا. | It's a very funny scene. | 🎭
+un rôle | دور | role | Elle joue un rôle difficile. | تؤدي دورًا صعبًا. | She plays a difficult role. | 🎟️
+une critique | نقد | review, criticism | J'ai lu une critique du film. | قرأت نقدًا للفيلم. | I read a review of the film. | 📰
+les sous-titres | الترجمة على الشاشة | subtitles | Les sous-titres sont en anglais. | الترجمة بالإنجليزية. | The subtitles are in English. | 💬
+un dénouement | خاتمة القصة | ending, outcome | C'est un dénouement inattendu. | هذه خاتمة غير متوقعة. | It's an unexpected ending. | 🏁
+tourner | يصوّر فيلمًا | to film, to shoot | Il va tourner un film à Wadi Rum. | سيصوّر فيلمًا في وادي رم. | He's going to shoot a film in Wadi Rum. | 🎥
+émouvoir | يؤثر في المشاعر | to move, to touch | Cette histoire peut émouvoir tout le monde. | يمكن لهذه القصة أن تؤثر في الجميع. | This story can move anyone. | 🥹
+décevoir | يخيّب الأمل | to disappoint | Je ne veux pas te décevoir. | لا أريد أن أخيّب أملك. | I don't want to disappoint you. | 😕
+passionnant | شيّق | gripping, fascinating | Ce livre est passionnant. | هذا الكتاب شيّق. | This book is gripping. | 🔥
+prévisible | متوقّع | predictable | La fin est trop prévisible. | النهاية متوقعة جدًا. | The ending is too predictable. | 🔮
+* Le film a été {tourné} en Jordanie. | صُوّر الفيلم في الأردن. | The film was shot in Jordan.
+* La fin m'a {déçu}. | خيّبت النهاية أملي. | The ending disappointed me.
+* Le {personnage} principal est une enfant de huit ans. | الشخصية الرئيسية طفلة في الثامنة. | The main character is an eight-year-old girl.
+* La {critique} a adoré la pièce. | أحب النقاد المسرحية كثيرًا. | The critics loved the play.
+* Son discours a {ému} la salle. | أثّرت كلمته في القاعة. | His speech moved the audience.
+* Quel {rôle} préfères-tu ? | أي دور تفضّل؟ | Which role do you prefer?
+
+@lesson S1 | Conseiller un film | نرشّح فيلمًا | Recommending a film
+intro | نلخص فيلمًا من دون أن نكشف النهاية، ونقول لماذا أعجبنا أو خيّب أملنا. | We sum up a film without giving away the ending, and say why we liked it or not.
+sum | Ça raconte l'histoire de… / Je te le conseille ! / Je me suis ennuyé du début à la fin. | Ça raconte l'histoire de… / Je te le conseille ! / Je me suis ennuyé du début à la fin.
+# Ça parle de quoi ? | عمّ يتكلم؟ | What's it about?
+rule | نلخص: Ça raconte l'histoire de… L'histoire se passe à… | Summing up: Ça raconte l'histoire de… L'histoire se passe à…
+rule | بلا كشف: Je ne te raconte pas la fin ! | No spoilers: Je ne te raconte pas la fin !
+- Ça se passe à… | تدور الأحداث في... | It's set in…
+- Ça raconte l'histoire de… | يحكي قصة... | It tells the story of…
+- le personnage principal | الشخصية الرئيسية | the main character
+- un film policier | فيلم بوليسي | a detective film
+- en version originale | باللغة الأصلية | in the original language
+> Ça raconte l'histoire d'un gardien qui cache un secret. | يحكي قصة حارس يخفي سرًا. | It tells the story of a keeper who's hiding a secret.
+> L'histoire se passe dans un petit village de montagne. | تدور القصة في قرية جبلية صغيرة. | The story is set in a small mountain village.
+? L'histoire se ___ au Moyen Âge. | passe / passes / tourne | العبارة: ça se passe. | The phrase: ça se passe.
+? Ça ___ l'histoire d'un enfant perdu. | raconte / racontent / parle | ça: مفرد غائب. | ça: third person singular.
+? Je préfère les films en ___ originale. | version / critique / scène | العبارة: version originale. | The phrase: version originale.
+? Ne me raconte pas la ___ ! Je veux être surprise. | fin / faim / affiche | نهاية القصة: la fin. | The end of the story: la fin.
+? Il y a un crime et un détective : c'est un film ___. | policier / comique / police | نوع الفيلم: policier. | The type of film: policier.
+? Ce film est tiré ___ roman célèbre. | d'un / à un / par un | العبارة: tiré de. | The phrase: tiré de.
+# Alors, ça t'a plu ? | هل أعجبك؟ | Did you like it?
+rule | المدح: C'est un chef-d'œuvre ! Les acteurs sont formidables. | Praise: C'est un chef-d'œuvre ! Les acteurs sont formidables.
+rule | النقد: C'est trop long. Je n'ai pas accroché. Bof ! | Criticism: C'est trop long. Je n'ai pas accroché. Bof !
+- un chef-d'œuvre | تحفة فنية | a masterpiece
+- Je n'ai pas accroché. | لم يشدّني. | I didn't get into it.
+- Bof ! | ليس رائعًا! | Meh!
+- du début à la fin | من البداية إلى النهاية | from start to finish
+> C'est un chef-d'œuvre, il faut absolument le voir ! | إنه تحفة، يجب أن تراه حتمًا! | It's a masterpiece, you really must see it!
+> Bof… Les images sont belles, mais je n'ai pas accroché. | ليس رائعًا... الصور جميلة لكنه لم يشدّني. | Meh… It looks beautiful, but I didn't get into it.
+? – Alors, ce film ? – ___, je me suis ennuyé. | Bof / Bravo / Chut | رأي سلبي: Bof. | A negative opinion: Bof.
+? J'ai ri ___ début à la fin. | du / de / au | العبارة: du début à la fin. | The phrase: du début à la fin.
+? Ce film m'a beaucoup ___. | plu / plaire / plaît | plaire ← plu. | plaire → plu.
+? Je te ___ conseille, il est génial ! | le / lui / en | conseiller un film: le. | conseiller un film: le.
+? Je n'ai pas ___, c'était trop lent. | accroché / tourné / ému | لم يشدّني: accrocher. | Not hooked: accrocher.
+? C'est un vrai ___ : tout le monde l'adore ! | chef-d'œuvre / dénouement / atelier | تحفة: chef-d'œuvre. | A masterpiece: chef-d'œuvre.
+
+@words W2 | الفنون والإبداع | Arts and creativity
+un artiste | فنان | artist | C'est un artiste inconnu. | هو فنان غير معروف. | He's an unknown artist. | 🎨
+une œuvre | عمل فني | work of art | Cette statue est une œuvre moderne. | هذا التمثال عمل فني حديث. | This statue is a modern work. | 🖼️
+un sculpteur | نحّات | sculptor | Rodin est un sculpteur français. | رودان نحّات فرنسي. | Rodin is a French sculptor. | 🗿
+un atelier | مرسم، ورشة | studio, workshop | Le peintre a un atelier sous les toits. | للرسام مرسم تحت السطح. | The painter has a studio under the roof. | 🏚️
+une mélodie | لحن | melody | C'est une mélodie triste. | هذا لحن حزين. | It's a sad melody. | 🎵
+le talent | الموهبة | talent | Le talent ne suffit pas. | الموهبة لا تكفي. | Talent isn't enough. | 🌟
+l'inspiration | الإلهام | inspiration | L'inspiration arrive parfois la nuit. | يأتي الإلهام أحيانًا في الليل. | Inspiration sometimes comes at night. | 💡
+une galerie | معرض فني | gallery | Il expose dans une galerie à Amman. | يعرض أعماله في معرض في عمّان. | He's showing in a gallery in Amman. | 🏛️
+exposer | يعرض | to exhibit | Elle rêve d'exposer ses photos. | تحلم بعرض صورها. | She dreams of exhibiting her photos. | 📷
+représenter | يمثل، يصوّر | to represent, to depict | Que peut représenter ce tableau ? | ماذا يمكن أن تمثل هذه اللوحة؟ | What could this painting represent? | 🔍
+abstrait | تجريدي | abstract | L'art abstrait me laisse froid. | الفن التجريدي لا يثيرني. | Abstract art leaves me cold. | 🔷
+célébrer | يحتفل بـ، يمجّد | to celebrate | Ce poème veut célébrer la nature. | يريد هذا الشعر أن يمجّد الطبيعة. | This poem sets out to celebrate nature. | 🎊
+* Ce tableau {représente} un port au lever du soleil. | تمثل هذه اللوحة ميناء عند شروق الشمس. | This painting shows a harbour at sunrise.
+* Elle a {exposé} ses œuvres à Paris. | عرضت أعمالها في باريس. | She exhibited her work in Paris.
+* Il a du {talent}, mais il est paresseux. | عنده موهبة لكنه كسول. | He has talent but he's lazy.
+* L'{artiste} travaille dans son {atelier}. | يعمل الفنان في مرسمه. | The artist is working in his studio.
+* Cette {mélodie} me rappelle quelqu'un. | يذكّرني هذا اللحن بشخص. | This tune reminds me of someone.
+* Je n'ai aucune {inspiration} aujourd'hui. | لا إلهام عندي اليوم. | I have no inspiration today.
+
+@lesson G1 | L'accord du participe avec avoir | مطابقة اسم المفعول مع avoir | Agreement of the participle with avoir
+intro | مع avoir لا مطابقة عادةً، إلا إذا جاء المفعول المباشر قبل الفعل: les photos que j'ai prises. | With avoir there's normally no agreement, unless the direct object comes before the verb: les photos que j'ai prises.
+sum | J'ai pris les photos. لكن: les photos que j'ai prises. Je les ai prises. Quelles photos as-tu prises ? | J'ai pris les photos. But: les photos que j'ai prises. Je les ai prises. Quelles photos as-tu prises ?
+# les photos que j'ai prises | الصور التي التقطتها | The photos I took
+rule | المفعول بعد الفعل: لا مطابقة: J'ai écrit la lettre. قبل الفعل: مطابقة: la lettre que j'ai écrite. | Object after: no agreement: J'ai écrit la lettre. Object before: agreement: la lettre que j'ai écrite.
+rule | يحصل هذا مع que ومع quel: Quelles villes as-tu visitées ? | It happens with que and with quel: Quelles villes as-tu visitées ?
+rule | أحيانًا نسمع الفرق: prise، écrite، ouverte، faite. | Sometimes you can hear it: prise, écrite, ouverte, faite.
+- la robe que j'ai mise | الفستان الذي لبسته | the dress I put on
+- les clés que tu as perdues | المفاتيح التي أضعتها | the keys you lost
+- les films que nous avons vus | الأفلام التي رأيناها | the films we've seen
+- Quelle erreur ai-je faite ? | أي خطأ ارتكبت؟ | What mistake did I make?
+> La chanson que tu as chantée était magnifique. | الأغنية التي غنيتها كانت رائعة. | The song you sang was beautiful.
+> Où sont les fleurs que je t'ai offertes ? | أين الزهور التي أهديتك إياها؟ | Where are the flowers I gave you?
+? Les photos que j'ai ___ sont floues. | prises / pris / prise | photos مؤنث جمع قبل الفعل. | photos, feminine plural, comes before.
+? J'ai ___ une lettre à Nour. | écrit / écrite / écrits | المفعول بعد الفعل: لا مطابقة. | The object follows: no agreement.
+? La maison qu'ils ont ___ est immense. | achetée / acheté / achetés | maison مؤنث قبل الفعل. | maison, feminine, comes before.
+? Quels livres as-tu ___ ? | lus / lu / lue | livres مذكر جمع قبل الفعل. | livres, masculine plural, comes before.
+? Nous avons ___ les fenêtres. | ouvert / ouvertes / ouverts | المفعول بعد الفعل: لا مطابقة. | The object follows: no agreement.
+? Quelle réponse a-t-elle ___ ? | donnée / donné / donner | réponse مؤنث قبل الفعل. | réponse, feminine, comes before.
+# Je les ai vus. Je leur ai parlé. | رأيتهم. كلّمتهم | I saw them. I spoke to them
+rule | مع le، la، les، l': مطابقة: Ta clé ? Je l'ai trouvée. | With le, la, les, l': agreement: Ta clé ? Je l'ai trouvée.
+rule | مع lui، leur، en: لا مطابقة: Je leur ai parlé. Des pommes ? J'en ai mangé. | With lui, leur, en: none: Je leur ai parlé. Des pommes ? J'en ai mangé.
+- Je l'ai mise là. | وضعتها هناك. | I put it there.
+- Je les ai rangés. | رتّبتها. | I put them away.
+- Je leur ai écrit. | كتبت لهم. | I wrote to them.
+- J'en ai acheté. | اشتريت منه. | I bought some.
+> Tes sœurs ? Je les ai vues au marché. | أخواتك؟ رأيتهن في السوق. | Your sisters? I saw them at the market.
+> Mes parents ? Je leur ai téléphoné hier. | والداي؟ اتصلت بهما أمس. | My parents? I phoned them yesterday.
+? Ta veste ? Je l'ai ___ sur la chaise. | mise / mis / mettre | l' = veste مؤنث. | l' = veste, feminine.
+? Mes amis ? Je les ai ___ hier. | invités / invité / invitées | les = amis مذكر جمع. | les = amis, masculine plural.
+? Mes tantes ? Je leur ai ___. | écrit / écrites / écrits | leur: لا مطابقة. | leur: no agreement.
+? Des cerises ? J'en ai ___ un kilo. | acheté / achetée / achetées | en: لا مطابقة. | en: no agreement.
+? La vérité ? Il nous l'a ___. | dite / dit / dites | l' = vérité مؤنث. | l' = vérité, feminine.
+? Les enfants ? Je les ai ___ au parc. | conduits / conduit / conduite | les = enfants مذكر جمع. | les = enfants, masculine plural.
+
+@lesson G2 | La concession | رغم، مع أن | Although, even though
+intro | نربط فكرتين متعارضتين: مع أنه متعب، ذهب. رغم المطر، خرجنا. | We link two ideas that clash: although he's tired, he went. Despite the rain, we went out.
+sum | bien que + subjonctif. même si + indicatif. malgré + اسم. avoir beau + مصدر. | bien que + subjonctif. même si + indicative. malgré + noun. avoir beau + infinitive.
+# bien que, même si, malgré | مع أن، حتى لو، رغم | Although, even if, despite
+rule | bien que + subjonctif: Bien qu'il soit riche، il est triste. | bien que + subjonctif: Bien qu'il soit riche, il est triste.
+rule | même si + indicatif: Même s'il est riche، il est triste. malgré + اسم. | même si + indicative: Même s'il est riche, il est triste. malgré + noun.
+- bien que je sois fatigué | مع أنني متعب | although I'm tired
+- même si je suis fatigué | حتى لو كنت متعبًا | even if I'm tired
+- malgré la fatigue | رغم التعب | despite being tired
+- quand même | مع ذلك | all the same
+> Bien que le film soit long, on ne s'ennuie jamais. | مع أن الفيلم طويل لا نملّ أبدًا. | Although the film is long, you're never bored.
+> Même si je n'ai pas tout compris, j'ai adoré. | حتى لو لم أفهم كل شيء فقد أحببته كثيرًا. | Even though I didn't understand everything, I loved it.
+? Bien qu'il ___ malade, il travaille. | soit / est / sera | bien que + subjonctif. | bien que + subjonctif.
+? Même s'il ___ malade, il travaille. | est / soit / être | même si + indicatif. | même si + indicative.
+? ___ la pluie, le concert a eu lieu. | Malgré / Bien que / Même si | قبل اسم: malgré. | Before a noun: malgré.
+? Bien que nous ___ peu d'argent, nous sommes heureux. | ayons / avons / aurons | bien que + subjonctif. | bien que + subjonctif.
+? ___ ait peur, elle avance. | Bien qu'elle / Même si elle / Malgré elle | الفعل ait في subjonctif: bien que. | The verb ait is subjonctif: bien que.
+? Il était fatigué, il est venu quand ___. | même / tout / bien | مع ذلك: quand même. | All the same: quand même.
+# J'ai beau essayer… | مهما حاولت... | However hard I try…
+rule | avoir beau + مصدر = مهما فعل بلا فائدة: J'ai beau chercher، je ne trouve pas. | avoir beau + infinitive = however much one does: J'ai beau chercher, je ne trouve pas.
+rule | alors que، tandis que = بينما (مقارنة): Il dort alors que je travaille. | alors que, tandis que = whereas: Il dort alors que je travaille.
+- avoir beau crier | مهما صرخ | however much he shouts
+- alors que | بينما | whereas
+- au contraire | بالعكس | on the contrary
+- par contre | من ناحية أخرى، أما | on the other hand
+> Elle a beau être célèbre, elle reste simple. | مهما كانت مشهورة تبقى بسيطة. | However famous she is, she's still down to earth.
+> Mon frère adore l'opéra, alors que moi, je déteste ça. | أخي يحب الأوبرا كثيرًا بينما أكرهها أنا. | My brother loves opera, whereas I hate it.
+? J'ai ___ lui expliquer, il ne comprend pas. | beau / bon / bien | العبارة: avoir beau. | The phrase: avoir beau.
+? Il a beau ___, il ne gagne jamais. | jouer / joue / joué | avoir beau + مصدر. | avoir beau + infinitive.
+? Il parle beaucoup, ___ que sa sœur ne dit rien. | alors / donc / parce | مقارنة: alors que. | A contrast: alors que.
+? Tu es fâché ? – Au ___, je suis ravi ! | contraire / contre / moins | العبارة: au contraire. | The phrase: au contraire.
+? L'hôtel est cher ; par ___, il est très bien situé. | contre / contraire / exemple | العبارة: par contre. | The phrase: par contre.
+? Vous avez beau ___ riche, vous ne pouvez pas tout acheter. | être / êtes / soyez | avoir beau + مصدر. | avoir beau + infinitive.
+
+@lesson R1 | Le phare de Kerlann (13) : Les lettres | منارة كيرلان (13): الرسائل | The Kerlann lighthouse (13)
+intro | خلف باب الكوخ كومة رسائل كتبها يان ولم تصل أبدًا إلى صاحبها. | Behind the hut door lies a pile of letters Yann wrote. They never reached the person they were for.
+sum | آخر رسالة كُتبت قبل سنتين فقط. يان حي، ويسكن في بريست. | The last letter was written only two years ago. Yann is alive and lives in Brest.
+# Trente-six lettres | ست وثلاثون رسالة | Thirty-six letters
+rule | اقرأ وابحث عن كل اسم مفعول مع avoir. لماذا يطابق أو لا يطابق؟ | Read and look at each participle with avoir. Why does it agree, or not?
+- un tas | كومة | a pile
+- glisser sous la porte | يمرّر تحت الباب | to slip under the door
+- un timbre | طابع | a stamp
+- un horloger | ساعاتي | a clockmaker
+> Derrière la porte, il y avait un tas de lettres. Celles qu'Anne a ramassées… | خلف الباب كانت كومة رسائل. تلك التي جمعتها آن... | Behind the door there was a pile of letters. The ones Anne picked up…
+> … étaient toutes pour Alan. Trente-six. Une par an. | ...كانت كلها لآلان. ست وثلاثون. واحدة في السنة. | …were all for Alan. Thirty-six of them. One a year.
+> Yann les avait écrites, il les avait timbrées, mais Alan ne les avait jamais reçues. | كتبها يان ووضع عليها الطوابع لكن آلان لم يستلمها أبدًا. | Yann had written them and stamped them, but Alan had never received them.
+> « Comment sont-elles arrivées ici, s'il est parti en 1987 ? » | «كيف وصلت إلى هنا إذا كان قد رحل سنة 1987؟» | “How did they get here, if he left in 1987?”
+> « Il me les envoie chaque hiver, et je les glisse sous la porte. » C'était Soizic. | «يرسلها إليّ كل شتاء فأمرّرها تحت الباب». كانت سوازيك. | “He sends them to me every winter, and I slip them under the door.” It was Soizic.
+> « Il est horloger, à Brest. Il a beau être vieux, il travaille encore. » | «هو ساعاتي في بريست. ومهما كبر فما زال يعمل». | “He's a clockmaker in Brest. He may be old, but he's still working.”
+? Les lettres étaient adressées à ___. | Alan / Anne / Soizic | étaient toutes pour Alan. | étaient toutes pour Alan.
+? Il y a ___ lettres. | 36 / 26 / 63 | Trente-six. | Trente-six.
+? Alan ne les a jamais ___. | reçues / écrites / timbrées | Alan ne les avait jamais reçues. | Alan ne les avait jamais reçues.
+? Les lettres étaient ___. | derrière la porte / dans un livre / au musée | Derrière la porte, il y avait un tas de lettres. | Derrière la porte, il y avait un tas de lettres.
+? C'est ___ qui les glissait sous la porte. | Soizic / Malo / Loïc | C'était Soizic. | C'était Soizic.
+? Yann est maintenant ___. | horloger / pêcheur / facteur | Il est horloger, à Brest. | Il est horloger, à Brest.
+# Écrire une lettre | نكتب رسالة | Writing a letter
+rule | البداية لصديق: Cher Alan، Chère Anne، والنهاية: Je t'embrasse، À bientôt. | Opening to a friend: Cher Alan, Chère Anne, and closing: Je t'embrasse, À bientôt.
+rule | une par an = واحدة في السنة: deux fois par mois، trois euros par jour. | une par an = one a year: deux fois par mois, trois euros par jour.
+- Cher ami, | صديقي العزيز، | Dear friend,
+- Je t'embrasse, | مع محبتي، | Love,
+- une fois par an | مرة في السنة | once a year
+- Donne-moi de tes nouvelles. | أخبرني عن أحوالك. | Let me know how you are.
+> Chère Nour, je pense souvent à toi. Je t'embrasse, Lina. | عزيزتي نور، أفكر فيك كثيرًا. مع محبتي، لينا. | Dear Nour, I often think of you. Love, Lina.
+> Nous nous écrivons deux fois par mois. | نكتب لبعضنا مرتين في الشهر. | We write to each other twice a month.
+? ___ Anne, merci pour ta lettre. | Chère / Cher / Chères | Anne مؤنث: Chère. | Anne is feminine: Chère.
+? Il vient trois fois ___. | par semaine / en semaine / pour semaine | العبارة: trois fois par semaine. | The phrase: trois fois par semaine.
+? La lettre que j'ai ___ vient de Tunis. | reçue / reçu / reçus | lettre مؤنث قبل الفعل. | lettre, feminine, comes before.
+? Donne-moi ___ tes nouvelles ! | de / à / par | العبارة: donner de ses nouvelles. | The phrase: donner de ses nouvelles.
+? Ces timbres, je les ai ___ à la poste. | achetés / acheté / achetées | les = timbres مذكر جمع. | les = timbres, masculine plural.
+
+@lesson Q1 | Révision : unité 45 | مراجعة الوحدة 45 | Review: unit 45
+intro | مراجعة السينما والفن، والمطابقة مع avoir، والتعارض. | Review of cinema and art, agreement with avoir, and contrast.
+sum | راجعنا الوحدة 45. التالي: البيئة، والهدف مع pour que. | Unit 45 reviewed. Next: the environment, and purpose with pour que.
+words
+# Avant ou après ? | قبل أم بعد؟ | Before or after?
+rule | مفعول مباشر قبل avoir: مطابقة. bien que + subjonctif، même si + indicatif، malgré + اسم. | Direct object before avoir: agreement. bien que + subjonctif, même si + indicative, malgré + noun.
+- la photo que j'ai faite | الصورة التي التقطتها | the photo I took
+- Je l'ai faite hier. | التقطتها أمس. | I took it yesterday.
+- bien qu'il pleuve | مع أنها تمطر | although it's raining
+- J'ai eu beau crier… | مهما صرخت... | I shouted in vain…
+> Les œuvres qu'il a créées sont dans le monde entier. | الأعمال التي أبدعها موجودة في العالم كله. | The works he created are all over the world.
+> Bien que ce soit un petit rôle, elle l'a joué avec talent. | مع أنه دور صغير فقد أدّته بموهبة. | Although it's a small part, she played it with talent.
+? Les tableaux qu'elle a ___ sont abstraits. | peints / peint / peintes | tableaux مذكر جمع قبل الفعل. | tableaux, masculine plural, comes before.
+? Il a ___ trois romans. | écrit / écrits / écrite | المفعول بعد الفعل: لا مطابقة. | The object follows: no agreement.
+? Bien que tu ___ raison, reste poli. | aies / as / auras | bien que + subjonctif. | bien que + subjonctif.
+? ___ son talent, il n'a jamais réussi. | Malgré / Bien que / Même si | قبل اسم: malgré. | Before a noun: malgré.
+? La fin était nulle : ce film m'a ___. | déçu / ému / exposé | خيّب أملي: déçu. | Let me down: déçu.
+? Vos lettres ? Je les ai toutes ___. | lues / lu / lus | lettres مؤنث جمع. | lettres is feminine plural.
+? Elle a beau ___ tôt, elle est toujours en retard. | se lever / se lève / s'est levée | avoir beau + مصدر. | avoir beau + infinitive.
+? On devine tout : l'histoire est ___. | prévisible / passionnante / abstraite | نعرف كل شيء مسبقًا. | You can see it coming.
