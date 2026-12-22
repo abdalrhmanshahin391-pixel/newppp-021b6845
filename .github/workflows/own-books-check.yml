@@ -1,14 +1,17 @@
 name: Uzywa's own books (section, lock, opening)
 on:
+  push:
+    branches: ["claude/uzywa-paid-books-yoobdj"]
   pull_request:
     paths:
+      - "src/lib/library-paid*"
       - "src/lib/book-store*"
       - "src/lib/own-book-*"
       - "src/server-files/**"
       - "src/hooks/useBookStore.ts"
       - "src/routes/api/books/**"
       - "src/routes/books_.$bookId.read.tsx"
-      - "src/components/books/BookStore.tsx"
+      - "src/components/books/PaidBooks.tsx"
       - "src/components/books/reader/library-book-source.ts"
       - "src/components/plan/**"
       - "scripts/check-own-books.mjs"
@@ -33,8 +36,9 @@ jobs:
       - name: Lint and tests
         if: always()
         run: |
-          bunx eslint src/lib/book-store.ts src/lib/book-store.test.ts src/lib/own-book-files.server.ts src/lib/own-book-client.ts src/hooks/useBookStore.ts src/routes/api/books src/components/books src/components/plan src/routes/checkout.index.tsx src/routes/admin.books.tsx "src/routes/books_.\$bookId.read.tsx" scripts/check-own-books.mjs scripts/own-books-stand-in.mjs scripts/german-vocab-books
-          node --test src/lib/book-store.test.ts src/lib/books-german-vocab.test.ts src/lib/starter-book-files.test.ts src/lib/service-access.test.ts
+          bunx prettier --write src/components/books src/lib/library-paid* src/lib/books.ts scripts/check-library-look.mjs > /dev/null; git diff
+          bunx eslint src/lib/library-paid.ts src/lib/library-paid.test.ts src/lib/book-store.ts src/lib/book-store.test.ts src/lib/own-book-files.server.ts src/lib/own-book-client.ts src/hooks/useBookStore.ts src/routes/api/books src/components/books src/components/plan src/routes/checkout.index.tsx src/routes/admin.books.tsx "src/routes/books_.\$bookId.read.tsx" scripts/check-own-books.mjs scripts/own-books-stand-in.mjs scripts/german-vocab-books
+          node --test src/lib/library-paid.test.ts src/lib/books.test.ts src/lib/book-store.test.ts src/lib/books-german-vocab.test.ts src/lib/starter-book-files.test.ts src/lib/service-access.test.ts
       - name: Production build, with the books in the server only
         if: always()
         run: |

@@ -117,7 +117,8 @@ export type PageSize = (typeof PAGE_SIZES)[number];
 
 /**
  * What the reader asked for, as kept in the page address. Each list is OR inside itself; the
- * lists are AND between each other. `view: "all"` asks for every book without any filter.
+ * lists are AND between each other. `view: "all"` asks for every book without any filter, and
+ * `view: "paid"` for the books sold one by one.
  */
 export type BrowseState = {
   q: string;
@@ -127,7 +128,7 @@ export type BrowseState = {
   len: BookLength[];
   tag: string[];
   sort: BrowseSort | null;
-  view: "all" | "favorites" | null;
+  view: "all" | "favorites" | "paid" | null;
   page: number;
   size: PageSize;
 };
@@ -145,8 +146,11 @@ export const NO_BROWSE: BrowseState = {
   size: 24,
 };
 
-/** discover: the shelves; search: a query; category: one category; all: everything else. */
-export type LibraryMode = "discover" | "all" | "search" | "category" | "favorites";
+/**
+ * discover: the shelves; search: a query; category: one category; paid: the books sold one by one;
+ * all: everything else.
+ */
+export type LibraryMode = "discover" | "all" | "search" | "category" | "favorites" | "paid";
 
 const SAFE_COLOR = (value: unknown): CategoryColor =>
   CATEGORY_COLOR_KEYS.includes(value as CategoryColor) ? (value as CategoryColor) : "slate";
@@ -296,6 +300,7 @@ const list = (value: unknown): string[] =>
     .map((x) => x.trim())
     .filter(Boolean);
 const unique = <T>(items: T[]) => [...new Set(items)];
+const VIEWS = ["all", "favorites", "paid"] as const;
 
 /** Reads the page address; anything unknown is ignored (older single-value links still work). */
 export function stateFromSearch(search: Record<string, unknown>): BrowseState {
@@ -323,8 +328,7 @@ export function stateFromSearch(search: Record<string, unknown>): BrowseState {
     ),
     tag: unique(list(search.tag).filter((x) => UUID.test(x))).slice(0, 20),
     sort: BROWSE_SORTS.includes(sort) ? sort : null,
-    view:
-      text(search.view) === "all" ? "all" : text(search.view) === "favorites" ? "favorites" : null,
+    view: VIEWS.find((view) => view === text(search.view)) ?? null,
     page: Number.isFinite(page) && page > 1 ? Math.min(page, 5000) : 1,
     size: size === 48 ? 48 : 24,
   };
@@ -356,6 +360,7 @@ export function filterCount(state: BrowseState): number {
 export function modeOf(state: BrowseState): LibraryMode {
   if (state.q.trim()) return "search";
   if (state.view === "favorites") return "favorites";
+  if (state.view === "paid") return "paid";
   if (state.cat.length === 1 && state.view !== "all") return "category";
   if (state.view === "all" || filterCount(state) > 0) return "all";
   return "discover";

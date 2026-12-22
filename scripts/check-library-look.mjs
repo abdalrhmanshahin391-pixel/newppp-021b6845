@@ -54,7 +54,7 @@ for (const [i, b] of starter.books.entries())
     sort: i,
     created_at: new Date(Date.UTC(2026, 10, 1 + i)).toISOString(),
   });
-// The vocabulary shelf (three books written by Uzywa), two of them in the section of books for sale.
+// The vocabulary shelf (three books written by Uzywa), two of them on the paid side.
 const vocab = JSON.parse(
   await readFile(resolve(root, "supabase/german-vocab-books/books.json"), "utf8"),
 );
@@ -126,8 +126,9 @@ import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@t
 import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {Route as Books} from './src/routes/books';
 window.qaDb=${JSON.stringify(DB)};
-// The section as it starts (open, no price), or with a sample price and the lock on (?store=buy).
-window.qaStore=${JSON.stringify(store)}.map((o,i)=>new URLSearchParams(location.search).get('store')==='buy'?{...o,price_cents:900,locked:true,owned:i===1}:o);
+// The paid side as it starts (open, no price), or with a sample price and the lock on (?store=buy).
+const buying=new URLSearchParams(location.search).get('store')==='buy';
+window.qaStore=${JSON.stringify(store)}.map((o,i)=>buying?{...o,price_cents:900,locked:true,owned:i===1}:o);
 const client=new QueryClient({defaultOptions:{queries:{retry:false,refetchOnWindowFocus:false}}});
 const rootRoute=createRootRoute({component:()=> <QueryClientProvider client={client}><Outlet/></QueryClientProvider>});
 const books=Books.update({id:'/books',path:'/books',getParentRoute:()=>rootRoute});
@@ -371,9 +372,17 @@ try {
           `${name}: black page`,
         );
       }
-      // Uzywa's own books: both in their section, the whole of each card on the page.
-      assert.equal(await page.locator(".bs-card").count(), 2, `${name}: the books for sale`);
-      assert.equal(await page.locator(".bs-price").count(), 0, `${name}: no price yet`);
+      // The regular side: its button is the white one, and no paid book is on a shelf.
+      const ways = page.locator(".pw-way");
+      assert.equal(await ways.count(), 2, `${name}: two buttons`);
+      assert.equal(await ways.nth(0).getAttribute("aria-pressed"), "true", `${name}: regular`);
+      const shelved = await page.locator(".bk-shelf .bk-item-title").allInnerTexts();
+      assert.ok(shelved.length > 10, `${name}: books on the shelves`);
+      assert.deepEqual(
+        shelved.filter((title) => /jeden Tag|die Arbeit/.test(title)),
+        [],
+        `${name}: paid books apart`,
+      );
       await page.screenshot({ path: resolve(out, `${name}-top.png`) });
       await page.screenshot({ path: resolve(out, `${name}-full.png`), fullPage: true });
       // Small copies that can be printed into the job log (PRINT_PREVIEW=1), for readers who
@@ -383,38 +392,61 @@ try {
           const jpg = await page.screenshot({ type: "jpeg", quality: 60, fullPage: full });
           console.log(`PREVIEW ${name}-${full ? "full" : "top"} ${jpg.toString("base64")}`);
         }
-      // The section on its own, then with a sample price and the lock on: buy one, open the other.
+      // The paid side, reached by its button: open first, then with a sample price and the lock on
+      // (buy one, open the other).
       const look = async (what) => {
-        await page.locator(".bs").scrollIntoViewIfNeeded();
-        await page.waitForTimeout(500);
-        await page.locator(".bs").screenshot({ path: resolve(out, `${name}-${what}.png`) });
+        await page.evaluate(() => document.fonts.ready);
+        await page.waitForTimeout(2400);
+        assert.equal(await page.locator(".pd-bay .pd-book").count(), 2, `${name}: ${what}: books`);
+        assert.equal(
+          await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
+          false,
+          `${name}: ${what}: sideways scroll`,
+        );
+        // Every name on its plinth, every button on the page and big enough for a finger.
+        const boxes = await page.locator(".pd-name, .pd-btn, .pw-way").evaluateAll((all) =>
+          all.map((el) => {
+            const box = el.getBoundingClientRect();
+            return { left: box.left, right: box.right, height: box.height };
+          }),
+        );
+        for (const box of boxes)
+          assert.ok(
+            box.left >= 0 && box.right <= width && box.height >= 44,
+            `${name}: ${what}: ${JSON.stringify(box)}`,
+          );
+        await page.screenshot({ path: resolve(out, `${name}-${what}.png`), fullPage: true });
         if (process.env.PRINT_PREVIEW && engine === "chromium") {
-          const jpg = await page.locator(".bs").screenshot({ type: "jpeg", quality: 72 });
+          const jpg = await page.screenshot({ type: "jpeg", quality: 72, fullPage: true });
           console.log(`PREVIEW ${name}-${what} ${jpg.toString("base64")}`);
         }
       };
-      await look("store-open");
-      await page.goto(`${origin}/books?ui=${lang}&store=buy`);
-      await page.locator(".bs-price").waitFor();
-      await page.evaluate(() => document.fonts.ready);
-      assert.match(await page.locator(".bs-price").innerText(), /\$9/, `${name}: the price`);
-      assert.equal(await page.locator(".bs-yours").count(), 1, `${name}: the bought one`);
-      assert.equal(
-        await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
-        false,
-        `${name}: sideways scroll with prices`,
-      );
-      await look("store-buy");
-      await page.locator(".bs-book").first().click();
+      await ways.nth(1).click();
+      await page.waitForURL(/view=paid/);
+      assert.equal(await ways.nth(1).getAttribute("aria-pressed"), "true", `${name}: paid`);
+      assert.equal(await page.locator(".bk-shelf, .bk-search").count(), 0, `${name}: paid alone`);
+      assert.equal(await page.locator(".pd-price").count(), 0, `${name}: no price yet`);
+      await look("paid-open");
+      await ways.nth(0).click();
+      await page.locator(".bk-shelf").first().waitFor();
+      // A search finds a paid book too, and says that it is one.
+      await page.goto(`${origin}/books?ui=${lang}&store=buy&q=jeden`);
+      await page.locator(".bk-results .bk-paid").waitFor();
+      await page.goto(`${origin}/books?ui=${lang}&store=buy&view=paid`);
+      await page.locator(".pd-price").waitFor();
+      assert.match(await page.locator(".pd-price").innerText(), /\$9/, `${name}: the price`);
+      assert.equal(await page.locator(".pd-yours").count(), 1, `${name}: the bought one`);
+      await look("paid-buy");
+      await page.locator(".pd-book").first().click();
       await page.locator(".bk-sheet .bk-price").waitFor();
       await page.waitForTimeout(400);
-      await page.screenshot({ path: resolve(out, `${name}-store-sheet.png`) });
-      if (process.env.PRINT_PREVIEW && engine === "chromium" && lang === "en") {
+      await page.screenshot({ path: resolve(out, `${name}-paid-sheet.png`) });
+      if (process.env.PRINT_PREVIEW && engine === "chromium") {
         const jpg = await page.screenshot({ type: "jpeg", quality: 66 });
-        console.log(`PREVIEW ${name}-store-sheet ${jpg.toString("base64")}`);
+        console.log(`PREVIEW ${name}-paid-sheet ${jpg.toString("base64")}`);
       }
       await page.keyboard.press("Escape");
-      await page.locator(".bs-act .bk-btn").first().click();
+      await page.locator(".pd-btn").first().click();
       await page.waitForURL(/\/checkout\?.*book=woerter_alltag/);
       assert.deepEqual(errors, [], `${name}: page errors`);
       assert.deepEqual(remote, [], `${name}: remote requests`);
