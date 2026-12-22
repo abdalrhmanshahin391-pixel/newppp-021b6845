@@ -569,12 +569,16 @@ export function LibraryPage({
           {stats && (
             <p className="lb-stats" aria-label={stats.label}>
               <span>
-                <b>{stats.books}</b> {t(stats.books === "1" ? "book" : "books", "كتاب")}
+                <b>{stats.books}</b>{" "}
+                {t(
+                  stats.books === "1" ? "book" : "books",
+                  /^([2-9]|10)$/.test(stats.books) ? "كتب" : "كتاب",
+                )}
               </span>
               {stats.languages && (
                 <span>
                   <b>{stats.languages}</b>{" "}
-                  {t(stats.languages === "1" ? "language" : "languages", "لغات")}
+                  {stats.languages === "1" ? t("language", "لغة") : t("languages", "لغات")}
                 </span>
               )}
               {stats.levels && (

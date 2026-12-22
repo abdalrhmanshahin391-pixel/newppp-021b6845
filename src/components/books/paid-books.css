@@ -103,6 +103,11 @@
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.01em;
 }
+/* A row that fits whole has no fading edges, which would dim the tag of its outer book. */
+.lb .lb-row[data-start][data-end]:has(.pt) .bk-row {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
 .pt[data-state="yours"] {
   font-size: 14px;
   letter-spacing: 0;
