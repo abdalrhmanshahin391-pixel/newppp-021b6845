@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { ArrowUpRight, Layers, Mic, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, Layers, ListChecks, Mic, type LucideIcon } from "lucide-react";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { useOnceInView } from "./ag-hooks";
 import "./feature-videos.css";
@@ -47,11 +47,11 @@ const CLIPS: Clip[] = [
     cta: { ar: "جرّب المحادثة الحرة", en: "Try free talk" },
     to: "/rita-conversations",
     video: {
-      small: "/home/videos/free-talk-960",
-      large: "/home/videos/free-talk-1600",
-      poster: "/home/videos/free-talk-poster.jpg",
+      small: "/home/videos/free-talk-board-960",
+      large: "/home/videos/free-talk-board-1600",
+      poster: "/home/videos/free-talk-board-poster.jpg",
       width: 1600,
-      height: 948,
+      height: 1034,
     },
     label: {
       ar: "تسجيل شاشة: المتعلم بيطلب كلمات فلسفة، ويوزيوا بتكتبها على اللوح على اليمين",
@@ -61,24 +61,21 @@ const CLIPS: Clip[] = [
   {
     id: "cards-practice",
     Icon: Layers,
-    kicker: { ar: "فلاش كاردز وتمارين", en: "Flashcards and practice" },
+    kicker: { ar: "فلاش كاردز", en: "Flashcards" },
     title: {
-      ar: "حدّد أي جزء، وإيميث بتعمله فلاش كاردز وتمارين.",
-      en: "Select any part, and Emith turns it into flashcards and practice.",
+      ar: "حدّد أي جزء، وإيميث بتعمله فلاش كاردز.",
+      en: "Select any part, and Emith turns it into flashcards.",
     },
     text: {
-      ar: "من نفس المحادثة الحرة: حدّد الكلمات اللي على اللوح، اضغط على إيميث، واختار فلاش كاردز بتقلبها على المعنى، أو تمارين اختيار من متعدد.",
-      en: "Right inside free talk: select the words on the board, tap Emith, and pick flashcards that flip to their meaning, or multiple-choice practice.",
+      ar: "من نفس المحادثة الحرة: حدّد الكلمات اللي على اللوح، اضغط على إيميث، واختار فلاش كاردز. كل كرت بتقلبه بتشوف معناه.",
+      en: "Right inside free talk: select the words on the board, tap Emith, and pick flashcards. Flip each card to see what it means.",
     },
     steps: [
       { ar: "حدّد كلمات أو جمل من اللوح", en: "Select words or sentences on the board" },
+      { ar: "اضغط على إيميث واختار فلاش كاردز", en: "Tap Emith and pick flashcards" },
       {
-        ar: "اضغط على إيميث واختار فلاش كاردز أو تمارين",
-        en: "Tap Emith and pick flashcards or practice",
-      },
-      {
-        ar: "اقلب الكروت وحلّ التمارين بدون ما تطلع من المحادثة",
-        en: "Flip the cards and answer the questions without leaving the conversation",
+        ar: "اقلب الكروت بدون ما تطلع من المحادثة",
+        en: "Flip the cards without leaving the conversation",
       },
     ],
     cta: { ar: "جرّبها بالمحادثة الحرة", en: "Try it in free talk" },
@@ -93,6 +90,40 @@ const CLIPS: Clip[] = [
     label: {
       ar: "تسجيل شاشة: المتعلم بيحدد كلمات من اللوح، وإيميث بتعمل منها فلاش كاردز وتمارين",
       en: "Screen recording: the learner selects words on the board, and Emith makes flashcards and practice from them",
+    },
+  },
+  {
+    id: "questions",
+    Icon: ListChecks,
+    kicker: { ar: "الأسئلة", en: "Questions" },
+    title: {
+      ar: "امتحن حالك باللي على اللوح.",
+      en: "Quiz yourself on what’s on the board.",
+    },
+    text: {
+      ar: "حدّد الكلمات، اضغط على إيميث، واختار تمارين. بتعملك أسئلة اختيار من متعدد، وبعد كل جواب بتشرحلك ليش هو صح أو غلط.",
+      en: "Select the words, tap Emith and pick Practice. She makes multiple-choice questions, and after each answer she explains why it’s right or wrong.",
+    },
+    steps: [
+      { ar: "حدّد كلمات أو جمل من اللوح", en: "Select words or sentences on the board" },
+      { ar: "اضغط على إيميث واختار تمارين", en: "Tap Emith and pick Practice" },
+      {
+        ar: "جاوب، وشوف الشرح، واحفظ الأسئلة في مختبر المحاضرات",
+        en: "Answer, read why, and save the questions to Lecture Lab",
+      },
+    ],
+    cta: { ar: "جرّب الأسئلة بالمحادثة الحرة", en: "Try it in free talk" },
+    to: "/rita-conversations",
+    video: {
+      small: "/home/videos/questions-960",
+      large: "/home/videos/questions-1600",
+      poster: "/home/videos/questions-poster.jpg",
+      width: 1600,
+      height: 1034,
+    },
+    label: {
+      ar: "تسجيل شاشة: المتعلم بيحدد كلمات من اللوح، وإيميث بتعمل منها أسئلة اختيار من متعدد وبتشرح الجواب",
+      en: "Screen recording: the learner selects words on the board, and Emith makes multiple-choice questions from them and explains the answer",
     },
   },
 ];
@@ -201,9 +232,9 @@ function ClipSection({ clip, flip, lang }: { clip: Clip; flip: boolean; lang: La
 }
 
 /**
- * Two sections after the feature rows, one per screen recording that the owner made of the real
- * app (Dec 2026): free talk with the board, then flashcards and practice made from it. Each has its
- * own heading, short explanation and steps beside the recording, the second one mirrored.
+ * Three sections after the hero, one per screen recording that the owner made of the real app
+ * (Dec 2026): free talk with the board, flashcards made from it, then questions made from it. Each
+ * has its own heading, short explanation and steps beside the recording, the second one mirrored.
  */
 export function FeatureVideos() {
   const lang = useUiLanguage();

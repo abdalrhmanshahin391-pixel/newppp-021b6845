@@ -24,7 +24,7 @@ jobs:
       - run: bun install --frozen-lockfile
       - name: Types
         run: bunx tsc --noEmit
-      - name: The two recordings, phone / iPad / laptop, Arabic and English
+      - name: The three recordings, phone / iPad / laptop, Arabic and English
         run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
