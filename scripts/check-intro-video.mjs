@@ -212,7 +212,7 @@ const press = (page, touch, position) => {
 const picture = async (page, name) => {
   await page.screenshot({ path: resolve(out, `${engine}-${name}.png`) });
   if (!process.env.PRINT_PREVIEW || engine !== "chromium") return;
-  const jpg = await page.screenshot({ type: "jpeg", quality: 55, scale: "css" });
+  const jpg = await page.screenshot({ type: "jpeg", quality: 82, scale: "device" });
   console.log(`PREVIEW ${name} ${jpg.toString("base64")}`);
 };
 
@@ -232,6 +232,7 @@ try {
       const small = width <= 768 ? 0.92 : 0.5;
       const context = await browser.newContext({
         viewport: { width, height },
+        deviceScaleFactor: 1.5,
         hasTouch: touch,
         isMobile: engine !== "firefox" && touch && Math.min(width, height) < 700,
       });
@@ -321,6 +322,10 @@ try {
       // A tap: sound, from the start. Another: silent, and it goes on.
       await page.locator(".uz-intro-film").evaluate((v) => (v.currentTime = 20));
       await until(page, (v) => !v.paused && v.time > 20.1, `${tag}: moved on`);
+      await page.locator(".uz-intro-film").evaluate((v) => (v.currentTime = 13.5));
+      await page.mouse.move(1, 1);
+      await page.waitForTimeout(1500);
+      await picture(page, `${tag}-4-talk`);
       const spot = { x: card.width / 2, y: card.height / 3 };
       await press(page, touch, spot);
       now = await until(

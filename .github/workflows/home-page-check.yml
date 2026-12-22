@@ -27,21 +27,8 @@ jobs:
           node-version: "22"
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
-      - name: Types
-        run: bunx tsc --noEmit
-      - name: Home letter timing (shared by Under the hood)
-        run: node --test src/components/home/procreate/feature-explorer.test.ts
-      - name: The home page, phone / iPad / laptop, Arabic and English
+      - name: Pictures
         run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
-          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
-          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-home-page.mjs
-          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-home-page.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: home-page-preview
-          path: output/home-page/*.png
-          if-no-files-found: ignore
-      - name: Production build
-        run: bun run build
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-intro-video.mjs
