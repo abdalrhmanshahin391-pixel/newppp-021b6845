@@ -29,8 +29,8 @@ export const LEVELS = {
   a1: { units: [1, 18], migration: "20261223100000_french_a1", drizzle: "0057_french_a1" },
   a2: { units: [19, 32], migration: "20261223110000_french_a2", drizzle: "0058_french_a2" },
   b1: { units: [33, 48], migration: "20261223120000_french_b1", drizzle: "0060_french_b1" },
-  b2: { units: [49, 64], migration: "20261223130000_french_b2", drizzle: "0061_french_b2" },
-  c1: { units: [65, 80], migration: "20261223140000_french_c1", drizzle: "0062_french_c1" },
+  b2: { units: [49, 64], migration: "20261223130000_french_b2", drizzle: "0062_french_b2" },
+  c1: { units: [65, 80], migration: "20261223140000_french_c1", drizzle: "0063_french_c1" },
 };
 
 const NBSP = "\u00a0";
@@ -548,9 +548,9 @@ function buildWords(unit, block, level) {
   };
 }
 
-/** A question's reason, Arabic then English; one line when it is only French. */
+/** A question's reason, Arabic then English; one line, read left to right, when it is only French. */
 function reasonLines(ar, en) {
-  if (!ARABIC_LETTER.test(ar)) return en;
+  if (!ARABIC_LETTER.test(ar)) return `\u2066${en}\u2069`;
   // A line that opens with a French word still reads right to left.
   const opens = ar.match(ANY_LETTER)?.[0];
   return `${opens && !ARABIC_LETTER.test(opens) ? "\u200f" : ""}${plainArabic(ar)}\n${en}`;

@@ -428,6 +428,13 @@
       "when": 1798020003000,
       "tag": "0060_french_b1",
       "breakpoints": true
+    },
+    {
+      "idx": 61,
+      "version": "7",
+      "when": 1798020004000,
+      "tag": "0061_french_reason_direction",
+      "breakpoints": true
     }
   ]
 }
