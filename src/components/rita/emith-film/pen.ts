@@ -2,7 +2,8 @@
 // worked out for a moment t; no library and no pictures. Our own drawing.
 
 export type Pt = [number, number];
-export type Fill = "ink" | "bg" | "blue" | "white";
+/** "bg" is her own white, which hides what is behind it; "sky" and "mist" are the light blues of the dark page. */
+export type Fill = "ink" | "bg" | "blue" | "white" | "sky" | "mist";
 export type Layer = { d: string; fill: Fill; o: number; alone: boolean };
 /** One short film: its loop's length in seconds, its frame, the moment that stands for it when still. */
 export type Film = {

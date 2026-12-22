@@ -786,6 +786,20 @@ day (`free_talk_seconds`, `free_talk_period = 'daily'`) and Groq AI requests a m
   Books Reader keeps its ink card with an edge; the Emith top-up is dark with the white pill. The
   white header pill is unchanged. Words and plans are unchanged. Cards lift 3px on hover (none with
   reduced motion). Checked by `scripts/check-pricing-look.mjs` (sample plans, screenshots).
+- **Emith beside the title (owner's request, Dec 2026; `EmithPricingFilm`, two films in
+  `src/components/rita/emith-film/pricing-films.ts`):** in the empty place at the end side of the
+  title she plays two films in turn, always facing the reader. With a hot mug (a white «Ü» on it, which
+  is also a smile): she sips, the steam covers her glasses, she waits blind until they clear, laughs
+  and lifts the mug to you. With four letter balloons: she waves, they pull her off her feet, she
+  laughs and comes down with a wink. She stands behind the «Emith requests» card, whose upper edge is
+  the picture's lower edge: she pops up from behind it (0.85s, a small bounce), plays once (about
+  11s), ducks (0.45s) and comes back with the other. Same pen as the board's films: ink #121212, white
+  and #2b6df0, here with a 5px white edge like a sticker so she reads on the dark page; what floats
+  round her is #8fb2ff. Up to 530px wide on a laptop and a lying iPad; about 320px on an upright iPad
+  (the words keep to 440px beside her); on a phone 290px, between the words and the card. Mirrored
+  place in Arabic. Decorative (hidden from screen readers), fetched after the page, its place kept
+  from the start, stopped while off the screen; each visit starts with the other film. Reduced motion:
+  one still picture. The billing switch, when there is a choice, sits under the lead.
 - A one-line lead under «Plans and pricing»; the billing switch only when there is a choice.
 - Five cards, one row on wide screens (2 or 3 columns below that, one on phones). Each card: name,
   price, tagline, then two figure tiles (white 6% fill, 16px corners, 22px figure and a 13px
