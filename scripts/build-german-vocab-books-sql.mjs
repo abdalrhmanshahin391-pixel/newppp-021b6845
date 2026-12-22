@@ -1,9 +1,9 @@
 // Builds the vocabulary shelf's migration («كتب للمعاني») from supabase/german-vocab-books/books.json
 // (the one place these books are written: title, Arabic title, level, description). A test fails
 // when the migration file drifts from this output: run `node scripts/build-german-vocab-books-sql.mjs`
-// after editing the data. Each book's PDF is public/starter-books/<slug>.pdf (written for Uzywa,
+// after editing the data. Each book's PDF is src/server-files/own-books/<slug>.pdf (written for Uzywa,
 // built by scripts/german-vocab-books/build_pdfs.py from supabase/german-vocab-books/texts) and its
-// cover public/book-covers/<slug>.webp (scripts/german-vocab-books/build_covers.py); both are files
+// cover public/book-covers/<slug>.webp (scripts/german-vocab-books/build_covers.mjs); both are files
 // of the site, so the books open with no upload.
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";

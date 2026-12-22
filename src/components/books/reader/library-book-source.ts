@@ -9,6 +9,7 @@
 import { openPdfBookSource, type MyBookSource } from "@/components/books/mine/my-book-source";
 import type { OpenStage, OpenedBook } from "@/components/books/mine/my-book-pdf";
 import { bookFileLink } from "@/lib/books-data";
+import { ownBookSlug } from "@/lib/book-store";
 
 const CACHE = "uzyra-library-books";
 const KEEP_BOOKS = 3;
@@ -78,6 +79,15 @@ async function openLibraryFile(
   onStage?: (stage: OpenStage) => void,
 ): Promise<OpenedBook> {
   const { openPdfInParts } = await import("@/lib/pdf-page-render");
+  // One of Uzywa's own books: asked from the server every time, which checks who may open it. It is
+  // small, comes whole, and no copy is kept (a copy would open without the check).
+  if (ownBookSlug(book.filePath)) {
+    onStage?.({ step: "file", share: null });
+    const { ownBookBlob } = await import("@/lib/own-book-client");
+    const file = await ownBookBlob(book.id);
+    onStage?.({ step: "page" });
+    return { doc: await openPdfInParts(file), from: "network", link: null };
+  }
   const kept = await keptFile(book);
   if (kept) {
     try {

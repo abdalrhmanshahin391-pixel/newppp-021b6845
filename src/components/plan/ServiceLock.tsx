@@ -1,12 +1,14 @@
 // The subscribers-only rule in the browser (see src/lib/service-access.ts). A learner without a
 // subscription sees every service and lesson; opening one shows a warm note from Emith that points
 // to the plans instead. The server refuses the same requests on its own, so this is the polite half.
-import { useEffect, useSyncExternalStore, type ReactNode } from "react";
+import { useEffect, useRef, useSyncExternalStore, type ReactNode } from "react";
 import { Link, useRouter, useRouterState } from "@tanstack/react-router";
 import { ArrowRight, BookOpen, GraduationCap, Layers, Mic, Sparkles, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { useServiceAccess } from "@/hooks/useServiceAccess";
+import { useBoughtBooks } from "@/hooks/useBookStore";
+import { readingBookId } from "@/lib/book-store";
 import { isServicePath } from "@/lib/service-access";
 import "./service-lock.css";
 
@@ -248,12 +250,16 @@ function Waiting() {
 
 /**
  * Wraps the page area. On a service page, an account without a subscription gets the note
- * instead of the page; every other page is left as it is.
+ * instead of the page; every other page is left as it is. A book the learner bought is theirs: it
+ * opens without a subscription.
  */
 export function ServiceGate({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (state) => state.location.pathname });
   const access = useServiceAccess();
   const service = isServicePath(pathname);
+  const bought = useBoughtBooks(access.locked);
+  const boughtNow = useRef(bought);
+  boughtNow.current = bought;
 
   // A tap on any link to a service, anywhere on the site, opens the note and stays on the page.
   useEffect(() => {
@@ -271,6 +277,8 @@ export function ServiceGate({ children }: { children: ReactNode }) {
         return;
       }
       if (url.origin !== window.location.origin || !isServicePath(url.pathname)) return;
+      const book = readingBookId(url.pathname);
+      if (book && boughtNow.current.has(book)) return;
       event.preventDefault();
       event.stopPropagation();
       openServiceUpgrade();
@@ -281,7 +289,11 @@ export function ServiceGate({ children }: { children: ReactNode }) {
 
   if (!service) return <>{children}</>;
   if (access.loading) return <Waiting />;
-  if (access.locked) return <LockedServicePage />;
+  if (access.locked) {
+    const book = readingBookId(pathname);
+    if (book && bought.loading) return <Waiting />;
+    if (!book || !bought.has(book)) return <LockedServicePage />;
+  }
   return <>{children}</>;
 }
 

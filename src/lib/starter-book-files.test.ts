@@ -22,14 +22,11 @@ const germanMedical = JSON.parse(
   readFileSync(new URL("supabase/german-medical-books/books.json", root), "utf8"),
 ) as { books: { slug: string }[] };
 
-const germanVocab = JSON.parse(
-  readFileSync(new URL("supabase/german-vocab-books/books.json", root), "utf8"),
-) as { books: { slug: string }[] };
-
 test("every free starter book has its whole PDF in the site, and nothing else is there", () => {
   const dir = new URL("public/starter-books/", root);
-  // The German shelves' PDFs live here too (src/lib/books-german.test.ts,
-  // src/lib/books-german-medical.test.ts and src/lib/books-german-vocab.test.ts check them).
+  // The German shelves' PDFs live here too (src/lib/books-german.test.ts and
+  // src/lib/books-german-medical.test.ts check them). Uzywa's own books, which can be sold, do not:
+  // they are inside the server (src/lib/book-store.test.ts).
   const files = readdirSync(dir).sort();
   assert.deepEqual(
     files,
@@ -37,7 +34,6 @@ test("every free starter book has its whole PDF in the site, and nothing else is
       ...STARTER_FILES.map((f) => f.slug),
       ...german.books.map((b) => b.slug),
       ...germanMedical.books.map((b) => b.slug),
-      ...germanVocab.books.map((b) => b.slug),
     ]
       .map((slug) => `${slug}.pdf`)
       .sort(),

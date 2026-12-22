@@ -30,6 +30,8 @@ export const useRouter=()=>({history:{back(){window.__went=(window.__went||[]).c
 if(a==='loading')return {loading:true,locked:false,data:null};
 if(a==='open')return {loading:false,locked:false,data:{access:true,admin:false,paid:true}};
 return {loading:false,locked:true,data:{access:false,admin:false,paid:false}};}`,
+  // One book is bought: "b0000000-…-1" opens without a subscription, every other book does not.
+  "@/hooks/useBookStore": `export function useBoughtBooks(on){return {loading:false,has:(id)=>on&&id==='b0000000-0000-4000-8000-000000000001'};}`,
   "@/components/SiteHeader": `export function SiteHeader(){return <header style={{height:56,borderBottom:'1px solid #e6e5ee',display:'flex',alignItems:'center',padding:'0 20px',fontWeight:800}}>Uzywa</header>;}`,
   "@/components/language/useUiLanguage": `export const useUiLanguage=()=>window.__lang==='ar'?'ar':'en';`,
 };
@@ -246,6 +248,12 @@ try {
       await shot(learn, `${tag}-learn`);
       await learn.close();
       checks += 5;
+
+      // A book the learner bought opens without a subscription.
+      const own = await open("path=/books/b0000000-0000-4000-8000-000000000001/read&access=locked");
+      await own.locator(SERVICE).waitFor({ state: "visible", timeout: 3000 });
+      await own.close();
+      checks += 1;
 
       // A service page opened by its address: the locked page, never the service.
       for (const path of ["/rita-live", "/study/pairs", "/books/b1/read", "/path-words/7"]) {

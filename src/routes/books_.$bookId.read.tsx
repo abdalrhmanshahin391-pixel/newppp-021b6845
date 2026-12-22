@@ -8,6 +8,8 @@ import { BookOpening } from "@/components/books/reader/BookOpening";
 import { BookReader } from "@/components/books/reader/BookReader";
 import { openLibraryBookSource } from "@/components/books/reader/library-book-source";
 import { useAuth } from "@/hooks/useAuth";
+import { useBookStore } from "@/hooks/useBookStore";
+import { BookRefusedError, offerPrice, offerState } from "@/lib/book-store";
 import { loadReaderBook, loadReadingPlace, type ReaderBook } from "@/lib/book-reader-data";
 import { clampPage } from "@/lib/user-books";
 import { learnerText as lt } from "@/lib/learner-language";
@@ -29,7 +31,7 @@ function ReaderRoute() {
   const { bookId } = Route.useParams();
   const { page } = Route.useSearch();
   const navigate = useNavigate();
-  const { user, loading } = useAuth();
+  const { user, loading, isAdmin } = useAuth();
 
   useEffect(() => {
     if (!loading && !user) void navigate({ to: "/login" });
@@ -46,6 +48,13 @@ function ReaderRoute() {
   const filePath = book.data?.filePath ?? null;
   const fromPdf = Boolean(filePath);
   const canRead = Boolean(book.data && (filePath || book.data.prepared));
+  // One of Uzywa's own books that is sold and not bought by this reader: the way to buy it, in
+  // place of the book. (The server refuses its file too.)
+  const store = useBookStore(Boolean(user));
+  const offer = store.items.find((item) => item.offer.bookId === bookId)?.offer ?? null;
+  const [refused, setRefused] = useState(false);
+  const toBuy = Boolean(offer && offerState(offer, isAdmin) === "buy");
+  const mayRead = !store.loading && !toBuy;
 
   // Where this reader stopped, unless the address names a page (a refresh, a shared link).
   const [start, setStart] = useState<number | null>(page ?? null);
@@ -69,10 +78,11 @@ function ReaderRoute() {
   const [openFailed, setOpenFailed] = useState(false);
   const [stage, setStage] = useState<OpenStage | null>(null);
   useEffect(() => {
-    if (!filePath || !user) return;
+    if (!filePath || !user || !mayRead) return;
     let live = true;
     let opened: MyBookSource | null = null;
     setOpenFailed(false);
+    setRefused(false);
     openLibraryBookSource(
       { id: bookId, filePath },
       { onStage: (next) => live && setStage(next) },
@@ -82,14 +92,18 @@ function ReaderRoute() {
         opened = s;
         setSource(s);
       },
-      () => live && setOpenFailed(true),
+      (cause) => {
+        if (!live) return;
+        setRefused(cause instanceof BookRefusedError && cause.reason === "book_not_bought");
+        setOpenFailed(true);
+      },
     );
     return () => {
       live = false;
       opened?.close();
       setSource(null);
     };
-  }, [bookId, filePath, user]);
+  }, [bookId, filePath, user, mayRead]);
 
   const reader: ReaderBook | null = useMemo(
     () =>
@@ -118,7 +132,7 @@ function ReaderRoute() {
         resumed={resumed}
         source={source}
       />
-    ) : !fromPdf && book.data && book.data.prepared && start !== null && user ? (
+    ) : !fromPdf && mayRead && book.data && book.data.prepared && start !== null && user ? (
       <BookReader
         key={bookId}
         book={book.data}
@@ -135,12 +149,17 @@ function ReaderRoute() {
       )
     : book.data === null || (book.data && !canRead)
       ? lt("هاد الكتاب مش متاح.", "This book isn't available.")
-      : openFailed
+      : toBuy || refused
         ? lt(
-            "ما قدرت أفتح ملف الكتاب. تأكد من النت وجرّب كمان مرة.",
-            "I couldn't open the book's file. Check your connection and try again.",
+            "هاد الكتاب من كتب يوزيوا اللي بتنباع لحالها. اشتريه مرة وحدة وبيضل إلك.",
+            "This is one of Uzywa's own books, sold on its own. Buy it once and it stays yours.",
           )
-        : "";
+        : openFailed
+          ? lt(
+              "ما قدرت أفتح ملف الكتاب. تأكد من النت وجرّب كمان مرة.",
+              "I couldn't open the book's file. Check your connection and try again.",
+            )
+          : "";
 
   // One shape throughout (the reader first), so the reader is never mounted twice.
   if (!message)
@@ -171,6 +190,15 @@ function ReaderRoute() {
       <div className="grid max-w-sm justify-items-center gap-4 text-center">
         <p className="text-[16px]">{message}</p>
         <div className="flex flex-wrap justify-center gap-2">
+          {toBuy && offer && (
+            <Link
+              to="/checkout"
+              search={{ book: offer.slug } as never}
+              className="rita-btn rita-btn-primary"
+            >
+              {lt("اشتري الكتاب", "Buy the book")} · {offerPrice(offer)}
+            </Link>
+          )}
           <Link to="/books" className="rita-btn rita-btn-soft gap-2">
             <ArrowRight size={15} aria-hidden="true" /> {lt("المكتبة", "Library")}
           </Link>

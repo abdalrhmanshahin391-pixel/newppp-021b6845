@@ -28,6 +28,7 @@ import {
 import { SiteHeader } from "@/components/SiteHeader";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { useAuth } from "@/hooks/useAuth";
+import { useBookStore } from "@/hooks/useBookStore";
 import { useLanguageRegistry } from "@/hooks/useLearningLanguage";
 import { useActiveLanguage } from "@/lib/language-scope";
 import { booksIn, discoverIn } from "@/lib/library-language";
@@ -53,6 +54,7 @@ import {
 } from "@/lib/books";
 import {
   browseBooks,
+  fromCard,
   LIBRARY_QUERY_KEY,
   loadCatalog,
   loadDiscover,
@@ -62,6 +64,7 @@ import {
 } from "@/lib/books-data";
 import { BookObject, CATEGORY_ICON, UzyraIcon } from "./BookObject";
 import { BookSheet } from "./BookSheet";
+import { BookStore, BOOK_STORE_ID } from "./BookStore";
 import { MyBooksShelf } from "./mine/MyBooksShelf";
 import { PageHero } from "@/components/page-hero/PageHero";
 import { useShown } from "@/components/home/procreate/ag-hooks";
@@ -156,6 +159,19 @@ export function LibraryPage({
     placeholderData: keepPreviousData,
   });
 
+  // Uzywa's own books, sold one by one: their section on the discover page, and their price and
+  // lock wherever else they show.
+  const store = useBookStore();
+  const ownBooks = useMemo(
+    () =>
+      store.items
+        .map(({ offer, row }) => ({ offer, book: fromCard(row) }))
+        .filter(({ book }) => book.published),
+    [store.items],
+  );
+  const offerOf = (book: Book) =>
+    ownBooks.find(({ offer }) => offer.bookId === book.id)?.offer ?? null;
+
   // One browse (the same search, filters and order) keeps one snapshot time for all its pages.
   const browseKey = JSON.stringify({ ...state, page: 0 });
   const snapshot = useRef<{ key: string; asOf: string | null }>({ key: "", asOf: null });
@@ -241,6 +257,21 @@ export function LibraryPage({
     }
     go({ q, sort: null });
   }
+
+  // The section lives on the discover page: its chip goes there first when another list is open.
+  const [wantStore, setWantStore] = useState(false);
+  function toStore() {
+    if (mode !== "discover") fresh();
+    setWantStore(true);
+  }
+  useEffect(() => {
+    if (!wantStore || mode !== "discover") return;
+    const section = document.getElementById(BOOK_STORE_ID);
+    if (!section) return;
+    setWantStore(false);
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    section.scrollIntoView({ block: "start", behavior: still ? "auto" : "smooth" });
+  }, [wantStore, mode, ownBooks.length]);
 
   const discoverTotal = discover.data?.total;
   const categoryTotals = new Map((discover.data?.categories ?? []).map((c) => [c.id, c.total]));
@@ -638,6 +669,12 @@ export function LibraryPage({
             {t("All books", "كل الكتب")}
             {discoverTotal !== undefined && <span className="bk-cat-n">{discoverTotal}</span>}
           </button>
+          {ownBooks.length > 0 && (
+            <button type="button" className="bk-cat" onClick={toStore}>
+              <UzyraIcon size={15} /> {t("Uzywa books", "كتب يوزيوا")}
+              <span className="bk-cat-n">{ownBooks.length}</span>
+            </button>
+          )}
           {user && phase3 && (
             <button
               type="button"
@@ -727,6 +764,10 @@ export function LibraryPage({
               {t("Clear all", "امسح الكل")}
             </button>
           </div>
+        )}
+
+        {mode === "discover" && ownBooks.length > 0 && (
+          <BookStore ui={ui} items={ownBooks} isAdmin={isAdmin} onOpen={setOpen} />
         )}
 
         {/* «آخر كتب قرأتها» first (signed in only: own books and recent reads); the shelves follow. */}
@@ -963,6 +1004,7 @@ export function LibraryPage({
           mine={myState(open)}
           onChanged={changed}
           isAdmin={isAdmin}
+          offer={offerOf(open)}
         />
       )}
     </div>

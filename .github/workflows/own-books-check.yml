@@ -1,0 +1,105 @@
+name: Uzywa's own books (section, lock, opening)
+on:
+  push:
+    branches: ["claude/uzywa-paid-books-yoobdj"]
+  pull_request:
+    paths:
+      - "src/lib/book-store*"
+      - "src/lib/own-book-*"
+      - "src/server-files/**"
+      - "src/hooks/useBookStore.ts"
+      - "src/routes/api/books/**"
+      - "src/routes/books_.$bookId.read.tsx"
+      - "src/components/books/BookStore.tsx"
+      - "src/components/books/reader/library-book-source.ts"
+      - "src/components/plan/**"
+      - "scripts/check-own-books.mjs"
+      - "scripts/own-books-stand-in.mjs"
+      - ".github/workflows/own-books-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  types:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Types
+        run: bunx tsc --noEmit
+      - name: Lint and tests
+        if: always()
+        run: |
+          bunx eslint src/lib/book-store.ts src/lib/book-store.test.ts src/lib/own-book-files.server.ts src/lib/own-book-client.ts src/hooks/useBookStore.ts src/routes/api/books src/components/books src/components/plan src/routes/checkout.index.tsx src/routes/checkout.success.tsx src/routes/admin.books.tsx "src/routes/books_.\$bookId.read.tsx" scripts/check-own-books.mjs scripts/own-books-stand-in.mjs scripts/german-vocab-books
+          node --test src/lib/book-store.test.ts src/lib/books-german-vocab.test.ts src/lib/starter-book-files.test.ts src/lib/service-access.test.ts
+      - name: Production build, with the books in the server only
+        if: always()
+        run: |
+          bun run build
+          grep -rlq "JVBERi0" .output/server || { echo "The books are not in the server"; exit 1; }
+          if grep -rl "JVBERi0" .output/public; then echo "A book reached the public files"; exit 1; fi
+          ls .output/public/starter-books | grep de-woerter && exit 1 || true
+          du -sh .output/server
+  opening:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Browsers
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+      - name: Open the books, iPad / phone / laptop
+        run: |
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs"
+          BROWSER=webkit PRINT_PREVIEW=1 node scripts/check-own-books.mjs
+          node scripts/check-own-books.mjs
+      - name: The section in the library
+        if: always()
+        run: |
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs"
+          PRINT_PREVIEW=1 node scripts/check-library-look.mjs
+      - name: Buying a book
+        if: always()
+        run: |
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs"
+          PRINT_PREVIEW=1 node scripts/check-checkout-look.mjs
+          node scripts/check-service-lock.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: own-books-preview
+          path: |
+            output/own-books/*.png
+            output/library-preview/*.png
+            output/checkout-preview/*.png
+          if-no-files-found: ignore
+  database:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker exec ${{ job.services.postgres.id }} bash -c "apt-get update -qq && apt-get install -y -qq postgresql-16-pgtap > /dev/null"
+      - run: bash scripts/test-books-db.sh
+        env:
+          PGHOST: localhost
+          PGPORT: "5432"
+          PGUSER: postgres
+          PGPASSWORD: postgres

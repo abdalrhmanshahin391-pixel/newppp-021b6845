@@ -54,6 +54,18 @@ async function timeForProduct(productId: string | null | undefined, env: PayEnv)
   return (data ?? null) as { slug: string } | null;
 }
 
+/** One of Uzywa's own books bought with this product (book_products), or null. */
+async function bookForProduct(productId: string | null | undefined, env: PayEnv) {
+  if (!productId) return null;
+  const { data } = await db()
+    .from("book_products")
+    .select("slug")
+    .eq(productColumn(env), productId)
+    .limit(1)
+    .maybeSingle();
+  return (data ?? null) as { slug: string } | null;
+}
+
 async function putOnPlan(userId: string, slug: string) {
   const { error } = await db().rpc("activate_user_plan", { _user_id: userId, _plan_slug: slug });
   if (error) {
@@ -110,6 +122,17 @@ async function grantCallTime(
     p_quantity: steps,
   });
   if (error) throw new Error(`Call time not recorded: ${error.message}`);
+}
+
+/** A book paid for: it opens for this learner from now on, once per payment (book_purchase_grant). */
+async function grantBook(userId: string, slug: string, paymentId: string, env: PayEnv) {
+  const { error } = await db().rpc("book_purchase_grant", {
+    p_user: userId,
+    p_slug: slug,
+    p_transaction: paymentId,
+    p_environment: env,
+  });
+  if (error) throw new Error(`Book purchase not recorded: ${error.message}`);
 }
 
 /** The row we stored for a Dodo subscription (its learner and plan). */
@@ -230,8 +253,8 @@ async function upsertSubscription(sub: any, env: PayEnv, userIdHint?: string | n
 }
 
 /**
- * A payment went through: an Emith top-up or extra call time is granted; a subscription payment
- * confirms its plan.
+ * A payment went through: an Emith top-up, extra call time or a book is granted; a subscription
+ * payment confirms its plan.
  */
 async function handlePaymentSucceeded(payment: any, env: PayEnv) {
   const paymentId = metaString(payment?.payment_id);
@@ -251,7 +274,12 @@ async function handlePaymentSucceeded(payment: any, env: PayEnv) {
         continue;
       }
       const time = await timeForProduct(productId, env);
-      if (time) await grantCallTime(userId, time.slug, paymentId, env, Number(line?.quantity ?? 1));
+      if (time) {
+        await grantCallTime(userId, time.slug, paymentId, env, Number(line?.quantity ?? 1));
+        continue;
+      }
+      const book = await bookForProduct(productId, env);
+      if (book) await grantBook(userId, book.slug, paymentId, env);
     }
   } else if (!(await storedSubscription(subscriptionId, env))) {
     // The first payment of a subscription can arrive before subscription.active: link the

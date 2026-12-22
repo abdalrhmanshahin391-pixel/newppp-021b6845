@@ -54,8 +54,38 @@ for (const [i, b] of starter.books.entries())
     sort: i,
     created_at: new Date(Date.UTC(2026, 10, 1 + i)).toISOString(),
   });
+// The vocabulary shelf (three books written by Uzywa), two of them in the section of books for sale.
+const vocab = JSON.parse(
+  await readFile(resolve(root, "supabase/german-vocab-books/books.json"), "utf8"),
+);
+for (const [i, b] of vocab.books.entries())
+  books.push({
+    ...books[0],
+    id: b.slug,
+    title: b.title,
+    alt_title: b.alt_title,
+    author: b.author,
+    description: b.description,
+    category_id: b.category,
+    level: b.level,
+    language: "de",
+    pages: b.pages,
+    year: b.year,
+    cover_path: `/book-covers/${b.slug}.webp`,
+    file_path: `/starter-books/${b.slug}.pdf`,
+    sort: i,
+    created_at: new Date(Date.UTC(2026, 11, 21 + i)).toISOString(),
+  });
+const store = ["de-woerter-alltag", "de-woerter-arbeit"].map((slug) => ({
+  slug: slug.slice(3).replaceAll("-", "_"),
+  price_cents: null,
+  currency: "USD",
+  locked: false,
+  owned: false,
+  book: books.find((b) => b.id === slug),
+}));
 const DB = {
-  book_categories: starter.categories.map((c, i) => ({
+  book_categories: [...starter.categories, ...vocab.categories].map((c, i) => ({
     id: c.key,
     name_ar: c.name_ar,
     name_en: c.name_en,
@@ -96,11 +126,13 @@ import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@t
 import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {Route as Books} from './src/routes/books';
 window.qaDb=${JSON.stringify(DB)};
+// The section as it starts (open, no price), or with a sample price and the lock on (?store=buy).
+window.qaStore=${JSON.stringify(store)}.map((o,i)=>new URLSearchParams(location.search).get('store')==='buy'?{...o,price_cents:900,locked:true,owned:i===1}:o);
 const client=new QueryClient({defaultOptions:{queries:{retry:false,refetchOnWindowFocus:false}}});
 const rootRoute=createRootRoute({component:()=> <QueryClientProvider client={client}><Outlet/></QueryClientProvider>});
 const books=Books.update({id:'/books',path:'/books',getParentRoute:()=>rootRoute});
 const stub=(path)=>createRoute({getParentRoute:()=>rootRoute,path,component:()=> <h1>Preview {path}</h1>});
-const router=createRouter({routeTree:rootRoute.addChildren([books,stub('/'),stub('/books/$slug'),stub('/books/read/$id'),stub('/notebook'),stub('/pricing')])});
+const router=createRouter({routeTree:rootRoute.addChildren([books,stub('/'),stub('/books/$slug'),stub('/books/read/$id'),stub('/notebook'),stub('/pricing'),stub('/checkout')])});
 createRoot(document.getElementById('app')).render(<RouterProvider router={router}/>);
 `;
 
@@ -121,7 +153,8 @@ function query(table){
   }});
   return b;
 }
-function rpc(){
+function rpc(name){
+  if(name==='book_store') return Promise.resolve({data:structuredClone(window.qaStore),error:null});
   const answer=async()=>{await wait();return {data:null,error:{code:'PGRST202',message:'Could not find the function'}}};
   const b=new Proxy({},{get(_,key){if(key==='then') return (ok,no)=>answer().then(ok,no);return ()=>b}});
   return b;
@@ -338,6 +371,9 @@ try {
           `${name}: black page`,
         );
       }
+      // Uzywa's own books: both in their section, the whole of each card on the page.
+      assert.equal(await page.locator(".bs-card").count(), 2, `${name}: the books for sale`);
+      assert.equal(await page.locator(".bs-price").count(), 0, `${name}: no price yet`);
       await page.screenshot({ path: resolve(out, `${name}-top.png`) });
       await page.screenshot({ path: resolve(out, `${name}-full.png`), fullPage: true });
       // Small copies that can be printed into the job log (PRINT_PREVIEW=1), for readers who
@@ -347,6 +383,39 @@ try {
           const jpg = await page.screenshot({ type: "jpeg", quality: 60, fullPage: full });
           console.log(`PREVIEW ${name}-${full ? "full" : "top"} ${jpg.toString("base64")}`);
         }
+      // The section on its own, then with a sample price and the lock on: buy one, open the other.
+      const look = async (what) => {
+        await page.locator(".bs").scrollIntoViewIfNeeded();
+        await page.waitForTimeout(500);
+        await page.locator(".bs").screenshot({ path: resolve(out, `${name}-${what}.png`) });
+        if (process.env.PRINT_PREVIEW && engine === "chromium") {
+          const jpg = await page.locator(".bs").screenshot({ type: "jpeg", quality: 72 });
+          console.log(`PREVIEW ${name}-${what} ${jpg.toString("base64")}`);
+        }
+      };
+      await look("store-open");
+      await page.goto(`${origin}/books?ui=${lang}&store=buy`);
+      await page.locator(".bs-price").waitFor();
+      await page.evaluate(() => document.fonts.ready);
+      assert.match(await page.locator(".bs-price").innerText(), /\$9/, `${name}: the price`);
+      assert.equal(await page.locator(".bs-yours").count(), 1, `${name}: the bought one`);
+      assert.equal(
+        await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
+        false,
+        `${name}: sideways scroll with prices`,
+      );
+      await look("store-buy");
+      await page.locator(".bs-book").first().click();
+      await page.locator(".bk-sheet .bk-price").waitFor();
+      await page.waitForTimeout(400);
+      await page.screenshot({ path: resolve(out, `${name}-store-sheet.png`) });
+      if (process.env.PRINT_PREVIEW && engine === "chromium" && lang === "en") {
+        const jpg = await page.screenshot({ type: "jpeg", quality: 66 });
+        console.log(`PREVIEW ${name}-store-sheet ${jpg.toString("base64")}`);
+      }
+      await page.keyboard.press("Escape");
+      await page.locator(".bs-act .bk-btn").first().click();
+      await page.waitForURL(/\/checkout\?.*book=woerter_alltag/);
       assert.deepEqual(errors, [], `${name}: page errors`);
       assert.deepEqual(remote, [], `${name}: remote requests`);
       await page.close();

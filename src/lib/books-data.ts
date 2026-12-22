@@ -253,8 +253,8 @@ const MISSING_FUNCTION = /PGRST202|42883|could not find the function|function .*
 const missingFunction = (error: { code?: string; message?: string } | null) =>
   Boolean(error && MISSING_FUNCTION.test(`${error.code ?? ""} ${error.message ?? ""}`));
 
-/** A book as books_browse / books_discover send it. */
-function fromCard(row: Record<string, unknown>): Book {
+/** A book as books_browse / books_discover / book_store send it. */
+export function fromCard(row: Record<string, unknown>): Book {
   const ids = (value: unknown) => (Array.isArray(value) ? value.map(String) : []);
   return toBook(row, coverUrl((row.cover_path as string | null) ?? null), {
     tag_ids: ids(row.tag_ids),

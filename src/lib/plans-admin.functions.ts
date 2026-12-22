@@ -162,7 +162,7 @@ export type SyncResult = {
  */
 async function sendProductToDodo(args: {
   env: Env;
-  table: "plans" | "emith_packs" | "call_time_packs";
+  table: "plans" | "emith_packs" | "call_time_packs" | "book_products";
   slug: string;
   label: string;
   savedId: string | null;
@@ -171,8 +171,11 @@ async function sendProductToDodo(args: {
   price: WantedPrice;
   metadata: Record<string, string>;
   priceWords: string;
+  /** What Dodo taxes it as (a book is not a course). */
+  taxCategory?: "edtech" | "e_book";
 }): Promise<SyncResult> {
   const { env, table, slug, label, savedId, name, description, price, metadata, priceWords } = args;
+  const tax_category = args.taxCategory ?? "edtech";
   const done: string[] = [];
   const failed: { id: string; reason: string }[] = [];
   const updatedPriceIds: DodoProductIds = {};
@@ -191,7 +194,7 @@ async function sendProductToDodo(args: {
       }
       await dodoJson(env, `/products/${encodeURIComponent(existing.product_id)}`, {
         method: "PATCH",
-        body: JSON.stringify({ name, description, price, tax_category: "edtech" }),
+        body: JSON.stringify({ name, description, price, tax_category }),
       });
       done.push(`${label}: updated in Dodo (${mode}) to ${priceWords} (${existing.product_id})`);
       return { done, failed, env, updatedPriceIds };
@@ -202,7 +205,7 @@ async function sendProductToDodo(args: {
     // an older product that happens to share the name is not reused.
     const created = await dodoJson<DodoProduct>(env, "/products", {
       method: "POST",
-      body: JSON.stringify({ name, description, price, tax_category: "edtech", metadata }),
+      body: JSON.stringify({ name, description, price, tax_category, metadata }),
     });
     const productId = created?.product_id;
     if (!productId) throw new Error(`Dodo did not return a product for "${name}"`);
@@ -346,6 +349,66 @@ async function syncCallTimeToDodo(pack: Record<string, any>, env: Env): Promise<
     priceWords: `${amount(cents, String(pack.currency ?? "USD"))} a step`,
   });
 }
+
+/**
+ * One of Uzywa's own books (book_products) as a one-time Dodo product. Skipped while it has no
+ * price or is out of the section.
+ */
+async function syncBookToDodo(row: Record<string, any>, env: Env): Promise<SyncResult> {
+  const title = String(row.books?.title ?? row.slug);
+  const cents = Number(row.price_cents ?? 0);
+  if (row.active === false || cents <= 0) {
+    return {
+      done: [
+        `${title}: ${cents <= 0 ? "no price yet" : "not in the section"}, so not sent to Dodo`,
+      ],
+      failed: [],
+      env,
+      updatedPriceIds: {},
+    };
+  }
+  return await sendProductToDodo({
+    env,
+    table: "book_products",
+    slug: String(row.slug),
+    label: title,
+    savedId: productIdFor(row, env),
+    name: `${title} (Uzywa book)`,
+    description: "A book by Uzywa, bought once and read on the site",
+    price: oneTimePrice(row),
+    metadata: { bookSlug: String(row.slug) },
+    priceWords: `${amount(cents, String(row.currency ?? "USD"))} once`,
+    taxCategory: "e_book",
+  });
+}
+
+/** Every book of the section (none before 20261222130000_books_store.sql: nothing to send). */
+async function syncBooksToDodo(
+  env: Env,
+): Promise<{ slug: string; name: string; sync: SyncResult }[]> {
+  const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
+  const { data } = await (supabaseAdmin as any)
+    .from("book_products")
+    .select("*, books(title)")
+    .order("sort");
+  const results = [];
+  for (const row of data ?? [])
+    results.push({
+      slug: String(row.slug),
+      name: String(row.books?.title ?? row.slug),
+      sync: await syncBookToDodo(row, env),
+    });
+  return results;
+}
+
+/** Sends only the books for sale to Dodo (/admin/books, «كتب للبيع»). */
+export const adminSendBooksToDodo = createServerFn({ method: "POST" })
+  .middleware([requireSupabaseAuth])
+  .handler(async ({ context }) => {
+    await assertAdmin(context);
+    const env = await serverDodoEnv();
+    return { mode: modeName(env), results: await syncBooksToDodo(env) };
+  });
 
 export type DodoProductInspection = {
   key: "product";
@@ -623,6 +686,8 @@ export const adminSendAllToDodo = createServerFn({ method: "POST" })
         sync: await syncCallTimeToDodo(pack, env),
       });
     }
+    // And Uzywa's own books that have a price.
+    results.push(...(await syncBooksToDodo(env)));
     return { ok: true, env, mode: modeName(env), results };
   });
 

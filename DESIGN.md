@@ -1213,6 +1213,21 @@ pictures). Black, white and greys only, on top of the home page's look below:
   books and the loading boxes dark too. Ratings keep their amber stars.
 - The site's top bar stays the white pill.
 
+**Uzywa's own books (Dec 2026, the owner's request, `BookStore.tsx`, `book-store.css`, under `.bs`).**
+The first section of the discover page, for the books Uzywa wrote and sells one by one; «Uzywa books»
+in the category band goes to it. Dark cards (#131318, hairline, 28 to 32px corners), two in a row
+from 700px, each lit from behind its book in the colour of the book's cloth: the only colour on the
+page besides the covers. The book stands turned a little (11°) and straightens under the pointer.
+Beside it: the title, its Arabic name, level and pages, then one white pill. «Buy the book» with a
+large price when the book is locked, «Yours» with «Open the book» when it is bought, only «Open the
+book» while it is not locked. No price shows before the owner sets one, and none is ever made up. A
+sold book's window shows the price and «Buy the book» in place of the reading buttons.
+- **Covers without words** (`scripts/german-vocab-books/build_covers.mjs`): woven cloth (green, blue,
+  wine), gold foil lines and corner ornaments, and a paper-cut scene in an arched opening; Uzywa's mark
+  in a gold ring at the foot. The title is always text beside the cover, never on it.
+- **Checks:** `scripts/check-library-look.mjs` (the section, with and without a price) and
+  `scripts/check-own-books.mjs` (the books really open, for the right readers only).
+
 **The home page's look (Nov 2026, `library-look.css`, everything under `.lb`).** This sits on top
 of the rules below and replaces their look where they differ:
 - **Top:** `PageHero` (the home field of marks, «[cube] Library», «Read real books at your level.»
