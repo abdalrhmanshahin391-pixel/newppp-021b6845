@@ -23,6 +23,8 @@ export type PlanRow = {
   max_all_in_one_lectures: number | null;
   max_all_in_one_questions: number | null;
   max_archive_questions: number | null;
+  /** Emith requests a month; null = no cap. */
+  max_emith_requests?: number | null;
   todo_full: boolean;
   rich_cards: boolean;
   feature_lecture_qgen: boolean;
@@ -31,9 +33,6 @@ export type PlanRow = {
   sort: number;
   billing_kind?: "monthly" | "lifetime";
   once_cents?: number;
-  paddle_price_monthly?: string | null;
-  paddle_price_yearly?: string | null;
-  paddle_price_once?: string | null;
 };
 
 export type PlanUsage = {
@@ -67,13 +66,16 @@ let cachedPlans: { at: number; data: PlanRow[] } | null = null;
 async function fetchPlans(): Promise<PlanRow[]> {
   const { url, publishableKey } = getSupabasePublicConfig();
   const { createClient } = await import("@supabase/supabase-js");
+  const { publicPlan } = await import("@/lib/plan-public.server");
   const client = createClient(url, publishableKey, { auth: { persistSession: false } });
   const { data, error } = await (client.from as any)("plans")
     .select("*")
     .eq("published", true)
     .order("sort");
   if (error) throw new Error(error.message);
-  return ((data ?? []) as PlanRow[]).map((plan) => productCopyFields(plan, ["name", "tagline"]));
+  return ((data ?? []) as PlanRow[]).map((plan) =>
+    publicPlan(productCopyFields(plan, ["name", "tagline"])),
+  );
 }
 
 /** Public plan catalogue for the pricing page, kept in the server's memory for a minute. */
@@ -100,9 +102,10 @@ export const myPlanUsage = createServerFn({ method: "GET" })
     if (error) throw new Error(error.message);
     if (!data?.plan) return data as PlanUsage;
     const usage = data as PlanUsage;
+    const { publicPlan } = await import("@/lib/plan-public.server");
     return {
       ...productCopyFields(usage, ["offer_name"]),
-      plan: productCopyFields(usage.plan, ["name", "tagline"]),
+      plan: publicPlan(productCopyFields(usage.plan, ["name", "tagline"])),
     };
   });
 

@@ -20,6 +20,7 @@ import {
 import { useNavigate } from "@tanstack/react-router";
 import { bookFileLink, favoriteBook, rateBook, trackBook } from "@/lib/books-data";
 import { openWelcome } from "@/lib/auth-dialog";
+import { useServiceOpen } from "@/components/plan/ServiceLock";
 
 // The admin's file upload is only for admins: loaded when one needs it.
 const BookFileUpload = lazy(() =>
@@ -75,6 +76,7 @@ export function BookSheet({
   const filePath = uploadedPath ?? book.file_path;
   // Any book with a file opens in the site's reader, straight from its PDF (nothing to prepare).
   const navigate = useNavigate();
+  const mayOpen = useServiceOpen();
 
   // Opening the book counts as a view (signed-in readers, once a day).
   useEffect(() => {
@@ -156,6 +158,8 @@ export function BookSheet({
       openWelcome(window.location.pathname + window.location.search);
       return;
     }
+    // Without a subscription the library shows, but a book does not open.
+    if (!mayOpen()) return;
     if (phase3) void trackBook(book.id, "read");
     if (!pdf) {
       void navigate({ to: "/books/$bookId/read", params: { bookId: book.id } });
@@ -223,7 +227,7 @@ export function BookSheet({
             <span className="bk-chip is-level">{book.level}</span>
             {book.pages && (
               <span className="bk-chip">
-                {book.pages} {t("pages", "صفحة")}
+                {book.pages} {t(book.pages === 1 ? "page" : "pages", "صفحة")}
               </span>
             )}
             {hours && (

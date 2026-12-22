@@ -1,4 +1,4 @@
-// The reader's layout helpers, shared with the screen shown while a book opens (BookOpening).
+// The reader's layout helpers (the split between Uzywa's column and the book, wide screens).
 import { useEffect, useState } from "react";
 
 export const SPLIT_KEY = "uzyra-book-split";

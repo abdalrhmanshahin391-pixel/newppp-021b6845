@@ -1,15 +1,13 @@
-/* A line being written (ChatText's reveal, chat-reveal.ts): each new word comes in light and
-   takes its full colour as it settles, like a voice being written down. Opacity on whole words
-   only, so Arabic letters keep their joined shapes. The learner's own words come faster. */
-.cx-rv {
-  animation: cx-rv-in var(--cx-rv-ms, 520ms) cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-.uz-rc-you .cx-rv {
-  --cx-rv-ms: 260ms;
+/* A line being written (ChatText's reveal, chat-reveal.ts): each word comes in whole, at the
+   moment it is said, with a short soft fade from nothing to full. Only opacity moves, which every
+   browser draws smoothly on inline text, and a word is never cut, so Arabic keeps its joined
+   shapes. The clock (ChatReveal.tsx) decides when a word comes; this only says how. */
+.cx-rv-in {
+  animation: cx-rv-in 160ms ease-out both;
 }
 @keyframes cx-rv-in {
   from {
-    opacity: 0.16;
+    opacity: 0;
   }
   to {
     opacity: 1;
@@ -35,9 +33,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cx-rv {
-    animation: none;
-  }
+  .cx-rv-in,
   .cx-rv-wait {
     animation: none;
   }

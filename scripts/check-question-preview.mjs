@@ -273,8 +273,11 @@ try {
       assert.equal(await p.locator(".qp-save-menu").isVisible(), true);
       await p.keyboard.press("Escape");
       assert.equal(await p.locator(".qp-save-menu").count(), 0);
-      await p.getByRole("button", { name: "أخفِ النافذة", exact: true }).click();
-      await p.getByRole("button", { name: "النوافذ المخفية", exact: true }).click();
+      // The window's own buttons follow the site's language.
+      const hide = lang === "ar" ? "أخفِ النافذة" : "Hide the window";
+      const hidden = lang === "ar" ? "النوافذ المخفية" : "Hidden windows";
+      await p.getByRole("button", { name: hide, exact: true }).click();
+      await p.getByRole("button", { name: hidden, exact: true }).click();
       await p.getByRole("menuitem", { name: "Uzywa", exact: true }).click();
       await p.locator(".qp-feedback").waitFor({ state: "visible" });
       await p.waitForTimeout(550);

@@ -702,6 +702,248 @@ try {
   await expect("select public.free_talk_budget_mine() ? 'limitSeconds'");
   await denied("select * from public.groq_request_log", "permission denied");
   await exec("reset role");
+  // Emith requests by real tokens (20261219140000_emith_token_metering.sql): one request is
+  // $0.001 of the model's real cost, kept in thousandths.
+  await exec(
+    `insert into public.groq_request_usage(user_id,period,used) values('${id(424)}',to_char(clock_timestamp() at time zone 'Asia/Amman','YYYY-MM'),7) on conflict (user_id,period) do update set used=7`,
+  );
+  const metering = await readFile(
+    new URL("../supabase/migrations/20261219140000_emith_token_metering.sql", import.meta.url),
+    "utf8",
+  );
+  await db.exec(metering);
+  await db.exec(metering);
+  checks++;
+  // What was counted before is kept, in thousandths.
+  await expect(emithStatus(424, "usedMilli"), "7000");
+  await expect(emithStatus(424, "used"), "7.0");
+  for (let n = 440; n <= 446; n++) await exec(`insert into auth.users values('${id(n)}',now())`);
+  await exec("update public.plans set max_groq_requests=500 where slug='starter'");
+  const hold = (u, tool) => `select public.emith_hold_for('${id(u)}','${tool}')`;
+  const holdId = async (u, tool) => (await exec(`${hold(u, tool)}->>'id' as c`)).rows[0].c;
+  const settle = (call, u, i, c, o, r, ok = true, field = "charged") =>
+    `select public.emith_settle('${call}','${id(u)}',${i},${c},${o},${r},1,${ok})->>'${field}'`;
+  const milli = (u) =>
+    `select coalesce((select used_milli from public.groq_request_usage where user_id='${id(u)}'),0)::int`;
+  // A page's translation keeps 2 aside, then costs its real tokens: 520 in, 430 out is 0.477.
+  let call = await holdId(440, "page_translate");
+  await expect(milli(440), 2000);
+  await expect(used(440), 2);
+  await expect(settle(call, 440, 520, 0, 430, 121), "477");
+  await expect(milli(440), 477);
+  await expect(used(440), 1);
+  await expect(emithStatus(440, "left"), "499.5");
+  // Settled once only.
+  await expect(settle(call, 440, 520, 0, 430, 121, true, "repeated"), "true");
+  await expect(milli(440), 477);
+  // A failed answer costs nothing; a dearer one takes the rest from what is left.
+  call = await holdId(440, "coach");
+  await expect(settle(call, 440, 400, 0, 200, 100, false), "0");
+  await expect(milli(440), 477);
+  call = await holdId(440, "coach");
+  await expect(settle(call, 440, 500, 256, 5000, 4000), "3675");
+  await expect(milli(440), 4152);
+  // The tokens and the real cost are kept per answer.
+  await expect(`select cost_usd::text from public.emith_calls where id='${call}'`, "0.00367404");
+  // Nothing left: refused; a little left: that is kept aside and the rest is written down unpaid.
+  await exec("update public.plans set max_groq_requests=0 where slug='starter'");
+  await denied(hold(441, "coach"), "groq_requests_used");
+  await exec("update public.plans set max_groq_requests=1 where slug='starter'");
+  await exec(
+    `insert into public.groq_request_usage(user_id,period,used,used_milli) values('${id(442)}',to_char(clock_timestamp() at time zone 'Asia/Amman','YYYY-MM'),1,800)`,
+  );
+  call = await holdId(442, "coach");
+  await expect(`select held_milli from public.emith_calls where id='${call}'`, 200);
+  await expect(settle(call, 442, 520, 0, 430, 0), "200");
+  await expect(`select unpaid_milli from public.emith_calls where id='${call}'`, 277);
+  await expect(milli(442), 1000);
+  await denied(hold(442, "coach"), "groq_requests_used");
+  // Bought requests when the month's are gone, and back to bought ones first.
+  await expect(packSteps(443, "txn_meter_1", 1), "250");
+  await exec("update public.plans set max_groq_requests=0 where slug='starter'");
+  call = await holdId(443, "cards");
+  await expect(settle(call, 443, 800, 0, 200, 0), "406");
+  await expect(emithStatus(443, "bought"), "249.5");
+  await expect(emithStatus(443, "boughtMilli"), "249594");
+  // A board in a call by its own tokens: 100 tokens is 0.071, once per board.
+  await exec("update public.plans set max_groq_requests=500 where slug='starter'");
+  await exec(`insert into public.rita_v3_sessions values('${id(433)}','${id(444)}')`);
+  await exec(
+    `insert into public.free_talk_sessions(id,user_id,period_key,reserved_seconds,deadline,room_name) values('${id(433)}','${id(444)}','x',60,clock_timestamp()+interval '10 minutes','uzq-${"c".repeat(32)}')`,
+  );
+  const boardCharge = (ref, tokens, field) =>
+    `select public.emith_board_charge('${id(433)}','${ref}',${tokens})->>'${field}'`;
+  await expect(boardCharge("board-ref-meter-1", 100, "takenMilli"), "71");
+  await expect(boardCharge("board-ref-meter-1", 100, "repeated"), "true");
+  await expect(milli(444), 71);
+  // The older whole-request calls still work on the same counters.
+  await expect(boardTake(433, "board-ref-meter-2", "taken"), "5");
+  await expect(milli(444), 5071);
+  await expect(many(444, 2, "taken"), "2");
+  await expect(milli(444), 7071);
+  // Admins: never held back, their answers are logged with their cost and charged nothing.
+  call = await holdId(300, "page_translate");
+  await expect(settle(call, 300, 520, 0, 1614, 1313), "0");
+  await expect(
+    `select cost_usd > 0 and charged_milli = 0 from public.emith_calls where id='${call}'`,
+  );
+  // The speed limit counts calls: 15 a minute.
+  for (let i = 0; i < 15; i++) await holdId(445, "coach");
+  await denied(hold(445, "coach"), "groq_requests_slow_down");
+  // Who may call what: a learner keeps aside for themselves only; giving back and charging by
+  // tokens is the server's; admins read the answers and change the prices.
+  await expect(
+    `select has_function_privilege('authenticated','public.emith_hold(text)','EXECUTE') and not has_function_privilege('anon','public.emith_hold(text)','EXECUTE') and not has_function_privilege('authenticated','public.emith_hold_for(uuid, text)','EXECUTE') and not has_function_privilege('authenticated','public.emith_settle(uuid, uuid, integer, integer, integer, integer, integer, boolean)','EXECUTE') and not has_function_privilege('authenticated','public.emith_board_charge(uuid, text, integer)','EXECUTE') and not has_function_privilege('authenticated','public.emith_add_month(uuid, text, bigint)','EXECUTE') and not has_table_privilege('authenticated','public.emith_meter','SELECT')`,
+  );
+  await exec(`set request.jwt.claim.sub = '${id(446)}'`);
+  await expect("select public.emith_hold('coach')->>'held'", "1000");
+  // The fixture's has_role reads user_roles as the caller (Supabase's runs as its owner).
+  await exec("grant select on public.user_roles to authenticated");
+  await exec("set role authenticated");
+  await expect("select count(*)::int from public.emith_calls", 0);
+  await denied("select public.emith_meter_set(0,0,0,1,null)", "emith_admin_only");
+  await denied("select public.emith_usage_summary(null)", "emith_admin_only");
+  await exec(`set request.jwt.claim.sub = '${id(300)}'`);
+  await expect("select count(*)::int > 0 from public.emith_calls");
+  await expect(
+    "select jsonb_array_length(public.emith_usage_summary(now() - interval '1 day')) > 0",
+  );
+  await expect(
+    "select public.emith_meter_set(0.33,0.17,0.71,0.001,null)->>'requestUsd'",
+    "0.001000",
+  );
+  await exec("reset role");
+  await exec("revoke select on public.user_roles from authenticated");
+  await exec("set request.jwt.claim.sub = ''");
+
+  // Call time top-ups: extra hours on top of a plan with calls, used after the plan's own time.
+  const callTime = await readFile(
+    new URL("../supabase/migrations/20261219210000_call_time_top_up.sql", import.meta.url),
+    "utf8",
+  );
+  await db.exec(callTime);
+  await db.exec(callTime);
+  checks++;
+  await exec(
+    "insert into public.plans(slug,price_cents,free_talk_seconds,free_talk_period) values('talk_day',2300,600,'daily'),('books_reader',1700,0,'daily'),('lite_3m',2500,0,'daily') on conflict(slug) do update set price_cents=excluded.price_cents,free_talk_seconds=excluded.free_talk_seconds,free_talk_period=excluded.free_talk_period",
+  );
+  for (const [n, slug] of [
+    [601, "talk_day"],
+    [602, "books_reader"],
+    [603, null],
+    [604, "lite_3m"],
+  ]) {
+    await exec("insert into auth.users values($1,now())", [id(n)]);
+    if (slug) {
+      await exec(
+        `insert into public.user_plans values('${id(n)}','${slug}') on conflict(user_id) do update set plan_slug=excluded.plan_slug`,
+      );
+      await exec(
+        `insert into public.subscriptions(user_id,plan_slug,status,current_period_end,environment) values('${id(n)}','${slug}','active',now()+interval '20 days','live')`,
+      );
+    }
+  }
+  const canBuy = (n) => `select public.call_time_can_buy('${id(n)}')`;
+  await expect(canBuy(601), true);
+  await expect(canBuy(602), false); // Books Reader has no calls
+  await expect(canBuy(603), false); // the free plan
+  await expect(canBuy(604), false); // a plan without voice
+  await expect(canBuy(1), true); // admin
+  const grant = (n, tx, env, qty, field) =>
+    `select public.call_time_grant('${id(n)}','call_hour','${tx}','${env}',${qty})->>'${field}'`;
+  await expect(grant(601, "call-tx-1", "live", 2, "seconds"), "7200");
+  await expect(grant(601, "call-tx-1", "live", 2, "granted"), "false"); // once per payment
+  await expect(grant(601, "call-tx-2", "sandbox", 1, "bought"), "7200"); // test payments add nothing
+  await denied(grant(601, "call-tx-3", "live", 21, "seconds"), "call_time_bad_quantity");
+  await denied(
+    `select public.call_time_grant('${id(601)}','nope_pack','call-tx-4','live',1)`,
+    "call_time_unknown",
+  );
+  const budget = (n, field) => `select public.free_talk_budget('${id(n)}')->>'${field}'`;
+  await expect(budget(601, "limitSeconds"), "600");
+  await expect(budget(601, "availableSeconds"), "7800");
+  await expect(budget(601, "boughtSeconds"), "7200");
+  // A call holds up to an hour of the plan's time and the bought time together.
+  for (let n = 651; n <= 660; n++)
+    await exec("insert into public.rita_v3_sessions values($1,$2)", [id(n), id(601)]);
+  await expect(
+    `select (public.free_talk_reserve('${id(601)}','${id(651)}')->>'reservedSeconds')::int`,
+    3600,
+  );
+  // While the call is open, its whole reservation shows as used; bought usage is not written yet.
+  await expect(budget(601, "boughtSeconds"), "4200");
+  await expect(`select count(*)::int from public.call_time_bought_usage`, 0);
+  // It ends after 1,000 seconds: 600 from the plan, 400 from bought time.
+  await exec(
+    `update public.free_talk_sessions set active_at=created_at,charged_seconds=1000,state='closed',closed_at=clock_timestamp() where id='${id(651)}'`,
+  );
+  await expect(
+    `select seconds::int from public.call_time_bought_usage where user_id='${id(601)}'`,
+    400,
+  );
+  await expect(budget(601, "availableSeconds"), "6800");
+  await expect(budget(601, "boughtSeconds"), "6800");
+  // A whiteboard clip takes from bought time too, by its length.
+  await expect(
+    `select public.voice_board_charge('${id(601)}',2500,'call-time-clip-1')->>'charged'`,
+    "true",
+  );
+  await expect(
+    `select seconds::int from public.call_time_bought_usage where user_id='${id(601)}'`,
+    403,
+  );
+  await expect(budget(601, "boughtSeconds"), "6797");
+  // Another day's calls past that day's allowance: kept per day, never more than was bought.
+  await exec(
+    `insert into public.free_talk_sessions(id,user_id,period_key,reserved_seconds,charged_seconds,created_at,deadline,state,room_name) values('${id(652)}','${id(601)}','2000-01-01',3600,3600,now()-interval '2 hours',now()-interval '1 hour','reserved','uzq-${"d".repeat(32)}')`,
+  );
+  await exec(`update public.free_talk_sessions set state='closed' where id='${id(652)}'`);
+  await expect(
+    `select seconds::int from public.call_time_bought_usage where user_id='${id(601)}' and period_key='2000-01-01'`,
+    3000,
+  );
+  await expect(budget(601, "boughtSeconds"), "3797");
+  await expect(budget(601, "availableSeconds"), "3797");
+  await exec(
+    `insert into public.free_talk_sessions(id,user_id,period_key,reserved_seconds,charged_seconds,created_at,deadline,state,room_name) values('${id(653)}','${id(601)}','2000-01-02',3600,3600,now()-interval '2 hours',now()-interval '1 hour','reserved','uzq-${"e".repeat(32)}'),('${id(654)}','${id(601)}','2000-01-02',3600,3600,now()-interval '4 hours',now()-interval '3 hours','reserved','uzq-${"f".repeat(32)}')`,
+  );
+  await exec(
+    `update public.free_talk_sessions set state='closed' where id in ('${id(653)}','${id(654)}')`,
+  );
+  await expect(
+    `select sum(seconds)::int from public.call_time_bought_usage where user_id='${id(601)}'`,
+    7200,
+  );
+  await expect(budget(601, "boughtSeconds"), "0");
+  await expect(budget(601, "availableSeconds"), "0");
+  await denied(`select public.free_talk_reserve('${id(601)}','${id(655)}')`, "free_talk_exhausted");
+  // More time bought: usable at once.
+  await expect(grant(601, "call-tx-5", "live", 1, "bought"), "3600");
+  await expect(budget(601, "availableSeconds"), "3600");
+  // Bought time waits while the learner is on a plan without calls, and comes back with one.
+  await exec(`update public.user_plans set plan_slug='books_reader' where user_id='${id(601)}'`);
+  await exec(`update public.subscriptions set plan_slug='books_reader' where user_id='${id(601)}'`);
+  await expect(budget(601, "availableSeconds"), "0");
+  await expect(budget(601, "boughtSeconds"), "3600");
+  await expect(budget(601, "boughtUsable"), "false");
+  await exec(`update public.user_plans set plan_slug='talk_day' where user_id='${id(601)}'`);
+  await exec(`update public.subscriptions set plan_slug='talk_day' where user_id='${id(601)}'`);
+  await expect(budget(601, "availableSeconds"), "3600");
+  // Learners without calls: a purchase that reached them anyway adds no call time.
+  await expect(grant(602, "call-tx-6", "live", 1, "seconds"), "3600");
+  await expect(budget(602, "availableSeconds"), "0");
+  // Who may call what: the learner reads only their own status; the rest is the server's.
+  await expect(
+    `select has_function_privilege('authenticated','public.call_time_top_up_mine()','EXECUTE') and not has_function_privilege('anon','public.call_time_top_up_mine()','EXECUTE') and not has_function_privilege('authenticated','public.call_time_grant(uuid, text, text, text, integer)','EXECUTE') and not has_function_privilege('authenticated','public.call_time_can_buy(uuid)','EXECUTE') and not has_function_privilege('authenticated','public.call_time_record_use(uuid, text)','EXECUTE') and not has_table_privilege('authenticated','public.call_time_purchases','SELECT') and not has_table_privilege('authenticated','public.call_time_bought_usage','INSERT') and not has_table_privilege('authenticated','public.call_time_packs','SELECT')`,
+  );
+  await exec(`set request.jwt.claim.sub = '${id(601)}'`);
+  await exec("set role authenticated");
+  await expect("select public.call_time_top_up_mine()->>'canBuy'", "true");
+  await expect("select public.call_time_top_up_mine()->>'boughtSeconds'", "3600");
+  await exec(`set request.jwt.claim.sub = '${id(604)}'`);
+  await expect("select public.call_time_top_up_mine()->>'canBuy'", "false");
+  await exec("reset role");
+  await exec("set request.jwt.claim.sub = ''");
   console.log(
     `PASS: ${checks} database quota checks (${isolatedUrl ? "PostgreSQL with independent concurrent connections" : "isolated PGlite; parallel requests serialized by runtime"}).`,
   );

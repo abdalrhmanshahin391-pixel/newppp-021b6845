@@ -18,6 +18,7 @@ test("a right sentence saves each way that was opened, front in the language lea
   const cards = coachCards({
     sentence: "Uh, yes, of course.",
     say: false,
+    ui: "ar",
     answers: {
       casual: answer("yeah, of course", "agreeing politely"),
       professional: answer("Yes, certainly.", "at work"),
@@ -33,6 +34,7 @@ test("a sentence with a mistake saves its correction first, with why", () => {
   const cards = coachCards({
     sentence: "I go yesterday",
     say: false,
+    ui: "ar",
     answers: { casual: answer("I went yesterday.", "everyday", "I went yesterday.", "past tense") },
   });
   assert.equal(cards.length, 1, "the casual way that equals the correction is one card");
@@ -46,10 +48,34 @@ test("an Arabic line keeps Arabic on the back only", () => {
   const cards = coachCards({
     sentence: "بدي قهوة",
     say: true,
+    ui: "ar",
     answers: { casual: answer("I'd like a coffee.", "ordering") },
   });
   assert.deepEqual(cards, [
     { front: "I'd like a coffee.", back: "عادي · بدل: بدي قهوة · ordering" },
+  ]);
+});
+
+test("with the site in English, the back's own labels are English", () => {
+  const cards = coachCards({
+    sentence: "I go yesterday",
+    say: false,
+    answers: {
+      casual: answer("I went yesterday.", "everyday", "I went yesterday.", "past tense"),
+      professional: answer("I went there yesterday.", "at work"),
+    },
+  });
+  assert.deepEqual(cards, [
+    { front: "I went yesterday.", back: "Instead of: I go yesterday\npast tense" },
+    { front: "I went there yesterday.", back: "Formal · at work" },
+  ]);
+  const said = coachCards({
+    sentence: "بدي قهوة",
+    say: true,
+    answers: { casual: answer("I'd like a coffee.", "ordering") },
+  });
+  assert.deepEqual(said, [
+    { front: "I'd like a coffee.", back: "Everyday · instead of: بدي قهوة · ordering" },
   ]);
 });
 

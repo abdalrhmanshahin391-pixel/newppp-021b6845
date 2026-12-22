@@ -153,13 +153,15 @@ export function AuthPage({ mode, next }: { mode: AuthStep; next?: string }) {
     };
   }, [navigate, search, target, welcome]);
 
-  // Already signed in: there is nothing to do here.
+  // Already signed in: there is nothing to do here. The reset page is the exception, so a signed-in
+  // learner who opens it can still have a reset link sent instead of being sent to the app.
   useEffect(() => {
+    if (formMode === "forgot") return;
     if (!loading && user && !leaving.current) {
       leaving.current = true;
       void navigate({ href: target, replace: true });
     }
-  }, [loading, navigate, target, user]);
+  }, [formMode, loading, navigate, target, user]);
 
   const Forward = ar ? ArrowLeft : ArrowRight;
 

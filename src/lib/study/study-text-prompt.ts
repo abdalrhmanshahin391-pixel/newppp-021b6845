@@ -10,7 +10,7 @@ type Helper = "gist" | "each_word" | "summarize_section";
 function helperTask(action: Helper): string {
   switch (action) {
     case "gist":
-      return "Explain the selected part so a lost beginner gets it at a glance: what it means, when it is said, and how to say it about yourself. Only what is true of the selected words themselves.";
+      return "Teach the selected part to a lost beginner who understood nothing of it, like a patient private teacher sitting next to them: the main idea in the plainest words and the reason behind it, what every word they need means, and the lesson's own sentences that show it. They must finish reading and really get it, not read the guide's words again.";
     case "each_word":
       return "Give the meaning of every word of the selection, one by one in order, as the words mean them in this sentence.";
     case "summarize_section":
@@ -20,6 +20,9 @@ function helperTask(action: Helper): string {
 
 const WORDS = {
   ar: {
+    idea: "الفكرة ببساطة",
+    words: "كلمات لازم تعرفها",
+    lesson: "شوفها بالدرس",
     means: "يعني:",
     word: "الكلمة",
     meaning: "المعنى",
@@ -28,6 +31,9 @@ const WORDS = {
     together: "مع بعض",
   },
   en: {
+    idea: "The idea, simply",
+    words: "Words to know",
+    lesson: "See it in the lesson",
     means: "It means:",
     word: "Word",
     meaning: "Meaning",
@@ -53,28 +59,42 @@ export function helperSkeleton(
   const target = ["phrase", "sentence", "table_cells", "multi_block"].includes(kind);
   const question = /[?؟]\s*$/.test(quote.trim());
   switch (action) {
-    case "gist":
+    case "gist": {
+      // A short teacher's lesson (Dec 17 2026): the earlier four lines mostly repeated the guide
+      // (a learner selected the du rule and still did not know what du or ich mean).
+      const pair = question
+        ? `= <its usual answer from the STUDY CONTEXT, the key word in **bold**> — <its meaning>
+= <that answer as a pattern to say about yourself: the part a person changes written as ___> — <its meaning with the same ___>`
+        : `= <the sentence that goes with it in the STUDY CONTEXT (its question, or its answer), the key word in **bold**> — <its meaning>`;
       if (kind === "word")
-        return `${w.means} <what the word means here, in a few words>
+        return `${w.means} <what the word means here, in a few plain words>
 ${SHEET_MARKER}
-- <when people use it, in a few words>
-= <one sentence from the context that contains it, copied, the word in **bold**> — <its meaning>
-! <the one thing a beginner would wonder about this word here (see CLEAR THE PUZZLE)>
-(Nothing else. (Drop the "! " line when nothing here would puzzle a beginner.))`;
-      if (target)
-        return `${w.means} <what the whole selection means, one short sentence>
+# ${w.idea}
+- <what it is and when people use it, with a picture from daily life (a friend, a teacher, a shop)>
+- <why it is used HERE, as the STUDY CONTEXT shows it>
+# ${w.lesson}
+= <a sentence of the language being learned from the STUDY CONTEXT that uses the word, the word in **bold**; never the guide's own note> — <its meaning>
+${pair}
+! <the one thing a beginner would still wonder about this word here (see CLEAR THE PUZZLE)>
+(Nothing else. Drop the second "= " line when the context has no sentence that goes with it. Drop the "! " line only when nothing here would puzzle a beginner.)`;
+      const first = target
+        ? "<what the selection says, in plain words (its translation), nothing else>"
+        : "<the main idea in one short, plain sentence, said like a kind teacher to someone who knows nothing; never the guide's own words>";
+      return `${w.means} ${first}
 ${SHEET_MARKER}
-- <when people say it, in a few words>
-= <${question ? "its usual answer from the context" : "the selection"} as a pattern to say about yourself: the part a person changes written as ___, the rest in **bold**> — <its meaning with the same ___>
-= <that pattern filled with an Arab name or place (Ahmad, Lina; Jordanien, Amman, Irbid)> — <its meaning>
-! <the one thing a beginner would wonder about here (see CLEAR THE PUZZLE)>
-(Nothing else. (Drop the "! " line when nothing here would puzzle a beginner.) If nothing in it can change, replace the two "= " lines with one: ${question ? "its usual answer from the context" : "the selection, copied"} — <its meaning>.)`;
-      return `${w.means} <the idea in one short sentence>
-${SHEET_MARKER}
-- <the idea in the simplest words>
-= <one example sentence copied from the context> — <its meaning>
-! <the one thing a beginner would wonder about here (see CLEAR THE PUZZLE)>
-(Nothing else. (Drop the "! " line when nothing here would puzzle a beginner.))`;
+# ${w.idea}
+- <the idea, first step, in the easiest everyday words>
+- <why it is so, or when you use it, with a picture from daily life (a friend, family, a teacher, a shop)>
+- <one more step only if the idea needs it>
+# ${w.words}
+| ${w.word} | ${w.meaning} |
+| <a German word or short fixed phrase the selection uses or talks about> | <its plain meaning, and who or when it is for if that is the point> |
+# ${w.lesson}
+= <a sentence from the STUDY CONTEXT that shows the idea, the key word in **bold**> — <its meaning>
+${pair}
+! <the one thing that would still puzzle a beginner here, cleared up (see CLEAR THE PUZZLE)>
+(Nothing else. The table has one row for every German word a total beginner needs to follow the idea: each German word in the selection or named by it that a beginner may not know, and each word the explanation or the examples rely on (in a rule about du whose example says ich: du AND ich). Usually 3 to 6 rows; a fixed expression (a greeting, "Wie geht es Ihnen?") stays one row; leave out names of people and places. Drop the "! " line only when nothing here would puzzle a beginner.)`;
+    }
     case "each_word":
       return `${w.means} <what the whole selection means, one short sentence>
 ${SHEET_MARKER}
@@ -117,13 +137,15 @@ export const TEXT_ACTIONS: Partial<Record<StudyAction, string>> = {
 const SHEET_ACTIONS: StudyAction[] = ["gist", "each_word", "summarize_section"];
 
 /** The lesson wheel's quick helpers are for a learner studying alone, who must not get lost. */
-const BEGINNER_RULES = `- The learner is a total beginner studying alone. Use the easiest everyday words and very short lines. No grammar terms; if one is unavoidable, explain it in three words.
-- Write every explanation, meaning and table head in the explanation language below, never in another language. Only the examples are in the language being learned.
+const BEGINNER_RULES = `- The learner is a total beginner studying alone, often weak and easily lost. Use the easiest everyday words and very short lines. No grammar terms; if one is unavoidable, explain it in three words.
+- TEACH, NEVER REPEAT: the learner already read the guide and did not get it, so saying the guide's sentence again in other words teaches nothing. Say what the guide leaves unsaid: what each German word means, the reason behind the rule, and how the lesson's own sentences show it.
+- Every German word you write in an explanation gets its meaning the first time it appears (du = إنت). You may give the plain meaning of any word in the selection or the STUDY CONTEXT, and the everyday reason behind a rule (Sie shows respect, like حضرتك), even when the guide does not say it. Never add a grammar rule the guide does not teach.
+- Write every explanation, meaning and table head in the explanation language below, never in another language. Only the examples and the words being explained are in the language being learned.
 - Every "= " example is followed by " — " and its meaning.
 - New examples may only use words from the STUDY CONTEXT, plus names of people and places. Never add new grammar.
-- CLEAR THE PUZZLE: the guide is short and skips steps a beginner needs. Read the selection together with the STUDY CONTEXT as a total beginner would, find the ONE thing that would confuse them most, and clear it up in the "! " line, in one or two short sentences of the easiest words, with the lesson's own sentences as the example. Typical puzzles: the rule talks about one word but its example uses another (in a German lesson, the rule is about du yet the example says ich: du is for asking the other person, ich is for answering about yourself, Wie heißt du? → Ich heiße Sara.); a word whose ending changes with the person (du heißt, ich heiße; du kommst, ich komme); a question and the answer that goes with it; a small word the lesson uses but never explains (und, aus, in). Explain only what the context shows, in plain words, never a grammar lesson.
+- CLEAR THE PUZZLE: the guide is short and skips steps a beginner needs. Read the selection together with the STUDY CONTEXT as a total beginner would, find the ONE thing that would confuse them most, and clear it up in the "! " line, in one or two short sentences of the easiest words, with the lesson's own sentences as the example. The biggest puzzle wins over a small one: the rule talks about one word but its example uses another (in a German lesson, the rule is about du yet the example says ich: du is for asking the other person, ich is for answering about yourself, Wie heißt du? → Ich heiße Sara.) beats any small linking word (und, in, aus). Other typical puzzles: a word whose ending changes with the person (du heißt, ich heiße; du kommst, ich komme); a question and the answer that goes with it. Explain only what the context shows, in plain words, never a grammar lesson.
 - Never ask the learner anything and never say what to do next. Stop after the sheet.
-- Shape: follow the ANSWER SKELETON in the message exactly. Fill each <...> and drop the notes in brackets; keep every other word, the ${SHEET_MARKER} line and the table heads as given. Lines are only: table rows "| a | b |" (every row has as many cells as the head), points "- ", examples "= " (key words in **bold**) and at most one "! " line (the puzzle cleared up). No headings, no divider rows, no blank lines, no other markdown.`;
+- Shape: follow the ANSWER SKELETON in the message exactly. Fill each <...> and drop the notes in brackets; keep every other word, the ${SHEET_MARKER} line, the "# " titles and the table heads as given. Lines are only: titles "# ", table rows "| a | b |" (every row has as many cells as the head), points "- ", examples "= " (key words in **bold**) and at most one "! " line (the puzzle cleared up). No other headings, no divider rows, no blank lines, no other markdown.`;
 
 export function textSystemPrompt(action: StudyAction, language: string): string {
   const sheet = SHEET_ACTIONS.includes(action);
@@ -160,7 +182,8 @@ export function textRequest(input: {
     // and the wait small. The system prompt comes first and is the same for every request of one
     // action and language, so the provider can reuse it from its cache.
     reasoning_effort: "low",
-    max_completion_tokens: 700,
+    // «فهّمني» teaches (an idea, a words table, the lesson's sentences): it needs more room.
+    max_completion_tokens: input.action === "gist" ? 1300 : 700,
     messages: [
       { role: "system", content: textSystemPrompt(input.action, input.language) },
       {
@@ -204,6 +227,7 @@ export function replyHelperRequest(input: {
 }
 
 const HEADS: Partial<Record<StudyAction, { ar: string[]; en: string[] }>> = {
+  gist: { ar: [WORDS.ar.word, WORDS.ar.meaning], en: [WORDS.en.word, WORDS.en.meaning] },
   each_word: { ar: [WORDS.ar.word, WORDS.ar.meaning], en: [WORDS.en.word, WORDS.en.meaning] },
   summarize_section: {
     ar: [WORDS.ar.sentence, WORDS.ar.meaning],

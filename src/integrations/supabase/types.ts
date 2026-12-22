@@ -1011,6 +1011,92 @@ export type Database = {
           },
         ]
       }
+      book_products: {
+        Row: {
+          active: boolean
+          book_id: string
+          currency: string
+          dodo_product_live: string | null
+          dodo_product_test: string | null
+          locked: boolean
+          price_cents: number | null
+          slug: string
+          sort: number
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          active?: boolean
+          book_id: string
+          currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
+          locked?: boolean
+          price_cents?: number | null
+          slug: string
+          sort?: number
+          updated_at?: string
+        }
+        Update: {
+          active?: boolean
+          book_id?: string
+          currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
+          locked?: boolean
+          price_cents?: number | null
+          slug?: string
+          sort?: number
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "book_products_book_id_fkey"
+            columns: ["book_id"]
+            isOneToOne: true
+            referencedRelation: "book_featured_now"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "book_products_book_id_fkey"
+            columns: ["book_id"]
+            isOneToOne: true
+            referencedRelation: "books"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      book_purchases: {
+        Row: {
+          book_id: string
+          created_at: string
+          environment: string
+          id: string
+          slug: string
+          transaction_id: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          book_id: string
+          created_at?: string
+          environment: string
+          id?: string
+          slug: string
+          transaction_id: string
+          user_id: string
+        }
+        Update: {
+          book_id?: string
+          created_at?: string
+          environment?: string
+          id?: string
+          slug?: string
+          transaction_id?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       book_ratings: {
         Row: {
           book_id: string
@@ -1474,6 +1560,105 @@ export type Database = {
           },
         ]
       }
+      call_time_bought_usage: {
+        Row: {
+          period_key: string
+          seconds: number
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          period_key: string
+          seconds?: number
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          period_key?: string
+          seconds?: number
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      call_time_packs: {
+        Row: {
+          active: boolean
+          currency: string
+          dodo_product_live: string | null
+          dodo_product_test: string | null
+          max_quantity: number
+          name: string
+          price_cents: number
+          seconds: number
+          slug: string
+          sort: number
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          active?: boolean
+          currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
+          max_quantity?: number
+          name: string
+          price_cents: number
+          seconds: number
+          slug: string
+          sort?: number
+          updated_at?: string
+        }
+        Update: {
+          active?: boolean
+          currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
+          max_quantity?: number
+          name?: string
+          price_cents?: number
+          seconds?: number
+          slug?: string
+          sort?: number
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      call_time_purchases: {
+        Row: {
+          created_at: string
+          environment: string
+          id: string
+          pack_slug: string
+          quantity: number
+          seconds: number
+          transaction_id: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          environment: string
+          id?: string
+          pack_slug: string
+          quantity?: number
+          seconds: number
+          transaction_id: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          environment?: string
+          id?: string
+          pack_slug?: string
+          quantity?: number
+          seconds?: number
+          transaction_id?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       card_flags: {
         Row: {
           card_id: string
@@ -1769,6 +1954,7 @@ export type Database = {
           is_default: boolean | null
           paddle_customer_id: string | null
           paddle_payment_method_id: string | null
+          provider: string
           updated_at: string
           user_id: string
         }
@@ -1785,6 +1971,7 @@ export type Database = {
           is_default?: boolean | null
           paddle_customer_id?: string | null
           paddle_payment_method_id?: string | null
+          provider?: string
           updated_at?: string
           user_id: string
         }
@@ -1800,6 +1987,7 @@ export type Database = {
           is_default?: boolean | null
           paddle_customer_id?: string | null
           paddle_payment_method_id?: string | null
+          provider?: string
           updated_at?: string
           user_id?: string
         }
@@ -2118,6 +2306,7 @@ export type Database = {
       emith_board_charges: {
         Row: {
           amount: number
+          amount_milli: number
           created_at: string
           ref: string
           session_id: string
@@ -2126,6 +2315,7 @@ export type Database = {
         ComputedFields: never
         Insert: {
           amount: number
+          amount_milli?: number
           created_at?: string
           ref: string
           session_id: string
@@ -2133,6 +2323,7 @@ export type Database = {
         }
         Update: {
           amount?: number
+          amount_milli?: number
           created_at?: string
           ref?: string
           session_id?: string
@@ -2144,18 +2335,119 @@ export type Database = {
         Row: {
           updated_at: string
           used: number
+          used_milli: number
           user_id: string
         }
         ComputedFields: never
         Insert: {
           updated_at?: string
           used?: number
+          used_milli?: number
           user_id: string
         }
         Update: {
           updated_at?: string
           used?: number
+          used_milli?: number
           user_id?: string
+        }
+        Relationships: []
+      }
+      emith_calls: {
+        Row: {
+          bought_milli: number
+          cached_tokens: number | null
+          charged_milli: number | null
+          cost_usd: number | null
+          created_at: string
+          held_milli: number
+          id: string
+          input_tokens: number | null
+          model_calls: number | null
+          month_milli: number
+          output_tokens: number | null
+          period: string
+          reasoning_tokens: number | null
+          settled_at: string | null
+          status: string
+          tool: string
+          unlimited: boolean
+          unpaid_milli: number
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          bought_milli?: number
+          cached_tokens?: number | null
+          charged_milli?: number | null
+          cost_usd?: number | null
+          created_at?: string
+          held_milli?: number
+          id?: string
+          input_tokens?: number | null
+          model_calls?: number | null
+          month_milli?: number
+          output_tokens?: number | null
+          period: string
+          reasoning_tokens?: number | null
+          settled_at?: string | null
+          status?: string
+          tool: string
+          unlimited?: boolean
+          unpaid_milli?: number
+          user_id: string
+        }
+        Update: {
+          bought_milli?: number
+          cached_tokens?: number | null
+          charged_milli?: number | null
+          cost_usd?: number | null
+          created_at?: string
+          held_milli?: number
+          id?: string
+          input_tokens?: number | null
+          model_calls?: number | null
+          month_milli?: number
+          output_tokens?: number | null
+          period?: string
+          reasoning_tokens?: number | null
+          settled_at?: string | null
+          status?: string
+          tool?: string
+          unlimited?: boolean
+          unpaid_milli?: number
+          user_id?: string
+        }
+        Relationships: []
+      }
+      emith_meter: {
+        Row: {
+          cached_usd_per_m: number
+          id: boolean
+          input_usd_per_m: number
+          output_usd_per_m: number
+          prices_read_on: string
+          request_usd: number
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          cached_usd_per_m?: number
+          id?: boolean
+          input_usd_per_m?: number
+          output_usd_per_m?: number
+          prices_read_on?: string
+          request_usd?: number
+          updated_at?: string
+        }
+        Update: {
+          cached_usd_per_m?: number
+          id?: boolean
+          input_usd_per_m?: number
+          output_usd_per_m?: number
+          prices_read_on?: string
+          request_usd?: number
+          updated_at?: string
         }
         Relationships: []
       }
@@ -2197,6 +2489,8 @@ export type Database = {
         Row: {
           active: boolean
           currency: string
+          dodo_product_live: string | null
+          dodo_product_test: string | null
           max_quantity: number
           name: string
           paddle_price_once: string | null
@@ -2210,6 +2504,8 @@ export type Database = {
         Insert: {
           active?: boolean
           currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
           max_quantity?: number
           name: string
           paddle_price_once?: string | null
@@ -2222,6 +2518,8 @@ export type Database = {
         Update: {
           active?: boolean
           currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
           max_quantity?: number
           name?: string
           paddle_price_once?: string | null
@@ -2913,6 +3211,7 @@ export type Database = {
           period: string
           updated_at: string
           used: number
+          used_milli: number
           user_id: string
         }
         ComputedFields: never
@@ -2920,12 +3219,33 @@ export type Database = {
           period: string
           updated_at?: string
           used?: number
+          used_milli?: number
           user_id: string
         }
         Update: {
           period?: string
           updated_at?: string
           used?: number
+          used_milli?: number
+          user_id?: string
+        }
+        Relationships: []
+      }
+      learner_streak_days: {
+        Row: {
+          created_at: string
+          day: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          day: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          day?: string
           user_id?: string
         }
         Relationships: []
@@ -3465,11 +3785,14 @@ export type Database = {
           created_at: string
           cta_label: string
           currency: string
+          dodo_product_live: string | null
+          dodo_product_test: string | null
           feature_ai_import: boolean
           feature_all_in_one: boolean
           feature_archive_qgen: boolean
           feature_lecture_qgen: boolean
           feature_review: boolean
+          feature_whiteboard: boolean
           free_talk_period: string
           free_talk_seconds: number
           highlight: boolean
@@ -3502,8 +3825,9 @@ export type Database = {
           todo_full: boolean
           updated_at: string
           yearly_cents: number
+          call_time_plan_ok: boolean | null
         }
-        ComputedFields: never
+        ComputedFields: "call_time_plan_ok"
         Insert: {
           billing_kind?: string
           billing_months?: number
@@ -3511,11 +3835,14 @@ export type Database = {
           created_at?: string
           cta_label?: string
           currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
           feature_ai_import?: boolean
           feature_all_in_one?: boolean
           feature_archive_qgen?: boolean
           feature_lecture_qgen?: boolean
           feature_review?: boolean
+          feature_whiteboard?: boolean
           free_talk_period?: string
           free_talk_seconds?: number
           highlight?: boolean
@@ -3556,11 +3883,14 @@ export type Database = {
           created_at?: string
           cta_label?: string
           currency?: string
+          dodo_product_live?: string | null
+          dodo_product_test?: string | null
           feature_ai_import?: boolean
           feature_all_in_one?: boolean
           feature_archive_qgen?: boolean
           feature_lecture_qgen?: boolean
           feature_review?: boolean
+          feature_whiteboard?: boolean
           free_talk_period?: string
           free_talk_seconds?: number
           highlight?: boolean
@@ -6958,6 +7288,94 @@ export type Database = {
         }
         Relationships: []
       }
+      site_news: {
+        Row: {
+          art: string | null
+          body_ar: string
+          body_en: string
+          created_at: string
+          created_by: string | null
+          id: string
+          image_path: string | null
+          kind: string
+          link_label_ar: string | null
+          link_label_en: string | null
+          link_url: string | null
+          published_at: string | null
+          sort_order: number
+          status: string
+          title_ar: string
+          title_en: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          art?: string | null
+          body_ar?: string
+          body_en?: string
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          image_path?: string | null
+          kind?: string
+          link_label_ar?: string | null
+          link_label_en?: string | null
+          link_url?: string | null
+          published_at?: string | null
+          sort_order?: number
+          status?: string
+          title_ar?: string
+          title_en?: string
+          updated_at?: string
+        }
+        Update: {
+          art?: string | null
+          body_ar?: string
+          body_en?: string
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          image_path?: string | null
+          kind?: string
+          link_label_ar?: string | null
+          link_label_en?: string | null
+          link_url?: string | null
+          published_at?: string | null
+          sort_order?: number
+          status?: string
+          title_ar?: string
+          title_en?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      site_news_reads: {
+        Row: {
+          news_id: string
+          read_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          news_id: string
+          read_at?: string
+          user_id: string
+        }
+        Update: {
+          news_id?: string
+          read_at?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "site_news_reads_news_id_fkey"
+            columns: ["news_id"]
+            isOneToOne: false
+            referencedRelation: "site_news"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       site_secrets: {
         Row: {
           created_at: string
@@ -7848,6 +8266,7 @@ export type Database = {
           plan_slug: string | null
           price_id: string | null
           product_id: string | null
+          provider: string
           status: string
           updated_at: string
           user_id: string
@@ -7865,6 +8284,7 @@ export type Database = {
           plan_slug?: string | null
           price_id?: string | null
           product_id?: string | null
+          provider?: string
           status?: string
           updated_at?: string
           user_id: string
@@ -7881,6 +8301,7 @@ export type Database = {
           plan_slug?: string | null
           price_id?: string | null
           product_id?: string | null
+          provider?: string
           status?: string
           updated_at?: string
           user_id?: string
@@ -9066,6 +9487,14 @@ export type Database = {
         }
         Returns: Json
       }
+      book_bought: {
+        Args: { p_book: string; p_user: string }
+        Returns: boolean
+      }
+      book_can_buy: {
+        Args: { p_slug: string; p_user: string }
+        Returns: string
+      }
       book_card: {
         Args: {
           b: Omit<
@@ -9127,6 +9556,10 @@ export type Database = {
         }
         Returns: undefined
       }
+      book_of_file: {
+        Args: { p_bucket: string; p_name: string }
+        Returns: string
+      }
       book_publish_issues: {
         Args: {
           b: Omit<
@@ -9136,8 +9569,29 @@ export type Database = {
         }
         Returns: string[]
       }
+      book_purchase_grant: {
+        Args: {
+          p_environment: string
+          p_slug: string
+          p_transaction: string
+          p_user: string
+        }
+        Returns: Json
+      }
       book_rating_mean: { Args: Record<PropertyKey, never>; Returns: number }
       book_search_norm: { Args: { p: string }; Returns: string }
+      book_state: { Args: { p_book: string; p_user: string }; Returns: string }
+      book_store: { Args: Record<PropertyKey, never>; Returns: Json }
+      book_store_admin: { Args: Record<PropertyKey, never>; Returns: Json }
+      book_store_save: {
+        Args: {
+          p_active: boolean
+          p_book: string
+          p_locked: boolean
+          p_price_cents: number
+        }
+        Returns: undefined
+      }
       books_analytics: { Args: { p_days?: number }; Returns: Json }
       books_browse: {
         Args: {
@@ -9241,6 +9695,33 @@ export type Database = {
         Args: { _kind: string; _n?: number; _user_id: string }
         Returns: undefined
       }
+      call_time_bought_left: { Args: { p_user: string }; Returns: number }
+      call_time_bought_total: { Args: { p_user: string }; Returns: number }
+      call_time_can_buy: { Args: { p_user: string }; Returns: boolean }
+      call_time_grant: {
+        Args: {
+          p_environment: string
+          p_pack: string
+          p_quantity?: number
+          p_transaction: string
+          p_user: string
+        }
+        Returns: Json
+      }
+      call_time_plan_ok: {
+        Args: {
+          p_plan: Omit<
+            Database["public"]["Tables"]["plans"]["Row"],
+            Database["public"]["Tables"]["plans"]["ComputedFields"]
+          >
+        }
+        Returns: boolean
+      }
+      call_time_record_use: {
+        Args: { p_key: string; p_user: string }
+        Returns: undefined
+      }
+      call_time_top_up_mine: { Args: Record<PropertyKey, never>; Returns: Json }
       can_access_committee_subject: {
         Args: { _subject_id: string }
         Returns: boolean
@@ -9282,11 +9763,62 @@ export type Database = {
       }
       effective_plan: { Args: { _user_id: string }; Returns: Json }
       effective_plan_slug: { Args: { _user_id: string }; Returns: string }
+      emith_add_bought: {
+        Args: { p_milli: number; p_user: string }
+        Returns: number
+      }
+      emith_add_month: {
+        Args: { p_milli: number; p_period: string; p_user: string }
+        Returns: number
+      }
+      emith_board_charge: {
+        Args: { p_ref: string; p_session: string; p_tokens: number }
+        Returns: Json
+      }
+      emith_board_charge_milli: {
+        Args: {
+          p_milli: number
+          p_ref: string
+          p_session: string
+          p_tokens: number
+        }
+        Returns: Json
+      }
       emith_board_take: {
         Args: { p_amount: number; p_ref: string; p_session: string }
         Returns: Json
       }
       emith_bought_left: { Args: { p_user: string }; Returns: number }
+      emith_bought_left_milli: { Args: { p_user: string }; Returns: number }
+      emith_cost_usd: {
+        Args: { p_cached: number; p_input: number; p_output: number }
+        Returns: number
+      }
+      emith_hold: { Args: { p_tool: string }; Returns: Json }
+      emith_hold_for: {
+        Args: { p_tool: string; p_user: string }
+        Returns: Json
+      }
+      emith_hold_size: { Args: { p_tool: string }; Returns: number }
+      emith_meter_read: { Args: Record<PropertyKey, never>; Returns: Json }
+      emith_meter_set: {
+        Args: {
+          p_cached: number
+          p_input: number
+          p_output: number
+          p_read_on: string
+          p_request_usd: number
+        }
+        Returns: Json
+      }
+      emith_milli_for: {
+        Args: { p_cached: number; p_input: number; p_output: number }
+        Returns: number
+      }
+      emith_month_left_milli: {
+        Args: { p_cap: number; p_period: string; p_user: string }
+        Returns: number
+      }
       emith_pack_grant: {
         Args: {
           p_environment: string
@@ -9297,6 +9829,24 @@ export type Database = {
         }
         Returns: Json
       }
+      emith_rate_take: {
+        Args: { p_calls: number; p_user: string }
+        Returns: undefined
+      }
+      emith_settle: {
+        Args: {
+          p_cached: number
+          p_call: string
+          p_delivered: boolean
+          p_input: number
+          p_model_calls: number
+          p_output: number
+          p_reasoning: number
+          p_user: string
+        }
+        Returns: Json
+      }
+      emith_usage_summary: { Args: { p_since: string }; Returns: Json }
       ensure_lq_default_bucket: {
         Args: Record<PropertyKey, never>
         Returns: Json
@@ -9405,7 +9955,10 @@ export type Database = {
           isSetofReturn: true
         }
       }
+      my_book_not_locked: { Args: { p_book: string }; Returns: boolean }
+      my_book_state: { Args: { p_book: string }; Returns: string }
       my_plan_usage: { Args: Record<PropertyKey, never>; Returns: Json }
+      my_service_access: { Args: Record<PropertyKey, never>; Returns: boolean }
       my_spaces: {
         Args: Record<PropertyKey, never>
         Returns: {
@@ -9552,6 +10105,7 @@ export type Database = {
           username: string
         }[]
       }
+      service_access: { Args: { p_user: string }; Returns: boolean }
       set_learning_language: { Args: { p_code: string }; Returns: Json }
       space_can_add_decks: {
         Args: { _space_id: string; _user_id: string }

@@ -34,7 +34,7 @@
   or other scheduled jobs. Any new background job needs owner approval.
 - Groq quota usage is server-only with plain UUID user identifiers; consume through the caller-scoped function so learners cannot alter counters or charge other users.
 - Emith purchase and board accounting uses private, server-only tables with plain user UUIDs; Cloud-managed auth tables must not become application foreign-key dependencies.
-- Existing-account Paddle calls use direct, environment-scoped provider endpoints with server-only credentials; keep the gatewayFetch export for compatibility and reject cross-origin paths/redirects to prevent credential leaks.
+- Payments run on Dodo Payments (Paddle was removed Dec 2026). Dodo calls go through `src/lib/dodo.server.ts` only: mode-scoped hosts (test.dodopayments.com / live.dodopayments.com), server-only secrets (`DODO_PAYMENTS_API_KEY`, `DODO_PAYMENTS_WEBHOOK_KEY`, `DODO_PAYMENTS_ENVIRONMENT`), and cross-origin paths/redirects refused so the key cannot leak. Webhooks are verified (Standard Webhooks) before any change. Going live is the owner's decision.
 - Public startup uses a bundled, public-only snapshot; run `bun scripts/refresh-public-site-snapshot.ts` before publishing public settings/artwork/announcements changes so cold SSR cannot wake the database. Never bundle private content or expiring signed URLs.
 - Presence requires genuine visible interaction and is rate-limited; device/login tracking runs only after explicit sign-in so hydration, focus and token refresh cannot cause passive writes.
 - Lovable's Vite wrapper already supplies React/TanStack/Tailwind/Nitro plugins; see

@@ -10,6 +10,8 @@ import {
   type ReviewSuggestion,
 } from "@/lib/rita-curriculum.functions";
 import { LessonPathView } from "@/components/rita-lessons/LessonPathView";
+import { useServiceOpen } from "@/components/plan/ServiceLock";
+import { useServiceAccess } from "@/hooks/useServiceAccess";
 import { LessonSheet } from "@/components/rita-lessons/LessonSheet";
 import type { PathItem } from "@/lib/rita-path-layout";
 import { unlockSound } from "@/components/rita-study/tech-sound";
@@ -22,6 +24,7 @@ import {
 } from "@/lib/lesson-path-cache";
 
 import { CEFR, type Level } from "@/lib/rita-path-levels";
+import { uiText } from "@/lib/ui-language";
 
 const UUID = /^[0-9a-f-]{36}$/i;
 
@@ -48,6 +51,8 @@ function RitaLessonsPage() {
   const { user, loading, isAdmin } = useAuth();
   const pathFn = useServerFn(getLessonPath);
   const language = useActiveLanguage();
+  // Without a subscription the path shows, but a lesson does not open.
+  const mayOpen = useServiceOpen();
   const [lessons, setLessons] = useState<PathLesson[] | null>(null);
   const [reviews, setReviews] = useState<ReviewSuggestion[]>([]);
   const [items, setItems] = useState<PathItem[]>([]);
@@ -71,7 +76,11 @@ function RitaLessonsPage() {
         await loadLessonPath(lessonPathKey(userId, language), () => pathFn({ data: { language } })),
       );
     } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "تعذّر تحميل الدروس.");
+      setError(
+        cause instanceof Error
+          ? cause.message
+          : uiText("Couldn't load the lessons.", "تعذّر تحميل الدروس."),
+      );
     }
   }, [pathFn, language, show, userId]);
 
@@ -89,7 +98,11 @@ function RitaLessonsPage() {
     void load();
   }, [load, show, userId, language]);
 
-  const sheetLesson = lessons?.find((lesson) => lesson.id === openId) ?? null;
+  const serviceAccess = useServiceAccess();
+  const sheetLesson =
+    serviceAccess.loading || serviceAccess.locked
+      ? null
+      : (lessons?.find((lesson) => lesson.id === openId) ?? null);
 
   // A study lesson's card is open: start loading the lesson now, so "start" opens it at once.
   useEffect(() => {
@@ -99,6 +112,7 @@ function RitaLessonsPage() {
   }, [sheetLesson]);
 
   function start(lesson: PathLesson) {
+    if (!mayOpen()) return;
     // The server decided the lesson's real experience: the study page only when it is ready.
     if (lesson.experience === "study") {
       // This tap is the moment Safari allows sound, so the lesson intro can play its sound. The
@@ -114,6 +128,7 @@ function RitaLessonsPage() {
 
   // A lesson with slides or resources opens its card first; a bare lesson starts straight away.
   function open(lesson: PathLesson) {
+    if (!mayOpen()) return;
     if (lesson.slide_count + lesson.resource_count === 0) {
       start(lesson);
       return;

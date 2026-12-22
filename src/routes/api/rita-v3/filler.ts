@@ -53,7 +53,7 @@ export const Route = createFileRoute("/api/rita-v3/filler")({
           return Response.json({ error: "Invalid filler" }, { status: 400 });
         }
         const key = await resolveRitaV3Key("google", "GOOGLE_API_KEY");
-        if (!key) return Response.json({ error: "Gemini TTS is not configured" }, { status: 503 });
+        if (!key) return Response.json({ error: "Filler voice is not available" }, { status: 503 });
         const response = await fetch(
           `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash-lite-tts:generateContent?key=${encodeURIComponent(key)}`,
           {
@@ -93,7 +93,7 @@ export const Route = createFileRoute("/api/rita-v3/filler")({
           ),
         );
         if (!chunks.length)
-          return Response.json({ error: "Gemini returned no filler audio" }, { status: 502 });
+          return Response.json({ error: "Filler generation failed" }, { status: 502 });
         const length = chunks.reduce((total, chunk) => total + chunk.byteLength, 0);
         const audio = new Uint8Array(length);
         let offset = 0;
@@ -105,7 +105,6 @@ export const Route = createFileRoute("/api/rita-v3/filler")({
           headers: {
             "Content-Type": "audio/l16;codec=pcm;rate=24000",
             "Cache-Control": "private, max-age=31536000, immutable",
-            "X-Uzyra-Voice": "Gemini-3.8-Flash-Lite/Achernar",
           },
         });
       },

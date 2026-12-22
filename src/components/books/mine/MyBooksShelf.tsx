@@ -228,7 +228,10 @@ export function MyBooksShelf({
                 ) : (
                   <span className="bk-item-author">
                     {book.page_count
-                      ? t(`${book.page_count} pages`, `${book.page_count} صفحة`)
+                      ? t(
+                          `${book.page_count} ${book.page_count === 1 ? "page" : "pages"}`,
+                          `${book.page_count} صفحة`,
+                        )
                       : t("Private", "خاص")}
                   </span>
                 )}
@@ -474,7 +477,12 @@ function MyBookSheet({
           )}
           <p className="bk-sheet-by">
             {[
-              book.page_count ? t(`${book.page_count} pages`, `${book.page_count} صفحة`) : null,
+              book.page_count
+                ? t(
+                    `${book.page_count} ${book.page_count === 1 ? "page" : "pages"}`,
+                    `${book.page_count} صفحة`,
+                  )
+                : null,
               t(`${megabytes(book.size_bytes)} MB`, `${megabytes(book.size_bytes)} ميغا`),
             ]
               .filter(Boolean)

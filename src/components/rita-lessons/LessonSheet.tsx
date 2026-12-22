@@ -22,9 +22,29 @@ import {
 } from "@/lib/rita-curriculum.functions";
 import { KIND_LABEL_AR, formatBytes, type ResourceKind } from "@/lib/rita-resources";
 import { SLIDE_KIND_LABEL } from "@/components/rita-lessons/admin/SlidesPanel";
-import { stepSlide, type Slide } from "@/lib/rita-slides";
+import { stepSlide, type Slide, type SlideKind } from "@/lib/rita-slides";
 import { LessonImage, LessonStars } from "./LessonArt";
 import { learnerText as lt } from "@/lib/learner-language";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
+
+type Ui = "en" | "ar";
+const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
+
+/** The English of SLIDE_KIND_LABEL (the admin's slide panel keeps the Arabic). */
+const SLIDE_KIND_LABEL_EN: Record<SlideKind, string> = {
+  title: "Title",
+  point: "Key idea",
+  example: "Example",
+  vocabulary: "Vocabulary",
+  practice: "Practice",
+  recap: "Recap",
+};
+
+const KIND_LABEL_EN: Record<ResourceKind, string> = {
+  pdf: "PDF file",
+  link: "Link",
+  video: "Video",
+};
 
 type Tab = "overview" | "slides" | "resources";
 
@@ -39,9 +59,12 @@ const FOCUSABLE =
 
 /** One slide, read at a comfortable size. English stays left to right inside the Arabic page. */
 function SlideCard({ slide }: { slide: Slide }) {
+  const ui = useUiLanguage();
   return (
     <article className="flex min-h-[18rem] flex-col gap-3 rounded-[20px] border-2 border-[var(--pp-ink)] bg-white p-5">
-      <p className="text-xs font-bold text-[var(--pp-muted)]">{SLIDE_KIND_LABEL[slide.kind]}</p>
+      <p className="text-xs font-bold text-[var(--pp-muted)]">
+        {ui === "ar" ? SLIDE_KIND_LABEL[slide.kind] : SLIDE_KIND_LABEL_EN[slide.kind]}
+      </p>
       <h3 className="text-[26px] font-bold leading-tight tracking-[-0.02em]" dir="ltr">
         {slide.heading}
       </h3>
@@ -267,8 +290,10 @@ export function LessonSheetView({
   onClose: () => void;
   onStart: (lesson: PathLesson) => void;
 }) {
+  const ui = useUiLanguage();
   const [tab, setTab] = useState<Tab>("overview");
   const panel = useRef<HTMLDivElement | null>(null);
+  const kindLabel = ui === "ar" ? KIND_LABEL_AR : KIND_LABEL_EN;
 
   const startLabel =
     lesson.state === "done"
@@ -414,7 +439,7 @@ export function LessonSheetView({
               role="status"
               className="grid place-items-center py-12 text-[var(--pp-accent-text)]"
             >
-              <Loader2 className="animate-spin" aria-label="جارٍ التحميل" />
+              <Loader2 className="animate-spin" aria-label={text(ui, "Loading", "جارٍ التحميل")} />
             </div>
           )}
           {error && (
@@ -515,8 +540,8 @@ export function LessonSheetView({
                 const Icon = RESOURCE_ICON[resource.kind];
                 const meta =
                   resource.kind === "pdf" && resource.size
-                    ? `${KIND_LABEL_AR.pdf} · ${formatBytes(resource.size)}`
-                    : `${KIND_LABEL_AR[resource.kind]}${resource.host ? ` · ${resource.host}` : ""}`;
+                    ? `${kindLabel.pdf} · ${formatBytes(resource.size)}`
+                    : `${kindLabel[resource.kind]}${resource.host ? ` · ${resource.host}` : ""}`;
                 return (
                   <li key={resource.id}>
                     <a

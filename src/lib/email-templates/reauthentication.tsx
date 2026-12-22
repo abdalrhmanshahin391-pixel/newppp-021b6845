@@ -1,51 +1,25 @@
 import * as React from 'react'
 
-import {
-  Body,
-  Container,
-  Head,
-  Heading,
-  Hr,
-  Html,
-  Preview,
-  Text,
-} from '@react-email/components'
+import { Text } from '@react-email/components'
 
-import {
-  brandBar,
-  brandName,
-  codeBox,
-  container,
-  footer,
-  h1,
-  hr,
-  main,
-  text,
-} from './brand'
+import { SITE_NAME } from '@/lib/site'
+
+import { codeBox, text } from './brand'
+import { BrandedEmail } from './layout'
 
 interface ReauthenticationEmailProps {
   token: string
 }
 
 export const ReauthenticationEmail = ({ token }: ReauthenticationEmailProps) => (
-  <Html lang="en" dir="ltr">
-    <Head />
-    <Preview>Your Uzywa verification code</Preview>
-    <Body style={main}>
-      <Container style={container}>
-        <div style={brandBar}>
-          <Text style={brandName}>Uzywa</Text>
-        </div>
-        <Heading style={h1}>Your verification code</Heading>
-        <Text style={text}>Enter this code to confirm it&apos;s you:</Text>
-        <Text style={codeBox}>{token}</Text>
-        <Hr style={hr} />
-        <Text style={footer}>
-          This code expires shortly. If you didn&apos;t request it, ignore this email.
-        </Text>
-      </Container>
-    </Body>
-  </Html>
+  <BrandedEmail
+    preview={`Your ${SITE_NAME} verification code`}
+    heading="Your verification code"
+    footerNote="This code expires soon. If you didn't ask for it, ignore this email."
+  >
+    <Text style={text}>Enter this code to confirm it&apos;s you:</Text>
+    <Text style={codeBox}>{token}</Text>
+  </BrandedEmail>
 )
 
 export default ReauthenticationEmail

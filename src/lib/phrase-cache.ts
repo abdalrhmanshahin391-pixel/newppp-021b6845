@@ -1,11 +1,7 @@
 // Browser-side memory for the "tap a word" window, so a phrase is fetched once
 // per device: explanations live in localStorage, audio in Cache Storage, and
 // both are also kept in memory for the current page.
-import {
-  normalizePhrase,
-  type PhraseExplanation,
-  type PronounceStyle,
-} from "./rita-phrase.ts";
+import { normalizePhrase, type PhraseExplanation, type PronounceStyle } from "./rita-phrase.ts";
 
 const EXPLAIN_PREFIX = "rita.phrase.v1:";
 const INDEX_KEY = "rita.phrase.v1:index";
@@ -175,11 +171,43 @@ export async function getPhraseAudio(
 let current: HTMLAudioElement | null = null;
 
 export function stopPhraseAudio() {
+  if (speaking) {
+    speaking = false;
+    window.speechSynthesis.cancel();
+  }
   if (current) {
     current.pause();
     current.currentTime = 0;
     current = null;
   }
+}
+
+let speaking = false;
+
+/** The browser's own voice, for a language without a recorded one; false when it has none. */
+export function speakPhrase(text: string, tag: string, rate: number): Promise<boolean> {
+  stopPhraseAudio();
+  if (typeof window === "undefined" || !("speechSynthesis" in window))
+    return Promise.resolve(false);
+  return new Promise((resolve) => {
+    const said = new SpeechSynthesisUtterance(text);
+    said.lang = tag;
+    said.rate = rate;
+    const voice = window.speechSynthesis
+      .getVoices()
+      .find((v) => v.lang?.toLowerCase().replace("_", "-").startsWith(tag.slice(0, 2)));
+    if (voice) said.voice = voice;
+    said.onend = () => {
+      speaking = false;
+      resolve(true);
+    };
+    said.onerror = () => {
+      speaking = false;
+      resolve(false);
+    };
+    speaking = true;
+    window.speechSynthesis.speak(said);
+  });
 }
 
 /** Plays a URL, replacing anything already playing; resolves when it ends or fails. */

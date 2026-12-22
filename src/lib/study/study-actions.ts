@@ -1,6 +1,7 @@
 // What the floating circle's menu offers for a selection. Pure, tested with node.
 // The kind of selection decides the list: a menu never shows an action that does not fit it.
 import type { GuideSegment, SegmentRole } from "../guides/guide-blocks.ts";
+import { currentUiLanguage, type UiLanguage } from "../ui-language.ts";
 import {
   MAX_SELECTION_CHARS,
   MAX_TABLE_CHARS,
@@ -48,6 +49,8 @@ export type StudyAction = RitaAction | PracticeAction | "meaning" | "report";
 
 export type ActionInfo = {
   label: string;
+  /** The same name in English, for a site shown in English. */
+  labelEn: string;
   /** Shown first in the menu; the others sit under "More". */
   primary: boolean;
   group: QuotaGroup | null;
@@ -56,27 +59,64 @@ export type ActionInfo = {
 };
 
 export const ACTION_INFO: Record<StudyAction, ActionInfo> = {
-  explain: { label: "اشرحلي", primary: true, group: "explain" },
-  simplify: { label: "بسّط بمثال", primary: true, group: "explain" },
-  meaning: { label: "معنى ونطق", primary: false, group: null },
+  explain: { label: "اشرحلي", labelEn: "Explain", primary: true, group: "explain" },
+  simplify: { label: "بسّط بمثال", labelEn: "Simple example", primary: true, group: "explain" },
+  meaning: { label: "معنى ونطق", labelEn: "Meaning & sound", primary: false, group: null },
   explain_back: {
     label: "أنا بشرح وإنتِ صححي",
+    labelEn: "I explain, you correct me",
     primary: false,
     group: "explain",
     voiceOnly: true,
   },
-  compare_arabic: { label: "قارنها بالعربي", primary: false, group: "explain" },
-  word_by_word: { label: "فكّك الجملة", primary: false, group: "explain" },
-  why_form: { label: "ليش هيك؟", primary: false, group: "explain" },
-  common_mistake: { label: "انتبه للغلطة", primary: false, group: "explain" },
-  summarize_section: { label: "لخّصلي القسم", primary: false, group: "explain" },
-  explain_reply: { label: "اشرحلي ببساطة", primary: true, group: "explain" },
-  gist: { label: "فهّمني", primary: true, group: "explain" },
-  each_word: { label: "كلمة كلمة", primary: true, group: "explain" },
-  make_cards: { label: "بطاقات", primary: true, group: "cards" },
-  make_mcq: { label: "أسئلة اختيار", primary: true, group: "practice" },
-  report: { label: "في غلط بالدرس؟", primary: false, group: "report" },
+  compare_arabic: {
+    label: "قارنها بالعربي",
+    labelEn: "Compare with English",
+    primary: false,
+    group: "explain",
+  },
+  word_by_word: {
+    label: "فكّك الجملة",
+    labelEn: "Break it down",
+    primary: false,
+    group: "explain",
+  },
+  why_form: { label: "ليش هيك؟", labelEn: "Why this form?", primary: false, group: "explain" },
+  common_mistake: {
+    label: "انتبه للغلطة",
+    labelEn: "Common mistake",
+    primary: false,
+    group: "explain",
+  },
+  summarize_section: {
+    label: "لخّصلي القسم",
+    labelEn: "Sum up the section",
+    primary: false,
+    group: "explain",
+  },
+  explain_reply: {
+    label: "اشرحلي ببساطة",
+    labelEn: "Explain simply",
+    primary: true,
+    group: "explain",
+  },
+  gist: { label: "فهّمني", labelEn: "Explain it", primary: true, group: "explain" },
+  each_word: { label: "كلمة كلمة", labelEn: "Word by word", primary: true, group: "explain" },
+  make_cards: { label: "بطاقات", labelEn: "Flashcards", primary: true, group: "cards" },
+  make_mcq: { label: "أسئلة اختيار", labelEn: "Multiple choice", primary: true, group: "practice" },
+  report: {
+    label: "في غلط بالدرس؟",
+    labelEn: "Mistake in the lesson?",
+    primary: false,
+    group: "report",
+  },
 };
+
+/** An action's name in the site's language (in the chat: "[Explain] «…»"). */
+export function actionLabel(action: StudyAction, ui: UiLanguage = currentUiLanguage()): string {
+  const info = ACTION_INFO[action];
+  return ui === "ar" ? info.label : info.labelEn;
+}
 
 const ALL_TEXT: SelectionKind[] = [
   "word",

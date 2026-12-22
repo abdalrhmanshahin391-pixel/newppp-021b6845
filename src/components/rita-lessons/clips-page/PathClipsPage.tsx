@@ -59,6 +59,8 @@ import {
   wrongAnswerSound,
 } from "@/components/rita-study/tech-sound";
 import { FilmSpeaking } from "../FilmSpeaking";
+import { LessonCardSave } from "../LessonCardSave";
+import { clipCards } from "@/lib/lesson-cards";
 import "../quiz-page/path-quiz-page.css";
 import "./path-clips-page.css";
 
@@ -205,6 +207,7 @@ export function PathClipsPage({ itemId }: { itemId: string }) {
         />
       ) : (
         <Session
+          title={stop.data?.title ?? ""}
           clips={list}
           pool={clips.data?.pool ?? []}
           allowed={stopExerciseList(stop.data?.clip_exercises)}
@@ -252,6 +255,7 @@ function Notice({
 
 /** One run over the steps; «redo the mistakes» starts a new run with only those steps. */
 function Session({
+  title,
   clips,
   pool,
   allowed,
@@ -259,6 +263,7 @@ function Session({
   setLeaveCheck,
   onBack,
 }: {
+  title: string;
   clips: FilmClip[];
   pool: ClipPoolEntry[];
   allowed: ReturnType<typeof stopExerciseList>;
@@ -271,6 +276,7 @@ function Session({
   return (
     <Round
       key={run.key}
+      title={title}
       steps={run.steps}
       clips={clips}
       pool={pool}
@@ -289,6 +295,7 @@ const STAGES: { id: PageStage; en: string; ar: string }[] = [
 ];
 
 function Round({
+  title,
   steps,
   clips,
   pool,
@@ -297,6 +304,7 @@ function Round({
   onBack,
   onRestart,
 }: {
+  title: string;
   steps: PageStep[];
   clips: FilmClip[];
   pool: ClipPoolEntry[];
@@ -360,6 +368,7 @@ function Round({
   if (done)
     return (
       <Finish
+        title={title}
         steps={steps}
         results={results}
         clips={clips}
@@ -1125,6 +1134,7 @@ function Match({
 }
 
 function Finish({
+  title,
   steps,
   results,
   clips,
@@ -1132,6 +1142,7 @@ function Finish({
   onBack,
   onRestart,
 }: {
+  title: string;
   steps: PageStep[];
   results: Record<number, Result>;
   clips: FilmClip[];
@@ -1158,6 +1169,8 @@ function Finish({
       return true;
     });
   }, [clips]);
+  // The films' words and sentences, for the learner to keep as flashcards.
+  const cards = useMemo(() => clipCards(clips), [clips]);
 
   useEffect(() => {
     quizDoneSound(share);
@@ -1219,6 +1232,8 @@ function Finish({
           {t("Start over", "من الأول")}
         </button>
       </div>
+
+      <LessonCardSave cards={cards} title={title} />
 
       {words.length > 0 && (
         <div className="pqp-review">

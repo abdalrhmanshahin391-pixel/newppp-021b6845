@@ -17,6 +17,18 @@ export const HIGHLIGHT_COLOR_NAMES: Record<HighlightColor, string> = {
   pink: "وردي",
 };
 
+export const HIGHLIGHT_COLOR_NAMES_EN: Record<HighlightColor, string> = {
+  yellow: "Yellow",
+  green: "Green",
+  blue: "Blue",
+  pink: "Pink",
+};
+
+/** A highlight colour's name in the site's language. */
+export function highlightColorName(color: HighlightColor, ui: "en" | "ar"): string {
+  return (ui === "ar" ? HIGHLIGHT_COLOR_NAMES : HIGHLIGHT_COLOR_NAMES_EN)[color];
+}
+
 /** The same limits as the database's (supabase/migrations/…_books_reader_highlights.sql). */
 export const HIGHLIGHT_LIMITS = { quote: 5000, span: 6000, note: 2000, perBook: 2000 } as const;
 
@@ -126,10 +138,19 @@ export function planHighlight(
 }
 
 /** Why a selection cannot be highlighted (too long), or null. */
-export function highlightProblem(start: number, end: number, quote: string): string | null {
-  if (end <= start || !quote.trim()) return "حدّد كلمة أو جملة من الصفحة.";
+export function highlightProblem(
+  start: number,
+  end: number,
+  quote: string,
+  ui: "en" | "ar",
+): string | null {
+  const ar = ui === "ar";
+  if (end <= start || !quote.trim())
+    return ar ? "حدّد كلمة أو جملة من الصفحة." : "Select a word or a sentence on the page.";
   if (end - start > HIGHLIGHT_LIMITS.span || quote.length > HIGHLIGHT_LIMITS.quote)
-    return "التحديد كبير. ظلّل فقرة أو فقرتين بكل مرة.";
+    return ar
+      ? "التحديد كبير. ظلّل فقرة أو فقرتين بكل مرة."
+      : "That selection is too long. Highlight one or two paragraphs at a time.";
   return null;
 }
 
@@ -167,8 +188,11 @@ export function inBookOrder(list: readonly Highlight[]): Highlight[] {
 }
 
 /** The text a database refusal stands for, in the reader's words. */
-export function highlightErrorText(message: string | undefined): string {
+export function highlightErrorText(message: string | undefined, ui: "en" | "ar"): string {
+  const ar = ui === "ar";
   if (message && /book_highlights_full/.test(message))
-    return `وصلت للحد: ${HIGHLIGHT_LIMITS.perBook} تظليل بهاد الكتاب. امسح شي قديم من «دفتري».`;
-  return "ما زبط الحفظ. جرّب كمان مرة.";
+    return ar
+      ? `وصلت للحد: ${HIGHLIGHT_LIMITS.perBook} تظليل بهاد الكتاب. امسح شي قديم من «دفتري».`
+      : `You've reached the limit: ${HIGHLIGHT_LIMITS.perBook} highlights in this book. Remove an old one in My notes.`;
+  return ar ? "ما زبط الحفظ. جرّب كمان مرة." : "It wasn't saved. Try again.";
 }

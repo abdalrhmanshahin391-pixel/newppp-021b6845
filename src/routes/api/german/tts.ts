@@ -23,6 +23,10 @@ export const Route = createFileRoute("/api/german/tts")({
         if (claimsError || !claims?.claims?.sub) {
           return new Response("Unauthorized", { status: 401 });
         }
+        // Subscribers only (src/lib/service-access.ts).
+        const { serviceRefusal } = await import("@/lib/service-access.server");
+        const refused = await serviceRefusal(token, String(claims.claims.sub));
+        if (refused) return refused;
 
         let payload: { text?: string; rate?: number; lang?: string; style?: string } = {};
         try {

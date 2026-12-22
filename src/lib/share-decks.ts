@@ -91,31 +91,58 @@ export async function getDailyShareQuota(userId: string): Promise<DailyShareQuot
 
 export const DECK_PAGE_SIZE = 24;
 
-export const SAMPLE_PUBLIC_DECK_ID = "sample-cardiology";
+export const SAMPLE_PUBLIC_DECK_ID = "sample-language";
+/** The id the sample deck had while it was a medical (cardiology) deck; old links still open it. */
+const OLD_SAMPLE_DECK_ID = "sample-cardiology";
 
-export const SAMPLE_PUBLIC_DECK: SharedDeck = {
-  id: SAMPLE_PUBLIC_DECK_ID,
-  owner_id: "uzywa-official",
-  title: "Sample subject — Cardiology",
-  description: "High-yield cardiology essentials: STEMI biomarkers, ECG leads & heart failure survival pillars.",
-  cover: "apricot",
-  emoji: "🫀",
-  tags: ["cardiology", "sample", "medicine", "ecg"],
-  card_count: 10,
-  save_count: 52,
-  published: true,
-  audience: "public",
-  created_at: "2026-09-01T00:00:00Z",
-  rating_avg: 4.9,
-  rating_count: 24,
+export function isSampleDeckId(id: string) {
+  return id === SAMPLE_PUBLIC_DECK_ID || id === OLD_SAMPLE_DECK_ID;
+}
+
+const SAMPLE_DECK_DETAILS: Record<string, Pick<SharedDeck, "description" | "emoji" | "tags">> = {
+  "Sample subject — German A1": {
+    description:
+      "Beginner German: greetings and ordering at a café, with Arabic and English meanings.",
+    emoji: "💬",
+    tags: ["german", "sample", "a1", "vocabulary"],
+  },
+  "Sample subject — English A1": {
+    description: "Beginner English: am / is / are and everyday words, with Arabic meanings.",
+    emoji: "💬",
+    tags: ["english", "sample", "a1", "grammar"],
+  },
 };
+
+/** The sample deck in the active learning language, or null when that language has no sample. */
+async function samplePublicDeck(): Promise<SharedDeck | null> {
+  const { currentSample } = await import("@/lib/demo-seed");
+  const sample = currentSample();
+  if (!sample) return null;
+  const details = SAMPLE_DECK_DETAILS[sample.subject];
+  return {
+    id: SAMPLE_PUBLIC_DECK_ID,
+    owner_id: "uzywa-official",
+    title: sample.subject,
+    description: details?.description ?? "",
+    cover: "apricot",
+    emoji: details?.emoji ?? "💬",
+    tags: details?.tags ?? ["sample"],
+    card_count: sample.cardsA.length + sample.cardsB.length,
+    save_count: 52,
+    published: true,
+    audience: "public",
+    created_at: "2026-09-01T00:00:00Z",
+    rating_avg: 4.9,
+    rating_count: 24,
+  };
+}
 
 export const SAMPLE_DECK_AUTHOR: DeckAuthor = {
   id: "uzywa-official",
   username: "uzywa",
-  full_name: "Uzywa Medical",
+  full_name: "Uzywa",
   avatar_url: null,
-  bio: "Official Uzywa sample clinical study deck",
+  bio: "Official Uzywa sample study deck",
 };
 
 /** Public feed of shared decks with range pagination and flexible sorting. */
@@ -153,10 +180,11 @@ export async function fetchFeed(opts: {
   const authors = await fetchAuthors(decks.map((d) => d.owner_id));
 
   // If no decks exist in the database or page 0 without search filter,
-  // ensure the sample Cardiology deck is always available for students to browse and study!
+  // ensure the sample language deck is always available for students to browse and study!
   if (!opts.search?.trim() && !opts.tag && page === 0) {
-    if (!decks.some((d) => d.id === SAMPLE_PUBLIC_DECK_ID)) {
-      decks = [SAMPLE_PUBLIC_DECK, ...decks];
+    const sampleDeck = decks.some((d) => isSampleDeckId(d.id)) ? null : await samplePublicDeck();
+    if (sampleDeck) {
+      decks = [sampleDeck, ...decks];
       authors[SAMPLE_DECK_AUTHOR.id] = SAMPLE_DECK_AUTHOR;
     }
   }
@@ -176,28 +204,31 @@ export async function fetchAuthors(ids: string[]): Promise<Record<string, DeckAu
 }
 
 export async function fetchDeck(id: string) {
-  if (id === SAMPLE_PUBLIC_DECK_ID) {
-    const { SAMPLE_CARDS_A, SAMPLE_CARDS_B, SAMPLE_SUB_A, SAMPLE_SUB_B } = await import("@/lib/demo-seed");
+  if (isSampleDeckId(id)) {
+    const { sampleCards } = await import("@/lib/demo-seed");
+    const sample = sampleCards();
+    const deck = await samplePublicDeck();
+    if (!sample || !deck) return null;
     const cards: SharedDeckCard[] = [
-      ...SAMPLE_CARDS_A.map((c, i) => ({
+      ...sample.cardsA.map((c, i) => ({
         id: `sample-a-${i}`,
         deck_id: SAMPLE_PUBLIC_DECK_ID,
-        group_name: SAMPLE_SUB_A,
+        group_name: sample.subA,
         front: c.front,
         back: c.back,
         sort: i,
       })),
-      ...SAMPLE_CARDS_B.map((c, i) => ({
+      ...sample.cardsB.map((c, i) => ({
         id: `sample-b-${i}`,
         deck_id: SAMPLE_PUBLIC_DECK_ID,
-        group_name: SAMPLE_SUB_B,
+        group_name: sample.subB,
         front: c.front,
         back: c.back,
-        sort: SAMPLE_CARDS_A.length + i,
+        sort: sample.cardsA.length + i,
       })),
     ];
     return {
-      deck: SAMPLE_PUBLIC_DECK,
+      deck,
       cards,
       author: SAMPLE_DECK_AUTHOR,
     };
@@ -329,11 +360,13 @@ export async function saveDeckToMySubjects(deckId: string, deckTitle: string) {
   const uid = auth.user?.id;
   if (!uid) throw new Error("Not signed in");
 
-  if (deckId === SAMPLE_PUBLIC_DECK_ID) {
-    const { SAMPLE_CARDS_A, SAMPLE_CARDS_B, SAMPLE_SUB_A, SAMPLE_SUB_B } = await import("@/lib/demo-seed");
+  if (isSampleDeckId(deckId)) {
+    const { sampleCards } = await import("@/lib/demo-seed");
+    const sample = sampleCards();
+    if (!sample) throw new Error("This sample deck is not available in your learning language.");
     const groups = [
-      { name: SAMPLE_SUB_A, cards: SAMPLE_CARDS_A.map((c) => ({ front: c.front, back: c.back })) },
-      { name: SAMPLE_SUB_B, cards: SAMPLE_CARDS_B.map((c) => ({ front: c.front, back: c.back })) },
+      { name: sample.subA, cards: sample.cardsA.map((c) => ({ front: c.front, back: c.back })) },
+      { name: sample.subB, cards: sample.cardsB.map((c) => ({ front: c.front, back: c.back })) },
     ];
     const { addDeckToBoard } = await import("@/lib/local-board");
     const subject = addDeckToBoard(deckTitle, groups);

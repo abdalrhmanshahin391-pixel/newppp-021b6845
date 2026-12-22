@@ -1,0 +1,231 @@
+/* The daily streak in the top bar: the flame and the count (StreakBadge), and the flame's own life
+   (StreakFlame), shared with the sheet and the pop-up. */
+
+.uz-streak-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 42px;
+  min-width: 58px;
+  padding-inline: 12px 14px;
+  border-radius: 999px;
+  border: 1px solid #e4e4e8;
+  background: #fff;
+  color: #9a9ba2;
+  font-family: "Figtree", "Inter Tight", "Inter", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 2px 0 rgb(24 23 25 / 0.06);
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    transform 0.12s ease;
+}
+.uz-streak-btn[dir="rtl"],
+[dir="rtl"] .uz-streak-btn {
+  padding-inline: 14px 12px;
+}
+.uz-streak-btn[data-compact] {
+  height: 40px;
+  min-width: 54px;
+  padding-inline: 10px 12px;
+  font-size: 16px;
+}
+/* Phones: the flame joins four other things in the bar (the name, the envelope, the language and
+   the menu), so the bar tightens a little to keep every one of them on screen down to 360px. */
+@media (max-width: 420px) {
+  .rh-bar .rh-actions {
+    gap: 4px;
+  }
+  .rh-bar .uz-header-shell {
+    padding-inline: 6px;
+  }
+  .uz-streak-btn[data-compact],
+  [dir="rtl"] .uz-streak-btn[data-compact] {
+    min-width: 0;
+    padding-inline: 8px;
+    gap: 2px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 380px) {
+  .rh-bar .rh-language-tool {
+    padding-inline: 4px;
+    gap: 5px;
+  }
+  .rh-bar .rh-burger {
+    width: 40px;
+  }
+}
+.uz-streak-btn[data-lit] {
+  color: #e8590c;
+  border-color: #ffd8bd;
+  background: linear-gradient(180deg, #fff 0%, #fff7f0 100%);
+}
+.uz-streak-btn:hover {
+  background: #f6f6f7;
+  border-color: #d9d9de;
+}
+.uz-streak-btn[data-lit]:hover {
+  background: #fff1e6;
+  border-color: #ffc59a;
+}
+.uz-streak-btn:active {
+  transform: scale(0.94);
+}
+.uz-streak-btn:focus-visible {
+  outline: 2px solid #181719;
+  outline-offset: 2px;
+}
+.uz-streak-count {
+  min-width: 0.6em;
+  font-variant-numeric: tabular-nums;
+}
+.uz-streak-btn[data-loading] .uz-streak-count {
+  width: 0.7em;
+  height: 0.9em;
+  border-radius: 4px;
+  background: #ececef;
+  animation: uz-streak-wait 1.2s ease-in-out infinite;
+}
+@keyframes uz-streak-wait {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.uz-streak-flame-wrap {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+}
+.uz-streak-btn[data-lit] .uz-flame {
+  filter: drop-shadow(0 1px 3px rgb(255 106 0 / 0.45));
+}
+
+/* The tap: the flame leaps, spins a little, and throws sparks. */
+.uz-streak-flame-wrap[data-pop] .uz-flame {
+  animation: uz-streak-leap 0.62s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@keyframes uz-streak-leap {
+  0% {
+    transform: scale(1) rotate(0);
+  }
+  30% {
+    transform: scale(1.55) translateY(-3px) rotate(-10deg);
+  }
+  55% {
+    transform: scale(0.9) rotate(6deg);
+  }
+  80% {
+    transform: scale(1.08) rotate(-2deg);
+  }
+  100% {
+    transform: scale(1) rotate(0);
+  }
+}
+.uz-streak-sparks {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+.uz-streak-sparks i {
+  position: absolute;
+  top: -2.5px;
+  left: -2.5px;
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: radial-gradient(circle, #fff4c2 0%, #ffb02e 55%, #ff5a1f 100%);
+  opacity: 0;
+  transform: rotate(var(--a)) translateY(0) scale(1);
+  animation: uz-streak-spark 0.6s ease-out forwards;
+}
+.uz-streak-sparks i:nth-child(odd) {
+  animation-delay: 0.04s;
+  width: 4px;
+  height: 4px;
+}
+@keyframes uz-streak-spark {
+  0% {
+    opacity: 1;
+    transform: rotate(var(--a)) translateY(-4px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(var(--a)) translateY(-24px) scale(0.3);
+  }
+}
+
+/* The flame's life: the outer flame sways and stretches from its base, the core bobs faster. */
+.uz-flame {
+  display: block;
+  overflow: visible;
+}
+.uz-flame-outer,
+.uz-flame-inner {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+.uz-flame.is-lit .uz-flame-outer {
+  animation: uz-flame-sway 1.7s ease-in-out infinite;
+}
+.uz-flame.is-lit .uz-flame-inner {
+  animation: uz-flame-core 1.15s ease-in-out infinite;
+}
+@keyframes uz-flame-sway {
+  0%,
+  100% {
+    transform: scale(1, 1) skewX(0deg);
+  }
+  25% {
+    transform: scale(1.04, 0.95) skewX(-3deg);
+  }
+  50% {
+    transform: scale(0.97, 1.05) skewX(2deg);
+  }
+  75% {
+    transform: scale(1.02, 0.98) skewX(-1deg);
+  }
+}
+@keyframes uz-flame-core {
+  0%,
+  100% {
+    transform: scale(1, 1) translateY(0);
+  }
+  40% {
+    transform: scale(0.9, 1.12) translateY(-0.6px);
+  }
+  70% {
+    transform: scale(1.06, 0.93) translateY(0.4px);
+  }
+}
+/* Unlit: a slow, faint breath, so it still looks alive but clearly out. */
+.uz-flame.is-out .uz-flame-outer {
+  animation: uz-flame-breath 3.2s ease-in-out infinite;
+}
+@keyframes uz-flame-breath {
+  50% {
+    transform: scale(1.03, 0.98);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uz-flame .uz-flame-outer,
+  .uz-flame .uz-flame-inner,
+  .uz-streak-flame-wrap[data-pop] .uz-flame,
+  .uz-streak-sparks i,
+  .uz-streak-btn[data-loading] .uz-streak-count {
+    animation: none !important;
+  }
+  .uz-streak-sparks {
+    display: none;
+  }
+}

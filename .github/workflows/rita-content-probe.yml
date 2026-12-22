@@ -206,7 +206,11 @@ jobs:
       - name: Show the answers on the run's summary page
         if: always()
         run: |
-          if [ -f study-helpers-report.md ]; then cat study-helpers-report.md >> "$GITHUB_STEP_SUMMARY"; fi
+          if [ -f study-helpers-report.md ]; then
+            cat study-helpers-report.md >> "$GITHUB_STEP_SUMMARY"
+            # Also in the log, which can be read where the summary page and artifacts cannot.
+            cat study-helpers-report.md
+          fi
       - name: Keep the answers
         if: always()
         uses: actions/upload-artifact@v4

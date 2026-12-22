@@ -3,6 +3,10 @@ import { useEffect, useRef, useState } from "react";
 import { SplashMark } from "@/components/language/LanguageSplash";
 import { SplashField } from "@/components/language/SplashField";
 import { introSound } from "@/components/rita-study/tech-sound";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
+
+type Ui = "en" | "ar";
+const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
 
 /** How long the word takes to come in; the lesson's lines and the heavy study page wait for it. */
 const DRAWN_MS = 1100;
@@ -45,7 +49,7 @@ export function LessonIntro({
   onRetry,
   onDone,
   backTo = "/rita-lessons",
-  backLabel = "رجوع للدروس",
+  backLabel,
 }: {
   /** What is known of the lesson (from the lessons list, then from its data); null if nothing yet. */
   lesson: IntroLesson | null;
@@ -63,6 +67,7 @@ export function LessonIntro({
   backTo?: "/rita-lessons" | "/admin";
   backLabel?: string;
 }) {
+  const ui = useUiLanguage();
   const [reduced] = useState(
     () =>
       typeof window !== "undefined" &&
@@ -176,7 +181,13 @@ export function LessonIntro({
       style={elapsed > 0 ? { ["--sp-t" as string]: `${elapsed}ms` } : undefined}
       role="status"
       aria-live="polite"
-      aria-label={error ? error : lesson ? `الدرس: ${lesson.title}` : "جاري فتح الدرس"}
+      aria-label={
+        error
+          ? error
+          : lesson
+            ? text(ui, `Lesson: ${lesson.title}`, `الدرس: ${lesson.title}`)
+            : text(ui, "Opening the lesson", "جاري فتح الدرس")
+      }
     >
       <SplashField origin={cube} quiet={words} offsetMs={elapsed} />
       <div ref={words} className="uz-splash-body">
@@ -184,23 +195,23 @@ export function LessonIntro({
         <span className="uz-splash-rule" aria-hidden="true" />
 
         {error ? (
-          <div className="uz-lintro-info is-shown" dir="rtl">
+          <div className="uz-lintro-info is-shown" dir={ui === "ar" ? "rtl" : "ltr"}>
             <p className="uz-lintro-error">{error}</p>
             <div className="uz-lintro-actions">
               {onRetry && (
                 <button type="button" className="uz-lintro-back is-primary" onClick={onRetry}>
-                  جرّب كمان مرة
+                  {text(ui, "Try again", "جرّب كمان مرة")}
                 </button>
               )}
               <Link to={backTo} className="uz-lintro-back">
-                {backLabel}
+                {backLabel ?? text(ui, "Back to the lessons", "رجوع للدروس")}
               </Link>
             </div>
           </div>
         ) : (
           lesson && (
             <div className={`uz-lintro-info${infoShown ? " is-shown" : ""}`} aria-hidden="true">
-              <p className="uz-lintro-label">الدرس</p>
+              <p className="uz-lintro-label">{text(ui, "Lesson", "الدرس")}</p>
               <p className="uz-lintro-title" dir="auto">
                 {lesson.title}
               </p>
@@ -225,8 +236,8 @@ export function LessonIntro({
             <span className="uz-lintro-bar">
               <span />
             </span>
-            <span className="uz-lintro-load-text" dir="rtl">
-              جاري تجهيز الدرس…
+            <span className="uz-lintro-load-text" dir={ui === "ar" ? "rtl" : "ltr"}>
+              {text(ui, "Getting the lesson ready…", "جاري تجهيز الدرس…")}
             </span>
           </div>
         )}

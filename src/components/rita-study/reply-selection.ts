@@ -4,6 +4,8 @@
 // can check that the one is inside the other. The free conversation reads its chat the same way,
 // with its own mark on every line, the learner's too (data-chat-line, FreeTalkEmith.tsx).
 
+import { uiText } from "../../lib/ui-language.ts";
+
 export type ReplySelection = {
   /** What the learner selected, spaces folded. */
   exact: string;
@@ -61,7 +63,12 @@ export function readReplySelection(
   if (!root.contains(range.startContainer) || !root.contains(range.endContainer)) return null;
   const start = answerOf(range.startContainer, scope);
   const end = answerOf(range.endContainer, scope);
-  if (!start || start !== end) return { problem: options.problem ?? "حدّد من رد واحد ليوزيوا." };
+  if (!start || start !== end)
+    return {
+      problem:
+        options.problem ??
+        uiText("Select from just one of Uzywa's answers.", "حدّد من رد واحد ليوزيوا."),
+    };
   const exact = textIn(start, range);
   if (!exact) return null;
   return {

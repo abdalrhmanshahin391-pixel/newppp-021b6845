@@ -21,6 +21,13 @@ export const RITA_V3_MODELS = {
   voice: "Huda",
 } as const;
 
+/**
+ * What a session row keeps as its proof of which voice pipeline ran. Learners can read their own
+ * rows (and their conversation export carries it), so it names the pipeline version, never the
+ * services or models behind it; those stay in RITA_V3_MODELS, on the server.
+ */
+export const RITA_V3_PUBLIC_PROOF = { pipeline: "uzywa-voice-v3" } as const;
+
 export const RITA_V3_AGENT = "ritajet-voice-v3";
 export const RITA_V3_SECRET_SET = "ritajet-voice-v3-secrets";
 export const RITA_V3_REGION = "eu-central";
@@ -455,6 +462,19 @@ export async function requireRitaV3Access(request: Request) {
       ),
     };
   }
+  // Calls (free conversation, lessons and book study by voice) are for subscribers only
+  // (src/lib/service-access.ts). Admins pass inside the check.
+  const { hasServiceAccess } = await import("@/lib/service-access.server");
+  if (!(await hasServiceAccess(ritaV3UserClient(auth.token), auth.userId))) {
+    const { SERVICE_LOCKED_CODE, SERVICE_LOCKED_TEXT } = await import("@/lib/service-access");
+    return {
+      ok: false as const,
+      response: Response.json(
+        { ok: false, code: SERVICE_LOCKED_CODE, message: SERVICE_LOCKED_TEXT },
+        { status: 402 },
+      ),
+    };
+  }
   return { ok: true as const, auth, allowance };
 }
 
@@ -485,7 +505,7 @@ export async function persistRitaV3Session(args: {
       conversation_id: args.conversationId ?? null,
       diagnostic_trace_id: args.traceId ?? null,
       model_proof: {
-        ...RITA_V3_MODELS,
+        ...RITA_V3_PUBLIC_PROOF,
         ...(args.traceId ? { diagnosticTraceId: args.traceId } : {}),
       },
     })

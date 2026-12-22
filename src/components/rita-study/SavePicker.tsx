@@ -1,12 +1,18 @@
 import { useId, useState } from "react";
 import { Loader2, Plus } from "lucide-react";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
 
-function errorText(cause: unknown) {
-  return cause instanceof Error && cause.message ? cause.message : "ما زبط الحفظ. جرّب مرة ثانية.";
+type Ui = "en" | "ar";
+const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
+
+function errorText(ui: Ui, cause: unknown) {
+  return cause instanceof Error && cause.message
+    ? cause.message
+    : text(ui, "Saving didn't work. Try again.", "ما زبط الحفظ. جرّب مرة ثانية.");
 }
 
 /**
- * A picker with "+ new" beside it: choosing «جديدة» turns it into a name field. Also used by the
+ * A picker with "+ new" beside it: choosing "new" turns it into a name field. Also used by the
  * free conversation's card place (CardPlacePicker).
  */
 export function Picker({
@@ -28,6 +34,7 @@ export function Picker({
   onChoose: (id: string) => void;
   onCreate: (name: string) => Promise<void> | void;
 }) {
+  const ui = useUiLanguage();
   const id = useId();
   const [making, setMaking] = useState(false);
   const [name, setName] = useState("");
@@ -43,7 +50,7 @@ export function Picker({
       setName("");
       setMaking(false);
     } catch (cause) {
-      setProblem(errorText(cause));
+      setProblem(errorText(ui, cause));
     } finally {
       setBusy(false);
     }
@@ -78,14 +85,18 @@ export function Picker({
             disabled={!name.trim() || busy}
             onClick={() => void create()}
           >
-            {busy ? <Loader2 size={15} className="animate-spin" aria-hidden="true" /> : "أضف"}
+            {busy ? (
+              <Loader2 size={15} className="animate-spin" aria-hidden="true" />
+            ) : (
+              text(ui, "Add", "أضف")
+            )}
           </button>
           <button
             type="button"
             className="rita-btn rita-btn-quiet rita-btn-sm"
             onClick={() => setMaking(false)}
           >
-            إلغاء
+            {text(ui, "Cancel", "إلغاء")}
           </button>
         </div>
       ) : (
@@ -96,7 +107,9 @@ export function Picker({
             disabled={disabled}
             onChange={(event) => onChoose(event.target.value)}
           >
-            <option value="">{options.length ? "اختار…" : "ما في لسا"}</option>
+            <option value="">
+              {options.length ? text(ui, "Choose…", "اختار…") : text(ui, "None yet", "ما في لسا")}
+            </option>
             {options.map((option) => (
               <option key={option.id} value={option.id}>
                 {option.name}

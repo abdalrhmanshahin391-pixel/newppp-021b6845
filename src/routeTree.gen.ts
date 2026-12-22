@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as BooksRouteImport } from './routes/books'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CopyrightRouteImport } from './routes/copyright'
 import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as GamesRouteImport } from './routes/games'
 import { Route as LockedRouteImport } from './routes/locked'
@@ -45,10 +46,12 @@ import { Route as AdminAiKeysRouteImport } from './routes/admin.ai-keys'
 import { Route as AdminBooksRouteImport } from './routes/admin.books'
 import { Route as AdminClipsRouteImport } from './routes/admin.clips'
 import { Route as AdminCurriculaRouteImport } from './routes/admin.curricula'
+import { Route as AdminEmithModelsRouteImport } from './routes/admin.emith-models'
+import { Route as AdminEmithUsageRouteImport } from './routes/admin.emith-usage'
 import { Route as AdminGroupsRouteImport } from './routes/admin.groups'
 import { Route as AdminLanguagesRouteImport } from './routes/admin.languages'
-import { Route as AdminNotificationsRouteImport } from './routes/admin.notifications'
 import { Route as AdminNewsRouteImport } from './routes/admin.news'
+import { Route as AdminNotificationsRouteImport } from './routes/admin.notifications'
 import { Route as AdminOffersRouteImport } from './routes/admin.offers'
 import { Route as AdminPeopleRouteImport } from './routes/admin.people'
 import { Route as AdminPlansRouteImport } from './routes/admin.plans'
@@ -132,6 +135,11 @@ const BooksRoute = BooksRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CopyrightRoute = CopyrightRouteImport.update({
+  id: '/copyright',
+  path: '/copyright',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
@@ -296,6 +304,16 @@ const AdminCurriculaRoute = AdminCurriculaRouteImport.update({
   path: '/admin/curricula',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminEmithModelsRoute = AdminEmithModelsRouteImport.update({
+  id: '/admin/emith-models',
+  path: '/admin/emith-models',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminEmithUsageRoute = AdminEmithUsageRouteImport.update({
+  id: '/admin/emith-usage',
+  path: '/admin/emith-usage',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AdminGroupsRoute = AdminGroupsRouteImport.update({
   id: '/admin/groups',
   path: '/admin/groups',
@@ -306,14 +324,14 @@ const AdminLanguagesRoute = AdminLanguagesRouteImport.update({
   path: '/admin/languages',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AdminNotificationsRoute = AdminNotificationsRouteImport.update({
-  id: '/admin/notifications',
-  path: '/admin/notifications',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const AdminNewsRoute = AdminNewsRouteImport.update({
   id: '/admin/news',
   path: '/admin/news',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminNotificationsRoute = AdminNotificationsRouteImport.update({
+  id: '/admin/notifications',
+  path: '/admin/notifications',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminOffersRoute = AdminOffersRouteImport.update({
@@ -645,6 +663,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/books': typeof BooksRoute
   '/contact': typeof ContactRoute
+  '/copyright': typeof CopyrightRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/games': typeof GamesRoute
   '/locked': typeof LockedRoute
@@ -676,10 +695,12 @@ export interface FileRoutesByFullPath {
   '/admin/books': typeof AdminBooksRoute
   '/admin/clips': typeof AdminClipsRoute
   '/admin/curricula': typeof AdminCurriculaRoute
+  '/admin/emith-models': typeof AdminEmithModelsRoute
+  '/admin/emith-usage': typeof AdminEmithUsageRoute
   '/admin/groups': typeof AdminGroupsRoute
   '/admin/languages': typeof AdminLanguagesRoute
-  '/admin/notifications': typeof AdminNotificationsRoute
   '/admin/news': typeof AdminNewsRoute
+  '/admin/notifications': typeof AdminNotificationsRoute
   '/admin/offers': typeof AdminOffersRoute
   '/admin/people': typeof AdminPeopleRoute
   '/admin/plans': typeof AdminPlansRoute
@@ -751,6 +772,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/books': typeof BooksRoute
   '/contact': typeof ContactRoute
+  '/copyright': typeof CopyrightRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/games': typeof GamesRoute
   '/locked': typeof LockedRoute
@@ -781,10 +803,12 @@ export interface FileRoutesByTo {
   '/admin/books': typeof AdminBooksRoute
   '/admin/clips': typeof AdminClipsRoute
   '/admin/curricula': typeof AdminCurriculaRoute
+  '/admin/emith-models': typeof AdminEmithModelsRoute
+  '/admin/emith-usage': typeof AdminEmithUsageRoute
   '/admin/groups': typeof AdminGroupsRoute
   '/admin/languages': typeof AdminLanguagesRoute
-  '/admin/notifications': typeof AdminNotificationsRoute
   '/admin/news': typeof AdminNewsRoute
+  '/admin/notifications': typeof AdminNotificationsRoute
   '/admin/offers': typeof AdminOffersRoute
   '/admin/people': typeof AdminPeopleRoute
   '/admin/plans': typeof AdminPlansRoute
@@ -857,6 +881,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/books': typeof BooksRoute
   '/contact': typeof ContactRoute
+  '/copyright': typeof CopyrightRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/games': typeof GamesRoute
   '/locked': typeof LockedRoute
@@ -888,10 +913,12 @@ export interface FileRoutesById {
   '/admin/books': typeof AdminBooksRoute
   '/admin/clips': typeof AdminClipsRoute
   '/admin/curricula': typeof AdminCurriculaRoute
+  '/admin/emith-models': typeof AdminEmithModelsRoute
+  '/admin/emith-usage': typeof AdminEmithUsageRoute
   '/admin/groups': typeof AdminGroupsRoute
   '/admin/languages': typeof AdminLanguagesRoute
-  '/admin/notifications': typeof AdminNotificationsRoute
   '/admin/news': typeof AdminNewsRoute
+  '/admin/notifications': typeof AdminNotificationsRoute
   '/admin/offers': typeof AdminOffersRoute
   '/admin/people': typeof AdminPeopleRoute
   '/admin/plans': typeof AdminPlansRoute
@@ -965,6 +992,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/books'
     | '/contact'
+    | '/copyright'
     | '/forgot-password'
     | '/games'
     | '/locked'
@@ -996,10 +1024,12 @@ export interface FileRouteTypes {
     | '/admin/books'
     | '/admin/clips'
     | '/admin/curricula'
+    | '/admin/emith-models'
+    | '/admin/emith-usage'
     | '/admin/groups'
     | '/admin/languages'
-    | '/admin/notifications'
     | '/admin/news'
+    | '/admin/notifications'
     | '/admin/offers'
     | '/admin/people'
     | '/admin/plans'
@@ -1071,6 +1101,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/books'
     | '/contact'
+    | '/copyright'
     | '/forgot-password'
     | '/games'
     | '/locked'
@@ -1101,10 +1132,12 @@ export interface FileRouteTypes {
     | '/admin/books'
     | '/admin/clips'
     | '/admin/curricula'
+    | '/admin/emith-models'
+    | '/admin/emith-usage'
     | '/admin/groups'
     | '/admin/languages'
-    | '/admin/notifications'
     | '/admin/news'
+    | '/admin/notifications'
     | '/admin/offers'
     | '/admin/people'
     | '/admin/plans'
@@ -1176,6 +1209,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/books'
     | '/contact'
+    | '/copyright'
     | '/forgot-password'
     | '/games'
     | '/locked'
@@ -1207,10 +1241,12 @@ export interface FileRouteTypes {
     | '/admin/books'
     | '/admin/clips'
     | '/admin/curricula'
+    | '/admin/emith-models'
+    | '/admin/emith-usage'
     | '/admin/groups'
     | '/admin/languages'
-    | '/admin/notifications'
     | '/admin/news'
+    | '/admin/notifications'
     | '/admin/offers'
     | '/admin/people'
     | '/admin/plans'
@@ -1283,6 +1319,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   BooksRoute: typeof BooksRoute
   ContactRoute: typeof ContactRoute
+  CopyrightRoute: typeof CopyrightRoute
   ForgotPasswordRoute: typeof ForgotPasswordRoute
   GamesRoute: typeof GamesRoute
   LockedRoute: typeof LockedRoute
@@ -1314,10 +1351,12 @@ export interface RootRouteChildren {
   AdminBooksRoute: typeof AdminBooksRoute
   AdminClipsRoute: typeof AdminClipsRoute
   AdminCurriculaRoute: typeof AdminCurriculaRoute
+  AdminEmithModelsRoute: typeof AdminEmithModelsRoute
+  AdminEmithUsageRoute: typeof AdminEmithUsageRoute
   AdminGroupsRoute: typeof AdminGroupsRoute
   AdminLanguagesRoute: typeof AdminLanguagesRoute
-  AdminNotificationsRoute: typeof AdminNotificationsRoute
   AdminNewsRoute: typeof AdminNewsRoute
+  AdminNotificationsRoute: typeof AdminNotificationsRoute
   AdminOffersRoute: typeof AdminOffersRoute
   AdminPeopleRoute: typeof AdminPeopleRoute
   AdminPlansRoute: typeof AdminPlansRoute
@@ -1406,6 +1445,13 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/copyright': {
+      id: '/copyright'
+      path: '/copyright'
+      fullPath: '/copyright'
+      preLoaderRoute: typeof CopyrightRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/forgot-password': {
@@ -1632,6 +1678,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminCurriculaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin/emith-models': {
+      id: '/admin/emith-models'
+      path: '/admin/emith-models'
+      fullPath: '/admin/emith-models'
+      preLoaderRoute: typeof AdminEmithModelsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/emith-usage': {
+      id: '/admin/emith-usage'
+      path: '/admin/emith-usage'
+      fullPath: '/admin/emith-usage'
+      preLoaderRoute: typeof AdminEmithUsageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/admin/groups': {
       id: '/admin/groups'
       path: '/admin/groups'
@@ -1646,18 +1706,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminLanguagesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/admin/notifications': {
-      id: '/admin/notifications'
-      path: '/admin/notifications'
-      fullPath: '/admin/notifications'
-      preLoaderRoute: typeof AdminNotificationsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/admin/news': {
       id: '/admin/news'
       path: '/admin/news'
       fullPath: '/admin/news'
       preLoaderRoute: typeof AdminNewsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/notifications': {
+      id: '/admin/notifications'
+      path: '/admin/notifications'
+      fullPath: '/admin/notifications'
+      preLoaderRoute: typeof AdminNotificationsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/offers': {
@@ -2138,6 +2198,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   BooksRoute: BooksRoute,
   ContactRoute: ContactRoute,
+  CopyrightRoute: CopyrightRoute,
   ForgotPasswordRoute: ForgotPasswordRoute,
   GamesRoute: GamesRoute,
   LockedRoute: LockedRoute,
@@ -2170,10 +2231,12 @@ const rootRouteChildren: RootRouteChildren = {
   AdminBooksRoute: AdminBooksRoute,
   AdminClipsRoute: AdminClipsRoute,
   AdminCurriculaRoute: AdminCurriculaRoute,
+  AdminEmithModelsRoute: AdminEmithModelsRoute,
+  AdminEmithUsageRoute: AdminEmithUsageRoute,
   AdminGroupsRoute: AdminGroupsRoute,
   AdminLanguagesRoute: AdminLanguagesRoute,
-  AdminNotificationsRoute: AdminNotificationsRoute,
   AdminNewsRoute: AdminNewsRoute,
+  AdminNotificationsRoute: AdminNotificationsRoute,
   AdminOffersRoute: AdminOffersRoute,
   AdminPeopleRoute: AdminPeopleRoute,
   AdminPlansRoute: AdminPlansRoute,

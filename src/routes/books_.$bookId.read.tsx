@@ -1,7 +1,7 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowRight, Loader2 } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import type { OpenStage } from "@/components/books/mine/my-book-pdf";
 import type { MyBookSource } from "@/components/books/mine/my-book-source";
 import { BookOpening } from "@/components/books/reader/BookOpening";
@@ -103,8 +103,13 @@ function ReaderRoute() {
     [book.data, source],
   );
 
-  if (fromPdf && reader && source && start !== null && user)
-    return (
+  // The opening screen stays over the reader until it has had its moment (BookOpening.tsx):
+  // "on" while it shows alone, "reveal" while it fades with the reader underneath, then "off".
+  const [veil, setVeil] = useState<"on" | "reveal" | "off">("on");
+  useEffect(() => setVeil("on"), [bookId]);
+
+  const readerView =
+    fromPdf && reader && source && start !== null && user ? (
       <BookReader
         key={bookId}
         book={reader}
@@ -113,9 +118,7 @@ function ReaderRoute() {
         resumed={resumed}
         source={source}
       />
-    );
-  if (!fromPdf && book.data && book.data.prepared && start !== null && user)
-    return (
+    ) : !fromPdf && book.data && book.data.prepared && start !== null && user ? (
       <BookReader
         key={bookId}
         book={book.data}
@@ -123,7 +126,7 @@ function ReaderRoute() {
         startPage={start}
         resumed={resumed}
       />
-    );
+    ) : null;
 
   const message = book.isError
     ? lt(
@@ -138,30 +141,41 @@ function ReaderRoute() {
             "I couldn't open the book's file. Check your connection and try again.",
           )
         : "";
-  if (!message && fromPdf)
-    return <BookOpening title={book.data?.title ?? ""} status={openingLine(stage)} />;
+
+  // One shape throughout (the reader first), so the reader is never mounted twice.
+  if (!message)
+    return (
+      <>
+        {veil !== "on" && readerView}
+        {(veil !== "off" || !readerView) && (
+          <BookOpening
+            key={bookId}
+            ar={lt("ar", "en") === "ar"}
+            title={book.data?.title ?? ""}
+            status={openingLine(stage)}
+            share={stage?.step === "file" ? stage.share : null}
+            rtlBook={book.data?.language === "ar"}
+            ready={Boolean(readerView)}
+            onReveal={() => setVeil("reveal")}
+            onGone={() => setVeil("off")}
+          />
+        )}
+      </>
+    );
 
   return (
     <div
       className="edith-premium grid min-h-[100dvh] place-items-center bg-[#f4f4f8] p-6 text-[var(--pp-ink)]"
       dir="rtl"
     >
-      {message ? (
-        <div className="grid max-w-sm justify-items-center gap-4 text-center">
-          <p className="text-[16px]">{message}</p>
-          <div className="flex flex-wrap justify-center gap-2">
-            <Link to="/books" className="rita-btn rita-btn-soft gap-2">
-              <ArrowRight size={15} aria-hidden="true" /> {lt("المكتبة", "Library")}
-            </Link>
-          </div>
+      <div className="grid max-w-sm justify-items-center gap-4 text-center">
+        <p className="text-[16px]">{message}</p>
+        <div className="flex flex-wrap justify-center gap-2">
+          <Link to="/books" className="rita-btn rita-btn-soft gap-2">
+            <ArrowRight size={15} aria-hidden="true" /> {lt("المكتبة", "Library")}
+          </Link>
         </div>
-      ) : (
-        <Loader2
-          size={24}
-          className="animate-spin text-[var(--pp-muted)]"
-          aria-label={lt("جاري فتح الكتاب", "Opening the book")}
-        />
-      )}
+      </div>
     </div>
   );
 }

@@ -22,11 +22,16 @@ import { LanguageProvider } from "@/components/LanguageProvider";
 import { LearningLanguageScope } from "@/components/language/LearningLanguageScope";
 import { SiteFooter } from "@/components/SiteFooter";
 import { LanguageSplashGate } from "@/components/language/LanguageSplashGate";
+import { AutoLearningLanguage } from "@/components/language/AutoLearningLanguage";
 import { useAuth } from "@/hooks/useAuth";
 import { setAuthNavigator } from "@/lib/auth-dialog";
 import { DeferredOverlays } from "@/components/DeferredOverlays";
 import { AnnouncementBar } from "@/components/AnnouncementBar";
+import { TourLauncher } from "@/components/tour/TourStrip";
+import { CookieConsentGate } from "@/components/cookies/CookieConsentGate";
+import { EmithTipsGate } from "@/components/tips/EmithTipsGate";
 import { LearnerViewBar } from "@/components/LearnerViewBar";
+import { ServiceGate, ServiceUpgradeDialog } from "@/components/plan/ServiceLock";
 import { ACTUAL_SIGNIN_EVENT } from "@/lib/actual-signin";
 import { alwaysMotionBootScript } from "@/lib/always-motion";
 import { SITE_NAME, siteUrl } from "@/lib/site";
@@ -147,7 +152,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "dns-prefetch", href: "https://cdn.paddle.com" },
       // The site's Arabic face (regular), so Arabic text does not first show in the system font.
       // Only for a page shown in Arabic: elsewhere it is 72 KB fetched early that nothing uses.
       ...(loaderData?.language === "ar"
@@ -390,7 +394,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <ThemeProvider>
-        <LanguageProvider initialLang={boot?.language}>
+        <LanguageProvider>
           <PresenceTracker />
           <LearningLanguageScope />
           <DeviceTracker />
@@ -398,12 +402,20 @@ function RootComponent() {
           {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
           <NavigationBar />
           <AppScope>
-            <Outlet />
+            {/* Service pages are for subscribers; everyone else sees a note pointing to the plans. */}
+            <ServiceGate>
+              <Outlet />
+            </ServiceGate>
           </AppScope>
           <GlobalFooter />
           <DeferredOverlays />
+          <TourLauncher />
+          <CookieConsentGate />
+          <EmithTipsGate />
           <LearnerViewBar />
+          <ServiceUpgradeDialog />
           <LanguageSplashGate />
+          <AutoLearningLanguage />
         </LanguageProvider>
       </ThemeProvider>
     </QueryClientProvider>
@@ -479,9 +491,13 @@ function DeviceTracker() {
         ]);
         const { data } = await supabase.auth.getSession();
         if (!data.session || cancelled) return;
-        void supabase.from("user_login_events").insert({ user_id: data.session.user.id }).then(
-          () => {}, () => {},
-        );
+        void supabase
+          .from("user_login_events")
+          .insert({ user_id: data.session.user.id })
+          .then(
+            () => {},
+            () => {},
+          );
         const deviceId = getOrCreateDeviceId();
         const res = await recordDevice({ data: { deviceId } }).catch(() => null);
         if (cancelled) return;
@@ -500,7 +516,9 @@ function DeviceTracker() {
       }
     }
 
-    const onSignIn = () => { void ping(); };
+    const onSignIn = () => {
+      void ping();
+    };
     window.addEventListener(ACTUAL_SIGNIN_EVENT, onSignIn);
 
     return () => {

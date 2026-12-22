@@ -38,7 +38,7 @@ export function prepareWordAudio(path: string): Promise<AudioBuffer | null> {
   return job;
 }
 
-const SPEECH_TAG: Record<string, string> = { en: "en-US", de: "de-DE" };
+const SPEECH_TAG: Record<string, string> = { en: "en-US", de: "de-DE", fr: "fr-FR" };
 
 function browserSay(text: string, language: string, slow: boolean) {
   if (typeof window === "undefined" || !("speechSynthesis" in window) || !text) return;

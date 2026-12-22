@@ -20,6 +20,7 @@ const STUBS = {
   "@/lib/auth-dialog": `export const openWelcome=()=>{};`,
   "@/hooks/usePlan": `export const usePlan=()=>({data:{plan:{max_flashcards:200,max_ai_questions:50,max_summaries:10,max_todo_tasks:100,max_calendar_items:100,max_groups:3},usage:{flashcards:150,ai_questions:48,summaries:10,todo_tasks:5,calendar_items:3,groups:0},grants:{},offer_name:'Study offer',offer_expires_at:new Date(Date.now()+5*86400000).toISOString()},planName:'Free',isAdmin:false});`,
   "@/hooks/useVoiceTime": `export const useVoiceTime=()=>({seconds:240,isError:false,data:{resetsAt:'2026-12-01T00:00:00Z',limitSeconds:600,unlimited:false,period:'2026-11'}});`,
+  "@/hooks/useDailyStreak": `export const useDailyStreak=()=>({data:{today:'2026-12-19',days:['2026-12-18','2026-12-19'],current:2,best:2,activeToday:true,celebrate:null,tracked:true},isPending:false,isError:false,refetch:()=>{}});`,
   "@/hooks/useGroqRequests": `export const useGroqRequests=()=>({isError:false,data:{unlimited:false,plan:'uzyra',used:120,limit:1000,left:880,period:'2026-11',resetsAt:'2026-12-01T00:00:00Z'}});`,
   "@/hooks/useEmithPack": `export const useEmithPack=()=>({pack:{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD'},href:'/checkout?pack=emith_250'});`,
   "@/hooks/useLearningLanguage": `export const VOICE_SESSION_ERROR='voice-session';
@@ -106,6 +107,17 @@ const server = createServer(async (req, res) => {
     res.setHeader("Content-Type", extname(asset.path) === ".svg" ? "image/svg+xml" : "image/webp");
     return res.end(asset.contents);
   }
+  // Emith's picture (the account button) is a public file, not part of the bundle.
+  if (/^\/media\/[\w/.-]+\.webp$/.test(url.pathname) && !url.pathname.includes("..")) {
+    try {
+      const body = await readFile(resolve(root, "public", "." + url.pathname));
+      res.setHeader("Content-Type", "image/webp");
+      return res.end(body);
+    } catch {
+      res.statusCode = 404;
+      return res.end();
+    }
+  }
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   const ar = url.searchParams.get("lang") === "ar";
   const anon = url.searchParams.get("anon") === "1";
@@ -125,6 +137,36 @@ const engine = process.env.BROWSER || "chromium";
 const browser = await pw[engine].launch({ headless: true });
 const errors = [];
 const results = [];
+
+/** A screenshot, also printed small into the log with PRINT_PREVIEW=1 (no artifact download). */
+async function shot(page, name) {
+  await page.screenshot({ path: resolve(out, engine + "-" + name + ".png") });
+  if (process.env.PRINT_PREVIEW && engine === "chromium") {
+    const jpg = await page.screenshot({
+      type: "jpeg",
+      quality: 70,
+      clip: { x: name.startsWith("rtl") ? 0 : 780, y: 0, width: 500, height: 520 },
+    });
+    console.log(`PREVIEW ${name} ${jpg.toString("base64")}`);
+  }
+}
+
+/** The account menu (Dec 18 2026): the books page's black, Emith's head, «Hello, name», the role. */
+async function accountLook(page) {
+  return page.evaluate(() => {
+    const host = document.querySelector('.uz-mp-host[data-menu="account"]');
+    const box = host?.querySelector(".uz-mp-box");
+    const pane = host?.querySelector('[data-mp-pane="account"]');
+    const img = document.querySelector(".rh-avatar-btn .rh-emith img");
+    return {
+      background: box ? getComputedStyle(box).backgroundColor : null,
+      name: pane?.querySelector(".rh-who-name")?.textContent ?? null,
+      role: pane?.querySelector(".rh-badge")?.textContent ?? null,
+      itemColour: pane ? getComputedStyle(pane.querySelector(".rh-item")).color : null,
+      emith: Boolean(img && img.complete && img.naturalWidth > 0),
+    };
+  });
+}
 
 /** Every element of the bar and its menus that is not ink, white or grey. */
 async function colourOffenders(page) {
@@ -146,6 +188,7 @@ async function colourOffenders(page) {
       for (const el of [rootEl, ...rootEl.querySelectorAll("*")]) {
         if (el.closest(".rh-avatar")) continue; // a person's picture or initial colour
         if (el.closest(".uz-inbox-badge")) continue; // the inbox's red count (the owner asked for red)
+        if (el.closest(".uz-streak-btn")) continue; // the streak's flame (the owner asked for fire)
         const cs = getComputedStyle(el);
         if (cs.visibility === "hidden" || cs.display === "none") continue;
         const rect = el.getBoundingClientRect();
@@ -337,8 +380,14 @@ try {
       Math.abs(account.right - (trigger.x + trigger.width)) < 3,
       "hangs from the trigger's right edge",
     );
-    await page.screenshot({ path: resolve(out, engine + "-account.png") });
+    await shot(page, "account");
     assert.deepEqual(await colourOffenders(page), [], "the account menu has no colour");
+    const look = await accountLook(page);
+    assert.equal(look.background, "rgb(12, 12, 16)", "the account menu is the books page's black");
+    assert.equal(look.itemColour, "rgb(255, 255, 255)", "its words are white");
+    assert.equal(look.name, "Hello, Sara Ahmad", "it greets the learner by name");
+    assert.equal(look.role, "Admin", "and says whether they are an admin");
+    assert.ok(look.emith, "the account picture is Emith");
 
     // Pressing outside closes it.
     await page.mouse.click(200, 600);
@@ -400,8 +449,9 @@ try {
       "hangs from the trigger's left edge (or the margin)",
     );
     assert.ok(box.right <= 1280, "inside the screen");
-    await page.screenshot({ path: resolve(out, engine + "-rtl-account.png") });
+    await shot(page, "rtl-account");
     assert.deepEqual(await colourOffenders(page), [], "the Arabic account menu has no colour");
+    assert.equal((await accountLook(page)).name, "مرحبا، Sara Ahmad", "the Arabic greeting");
     await page.locator(".rh-credits-chip").hover();
     await page.waitForTimeout(900);
     assert.deepEqual((await state(page)).panes, ["credits*"]);

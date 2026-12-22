@@ -106,7 +106,8 @@ export type LearningLanguageState = {
   ready: boolean;
   pending: string | null;
   error: string | null;
-  setLanguage: (code: string) => Promise<boolean>;
+  /** `quiet` skips the «Now learning» splash (the automatic first language). */
+  setLanguage: (code: string, options?: { quiet?: boolean }) => Promise<boolean>;
 };
 
 export function useLearningLanguage(): LearningLanguageState {
@@ -130,7 +131,7 @@ export function useLearningLanguage(): LearningLanguageState {
   const schemaReady = columnPresent;
 
   const setLanguage = useCallback(
-    async (next: string) => {
+    async (next: string, options?: { quiet?: boolean }) => {
       if (!uid || pending || next === code) return false;
       if (isVoiceSessionActive()) {
         setError(VOICE_SESSION_ERROR);
@@ -146,7 +147,7 @@ export function useLearningLanguage(): LearningLanguageState {
           await refreshAuthProfile();
         }
         writeDevice(uid, next);
-        showLanguageSplash(code, next);
+        if (!options?.quiet) showLanguageSplash(code, next);
         return true;
       } catch (cause) {
         setError(cause instanceof Error ? cause.message : "Could not change the language.");

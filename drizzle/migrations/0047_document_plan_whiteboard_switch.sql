@@ -1,0 +1,1 @@
+COMMENT ON COLUMN public.plans.feature_whiteboard IS 'Whether the plan includes whiteboard explanations. True by default; false on the Uzywa Lite plans (study_3m, study_7m, study_12m).';

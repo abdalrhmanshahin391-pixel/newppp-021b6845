@@ -36,6 +36,19 @@ The keys end in _ar for historical reasons, but every value is in ENGLISH, never
 - tip_ar: one short English sentence about the hardest sound, or an empty string.
 Never add anything outside the JSON.`;
 
+/** The window in a French lesson: the same rules, about French. */
+function phrasePrompt(learner: "ar" | "en" | undefined, learning: "fr" | undefined): string {
+  const prompt = learner === "en" ? SYSTEM_EN : SYSTEM;
+  if (learning !== "fr") return prompt;
+  return prompt
+    .replace("learners of German and English", "learners of French")
+    .replace("learners of German", "learners of French")
+    .replace('"lang":"de"|"en"|"other"', '"lang":"en"|"other"')
+    .replace("(de = German, en = English)", "(en = English, other = French or anything else)")
+    .replace("Guten Morgen -> غوتن مورغن", "Bonjour -> بونجور")
+    .replace("Guten Morgen -> GOO-ten MOR-gen", "Bonjour -> bohn-ZHOOR");
+}
+
 const hits = new Map<string, number[]>();
 const LIMIT = 30;
 const WINDOW_MS = 60_000;
@@ -48,6 +61,8 @@ export const explainPhrase = createServerFn({ method: "POST" })
         text: z.string().trim().min(1).max(400),
         context: z.string().trim().max(2400).optional(),
         learner: z.enum(["ar", "en"]).optional(),
+        /** Set in a French lesson; German and English need no word about it. */
+        learning: z.enum(["fr"]).optional(),
       })
       .parse(data),
   )
@@ -56,6 +71,8 @@ export const explainPhrase = createServerFn({ method: "POST" })
       data,
       context,
     }): Promise<{ ok: true; explanation: PhraseExplanation } | { ok: false; reason: string }> => {
+      // Subscribers only (src/lib/service-access.ts).
+      await (await import("@/lib/service-access.server")).assertServiceAccess(context);
       const phrase = cleanPhrase(data.text).slice(0, MAX_PHRASE_CHARS);
       if (!phrase) return { ok: false, reason: "empty" };
       if (!allowRequest(hits, context.userId, Date.now(), LIMIT, WINDOW_MS)) {
@@ -101,7 +118,7 @@ export const explainPhrase = createServerFn({ method: "POST" })
             body: JSON.stringify({
               model: provider.model,
               messages: [
-                { role: "system", content: data.learner === "en" ? SYSTEM_EN : SYSTEM },
+                { role: "system", content: phrasePrompt(data.learner, data.learning) },
                 {
                   role: "user",
                   content: JSON.stringify({ phrase, context: data.context || undefined }),

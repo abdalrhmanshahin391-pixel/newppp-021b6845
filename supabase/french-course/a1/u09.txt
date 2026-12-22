@@ -1,0 +1,207 @@
+@unit 9 | البيت | The home
+
+@words W1 | البيت والغرف | The home and its rooms
+une maison | بيت | house | C'est une maison ancienne. | هذا بيت قديم. | It's an old house. | 🏠
+un appartement | شقة | flat | Mon appartement est au troisième étage. | شقتي في الطابق الثالث. | My flat is on the third floor. | 🏢
+une pièce | غرفة (من غرف البيت) | room (of a home) | Il y a une pièce vide. | توجد غرفة فارغة. | There is an empty room. | 🚪
+une chambre | غرفة نوم | bedroom | Ma chambre est calme. | غرفة نومي هادئة. | My bedroom is quiet. | 🛏️
+la cuisine | المطبخ | kitchen | Maman est dans la cuisine. | أمي في المطبخ. | Mum is in the kitchen. | 🍳
+le salon | غرفة الجلوس | living room | On regarde la télé dans le salon. | نشاهد التلفاز في غرفة الجلوس. | We watch TV in the living room. | 🛋️
+la salle de bains | الحمّام | bathroom | La salle de bains est petite. | الحمّام صغير. | The bathroom is small. | 🛁
+les toilettes | المرحاض | toilet | Où sont les toilettes ? | أين المرحاض؟ | Where is the toilet? | 🚻
+un balcon | شرفة | balcony | Il y a un balcon. | توجد شرفة. | There is a balcony. | 🪴
+un jardin | حديقة | garden | Ils ont un jardin. | عندهم حديقة. | They have a garden. | 🌳
+un étage | طابق | floor, storey | La maison a un étage. | للبيت طابق. | The house has an upper floor. | 🪜
+un ascenseur | مصعد | lift | Est-ce qu'il y a un ascenseur ? | هل يوجد مصعد؟ | Is there a lift? | 🛗
+* J'habite dans un petit {appartement}. | أسكن في شقة صغيرة. | I live in a small flat.
+* Il y a trois {chambres} et un salon. | توجد ثلاث غرف نوم وغرفة جلوس. | There are three bedrooms and a living room.
+* Le {loyer} est de 500 euros. | الإيجار 500 يورو. | The rent is 500 euros.
+* La cuisine est à {gauche} de l'entrée. | المطبخ على يسار المدخل. | The kitchen is to the left of the entrance.
+* C'est au deuxième {étage}. | في الطابق الثاني. | It's on the second floor.
+* Le quartier est {calme}. | الحي هادئ. | The neighbourhood is quiet.
+
+@lesson S1 | Mon appartement | شقتي | My flat
+intro | نصف البيت: كم غرفة، وفي أي طابق، وكم الإيجار. | We describe a home: how many rooms, which floor and how much the rent is.
+sum | J'habite au deuxième étage. Il y a trois pièces. Le loyer est de… | J'habite au deuxième étage. Il y a trois pièces. Le loyer est de…
+# J'habite au deuxième étage. | أسكن في الطابق الثاني | I live on the second floor
+rule | الترتيب: premier (1)، deuxième (2)، troisième (3)، quatrième (4). مع étage: au deuxième étage. | Order: premier (1st), deuxième (2nd), troisième (3rd), quatrième (4th). With étage: au deuxième étage.
+rule | الطابق الأرضي = le rez-de-chaussée: J'habite au rez-de-chaussée. | Ground floor = le rez-de-chaussée: J'habite au rez-de-chaussée.
+- au premier étage | في الطابق الأول | on the first floor
+- au rez-de-chaussée | في الطابق الأرضي | on the ground floor
+- C'est grand et clair. | هو كبير ومضيء. | It's big and bright.
+- C'est près du centre. | قريب من المركز. | It's near the centre.
+- C'est loin du centre. | بعيد عن المركز. | It's far from the centre.
+> J'habite dans un immeuble de cinq étages. | أسكن في عمارة من خمسة طوابق. | I live in a five-storey building.
+> Notre appartement est grand et clair. | شقتنا كبيرة ومضيئة. | Our flat is big and bright.
+? J'habite au troisième ___. | étage / pièce / chambre | étage = طابق. | étage = floor.
+? Un, deux : premier, ___. | deuxième / deux / douzième | 2 = deuxième. | 2nd = deuxième.
+? L'appartement est près ___ centre. | du / de / de la | de + le = du. | de + le = du.
+? C'est loin ___ gare. | de la / du / des | gare مؤنث: de la. | gare is feminine: de la.
+? Il y a trois ___ dans l'appartement : le salon et deux chambres. | pièces / étages / jardins | الغرف كلها = pièces. | All the rooms = pièces.
+? Il n'y a pas d'escalier, j'habite au ___. | rez-de-chaussée / dernier étage / troisième étage | بلا درج: الطابق الأرضي. | No stairs: the ground floor.
+# L'appartement est à louer ? | هل الشقة للإيجار؟ | Is the flat for rent?
+rule | louer = يستأجر أو يؤجّر. le loyer = الإيجار. à louer = للإيجار. | louer = to rent. le loyer = the rent. à louer = for rent.
+rule | أسئلة مفيدة: Le loyer est de combien ? Il y a un ascenseur ? C'est meublé ? | Useful questions: Le loyer est de combien ? Il y a un ascenseur ? C'est meublé ?
+- à louer | للإيجار | for rent
+- Le loyer est de combien ? | كم الإيجار؟ | How much is the rent?
+- C'est meublé ? | هل هي مفروشة؟ | Is it furnished?
+- Je peux visiter ? | هل يمكنني أن أزورها؟ | Can I visit?
+- Il y a un parking ? | هل يوجد موقف سيارات؟ | Is there a car park?
+> Bonjour, je téléphone pour l'appartement à louer. | مرحبًا، أتصل بخصوص الشقة للإيجار. | Hello, I'm calling about the flat for rent.
+> Est-ce que je peux visiter demain ? | هل يمكنني زيارتها غدًا؟ | Can I visit tomorrow?
+? L'appartement est ___ louer. | à / de / pour | à louer = للإيجار. | à louer = for rent.
+? Le ___ est de 400 euros par mois. | loyer / louer / lit | loyer = الإيجار. | loyer = rent.
+? Il y a des meubles : l'appartement est ___. | meublé / vide / calme | فيه أثاث = meublé. | With furniture = meublé.
+? Est-ce que je peux ___ l'appartement ? | visiter / visite / visitez | بعد peux مصدر. | After peux, an infinitive.
+? Le loyer est ___ combien ? | de / à / par | Le loyer est de… | Le loyer est de…
+? J'ai une voiture. Il y a un ___ ? | parking / balcon / salon | للسيارة: parking. | For the car: parking.
+
+@words W2 | الأثاث وأماكن الأشياء | Furniture and where things are
+un lit | سرير | bed | Le chat dort sur un lit. | القط ينام على سرير. | The cat is sleeping on a bed. | 🛏️
+un canapé | كنبة | sofa | Le canapé est confortable. | الكنبة مريحة. | The sofa is comfortable. | 🛋️
+une armoire | خزانة ملابس | wardrobe | Il y a une armoire dans la chambre. | توجد خزانة في الغرفة. | There is a wardrobe in the bedroom. | 🚪
+une étagère | رف | shelf | Les livres sont sur une étagère. | الكتب على رف. | The books are on a shelf. | 📚
+un tapis | سجادة (لا نلفظ s) | carpet, rug (silent s) | C'est un tapis rouge. | هذه سجادة حمراء. | It's a red rug. | 🟥
+une lampe | مصباح | lamp | La lampe est derrière le canapé. | المصباح خلف الكنبة. | The lamp is behind the sofa. | 💡
+un frigo | ثلاجة | fridge | Le lait est dans le frigo. | الحليب في الثلاجة. | The milk is in the fridge. | 🧊
+un four | فرن | oven | Le four est chaud. | الفرن ساخن. | The oven is hot. | 🔥
+un miroir | مرآة | mirror | Il y a un miroir dans l'entrée. | توجد مرآة في المدخل. | There is a mirror in the hall. | 🪞
+devant | أمام | in front of | La table est devant la fenêtre. | الطاولة أمام النافذة. | The table is in front of the window. | ⬆️
+derrière | خلف | behind | Le jardin est derrière la maison. | الحديقة خلف البيت. | The garden is behind the house. | ⬇️
+entre | بين | between | La lampe est entre le lit et l'armoire. | المصباح بين السرير والخزانة. | The lamp is between the bed and the wardrobe. | ↔️
+* Le canapé est {contre} le mur. | الكنبة ملاصقة للحائط. | The sofa is against the wall.
+* Mets les livres sur l'{étagère}. | ضع الكتب على الرف. | Put the books on the shelf.
+* Le tapis est {sous} la table. | السجادة تحت الطاولة. | The rug is under the table.
+* La pharmacie est à {côté} de la banque. | الصيدلية بجانب البنك. | The pharmacy is next to the bank.
+* Le chat est {derrière} le rideau. | القط خلف الستارة. | The cat is behind the curtain.
+* Nous avons un {nouveau} canapé. | عندنا كنبة جديدة. | We have a new sofa.
+
+@lesson G1 | Les prépositions de lieu | حروف المكان | Prepositions of place
+intro | نقول أين الأشياء بـ dans وsur وsous وdevant… وبعض الكلمات تحتاج de مثل à côté de. | We say where things are with dans, sur, sous, devant… Some expressions need de, like à côté de.
+sum | dans، sur، sous، devant، derrière، entre + اسم. وà côté de، près de، en face de مع du / de la. | dans, sur, sous, devant, derrière, entre + noun. à côté de, près de, en face de with du / de la.
+# dans, sur, devant, entre | في، على، أمام، بين | in, on, in front of, between
+rule | هذه الكلمات قبل الاسم مباشرة: dans la cuisine، devant la porte، entre le lit et la table. | These go straight before the noun: dans la cuisine, devant la porte, entre le lit et la table.
+rule | للسؤال: Où est la lampe ? والجواب بـ il / elle: Elle est derrière le canapé. | To ask: Où est la lampe ? Answer with il / elle: Elle est derrière le canapé.
+- dans l'armoire | في الخزانة | in the wardrobe
+- devant la maison | أمام البيت | in front of the house
+- derrière la porte | خلف الباب | behind the door
+- entre les deux fenêtres | بين النافذتين | between the two windows
+- contre le mur | ملاصق للحائط | against the wall
+> Où sont mes clés ? Elles sont dans la cuisine. | أين مفاتيحي؟ هي في المطبخ. | Where are my keys? They are in the kitchen.
+> La table est entre le canapé et la télé. | الطاولة بين الكنبة والتلفاز. | The table is between the sofa and the TV.
+? Les vêtements sont ___ l'armoire. | dans / sous / entre | الملابس داخل الخزانة: dans. | Clothes go inside the wardrobe: dans.
+? La lampe est ___ le lit et la table. | entre / dans / sur | شيئان: entre … et. | Two things: entre … et.
+? Où est le tapis ? – ___ est sous la table. | Il / Elle / C'est | tapis مذكر: il. | tapis is masculine: il.
+? Où est la lampe ? – ___ est dans le salon. | Elle / Il / Ils | lampe مؤنث: elle. | lampe is feminine: elle.
+? On ne voit pas le chat, il est ___ le rideau. | derrière / devant / sur | لا نراه: derrière. | We can't see it: derrière.
+? Les photos sont ___ le mur. | sur / dans / entre | على الحائط: sur le mur. | On the wall: sur le mur.
+# à côté du, près de la | بجانب، قرب | next to, near
+rule | هذه تحتاج de: à côté de، près de، loin de، en face de، à gauche de، à droite de. | These need de: à côté de, près de, loin de, en face de, à gauche de, à droite de.
+rule | de + le = du، de + les = des. لكن de la وde l' تبقيان. | de + le = du, de + les = des. But de la and de l' stay.
+- à côté du frigo | بجانب الثلاجة | next to the fridge
+- près de la fenêtre | قرب النافذة | near the window
+- en face de l'école | مقابل المدرسة | opposite the school
+- à droite des toilettes | على يمين المرحاض | to the right of the toilet
+- loin du centre | بعيد عن المركز | far from the centre
+> La boulangerie est en face de la gare. | المخبز مقابل المحطة. | The bakery is opposite the station.
+> Le four est à côté du frigo. | الفرن بجانب الثلاجة. | The oven is next to the fridge.
+? La banque est à côté ___ supermarché. | du / de / de la | de + le = du. | de + le = du.
+? La pharmacie est près ___ gare. | de la / du / de | gare مؤنث: de la. | gare is feminine: de la.
+? La maison est en face ___. | de l'hôpital / du hôpital / de hôpital | قبل h: de l'. | Before h: de l'.
+? Le salon est à gauche ___ toilettes. | des / du / de la | de + les = des. | de + les = des.
+? J'habite loin ___ travail. | du / de la / des | travail مذكر: du. | travail is masculine: du.
+? La lampe est ___ côté du lit. | à / au / en | à côté de. | à côté de.
+
+@lesson G2 | L'impératif | صيغة الأمر | Commands
+intro | لنطلب شيئًا أو نعطي تعليمات نستعمل الفعل بلا ضمير: Ouvre la porte ! Entrez ! | To ask for something or give instructions, use the verb without a pronoun: Ouvre la porte ! Entrez !
+sum | ثلاث صيغ: Mange ! Mangeons ! Mangez ! مع -er نحذف s في tu. والنفي: Ne cours pas ! | Three forms: Mange ! Mangeons ! Mangez ! -er verbs drop the s with tu. Negative: Ne cours pas !
+# Regarde ! Regardez ! | انظر! انظروا! | Look!
+rule | نأخذ المضارع ونحذف tu / nous / vous: Attendez ! Prends le bus. | Take the present and drop tu / nous / vous: Attendez ! Prends le bus.
+rule | مع أفعال -er نحذف s في صيغة tu: tu parles ← Parle ! | With -er verbs, drop the s in the tu form: tu parles → Parle !
+rule | صيغة nous تعني «هيا بنا»: Allons au parc ! | The nous form means “let's”: Allons au parc !
+- Entre ! | ادخل! | Come in! (to a friend)
+- Entrez ! | ادخلوا! تفضّل! | Come in! (formal, plural)
+- Allons-y ! | هيا بنا! | Let's go!
+- Viens ici ! | تعال إلى هنا! | Come here!
+- Ferme la porte. | أغلق الباب. | Close the door.
+> Ouvre la fenêtre, il fait chaud ! | افتح النافذة، الجو حار! | Open the window, it's hot!
+> Prenez l'ascenseur jusqu'au troisième étage. | خذوا المصعد إلى الطابق الثالث. | Take the lift to the third floor.
+? Omar, ___ la porte, s'il te plaît ! | ferme / fermes / fermez | مع tu وفعل -er: بلا s. | With tu and an -er verb: no s.
+? Madame, ___ ici, s'il vous plaît. | attendez / attends / attendons | رسمي: attendez. | Formal: attendez.
+? On va au parc ? Oui, ___-y ! | allons / allez / vas | هيا بنا: allons-y. | Let's go: allons-y.
+? Les enfants, ___ vos livres ! | ouvrez / ouvre / ouvrons | جمع: ouvrez. | Plural: ouvrez.
+? Lina, ___ le bus numéro dix. | prends / prend / prenez | tu prends ← Prends (تبقى s). | tu prends → Prends (keeps s).
+? Hugo, ___ ici ! | viens / vient / venir | tu viens ← Viens. | tu viens → Viens.
+# Ne touche pas ! | لا تلمس! | Don't touch!
+rule | النفي: ne + فعل + pas: Ne fume pas ici. قبل حرف علة: N'entrez pas ! | Negative: ne + verb + pas: Ne fume pas ici. Before a vowel: N'entrez pas !
+rule | être غير منتظم: Sois calme ! Soyez prudents ! | être is irregular: Sois calme ! Soyez prudents !
+- Ne touche pas ! | لا تلمس! | Don't touch!
+- N'aie pas peur ! | لا تخف! | Don't be afraid!
+- N'oubliez pas ! | لا تنسوا! | Don't forget!
+- Sois gentil ! | كن لطيفًا! | Be nice!
+- Soyez prudents ! | كونوا حذرين! | Be careful! (plural)
+> Ne mange pas trop de sucre ! | لا تأكل الكثير من السكر! | Don't eat too much sugar!
+> N'oublie pas ton parapluie ! | لا تنسَ مظلتك! | Don't forget your umbrella!
+? ___ fumez pas ici ! | Ne / N' / Pas | قبل حرف ساكن: Ne. | Before a consonant: Ne.
+? ___ pas la porte, il fait froid. | N'ouvre / Ne ouvre / N'ouvres | قبل حرف علة: N'، وبلا s. | Before a vowel: N', and no s.
+? ___ calme, Paul ! | Sois / Es / Être | أمر être مع tu: Sois. | Command of être with tu: Sois.
+? Messieurs, ___ à l'heure ! | soyez / êtes / sois | أمر être مع vous: soyez. | Command of être with vous: soyez.
+? Ne ___ pas dans la maison, les enfants ! | courez / cours / courir | جمع: courez. | Plural: courez.
+? N'___ pas tes clés ! | oublie / oublies / oubliez | مع tu وفعل -er: بلا s. | With tu and an -er verb: no s.
+
+@lesson R1 | Lecture : Un appartement à louer | نص للقراءة: شقة للإيجار | Reading: A flat for rent
+intro | نقرأ إعلانًا عن شقة في ليون ورسالة نور إلى صاحب الشقة. | We read an ad for a flat in Lyon and Nour's message to the owner.
+sum | فهمنا الإعلان والرسالة، وصرنا نسأل عن شقة. | We understood the ad and the message and can ask about a flat.
+# L'annonce | الإعلان | The ad
+rule | اقرأ الإعلان وابحث عن: عدد الغرف، والطابق، والإيجار، وما الموجود قرب الشقة. | Read the ad and find: number of rooms, floor, rent and what is nearby.
+- une annonce | إعلان | an ad
+- charges comprises | شاملًا الخدمات | bills included
+- le métro | المترو | the underground
+- le propriétaire | صاحب البيت | the owner
+> À louer : appartement de deux pièces à Lyon, au quatrième étage. | للإيجار: شقة من غرفتين في ليون، في الطابق الرابع. | For rent: two-room flat in Lyon, on the fourth floor.
+> Il y a une chambre, un salon avec une petite cuisine et un balcon. | توجد غرفة نوم وغرفة جلوس مع مطبخ صغير وشرفة. | There is a bedroom, a living room with a small kitchen, and a balcony.
+> Le métro est à cinq minutes et il y a un supermarché en face. | المترو على بعد خمس دقائق ويوجد سوبرماركت مقابلها. | The underground is five minutes away and there is a supermarket opposite.
+> Loyer : 650 euros par mois, charges comprises. Pas d'ascenseur. | الإيجار: 650 يورو في الشهر شاملًا الخدمات. لا يوجد مصعد. | Rent: 650 euros a month, bills included. No lift.
+> Bonjour, je m'appelle Nour et je suis étudiante en médecine. | مرحبًا، اسمي نور وأنا طالبة طب. | Hello, my name is Nour and I'm a medical student.
+> Est-ce que l'appartement est meublé ? Est-ce que je peux visiter samedi ? | هل الشقة مفروشة؟ هل يمكنني زيارتها يوم السبت؟ | Is the flat furnished? Can I visit on Saturday?
+? L'appartement est à ___. | Lyon / Paris / Marseille | à Lyon. | à Lyon.
+? Il est au ___ étage. | quatrième / deuxième / cinquième | au quatrième étage. | au quatrième étage.
+? Il n'y a pas d'___. | ascenseur / escalier / électricité | Pas d'ascenseur. | Pas d'ascenseur.
+? Le supermarché est ___. | en face / loin / au premier étage | un supermarché en face. | un supermarché en face.
+? Le loyer est de ___ euros. | 650 / 560 / 500 | 650 euros par mois. | 650 euros par mois.
+? Nour voudrait visiter ___. | samedi / demain / dimanche | visiter samedi. | visiter samedi.
+# Écrire au propriétaire | الكتابة إلى صاحب البيت | Writing to the owner
+rule | رسالة رسمية قصيرة: Bonjour، من أنا، ماذا أريد، Merci d'avance، Cordialement. | A short formal message: Bonjour, who I am, what I want, Merci d'avance, Cordialement.
+rule | à cinq minutes = على بعد خمس دقائق. | à cinq minutes = five minutes away.
+- à cinq minutes | على بعد خمس دقائق | five minutes away
+- par mois | في الشهر | a month, per month
+- Merci d'avance. | شكرًا مسبقًا. | Thank you in advance.
+- Cordialement | مع التحية | Kind regards
+> L'université est à dix minutes en bus. | الجامعة على بعد عشر دقائق بالحافلة. | The university is ten minutes away by bus.
+> Je cherche un appartement calme près du centre. | أبحث عن شقة هادئة قرب المركز. | I'm looking for a quiet flat near the centre.
+? Le métro est ___ cinq minutes. | à / en / de | à cinq minutes. | à cinq minutes.
+? Je paie 500 euros ___ mois. | par / en / le | par mois = في الشهر. | par mois = a month.
+? Merci d'___ ! | avance / avant / annonce | Merci d'avance. | Merci d'avance.
+? Le supermarché est en face ___. | de l'immeuble / du immeuble / de la immeuble | قبل حرف علة: de l'. | Before a vowel: de l'.
+? Je suis étudiante ___ médecine. | en / de la / à | étudiant en + المادة. | étudiant en + subject.
+
+@lesson Q1 | Révision : unité 9 | مراجعة الوحدة 9 | Review: unit 9
+intro | مراجعة الغرف والأثاث، وحروف المكان، وصيغة الأمر. | Review of rooms and furniture, prepositions of place and commands.
+sum | راجعنا الوحدة 9. التالي: الهوايات ووقت الفراغ. | Unit 9 reviewed. Next: hobbies and free time.
+words
+# Où est-ce ? Fais ça ! | أين؟ وافعل! | Where is it? Do it!
+rule | انتبه إلى الدمج بعد de: du، de la، de l'، des. وفي الأمر مع tu: بلا s لأفعال -er. | Watch de + article: du, de la, de l', des. In tu commands, -er verbs have no s.
+- à côté du lit | بجانب السرير | next to the bed
+- en face de la porte | مقابل الباب | opposite the door
+- Écoute ! | استمع! | Listen!
+- Ne cours pas ! | لا تركض! | Don't run!
+> Mets le lait dans le frigo, s'il te plaît. | ضع الحليب في الثلاجة من فضلك. | Put the milk in the fridge, please.
+> Le balcon est à droite du salon. | الشرفة على يمين غرفة الجلوس. | The balcony is to the right of the living room.
+? Le lait est dans le ___. | frigo / four / tapis | الحليب في الثلاجة. | Milk goes in the fridge.
+? On dort dans la ___. | chambre / cuisine / salle de bains | ننام في غرفة النوم. | We sleep in the bedroom.
+? Le parking est derrière ___. | l'immeuble / de l'immeuble / le immeuble | derrière بلا de. | derrière takes no de.
+? La gare est à droite ___ pont. | du / de la / de | pont مذكر: du. | pont is masculine: du.
+? Paul, ___ la musique ! | écoute / écoutes / écoutez | tu + فعل -er: بلا s. | tu + -er verb: no s.
+? N'___ pas, monsieur, c'est fermé ! | entrez / entre / entrer | رسمي: entrez. | Formal: entrez.
+? Troisième, quatrième, ___. | cinquième / cinq / quinzième | 5 = cinquième. | 5th = cinquième.
+? L'armoire est ___ les deux lits. | entre / dans / sur | بين اثنين: entre. | Between two: entre.

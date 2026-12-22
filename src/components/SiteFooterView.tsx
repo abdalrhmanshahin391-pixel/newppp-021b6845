@@ -2,6 +2,7 @@ import { Link, type LinkProps } from "@tanstack/react-router";
 import { ArrowUp, ArrowUpRight } from "lucide-react";
 import { UzyraWordmark } from "@/components/brand/UzyraWordmark";
 import { BRAND_NAME } from "@/lib/brand";
+import { openCookieSettings } from "@/lib/cookie-consent";
 
 import type { FooterColumn } from "@/lib/footer-links";
 
@@ -105,6 +106,10 @@ export function SiteFooterView({
             <Link to="/terms">{ar ? "الشروط" : "Terms"}</Link>
             <Link to="/privacy-policy">{ar ? "الخصوصية" : "Privacy"}</Link>
             <Link to="/refund-policy">{ar ? "الاسترجاع" : "Refunds"}</Link>
+            <Link to="/copyright">{ar ? "حقوق النشر" : "Copyright"}</Link>
+            <button type="button" onClick={openCookieSettings}>
+              {ar ? "إعدادات الكوكيز" : "Cookie settings"}
+            </button>
             <Link to="/contact">{ar ? "تواصل معنا" : "Contact"}</Link>
           </nav>
           <p className="uz-footer-copyright">

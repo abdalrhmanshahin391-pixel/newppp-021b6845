@@ -31,7 +31,9 @@ function failed(reply: Extract<EdgeReply<unknown>, { ok: false }>): never {
 export const startLessonRun = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => StartInput.parse(data))
-  .handler(async ({ data }): Promise<StartRunResult> => {
+  .handler(async ({ data, context }): Promise<StartRunResult> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const reply = await callEdge<StartRunResult>("start", data);
     if (reply.ok) return reply.data;
     // Until the function is deployed the learner keeps Uzywa's spoken lesson instead of an error
@@ -43,7 +45,9 @@ export const startLessonRun = createServerFn({ method: "POST" })
 export const sendLessonEvent = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => EventInput.parse(data))
-  .handler(async ({ data }): Promise<EventResult> => {
+  .handler(async ({ data, context }): Promise<EventResult> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const reply = await callEdge<EventResult>("event", data);
     return reply.ok ? reply.data : failed(reply);
   });
@@ -51,7 +55,9 @@ export const sendLessonEvent = createServerFn({ method: "POST" })
 export const answerLessonItem = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => AnswerInput.parse(data))
-  .handler(async ({ data }): Promise<AnswerResult> => {
+  .handler(async ({ data, context }): Promise<AnswerResult> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const reply = await callEdge<AnswerResult>("answer", data);
     return reply.ok ? reply.data : failed(reply);
   });

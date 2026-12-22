@@ -1,7 +1,7 @@
 // The quiz of a path quiz stop on a page of its own: one question at a time, instant marking
 // with a sound and a short reaction from Uzywa's cube, and a result page at the end.
 // Marking happens on the server (answer_path_quiz); the page never holds the answer key.
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
 import {
@@ -16,6 +16,8 @@ import {
 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
+import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { explanationFor, pathTitleFor } from "@/lib/path-titles-en";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import {
   installSoundUnlock,
@@ -26,6 +28,8 @@ import {
   unlockSound,
   wrongAnswerSound,
 } from "@/components/rita-study/tech-sound";
+import { LessonCardSave } from "@/components/rita-lessons/LessonCardSave";
+import { quizCards } from "@/lib/lesson-cards";
 import "./path-quiz-page.css";
 
 type Published = { version: string; questions: { stem: string; options: string[] }[] };
@@ -66,15 +70,16 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
   }, []);
 
   const stop = useQuery({
-    queryKey: ["path-quiz-stop", itemId],
+    queryKey: ["path-quiz-stop", itemId, currentLearnerLanguage()],
     queryFn: async () => {
       const r = await supabase
         .from("rita_path_items")
-        .select("title")
+        .select("title,language")
         .eq("id", itemId)
         .maybeSingle();
       if (r.error) throw r.error;
-      return (r.data as { title: string } | null)?.title ?? "";
+      const row = r.data as { title: string; language: string | null } | null;
+      return pathTitleFor(row?.title ?? "", currentLearnerLanguage(), row?.language);
     },
     refetchOnWindowFocus: false,
   });
@@ -164,6 +169,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
         <Round
           key={`${quiz.data.version}-${run}`}
           itemId={itemId}
+          title={stop.data ?? ""}
           quiz={quiz.data}
           t={t}
           setLeaveCheck={(check) => (leaveCheck.current = check)}
@@ -210,6 +216,7 @@ function Notice({
 
 function Round({
   itemId,
+  title,
   quiz,
   t,
   setLeaveCheck,
@@ -217,6 +224,7 @@ function Round({
   onBack,
 }: {
   itemId: string;
+  title: string;
   quiz: Published;
   t: Copy;
   setLeaveCheck: (check: () => boolean) => void;
@@ -265,7 +273,8 @@ function Round({
       if (r.error) throw r.error;
       const result = r.data as { answer: number; explanation: string | null };
       const right = result.answer === choice;
-      setMarks((old) => [...old, { choice, ...result }]);
+      const explanation = explanationFor(result.explanation, currentLearnerLanguage());
+      setMarks((old) => [...old, { choice, answer: result.answer, explanation }]);
       if (right) rightAnswerSound();
       else wrongAnswerSound();
       setReaction(right ? "right" : "wrong");
@@ -326,7 +335,10 @@ function Round({
     return () => window.removeEventListener("keydown", onKey);
   }, [confirm, done, mark, next, q]);
 
-  if (done) return <Result quiz={quiz} marks={marks} t={t} onRetry={onRetry} onBack={onBack} />;
+  if (done)
+    return (
+      <Result quiz={quiz} title={title} marks={marks} t={t} onRetry={onRetry} onBack={onBack} />
+    );
 
   const right = mark ? mark.answer === mark.choice : false;
   return (
@@ -467,12 +479,14 @@ function Round({
 
 function Result({
   quiz,
+  title,
   marks,
   t,
   onRetry,
   onBack,
 }: {
   quiz: Published;
+  title: string;
   marks: Mark[];
   t: Copy;
   onRetry: () => void;
@@ -484,6 +498,8 @@ function Result({
   const [shown, setShown] = useState(reducedMotion() ? score : 0);
   const levels = useRef({ input: 0, output: 0 });
   const wrong = marks.map((m, i) => ({ m, i })).filter(({ m }) => m.answer !== m.choice);
+  // Each question with its right answer, for the learner to keep as flashcards.
+  const cards = useMemo(() => quizCards(quiz.questions, marks), [marks, quiz.questions]);
 
   useEffect(() => {
     quizDoneSound(share);
@@ -530,6 +546,12 @@ function Result({
           {t("Try again", "أعد المحاولة")}
         </button>
       </div>
+
+      <LessonCardSave
+        cards={cards}
+        title={title}
+        heading={t("Keep these questions", "احفظ هالأسئلة")}
+      />
 
       {wrong.length > 0 && (
         <div className="pqp-review">

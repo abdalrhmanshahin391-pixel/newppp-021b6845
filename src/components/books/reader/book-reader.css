@@ -1275,34 +1275,6 @@
   }
 }
 
-/* While a book opens (BookOpening): an empty sheet where the page will be, breathing softly. */
-.bkr-opening-page {
-  width: min(78%, 620px);
-  aspect-ratio: 1 / 1.414;
-  max-height: calc(100% - 64px);
-  margin: 32px auto;
-  border-radius: 6px;
-  background: #fff;
-  box-shadow:
-    0 1px 2px rgb(14 17 22 / 0.06),
-    0 8px 28px rgb(14 17 22 / 0.06);
-  animation: bkr-opening 1.6s ease-in-out infinite alternate;
-}
-@keyframes bkr-opening {
-  from {
-    opacity: 0.55;
-  }
-  to {
-    opacity: 1;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .bkr-opening-page {
-    animation: none;
-    opacity: 0.8;
-  }
-}
-
 /* `?debug=1` on a private book: where the time went, measured on this device. */
 .bkr-debug {
   position: fixed;
@@ -1559,6 +1531,14 @@
 .bkr-trans > * {
   pointer-events: auto;
 }
+/* «فهّمني الصفحة» sits beside it (Dec 19 2026): the two pills share one row. */
+.bkr-trans {
+  display: flex;
+  max-width: calc(100% - 24px);
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
 .bkr-trans-go,
 .bkr-trans-seg {
   border: 1px solid rgb(255 255 255 / 0.12);
@@ -1645,6 +1625,35 @@
 }
 .bkr-trans-seg[data-on="ar"] .bkr-trans-thumb {
   transform: translateX(-100%);
+}
+/* «فهّمني الصفحة»: the whole page explained simply in Emith's column, its icon in the light green
+   of «فهّمني» on the wheel. On a narrow phone both pills get smaller so they stay in one row. */
+.bkr-explain-go .bkr-trans-icon {
+  background: rgb(126 224 143);
+  color: #0e1116;
+  box-shadow: 0 0 0 4px rgb(126 224 143 / 0.22);
+}
+@media (max-width: 420px) {
+  .bkr-trans {
+    max-width: calc(100% - 16px);
+    gap: 6px;
+  }
+  .bkr-trans-go {
+    min-height: 36px;
+    gap: 5px;
+    padding: 4px 4px 4px 9px;
+    font-size: 12px;
+  }
+  .bkr-trans-icon,
+  .bkr-explain-go .bkr-trans-icon {
+    width: 22px;
+    height: 22px;
+    box-shadow: none;
+  }
+  .bkr-trans-go small {
+    padding: 3px 6px;
+    font-size: 10.5px;
+  }
 }
 /* The first-visit tip moves under the pill. */
 .bkr-trans ~ .bkr-tip {

@@ -21,7 +21,7 @@ import {
   adminWordBooks,
 } from "@/lib/path-words.functions";
 import {
-  ARTICLES,
+  articlesOf,
   MAX_STOP_SENTENCES,
   MAX_STOP_WORDS,
   MIN_STOP_WORDS,
@@ -606,7 +606,7 @@ export function WordStopEditor({
                         />
                       </Field>
                     )}
-                    {german && (
+                    {articlesOf(language).length > 0 && (
                       <>
                         <Field label="الأداة (للأسماء)">
                           <select
@@ -618,20 +618,22 @@ export function WordStopEditor({
                             }
                           >
                             <option value="">بدون</option>
-                            {ARTICLES.map((article) => (
+                            {articlesOf(language).map((article) => (
                               <option key={article} value={article}>
                                 {article}
                               </option>
                             ))}
                           </select>
                         </Field>
-                        <Field label="الجمع (للأسماء)" dir="ltr" lang="de">
-                          <input
-                            value={word.plural}
-                            maxLength={60}
-                            onChange={(event) => edit(word.id, { plural: event.target.value })}
-                          />
-                        </Field>
+                        {german && (
+                          <Field label="الجمع (للأسماء)" dir="ltr" lang="de">
+                            <input
+                              value={word.plural}
+                              maxLength={60}
+                              onChange={(event) => edit(word.id, { plural: event.target.value })}
+                            />
+                          </Field>
+                        )}
                       </>
                     )}
                     <Field label="جملة مثال (فيها الكلمة نفسها)" dir="ltr" lang={language}>

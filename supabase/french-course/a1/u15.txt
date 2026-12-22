@@ -1,0 +1,209 @@
+@unit 15 | نهاية الأسبوع الماضية | Last weekend
+
+@words W1 | الوقت في الماضي | Time in the past
+hier | أمس | yesterday | J'ai vu Paul hier. | رأيت بول أمس. | I saw Paul yesterday. | ⏪
+avant-hier | أول أمس | the day before yesterday | Il est parti avant-hier. | غادر أول أمس. | He left the day before yesterday. | ⏮️
+hier soir | مساء أمس | last night | Hier soir, j'ai lu un livre. | مساء أمس قرأت كتابًا. | Last night I read a book. | 🌃
+ce matin | هذا الصباح | this morning | J'ai bu deux cafés ce matin. | شربت فنجاني قهوة هذا الصباح. | I drank two coffees this morning. | 🌅
+la semaine dernière | الأسبوع الماضي | last week | Il a plu la semaine dernière. | أمطرت الأسبوع الماضي. | It rained last week. | 📆
+le mois dernier | الشهر الماضي | last month | Le mois dernier, j'ai travaillé à Irbid. | الشهر الماضي عملت في إربد. | Last month I worked in Irbid. | 🗓️
+l'année dernière | السنة الماضية | last year | Nous avons déménagé l'année dernière. | انتقلنا إلى بيت جديد السنة الماضية. | We moved house last year. | 📅
+il y a deux jours | قبل يومين | two days ago | J'ai vu Nour il y a deux jours. | رأيت نور قبل يومين. | I saw Nour two days ago. | ⏳
+déjà | سبق أن، من قبل | already | J'ai déjà mangé. | لقد أكلت من قبل. | I've already eaten. | ✅
+pas encore | ليس بعد | not yet | Le film n'a pas encore commencé. | لم يبدأ الفيلم بعد. | The film hasn't started yet. | 🔜
+longtemps | وقتًا طويلًا | a long time | On a parlé longtemps. | تكلمنا وقتًا طويلًا. | We talked for a long time. | 🕰️
+enfin | أخيرًا | finally | J'ai enfin trouvé mes clés ! | وجدت مفاتيحي أخيرًا! | I've finally found my keys! | 🎉
+* {Hier}, j'ai mangé chez ma tante. | أمس أكلت عند خالتي. | Yesterday I ate at my aunt's.
+* L'année {dernière}, elle a visité Pétra. | السنة الماضية زارت البتراء. | Last year she visited Petra.
+* Il a téléphoné il y a une {heure}. | اتصل قبل ساعة. | He phoned an hour ago.
+* Tu as {déjà} vu ce film ? | هل سبق أن رأيت هذا الفيلم؟ | Have you already seen this film?
+* Non, je n'ai pas {encore} fini. | لا، لم أنتهِ بعد. | No, I haven't finished yet.
+* Nous avons attendu {longtemps}. | انتظرنا وقتًا طويلًا. | We waited a long time.
+
+@lesson S1 | Qu'est-ce que tu as fait ? | ماذا فعلت؟ | What did you do?
+intro | نسأل صديقًا عن عطلة نهاية الأسبوع ونحكي عن عطلتنا. | We ask a friend about the weekend and talk about ours.
+sum | Qu'est-ce que tu as fait ce week-end ? – J'ai vu des amis et j'ai dormi ! | Qu'est-ce que tu as fait ce week-end ? – J'ai vu des amis et j'ai dormi !
+# Tu as passé un bon week-end ? | هل كانت عطلتك جيدة؟ | Did you have a good weekend?
+rule | السؤال: Qu'est-ce que tu as fait ? والجواب: J'ai + فعل في الماضي: J'ai joué، J'ai mangé. | The question: Qu'est-ce que tu as fait ? The answer: J'ai + past form: J'ai joué, J'ai mangé.
+rule | نعلّق: C'était super ! (كان رائعًا)، C'était ennuyeux. | We comment with C'était: C'était super ! (it was great), C'était ennuyeux (it was boring).
+- J'ai vu des amis. | رأيت أصدقاء. | I saw friends.
+- J'ai regardé un film. | شاهدت فيلمًا. | I watched a film.
+- C'était super ! | كان رائعًا! | It was great!
+- C'était ennuyeux. | كان مملًا. | It was boring.
+> Samedi, j'ai fait les courses avec ma mère. | يوم السبت تسوّقت مع أمي. | On Saturday I did the shopping with my mother.
+> On a mangé au restaurant, c'était délicieux. | أكلنا في المطعم، كان لذيذًا. | We ate at a restaurant, it was delicious.
+? Qu'est-ce que tu as ___ hier ? | fait / fais / faire | الماضي من faire: fait. | The past form of faire: fait.
+? J'ai ___ un film à la télé. | regardé / regarder / regarde | j'ai regardé. | j'ai regardé.
+? ___ super, merci ! | C'était / Il était / C'étaient | الوصف في الماضي: C'était. | Describing the past: C'était.
+? Tu ___ passé un bon week-end ? | as / es / a | tu as passé. | tu as passé.
+? Samedi, on ___ mangé au restaurant. | a / est / avons | on a mangé. | on a mangé.
+? J'ai dormi pendant le film : c'était ___. | ennuyeux / super / délicieux | نمت في الفيلم: ممل. | I slept through the film: boring.
+# Et toi ? | وأنت؟ | And you?
+rule | نرد بمثل السؤال: Et toi, qu'est-ce que tu as fait ? | We turn the question round: Et toi, qu'est-ce que tu as fait ?
+rule | Rien de spécial = لا شيء مميز. | Rien de spécial = nothing special.
+- Rien de spécial. | لا شيء مميز. | Nothing special.
+- J'ai dormi toute la journée. | نمت طوال اليوم. | I slept all day.
+- J'ai bien travaillé. | عملت جيدًا. | I worked well.
+- Quelle chance ! | يا لحظك! | Lucky you!
+> Moi, j'ai rangé ma chambre et j'ai dormi. | أنا رتّبت غرفتي ونمت. | I tidied my room and slept.
+> Tu as gagné le match ? Bravo ! | هل فزت بالمباراة؟ أحسنت! | Did you win the match? Well done!
+? Et ___, qu'est-ce que tu as fait ? | toi / tu / te | بعد et: toi. | After et: toi.
+? J'ai dormi ___ la journée. | toute / tout / tous | journée مؤنث: toute la. | journée is feminine: toute la.
+? – Qu'est-ce que tu as fait ? – ___ de spécial. | Rien / Personne / Jamais | لا شيء: Rien. | Nothing: Rien.
+? Tu as gagné ? ___ ! | Bravo / Pardon / Au revoir | للتهنئة: Bravo. | To congratulate: Bravo.
+? Nous ___ vu nos cousins dimanche. | avons / sommes / ont | nous avons vu. | nous avons vu.
+? Tu es allé à la mer ? Quelle ___ ! | chance / pluie / fièvre | يا لحظك: Quelle chance. | Lucky you: Quelle chance.
+
+@words W2 | الخروج مع الأصدقاء | Going out with friends
+une fête | حفلة | party | J'organise une fête samedi. | أنظّم حفلة يوم السبت. | I'm having a party on Saturday. | 🎈
+un concert | حفلة موسيقية | concert | On a vu un concert de jazz. | حضرنا حفلة جاز. | We saw a jazz concert. | 🎤
+un spectacle | عرض مسرحي | show | C'est un beau spectacle. | هذا عرض جميل. | It's a beautiful show. | 🎭
+une exposition | معرض | exhibition | J'ai visité une exposition. | زرت معرضًا. | I visited an exhibition. | 🖼️
+une promenade | نزهة مشي | walk | On a fait une promenade. | قمنا بنزهة. | We went for a walk. | 🚶
+un pique-nique | نزهة مع طعام | picnic | On prépare un pique-nique. | نحضّر نزهة طعام. | We're preparing a picnic. | 🧺
+la plage | الشاطئ | beach | La plage est propre. | الشاطئ نظيف. | The beach is clean. | 🏖️
+la campagne | الريف | countryside | J'aime la campagne. | أحب الريف. | I like the countryside. | 🌾
+rencontrer | يلتقي، يتعرف على | to meet | Je veux rencontrer tes amis. | أريد أن ألتقي بأصدقائك. | I want to meet your friends. | 🤝
+visiter | يزور مكانًا | to visit (a place) | On peut visiter le château. | يمكننا زيارة القلعة. | We can visit the castle. | 🏰
+inviter | يدعو | to invite | Je vais inviter mes voisins. | سأدعو جيراني. | I'm going to invite my neighbours. | 💌
+s'amuser | يستمتع بوقته | to have fun | On va bien s'amuser. | سنستمتع كثيرًا. | We're going to have fun. | 🥳
+* Nous avons {visité} le musée samedi. | زرنا المتحف يوم السبت. | We visited the museum on Saturday.
+* J'ai {rencontré} une fille très sympa. | تعرّفت على فتاة لطيفة جدًا. | I met a very nice girl.
+* Ils ont fait une longue {promenade}. | قاموا بنزهة طويلة. | They went for a long walk.
+* Elle a {invité} vingt personnes. | دعت عشرين شخصًا. | She invited twenty people.
+* Le {concert} a duré deux heures. | دامت الحفلة الموسيقية ساعتين. | The concert lasted two hours.
+* On a mangé sur la {plage}. | أكلنا على الشاطئ. | We ate on the beach.
+
+@lesson G1 | Le passé composé avec avoir | الماضي مع avoir | The passé composé with avoir
+intro | لنحكي عن شيء حصل وانتهى نستعمل le passé composé: فعل avoir + صيغة الماضي (participe passé). | To talk about something that happened we use the passé composé: avoir + past participle.
+sum | j'ai mangé، tu as fini، il a attendu. النفي: je n'ai pas mangé. | j'ai mangé, tu as fini, il a attendu. Negative: je n'ai pas mangé.
+# j'ai mangé, tu as mangé | أكلت، أكلتَ | I ate, you ate
+rule | j'ai، tu as، il a، nous avons، vous avez، ils ont + الماضي. | j'ai, tu as, il a, nous avons, vous avez, ils ont + participle.
+rule | الماضي: -er ← é (mangé). -ir ← i (fini). -re ← u (attendu). | Participle: -er → é (mangé), -ir → i (fini), -re → u (attendu).
+rule | صيغة الماضي هنا لا تتغير مع الفاعل: elle a mangé، ils ont mangé. | Here the participle doesn't change with the subject: elle a mangé, ils ont mangé.
+- j'ai travaillé | عملت | I worked
+- tu as choisi | اخترتَ | you chose
+- elle a répondu | هي أجابت | she answered
+- nous avons joué | لعبنا | we played
+- vous avez dormi | نمتم | you slept
+- ils ont vendu | هم باعوا | they sold
+> Hier, nous avons joué au football. | أمس لعبنا كرة القدم. | Yesterday we played football.
+> Elle a fini son livre à minuit. | أنهت كتابها عند منتصف الليل. | She finished her book at midnight.
+? J'ai ___ une pizza. | mangé / manger / mange | -er ← é. | -er → é.
+? Il a ___ le travail à six heures. | fini / finit / finir | -ir ← i. | -ir → i.
+? Nous avons ___ le bus une heure. | attendu / attendé / attendons | -re ← u. | -re → u.
+? Vous ___ visité Pétra ? | avez / êtes / ont | vous avez. | vous avez.
+? Elles ont ___ toute la nuit. | dansé / dansées / danser | مع avoir لا يتغير مع الفاعل. | With avoir it doesn't agree with the subject.
+? Tu ___ perdu tes clés ? | as / a / ai | tu as. | tu as.
+# Je n'ai pas mangé. | لم آكل | I didn't eat
+rule | النفي حول avoir: Je n'ai pas dormi. Il n'a pas téléphoné. | The negative goes around avoir: Je n'ai pas dormi. Il n'a pas téléphoné.
+rule | السؤال: Tu as fini ? أو Est-ce que tu as fini ? | Question: Tu as fini ? or Est-ce que tu as fini ?
+rule | déjà وbien وbeaucoup بين avoir والماضي: J'ai déjà mangé. | déjà, bien and beaucoup go between avoir and the participle: J'ai déjà mangé.
+- Je n'ai pas dormi. | لم أنم. | I didn't sleep.
+- Elle n'a pas répondu. | لم تجب. | She didn't answer.
+- Tu as déjà mangé ? | هل أكلت؟ | Have you already eaten?
+- On a beaucoup ri. | ضحكنا كثيرًا. | We laughed a lot.
+> Je n'ai pas trouvé mon téléphone. | لم أجد هاتفي. | I didn't find my phone.
+> Est-ce que vous avez bien dormi ? | هل نمتم جيدًا؟ | Did you sleep well?
+? Je ___ pas compris la question. | n'ai / ne suis / n'est | je n'ai pas + ماضٍ. | je n'ai pas + participle.
+? Il n'a ___ téléphoné. | pas / ne / non | n'a pas. | n'a pas.
+? Tu as ___ fini ? | déjà / demain / hier | déjà بين avoir والماضي. | déjà goes between avoir and the participle.
+? Nous ___ regardé le match. | n'avons pas / avons ne pas / ne pas avons | النفي حول avoir. | The negative goes around avoir.
+? J'ai ___ aimé ce concert. | beaucoup / très / beaucoup de | مع الفعل: beaucoup. | With a verb: beaucoup.
+? Est-ce que tes parents ___ aimé le film ? | ont / sont / avez | ils ont. | ils ont.
+
+@lesson G2 | Les participes irréguliers | صيغ الماضي الشاذة | Irregular past participles
+intro | أكثر الأفعال استعمالًا لها صيغة ماضٍ خاصة. احفظها في مجموعات صغيرة. | The most common verbs have special past participles. Learn them in small groups.
+sum | fait، pris، mis، vu، lu، bu، eu، été، dit، écrit، pu، voulu. | fait, pris, mis, vu, lu, bu, eu, été, dit, écrit, pu, voulu.
+# vu, lu, bu, eu | رأى، قرأ، شرب، كان عنده | saw, read, drank, had
+rule | بـ u: voir ← vu، lire ← lu، boire ← bu، avoir ← eu، pouvoir ← pu، vouloir ← voulu، devoir ← dû. | In u: voir → vu, lire → lu, boire → bu, avoir → eu, pouvoir → pu, vouloir → voulu, devoir → dû.
+rule | eu تُلفظ [y] مثل u فقط: J'ai eu froid. | eu is pronounced just [y], like u: J'ai eu froid.
+- j'ai vu | رأيت | I saw
+- j'ai lu | قرأت | I read
+- j'ai bu | شربت | I drank
+- j'ai eu | كان عندي، حصلت على | I had, I got
+- j'ai voulu | أردت | I wanted
+- j'ai dû | اضطررت | I had to
+> Nous avons vu un très bon film. | رأينا فيلمًا جيدًا جدًا. | We saw a very good film.
+> Il a eu un accident, mais il va bien. | تعرّض لحادث لكنه بخير. | He had an accident, but he's fine.
+? J'ai ___ un livre de Victor Hugo. | lu / li / lis | lire ← lu. | lire → lu.
+? Tu as ___ ton café ? | bu / boit / boivé | boire ← bu. | boire → bu.
+? On a ___ la tour Eiffel ! | vu / voyé / vois | voir ← vu. | voir → vu.
+? Elle a ___ de la chance. | eu / eue / a | avoir ← eu. | avoir → eu.
+? Je n'ai pas ___ venir, désolé. | pu / peux / pouvoir | pouvoir ← pu. | pouvoir → pu.
+? Il a ___ partir tôt. | dû / doit / devoir | devoir ← dû. | devoir → dû.
+# fait, dit, écrit, pris, mis | فعل، قال، كتب، أخذ، وضع | did, said, wrote, took, put
+rule | بـ -it: faire ← fait، dire ← dit، écrire ← écrit. | In -it: faire → fait, dire → dit, écrire → écrit.
+rule | بـ -is: prendre ← pris، apprendre ← appris، comprendre ← compris، mettre ← mis. | In -is: prendre → pris, apprendre → appris, comprendre → compris, mettre → mis.
+rule | être ← été: J'ai été malade. ouvrir ← ouvert. | être → été: J'ai été malade. ouvrir → ouvert.
+- j'ai fait | فعلت | I did
+- j'ai dit | قلت | I said
+- j'ai écrit | كتبت | I wrote
+- j'ai pris | أخذت | I took
+- j'ai mis | وضعت، لبست | I put, I put on
+- j'ai été | كنت | I was
+> Elle a écrit une longue lettre à son amie. | كتبت رسالة طويلة لصديقتها. | She wrote a long letter to her friend.
+> Tu as compris la leçon ? | هل فهمت الدرس؟ | Did you understand the lesson?
+? Nous avons ___ le train de midi. | pris / prendu / pri | prendre ← pris. | prendre → pris.
+? Qu'est-ce qu'il a ___ ? Je n'ai pas entendu. | dit / dis / dire | dire ← dit. | dire → dit.
+? J'ai ___ un message à Paul. | écrit / écrivé / écris | écrire ← écrit. | écrire → écrit.
+? Elle a ___ son manteau rouge. | mis / met / mettu | mettre ← mis. | mettre → mis.
+? Ils ont ___ malades la semaine dernière. | été / étaient / étés | être ← été. | être → été.
+? Vous avez ___ la question ? | compris / comprendu / comprenez | comprendre ← compris. | comprendre → compris.
+
+@lesson R1 | Lecture : Le samedi de Sami | نص للقراءة: سبت سامي | Reading: Sami's Saturday
+intro | سامي يكتب رسالة لصديقه هوغو عن يوم لم ينجح كما أراد. | Sami writes to his friend Hugo about a day that didn't go as planned.
+sum | فهمنا قصة في الماضي، وصرنا نرتّب أحداثًا بـ d'abord، ensuite، enfin. | We understood a story in the past and can put events in order with d'abord, ensuite, enfin.
+# Un message pour Hugo | رسالة إلى هوغو | A message for Hugo
+rule | اقرأ وضع خطًا تحت كل فعل في الماضي. ما المصدر من كل واحد؟ | Read and underline every verb in the past. What is the infinitive of each?
+- Quelle journée ! | يا له من يوم! | What a day!
+- oublier | ينسى | to forget
+- sous la pluie | تحت المطر | in the rain
+- finalement | في النهاية | in the end
+> Salut Hugo ! Quelle journée ! Samedi, j'ai organisé un pique-nique avec Nour et Lina. | مرحبًا هوغو! يا له من يوم! نظّمت يوم السبت نزهة طعام مع نور ولينا. | Hi Hugo! What a day! On Saturday I organised a picnic with Nour and Lina.
+> D'abord, j'ai préparé des sandwichs et j'ai acheté des fruits. | أولًا حضّرت شطائر واشتريت فاكهة. | First I made sandwiches and bought fruit.
+> Ensuite, nous avons pris le bus pour Ajloun. | ثم ركبنا الحافلة إلى عجلون. | Then we took the bus to Ajloun.
+> Mais j'ai oublié le sac des sandwichs dans le bus ! | لكنني نسيت كيس الشطائر في الحافلة! | But I left the sandwich bag on the bus!
+> Et à midi, il a commencé à pleuvoir. | وعند الظهر بدأ المطر. | And at noon it started to rain.
+> Finalement, on a mangé une bonne soupe dans un petit restaurant et on a beaucoup ri. | في النهاية أكلنا شوربة لذيذة في مطعم صغير وضحكنا كثيرًا. | In the end we had a good soup in a small restaurant and laughed a lot.
+? Sami a organisé ___. | un pique-nique / une fête / un concert | j'ai organisé un pique-nique. | j'ai organisé un pique-nique.
+? Ils ont pris ___ pour Ajloun. | le bus / le train / la voiture | nous avons pris le bus. | nous avons pris le bus.
+? Sami a oublié ___. | les sandwichs / les verres / son téléphone | j'ai oublié le sac des sandwichs. | j'ai oublié le sac des sandwichs.
+? À midi, il a ___. | plu / neigé / fait beau | il a commencé à pleuvoir. | il a commencé à pleuvoir.
+? Ils ont mangé ___. | au restaurant / sous la pluie / dans le bus | dans un petit restaurant. | dans un petit restaurant.
+? Finalement, ils ont ___. | beaucoup ri / beaucoup pleuré / beaucoup dormi | on a beaucoup ri. | on a beaucoup ri.
+# Raconter dans l'ordre | نحكي بالترتيب | Telling it in order
+rule | d'abord (أولًا)، ensuite / puis (ثم)، après (بعدها)، finalement (في النهاية). | d'abord (first), ensuite / puis (then), après (after that), finalement (in the end).
+rule | commencer à + مصدر: Il a commencé à neiger. | commencer à + infinitive: Il a commencé à neiger.
+- d'abord | أولًا | first
+- ensuite | ثم | then
+- après | بعد ذلك | after that
+- Il a commencé à pleuvoir. | بدأ المطر. | It started to rain.
+> D'abord, on a visité le château, ensuite on a mangé. | أولًا زرنا القلعة، ثم أكلنا. | First we visited the castle, then we ate.
+> Elle a commencé à étudier le français en mars. | بدأت تدرس الفرنسية في آذار. | She started studying French in March.
+? D'abord, on a mangé. ___, on a dansé. | Ensuite / Avant-hier / Déjà | d'abord … ensuite. | d'abord … ensuite.
+? Il a commencé ___ pleuvoir. | à / de / pour | commencer à. | commencer à.
+? J'ai ___ mon sac dans le taxi ! | oublié / oublier / oublie | j'ai oublié. | j'ai oublié.
+? ___ journée ! Je suis fatigué. | Quelle / Quel / Quels | journée مؤنث: Quelle. | journée is feminine: Quelle.
+? Nous avons ___ un petit restaurant. | trouvé / trouver / trouvons | nous avons trouvé. | nous avons trouvé.
+
+@lesson Q1 | Révision : unité 15 | مراجعة الوحدة 15 | Review: unit 15
+intro | مراجعة كلمات الماضي والخروج، وle passé composé مع avoir. | Review of past-time words, going out, and the passé composé with avoir.
+sum | راجعنا الوحدة 15. التالي: السفر، والماضي مع être. | Unit 15 reviewed. Next: travel, and the past with être.
+words
+# Hier, j'ai… | أمس... | Yesterday I…
+rule | avoir + الماضي: é، i، u أو صيغة شاذة. النفي: n'ai pas. | avoir + participle: é, i, u or irregular. Negative: n'ai pas.
+- J'ai rencontré Paul hier. | التقيت ببول أمس. | I met Paul yesterday.
+- Tu as pris une photo ? | هل التقطت صورة؟ | Did you take a photo?
+- Il n'a pas écrit. | لم يكتب. | He didn't write.
+- Nous avons bien mangé. | أكلنا جيدًا. | We ate well.
+> La semaine dernière, mes parents ont acheté une nouvelle voiture. | الأسبوع الماضي اشترى والداي سيارة جديدة. | Last week my parents bought a new car.
+> Vous n'avez pas encore visité Jérash ? | ألم تزوروا جرش بعد؟ | Haven't you visited Jerash yet?
+? Hier, il a ___ un cadeau pour son anniversaire. | eu / avoir / été | avoir ← eu. | avoir → eu.
+? Nous n'avons ___ encore mangé. | pas / rien / plus | pas encore. | pas encore.
+? Il a ___ trois langues à l'école. | appris / apprendu / apprend | apprendre ← appris. | apprendre → appris.
+? Les enfants ___ choisi un gâteau. | ont / sont / a | ils ont choisi. | ils ont choisi.
+? J'ai vu ce film ___ deux jours. | il y a / depuis / dans | قبل مدة: il y a. | Ago: il y a.
+? Tu as ___ tes devoirs ? | fait / fais / faites | faire ← fait. | faire → fait.
+? L'année ___, nous avons visité Rome. | dernière / dernier / derniers | année مؤنث. | année is feminine.
+? Elle a ___ à toutes les questions. | répondu / répondé / répond | -re ← u. | -re → u.

@@ -323,6 +323,8 @@ export type PracticeAsk = {
   now?: () => number;
   wait?: (ms: number) => Promise<void>;
   log?: (message: string) => void;
+  /** An answer came but our own check refused it (no JSON): not charged to the learner. */
+  onWasted?: () => void;
 };
 
 const PRACTICE_MODEL = "openai/gpt-oss-120b";
@@ -390,6 +392,7 @@ export async function askPracticeModel(
         const reply =
           readJson(text) ?? (finish === "stop" ? ask.plainReply?.(text.trim()) : null) ?? null;
         if (reply !== null) return { ok: true, reply };
+        ask.onWasted?.();
         reason = "failed";
         log(`Practice model: no JSON (try ${attempt}, finish ${String(finish)})`);
       }
@@ -440,7 +443,7 @@ function arabicFailureView(code: string | undefined, message: string): PracticeF
   // No cards from this part (a rule or explanation without examples): questions still work.
   if (code === "no_cards") return { message: NO_CARDS_TEXT, retry: false, alternative: "make_mcq" };
   // This month's Groq requests are used up: trying again cannot help until the month turns.
-  if (code === "groq_requests_used") return { message, retry: false, alternative: null };
+  if (code === "emith_requests_used") return { message, retry: false, alternative: null };
   return { message, retry: true, alternative: null };
 }
 
@@ -454,7 +457,7 @@ const FAILURE_EN: Record<string, string> = {
   no_cards:
     "I couldn't make cards from this part. Rules and explanations without examples don't make good cards.",
   no_questions: "I couldn't make questions from this part. Select a slightly bigger part.",
-  groq_requests_used: "This month's practice requests are used up. They start again next month.",
+  emith_requests_used: "This month's practice requests are used up. They start again next month.",
 };
 
 function englishFailure(code: string | undefined): string {
@@ -766,6 +769,11 @@ export function practiceUserMessage(quote: string, context: string): string {
 /** The line under a practice's title: where it came from and how long it stays. */
 export const PRACTICE_NOTE = "من الجزء اللي حدّدته · متاحة خلال زيارة الدرس الحالية";
 export const PRACTICE_NOTE_EN = "From the part you selected · here for this visit to the lesson";
+
+/** PRACTICE_NOTE in the site's language: use this to show it. */
+export function practiceNote(ui: "ar" | "en"): string {
+  return ui === "ar" ? PRACTICE_NOTE : PRACTICE_NOTE_EN;
+}
 
 /** A practice's title: «فلاش كاردز» or «تمارين اختيار». */
 export function practiceTitle(view: { action: string }, learner: "ar" | "en" = "ar"): string {

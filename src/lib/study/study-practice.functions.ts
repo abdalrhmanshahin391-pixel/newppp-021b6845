@@ -4,6 +4,7 @@
 // for the current visit; nothing is stored. Previews by an admin count nothing.
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
+import type { EmithMeter, EmithTool } from "@/lib/emith-meter.server";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { resolveRequest } from "./study-request.functions";
 import { MAX_REQUEST_SEGMENTS } from "./study-resolve";
@@ -20,6 +21,8 @@ import {
   type StudyCard,
   type StudyMcq,
 } from "./study-practice";
+import { getRequestHeader } from "@tanstack/react-start/server";
+import { languageFromCookie, type UiLanguage } from "@/lib/ui-language";
 
 const PracticeInput = z.object({
   lessonId: z.string().uuid(),
@@ -38,14 +41,20 @@ const PracticeInput = z.object({
 
 type Failure = { ok: false; code: string; message: string; retryAfter?: number };
 
-/** This month's Groq requests are used up: the practice window says so, with no retry. */
-async function groqUsedUp(context: { supabase: any; userId?: string }): Promise<Failure | null> {
-  const { takeGroqRequestFor } = await import("@/lib/groq-requests.server");
-  const taken = await takeGroqRequestFor(context);
-  if (taken.ok) return null;
-  return taken.reason === "used"
-    ? { ok: false, code: "groq_requests_used", message: taken.message }
-    : { ok: false, code: "failed", message: taken.message };
+/**
+ * Emith requests for one answer, by its real tokens (emith-meter.server.ts); or why not: used up
+ * (the practice window says so, with no retry), too many at once, or the counter unreachable.
+ */
+async function emithMeter(
+  context: { supabase: any; userId?: string },
+  tool: EmithTool,
+): Promise<EmithMeter | Failure> {
+  const { startEmithMeter } = await import("@/lib/emith-meter.server");
+  const meter = await startEmithMeter(context, tool);
+  if (meter.ok) return meter;
+  return meter.reason === "used"
+    ? { ok: false, code: "emith_requests_used", message: meter.message }
+    : { ok: false, code: "failed", message: meter.message };
 }
 export type CardsResult = { ok: true; cards: StudyCard[] } | Failure;
 export type McqResult = { ok: true; questions: StudyMcq[] } | Failure;
@@ -79,11 +88,12 @@ async function askModel(
   system: string,
   user: string,
   maxTokens: number,
-  budgetMs?: number,
+  budgetMs: number | undefined,
+  meter: { fetch: typeof fetch; wasted: () => void },
 ) {
-  // Wrapped: the platform's fetch must be called on its own, not as a method of another object.
   return askPracticeModel({
-    fetch: (input, init) => fetch(input, init),
+    fetch: meter.fetch,
+    onWasted: meter.wasted,
     key,
     system,
     user,
@@ -97,32 +107,38 @@ export const studyMakeCards = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator(parse)
   .handler(async ({ data, context }): Promise<CardsResult> => {
+    const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const key = await practiceKey();
     if (!key) return NO_KEY;
-    const outcome = await resolveRequest(context, {
-      ...data,
-      action: "make_cards",
-      channel: "text",
-    });
+    const outcome = await resolveRequest(
+      context,
+      { ...data, action: "make_cards", channel: "text" },
+      ui,
+    );
     if ("result" in outcome) return outcome.result as Failure;
-    const usedUp = await groqUsedUp(context);
-    if (usedUp) return usedUp;
-    const { quote, context: lessonContext } = outcome.resolved;
-    const style = data.style;
-    const made = await makeCards({
-      ask: (system, user, budgetMs) => askModel(key, system, user, 3500, budgetMs),
-      quote,
-      context: lessonContext,
-      // Word cards come from the selection only; a sentence card may also be an example sentence
-      // of a selected rule, from the lines around it.
-      checkText: style === "terms" ? quote : `${quote}\n${lessonContext}`,
-      style,
-      learner: data.learner,
+    const meter = await emithMeter(context, "cards");
+    if (!meter.ok) return meter;
+    return meter.run(async (fetch) => {
+      const ask = { fetch, wasted: meter.discardLast };
+      const { quote, context: lessonContext } = outcome.resolved;
+      const style = data.style;
+      const made = await makeCards({
+        ask: (system, user, budgetMs) => askModel(key, system, user, 3500, budgetMs, ask),
+        quote,
+        context: lessonContext,
+        // Word cards come from the selection only; a sentence card may also be an example sentence
+        // of a selected rule, from the lines around it.
+        checkText: style === "terms" ? quote : `${quote}\n${lessonContext}`,
+        style,
+        learner: data.learner,
+      });
+      if (!made.ok)
+        return { ok: false, code: made.reason, message: PRACTICE_FAILURE_TEXT[made.reason] };
+      if (!made.cards.length) return { ok: false, code: "no_cards", message: NO_CARDS_TEXT };
+      return { ok: true, cards: made.cards };
     });
-    if (!made.ok)
-      return { ok: false, code: made.reason, message: PRACTICE_FAILURE_TEXT[made.reason] };
-    if (!made.cards.length) return { ok: false, code: "no_cards", message: NO_CARDS_TEXT };
-    return { ok: true, cards: made.cards };
   });
 
 /** Questions with four options and one right answer, from the selection. */
@@ -130,27 +146,35 @@ export const studyMakeMcq = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator(parse)
   .handler(async ({ data, context }): Promise<McqResult> => {
+    const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const key = await practiceKey();
     if (!key) return NO_KEY;
-    const outcome = await resolveRequest(context, {
-      ...data,
-      action: "make_mcq",
-      channel: "text",
-    });
-    if ("result" in outcome) return outcome.result as Failure;
-    const usedUp = await groqUsedUp(context);
-    if (usedUp) return usedUp;
-    const { quote, context: lessonContext } = outcome.resolved;
-    const count = mcqCount(quote);
-    const asked = await askModel(
-      key,
-      mcqSystemPrompt(count, data.learner),
-      practiceUserMessage(quote, lessonContext),
-      4000,
+    const outcome = await resolveRequest(
+      context,
+      { ...data, action: "make_mcq", channel: "text" },
+      ui,
     );
-    if (!asked.ok)
-      return { ok: false, code: asked.reason, message: PRACTICE_FAILURE_TEXT[asked.reason] };
-    const questions = cleanMcqs(asked.reply, count);
-    if (!questions.length) return { ok: false, code: "no_questions", message: NO_MCQ_TEXT };
-    return { ok: true, questions };
+    if ("result" in outcome) return outcome.result as Failure;
+    const meter = await emithMeter(context, "mcq");
+    if (!meter.ok) return meter;
+    return meter.run(async (fetch) => {
+      const ask = { fetch, wasted: meter.discardLast };
+      const { quote, context: lessonContext } = outcome.resolved;
+      const count = mcqCount(quote);
+      const asked = await askModel(
+        key,
+        mcqSystemPrompt(count, data.learner),
+        practiceUserMessage(quote, lessonContext),
+        4000,
+        undefined,
+        ask,
+      );
+      if (!asked.ok)
+        return { ok: false, code: asked.reason, message: PRACTICE_FAILURE_TEXT[asked.reason] };
+      const questions = cleanMcqs(asked.reply, count);
+      if (!questions.length) return { ok: false, code: "no_questions", message: NO_MCQ_TEXT };
+      return { ok: true, questions };
+    });
   });

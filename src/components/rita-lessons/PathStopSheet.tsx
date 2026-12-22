@@ -4,6 +4,8 @@ import { PathQuiz } from "./PathQuiz";
 import { useServerFn } from "@tanstack/react-start";
 import { useEffect, useRef, useState } from "react";
 import { toast } from "@/lib/toast";
+import { uiText } from "@/lib/ui-language";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { ExternalLink, FileText, Link2, Loader2, Trash2, Upload, X } from "lucide-react";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import {
@@ -23,8 +25,13 @@ import {
   type LearnerResource,
 } from "@/lib/rita-resources";
 
+type Ui = "en" | "ar";
+const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
+
 const message = (cause: unknown) =>
-  cause instanceof Error ? cause.message : "ما زبطت. جرّب مرة ثانية.";
+  cause instanceof Error
+    ? cause.message
+    : uiText("That didn't work. Try again.", "ما زبطت. جرّب مرة ثانية.");
 
 /**
  * The sheet of one stop on the path. A learner sees a resources stop's files and links and opens
@@ -45,6 +52,7 @@ export function PathStopSheet({
   onClose: () => void;
   onChanged: () => Promise<void>;
 }) {
+  const ui = useUiLanguage();
   const listFn = useServerFn(getPathItemResources);
   const addFn = useServerFn(adminAddPathItemResource);
   const removeFn = useServerFn(adminDeletePathItemResource);
@@ -225,7 +233,12 @@ export function PathStopSheet({
           <span className="lp-sheet-dot" />
           <h3>{item.kind === "finish" ? `خط نهاية ${item.title}` : pathItemTitle(item)}</h3>
           {!embedded && (
-            <button type="button" onClick={onClose} aria-label="سكّر" className="lp-sheet-x">
+            <button
+              type="button"
+              onClick={onClose}
+              aria-label={text(ui, "Close", "سكّر")}
+              className="lp-sheet-x"
+            >
               <X size={18} />
             </button>
           )}
@@ -255,7 +268,9 @@ export function PathStopSheet({
                 <Loader2 className="animate-spin" />
               </div>
             ) : resources.length === 0 ? (
-              <p className="lp-sheet-empty">لسا ما في ملفات أو روابط هون.</p>
+              <p className="lp-sheet-empty">
+                {text(ui, "No files or links here yet.", "لسا ما في ملفات أو روابط هون.")}
+              </p>
             ) : (
               resources.map((resource) => (
                 <div key={resource.id} className="lp-res">

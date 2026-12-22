@@ -4,9 +4,11 @@ import { splitSheet } from "@/lib/rita-sheet";
 import { parseParagraph, splitParagraphs, textDirection, type ChatSegment } from "./chat-text";
 import { revealTokens } from "./chat-reveal";
 import { RitaSheet } from "./RitaSheet";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
 import "./chat-reveal.css";
 
-/** A line being written: how many of its pieces show, and from which piece they fade in. */
+/** A line being written: how many of its pieces show, and from which piece on they fade in
+ *  (pieces already there when the line first showed do not fade in again). */
 export type ChatReveal = { visible: number; animateFrom: number };
 
 /**
@@ -33,6 +35,7 @@ export function ChatText({
    */
   reveal?: ChatReveal;
 }) {
+  const ui = useUiLanguage();
   // A long answer: the spoken sentence, then the written sheet laid out like the guide.
   const { speech, sheet } = splitSheet(text);
   if (sheet || speech !== text) {
@@ -52,7 +55,9 @@ export function ChatText({
       <div className={className}>
         {heard && <ChatText text={heard} onPhrase={onPhrase} />}
         <div className="mt-1 border-l-2 border-[var(--pp-line)] pl-3 opacity-45">
-          <span className="mb-1 block text-xs font-semibold">توقفت هنا</span>
+          <span className="mb-1 block text-xs font-semibold">
+            {ui === "ar" ? "توقفت هنا" : "Stopped here"}
+          </span>
           <ChatText text={unheard} onPhrase={onPhrase} />
         </div>
       </div>
@@ -133,9 +138,9 @@ function renderSegment(
 
 /**
  * The line while it is being written: the same paragraphs, segments and chips as the finished
- * line, cut into words (chat-reveal.ts). Only the first `visible` pieces are there; the ones that
- * come after `animateFrom` fade in from light to full colour (chat-reveal.css). Each piece keeps
- * its place (its key), so a word that is already there never fades in twice.
+ * line, cut into words (chat-reveal.ts). Only the words said so far are there; each new one
+ * fades in whole (chat-reveal.css), so Arabic keeps its joined shapes and no word is ever shown
+ * half drawn. Each piece keeps its place (its key), so a word already there stays as it is.
  */
 function RevealedText({
   text,
@@ -150,6 +155,8 @@ function RevealedText({
 }) {
   const direction = textDirection(text);
   const tokens = revealTokens(text).slice(0, Math.max(0, reveal.visible));
+  const { animateFrom } = reveal;
+
   const paragraphs: { direction: "rtl" | "ltr"; pieces: ReactNode[] }[] = [];
   tokens.forEach((token, index) => {
     const paragraph = (paragraphs[token.paragraph] ??= { direction: token.direction, pieces: [] });
@@ -158,7 +165,7 @@ function RevealedText({
         ? { kind: "foreign", value: token.value, strong: token.strong }
         : { kind: token.kind === "phrase" ? "bold" : token.kind, value: token.value };
     paragraph.pieces.push(
-      <span key={index} className={index >= reveal.animateFrom ? "cx-rv" : undefined}>
+      <span key={index} className={index >= animateFrom ? "cx-rv-in" : undefined}>
         {token.kind === "text" ? token.value : renderSegment(segment, 0, token.direction, onPhrase)}
       </span>,
     );

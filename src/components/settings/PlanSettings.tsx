@@ -5,8 +5,6 @@ import {
   subscriptionLabel,
   settingsDate,
   settingsText as t,
-  SETTINGS_METERS,
-  settingsAllowance,
   type SettingsLang,
 } from "@/lib/settings";
 
@@ -17,6 +15,17 @@ import { useEmithPack } from "@/hooks/useEmithPack";
 import { boughtLeft, groqRequestLevel } from "@/lib/groq-requests";
 import { isPaidPlan, packPrice } from "@/lib/emith-packs";
 import { voiceTimeLabel } from "@/lib/free-talk-time";
+import { hoursWords } from "@/lib/call-time-packs";
+
+/** "ساعة", "ساعتين", "3 ساعات", "30 دقيقة" for the extra call time line. */
+function arabicHours(seconds: number): string {
+  const minutes = Math.round(seconds / 60);
+  const h = Math.floor(minutes / 60);
+  const m = minutes % 60;
+  if (h === 0) return `${m} دقيقة`;
+  const hours = h === 1 ? "ساعة" : h === 2 ? "ساعتين" : h <= 10 ? `${h} ساعات` : `${h} ساعة`;
+  return m ? `${hours} و${m} دقيقة` : hours;
+}
 import { SettingsFailure, SettingsLoading, SettingsNotice, SettingsRow } from "./SettingsControls";
 
 export function PlanSettings({
@@ -41,7 +50,7 @@ export function PlanSettings({
   const sub = subscription.data;
   const extra = plan as typeof plan & {
     currency?: string | null;
-    max_groq_requests?: number | null;
+    max_emith_requests?: number | null;
   };
   const free = plan.price_cents === 0;
   const lifetime = plan.billing_kind === "lifetime";
@@ -82,9 +91,9 @@ export function PlanSettings({
             ? t(lang, "of calls to try Uzywa", "مكالمات لتجربة يوزيوا")
             : t(lang, "of calls a month", "مكالمات بالشهر"),
     });
-  if (typeof extra.max_groq_requests === "number")
+  if (typeof extra.max_emith_requests === "number")
     figures.push({
-      value: number(extra.max_groq_requests),
+      value: number(extra.max_emith_requests),
       label: t(lang, "Emith requests a month", "طلب من Emith بالشهر"),
     });
   return (
@@ -208,23 +217,14 @@ export function PlanSettings({
     </>
   );
 }
-export function UsageSettings({
-  lang,
-  query,
-}: {
-  lang: SettingsLang;
-  query: SettingsData["plan"];
-}) {
-  const data = query.data;
-  if (!data && query.isError)
-    return <SettingsFailure lang={lang} onRetry={() => void query.refetch()} />;
-  if (!data) return <SettingsLoading lang={lang} />;
+export function UsageSettings({ lang }: { lang: SettingsLang }) {
+  const voice = useVoiceTime();
+  const requests = useGroqRequests();
+  const refreshing = voice.isFetching || requests.isFetching;
   const format = (number: number) =>
     new Intl.NumberFormat(lang === "ar" ? "ar-JO" : "en-GB", { maximumFractionDigits: 0 }).format(
       number,
     );
-  if (!data.plan || !data.usage)
-    return <SettingsFailure lang={lang} onRetry={() => void query.refetch()} />;
   return (
     <>
       <p className="settings-section-note">
@@ -234,72 +234,20 @@ export function UsageSettings({
           "هذه حدود الخدمات الفعلية على حسابك، وتشمل رصيد الباقات الإضافية.",
         )}
       </p>
-      {query.isError && (
-        <SettingsNotice kind="error">
-          {t(
-            lang,
-            "Couldn’t refresh. Your last loaded balance is shown.",
-            "تعذّر التحديث. المعروض هو آخر رصيد تم تحميله.",
-          )}
-        </SettingsNotice>
-      )}
       <div className="settings-usage-list">
         <PlanAllowances lang={lang} format={format} />
-        {SETTINGS_METERS.map((meter) => {
-          const balance = settingsAllowance(data, meter);
-          return (
-            <div key={meter.key} className="settings-usage-row">
-              <div className="settings-usage-heading">
-                <h3>{t(lang, meter.en, meter.ar)}</h3>
-                <span>
-                  {balance.total === null
-                    ? t(lang, "Unlimited", "غير محدود")
-                    : balance.total === undefined
-                      ? t(lang, "Not available", "غير متاح")
-                      : t(
-                          lang,
-                          `${format(balance.left!)} remaining`,
-                          `${format(balance.left!)} متبقي`,
-                        )}
-                </span>
-              </div>
-              {balance.total !== null && balance.total !== undefined && balance.total > 0 && (
-                <div
-                  className="settings-meter"
-                  role="progressbar"
-                  aria-label={t(lang, meter.en, meter.ar)}
-                  aria-valuemin={0}
-                  aria-valuemax={balance.total}
-                  aria-valuenow={Math.min(balance.used, balance.total)}
-                  aria-valuetext={t(
-                    lang,
-                    `${format(balance.used)} used of ${format(balance.total)}`,
-                    `${format(balance.used)} مستخدم من ${format(balance.total)}`,
-                  )}
-                >
-                  <span style={{ width: `${balance.percent}%` }} />
-                </div>
-              )}
-              <p className="settings-hint">
-                {t(lang, `${format(balance.used)} used`, `${format(balance.used)} مستخدم`)}
-                {balance.total !== null &&
-                  balance.total !== undefined &&
-                  ` · ${t(lang, `${format(balance.total)} total`, `${format(balance.total)} إجمالي`)}`}
-                {balance.extra > 0 &&
-                  ` · ${t(lang, `${format(balance.extra)} from extra packs`, `${format(balance.extra)} من الباقات الإضافية`)}`}
-              </p>
-            </div>
-          );
-        })}
       </div>
       <div className="settings-actions">
         <button
           type="button"
           className="settings-button settings-button-secondary"
-          disabled={query.isFetching}
-          onClick={() => void query.refetch()}
+          disabled={refreshing}
+          onClick={() => {
+            void voice.refetch();
+            void requests.refetch();
+          }}
         >
-          {query.isFetching
+          {refreshing
             ? t(lang, "Refreshing…", "جاري التحديث…")
             : t(lang, "Refresh balance", "تحديث الرصيد")}
         </button>
@@ -327,6 +275,8 @@ function PlanAllowances({
   const r = requests.data;
   const capped = !!r && !r.unlimited && r.limit !== null && r.left !== null;
   const noTime = !!voice.data && !voice.data.unlimited && !voice.data.limitSeconds;
+  // Extra call time bought on top of the plan (used after the plan's own minutes).
+  const extraTime = Math.max(0, Number(voice.data?.boughtSeconds ?? 0) || 0);
   return (
     <>
       <div className="settings-usage-row">
@@ -351,6 +301,8 @@ function PlanAllowances({
           {voice.data?.resetsAt &&
             !noTime &&
             ` · ${t(lang, "Renews", "يتجدد")} ${settingsDate(voice.data.resetsAt, lang)}`}
+          {extraTime > 0 &&
+            ` · ${t(lang, `${hoursWords(extraTime)} of extra time`, `${arabicHours(extraTime)} وقت إضافي`)}`}
         </p>
       </div>
       <div className="settings-usage-row">

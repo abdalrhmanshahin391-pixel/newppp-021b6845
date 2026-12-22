@@ -3,10 +3,12 @@ import { Check, Loader2, MessageCircleQuestion, Play, RotateCcw } from "lucide-r
 import type { LessonStep } from "@/lib/rita-lesson-engine";
 import { ChatText } from "@/components/rita/ChatText";
 import { LessonStars } from "./LessonArt";
-import { useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import type { LessonRunHandle } from "./useLessonRun";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { lessonText } from "@/lib/learner-language";
+import { LessonCardSave } from "./LessonCardSave";
+import { talkLessonCards, type LessonCard, type SeenLessonPart } from "@/lib/lesson-cards";
 
 type PickText = <T>(ar: T, en: T) => T;
 
@@ -28,6 +30,7 @@ export function LessonFlow({
   const { t, value: learner } = useLearnerLanguage();
   const view = run.view;
   const step = run.step;
+  const cards = useSeenLessonCards(run);
   if (!view || !step) return null;
   const english = learner === "en";
   const intro = lessonText(learner, view.intro_ar, view.intro_en);
@@ -102,7 +105,9 @@ export function LessonFlow({
           />
         </article>
       )}
-      {step.phase === "done" && <DoneCard run={run} step={step} nextLessonId={nextLessonId} />}
+      {step.phase === "done" && (
+        <DoneCard run={run} step={step} nextLessonId={nextLessonId} cards={cards} />
+      )}
       {run.failed && !exerciseShowing(step) && (
         <div role="alert" className="rita-ex-alert">
           <span>
@@ -322,12 +327,17 @@ function DoneCard({
   run,
   step,
   nextLessonId,
+  cards,
 }: {
   run: LessonRunHandle;
   step: LessonStep;
   nextLessonId: string | null;
+  cards: LessonCard[];
 }) {
-  const { t } = useLearnerLanguage();
+  const { t, value: learner } = useLearnerLanguage();
+  const view = run.view;
+  const lessonTitle =
+    (learner === "en" ? view?.title || view?.title_ar : view?.title_ar || view?.title) ?? "";
   const stars = step.summary?.stars ?? 0;
   const ended = run.view?.status === "abandoned";
   return (
@@ -379,8 +389,69 @@ function DoneCard({
           {t("أعد الدرس", "Repeat the lesson")}
         </button>
       </div>
+      {!ended && <LessonCardSave cards={cards} title={lessonTitle} />}
     </article>
   );
+}
+
+type Part = SeenLessonPart & { id: string; index: number };
+
+/** Where a run's explained parts are kept for this tab (not a `rita_` key: never synced). */
+const SEEN_PREFIX = "uzy_lesson_seen_";
+
+function readSeen(runId: string): SeenLessonPart[] {
+  try {
+    const raw = window.sessionStorage.getItem(SEEN_PREFIX + runId);
+    const parsed = raw ? JSON.parse(raw) : [];
+    return Array.isArray(parsed) ? (parsed as SeenLessonPart[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * The page only ever sees the part being explained, so each part's examples and table are noted as
+ * it is shown, for the save at the end of the lesson. Kept per run in this tab, so a reload before
+ * the end keeps them too.
+ */
+function useSeenLessonCards(run: LessonRunHandle): LessonCard[] {
+  const { value: learner } = useLearnerLanguage();
+  const runId = run.view?.run_id ?? "";
+  const step = run.step;
+  const [parts, setParts] = useState<Part[]>([]);
+
+  useEffect(() => {
+    if (!runId || typeof window === "undefined") return;
+    setParts(readSeen(runId) as Part[]);
+  }, [runId]);
+
+  useEffect(() => {
+    if (!runId || step?.phase !== "explain" || !step.explain || !step.section) return;
+    const section = step.section;
+    const explain = step.explain;
+    const part: Part = {
+      id: section.id,
+      index: section.index,
+      title:
+        learner === "en" ? section.title_en || section.title : section.title_ar || section.title,
+      table: explain.table.map((row) => ({ left: row.left, right: row.right })),
+      examples: explain.examples.map((example) => ({
+        text: example.text,
+        note: lessonText(learner, example.note_ar, example.note_en ?? ""),
+      })),
+    };
+    setParts((old) => {
+      const next = [...old.filter((p) => p.id !== part.id), part].sort((a, b) => a.index - b.index);
+      try {
+        window.sessionStorage.setItem(SEEN_PREFIX + runId, JSON.stringify(next));
+      } catch {
+        /* private mode: the save still has this tab's parts */
+      }
+      return next;
+    });
+  }, [learner, runId, step]);
+
+  return useMemo(() => talkLessonCards(parts), [parts]);
 }
 
 function TrailText({ done, count }: { done: number; count: number }) {

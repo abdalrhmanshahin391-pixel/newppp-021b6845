@@ -1,5 +1,6 @@
 // The free conversation's writing in real browsers (ChatReveal.tsx, chat-reveal.css): Uzywa's
-// answer waits for her voice, follows the words she has said and never runs past them, a long
+// answer waits for her voice, shows each word whole as she says it with a short fade, never runs
+// past her voice, and writes out the last words when she finishes; a long
 // answer and reduced motion show at once, the learner's bubble grows in place, Arabic words keep
 // their joined shapes while they are written, and nothing spills sideways on a phone, a tablet or
 // a computer. Chromium and WebKit (the engine of Safari on iPhone and iPad). Needs Playwright
@@ -35,6 +36,11 @@ const HARNESS = `
 import { createRoot } from "react-dom/client";
 import { ReplyReveal, useLearnerReveal } from "./ChatReveal";
 import { ChatText } from "./ChatText";
+import i18n from "i18next";
+import { initReactI18next } from "react-i18next";
+
+// The site in Arabic: ChatText's own words follow the site's language.
+i18n.use(initReactI18next).init({ lng: "ar", fallbackLng: "en", resources: { ar: { translation: {} }, en: { translation: {} } } });
 
 function Learner({ text, live }) {
   const reveal = useLearnerReveal(text, live);
@@ -165,6 +171,21 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
 
       // The whole sentence said: the whole sentence written, still word by word (faded spans).
       await set(page, { reply: { ...base, key: "a", speaking: true, heardWords: all } });
+      // The newest word fades in whole (no mask, no half-drawn letters), and the browser really
+      // runs the fade: caught part way, it is lighter than full.
+      await page.waitForTimeout(30);
+      assert.ok(
+        await page.evaluate(() =>
+          Array.from(document.querySelectorAll<HTMLElement>("#reply .cx-rv-in")).some((el) => {
+            const style = getComputedStyle(el) as CSSStyleDeclaration & {
+              webkitMaskImage?: string;
+            };
+            const masked = /gradient|url/.test(style.maskImage || style.webkitMaskImage || "");
+            return style.animationName === "cx-rv-in" && Number(style.opacity) < 1 && !masked;
+          }),
+        ),
+        `${type.name()}: the newest word fades in whole`,
+      );
       await page.waitForFunction(
         (expected: never) =>
           (document.querySelector("#reply")?.textContent ?? "").replace(/\s+/g, " ").trim() ===
@@ -173,7 +194,7 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
         { timeout: 3000 },
       );
       assert.ok(
-        await page.evaluate(() => document.querySelectorAll("#reply .cx-rv").length > 3),
+        await page.evaluate(() => document.querySelectorAll("#reply .cx-rv-in").length > 3),
         `${type.name()}: new words fade in`,
       );
 
@@ -211,13 +232,30 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
         reply: { ...base, key: "a", live: false, speaking: false, heardWords: all },
       });
       await page.waitForFunction(
-        () => document.querySelectorAll("#reply .cx-rv").length === 0,
+        () => document.querySelectorAll("#reply .cx-rv-in").length === 0,
         undefined,
         {
           timeout: 3000,
         },
       );
       assert.equal(await shown(page, "#reply"), SHORT);
+
+      // She finishes before the last words were reported: they still come in, quickly.
+      await set(page, {
+        reply: { ...base, key: "g", speaking: true, heardWords: all.slice(0, 3) },
+      });
+      await page.waitForTimeout(300);
+      assert.equal(await shown(page, "#reply"), all.slice(0, 3).join(" "));
+      await set(page, {
+        reply: { ...base, key: "g", live: false, speaking: false, heardWords: all.slice(0, 3) },
+      });
+      await page.waitForFunction(
+        (expected: never) =>
+          (document.querySelector("#reply")?.textContent ?? "").replace(/\s+/g, " ").trim() ===
+          expected,
+        SHORT,
+        { timeout: 2000 },
+      );
 
       // Her voice plays but no word was reported: it is written at about her pace, not at once.
       await set(page, { reply: { ...base, key: "b", speaking: true } });

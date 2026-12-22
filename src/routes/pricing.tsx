@@ -1,8 +1,19 @@
 import { BooksReaderCard } from "@/components/pricing/BooksReaderCard";
+import { CallTimeTopUpCard } from "@/components/pricing/CallTimeTopUpCard";
 import { EmithTopUpCard } from "@/components/pricing/EmithTopUpCard";
+import { EmithPricingFilm } from "@/components/pricing/EmithPricingFilm";
+import { EmithRequestCost } from "@/components/pricing/EmithRequestCost";
+import { StudyTermPlans } from "@/components/pricing/StudyTermPlans";
 import { listEmithPacks } from "@/lib/emith-packs.functions";
+import { listCallTimePacks, myCallTimeTopUp } from "@/lib/call-time-packs.functions";
+import {
+  mainCallTimePack,
+  planHasCallTime,
+  timeTopUpHref,
+  type CallTimePack,
+} from "@/lib/call-time-packs";
 import { isPaidPlan, mainPack, packPrice, topUpHref, type EmithPack } from "@/lib/emith-packs";
-import { EMITH_BOARD_REQUESTS } from "@/lib/groq-requests";
+import { REFUND_DAYS } from "@/lib/legal-content";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -17,7 +28,7 @@ import {
   Sparkles,
   type LucideIcon,
 } from "lucide-react";
-import { periodSuffix, planBillingMonths } from "@/lib/plan-billing";
+import { isTermPlanWithoutVoice, periodSuffix, planBillingMonths } from "@/lib/plan-billing";
 import { ProHeader } from "@/components/home/procreate/ProHeader";
 import { OfferRibbon, discountPercent, offerLive } from "@/components/pricing/offer";
 import { myPlanUsage, listPlans, type PlanRow } from "@/lib/plans.functions";
@@ -32,25 +43,27 @@ import { siteUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/pricing")({
   loader: async () => {
-    // The Emith top-up is read beside the plans; none on sale (or none readable) hides its card.
-    const [plans, packs] = await Promise.all([
+    // The Emith top-up and extra call time are read beside the plans; none on sale (or none
+    // readable) hides their cards.
+    const [plans, packs, timePacks] = await Promise.all([
       (listPlans() as Promise<FullPlan[]>).catch(() => undefined),
       listEmithPacks().catch(() => [] as EmithPack[]),
+      listCallTimePacks().catch(() => [] as CallTimePack[]),
     ]);
-    return { plans, packs };
+    return { plans, packs, timePacks };
   },
   head: () => ({
     meta: [
       { title: "Uzywa plans and prices: daily voice calls, lessons and books" },
       {
         name: "description",
-        content:
-          "Try Uzywa free with 10 minutes of calls, then choose a monthly plan: minutes with your AI voice tutor every day, path lessons, book study and Emith requests. First payments have a 14-day money-back guarantee.",
+        content: `Choose a plan with daily calls with your AI voice tutor, or Uzywa Lite without voice for 3 months, 7 months or a year: path lessons, book study and Emith requests. Every payment has a ${REFUND_DAYS}-day money-back guarantee.`,
       },
       { property: "og:title", content: "Uzywa plans and prices" },
       {
         property: "og:description",
-        content: "Daily calls with your AI voice tutor, path lessons, book study and Emith requests.",
+        content:
+          "Daily calls with your AI voice tutor, path lessons, book study and Emith requests.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: siteUrl("/pricing") },
@@ -74,15 +87,12 @@ type FullPlan = PlanRow & {
   feature_all_in_one?: boolean;
   billing_kind?: "monthly" | "lifetime";
   once_cents?: number;
-  paddle_price_monthly?: string | null;
-  paddle_price_yearly?: string | null;
-  paddle_price_once?: string | null;
   ribbon_label?: string | null;
   ribbon_color?: string | null;
   compare_cents?: number | null;
   offer_ends_at?: string | null;
   /** Groq requests a month; null = no cap. */
-  max_groq_requests?: number | null;
+  max_emith_requests?: number | null;
 };
 
 const SYMBOL: Record<string, string> = { USD: "$", EUR: "€", GBP: "£", JOD: "JD " };
@@ -120,9 +130,9 @@ function callsAMonth(p: FullPlan): string {
   return `${minutes.toLocaleString("en-US")} min`;
 }
 
-/** Emith requests a month (counted by `max_groq_requests`), as the card's second figure. */
+/** Emith requests a month (counted by `max_emith_requests`), as the card's second figure. */
 function groqRequests(p: FullPlan): string {
-  const cap = p.max_groq_requests;
+  const cap = p.max_emith_requests;
   return cap === null || cap === undefined ? "Unlimited" : cap.toLocaleString("en-US");
 }
 
@@ -134,11 +144,22 @@ const INCLUDED = [
   "Path exercises",
 ];
 
+/** The free account opens no service (subscribers only), so its card says that plainly. */
+const FREE_INCLUDED = [
+  "Look around every service and lesson",
+  "Lessons, calls, books and Emith open with a paid plan",
+];
+
 /** The comparison table: every value comes from the plan in the admin. */
 const COMPARE: {
   title: string;
-  /** `topUp`: shown only while an Emith top-up is on sale. */
-  rows: { label: string; value: (p: FullPlan) => string | true; topUp?: boolean }[];
+  /** `topUp`: shown only while an Emith top-up is on sale; `time`: while extra call time is. */
+  rows: {
+    label: string;
+    value: (p: FullPlan) => string | true;
+    topUp?: boolean;
+    time?: boolean;
+  }[];
 }[] = [
   {
     title: "Calls with Uzywa",
@@ -151,6 +172,11 @@ const COMPARE: {
       { label: "Free conversation", value: (p) => (talks(p) ? true : "—") },
       { label: "Path lessons by voice", value: (p) => (talks(p) ? true : "—") },
       { label: "Book study with Uzywa by voice", value: (p) => (talks(p) ? true : "—") },
+      {
+        label: "Add extra hours when you run out",
+        value: (p) => (planHasCallTime(p) ? true : "—"),
+        time: true,
+      },
     ],
   },
   {
@@ -162,7 +188,7 @@ const COMPARE: {
       { label: "Exercise checks and word games", value: () => true },
       {
         label: "A board in a call (a rule or a word list)",
-        value: (p) => (talks(p) ? `${EMITH_BOARD_REQUESTS} requests` : "—"),
+        value: (p) => (talks(p) ? "By length, usually under 1 request" : "—"),
       },
       {
         label: "Top up when you run out",
@@ -206,17 +232,17 @@ const COUNTING: { icon: LucideIcon; title: string; text: string; examples: strin
     examples: [
       "A 10-minute lesson uses 10 minutes",
       "One call lasts up to an hour",
-      "The free plan has 10 minutes, once",
+      "Calls come with a paid plan",
     ],
   },
   {
     icon: Sparkles,
     title: "Emith requests",
-    text: "Every written answer from Emith, Uzywa's study partner, is one request. In a call, talking never uses requests; a board Uzywa writes for you (a rule or a word list) counts as 5. Requests come back on the 1st of every month (Amman time).",
+    text: "Every written answer from Emith, Uzywa's study partner, counts by its real length: a short answer takes part of a request, a long one a little more. Most answers take less than one. In a call, talking never uses requests; a board Uzywa writes for you (a rule or a word list) counts by its length too. Requests come back on the 1st of every month (Amman time).",
     examples: [
       "Explaining or translating a line in a book",
       "Checking an exercise, a word game round or a whiteboard step",
-      "A board in a call: 5 requests",
+      "A board in a call: by its length, usually well under 1 request",
     ],
   },
 ];
@@ -225,26 +251,41 @@ const COUNTING: { icon: LucideIcon; title: string; text: string; examples: strin
 const QUESTIONS: {
   q: string;
   a: string | ((pack: EmithPack) => string);
+  /** An answer about extra call time, shown only while it is on sale. */
+  time?: (pack: CallTimePack) => string;
   packs?: boolean;
   topUp?: boolean;
+  /** Shown only while a plan without voice is on sale. */
+  terms?: boolean;
 }[] = [
   {
-    q: "Can I start for free?",
-    a: "Yes. The free plan needs no payment. Move to a paid plan when you need more.",
+    q: "Can I use Uzywa without a plan?",
+    a: "You can sign up for free and look around every service and lesson. Opening a lesson, a book, a call or any of the study tools needs a paid plan.",
   },
   {
     q: "How does the daily call time work?",
     a: "Each plan has its own minutes a day. Free conversation, path lessons and book study all use the same time, counted from when a call starts until it ends. It comes back whole every day at midnight (Amman time); minutes you don't use are not carried over.",
   },
   {
+    q: "What if my call minutes run out?",
+    a: "",
+    time: (pack) =>
+      `They come back at midnight (Amman time). Or add extra call time: on a plan with calls you can buy hours at any time, ${packPrice(pack)} for every ${pack.seconds === 3600 ? "hour" : `${Math.round(pack.seconds / 60)} minutes`}, as many as you need, and buy again whenever you like. Extra time is used after your plan's daily minutes, never expires, and works while you're on a plan with calls. Books Reader and Uzywa Lite have no calls, so they can't add time.`,
+  },
+  {
     q: "What is an Emith request?",
-    a: "One written answer from Emith: explaining or translating a line in a book, checking an exercise, a word game round, a whiteboard step. In a call, talking is counted in minutes; a board Uzywa writes for you (a rule or a word list) counts as 5 requests. Requests come back on the 1st of every month.",
+    a: "Emith's written answers: explaining or translating a line in a book, checking an exercise, a word game round, a whiteboard step. Each counts by its real length, so most take less than one request. In a call, talking is counted in minutes; a board Uzywa writes for you (a rule or a word list) counts by its length too. Requests come back on the 1st of every month.",
   },
   {
     q: "What if my Emith requests run out?",
     a: (pack) =>
       `Calls go on as usual, without new boards, and Emith's written answers wait until the 1st. Or top up: on a paid plan you can add Emith requests at any time, ${packPrice(pack)} for every ${pack.requests.toLocaleString("en-US")}, as many as you need, and buy again whenever you like. Top-ups are used after your monthly requests and don't expire while you're subscribed.`,
     topUp: true,
+  },
+  {
+    q: "Is there a cheaper plan without calls?",
+    a: 'Yes. Uzywa Lite is everything in writing: path lessons and exercises, books with Emith beside every page, flashcards and games, with 300 Emith requests every month. It has no voice: no free conversation, no lessons by voice and no whiteboard explanations. You pay for 3 months, 7 months or a year at once, and it renews at the end unless you cancel. Pick "Without voice" at the top to see it.',
+    terms: true,
   },
   {
     q: "Can I move to a bigger plan?",
@@ -377,6 +418,13 @@ function PricingPage() {
   const { user } = useAuth();
   const navigate = useNavigate();
   const [billing, setBilling] = useState<Billing>("three_months");
+  // The switch at the top: the plans with voice (calls with Uzywa), or the ones without (Uzywa
+  // Lite and Books Reader). /pricing?voice=without opens on the second.
+  const [voice, setVoice] = useState<"with" | "without">("with");
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("voice") === "without") setVoice("without");
+  }, []);
+  const withoutVoice = voice === "without";
   const usageFn = useServerFn(myPlanUsage);
   const settings = useSiteSettings();
   const saveSettings = useServerFn(updateSiteSettings);
@@ -420,13 +468,31 @@ function PricingPage() {
   });
   const topUp = mainPack(packs);
 
+  // Extra call time on sale, and whether this learner may buy it (a paid plan with calls: not
+  // Books Reader or Uzywa Lite). The server decides; null while that is not known.
+  const fetchTimePacks = useServerFn(listCallTimePacks);
+  const { data: timePacks } = useQuery({
+    queryKey: ["call-time-packs"],
+    initialData: loaderData?.timePacks,
+    staleTime: 60_000,
+    queryFn: () => fetchTimePacks(),
+  });
+  const timePack = mainCallTimePack(timePacks);
+  const fetchTimeAccess = useServerFn(myCallTimeTopUp);
+  const { data: timeAccess } = useQuery({
+    queryKey: ["call-time-top-up", user?.id ?? "anon"],
+    enabled: Boolean(user && timePack),
+    queryFn: () => fetchTimeAccess(),
+  });
+  const canBuyTime = user ? (timeAccess ? timeAccess.canBuy : null) : null;
+
   const plans = demo ? DEMO_PLANS : (realPlans ?? []);
   const showPlansError = !demo && plansError && !realPlans;
   const isLoading = !demo && loadingPlans;
   const isAdmin = !!(mine as any)?.is_admin;
   const packsVisible = settings.credit_packs_enabled || isAdmin;
-  const lifetime = billing === "once";
-  const yearly = billing === "yearly";
+  const lifetime = billing === "once" && !withoutVoice;
+  const yearly = billing === "yearly" && !withoutVoice;
 
   const togglePacks = async () => {
     setSavingPacks(true);
@@ -443,12 +509,17 @@ function PricingPage() {
     (p) => (p.billing_kind ?? "monthly") === (lifetime ? "lifetime" : "monthly"),
   );
   const hasPacks = packsVisible && published.some((p) => p.billing_kind === "lifetime");
-  // The Uzywa plans in a row; Books Reader in its own card under them.
-  const ladder = live.filter((p) => p.slug !== BOOKS_READER);
-  const reader = live.find((p) => p.slug === BOOKS_READER);
+  // With voice: the Uzywa plans in a row and the table. Without voice: Books Reader in its own
+  // card, then Uzywa Lite (3 months, 7 months, a year) in a row of their own.
+  const recurring = published.filter((p) => (p.billing_kind ?? "monthly") === "monthly");
+  const terms = demo
+    ? []
+    : recurring.filter((p) => p.slug !== BOOKS_READER && isTermPlanWithoutVoice(p));
+  const ladder = live.filter((p) => p.slug !== BOOKS_READER && !isTermPlanWithoutVoice(p));
+  const reader = recurring.find((p) => p.slug === BOOKS_READER);
+  const compared = live.filter((p) => p.slug !== BOOKS_READER && !isTermPlanWithoutVoice(p));
 
   // The biggest yearly saving against a year of the plan's own periods, for the switch's note.
-  const recurring = published.filter((p) => (p.billing_kind ?? "monthly") === "monthly");
   const yearlySave = Math.max(
     0,
     ...recurring
@@ -460,7 +531,7 @@ function PricingPage() {
   const hasYearly = recurring.some((p) => (p.yearly_cents ?? 0) > 0);
   // Uzywa renews every month; the switch says "Monthly" once every paid plan does.
   const allMonthly = recurring
-    .filter((p) => (p.price_cents ?? 0) > 0)
+    .filter((p) => (p.price_cents ?? 0) > 0 && !isTermPlanWithoutVoice(p))
     .every((p) => planBillingMonths(p) === 1);
 
   const priceOf = (p: FullPlan) =>
@@ -484,16 +555,34 @@ function PricingPage() {
     });
   };
 
+  const buyTime = (steps: number) => {
+    if (demo || !timePack) return;
+    if (!user) {
+      navigate({ to: "/register", search: { next: timeTopUpHref(timePack, steps) } as any });
+      return;
+    }
+    if (canBuyTime === false) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    navigate({
+      to: "/checkout",
+      search: (steps > 1 ? { time: timePack.slug, qty: steps } : { time: timePack.slug }) as any,
+    });
+  };
+
   const buy = (p: FullPlan) => {
     if (demo) return; // sample plans are not for sale
+    // The plans without voice are sold for their own period only (no yearly or pay-once price).
+    const period: Billing = withoutVoice ? "three_months" : billing;
     if (!user) {
       navigate({
         to: "/register",
-        search: { next: `/checkout?plan=${p.slug}&billing=${billing}` } as any,
+        search: { next: `/checkout?plan=${p.slug}&billing=${period}` } as any,
       });
       return;
     }
-    navigate({ to: "/checkout", search: { plan: p.slug, billing } as any });
+    navigate({ to: "/checkout", search: { plan: p.slug, billing: period } as any });
   };
 
   const switchOptions: { k: Billing; label: string; note?: string }[] = [
@@ -512,10 +601,10 @@ function PricingPage() {
   // The table's rows; the top-up row only while a top-up is on sale.
   const compare = COMPARE.map((group) => ({
     ...group,
-    rows: group.rows.filter((row) => !row.topUp || topUp),
+    rows: group.rows.filter((row) => (!row.topUp || topUp) && (!row.time || timePack)),
   }));
   const tableColumns = {
-    gridTemplateColumns: `minmax(0, 1.3fr) repeat(${Math.max(live.length, 1)}, minmax(0, 1fr))`,
+    gridTemplateColumns: `minmax(0, 1.3fr) repeat(${Math.max(compared.length, 1)}, minmax(0, 1fr))`,
   };
 
   return (
@@ -524,45 +613,84 @@ function PricingPage() {
       <ProHeader variant="solid" />
 
       <main className="relative mx-auto max-w-[1194px] px-4 pb-28 pt-28 sm:px-6 md:pt-[136px]">
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-          <div className="pr-head">
-            <span className="pr-cube" aria-hidden="true">
-              <RitaCube levelsRef={cubeLevels} mode="idle" label="" />
-            </span>
-            <h1 className="text-[36px] font-[450] leading-[1.06] tracking-[-0.035em] md:text-[46px]">
-              Plans and pricing
-            </h1>
-            <p className="mt-3 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
-              Every plan has every service. You pick how many minutes of calls a day and how many
-              Emith requests a month. Paid monthly; cancel any time.
-            </p>
-          </div>
-          {switchOptions.length > 1 && (
-            <div
-              role="radiogroup"
-              aria-label="Billing"
-              className="inline-flex w-fit rounded-full bg-[var(--pro-card)] p-1 md:mb-1"
-            >
-              {switchOptions.map((o) => (
-                <button
-                  key={o.k}
-                  type="button"
-                  role="radio"
-                  aria-checked={billing === o.k}
-                  onClick={() => setBilling(o.k)}
-                  className={`rounded-full px-3.5 py-1.5 text-[13.5px] leading-[20px] transition-colors duration-150 ${
-                    billing === o.k
-                      ? "bg-[var(--pro-page)] text-[var(--pro-ink)] shadow-[0_1px_2px_rgba(18,17,23,0.08)]"
-                      : "text-white/45 hover:text-white/75"
-                  }`}
-                >
-                  {o.label}
-                  {o.note && <span className="rita-accent ms-1">{o.note}</span>}
-                </button>
-              ))}
+        <div className="pr-hero">
+          <div className="flex flex-col gap-6">
+            <div className="pr-head">
+              <span className="pr-cube" aria-hidden="true">
+                <RitaCube levelsRef={cubeLevels} mode="idle" label="" />
+              </span>
+              <h1 className="text-[36px] font-[450] leading-[1.06] tracking-[-0.035em] md:text-[46px]">
+                Plans and pricing
+              </h1>
+              <p className="mt-3 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
+                Pick how many minutes of calls a day and how many Emith requests a month, paid
+                monthly. Or learn in writing, without calls, for less. Cancel any time.
+              </p>
             </div>
-          )}
+            {!withoutVoice && switchOptions.length > 1 && (
+              <div
+                role="radiogroup"
+                aria-label="Billing"
+                className="inline-flex w-fit rounded-full bg-[var(--pro-card)] p-1"
+              >
+                {switchOptions.map((o) => (
+                  <button
+                    key={o.k}
+                    type="button"
+                    role="radio"
+                    aria-checked={billing === o.k}
+                    onClick={() => setBilling(o.k)}
+                    className={`rounded-full px-3.5 py-1.5 text-[13.5px] leading-[20px] transition-colors duration-150 ${
+                      billing === o.k
+                        ? "bg-[var(--pro-page)] text-[var(--pro-ink)] shadow-[0_1px_2px_rgba(18,17,23,0.08)]"
+                        : "text-white/45 hover:text-white/75"
+                    }`}
+                  >
+                    {o.label}
+                    {o.note && <span className="rita-accent ms-1">{o.note}</span>}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+
+          <div
+            role="radiogroup"
+            aria-label="Voice"
+            className="pr-voice mt-8 grid w-full max-w-[440px] grid-cols-2 rounded-full bg-[var(--pro-card)] p-1"
+          >
+            {(
+              [
+                { k: "with", label: "With voice", Icon: Phone },
+                { k: "without", label: "Without voice", Icon: BookOpen },
+              ] as const
+            ).map(({ k, label, Icon }) => (
+              <button
+                key={k}
+                type="button"
+                role="radio"
+                aria-checked={voice === k}
+                onClick={() => setVoice(k)}
+                className={`flex h-11 items-center justify-center gap-2 rounded-full text-[14.5px] font-medium leading-[20px] transition-colors duration-150 ${
+                  voice === k
+                    ? "bg-[var(--pro-page)] text-[var(--pro-ink)] shadow-[0_1px_2px_rgba(18,17,23,0.08)]"
+                    : "text-white/55 hover:text-white/80"
+                }`}
+              >
+                <Icon size={16} strokeWidth={1.75} aria-hidden="true" />
+                {label}
+              </button>
+            ))}
+          </div>
+          <p className="mt-3 max-w-xl text-[13.5px] leading-[1.5] text-white/45">
+            {withoutVoice
+              ? "Lessons, books and Emith in writing, for less. No calls, no voice and no whiteboard."
+              : "Calls with Uzywa every day, the whiteboard, and every study tool."}
+          </p>
+          <EmithPricingFilm />
         </div>
+
+        <EmithRequestCost voice={!withoutVoice} />
 
         {lifetime && (
           <p className="mt-4 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
@@ -602,7 +730,7 @@ function PricingPage() {
           </p>
         )}
 
-        {!isLoading && live.length > 0 && (
+        {!isLoading && !withoutVoice && live.length > 0 && (
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {ladder.map((p) => {
               const priceCents = priceOf(p);
@@ -691,7 +819,7 @@ function PricingPage() {
                   </dl>
 
                   <ul className="mb-8 mt-6 grid gap-2.5">
-                    {INCLUDED.map((text) => (
+                    {(priceCents === 0 ? FREE_INCLUDED : INCLUDED).map((text) => (
                       <li
                         key={text}
                         className="flex items-start gap-3 text-[14px] leading-[1.5] text-white/85"
@@ -734,7 +862,13 @@ function PricingPage() {
           </div>
         )}
 
-        {!isLoading && reader && !lifetime && (
+        {!isLoading && withoutVoice && !reader && terms.length === 0 && (
+          <p className="mt-10 rounded-[24px] bg-[var(--pro-card)] p-10 text-center text-[14.5px] text-white/45">
+            The plans without voice aren't on sale yet.
+          </p>
+        )}
+
+        {!isLoading && withoutVoice && reader && (
           <BooksReaderCard
             name={reader.name}
             price={money(reader.price_cents ?? 0, reader.currency)}
@@ -747,26 +881,28 @@ function PricingPage() {
           />
         )}
 
-        {!isLoading && topUp && !lifetime && live.length > 0 && (
-          <EmithTopUpCard
-            pack={topUp}
-            boardRequests={EMITH_BOARD_REQUESTS}
-            cta={subscriber === false ? "Choose a plan first" : "Top up"}
-            note={
-              subscriber === false
-                ? "You're on the free plan: top-ups open with any paid plan."
-                : undefined
-            }
-            onBuy={buyTopUp}
+        {!isLoading && withoutVoice && (
+          <StudyTermPlans
+            plans={terms}
+            mySlug={mine?.plan?.slug}
+            onBuy={(p) => buy(p as FullPlan)}
           />
         )}
 
-        {!isLoading && live.length > 0 && (
+        {!isLoading && topUp && !lifetime && live.length > 0 && (
+          <EmithTopUpCard pack={topUp} blocked={subscriber === false} onBuy={buyTopUp} />
+        )}
+
+        {!isLoading && timePack && !lifetime && !withoutVoice && live.length > 0 && (
+          <CallTimeTopUpCard pack={timePack} blocked={canBuyTime === false} onBuy={buyTime} />
+        )}
+
+        {!isLoading && !withoutVoice && live.length > 0 && (
           <section aria-label="Compare plans" className="pr-compare mt-16 overflow-x-auto md:mt-20">
             <div className="min-w-[760px]">
               <div className="grid" style={tableColumns}>
                 <span />
-                {live.map((p) => (
+                {compared.map((p) => (
                   <span
                     key={p.slug}
                     className="pr-compare-name text-center font-mono text-[11px] uppercase leading-[16.5px] tracking-[0.14em] text-white/40"
@@ -790,7 +926,7 @@ function PricingPage() {
                       <span className="flex h-[50px] items-center pe-4 text-[14px] text-white/85">
                         {row.label}
                       </span>
-                      {live.map((p) => {
+                      {compared.map((p) => {
                         const v = row.value(p);
                         return (
                           <span
@@ -868,7 +1004,8 @@ function PricingPage() {
             What you can do with Uzywa
           </h2>
           <p className="mt-3 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
-            Every plan has all of it. Bigger plans give more minutes and requests.
+            Every plan with voice has all of it, and bigger plans give more minutes and requests.
+            Without voice you keep book study and path exercises.
           </p>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {SERVICES.map(({ icon: Icon, title, text }) => (
@@ -895,24 +1032,36 @@ function PricingPage() {
             </p>
           </div>
           <div className="pr-faq border-b border-white/[0.08]">
-            {QUESTIONS.filter((item) => (!item.packs || hasPacks) && (!item.topUp || topUp)).map(
-              (item) => (
-                <details key={item.q} className="group border-t border-white/[0.08]">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-[17px] text-[15px] font-medium leading-[1.5] [&::-webkit-details-marker]:hidden">
-                    {item.q}
-                    <ChevronDown
-                      size={16}
-                      strokeWidth={1.5}
-                      className="shrink-0 text-white/35 transition-transform duration-200 group-open:rotate-180 motion-reduce:transition-none"
-                      aria-hidden
-                    />
-                  </summary>
-                  <p className="max-w-[60ch] pb-5 text-[14px] leading-[1.625] text-white/55">
-                    {typeof item.a === "function" ? (topUp ? item.a(topUp) : "") : item.a}
-                  </p>
-                </details>
-              ),
-            )}
+            {QUESTIONS.filter(
+              (item) =>
+                (!item.packs || hasPacks) &&
+                (!item.topUp || topUp) &&
+                (!item.time || timePack) &&
+                (!item.terms || terms.length > 0),
+            ).map((item) => (
+              <details key={item.q} className="group border-t border-white/[0.08]">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-[17px] text-[15px] font-medium leading-[1.5] [&::-webkit-details-marker]:hidden">
+                  {item.q}
+                  <ChevronDown
+                    size={16}
+                    strokeWidth={1.5}
+                    className="shrink-0 text-white/35 transition-transform duration-200 group-open:rotate-180 motion-reduce:transition-none"
+                    aria-hidden
+                  />
+                </summary>
+                <p className="max-w-[60ch] pb-5 text-[14px] leading-[1.625] text-white/55">
+                  {item.time
+                    ? timePack
+                      ? item.time(timePack)
+                      : ""
+                    : typeof item.a === "function"
+                      ? topUp
+                        ? item.a(topUp)
+                        : ""
+                      : item.a}
+                </p>
+              </details>
+            ))}
           </div>
         </section>
 

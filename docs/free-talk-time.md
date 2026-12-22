@@ -40,7 +40,7 @@ per account or eliminate all service/provider failures.
 
 `20261128020000_groq_voice_plan_quotas.sql` gives both allowances one rule. `quota_plan_slug()`
 picks the plan whose numbers apply: the learner's plan when it is free, or when it is paid and
-proven (an admin grant in force, a live Paddle subscription that is active or trialing with one day
+proven (an admin grant in force, a live subscription that is active or trialing with one day
 of grace after its period end, or a live one-time purchase); otherwise the free plan. Sandbox
 payments never count. Admins have no limit on either.
 
@@ -53,8 +53,8 @@ payments never count. Admins have no limit on either.
   the model when the counter cannot be reached (after one retry); admins pass anyway.
   `groq_request_status()` reads what is left without taking any; the credits card and Settings →
   Usage show it, read once per page load.
-- **Purchases (Paddle webhook):** a new subscription or a one-time purchase puts the learner on
-  its plan at once; a renewal moves the period end; a price change from Paddle's portal moves the
+- **Purchases (Dodo Payments webhook):** a new subscription or a one-time purchase puts the learner on
+  its plan at once; a renewal moves the period end; a plan change (Dodo's change-plan) moves the
   plan; a cancellation puts the learner on another running subscription's plan, else the free plan.
 - **Calls are not requests:** the word extraction during a call (`/api/rita/extract`) runs only
   while the learner has a call (or two minutes after its time).

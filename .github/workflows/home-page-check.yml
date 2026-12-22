@@ -1,0 +1,47 @@
+name: Home page
+on:
+  pull_request:
+    paths:
+      - "src/components/home/procreate/**"
+      - "src/components/learn/PlayCardArt.tsx"
+      - "src/components/books/BookObject.tsx"
+      - "src/components/books/LibraryTea.tsx"
+      - "src/components/books/library-*.css"
+      - "public/book-covers/**"
+      - "public/home/**"
+      - "public/media/home/**"
+      - "src/styles.css"
+      - "scripts/check-home-page.mjs"
+      - ".github/workflows/home-page-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  home:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Types
+        run: bunx tsc --noEmit
+      - name: Home letter timing (shared by Under the hood)
+        run: node --test src/components/home/procreate/feature-explorer.test.ts
+      - name: The home page, phone / iPad / laptop, Arabic and English
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-home-page.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-home-page.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: home-page-preview
+          path: output/home-page/*.png
+          if-no-files-found: ignore
+      - name: Production build
+        run: bun run build

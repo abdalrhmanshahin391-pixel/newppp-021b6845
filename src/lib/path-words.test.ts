@@ -477,3 +477,26 @@ test("a learner who learns through English reads the English meanings, Arabic wh
   // The stored stop is untouched.
   assert.equal(hund.meaning, "كلب");
 });
+
+test("French: articles stay French, and a sign that stands apart stays with its word", () => {
+  const word = cleanStopWord(
+    { word: "école", article: "l'", meaning: "مدرسة", example: "Où est l'école\u00a0?" },
+    "fr",
+  );
+  assert.equal(word?.article, "l'");
+  assert.equal(word?.example, "Où est l'école\u00a0?");
+  assert.equal(cleanStopWord({ word: "Hund", article: "le", meaning: "كلب" }, "de")?.article, null);
+  assert.equal(cleanStopWord({ word: "chien", article: "der", meaning: "كلب" }, "fr")?.article, null);
+  const sentence = "Comment ça va ?";
+  const tiles = sentenceTiles(sentence, seeded()) ?? [];
+  assert.equal(tiles.length, 3);
+  assert.ok(tiles.includes("va\u00a0?"));
+  assert.ok(sameSentence(["Comment", "ça", "va\u00a0?"], sentence));
+  // German and English sentences are cut as before.
+  assert.deepEqual([...(sentenceTiles("Wie geht es dir?", seeded()) ?? [])].sort(), [
+    "Wie",
+    "dir?",
+    "es",
+    "geht",
+  ]);
+});

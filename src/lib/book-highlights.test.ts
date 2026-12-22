@@ -82,9 +82,11 @@ test("notes join once each, within the limit", () => {
 });
 
 test("a selection too long to keep is refused with a reason", () => {
-  assert.equal(highlightProblem(0, 10, "ten words"), null);
-  assert.match(highlightProblem(0, 7000, "long") ?? "", /كبير/);
-  assert.match(highlightProblem(5, 5, "") ?? "", /حدّد/);
+  assert.equal(highlightProblem(0, 10, "ten words", "ar"), null);
+  assert.match(highlightProblem(0, 7000, "long", "ar") ?? "", /كبير/);
+  assert.match(highlightProblem(5, 5, "", "ar") ?? "", /حدّد/);
+  assert.match(highlightProblem(0, 7000, "long", "en") ?? "", /too long/);
+  assert.match(highlightProblem(5, 5, "", "en") ?? "", /Select/);
 });
 
 test("a saved highlight is found again: in place, or its words nearest to where it was", () => {
@@ -122,6 +124,8 @@ test("«دفتري» lists a book's highlights by page, then by place", () => {
 });
 
 test("the database's refusals in the reader's words", () => {
-  assert.match(highlightErrorText("book_highlights_full"), /2000/);
-  assert.match(highlightErrorText("network"), /جرّب/);
+  assert.match(highlightErrorText("book_highlights_full", "ar"), /2000/);
+  assert.match(highlightErrorText("network", "ar"), /جرّب/);
+  assert.match(highlightErrorText("book_highlights_full", "en"), /2000 highlights/);
+  assert.match(highlightErrorText("network", "en"), /Try again/);
 });

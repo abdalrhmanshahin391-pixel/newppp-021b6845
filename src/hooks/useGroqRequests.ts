@@ -2,7 +2,7 @@ import { useMemo } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
 import { useAuth } from "./useAuth";
-import { myGroqRequests } from "@/lib/free-talk.functions";
+import { myEmithRequests } from "@/lib/free-talk.functions";
 
 /**
  * The learner's Emith requests this month, as they were when the page loaded (like the call time:
@@ -10,8 +10,8 @@ import { myGroqRequests } from "@/lib/free-talk.functions";
  */
 export function useGroqRequests() {
   const { user } = useAuth();
-  const fn = useServerFn(myGroqRequests);
-  const key = useMemo(() => ["groq-requests", user?.id ?? "anon"], [user?.id]);
+  const fn = useServerFn(myEmithRequests);
+  const key = useMemo(() => ["emith-requests", user?.id ?? "anon"], [user?.id]);
   return useQuery({
     queryKey: key,
     queryFn: () => fn(),

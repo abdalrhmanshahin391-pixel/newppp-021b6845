@@ -29,8 +29,8 @@ export function useEmithServerFn<T extends (...deps: Array<any>) => Promise<any>
         .then(async (outcome) => {
           const alerts = await import("@/lib/emith-alerts");
           if (alerts.isEmithUsedUp(outcome)) alerts.alertEmithUsedUp();
-          // Every learner's key ("groq-requests", id); also one not shown right now.
-          await queryClient?.invalidateQueries({ queryKey: ["groq-requests"], refetchType: "all" });
+          // Every learner's key ("emith-requests", id); also one not shown right now.
+          await queryClient?.invalidateQueries({ queryKey: ["emith-requests"], refetchType: "all" });
           alerts.alertEmithLow(latestStatus(queryClient));
         })
         .catch(() => undefined);
@@ -43,7 +43,7 @@ export function useEmithServerFn<T extends (...deps: Array<any>) => Promise<any>
 /** The learner's Emith counter as just read (the signed-in learner's key has the data). */
 export function latestStatus(queryClient: QueryClient | undefined): GroqRequestStatus | undefined {
   return queryClient
-    ?.getQueriesData<GroqRequestStatus>({ queryKey: ["groq-requests"] })
+    ?.getQueriesData<GroqRequestStatus>({ queryKey: ["emith-requests"] })
     .map(([, data]) => data)
     .find(Boolean);
 }

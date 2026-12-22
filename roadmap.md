@@ -1,8 +1,7 @@
 # Roadmap
 
-- [x] Save and verify the existing approved Paddle live API key with a read-only catalog request (HTTP 200); preserve the existing catalog.
-- [x] Reconnect existing Paddle API calls directly to the matching provider environment; verify the updated transport against the live catalog (HTTP 200), reject unsigned notifications (HTTP 400), and pass 25 focused billing/transport tests.
-- [ ] Complete existing Paddle checkout reconnection — blocked: needs live client token, webhook signing secret, and a supported secure payment-confirmation path; current confirmation requires an unavailable Cloud credential.
+- [x] Paddle declined uzywa.com (Dec 17 2026); Paddle removed from the site (Dec 19 2026).
+- [ ] Dodo Payments in test mode: hosted checkout, plan changes, Emith top-ups, verified webhook, billing in Settings. Owner adds the Dodo secrets, sends the plans to Dodo, registers the webhook and tests a purchase; going live waits on the owner.
 
 - [x] Apply uploaded Uzywa plan prices, shared daily voice budgets, monthly request quotas and private usage storage
 - [x] Verify Uzywa plan values and access grants against the connected database (10 checks passed; 5 billing/voice regressions passed)
@@ -29,3 +28,5 @@
 - [x] Apply german-a1-all-in-one.sql: path levels, book «Deutsch A1 – Uzywa» with 81 published study lessons, 17 unit headings, 29 words stops; verified live counts. Word audio still to be made per stop; word-audio storage still private
 
 - [x] Apply the four German level files separately (A1 unit 18 + A2, B1, B2, C1): 396 published study lessons across five books (86/70/80/80/80), 80 unit headings, 154 words stops; verified live counts. Word audio still to be made per stop; word-audio storage still private
+
+- [x] Apply uploaded news inbox and German medical books scripts: two published welcome messages, private picture bucket and 37 published German medical books verified; 17 focused tests and isolated inbox permissions passed; library search verified. Authenticated inbox and reader checks remain unrun because no requester session is available.

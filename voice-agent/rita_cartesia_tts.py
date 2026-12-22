@@ -15,6 +15,7 @@ import time
 from collections.abc import AsyncGenerator
 from typing import ClassVar
 from urllib.parse import urlencode
+from loguru import logger
 from websockets.asyncio.client import connect as websocket_connect
 from websockets.protocol import State
 
@@ -136,11 +137,12 @@ class RitaCartesiaTTSService(CartesiaTTSService):
                     await socket.close()
                 except Exception:
                     pass
-            # Never forward a provider URL or credential-bearing exception to the client.
+            # Never forward a provider URL, credential-bearing exception or the provider's name to
+            # the client: the text reaches the browser as an RTVI error.
             kind = "timeout" if isinstance(error, TimeoutError) else type(error).__name__
             if self._latency_recorder:
                 self._latency_recorder.session_mark("cartesia_ws_failed", error_type=kind)
-            await self.push_error(error_msg=f"Cartesia voice connection failed ({kind}). Reconnect to retry.")
+            await self.push_error(error_msg=f"Voice connection failed ({kind}). Reconnect to retry.")
             await self._call_event_handler("on_connection_error", kind)
             return
         self._last_socket_activity_at = time.monotonic()
@@ -199,10 +201,13 @@ class RitaCartesiaTTSService(CartesiaTTSService):
             elif msg["type"] == "error":
                 await self.push_frame(TTSStoppedFrame(context_id=ctx_id))
                 await self.stop_all_metrics()
-                await self.push_error(error_msg=f"Error: {msg}")
+                # The provider's own error stays in the server log; the browser gets a plain text.
+                logger.bind(context_id=ctx_id).warning(f"Voice output error: {str(msg)[:300]}")
+                await self.push_error(error_msg="Voice output error.")
                 self.reset_active_audio_context()
             else:
-                await self.push_error(error_msg=f"Error, unknown message type: {msg}")
+                logger.warning(f"Voice output sent an unknown message: {str(msg)[:300]}")
+                await self.push_error(error_msg="Voice output error.")
 
     async def _idle_socket_monitor(self) -> None:
         """Refresh a quiet socket before Cartesia's five-minute idle timeout."""

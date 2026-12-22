@@ -30,6 +30,7 @@ import {
   sliceAngle,
   heldSlice,
   slicePath,
+  WHEEL_MORE,
   WHEEL_TICKS,
 } from "./wheel-layout";
 import { ReportForm } from "./ReportForm";
@@ -169,10 +170,19 @@ export const RadialMenu = forwardRef<
 
   // The whole wheel, moved inwards when the circle is near an edge (the circle follows it).
   const topReserve = geom && geom.w < 560 ? 180 : 120;
+  // The slices are the tools that explain; the smaller tools (`more`) sit as buttons under them.
+  const visible = useMemo(() => items.filter((item) => !item.more), [items]);
+  const extras = useMemo(() => items.filter((item) => item.more), [items]);
   const fit = geom
-    ? fitWheel({ cx: geom.cx, cy: geom.cy, width: geom.w, height: geom.h, top: topReserve })
+    ? fitWheel({
+        cx: geom.cx,
+        cy: geom.cy,
+        width: geom.w,
+        height: geom.h,
+        top: topReserve,
+        bottom: extras.length ? WHEEL_MORE : 0,
+      })
     : null;
-  const visible = items;
 
   // The circle slides to the wheel's centre while it is open, and back when it closes.
   const shiftX = fit && geom ? fit.cx - geom.cx : 0;
@@ -381,6 +391,7 @@ export const RadialMenu = forwardRef<
         className="st-wheel"
         role="menu"
         aria-label={lt("شو بدك نعمل؟", "What should we do?")}
+        data-few={count <= 4 ? "" : undefined}
         style={{
           left: cx - half,
           top: cy - half,
@@ -465,7 +476,7 @@ export const RadialMenu = forwardRef<
                       {item.glyph}
                     </span>
                   ) : (
-                    <Icon size={20} aria-hidden="true" />
+                    <Icon size={count <= 4 ? 26 : 20} aria-hidden="true" />
                   )}
                   {item.checked && (
                     <span className="st-rad-tick" aria-hidden="true">
@@ -518,6 +529,45 @@ export const RadialMenu = forwardRef<
           )}
           <circle cx={half} cy={half} r={r0 - 8} className="st-wheel-orbit" />
         </svg>
+
+        {/* The smaller tools (practice, the summary) under the wheel. A dimmed one says why when
+            tapped, since a finger has no tooltip. */}
+        {extras.length > 0 && (
+          <div className="st-wheel-more" role="group" aria-label={lt("كمان", "Also")}>
+            {extras.map((item, i) => {
+              const Icon = item.Icon;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  role="menuitem"
+                  className="st-more"
+                  aria-label={item.label}
+                  aria-disabled={item.disabled || props.busy ? true : undefined}
+                  aria-description={item.disabled ? item.disabledReason : undefined}
+                  title={item.disabled ? item.disabledReason : item.label}
+                  data-service={item.id}
+                  data-picked={picked === item.id ? "" : undefined}
+                  style={{
+                    ["--c" as string]: item.color ?? DEFAULT_COLOR,
+                    ["--i" as string]: count + i,
+                  }}
+                  onClick={() => {
+                    if (props.busy) return;
+                    if (item.disabled) {
+                      if (item.disabledReason) toast(item.disabledReason);
+                      return;
+                    }
+                    choose(item);
+                  }}
+                >
+                  <Icon size={15} aria-hidden="true" />
+                  <span>{item.label}</span>
+                </button>
+              );
+            })}
+          </div>
+        )}
 
         {/* The name of the slice under the finger (or why it is dimmed), above the wheel. */}
         <p

@@ -1,0 +1,43 @@
+name: Services for subscribers only
+on:
+  pull_request:
+    paths:
+      - "src/lib/service-access*"
+      - "src/hooks/useServiceAccess.ts"
+      - "src/components/plan/**"
+      - "src/routes/__root.tsx"
+      - "scripts/check-service-lock.mjs"
+      - ".github/workflows/service-lock-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lock:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Types, lint and the access rule
+        run: |
+          bunx tsc --noEmit
+          bunx eslint src/lib/service-access.ts src/lib/service-access.server.ts src/lib/service-access.read.ts src/lib/service-access.test.ts src/hooks/useServiceAccess.ts src/components/plan/ServiceLock.tsx scripts/check-service-lock.mjs
+          node --test --experimental-strip-types src/lib/service-access.test.ts
+      - name: The lock, phone, iPad and laptop, Arabic and English
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-service-lock.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-service-lock.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: service-lock-preview
+          path: output/service-lock/*.png
+          if-no-files-found: ignore
+      - name: Production build
+        run: bun run build

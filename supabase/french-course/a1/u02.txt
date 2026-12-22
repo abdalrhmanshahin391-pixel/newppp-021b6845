@@ -1,0 +1,208 @@
+@unit 2 | البلاد والأرقام | Countries and numbers
+
+@words W1 | البلاد والجنسيات | Countries and nationalities
+la France | فرنسا | France | La France est belle. | فرنسا جميلة. | France is beautiful. | 🇫🇷
+la Jordanie | الأردن | Jordan | J'habite en Jordanie. | أسكن في الأردن. | I live in Jordan. | 🇯🇴
+le Maroc | المغرب | Morocco | Le Maroc est grand. | المغرب كبير. | Morocco is big. | 🇲🇦
+le Canada | كندا | Canada | Elle habite au Canada. | هي تسكن في كندا. | She lives in Canada. | 🇨🇦
+les États-Unis | الولايات المتحدة | the United States | Il habite aux États-Unis. | هو يسكن في الولايات المتحدة. | He lives in the United States. | 🇺🇸
+français | فرنسي | French (man) | Paul est français. | بول فرنسي. | Paul is French. | 🥐
+française | فرنسية | French (woman) | Claire est française. | كلير فرنسية. | Claire is French. | 👩‍🦰
+jordanien | أردني | Jordanian (man) | Omar est jordanien. | عمر أردني. | Omar is Jordanian. | 🧔
+jordanienne | أردنية | Jordanian (woman) | Lina est jordanienne. | لينا أردنية. | Lina is Jordanian. | 👩‍🎓
+le pays | البلد | country | C'est un beau pays. | هذا بلد جميل. | It's a beautiful country. | 🗺️
+la ville | المدينة | city, town | Irbid est une ville. | إربد مدينة. | Irbid is a city. | 🏙️
+la langue | اللغة | language | Le français est une langue. | الفرنسية لغة. | French is a language. | 🗣️
+* Je viens de {Jordanie}. | أنا من الأردن. | I come from Jordan.
+* Elle est {marocaine}. | هي مغربية. | She is Moroccan.
+* Tu {parles} français ? | هل تتكلم الفرنسية؟ | Do you speak French?
+* Quelle est ta {nationalité} ? | ما جنسيتك؟ | What is your nationality?
+* Nous {habitons} à Amman. | نسكن في عمّان. | We live in Amman.
+* Je parle {arabe} et anglais. | أتكلم العربية والإنجليزية. | I speak Arabic and English.
+
+@lesson S1 | Tu viens d'où ? | من أين أنت؟ | Where are you from?
+intro | نسأل عن البلد والمدينة واللغات، ونجيب بجمل قصيرة. | We ask about country, city and languages, and answer in short sentences.
+sum | صرنا نقول: Je viens de…، J'habite à…، Je parle… | We can say: Je viens de…, J'habite à…, Je parle…
+# Je viens de Jordanie. | أنا من الأردن | I come from Jordan
+rule | نسأل صديقًا: Tu viens d'où ? وبشكل رسمي: Vous venez d'où ? | Ask a friend: Tu viens d'où ? Formally: Vous venez d'où ?
+rule | الجواب: Je viens de ثم البلد أو المدينة. قبل حرف علة تصير d': Je viens d'Amman. | Answer: Je viens de + country or city. Before a vowel, de becomes d': Je viens d'Amman.
+- Tu viens d'où ? | من أين أنت؟ | Where are you from?
+- Vous venez d'où ? | من أين حضرتك؟ | Where are you from? (formal)
+- Je viens de Jordanie. | أنا من الأردن. | I come from Jordan.
+- Je viens d'Irbid. | أنا من إربد. | I come from Irbid.
+- Je viens du Maroc. | أنا من المغرب. | I come from Morocco.
+> Je viens de Lyon, en France. | أنا من ليون في فرنسا. | I come from Lyon, in France.
+> Omar vient d'Aqaba, en Jordanie. | عمر من العقبة في الأردن. | Omar comes from Aqaba, in Jordan.
+? Tu viens d'___ ? | où / qui / comment | où = أين. | où = where.
+? Je ___ de Jordanie. | viens / vient / venez | je viens. | je viens.
+? Vous ___ d'où ? | venez / viens / vient | vous venez. | vous venez.
+? Je viens ___. | d'Amman / de Amman / du Amman | قبل حرف علة: d'. | Before a vowel: d'.
+? Elle vient ___ France. | de / d' / du | France مؤنث: de France. | France is feminine: de France.
+? Il vient ___ Maroc. | du / de / d' | Maroc مذكر: du Maroc. | Maroc is masculine: du Maroc.
+# Tu parles français ? | هل تتكلم الفرنسية؟ | Do you speak French?
+rule | لنقول اللغات: Je parle ثم اسم اللغة، بلا أداة. | To say languages: Je parle + the language, with no article.
+rule | un peu = قليلًا، bien = جيدًا، couramment = بطلاقة. | un peu = a little, bien = well, couramment = fluently.
+- Je parle arabe. | أتكلم العربية. | I speak Arabic.
+- Je parle un peu français. | أتكلم الفرنسية قليلًا. | I speak a little French.
+- Tu parles quelles langues ? | ما اللغات التي تتكلمها؟ | Which languages do you speak?
+- Elle parle bien anglais. | هي تتكلم الإنجليزية جيدًا. | She speaks English well.
+- Je ne comprends pas. | لا أفهم. | I don't understand.
+> Je parle arabe et un peu français. | أتكلم العربية وقليلًا من الفرنسية. | I speak Arabic and a little French.
+> Vous parlez très bien arabe ! | حضرتك تتكلم العربية جيدًا جدًا! | You speak Arabic very well!
+? Je ___ arabe. | parle / parles / parlez | je parle. | je parle.
+? Tu ___ français ? | parles / parle / parlez | tu parles. | tu parles.
+? Vous ___ anglais ? | parlez / parles / parle | vous parlez. | vous parlez.
+? Je parle un ___ français. | peu / bien / très | un peu = قليلًا. | un peu = a little.
+? Tu parles ___ langues ? | quelles / qui / où | quelles langues = أي لغات. | quelles langues = which languages.
+? Pardon, je ne ___ pas. | comprends / comprend / comprenez | je ne comprends pas. | je ne comprends pas.
+
+@words W2 | الأرقام والعمر | Numbers and age
+un | 1 (واحد) | 1 (one) | Je voudrais un thé. | أريد كوب شاي واحدًا. | I'd like one tea. | 
+deux | 2 (اثنان) | 2 (two) | J'ai deux frères. | عندي أخوان. | I have two brothers. | 
+cinq | 5 (خمسة) | 5 (five) | Il y a cinq chaises. | توجد خمسة كراسي. | There are five chairs. | 
+sept | 7 (سبعة، لا نلفظ p) | 7 (seven, silent p) | La semaine a sept jours. | في الأسبوع سبعة أيام. | The week has seven days. | 
+dix | 10 (عشرة) | 10 (ten) | J'ai dix euros. | معي عشرة يوروهات. | I have ten euros. | 
+quinze | 15 (خمسة عشر) | 15 (fifteen) | Il y a quinze étudiants. | يوجد خمسة عشر طالبًا. | There are fifteen students. | 
+vingt | 20 (عشرون، لا نلفظ gt) | 20 (twenty, silent gt) | J'ai vingt ans. | عمري عشرون سنة. | I am twenty. | 
+trente | 30 (ثلاثون) | 30 (thirty) | Elle a trente ans. | عمرها ثلاثون سنة. | She is thirty. | 
+quarante | 40 (أربعون) | 40 (forty) | Mon père a quarante ans. | عمر أبي أربعون سنة. | My father is forty. | 
+cinquante | 50 (خمسون) | 50 (fifty) | Ça fait cinquante euros. | المجموع خمسون يورو. | That's fifty euros. | 
+soixante | 60 (ستون) | 60 (sixty) | Une heure a soixante minutes. | في الساعة ستون دقيقة. | An hour has sixty minutes. | 
+un numéro | رقم | number | Quel est ton numéro ? | ما رقمك؟ | What's your number? | 📱
+* J'ai {vingt} ans. | عمري عشرون سنة. | I am twenty.
+* Tu as quel {âge} ? | كم عمرك؟ | How old are you?
+* Mon {numéro} est le zéro sept. | رقمي هو صفر سبعة. | My number is zero seven.
+* Ça fait {trente} euros. | المجموع ثلاثون يورو. | That's thirty euros.
+* Il y a {douze} mois. | يوجد اثنا عشر شهرًا. | There are twelve months.
+* Ma mère a {cinquante} ans. | عمر أمي خمسون سنة. | My mother is fifty.
+
+@lesson G1 | Masculin ou féminin ? | مذكر أم مؤنث؟ | Masculine or feminine?
+intro | الصفات والجنسيات تتغيّر مع المؤنث. غالبًا نضيف e: français، française. | Adjectives and nationalities change in the feminine. Usually we add e: français, française.
+sum | للمؤنث نضيف e غالبًا، وتصير -ien -ienne. وللجمع نضيف s. | For the feminine we usually add e, and -ien becomes -ienne. For the plural we add s.
+# français, française | فرنسي، فرنسية | French (m., f.)
+rule | القاعدة: المذكر + e = المؤنث: petit، petite. وغالبًا يُلفظ الحرف الأخير الآن. | The rule: masculine + e = feminine: petit, petite. The last consonant is now usually heard.
+rule | -ien تصير -ienne: jordanien، jordanienne. | -ien becomes -ienne: jordanien, jordanienne.
+rule | إذا انتهت الكلمة بـ e فلا تتغيّر: il est belge، elle est belge. | A word that already ends in e does not change: il est belge, elle est belge.
+- Il est marocain. | هو مغربي. | He is Moroccan.
+- Elle est marocaine. | هي مغربية. | She is Moroccan.
+- Il est égyptien. | هو مصري. | He is Egyptian.
+- Elle est égyptienne. | هي مصرية. | She is Egyptian.
+- Elle est russe. | هي روسية. | She is Russian.
+> Claire est française et Paul est français. | كلير فرنسية وبول فرنسي. | Claire is French and Paul is French.
+> Ma professeure est belge. | معلّمتي بلجيكية. | My teacher is Belgian.
+? Claire est ___. | française / français / françaises | Claire مؤنث: + e. | Claire is feminine: + e.
+? Omar est ___. | jordanien / jordanienne / jordaniennes | Omar مذكر: jordanien. | Omar is masculine: jordanien.
+? Nour est une étudiante ___. | égyptienne / égyptien / égyptiens | une étudiante مؤنث: -ienne. | une étudiante is feminine: -ienne.
+? Mon frère est ___. | grand / grande / grandes | frère مذكر. | frère is masculine.
+? Ma sœur est ___. | petite / petit / petits | sœur مؤنث: + e. | sœur is feminine: + e.
+? Elle est ___. | américaine / américain / américains | elle: + e. | elle: + e.
+# Ils sont français. | هم فرنسيون | They are French
+rule | للجمع نضيف s لا يُلفظ: marocain، marocains. المؤنث الجمع: + es. | For the plural we add a silent s: marocain, marocains. Feminine plural: + es.
+rule | إذا انتهت الكلمة بـ s أو x لا نضيف شيئًا: il est français، ils sont français. | If the word already ends in s or x, nothing is added: il est français, ils sont français.
+- Ils sont marocains. | هم مغاربة. | They are Moroccan (m.).
+- Elles sont marocaines. | هن مغربيات. | They are Moroccan (f.).
+- Ils sont français. | هم فرنسيون. | They are French (m.).
+- Elles sont françaises. | هن فرنسيات. | They are French (f.).
+- mes amis | أصدقائي | my friends
+> Mes amis sont marocains. | أصدقائي مغاربة. | My friends are Moroccan.
+> Lina et Nour sont étudiantes. | لينا ونور طالبتان. | Lina and Nour are students.
+? Ils sont ___. | jordaniens / jordanien / jordaniennes | جمع مذكر: + s. | Masculine plural: + s.
+? Elles sont ___. | françaises / français / française | جمع مؤنث: + es. | Feminine plural: + es.
+? Paul et Claire sont ___. | français / françaises / française | مجموعة مختلطة: المذكر. | A mixed group: masculine.
+? Mes sœurs sont ___. | petites / petits / petite | sœurs مؤنث جمع. | sœurs is feminine plural.
+? Nous sommes ___, Omar et moi. | étudiants / étudiant / étudiante | نحن اثنان: جمع. | Two people: plural.
+? Emma et Zoé sont ___. | belges / belge / belgique | جمع: + s. | Plural: + s.
+
+@lesson G2 | Habiter à, en, au, aux | السكن: à وen وau وaux | Living in: à, en, au, aux
+intro | الفعل habiter منتظم. ونختار حرف الجر حسب المكان: مدينة، أو بلد مؤنث، أو بلد مذكر، أو جمع. | The verb habiter is regular. The preposition depends on the place: city, feminine, masculine or plural country.
+sum | à + مدينة، en + بلد مؤنث، au + بلد مذكر، aux + بلد جمع. | à + city, en + feminine country, au + masculine country, aux + plural country.
+# à Paris, en France | في باريس، في فرنسا | in Paris, in France
+rule | مع المدينة: à. J'habite à Amman. | With a city: à. J'habite à Amman.
+rule | مع بلد ينتهي عادة بـ e (مؤنث): en. J'habite en Jordanie. | With a country that usually ends in e (feminine): en. J'habite en Jordanie.
+- J'habite à Amman. | أسكن في عمّان. | I live in Amman.
+- J'habite en Jordanie. | أسكن في الأردن. | I live in Jordan.
+- Tu habites où ? | أين تسكن؟ | Where do you live?
+- Il habite en Égypte. | هو يسكن في مصر. | He lives in Egypt.
+- Nous habitons à Lyon. | نسكن في ليون. | We live in Lyon.
+> Claire habite à Paris, en France. | كلير تسكن في باريس في فرنسا. | Claire lives in Paris, in France.
+> Mes parents habitent en Tunisie. | والداي يسكنان في تونس. | My parents live in Tunisia.
+? J'habite ___ Irbid. | à / en / au | مدينة: à. | A city: à.
+? Elle habite ___ France. | en / à / au | France مؤنث: en. | France is feminine: en.
+? Ils habitent ___ Tunisie. | en / au / aux | Tunisie مؤنث: en. | Tunisie is feminine: en.
+? Tu ___ à Paris ? | habites / habite / habitez | tu habites. | tu habites.
+? Vous ___ où ? | habitez / habites / habitent | vous habitez. | vous habitez.
+? Nous ___ en Jordanie. | habitons / habitez / habitent | nous habitons. | nous habitons.
+# au Maroc, aux États-Unis | في المغرب، في الولايات المتحدة | in Morocco, in the US
+rule | مع بلد مذكر: au. J'habite au Maroc. وكذلك: au Canada، au Liban، au Japon. | With a masculine country: au. J'habite au Maroc. Also: au Canada, au Liban, au Japon.
+rule | مع بلد جمع: aux. Il habite aux Émirats. | With a plural country: aux. Il habite aux Émirats.
+- J'habite au Maroc. | أسكن في المغرب. | I live in Morocco.
+- Elle habite au Liban. | هي تسكن في لبنان. | She lives in Lebanon.
+- Il travaille au Canada. | هو يعمل في كندا. | He works in Canada.
+- Ils habitent aux États-Unis. | هم يسكنون في أمريكا. | They live in the United States.
+- mon oncle | عمي أو خالي | my uncle
+> Mon oncle habite au Canada. | عمي يسكن في كندا. | My uncle lives in Canada.
+> Nour travaille aux Émirats. | نور تعمل في الإمارات. | Nour works in the Emirates.
+? Il habite ___ Maroc. | au / en / aux | Maroc مذكر: au. | Maroc is masculine: au.
+? Elle travaille ___ États-Unis. | aux / au / en | جمع: aux. | Plural: aux.
+? J'habite ___ Liban. | au / en / à | Liban مذكر: au. | Liban is masculine: au.
+? Tu travailles ___ Canada ? | au / en / aux | Canada مذكر: au. | Canada is masculine: au.
+? Paul habite ___ Marseille. | à / au / en | مدينة: à. | A city: à.
+? Ma sœur habite ___ Émirats. | aux / au / à | جمع: aux. | Plural: aux.
+
+@lesson R1 | Lecture : Mes amis en ligne | نص للقراءة: أصدقائي على الإنترنت | Reading: My online friends
+intro | سامي يحكي عن أصدقائه على الإنترنت: من أين هم، وأين يسكنون، وماذا يتكلمون. | Sami talks about his online friends: where they are from, where they live and what they speak.
+sum | فهمنا نص سامي عن أصدقائه، وصرنا نقدّم صديقًا بأربع جمل. | We understood Sami's text and can introduce a friend in four sentences.
+# Les amis de Sami | أصدقاء سامي | Sami's friends
+rule | اقرأ النص وابحث عن ثلاثة أشياء لكل صديق: البلد، والمدينة، واللغات. | Read the text and find three things for each friend: country, city, languages.
+- en ligne | على الإنترنت | online
+- une amie | صديقة | a (female) friend
+- ensemble | معًا | together
+- tous les soirs | كل مساء | every evening
+> Je m'appelle Sami et je viens d'Irbid, en Jordanie. | اسمي سامي وأنا من إربد في الأردن. | My name is Sami and I come from Irbid, in Jordan.
+> J'ai dix-neuf ans et j'ai trois amis en ligne. | عمري تسع عشرة سنة وعندي ثلاثة أصدقاء على الإنترنت. | I'm nineteen and I have three online friends.
+> Marie est canadienne. Elle habite à Montréal et elle parle français. | ماري كندية. تسكن في مونتريال وتتكلم الفرنسية. | Marie is Canadian. She lives in Montreal and speaks French.
+> Youssef est marocain. Il parle arabe, français et anglais. | يوسف مغربي. يتكلم العربية والفرنسية والإنجليزية. | Youssef is Moroccan. He speaks Arabic, French and English.
+> Emma est belge, mais elle habite aux États-Unis. | إيما بلجيكية، لكنها تسكن في الولايات المتحدة. | Emma is Belgian, but she lives in the United States.
+> Tous les soirs, nous parlons français ensemble ! | كل مساء نتكلم الفرنسية معًا! | Every evening, we speak French together!
+? Sami vient d'___. | Irbid / Amman / Aqaba | Je viens d'Irbid. | Je viens d'Irbid.
+? Sami a ___ ans. | dix-neuf / vingt / dix-huit | J'ai dix-neuf ans. | J'ai dix-neuf ans.
+? Marie habite à ___. | Montréal / Paris / Bruxelles | Elle habite à Montréal. | Elle habite à Montréal.
+? Youssef parle ___ langues. | trois / deux / quatre | arabe، français، anglais. | arabe, français, anglais.
+? Emma est ___. | belge / française / américaine | Emma est belge. | Emma est belge.
+? Emma habite ___. | aux États-Unis / en Belgique / au Canada | Elle habite aux États-Unis. | Elle habite aux États-Unis.
+# Présenter un ami | تقديم صديق | Introducing a friend
+rule | أربع جمل تكفي: الاسم، والجنسية، والمدينة، واللغات. | Four sentences are enough: name, nationality, city, languages.
+rule | mais تعني «لكن»: Elle est belge, mais elle habite à Paris. | mais means “but”: Elle est belge, mais elle habite à Paris.
+- C'est mon ami. | هذا صديقي. | This is my friend.
+- C'est mon amie. | هذه صديقتي. | This is my (female) friend.
+- Il est canadien. | هو كندي. | He is Canadian.
+- mais | لكن | but
+> C'est mon amie Marie. | هذه صديقتي ماري. | This is my friend Marie.
+> Il est belge, mais il habite à Paris. | هو بلجيكي، لكنه يسكن في باريس. | He is Belgian, but he lives in Paris.
+> Nous parlons français tous les soirs. | نتكلم الفرنسية كل مساء. | We speak French every evening.
+? ___ mon ami Youssef. | C'est / Il est / Je suis | لتقديم شخص: C'est. | To introduce someone: C'est.
+? Marie est ___. | canadienne / canadien / canadiens | مؤنث: -ienne. | Feminine: -ienne.
+? Il est marocain, ___ il habite à Lyon. | mais / et toi / où | mais = لكن. | mais = but.
+? J'___ trois amis en ligne. | ai / suis / as | j'ai = عندي. | j'ai = I have.
+? Tous les ___, nous parlons français. | soirs / soir / amis | tous les soirs = كل مساء. | tous les soirs = every evening.
+
+@lesson Q1 | Révision : unité 2 | مراجعة الوحدة 2 | Review: unit 2
+intro | مراجعة البلاد والجنسيات والأرقام، والمذكر والمؤنث، وحروف المكان. | Review of countries, nationalities and numbers, masculine and feminine, and place words.
+sum | راجعنا الوحدة 2. التالي: العائلة وفعل avoir. | Unit 2 reviewed. Next: family and the verb avoir.
+words
+# Le pays, la ville, la nationalité | البلد والمدينة والجنسية | Country, city, nationality
+rule | à مع المدينة، en مع المؤنث، au مع المذكر، aux مع الجمع. والصفة تتبع الشخص. | à with a city, en with feminine, au with masculine, aux with plural. The adjective follows the person.
+- à Amman | في عمّان | in Amman
+- en Jordanie | في الأردن | in Jordan
+- au Maroc | في المغرب | in Morocco
+- aux États-Unis | في الولايات المتحدة | in the United States
+> Lina est jordanienne, elle vient d'Amman. | لينا أردنية، هي من عمّان. | Lina is Jordanian, she comes from Amman.
+> J'habite à Québec, au Canada. | أسكن في كيبك في كندا. | I live in Quebec City, in Canada.
+? Je viens ___. | d'Égypte / de Égypte / du Égypte | قبل حرف علة: d'. | Before a vowel: d'.
+? Hugo est ___. | français / française / françaises | Hugo مذكر. | Hugo is masculine.
+? Mes parents habitent ___ Liban. | au / en / aux | Liban مذكر. | Liban is masculine.
+? Sara est ___ : elle vient de Tunis. | tunisienne / tunisien / tunisiens | Sara مؤنث: -ienne. | Sara is feminine: -ienne.
+? Dix + dix = ___. | vingt / trente / douze | 10 + 10 = 20. | 10 + 10 = 20.
+? Vingt + quinze = ___. | trente-cinq / vingt-cinq / quarante-cinq | 20 + 15 = 35. | 20 + 15 = 35.
+? Tu ___ d'où ? | viens / vient / venez | tu viens. | tu viens.
+? Elles ___ arabe et anglais. | parlent / parle / parlez | elles parlent. | elles parlent.

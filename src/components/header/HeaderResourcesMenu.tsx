@@ -3,6 +3,7 @@ import { ChevronDown } from "lucide-react";
 import { useCallback, useId, useRef } from "react";
 import { MenuPanel, useInMenuGroup, useMenuTrigger } from "./MenuGroup";
 import { useDismiss } from "./useDismiss";
+import { openUzywaTour } from "@/lib/uzywa-tour";
 
 /**
  * The «Resources» menu. Inside a MenuGroup it is drawn in the shared panel; alone (a page without
@@ -55,6 +56,16 @@ export function HeaderResourcesMenu({
           <Link to="/books" data-mp-item onClick={close}>
             {arabic ? "المكتبة" : "Library"}
           </Link>
+          <button
+            type="button"
+            data-mp-item
+            onClick={() => {
+              close();
+              openUzywaTour();
+            }}
+          >
+            {arabic ? "جولة بيوزيوا" : "Tour of Uzywa"}
+          </button>
           {showMobilePricing && (
             <Link to="/pricing" data-mp-item className="ub-mobile" onClick={close}>
               {arabic ? "الأسعار" : "Pricing"}

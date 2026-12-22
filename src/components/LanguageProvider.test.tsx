@@ -16,14 +16,14 @@ function Probe() {
   );
 }
 
-test("Arabic and English SSR providers and translations agree on the first render", () => {
+test("the site renders in English on the first render, even for an old Arabic choice", () => {
   assert.equal(
     renderToString(
       <LanguageProvider initialLang="ar">
         <Probe />
       </LanguageProvider>,
     ),
-    "<span>ar<!-- -->:<!-- -->ar</span>",
+    "<span>en<!-- -->:<!-- -->en</span>",
   );
   assert.equal(
     renderToString(

@@ -19,6 +19,10 @@ export const Route = createFileRoute("/api/german/score")({
         });
         const { data: claims, error } = await supabase.auth.getClaims(token);
         if (error || !claims?.claims?.sub) return new Response("Unauthorized", { status: 401 });
+        // Subscribers only (src/lib/service-access.ts).
+        const { serviceRefusal } = await import("@/lib/service-access.server");
+        const refused = await serviceRefusal(token, String(claims.claims.sub));
+        if (refused) return refused;
 
         const key = process.env.LOVABLE_API_KEY;
         if (!key) return new Response("Speech scoring is unavailable", { status: 503 });
@@ -55,7 +59,8 @@ export const Route = createFileRoute("/api/german/score")({
           if (!res.ok) {
             const body = await res.text().catch(() => "");
             console.error("German STT failed", res.status, body.slice(0, 300));
-            return new Response(body || "Transcription failed", { status: res.status });
+            // The speech service's own error text stays in the log above, never in the browser.
+            return new Response("Transcription failed", { status: res.status });
           }
           const json: any = await res.json();
           return Response.json({ text: String(json?.text ?? "") });

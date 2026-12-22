@@ -1,11 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LegalPage } from "@/components/LegalPage";
-import { REFUND_EN } from "@/lib/legal-content";
+import { REFUND_DAYS, REFUND_EN } from "@/lib/legal-content";
 import { siteUrl } from "@/lib/site";
 
 const TITLE = "Refund Policy — Uzywa";
-const DESCRIPTION =
-  "Uzywa refund policy: a 14-day money-back guarantee on first payments, plus renewals and top-ups, refunded through Paddle.";
+const DESCRIPTION = `Uzywa refund policy: a ${REFUND_DAYS}-day money-back guarantee on every payment, first payments, renewals and top-ups alike, refunded through Dodo Payments.`;
 
 export const Route = createFileRoute("/refund-policy")({
   head: () => ({
@@ -23,7 +22,7 @@ export const Route = createFileRoute("/refund-policy")({
   component: () => (
     <LegalPage
       title="Refund Policy"
-      lead="A full refund within 14 days of your first payment, no reason needed, and how renewals and top-ups are handled."
+      lead={`A full refund within ${REFUND_DAYS} days of any payment, no reason needed, for first payments, renewals and top-ups.`}
       content={REFUND_EN}
       current="/refund-policy"
     />

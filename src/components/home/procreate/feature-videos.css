@@ -1,0 +1,252 @@
+/*
+ * The owner's three screen recordings on the home page (`FeatureVideos`), each in its own section:
+ * copy on one side, the recording in a soft grey frame on the other, the second section mirrored
+ * and on a light grey band so the three read apart. Black, white and greys, like the feature rows.
+ * Under 1024px the copy sits above the recording.
+ */
+.uz-fv {
+  --fv-ink: #121212;
+  --fv-muted: #47474a;
+  --fv-line: #e4e4e6;
+  --fv-soft: #f3f3f4;
+  --fv-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  position: relative;
+  padding: 120px 0;
+  background: #fff;
+  color: var(--fv-ink);
+  font-family: "Uzyra Arabic", "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
+  overflow-x: clip;
+}
+.uz-fv[data-flip] {
+  background: #f6f6f7;
+}
+.uz-fv-wrap {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+  align-items: center;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.uz-fv-copy {
+  display: flex;
+  grid-row: 1;
+  grid-column: 1 / span 4;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+.uz-fv-media {
+  grid-row: 1;
+  grid-column: 5 / span 8;
+}
+.uz-fv[data-flip] .uz-fv-copy {
+  grid-column: 9 / span 4;
+}
+.uz-fv[data-flip] .uz-fv-media {
+  grid-column: 1 / span 8;
+}
+
+/* ---- The copy ------------------------------------------------------------------------------- */
+.uz-fv-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 7px 14px;
+  border: 1px solid var(--fv-line);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+.uz-fv .uz-fv-title {
+  margin: 0;
+  font-family: inherit;
+  font-size: 42px;
+  font-weight: 450;
+  line-height: 1.06;
+  letter-spacing: -0.73px;
+}
+.uz-fv[lang="ar"] .uz-fv-title {
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+.uz-fv-text {
+  margin: 0;
+  color: var(--fv-muted);
+  font-size: 17px;
+  line-height: 1.6;
+}
+.uz-fv-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.uz-fv-steps li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.uz-fv-num {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--fv-ink);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+.uz-fv-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  margin-top: 8px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: var(--fv-ink);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.15s ease;
+}
+.uz-fv-cta:active {
+  transform: scale(0.97);
+}
+.uz-fv-cta:focus-visible {
+  outline: 2px solid var(--fv-ink);
+  outline-offset: 3px;
+}
+.uz-fv[lang="ar"] .uz-fv-cta svg {
+  transform: scaleX(-1);
+}
+
+/* The copy rises in once it is on screen; the steps follow one after another. */
+.uz-fv-kicker,
+.uz-fv-title,
+.uz-fv-text,
+.uz-fv-steps li,
+.uz-fv-cta {
+  opacity: 0;
+  translate: 0 16px;
+  transition:
+    opacity 0.6s var(--fv-ease),
+    translate 0.6s var(--fv-ease);
+}
+.uz-fv-copy[data-shown] :is(.uz-fv-kicker, .uz-fv-title, .uz-fv-text, .uz-fv-steps li, .uz-fv-cta) {
+  opacity: 1;
+  translate: none;
+}
+.uz-fv-copy[data-shown] .uz-fv-title {
+  transition-delay: 0.08s;
+}
+.uz-fv-copy[data-shown] .uz-fv-text {
+  transition-delay: 0.16s;
+}
+.uz-fv-copy[data-shown] .uz-fv-steps li {
+  transition-delay: calc(0.26s + var(--i) * 0.1s);
+}
+.uz-fv-copy[data-shown] .uz-fv-cta {
+  transition-delay: 0.6s;
+}
+
+/* ---- The recording: a soft grey frame, no player look ----------------------------------- */
+.uz-fv-frame {
+  position: relative;
+  padding: 10px;
+  border: 1px solid var(--fv-line);
+  border-radius: 32px;
+  background: var(--fv-soft);
+  box-shadow: 0 50px 90px -50px rgb(18 18 18 / 0.35);
+  box-sizing: content-box;
+}
+.uz-fv-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  background: #fff;
+  object-fit: cover;
+  /* Nothing to press: no tap-to-pause, no player buttons. */
+  pointer-events: none;
+}
+.uz-fv-video::-webkit-media-controls,
+.uz-fv-video::-webkit-media-controls-panel,
+.uz-fv-video::-webkit-media-controls-start-playback-button,
+.uz-fv-video::-webkit-media-controls-overlay-play-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
+
+/* ---- Smaller screens: copy above the recording ------------------------------------------ */
+@media (width <= 1023px) {
+  .uz-fv {
+    padding: 88px 0;
+  }
+  .uz-fv-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .uz-fv-copy {
+    max-width: 620px;
+  }
+  .uz-fv-media {
+    width: 100%;
+  }
+}
+@media (width <= 767px) {
+  .uz-fv {
+    padding: 64px 0;
+  }
+  .uz-fv-wrap {
+    gap: 32px;
+    padding: 0 16px;
+  }
+  .uz-fv .uz-fv-title {
+    font-size: 30px;
+    letter-spacing: -0.3px;
+  }
+  .uz-fv-text {
+    font-size: 16px;
+  }
+  .uz-fv-steps li {
+    font-size: 15px;
+  }
+  /* The recordings are of a wide screen: on a phone they get every pixel of the width. */
+  .uz-fv-media {
+    width: calc(100% + 24px);
+    margin-inline: -12px;
+  }
+  .uz-fv-frame {
+    padding: 4px;
+    border-radius: 18px;
+  }
+  .uz-fv-video {
+    border-radius: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uz-fv-kicker,
+  .uz-fv-title,
+  .uz-fv-text,
+  .uz-fv-steps li,
+  .uz-fv-cta {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+}

@@ -53,6 +53,12 @@ export type RadialItem = {
   disabledReason?: string;
   /** Its own colour on the wheel, as "r g b" (the rim light, the icon, the glow when chosen). */
   color?: string;
+  /**
+   * A tool that is not about understanding the lesson (practice, a summary): shown as a small
+   * button under the wheel instead of a slice, so the wheel itself keeps only the few tools that
+   * explain.
+   */
+  more?: boolean;
 };
 
 const ICONS: Record<StudyAction, LucideIcon> = {
@@ -125,20 +131,16 @@ export const RING_ACTIONS: StudyAction[] = [
 ];
 
 /**
- * The lessons' wheel (Dec 2026, for a learner studying alone): the same first four slices in the
- * same places (the whiteboard, meaning and pronunciation, flashcards, practice), then two quick
- * helpers that answer in one tap ("explain it to me" in four lines, every word with its meaning)
- * and the section's summary. Nothing else, so a learner studying alone never has to choose.
+ * The lessons' wheel (Dec 17 2026, for a weak learner studying alone): only the four tools that
+ * help understand, big, with «فهّمني» at the top: explain it to me, the whiteboard, every word
+ * with its meaning, and one word's meaning and sound. The rest (flashcards, practice, the
+ * section's summary) are clear from their names and are for after understanding, so they sit as
+ * small buttons under the wheel (LESSON_MORE_ACTIONS).
  */
-export const LESSON_RING_ACTIONS: StudyAction[] = [
-  "explain",
-  "meaning",
-  "make_cards",
-  "make_mcq",
-  "gist",
-  "each_word",
-  "summarize_section",
-];
+export const LESSON_RING_ACTIONS: StudyAction[] = ["gist", "explain", "each_word", "meaning"];
+
+/** The lessons' smaller tools, as buttons under the wheel. */
+export const LESSON_MORE_ACTIONS: StudyAction[] = ["make_cards", "make_mcq", "summarize_section"];
 
 /** Each slice's colour ("r g b"), bright enough on the wheel's dark navy. */
 export const WHEEL_COLORS: Partial<Record<StudyAction, string>> = {
@@ -152,7 +154,7 @@ export const WHEEL_COLORS: Partial<Record<StudyAction, string>> = {
   word_by_word: "95 214 255",
   common_mistake: "255 138 122",
   gist: "126 224 143",
-  each_word: "95 214 255",
+  each_word: "255 201 92",
   summarize_section: "255 138 122",
 };
 
@@ -239,7 +241,10 @@ export function ruleNoCards(learner: LearnerLanguage = wheelLearner()): string {
   return learner === "en" ? RULE_NO_CARDS_EN : RULE_NO_CARDS;
 }
 
-/** The lessons' eight slices; a slice that does not suit the selection stays, dimmed. */
+/**
+ * The lessons' wheel: its slices, then the smaller tools under it (marked `more`). A tool that
+ * does not suit the selection stays, dimmed, with the reason.
+ */
 export function ringItems(options: {
   actions: StudyAction[];
   kind?: SelectionKind;
@@ -247,11 +252,12 @@ export function ringItems(options: {
 }): RadialItem[] {
   const learner = options.learner ?? wheelLearner();
   const ruleLike = options.kind === "rule" || options.kind === "arabic_only";
-  return LESSON_RING_ACTIONS.map((action) => ({
+  return [...LESSON_RING_ACTIONS, ...LESSON_MORE_ACTIONS].map((action) => ({
     ...actionItem(action, learner),
     disabled: !options.actions.includes(action),
     disabledReason:
       action === "make_cards" && ruleLike ? ruleNoCards(learner) : wheelReason(action, learner),
+    ...(LESSON_MORE_ACTIONS.includes(action) ? { more: true } : {}),
   }));
 }
 
@@ -275,7 +281,7 @@ export function replyRingItems(
   learner: LearnerLanguage = wheelLearner(),
 ): RadialItem[] {
   const actions = replyActions(exact);
-  return LESSON_RING_ACTIONS.map((action) =>
+  return [...LESSON_RING_ACTIONS, ...LESSON_MORE_ACTIONS].map((action) =>
     action === "explain"
       ? { ...actionItem("explain_reply", learner), tone: "reply" as const }
       : {
@@ -287,6 +293,7 @@ export function replyRingItems(
                 ? "To sum up the section, select any part of the lesson itself"
                 : "لتلخيص القسم حدّد أي جزء من الدرس نفسه"
               : wheelReason(action, learner),
+          ...(LESSON_MORE_ACTIONS.includes(action) ? { more: true } : {}),
         },
   );
 }

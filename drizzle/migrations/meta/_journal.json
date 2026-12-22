@@ -302,6 +302,111 @@
       "when": 1797276641034,
       "tag": "0042_books_german_medical",
       "breakpoints": true
+    },
+    {
+      "idx": 43,
+      "version": "7",
+      "when": 1797509859652,
+      "tag": "0043_apply_news_inbox_and_medical_books",
+      "breakpoints": true
+    },
+    {
+      "idx": 44,
+      "version": "7",
+      "when": 1797509886483,
+      "tag": "0044_news_admin_command_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 45,
+      "version": "7",
+      "when": 1797509946483,
+      "tag": "0045_no_voice_term_plans",
+      "breakpoints": true
+    },
+    {
+      "idx": 46,
+      "version": "7",
+      "when": 1797510006483,
+      "tag": "0046_uzywa_lite_plans",
+      "breakpoints": true
+    },
+    {
+      "idx": 47,
+      "version": "7",
+      "when": 1797614040770,
+      "tag": "0047_document_plan_whiteboard_switch",
+      "breakpoints": true
+    },
+    {
+      "idx": 48,
+      "version": "7",
+      "when": 1797615286071,
+      "tag": "0048_services_subscribers_only",
+      "breakpoints": true
+    },
+    {
+      "idx": 49,
+      "version": "7",
+      "when": 1797676602235,
+      "tag": "0049_learner_streak_days",
+      "breakpoints": true
+    },
+    {
+      "idx": 50,
+      "version": "7",
+      "when": 1797695229022,
+      "tag": "0050_emith_token_metering",
+      "breakpoints": true
+    },
+    {
+      "idx": 51,
+      "version": "7",
+      "when": 1797698829022,
+      "tag": "0051_dodo_payments",
+      "breakpoints": true
+    },
+    {
+      "idx": 52,
+      "version": "7",
+      "when": 1797791543854,
+      "tag": "0052_document_payment_provider_column",
+      "breakpoints": true
+    },
+    {
+      "idx": 53,
+      "version": "7",
+      "when": 1797795143854,
+      "tag": "0053_call_time_top_up",
+      "breakpoints": true
+    },
+    {
+      "idx": 54,
+      "version": "7",
+      "when": 1797798743854,
+      "tag": "0054_books_german_vocab",
+      "breakpoints": true
+    },
+    {
+      "idx": 55,
+      "version": "7",
+      "when": 1797851636692,
+      "tag": "0055_document_call_time_packs",
+      "breakpoints": true
+    },
+    {
+      "idx": 56,
+      "version": "7",
+      "when": 1797978497295,
+      "tag": "0056_book_store",
+      "breakpoints": true
+    },
+    {
+      "idx": 57,
+      "version": "7",
+      "when": 1798020000000,
+      "tag": "0057_french_a1",
+      "breakpoints": true
     }
   ]
 }

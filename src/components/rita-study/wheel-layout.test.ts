@@ -70,3 +70,10 @@ test("a held finger let go where it was pressed picks nothing, even when the whe
   assert.equal(heldSlice({ x: 20, y: 340 }, pressed, 8, fit.r0), 0);
   assert.equal(heldSlice({ x: 90, y: 400 }, pressed, 8, fit.r0), 2);
 });
+
+test("room is kept under the wheel for the row of smaller tools", () => {
+  const phone = fitWheel({ cx: 330, cy: 800, width: 390, height: 844, top: 180, bottom: 58 });
+  assert.ok(phone.cy + phone.r1 + WHEEL_TICKS + 58 <= 844, "the row fits under the wheel");
+  const none = fitWheel({ cx: 330, cy: 800, width: 390, height: 844, top: 180 });
+  assert.ok(none.cy > phone.cy, "without the row the wheel may sit lower");
+});

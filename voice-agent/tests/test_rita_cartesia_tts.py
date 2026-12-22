@@ -39,7 +39,7 @@ def test_cartesia_final_failure_is_named_and_does_not_expose_provider_credential
     assert connect.await_count == 2
     service.push_error.assert_awaited_once()
     message = service.push_error.call_args.kwargs["error_msg"]
-    assert "Cartesia" in message
+    assert "cartesia" not in message.lower()
     assert "timeout" in message
     assert "private" not in message
     service._call_event_handler.assert_awaited_once_with("on_connection_error", "timeout")
@@ -125,4 +125,6 @@ def test_cartesia_error_keeps_pipecat_0105_failure_semantics():
     service.push_frame.assert_awaited_once()
     service.stop_all_metrics.assert_awaited_once_with()
     service.push_error.assert_awaited_once()
+    assert service.push_error.call_args.kwargs["error_msg"] == "Voice output error."
+    assert "synthetic failure" not in service.push_error.call_args.kwargs["error_msg"]
     service.reset_active_audio_context.assert_called_once_with()

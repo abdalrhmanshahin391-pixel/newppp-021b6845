@@ -24,6 +24,7 @@ import { ACTION_INFO, availableActions } from "./study-actions.ts";
 import {
   languageFromId,
   languageItems,
+  LESSON_MORE_ACTIONS,
   LESSON_RING_ACTIONS,
   replyRingItems,
   RULE_NO_CARDS,
@@ -190,16 +191,15 @@ test("model replies are read with or without a code fence", () => {
   assert.equal(looseText("Grüße, Straße!"), "grusse strasse");
 });
 
-test("the wheel keeps its eight slices in fixed places, practice disabled for unusable selections", () => {
-  // Clockwise from the top. The lessons keep the first four in the same places; the other four
-  // are the quick helpers for a learner studying alone.
+test("the wheel keeps the four tools that explain as slices, the rest under it, practice disabled for unusable selections", () => {
+  // Clockwise from the top, «فهّمني» first (Dec 17 2026); then the smaller tools under the wheel.
   const expected = [
+    "gist",
     "explain",
+    "each_word",
     "meaning",
     "make_cards",
     "make_mcq",
-    "gist",
-    "each_word",
     "summarize_section",
   ];
   for (const kind of [
@@ -216,6 +216,14 @@ test("the wheel keeps its eight slices in fixed places, practice disabled for un
     assert.deepEqual(
       items.map((item) => item.id),
       expected,
+    );
+    assert.deepEqual(
+      items.filter((item) => !item.more).map((item) => item.id),
+      LESSON_RING_ACTIONS,
+    );
+    assert.deepEqual(
+      items.filter((item) => item.more).map((item) => item.id),
+      LESSON_MORE_ACTIONS,
     );
     const unusable = kind === "too_long" || kind === "non_text";
     const mcq = items.find((item) => item.id === "make_mcq")!;
@@ -250,10 +258,12 @@ test("the language ring offers the three choices with the current one ticked, an
 
 test("a selection in Uzywa's answers keeps the wheel and its tools", () => {
   const items = replyRingItems("Ich أنا heiße اسمي Sara سارة");
-  assert.equal(items.length, LESSON_RING_ACTIONS.length);
-  assert.equal(items[0]!.id, "explain_reply");
-  assert.equal(items[0]!.tone, "reply");
-  assert.equal(items[0]!.label, "اشرحلي ببساطة");
+  assert.equal(items.length, LESSON_RING_ACTIONS.length + LESSON_MORE_ACTIONS.length);
+  const explain = items[LESSON_RING_ACTIONS.indexOf("explain")]!;
+  assert.equal(explain.id, "explain_reply");
+  assert.equal(explain.tone, "reply");
+  assert.equal(explain.label, "اشرحلي ببساطة");
+  assert.ok(!explain.more);
   // Dec 2026: a word-by-word table in her answer makes flashcards and questions too.
   const on = items.filter((item) => !item.disabled).map((item) => item.id);
   for (const id of ["make_cards", "make_mcq", "gist", "each_word", "meaning"])
@@ -417,7 +427,7 @@ test("a failed practice request says its real reason and offers the right next s
   assert.equal(noCards.retry, false);
   assert.equal(noCards.alternative, "make_mcq");
   // This month's Groq requests are used up: the server's words, and no retry.
-  const usedUp = practiceFailureView("groq_requests_used", "خلصت طلبات Groq");
+  const usedUp = practiceFailureView("emith_requests_used", "خلصت طلبات Groq");
   assert.equal(usedUp.message, "خلصت طلبات Groq");
   assert.equal(usedUp.retry, false);
   // Everything else keeps the server's own words and a retry.
@@ -712,8 +722,14 @@ test("the word-card prompt aims for the full count and only the selection's word
 });
 
 test("a learner who learns through English gets practice in English", async () => {
-  const { PRACTICE_NOTE_EN, cardKind, cardStyleLabel, forEnglishLearner, mcqSystemPrompt } =
-    await import("./study-practice.ts");
+  const {
+    PRACTICE_NOTE_EN,
+    cardKind,
+    cardStyleLabel,
+    forEnglishLearner,
+    mcqSystemPrompt,
+    practiceNote,
+  } = await import("./study-practice.ts");
   const cards = cardsSystemPrompt(6, "terms", "en");
   assert.match(cards, /THE LEARNER SPEAKS ENGLISH/);
   assert.doesNotMatch(cardsSystemPrompt(6, "terms"), /THE LEARNER SPEAKS ENGLISH/);
@@ -727,4 +743,6 @@ test("a learner who learns through English gets practice in English", async () =
   assert.doesNotMatch(practiceFailureView("busy", "مشغول", "en").message, /[\u0600-\u06ff]/);
   assert.doesNotMatch(PRACTICE_NOTE_EN, /[\u0600-\u06ff]/);
   assert.ok(PRACTICE_NOTE.length > 0);
+  assert.equal(practiceNote("en"), PRACTICE_NOTE_EN);
+  assert.equal(practiceNote("ar"), PRACTICE_NOTE);
 });

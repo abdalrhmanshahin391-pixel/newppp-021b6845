@@ -4,12 +4,11 @@
 // on the board (FreeTalkBoard.tsx reports it) or in the chat (any part of one line, Uzywa's or the
 // learner's, marked data-chat-line): the newest selection wins. On a wide screen it floats over the
 // chat and the board, as in the lessons; on a phone over the chat, above the message field, and on
-// the board while its sheet is open. Its wheel is the board's: the lessons' eight places and
-// colours, the whiteboard's place answered aloud in the call («جرّبها بصوتك»). What each slice gets
-// is laid out in free-talk-emith.ts.
+// the board while its sheet is open. Its wheel has four slices (FREE_TALK_RING); «فكّك الجملة» is
+// answered aloud in the call. What each slice gets is laid out in free-talk-emith.ts. The word
+// window («معنى ونطق») opens at the stage's bottom right, styled by study-meaning.css.
 import { useCallback, useEffect, useMemo, useRef, useState, type MutableRefObject } from "react";
 import { createPortal } from "react-dom";
-import { Mic } from "lucide-react";
 import { FloatingOrb, type OrbState } from "@/components/rita-study/FloatingOrb";
 import { FloatingWindow, WindowDots } from "@/components/rita-study/FloatingWindow";
 import { snapToEdge, type OrbPosition } from "@/components/rita-study/orb-position";
@@ -20,8 +19,6 @@ import {
   kindLabel,
   languageFromId,
   languageItems,
-  RING_ACTIONS,
-  WHEEL_COLORS,
   wheelLearner,
   wheelReason,
   type RadialItem,
@@ -34,13 +31,7 @@ import { attachTechSelect, drawSelectionFx } from "@/components/rita-study/tech-
 import { installSoundUnlock, setSoundOn, soundOn } from "@/components/rita-study/tech-sound";
 import { useEmithServerFn } from "@/hooks/useEmithServerFn";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
-import {
-  circleLine,
-  VOICE_SLICES,
-  voiceSliceLabel,
-  type FreeBoard,
-  type VoiceSlice,
-} from "@/lib/free-talk-board";
+import { circleLine, VOICE_SLICES, type FreeBoard, type VoiceSlice } from "@/lib/free-talk-board";
 import { boardMakeCards, boardMakeMcq } from "@/lib/free-talk-board.functions";
 import {
   boardSource,
@@ -58,13 +49,14 @@ import type { LearningItem } from "@/lib/rita-learning";
 import type { PracticeAction, SelectionKind, StudyAction } from "@/lib/study/study-actions";
 import {
   cardStylesFor,
-  PRACTICE_NOTE,
+  practiceNote,
   practiceTitle,
   type CardStyle,
   type StudyCard,
 } from "@/lib/study/study-practice";
 import { toast } from "@/lib/toast";
 import { PhraseDialog } from "./PhraseDialog";
+import "@/components/rita-study/study-meaning.css";
 
 /** Where the circle is: over the whole call (a wide screen), over the chat, or on the open sheet. */
 export type EmithPlace = "stage" | "chat" | "sheet";
@@ -158,31 +150,19 @@ const busyReason = () =>
   tl("استنّى لحد ما يخلص تجهيز التدريب الحالي", "Wait until the current practice is ready");
 
 /**
- * The circle's wheel: the lessons' eight places and colours. The lessons' whiteboard place (on top)
- * says it aloud in the call instead; the slices Uzywa answers aloud need the call.
+ * The circle's wheel (Dec 18 2026, the owner's choice): only four slices, each in its own colour,
+ * clockwise from the top: meaning and sound, flashcards, practice, and «فكّك الجملة» (answered
+ * aloud in the call). «جرّبها بصوتك», «بالعربي», «ليش هيك؟» and «انتبه للغلطة» were taken off.
  */
+const FREE_TALK_RING: StudyAction[] = ["meaning", "make_cards", "make_mcq", "word_by_word"];
+
 function emithRing(options: {
   actions: StudyAction[];
   live: boolean;
   making: boolean;
 }): RadialItem[] {
   const { actions, live, making } = options;
-  const usable = actions.length > 0;
-  return RING_ACTIONS.map((action) => {
-    if (action === "explain")
-      return {
-        id: "try_aloud",
-        label: voiceSliceLabel("try_aloud", wheelLearner()),
-        Icon: Mic,
-        color: WHEEL_COLORS.explain,
-        disabled: !live || !usable,
-        disabledReason: live
-          ? tl(
-              "حدّد كلمة أو جملة من المحادثة أو من اللوح",
-              "Select a word or sentence from the chat or the board",
-            )
-          : voiceReason(),
-      };
+  return FREE_TALK_RING.map((action) => {
     const voice = action in VOICE_SLICES;
     const practice = action === "make_cards" || action === "make_mcq";
     const fits = actions.includes(action);
@@ -581,9 +561,8 @@ export function FreeTalkEmith({
     if (!current) return;
     if (id in VOICE_SLICES) {
       // Uzywa answers aloud in the call; the request shows in the chat as the learner's line.
-      if (!live || (id !== "try_aloud" && !actions.includes(id as StudyAction))) return;
-      if (id === "try_aloud" && !actions.length) return;
-      const source = sourceFor(id === "try_aloud" ? "explain" : (id as StudyAction));
+      if (!live || !actions.includes(id as StudyAction)) return;
+      const source = sourceFor(id as StudyAction);
       if (!source) return again();
       setMenuOpen(false);
       onAsk(circleLine(id as VoiceSlice, source.spoken, explanation.value, learner.value));
@@ -631,8 +610,8 @@ export function FreeTalkEmith({
             orbButton.current?.focus({ preventScroll: true });
           }}
         >
-          <div className="edith-premium st-practice-window" dir="rtl">
-            <p className="st-practice-window-note">{PRACTICE_NOTE}</p>
+          <div className="edith-premium st-practice-window" dir={learner.t("rtl", "ltr")}>
+            <p className="st-practice-window-note">{practiceNote(learner.value)}</p>
             <StudyPracticeBody
               key={practiceView.id}
               view={practiceView}

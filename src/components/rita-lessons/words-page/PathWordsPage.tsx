@@ -13,19 +13,9 @@ import {
   type ReactNode,
   type RefObject,
 } from "react";
-import { Link, useNavigate } from "@tanstack/react-router";
+import { useNavigate } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
-import {
-  ArrowLeft,
-  ArrowRight,
-  Check,
-  FolderPlus,
-  RotateCcw,
-  Turtle,
-  Volume2,
-  VolumeX,
-  X,
-} from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, RotateCcw, Turtle, Volume2, VolumeX, X } from "lucide-react";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { currentLearnerLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
@@ -43,21 +33,13 @@ import {
   unlockSound,
   wrongAnswerSound,
 } from "@/components/rita-study/tech-sound";
-import { useStudySubjects } from "@/lib/use-study-subjects";
-import { CardPlacePicker } from "@/components/rita/CardPlacePicker";
-import {
-  lastLessonSubject,
-  lessonCardFaces,
-  rememberLessonSubject,
-  saveLessonCards,
-  suggestedPlace,
-  type LessonCardPlace,
-  type SaveResult,
-} from "@/lib/lesson-cards";
+import { LessonCardSave } from "@/components/rita-lessons/LessonCardSave";
+import { lessonCardFaces } from "@/lib/lesson-cards";
 import {
   buildWordSteps,
   cleanStopSentences,
   cleanStopWords,
+  FRENCH_ARTICLES,
   gapIn,
   sameSentence,
   sentencePool,
@@ -163,7 +145,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
       if (r.error) throw r.error;
       const row = r.data as { title: string; language: string | null } | null;
       return {
-        title: pathTitleFor(row?.title ?? "", currentLearnerLanguage()),
+        title: pathTitleFor(row?.title ?? "", currentLearnerLanguage(), row?.language),
         language: row?.language ?? "en",
       };
     },
@@ -764,10 +746,16 @@ function Marked({ text, focus }: { text: string; focus: string }) {
   );
 }
 
+const FRENCH = new Set<string>(FRENCH_ARTICLES);
+
 function ArticleChip({ word }: { word: StopWord }) {
   if (!word.article) return null;
   return (
-    <span className="pwp-article" data-article={word.article} lang="de">
+    <span
+      className="pwp-article"
+      data-article={word.article}
+      lang={FRENCH.has(word.article) ? "fr" : "de"}
+    >
       {word.article}
     </span>
   );
@@ -1861,15 +1849,9 @@ function Finish({
   const total = summary.graded;
   const score = summary.right;
   const share = total ? score / total : 1;
-  const board = useStudySubjects();
-  // After the exercises: the whole lesson (every word and its own sentences) into the learner's
-  // flashcards, in a subject and sub-subject they pick (see lesson-cards.ts).
-  const [place, setPlace] = useState<LessonCardPlace>(() =>
-    suggestedPlace(lastLessonSubject(), title),
-  );
+  // After the exercises: the lesson's words and its own sentences, for the learner to pick and keep
+  // in their flashcards (LessonCardSave, lesson-cards.ts).
   const faces = useMemo(() => lessonCardFaces(words, pool), [pool, words]);
-  const [saved, setSaved] = useState<(SaveResult & LessonCardPlace) | null>(null);
-  const [saveError, setSaveError] = useState("");
   const tested = useMemo(() => {
     const seen = new Set<number>();
     for (const step of steps) for (const word of stepWords(step)) seen.add(word);
@@ -1920,23 +1902,6 @@ function Finish({
             "Keep going. Meet the words again and retry.",
             "ولا يهمك. تعرّف عالكلمات مرة ثانية وجرّب.",
           );
-
-  function saveCards() {
-    setSaveError("");
-    board.ensureDestination(place.subject, place.sub);
-    const result = saveLessonCards(place, faces);
-    if (!result.ok) {
-      setSaveError(
-        t(
-          "The cards weren't saved. The browser may be out of space.",
-          "ما انحفظت البطاقات. ممكن مساحة المتصفح مليانة، جرّب مرة ثانية.",
-        ),
-      );
-      return;
-    }
-    rememberLessonSubject(place.subject);
-    setSaved({ ...result, ...place });
-  }
 
   const dots = (answers: boolean[] | undefined) =>
     answers?.length ? (
@@ -2094,44 +2059,6 @@ function Finish({
             {t("Back to the path", "ارجع للمسار")}
           </button>
         )}
-        {saved === null ? (
-          <div className="pwp-save">
-            <CardPlacePicker
-              value={place}
-              onChange={(next) => setPlace(next)}
-              title={t("Keep this lesson in your flashcards", "خزّن كلمات الدرس بالفلاش كاردز")}
-              hint={t(
-                "Pick a subject and a sub-subject from your flashcards.",
-                "اختار موضوع وموضوع فرعي من الفلاش كاردز تبعتك.",
-              )}
-              chosenLabel={t("They go to", "بتنحفظ في")}
-            />
-            <button type="button" className="pqp-btn pqp-btn-line" onClick={saveCards}>
-              <FolderPlus size={17} aria-hidden="true" />
-              {t(`Save all ${faces.length} cards`, `احفظ ${faces.length} بطاقة`)}
-            </button>
-          </div>
-        ) : (
-          <p role="status" className="pwp-saved">
-            <Check size={16} aria-hidden="true" />{" "}
-            {saved.added
-              ? t(
-                  `Saved ${saved.added} cards in ${saved.subject} / ${saved.sub}.`,
-                  `انحفظت ${saved.added} بطاقة في «${saved.subject} / ${saved.sub}».`,
-                )
-              : t(
-                  `They were all already in ${saved.subject} / ${saved.sub}.`,
-                  `كلهم محفوظين من قبل في «${saved.subject} / ${saved.sub}».`,
-                )}
-            {saved.added > 0 && saved.already > 0
-              ? t(` ${saved.already} were already there.`, ` و${saved.already} كانوا موجودين.`)
-              : ""}
-            {saved.full
-              ? t(" The topic is full, so some were left out.", " الموضوع امتلأ، فما انحفظوا كلهم.")
-              : ""}{" "}
-            <Link to="/study">{t("Open flashcards", "افتح الفلاش كاردز")}</Link>
-          </p>
-        )}
         <div className="pwp-actions-row">
           <button type="button" className="pqp-btn pqp-btn-line" onClick={() => onRestart()}>
             {t("Start over", "من الأول")}
@@ -2142,12 +2069,9 @@ function Finish({
             </button>
           )}
         </div>
-        {saveError && (
-          <p role="alert" className="pqp-error">
-            {saveError}
-          </p>
-        )}
       </div>
+
+      <LessonCardSave cards={faces} title={title} />
 
       {missed > 0 && (
         <section className="pwp-list" data-tone="review">

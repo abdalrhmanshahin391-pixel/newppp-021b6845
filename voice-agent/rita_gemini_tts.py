@@ -126,7 +126,8 @@ class RitaGeminiTTSService(TTSService):
             logger.bind(category=category, status_code=status).warning(
                 "Gemini 3.8 TTS request failed"
             )
-            error_code = "gemini_auth_failed" if category == "authentication" else "gemini_tts_failed"
+            # The code reaches the browser as an RTVI error, so it names no provider.
+            error_code = "voice_auth_failed" if category == "authentication" else "voice_tts_failed"
             yield ErrorFrame(error=error_code)
 
     async def stop(self, frame: EndFrame):

@@ -1,8 +1,9 @@
 """Emith requests for the boards Uzywa writes in a free conversation (Dec 2026).
 
 A board (a grammar rule or a set of words after [[SHEET]]) is the long part of a call, so each one
-takes Emith requests (EMITH_BOARD_REQUESTS on the site: 5). The site takes them once per board name
-through the call's control endpoint (emith_board_take, 20261204100000_emith_topups_board_requests.sql):
+takes Emith requests by its length (Dec 19 2026: the site counts the board's own tokens from its
+characters, 20261219140000_emith_token_metering.sql). The site takes them once per board name
+through the call's control endpoint (emith_board_charge):
 the month's own first, then bought ones. With none left the call goes on; only new boards stop,
 and the page offers a top-up. A charge that fails keeps boards on: our own error never takes a
 board away from the learner.
@@ -89,9 +90,10 @@ class EmithBoards:
         self._charge = charge
         self._retry_after = retry_after
 
-    async def charge(self) -> dict[str, Any] | None:
-        """Charge the board just written. Returns the page's message, or None when the charge could
-        not be made (boards then stay as they were)."""
+    async def charge(self, chars: int | None = None) -> dict[str, Any] | None:
+        """Charge the board just written (`chars`: its length, which the site turns into tokens).
+        Returns the page's message, or None when the charge could not be made (boards then stay as
+        they were)."""
         self.boards += 1
         ref = board_ref(self.grant.get("sessionId"), self.boards)
         charge = self._charge
@@ -99,7 +101,8 @@ class EmithBoards:
             from free_talk_guard import control as charge
         for attempt in range(2):
             try:
-                message = board_message(await charge(self.grant, "board", ref=ref))
+                extra = {"chars": int(chars)} if isinstance(chars, int) and chars > 0 else {}
+                message = board_message(await charge(self.grant, "board", ref=ref, **extra))
             except Exception:  # noqa: BLE001 - any failure keeps boards on
                 message = None
             if message is not None:

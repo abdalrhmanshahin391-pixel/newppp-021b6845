@@ -1,6 +1,7 @@
 import { useId, useRef, useState } from "react";
 import { Check, Flag, Loader2 } from "lucide-react";
 import { ISSUE_CATEGORIES, ISSUE_NOTE_LIMIT, type IssueCategory } from "@/lib/rita-issue-report";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
 
 type State = "closed" | "open" | "sending" | "error" | "sent";
 
@@ -18,6 +19,7 @@ export function ReplyReport({
   /** Closed, it is only a small quiet flag icon (the study page's clean chat). */
   compact?: boolean;
 }) {
+  const ui = useUiLanguage();
   const [state, setState] = useState<State>("closed");
   const [category, setCategory] = useState<IssueCategory | null>(null);
   const [note, setNote] = useState("");
@@ -64,12 +66,13 @@ export function ReplyReport({
   }
 
   if (state === "closed" && compact) {
+    const flagLabel = ui === "ar" ? "إبلاغ عن مشكلة بهالرد" : "Report a problem with this reply";
     return (
       <button
         type="button"
         onClick={() => setState("open")}
-        aria-label="إبلاغ عن مشكلة بهالرد"
-        title="إبلاغ عن مشكلة بهالرد"
+        aria-label={flagLabel}
+        title={flagLabel}
         className="uz-rc-flag"
       >
         <Flag size={14} aria-hidden="true" />

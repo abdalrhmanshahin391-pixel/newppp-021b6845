@@ -6,7 +6,7 @@ import * as Dialog from "@radix-ui/react-dialog";
 import { Trash2 } from "lucide-react";
 import {
   HIGHLIGHT_COLORS,
-  HIGHLIGHT_COLOR_NAMES as COLOR_NAMES,
+  highlightColorName,
   HIGHLIGHT_LIMITS,
   type HighlightColor,
 } from "@/lib/book-highlights";
@@ -109,8 +109,8 @@ export function HighlightNote({
                     type="button"
                     role="radio"
                     aria-checked={color === c}
-                    aria-label={COLOR_NAMES[c]}
-                    title={COLOR_NAMES[c]}
+                    aria-label={highlightColorName(c, lt("ar", "en") === "en" ? "en" : "ar")}
+                    title={highlightColorName(c, lt("ar", "en") === "en" ? "en" : "ar")}
                     className="bkr-hn-dot"
                     data-color={c}
                     onClick={() => setColor(c)}

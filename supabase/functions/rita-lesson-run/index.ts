@@ -58,6 +58,42 @@ function config() {
   return { url, anonKey, serviceKey };
 }
 
+// Subscribers only (src/lib/service-access.ts, Dec 2026): an admin, a proven paid plan
+// (quota_plan_slug) or a special offer that is still running. Fails closed.
+async function hasServiceAccess(db: Db, userId: string): Promise<boolean> {
+  // deno-lint-ignore no-explicit-any
+  const sb = db as any;
+  try {
+    const { data: admin } = await sb.rpc("has_role", { _user_id: userId, _role: "admin" });
+    if (admin) return true;
+    const { data: slug } = await sb.rpc("quota_plan_slug", { p_user: userId });
+    if (typeof slug === "string" && slug) {
+      const { data: plan } = await sb
+        .from("plans")
+        .select("price_cents,yearly_cents,once_cents")
+        .eq("slug", slug)
+        .maybeSingle();
+      const paid =
+        (Number(plan?.price_cents) || 0) > 0 ||
+        (Number(plan?.yearly_cents) || 0) > 0 ||
+        (Number(plan?.once_cents) || 0) > 0;
+      if (paid) return true;
+    }
+    const { data: claim } = await sb
+      .from("toolkit_claims")
+      .select("id")
+      .eq("user_id", userId)
+      .not("offer_id", "is", null)
+      .or(`expires_at.is.null,expires_at.gt.${new Date().toISOString()}`)
+      .limit(1)
+      .maybeSingle();
+    return Boolean(claim);
+  } catch (error) {
+    console.error("rita-lesson-run: access check failed", error instanceof Error ? error.message : String(error));
+    return false;
+  }
+}
+
 async function handle(request: Request): Promise<Response> {
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS_HEADERS });
   if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
@@ -97,6 +133,12 @@ async function handle(request: Request): Promise<Response> {
       // The admin check asks "can the exercise backend read the protected content?". Booleans only.
       const probe = await db.from("rita_lesson_contents").select("lesson_id").limit(1);
       return json({ ok: !probe.error, schemaMissing: probe.error?.code === "42P01" });
+    }
+    if (!(await hasServiceAccess(db, userId))) {
+      return json(
+        { error: "subscription_required", message: "This is for subscribers." },
+        402,
+      );
     }
     if (envelope.op === "start") return json(await startRun(deps, StartInput.parse(envelope.data)));
     if (envelope.op === "event") return json(await sendEvent(deps, EventInput.parse(envelope.data)));
