@@ -34,7 +34,7 @@ jobs:
         run: |
           node --test src/lib/french-course.test.ts src/lib/path-words.test.ts src/lib/rita-lesson-learner.test.ts src/lib/rita-lesson-edge-sync.test.ts src/lib/rita-phrase.test.ts
           bunx tsc --noEmit
-          bunx eslint src/lib/french-course.test.ts src/lib/path-titles-en.ts src/lib/path-words.ts src/lib/phrase-cache.ts src/components/rita/PhraseDialog.tsx src/components/rita-lessons/quiz-page/PathQuizPage.tsx scripts/build-french-course-sql.mjs scripts/check-french-lessons.mjs
+          bunx eslint src/lib/french-course.test.ts src/lib/path-titles-en.ts src/lib/path-words.ts src/lib/phrase-cache.ts src/components/rita/PhraseDialog.tsx src/components/rita-lessons/quiz-page/PathQuizPage.tsx scripts/build-french-course-sql.mjs scripts/check-french-lessons.mjs || { bunx eslint --fix src/lib/french-course.test.ts src/lib/path-titles-en.ts src/lib/path-words.ts src/lib/phrase-cache.ts src/components/rita/PhraseDialog.tsx src/components/rita-lessons/quiz-page/PathQuizPage.tsx scripts/build-french-course-sql.mjs scripts/check-french-lessons.mjs; echo FORMAT-START; git diff; echo FORMAT-END; exit 1; }
   pages:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
