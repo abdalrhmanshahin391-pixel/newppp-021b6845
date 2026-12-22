@@ -7,14 +7,22 @@ export const MAX_STOP_WORDS = 20;
 export const MIN_STOP_WORDS = 3;
 export const MAX_STOP_SENTENCES = 10;
 
-export type Article = "der" | "die" | "das";
-export const ARTICLES: Article[] = ["der", "die", "das"];
+export type GermanArticle = "der" | "die" | "das";
+export type FrenchArticle = "le" | "la" | "l'" | "les" | "un" | "une" | "des";
+export type Article = GermanArticle | FrenchArticle;
+export const ARTICLES: GermanArticle[] = ["der", "die", "das"];
+export const FRENCH_ARTICLES: FrenchArticle[] = ["le", "la", "l'", "les", "un", "une", "des"];
+
+/** The articles a language's nouns are shown with; none for a language that is not taught that way. */
+export function articlesOf(language: string): Article[] {
+  return language === "de" ? ARTICLES : language === "fr" ? FRENCH_ARTICLES : [];
+}
 
 export type StopWord = {
   id: string;
   /** The word without its article ("Hund", "apple", "to run"). */
   word: string;
-  /** A German noun's article; null for anything else. */
+  /** A German or French noun's article; null for anything else. */
   article: Article | null;
   /** A German noun's plural ("Hunde"), or "". */
   plural: string;
@@ -116,8 +124,20 @@ const AUDIO_PATH = /^words\/[0-9a-f-]{36}\/[a-z0-9-]{1,60}\.mp3$/;
 const WORD_ID = /^[a-z0-9-]{4,40}$/;
 const PICTURE = /\p{Extended_Pictographic}/u;
 
+/**
+ * One space between words. French writes a space before ? ! : ; » and after «; written as a
+ * no-break space it stays one, so the sign never starts a line on its own.
+ */
 function text(value: unknown, max: number): string {
-  return typeof value === "string" ? value.replace(/\s+/g, " ").trim().slice(0, max) : "";
+  if (typeof value !== "string") return "";
+  return value
+    .replace(/\s+/g, (space, at: number) =>
+      space === "\u00a0" && (/[?!:;»]/.test(value[at + 1] ?? "") || value[at - 1] === "«")
+        ? space
+        : " ",
+    )
+    .trim()
+    .slice(0, max);
 }
 
 function newId(): string {
@@ -141,6 +161,9 @@ export function cleanStopWord(raw: unknown, language: string): StopWord | null {
       article ??= typed[1].toLowerCase() as Article;
       word = typed[2];
     }
+  } else if (language === "fr") {
+    const given = text(row.article, 3).toLowerCase().replace("’", "'");
+    if (FRENCH_ARTICLES.includes(given as FrenchArticle)) article = given as FrenchArticle;
   }
   const meaning = text(row.meaning, 80);
   if (!word || !meaning) return null;
@@ -243,9 +266,12 @@ export function cleanStopWords(list: unknown, language: string): StopWord[] {
   return words;
 }
 
-/** What the voice says for a word: a German noun with its article ("der Hund"). */
+/** What the voice says for a word: a noun with its article ("der Hund", "le chien", "l'école"). */
 export function spokenWord(word: Pick<StopWord, "word" | "article">): string {
-  return word.article ? `${word.article} ${word.word}` : word.word;
+  if (!word.article) return word.word;
+  return word.article.endsWith("'")
+    ? `${word.article}${word.word}`
+    : `${word.article} ${word.word}`;
 }
 
 /** The text an audio field holds. */
@@ -551,12 +577,23 @@ export function sentenceOptions(
   return shuffle([right, ...others], random);
 }
 
+/** A sentence's words; a sign that stands apart in French ("Ça va ?") stays with its word. */
+export function sentenceWords(sentence: string): string[] {
+  return sentence
+    .trim()
+    .replace(/\s+/g, " ")
+    .replace(/ (?=[?!:;»]+(?: |$))/g, "\u00a0")
+    .replace(/« /g, "«\u00a0")
+    .split(" ")
+    .filter(Boolean);
+}
+
 /** The words of a sentence in a mixed order that is never the sentence itself. Null: not a fit. */
 export function sentenceTiles(
   sentence: string,
   random: () => number = Math.random,
 ): string[] | null {
-  const words = sentence.trim().split(/\s+/).filter(Boolean);
+  const words = sentenceWords(sentence);
   if (words.length < 3 || words.length > 10) return null;
   if (new Set(words).size < 2) return null;
   for (let attempt = 0; attempt < 12; attempt++) {
@@ -568,7 +605,7 @@ export function sentenceTiles(
 
 /** A built sentence against the sentence (spacing aside; order, case and punctuation count). */
 export function sameSentence(built: string[], sentence: string): boolean {
-  return built.join(" ") === sentence.trim().split(/\s+/).filter(Boolean).join(" ");
+  return built.join(" ") === sentenceWords(sentence).join(" ");
 }
 
 /** The words offered for a sentence's gap: its focus word and others of the stop. */

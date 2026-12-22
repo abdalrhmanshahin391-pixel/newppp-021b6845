@@ -3,7 +3,7 @@
 // style is spoken, and a small per-user request limiter. Used by both the
 // server and the browser, and tested on their own.
 
-export type PhraseLang = "de" | "en" | "other";
+export type PhraseLang = "de" | "en" | "fr" | "other";
 export type PronounceStyle = "fast" | "slow" | "precise";
 
 export const MAX_PHRASE_CHARS = 120;
@@ -59,7 +59,8 @@ export function parseExplanation(raw: unknown): PhraseExplanation | null {
   const record = value as Record<string, unknown>;
   const translation = text(record.translation_ar, 200);
   if (!translation) return null;
-  const lang: PhraseLang = record.lang === "de" || record.lang === "en" ? record.lang : "other";
+  const lang: PhraseLang =
+    record.lang === "de" || record.lang === "en" || record.lang === "fr" ? record.lang : "other";
   return {
     lang,
     translation_ar: translation,

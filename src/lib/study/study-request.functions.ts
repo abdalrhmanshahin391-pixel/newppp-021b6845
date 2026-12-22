@@ -121,6 +121,10 @@ async function takeQuota(
   return null;
 }
 
+/** The helpers' instructions take their examples from German; a French lesson says so up front. */
+const FRENCH_LESSON_NOTE =
+  "The language being learned in this lesson is French: where the instructions say German, read French.";
+
 /** What to select instead, for an action that suits only some selections. */
 const WRONG_KIND: Partial<Record<StudyAction, string>> = {
   word_by_word: "حدّد جملة أو عبارة من الدرس عشان نفكّك تركيبها.",
@@ -174,9 +178,15 @@ export async function resolveRequest(
       } as const,
     };
 
+  if (lesson.language === "fr") resolved.context = `${FRENCH_LESSON_NOTE}\n${resolved.context}`;
+
   const wrongKind = WRONG_KIND[data.action];
   if (wrongKind && !availableActions(resolved.kind).includes(data.action)) {
-    const message = say(ui, WRONG_KIND_EN[data.action] ?? wrongKind, wrongKind);
+    const written = say(ui, WRONG_KIND_EN[data.action] ?? wrongKind, wrongKind);
+    const message =
+      lesson.language === "fr"
+        ? written.replace("بالألماني", "بالفرنسي").replace("German", "French")
+        : written;
     return { result: { ok: false, code: "selection", message } as const };
   }
 

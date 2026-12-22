@@ -19,6 +19,7 @@ import { ArrowLeft, ArrowRight, Check, RotateCcw, Turtle, Volume2, VolumeX, X } 
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { currentLearnerLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { pathTitleFor } from "@/lib/path-titles-en";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import {
   cardSound,
@@ -38,6 +39,7 @@ import {
   buildWordSteps,
   cleanStopSentences,
   cleanStopWords,
+  FRENCH_ARTICLES,
   gapIn,
   sameSentence,
   sentencePool,
@@ -133,7 +135,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
   }, []);
 
   const stop = useQuery({
-    queryKey: ["path-words-stop", itemId],
+    queryKey: ["path-words-stop", itemId, currentLearnerLanguage()],
     queryFn: async (): Promise<Stop> => {
       const r = await supabase
         .from("rita_path_items")
@@ -142,7 +144,10 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
         .maybeSingle();
       if (r.error) throw r.error;
       const row = r.data as { title: string; language: string | null } | null;
-      return { title: row?.title ?? "", language: row?.language ?? "en" };
+      return {
+        title: pathTitleFor(row?.title ?? "", currentLearnerLanguage(), row?.language),
+        language: row?.language ?? "en",
+      };
     },
     refetchOnWindowFocus: false,
   });
@@ -741,10 +746,16 @@ function Marked({ text, focus }: { text: string; focus: string }) {
   );
 }
 
+const FRENCH = new Set<string>(FRENCH_ARTICLES);
+
 function ArticleChip({ word }: { word: StopWord }) {
   if (!word.article) return null;
   return (
-    <span className="pwp-article" data-article={word.article} lang="de">
+    <span
+      className="pwp-article"
+      data-article={word.article}
+      lang={FRENCH.has(word.article) ? "fr" : "de"}
+    >
       {word.article}
     </span>
   );

@@ -7,6 +7,7 @@ import {
   getPhraseAudio,
   cachedExplanation,
   playPhraseUrl,
+  speakPhrase,
   rememberExplanation,
   stopPhraseAudio,
 } from "@/lib/phrase-cache";
@@ -50,6 +51,7 @@ export function PhraseDialog({
   phrase,
   context = "",
   compact = false,
+  learning,
   onClose,
   onPlayingChange,
   onWord,
@@ -59,6 +61,8 @@ export function PhraseDialog({
   context?: string;
   /** A non-modal study card with one pronunciation action. */
   compact?: boolean;
+  /** Set in a French lesson: the meaning is asked for in French and the browser's voice says it. */
+  learning?: "fr";
   onClose: () => void;
   onPlayingChange?: (playing: boolean) => void;
   /** Called once per phrase with the word and its meaning, so it lands in the learner's Words list. */
@@ -72,7 +76,8 @@ export function PhraseDialog({
   const text = cleanPhrase(phrase);
   // An English learner's meanings are in English, so they are kept apart from the Arabic ones.
   const english = currentLearnerLanguage() === "en";
-  const cacheContext = english ? `en|${context ?? ""}` : context;
+  const scope = `${english ? "en|" : ""}${learning ? `${learning}|` : ""}`;
+  const cacheContext = scope ? `${scope}${context ?? ""}` : context;
   const [explanation, setExplanation] = useState<PhraseExplanation | null>(() =>
     cachedExplanation(text, cacheContext),
   );
@@ -121,7 +126,12 @@ export function PhraseDialog({
     let cancelled = false;
     setLoading(true);
     explainFn({
-      data: { text, context: context || undefined, learner: english ? "en" : undefined },
+      data: {
+        text,
+        context: context || undefined,
+        learner: english ? "en" : undefined,
+        learning,
+      },
     })
       .then((result) => {
         if (cancelled) return;
@@ -139,10 +149,12 @@ export function PhraseDialog({
     return () => {
       cancelled = true;
     };
-  }, [explainFn, text, context, cacheContext, english, attempt]);
+  }, [explainFn, text, context, cacheContext, english, learning, attempt]);
 
+  // In a French lesson the browser's French voice can say a phrase before (or without) its meaning.
+  const french = learning === "fr" && explanation?.lang !== "en";
   const lang =
-    explanation?.lang === "en"
+    french || explanation?.lang === "en"
       ? "en"
       : explanation?.lang === "de"
         ? "de"
@@ -158,13 +170,13 @@ export function PhraseDialog({
     onWord({
       term: text,
       meaning: explanation.translation_ar,
-      language: lang,
+      language: french ? "fr" : lang,
       kind: text.split(/\s+/).length > 2 ? "sentence" : "word",
       article: null,
       plural: null,
     });
     setSaved(true);
-  }, [explanation, lang, onWord, text]);
+  }, [explanation, french, lang, onWord, text]);
 
   const play = useCallback(
     async (style: PronounceStyle) => {
@@ -174,6 +186,17 @@ export function PhraseDialog({
       setBusy(style);
       setPlaying(null);
       stopPhraseAudio();
+      if (french) {
+        setBusy(null);
+        setPlaying(style);
+        onPlayingChange?.(true);
+        const spoken = await speakPhrase(text, "fr-FR", style === "fast" ? 0.95 : 0.7);
+        if (mine !== token.current) return;
+        setPlaying(null);
+        if (!spoken) setAudioError(true);
+        onPlayingChange?.(false);
+        return;
+      }
       const url = await getPhraseAudio(text, lang, style, async () => {
         const headers = await ttsHeaders();
         if (!headers) return null;
@@ -199,7 +222,7 @@ export function PhraseDialog({
       if (!played) setAudioError(true);
       onPlayingChange?.(false);
     },
-    [lang, onPlayingChange, text],
+    [french, lang, onPlayingChange, text],
   );
 
   if (compact)
@@ -306,7 +329,7 @@ export function PhraseDialog({
           <div className="min-w-0">
             {lang && (
               <p className="text-sm font-bold text-[var(--pp-accent-text)]">
-                {lang === "de" ? "Deutsch" : "English"}
+                {french ? "Français" : lang === "de" ? "Deutsch" : "English"}
               </p>
             )}
             <h2 dir="ltr" className="break-words text-[30px] font-bold leading-9">

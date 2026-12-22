@@ -20,6 +20,15 @@
   --tone: var(--pwp-der);
   --tone-soft: var(--pwp-der-soft);
 }
+/* French: le and un share the masculine blue, la and une the feminine red; the rest stay neutral. */
+.pwp :is([data-article="le"], [data-article="un"]) {
+  --tone: var(--pwp-der);
+  --tone-soft: var(--pwp-der-soft);
+}
+.pwp :is([data-article="la"], [data-article="une"]) {
+  --tone: var(--pwp-die);
+  --tone-soft: var(--pwp-die-soft);
+}
 .pwp [data-article="die"] {
   --tone: var(--pwp-die);
   --tone-soft: var(--pwp-die-soft);
@@ -58,6 +67,10 @@
   box-shadow: 0 22px 44px -30px rgb(18 17 23 / 0.45);
   animation: pwp-in 0.42s var(--pp-ease) both;
 }
+.pwp-card[data-article="le"],
+.pwp-card[data-article="un"],
+.pwp-card[data-article="la"],
+.pwp-card[data-article="une"],
 .pwp-card[data-article="der"],
 .pwp-card[data-article="die"],
 .pwp-card[data-article="das"] {
