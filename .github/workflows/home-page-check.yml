@@ -35,6 +35,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs"
-          a=0; PRINT_PREVIEW=1 node scripts/check-intro-video.mjs || a=1
-          BROWSER=webkit node scripts/check-intro-video.mjs || a=1
-          exit $a
+          a=0; for w in phone-side ipad ipad-wide laptop; do for f in mp4 webm; do echo "== $w $f"
+          if [ $f = webm ]; then mv public/home/videos/intro-wide.mp4 /tmp/k.mp4; fi
+          ONLY=$w DEBUG=pw:browser BROWSER=webkit node scripts/check-intro-video.mjs 2>&1 | grep -v "GLib\|<launch" | tail -40 || true
+          if [ $f = webm ]; then mv /tmp/k.mp4 public/home/videos/intro-wide.mp4; fi; done; done

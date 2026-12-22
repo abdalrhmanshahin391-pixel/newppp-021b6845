@@ -225,7 +225,7 @@ const SIZES = [
 ];
 
 try {
-  for (const size of SIZES) {
+  for (const size of SIZES.filter((s) => !process.env.ONLY || s.name === process.env.ONLY)) {
     const { width, height, touch, tall } = size;
     for (const lang of size.name === "phone" || size.name === "laptop" ? ["en", "ar"] : ["en"]) {
       const tag = `${size.name}-${lang}`;
