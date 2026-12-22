@@ -90,7 +90,7 @@ rule | il est probable que + indicatif، لأن الاحتمال كبير. | il 
 ? Je crois qu'il ___ raison. | a / ait / avoir | croire que + indicatif. | croire que + indicative.
 ? Je suis sûre que tu ___ réussir. | vas / ailles / aller | être sûr que + indicatif. | être sûr que + indicative.
 ? Il est vrai que les prix ___ élevés. | sont / soient / être | il est vrai que + indicatif. | il est vrai que + indicative.
-? Il est probable qu'elle ___ demain. | viendra / vienne / venir | il est probable que + indicatif. | il est probable que + indicative.
+? Il est probable qu'elle ___ demain. | viendra / viennes / venir | il est probable que + indicatif. | il est probable que + indicative.
 ? Je pense que nous ___ perdus. | sommes / soyons / être | penser que + indicatif. | penser que + indicative.
 ? On dit qu'il ___ très riche. | est / soit / être | dire que + indicatif. | dire que + indicative.
 # Doute : subjonctif | الشك: subjonctif | Doubt: the subjunctive

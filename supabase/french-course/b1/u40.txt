@@ -107,7 +107,7 @@ rule | مع de وحده نستعمل dont: le film dont je parle. | With de alon
 ? La réunion ___ j'ai assisté a duré trois heures. | à laquelle / auquel / laquelle | réunion مؤنث: à laquelle. | réunion is feminine: à laquelle.
 ? Le parc près ___ j'habite est immense. | duquel / dont / auquel | بعد près de: duquel. | After près de: duquel.
 ? Les problèmes ___ nous pensons sont graves. | auxquels / auxquelles / lesquels | problèmes مذكر جمع. | problèmes is masculine plural.
-? L'appareil ___ je me sers est vieux. | dont / duquel / auquel | se servir de: dont. | se servir de: dont.
+? L'appareil ___ je me sers est vieux. | dont / que / auquel | se servir de: dont. | se servir de: dont.
 ? C'est une question à ___ je ne peux pas répondre. | laquelle / lequel / quoi | question مؤنث. | question is feminine.
 
 @lesson G2 | Les articles : cas difficiles | أداة التعريف: الحالات الصعبة | Articles: the tricky cases
@@ -124,7 +124,7 @@ rule | قبل صفة جمع نقول de: de belles photos. | Before a plural adj
 > Les enfants ont besoin de sommeil. | الأطفال يحتاجون إلى النوم. | Children need sleep.
 > Il y a de vieilles maisons dans cette rue. | يوجد بيوت قديمة في هذا الشارع. | There are old houses in this street.
 ? J'adore ___ fromage français. | le / du / de | عمومًا: le. | In general: le.
-? Tu veux ___ fromage avec ton pain ? | du / le / de | جزء منه: du. | Some of it: du.
+? Tu veux ___ fromage avec ton pain ? | du / des / de | جزء منه: du. | Some of it: du.
 ? Elle a ___ beaux yeux. | de / du / d' | صفة جمع قبل الاسم: de. | Plural adjective before the noun: de.
 ? Je ne mange jamais ___ viande. | de / de la / la | بعد النفي: de. | After a negative: de.
 ? ___ patience est une qualité. | La / De la / De | عمومًا: la. | In general: la.

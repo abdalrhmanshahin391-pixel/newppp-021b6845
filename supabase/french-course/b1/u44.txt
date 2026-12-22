@@ -123,7 +123,7 @@ rule | assez / trop … pour + مصدر: Il est trop jeune pour conduire. | asse
 > Elle était si émue qu'elle ne pouvait plus parler. | كانت متأثرة إلى درجة أنها لم تعد تستطيع الكلام. | She was so moved she couldn't speak any more.
 ? Il est ___ grand qu'il touche le plafond. | si / tant / très | si + صفة + que. | si + adjective + que.
 ? Elle parle tellement vite ___ personne ne la comprend. | que / de / pour | tellement … que. | tellement … que.
-? Cette valise est trop lourde ___ la porter seul. | pour / que / de | trop … pour + مصدر. | trop … pour + infinitive.
+? Je suis trop fatigué ___ sortir ce soir. | pour / que / de | trop … pour + مصدر. | trop … pour + infinitive.
 ? Le film était ___ long que je me suis endormi. | tellement / tant / beaucoup | tellement + صفة. | tellement + adjective.
 ? Il a couru si vite ___ gagné. | qu'il a / que il a / qui a | si … que، وque ← qu'. | si … que, and que → qu'.
 ? Il neigeait, si ___ que la route était fermée. | bien / bon / tant | بحيث أن: si bien que. | With the result that: si bien que.

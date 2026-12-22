@@ -164,7 +164,7 @@ rule | اقرأ وابحث عن الأزمنة الثلاثة: الصورة، ا
 ? Yasmine est venue pour ___. | écrire un article / acheter le phare / retrouver son père | Son journal lui avait demandé un article. | Son journal lui avait demandé un article.
 ? Le phare s'est éteint pendant ___ minutes. | onze / sept / vingt | pendant onze minutes. | pendant onze minutes.
 ? Le patron du café ___. | ne veut pas en parler / raconte tout / était gardien | On n'en parle pas. | On n'en parle pas.
-? Le gardien a quitté l'île ___. | en 1987 / la veille / le lendemain | Le gardien est parti cette année-là. | Le gardien est parti cette année-là.
+? Le gardien a quitté l'île ___. | en 1987 / en 1950 / en 2007 | Le gardien est parti cette année-là. | Le gardien est parti cette année-là.
 # Les mots du récit | كلمات القصة | Story words
 rule | cette année-là، ce soir-là: نضيف -là عندما نحكي عن زمن بعيد. | cette année-là, ce soir-là: add -là when the story is set in a time gone by.
 rule | في القصص نقلب الفعل والفاعل بعد الكلام: dit-elle، a-t-il répondu. | In stories, verb and subject swap after speech: dit-elle, a-t-il répondu.

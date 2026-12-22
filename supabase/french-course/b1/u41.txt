@@ -173,10 +173,10 @@ rule | finir par + مصدر = يفعل في النهاية: Il a fini par parler
 - de l'époque | آنذاك | of the time
 > Elle a fini par comprendre qu'il mentait. | فهمت في النهاية أنه يكذب. | She finally realised he was lying.
 > Vous voulez dire que tout le monde savait ? | هل تقصد أن الجميع كان يعرف؟ | Do you mean everybody knew?
-? Il a fini ___ dire la vérité. | par / de / à | في النهاية: finir par. | In the end: finir par.
+? Il a fini ___ dire la vérité. | par / pour / à | في النهاية: finir par. | In the end: finir par.
 ? Prenez votre ___, je vous écoute. | temps / heure / moment | العبارة: prendre son temps. | The phrase: prendre son temps.
 ? Il m'a demandé de me ___. | taire / tais / tait | se taire: مصدر. | se taire: infinitive.
-? Il a juré qu'il ne ___ plus. | mentirait / mentira / mente | futur ← conditionnel. | futur → conditional.
+? Il a juré qu'il ne ___ plus. | mentirait / mentirais / mente | futur ← conditionnel. | futur → conditional.
 ? Les trains ___ l'époque étaient lents. | de / à / en | العبارة: de l'époque. | The phrase: de l'époque.
 
 @lesson Q1 | Révision : unité 41 | مراجعة الوحدة 41 | Review: unit 41

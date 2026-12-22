@@ -139,7 +139,7 @@ rule | انتبه: il ne faut pas = ممنوع أو يجب ألا، وليس «�
 > Ce n'est pas la peine de réserver, il y a toujours de la place. | لا داعي للحجز، يوجد مكان دائمًا. | There's no need to book, there's always room.
 > Il ne faut pas toucher aux tableaux. | يجب ألا نلمس اللوحات. | You mustn't touch the paintings.
 ? C'est gratuit : ce n'est pas la ___ de payer. | peine / place / loi | لا داعي: pas la peine de. | No need: pas la peine de.
-? Danger ! Il ne ___ pas entrer ! | faut / faux / doit | ممنوع: il ne faut pas. | Not allowed: il ne faut pas.
+? Danger ! Il ne ___ pas entrer ! | faut / faux / font | ممنوع: il ne faut pas. | Not allowed: il ne faut pas.
 ? Tu n'es pas ___ de venir, c'est comme tu veux. | obligé / interdit / permis | لست مجبرًا: pas obligé de. | You don't have to: pas obligé de.
 ? « Il ne faut pas parler » veut dire : parler est ___. | interdit / inutile / facultatif | il ne faut pas = ممنوع. | il ne faut pas = forbidden.
 ? ___ de crier, je t'entends très bien. | Inutile / Obligé / Défendre | لا فائدة: Inutile de. | No use: Inutile de.

@@ -173,7 +173,7 @@ rule | راجع بسرعة: subjonctif، conditionnel، plus-que-parfait، dont 
 - la raison pour laquelle | السبب الذي من أجله | the reason why
 - après avoir lu | بعد أن قرأ | after reading
 > C'est un souvenir dont je ne parle jamais, bien qu'il soit beau. | هذه ذكرى لا أتكلم عنها أبدًا مع أنها جميلة. | It's a memory I never talk about, although it's a lovely one.
-? Quand je suis arrivé, le film ___ déjà commencé. | avait / était / aura | commencer: كان قد بدأ. | It had started before: pluperfect.
+? Quand je suis arrivé, le film ___ déjà commencé. | avait / a / aura | commencer: كان قد بدأ. | It had started before: pluperfect.
 ? C'est l'outil ___ j'ai besoin. | dont / que / auquel | avoir besoin de: dont. | avoir besoin de: dont.
 ? Paul veut mon livre ? Je ___ déjà prêté. | le lui ai / lui l'ai / l'ai lui | le قبل lui، ثم avoir. | le before lui, then avoir.
 ? Après ___ rentrés, ils ont dîné. | être / avoir / étant | rentrer مع être. | rentrer takes être.

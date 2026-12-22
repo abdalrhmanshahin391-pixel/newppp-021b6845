@@ -37,7 +37,7 @@ rule | نجيب بـ conditionnel: Je voyagerais. J'aiderais ma famille. | We an
 ? Tu ___ quoi, toi, avec tout cet argent ? | ferais / ferait / faire | tu: -ais. | tu: -ais.
 ? Nous n'avons pas les ___ de partir cet été. | moyens / budgets / prêts | القدرة المالية: les moyens. | Being able to afford: les moyens.
 ? Avec un million, il ___ de travailler et il dormirait. | arrêterait / arrête / arrêtera | مثل dormirait: conditionnel. | Like dormirait: conditional.
-? Elle rêve de gagner ___ loto. | au / le / en | gagner au loto. | gagner au loto.
+? Elle rêve de gagner ___ loto. | au / à / en | gagner au loto. | gagner au loto.
 ? Vous ___ où, si vous pouviez choisir ? | habiteriez / habiterez / habitiez | vous: -riez. | vous: -riez.
 # Ça vaut le coup ? | هل يستحق؟ | Is it worth it?
 rule | الثمن والقيمة: Ça vaut le coup = يستحق. C'est donné ! = رخيص جدًا. | Price and value: Ça vaut le coup = it's worth it. C'est donné ! = it's a bargain.
@@ -139,11 +139,11 @@ rule | Vivement + اسم ! = متى يأتي...! Pourvu que + subjonctif = عس�
 > Si seulement je parlais cinq langues ! | يا ليتني أتكلم خمس لغات! | If only I spoke five languages!
 > Pourvu qu'il ne pleuve pas samedi ! | عسى ألا تمطر يوم السبت! | Let's hope it doesn't rain on Saturday!
 ? Si seulement j'___ plus de temps ! | avais / aurais / aurai | Si seulement + imparfait. | Si seulement + imparfait.
-? ___ les vacances ! Je suis épuisé. | Vivement / Vite / Rapidement | العبارة: Vivement… ! | The phrase: Vivement… !
+? ___ les vacances ! Je suis épuisé. | Vivement / Bientôt / Rapidement | العبارة: Vivement… ! | The phrase: Vivement… !
 ? Pourvu que le train ___ à l'heure ! | soit / est / serait | pourvu que + subjonctif. | pourvu que + subjonctif.
 ? Si seulement il ___ moins froid ! | faisait / ferait / fera | Si seulement + imparfait. | Si seulement + imparfait.
 ? Dommage que tu ne ___ pas venir. | puisses / peux / pourras | dommage que + subjonctif. | dommage que + subjonctif.
-? ___ que tout se passe bien ! | Pourvu / Vivement / Seulement | عسى أن: pourvu que. | Let's hope: pourvu que.
+? ___ que tout se passe bien ! | Pourvu / Parce / Alors | عسى أن: pourvu que. | Let's hope: pourvu que.
 
 @lesson R1 | Le phare de Kerlann (3) : Le carnet | منارة كيرلان (3): الدفتر | The Kerlann lighthouse (3)
 intro | نادل المقهى الشاب يعطي ياسمين فكرة. | The young waiter at the café gives Yasmine an idea.
