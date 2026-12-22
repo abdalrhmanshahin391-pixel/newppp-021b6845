@@ -7,6 +7,8 @@ export type StudyLessonData = {
     title: string;
     title_ar: string;
     topic: string;
+    /** Set on a French lesson, so Uzywa's written help knows which language it is about. */
+    language?: "fr";
     objectives: { id: string; text: string; text_ar: string }[];
   };
   guide: {
@@ -14,6 +16,8 @@ export type StudyLessonData = {
     version: number;
     title: string;
     content: GuideContent;
+    /** The same page in English, for learners who learn through English; null when it has none. */
+    content_en?: GuideContent | null;
     learner_path: string;
     allow_download: boolean;
   };

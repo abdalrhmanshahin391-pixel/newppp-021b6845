@@ -1,0 +1,65 @@
+name: French lessons
+on:
+  pull_request:
+    paths:
+      - "supabase/french-course/**"
+      - "supabase/migrations/*_french_*.sql"
+      - "drizzle/migrations/*_french_*.sql"
+      - "scripts/build-french-course-sql.*"
+      - "scripts/check-french-lessons.mjs"
+      - "src/lib/french-course.test.ts"
+      - "src/lib/path-titles-*"
+      - "src/lib/path-words*"
+      - "src/lib/rita-lesson-*"
+      - "src/components/rita-lessons/words-page/**"
+      - "src/components/rita-lessons/quiz-page/**"
+      - "src/components/rita-study/StudyPage.tsx"
+      - "src/components/rita/PhraseDialog.tsx"
+      - ".github/workflows/french-lessons-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  course:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Lessons, words, questions and migrations
+        run: |
+          node --test src/lib/french-course.test.ts src/lib/path-words.test.ts src/lib/rita-lesson-learner.test.ts src/lib/rita-lesson-edge-sync.test.ts src/lib/rita-phrase.test.ts
+          bunx tsc --noEmit
+          bunx eslint src/lib/french-course.test.ts src/lib/path-titles-en.ts src/lib/path-words.ts src/lib/phrase-cache.ts src/components/rita/PhraseDialog.tsx src/components/rita-lessons/quiz-page/PathQuizPage.tsx scripts/build-french-course-sql.mjs scripts/check-french-lessons.mjs || { bunx eslint --fix src/lib/french-course.test.ts src/lib/path-titles-en.ts src/lib/path-words.ts src/lib/phrase-cache.ts src/components/rita/PhraseDialog.tsx src/components/rita-lessons/quiz-page/PathQuizPage.tsx scripts/build-french-course-sql.mjs scripts/check-french-lessons.mjs; echo FORMAT-START; git diff; echo FORMAT-END; exit 1; }
+  pages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Browsers
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+      - name: The French pages, phone, iPad and laptop, Arabic and English
+        run: |
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs"
+          for dir in supabase/french-course/*/; do
+            level="$(basename "$dir")"
+            PRINT_PREVIEW=1 node scripts/check-french-lessons.mjs "$level"
+            BROWSER=webkit node scripts/check-french-lessons.mjs "$level"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: french-lessons-preview
+          path: output/french-lessons/*.png
+          if-no-files-found: ignore

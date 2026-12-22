@@ -1,0 +1,210 @@
+@unit 13 | الطقس والملابس | Weather and clothes
+
+@words W1 | الطقس والفصول | Weather and seasons
+le soleil | الشمس | sun | Le soleil brille. | الشمس ساطعة. | The sun is shining. | ☀️
+la pluie | المطر | rain | J'aime la pluie. | أحب المطر. | I like the rain. | 🌧️
+la neige | الثلج | snow | La neige est blanche. | الثلج أبيض. | Snow is white. | ❄️
+le vent | الريح | wind | Le vent est froid. | الريح باردة. | The wind is cold. | 💨
+un nuage | غيمة | cloud | Il y a un nuage gris. | توجد غيمة رمادية. | There is a grey cloud. | ☁️
+un orage | عاصفة رعدية | thunderstorm | Il y a un orage ce soir. | توجد عاصفة رعدية الليلة. | There is a thunderstorm tonight. | ⛈️
+le printemps | الربيع | spring | Le printemps est doux. | الربيع معتدل. | Spring is mild. | 🌸
+l'été | الصيف | summer | L'été est très chaud ici. | الصيف حار جدًا هنا. | Summer is very hot here. | 🏖️
+l'automne | الخريف | autumn | L'automne commence en septembre. | يبدأ الخريف في أيلول. | Autumn starts in September. | 🍂
+l'hiver | الشتاء | winter | L'hiver est long à Québec. | الشتاء طويل في كيبك. | Winter is long in Quebec. | ⛄
+la météo | نشرة الطقس | weather forecast | Tu regardes la météo ? | هل تشاهد نشرة الطقس؟ | Are you watching the weather forecast? | 📡
+un degré | درجة | degree | Il fait un degré ce matin. | الحرارة درجة واحدة هذا الصباح. | It's one degree this morning. | 🌡️
+* Il fait {chaud} aujourd'hui. | الجو حار اليوم. | It's hot today.
+* Il {pleut}, prends un parapluie ! | إنها تمطر، خذ مظلة! | It's raining, take an umbrella!
+* En {hiver}, il neige à Montréal. | في الشتاء تثلج في مونتريال. | In winter it snows in Montreal.
+* Il y a du {vent} près de la mer. | توجد ريح قرب البحر. | It's windy near the sea.
+* Il fait trente {degrés} à Aqaba. | الحرارة ثلاثون درجة في العقبة. | It's thirty degrees in Aqaba.
+* Au {printemps}, il y a des fleurs partout. | في الربيع توجد زهور في كل مكان. | In spring there are flowers everywhere.
+
+@lesson S1 | Quel temps fait-il ? | كيف الطقس؟ | What's the weather like?
+intro | نسأل عن الطقس، ونصفه، ونقول ماذا نلبس. | We ask about the weather, describe it and say what we wear.
+sum | Il fait beau. Il pleut. Il y a du vent. Je mets un manteau. | Il fait beau. Il pleut. Il y a du vent. Je mets un manteau.
+# Il fait beau, il pleut | الجو جميل، إنها تمطر | It's nice, it's raining
+rule | مع الطقس الفاعل دائمًا il: Il fait chaud، Il fait froid، Il pleut، Il neige. | Weather always uses il: Il fait chaud, Il fait froid, Il pleut, Il neige.
+rule | Il y a + اسم: Il y a du soleil، du vent، des nuages. | Il y a + noun: Il y a du soleil, du vent, des nuages.
+- Il fait beau. | الجو جميل. | The weather is nice.
+- Il fait mauvais. | الجو سيئ. | The weather is bad.
+- Il pleut. | إنها تمطر. | It's raining.
+- Il neige. | إنها تثلج. | It's snowing.
+- Il y a des nuages. | الجو غائم. | It's cloudy.
+> Quel temps fait-il à Paris ? – Il pleut un peu. | كيف الطقس في باريس؟ – تمطر قليلًا. | What's the weather like in Paris? – It's raining a little.
+> À Irbid, il fait froid en janvier. | في إربد الجو بارد في كانون الثاني. | In Irbid it's cold in January.
+? Quel ___ fait-il ? | temps / météo / soleil | السؤال: Quel temps fait-il ? | The question: Quel temps fait-il ?
+? Il ___ froid ce matin. | fait / est / a | il fait froid. | il fait froid.
+? Il ___, prends ton parapluie. | pleut / fait beau / brille | المظلة للمطر. | An umbrella is for rain.
+? Il y a ___ soleil. | du / le / de | il y a du soleil. | il y a du soleil.
+? En été, il fait ___. | chaud / froid / neige | الصيف حار. | Summer is hot.
+? Regarde, tout est blanc : il ___ ! | neige / pleut / fait beau | كل شيء أبيض: ثلج. | Everything is white: snow.
+# Qu'est-ce que tu mets ? | ماذا تلبس؟ | What are you wearing?
+rule | mettre (يلبس، يضع): je mets، tu mets، il met، nous mettons، vous mettez، ils mettent. | mettre (put on): je mets, tu mets, il met, nous mettons, vous mettez, ils mettent.
+rule | الفصول: en été، en automne، en hiver، لكن au printemps. | Seasons: en été, en automne, en hiver, but au printemps.
+rule | نقول عن أنفسنا avoir: J'ai froid. J'ai chaud. | For how we feel we use avoir: J'ai froid. J'ai chaud.
+- je mets | ألبس | I put on
+- il met | هو يلبس | he puts on
+- J'ai froid. | أشعر بالبرد. | I'm cold.
+- en hiver | في الشتاء | in winter
+- au printemps | في الربيع | in spring
+> Il fait froid, je mets mon manteau. | الجو بارد، ألبس معطفي. | It's cold, I'm putting on my coat.
+> Elle porte une robe légère en été. | تلبس فستانًا خفيفًا في الصيف. | She wears a light dress in summer.
+? Je ___ un pull. | mets / met / mettre | je mets. | je mets.
+? Ils ___ leurs chaussures. | mettent / mettons / met | ils mettent. | ils mettent.
+? ___ printemps, il pleut souvent. | Au / En / À | استثناء: au printemps. | Exception: au printemps.
+? ___ hiver, je porte un manteau. | En / Au / Dans | en hiver. | en hiver.
+? Ferme la fenêtre, ___ froid. | j'ai / je suis / je fais | avoir froid. | avoir froid.
+? Il pleut : je prends un ___. | parapluie / maillot / chapeau de paille | للمطر: un parapluie. | For the rain: un parapluie.
+
+@words W2 | الملابس | Clothes
+une chemise | قميص | shirt | Il porte une chemise bleue. | يلبس قميصًا أزرق. | He's wearing a blue shirt. | 👔
+un pantalon | بنطلون | trousers | Je cherche un pantalon noir. | أبحث عن بنطلون أسود. | I'm looking for black trousers. | 👖
+une robe | فستان | dress | C'est une robe de fête. | هذا فستان حفلة. | It's a party dress. | 👗
+une jupe | تنورة | skirt | Elle a une jupe longue. | عندها تنورة طويلة. | She has a long skirt. |
+un manteau | معطف | coat | Mets un manteau, il fait froid. | البس معطفًا، الجو بارد. | Put on a coat, it's cold. | 🧥
+un pull | كنزة | jumper | Ce matin, je mets un pull. | هذا الصباح ألبس كنزة. | This morning I'm putting on a jumper. | 🧶
+des chaussures | حذاء | shoes | J'achète des chaussures confortables. | أشتري حذاءً مريحًا. | I'm buying comfortable shoes. | 👞
+un chapeau | قبعة | hat | Mon oncle porte un chapeau. | عمي يلبس قبعة. | My uncle wears a hat. | 🎩
+des lunettes | نظارة | glasses | Elle porte des lunettes rouges. | تلبس نظارة حمراء. | She wears red glasses. | 👓
+une veste | سترة، جاكيت | jacket | Cette veste est trop chère. | هذه السترة غالية جدًا. | This jacket is too expensive. | 🧥
+un maillot de bain | ملابس سباحة | swimsuit | J'ai un maillot de bain neuf. | عندي ملابس سباحة جديدة. | I have a new swimsuit. | 🩳
+une écharpe | وشاح | scarf | Il a une écharpe en laine. | عنده وشاح من صوف. | He has a woollen scarf. | 🧣
+* Il met une {chemise} blanche pour la fête. | يلبس قميصًا أبيض للحفلة. | He's putting on a white shirt for the party.
+* Ce {pantalon} est trop grand pour moi. | هذا البنطلون كبير جدًا عليّ. | These trousers are too big for me.
+* Quelle belle {robe} ! | ما أجمل الفستان! | What a beautiful dress!
+* Mes {chaussures} sont sales. | حذائي متسخ. | My shoes are dirty.
+* Il neige, mets ton {écharpe}. | تثلج، البس وشاحك. | It's snowing, put on your scarf.
+* Je ne vois rien sans mes {lunettes}. | لا أرى شيئًا بدون نظارتي. | I can't see anything without my glasses.
+
+@lesson G1 | L'accord et la place des adjectifs | مطابقة الصفة ومكانها | Adjectives: agreement and position
+intro | الصفة تتبع الاسم: مذكر أو مؤنث، مفرد أو جمع. وأكثر الصفات تأتي بعد الاسم. | Adjectives follow the noun's gender and number, and most of them come after the noun.
+sum | un pull vert، une robe verte، des pulls verts، des robes vertes. الصفات القصيرة الشائعة تأتي قبل الاسم. | un pull vert, une robe verte, des pulls verts, des robes vertes. Short common adjectives go before the noun.
+# vert, verte, verts, vertes | أخضر بأربعة أشكال | Green in four forms
+rule | المؤنث: + e. الجمع: + s. petit، petite، petits، petites. | Feminine: + e. Plural: + s. petit, petite, petits, petites.
+rule | إن انتهت الصفة بـ e لا تتغير في المؤنث: rouge، jaune، triste. | If it already ends in e, the feminine is the same: rouge, jaune, triste.
+rule | الحرف الأخير يُسمع في المؤنث: vert (بلا t) ← verte (نسمع t). | The last consonant is heard in the feminine: vert (silent t) → verte (t heard).
+- un sac noir | حقيبة سوداء | a black bag
+- une jupe noire | تنورة سوداء | a black skirt
+- des chapeaux noirs | قبعات سوداء | black hats
+- des chaussures noires | أحذية سوداء | black shoes
+- une chemise rouge | قميص أحمر | a red shirt
+> Elle porte une jupe courte et un pull bleu. | تلبس تنورة قصيرة وكنزة زرقاء. | She's wearing a short skirt and a blue jumper.
+> Ces pantalons sont trop petits. | هذه البنطلونات صغيرة جدًا. | These trousers are too small.
+? une robe ___ | verte / vert / verts | robe مؤنث: + e. | robe is feminine: + e.
+? des pulls ___ | gris / grise / grises | gris لا يأخذ s في الجمع. | gris takes no extra s in the plural.
+? Mes chaussures sont ___. | noires / noirs / noir | مؤنث جمع: -es. | Feminine plural: -es.
+? un chapeau ___ | rouge / rouges / rougé | مفرد مذكر: rouge. | Masculine singular: rouge.
+? Cette jupe est trop ___. | courte / court / courts | jupe مؤنث. | jupe is feminine.
+? Les manteaux sont ___. | chauds / chaud / chaudes | مذكر جمع: -s. | Masculine plural: -s.
+# un petit sac rouge | قبل الاسم أم بعده؟ | Before or after the noun?
+rule | بعد الاسم: الألوان والجنسيات والأشكال: une voiture blanche، un film français. | After the noun: colours, nationalities, shapes: une voiture blanche, un film français.
+rule | قبل الاسم صفات قصيرة: petit، grand، bon، mauvais، beau، jeune، nouveau، vieux، joli. | Before the noun: petit, grand, bon, mauvais, beau, jeune, nouveau, vieux, joli.
+- un petit sac | حقيبة صغيرة | a small bag
+- une jolie robe | فستان جميل | a pretty dress
+- un pull italien | كنزة إيطالية | an Italian jumper
+- une grande écharpe bleue | وشاح كبير أزرق | a big blue scarf
+> C'est un bon magasin et il a de jolies chemises. | محل جيد وعنده قمصان جميلة. | It's a good shop and it has pretty shirts.
+> Je cherche une robe blanche pour le mariage. | أبحث عن فستان أبيض للعرس. | I'm looking for a white dress for the wedding.
+? Il porte ___. | une chemise blanche / une blanche chemise / une chemise blanc | اللون بعد الاسم، مؤنث. | Colour after the noun, feminine.
+? C'est ___. | un petit parapluie / un parapluie petite / une petit parapluie | petit قبل الاسم. | petit goes before the noun.
+? J'aime ___. | la musique française / la française musique / la musique français | الجنسية بعد الاسم. | Nationality after the noun.
+? Elle a ___. | une grande maison / une maison grand / une grand maison | grande قبل الاسم، مؤنث. | grande before the noun, feminine.
+? On cherche un ___ restaurant. | bon / bonne / bien | restaurant مذكر: bon. | restaurant is masculine: bon.
+? Il achète ___. | des chaussures noires / des noires chaussures / des chaussures noir | اللون بعد الاسم. | Colour after the noun.
+
+@lesson G2 | Beau, nouveau, vieux et les irréguliers | صفات شاذة: beau وnouveau وvieux | Irregular adjectives
+intro | صفات مهمة شكلها المؤنث مختلف: beau / belle. ومعها شكل ثالث قبل حرف العلة. | Some key adjectives have a different feminine: beau / belle, and a third form before a vowel.
+sum | un beau pull، un bel homme، une belle robe. blanc / blanche، heureux / heureuse. | un beau pull, un bel homme, une belle robe. blanc / blanche, heureux / heureuse.
+# beau, bel, belle | جميل، جميلة | Beautiful in three forms
+rule | beau / belle، nouveau / nouvelle، vieux / vieille. | beau / belle, nouveau / nouvelle, vieux / vieille.
+rule | قبل مذكر يبدأ بحرف علة أو h: un bel homme، un nouvel ami، un vieil hôtel. | Before a masculine noun starting with a vowel or h: un bel homme, un nouvel ami, un vieil hôtel.
+rule | الجمع: beaux / belles، nouveaux / nouvelles، vieux / vieilles. | Plural: beaux / belles, nouveaux / nouvelles, vieux / vieilles.
+- un beau manteau | معطف جميل | a beautiful coat
+- une belle ville | مدينة جميلة | a beautiful town
+- un nouvel ordinateur | حاسوب جديد | a new computer
+- une nouvelle voiture | سيارة جديدة | a new car
+- un vieil homme | رجل عجوز | an old man
+- une vieille maison | بيت قديم | an old house
+> Quel beau chapeau ! Il est nouveau ? | ما أجمل القبعة! هل هي جديدة؟ | What a beautiful hat! Is it new?
+> Mon grand-père a une vieille voiture. | عند جدي سيارة قديمة. | My grandfather has an old car.
+? C'est une ___ jupe. | belle / beau / bel | jupe مؤنث: belle. | jupe is feminine: belle.
+? Voilà mon ___ appartement. | nouvel / nouveau / nouvelle | مذكر قبل حرف علة: nouvel. | Masculine before a vowel: nouvel.
+? Il porte un ___ pantalon. | vieux / vieil / vieille | مذكر قبل حرف ساكن: vieux. | Masculine before a consonant: vieux.
+? Quelle ___ photo ! | belle / bel / beaux | photo مؤنث. | photo is feminine.
+? J'ai de ___ chaussures. | nouvelles / nouveaux / nouvel | مؤنث جمع. | Feminine plural.
+? C'est un ___ hôtel près de la mer. | bel / beau / belle | قبل h: bel. | Before h: bel.
+# blanc, blanche ; heureux, heureuse | مؤنث مختلف | Other special feminines
+rule | -eux ← -euse: heureux، heureuse. -f ← -ve: sportif، sportive. | -eux → -euse: heureux, heureuse. -f → -ve: sportif, sportive.
+rule | احفظ: blanc / blanche، long / longue، gentil / gentille، gros / grosse، bon / bonne. | Learn: blanc / blanche, long / longue, gentil / gentille, gros / grosse, bon / bonne.
+rule | marron وorange لا تتغيران: des yeux marron. | marron and orange never change: des yeux marron.
+- une chemise blanche | قميص أبيض | a white shirt
+- une longue écharpe | وشاح طويل | a long scarf
+- Elle est heureuse. | هي سعيدة. | She is happy.
+- une fille sportive | فتاة رياضية | a sporty girl
+- des chaussures marron | حذاء بنّي | brown shoes
+> Ma voisine est gentille et très active. | جارتي لطيفة ونشيطة جدًا. | My neighbour is kind and very active.
+> La soupe est bonne quand il fait froid. | الشوربة لذيذة عندما يكون الجو باردًا. | Soup is good when it's cold.
+? La neige est ___. | blanche / blanc / blanches | neige مؤنث: blanche. | neige is feminine: blanche.
+? Mes sœurs sont ___. | sportives / sportifs / sportive | مؤنث جمع: sportives. | Feminine plural: sportives.
+? Emma est très ___ aujourd'hui. | heureuse / heureux / heureuses | مؤنث مفرد: heureuse. | Feminine singular: heureuse.
+? C'est une ___ histoire. | longue / long / longs | histoire مؤنث: longue. | histoire is feminine: longue.
+? Il a les yeux ___. | marron / marrons / marronne | marron لا يتغيّر. | marron never changes.
+? Merci, vous êtes très ___, madame. | gentille / gentil / gentils | مؤنث: gentille. | Feminine: gentille.
+
+@lesson R1 | Lecture : La météo du week-end | نص للقراءة: طقس نهاية الأسبوع | Reading: The weekend weather
+intro | نشرة طقس قصيرة لفرنسا، ثم عائلة تقرر ماذا تضع في الحقيبة. | A short forecast for France, then a family deciding what to pack.
+sum | فهمنا نشرة طقس، وصرنا نختار الملابس المناسبة ونقول لماذا. | We understood a forecast and can choose clothes for the weather and say why.
+# La météo | نشرة الطقس | The forecast
+rule | اقرأ وارسم خريطة صغيرة: الشمال والغرب والجنوب والجبال، ماذا في كل مكان؟ | Read and draw a small map: north, west, south and mountains. What's the weather in each?
+- le nord | الشمال | the north
+- le sud | الجنوب | the south
+- l'ouest | الغرب | the west
+- la montagne | الجبل | the mountains
+> Bonjour ! Voici la météo de ce week-end en France. | مرحبًا! هذه نشرة طقس نهاية الأسبوع في فرنسا. | Hello! Here is this weekend's weather in France.
+> Dans le nord, il y a des nuages et il fait douze degrés. | في الشمال غيوم والحرارة اثنتا عشرة درجة. | In the north it's cloudy and twelve degrees.
+> Dans l'ouest, il pleut et il y a beaucoup de vent. | في الغرب تمطر والرياح قوية. | In the west it's raining and very windy.
+> Dans le sud, il fait beau et chaud : vingt-cinq degrés à Nice ! | في الجنوب الجو جميل وحار: خمس وعشرون درجة في نيس! | In the south it's nice and hot: twenty-five degrees in Nice!
+> À la montagne, il neige encore. | في الجبال ما زالت تثلج. | In the mountains it's still snowing.
+> Papa : Super ! Nous partons à Nice. Prenez vos maillots de bain ! | الأب: رائع! نحن مسافرون إلى نيس. خذوا ملابس السباحة! | Dad: Great! We're off to Nice. Take your swimsuits!
+? Dans le nord, il fait ___ degrés. | douze / vingt-cinq / deux | il fait douze degrés. | il fait douze degrés.
+? Dans l'ouest, il ___. | pleut / neige / fait beau | Dans l'ouest, il pleut. | Dans l'ouest, il pleut.
+? Il fait chaud ___. | dans le sud / dans le nord / à la montagne | Dans le sud, il fait beau et chaud. | Dans le sud, il fait beau et chaud.
+? À la montagne, il y a ___. | de la neige / du soleil / un orage | il neige encore. | il neige encore.
+? La famille part à ___. | Nice / Paris / Lyon | Nous partons à Nice. | Nous partons à Nice.
+? Ils prennent des ___. | maillots de bain / manteaux / parapluies | Prenez vos maillots de bain ! | Prenez vos maillots de bain !
+# Faire sa valise | تجهيز الحقيبة | Packing a suitcase
+rule | سبب الاختيار: parce qu'il fait… أو parce qu'il y a… | Giving the reason: parce qu'il fait… or parce qu'il y a…
+rule | dans le sud، dans le nord، لكن à la montagne، à la mer. | dans le sud, dans le nord, but à la montagne, à la mer.
+- une valise | حقيبة سفر | a suitcase
+- à la mer | عند البحر | at the seaside
+- encore | ما زال | still
+- beaucoup de vent | ريح كثيرة | a lot of wind
+> Je prends un pull parce qu'il fait froid le soir. | آخذ كنزة لأن الجو بارد مساءً. | I'm taking a jumper because it's cold in the evening.
+> Au sud, on n'a pas besoin de manteau. | في الجنوب لا نحتاج معطفًا. | In the south we don't need a coat.
+? Je prends mon manteau parce qu'il fait ___. | froid / chaud / beau | المعطف للبرد. | A coat is for the cold.
+? On va ___ montagne cet hiver. | à la / au / en | à la montagne. | à la montagne.
+? Il y a beaucoup ___ vent. | de / du / des | beaucoup de. | beaucoup de.
+? Mets tes lunettes : il y a du ___ ! | soleil / neige / nuage | النظارة للشمس. | Sunglasses are for the sun.
+? Dans ma ___, il y a trois chemises. | valise / météo / montagne | الملابس في الحقيبة. | Clothes go in a suitcase.
+
+@lesson Q1 | Révision : unité 13 | مراجعة الوحدة 13 | Review: unit 13
+intro | مراجعة الطقس والملابس والصفات. | Review of weather, clothes and adjectives.
+sum | راجعنا الوحدة 13. التالي: الجسم والصحة والنصائح. | Unit 13 reviewed. Next: body, health and advice.
+words
+# Il fait beau, elle est belle | الطقس والصفات | Weather and adjectives
+rule | الصفة تتبع الاسم. الألوان بعده، وpetit وgrand وbeau قبله. | The adjective agrees with the noun. Colours after it; petit, grand, beau before it.
+- Il y a du vent. | توجد ريح. | It's windy.
+- une belle journée | يوم جميل | a beautiful day
+- un vieux manteau | معطف قديم | an old coat
+- des robes blanches | فساتين بيضاء | white dresses
+> En automne, je mets une veste et mes vieilles bottes. | في الخريف ألبس جاكيت وحذائي القديم الطويل. | In autumn I wear a jacket and my old boots.
+> Il fait vingt degrés, c'est une belle journée ! | الحرارة عشرون درجة، يوم جميل! | It's twenty degrees, what a lovely day!
+? Il ___ beau aujourd'hui. | fait / est / a | il fait beau. | il fait beau.
+? Elle porte une robe ___. | blanche / blanc / blancs | robe مؤنث: blanche. | robe is feminine: blanche.
+? C'est un ___ ami de mon père. | vieil / vieux / vieille | قبل حرف علة: vieil. | Before a vowel: vieil.
+? J'ai chaud, je ne ___ pas de pull. | mets / met / mettre | je mets. | je mets.
+? En ___, les enfants vont à la mer. | été / hiver / printemps | البحر في الصيف، وen été. | The sea is for summer: en été.
+? Il a de ___ yeux. | beaux / beau / belles | yeux مذكر جمع. | yeux is masculine plural.
+? Mes parents sont ___. | heureux / heureuse / heureuses | مذكر جمع: heureux. | Masculine plural: heureux.
+? Tu as froid ? Mets ___ ! | ton écharpe / ton maillot de bain / tes lunettes de soleil | للبرد: une écharpe. | For the cold: une écharpe.

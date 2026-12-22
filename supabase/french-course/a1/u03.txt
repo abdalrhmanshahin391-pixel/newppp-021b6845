@@ -1,0 +1,210 @@
+@unit 3 | العائلة | The family
+
+@words W1 | أفراد العائلة | Family members
+le père | الأب | father | Mon père est médecin. | أبي طبيب. | My father is a doctor. | 👨
+la sœur | الأخت | sister | Ma sœur a dix ans. | عمر أختي عشر سنوات. | My sister is ten. | 👧
+le frère | الأخ | brother | Mon frère s'appelle Ali. | اسم أخي علي. | My brother's name is Ali. | 👦
+les parents | الوالدان | parents | Mes parents habitent à Irbid. | والداي يسكنان في إربد. | My parents live in Irbid. | 👫
+le fils | الابن (تُلفظ فيس) | son (say “feess”) | Leur fils a deux ans. | عمر ابنهم سنتان. | Their son is two. | 👶
+la fille | الابنة، البنت | daughter, girl | Leur fille est petite. | ابنتهم صغيرة. | Their daughter is little. | 🎀
+le mari | الزوج | husband | Son mari est français. | زوجها فرنسي. | Her husband is French. | 🤵
+la femme | الزوجة، المرأة | wife, woman | Sa femme est professeure. | زوجته معلّمة. | His wife is a teacher. | 👰
+le grand-père | الجد | grandfather | Mon grand-père a soixante ans. | عمر جدّي ستون سنة. | My grandfather is sixty. | 👴
+la grand-mère | الجدة | grandmother | Ma grand-mère est gentille. | جدّتي لطيفة. | My grandmother is kind. | 👵
+un enfant | طفل | child | Ils ont un enfant. | عندهم طفل. | They have one child. | 🧒
+la famille | العائلة | family | Ma famille est grande. | عائلتي كبيرة. | My family is big. | 🏡
+* J'ai deux {frères} et une sœur. | عندي أخوان وأخت. | I have two brothers and a sister.
+* Tu as des frères et {sœurs} ? | هل عندك إخوة وأخوات؟ | Do you have brothers and sisters?
+* Voici ma {famille}. | هذه عائلتي. | This is my family.
+* Ma mère s'appelle {Hala}. | اسم أمي هالة. | My mother's name is Hala.
+* Il est {marié} et il a un fils. | هو متزوج وعنده ابن. | He is married and has a son.
+* Mes grands-parents {habitent} avec nous. | جدّاي يسكنان معنا. | My grandparents live with us.
+
+@lesson S1 | Parler de sa famille | الحديث عن العائلة | Talking about your family
+intro | نقدّم عائلتنا: من هم، وكم عمرهم، وهل نحن متزوجون أو عندنا إخوة. | We introduce our family: who they are, how old they are, and whether we are married or have siblings.
+sum | صرنا نقول: Voici ma famille، J'ai deux sœurs، Il a dix ans. | We can say: Voici ma famille, J'ai deux sœurs, Il a dix ans.
+# Voici ma famille | هذه عائلتي | This is my family
+rule | لتقديم شخص نقول: Voici… أو C'est… : C'est ma mère. | To introduce someone: Voici… or C'est…: C'est ma mère.
+rule | لعدد الإخوة: J'ai un frère et deux sœurs. وإذا لا يوجد: Je suis fils unique / fille unique. | Siblings: J'ai un frère et deux sœurs. If you have none: Je suis fils unique / fille unique.
+- C'est ma mère. | هذه أمي. | This is my mother.
+- J'ai deux frères. | عندي أخوان. | I have two brothers.
+- Je suis fille unique. | أنا وحيدة أهلي. | I'm an only child (girl).
+- Tu as des enfants ? | هل عندك أطفال؟ | Do you have children?
+- Ma famille est grande. | عائلتي كبيرة. | My family is big.
+> Voici mon père et ma mère. | هذان أبي وأمي. | This is my father and my mother.
+> J'ai une sœur et trois frères. | عندي أخت وثلاثة إخوة. | I have a sister and three brothers.
+? ___ ma famille ! | Voici / Je / Tu | Voici = هذه / هذا (للتقديم). | Voici = here is, this is.
+? La mère de ma mère, c'est ma ___. | grand-mère / sœur / fille | أم الأم = الجدة. | My mother's mother = grandmother.
+? Le fils de mes parents, c'est mon ___. | frère / père / grand-père | ابن الوالدين = الأخ. | My parents' son = my brother.
+? J'ai ___ sœurs. | deux / un / une | sœurs جمع: deux. | sœurs is plural: deux.
+? Je n'ai pas de frères et sœurs, je suis fils ___. | unique / marié / petit | fils unique = وحيد أهله. | fils unique = an only son.
+? C'est mon père et c'est ___ mère. | ma / mon / mes | mère مؤنث: ma. | mère is feminine: ma.
+# Il est marié ? | هل هو متزوج؟ | Is he married?
+rule | الحالة: célibataire (أعزب)، marié(e) (متزوج)، divorcé(e) (مطلّق). | Status: célibataire (single), marié(e) (married), divorcé(e) (divorced).
+rule | للسؤال عن العمر: Tu as quel âge ? والجواب بفعل avoir: J'ai vingt ans. | To ask age: Tu as quel âge ? Answer with avoir: J'ai vingt ans.
+- Il est marié. | هو متزوج. | He is married.
+- Elle est mariée. | هي متزوجة. | She is married.
+- Je suis célibataire. | أنا أعزب. | I'm single.
+- Tu as quel âge ? | كم عمرك؟ | How old are you?
+- J'ai vingt ans. | عمري عشرون سنة. | I'm twenty.
+> Ma sœur est mariée et elle a un fils. | أختي متزوجة وعندها ابن. | My sister is married and has a son.
+> Mon frère a quinze ans. | عمر أخي خمس عشرة سنة. | My brother is fifteen.
+? Ma sœur est ___. | mariée / marié / mariés | sœur مؤنث: mariée. | sœur is feminine: mariée.
+? Tu as ___ âge ? | quel / quelle / comment | âge مذكر: quel âge. | âge is masculine: quel âge.
+? J'___ vingt ans. | ai / suis / es | العمر بفعل avoir: J'ai. | Age uses avoir: J'ai.
+? Il n'est pas marié, il est ___. | célibataire / grand / unique | غير متزوج = célibataire. | Not married = célibataire.
+? Mon père a cinquante ___. | ans / âge / années-là | بعد العدد نقول ans. | After the number we say ans.
+? Elle est divorcée et elle ___ une fille. | a / est / ai | elle a une fille. | elle a une fille.
+
+@words W2 | وصف الأشخاص | Describing people
+grand | كبير، طويل | tall, big | Mon père est grand. | أبي طويل. | My father is tall. | 📏
+petit | صغير، قصير | short, small | Mon frère est petit. | أخي صغير. | My brother is small. | 🐣
+jeune | شاب، صغير السن | young | Ma mère est jeune. | أمي شابة. | My mother is young. | 🌱
+âgé | كبير في السن | elderly | Mon grand-père est âgé. | جدّي كبير في السن. | My grandfather is elderly. | 🧓
+gentil | لطيف (لا نلفظ l) | kind, nice (silent l) | Ton frère est gentil. | أخوك لطيف. | Your brother is nice. | 😊
+drôle | مضحك | funny | Ma sœur est drôle. | أختي مضحكة. | My sister is funny. | 😂
+sérieux | جادّ | serious | Paul est sérieux. | بول جادّ. | Paul is serious. | 🧐
+timide | خجول | shy | Elle est un peu timide. | هي خجولة قليلًا. | She is a little shy. | 🙈
+brun | أسمر الشعر، شعره بني | dark-haired | Omar est brun. | شعر عمر بني. | Omar is dark-haired. | 🟤
+blond | أشقر | blond | Hugo est blond. | هوغو أشقر. | Hugo is blond. | 👱
+les cheveux | الشعر | hair | Elle a les cheveux longs. | شعرها طويل. | She has long hair. | 💇
+les yeux | العينان | eyes | Il a les yeux verts. | عيناه خضراوان. | He has green eyes. | 👀
+* Elle est {grande} et brune. | هي طويلة وشعرها بني. | She is tall and dark-haired.
+* Il a les {cheveux} courts. | شعره قصير. | He has short hair.
+* Mon ami est très {drôle}. | صديقي مضحك جدًا. | My friend is very funny.
+* Tu as les yeux {bleus}. | عيناك زرقاوان. | You have blue eyes.
+* Ma grand-mère est {gentille}. | جدّتي لطيفة. | My grandmother is kind.
+* Il est jeune et {sérieux}. | هو شاب وجادّ. | He is young and serious.
+
+@lesson G1 | Avoir : j'ai, tu as, il a | فعل الملك avoir | The verb avoir (to have)
+intro | avoir (عنده، يملك) ثاني أهم فعل. ونستعمله أيضًا للعمر: J'ai vingt ans، وليس être. | avoir (to have) is the second key verb. French also uses it for age: J'ai vingt ans, not être.
+sum | j'ai، tu as، il/elle a، nous avons، vous avez، ils/elles ont. والعمر مع avoir. | j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. Age goes with avoir.
+# j'ai, tu as, il a | عندي، عندك، عنده | I have, you have, he has
+rule | je قبل حرف علة تصير j': j'ai. | je becomes j' before a vowel: j'ai.
+rule | العمر: J'ai dix-huit ans. نقول بالفرنسية «عندي 18 سنة». | Age: J'ai dix-huit ans. In French you “have” years.
+- j'ai | عندي | I have
+- tu as | عندك | you have
+- il a / elle a | عنده / عندها | he has / she has
+- on a | عندنا (في الكلام) | we have (everyday speech)
+- J'ai dix-huit ans. | عمري ثماني عشرة سنة. | I'm eighteen.
+> Tu as une grande famille ! | عندك عائلة كبيرة! | You have a big family!
+> Elle a vingt-cinq ans. | عمرها خمس وعشرون سنة. | She is twenty-five.
+? J'___ une sœur. | ai / as / a | j'ai. | j'ai.
+? Tu ___ un frère ? | as / a / ai | tu as. | tu as.
+? Lina ___ dix-neuf ans. | a / est / as | العمر مع avoir: elle a. | Age with avoir: elle a.
+? On ___ deux enfants. | a / ont / avons | on تأخذ a. | on takes a.
+? Mon oncle ___ les yeux noirs. | a / as / est | mon oncle = il a. | mon oncle = il a.
+? J'ai quinze ans et toi, tu ___ quel âge ? | as / es / a | tu as quel âge ? | tu as quel âge ?
+# nous avons, vous avez, ils ont | عندنا، عندكم، عندهم | we have, you have, they have
+rule | انتبه: ils ont (عندهم) وils sont (هم). نلفظ s في ils ont مثل z. | Careful: ils ont (they have) and ils sont (they are). In ils ont the s sounds like z.
+rule | الشعر والعيون: avoir les cheveux… / avoir les yeux… | Hair and eyes: avoir les cheveux… / avoir les yeux…
+- nous avons | عندنا | we have
+- vous avez | عندكم | you have (plural or formal)
+- ils ont | عندهم | they have (m.)
+- elles ont | عندهن | they have (f.)
+- Ils ont les yeux bleus. | عيونهم زرقاء. | They have blue eyes.
+> Nous avons un chat et un chien. | عندنا قط وكلب. | We have a cat and a dog.
+> Mes cousins ont une grande maison. | أولاد عمي عندهم بيت كبير. | My cousins have a big house.
+? Nous ___ trois enfants. | avons / avez / ont | nous avons. | nous avons.
+? Vous ___ quel âge, monsieur ? | avez / êtes / avons | vous avez quel âge ? | vous avez quel âge ?
+? Mes parents ___ une voiture. | ont / sont / a | mes parents = ils ont. | mes parents = ils ont.
+? Elles ___ les cheveux longs. | ont / sont / avez | avoir les cheveux longs. | avoir les cheveux longs.
+? Ils ___ gentils. | sont / ont / avons | صفة مع être: ils sont. | An adjective goes with être: ils sont.
+? Omar et toi, vous ___ un examen ? | avez / avons / ont | vous avez. | vous avez.
+
+@lesson G2 | Mon, ma, mes | ضمائر الملكية | My, your, his, her
+intro | في العربية نقول «كتابي» بحرف في آخر الكلمة، وفي الفرنسية نضع كلمة قبل الاسم تتبع جنسه وعدده: mon père، ma mère، mes parents. | French “my” changes with the noun: mon père, ma mère, mes parents. It follows the thing owned, not the owner.
+sum | mon / ma / mes، ton / ta / tes، son / sa / ses، notre / nos، votre / vos، leur / leurs. | mon / ma / mes, ton / ta / tes, son / sa / ses, notre / nos, votre / vos, leur / leurs.
+# mon, ton, son | ـي، ـك، ـه / ـها | my, your, his/her
+rule | مذكر: mon، ton، son. مؤنث: ma، ta، sa. جمع: mes، tes، ses. | Masculine: mon, ton, son. Feminine: ma, ta, sa. Plural: mes, tes, ses.
+rule | قبل حرف علة نستعمل mon مع المؤنث أيضًا: mon amie، mon école. | Before a vowel, use mon even with a feminine noun: mon amie, mon école.
+rule | sa mère تعني «أمه» أو «أمها»: الكلمة تتبع mère لا المالك. | sa mère means “his mother” or “her mother”: it agrees with mère, not with the owner.
+- mon père | أبي | my father
+- ma mère | أمي | my mother
+- mes parents | والداي | my parents
+- ta sœur | أختك | your sister
+- son frère | أخوه / أخوها | his / her brother
+- mon amie | صديقتي | my (female) friend
+> Mon amie Claire a un petit frère. | صديقتي كلير عندها أخ صغير. | My friend Claire has a little brother.
+> Omar aime sa mère et ses sœurs. | عمر يحب أمه وأخواته. | Omar loves his mother and his sisters.
+? C'est ___ mère. | ma / mon / mes | mère مؤنث: ma. | mère is feminine: ma.
+? Voici ___ parents. | mes / mon / ma | جمع: mes. | Plural: mes.
+? Paul, c'est ___ frère ? | ton / ta / tes | frère مذكر: ton. | frère is masculine: ton.
+? Nour est ___ amie. | mon / ma / mes | قبل حرف علة: mon amie. | Before a vowel: mon amie.
+? Hugo parle avec ___ grand-mère. | sa / son / ses | grand-mère مؤنث: sa. | grand-mère is feminine: sa.
+? Lina adore ___ père. | son / sa / ses | père مذكر: son. | père is masculine: son.
+# notre, votre, leur | ـنا، ـكم، ـهم | our, your, their
+rule | مع المفرد: notre، votre، leur (مذكر ومؤنث). مع الجمع: nos، vos، leurs. | Singular: notre, votre, leur (masculine and feminine). Plural: nos, vos, leurs.
+rule | votre أيضًا لشخص واحد بشكل رسمي: votre nom. | votre is also for one person, formally: votre nom.
+- notre maison | بيتنا | our house
+- nos enfants | أطفالنا | our children
+- votre famille | عائلتكم | your family
+- leur fille | ابنتهم | their daughter
+- leurs amis | أصدقاؤهم | their friends
+> Nos voisins sont très gentils. | جيراننا لطفاء جدًا. | Our neighbours are very kind.
+> Leur fille a trois ans. | عمر ابنتهم ثلاث سنوات. | Their daughter is three.
+? Nous aimons ___ professeur. | notre / nos / leurs | مفرد: notre. | Singular: notre.
+? Paul et Emma aiment ___ enfants. | leurs / leur / notre | جمع: leurs. | Plural: leurs.
+? Madame, c'est ___ fille ? | votre / vos / tes | رسمي ومفرد: votre. | Formal and singular: votre.
+? Mes parents habitent avec ___ fille. | leur / leurs / ses | ابنة واحدة: leur. | One daughter: leur.
+? Nous invitons ___ amis. | nos / notre / votre | جمع: nos. | Plural: nos.
+? Messieurs, ___ passeports, s'il vous plaît. | vos / votre / nos | جمع ورسمي: vos. | Plural and formal: vos.
+
+@lesson R1 | Lecture : Une photo de famille | نص للقراءة: صورة عائلية | Reading: A family photo
+intro | نور تُري صديقها هوغو صورة عائلتها في عمّان وتصف كل شخص. | Nour shows her friend Hugo a photo of her family in Amman and describes each person.
+sum | فهمنا وصف نور لعائلتها، وصرنا نصف صورة عائلية. | We understood Nour's description and can describe a family photo.
+# La photo de Nour | صورة نور | Nour's photo
+rule | اقرأ وارسم شجرة العائلة: من هو الأب والأم والأخ والجد؟ | Read and draw the family tree: who is the father, the mother, the brother, the grandfather?
+- à gauche | على اليسار | on the left
+- à droite | على اليمين | on the right
+- au milieu | في الوسط | in the middle
+- ses lunettes | نظارته / نظارتها | his / her glasses
+> Voici ma famille, à Amman. Au milieu, c'est mon grand-père. | هذه عائلتي في عمّان. في الوسط جدّي. | Here is my family, in Amman. In the middle is my grandfather.
+> Il a soixante-dix ans et il est très drôle. | عمره سبعون سنة وهو مضحك جدًا. | He is seventy and he is very funny.
+> À gauche, c'est ma mère. Elle est brune et elle a les yeux verts. | على اليسار أمي. شعرها بني وعيناها خضراوان. | On the left is my mother. She is dark-haired and has green eyes.
+> À droite, c'est mon père avec ses lunettes. Il est professeur. | على اليمين أبي بنظارته. هو معلّم. | On the right is my father with his glasses. He is a teacher.
+> Le petit garçon, c'est mon frère Adam. Il a six ans. | الولد الصغير أخي آدم. عمره ست سنوات. | The little boy is my brother Adam. He is six.
+> Et le chat ? Il s'appelle Pacha ! | والقط؟ اسمه باشا! | And the cat? His name is Pacha!
+? Au milieu, c'est le ___ de Nour. | grand-père / père / frère | Au milieu, c'est mon grand-père. | Au milieu, c'est mon grand-père.
+? Le grand-père est très ___. | drôle / timide / sérieux | Il est très drôle. | Il est très drôle.
+? La mère de Nour a les yeux ___. | verts / bleus / noirs | Elle a les yeux verts. | Elle a les yeux verts.
+? Le père de Nour est ___. | professeur / médecin / étudiant | Il est professeur. | Il est professeur.
+? Adam a ___ ans. | six / dix / sept | Il a six ans. | Il a six ans.
+? Pacha, c'est le ___. | chat / frère / père | Et le chat ? Il s'appelle Pacha ! | Et le chat ? Il s'appelle Pacha !
+# Décrire une photo | وصف صورة | Describing a photo
+rule | نبدأ بالمكان: à gauche، à droite، au milieu، ثم c'est + الشخص. | Start with the place: à gauche, à droite, au milieu, then c'est + the person.
+rule | ثم نصفه بـ être وavoir: Il est grand. Il a les yeux noirs. | Then describe with être and avoir: Il est grand. Il a les yeux noirs.
+- le garçon | الولد | the boy
+- la dame | السيدة | the lady
+- Il a les yeux noirs. | عيناه سوداوان. | He has black eyes.
+- avec ses lunettes | مع نظارته / نظارتها | with his / her glasses
+> À gauche, c'est ma tante Salma. | على اليسار خالتي سلمى. | On the left is my aunt Salma.
+> Elle est grande et elle a les cheveux courts. | هي طويلة وشعرها قصير. | She is tall and has short hair.
+> La dame à droite est ma voisine. | السيدة على اليمين جارتي. | The lady on the right is my neighbour.
+? À ___, c'est mon oncle. | droite / devant / photo | à droite = على اليمين. | à droite = on the right.
+? Elle ___ les cheveux blonds. | a / est / as | avoir les cheveux… | avoir les cheveux…
+? Il ___ petit et drôle. | est / a / ont | صفة مع être. | An adjective goes with être.
+? Au milieu, ___ ma grand-mère. | c'est / il est / elle a | للتقديم: c'est. | To introduce: c'est.
+? Mon père lit avec ___ lunettes. | ses / son / sa | lunettes جمع: ses. | lunettes is plural: ses.
+
+@lesson Q1 | Révision : unité 3 | مراجعة الوحدة 3 | Review: unit 3
+intro | مراجعة أفراد العائلة والوصف، وفعل avoir، وضمائر الملكية. | Review of family members and descriptions, the verb avoir and possessives.
+sum | راجعنا الوحدة 3. التالي: الأشياء من حولنا مع un وle. | Unit 3 reviewed. Next: things around us with un and le.
+words
+# Avoir, être et mon / ma / mes | avoir وêtre والملكية | avoir, être and possessives
+rule | العمر والشعر والعيون والإخوة مع avoir. الصفات والمهن مع être. | Age, hair, eyes and siblings go with avoir. Adjectives and jobs go with être.
+rule | mon / ma / mes تتبع الاسم بعدها، لا صاحب الشيء. | mon / ma / mes follow the noun after them, not the owner.
+- J'ai vingt ans. | عمري عشرون سنة. | I'm twenty.
+- Je suis grand. | أنا طويل. | I'm tall.
+- ma famille | عائلتي | my family
+- ses enfants | أطفاله / أطفالها | his / her children
+> Mes cousins ont un chien blanc. | أولاد عمي عندهم كلب أبيض. | My cousins have a white dog.
+> Son mari est grand et brun. | زوجها طويل وشعره بني. | Her husband is tall and dark-haired.
+? Mon grand-père ___ quatre-vingts ans. | a / est / ont | العمر مع avoir. | Age with avoir.
+? Ma tante ___ très gentille. | est / a / es | صفة مع être. | An adjective with être.
+? Vous ___ des enfants, madame ? | avez / êtes / ont | vous avez. | vous avez.
+? C'est ___ école. | mon / ma / mes | école يبدأ بحرف علة: mon. | école starts with a vowel: mon.
+? Paul et ___ femme habitent à Nice. | sa / son / ses | femme مؤنث: sa. | femme is feminine: sa.
+? Voici nos voisins et ___ fille. | leur / leurs / ses | ابنة واحدة لهم: leur. | One daughter, several owners: leur.
+? La sœur de mon père, c'est ma ___. | tante / cousine / grand-mère | أخت الأب = العمة. | My father's sister = my aunt.
+? Ma sœur n'est pas timide, elle est ___ ! | drôle / marié / petit | الصفة هنا تصلح للمؤنث: drôle. | drôle also fits a feminine noun.

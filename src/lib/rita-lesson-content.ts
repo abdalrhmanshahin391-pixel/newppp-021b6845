@@ -35,6 +35,8 @@ const itemBase = {
   skill_tag: text(60).min(1),
   /** What the learner reads. */
   prompt: text(240).min(1),
+  /** The prompt in English when it is Arabic (a sentence to rebuild), for learners who learn through English. */
+  prompt_en: text(240).optional(),
   /** Short instruction in Arabic shown above the question ("اختر الكلمة المناسبة"). */
   instruction_ar: text(120).default(""),
   /** The same instruction in English, for learners who learn through English ("Pick the right word"). */
@@ -56,6 +58,9 @@ const ChoiceFillSchema = z.object({
   /** Keep the options in this order (am / is / are reads naturally); otherwise they are shuffled. */
   keep_option_order: z.boolean().default(false),
   answer: text(60).min(1),
+  /** The options and answer in English when they are Arabic meanings (same order as `options`). */
+  options_en: z.array(text(60).min(1)).min(2).max(4).optional(),
+  answer_en: text(60).optional(),
 });
 
 const MeaningChoiceSchema = z.object({
@@ -64,6 +69,9 @@ const MeaningChoiceSchema = z.object({
   word: text(60).min(1),
   options: z.array(text(80).min(1)).min(2).max(4),
   answer: text(80).min(1),
+  /** The meanings in English, for learners who learn through English (same order as `options`). */
+  options_en: z.array(text(80).min(1)).min(2).max(4).optional(),
+  answer_en: text(80).optional(),
 });
 
 const WordOrderSchema = z.object({
@@ -111,7 +119,14 @@ export const SectionSchema = z.object({
     rule_en: text(600).default(""),
     /** A small two-column table, e.g. subject → form. */
     table: z
-      .array(z.object({ left: text(60).min(1), right: text(60).min(1) }))
+      .array(
+        z.object({
+          left: text(60).min(1),
+          right: text(60).min(1),
+          /** `right` in English when it is an Arabic meaning. */
+          right_en: text(60).optional(),
+        }),
+      )
       .max(10)
       .default([]),
     examples: z
@@ -252,6 +267,54 @@ function optionProblems(options: string[], answer: string): string[] {
 }
 
 /** Parses stored content; null when it is missing or not version 2 (an older spoken-only lesson). */
+/**
+ * The lesson an English-speaking learner works through: wherever the lesson has an English copy of
+ * something the learner answers or reads inside a question (an Arabic sentence to rebuild, Arabic
+ * meanings to choose from, a table of meanings), the English takes its place, so the grader checks
+ * the English answer. Taken once when a run starts, so a run never changes language halfway.
+ * Options are swapped only as a whole set whose answer is one of them; anything else stays as is.
+ */
+export function lessonForLearner(
+  content: LessonContent,
+  learner: string | null | undefined,
+): LessonContent {
+  if (learner !== "en") return content;
+  const item = (it: LessonItem): LessonItem => {
+    let next: LessonItem = it;
+    const prompt = it.prompt_en?.trim();
+    if (prompt && (!it.prompt.includes(GAP) || prompt.includes(GAP))) next = { ...next, prompt };
+    if (next.template === "choice_fill" || next.template === "meaning_choice") {
+      const options = next.options_en;
+      const answer = next.answer_en?.trim();
+      if (
+        options &&
+        answer &&
+        options.length === next.options.length &&
+        options.some((option) => normalizeAnswer(option) === normalizeAnswer(answer)) &&
+        new Set(options.map(normalizeAnswer)).size === options.length
+      ) {
+        next = { ...next, options: [...options], answer } as LessonItem;
+      }
+    }
+    return next;
+  };
+  return {
+    ...content,
+    sections: content.sections.map((section) => ({
+      ...section,
+      explain: {
+        ...section.explain,
+        table: section.explain.table.map((row) =>
+          row.right_en?.trim() ? { ...row, right: row.right_en.trim() } : row,
+        ),
+      },
+      guided: section.guided.map(item),
+      practice: section.practice.map(item),
+      remediation: section.remediation.map(item),
+    })),
+  };
+}
+
 export function parseLessonContent(raw: unknown): LessonContent | null {
   const parsed = LessonContentSchema.safeParse(raw);
   return parsed.success ? parsed.data : null;

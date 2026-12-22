@@ -117,7 +117,13 @@ export function StudyPage({
   useEffect(() => {
     readyRef.current = onReady;
   });
-  const { lesson, guide, preview } = data;
+  const { lesson, guide: stored, preview } = data;
+  // A learner who learns through English reads the English copy of the page when it has one.
+  const guide = useMemo(
+    () =>
+      learner === "en" && stored.content_en ? { ...stored, content: stored.content_en } : stored,
+    [learner, stored],
+  );
   const wide = useWide(900);
   const [tab, setTab] = useState<"guide" | "rita">("guide");
   useEffect(() => {
@@ -128,7 +134,10 @@ export function StudyPage({
   const [current, setCurrent] = useState("");
   const [downloading, setDownloading] = useState(false);
   const downloadFn = useServerFn(studyGuideDownload);
-  const title = lesson.title_ar || lesson.title || guide.title;
+  // A page with an English copy also shows its own title to a learner who learns through English.
+  const title =
+    (learner === "en" && stored.content_en ? lesson.title : lesson.title_ar || lesson.title) ||
+    guide.title;
 
   const sections = useMemo(
     () =>
@@ -1230,6 +1239,7 @@ export function StudyPage({
             phrase={phrase.text}
             context={phrase.context}
             compact
+            learning={lesson.language}
             onPlayingChange={phrasePlaying}
             onClose={closePhrase}
           />

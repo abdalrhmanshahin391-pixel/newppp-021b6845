@@ -8,6 +8,7 @@ import {
 } from "@/lib/rita-lesson-run.functions";
 import type { ClientEvent, Channel, RunView, SampleKey } from "@/lib/rita-lesson-run";
 import type { LearnerResponse } from "@/lib/rita-lesson-grader";
+import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
 
 export type RunSource = { lessonId?: string; sample?: SampleKey; preview?: boolean };
 
@@ -45,7 +46,13 @@ export function useLessonRun(source: RunSource, enabled = true) {
       setError("");
       try {
         const result = await startFn({
-          data: { lessonId, sample, restart, preview: Boolean(preview) },
+          data: {
+            lessonId,
+            sample,
+            restart,
+            preview: Boolean(preview),
+            learner: currentLearnerLanguage(),
+          },
         });
         if (!result.available) {
           setAvailable(false);

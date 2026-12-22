@@ -1,0 +1,210 @@
+@unit 10 | الهوايات ووقت الفراغ | Hobbies and free time
+
+@words W1 | الهوايات والرياضة | Hobbies and sport
+le football | كرة القدم | football | J'aime le football. | أحب كرة القدم. | I like football. | ⚽
+la natation | السباحة | swimming | La natation est bonne pour le dos. | السباحة مفيدة للظهر. | Swimming is good for your back. | 🏊
+la lecture | القراءة | reading | J'adore la lecture. | أعشق القراءة. | I love reading. | 📚
+la musique | الموسيقا | music | On écoute de la musique. | نستمع إلى الموسيقا. | We listen to music. | 🎵
+la guitare | الغيتار | guitar | Il joue de la guitare. | هو يعزف على الغيتار. | He plays the guitar. | 🎸
+le dessin | الرسم | drawing | Le dessin me détend. | الرسم يريحني. | Drawing relaxes me. | 🎨
+la photographie | التصوير | photography | Ma passion, c'est la photographie. | شغفي هو التصوير. | My passion is photography. | 📷
+la randonnée | المشي في الطبيعة | hiking | La randonnée est facile. | المشي في الطبيعة سهل. | The hike is easy. | 🥾
+les jeux vidéo | ألعاب الفيديو | video games | Mon frère aime les jeux vidéo. | أخي يحب ألعاب الفيديو. | My brother likes video games. | 🎮
+un film | فيلم | film | On regarde un film ? | نشاهد فيلمًا؟ | Shall we watch a film? | 🎬
+nager | يسبح | to swim | Je sais nager. | أعرف السباحة. | I can swim. | 🌊
+danser | يرقص | to dance | Elle aime danser. | هي تحب الرقص. | She likes dancing. | 💃
+* Qu'est-ce que tu fais pendant ton {temps} libre ? | ماذا تفعل في وقت فراغك؟ | What do you do in your free time?
+* Je {joue} au football le samedi. | ألعب كرة القدم يوم السبت. | I play football on Saturdays.
+* Elle {joue} du piano. | هي تعزف على البيانو. | She plays the piano.
+* Nous {faisons} de la randonnée. | نمشي في الطبيعة. | We go hiking.
+* Mon {sport} préféré, c'est le tennis. | رياضتي المفضلة التنس. | My favourite sport is tennis.
+* Je {lis} un livre par mois. | أقرأ كتابًا في الشهر. | I read one book a month.
+
+@lesson S1 | Parler de ses loisirs | الحديث عن الهوايات | Talking about hobbies
+intro | نقول ماذا نحب وماذا نفعل في وقت الفراغ، ونسأل الآخرين. | We say what we like and do in our free time, and ask others.
+sum | J'aime lire. Je joue au tennis. Et toi, qu'est-ce que tu fais le week-end ? | J'aime lire. Je joue au tennis. Et toi, qu'est-ce que tu fais le week-end ?
+# Qu'est-ce que tu aimes ? | ماذا تحب؟ | What do you like?
+rule | الدرجات: j'adore (أعشق)، j'aime (أحب)، je n'aime pas (لا أحب)، je déteste (أكره). | A scale: j'adore (love), j'aime (like), je n'aime pas (don't like), je déteste (hate).
+rule | للموافقة: Moi aussi ! وبعد النفي: Moi non plus. | To agree: Moi aussi ! After a negative: Moi non plus.
+- J'adore la musique ! | أعشق الموسيقا! | I love music!
+- Je déteste le sport. | أكره الرياضة. | I hate sport.
+- Moi aussi ! | وأنا أيضًا! | Me too!
+- Moi non plus. | ولا أنا. | Me neither.
+- Ça dépend. | حسب الظروف. | It depends.
+> J'adore les films, mais je n'aime pas la télé. | أعشق الأفلام لكن لا أحب التلفاز. | I love films, but I don't like TV.
+> Je n'aime pas le tennis. – Moi non plus ! | لا أحب التنس. – ولا أنا! | I don't like tennis. – Me neither!
+? J'aime la musique. – Moi ___ ! | aussi / non plus / pas | مع الإثبات: aussi. | After a positive: aussi.
+? Je n'aime pas danser. – Moi non ___. | plus / aussi / pas | مع النفي: non plus. | After a negative: non plus.
+? J'___ le chocolat, c'est mon dessert préféré ! | adore / déteste / écoute | المفضل = j'adore. | Favourite = j'adore.
+? Mon sport ___, c'est la natation. | préféré / préférée / préfère | sport مذكر: préféré. | sport is masculine: préféré.
+? Elle ___ les jeux vidéo, elle trouve ça nul. | déteste / adore / joue | لا يعجبها أبدًا: déteste. | She thinks they're awful: déteste.
+? Qu'est-ce que tu fais ___ week-end ? | le / à / en | le week-end = في عطلة الأسبوع. | le week-end = at the weekend.
+# Je joue au foot. | ألعب كرة القدم | I play football
+rule | الألعاب: jouer à: au foot، aux cartes. الآلات: jouer de: du piano، de la guitare. | Games: jouer à: au foot, aux cartes. Instruments: jouer de: du piano, de la guitare.
+rule | الأنشطة: faire de: faire du vélo، faire de la natation. | Activities: faire de: faire du vélo, faire de la natation.
+- jouer au tennis | يلعب التنس | to play tennis
+- jouer aux cartes | يلعب الورق | to play cards
+- jouer du piano | يعزف على البيانو | to play the piano
+- faire du vélo | يركب الدراجة | to go cycling
+- faire de la natation | يمارس السباحة | to go swimming
+> Mes amis jouent au basket le mercredi. | أصدقائي يلعبون السلة يوم الأربعاء. | My friends play basketball on Wednesdays.
+> Je fais du vélo avec ma fille. | أركب الدراجة مع ابنتي. | I go cycling with my daughter.
+? Il joue ___ football. | au / du / de la | لعبة: jouer à + le = au. | A game: jouer à + le = au.
+? Elle joue ___ guitare. | de la / à la / au | آلة: jouer de la. | An instrument: jouer de la.
+? Nous faisons ___ natation. | de la / à la / du | faire de + la. | faire de + la.
+? Tu joues ___ piano ? | du / au / de la | آلة مذكر: du. | A masculine instrument: du.
+? Mes grands-parents jouent ___ cartes. | aux / des / au | لعبة جمع: aux. | A plural game: aux.
+? On ___ du vélo dimanche ? | fait / joue / va | faire du vélo. | faire du vélo.
+
+@words W2 | كم مرة؟ | How often?
+toujours | دائمًا | always | Il est toujours en retard. | هو متأخر دائمًا. | He is always late. | ♾️
+souvent | كثيرًا، غالبًا | often | Je vais souvent au cinéma. | أذهب إلى السينما كثيرًا. | I often go to the cinema. | 🔁
+parfois | أحيانًا | sometimes | On mange parfois au restaurant. | نأكل أحيانًا في المطعم. | We sometimes eat out. | 🔀
+rarement | نادرًا | rarely | Elle regarde rarement la télé. | نادرًا ما تشاهد التلفاز. | She rarely watches TV. | 🌒
+jamais | أبدًا | never | Je ne fume jamais. | لا أدخّن أبدًا. | I never smoke. | 🚫
+une fois | مرة | once | Je nage une fois par semaine. | أسبح مرة في الأسبوع. | I swim once a week. | ☝️
+le week-end | عطلة نهاية الأسبوع | weekend | Le week-end, je dors tard. | في عطلة الأسبوع أنام حتى وقت متأخر. | At the weekend I sleep late. | 🏖️
+un club | نادٍ | club | Il y a un club de lecture ici. | يوجد نادي قراءة هنا. | There is a reading club here. | 🎟️
+un match | مباراة | match | Il y a un match ce soir. | توجد مباراة هذا المساء. | There is a match tonight. | 🥅
+une équipe | فريق | team | C'est une bonne équipe. | هذا فريق جيد. | It's a good team. | 👥
+gagner | يفوز | to win | On va gagner ! | سنفوز! | We're going to win! | 🏆
+perdre | يخسر | to lose | Je déteste perdre. | أكره الخسارة. | I hate losing. | 😞
+* Je fais du sport deux {fois} par semaine. | أمارس الرياضة مرتين في الأسبوع. | I do sport twice a week.
+* Il ne mange {jamais} de viande. | هو لا يأكل اللحم أبدًا. | He never eats meat.
+* Tu vas {souvent} à la piscine ? | هل تذهب كثيرًا إلى المسبح؟ | Do you often go to the pool?
+* Notre {équipe} gagne toujours. | فريقنا يفوز دائمًا. | Our team always wins.
+* Le {match} commence à neuf heures. | تبدأ المباراة في التاسعة. | The match starts at nine.
+* Je lis tous les {soirs}. | أقرأ كل مساء. | I read every evening.
+
+@lesson G1 | Aimer + infinitif | aimer مع المصدر | aimer + infinitive
+intro | بعد aimer وadorer وdétester وpréférer يأتي فعل في المصدر، بلا كلمة بينهما: J'aime lire. | After aimer, adorer, détester and préférer comes an infinitive, with nothing between: J'aime lire.
+sum | J'aime nager. Je préfère rester. وبعض الأفعال: savoir + مصدر = يعرف كيف. | J'aime nager. Je préfère rester. savoir + infinitive = to know how to.
+# J'aime lire. | أحب القراءة | I like reading
+rule | الفعل الثاني لا يتغيّر أبدًا: j'aime nager، elle aime nager، nous aimons nager. | The second verb never changes: j'aime nager, elle aime nager, nous aimons nager.
+rule | نهايات المصدر: -er (parler)، -ir (dormir)، -re (lire). | Infinitive endings: -er (parler), -ir (dormir), -re (lire).
+rule | النفي حول الفعل الأول: Je n'aime pas courir. | The negative goes around the first verb: Je n'aime pas courir.
+- J'aime cuisiner. | أحب الطبخ. | I like cooking.
+- Elle adore voyager. | هي تعشق السفر. | She loves travelling.
+- Il déteste attendre. | هو يكره الانتظار. | He hates waiting.
+- Je n'aime pas courir. | لا أحب الركض. | I don't like running.
+- Nous préférons rester ici. | نفضّل البقاء هنا. | We prefer to stay here.
+> Mes enfants aiment jouer dehors. | أطفالي يحبون اللعب في الخارج. | My children like playing outside.
+> Est-ce que tu aimes prendre des photos ? | هل تحب التقاط الصور؟ | Do you like taking photos?
+? J'aime ___ des livres. | lire / lis / lit | بعد aimer مصدر. | After aimer, an infinitive.
+? Elle adore ___. | danser / danse / dansez | بعد adorer مصدر. | After adorer, an infinitive.
+? Nous détestons ___ en retard. | être / sommes / est | المصدر: être. | The infinitive: être.
+? Il ___ dormir le dimanche. | aime / aimer / aiment | الفعل الأول يتصرّف: il aime. | The first verb is conjugated: il aime.
+? Je ___ attendre. | n'aime pas / aime ne pas / ne aime pas | النفي حول الفعل الأول. | The negative goes around the first verb.
+? Vous préférez ___ ou regarder un film ? | sortir / sortez / sort | بعد préférer مصدر. | After préférer, an infinitive.
+# Je préfère, je sais | أفضّل، أعرف | I prefer, I know how to
+rule | préférer: je préfère، tu préfères، il préfère، لكن nous préférons، vous préférez. | préférer: je préfère, tu préfères, il préfère, but nous préférons, vous préférez.
+rule | المقارنة: Je préfère le thé au café = أفضّل الشاي على القهوة. | To compare: Je préfère le thé au café = I prefer tea to coffee.
+rule | savoir + مصدر = يعرف كيف: Je sais nager. (تعلّمت السباحة) | savoir + infinitive = know how to: Je sais nager. (I can swim)
+- je préfère | أفضّل | I prefer
+- vous préférez | تفضّلون | you prefer
+- Je sais nager. | أعرف السباحة. | I can swim.
+- Il sait conduire. | هو يعرف القيادة. | He can drive.
+- vous savez | تعرفون | you know (how to)
+> Je préfère la mer à la montagne. | أفضّل البحر على الجبل. | I prefer the sea to the mountains.
+> Ma grand-mère ne sait pas conduire. | جدّتي لا تعرف القيادة. | My grandmother can't drive.
+? Je ___ rester à la maison. | préfère / préfères / préférer | je préfère. | je préfère.
+? Nous ___ le train. | préférons / préfèrons / préférez | nous préférons بـ é. | nous préférons with é.
+? Tu ___ nager ? | sais / sait / savez | tu sais. | tu sais.
+? Je préfère le jus ___ thé. | au / que / du | préférer … à: au. | préférer … à: au.
+? Mon fils a six ans et il ___ déjà lire. | sait / peux / savoir | يعرف كيف: il sait. | He knows how to: il sait.
+? Est-ce que vous ___ cuisiner ? | savez / sait / savoir | vous savez. | vous savez.
+
+@lesson G2 | Toujours, souvent, jamais | دائمًا، كثيرًا، أبدًا | Always, often, never
+intro | نقول كم مرة نفعل شيئًا. الكلمة تأتي بعد الفعل، ومع jamais نحتاج ne. | We say how often we do things. The adverb comes after the verb, and jamais needs ne.
+sum | فعل + toujours / souvent / parfois. وne + فعل + jamais. ومرتين في الأسبوع: deux fois par semaine. | Verb + toujours / souvent / parfois. ne + verb + jamais. Twice a week: deux fois par semaine.
+# Je lis souvent. | أقرأ كثيرًا | I often read
+rule | من الأكثر إلى الأقل: toujours، souvent، parfois، rarement، jamais. | From most to least: toujours, souvent, parfois, rarement, jamais.
+rule | المكان: بعد الفعل مباشرة: Il arrive toujours en retard. | Position: right after the verb: Il arrive toujours en retard.
+rule | jamais مع ne وبلا pas: Je ne regarde jamais la télé. | jamais goes with ne and without pas: Je ne regarde jamais la télé.
+- Je mange toujours à midi. | آكل دائمًا عند الظهر. | I always eat at noon.
+- Il nage souvent. | هو يسبح كثيرًا. | He often swims.
+- Elle sort parfois. | هي تخرج أحيانًا. | She sometimes goes out.
+- Je ne sors jamais. | لا أخرج أبدًا. | I never go out.
+- presque toujours | دائمًا تقريبًا | almost always
+> Mon père boit toujours son café sans sucre. | أبي يشرب قهوته دائمًا بلا سكر. | My father always drinks his coffee without sugar.
+> Nous ne mangeons jamais devant la télé. | لا نأكل أبدًا أمام التلفاز. | We never eat in front of the TV.
+? Je ne bois ___ de café, je n'aime pas ça. | jamais / toujours / souvent | لا أحبه: ne … jamais. | I don't like it: ne … jamais.
+? Il ___ joue jamais au foot. | ne / n' / pas | قبل حرف ساكن: ne. | Before a consonant: ne.
+? Elle ___ à la piscine : tous les jours ! | va toujours / toujours va / va jamais | الكلمة بعد الفعل. | The adverb goes after the verb.
+? Une fois par an, c'est ___. | rarement / souvent / toujours | مرة في السنة = نادرًا. | Once a year = rarely.
+? Tu es ___ en retard, tous les matins ! | toujours / jamais / rarement | كل صباح = دائمًا. | Every morning = always.
+? Je n'arrive ___ en retard. | jamais / pas jamais / toujours pas | jamais بلا pas. | jamais without pas.
+# Deux fois par semaine | مرتين في الأسبوع | Twice a week
+rule | العدد + fois + par: une fois par jour، trois fois par mois. | Number + fois + par: une fois par jour, trois fois par mois.
+rule | tous les jours (كل يوم)، toutes les semaines (كل أسبوع). tous مع المذكر وtoutes مع المؤنث. | tous les jours (every day), toutes les semaines (every week). tous for masculine, toutes for feminine.
+rule | le lundi = كل يوم اثنين. lundi = يوم الاثنين هذا فقط. | le lundi = every Monday. lundi = this Monday only.
+- une fois par jour | مرة في اليوم | once a day
+- tous les jours | كل يوم | every day
+- toutes les semaines | كل أسبوع | every week
+- le lundi | كل يوم اثنين | on Mondays
+- chaque matin | كل صباح | every morning
+> Je téléphone à ma mère deux fois par semaine. | أتصل بأمي مرتين في الأسبوع. | I phone my mother twice a week.
+> Le vendredi, nous mangeons en famille. | كل يوم جمعة نأكل مع العائلة. | On Fridays we eat as a family.
+? Je cours trois fois ___ semaine. | par / la / en | fois par semaine. | fois par semaine.
+? Il boit du thé ___ les jours. | tous / toutes / tout | jours مذكر: tous. | jours is masculine: tous.
+? On se voit ___ les semaines. | toutes / tous / toute | semaines مؤنث: toutes. | semaines is feminine: toutes.
+? ___ dimanche, je dors tard, c'est mon habitude. | Le / Un / Ce | عادة كل أحد: le dimanche. | A habit every Sunday: le dimanche.
+? Deux ___ par mois, je vais au théâtre. | fois / heures / temps | مرة = fois. | time(s) = fois.
+? ___ matin, elle fait du yoga. | Chaque / Tous / Toutes | chaque + مفرد. | chaque + singular.
+
+@lesson R1 | Lecture : Le temps libre d'Omar | نص للقراءة: وقت فراغ عمر | Reading: Omar's free time
+intro | عمر يحكي عن أسبوعه: العمل والرياضة والموسيقا والعائلة. | Omar talks about his week: work, sport, music and family.
+sum | فهمنا نص عمر، وصرنا نحكي عن هواياتنا وكم مرة نمارسها. | We understood Omar's text and can say what we do in our free time and how often.
+# La semaine d'Omar | أسبوع عمر | Omar's week
+rule | اقرأ وانتبه إلى كلمات التكرار: كم مرة يفعل كل شيء؟ | Read and watch the frequency words: how often does he do each thing?
+- occupé | مشغول | busy
+- le gymnase | صالة الرياضة | the gym
+- ensemble | معًا | together
+- content | سعيد | happy, pleased
+> Omar est ingénieur et il est très occupé pendant la semaine. | عمر مهندس وهو مشغول جدًا خلال الأسبوع. | Omar is an engineer and is very busy during the week.
+> Mais deux fois par semaine, après le travail, il va au gymnase. | لكن مرتين في الأسبوع يذهب بعد العمل إلى صالة الرياضة. | But twice a week, after work, he goes to the gym.
+> Le jeudi soir, il joue de l'oud avec trois amis. | مساء كل خميس يعزف على العود مع ثلاثة أصدقاء. | On Thursday evenings he plays the oud with three friends.
+> Ils ne jouent pas très bien, mais ils adorent ça ! | لا يعزفون جيدًا جدًا، لكنهم يعشقون ذلك! | They don't play very well, but they love it!
+> Le vendredi, toute la famille mange chez sa grand-mère. | كل جمعة تأكل العائلة كلها عند جدّته. | On Fridays the whole family eats at his grandmother's.
+> Omar ne regarde jamais la télé : il préfère lire ou marcher. | عمر لا يشاهد التلفاز أبدًا: يفضّل القراءة أو المشي. | Omar never watches TV: he prefers to read or walk.
+? Omar est ___. | ingénieur / médecin / musicien | Omar est ingénieur. | Omar est ingénieur.
+? Il va au gymnase ___ fois par semaine. | deux / trois / une | deux fois par semaine. | deux fois par semaine.
+? Le jeudi soir, il joue ___. | de l'oud / au foot / du piano | il joue de l'oud. | il joue de l'oud.
+? Ses amis et lui jouent ___. | avec plaisir / très bien / rarement ensemble | ils adorent ça. | ils adorent ça.
+? Le vendredi, il mange chez ___. | sa grand-mère / ses amis / son oncle | chez sa grand-mère. | chez sa grand-mère.
+? Il ne regarde ___ la télé. | jamais / souvent / toujours | ne regarde jamais. | ne regarde jamais.
+# Raconter sa semaine | نحكي عن أسبوعنا | Telling your week
+rule | امزج اليوم مع النشاط وكم مرة: Le lundi, je nage. Je lis tous les soirs. | Mix the day, the activity and how often: Le lundi, je nage. Je lis tous les soirs.
+rule | chez + شخص = في بيت: chez ma grand-mère. | chez + person = at someone's place: chez ma grand-mère.
+- chez ma grand-mère | عند جدّتي | at my grandmother's
+- toute la famille | العائلة كلها | the whole family
+- pendant la semaine | خلال الأسبوع | during the week
+- après le travail | بعد العمل | after work
+> Après le travail, je vais au gymnase. | بعد العمل أذهب إلى صالة الرياضة. | After work, I go to the gym.
+> Je suis très occupée pendant la semaine. | أنا مشغولة جدًا خلال الأسبوع. | I'm very busy during the week.
+? On mange ___ mes parents le vendredi. | chez / à / dans | مع الأشخاص: chez. | With people: chez.
+? Ma sœur est très ___ cette semaine. | occupée / occupé / occupés | sœur مؤنث: occupée. | sœur is feminine: occupée.
+? ___ la famille est là ! | Toute / Tout / Tous | famille مؤنث مفرد: toute. | famille is feminine singular: toute.
+? Il ___ marcher. | préfère / préférer / préfères | il préfère. | il préfère.
+? Elle joue ___ violon. | du / au / de la | آلة مذكر: du. | A masculine instrument: du.
+
+@lesson Q1 | Révision : unité 10 | مراجعة الوحدة 10 | Review: unit 10
+intro | مراجعة الهوايات، وaimer مع المصدر، وكلمات التكرار. | Review of hobbies, aimer + infinitive and frequency words.
+sum | راجعنا الوحدة 10. التالي: المدينة والطريق. | Unit 10 reviewed. Next: the town and directions.
+words
+# Aimer, jouer, faire | aimer وjouer وfaire | aimer, jouer and faire
+rule | aimer + مصدر. لعبة: jouer à. آلة: jouer de. نشاط: faire de. | aimer + infinitive. A game: jouer à. An instrument: jouer de. An activity: faire de.
+- J'aime nager. | أحب السباحة. | I like swimming.
+- jouer aux échecs | يلعب الشطرنج | to play chess
+- faire de la danse | يمارس الرقص | to do dance
+- Je ne perds jamais. | لا أخسر أبدًا. | I never lose.
+> Hugo joue au tennis une fois par semaine. | هوغو يلعب التنس مرة في الأسبوع. | Hugo plays tennis once a week.
+> Nous aimons écouter de la musique arabe. | نحب الاستماع إلى الموسيقا العربية. | We like listening to Arabic music.
+? Elle aime ___ de la guitare. | jouer / joue / jouez | بعد aimer مصدر. | After aimer, an infinitive.
+? Je fais ___ sport le matin. | du / au / de la | faire du sport. | faire du sport.
+? Ils jouent ___ basket. | au / du / de | لعبة: au. | A game: au.
+? Je ne mange ___ de viande, je suis végétarien. | jamais / toujours / parfois | نباتي: أبدًا. | Vegetarian: never.
+? Il va au cinéma une fois ___ mois. | par / en / le | une fois par mois. | une fois par mois.
+? Tu ___ le thé ou le café ? | préfères / préfère / préférez | tu préfères. | tu préfères.
+? Je n'aime pas perdre. – Moi non ___ ! | plus / aussi / jamais | بعد النفي: non plus. | After a negative: non plus.
+? Toutes les ___, je téléphone à ma tante. | semaines / jours / mois | toutes مؤنث: semaines. | toutes is feminine: semaines.

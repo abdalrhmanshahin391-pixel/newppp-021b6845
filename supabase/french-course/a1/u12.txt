@@ -1,0 +1,209 @@
+@unit 12 | يومي من الصبح للمسا | My day from morning to night
+
+@words W1 | روتين اليوم | Daily routine
+se réveiller | يستيقظ | to wake up | Il est difficile de se réveiller tôt. | من الصعب الاستيقاظ مبكرًا. | It's hard to wake up early. | ⏰
+se lever | ينهض من السرير | to get up | Il doit se lever à six heures. | يجب أن ينهض في السادسة. | He has to get up at six. | 🛏️
+se laver | يغتسل | to wash | On va se laver. | سنغتسل. | We're going to wash. | 🧼
+s'habiller | يلبس ثيابه | to get dressed | Elle va s'habiller. | هي ستلبس ثيابها. | She's going to get dressed. | 👗
+se brosser | يفرّش، ينظّف بالفرشاة | to brush | Il va se brosser les dents. | سينظّف أسنانه. | He's going to brush his teeth. | 🪥
+se dépêcher | يستعجل | to hurry | Il faut se dépêcher ! | يجب أن نستعجل! | We have to hurry! | 🏃
+se reposer | يرتاح | to rest | Elle doit se reposer. | يجب أن ترتاح. | She has to rest. | 😌
+se coucher | يذهب إلى النوم | to go to bed | Il aime se coucher tôt. | يحب أن ينام مبكرًا. | He likes going to bed early. | 🌙
+le réveil | المنبّه | alarm clock | Le réveil sonne à sept heures. | يرنّ المنبّه في السابعة. | The alarm rings at seven. | ⏰
+une douche | دش | shower | Je prends une douche le soir. | آخذ دشًا في المساء. | I take a shower in the evening. | 🚿
+les dents | الأسنان | teeth | Mes dents sont blanches. | أسناني بيضاء. | My teeth are white. | 🦷
+le petit-déjeuner | الفطور | breakfast | Je prépare le petit-déjeuner. | أحضّر الفطور. | I'm making breakfast. | 🥐
+* Je me {lève} à sept heures. | أنهض في السابعة. | I get up at seven.
+* Tu te {couches} à quelle heure ? | متى تذهب إلى النوم؟ | What time do you go to bed?
+* Elle se {brosse} les dents. | هي تنظّف أسنانها. | She brushes her teeth.
+* Nous nous {dépêchons}, le bus arrive ! | نستعجل، الحافلة تصل! | We're hurrying, the bus is coming!
+* Je prends une {douche} tous les matins. | آخذ دشًا كل صباح. | I take a shower every morning.
+* Le dimanche, on se {repose}. | يوم الأحد نرتاح. | On Sundays we rest.
+
+@lesson S1 | Ma journée | يومي | My day
+intro | نحكي عن يومنا من الاستيقاظ إلى النوم، مع الساعة. | We tell our day from waking up to going to bed, with times.
+sum | Je me lève à sept heures, je prends une douche, puis je vais au travail. | Je me lève à sept heures, je prends une douche, puis je vais au travail.
+# Le matin | الصباح | In the morning
+rule | أفعال الروتين معها me: Je me réveille، je me lève، je me lave، je m'habille. | Routine verbs come with me: Je me réveille, je me lève, je me lave, je m'habille.
+rule | المدة: de sept heures à huit heures (من السابعة إلى الثامنة). | From … to …: de sept heures à huit heures.
+- Je me réveille. | أستيقظ. | I wake up.
+- Je me lève. | أنهض. | I get up.
+- Je prends une douche. | آخذ دشًا. | I take a shower.
+- Je m'habille. | ألبس ثيابي. | I get dressed.
+- Je pars au travail. | أذهب إلى العمل. | I leave for work.
+> Je me réveille à six heures et demie. | أستيقظ في السادسة والنصف. | I wake up at half past six.
+> Je prends mon petit-déjeuner avec mes enfants. | آخذ فطوري مع أطفالي. | I have breakfast with my children.
+? Je ___ lève à sept heures. | me / te / se | مع je: me. | With je: me.
+? Je m'___ : une chemise et un pantalon. | habille / lave / lève | ملابس: je m'habille. | Clothes: je m'habille.
+? Je prends une ___ avec de l'eau chaude. | douche / journée / dent | الماء الساخن: une douche. | Hot water: une douche.
+? D'abord, je me réveille, ___ je me lève. | puis / avant / pourquoi | الترتيب: puis. | In order: puis.
+? Je travaille ___ neuf heures à midi. | de / à / dans | de … à … | de … à …
+? Le réveil ___ à six heures. | sonne / dort / mange | المنبّه يرنّ: sonne. | An alarm rings: sonne.
+# Le soir | المساء | In the evening
+rule | tôt (مبكرًا) وtard (متأخرًا): Je me couche tôt. | tôt (early) and tard (late): Je me couche tôt.
+rule | avant (قبل) وaprès (بعد): Avant le dîner, je fais mes devoirs. | avant (before) and après (after): Avant le dîner, je fais mes devoirs.
+- Je rentre à la maison. | أعود إلى البيت. | I go home.
+- Je fais mes devoirs. | أعمل واجباتي. | I do my homework.
+- Je dîne en famille. | أتعشّى مع العائلة. | I have dinner with my family.
+- Je me couche tard. | أنام متأخرًا. | I go to bed late.
+- Je m'endors vite. | أغفو بسرعة. | I fall asleep quickly.
+> Après le dîner, je lis un peu. | بعد العشاء أقرأ قليلًا. | After dinner I read a little.
+> Je me couche à onze heures. | أذهب إلى النوم في الحادية عشرة. | I go to bed at eleven.
+? Je me couche ___, à neuf heures. | tôt / tard / jamais | التاسعة = مبكرًا. | Nine o'clock = early.
+? ___ le dîner, je fais la vaisselle. | Après / Dans / Entre | الصحون بعد العشاء. | The dishes come after dinner.
+? Le soir, je ___ mes devoirs. | fais / fait / prends | faire ses devoirs. | faire ses devoirs.
+? Je ___ couche à minuit. | me / m' / se | je me couche. | je me couche.
+? On ___ en famille à vingt heures. | dîne / dînons / dîner | on dîne. | on dîne.
+? Je suis fatigué, je m'___ vite. | endors / endort / habille | je m'endors. | je m'endors.
+
+@words W2 | أعمال البيت والدراسة | Housework and studying
+le ménage | تنظيف البيت | housework | On fait le ménage le samedi. | ننظّف البيت يوم السبت. | We do the housework on Saturday. | 🧹
+la vaisselle | غسيل الصحون | the dishes | C'est toi qui fais la vaisselle ? | هل أنت من يغسل الصحون؟ | Are you doing the dishes? | 🍽️
+la lessive | غسيل الملابس | laundry | Mon mari fait la lessive. | زوجي يغسل الملابس. | My husband does the laundry. | 🧺
+la poubelle | سلة القمامة | rubbish bin | Sors la poubelle, s'il te plaît. | أخرج القمامة من فضلك. | Take out the rubbish, please. | 🗑️
+ranger | يرتّب | to tidy | Je dois ranger ma chambre. | يجب أن أرتّب غرفتي. | I have to tidy my room. | 📦
+nettoyer | ينظّف | to clean | Il faut nettoyer la cuisine. | يجب تنظيف المطبخ. | We need to clean the kitchen. | 🧽
+les devoirs | الواجبات | homework | Les devoirs sont difficiles. | الواجبات صعبة. | The homework is difficult. | 📝
+un cours | درس، حصة | class, lesson | J'ai un cours à dix heures. | عندي درس في العاشرة. | I have a class at ten. | 🎓
+une pause | استراحة | break | On fait une pause ? | نأخذ استراحة؟ | Shall we take a break? | ☕
+finir | ينهي | to finish | Je vais finir ce travail. | سأنهي هذا العمل. | I'm going to finish this work. | 🏁
+choisir | يختار | to choose | Tu peux choisir un livre. | يمكنك اختيار كتاب. | You can choose a book. | 👆
+en avance | مبكرًا عن الموعد | early, ahead of time | Je suis en avance. | وصلت قبل الموعد. | I'm early. | ⏳
+* Qui fait la {vaisselle} ce soir ? | من يغسل الصحون هذا المساء؟ | Who is doing the dishes tonight?
+* Je {range} ma chambre le vendredi. | أرتّب غرفتي يوم الجمعة. | I tidy my room on Fridays.
+* Le cours {finit} à midi. | الدرس ينتهي عند الظهر. | The class finishes at noon.
+* Nous faisons une {pause} de dix minutes. | نأخذ استراحة عشر دقائق. | We take a ten-minute break.
+* Elle {choisit} une robe bleue. | هي تختار فستانًا أزرق. | She chooses a blue dress.
+* J'ai beaucoup de {devoirs} aujourd'hui. | عندي واجبات كثيرة اليوم. | I have a lot of homework today.
+
+@lesson G1 | Les verbes pronominaux | الأفعال المنعكسة | Reflexive verbs
+intro | بعض الأفعال معها ضمير صغير يعود على الفاعل: je me lave = أغسل نفسي. الضمير يتغيّر مع الشخص. | Some verbs carry a small pronoun that points back to the subject: je me lave = I wash (myself). It changes with the person.
+sum | je me، tu te، il se، nous nous، vous vous، ils se. والنفي: Je ne me lève pas. | je me, tu te, il se, nous nous, vous vous, ils se. Negative: Je ne me lève pas.
+# je me lève, tu te lèves | أنهض، تنهض | I get up, you get up
+rule | je me lave، tu te laves، il se lave، nous nous lavons، vous vous lavez، ils se lavent. | je me lave, tu te laves, il se lave, nous nous lavons, vous vous lavez, ils se lavent.
+rule | قبل حرف علة أو h: m'، t'، s': je m'habille، il s'appelle. | Before a vowel or h: m', t', s': je m'habille, il s'appelle.
+rule | se lever يأخذ è: je me lève، لكن nous nous levons. | se lever takes è: je me lève, but nous nous levons.
+- je me lève | أنهض | I get up
+- tu te lèves | تنهض | you get up
+- il se lève | هو ينهض | he gets up
+- nous nous levons | ننهض | we get up
+- vous vous levez | تنهضون | you get up (plural)
+- ils se lèvent | هم ينهضون | they get up
+> Mon fils se réveille toujours tôt. | ابني يستيقظ دائمًا مبكرًا. | My son always wakes up early.
+> Nous nous couchons à dix heures. | ننام في العاشرة. | We go to bed at ten.
+? Tu ___ réveilles à quelle heure ? | te / me / se | tu te. | tu te.
+? Elle ___ repose le dimanche. | se / te / la | elle se. | elle se.
+? Nous ___ couchons tard. | nous / se / vous | nous nous. | nous nous.
+? Vous ___ levez tôt ? | vous / nous / se | vous vous. | vous vous.
+? Les enfants ___ avant le dîner. | se lavent / se lave / laves | ils se lavent. | ils se lavent.
+? Il ___ en noir. | s'habille / se habille / m'habille | قبل h: s'habille. | Before h: s'habille.
+# Je ne me lève pas tôt. | لا أنهض مبكرًا | I don't get up early
+rule | النفي: ne + ضمير + فعل + pas: Je ne me lève pas. Il ne se rase pas. | Negative: ne + pronoun + verb + pas: Je ne me lève pas. Il ne se rase pas.
+rule | بعد فعل آخر الضمير قبل المصدر: Je veux me reposer. Tu dois te lever. | After another verb the pronoun goes before the infinitive: Je veux me reposer. Tu dois te lever.
+rule | السؤال: Est-ce que tu te lèves tôt ? | Question: Est-ce que tu te lèves tôt ?
+- Je ne me lève pas. | لا أنهض. | I don't get up.
+- Il ne se repose jamais. | هو لا يرتاح أبدًا. | He never rests.
+- Je veux me reposer. | أريد أن أرتاح. | I want to rest.
+- Tu dois te dépêcher. | يجب أن تستعجل. | You have to hurry.
+- On va se promener. | سنتمشّى. | We're going for a walk.
+> Le samedi, je ne me lève pas tôt. | يوم السبت لا أنهض مبكرًا. | On Saturdays I don't get up early.
+> Vous devez vous coucher avant minuit. | يجب أن تناموا قبل منتصف الليل. | You have to go to bed before midnight.
+? Je ne ___ pas à six heures. | me lève / lève me / lève | الضمير قبل الفعل. | The pronoun goes before the verb.
+? Elle ne ___ jamais. | se repose / repose se / me repose | الضمير قبل الفعل: se. | The pronoun goes before the verb: se.
+? Je veux ___. | me reposer / se reposer / me repose | مع je: me + مصدر. | With je: me + infinitive.
+? Nous allons ___ promener. | nous / se / vous | مع nous: nous. | With nous: nous.
+? Tu dois ___ dépêcher ! | te / se / me | مع tu: te. | With tu: te.
+? Est-ce qu'il ___ rase tous les jours ? | se / le / me | il se. | il se.
+
+@lesson G2 | Finir, choisir : les verbes en -ir | أفعال -ir مثل finir | -ir verbs like finir
+intro | مجموعة كبيرة من الأفعال تنتهي بـ -ir وتأخذ -iss- في الجمع: nous finissons. | A big group of verbs ends in -ir and takes -iss- in the plural: nous finissons.
+sum | je finis، tu finis، il finit، nous finissons، vous finissez، ils finissent. | je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent.
+# je finis, nous finissons | أنهي، ننهي | I finish, we finish
+rule | المفرد: -is، -is، -it. الجمع: -issons، -issez، -issent. | Singular: -is, -is, -it. Plural: -issons, -issez, -issent.
+rule | مثل finir: choisir (يختار)، réussir (ينجح)، remplir (يملأ)، grandir (يكبر). | Like finir: choisir (choose), réussir (succeed), remplir (fill), grandir (grow up).
+- je finis | أنهي | I finish
+- il finit | هو ينهي | he finishes
+- nous finissons | ننهي | we finish
+- vous choisissez | تختارون | you choose
+- ils réussissent | هم ينجحون | they succeed
+> Je finis le travail à cinq heures. | أنهي العمل في الخامسة. | I finish work at five.
+> Les enfants grandissent vite ! | الأطفال يكبرون بسرعة! | Children grow up fast!
+? Je ___ à midi. | finis / finit / finissent | je finis. | je finis.
+? Le cours ___ à une heure. | finit / finis / finir | il finit. | il finit.
+? Nous ___ un film. | choisissons / choisons / choisissez | nous: -issons. | nous: -issons.
+? Vous ___ quand ? | finissez / finez / finissent | vous: -issez. | vous: -issez.
+? Elles ___ toujours leurs examens. | réussissent / réussit / réussissons | elles: -issent. | elles: -issent.
+? Tu ___ quel dessert ? | choisis / choisit / choisir | tu choisis. | tu choisis.
+# Je suis en train de… | أنا الآن أفعل… | I'm in the middle of…
+rule | المضارع الفرنسي يعني «أعمل الآن» و«أعمل عادة»: Je travaille. | The French present means both “I'm working” and “I work”: Je travaille.
+rule | للتأكيد على «الآن»: être en train de + مصدر: Je suis en train de manger. | To stress “right now”: être en train de + infinitive: Je suis en train de manger.
+rule | قبل حرف علة: en train d': Elle est en train d'écrire. | Before a vowel: en train d': Elle est en train d'écrire.
+- Je travaille. | أعمل. / أعمل الآن. | I work. / I'm working.
+- en ce moment | في هذه الفترة، الآن | at the moment
+- Il est en train de dormir. | هو نائم الآن. | He is sleeping (right now).
+- Je suis en train d'étudier. | أنا أدرس الآن. | I'm studying (right now).
+> Ne fais pas de bruit, le bébé est en train de dormir. | لا تعمل ضجة، الطفل نائم الآن. | Don't make noise, the baby is sleeping.
+> En ce moment, je lis un livre français. | في هذه الفترة أقرأ كتابًا فرنسيًا. | At the moment I'm reading a French book.
+? Je suis en train ___ travailler. | de / à / pour | en train de. | en train de.
+? Elle est en train ___ un message. | d'écrire / de écrire / écrire | قبل حرف علة: d'. | Before a vowel: d'.
+? Nous ___ en train de manger. | sommes / avons / allons | être en train de. | être en train de.
+? Il est en train de ___ la cuisine. | nettoyer / nettoie / nettoyez | بعد de مصدر. | After de, an infinitive.
+? En ce ___, j'apprends à conduire. | moment / heure / temps | en ce moment. | en ce moment.
+? Chut ! Papa ___ en train de téléphoner. | est / a / fait | il est en train de. | il est en train de.
+
+@lesson R1 | Lecture : Deux sœurs | نص للقراءة: أختان | Reading: Two sisters
+intro | سارة وندى أختان تسكنان معًا، لكن يومهما مختلف تمامًا. | Sara and Nada are sisters who live together, but their days are completely different.
+sum | فهمنا الفرق بين الأختين، وصرنا نقارن بين يومين بـ mais. | We understood how the sisters differ and can compare two days with mais.
+# Sara et Nada | سارة وندى | Sara and Nada
+rule | اقرأ واكتب جدولًا صغيرًا: ماذا تفعل سارة صباحًا؟ وماذا تفعل ندى؟ | Read and make a small table: what does Sara do in the morning? And Nada?
+- tout de suite | فورًا | right away
+- jusqu'à | حتى | until
+- le silence | الهدوء، الصمت | silence
+- différent | مختلف | different
+> Sara et Nada sont sœurs et elles habitent ensemble, mais elles sont très différentes. | سارة وندى أختان تسكنان معًا، لكنهما مختلفتان جدًا. | Sara and Nada are sisters and live together, but they are very different.
+> Sara se lève à six heures. Elle fait du yoga, puis elle s'habille tout de suite. | سارة تنهض في السادسة. تمارس اليوغا ثم تلبس فورًا. | Sara gets up at six. She does yoga, then gets dressed right away.
+> Nada, elle, dort jusqu'à dix heures, parce qu'elle travaille le soir. | أما ندى فتنام حتى العاشرة لأنها تعمل مساءً. | Nada sleeps until ten, because she works in the evening.
+> À midi, Sara est au bureau et Nada prend son petit-déjeuner ! | عند الظهر تكون سارة في المكتب وندى تأخذ فطورها! | At noon Sara is at the office and Nada is having breakfast!
+> Le soir, Sara se couche à dix heures, et Nada rentre à minuit. | مساءً تنام سارة في العاشرة، وتعود ندى في منتصف الليل. | In the evening Sara goes to bed at ten, and Nada comes home at midnight.
+> Mais le vendredi, elles finissent le ménage ensemble et elles rient beaucoup. | لكن يوم الجمعة تنهيان تنظيف البيت معًا وتضحكان كثيرًا. | But on Fridays they finish the housework together and laugh a lot.
+? Sara se lève à ___ heures. | six / dix / huit | Sara se lève à six heures. | Sara se lève à six heures.
+? Le matin, Sara fait ___. | du yoga / du vélo / le ménage | Elle fait du yoga. | Elle fait du yoga.
+? Nada dort tard parce qu'elle ___. | travaille le soir / est malade / étudie le matin | elle travaille le soir. | elle travaille le soir.
+? À midi, Nada prend ___. | son petit-déjeuner / son dîner / une douche | Nada prend son petit-déjeuner. | Nada prend son petit-déjeuner.
+? Nada rentre à ___. | minuit / midi / dix heures | Nada rentre à minuit. | Nada rentre à minuit.
+? Elles font le ménage ___. | le vendredi / le dimanche / tous les jours | le vendredi. | le vendredi.
+# Comparer deux journées | المقارنة بين يومين | Comparing two days
+rule | للمقارنة نستعمل mais، وللسبب parce que. | We use mais to compare and parce que to give a reason.
+rule | jusqu'à + وقت = حتى: Il dort jusqu'à midi. | jusqu'à + time = until: Il dort jusqu'à midi.
+- jusqu'à midi | حتى الظهر | until noon
+- parce que | لأن | because
+- ensemble | معًا | together
+- Elles rient. | هما تضحكان. | They laugh.
+> Je dors jusqu'à neuf heures le samedi. | أنام حتى التاسعة يوم السبت. | I sleep until nine on Saturdays.
+> Il se couche tôt parce qu'il est fatigué. | ينام مبكرًا لأنه متعب. | He goes to bed early because he's tired.
+? Elle dort ___ dix heures. | jusqu'à / pendant / entre | jusqu'à = حتى. | jusqu'à = until.
+? Je me couche tôt ___ je me lève à cinq heures. | parce que / mais / où | السبب: parce que. | A reason: parce que.
+? Ils ___ souvent ensemble. | rient / rit / ris | ils rient. | ils rient.
+? Ma sœur est ___ de moi. | différente / différent / différents | sœur مؤنث. | sœur is feminine.
+? Nous ___ le ménage à midi. | finissons / finons / finissent | nous finissons. | nous finissons.
+
+@lesson Q1 | Révision : unité 12 | مراجعة الوحدة 12 | Review: unit 12
+intro | مراجعة الروتين اليومي، والأفعال المنعكسة، وأفعال -ir. | Review of daily routine, reflexive verbs and -ir verbs.
+sum | راجعنا الوحدة 12. التالي: الطقس والملابس والصفات. | Unit 12 reviewed. Next: weather, clothes and adjectives.
+words
+# Se lever, finir | أفعال اليوم | se lever, finir
+rule | الضمير يتبع الفاعل: je me، tu te، il se، nous nous، vous vous، ils se. | The pronoun follows the subject: je me, tu te, il se, nous nous, vous vous, ils se.
+- Je me repose. | أرتاح. | I'm resting.
+- Nous finissons tard. | ننتهي متأخرين. | We finish late.
+- Tu te dépêches ? | هل تستعجل؟ | Are you hurrying?
+- Ils ne se lavent pas. | هم لا يغتسلون. | They don't wash.
+> Mes parents se lèvent tous les jours à cinq heures. | والداي ينهضان كل يوم في الخامسة. | My parents get up every day at five.
+> Vous choisissez le film et je prépare le thé. | أنتم تختارون الفيلم وأنا أحضّر الشاي. | You choose the film and I make the tea.
+? Je ___ brosse les dents deux fois par jour. | me / te / se | je me. | je me.
+? Il ne ___ pas avant dix heures. | se lève / lève se / se lever | الضمير قبل الفعل. | The pronoun goes before the verb.
+? Vous ___ le ménage à quelle heure ? | finissez / finez / finissons | vous finissez. | vous finissez.
+? Nous voulons ___ reposer un peu. | nous / se / me | مع nous: nous. | With nous: nous.
+? Après le repas, on fait la ___. | vaisselle / lessive / douche | الصحون = la vaisselle. | Dishes = la vaisselle.
+? Elles ___ Sara et Nada. | s'appellent / se appellent / appellent se | قبل حرف علة: s'. | Before a vowel: s'.
+? Je suis en train ___ mes devoirs. | de faire / faire / à faire | en train de + مصدر. | en train de + infinitive.
+? Le matin, le ___ sonne à six heures. | réveil / lit / cours | المنبّه يرنّ. | The alarm rings.
