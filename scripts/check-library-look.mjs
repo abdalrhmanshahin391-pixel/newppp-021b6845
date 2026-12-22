@@ -451,7 +451,10 @@ try {
         console.log(`PREVIEW ${name}-paid-sheet ${jpg.toString("base64")}`);
       }
       await page.locator(".bk-sheet .bk-btn.is-primary").click();
-      await page.waitForURL(/\/checkout\?.*book=woerter_alltag/);
+      // Nobody is signed in here: signing in comes first, then the checkout of this very book.
+      await page.waitForURL(
+        (url) => url.searchParams.get("next") === "/checkout?book=woerter_alltag",
+      );
       assert.deepEqual(errors, [], `${name}: page errors`);
       assert.deepEqual(remote, [], `${name}: remote requests`);
       await page.close();

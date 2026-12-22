@@ -1226,7 +1226,7 @@ there are no buttons.
 - **The price is the one difference:** a white paper tag, cut to a point with a hole, over the outer
   edge of the cover (18px bold figures; it lifts with the book). A bought book's tag is a tick and
   «Yours». Under the title: the Arabic name, then one line, «Pay once, keep it», «Open it any time» or
-  «Opens with your plan». A book that is not locked yet has no tag, even when a price is set, so no
+  «With your plan». A book that is not locked yet has no tag, even when a price is set, so no
   price shows for something that is not sold; none is ever made up. The book's window shows the price
   and «Buy the book» in place of the reading buttons.
 - **Covers without words** (`scripts/german-vocab-books/build_covers.mjs`): woven cloth (green, blue,

@@ -482,10 +482,7 @@ export function LibraryPage({
   const remove = t("Remove", "شيل");
 
   return (
-    <div
-      className="lb lb-dark min-h-screen text-[var(--lb-ink)]"
-      ref={pageRef}
-    >
+    <div className="lb lb-dark min-h-screen text-[var(--lb-ink)]" ref={pageRef}>
       <SiteHeader />
       <div className="lb-top" data-ways={ways || undefined} dir={ui === "ar" ? "rtl" : "ltr"}>
         {ways && (

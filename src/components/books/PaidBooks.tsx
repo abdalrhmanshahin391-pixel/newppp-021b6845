@@ -79,7 +79,7 @@ export function PaidNote({ ui, state }: { ui: Ui; state: OfferState }) {
         ? t("Pay once, keep it", "بتدفع مرة وبيضل إلك")
         : state === "yours"
           ? t("Open it any time", "افتحه أي وقت")
-          : t("Opens with your plan", "بيفتح مع اشتراكك")}
+          : t("With your plan", "بيفتح مع اشتراكك")}
     </span>
   );
 }
