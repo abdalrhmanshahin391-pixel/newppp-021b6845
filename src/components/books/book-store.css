@@ -98,8 +98,15 @@
 .bs-book .bk-ground {
   display: none;
 }
+/* Names and their translation line up on the page's own side, whatever language each is in. */
 .bs-body {
   min-width: 0;
+}
+.bs-body :is(.bs-name, .bs-alt) {
+  text-align: left;
+}
+[dir="rtl"] .bs-body :is(.bs-name, .bs-alt) {
+  text-align: right;
 }
 .lb .bk-page .bs-name {
   color: #fff;
@@ -136,6 +143,9 @@
   gap: 12px 16px;
   margin-top: 18px;
 }
+.lb .bs-act .bk-btn {
+  white-space: nowrap;
+}
 .bs-price {
   color: #fff;
   font-size: 26px;
@@ -171,6 +181,12 @@
 @media (hover: hover) {
   .bs-book:hover .bk-book {
     transform: rotateY(0) translateY(-4px);
+  }
+}
+@media (max-width: 1099px) {
+  .lb .bs-act .bk-btn {
+    padding-inline: 18px;
+    font-size: 15px;
   }
 }
 @media (min-width: 700px) {

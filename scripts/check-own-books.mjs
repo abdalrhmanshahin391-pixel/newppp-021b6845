@@ -174,6 +174,19 @@ try {
     );
 
   try {
+    // One visit to each screen that is not counted: Vite's server prepares the packages as it meets
+    // them and reloads the page meanwhile, which the published site never does.
+    for (const [user, book, sign] of [
+      [USERS.subscriber, BOOKS.open, ".bkr-stage canvas, .bkr-stage img"],
+      [USERS.subscriber, BOOKS.locked, 'a[href*="/checkout"]'],
+      [USERS.buyer, BOOKS.open, '[data-service-lock="page"]'],
+    ]) {
+      const { page, context } = await open(SCREENS[0][1], user, book);
+      await page.locator(sign).first().waitFor({ timeout: 120_000 });
+      await page.waitForTimeout(3000);
+      await context.close();
+    }
+
     for (const [name, screen] of SCREENS) {
       for (const [who, book, what] of [
         ["subscriber", "open", "a subscriber, not locked"],
