@@ -507,6 +507,21 @@ function buildWords(unit, block, level) {
   };
 }
 
+/**
+ * A question's reason, Arabic then English; one line when it is only French. The quiz shows it as
+ * plain text, where an arrow between two French words runs left to right even in an Arabic line.
+ */
+function reasonLines(ar, en) {
+  if (!/[\u0600-\u06ff]/.test(ar)) return en;
+  const arabic = ar.replace(/ ← /g, (arrow, at) => {
+    const before = ar.slice(0, at).match(/[\u0600-\u06ffA-Za-zÀ-ÿœŒ](?=[^\u0600-\u06ffA-Za-zÀ-ÿœŒ]*$)/)?.[0];
+    const after = ar.slice(at + 3).match(/[\u0600-\u06ffA-Za-zÀ-ÿœŒ]/)?.[0];
+    const latin = (letter) => letter && !/[\u0600-\u06ff]/.test(letter);
+    return latin(before) && latin(after) ? " → " : arrow;
+  });
+  return `${arabic}\n${en}`;
+}
+
 /** An exercises stop: the written questions of some lessons, marked one by one (a quiz stop). */
 function buildQuiz(unit, level, code, ar, questions) {
   const title = `${level.toUpperCase()}-U${pad(unit.no)}-${code} · ${ar}`;
@@ -520,8 +535,8 @@ function buildQuiz(unit, level, code, ar, questions) {
         body,
         is_correct: body === q.options[0],
       })),
-      // Arabic line, then the English line: the page shows the learner's own (quiz-explanation.ts).
-      explanation: `${q.ar}\n${q.en}`,
+      // Arabic line, then the English line: the page shows the learner's own (path-titles-en.ts).
+      explanation: reasonLines(q.ar, q.en),
     })),
   };
 }

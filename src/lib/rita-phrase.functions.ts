@@ -43,8 +43,8 @@ function phrasePrompt(learner: "ar" | "en" | undefined, learning: "fr" | undefin
   return prompt
     .replace("learners of German and English", "learners of French")
     .replace("learners of German", "learners of French")
-    .replace('"lang":"de"|"en"|"other"', '"lang":"fr"|"en"|"other"')
-    .replace("(de = German, en = English)", "(fr = French, en = English)")
+    .replace('"lang":"de"|"en"|"other"', '"lang":"en"|"other"')
+    .replace("(de = German, en = English)", "(en = English, other = French or anything else)")
     .replace("Guten Morgen -> غوتن مورغن", "Bonjour -> بونجور")
     .replace("Guten Morgen -> GOO-ten MOR-gen", "Bonjour -> bohn-ZHOOR");
 }

@@ -109,7 +109,7 @@ export const supabase={from:chain,
   if(name==='answer_path_quiz')return {data:{answer:q[args.p_index].options.findIndex(o=>o.is_correct),explanation:q[args.p_index].explanation},error:null};
   return {data:null,error:null};},
  auth:{getSession:async()=>({data:{session:null}}),getUser:async()=>({data:{user:null}}),onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}})}};`,
-  "@/integrations/supabase/lazy": `export const getLegacySupabase=async()=>(await import('@/integrations/supabase/legacy-client')).supabase;`,
+  "@/integrations/supabase/lazy": `import {supabase} from '@/integrations/supabase/legacy-client';export const getLegacySupabase=async()=>supabase;export const getSupabase=async()=>supabase;export const preloadSupabase=()=>{};`,
   "@/hooks/useServiceAccess": `export const useServiceAccess=()=>({loading:false,locked:false,data:null});`,
   "@/hooks/useLearningLanguage": `
 const FR={code:'fr',name_en:'French',name_native:'Français',name_ar:'الفرنسية',direction:'ltr',speech_code:'fr',flag_country:'fr',voice_enabled:false,enabled:true,sort:30};
@@ -182,6 +182,15 @@ const bundle = await build({
           path: args.path.startsWith("@/") ? src(args.path) : resolve(args.resolveDir, args.path),
           namespace: "server",
         }));
+        // Workers and files asked for by address are not needed on these pages.
+        b.onResolve({ filter: /\?(url|worker|raw)$/ }, (args) => ({
+          path: args.path,
+          namespace: "address",
+        }));
+        b.onLoad({ filter: /.*/, namespace: "address" }, () => ({
+          contents: 'export default "";',
+          loader: "js",
+        }));
         b.onLoad({ filter: /.*/, namespace: "fixture" }, (args) => ({
           contents: FIXTURES[args.path],
           loader: "tsx",
@@ -203,7 +212,7 @@ const bundle = await build({
             contents: [...names]
               .map((name) =>
                 name === "explainPhrase"
-                  ? `export const explainPhrase=async()=>({ok:true,explanation:{lang:'fr',translation_ar:window.__lang==='en'?'hello':'مرحبًا',pronunciation_ar:'',tip_ar:''}});`
+                  ? `export const explainPhrase=async()=>({ok:true,explanation:{lang:'other',translation_ar:window.__lang==='en'?'hello':'مرحبًا',pronunciation_ar:'',tip_ar:''}});`
                   : `export const ${name}=async()=>null;`,
               )
               .join("\n"),

@@ -155,7 +155,7 @@ export function cleanStopWord(raw: unknown, language: string): StopWord | null {
   let article: Article | null = null;
   if (language === "de") {
     const given = text(row.article, 3).toLowerCase();
-    if (ARTICLES.includes(given as Article)) article = given as Article;
+    if (ARTICLES.includes(given as GermanArticle)) article = given as GermanArticle;
     const typed = /^(der|die|das)\s+(.+)$/i.exec(word);
     if (typed) {
       article ??= typed[1].toLowerCase() as Article;
