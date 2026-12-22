@@ -34,10 +34,10 @@ used as it is, and in English for every visitor; only the buttons follow the sit
   view, and stops off screen or in a hidden tab, sound included. Nothing but the poster is fetched
   before that. If a phone refuses (Low Power Mode), the poster stays and the buttons start it.
 - **Sound:** a tap anywhere on the film, or the white «Play with sound» / «شغّل الصوت» pill at the
-  bottom start corner, turns the sound on. The first time, the film goes back to its start so
+  bottom left (in Arabic too: that corner of the film is empty), turns the sound on. The first time, the film goes back to its start so
   nothing said is missed. While it is on, the pill is a round dark button that mutes; a tap on the
   film mutes too. At the end the film goes on silently from the start.
-- **Pause:** the round 48px button (44px on phones) at the bottom end corner.
+- **Pause:** the round 48px button (44px on phones) at the bottom right.
 - **Mouse:** while the film is silent the pointer becomes a white «Play with sound» pill (0.3s
   back-out, follows in 0.35s, hides in 0.2s) and the corner pill steps aside.
 - **Reduced motion or Save-Data:** no scaling and nothing plays by itself; the poster waits.

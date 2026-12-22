@@ -74,7 +74,10 @@
   -webkit-appearance: none;
 }
 
-/* The corner buttons: the sound (a white pill with its words while it is off) and pause. */
+/*
+ * The corner buttons: the sound (a white pill with its words while it is off) and pause. The sound
+ * stays on the left in Arabic too: that corner of the film is empty.
+ */
 .uz-intro-sound,
 .uz-intro-toggle {
   position: absolute;
@@ -93,7 +96,7 @@
   cursor: pointer;
 }
 .uz-intro-sound {
-  inset-inline-start: 22px;
+  left: 22px;
   gap: 10px;
   transition: opacity 0.2s;
 }
@@ -111,7 +114,7 @@
   padding: 0 16px 0 20px;
 }
 .uz-intro-toggle {
-  inset-inline-end: 22px;
+  right: 22px;
 }
 .uz-intro-sound:focus-visible,
 .uz-intro-toggle:focus-visible {
@@ -131,10 +134,10 @@
     min-width: 44px;
   }
   .uz-intro-sound {
-    inset-inline-start: 14px;
+    left: 14px;
   }
   .uz-intro-toggle {
-    inset-inline-end: 14px;
+    right: 14px;
   }
 }
 
