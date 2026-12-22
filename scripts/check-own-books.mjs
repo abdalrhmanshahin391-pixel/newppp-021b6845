@@ -208,7 +208,8 @@ try {
         await context.close();
       }
       const shop = await open(screen, USERS.subscriber, BOOKS.locked);
-      const buy = shop.page.getByRole("link", { name: /Buy the book/ });
+      // In the learner's own language, Arabic unless they chose English.
+      const buy = shop.page.getByRole("link", { name: /Buy the book|اشتري الكتاب/ });
       await buy.waitFor({ timeout: 60_000 });
       assert.match(await buy.innerText(), /\$9/);
       assert.match((await buy.getAttribute("href")) ?? "", /\/checkout\?.*book=woerter_alltag/);
