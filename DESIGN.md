@@ -15,41 +15,43 @@ next sections. The headline is the page's only `h1`, in Google Sans Flex 450 wit
 scale (107/72/56/40/44/36px at >1600/≤1600/≤1024/≤767/≤425/≤360). Keep it short and plain; do not
 add a subline or a second claim.
 
-## Home intro card (`IntroCard`)
+## Home introduction film (`IntroVideo`)
 
-Right under the home top: a black card, 16:9, 6px from each side of the page, corners 24px (36px
-above 768px). The timing in `intro-film.ts` follows the reference landing page's intro video
-section. We used its numbers and behaviour, not its code or video.
+Right under the home top: the owner's own film that introduces Uzywa (88 s, English, with voices),
+in the card that grows with the scroll. It took the place of the drawn «Uzywa Ultra» film
+(`IntroCard`, Dec 2026, at the owner's request) and moved up from the end of the page. The film is
+used as it is, and in English for every visitor; only the buttons follow the site's language.
 
+- **Card:** 16:9, 6px from each side of the page, corners 24px (36px above 768px), and never taller
+  than the screen under the top bar, so the whole film shows. A phone held upright gets the film's
+  tall cut in a 9:16 card; everything else (iPad both ways, computers, a phone on its side) the wide
+  cut.
 - **Scroll:** the card scales from 0.5 to 1 while its top moves from the bottom of the screen to
   the middle. On phones (≤768px) it scales from 0.92 to 1, ending 80% down. The curve is
   power2.out, and the card catches up with the scroll over 1s (power3.out, restarting from where
-  it is).
-- **Film:** drawn live on a canvas, in white and grey only.
-  - 0–0.5s: dots fly in and draw the cube's resting outline.
-  - 0.35–1.2s: the cube grows to 46% of the card's height, with a soft white glow behind it.
-  - 1.2–1.7s: it shrinks into its place beside the name.
-  - Around 1.6s: the live Uzywa (blue body, white eyes) takes over from the white dots.
-  - «Uzywa», then «Ultra», wipe in from the left.
-  - Behind everything, a slanted ring of dots turns slowly.
-  - The film repeats every 12s. It starts when 40% of the card is in view and stops off screen.
-- **Controls:**
-  - Tapping the card, or pressing Enter, replays the film.
-  - The round 48px button pauses and plays it.
-  - With a mouse, the pointer becomes a white «Replay intro» pill. It appears with a 0.3s
-    back-out, follows the pointer in 0.35s (power2.out) and hides in 0.2s. The round button
-    hides while the pointer is on the card, until the pointer reaches it.
-- **Reduced motion or Save-Data:** no scaling and no film. The card shows the cube and the name,
-  still.
-- **Not taken from the reference:** its product screens and its logo.
-- **Check:** `scripts/check-intro-card.mjs`.
+  it is). Numbers in `intro-scroll.ts`.
+- **Playback:** it plays by itself, silent (browsers allow no sound before a press), from 35% in
+  view, and stops off screen or in a hidden tab, sound included. Nothing but the poster is fetched
+  before that. If a phone refuses (Low Power Mode), the poster stays and the buttons start it.
+- **Sound:** a tap anywhere on the film, or the white «Play with sound» / «شغّل الصوت» pill at the
+  bottom left (in Arabic too: that corner of the film is empty), turns the sound on. The first time, the film goes back to its start so
+  nothing said is missed. While it is on, the pill is a round dark button that mutes; a tap on the
+  film mutes too. At the end the film goes on silently from the start.
+- **Pause:** the round 48px button (44px on phones) at the bottom right.
+- **Mouse:** while the film is silent the pointer becomes a white «Play with sound» pill (0.3s
+  back-out, follows in 0.35s, hides in 0.2s) and the corner pill steps aside.
+- **Reduced motion or Save-Data:** no scaling and nothing plays by itself; the poster waits.
+- **Files:** `public/home/videos/intro-wide` (1920×1080) and `intro-tall` (720×1280), each as MP4
+  (H.264, 60 fps) and WebM (VP9, 30 fps, for browsers without H.264), plus a poster frame. To swap
+  the film, add the new files under a new name and delete the old ones.
+- **Check:** `scripts/check-intro-video.mjs`.
 
 ## Home order and the real-look sections (Dec 2026)
 
 The owner asked for the home page to look like the real site, with the most important and newest
 things first. Order (`ProHome.tsx`, checked by `scripts/check-home-page.mjs`): UltraHero → the
-owner's three screen recordings (`FeatureVideos`) → lessons (`HomeLessons`) → library
-(`HomeLibrary`) → games (`HomeGames`) → Emith → the intro film (`IntroCard`) → Under the hood.
+owner's introduction film (`IntroVideo`) → the owner's three screen recordings (`FeatureVideos`) →
+lessons (`HomeLessons`) → library (`HomeLibrary`) → games (`HomeGames`) → Emith → Under the hood.
 
 - **Removed:** the feature rows (`FeatureExplorer`, drawn mockups of words, lessons and games), the
   topic stickers (`TopicsStrip`) and the light library preview (`AppWindow`, `LibraryShelves`).
@@ -2133,12 +2135,12 @@ with up to 350 GPU layers. The fixes keep every animation and its look; they mak
   2D `translate()`, so off screen they are plain paint. No `translate3d` "to force the GPU".
 - **Scroll handlers** run only while their section is near the screen (an IntersectionObserver)
   and at most once a frame (`requestAnimationFrame`); never a layout read on every scroll of the
-  whole page (`FeatureExplorer` drift, `IntroCard` catch-up).
+  whole page (`FeatureExplorer` drift, `IntroVideo` catch-up).
 - **Animated canvases** (`src/lib/render-quality.ts`): phones draw at a pixel ratio of 1.5 at most
   (tablets and computers 2); a frame pacer steps the resolution down (100% → 80% → 65%) while frames
   keep being dropped and back up after six smooth seconds. A system cap (iOS Low Power Mode holds
-  animations at 30 fps) is not taken for slowness. Used by the home hero field, Emith's dashes, the
-  intro film and the page heroes' dot field. A new animated canvas uses it too.
+  animations at 30 fps) is not taken for slowness. Used by the home hero field, Emith's dashes
+  and the page heroes' dot field. A new animated canvas uses it too.
 - **Looping animations** move `transform` or `opacity` only. Loading shimmers move a highlight
   (`::after`) with `transform`, not `background-position` (which repaints every frame).
 - **Fonts** are served by the site itself (`src/assets/fonts`, hashed and cached for a year), not
@@ -2185,11 +2187,6 @@ typed letters at once. The fixes keep every animation and its look:
   its own GPU layer while it runs, a few hundred at once; a colour fade is drawn with the text. Tried
   on the live page first: phone 41 → 58 frames a second, WebKit 15–24 → 33. Checks measure a
   letter's colour alpha against its paragraph's. Typed letters (`visibility`) cost little and stay.
-- **The intro film's ring** (`intro-film.ts`, `prepareRing` / `ringPoints`): each dot's fixed sines
-  and cosines are worked out once; a frame only adds the turn with the angle-sum rule (no
-  trigonometry per dot; a test holds it equal to `ringPoint`). The card reads its place only after
-  a scroll or a resize (and twice a second), not on every frame, and its styles are written only
-  when they change. An unchanged style write still costs a style pass on the next frame.
 - **The cube's path numbers** (`formatCoord` in `mascot-shape.ts`) are written from the rounded
   integer, the same text as `toFixed` (tested on a million values, halves included), about three
   times faster; a cube writes a few hundred a frame.
@@ -2826,7 +2823,7 @@ feels full when it opens.
 
 ## The owner's screen recordings on the home page (`FeatureVideos`)
 
-Right after the hero, three separate sections, each with one of the owner's own screen
+Right after the introduction film, three separate sections, each with one of the owner's own screen
 recordings of the real app (Dec 2026). The recordings are used as they are, not redrawn: the owner
 asked for their videos, not a recreation (a drawn film, `FeatureFilm`, was tried and removed).
 

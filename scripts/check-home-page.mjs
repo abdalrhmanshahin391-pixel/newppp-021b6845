@@ -1,8 +1,8 @@
 // The home page from the top down (Dec 2026 order), the real components served locally with no
 // account or database. Nothing remote is contacted. At phone, iPad (both ways) and laptop sizes,
 // in Arabic and English:
-// - ProHome renders the sections most important first: hero, the owner's two recordings, the
-//   lessons, the library, the games, Emith, the intro film, Under the hood;
+// - ProHome renders the sections most important first: hero, the owner's film, the
+//   owner's three recordings, the lessons, the library, the games, Emith, Under the hood;
 // - the lessons card fits and its stops rise in; it links to the lessons;
 // - the library is the black of /books, with real covers that load, and two real screenshots;
 // - the games show a real Wordcraft round and the real game cards of /games;
@@ -28,12 +28,12 @@ const homeSource = await readFile(
 );
 const ORDER = [
   "UltraHero",
+  "IntroVideo",
   "FeatureVideos",
   "HomeLessons",
   "HomeLibrary",
   "HomeGames",
   "EmithShowcase",
-  "IntroCard",
   "UnderTheHood",
 ];
 const body = homeSource.slice(homeSource.indexOf("<ProHeader"));
@@ -47,7 +47,7 @@ assert.deepEqual(
   at,
   "ProHome keeps the order: most important first",
 );
-for (const gone of ["FeatureExplorer", "TopicsStrip", "AppWindow"]) {
+for (const gone of ["IntroCard", "FeatureExplorer", "TopicsStrip", "AppWindow"]) {
   assert.ok(
     !homeSource.includes(`<${gone}`) && !homeSource.includes(`"./${gone}"`),
     `${gone} is no longer on the home page`,
@@ -61,14 +61,14 @@ const entry = `
 import React from 'react';import {createRoot} from 'react-dom/client';
 import {createRootRoute, createRouter, RouterProvider, createMemoryHistory} from '@tanstack/react-router';
 import {UltraHero} from './src/components/home/procreate/UltraHero';
+import {IntroVideo} from './src/components/home/procreate/IntroVideo';
 import {FeatureVideos} from './src/components/home/procreate/FeatureVideos';
 import {HomeLessons} from './src/components/home/procreate/HomeLessons';
 import {HomeLibrary} from './src/components/home/procreate/HomeLibrary';
 import {HomeGames} from './src/components/home/procreate/HomeGames';
 import {EmithShowcase} from './src/components/home/procreate/EmithShowcase';
-import {IntroCard} from './src/components/home/procreate/IntroCard';
 import {UnderTheHood} from './src/components/home/procreate/UnderTheHood';
-function Home(){return <main className="uz-home rita-cream edith-light edith-premium relative min-h-screen overflow-clip bg-black text-white" style={{fontFamily:'var(--font-grotesk)'}}><UltraHero/><FeatureVideos/><HomeLessons/><HomeLibrary/><HomeGames/><EmithShowcase/><IntroCard/><UnderTheHood/><div className="qa-tail">Uzywa · Learn at your pace</div></main>}
+function Home(){return <main className="uz-home rita-cream edith-light edith-premium relative min-h-screen overflow-clip bg-black text-white" style={{fontFamily:'var(--font-grotesk)'}}><UltraHero/><IntroVideo/><FeatureVideos/><HomeLessons/><HomeLibrary/><HomeGames/><EmithShowcase/><UnderTheHood/><div className="qa-tail">Uzywa · Learn at your pace</div></main>}
 const router = createRouter({routeTree: createRootRoute({component: Home}), history: createMemoryHistory({initialEntries:['/']})});
 createRoot(document.getElementById('app')).render(<RouterProvider router={router}/>);
 `;
@@ -261,12 +261,12 @@ try {
       const tops = await page.evaluate(() =>
         [
           ".uz-ultra",
+          ".uz-intro",
           "section.uz-fv",
           ".uz-ls",
           ".uz-hl",
           ".uz-hg",
           ".uz-emith-card",
-          ".uz-intro",
           ".uz-hood",
         ].map((s) => {
           const el = document.querySelector(s);
@@ -474,9 +474,10 @@ try {
       // The order at a glance: the top of each section.
       for (const [selector, name] of [
         [".uz-ultra", "1-hero"],
-        ["section.uz-fv >> nth=0", "2-free-talk"],
-        ["section.uz-fv >> nth=1", "3-cards-practice"],
-        ["section.uz-fv >> nth=2", "4-questions"],
+        [".uz-intro", "2-intro-video"],
+        ["section.uz-fv >> nth=0", "3-free-talk"],
+        ["section.uz-fv >> nth=1", "4-cards-practice"],
+        ["section.uz-fv >> nth=2", "5-questions"],
       ]) {
         await page.locator(selector).scrollIntoViewIfNeeded();
         await page.waitForTimeout(500);
