@@ -268,7 +268,7 @@ try {
       const box = () => page.locator(".uz-intro-card").boundingBox();
       await page.evaluate(() => {
         const card = document.querySelector(".uz-intro-card");
-        const free = innerHeight - card.offsetHeight;
+        const free = Math.min(innerHeight - card.offsetHeight, innerHeight * 0.45);
         const top = document.querySelector(".uz-intro").getBoundingClientRect().top;
         scrollBy({ top: top - Math.max(0, free - 8), behavior: "instant" });
       });
