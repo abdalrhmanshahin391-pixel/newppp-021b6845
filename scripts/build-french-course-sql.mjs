@@ -314,7 +314,10 @@ function guide(lesson, parts, page, en) {
       items: part.rules.map((rule) => {
         const e = exampleFor(rule[0], part.examples, used);
         const long = `${e.fr} — ${pick(e.ar, e.en)}`;
-        return { rule: pick(rightToLeft(rule[0]), rule[1]), examples: [long.length <= 120 ? long : e.fr] };
+        return {
+          rule: pick(rightToLeft(rule[0]), rule[1]),
+          examples: [long.length <= 120 ? long : e.fr],
+        };
       }),
     };
     const table = {
