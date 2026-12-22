@@ -264,6 +264,36 @@ function buildPart(part, index, page, lesson, seed) {
   };
 }
 
+const ARABIC_LETTER = /[\u0600-\u06ff]/;
+const ANY_LETTER = /[\u0600-\u06ffA-Za-zÀ-ÿœŒ]/;
+
+/** Arabic shown as plain text: an arrow between two French words runs left to right there. */
+function plainArabic(ar) {
+  return ar.replace(/ ← /g, (arrow, at) => {
+    const before = [...ar.slice(0, at)].reverse().find((letter) => ANY_LETTER.test(letter));
+    const after = [...ar.slice(at + 3)].find((letter) => ANY_LETTER.test(letter));
+    const latin = (letter) => letter && !ARABIC_LETTER.test(letter);
+    return latin(before) && latin(after) ? " → " : arrow;
+  });
+}
+
+/** Arabic on the study page, whose blocks read left to right: the line keeps its own direction. */
+const rightToLeft = (ar) => (ARABIC_LETTER.test(ar) ? `\u2067${plainArabic(ar)}\u2069` : ar);
+
+/** The example that shows a rule: the one sharing most of the rule's French words, each used once. */
+function exampleFor(rule, examples, used) {
+  const wordsOf = (value) => new Set(value.toLowerCase().match(/[a-zà-ÿœ]+/g) ?? []);
+  const said = wordsOf(rule);
+  let best = null;
+  for (const [i, example] of examples.entries()) {
+    const shared = [...wordsOf(example.fr)].filter((word) => said.has(word)).length;
+    const score = shared - (used.has(i) ? 100 : 0) - i / 100;
+    if (!best || score > best.score) best = { i, score };
+  }
+  used.add(best.i);
+  return examples[best.i];
+}
+
 /** The study page of a lesson: rules, table and examples of each part, in one language. */
 function guide(lesson, parts, page, en) {
   const pick = (ar, english) => (en ? english : ar);
@@ -277,13 +307,14 @@ function guide(lesson, parts, page, en) {
     const before = sections.length;
     const reading = lesson.kind === "R" && part.examples.length > 3;
     const heading = pick(part.ar, part.en);
+    const used = new Set();
     const rules = {
       kind: "rules",
       heading,
-      items: part.rules.map((rule, i) => {
-        const e = part.examples[i % part.examples.length];
+      items: part.rules.map((rule) => {
+        const e = exampleFor(rule[0], part.examples, used);
         const long = `${e.fr} — ${pick(e.ar, e.en)}`;
-        return { rule: pick(rule[0], rule[1]), examples: [long.length <= 120 ? long : e.fr] };
+        return { rule: pick(rightToLeft(rule[0]), rule[1]), examples: [long.length <= 120 ? long : e.fr] };
       }),
     };
     const table = {
@@ -303,10 +334,10 @@ function guide(lesson, parts, page, en) {
         kind: "usage",
         heading: pick("أمثلة", "Examples"),
         items: part.examples.slice(0, 6).map((e) => {
-          const label = pick(e.ar, e.en);
+          const label = pick(e.ar, e.en).replace(/\.$/, "");
           return label.length <= 40
             ? { label, example: e.fr }
-            : { label: "", example: `${e.fr} — ${label}`.slice(0, 160) };
+            : { label: "", example: `${e.fr} — ${label}` };
         }),
       });
     }
@@ -315,10 +346,10 @@ function guide(lesson, parts, page, en) {
   return {
     version: 1,
     title: en ? lesson.en : lesson.fr,
-    intro: pick(...lesson.intro),
+    intro: pick(rightToLeft(lesson.intro[0]), lesson.intro[1]),
     sections,
     slides,
-    callout: pick(...lesson.sum),
+    callout: pick(rightToLeft(lesson.sum[0]), lesson.sum[1]),
     arabic_note: en ? "" : `في هذا الدرس: ${lesson.ar}.`,
     source: { from_page: page, to_page: page },
   };
@@ -507,21 +538,12 @@ function buildWords(unit, block, level) {
   };
 }
 
-/**
- * A question's reason, Arabic then English; one line when it is only French. The quiz shows it as
- * plain text, where an arrow between two French words runs left to right even in an Arabic line.
- */
+/** A question's reason, Arabic then English; one line when it is only French. */
 function reasonLines(ar, en) {
-  if (!/[\u0600-\u06ff]/.test(ar)) return en;
-  const arabic = ar.replace(/ ← /g, (arrow, at) => {
-    const before = ar
-      .slice(0, at)
-      .match(/[\u0600-\u06ffA-Za-zÀ-ÿœŒ](?=[^\u0600-\u06ffA-Za-zÀ-ÿœŒ]*$)/)?.[0];
-    const after = ar.slice(at + 3).match(/[\u0600-\u06ffA-Za-zÀ-ÿœŒ]/)?.[0];
-    const latin = (letter) => letter && !/[\u0600-\u06ff]/.test(letter);
-    return latin(before) && latin(after) ? " → " : arrow;
-  });
-  return `${arabic}\n${en}`;
+  if (!ARABIC_LETTER.test(ar)) return en;
+  // A line that opens with a French word still reads right to left.
+  const opens = ar.match(ANY_LETTER)?.[0];
+  return `${opens && !ARABIC_LETTER.test(opens) ? "\u200f" : ""}${plainArabic(ar)}\n${en}`;
 }
 
 /** An exercises stop: the written questions of some lessons, marked one by one (a quiz stop). */
