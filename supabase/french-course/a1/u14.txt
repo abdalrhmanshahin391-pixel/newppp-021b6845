@@ -1,0 +1,205 @@
+@unit 14 | الجسم والصحة | Body and health
+
+@words W1 | أعضاء الجسم | Parts of the body
+la tête | الرأس | head | J'ai mal à la tête. | عندي ألم في الرأس. | I have a headache. | 🙂
+le dos | الظهر | back | Mon dos est fatigué. | ظهري متعب. | My back is tired. | 🧍
+un œil | عين | eye | Il a un œil rouge. | عينه حمراء. | He has a red eye. | 👁️
+une oreille | أذن | ear | J'ai mal à une oreille. | عندي ألم في إحدى أذنيّ. | One of my ears hurts. | 👂
+le nez | الأنف | nose | Tu as le nez rouge. | أنفك أحمر. | Your nose is red. | 👃
+la bouche | الفم | mouth | Ouvrez la bouche, s'il vous plaît. | افتح فمك من فضلك. | Open your mouth, please. | 👄
+la gorge | الحلق | throat | J'ai la gorge rouge. | حلقي أحمر. | My throat is red. | 🗣️
+le bras | الذراع | arm | Il lève le bras. | يرفع ذراعه. | He raises his arm. | 💪
+la main | اليد | hand | Donne-moi la main. | أعطني يدك. | Give me your hand. | ✋
+la jambe | الساق | leg | Sa jambe est cassée. | ساقه مكسورة. | His leg is broken. | 🦵
+le pied | القدم | foot | Son pied est trop petit. | قدمه صغيرة جدًا. | His foot is too small. | 🦶
+le ventre | البطن | stomach, belly | Le bébé dort sur le ventre. | الطفل ينام على بطنه. | The baby sleeps on its stomach. | 🤰
+* Lave-toi les {mains} avant le repas. | اغسل يديك قبل الأكل. | Wash your hands before the meal.
+* Ma grand-mère a les {cheveux} blancs. | جدتي شعرها أبيض. | My grandmother has white hair.
+* Elle a mal aux {pieds} dans ces chaussures. | قدماها تؤلمانها في هذا الحذاء. | Her feet hurt in these shoes.
+* J'ai mangé trop de gâteau : j'ai mal au {ventre}. | أكلت كعكًا كثيرًا: بطني يؤلمني. | I ate too much cake: I have a stomach ache.
+* Il écoute avec ses deux {oreilles}. | يستمع بأذنيه الاثنتين. | He listens with both ears.
+* Elle a de beaux {yeux} verts. | عيناها خضراوان جميلتان. | She has beautiful green eyes.
+
+@lesson S1 | Chez le médecin | عند الطبيب | At the doctor's
+intro | نقول ما يؤلمنا، ونجيب على أسئلة الطبيب، ونفهم نصيحته. | We say what hurts, answer the doctor's questions and understand the advice.
+sum | J'ai mal à la gorge depuis deux jours. – Vous avez de la fièvre ? | J'ai mal à la gorge depuis deux jours. – Vous avez de la fièvre ?
+# Qu'est-ce qui ne va pas ? | ما المشكلة؟ | What's the matter?
+rule | الطبيب يسأل: Qu'est-ce qui ne va pas ? أو Vous avez mal où ? | The doctor asks: Qu'est-ce qui ne va pas ? or Vous avez mal où ?
+rule | منذ متى؟ depuis + مدة: Je suis malade depuis lundi. | Since when? depuis + time: Je suis malade depuis lundi.
+- Je suis malade. | أنا مريض. | I'm ill.
+- J'ai de la fièvre. | عندي حرارة. | I have a fever.
+- Je tousse. | أسعل. | I cough.
+- Je suis enrhumé. | عندي زكام. | I have a cold.
+- depuis deux jours | منذ يومين | for two days
+> Bonjour docteur, j'ai mal à la gorge depuis hier. | مرحبًا دكتور، حلقي يؤلمني منذ أمس. | Hello doctor, I've had a sore throat since yesterday.
+> Je tousse beaucoup la nuit. | أسعل كثيرًا في الليل. | I cough a lot at night.
+? Bonjour docteur, je suis ___. | malade / fièvre / mal | être malade. | être malade.
+? J'ai ___ fièvre. | de la / du / la | fièvre مؤنث: de la. | fièvre is feminine: de la.
+? Vous êtes malade ___ quand ? | depuis / dans / pour | منذ متى: depuis quand. | Since when: depuis quand.
+? Qu'est-ce qui ne ___ pas ? | va / vais / aller | السؤال: Qu'est-ce qui ne va pas ? | The question: Qu'est-ce qui ne va pas ?
+? J'ai ___ à la tête. | mal / malade / mauvais | avoir mal à. | avoir mal à.
+? Je ___ beaucoup la nuit. | tousse / tousses / tousser | je tousse. | je tousse.
+# Prenez ce médicament | خذ هذا الدواء | Take this medicine
+rule | للدواء نقول prendre: Prenez ce sirop trois fois par jour. | For medicine we say prendre: Prenez ce sirop trois fois par jour.
+rule | نتمنى الشفاء: Bon rétablissement ! أو Soignez-vous bien. | To wish someone well: Bon rétablissement ! or Soignez-vous bien.
+- trois fois par jour | ثلاث مرات في اليوم | three times a day
+- avant les repas | قبل الوجبات | before meals
+- Restez au lit. | ابقَ في السرير. | Stay in bed.
+- Buvez beaucoup d'eau. | اشرب ماءً كثيرًا. | Drink a lot of water.
+- Bon rétablissement ! | شفاك الله! | Get well soon!
+> Prenez ce sirop après le dîner. | خذ هذا الشراب بعد العشاء. | Take this syrup after dinner.
+> Restez à la maison deux ou trois jours. | ابقَ في البيت يومين أو ثلاثة. | Stay at home for two or three days.
+? ___ ce médicament le matin. | Prenez / Mangez / Buvons | الدواء: prendre. | Medicine: prendre.
+? Une fois ___ jour. | par / pour / dans | par jour. | par jour.
+? Buvez beaucoup ___. | d'eau / de l'eau / eau | beaucoup d'. | beaucoup d'.
+? ___ au lit, vous êtes fatigué. | Restez / Partez / Sortez | مريض: ابقَ في السرير. | Ill: stay in bed.
+? Tu es malade ? Bon ___ ! | rétablissement / anniversaire / voyage | نتمنى الشفاء. | We wish a good recovery.
+? Prenez le sirop ___ les repas. | avant / chez / sous | قبل الوجبات: avant. | Before meals: avant.
+
+@words W2 | الصحة والعلاج | Health and care
+un dentiste | طبيب أسنان | dentist | Mon frère est un dentiste connu. | أخي طبيب أسنان معروف. | My brother is a well-known dentist. | 🦷
+un sirop | شراب (دواء) | syrup | Je prends un sirop pour la gorge. | آخذ شرابًا للحلق. | I'm taking a syrup for my throat. | 🧴
+un médicament | دواء | medicine | Ce n'est pas un médicament. | هذا ليس دواءً. | This is not a medicine. | 💊
+la fièvre | الحرارة، الحمى | fever | La fièvre est plus basse. | الحرارة أخفّ. | The fever is lower. | 🌡️
+un rhume | زكام | cold | Ce n'est qu'un rhume. | هذا مجرد زكام. | It's only a cold. | 🤧
+une ordonnance | وصفة طبية | prescription | Le docteur écrit une ordonnance. | الطبيب يكتب وصفة. | The doctor writes a prescription. | 📄
+un rendez-vous | موعد | appointment | Je voudrais un rendez-vous. | أريد موعدًا. | I'd like an appointment. | 📅
+le repos | الراحة | rest | Le repos est nécessaire. | الراحة ضرورية. | Rest is necessary. | 🛋️
+une grippe | إنفلونزا | flu | C'est une grippe, reste au lit. | هذه إنفلونزا، ابقَ في السرير. | It's the flu, stay in bed. | 🤒
+la santé | الصحة | health | La santé est importante. | الصحة مهمة. | Health is important. | ❤️
+fatigué | متعب | tired | Je suis fatigué ce soir. | أنا متعب هذا المساء. | I'm tired this evening. | 😴
+en forme | بصحة جيدة، نشيط | in good shape | Tu es en forme ! | أنت بصحة ممتازة! | You're in great shape! | 💪
+* J'ai {rendez-vous} chez le dentiste à trois heures. | عندي موعد عند طبيب الأسنان في الثالثة. | I have an appointment at the dentist's at three.
+* La {pharmacie} est à côté de la poste. | الصيدلية بجانب البريد. | The pharmacy is next to the post office.
+* Elle a trente-neuf de {fièvre}. | حرارتها تسع وثلاثون. | She has a temperature of thirty-nine.
+* Prenez ce {médicament} deux fois par jour. | خذ هذا الدواء مرتين في اليوم. | Take this medicine twice a day.
+* Je fais du sport pour rester en {forme}. | أمارس الرياضة لأبقى بصحة جيدة. | I do sport to stay in shape.
+* Le {médecin} arrive dans dix minutes. | الطبيب يصل بعد عشر دقائق. | The doctor will be here in ten minutes.
+
+@lesson G1 | Avoir mal à, avoir besoin de | avoir mal à وavoir besoin de | Expressions with avoir
+intro | الفرنسية تستعمل avoir في أمور كثيرة: الألم، والجوع، والحاجة، والخوف. | French uses avoir for pain, hunger, need, fear and more.
+sum | J'ai mal au dos. J'ai besoin de dormir. J'ai faim، soif، sommeil، peur. | J'ai mal au dos. J'ai besoin de dormir. J'ai faim, soif, sommeil, peur.
+# J'ai mal au dos. | ظهري يؤلمني | My back hurts
+rule | avoir mal à + العضو: au dos، à la tête، à l'oreille، aux dents. | avoir mal à + body part: au dos, à la tête, à l'oreille, aux dents.
+rule | لا نقول mon dos بل أداة التعريف: J'ai mal au dos. | French uses the article, not “my”: J'ai mal au dos.
+- J'ai mal au dos. | ظهري يؤلمني. | My back hurts.
+- J'ai mal à la jambe. | ساقي تؤلمني. | My leg hurts.
+- J'ai mal à l'œil. | عيني تؤلمني. | My eye hurts.
+- J'ai mal aux dents. | أسناني تؤلمني. | I have toothache.
+> Paul a mal au genou après le match. | ركبة بول تؤلمه بعد المباراة. | Paul's knee hurts after the match.
+> Vous avez mal à la gorge ou aux oreilles ? | حلقك يؤلمك أم أذناك؟ | Is it your throat or your ears that hurt?
+? J'ai mal ___ ventre. | au / à la / du | ventre مذكر: au. | ventre is masculine: au.
+? Elle a mal ___ tête. | à la / au / de la | tête مؤنث: à la. | tête is feminine: à la.
+? Tu as mal ___ dents ? | aux / au / des | جمع: aux. | Plural: aux.
+? Il a mal ___. | à l'oreille / au oreille / à oreille | قبل حرف علة: à l'. | Before a vowel: à l'.
+? Nous ___ mal aux jambes. | avons / sommes / faisons | avoir mal. | avoir mal.
+? J'ai mal ___ bras. | au / mon / à mon | أداة التعريف مع الجسم: au bras. | The article with the body: au bras.
+# J'ai besoin de dormir. | أحتاج إلى النوم | I need to sleep
+rule | avoir besoin de + مصدر أو اسم: J'ai besoin de repos، besoin d'eau. | avoir besoin de + infinitive or noun: J'ai besoin de repos, besoin d'eau.
+rule | avoir envie de = أرغب في. avoir peur de = أخاف من. | avoir envie de = to feel like. avoir peur de = to be afraid of.
+rule | avoir faim، soif، sommeil، chaud، froid: كلها مع avoir. | avoir faim, soif, sommeil, chaud, froid: all with avoir.
+- J'ai besoin de repos. | أحتاج إلى راحة. | I need rest.
+- J'ai envie de sortir. | أرغب في الخروج. | I feel like going out.
+- J'ai peur des chiens. | أخاف من الكلاب. | I'm afraid of dogs.
+- J'ai sommeil. | أشعر بالنعاس. | I'm sleepy.
+- Tu as soif ? | هل أنت عطشان؟ | Are you thirsty?
+> Le bébé a faim et il a sommeil. | الطفل جائع ونعسان. | The baby is hungry and sleepy.
+> Vous avez besoin d'une ordonnance. | تحتاج إلى وصفة طبية. | You need a prescription.
+? J'ai besoin ___ dormir. | de / à / pour | avoir besoin de. | avoir besoin de.
+? Elle a besoin ___. | d'aide / de aide / à aide | قبل حرف علة: d'. | Before a vowel: d'.
+? J'ai ___, je voudrais de l'eau. | soif / faim / sommeil | الماء: soif. | Water: soif.
+? Les enfants ont ___ : il est minuit ! | sommeil / soif / chaud | منتصف الليل: sommeil. | Midnight: sommeil.
+? Tu as ___ de venir avec nous ? | envie / soif / sommeil | avoir envie de. | avoir envie de.
+? Mon frère ___ peur de l'avion. | a / est / fait | avoir peur. | avoir peur.
+
+@lesson G2 | Donner des conseils : il faut, devoir | تقديم النصائح | Giving advice: il faut, devoir
+intro | نعطي نصيحة بثلاث طرق: il faut، وdevoir، وصيغة الأمر. | Three ways to give advice: il faut, devoir and the imperative.
+sum | Il faut boire. Tu dois te reposer. Repose-toi ! Ne fumez pas ! | Il faut boire. Tu dois te reposer. Repose-toi ! Ne fumez pas !
+# Il faut boire de l'eau. | يجب شرب الماء | You have to drink water
+rule | il faut + مصدر: نصيحة عامة، والفاعل دائمًا il: Il faut dormir. | il faut + infinitive: general advice, always with il: Il faut dormir.
+rule | il ne faut pas + مصدر: لا يجوز، لا ينبغي: Il ne faut pas fumer. | il ne faut pas + infinitive: you mustn't: Il ne faut pas fumer.
+rule | il faut + اسم: يلزم: Il faut une ordonnance. | il faut + noun: something is needed: Il faut une ordonnance.
+- Il faut manger des légumes. | يجب أكل الخضار. | You should eat vegetables.
+- Il ne faut pas fumer. | لا ينبغي التدخين. | You mustn't smoke.
+- Il faut du temps. | يلزم وقت. | It takes time.
+- Tu dois voir un médecin. | يجب أن ترى طبيبًا. | You must see a doctor.
+> Il faut dormir huit heures par nuit. | يجب النوم ثماني ساعات في الليلة. | You should sleep eight hours a night.
+> Tu ne dois pas travailler quand tu es malade. | لا يجب أن تعمل وأنت مريض. | You mustn't work when you're ill.
+? Il ___ marcher tous les jours. | faut / fait / faux | il faut + مصدر. | il faut + infinitive.
+? Il ne ___ manger trop de sucre. | faut pas / pas faut / faut | il ne faut pas. | il ne faut pas.
+? Il faut ___ de l'eau. | boire / bois / buvez | بعد il faut مصدر. | After il faut, an infinitive.
+? Vous ___ rester au lit. | devez / doivent / devoir | vous devez. | vous devez.
+? Pour ce médicament, ___ une ordonnance. | il faut / il doit / tu faut | يلزم: il faut + اسم. | Needed: il faut + noun.
+? Tu ne ___ pas sortir avec cette fièvre. | dois / doit / devez | tu dois. | tu dois.
+# Repose-toi ! | ارتَح! | Rest!
+rule | الأمر مع المنعكس: الضمير بعد الفعل: Repose-toi ! Reposez-vous ! | Reflexive imperative: the pronoun goes after: Repose-toi ! Reposez-vous !
+rule | في النفي يرجع قبل الفعل: Ne te couche pas tard. | In the negative it goes back in front: Ne te couche pas tard.
+- Repose-toi ! | ارتَح! | Rest!
+- Couchez-vous tôt. | ناموا مبكرًا. | Go to bed early.
+- Lave-toi les mains. | اغسل يديك. | Wash your hands.
+- Ne te lève pas ! | لا تنهض! | Don't get up!
+> Tu es fatiguée ? Repose-toi un peu ! | أنتِ متعبة؟ ارتاحي قليلًا! | Are you tired? Rest a little!
+> Ne vous inquiétez pas, ce n'est pas grave. | لا تقلق، ليس الأمر خطيرًا. | Don't worry, it's not serious.
+? Repose-___, tu es malade. | toi / te / tu | الأمر المثبت: toi. | Positive imperative: toi.
+? Lavez-___ les mains. | vous / toi / nous | مع vous: Lavez-vous. | With vous: Lavez-vous.
+? Ne ___ couche pas trop tard ! | te / toi / tu | النفي: te قبل الفعل. | Negative: te before the verb.
+? ___, le bus part ! | Dépêche-toi / Dépêches-toi / Dépêcher-toi | الأمر مع tu بلا s. | Imperative with tu, no s.
+? Ne vous ___ pas, tout va bien. | inquiétez / inquiète / inquiéter | vous: inquiétez. | vous: inquiétez.
+? ___ beaucoup de fruits, c'est bon pour la santé. | Mangez / Manger / Mangent | الأمر مع vous. | Imperative with vous.
+
+@lesson R1 | Lecture : Des conseils simples | نص للقراءة: نصائح بسيطة | Reading: Simple advice
+intro | صفحة من مجلة مدرسية عن الصحة، كتبتها ممرضة المدرسة. | A page from a school magazine about health, written by the school nurse.
+sum | فهمنا نصائح صحية، وصرنا نعطي نصيحة مع سببها. | We understood health advice and can give advice with a reason.
+# Bien dans son corps | بصحة جيدة | Feeling well
+rule | اقرأ وعُدّ النصائح: أيّها تفعله أنت كل يوم؟ | Read and count the tips: which ones do you do every day?
+- au moins | على الأقل | at least
+- l'écran | الشاشة | the screen
+- plutôt | بالأحرى، بدلًا من ذلك | rather, instead
+- rire | الضحك | laughing
+> Vous voulez être en forme ? Voici mes conseils, je suis l'infirmière de votre école. | هل تريدون صحة جيدة؟ إليكم نصائحي، أنا ممرضة مدرستكم. | Want to be in shape? Here is my advice, I'm your school nurse.
+> D'abord, il faut dormir au moins huit heures. Éteignez votre téléphone le soir ! | أولًا يجب النوم ثماني ساعات على الأقل. أطفئوا هواتفكم مساءً! | First, sleep at least eight hours. Turn your phone off in the evening!
+> Prenez toujours un petit-déjeuner : du pain, un fruit et un verre de lait. | خذوا الفطور دائمًا: خبز وفاكهة وكأس حليب. | Always have breakfast: bread, a piece of fruit and a glass of milk.
+> Vous avez soif ? Buvez de l'eau, pas de sodas. | هل أنتم عطشى؟ اشربوا الماء لا المشروبات الغازية. | Are you thirsty? Drink water, not fizzy drinks.
+> Vous n'aimez pas le sport ? Marchez vingt minutes, c'est déjà bien. | لا تحبون الرياضة؟ امشوا عشرين دقيقة، هذا جيد أصلًا. | Don't like sport? Walk for twenty minutes, that's already good.
+> Et riez avec vos amis : c'est le meilleur médicament ! | واضحكوا مع أصدقائكم: هذا أفضل دواء! | And laugh with your friends: it's the best medicine!
+? La femme qui écrit est ___. | infirmière / médecin / professeure | je suis l'infirmière de votre école. | je suis l'infirmière de votre école.
+? Il faut dormir au moins ___ heures. | huit / six / dix | au moins huit heures. | au moins huit heures.
+? Le soir, il faut éteindre ___. | son téléphone / la lumière / la musique | Éteignez votre téléphone. | Éteignez votre téléphone.
+? Quand on a soif, il faut boire ___. | de l'eau / du soda / du café | Buvez de l'eau. | Buvez de l'eau.
+? Si on n'aime pas le sport, on peut ___. | marcher / dormir / manger | Marchez vingt minutes. | Marchez vingt minutes.
+? Le meilleur médicament, c'est de ___. | rire avec ses amis / boire du lait / rester au lit | riez avec vos amis. | riez avec vos amis.
+# Donner une raison | ذكر السبب | Giving a reason
+rule | نصيحة + سبب: Dors bien, c'est important. / Bois de l'eau parce qu'il fait chaud. | Advice + reason: Dors bien, c'est important. / Bois de l'eau parce qu'il fait chaud.
+rule | trop (de) = أكثر من اللازم. assez (de) = كفاية. | trop (de) = too much. assez (de) = enough.
+- trop de sucre | سكر أكثر من اللازم | too much sugar
+- assez d'eau | ماء كافٍ | enough water
+- C'est bon pour la santé. | هذا مفيد للصحة. | It's good for your health.
+- C'est mauvais pour les dents. | هذا مضر للأسنان. | It's bad for your teeth.
+> Tu bois trop de café, c'est mauvais pour le cœur. | تشرب قهوة أكثر من اللازم، هذا مضر للقلب. | You drink too much coffee, it's bad for the heart.
+> Je ne dors pas assez en ce moment. | لا أنام كفاية هذه الأيام. | I don't sleep enough these days.
+? Il mange ___ de chocolat, il a mal au ventre. | trop / assez / pas | بطنه يؤلمه: trop. | His stomach hurts: trop.
+? Tu ne dors pas ___, tu es toujours fatigué. | assez / trop / beaucoup trop | متعب: لا ينام كفاية. | Tired: not enough sleep.
+? Le sucre est mauvais ___ les dents. | pour / à / avec | mauvais pour. | mauvais pour.
+? Les légumes sont ___ pour la santé. | bons / bon / bonnes | légumes مذكر جمع. | légumes is masculine plural.
+? Marchez au ___ vingt minutes par jour. | moins / trop / assez | au moins = على الأقل. | au moins = at least.
+
+@lesson Q1 | Révision : unité 14 | مراجعة الوحدة 14 | Review: unit 14
+intro | مراجعة الجسم، والمرض، وتعابير avoir، والنصائح. | Review of the body, illness, avoir expressions and advice.
+sum | راجعنا الوحدة 14. التالي: نحكي عن الماضي بـ passé composé. | Unit 14 reviewed. Next: talking about the past with the passé composé.
+words
+# J'ai mal, il faut… | الألم والنصيحة | Pain and advice
+rule | avoir mal à + أداة التعريف. il faut + مصدر. Repose-toi ! | avoir mal à + article. il faut + infinitive. Repose-toi !
+- J'ai mal partout. | كل جسمي يؤلمني. | I ache all over.
+- Il faut se reposer. | يجب أن نرتاح. | You have to rest.
+- J'ai besoin d'un conseil. | أحتاج إلى نصيحة. | I need some advice.
+- Soigne-toi bien ! | اعتنِ بنفسك! | Take care of yourself!
+> Il a mal aux yeux parce qu'il regarde trop son écran. | عيناه تؤلمانه لأنه ينظر إلى شاشته كثيرًا. | His eyes hurt because he looks at his screen too much.
+> Vous devez prendre rendez-vous avec le docteur Haddad. | يجب أن تأخذ موعدًا مع الدكتور حداد. | You must make an appointment with Dr Haddad.
+? J'ai mal ___ pieds. | aux / au / des | جمع: aux. | Plural: aux.
+? Il ___ manger moins de sucre. | faut / fait / doivent | il faut. | il faut.
+? Elle a ___ d'un médicament. | besoin / mal / soif | avoir besoin de. | avoir besoin de.
+? Couche-___ tôt ce soir. | toi / te / tu | الأمر المثبت: toi. | Positive imperative: toi.
+? Je suis malade ___ trois jours. | depuis / il y a / dans | مستمر منذ: depuis. | Still going on: depuis.
+? On achète des médicaments à la ___. | pharmacie / mairie / poste | الأدوية من الصيدلية. | Medicine comes from the pharmacy.
+? Vous ___ mal où ? | avez / êtes / faites | avoir mal. | avoir mal.
+? Il ne faut pas ___ ici, c'est un hôpital. | fumer / fume / fumez | بعد il faut مصدر. | After il faut, an infinitive.

@@ -53,7 +53,7 @@ rule | للقبول: D'accord ! Avec plaisir ! وللاعتذار: Désolé, je 
 > On se retrouve devant le café à six heures ? | نلتقي أمام المقهى في السادسة؟ | Shall we meet in front of the café at six?
 > Désolée, samedi, je ne peux pas. Et dimanche ? | آسفة، السبت لا أستطيع. والأحد؟ | Sorry, I can't on Saturday. How about Sunday?
 ? Tu es ___ samedi soir ? | libre / heure / rendez-vous | libre = فارغ. | libre = free.
-? On se retrouve ___ sept heures. | à / en / dans | مع الساعة: à. | With a time: à.
+? On se retrouve ___ sept heures. | à / en / au | مع الساعة: à. | With a time: à.
 ? On va au cinéma ? – ___, bonne idée ! | D'accord / Désolé / Minuit | القبول: D'accord. | To accept: D'accord.
 ? Désolé, je ne ___ pas samedi. | peux / peut / pouvez | je ne peux pas. | je ne peux pas.
 ? ___ plaisir, à samedi ! | Avec / Pour / Sans | Avec plaisir = بكل سرور. | Avec plaisir = with pleasure.
@@ -185,9 +185,9 @@ rule | C'est parfait ! = ممتاز. Une autre fois ! = في مرة أخرى. | 
 - devant l'école | أمام المدرسة | in front of the school
 > Est-ce que tu es libre dimanche matin ? | هل أنت فارغ صباح الأحد؟ | Are you free on Sunday morning?
 > On se retrouve à dix heures devant la gare. | نلتقي في العاشرة أمام المحطة. | We're meeting at ten in front of the station.
-? On se ___ devant la gare. | retrouve / trouve / cherche | on se retrouve = نلتقي. | on se retrouve = we meet.
+? On se ___ devant la gare. | retrouve / retrouvent / retrouver | on se retrouve = نلتقي. | on se retrouve = we meet.
 ? À ___ heure commence le film ? | quelle / quel / combien | heure مؤنث: quelle. | heure is feminine: quelle.
-? Dimanche, c'est ___ ! | parfait / désolé / libre | C'est parfait ! | C'est parfait !
+? Dimanche, c'est ___ ! | parfait / désolé / bienvenue | C'est parfait ! | C'est parfait !
 ? Désolée, je ___ ce soir. | travaille / travailles / travaillent | je travaille. | je travaille.
 ? Je ne peux pas, une autre ___ ! | fois / heure-là / séances | une autre fois = مرة أخرى. | une autre fois = another time.
 

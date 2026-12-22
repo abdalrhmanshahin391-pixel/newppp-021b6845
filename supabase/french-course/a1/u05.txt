@@ -179,7 +179,7 @@ rule | aider + شخص مباشرة: Elle aide le médecin. | aider takes the per
 - le soir | مساءً | in the evening
 > Le matin, je travaille et le soir, j'étudie. | صباحًا أعمل ومساءً أدرس. | In the morning I work and in the evening I study.
 > L'après-midi, nous rentrons à la maison. | بعد الظهر نعود إلى البيت. | In the afternoon we go home.
-? ___ midi, nous mangeons ensemble. | À / Le / Dans | à midi. | à midi.
+? ___ midi, nous mangeons ensemble. | À / En / Dans | à midi. | à midi.
 ? Elle ___ sa mère à la maison. | aide / aides / aident | elle aide. | elle aide.
 ? Je suis ___, je rentre. | fatigué / ouvert / bleu | fatigué = متعب. | fatigué = tired.
 ? Après ___ travail, il étudie. | le / la / de | travail مذكر. | travail is masculine.

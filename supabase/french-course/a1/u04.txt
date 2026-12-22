@@ -52,8 +52,8 @@ rule | وهذه جمل يقولها الطالب: Je ne comprends pas. Vous pouv
 ? ___ le livre à la page vingt. | Ouvrez / Écoutez / Répétez | نفتح الكتاب: Ouvrez. | We open a book: Ouvrez.
 ? Vous ___ répéter, s'il vous plaît ? | pouvez / peut / êtes | vous pouvez. | vous pouvez.
 ? Je ne ___ pas. | sais / sait / savez | je ne sais pas. | je ne sais pas.
-? ___ le dialogue sur l'ordinateur. | Écoutez / Ouvrez / Fermez | نستمع إلى الحوار: Écoutez. | We listen to a dialogue: Écoutez.
-? Qu'est-ce que ça ___ dire ? | veut / peut / fait | ça veut dire = يعني. | ça veut dire = it means.
+? ___ le dialogue sur l'ordinateur. | Écoutez / Parlez / Allez | نستمع إلى الحوار: Écoutez. | We listen to a dialogue: Écoutez.
+? Qu'est-ce que ça ___ dire ? | veut / voit / met | ça veut dire = يعني. | ça veut dire = it means.
 ? Page ___, s'il vous plaît. | douze / bleu / ouvert | بعد page رقم. | After page comes a number.
 
 @words W2 | الألوان والأشياء اليومية | Colours and everyday things
@@ -127,8 +127,8 @@ rule | للمكان: dans (في)، sur (على)، sous (تحت). | For place: da
 > Il y a trois livres dans mon sac. | توجد ثلاثة كتب في حقيبتي. | There are three books in my bag.
 ? Il y ___ un sac ici. | a / est / ont | il y a. | il y a.
 ? Il y a ___ fenêtres. | trois / une / la | fenêtres جمع. | fenêtres is plural.
-? Le stylo est ___ le sac. | dans / avec / à | في الحقيبة: dans. | In the bag: dans.
-? Le livre est ouvert ___ la table. | sur / sous / de | الكتاب المفتوح على الطاولة: sur. | The open book is on the table: sur.
+? Le stylo est ___ le sac. | dans / de / à | في الحقيبة: dans. | In the bag: dans.
+? Le livre est ouvert ___ la table. | sur / dans / de | الكتاب المفتوح على الطاولة: sur. | The open book is on the table: sur.
 ? Le chat dort ___ la chaise, on ne voit pas sa tête. | sous / en / de | لا نراه: تحت الكرسي، sous. | We can't see it: under the chair, sous.
 ? Dans la classe, il y a ___ étudiants. | vingt / un / le | étudiants جمع. | étudiants is plural.
 # Il n'y a pas de… | لا يوجد… | There isn't, there aren't
@@ -143,7 +143,7 @@ rule | السؤال: Il y a un café ici ? أو Est-ce qu'il y a un café ici ? 
 > Est-ce qu'il y a une école ici ? | هل توجد مدرسة هنا؟ | Is there a school here?
 ? Il n'y a pas ___ chaise. | de / une / la | في النفي: de. | In the negative: de.
 ? Il n'y a pas ___ ici. | d'ordinateur / de ordinateur / un ordinateur | قبل حرف علة: d'. | Before a vowel: d'.
-? Il ___ pas de porte. | n'y a / y a / n'a | il n'y a pas. | il n'y a pas.
+? Il ___ pas de porte. | n'y a / y a / y n'a | il n'y a pas. | il n'y a pas.
 ? Est-ce ___ y a un parking ? | qu'il / que / il | Est-ce qu'il y a… ? | Est-ce qu'il y a… ?
 ? Il y a ___ café dans la rue ? | un / de / d' | في الإثبات والسؤال: un. | In a plain question: un.
 ? Il n'y a pas ___ livres dans le sac. | de / des / les | des تصير de. | des becomes de.

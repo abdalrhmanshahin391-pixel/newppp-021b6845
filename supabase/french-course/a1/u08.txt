@@ -35,7 +35,7 @@ rule | نقرأ 2,50 € هكذا: deux euros cinquante. | We read 2,50 € like
 > Ce sac coûte trente euros. | هذه الحقيبة سعرها ثلاثون يورو. | This bag costs thirty euros.
 > Vous payez par carte ou en espèces ? | هل تدفع بالبطاقة أم نقدًا؟ | Are you paying by card or in cash?
 ? Ça ___ combien, ce livre ? | coûte / coûtes / coûtent | ça coûte. | ça coûte.
-? Vous payez ___ carte ? | par / en / avec la | par carte. | par carte.
+? Vous payez ___ carte ? | par / en / à | par carte. | par carte.
 ? 200 euros pour un stylo ? C'est trop ___ ! | cher / petit / frais | سعر عالٍ = cher. | A high price = cher.
 ? 3,20 € : trois euros ___. | vingt / deux / trente | 20 سنتًا. | 20 cents.
 ? Ça fait ___ ? – Quinze euros. | combien / comment / quoi | السعر: combien. | Price: combien.

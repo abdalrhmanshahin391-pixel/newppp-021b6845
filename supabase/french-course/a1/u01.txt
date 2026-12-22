@@ -182,8 +182,8 @@ rule | نستعمل جمل الحوار: نعتذر عن التأخر، ونقد
 > Voici Claire, elle est française. | هذه كلير، هي فرنسية. | This is Claire, she is French.
 > Bienvenue en classe, Omar ! | أهلًا بك في الصف يا عمر! | Welcome to the class, Omar!
 ? ___ Paul, il est français. | Voici / Pardon / Merci | Voici = هذا / هذه (للتقديم). | Voici = this is (to introduce).
-? Je suis en ___, pardon ! | retard / classe / bien | en retard = متأخر. | en retard = late.
-? Ce n'est pas ___. | grave / bien / retard | Ce n'est pas grave = لا بأس. | Ce n'est pas grave = it doesn't matter.
+? Je suis en ___, pardon ! | retard / grave / bien | en retard = متأخر. | en retard = late.
+? Ce n'est pas ___. | grave / merci / retard | Ce n'est pas grave = لا بأس. | Ce n'est pas grave = it doesn't matter.
 ? ___, Lina ! Entrez ! | Bienvenue / Au revoir / Bonne nuit | Bienvenue = أهلًا وسهلًا. | Bienvenue = welcome.
 ? Ça va bien, merci. Et ___ ? | toi / tu / te | Et toi ? | Et toi ?
 

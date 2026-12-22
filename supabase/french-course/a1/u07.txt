@@ -110,7 +110,7 @@ rule | مع aimer، adorer، détester نستعمل le / la / les: J'aime le poi
 ? J'aime ___ thé. | le / du / de | aimer + le. | aimer + le.
 ? Elle déteste ___ poisson. | le / du / de | détester + le. | détester + le.
 ? Nous ne buvons pas ___. | d'alcool / de l'alcool / de alcool | قبل حرف علة في النفي: d'. | Negative before a vowel: d'.
-? Tu bois ___ lait le matin ? | du / de / le | كمية غير محددة في سؤال: du. | An uncounted amount in a question: du.
+? Tu bois ___ lait le matin ? | du / de / des | كمية غير محددة في سؤال: du. | An uncounted amount in a question: du.
 
 @lesson G2 | Vouloir, pouvoir, devoir | يريد، يستطيع، يجب | want, can, must
 intro | ثلاثة أفعال مهمة يأتي بعدها فعل في المصدر: Je veux manger، Je peux entrer، Je dois partir. | Three key verbs followed by an infinitive: Je veux manger, Je peux entrer, Je dois partir.

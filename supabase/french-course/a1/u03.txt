@@ -146,7 +146,7 @@ rule | votre أيضًا لشخص واحد بشكل رسمي: votre nom. | votre 
 ? Nous aimons ___ professeur. | notre / nos / leurs | مفرد: notre. | Singular: notre.
 ? Paul et Emma aiment ___ enfants. | leurs / leur / notre | جمع: leurs. | Plural: leurs.
 ? Madame, c'est ___ fille ? | votre / vos / tes | رسمي ومفرد: votre. | Formal and singular: votre.
-? Mes parents habitent avec ___ fils. | leur / leurs / ses | ابن واحد: leur. | One son: leur.
+? Mes parents habitent avec ___ fille. | leur / leurs / ses | ابنة واحدة: leur. | One daughter: leur.
 ? Nous invitons ___ amis. | nos / notre / votre | جمع: nos. | Plural: nos.
 ? Messieurs, ___ passeports, s'il vous plaît. | vos / votre / nos | جمع ورسمي: vos. | Plural and formal: vos.
 
@@ -181,7 +181,7 @@ rule | ثم نصفه بـ être وavoir: Il est grand. Il a les yeux noirs. | Th
 > À gauche, c'est ma tante Salma. | على اليسار خالتي سلمى. | On the left is my aunt Salma.
 > Elle est grande et elle a les cheveux courts. | هي طويلة وشعرها قصير. | She is tall and has short hair.
 > La dame à droite est ma voisine. | السيدة على اليمين جارتي. | The lady on the right is my neighbour.
-? À ___, c'est mon oncle. | droite / côté / photo | à droite = على اليمين. | à droite = on the right.
+? À ___, c'est mon oncle. | droite / devant / photo | à droite = على اليمين. | à droite = on the right.
 ? Elle ___ les cheveux blonds. | a / est / as | avoir les cheveux… | avoir les cheveux…
 ? Il ___ petit et drôle. | est / a / ont | صفة مع être. | An adjective goes with être.
 ? Au milieu, ___ ma grand-mère. | c'est / il est / elle a | للتقديم: c'est. | To introduce: c'est.
