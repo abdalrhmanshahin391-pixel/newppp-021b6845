@@ -524,7 +524,7 @@ export function ShadowingPage({
                           <small>
                             {t(
                               `${sessionsCount("en", many)} of ${EACH}`,
-                              `${sessionsCount("ar", many)}، كل وحدة ${EACH}`,
+                              `${sessionsCount("ar", many)} من ${EACH}`,
                             )}
                           </small>
                         </span>
@@ -652,7 +652,10 @@ function End({
       </h1>
       <p>
         {back.length
-          ? t(`${back.length} will come back to you.`, `${back.length} بيرجعولك.`)
+          ? t(
+              `${back.length} will come back to you.`,
+              back.length === 1 ? "كرت واحد بيرجعلك." : `${back.length} بيرجعولك.`,
+            )
           : t("Nothing comes back before tomorrow.", "ولا كرت بيرجع قبل بكرا.")}{" "}
         <bdi dir="ltr">{clock(seconds)}</bdi>
       </p>

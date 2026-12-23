@@ -862,8 +862,8 @@
   display: block;
   overflow-wrap: anywhere;
 }
-.sh-inside li bdi {
-  text-align: start;
+[dir="rtl"] .sh-inside li bdi {
+  text-align: right;
 }
 .sh-inside li small {
   color: var(--sh-muted);

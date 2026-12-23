@@ -588,7 +588,7 @@ async function sessions(size, ui) {
     await again.goto(`${origin}/shadowing?ui=${ui}`);
     await subject(again, HOME).locator("header .sh-box").click();
     const subs = async () => {
-      for (const name of [WORK, "Anatomie"]) {
+      for (const name of [HOME, WORK, "Anatomie"]) {
         const head = subject(again, name).locator(".sh-name");
         if ((await head.getAttribute("aria-expanded")) === "false") await head.click();
       }
