@@ -627,8 +627,8 @@ groups of real links and the existing legal destinations stay available. Short
 opening copy and Start learning sit beside the links on desktop; on phones they
 stack above two link columns. A large decorative Uzywa wordmark closes the page,
 with one thin blue learning thread behind its letters. Existing bundled Noto Sans
-Arabic supports Arabic copy. No new font assets, image downloads, scroll listeners
-or automatic animations. Links have 44px hit areas,
+Arabic supports Arabic copy. No new font assets, image downloads or scroll
+listeners; the one animation is Emith's, below. Links have 44px hit areas,
 readable muted text, visible focus and RTL layouts. Full-screen study keeps its
 footer exclusion.
 
@@ -637,6 +637,17 @@ look), as first done for the blog: the blog's
 white surface with a thin `#e6e5e4` rule, ink `#181719` text, muted `#646365`, the grotesk
 font, 14px links, a lighter 500-weight heading, the black pill «Start learning» like the blog
 header, and a pale `#efeeed` wordmark. Layout, links and the blue thread are unchanged.
+
+**Emith on the letters** (Dec 2026, the owner's request; `EmithFooterFilm.tsx`, drawn by
+`emith-film/ledge.ts` with the board films' pen): she lies on top of the big UZYWA letters, cheek
+on her fist, feet in the air, and holds the end of the blue thread. With it she draws a flower, a
+heart, then a star, each one line; she looks up and smiles, taps the thread, and the drawing runs
+back into it and off behind the letters as a wave. The thread comes out of the U's opening, and
+makes one loop in the open air beside her where there is room (none on a phone). Each visit starts
+with the next drawing. Her lines are the footer's own text colour on its own surface, so the dark
+footer shows her in chalk. She is fetched only when the footer is within 900px, stops off the
+screen, and is one still picture with reduced motion; without her the footer keeps the plain
+thread. `scripts/check-footer.mjs` holds her place on the letters from 320 to 1920px.
 
 The study header keeps Back to lessons and optional PDF download. The lesson
 title and admin-preview notice remain available to screen readers. Visible sample
