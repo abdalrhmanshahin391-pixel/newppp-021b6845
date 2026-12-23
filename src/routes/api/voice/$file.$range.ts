@@ -19,14 +19,22 @@ async function addressOf(name: string, fresh: boolean): Promise<string> {
   return address;
 }
 
+/** A release that is not public any more is left alone for a while: our own copy answers at once. */
+let releaseBackAt = 0;
+const LEAVE_MS = 600_000;
+
 async function fromRelease(name: string, from: number, to: number): Promise<ArrayBuffer | null> {
+  if (Date.now() < releaseBackAt) return null;
+  let gone = true;
   for (const fresh of [false, true]) {
     const answer = await fetch(await addressOf(name, fresh), {
       headers: { Range: `bytes=${from}-${to}` },
     }).catch(() => null);
     if (answer?.status === 206) return answer.arrayBuffer();
+    gone &&= answer?.status === 404;
     await answer?.body?.cancel();
   }
+  if (gone) releaseBackAt = Date.now() + LEAVE_MS;
   return null;
 }
 
