@@ -15,7 +15,7 @@ import {
 } from "react";
 import { QueryClientContext } from "@tanstack/react-query";
 import { useGroqRequests } from "@/hooks/useGroqRequests";
-import { useEmithPack } from "@/hooks/useEmithPack";
+import { useEmithTopUp } from "@/hooks/useUsageOffers";
 import { latestStatus } from "@/hooks/useEmithServerFn";
 import { groqRequestLevel } from "@/lib/groq-requests";
 import {
@@ -396,7 +396,8 @@ export function RitaRealtimeV3({
   // the worker writes no new boards in this call and the board says how to top up.
   const queryClient = useContext(QueryClientContext);
   const emithStatus = useGroqRequests().data;
-  const { pack: emithPack } = useEmithPack();
+  // The top-up is offered only to those who may buy it (a paid plan); others are shown the plans.
+  const emithTopUp = useEmithTopUp();
   const [emithBoardsOff, setEmithBoardsOff] = useState(false);
   const boardSide = useBoardSide();
   const boardSideRef = useRef(boardSide);
@@ -2904,7 +2905,7 @@ export function RitaRealtimeV3({
         workRef={boardSide === "sheet" ? setDrawerWork : undefined}
         onClose={boardSide === "sheet" ? () => setBoardOpen(false) : undefined}
         notice={
-          emithPack && (emithBoardsOff || groqRequestLevel(emithStatus) === "out") ? (
+          emithBoardsOff || groqRequestLevel(emithStatus) === "out" ? (
             <div className="ft-board-topup" role="status">
               <p>
                 <b>{lt("خلصت طلبات Emith تبعتك", "Your Emith requests have run out")}</b>
@@ -2919,9 +2920,15 @@ export function RitaRealtimeV3({
                     )}
               </p>
               {/* A new tab: the call goes on here. */}
-              <a href={`/checkout?pack=${emithPack.slug}`} target="_blank" rel="noopener">
-                {lt("اشحن طلبات Emith", "Top up Emith requests")}
-              </a>
+              {emithTopUp.href ? (
+                <a href={emithTopUp.href} target="_blank" rel="noopener">
+                  {lt("اشحن طلبات Emith", "Top up Emith requests")}
+                </a>
+              ) : (
+                <a href="/pricing" target="_blank" rel="noopener">
+                  {lt("شوف الخطط", "See the plans")}
+                </a>
+              )}
             </div>
           ) : null
         }

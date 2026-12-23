@@ -44,6 +44,9 @@ on:
       - "src/components/header/**"
       - "src/components/home/procreate/ProHeader.tsx"
       - "src/components/CreditsMeter.tsx"
+      - "src/components/usage-card.css"
+      - "src/lib/usage-card*"
+      - "src/hooks/useUsageOffers.ts"
       - "src/components/language/LanguageMenu.tsx"
       - "src/components/blog/BlogPage.tsx"
       - "src/i18n/**"
@@ -99,6 +102,8 @@ jobs:
         run: node --test src/components/rita-study/mascot/mascot.test.ts
       - name: Header menus (panel placement, highlight, keys)
         run: node --test src/components/header/menu-motion.test.ts
+      - name: The usage card's chip, meters and starting price
+        run: node --test src/lib/usage-card.test.ts
       - name: Every page you can use needs an account
         run: node scripts/check-guest-routes.mjs
       - name: Home introduction film's card (scroll growth, catch-up)
