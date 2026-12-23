@@ -14,9 +14,16 @@ const figure = JSON.parse(
 function paper() {
   let calls = 0;
   (globalThis as Record<string, unknown>).Path2D = class {
-    constructor(d: string) {
-      assert.ok(!/NaN|Infinity|undefined/.test(d), "a pen line with a broken number");
+    constructor(d?: string) {
+      assert.ok(!/NaN|Infinity/.test(d ?? ""), "a pen line with a broken number");
     }
+    moveTo(...at: number[]) {
+      assert.ok(at.every(Number.isFinite), "a shape with a broken number");
+    }
+    lineTo = this.moveTo;
+    quadraticCurveTo = this.moveTo;
+    arc = this.moveTo;
+    closePath() {}
   };
   const make = (): HTMLCanvasElement => {
     const canvas = { width: 8, height: 8 } as HTMLCanvasElement;

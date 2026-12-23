@@ -47,6 +47,61 @@ const COLORS = {
 };
 const FOOT: Pt = [575, 1020];
 type Ctx = CanvasRenderingContext2D;
+/** The part of a context that he and the ground are drawn with, so a pad can take its place. */
+type Pad = Pick<
+  Ctx,
+  | "globalAlpha"
+  | "fillStyle"
+  | "beginPath"
+  | "moveTo"
+  | "lineTo"
+  | "quadraticCurveTo"
+  | "closePath"
+  | "arc"
+  | "createLinearGradient"
+> & { fill(shape?: Path2D | CanvasFillRule): void };
+type Stroke = { path: Path2D; fill: Ctx["fillStyle"]; alpha: number; rule: CanvasFillRule };
+
+/** Writes down what is drawn on it, ready to be drawn again without working any line out twice. */
+class Pages implements Pad {
+  globalAlpha = 1;
+  fillStyle: Ctx["fillStyle"] = COLORS.line;
+  readonly strokes: Stroke[] = [];
+  private path = new Path2D();
+  private readonly context: Ctx;
+  constructor(context: Ctx) {
+    this.context = context;
+  }
+  beginPath() {
+    this.path = new Path2D();
+  }
+  moveTo(x: number, y: number) {
+    this.path.moveTo(x, y);
+  }
+  lineTo(x: number, y: number) {
+    this.path.lineTo(x, y);
+  }
+  quadraticCurveTo(a: number, b: number, x: number, y: number) {
+    this.path.quadraticCurveTo(a, b, x, y);
+  }
+  closePath() {
+    this.path.closePath();
+  }
+  arc(x: number, y: number, r: number, from: number, to: number) {
+    this.path.arc(x, y, r, from, to);
+  }
+  createLinearGradient(a: number, b: number, x: number, y: number) {
+    return this.context.createLinearGradient(a, b, x, y);
+  }
+  fill(shape?: Path2D | CanvasFillRule) {
+    this.strokes.push({
+      path: typeof shape === "object" ? shape : this.path,
+      fill: this.fillStyle,
+      alpha: this.globalAlpha,
+      rule: shape === "evenodd" ? "evenodd" : "nonzero",
+    });
+  }
+}
 /** Where things stand: canvas size, his scale, his feet, the star, his height, and where the words begin. */
 export type View = {
   w: number;
@@ -182,7 +237,7 @@ export function scene(
     return o;
   }
 
-  const shape = (c: Ctx, p: Pt[]) => {
+  const shape = (c: Pad, p: Pt[]) => {
     // a closed shape with its corners eased, never by more than the pen would
     const n = p.length,
       to = (a: Pt, b: Pt): Pt => {
@@ -201,7 +256,7 @@ export function scene(
     c.closePath();
   };
   const pen = (
-    c: Ctx,
+    c: Pad,
     p: Pt[],
     w: number,
     id: number,
@@ -250,7 +305,7 @@ export function scene(
   const gust = (t: number, ph: number, k = 1) =>
     Math.sin((TAU * 3 * t) / LOOP + ph) * 0.6 + Math.sin((TAU * 7 * t) / LOOP + ph * 1.7) * 0.4 * k;
 
-  function man(c: Ctx, t: number, seed: number, intro: number, s: number) {
+  function man(c: Pad, t: number, seed: number, intro: number, s: number) {
     const F = pts[Math.floor(mod(t, LOOP) * FPS + 1e-6) % pts.length];
     const W = Math.max(8.2, 2.1 / s),
       amp = Math.min(2.2, 0.42 / s);
@@ -344,7 +399,7 @@ export function scene(
   }
 
   function head(
-    c: Ctx,
+    c: Pad,
     t: number,
     seed: number,
     m: [number, number][],
@@ -629,7 +684,7 @@ export function scene(
     return b[0];
   };
 
-  function ground(c: Ctx, seed: number, v: View, intro: number) {
+  function ground(c: Pad, seed: number, v: View, intro: number) {
     const s = v.s,
       W = Math.max(8.2, 2.1 / s),
       amp = Math.min(3, 0.5 / s),
@@ -692,7 +747,7 @@ export function scene(
     );
     c.globalAlpha = 1;
     ripples.forEach((r, i) => {
-      if (r.y > low) return;
+      if (r.y > low || r.x - r.len / 2 > x1) return;
       const p: Pt[] = [];
       const ex = Math.max(edgeX(r.y + 14) + 46, 0);
       for (let j = 0; j <= 9; j++) {
@@ -718,7 +773,7 @@ export function scene(
           [u, w] = rot(Math.cos(a) * 34, Math.sin(a) * 11, q.tilt);
         p.push([q.x + u, q.y + w]);
       }
-      pen(c, through(p, 3), W * 0.5, 600 + i, seed, amp * 0.4, k, 0, 0.2);
+      pen(c, through(p, 3), W * 0.5, 900 + i, seed, amp * 0.4, k, 0, 0.2);
     });
     c.globalAlpha = 1;
   }
@@ -829,8 +884,8 @@ export function scene(
       [sx, sy] = v.star,
       far = Math.hypot(Math.max(sx, v.w - sx), v.h),
       ring = (mod(t, LOOP / 2) / (LOOP / 2)) * far * 1.25;
-    c.strokeStyle = "#fff";
-    c.lineCap = "butt";
+    // A thousand marks in forty shades at most: one stroke for each shade, not one for each mark.
+    const shades: (Path2D | undefined)[] = [];
     for (let j = 0; j * step < v.h; j++)
       for (let i = 0; i * step < v.w; i++) {
         const n = j * 211 + i,
@@ -848,14 +903,20 @@ export function scene(
           len = 1.7 + (4.5 + z * 3) * l,
           px = x + (dx / d) * l * 5,
           py = y + (dy / d) * l * 5;
-        c.globalAlpha =
-          k * (0.13 + z * 0.14 + (0.42 + z * 0.2) * l) * clamp(1.05 - (y / v.h) * 0.35);
-        c.lineWidth = 1.6;
-        c.beginPath();
-        c.moveTo(px - ((dx / d) * len) / 2, py - ((dy / d) * len) / 2);
-        c.lineTo(px + ((dx / d) * len) / 2, py + ((dy / d) * len) / 2);
-        c.stroke();
+        const alpha = (0.13 + z * 0.14 + (0.42 + z * 0.2) * l) * clamp(1.05 - (y / v.h) * 0.35),
+          shade = Math.round(clamp(alpha) * 40);
+        const marks = (shades[shade] ??= new Path2D());
+        marks.moveTo(px - ((dx / d) * len) / 2, py - ((dy / d) * len) / 2);
+        marks.lineTo(px + ((dx / d) * len) / 2, py + ((dy / d) * len) / 2);
       }
+    c.strokeStyle = "#fff";
+    c.lineCap = "butt";
+    c.lineWidth = 1.6;
+    shades.forEach((marks, shade) => {
+      if (!marks) return;
+      c.globalAlpha = (k * shade) / 40;
+      c.stroke(marks);
+    });
     c.globalAlpha = 1;
   }
 
@@ -899,6 +960,28 @@ export function scene(
     c.restore();
   }
 
+  // Every line of the loop is worked out once: his 192 pictures and the ground's six.
+  let known = "";
+  const pages = new Map<string, Stroke[]>();
+  function play(c: Ctx, v: View, key: string | null, paint: (pad: Pad) => void) {
+    const size = `${v.w} ${v.h} ${v.s}`;
+    if (known !== size) pages.clear();
+    known = size;
+    let strokes = key === null ? undefined : pages.get(key);
+    if (!strokes) {
+      const pad = new Pages(c);
+      paint(pad);
+      strokes = pad.strokes;
+      if (key !== null) pages.set(key, strokes);
+    }
+    for (const { path, fill, alpha, rule } of strokes) {
+      c.fillStyle = fill;
+      c.globalAlpha = alpha;
+      c.fill(path, rule);
+    }
+    c.globalAlpha = 1;
+  }
+
   /** One picture, `clock` seconds after the start: it draws itself in, then the loop runs. */
   return function draw(c: Ctx, clock: number, v: View) {
     const intro = clamp(clock / INTRO),
@@ -910,15 +993,18 @@ export function scene(
       };
     const lit = intro >= 1 ? 1 : smooth((intro - 0.68) / 0.32),
       dots = intro >= 1 ? 1 : smooth(intro / 0.4),
-      live = intro < 1 ? String(clock) : "";
+      // While they draw themselves in, 24 steps a second; each is done before the star is.
+      step = Math.floor(clock * FPS) / FPS / INTRO,
+      ground0 = intro < 0.7 ? step : 1,
+      man0 = intro < 0.94 ? step : 1;
     c.fillStyle = COLORS.page;
     c.fillRect(0, 0, v.w, v.h);
     field(c, t, v, dots);
     star(c, t, v, seed, lit);
     const sky = Math.max(0, Math.floor(v.y - 420 * v.s));
-    keep(c, "ground", seed + live, v, [0, sky, v.w, v.h - sky], (k) => {
+    keep(c, "ground", `${seed}:${ground0}`, v, [0, sky, v.w, v.h - sky], (k) => {
       own(k);
-      ground(k, seed, v, intro);
+      play(k, v, ground0 < 1 ? null : `ground ${seed}`, (pad) => ground(pad, seed, v, ground0));
       {
         // the ground sinks into the page's black before the words begin
         const y = (v.words - v.y) / v.s,
@@ -933,11 +1019,12 @@ export function scene(
     own(c);
     sand(c, t, v, lit, false);
     c.restore();
-    const pic = Math.floor(mod(t, LOOP) * FPS + 1e-6);
+    const pic = Math.floor(mod(t, LOOP) * FPS + 1e-6),
+      wobble = intro < 1 ? seed % 3 : Math.floor(pic / 3) % 3;
     keep(
       c,
       "man",
-      pic + ":" + (seed % 3) + live,
+      `${pic}:${wobble}:${man0}`,
       v,
       [
         Math.floor(v.x - 600 * v.s),
@@ -948,7 +1035,7 @@ export function scene(
       (k) => {
         own(k);
         k.translate(-FOOT[0], -FOOT[1]);
-        man(k, pic / FPS, seed % 3, intro, v.s);
+        play(k, v, man0 < 1 ? null : `man ${pic}`, (pad) => man(pad, pic / FPS, wobble, man0, v.s));
       },
     );
     c.save();

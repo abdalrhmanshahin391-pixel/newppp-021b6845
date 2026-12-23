@@ -310,8 +310,21 @@ const look = (page) =>
 
 async function checkScene(page, name) {
   await page.locator('.ls-scene[data-ready="true"]').waitFor({ timeout: 15000 });
-  await page.waitForTimeout(5200); // it has drawn itself in, and his robe is moving
-  const first = await look(page);
+  // It draws itself in within seconds (a machine with no graphics chip takes longer), then his robe
+  // moves.
+  const from = Date.now();
+  let first = await look(page);
+  while (Date.now() - from < 15000 && first.brown < 1500) {
+    await page.waitForTimeout(500);
+    first = await look(page);
+  }
+  const drawn = Date.now() - from;
+  await page.waitForTimeout(1500);
+  first = await look(page);
+  if (first.brown <= 1500 && process.env.PRINT_PREVIEW) {
+    const jpg = await page.screenshot({ type: "jpeg", quality: 60 });
+    console.log(`PREVIEW failed-${name} ${jpg.toString("base64")}`);
+  }
   assert.ok(
     first.brown > 1500 && first.white > 800 && first.blue > 60,
     `${name}: ${JSON.stringify(first)}`,
@@ -336,7 +349,9 @@ async function checkScene(page, name) {
   });
   assert.ok(box.words >= box.place - 1, `${name}: the words begin under the scene`);
   assert.ok(box.search.bottom < page.viewportSize().height, `${name}: the search is in view`);
-  console.log(`${name}: scene ${JSON.stringify(first)}, ${pace} pictures a second`);
+  console.log(
+    `${name}: scene ${JSON.stringify(first)}, drawn after ${drawn}ms, ${pace} pictures a second`,
+  );
 }
 
 /** Reduced motion: one finished picture that stays as it is. */

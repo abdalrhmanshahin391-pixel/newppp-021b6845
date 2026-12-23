@@ -55,7 +55,7 @@ export function LibraryStar() {
           // A slow device draws half the pictures at the same speed: the page comes first.
           if (!view || (last && step < (cost > 9 ? 30 : 12))) return;
           last = now;
-          clock += Math.min(step, 100) / 1000;
+          clock += Math.min(step, 250) / 1000;
           if (clock >= INTRO + LOOP) clock -= LOOP;
           const from = performance.now();
           draw(c, clock, view);
