@@ -550,7 +550,18 @@ async function session(size, ui) {
   assert.equal(await count(page), 120, "what the flashcards page sent is ticked");
   await page.locator(".sh-panel .sh-row button").last().click();
   await page.locator(".sh-size button").first().click();
-  await page.evaluate(() => (window.__heard = "einen schönen tag noch"));
+  // What the learner says to each card, known before the card comes; anything else is silence.
+  await page.evaluate(() => {
+    window.__say = {
+      "Einen schönen Tag noch!": "einen schönen tag noch",
+      "Die Straße ist schön.": "die straße ist schon",
+      "Der Zug hat zehn Minuten Verspätung.": "der zug hat zehn",
+      "Nach der Brücke ist die Kirche.": "nach der brucke ist die kirche",
+      "Können Sie das bitte wiederholen?": "können sie das bitte wiederholen",
+    };
+    window.__heard = () =>
+      window.__say[document.querySelector(".sh-line").getAttribute("aria-label")] ?? "";
+  });
   await page.locator(".sh-act .sh-go").last().click();
   await until(page, "speaking");
   const before = await places(page);
@@ -565,23 +576,20 @@ async function session(size, ui) {
   await still("right");
   await shot(page, `${name}-right`);
 
-  await page.evaluate(() => (window.__heard = "die straße ist schon"));
   await until(page, "judged");
   assert.match(await page.locator(".sh-line span[data-look=near]").innerText(), /schön/);
   assert.match(await page.locator(".sh-help").innerText(), /schon/);
   await still("close");
   await shot(page, `${name}-close`);
   // Tried again and right: it comes back tomorrow.
-  await page.evaluate(() => (window.__heard = "die straße ist schön"));
+  await page.evaluate(() => (window.__say["Die Straße ist schön."] = "die straße ist schön"));
   await press(page, "جرّب", "Try again").click();
   await until(page, "right");
 
-  await page.evaluate(() => (window.__heard = "der zug hat zehn"));
   await until(page, "judged");
   assert.equal(await page.locator(".sh-line span[data-look=miss]").count(), 2);
   await still("missing");
   await shot(page, `${name}-missing`);
-  await page.evaluate(() => (window.__heard = ""));
   const next = press(page, "الكرت اللي بعده", "Next card");
   await next.click();
 
@@ -589,7 +597,6 @@ async function session(size, ui) {
   await until(page, "judged");
   await still("silent");
   await shot(page, `${name}-silent`);
-  await page.evaluate(() => (window.__heard = "nach der brucke ist die kirche"));
   await next.click();
   await until(page, "judged");
   await page.locator(".sh-mine").click();
@@ -599,7 +606,6 @@ async function session(size, ui) {
   assert.equal(await page.evaluate(() => window.__played.at(-1).pace), 0.75, "slow");
   await press(page, "إيقاف", "Pause").click();
   await until(page, "paused");
-  await page.evaluate(() => (window.__heard = "können sie das bitte wiederholen"));
   await press(page, "جرّب", "Try again").click();
   await until(page, "right");
 
@@ -612,8 +618,12 @@ async function session(size, ui) {
   // Right first time twice (10, 10), later (11), wrong (01), "I said it right" (10); unheard: none.
   assert.deepEqual(kinds, ["01", "10", "10", "10", "11"], "what was saved");
 
-  // The rest are skipped unheard; the wrong one comes once more at the end.
-  await page.evaluate(() => (window.__heard = ""));
+  // The rest are skipped unheard; the wrong one comes once more at the end, and is said right.
+  await page.evaluate(
+    () =>
+      (window.__say["Der Zug hat zehn Minuten Verspätung."] =
+        "der zug hat zehn minuten verspätung"),
+  );
   for (let i = 0; i < 20 && !(await page.locator(".sh-end").count()); i += 1) {
     if (
       await page
@@ -621,7 +631,6 @@ async function session(size, ui) {
         .filter({ hasText: ar ? "مرة ثانية" : "Once more" })
         .count()
     ) {
-      await page.evaluate(() => (window.__heard = "der zug hat zehn minuten verspätung"));
       await still("once more");
       await until(page, "right");
       break;
@@ -821,10 +830,12 @@ const jobs = {
   "repeat-laptop": () => repeat("laptop", "ar"),
 };
 const failures = [];
+const waiting = Object.entries(jobs).filter(([name]) => !only || only.includes(name));
+// A few at a time: on a crowded machine a page answers later than a learner ever would.
 await Promise.all(
-  Object.entries(jobs)
-    .filter(([name]) => !only || only.includes(name))
-    .map(async ([name, job]) => {
+  Array.from({ length: 6 }, async () => {
+    for (let next = waiting.shift(); next; next = waiting.shift()) {
+      const [name, job] = next;
       try {
         current = name;
         await job();
@@ -847,7 +858,8 @@ await Promise.all(
         console.log("  errors:", page?.errors);
         console.log("FAILED", name, String(error?.message ?? error).slice(0, 900));
       }
-    }),
+    }
+  }),
 );
 const paid = asked.filter((path) => path.startsWith("PAID"));
 if (paid.length) {
