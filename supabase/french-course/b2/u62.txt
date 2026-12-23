@@ -1,0 +1,206 @@
+@unit 62 | المدينة وطرق الكلام | The city and ways of speaking
+
+@words W1 | تخطيط المدينة | City planning
+l'urbanisme | التخطيط العمراني | town planning | L'urbanisme change nos quartiers. | يغيّر التخطيط العمراني أحياءنا. | Town planning changes our neighbourhoods. | 🏗️
+un logement social | سكن شعبي | social housing | Elle a obtenu un logement social. | حصلت على سكن شعبي. | She got social housing. | 🏢
+un chantier | ورشة بناء | building site | Il y a un chantier devant chez nous. | توجد ورشة بناء أمام بيتنا. | There's a building site outside our house. | 🚧
+une piste cyclable | مسار دراجات | cycle lane | On trace une piste cyclable. | يرسمون مسارًا للدراجات. | They're marking out a cycle lane. | 🚲
+un transport en commun | وسيلة نقل عام | public transport | Le tramway est un transport en commun. | الترام وسيلة نقل عام. | The tram is public transport. | 🚋
+un riverain | ساكن الشارع | local resident | Un riverain se plaint du bruit. | يشتكي ساكن من الضجيج. | A local resident is complaining about the noise. | 🏘️
+la mixité sociale | الاختلاط الاجتماعي | social mix | Ce projet favorise la mixité sociale. | يشجع هذا المشروع الاختلاط الاجتماعي. | This project encourages a social mix. | 🧑‍🤝‍🧑
+aménager | يهيّئ، ينظم المكان | to develop, to lay out | On va aménager les quais. | ستُهيَّأ ضفاف النهر. | The riverbanks are going to be developed. | 🌳
+démolir | يهدم | to demolish | Ils veulent démolir la vieille gare. | يريدون هدم المحطة القديمة. | They want to demolish the old station. | 🔨
+desservir | يخدم (بالمواصلات) | to serve (by transport) | Le bus va desservir le nouvel hôpital. | ستخدم الحافلة المستشفى الجديد. | The bus will serve the new hospital. | 🚌
+bruyant | صاخب | noisy | Ce carrefour est bruyant. | هذا المفترق صاخب. | This crossroads is noisy. | 📢
+verdoyant | كثير الخضرة | leafy, green | C'est un parc verdoyant. | هذه حديقة كثيرة الخضرة. | It's a leafy park. | 🌿
+* Les {riverains} ont signé une pétition. | وقّع السكان عريضة. | Local residents signed a petition.
+* Le métro {dessert} mal la banlieue nord. | لا يخدم المترو الضاحية الشمالية جيدًا. | The metro serves the northern suburbs badly.
+* On a {démoli} trois immeubles. | هُدمت ثلاث عمارات. | Three buildings were demolished.
+* Le {chantier} durera deux ans. | ستدوم الورشة سنتين. | The building work will last two years.
+* La place a été {aménagée} pour les enfants. | هُيّئت الساحة للأطفال. | The square was laid out for children.
+* Prends les {transports en commun}, c'est plus rapide. | خذ المواصلات العامة، هذا أسرع. | Take public transport, it's faster.
+
+@lesson S1 | Réunion de quartier | اجتماع الحي | A neighbourhood meeting
+intro | مشروع في الحي: نسأل، نعترض، نقترح حلًا وسطًا، ونلخص القرارات. | A project in the neighbourhood: asking, objecting, proposing a compromise and summing up.
+sum | Qu'est-il prévu pour… ? / Nous demandons que… / On pourrait couper la poire en deux. | Qu'est-il prévu pour… ? / Nous demandons que… / On pourrait couper la poire en deux.
+# Poser les bonnes questions | نطرح الأسئلة الصحيحة | Asking the right questions
+rule | أسئلة رسمية بالقلب: Qu'est-il prévu ? Quand les travaux commenceront-ils ? | Formal inverted questions: Qu'est-il prévu ? Quand les travaux commenceront-ils ?
+rule | نطلب ضمانات: Qui nous garantit que… ? Dans quel délai ? | Asking for guarantees: Qui nous garantit que… ? Dans quel délai ?
+- les travaux | الأشغال | roadworks, building work
+- à quelle échéance | في أي أجل | by when
+- avoir un impact sur | يؤثر في | to have an impact on
+- le stationnement | وقوف السيارات | parking
+- consulter les habitants | يستشير السكان | to consult the residents
+> Quand les travaux commenceront-ils, et qui paiera ? | متى ستبدأ الأشغال ومن سيدفع؟ | When will the work start, and who will pay?
+> Pourquoi les habitants n'ont-ils pas été consultés ? | لماذا لم يُستشَر السكان؟ | Why weren't the residents consulted?
+? Les travaux dureront-___ longtemps ? | ils / elles / il | travaux مذكر جمع: ils. | travaux is masculine plural: ils.
+? ___ prévu pour les personnes âgées ? | Qu'est-il / Quoi est-il / Quel est-il | شيء في سؤال رسمي: qu'est-il. | A thing in a formal question: qu'est-il.
+? Ce projet aura un impact ___ le commerce. | sur / à / contre | avoir un impact sur. | avoir un impact sur.
+? Dans quel ___ aurons-nous une réponse ? | délai / horaire / durée | المدة: dans quel délai. | How soon: dans quel délai.
+? Qui nous garantit que le bruit ___ ? | diminuera / diminueront / diminuer | garantir que + futur. | garantir que + futur.
+? Pourquoi le maire n'est-___ pas là ? | il / ils / elle | le maire: il. | le maire: il.
+# Trouver un compromis | نجد حلًا وسطًا | Finding a compromise
+rule | نطالب بأدب: Nous demandons que + subjonctif. Il serait souhaitable que… | Demanding politely: Nous demandons que + subjonctif. Il serait souhaitable que…
+rule | الحل الوسط: couper la poire en deux، faire un geste، à mi-chemin. | A compromise: couper la poire en deux, faire un geste, à mi-chemin.
+- couper la poire en deux | يقتسم الفرق | to split the difference
+- faire un geste | يقوم ببادرة | to make a gesture
+- à titre d'essai | على سبيل التجربة | on a trial basis
+- un compte rendu | محضر | minutes, a report
+> Coupons la poire en deux : la rue sera fermée le dimanche. | لنقتسم الفرق: يُغلق الشارع يوم الأحد. | Let's split the difference: the street will be closed on Sundays.
+> Nous demandons que le bruit cesse à vingt heures. | نطلب أن يتوقف الضجيج الساعة الثامنة مساءً. | We ask that the noise stop at 8 pm.
+? Nous demandons que la mairie ___ les habitants. | écoute / écoutera / écouter | demander que + subjonctif. | demander que + subjonctif.
+? Coupons la ___ en deux ! | poire / pomme / part | العبارة: couper la poire en deux. | The phrase: couper la poire en deux.
+? Il serait souhaitable que le bus ___ plus souvent. | passe / passera / passait | il serait souhaitable que + subjonctif. | il serait souhaitable que + subjonctif.
+? La rue sera fermée à ___ d'essai. | titre / cause / prix | العبارة: à titre d'essai. | The phrase: à titre d'essai.
+? Lina rédigera le compte ___ de la réunion. | rendu / rendre / reçu | العبارة: un compte rendu. | The phrase: un compte rendu.
+? La ville pourrait ___ un geste. | faire / mettre / donner | العبارة: faire un geste. | The phrase: faire un geste.
+
+@words W2 | لغة الشارع | Everyday slang
+l'argot | العامية | slang | L'argot change à chaque génération. | تتغير العامية مع كل جيل. | Slang changes with each generation. | 🗯️
+un bouquin | كتاب (محكي) | book (informal) | J'ai fini un bouquin génial. | أنهيت كتابًا رائعًا. | I've finished a great book. | 📗
+un boulot | شغل (محكي) | job (informal) | Il cherche un boulot d'été. | يبحث عن شغل صيفي. | He's looking for a summer job. | 🧰
+une bagnole | سيارة (محكي) | car (informal) | Il s'est acheté une bagnole. | اشترى لنفسه سيارة. | He's bought himself a car. | 🚗
+le fric | المصاري (محكي) | cash (informal) | Le fric ne fait pas le bonheur. | المال لا يصنع السعادة. | Cash doesn't buy happiness. | 💵
+un truc | شيء، حيلة (محكي) | thing, trick (informal) | J'ai un truc à te dire. | عندي شيء أقوله لك. | I've got something to tell you. | 🎩
+un gars | شاب (محكي) | guy (informal) | C'est un gars sympa. | هو شاب لطيف. | He's a nice guy. | 🧑
+bosser | يشتغل (محكي) | to work (informal) | Je dois bosser ce week-end. | عليّ أن أشتغل في عطلة الأسبوع. | I've got to work this weekend. | 💼
+se marrer | يضحك (محكي) | to have a laugh (informal) | On va bien se marrer ! | سنضحك كثيرًا! | We're going to have a laugh! | 😂
+râler | يتذمر (محكي) | to moan (informal) | Arrête de râler ! | كفى تذمرًا! | Stop moaning! | 😤
+crevé | منهك (محكي) | shattered (informal) | Je suis crevé, je vais dormir. | أنا منهك، سأنام. | I'm shattered, I'm going to bed. | 🥱
+moche | بشع (محكي) | ugly (informal) | Ce pull est vraiment moche. | هذه الكنزة بشعة فعلًا. | That jumper is really ugly. | 🙈
+* Il a trouvé un {boulot} près de chez lui. | وجد شغلًا قرب بيته. | He's found a job near home.
+* Elle {bosse} dans un hôpital. | تشتغل في مستشفى. | She works in a hospital.
+* On s'est bien {marrés} hier soir. | ضحكنا كثيرًا مساء أمس. | We had a good laugh last night.
+* C'est quoi, ce {truc} ? | ما هذا الشيء؟ | What's that thing?
+* Mon père {râle} quand il conduit. | يتذمر أبي وهو يقود. | My father moans when he drives.
+* Prête-moi ce {bouquin} ! | أعرني هذا الكتاب! | Lend me that book!
+
+@lesson G1 | Les registres de langue | مستويات اللغة | Levels of language
+intro | محكي، عادي، رفيع: ثلاث طرق لقول الشيء نفسه، ولكل موقف طريقته. | Informal, standard, formal: three ways to say the same thing, each in its place.
+sum | familier: J'sais pas. / courant: Je ne sais pas. / soutenu: Je l'ignore. | familier: J'sais pas. / courant: Je ne sais pas. / soutenu: Je l'ignore.
+# Le français familier | الفرنسية المحكية | Informal French
+rule | تسقط ne: J'ai pas le temps. Il vient pas. | ne drops: J'ai pas le temps. Il vient pas.
+rule | تختصر الكلمات: t'as = tu as، y a = il y a، d'acc، l'ordi، le frigo، le resto. | Words shrink: t'as = tu as, y a = il y a, d'acc, l'ordi, le frigo, le resto.
+rule | السؤال بنبرة الصوت: Tu fais quoi ? C'est où ? | Questions by tone alone: Tu fais quoi ? C'est où ?
+- T'inquiète ! | لا تقلق! | Don't worry!
+- J'en ai marre. | ضقت ذرعًا. | I'm fed up.
+- un pote | صاحب | a mate
+- C'est nul. | هذا سيئ جدًا. | It's rubbish.
+> T'as vu mon ordi ? Y a plus de batterie. | رأيت كمبيوتري؟ لم تعد فيه بطارية. | Seen my laptop? The battery's dead.
+> J'en ai marre de ce bruit ! | ضقت ذرعًا بهذا الضجيج! | I'm fed up with this noise!
+? « T'as faim ? » = « ___ faim ? » | Tu as / Il a / Tu es | t'as = tu as. | t'as = tu as.
+? « Y a du monde » = « ___ du monde ». | Il y a / J'ai / Il a | y a = il y a. | y a = il y a.
+? En français écrit, « Je sais pas » devient « Je ___ sais pas ». | ne / me / le | في الكتابة نضع ne. | Writing needs ne.
+? J'en ai ___ d'attendre ! | marre / mare / mal | العبارة: en avoir marre. | The phrase: en avoir marre.
+? « Mon pote » veut dire « mon ___ ». | ami / patron / père | صاحب: pote. | A mate: pote.
+? « Je suis crevé » = « je suis ___ ». | épuisé / blessé / fâché | منهك: épuisé. | Exhausted: épuisé.
+# Le français soutenu | الفرنسية الرفيعة | Formal French
+rule | القلب: Puis-je entrer ? Auriez-vous l'heure ? Peut-être a-t-il oublié. | Inversion: Puis-je entrer ? Auriez-vous l'heure ? Peut-être a-t-il oublié.
+rule | قلب الفعل بعد ainsi، aussi (= لذلك)، sans doute في أول الجملة. | Invert after ainsi, aussi (= therefore), sans doute at the start of a sentence.
+rule | كلمات رفيعة: demeurer = habiter، se vêtir = s'habiller، fort = très. | Formal words: demeurer = habiter, se vêtir = s'habiller, fort = très.
+- Puis-je… ? | هل لي أن...؟ | May I…?
+- Sans doute viendra-t-il. | سيأتي على الأرجح. | He will probably come.
+- fort aimable | لطيف جدًا | most kind
+- dérober | يسرق | to steal
+> Sans doute avez-vous raison, madame. | لعلك على حق يا سيدتي. | You are probably right, madam.
+> Il pleuvait ; aussi sommes-nous restés. | كانت تمطر، ولذلك بقينا. | It was raining, and so we stayed.
+? Peut-être ___-il manqué son train. | a-t / est / ait | قلب بعد peut-être: a-t-il. | Inversion after peut-être: a-t-il.
+? Sans doute ___-elle fatiguée. | est / a / soit | قلب: est-elle. | Inversion: est-elle.
+? ___-je vous poser une question ? | Puis / Peux / Pouvoir | الصيغة الرفيعة: puis-je. | The formal form: puis-je.
+? « Il demeure à Lyon » = il ___ à Lyon. | habite / meurt / arrive | demeurer = habiter. | demeurer = habiter.
+? Dans une lettre officielle, on écrit : « Je ___ prie d'agréer… » | vous / te / les | رسمي: vous. | Formal: vous.
+? Il était malade ; aussi ___-il resté chez lui. | est / a / soit | aussi = لذلك + قلب. | aussi = therefore + inversion.
+
+@lesson G2 | Exclamations et insistance | التعجب والتأكيد | Exclaiming and stressing
+intro | ما أجمل! كم! يا لها من فكرة! طرق نُظهر بها مشاعرنا. | How lovely! So many! What an idea! Ways to show feeling.
+sum | Que c'est beau ! Quelle chance ! Comme tu as grandi ! Ce que c'est cher ! Et comment ! | Que c'est beau ! Quelle chance ! Comme tu as grandi ! Ce que c'est cher ! Et comment !
+# Que… ! Comme… ! Quel… ! | ما أجمل! يا له من! | What…! How…!
+rule | que / comme + جملة: Comme il fait froid ! Que tu es drôle ! | que / comme + clause: Comme il fait froid ! Que tu es drôle !
+rule | quel، quelle + اسم: Quelle surprise ! Quels beaux yeux ! | quel, quelle + noun: Quelle surprise ! Quels beaux yeux !
+rule | que de + اسم = ما أكثر: Que de monde ! في المحكي: Qu'est-ce que c'est beau ! | que de + noun = so many: Que de monde ! Informally: Qu'est-ce que c'est beau !
+- Que de souvenirs ! | يا لكثرة الذكريات! | So many memories!
+- Comme c'est gentil ! | ما ألطفك! | How kind!
+- Quel dommage ! | يا للخسارة! | What a pity!
+- Qu'est-ce qu'il est bavard ! | كم هو ثرثار! | He's such a chatterbox!
+> Comme cette place a changé ! | كم تغيرت هذه الساحة! | How this square has changed!
+> Que de bruit dans cette rue ! | ما أكثر الضجيج في هذا الشارع! | What a lot of noise in this street!
+? ___ belle ville ! | Quelle / Quel / Que | ville مؤنث: quelle. | ville is feminine: quelle.
+? ___ il fait chaud ! | Comme / Quel / Combien | أمام جملة: comme. | Before a clause: comme.
+? Que ___ voitures ! | de / des / les | que de + اسم. | que de + noun.
+? ___ dommage que tu partes ! | Quel / Quelle / Comme | dommage مذكر: quel. | dommage is masculine: quel.
+? Qu'est-ce ___ danse bien ! | qu'elle / qui elle / comme elle | تعجب محكي: qu'est-ce que. | An informal exclamation: qu'est-ce que.
+? ___ beaux arbres ! | Quels / Quelles / Quel | arbres مذكر جمع. | arbres is masculine plural.
+# Insister | نؤكد | Stressing
+rule | bien، vraiment، tout à fait، justement: C'est bien lui. Justement، j'y pensais. | bien, vraiment, tout à fait, justement: C'est bien lui. Justement, j'y pensais.
+rule | الأجوبة القوية: Et comment ! Tu parles ! Bien sûr que si ! | Strong answers: Et comment ! Tu parles ! Bien sûr que si !
+rule | si للرد على النفي: Tu ne viens pas ? – Si ! | si answers a negative: Tu ne viens pas ? – Si !
+- Bien sûr que si ! | بلى بالتأكيد! | Of course I do!
+- Et comment ! | وكيف لا! | You bet!
+- justement | بالضبط، بالمناسبة | precisely, as it happens
+- absolument pas | أبدًا | absolutely not
+> – Tu n'aimes pas ta ville ? – Bien sûr que si ! | – ألا تحب مدينتك؟ – بلى بالتأكيد! | “Don't you like your town?” “Of course I do!”
+> Justement, je voulais te parler de ce chantier. | بالضبط، كنت أريد أن أكلمك عن هذه الورشة. | As it happens, I wanted to talk to you about that building site.
+? – Tu ne m'écoutes pas ! – ___, je t'écoute ! | Si / Oui / Non | جواب على نفي: si. | Answering a negative: si.
+? C'est ___ ici, la réunion ? – Oui, entrez. | bien / bon / très | نتأكد: c'est bien ici. | Checking: c'est bien ici.
+? – Tu veux venir ? – Et ___ ! | comment / combien / pourquoi | العبارة: et comment ! | The phrase: et comment !
+? ___, je pensais à toi quand tu as appelé ! | Justement / Injustement / Seulement | العبارة: justement. | The word: justement.
+? Je suis tout à ___ d'accord. | fait / coup / l'heure | العبارة: tout à fait. | The phrase: tout à fait.
+? – Vous regrettez ? – ___ pas ! | Absolument / Beaucoup / Très | نفي قوي: absolument pas. | A strong no: absolument pas.
+
+@lesson R1 | Ma rue en trois temps | شارعي في ثلاثة أزمنة | My street in three times
+intro | امرأة تسكن الشارع نفسه منذ ستين سنة. تروي بلغتها. | A woman has lived in the same street for sixty years. She tells it in her own words.
+sum | قرأنا شهادة بلغة محكية، وتعلمنا أن ننقلها إلى لغة عادية. | We read an account in spoken French and learned to put it into standard French.
+# Odette raconte | أوديت تروي | Odette's story
+rule | لاحظ علامات الكلام المحكي: سقوط ne، وكلمات مثل truc وbosser. | Notice the marks of spoken French: missing ne, words like truc and bosser.
+- un cordonnier | إسكافي | a cobbler
+- le rez-de-chaussée | الطابق الأرضي | the ground floor
+- un gamin | طفل (محكي) | a kid
+- bobo | برجوازي بوهيمي (محكي) | trendy middle-class
+> « Quand je suis arrivée, y avait un cordonnier, deux boulangers et une usine. » | «حين وصلت كان هنا إسكافي وخبّازان ومصنع». | “When I arrived there was a cobbler, two bakers and a factory.”
+> « Tout le monde bossait dans le quartier. On se connaissait tous. » | «كان الجميع يشتغلون في الحي. وكنا نعرف بعضنا كلنا». | “Everyone worked in the neighbourhood. We all knew each other.”
+> « Puis l'usine a fermé, et la rue s'est vidée. Ça, c'était moche. » | «ثم أُغلق المصنع وفرغ الشارع. كان ذلك بشعًا». | “Then the factory closed and the street emptied. That was ugly.”
+> « Maintenant, c'est plein de jeunes avec des vélos qui coûtent un mois de loyer. » | «الآن الشارع مليء بشباب بدراجات ثمنها إيجار شهر». | “Now it's full of young people on bikes that cost a month's rent.”
+> « Au début, je râlais. Un café à quatre euros, vous vous rendez compte ? » | «في البداية كنت أتذمر. قهوة بأربعة يورو، هل تتخيل؟» | “At first I moaned. Four euros for a coffee, can you imagine?”
+> « Et puis un gamin m'a porté mes courses. Le lendemain, il m'a présenté sa mère. » | «ثم حمل لي طفل مشترياتي. وفي اليوم التالي عرّفني على أمه». | “Then a kid carried my shopping. The next day he introduced me to his mother.”
+> « Alors je reste. Une rue, c'est pas les murs, c'est les gens. » | «لذلك سأبقى. الشارع ليس الجدران بل الناس». | “So I'm staying. A street isn't the walls, it's the people.”
+? Quand Odette est arrivée, il y avait ___ boulangers. | deux / trois / dix | deux boulangers et une usine. | deux boulangers et une usine.
+? La rue s'est vidée à cause de ___. | la fermeture de l'usine / la guerre / la hausse des prix | l'usine a fermé. | l'usine a fermé.
+? Aujourd'hui, les vélos du quartier sont ___. | très chers / vieux / électriques | qui coûtent un mois de loyer. | qui coûtent un mois de loyer.
+? Au début, les changements ___ Odette. | agaçaient / amusaient / rassuraient | Au début, je râlais. | Au début, je râlais.
+? Elle a changé d'avis grâce à ___. | un enfant / un voisin âgé / la mairie | un gamin m'a porté mes courses. | un gamin m'a porté mes courses.
+? Pour elle, une rue, ce sont d'abord ___. | ses habitants / ses commerces / ses bâtiments | c'est les gens. | c'est les gens.
+# Du familier au courant | من المحكي إلى العادي | From informal to standard
+rule | نعيد ما سقط: y avait ← il y avait. c'est pas ← ce n'est pas. c'est les gens ← ce sont les gens. | y avait → il y avait. c'est pas → ce n'est pas. c'est les gens → ce sont les gens.
+rule | كلمات عادية: bosser ← travailler. un gamin ← un enfant. moche ← laid. | bosser → travailler. un gamin → un enfant. moche → laid.
+- Vous vous rendez compte ? | هل تتخيل؟ | Can you imagine?
+- laid | بشع (عادي) | ugly (standard)
+- un voisinage | الجيران | neighbourhood
+- c'est plein de | مليء بـ | it's full of
+> « C'est pas grave » s'écrit « Ce n'est pas grave ». | «C'est pas grave» تُكتب «Ce n'est pas grave». | “C'est pas grave” is written “Ce n'est pas grave”.
+> Ce bâtiment est laid, mais je l'aime bien. | هذا المبنى بشع لكنني أحبه. | This building is ugly, but I'm fond of it.
+? « Il bosse » = « il ___ ». | travaille / dort / boit | bosser = travailler. | bosser = travailler.
+? « C'est pas vrai » = « Ce ___ pas vrai ». | n'est / est / ne | نعيد n': n'est pas. | Put n' back: n'est pas.
+? « Y avait du vent » = « ___ du vent ». | Il y avait / Il avait / J'avais | y avait = il y avait. | y avait = il y avait.
+? « Un gamin » = « un ___ ». | enfant / voisin / vieux | gamin = enfant. | gamin = enfant.
+? Le train est plein ___ touristes. | de / des / par | plein de + اسم. | plein de + noun.
+
+@lesson Q1 | Révision : unité 62 | مراجعة الوحدة 62 | Review: unit 62
+intro | مراجعة المدينة ومستويات اللغة والتعجب. | Review of the city, levels of language and exclamations.
+sum | راجعنا الوحدة 62. التالي: فن النقاش والكتابة. | Unit 62 reviewed. Next: the art of debating and writing.
+words
+# Parler à chacun | لكل مقام مقال | The right tone for each person
+rule | محكي مع الأصدقاء، عادي في كل مكان، رفيع في الرسائل الرسمية والأدب. | Informal with friends, standard anywhere, formal in official letters and literature.
+- tutoyer | يخاطب بـ tu | to say tu
+- vouvoyer | يخاطب بـ vous | to say vous
+- hausser le ton | يرفع صوته | to raise one's voice
+- mot à mot | حرفيًا | word for word
+> On peut se tutoyer, si vous voulez. | يمكننا أن نقول tu إن أردت. | We can say tu to each other if you like.
+> Vouvoie toujours un client. | قل vous دائمًا للزبون. | Always say vous to a customer.
+? « J'ai plus de fric » = « Je n'ai plus d'___ ». | argent / amis / essence | fric = argent. | fric = argent.
+? ___ bonne idée ! | Quelle / Quel / Comme | idée مؤنث: quelle. | idée is feminine: quelle.
+? Peut-être ___-ils déjà partis. | sont / ont / soient | قلب بعد peut-être، مع être. | Inversion after peut-être, with être.
+? Les habitants de la rue, ce sont les ___. | riverains / chantiers / urbanistes | سكان الشارع: riverains. | Street residents: riverains.
+? – Tu n'as pas fini ? – ___, depuis longtemps ! | Si / Oui / Non | جواب على نفي: si. | Answering a negative: si.
+? À un juge, on ne dit pas « Salut ! » : on le ___. | vouvoie / tutoie / râle | نقول له vous: vouvoyer. | Say vous to them: vouvoyer.
+? La ligne 4 ___ l'aéroport. | dessert / désert / démolit | تخدم: desservir. | To serve: desservir.
+? Comme il ___ grandi ! | a / est / ait | grandir مع avoir. | grandir takes avoir.

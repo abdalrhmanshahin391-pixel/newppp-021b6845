@@ -1,0 +1,206 @@
+@unit 49 | العمل يتغيّر | Work is changing
+
+@words W1 | أشكال العمل الجديدة | New ways of working
+le télétravail | العمل عن بُعد | remote working | Le télétravail lui convient très bien. | العمل عن بُعد يناسبه جدًا. | Remote working suits him very well. | 🏠
+un indépendant | عامل حر | freelancer | C'est un indépendant qui a trois clients. | هو عامل حر لديه ثلاثة زبائن. | He's a freelancer with three clients. | 🧑‍💻
+une embauche | توظيف | hiring | On lui a promis une embauche en juin. | وُعد بالتوظيف في حزيران. | He was promised a job in June. | 📝
+un poste | وظيفة، منصب | position | Elle a refusé un poste à Lyon. | رفضت وظيفة في ليون. | She turned down a position in Lyon. | 💼
+une réunion à distance | اجتماع عن بُعد | remote meeting | J'ai une réunion à distance à dix heures. | عندي اجتماع عن بُعد الساعة العاشرة. | I have a remote meeting at ten. | 🎧
+l'épanouissement | تحقيق الذات | personal fulfilment | Il cherche l'épanouissement, pas l'argent. | يبحث عن تحقيق الذات لا عن المال. | He's after fulfilment, not money. | 🌻
+la précarité | عدم الاستقرار المهني | job insecurity | La précarité inquiète les jeunes. | عدم الاستقرار المهني يقلق الشباب. | Job insecurity worries young people. | 🪜
+se reconvertir | يغيّر مهنته | to change careers | Elle veut se reconvertir dans la cuisine. | تريد أن تغيّر مهنتها إلى الطبخ. | She wants to retrain as a cook. | 🔄
+déléguer | يفوّض، يوكل المهام | to delegate | Un bon chef sait déléguer. | المدير الجيد يعرف كيف يفوّض. | A good manager knows how to delegate. | 🤲
+s'adapter | يتكيّف | to adapt | Il faut s'adapter à chaque client. | يجب التكيّف مع كل زبون. | You have to adapt to each client. | 🦎
+souple | مرن | flexible | Son patron est assez souple. | مديره مرن إلى حد ما. | His boss is fairly flexible. | 🤸
+polyvalent | متعدد المهارات | versatile | On cherche un employé polyvalent. | نبحث عن موظف متعدد المهارات. | We're looking for a versatile employee. | 🧰
+* Le {télétravail} permet d'éviter les embouteillages. | العمل عن بُعد يسمح بتجنب أزمات السير. | Remote working lets you avoid traffic jams.
+* À quarante ans, il s'est {reconverti} dans l'agriculture. | غيّر مهنته إلى الزراعة وهو في الأربعين. | At forty he switched careers to farming.
+* Apprends à {déléguer} : tu ne peux pas tout faire. | تعلّم أن تفوّض: لا يمكنك فعل كل شيء. | Learn to delegate: you can't do it all.
+* Ce {poste} est vacant depuis mars. | هذه الوظيفة شاغرة منذ آذار. | This position has been vacant since March.
+* Elle s'est vite {adaptée} à sa nouvelle équipe. | تكيّفت بسرعة مع فريقها الجديد. | She quickly adapted to her new team.
+* Beaucoup de jeunes connaissent la {précarité}. | يعرف كثير من الشباب عدم الاستقرار المهني. | Many young people experience job insecurity.
+
+@lesson S1 | Négocier ses conditions | التفاوض على شروط العمل | Negotiating your terms
+intro | نطلب زيادة أو يوم عمل من البيت: نحضّر الحجة، نطرح الطلب، ونصل إلى اتفاق. | Asking for a rise or a day at home: preparing the case, making the request and reaching a deal.
+sum | Je souhaiterais aborder la question de… / Compte tenu de mes résultats… / Seriez-vous prêt à… ? | Je souhaiterais aborder la question de… / Compte tenu de mes résultats… / Seriez-vous prêt à… ?
+# Présenter sa demande | نطرح الطلب | Making the request
+rule | نبدأ بأدب ومن دون لوم: Je souhaiterais aborder la question de mon salaire. | Start politely, with no blame: Je souhaiterais aborder la question de mon salaire.
+rule | compte tenu de + اسم = نظرًا إلى: Compte tenu de mes résultats, je pense que… | compte tenu de + noun = considering: Compte tenu de mes résultats, je pense que…
+- aborder une question | يتطرق إلى مسألة | to raise an issue
+- une augmentation | زيادة راتب | a pay rise
+- compte tenu de | نظرًا إلى | considering
+- faire ses preuves | يثبت جدارته | to prove oneself
+- mériter | يستحق | to deserve
+> Compte tenu de ma charge de travail, je souhaiterais une augmentation. | نظرًا إلى حجم عملي أودّ زيادة في الراتب. | Considering my workload, I would like a pay rise.
+> En deux ans, je pense avoir fait mes preuves. | أظن أنني أثبتّ جدارتي خلال سنتين. | I think I've proved myself in these two years.
+? Je souhaiterais ___ la question de mes horaires. | aborder / déborder / accorder | يتطرق إلى: aborder. | To raise: aborder.
+? Compte ___ de vos résultats, nous acceptons. | tenu / fait / rendu | العبارة: compte tenu de. | The phrase: compte tenu de.
+? Elle a ___ ses preuves dans ce service. | fait / donné / mis | العبارة: faire ses preuves. | The phrase: faire ses preuves.
+? Je pense ___ une augmentation. | mériter / mérite / que mériter | penser + مصدر للفاعل نفسه. | penser + infinitive for the same subject.
+? Je ___ travailler chez moi le vendredi. | souhaiterais / souhaiterait / souhaiter | الأدب مع je: -ais. | Politeness with je: -ais.
+? Il a demandé une ___ de salaire de 5 %. | augmentation / embauche / précarité | زيادة: augmentation. | A rise: augmentation.
+# Trouver un accord | نصل إلى اتفاق | Reaching a deal
+rule | نقترح تبادلًا: En échange, je pourrais… Seriez-vous prêt à… ? | Offering an exchange: En échange, je pourrais… Seriez-vous prêt à… ?
+rule | نطلب وقتًا: Laissez-moi y réfléchir. Je reviens vers vous lundi. | Asking for time: Laissez-moi y réfléchir. Je reviens vers vous lundi.
+- en échange | في المقابل | in return
+- à l'essai | على سبيل التجربة | on a trial basis
+- se mettre d'accord sur | يتفق على | to agree on
+- par écrit | كتابيًا | in writing
+> Seriez-vous prêt à essayer pendant trois mois ? | هل أنت مستعد للتجربة ثلاثة أشهر؟ | Would you be willing to try it for three months?
+> Nous nous sommes mis d'accord sur deux jours par semaine. | اتفقنا على يومين في الأسبوع. | We agreed on two days a week.
+? Seriez-vous prêt ___ en discuter ? | à / de / pour | être prêt à. | être prêt à.
+? Laissez-moi ___ réfléchir jusqu'à demain. | y / en / le | réfléchir à quelque chose: y. | réfléchir à quelque chose: y.
+? Nous nous sommes mis d'accord ___ la date. | sur / à / pour | العبارة: se mettre d'accord sur. | The phrase: se mettre d'accord sur.
+? En ___, je pourrais former les nouveaux. | échange / change / avance | في المقابل: en échange. | In return: en échange.
+? Pourriez-vous me confirmer cela ___ écrit ? | par / à / avec | العبارة: par écrit. | The phrase: par écrit.
+? Je reviens ___ vous dès que possible. | vers / de / contre | العبارة: revenir vers quelqu'un. | The phrase: revenir vers quelqu'un.
+
+@words W2 | المؤسسة | The company
+une filiale | شركة فرعية | subsidiary | Ils ouvrent une filiale à Amman. | يفتحون شركة فرعية في عمّان. | They're opening a subsidiary in Amman. | 🏢
+un bilan | حصيلة، تقييم | assessment, results | On fera un bilan en décembre. | سنقوم بتقييم في كانون الأول. | We'll take stock in December. | 📊
+la concurrence | المنافسة | competition | La concurrence baisse ses prix. | المنافسة تخفّض أسعارها. | The competition is cutting its prices. | 🥊
+un partenaire | شريك | partner | Nous cherchons un partenaire local. | نبحث عن شريك محلي. | We're looking for a local partner. | 🤝
+le rendement | المردود، الإنتاجية | output, yield | Le rendement a doublé en un an. | تضاعف المردود خلال سنة. | Output has doubled in a year. | 📈
+une faillite | إفلاس | bankruptcy | Le magasin a évité une faillite. | تجنّب المحل الإفلاس. | The shop avoided bankruptcy. | 📉
+la hiérarchie | التسلسل الإداري | hierarchy, management | Il faut prévenir la hiérarchie. | يجب إبلاغ الإدارة. | Management must be informed. | 🪜
+fusionner | يندمج | to merge | Les deux banques vont fusionner. | سيندمج البنكان. | The two banks are going to merge. | 🔗
+rémunérer | يدفع أجرًا | to pay | Il faut rémunérer les stagiaires. | يجب دفع أجر للمتدربين. | Interns should be paid. | 💶
+surmener | يرهق بالعمل | to overwork | Attention à ne pas surmener l'équipe. | انتبه ألا ترهق الفريق بالعمل. | Be careful not to overwork the team. | 🥵
+efficace | فعّال | efficient, effective | C'est une méthode efficace. | هذه طريقة فعّالة. | It's an effective method. | ⚙️
+bénévole | تطوعي | voluntary | C'est un travail bénévole. | هذا عمل تطوعي. | It's voluntary work. | 🫶
+* La {concurrence} est rude dans ce secteur. | المنافسة شديدة في هذا القطاع. | Competition is tough in this sector.
+* L'usine a fait {faillite} l'an dernier. | أفلس المصنع السنة الماضية. | The factory went bankrupt last year.
+* Nos deux services ont {fusionné}. | اندمج قسمانا. | Our two departments have merged.
+* Ce travail est mal {rémunéré}. | أجر هذا العمل قليل. | This job is badly paid.
+* Le {bilan} de l'année est positif. | حصيلة السنة إيجابية. | The year's results are positive.
+* Elle est {efficace} même sous pression. | هي فعّالة حتى تحت الضغط. | She's efficient even under pressure.
+
+@lesson G1 | Participe présent et gérondif | اسم الفاعل وصيغة en … -ant | Present participle and gerund
+intro | parlant أم en parlant؟ الأول يصف أو يعلّل، والثاني يقول كيف ومتى. | parlant or en parlant? The first describes or explains, the second says how and when.
+sum | parlant = qui parle / parce que… (كتابة). en parlant = كيف؟ متى؟ (الفاعل نفسه). | parlant = qui parle / parce que… (written). en parlant = how? when? (same subject).
+# Le participe présent | اسم الفاعل | The present participle
+rule | جذر nous + -ant: parlant، finissant، prenant. الشواذ: étant، ayant، sachant. | The nous stem + -ant: parlant, finissant, prenant. Irregular: étant, ayant, sachant.
+rule | يحل محل qui + فعل: une personne parlant trois langues. لا يتغير أبدًا. | It replaces qui + verb: une personne parlant trois langues. It never changes.
+rule | أو يعلّل في الكتابة: Étant malade, il est resté chez lui. | Or it gives a reason in writing: Étant malade, il est resté chez lui.
+- étant (être) | كونه | being
+- ayant (avoir) | لديه، بما أن لديه | having
+- sachant (savoir) | عالمًا أن | knowing
+- une lettre annonçant… | رسالة تعلن... | a letter announcing…
+> Nous cherchons un vendeur sachant parler arabe. | نبحث عن بائع يعرف العربية. | We're looking for a salesperson who can speak Arabic.
+> Ayant trop de travail, elle a dû déléguer. | لأن عملها كثير اضطرت أن تفوّض. | Having too much work, she had to delegate.
+? ___ fatigué, il est rentré tôt. | Étant / Ayant / Été | être fatigué: étant. | être fatigué: étant.
+? On cherche une personne ___ le permis de conduire. | ayant / étant / ayante | avoir le permis: ayant، بلا مطابقة. | avoir le permis: ayant, with no agreement.
+? Les trains ___ de Lyon ont du retard. | venant / venants / vient | اسم الفاعل لا يتغير. | The participle never changes.
+? finir → ___ | finissant / finant / finisant | nous finissons ← finissant. | nous finissons → finissant.
+? ___ qu'il pleuvrait, j'ai pris un parapluie. | Sachant / Savant / Savoir | savoir: sachant. | savoir: sachant.
+? J'ai reçu un courriel ___ la fermeture du site. | annonçant / annonçante / en annonçant | «يعلن» = qui annonce: annonçant. | “Announcing” = qui annonce: annonçant.
+# Avec en ou sans en ? | مع en أم من دونها؟ | With or without en?
+rule | en + -ant: الفاعل نفسه، ويجيب عن كيف أو متى: Il a réussi en travaillant. | en + -ant: same subject, answers how or when: Il a réussi en travaillant.
+rule | الفرق: J'ai vu Paul sortant du cinéma (بول يخرج). J'ai vu Paul en sortant (أنا أخرج). | Compare: J'ai vu Paul sortant du cinéma (Paul was). J'ai vu Paul en sortant (I was).
+rule | tout en + -ant: في الوقت نفسه أو مع التعارض: Il sourit tout en refusant. | tout en + -ant: at the same time, or contrast: Il sourit tout en refusant.
+- en travaillant | بالعمل | by working
+- tout en souriant | وهو يبتسم | while smiling
+- en arrivant | عند الوصول | on arriving
+- C'est en forgeant… | بالممارسة... | Practice makes…
+> Elle a appris le métier en observant ses collègues. | تعلمت المهنة بمراقبة زملائها. | She learned the job by watching her colleagues.
+> Il travaille tout en faisant ses études. | يعمل وهو يدرس في الوقت نفسه. | He works while studying.
+? Il s'est blessé en ___ du vélo. | faisant / fait / faire | en + -ant. | en + -ant.
+? J'ai rencontré un homme ___ notre langue. | parlant / en parlant / parler | = qui parle: بلا en. | = qui parle: no en.
+? C'est ___ lisant qu'on enrichit son vocabulaire. | en / de / par | كيف؟ en + -ant. | How? en + -ant.
+? Il critique le chef ___ en acceptant ses ordres. | tout / tous / très | تعارض: tout en + -ant. | Contrast: tout en + -ant.
+? ___ peur du noir, l'enfant garde une lampe allumée. | Ayant / En étant / Étant | avoir peur: ayant peur. | avoir peur: ayant peur.
+? J'écoute la radio ___ le ménage. | en faisant / faisant de / en fait | الوقت نفسه والفاعل نفسه: en faisant. | Same time, same subject: en faisant.
+
+@lesson G2 | La cause autrement | السبب بطرق أخرى | Cause, more precisely
+intro | لأن وحدها لا تكفي: من كثرة ما، لعدم وجود، بحجة أن. | “Because” isn't enough: by dint of, for lack of, on the pretext that.
+sum | à force de (تكرار)، faute de (نقص)، sous prétexte que (حجة)، d'autant que (سبب إضافي). | à force de (repetition), faute de (lack), sous prétexte que (excuse), d'autant que (extra reason).
+# à force de, faute de | من كثرة، لقلة | By dint of, for lack of
+rule | à force de + مصدر أو اسم = من كثرة: À force de crier, il a perdu la voix. | à force de + infinitive or noun = by doing it so much: À force de crier, il a perdu la voix.
+rule | faute de + اسم = لعدم وجود: Faute de budget, le projet s'arrête. | faute de + noun = for lack of: Faute de budget, le projet s'arrête.
+rule | par + اسم بلا أداة: دافع أو شعور: par erreur، par peur، par amour. | par + noun without article: a motive: par erreur, par peur, par amour.
+- à force de patience | بالصبر الطويل | through sheer patience
+- faute de temps | لضيق الوقت | for lack of time
+- par erreur | بالخطأ | by mistake
+- par politesse | من باب الأدب | out of politeness
+> À force de travailler le dimanche, il est épuisé. | من كثرة العمل أيام الأحد صار منهكًا. | He's exhausted from working so many Sundays.
+> Faute de preuves, l'homme a été libéré. | أُطلق سراح الرجل لعدم وجود أدلة. | The man was released for lack of evidence.
+? ___ de place, nous avons dormi par terre. | Faute / Force / Grâce | لا مكان: faute de. | No room: faute de.
+? À ___ de répéter, tu finiras par retenir. | force / faute / cause | التكرار: à force de. | Repetition: à force de.
+? Il a accepté ___ politesse. | par / de / à cause | دافع: par + اسم. | A motive: par + noun.
+? J'ai pris ta veste ___ erreur, pardon ! | par / en / de | العبارة: par erreur. | The phrase: par erreur.
+? Faute ___ temps, je n'ai pas lu votre rapport. | de / du / le | faute de + اسم بلا أداة. | faute de + noun without article.
+? À force de ___ la même chanson, je la déteste. | chanter / chantant / chanté | à force de + مصدر. | à force de + infinitive.
+# Prétextes et raisons en plus | الحجج والأسباب الإضافية | Excuses and extra reasons
+rule | sous prétexte que + جملة، sous prétexte de + مصدر: سبب لا نصدقه. | sous prétexte que + sentence, sous prétexte de + infinitive: a reason we don't believe.
+rule | d'autant que، d'autant plus que = خصوصًا وأن: سبب إضافي. | d'autant que, d'autant plus que = all the more so because: an extra reason.
+rule | comme في أول الجملة، car أبدًا في أولها. | comme opens the sentence, car never does.
+- sous prétexte que | بحجة أن | on the pretext that
+- d'autant plus que | خصوصًا وأن | all the more since
+- vu que | بما أن (محكي) | seeing that
+- Ce n'est pas que… | ليس لأن... | It's not that…
+> Il est parti plus tôt sous prétexte qu'il avait mal à la tête. | غادر أبكر بحجة أن رأسه يؤلمه. | He left early on the pretext that he had a headache.
+> Reste ici, d'autant plus qu'il pleut encore. | ابقَ هنا، خصوصًا وأنها ما زالت تمطر. | Stay here, all the more since it's still raining.
+? Il ne vient jamais, sous ___ que c'est trop loin. | prétexte / raison / excuse | العبارة: sous prétexte que. | The phrase: sous prétexte que.
+? Je suis inquiet, d'___ plus qu'il ne répond pas. | autant / aussi / autres | العبارة: d'autant plus que. | The phrase: d'autant plus que.
+? ___ il était en retard, il a pris un taxi. | Comme / Car / À cause de | في أول الجملة: comme. | At the start: comme.
+? Elle est sortie sous prétexte ___ du pain. | d'acheter / qu'acheter / à acheter | sous prétexte de + مصدر. | sous prétexte de + infinitive.
+? ___ que tu es là, aide-moi ! | Vu / Vue / Voir | العبارة: vu que. | The phrase: vu que.
+? J'irai à pied, d'autant ___ c'est tout près. | que / de / quand | العبارة: d'autant que. | The phrase: d'autant que.
+
+@lesson R1 | Une semaine de quatre jours | أسبوع من أربعة أيام | A four-day week
+intro | مقال عن شركة صغيرة جرّبت شيئًا جديدًا. ماذا ربحت وماذا خسرت؟ | An article about a small firm that tried something new. What did it win, and what did it lose?
+sum | قرأنا مقالًا فيه تجربة وآراء مختلفة، وتعلمنا كيف نفرّق بين الوقائع والآراء. | We read an article with an experiment and different opinions, and learned to tell facts from opinions.
+# L'expérience | التجربة | The experiment
+rule | اقرأ وابحث: ما الذي تغيّر؟ من الراضي ومن المتردد؟ | Read and look for what changed, who is happy and who isn't sure.
+- une imprimerie | مطبعة | a printing firm
+- un salarié | موظف بأجر | an employee
+- maintenir | يحافظ على | to maintain
+- mitigé | متباين | mixed
+> Dans une imprimerie de trente salariés, on ne travaille plus le vendredi. | في مطبعة فيها ثلاثون موظفًا لم يعد أحد يعمل يوم الجمعة. | At a printing firm with thirty employees, nobody works on Fridays any more.
+> La directrice a maintenu les salaires tout en supprimant un jour. | حافظت المديرة على الأجور مع إلغاء يوم عمل. | The manager kept wages the same while dropping a day.
+> « Au début, faute d'organisation, c'était le chaos », avoue-t-elle. | تعترف: «في البداية كانت فوضى لعدم وجود تنظيم». | “At first, for lack of organisation, it was chaos,” she admits.
+> Puis, à force d'essayer, l'équipe a trouvé son rythme. | ثم من كثرة المحاولة وجد الفريق إيقاعه. | Then, by trying again and again, the team found its rhythm.
+> Les réunions durent vingt minutes, et les pannes sont mieux prévues. | تدوم الاجتماعات عشرين دقيقة، وصارت الأعطال متوقعة أكثر. | Meetings last twenty minutes and breakdowns are better planned for.
+> Le bilan est pourtant mitigé : certains se disent plus stressés du lundi au jeudi. | لكن الحصيلة متباينة: يقول بعضهم إنهم أكثر توترًا من الاثنين إلى الخميس. | Yet results are mixed: some say they feel more stressed from Monday to Thursday.
+> « Je cours toute la semaine, dit Karim, mais je vois enfin grandir mes filles. » | يقول كريم: «أركض طوال الأسبوع، لكنني أرى بناتي يكبرن أخيرًا». | “I rush all week,” says Karim, “but at last I get to see my daughters grow up.”
+? L'entreprise ne travaille plus le ___. | vendredi / lundi / jeudi | on ne travaille plus le vendredi. | on ne travaille plus le vendredi.
+? Les salaires ont ___. | été maintenus / baissé / augmenté | La directrice a maintenu les salaires. | La directrice a maintenu les salaires.
+? Au début, il manquait ___. | une organisation / de l'argent / du matériel | faute d'organisation. | faute d'organisation.
+? Les réunions sont maintenant ___. | courtes / supprimées / à distance | Les réunions durent vingt minutes. | Les réunions durent vingt minutes.
+? Selon certains, le travail est devenu ___. | plus stressant / ennuyeux / plus facile | certains se disent plus stressés. | certains se disent plus stressés.
+? Karim est content parce qu'il ___. | voit plus ses filles / gagne plus / dort mieux | je vois enfin grandir mes filles. | je vois enfin grandir mes filles.
+# Fait ou opinion ? | واقعة أم رأي؟ | Fact or opinion?
+rule | الواقعة يمكن التحقق منها: Les réunions durent vingt minutes. | A fact can be checked: Les réunions durent vingt minutes.
+rule | الرأي يحمل حكمًا: C'est le chaos. Il se dit stressé = يقول إنه متوتر. | An opinion judges: C'est le chaos. Il se dit stressé = he says he is stressed.
+- se dire + adjectif | يقول عن نفسه إنه | to say one is
+- d'un côté… de l'autre | من جهة... ومن جهة أخرى | on one hand… on the other
+- le pour et le contre | الإيجابيات والسلبيات | the pros and cons
+- un avis partagé | رأي منقسم | divided opinion
+> Les salariés se disent satisfaits de ce changement. | يقول الموظفون إنهم راضون عن هذا التغيير. | Employees say they are happy with this change.
+> Les avis sont partagés : tout dépend du métier. | الآراء منقسمة: كل شيء يتوقف على المهنة. | Opinion is divided: it all depends on the job.
+? « L'entreprise a trente salariés » : c'est ___. | un fait / une opinion / un conseil | يمكن التحقق منه. | It can be checked.
+? Elle se ___ prête à recommencer. | dit / parle / raconte | se dire + صفة. | se dire + adjective.
+? Les avis sont ___ sur cette question. | partagés / partagé / partageant | avis جمع مذكر. | avis is masculine plural.
+? Tout dépend ___ la taille de l'entreprise. | de / à / sur | dépendre de. | dépendre de.
+? Il voit ___ ses enfants grâce à ce rythme. | grandir / grandissent / grandis | voir + مصدر. | voir + infinitive.
+
+@lesson Q1 | Révision : unité 49 | مراجعة الوحدة 49 | Review: unit 49
+intro | مراجعة كلمات العمل واسم الفاعل وطرق التعبير عن السبب. | Review of work words, the participle and ways to give a reason.
+sum | راجعنا الوحدة 49. التالي: العلم والبحث، وكيف نحوّل الفعل إلى اسم. | Unit 49 reviewed. Next: science and research, and turning verbs into nouns.
+words
+# Au bureau et ailleurs | في المكتب وخارجه | At the office and beyond
+rule | étant / ayant = لأن (كتابة). en + -ant = كيف. à force de = تكرار، faute de = نقص. | étant / ayant = because (written). en + -ant = how. à force de = repetition, faute de = lack.
+- en remplissant ce formulaire | بتعبئة هذا النموذج | by filling in this form
+- faute de mieux | لعدم وجود أفضل | for want of anything better
+- par habitude | بحكم العادة | out of habit
+- d'autant que | خصوصًا وأن | especially as
+> Étant indépendante, elle choisit ses clients. | لأنها تعمل لحسابها تختار زبائنها. | Being self-employed, she chooses her clients.
+> Par habitude, il arrive toujours le premier. | بحكم العادة يصل دائمًا أولًا. | Out of habit, he's always first to arrive.
+? ___ peu d'expérience, il a commencé par un stage. | Ayant / Étant / En eu | avoir de l'expérience: ayant. | avoir de l'expérience: ayant.
+? Tu gagneras du temps ___ tes dossiers. | en rangeant / rangeant / à ranger | كيف؟ en + -ant. | How? en + -ant.
+? ___ de clients, le restaurant a fermé. | Faute / Force / Suite | لا زبائن: faute de. | No customers: faute de.
+? Il a quitté la banque pour se ___ : il est boulanger. | reconvertir / fusionner / déléguer | غيّر مهنته: se reconvertir. | He changed careers: se reconvertir.
+? La ___ vend le même produit moins cher. | concurrence / hiérarchie / faillite | منافس يبيع أرخص. | A rival sells it cheaper.
+? À ___ de volonté, elle a réussi. | force / faute / cause | العبارة: à force de. | The phrase: à force de.
+? Des employés ___ trois langues : voilà ce qu'il nous faut. | parlant / parlants / en parlant | = qui parlent: لا يتغير. | = qui parlent: never changes.
+? Il garde l'argent, sous ___ que je le perdrais. | prétexte / raison / cause | العبارة: sous prétexte que. | The phrase: sous prétexte que.

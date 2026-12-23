@@ -1,0 +1,205 @@
+@unit 60 | التاريخ والزمن | History and time
+
+@words W1 | أحداث كبرى | Great events
+une révolution | ثورة | revolution | La France a connu une révolution en 1789. | عرفت فرنسا ثورة عام 1789. | France had a revolution in 1789. | 🔥
+un empire | إمبراطورية | empire | Rome était la capitale d'un empire. | كانت روما عاصمة إمبراطورية. | Rome was the capital of an empire. | 🏛️
+une bataille | معركة | battle | Ils ont perdu une bataille, pas la guerre. | خسروا معركة لا الحرب. | They lost a battle, not the war. | ⚔️
+l'esclavage | العبودية | slavery | L'esclavage a été aboli en 1848. | أُلغيت العبودية عام 1848. | Slavery was abolished in 1848. | ⛓️
+une colonie | مستعمرة | colony | Cette île était une colonie. | كانت هذه الجزيرة مستعمرة. | This island was a colony. | 🏝️
+l'indépendance | الاستقلال | independence | Le pays fête son indépendance. | يحتفل البلد باستقلاله. | The country is celebrating its independence. | 🎆
+un traité | معاهدة | treaty | Les deux rois ont signé un traité. | وقّع الملكان معاهدة. | The two kings signed a treaty. | 📜
+un ancêtre | سلف، جد أعلى | ancestor | Il a un ancêtre marin. | له جد أعلى كان بحارًا. | He has an ancestor who was a sailor. | 👴
+conquérir | يفتح، يغزو | to conquer | Alexandre a voulu conquérir le monde. | أراد الإسكندر أن يفتح العالم. | Alexander wanted to conquer the world. | 🐎
+s'effondrer | ينهار | to collapse | L'empire allait s'effondrer. | كانت الإمبراطورية على وشك الانهيار. | The empire was about to collapse. | 🏚️
+médiéval | من القرون الوسطى | medieval | On visite un château médiéval. | نزور قلعة من القرون الوسطى. | We're visiting a medieval castle. | 🏰
+contemporain | معاصر | contemporary | C'est un historien contemporain. | هو مؤرخ معاصر. | He's a contemporary historian. | 🕰️
+* La {bataille} a duré trois jours. | دامت المعركة ثلاثة أيام. | The battle lasted three days.
+* Ce {traité} a mis fin à la guerre. | أنهت هذه المعاهدة الحرب. | This treaty ended the war.
+* Nos {ancêtres} vivaient de la pêche. | كان أجدادنا يعيشون من الصيد. | Our ancestors lived by fishing.
+* L'Algérie a obtenu son {indépendance} en 1962. | نالت الجزائر استقلالها عام 1962. | Algeria gained its independence in 1962.
+* Le toit s'est {effondré} pendant la nuit. | انهار السقف خلال الليل. | The roof collapsed during the night.
+* Les Normands ont {conquis} l'Angleterre en 1066. | غزا النورمان إنجلترا عام 1066. | The Normans conquered England in 1066.
+
+@lesson S1 | Présenter un épisode historique | عرض حدث تاريخي | Presenting a historical event
+intro | نضع الحدث في زمنه، ونروي الأسباب والنتائج، ونقول لماذا يهمنا اليوم. | Placing an event in time, giving causes and results, and saying why it matters today.
+sum | Nous sommes en 1789. / À la veille de… / Cet événement a marqué un tournant. | Nous sommes en 1789. / À la veille de… / Cet événement a marqué un tournant.
+# Situer l'événement | نحدد زمن الحدث | Setting the scene
+rule | présent التاريخي يقرّب الحدث: Nous sommes en 1789. Le peuple a faim. | The historic present brings it closer: Nous sommes en 1789. Le peuple a faim.
+rule | القرون: au XVIIIe siècle، vers la fin du siècle، à l'aube du XXe siècle. | Centuries: au XVIIIe siècle, vers la fin du siècle, à l'aube du XXe siècle.
+- à la veille de | عشية | on the eve of
+- à l'époque | في ذلك الوقت | at the time
+- au lendemain de | غداة، بعد مباشرة | in the aftermath of
+- sous le règne de | في عهد | under the reign of
+- avant notre ère | قبل الميلاد | BC
+> Au lendemain de la guerre, tout est à reconstruire. | غداة الحرب كل شيء يحتاج إلى إعادة بناء. | In the aftermath of the war, everything has to be rebuilt.
+> Versailles a été construit sous le règne de Louis XIV. | بُني قصر فرساي في عهد لويس الرابع عشر. | Versailles was built under the reign of Louis XIV.
+? À la ___ de la guerre, le pays est inquiet. | veille / soir / matin | العبارة: à la veille de. | The phrase: à la veille de.
+? Ce palais date du ___ de Soliman. | règne / roi / prince | في عهده: règne. | During his rule: règne.
+? ___ XXe siècle, tout s'accélère. | Au / En / Dans | قرن: au. | A century: au.
+? Le temple a été bâti au IIe siècle avant notre ___. | ère / air / heure | العبارة: avant notre ère. | The phrase: avant notre ère.
+? Nous ___ en 1914 : l'Europe se prépare au pire. | sommes / avons / étant | العبارة: nous sommes en 1914. | The phrase: nous sommes en 1914.
+? Au ___ de la victoire, la fête dure une semaine. | lendemain / demain / veille | العبارة: au lendemain de. | The phrase: au lendemain de.
+# Expliquer l'importance | نشرح الأهمية | Explaining why it matters
+rule | النتيجة: marquer un tournant، mettre fin à، donner naissance à. | The result: marquer un tournant, mettre fin à, donner naissance à.
+rule | الأثر اليوم: On en voit encore les traces. Sans cela، nous n'aurions pas… | Its legacy: On en voit encore les traces. Sans cela, nous n'aurions pas…
+- marquer un tournant | يشكّل منعطفًا | to mark a turning point
+- mettre fin à | يضع حدًا لـ | to put an end to
+- donner naissance à | يولّد، ينشئ | to give rise to
+- tirer les leçons de | يستخلص العبر من | to learn the lessons of
+> Ce traité a mis fin à trente ans de conflit. | وضعت هذه المعاهدة حدًا لثلاثين سنة من النزاع. | This treaty put an end to thirty years of conflict.
+> Avons-nous tiré les leçons du passé ? | هل استخلصنا عبر الماضي؟ | Have we learned the lessons of the past?
+? La découverte a ___ un tournant. | marqué / marchée / donné | العبارة: marquer un tournant. | The phrase: marquer un tournant.
+? Le roi a mis ___ à cette tradition. | fin / but / arrêt | العبارة: mettre fin à. | The phrase: mettre fin à.
+? Ce mouvement a donné ___ à un parti. | naissance / naître / départ | العبارة: donner naissance à. | The phrase: donner naissance à.
+? Il faut ___ les leçons de cette crise. | tirer / tenir / sortir | العبارة: tirer les leçons. | The phrase: tirer les leçons.
+? On ___ voit encore les traces aujourd'hui. | en / y / le | traces de cela: en. | traces de cela: en.
+? Sans ce traité, la guerre aurait ___ plus longtemps. | duré / durer / durée | aurait + participe. | aurait + participle.
+
+@words W2 | الماضي والذاكرة | Past and memory
+une archive | وثيقة أرشيفية | archive document | C'est une archive précieuse. | هذه وثيقة أرشيفية ثمينة. | It's a precious archive document. | 🗄️
+un vestige | أثر باقٍ | remains, vestige | Ce mur est un vestige romain. | هذا الجدار أثر روماني. | This wall is a Roman remain. | 🧱
+une fouille | تنقيب | dig, excavation | On commence une fouille près du port. | يبدأ تنقيب قرب الميناء. | A dig is starting near the harbour. | ⛏️
+un mythe | أسطورة | myth | L'Atlantide est un mythe. | أطلانتس أسطورة. | Atlantis is a myth. | 🔱
+un héros | بطل | hero | Pour son fils, c'est un héros. | هو بطل في نظر ابنه. | To his son, he's a hero. | 🦸
+un tyran | طاغية | tyrant | Le peuple a chassé un tyran. | طرد الشعب طاغية. | The people drove out a tyrant. | 👑
+la monarchie | الملكية | monarchy | La monarchie est tombée en 1792. | سقطت الملكية عام 1792. | The monarchy fell in 1792. | 🤴
+le déclin | التراجع، الانحطاط | decline | Rien n'a pu arrêter le déclin de la ville. | لم يوقف شيء تراجع المدينة. | Nothing could stop the city's decline. | 📉
+commémorer | يحيي ذكرى | to commemorate | On va commémorer la fin de la guerre. | سنحيي ذكرى نهاية الحرب. | We're going to commemorate the end of the war. | 🕯️
+succéder à | يخلف | to succeed | Son fils va lui succéder à la tête du pays. | سيخلفه ابنه على رأس البلد. | His son will succeed him as head of the country. | 🔁
+prospère | مزدهر | prosperous | C'était un port prospère. | كان ميناءً مزدهرًا. | It was a prosperous port. | 💎
+lointain | بعيد | distant | Cela remonte à un passé lointain. | يعود هذا إلى ماضٍ بعيد. | That goes back to a distant past. | 🔭
+* Les {fouilles} ont révélé une mosaïque. | كشفت التنقيبات عن فسيفساء. | The excavations revealed a mosaic.
+* Le {déclin} de l'empire fut lent. | كان انحطاط الإمبراطورية بطيئًا. | The empire's decline was slow.
+* L'historien consulte des {archives} secrètes. | يطالع المؤرخ وثائق سرية. | The historian is consulting secret archives.
+* Chaque année, on {commémore} cette victoire. | كل سنة نحيي ذكرى هذا النصر. | Every year we commemorate this victory.
+* Une période sombre a {succédé} à la fête. | تلت الاحتفال فترة مظلمة. | A dark period followed the celebration.
+* Ces {héros} n'ont pas de statue. | لا تماثيل لهؤلاء الأبطال. | These heroes have no statue.
+
+@lesson G1 | Les liens dans le temps | روابط الزمن | Linking events in time
+intro | ما إن... حتى، طالما، منذ أن، كلما: نضبط ترتيب الأحداث. | No sooner… than, as long as, ever since, each time: getting the order right.
+sum | à peine … que، aussitôt que، depuis que، tant que، chaque fois que، jusqu'au moment où. | à peine … que, aussitôt que, depuis que, tant que, chaque fois que, jusqu'au moment où.
+# à peine… que, aussitôt que | ما إن... حتى | no sooner… than, as soon as
+rule | à peine … que: À peine était-il parti qu'il a plu. انتبه للقلب بعد à peine. | à peine … que: À peine était-il parti qu'il a plu. Note the inversion after à peine.
+rule | aussitôt que، sitôt que = dès que + indicatif. | aussitôt que, sitôt que = dès que + indicative.
+rule | الحدث الأسبق في الزمن الأسبق: aussitôt qu'il eut fini / a fini. | The earlier event takes the earlier tense: aussitôt qu'il eut fini / a fini.
+- à peine arrivé | ما إن وصل | no sooner had he arrived
+- aussitôt dit, aussitôt fait | قيل وفُعل في الحال | no sooner said than done
+- au fur et à mesure | شيئًا فشيئًا | gradually, as you go
+- entre-temps | في أثناء ذلك | in the meantime
+> À peine avait-il fermé les yeux que le téléphone sonna. | ما إن أغمض عينيه حتى رن الهاتف. | He had barely closed his eyes when the phone rang.
+> Il est parti un an ; entre-temps, sa sœur s'est mariée. | غاب سنة، وفي أثناء ذلك تزوجت أخته. | He was away for a year; meanwhile his sister got married.
+? À peine étions-nous assis ___ le film a commencé. | que / donc / si | à peine … que. | à peine … que.
+? À peine ___-il sorti qu'il regretta sa décision. | était / avait / a | sortir مع être + قلب. | sortir takes être, with inversion.
+? ___ que tu arriveras, on mangera. | Aussitôt / Bientôt / Plutôt | حالما: aussitôt que. | As soon as: aussitôt que.
+? J'ai attendu deux heures ; ___, la nuit est tombée. | entre-temps / longtemps / parfois | في أثناء ذلك: entre-temps. | Meanwhile: entre-temps.
+? Note les mots nouveaux au fur et à ___. | mesure / moment / temps | العبارة: au fur et à mesure. | The phrase: au fur et à mesure.
+? Aussitôt dit, aussitôt ___ ! | fait / fini / parti | العبارة: aussitôt dit, aussitôt fait. | The phrase: aussitôt dit, aussitôt fait.
+# depuis que, tant que, chaque fois que | منذ أن، طالما، كلما | since, as long as, each time
+rule | depuis que + indicatif = منذ أن. depuis = منذ + اسم. | depuis que + indicative = ever since. depuis + noun.
+rule | tant que = طالما: Tant qu'il pleuvra، nous resterons. | tant que = as long as: Tant qu'il pleuvra, nous resterons.
+rule | chaque fois que، jusqu'au moment où، au moment où + indicatif. | chaque fois que, jusqu'au moment où, au moment où + indicative.
+- depuis que je suis né | منذ وُلدت | ever since I was born
+- tant que ça dure | طالما يدوم | as long as it lasts
+- chaque fois que | كلما | each time
+- au moment où | في اللحظة التي | just when
+> Depuis qu'il est à la retraite, il étudie l'histoire. | منذ تقاعد يدرس التاريخ. | Since he retired, he has been studying history.
+> Au moment où je sortais, il s'est mis à pleuvoir. | في اللحظة التي كنت أخرج فيها بدأ المطر. | Just as I was going out, it started to rain.
+? Depuis ___ moins, il respire mieux. | qu'il fume / il fume / fumer | depuis que + جملة. | depuis que + clause.
+? ___ que tu habites chez moi, tu m'aides ! | Tant / Tout / Autant | طالما: tant que. | As long as: tant que.
+? Au moment ___ il parlait, la lumière s'éteignit. | où / quand / dont | العبارة: au moment où. | The phrase: au moment où.
+? Chaque fois ___ je la vois, elle rit. | que / où / quand | chaque fois que. | chaque fois que.
+? Il a nié jusqu'au ___ où on lui a montré la photo. | moment / temps / minute | العبارة: jusqu'au moment où. | The phrase: jusqu'au moment où.
+? Tant qu'il ___ de la neige, on skiera. | y aura / y ait / y aurait | المستقبل بعد tant que. | The future after tant que.
+
+@lesson G2 | Bilan des temps du passé | خلاصة أزمنة الماضي | The past tenses together
+intro | أربعة أزمنة في قصة واحدة: ما حدث، وما كان، وما سبق، وما كان سيأتي. | Four tenses in one story: what happened, what was going on, what came before, what was to come.
+sum | حدث: passé composé / simple. خلفية: imparfait. أسبق: PQP. لاحق: conditionnel. | Event: passé composé / simple. Background: imparfait. Earlier: PQP. Later: conditional.
+# Choisir le bon temps | نختار الزمن الصحيح | Choosing the right tense
+rule | سلسلة أحداث = passé composé. وصف أو عادة = imparfait. | A chain of events = passé composé. Description or habit = imparfait.
+rule | ما كان سيحدث لاحقًا = conditionnel: Il ne savait pas qu'il deviendrait roi. | What was still to come = conditional: Il ne savait pas qu'il deviendrait roi.
+rule | imparfait مع تاريخ دقيق (أسلوب صحفي): Le 14 juillet 1789، le peuple prenait la Bastille. | imparfait with an exact date (press style): Le 14 juillet 1789, le peuple prenait la Bastille.
+- il régnait | كان يحكم | he was reigning
+- il a régné dix ans | حكم عشر سنوات | he reigned for ten years
+- il avait régné | كان قد حكم | he had reigned
+- il régnerait | كان سيحكم | he would (later) reign
+> Il régnait depuis un an quand la guerre éclata. | كان يحكم منذ سنة عندما اندلعت الحرب. | He had been reigning for a year when war broke out.
+> Personne n'imaginait que le mur tomberait si vite. | لم يتخيل أحد أن الجدار سيسقط بهذه السرعة. | Nobody imagined that the wall would fall so fast.
+? Il ___ trente ans, puis il a laissé le trône à sa fille. | a régné / régnait / régnerait | مدة منتهية: passé composé. | A completed period: passé composé.
+? En 1900, les gens ___ rarement. | voyageaient / ont voyagé / avaient voyagé | عادة: imparfait. | A habit: imparfait.
+? Le roi ne savait pas que son frère ___ le trahir. | allait / ira / est allé | ما سيأتي في الماضي: allait. | Future seen from the past: allait.
+? On a retrouvé la statue que les soldats ___ cent ans plus tôt. | avaient cachée / ont cachée / cachaient | أسبق: plus-que-parfait. | Earlier: pluperfect.
+? Il a promis qu'il ___ la paix. | respecterait / respectera / respecte | futur في الماضي: conditionnel. | Future in the past: conditional.
+? Soudain, la foule ___ les portes. | a ouvert / ouvrait / avait ouvert | حدث مفاجئ: passé composé. | A sudden event: passé composé.
+# Dates et durées | تواريخ ومدد | Dates and durations
+rule | en 1789، au bout de، pendant، dès 1920، jusqu'en 1950. | en 1789, au bout de, pendant, dès 1920, jusqu'en 1950.
+rule | il y a = قبل الآن. plus tôt، auparavant = قبل نقطة في الماضي. | il y a = ago. plus tôt, auparavant = earlier than a past point.
+- deux ans auparavant | قبل ذلك بسنتين | two years earlier
+- dès l'Antiquité | منذ العصور القديمة | as early as Antiquity
+- jusqu'en 1914 | حتى عام 1914 | until 1914
+- de longue date | منذ زمن طويل | long-standing
+> Dès 1850, le train reliait les deux villes. | منذ عام 1850 كان القطار يربط المدينتين. | As early as 1850, the train linked the two cities.
+> Il revint en 1945 ; il était parti cinq ans auparavant. | عاد عام 1945 وكان قد غادر قبل ذلك بخمس سنوات. | He came back in 1945; he had left five years earlier.
+? La ville est restée française ___ 1962. | jusqu'en / jusque / pendant | حتى سنة: jusqu'en. | Until a year: jusqu'en.
+? En 1920, il est rentré ; il était parti dix ans ___. | auparavant / il y a / avant de | قبل ذلك: auparavant. | Before that: auparavant.
+? ___ l'âge de six ans, Mozart composait. | Dès / Depuis que / Il y a | منذ سن: dès. | As early as: dès.
+? Le musée a ouvert ses portes ___ 1793. | en / au / dans | سنة: en. | A year: en.
+? Le siège a duré : ils ont tenu ___ huit mois. | pendant / depuis / dans | مدة منتهية: pendant. | A completed duration: pendant.
+? Ce sont des amis de longue ___. | date / heure / durée | العبارة: de longue date. | The phrase: de longue date.
+
+@lesson R1 | Le facteur du bout du monde | ساعي البريد في آخر الدنيا | The postman at the end of the world
+intro | قصة ساعي بريد في قرية متخيَّلة خلال الحرب. نص بين التاريخ والأدب. | The story of a postman in an invented village in wartime, between history and fiction.
+sum | قرأنا نصًا بأربعة أزمنة، ورأينا كيف تصنع التفاصيل الصغيرة التاريخ. | We read a text using four tenses and saw how small details make history.
+# Les lettres d'Auguste | رسائل أوغست | Auguste's letters
+rule | لاحظ الأزمنة: من فعل ماذا أولًا؟ وماذا عرفنا متأخرًا؟ | Watch the tenses: who did what first? What do we learn late?
+- le front | الجبهة | the front
+- le télégramme | البرقية | the telegram
+- un veuf, une veuve | أرمل، أرملة | a widower, a widow
+- le facteur | ساعي البريد | the postman
+> En 1916, à Saint-Aubrac, le facteur Auguste était l'homme le plus attendu du village. | عام 1916 في سان أوبراك كان ساعي البريد أوغست أكثر من ينتظره أهل القرية. | In 1916 in Saint-Aubrac, Auguste the postman was the man everyone waited for.
+> Chaque matin, on guettait son vélo ; il apportait les nouvelles du front. | كل صباح كان الناس يترقبون دراجته: كان يحمل أخبار الجبهة. | Every morning people watched for his bike: he brought news from the front.
+> Quand une lettre triste arrivait, il s'arrêtait, buvait un café et restait un peu. | حين تصل رسالة حزينة كان يتوقف ويشرب قهوة ويبقى قليلًا. | When a sad letter came, he would stop, drink a coffee and stay a while.
+> En mars, il ne passa plus chez Jeanne Roux. Elle n'osa pas demander pourquoi. | في آذار لم يعد يمر عند جان رو. ولم تجرؤ أن تسأل لماذا. | In March he stopped calling on Jeanne Roux. She didn't dare ask why.
+> On comprit tout en 1950, à la mort d'Auguste, en ouvrant son armoire. | فهم الناس كل شيء عام 1950 عند وفاة أوغست حين فتحوا خزانته. | It all became clear in 1950, when Auguste died and his wardrobe was opened.
+> Il y avait caché un télégramme, et n'avait jamais eu le courage de le remettre. | كان قد أخفى فيها برقية ولم يمتلك قط شجاعة تسليمها. | He had hidden a telegram there, and had never found the courage to deliver it.
+> Mais Jeanne savait. « Il ne buvait plus de café chez moi, dit-elle. C'était assez clair. » | لكن جان كانت تعرف. قالت: «لم يعد يشرب القهوة عندي. كان ذلك واضحًا كفاية». | But Jeanne knew. “He no longer had coffee at my house,” she said. “That was clear enough.”
+? L'histoire commence en ___. | 1916 / 1950 / 1960 | En 1916. | En 1916.
+? Le facteur se déplaçait ___. | à vélo / à pied / à cheval | on guettait son vélo. | on guettait son vélo.
+? Avec les familles tristes, Auguste ___. | restait un peu / repartait vite / pleurait | buvait un café et restait un peu. | buvait un café et restait un peu.
+? Dans l'armoire, on a trouvé ___. | un télégramme / de l'argent / des photos | Il y avait caché un télégramme. | Il y avait caché un télégramme.
+? Auguste n'a pas remis le télégramme parce qu'il ___. | manquait de courage / l'avait perdu / ne savait pas lire | jamais eu le courage de le remettre. | jamais eu le courage de le remettre.
+? Jeanne ___ la vérité. | avait deviné / ignorait / avait lue | Mais Jeanne savait. | Mais Jeanne savait.
+# Le non-dit | ما لم يُقل | What is left unsaid
+rule | guetter = يترقب. remettre = يسلّم، يعيد. oser + مصدر بلا حرف. | guetter = to watch out for. remettre = to hand over. oser + infinitive, no preposition.
+rule | في الأسلوب الأدبي نحذف pas مع oser، pouvoir، savoir: Je n'ose le dire. | In literary style pas can drop with oser, pouvoir, savoir: Je n'ose le dire.
+- remettre une lettre | يسلّم رسالة | to hand over a letter
+- avoir le courage de | يمتلك الشجاعة لـ | to have the courage to
+- à la mort de | عند وفاة | on the death of
+- en dire long | يدل على الكثير | to speak volumes
+> Son silence en disait long. | كان صمته يدل على الكثير. | His silence spoke volumes.
+> Elle n'a pas osé ouvrir l'enveloppe. | لم تجرؤ أن تفتح الظرف. | She didn't dare open the envelope.
+? Il n'a pas osé ___ la vérité. | dire / de dire / à dire | oser + مصدر بلا حرف. | oser + infinitive, no preposition.
+? Il a eu le courage ___ parler. | de / à / pour | avoir le courage de. | avoir le courage de.
+? Le chat ___ l'oiseau depuis une heure. | guette / guettes / guetter | الفاعل le chat. | The subject is le chat.
+? Remettez cette lettre ___ directeur. | au / le / du | remettre à + le = au. | remettre à + le = au.
+? Son sourire en disait ___. | long / longue / loin | العبارة: en dire long. | The phrase: en dire long.
+
+@lesson Q1 | Révision : unité 60 | مراجعة الوحدة 60 | Review: unit 60
+intro | مراجعة التاريخ وروابط الزمن وأزمنة الماضي. | Review of history, time links and past tenses.
+sum | راجعنا الوحدة 60. التالي: العقل والمشاعر. | Unit 60 reviewed. Next: mind and feelings.
+words
+# Remonter le temps | نعود في الزمن | Going back in time
+rule | à peine … que. depuis que. tant que. حدث / خلفية / أسبق / لاحق. | à peine … que. depuis que. tant que. Event / background / earlier / later.
+- au fil des siècles | على مر القرون | over the centuries
+- de nos jours | في أيامنا هذه | nowadays
+- jadis | قديمًا (أدبي) | long ago
+- remonter à | يعود تاريخه إلى | to date back to
+> Cette tradition remonte au Moyen Âge. | يعود هذا التقليد إلى القرون الوسطى. | This tradition dates back to the Middle Ages.
+> Au fil des siècles, la langue a beaucoup changé. | على مر القرون تغيرت اللغة كثيرًا. | Over the centuries, the language has changed a lot.
+? Depuis ___ habite ici, il connaît tout le monde. | qu'il / il / quand il | depuis que + جملة. | depuis que + clause.
+? À peine a-t-elle parlé ___ tout le monde s'est tu. | que / quand / si | à peine … que. | à peine … que.
+? L'empire s'est ___ en quelques années. | effondré / commémoré / succédé | انهار: s'effondrer. | Collapsed: s'effondrer.
+? Ce château ___ au XIIe siècle. | remonte / remonter / date | remonter à، لكن dater de. | remonter à, but dater de.
+? Louis XVI a ___ à Louis XV. | succédé / succédée / conquis | خلفه: succéder à. | Followed: succéder à.
+? Tant qu'il ___, nous garderons espoir. | vivra / vive / vivrait | tant que + futur. | tant que + futur.
+? Elle ignorait qu'elle ___ célèbre un jour. | serait / sera / soit | لاحق في الماضي: conditionnel. | Later in the past: conditional.
+? On a trouvé des ___ romains sous la rue. | vestiges / traités / mythes | بقايا: vestiges. | Remains: vestiges.

@@ -1,0 +1,205 @@
+@unit 53 | الصحة والمجتمع | Health and society
+
+@words W1 | النظام الصحي | The health system
+une épidémie | وباء | epidemic | On craint une épidémie cet hiver. | يُخشى وباء هذا الشتاء. | An epidemic is feared this winter. | 🦠
+la prévention | الوقاية | prevention | La prévention coûte moins cher que les soins. | الوقاية أرخص من العلاج. | Prevention costs less than treatment. | 🛡️
+un dépistage | فحص مبكر | screening | Elle a fait un dépistage gratuit. | أجرت فحصًا مبكرًا مجانيًا. | She had a free screening. | 🔍
+une maladie chronique | مرض مزمن | chronic illness | Il vit avec une maladie chronique. | يعيش مع مرض مزمن. | He lives with a chronic illness. | 📅
+un effet secondaire | أثر جانبي | side effect | Ce comprimé a un effet secondaire. | لهذه الحبة أثر جانبي. | This tablet has a side effect. | ⚠️
+un comprimé | حبة دواء | tablet | Prends un comprimé avant le repas. | خذ حبة قبل الأكل. | Take one tablet before the meal. | 💊
+une consultation | استشارة طبية | medical appointment | Une consultation dure vingt minutes. | تدوم الاستشارة عشرين دقيقة. | An appointment lasts twenty minutes. | 🩺
+un soignant | عامل صحي | care worker | C'est un soignant très patient. | هو عامل صحي صبور جدًا. | He's a very patient care worker. | 🧑‍⚕️
+diagnostiquer | يشخّص | to diagnose | Il est difficile de diagnostiquer ce mal. | من الصعب تشخيص هذا المرض. | This illness is hard to diagnose. | 📋
+prescrire | يصف (دواء) | to prescribe | Le médecin peut prescrire du repos. | يمكن أن يصف الطبيب الراحة. | The doctor can prescribe rest. | 🖊️
+se rétablir | يتعافى | to recover | Il lui faudra un mois pour se rétablir. | سيحتاج إلى شهر ليتعافى. | He'll need a month to recover. | 🌤️
+bénin | حميد، غير خطير | mild, benign | Ce n'est rien, c'est bénin. | لا شيء، إنه غير خطير. | It's nothing, it's harmless. | 🙂
+* La {prévention} commence à l'école. | تبدأ الوقاية في المدرسة. | Prevention starts at school.
+* Le docteur m'a {prescrit} des {comprimés}. | وصف لي الطبيب حبوبًا. | The doctor prescribed me some tablets.
+* Elle s'est bien {rétablie} après son opération. | تعافت جيدًا بعد عمليتها. | She recovered well after her operation.
+* On a {diagnostiqué} la maladie trop tard. | شُخّص المرض متأخرًا جدًا. | The illness was diagnosed too late.
+* Les {soignants} travaillent aussi la nuit. | يعمل الطاقم الصحي في الليل أيضًا. | Care workers work at night too.
+* L'{épidémie} recule enfin. | يتراجع الوباء أخيرًا. | The epidemic is finally receding.
+
+@lesson S1 | Bien parler avec son médecin | نتكلم جيدًا مع الطبيب | Talking well with your doctor
+intro | نصف ما نشعر به بدقة، ونسأل عن العلاج، ونتأكد أننا فهمنا. | Describing symptoms precisely, asking about treatment and checking we've understood.
+sum | Ça me lance par moments. / Y a-t-il une autre solution ? / Si j'ai bien compris, je dois… | Ça me lance par moments. / Y a-t-il une autre solution ? / Si j'ai bien compris, je dois…
+# Décrire avec précision | نصف بدقة | Describing precisely
+rule | متى وكم: par moments، sans arrêt، surtout le soir، depuis trois jours. | When and how often: par moments, sans arrêt, surtout le soir, depuis trois jours.
+rule | كيف: Ça me brûle. Ça me gratte. Ça me lance = ألم نابض. | What it's like: Ça me brûle. Ça me gratte. Ça me lance = a throbbing pain.
+- par moments | من وقت إلى آخر | on and off
+- une douleur vive | ألم حاد | a sharp pain
+- être essoufflé | يلهث، ضيق النفس | to be out of breath
+- avoir la nausée | يشعر بالغثيان | to feel sick
+- à jeun | على الريق | on an empty stomach
+> La douleur est vive, surtout quand je me penche. | الألم حاد، خصوصًا عندما أنحني. | The pain is sharp, especially when I bend down.
+> Je suis essoufflée dès que je monte un escalier. | يضيق نفسي حالما أصعد درجًا. | I get out of breath as soon as I climb stairs.
+? Ça ne fait pas mal tout le temps, seulement par ___. | moments / instant / temps | العبارة: par moments. | The phrase: par moments.
+? Venez à ___ : ne mangez rien avant la prise de sang. | jeun / jeune / jour | على الريق: à jeun. | On an empty stomach: à jeun.
+? Cette crème me ___ la peau, c'est désagréable. | brûle / brûles / brûler | الفاعل cette crème. | The subject is cette crème.
+? J'ai couru, je suis tout ___. | essoufflé / soufflant / souffle | يلهث: essoufflé. | Out of breath: essoufflé.
+? Ces boutons me ___ sans arrêt. | grattent / gratte / gratter | الفاعل ces boutons. | The subject is ces boutons.
+? Depuis ce matin, j'ai la ___. | nausée / nuisance / nuance | غثيان: la nausée. | Feeling sick: la nausée.
+# Comprendre et vérifier | نفهم ونتأكد | Understanding and checking
+rule | نسأل: Quels sont les risques ? Y a-t-il une alternative ? Combien de temps ? | Asking: Quels sont les risques ? Y a-t-il une alternative ? Combien de temps ?
+rule | نعيد بكلماتنا: Si j'ai bien compris, je prends deux comprimés par jour. | Rephrasing: Si j'ai bien compris, je prends deux comprimés par jour.
+- une alternative | بديل | an alternative
+- trois fois par jour | ثلاث مرات في اليوم | three times a day
+- respecter la dose | يلتزم بالجرعة | to stick to the dose
+- demander un deuxième avis | يطلب رأيًا ثانيًا | to get a second opinion
+> J'aimerais demander un deuxième avis avant l'opération. | أودّ أن أطلب رأيًا ثانيًا قبل العملية. | I'd like to get a second opinion before the operation.
+> Pourriez-vous m'expliquer cela plus simplement ? | هل يمكنك أن تشرح لي ذلك ببساطة أكثر؟ | Could you explain that to me more simply?
+? À prendre trois fois ___ jour. | par / pour / en | العبارة: trois fois par jour. | The phrase: trois fois par jour.
+? Si j'ai bien ___, je dois rester au lit ? | compris / comprendre / comprend | j'ai + participe. | j'ai + participle.
+? Y a-t-il des effets ___ ? | secondaires / secondaire / secondes | آثار جانبية: جمع. | Side effects: plural.
+? Je préfère demander un deuxième ___. | avis / vue / opinion | العبارة: un deuxième avis. | The phrase: un deuxième avis.
+? Il est important de ___ la dose. | respecter / respecte / respecté | il est important de + مصدر. | il est important de + infinitive.
+? Pendant combien de ___ dois-je suivre ce traitement ? | temps / heure / fois | المدة: combien de temps. | Duration: combien de temps.
+
+@words W2 | العقل والجسد | Mind and body
+le bien-être | العافية، الراحة | well-being | Elle pense à son bien-être. | تفكر في راحتها. | She thinks about her well-being. | 🧘
+une dépendance | إدمان | addiction | Le jeu peut devenir une dépendance. | قد يصير اللعب إدمانًا. | Gambling can become an addiction. | 🎰
+la fatigue | التعب | tiredness | La fatigue ralentit les réflexes. | يبطئ التعب ردود الفعل. | Tiredness slows your reflexes. | 😴
+une alimentation | نظام غذائي | diet, food | Il a une alimentation variée. | نظامه الغذائي متنوع. | He has a varied diet. | 🥗
+l'espérance de vie | متوسط العمر المتوقع | life expectancy | L'espérance de vie augmente. | يرتفع متوسط العمر المتوقع. | Life expectancy is going up. | 📈
+un handicap | إعاقة | disability | Il vit avec un handicap depuis l'enfance. | يعيش مع إعاقة منذ الطفولة. | He has lived with a disability since childhood. | ♿
+le surmenage | الإرهاق من العمل | burnout, overwork | Le surmenage touche tous les métiers. | الإرهاق من العمل يصيب كل المهن. | Burnout affects every profession. | 🔥
+un tabou | موضوع محرَّم | taboo | Ce sujet est encore un tabou. | ما زال هذا الموضوع محرَّمًا. | This subject is still taboo. | 🤐
+accompagner | يرافق | to support, to go with | On doit accompagner les patients. | يجب مرافقة المرضى. | Patients must be supported. | 🤝
+soulager | يخفف الألم | to relieve | Cette crème va te soulager. | ستخفف هذه الكريمة ألمك. | This cream will relieve you. | 🧴
+fragile | هش، ضعيف | fragile, vulnerable | Il est encore fragile. | ما زال ضعيفًا. | He's still fragile. | 🥚
+mental | نفسي، عقلي | mental | C'est un effort mental énorme. | هذا جهد ذهني هائل. | It's a huge mental effort. | 🧠
+* La {fatigue} s'accumule en fin de semaine. | يتراكم التعب في آخر الأسبوع. | Tiredness builds up at the end of the week.
+* Parler de santé {mentale} n'est plus un {tabou}. | لم يعد الكلام عن الصحة النفسية محرَّمًا. | Talking about mental health is no longer taboo.
+* Ce traitement {soulage} la douleur. | يخفف هذا العلاج الألم. | This treatment relieves the pain.
+* Une bonne {alimentation} protège le cœur. | يحمي الغذاء الجيد القلب. | A good diet protects the heart.
+* Des bénévoles {accompagnent} les malades. | يرافق متطوعون المرضى. | Volunteers support the patients.
+* Les personnes {fragiles} sont vaccinées d'abord. | يُلقَّح الضعفاء أولًا. | Vulnerable people are vaccinated first.
+
+@lesson G1 | Le subjonctif passé | subjonctif في الماضي | The past subjonctif
+intro | أنا سعيد أنك أتيت: الشعور الآن، والحدث قبله. | I'm glad you came: the feeling is now, the event came before.
+sum | que j'aie fait، qu'il soit venu: الحدث قبل الشعور أو الرأي. avant que tu aies fini. | que j'aie fait, qu'il soit venu: the event comes before the feeling. avant que tu aies fini.
+# Former le subjonctif passé | نكوّن subjonctif في الماضي | Forming the past subjonctif
+rule | subjonctif من avoir أو être + participe: que tu aies compris، qu'elle soit partie. | subjonctif of avoir or être + participle: que tu aies compris, qu'elle soit partie.
+rule | قبل = passé، الآن أو لاحقًا = présent: Je doute qu'il soit venu / qu'il vienne. | Earlier = past, now or later = present: Je doute qu'il soit venu / qu'il vienne.
+- que j'aie vu | أن أكون قد رأيت | that I saw
+- que vous soyez venus | أن تكونوا قد أتيتم | that you came
+- qu'ils se soient trompés | أن يكونوا قد أخطأوا | that they were wrong
+- que nous ayons choisi | أن نكون قد اخترنا | that we chose
+> Je suis soulagé que tu aies vu un médecin. | أنا مرتاح لأنك زرت طبيبًا. | I'm relieved that you saw a doctor.
+> Il est possible qu'elle se soit trompée de jour. | من الممكن أنها أخطأت في اليوم. | It's possible she got the day wrong.
+? Je suis content que vous ___ réussi. | ayez / avez / soyez | réussir مع avoir: ayez. | réussir takes avoir: ayez.
+? Il est dommage qu'elle ___ partie si tôt. | soit / ait / est | partir مع être: soit. | partir takes être: soit.
+? Je ne crois pas qu'ils ___ menti. | aient / ont / soient | mentir مع avoir: aient. | mentir takes avoir: aient.
+? C'est bien que tu te ___ excusé. | sois / aies / es | الانعكاسي مع être: sois. | Reflexive takes être: sois.
+? Hier ? Je doute qu'il ___ à l'heure. | soit arrivé / arrive / arrivera | حدث في الماضي: subjonctif passé. | A past event: past subjonctif.
+? Demain ? Je doute qu'il ___ à l'heure. | arrive / soit arrivé / arrivera | حدث لاحق: subjonctif présent. | A later event: present subjonctif.
+# Après quelles expressions ? | بعد أي عبارات؟ | After which expressions?
+rule | نفس عبارات subjonctif: être surpris que، il se peut que، bien que، regretter que. | The usual triggers: être surpris que, il se peut que, bien que, regretter que.
+rule | مع jusqu'à ce que وavant que: فعل مكتمل: Attends que j'aie fini. | With jusqu'à ce que, avant que: a completed action: Attends que j'aie fini.
+rule | الفاعل نفسه: infinitif passé: Je regrette d'avoir crié. | Same subject: past infinitive: Je regrette d'avoir crié.
+- Attends que j'aie fini. | انتظر حتى أنهي. | Wait till I've finished.
+- bien qu'il ait dormi | مع أنه نام | although he slept
+- il se peut qu'il ait oublié | قد يكون نسي | he may have forgotten
+- Je regrette d'avoir crié. | أندم لأنني صرخت. | I'm sorry I shouted.
+> Bien qu'elle ait beaucoup dormi, elle se sent faible. | مع أنها نامت كثيرًا تشعر بالضعف. | Although she slept a lot, she feels weak.
+> Ne pars pas avant que nous ayons parlé. | لا تغادر قبل أن نتكلم. | Don't leave before we've talked.
+? Attends que j'___ terminé ! | aie / ai / aurai | attendre que + subjonctif. | attendre que + subjonctif.
+? Bien qu'il ___ pris ses comprimés, il a encore mal. | ait / a / soit | bien que + subjonctif passé. | bien que + past subjonctif.
+? Il se peut qu'ils ___ perdus. | se soient / se sont / s'aient | se perdre مع être. | se perdre takes être.
+? Je regrette ___ dit cela. | d'avoir / que j'aie / d'être | الفاعل نفسه: مصدر. | Same subject: infinitive.
+? Tu es surprise qu'elle ___ accepté ? | ait / a / aie | مع elle: ait. | With elle: ait.
+? C'est étrange que personne n'___ appelé. | ait / a / aura | رأي + que + subjonctif. | Opinion + que + subjonctif.
+
+@lesson G2 | Ni… ni, ne… guère, le « ne » seul | نفي متقدم | Finer negatives
+intro | لا هذا ولا ذاك، بالكاد، وne التي لا تنفي شيئًا. | Neither this nor that, hardly, and the ne that negates nothing.
+sum | ne … ni … ni. ne … guère = قليلًا جدًا. aucun، nul. ne explétif: je crains qu'il ne vienne. | ne … ni … ni. ne … guère = hardly. aucun, nul. ne explétif: je crains qu'il ne vienne.
+# ni… ni, aucun, guère | لا... ولا، لا أحد، بالكاد | neither… nor, none, hardly
+rule | ne … ni … ni: Il ne boit ni thé ni café. الأداة du / des تختفي. | ne … ni … ni: Il ne boit ni thé ni café. du / des disappear.
+rule | في أول الجملة: Ni Paul ni Léa ne sont venus. Aucun train ne circule. | Opening the sentence: Ni Paul ni Léa ne sont venus. Aucun train ne circule.
+rule | ne … guère = لا ... كثيرًا (أدبي): Il ne sort guère. | ne … guère = hardly (formal): Il ne sort guère.
+- ni… ni… | لا... ولا... | neither… nor…
+- aucun, aucune | ولا واحد | not one
+- ne… guère | بالكاد | hardly
+- ne… nulle part | لا مكان | nowhere
+> Le malade n'a ni faim ni soif. | المريض ليس جائعًا ولا عطشانًا. | The patient is neither hungry nor thirsty.
+> Aucun médecin n'a trouvé la cause. | لم يجد أي طبيب السبب. | Not one doctor found the cause.
+? Il ne mange ni viande ___ poisson. | ni / et / pas | ni … ni. | ni … ni.
+? ___ élève n'a échoué. | Aucun / Pas / Personne | أمام اسم: aucun. | Before a noun: aucun.
+? Il est vieux, il ne sort ___. | guère / aucun / nul | بالكاد: ne … guère. | Hardly: ne … guère.
+? Je ne trouve mes lunettes ___ part. | nulle / aucune / rien | العبارة: nulle part. | The phrase: nulle part.
+? Ni mon frère ni ma sœur ___ fument. | ne / pas / non | ni … ni … ne + فعل. | ni … ni … ne + verb.
+? Elle n'a ___ envie de se lever. | aucune / aucun / nul | envie مؤنث: aucune. | envie is feminine: aucune.
+# Le ne qui ne nie pas | ne التي لا تنفي | The ne that isn't negative
+rule | في الأسلوب الرسمي بعد craindre que، avant que، à moins que: ne بلا معنى نفي. | In formal style after craindre que, avant que, à moins que: a ne with no negative meaning.
+rule | Je crains qu'il ne vienne = أخشى أن يأتي. Je crains qu'il ne vienne pas = أن لا يأتي. | Je crains qu'il ne vienne = I fear he will. Je crains qu'il ne vienne pas = I fear he won't.
+rule | وفي المقارنة: plus grave qu'on ne le pense. | Also in comparisons: plus grave qu'on ne le pense.
+- avant qu'il ne parte | قبل أن يغادر | before he leaves
+- plus qu'on ne croit | أكثر مما نظن | more than we think
+- Je crains que… ne | أخشى أن | I fear that
+- éviter que… ne | يتجنب أن | to avoid …ing
+> Agissons avant que l'épidémie ne s'étende. | لنتصرف قبل أن ينتشر الوباء. | Let's act before the epidemic spreads.
+> C'est plus fréquent qu'on ne l'imagine. | هذا أكثر شيوعًا مما نتخيل. | It's more common than you'd imagine.
+? « Je crains qu'il ne soit malade » : il est peut-être ___. | malade / en bonne santé / guéri | ne هنا لا تنفي. | Here ne isn't negative.
+? Partons avant qu'il ___ pleuve. | ne / non / pas | avant que … ne. | avant que … ne.
+? C'est moins cher que je ___ le pensais. | ne / pas / n'ai | مقارنة: que … ne. | A comparison: que … ne.
+? Je crains qu'elle ___ vienne pas : elle me manquerait. | ne / non / pas | نفي حقيقي: ne … pas. | A real negative: ne … pas.
+? Il faut éviter que cela ne se ___. | reproduise / reproduit / reproduira | éviter que + subjonctif. | éviter que + subjonctif.
+? Le ne sans pas appartient au style ___. | formel / familier / oral | أسلوب رسمي. | Formal style.
+
+@lesson R1 | Le médecin sur ordonnance verte | وصفة خضراء | The green prescription
+intro | مقال عن طبيبة تصف لمرضاها شيئًا غير الدواء. | An article about a doctor who prescribes something other than medicine.
+sum | فهمنا فكرة المقال وحدودها: المشي يساعد لكنه لا يغني عن العلاج. | We understood the idea and its limits: walking helps but doesn't replace treatment.
+# Marcher pour aller mieux | نمشي لنتحسن | Walking to feel better
+rule | ابحث عن رأي الطبيبة ورأي المرضى وعن الحدود. | Look for the doctor's view, the patients' view and the limits.
+- un sentier | درب | a path
+- une ordonnance | وصفة طبية | a prescription
+- remplacer | يحل محل | to replace
+- convaincu | مقتنع | convinced
+> Dans son village, la docteure Salma Brun prescrit parfois « deux forêts par semaine ». | في قريتها تصف الدكتورة سلمى أحيانًا «غابتين في الأسبوع». | In her village, Dr Salma Brun sometimes prescribes “two forests a week”.
+> Elle ne remplace pas les médicaments, dit-elle ; elle les accompagne. | توضح أنها لا تستبدل الأدوية بل تكمّلها. | She doesn't replace medicine, she explains: she adds to it.
+> Au début, ses patients craignaient qu'elle ne se moque d'eux. | في البداية خشي مرضاها أن تكون تسخر منهم. | At first her patients were afraid she was making fun of them.
+> « Bien que j'aie ri, avoue Marcel, 71 ans, j'ai fini par y aller. » | يعترف مارسيل (71 عامًا): «مع أنني ضحكت، ذهبت في النهاية». | “Although I laughed,” admits Marcel, 71, “I ended up going.”
+> Il ne dort toujours pas parfaitement, mais il ne prend plus l'ascenseur. | ما زال لا ينام جيدًا تمامًا، لكنه لم يعد يستعمل المصعد. | He still doesn't sleep perfectly, but he no longer takes the lift.
+> D'autres sont moins convaincus : quand on a mal au dos, un sentier est long. | آخرون أقل اقتناعًا: حين يؤلمك ظهرك يصير الدرب طويلًا. | Others are less convinced: with a bad back, a path is long.
+> « Je n'ai aucune formule magique, dit-elle. J'ai seulement une paire de bottes. » | تقول: «ليس عندي أي وصفة سحرية. عندي فقط زوج من الأحذية». | “I have no magic formula,” she says. “I only have a pair of boots.”
+? Salma Brun travaille ___. | à la campagne / en ville / à l'hôpital | Dans son village. | Dans son village.
+? Elle conseille d'aller en forêt ___ par semaine. | deux fois / une fois / dix fois | deux forêts par semaine. | deux forêts par semaine.
+? La marche ___ les médicaments. | accompagne / remplace / interdit | elle les accompagne. | elle les accompagne.
+? Au début, Marcel ___. | a ri / a pleuré / a refusé de payer | Bien que j'aie ri. | Bien que j'aie ri.
+? Aujourd'hui, Marcel ___. | prend l'escalier / dort parfaitement / prend l'ascenseur | il ne prend plus l'ascenseur. | il ne prend plus l'ascenseur.
+? Certains patients ne sont pas convaincus à cause de ___. | leur douleur / la pluie / le prix | quand on a mal au dos. | quand on a mal au dos.
+# Nuancer un propos | نخفف الحكم | Qualifying a statement
+rule | toujours pas = ما زال لا. pas toujours = ليس دائمًا. انتبه للترتيب! | toujours pas = still not. pas toujours = not always. Mind the order!
+rule | n'… que وseulement = فقط: J'ai seulement une paire de bottes. | n'… que and seulement = only: J'ai seulement une paire de bottes.
+- toujours pas | ما زال لا | still not
+- pas toujours | ليس دائمًا | not always
+- pas forcément | ليس بالضرورة | not necessarily
+- finir par | ينتهي به الأمر إلى | to end up …ing
+> Un médicament cher n'est pas forcément meilleur. | الدواء الغالي ليس أفضل بالضرورة. | An expensive medicine isn't necessarily better.
+> Je n'ai toujours pas reçu mes résultats. | ما زلت لم أستلم نتائجي. | I still haven't received my results.
+? Il est midi et il n'est ___ réveillé. | toujours pas / pas toujours / toujours | ما زال لا: toujours pas. | Still not: toujours pas.
+? Je viens souvent, mais ___. | pas toujours / toujours pas / toujours | ليس دائمًا: pas toujours. | Not always: pas toujours.
+? Ce n'est pas ___ grave, attendons les résultats. | forcément / fortement / force | ليس بالضرورة: pas forcément. | Not necessarily: pas forcément.
+? Elle a fini ___ accepter. | par / pour / à | finir par + مصدر. | finir par + infinitive.
+? Je n'ai ___ deux euros sur moi. | que / seulement / pas | ne … que = فقط. | ne … que = only.
+
+@lesson Q1 | Révision : unité 53 | مراجعة الوحدة 53 | Review: unit 53
+intro | مراجعة الصحة وsubjonctif الماضي والنفي المتقدم. | Review of health, the past subjonctif and finer negatives.
+sum | راجعنا الوحدة 53. التالي: الاقتصاد والاستهلاك. | Unit 53 reviewed. Next: the economy and consumption.
+words
+# Prendre soin de soi | نعتني بأنفسنا | Taking care of yourself
+rule | الحدث قبل الشعور: que tu aies fait. ni … ni بلا du ولا des. ne وحدها رسمية. | Event before feeling: que tu aies fait. ni … ni without du, des. ne on its own is formal.
+- prendre soin de | يعتني بـ | to take care of
+- prendre du recul | ينظر من بعيد | to step back
+- lever le pied | يخفف السرعة | to ease off
+- Rien de grave. | لا شيء خطير. | Nothing serious.
+> Je suis désolée que vous ayez attendu si longtemps. | آسفة لأنكم انتظرتم طويلًا. | I'm sorry you waited so long.
+> Tu es épuisé, tu devrais lever le pied. | أنت منهك، عليك أن تخفف. | You're exhausted, you should ease off.
+? Je suis surpris qu'il n'___ rien senti. | ait / a / soit | sentir مع avoir: ait. | sentir takes avoir: ait.
+? Elle n'a ni fièvre ___ toux. | ni / et / pas | ni … ni. | ni … ni.
+? Le médecin lui a ___ un sirop. | prescrit / rétabli / soulagé | وصف دواء: prescrire. | Prescribed: prescrire.
+? Prends soin ___ toi ! | de / à / pour | prendre soin de. | prendre soin de.
+? Le ___ permet de trouver une maladie très tôt. | dépistage / tabou / comprimé | فحص مبكر: dépistage. | Early check: dépistage.
+? Attends que les enfants ___ rentrés. | soient / aient / sont | rentrer مع être: soient. | rentrer takes être: soient.
+? ___ patient ne s'est plaint. | Aucun / Pas / Rien | أمام اسم: aucun. | Before a noun: aucun.
+? C'est plus simple que je ne le ___. | croyais / croie / croire | مقارنة + imparfait. | A comparison + imparfait.
