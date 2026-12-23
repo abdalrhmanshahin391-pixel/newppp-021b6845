@@ -1240,7 +1240,8 @@ is the only colour besides the covers:
 
 **Regular and paid books (Dec 2026, the owner's request, `PaidBooks.tsx`, `paid-books.css`).** Once a
 book is for sale the library has two sides, and two large buttons at the very top (one dark pill,
-520px, the open side white) go between them. The paid side (`/books?view=paid`) is the same black
+520px, the open side white) go between them. The desert scene starts right under them (92px down) and
+is that much shorter, so the search stays on the first screen. The paid side (`/books?view=paid`) is the same black
 page and the same rows as the regular one, with its own title and no search or category pills: the
 owner turned down a gold hall with arches, so no design of its own, no gold, no colour. A paid book is
 on its own side only: shelves, lists, totals and filter counts on the regular side leave it out

@@ -129,7 +129,7 @@ import {Route as Books} from './src/routes/books';
 window.qaDb=${JSON.stringify(DB)};
 // The paid side as it starts (open, no price), or with a sample price and the lock on (?store=buy).
 const buying=new URLSearchParams(location.search).get('store')==='buy';
-window.qaStore=${JSON.stringify(store)}.map((o,i)=>buying?{...o,price_cents:900,locked:true,owned:i===1}:o);
+window.qaStore=${JSON.stringify(store)}.map((o,i)=>buying?{...o,price_cents:500,locked:true,owned:i===1}:o);
 const client=new QueryClient({defaultOptions:{queries:{retry:false,refetchOnWindowFocus:false}}});
 const rootRoute=createRootRoute({component:()=> <QueryClientProvider client={client}><Outlet/></QueryClientProvider>});
 const books=Books.update({id:'/books',path:'/books',getParentRoute:()=>rootRoute});
@@ -491,7 +491,7 @@ try {
           `${name}: ${what}: sideways scroll`,
         );
         // The same black page as the regular side, and every tag whole on the page.
-        assert.equal(await page.locator(".lt-tea svg").count(), 1, `${name}: ${what}: same page`);
+        assert.equal(await page.locator(".ls-scene").count(), 1, `${name}: ${what}: same page`);
         const tags = await page.locator(".pt, .pw-thumb").evaluateAll((all) =>
           all.map((el) => {
             const box = el.getBoundingClientRect();
@@ -524,7 +524,7 @@ try {
       await page.locator('.pt[data-state="buy"]').waitFor();
       assert.equal(
         await page.locator('.pt[data-state="buy"]').innerText(),
-        "$9",
+        "$5",
         `${name}: the price`,
       );
       assert.equal(await page.locator('.pt[data-state="yours"]').count(), 1, `${name}: bought`);

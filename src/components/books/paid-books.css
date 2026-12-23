@@ -15,8 +15,17 @@
 .lb-top {
   position: relative;
 }
+/* The scene (LibraryStar) starts under the buttons and gives up their height, so that the search
+   stays on the first screen; the marks round its star fade out before they reach them. */
 .lb.lb-dark .lb-top[data-ways] .ph-hero {
-  padding-top: 134px;
+  --ways: 92px;
+  --ls-art: clamp(320px, min(16vw + 245px, 54vh - 92px), 440px);
+  padding-top: var(--ways);
+}
+.lb-top[data-ways] .ls-scene {
+  top: var(--ways);
+  -webkit-mask-image: linear-gradient(transparent, #000 44px);
+  mask-image: linear-gradient(transparent, #000 44px);
 }
 .pw {
   position: relative;
@@ -159,7 +168,7 @@
     top: 18px;
   }
   .lb.lb-dark .lb-top[data-ways] .ph-hero {
-    padding-top: 116px;
+    --ways: 82px;
   }
   .pw-way {
     min-height: 58px;
