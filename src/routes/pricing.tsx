@@ -1,6 +1,7 @@
 import { BooksReaderCard } from "@/components/pricing/BooksReaderCard";
 import { CallTimeTopUpCard } from "@/components/pricing/CallTimeTopUpCard";
 import { EmithTopUpCard } from "@/components/pricing/EmithTopUpCard";
+import { EmithPricingFilm } from "@/components/pricing/EmithPricingFilm";
 import { EmithRequestCost } from "@/components/pricing/EmithRequestCost";
 import { StudyTermPlans } from "@/components/pricing/StudyTermPlans";
 import { listEmithPacks } from "@/lib/emith-packs.functions";
@@ -612,79 +613,82 @@ function PricingPage() {
       <ProHeader variant="solid" />
 
       <main className="relative mx-auto max-w-[1194px] px-4 pb-28 pt-28 sm:px-6 md:pt-[136px]">
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-          <div className="pr-head">
-            <span className="pr-cube" aria-hidden="true">
-              <RitaCube levelsRef={cubeLevels} mode="idle" label="" />
-            </span>
-            <h1 className="text-[36px] font-[450] leading-[1.06] tracking-[-0.035em] md:text-[46px]">
-              Plans and pricing
-            </h1>
-            <p className="mt-3 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
-              Pick how many minutes of calls a day and how many Emith requests a month, paid
-              monthly. Or learn in writing, without calls, for less. Cancel any time.
-            </p>
-          </div>
-          {!withoutVoice && switchOptions.length > 1 && (
-            <div
-              role="radiogroup"
-              aria-label="Billing"
-              className="inline-flex w-fit rounded-full bg-[var(--pro-card)] p-1 md:mb-1"
-            >
-              {switchOptions.map((o) => (
-                <button
-                  key={o.k}
-                  type="button"
-                  role="radio"
-                  aria-checked={billing === o.k}
-                  onClick={() => setBilling(o.k)}
-                  className={`rounded-full px-3.5 py-1.5 text-[13.5px] leading-[20px] transition-colors duration-150 ${
-                    billing === o.k
-                      ? "bg-[var(--pro-page)] text-[var(--pro-ink)] shadow-[0_1px_2px_rgba(18,17,23,0.08)]"
-                      : "text-white/45 hover:text-white/75"
-                  }`}
-                >
-                  {o.label}
-                  {o.note && <span className="rita-accent ms-1">{o.note}</span>}
-                </button>
-              ))}
+        <div className="pr-hero">
+          <div className="flex flex-col gap-6">
+            <div className="pr-head">
+              <span className="pr-cube" aria-hidden="true">
+                <RitaCube levelsRef={cubeLevels} mode="idle" label="" />
+              </span>
+              <h1 className="text-[36px] font-[450] leading-[1.06] tracking-[-0.035em] md:text-[46px]">
+                Plans and pricing
+              </h1>
+              <p className="mt-3 max-w-xl text-[14.5px] leading-[1.5] text-white/45">
+                Pick how many minutes of calls a day and how many Emith requests a month, paid
+                monthly. Or learn in writing, without calls, for less. Cancel any time.
+              </p>
             </div>
-          )}
-        </div>
+            {!withoutVoice && switchOptions.length > 1 && (
+              <div
+                role="radiogroup"
+                aria-label="Billing"
+                className="inline-flex w-fit rounded-full bg-[var(--pro-card)] p-1"
+              >
+                {switchOptions.map((o) => (
+                  <button
+                    key={o.k}
+                    type="button"
+                    role="radio"
+                    aria-checked={billing === o.k}
+                    onClick={() => setBilling(o.k)}
+                    className={`rounded-full px-3.5 py-1.5 text-[13.5px] leading-[20px] transition-colors duration-150 ${
+                      billing === o.k
+                        ? "bg-[var(--pro-page)] text-[var(--pro-ink)] shadow-[0_1px_2px_rgba(18,17,23,0.08)]"
+                        : "text-white/45 hover:text-white/75"
+                    }`}
+                  >
+                    {o.label}
+                    {o.note && <span className="rita-accent ms-1">{o.note}</span>}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
 
-        <div
-          role="radiogroup"
-          aria-label="Voice"
-          className="pr-voice mt-8 grid w-full max-w-[440px] grid-cols-2 rounded-full bg-[var(--pro-card)] p-1"
-        >
-          {(
-            [
-              { k: "with", label: "With voice", Icon: Phone },
-              { k: "without", label: "Without voice", Icon: BookOpen },
-            ] as const
-          ).map(({ k, label, Icon }) => (
-            <button
-              key={k}
-              type="button"
-              role="radio"
-              aria-checked={voice === k}
-              onClick={() => setVoice(k)}
-              className={`flex h-11 items-center justify-center gap-2 rounded-full text-[14.5px] font-medium leading-[20px] transition-colors duration-150 ${
-                voice === k
-                  ? "bg-[var(--pro-page)] text-[var(--pro-ink)] shadow-[0_1px_2px_rgba(18,17,23,0.08)]"
-                  : "text-white/55 hover:text-white/80"
-              }`}
-            >
-              <Icon size={16} strokeWidth={1.75} aria-hidden="true" />
-              {label}
-            </button>
-          ))}
+          <div
+            role="radiogroup"
+            aria-label="Voice"
+            className="pr-voice mt-8 grid w-full max-w-[440px] grid-cols-2 rounded-full bg-[var(--pro-card)] p-1"
+          >
+            {(
+              [
+                { k: "with", label: "With voice", Icon: Phone },
+                { k: "without", label: "Without voice", Icon: BookOpen },
+              ] as const
+            ).map(({ k, label, Icon }) => (
+              <button
+                key={k}
+                type="button"
+                role="radio"
+                aria-checked={voice === k}
+                onClick={() => setVoice(k)}
+                className={`flex h-11 items-center justify-center gap-2 rounded-full text-[14.5px] font-medium leading-[20px] transition-colors duration-150 ${
+                  voice === k
+                    ? "bg-[var(--pro-page)] text-[var(--pro-ink)] shadow-[0_1px_2px_rgba(18,17,23,0.08)]"
+                    : "text-white/55 hover:text-white/80"
+                }`}
+              >
+                <Icon size={16} strokeWidth={1.75} aria-hidden="true" />
+                {label}
+              </button>
+            ))}
+          </div>
+          <p className="mt-3 max-w-xl text-[13.5px] leading-[1.5] text-white/45">
+            {withoutVoice
+              ? "Lessons, books and Emith in writing, for less. No calls, no voice and no whiteboard."
+              : "Calls with Uzywa every day, the whiteboard, and every study tool."}
+          </p>
+          <EmithPricingFilm />
         </div>
-        <p className="mt-3 max-w-xl text-[13.5px] leading-[1.5] text-white/45">
-          {withoutVoice
-            ? "Lessons, books and Emith in writing, for less. No calls, no voice and no whiteboard."
-            : "Calls with Uzywa every day, the whiteboard, and every study tool."}
-        </p>
 
         <EmithRequestCost voice={!withoutVoice} />
 

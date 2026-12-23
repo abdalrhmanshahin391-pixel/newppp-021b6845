@@ -1,0 +1,206 @@
+@unit 25 | الموضة ووصف الناس | Fashion and describing people
+
+@words W1 | الملابس والقماش | Clothes and materials
+un manteau | معطف | coat | Je vais acheter un manteau chaud. | سأشتري معطفًا دافئًا. | I'm going to buy a warm coat. | 🧥
+une ceinture | حزام | belt | Il porte une ceinture noire. | يلبس حزامًا أسود. | He's wearing a black belt. | 👖
+une bague | خاتم | ring | C'est une bague de ma mère. | هذا خاتم من أمي. | It's a ring of my mother's. | 💍
+une poche | جيب | pocket | J'ai une clé dans ma poche. | عندي مفتاح في جيبي. | I have a key in my pocket. | 👝
+le coton | القطن | cotton | Le coton est agréable en été. | القطن مريح في الصيف. | Cotton is pleasant in summer. | 🌱
+la laine | الصوف | wool | La laine tient chaud. | الصوف يدفئ. | Wool keeps you warm. | 🐑
+le cuir | الجلد | leather | Le cuir coûte cher. | الجلد غالٍ. | Leather is expensive. | 👞
+la mode | الموضة | fashion | La mode change chaque année. | تتغير الموضة كل سنة. | Fashion changes every year. | 👗
+une marque | ماركة | brand | C'est une marque italienne. | هذه ماركة إيطالية. | It's an Italian brand. | 🏷️
+essayer | يجرّب، يقيس | to try on | Je peux essayer cette veste ? | هل يمكنني أن أقيس هذه السترة؟ | Can I try on this jacket? | 🪞
+aller bien | يناسب، يليق | to suit | Cette couleur doit aller bien à Nour. | لا بد أن هذا اللون يليق بنور. | This colour must suit Nour. | 👌
+élégant | أنيق | elegant | Ce costume est élégant. | هذه البدلة أنيقة. | This suit is elegant. | 🤵
+* Ce {manteau} est en solde : moins trente pour cent ! | هذا المعطف عليه تخفيض ثلاثين بالمئة! | This coat is on sale: thirty per cent off!
+* C'est une veste en {cuir}. | هذه سترة من الجلد. | It's a leather jacket.
+* Tu peux l'{essayer} dans la cabine. | يمكنك أن تقيسه في غرفة القياس. | You can try it on in the fitting room.
+* J'aime les pulls en {laine}. | أحب الكنزات الصوفية. | I like wool jumpers.
+* Mets ton téléphone dans ta {poche}. | ضع هاتفك في جيبك. | Put your phone in your pocket.
+* C'est encore à la {mode} ? | هل ما زال هذا على الموضة؟ | Is that still in fashion?
+
+@lesson S1 | Ça me va ? | هل يناسبني؟ | Does it suit me?
+intro | نجرّب الملابس، ونسأل عن الرأي، ونصف شكل الناس. | We try clothes on, ask for an opinion and describe how people look.
+sum | Ça te va très bien ! / Elle est grande, elle a les cheveux courts et elle porte des lunettes. | Ça te va très bien ! / Elle est grande, elle a les cheveux courts et elle porte des lunettes.
+# Dans la cabine | في غرفة القياس | In the fitting room
+rule | ça me va، ça te va، ça lui va + bien أو mal: نقول هل يليق. | ça me va, ça te va, ça lui va + bien or mal: whether it suits someone.
+rule | للملابس: la taille (المقاس). وللحذاء: la pointure. | For clothes: la taille (size). For shoes: la pointure.
+- Ça te va bien. | يليق بك. | It suits you.
+- Quelle taille ? | أي مقاس؟ | What size?
+- Quelle pointure ? | أي مقاس حذاء؟ | What shoe size?
+- trop serré | ضيق جدًا على الجسم | too tight
+- trop large | واسع جدًا | too loose
+> Cette robe te va mieux que l'autre. | هذا الفستان يليق بك أكثر من الآخر. | This dress suits you better than the other one.
+> Vous avez ce modèle en taille quarante ? | هل عندكم هذا الموديل بمقاس أربعين؟ | Do you have this style in a size forty?
+? Ce manteau te ___ très bien ! | va / est / fait | يليق: aller. | To suit: aller.
+? Vous faites quelle ___ ? – Du 42, pour les chaussures. | pointure / taille / marque | للحذاء: pointure. | For shoes: pointure.
+? Ces couleurs ___ vont bien, madame. | vous / la / les | يليق بكِ: vous. | Suit you: vous.
+? C'est trop ___, je ne peux pas respirer ! | serré / large / long | لا أستطيع التنفس: ضيق. | I can't breathe: tight.
+? Je peux ___ cette jupe ? | essayer / essaye / essayé | بعد pouvoir مصدر. | After pouvoir, an infinitive.
+? Le bleu ___ va bien, à ton frère. | lui / le / la | aller à quelqu'un: lui. | aller à quelqu'un: lui.
+# Il est comment ? | كيف شكله؟ | What does he look like?
+rule | الجسم: être + صفة: Il est mince، grand، de taille moyenne. | The body: être + adjective: Il est mince, grand, de taille moyenne.
+rule | الشعر والعيون: avoir + les: Elle a les yeux verts. | Hair and eyes: avoir + les: Elle a les yeux verts.
+rule | الملابس والنظارة: porter: Il porte une barbe et des lunettes. | Clothes and glasses: porter: Il porte une barbe et des lunettes.
+- mince | نحيف | slim
+- de taille moyenne | متوسط الطول | of average height
+- les cheveux frisés | شعر مجعّد | curly hair
+- une barbe | لحية | a beard
+- Il ressemble à son père. | يشبه أباه. | He looks like his father.
+> Ma cousine a les cheveux bruns et frisés. | شعر ابنة عمي بنّي ومجعّد. | My cousin has curly brown hair.
+> Tu ressembles beaucoup à ta sœur ! | تشبهين أختك كثيرًا! | You look a lot like your sister!
+? Elle ___ les yeux bleus. | a / est / porte | العيون مع avoir. | Eyes go with avoir.
+? Il ___ de taille moyenne. | est / a / fait | الطول مع être. | Height goes with être.
+? Mon oncle ___ une barbe blanche. | porte / va / est | اللحية مع porter. | A beard goes with porter.
+? Tu ressembles ___ ta mère. | à / de / comme | ressembler à. | ressembler à.
+? Elle a les cheveux ___. | courts / court / courte | cheveux مذكر جمع. | cheveux is masculine plural.
+? Ces pantalons sont trop larges pour lui : il est ___. | mince / frisé / large | نحيف: mince. | Slim: mince.
+
+@words W2 | الشخصية والطباع | Personality and character
+timide | خجول | shy | Mon fils est un peu timide. | ابني خجول قليلًا. | My son is a little shy. | 🙈
+bavard | كثير الكلام | talkative | Ton voisin est très bavard. | جارك كثير الكلام. | Your neighbour is very talkative. | 🗣️
+généreux | كريم | generous | Il est généreux avec tout le monde. | هو كريم مع الجميع. | He's generous with everyone. | 🎁
+paresseux | كسول | lazy | Mon chat est paresseux. | قطي كسول. | My cat is lazy. | 😺
+curieux | فضولي | curious | Un enfant curieux apprend vite. | الطفل الفضولي يتعلم بسرعة. | A curious child learns fast. | 🔍
+sérieux | جادّ | serious | C'est un étudiant sérieux. | هذا طالب جادّ. | He's a serious student. | 🧐
+honnête | صادق، أمين | honest | Sois honnête avec moi. | كن صادقًا معي. | Be honest with me. | 🤍
+drôle | مضحك | funny | Ton histoire est drôle ! | قصتك مضحكة! | Your story is funny! | 😄
+le caractère | الطبع | character, temperament | Le caractère compte plus que la beauté. | الطبع أهم من الجمال. | Character matters more than beauty. | 🧠
+une qualité | صفة حسنة | good quality | La patience est une qualité. | الصبر صفة حسنة. | Patience is a good quality. | 👍
+un défaut | عيب | fault | Tout le monde a un défaut. | كل إنسان عنده عيب. | Everyone has a fault. | 👎
+se moquer de | يسخر من | to make fun of | Il ne faut pas se moquer de lui. | يجب ألا نسخر منه. | You shouldn't make fun of him. | 🙄
+* Sa plus grande {qualité}, c'est la patience. | أفضل صفاته الصبر. | His best quality is patience.
+* Elle est trop {timide} pour parler en public. | هي خجولة جدًا فلا تتكلم أمام الناس. | She's too shy to speak in public.
+* Les gens {honnêtes} disent la vérité. | الصادقون يقولون الحقيقة. | Honest people tell the truth.
+* Ma tante est très {bavarde} au téléphone. | خالتي كثيرة الكلام على الهاتف. | My aunt is very talkative on the phone.
+* Mon {défaut} ? Je suis toujours en retard. | عيبي؟ أنا متأخر دائمًا. | My fault? I'm always late.
+* C'est un film très {drôle}, on a beaucoup ri. | فيلم مضحك جدًا، ضحكنا كثيرًا. | It's a very funny film, we laughed a lot.
+
+@lesson G1 | Les adverbes en -ment | الظروف: ببطء، بسرعة | Adverbs in -ment
+intro | الصفة تصف الاسم، والظرف يصف الفعل: Il est lent. Il parle lentement. | An adjective describes a noun, an adverb describes a verb: Il est lent. Il parle lentement.
+sum | المؤنث + -ment: lente ← lentement. وصفة تنتهي بـ -ent ← -emment، وbien وmal وvite شاذة. | Feminine + -ment: lente → lentement. Adjectives in -ent → -emment. bien, mal, vite are irregular.
+# lent, lente, lentement | بطيء، ببطء | Slow, slowly
+rule | نأخذ مؤنث الصفة ونضيف -ment: douce ← doucement. | Take the feminine adjective and add -ment: douce → doucement.
+rule | صفة تنتهي بحرف علة: من المذكر: vrai ← vraiment، poli ← poliment. | If the masculine ends in a vowel, start from it: vrai → vraiment, poli → poliment.
+- lentement | ببطء | slowly
+- doucement | بلطف، بهدوء | gently, softly
+- heureusement | لحسن الحظ | fortunately
+- vraiment | حقًا | really
+- poliment | بأدب | politely
+> Parlez plus lentement, s'il vous plaît. | تكلموا أبطأ من فضلكم. | Speak more slowly, please.
+> Elle a répondu très poliment. | أجابت بأدب شديد. | She answered very politely.
+? Ferme la porte ___, le bébé dort. | doucement / douce / doux | الفعل يحتاج إلى ظرف. | The verb needs an adverb.
+? Il est très ___ : il met une heure pour manger ! | lent / lentement / lente | بعد être صفة مذكرة. | After être, a masculine adjective.
+? J'ai perdu ma clé, mais ___, ma sœur en a une autre. | heureusement / heureuse / heureux | لحسن الحظ: heureusement. | Fortunately: heureusement.
+? Il parle ___ aux clients. | poliment / polie / polis | الفعل يحتاج إلى ظرف. | The verb needs an adverb.
+? sérieux → sérieuse → ___ | sérieusement / sérieuxment / sérieument | من المؤنث + -ment. | From the feminine + -ment.
+? Tu es ___ fatigué ? | vraiment / vrai / vraie | ظرف قبل الصفة. | An adverb before an adjective.
+# récemment, bien, mal, vite | حديثًا، جيدًا، سيئًا، بسرعة | Recently, well, badly, fast
+rule | -ent ← -emment وتُلفظ «أمان»: récent ← récemment. -ant ← -amment. | -ent → -emment, pronounced like “amment”: récent → récemment. -ant → -amment.
+rule | الشاذة: bon ← bien، mauvais ← mal، rapide ← vite أو rapidement. | Irregular: bon → bien, mauvais → mal, rapide → vite or rapidement.
+rule | المكان: بعد الفعل، وفي الماضي بين الجزأين: Il a bien mangé. | Position: after the verb; in the past, short ones go in the middle: Il a bien mangé.
+- récemment | حديثًا، مؤخرًا | recently
+- évidemment | طبعًا | obviously
+- couramment | بطلاقة | fluently
+- Il a mal dormi. | نام نومًا سيئًا. | He slept badly.
+> Ma tante parle couramment trois langues. | خالتي تتكلم ثلاث لغات بطلاقة. | My aunt speaks three languages fluently.
+> J'ai bien compris votre question. | فهمت سؤالكم جيدًا. | I've understood your question well.
+? Elle parle ___ français. | couramment / courante / courant | بطلاقة: couramment. | Fluently: couramment.
+? Tu chantes très ___ ! | bien / bon / bonne | مع الفعل: bien. | With a verb: bien.
+? J'ai ___ dormi, il y avait trop de bruit. | mal / mauvais / mauvaise | مع الفعل: mal. | With a verb: mal.
+? Il a déménagé ___, il y a deux semaines. | récemment / récent / récente | ظرف: récemment. | An adverb: récemment.
+? Viens ___, le bus arrive ! | vite / rapide / rapides | مع الفعل: vite. | With a verb: vite.
+? Vous ___ travaillé, bravo ! | avez bien / bien avez / avez bon | الظرف القصير بين الجزأين. | The short adverb goes in the middle.
+
+@lesson G2 | Trop, assez, très | كثيرًا جدًا، كافٍ، جدًا | Too, enough, very
+intro | نضبط الدرجة: كافٍ أم أكثر من اللازم؟ ونراجع meilleur وmieux في الكلام اليومي. | We fine-tune the degree: enough or too much? And we use meilleur and mieux in daily talk.
+sum | assez grand، trop cher، très bon. مع اسم: assez de temps، trop de travail. | assez grand, trop cher, très bon. With a noun: assez de temps, trop de travail.
+# trop cher, assez grand | غالٍ جدًا، كبير بما يكفي | Too expensive, big enough
+rule | très = جدًا. trop = أكثر من اللازم. assez = بما يكفي. | très = very. trop = too. assez = enough.
+rule | pour + مصدر: Il est trop jeune pour conduire. | pour + infinitive: Il est trop jeune pour conduire.
+rule | مع الاسم + de: trop de sel، assez d'argent. ومع الفعل بعده: Il parle trop. | With a noun + de: trop de sel, assez d'argent. With a verb, after it: Il parle trop.
+- trop petit | صغير أكثر من اللازم | too small
+- assez grand | كبير بما يكفي | big enough
+- trop de sel | ملح أكثر من اللازم | too much salt
+- pas assez de temps | الوقت لا يكفي | not enough time
+> Cette valise est trop lourde pour moi. | هذه الحقيبة ثقيلة جدًا عليّ. | This suitcase is too heavy for me.
+> Tu n'as pas assez dormi. | لم تنم بما يكفي. | You haven't slept enough.
+? Je ne peux pas l'acheter, c'est ___ cher ! | trop / peu / moins | أكثر من اللازم: trop. | More than I can pay: trop.
+? Il a dix-huit ans, il est ___ grand pour voter. | assez / trop / peu | كافٍ: assez. | Enough: assez.
+? Il y a trop ___ monde ici. | de / du / des | مع الاسم: trop de. | With a noun: trop de.
+? Il est trop tard ___ sortir. | pour / de / à | trop… pour + مصدر. | trop… pour + infinitive.
+? Nous n'avons pas assez ___. | d'argent / de argent / des argents | assez d' قبل حرف علة. | assez d' before a vowel.
+? Arrête, tu manges ___ ! Tu vas être malade. | trop / très / peu | مع الفعل: trop. | With a verb: trop.
+# De mieux en mieux | أحسن فأحسن | Better and better
+rule | de plus en plus = أكثر فأكثر، de moins en moins = أقل فأقل. | de plus en plus = more and more, de moins en moins = less and less.
+rule | meilleur مع الاسم، mieux مع الفعل: une meilleure idée، je vais mieux. | meilleur with a noun, mieux with a verb: une meilleure idée, je vais mieux.
+- de plus en plus grand | أكبر فأكبر | bigger and bigger
+- de moins en moins | أقل فأقل | less and less
+- de mieux en mieux | أحسن فأحسن | better and better
+- Il vaut mieux partir. | من الأفضل أن نذهب. | It's better to leave.
+> Tu parles de mieux en mieux français ! | تتكلم الفرنسية أحسن فأحسن! | Your French is getting better and better!
+> Les vêtements sont de plus en plus chers. | الملابس تزداد غلاءً. | Clothes are getting more and more expensive.
+? Il fait de ___ en plus froid. | plus / moins / mieux | أكثر فأكثر: de plus en plus. | More and more: de plus en plus.
+? J'ai une ___ idée ! | meilleure / mieux / meilleur | idée اسم مؤنث: meilleure. | idée is a feminine noun: meilleure.
+? Il était malade, mais il va ___. | mieux / meilleur / bon | aller mieux. | aller mieux.
+? Il ___ mieux attendre un peu. | vaut / va / veut | العبارة: Il vaut mieux. | The phrase: Il vaut mieux.
+? Ce chanteur est vieux, on l'écoute de moins en ___. | moins / plus / mieux | de moins en moins. | de moins en moins.
+? Tu dessines de mieux en ___ ! | mieux / meilleur / bien | de mieux en mieux. | de mieux en mieux.
+
+@lesson R1 | La lettre de Marseille (7) : La femme au foulard rouge | رسالة مرسيليا (7): المرأة ذات الوشاح الأحمر | The letter from Marseille (7)
+intro | وصلت الصورة. لينا وجدتها تنظران إليها بهدوء، وجهًا بعد وجه. | The photo has arrived. Lina and her grandmother look at it slowly, face by face.
+sum | المرأة هي مادلين. وعلى ظهر الصورة: «لوسي» ورقم محل زهور في السوق. | The woman is Madeleine. On the back: “Lucie” and the number of a flower stall at the market.
+# Sur la photo | في الصورة | In the photo
+rule | اقرأ وابحث عن الظروف التي تنتهي بـ -ment، وعن وصف شكل مادلين. | Read and find the adverbs in -ment, and how Madeleine is described.
+- agrandir | يكبّر | to enlarge
+- un visage | وجه | a face
+- un sourire | ابتسامة | a smile
+- une fleuriste | بائعة زهور | a florist
+> J'agrandis lentement la photo sur mon écran. | أكبّر الصورة ببطء على شاشتي. | I slowly enlarge the photo on my screen.
+> Une petite femme mince, les cheveux courts et gris, un foulard rouge. | امرأة قصيرة نحيفة، شعرها قصير ورمادي، ووشاح أحمر. | A small slim woman with short grey hair and a red scarf.
+> Elle a l'air sérieuse, mais ses yeux rient. | تبدو جادّة، لكن عينيها تضحكان. | She looks serious, but her eyes are laughing.
+> « C'est elle ! dit Teta immédiatement. Le même sourire ! » | «هي!» تقول تيتا فورًا، «الابتسامة نفسها!» | “It's her!” says Teta immediately. “The same smile!”
+> Au dos, quelqu'un a écrit très proprement : « Lucie, fleurs, marché du port ». | على الظهر كتب أحدهم بخط مرتب جدًا: «لوسي، زهور، سوق الميناء». | On the back someone has written very neatly: “Lucie, flowers, harbour market.”
+> Et un numéro… malheureusement trop vieux : il ne marche plus. | ورقم... لسوء الحظ قديم جدًا: لم يعد يعمل. | And a number… unfortunately too old: it no longer works.
+? Madeleine a les cheveux ___. | courts et gris / longs et bruns / longs et gris | les cheveux courts et gris. | les cheveux courts et gris.
+? Elle a l'air sérieuse, mais ses yeux ___. | rient / pleurent / dorment | ses yeux rient. | ses yeux rient.
+? La grand-mère la reconnaît ___. | immédiatement / lentement / difficilement | « C'est elle ! » dit Teta immédiatement. | « C'est elle ! » dit Teta immédiatement.
+? Lucie vend des ___. | fleurs / livres / foulards | Lucie, fleurs, marché du port. | Lucie, fleurs, marché du port.
+? Lucie travaille ___. | au marché / à l'école / à la librairie | marché du port. | marché du port.
+? Le numéro de téléphone ___. | ne marche plus / est tout neuf / est caché | il ne marche plus. | il ne marche plus.
+# Avoir l'air | يبدو | To look, to seem
+rule | avoir l'air + صفة = يبدو: Tu as l'air fatigué. | avoir l'air + adjective = to look: Tu as l'air fatigué.
+rule | السلبي بـ in-، im-، mal-: malheureux، impossible، injuste. | Opposites with in-, im-, mal-: malheureux, impossible, injuste.
+- Il a l'air content. | يبدو سعيدًا. | He looks happy.
+- malheureusement | لسوء الحظ | unfortunately
+- immédiatement | فورًا | immediately
+- impossible | مستحيل | impossible
+> Vous avez l'air inquiets, qu'est-ce qui se passe ? | تبدون قلقين، ماذا يحدث؟ | You look worried, what's going on?
+> C'est difficile, mais pas impossible. | هذا صعب، لكنه ليس مستحيلًا. | It's hard, but not impossible.
+? Tu as ___ triste, ça va ? | l'air / la tête / le visage | avoir l'air + صفة. | avoir l'air + adjective.
+? Il a raté son train, ___. | malheureusement / heureusement / poliment | خبر سيئ: malheureusement. | Bad news: malheureusement.
+? Le contraire de « possible » : ___. | impossible / inpossible / malpossible | قبل p: im-. | Before p: im-.
+? Les enfants ont l'air ___. | fatigués / fatigué / fatiguer | جمع: fatigués. | Plural: fatigués.
+? Viens ___, c'est urgent ! | immédiatement / immédiat / immédiate | الفعل يحتاج إلى ظرف. | The verb needs an adverb.
+
+@lesson Q1 | Révision : unité 25 | مراجعة الوحدة 25 | Review: unit 25
+intro | مراجعة الملابس والوصف والطباع والظروف. | Review of clothes, descriptions, character and adverbs.
+sum | راجعنا الوحدة 25. التالي: التسوق والكميات، والضمير en. | Unit 25 reviewed. Next: shopping, amounts and the pronoun en.
+words
+# Décrire avec précision | وصف دقيق | Describing precisely
+rule | être + صفة. فعل + ظرف. trop de / assez de + اسم. | être + adjective. Verb + adverb. trop de / assez de + noun.
+- Il est gentil. | هو لطيف. | He's kind.
+- Il répond gentiment. | يجيب بلطف. | He answers kindly.
+- Il a trop de défauts. | عنده عيوب كثيرة. | He has too many faults.
+- Ça lui va bien. | هذا يليق به. | It suits him.
+> Ma mère est généreuse et toujours de bonne humeur. | أمي كريمة ومزاجها حسن دائمًا. | My mother is generous and always in a good mood.
+> Il s'habille simplement mais élégamment. | يلبس ببساطة ولكن بأناقة. | He dresses simply but elegantly.
+? Elle conduit ___, c'est bien. | prudemment / prudente / prudent | الفعل يحتاج إلى ظرف. | The verb needs an adverb.
+? Cette veste ne me ___ pas : elle est trop large. | va / fait / est | يليق: aller. | To suit: aller.
+? Il ne parle à personne : il est ___. | timide / bavard / drôle | لا يكلم أحدًا: خجول. | Talks to no one: shy.
+? Il n'y a pas ___ chaises pour tout le monde. | assez de / assez / trop | مع الاسم: assez de. | With a noun: assez de.
+? Mon père a les cheveux ___. | gris / grise / grises | cheveux مذكر جمع: gris. | cheveux is masculine plural: gris.
+? Tu as ___ joué, mais on a perdu. | bien / bon / meilleur | مع الفعل: bien. | With a verb: bien.
+? C'est un pull ___ laine. | en / à / par | المادة مع en. | Materials go with en.
+? Elle a l'___ contente de son cadeau. | air / œil / heure | avoir l'air. | avoir l'air.

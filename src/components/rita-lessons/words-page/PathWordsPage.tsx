@@ -19,6 +19,7 @@ import { ArrowLeft, ArrowRight, Check, RotateCcw, Turtle, Volume2, VolumeX, X } 
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { currentLearnerLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { pathTitleFor } from "@/lib/path-titles-en";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import {
   cardSound,
@@ -38,6 +39,7 @@ import {
   buildWordSteps,
   cleanStopSentences,
   cleanStopWords,
+  FRENCH_ARTICLES,
   gapIn,
   sameSentence,
   sentencePool,
@@ -61,7 +63,8 @@ import {
   type WordStep,
 } from "@/lib/path-words";
 import { FilmSpeaking } from "../FilmSpeaking";
-import { prepareWordAudio, sayWord, stopWordVoice } from "./word-voice";
+import { wakeAudio } from "@/lib/voice/audio";
+import { prepareWord, sayWord, stopWordVoice } from "./word-voice";
 import "../quiz-page/path-quiz-page.css";
 import "../clips-page/path-clips-page.css";
 import "./path-words-page.css";
@@ -126,14 +129,17 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
   useEffect(() => {
     setSound(soundOn());
     const stopUnlock = installSoundUnlock();
+    // The first tap anywhere opens the voice too, so the next cards speak by themselves.
+    window.addEventListener("click", wakeAudio, { capture: true, once: true });
     return () => {
+      window.removeEventListener("click", wakeAudio, { capture: true });
       stopUnlock();
       stopWordVoice();
     };
   }, []);
 
   const stop = useQuery({
-    queryKey: ["path-words-stop", itemId],
+    queryKey: ["path-words-stop", itemId, currentLearnerLanguage()],
     queryFn: async (): Promise<Stop> => {
       const r = await supabase
         .from("rita_path_items")
@@ -142,7 +148,10 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
         .maybeSingle();
       if (r.error) throw r.error;
       const row = r.data as { title: string; language: string | null } | null;
-      return { title: row?.title ?? "", language: row?.language ?? "en" };
+      return {
+        title: pathTitleFor(row?.title ?? "", currentLearnerLanguage(), row?.language),
+        language: row?.language ?? "en",
+      };
     },
     refetchOnWindowFocus: false,
   });
@@ -393,12 +402,13 @@ function Round({
   useEffect(() => {
     for (const next of steps.slice(index, index + 3)) {
       for (const word of stepWords(next)) {
-        void prepareWordAudio(words[word].audio);
-        if (next.type === "learn") void prepareWordAudio(words[word].example_audio);
+        prepareWord(shown(words[word]), language);
+        if (next.type === "learn" || next.type === "blank")
+          prepareWord(words[word].example, language);
       }
-      for (const sentence of stepSentences(next)) void prepareWordAudio(pool[sentence].audio);
+      for (const sentence of stepSentences(next)) prepareWord(pool[sentence].text, language);
     }
-  }, [index, pool, steps, words]);
+  }, [index, language, pool, steps, words]);
 
   // Room under the content for the fixed action bar, however tall it grows.
   useEffect(() => {
@@ -609,9 +619,8 @@ function Feedback({
   );
 }
 
-/** A round speaker button for a recording (`path`), with the browser's voice as a fallback. */
+/** A round speaker button for a text. */
 function VoiceButton({
-  path,
   text,
   language,
   label,
@@ -619,7 +628,6 @@ function VoiceButton({
   slow = false,
   big = false,
 }: {
-  path: string;
   text: string;
   language: string;
   label: string;
@@ -639,7 +647,7 @@ function VoiceButton({
         unlockSound();
         setOn(true);
         window.setTimeout(() => setOn(false), 900);
-        void sayWord(path, text, language, { asked: true, slow });
+        void sayWord(text, language, { asked: true, slow });
       }}
     >
       {slow ? (
@@ -670,15 +678,6 @@ function SayButton({
 }) {
   return (
     <VoiceButton
-      path={
-        example
-          ? slow
-            ? word.example_audio_slow
-            : word.example_audio
-          : slow
-            ? word.audio_slow
-            : word.audio
-      }
       text={example ? word.example : shown(word)}
       language={language}
       label={
@@ -713,7 +712,6 @@ function SentenceVoice({
 }) {
   return (
     <VoiceButton
-      path={slow ? item.audio_slow : item.audio}
       text={item.text}
       language={language}
       label={
@@ -741,10 +739,16 @@ function Marked({ text, focus }: { text: string; focus: string }) {
   );
 }
 
+const FRENCH = new Set<string>(FRENCH_ARTICLES);
+
 function ArticleChip({ word }: { word: StopWord }) {
   if (!word.article) return null;
   return (
-    <span className="pwp-article" data-article={word.article} lang="de">
+    <span
+      className="pwp-article"
+      data-article={word.article}
+      lang={FRENCH.has(word.article) ? "fr" : "de"}
+    >
       {word.article}
     </span>
   );
@@ -769,7 +773,7 @@ function LearnCard({
 }) {
   useEffect(() => {
     cardSound();
-    const timer = window.setTimeout(() => void sayWord(word.audio, shown(word), language), 320);
+    const timer = window.setTimeout(() => void sayWord(shown(word), language), 320);
     return () => window.clearTimeout(timer);
   }, [language, word]);
 
@@ -979,7 +983,7 @@ function Choice({
 
   useEffect(() => {
     if (step.type !== "listen") return;
-    const timer = window.setTimeout(() => void sayWord(word.audio, shown(word), language), 300);
+    const timer = window.setTimeout(() => void sayWord(shown(word), language), 300);
     return () => window.clearTimeout(timer);
   }, [language, step.type, word]);
 
@@ -990,12 +994,7 @@ function Choice({
     onGrade({ right });
     // The word is heard once more after the bell, so the sound goes with the answer.
     window.setTimeout(
-      () =>
-        void sayWord(
-          step.type === "blank" ? word.example_audio : word.audio,
-          step.type === "blank" ? word.example : shown(word),
-          language,
-        ),
+      () => void sayWord(step.type === "blank" ? word.example : shown(word), language),
       420,
     );
   }, [choice, language, mark, onGrade, step, word]);
@@ -1005,7 +1004,7 @@ function Choice({
       setChoice(i);
       const option = step.options[i];
       if (step.type === "listen" || step.type === "reverse")
-        void sayWord(words[option].audio, shown(words[option]), language, { asked: true });
+        void sayWord(shown(words[option]), language, { asked: true });
     },
     [language, step, words],
   );
@@ -1077,14 +1076,12 @@ function Choice({
       )}
 
       <OptionList
-        options={step.options.map(
-          (option): ChoiceOption => ({
-            key: option,
-            text: optionText(option),
-            dir: meaningOptions ? meaningDir() : "ltr",
-            lang: meaningOptions ? meaningLang() : language,
-          }),
-        )}
+        options={step.options.map((option): ChoiceOption => ({
+          key: option,
+          text: optionText(option),
+          dir: meaningOptions ? meaningDir() : "ltr",
+          lang: meaningOptions ? meaningLang() : language,
+        }))}
         choice={choice}
         right={step.options.indexOf(step.word)}
         mark={mark}
@@ -1144,7 +1141,7 @@ function SentenceCard({
 }) {
   useEffect(() => {
     cardSound();
-    const timer = window.setTimeout(() => void sayWord(item.audio, item.text, language), 320);
+    const timer = window.setTimeout(() => void sayWord(item.text, language), 320);
     return () => window.clearTimeout(timer);
   }, [item, language]);
   return (
@@ -1208,7 +1205,7 @@ function SentenceChoice({
 
   useEffect(() => {
     if (!meaning) return;
-    const timer = window.setTimeout(() => void sayWord(item.audio, item.text, language), 300);
+    const timer = window.setTimeout(() => void sayWord(item.text, language), 300);
     return () => window.clearTimeout(timer);
   }, [item, language, meaning]);
 
@@ -1217,23 +1214,24 @@ function SentenceChoice({
     const ok = choice === right;
     setMark(ok ? "right" : "wrong");
     onGrade({ right: ok });
-    window.setTimeout(() => void sayWord(item.audio, item.text, language), 420);
+    window.setTimeout(() => void sayWord(item.text, language), 420);
   }, [choice, item, language, mark, onGrade, right]);
   useChoiceKeys(step.options.length, !!mark, setChoice, check);
 
   const options: ChoiceOption[] =
     step.type === "sentence_meaning"
-      ? step.options.map(
-          (index): ChoiceOption => ({
-            key: index,
-            text: pool[index].meaning,
-            dir: meaningDir(),
-            lang: meaningLang(),
-          }),
-        )
-      : step.options.map(
-          (option): ChoiceOption => ({ key: option, text: option, dir: "ltr", lang: language }),
-        );
+      ? step.options.map((index): ChoiceOption => ({
+          key: index,
+          text: pool[index].meaning,
+          dir: meaningDir(),
+          lang: meaningLang(),
+        }))
+      : step.options.map((option): ChoiceOption => ({
+          key: option,
+          text: option,
+          dir: "ltr",
+          lang: language,
+        }));
 
   return (
     <>
@@ -1341,7 +1339,7 @@ function SentenceOrder({
       );
       setMark(right ? "right" : "wrong");
       onGrade({ right });
-      window.setTimeout(() => void sayWord(item.audio, item.text, language), 420);
+      window.setTimeout(() => void sayWord(item.text, language), 420);
     }
   }
 
@@ -1476,7 +1474,7 @@ function Match({
   function pickWord(i: number) {
     unlockSound();
     setPicked(i);
-    void sayWord(words[i].audio, shown(words[i]), language);
+    void sayWord(shown(words[i]), language);
   }
 
   function pickMeaning(i: number) {
@@ -1596,7 +1594,7 @@ function Letters({
       const right = sameWord(next.map((at) => step.tiles[at]).join(""), target);
       setMark(right ? "right" : "wrong");
       onGrade({ right });
-      window.setTimeout(() => void sayWord(word.audio, shown(word), language), 420);
+      window.setTimeout(() => void sayWord(shown(word), language), 420);
     }
   }
 
@@ -1705,7 +1703,7 @@ function Speak({
 }) {
   const [stream, setStream] = useState<MediaStream | null>(null);
   useEffect(() => {
-    const timer = window.setTimeout(() => void sayWord(word.audio, shown(word), language), 300);
+    const timer = window.setTimeout(() => void sayWord(shown(word), language), 300);
     return () => window.clearTimeout(timer);
   }, [language, word]);
   return (
@@ -1908,7 +1906,7 @@ function Finish({
         className="pwp-item"
         onClick={() => {
           unlockSound();
-          void sayWord(words[i].audio, shown(words[i]), language, { asked: true });
+          void sayWord(shown(words[i]), language, { asked: true });
         }}
       >
         <span className="pwp-item-emoji" aria-hidden="true">
@@ -1935,7 +1933,7 @@ function Finish({
         className="pwp-item pwp-item-sentence"
         onClick={() => {
           unlockSound();
-          void sayWord(pool[i].audio, pool[i].text, language, { asked: true });
+          void sayWord(pool[i].text, language, { asked: true });
         }}
       >
         <span className="pwp-item-emoji" aria-hidden="true">

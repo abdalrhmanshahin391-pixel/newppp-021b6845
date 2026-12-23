@@ -72,7 +72,8 @@ import { MyBooksShelf } from "./mine/MyBooksShelf";
 import { PageHero } from "@/components/page-hero/PageHero";
 import { useShown } from "@/components/home/procreate/ag-hooks";
 import "./library-look.css";
-import { LibraryField, LibraryTea } from "./LibraryTea";
+import "./library-dark.css";
+import { LibraryStar, LibraryStarPlace } from "./LibraryStar";
 
 const SEED_KEY = "bk-seed";
 
@@ -451,8 +452,6 @@ export function LibraryPage({
 
   // Shelves rise in as they reach the screen (only those drawn before they were seen wait).
   const pageRef = useRef<HTMLDivElement>(null);
-  const teaRef = useRef<HTMLSpanElement>(null);
-  const heroWords = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const root = pageRef.current;
     if (!root || typeof IntersectionObserver === "undefined") return;
@@ -497,9 +496,8 @@ export function LibraryPage({
           </div>
         )}
         <PageHero
-          art={<LibraryField cup={teaRef} words={heroWords} />}
-          top={<LibraryTea ref={teaRef} />}
-          innerRef={heroWords}
+          art={<LibraryStar />}
+          top={<LibraryStarPlace />}
           kicker={t("Library", "المكتبة")}
           title={
             paidSide

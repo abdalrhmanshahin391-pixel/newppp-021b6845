@@ -1,0 +1,201 @@
+@unit 41 | نقل الكلام | Passing on what people say
+
+@words W1 | أفعال الكلام | Verbs of speaking
+affirmer | يؤكد | to state, to claim | Il continue d'affirmer son innocence. | ما زال يؤكد براءته. | He still claims he is innocent. | 📢
+avouer | يعترف | to confess, to admit | Il a fini par avouer sa faute. | اعترف بخطئه في النهاية. | He finally admitted his mistake. | 😶
+nier | ينكر | to deny | Tu ne peux pas nier l'évidence. | لا يمكنك أن تنكر الواضح. | You can't deny the obvious. | 🙅
+annoncer | يعلن | to announce | J'ai une nouvelle à annoncer. | عندي خبر أعلنه. | I have some news to announce. | 📣
+ajouter | يضيف | to add | Tu veux ajouter quelque chose ? | هل تريد أن تضيف شيئًا؟ | Do you want to add something? | ➕
+préciser | يوضح، يحدد | to specify | Pouvez-vous préciser l'heure ? | هل يمكنكم تحديد الساعة؟ | Can you specify the time? | 🎯
+conseiller | ينصح | to advise | Que peux-tu me conseiller ? | بماذا يمكنك أن تنصحني؟ | What can you advise me? | 💡
+interrompre | يقاطع | to interrupt | Il ne faut pas interrompre les gens. | يجب ألا نقاطع الناس. | You shouldn't interrupt people. | ✋
+une conversation | محادثة | conversation | On a eu une conversation intéressante. | دارت بيننا محادثة ممتعة. | We had an interesting conversation. | 💬
+un témoignage | شهادة | testimony, account | C'est un témoignage touchant. | هذه شهادة مؤثرة. | It's a moving account. | 🎙️
+un malentendu | سوء فهم | misunderstanding | Ce n'est qu'un malentendu. | هذا مجرد سوء فهم. | It's just a misunderstanding. | 🌀
+sincère | صادق | sincere | Son sourire est sincère. | ابتسامته صادقة. | His smile is sincere. | 💙
+* Elle a {avoué} qu'elle avait peur. | اعترفت بأنها كانت خائفة. | She admitted she was afraid.
+* Il {nie} tout. | ينكر كل شيء. | He denies everything.
+* La radio a {annoncé} une tempête. | أعلن الراديو عن عاصفة. | The radio announced a storm.
+* « Et c'est gratuit ! » a-t-il {ajouté}. | أضاف: «وهو مجاني!» | “And it's free!” he added.
+* Je te {conseille} de partir tôt. | أنصحك أن تغادر مبكرًا. | I advise you to leave early.
+* Ne m'{interromps} pas tout le temps ! | لا تقاطعني طوال الوقت! | Don't interrupt me all the time!
+
+@lesson S1 | Transmettre un message | ننقل رسالة | Passing on a message
+intro | ننقل كلام شخص لآخر: ماذا قال، ماذا يريد، وماذا طلب. | We pass on what someone said: what they told us, what they want, what they asked.
+sum | Il te dit bonjour. / Elle demande si tu viens. / Il dit de ne pas l'attendre. | Il te dit bonjour. / Elle demande si tu viens. / Il dit de ne pas l'attendre.
+# De la part de Rana | من طرف رنا | From Rana
+rule | خبر: Il dit que… أمر أو طلب: Il dit de + مصدر. سؤال: Il demande si… | News: Il dit que… An order: Il dit de + infinitive. A question: Il demande si…
+rule | التحيات: Il te passe le bonjour. Embrasse-la de ma part. | Greetings: Il te passe le bonjour. Embrasse-la de ma part.
+- de la part de | من طرف | on behalf of, from
+- passer le bonjour | يسلّم على | to say hello from
+- transmettre | ينقل (رسالة) | to pass on
+- au fait | بالمناسبة | by the way
+- faire passer le mot | ينشر الخبر | to spread the word
+> Rana te passe le bonjour et demande si tu es guéri. | رنا تسلّم عليك وتسأل إن كنت قد شُفيت. | Rana says hello and asks if you're better.
+> Au fait, ton frère a dit de ne pas l'attendre pour dîner. | بالمناسبة، قال أخوك ألا ننتظره على العشاء. | By the way, your brother said not to wait for him for dinner.
+? Maman dit ___ rentrer avant huit heures. | de / que / si | أمر: dire de + مصدر. | An order: dire de + infinitive.
+? Paul demande ___ tu as son numéro. | si / que / de | سؤال بنعم أو لا: si. | A yes/no question: si.
+? Elle dit ___ malade. | qu'elle est / si elle est / d'elle est | خبر: dire que. | News: dire que.
+? J'appelle de la ___ de monsieur Haddad. | part / place / partie | من طرف: de la part de. | On behalf of: de la part de.
+? Il te ___ le bonjour. | passe / passes / passer | الفاعل il. | The subject is il.
+? Je vais lui ___ votre message. | transmettre / avouer / interrompre | ننقل رسالة: transmettre. | We pass on a message: transmettre.
+# Répondre à la place de quelqu'un | نجيب عن غيرنا | Answering for someone
+rule | لا نعرف؟ Je lui poserai la question. Je lui dirai que vous avez appelé. | Don't know? Je lui poserai la question. Je lui dirai que vous avez appelé.
+rule | نتأكد: Si j'ai bien compris، vous voulez… | Checking: Si j'ai bien compris, vous voulez…
+- Si j'ai bien compris… | إن كنت قد فهمت جيدًا... | if I've understood correctly…
+- Je lui ferai la commission. | سأوصل له الرسالة. | I'll pass it on to him.
+- rappeler plus tard | يعاود الاتصال لاحقًا | to call back later
+- mot pour mot | حرفيًا | word for word
+> Si j'ai bien compris, vous annulez la commande ? | إن كنت قد فهمت جيدًا، تلغون الطلب؟ | If I've understood correctly, you're cancelling the order?
+> Je lui dirai que vous passerez demain. | سأقول له إنكم ستمرّون غدًا. | I'll tell him you'll come by tomorrow.
+? Si j'ai bien ___, il est parti. | compris / comprendre / comprends | بعد j'ai اسم مفعول. | After j'ai, a participle.
+? Je lui dirai ___ vous avez téléphoné. | que / de / si | خبر: que. | News: que.
+? Il a répété mes paroles mot ___ mot. | pour / à / par | حرفيًا: mot pour mot. | Word for word: mot pour mot.
+? Je lui ___ la question ce soir. | poserai / demanderai / dirai | العبارة: poser une question. | The phrase: poser une question.
+? Dites-lui ___ me rappeler. | de / que / si | طلب: dire de. | A request: dire de.
+? Non, tu n'as pas compris : c'est un ___. | malentendu / témoignage / conseil | سوء فهم: malentendu. | A misunderstanding: malentendu.
+
+@words W2 | العلاقات والثقة | Relationships and trust
+un secret | سر | secret | Tu sais garder un secret ? | هل تستطيع أن تحفظ سرًا؟ | Can you keep a secret? | 🤐
+un mensonge | كذبة | lie | Un mensonge en appelle un autre. | الكذبة تجرّ كذبة أخرى. | One lie leads to another. | 🤥
+une promesse | وعد | promise | C'est une promesse ! | هذا وعد! | It's a promise! | 🤞
+une excuse | عذر، اعتذار | excuse, apology | Il me doit une excuse. | هو مدين لي باعتذار. | He owes me an apology. | 🙇
+une dispute | شجار | argument | Ils ont eu une dispute idiote. | تشاجرا شجارًا سخيفًا. | They had a silly argument. | 😡
+le silence | الصمت | silence | Le silence fait parfois peur. | الصمت يخيف أحيانًا. | Silence is sometimes frightening. | 🤫
+trahir | يخون | to betray | Il ne va pas trahir ses amis. | لن يخون أصدقاءه. | He won't betray his friends. | 🗡️
+pardonner | يسامح | to forgive | Il faut savoir pardonner. | يجب أن نعرف كيف نسامح. | You have to know how to forgive. | 🕊️
+se confier | يفضفض، يبوح | to confide | Elle n'aime pas se confier. | لا تحب أن تفضفض. | She doesn't like to confide in people. | 💞
+mentir | يكذب | to lie | Il ne sait pas mentir. | لا يعرف كيف يكذب. | He can't lie. | 🎭
+respecter | يحترم | to respect | Tu dois respecter ton père. | عليك أن تحترم أباك. | You must respect your father. | 🙏
+méfiant | حذر، قليل الثقة | wary, distrustful | Le chat est méfiant avec les inconnus. | القط حذر مع الغرباء. | The cat is wary of strangers. | 😼
+* Il m'a {menti} pendant des années. | كذب عليّ سنوات. | He lied to me for years.
+* Je te {pardonne}, mais c'est la dernière fois. | أسامحك لكنها المرة الأخيرة. | I forgive you, but it's the last time.
+* Elle a tenu sa {promesse}. | وفت بوعدها. | She kept her promise.
+* Un long {silence} a suivi sa question. | تبع سؤاله صمت طويل. | A long silence followed his question.
+* Après la {dispute}, ils se sont embrassés. | بعد الشجار تعانقا. | After the argument they hugged.
+* On ne {trahit} pas un ami. | لا نخون صديقًا. | You don't betray a friend.
+
+@lesson G1 | Le discours indirect au présent | نقل الكلام في الحاضر | Reported speech in the present
+intro | «أنا متعب» يصبح «يقول إنه متعب»: تتغيّر الضمائر ويدخل que. | “I'm tired” becomes “he says he's tired”: the pronouns change and que comes in.
+sum | dire que للخبر، dire de للأمر، demander si للسؤال، demander ce que لـ «ماذا». | dire que for news, dire de for orders, demander si for yes/no, demander ce que for “what”.
+# Il dit que… | يقول إن... | He says that…
+rule | « Je suis fatigué » ← Il dit qu'il est fatigué. الضمير يتغير والزمن لا. | « Je suis fatigué » → Il dit qu'il est fatigué. The pronoun changes, the tense doesn't.
+rule | الملكية تتغير أيضًا: « ma clé » ← sa clé. ونكرر que لكل جملة. | Possessives change too: « ma clé » → sa clé. Repeat que for each clause.
+- « J'ai faim. » → Il dit qu'il a faim. | يقول إنه جائع. | He says he's hungry.
+- « Viens ! » → Il me dit de venir. | يقول لي أن آتي. | He tells me to come.
+- « Ne crie pas ! » → Il dit de ne pas crier. | يقول ألا أصرخ. | He says not to shout.
+> Elle dit que son train a du retard et qu'elle arrivera tard. | تقول إن قطارها متأخر وإنها ستصل متأخرة. | She says her train is delayed and she'll be late.
+> Il répond que ce n'est pas sa faute. | يجيب بأن هذا ليس خطأه. | He answers that it's not his fault.
+? « Je suis malade. » → Il dit qu'___ malade. | il est / je suis / tu es | je ← il. | je → il.
+? « J'ai perdu ma clé. » → Elle dit qu'elle a perdu ___ clé. | sa / ma / ta | ma ← sa. | ma → sa.
+? « Attends-moi ! » → Il me dit ___. | de l'attendre / que l'attendre / de m'attendre | أمر: dire de. وmoi ← le. | An order: dire de. And moi → le.
+? « Nous partons. » → Ils disent ___ partent. | qu'ils / que nous / de | nous ← ils. | nous → ils.
+? « N'ouvre pas ! » → Elle me dit de ___ ouvrir. | ne pas / ne / pas | النفي كله قبل المصدر. | The whole negative before the infinitive.
+? Il dit qu'il est fatigué et ___ veut rentrer. | qu'il / si il / de | نكرر que. | Repeat que.
+# Il demande si, ce que, où | يسأل إن، ماذا، أين | He asks if, what, where
+rule | نعم أو لا: si: « Tu viens ? » ← Il demande si je viens. | Yes or no: si: « Tu viens ? » → Il demande si je viens.
+rule | Qu'est-ce que ← ce que. Qu'est-ce qui ← ce qui. | Qu'est-ce que → ce que. Qu'est-ce qui → ce qui.
+rule | où، quand، comment، pourquoi تبقى، بلا قلب وبلا est-ce que. | où, quand, comment, pourquoi stay, with no inversion and no est-ce que.
+- Il demande si tu viens. | يسأل إن كنت ستأتي. | He asks if you're coming.
+- Il demande ce que tu fais. | يسأل ماذا تفعل. | He asks what you're doing.
+- Il demande où tu habites. | يسأل أين تسكن. | He asks where you live.
+- Il demande pourquoi. | يسأل لماذا. | He asks why.
+> Je me demande ce qu'il a voulu dire. | أتساءل ماذا كان يقصد. | I wonder what he meant.
+> Le policier demande si quelqu'un a vu l'accident. | يسأل الشرطي إن كان أحد قد رأى الحادث. | The policeman asks if anyone saw the accident.
+? « Tu as faim ? » → Elle demande ___ j'ai faim. | si / que / ce que | نعم أو لا: si. | Yes or no: si.
+? « Qu'est-ce que tu veux ? » → Il demande ___ je veux. | ce que / qu'est-ce que / que | qu'est-ce que ← ce que. | qu'est-ce que → ce que.
+? « Où est la gare ? » → Il demande où ___. | est la gare / est-elle la gare / est-ce la gare | بلا قلب بضمير. | No inversion with a pronoun.
+? « Qu'est-ce qui se passe ? » → Elle demande ___ se passe. | ce qui / ce que / qu'est-ce que | qu'est-ce qui ← ce qui. | qu'est-ce qui → ce qui.
+? Je me demande ___ elle est en retard. | pourquoi / parce que / que | نتساءل عن السبب. | Wondering about the reason.
+? « Quand pars-tu ? » → Il veut savoir quand ___. | je pars / pars-je / est-ce que je pars | بلا قلب وبلا est-ce que. | No inversion, no est-ce que.
+
+@lesson G2 | Le discours indirect au passé | نقل الكلام في الماضي | Reported speech in the past
+intro | إذا قلنا «قال» في الماضي يرجع كل زمن خطوة إلى الوراء. | If “he said” is in the past, every tense takes one step back.
+sum | présent ← imparfait. passé composé ← plus-que-parfait. futur ← conditionnel. | présent → imparfait. passé composé → plus-que-parfait. futur → conditional.
+# Il a dit qu'il était fatigué. | قال إنه متعب | He said he was tired
+rule | « Je suis » ← qu'il était. « J'ai vu » ← qu'il avait vu. « Je viendrai » ← qu'il viendrait. | « Je suis » → qu'il était. « J'ai vu » → qu'il avait vu. « Je viendrai » → qu'il viendrait.
+rule | imparfait وplus-que-parfait وconditionnel لا تتغير. | The imparfait, plus-que-parfait and conditional don't change.
+- « J'ai peur. » → qu'il avait peur | قال إنه خائف | that he was afraid
+- « J'ai fini. » → qu'il avait fini | قال إنه أنهى | that he had finished
+- « Je reviendrai. » → qu'il reviendrait | قال إنه سيعود | that he would come back
+> Il a promis qu'il m'écrirait chaque semaine. | وعد أن يكتب لي كل أسبوع. | He promised he would write to me every week.
+> Elle a avoué qu'elle n'avait pas lu le livre. | اعترفت بأنها لم تقرأ الكتاب. | She admitted she hadn't read the book.
+? « Je suis prêt. » → Il a dit qu'il ___ prêt. | était / sera / soit | présent ← imparfait. | présent → imparfait.
+? « J'ai oublié. » → Elle a dit qu'elle ___. | avait oublié / oubliera / oublierait | passé composé ← plus-que-parfait. | passé composé → plus-que-parfait.
+? « Je viendrai. » → Il a promis qu'il ___. | viendrait / venait / était venu | futur ← conditionnel. | futur → conditional.
+? « Nous avons gagné. » → Ils ont dit qu'ils ___. | avaient gagné / gagneraient / gagnaient | passé composé ← plus-que-parfait. | passé composé → plus-que-parfait.
+? « Il fera beau. » → La radio a annoncé qu'il ___ beau. | ferait / faisait / avait fait | futur ← conditionnel. | futur → conditional.
+? « Tu mens ! » → Elle a dit que je ___. | mentais / mentirais / avais menti | présent ← imparfait. | présent → imparfait.
+# Le temps change aussi | كلمات الوقت تتغير أيضًا | Time words change too
+rule | aujourd'hui ← ce jour-là. hier ← la veille. demain ← le lendemain. ici ← là. | aujourd'hui → ce jour-là. hier → la veille. demain → le lendemain. ici → là.
+rule | السؤال في الماضي: Il m'a demandé si j'étais libre. | Questions in the past: Il m'a demandé si j'étais libre.
+- demain → le lendemain | غدًا ← اليوم التالي | tomorrow → the next day
+- hier → la veille | أمس ← اليوم السابق | yesterday → the day before
+- ce soir → ce soir-là | هذا المساء ← ذلك المساء | tonight → that evening
+- la semaine prochaine → la semaine suivante | الأسبوع القادم ← التالي | next week → the following week
+> Il m'a dit qu'il partait le lendemain. | قال لي إنه سيغادر في اليوم التالي. | He told me he was leaving the next day.
+> Elle m'a demandé où j'avais appris le français. | سألتني أين تعلمت الفرنسية. | She asked me where I had learned French.
+? « Je pars demain. » → Il a dit qu'il partait ___. | le lendemain / la veille / hier | demain ← le lendemain. | demain → le lendemain.
+? « Je l'ai vue hier. » → Il a dit qu'il l'avait vue ___. | la veille / le lendemain / demain | hier ← la veille. | hier → la veille.
+? « Tu es libre ? » → Il m'a demandé si j'___ libre. | étais / étais-je / aurais | présent ← imparfait. | présent → imparfait.
+? « Je resterai ici. » → Elle a dit qu'elle ___ là. | resterait / resterai / était restée | futur ← conditionnel. | futur → conditional.
+? « Qu'as-tu fait ? » → On m'a demandé ce que j'___. | avais fait / ferais / faisais | passé composé ← plus-que-parfait. | passé composé → plus-que-parfait.
+? « Je viens ce soir. » → Il a dit qu'il venait ___. | ce soir-là / demain soir / hier soir | ce soir ← ce soir-là. | ce soir → ce soir-là.
+
+@lesson R1 | Le phare de Kerlann (9) : Le vieux Loïc | منارة كيرلان (9): لويك العجوز | The Kerlann lighthouse (9)
+intro | آخر من بقي حيًا من سفينة نجمة البحر يقبل أن يتكلم. | The last survivor of the Étoile de mer agrees to talk.
+sum | لويك رأى الضوء ينطفئ إحدى عشرة دقيقة قبل الاصطدام. وطُلب منهم أن يسكتوا. | Loïc saw the light go out for eleven minutes before the crash. They were asked to keep quiet.
+# Le témoignage | الشهادة | The testimony
+rule | اقرأ وابحث عن الكلام المنقول، وقل ماذا قال الشخص بالضبط. | Read and find the reported speech, and work out the exact words that were said.
+- couler | يغرق | to sink
+- une vague | موجة | a wave
+- se taire | يسكت | to keep quiet
+- jurer | يقسم | to swear
+> Loïc a quatre-vingts ans. Il a dit à Yasmine qu'il n'avait jamais rien raconté. | عمر لويك ثمانون سنة. قال لياسمين إنه لم يحكِ شيئًا أبدًا. | Loïc is eighty. He told Yasmine he had never told anyone anything.
+> « À 2 h 04, la lumière est partie. Plus rien. Le noir, et les vagues. » | «في 2:04 ذهب الضوء. لا شيء. الظلام والأمواج». | “At 2.04 the light went. Nothing. Darkness, and the waves.”
+> « Onze minutes plus tard, on était sur les rochers. » | «بعد إحدى عشرة دقيقة كنا على الصخور». | “Eleven minutes later we were on the rocks.”
+> « C'est Yann qui nous a sortis de l'eau, un par un. » | «يان هو الذي أخرجنا من الماء واحدًا واحدًا». | “It was Yann who pulled us out of the water, one by one.”
+> Il a ajouté que, le lendemain, le maire de l'époque était venu chez lui. | وأضاف أن رئيس البلدية آنذاك جاء إلى بيته في اليوم التالي. | He added that the next day the mayor of the time had come to his house.
+> « Il nous a demandé de nous taire. Il a dit que Yann était d'accord. » | «طلب منا أن نسكت. وقال إن يان موافق». | “He asked us to keep quiet. He said Yann had agreed.”
+> « Et le maire de l'époque, c'était qui ? – Le père d'Anne et d'Alan Morvan. » | «ومن كان رئيس البلدية آنذاك؟ – والد آن وآلان مورفان». | “And who was the mayor then?” “The father of Anne and Alan Morvan.”
+? Loïc a ___ ans. | 80 / 90 / 70 | quatre-vingts ans. | quatre-vingts ans.
+? La lumière s'est éteinte à ___. | 2 h 04 / 2 h 15 / 2 h 40 | À 2 h 04, la lumière est partie. | À 2 h 04, la lumière est partie.
+? Le bateau a touché les rochers ___ plus tard. | onze minutes / une heure / deux minutes | Onze minutes plus tard. | Onze minutes plus tard.
+? Les pêcheurs ont été sauvés par ___. | Yann / Alan / le maire | C'est Yann qui nous a sortis de l'eau. | C'est Yann qui nous a sortis de l'eau.
+? Le maire leur a demandé de ___. | se taire / partir / témoigner | Il nous a demandé de nous taire. | Il nous a demandé de nous taire.
+? Le maire de l'époque était ___ d'Alan. | le père / l'oncle / le frère | Le père d'Anne et d'Alan. | Le père d'Anne et d'Alan.
+# Faire parler quelqu'un | نجعل أحدًا يتكلم | Getting someone to talk
+rule | نشجع بلطف: Prenez votre temps. Et ensuite ? Vous voulez dire que… ? | Encouraging gently: Prenez votre temps. Et ensuite ? Vous voulez dire que… ?
+rule | finir par + مصدر = يفعل في النهاية: Il a fini par parler. | finir par + infinitive = to end up doing: Il a fini par parler.
+- Prenez votre temps. | خذ وقتك. | Take your time.
+- Vous voulez dire que… ? | هل تقصد أن...؟ | Do you mean that…?
+- finir par accepter | يقبل في النهاية | to end up accepting
+- de l'époque | آنذاك | of the time
+> Elle a fini par comprendre qu'il mentait. | فهمت في النهاية أنه يكذب. | She finally realised he was lying.
+> Vous voulez dire que tout le monde savait ? | هل تقصد أن الجميع كان يعرف؟ | Do you mean everybody knew?
+? Il a fini ___ dire la vérité. | par / pour / à | في النهاية: finir par. | In the end: finir par.
+? Prenez votre ___, je vous écoute. | temps / heure / moment | العبارة: prendre son temps. | The phrase: prendre son temps.
+? Il m'a demandé de me ___. | taire / tais / tait | se taire: مصدر. | se taire: infinitive.
+? Il a juré qu'il ne ___ plus. | mentirait / mentirais / mente | futur ← conditionnel. | futur → conditional.
+? Les trains ___ l'époque étaient lents. | de / à / en | العبارة: de l'époque. | The phrase: de l'époque.
+
+@lesson Q1 | Révision : unité 41 | مراجعة الوحدة 41 | Review: unit 41
+intro | مراجعة أفعال الكلام ونقل الكلام في الحاضر والماضي. | Review of verbs of speaking and reported speech, present and past.
+sum | راجعنا الوحدة 41. التالي: القوانين وما هو مسموح أو ممنوع. | Unit 41 reviewed. Next: rules, and what's allowed or forbidden.
+words
+# On m'a dit que… | قيل لي إن... | I was told that…
+rule | خبر: que. أمر: de. سؤال: si أو ce que. في الماضي يرجع الزمن خطوة. | News: que. Order: de. Question: si or ce que. In the past, step back one tense.
+- Il paraît que… | يقال إن... | Apparently…
+- On m'a dit de venir. | قيل لي أن آتي. | I was told to come.
+- Elle a répondu que non. | أجابت بلا. | She answered no.
+- J'ai demandé pourquoi. | سألت لماذا. | I asked why.
+> Il paraît que le vieux cinéma va rouvrir. | يقال إن السينما القديمة ستُفتح من جديد. | Apparently the old cinema is going to reopen.
+> Le médecin m'a conseillé de ne plus fumer. | نصحني الطبيب ألا أدخن بعد الآن. | The doctor advised me to stop smoking.
+? « Je t'aiderai. » → Il a promis qu'il m'___. | aiderait / aidait / avait aidé | futur ← conditionnel. | futur → conditional.
+? Elle m'a demandé ___ je faisais là. | ce que / que / qu'est-ce que | qu'est-ce que ← ce que. | qu'est-ce que → ce que.
+? Le directeur nous a dit ___ sortir. | de / que / si | أمر: dire de. | An order: dire de.
+? Il a ___ que la fenêtre était cassée, mais c'est faux. | affirmé / interrompu / demandé | أكّد: affirmer. | Claimed: affirmer.
+? Il m'a demandé si je ___ nager. | savais / saurai / sache | présent ← imparfait. | présent → imparfait.
+? « J'ai tout vu. » → Elle a dit qu'elle ___ tout vu. | avait / a eu / aurait | passé composé ← plus-que-parfait. | passé composé → plus-que-parfait.
+? Il a cassé le vase et il a ___ sa faute. | avoué / inventé / dirigé | اعترف: avouer. | Admitted: avouer.
+? Il paraît ___ neiger. | qu'il va / si il va / d'aller | il paraît que. | il paraît que.

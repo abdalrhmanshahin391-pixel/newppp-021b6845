@@ -1,20 +1,28 @@
 // A «كلمات» (words) stop on the lesson path: the words and whole sentences an admin keeps in it,
-// cleaning what an admin typed or the AI drafted, where each recorded voice lives, and the learner
-// page's rounds (meet them → understand them → practise them). Pure: no React, no database.
+// cleaning what an admin typed or the AI drafted, and the learner page's rounds (meet them →
+// understand them → practise them). Pure: no React, no database.
 
 export const WORDS_AUDIO_BUCKET = "rita-word-audio";
 export const MAX_STOP_WORDS = 20;
 export const MIN_STOP_WORDS = 3;
 export const MAX_STOP_SENTENCES = 10;
 
-export type Article = "der" | "die" | "das";
-export const ARTICLES: Article[] = ["der", "die", "das"];
+export type GermanArticle = "der" | "die" | "das";
+export type FrenchArticle = "le" | "la" | "l'" | "les" | "un" | "une" | "des";
+export type Article = GermanArticle | FrenchArticle;
+export const ARTICLES: GermanArticle[] = ["der", "die", "das"];
+export const FRENCH_ARTICLES: FrenchArticle[] = ["le", "la", "l'", "les", "un", "une", "des"];
+
+/** The articles a language's nouns are shown with; none for a language that is not taught that way. */
+export function articlesOf(language: string): Article[] {
+  return language === "de" ? ARTICLES : language === "fr" ? FRENCH_ARTICLES : [];
+}
 
 export type StopWord = {
   id: string;
   /** The word without its article ("Hund", "apple", "to run"). */
   word: string;
-  /** A German noun's article; null for anything else. */
+  /** A German or French noun's article; null for anything else. */
   article: Article | null;
   /** A German noun's plural ("Hunde"), or "". */
   plural: string;
@@ -29,15 +37,12 @@ export type StopWord = {
   example_en?: string;
   /** One emoji that pictures the word, or "". */
   emoji: string;
-  /** Paths in the public word-audio bucket ("" before the voice is made). */
+  /** Recordings of an older voice ("" on newer stops); the page says the text itself. */
   audio: string;
   audio_slow: string;
   example_audio: string;
   example_audio_slow: string;
 };
-
-export type AudioField = "audio" | "audio_slow" | "example_audio" | "example_audio_slow";
-const AUDIO_FIELDS: AudioField[] = ["audio", "audio_slow", "example_audio", "example_audio_slow"];
 
 /** A whole sentence of the stop, practised for its meaning, its word order and a gap. */
 export type StopSentence = {
@@ -52,8 +57,6 @@ export type StopSentence = {
   audio: string;
   audio_slow: string;
 };
-
-export type SentenceAudioField = "audio" | "audio_slow";
 
 export type WordExercise =
   | "meaning"
@@ -116,8 +119,20 @@ const AUDIO_PATH = /^words\/[0-9a-f-]{36}\/[a-z0-9-]{1,60}\.mp3$/;
 const WORD_ID = /^[a-z0-9-]{4,40}$/;
 const PICTURE = /\p{Extended_Pictographic}/u;
 
+/**
+ * One space between words. French writes a space before ? ! : ; » and after «; written as a
+ * no-break space it stays one, so the sign never starts a line on its own.
+ */
 function text(value: unknown, max: number): string {
-  return typeof value === "string" ? value.replace(/\s+/g, " ").trim().slice(0, max) : "";
+  if (typeof value !== "string") return "";
+  return value
+    .replace(/\s+/g, (space, at: number) =>
+      space === "\u00a0" && (/[?!:;»]/.test(value[at + 1] ?? "") || value[at - 1] === "«")
+        ? space
+        : " ",
+    )
+    .trim()
+    .slice(0, max);
 }
 
 function newId(): string {
@@ -135,17 +150,20 @@ export function cleanStopWord(raw: unknown, language: string): StopWord | null {
   let article: Article | null = null;
   if (language === "de") {
     const given = text(row.article, 3).toLowerCase();
-    if (ARTICLES.includes(given as Article)) article = given as Article;
+    if (ARTICLES.includes(given as GermanArticle)) article = given as GermanArticle;
     const typed = /^(der|die|das)\s+(.+)$/i.exec(word);
     if (typed) {
       article ??= typed[1].toLowerCase() as Article;
       word = typed[2];
     }
+  } else if (language === "fr") {
+    const given = text(row.article, 3).toLowerCase().replace("’", "'");
+    if (FRENCH_ARTICLES.includes(given as FrenchArticle)) article = given as FrenchArticle;
   }
   const meaning = text(row.meaning, 80);
   if (!word || !meaning) return null;
   const emoji = text(row.emoji, 16);
-  const audio = (field: AudioField) => {
+  const audio = (field: "audio" | "audio_slow" | "example_audio" | "example_audio_slow") => {
     const value = text(row[field], 120);
     return AUDIO_PATH.test(value) ? value : "";
   };
@@ -176,7 +194,7 @@ export function cleanStopSentence(raw: unknown): StopSentence | null {
   const meaning = text(row.meaning, 240);
   if (!sentence || !meaning) return null;
   const focus = text(row.focus, 60);
-  const audio = (field: SentenceAudioField) => {
+  const audio = (field: "audio" | "audio_slow") => {
     const value = text(row[field], 120);
     return AUDIO_PATH.test(value) ? value : "";
   };
@@ -243,108 +261,12 @@ export function cleanStopWords(list: unknown, language: string): StopWord[] {
   return words;
 }
 
-/** What the voice says for a word: a German noun with its article ("der Hund"). */
+/** What the voice says for a word: a noun with its article ("der Hund", "le chien", "l'école"). */
 export function spokenWord(word: Pick<StopWord, "word" | "article">): string {
-  return word.article ? `${word.article} ${word.word}` : word.word;
-}
-
-/** The text an audio field holds. */
-export function audioText(word: StopWord, field: AudioField): string {
-  return field === "example_audio" || field === "example_audio_slow"
-    ? word.example
-    : spokenWord(word);
-}
-
-/** Short, stable hash (FNV-1a) so a changed word gets a new file and an unchanged one keeps its own. */
-export function textHash(value: string): string {
-  let hash = 0x811c9dc5;
-  for (const char of value) {
-    hash ^= char.codePointAt(0) ?? 0;
-    hash = Math.imul(hash, 0x01000193) >>> 0;
-  }
-  return hash.toString(36);
-}
-
-const FIELD_TAG: Record<AudioField, string> = {
-  audio: "w",
-  audio_slow: "s",
-  example_audio: "e",
-  example_audio_slow: "x",
-};
-const SENTENCE_TAG: Record<SentenceAudioField, string> = { audio: "t", audio_slow: "u" };
-
-/** The slow recordings: the voice speaks slowly and clearly, as for a beginner. */
-export function isSlowAudio(field: AudioField | SentenceAudioField): boolean {
-  return field === "audio_slow" || field === "example_audio_slow";
-}
-
-/** Where a word's voice is stored: `words/<stop>/<word>-<kind>-<hash of what is said>.mp3`. */
-export function wordAudioPath(
-  itemId: string,
-  word: StopWord,
-  field: AudioField,
-  language: string,
-): string {
-  const said = audioText(word, field);
-  return `words/${itemId}/${word.id}-${FIELD_TAG[field]}-${textHash(`${language}|${field}|${said}`)}.mp3`;
-}
-
-/** Where a sentence's voice is stored, named the same way as a word's. */
-export function sentenceAudioPath(
-  itemId: string,
-  sentence: StopSentence,
-  field: SentenceAudioField,
-  language: string,
-): string {
-  return `words/${itemId}/${sentence.id}-${SENTENCE_TAG[field]}-${textHash(`${language}|${field}|${sentence.text}`)}.mp3`;
-}
-
-export type AudioJob =
-  | { kind: "word"; index: number; field: AudioField; path: string; text: string }
-  | { kind: "sentence"; index: number; field: SentenceAudioField; path: string; text: string };
-
-/** The voice files a stop still has to make (a field empty or made for older text). */
-export function missingAudio(
-  itemId: string,
-  words: StopWord[],
-  language: string,
-  sentences: StopSentence[] = [],
-): AudioJob[] {
-  const jobs: AudioJob[] = [];
-  words.forEach((word, index) => {
-    for (const field of AUDIO_FIELDS) {
-      const said = audioText(word, field);
-      if (!said) continue;
-      const path = wordAudioPath(itemId, word, field, language);
-      if (word[field] !== path) jobs.push({ kind: "word", index, field, path, text: said });
-    }
-  });
-  sentences.forEach((sentence, index) => {
-    for (const field of ["audio", "audio_slow"] as SentenceAudioField[]) {
-      const path = sentenceAudioPath(itemId, sentence, field, language);
-      if (sentence[field] !== path)
-        jobs.push({ kind: "sentence", index, field, path, text: sentence.text });
-    }
-  });
-  return jobs;
-}
-
-/** The voice files no word or sentence uses any more (to remove after a save). */
-export function unusedAudio(
-  files: string[],
-  words: StopWord[],
-  sentences: StopSentence[] = [],
-): string[] {
-  const used = new Set([
-    ...words.flatMap((word) => AUDIO_FIELDS.map((field) => word[field])),
-    ...sentences.flatMap((sentence) => [sentence.audio, sentence.audio_slow]),
-  ]);
-  return files.filter((file) => !used.has(file));
-}
-
-/** The voice can be made for these languages; others use the browser's voice. */
-export function hasStudioVoice(language: string): language is "en" | "de" {
-  return language === "en" || language === "de";
+  if (!word.article) return word.word;
+  return word.article.endsWith("'")
+    ? `${word.article}${word.word}`
+    : `${word.article} ${word.word}`;
 }
 
 // ---------- the learner's rounds ----------
@@ -551,12 +473,23 @@ export function sentenceOptions(
   return shuffle([right, ...others], random);
 }
 
+/** A sentence's words; a sign that stands apart in French ("Ça va ?") stays with its word. */
+export function sentenceWords(sentence: string): string[] {
+  return sentence
+    .trim()
+    .replace(/\s+/g, " ")
+    .replace(/ (?=[?!:;»]+(?: |$))/g, "\u00a0")
+    .replace(/« /g, "«\u00a0")
+    .split(" ")
+    .filter(Boolean);
+}
+
 /** The words of a sentence in a mixed order that is never the sentence itself. Null: not a fit. */
 export function sentenceTiles(
   sentence: string,
   random: () => number = Math.random,
 ): string[] | null {
-  const words = sentence.trim().split(/\s+/).filter(Boolean);
+  const words = sentenceWords(sentence);
   if (words.length < 3 || words.length > 10) return null;
   if (new Set(words).size < 2) return null;
   for (let attempt = 0; attempt < 12; attempt++) {
@@ -568,7 +501,7 @@ export function sentenceTiles(
 
 /** A built sentence against the sentence (spacing aside; order, case and punctuation count). */
 export function sameSentence(built: string[], sentence: string): boolean {
-  return built.join(" ") === sentence.trim().split(/\s+/).filter(Boolean).join(" ");
+  return built.join(" ") === sentenceWords(sentence).join(" ");
 }
 
 /** The words offered for a sentence's gap: its focus word and others of the stop. */

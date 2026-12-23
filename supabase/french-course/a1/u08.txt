@@ -1,0 +1,209 @@
+@unit 8 | التسوّق | Shopping
+
+@words W1 | في السوق | At the market
+un kilo | كيلو | kilo | Je voudrais un kilo de tomates. | أريد كيلو بندورة. | I'd like a kilo of tomatoes. | ⚖️
+une tomate | حبة بندورة | tomato | Cette tomate est rouge. | هذه البندورة حمراء. | This tomato is red. | 🍅
+une pomme de terre | حبة بطاطا | potato | Voici une grosse pomme de terre. | هذه حبة بطاطا كبيرة. | Here is a big potato. | 🥔
+un oignon | بصلة (تُلفظ أونيون) | onion (say “onyon”) | Il faut un oignon. | نحتاج إلى بصلة. | We need an onion. | 🧅
+une orange | برتقالة | orange | Tu veux une orange ? | هل تريد برتقالة؟ | Do you want an orange? | 🍊
+le raisin | العنب | grapes | Le raisin est sucré. | العنب حلو. | The grapes are sweet. | 🍇
+la farine | الطحين | flour | La farine est dans le placard. | الطحين في الخزانة. | The flour is in the cupboard. | 🌾
+le beurre | الزبدة | butter | Le beurre est au frigo. | الزبدة في الثلاجة. | The butter is in the fridge. | 🧈
+un paquet | علبة، كيس | packet | Un paquet de café, s'il vous plaît. | كيس قهوة من فضلك. | A packet of coffee, please. | 📦
+cher | غالٍ | expensive | C'est trop cher. | هذا غالٍ جدًا. | It's too expensive. | 💸
+le prix | السعر (لا نلفظ x) | price (silent x) | Quel est le prix ? | ما السعر؟ | What is the price? | 🏷️
+la monnaie | الفكّة، الباقي | change (coins) | Vous avez de la monnaie ? | هل معك فكّة؟ | Do you have change? | 🪙
+* Je {voudrais} deux kilos d'oranges. | أريد كيلوين برتقال. | I'd like two kilos of oranges.
+* C'est {combien}, le kilo ? | كم سعر الكيلو؟ | How much is a kilo?
+* Ces pommes sont {belles} ! | هذا التفاح جميل! | These apples look good!
+* Vous avez du {pain} frais ? | هل عندك خبز طازج؟ | Do you have fresh bread?
+* C'est trop {cher} pour moi. | هذا غالٍ جدًا عليّ. | It's too expensive for me.
+* Voici votre {monnaie}, madame. | هذا الباقي يا سيدتي. | Here is your change, madam.
+
+@lesson S1 | Au magasin | في المحل | In a shop
+intro | نسأل عن السعر، ونطلب كمية، وندفع. | We ask the price, ask for a quantity and pay.
+sum | C'est combien ? – Je voudrais un kilo de… – Je peux payer par carte ? | C'est combien ? – Je voudrais un kilo de… – Je peux payer par carte ?
+# C'est combien ? | كم الثمن؟ | How much is it?
+rule | السعر: C'est combien ? أو Ça coûte combien ? للجمع: Ça fait combien ? (المجموع). | Price: C'est combien ? or Ça coûte combien ? For the total: Ça fait combien ?
+rule | نقرأ 2,50 € هكذا: deux euros cinquante. | We read 2,50 € like this: deux euros cinquante.
+- Ça coûte combien ? | كم يكلّف هذا؟ | How much does it cost?
+- Ça fait combien ? | كم المجموع؟ | How much is it altogether?
+- C'est trop cher. | هذا غالٍ جدًا. | It's too expensive.
+- C'est bon marché. | هذا رخيص. | It's cheap.
+- en espèces | نقدًا | in cash
+- par carte | بالبطاقة | by card
+> Ce sac coûte trente euros. | هذه الحقيبة سعرها ثلاثون يورو. | This bag costs thirty euros.
+> Vous payez par carte ou en espèces ? | هل تدفع بالبطاقة أم نقدًا؟ | Are you paying by card or in cash?
+? Ça ___ combien, ce livre ? | coûte / coûtes / coûtent | ça coûte. | ça coûte.
+? Vous payez ___ carte ? | par / en / à | par carte. | par carte.
+? 200 euros pour un stylo ? C'est trop ___ ! | cher / petit / frais | سعر عالٍ = cher. | A high price = cher.
+? 3,20 € : trois euros ___. | vingt / deux / trente | 20 سنتًا. | 20 cents.
+? Ça fait ___ ? – Quinze euros. | combien / comment / quoi | السعر: combien. | Price: combien.
+? Je paie ___ espèces. | en / par / à | en espèces = نقدًا. | en espèces = in cash.
+# Je cherche… | أبحث عن… | I'm looking for…
+rule | البائع: Je peux vous aider ? الزبون: Je cherche… أو Je regarde seulement. | The assistant: Je peux vous aider ? The customer: Je cherche… or Je regarde seulement.
+rule | القياس: Vous avez la taille M ? والتجربة: Je peux essayer ? | Size: Vous avez la taille M ? Trying on: Je peux essayer ?
+- Je peux vous aider ? | هل يمكنني مساعدتك؟ | Can I help you?
+- Je regarde seulement. | أنظر فقط. | I'm just looking.
+- Je peux essayer ? | هل يمكنني أن أجرّب؟ | Can I try it on?
+- Quelle taille ? | أي قياس؟ | Which size?
+- Je le prends. | سآخذه. | I'll take it.
+> Bonjour, je cherche un cadeau pour ma mère. | مرحبًا، أبحث عن هدية لأمي. | Hello, I'm looking for a present for my mother.
+> Est-ce que je peux essayer cette veste ? | هل يمكنني أن أجرّب هذه السترة؟ | Can I try on this jacket?
+? Je ___ un cadeau. | cherche / cherches / chercher | je cherche. | je cherche.
+? Je peux vous ___ ? | aider / aide / aidez | بعد peux مصدر. | After peux, an infinitive.
+? Je peux ___ cette robe ? – Oui, la cabine est là. | essayer / payer / manger | في الكابينة نجرّب. | In the fitting room we try on.
+? Vous avez la ___ 38 ? | taille / prix / couleur | القياس = la taille. | Size = la taille.
+? Non merci, je ___ seulement. | regarde / regardez / regarder | je regarde seulement. | je regarde seulement.
+? C'est parfait, je ___ prends ! | le / de / un | je le prends = آخذه. | je le prends = I'll take it.
+
+@words W2 | المحلات | Shops
+une boulangerie | مخبز | bakery | J'achète du pain à la boulangerie. | أشتري الخبز من المخبز. | I buy bread at the bakery. | 🥖
+une pharmacie | صيدلية | pharmacy | La pharmacie est ouverte. | الصيدلية مفتوحة. | The pharmacy is open. | 💊
+un supermarché | سوبرماركت | supermarket | Le supermarché ferme à dix heures. | يغلق السوبرماركت في العاشرة. | The supermarket closes at ten. | 🛒
+un marché | سوق | market | Le marché est le samedi. | السوق يوم السبت. | The market is on Saturday. | 🧺
+une librairie | مكتبة (لبيع الكتب) | bookshop | Cette librairie est petite. | هذه المكتبة صغيرة. | This bookshop is small. | 📚
+une banque | بنك | bank | La banque est fermée. | البنك مغلق. | The bank is closed. | 🏦
+un cadeau | هدية | present | C'est un cadeau pour toi. | هذه هدية لك. | It's a present for you. | 🎁
+un client | زبون | customer | Le client attend. | الزبون ينتظر. | The customer is waiting. | 🙋
+acheter | يشتري | to buy | Je dois acheter du lait. | يجب أن أشتري الحليب. | I have to buy milk. | 🛍️
+vendre | يبيع | to sell | Il veut vendre sa voiture. | يريد أن يبيع سيارته. | He wants to sell his car. | 🤝
+ouvert | مفتوح | open | Le magasin est ouvert. | المحل مفتوح. | The shop is open. | 🟢
+fermé | مغلق | closed | Le musée est fermé. | المتحف مغلق. | The museum is closed. | 🔴
+* La boulangerie {ouvre} à sept heures. | يفتح المخبز الساعة السابعة. | The bakery opens at seven.
+* Le magasin est {fermé} le dimanche. | المحل مغلق يوم الأحد. | The shop is closed on Sundays.
+* J'{achète} un livre pour mon frère. | أشتري كتابًا لأخي. | I'm buying a book for my brother.
+* Où est la {pharmacie}, s'il vous plaît ? | أين الصيدلية من فضلك؟ | Where is the pharmacy, please?
+* Le client {paie} par carte. | الزبون يدفع بالبطاقة. | The customer pays by card.
+* Il y a une {banque} dans cette rue. | يوجد بنك في هذا الشارع. | There is a bank in this street.
+
+@lesson G1 | Les quantités | الكميات | Quantities
+intro | بعد كلمة كمية (كثير، قليل، كيلو، كأس) نستعمل de فقط: beaucoup de sucre، un kilo de pommes. | After a quantity word (a lot, a little, a kilo, a glass) French uses just de: beaucoup de sucre, un kilo de pommes.
+sum | beaucoup de، un peu de، trop de، assez de، un kilo de. وللسؤال: combien de ? | beaucoup de, un peu de, trop de, assez de, un kilo de. To ask: combien de ?
+# Un kilo de pommes | كيلو تفاح | A kilo of apples
+rule | كمية محددة + de: un kilo de riz، une bouteille d'eau، un paquet de pâtes. | An exact quantity + de: un kilo de riz, une bouteille d'eau, un paquet de pâtes.
+rule | لا نقول un kilo des pommes: بعد الكمية de فقط، بلا s ولا أداة. | Not “un kilo des pommes”: after a quantity it's just de.
+- un kilo de pommes | كيلو تفاح | a kilo of apples
+- une bouteille d'eau | زجاجة ماء | a bottle of water
+- un litre de lait | لتر حليب | a litre of milk
+- une tasse de thé | فنجان شاي | a cup of tea
+- une boîte d'œufs | علبة بيض | a box of eggs
+> Je voudrais un kilo de tomates. | أريد كيلو بندورة. | I'd like a kilo of tomatoes.
+> Il boit deux tasses de café le matin. | يشرب فنجانين من القهوة صباحًا. | He drinks two cups of coffee in the morning.
+? Un kilo ___, s'il vous plaît. | d'oignons / des oignons / de oignons | بعد الكمية وقبل حرف علة: d'. | After a quantity and before a vowel: d'.
+? Une bouteille ___, s'il vous plaît. | d'eau / de l'eau / de eau | قبل حرف علة: d'. | Before a vowel: d'.
+? Un litre ___ lait. | de / du / le | بعد الكمية: de. | After a quantity: de.
+? Un paquet ___ pâtes. | de / des / les | بعد الكمية: de بلا s. | After a quantity: de, no s.
+? Une tasse ___ thé. | de / du / le | بعد الكمية: de. | After a quantity: de.
+? Deux kilos ___ sucre. | de / du / le | بعد الكمية: de. | After a quantity: de.
+# Beaucoup de, un peu de | كثير، قليل | A lot of, a little
+rule | beaucoup de (كثير)، un peu de (قليل)، trop de (أكثر من اللازم)، assez de (كافٍ). | beaucoup de (a lot of), un peu de (a little), trop de (too much), assez de (enough).
+rule | un peu de لما لا نعدّه (الماء)، وquelques لما نعدّه (التفاحات). | un peu de for things we don't count (water); quelques for things we count (apples).
+rule | السؤال: Combien de … ? كم من …؟ | To ask: Combien de … ? how much / how many?
+- beaucoup de sel | ملح كثير | a lot of salt
+- un peu de beurre | قليل من الزبدة | a little butter
+- trop de sucre | سكر أكثر من اللازم | too much sugar
+- assez d'argent | مال كافٍ | enough money
+- quelques oranges | بضع برتقالات | a few oranges
+> Il y a beaucoup de monde au marché. | يوجد ناس كثيرون في السوق. | There are a lot of people at the market.
+> Je n'ai pas assez d'argent. | ليس معي مال كافٍ. | I don't have enough money.
+? Il y a trop ___ sel ! | de / du / le | trop de. | trop de.
+? Il a beaucoup ___. | d'amis / des amis / de amis | قبل حرف علة: d'amis. | Before a vowel: d'amis.
+? ___ de pommes est-ce que tu veux ? | Combien / Comment / Beaucoup | السؤال عن العدد: Combien de. | To ask a number: Combien de.
+? Je mets un ___ de beurre. | peu / beaucoup / trop | un peu de. | un peu de.
+? J'achète ___ oranges, trois ou quatre. | quelques / un peu / assez | أشياء نعدّها: quelques. | Things we count: quelques.
+? On a ___ de pain, on n'achète pas de pain. | assez / un / quelques | عندنا ما يكفي: assez de. | We have enough: assez de.
+
+@lesson G2 | Ce, cette, ces et quel | هذا، هذه، هؤلاء وأيّ | This, these and which
+intro | ce، cette، ces للإشارة إلى شيء، وquel، quelle للسؤال «أيّ». وكلها تتبع الاسم بعدها. | ce, cette, ces point at something; quel, quelle ask “which”. They all agree with the noun that follows.
+sum | ce livre، cet homme، cette robe، ces chaussures / quel، quelle، quels، quelles. | ce livre, cet homme, cette robe, ces chaussures / quel, quelle, quels, quelles.
+# ce, cet, cette, ces | هذا، هذه، هؤلاء | this, these
+rule | مذكر: ce. مؤنث: cette. جمع: ces. | Masculine: ce. Feminine: cette. Plural: ces.
+rule | مذكر قبل حرف علة أو h: cet : cet ordinateur، cet homme. صوتها مثل cette. | Masculine before a vowel or h: cet : cet ordinateur, cet homme. It sounds like cette.
+- ce magasin | هذا المحل | this shop
+- cet hôtel | هذا الفندق | this hotel
+- cette rue | هذا الشارع | this street
+- ces fruits | هذه الفواكه | these fruits
+- cette semaine | هذا الأسبوع | this week
+> Cette robe est belle, mais elle est chère. | هذا الفستان جميل لكنه غالٍ. | This dress is beautiful, but it's expensive.
+> Je connais cet homme. | أعرف هذا الرجل. | I know this man.
+? ___ livre est intéressant. | Ce / Cette / Cet | livre مذكر يبدأ بحرف ساكن. | livre is masculine and starts with a consonant.
+? ___ chaise est libre ? | Cette / Ce / Ces | chaise مؤنث. | chaise is feminine.
+? ___ oranges sont bonnes. | Ces / Cette / Cet | oranges جمع. | oranges is plural.
+? ___ hôtel est cher. | Cet / Ce / Cette | مذكر قبل h: cet. | Masculine before h: cet.
+? J'adore ___ école. | cette / cet / ce | école مؤنث. | école is feminine.
+? Tu connais ___ enfants ? | ces / cet / ce | enfants جمع. | enfants is plural.
+# quel, quelle, quels, quelles | أيّ؟ | which? what?
+rule | أربع كتابات وصوت واحد: quel livre، quelle taille، quels fruits، quelles langues. | Four spellings, one sound: quel livre, quelle taille, quels fruits, quelles langues.
+rule | مع être أيضًا: Quel est ton numéro ? Quelle est ton adresse ? | With être too: Quel est ton numéro ? Quelle est ton adresse ?
+rule | وللتعجب: Quelle belle ville ! يا لها من مدينة جميلة! | Also to exclaim: Quelle belle ville ! What a beautiful city!
+- Quel prix ? | أي سعر؟ | What price?
+- Quelle couleur ? | أي لون؟ | Which colour?
+- Quels fruits ? | أي فواكه؟ | Which fruits?
+- Quelles chaussures ? | أي حذاء؟ | Which shoes?
+- Quelle est ton adresse ? | ما عنوانك؟ | What is your address?
+> Quelle taille est-ce que vous faites ? | ما قياس حضرتك؟ | What size are you?
+> Quels fruits est-ce que tu préfères ? | أي فواكه تفضّل؟ | Which fruits do you prefer?
+? ___ est votre nom ? | Quel / Quelle / Quels | nom مذكر. | nom is masculine.
+? ___ couleur est-ce que tu préfères ? | Quelle / Quel / Quelles | couleur مؤنث. | couleur is feminine.
+? ___ langues est-ce que vous parlez ? | Quelles / Quels / Quelle | langues مؤنث جمع. | langues is feminine plural.
+? ___ jours est-ce que tu travailles ? | Quels / Quelles / Quel | jours مذكر جمع. | jours is masculine plural.
+? ___ belle maison ! | Quelle / Quel / Quels | maison مؤنث. | maison is feminine.
+? Tu préfères ___ sac, le noir ou le rouge ? | quel / quelle / quels | sac مذكر مفرد. | sac is masculine singular.
+
+@lesson R1 | Lecture : Au marché avec maman | نص للقراءة: في السوق مع أمي | Reading: At the market with Mum
+intro | سامي وأمه في السوق يوم السبت: القائمة، والأسعار، والمفاجأة. | Sami and his mother are at the market on Saturday: the list, the prices and a surprise.
+sum | فهمنا قصة السوق، وصرنا نكتب قائمة مشتريات بالكميات. | We understood the market story and can write a shopping list with quantities.
+# La liste de maman | قائمة أمي | Mum's list
+rule | اقرأ واكتب القائمة: ماذا يشترون؟ وكم؟ | Read and write the list: what do they buy, and how much?
+- la liste | القائمة | the list
+- une surprise | مفاجأة | a surprise
+- lourd | ثقيل | heavy
+- il reste | يبقى | there is … left
+> Le samedi, Sami va au marché avec sa mère. | يوم السبت يذهب سامي إلى السوق مع أمه. | On Saturdays, Sami goes to the market with his mother.
+> Sur la liste, il y a un kilo de tomates, des oignons et une boîte d'œufs. | في القائمة كيلو بندورة وبصل وعلبة بيض. | On the list there are a kilo of tomatoes, some onions and a box of eggs.
+> – C'est combien, ces oranges ? – Deux euros le kilo, madame. | – كم سعر هذا البرتقال؟ – يوروان للكيلو يا سيدتي. | – How much are these oranges? – Two euros a kilo, madam.
+> Maman achète trois kilos d'oranges. Le sac est très lourd ! | تشتري أمي ثلاثة كيلوات برتقال. الحقيبة ثقيلة جدًا! | Mum buys three kilos of oranges. The bag is very heavy!
+> Il reste cinq euros. Sami achète des fleurs jaunes. | يبقى خمسة يوروهات. يشتري سامي أزهارًا صفراء. | There are five euros left. Sami buys some yellow flowers.
+> – C'est pour qui ? – C'est pour toi, maman ! Quelle surprise ! | – لمن هذه؟ – لك يا أمي! يا لها من مفاجأة! | – Who are they for? – For you, Mum! What a surprise!
+? Ils vont au marché le ___. | samedi / dimanche / lundi | Le samedi. | Le samedi.
+? Sur la liste, il y a un kilo de ___. | tomates / oranges / pommes | un kilo de tomates. | un kilo de tomates.
+? Les oranges coûtent ___ euros le kilo. | deux / trois / cinq | Deux euros le kilo. | Deux euros le kilo.
+? La mère achète ___ kilos d'oranges. | trois / deux / cinq | trois kilos d'oranges. | trois kilos d'oranges.
+? Sami achète des ___. | fleurs / œufs / tomates | des fleurs jaunes. | des fleurs jaunes.
+? Les fleurs sont pour ___. | sa mère / sa sœur / le vendeur | C'est pour toi, maman ! | C'est pour toi, maman !
+# Écrire une liste | كتابة قائمة | Writing a list
+rule | في القائمة: الكمية + de + الشيء: un kilo de riz. أو العدد + الشيء: six œufs. | On a list: quantity + de + thing: un kilo de riz. Or number + thing: six œufs.
+rule | acheter يأخذ è مع je، tu، il، ils: j'achète، لكن nous achetons. | acheter takes è with je, tu, il, ils: j'achète, but nous achetons.
+- j'achète | أشتري | I buy
+- nous achetons | نشتري | we buy
+- C'est pour qui ? | لمن هذا؟ | Who is it for?
+- une douzaine d'œufs | اثنتا عشرة بيضة | a dozen eggs
+> J'achète une douzaine d'œufs. | أشتري اثنتي عشرة بيضة. | I'm buying a dozen eggs.
+> Nous achetons des fleurs pour maman. | نشتري أزهارًا لأمي. | We are buying flowers for Mum.
+? Nous ___ du pain. | achetons / achètons / achetez | nous achetons بلا علامة. | nous achetons, no accent.
+? Elle ___ des légumes. | achète / achete / achètes | elle achète. | elle achète.
+? Une douzaine ___, s'il vous plaît. | d'œufs / des œufs / les œufs | بعد الكمية: d'. | After a quantity: d'.
+? C'est ___ toi, maman ! | pour / par / de la | pour toi = لك. | pour toi = for you.
+? Ce sac est ___, aide-moi ! | lourd / lourde / léger | sac مذكر، ونطلب المساعدة: lourd. | sac is masculine, and we need help: lourd.
+
+@lesson Q1 | Révision : unité 8 | مراجعة الوحدة 8 | Review: unit 8
+intro | مراجعة المحلات والأسعار، والكميات بـ de، وce وquel. | Review of shops and prices, quantities with de, and ce and quel.
+sum | راجعنا الوحدة 8. التالي: البيت وصيغة الأمر. | Unit 8 reviewed. Next: the home and commands.
+words
+# Quantités, ce et quel | كميات وce وquel | Quantities, ce and quel
+rule | كلمة كمية + de بلا أداة. وce / quel يتبعان جنس الاسم وعدده. | Quantity word + de with no article. ce and quel follow the noun's gender and number.
+- beaucoup de pain | خبز كثير | a lot of bread
+- cette tomate | هذه البندورة | this tomato
+- ces magasins | هذه المحلات | these shops
+- Quelle heure ? | أي ساعة؟ | What time?
+> Combien de kilos est-ce que vous voulez ? | كم كيلو تريد حضرتك؟ | How many kilos do you want?
+> Ce marché est ouvert tous les jours. | هذا السوق مفتوح كل يوم. | This market is open every day.
+? Il y a beaucoup ___ clients aujourd'hui. | de / des / les | beaucoup de. | beaucoup de.
+? ___ homme travaille à la banque. | Cet / Ce / Cette | مذكر قبل h: cet. | Masculine before h: cet.
+? ___ âge as-tu ? | Quel / Quelle / Quels | âge مذكر. | âge is masculine.
+? ___ chaussures sont chères. | Ces / Cette / Ce | جمع: ces. | Plural: ces.
+? Je paie ___ carte. | par / en / à | par carte. | par carte.
+? On achète le pain à la ___. | boulangerie / banque / pharmacie | الخبز من المخبز. | Bread comes from the bakery.
+? Je voudrais un ___ de sucre dans mon café. | peu / beaucoup / trop | un peu de. | un peu de.
+? Le magasin n'est pas ouvert, il est ___. | fermé / cher / frais | عكس ouvert. | The opposite of ouvert.

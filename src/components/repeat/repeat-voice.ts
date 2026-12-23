@@ -1,193 +1,12 @@
-// Repeat's voice and ears.
-// - Uzywa says each sentence with the site's natural voice (the same speech model the "tap a
-//   word" window uses, through /api/german/tts with lang "en"). Each sentence's audio is kept
-//   on the device after the first time, so it is fetched and paid for once. Guests, or a failed
-//   request, get the browser's own English voice instead.
-// - The learner's words are heard live by the browser's speech recogniser, so each word turns
-//   black the moment it is said. Browsers without one record a short clip that is transcribed
-//   once at the end instead.
-// Sounds go through one Web Audio context, woken by the "Start" tap (iPad needs a tap first).
+// Repeat's ears and game sounds (the shadowing page uses the same ones). The voice that says the
+// sentences is in src/lib/voice/free-voice.ts.
+// The learner's words are heard live by the browser's speech recogniser, so each word turns black
+// the moment it is said. Browsers without one record a short clip that is transcribed once at the
+// end instead.
 import { recogniser, type Recognition } from "@/lib/browser-speech-recogniser";
 import { ttsHeaders } from "@/lib/tts-auth";
+import { audio, holdMic, SPEECH_TAG } from "@/lib/voice/audio";
 import type { RepeatLang } from "@/lib/repeat/match";
-
-/** The recogniser's and the browser voice's language tag. */
-const SPEECH_TAG: Record<RepeatLang, string> = { en: "en-US", de: "de-DE" };
-
-const CACHE = "uzyra-repeat-voice";
-const MAX_KEPT = 240;
-
-let ctx: AudioContext | null = null;
-
-function audio(): AudioContext | null {
-  if (typeof window === "undefined") return null;
-  if (ctx && (ctx.state as string) === "closed") ctx = null;
-  if (!ctx) {
-    const Ctor =
-      window.AudioContext ??
-      (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
-    if (!Ctor) return null;
-    try {
-      ctx = new Ctor();
-    } catch {
-      return null;
-    }
-  }
-  if (ctx.state === "suspended") void ctx.resume().catch(() => undefined);
-  return ctx;
-}
-
-/** Called from the "Start" tap: wakes the audio so Uzywa's first sentence is not silent. */
-export function wakeAudio(): void {
-  const c = audio();
-  if (!c) return;
-  // A silent tick inside the tap unlocks playback on iPad and iPhone.
-  const buffer = c.createBuffer(1, 1, 22050);
-  const source = c.createBufferSource();
-  source.buffer = buffer;
-  source.connect(c.destination);
-  source.start();
-}
-
-// ---------- Uzywa's voice --------------------------------------------------------------------
-
-const loading = new Map<string, Promise<AudioBuffer | null>>();
-// English keeps the address it always had, so sentences already kept are not fetched again.
-const cacheUrl = (text: string, lang: RepeatLang) =>
-  `/__repeat-voice/${lang === "en" ? "" : `${lang}/`}${encodeURIComponent(text)}`;
-
-async function fetchVoice(text: string, lang: RepeatLang): Promise<ArrayBuffer | null> {
-  try {
-    const store = "caches" in window ? await caches.open(CACHE) : null;
-    const kept = await store?.match(cacheUrl(text, lang));
-    if (kept) return await kept.arrayBuffer();
-    const headers = await ttsHeaders();
-    if (!headers) return null;
-    const response = await fetch("/api/german/tts", {
-      method: "POST",
-      headers,
-      body: JSON.stringify({ text, lang, style: "fast" }),
-    });
-    if (!response.ok) return null;
-    const data = await response.arrayBuffer();
-    if (data.byteLength < 512) return null;
-    if (store) {
-      void (async () => {
-        const keys = await store.keys();
-        for (const old of keys.slice(0, Math.max(0, keys.length - MAX_KEPT + 1))) {
-          await store.delete(old);
-        }
-        await store.put(
-          cacheUrl(text, lang),
-          new Response(data.slice(0), { headers: { "Content-Type": "audio/mpeg" } }),
-        );
-      })().catch(() => undefined);
-    }
-    return data;
-  } catch {
-    return null;
-  }
-}
-
-/** Starts getting a sentence's audio ready (call for the next card while this one plays). */
-export function prepareSentence(
-  text: string,
-  lang: RepeatLang = "en",
-): Promise<AudioBuffer | null> {
-  const id = `${lang}:${text}`;
-  const known = loading.get(id);
-  if (known) return known;
-  const job = (async () => {
-    const data = await fetchVoice(text, lang);
-    const c = audio();
-    if (!data || !c) return null;
-    try {
-      return await c.decodeAudioData(data);
-    } catch {
-      return null;
-    }
-  })();
-  loading.set(id, job);
-  // A failure is not remembered: the next try asks again.
-  void job.then((buffer) => {
-    if (!buffer) loading.delete(id);
-  });
-  return job;
-}
-
-/** The first moment with sound in a clip (the model's MP3s start with a little silence). */
-function soundStart(buffer: AudioBuffer): number {
-  const data = buffer.getChannelData(0);
-  const limit = Math.min(data.length, Math.floor(buffer.sampleRate * 0.4));
-  for (let i = 0; i < limit; i += 1) {
-    if (Math.abs(data[i]) > 0.012) return Math.max(0, i / buffer.sampleRate - 0.02);
-  }
-  return 0;
-}
-
-function browserVoice(text: string, signal: AbortSignal, lang: RepeatLang): Promise<void> {
-  return new Promise((resolve) => {
-    if (!("speechSynthesis" in window)) return resolve();
-    const synth = window.speechSynthesis;
-    synth.cancel();
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = SPEECH_TAG[lang];
-    utterance.rate = 0.95;
-    const tag = SPEECH_TAG[lang].toLowerCase();
-    const voice = synth.getVoices().find((v) => v.lang?.toLowerCase().replace("_", "-") === tag);
-    if (voice) utterance.voice = voice;
-    let done = false;
-    const finish = () => {
-      if (done) return;
-      done = true;
-      window.clearTimeout(guard);
-      resolve();
-    };
-    // Some browsers never fire "end": finish after a generous guess of the sentence's length.
-    const guard = window.setTimeout(finish, 1500 + text.length * 120);
-    utterance.onend = finish;
-    utterance.onerror = finish;
-    signal.addEventListener("abort", () => {
-      synth.cancel();
-      finish();
-    });
-    synth.speak(utterance);
-  });
-}
-
-/** Says the sentence; resolves when it has finished (or was stopped). */
-export async function speakSentence(
-  text: string,
-  signal: AbortSignal,
-  lang: RepeatLang = "en",
-): Promise<void> {
-  const buffer = await prepareSentence(text, lang);
-  if (signal.aborted) return;
-  const c = audio();
-  if (!buffer || !c) return browserVoice(text, signal, lang);
-  await new Promise<void>((resolve) => {
-    const source = c.createBufferSource();
-    const gain = c.createGain();
-    gain.gain.value = 1;
-    source.buffer = buffer;
-    source.connect(gain).connect(c.destination);
-    const finish = () => {
-      signal.removeEventListener("abort", stop);
-      resolve();
-    };
-    const stop = () => {
-      try {
-        source.stop();
-      } catch {
-        /* already finished */
-      }
-      finish();
-    };
-    source.onended = finish;
-    signal.addEventListener("abort", stop);
-    source.start(0, soundStart(buffer));
-  });
-}
 
 // ---------- Game sounds ----------------------------------------------------------------------
 
@@ -243,16 +62,32 @@ export function hearingMode(): HearingMode {
   return "none";
 }
 
-/** Asks for the microphone once, from the "Start" tap. False when it was refused. */
+let allowed = false;
+/** Asks for the microphone once a visit, from the "Start" tap. False when it was refused. */
 export async function askForMicrophone(): Promise<boolean> {
+  if (allowed) return true;
   if (!navigator.mediaDevices?.getUserMedia) return hearingMode() === "live";
+  // Already allowed: the recogniser opens the microphone itself. Opening it here too would switch
+  // an iPad to its quiet "call" sound just as the first sentence starts.
+  if (hearingMode() === "live") {
+    try {
+      const known = await navigator.permissions.query({ name: "microphone" as PermissionName });
+      if (known.state === "granted") return true;
+    } catch {
+      /* this browser cannot tell: ask below */
+    }
+  }
+  const release = holdMic();
   try {
     const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
     stream.getTracks().forEach((track) => track.stop());
+    allowed = true;
     return true;
   } catch (error) {
     const name = (error as { name?: string })?.name;
     return !(name === "NotAllowedError" || name === "SecurityError");
+  } finally {
+    release();
   }
 }
 
@@ -261,7 +96,8 @@ export type Hearing = {
   stop(): void;
 };
 
-export type HearingEnd = "ended" | "denied" | "failed";
+/** "off": the device's own dictation is switched off, which the browser's recogniser needs. */
+export type HearingEnd = "ended" | "denied" | "off" | "failed";
 
 /**
  * Listens to the learner. `onHeard` gets everything heard so far (again with every change);
@@ -280,6 +116,9 @@ export function listen(opts: {
   return listenClip(opts);
 }
 
+/** The recogniser's last words can come this long after it is told to stop. */
+export const LAST_WORDS_MS = 700;
+
 function listenLive(
   Live: new () => Recognition,
   opts: { onHeard: (text: string) => void; onEnd: (why: HearingEnd) => void; lang?: RepeatLang },
@@ -289,9 +128,11 @@ function listenLive(
   let before = "";
   let current: Recognition | null = null;
   let restarts: number[] = [];
+  const release = holdMic();
   const end = (why: HearingEnd) => {
     if (ended) return;
     ended = true;
+    release();
     opts.onEnd(why);
   };
   const begin = () => {
@@ -310,7 +151,7 @@ function listenLive(
       const error = String(event?.error ?? "");
       if (error === "not-allowed" || error === "service-not-allowed") {
         stopped = true;
-        end("denied");
+        end(error === "not-allowed" ? "denied" : "off");
       } else if (error === "audio-capture" || error === "network") {
         stopped = true;
         end("failed");
@@ -349,6 +190,16 @@ function listenLive(
       } catch {
         end("ended");
       }
+      // Safari does not always say that it stopped; the microphone must not stay open.
+      window.setTimeout(() => {
+        if (ended) return;
+        try {
+          current?.abort();
+        } catch {
+          /* already gone */
+        }
+        end("ended");
+      }, LAST_WORDS_MS);
     },
   };
 }
@@ -364,6 +215,7 @@ function listenClip(opts: {
   let timer = 0;
   let cancelled = false;
   const chunks: Blob[] = [];
+  const release = holdMic();
   const stop = () => {
     window.clearTimeout(timer);
     if (recorder && recorder.state !== "inactive") recorder.stop();
@@ -372,11 +224,13 @@ function listenClip(opts: {
     try {
       stream = await navigator.mediaDevices.getUserMedia({ audio: true });
     } catch {
+      release();
       opts.onEnd("denied");
       return;
     }
     if (cancelled) {
       stream.getTracks().forEach((track) => track.stop());
+      release();
       opts.onEnd("ended");
       return;
     }
@@ -386,6 +240,7 @@ function listenClip(opts: {
     };
     recorder.onstop = async () => {
       stream?.getTracks().forEach((track) => track.stop());
+      release();
       const type = recorder?.mimeType || "audio/webm";
       const clip = new Blob(chunks, { type });
       try {

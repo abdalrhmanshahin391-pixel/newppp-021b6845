@@ -1,0 +1,208 @@
+@unit 17 | خطط ومواعيد | Plans and dates
+
+@words W1 | المستقبل القريب | The near future
+ce soir | هذا المساء، الليلة | tonight | Tu fais quoi ce soir ? | ماذا تفعل هذا المساء؟ | What are you doing tonight? | 🌆
+après-demain | بعد غد | the day after tomorrow | On se voit après-demain. | نلتقي بعد غد. | See you the day after tomorrow. | ⏭️
+la semaine prochaine | الأسبوع القادم | next week | L'examen est la semaine prochaine. | الامتحان الأسبوع القادم. | The exam is next week. | 📆
+le mois prochain | الشهر القادم | next month | Elle se marie le mois prochain. | ستتزوج الشهر القادم. | She's getting married next month. | 🗓️
+l'année prochaine | السنة القادمة | next year | L'année prochaine, je vais étudier à Lyon. | السنة القادمة سأدرس في ليون. | Next year I'm going to study in Lyon. | 🎓
+dans une heure | بعد ساعة | in an hour | Le train arrive dans une heure. | القطار يصل بعد ساعة. | The train arrives in an hour. | ⏱️
+un projet | مشروع، خطة | plan, project | J'ai un projet pour cet été. | عندي خطة لهذا الصيف. | I have a plan for this summer. | 📋
+une idée | فكرة | idea | C'est une bonne idée ! | هذه فكرة جيدة! | That's a good idea! | 💡
+une surprise | مفاجأة | surprise | C'est une surprise pour papa. | هذه مفاجأة لأبي. | It's a surprise for Dad. | 🎁
+un mariage | عرس | wedding | On danse beaucoup à un mariage. | نرقص كثيرًا في العرس. | People dance a lot at a wedding. | 💒
+bientôt | قريبًا | soon | Les vacances arrivent bientôt. | العطلة تقترب. | The holidays are coming soon. | 🔜
+peut-être | ربما | maybe | Il va peut-être venir. | ربما سيأتي. | Maybe he'll come. | 🤔
+* On va au cinéma ce {soir} ? | نذهب إلى السينما هذا المساء؟ | Shall we go to the cinema tonight?
+* Le mois {prochain}, je vais changer de travail. | الشهر القادم سأغيّر عملي. | Next month I'm going to change jobs.
+* J'ai une {idée} : on mange dehors ! | عندي فكرة: نأكل في الخارج! | I have an idea: let's eat outside!
+* Ils ont beaucoup de {projets}. | عندهم خطط كثيرة. | They have a lot of plans.
+* Le film commence dans une {heure}. | يبدأ الفيلم بعد ساعة. | The film starts in an hour.
+* Demain, il va {peut-être} pleuvoir. | غدًا ربما ستمطر. | It may rain tomorrow.
+
+@lesson S1 | Inviter et répondre | الدعوة والرد عليها | Inviting and answering
+intro | ندعو صديقًا، ونقبل، ونعتذر بلطف، ونتفق على الموعد. | We invite a friend, accept, refuse politely and agree on a time.
+sum | Ça te dit de venir samedi ? – Avec plaisir ! / Désolé, je ne peux pas. | Ça te dit de venir samedi ? – Avec plaisir ! / Désolé, je ne peux pas.
+# Ça te dit de venir ? | هل يعجبك أن تأتي؟ | Do you feel like coming?
+rule | ندعو بـ: Tu veux venir… ? أو Ça te dit de + مصدر ؟ | We invite with Tu veux venir… ? or Ça te dit de + infinitive ?
+rule | نقبل: Avec plaisir ! D'accord ! Bonne idée ! | We accept: Avec plaisir ! D'accord ! Bonne idée !
+- Tu es libre samedi ? | هل أنت متفرغ يوم السبت؟ | Are you free on Saturday?
+- Avec plaisir ! | بكل سرور! | With pleasure!
+- D'accord ! | موافق! | OK!
+- Je t'invite. | أنا أدعوك. | I'm inviting you.
+> Ça te dit de manger une glace ? – Bonne idée ! | ما رأيك أن نأكل بوظة؟ – فكرة جيدة! | Fancy an ice cream? – Good idea!
+> Je t'invite à mon anniversaire vendredi. | أدعوك إلى عيد ميلادي يوم الجمعة. | I'm inviting you to my birthday on Friday.
+? Ça te ___ de venir au concert ? | dit / dis / dites | العبارة: Ça te dit. | The phrase is Ça te dit.
+? Tu es ___ dimanche après-midi ? | libre / plaisir / rendez-vous | متفرغ: libre. | Free: libre.
+? – Tu viens ? – ___ plaisir ! | Avec / Pour / Sans | Avec plaisir. | Avec plaisir.
+? Ça te dit ___ sortir ce soir ? | de / à / pour | Ça te dit de + مصدر. | Ça te dit de + infinitive.
+? Je ___ à dîner samedi. | t'invite / te invite / tu invite | قبل حرف علة: t'. | Before a vowel: t'.
+? On va à la plage ? – Bonne ___ ! | idée / plaisir / projet | Bonne idée. | Bonne idée.
+# Désolé, je ne peux pas. | آسف، لا أستطيع | Sorry, I can't
+rule | نعتذر مع سبب: Désolé، je ne peux pas، je dois travailler. | We refuse with a reason: Désolé, je ne peux pas, je dois travailler.
+rule | نتفق على موعد: On se retrouve où ? À quelle heure ? – Devant le cinéma، à huit heures. | We agree on a time: On se retrouve où ? À quelle heure ? – Devant le cinéma, à huit heures.
+- Je suis désolé. | أنا آسف. | I'm sorry.
+- Une autre fois ! | مرة أخرى! | Another time!
+- C'est dommage. | خسارة. | That's a pity.
+- Je suis occupé. | أنا مشغول. | I'm busy.
+- On se retrouve où ? | أين نلتقي؟ | Where shall we meet?
+> C'est gentil, mais je suis occupée ce soir. | هذا لطف منك، لكنني مشغولة هذا المساء. | That's kind, but I'm busy tonight.
+> On se retrouve devant la gare à dix-huit heures. | نلتقي أمام المحطة في السادسة مساءً. | We'll meet in front of the station at six.
+? Désolé, je ne ___ pas venir. | peux / peut / pouvoir | je ne peux pas. | je ne peux pas.
+? Je suis ___, j'ai une réunion. | occupé / libre / prêt | عندي اجتماع: مشغول. | A meeting: busy.
+? Tu ne viens pas ? C'est ___ ! | dommage / plaisir / d'accord | للأسف: C'est dommage. | A pity: C'est dommage.
+? On ___ retrouve où ? | se / te / me | on se retrouve. | on se retrouve.
+? Pas ce soir. Une ___ fois ! | autre / prochain / dernier | une autre fois. | une autre fois.
+? On se retrouve ___ quelle heure ? | à / en / dans | à quelle heure. | à quelle heure.
+
+@words W2 | أهداف وأحلام | Goals and dreams
+un rêve | حلم | dream | C'est un rêve d'enfant. | هذا حلم طفولة. | It's a childhood dream. | 💭
+l'avenir | المستقبل | future | Je pense à l'avenir. | أفكّر في المستقبل. | I think about the future. | 🔮
+un examen | امتحان | exam | J'ai un examen lundi matin. | عندي امتحان يوم الاثنين صباحًا. | I have an exam on Monday morning. | 📝
+un diplôme | شهادة | diploma, degree | Elle a un diplôme en droit. | عندها شهادة في القانون. | She has a law degree. | 🎓
+un métier | مهنة | profession | C'est un métier difficile. | هذه مهنة صعبة. | It's a difficult profession. | 🛠️
+une entreprise | شركة | company | Il a une petite entreprise. | عنده شركة صغيرة. | He has a small company. | 🏢
+apprendre | يتعلّم | to learn | Je veux apprendre le piano. | أريد أن أتعلم البيانو. | I want to learn the piano. | 📖
+voyager | يسافر | to travel | On aime voyager en train. | نحب السفر بالقطار. | We like travelling by train. | 🌍
+déménager | ينتقل إلى بيت آخر | to move house | Nous allons déménager en juin. | سننتقل إلى بيت آخر في حزيران. | We're moving house in June. | 📦
+se marier | يتزوج | to get married | Ils vont se marier. | سيتزوجان. | They're going to get married. | 💍
+réussir | ينجح | to succeed | Tu vas réussir ! | ستنجح! | You're going to succeed! | 🏆
+économiser | يوفّر المال | to save money | Il faut économiser un peu. | يجب أن نوفّر قليلًا. | We need to save a little. | 🐷
+* Je vais {apprendre} une nouvelle langue. | سأتعلم لغة جديدة. | I'm going to learn a new language.
+* Son {rêve}, c'est d'ouvrir un café. | حلمه أن يفتح مقهى. | His dream is to open a café.
+* Elle a réussi son {examen}. | نجحت في امتحانها. | She passed her exam.
+* Quel {métier} est-ce que tu veux faire ? | أي مهنة تريد؟ | What job do you want to do?
+* Ils vont {voyager} en Italie cet été. | سيسافرون إلى إيطاليا هذا الصيف. | They're going to travel to Italy this summer.
+* Je dois {économiser} pour acheter une voiture. | يجب أن أوفّر لأشتري سيارة. | I have to save to buy a car.
+
+@lesson G1 | Le futur proche | المستقبل القريب: aller + مصدر | The near future: aller + infinitive
+intro | أسهل طريقة للحديث عن المستقبل: aller في المضارع + مصدر. | The easiest way to talk about the future: aller in the present + infinitive.
+sum | je vais partir، tu vas partir، il va partir. النفي: je ne vais pas partir. | je vais partir, tu vas partir, il va partir. Negative: je ne vais pas partir.
+# Je vais partir. | سأغادر | I'm going to leave
+rule | je vais، tu vas، il va، nous allons، vous allez، ils vont + مصدر. | je vais, tu vas, il va, nous allons, vous allez, ils vont + infinitive.
+rule | المنعكسة: الضمير قبل المصدر: Je vais me reposer. Ils vont se marier. | Reflexives: pronoun before the infinitive: Je vais me reposer. Ils vont se marier.
+- je vais manger | سآكل | I'm going to eat
+- tu vas voir | سترى | you're going to see
+- il va pleuvoir | ستمطر | it's going to rain
+- nous allons sortir | سنخرج | we're going to go out
+- vous allez comprendre | ستفهمون | you're going to understand
+- ils vont arriver | سيصلون | they're going to arrive
+> Demain, nous allons visiter la citadelle d'Amman. | غدًا سنزور جبل القلعة في عمّان. | Tomorrow we're going to visit the Amman Citadel.
+> Je vais me coucher tôt ce soir. | سأنام مبكرًا هذه الليلة. | I'm going to go to bed early tonight.
+? Je ___ acheter du pain. | vais / va / aller | je vais. | je vais.
+? Regarde ces nuages, il ___ pleuvoir ! | va / vais / vas | il va. | il va.
+? Nous allons ___ le train. | prendre / prenons / pris | بعد aller مصدر. | After aller, an infinitive.
+? Vous ___ aimer ce film. | allez / vont / allons | vous allez. | vous allez.
+? Mes parents ___ arriver ce soir. | vont / va / allez | ils vont. | ils vont.
+? Elle va ___ marier en juin. | se / te / la | elle va se marier. | elle va se marier.
+# Je ne vais pas partir. | لن أغادر | I'm not going to leave
+rule | النفي حول aller: Je ne vais pas sortir. On ne va pas attendre. | The negative goes around aller: Je ne vais pas sortir. On ne va pas attendre.
+rule | السؤال: Tu vas faire quoi ? Qu'est-ce que tu vas faire ? | Question: Tu vas faire quoi ? Qu'est-ce que tu vas faire ?
+rule | dans + مدة = بعد: Je pars dans deux jours. | dans + time = in (from now): Je pars dans deux jours.
+- Je ne vais pas venir. | لن آتي. | I'm not going to come.
+- On ne va pas attendre. | لن ننتظر. | We're not going to wait.
+- Qu'est-ce que tu vas faire ? | ماذا ستفعل؟ | What are you going to do?
+- dans deux jours | بعد يومين | in two days
+> Il ne va pas travailler demain, il est malade. | لن يعمل غدًا، هو مريض. | He isn't going to work tomorrow, he's ill.
+> Qu'est-ce que vous allez manger à midi ? | ماذا ستأكلون عند الظهر؟ | What are you going to eat at noon?
+? Je ___ sortir ce soir. | ne vais pas / vais ne pas / ne pas vais | النفي حول aller. | The negative goes around aller.
+? Qu'est-ce que tu ___ faire demain ? | vas / va / vais | tu vas. | tu vas.
+? Le train part ___ dix minutes. | dans / depuis / il y a | مستقبل: dans. | Future: dans.
+? On ne va pas ___ longtemps. | attendre / attend / attendu | بعد aller مصدر. | After aller, an infinitive.
+? Tu ne vas ___ acheter cette voiture ? | pas / non / ne | ne … pas. | ne … pas.
+? Demain, elle ___ passer son examen. | va / vas / aller | elle va. | elle va.
+
+@lesson G2 | Les pronoms le, la, les | الضمائر le وla وles | The pronouns le, la, les
+intro | بدل أن نكرر الاسم نستعمل ضميرًا قبل الفعل: Tu connais Paul ? – Oui، je le connais. | Instead of repeating a noun, we use a pronoun before the verb: Tu connais Paul ? – Oui, je le connais.
+sum | le (مذكر)، la (مؤنث)، l' (قبل حرف علة)، les (جمع). مكانها قبل الفعل. | le (masculine), la (feminine), l' (before a vowel), les (plural). They go before the verb.
+# Je le connais. | أعرفه | I know him
+rule | le = هو، la = هي، les = هم، وتصلح للأشياء أيضًا: Ce livre ? Je le lis. | le = him/it, la = her/it, les = them, also for things: Ce livre ? Je le lis.
+rule | قبل حرف علة: l': Je l'aime. Je l'achète. | Before a vowel: l': Je l'aime. Je l'achète.
+rule | النفي حول الضمير والفعل: Je ne le connais pas. | The negative goes around pronoun + verb: Je ne le connais pas.
+- Je le vois. | أراه. | I see him.
+- Je la connais. | أعرفها. | I know her.
+- Je l'aime. | أحبه. / أحبها. | I love him. / I love her.
+- Je les invite. | أدعوهم. | I'm inviting them.
+- Je ne la vois pas. | لا أراها. | I don't see her.
+> Ta chemise ? Je la lave demain. | قميصك؟ سأغسله غدًا. | Your shirt? I'll wash it tomorrow.
+> Ces chaussures sont belles, je les prends ! | هذا الحذاء جميل، سآخذه! | These shoes are beautiful, I'll take them!
+? Tu connais Nour ? – Oui, je ___ connais. C'est ma cousine. | la / le / les | cousine مؤنث: la. | cousine is feminine: la.
+? Le journal ? Papa ___ lit le matin. | le / la / les | journal مذكر: le. | journal is masculine: le.
+? Tes clés ? Je ___ cherche ! | les / la / le | clés جمع: les. | clés is plural: les.
+? Ce manteau est joli, je ___. | l'achète / le achète / la achète | قبل حرف علة: l'. | Before a vowel: l'.
+? Les voisins ? On ne ___ connaît pas. | les / le / leur | جمع: les. | Plural: les.
+? Cette chanson ? Je ne ___ pas. | l'aime / la aime / aime la | قبل حرف علة: l'. | Before a vowel: l'.
+# Je vais l'acheter. Achète-le ! | سأشتريه. اشترِه! | I'm going to buy it. Buy it!
+rule | مع مصدر: الضمير قبل المصدر: Je vais le lire. Tu peux les prendre. | With an infinitive the pronoun goes before it: Je vais le lire. Tu peux les prendre.
+rule | مع الأمر: بعد الفعل بشرطة: Prends-le ! Regarde-la ! Écoutez-les ! | With a command: after the verb with a hyphen: Prends-le ! Regarde-la ! Écoutez-les !
+rule | me وte وnous وvous في المكان نفسه: Tu m'invites ? Je t'attends. | me, te, nous, vous go in the same place: Tu m'invites ? Je t'attends.
+- Je vais le faire. | سأفعله. | I'm going to do it.
+- Tu peux la prendre. | يمكنك أخذها. | You can take it.
+- Prends-le ! | خذه! | Take it!
+- Je t'attends. | أنتظرك. | I'm waiting for you.
+- Tu m'écoutes ? | هل تسمعني؟ | Are you listening to me?
+> Ce film est super, tu dois le voir ! | هذا الفيلم رائع، يجب أن تراه! | This film is great, you have to see it!
+> Vos billets ? Gardez-les ! | تذاكركم؟ احتفظوا بها! | Your tickets? Keep them!
+? Ce livre ? Je vais ___ ce soir. | le lire / lire le / la lire | الضمير قبل المصدر. | The pronoun goes before the infinitive.
+? La fenêtre est ouverte : ___ ! | ferme-la / la ferme / ferme-le | الأمر: الضمير بعد الفعل. | Command: the pronoun goes after.
+? Tu es où ? Je ___ devant le café ! | t'attends / te attends / attends te | قبل حرف علة: t'. | Before a vowel: t'.
+? Les exercices ? Nous devons ___ demain. | les finir / finir les / le finir | الضمير قبل المصدر. | The pronoun goes before the infinitive.
+? Ce gâteau est bon : ___ ! | mange-le / le mange / mange-la | gâteau مذكر، والأمر. | gâteau is masculine, command form.
+? Allô ? Je ne ___ pas bien. | t'entends / te entends / entends te | قبل حرف علة: t'. | Before a vowel: t'.
+
+@lesson R1 | Lecture : Les projets de Youssef | نص للقراءة: خطط يوسف | Reading: Youssef's plans
+intro | يوسف عمره ثمانية عشر عامًا ويكتب عن السنة القادمة. | Youssef is eighteen and writes about next year.
+sum | فهمنا خطط يوسف، وصرنا نتكلم عن أحلامنا بـ je vais وje voudrais. | We understood Youssef's plans and can talk about our dreams with je vais and je voudrais.
+# L'année prochaine | السنة القادمة | Next year
+rule | اقرأ وميّز: ما الذي قرره يوسف (je vais)، وما الذي يتمناه (je voudrais)؟ | Read and sort: what has Youssef decided (je vais), and what does he wish for (je voudrais)?
+- l'université | الجامعة | university
+- un ingénieur | مهندس | an engineer
+- faire le tour de | يجول في، يطوف | to travel around
+- avoir peur | يخاف | to be afraid
+> Je m'appelle Youssef et je viens de finir l'école. | اسمي يوسف وأنهيت المدرسة للتو. | My name is Youssef and I've just finished school.
+> En septembre, je vais commencer l'université à Karak. | في أيلول سأبدأ الجامعة في الكرك. | In September I'm going to start university in Karak.
+> Je vais étudier pour devenir ingénieur, parce que j'aime les ponts ! | سأدرس لأصبح مهندسًا، لأنني أحب الجسور! | I'm going to study to become an engineer, because I love bridges!
+> Je vais habiter avec mon cousin Omar. Il cuisine très bien, quelle chance ! | سأسكن مع ابن عمي عمر. هو يطبخ جيدًا جدًا، يا لحظي! | I'm going to live with my cousin Omar. He cooks very well, how lucky!
+> J'ai un peu peur, mais ma mère dit : « Tu vas réussir. » | أخاف قليلًا، لكن أمي تقول: «ستنجح.» | I'm a little afraid, but my mother says: “You're going to succeed.”
+> Et un jour, je voudrais faire le tour du monde en train. | ويومًا ما أودّ أن أجوب العالم بالقطار. | And one day I'd like to travel around the world by train.
+? Youssef va commencer ___. | l'université / un travail / l'école | je vais commencer l'université. | je vais commencer l'université.
+? Il veut devenir ___. | ingénieur / cuisinier / médecin | pour devenir ingénieur. | pour devenir ingénieur.
+? Il va habiter avec ___. | son cousin / sa mère / son frère | avec mon cousin Omar. | avec mon cousin Omar.
+? Omar ___ très bien. | cuisine / conduit / chante | Il cuisine très bien. | Il cuisine très bien.
+? Sa mère pense qu'il va ___. | réussir / partir / avoir peur | « Tu vas réussir. » | « Tu vas réussir. »
+? Un jour, il voudrait ___. | voyager en train / acheter un train / habiter à Paris | faire le tour du monde en train. | faire le tour du monde en train.
+# Parler de ses rêves | نتكلم عن أحلامنا | Talking about dreams
+rule | قرار: je vais + مصدر. أمنية: je voudrais / j'aimerais + مصدر. | A decision: je vais + infinitive. A wish: je voudrais / j'aimerais + infinitive.
+rule | pour + مصدر = لكي: J'étudie pour devenir médecin. | pour + infinitive = in order to: J'étudie pour devenir médecin.
+- je voudrais | أودّ | I would like
+- j'aimerais | أحب أن (أمنية) | I'd love to
+- devenir | يصبح | to become
+- un jour | يومًا ما | one day
+> J'aimerais apprendre à piloter un avion. | أودّ أن أتعلم قيادة الطائرة. | I'd love to learn to fly a plane.
+> Elle économise pour acheter un ordinateur. | توفّر المال لتشتري حاسوبًا. | She's saving to buy a computer.
+? J'étudie ___ devenir professeur. | pour / de / à | لكي: pour + مصدر. | In order to: pour + infinitive.
+? Un jour, je ___ habiter à la mer. | voudrais / voudrait / veut | أمنية: je voudrais. | A wish: je voudrais.
+? Elle veut ___ actrice. | devenir / devient / devenu | بعد vouloir مصدر. | After vouloir, an infinitive.
+? J'aimerais ___ le Japon. | visiter / visite / visité | بعد j'aimerais مصدر. | After j'aimerais, an infinitive.
+? Il travaille beaucoup ___ réussir. | pour / parce que / mais | pour + مصدر. | pour + infinitive.
+
+@lesson Q1 | Révision : unité 17 | مراجعة الوحدة 17 | Review: unit 17
+intro | مراجعة الدعوات والخطط، والمستقبل القريب، وضمائر المفعول. | Review of invitations and plans, the near future and object pronouns.
+sum | راجعنا الوحدة 17. التالي: الوحدة الأخيرة من A1 والاختبار النهائي. | Unit 17 reviewed. Next: the last A1 unit and the final test.
+words
+# Je vais le faire. | سأفعله | I'm going to do it
+rule | aller + مصدر للمستقبل. le، la، l'، les قبل الفعل أو قبل المصدر. | aller + infinitive for the future. le, la, l', les before the verb or the infinitive.
+- Je vais réussir. | سأنجح. | I'm going to succeed.
+- On va s'amuser. | سنستمتع. | We're going to have fun.
+- Je les attends. | أنتظرهم. | I'm waiting for them.
+- Tu peux m'aider ? | هل يمكنك مساعدتي؟ | Can you help me?
+> Tu vas inviter tes cousins ? – Oui, je vais les appeler ce soir. | هل ستدعو أولاد عمك؟ – نعم، سأتصل بهم هذا المساء. | Are you going to invite your cousins? – Yes, I'll call them tonight.
+> Nous n'allons pas partir avant dix heures. | لن نغادر قبل العاشرة. | We're not going to leave before ten.
+? Ils ___ déménager le mois prochain. | vont / va / allons | ils vont. | ils vont.
+? Cette robe ? Je vais ___ demain. | l'acheter / la acheter / acheter la | قبل حرف علة: l'. | Before a vowel: l'.
+? Je ne vais ___ venir, désolé. | pas / non / ne | ne … pas. | ne … pas.
+? L'examen commence ___ une heure ! | dans / il y a / depuis | مستقبل: dans. | Future: dans.
+? Tu veux venir ? – ___ plaisir ! | Avec / De / Pour | Avec plaisir. | Avec plaisir.
+? Mes grands-parents ? Je ___ adore ! | les / leur / la | جمع: les. | Plural: les.
+? Nous allons ___ reposer ce week-end. | nous / se / vous | مع nous: nous. | With nous: nous.
+? La semaine ___, on part en vacances. | prochaine / prochain / dernière | مستقبل ومؤنث: prochaine. | Future and feminine: prochaine.

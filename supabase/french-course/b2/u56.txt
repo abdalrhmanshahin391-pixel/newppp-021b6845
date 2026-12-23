@@ -1,0 +1,204 @@
+@unit 56 | الهجرة والهوية | Migration and identity
+
+@words W1 | الرحيل والوصول | Leaving and arriving
+l'exil | المنفى | exile | Il écrit sur l'exil. | يكتب عن المنفى. | He writes about exile. | 🧳
+un immigré | مهاجر | immigrant | Mon grand-père était un immigré italien. | كان جدي مهاجرًا إيطاليًا. | My grandfather was an Italian immigrant. | 🚢
+un réfugié | لاجئ | refugee | Elle héberge un réfugié. | تستضيف لاجئًا. | She's putting up a refugee. | ⛺
+les racines | الجذور | roots | Je cherche les racines de ma famille. | أبحث عن جذور عائلتي. | I'm looking for my family's roots. | 🌳
+la nationalité | الجنسية | nationality | Elle a demandé la nationalité belge. | طلبت الجنسية البلجيكية. | She applied for Belgian nationality. | 🛂
+un titre de séjour | إقامة | residence permit | Il attend un titre de séjour depuis un an. | ينتظر إقامة منذ سنة. | He's been waiting a year for a residence permit. | 📇
+un métissage | تمازج | blend, mix | Cette musique est un métissage. | هذه الموسيقى تمازج. | This music is a blend. | 🎶
+s'intégrer | يندمج | to integrate | Il est difficile de s'intégrer sans la langue. | من الصعب الاندماج بلا اللغة. | It's hard to integrate without the language. | 🧩
+fuir | يهرب من | to flee | Ils ont dû fuir la guerre. | اضطروا للهرب من الحرب. | They had to flee the war. | 🏃
+transmettre | ينقل، يورث | to pass on | Je veux transmettre ma langue à mes enfants. | أريد أن أنقل لغتي إلى أولادي. | I want to pass my language on to my children. | 🎁
+bilingue | ثنائي اللغة | bilingual | Leur fille est bilingue. | ابنتهم ثنائية اللغة. | Their daughter is bilingual. | 🗣️
+déraciné | مقتلَع من جذوره | uprooted | Il se sent déraciné. | يشعر بأنه مقتلَع من جذوره. | He feels uprooted. | 🍂
+* Des milliers de {réfugiés} ont passé la frontière. | عبر آلاف اللاجئين الحدود. | Thousands of refugees crossed the border.
+* Il s'est vite {intégré} dans l'équipe. | اندمج بسرعة في الفريق. | He quickly fitted into the team.
+* Elle a {transmis} cette recette à sa fille. | نقلت هذه الوصفة إلى ابنتها. | She passed this recipe on to her daughter.
+* Après dix ans d'{exil}, il est rentré. | عاد بعد عشر سنوات من المنفى. | After ten years of exile, he went home.
+* Beaucoup d'enfants grandissent {bilingues}. | يكبر كثير من الأطفال بلغتين. | Many children grow up bilingual.
+* On ne coupe pas ses {racines}. | لا يقطع الإنسان جذوره. | You don't cut off your roots.
+
+@lesson S1 | Raconter un parcours | نحكي مسيرة حياة | Telling a life story
+intro | نحكي من أين جئنا، وماذا كان صعبًا، وماذا ربحنا، من دون تفاصيل لا نريدها. | Saying where we come from, what was hard and what we gained, keeping private what we choose.
+sum | Je suis arrivé en… / Ce qui m'a le plus marqué, c'est… / Je me sens chez moi ici. | Je suis arrivé en… / Ce qui m'a le plus marqué, c'est… / Je me sens chez moi ici.
+# Les grandes étapes | المراحل الكبرى | The main stages
+rule | المحطات: d'abord، au bout de deux ans، par la suite، aujourd'hui. | Milestones: d'abord, au bout de deux ans, par la suite, aujourd'hui.
+rule | ما أثّر فينا: Ce qui m'a le plus marqué، c'est le silence. | What struck us: Ce qui m'a le plus marqué, c'est le silence.
+- au bout de | بعد مرور | after (a period)
+- par la suite | لاحقًا | later on
+- repartir de zéro | يبدأ من الصفر | to start from scratch
+- se débrouiller | يدبّر أموره | to get by
+- marquer | يترك أثرًا | to leave a mark on
+> Au bout de six mois, je me débrouillais en français. | بعد ستة أشهر صرت أدبّر أموري بالفرنسية. | After six months I could get by in French.
+> Mes parents sont repartis de zéro à quarante ans. | بدأ والداي من الصفر في الأربعين. | My parents started from scratch at forty.
+? Au ___ d'un an, il parlait couramment. | bout / fond / bord | العبارة: au bout de. | The phrase: au bout de.
+? Il a tout perdu, il est reparti de ___. | zéro / rien / début | العبارة: repartir de zéro. | The phrase: repartir de zéro.
+? Ne t'inquiète pas, je me ___ tout seul. | débrouille / débrouilles / débrouiller | مع je: je me débrouille. | With je: je me débrouille.
+? Ce qui m'a le plus ___, c'est leur accueil. | marqué / marquée / marquer | ce qui + a + participe. | ce qui + a + participle.
+? ___ la suite, elle a ouvert un restaurant. | Par / En / Dans | العبارة: par la suite. | The phrase: par la suite.
+? Je suis né ici, mais mes parents ___ du Liban. | viennent / vient / venant | الفاعل mes parents. | The subject is mes parents.
+# Entre deux cultures | بين ثقافتين | Between two cultures
+rule | الشعور: se sentir chez soi، avoir le mal du pays، être à cheval sur deux cultures. | Feelings: se sentir chez soi, avoir le mal du pays, être à cheval sur deux cultures.
+rule | نرفض سؤالًا بلطف: Je préfère ne pas en parler. | Declining a question kindly: Je préfère ne pas en parler.
+- avoir le mal du pays | يشتاق إلى وطنه | to be homesick
+- se sentir chez soi | يشعر أنه في بيته | to feel at home
+- à cheval sur deux cultures | بين ثقافتين | straddling two cultures
+- le meilleur des deux mondes | أفضل ما في العالمين | the best of both worlds
+> J'ai parfois le mal du pays, surtout pendant les fêtes. | أشتاق أحيانًا إلى وطني، خصوصًا في الأعياد. | I sometimes feel homesick, especially at holiday time.
+> Nulle part je ne me sens autant chez moi qu'ici. | لا أشعر أنني في بيتي في أي مكان كما هنا. | Nowhere do I feel as much at home as here.
+? Loin de chez elle, elle a le ___ du pays. | mal / mauvais / manque | العبارة: avoir le mal du pays. | The phrase: avoir le mal du pays.
+? Entrez, faites comme ___ vous ! | chez / pour / avec | البيت: chez vous. | Home: chez vous.
+? On se sent bien quand on est chez ___. | soi / se / leur | مع on: soi. | With on: soi.
+? Je préfère ne pas ___ parler. | en / y / le | parler de cela: en. | parler de cela: en.
+? Il vit à ___ sur deux cultures. | cheval / côté / pied | العبارة: à cheval sur. | The phrase: à cheval sur.
+? Ça me ___, mon village ! | manque / manques / rate | أشتاق إليه: ça me manque. | I miss it: ça me manque.
+
+@words W2 | العيش معًا | Living together
+l'accueil | الاستقبال | welcome | Merci pour l'accueil chaleureux. | شكرًا على الاستقبال الحار. | Thank you for the warm welcome. | 🤗
+une coutume | عادة، تقليد | custom | C'est une coutume du sud. | هذه عادة من الجنوب. | It's a custom from the south. | 🪔
+la diversité | التنوع | diversity | La diversité enrichit une classe. | يغني التنوع الصف. | Diversity enriches a class. | 🌈
+un cliché | فكرة مكرورة | cliché | « Les Français râlent », c'est un cliché. | «الفرنسيون يتذمرون» فكرة مكرورة. | “The French moan” is a cliché. | 📸
+la tolérance | التسامح | tolerance | La tolérance s'apprend tôt. | يُتعلَّم التسامح مبكرًا. | Tolerance is learned early. | 🕊️
+le racisme | العنصرية | racism | Le racisme est puni par la loi. | يعاقب القانون على العنصرية. | Racism is punishable by law. | 🚫
+un ressortissant | مواطن (دولة) | national, citizen | C'est un ressortissant canadien. | هو مواطن كندي. | He's a Canadian national. | 🪪
+se fondre dans | يذوب في | to blend into | Il voulait se fondre dans la foule. | أراد أن يذوب في الحشد. | He wanted to blend into the crowd. | 🫥
+rejeter quelqu'un | ينبذ شخصًا | to reject someone | On ne doit pas rejeter quelqu'un pour son accent. | يجب ألا ننبذ أحدًا بسبب لهجته. | Nobody should be rejected for their accent. | 🙅
+côtoyer | يخالط | to mix with | Elle aime côtoyer des gens de partout. | تحب أن تخالط أناسًا من كل مكان. | She likes mixing with people from all over. | 👥
+natal | مسقط الرأس | native, home | Il revoit son pays natal. | يرى بلده الأم من جديد. | He's seeing his native country again. | 🏡
+métis | مختلط الأصل | of mixed heritage | C'est un artiste métis. | هو فنان مختلط الأصل. | He's an artist of mixed heritage. | 🎭
+* Chaque région a ses {coutumes}. | لكل منطقة عاداتها. | Every region has its customs.
+* Elle a quitté sa ville {natale} à seize ans. | تركت مسقط رأسها في السادسة عشرة. | She left her home town at sixteen.
+* Ces {clichés} m'agacent. | تزعجني هذه الأفكار المكرورة. | These clichés annoy me.
+* Dans ce quartier, on {côtoie} vingt nationalités. | في هذا الحي نخالط عشرين جنسية. | In this neighbourhood you mix with twenty nationalities.
+* Leur {accueil} m'a touché. | أثّر فيّ استقبالهم. | Their welcome touched me.
+* L'association lutte contre le {racisme}. | تحارب الجمعية العنصرية. | The association fights racism.
+
+@lesson G1 | Quoique, quel que soit, si… que | مهما كان، مهما... | Whatever, however
+intro | التنازل بأسلوب رفيع: مهما قال، أيًّا كان السبب، مهما كان ذكيًا. | Elegant concession: whatever he says, whatever the reason, however clever.
+sum | quoique + subjonctif. quoi que tu dises. quel que soit… si grand que ce soit. | quoique + subjonctif. quoi que tu dises. quel que soit… si grand que ce soit.
+# quoique, quoi que | مع أن، مهما | although, whatever
+rule | quoique (كلمة واحدة) = bien que: Quoiqu'il soit jeune، il est sage. | quoique (one word) = bien que: Quoiqu'il soit jeune, il est sage.
+rule | quoi que (كلمتان) = مهما: Quoi que tu dises، je pars. | quoi que (two words) = whatever: Quoi que tu dises, je pars.
+rule | qui que، où que + subjonctif: où que tu ailles = أينما ذهبت. | qui que, où que + subjonctif: où que tu ailles = wherever you go.
+- quoi qu'il fasse | مهما فعل | whatever he does
+- où que j'aille | أينما ذهبت | wherever I go
+- qui que vous soyez | أيًّا كنتم | whoever you are
+- quoi qu'il en soit | على أي حال | be that as it may
+> Où que j'aille, j'emporte cette photo. | أينما ذهبت آخذ هذه الصورة. | Wherever I go, I take this photo.
+> Quoi qu'il en soit, la décision est prise. | على أي حال، القرار اتُّخذ. | Be that as it may, the decision is made.
+? ___ tu fasses, je te soutiendrai. | Quoi que / Quoique / Quel que | مهما فعلت: كلمتان. | Whatever you do: two words.
+? ___ soit fatigué, il travaille. | Quoiqu'il / Quoi qu'il / Quel qu'il | مع أنه: كلمة واحدة. | Although: one word.
+? Où que tu ___, écris-moi. | ailles / vas / iras | où que + subjonctif. | où que + subjonctif.
+? Qui que vous ___, entrez ! | soyez / êtes / serez | qui que + subjonctif. | qui que + subjonctif.
+? Quoi qu'il en ___, nous partons demain. | soit / est / sera | العبارة: quoi qu'il en soit. | The phrase: quoi qu'il en soit.
+? Quoi que tu lui ___, il n'écoute pas. | dises / dis / diras | quoi que + subjonctif. | quoi que + subjonctif.
+# quel que soit, si… que | أيًّا كان، مهما كان | whatever, however
+rule | quel que soit + اسم، مع المطابقة: quelle que soit la raison، quels que soient les risques. | quel que soit + noun, with agreement: quelle que soit la raison, quels que soient les risques.
+rule | si / aussi + صفة + que + subjonctif: Si riche qu'il soit، il est seul. | si / aussi + adjective + que + subjonctif: Si riche qu'il soit, il est seul.
+rule | tout + صفة + que + indicatif: Tout malin qu'il est… | tout + adjective + que + indicative: Tout malin qu'il est…
+- quel que soit le prix | أيًّا كان السعر | whatever the price
+- quelles que soient tes idées | أيًّا كانت أفكارك | whatever your ideas
+- si difficile que ce soit | مهما كان ذلك صعبًا | however difficult it is
+- à tout prix | بأي ثمن | at all costs
+> Quelle que soit ton origine, tu es le bienvenu. | أيًّا كان أصلك فأهلًا بك. | Whatever your origins, you're welcome.
+> Si loin qu'ils habitent, ils viennent à chaque fête. | مهما كانوا بعيدين يأتون إلى كل عيد. | However far away they live, they come to every celebration.
+? ___ que soit la saison, il nage dans le lac. | Quelle / Quel / Quoi | saison مؤنث: quelle. | saison is feminine: quelle.
+? Quels que ___ les problèmes, on trouvera. | soient / sont / soit | جمع + subjonctif. | Plural + subjonctif.
+? Si intelligent qu'il ___, il se trompe. | soit / est / sera | si … que + subjonctif. | si … que + subjonctif.
+? ___ que soit ton choix, je le respecte. | Quel / Quelle / Quoi | choix مذكر: quel. | choix is masculine: quel.
+? Je veux réussir à tout ___. | prix / coup / cas | العبارة: à tout prix. | The phrase: à tout prix.
+? Quelles que soient tes ___, exprime-les. | opinions / avis / choix | مؤنث جمع: opinions. | Feminine plural: opinions.
+
+@lesson G2 | Les relatives composées | جمل وصل متقدمة | Advanced relative clauses
+intro | الشيء الذي من أجله، الطريقة التي بها، وما أفكر فيه: نبني جملًا طويلة بلا أخطاء. | The thing for which, the way in which, what I'm thinking of: building long sentences safely.
+sum | grâce auquel، au cours duquel، ce à quoi، ce pour quoi. dont لا تأتي بعد حرف جر مركب. | grâce auquel, au cours duquel, ce à quoi, ce pour quoi. No dont after a compound preposition.
+# grâce auquel, au cours duquel | الذي بفضله، الذي خلاله | thanks to which, during which
+rule | حرف جر + lequel: grâce à + lequel = grâce auquel. au cours de + lequel = au cours duquel. | preposition + lequel: grâce à + lequel = grâce auquel. au cours de + lequel = au cours duquel.
+rule | لا نقول dont بعد à côté de أو au cours de: la maison à côté de laquelle. | Never dont after à côté de or au cours de: la maison à côté de laquelle.
+- grâce à laquelle | التي بفضلها | thanks to which
+- au cours duquel | الذي خلاله | during which
+- à cause desquels | الذين بسببهم | because of which
+- parmi lesquels | ومن بينهم | among whom
+> C'est l'association grâce à laquelle j'ai appris le français. | هذه الجمعية التي بفضلها تعلمت الفرنسية. | It's the association thanks to which I learned French.
+> Ce fut un voyage au cours duquel il changea de vie. | كانت رحلة غيّر خلالها حياته. | It was a journey during which he changed his life.
+? C'est un ami grâce ___ j'ai trouvé un logement. | auquel / duquel / dont | grâce à + lequel = auquel. | grâce à + lequel = auquel.
+? La réunion au cours ___ il a parlé a duré deux heures. | de laquelle / duquel / dont | réunion مؤنث: de laquelle. | réunion is feminine: de laquelle.
+? Vingt familles, parmi ___ la mienne, sont parties. | lesquelles / lesquels / auxquels | familles مؤنث جمع. | familles is feminine plural.
+? Le parc à côté ___ j'habite est immense. | duquel / dont / auquel | à côté de + lequel = duquel. | à côté de + lequel = duquel.
+? Voici les raisons pour ___ il a fui. | lesquelles / lesquels / dont | raisons مؤنث جمع. | raisons is feminine plural.
+? Le bruit à cause ___ je ne dors pas vient du port. | duquel / auquel / dont | à cause de + lequel = duquel. | à cause de + lequel = duquel.
+# ce à quoi, ce pour quoi | ما ...ـه | what… to, what… for
+rule | ce + حرف جر + quoi: ce à quoi je pense، ce pour quoi il se bat. | ce + preposition + quoi: ce à quoi je pense, ce pour quoi il se bat.
+rule | بعد rien وquelque chose: quelque chose à quoi tenir. مع de: ce dont. | After rien, quelque chose: quelque chose à quoi tenir. With de: ce dont.
+- ce à quoi je m'attends | ما أتوقعه | what I expect
+- ce sur quoi on compte | ما نعتمد عليه | what we rely on
+- ce contre quoi il lutte | ما يحاربه | what he is fighting
+- quelqu'un à qui parler | شخص نتكلم معه | someone to talk to
+> Ce à quoi je tiens le plus, c'est ma liberté. | أكثر ما أتمسك به حريتي. | What I hold dearest is my freedom.
+> Ce n'est pas du tout ce à quoi je m'attendais. | ليس هذا أبدًا ما كنت أتوقعه. | It's not at all what I was expecting.
+? Dis-moi ce ___ quoi tu penses. | à / de / en | penser à: ce à quoi. | penser à: ce à quoi.
+? L'injustice, c'est ce ___ quoi elle se bat. | contre / à / de | ضد: ce contre quoi. | Against: ce contre quoi.
+? C'est ___ j'ai peur. | ce dont / ce à quoi / ce que | avoir peur de: ce dont. | avoir peur de: ce dont.
+? Il me faut quelqu'un à ___ faire confiance. | qui / quoi / lequel | شخص: à qui. | A person: à qui.
+? Ce ___ quoi je compte, c'est ton aide. | sur / à / de | compter sur: ce sur quoi. | compter sur: ce sur quoi.
+? Il n'y a rien à ___ je tienne autant. | quoi / que / qui | بعد rien: à quoi. | After rien: à quoi.
+
+@lesson R1 | La valise de ma grand-mère | حقيبة جدتي | My grandmother's suitcase
+intro | نص شخصي عن حقيبة لم تُفتح قط. ماذا تركت الجدة لأحفادها؟ | A personal text about a suitcase that was never opened. What did the grandmother leave?
+sum | قرأنا نصًا عن الذاكرة والعائلة، وانتبهنا لما يقوله الكاتب وما يسكت عنه. | We read a text on memory and family and noticed what the writer says and leaves unsaid.
+# Sous le lit | تحت السرير | Under the bed
+rule | ابحث عن سبب بقاء الحقيبة جاهزة، وعما تغيّر في النهاية. | Look for why the case stayed packed and what changes at the end.
+- au cas où | تحسبًا | just in case
+- hausser les épaules | يهز كتفيه | to shrug
+- une serrure | قفل | a lock
+- enterrer | يدفن | to bury
+> Ma grand-mère gardait sous son lit une valise toujours prête. | كانت جدتي تحتفظ تحت سريرها بحقيبة جاهزة دائمًا. | Under her bed my grandmother kept a suitcase, always packed.
+> « Au cas où », répondait-elle quand on l'interrogeait. | كانت تجيب حين نسألها: «تحسبًا». | “Just in case,” she would answer when we asked.
+> Elle vivait pourtant à Marseille depuis cinquante-deux ans. | ومع ذلك كانت تعيش في مرسيليا منذ اثنين وخمسين عامًا. | Yet she had been living in Marseille for fifty-two years.
+> Quoi qu'on lui dise, elle refusait de la défaire. | مهما قلنا لها كانت ترفض أن تفرغها. | Whatever we told her, she refused to unpack it.
+> Après sa mort, nous l'avons ouverte. Dedans : une clé, et un peu de terre. | بعد وفاتها فتحناها. في الداخل: مفتاح وقليل من التراب. | After her death we opened it. Inside: a key and a little earth.
+> La maison qu'ouvrait cette clé n'existe plus ; le village non plus. | البيت الذي كان يفتحه هذا المفتاح لم يعد موجودًا، ولا القرية. | The house that key opened no longer exists, nor does the village.
+> Ma fille a planté un figuier dans cette terre. Il pousse, sur un balcon du sixième. | زرعت ابنتي تينة في هذا التراب. وهي تكبر على شرفة في الطابق السادس. | My daughter planted a fig tree in that earth. It's growing on a sixth-floor balcony.
+? La valise était rangée ___. | sous le lit / dans l'armoire / à la gare | sous son lit. | sous son lit.
+? La grand-mère vivait à Marseille depuis ___ ans. | 52 / 42 / 62 | cinquante-deux ans. | cinquante-deux ans.
+? Elle ne voulait pas ___ sa valise. | vider / porter / vendre | refusait de la défaire. | refusait de la défaire.
+? Dans la valise, il y avait une clé et de la ___. | terre / nourriture / monnaie | une clé, et un peu de terre. | une clé, et un peu de terre.
+? Le village d'origine ___. | a disparu / est devenu une ville / est célèbre | n'existe plus ; le village non plus. | n'existe plus ; le village non plus.
+? Le figuier pousse ___. | sur un balcon / au cimetière / dans le village | sur un balcon du sixième. | sur un balcon du sixième.
+# Dire sans dire | نقول من دون أن نقول | Saying without saying
+rule | non plus = ولا أيضًا (بعد النفي). aussi بعد الإثبات. | non plus = neither (after a negative). aussi after a positive.
+rule | الجمل القصيرة تترك للقارئ أن يفهم: Dedans : une clé. | Short sentences let the reader understand: Dedans : une clé.
+- moi non plus | ولا أنا | me neither
+- moi aussi | وأنا أيضًا | me too
+- un symbole de | رمز لـ | a symbol of
+- défaire une valise | يفرغ حقيبة | to unpack a case
+> Je ne connais pas ce pays. – Moi non plus. | لا أعرف هذا البلد. – ولا أنا. | I don't know that country. – Neither do I.
+> Cette clé est le symbole d'une maison perdue. | هذا المفتاح رمز لبيت ضاع. | That key is the symbol of a lost home.
+? Je n'aime pas partir. – Moi ___. | non plus / aussi / oui | بعد النفي: non plus. | After a negative: non plus.
+? J'ai deux passeports. – Moi ___ ! | aussi / non plus / si | بعد الإثبات: aussi. | After a positive: aussi.
+? À l'hôtel, je ___ toujours ma valise tout de suite. | défais / défait / défaire | مع je: je défais. | With je: je défais.
+? L'arbre est ici le ___ des racines. | symbole / cliché / métier | رمز: symbole. | A symbol: symbole.
+? La clé ___ elle parlait est rouillée. | dont / que / qui | parler de: dont. | parler de: dont.
+
+@lesson Q1 | Révision : unité 56 | مراجعة الوحدة 56 | Review: unit 56
+intro | مراجعة الهجرة والهوية وquoi que وجمل الوصل المتقدمة. | Review of migration, identity, quoi que and advanced relatives.
+sum | راجعنا الوحدة 56. التالي: التعليم والتعلم. | Unit 56 reviewed. Next: education and learning.
+words
+# D'ici et d'ailleurs | من هنا ومن هناك | From here and elsewhere
+rule | quoi que = مهما، quoique = مع أن. quel que soit يطابق الاسم. ce à quoi، ce dont. | quoi que = whatever, quoique = although. quel que soit agrees. ce à quoi, ce dont.
+- d'origine étrangère | من أصل أجنبي | of foreign origin
+- la langue maternelle | اللغة الأم | mother tongue
+- à l'étranger | في الخارج | abroad
+- trouver sa place | يجد مكانه | to find one's place
+> Sa langue maternelle est l'arabe, mais elle rêve en français. | لغتها الأم العربية لكنها تحلم بالفرنسية. | Her mother tongue is Arabic, but she dreams in French.
+> Quel que soit le pays, il faut du temps pour trouver sa place. | أيًّا كان البلد، نحتاج وقتًا لنجد مكاننا. | Whatever the country, it takes time to find your place.
+? ___ que soit l'heure, appelle-moi. | Quelle / Quel / Quoi | heure مؤنث: quelle. | heure is feminine: quelle.
+? Il parle deux langues depuis l'enfance : il est ___. | bilingue / natal / déraciné | لغتان: bilingue. | Two languages: bilingue.
+? ___ qu'elle fasse, on la critique. | Quoi / Quoique / Quelle | مهما فعلت: quoi que. | Whatever she does: quoi que.
+? L'accident à cause ___ il boite date de 1990. | duquel / dont / auquel | à cause de + lequel. | à cause de + lequel.
+? Elle est retournée dans son village ___. | natal / natale / métis | village مذكر: natal. | village is masculine: natal.
+? Ce ___ je me souviens, c'est l'odeur du pain. | dont / que / à quoi | se souvenir de: ce dont. | se souvenir de: ce dont.
+? Ils ont ___ la guerre avec leurs trois enfants. | fui / fuit / fuyé | participe: fui. | The participle: fui.
+? Si petite qu'elle ___, cette aide compte. | soit / est / sera | si … que + subjonctif. | si … que + subjonctif.

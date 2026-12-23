@@ -1,0 +1,211 @@
+@unit 11 | المدينة والطريق | The town and directions
+
+@words W1 | أماكن المدينة | Places in town
+la gare | محطة القطار | train station | La gare est à droite. | محطة القطار على اليمين. | The station is on the right. | 🚉
+un arrêt de bus | موقف حافلة | bus stop | Il y a un arrêt de bus ici. | يوجد موقف حافلة هنا. | There is a bus stop here. | 🚏
+une place | ساحة | square | C'est une place très animée. | هذه ساحة مليئة بالحركة. | It's a very lively square. | ⛲
+un pont | جسر | bridge | Le café est après un pont. | المقهى بعد جسر. | The café is after a bridge. | 🌉
+un musée | متحف | museum | Il y a un musée dans cette ville. | يوجد متحف في هذه المدينة. | There is a museum in this town. | 🏛️
+une mosquée | مسجد | mosque | La mosquée est près du marché. | المسجد قرب السوق. | The mosque is near the market. | 🕌
+une église | كنيسة | church | Cette église est ancienne. | هذه الكنيسة قديمة. | This church is old. | ⛪
+la mairie | البلدية | town hall | La mairie est en face du parc. | البلدية مقابل الحديقة. | The town hall is opposite the park. | 🏤
+un parc | حديقة عامة | park | On marche dans un parc. | نمشي في حديقة عامة. | We walk in a park. | 🌳
+la poste | البريد | post office | La poste ferme à cinq heures. | يغلق البريد في الخامسة. | The post office closes at five. | 📮
+un feu | إشارة ضوئية | traffic light | Au feu, tournez à gauche. | عند الإشارة انعطف يسارًا. | At the traffic light, turn left. | 🚦
+un plan | خريطة المدينة | town map | Vous avez un plan de la ville ? | هل عندك خريطة للمدينة؟ | Do you have a map of the town? | 🗺️
+* Où est la {gare}, s'il vous plaît ? | أين محطة القطار من فضلك؟ | Where is the station, please?
+* C'est au bout de la {rue}. | في آخر الشارع. | It's at the end of the street.
+* Le {musée} est fermé le lundi. | المتحف مغلق يوم الاثنين. | The museum is closed on Mondays.
+* Prenez la première rue à {droite}. | خذ أول شارع على اليمين. | Take the first street on the right.
+* C'est à dix minutes à {pied}. | على بعد عشر دقائق مشيًا. | It's ten minutes on foot.
+* Je suis {perdu}, je ne connais pas la ville. | أنا تائه، لا أعرف المدينة. | I'm lost, I don't know the town.
+
+@lesson S1 | Demander son chemin | السؤال عن الطريق | Asking the way
+intro | نسأل عن مكان، ونفهم الاتجاهات، ونشكر. | We ask where a place is, understand directions and say thank you.
+sum | Pardon, je cherche la gare. – Allez tout droit, puis tournez à gauche. | Pardon, je cherche la gare. – Allez tout droit, puis tournez à gauche.
+# Pardon, je cherche la gare. | عفوًا، أبحث عن المحطة | Excuse me, I'm looking for the station
+rule | نبدأ بأدب: Excusez-moi أو Pardon، ثم Je cherche… أو Où est… ? | Start politely: Excusez-moi or Pardon, then Je cherche… or Où est… ?
+rule | للسؤال عن الطريق: Pour aller à la gare, s'il vous plaît ? وعن البعد: C'est loin ? | To ask the way: Pour aller à la gare, s'il vous plaît ? To ask the distance: C'est loin ?
+- Excusez-moi, madame. | عفوًا سيدتي. | Excuse me, madam.
+- Pour aller au musée ? | كيف أصل إلى المتحف؟ | How do I get to the museum?
+- C'est loin ? | هل هو بعيد؟ | Is it far?
+- C'est tout près. | قريب جدًا. | It's very near.
+- Je ne suis pas d'ici. | لست من هنا. | I'm not from here.
+> Excusez-moi, où est la poste ? | عفوًا، أين البريد؟ | Excuse me, where is the post office?
+> Pour aller à la gare, c'est loin ? | للذهاب إلى المحطة، هل هي بعيدة؟ | To get to the station, is it far?
+? ___, monsieur, je cherche la mairie. | Excusez-moi / Au revoir / De rien | نبدأ بـ Excusez-moi. | We start with Excusez-moi.
+? Pour ___ au musée, s'il vous plaît ? | aller / va / allez | بعد pour مصدر. | After pour, an infinitive.
+? C'est ___ ? – Non, à deux minutes. | loin / près / ici | نسأل عن البعد: loin. | To ask if it's far: loin.
+? Désolé, je ne suis pas ___. | d'ici / de ici / ici là | d'ici = من هنا. | d'ici = from here.
+? Merci beaucoup ! – De ___ ! | rien / pas / bien | De rien = عفوًا. | De rien = you're welcome.
+? Pour aller ___ gare ? | à la / au / en | gare مؤنث: à la. | gare is feminine: à la.
+# Allez tout droit ! | اذهب إلى الأمام | Go straight on!
+rule | الأفعال: allez tout droit (إلى الأمام)، tournez (انعطف)، prenez (خذ)، traversez (اعبر). | Verbs: allez tout droit (go straight on), tournez (turn), prenez (take), traversez (cross).
+rule | الترتيب: d'abord (أولًا)، puis / ensuite (ثم)، enfin (أخيرًا). | Order: d'abord (first), puis / ensuite (then), enfin (finally).
+- Allez tout droit. | اذهب إلى الأمام. | Go straight on.
+- Tournez à gauche. | انعطف يسارًا. | Turn left.
+- Prenez la deuxième rue. | خذ الشارع الثاني. | Take the second street.
+- Traversez le pont. | اعبر الجسر. | Cross the bridge.
+- C'est sur votre droite. | على يمينك. | It's on your right.
+> Allez tout droit, puis tournez à droite. | اذهب إلى الأمام ثم انعطف يمينًا. | Go straight on, then turn right.
+> Traversez la place et prenez la rue du marché. | اعبر الساحة وخذ شارع السوق. | Cross the square and take the market street.
+? Allez tout ___ jusqu'au feu. | droit / droite / gauche | tout droit = إلى الأمام. | tout droit = straight on.
+? Tournez ___ gauche. | à / au / en | à gauche. | à gauche.
+? ___ le pont, le musée est de l'autre côté. | Traversez / Tournez / Montez | الجسر نعبره. | We cross a bridge.
+? Prenez la ___ rue à droite, pas la deuxième. | première / premier / un | rue مؤنث: première. | rue is feminine: première.
+? D'abord, allez tout droit. ___, tournez à gauche. | Ensuite / Avant / Jamais | d'abord … ensuite. | d'abord … ensuite.
+? C'est ___ votre droite. | sur / dans / en | sur votre droite. | sur votre droite.
+
+@words W2 | المواصلات | Transport
+le bus | الحافلة | bus | Le bus est en retard. | الحافلة متأخرة. | The bus is late. | 🚌
+le train | القطار | train | Le train part à midi. | القطار يغادر عند الظهر. | The train leaves at noon. | 🚆
+la voiture | السيارة | car | La voiture est devant la maison. | السيارة أمام البيت. | The car is in front of the house. | 🚗
+le vélo | الدراجة | bike | Le vélo est rapide en ville. | الدراجة سريعة في المدينة. | The bike is fast in town. | 🚲
+un avion | طائرة | plane | Il y a un avion à dix heures. | توجد طائرة في العاشرة. | There is a plane at ten. | ✈️
+un taxi | سيارة أجرة | taxi | On prend un taxi ? | نأخذ سيارة أجرة؟ | Shall we take a taxi? | 🚕
+un billet | تذكرة | ticket | Je voudrais un billet pour Lyon. | أريد تذكرة إلى ليون. | I'd like a ticket to Lyon. | 🎫
+un quai | رصيف القطار | platform | Le train est sur un autre quai. | القطار على رصيف آخر. | The train is on another platform. | 🛤️
+prendre | يأخذ، يركب | to take | Tu peux prendre le bus. | يمكنك أن تركب الحافلة. | You can take the bus. | 👉
+partir | يغادر | to leave | Nous devons partir. | يجب أن نغادر. | We have to leave. | 🛫
+descendre | ينزل | to get off | Je vais descendre ici. | سأنزل هنا. | I'm going to get off here. | ⬇️
+rapide | سريع | fast | Le métro est rapide. | المترو سريع. | The underground is fast. | ⚡
+* Je vais au travail en {bus}. | أذهب إلى العمل بالحافلة. | I go to work by bus.
+* Le {train} pour Paris part du quai deux. | القطار إلى باريس يغادر من الرصيف الثاني. | The train to Paris leaves from platform two.
+* Un {aller-retour} pour Nice, s'il vous plaît. | تذكرة ذهاب وإياب إلى نيس من فضلك. | A return ticket to Nice, please.
+* Vous {descendez} au prochain arrêt ? | هل تنزل في الموقف القادم؟ | Are you getting off at the next stop?
+* Nous allons à l'école à {pied}. | نذهب إلى المدرسة مشيًا. | We walk to school.
+* Le bus {part} dans cinq minutes. | الحافلة تغادر بعد خمس دقائق. | The bus leaves in five minutes.
+
+@lesson G1 | Prendre et les verbes en -re | prendre وأفعال -re | prendre and -re verbs
+intro | prendre (يأخذ) فعل نستعمله للمواصلات والأكل. ومعه نتعلم أفعالًا تنتهي بـ -re مثل attendre. | prendre (to take) is used for transport and food. With it we learn -re verbs like attendre.
+sum | je prends، il prend، nous prenons، ils prennent / j'attends، il attend، nous attendons. | je prends, il prend, nous prenons, ils prennent / j'attends, il attend, nous attendons.
+# Je prends le train. | آخذ القطار | I take the train
+rule | prendre: je prends، tu prends، il prend، nous prenons، vous prenez، ils prennent. | prendre: je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent.
+rule | مثله: apprendre (يتعلّم) وcomprendre (يفهم). | Just like it: apprendre (to learn) and comprendre (to understand).
+rule | المواصلات بـ en: en bus، en train، en voiture. لكن: à pied، à vélo. | Transport with en: en bus, en train, en voiture. But: à pied, à vélo.
+- je prends | آخذ | I take
+- il prend | هو يأخذ | he takes
+- nous prenons | نأخذ | we take
+- ils prennent | هم يأخذون | they take
+- J'apprends le français. | أتعلّم الفرنسية. | I'm learning French.
+- à pied | مشيًا | on foot
+> Je prends le métro tous les matins. | آخذ المترو كل صباح. | I take the underground every morning.
+> Mes voisins apprennent l'arabe. | جيراني يتعلمون العربية. | My neighbours are learning Arabic.
+? Je ___ un taxi. | prends / prend / prendre | je prends. | je prends.
+? Nous ___ le bus. | prenons / prendons / prennent | nous prenons بلا d. | nous prenons, no d.
+? Ils ___ le train de huit heures. | prennent / prenent / prend | ils prennent بـ nn. | ils prennent with nn.
+? Tu ___ l'espagnol ? | apprends / apprend / apprenez | tu apprends. | tu apprends.
+? Je vais au travail ___ voiture. | en / à / par la | en voiture. | en voiture.
+? Les enfants vont à l'école ___ pied. | à / en / au | à pied. | à pied.
+# J'attends le bus. | أنتظر الحافلة | I'm waiting for the bus
+rule | أفعال -re: attendre ← j'attends، tu attends، il attend، nous attendons، vous attendez، ils attendent. | -re verbs: attendre → j'attends, tu attends, il attend, nous attendons, vous attendez, ils attendent.
+rule | مثلها: descendre (ينزل)، vendre (يبيع)، répondre (يجيب)، perdre (يخسر). | The same: descendre (get off), vendre (sell), répondre (answer), perdre (lose).
+rule | attendre بلا حرف جر: J'attends le bus. لا نقول attendre pour. | attendre needs no preposition: J'attends le bus, not “attendre pour”.
+- j'attends | أنتظر | I wait
+- il attend | هو ينتظر | he waits
+- vous descendez | تنزلون | you get off
+- ils vendent | هم يبيعون | they sell
+- elle répond | هي تجيب | she answers
+> Nous attendons le train depuis une heure. | ننتظر القطار منذ ساعة. | We've been waiting for the train for an hour.
+> Ce magasin vend des vélos. | هذا المحل يبيع الدراجات. | This shop sells bikes.
+? J'___ mon frère devant la gare. | attends / attend / attendent | j'attends. | j'attends.
+? Elle ___ du bus. | descend / descends / descendent | elle descend بلا s. | elle descend, no s.
+? Vous ___ des billets ici ? | vendez / vendent / vends | vous vendez. | vous vendez.
+? Il ne ___ pas au téléphone. | répond / réponds / répondre | il répond. | il répond.
+? Tu attends ___ ? | le bus / pour le bus / au bus | attendre بلا حرف جر. | attendre takes no preposition.
+? Les clients ___ devant le magasin. | attendent / attend / attendez | ils attendent. | ils attendent.
+
+@lesson G2 | Venir de, partir, aller à | من وإلى: venir وpartir وaller | From and to: venir, partir, aller
+intro | نعبّر عن الحركة: أذهب إلى، آتي من، أغادر. وننتبه إلى à وde مع أداة التعريف. | We talk about movement: going to, coming from, leaving. Watch à and de with the article.
+sum | aller à + le = au. venir de + le = du. partir: je pars، il part، nous partons. | aller à + le = au. venir de + le = du. partir: je pars, il part, nous partons.
+# Je viens du marché. | آتي من السوق | I'm coming from the market
+rule | venir: je viens، tu viens، il vient، nous venons، vous venez، ils viennent. | venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent.
+rule | de + le = du: Je viens du travail. de + les = des. لكن: de la gare، de l'école. | de + le = du: Je viens du travail. de + les = des. But: de la gare, de l'école.
+- je viens | آتي | I come
+- nous venons | نأتي | we come
+- ils viennent | هم يأتون | they come
+- du bureau | من المكتب | from the office
+- de la bibliothèque | من المكتبة | from the library
+- des magasins | من المحلات | from the shops
+> Elle vient de l'école à trois heures. | تأتي من المدرسة في الثالثة. | She comes from school at three.
+> Mes cousins viennent des États-Unis. | أولاد عمي قادمون من الولايات المتحدة. | My cousins come from the United States.
+? Je viens ___ travail. | du / de / au | de + le = du. | de + le = du.
+? Il vient ___ gare. | de la / du / à la | gare مؤنث: de la. | gare is feminine: de la.
+? Ils ___ de Tunis. | viennent / vient / venent | ils viennent. | ils viennent.
+? Nous ___ du cinéma. | venons / viennons / venez | nous venons. | nous venons.
+? Vous venez ___ ? | de l'université / de la université / du université | قبل حرف علة: de l'. | Before a vowel: de l'.
+? Je vais ___ marché et je reviens. | au / du / de la | الذهاب إلى: au. | Going to: au.
+# Le train part à midi. | القطار يغادر ظهرًا | The train leaves at noon
+rule | partir: je pars، tu pars، il part، nous partons، vous partez، ils partent. | partir: je pars, tu pars, il part, nous partons, vous partez, ils partent.
+rule | مثله: sortir (يخرج) وdormir (ينام): je sors، je dors. | Like it: sortir (to go out) and dormir (to sleep): je sors, je dors.
+rule | partir à / pour + مكان: Je pars à Aqaba demain. | partir à / pour + place: Je pars à Aqaba demain.
+- je pars | أغادر | I leave
+- il part | هو يغادر | he leaves
+- nous partons | نغادر | we leave
+- elle sort | هي تخرج | she goes out
+- je dors | أنام | I sleep
+> Nous partons en vacances vendredi. | نسافر في إجازة يوم الجمعة. | We're going on holiday on Friday.
+> Le bébé dort dans la voiture. | الطفل ينام في السيارة. | The baby is sleeping in the car.
+? Je ___ demain matin. | pars / part / partir | je pars. | je pars.
+? Le bus ___ à six heures. | part / pars / partent | il part. | il part.
+? Vous ___ quand ? | partez / partent / partons | vous partez. | vous partez.
+? Nous ___ ce soir avec des amis. | sortons / sortent / sort | nous sortons. | nous sortons.
+? Tu ___ bien la nuit ? | dors / dort / dormir | tu dors. | tu dors.
+? Ils ___ en train. | partent / part / partez | ils partent. | ils partent.
+
+@lesson R1 | Lecture : Une journée à Jérash | نص للقراءة: يوم في جرش | Reading: A day in Jerash
+intro | كلير تزور جرش مع لينا وتكتب عن الطريق والآثار. | Claire visits Jerash with Lina and writes about the way there and the ruins.
+sum | فهمنا نص الرحلة، وصرنا نصف طريقًا من البداية إلى النهاية. | We understood the trip and can describe a route from start to finish.
+# Le voyage de Claire | رحلة كلير | Claire's trip
+rule | اقرأ وارسم الطريق: من أين تبدأ كلير؟ وماذا تأخذ؟ وأين تنتهي؟ | Read and draw the route: where does Claire start, what does she take, where does she end up?
+- les ruines | الآثار | the ruins
+- une colonne | عمود | a column
+- le guide | المرشد | the guide
+- le coucher du soleil | غروب الشمس | the sunset
+> Aujourd'hui, je vais à Jérash avec mon amie Lina. | اليوم أذهب إلى جرش مع صديقتي لينا. | Today I'm going to Jerash with my friend Lina.
+> Nous prenons le bus à la gare du Nord, à Amman. | نركب الحافلة من محطة الشمال في عمّان. | We take the bus at the North Station in Amman.
+> Le bus part à neuf heures et nous arrivons une heure après. | تغادر الحافلة في التاسعة ونصل بعد ساعة. | The bus leaves at nine and we arrive an hour later.
+> On traverse une grande place et on voit des centaines de colonnes ! | نعبر ساحة كبيرة ونرى مئات الأعمدة! | We cross a big square and see hundreds of columns!
+> Le guide parle bien français et il connaît toute l'histoire. | المرشد يتكلم الفرنسية جيدًا ويعرف التاريخ كله. | The guide speaks good French and knows the whole history.
+> Nous attendons le coucher du soleil, puis nous rentrons en taxi. | ننتظر غروب الشمس، ثم نعود بسيارة أجرة. | We wait for the sunset, then go home by taxi.
+? Claire va à Jérash avec ___. | Lina / Omar / sa sœur | avec mon amie Lina. | avec mon amie Lina.
+? Elles prennent ___ à Amman. | le bus / le train / un taxi | Nous prenons le bus. | Nous prenons le bus.
+? Le bus part à ___ heures. | neuf / dix / huit | Le bus part à neuf heures. | Le bus part à neuf heures.
+? Le voyage dure ___. | une heure / deux heures / dix minutes | nous arrivons une heure après. | nous arrivons une heure après.
+? Le guide parle ___. | français / anglais / espagnol | Le guide parle bien français. | Le guide parle bien français.
+? Elles rentrent en ___. | taxi / bus / train | nous rentrons en taxi. | nous rentrons en taxi.
+# Raconter un trajet | وصف طريق | Describing a journey
+rule | نرتّب بـ d'abord، puis، après، enfin. | We put things in order with d'abord, puis, après, enfin.
+rule | connaître = يعرف شخصًا أو مكانًا: Je connais Paris. savoir = يعرف معلومة. | connaître = to know a person or place: Je connais Paris. savoir = to know a fact.
+- d'abord | أولًا | first
+- puis | ثم | then
+- enfin | أخيرًا | finally
+- Je connais ce musée. | أعرف هذا المتحف. | I know this museum.
+> D'abord, nous prenons le bus, puis le métro. | أولًا نأخذ الحافلة ثم المترو. | First we take the bus, then the underground.
+> Je ne connais pas cette rue. | لا أعرف هذا الشارع. | I don't know this street.
+? Tu ___ Paris ? – Oui, j'habite à Paris. | connais / sais / connaît | مكان: connaître. | A place: connaître.
+? D'abord, on mange, ___ on visite le musée. | puis / après de / jamais | d'abord … puis. | d'abord … puis.
+? Nous ___ une heure après. | arrivons / arrivez / arrivent | nous arrivons. | nous arrivons.
+? On ___ la place et on tourne à droite. | traverse / traversons / traverses | on traverse. | on traverse.
+? Je ne ___ pas où est la gare. | sais / connais / sait | معلومة (أين): savoir. | A fact (where): savoir.
+
+@lesson Q1 | Révision : unité 11 | مراجعة الوحدة 11 | Review: unit 11
+intro | مراجعة أماكن المدينة والاتجاهات، وprendre وvenir وpartir. | Review of places in town, directions, and prendre, venir, partir.
+sum | راجعنا الوحدة 11. التالي: الروتين اليومي والأفعال المنعكسة. | Unit 11 reviewed. Next: daily routine and reflexive verbs.
+words
+# En ville | في المدينة | In town
+rule | إلى: au، à la، à l'. من: du، de la، de l'. والوسيلة: en bus، à pied. | To: au, à la, à l'. From: du, de la, de l'. Means: en bus, à pied.
+- Je vais à la poste. | أذهب إلى البريد. | I'm going to the post office.
+- Je viens de la poste. | آتي من البريد. | I'm coming from the post office.
+- en avion | بالطائرة | by plane
+- tout droit | إلى الأمام | straight on
+> Prenez la première rue à gauche après le feu. | خذ أول شارع على اليسار بعد الإشارة. | Take the first street on the left after the traffic light.
+> Il attend sa femme devant le musée. | هو ينتظر زوجته أمام المتحف. | He is waiting for his wife in front of the museum.
+? Vous ___ le bus ou le métro ? | prenez / prennez / prendez | vous prenez. | vous prenez.
+? Tournez à ___ au feu. | droite / droit / tout | à droite. | à droite.
+? Elle vient ___. | de l'hôpital / du hôpital / de la hôpital | قبل h: de l'. | Before h: de l'.
+? Nous ___ le bus depuis dix minutes ! | attendons / attendez / attendent | nous attendons. | nous attendons.
+? On va à Paris ___ avion. | en / à / dans | en avion. | en avion.
+? Le train pour Lyon ___ dans cinq minutes. | part / pars / partir | il part. | il part.
+? La mairie ? C'est tout ___, à deux minutes. | près / loin / droite | دقيقتان = قريب. | Two minutes = near.
+? Mes parents ___ de Marseille. | viennent / vient / venons | ils viennent. | ils viennent.

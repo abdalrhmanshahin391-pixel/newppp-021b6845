@@ -5,6 +5,7 @@ import {
   FlashcardsCardArt,
   LectureCardArt,
   LessonsCardArt,
+  RepeatCardArt,
   SharedCardArt,
   SpacesCardArt,
   TalkCardArt,
@@ -80,6 +81,7 @@ function buildSections(chips: { flashcards: Bi | null; lessons: Bi | null }): Se
       title: { en: "Study and plan with your own material", ar: "ادرس ونظّم وقتك بمادتك الخاصة" },
       rows: [
         { ...rowOf(tool("flashcards")), chip: chips.flashcards },
+        rowOf(tool("shadowing")),
         rowOf(tool("lecture-lab")),
         rowOf(tool("todo")),
         rowOf(tool("exams")),
@@ -151,6 +153,7 @@ const PLAY: Record<string, Play> = {
     line: { en: "Short lessons with clear goals.", ar: "دروس قصيرة بأهداف واضحة." },
   },
   flashcards: { Art: FlashcardsCardArt, go: { en: "Study", ar: "ادرس" } },
+  shadowing: { Art: RepeatCardArt, go: { en: "Practise", ar: "تدرّب" } },
   "lecture-lab": { Art: LectureCardArt, go: { en: "Start", ar: "ابدأ" } },
   todo: { Art: TodoCardArt, go: { en: "Plan", ar: "خطّط" } },
   exams: { Art: ExamsCardArt, go: { en: "Open", ar: "افتح" } },

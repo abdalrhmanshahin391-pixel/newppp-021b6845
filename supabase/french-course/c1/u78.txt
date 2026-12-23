@@ -1,0 +1,206 @@
+@unit 78 | الفضاء والحدود | Space and frontiers
+
+@words W1 | نحو النجوم | Towards the stars
+une navette spatiale | مكوك فضائي | space shuttle | Une navette spatiale décolle ce soir. | ينطلق مكوك فضائي هذا المساء. | A space shuttle takes off tonight. | 🚀
+un astre | جرم سماوي | celestial body | Le Soleil est un astre ordinaire. | الشمس جرم سماوي عادي. | The Sun is an ordinary star. | ☀️
+l'apesanteur | انعدام الوزن | weightlessness | Le corps s'habitue à l'apesanteur. | يعتاد الجسم انعدام الوزن. | The body gets used to weightlessness. | 🧑‍🚀
+une orbite | مدار | orbit | Le satellite suit une orbite basse. | يتبع القمر الصناعي مدارًا منخفضًا. | The satellite follows a low orbit. | 🛰️
+un trou noir | ثقب أسود | black hole | Rien ne sort d'un trou noir. | لا شيء يخرج من ثقب أسود. | Nothing escapes from a black hole. | ⚫
+une sonde | مسبار | probe | Une sonde photographie Mars. | يصوّر مسبار المريخ. | A probe is photographing Mars. | 📡
+l'infini | اللانهاية | infinity | Il a le vertige devant l'infini. | يصيبه الدوار أمام اللانهاية. | Infinity makes him dizzy. | ♾️
+graviter autour de | يدور حول | to orbit, to revolve around | On voit la Lune graviter autour de la Terre. | نرى القمر يدور حول الأرض. | We see the Moon revolving around the Earth. | 🌙
+arpenter | يجوب، يقيس بخطاه | to stride across, to survey | Un robot va arpenter la planète rouge. | سيجوب روبوت الكوكب الأحمر. | A robot will roam the red planet. | 🤖
+s'aventurer | يغامر بالذهاب | to venture | Qui osera s'aventurer aussi loin ? | من سيجرؤ على الذهاب إلى هذا البعد؟ | Who will dare to venture so far? | 🧭
+incommensurable | لا يُقاس | immeasurable | L'univers semble incommensurable. | يبدو الكون لا يُقاس. | The universe seems immeasurable. | 🌌
+habité | مأهول | crewed, inhabited | C'est le premier vol habité. | هذه أول رحلة مأهولة. | It's the first crewed flight. | 👩‍🚀
+* Il {arpente} sa chambre en réfléchissant. | يجوب غرفته وهو يفكر. | He paces his room, thinking.
+* Elle s'est {aventurée} seule dans la grotte. | غامرت وحدها بالدخول إلى الكهف. | She ventured into the cave alone.
+* La {sonde} a envoyé un dernier signal. | أرسل المسبار إشارة أخيرة. | The probe sent a last signal.
+* La {navette spatiale} n'est plus qu'un point. | لم يعد المكوك سوى نقطة. | The space shuttle is now just a dot.
+* Deux lunes {gravitent} autour de Mars. | يدور قمران حول المريخ. | Two moons orbit Mars.
+* Cette île n'est pas {habitée}. | هذه الجزيرة ليست مأهولة. | This island is uninhabited.
+
+@lesson S1 | Vulgariser une découverte | تبسيط اكتشاف علمي | Explaining a discovery simply
+intro | نشرح فكرة علمية لطفل أو لجمهور واسع: صورة، مقارنة، سؤال. | Explaining science to a child or a wide audience: a picture, a comparison, a question.
+sum | Imaginez que… / Pour donner un ordre d'idée… / Autrement dit… | Imaginez que… / Pour donner un ordre d'idée… / Autrement dit…
+# Faire image | نصنع صورة | Painting a picture
+rule | Imaginez que la Terre soit une cerise. C'est un peu comme si + imparfait. | Imaginez que la Terre soit une cerise. C'est un peu comme si + imparfait.
+rule | نعيد الصياغة: Autrement dit… En clair… Pour faire simple… | Rephrase: Autrement dit… En clair… Pour faire simple…
+- pour donner un ordre d'idée | لإعطاء فكرة عن الحجم | to give you a rough idea
+- en clair | بوضوح | in plain terms
+- à l'échelle de | على مقياس | on the scale of
+- se figurer | يتخيل | to picture
+- à des années-lumière | على بعد سنوات ضوئية | light years away
+> C'est comme si l'on cherchait une aiguille dans une botte de foin. | كأننا نبحث عن إبرة في كومة قش. | It's like looking for a needle in a haystack.
+> À l'échelle de l'univers, nous sommes un grain de sable. | على مقياس الكون نحن حبة رمل. | On the scale of the universe, we're a grain of sand.
+? C'est un peu comme si on ___ dans le vide. | nageait / nage / nagera | comme si + imparfait. | comme si + imparfait.
+? Pour donner un ___ d'idée : c'est dix fois Paris. | ordre / ordinaire / objet | العبارة: un ordre d'idée. | The phrase: un ordre d'idée.
+? Imaginez que la Lune ___ une bille. | soit / sera / était | imaginer que (فرضية) + subjonctif. | imaginer que (hypothesis) + subjonctif.
+? À l'___ humaine, c'est très long. | échelle / étage / école | على مقياس: à l'échelle. | On a scale: à l'échelle.
+? En ___ : l'étoile est morte. | clair / claire / clarté | العبارة: en clair. | The phrase: en clair.
+? On cherche une ___ dans une botte de foin. | aiguille / épingle / clé | العبارة ثابتة. | A fixed phrase.
+# Tenir son public | نحافظ على انتباه الجمهور | Holding your audience
+rule | سؤال مباشر: Vous êtes-vous déjà demandé pourquoi la nuit est noire ? | A direct question: Vous êtes-vous déjà demandé pourquoi la nuit est noire ?
+rule | نعترف بالحدود: En l'état actuel des connaissances، on ignore… | Admit the limits: En l'état actuel des connaissances, on ignore…
+- en l'état actuel des choses | في الوضع الحالي | as things stand
+- lever le voile sur | يكشف سر | to lift the veil on
+- une piste | خيط، اتجاه بحث | a lead
+- dépasser l'entendement | يفوق الفهم | to defy understanding
+> Cette sonde lèvera peut-être le voile sur l'origine de l'eau. | ربما يكشف هذا المسبار سر أصل الماء. | This probe may lift the veil on where water came from.
+> Ces distances dépassent l'entendement. | هذه المسافات تفوق الفهم. | These distances defy understanding.
+? On a levé le ___ sur ce mystère. | voile / vol / volet | العبارة: lever le voile. | The phrase: lever le voile.
+? En l'état ___ des connaissances, c'est impossible. | actuel / actuelle / actif | état مذكر: actuel. | état is masculine: actuel.
+? Vous êtes-vous déjà ___ pourquoi le ciel est bleu ? | demandé / demandés / demander | se demander: المفعول غير مباشر، لا مطابقة. | se demander: indirect object, no agreement.
+? Cette idée dépasse l'___. | entendement / entente / entendre | العبارة: dépasser l'entendement. | The phrase: dépasser l'entendement.
+? Les chercheurs suivent une nouvelle ___. | piste / poste / peste | اتجاه بحث: une piste. | A lead: une piste.
+? On ___ encore ce qu'il y avait avant. | ignore / ignorent / ignorer | لا نعرف: on ignore. | We don't know: on ignore.
+
+@words W2 | حدود وتخوم | Borders and limits
+un explorateur | مستكشف | explorer | Cet explorateur a disparu en mer. | اختفى هذا المستكشف في البحر. | That explorer was lost at sea. | 🗺️
+une terre inconnue | أرض مجهولة | unknown land | Ils ont touché une terre inconnue. | وصلوا إلى أرض مجهولة. | They reached an unknown land. | 🏞️
+les confins | أقاصي | far reaches | La sonde explore les confins du système solaire. | يستكشف المسبار أقاصي المجموعة الشمسية. | The probe is exploring the far reaches of the solar system. | 🌵
+un copilote | مساعد طيار | co-pilot | Un copilote prend le relais la nuit. | يتولى مساعد الطيار القيادة ليلًا. | A co-pilot takes over at night. | 👨‍✈️
+une épopée | ملحمة | epic | Ce voyage fut une épopée. | كانت هذه الرحلة ملحمة. | That voyage was an epic. | ⛵
+la démesure | المبالغة المفرطة | excess, hubris | La démesure perd les héros. | الإفراط يهلك الأبطال. | Hubris is the undoing of heroes. | 🗼
+repousser les limites | يتجاوز الحدود | to push back the limits | L'homme veut toujours repousser les limites. | يريد الإنسان دائمًا تجاوز الحدود. | People always want to push back the limits. | 🏋️
+sillonner | يجوب طولًا وعرضًا | to criss-cross | Elle a passé un an à sillonner l'Asie. | أمضت سنة تجوب آسيا. | She spent a year criss-crossing Asia. | 🛤️
+convoiter | يطمع في | to covet | Beaucoup vont convoiter ces métaux. | سيطمع كثيرون في هذه المعادن. | Many will covet these metals. | 💎
+hostile | معادٍ، قاسٍ | hostile | Mars est un milieu hostile. | المريخ بيئة قاسية. | Mars is a hostile environment. | 🥶
+téméraire | متهور في شجاعته | reckless, daring | Ce pilote est téméraire. | هذا الطيار متهور. | This pilot is reckless. | 🪂
+viable | قابل للحياة | viable | Le projet n'est pas viable. | المشروع غير قابل للحياة. | The project isn't viable. | 🌱
+* Il a {sillonné} les mers pendant trente ans. | جاب البحار ثلاثين سنة. | He sailed the seas for thirty years.
+* Cette terre est {convoitée} par deux pays. | يطمع بلدان في هذه الأرض. | Two countries covet this land.
+* Le {copilote} a gardé son calme. | حافظ مساعد الطيار على هدوئه. | The co-pilot kept calm.
+* Une solution {viable} existe. | يوجد حل قابل للتطبيق. | There is a workable solution.
+* Il est courageux, mais pas {téméraire}. | هو شجاع لكنه ليس متهورًا. | He's brave, but not reckless.
+* La foule était {hostile} au ministre. | كان الجمهور معاديًا للوزير. | The crowd was hostile to the minister.
+
+@lesson G1 | La comparaison avancée | المقارنة المتقدمة | Advanced comparison
+intro | d'autant moins que، autant… autant، tel… que: مقارنات تبني حجة كاملة. | d'autant moins que, autant… autant, tel… que: comparisons that carry an argument.
+sum | plus … plus، moins … moins. d'autant plus que. autant … autant. tel … que. de loin le plus. | plus … plus, moins … moins. d'autant plus que. autant … autant. tel … que. de loin le plus.
+# Deux choses qui varient ensemble | شيئان يتغيران معًا | Two things changing together
+rule | plus … (et) plus / moins …: Plus on monte، plus il fait froid. بلا que وبلا le. | plus … (et) plus / moins …: Plus on monte, plus il fait froid. No que, no le.
+rule | d'autant plus / moins … que = خصوصًا / أقل لأن: Il est d'autant plus fier qu'il a réussi seul. | d'autant plus / moins … que = all the more / less … because: Il est d'autant plus fier qu'il a réussi seul.
+rule | autant X …، autant Y … = بقدر ما … بقدر ما … | autant X …, autant Y … = X is as … as Y is …
+- d'autant moins que | أقل، خصوصًا لأن | all the less because
+- à mesure égale | بالقدر نفسه | in equal measure
+- de plus en plus | أكثر فأكثر | more and more
+- autant dire que | كأننا نقول إن | you might as well say
+> Plus on s'éloigne, plus la Terre paraît fragile. | كلما ابتعدنا بدت الأرض أكثر هشاشة. | The further we go, the more fragile the Earth looks.
+> Il a d'autant moins peur qu'il ignore le danger. | خوفه أقل لأنه يجهل الخطر. | He's all the less afraid because he doesn't know the danger.
+? Plus il lit, ___ il doute. | plus / le plus / tant | plus … plus بلا que. | plus … plus, no que.
+? Il est d'___ plus triste qu'il était seul. | autant / autre / avant | العبارة: d'autant plus que. | The phrase: d'autant plus que.
+? ___ le jour est chaud, autant la nuit est glaciale. | Autant / Aussi / Plus | autant … autant … للتقابل. | autant … autant … for a contrast.
+? Moins tu dors, ___ tu travailles bien. | moins / le moins / tant | moins … moins. | moins … moins.
+? J'y tiens d'autant plus ___ c'est un cadeau. | que / parce que / car | d'autant plus … que. | d'autant plus … que.
+? Il reste un euro : ___ dire que c'est fini ! | autant / aussi / tant | العبارة: autant dire que. | The phrase: autant dire que.
+# Tel, pareil, sans égal | مثل وبلا نظير | Like, alike, unequalled
+rule | tel que = مثل، كما: Un homme tel que lui. tel quel = كما هو: Je l'ai laissé tel quel. | tel que = such as, as: Un homme tel que lui. tel quel = as it is: Je l'ai laissé tel quel.
+rule | التقوية: de loin le plus…، on ne peut plus clair، bien plus، nettement moins. | Boosting: de loin le plus…, on ne peut plus clair, bien plus, nettement moins.
+rule | plus … que je ne pensais: ne زائدة. sans pareil = لا مثيل له. | plus … que je ne pensais: extra ne. sans pareil = unequalled.
+- tel quel | كما هو | as it is
+- sans pareil | لا مثيل له | without equal
+- on ne peut plus simple | في غاية البساطة | as simple as can be
+- nettement | بوضوح، بكثير | distinctly, much
+> Les photos ont été publiées telles quelles. | نُشرت الصور كما هي. | The photos were published just as they were.
+> C'est de loin la planète la plus étudiée. | هو بفارق كبير أكثر كوكب مدروس. | It's by far the most studied planet.
+? Laisse la chambre ___, ne range rien. | telle quelle / tel quel / telles quelles | chambre مؤنث مفرد. | chambre is feminine singular.
+? C'est on ne peut ___ clair. | plus / mieux / tant | العبارة: on ne peut plus. | The phrase: on ne peut plus.
+? C'est ___ loin le meilleur. | de / à / en | العبارة: de loin. | The phrase: de loin.
+? C'est plus grave que je ne ___. | pensais / pense pas / penser | مع ne الزائدة بلا pas. | With the extra ne and no pas.
+? Un courage sans ___. | pareil / même / tel | لا مثيل له: sans pareil. | Without equal: sans pareil.
+? Des amis ___ que toi sont rares. | tels / tel / telles | amis مذكر جمع: tels. | amis is masculine plural: tels.
+
+@lesson G2 | Quantités et approximations | الكميات والتقريب | Quantities and rough figures
+intro | une bonne centaine، à peu de chose près، la plupart: نقيس بلا حاسبة. | une bonne centaine, à peu de chose près, la plupart: measuring without a calculator.
+sum | une centaine de، quelque، dans les، à peine، près de. la plupart des + فعل جمع. | une centaine de, quelque, dans les, à peine, près de. la plupart des + plural verb.
+# Donner un chiffre à peu près | رقم تقريبي | Giving a rough figure
+rule | -aine = نحو: une centaine، une trentaine de. quelque (بلا s) + رقم = نحو: quelque deux cents. | -aine = about: une centaine, une trentaine de. quelque (no s) + number = some: quelque deux cents.
+rule | أقل بقليل: près de، pas loin de. أكثر بقليل: un peu plus de، une bonne centaine. | Just under: près de, pas loin de. Just over: un peu plus de, une bonne centaine.
+rule | dans les = حوالي: Il a dans les quarante ans. à peine = بالكاد. | dans les = around: Il a dans les quarante ans. à peine = barely.
+- à peu de chose près | تقريبًا بالضبط | more or less exactly
+- à vue de nez | بالتقدير السريع | at a rough guess
+- une bonne heure | ساعة وأكثر | a good hour
+- tout au plus | على الأكثر | at the very most
+> Le voyage durerait quelque sept mois. | تستغرق الرحلة نحو سبعة أشهر. | The journey would take some seven months.
+> À vue de nez, il y a deux cents personnes. | بالتقدير السريع يوجد مئتا شخص. | At a rough guess, there are two hundred people.
+? Une ___ d'étoiles sont visibles. | centaine / centième / cent | حوالي مئة: une centaine. | About a hundred: une centaine.
+? Ils étaient ___ trois mille. | quelque / quelques / quel que | نحو + رقم: quelque بلا s. | About + number: quelque, no s.
+? Il doit avoir dans ___ soixante ans. | les / des / ses | العبارة: dans les. | The phrase: dans les.
+? Ça coûte dix euros tout au ___. | plus / pire / mieux | على الأكثر: tout au plus. | At most: tout au plus.
+? On a marché une ___ heure : une heure dix. | bonne / petite / demi | أكثر من ساعة: une bonne heure. | Over an hour: une bonne heure.
+? C'est juste, à peu de ___ près. | chose / rien / cas | العبارة: à peu de chose près. | The phrase: à peu de chose près.
+# Quel accord ? | أي مطابقة؟ | Which agreement?
+rule | la plupart des + اسم + فعل جمع: La plupart des gens savent. | la plupart des + noun + plural verb: La plupart des gens savent.
+rule | beaucoup de، peu de، nombre de: الفعل يتبع الاسم. plus d'un: فعل مفرد. moins de deux: جمع. | beaucoup de, peu de, nombre de: the verb follows the noun. plus d'un: singular. moins de deux: plural.
+rule | un des … qui + جمع: C'est un des hommes qui ont marché sur la Lune. | un des … qui + plural: C'est un des hommes qui ont marché sur la Lune.
+- nombre de | عدد كبير من | a good many
+- plus d'un | أكثر من واحد | more than one
+- bon nombre d'entre eux | كثير منهم | a good many of them
+- la moitié d'entre nous | نصفنا | half of us
+> Plus d'un rêveur a levé les yeux ce soir-là. | رفع أكثر من حالم عينيه تلك الليلة. | More than one dreamer looked up that night.
+> La plupart des satellites sont inutilisés. | معظم الأقمار الصناعية غير مستعملة. | Most satellites are out of use.
+? La plupart des étoiles ___ plus vieilles que nous. | sont / est / soit | la plupart des + جمع. | la plupart des + plural.
+? Plus d'un savant ___ cette erreur. | a fait / ont fait / avons fait | plus d'un + فعل مفرد. | plus d'un + singular verb.
+? Peu de gens ___ la réponse. | connaissent / connaît / connais | gens جمع. | gens is plural.
+? Moins de deux heures ___ écoulées. | se sont / s'est / s'ont | moins de deux + جمع. | moins de deux + plural.
+? C'est un des livres qui m'___ marqué. | ont / a / est | un des … qui + جمع. | un des … qui + plural.
+? Bon nombre d'___ eux sont partis. | entre / en / après | العبارة: bon nombre d'entre eux. | The phrase: bon nombre d'entre eux.
+
+@lesson R1 | Le facteur de Mars | ساعي بريد المريخ | The postman of Mars
+intro | خيال علمي هادئ: كيف تصل رسالة تحتاج إلى أشهر؟ | Gentle science fiction: how do you deliver a letter that takes months?
+sum | قرأنا قصة عن المسافة، ورأينا أن أبعد مسافة ليست في الفضاء. | We read a story about distance and saw that the greatest one isn't in space.
+# Courrier lent | بريد بطيء | Slow post
+rule | القصة تلعب على معنيين لكلمة distance: الكيلومترات والصمت. | The story plays on two meanings of distance: kilometres and silence.
+- un facteur | ساعي بريد | a postman
+- une enveloppe | ظرف | an envelope
+- à bord | على المتن | on board
+- décacheter | يفتح رسالة | to unseal
+> Sur Mars, les messages arrivent en vingt minutes. Les lettres, en huit mois. | على المريخ تصل الرسائل الإلكترونية في عشرين دقيقة، والورقية في ثمانية أشهر. | On Mars, messages arrive in twenty minutes; letters, in eight months.
+> Personne n'écrit plus de lettres, sauf Odile. | لم يعد أحد يكتب رسائل ورقية إلا أوديل. | Nobody writes letters any more, except Odile.
+> Une par vaisseau, toujours pour le même technicien, cabine 9. | واحدة في كل مركبة، ودائمًا للفني نفسه، المقصورة 9. | One per ship, always for the same technician, cabin 9.
+> Moi, je distribue. Je ne lis pas, mais je regarde les visages. | أنا أوزّع. لا أقرأ لكني أنظر إلى الوجوه. | I just deliver. I don't read, but I watch faces.
+> La cabine 9 n'ouvrait jamais. Il empilait les enveloppes, sans un mot. | المقصورة 9 لا تفتح الرسائل أبدًا. كان يكدّس الأظرف بلا كلمة. | Cabin 9 never opened them. He stacked the envelopes without a word.
+> Au bout de trois ans, une lettre était vide. Il l'a sentie avant de l'ouvrir. | بعد ثلاث سنوات جاءت رسالة فارغة. أحس بذلك قبل أن يفتحها. | After three years, one letter was empty. He could feel it before he opened it.
+> Ce soir-là, il m'a demandé du papier. Il en a voulu beaucoup. | في ذلك المساء طلب مني ورقًا. وأراد الكثير منه. | That evening, he asked me for paper. He wanted a lot of it.
+? Le narrateur est ___. | facteur / technicien / pilote | Moi, je distribue. | Moi, je distribue.
+? Une lettre met ___ pour arriver. | huit mois / vingt minutes / trois ans | Les lettres, en huit mois. | Les lettres, en huit mois.
+? Pendant trois ans, le technicien ___. | n'a pas lu les lettres / a répondu à Odile / a voyagé | n'ouvrait jamais. | n'ouvrait jamais.
+? L'enveloppe vide signifie qu'Odile ___. | se lasse de parler seule / est riche / a déménagé | صمتها رسالة. | Her silence is a message.
+? À la fin, il veut du papier pour ___. | répondre / dessiner Mars / emballer | المضمر: سيكتب أخيرًا. | Implied: he will write at last.
+? La vraie distance de l'histoire est celle ___. | du silence / des planètes / des cabines | معنى القصة. | The point of the story.
+# Près et loin | قريب وبعيد | Near and far
+rule | au bout de = بعد. d'ici à = من هنا حتى. à portée de main = في متناول اليد. | au bout de = after. d'ici à = by. à portée de main = within reach.
+rule | sentir = يحس أو يشم: Il l'a sentie vide. لا مطابقة مع en: Il en a voulu beaucoup. | sentir = to feel or smell: Il l'a sentie vide. No agreement with en: Il en a voulu beaucoup.
+- à portée de main | في متناول اليد | within reach
+- à deux pas | على بعد خطوتين | a stone's throw away
+- prendre ses distances | يبتعد عن | to distance oneself
+- à perte de vue | على مد البصر | as far as the eye can see
+> Le désert s'étend à perte de vue. | تمتد الصحراء على مد البصر. | The desert stretches as far as the eye can see.
+> Garde ton passeport à portée de main. | أبقِ جوازك في متناول اليد. | Keep your passport within reach.
+? Au ___ d'une heure, il s'est levé. | bout / but / bord | بعد: au bout de. | After: au bout de.
+? La boulangerie est à deux ___ d'ici. | pas / pieds / mains | العبارة: à deux pas. | The phrase: à deux pas.
+? Des champs à ___ de vue. | perte / porte / partie | العبارة: à perte de vue. | The phrase: à perte de vue.
+? Des lettres ? Il en a ___ dix. | reçu / reçues / reçus | لا مطابقة مع en. | No agreement with en.
+? Depuis la dispute, il a pris ses ___. | distances / distance / distants | العبارة: prendre ses distances. | The phrase: prendre ses distances.
+
+@lesson Q1 | Révision : unité 78 | مراجعة الوحدة 78 | Review: unit 78
+intro | مراجعة الفضاء والمقارنة المتقدمة والكميات. | Review of space, advanced comparison and quantities.
+sum | راجعنا الوحدة 78. التالي: الفلسفة والأخلاق، وفن الاعتراض. | Unit 78 reviewed. Next: philosophy and ethics, and the art of objecting.
+words
+# Décrocher la lune | نبلغ القمر | Reaching for the moon
+rule | plus … plus، d'autant plus que، tel quel، la plupart des + جمع، quelque + رقم. | plus … plus, d'autant plus que, tel quel, la plupart des + plural, quelque + number.
+- promettre la lune | يعد بالمستحيل | to promise the moon
+- être dans la lune | شارد الذهن | to have one's head in the clouds
+- né sous une bonne étoile | محظوظ | born under a lucky star
+- remuer ciel et terre | يفعل المستحيل | to move heaven and earth
+> Il a remué ciel et terre pour la retrouver. | فعل المستحيل ليجدها. | He moved heaven and earth to find her.
+> Elle est encore dans la lune ! | إنها شاردة الذهن من جديد! | Her head's in the clouds again!
+? La plupart des visiteurs ___ avant midi. | arrivent / arrive / arrivait | la plupart des + جمع. | la plupart des + plural.
+? Moins il parle, ___ on l'écoute. | plus / que / tant | moins … plus. | moins … plus.
+? Le candidat a promis la ___. | lune / terre / fusée | العبارة: promettre la lune. | The phrase: promettre la lune.
+? Il y avait ___ cinquante personnes. | quelque / quelques / quels que | نحو + رقم: بلا s. | About + number: no s.
+? Il a remué ciel et ___. | terre / mer / lune | العبارة ثابتة. | A fixed phrase.
+? Celui qui aide le pilote est le ___. | copilote / convoité / explorateur | مساعد الطيار: copilote. | The co-pilot: copilote.
+? Je te rends ta lettre telle ___. | quelle / que / quel | العبارة: telle quelle. | The phrase: telle quelle.
+? Il est né sous une bonne ___. | étoile / lune / planète | العبارة ثابتة. | A fixed phrase.

@@ -1,0 +1,206 @@
+@unit 76 | التعلّم مدى الحياة | Learning for life
+
+@words W1 | طرق التعلّم | Ways of learning
+un autodidacte | عصامي في التعلم | self-taught person | Ce musicien est un autodidacte. | هذا الموسيقي علّم نفسه بنفسه. | That musician is self-taught. | 🎸
+un tronc commun | مواد مشتركة للجميع | core curriculum | Tous suivent un tronc commun la première année. | يتابع الجميع مواد مشتركة في السنة الأولى. | Everyone follows a core curriculum in the first year. | 🎓
+une remise à niveau | دورة تقوية | refresher course | Il a besoin d'une remise à niveau. | يحتاج إلى دورة تقوية. | He needs a refresher course. | 🔧
+un tâtonnement | تلمّس الطريق، تجربة | trial and error | On apprend par le tâtonnement. | نتعلم بالمحاولة والخطأ. | We learn by trial and error. | 🧑‍🦯
+la rigueur | الدقة والصرامة | rigour | La rigueur n'empêche pas la joie. | الدقة لا تمنع الفرح. | Rigour doesn't rule out joy. | 📐
+un blocage | عائق نفسي | mental block | Il a un blocage en calcul. | لديه عائق نفسي في الحساب. | He has a mental block with arithmetic. | 🧱
+l'assiduité | المواظبة | regular attendance, diligence | Le professeur salue l'assiduité de Nour. | يشيد الأستاذ بمواظبة نور. | The teacher praises Nour's diligence. | 📅
+inculquer | يغرس (قيمًا، معرفة) | to instil | On veut leur inculquer le goût de lire. | نريد أن نغرس فيهم حب القراءة. | We want to instil a love of reading in them. | 🌱
+ingurgiter | يحشو (رأسه) بمعلومات | to cram, to gulp down | On leur fait ingurgiter des dates. | يحشون رؤوسهم بالتواريخ. | They're made to cram dates. | 🍽️
+rabâcher | يكرر حتى الملل | to repeat endlessly | Inutile de rabâcher la même chose. | لا فائدة من تكرار الشيء نفسه. | There's no point in endlessly repeating the same thing. | 🔁
+ardu | صعب، شاق | arduous | Le chemin est ardu. | الطريق شاق. | The path is arduous. | 🧗
+livresque | مأخوذ من الكتب فقط | bookish | Son savoir reste livresque. | تبقى معرفته نظرية من الكتب. | His knowledge remains bookish. | 📚
+* Il a {ingurgité} trois chapitres en une nuit. | حشا رأسه بثلاثة فصول في ليلة. | He crammed three chapters in one night.
+* Tu {rabâches} toujours la même histoire. | تكرر القصة نفسها دائمًا. | You're always going on about the same story.
+* Ses parents lui ont {inculqué} le respect. | غرس فيه والداه الاحترام. | His parents instilled respect in him.
+* J'ai un vrai {blocage} en chimie. | لدي عائق حقيقي في الكيمياء. | I have a real mental block with chemistry.
+* C'est une tâche {ardue} mais utile. | إنها مهمة شاقة لكنها مفيدة. | It's an arduous but useful task.
+* Après bien des {tâtonnements}, il a trouvé. | بعد محاولات كثيرة وجد الحل. | After much trial and error, he found it.
+
+@lesson S1 | Parler de son parcours | الحديث عن مسارك | Talking about your path
+intro | مقابلة أو لقاء: نحكي ما تعلمناه، وأين تعثرنا، وماذا نريد الآن. | An interview or a chat: what we've learned, where we stumbled, what we want now.
+sum | J'ai appris sur le tas. / J'ai repris mes études sur le tard. / Je continue de me perfectionner. | J'ai appris sur le tas. / J'ai repris mes études sur le tard. / Je continue de me perfectionner.
+# Raconter son chemin | نحكي الطريق | Telling your story
+rule | J'ai appris sur le tas. J'ai repris mes études sur le tard. Je me suis reconverti. | J'ai appris sur le tas. J'ai repris mes études sur le tard. Je me suis reconverti.
+rule | نحوّل الفشل إلى درس: Cet échec m'a appris à… Avec le recul، je… | Turn a failure into a lesson: Cet échec m'a appris à… Avec le recul, je…
+- apprendre sur le tas | يتعلم أثناء العمل | to learn on the job
+- sur le tard | في سن متأخرة | late in life
+- avec le recul | بعد مرور الوقت | with hindsight
+- avoir plusieurs cordes à son arc | متعدد المهارات | to have several strings to one's bow
+- faire ses preuves | يثبت جدارته | to prove oneself
+> Avec le recul, je ne regrette rien. | بعد مرور الوقت لست نادمًا على شيء. | With hindsight, I regret nothing.
+> Elle a plusieurs cordes à son arc. | هي متعددة المهارات. | She has several strings to her bow.
+? Il n'a pas fait d'école : il a appris sur le ___. | tas / tard / tapis | العبارة: sur le tas. | The phrase: sur le tas.
+? Avec le ___, je comprends mon erreur. | recul / retard / retour | العبارة: avec le recul. | The phrase: avec le recul.
+? Elle s'est mariée sur le ___, à soixante ans. | tard / tôt / tas | العبارة: sur le tard. | The phrase: sur le tard.
+? Il cuisine, il coud, il code : il a plusieurs ___ à son arc. | cordes / flèches / cartes | العبارة ثابتة. | A fixed phrase.
+? Cette méthode a fait ses ___. | preuves / épreuves / devoirs | العبارة: faire ses preuves. | The phrase: faire ses preuves.
+? Cet échec m'a appris ___ écouter. | à / de / pour | apprendre à + مصدر. | apprendre à + infinitive.
+# Donner envie d'apprendre | نشجع على التعلّم | Making others want to learn
+rule | C'est en forgeant qu'on devient forgeron. On apprend de ses erreurs. | C'est en forgeant qu'on devient forgeron. On apprend de ses erreurs.
+rule | نشجع: Il n'est jamais trop tard pour… Lance-toi ! Accroche-toi ! | Encourage: Il n'est jamais trop tard pour… Lance-toi ! Accroche-toi !
+- mettre le pied à l'étrier à | يساعده على البداية | to give someone a leg up
+- s'accrocher | يثابر | to hang in there
+- baisser les bras | يستسلم | to give up
+- petit à petit | شيئًا فشيئًا | little by little
+> Un professeur m'a mis le pied à l'étrier. | ساعدني أستاذ على البداية. | A teacher gave me a leg up.
+> Petit à petit, l'oiseau fait son nid. | شيئًا فشيئًا يبني العصفور عشه. | Little by little, the bird builds its nest.
+? C'est en ___ qu'on devient forgeron. | forgeant / forger / forgé | المثل ثابت. | A fixed proverb.
+? Ne baisse pas les ___ ! | bras / mains / jambes | العبارة: baisser les bras. | The phrase: baisser les bras.
+? Il n'est jamais trop tard ___ bien faire. | pour / à / en | trop … pour. | trop … pour.
+? Il m'a mis le pied à l'___. | étrier / escalier / étage | العبارة: mettre le pied à l'étrier. | The phrase: mettre le pied à l'étrier.
+? C'est dur, mais ___-toi ! | accroche / accroches / accroché | الأمر: بلا s. | The imperative: no s.
+? Petit ___ petit, tu progresses. | à / en / par | العبارة: petit à petit. | The phrase: petit à petit.
+
+@words W2 | المعرفة وأهلها | Knowledge and those who have it
+une sommité | علم من أعلام مجاله | leading authority | Elle est une sommité dans son domaine. | هي علم من أعلام مجالها. | She's a leading authority in her field. | 🏔️
+un mentor | مرشد، معلم | mentor | J'ai eu un mentor formidable. | كان لي مرشد رائع. | I had a wonderful mentor. | 🧭
+un cancre | تلميذ كسول | dunce | À l'école, c'était un cancre. | في المدرسة كان تلميذًا كسولًا. | At school, he was a dunce. | 🐌
+la pédagogie | فن التعليم | teaching skills | La pédagogie ne s'improvise pas. | فن التعليم لا يُرتجل. | Teaching isn't something you improvise. | 🍎
+un précepte | مبدأ، وصية | precept | Il suit un précepte ancien. | يتبع وصية قديمة. | He follows an old precept. | 📜
+l'éveil | تفتّح الذهن | awakening | Ce jeu favorise l'éveil des petits. | تساعد هذه اللعبة على تفتّح أذهان الصغار. | This game stimulates little ones' minds. | 🌅
+parfaire | يتقن، يكمّل | to perfect | Elle est à Lyon pour parfaire son français. | هي في ليون لتتقن فرنسيتها. | She's in Lyon to perfect her French. | 💎
+exceller | يتفوق | to excel | Il pourrait exceller en musique. | يمكنه أن يتفوق في الموسيقى. | He could excel in music. | 🥇
+potasser | يدرس بجد (عامي) | to swot up on | Je dois potasser mon cours. | يجب أن أدرس درسي بجد. | I have to swot up on my notes. | 🤓
+bâcler | ينجز بلا إتقان | to botch, to rush | Ne va pas bâcler ce devoir. | لا تنجز هذا الواجب بلا إتقان. | Don't go rushing this homework. | 🏃
+perspicace | نافذ البصيرة | perceptive | Quelle élève perspicace ! | يا لها من تلميذة نافذة البصيرة! | What a perceptive pupil! | 🦉
+inné et acquis | فطري ومكتسب | innate and acquired | Ici, inné et acquis se mêlent. | هنا يختلط الفطري بالمكتسب. | Here, nature and nurture mix. | 🧬
+* Il a {bâclé} son travail pour sortir. | أنجز عمله بلا إتقان ليخرج. | He rushed his work so he could go out.
+* Elle {excelle} dans l'art de convaincre. | تتفوق في فن الإقناع. | She excels in the art of persuasion.
+* J'ai {potassé} ma géographie toute la nuit. | درست الجغرافيا بجد طوال الليل. | I swotted up on geography all night.
+* Suis les {préceptes} de ta grand-mère. | اتبع وصايا جدتك. | Follow your grandmother's precepts.
+* Un ancien {cancre} est devenu ministre. | أصبح تلميذ كسول سابق وزيرًا. | A former dunce became a minister.
+* Merci pour cette remarque {perspicace}. | شكرًا على هذه الملاحظة الثاقبة. | Thank you for that perceptive remark.
+
+@lesson G1 | Les accords difficiles | المطابقة الصعبة | Tricky agreements
+intro | des yeux marron، elle s'est fait couper، toute seule: الحالات التي يخطئ فيها الفرنسيون أيضًا. | des yeux marron, elle s'est fait couper, toute seule: the cases that trip up the French too.
+sum | لون من اسم شيء لا يتغير (marron، orange). fait + مصدر لا يتغير. demi قبل الاسم لا يتغير. | Colours named after things don't change (marron, orange). fait + infinitive never changes. demi before a noun doesn't either.
+# Couleurs, demi, tout | الألوان وdemi وtout | Colours, demi, tout
+rule | لون من اسم شيء لا يتغير: des yeux marron، des sacs orange. لون مركّب كذلك: des yeux bleu clair. | Colours named after things don't change: des yeux marron, des sacs orange. Nor do compounds: des yeux bleu clair.
+rule | demi قبل الاسم ثابت: une demi-heure. بعده يؤنث: une heure et demie. | demi before the noun is fixed: une demi-heure. After it, it agrees in gender: une heure et demie.
+rule | tout ظرف = «تمامًا»: tout étonnée، لكن toute contente (قبل ساكن مؤنث). | tout as an adverb = completely: tout étonnée, but toute contente (before a feminine consonant).
+- des yeux noisette | عيون بلون البندق | hazel eyes
+- des chemises bleu foncé | قمصان زرقاء غامقة | dark blue shirts
+- à midi et demi | الثانية عشرة والنصف | at half past twelve
+- elles sont toutes seules | هن وحدهن | they're all alone
+> Elle a les yeux marron et les cheveux noirs. | عيناها بنيتان وشعرها أسود. | She has brown eyes and black hair.
+> Elle est tout émue, mais toute fière. | هي متأثرة جدًا لكنها فخورة جدًا. | She's quite moved, but very proud.
+? Il porte des chaussures ___. | marron / marrons / marronnes | لون من اسم شيء لا يتغير. | A colour named after a thing: no change.
+? Elle a acheté deux robes ___. | bleu clair / bleues claires / bleue claire | لون مركّب لا يتغير. | A compound colour: no change.
+? Attends une ___-heure. | demi / demie / demis | قبل الاسم: demi. | Before the noun: demi.
+? Il est trois heures et ___. | demie / demi / demies | بعد heure المؤنثة: demie. | After feminine heure: demie.
+? La petite est ___ honteuse. | toute / tout / toutes | قبل h aspiré مؤنث: toute. | Before a feminine h aspiré: toute.
+? Des rideaux ___ : comme les cerises mûres ! | rouges / rouge / rougi | rouge صفة عادية تتغير. | rouge is an ordinary adjective and agrees.
+# fait, laissé, ci-joint | fait وlaissé وci-joint | fait, laissé, ci-joint
+rule | fait + مصدر لا يتغير أبدًا: Les robes qu'elle a fait faire. Elle s'est fait couper les cheveux. | fait + infinitive never changes: Les robes qu'elle a fait faire. Elle s'est fait couper les cheveux.
+rule | laissé + مصدر يمكن أن يبقى ثابتًا (إصلاح 1990): Elle s'est laissé convaincre. | laissé + infinitive may stay fixed (1990 reform): Elle s'est laissé convaincre.
+rule | ci-joint قبل الاسم ثابت: Ci-joint deux photos. بعده يتغير: les photos ci-jointes. | ci-joint before the noun is fixed: Ci-joint deux photos. After, it agrees: les photos ci-jointes.
+- Elle s'est fait mal. | آذت نفسها. | She hurt herself.
+- la maison qu'il a fait bâtir | البيت الذي أمر ببنائه | the house he had built
+- y compris les enfants | بمن فيهم الأطفال | including the children
+- les pièces ci-jointes | المستندات المرفقة | the attached documents
+> Elle s'est fait voler son vélo devant l'école. | سُرقت دراجتها أمام المدرسة. | She had her bike stolen outside the school.
+> Vous trouverez ci-joint les documents demandés. | تجدون طيًا المستندات المطلوبة. | Please find attached the documents requested.
+? La cuisine qu'ils ont ___ refaire est belle. | fait / faite / faits | fait + مصدر: ثابت. | fait + infinitive: fixed.
+? Elle s'est ___ opérer du genou. | fait / faite / faites | se faire + مصدر: fait ثابت. | se faire + infinitive: fait is fixed.
+? La tarte qu'il a ___ est délicieuse. | faite / fait / faites | لا مصدر بعده: نطابق tarte. | No infinitive: agree with tarte.
+? Lisez les pages ___. | ci-jointes / ci-joint / ci-jointe | بعد الاسم: يتغير. | After the noun: it agrees.
+? ___ la copie de mon passeport. | Ci-joint / Ci-jointes / Ci-joints | في أول الجملة: ثابت. | At the start: fixed.
+? Tout le monde est venu, y ___ ma tante. | compris / comprise / comprit | قبل الاسم: y compris ثابت. | Before the noun: y compris is fixed.
+
+@lesson G2 | Les homophones | ألفاظ متشابهة النطق | Words that sound alike
+intro | quoique أم quoi que؟ quand أم quant؟ الأذن لا تكفي، والمعنى يقرر. | quoique or quoi que? quand or quant? Your ear can't tell; the meaning decides.
+sum | quoique = رغم. quoi que = مهما. quant à = أما. davantage = أكثر. quelque = نحو أو بعض. | quoique = although. quoi que = whatever. quant à = as for. davantage = more. quelque = some, about.
+# Les pièges de quel, quoi, quand | فخاخ quel وquoi وquand | quel, quoi, quand traps
+rule | quoique = bien que: Quoique fatigué، il vient. quoi que = مهما: Quoi que tu dises. | quoique = bien que: Quoique fatigué, il vient. quoi que = whatever: Quoi que tu dises.
+rule | quel que soit يطابق الاسم: quelle que soit la raison. quelque + اسم: quelques amis. | quel que soit agrees: quelle que soit la raison. quelque + noun: quelques amis.
+rule | quand = متى. quant à = أما. qu'en = que + en: Qu'en dis-tu ? | quand = when. quant à = as for. qu'en = que + en: Qu'en dis-tu ?
+- quoi qu'il en soit | مهما يكن | be that as it may
+- quant à moi | أما أنا | as for me
+- Qu'en penses-tu ? | ما رأيك في ذلك؟ | What do you think of it?
+- quelque part | في مكان ما | somewhere
+> Quoi qu'il arrive, je garde mon livre. | مهما حدث أحتفظ بكتابي. | Whatever happens, I'm keeping my book.
+> Quoiqu'il soit tard, elle étudie encore. | رغم أن الوقت متأخر ما زالت تدرس. | Although it's late, she's still studying.
+? ___ tu fasses, ils critiqueront. | Quoi que / Quoique / Quoi | مهما فعلت: quoi que. | Whatever you do: quoi que.
+? ___ malade, il court chaque matin. | Quoique / Quoi que / Quoi | رغم: quoique. | Although: quoique.
+? ___ que soit l'heure, appelle-moi. | Quelle / Quel / Quelque | l'heure مؤنث: quelle que soit. | l'heure is feminine: quelle que soit.
+? ___ à lui, il reste ici. | Quant / Quand / Qu'en | أما هو: quant à. | As for him: quant à.
+? ___ dis-tu, de ce projet ? | Qu'en / Quand / Quant | que + en. | que + en.
+? Il a ___ euros dans sa poche. | quelques / quelque / quel que | بعض (جمع): quelques. | A few (plural): quelques.
+# Autres sosies | متشابهات أخرى | More doubles
+rule | davantage = أكثر. d'avantage(s) = من الميزة. différent صفة / différend خلاف. | davantage = more. d'avantage(s) = of advantage. différent adjective / différend disagreement.
+rule | censé = مفترض / sensé = عاقل. voire = بل وحتى / voir = يرى. | censé = supposed / sensé = sensible. voire = or even / voir = to see.
+rule | près de = على وشك / prêt à = مستعد لـ. plutôt = بالأحرى / plus tôt = أبكر. | près de = about to / prêt à = ready to. plutôt = rather / plus tôt = earlier.
+- un différend | خلاف | a disagreement
+- voire | بل وحتى | or even
+- être censé | مفترض أن | to be supposed to
+- près de partir | على وشك الرحيل | about to leave
+> C'est difficile, voire impossible. | هذا صعب بل مستحيل. | It's difficult, if not impossible.
+> Nul n'est censé ignorer la loi. | لا يُعذر أحد بجهل القانون. | Ignorance of the law is no excuse.
+? Travaille ___ et tu réussiras. | davantage / d'avantage / avantage | أكثر: davantage. | More: davantage.
+? Il est ___ arriver à huit heures. | censé / sensé / sensée | مفترض: censé. | Supposed: censé.
+? Leur ___ dure depuis dix ans. | différend / différent / différant | خلاف: différend. | A disagreement: différend.
+? Je suis ___ à partir, on y va ? | prêt / près / prés | مستعد: prêt à. | Ready: prêt à.
+? Demain, lève-toi une heure ___. | plus tôt / plutôt / tôt plus | أبكر: plus tôt. | Earlier: plus tôt.
+? Il faudra des mois, ___ des années. | voire / voir / voix | بل وحتى: voire. | Or even: voire.
+
+@lesson R1 | L'élève du dernier rang | تلميذ الصف الأخير | The pupil in the back row
+intro | امرأة في الحادية والسبعين تتعلم القراءة. قصة عن كلمة واحدة. | A woman of seventy-one learns to read. The story of a single word.
+sum | قرأنا قصة عن التعلم المتأخر، وعن شجاعة لا تُرى. | We read a story about learning late, and about courage nobody sees.
+# Le mot « demain » | كلمة demain | The word demain
+rule | القصة تدور حول كلمة. تابعها من السطر الأول إلى الأخير. | The story turns on one word. Follow it from the first line to the last.
+- un cahier | دفتر | an exercise book
+- déchiffrer | يفك (رموزًا) | to decipher
+- une affiche | ملصق | a poster
+- avouer | يعترف | to confess
+> À soixante et onze ans, Fatou s'assoit au dernier rang. | في الحادية والسبعين تجلس فاتو في الصف الأخير. | At seventy-one, Fatou sits down in the back row.
+> Toute sa vie, elle a dit : « J'ai oublié mes lunettes. » | قالت طوال حياتها: «نسيت نظارتي». | All her life she has said: “I've forgotten my glasses.”
+> Personne n'a jamais remarqué qu'elle n'en portait pas. | لم يلاحظ أحد قط أنها لا تلبس نظارة. | Nobody ever noticed that she didn't wear any.
+> En mars, elle déchiffre son premier mot seule, sur une affiche. | في آذار تفك أول كلمة وحدها على ملصق. | In March, she deciphers her first word on her own, on a poster.
+> « De-main. » Elle le répète dans le bus, comme un secret. | «دو-مان» (غدًا). تكررها في الباص كأنها سر. | “De-main.” Tomorrow. She repeats it on the bus like a secret.
+> Le soir, son petit-fils lui tend un livre : « Tu me lis une histoire ? » | في المساء يمد لها حفيدها كتابًا: «هل تقرئين لي قصة؟» | That evening, her grandson holds out a book: “Will you read me a story?”
+> Elle ouvre la bouche, ne parle pas de lunettes, et dit : « Demain. » | تفتح فمها ولا تتكلم عن النظارة وتقول: «غدًا». | She opens her mouth, says nothing about glasses, and answers: “Tomorrow.”
+? Avant, Fatou ne savait pas ___. | lire / parler / compter | تتعلم القراءة. | She's learning to read.
+? « J'ai oublié mes lunettes » était ___. | une excuse / la vérité / une blague | لا تلبس نظارة أصلًا. | She never wore glasses.
+? Son premier mot est écrit ___. | sur une affiche / dans un livre / au tableau | sur une affiche. | sur une affiche.
+? Elle répète le mot « comme un secret » parce qu'elle est ___. | fière / triste / en colère | فرح صامت. | A quiet joy.
+? À la fin, « Demain » est ___. | une promesse / un refus / un oubli | غدًا ستقرأ له. | Tomorrow she'll read to him.
+? La fin montre qu'elle n'a plus ___. | honte / de lunettes / envie | لم تعد تختبئ. | She no longer hides.
+# Apprendre à tout âge | نتعلم في كل عمر | Learning at any age
+rule | n'en porter pas: en = de lunettes. remarquer que + indicatif. | n'en porter pas: en = de lunettes. remarquer que + indicative.
+rule | tendre un livre = يمد. tendre à = يميل إلى. s'attendre à = يتوقع. | tendre un livre = to hold out. tendre à = to tend to. s'attendre à = to expect.
+- savoir par cœur | يحفظ عن ظهر قلب | to know by heart
+- mot à mot | كلمة كلمة | word for word
+- apprendre à ses dépens | يتعلم من جيبه | to learn the hard way
+- sécher | لا يجد جوابًا (عامي) | to be stumped
+> Je l'ai appris à mes dépens. | تعلمت ذلك من تجربتي المؤلمة. | I learned it the hard way.
+> Elle connaît ce poème par cœur. | تحفظ هذه القصيدة عن ظهر قلب. | She knows this poem by heart.
+? Des lunettes ? Je n'___ porte pas. | en / les / y | de lunettes = en. | de lunettes = en.
+? Il a appris la leçon par ___. | cœur / tête / esprit | العبارة: par cœur. | The phrase: par cœur.
+? Il l'a appris à ses ___. | dépens / dépenses / pensées | العبارة: à ses dépens. | The phrase: à ses dépens.
+? Je m'attendais ___ une question facile. | à / de / pour | s'attendre à. | s'attendre à.
+? Ne traduis pas mot ___ mot ! | à / en / de | العبارة: mot à mot. | The phrase: mot à mot.
+
+@lesson Q1 | Révision : unité 76 | مراجعة الوحدة 76 | Review: unit 76
+intro | مراجعة التعلّم والمطابقة الصعبة والكلمات متشابهة النطق. | Review of learning, tricky agreements and words that sound alike.
+sum | راجعنا الوحدة 76. التالي: التاريخ والذاكرة، وتوافق الأزمنة. | Unit 76 reviewed. Next: history and memory, and matching tenses.
+words
+# Sans faute ! | بلا خطأ! | No mistakes!
+rule | fait + مصدر ثابت. marron، orange ثابتان. quoi que = مهما. voire = بل وحتى. | fait + infinitive is fixed. marron, orange are fixed. quoi que = whatever. voire = or even.
+- l'erreur est humaine | الخطأ من طبع الإنسان | to err is human
+- à force d'essayer | من كثرة المحاولة | by dint of trying
+- être une tête | ذكي جدًا | to be a brainbox
+- repartir de zéro | يبدأ من الصفر | to start from scratch
+> J'ai tout perdu, je repars de zéro. | خسرت كل شيء، سأبدأ من الصفر. | I've lost everything, I'm starting from scratch.
+> Sa sœur, c'est une tête : elle a tout compris. | أخته ذكية جدًا: فهمت كل شيء. | His sister's a brainbox: she got it all.
+? Elle a des gants ___. | orange / oranges / orangeais | لون من فاكهة: ثابت. | A colour from a fruit: fixed.
+? Elle s'est ___ aider par son frère. | fait / faite / faits | fait + مصدر: ثابت. | fait + infinitive: fixed.
+? ___ qu'il en soit, on continue. | Quoi / Quoique / Quel | العبارة: quoi qu'il en soit. | The phrase: quoi qu'il en soit.
+? Il a tout appris seul : c'est un ___. | autodidacte / cancre / mentor | علّم نفسه بنفسه. | Self-taught.
+? Ce texte est mal fait, tu l'as ___. | bâclé / excellé / parfait | أُنجز بلا إتقان: bâcler. | Rushed: bâcler.
+? C'est risqué, ___ dangereux. | voire / voir / voie | بل وحتى: voire. | Or even: voire.
+? Nous partirons à midi et ___. | demi / demie / demis | midi مذكر: demi. | midi is masculine: demi.
+? L'erreur est ___. | humaine / humain / humanité | المثل: l'erreur est humaine. | The proverb: l'erreur est humaine.

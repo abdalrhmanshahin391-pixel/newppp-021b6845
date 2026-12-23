@@ -5,7 +5,7 @@
 // Keep imports relative with `.ts` and pure: this file is copied into supabase/functions/_shared.
 import { z } from "zod";
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { parseLessonContent, type LessonContent } from "./rita-lesson-content.ts";
+import { lessonForLearner, parseLessonContent, type LessonContent } from "./rita-lesson-content.ts";
 import { initialState, stepOf, type RunState } from "./rita-lesson-engine.ts";
 import {
   ChannelSchema,
@@ -100,7 +100,8 @@ async function lessonMeta(db: Db, row: RunRow): Promise<LessonMeta> {
 
 function contentOf(row: RunRow): LessonContent {
   const content = parseLessonContent(row.content);
-  if (!content) throw new LessonRunError("bad_content", 500, "This lesson's exercises could not be read.");
+  if (!content)
+    throw new LessonRunError("bad_content", 500, "This lesson's exercises could not be read.");
   return content;
 }
 
@@ -122,6 +123,8 @@ export const StartInput = z
     sample: SampleKeySchema.optional(),
     restart: z.boolean().default(false),
     preview: z.boolean().default(false),
+    /** The learner's own language («لغتك»): "en" swaps in the lesson's English copy for the run. */
+    learner: z.enum(["ar", "en"]).optional(),
   })
   .refine((value) => Boolean(value.lessonId) !== Boolean(value.sample), "lessonId or sample");
 
@@ -210,6 +213,7 @@ export async function startRun(
     fail(closeError, "restart lesson");
   }
 
+  content = lessonForLearner(content, data.learner);
   const state = initialState(content, newSeed());
   const { data: created, error: insertError } = await db
     .from("rita_lesson_runs")
@@ -296,7 +300,11 @@ async function finish(
     }
     if (runStatusOf(next) === "completed") await recordCompletion(db, row, next);
     return {
-      ...viewOf({ ...row, state: next, revision: next.revision }, content, await lessonMeta(db, row)),
+      ...viewOf(
+        { ...row, state: next, revision: next.revision },
+        content,
+        await lessonMeta(db, row),
+      ),
       rejected,
     };
   }

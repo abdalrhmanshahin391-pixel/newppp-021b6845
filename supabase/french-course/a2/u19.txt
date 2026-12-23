@@ -1,0 +1,205 @@
+@unit 19 | الطفولة والذكريات | Childhood and memories
+
+@words W1 | المدرسة والطفولة | School and childhood
+l'enfance | الطفولة | childhood | Il parle souvent de son enfance. | يتكلم كثيرًا عن طفولته. | He often talks about his childhood. | 🧒
+un élève | تلميذ | pupil | C'est un élève sérieux. | هو تلميذ مجتهد. | He's a hard-working pupil. | 🎒
+une cour | ساحة المدرسة | playground, courtyard | On joue dans une grande cour. | نلعب في ساحة كبيرة. | We play in a big playground. | 🏫
+la récréation | الفرصة، الاستراحة المدرسية | break time | La récréation commence à dix heures. | تبدأ الفرصة في العاشرة. | Break starts at ten. | 🔔
+un jouet | لعبة أطفال | toy | Ce jouet est cassé. | هذه اللعبة مكسورة. | This toy is broken. | 🧸
+une poupée | دمية | doll | Ma sœur a une poupée ancienne. | عند أختي دمية قديمة. | My sister has an old doll. | 🪆
+une histoire | قصة، حكاية | story | Grand-mère raconte une histoire. | الجدة تحكي قصة. | Grandma is telling a story. | 📖
+un voisin | جار | neighbour | Un voisin a trouvé notre chat. | وجد أحد الجيران قطتنا. | A neighbour found our cat. | 🏘️
+grandir | يكبر، ينشأ | to grow up | Il est bon de grandir à la campagne. | جميل أن يكبر الإنسان في الريف. | It's good to grow up in the country. | 🌱
+jouer | يلعب | to play | Les enfants veulent jouer dehors. | يريد الأطفال أن يلعبوا في الخارج. | The children want to play outside. | ⚽
+pleurer | يبكي | to cry | Arrête de pleurer, ce n'est rien ! | توقف عن البكاء، لا شيء! | Stop crying, it's nothing! | 😢
+se souvenir | يتذكّر | to remember | Il faut se souvenir des bons moments. | يجب أن نتذكر اللحظات الجميلة. | We should remember the good times. | 💭
+* Quand j'étais {petit}, j'habitais à la campagne. | عندما كنت صغيرًا كنت أسكن في الريف. | When I was little, I lived in the country.
+* Nous jouions dans la {rue} tous les soirs. | كنا نلعب في الشارع كل مساء. | We used to play in the street every evening.
+* Mon {instituteur} était très gentil. | كان معلمي لطيفًا جدًا. | My primary school teacher was very kind.
+* Elle avait une {poupée} en bois. | كان عندها دمية من خشب. | She had a wooden doll.
+* Je me {souviens} de notre première maison. | أتذكّر بيتنا الأول. | I remember our first house.
+* On mangeait des glaces après l'{école}. | كنا نأكل البوظة بعد المدرسة. | We used to eat ice cream after school.
+
+@lesson S1 | Quand j'étais petit… | عندما كنت صغيرًا | When I was little…
+intro | نتكلم عن طفولتنا: أين كنا نسكن، وماذا كنا نحب، وماذا كنا نفعل كل يوم. | We talk about our childhood: where we lived, what we liked and what we did every day.
+sum | Quand j'étais petit, j'habitais à…, j'aimais… et je jouais… | Quand j'étais petit, j'habitais à…, j'aimais… et je jouais…
+# Où est-ce que tu habitais ? | أين كنت تسكن؟ | Where did you live?
+rule | Quand j'étais petit(e) = عندما كنت صغيرًا. بعدها نستعمل زمن الماضي المستمر: j'habitais، j'aimais. | Quand j'étais petit(e) = when I was little. Then we use the “used to” tense: j'habitais, j'aimais.
+rule | نسأل: Tu étais comment ? = كيف كنت؟ | We ask: Tu étais comment ? = What were you like?
+- J'étais timide. | كنت خجولًا. | I was shy.
+- J'habitais à la campagne. | كنت أسكن في الريف. | I lived in the country.
+- J'avais un chien. | كان عندي كلب. | I had a dog.
+- J'aimais dessiner. | كنت أحب الرسم. | I liked drawing.
+- À l'époque… | في ذلك الوقت... | At that time…
+> Quand j'étais petite, j'avais peur du noir. | عندما كنت صغيرة كنت أخاف من الظلام. | When I was little, I was afraid of the dark.
+> À l'époque, nous n'avions pas de télévision. | في ذلك الوقت لم يكن عندنا تلفاز. | At that time we didn't have a television.
+? Quand ___ petit, j'habitais à Karak. | j'étais / j'ai / je suis | الماضي المستمر: j'étais. | “Used to” tense: j'étais.
+? Tu ___ comment à dix ans ? – Timide ! | étais / es / as | السؤال عن الماضي: tu étais. | Asking about the past: tu étais.
+? J'___ un petit chien noir. | avais / étais / avait | كان عندي: j'avais. | I had: j'avais.
+? À l'___, il n'y avait pas de téléphones portables. | époque / école / heure | في ذلك الوقت: à l'époque. | At that time: à l'époque.
+? J'aimais ___ des histoires. | écouter / écoutais / écouté | بعد aimer مصدر. | After aimer, an infinitive.
+? Nous n'___ pas de voiture. | avions / étions / avaient | لم يكن عندنا: nous n'avions pas. | We didn't have: nous n'avions pas.
+# Tu te souviens ? | هل تتذكر؟ | Do you remember?
+rule | se souvenir de + اسم: Je me souviens de mon école. | se souvenir de + noun: Je me souviens de mon école.
+rule | tous les étés، chaque été، souvent: كلمات للعادة في الماضي. | tous les étés, chaque été, souvent: words for past habits.
+- Je me souviens de lui. | أتذكّره. | I remember him.
+- Je ne me souviens plus. | لم أعد أتذكر. | I don't remember any more.
+- tous les étés | كل صيف | every summer
+- C'était le bon temps ! | كانت أيامًا جميلة! | Those were the days!
+> Tu te souviens de notre vieille voisine ? | هل تتذكر جارتنا العجوز؟ | Do you remember our old neighbour?
+> Tous les étés, nous allions chez mes grands-parents. | كل صيف كنا نذهب إلى بيت جدي وجدتي. | Every summer we went to my grandparents'.
+? Je me souviens ___ mon premier jour d'école. | de / à / du | se souvenir de. | se souvenir de.
+? Tu ___ souviens de cette chanson ? | te / me / se | tu te souviens. | tu te souviens.
+? ___ les étés, on allait à la mer. | Tous / Toutes / Tout | été مذكر: tous les. | été is masculine: tous les.
+? Son nom ? Je ne me souviens ___. | plus / rien / personne | لم أعد: ne … plus. | No longer: ne … plus.
+? On riait beaucoup. ___ le bon temps ! | C'était / Il était / C'étaient | وصف الماضي: C'était. | Describing the past: C'était.
+? Je me souviens ___. | d'elle / de elle / à elle | قبل حرف علة: d'. | Before a vowel: d'.
+
+@words W2 | الذكريات والقصص | Memories and stories
+une photo | صورة | photo | C'est une photo de mon père. | هذه صورة أبي. | It's a photo of my father. | 📷
+une boîte | علبة، صندوق صغير | box | Il y a une boîte sous le lit. | توجد علبة تحت السرير. | There's a box under the bed. | 📦
+un secret | سر | secret | C'est un secret entre nous. | هذا سر بيننا. | It's a secret between us. | 🤫
+un mensonge | كذبة | lie | Ce petit mensonge n'est pas grave. | هذه الكذبة الصغيرة ليست خطيرة. | That little lie isn't serious. | 🤥
+un village | قرية | village | Il est né dans un village. | وُلد في قرية. | He was born in a village. | 🏡
+une ferme | مزرعة | farm | Mon oncle a une ferme. | عند عمي مزرعة. | My uncle has a farm. | 🚜
+un arbre | شجرة | tree | On montait dans un arbre. | كنا نتسلق شجرة. | We used to climb a tree. | 🌳
+une bêtise | حماقة، شقاوة | silly thing, mischief | J'ai fait une bêtise. | عملت حماقة. | I did something silly. | 🙈
+raconter | يحكي | to tell | Tu peux raconter la suite ? | هل يمكنك أن تحكي البقية؟ | Can you tell the rest? | 🗨️
+soudain | فجأة | suddenly | Et soudain, la porte s'est ouverte. | وفجأة انفتح الباب. | And suddenly the door opened. | ⚡
+autrefois | في الماضي، قديمًا | in the past | Autrefois, cette rue était calme. | قديمًا كان هذا الشارع هادئًا. | In the past this street was quiet. | 🕰️
+pendant que | بينما | while | Je lisais pendant que tu dormais. | كنت أقرأ بينما كنت نائمًا. | I was reading while you were sleeping. | ⏳
+* Il {faisait} beau et nous marchions. | كان الجو جميلًا وكنا نمشي. | The weather was nice and we were walking.
+* Mon grand-père avait une {ferme} et des chevaux. | كان عند جدي مزرعة وخيول. | My grandfather had a farm and horses.
+* Je dormais quand tu as {téléphoné}. | كنت نائمًا عندما اتصلت. | I was asleep when you phoned.
+* Elle m'a {raconté} un secret. | حكت لي سرًا. | She told me a secret.
+* {Soudain}, on a entendu un bruit. | فجأة سمعنا صوتًا. | Suddenly we heard a noise.
+* {Autrefois}, on écrivait des lettres. | قديمًا كنا نكتب الرسائل. | In the past people wrote letters.
+
+@lesson G1 | L'imparfait | الماضي المستمر: imparfait | The imparfait
+intro | نستعمل l'imparfait للعادات في الماضي ولوصف كيف كانت الأشياء: كنت أسكن، كان الجو جميلًا. | We use the imparfait for past habits and for describing how things were.
+sum | نأخذ nous من المضارع، نحذف -ons، ونضيف -ais، -ais، -ait، -ions، -iez، -aient. | Take the present nous form, drop -ons, add -ais, -ais, -ait, -ions, -iez, -aient.
+# nous parlons → je parlais | كيف نصنعه | How to make it
+rule | جذر nous بدون -ons: nous parlons ← parl- ← je parlais. nous finissons ← je finissais. | The nous stem without -ons: nous parlons → parl- → je parlais. nous finissons → je finissais.
+rule | النهايات: je -ais، tu -ais، il -ait، nous -ions، vous -iez، ils -aient. | Endings: je -ais, tu -ais, il -ait, nous -ions, vous -iez, ils -aient.
+rule | -ais و-ait و-aient لها اللفظ نفسه. | -ais, -ait and -aient all sound the same.
+- je parlais | كنت أتكلم | I used to speak
+- tu finissais | كنت تنهي | you used to finish
+- il prenait | كان يأخذ | he used to take
+- nous allions | كنا نذهب | we used to go
+- vous faisiez | كنتم تفعلون | you used to do
+- ils venaient | كانوا يأتون | they used to come
+> Le dimanche, ma mère préparait un gâteau. | يوم الأحد كانت أمي تحضّر كعكة. | On Sundays my mother used to make a cake.
+> Vous preniez le bus pour aller à l'école ? | هل كنتم تركبون الحافلة إلى المدرسة؟ | Did you take the bus to school?
+? Avant, nous ___ dans un petit village. | habitions / habitons / habitaient | nous -ions. | nous -ions.
+? Tous les matins, il ___ un café. | prenait / prenais / prenaient | il -ait. | il -ait.
+? Mes parents ___ beaucoup. | travaillaient / travaillait / travaillions | ils -aient. | ils -aient.
+? Tu ___ de la natation ? | faisais / faisait / fesais | tu -ais، والجذر fais-. | tu -ais, stem fais-.
+? Vous ___ souvent au cinéma ? | alliez / alliiez / allions | vous -iez. | vous -iez.
+? Je ___ toujours mes devoirs avant le dîner. | finissais / finais / finissait | جذر nous finissons: finiss-. | From nous finissons: finiss-.
+# j'étais, j'avais, il y avait | كنت، كان عندي، كان يوجد | I was, I had, there was
+rule | être وحده شاذ: j'étais، tu étais، il était، nous étions، vous étiez، ils étaient. | Only être is irregular: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient.
+rule | للوصف: Il y avait (كان يوجد)، Il faisait froid (كان الجو باردًا)، C'était (كان). | To describe: Il y avait (there was), Il faisait froid (it was cold), C'était (it was).
+rule | مع manger وcommencer: je mangeais، je commençais. | With manger and commencer: je mangeais, je commençais.
+- Il y avait un jardin. | كانت توجد حديقة. | There was a garden.
+- Il faisait froid. | كان الجو باردًا. | It was cold.
+- Il pleuvait. | كانت تمطر. | It was raining.
+- Nous étions heureux. | كنا سعداء. | We were happy.
+- Je mangeais trop. | كنت آكل كثيرًا. | I used to eat too much.
+> La maison était petite, mais il y avait un grand jardin. | كان البيت صغيرًا لكن كانت توجد حديقة كبيرة. | The house was small, but there was a big garden.
+> On commençait l'école à sept heures et demie. | كنا نبدأ المدرسة في السابعة والنصف. | We started school at half past seven.
+? Il y ___ beaucoup d'arbres. | avait / était / avais | il y avait. | il y avait.
+? Nous ___ très contents. | étions / sommions / étaient | nous étions. | nous étions.
+? Il ___ froid dans la classe. | faisait / était / avait | الطقس مع faire. | Weather goes with faire.
+? Les professeurs ___ sévères. | étaient / était / étions | ils étaient. | ils étaient.
+? Je ___ à la cantine à midi. | mangeais / mangais / mangeait | نحافظ على e قبل a. | Keep the e before a.
+? Ce matin-là, il ___. | pleuvait / pleurait / pleuvais | الطقس: il pleuvait. | Weather: il pleuvait.
+
+@lesson G2 | Imparfait ou passé composé ? | imparfait أم passé composé؟ | Imparfait or passé composé?
+intro | في كل قصة زمنان: الإطار (كيف كان الحال) بالـ imparfait، والحدث (ماذا حصل) بالـ passé composé. | Every story has two layers: the setting in the imparfait and the events in the passé composé.
+sum | imparfait = إطار، عادة، وصف. passé composé = حدث حصل مرة وانتهى. | imparfait = setting, habit, description. passé composé = an event that happened and ended.
+# Je dormais quand… | كنت نائمًا عندما... | I was asleep when…
+rule | الشيء المستمر imparfait، والحدث الذي قطعه passé composé: Je dormais quand il est arrivé. | What was going on: imparfait. What interrupted it: passé composé: Je dormais quand il est arrivé.
+rule | شيئان معًا في الوقت نفسه: pendant que + imparfait. | Two things at the same time: pendant que + imparfait.
+- Je lisais quand tu es entré. | كنت أقرأ عندما دخلت. | I was reading when you came in.
+- Il pleuvait quand on est sortis. | كانت تمطر عندما خرجنا. | It was raining when we went out.
+- Elle chantait pendant que je cuisinais. | كانت تغني بينما كنت أطبخ. | She was singing while I was cooking.
+> Nous mangions quand le téléphone a sonné. | كنا نأكل عندما رن الهاتف. | We were eating when the phone rang.
+> Il faisait nuit et, soudain, nous avons vu une lumière. | كان الوقت ليلًا وفجأة رأينا ضوءًا. | It was dark and suddenly we saw a light.
+? Je ___ une douche quand tu as appelé. | prenais / prendrai / prends | الشيء المستمر: imparfait. | What was going on: imparfait.
+? Nous marchions quand il ___ à pleuvoir. | a commencé / commençait / commence | الحدث: passé composé. | The event: passé composé.
+? Il dormait pendant que je ___. | travaillais / travaillerai / travaille | شيئان معًا: imparfait. | Two things together: imparfait.
+? Soudain, la lumière ___. | s'est éteinte / s'éteignait / s'éteindre | soudain: حدث. | soudain: an event.
+? Il ___ beau, alors nous sommes sortis. | faisait / fera / fait | الوصف والإطار: imparfait. | The setting: imparfait.
+? Elle regardait la télé quand on ___ à la porte. | a frappé / frappait / frappe | الحدث الذي قطع: passé composé. | The interrupting event: passé composé.
+# Avant… et un jour… | قبلُ... ويومًا ما... | Before… and one day…
+rule | عادة أو حال قديم: avant، d'habitude، tous les jours + imparfait. | Old habits: avant, d'habitude, tous les jours + imparfait.
+rule | تغيير أو مرة واحدة: un jour، hier، en 2015، une fois + passé composé. | A change or a single time: un jour, hier, en 2015, une fois + passé composé.
+- Avant, je fumais. | قبلُ كنت أدخن. | I used to smoke.
+- Un jour, j'ai arrêté. | يومًا ما توقفت. | One day I stopped.
+- D'habitude, il venait à pied. | عادة كان يأتي مشيًا. | He usually came on foot.
+- Ce jour-là, il a pris un taxi. | في ذلك اليوم أخذ سيارة أجرة. | That day he took a taxi.
+> Avant, j'avais peur de l'eau, et un jour, mon père m'a appris à nager. | قبلُ كنت أخاف من الماء، ويومًا ما علّمني أبي السباحة. | I used to be afraid of water, and one day my father taught me to swim.
+> En 2015, ils ont quitté le village. | في 2015 تركوا القرية. | In 2015 they left the village.
+? Avant, nous ___ dans un appartement. | habitions / habitons / habitez | حال قديم: imparfait. | How things used to be: imparfait.
+? Un jour, elle ___ une lettre. | a reçu / recevait / reçoit | مرة واحدة: passé composé. | A single time: passé composé.
+? D'habitude, il ___ à huit heures. | arrivait / est arrivé / arrivé | عادة في الماضي: imparfait. | A past habit: imparfait.
+? En 2010, nous ___ cette maison. | avons acheté / achetions / achetons | حدث في سنة محددة. | An event in a given year.
+? Quand il était jeune, il ___ les cheveux longs. | avait / aura / a | وصف: imparfait. | Description: imparfait.
+? Hier soir, je ___ à neuf heures. | me suis couché / me couchais / me couche | حدث أمس: passé composé. | An event yesterday: passé composé.
+
+@lesson R1 | La lettre de Marseille (1) : La boîte bleue | رسالة مرسيليا (1): العلبة الزرقاء | The letter from Marseille (1)
+intro | تبدأ هنا قصة طويلة نكملها في كل وحدة. لينا تساعد جدتها سلمى في ترتيب البيت. | A long story starts here and goes on in every unit. Lina is helping her grandmother Salma tidy the house.
+sum | وجدت لينا رسالة من مرسيليا سنة 1974. من هي مادلين؟ البقية في الوحدة القادمة. | Lina found a letter from Marseille from 1974. Who is Madeleine? To be continued.
+# La boîte bleue | العلبة الزرقاء | The blue box
+rule | اقرأ وميّز: ما الذي كان مستمرًا (imparfait)، وما الذي حصل فجأة (passé composé)؟ | Read and sort: what was going on (imparfait) and what suddenly happened (passé composé)?
+- une armoire | خزانة | a wardrobe
+- une enveloppe | ظرف | an envelope
+- signé | موقَّع | signed
+- pâle | شاحب الوجه | pale
+> C'était un samedi de pluie. Je rangeais la chambre de ma grand-mère Salma. | كان يوم سبت ماطرًا. كنت أرتّب غرفة جدتي سلمى. | It was a rainy Saturday. I was tidying my grandmother Salma's room.
+> Elle préparait le thé dans la cuisine et elle chantait. | كانت تحضّر الشاي في المطبخ وتغني. | She was making tea in the kitchen and singing.
+> Soudain, une petite boîte bleue est tombée de l'armoire. | فجأة سقطت علبة زرقاء صغيرة من الخزانة. | Suddenly a small blue box fell out of the wardrobe.
+> Dedans, il y avait une vieille enveloppe : « Marseille, 1974 ». | كان في داخلها ظرف قديم: «مرسيليا، 1974». | Inside there was an old envelope: “Marseille, 1974”.
+> La lettre était en français et signée « Ton amie, Madeleine ». | كانت الرسالة بالفرنسية وموقّعة: «صديقتك مادلين». | The letter was in French and signed “Your friend, Madeleine”.
+> J'ai demandé : « Teta, qui est Madeleine ? » Elle est devenue toute pâle. | سألت: «تيتا، من هي مادلين؟» فشحب وجهها. | I asked, “Teta, who is Madeleine?” She went quite pale.
+? Ce samedi-là, il ___. | pleuvait / neigeait / faisait chaud | un samedi de pluie. | un samedi de pluie.
+? Lina ___ la chambre. | rangeait / peignait / quittait | Je rangeais la chambre. | Je rangeais la chambre.
+? La boîte est tombée ___. | de l'armoire / de la table / du lit | est tombée de l'armoire. | est tombée de l'armoire.
+? La lettre venait de ___. | Marseille / Paris / Lyon | « Marseille, 1974 ». | « Marseille, 1974 ».
+? La lettre était en ___. | français / arabe / anglais | La lettre était en français. | La lettre était en français.
+? Quand Lina a posé la question, la grand-mère ___. | est devenue pâle / a ri / est sortie | Elle est devenue toute pâle. | Elle est devenue toute pâle.
+# Le décor et l'action | الإطار والحدث | Setting and action
+rule | نبدأ القصة بالإطار: C'était…، Il y avait…، Il faisait… ثم الحدث: Soudain… | Start with the setting: C'était…, Il y avait…, Il faisait… then the action: Soudain…
+rule | devenir (يصبح) مع être: Elle est devenue pâle. | devenir (to become) takes être: Elle est devenue pâle.
+- dedans | في الداخل | inside
+- toute pâle | شاحبة تمامًا | quite pale
+- demander | يسأل | to ask
+- un samedi de pluie | سبت ماطر | a rainy Saturday
+> C'était l'hiver et il faisait très froid. | كان الشتاء وكان الجو باردًا جدًا. | It was winter and very cold.
+> Il est devenu médecin en 2018. | أصبح طبيبًا سنة 2018. | He became a doctor in 2018.
+? ___ un soir d'été. Il faisait chaud. | C'était / Il était / C'étaient | بداية القصة: C'était. | Opening a story: C'était.
+? Il ___ devenu tout rouge. | est / a / ait | devenir مع être. | devenir takes être.
+? Elle cuisinait et, ___, on a sonné. | soudain / toujours / d'habitude | الحدث المفاجئ. | The sudden event.
+? J'ai ouvert la boîte. ___, il y avait une clé. | Dedans / Dehors / Demain | في الداخل: dedans. | Inside: dedans.
+? J'ai ___ : « Où est la lettre ? » | demandé / oublié / écouté | السؤال: demander. | A question: demander.
+
+@lesson Q1 | Révision : unité 19 | مراجعة الوحدة 19 | Review: unit 19
+intro | مراجعة الطفولة والذكريات، وزمني الماضي. | Review of childhood, memories and the two past tenses.
+sum | راجعنا الوحدة 19. التالي: الأعياد، والضميران lui وleur، والمستقبل. | Unit 19 reviewed. Next: celebrations, lui and leur, and the future tense.
+words
+# Le passé, deux temps | الماضي بزمنين | Two past tenses
+rule | اسأل: كيف كان الحال؟ imparfait. ماذا حصل؟ passé composé. | Ask: what was it like? imparfait. What happened? passé composé.
+- Il faisait nuit. | كان الوقت ليلًا. | It was dark.
+- Il est tombé. | وقع. | He fell.
+- Je jouais souvent là. | كنت ألعب هنا كثيرًا. | I often played there.
+- J'ai gagné une fois. | فزت مرة. | I won once.
+> Quand nous étions enfants, notre grand-père nous racontait des histoires. | عندما كنا أطفالًا كان جدنا يحكي لنا القصص. | When we were children, our grandfather used to tell us stories.
+> Je cherchais mes clés quand tu es arrivé. | كنت أبحث عن مفاتيحي عندما وصلت. | I was looking for my keys when you arrived.
+? Quand il était petit, il ___ peur des chiens. | avait / aura / était | وصف في الماضي: imparfait. | Description in the past: imparfait.
+? Hier, elle ___ son sac dans le bus. | a oublié / oubliait / oublie | حدث حصل مرة. | An event that happened once.
+? À cette époque, nous ___ au marché tous les vendredis. | allions / sommes allés / allons | عادة في الماضي: imparfait. | A past habit: imparfait.
+? Je me souviens ___ ce village. | de / à / pour | se souvenir de. | se souvenir de.
+? Il y ___ un grand arbre devant la maison. | avait / était / avaient | كان يوجد: il y avait. | There was: il y avait.
+? Ils dormaient quand l'orage ___. | a commencé / commençait / commence | الحدث: passé composé. | The event: passé composé.
+? ___, il n'y avait pas d'ordinateurs. | Autrefois / Bientôt / Demain | الماضي البعيد: autrefois. | Long ago: autrefois.
+? Vous ___ quel âge en 2010 ? | aviez / étiez / aurez | العمر مع avoir، imparfait. | Age with avoir, imparfait.

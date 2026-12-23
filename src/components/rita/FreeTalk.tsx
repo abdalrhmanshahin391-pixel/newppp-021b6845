@@ -6,6 +6,8 @@ import { useEffect, useRef, useState, type CSSProperties, type MutableRefObject 
 import { useDotField } from "@/components/page-hero/useDotField";
 import type { OrbLevels } from "@/components/rita-live/VoiceOrb";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
+import { hasArabic } from "@/lib/rita-grammar-mark";
+import { titleWords } from "@/lib/title-words";
 import "./free-talk.css";
 
 /** What the start screen says; a lesson gives its own (StudyPage.tsx through RitaRealtimeV3). */
@@ -40,7 +42,7 @@ export function FreeTalkIntro({ words: given }: { words?: IntroWords }) {
     const frame = requestAnimationFrame(() => setShown(true));
     return () => cancelAnimationFrame(frame);
   }, []);
-  const words = said.headline.split(" ");
+  const words = titleWords(said.headline);
 
   return (
     <div ref={hero} className="uz-rc-hero ft-hero">
@@ -55,8 +57,13 @@ export function FreeTalkIntro({ words: given }: { words?: IntroWords }) {
         <span className="ft-kicker-mark" aria-hidden="true" />
         {said.kicker}
       </p>
-      {/* A lesson's name can be English: its words keep their own order. */}
-      <h1 className="ft-title" dir="auto" data-shown={shown ? "on" : undefined}>
+      {/* A lesson's name can be English, or Arabic after a code (C1-U65-G1): its words keep their
+          own order. */}
+      <h1
+        className="ft-title"
+        dir={hasArabic(said.headline) ? "rtl" : "ltr"}
+        data-shown={shown ? "on" : undefined}
+      >
         <span className="sr-only">{said.headline}</span>
         <span aria-hidden="true">
           {words.map((word, i) => (

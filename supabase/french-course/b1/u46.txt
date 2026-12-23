@@ -1,0 +1,206 @@
+@unit 46 | البيئة والمستقبل | The environment and the future
+
+@words W1 | البيئة | The environment
+le réchauffement | الاحترار | warming | Le réchauffement est un danger réel. | الاحترار خطر حقيقي. | Warming is a real danger. | 🌡️
+une énergie | طاقة | energy | Le soleil est une énergie propre. | الشمس طاقة نظيفة. | The sun is a clean energy. | ☀️
+une espèce | نوع (حيوان أو نبات) | species | C'est une espèce protégée. | هذا نوع محمي. | It's a protected species. | 🐢
+une forêt | غابة | forest | Une forêt a brûlé cet été. | احترقت غابة هذا الصيف. | A forest burned down this summer. | 🌲
+la sécheresse | الجفاف | drought | La sécheresse dure depuis trois ans. | يستمر الجفاف منذ ثلاث سنوات. | The drought has lasted three years. | 🏜️
+une inondation | فيضان | flood | L'orage a causé une inondation. | تسببت العاصفة بفيضان. | The storm caused a flood. | 🌧️
+le recyclage | إعادة التدوير | recycling | Le recyclage devient un réflexe. | صارت إعادة التدوير عادة تلقائية. | Recycling is becoming second nature. | ♻️
+un geste | لفتة، تصرّف صغير | gesture, small action | C'est un geste simple. | هذا تصرّف بسيط. | It's a simple gesture. | 🤲
+polluer | يلوّث | to pollute | Il faut arrêter de polluer la mer. | يجب التوقف عن تلويث البحر. | We must stop polluting the sea. | 🏭
+économiser | يوفّر | to save (money, energy) | On peut économiser l'eau facilement. | يمكننا توفير الماء بسهولة. | We can easily save water. | 💧
+jeter | يرمي | to throw away | Ne va pas jeter ce pain ! | لا ترمِ هذا الخبز! | Don't throw that bread away! | 🗑️
+durable | مستدام | sustainable, lasting | On cherche une solution durable. | نبحث عن حل مستدام. | We're looking for a lasting solution. | 🌱
+* Cette {espèce} a presque disparu. | كاد هذا النوع يختفي. | This species has almost disappeared.
+* Nous {économisons} l'eau depuis la {sécheresse}. | نوفّر الماء منذ الجفاف. | We've been saving water since the drought.
+* Ces usines {polluent} la rivière. | تلوّث هذه المصانع النهر. | These factories pollute the river.
+* L'{énergie} solaire coûte de moins en moins cher. | تكلفة الطاقة الشمسية تنخفض باستمرار. | Solar energy is getting cheaper and cheaper.
+* L'{inondation} a détruit le pont. | دمّر الفيضان الجسر. | The flood destroyed the bridge.
+* Ne {jette} rien par terre ! | لا ترمِ شيئًا على الأرض! | Don't throw anything on the ground!
+
+@lesson S1 | Agir au quotidien | نتصرف كل يوم | Taking action every day
+intro | نتكلم عن عاداتنا البيئية، ونقترح تغييرات صغيرة من دون أن نعظ. | We talk about our green habits and suggest small changes without preaching.
+sum | J'essaie de moins gaspiller. / On pourrait faire du covoiturage. / Chaque geste compte. | J'essaie de moins gaspiller. / On pourrait faire du covoiturage. / Chaque geste compte.
+# Mes petits gestes | تصرفاتي الصغيرة | My little habits
+rule | نحكي عن عاداتنا: J'ai arrêté de… Je fais attention à… J'évite de… | Talking about habits: J'ai arrêté de… Je fais attention à… J'évite de…
+rule | plutôt que de + مصدر = بدلًا من: Je marche plutôt que de prendre la voiture. | plutôt que de + infinitive = rather than: Je marche plutôt que de prendre la voiture.
+- faire du covoiturage | يتشارك السيارة | to car-share
+- éviter de | يتجنب أن | to avoid
+- plutôt que de | بدلًا من أن | rather than
+- acheter d'occasion | يشتري المستعمل | to buy second-hand
+- une gourde | قارورة ماء | a water bottle
+> J'évite d'acheter des bouteilles en plastique. | أتجنب شراء الزجاجات البلاستيكية. | I avoid buying plastic bottles.
+> Répare ton vélo plutôt que d'en acheter un neuf ! | أصلح دراجتك بدلًا من شراء واحدة جديدة! | Mend your bike rather than buying a new one!
+? J'ai arrêté ___ du plastique. | d'acheter / à acheter / en achetant | arrêter de ← d'. | arrêter de → d'.
+? Prends le bus plutôt ___ de conduire. | que / de / à | العبارة: plutôt que de. | The phrase: plutôt que de.
+? Je fais attention ___ ma consommation d'eau. | à / de / sur | faire attention à. | faire attention à.
+? On partage la voiture : on fait du ___. | covoiturage / recyclage / jardinage | نتشارك السيارة: covoiturage. | Sharing the car: covoiturage.
+? J'évite de ___ la nourriture. | gaspiller / gaspille / gaspillé | بعد éviter de مصدر. | After éviter de, an infinitive.
+? Chaque geste ___ ! | compte / comptent / compter | chaque + مفرد. | chaque + singular.
+# Convaincre sans fâcher | نقنع من دون أن نُغضب | Persuading without upsetting
+rule | نقترح: On pourrait… Et si on essayait de… ? Ça ne coûte rien de… | Suggesting: On pourrait… Et si on essayait de… ? Ça ne coûte rien de…
+rule | الأرقام تقنع: la moitié de، un tiers de، 80 % de. | Figures persuade: la moitié de, un tiers de, 80 % de.
+- Ça ne coûte rien de… | لا يكلّف شيئًا أن... | It costs nothing to…
+- la plupart des gens | معظم الناس | most people
+- un quart de | ربع | a quarter of
+- à long terme | على المدى البعيد | in the long run
+> Un tiers de la nourriture est jeté chaque année. | يُرمى ثلث الطعام كل سنة. | A third of all food is thrown away every year.
+> À long terme, une lampe solaire est moins chère. | على المدى البعيد المصباح الشمسي أرخص. | In the long run, a solar lamp is cheaper.
+? Ça ne coûte ___ d'essayer. | rien / pas / personne | لا يكلّف شيئًا: ne … rien. | Costs nothing: ne … rien.
+? La plupart ___ gens trient leurs déchets. | des / de / les | العبارة: la plupart des. | The phrase: la plupart des.
+? Et si on ___ moins la voiture ? | prenait / prendra / prendre | اقتراح: Et si on + imparfait. | A suggestion: Et si on + imparfait.
+? 25 %, c'est un ___. | quart / tiers / demi | 25 % = ربع. | 25% = a quarter.
+? À long ___, on économise beaucoup. | terme / temps / fin | العبارة: à long terme. | The phrase: à long terme.
+? On ___ planter des arbres dans la cour. | pourrait / pourrais / pouvoir | on: -ait. | on: -ait.
+
+@words W2 | الأهداف والتغيير | Goals and change
+un objectif | هدف | aim, goal | Il s'est fixé un objectif clair. | حدّد لنفسه هدفًا واضحًا. | He set himself a clear goal. | 🎯
+un moyen | وسيلة | means, way | Il y a toujours un moyen. | توجد وسيلة دائمًا. | There's always a way. | 🛤️
+un obstacle | عائق | obstacle | L'argent n'est pas un obstacle. | المال ليس عائقًا. | Money isn't an obstacle. | 🚧
+un avenir | مستقبل | future | Ils veulent un avenir meilleur. | يريدون مستقبلًا أفضل. | They want a better future. | 🌅
+une génération | جيل | generation | C'est une génération inquiète. | هذا جيل قلق. | It's a worried generation. | 👨‍👩‍👧
+une manifestation | مظاهرة | demonstration | J'ai vu une manifestation en ville. | رأيت مظاهرة في المدينة. | I saw a demonstration in town. | 📢
+agir | يتصرف، يعمل | to act | Il est temps d'agir. | حان وقت العمل. | It's time to act. | ⚡
+réduire | يخفّض | to reduce | On doit réduire nos déchets. | علينا أن نخفّض نفاياتنا. | We must reduce our waste. | 📉
+transformer | يحوّل | to transform | On va transformer ce phare en musée. | سنحوّل هذه المنارة إلى متحف. | We're going to turn this lighthouse into a museum. | 🔄
+planter | يزرع | to plant | Il aime planter des arbres. | يحب زراعة الأشجار. | He likes planting trees. | 🌳
+convenir | يناسب | to suit | Quelle date peut te convenir ? | أي تاريخ يمكن أن يناسبك؟ | What date might suit you? | 👌
+menacé | مهدَّد | threatened, endangered | Cet oiseau est menacé. | هذا الطائر مهدَّد. | This bird is endangered. | 🦅
+* Nous avons {planté} cent arbres. | زرعنا مئة شجرة. | We planted a hundred trees.
+* Ils ont {transformé} la gare en marché. | حوّلوا المحطة إلى سوق. | They turned the station into a market.
+* La ville veut {réduire} le bruit. | تريد المدينة تخفيض الضجيج. | The city wants to reduce noise.
+* Notre {objectif} est de finir en mai. | هدفنا أن ننهي في أيار. | Our goal is to finish in May.
+* Cette {génération} veut {agir}. | يريد هذا الجيل أن يعمل. | This generation wants to act.
+* Des milliers d'animaux sont {menacés}. | آلاف الحيوانات مهددة. | Thousands of animals are threatened.
+
+@lesson G1 | Exprimer le but | نعبّر عن الهدف | Expressing purpose
+intro | لماذا نفعل شيئًا؟ لكي، حتى، خوفًا من أن. | Why do we do something? In order to, so that, for fear that.
+sum | pour / afin de + مصدر. pour que / afin que + subjonctif. de peur de، de façon à. | pour / afin de + infinitive. pour que / afin que + subjonctif. de peur de, de façon à.
+# pour, pour que | لكي أفعل، لكي يفعل | To, so that
+rule | فاعل واحد: pour أو afin de + مصدر: J'économise pour voyager. | One subject: pour or afin de + infinitive: J'économise pour voyager.
+rule | فاعلان: pour que أو afin que + subjonctif: Je parle fort pour qu'il m'entende. | Two subjects: pour que or afin que + subjonctif: Je parle fort pour qu'il m'entende.
+rule | النفي: pour ne pas + مصدر: Je note pour ne pas oublier. | Negative: pour ne pas + infinitive: Je note pour ne pas oublier.
+- pour réussir | لكي ينجح | in order to succeed
+- afin de réduire | من أجل التخفيض | in order to reduce
+- pour que tu comprennes | لكي تفهم | so that you understand
+- pour ne pas tomber | لكي لا يقع | so as not to fall
+> Ferme la porte pour que le chat ne sorte pas. | أغلق الباب لكي لا يخرج القط. | Close the door so the cat doesn't get out.
+> Ils ont manifesté afin de sauver la forêt. | تظاهروا من أجل إنقاذ الغابة. | They demonstrated in order to save the forest.
+? Je t'explique pour que tu ___. | comprennes / comprends / comprendre | pour que + subjonctif. | pour que + subjonctif.
+? Il travaille ___ payer ses études. | pour / pour que / afin | فاعل واحد: pour + مصدر. | One subject: pour + infinitive.
+? Parle moins fort afin que le bébé ___. | dorme / dort / dormira | afin que + subjonctif. | afin que + subjonctif.
+? Elle court pour ___ rater le bus. | ne pas / pas / ne | النفي كله قبل المصدر. | The whole negative before the infinitive.
+? Nous agissons ___ de protéger la planète. | afin / pour / but | afin de + مصدر. | afin de + infinitive.
+? Je laisse la lumière pour que les enfants n'___ pas peur. | aient / ont / auront | pour que + subjonctif. | pour que + subjonctif.
+# de peur de, de façon à | خوفًا من أن، بحيث | For fear of, so as to
+rule | de peur de + مصدر = خوفًا من أن: Il se tait de peur de la blesser. | de peur de + infinitive = for fear of: Il se tait de peur de la blesser.
+rule | de façon à، de manière à + مصدر = بحيث: Assieds-toi de façon à voir l'écran. | de façon à, de manière à + infinitive = so as to: Assieds-toi de façon à voir l'écran.
+rule | dans le but de + مصدر (رسمي). | dans le but de + infinitive (formal).
+- de peur de tomber | خوفًا من الوقوع | for fear of falling
+- de façon à finir | بحيث ينهي | so as to finish
+- dans le but de | بهدف | with the aim of
+- exprès | عمدًا | on purpose
+> Elle parlait bas de peur de réveiller tout le monde. | كانت تتكلم بصوت منخفض خوفًا من إيقاظ الجميع. | She spoke softly for fear of waking everyone.
+> Pardon, je ne l'ai pas fait exprès ! | آسف، لم أفعلها عمدًا! | Sorry, I didn't do it on purpose!
+? Il ne dit rien de peur ___ se tromper. | de / que / à | de peur de + مصدر. | de peur de + infinitive.
+? Range tes affaires de façon ___ gagner de la place. | à / de / que | de façon à + مصدر. | de façon à + infinitive.
+? Il m'a poussé ___ : il voulait que je tombe ! | exprès / par hasard / à peine | عمدًا: exprès. | On purpose: exprès.
+? L'association a été créée dans le ___ d'aider les réfugiés. | but / moyen / geste | العبارة: dans le but de. | The phrase: dans le but de.
+? Je prends des notes de manière à ne ___ oublier. | rien / quelque chose / personne | ألا أنسى شيئًا: ne rien. | To forget nothing: ne rien.
+? Elle s'est levée tôt pour ___ le lever du soleil. | voir / qu'elle voie / voit | فاعل واحد: pour + مصدر. | One subject: pour + infinitive.
+
+@lesson G2 | La mise en relief | التأكيد على جزء من الجملة | Emphasis
+intro | نضع الضوء على الكلمة المهمة: C'est lui que j'attends. Ce que je veux, c'est agir. | We shine a light on the word that matters: C'est lui que j'attends. Ce que je veux, c'est agir.
+sum | C'est … qui / que / dont / où. Ce qui…, c'est… Moi, je… | C'est … qui / que / dont / où. Ce qui…, c'est… Moi, je…
+# C'est … que | هو الذي... | It is … that
+rule | c'est … qui للفاعل، c'est … que لكل ما عداه: C'est à Paul que je parle. | c'est … qui for the subject, c'est … que for everything else: C'est à Paul que je parle.
+rule | حرف الجر يبقى مع الكلمة: C'est avec elle que je pars. C'est de toi que je parle. | The preposition stays with the word: C'est avec elle que je pars. C'est de toi que je parle.
+rule | الجمع: Ce sont mes parents qui décident. | Plural: Ce sont mes parents qui décident.
+- C'est à toi que je parle. | معك أنت أتكلم. | It's you I'm talking to.
+- C'est demain que je pars. | غدًا أغادر. | It's tomorrow that I leave.
+- C'est pour ça que… | لهذا السبب... | That's why…
+- C'est grâce à lui que… | بفضله هو... | It's thanks to him that…
+> C'est pour nos enfants que nous devons agir. | من أجل أولادنا يجب أن نعمل. | It's for our children that we must act.
+> C'est grâce à vous que l'île est propre. | بفضلكم أنتم الجزيرة نظيفة. | It's thanks to you that the island is clean.
+? C'est avec Lina ___ je travaille. | que / qui / dont | غير الفاعل: c'est … que. | Not the subject: c'est … que.
+? C'est la mairie ___ a organisé la fête. | qui / que / où | الفاعل: c'est … qui. | The subject: c'est … qui.
+? C'est ___ toi que je pense. | à / de / avec | penser à: يبقى الحرف مع الكلمة. | penser à: the preposition stays with the word.
+? C'est pour ça ___ je suis venu. | que / qui / dont | العبارة: c'est pour ça que. | The phrase: c'est pour ça que.
+? Ce sont les élèves qui ___ planté ces arbres. | ont / a / avons | الفعل يتبع les élèves. | The verb follows les élèves.
+? C'est ___ que je parle, pas de toi ! | d'elle / à elle / elle | parler de: يبقى الحرف مع الكلمة. | parler de: the preposition stays with the word.
+# Ce que je veux, c'est… | ما أريده هو... | What I want is…
+rule | ce qui، ce que، ce dont … ، c'est …: Ce qui compte، c'est d'agir. | ce qui, ce que, ce dont … , c'est …: Ce qui compte, c'est d'agir.
+rule | قبل مصدر نقول c'est de: Le plus dur، c'est de commencer. | Before an infinitive, c'est de: Le plus dur, c'est de commencer.
+rule | في الكلام اليومي نكرر الاسم بضمير: Moi، je reste. Cette forêt، on doit la sauver. | In speech, a noun is echoed by a pronoun: Moi, je reste. Cette forêt, on doit la sauver.
+- Le mieux, c'est de… | الأفضل هو أن... | The best thing is to…
+- Moi, je pense que… | أنا أظن أن... | Personally, I think…
+- Lui, il s'en moque. | هو لا يهمه الأمر. | He doesn't care.
+- Ce qui m'inquiète, c'est… | ما يقلقني هو... | What worries me is…
+> Le plus important, c'est d'agir ensemble. | الأهم هو أن نعمل معًا. | The most important thing is to act together.
+> Ce dont on manque, c'est de temps. | ما ينقصنا هو الوقت. | What we lack is time.
+? Le plus difficile, c'est ___ commencer. | de / à / que | قبل مصدر: c'est de. | Before an infinitive: c'est de.
+? ___ m'inquiète, c'est la sécheresse. | Ce qui / Ce que / Ce dont | بعده فعل: ce qui. | A verb follows: ce qui.
+? Ce ___ nous avons besoin, c'est de courage. | dont / que / qui | avoir besoin de: ce dont. | avoir besoin de: ce dont.
+? ___, elle ne mange pas de viande. | Elle / Lui / Ils | التكرار مع elle: Elle, elle… | Echoing elle: Elle, elle…
+? Cette plage, on ___ nettoie chaque dimanche. | la / le / lui | plage مؤنث: la. | plage is feminine: la.
+? ___, je préfère le train. | Moi / Je / Me | التأكيد على je: Moi, je… | Stressing je: Moi, je…
+
+@lesson R1 | Le phare de Kerlann (14) : L'horloger de Brest | منارة كيرلان (14): ساعاتي بريست | The Kerlann lighthouse (14)
+intro | ياسمين تذهب إلى بريست لتقنع يان بالعودة. وليست وحدها. | Yasmine goes to Brest to persuade Yann to come back. She isn't alone.
+sum | آلان صار بحارًا منقذًا. وعندما عرف الحقيقة ركب أول سفينة. | Alan became a sea rescuer. When he learned the truth, he took the first boat.
+# L'homme aux montres | رجل الساعات | The man with the watches
+rule | اقرأ وابحث عن الهدف (pour que، afin de) وعن c'est … qui / que. | Read and find purposes (pour que, afin de) and c'est … qui / que.
+- une horloge | ساعة حائط | a clock
+- un marin | بحّار | a sailor
+- trembler | يرتجف | to tremble
+- tendre la main | يمدّ يده | to hold out one's hand
+> Dans la boutique, cent horloges faisaient tic-tac en même temps. | في الدكان كانت مئة ساعة تدق معًا. | In the shop a hundred clocks were ticking at once.
+> « Je l'ai fait pour qu'il ait une vie, a dit le vieil homme. C'est tout. » | قال الرجل العجوز: «فعلت ذلك لكي تكون له حياة. هذا كل شيء». | “I did it so that he could have a life,” said the old man. “That's all.”
+> « Et vous ? – Moi, je répare le temps des autres. » | «وأنت؟ – أنا أصلح وقت الآخرين». | “And you?” “Me, I mend other people's time.”
+> La porte s'est ouverte. Un homme en uniforme de sauveteur est entré. | فُتح الباب. ودخل رجل بزي المنقذين. | The door opened. A man in a rescuer's uniform walked in.
+> « C'est à cause de cette nuit-là que je suis devenu sauveteur », a-t-il dit. | قال: «بسبب تلك الليلة صرت منقذًا». | “It's because of that night that I became a rescuer,” he said.
+> « Deux cent douze personnes. C'est vous qui les avez sauvées, Yann. » | «مئتان واثنا عشر شخصًا. أنت الذي أنقذتهم يا يان». | “Two hundred and twelve people. It's you who saved them, Yann.”
+> Alan a tendu la main. Et toutes les horloges ont sonné midi. | مدّ آلان يده. ودقّت كل الساعات الثانية عشرة ظهرًا. | Alan held out his hand. And all the clocks struck noon.
+? Dans la boutique, il y a ___. | cent horloges / cent lampes / cent livres | cent horloges. | cent horloges.
+? Yann a menti pour qu'Alan ___. | ait une vie / soit riche / parte en mer | pour qu'il ait une vie. | pour qu'il ait une vie.
+? Alan est devenu ___. | sauveteur / horloger / maire | je suis devenu sauveteur. | je suis devenu sauveteur.
+? Alan a sauvé ___ personnes. | 212 / 112 / 202 | Deux cent douze personnes. | Deux cent douze personnes.
+? Alan pense que c'est ___ qui a sauvé ces gens. | Yann / Anne / le hasard | C'est vous qui les avez sauvées. | C'est vous qui les avez sauvées.
+? À la fin, il est ___. | midi / minuit / 2 h 15 | ont sonné midi. | ont sonné midi.
+# Remercier du fond du cœur | نشكر من القلب | Thanking from the heart
+rule | merci de + مصدر في الماضي: Merci d'être venu. Merci de m'avoir aidé. | merci de + past infinitive: Merci d'être venu. Merci de m'avoir aidé.
+rule | C'est grâce à toi que… = بفضلك أنت. | C'est grâce à toi que… = it's thanks to you that…
+- Merci d'être venu. | شكرًا لأنك جئت. | Thank you for coming.
+- Merci de m'avoir écouté. | شكرًا لأنك استمعت إليّ. | Thank you for listening to me.
+- du fond du cœur | من أعماق القلب | from the bottom of my heart
+- Je te dois tout. | أدين لك بكل شيء. | I owe you everything.
+> Merci de m'avoir dit la vérité. | شكرًا لأنك قلت لي الحقيقة. | Thank you for telling me the truth.
+> C'est grâce à elle que j'ai repris mes études. | بفضلها هي عدت إلى الدراسة. | It's thanks to her that I went back to studying.
+? Merci ___ si nombreux ! | d'être venus / de venus / d'avoir venus | merci de + مصدر في الماضي. | merci de + past infinitive.
+? Merci de m'___ aidé. | avoir / être / ayant | aider مع avoir. | aider takes avoir.
+? C'est ___ à toi que j'ai réussi. | grâce / cause / merci | سبب جيد: grâce à. | A good cause: grâce à.
+? Je vous remercie du ___ du cœur. | fond / bout / bord | العبارة: du fond du cœur. | The phrase: du fond du cœur.
+? Elle est devenue médecin pour ___ les autres. | soigner / qu'elle soigne / soigne | فاعل واحد: pour + مصدر. | One subject: pour + infinitive.
+
+@lesson Q1 | Révision : unité 46 | مراجعة الوحدة 46 | Review: unit 46
+intro | مراجعة البيئة والهدف والتأكيد. | Review of the environment, purpose and emphasis.
+sum | راجعنا الوحدة 46. التالي: نهاية قصة المنارة، وكيف تتكوّن الكلمات. | Unit 46 reviewed. Next: the end of the lighthouse story, and how words are built.
+words
+# Pour quoi, pour qui ? | من أجل ماذا؟ من أجل من؟ | What for, who for?
+rule | pour + مصدر، pour que + subjonctif. c'est … qui للفاعل، c'est … que لغيره. | pour + infinitive, pour que + subjonctif. c'est … qui for the subject, c'est … que otherwise.
+- afin que tout change | لكي يتغير كل شيء | so that everything changes
+- C'est toi qui as raison. | أنت على حق. | You're the one who's right.
+- C'est là que j'habite. | هناك أسكن. | That's where I live.
+- faire exprès | يفعل عمدًا | to do on purpose
+> On a planté des arbres pour que la rue soit plus fraîche. | زرعنا أشجارًا لكي يكون الشارع أبرد. | We planted trees so that the street would be cooler.
+> Ce qui manque ici, c'est un peu de vert. | ما ينقص هنا هو القليل من الخضرة. | What's missing here is a bit of greenery.
+? Je t'écris pour que tu ___ ma décision. | connaisses / connais / connaîtras | pour que + subjonctif. | pour que + subjonctif.
+? C'est mon grand-père ___ a construit cette maison. | qui / que / dont | الفاعل: c'est … qui. | The subject: c'est … qui.
+? Éteins la lumière afin ___ l'énergie. | d'économiser / qu'économiser / à économiser | afin de ← d'. | afin de → d'.
+? Il n'a pas plu depuis un an : c'est la ___. | sécheresse / inondation / forêt | لا مطر: sécheresse. | No rain: sécheresse.
+? ___ je rêve, c'est d'une ville sans voitures. | Ce dont / Ce que / Ce qui | rêver de: ce dont. | rêver de: ce dont.
+? Le mieux, c'est ___ tout de suite. | d'en parler / à en parler / en parler de | قبل مصدر: c'est de. | Before an infinitive: c'est de.
+? Les ours blancs sont une espèce ___. | menacée / menacé / menacées | espèce مؤنث مفرد. | espèce is feminine singular.
+? Ils ont ___ l'usine en théâtre. | transformé / réduit / jeté | حوّلوا: transformer en. | Turned into: transformer en.

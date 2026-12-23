@@ -1,0 +1,205 @@
+@unit 40 | الأشياء والتقنية | Objects and technology
+
+@words W1 | الأجهزة والاستعمال | Devices and how to use them
+un appareil | جهاز | device | Ne touche pas, c'est un appareil fragile ! | لا تلمسه، هذا جهاز حساس! | Don't touch it, it's a fragile device! | 📟
+un bouton | زر | button | Il manque un bouton rouge. | ينقص زر أحمر. | A red button is missing. | 🔘
+un chargeur | شاحن | charger | Tu as un chargeur ? | هل عندك شاحن؟ | Do you have a charger? | 🔌
+un logiciel | برنامج | software | C'est un logiciel gratuit. | هذا برنامج مجاني. | It's free software. | 💿
+un fichier | ملف حاسوب | computer file | J'ai perdu un fichier important. | أضعت ملفًا مهمًا. | I've lost an important file. | 📄
+un mode d'emploi | دليل الاستعمال | instructions, manual | Il y a un mode d'emploi en arabe. | يوجد دليل استعمال بالعربية. | There's a manual in Arabic. | 📘
+une prise | مقبس كهرباء | socket | Je cherche une prise pour mon téléphone. | أبحث عن مقبس لهاتفي. | I'm looking for a socket for my phone. | 🔋
+appuyer sur | يضغط على | to press | Il faut appuyer sur le bouton vert. | يجب الضغط على الزر الأخضر. | You have to press the green button. | 👆
+brancher | يوصل بالكهرباء | to plug in | N'oublie pas de brancher le frigo. | لا تنسَ أن توصل الثلاجة. | Don't forget to plug in the fridge. | 🔌
+enregistrer | يحفظ، يسجّل | to save, to record | Pense à enregistrer ton travail. | تذكّر أن تحفظ عملك. | Remember to save your work. | 💾
+pratique | عملي | practical, handy | C'est petit et très pratique. | هذا صغير وعملي جدًا. | It's small and very handy. | 👌
+en panne | معطل | out of order | Le lave-linge est en panne. | الغسالة معطلة. | The washing machine is out of order. | 🛑
+* {Appuyez} deux fois sur ce {bouton}. | اضغطوا مرتين على هذا الزر. | Press this button twice.
+* J'ai {branché} mon {chargeur}, mais rien ne se passe. | وصلت شاحني لكن لا شيء يحدث. | I've plugged in my charger but nothing's happening.
+* Le {fichier} est trop lourd pour être envoyé. | الملف أكبر من أن يُرسل. | The file is too big to send.
+* Personne ne lit le {mode} d'emploi. | لا أحد يقرأ دليل الاستعمال. | Nobody reads the manual.
+* Tu as {enregistré} le document ? | هل حفظت المستند؟ | Have you saved the document?
+* Ce {logiciel} corrige les fautes. | هذا البرنامج يصحح الأخطاء. | This software corrects mistakes.
+
+@lesson S1 | Ça ne marche pas ! | لا يعمل! | It doesn't work!
+intro | نشرح مشكلة تقنية لخدمة الزبائن ونتبع التعليمات خطوة بخطوة. | We explain a technical problem to customer service and follow instructions step by step.
+sum | Mon ordinateur plante tout le temps. / Avez-vous essayé de le redémarrer ? | Mon ordinateur plante tout le temps. / Avez-vous essayé de le redémarrer ?
+# Décrire la panne | نصف العطل | Describing the fault
+rule | نصف: L'écran est noir. Il s'éteint tout seul. Ça fait un drôle de bruit. | We describe: L'écran est noir. Il s'éteint tout seul. Ça fait un drôle de bruit.
+rule | نقول متى بدأ: Ça a commencé hier. Depuis la mise à jour… | When it began: Ça a commencé hier. Depuis la mise à jour…
+- L'écran est noir. | الشاشة سوداء. | The screen is black.
+- Il s'éteint tout seul. | ينطفئ وحده. | It switches itself off.
+- L'ordinateur plante. | الحاسوب يتوقف فجأة. | The computer crashes.
+- une mise à jour | تحديث | an update
+- un drôle de bruit | صوت غريب | a funny noise
+> Depuis la mise à jour, mon téléphone s'éteint tout seul. | منذ التحديث ينطفئ هاتفي وحده. | Since the update, my phone has been switching itself off.
+> La machine fait un drôle de bruit quand elle tourne. | تصدر الآلة صوتًا غريبًا عندما تدور. | The machine makes a funny noise when it runs.
+? L'ordinateur s'éteint ___ seul. | tout / toute / tous | وحده: tout seul. | By itself: tout seul.
+? Il fait un drôle ___ bruit. | de / du / en | العبارة: un drôle de. | The phrase: un drôle de.
+? Mon ordinateur ___ dès que j'ouvre ce fichier. | plante / plantes / planter | يتوقف فجأة: planter. | To crash: planter.
+? J'ai installé la mise ___ jour. | à / en / de | العبارة: mise à jour. | The phrase: mise à jour.
+? L'écran ___ noir et je ne vois rien. | reste / restes / rester | الفاعل l'écran. | The subject is l'écran.
+? Ça marchait bien, mais ___ hier, plus rien ! | depuis / pendant / il y a | بدأ أمس ومستمر: depuis. | Started yesterday, still going on: depuis.
+# Suivre les instructions | نتبع التعليمات | Following instructions
+rule | التعليمات المكتوبة بالمصدر: Appuyer sur le bouton. Attendre dix secondes. | Written instructions use the infinitive: Appuyer sur le bouton. Attendre dix secondes.
+rule | بالكلام: Il suffit de… Vous n'avez qu'à… | Spoken: Il suffit de… Vous n'avez qu'à…
+- redémarrer | يعيد التشغيل | to restart
+- Il suffit de… | يكفي أن... | You just need to…
+- Tu n'as qu'à… | ما عليك إلا أن... | You only have to…
+- cliquer sur | ينقر على | to click on
+> Vous n'avez qu'à le redémarrer et attendre une minute. | ما عليك إلا أن تعيد تشغيله وتنتظر دقيقة. | You only have to restart it and wait a minute.
+> Il suffit de cliquer ici pour changer la langue. | يكفي أن تنقر هنا لتغيير اللغة. | Just click here to change the language.
+? Il ___ de cliquer sur « OK ». | suffit / faut / peut | il suffit de + مصدر. | il suffit de + infinitive.
+? Tu n'as ___ appeler le service clients. | qu'à / que / qu'en | العبارة: n'avoir qu'à. | The phrase: n'avoir qu'à.
+? (mode d'emploi) ___ la porte avant de démarrer. | Fermer / Fermé / Fermait | تعليمات مكتوبة: مصدر. | Written instructions: infinitive.
+? Cliquez ___ l'image pour l'agrandir. | sur / à / dans | cliquer sur. | cliquer sur.
+? Avez-vous essayé ___ le redémarrer ? | de / à / pour | essayer de. | essayer de.
+? N'___ pas sur ce bouton rouge ! | appuyez / allumez / éteignez | على الزر: appuyer sur. | A button: appuyer sur.
+
+@words W2 | الاختراع والمستقبل | Invention and the future
+une invention | اختراع | invention | La roue est une invention géniale. | العجلة اختراع عبقري. | The wheel is a brilliant invention. | 🛞
+la recherche | البحث العلمي | research | La recherche coûte cher. | البحث العلمي مكلف. | Research is expensive. | 🔬
+un robot | روبوت | robot | Un robot nettoie la maison. | روبوت ينظف البيت. | A robot cleans the house. | 🤖
+le progrès | التقدم | progress | Le progrès ne s'arrête jamais. | التقدم لا يتوقف أبدًا. | Progress never stops. | 🚀
+une machine | آلة | machine | C'est une machine à coudre. | هذه آلة خياطة. | It's a sewing machine. | ⚙️
+un inconvénient | عيب، سلبية | drawback | Le prix est un inconvénient. | السعر عيب. | The price is a drawback. | 👎
+améliorer | يحسّن | to improve | Il faut améliorer ce service. | يجب تحسين هذه الخدمة. | This service needs improving. | 📈
+remplacer | يستبدل | to replace | Une machine peut remplacer dix personnes. | يمكن لآلة أن تحل محل عشرة أشخاص. | One machine can replace ten people. | 🔄
+créer | يبتكر، ينشئ | to create | Elle rêve de créer un jeu vidéo. | تحلم بابتكار لعبة فيديو. | She dreams of creating a video game. | 🎮
+dépendre de | يعتمد على | to depend on | Je ne veux pas dépendre de mon téléphone. | لا أريد أن أعتمد على هاتفي. | I don't want to depend on my phone. | 🔗
+utile | مفيد | useful | Ce guide est vraiment utile. | هذا الدليل مفيد حقًا. | This guide is really useful. | 🧰
+solide | متين | solid, sturdy | Ma vieille valise est solide. | حقيبتي القديمة متينة. | My old suitcase is sturdy. | 🧳
+* Cette découverte a {amélioré} notre vie. | حسّن هذا الاكتشاف حياتنا. | This discovery improved our lives.
+* Les robots vont-ils nous {remplacer} ? | هل ستحل الروبوتات محلنا؟ | Will robots replace us?
+* Elle a {créé} son entreprise à vingt ans. | أسست شركتها في العشرين. | She set up her company at twenty.
+* Ça {dépend} du prix. | هذا يعتمد على السعر. | It depends on the price.
+* Chaque {invention} a ses avantages et ses {inconvénients}. | لكل اختراع إيجابياته وسلبياته. | Every invention has its pros and cons.
+* La {recherche} avance vite. | البحث العلمي يتقدم بسرعة. | Research is moving fast.
+
+@lesson G1 | Lequel, auquel, duquel | الذي معه، الذي إليه: lequel، auquel | Lequel, auquel, duquel
+intro | بعد حرف جر لا نستعمل que: نقول avec lequel، sur laquelle، auquel. | After a preposition we can't use que: we say avec lequel, sur laquelle, auquel.
+sum | حرف جر + lequel / laquelle / lesquels / lesquelles. à + lequel = auquel. de + lequel = duquel. | preposition + lequel / laquelle / lesquels / lesquelles. à + lequel = auquel. de + lequel = duquel.
+# le stylo avec lequel j'écris | القلم الذي أكتب به | The pen I write with
+rule | للأشياء: avec، sur، dans، pour + lequel، laquelle، lesquels، lesquelles. | For things: avec, sur, dans, pour + lequel, laquelle, lesquels, lesquelles.
+rule | للأشخاص نفضّل qui: l'ami avec qui je voyage. | For people, qui is preferred: l'ami avec qui je voyage.
+- la chaise sur laquelle… | الكرسي الذي عليه... | the chair on which…
+- les outils avec lesquels… | الأدوات التي بها... | the tools with which…
+- la raison pour laquelle… | السبب الذي من أجله... | the reason why…
+- la personne à qui… | الشخص الذي إليه... | the person to whom…
+> C'est l'entreprise pour laquelle je travaille. | هذه هي الشركة التي أعمل لها. | This is the company I work for.
+> Voilà la raison pour laquelle je suis venu. | هذا هو السبب الذي جئت من أجله. | That's the reason I came.
+? Le couteau avec ___ je coupe le pain est cassé. | lequel / laquelle / que | couteau مذكر. | couteau is masculine.
+? La table sur ___ il écrit est ancienne. | laquelle / lequel / qui | table مؤنث. | table is feminine.
+? Ce sont des idées pour ___ il s'est battu. | lesquelles / lesquels / que | idées مؤنث جمع. | idées is feminine plural.
+? L'amie avec ___ j'habite est italienne. | qui / que / lequel | شخص: avec qui. | A person: avec qui.
+? C'est la raison pour ___ elle est partie. | laquelle / lequel / que | raison مؤنث. | raison is feminine.
+? Les murs entre ___ nous vivons sont froids. | lesquels / lesquelles / qui | murs مذكر جمع. | murs is masculine plural.
+# auquel, duquel | الذي إليه، الذي منه | To which, of which
+rule | à + lequel = auquel، auxquels، auxquelles، لكن à laquelle. | à + lequel = auquel, auxquels, auxquelles, but à laquelle.
+rule | duquel بعد عبارات مثل près de، à côté de: le parc près duquel j'habite. | duquel after phrases like près de, à côté de: le parc près duquel j'habite.
+rule | مع de وحده نستعمل dont: le film dont je parle. | With de alone, use dont: le film dont je parle.
+- le projet auquel je pense | المشروع الذي أفكر فيه | the project I'm thinking about
+- la question à laquelle il a répondu | السؤال الذي أجاب عنه | the question he answered
+- le lac près duquel… | البحيرة التي بقربها... | the lake near which…
+- les jeux auxquels ils jouent | الألعاب التي يلعبونها | the games they play
+> C'est un détail auquel personne n'avait pensé. | هذا تفصيل لم يفكر فيه أحد. | It's a detail nobody had thought of.
+> L'hôtel à côté duquel nous étions garés a fermé. | الفندق الذي كنا قد أوقفنا السيارة بجانبه أُغلق. | The hotel we were parked next to has closed.
+? Le concours ___ il a participé était difficile. | auquel / à lequel / duquel | à + lequel = auquel. | à + lequel = auquel.
+? La réunion ___ j'ai assisté a duré trois heures. | à laquelle / auquel / laquelle | réunion مؤنث: à laquelle. | réunion is feminine: à laquelle.
+? Le parc près ___ j'habite est immense. | duquel / dont / auquel | بعد près de: duquel. | After près de: duquel.
+? Les problèmes ___ nous pensons sont graves. | auxquels / auxquelles / lesquels | problèmes مذكر جمع. | problèmes is masculine plural.
+? L'appareil ___ je me sers est vieux. | dont / que / auquel | se servir de: dont. | se servir de: dont.
+? C'est une question à ___ je ne peux pas répondre. | laquelle / lequel / quoi | question مؤنث. | question is feminine.
+
+@lesson G2 | Les articles : cas difficiles | أداة التعريف: الحالات الصعبة | Articles: the tricky cases
+intro | لماذا J'aime le café ولكن Je bois du café؟ ومتى نحذف الأداة تمامًا؟ | Why J'aime le café but Je bois du café? And when does the article disappear?
+sum | عام: le، la، les. كمية غير محددة: du، de la، des. بعد النفي والكمية: de. مهنة: بلا أداة. | General: le, la, les. Some of it: du, de la, des. After a negative or an amount: de. Jobs: no article.
+# J'aime le café, je bois du café. | أحب القهوة، أشرب قهوة | I like coffee, I drink coffee
+rule | الشيء عمومًا: le، la، les: Le chocolat est bon. J'adore la musique. | A thing in general: le, la, les: Le chocolat est bon. J'adore la musique.
+rule | جزء منه: du، de la، des: Je mange du chocolat. | Part of it: du, de la, des: Je mange du chocolat.
+rule | قبل صفة جمع نقول de: de belles photos. | Before a plural adjective, use de: de belles photos.
+- Le café me réveille. | القهوة توقظني. | Coffee wakes me up.
+- Je prends du café. | آخذ قهوة. | I'll have some coffee.
+- de grandes fenêtres | نوافذ كبيرة | large windows
+- Je n'aime pas le bruit. | لا أحب الضجيج. | I don't like noise.
+> Les enfants ont besoin de sommeil. | الأطفال يحتاجون إلى النوم. | Children need sleep.
+> Il y a de vieilles maisons dans cette rue. | يوجد بيوت قديمة في هذا الشارع. | There are old houses in this street.
+? J'adore ___ fromage français. | le / du / de | عمومًا: le. | In general: le.
+? Tu veux ___ fromage avec ton pain ? | du / des / de | جزء منه: du. | Some of it: du.
+? Elle a ___ beaux yeux. | de / du / d' | صفة جمع قبل الاسم: de. | Plural adjective before the noun: de.
+? Je ne mange jamais ___ viande. | de / de la / la | بعد النفي: de. | After a negative: de.
+? ___ patience est une qualité. | La / De la / De | عمومًا: la. | In general: la.
+? Il faut beaucoup ___ temps. | de / du / le | بعد الكمية: de. | After an amount: de.
+# Sans article | بلا أداة | No article
+rule | المهنة بعد être: Il est avocat. ومع صفة: C'est un bon avocat. | Jobs after être: Il est avocat. With an adjective: C'est un bon avocat.
+rule | بعد avec وsans أحيانًا: sans sucre، avec plaisir. وبعد avoir besoin de. | After avec and sans, often: sans sucre, avec plaisir. And after avoir besoin de.
+rule | البلاد بأداة: La France est belle. لكن en France، de France. | Countries take an article: La France est belle. But en France, de France.
+- Elle est journaliste. | هي صحفية. | She's a journalist.
+- C'est une bonne journaliste. | هي صحفية جيدة. | She's a good journalist.
+- sans sucre | بلا سكر | without sugar
+- avoir besoin d'aide | يحتاج إلى مساعدة | to need help
+> Un thé sans sucre et un café avec du lait. | شاي بلا سكر وقهوة مع حليب. | A tea without sugar and a coffee with milk.
+> J'ai besoin de vacances ! | أحتاج إلى عطلة! | I need a holiday!
+? Mon père est ___. | ingénieur / un ingénieur / de l'ingénieur | المهنة بلا أداة. | A job, no article.
+? Elle est ___ depuis dix ans. | avocate / une avocate / l'avocate | المهنة بلا أداة. | A job, no article.
+? Il est sorti sans ___. | parapluie / du parapluie / de parapluie | sans بلا أداة. | sans, no article.
+? Ils ont besoin ___. | d'aide / de l'aide / des aides | بعد avoir besoin de بلا أداة. | After avoir besoin de, no article.
+? ___ est un petit pays. | La Jordanie / Jordanie / Une Jordanie | البلاد بأداة. | Countries take an article.
+? Nous revenons ___. | d'Italie / de l'Italie / d'Italien | البلد المؤنث بعد de بلا أداة. | A feminine country after de: no article.
+
+@lesson R1 | Le phare de Kerlann (8) : La boîte | منارة كيرلان (8): الصندوق | The Kerlann lighthouse (8)
+intro | مالو يعطي ياسمين صندوقًا كان عند جده منذ سنوات. | Malo gives Yasmine a box his grandfather had kept for years.
+sum | في الصندوق ساعة توقفت عند 2:40، ومفتاح لا أحد يعرف لأي باب هو. | In the box there's a watch that stopped at 2.40, and a key nobody can place.
+# La boîte en fer | صندوق الحديد | The tin box
+rule | اقرأ وابحث عن lequel وlaquelle وauquel وdont. | Read and find lequel, laquelle, auquel and dont.
+- le fer | الحديد | iron
+- une montre | ساعة يد | a watch
+- s'arrêter | يتوقف | to stop
+- rouillé | صدئ | rusty
+> Malo a posé une boîte en fer sur la table à laquelle Yasmine était assise. | وضع مالو صندوقًا من حديد على الطاولة التي كانت ياسمين تجلس إليها. | Malo put a tin box on the table where Yasmine was sitting.
+> « Mon grand-père était pêcheur. Il était sur L'Étoile de mer. » | «كان جدي صيادًا. كان على سفينة نجمة البحر». | “My grandfather was a fisherman. He was on the Étoile de mer.”
+> « Avant de mourir, il m'a donné ça. C'est un secret auquel il pensait toujours. » | «قبل أن يموت أعطاني هذا. إنه سر كان يفكر فيه دائمًا». | “Before he died he gave me this. It's a secret he was always thinking about.”
+> Dedans, il y avait une montre arrêtée à 2 h 40 et une clé rouillée. | في داخله ساعة متوقفة عند 2:40 ومفتاح صدئ. | Inside there was a watch stopped at 2.40 and a rusty key.
+> « C'est la montre de l'homme qui l'a sorti de l'eau. » | «هذه ساعة الرجل الذي أخرجه من الماء». | “It's the watch of the man who pulled him out of the water.”
+> Derrière la montre, on pouvait lire deux lettres : Y.L. | على ظهر الساعة يمكن قراءة حرفين: Y.L. | On the back of the watch you could read two letters: Y.L.
+> Le gardien avait donc quitté le phare… pour sauver quatre hommes ? | إذن ترك الحارس المنارة... لينقذ أربعة رجال؟ | So the keeper had left the lighthouse… to save four men?
+? La boîte est en ___. | fer / bois / carton | une boîte en fer. | une boîte en fer.
+? Le grand-père de Malo était ___. | pêcheur / gardien / facteur | Mon grand-père était pêcheur. | Mon grand-père était pêcheur.
+? La montre s'est arrêtée à ___. | 2 h 40 / 2 h 15 / 11 h | arrêtée à 2 h 40. | arrêtée à 2 h 40.
+? La clé est ___. | rouillée / neuve / en or | une clé rouillée. | une clé rouillée.
+? La montre appartenait ___. | au gardien / à Alan / à Malo | Y.L. = Yann Le Goff. | Y.L. = Yann Le Goff.
+? Le gardien a ___ des hommes en mer. | sauvé / oublié / arrêté | l'homme qui l'a sorti de l'eau. | l'homme qui l'a sorti de l'eau.
+# Décrire un objet | نصف شيئًا | Describing an object
+rule | المادة: en fer، en bois، en verre. الاستعمال: une clé pour ouvrir، une machine à laver. | Material: en fer, en bois, en verre. Use: une clé pour ouvrir, une machine à laver.
+rule | الشكل: rond، carré، plat، pointu. | Shape: rond, carré, plat, pointu.
+- en verre | من زجاج | made of glass
+- rond | مستدير | round
+- carré | مربع | square
+- Ça ressemble à… | يشبه... | It looks like…
+> C'est un objet rond, en métal, avec lequel on ouvre les bouteilles. | هذا شيء مستدير من المعدن نفتح به الزجاجات. | It's a round metal object you open bottles with.
+> Ça ressemble à une petite lampe. | يشبه مصباحًا صغيرًا. | It looks like a small lamp.
+? Ce vase est ___ verre. | en / à / avec | المادة مع en. | Materials go with en.
+? Une machine ___ laver. | à / de / pour | الاستعمال: machine à laver. | Its use: machine à laver.
+? Une roue est ___. | ronde / rond / carrée | roue مؤنث. | roue is feminine.
+? Ça ressemble ___ un téléphone. | à / de / comme | ressembler à. | ressembler à.
+? À quoi ça ___ ? – À couper le fromage. | sert / servent / servir | ça sert à. | ça sert à.
+
+@lesson Q1 | Révision : unité 40 | مراجعة الوحدة 40 | Review: unit 40
+intro | مراجعة الأجهزة والاختراعات، وlequel وauquel، وأداة التعريف. | Review of devices, inventions, lequel, auquel and articles.
+sum | راجعنا الوحدة 40. وصلنا إلى نصف B1! التالي: ننقل كلام الآخرين. | Unit 40 reviewed. You're halfway through B1! Next: reporting what people say.
+words
+# Le bon petit mot | الكلمة الصغيرة الصحيحة | The right little word
+rule | حرف جر + lequel. à + lequel = auquel. de وحده: dont. عام: le. جزء: du. | Preposition + lequel. à + lequel = auquel. de alone: dont. General: le. Some: du.
+- l'écran sur lequel | الشاشة التي عليها | the screen on which
+- le jeu auquel je joue | اللعبة التي ألعبها | the game I play
+- la chose dont j'ai peur | الشيء الذي أخاف منه | the thing I'm afraid of
+- avec plaisir | بكل سرور | with pleasure
+> Le logiciel avec lequel je travaille est très lent. | البرنامج الذي أعمل به بطيء جدًا. | The software I work with is very slow.
+> La technologie change notre façon de vivre. | تغيّر التقنية طريقة عيشنا. | Technology changes the way we live.
+? Voici la clé avec ___ il a ouvert la porte. | laquelle / lequel / que | clé مؤنث. | clé is feminine.
+? C'est un voyage ___ je pense souvent. | auquel / dont / que | penser à: auquel. | penser à: auquel.
+? Mon téléphone n'a plus de batterie, tu as une ___ ? | prise / recherche / machine | مقبس: une prise. | A socket: une prise.
+? Il est ___ dans un hôpital. | infirmier / un infirmier / l'infirmier | المهنة بلا أداة. | A job, no article.
+? Je déteste ___ mensonges. | les / des / de | عمومًا: les. | In general: les.
+? Avant d'éteindre, il faut ___ le fichier. | enregistrer / brancher / remplacer | نحفظ الملف: enregistrer. | We save a file: enregistrer.
+? Ce sont des gens en ___ j'ai confiance. | qui / que / lequel | أشخاص: en qui. | People: en qui.
+? Il y a beaucoup ___ dans cette machine. | de pièces / des pièces / pièces | بعد الكمية: de. | After an amount: de.

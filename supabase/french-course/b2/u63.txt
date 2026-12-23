@@ -1,0 +1,206 @@
+@unit 63 | فن النقاش والإقناع | The art of debate
+
+@words W1 | بناء الرأي | Building an opinion
+une thèse | أطروحة، فكرة رئيسية | thesis, main claim | L'auteur défend une thèse originale. | يدافع الكاتب عن أطروحة مبتكرة. | The author defends an original thesis. | 📐
+un raisonnement | استدلال، منطق | reasoning | C'est un raisonnement logique. | هذا استدلال منطقي. | That's logical reasoning. | 🧠
+une objection | اعتراض | objection | Je voudrais faire une objection. | أودّ أن أبدي اعتراضًا. | I'd like to raise an objection. | ✋
+un enjeu | رهان، ما هو على المحك | issue, what's at stake | L'eau est un enjeu mondial. | الماء رهان عالمي. | Water is a global issue. | 🎯
+une contradiction | تناقض | contradiction | Il y a une contradiction dans ce texte. | يوجد تناقض في هذا النص. | There's a contradiction in this text. | ↔️
+une évidence | أمر بديهي | obvious fact | Ce n'est pas une évidence pour tous. | ليس هذا بديهيًا للجميع. | It isn't obvious to everyone. | 💡
+réfuter | يفنّد | to refute | Il est facile de réfuter cet argument. | من السهل تفنيد هذه الحجة. | It's easy to refute this argument. | ❌
+démontrer | يبرهن | to demonstrate | Il a voulu démontrer le contraire. | أراد أن يبرهن العكس. | He wanted to prove the opposite. | 📊
+admettre | يسلّم بـ، يعترف | to admit, to accept | Je dois admettre mon erreur. | عليّ أن أعترف بخطئي. | I have to admit my mistake. | 🙇
+trancher | يحسم | to settle, to decide | C'est au juge de trancher. | على القاضي أن يحسم. | It's for the judge to decide. | 🔪
+convaincant | مقنع | convincing | Son discours était convaincant. | كان خطابه مقنعًا. | His speech was convincing. | 🏆
+controversé | مثير للجدل | controversial | C'est un sujet controversé. | هذا موضوع مثير للجدل. | It's a controversial subject. | 🌶️
+* Quels sont les {enjeux} de cette élection ? | ما الذي على المحك في هذه الانتخابات؟ | What's at stake in this election?
+* Elle a {réfuté} toutes les accusations. | فنّدت كل الاتهامات. | She refuted all the accusations.
+* Cette étude {démontre} l'efficacité du projet. | تبرهن هذه الدراسة على فعالية المشروع. | This study demonstrates that the project works.
+* Il refuse d'{admettre} la réalité. | يرفض أن يسلّم بالواقع. | He refuses to accept reality.
+* Votre {objection} est pertinente. | اعتراضكم في محله. | Your objection is relevant.
+* Tes exemples sont peu {convaincants}. | أمثلتك غير مقنعة. | Your examples aren't very convincing.
+
+@lesson S1 | Animer un débat | إدارة نقاش | Chairing a debate
+intro | أنت من يدير النقاش: نفتح، نوزع الكلام، نهدئ، ونختم. | You're in the chair: opening, giving the floor, calming things down and closing.
+sum | Nous sommes réunis pour… / La parole est à… / Un peu de calme, s'il vous plaît. | Nous sommes réunis pour… / La parole est à… / Un peu de calme, s'il vous plaît.
+# Ouvrir et distribuer la parole | نفتح النقاش ونوزع الكلام | Opening and giving the floor
+rule | الافتتاح: Nous sommes réunis ce soir pour débattre de… débattre de بلا sur. | Opening: Nous sommes réunis ce soir pour débattre de… débattre takes de.
+rule | توزيع الكلام: La parole est à madame Haddad. Qui souhaite réagir ? | Giving the floor: La parole est à madame Haddad. Qui souhaite réagir ?
+- débattre de | يناقش | to debate
+- céder la parole à | يعطي الكلمة لـ | to hand over to
+- à tour de rôle | بالدور | in turn
+- un intervenant | متحدث | a speaker
+- entrer dans le vif du sujet | يدخل في صلب الموضوع | to get to the heart of the matter
+> Entrons tout de suite dans le vif du sujet. | لندخل فورًا في صلب الموضوع. | Let's get straight to the heart of the matter.
+> Je cède la parole à notre premier intervenant. | أعطي الكلمة لمتحدثنا الأول. | I'll hand over to our first speaker.
+? Nous allons débattre ___ l'avenir de l'école. | de / à / contre | débattre de. | débattre de.
+? La parole ___ à monsieur Karam. | est / a / ait | العبارة: la parole est à. | The phrase: la parole est à.
+? Parlez à tour de ___, s'il vous plaît. | rôle / temps / fois | العبارة: à tour de rôle. | The phrase: à tour de rôle.
+? Je ___ la parole à Lina. | cède / cèdes / céder | مع je: je cède. | With je: je cède.
+? Entrons dans le ___ du sujet. | vif / vivant / bout | العبارة: le vif du sujet. | The phrase: le vif du sujet.
+? Qui souhaite ___ à ces propos ? | réagir / réagit / réagi | souhaiter + مصدر. | souhaiter + infinitive.
+# Calmer et conclure | نهدئ ونختم | Calming and closing
+rule | نهدئ: Restons courtois. Laissez-le finir. Revenons à notre question. | Calming: Restons courtois. Laissez-le finir. Revenons à notre question.
+rule | نلخص: Deux positions se dégagent… Nous resterons sur ces mots. | Summing up: Deux positions se dégagent… Nous resterons sur ces mots.
+- courtois | مهذب | courteous
+- hors sujet | خارج الموضوع | off topic
+- se dégager | يبرز، يتضح | to emerge
+- un terrain d'entente | أرضية مشتركة | common ground
+> Restons courtois : chacun a droit à la parole. | لنبقَ مهذبين: لكل واحد الحق في الكلام. | Let's stay courteous: everyone has a right to speak.
+> Deux positions se dégagent de ce débat. | يبرز من هذا النقاش موقفان. | Two positions emerge from this debate.
+? C'est intéressant, mais c'est ___ sujet. | hors / dehors / sans | العبارة: hors sujet. | The phrase: hors sujet.
+? Nous avons trouvé un terrain d'___. | entente / attente / entrée | العبارة: un terrain d'entente. | The phrase: un terrain d'entente.
+? Une idée se ___ de vos interventions. | dégage / dégagent / engage | الفاعل une idée. | The subject is une idée.
+? Laissez-___ finir sa phrase ! | le / lui / il | أمر + ضمير مفعول: laissez-le. | Imperative + object pronoun: laissez-le.
+? ___ courtois, s'il vous plaît. | Restons / Restant / Resté | أمر مع nous: restons. | Imperative with nous: restons.
+? Revenons ___ la question du prix. | à / de / en | revenir à. | revenir à.
+
+@words W2 | لغة المقال | Essay language
+une introduction | مقدمة | introduction | Il faut une introduction courte. | يلزم مقدمة قصيرة. | You need a short introduction. | 🚪
+une conclusion | خاتمة | conclusion | Je cherche encore une conclusion. | ما زلت أبحث عن خاتمة. | I'm still looking for a conclusion. | 🏁
+un paragraphe | فقرة | paragraph | Ce texte n'a qu'un paragraphe. | في هذا النص فقرة واحدة فقط. | This text has only one paragraph. | ¶
+une problématique | إشكالية | central question | On pose une problématique au début. | نطرح إشكالية في البداية. | You set out a central question at the start. | ❓
+une nuance | فارق دقيق | nuance | Il y a une nuance entre ces deux mots. | يوجد فارق دقيق بين هاتين الكلمتين. | There's a nuance between these two words. | 🎨
+un constat | معاينة، ملاحظة واقعية | observation, finding | C'est un triste constat. | هذه ملاحظة محزنة. | It's a sad finding. | 📋
+une citation | اقتباس | quotation | Il commence par une citation. | يبدأ باقتباس. | He starts with a quotation. | 💬
+illustrer | يوضح بمثال | to illustrate | Un exemple peut illustrer mon idée. | يمكن لمثال أن يوضح فكرتي. | An example can illustrate my idea. | 🖼️
+aborder | يتناول | to tackle, to deal with | Je vais aborder trois points. | سأتناول ثلاث نقاط. | I'm going to deal with three points. | ⛵
+reformuler | يعيد الصياغة | to rephrase | Pouvez-vous reformuler la question ? | هل يمكنك إعادة صياغة السؤال؟ | Could you rephrase the question? | 🔄
+incontestable | لا جدال فيه | indisputable | Son talent est incontestable. | موهبته لا جدال فيها. | His talent is indisputable. | 💯
+superficiel | سطحي | superficial | Ce jugement est superficiel. | هذا الحكم سطحي. | That judgment is superficial. | 🫧
+* Chaque {paragraphe} contient une idée. | تحوي كل فقرة فكرة. | Each paragraph holds one idea.
+* Cette {citation} est de Montaigne. | هذا الاقتباس لمونتين. | This quotation is from Montaigne.
+* La {conclusion} répond à la question posée. | تجيب الخاتمة عن السؤال المطروح. | The conclusion answers the question asked.
+* L'auteur {aborde} un sujet délicat. | يتناول الكاتب موضوعًا حساسًا. | The author deals with a delicate subject.
+* Ces chiffres {illustrent} bien le problème. | توضح هذه الأرقام المشكلة جيدًا. | These figures illustrate the problem well.
+* Il ne saisit pas les {nuances}. | لا يلتقط الفوارق الدقيقة. | He doesn't grasp nuances.
+
+@lesson G1 | Certes… mais : concéder pour convaincre | نسلّم لنقنع | Conceding to persuade
+intro | أقوى المقنعين يعترفون بنقطة لخصمهم أولًا. | The most persuasive people first grant their opponent a point.
+sum | certes… mais / s'il est vrai que… il n'en demeure pas moins que… / on a beau dire… | certes… mais / s'il est vrai que… il n'en demeure pas moins que… / on a beau dire…
+# Accorder un point | نسلّم بنقطة | Granting a point
+rule | certes، il est vrai que، sans doute … ثم mais، pourtant، néanmoins. | certes, il est vrai que, sans doute … then mais, pourtant, néanmoins.
+rule | s'il est vrai que … (indicatif)، il n'en demeure pas moins que … | s'il est vrai que … (indicative), il n'en demeure pas moins que …
+rule | on a beau + مصدر: On a beau le répéter، personne n'écoute. | on a beau + infinitive: On a beau le répéter, personne n'écoute.
+- certes… mais | صحيح... لكن | admittedly… but
+- néanmoins | مع ذلك | nevertheless
+- il n'en demeure pas moins que | يبقى مع ذلك أن | the fact remains that
+- toujours est-il que | ومهما يكن فإن | nonetheless
+> S'il est vrai que la voiture est pratique, elle n'en pollue pas moins. | صحيح أن السيارة عملية، لكنها مع ذلك تلوّث. | While cars are handy, they still pollute.
+> On a beau critiquer la ville, tout le monde y revient. | مهما انتقدنا المدينة يعود الجميع إليها. | However much we criticise the city, everyone comes back to it.
+? ___, le projet coûte cher, mais il est nécessaire. | Certes / Donc / Car | نسلّم: certes. | Conceding: certes.
+? S'il est vrai que les prix ___, la qualité monte aussi. | montent / montant / monteraient | s'il est vrai que + indicatif. | s'il est vrai que + indicative.
+? Il n'en ___ pas moins que nous avons raison. | demeure / demeurent / demeurer | العبارة ثابتة: il n'en demeure pas moins. | A fixed phrase: il n'en demeure pas moins.
+? On a ___ crier, il n'entend pas. | beau / belle / bien | العبارة: avoir beau. | The phrase: avoir beau.
+? Il est jeune ; ___, il est très sage. | néanmoins / donc / en effet | تعارض: néanmoins. | A contrast: néanmoins.
+? Toujours ___-il que rien n'a changé. | est / a / soit | العبارة: toujours est-il que. | The phrase: toujours est-il que.
+# Contre-attaquer | نردّ الحجة | Striking back
+rule | encore faudrait-il، à supposer que + subjonctif، rien ne prouve que + subjonctif. | encore faudrait-il, à supposer que + subjonctif, rien ne prouve que + subjonctif.
+rule | لنفترض جدلًا: Admettons que ce soit vrai : et alors ? | For the sake of argument: Admettons que ce soit vrai : et alors ?
+rule | confondre A et B، ne pas tenir compte de، passer sous silence. | confondre A et B, ne pas tenir compte de, passer sous silence.
+- admettons que | لنفترض أن | let's suppose that
+- à supposer que | على فرض أن | supposing that
+- passer sous silence | يسكت عن | to pass over in silence
+- tenir compte de | يأخذ في الحسبان | to take into account
+> Admettons que ce chiffre soit exact : que prouve-t-il ? | لنفترض أن هذا الرقم صحيح: ماذا يثبت؟ | Let's say the figure is right: what does it prove?
+> Vous passez sous silence le coût humain. | تسكتون عن الكلفة البشرية. | You say nothing about the human cost.
+? Admettons que vous ___ raison. | ayez / avez / aurez | admettons que + subjonctif. | admettons que + subjonctif.
+? À supposer qu'il ___ innocent, pourquoi fuir ? | soit / est / serait | à supposer que + subjonctif. | à supposer que + subjonctif.
+? Il faut tenir ___ de l'âge des élèves. | compte / conte / garde | العبارة: tenir compte de. | The phrase: tenir compte de.
+? Ce rapport passe ___ silence les erreurs. | sous / en / dans | العبارة: passer sous silence. | The phrase: passer sous silence.
+? Ne confondez pas la cause ___ la conséquence. | et / à / de | confondre A et B. | confondre A et B.
+? C'est possible ; encore ___-il le prouver. | faudrait / faille / falloir | العبارة: encore faudrait-il. | The phrase: encore faudrait-il.
+
+@lesson G2 | Nuancer son opinion | تلطيف الرأي | Shading your opinion
+intro | بين «أكيد» و«ربما» درجات كثيرة. نتعلم أن نختار الدرجة الصحيحة. | Between “certain” and “maybe” there are many shades. Choose the right one.
+sum | il se pourrait que، il semblerait que، sans doute، en quelque sorte، pour ainsi dire. | il se pourrait que, il semblerait que, sans doute, en quelque sorte, pour ainsi dire.
+# Du certain au douteux | من المؤكد إلى المشكوك فيه | From certain to doubtful
+rule | مؤكد: il est indéniable que + indicatif. محتمل: il se peut que + subjonctif. | Certain: il est indéniable que + indicative. Possible: il se peut que + subjonctif.
+rule | il semble que + subjonctif، لكن il me semble que + indicatif. | il semble que + subjonctif, but il me semble que + indicative.
+rule | il se pourrait que، il semblerait que: أكثر حذرًا. | il se pourrait que, il semblerait que: even more careful.
+- il est indéniable que | لا يُنكر أن | it is undeniable that
+- il semble que | يبدو أن | it seems that
+- il me semble que | يبدو لي أن | it seems to me that
+- il y a fort à parier que | من المرجح جدًا أن | it's a safe bet that
+> Il semble que le calme soit revenu. | يبدو أن الهدوء قد عاد. | It seems calm has returned.
+> Il me semble que tu exagères un peu. | يبدو لي أنك تبالغ قليلًا. | It seems to me you're exaggerating a bit.
+? Il me semble que nous ___ perdus. | sommes / soyons / soyez | il me semble que + indicatif. | il me semble que + indicative.
+? Il se pourrait qu'elle ___ d'avis. | change / changera / changeait | il se pourrait que + subjonctif. | il se pourrait que + subjonctif.
+? Il est indéniable que le climat ___. | change / changer / ait changé | يقين: indicatif. | Certainty: indicative.
+? Il semble que personne ne le ___. | sache / saches / savoir | il semble que + subjonctif. | il semble que + subjonctif.
+? Il y a fort à ___ qu'il refusera. | parier / parler / payer | العبارة: il y a fort à parier. | The phrase: il y a fort à parier.
+? « Il viendra sans doute » est ___ sûr que « il viendra ». | moins / plus / aussi | sans doute = محتمل فقط. | sans doute = only probably.
+# Adoucir et préciser | نلطّف وندقق | Softening and specifying
+rule | نلطّف: en quelque sorte، pour ainsi dire، plutôt، pas tout à fait. | Softening: en quelque sorte, pour ainsi dire, plutôt, pas tout à fait.
+rule | نفي مهذب: Ce n'est pas inintéressant = هذا مثير للاهتمام. | The polite double negative: Ce n'est pas inintéressant = it's rather interesting.
+rule | نحدد المدى: en grande partie، dans une certaine mesure، à bien des égards. | Setting limits: en grande partie, dans une certaine mesure, à bien des égards.
+- en quelque sorte | نوعًا ما | in a way
+- pour ainsi dire | إن جاز القول | so to speak
+- dans une certaine mesure | إلى حد ما | to a certain extent
+- à bien des égards | من نواحٍ كثيرة | in many respects
+> Vous avez raison, dans une certaine mesure. | أنتم على حق إلى حد ما. | You're right, to a certain extent.
+> C'est, pour ainsi dire, son deuxième pays. | هو بلده الثاني إن جاز القول. | It's his second country, so to speak.
+? Dans une certaine ___, c'est vrai. | mesure / part / limite | العبارة: dans une certaine mesure. | The phrase: dans une certaine mesure.
+? À bien des ___, cette ville ressemble à la mienne. | égards / regards / gardes | العبارة: à bien des égards. | The phrase: à bien des égards.
+? « Ce n'est pas bête » veut dire que l'idée est ___. | bonne / stupide / ancienne | نفي مهذب = مدح. | A polite negative = praise.
+? C'est un ami, pour ___ dire un frère. | ainsi / aussi / alors | العبارة: pour ainsi dire. | The phrase: pour ainsi dire.
+? Ce n'est pas tout à ___ exact. | fait / coup / faire | العبارة: pas tout à fait. | The phrase: pas tout à fait.
+? Il a, en quelque ___, tout inventé. | sorte / part / chose | العبارة: en quelque sorte. | The phrase: en quelque sorte.
+
+@lesson R1 | Faut-il interdire les voitures en ville ? | هل نمنع السيارات في المدينة؟ | Should cars be banned in cities?
+intro | مقال رأي قصير. نبحث عن الأطروحة والتسليم والحجة والخاتمة. | A short opinion piece. Look for the claim, the concession, the argument and the ending.
+sum | حللنا مقال رأي كاملًا، وصار عندك نموذج تكتب مثله. | We analysed a whole opinion piece, and now you have a model to write your own.
+# Un texte d'opinion | نص رأي | An opinion piece
+rule | ارسم الهيكل: سؤال، تسليم، حجة، مثال، اعتراض، خاتمة. | Sketch the structure: question, concession, argument, example, objection, conclusion.
+- le centre-ville | وسط المدينة | the town centre
+- un commerçant | صاحب محل | a shopkeeper
+- contre toute attente | على عكس كل التوقعات | against all expectations
+- exclure | يستبعد | to exclude
+> Faut-il chasser la voiture des centres-villes ? La question divise. | هل نطرد السيارة من مراكز المدن؟ السؤال يقسم الناس. | Should cars be driven out of town centres? The question is divisive.
+> Certes, la voiture a donné à des millions de gens une vraie liberté. | صحيح أن السيارة أعطت ملايين الناس حرية حقيقية. | Admittedly, the car has given millions of people real freedom.
+> Mais la liberté de l'un s'arrête là où commence le souffle de l'autre. | لكن حرية الواحد تنتهي حيث يبدأ نفَس الآخر. | But one person's freedom ends where another's breath begins.
+> Dans une ville voisine, les commerçants craignaient le pire. | في مدينة مجاورة كان أصحاب المحلات يخشون الأسوأ. | In a nearby town, shopkeepers feared the worst.
+> Contre toute attente, on flâne davantage, et l'on achète autant. | على عكس كل التوقعات صار الناس يتمشون أكثر ويشترون بالقدر نفسه. | Against all expectations, people stroll more and buy just as much.
+> Reste une objection sérieuse : que deviennent ceux qui marchent mal ? | يبقى اعتراض جدي: ما مصير من يمشون بصعوبة؟ | A serious objection remains: what about people who can't walk well?
+> Une ville sans voitures, oui ; une ville qui exclut, non. | مدينة بلا سيارات، نعم. مدينة تستبعد، لا. | A city without cars, yes; a city that excludes, no.
+? L'auteur commence par ___. | une question / un chiffre / une citation | Faut-il chasser la voiture… ? | Faut-il chasser la voiture… ?
+? « Certes » introduit ici ___. | une concession / un exemple / la conclusion | يسلّم بفائدة السيارة. | It grants that cars are useful.
+? Les commerçants pensaient que l'interdiction serait ___. | mauvaise / utile / impossible | craignaient le pire. | craignaient le pire.
+? En réalité, les ventes ___. | sont restées stables / ont chuté / ont doublé | l'on achète autant. | l'on achète autant.
+? L'objection concerne les personnes ___. | à mobilité réduite / pressées / riches | ceux qui marchent mal. | ceux qui marchent mal.
+? L'auteur est ___. | pour, sous condition / contre / sans avis | oui ; une ville qui exclut, non. | oui ; une ville qui exclut, non.
+# Écrire son propre texte | نكتب نصنا | Writing your own piece
+rule | ابدأ بسؤال، سلّم بنقطة، أعطِ مثالًا واحدًا قويًا، واختم بجملة قصيرة. | Open with a question, concede a point, give one strong example, end on a short sentence.
+rule | l'on بدل on بعد et، ou، si، que لصوت أجمل (كتابة). | l'on for on after et, ou, si, que, for the sound (written style).
+- La question divise. | السؤال يقسم الناس. | Opinion is divided.
+- flâner | يتمشى بلا هدف | to stroll
+- davantage | أكثر | more
+- en somme | في المحصلة | all in all
+> En somme, tout dépend de la manière de faire. | في المحصلة كل شيء يتوقف على الطريقة. | All in all, it depends how it's done.
+> Il faut agir davantage et parler moins. | يجب أن نعمل أكثر ونتكلم أقل. | We must act more and talk less.
+? Je voudrais dormir ___. | davantage / très / beaucoup de | أكثر: davantage. | More: davantage.
+? Contre toute ___, il a gagné. | attente / entente / attention | العبارة: contre toute attente. | The phrase: contre toute attente.
+? En ___, nous sommes d'accord. | somme / sommes / sommet | في المحصلة: en somme. | All in all: en somme.
+? Une liberté qui ___ les faibles n'en est pas une. | exclut / exclure / excluent | الفاعل une liberté. | The subject is une liberté.
+? Que ___ les objets que l'on jette ? | deviennent / devient / devenir | الفاعل les objets. | The subject is les objets.
+
+@lesson Q1 | Révision : unité 63 | مراجعة الوحدة 63 | Review: unit 63
+intro | مراجعة النقاش والتسليم وتلطيف الرأي. | Review of debate, concession and shading an opinion.
+sum | راجعنا الوحدة 63. التالي: الوحدة الأخيرة في B2 والاختبار. | Unit 63 reviewed. Next: the last unit of B2 and the test.
+words
+# Convaincre avec élégance | نقنع بأناقة | Persuading with style
+rule | certes … mais. admettons que + subjonctif. il semble que + subjonctif، il me semble que + indicatif. | certes … mais. admettons que + subjonctif. il semble que + subjonctif, il me semble que + indicative.
+- avoir le dernier mot | تكون له الكلمة الأخيرة | to have the last word
+- couper court à | يضع حدًا لـ | to cut short
+- peser dans la balance | له وزن في القرار | to carry weight
+- de bonne foi | بحسن نية | in good faith
+> Il veut toujours avoir le dernier mot. | يريد دائمًا أن تكون له الكلمة الأخيرة. | He always wants the last word.
+> Je suis de bonne foi, croyez-moi. | أنا حسن النية، صدّقني. | I'm acting in good faith, believe me.
+? Il semble que la situation ___ grave. | soit / sois / soient | il semble que + subjonctif. | il semble que + subjonctif.
+? Il me semble que la situation ___ grave. | est / soit / sois | il me semble que + indicatif. | il me semble que + indicative.
+? Ce sujet ___ divise les spécialistes. | controversé / incontestable / superficiel | مثير للجدل: controversé. | Controversial: controversé.
+? Je ne comprends pas : pouvez-vous ___ ? | reformuler / réfuter / trancher | نعيد الصياغة: reformuler. | Say it another way: reformuler.
+? On a beau ___, il a raison sur ce point. | dire / dit / disant | avoir beau + مصدر. | avoir beau + infinitive.
+? Il faut choisir : c'est au directeur de ___. | trancher / aborder / illustrer | يحسم: trancher. | To decide: trancher.
+? Admettons qu'il ___ bu : il a quand même tort. | ait / a / soit | admettons que + subjonctif، boire مع avoir. | admettons que + subjonctif; boire takes avoir.
+? Une ___ entre guillemets renforce ton texte. | citation / nuance / contradiction | كلام منقول: citation. | Quoted words: citation.

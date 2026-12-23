@@ -92,3 +92,13 @@ test("every German sentence can be matched, and has its Arabic meaning", async (
     assert.ok(count >= 1 && count <= 6, sentence.en);
   }
 });
+
+test("German: a lost umlaut is another word, an ending slip is still forgiven", () => {
+  const words = sentenceWords("Einen schönen Tag noch", "de");
+  assert.deepEqual(wordsSaid(words, "einen schonen tag noch", "de"), [true, false, true, true]);
+  assert.deepEqual(wordsSaid(words, "einen schönen tag noch", "de"), [true, true, true, true]);
+  assert.equal(sameWord("schoen", "schon", "de"), false);
+  assert.equal(sameWord("bruecke", "brucke", "de"), false);
+  assert.equal(sameWord("neue", "neu", "de"), true);
+  assert.equal(sameWord("schaue", "schau", "de"), true);
+});

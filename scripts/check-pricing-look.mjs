@@ -1,7 +1,7 @@
 // The pricing page, offline: the real route and its cards, with sample plans shaped like the live
 // ones (Free, Uzywa, Plus, Pro, Max, Books Reader, the three Uzywa Lite plans, the Emith
 // top-up, extra call time), first "With voice", then "Without voice". The two add-on cards are also
-// saved on their own, in English and in Arabic. Sign-in, the header and the server calls are fixtures; nothing reaches the network. Saves screenshots at 390, 768, 1194 and
+// saved on their own. Then Emith's two films beside the title. Sign-in, the header and the server calls are fixtures; nothing reaches the network. Saves screenshots at 390, 768, 1194 and
 // 1280 to output/pricing-preview and fails on page errors, sideways scrolling or remote requests.
 // Run: PLAYWRIGHT_MODULE=… node scripts/check-pricing-look.mjs   (--serve to open it by hand)
 import { build } from "esbuild";
@@ -324,54 +324,168 @@ try {
     assert.deepEqual(remote, [], `${engine} ${width} remote requests`);
     await page.close();
   }
-  // The site in Arabic: the box in Arabic, right to left, at phone and laptop size.
-  for (const width of [390, 1280]) {
-    const page = await browser.newPage({ viewport: { width, height: 900 } });
-    const errors = [];
-    page.on("pageerror", (error) => errors.push(error.message));
+  // The site is English only (Dec 2026): an old Arabic link still opens it in English, left to right.
+  {
+    const page = await browser.newPage({ viewport: { width: 390, height: 900 } });
     await page.goto(origin + "/pricing?lang=ar");
     const cost = page.locator(".pr-ec");
     await cost.waitFor();
-    await page.evaluate(() => document.fonts.ready);
-    await page.waitForTimeout(400);
-    assert.equal(await cost.getAttribute("dir"), "rtl", "the box right to left in Arabic");
-    assert.match(await cost.locator("h2").innerText(), /طلب كامل/, "the box in Arabic");
-    assert.equal(
-      await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
-      false,
-      `${engine} ${width} sideways scroll in Arabic`,
-    );
-    await cost.screenshot({ path: resolve(out, `${engine}-${width}-ar-emith-cost.png`) });
-    await page.screenshot({ path: resolve(out, `${engine}-${width}-ar-top.png`) });
-    if (process.env.PRINT_PREVIEW && engine === "chromium") {
-      const jpg = await cost.screenshot({ type: "jpeg", quality: 70 });
-      console.log(`PREVIEW ${width}-ar-emith-cost ${jpg.toString("base64")}`);
-      const top = await page.screenshot({ type: "jpeg", quality: 62 });
-      console.log(`PREVIEW ${width}-ar-top ${top.toString("base64")}`);
-    }
-    // The two add-ons in Arabic too.
-    const arTime = page.locator(".et").nth(1);
-    assert.equal(
-      (await arTime.getByRole("heading", { level: 2 }).textContent())?.trim(),
-      "وقت مكالمات إضافي",
-    );
-    await arTime.getByRole("button", { name: "ساعة أكثر" }).click();
-    await arTime.getByRole("button", { name: "ساعة أكثر" }).click();
-    assert.equal((await arTime.locator(".et-price b").textContent())?.trim(), "$9");
-    await page.waitForTimeout(1000);
-    for (const [name, card] of [
-      ["emith", page.locator(".et").nth(0)],
-      ["time", arTime],
-    ]) {
-      await card.scrollIntoViewIfNeeded();
-      await card.screenshot({ path: resolve(out, `${engine}-${width}-ar-${name}.png`) });
-      if (process.env.PRINT_PREVIEW && engine === "chromium") {
-        const jpg = await card.screenshot({ type: "jpeg", quality: 70 });
-        console.log(`PREVIEW ${width}-ar-${name} ${jpg.toString("base64")}`);
-      }
-    }
-    assert.deepEqual(errors, [], `${engine} ${width} page errors in Arabic`);
+    assert.equal(await cost.getAttribute("dir"), "ltr", "the box in English");
+    assert.equal(await page.evaluate(() => document.documentElement.dir), "ltr");
     await page.close();
+  }
+  // Emith beside the title (EmithPricingFilm): she stands on the card's edge, clear of the words;
+  // she moves, ducks and comes back with the other film; still off the screen and with reduced motion.
+  const FILM = ".pr-film svg";
+  const LINES = `${FILM} g g path`;
+  const openFilm = async (width, height, turn, options = {}) => {
+    const context = await browser.newContext({ viewport: { width, height }, ...options });
+    await context.addInitScript(
+      (last) => localStorage.setItem("uzywa-pricing-film", String(last)),
+      1 - turn,
+    );
+    const page = await context.newPage();
+    const errors = [];
+    page.on("pageerror", (error) => errors.push(error.message));
+    await page.goto(origin + "/pricing");
+    await page.locator(`${FILM}[data-film="${turn}"] g g path`).first().waitFor({
+      state: "attached",
+    });
+    const started = Date.now();
+    return {
+      page,
+      until: (seconds) => page.waitForTimeout(Math.max(0, seconds * 1000 - (Date.now() - started))),
+      close: async () => {
+        assert.deepEqual(errors, [], `${engine} ${width} film page errors`);
+        await context.close();
+      },
+    };
+  };
+  const keep = async (page, name) => {
+    await page.screenshot({ path: resolve(out, `${engine}-film-${name}.png`) });
+    if (!process.env.PRINT_PREVIEW) return;
+    const jpg = await page.screenshot({ type: "jpeg", quality: 70 });
+    console.log(`PREVIEW ${engine}-film-${name} ${jpg.toString("base64")}`);
+  };
+  const picture = (page) =>
+    page.locator(LINES).evaluateAll((els) => els.map((el) => el.getAttribute("d")).join(""));
+  const place = (page) =>
+    page.evaluate((film) => {
+      const art = document.querySelector(film).getBoundingClientRect();
+      const words = [];
+      for (const el of document.querySelectorAll(
+        '.pr-hero h1, .pr-hero p, .pr-hero [role="radiogroup"], .pr-cube',
+      )) {
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        words.push(
+          ...range.getClientRects(),
+          ...(el.matches("h1, p") ? [] : [el.getBoundingClientRect()]),
+        );
+      }
+      return {
+        width: art.width,
+        inside: art.left >= 0 && art.right <= innerWidth,
+        side: art.left + art.width / 2 > innerWidth / 2 ? "right" : "left",
+        gap: document.querySelector(".pr-ec").getBoundingClientRect().top - art.bottom,
+        over: words.filter(
+          (w) =>
+            w.width &&
+            w.right > art.left + 1 &&
+            w.left < art.right - 1 &&
+            w.bottom > art.top + 1 &&
+            w.top < art.bottom - 1,
+        ).length,
+        sideways: document.documentElement.scrollWidth > innerWidth + 1,
+      };
+    }, FILM);
+  // The mug: smiling, drinking, steamed up, laughing. The balloons: waving, pulled up, laughing.
+  const MOMENTS = [
+    [1.4, 4.2, 6.1, 8.4],
+    [1.7, 3.9, 5.9],
+  ];
+  const SIZES = [
+    ["phone", 390, 844, ""],
+    ["phone-rtl", 390, 844, "rtl"],
+    ["upright", 820, 1180, ""],
+    ["ipad", 1194, 834, ""],
+    ["ipad-rtl", 1194, 834, "rtl"],
+    ["laptop", 1440, 860, ""],
+  ];
+  for (const turn of [0, 1])
+    await Promise.all(
+      SIZES.map(async ([name, width, height, dir]) => {
+        const { page, until, close } = await openFilm(width, height, turn);
+        // Right to left, her place is mirrored.
+        if (dir) await page.evaluate((to) => (document.documentElement.dir = to), dir);
+        const look = await place(page);
+        const told = `${engine} ${name}: ${JSON.stringify(look)}`;
+        assert.ok(look.inside && !look.sideways && look.over === 0, told);
+        assert.ok(Math.abs(look.gap + 1) < 1.5, "she stands on the card: " + told);
+        assert.ok(look.width > (width < 1000 ? 250 : 500), told);
+        if (width >= 768) assert.equal(look.side, dir ? "left" : "right", told);
+        for (const at of name.startsWith("ipad") ? MOMENTS[turn] : MOMENTS[turn].slice(0, 1)) {
+          await until(at);
+          await keep(page, `${name}-${turn + 1}-${at}`);
+        }
+        await close();
+      }),
+    );
+  {
+    // Alone, so the machine's speed is measured on one page: how often the drawing changes.
+    const { page, until, close } = await openFilm(1194, 834, 0);
+    await until(2);
+    const rate = await page.evaluate(
+      (film) =>
+        new Promise((done) => {
+          const edge = document.querySelector(film + " g > path");
+          const seen = [];
+          const watch = new MutationObserver(() => seen.push(performance.now()));
+          watch.observe(edge, { attributes: true, attributeFilter: ["d"] });
+          setTimeout(() => {
+            watch.disconnect();
+            const gaps = seen.slice(1).map((t, i) => t - seen[i]);
+            done({ pictures: seen.length / 2, longest: Math.round(Math.max(...gaps)) });
+          }, 2000);
+        }),
+      FILM,
+    );
+    console.log(`${engine} film: ${rate.pictures} pictures a second, longest ${rate.longest}ms`);
+    assert.ok(rate.pictures >= 15, "it moves: " + JSON.stringify(rate));
+    // Off the screen she stops; back on it she goes on.
+    await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+    await page.waitForTimeout(400);
+    const away = await picture(page);
+    await page.waitForTimeout(500);
+    assert.equal(await picture(page), away, "still while off the screen");
+    await page.evaluate(() => scrollTo(0, 0));
+    await page.waitForTimeout(400);
+    assert.notEqual(await picture(page), away, "moving again on the screen");
+    // She ducks behind the card and comes back with the balloons.
+    await page.waitForFunction(
+      (film) => {
+        const g = document.querySelector(film + " > g");
+        return Number(/ (-?[\d.]+)\)/.exec(g.getAttribute("transform"))?.[1]) > 60;
+      },
+      FILM,
+      { timeout: 20000, polling: "raf" },
+    );
+    await keep(page, "swap-down");
+    await page.locator(`${FILM}[data-film="1"]`).waitFor({ state: "attached", timeout: 5000 });
+    await page.waitForTimeout(350);
+    await keep(page, "swap-up");
+    await page.waitForTimeout(1200);
+    await keep(page, "swap-done");
+    await close();
+  }
+  for (const turn of [0, 1]) {
+    const { page, close } = await openFilm(1194, 834, turn, { reducedMotion: "reduce" });
+    const first = await picture(page);
+    assert.ok(first.length > 5000, "a full picture");
+    await page.waitForTimeout(700);
+    assert.equal(await picture(page), first, "reduced motion: it stays still");
+    await keep(page, `still-${turn + 1}`);
+    await close();
   }
   console.log(`Pricing preview checked in ${engine}; screenshots in output/pricing-preview.`);
 } finally {

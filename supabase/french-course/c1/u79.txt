@@ -1,0 +1,206 @@
+@unit 79 | الفلسفة والأخلاق | Philosophy and ethics
+
+@words W1 | أسئلة كبيرة | Big questions
+le libre arbitre | حرية الإرادة | free will | Le philosophe défend le libre arbitre. | يدافع الفيلسوف عن حرية الإرادة. | The philosopher defends free will. | 🕊️
+la vertu | الفضيلة | virtue | La patience est une vertu. | الصبر فضيلة. | Patience is a virtue. | 🌟
+le vice | الرذيلة | vice | Ce roman peint le vice sans le juger. | تصوّر هذه الرواية الرذيلة من دون أن تحكم عليها. | This novel portrays vice without judging it. | 😈
+un sophisme | مغالطة | fallacy | Ton argument est un sophisme. | حجتك مغالطة. | Your argument is a fallacy. | 🌀
+la sagesse | الحكمة | wisdom | La sagesse vient avec les erreurs. | تأتي الحكمة مع الأخطاء. | Wisdom comes with mistakes. | 🦉
+le déterminisme | الحتمية | determinism | Le déterminisme nie le hasard. | تنكر الحتمية الصدفة. | Determinism denies chance. | ⚙️
+l'altruisme | الإيثار | altruism | L'altruisme existe-t-il vraiment ? | هل الإيثار موجود فعلًا؟ | Does altruism really exist? | 🤲
+transiger | يساوم، يتنازل | to compromise | Il refuse de transiger sur l'honnêteté. | يرفض أن يساوم على الصدق. | He refuses to compromise on honesty. | 🤝
+invalider | يُبطل | to invalidate | Un seul exemple peut invalider ce raisonnement. | يمكن لمثال واحد أن يُبطل هذا الاستدلال. | A single example can invalidate this reasoning. | ❌
+s'interroger sur | يتساءل عن | to wonder about | Il aime s'interroger sur le sens de la vie. | يحب أن يتساءل عن معنى الحياة. | He likes to wonder about the meaning of life. | ❓
+intègre | نزيه | upright, honest | C'est un homme intègre. | هذا رجل نزيه. | He's a man of integrity. | 🧍
+vaniteux | مغرور | vain, conceited | Ce poète est vaniteux. | هذا الشاعر مغرور. | That poet is vain. | 🦚
+* Cette expérience a {invalidé} sa théorie. | أبطلت هذه التجربة نظريته. | This experiment invalidated his theory.
+* On ne {transige} pas avec la sécurité. | لا نساوم على السلامة. | There's no compromising on safety.
+* La {sagesse} n'a pas d'âge. | الحكمة لا عمر لها. | Wisdom has no age.
+* Il est trop {vaniteux} pour s'excuser. | هو مغرور أكثر من أن يعتذر. | He's too vain to apologise.
+* Un juge doit être {intègre}. | يجب أن يكون القاضي نزيهًا. | A judge must be upright.
+* C'est un {sophisme}, pas une preuve. | هذه مغالطة لا دليل. | That's a fallacy, not proof.
+
+@lesson S1 | Discuter d'une idée | مناقشة فكرة | Discussing an idea
+intro | مقهى فلسفي: نعرّف، نعطي مثالًا مضادًا، ونقبل أن نغيّر رأينا. | A philosophy café: defining, giving counter-examples and being willing to change our minds.
+sum | Qu'entend-on par… ? / Prenons un cas limite. / Vous m'avez convaincu sur ce point. | Qu'entend-on par… ? / Prenons un cas limite. / Vous m'avez convaincu sur ce point.
+# Définir, distinguer | نعرّف ونميز | Defining and distinguishing
+rule | Qu'entend-on par « liberté » ? Il ne faut pas confondre X et Y. | Qu'entend-on par « liberté » ? Il ne faut pas confondre X et Y.
+rule | نميز: à proprement parler، au sens strict، au sens large. | Distinguish: à proprement parler, au sens strict, au sens large.
+- à proprement parler | بالمعنى الدقيق | strictly speaking
+- au sens large | بالمعنى الواسع | in the broad sense
+- couper les cheveux en quatre | يدقق أكثر من اللازم | to split hairs
+- mettre dans le même panier | يضع الجميع في سلة واحدة | to lump together
+- cela revient au même | هذا يعود إلى الشيء نفسه | it comes to the same thing
+> Ce n'est pas un mensonge à proprement parler. | ليست كذبة بالمعنى الدقيق. | It isn't a lie, strictly speaking.
+> Ne coupons pas les cheveux en quatre. | لا ندقق أكثر من اللازم. | Let's not split hairs.
+? À proprement ___, ce n'est pas un vol. | parler / parlant / parlé | العبارة: à proprement parler. | The phrase: à proprement parler.
+? Tu coupes les ___ en quatre ! | cheveux / chevaux / pommes | العبارة ثابتة. | A fixed phrase.
+? Qu'___-on par « bonheur » ? | entend / attend / étend | ماذا نقصد: entendre par. | What is meant: entendre par.
+? Au sens ___, tout le monde est artiste. | large / gros / long | بالمعنى الواسع: au sens large. | Broadly: au sens large.
+? Partir ou être chassé, cela revient au ___. | même / mêmes / semblable | العبارة: revenir au même. | The phrase: revenir au même.
+? Il ne faut pas ___ prix et valeur. | confondre / confier / confiner | يخلط: confondre. | To mix up: confondre.
+# Objecter, concéder | نعترض ونسلّم | Objecting and conceding
+rule | Prenons un cas limite. À ce compte-là، tout serait permis ! | Prenons un cas limite. À ce compte-là, tout serait permis !
+rule | نسلّم: Je vous l'accorde. Vous marquez un point. Je reviens sur ce que j'ai dit. | Conceding: Je vous l'accorde. Vous marquez un point. Je reviens sur ce que j'ai dit.
+- à ce compte-là | بهذا المنطق | by that reckoning
+- marquer un point | يسجل نقطة | to score a point
+- revenir sur | يتراجع عن | to go back on
+- camper sur ses positions | يتمسك بموقفه | to stick to one's guns
+> À ce compte-là, plus personne ne serait responsable. | بهذا المنطق لن يكون أحد مسؤولًا. | By that reckoning, nobody would be responsible any more.
+> Je vous l'accorde : mon exemple était mal choisi. | أسلّم لكم بذلك: كان مثالي سيئ الاختيار. | I grant you that: my example was badly chosen.
+? Je vous l'___, c'est plus complexe. | accorde / accroche / apporte | أسلّم: je vous l'accorde. | I concede: je vous l'accorde.
+? À ce ___-là, tout le monde a raison ! | compte / conte / comte | العبارة: à ce compte-là. | The phrase: à ce compte-là.
+? Il ne cède pas : il campe sur ses ___. | positions / options / postes | العبارة: camper sur ses positions. | The phrase: camper sur ses positions.
+? Elle est revenue ___ sa décision. | sur / de / contre | يتراجع عن: revenir sur. | To go back on: revenir sur.
+? Bien vu, vous ___ un point ! | marquez / remarquez / marchez | العبارة: marquer un point. | The phrase: marquer un point.
+? Prenons un cas ___. | limite / limitrophe / liminaire | العبارة: un cas limite. | The phrase: un cas limite.
+
+@words W2 | الضمير | Conscience
+la probité | الاستقامة | probity | Personne ne doute de la probité du comptable. | لا يشك أحد في استقامة المحاسب. | No one doubts the accountant's probity. | 🧾
+un cas de conscience | قضية ضمير | matter of conscience | Cela me pose un cas de conscience. | هذا يضعني أمام قضية ضمير. | This gives me a crisis of conscience. | 💭
+la bienséance | اللياقة | propriety | La bienséance interdit cette question. | تمنع اللياقة هذا السؤال. | Propriety forbids that question. | 🎩
+la contrition | الندم الصادق | contrition | Son visage exprime la contrition. | يعبّر وجهه عن الندم. | His face expresses contrition. | 😔
+un précédent | سابقة | precedent | Cela crée un précédent dangereux. | هذا يخلق سابقة خطيرة. | This sets a dangerous precedent. | 🧱
+l'ascèse | الزهد | asceticism | L'ascèse n'attire pas grand monde. | الزهد لا يجذب كثيرين. | Asceticism doesn't attract many. | 🥣
+s'abstenir de | يمتنع عن | to refrain from | Mieux vaut s'abstenir de juger. | الأفضل الامتناع عن الحكم. | It's better to refrain from judging. | ✋
+bafouer | ينتهك باحتقار | to flout, to trample on | On n'a pas le droit de bafouer la dignité. | لا يحق لنا انتهاك الكرامة. | We have no right to trample on dignity. | 👢
+cautionner | يؤيد، يغطي | to condone | Je refuse de cautionner ce mensonge. | أرفض أن أغطي هذه الكذبة. | I refuse to condone this lie. | 🖊️
+répréhensible | مستحق للوم | reprehensible | Son geste est répréhensible. | فعله يستحق اللوم. | What he did is reprehensible. | 👎
+louable | جدير بالثناء | praiseworthy | L'intention est louable. | النية جديرة بالثناء. | The intention is praiseworthy. | 👏
+futile | تافه | futile, trivial | Quel débat futile ! | يا له من نقاش تافه! | What a trivial debate! | 🫧
+* Leurs droits ont été {bafoués}. | انتُهكت حقوقهم. | Their rights were trampled on.
+* Il s'est {abstenu} de tout commentaire. | امتنع عن أي تعليق. | He refrained from any comment.
+* Un air de {contrition} ne suffit pas. | لا يكفي مظهر الندم. | A look of contrition isn't enough.
+* Vos efforts sont {louables}. | جهودكم جديرة بالثناء. | Your efforts are praiseworthy.
+* Se taire, c'est {cautionner}. | السكوت تأييد. | To stay silent is to condone.
+* Il parle de choses {futiles}. | يتكلم عن أشياء تافهة. | He talks about trivial things.
+
+@lesson G1 | Concéder pour mieux réfuter | نسلّم لندحض | Conceding in order to refute
+intro | si grand soit-il، pour autant، n'empêche que: أدوات من يناقش بذكاء. | si grand soit-il, pour autant, n'empêche que: tools for arguing well.
+sum | si … soit-il، aussi … que، quelque … que + subjonctif. pour autant، il n'empêche que، toujours est-il que. | si … soit-il, aussi … que, quelque … que + subjonctif. pour autant, il n'empêche que, toujours est-il que.
+# « Même très » : si … soit-il | مهما كان | However much
+rule | si + صفة + soit-il = مهما كان: Si sage soit-il، il se trompe. | si + adjective + soit-il = however: Si sage soit-il, il se trompe.
+rule | aussi / si … que + subjonctif: Aussi étrange que cela paraisse، c'est vrai. | aussi / si … que + subjonctif: Aussi étrange que cela paraisse, c'est vrai.
+rule | tout … que + indicatif غالبًا: Tout ministre qu'il est، il attend. | tout … que usually + indicative: Tout ministre qu'il est, il attend.
+- si petit soit-il | مهما كان صغيرًا | however small it is
+- aussi étrange que cela paraisse | مهما بدا غريبًا | strange as it may seem
+- où que tu ailles | أينما ذهبت | wherever you go
+- qui que ce soit | أي شخص كان | anyone at all
+> Si louable soit-elle, cette loi est inapplicable. | مهما كانت جديرة بالثناء فهذا القانون لا يُطبَّق. | However praiseworthy, this law can't be applied.
+> Ne le répète à qui que ce soit. | لا تكرر هذا لأي شخص كان. | Don't repeat it to anyone at all.
+? Si intelligent ___-il, il s'est trompé. | soit / est / sera | si … soit-il: subjonctif. | si … soit-il: subjonctif.
+? ___ étrange que cela paraisse, je l'aime. | Aussi / Autant / Tant | aussi + صفة + que. | aussi + adjective + que.
+? Aussi riches qu'ils ___, ils se plaignent. | soient / sont / seront | aussi … que + subjonctif. | aussi … que + subjonctif.
+? ___ roi qu'il est, il doit obéir. | Tout / Tant / Très | tout … que + indicatif. | tout … que + indicative.
+? N'ouvre pas à qui que ce ___. | soit / est / sera | العبارة: qui que ce soit. | The phrase: qui que ce soit.
+? Si petites ___-elles, ces erreurs comptent. | soient / soit / sont | جمع مؤنث: soient-elles. | Feminine plural: soient-elles.
+# Contredire avec élégance | نعارض بأناقة | Contradicting gracefully
+rule | pour autant (بعد نفي أو سؤال) = ومع ذلك: Il est riche ; il n'est pas heureux pour autant. | pour autant (with a negative) = for all that: Il est riche ; il n'est pas heureux pour autant.
+rule | Il n'empêche que، toujours est-il que + indicatif = ومع ذلك فالواقع. | Il n'empêche que, toujours est-il que + indicative = the fact remains that.
+rule | Loin de + مصدر، … = بدل أن: Loin de l'aider، tu l'enfonces. | Loin de + infinitive, … = far from: Loin de l'aider, tu l'enfonces.
+- pour autant | ومع ذلك | for all that
+- toujours est-il que | والواقع مع ذلك أن | the fact remains that
+- il n'empêche que | ومع ذلك | all the same
+- loin de | بعيدًا عن أن | far from
+> Il s'est excusé. Je ne lui pardonne pas pour autant. | لقد اعتذر. ومع ذلك لا أسامحه. | He has apologised. I don't forgive him for all that.
+> Toujours est-il que personne n'a répondu. | والواقع مع ذلك أن أحدًا لم يرد. | The fact remains that nobody answered.
+? Il a raison ; ___ est-il qu'il a crié. | toujours / jamais / souvent | العبارة: toujours est-il que. | The phrase: toujours est-il que.
+? C'est légal, mais ce n'est pas juste pour ___. | autant / tant / autre | العبارة: pour autant. | The phrase: pour autant.
+? Il n'___ que tu as menti. | empêche / empêches / empêcher | العبارة: il n'empêche que. | The phrase: il n'empêche que.
+? Loin ___ se calmer, il s'est énervé. | de / à / que | loin de + مصدر. | loin de + infinitive.
+? Tu dis vrai ; il n'empêche que tu ___ dû te taire. | aurais / aies / aie | il n'empêche que + indicatif / conditionnel. | il n'empêche que + indicative / conditionnel.
+? ___ protester, il a tout signé. | Loin de / Loin / Loin que | بدل أن يحتج: loin de. | Far from protesting: loin de.
+
+@lesson G2 | Ponctuation et rythme | الترقيم والإيقاع | Punctuation and rhythm
+intro | فاصلة تغيّر المعنى، ونقطتان تعدان بشرح. نسمع إيقاع الجملة. | A comma changes the meaning; a colon promises an explanation. Listening to a sentence's rhythm.
+sum | : للشرح. ; لفكرتين قريبتين. … لما لا يقال. مسافة قبل ; : ! ? في الفرنسية. | : to explain. ; for two close ideas. … for the unsaid. In French, a space before ; : ! ?
+# Les signes qui parlent | علامات تتكلم | Marks that speak
+rule | : يعلن شرحًا أو سببًا. ; يفصل فكرتين قريبتين. – يضيف ملاحظة. | : announces an explanation or cause. ; separates two close ideas. – adds an aside.
+rule | الفاصلة تغيّر المعنى: Les élèves، qui dormaient، n'ont rien vu (كلهم). | Commas change meaning: Les élèves, qui dormaient, n'ont rien vu (all of them).
+rule | في الفرنسية: « كلام »، ومسافة قبل ; : ! ? | In French: « speech », and a space before ; : ! ?
+- le point-virgule | الفاصلة المنقوطة | semicolon
+- les deux-points | النقطتان | colon
+- les guillemets | علامتا التنصيص | quotation marks
+- les points de suspension | علامة الحذف | ellipsis
+> On mange, les enfants ! | هيا نأكل يا أطفال! | Let's eat, children!
+> Il n'a rien dit : il avait honte. | لم يقل شيئًا: كان خجلًا. | He said nothing: he was ashamed.
+? Pour annoncer une explication, on met ___. | deux points / un point-virgule / des guillemets | النقطتان تعلنان الشرح. | A colon announces an explanation.
+? « Les voisins, qui étaient absents, n'ont rien entendu » : ___ étaient absents. | tous / certains / aucun | فاصلتان: معلومة عن الجميع. | Two commas: it's true of all of them.
+? « Les voisins qui étaient absents n'ont rien entendu » : ___ étaient absents. | certains / tous / aucun | بلا فاصلة: جزء منهم فقط. | No commas: only some of them.
+? On encadre des paroles avec des ___. | guillemets / parenthèses / tirets bas | « … » للكلام المنقول. | « … » for quoted speech.
+? « Si tu savais… » : la phrase reste ___. | ouverte / finie / fausse | علامة الحذف: الكلام لم ينتهِ. | An ellipsis: there is more to say.
+? Deux idées proches, sans mot de liaison : on peut mettre un ___. | point-virgule / guillemet / accent | فكرتان مستقلتان وقريبتان. | Two independent, closely linked ideas.
+# Le rythme de la phrase | إيقاع الجملة | The rhythm of a sentence
+rule | الثلاثي: ثلاث كلمات متوازنة: Il vint، il vit، il vainquit. | The rule of three: three balanced parts: Il vint, il vit, il vainquit.
+rule | الأقصر أولًا ثم الأطول: un grand، un immense، un interminable silence. | Shortest first, longest last: un grand, un immense, un interminable silence.
+rule | جملة طويلة ثم قصيرة = ضربة: … Et il partit. | A long sentence, then a short one = a punch: … Et il partit.
+- un rythme ternaire | إيقاع ثلاثي | three-part rhythm
+- une chute | خاتمة مفاجئة | a punchline, a sharp ending
+- une phrase nominale | جملة بلا فعل | a verbless sentence
+- couper court | يختصر | to cut short
+> Il avait tout prévu, tout calculé, tout payé. Il oublia de venir. | خطط لكل شيء وحسب كل شيء ودفع كل شيء. ونسي أن يأتي. | He'd planned everything, worked out everything, paid for everything. He forgot to come.
+> Une rue, une porte, un cri. | شارع، باب، صرخة. | A street, a door, a scream.
+? « Vivre, aimer, transmettre » : c'est un rythme ___. | ternaire / binaire / solitaire | ثلاثة أجزاء. | Three parts.
+? Après une longue phrase, une phrase courte crée ___. | un choc / un oubli / une faute | أثر الخاتمة. | The effect of a sharp ending.
+? « Silence dans la salle. » est une phrase ___. | nominale / verbale / négative | بلا فعل. | No verb.
+? Quel ordre sonne le mieux ? ___ | une grande, une incroyable victoire / une incroyable, une grande victoire / grande une victoire incroyable | الأطول في الآخر. | Longest last.
+? La fin surprenante d'un texte s'appelle la ___. | chute / tombe / pause | الخاتمة المفاجئة: la chute. | A surprise ending: la chute.
+? Pour couper ___ au débat, il s'est levé. | court / courte / cour | العبارة: couper court à. | The phrase: couper court à.
+
+@lesson R1 | Le portefeuille | المحفظة | The wallet
+intro | محفظة على الرصيف. نص يناقش نفسه كما نفعل كلنا. | A wallet on the pavement. A text that argues with itself, as we all do.
+sum | قرأنا قضية ضمير صغيرة، وتتبعنا الحجج التي نخترعها لأنفسنا. | We read about a small matter of conscience and followed the excuses we invent for ourselves.
+# Trois cents euros | ثلاثمئة يورو | Three hundred euros
+rule | تتبّع الحجج: كل جملة تبدو منطقية. أين المغالطة؟ | Follow the arguments: each one sounds logical. Where is the fallacy?
+- un portefeuille | محفظة | a wallet
+- le trottoir | الرصيف | the pavement
+- anonyme | مجهول | anonymous
+- une photo d'identité | صورة شخصية | a passport photo
+> Trois cents euros, sur le trottoir, et personne. | ثلاثمئة يورو على الرصيف ولا أحد. | Three hundred euros on the pavement, and nobody about.
+> « Si je ne le prends pas, un autre le prendra », me dis-je. | قلت لنفسي: «إن لم آخذها فسيأخذها غيري». | “If I don't take it, someone else will,” I told myself.
+> Argument solide. J'en trouvai d'autres : il est sans doute riche, distrait, assuré. | حجة قوية. ووجدت غيرها: لعله غني، شارد، لديه تأمين. | A solid argument. I found others: he's probably rich, absent-minded, insured.
+> À chaque pas, je devenais plus honnête, et le portefeuille plus lourd. | مع كل خطوة كنت أصبح أكثر نزاهة والمحفظة أثقل. | With every step I grew more honest, and the wallet heavier.
+> Au feu rouge, je l'ouvris. Une carte de bus, une photo : ma voisine. | عند الإشارة الحمراء فتحتها. بطاقة باص وصورة: جارتي. | At the red light, I opened it. A bus pass, a photo: my neighbour.
+> Je sonnai. « Vous êtes un saint ! » dit-elle. Je n'ai pas démenti. | قرعت الجرس. قالت: «أنت قديس!» فلم أنفِ. | I rang the bell. “You're a saint!” she said. I didn't deny it.
+> Depuis, elle m'apporte des gâteaux. Ils sont excellents, et je dors mal. | منذ ذلك الحين تحضر لي كعكًا. إنه ممتاز، وأنا أنام نومًا سيئًا. | Since then, she brings me cakes. They're excellent, and I sleep badly.
+? D'abord, le narrateur veut ___. | garder l'argent / appeler la police / rendre l'argent | يبحث عن أعذار. | He looks for excuses.
+? « Un autre le prendra » est ___. | un sophisme / une preuve / une loi | حجة مغالطة. | A false argument.
+? « Je devenais plus honnête » est ___. | ironique / sincère / scientifique | يسخر من نفسه. | He's mocking himself.
+? Il rend le portefeuille parce qu'il ___. | connaît sa propriétaire / a peur de la police / est riche | une photo : ma voisine. | une photo : ma voisine.
+? Il n'a pas démenti = il ___. | l'a laissée croire cela / a dit la vérité / a menti à la police | لم يصحح كلامها. | He didn't correct her.
+? Il dort mal à cause ___. | du remords / des gâteaux / du bruit | ضميره يؤنبه. | His conscience bothers him.
+# Se mentir à soi-même | نكذب على أنفسنا | Lying to ourselves
+rule | se donner bonne conscience = يريح ضميره. avoir la conscience tranquille = ضميره مرتاح. | se donner bonne conscience = to ease one's conscience. avoir la conscience tranquille = to have a clear conscience.
+rule | un autre le prendra: le = الشيء. J'en trouvai d'autres: en = من الحجج. | un autre le prendra: le = the thing. J'en trouvai d'autres: en = of the arguments.
+- se voiler la face | يخفي الحقيقة عن نفسه | to bury one's head in the sand
+- se donner bonne conscience | يريح ضميره | to ease one's conscience
+- la fin justifie les moyens | الغاية تبرر الوسيلة | the end justifies the means
+- avoir bon dos | عذر سهل | to be a convenient excuse
+> La fatigue a bon dos ! | التعب عذر سهل! | Tiredness is a convenient excuse!
+> Cessons de nous voiler la face. | لنكفّ عن إخفاء الحقيقة عن أنفسنا. | Let's stop burying our heads in the sand.
+? Il donne un euro pour se donner bonne ___. | conscience / confiance / connaissance | العبارة: se donner bonne conscience. | The phrase: se donner bonne conscience.
+? La fin justifie les ___. | moyens / débuts / buts | القول: la fin justifie les moyens. | The saying: la fin justifie les moyens.
+? Tu te voiles la ___ : il ne reviendra pas. | face / tête / figure | العبارة: se voiler la face. | The phrase: se voiler la face.
+? Des excuses ? Il ___ a trouvé dix. | en / les / y | من الأعذار: en. | Of the excuses: en.
+? La pluie a bon ___ : tu ne voulais pas venir. | dos / pied / cœur | العبارة: avoir bon dos. | The phrase: avoir bon dos.
+
+@lesson Q1 | Révision : unité 79 | مراجعة الوحدة 79 | Review: unit 79
+intro | مراجعة الفلسفة والتسليم والدحض وإيقاع الجملة. | Review of philosophy, conceding and refuting, and sentence rhythm.
+sum | راجعنا الوحدة 79. التالي: الوحدة الأخيرة، مراجعة C1 والاختبار النهائي. | Unit 79 reviewed. Next: the last unit, the C1 review and final test.
+words
+# Penser par soi-même | نفكر بأنفسنا | Thinking for yourself
+rule | si … soit-il، aussi … que + subjonctif. pour autant، toujours est-il que + indicatif. | si … soit-il, aussi … que + subjonctif. pour autant, toujours est-il que + indicative.
+- la raison du plus fort | حجة الأقوى | might is right
+- faire contre mauvaise fortune bon cœur | يتقبل حظه بصدر رحب | to make the best of a bad job
+- à chacun sa vérité | لكل حقيقته | to each their own truth
+- peser le pour et le contre | يوازن بين الجانبين | to weigh the pros and cons
+> Avant de décider, elle pèse le pour et le contre. | قبل أن تقرر توازن بين الجانبين. | Before deciding, she weighs the pros and cons.
+> Il a perdu, mais il fait contre mauvaise fortune bon cœur. | خسر لكنه يتقبل ذلك بصدر رحب. | He lost, but he's making the best of it.
+? Si convaincante ___-elle, la preuve est fausse. | soit / est / était | si … soit-elle. | si … soit-elle.
+? Il est vieux ; il n'est pas sage pour ___. | autant / tant / aussi | العبارة: pour autant. | The phrase: pour autant.
+? Un homme ___ refuse l'argent sale. | intègre / vaniteux / futile | نزيه: intègre. | Honest: intègre.
+? Un raisonnement faux qui paraît vrai : un ___. | sophisme / précédent / dilemme | مغالطة: sophisme. | A fallacy: sophisme.
+? Il faut ___ le pour et le contre. | peser / poser / penser | العبارة: peser le pour et le contre. | The phrase: peser le pour et le contre.
+? On ne doit pas ___ la loi. | bafouer / transiger / s'abstenir | ينتهك: bafouer. | To flout: bafouer.
+? Loin de ___, il a recommencé. | s'excuser / s'excuse / excusé | loin de + مصدر. | loin de + infinitive.
+? Le signe qui annonce une liste : ___. | les deux points / la virgule / le tiret | النقطتان. | The colon.

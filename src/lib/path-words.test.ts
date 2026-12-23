@@ -12,21 +12,17 @@ import {
   cleanStopWords,
   gapChoices,
   sameSentence,
-  sentenceAudioPath,
   sentenceOptions,
   sentencePool,
   sentenceTiles,
   stepSentences,
   letterTiles,
   matchGroups,
-  missingAudio,
   roundHistory,
   roundStars,
   sameWord,
   spokenWord,
   stepWords,
-  unusedAudio,
-  wordAudioPath,
   wordExerciseList,
   wordOptions,
   wordRoundResult,
@@ -110,46 +106,13 @@ test("a list keeps one entry per word, fresh ids, and at most the limit", () => 
   assert.deepEqual(cleanStopWords("nope", "de"), []);
 });
 
-test("the voice says a noun with its article; files follow what is said", () => {
+test("the voice says a noun with its article; an older recording's path is kept", () => {
   const [dog] = words();
   assert.equal(spokenWord(dog), "der Hund");
-  const path = wordAudioPath(ITEM, dog, "audio", "de");
-  assert.match(path, new RegExp(`^words/${ITEM}/[a-z0-9-]+-w-[a-z0-9]+\\.mp3$`));
-  // The same word, the same file; a changed word, a new one.
-  assert.equal(wordAudioPath(ITEM, { ...dog }, "audio", "de"), path);
-  assert.notEqual(wordAudioPath(ITEM, { ...dog, word: "Hunde" }, "audio", "de"), path);
-  assert.notEqual(wordAudioPath(ITEM, dog, "audio_slow", "de"), path);
-  // Every file a cleaned word may keep passes the cleaner.
-  for (const field of ["audio", "audio_slow", "example_audio"] as const) {
-    const kept = cleanStopWord({ ...dog, [field]: wordAudioPath(ITEM, dog, field, "de") }, "de");
-    assert.equal(kept?.[field], wordAudioPath(ITEM, dog, field, "de"));
-  }
-});
-
-test("only missing or outdated voice files are made; unused ones are found", () => {
-  const list = words();
-  const jobs = missingAudio(ITEM, list, "de");
-  // Four files per word with an example (all six have one): the word and its example, each
-  // at normal speed and slowly.
-  assert.equal(jobs.length, list.length * 4);
-  const done = list.map((word) => ({
-    ...word,
-    audio: wordAudioPath(ITEM, word, "audio", "de"),
-    audio_slow: wordAudioPath(ITEM, word, "audio_slow", "de"),
-    example_audio: wordAudioPath(ITEM, word, "example_audio", "de"),
-    example_audio_slow: wordAudioPath(ITEM, word, "example_audio_slow", "de"),
-  }));
-  assert.equal(missingAudio(ITEM, done, "de").length, 0);
-  done[0] = { ...done[0], example: "Der Hund bellt." };
-  assert.deepEqual(
-    missingAudio(ITEM, done, "de").map((job) => [job.index, job.field]),
-    [
-      [0, "example_audio"],
-      [0, "example_audio_slow"],
-    ],
-  );
-  const files = [done[1].audio, `words/${ITEM}/old-w-1.mp3`];
-  assert.deepEqual(unusedAudio(files, done), [`words/${ITEM}/old-w-1.mp3`]);
+  // An older stop's recordings stay in its row; anything else is dropped.
+  const audio = `words/${ITEM}/w-1-w-abc123.mp3`;
+  assert.equal(cleanStopWord({ ...dog, audio }, "de")?.audio, audio);
+  assert.equal(cleanStopWord({ ...dog, audio: "https://x.y/z.mp3" }, "de")?.audio, "");
 });
 
 test("the exercises saved: empty means all", () => {
@@ -408,20 +371,6 @@ test("missed sentences are reviewed and retried on their own", () => {
   for (const step of retry) assert.deepEqual(stepSentences(step), [missed]);
 });
 
-test("sentence voices are made and kept like the words' voices", () => {
-  const list = words().map((word) => ({ ...word, example: "", example_ar: "" }));
-  const jobs = missingAudio(ITEM, list, "de", SENTENCES);
-  const sentenceJobs = jobs.filter((job) => job.kind === "sentence");
-  assert.equal(sentenceJobs.length, SENTENCES.length * 2);
-  const path = sentenceAudioPath(ITEM, SENTENCES[0], "audio", "de");
-  assert.match(path, new RegExp(`^words/${ITEM}/[a-z0-9-]+-t-[a-z0-9]+\\.mp3$`));
-  assert.equal(cleanStopSentence({ ...SENTENCES[0], audio: path })?.audio, path);
-  const kept = [{ ...SENTENCES[0], audio: path }];
-  assert.deepEqual(unusedAudio([path, `words/${ITEM}/gone-t-1.mp3`], [], kept), [
-    `words/${ITEM}/gone-t-1.mp3`,
-  ]);
-});
-
 test("the round's history follows each word and sentence; stars follow the share", () => {
   const steps: WordStep[] = [
     { type: "learn", word: 0 },
@@ -476,4 +425,30 @@ test("a learner who learns through English reads the English meanings, Arabic wh
   assert.equal(english.sentences[0].meaning, "How are you?");
   // The stored stop is untouched.
   assert.equal(hund.meaning, "كلب");
+});
+
+test("French: articles stay French, and a sign that stands apart stays with its word", () => {
+  const word = cleanStopWord(
+    { word: "école", article: "l'", meaning: "مدرسة", example: "Où est l'école\u00a0?" },
+    "fr",
+  );
+  assert.equal(word?.article, "l'");
+  assert.equal(word?.example, "Où est l'école\u00a0?");
+  assert.equal(cleanStopWord({ word: "Hund", article: "le", meaning: "كلب" }, "de")?.article, null);
+  assert.equal(
+    cleanStopWord({ word: "chien", article: "der", meaning: "كلب" }, "fr")?.article,
+    null,
+  );
+  const sentence = "Comment ça va ?";
+  const tiles = sentenceTiles(sentence, seeded()) ?? [];
+  assert.equal(tiles.length, 3);
+  assert.ok(tiles.includes("va\u00a0?"));
+  assert.ok(sameSentence(["Comment", "ça", "va\u00a0?"], sentence));
+  // German and English sentences are cut as before.
+  assert.deepEqual([...(sentenceTiles("Wie geht es dir?", seeded()) ?? [])].sort(), [
+    "Wie",
+    "dir?",
+    "es",
+    "geht",
+  ]);
 });

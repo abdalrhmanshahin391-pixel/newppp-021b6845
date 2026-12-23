@@ -1,0 +1,213 @@
+@unit 6 | الوقت والمواعيد | Time and plans
+
+@words W1 | الأيام والأشهر | Days and months
+lundi | الاثنين | Monday | Le cours est lundi. | الدرس يوم الاثنين. | The class is on Monday. | 1️⃣
+mercredi | الأربعاء | Wednesday | Je travaille mercredi. | أعمل يوم الأربعاء. | I work on Wednesday. | 3️⃣
+vendredi | الجمعة | Friday | Vendredi, on mange chez ma grand-mère. | الجمعة نأكل عند جدّتي. | On Friday we eat at my grandmother's. | 🕌
+samedi | السبت | Saturday | Samedi, je suis libre. | السبت أنا فارغ. | On Saturday I'm free. | 🛋️
+dimanche | الأحد | Sunday | Dimanche, il y a un match. | الأحد توجد مباراة. | On Sunday there is a match. | ⚽
+janvier | كانون الثاني (يناير) | January | Il est né en janvier. | وُلد في كانون الثاني. | He was born in January. | ❄️
+avril | نيسان (أبريل) | April | En avril, il y a des fleurs. | في نيسان توجد أزهار. | In April there are flowers. | 🌷
+août | آب (أغسطس) | August | En août, il fait chaud. | في آب الجو حار. | In August it's hot. | ☀️
+la semaine | الأسبوع | week | Je travaille toute la semaine. | أعمل طوال الأسبوع. | I work all week. | 🗓️
+le mois | الشهر | month | C'est la fin du mois. | إنها نهاية الشهر. | It's the end of the month. | 🌙
+aujourd'hui | اليوم | today | Aujourd'hui, c'est jeudi. | اليوم الخميس. | Today is Thursday. | 📌
+demain | غدًا | tomorrow | Demain, c'est mon anniversaire. | غدًا عيد ميلادي. | Tomorrow is my birthday. | ⏭️
+* On est quel {jour} aujourd'hui ? | أي يوم اليوم؟ | What day is it today?
+* C'est le premier {mai}. | اليوم الأول من أيار. | It's the first of May.
+* Mon anniversaire est en {juillet}. | عيد ميلادي في تموز. | My birthday is in July.
+* Le {mardi}, j'ai cours de français. | يوم الثلاثاء عندي درس فرنسي. | On Tuesdays I have French class.
+* À {jeudi} ! | إلى الخميس! | See you on Thursday!
+* La {semaine} prochaine, je suis en vacances. | الأسبوع القادم أنا في إجازة. | Next week I'm on holiday.
+
+@lesson S1 | Fixer un rendez-vous | الاتفاق على موعد | Making plans
+intro | نقول الساعة، ونقترح موعدًا، ونقبل أو نعتذر بلطف. | We tell the time, suggest a time to meet, and accept or say no politely.
+sum | Il est quelle heure ? On se retrouve à huit heures ? D'accord ! / Désolé, je ne peux pas. | Il est quelle heure ? On se retrouve à huit heures ? D'accord ! / Désolé, je ne peux pas.
+# Il est quelle heure ? | كم الساعة؟ | What time is it?
+rule | نقول: Il est + العدد + heure(s): Il est trois heures. ومع 1: Il est une heure. | Say: Il est + number + heure(s): Il est trois heures. With 1: Il est une heure.
+rule | et quart (وربع)، et demie (ونصف)، moins le quart (إلا ربعًا). | et quart (quarter past), et demie (half past), moins le quart (quarter to).
+rule | midi = 12 ظهرًا، minuit = 12 ليلًا. ونكتب الوقت هكذا: 8 h 30. | midi = noon, minuit = midnight. Times are written like this: 8 h 30.
+- Il est quelle heure ? | كم الساعة؟ | What time is it?
+- Il est trois heures. | الساعة الثالثة. | It's three o'clock.
+- trois heures et quart | الثالثة والربع | quarter past three
+- trois heures et demie | الثالثة والنصف | half past three
+- quatre heures moins le quart | الرابعة إلا ربعًا | quarter to four
+- Il est midi. | الساعة 12 ظهرًا. | It's noon.
+> Il est huit heures et demie. | الساعة الثامنة والنصف. | It's half past eight.
+> Le film commence à neuf heures moins le quart. | يبدأ الفيلم في التاسعة إلا ربعًا. | The film starts at a quarter to nine.
+? Il ___ cinq heures. | est / a / fait | Il est + الساعة. | Il est + time.
+? Il est ___ heure ? | quelle / quel / comment | heure مؤنث: quelle. | heure is feminine: quelle.
+? 7 h 30 : sept heures et ___. | demie / quart / midi | نصف = et demie. | half = et demie.
+? 7 h 15 : sept heures et ___. | quart / demie / moins | ربع = et quart. | quarter past = et quart.
+? 12 h 00 (jour) : il est ___. | midi / minuit / une heure | ظهرًا = midi. | noon = midi.
+? 9 h 45 : ___ heures moins le quart. | dix / neuf / onze | العاشرة إلا ربعًا. | A quarter to ten.
+# On se retrouve à quelle heure ? | متى نلتقي؟ | When shall we meet?
+rule | للاقتراح: Tu es libre samedi ? On va au café ? On se retrouve à huit heures ? | To suggest: Tu es libre samedi ? On va au café ? On se retrouve à huit heures ?
+rule | للقبول: D'accord ! Avec plaisir ! وللاعتذار: Désolé, je ne peux pas. | To accept: D'accord ! Avec plaisir ! To say no: Désolé, je ne peux pas.
+- Tu es libre samedi ? | هل أنت فارغ يوم السبت؟ | Are you free on Saturday?
+- On va au cinéma ? | هل نذهب إلى السينما؟ | Shall we go to the cinema?
+- D'accord ! | موافق! | OK!
+- Avec plaisir ! | بكل سرور! | With pleasure!
+- Désolé, je ne peux pas. | آسف، لا أستطيع. | Sorry, I can't.
+- Rendez-vous à six heures ! | موعدنا الساعة السادسة! | See you at six!
+> On se retrouve devant le café à six heures ? | نلتقي أمام المقهى في السادسة؟ | Shall we meet in front of the café at six?
+> Désolée, samedi, je ne peux pas. Et dimanche ? | آسفة، السبت لا أستطيع. والأحد؟ | Sorry, I can't on Saturday. How about Sunday?
+? Tu es ___ samedi soir ? | libre / heure / rendez-vous | libre = فارغ. | libre = free.
+? On se retrouve ___ sept heures. | à / en / au | مع الساعة: à. | With a time: à.
+? On va au cinéma ? – ___, bonne idée ! | D'accord / Désolé / Minuit | القبول: D'accord. | To accept: D'accord.
+? Désolé, je ne ___ pas samedi. | peux / peut / pouvez | je ne peux pas. | je ne peux pas.
+? ___ plaisir, à samedi ! | Avec / Pour / Sans | Avec plaisir = بكل سرور. | Avec plaisir = with pleasure.
+? Rendez-vous devant le café ___ 18 heures. | à / en / le | مع الساعة: à. | With a time: à.
+
+@words W2 | كلمات الوقت والسؤال | Time and question words
+où | أين | where | Où est la gare ? | أين محطة القطار؟ | Where is the station? | 📍
+quand | متى | when | Quand est-ce que tu arrives ? | متى تصل؟ | When do you arrive? | ⏰
+pourquoi | لماذا | why | Pourquoi est-ce que tu ris ? | لماذا تضحك؟ | Why are you laughing? | 🤔
+parce que | لأن | because | Je rentre parce que je suis fatigué. | أعود لأنني متعب. | I'm going home because I'm tired. | 💡
+combien | كم | how much, how many | C'est combien ? | كم الثمن؟ | How much is it? | 🔢
+qui | من | who | Qui est là ? | من هناك؟ | Who is there? | 🧍
+maintenant | الآن | now | Je dois partir maintenant. | يجب أن أذهب الآن. | I have to leave now. | ⏱️
+tôt | مبكرًا | early | Il est trop tôt. | الوقت مبكر جدًا. | It's too early. | 🐓
+tard | متأخرًا | late | Il est tard, je rentre. | تأخر الوقت، سأعود. | It's late, I'm going home. | 🌃
+une minute | دقيقة | minute | Une minute, s'il vous plaît ! | دقيقة من فضلك! | One minute, please! | ⏲️
+une réunion | اجتماع | meeting | J'ai une réunion à dix heures. | عندي اجتماع الساعة العاشرة. | I have a meeting at ten. | 👥
+un anniversaire | عيد ميلاد | birthday | C'est un anniversaire ! | إنه عيد ميلاد! | It's a birthday! | 🎂
+* {Pourquoi} tu apprends le français ? | لماذا تتعلم الفرنسية؟ | Why are you learning French?
+* {Parce} que j'aime la langue. | لأنني أحب اللغة. | Because I love the language.
+* Le bus arrive {quand} ? | متى تصل الحافلة؟ | When does the bus arrive?
+* Il y a {combien} d'étudiants ? | كم طالبًا يوجد؟ | How many students are there?
+* Il est trop {tard} pour téléphoner. | الوقت متأخر جدًا للاتصال. | It's too late to call.
+* La {réunion} commence maintenant. | الاجتماع يبدأ الآن. | The meeting starts now.
+
+@lesson G1 | Poser des questions | طرح الأسئلة | Asking questions
+intro | في الفرنسية ثلاث طرق للسؤال نفسه: نرفع الصوت، أو نبدأ بـ est-ce que، أو نقلب الفعل والضمير. | French has three ways to ask the same thing: raise your voice, start with est-ce que, or swap verb and pronoun.
+sum | Tu viens ? = Est-ce que tu viens ? = Viens-tu ? وكلمة السؤال قبل est-ce que. | Tu viens ? = Est-ce que tu viens ? = Viens-tu ? The question word goes before est-ce que.
+# Est-ce que… ? | هل…؟ | Yes/no questions
+rule | مع الأصدقاء نرفع الصوت فقط: Tu travailles ? | With friends just raise your voice: Tu travailles ?
+rule | est-ce que = «هل»: Est-ce que tu travailles ? وقبل حرف علة: est-ce qu'il. | est-ce que turns a sentence into a question: Est-ce que tu travailles ? Before a vowel: est-ce qu'il.
+rule | رسمي: نقلب الفعل والضمير: Travaillez-vous ici ? | Formal: swap verb and pronoun: Travaillez-vous ici ?
+- Tu aimes le café ? | هل تحب القهوة؟ | Do you like coffee?
+- Est-ce que tu es prêt ? | هل أنت جاهز؟ | Are you ready?
+- Est-ce qu'elle travaille ? | هل هي تعمل؟ | Does she work?
+- Parlez-vous anglais ? | هل حضرتك تتكلم الإنجليزية؟ | Do you speak English? (formal)
+- Oui, bien sûr. | نعم، طبعًا. | Yes, of course.
+> Est-ce que vous habitez à Amman ? | هل تسكنون في عمّان؟ | Do you live in Amman?
+> Est-ce qu'il y a un bus ce soir ? | هل توجد حافلة هذا المساء؟ | Is there a bus tonight?
+? ___ tu parles arabe ? | Est-ce que / Est-ce qu' / Qui est | قبل tu: Est-ce que. | Before tu: Est-ce que.
+? Est-ce ___ habite ici ? | qu'il / que il / il | قبل حرف علة: qu'il. | Before a vowel: qu'il.
+? ___-vous français, madame ? | Êtes / Es / Est | êtes-vous. | êtes-vous.
+? Est-ce que Nour ___ demain ? | travaille / travailles / travailler | الترتيب عادي بعد est-ce que. | Normal word order after est-ce que.
+? Vous aimez Paris ? – Oui, ___ ! | bien sûr / pourquoi / combien | bien sûr = طبعًا. | bien sûr = of course.
+? ___-tu du café le matin ? | Aimes / Aime / Aimez | aimes-tu مع s. | aimes-tu, with s.
+# Où ? Quand ? Pourquoi ? | أين؟ متى؟ لماذا؟ | Question words
+rule | كلمة السؤال + est-ce que + جملة عادية: Où est-ce que tu habites ? | Question word + est-ce que + normal sentence: Où est-ce que tu habites ?
+rule | في الكلام نضعها في الآخر: Tu habites où ? أما pourquoi فتأتي في الأول. | In speech it can go last: Tu habites où ? But pourquoi comes first.
+rule | ماذا = Qu'est-ce que: Qu'est-ce que tu manges ? | what = Qu'est-ce que: Qu'est-ce que tu manges ?
+- Où est-ce que tu habites ? | أين تسكن؟ | Where do you live?
+- Quand est-ce qu'on mange ? | متى نأكل؟ | When do we eat?
+- Pourquoi est-ce que tu pleures ? | لماذا تبكي؟ | Why are you crying?
+- Comment tu vas à l'école ? | كيف تذهب إلى المدرسة؟ | How do you go to school?
+- Qu'est-ce que tu fais ? | ماذا تفعل؟ | What are you doing?
+> Quand est-ce que le cours commence ? | متى يبدأ الدرس؟ | When does the lesson start?
+> Pourquoi est-ce que tu es en retard ? | لماذا أنت متأخر؟ | Why are you late?
+? ___ est-ce que tu habites ? – À Irbid. | Où / Quand / Qui | الجواب مكان: Où. | The answer is a place: Où.
+? ___ est-ce que tu arrives ? – À midi. | Quand / Où / Pourquoi | الجواب وقت: Quand. | The answer is a time: Quand.
+? ___ est-ce que tu es fatigué ? – Parce que je travaille trop. | Pourquoi / Quand / Où | الجواب بـ parce que: Pourquoi. | Answered with parce que: Pourquoi.
+? ___ tu manges ? – Une pomme. | Qu'est-ce que / Est-ce que / Quand est-ce que | الجواب شيء: Qu'est-ce que. | The answer is a thing: Qu'est-ce que.
+? ___ est-ce ? – C'est ma sœur. | Qui / Où / Quand | الجواب شخص: Qui. | The answer is a person: Qui.
+? Il y a ___ d'élèves ? – Vingt. | combien / comment / quand | الجواب عدد: combien. | The answer is a number: combien.
+
+@lesson G2 | Aller et faire | فعلا aller وfaire | aller (to go) and faire (to do)
+intro | فعلان غير منتظمين نستعملهما كل يوم: aller (يذهب) وfaire (يفعل). ومع à نحتاج إلى الدمج: au، aux. | Two irregular verbs you use every day: aller (to go) and faire (to do, make). With à you need au and aux.
+sum | je vais، tu vas، il va… / je fais، tu fais، il fait… و à + le = au، à + les = aux. | je vais, tu vas, il va… / je fais, tu fais, il fait… and à + le = au, à + les = aux.
+# Je vais au travail. | أذهب إلى العمل | I go to work
+rule | aller: je vais، tu vas، il va، nous allons، vous allez، ils vont. | aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.
+rule | à + le = au: au cinéma. à + les = aux: aux toilettes. لكن: à la gare، à l'école. | à + le = au: au cinéma. à + les = aux: aux toilettes. But: à la gare, à l'école.
+- je vais | أذهب | I go
+- il va | هو يذهب | he goes
+- nous allons | نذهب | we go
+- ils vont | هم يذهبون | they go
+- au restaurant | إلى المطعم | to the restaurant
+- à la pharmacie | إلى الصيدلية | to the pharmacy
+> Je vais à l'université en bus. | أذهب إلى الجامعة بالحافلة. | I go to university by bus.
+> Nous allons au marché le samedi. | نذهب إلى السوق يوم السبت. | We go to the market on Saturdays.
+? Je ___ à la gare. | vais / vas / va | je vais. | je vais.
+? Ils ___ au restaurant. | vont / va / allons | ils vont. | ils vont.
+? Tu vas ___ cinéma ? | au / à la / à le | à + le = au. | à + le = au.
+? Elle va ___ pharmacie. | à la / au / à | pharmacie مؤنث: à la. | pharmacie is feminine: à la.
+? Les enfants vont ___. | à l'école / au école / à la école | قبل حرف علة: à l'. | Before a vowel: à l'.
+? Vous ___ où, monsieur ? | allez / vas / allons | vous allez. | vous allez.
+# Qu'est-ce que tu fais ? | ماذا تفعل؟ | What are you doing?
+rule | faire: je fais، tu fais، il fait، nous faisons، vous faites، ils font. | faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font.
+rule | faire في عبارات كثيرة: faire les courses (يتسوّق)، faire la cuisine (يطبخ)، faire du sport (يمارس الرياضة). | faire is in many phrases: faire les courses (shop), faire la cuisine (cook), faire du sport (do sport).
+- je fais | أفعل | I do
+- vous faites | تفعلون | you do
+- ils font | يفعلون | they do
+- faire les courses | يتسوّق | to do the shopping
+- faire du sport | يمارس الرياضة | to do sport
+- faire la cuisine | يطبخ | to cook
+> Mon mari fait la cuisine le vendredi. | زوجي يطبخ يوم الجمعة. | My husband cooks on Fridays.
+> Nous faisons du sport tous les jours. | نمارس الرياضة كل يوم. | We do sport every day.
+? Je ___ les courses. | fais / fait / font | je fais. | je fais.
+? Vous ___ du sport ? | faites / faisez / font | vous faites (بلا z). | vous faites (no z).
+? Mes parents ___ la cuisine. | font / fait / vont | ils font. | ils font.
+? Nous ___ un gâteau. | faisons / faites / fais | nous faisons. | nous faisons.
+? Elle ___ les courses le samedi. | fait / fais / va | elle fait. | elle fait.
+? Qu'est-ce que tu ___ ce soir ? | fais / faites / vas | tu fais. | tu fais.
+
+@lesson R1 | Lecture : Messages entre amis | نص للقراءة: رسائل بين أصدقاء | Reading: Messages between friends
+intro | هوغو وإيما يتفقان على موعد برسائل الهاتف. | Hugo and Emma arrange to meet by text message.
+sum | فهمنا رسائل هوغو وإيما، وصرنا نتفق على موعد برسالة قصيرة. | We understood the messages and can arrange a meeting in a short text.
+# Hugo et Emma | هوغو وإيما | Hugo and Emma
+rule | اقرأ الرسائل وابحث عن: اليوم، والساعة، والمكان. | Read the messages and find the day, the time and the place.
+- une séance | عرض (في السينما) | a showing (at the cinema)
+- devant | أمام | in front of
+- les places | التذاكر، المقاعد | tickets, seats
+- À samedi ! | إلى السبت! | See you on Saturday!
+> Hugo : Salut Emma ! Est-ce que tu es libre vendredi soir ? | هوغو: أهلًا إيما! هل أنت فارغة مساء الجمعة؟ | Hugo: Hi Emma! Are you free on Friday evening?
+> Emma : Désolée, vendredi, je travaille. Pourquoi ? | إيما: آسفة، الجمعة أعمل. لماذا؟ | Emma: Sorry, on Friday I'm working. Why?
+> Hugo : Il y a un film égyptien au cinéma Rex. Et samedi ? | هوغو: يوجد فيلم مصري في سينما ريكس. والسبت؟ | Hugo: There's an Egyptian film at the Rex cinema. And Saturday?
+> Emma : Samedi, c'est parfait ! À quelle heure ? | إيما: السبت ممتاز! في أي ساعة؟ | Emma: Saturday is perfect! What time?
+> Hugo : La séance est à 20 h 15. On se retrouve à huit heures devant le cinéma ? | هوغو: العرض في الثامنة والربع. نلتقي في الثامنة أمام السينما؟ | Hugo: The showing is at 8:15 p.m. Shall we meet at eight in front of the cinema?
+> Emma : D'accord ! Je prends les places. À samedi ! | إيما: موافقة! أنا أشتري التذاكر. إلى السبت! | Emma: OK! I'll get the tickets. See you on Saturday!
+? Vendredi, Emma ___. | travaille / est libre / va au cinéma | vendredi, je travaille. | vendredi, je travaille.
+? Le film est ___. | égyptien / français / marocain | un film égyptien. | un film égyptien.
+? Ils vont au cinéma ___. | samedi / vendredi / dimanche | Samedi, c'est parfait ! | Samedi, c'est parfait !
+? La séance commence à ___. | 20 h 15 / 20 h 00 / 20 h 30 | La séance est à 20 h 15. | La séance est à 20 h 15.
+? Ils se retrouvent ___ le cinéma. | devant / dans / sous | devant le cinéma. | devant le cinéma.
+? ___ prend les places. | Emma / Hugo / Rex | Emma : Je prends les places. | Emma : Je prends les places.
+# Écrire un message | كتابة رسالة | Writing a message
+rule | رسالة موعد قصيرة: التحية، ثم السؤال، ثم اليوم والساعة والمكان. | A short message to meet: greeting, question, then day, time and place.
+rule | C'est parfait ! = ممتاز. Une autre fois ! = في مرة أخرى. | C'est parfait ! = perfect. Une autre fois ! = another time.
+- C'est parfait ! | ممتاز! | Perfect!
+- Une autre fois ! | في مرة أخرى! | Another time!
+- À quelle heure ? | في أي ساعة؟ | At what time?
+- devant l'école | أمام المدرسة | in front of the school
+> Est-ce que tu es libre dimanche matin ? | هل أنت فارغ صباح الأحد؟ | Are you free on Sunday morning?
+> On se retrouve à dix heures devant la gare. | نلتقي في العاشرة أمام المحطة. | We're meeting at ten in front of the station.
+? On se ___ devant la gare. | retrouve / retrouvent / retrouver | on se retrouve = نلتقي. | on se retrouve = we meet.
+? À ___ heure commence le film ? | quelle / quel / combien | heure مؤنث: quelle. | heure is feminine: quelle.
+? Dimanche, c'est ___ ! | parfait / désolé / bienvenue | C'est parfait ! | C'est parfait !
+? Désolée, je ___ ce soir. | travaille / travailles / travaillent | je travaille. | je travaille.
+? Je ne peux pas, une autre ___ ! | fois / heure-là / séances | une autre fois = مرة أخرى. | une autre fois = another time.
+
+@lesson Q1 | Révision : unité 6 | مراجعة الوحدة 6 | Review: unit 6
+intro | مراجعة الأيام والساعة والأسئلة، وفعلي aller وfaire. | Review of days, the time, questions, and the verbs aller and faire.
+sum | راجعنا الوحدة 6. التالي: الأكل والمقهى. | Unit 6 reviewed. Next: food and the café.
+words
+# Questions, aller et faire | أسئلة وaller وfaire | Questions, aller and faire
+rule | اختر كلمة السؤال من الجواب، وتذكّر: à + le = au. | Choose the question word from the answer, and remember: à + le = au.
+- Il est une heure. | الساعة الواحدة. | It's one o'clock.
+- On va où ? | إلى أين نذهب؟ | Where are we going?
+- Ils font du sport. | هم يمارسون الرياضة. | They do sport.
+- Est-ce qu'il est là ? | هل هو هنا؟ | Is he here?
+> Pourquoi est-ce que vous apprenez le français ? | لماذا تتعلمون الفرنسية؟ | Why are you learning French?
+> Demain, nous allons au restaurant. | غدًا نذهب إلى المطعم. | Tomorrow we're going to the restaurant.
+? Il est midi et ___. | demi / demie / quart | midi مذكر: midi et demi. | midi is masculine: midi et demi.
+? ___ est-ce que tu travailles ? – Dans une banque. | Où / Quand / Pourquoi | الجواب مكان: Où. | The answer is a place: Où.
+? Nous ___ au marché. | allons / allez / vont | nous allons. | nous allons.
+? Elles ___ la cuisine ensemble. | font / fait / faites | elles font. | elles font.
+? Je vais ___ toilettes. | aux / au / à la | à + les = aux. | à + les = aux.
+? ___ aime le thé ? | Est-ce qu'elle / Est-ce que elle / Est-ce elle | قبل حرف علة: Est-ce qu'. | Before a vowel: Est-ce qu'.
+? Après mardi, c'est ___. | mercredi / lundi / jeudi | الثلاثاء ثم الأربعاء. | Tuesday, then Wednesday.
+? Tu es en retard ! ___ ? – Parce que le bus est en retard. | Pourquoi / Quand / Combien | الجواب بـ parce que. | Answered with parce que.
