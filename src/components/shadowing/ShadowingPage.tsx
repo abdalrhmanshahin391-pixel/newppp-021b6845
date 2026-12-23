@@ -26,11 +26,14 @@ import {
   HEARD,
   isFinished,
   isTicked,
+  madeAt,
   newSet,
   nextOf,
   SAID,
   sessionsOf,
+  setName,
   shortKey,
+  started,
   withNew,
   type CardSet,
 } from "@/lib/shadowing/sets";
@@ -225,12 +228,18 @@ export function ShadowingPage({
   const ofKind = (items: QueueItem[], of: Kind) =>
     of === "mix" ? items : items.filter((item) => standing(marks[item.key], today) === of);
 
+  /** Writes down when a session was started. */
+  const startPart = (part?: Part) => {
+    const kept = part && readSets().find((one) => one.id === part.set);
+    if (kept) setSets(saveSet(started(kept, part.n, Date.now())));
+  };
   const listen = (items: QueueItem[], name: string, part?: Part) => {
     if (!items.length) return;
     wakeAudio(); // inside the tap, before anything waits
     void prepareVoice(items[0].text, items[0].lang);
     setProblem(null);
     setEnded(null);
+    startPart(part);
     setOpen({ way: "listen", id: Date.now(), scope: name, items, part });
   };
   const speak = async (items: ShadowItem[], name: string, part?: Part) => {
@@ -250,6 +259,7 @@ export function ShadowingPage({
     }
     setProblem(null);
     setEnded(null);
+    startPart(part);
     setOpen({ way: "speak", id: Date.now(), scope: name, items, part });
   };
 
@@ -286,9 +296,10 @@ export function ShadowingPage({
       ? ofKind(cardsFrom(subsFrom(kept.from, subjects)), kept.kind)
       : ofKind(chosen, kind);
     const set = fresh
-      ? newSet(kept?.id ?? `s${now.toString(36)}`, kind, from, items, now)
+      ? newSet(setName(now), kind, from, items, now)
       : { ...(id && kept.kind !== "mix" ? kept : withNew(kept, items)), used: now };
-    setSets(saveSet(set));
+    // One that starts anew takes the place of the finished one.
+    setSets(saveSet(set, fresh ? kept?.id : undefined));
     void navigate({ to: "/shadowing", search: { set: set.id } });
   };
   const finishPart = ({ set, n }: Part, how: number, on = true) => {
@@ -305,8 +316,8 @@ export function ShadowingPage({
     return () => window.clearTimeout(id);
   }, [first]);
 
-  const setName = set ? nameOf(set.from, set.kind) : "";
-  const nameOfSession = (n: number) => t(`Session ${n + 1}`, `الجلسة ${n + 1}`) + ` · ${setName}`;
+  const title = set ? nameOf(set.from, set.kind) : "";
+  const nameOfSession = (n: number) => t(`Session ${n + 1}`, `الجلسة ${n + 1}`) + ` · ${title}`;
 
   if (open?.way === "listen") {
     return (
@@ -399,7 +410,7 @@ export function ShadowingPage({
       );
       return pickSession(wanted, marks, "mix", EACH, today) as QueueItem[];
     };
-    const reviewName = `${t("Review", "مراجعة")} · ${setName}`;
+    const reviewName = `${t("Review", "مراجعة")} · ${title}`;
     return (
       <div className="sh min-h-screen">
         <SiteHeader />
@@ -407,7 +418,8 @@ export function ShadowingPage({
           <SetBoard
             key={set.id}
             lang={lang}
-            name={setName}
+            name={title}
+            made={madeAt(set)}
             sessions={sessions}
             marks={marks}
             today={today}
@@ -440,6 +452,8 @@ export function ShadowingPage({
       return {
         id: one.id,
         name: nameOf(one.from, one.kind),
+        made: madeAt(one),
+        used: one.used,
         of: parts.length,
         finished: parts.filter((part) => isFinished(part, marks)).length,
       };

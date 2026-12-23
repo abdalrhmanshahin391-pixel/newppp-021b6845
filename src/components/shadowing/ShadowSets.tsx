@@ -1,5 +1,15 @@
 import { useEffect, useRef, useState } from "react";
-import { ArrowLeft, Check, ChevronDown, Headphones, Mic, RotateCcw } from "lucide-react";
+import {
+  ArrowLeft,
+  CalendarDays,
+  Check,
+  ChevronDown,
+  Clock,
+  Headphones,
+  List,
+  Mic,
+  RotateCcw,
+} from "lucide-react";
 import type { ShadowItem } from "@/lib/shadowing/cards";
 import { standing, type Marks } from "@/lib/shadowing/progress";
 import {
@@ -12,6 +22,7 @@ import {
   tickedIn,
   type Session,
 } from "@/lib/shadowing/sets";
+import { dateText, lastText } from "@/lib/shadowing/when";
 
 type Lang = "en" | "ar";
 type Way = "listen" | "speak";
@@ -30,6 +41,41 @@ export const sessionsCount = (lang: Lang, n: number) =>
         ? "جلستين"
         : `${n} ${n <= 10 ? "جلسات" : "جلسة"}`;
 
+/** When something was made or started, and when it was used last; what is not known is not shown. */
+function Dates({
+  lang,
+  first,
+  firstName,
+  last,
+}: {
+  lang: Lang;
+  first: number | null | undefined;
+  firstName: string;
+  last: number | null | undefined;
+}) {
+  const now = Date.now();
+  return (
+    <span className="sh-dates">
+      {first ? (
+        <span>
+          <CalendarDays aria-hidden="true" />
+          <span>
+            {firstName} <time>{dateText(lang, first, now)}</time>
+          </span>
+        </span>
+      ) : null}
+      {last ? (
+        <span>
+          <Clock aria-hidden="true" />
+          <span>
+            {lang === "ar" ? "آخر مرة" : "Last used"} <time>{lastText(lang, last, now)}</time>
+          </span>
+        </span>
+      ) : null}
+    </span>
+  );
+}
+
 /** A row of the learner's kept sets: one tap goes back to the session they were at. */
 export function KeptSets({
   lang,
@@ -37,7 +83,14 @@ export function KeptSets({
   onOpen,
 }: {
   lang: Lang;
-  sets: { id: string; name: string; finished: number; of: number }[];
+  sets: {
+    id: string;
+    name: string;
+    made: number | null;
+    used: number;
+    finished: number;
+    of: number;
+  }[];
   onOpen: (id: string) => void;
 }) {
   const t = (en: string, ar: string) => (lang === "ar" ? ar : en);
@@ -61,6 +114,7 @@ export function KeptSets({
                 <i />
                 <i style={{ width: `${(set.finished / set.of) * 100}%` }} />
               </span>
+              <Dates lang={lang} firstName={t("Made", "انعملت")} first={set.made} last={set.used} />
             </button>
           </li>
         ))}
@@ -76,6 +130,7 @@ export function KeptSets({
 export function SetBoard({
   lang,
   name,
+  made,
   sessions,
   marks,
   today,
@@ -90,6 +145,7 @@ export function SetBoard({
 }: {
   lang: Lang;
   name: string;
+  made: number | null;
   sessions: Session<ShadowItem>[];
   marks: Marks;
   today: number;
@@ -108,6 +164,8 @@ export function SetBoard({
   const next = nextOf(sessions, marks);
   const current = sessions.find((one) => one.n === last && !isFinished(one, marks)) ?? next;
   const [open, setOpen] = useState<number | null>(() => current?.n ?? null);
+  /** The session whose cards are laid out under it. */
+  const [listed, setListed] = useState<number | null>(null);
   const place = (n: number) =>
     Math.max(
       0,
@@ -152,6 +210,7 @@ export function SetBoard({
                 `${cardsIn(lang, all.length)} على ${sessionsCount("ar", sessions.length)}، خلصت ${finished}`,
               )}
         </p>
+        <Dates lang={lang} firstName={t("Made", "انعملت")} first={made} last={null} />
         <span className="sh-path" aria-hidden="true">
           {sessions.map((one) => (
             <i key={one.n} data-done={isFinished(one, marks) || undefined}>
@@ -199,23 +258,26 @@ export function SetBoard({
         </div>
       )}
 
-      {pages > 1 && (
-        <div className="sh-row" role="group" aria-label={t("Which sessions", "أي جلسات")}>
-          {Array.from({ length: pages }, (_, i) => (
-            <button
-              key={i}
-              type="button"
-              className="sh-pill"
-              aria-pressed={i === page}
-              onClick={() => setPage(i)}
-            >
-              <bdi dir="ltr">
-                {i * PAGE + 1}–{Math.min(sessions.length, (i + 1) * PAGE)}
-              </bdi>
-            </button>
-          ))}
-        </div>
-      )}
+      <div className="sh-turn">
+        <h2>{t("Sessions", "الجلسات")}</h2>
+        {pages > 1 && (
+          <div className="sh-row" role="group" aria-label={t("Which sessions", "أي جلسات")}>
+            {Array.from({ length: pages }, (_, i) => (
+              <button
+                key={i}
+                type="button"
+                className="sh-pill"
+                aria-pressed={i === page}
+                onClick={() => setPage(i)}
+              >
+                <bdi dir="ltr">
+                  {i * PAGE + 1}–{Math.min(sessions.length, (i + 1) * PAGE)}
+                </bdi>
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
 
       <ol>
         {shown.map((one) => {
@@ -226,12 +288,7 @@ export function SetBoard({
           const left = one.items.filter((item) => !isTicked(marks[item.key]));
           const some = ticked > 0 && left.length > 0;
           return (
-            <li
-              key={one.n}
-              ref={isOpen ? now : undefined}
-              data-open={isOpen || undefined}
-              data-next={one === next || undefined}
-            >
+            <li key={one.n} ref={isOpen ? now : undefined} data-open={isOpen || undefined}>
               <button
                 type="button"
                 className="sh-step"
@@ -260,6 +317,20 @@ export function SetBoard({
                       .filter(Boolean)
                       .join(t(", ", "، "))}
                   </small>
+                  {one.time ? (
+                    <Dates
+                      lang={lang}
+                      firstName={t("Started", "بديتها")}
+                      first={one.time[0]}
+                      last={one.time[1]}
+                    />
+                  ) : (
+                    <small className="sh-never">
+                      {one.how
+                        ? t("Its date was not kept", "تاريخها مش محفوظ")
+                        : t("Not opened yet", "لسا ما فتحتها")}
+                    </small>
+                  )}
                 </span>
                 <ChevronDown aria-hidden="true" />
               </button>
@@ -295,6 +366,17 @@ export function SetBoard({
                     </button>
                   </div>
                   <div className="sh-row">
+                    <button
+                      type="button"
+                      className="sh-pill"
+                      aria-expanded={listed === one.n}
+                      onClick={() => setListed(listed === one.n ? null : one.n)}
+                    >
+                      <List size={18} aria-hidden="true" />
+                      {listed === one.n
+                        ? t("Hide the cards", "خبّي الكروت")
+                        : t("Show the cards", "شوف الكروت")}
+                    </button>
                     {some && (
                       <button
                         type="button"
@@ -317,30 +399,32 @@ export function SetBoard({
                       </button>
                     )}
                   </div>
-                  <ul>
-                    {one.items.map((item) => {
-                      const on = isTicked(marks[item.key]);
-                      return (
-                        <li key={item.key}>
-                          <button
-                            type="button"
-                            role="checkbox"
-                            aria-checked={on}
-                            data-hard={(!on && marks[item.key]?.[2]) || undefined}
-                            onClick={() => onTick(item, !on)}
-                          >
-                            <TickMark />
-                            <span>
-                              <bdi dir="ltr" lang={item.lang}>
-                                {item.text}
-                              </bdi>
-                              {item.meaning && <small>{item.meaning}</small>}
-                            </span>
-                          </button>
-                        </li>
-                      );
-                    })}
-                  </ul>
+                  {listed === one.n && (
+                    <ul>
+                      {one.items.map((item) => {
+                        const on = isTicked(marks[item.key]);
+                        return (
+                          <li key={item.key}>
+                            <button
+                              type="button"
+                              role="checkbox"
+                              aria-checked={on}
+                              data-hard={(!on && marks[item.key]?.[2]) || undefined}
+                              onClick={() => onTick(item, !on)}
+                            >
+                              <TickMark />
+                              <span>
+                                <bdi dir="ltr" lang={item.lang}>
+                                  {item.text}
+                                </bdi>
+                                {item.meaning && <small>{item.meaning}</small>}
+                              </span>
+                            </button>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  )}
                 </div>
               )}
             </li>
