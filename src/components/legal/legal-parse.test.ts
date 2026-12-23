@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { parseLegal } from "./legal-parse";
+import { COPYRIGHT_EN } from "../../lib/copyright-content";
 import { PRIVACY_EN, REFUND_EN, TERMS_EN } from "../../lib/legal-content";
 
 test("legal documents split into numbered sections with lists", () => {
@@ -33,7 +34,11 @@ test("the published policies carry what a Merchant of Record reviews", () => {
     TERMS_EN,
     /Our order process is conducted by our online reseller Dodo Payments\. Dodo Payments is the Merchant of Record for all our orders\./,
   );
-  assert.match(TERMS_EN, /Abdlarhman Omar Ahmad Shaheen/);
+  // One seller name on every page: Dodo Payments compares the site with the account holder.
+  for (const text of [TERMS_EN, REFUND_EN, PRIVACY_EN, COPYRIGHT_EN]) {
+    assert.match(text, /Laith Ahmad Omar Shahin/);
+    assert.doesNotMatch(text, /Shaheen/);
+  }
   assert.match(TERMS_EN, /US dollars \(USD\)/);
   assert.match(TERMS_EN, /renew automatically at the end of each billing period/);
   // Uzywa Lite bills every 3 months, 7 months or year, so the terms must not promise monthly only.
@@ -43,6 +48,12 @@ test("the published policies carry what a Merchant of Record reviews", () => {
   // Dodo Payments lets the seller refund for 30 days from the payment.
   assert.match(REFUND_EN, /up to 30 days after the payment/);
   assert.match(TERMS_EN, /no live classes, no human teachers or tutors/);
+  assert.match(TERMS_EN, /not a companion, dating, counselling or advice service/);
+  assert.match(TERMS_EN, /for language practice only/);
+  assert.match(REFUND_EN, /books bought one by one/);
+  // Where other people's works come from, and the licence that lets us use them.
+  assert.match(COPYRIGHT_EN, /CC BY-SA 4\.0/);
+  assert.match(COPYRIGHT_EN, /Blender Foundation/);
   // Payment providers turn down refund policies with conditions, so the guarantee has none.
   assert.doesNotMatch(
     REFUND_EN,

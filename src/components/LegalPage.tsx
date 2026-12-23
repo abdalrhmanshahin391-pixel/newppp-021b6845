@@ -16,7 +16,7 @@ const PAGES = {
 type LegalPath = keyof typeof PAGES;
 
 const LINKABLE = new RegExp(
-  `(${SUPPORT_EMAIL.replace(/\./g, "\\.")}|${SITE_DOMAIN.replace(/\./g, "\\.")}/(?:terms|privacy-policy|refund-policy|pricing|contact))`,
+  `(${SUPPORT_EMAIL.replace(/\./g, "\\.")}|${SITE_DOMAIN.replace(/\./g, "\\.")}/(?:terms|privacy-policy|refund-policy|copyright|pricing|contact))`,
   "g",
 );
 

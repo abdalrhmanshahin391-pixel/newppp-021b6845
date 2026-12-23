@@ -14,15 +14,17 @@
 import { SITE_DOMAIN, SITE_NAME, SUPPORT_EMAIL } from "./site.ts";
 
 export { SITE_DOMAIN, SITE_NAME, SUPPORT_EMAIL };
-export const SELLER_NAME = "Abdlarhman Omar Ahmad Shaheen";
+// The seller named on every legal page. Dodo Payments compares the site with the account it verified
+// (ID and bank account), so this has to be the real name of the person who holds that account.
+export const SELLER_NAME = "Laith Ahmad Omar Shahin";
 export const SELLER_CITY = "Amman, Jordan";
 export const SUPPORT_REPLY = "within 2 business days";
 /** Days after any payment (first, renewal or top-up) in which we refund in full, no reason needed. */
 // The owner's choice (Dec 20 2026): 14 days. Requests come to us by email; Dodo Payments lets the
 // seller issue a refund for 30 days from the payment.
 export const REFUND_DAYS = 14;
-export const LEGAL_UPDATED = "20 December 2026";
-export const PRIVACY_UPDATED = "19 December 2026";
+export const LEGAL_UPDATED = "24 December 2026";
+export const PRIVACY_UPDATED = "24 December 2026";
 
 const RESELLER =
   "Our order process is conducted by our online reseller Dodo Payments. Dodo Payments is the Merchant of Record for all our orders. Dodo Payments handles billing, payment, tax and receipts, and processes refunds.";
@@ -34,19 +36,20 @@ These Terms of Service ("Terms") are a binding agreement between you and ${SELLE
 By creating an account, using the service or buying a plan, you accept these Terms, our Refund Policy (${SITE_DOMAIN}/refund-policy) and our Privacy Policy (${SITE_DOMAIN}/privacy-policy). If you do not agree, please do not use ${SITE_NAME}.
 
 2. Who we are
-${SITE_NAME} is operated by ${SELLER_NAME}, an individual sole trader based in ${SELLER_CITY}.
+${SITE_NAME} is operated by ${SELLER_NAME}, an individual based in ${SELLER_CITY}.
 Support email: ${SUPPORT_EMAIL}
 We reply to every message ${SUPPORT_REPLY}. You can also reach us through our contact page at ${SITE_DOMAIN}/contact.
 
 3. What ${SITE_NAME} is
 ${SITE_NAME} is an online language-learning service, delivered in your web browser, that helps you learn languages such as German and English. Depending on your plan, it includes:
-- Spoken practice calls with Uzywa, an AI conversation tutor that listens to you, replies by voice and corrects your mistakes.
-- Structured learning paths from beginner (A1) to advanced (C1) levels, with lessons, exercises, words and short video clips.
-- A book reader and book study tools that explain pages and passages from the books in our library.
+- Our own language courses, from beginner (A1) to advanced (C1) level, with lessons, exercises, words and short video clips.
+- A library of books at your level, with a reader and study tools that explain pages and passages.
+- Spoken practice of the language you learn with Uzywa, an AI tutor that listens to you, replies by voice and corrects your mistakes.
 - Emith, a written AI assistant that answers your questions about grammar, words and texts.
 - Word lists, flashcards and review tools that track your progress.
 - Study tools that turn notes, lectures and PDFs you upload into flashcards, short summaries and practice questions.
 Everything in ${SITE_NAME} is software you use on your own, at any time. There are no live classes, no human teachers or tutors, and no one-to-one sessions with a person. The voice in calls is a computer-generated voice; it does not copy or imitate any real person.
+Uzywa and Emith are study tools for learning a language. They are not people, and they are not a companion, dating, counselling or advice service.
 ${SITE_NAME} is a learning aid. It is not a school or university and does not award recognised certificates, credits or exam results.
 
 4. Your account
@@ -61,13 +64,14 @@ Our current plans, what each one includes and their prices are published at ${SI
 - Books Reader plan: a monthly subscription for the book reader and book study tools.
 - Emith top-ups: one-time purchases of extra Emith requests for subscribers. A top-up does not renew and is not a subscription. Bought requests do not expire; they are used after the month's own requests, and only while you have a paid plan.
 - Extra call time: one-time purchases of extra hours of calls with ${SITE_NAME}, for subscribers to a plan with calls (not Books Reader or ${SITE_NAME} Lite). It is used after the plan's own call minutes, does not expire while you are on a plan with calls, does not renew and is not a subscription.
+- Books sold one by one: some books written by ${SITE_NAME} can be sold for a single payment, at the price shown on the book. A book you buy opens in the ${SITE_NAME} reader in your account. It is not a printed book, it does not renew and it is not a subscription.
 Each written answer from Emith uses part of a request or more, according to its real length, as the pricing page explains. An answer that fails uses nothing. Talking in a call uses call minutes, not requests.
 Unused daily call minutes do not carry over to the next day, and unused monthly allowances do not carry over to the next month, unless the pricing page says otherwise.
 All prices are shown and charged in US dollars (USD).
 
 6. Payment and our reseller, Dodo Payments
 ${RESELLER}
-When you buy a plan or a top-up, you buy it from Dodo Payments, who then provides ${SITE_NAME} to you on our behalf. The terms Dodo Payments shows at checkout also apply to your purchase.
+When you buy a plan, a top-up or a book, you buy it from Dodo Payments, who then provides ${SITE_NAME} to you on our behalf. The terms Dodo Payments shows at checkout also apply to your purchase.
 Payment is made by credit or debit card (such as Visa and Mastercard) on Dodo Payments' secure checkout. We never see or store your full card number.
 Dodo Payments adds any sales tax, VAT or GST that applies in your country and shows you the full total before you pay. Dodo Payments issues the receipt and invoice for every payment, and you can download invoices from Settings, in the Billing & invoices section.
 Before you pay, the checkout asks you to agree to these Terms and our Refund Policy.
@@ -83,10 +87,10 @@ We may change the price of a plan for future billing periods. If we do, we will 
 You can move to a different plan from the pricing page. When you upgrade, the change applies straight away and Dodo Payments charges the difference for the rest of the current billing period. When you move to a cheaper plan, the change applies straight away and any credit for the unused part of the period is applied by Dodo Payments to your future payments. The checkout shows the amount before you confirm.
 
 9. Delivery
-${SITE_NAME} is a digital service and nothing is shipped. Your plan or top-up is added to your account automatically as soon as Dodo Payments confirms the payment, usually within a minute. If your purchase does not appear within 30 minutes, email ${SUPPORT_EMAIL} and we will fix it.
+${SITE_NAME} is a digital service and nothing is shipped. Your plan, top-up or book is added to your account automatically as soon as Dodo Payments confirms the payment, usually within a minute. If your purchase does not appear within 30 minutes, email ${SUPPORT_EMAIL} and we will fix it.
 
 10. Refunds
-Every payment, whether a first payment, a renewal or a top-up, comes with a ${REFUND_DAYS}-day money-back guarantee, with no reason needed. The full policy is in our Refund Policy at ${SITE_DOMAIN}/refund-policy, which forms part of these Terms. Refunds are issued by Dodo Payments to your original payment method.
+Every payment, whether a first payment, a renewal, a top-up or a book, comes with a ${REFUND_DAYS}-day money-back guarantee, with no reason needed. The full policy is in our Refund Policy at ${SITE_DOMAIN}/refund-policy, which forms part of these Terms. Refunds are issued by Dodo Payments to your original payment method.
 
 11. Your content
 You keep ownership of anything you write, say or upload in ${SITE_NAME}, such as your messages, answers and files. You give us a limited permission to store and process it only to run the service for you, for example to transcribe what you say in a call so that Uzywa can reply. We do not sell your content.
@@ -94,14 +98,17 @@ You must have the right to share anything you upload, and it must not be unlawfu
 
 12. Our content and intellectual property
 The ${SITE_NAME} software, design, brand, lessons, exercises, audio, video clips and other learning material belong to us or to those who licensed them to us. Your plan gives you a personal, non-transferable right to use them for your own learning while your account is active. You may not copy, download in bulk, resell, republish or use them to build a competing product.
+Some books and film scenes in ${SITE_NAME} are in the public domain or under an open licence. Our Copyright page at ${SITE_DOMAIN}/copyright says where they come from. They keep their own licence, and nothing in these Terms takes away a right that the licence gives you.
 
 13. AI features and their limits
 Uzywa, Emith and other features use artificial intelligence to understand your speech and text and to write replies and explanations. AI output can be wrong, incomplete or unnatural. Use it as practice and check anything important, such as an official exam requirement or a translation you rely on. We do not promise that the service will make you reach a particular level or pass a particular exam.
+Our library includes books about medicine for people who learn medical German. They are there for language practice only. Nothing in ${SITE_NAME} is medical, legal or financial advice.
 
 14. Acceptable use
 When you use ${SITE_NAME}, you must not:
 - break the law or help anyone else do so;
 - harass, threaten or abuse anyone, including through the AI tutor;
+- use the AI features to make sexual, hateful or violent content, or to imitate a real person;
 - try to get around plan allowances, payments or security, or access other people's accounts;
 - use bots, scripts or scrapers, or overload or attack the service;
 - share, sell or rent your account or our learning material;
@@ -135,7 +142,7 @@ Questions about a charge, invoice or refund can also be answered by Dodo Payment
 export const REFUND_EN = `Last updated: ${LEGAL_UPDATED}
 
 1. Summary
-If you are not happy with ${SITE_NAME}, email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of any payment and you will get a full refund of that payment. You do not need to give a reason. This applies to first payments, renewals, Emith top-ups and extra call time alike.
+If you are not happy with ${SITE_NAME}, email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of any payment and you will get a full refund of that payment. You do not need to give a reason. This applies to first payments, renewals, Emith top-ups, extra call time and books bought one by one alike.
 
 2. Who handles refunds
 ${RESELLER}
@@ -148,13 +155,13 @@ Every payment for a plan is covered by a ${REFUND_DAYS}-day money-back guarantee
 Each renewal, whether monthly or at the end of a ${SITE_NAME} Lite period, is covered by the same ${REFUND_DAYS}-day guarantee as your first payment. If a renewal charged you after you meant to stop, email us and we will refund it and cancel the plan.
 To avoid future renewals, choose "Cancel subscription" in Settings, in the Billing & invoices section, at any time before the renewal date. You keep your plan until the end of the billing period you already paid for.
 
-5. Emith top-ups
-An Emith top-up is covered by the same ${REFUND_DAYS}-day money-back guarantee, counted from the date of purchase. When it is refunded, the top-up's remaining requests are removed from your account. The same applies to extra call time: when it is refunded, its remaining time is removed from your account.
+5. Top-ups and books
+An Emith top-up is covered by the same ${REFUND_DAYS}-day money-back guarantee, counted from the date of purchase. When it is refunded, the top-up's remaining requests are removed from your account. The same applies to extra call time: when it is refunded, its remaining time is removed from your account. A book bought on its own has the same guarantee, and when it is refunded we remove it from your account.
 
 6. After ${REFUND_DAYS} days
 After ${REFUND_DAYS} days, and up to 30 days after the payment, we still refund in full when:
 - you were charged twice for the same thing;
-- you paid but the plan or top-up was never added to your account and we could not fix it;
+- you paid but the plan, top-up or book was never added to your account and we could not fix it;
 - a paid feature you bought the plan for was unavailable for a long time and we could not fix it;
 - we close your account without a reason under the Terms, in which case we refund the unused part of the current billing period.
 We tell you when we issue such a refund. A request made after 30 days is answered by email, and we help however we can.

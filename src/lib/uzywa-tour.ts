@@ -63,6 +63,8 @@ const QUIET_PAGES = [
   "/privacy-policy",
   "/refund-policy",
   "/terms",
+  "/copyright",
+  "/contact",
   "/share",
 ];
 

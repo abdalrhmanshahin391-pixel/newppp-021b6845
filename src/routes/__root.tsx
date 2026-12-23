@@ -114,11 +114,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Uzywa — speak a new language with an AI voice tutor" },
+      { title: "Uzywa — German and English lessons from A1 to C1" },
       {
         name: "description",
         content:
-          "Uzywa is an online language-learning service: speak English or German with an AI voice tutor, follow lessons from A1 to C1, read books at your level and keep every word as a flashcard.",
+          "Uzywa is an online language-learning service: follow German or English lessons from A1 to C1, read books at your level, practise speaking with an AI tutor and keep every word as a flashcard.",
       },
       { name: "author", content: "Uzywa" },
       { name: "google-site-verification", content: "U9UIGln2ZVhjR6-rfab8T6y0XwmD0zLbLQqcwmBL1Lg" },
@@ -132,22 +132,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
       {
         property: "og:title",
-        content: "Uzywa — speak a new language with an AI voice tutor",
+        content: "Uzywa — German and English lessons from A1 to C1",
       },
       {
         property: "og:description",
         content:
-          "Speak English or German out loud with an AI voice tutor, follow short lessons, read books at your level and keep every word as a flashcard.",
+          "Follow short German or English lessons, read books at your level, practise speaking with an AI tutor and keep every word as a flashcard.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Uzywa" },
       {
         name: "twitter:title",
-        content: "Uzywa — speak a new language with an AI voice tutor",
+        content: "Uzywa — German and English lessons from A1 to C1",
       },
       {
         name: "twitter:description",
-        content: "Speak a new language with an AI voice tutor, lessons, books and flashcards.",
+        content: "Language lessons, books, flashcards, and speaking practice with an AI tutor.",
       },
     ],
     links: [
@@ -187,7 +187,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               url: siteUrl("/"),
               logo: siteUrl("/favicon-512.png"),
               description:
-                "Uzywa is an online language-learning service with an AI voice tutor, lessons, a graded library and flashcards.",
+                "Uzywa is an online language-learning service with lessons from A1 to C1, a graded library, flashcards and speaking practice with an AI tutor.",
             },
             {
               "@type": "WebSite",

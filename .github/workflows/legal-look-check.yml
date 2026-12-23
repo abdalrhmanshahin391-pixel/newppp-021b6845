@@ -1,0 +1,45 @@
+name: Legal pages look
+on:
+  pull_request:
+    paths:
+      - "src/lib/legal-content.ts"
+      - "src/lib/copyright-content.ts"
+      - "src/components/LegalPage.tsx"
+      - "src/components/legal/**"
+      - "src/routes/contact.tsx"
+      - "src/routes/offers.tsx"
+      - "scripts/check-legal-look.mjs"
+      - ".github/workflows/legal-look-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  legal:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Types, lint and tests
+        run: |
+          bunx tsc --noEmit
+          bunx eslint src/lib/legal-content.ts src/lib/copyright-content.ts src/components/LegalPage.tsx src/components/legal src/components/pricing/BillingTerms.tsx src/routes/offers.tsx src/routes/contact.tsx scripts/check-legal-look.mjs
+          bun test src/components/legal/legal-parse.test.ts
+      - name: Legal pages offline, pictures at 390 / 768 / 1280
+        if: always()
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-legal-look.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: legal-preview
+          path: output/legal-preview/*.png
+          if-no-files-found: ignore
+      - name: Production build
+        run: bun run build

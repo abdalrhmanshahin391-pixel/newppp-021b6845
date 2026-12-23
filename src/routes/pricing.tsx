@@ -1,4 +1,5 @@
 import { BooksReaderCard } from "@/components/pricing/BooksReaderCard";
+import { BillingTerms } from "@/components/pricing/BillingTerms";
 import { CallTimeTopUpCard } from "@/components/pricing/CallTimeTopUpCard";
 import { EmithTopUpCard } from "@/components/pricing/EmithTopUpCard";
 import { EmithPricingFilm } from "@/components/pricing/EmithPricingFilm";
@@ -13,7 +14,7 @@ import {
   type CallTimePack,
 } from "@/lib/call-time-packs";
 import { isPaidPlan, mainPack, packPrice, topUpHref, type EmithPack } from "@/lib/emith-packs";
-import { REFUND_DAYS } from "@/lib/legal-content";
+import { REFUND_DAYS, SUPPORT_EMAIL } from "@/lib/legal-content";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -54,16 +55,16 @@ export const Route = createFileRoute("/pricing")({
   },
   head: () => ({
     meta: [
-      { title: "Uzywa plans and prices: daily voice calls, lessons and books" },
+      { title: "Uzywa plans and prices: lessons, books and speaking practice" },
       {
         name: "description",
-        content: `Choose a plan with daily calls with your AI voice tutor, or Uzywa Lite without voice for 3 months, 7 months or a year: path lessons, book study and Emith requests. Every payment has a ${REFUND_DAYS}-day money-back guarantee.`,
+        content: `Choose a plan: path lessons, book study, Emith requests and daily speaking practice with an AI tutor, or Uzywa Lite without voice for 3 months, 7 months or a year. Every payment has a ${REFUND_DAYS}-day money-back guarantee.`,
       },
       { property: "og:title", content: "Uzywa plans and prices" },
       {
         property: "og:description",
         content:
-          "Daily calls with your AI voice tutor, path lessons, book study and Emith requests.",
+          "Path lessons, book study, Emith requests and daily speaking practice with an AI tutor.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: siteUrl("/pricing") },
@@ -204,12 +205,12 @@ const SERVICES: { icon: LucideIcon; title: string; text: string }[] = [
   {
     icon: Phone,
     title: "Free conversation",
-    text: "Talk with Uzywa about anything, in Jordanian Arabic or English and the language you learn. She answers out loud and corrects you kindly.",
+    text: "Practise speaking the language you learn, on any topic you pick. Uzywa, an AI tutor, answers out loud, corrects you kindly and explains in Jordanian Arabic or English.",
   },
   {
     icon: GraduationCap,
     title: "Path lessons by voice",
-    text: "Lessons made from real books, level by level. Uzywa opens each one and teaches it out loud.",
+    text: "Uzywa's own lessons, level by level from A1 to C1. Uzywa opens each one and teaches it out loud.",
   },
   {
     icon: BookOpen,
@@ -219,7 +220,7 @@ const SERVICES: { icon: LucideIcon; title: string; text: string }[] = [
   {
     icon: ListChecks,
     title: "Path exercises",
-    text: "Questions and film clips between lessons, with sounds, a score and another try.",
+    text: "Questions and short clips between lessons, with sounds, a score and another try.",
   },
 ];
 
@@ -293,7 +294,11 @@ const QUESTIONS: {
   },
   {
     q: "Can I cancel any time?",
-    a: "Yes. Subscriptions can be cancelled any time.",
+    a: "Yes. Open Settings, then Billing & invoices, and choose Cancel subscription, or email us. There is no fee. You keep your plan until the end of the period you paid for, and nothing is charged after that.",
+  },
+  {
+    q: "Can I get my money back?",
+    a: `Yes. Email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of any payment, renewals and top-ups included, and we refund that payment in full. You don't need to give a reason.`,
   },
   {
     q: "Do request packs expire?",
@@ -887,6 +892,10 @@ function PricingPage() {
             mySlug={mine?.plan?.slug}
             onBuy={(p) => buy(p as FullPlan)}
           />
+        )}
+
+        {!isLoading && !showPlansError && live.length > 0 && (
+          <BillingTerms withoutVoice={withoutVoice} />
         )}
 
         {!isLoading && topUp && !lifetime && live.length > 0 && (

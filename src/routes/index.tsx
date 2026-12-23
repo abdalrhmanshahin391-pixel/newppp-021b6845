@@ -5,17 +5,17 @@ import { siteUrl } from "@/lib/site";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Uzywa: learn a language by speaking it" },
+      { title: "Uzywa: German and English lessons from A1 to C1" },
       {
         name: "description",
         content:
-          "Speak English or German out loud with Uzywa, an AI voice tutor that explains in Jordanian Arabic or in English. Lessons, books at your level and flashcards in one place.",
+          "Learn German or English with lessons from A1 to C1, explained in Jordanian Arabic or English, books at your level, flashcards, games and speaking practice with an AI tutor.",
       },
-      { property: "og:title", content: "Uzywa: learn a language by speaking it" },
+      { property: "og:title", content: "Uzywa: German and English lessons from A1 to C1" },
       {
         property: "og:description",
         content:
-          "Speak a new language with an AI voice tutor, short lessons, books at your level and flashcards.",
+          "Short language lessons, books at your level, flashcards, and speaking practice with an AI tutor.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: siteUrl("/") },
