@@ -18,7 +18,7 @@ somme toute | في المحصلة | all in all | La journée fut, somme toute, a
 * Des amis ont débarqué {à l'improviste}. | حضر أصدقاء فجأة. | Friends turned up unannounced.
 * Il a refusé {d'emblée}. | رفض من البداية. | He refused straight away.
 * C'est loin et, {de surcroît}, il pleut. | المكان بعيد وفوق ذلك تمطر. | It's far, and what's more it's raining.
-* Il m'a offert des fleurs {en guise d'}excuses. | أهداني أزهارًا بمثابة اعتذار. | He gave me flowers by way of an apology.
+* Il m'a offert des fleurs {en guise de} remerciement. | أهداني أزهارًا بمثابة شكر. | He gave me flowers by way of thanks.
 
 @lesson S1 | Écrire une lettre officielle | نكتب رسالة رسمية | Writing an official letter
 intro | رسالة شكوى أو طلب: الصيغ الثابتة، والترتيب، والخاتمة الشهيرة. | A complaint or a request: set phrases, order and that famous closing line.
