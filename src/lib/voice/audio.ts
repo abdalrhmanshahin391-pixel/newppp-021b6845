@@ -93,7 +93,10 @@ export function wavFile(samples: Float32Array, rate: number): Blob {
   return new Blob([view.buffer], { type: "audio/wav" });
 }
 
-/** Settles when the player has started its silent clip: only then may it be given another. */
+/**
+ * Settles when the player has started its silent clip, or read it where the device refuses to play:
+ * only then may it be given another, since a Safari that loses a clip while it opens can freeze.
+ */
 let waking: Promise<unknown> | null = null;
 let silence = "";
 let voiceWoken = false;
@@ -112,7 +115,11 @@ export function wakeAudio(): void {
   if (at.paused) {
     silence ||= URL.createObjectURL(wavFile(new Float32Array(1200), 24000));
     at.src = silence;
-    waking = at.play().catch(() => undefined);
+    const read = new Promise((resolve) => {
+      at.addEventListener("loadeddata", resolve, { once: true });
+      at.addEventListener("error", resolve, { once: true });
+    });
+    waking = at.play().catch(() => read);
   }
   if (!voiceWoken && "speechSynthesis" in window) {
     voiceWoken = true;
