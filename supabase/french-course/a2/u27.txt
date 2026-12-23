@@ -1,0 +1,202 @@
+@unit 27 | السفر والمستقبل | Travel and the future
+
+@words W1 | الحجز والمواصلات | Booking and transport
+un vol | رحلة جوية | flight | J'ai réservé un vol pour Nice. | حجزت رحلة جوية إلى نيس. | I've booked a flight to Nice. | ✈️
+une correspondance | رحلة ربط، تبديل قطار | connection | J'ai une correspondance à Lyon. | عندي تبديل في ليون. | I have a connection in Lyon. | 🔄
+un retard | تأخير | delay | Le train a un retard de dix minutes. | القطار متأخر عشر دقائق. | The train has a ten-minute delay. | ⏱️
+un passager | راكب | passenger | Il manque un passager. | ينقص راكب. | One passenger is missing. | 🧍
+la douane | الجمارك | customs | La douane contrôle les sacs. | الجمارك تفتش الحقائب. | Customs checks the bags. | 🛃
+une frontière | حدود | border | On passe une frontière la nuit. | نعبر حدودًا في الليل. | We cross a border at night. | 🚧
+un siège | مقعد | seat | Je voudrais un siège près du couloir. | أريد مقعدًا قرب الممر. | I'd like an aisle seat. | 💺
+l'autoroute | الطريق السريع | motorway | L'autoroute est bloquée. | الطريق السريع مغلق. | The motorway is blocked. | 🛣️
+une carte d'embarquement | بطاقة صعود الطائرة | boarding pass | Il faut une carte d'embarquement. | تلزم بطاقة صعود. | You need a boarding pass. | 🎫
+atterrir | يهبط | to land | L'avion va atterrir à midi. | ستهبط الطائرة عند الظهر. | The plane is going to land at noon. | 🛬
+décoller | يقلع | to take off | Nous allons décoller dans cinq minutes. | سنقلع بعد خمس دقائق. | We're going to take off in five minutes. | 🛫
+annuler | يلغي | to cancel | Je dois annuler mon voyage. | يجب أن ألغي رحلتي. | I have to cancel my trip. | ❌
+* L'avion a {atterri} avec une heure de retard. | هبطت الطائرة متأخرة ساعة. | The plane landed an hour late.
+* Notre {vol} est annulé à cause de la neige. | أُلغيت رحلتنا بسبب الثلج. | Our flight is cancelled because of the snow.
+* Vous préférez un {siège} côté fenêtre ? | هل تفضلون مقعدًا قرب النافذة؟ | Would you prefer a window seat?
+* Vous avez quelque chose pour la {douane} ? | هل معكم شيء للجمارك؟ | Do you have anything to declare?
+* Prenez l'{autoroute}, c'est plus rapide. | خذوا الطريق السريع، إنه أسرع. | Take the motorway, it's quicker.
+* Les {passagers} attendent depuis trois heures. | الركاب ينتظرون منذ ثلاث ساعات. | The passengers have been waiting for three hours.
+
+@lesson S1 | Réserver un voyage | حجز رحلة | Booking a trip
+intro | نحجز تذكرة وغرفة، ونسأل عن الشروط، ونحل مشكلة صغيرة. | We book a ticket and a room, ask about the conditions and solve a small problem.
+sum | Un aller-retour, s'il vous plaît. / J'ai réservé au nom de Haddad. / Le vol est annulé ? | Un aller-retour, s'il vous plaît. / J'ai réservé au nom de Haddad. / Le vol est annulé ?
+# À l'agence de voyages | في مكتب السفر | At the travel agency
+rule | un aller simple = ذهاب فقط. un aller-retour = ذهاب وإياب. | un aller simple = one way. un aller-retour = return ticket.
+rule | نسأل عن الشروط: Est-ce que je peux changer la date ? | Ask about the conditions: Est-ce que je peux changer la date ?
+- un aller simple | ذهاب فقط | a one-way ticket
+- un aller-retour | ذهاب وإياب | a return ticket
+- un vol direct | رحلة مباشرة | a direct flight
+- une escale | توقف في الطريق | a stopover
+- Il reste des places ? | هل بقيت أماكن؟ | Are there any seats left?
+> Je voudrais un aller-retour Amman-Paris au mois de mai. | أريد تذكرة ذهاب وإياب عمّان باريس في شهر أيار. | I'd like a return ticket Amman–Paris in May.
+> Le vol direct coûte plus cher, mais il dure moins longtemps. | الرحلة المباشرة أغلى لكنها أقصر. | The direct flight costs more but takes less time.
+? Je pars, mais je ne reviens pas : un aller ___. | simple / retour / direct | ذهاب فقط: aller simple. | One way: aller simple.
+? C'est un vol direct ou il y a une ___ ? | escale / douane / place | توقف في الطريق: escale. | A stop on the way: escale.
+? Je voudrais un aller-___ pour Marseille. | retour / simple / escale | ذهاب وإياب. | There and back.
+? Est-ce que je ___ changer la date ? | peux / peut / pouvoir | je peux. | je peux.
+? Le voyage ___ quatre heures. | dure / coûte / passe | المدة مع durer. | Length goes with durer.
+? Il ___ encore deux places. | reste / restent / rester | il reste لا يتغير. | il reste never changes.
+# J'ai un problème | عندي مشكلة | I have a problem
+rule | السبب السلبي: à cause de: à cause de la pluie. الإيجابي: grâce à: grâce à toi. | A bad cause: à cause de: à cause de la pluie. A good one: grâce à: grâce à toi.
+rule | المشاكل: J'ai raté mon train. J'ai perdu ma valise. | Problems: J'ai raté mon train. J'ai perdu ma valise.
+- rater son train | يفوته القطار | to miss one's train
+- à cause de la neige | بسبب الثلج | because of the snow
+- grâce à vous | بفضلكم | thanks to you
+- Ma valise n'est pas arrivée. | لم تصل حقيبتي. | My suitcase hasn't arrived.
+> J'ai raté ma correspondance à cause du retard. | فاتني القطار الثاني بسبب التأخير. | I missed my connection because of the delay.
+> Grâce à cette dame, j'ai retrouvé mon passeport. | بفضل هذه السيدة وجدت جواز سفري. | Thanks to this lady I found my passport.
+? Le vol est annulé à cause ___ mauvais temps. | du / de / de la | temps مذكر: à cause du. | temps is masculine: à cause du.
+? Merci ! Grâce ___ toi, je suis à l'heure. | à / de / pour | grâce à. | grâce à.
+? Je suis arrivé trop tard : j'ai ___ mon bus. | raté / pris / attendu | وصلت متأخرًا: rater. | I got there too late: rater.
+? Ma valise n'est pas ___. | arrivée / arrivé / arriver | valise مؤنث مع être. | valise is feminine, with être.
+? ___ à ce plan, nous avons trouvé l'hôtel. | Grâce / Cause / Merci | سبب جيد: Grâce à. | A good cause: Grâce à.
+? Il est en retard à ___ de l'accident. | cause / grâce / coup | سبب سيئ: à cause de. | A bad cause: à cause de.
+
+@words W2 | الطبيعة والبيئة | Nature and the environment
+le paysage | المنظر الطبيعي | landscape | Le paysage est magnifique. | المنظر رائع. | The landscape is magnificent. | 🏞️
+le désert | الصحراء | desert | Le désert est froid la nuit. | الصحراء باردة في الليل. | The desert is cold at night. | 🏜️
+une île | جزيرة | island | On passe une semaine sur une île. | نقضي أسبوعًا على جزيرة. | We're spending a week on an island. | 🏝️
+une étoile | نجمة | star | J'ai vu une étoile filante. | رأيت شهابًا. | I saw a shooting star. | ⭐
+la planète | الكوكب | planet | Il faut protéger la planète. | يجب حماية الكوكب. | We must protect the planet. | 🌍
+la pollution | التلوث | pollution | La pollution augmente en ville. | يزداد التلوث في المدينة. | Pollution is increasing in the city. | 🏭
+les déchets | النفايات | waste | Mets les déchets dans la poubelle. | ضع النفايات في سلة المهملات. | Put the waste in the bin. | 🗑️
+le climat | المناخ | climate | Le climat change. | المناخ يتغير. | The climate is changing. | 🌡️
+un orage | عاصفة رعدية | thunderstorm | Il va y avoir un orage. | ستأتي عاصفة رعدية. | There's going to be a thunderstorm. | ⛈️
+trier | يفرز | to sort | Il faut trier le papier et le verre. | يجب فرز الورق والزجاج. | You have to sort paper and glass. | ♻️
+protéger | يحمي | to protect | Tu dois protéger ta peau du soleil. | عليك أن تحمي بشرتك من الشمس. | You must protect your skin from the sun. | 🛡️
+sauvage | بري | wild | C'est un animal sauvage. | هذا حيوان بري. | It's a wild animal. | 🦊
+* La nuit, dans le désert, on voit mille {étoiles}. | في الليل في الصحراء نرى ألف نجمة. | At night in the desert you can see a thousand stars.
+* Le {climat} est doux au bord de la mer. | المناخ لطيف على شاطئ البحر. | The climate is mild by the sea.
+* Un {orage} a réveillé tout le village. | أيقظت عاصفة رعدية كل القرية. | A thunderstorm woke the whole village.
+* Ils ont nettoyé la plage et ramassé les {déchets}. | نظّفوا الشاطئ وجمعوا النفايات. | They cleaned the beach and picked up the rubbish.
+* L'{île} est petite, on en fait le tour à pied. | الجزيرة صغيرة، ندور حولها مشيًا. | The island is small, you can walk round it.
+* Nous {trions} le verre et le plastique. | نفرز الزجاج والبلاستيك. | We sort glass and plastic.
+
+@lesson G1 | Quand + futur | عندما + المستقبل | Quand + future
+intro | بالعربية نقول «عندما أصل، سأتصل بك». بالفرنسية الفعلان كلاهما في المستقبل. | English says “when I arrive, I'll call you”. French puts both verbs in the future.
+sum | Quand j'arriverai, je t'appellerai. Dès que tu seras prêt, nous partirons. | Quand j'arriverai, je t'appellerai. Dès que tu seras prêt, nous partirons.
+# Quand j'arriverai… | عندما أصل... | When I arrive…
+rule | الكلام عن المستقبل: quand + futur، ثم futur: Quand il viendra، on mangera. | Talking about the future: quand + futur, then futur: Quand il viendra, on mangera.
+rule | للعادة نستعمل المضارع: Quand il pleut، je prends le bus. | For a habit use the present: Quand il pleut, je prends le bus.
+- quand je serai grand | عندما أكبر | when I grow up
+- quand tu auras le temps | عندما يكون عندك وقت | when you have time
+- quand il viendra | عندما يأتي | when he comes
+- quand nous arriverons | عندما نصل | when we arrive
+> Quand je serai à Paris, je t'enverrai une carte. | عندما أكون في باريس سأرسل لك بطاقة. | When I'm in Paris, I'll send you a card.
+> Tu comprendras quand tu auras des enfants ! | ستفهم عندما يصير عندك أولاد! | You'll understand when you have children!
+? Quand tu ___ à la gare, appelle-moi. | seras / étais / serait | مستقبل: seras. | Future: seras.
+? Quand Nour aura dix-huit ans, elle ___ conduire. | pourra / pouvait / a pu | الفعل الثاني مستقبل أيضًا. | The second verb is future too.
+? Quand nous ___ le temps, nous viendrons. | aurons / avons eu / avions | مستقبل: aurons. | Future: aurons.
+? En hiver, quand il ___, je reste toujours chez moi. | pleut / pleuvra / pleuvoir | عادة: مضارع. | A habit: present.
+? Quand vous ___ Lina, dites-lui bonjour. | verrez / voyiez / verront | vous verrez. | vous verrez.
+? Je t'___ quand j'arriverai. | appellerai / appelais / ai appelé | مستقبل: appellerai. | Future: appellerai.
+# Dès que, pendant que | حالما، بينما | As soon as, while
+rule | dès que = حالما: Dès qu'il arrivera، on partira. | dès que = as soon as: Dès qu'il arrivera, on partira.
+rule | pendant que + جملة = بينما. pendant + اسم = خلال. | pendant que + sentence = while. pendant + noun = during.
+- dès que | حالما | as soon as
+- pendant que | بينما | while
+- jusqu'à demain | حتى الغد | until tomorrow
+- bientôt | قريبًا | soon
+> Dès que nous atterrirons, je te téléphonerai. | حالما نهبط سأتصل بك. | As soon as we land, I'll phone you.
+> Pendant que tu fais la valise, je cherche les passeports. | بينما ترتّب الحقيبة أبحث عن جوازات السفر. | While you pack the suitcase, I'll look for the passports.
+? ___ que le film sera fini, on ira dormir. | Dès / Pendant / Depuis | حالما: Dès que. | As soon as: Dès que.
+? Pendant ___ je cuisine, mets la table. | que / quand / de | قبل جملة: pendant que. | Before a sentence: pendant que.
+? ___ le voyage, il a dormi. | Pendant / Pendant que / Dès que | قبل اسم: pendant. | Before a noun: pendant.
+? Dès qu'il ___ prêt, nous partirons. | sera / était / a été | مستقبل: sera. | Future: sera.
+? Je t'écrirai dès que j'___ des nouvelles. | aurai / avais / ai eu | مستقبل: aurai. | Future: aurai.
+? Attends ici ___ mon retour. | jusqu'à / dès que / pendant que | حتى + اسم: jusqu'à. | Until + noun: jusqu'à.
+
+@lesson G2 | Si + présent | إذا + المضارع | Si + present
+intro | شرط ممكن: بعد si مضارع دائمًا، والنتيجة في المستقبل أو الأمر. | A real condition: after si always the present, and the result in the future or as a command.
+sum | S'il fait beau, nous irons à la plage. Si tu as faim, mange ! وبعد si لا يأتي المستقبل. | S'il fait beau, nous irons à la plage. Si tu as faim, mange ! Never the future after si.
+# S'il fait beau, nous irons… | إذا كان الطقس جميلًا سنذهب... | If the weather's nice, we'll go…
+rule | si + مضارع، ثم futur: Si tu viens، je serai content. | si + present, then futur: Si tu viens, je serai content.
+rule | لا مستقبل بعد si الشرطية: Si j'ai le temps، لا Si j'aurai. | No future after si: Si j'ai le temps, not Si j'aurai.
+rule | si + il ← s'il، لكن si elle وsi on. | si + il → s'il, but si elle and si on.
+- s'il pleut | إذا أمطرت | if it rains
+- si tu veux | إذا أردت | if you like
+- si elle vient | إذا جاءت | if she comes
+- si on part tôt | إذا ذهبنا مبكرًا | if we leave early
+> Si le vol est annulé, nous prendrons le train. | إذا أُلغيت الرحلة سنأخذ القطار. | If the flight is cancelled, we'll take the train.
+> Je viendrai s'il n'y a pas d'orage. | سآتي إذا لم تكن هناك عاصفة. | I'll come if there's no thunderstorm.
+? Si tu ___ ce soir, on regardera un film. | viens / viendras / viendrais | بعد si مضارع. | Present after si.
+? S'il ___ beau, on mangera dehors. | fait / fera / ferait | بعد si مضارع. | Present after si.
+? Si nous partons maintenant, nous ___ à l'heure. | serons / étions / avons été | النتيجة في المستقبل. | The result is in the future.
+? ___ neige, l'école sera fermée. | S'il / Si il / S'elle | si + il: s'il. | si + il: s'il.
+? Si vous ___ le temps, passez nous voir. | avez / aurez / auriez | بعد si مضارع. | Present after si.
+? Si elle ___ son train, elle prendra le suivant. | rate / ratera / raterait | بعد si مضارع. | Present after si.
+# Si tu as froid, ferme la fenêtre. | إذا كنت بردانًا فأغلق النافذة | If you're cold, close the window
+rule | النتيجة قد تكون أمرًا: Si tu as soif، bois ! أو مضارعًا للعادة. | The result can be a command: Si tu as soif, bois ! Or the present for a habit.
+rule | quand = أكيد سيحصل. si = ممكن: Quand je rentrerai / Si je rentre tôt. | quand = it will happen. si = it may: Quand je rentrerai / Si je rentre tôt.
+- Si tu as faim, mange ! | إذا كنت جائعًا فكل! | If you're hungry, eat!
+- si possible | إذا أمكن | if possible
+- sinon | وإلا | otherwise
+- au cas où | تحسبًا | just in case
+> Dépêche-toi, sinon on va rater l'avion ! | أسرع وإلا ستفوتنا الطائرة! | Hurry up, otherwise we'll miss the plane!
+> Prends un parapluie, au cas où. | خذ مظلة تحسبًا. | Take an umbrella, just in case.
+? Si tu es fatigué, ___-toi ! | repose / reposes / reposer | الأمر مع tu بلا s. | The tu command has no -s.
+? Mets un manteau, ___ tu auras froid. | sinon / si / quand | وإلا: sinon. | Otherwise: sinon.
+? ___ tu ne comprends pas, demande-moi. | Si / Sinon / Dès | شرط: si. | A condition: si.
+? Venez à huit heures, si ___. | possible / peut / pouvoir | العبارة: si possible. | The phrase: si possible.
+? Demain, quand le soleil se ___, on partira. | lèvera / levait / lèveront | أكيد سيحصل: quand + futur. | It will happen: quand + futur.
+? Si vous triez vos déchets, vous ___ la planète. | protégez / protégiez / protéger | نتيجة عامة: مضارع. | A general result: present.
+
+@lesson R1 | La lettre de Marseille (9) : Les billets | رسالة مرسيليا (9): التذاكر | The letter from Marseille (9)
+intro | مادلين تأتي إلى السوق كل خميس. فماذا ستفعل لينا؟ | Madeleine comes to the market every Thursday. So what will Lina do?
+sum | لينا تحجز تذكرتين إلى مرسيليا. لكن هل تستطيع الجدة أن تسافر بركبتها؟ | Lina books two tickets to Marseille. But can her grandmother travel with her knee?
+# Deux billets | تذكرتان | Two tickets
+rule | اقرأ وابحث عن quand + futur وعن si + présent. | Read and find quand + futur and si + présent.
+- un fauteuil roulant | كرسي متحرك | a wheelchair
+- la grand-mère | الجدة | the grandmother
+- oser | يجرؤ | to dare
+- Ça vaut la peine. | يستحق الأمر. | It's worth it.
+> « Si nous attendons, Teta aura peur et dira non », dit ma mère. | تقول أمي: «إذا انتظرنا ستخاف تيتا وتقول لا». | “If we wait, Teta will get scared and say no,” says my mother.
+> Je regarde les vols : Amman-Marseille, une escale à Paris. | أنظر إلى الرحلات: عمّان مرسيليا مع توقف في باريس. | I look at the flights: Amman–Marseille with a stop in Paris.
+> « Quand votre genou ira mieux, vous pourrez voyager », dit le médecin. | يقول الطبيب: «عندما تتحسن ركبتك يمكنك أن تسافري». | “When your knee is better, you'll be able to travel,” says the doctor.
+> « Et si elle ne se souvient pas de moi ? » demande Teta. | تسأل تيتا: «وإذا لم تتذكرني؟» | “And what if she doesn't remember me?” asks Teta.
+> « Alors, nous verrons la mer, et ça vaut déjà la peine. » | «عندها سنرى البحر، وهذا وحده يستحق». | “Then we'll see the sea, and that's already worth it.”
+> Elle sourit. Je clique : deux billets, le douze mai. | تبتسم. أنقر: تذكرتان، في الثاني عشر من أيار. | She smiles. I click: two tickets, the twelfth of May.
+? La mère pense que Teta aura ___. | peur / faim / froid | Teta aura peur. | Teta aura peur.
+? Il y a une escale à ___. | Paris / Lyon / Amman | une escale à Paris. | une escale à Paris.
+? Teta pourra voyager quand son genou ___. | ira mieux / sera cassé / fera mal | Quand votre genou ira mieux. | Quand votre genou ira mieux.
+? Teta se demande si Madeleine se ___ d'elle. | souvient / moque / cache | « Et si elle ne se souvient pas de moi ? » | « Et si elle ne se souvient pas de moi ? »
+? Lina achète ___ billets. | deux / trois / quatre | deux billets. | deux billets.
+? Elles partent en ___. | mai / mars / juin | le douze mai. | le douze mai.
+# Et si… ? | وماذا لو...؟ | What if…?
+rule | Et si + مضارع ? = وماذا لو (خوف أو سؤال): Et si on rate l'avion ? | Et si + present ? = what if (a worry): Et si on rate l'avion ?
+rule | Et si on + imparfait ? = اقتراح: Et si on partait ? | Et si on + imparfait ? = a suggestion: Et si on partait ?
+- Et si c'est fermé ? | وماذا لو كان مغلقًا؟ | What if it's closed?
+- Et si on partait ? | ما رأيك أن نذهب؟ | How about leaving?
+- se souvenir de | يتذكر | to remember
+- On verra bien. | سنرى. | We'll see.
+> Je me souviens de mon premier voyage. | أتذكر رحلتي الأولى. | I remember my first trip.
+> Et s'il n'y a plus de places ? – On verra bien. | وماذا لو لم تبقَ أماكن؟ – سنرى. | What if there are no seats left? – We'll see.
+? Tu te ___ de notre voisin ? | souviens / souvient / souvenir | tu te souviens. | tu te souviens.
+? Je me souviens ___ cette plage. | de / à / avec | se souvenir de. | se souvenir de.
+? Et si on ___ une glace ? | mangeait / mangera / manger | اقتراح: imparfait. | A suggestion: imparfait.
+? C'est loin, mais ça vaut la ___ ! | peine / place / plage | العبارة: ça vaut la peine. | The phrase: ça vaut la peine.
+? Il n'ose pas ___ son patron. | appeler / appelle / appelé | بعد oser مصدر. | After oser, an infinitive.
+
+@lesson Q1 | Révision : unité 27 | مراجعة الوحدة 27 | Review: unit 27
+intro | مراجعة السفر والطبيعة، وquand وsi. | Review of travel, nature, quand and si.
+sum | راجعنا الوحدة 27. التالي: وسائل الإعلام والطلبات المهذبة. | Unit 27 reviewed. Next: the media and polite requests.
+words
+# quand ou si ? | عندما أم إذا؟ | When or if?
+rule | quand / dès que + futur. si + présent. النتيجة: futur أو أمر. | quand / dès que + futur. si + present. The result: futur or a command.
+- quand il arrivera | عندما يصل | when he arrives
+- s'il arrive | إذا وصل | if he arrives
+- dès mon retour | حال عودتي | as soon as I'm back
+- à cause de l'orage | بسبب العاصفة | because of the storm
+> Dès que je serai rentré, je trierai mes photos. | حالما أعود سأرتب صوري. | As soon as I'm back, I'll sort my photos.
+> Si la frontière est fermée, nous changerons de route. | إذا كانت الحدود مغلقة سنغيّر الطريق. | If the border is closed, we'll change our route.
+? Quand l'avion ___, je t'enverrai un message. | atterrira / atterrissait / a atterri | quand + futur. | quand + futur.
+? Si tu ___ en train, tu verras de beaux paysages. | voyages / voyageras / voyagerais | بعد si مضارع. | Present after si.
+? Nous avons du retard à ___ de la neige. | cause / grâce / part | سبب سيئ: à cause de. | A bad cause: à cause de.
+? Un aller-___ pour Lyon, s'il vous plaît. | retour / simple / vol | ذهاب وإياب. | There and back.
+? S'il y ___ un orage, on rentrera. | a / aura / aurait | بعد si مضارع. | Present after si.
+? Dès que tu ___ fini, on sortira. | auras / avais / as eu | مستقبل: auras. | Future: auras.
+? L'avion va ___ : attachez vos ceintures ! | décoller / annuler / trier | تقلع: décoller. | To take off: décoller.
+? Jette le verre ici : il faut ___ les déchets. | trier / protéger / annuler | نفرز النفايات: trier. | We sort waste: trier.

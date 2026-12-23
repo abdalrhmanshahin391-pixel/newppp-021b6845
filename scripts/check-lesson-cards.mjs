@@ -72,7 +72,7 @@ function Page(){
     <p style={{textAlign:'center',fontSize:44,fontWeight:800,margin:'4px 0 0'}}>8 / 10</p>
     <LessonCardSave cards={lesson.cards} title={lesson.title}/>
     <button type="button" data-review style={{display:'block',margin:'20px auto 0',minHeight:44,padding:'0 18px',borderRadius:999,border:'1px solid #dcdce5',fontWeight:700}}
-      onClick={()=>setPlay(readCards('كلمات الدروس',lesson.title))}>Review</button>
+      onClick={()=>setPlay(readCards(ar?'كلمات الدروس':'Lesson words',lesson.title))}>Review</button>
     <StudyPlayer open={!!play} title={lesson.title} cards={play??[]} onClose={()=>setPlay(null)}/>
   </main>;
 }
@@ -164,7 +164,8 @@ const SIZES = [
 ];
 const CARD = "[data-lesson-card-save]";
 const SAVE = "[data-lcs-save]";
-const SUBJECT = "كلمات الدروس";
+// The first suggested subject follows the site's language (lib/lesson-cards defaultLessonSubject).
+const SUBJECT = { ar: "كلمات الدروس", en: "Lesson words" };
 let checks = 0;
 
 /** The cards stored for one sub-subject, read the way the flashcards page reads them. */
@@ -175,14 +176,17 @@ const stored = (page, sub) =>
       const raw = localStorage.getItem(`rita_@de_fc_${slug(subject)}_${slug(sub)}`);
       return raw ? JSON.parse(raw) : [];
     },
-    [SUBJECT, sub],
+    [SUBJECT[page.url().includes("lang=ar") ? "ar" : "en"], sub],
   );
 const boardSubs = (page) =>
-  page.evaluate((subject) => {
-    const raw = localStorage.getItem("rita_@de_study_subjects");
-    const list = raw ? JSON.parse(raw) : [];
-    return (list.find((s) => s.name === subject)?.subs ?? []).map((s) => s.name);
-  }, SUBJECT);
+  page.evaluate(
+    (subject) => {
+      const raw = localStorage.getItem("rita_@de_study_subjects");
+      const list = raw ? JSON.parse(raw) : [];
+      return (list.find((s) => s.name === subject)?.subs ?? []).map((s) => s.name);
+    },
+    SUBJECT[page.url().includes("lang=ar") ? "ar" : "en"],
+  );
 
 try {
   for (const size of SIZES) {
@@ -283,11 +287,16 @@ try {
         (await flip.innerText()).includes("Guten Morgen"),
         `${tag}: the first card's front shows`,
       );
-      assert.ok((await flip.innerText()).includes("صباح الخير"), `${tag}: its back is on the card`);
+      assert.ok(
+        !(await flip.innerText()).includes("صباح الخير"),
+        `${tag}: its back is hidden before the flip`,
+      );
       await page.getByRole("button", { name: "Show answer" }).click();
       await page
         .getByRole("button", { name: "Got it" })
         .waitFor({ state: "visible", timeout: 3000 });
+      await page.waitForTimeout(300);
+      assert.ok((await flip.innerText()).includes("صباح الخير"), `${tag}: its back shows after it`);
       await page.waitForTimeout(700);
       await shot(page, `${tag}-review`);
       await page.close();

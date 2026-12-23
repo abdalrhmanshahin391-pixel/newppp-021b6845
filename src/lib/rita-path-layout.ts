@@ -1,4 +1,5 @@
 import type { Level } from "./rita-path-levels";
+import { uiText } from "./ui-language.ts";
 
 // The learner's lesson path mixes two kinds of stops: lessons (rita_lessons, integer path_order)
 // and path items an admin places between them (rita_path_items: exercises or resources, with a
@@ -65,7 +66,7 @@ export function exerciseCount(item: PathItem) {
 
 export function pathItemTitle(item: PathItem) {
   if (item.kind === "exercises" && item.title === "تدريب بمقاطع الأفلام" && !exerciseCount(item))
-    return "تمارين";
+    return uiText("Practice", "تمارين");
   return item.title;
 }
 

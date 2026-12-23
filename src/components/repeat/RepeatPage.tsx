@@ -8,16 +8,9 @@ import { RepeatCardArt } from "@/components/learn/PlayCardArt";
 import { allSaid, mergeSaid, sentenceWords, wordsSaid, type RepeatLang } from "@/lib/repeat/match";
 import { pickRound, ROUND_SIZE, sentencesFor, type RepeatSentence } from "@/lib/repeat/sentences";
 import { useActiveLanguage, useLanguageResolved } from "@/lib/language-scope";
-import {
-  askForMicrophone,
-  hearingMode,
-  listen,
-  prepareSentence,
-  repeatSounds,
-  speakSentence,
-  wakeAudio,
-  type Hearing,
-} from "./repeat-voice";
+import { askForMicrophone, hearingMode, listen, repeatSounds, type Hearing } from "./repeat-voice";
+import { restAudio, wakeAudio } from "@/lib/voice/audio";
+import { prepareVoice, sayText } from "@/lib/voice/free-voice";
 import { LessonCardSave } from "@/components/rita-lessons/LessonCardSave";
 import { sentenceCards } from "@/lib/lesson-cards";
 import "./repeat.css";
@@ -55,7 +48,7 @@ export function RepeatPage() {
   const resolved = useLanguageResolved();
   useEffect(() => {
     if (!resolved) return;
-    round.slice(0, 2).forEach((sentence) => void prepareSentence(sentence.en, speech));
+    round.slice(0, 2).forEach((sentence) => void prepareVoice(sentence.en, speech));
   }, [resolved, round, speech]);
 
   useEffect(() => {
@@ -271,7 +264,7 @@ function RepeatGame({
   const [done, setDone] = useState<Result[]>([]);
   const [showAr, setShowAr] = useState(false);
   const [tried, setTried] = useState(false);
-  const [problem, setProblem] = useState<null | "denied" | "failed">(null);
+  const [problem, setProblem] = useState<null | "denied" | "off" | "failed">(null);
   const [seconds, setSeconds] = useState(0);
   const [praise, setPraise] = useState(0);
   const run = useRef<{ abort: AbortController; hearing: Hearing | null; timers: number[] } | null>(
@@ -282,6 +275,11 @@ function RepeatGame({
   const secondsRef = useRef(0);
   const cardRef = useRef<HTMLElement | null>(null);
   const finishedRef = useRef(false);
+  // The clock stands still while the game does.
+  const pausedRef = useRef(false);
+  pausedRef.current = phase === "paused";
+  const rightRef = useRef(false);
+  rightRef.current = phase === "right";
   const onFinishedRef = useRef(onFinished);
   onFinishedRef.current = onFinished;
 
@@ -364,7 +362,7 @@ function RepeatGame({
         },
         onEnd: (why) => {
           if (!live()) return;
-          if (why === "denied" || why === "failed") setProblem(why);
+          if (why !== "ended") setProblem(why);
           setPhase((p) => (p === "listening" ? "missed" : p));
         },
       });
@@ -380,9 +378,12 @@ function RepeatGame({
       setSaid(saidRef.current);
       setPhase("speaking");
       const next = round[at + 1];
-      if (next) void prepareSentence(next.en, speech);
-      void speakSentence(round[at].en, current.abort.signal, speech).then(() => {
-        if (run.current === current && !current.abort.signal.aborted) hear(at);
+      if (next) void prepareVoice(next.en, speech);
+      void sayText(round[at].en, speech, { signal: current.abort.signal }).then((how) => {
+        if (run.current !== current || current.abort.signal.aborted) return;
+        // Nothing was heard, so there is nothing to repeat yet: ▶ says it, from inside a tap.
+        if (how === "blocked") setPhase("paused");
+        else hear(at);
       });
     },
     [hear, newRun, round, speech],
@@ -401,24 +402,30 @@ function RepeatGame({
     }
   }, [index, say]);
 
-  useEffect(() => stopRun, [stopRun]);
+  useEffect(
+    () => () => {
+      stopRun();
+      restAudio();
+    },
+    [stopRun],
+  );
 
   useEffect(() => {
     const id = window.setInterval(() => {
-      if (finishedRef.current) return;
+      if (finishedRef.current || pausedRef.current) return;
       secondsRef.current += 1;
       setSeconds(secondsRef.current);
     }, 1000);
     return () => window.clearInterval(id);
   }, []);
 
-  // Leaving the tab stops the microphone; coming back waits for a tap.
+  // Leaving the tab stops the microphone; coming back waits for a tap. A card already said right
+  // has only its move to the next one left, which must not be lost.
   useEffect(() => {
     const away = () => {
-      if (document.hidden && run.current) {
-        stopRun();
-        setPhase((p) => (p === "right" ? p : "paused"));
-      }
+      if (!document.hidden || !run.current || rightRef.current) return;
+      stopRun();
+      setPhase("paused");
     };
     document.addEventListener("visibilitychange", away);
     return () => document.removeEventListener("visibilitychange", away);
@@ -440,7 +447,7 @@ function RepeatGame({
           ? praiseLine
           : phase === "paused"
             ? t("Paused", "متوقف")
-            : problem === "denied"
+            : problem === "denied" || problem === "off"
               ? t("Uzywa can't use the microphone", "Uzywa مش قادرة تستخدم المايك")
               : problem === "failed"
                 ? t("Uzywa couldn't hear you", "Uzywa ما قدرت تسمعك")
@@ -519,6 +526,14 @@ function RepeatGame({
               {t(
                 "Allow the microphone for this site in the browser settings, then tap ▶.",
                 "اسمح للموقع يستخدم المايك من إعدادات المتصفح، وبعدين اضغط ▶.",
+              )}
+            </p>
+          )}
+          {problem === "off" && (
+            <p className="rp-note">
+              {t(
+                "Turn on Dictation in the device settings (General, Keyboard), then tap ▶.",
+                "فعّل الإملاء (Dictation) من إعدادات الجهاز: عام، وبعدها لوحة المفاتيح، وبعدين اضغط ▶.",
               )}
             </p>
           )}

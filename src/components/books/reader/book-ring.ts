@@ -4,9 +4,11 @@ import { Languages } from "lucide-react";
 import {
   WHEEL_COLORS,
   WHEEL_REASONS,
+  WHEEL_REASONS_EN,
   actionItem,
   type RadialItem,
 } from "@/components/rita-study/radial-items";
+import { currentUiLanguage, type UiLanguage } from "@/lib/ui-language";
 import { MAX_PHRASE_CHARS } from "@/lib/rita-phrase";
 import { availableActions, type StudyAction } from "@/lib/study/study-actions";
 import { bookSelectionKind, canMakeCards, canTranslate } from "@/lib/books-reader";
@@ -30,12 +32,25 @@ export const TRANSLATE_ITEM: RadialItem = {
   color: WHEEL_COLORS.explain,
 };
 
+/** «ترجملي» in the site's language. */
+export function translateItem(ui: UiLanguage): RadialItem {
+  return ui === "ar" ? TRANSLATE_ITEM : { ...TRANSLATE_ITEM, label: "Translate" };
+}
+
 /** Why a book tool is dimmed: what to select instead. */
 export const BOOK_REASONS: Partial<Record<string, string>> = {
   ...WHEEL_REASONS,
   translate: "حدّد كلمة أو جملة أو فقرة من الصفحة",
   gist: "حدّد كلمة أو جملة أو فقرة قصيرة من الصفحة",
   each_word: "حدّد جملة أو عبارة من الصفحة عشان نعطيك معنى كل كلمة فيها",
+};
+
+/** The same reasons in English. */
+export const BOOK_REASONS_EN: Partial<Record<string, string>> = {
+  ...WHEEL_REASONS_EN,
+  translate: "Select a word, a sentence or a paragraph on the page",
+  gist: "Select a word, a sentence or a short paragraph on the page",
+  each_word: "Select a sentence or a phrase on the page to get the meaning of each word",
 };
 
 /** The book tools that suit a selection (translation is checked on its own: canTranslate). */
@@ -54,28 +69,38 @@ export function bookActions(quote: string): StudyAction[] {
   ];
 }
 
-/** The wheel's tools for what is selected (null: nothing yet), each dimmed with its reason. */
+/**
+ * The wheel's tools for what is selected (null: nothing yet), each dimmed with its reason, in the
+ * site's language (`ui`; read from the page when not given).
+ */
 export function bookRingItems(options: {
   picked: { quote: string; reply?: string } | null;
   making?: boolean;
+  ui?: UiLanguage;
 }): RadialItem[] {
-  const { picked, making = false } = options;
+  const { picked, making = false, ui = currentUiLanguage() } = options;
+  const ar = ui === "ar";
   const actions = picked ? bookActions(picked.quote) : [];
   const kind = picked ? bookSelectionKind(picked.quote) : null;
   return BOOK_TOOLS.map((action) => {
-    const item = action === "explain" && !picked?.reply ? TRANSLATE_ITEM : actionItem(action);
+    const translating = action === "explain" && !picked?.reply;
+    const item = translating ? translateItem(ui) : actionItem(action, ui);
     return {
       ...item,
-      disabled:
-        item === TRANSLATE_ITEM
-          ? !picked || !canTranslate(picked.quote)
-          : !actions.includes(action) || (making && action === "make_cards"),
+      disabled: translating
+        ? !picked || !canTranslate(picked.quote)
+        : !actions.includes(action) || (making && action === "make_cards"),
       disabledReason:
         making && action === "make_cards"
-          ? "استنّى لحد ما يخلص تجهيز التدريب الحالي"
-          : kind === "too_long" && item !== TRANSLATE_ITEM && !actions.includes(action)
-            ? "التحديد كبير على هاد. حدّد جملة أو فقرة قصيرة"
-            : (BOOK_REASONS[item.id] ?? "حدّد كلمة أو جملة من الصفحة"),
+          ? ar
+            ? "استنّى لحد ما يخلص تجهيز التدريب الحالي"
+            : "Wait until the current practice is ready"
+          : kind === "too_long" && !translating && !actions.includes(action)
+            ? ar
+              ? "التحديد كبير على هاد. حدّد جملة أو فقرة قصيرة"
+              : "That selection is too long for this. Select a sentence or a short paragraph"
+            : ((ar ? BOOK_REASONS : BOOK_REASONS_EN)[item.id] ??
+              (ar ? "حدّد كلمة أو جملة من الصفحة" : "Select a word or a sentence on the page")),
       ...(BOOK_MORE.includes(action) ? { more: true } : {}),
     };
   });

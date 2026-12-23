@@ -4,7 +4,8 @@
 // network. Saves screenshots at 390, 834, 1194 and 1280, in English and Arabic, to
 // output/library-preview (LABEL=before saves them under a "before-" name, for a run on main's code).
 // Fails on page errors, sideways scrolling, remote requests, a missing shelf or book of the week,
-// and, on the dark page, a missing cup of tea or a page that is not the sign-in page's black.
+// and, on the dark page, a page that is not the sign-in page's black or a desert scene that is
+// missing, empty, still when it should move, moving under reduced motion, or in the search's way.
 // Run: PLAYWRIGHT_MODULE=… node scripts/check-library-look.mjs   (--serve to open it by hand)
 import { build } from "esbuild";
 import { compile } from "@tailwindcss/node";
@@ -54,8 +55,38 @@ for (const [i, b] of starter.books.entries())
     sort: i,
     created_at: new Date(Date.UTC(2026, 10, 1 + i)).toISOString(),
   });
+// The vocabulary shelf (three books written by Uzywa), two of them on the paid side.
+const vocab = JSON.parse(
+  await readFile(resolve(root, "supabase/german-vocab-books/books.json"), "utf8"),
+);
+for (const [i, b] of vocab.books.entries())
+  books.push({
+    ...books[0],
+    id: b.slug,
+    title: b.title,
+    alt_title: b.alt_title,
+    author: b.author,
+    description: b.description,
+    category_id: b.category,
+    level: b.level,
+    language: "de",
+    pages: b.pages,
+    year: b.year,
+    cover_path: `/book-covers/${b.slug}.webp`,
+    file_path: `/starter-books/${b.slug}.pdf`,
+    sort: i,
+    created_at: new Date(Date.UTC(2026, 11, 21 + i)).toISOString(),
+  });
+const store = ["de-woerter-alltag", "de-woerter-arbeit"].map((slug) => ({
+  slug: slug.slice(3).replaceAll("-", "_"),
+  price_cents: null,
+  currency: "USD",
+  locked: false,
+  owned: false,
+  book: books.find((b) => b.id === slug),
+}));
 const DB = {
-  book_categories: starter.categories.map((c, i) => ({
+  book_categories: [...starter.categories, ...vocab.categories].map((c, i) => ({
     id: c.key,
     name_ar: c.name_ar,
     name_en: c.name_en,
@@ -96,11 +127,14 @@ import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@t
 import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {Route as Books} from './src/routes/books';
 window.qaDb=${JSON.stringify(DB)};
+// The paid side as it starts (open, no price), or with a sample price and the lock on (?store=buy).
+const buying=new URLSearchParams(location.search).get('store')==='buy';
+window.qaStore=${JSON.stringify(store)}.map((o,i)=>buying?{...o,price_cents:500,locked:true,owned:i===1}:o);
 const client=new QueryClient({defaultOptions:{queries:{retry:false,refetchOnWindowFocus:false}}});
 const rootRoute=createRootRoute({component:()=> <QueryClientProvider client={client}><Outlet/></QueryClientProvider>});
 const books=Books.update({id:'/books',path:'/books',getParentRoute:()=>rootRoute});
 const stub=(path)=>createRoute({getParentRoute:()=>rootRoute,path,component:()=> <h1>Preview {path}</h1>});
-const router=createRouter({routeTree:rootRoute.addChildren([books,stub('/'),stub('/books/$slug'),stub('/books/read/$id'),stub('/notebook'),stub('/pricing')])});
+const router=createRouter({routeTree:rootRoute.addChildren([books,stub('/'),stub('/books/$slug'),stub('/books/read/$id'),stub('/notebook'),stub('/pricing'),stub('/checkout')])});
 createRoot(document.getElementById('app')).render(<RouterProvider router={router}/>);
 `;
 
@@ -121,7 +155,8 @@ function query(table){
   }});
   return b;
 }
-function rpc(){
+function rpc(name){
+  if(name==='book_store') return Promise.resolve({data:structuredClone(window.qaStore),error:null});
   const answer=async()=>{await wait();return {data:null,error:{code:'PGRST202',message:'Could not find the function'}}};
   const b=new Proxy({},{get(_,key){if(key==='then') return (ok,no)=>answer().then(ok,no);return ()=>b}});
   return b;
@@ -222,6 +257,7 @@ const types = {
   ".png": "image/png",
   ".svg": "image/svg+xml",
   ".jpg": "image/jpeg",
+  ".json": "application/json",
 };
 const server = createServer(async (req, res) => {
   const url = new URL(req.url, "http://localhost");
@@ -285,6 +321,90 @@ const sizes = [
   [1194, 834],
   [1280, 800],
 ];
+
+/** What the scene shows: how much of it is the robe's brown, white line and blue book, and a sum that
+ * changes when anything moves. */
+const look = (page) =>
+  page.evaluate(() => {
+    const el = document.querySelector(".ls-scene");
+    const { data } = el.getContext("2d").getImageData(0, 0, el.width, el.height);
+    let brown = 0,
+      white = 0,
+      blue = 0,
+      sum = 0;
+    for (let i = 0; i < data.length; i += 4) {
+      const [r, g, b] = [data[i], data[i + 1], data[i + 2]];
+      if (Math.abs(r - 108) < 6 && Math.abs(g - 68) < 6 && Math.abs(b - 48) < 6) brown++;
+      if (r > 225 && g > 225 && b > 215) white++;
+      if (r < 60 && g > 90 && g < 125 && b > 220) blue++;
+      sum = (sum * 31 + r + g * 3 + b * 7) >>> 0;
+    }
+    return { brown, white, blue, sum };
+  });
+
+async function checkScene(page, name) {
+  await page.locator('.ls-scene[data-ready="true"]').waitFor({ timeout: 15000 });
+  // It draws itself in within seconds (a machine with no graphics chip takes longer), then his robe
+  // moves.
+  const from = Date.now();
+  let first = await look(page);
+  while (Date.now() - from < 15000 && first.brown < 1500) {
+    await page.waitForTimeout(500);
+    first = await look(page);
+  }
+  const drawn = Date.now() - from;
+  await page.waitForTimeout(1500);
+  first = await look(page);
+  if (first.brown <= 1500 && process.env.PRINT_PREVIEW) {
+    const jpg = await page.screenshot({ type: "jpeg", quality: 60 });
+    console.log(`PREVIEW failed-${name} ${jpg.toString("base64")}`);
+  }
+  assert.ok(
+    first.brown > 1500 && first.white > 800 && first.blue > 60,
+    `${name}: ${JSON.stringify(first)}`,
+  );
+  const pace = await page.evaluate(
+    () =>
+      new Promise((done) => {
+        let n = 0;
+        const from = performance.now();
+        const next = (now) => {
+          n++;
+          if (now - from > 1500) done(Math.round((n * 1000) / (now - from)));
+          else requestAnimationFrame(next);
+        };
+        requestAnimationFrame(next);
+      }),
+  );
+  assert.notEqual((await look(page)).sum, first.sum, `${name}: the scene moves`);
+  const box = await page.evaluate(() => {
+    const at = (q) => document.querySelector(q).getBoundingClientRect();
+    return { words: at(".ph-kicker").top, place: at(".ls-place").bottom, search: at(".bk-search") };
+  });
+  assert.ok(box.words >= box.place - 1, `${name}: the words begin under the scene`);
+  assert.ok(box.search.bottom < page.viewportSize().height, `${name}: the search is in view`);
+  console.log(
+    `${name}: scene ${JSON.stringify(first)}, drawn after ${drawn}ms, ${pace} pictures a second`,
+  );
+}
+
+/** Reduced motion: one finished picture that stays as it is. */
+async function checkStill() {
+  if (label) return;
+  const page = await browser.newPage({
+    viewport: { width: 834, height: 1194 },
+    reducedMotion: "reduce",
+  });
+  await page.goto(`${origin}/books?ui=en`);
+  await page.locator('.ls-scene[data-ready="true"]').waitFor({ timeout: 15000 });
+  await page.waitForTimeout(400);
+  const first = await look(page);
+  await page.waitForTimeout(900);
+  assert.ok(first.brown > 1500, "reduced motion: he is there");
+  assert.equal((await look(page)).sum, first.sum, "reduced motion: nothing moves");
+  await page.close();
+}
+
 try {
   for (const lang of ["en", "ar"])
     for (const [width, height] of sizes) {
@@ -327,9 +447,8 @@ try {
         false,
         `${name}: sideways scroll`,
       );
-      // The sign-in page's black with the cup of tea (since Dec 2026), when this branch has it.
+      // The sign-in page's black under the desert scene (before it, a cup of tea).
       if (await page.locator(".lb-dark").count()) {
-        assert.equal(await page.locator(".lt-tea svg").count(), 1, `${name}: cup of tea`);
         assert.equal(
           await page.evaluate(
             () => getComputedStyle(document.querySelector(".lb-dark")).backgroundColor,
@@ -337,20 +456,101 @@ try {
           "rgb(12, 12, 16)",
           `${name}: black page`,
         );
+        if (await page.locator(".ls-scene").count()) await checkScene(page, name);
+        else assert.equal(await page.locator(".lt-tea svg").count(), 1, `${name}: cup of tea`);
       }
+      // The regular side: its button is the white one, and no paid book is on a shelf.
+      const ways = page.locator(".pw-way");
+      assert.equal(await ways.count(), 2, `${name}: two buttons`);
+      assert.equal(await ways.nth(0).getAttribute("aria-pressed"), "true", `${name}: regular`);
+      const shelved = await page.locator(".bk-shelf .bk-item-title").allInnerTexts();
+      assert.ok(shelved.length > 10, `${name}: books on the shelves`);
+      assert.deepEqual(
+        shelved.filter((title) => /jeden Tag|die Arbeit/.test(title)),
+        [],
+        `${name}: paid books apart`,
+      );
       await page.screenshot({ path: resolve(out, `${name}-top.png`) });
       await page.screenshot({ path: resolve(out, `${name}-full.png`), fullPage: true });
       // Small copies that can be printed into the job log (PRINT_PREVIEW=1), for readers who
       // can't download the artifact.
-      if (process.env.PRINT_PREVIEW && engine === "chromium")
-        for (const full of [false, true]) {
+      if (process.env.PRINT_PREVIEW)
+        for (const full of engine === "chromium" ? [false, true] : [false]) {
           const jpg = await page.screenshot({ type: "jpeg", quality: 60, fullPage: full });
           console.log(`PREVIEW ${name}-${full ? "full" : "top"} ${jpg.toString("base64")}`);
         }
+      // The paid side, reached by its button: open first, then with a sample price and the lock on
+      // (buy one, open the other).
+      const look = async (what) => {
+        await page.evaluate(() => document.fonts.ready);
+        await page.waitForTimeout(1800);
+        assert.equal(
+          await page.locator(".bk-shelf .bk-item").count(),
+          2,
+          `${name}: ${what}: books`,
+        );
+        assert.equal(
+          await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
+          false,
+          `${name}: ${what}: sideways scroll`,
+        );
+        // The same black page as the regular side, and every tag whole on the page.
+        assert.equal(await page.locator(".ls-scene").count(), 1, `${name}: ${what}: same page`);
+        const tags = await page.locator(".pt, .pw-thumb").evaluateAll((all) =>
+          all.map((el) => {
+            const box = el.getBoundingClientRect();
+            return { left: box.left, right: box.right, width: box.width };
+          }),
+        );
+        for (const box of tags)
+          assert.ok(
+            box.left >= 0 && box.right <= width && box.width > 40,
+            `${name}: ${what}: ${JSON.stringify(box)}`,
+          );
+        await page.screenshot({ path: resolve(out, `${name}-${what}.png`), fullPage: true });
+        if (process.env.PRINT_PREVIEW && engine === "chromium") {
+          const jpg = await page.screenshot({ type: "jpeg", quality: 78, fullPage: true });
+          console.log(`PREVIEW ${name}-${what} ${jpg.toString("base64")}`);
+        }
+      };
+      await ways.nth(1).click();
+      await page.waitForURL(/view=paid/);
+      assert.equal(await ways.nth(1).getAttribute("aria-pressed"), "true", `${name}: paid`);
+      await page.locator(".pt-note").first().waitFor();
+      assert.equal(await page.locator(".pt").count(), 0, `${name}: no price while it opens`);
+      await look("paid-open");
+      await ways.nth(0).click();
+      await page.locator(".bk-feature").waitFor();
+      // A search finds a paid book too, with its price on it.
+      await page.goto(`${origin}/books?ui=${lang}&store=buy&q=jeden`);
+      await page.locator('.bk-results .pt[data-state="buy"]').waitFor();
+      await page.goto(`${origin}/books?ui=${lang}&store=buy&view=paid`);
+      await page.locator('.pt[data-state="buy"]').waitFor();
+      assert.equal(
+        await page.locator('.pt[data-state="buy"]').innerText(),
+        "$5",
+        `${name}: the price`,
+      );
+      assert.equal(await page.locator('.pt[data-state="yours"]').count(), 1, `${name}: bought`);
+      await look("paid-buy");
+      await page.locator(".bk-shelf .bk-item").first().click();
+      await page.locator(".bk-sheet .bk-price").waitFor();
+      await page.waitForTimeout(400);
+      await page.screenshot({ path: resolve(out, `${name}-paid-sheet.png`) });
+      if (process.env.PRINT_PREVIEW && engine === "chromium") {
+        const jpg = await page.screenshot({ type: "jpeg", quality: 66 });
+        console.log(`PREVIEW ${name}-paid-sheet ${jpg.toString("base64")}`);
+      }
+      await page.locator(".bk-sheet .bk-btn.is-primary").click();
+      // Nobody is signed in here: signing in comes first, then the checkout of this very book.
+      await page.waitForURL(
+        (url) => url.searchParams.get("next") === "/checkout?book=woerter_alltag",
+      );
       assert.deepEqual(errors, [], `${name}: page errors`);
       assert.deepEqual(remote, [], `${name}: remote requests`);
       await page.close();
     }
+  await checkStill();
   console.log(`Library preview checked in ${engine}; screenshots in ${out}.`);
 } finally {
   await browser.close();

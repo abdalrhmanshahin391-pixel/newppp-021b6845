@@ -364,7 +364,10 @@ export function BookPanel({
                     <p className="bkr-panel-count">
                       {found.hits.length === 50
                         ? lt("أول 50 صفحة", "First 50 pages")
-                        : lt(`${found.hits.length} صفحة`, `${found.hits.length} pages`)}
+                        : lt(
+                            `${found.hits.length} صفحة`,
+                            `${found.hits.length} ${found.hits.length === 1 ? "page" : "pages"}`,
+                          )}
                     </p>
                   )}
                 </div>
@@ -481,7 +484,9 @@ export function BookPanel({
                     <span>
                       {lt(
                         `${notes.length} تظليل · ${notes.filter((h) => h.note).length} ملاحظة`,
-                        `${notes.length} highlights · ${notes.filter((h) => h.note).length} notes`,
+                        `${notes.length} ${notes.length === 1 ? "highlight" : "highlights"} · ${
+                          notes.filter((h) => h.note).length
+                        } ${notes.filter((h) => h.note).length === 1 ? "note" : "notes"}`,
                       )}
                     </span>
                     {notebookLink && (

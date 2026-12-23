@@ -1,0 +1,201 @@
+@unit 18 | مراجعة A1 والاختبار | A1 review and final test
+
+@words W1 | كلمات الربط والرأي | Linking words and opinions
+et | و | and | J'ai un frère et une sœur. | عندي أخ وأخت. | I have a brother and a sister. | ➕
+ou | أو | or | Tu veux du thé ou du café ? | هل تريد شايًا أو قهوة؟ | Do you want tea or coffee? | 🔀
+mais | لكن | but | C'est petit, mais c'est joli. | هو صغير لكنه جميل. | It's small but pretty. | ↔️
+donc | إذن، لذلك | so | Il pleut, donc je reste ici. | تمطر، لذلك أبقى هنا. | It's raining, so I'm staying here. | ➡️
+aussi | أيضًا | also, too | Moi aussi, j'aime le jazz. | أنا أيضًا أحب الجاز. | I like jazz too. | 🙌
+avec | مع | with | Je viens avec mes amis. | آتي مع أصدقائي. | I'm coming with my friends. | 👫
+sans | بدون | without | Un café sans sucre, merci. | قهوة بدون سكر، شكرًا. | A coffee without sugar, thanks. | 🚫
+pour | من أجل، لكي | for, in order to | Ce cadeau est pour toi. | هذه الهدية لك. | This present is for you. | 🎁
+facile | سهل | easy | Ce jeu est facile. | هذه اللعبة سهلة. | This game is easy. | 👍
+difficile | صعب | difficult | Cette question est difficile. | هذا السؤال صعب. | This question is difficult. | 🧗
+important | مهم | important | Ce message est important. | هذه الرسالة مهمة. | This message is important. | ❗
+vrai | صحيح | true | C'est vrai, il a raison. | صحيح، هو على حق. | It's true, he's right. | ✔️
+* Je suis fatigué, {donc} je me couche. | أنا متعب، لذلك أذهب إلى النوم. | I'm tired, so I'm going to bed.
+* Le français, c'est {facile} avec toi ! | الفرنسية سهلة معك! | French is easy with you!
+* Je bois mon thé {sans} sucre. | أشرب الشاي بدون سكر. | I drink my tea without sugar.
+* On prend le bus {ou} un taxi ? | نأخذ الحافلة أم سيارة أجرة؟ | Shall we take the bus or a taxi?
+* Il parle anglais et {aussi} un peu français. | يتكلم الإنجليزية وأيضًا قليلًا من الفرنسية. | He speaks English and also a little French.
+* J'aime la mer, {mais} je ne sais pas nager. | أحب البحر لكنني لا أعرف السباحة. | I like the sea but I can't swim.
+
+@lesson S1 | Tout sur moi | كل شيء عني | All about me
+intro | نجمع كل ما تعلمناه: نقدّم أنفسنا في دقيقة كاملة، ونسأل الآخر. | We bring it all together: introduce ourselves for a full minute and ask the other person.
+sum | Je m'appelle…، j'ai … ans، j'habite à…، j'aime…، l'année dernière j'ai… | Je m'appelle…, j'ai … ans, j'habite à…, j'aime…, l'année dernière j'ai…
+# Je me présente | أقدّم نفسي | I introduce myself
+rule | الترتيب: الاسم، العمر، المدينة، العمل، العائلة، الهوايات. | The order: name, age, town, job, family, hobbies.
+rule | العمر مع avoir: J'ai vingt ans. المهنة بلا أداة: Je suis étudiant. | Age with avoir: J'ai vingt ans. Jobs without an article: Je suis étudiant.
+- Je m'appelle Rana. | اسمي رنا. | My name is Rana.
+- J'ai vingt-deux ans. | عمري اثنان وعشرون عامًا. | I'm twenty-two.
+- J'habite à Irbid. | أسكن في إربد. | I live in Irbid.
+- Je suis étudiante. | أنا طالبة. | I'm a student.
+- J'ai deux frères. | عندي أخوان. | I have two brothers.
+> Je suis jordanienne et j'étudie le français depuis un an. | أنا أردنية وأدرس الفرنسية منذ سنة. | I'm Jordanian and I've been studying French for a year.
+> Le week-end, je fais de la natation avec ma sœur. | في نهاية الأسبوع أسبح مع أختي. | At the weekend I go swimming with my sister.
+? ___ vingt ans. | J'ai / Je suis / Je fais | العمر مع avoir. | Age takes avoir.
+? Je suis ___. | étudiant / étudie / étudier | المهنة بلا أداة. | A job, no article.
+? J'habite ___ Amman. | à / en / au | مدينة: à. | A town: à.
+? Mon père ___ médecin. | est / a / fait | être + مهنة. | être + job.
+? J'aime ___ au football. | jouer / joue / joué | بعد aimer مصدر. | After aimer, an infinitive.
+? J'étudie le français ___ six mois. | depuis / dans / il y a | مستمر: depuis. | Still going on: depuis.
+# Et vous ? | وأنت؟ | And you?
+rule | أسئلة بـ vous: Vous habitez où ? Quel âge avez-vous ? Qu'est-ce que vous aimez ? | Questions with vous: Vous habitez où ? Quel âge avez-vous ? Qu'est-ce que vous aimez ?
+rule | لم أفهم: Pardon، je n'ai pas compris. Vous pouvez répéter ? | I didn't understand: Pardon, je n'ai pas compris. Vous pouvez répéter ?
+- Quel âge avez-vous ? | كم عمرك؟ | How old are you?
+- Vous pouvez répéter ? | هل يمكنك أن تعيد؟ | Can you repeat?
+- Plus lentement, s'il vous plaît. | أبطأ من فضلك. | More slowly, please.
+- Ça veut dire quoi ? | ماذا يعني هذا؟ | What does that mean?
+> Qu'est-ce que vous faites dans la vie ? | ماذا تعمل؟ | What do you do for a living?
+> Pardon, je n'ai pas compris votre question. | عفوًا، لم أفهم سؤالك. | Sorry, I didn't understand your question.
+? ___ âge avez-vous ? | Quel / Quelle / Combien | âge مذكر: Quel. | âge is masculine: Quel.
+? Vous pouvez ___, s'il vous plaît ? | répéter / répétez / répète | بعد pouvoir مصدر. | After pouvoir, an infinitive.
+? Ça ___ dire quoi ? | veut / veux / fait | Ça veut dire. | Ça veut dire.
+? Vous ___ où ? – À Zarqa. | habitez / habites / habitent | vous habitez. | vous habitez.
+? Je n'ai pas ___, pardon. | compris / comprendre / comprends | j'ai compris. | j'ai compris.
+? Parlez plus ___, s'il vous plaît. | lentement / lente / tard | ببطء: lentement. | Slowly: lentement.
+
+@words W2 | في الصف ومع اللغة | In class and with the language
+un mot | كلمة | word | Je cherche un mot français. | أبحث عن كلمة فرنسية. | I'm looking for a French word. | 🔤
+une phrase | جملة | sentence | Écris une phrase courte. | اكتب جملة قصيرة. | Write a short sentence. | ✍️
+une question | سؤال | question | J'ai une question, madame. | عندي سؤال يا أستاذة. | I have a question, madam. | ❓
+une réponse | جواب | answer | J'attends une réponse. | أنتظر جوابًا. | I'm waiting for an answer. | 💬
+une erreur | خطأ | mistake | Il y a une erreur ici. | يوجد خطأ هنا. | There is a mistake here. | ❌
+un exercice | تمرين | exercise | On fait un exercice ensemble. | نعمل تمرينًا معًا. | We're doing an exercise together. | 📝
+une leçon | درس | lesson | C'est une leçon importante. | هذا درس مهم. | It's an important lesson. | 📚
+un dictionnaire | قاموس | dictionary | Tu as un dictionnaire ? | هل عندك قاموس؟ | Do you have a dictionary? | 📖
+la prononciation | اللفظ | pronunciation | La prononciation est difficile. | اللفظ صعب. | The pronunciation is difficult. | 🗣️
+comprendre | يفهم | to understand | Je commence à comprendre. | بدأت أفهم. | I'm starting to understand. | 💡
+répéter | يعيد، يكرر | to repeat | Il faut répéter les mots. | يجب تكرار الكلمات. | You have to repeat the words. | 🔁
+expliquer | يشرح | to explain | Tu peux expliquer, Lina ? | هل يمكنك أن تشرحي يا لينا؟ | Can you explain, Lina? | 👩‍🏫
+* Je ne comprends pas ce {mot}. | لا أفهم هذه الكلمة. | I don't understand this word.
+* Vous avez une {question} ? | هل عندكم سؤال؟ | Do you have a question?
+* C'est la bonne {réponse} ! | هذا هو الجواب الصحيح! | That's the right answer!
+* Vous pouvez {expliquer} la règle ? | هل يمكنك شرح القاعدة؟ | Can you explain the rule?
+* On apprend beaucoup avec ses {erreurs}. | نتعلم كثيرًا من أخطائنا. | We learn a lot from our mistakes.
+* J'ai fini tous les {exercices}. | أنهيت كل التمارين. | I've finished all the exercises.
+
+@lesson G1 | Relier ses idées | ربط الأفكار | Linking ideas
+intro | كلمات صغيرة تجعل كلامك متصلًا: et، ou، mais، donc، parce que، quand. | Small words that make your speech flow: et, ou, mais, donc, parce que, quand.
+sum | parce que = السبب. donc = النتيجة. mais = عكس. quand = عندما. | parce que = the reason. donc = the result. mais = contrast. quand = when.
+# mais, donc, parce que | لكن، لذلك، لأن | but, so, because
+rule | parce que يأتي بعده السبب: Je reste ici parce qu'il pleut. | parce que is followed by the reason: Je reste ici parce qu'il pleut.
+rule | donc يأتي بعده النتيجة: Il pleut، donc je reste ici. | donc is followed by the result: Il pleut, donc je reste ici.
+rule | قبل il، elle، on: parce qu'. | Before il, elle, on: parce qu'.
+- parce que je suis malade | لأنني مريض | because I'm ill
+- parce qu'il pleut | لأنها تمطر | because it's raining
+- donc je reste | لذلك أبقى | so I'm staying
+- mais c'est cher | لكنه غالٍ | but it's expensive
+> Je n'ai pas de voiture, donc je prends le bus. | ليس عندي سيارة، لذلك آخذ الحافلة. | I don't have a car, so I take the bus.
+> Elle est contente parce qu'elle a réussi son examen. | هي سعيدة لأنها نجحت في امتحانها. | She's happy because she passed her exam.
+? Je mange ___ j'ai faim. | parce que / donc / mais | السبب: parce que. | The reason: parce que.
+? J'ai faim, ___ je mange. | donc / parce que / ou | النتيجة: donc. | The result: donc.
+? Il est riche, ___ il n'est pas heureux. | mais / parce que / ou | عكس: mais. | Contrast: mais.
+? Elle dort ___ fatiguée. | parce qu'elle est / parce que elle est / donc elle est | السبب، وقبل حرف علة: parce qu'. | The reason, and before a vowel: parce qu'.
+? Tu préfères lundi ___ mardi ? | ou / mais / donc | اختيار: ou. | A choice: ou.
+? Le magasin est fermé, ___ nous rentrons. | donc / parce que / ou | النتيجة: donc. | The result: donc.
+# quand, pour, avec, sans | عندما، لكي، مع، بدون | when, in order to, with, without
+rule | quand + جملة: Quand je suis malade، je reste au lit. | quand + sentence: Quand je suis malade, je reste au lit.
+rule | pour + مصدر: Je téléphone pour prendre rendez-vous. | pour + infinitive: Je téléphone pour prendre rendez-vous.
+- quand il fait beau | عندما يكون الجو جميلًا | when the weather is nice
+- pour apprendre | لكي أتعلم | in order to learn
+- sans toi | بدونك | without you
+- avec moi | معي | with me
+> Quand j'ai le temps, je lis des histoires en français. | عندما يكون عندي وقت أقرأ قصصًا بالفرنسية. | When I have time, I read stories in French.
+> Il est sorti sans son téléphone. | خرج بدون هاتفه. | He went out without his phone.
+? ___ il fait chaud, nous allons à la piscine. | Quand / Pour / Sans | عندما: quand. | When: quand.
+? J'économise ___ acheter un vélo. | pour / quand / avec | pour + مصدر. | pour + infinitive.
+? Tu viens au parc ___ moi ? | avec / quand / donc | معي: avec moi. | With me: avec moi.
+? Je ne vois rien ___ mes lunettes. | sans / avec / pour | لا أرى: بدون النظارة. | I can't see: without glasses.
+? On se lave les mains ___ manger. | avant de / avant / quand | avant de + مصدر. | avant de + infinitive.
+? Quand je ___ content, je chante. | suis / ai / fais | être + صفة. | être + adjective.
+
+@lesson G2 | Présent, passé, futur | الحاضر والماضي والمستقبل | Present, past, future
+intro | مراجعة الأزمنة الثلاثة في A1، وكيف نختار بينها من كلمة الوقت. | A review of the three A1 tenses and how the time word tells you which one to use.
+sum | hier: j'ai mangé. aujourd'hui: je mange. demain: je vais manger. | hier: j'ai mangé. aujourd'hui: je mange. demain: je vais manger.
+# hier, aujourd'hui, demain | أمس، اليوم، غدًا | Yesterday, today, tomorrow
+rule | hier، la semaine dernière، il y a ← passé composé. | hier, la semaine dernière, il y a → passé composé.
+rule | maintenant، tous les jours، souvent ← المضارع. | maintenant, tous les jours, souvent → present.
+rule | demain، bientôt، la semaine prochaine ← aller + مصدر. | demain, bientôt, la semaine prochaine → aller + infinitive.
+- Hier, j'ai travaillé. | أمس عملت. | Yesterday I worked.
+- Aujourd'hui, je travaille. | اليوم أعمل. | Today I'm working.
+- Demain, je vais travailler. | غدًا سأعمل. | Tomorrow I'm going to work.
+- Il est parti hier. | غادر أمس. | He left yesterday.
+> D'habitude, je prends le bus, mais hier j'ai pris un taxi. | عادة آخذ الحافلة، لكنني أمس أخذت سيارة أجرة. | I usually take the bus, but yesterday I took a taxi.
+> La semaine prochaine, nous allons commencer le niveau A2. | الأسبوع القادم سنبدأ مستوى A2. | Next week we're going to start level A2.
+? Hier, il ___ un film. | a regardé / regarde / va regarder | hier: ماضٍ. | hier: past.
+? Demain, nous ___ la plage. | allons voir / avons vu / vu | demain: مستقبل. | demain: future.
+? Tous les matins, je ___ un café. | bois / ai bu / vais boire | عادة: مضارع. | A habit: present.
+? Il y a deux ans, elle ___ à Paris. | est allée / va / va aller | قبل سنتين: ماضٍ. | Two years ago: past.
+? En ce moment, ils ___. | dorment / ont dormi / vont dormir | الآن: مضارع. | Right now: present.
+? L'été prochain, on ___ au Maroc. | va voyager / a voyagé / voyager | مستقبل: va voyager. | Future: va voyager.
+# Les verbes difficiles | الأفعال الصعبة | The tricky verbs
+rule | المضارع الشاذ: être، avoir، aller، faire، prendre، venir، pouvoir، vouloir، devoir. | Irregular present: être, avoir, aller, faire, prendre, venir, pouvoir, vouloir, devoir.
+rule | ils sont، ils ont، ils vont، ils font: أربعة تنتهي بـ -ont. | ils sont, ils ont, ils vont, ils font: four verbs ending in -ont.
+- ils sont | هم يكونون | they are
+- ils ont | عندهم | they have
+- ils vont | هم يذهبون | they go
+- ils font | هم يفعلون | they do
+- vous faites | تفعلون | you do
+- vous êtes | أنتم تكونون | you are
+> Vous faites quoi ce soir ? Vous êtes libres ? | ماذا تفعلون هذا المساء؟ هل أنتم متفرغون؟ | What are you doing tonight? Are you free?
+> Ils veulent venir, mais ils ne peuvent pas. | يريدون أن يأتوا لكنهم لا يستطيعون. | They want to come, but they can't.
+? Vous ___ du sport ? | faites / faisez / fais | vous faites. | vous faites.
+? Ils ___ trois enfants. | ont / sont / vont | عندهم: ils ont. | They have: ils ont.
+? Nous ___ partir maintenant. | devons / doivent / devez | nous devons. | nous devons.
+? Elles ___ du marché. | viennent / vient / venent | elles viennent. | elles viennent.
+? Tu ___ m'aider ? | peux / peut / pouvez | tu peux. | tu peux.
+? Mes amis ___ à la plage tous les étés. | vont / ont / font | الذهاب: ils vont. | To go: ils vont.
+
+@lesson Q1 | Révision : unité 18 | مراجعة الوحدة 18 | Review: unit 18
+intro | مراجعة كلمات الربط والأزمنة قبل الاختبار النهائي. | Review of linking words and tenses before the final test.
+sum | أنت جاهز للاختبار النهائي لمستوى A1! | You're ready for the A1 final test!
+words
+# Tout ensemble | كل شيء معًا | All together
+rule | اسأل نفسك دائمًا: متى؟ من الفاعل؟ مذكر أم مؤنث؟ مفرد أم جمع؟ | Always ask yourself: when? who is the subject? masculine or feminine? singular or plural?
+- J'ai une question. | عندي سؤال. | I have a question.
+- Je ne sais pas. | لا أعرف. | I don't know.
+- Tu as raison. | معك حق. | You're right.
+- C'est vrai. | هذا صحيح. | That's true.
+> Je parle un peu français parce que je pratique tous les jours. | أتكلم قليلًا من الفرنسية لأنني أتدرب كل يوم. | I speak a little French because I practise every day.
+> L'année dernière, je ne savais pas dire bonjour ! | السنة الماضية لم أكن أعرف كيف أقول مرحبًا! | Last year I couldn't even say hello!
+? Je suis malade, ___ je ne travaille pas. | donc / parce que / ou | النتيجة: donc. | The result: donc.
+? Hier, nous ___ allés au marché. | sommes / avons / allons | aller مع être. | aller takes être.
+? C'est une ___ question ! | bonne / bon / bien | question مؤنث. | question is feminine.
+? Tu bois ton café avec ou ___ sucre ? | sans / mais / donc | مع أو بدون. | With or without.
+? Les mots ? Je ___ répète tous les jours. | les / le / leur | جمع: les. | Plural: les.
+? Demain, je ___ parler avec le professeur. | vais / va / suis | مستقبل: je vais. | Future: je vais.
+? Il y a beaucoup ___ dans ce livre. | d'exercices / des exercices / de exercices | beaucoup d'. | beaucoup d'.
+? Elle ne ___ pas venir, elle a un examen. | peut / peux / peuvent | elle peut. | elle peut.
+
+@lesson Q2 | Test final A1 | الاختبار النهائي A1 | A1 final test
+intro | عشرون دقيقة تقريبًا. اقرأ كل جملة كاملة قبل أن تختار. | About twenty minutes. Read each sentence to the end before you choose.
+sum | مبروك! أنهيت مستوى A1. إذا كانت أكثر أجوبتك صحيحة فابدأ A2، وإلا فارجع إلى الوحدات التي أخطأت فيها. | Congratulations, you've finished A1! If most of your answers were right, start A2. If not, go back to the units where you made mistakes.
+# Grammaire | القواعد | Grammar
+rule | راجع بسرعة: être وavoir، الأدوات، النفي، الأزمنة الثلاثة. | A quick reminder: être and avoir, articles, the negative, the three tenses.
+- Je n'ai pas de chat. | ليس عندي قطة. | I don't have a cat.
+- Elle est allée à Paris. | ذهبت إلى باريس. | She went to Paris.
+- Je vais le lire. | سأقرؤه. | I'm going to read it.
+> Nous allons prendre le train et nos amis vont venir en voiture. | سنأخذ القطار وأصدقاؤنا سيأتون بالسيارة. | We're going to take the train and our friends will come by car.
+? Vous ___ français ? – Non, je suis jordanien. | êtes / avez / es | être + جنسية. | être + nationality.
+? Je n'ai pas ___ voiture. | de / une / la | في النفي: de. | In the negative: de.
+? C'est ___ amie Lina. | mon / ma / mes | قبل حرف علة: mon. | Before a vowel: mon.
+? Je voudrais ___, s'il vous plaît. | de l'eau / du eau / de la eau | قبل حرف علة: de l'. | Before a vowel: de l'.
+? Ils ___ manger au restaurant ce soir. | vont / va / sont | ils vont + مصدر. | ils vont + infinitive.
+? Elle s'est ___ à huit heures. | levée / levé / lever | مؤنث مع être. | Feminine with être.
+? Hier, nous avons ___ un beau film. | vu / voir / voyons | voir ← vu. | voir → vu.
+? Tu connais cette chanson ? – Oui, je ___ ! | l'adore / la adore / le adore | قبل حرف علة: l'. | Before a vowel: l'.
+# Vie quotidienne | الحياة اليومية | Everyday life
+rule | تخيّل الموقف: أين أنت؟ مع من تتكلم؟ ماذا يقول الناس هنا عادة؟ | Picture the situation: where are you, who are you talking to, what do people usually say here?
+- L'addition, s'il vous plaît. | الحساب من فضلك. | The bill, please.
+- Je cherche la gare. | أبحث عن المحطة. | I'm looking for the station.
+- Je voudrais un rendez-vous. | أريد موعدًا. | I'd like an appointment.
+> Bonjour docteur, j'ai mal à la tête depuis hier soir. | مرحبًا دكتور، رأسي يؤلمني منذ مساء أمس. | Hello doctor, I've had a headache since last night.
+? – Comment ___ ? – Très bien, merci. | allez-vous / êtes-vous / avez-vous | Comment allez-vous ? | Comment allez-vous ?
+? Il est 12 h 30 : il est midi et ___. | demi / quart / trente | 12:30 = midi et demi. | 12:30 = midi et demi.
+? Allez tout ___, puis tournez à gauche. | droit / droite / près | tout droit = إلى الأمام. | tout droit = straight on.
+? Je voudrais un kilo ___, s'il vous plaît. | de tomates / des tomates / tomates | كمية + de. | A quantity + de.
+? Il fait froid, mets ton ___ ! | manteau / maillot de bain / livre | للبرد: manteau. | For the cold: manteau.
+? J'ai ___ aux dents, je vais chez le dentiste. | mal / malade / besoin | avoir mal à. | avoir mal à.
+? ___, s'il vous plaît ! Nous avons fini de manger. | L'addition / L'entrée / Le menu | بعد الأكل: l'addition. | After the meal: l'addition.
+? Ça te dit de venir ? – Désolé, je ne ___ pas. | peux / peut / pouvoir | je ne peux pas. | je ne peux pas.

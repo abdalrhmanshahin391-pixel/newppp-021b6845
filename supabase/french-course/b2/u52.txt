@@ -1,0 +1,205 @@
+@unit 52 | المناخ والطاقة | Climate and energy
+
+@words W1 | المناخ | The climate
+un gaz à effet de serre | غاز دفيئة | greenhouse gas | Le CO2 est un gaz à effet de serre. | ثاني أكسيد الكربون غاز دفيئة. | CO2 is a greenhouse gas. | 🏭
+la fonte des glaces | ذوبان الجليد | melting of the ice | La fonte des glaces s'accélère. | يتسارع ذوبان الجليد. | The ice is melting faster and faster. | 🧊
+le niveau de la mer | مستوى البحر | sea level | Le niveau de la mer monte. | يرتفع مستوى البحر. | Sea level is rising. | 🌊
+une canicule | موجة حر | heatwave | Une canicule a touché le pays. | ضربت موجة حر البلاد. | A heatwave hit the country. | 🥵
+la biodiversité | التنوع الحيوي | biodiversity | Il faut préserver la biodiversité. | يجب الحفاظ على التنوع الحيوي. | Biodiversity must be preserved. | 🦋
+un écosystème | نظام بيئي | ecosystem | Un lac est un écosystème fragile. | البحيرة نظام بيئي هش. | A lake is a fragile ecosystem. | 🐸
+une catastrophe | كارثة | disaster | On a évité une catastrophe. | تجنبنا كارثة. | We avoided a disaster. | 🌋
+alerter | ينبّه، يحذّر | to alert | Les savants essaient d'alerter le public. | يحاول العلماء تنبيه الناس. | Scientists are trying to alert the public. | 🚨
+s'aggraver | يزداد سوءًا | to get worse | La situation risque de s'aggraver. | قد يزداد الوضع سوءًا. | The situation may get worse. | 📉
+préserver | يحافظ على | to preserve | Nous voulons préserver cette vallée. | نريد الحفاظ على هذا الوادي. | We want to preserve this valley. | 🛡️
+irréversible | لا رجعة فيه | irreversible | Le dommage est irréversible. | الضرر لا رجعة فيه. | The damage is irreversible. | ⛔
+renouvelable | متجدد | renewable | Le vent est une source renouvelable. | الرياح مصدر متجدد. | Wind is a renewable source. | 🌬️
+* Pendant la {canicule}, les écoles ont fermé. | أُغلقت المدارس خلال موجة الحر. | The schools closed during the heatwave.
+* La crise s'est {aggravée} en un an. | ازدادت الأزمة سوءًا خلال سنة. | The crisis got worse within a year.
+* Ces changements sont-ils {irréversibles} ? | هل هذه التغييرات لا رجعة فيها؟ | Are these changes irreversible?
+* Des chercheurs ont {alerté} le gouvernement. | نبّه باحثون الحكومة. | Researchers alerted the government.
+* Les abeilles sont essentielles à l'{écosystème}. | النحل ضروري للنظام البيئي. | Bees are essential to the ecosystem.
+* La tempête a provoqué une {catastrophe}. | تسببت العاصفة بكارثة. | The storm caused a disaster.
+
+@lesson S1 | Prendre part à un débat | المشاركة في نقاش | Taking part in a debate
+intro | نقاش عن المناخ: نأخذ الكلمة، ونردّ على حجة، ونبقى مهذبين. | A debate on climate: taking the floor, answering an argument and staying polite.
+sum | Si je peux intervenir… / Je vous l'accorde, mais… / Là, je ne vous suis plus. | Si je peux intervenir… / Je vous l'accorde, mais… / Là, je ne vous suis plus.
+# Prendre et garder la parole | نأخذ الكلمة ونحتفظ بها | Taking and keeping the floor
+rule | نطلب الكلمة: Si je peux intervenir… J'aimerais rebondir sur ce point. | Asking for the floor: Si je peux intervenir… J'aimerais rebondir sur ce point.
+rule | نحتفظ بها: Laissez-moi terminer. J'y viens. Un instant, je vous prie. | Keeping it: Laissez-moi terminer. J'y viens. Un instant, je vous prie.
+- prendre la parole | يأخذ الكلمة | to take the floor
+- rebondir sur | يعلّق على | to pick up on
+- J'y viens. | سأصل إلى ذلك. | I'm coming to that.
+- Je vous en prie. | تفضّل. | Go ahead.
+- s'écarter du sujet | يخرج عن الموضوع | to stray from the subject
+> J'aimerais rebondir sur ce que vient de dire madame Nasser. | أودّ أن أعلّق على ما قالته السيدة ناصر للتو. | I'd like to pick up on what Ms Nasser has just said.
+> Laissez-moi terminer, ensuite je vous écouterai. | دعني أنهي كلامي ثم أستمع إليك. | Let me finish, and then I'll listen to you.
+? Je voudrais prendre la ___. | parole / mot / discours | العبارة: prendre la parole. | The phrase: prendre la parole.
+? J'aimerais ___ sur votre remarque. | rebondir / rebondis / sauter | العبارة: rebondir sur. | The phrase: rebondir sur.
+? Et le prix ? – J'___ viens tout de suite. | y / en / le | سأصل إليه: j'y viens. | Coming to it: j'y viens.
+? Laissez-moi ___, s'il vous plaît. | terminer / terminez / terminé | laisser + مصدر. | laisser + infinitive.
+? Nous nous ___ du sujet, revenons au climat. | écartons / écoutons / étonnons | نخرج عن الموضوع: s'écarter. | We are straying: s'écarter.
+? – Je peux parler ? – Je vous en ___. | prie / prends / prive | تفضّل: je vous en prie. | Go ahead: je vous en prie.
+# Répondre à un argument | نردّ على حجة | Answering an argument
+rule | نعترف ثم نعارض: Je vous l'accorde, mais… Certes, … ; il n'en reste pas moins que… | Concede, then object: Je vous l'accorde, mais… Certes, … ; il n'en reste pas moins que…
+rule | نطلب توضيحًا: Qu'entendez-vous par là ? Sur quoi vous fondez-vous ? | Ask for clarity: Qu'entendez-vous par là ? Sur quoi vous fondez-vous ?
+- certes… mais… | صحيح... لكن... | admittedly… but…
+- Je vous l'accorde. | أوافقك في هذا. | I grant you that.
+- il n'en reste pas moins que | يبقى مع ذلك أن | the fact remains that
+- Qu'entendez-vous par là ? | ماذا تقصد بذلك؟ | What do you mean by that?
+> Certes, c'est cher, mais ne rien faire coûtera davantage. | صحيح أنه مكلف، لكن عدم فعل شيء سيكلّف أكثر. | Admittedly it's expensive, but doing nothing will cost more.
+> Là, je ne vous suis plus : sur quoi vous fondez-vous ? | هنا لم أعد أفهمك: على ماذا تستند؟ | You've lost me there: what are you basing that on?
+? ___, il y a des progrès, mais ils sont trop lents. | Certes / Sinon / Ainsi | نعترف أولًا: certes… mais. | Conceding first: certes… mais.
+? Vous avez raison sur ce point, je vous l'___. | accorde / accordez / raccorde | العبارة: je vous l'accorde. | The phrase: je vous l'accorde.
+? Qu'___-vous par « énergie propre » ? | entendez / écoutez / attendez | ماذا تقصد: entendre par. | What do you mean: entendre par.
+? Sur ___ vous fondez-vous ? | quoi / que / où | شيء بعد حرف جر: quoi. | A thing after a preposition: quoi.
+? Il n'en ___ pas moins que le temps presse. | reste / restent / rester | العبارة: il n'en reste pas moins que. | The phrase: il n'en reste pas moins que.
+? Là, je ne vous ___ plus. | suis / suit / suivez | suivre مع je: je suis. | suivre with je: je suis.
+
+@words W2 | الطاقة | Energy
+une éolienne | توربين رياح | wind turbine | On installe une éolienne sur la colline. | يركّبون توربين رياح على التلة. | They're putting up a wind turbine on the hill. | 🌬️
+un panneau solaire | لوح شمسي | solar panel | Un panneau solaire couvre le toit. | يغطي لوح شمسي السطح. | A solar panel covers the roof. | ☀️
+le pétrole | النفط | oil | Le pétrole ne durera pas toujours. | لن يدوم النفط إلى الأبد. | Oil won't last for ever. | 🛢️
+le charbon | الفحم | coal | Le charbon pollue beaucoup. | الفحم يلوّث كثيرًا. | Coal causes a lot of pollution. | ⚫
+une centrale nucléaire | محطة نووية | nuclear power station | Une centrale nucléaire se trouve près du fleuve. | توجد محطة نووية قرب النهر. | There's a nuclear power station near the river. | ⚛️
+l'isolation | العزل | insulation | Une bonne isolation réduit la facture. | العزل الجيد يخفّض الفاتورة. | Good insulation cuts the bill. | 🧱
+la consommation | الاستهلاك | consumption | La consommation augmente en hiver. | يزداد الاستهلاك في الشتاء. | Consumption goes up in winter. | 🔌
+la sobriété | الاعتدال في الاستهلاك | moderation, using less | Il défend la sobriété. | يدافع عن الاعتدال في الاستهلاك. | He argues for using less. | 🍃
+alimenter | يزوّد، يغذّي | to supply, to power | Le barrage peut alimenter toute la ville. | يمكن أن يزوّد السد المدينة كلها. | The dam can power the whole town. | 🔋
+épuiser | يستنزف | to use up, to exhaust | Nous allons épuiser les ressources. | سنستنزف الموارد. | We're going to use up the resources. | 🪫
+rejeter | يطلق، يرفض | to emit, to reject | Il ne faut rien rejeter dans la rivière. | يجب ألا نلقي شيئًا في النهر. | Nothing should be dumped in the river. | 🚱
+propre | نظيف | clean | C'est une énergie propre. | هذه طاقة نظيفة. | It's a clean energy. | ✨
+* Ces {éoliennes} {alimentent} trois villages. | تزوّد هذه التوربينات ثلاث قرى. | These wind turbines power three villages.
+* L'usine {rejette} de la fumée noire. | يطلق المصنع دخانًا أسود. | The factory gives off black smoke.
+* Les réserves de {pétrole} sont limitées. | احتياطات النفط محدودة. | Oil reserves are limited.
+* Notre {consommation} d'eau a baissé. | انخفض استهلاكنا للماء. | Our water consumption has gone down.
+* Les {panneaux solaires} coûtent moins cher qu'avant. | الألواح الشمسية أرخص من قبل. | Solar panels cost less than before.
+* Sans {isolation}, la chaleur s'échappe. | من دون عزل تتسرب الحرارة. | Without insulation, the heat escapes.
+
+@lesson G1 | Le futur antérieur | المستقبل المكتمل | The future perfect
+intro | سنكون قد أنهينا قبل الغد: فعل ينتهي قبل نقطة في المستقبل. | We will have finished by tomorrow: an action completed before a point in the future.
+sum | futur de avoir / être + participe: j'aurai fini، je serai parti. quand، dès que، d'ici… | futur of avoir / être + participle: j'aurai fini, je serai parti. quand, dès que, d'ici…
+# Former et employer | نكوّنه ونستعمله | Forming and using it
+rule | avoir أو être في futur + participe: j'aurai fini، elle sera partie. | avoir or être in the futur + participle: j'aurai fini, elle sera partie.
+rule | يكتمل قبل فعل آخر في المستقبل: Quand tu auras mangé, nous sortirons. | It is complete before another future action: Quand tu auras mangé, nous sortirons.
+rule | بعد quand، dès que، une fois que، aussitôt que. | After quand, dès que, une fois que, aussitôt que.
+- j'aurai terminé | أكون قد أنهيت | I will have finished
+- nous serons arrivés | نكون قد وصلنا | we will have arrived
+- dès qu'il aura lu | حالما يكون قد قرأ | as soon as he has read
+- une fois que tu auras signé | بعد أن توقّع | once you've signed
+> Dès que j'aurai reçu la réponse, je t'appellerai. | حالما أستلم الجواب أتصل بك. | As soon as I've had the answer, I'll call you.
+> Quand ils auront construit le barrage, la vallée disparaîtra. | حين يكونون قد بنوا السد سيختفي الوادي. | When they've built the dam, the valley will disappear.
+? Quand tu ___ fini, préviens-moi. | auras / seras / avais | finir مع avoir. | finir takes avoir.
+? Dès qu'elle ___ rentrée, nous dînerons. | sera / aura / serait | rentrer مع être. | rentrer takes être.
+? Une fois que vous ___ compris, ce sera facile. | aurez / avez eu / seriez | futur de avoir + participe. | futur of avoir + participle.
+? Je te prêterai ce livre quand je l'aurai ___. | lu / lire / lis | بعد aurai: participe. | After aurai, a participle.
+? Nous partirons aussitôt que les enfants se ___ levés. | seront / auront / sont | الأفعال الانعكاسية مع être. | Reflexive verbs take être.
+? Ils ___ déjà partis quand tu arriveras. | seront / auront / étaient | partir مع être، في المستقبل. | partir takes être, in the future.
+# D'ici 2050… | بحلول 2050... | By 2050…
+rule | d'ici + زمن = بحلول: D'ici 2050, on aura changé de modèle. | d'ici + time = by: D'ici 2050, on aura changé de modèle.
+rule | يعبّر أيضًا عن الترجيح: Il n'est pas là ? Il aura oublié. = لعله نسي. | It can also express a guess: Il aura oublié = he must have forgotten.
+- d'ici la fin du mois | قبل نهاية الشهر | by the end of the month
+- d'ici là | حتى ذلك الحين | by then, until then
+- à l'horizon 2040 | في أفق 2040 | by around 2040
+- Il aura manqué son bus. | لعل الحافلة فاتته. | He must have missed his bus.
+> D'ici dix ans, ces glaciers auront disparu. | خلال عشر سنوات ستكون هذه الأنهار الجليدية قد اختفت. | Within ten years these glaciers will have disappeared.
+> On se voit samedi ? D'ici là, repose-toi. | نلتقي السبت؟ حتى ذلك الحين ارتح. | See you Saturday? Until then, get some rest.
+? ___ la fin de l'année, nous aurons fini les travaux. | D'ici / Depuis / Il y a | حتى نهاية السنة: d'ici. | By the end of the year: d'ici.
+? D'ici 2040, la ville ___ remplacé tous ses bus. | aura / a / avait | d'ici + المستقبل المكتمل. | d'ici + future perfect.
+? Il n'a pas répondu ; il n'___ pas vu mon message. | aura / a eu / sera | ترجيح: aura vu. | A guess: aura vu.
+? Le rapport sort lundi ; ___ là, pas un mot ! | d'ici / jusqu' / depuis | العبارة: d'ici là. | The phrase: d'ici là.
+? Dans un an, elle ___ devenue pilote. | sera / aura / serait | devenir مع être. | devenir takes être.
+? En 2100, combien d'espèces auront-elles ___ ? | survécu / survivre / survivent | survivre ← survécu. | survivre → survécu.
+
+@lesson G2 | À condition que, à moins que… | بشرط أن، إلا إذا... | Provided that, unless…
+intro | شروط أدق من si: بشرط، إلا إذا، في حال، حتى لو. | Conditions finer than si: provided that, unless, in case, even if.
+sum | à condition que, à moins que, pourvu que + subjonctif. au cas où + conditionnel. en cas de + اسم. | à condition que, à moins que, pourvu que + subjonctif. au cas où + conditional. en cas de + noun.
+# Avec le subjonctif | مع subjonctif | With the subjonctif
+rule | à condition que، à moins que (ne)، pourvu que، en supposant que + subjonctif. | à condition que, à moins que (ne), pourvu que, en supposant que + subjonctif.
+rule | ne بعد à moins que لا تعني النفي: à moins qu'il ne pleuve = إلا إذا أمطرت. | The ne after à moins que isn't a negative: à moins qu'il ne pleuve = unless it rains.
+rule | الفاعل نفسه: à condition de، à moins de + مصدر. | Same subject: à condition de, à moins de + infinitive.
+- à condition qu'il vienne | بشرط أن يأتي | provided he comes
+- à moins qu'il ne pleuve | إلا إذا أمطرت | unless it rains
+- à moins de partir tôt | إلا إذا غادرنا مبكرًا | unless we leave early
+- en supposant que | على فرض أن | assuming that
+> Nous irons à pied, à moins qu'il ne fasse trop chaud. | سنذهب مشيًا إلا إذا كان الجو حارًا جدًا. | We'll walk, unless it's too hot.
+> Le projet marchera à condition que chacun participe. | سينجح المشروع بشرط أن يشارك الجميع. | The project will work provided everyone takes part.
+? J'accepte à condition que tu ___ la vérité. | dises / dis / diras | à condition que + subjonctif. | à condition que + subjonctif.
+? On pique-nique, à moins qu'il ne ___. | pleuve / pleut / pleuvra | à moins que + subjonctif. | à moins que + subjonctif.
+? Tu peux sortir, ___ de rentrer avant minuit. | à condition / en cas / au cas | الفاعل نفسه: à condition de. | Same subject: à condition de.
+? Nous n'y arriverons pas, à ___ de demander de l'aide. | moins / condition / cas | إلا إذا: à moins de. | Unless: à moins de.
+? En supposant qu'il ___ raison, que faire ? | ait / a / aurait | en supposant que + subjonctif. | en supposant que + subjonctif.
+? Prends ma voiture, pourvu que tu me la ___. | rendes / rends / rendras | pourvu que + subjonctif. | pourvu que + subjonctif.
+# Au cas où, en cas de, même si | في حال، في حالة، حتى لو | In case, in the event of, even if
+rule | au cas où + conditionnel: Prends un pull au cas où il ferait froid. | au cas où + conditional: Prends un pull au cas où il ferait froid.
+rule | en cas de + اسم بلا أداة: En cas d'incendie, sortez. | en cas de + noun, no article: En cas d'incendie, sortez.
+rule | sinon = وإلا. sauf si، même si + indicatif. | sinon = otherwise. sauf si, même si + indicative.
+- au cas où | في حال، تحسبًا | in case
+- en cas d'urgence | في حالة الطوارئ | in an emergency
+- sauf si | إلا إذا | except if
+- faute de quoi | وإلا (رسمي) | failing which
+> Garde ce numéro au cas où tu aurais un problème. | احتفظ بهذا الرقم في حال واجهتك مشكلة. | Keep this number in case you have a problem.
+> En cas de canicule, buvez régulièrement. | في حالة موجة الحر اشربوا بانتظام. | In a heatwave, drink regularly.
+? Note l'adresse au cas où tu te ___. | perdrais / perds / perdes | au cas où + conditionnel. | au cas où + conditional.
+? En cas ___ retard, appelez-nous. | de / du / que | en cas de + اسم بلا أداة. | en cas de + noun, no article.
+? Je viendrai, sauf ___ je suis malade. | si / que / où | العبارة: sauf si. | The phrase: sauf si.
+? Agissons, ___ il sera trop tard. | sinon / si / pourvu | وإلا: sinon. | Otherwise: sinon.
+? Même s'il ___ froid, elle nage dehors. | fait / fasse / ferait | même si + indicatif. | même si + indicative.
+? Prends de l'argent, au cas ___ ! | où / que / si | العبارة: au cas où. | The phrase: au cas où.
+
+@lesson R1 | L'île qui éteint ses lampes | الجزيرة التي تطفئ مصابيحها | The island that turns off its lights
+intro | تحقيق عن جزيرة متخيَّلة قررت أن تستغني عن محطتها القديمة. | A report on an invented island that decided to do without its old power station.
+sum | قرأنا كيف تغيّر مجتمع صغير، ورأينا أن التقنية وحدها لا تكفي. | We read how a small community changed, and saw that technology alone isn't enough.
+# Une petite révolution | ثورة صغيرة | A small revolution
+rule | لاحظ الأفعال المستقبلية المكتملة والشروط في النص. | Notice the future perfect and the conditions in the text.
+- une centrale | محطة كهرباء | a power station
+- le fioul | زيت الوقود | fuel oil
+- un compteur | عدّاد | a meter
+- autonome | مكتفٍ ذاتيًا | self-sufficient
+> Sur l'île d'Orven, la vieille centrale au fioul fermera en décembre. | في جزيرة أورفن ستُغلق محطة الفيول القديمة في كانون الأول. | On the island of Orven, the old oil-fired station will close in December.
+> D'ici là, trois éoliennes auront pris le relais. | وحتى ذلك الحين تكون ثلاثة توربينات قد حلّت محلها. | By then, three wind turbines will have taken over.
+> « Le vent, c'est la partie facile, sourit le maire. Le plus dur, c'est nous. » | يبتسم رئيس البلدية: «الرياح هي الجزء السهل. الأصعب هو نحن». | “Wind is the easy part,” smiles the mayor. “The hardest part is us.”
+> Car sans sobriété, le nouveau système ne suffirait pas. | فمن دون اعتدال في الاستهلاك لن يكفي النظام الجديد. | For without using less, the new system wouldn't be enough.
+> Chaque maison a donc reçu un compteur qui devient rouge aux heures chargées. | لذلك استلم كل بيت عدّادًا يصير أحمر في ساعات الذروة. | So every house was given a meter that turns red at busy times.
+> Au début, on en riait. Puis les enfants en ont fait un jeu. | في البداية كان الناس يضحكون منه. ثم جعل منه الأطفال لعبة. | At first people laughed at it. Then the children made it a game.
+> « À moins que le vent ne s'arrête un mois, dit une voisine, nous sommes tranquilles. » | تقول جارة: «إلا إذا توقفت الرياح شهرًا، نحن مرتاحون». | “Unless the wind stops for a month,” says a neighbour, “we're fine.”
+? La vieille centrale fonctionnait ___. | au fioul / au charbon / au vent | la vieille centrale au fioul. | la vieille centrale au fioul.
+? Elle fermera ___. | en décembre / l'an prochain / dans dix ans | fermera en décembre. | fermera en décembre.
+? Pour le maire, le plus difficile, ce sont ___. | les habitudes des gens / les éoliennes / les travaux | Le plus dur, c'est nous. | Le plus dur, c'est nous.
+? Le compteur devient rouge quand ___. | on consomme trop / il n'y a pas de vent / il est cassé | aux heures chargées. | aux heures chargées.
+? Les enfants ont transformé le compteur en ___. | jeu / lampe / horloge | en ont fait un jeu. | en ont fait un jeu.
+? La voisine est plutôt ___. | rassurée / inquiète / en colère | nous sommes tranquilles. | nous sommes tranquilles.
+# Le sens des petits mots | معنى الكلمات الصغيرة | The meaning of small words
+rule | car = لأن. donc = لذلك. d'ici là = حتى ذلك الحين. | car = for, because. donc = so. d'ici là = by then.
+rule | prendre le relais = يحل محل. en faire un jeu = يجعل منه لعبة. | prendre le relais = to take over. en faire un jeu = to make a game of it.
+- prendre le relais | يتولى المهمة بعده | to take over
+- aux heures de pointe | في ساعات الذروة | at peak times
+- rire de | يضحك من | to laugh at
+- suffire | يكفي | to be enough
+> Repose-toi, je prends le relais. | ارتح، أنا أتولى الأمر. | Have a rest, I'll take over.
+> Une seule éolienne ne suffirait pas. | توربين واحد لا يكفي. | A single wind turbine wouldn't be enough.
+? Va dormir, Sami prendra le ___. | relais / retard / rôle | العبارة: prendre le relais. | The phrase: prendre le relais.
+? Le métro est plein aux heures de ___. | pointe / point / pause | العبارة: heures de pointe. | The phrase: heures de pointe.
+? C'était une dispute, ils ___ ont fait une blague. | en / y / le | en faire quelque chose: en. | en faire quelque chose: en.
+? Deux jours ne ___ pas pour tout visiter. | suffisent / suffit / suffire | الفاعل deux jours. | The subject is deux jours.
+? Ne ris pas ___ lui ! | de / à / en | rire de quelqu'un. | rire de quelqu'un.
+
+@lesson Q1 | Révision : unité 52 | مراجعة الوحدة 52 | Review: unit 52
+intro | مراجعة المناخ والطاقة والمستقبل المكتمل والشروط. | Review of climate, energy, the future perfect and conditions.
+sum | راجعنا الوحدة 52. التالي: الصحة والمجتمع. | Unit 52 reviewed. Next: health and society.
+words
+# Demain, si… | غدًا، إذا... | Tomorrow, if…
+rule | d'ici + زمن + futur antérieur. à moins que + subjonctif. au cas où + conditionnel. | d'ici + time + future perfect. à moins que + subjonctif. au cas où + conditional.
+- avant qu'il ne soit trop tard | قبل فوات الأوان | before it's too late
+- une fois terminé | بعد الانتهاء | once finished
+- quoi qu'il arrive | مهما حدث | whatever happens
+- tôt ou tard | عاجلًا أم آجلًا | sooner or later
+> Quoi qu'il arrive, nous aurons essayé. | مهما حدث نكون قد حاولنا. | Whatever happens, we will have tried.
+> Il faut agir avant qu'il ne soit trop tard. | يجب أن نعمل قبل فوات الأوان. | We must act before it's too late.
+? Quand vous ___ lu ce texte, répondez aux questions. | aurez / avez eu / serez | futur antérieur: aurez lu. | Future perfect: aurez lu.
+? Le vent et le soleil sont des énergies ___. | renouvelables / irréversibles / épuisées | لا تنفد: renouvelables. | They don't run out: renouvelables.
+? Prends une lampe au cas où il n'y ___ pas de lumière. | aurait / a / ait | au cas où + conditionnel. | au cas où + conditional.
+? Quarante degrés pendant dix jours : quelle ___ ! | canicule / inondation / isolation | حر شديد: canicule. | Extreme heat: canicule.
+? Il viendra, à moins que son train ne ___ annulé. | soit / est / sera | à moins que + subjonctif. | à moins que + subjonctif.
+? En 2060, le lac ___ disparu. | aura / sera / aurait | disparaître مع avoir، futur antérieur. | disparaître takes avoir, future perfect.
+? ___ cas d'accident, composez ce numéro. | En / Au / Dans | العبارة: en cas de. | The phrase: en cas de.
+? Sans action, la situation va s'___. | aggraver / alimenter / alerter | تزداد سوءًا: s'aggraver. | Get worse: s'aggraver.

@@ -1,0 +1,203 @@
+@unit 16 | السفر والذكريات | Travel and memories
+
+@words W1 | السفر | Travel
+un voyage | رحلة، سفر | trip | C'est un voyage de dix jours. | هذه رحلة عشرة أيام. | It's a ten-day trip. | 🧳
+les vacances | العطلة | holidays | Les vacances commencent demain. | العطلة تبدأ غدًا. | The holidays start tomorrow. | 🏝️
+un passeport | جواز سفر | passport | Vous avez un passeport ? | هل عندك جواز سفر؟ | Do you have a passport? | 🛂
+une valise | حقيبة سفر | suitcase | Elle prépare une valise. | تجهّز حقيبة سفر. | She's packing a suitcase. | 💼
+un aéroport | مطار | airport | Il y a un aéroport près d'ici. | يوجد مطار قريب من هنا. | There's an airport near here. | 🛬
+un hôtel | فندق | hotel | On cherche un hôtel calme. | نبحث عن فندق هادئ. | We're looking for a quiet hotel. | 🏨
+une réservation | حجز | booking | J'ai une réservation pour deux nuits. | عندي حجز لليلتين. | I have a booking for two nights. | 📝
+un touriste | سائح | tourist | Un touriste demande son chemin. | سائح يسأل عن الطريق. | A tourist is asking the way. | 📸
+la mer | البحر | sea | La mer est calme ce matin. | البحر هادئ هذا الصباح. | The sea is calm this morning. | 🌊
+la montagne | الجبل | mountain | La montagne est belle en hiver. | الجبل جميل في الشتاء. | The mountain is beautiful in winter. | ⛰️
+le désert | الصحراء | desert | On dort dans le désert. | ننام في الصحراء. | We sleep in the desert. | 🏜️
+un souvenir | تذكار، ذكرى | souvenir, memory | C'est un souvenir de Pétra. | هذا تذكار من البتراء. | It's a souvenir from Petra. | 🎁
+* J'ai perdu mon {passeport} à l'aéroport. | أضعت جواز سفري في المطار. | I lost my passport at the airport.
+* Nous avons dormi dans un petit {hôtel}. | نمنا في فندق صغير. | We slept in a small hotel.
+* Ma {valise} est trop lourde. | حقيبتي ثقيلة جدًا. | My suitcase is too heavy.
+* Bon {voyage} ! | رحلة سعيدة! | Have a good trip!
+* On a passé nos {vacances} à la mer. | أمضينا عطلتنا على البحر. | We spent our holidays by the sea.
+* Le Wadi Rum est un {désert} magnifique. | وادي رم صحراء رائعة. | Wadi Rum is a magnificent desert.
+
+@lesson S1 | À l'hôtel | في الفندق | At the hotel
+intro | نحجز غرفة، ونسأل عن السعر والفطور، ونذكر مشكلة. | We book a room, ask about the price and breakfast, and mention a problem.
+sum | Je voudrais une chambre pour deux nuits. Le petit-déjeuner est compris ? | Je voudrais une chambre pour deux nuits. Le petit-déjeuner est compris ?
+# Je voudrais une chambre | أريد غرفة | I'd like a room
+rule | الحجز: Je voudrais une chambre pour deux personnes، pour trois nuits. | Booking: Je voudrais une chambre pour deux personnes, pour trois nuits.
+rule | نسأل: C'est combien par nuit ? / Le petit-déjeuner est compris ? | We ask: C'est combien par nuit ? / Le petit-déjeuner est compris ?
+- une chambre simple | غرفة مفردة | a single room
+- une chambre double | غرفة مزدوجة | a double room
+- avec salle de bains | مع حمام | with a bathroom
+- C'est complet. | لا توجد غرف. | We're full.
+- la clé de la chambre | مفتاح الغرفة | the room key
+> Bonjour, j'ai réservé une chambre au nom de Haddad. | مرحبًا، حجزت غرفة باسم حداد. | Hello, I've booked a room in the name of Haddad.
+> C'est soixante euros par nuit, petit-déjeuner compris. | ستون يورو لليلة مع الفطور. | It's sixty euros a night, breakfast included.
+? Je voudrais une chambre ___ deux nuits. | pour / par / depuis | المدة في الحجز: pour. | The length of the booking: pour.
+? C'est combien ___ nuit ? | par / pour / dans | par nuit. | par nuit.
+? Le petit-déjeuner est ___ ? | compris / fermé / occupé | مشمول: compris. | Included: compris.
+? J'ai une réservation au ___ de Haddad. | nom / prénom / numéro | au nom de = باسم. | au nom de = in the name of.
+? Désolé, l'hôtel est ___ ce soir. | complet / compris / double | لا غرف: complet. | No rooms left: complet.
+? Voici la ___ de votre chambre. | clé / valise / nuit | نفتح الغرفة بـ la clé. | We open a room with la clé.
+# Il y a un problème | توجد مشكلة | There is a problem
+rule | ne marche pas = لا يعمل: La douche ne marche pas. | ne marche pas = doesn't work: La douche ne marche pas.
+rule | Il n'y a pas de + اسم: Il n'y a pas de serviettes. | Il n'y a pas de + noun: Il n'y a pas de serviettes.
+- La télé ne marche pas. | التلفاز لا يعمل. | The TV doesn't work.
+- Il n'y a pas d'eau chaude. | لا يوجد ماء ساخن. | There's no hot water.
+- Il y a trop de bruit. | توجد ضجة كثيرة. | There's too much noise.
+- Je peux changer de chambre ? | هل يمكنني تغيير الغرفة؟ | Can I change rooms?
+> Excusez-moi, la clé ne marche pas. | عفوًا، المفتاح لا يعمل. | Excuse me, the key doesn't work.
+> Il n'y a pas de serviettes dans la salle de bains. | لا توجد مناشف في الحمام. | There are no towels in the bathroom.
+? La douche ne ___ pas. | marche / marches / marcher | la douche marche. | la douche marche.
+? Il n'y a pas ___. | d'eau chaude / de l'eau chaude / l'eau chaude | pas de، وقبل حرف علة pas d'. | pas de, and before a vowel pas d'.
+? Il y a trop ___ bruit la nuit. | de / du / des | trop de. | trop de.
+? Je peux ___ de chambre ? | changer / change / changé | بعد pouvoir مصدر. | After pouvoir, an infinitive.
+? Il n'y a pas ___ lampe près du lit. | de / une / la | pas de. | pas de.
+? Je voudrais une ___ propre, s'il vous plaît. | serviette / télé / nuit | للحمام: une serviette. | For the bathroom: une serviette.
+
+@words W2 | الحركة والتنقل | Coming and going
+aller | يذهب | to go | On peut aller à pied. | يمكننا الذهاب مشيًا. | We can go on foot. | ➡️
+venir | يأتي | to come | Tu veux venir avec moi ? | هل تريد أن تأتي معي؟ | Do you want to come with me? | ⬅️
+entrer | يدخل | to go in | Vous pouvez entrer. | يمكنكم الدخول. | You can come in. | 🚪
+sortir | يخرج | to go out | J'aime sortir le soir. | أحب الخروج مساءً. | I like going out in the evening. | 🚶
+monter | يصعد | to go up | Il faut monter au troisième étage. | يجب الصعود إلى الطابق الثالث. | You have to go up to the third floor. | ⬆️
+tomber | يقع، يسقط | to fall | Attention, tu vas tomber ! | انتبه، ستقع! | Careful, you're going to fall! | 🤕
+rester | يبقى | to stay | Je veux rester ici. | أريد أن أبقى هنا. | I want to stay here. | 📍
+retourner | يعود إلى مكان | to go back | Je veux retourner à Paris. | أريد العودة إلى باريس. | I want to go back to Paris. | 🔁
+naître | يولد | to be born | Le bébé va naître en mai. | سيولد الطفل في أيار. | The baby will be born in May. | 👶
+mourir | يموت | to die | Sans eau, la plante va mourir. | بدون ماء ستموت النبتة. | Without water the plant will die. | 🥀
+passer | يمرّ | to go by, to drop in | Je vais passer chez toi. | سأمرّ عليك. | I'll drop by your place. | 🏃
+un trajet | مشوار، مسافة الطريق | journey | C'est un trajet de deux heures. | هذا طريق ساعتين. | It's a two-hour journey. | 🛣️
+* Elle est {née} à Lyon en 1998. | وُلدت في ليون سنة 1998. | She was born in Lyon in 1998.
+* Je suis {resté} à la maison hier. | بقيت في البيت أمس. | I stayed at home yesterday.
+* Il est {tombé} dans la rue. | وقع في الشارع. | He fell in the street.
+* Nous sommes {arrivés} à midi. | وصلنا عند الظهر. | We arrived at noon.
+* Ils sont {montés} dans le bus. | صعدوا إلى الحافلة. | They got on the bus.
+* Tu es {allée} en France, Rana ? | هل ذهبتِ إلى فرنسا يا رنا؟ | Have you been to France, Rana?
+
+@lesson G1 | Le passé composé avec être | الماضي مع être | The passé composé with être
+intro | أفعال قليلة، أكثرها حركة، تأخذ être بدل avoir. ومعها صيغة الماضي تتبع الفاعل. | A small group of verbs, mostly movement, take être instead of avoir. Their participle agrees with the subject.
+sum | je suis allé(e)، elle est partie، ils sont venus. مع être نضيف e للمؤنث وs للجمع. | je suis allé(e), elle est partie, ils sont venus. With être add e for feminine and s for plural.
+# Je suis allé à Aqaba. | ذهبت إلى العقبة | I went to Aqaba
+rule | مع être: aller، venir، arriver، partir، entrer، sortir، monter، descendre، tomber، rester، naître، mourir. | With être: aller, venir, arriver, partir, entrer, sortir, monter, descendre, tomber, rester, naître, mourir.
+rule | صيغ شاذة: venir ← venu، naître ← né، mourir ← mort. | Irregular: venir → venu, naître → né, mourir → mort.
+- je suis allé | ذهبت (رجل) | I went (man)
+- je suis allée | ذهبت (امرأة) | I went (woman)
+- il est venu | هو جاء | he came
+- elle est partie | هي غادرت | she left
+- ils sont arrivés | هم وصلوا | they arrived
+- elles sont restées | هنّ بقين | they stayed (women)
+> Mon père est né à Salt en 1970. | وُلد أبي في السلط سنة 1970. | My father was born in Salt in 1970.
+> Elles sont sorties avec des amies. | خرجن مع صديقات. | They went out with friends.
+? Il ___ parti à six heures. | est / a / es | partir مع être. | partir takes être.
+? Elle est ___ hier. | arrivée / arrivé / arrivés | elle: + e. | elle: + e.
+? Nous ___ allés au cinéma. | sommes / avons / êtes | aller مع être. | aller takes être.
+? Mes sœurs sont ___ à la maison. | restées / restés / resté | مؤنث جمع: + es. | Feminine plural: + es.
+? Victor Hugo est ___ en 1802. | né / naît / nu | naître ← né. | naître → né.
+? Tu ___ venu en bus ? | es / as / est | tu es venu. | tu es venu.
+# Je me suis levé, j'ai mangé | المنعكسة مع être، والباقي مع avoir | Reflexives take être, the rest avoir
+rule | كل الأفعال المنعكسة مع être: Je me suis levé tôt. Elle s'est couchée tard. | All reflexive verbs take être: Je me suis levé tôt. Elle s'est couchée tard.
+rule | باقي الأفعال مع avoir: J'ai mangé، j'ai dormi، j'ai marché. | All other verbs take avoir: J'ai mangé, j'ai dormi, j'ai marché.
+- Je me suis réveillé. | استيقظت. | I woke up.
+- Elle s'est habillée. | لبست ثيابها. | She got dressed.
+- On s'est bien amusés. | استمتعنا كثيرًا. | We had a lot of fun.
+- J'ai marché deux heures. | مشيت ساعتين. | I walked for two hours.
+> Je me suis couché à une heure du matin. | نمت في الواحدة صباحًا. | I went to bed at one in the morning.
+> Nous nous sommes promenés sur la plage. | تمشّينا على الشاطئ. | We walked on the beach.
+? Je me ___ levé à sept heures. | suis / ai / es | المنعكس مع être. | Reflexives take être.
+? Elle ___ couchée tôt. | s'est / s'a / se | المنعكس مع être: elle s'est. | Reflexives take être: elle s'est.
+? Nous ___ marché longtemps. | avons / sommes / ont | marcher مع avoir. | marcher takes avoir.
+? Ils se sont ___ à la fête. | amusés / amusé / amuser | ils: + s. | ils: + s.
+? Tu ___ réveillé tard ? | t'es / t'as / s'est | tu t'es réveillé. | tu t'es réveillé.
+? Hier, ___ dormi dix heures. | j'ai / je suis / j'es | dormir مع avoir. | dormir takes avoir.
+
+@lesson G2 | Questions et négations au passé | السؤال والنفي في الماضي | Questions and negatives in the past
+intro | نجمع avoir وêtre في أسئلة ونفي، ونجيب بـ jamais وrien وpas encore. | We combine avoir and être in questions and negatives, and answer with jamais, rien and pas encore.
+sum | Tu es déjà allé à Paris ? – Non, je ne suis jamais allé à Paris. | Tu es déjà allé à Paris ? – Non, je ne suis jamais allé à Paris.
+# Quand est-ce que tu es parti ? | متى سافرت؟ | When did you leave?
+rule | كلمة السؤال + est-ce que + جملة: Où est-ce que vous êtes allés ? | Question word + est-ce que + sentence: Où est-ce que vous êtes allés ?
+rule | في الكلام اليومي: Tu es parti quand ? Vous êtes allés où ? | In everyday speech: Tu es parti quand ? Vous êtes allés où ?
+- Où est-ce que tu es allé ? | أين ذهبت؟ | Where did you go?
+- Avec qui ? | مع من؟ | Who with?
+- Comment est-ce que vous êtes venus ? | كيف جئتم؟ | How did you come?
+- Pourquoi est-ce qu'elle est partie ? | لماذا غادرت؟ | Why did she leave?
+> Quand est-ce que vous êtes arrivés ? – Hier soir. | متى وصلتم؟ – مساء أمس. | When did you arrive? – Last night.
+> Qu'est-ce que tu as vu à Pétra ? | ماذا رأيت في البتراء؟ | What did you see in Petra?
+? ___ est-ce que tu es allé ? – À Rome. | Où / Quand / Qui | المكان: où. | A place: où.
+? ___ est-ce que vous êtes partis ? – Lundi. | Quand / Où / Comment | الوقت: quand. | A time: quand.
+? ___ est-ce qu'ils sont venus ? – En train. | Comment / Pourquoi / Quand | الوسيلة: comment. | The means: comment.
+? Avec ___ est-ce que tu as voyagé ? – Avec Nour. | qui / que / quoi | شخص: qui. | A person: qui.
+? Qu'est-ce que vous ___ visité ? | avez / êtes / allez | visiter مع avoir. | visiter takes avoir.
+? Pourquoi est-ce qu'elle ___ tombée ? | est / a / s'est | tomber مع être. | tomber takes être.
+# Je ne suis jamais allé… | لم أذهب قط... | I've never been…
+rule | ne … jamais (أبدًا)، ne … rien (لا شيء)، ne … pas encore (ليس بعد). | ne … jamais (never), ne … rien (nothing), ne … pas encore (not yet).
+rule | مكانها قبل صيغة الماضي: Je n'ai rien mangé. Il n'est jamais venu. | They go before the participle: Je n'ai rien mangé. Il n'est jamais venu.
+- Je n'ai rien vu. | لم أرَ شيئًا. | I didn't see anything.
+- Il n'est jamais venu. | لم يأتِ قط. | He has never come.
+- Ils ne sont pas encore arrivés. | لم يصلوا بعد. | They haven't arrived yet.
+- Elle n'est pas sortie. | لم تخرج. | She didn't go out.
+> Je ne suis jamais allé au Canada. | لم أذهب قط إلى كندا. | I've never been to Canada.
+> Nous n'avons rien acheté, tout était trop cher. | لم نشترِ شيئًا، كل شيء كان غاليًا. | We didn't buy anything, everything was too expensive.
+? Je n'ai ___ mangé ce matin. J'ai faim ! | rien / jamais / déjà | لا شيء: rien. | Nothing: rien.
+? Il ___ jamais allé en France. | n'est / n'a / n'ont | aller مع être: n'est jamais. | aller takes être: n'est jamais.
+? Le bus n'est pas ___ arrivé. | encore / déjà / rien | pas encore = ليس بعد. | pas encore = not yet.
+? Elle ne ___ pas levée tôt. | s'est / s'a / est | se lever مع être. | se lever takes être.
+? Tu n'as ___ vu la mer ? Jamais ? | jamais / rien / déjà | الجواب Jamais: jamais. | The answer is Jamais: jamais.
+? Nous ne ___ pas sortis hier. | sommes / avons / êtes | sortir مع être. | sortir takes être.
+
+@lesson R1 | Lecture : Une nuit au Wadi Rum | نص للقراءة: ليلة في وادي رم | Reading: A night in Wadi Rum
+intro | إيما تكتب في دفتر سفرها عن أول ليلة لها في الصحراء. | Emma writes in her travel notebook about her first night in the desert.
+sum | فهمنا يوميات سفر، وصرنا نستعمل être وavoir في القصة نفسها. | We understood a travel diary and can use être and avoir in the same story.
+# Le carnet d'Emma | دفتر إيما | Emma's notebook
+rule | اقرأ وارسم جدولين: أفعال مع avoir وأفعال مع être. | Read and make two columns: verbs with avoir, verbs with être.
+- une tente | خيمة | a tent
+- une étoile | نجمة | a star
+- un chameau | جمل | a camel
+- le sable | الرمل | the sand
+> Mardi. Nous sommes partis d'Amman à sept heures. Le trajet a duré quatre heures. | الثلاثاء. غادرنا عمّان في السابعة. استغرق الطريق أربع ساعات. | Tuesday. We left Amman at seven. The journey took four hours.
+> Notre guide, Salem, est venu avec deux chameaux. | مرشدنا سالم جاء مع جملين. | Our guide, Salem, came with two camels.
+> Je suis montée sur le premier… et je suis tombée dans le sable ! Tout le monde a ri. | ركبت الأول... ووقعت في الرمل! ضحك الجميع. | I got on the first one… and fell in the sand! Everyone laughed.
+> Le soir, on a mangé du riz et du poulet autour du feu. | مساءً أكلنا الأرز والدجاج حول النار. | In the evening we ate rice and chicken around the fire.
+> Je ne suis pas restée dans la tente : j'ai dormi dehors, sous les étoiles. | لم أبقَ في الخيمة: نمت في الخارج تحت النجوم. | I didn't stay in the tent: I slept outside, under the stars.
+> Je n'ai jamais vu un ciel comme ça. | لم أرَ قط سماءً كهذه. | I've never seen a sky like that.
+? Le trajet a duré ___ heures. | quatre / sept / deux | Le trajet a duré quatre heures. | Le trajet a duré quatre heures.
+? Salem est ___. | le guide / le frère d'Emma / un chauffeur de bus | Notre guide, Salem. | Notre guide, Salem.
+? Emma est tombée ___. | du chameau / de la tente / du bus | Je suis montée… et je suis tombée. | Je suis montée… et je suis tombée.
+? Le soir, ils ont mangé ___. | du riz et du poulet / du poisson / une soupe | du riz et du poulet. | du riz et du poulet.
+? Emma a dormi ___. | dehors / dans la tente / à l'hôtel | j'ai dormi dehors. | j'ai dormi dehors.
+? Emma a aimé ___. | le ciel / le bruit / l'hôtel | Je n'ai jamais vu un ciel comme ça. | Je n'ai jamais vu un ciel comme ça.
+# être ou avoir ? | être أم avoir؟ | être or avoir?
+rule | هي تكتب montée، tombée، restée بـ e لأنها امرأة. | She writes montée, tombée, restée with e because she is a woman.
+rule | dehors (في الخارج) عكس dedans (في الداخل). | dehors (outside) is the opposite of dedans (inside).
+- autour du feu | حول النار | around the fire
+- tout le monde | الجميع | everyone
+- dehors | في الخارج | outside
+- comme ça | هكذا، مثل هذا | like that
+> Tout le monde est arrivé à l'heure. | وصل الجميع في الموعد. | Everyone arrived on time.
+> Claire est rentrée et elle a téléphoné à sa mère. | عادت كلير واتصلت بأمها. | Claire went home and phoned her mother.
+? Le trajet ___ duré deux heures. | a / est / s'est | durer مع avoir. | durer takes avoir.
+? Tout le monde ___ ri. | a / ont / est | tout le monde + مفرد: a. | tout le monde + singular: a.
+? Lina est ___ du bus. | descendue / descendu / descendus | elle: + e. | elle: + e.
+? Il fait beau, on mange ___ ! | dehors / dedans / dessous | الجو جميل: في الخارج. | Nice weather: outside.
+? Omar et Paul sont ___ à pied. | venus / venues / venu | مذكر جمع: + s. | Masculine plural: + s.
+
+@lesson Q1 | Révision : unité 16 | مراجعة الوحدة 16 | Review: unit 16
+intro | مراجعة السفر والفندق، والماضي مع être ومع avoir. | Review of travel, the hotel, and the past with être and avoir.
+sum | راجعنا الوحدة 16. التالي: خطط المستقبل القريب. | Unit 16 reviewed. Next: plans for the near future.
+words
+# Je suis allé, j'ai vu | ذهبت ورأيت | I went, I saw
+rule | الحركة والمنعكسة مع être، والباقي مع avoir. مع être: e للمؤنث، s للجمع. | Movement and reflexives with être, the rest with avoir. With être: e for feminine, s for plural.
+- Nous sommes rentrés tard. | عدنا متأخرين. | We came home late.
+- Elle a pris l'avion. | ركبت الطائرة. | She took the plane.
+- Il s'est reposé. | ارتاح. | He rested.
+- Je n'ai rien dit. | لم أقل شيئًا. | I said nothing.
+> Ma sœur est allée à l'aéroport et elle a attendu deux heures. | ذهبت أختي إلى المطار وانتظرت ساعتين. | My sister went to the airport and waited for two hours.
+> Où est-ce que vous avez passé vos vacances ? | أين أمضيتم عطلتكم؟ | Where did you spend your holidays?
+? Ils ___ partis sans leurs valises ! | sont / ont / font | partir مع être. | partir takes être.
+? Elle ___ perdu son passeport. | a / est / s'est | perdre مع avoir. | perdre takes avoir.
+? Emma est ___ à Marseille. | née / né / nées | مؤنث: née. | Feminine: née.
+? Je ne suis ___ allé à Rome. Pas encore ! | jamais / rien / déjà | لم أذهب قط: jamais. | Never: jamais.
+? Vous ___ couchés à quelle heure ? | vous êtes / vous avez / êtes | المنعكس: vous vous êtes. | Reflexive: vous vous êtes.
+? Je voudrais une chambre ___ trois nuits. | pour / par / depuis | المدة في الحجز: pour. | Length of the booking: pour.
+? La télé ne ___ pas, monsieur. | marche / fait / prend | لا يعمل: ne marche pas. | Doesn't work: ne marche pas.
+? Mes cousines sont ___ hier. | arrivées / arrivés / arrivé | مؤنث جمع. | Feminine plural.

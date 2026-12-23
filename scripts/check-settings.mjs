@@ -77,7 +77,7 @@ const bundle = await build({
             };
           if (path.endsWith("legacy-client"))
             return {
-              contents: `export const supabase={from(){let field,value,payload;const chain={select(){return chain},eq(f,v){field=f;value=v;return chain},neq(){return chain},maybeSingle:async()=>({data:field==='username'&&value==='taken'?{id:'someone-else'}:null,error:null}),upsert:async data=>{if(window.qaData.saveFailed)return {error:{message:'offline failure'}};window.qaData.profile={...window.qaData.profile,...data};return {error:null}},update(data){payload=data;return chain},single:async()=>{window.qaData.profile={...window.qaData.profile,...payload};return {data:{id:window.qaData.user.id},error:null}}};return chain},auth:{updateUser:async data=>{window.qaData.authCalls++;return data.current_password==='wrong'?{error:{message:'current password incorrect'}}:{error:null}}}};`,
+              contents: `export const supabase={from(){let field,value,payload;const chain={select(){return chain},eq(f,v){field=f;value=v;return chain},neq(){return chain},maybeSingle:async()=>({data:field==='username'&&value==='taken'?{id:'someone-else'}:null,error:null}),upsert:async data=>{if(window.qaData.saveFailed)return {error:{message:'offline failure'}};window.qaData.profile={...window.qaData.profile,...data};return {error:null}},update(data){payload=data;return chain},single:async()=>{window.qaData.profile={...window.qaData.profile,...payload};return {data:{id:window.qaData.user.id},error:null}}};return chain},auth:{resetPasswordForEmail:async(email,options)=>{(window.qaData.resetCalls||(window.qaData.resetCalls=[])).push({email,redirectTo:options&&options.redirectTo});return {error:null}},updateUser:async data=>{window.qaData.authCalls++;return data.current_password==='wrong'?{error:{message:'current password incorrect'}}:{error:null}}}};`,
             };
           const names = [
             "myPlanUsage",
@@ -222,10 +222,21 @@ async function section(page, key, lang = "en") {
 async function screenshot(page, name) {
   await page.evaluate(() => document.fonts.ready);
   await page.screenshot({ path: resolve(out, engine + "-" + name + ".png"), fullPage: true });
+  // Small copies of a few sections in the job log (PRINT_PREVIEW=1), for readers who can't
+  // download the artifact.
+  if (
+    process.env.PRINT_PREVIEW &&
+    /-(languages|usage|security|reset-sent)$/.test(name) &&
+    engine === "chromium"
+  ) {
+    const jpg = await page.screenshot({ type: "jpeg", quality: 60, fullPage: true });
+    console.log(`PREVIEW ${name} ${jpg.toString("base64")}`);
+  }
 }
 try {
   for (const width of [390, 768, 1280])
-    for (const lang of ["en", "ar"]) {
+    // The site is always in English (no site-language switch since Dec 20 2026).
+    for (const lang of ["en"]) {
       const page = await browser.newPage({
         viewport: { width, height: 900 },
         reducedMotion: "reduce",
@@ -240,7 +251,7 @@ try {
       await page.locator("#settings-name").waitFor();
       for (const key of Object.keys(names)) {
         if (key !== "account") await section(page, key, lang);
-        if (key === "security" && lang === "ar") {
+        if (key === "security") {
           const input = page.locator("#settings-current-password");
           const control = page.locator(".settings-password").first().getByRole("button");
           await input.fill("fixture-visible-password");
@@ -294,6 +305,9 @@ try {
   assert.match(page.url(), /settings\?section=account/);
   await page.locator("#settings-name").fill("Unsaved draft");
   await section(page, "usage");
+  // Only Uzywa's own allowances: call time and Emith requests, none of the old study meters.
+  assert.equal(await page.locator(".settings-usage-row").count(), 2);
+  assert.equal(await page.getByText("Flashcards", { exact: true }).count(), 0);
   await section(page, "account");
   assert.equal(await page.locator("#settings-name").inputValue(), "Unsaved draft");
   await page.getByRole("link", { name: "Back to site", exact: true }).click();
@@ -321,6 +335,15 @@ try {
   await page.getByRole("button", { name: "Change password", exact: true }).click();
   await page.getByRole("status").filter({ hasText: "Your password has been changed." }).waitFor();
   assert.equal(await page.locator("#settings-new-password").inputValue(), "");
+  // Forgot your password? emails the account's own reset link and stays on Settings.
+  await page.getByRole("button", { name: "Forgot your password?", exact: true }).click();
+  await page.getByRole("status").filter({ hasText: "We sent a reset link to" }).waitFor();
+  assert.match(page.url(), /settings/);
+  const resets = await page.evaluate(() => window.qaData.resetCalls);
+  assert.equal(resets.length, 1);
+  assert.equal(resets[0].email, "laith@example.com");
+  assert.match(resets[0].redirectTo, /\/reset-password$/);
+  await screenshot(page, "en-1280-reset-sent");
   await section(page, "billing");
   await page.evaluate(() => {
     window.qaData.billingFailure = "provider_failed";
@@ -372,32 +395,32 @@ try {
   await screenshot(free, "free-empty");
   await free.close();
   const failure = await browser.newPage();
-  await failure.goto(origin + "/settings?section=usage&scenario=error");
+  await failure.goto(origin + "/settings?section=plan&scenario=error");
   await failure.getByRole("alert").waitFor();
   await screenshot(failure, "error");
   await failure.evaluate(() => {
     window.qaData.fail = [];
   });
   await failure.getByRole("button", { name: "Try again", exact: true }).click();
-  await failure.locator(".settings-usage-row").first().waitFor();
+  await failure.locator(".settings-plan-card").waitFor();
   await failure.close();
   const loading = await browser.newPage();
-  await loading.goto(origin + "/settings?section=usage&scenario=loading");
+  await loading.goto(origin + "/settings?section=plan&scenario=loading");
   await loading.locator(".settings-loading").waitFor();
-  assert.equal(await loading.locator(".settings-usage-row").count(), 0);
+  assert.equal(await loading.locator(".settings-plan-card").count(), 0);
   await screenshot(loading, "loading");
   await loading.close();
   const long = await browser.newPage({
     viewport: { width: 390, height: 900 },
     reducedMotion: "reduce",
   });
-  await long.goto(origin + "/settings?section=plan&scenario=long&lang=ar");
+  await long.goto(origin + "/settings?section=plan&scenario=long&lang=en");
   await long.locator(".settings-plan-card").waitFor();
   assert.equal(
     await long.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
     false,
   );
-  await screenshot(long, "long-ar");
+  await screenshot(long, "long");
   await long.close();
   const signedOut = await browser.newPage();
   await signedOut.goto(origin + "/settings?section=billing&scenario=signedout");

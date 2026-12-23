@@ -1,0 +1,207 @@
+@unit 50 | العلم والبحث | Science and research
+
+@words W1 | في المختبر | In the laboratory
+un chercheur | باحث | researcher | C'est un chercheur connu dans son domaine. | هو باحث معروف في مجاله. | He's a well-known researcher in his field. | 👨‍🔬
+un laboratoire | مختبر | laboratory | Elle dirige un laboratoire à Lille. | تدير مختبرًا في ليل. | She runs a laboratory in Lille. | 🧪
+une hypothèse | فرضية | hypothesis | Ce n'est qu'une hypothèse. | هذه مجرد فرضية. | It's only a hypothesis. | 💭
+une donnée | معطى، بيان | piece of data | Il manque une donnée importante. | ينقص معطى مهم. | An important piece of data is missing. | 🔢
+un échantillon | عيّنة | sample | On prélève un échantillon d'eau. | تؤخذ عيّنة من الماء. | A water sample is taken. | 🧫
+un microscope | مجهر | microscope | On voit mieux avec un microscope. | نرى أفضل بالمجهر. | You see better with a microscope. | 🔬
+une théorie | نظرية | theory | Il a une théorie sur tout. | عنده نظرية عن كل شيء. | He has a theory about everything. | 📐
+prouver | يُثبت | to prove | Il faut prouver ce que tu dis. | يجب أن تُثبت ما تقول. | You have to prove what you say. | ✅
+mesurer | يقيس | to measure | On va mesurer la température du sol. | سنقيس حرارة التربة. | We're going to measure the soil temperature. | 📏
+observer | يراقب، يلاحظ | to observe | Il aime observer les étoiles. | يحب مراقبة النجوم. | He loves observing the stars. | 🔭
+rigoureux | دقيق وصارم | rigorous | C'est un travail rigoureux. | هذا عمل دقيق. | It's rigorous work. | 📋
+fondamental | أساسي | fundamental | C'est un principe fondamental. | هذا مبدأ أساسي. | It's a fundamental principle. | 🧱
+* Les {chercheurs} ont publié leurs résultats. | نشر الباحثون نتائجهم. | The researchers have published their results.
+* Cette {hypothèse} n'a jamais été confirmée. | لم تتأكد هذه الفرضية قط. | This hypothesis was never confirmed.
+* Les {données} sont stockées dans ce serveur. | البيانات محفوظة في هذا الخادم. | The data are stored on this server.
+* Cette expérience {prouve} qu'il avait raison. | تُثبت هذه التجربة أنه كان على حق. | This experiment proves he was right.
+* On a {mesuré} la hauteur des vagues. | قسنا ارتفاع الأمواج. | We measured the height of the waves.
+* Au {laboratoire}, on porte des gants. | في المختبر نلبس القفازات. | In the laboratory we wear gloves.
+
+@lesson S1 | Présenter une étude | تقديم دراسة | Presenting a study
+intro | نقول من درس ماذا، وما النتيجة، وما حدودها، من دون أن نبالغ. | We say who studied what, what they found and what the limits are, without overstating.
+sum | L'étude porte sur… / Les résultats montrent que… / Il convient de rester prudent. | L'étude porte sur… / Les résultats montrent que… / Il convient de rester prudent.
+# De quoi parle l'étude ? | عن ماذا تتحدث الدراسة؟ | What is the study about?
+rule | porter sur = تتناول: L'étude porte sur le sommeil des adolescents. | porter sur = to be about: L'étude porte sur le sommeil des adolescents.
+rule | mener une étude auprès de = يجري دراسة على: menée auprès de cent familles. | mener une étude auprès de = to survey: menée auprès de cent familles.
+- porter sur | يتناول | to be about
+- mener une étude | يجري دراسة | to carry out a study
+- auprès de | لدى، على (أشخاص) | among (people)
+- un volontaire | متطوع | a volunteer
+- l'objectif était de | كان الهدف أن | the aim was to
+> L'étude a été menée auprès de deux cents étudiants. | أُجريت الدراسة على مئتي طالب. | The study was carried out among two hundred students.
+> L'objectif était de comprendre pourquoi on oublie ses rêves. | كان الهدف أن نفهم لماذا ننسى أحلامنا. | The aim was to understand why we forget our dreams.
+? Cette recherche porte ___ la mémoire. | sur / à / de | porter sur. | porter sur.
+? L'enquête a été ___ en 2020. | menée / mené / amenée | étude، enquête: mener، مؤنث. | mener une enquête, feminine agreement.
+? On a interrogé des gens : une étude ___ de familles. | auprès / près / après | لدى أشخاص: auprès de. | Among people: auprès de.
+? L'objectif ___ de comparer deux méthodes. | était / avait / faisait | العبارة: l'objectif était de. | The phrase: l'objectif était de.
+? Les ___ ont dormi au laboratoire. | volontaires / hypothèses / échantillons | أشخاص: volontaires. | People: volontaires.
+? De quoi ___-il dans cet article ? | s'agit / est / agit | العبارة: de quoi s'agit-il ? | The phrase: de quoi s'agit-il ?
+# Résultats et limites | النتائج والحدود | Results and limits
+rule | النتيجة: Il en ressort que… Les résultats montrent / suggèrent que… | The findings: Il en ressort que… Les résultats montrent / suggèrent que…
+rule | الحذر: Il convient de… Rien ne prouve que + subjonctif. | Caution: Il convient de… Rien ne prouve que + subjonctif.
+- il en ressort que | يتبيّن منه أن | it emerges that
+- suggérer | يوحي، يشير إلى | to suggest
+- il convient de | ينبغي أن | one should
+- à grande échelle | على نطاق واسع | on a large scale
+> Il en ressort que la marche améliore la concentration. | يتبيّن أن المشي يحسّن التركيز. | It emerges that walking improves concentration.
+> Rien ne prouve que ce régime soit efficace. | لا شيء يُثبت أن هذا النظام فعّال. | Nothing proves that this diet works.
+? Il ___ ressort que les jeunes lisent encore. | en / y / le | العبارة: il en ressort que. | The phrase: il en ressort que.
+? Il convient ___ rester prudent. | de / à / que | convenir de + مصدر. | il convient de + infinitive.
+? Rien ne prouve que cette plante ___ dangereuse. | soit / est / sera | rien ne prouve que + subjonctif. | rien ne prouve que + subjonctif.
+? Ces résultats ___ que l'air s'améliore. | montrent / montre / montrant | الفاعل résultats. | The subject is résultats.
+? Il faudrait une étude à grande ___. | échelle / étape / mesure | العبارة: à grande échelle. | The phrase: à grande échelle.
+? Les auteurs reconnaissent les ___ de leur travail. | limites / données / théories | حدود الدراسة: les limites. | What it can't show: les limites.
+
+@words W2 | الاكتشافات | Discoveries
+une avancée | تقدّم | breakthrough, advance | C'est une avancée pour la médecine. | هذا تقدّم للطب. | It's an advance for medicine. | 🚀
+un brevet | براءة اختراع | patent | Il a déposé un brevet à vingt ans. | سجّل براءة اختراع في العشرين. | He filed a patent at twenty. | 📜
+une cellule | خلية | cell | Chaque être vivant a au moins une cellule. | لكل كائن حي خلية واحدة على الأقل. | Every living thing has at least one cell. | 🦠
+l'univers | الكون | the universe | Il étudie l'univers depuis toujours. | يدرس الكون منذ زمن بعيد. | He has always studied the universe. | 🌌
+une fusée | صاروخ | rocket | Une fusée décolle ce soir. | ينطلق صاروخ هذا المساء. | A rocket is taking off tonight. | 🚀
+la gravité | الجاذبية | gravity | La gravité nous garde au sol. | تبقينا الجاذبية على الأرض. | Gravity keeps us on the ground. | 🍎
+un phénomène | ظاهرة | phenomenon | C'est un phénomène assez rare. | هذه ظاهرة نادرة إلى حد ما. | It's a fairly rare phenomenon. | 🌈
+aboutir à | يؤدي إلى، يصل إلى | to lead to | Cela peut aboutir à un accord. | يمكن أن يؤدي هذا إلى اتفاق. | This may lead to an agreement. | 🏁
+financer | يموّل | to fund | L'État va financer ce programme. | ستموّل الدولة هذا البرنامج. | The state is going to fund this programme. | 💰
+bouleverser | يقلب رأسًا على عقب | to turn upside down | L'imprimerie a pu bouleverser le monde. | استطاعت الطباعة أن تقلب العالم. | Printing was able to turn the world upside down. | 🌪️
+révolutionnaire | ثوري | revolutionary | C'est un procédé révolutionnaire. | هذه طريقة ثورية. | It's a revolutionary process. | 💡
+invisible | غير مرئي | invisible | Ce gaz est invisible. | هذا الغاز غير مرئي. | This gas is invisible. | 👻
+* Ces travaux ont {abouti} à un nouveau vaccin. | أدت هذه الأعمال إلى لقاح جديد. | This work led to a new vaccine.
+* Cette découverte a {bouleversé} notre vie. | قلب هذا الاكتشاف حياتنا. | This discovery turned our lives upside down.
+* Qui {finance} cette recherche ? | من يموّل هذا البحث؟ | Who is funding this research?
+* L'éclipse est un {phénomène} naturel. | الكسوف ظاهرة طبيعية. | An eclipse is a natural phenomenon.
+* La {fusée} a atteint la Lune en trois jours. | وصل الصاروخ إلى القمر في ثلاثة أيام. | The rocket reached the Moon in three days.
+* C'est une {avancée} majeure. | هذا تقدّم كبير. | It's a major advance.
+
+@lesson G1 | La nominalisation | تحويل الفعل إلى اسم | Turning verbs into nouns
+intro | العناوين والمقالات تحب الأسماء: «ارتفعت الأسعار» تصير «ارتفاع الأسعار». | Headlines and essays love nouns: “prices rose” becomes “the rise in prices”.
+sum | découvrir ← la découverte de. augmenter ← l'augmentation de. rapide ← la rapidité. | découvrir → la découverte de. augmenter → l'augmentation de. rapide → la rapidité.
+# Du verbe au nom | من الفعل إلى الاسم | From verb to noun
+rule | المفعول به يصير بعد de: On a découvert un vaccin ← la découverte d'un vaccin. | The object comes after de: On a découvert un vaccin → la découverte d'un vaccin.
+rule | أسماء بلا لاحقة: un arrêt، un départ، un choix، une hausse، une baisse. | Nouns with no suffix: un arrêt, un départ, un choix, une hausse, une baisse.
+rule | -tion و-ure و-ée مؤنثة غالبًا، -ment و-age مذكرة. | -tion, -ure, -ée are mostly feminine, -ment and -age masculine.
+- développer → le développement | التطوير | development
+- disparaître → la disparition | الاختفاء | disappearance
+- fermer → la fermeture | الإغلاق | closure
+- arriver → l'arrivée | الوصول | arrival
+- essayer → un essai | تجربة | a trial
+> La fermeture de l'usine a surpris tout le monde. | فاجأ إغلاق المصنع الجميع. | The factory's closure surprised everyone.
+> On attend l'arrivée des résultats. | ننتظر وصول النتائج. | We're waiting for the results to arrive.
+? On a construit un pont. → la ___ d'un pont | construction / construite / constructeur | construire ← construction. | construire → construction.
+? Les abeilles disparaissent. → la ___ des abeilles | disparition / disparaissance / disparue | disparaître ← disparition. | disparaître → disparition.
+? Le musée ouvre. → l'___ du musée | ouverture / ouvrage / ouvreur | ouvrir ← ouverture. | ouvrir → ouverture.
+? Le directeur est parti. → le ___ du directeur | départ / partage / parti | partir ← départ. | partir → départ.
+? Le nombre baisse. → la ___ du nombre | baisse / basse / baissée | baisser ← baisse. | baisser → baisse.
+? On traite les déchets. → le ___ des déchets | traitement / trait / traitage | traiter ← traitement. | traiter → traitement.
+# De l'adjectif au nom | من الصفة إلى الاسم | From adjective to noun
+rule | -té: rapide ← la rapidité، beau ← la beauté. أسماء مؤنثة. | -té: rapide → la rapidité, beau → la beauté. These are feminine.
+rule | -esse، -eur، -ance: triste ← la tristesse، large ← la largeur، important ← l'importance. | -esse, -eur, -ance: triste → la tristesse, large → la largeur, important → l'importance.
+rule | في الجملة: Il est honnête ← J'apprécie son honnêteté. | In a sentence: Il est honnête → J'apprécie son honnêteté.
+- simple → la simplicité | البساطة | simplicity
+- faible → la faiblesse | الضعف | weakness
+- haut → la hauteur | الارتفاع | height
+- patient → la patience | الصبر | patience
+> La complexité du problème a découragé les élèves. | أحبط تعقيد المسألة التلاميذ. | The complexity of the problem put the pupils off.
+> J'admire sa gentillesse et sa patience. | أعجب بلطفه وصبره. | I admire their kindness and patience.
+? Ce café est bon : j'apprécie sa ___. | qualité / qualifié / qualitative | اسم: la qualité. | The noun: la qualité.
+? Il est jeune : sa ___ est un atout. | jeunesse / jeuneté / jeuneur | jeune ← jeunesse. | jeune → jeunesse.
+? La rivière est profonde : on mesure sa ___. | profondeur / profondesse / profondité | profond ← profondeur. | profond → profondeur.
+? Tout est clair, merci pour la ___ de vos explications. | clarté / claire / clairance | clair ← clarté. | clair → clarté.
+? Elle est curieuse : sa ___ est sans limites. | curiosité / curieuseté / curiosesse | curieux ← curiosité. | curieux → curiosité.
+? Les noms en « -té » comme « liberté » sont ___. | féminins / masculins / pluriels | la liberté، la beauté، la santé. | la liberté, la beauté, la santé.
+
+@lesson G2 | Plus… plus…, d'autant plus | كلما... ازداد... | The more… the more…
+intro | نربط بين تغيّرين، ونقارن بدقة أكبر. | We link two changes and compare more precisely.
+sum | Plus on lit, plus on apprend. de plus en plus. deux fois plus. bien meilleur. | Plus on lit, plus on apprend. de plus en plus. deux fois plus. bien meilleur.
+# Plus on…, plus on… | كلما... كلما... | The more… the more…
+rule | Plus / Moins + جملة، plus / moins + جملة: Plus on dort, mieux on travaille. | Plus / Moins + clause, plus / moins + clause: Plus on dort, mieux on travaille.
+rule | لا نضع que ولا الصفة بعد plus مباشرة: Plus il est fatigué (وليس Plus fatigué il est). | No que, and the adjective stays in place: Plus il est fatigué, not Plus fatigué il est.
+rule | de plus en plus de + اسم، de moins en moins + صفة. | de plus en plus de + noun, de moins en moins + adjective.
+- plus…, plus… | كلما زاد... زاد... | the more…, the more…
+- plus…, moins… | كلما زاد... قلّ... | the more…, the less…
+- de mieux en mieux | من حسن إلى أحسن | better and better
+- de pire en pire | من سيئ إلى أسوأ | worse and worse
+> Plus la question est simple, plus la réponse est difficile. | كلما كان السؤال أبسط كان الجواب أصعب. | The simpler the question, the harder the answer.
+> Moins on en parle, mieux on se porte. | كلما قلّ الكلام عن ذلك كان أفضل. | The less said about it, the better.
+? Plus il gagne, ___ il dépense. | plus / très / que | plus… plus… | plus… plus…
+? Plus j'attends, ___ je suis patient : je m'énerve ! | moins / mieux / trop | يقلّ الصبر: moins. | Patience falls: moins.
+? Il parle de mieux en ___. | mieux / meilleur / bien | العبارة: de mieux en mieux. | The phrase: de mieux en mieux.
+? Il y a de moins en moins ___ poissons. | de / des / du | de moins en moins de + اسم. | de moins en moins de + noun.
+? Plus on s'entraîne, ___ on joue. | mieux / meilleur / bon | تحسّن الفعل: mieux. | Improving a verb: mieux.
+? L'air est de plus ___ plus pollué. | en / et / que | العبارة: de plus en plus. | The phrase: de plus en plus.
+# Comparer avec précision | مقارنة أدق | Comparing precisely
+rule | نقوّي المقارنة: bien، beaucoup، nettement، un peu plus grand. لا نقول très plus. | Strengthening: bien, beaucoup, nettement, un peu plus grand. Never très plus.
+rule | الأضعاف: deux fois plus grand que، trois fois moins de temps. | Multiples: deux fois plus grand que, trois fois moins de temps.
+rule | supérieur à، inférieur à، semblable à مع à. | supérieur à, inférieur à, semblable à take à.
+- nettement plus | أكثر بوضوح | markedly more
+- deux fois plus | ضعفين | twice as much
+- supérieur à | أعلى من | higher than
+- le même… que | ... نفسه | the same… as
+> Ce nouveau matériau est trois fois plus léger que l'acier. | هذه المادة الجديدة أخف من الفولاذ بثلاث مرات. | This new material is three times lighter than steel.
+> Le résultat est nettement supérieur à nos attentes. | النتيجة أعلى بكثير من توقعاتنا. | The result is well above our expectations.
+? Cette version est ___ meilleure que l'autre. | bien / très / plus | تقوية المقارنة: bien. | Strengthening a comparison: bien.
+? Ce prix est supérieur ___ mon budget. | à / que / de | supérieur à. | supérieur à.
+? Il court deux ___ plus vite que moi. | fois / temps / coups | العبارة: deux fois plus. | The phrase: deux fois plus.
+? Elle a ___ plus de patience que son frère. | beaucoup / très / tant | beaucoup plus de. | beaucoup plus de.
+? J'ai la même idée ___ toi. | que / comme / de | le même … que. | le même … que.
+? Ta moto fait trois fois plus ___ bruit que la mienne. | de / du / que | plus de + اسم. | plus de + noun.
+
+@lesson R1 | Les erreurs heureuses | أخطاء سعيدة | Happy accidents
+intro | مقال عن اكتشافات جاءت بالصدفة. هل هي صدفة فعلًا؟ | An article on discoveries made by chance. But was it really chance?
+sum | الصدفة تساعد من يعرف كيف ينظر. وتعلمنا أدوات ترتّب المقال. | Chance helps those who know how to look. And we learned how an article is organised.
+# Le hasard au laboratoire | الصدفة في المختبر | Chance in the lab
+rule | فكرة المقال في الجملة الأخيرة غالبًا. اقرأ حتى النهاية. | The point of an article is often in the last sentence. Read to the end.
+- une moisissure | عفن | mould
+- un aimant | مغناطيس | a magnet
+- collant | لاصق | sticky
+- un esprit préparé | ذهن مستعد | a prepared mind
+> En 1928, Alexander Fleming rentre de vacances et trouve une boîte oubliée. | عام 1928 يعود ألكسندر فليمنغ من العطلة ويجد علبة منسية. | In 1928 Alexander Fleming returns from holiday and finds a forgotten dish.
+> Une moisissure s'y est installée ; autour d'elle, les bactéries sont mortes. | نما فيها عفن، وحوله ماتت البكتيريا. | Mould has settled in it, and around it the bacteria are dead.
+> Un autre l'aurait jetée. Lui, il l'observe : la pénicilline est née. | غيره كان سيرميها. أما هو فراقبها، فوُلد البنسلين. | Someone else would have thrown it away. He studies it, and penicillin is born.
+> Quarante ans plus tard, un chimiste cherche une colle très forte. | بعد أربعين سنة يبحث كيميائي عن لاصق قوي جدًا. | Forty years later, a chemist is looking for a very strong glue.
+> Il obtient le contraire : une colle si faible qu'on la décolle sans effort. | فيحصل على العكس: لاصق ضعيف جدًا يُنزع بلا جهد. | He gets the opposite: a glue so weak it peels off with no effort.
+> Un collègue, lui, en fera les petits papiers jaunes de nos bureaux. | لكن زميلًا له سيصنع منه الأوراق الصفراء الصغيرة في مكاتبنا. | A colleague will turn it into the little yellow notes on our desks.
+> Le hasard ouvre la porte ; encore faut-il avoir la curiosité d'entrer. | الصدفة تفتح الباب، لكن يجب أن يكون لدينا فضول الدخول. | Chance opens the door, but you still need the curiosity to go in.
+? Fleming a découvert la pénicilline en ___. | 1928 / 1938 / 1918 | En 1928. | En 1928.
+? Autour de la moisissure, les bactéries ___. | étaient mortes / étaient plus nombreuses / avaient changé de couleur | les bactéries sont mortes. | les bactéries sont mortes.
+? Le chimiste voulait une colle ___. | très forte / très faible / jaune | cherche une colle très forte. | cherche une colle très forte.
+? Il a obtenu une colle ___. | faible / dangereuse / invisible | une colle si faible. | une colle si faible.
+? C'est ___ qui a trouvé une utilité à cette colle. | un collègue / Fleming / un client | Un collègue en fera les petits papiers. | Un collègue en fera les petits papiers.
+? Pour l'auteur, le hasard ne suffit pas : il faut être ___. | curieux / riche / rapide | encore faut-il avoir la curiosité. | encore faut-il avoir la curiosité.
+# Suivre le fil d'un article | نتابع خيط المقال | Following an article
+rule | en، y، lui، celui-ci تعود إلى كلمة سابقة: il en fera = من هذا اللاصق. | en, y, lui, celui-ci point back: il en fera = out of that glue.
+rule | encore faut-il + مصدر = لكن يجب أيضًا أن (أدبي). | encore faut-il + infinitive = but you still have to (formal).
+- quarante ans plus tard | بعد أربعين سنة | forty years later
+- le contraire | العكس | the opposite
+- sans effort | بلا جهد | effortlessly
+- encore faut-il… | لكن يجب أيضًا أن... | you still have to…
+> Avoir une idée, c'est bien ; encore faut-il la réaliser. | جميل أن تكون لديك فكرة، لكن يجب أن تحققها. | Having an idea is fine, but you still have to carry it out.
+> Ce laboratoire est ancien ; celui-ci vient d'ouvrir. | ذلك المختبر قديم، أما هذا فقد افتُتح للتو. | That lab is old; this one has just opened.
+? Il a reçu du bois et il ___ a fait une table. | en / y / lui | من الخشب: en. | Out of the wood: en.
+? Tu as un diplôme ? ___ faut-il trouver un poste ! | Encore / Toujours / Déjà | العبارة: encore faut-il. | The phrase: encore faut-il.
+? Je voulais du calme, j'ai eu le ___. | contraire / contre / rebours | العكس: le contraire. | The opposite: le contraire.
+? Dix ans plus ___, il est revenu. | tard / après / long | العبارة: dix ans plus tard. | The phrase: dix ans plus tard.
+? La boîte était ouverte ; une souris s'___ est installée. | y / en / le | في العلبة: y. | In the box: y.
+
+@lesson Q1 | Révision : unité 50 | مراجعة الوحدة 50 | Review: unit 50
+intro | مراجعة كلمات العلم وتحويل الأفعال إلى أسماء والمقارنة. | Review of science words, nouns from verbs, and comparison.
+sum | راجعنا الوحدة 50. التالي: الإعلام والأخبار الكاذبة. | Unit 50 reviewed. Next: the media and fake news.
+words
+# Chercher, trouver, prouver | نبحث ونجد ونُثبت | Seek, find, prove
+rule | الاسم من الفعل يأخذ de. plus… plus… بلا que. bien meilleur، لا très meilleur. | A noun from a verb takes de. plus… plus… with no que. bien meilleur, never très meilleur.
+- la réussite d'un projet | نجاح مشروع | a project's success
+- la mise au point | التطوير النهائي | development, fine-tuning
+- à peine plus grand | أكبر بقليل فقط | barely bigger
+- autant que | بقدر ما | as much as
+> La mise au point du vaccin a duré deux ans. | دام تطوير اللقاح سنتين. | It took two years to develop the vaccine.
+> Plus on cherche, plus on trouve de nouvelles questions. | كلما بحثنا أكثر وجدنا أسئلة جديدة أكثر. | The more we search, the more new questions we find.
+? On a inventé la roue. → l'___ de la roue | invention / inventeur / inventé | inventer ← invention. | inventer → invention.
+? Plus il fait chaud, ___ on boit. | plus / aussi / très | plus… plus… | plus… plus…
+? Sans ___, ta théorie ne vaut rien. | données / fusées / brevets | لا نظرية بلا معطيات. | No theory without data.
+? L'étude porte ___ les abeilles. | sur / de / à | porter sur. | porter sur.
+? Ces recherches ont ___ à un traitement efficace. | abouti / financé / mesuré | وصلت إلى: aboutir à. | Led to: aboutir à.
+? Rien ne prouve qu'il ___ coupable. | soit / est / sera | rien ne prouve que + subjonctif. | rien ne prouve que + subjonctif.
+? La salle est ___ plus grande que l'ancienne. | beaucoup / très / trop | beaucoup plus. | beaucoup plus.
+? Les prix augmentent. → l'___ des prix | augmentation / augmentement / augmenté | augmenter ← augmentation. | augmenter → augmentation.

@@ -1,4 +1,3 @@
-import type { PlanUsage } from "./plans.functions";
 import type { SubscriptionRow } from "./subscription.functions";
 
 export type SettingsLang = "en" | "ar";
@@ -31,8 +30,8 @@ export const SETTINGS_INFO: Record<
     en: "Languages",
     ar: "اللغات",
     description: [
-      "The language you speak, the one you are learning and the site's language.",
-      "لغتك، واللغة اللي بتتعلمها، ولغة الموقع.",
+      "The language you speak and the one you are learning.",
+      "لغتك واللغة اللي بتتعلمها.",
     ],
     keywords:
       "language languages learner explain translation english arabic german site لغة لغات لغتي لغتك شرح ترجمة انجليزي إنجليزي عربي ألماني الماني الموقع",
@@ -63,7 +62,7 @@ export const SETTINGS_INFO: Record<
       "تعرّف على استهلاكك والرصيد المتبقي لكل خدمة.",
     ],
     keywords:
-      "usage allowance balance remaining limits flashcards summaries استخدام رصيد حدود استهلاك متبقي بطاقات ملخصات",
+      "usage allowance balance remaining limits call time emith requests استخدام رصيد حدود استهلاك متبقي وقت المكالمات طلبات",
   },
   billing: {
     en: "Billing & invoices",
@@ -91,50 +90,6 @@ export function matchingSettings(query: string): SettingsSection[] {
       .replace(/\p{M}/gu, "")
       .includes(needle);
   });
-}
-export const SETTINGS_METERS = [
-  { key: "flashcards", cap: "max_flashcards", en: "Flashcards", ar: "البطاقات" },
-  { key: "summaries", cap: "max_summaries", en: "Summaries", ar: "الملخصات" },
-  { key: "ai_questions", cap: "max_ai_questions", en: "Lecture questions", ar: "أسئلة المحاضرات" },
-  {
-    key: "archive_questions",
-    cap: "max_archive_questions",
-    en: "Archive questions",
-    ar: "أسئلة الأرشيف",
-  },
-  {
-    key: "all_in_one_lectures",
-    cap: "max_all_in_one_lectures",
-    en: "All-in-One lectures",
-    ar: "محاضرات الكل في واحد",
-  },
-] as const;
-export function settingsAllowance(data: PlanUsage, meter: (typeof SETTINGS_METERS)[number]) {
-  const raw = data.plan[meter.cap];
-  const cap =
-    data.is_admin || raw === null
-      ? null
-      : raw === undefined || !Number.isFinite(Number(raw))
-        ? undefined
-        : Math.max(0, Number(raw));
-  const finite = (value: unknown) =>
-    Number.isFinite(Number(value)) ? Math.max(0, Number(value)) : 0;
-  const extra = finite(data.grants?.[meter.key] ?? 0);
-  const used = finite(data.usage[meter.key] ?? 0);
-  const total = cap === null ? null : cap === undefined ? undefined : cap + extra;
-  return {
-    cap,
-    extra,
-    total,
-    used,
-    left: total === null ? null : total === undefined ? undefined : Math.max(0, total - used),
-    percent:
-      total === null || total === undefined
-        ? null
-        : total === 0
-          ? 0
-          : Math.min(100, (used / total) * 100),
-  };
 }
 export function settingsDate(value: string | null | undefined, lang: SettingsLang): string | null {
   if (!value || !Number.isFinite(Date.parse(value))) return null;

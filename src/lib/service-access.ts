@@ -70,6 +70,7 @@ const LOCKED_PREFIXES = [
   "/books/",
   "/wordcraft",
   "/repeat",
+  "/shadowing",
   "/study",
   "/share",
   "/spaces",

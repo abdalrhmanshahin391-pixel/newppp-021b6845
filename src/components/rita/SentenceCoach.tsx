@@ -32,6 +32,7 @@ import { useGroqRequests } from "@/hooks/useGroqRequests";
 import { groqRequestLevel } from "@/lib/groq-requests";
 import { ttsHeaders } from "@/lib/tts-auth";
 import { learnerText as lt } from "@/lib/learner-language";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
 import "./sentence-coach.css";
 
 type Slot =
@@ -98,6 +99,7 @@ export function SentenceCoach({
   /** Where this conversation's cards go (chosen in the call window); none: no «احفظ». */
   place?: CardPlace | null;
 }) {
+  const ui = useUiLanguage();
   const coachFn = useEmithServerFn(coachSentence);
   const [style, setStyle] = useState<CoachStyle>("casual");
   const [slots, setSlots] = useState<Partial<Record<CoachStyle, Slot>>>(() => {
@@ -140,7 +142,9 @@ export function SentenceCoach({
           asked.current.delete(wanted);
           setSlots((was) => ({
             ...was,
-            [wanted]: { state: "failed", message: lt(
+            [wanted]: {
+              state: "failed",
+              message: lt(
                 "ما زبطت. تأكد من النت وجرّب مرة ثانية.",
                 "That didn't work. Check your internet and try again.",
               ),
@@ -261,7 +265,7 @@ export function SentenceCoach({
     const slot = slots[s];
     if (slot?.state === "ready") answers[s] = slot.answer;
   }
-  const faces = coachCards({ sentence, say, answers });
+  const faces = coachCards({ sentence, say, answers, ui });
   // Read from the board itself, so «انحفظت» is shown only for cards that are really there.
   const onBoard = new Set(
     place ? readCards(place.subject, place.sub).map((card) => same(card.front)) : [],
@@ -473,8 +477,7 @@ export function SentenceCoach({
                     savedNow ? `انحفظت ${cardsCountText(savedNow)}` : "محفوظة",
                     savedNow ? `Saved ${savedNow === 1 ? "1 card" : `${savedNow} cards`}` : "Saved",
                   )}{" "}
-                  {lt("في", "in")}{" "}
-                  <b dir="auto">{place.sub}</b>
+                  {lt("في", "in")} <b dir="auto">{place.sub}</b>
                 </span>
                 <Link to="/study" className="sc-saved-link">
                   {lt("افتح", "Open")}

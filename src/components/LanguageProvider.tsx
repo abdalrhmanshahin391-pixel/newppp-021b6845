@@ -11,8 +11,8 @@ import { I18nextProvider } from "react-i18next";
 import { createUiI18n } from "@/i18n";
 import {
   LANG_STORAGE_KEY,
+  SITE_LANGUAGE,
   languageCookie,
-  languageFromCookie,
   type UiLanguage,
 } from "@/lib/ui-language";
 
@@ -20,47 +20,40 @@ export type Lang = UiLanguage;
 type Ctx = { lang: Lang; setLang: (lang: Lang) => void; toggle: () => void };
 const LanguageContext = createContext<Ctx | null>(null);
 
+/**
+ * The site is always shown in English (owner's decision, Dec 20 2026): there is no site-language
+ * switch any more. The learner's own language («Your language», lib/learner-language) still sets
+ * what Uzywa explains and translates in. A visitor who had picked Arabic for the site before is
+ * moved to English on their next visit: the old cookie and stored choice are overwritten.
+ * `setLang` stays for the callers that still pass a language; it always applies English.
+ */
 export function LanguageProvider({
   children,
-  initialLang = "en",
 }: {
   children: ReactNode;
+  /** Ignored: kept so older callers still compile. */
   initialLang?: Lang;
 }) {
-  const [lang, setLangState] = useState(initialLang);
-  const [i18n] = useState(() => createUiI18n(initialLang));
-  const setLang = useCallback(
-    (next: Lang) => {
-      document.documentElement.lang = next;
-      document.documentElement.dir = next === "ar" ? "rtl" : "ltr";
-      void i18n.changeLanguage(next);
-      document.cookie = languageCookie(next, location.protocol === "https:");
-      try {
-        localStorage.setItem(LANG_STORAGE_KEY, next);
-      } catch {
-        /* Storage may be blocked. */
-      }
-      setLangState(next);
-    },
-    [i18n],
-  );
+  const [i18n] = useState(() => createUiI18n(SITE_LANGUAGE));
+  const apply = useCallback(() => {
+    document.documentElement.lang = SITE_LANGUAGE;
+    document.documentElement.dir = "ltr";
+    if (i18n.language !== SITE_LANGUAGE) void i18n.changeLanguage(SITE_LANGUAGE);
+    document.cookie = languageCookie(SITE_LANGUAGE, location.protocol === "https:");
+    try {
+      localStorage.setItem(LANG_STORAGE_KEY, SITE_LANGUAGE);
+    } catch {
+      /* Storage may be blocked. */
+    }
+  }, [i18n]);
 
   useLayoutEffect(() => {
-    let next = initialLang;
-    // Migrate existing local-only preferences once; reloads then use the SSR cookie.
-    if (!languageFromCookie(document.cookie)) {
-      try {
-        if (localStorage.getItem(LANG_STORAGE_KEY) === "ar") next = "ar";
-      } catch {
-        /* optional */
-      }
-    }
-    setLang(next);
-  }, [initialLang, setLang]);
+    apply();
+  }, [apply]);
 
-  const value = useMemo(
-    () => ({ lang, setLang, toggle: () => setLang(lang === "ar" ? "en" : "ar") }),
-    [lang, setLang],
+  const value = useMemo<Ctx>(
+    () => ({ lang: SITE_LANGUAGE, setLang: () => apply(), toggle: () => apply() }),
+    [apply],
   );
   return (
     <I18nextProvider i18n={i18n}>

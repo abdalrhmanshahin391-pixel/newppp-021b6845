@@ -5,21 +5,33 @@
 import { useEffect, useRef, useState, type CSSProperties, type MutableRefObject } from "react";
 import { useDotField } from "@/components/page-hero/useDotField";
 import type { OrbLevels } from "@/components/rita-live/VoiceOrb";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
+import { hasArabic } from "@/lib/rita-grammar-mark";
+import { titleWords } from "@/lib/title-words";
 import "./free-talk.css";
-
-const HEADLINE = "احكي، ويوزيوا بتسمعك.";
 
 /** What the start screen says; a lesson gives its own (StudyPage.tsx through RitaRealtimeV3). */
 export type IntroWords = { kicker: string; headline: string; lead: string };
 
-const FREE_TALK_WORDS: IntroWords = {
-  kicker: "محادثة حرة",
-  headline: HEADLINE,
-  lead: "احكي بأي لغة وعن أي إشي. يوزيوا بترد بلغتك وبتصحّحلك بلطف.",
-};
+/** The free conversation's own start screen, in the site's language. */
+function freeTalkWords(ui: "en" | "ar"): IntroWords {
+  return ui === "ar"
+    ? {
+        kicker: "محادثة حرة",
+        headline: "احكي، ويوزيوا بتسمعك.",
+        lead: "احكي بأي لغة وعن أي إشي. يوزيوا بترد بلغتك وبتصحّحلك بلطف.",
+      }
+    : {
+        kicker: "Free conversation",
+        headline: "Talk, and Uzywa listens.",
+        lead: "Speak any language, about anything. Uzywa answers in your language and gently corrects you.",
+      };
+}
 
 // No language to choose (Dec 2026): Uzywa answers in the language the learner speaks, like a person.
-export function FreeTalkIntro({ words: said = FREE_TALK_WORDS }: { words?: IntroWords }) {
+export function FreeTalkIntro({ words: given }: { words?: IntroWords }) {
+  const ui = useUiLanguage();
+  const said = given ?? freeTalkWords(ui);
   const hero = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const spot = useRef<HTMLDivElement>(null);
@@ -30,7 +42,7 @@ export function FreeTalkIntro({ words: said = FREE_TALK_WORDS }: { words?: Intro
     const frame = requestAnimationFrame(() => setShown(true));
     return () => cancelAnimationFrame(frame);
   }, []);
-  const words = said.headline.split(" ");
+  const words = titleWords(said.headline);
 
   return (
     <div ref={hero} className="uz-rc-hero ft-hero">
@@ -45,8 +57,13 @@ export function FreeTalkIntro({ words: said = FREE_TALK_WORDS }: { words?: Intro
         <span className="ft-kicker-mark" aria-hidden="true" />
         {said.kicker}
       </p>
-      {/* A lesson's name can be English: its words keep their own order. */}
-      <h1 className="ft-title" dir="auto" data-shown={shown ? "on" : undefined}>
+      {/* A lesson's name can be English, or Arabic after a code (C1-U65-G1): its words keep their
+          own order. */}
+      <h1
+        className="ft-title"
+        dir={hasArabic(said.headline) ? "rtl" : "ltr"}
+        data-shown={shown ? "on" : undefined}
+      >
         <span className="sr-only">{said.headline}</span>
         <span aria-hidden="true">
           {words.map((word, i) => (

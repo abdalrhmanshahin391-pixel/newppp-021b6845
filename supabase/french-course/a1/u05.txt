@@ -1,0 +1,207 @@
+@unit 5 | يومي وعملي | My day and my work
+
+@words W1 | المهن وأماكن العمل | Jobs and workplaces
+le médecin | الطبيب | doctor | Le médecin travaille à l'hôpital. | الطبيب يعمل في المستشفى. | The doctor works at the hospital. | 🩺
+une infirmière | ممرضة | nurse (woman) | Ma tante est infirmière. | خالتي ممرضة. | My aunt is a nurse. | 👩‍⚕️
+un ingénieur | مهندس | engineer | Mon frère est ingénieur. | أخي مهندس. | My brother is an engineer. | 👷
+un vendeur | بائع | shop assistant | Le vendeur est gentil. | البائع لطيف. | The shop assistant is kind. | 🧑‍💼
+un cuisinier | طباخ | cook | Le cuisinier prépare le repas. | الطباخ يحضّر الوجبة. | The cook prepares the meal. | 👨‍🍳
+un chauffeur | سائق | driver | Il est chauffeur de taxi. | هو سائق تاكسي. | He is a taxi driver. | 🚕
+le travail | العمل | work, job | J'aime mon travail. | أحب عملي. | I like my job. | 💼
+un bureau | مكتب | office | Elle travaille dans un bureau. | هي تعمل في مكتب. | She works in an office. | 🏢
+un hôpital | مستشفى | hospital | L'hôpital est grand. | المستشفى كبير. | The hospital is big. | 🏥
+une usine | مصنع | factory | Mon père travaille dans une usine. | أبي يعمل في مصنع. | My father works in a factory. | 🏭
+un magasin | محل | shop | Le magasin est ouvert. | المحل مفتوح. | The shop is open. | 🏬
+un collègue | زميل عمل | colleague | Mon collègue s'appelle Karim. | اسم زميلي كريم. | My colleague's name is Karim. | 🤝
+* Qu'est-ce que tu {fais} dans la vie ? | ماذا تعمل؟ | What do you do for a living?
+* Je suis {étudiante} en médecine. | أنا طالبة طب. | I am a medical student.
+* Elle {travaille} à l'hôpital. | هي تعمل في المستشفى. | She works at the hospital.
+* Mon père est {ingénieur}. | أبي مهندس. | My father is an engineer.
+* Il cherche du {travail}. | هو يبحث عن عمل. | He is looking for work.
+* Mes {collègues} sont sympas. | زملائي لطفاء. | My colleagues are nice.
+
+@lesson S1 | Parler de son travail | الحديث عن العمل | Talking about your job
+intro | نسأل عن المهنة ومكان العمل ونجيب. مع المهن لا نضع أداة: Je suis médecin. | We ask about jobs and workplaces. With jobs French uses no article: Je suis médecin.
+sum | Qu'est-ce que tu fais dans la vie ? – Je suis infirmier, je travaille à l'hôpital. | Qu'est-ce que tu fais dans la vie ? – Je suis infirmier, je travaille à l'hôpital.
+# Qu'est-ce que vous faites ? | ماذا تعمل؟ | What do you do?
+rule | السؤال: Qu'est-ce que tu fais dans la vie ? أو Quel est votre métier ? | Question: Qu'est-ce que tu fais dans la vie ? or Quel est votre métier ?
+rule | الجواب بلا أداة: Je suis professeur. لا نقول je suis un professeur. | Answer without an article: Je suis professeur, not “je suis un professeur”.
+- Quel est votre métier ? | ما مهنة حضرتك؟ | What is your job?
+- Je suis ingénieur. | أنا مهندس. | I'm an engineer.
+- Elle est infirmière. | هي ممرضة. | She is a nurse.
+- Je suis étudiant. | أنا طالب. | I'm a student.
+- Il est au chômage. | هو عاطل عن العمل. | He is unemployed.
+> Je suis étudiante et mon frère est vendeur. | أنا طالبة وأخي بائع. | I'm a student and my brother is a shop assistant.
+> Quel est votre métier, monsieur ? | ما مهنة حضرتك يا سيدي؟ | What is your job, sir?
+? Qu'est-ce que tu ___ dans la vie ? | fais / fait / faites | tu fais. | tu fais.
+? Je suis ___. | médecin / le médecin / une médecin | مع المهن بلا أداة. | With jobs, no article.
+? Quel ___ votre métier ? | est / es / a | Quel est… ? | Quel est… ?
+? Ma sœur est ___. | infirmière / infirmier / infirmiers | sœur مؤنث: infirmière. | sœur is feminine: infirmière.
+? Il conduit un taxi : il est ___. | chauffeur / cuisinier / vendeur | من يقود السيارة = chauffeur. | Someone who drives = chauffeur.
+? Elle prépare des repas au restaurant : elle est ___. | cuisinière / infirmière / vendeuse | من يحضّر الطعام = cuisinière. | Someone who cooks = cuisinière.
+# Où est-ce que tu travailles ? | أين تعمل؟ | Where do you work?
+rule | المكان: dans un bureau، dans une usine، à l'hôpital، à l'université، chez moi. | Place: dans un bureau, dans une usine, à l'hôpital, à l'université, chez moi.
+rule | الوقت: le matin (صباحًا)، l'après-midi (بعد الظهر)، le soir (مساءً). | Time: le matin (in the morning), l'après-midi (in the afternoon), le soir (in the evening).
+- Tu travailles où ? | أين تعمل؟ | Where do you work?
+- Je travaille dans un bureau. | أعمل في مكتب. | I work in an office.
+- Je travaille chez moi. | أعمل في بيتي. | I work at home.
+- le matin | صباحًا | in the morning
+- le soir | مساءً | in the evening
+> Le matin, je travaille dans un magasin. | صباحًا أعمل في محل. | In the morning I work in a shop.
+> Elle travaille à l'hôpital, la nuit. | هي تعمل في المستشفى ليلًا. | She works at the hospital, at night.
+? Je travaille ___ une usine. | dans / à / chez | dans une usine. | dans une usine.
+? Elle travaille ___ l'université. | à / chez / en | à l'université. | à l'université.
+? Je travaille ___ moi, à la maison. | chez / dans / à | chez moi = في بيتي. | chez moi = at my place.
+? Le médecin travaille à ___. | l'hôpital / l'usine de sacs / l'école de musique | الطبيب في المستشفى. | A doctor works in a hospital.
+? Tu travailles ___ ? | où / qui / quel | السؤال عن المكان: où. | To ask about place: où.
+? Je travaille de 8 h à midi : je travaille ___. | le matin / le soir / la nuit | قبل الظهر = le matin. | Before noon = le matin.
+
+@words W2 | أفعال كل يوم | Everyday verbs
+parler | يتكلم | to speak | Nous aimons parler français. | نحب أن نتكلم الفرنسية. | We like to speak French. | 🗣️
+écouter | يستمع إلى | to listen to | J'adore écouter la radio. | أحب جدًا الاستماع إلى الراديو. | I love listening to the radio. | 🎧
+regarder | ينظر إلى، يشاهد | to watch, look at | Tu veux regarder un film ? | هل تريد مشاهدة فيلم؟ | Do you want to watch a film? | 📺
+manger | يأكل | to eat | On va manger ! | سنأكل الآن! | Let's eat! | 🍽️
+travailler | يعمل | to work | Il aime travailler le matin. | يحب العمل صباحًا. | He likes working in the morning. | 🛠️
+étudier | يدرس | to study | Je dois étudier ce soir. | يجب أن أدرس هذا المساء. | I have to study tonight. | 📖
+aimer | يحب | to like, love | C'est facile d'aimer ce livre. | من السهل حب هذا الكتاب. | It's easy to like this book. | ❤️
+chercher | يبحث عن | to look for | Je vais chercher mes clés. | سأبحث عن مفاتيحي. | I'm going to look for my keys. | 🔍
+arriver | يصل | to arrive | Le bus va arriver. | الحافلة ستصل. | The bus is about to arrive. | 🚌
+commencer | يبدأ | to begin | Le cours va commencer. | الدرس سيبدأ. | The lesson is about to begin. | ▶️
+rentrer | يعود إلى البيت | to go home | Je veux rentrer à la maison. | أريد العودة إلى البيت. | I want to go home. | 🏠
+téléphoner | يتصل هاتفيًا | to phone | Je peux téléphoner ici ? | هل يمكنني الاتصال من هنا؟ | Can I make a call here? | ☎️
+* Je {travaille} du dimanche au jeudi. | أعمل من الأحد إلى الخميس. | I work from Sunday to Thursday.
+* Nous {mangeons} à midi. | نأكل عند الظهر. | We eat at noon.
+* Tu {écoutes} la radio ? | هل تستمع إلى الراديو؟ | Do you listen to the radio?
+* Elle {rentre} à cinq heures. | هي تعود إلى البيت الساعة الخامسة. | She goes home at five o'clock.
+* Le cours {commence} à neuf heures. | يبدأ الدرس الساعة التاسعة. | The lesson begins at nine.
+* Ils {étudient} à l'université. | هم يدرسون في الجامعة. | They study at the university.
+
+@lesson G1 | Les verbes en -er | أفعال تنتهي بـ -er | -er verbs in the present
+intro | أغلب الأفعال الفرنسية تنتهي بـ -er. نحذف -er ونضيف نهاية حسب الشخص. | Most French verbs end in -er. Take off -er and add an ending for each person.
+sum | النهايات: -e، -es، -e، -ons، -ez، -ent. ونلفظ فقط -ons و-ez. | The endings: -e, -es, -e, -ons, -ez, -ent. Only -ons and -ez are heard.
+# je parle, tu parles, il parle | المفرد | Singular
+rule | parler ← parl-: je parle، tu parles، il parle، elle parle، on parle. | parler → parl-: je parle, tu parles, il parle, elle parle, on parle.
+rule | النهايات -e و-es لا تُلفظ: parle وparles صوتهما واحد. | The endings -e and -es are silent: parle and parles sound the same.
+rule | قبل حرف علة je تصير j': j'écoute، j'aime، j'étudie. | Before a vowel je becomes j': j'écoute, j'aime, j'étudie.
+- je travaille | أعمل | I work
+- tu travailles | تعمل | you work
+- il travaille | هو يعمل | he works
+- on travaille | نعمل | we work (everyday speech)
+- j'écoute | أستمع | I listen
+> J'étudie le français à l'université. | أدرس الفرنسية في الجامعة. | I study French at the university.
+> Tu regardes un film ce soir ? | هل تشاهد فيلمًا هذا المساء؟ | Are you watching a film tonight?
+? Je ___ la télé. | regarde / regardes / regardent | je: -e. | je: -e.
+? Tu ___ la musique. | aimes / aime / aiment | tu: -es. | tu: -es.
+? Elle ___ dans un bureau. | travaille / travailles / travaillez | elle: -e. | elle: -e.
+? J'___ la radio. | écoute / écoutes / écoutez | j'écoute. | j'écoute.
+? On ___ à midi. | mange / mangeons / mangent | on مثل il: -e. | on is like il: -e.
+? Omar ___ ses clés. | cherche / cherches / cherchent | Omar = il: -e. | Omar = il: -e.
+# nous parlons, vous parlez, ils parlent | الجمع | Plural
+rule | nous: -ons، vous: -ez، ils/elles: -ent (لا تُلفظ أبدًا). | nous: -ons, vous: -ez, ils/elles: -ent (never pronounced).
+rule | مع manger نحفظ الـ e: nous mangeons. ومع commencer نكتب ç: nous commençons. | manger keeps an e: nous mangeons. commencer takes ç: nous commençons.
+- nous parlons | نتكلم | we speak
+- vous parlez | تتكلمون | you speak
+- ils parlent | يتكلمون | they speak
+- nous mangeons | نأكل | we eat
+- nous commençons | نبدأ | we begin
+> Nous mangeons ensemble le vendredi. | نأكل معًا يوم الجمعة. | We eat together on Fridays.
+> Mes parents rentrent à six heures. | والداي يعودان الساعة السادسة. | My parents get home at six.
+? Nous ___ français en classe. | parlons / parlez / parlent | nous: -ons. | nous: -ons.
+? Vous ___ où ? | travaillez / travaillent / travaillons | vous: -ez. | vous: -ez.
+? Ils ___ un film. | regardent / regarde / regardez | ils: -ent. | ils: -ent.
+? Nous ___ à une heure. | mangeons / mangons / mangez | nous mangeons مع e. | nous mangeons with e.
+? Mes sœurs ___ à l'école. | étudient / étudie / étudies | mes sœurs = elles: -ent. | mes sœurs = elles: -ent.
+? Nous ___ à huit heures. | commençons / commencons / commencez | نكتب ç ليبقى الصوت س. | We write ç to keep the s sound.
+
+@lesson G2 | La négation : ne … pas | النفي: ne … pas | Negatives: ne … pas
+intro | للنفي نضع ne قبل الفعل وpas بعده: Je ne travaille pas. في الكلام السريع قد تختفي ne. | To make a negative, put ne before the verb and pas after it: Je ne travaille pas. In fast speech ne may disappear.
+sum | ne + فعل + pas. قبل حرف علة: n'. وبعد النفي un / une / des تصير de. | ne + verb + pas. Before a vowel: n'. After a negative un / une / des become de.
+# Je ne travaille pas. | لا أعمل | I don't work
+rule | الفعل بين الكلمتين: Je ne parle pas anglais. | The verb goes between the two words: Je ne parle pas anglais.
+rule | قبل حرف علة أو h تصير ne n': Je n'aime pas le café. Il n'habite pas ici. | Before a vowel or h, ne becomes n': Je n'aime pas le café. Il n'habite pas ici.
+- Je ne sais pas. | لا أعرف. | I don't know.
+- Il ne travaille pas. | هو لا يعمل. | He doesn't work.
+- Je n'aime pas le thé. | لا أحب الشاي. | I don't like tea.
+- Ce n'est pas vrai. | هذا ليس صحيحًا. | It's not true.
+- Nous ne sommes pas prêts. | لسنا جاهزين. | We are not ready.
+> Je ne travaille pas le vendredi. | لا أعمل يوم الجمعة. | I don't work on Fridays.
+> Elle n'habite pas à Paris. | هي لا تسكن في باريس. | She doesn't live in Paris.
+? Je ne parle ___ espagnol. | pas / ne / non | ne … pas. | ne … pas.
+? Il ___ travaille pas ici. | ne / n' / pas | قبل حرف ساكن: ne. | Before a consonant: ne.
+? Tu ___ pas le café ? | n'aimes / ne aimes / aimes ne | قبل حرف علة: n'. | Before a vowel: n'.
+? Ce ___ pas grave. | n'est / ne est / est | Ce n'est pas. | Ce n'est pas.
+? Nous ___ en retard. | ne sommes pas / sommes ne pas / ne pas sommes | الفعل بين ne وpas. | The verb goes between ne and pas.
+? Elles ___ ici. | n'habitent pas / ne habitent pas / habitent n'est pas | h صامتة: n'habitent. | Silent h: n'habitent.
+# Je n'ai pas de voiture. | ليس عندي سيارة | I don't have a car
+rule | بعد النفي un / une / des تصير de: J'ai un chat ← Je n'ai pas de chat. | After a negative, un / une / des become de: J'ai un chat → Je n'ai pas de chat.
+rule | مع être لا تتغيّر: Ce n'est pas un chat. وكذلك le / la / les: Je n'aime pas le thé. | With être nothing changes: Ce n'est pas un chat. Nor do le / la / les: Je n'aime pas le thé.
+- Je n'ai pas de voiture. | ليس عندي سيارة. | I don't have a car.
+- Il n'a pas d'enfants. | ليس عنده أطفال. | He doesn't have children.
+- Ce n'est pas un problème. | هذه ليست مشكلة. | It's not a problem.
+- pas de travail | بلا عمل | no work
+- pas du tout | أبدًا، على الإطلاق | not at all
+> Je n'ai pas de cours aujourd'hui. | ليس عندي درس اليوم. | I don't have class today.
+> Nous n'avons pas d'examen demain. | ليس عندنا امتحان غدًا. | We don't have an exam tomorrow.
+? Je n'ai pas ___ frère. | de / un / une | بعد النفي: de. | After a negative: de.
+? Elle n'a pas ___. | d'amis ici / des amis ici / les amis ici | قبل حرف علة: d'. | Before a vowel: d'.
+? Ce n'est pas ___ stylo, c'est un crayon. | un / de / d' | مع être تبقى un. | With être, un stays.
+? Je n'aime pas ___ café. | le / de / un | مع aimer تبقى le. | With aimer, le stays.
+? Nous n'avons pas ___ au bureau. | d'ordinateur / un ordinateur / de ordinateur | قبل حرف علة: d'ordinateur. | Before a vowel: d'ordinateur.
+? Il a un chien, mais il n'a pas ___ chat. | de / un / le | بعد النفي: de. | After a negative: de.
+
+@lesson R1 | Lecture : La journée de Rana | نص للقراءة: يوم رنا | Reading: Rana's day
+intro | رنا ممرضة في عمّان. نقرأ عن يومها من الصباح إلى المساء. | Rana is a nurse in Amman. We read about her day from morning to evening.
+sum | فهمنا يوم رنا، وصرنا نحكي عن يومنا بأفعال -er. | We understood Rana's day and can talk about ours with -er verbs.
+# Rana est infirmière. | رنا ممرضة | Rana is a nurse
+rule | اقرأ وضع خطًا تحت كل فعل ينتهي بـ -e أو -ent. من يفعل ماذا؟ | Read and underline each verb ending in -e or -ent. Who does what?
+- une patiente | مريضة | a (female) patient
+- fatigué | متعب | tired
+- le déjeuner | الغداء | lunch
+- après le travail | بعد العمل | after work
+> Rana est infirmière dans un grand hôpital d'Amman. | رنا ممرضة في مستشفى كبير في عمّان. | Rana is a nurse in a big hospital in Amman.
+> Elle commence à sept heures et elle rentre à trois heures. | تبدأ الساعة السابعة وتعود الساعة الثالثة. | She starts at seven and goes home at three.
+> Le matin, elle parle avec les patients et elle aide le médecin. | صباحًا تتكلم مع المرضى وتساعد الطبيب. | In the morning she talks with the patients and helps the doctor.
+> À midi, Rana et ses collègues mangent ensemble. | عند الظهر تأكل رنا مع زملائها. | At noon, Rana and her colleagues eat together.
+> Après le travail, elle n'est pas trop fatiguée : elle étudie l'anglais. | بعد العمل لا تكون متعبة جدًا: تدرس الإنجليزية. | After work she is not too tired: she studies English.
+> Le soir, elle regarde une série avec son mari. | مساءً تشاهد مسلسلًا مع زوجها. | In the evening she watches a series with her husband.
+? Rana travaille dans ___. | un hôpital / une usine / un magasin | dans un grand hôpital. | dans un grand hôpital.
+? Elle commence à ___ heures. | sept / trois / neuf | Elle commence à sept heures. | Elle commence à sept heures.
+? Elle aide ___. | le médecin / le vendeur / son mari | elle aide le médecin. | elle aide le médecin.
+? À midi, elle mange avec ses ___. | collègues / enfants / parents | Rana et ses collègues mangent ensemble. | Rana et ses collègues mangent ensemble.
+? Après le travail, elle étudie ___. | l'anglais / le français / l'arabe | elle étudie l'anglais. | elle étudie l'anglais.
+? Le soir, elle ___ une série. | regarde / écoute / cherche | elle regarde une série. | elle regarde une série.
+# Raconter sa journée | نحكي عن يومنا | Telling your day
+rule | رتّب يومك بهذه الكلمات: le matin، à midi، l'après-midi، le soir. | Put your day in order with: le matin, à midi, l'après-midi, le soir.
+rule | aider + شخص مباشرة: Elle aide le médecin. | aider takes the person directly: Elle aide le médecin.
+- le matin | صباحًا | in the morning
+- à midi | عند الظهر | at noon
+- l'après-midi | بعد الظهر | in the afternoon
+- le soir | مساءً | in the evening
+> Le matin, je travaille et le soir, j'étudie. | صباحًا أعمل ومساءً أدرس. | In the morning I work and in the evening I study.
+> L'après-midi, nous rentrons à la maison. | بعد الظهر نعود إلى البيت. | In the afternoon we go home.
+? ___ midi, nous mangeons ensemble. | À / En / Dans | à midi. | à midi.
+? Elle ___ sa mère à la maison. | aide / aides / aident | elle aide. | elle aide.
+? Je suis ___, je rentre. | fatigué / ouvert / bleu | fatigué = متعب. | fatigué = tired.
+? Après ___ travail, il étudie. | le / la / de | travail مذكر. | travail is masculine.
+? Le ___, après le dîner, on regarde la télé. | soir / matin / midi | بعد العشاء = le soir. | After dinner = le soir.
+
+@lesson Q1 | Révision : unité 5 | مراجعة الوحدة 5 | Review: unit 5
+intro | مراجعة المهن، وأفعال -er في المضارع، والنفي بـ ne … pas. | Review of jobs, -er verbs in the present and negatives with ne … pas.
+sum | راجعنا الوحدة 5. التالي: الوقت والمواعيد والأسئلة. | Unit 5 reviewed. Next: time, plans and questions.
+words
+# Verbes et négation | الأفعال والنفي | Verbs and negatives
+rule | نهايات المضارع: -e، -es، -e، -ons، -ez، -ent. والنفي حول الفعل: ne … pas. | Present endings: -e, -es, -e, -ons, -ez, -ent. The negative goes around the verb: ne … pas.
+- je cherche | أبحث | I look for
+- nous étudions | ندرس | we study
+- ils arrivent | يصلون | they arrive
+- Je n'écoute pas. | لا أستمع. | I'm not listening.
+> Mon collègue ne travaille pas aujourd'hui. | زميلي لا يعمل اليوم. | My colleague is not working today.
+> Vous cherchez du travail à Amman ? | هل تبحث عن عمل في عمّان؟ | Are you looking for work in Amman?
+? Mon oncle est ___. | ingénieur / un ingénieur / l'ingénieur | مع المهن بلا أداة. | With jobs, no article.
+? Les étudiants ___ le professeur. | écoutent / écoute / écoutez | les étudiants = ils: -ent. | les étudiants = ils: -ent.
+? Vous ___ à quelle heure ? | commencez / commences / commencent | vous: -ez. | vous: -ez.
+? Je ___ pas le lundi. | n'aime / ne aime / aime | قبل حرف علة: n'. | Before a vowel: n'.
+? Ma mère n'a pas ___ voiture. | de / une / la | بعد النفي: de. | After a negative: de.
+? Il travaille ___ un magasin. | dans / à / chez | dans un magasin. | dans un magasin.
+? Nous ___ nos parents. | aidons / aidez / aident | nous: -ons. | nous: -ons.
+? Tu ___ à la maison à six heures ? | rentres / rentre / rentrent | tu: -es. | tu: -es.

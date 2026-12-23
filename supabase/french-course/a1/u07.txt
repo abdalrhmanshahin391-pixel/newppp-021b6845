@@ -1,0 +1,207 @@
+@unit 7 | الأكل والمقهى | Food and the café
+
+@words W1 | الأكل والشرب | Food and drink
+le pain | الخبز | bread | J'aime le pain chaud. | أحب الخبز الساخن. | I like warm bread. | 🍞
+le fromage | الجبنة | cheese | Le fromage est bon. | الجبنة لذيذة. | The cheese is good. | 🧀
+la viande | اللحم | meat | Il ne mange pas de viande. | هو لا يأكل اللحم. | He doesn't eat meat. | 🥩
+le poulet | الدجاج | chicken | Le poulet est dans le four. | الدجاج في الفرن. | The chicken is in the oven. | 🍗
+le poisson | السمك | fish | Vendredi, on mange du poisson. | الجمعة نأكل السمك. | On Friday we eat fish. | 🐟
+le riz | الأرز (لا نلفظ z) | rice (silent z) | Je prépare du riz. | أحضّر الأرز. | I'm making rice. | 🍚
+les légumes | الخضار | vegetables | Les légumes sont frais. | الخضار طازجة. | The vegetables are fresh. | 🥦
+une pomme | تفاحة | apple | Je mange une pomme. | آكل تفاحة. | I'm eating an apple. | 🍎
+un œuf | بيضة | egg | Je voudrais un œuf. | أريد بيضة. | I'd like an egg. | 🥚
+l'eau | الماء (مؤنث) | water (feminine) | L'eau est froide. | الماء بارد. | The water is cold. | 💧
+le thé | الشاي | tea | Le thé est trop chaud. | الشاي ساخن جدًا. | The tea is too hot. | 🍵
+le jus | العصير (لا نلفظ s) | juice (silent s) | Un jus d'orange, s'il vous plaît. | عصير برتقال من فضلك. | An orange juice, please. | 🧃
+* J'ai {faim}, je mange du pain. | أنا جائع، آكل الخبز. | I'm hungry, I'm eating bread.
+* Tu as {soif} ? Voici de l'eau. | هل أنت عطشان؟ هذا ماء. | Are you thirsty? Here is some water.
+* Le matin, je bois du {thé}. | صباحًا أشرب الشاي. | In the morning I drink tea.
+* Elle mange beaucoup de {légumes}. | هي تأكل الكثير من الخضار. | She eats a lot of vegetables.
+* C'est très {bon} ! | هذا لذيذ جدًا! | It's very good!
+* Le {petit-déjeuner} est prêt. | الفطور جاهز. | Breakfast is ready.
+
+@lesson S1 | Au café | في المقهى | At the café
+intro | نطلب شرابًا وأكلًا بأدب، ونفهم النادل، ونطلب الحساب. | We order politely, understand the waiter and ask for the bill.
+sum | Je voudrais un café, s'il vous plaît. – Et avec ça ? – L'addition, s'il vous plaît ! | Je voudrais un café, s'il vous plaît. – Et avec ça ? – L'addition, s'il vous plaît !
+# Je voudrais… | أريد… | I would like…
+rule | للطلب بأدب: Je voudrais… أو Je vais prendre… ثم s'il vous plaît. | To order politely: Je voudrais… or Je vais prendre… then s'il vous plaît.
+rule | النادل يسأل: Vous désirez ? أو Et pour vous ? أو Et avec ça ? | The waiter asks: Vous désirez ? or Et pour vous ? or Et avec ça ?
+- Vous désirez ? | ماذا تطلب حضرتك؟ | What would you like?
+- Je voudrais un café. | أريد قهوة. | I'd like a coffee.
+- Je vais prendre une salade. | سآخذ سلطة. | I'll have a salad.
+- Et avec ça ? | وماذا أيضًا؟ | Anything else?
+- C'est tout, merci. | هذا كل شيء، شكرًا. | That's all, thank you.
+> Bonjour, je voudrais un thé à la menthe. | مرحبًا، أريد شايًا بالنعناع. | Hello, I'd like a mint tea.
+> Je vais prendre le poulet avec du riz. | سآخذ الدجاج مع الأرز. | I'll have the chicken with rice.
+? Je ___ un café, s'il vous plaît. | voudrais / voudrait / suis | je voudrais = أريد بأدب. | je voudrais = I would like.
+? Vous ___ ? – Un thé, s'il vous plaît. | désirez / parlez / habitez | النادل: Vous désirez ? | The waiter: Vous désirez ?
+? Je vais ___ une salade. | prendre / prends / prenez | بعد vais مصدر. | After vais comes the infinitive.
+? Et avec ___ ? – C'est tout, merci. | ça / vous / qui | Et avec ça ? | Et avec ça ?
+? Un café et un croissant, ___ tout. | c'est / il est / ce sont | c'est tout = هذا كل شيء. | c'est tout = that's all.
+? Pour ___, un jus d'orange. | moi / je / mon | بعد pour: moi. | After pour: moi.
+# L'addition, s'il vous plaît ! | الحساب من فضلك | The bill, please!
+rule | L'addition, s'il vous plaît ! أو C'est combien ? وBon appétit ! تعني: صحتين. | L'addition, s'il vous plaît ! or C'est combien ? Bon appétit ! = enjoy your meal.
+rule | الطعم: C'est bon (لذيذ)، C'est délicieux (لذيذ جدًا)، C'est trop salé (مالح جدًا). | Taste: C'est bon (good), C'est délicieux (delicious), C'est trop salé (too salty).
+- Bon appétit ! | صحتين! | Enjoy your meal!
+- L'addition, s'il vous plaît. | الحساب من فضلك. | The bill, please.
+- C'est combien ? | كم الثمن؟ | How much is it?
+- C'est délicieux ! | لذيذ جدًا! | It's delicious!
+- La carte, s'il vous plaît. | قائمة الطعام من فضلك. | The menu, please.
+> Pardon, l'addition, s'il vous plaît ! | عفوًا، الحساب من فضلك! | Excuse me, the bill, please!
+> Le poisson est délicieux, merci ! | السمك لذيذ جدًا، شكرًا! | The fish is delicious, thank you!
+? Bon ___ ! | appétit / addition / café | Bon appétit ! | Bon appétit !
+? L'___, s'il vous plaît ! On rentre. | addition / eau / appétit | قبل أن نذهب نطلب الحساب. | Before leaving we ask for the bill.
+? C'est ___ ? – Douze euros. | combien / comment / quand | السؤال عن الثمن: combien. | To ask the price: combien.
+? Mmm, c'est ___ ! | délicieux / combien / l'addition | délicieux = لذيذ جدًا. | délicieux = delicious.
+? La ___, s'il vous plaît, je voudrais choisir. | carte / clé / rue | لنختار نحتاج قائمة الطعام. | To choose, we need the menu.
+? Il y a trop de sel, c'est trop ___. | salé / sucré / froid | sel = ملح، salé = مالح. | sel = salt, salé = salty.
+
+@words W2 | الوجبات والمطعم | Meals and the restaurant
+le déjeuner | الغداء | lunch | Le déjeuner est à une heure. | الغداء الساعة الواحدة. | Lunch is at one. | 🕐
+le dîner | العشاء | dinner | Le dîner est prêt. | العشاء جاهز. | Dinner is ready. | 🍲
+un plat | طبق | dish | Le mansaf est un plat jordanien. | المنسف طبق أردني. | Mansaf is a Jordanian dish. | 🍛
+une entrée | مقبّلات | starter | Je prends une entrée. | آخذ مقبّلات. | I'm having a starter. | 🥗
+un dessert | حلوى | dessert | Tu veux un dessert ? | هل تريد حلوى؟ | Do you want a dessert? | 🍰
+un gâteau | كعكة | cake | C'est un gâteau au chocolat. | هذه كعكة بالشوكولاتة. | It's a chocolate cake. | 🎂
+le sucre | السكر | sugar | Je bois mon café sans sucre. | أشرب قهوتي بلا سكر. | I drink my coffee without sugar. | 🍬
+le sel | الملح | salt | Passe-moi le sel, s'il te plaît. | ناولني الملح من فضلك. | Pass me the salt, please. | 🧂
+le lait | الحليب | milk | Un café avec du lait. | قهوة مع حليب. | A coffee with milk. | 🥛
+un verre | كأس | glass | Je voudrais un verre d'eau. | أريد كأس ماء. | I'd like a glass of water. | 🥃
+une assiette | صحن | plate | Il y a une assiette sur la table. | يوجد صحن على الطاولة. | There is a plate on the table. | 🍽️
+un serveur | نادل | waiter | Le serveur apporte la carte. | النادل يحضر قائمة الطعام. | The waiter brings the menu. | 🤵
+* Une table pour {deux}, s'il vous plaît. | طاولة لشخصين من فضلك. | A table for two, please.
+* Qu'est-ce que vous {avez} comme dessert ? | ماذا عندكم من الحلويات؟ | What do you have for dessert?
+* Je suis {végétarien}. | أنا نباتي. | I'm vegetarian.
+* Un café {sans} sucre, s'il vous plaît. | قهوة بلا سكر من فضلك. | A coffee without sugar, please.
+* On {dîne} à huit heures. | نتعشّى الساعة الثامنة. | We have dinner at eight.
+* Le {plat} du jour, c'est quoi ? | ما هو طبق اليوم؟ | What's today's special?
+
+@lesson G1 | Du, de la, de l', des | أدوات التبعيض | Partitives: some
+intro | عندما نتكلم عن كمية غير محددة (بعض الخبز، بعض الماء) نستعمل du، de la، de l'، des. في العربية لا نقول شيئًا. | For an amount we don't count (some bread, some water) French uses du, de la, de l', des. English often says nothing; French must.
+sum | du pain، de la viande، de l'eau، des légumes. وفي النفي: pas de. | du pain, de la viande, de l'eau, des légumes. In the negative: pas de.
+# Je mange du pain. | آكل (بعض) الخبز | I eat (some) bread
+rule | مذكر: du. مؤنث: de la. قبل حرف علة: de l'. جمع: des. | Masculine: du. Feminine: de la. Before a vowel: de l'. Plural: des.
+rule | نستعملها مع الأكل والشرب: Je bois du café. Je mange de la soupe. | Use them with food and drink: Je bois du café. Je mange de la soupe.
+- du riz | (بعض) الأرز | some rice
+- de la viande | (بعض) اللحم | some meat
+- de l'eau | (بعض) الماء | some water
+- des légumes | (بعض) الخضار | some vegetables
+- de l'huile | (بعض) الزيت | some oil
+> Le matin, je mange du pain et du fromage. | صباحًا آكل الخبز والجبنة. | In the morning I eat bread and cheese.
+> Elle met de l'huile dans la salade. | هي تضع الزيت في السلطة. | She puts oil in the salad.
+? Je bois ___ café. | du / de la / des | café مذكر: du. | café is masculine: du.
+? Il mange ___ viande. | de la / du / de l' | viande مؤنث: de la. | viande is feminine: de la.
+? Tu veux ___ ? | de l'eau / de la eau / du eau | قبل حرف علة: de l'. | Before a vowel: de l'.
+? On achète ___ légumes. | des / du / de la | جمع: des. | Plural: des.
+? Je prépare ___ soupe. | de la / du / des | soupe مؤنث. | soupe is feminine.
+? Il y a ___ sucre dans le thé. | du / de la / de l' | sucre مذكر. | sucre is masculine.
+# Je n'ai pas de pain. | ليس عندي خبز | I don't have any bread
+rule | في النفي كلها تصير de: Je ne mange pas de viande. وقبل حرف علة: pas d'eau. | In the negative they all become de: Je ne mange pas de viande. Before a vowel: pas d'eau.
+rule | مع aimer، adorer، détester نستعمل le / la / les: J'aime le poisson. | With aimer, adorer, détester use le / la / les: J'aime le poisson.
+- Je ne bois pas de lait. | لا أشرب الحليب. | I don't drink milk.
+- Il n'y a pas d'eau. | لا يوجد ماء. | There is no water.
+- J'aime le fromage. | أحب الجبنة. | I like cheese.
+- Je déteste les œufs. | أكره البيض. | I hate eggs.
+- sans sucre | بلا سكر | without sugar
+> Je ne mange pas de poisson. | أنا لا آكل السمك. | I don't eat fish.
+> J'adore le chocolat, je mange du chocolat tous les jours ! | أعشق الشوكولاتة، آكلها كل يوم! | I love chocolate, I eat chocolate every day!
+? Je ne mange pas ___ viande. | de / de la / la | النفي: de. | Negative: de.
+? Il n'y a pas ___ sucre. | de / du / le | النفي: de. | Negative: de.
+? J'aime ___ thé. | le / du / de | aimer + le. | aimer + le.
+? Elle déteste ___ poisson. | le / du / de | détester + le. | détester + le.
+? Nous ne buvons pas ___. | d'alcool / de l'alcool / de alcool | قبل حرف علة في النفي: d'. | Negative before a vowel: d'.
+? Tu bois ___ lait le matin ? | du / de / des | كمية غير محددة في سؤال: du. | An uncounted amount in a question: du.
+
+@lesson G2 | Vouloir, pouvoir, devoir | يريد، يستطيع، يجب | want, can, must
+intro | ثلاثة أفعال مهمة يأتي بعدها فعل في المصدر: Je veux manger، Je peux entrer، Je dois partir. | Three key verbs followed by an infinitive: Je veux manger, Je peux entrer, Je dois partir.
+sum | je veux، je peux، je dois + مصدر. وللطلب بأدب: je voudrais. | je veux, je peux, je dois + infinitive. To be polite: je voudrais.
+# Je veux, je peux | أريد، أستطيع | I want, I can
+rule | vouloir: je veux، tu veux، il veut، nous voulons، vous voulez، ils veulent. | vouloir: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent.
+rule | pouvoir: je peux، tu peux، il peut، nous pouvons، vous pouvez، ils peuvent. | pouvoir: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent.
+rule | بعدهما فعل في المصدر: Je peux payer par carte ? | The next verb is an infinitive: Je peux payer par carte ?
+- je veux | أريد | I want
+- nous voulons | نريد | we want
+- je peux | أستطيع | I can
+- vous pouvez | تستطيعون | you can
+- ils veulent | هم يريدون | they want
+> Tu veux boire quelque chose ? | هل تريد أن تشرب شيئًا؟ | Do you want something to drink?
+> Est-ce que je peux payer par carte ? | هل يمكنني الدفع بالبطاقة؟ | Can I pay by card?
+? Tu ___ un dessert ? | veux / veut / veulent | tu veux. | tu veux.
+? Elle ne ___ pas venir ce soir. | peut / peux / pouvez | elle peut. | elle peut.
+? Vous ___ une table pour deux ? | voulez / veulent / voulons | vous voulez. | vous voulez.
+? Nous ne ___ pas rester. | pouvons / pouvez / peuvent | nous pouvons. | nous pouvons.
+? Les enfants ___ de la glace. | veulent / veut / voulez | ils veulent. | ils veulent.
+? Je peux ___ par carte ? | payer / paye / payez | بعد peux مصدر. | After peux, an infinitive.
+# Je dois | يجب أن | I must, I have to
+rule | devoir: je dois، tu dois، il doit، nous devons، vous devez، ils doivent. | devoir: je dois, tu dois, il doit, nous devons, vous devez, ils doivent.
+rule | في النفي نضع ne … pas حول الفعل الأول: Tu ne dois pas fumer. | In the negative, ne … pas goes around the first verb: Tu ne dois pas fumer.
+- je dois | يجب أن (أنا) | I must
+- il doit | يجب أن (هو) | he must
+- nous devons | يجب أن (نحن) | we must
+- ils doivent | يجب أن (هم) | they must
+- Je dois partir. | يجب أن أذهب. | I have to go.
+> Je dois rentrer à dix heures. | يجب أن أعود في العاشرة. | I have to be home at ten.
+> Vous devez réserver une table. | يجب أن تحجزوا طاولة. | You have to book a table.
+? Je ___ travailler demain. | dois / doit / devez | je dois. | je dois.
+? Il ___ prendre le bus. | doit / dois / doivent | il doit. | il doit.
+? Nous ___ partir. | devons / devez / doivent | nous devons. | nous devons.
+? Vous ___ parler français en classe. | devez / devons / doit | vous devez. | vous devez.
+? Tu ne ___ pas manger ça ! | dois / doit / devoir | tu dois. | tu dois.
+? Elles doivent ___ à la maison. | rester / restent / restez | بعد doivent مصدر. | After doivent, an infinitive.
+
+@lesson R1 | Lecture : Chez Farid | نص للقراءة: في مطعم فريد | Reading: At Farid's
+intro | لينا وبول يتغدّيان في مطعم صغير في باريس. | Lina and Paul have lunch in a little restaurant in Paris.
+sum | فهمنا حوار المطعم، وصرنا نطلب وجبة كاملة. | We understood the restaurant dialogue and can order a full meal.
+# Le déjeuner de Lina et Paul | غداء لينا وبول | Lina and Paul's lunch
+rule | اقرأ وانتبه: ماذا يطلب كل واحد؟ وكم الحساب؟ | Read and notice: what does each person order? How much is the bill?
+- comme plat | كطبق رئيسي | as a main course
+- une carafe d'eau | إبريق ماء | a jug of water
+- tout de suite | حالًا | right away
+- ça fait | المجموع | that comes to
+> Le serveur : Bonjour ! Une table pour deux ? | النادل: مرحبًا! طاولة لشخصين؟ | Waiter: Hello! A table for two?
+> Paul : Oui, s'il vous plaît, et la carte aussi. | بول: نعم من فضلك، وقائمة الطعام أيضًا. | Paul: Yes, please, and the menu too.
+> Lina : Je voudrais le poisson avec du riz. Je ne mange pas de viande. | لينا: أريد السمك مع الأرز. أنا لا آكل اللحم. | Lina: I'd like the fish with rice. I don't eat meat.
+> Paul : Pour moi, comme plat, le poulet et une carafe d'eau. | بول: لي الدجاج كطبق رئيسي، وإبريق ماء. | Paul: For me, the chicken as a main course, and a jug of water.
+> Le serveur : Tout de suite ! Et comme dessert ? Un gâteau au chocolat ? | النادل: حالًا! وللحلوى؟ كعكة بالشوكولاتة؟ | Waiter: Right away! And for dessert? A chocolate cake?
+> Lina : Oh oui ! … L'addition, s'il vous plaît. – Ça fait trente-deux euros. | لينا: نعم! … الحساب من فضلك. – المجموع 32 يورو. | Lina: Oh yes! … The bill, please. – That's thirty-two euros.
+? Lina prend ___. | le poisson / le poulet / la viande | Je voudrais le poisson. | Je voudrais le poisson.
+? Lina ne mange pas de ___. | viande / riz / poisson | Je ne mange pas de viande. | Je ne mange pas de viande.
+? Paul prend ___. | le poulet / le poisson / une soupe | Pour moi, le poulet. | Pour moi, le poulet.
+? Ils boivent de l'___. | eau / orange / café | une carafe d'eau. | une carafe d'eau.
+? Le dessert est ___. | au chocolat / à la pomme / au citron | un gâteau au chocolat. | un gâteau au chocolat.
+? L'addition fait ___ euros. | trente-deux / vingt-deux / trente | trente-deux euros. | trente-deux euros.
+# Commander un repas | طلب وجبة | Ordering a meal
+rule | رتّب طلبك: comme entrée، comme plat، comme dessert، comme boisson. | Order in parts: comme entrée, comme plat, comme dessert, comme boisson.
+rule | شيء محدد من القائمة: le poisson. كمية معه: avec du riz. | A set item on the menu: le poisson. An amount with it: avec du riz.
+- comme entrée | كمقبّلات | as a starter
+- comme dessert | كحلوى | for dessert
+- comme boisson | كشراب | to drink
+- avec du riz | مع الأرز | with rice
+> Comme entrée, je voudrais une soupe. | كمقبّلات أريد شوربة. | As a starter, I'd like a soup.
+> Je vais prendre le poulet avec des légumes. | سآخذ الدجاج مع الخضار. | I'll have the chicken with vegetables.
+? ___ dessert, je voudrais un gâteau. | Comme / Pour le / Avec le | comme dessert = كحلوى. | comme dessert = for dessert.
+? Le poisson ___ du riz, s'il vous plaît. | avec / sans de / et de | avec du riz = مع الأرز. | avec du riz = with rice.
+? Une carafe ___, s'il vous plaît. | d'eau / de l'eau / du eau | بعد كلمة كمية: d'. | After a quantity word: d'.
+? Ça ___ vingt euros. | fait / va / prend | ça fait = المجموع. | ça fait = that comes to.
+? Paul ne mange pas ___ dessert. | de / du / le | النفي: de. | Negative: de.
+
+@lesson Q1 | Révision : unité 7 | مراجعة الوحدة 7 | Review: unit 7
+intro | مراجعة الأكل والطلب، وأدوات التبعيض، وvouloir وpouvoir وdevoir. | Review of food and ordering, partitives, and vouloir, pouvoir, devoir.
+sum | راجعنا الوحدة 7. التالي: التسوّق والكميات. | Unit 7 reviewed. Next: shopping and quantities.
+words
+# Du pain, pas de pain | كمية، ونفي الكمية | Some bread, no bread
+rule | الكمية: du / de la / de l' / des. النفي: de. المشاعر مع aimer: le / la / les. | An amount: du / de la / de l' / des. Negative: de. Feelings with aimer: le / la / les.
+- Je veux du thé. | أريد شايًا. | I want some tea.
+- pas de thé | لا شاي | no tea
+- J'aime le thé. | أحب الشاي. | I like tea.
+- Je peux entrer ? | هل يمكنني الدخول؟ | Can I come in?
+> Mon père boit du thé sans sucre. | أبي يشرب الشاي بلا سكر. | My father drinks tea without sugar.
+> Nous devons acheter du lait et des œufs. | يجب أن نشتري الحليب والبيض. | We have to buy milk and eggs.
+? Il mange ___ salade. | de la / du / de l' | salade مؤنث. | salade is feminine.
+? Je ne mange pas ___ fromage. | de / du / le | النفي: de. | Negative: de.
+? Tu ___ venir avec nous ? | peux / peut / pouvoir | tu peux. | tu peux.
+? Vous ___ un café ? | voulez / veux / veulent | vous voulez. | vous voulez.
+? Elle ___ partir à midi. | doit / dois / devoir | elle doit. | elle doit.
+? J'adore ___ pommes. | les / des / de | adorer + les. | adorer + les.
+? Un verre ___ lait, s'il te plaît. | de / du / le | بعد كلمة كمية: de. | After a quantity word: de.
+? Je ___ un jus de pomme, s'il vous plaît. | voudrais / voudrait / voulez | je voudrais. | je voudrais.

@@ -22,6 +22,7 @@ import { LanguageProvider } from "@/components/LanguageProvider";
 import { LearningLanguageScope } from "@/components/language/LearningLanguageScope";
 import { SiteFooter } from "@/components/SiteFooter";
 import { LanguageSplashGate } from "@/components/language/LanguageSplashGate";
+import { AutoLearningLanguage } from "@/components/language/AutoLearningLanguage";
 import { useAuth } from "@/hooks/useAuth";
 import { setAuthNavigator } from "@/lib/auth-dialog";
 import { DeferredOverlays } from "@/components/DeferredOverlays";
@@ -393,7 +394,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <ThemeProvider>
-        <LanguageProvider initialLang={boot?.language}>
+        <LanguageProvider>
           <PresenceTracker />
           <LearningLanguageScope />
           <DeviceTracker />
@@ -414,6 +415,7 @@ function RootComponent() {
           <LearnerViewBar />
           <ServiceUpgradeDialog />
           <LanguageSplashGate />
+          <AutoLearningLanguage />
         </LanguageProvider>
       </ThemeProvider>
     </QueryClientProvider>

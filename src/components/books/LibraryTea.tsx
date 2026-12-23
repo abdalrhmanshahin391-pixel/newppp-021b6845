@@ -1,29 +1,13 @@
-// The library's calm top (Dec 2026, owner's pick): the sign-in page's black with its field of white
-// marks, and in the middle a white cup of tea on two books, its steam rising slowly. The field rings
-// out from the cup every few seconds and stays soft behind the words. Only the steam and the light
-// under the cup move (opacity and transform); with reduced motion nothing moves.
-import { forwardRef, type RefObject } from "react";
-import { SplashField } from "@/components/language/SplashField";
+// The library's cup of tea on two books, drawn in white lines with its steam rising slowly. It was the
+// top of /books until the desert scene took its place (LibraryStar.tsx, Dec 2026); the home page's
+// library part still shows it. Only the steam and the light under the cup move (opacity and
+// transform); with reduced motion nothing moves.
 import "./library-dark.css";
 
-/** A ring opens out from the cup this often, in seconds (the sign-in welcome page's pace). */
-const RING_EVERY_S = 2.6;
-
-/** The field of white marks behind the library's top, passed to PageHero as `art`. */
-export function LibraryField({
-  cup,
-  words,
-}: {
-  cup: RefObject<HTMLElement | null>;
-  words: RefObject<HTMLElement | null>;
-}) {
-  return <SplashField origin={cup} quiet={words} tone="white" ringEvery={RING_EVERY_S} />;
-}
-
 /** The cup of tea on two books, drawn in white lines. Decorative. */
-export const LibraryTea = forwardRef<HTMLSpanElement>(function LibraryTea(_, ref) {
+export function LibraryTea() {
   return (
-    <span ref={ref} className="lt-tea" aria-hidden="true">
+    <span className="lt-tea" aria-hidden="true">
       <span className="lt-glow" />
       <svg viewBox="0 0 210 200" focusable="false">
         <ellipse className="lt-dim" cx="105" cy="186" rx="86" ry="6" />
@@ -43,4 +27,4 @@ export const LibraryTea = forwardRef<HTMLSpanElement>(function LibraryTea(_, ref
       </svg>
     </span>
   );
-});
+}

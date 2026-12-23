@@ -15,41 +15,43 @@ next sections. The headline is the page's only `h1`, in Google Sans Flex 450 wit
 scale (107/72/56/40/44/36px at >1600/≤1600/≤1024/≤767/≤425/≤360). Keep it short and plain; do not
 add a subline or a second claim.
 
-## Home intro card (`IntroCard`)
+## Home introduction film (`IntroVideo`)
 
-Right under the home top: a black card, 16:9, 6px from each side of the page, corners 24px (36px
-above 768px). The timing in `intro-film.ts` follows the reference landing page's intro video
-section. We used its numbers and behaviour, not its code or video.
+Right under the home top: the owner's own film that introduces Uzywa (88 s, English, with voices),
+in the card that grows with the scroll. It took the place of the drawn «Uzywa Ultra» film
+(`IntroCard`, Dec 2026, at the owner's request) and moved up from the end of the page. The film is
+used as it is, and in English for every visitor; only the buttons follow the site's language.
 
+- **Card:** 16:9, 6px from each side of the page, corners 24px (36px above 768px), and never taller
+  than the screen under the top bar, so the whole film shows. A phone held upright gets the film's
+  tall cut in a 9:16 card; everything else (iPad both ways, computers, a phone on its side) the wide
+  cut.
 - **Scroll:** the card scales from 0.5 to 1 while its top moves from the bottom of the screen to
   the middle. On phones (≤768px) it scales from 0.92 to 1, ending 80% down. The curve is
   power2.out, and the card catches up with the scroll over 1s (power3.out, restarting from where
-  it is).
-- **Film:** drawn live on a canvas, in white and grey only.
-  - 0–0.5s: dots fly in and draw the cube's resting outline.
-  - 0.35–1.2s: the cube grows to 46% of the card's height, with a soft white glow behind it.
-  - 1.2–1.7s: it shrinks into its place beside the name.
-  - Around 1.6s: the live Uzywa (blue body, white eyes) takes over from the white dots.
-  - «Uzywa», then «Ultra», wipe in from the left.
-  - Behind everything, a slanted ring of dots turns slowly.
-  - The film repeats every 12s. It starts when 40% of the card is in view and stops off screen.
-- **Controls:**
-  - Tapping the card, or pressing Enter, replays the film.
-  - The round 48px button pauses and plays it.
-  - With a mouse, the pointer becomes a white «Replay intro» pill. It appears with a 0.3s
-    back-out, follows the pointer in 0.35s (power2.out) and hides in 0.2s. The round button
-    hides while the pointer is on the card, until the pointer reaches it.
-- **Reduced motion or Save-Data:** no scaling and no film. The card shows the cube and the name,
-  still.
-- **Not taken from the reference:** its product screens and its logo.
-- **Check:** `scripts/check-intro-card.mjs`.
+  it is). Numbers in `intro-scroll.ts`.
+- **Playback:** it plays by itself, silent (browsers allow no sound before a press), from 35% in
+  view, and stops off screen or in a hidden tab, sound included. Nothing but the poster is fetched
+  before that. If a phone refuses (Low Power Mode), the poster stays and the buttons start it.
+- **Sound:** a tap anywhere on the film, or the white «Play with sound» / «شغّل الصوت» pill at the
+  bottom left (in Arabic too: that corner of the film is empty), turns the sound on. The first time, the film goes back to its start so
+  nothing said is missed. While it is on, the pill is a round dark button that mutes; a tap on the
+  film mutes too. At the end the film goes on silently from the start.
+- **Pause:** the round 48px button (44px on phones) at the bottom right.
+- **Mouse:** while the film is silent the pointer becomes a white «Play with sound» pill (0.3s
+  back-out, follows in 0.35s, hides in 0.2s) and the corner pill steps aside.
+- **Reduced motion or Save-Data:** no scaling and nothing plays by itself; the poster waits.
+- **Files:** `public/home/videos/intro-wide` (1920×1080) and `intro-tall` (720×1280), each as MP4
+  (H.264, 60 fps) and WebM (VP9, 30 fps, for browsers without H.264), plus a poster frame. To swap
+  the film, add the new files under a new name and delete the old ones.
+- **Check:** `scripts/check-intro-video.mjs`.
 
 ## Home order and the real-look sections (Dec 2026)
 
 The owner asked for the home page to look like the real site, with the most important and newest
 things first. Order (`ProHome.tsx`, checked by `scripts/check-home-page.mjs`): UltraHero → the
-owner's two screen recordings (`FeatureVideos`) → lessons (`HomeLessons`) → library
-(`HomeLibrary`) → games (`HomeGames`) → Emith → the intro film (`IntroCard`) → Under the hood.
+owner's introduction film (`IntroVideo`) → the owner's three screen recordings (`FeatureVideos`) →
+lessons (`HomeLessons`) → library (`HomeLibrary`) → games (`HomeGames`) → Emith → Under the hood.
 
 - **Removed:** the feature rows (`FeatureExplorer`, drawn mockups of words, lessons and games), the
   topic stickers (`TopicsStrip`) and the light library preview (`AppWindow`, `LibraryShelves`).
@@ -625,8 +627,8 @@ groups of real links and the existing legal destinations stay available. Short
 opening copy and Start learning sit beside the links on desktop; on phones they
 stack above two link columns. A large decorative Uzywa wordmark closes the page,
 with one thin blue learning thread behind its letters. Existing bundled Noto Sans
-Arabic supports Arabic copy. No new font assets, image downloads, scroll listeners
-or automatic animations. Links have 44px hit areas,
+Arabic supports Arabic copy. No new font assets, image downloads or scroll
+listeners; the one animation is Emith's, below. Links have 44px hit areas,
 readable muted text, visible focus and RTL layouts. Full-screen study keeps its
 footer exclusion.
 
@@ -635,6 +637,17 @@ look), as first done for the blog: the blog's
 white surface with a thin `#e6e5e4` rule, ink `#181719` text, muted `#646365`, the grotesk
 font, 14px links, a lighter 500-weight heading, the black pill «Start learning» like the blog
 header, and a pale `#efeeed` wordmark. Layout, links and the blue thread are unchanged.
+
+**Emith on the letters** (Dec 2026, the owner's request; `EmithFooterFilm.tsx`, drawn by
+`emith-film/ledge.ts` with the board films' pen): she lies on top of the big UZYWA letters, cheek
+on her fist, feet in the air, and holds the end of the blue thread. With it she draws a flower, a
+heart, then a star, each one line; she looks up and smiles, taps the thread, and the drawing runs
+back into it and off behind the letters as a wave. The thread comes out of the U's opening, and
+makes one loop in the open air beside her where there is room (none on a phone). Each visit starts
+with the next drawing. Her lines are the footer's own text colour on its own surface, so the dark
+footer shows her in chalk. She is fetched only when the footer is within 900px, stops off the
+screen, and is one still picture with reduced motion; without her the footer keeps the plain
+thread. `scripts/check-footer.mjs` holds her place on the letters from 320 to 1920px.
 
 The study header keeps Back to lessons and optional PDF download. The lesson
 title and admin-preview notice remain available to screen readers. Visible sample
@@ -784,6 +797,20 @@ day (`free_talk_seconds`, `free_talk_period = 'daily'`) and Groq AI requests a m
   Books Reader keeps its ink card with an edge; the Emith top-up is dark with the white pill. The
   white header pill is unchanged. Words and plans are unchanged. Cards lift 3px on hover (none with
   reduced motion). Checked by `scripts/check-pricing-look.mjs` (sample plans, screenshots).
+- **Emith beside the title (owner's request, Dec 2026; `EmithPricingFilm`, two films in
+  `src/components/rita/emith-film/pricing-films.ts`):** in the empty place at the end side of the
+  title she plays two films in turn, always facing the reader. With a hot mug (a white «Ü» on it, which
+  is also a smile): she sips, the steam covers her glasses, she waits blind until they clear, laughs
+  and lifts the mug to you. With four letter balloons: she waves, they pull her off her feet, she
+  laughs and comes down with a wink. She stands behind the «Emith requests» card, whose upper edge is
+  the picture's lower edge: she pops up from behind it (0.85s, a small bounce), plays once (about
+  11s), ducks (0.45s) and comes back with the other. Same pen as the board's films: ink #121212, white
+  and #2b6df0, here with a 5px white edge like a sticker so she reads on the dark page; what floats
+  round her is #8fb2ff. Up to 530px wide on a laptop and a lying iPad; about 320px on an upright iPad
+  (the words keep to 440px beside her); on a phone 290px, between the words and the card. Mirrored
+  place right to left. Decorative (hidden from screen readers), fetched after the page, its place kept
+  from the start, stopped while off the screen; each visit starts with the other film. Reduced motion:
+  one still picture. The billing switch, when there is a choice, sits under the lead.
 - A one-line lead under «Plans and pricing»; the billing switch only when there is a choice.
 - Five cards, one row on wide screens (2 or 3 columns below that, one on phones). Each card: name,
   price, tagline, then two figure tiles (white 6% fill, 16px corners, 22px figure and a 13px
@@ -1196,15 +1223,24 @@ moment; then one last ring opens out, the book grows to 106% (0.45s) and the scr
 Errors skip it and show the plain message as before. Reduced motion: no field, nothing turns,
 fades only.
 
-**The library on the sign-in page's black (Dec 2026, the owner's pick, `library-dark.css` and
-`LibraryTea.tsx`, under `.lb.lb-dark`).** Replaces the painted storybook night (removed with its
-pictures). Black, white and greys only, on top of the home page's look below:
-- **Top:** `PageHero` on #0c0c10 with `SplashField` in white marks (the sign-in page's field) as its
-  `art`, a ring opening out every 2.6s from a white line drawing of a cup of tea on two books
-  (`top`), its steam rising slowly in three curls and a soft light breathing under it; the marks stay
-  soft behind the words (`innerRef`). White title, light grey lead, the search the same white pill
-  (dark words, a black «Search», the blue focus ring), the counts in grey with white numbers. No
-  Emith, no epigraph. Reduced motion: no field, the steam still and faint.
+**The library on the sign-in page's black (Dec 2026, the owner's pick, `library-dark.css`, under
+`.lb.lb-dark`).** Black, white and greys, on top of the home page's look below; the scene at the top
+is the only colour besides the covers:
+- **Top (Dec 2026, the owner's pick, in place of the cup of tea):** `LibraryStar.tsx` and
+  `star/desert.ts`, passed to `PageHero` as `art` and `top`. A man of our own (short beard, long hair
+  swept back) in a plain brown robe with a cloth belt stands on a dune at night, a blue book with a
+  small star in his hand, looking up at one star. Emith's pen: off-white lines (#f6f4ee) on #0c0c10,
+  flat brown (#6c4430, shadow #38231a, light #906247), Uzywa's blue only on the book. The field of
+  faint white marks rings out from the star. The ground draws itself first, then he does, then the
+  star lights (3.4s); after that his robe, hair and the sand move in an 8s loop that closes on
+  itself. The dune sinks into the page's black and the title begins right under it, so nothing is
+  drawn behind words. Height `--ls-art`: 340 to 500px, at most 54% of the window, so the search stays
+  on the first screen. One canvas, no library; code and movement
+  (`public/media/library/desert-star.json`) load after the page and its place is kept; it stops off
+  the screen; reduced motion: one still picture. White title, light grey lead, the search the same
+  white pill (dark words, a black «Search», the blue focus ring), the counts in grey with white
+  numbers. No Emith, no epigraph. The cup of tea (`LibraryTea.tsx`) stays in the home page's library
+  part.
 - **Page:** #0c0c10 all the way down. Pills, buttons, chips, tags and selects dark (#17171d with a
   white hairline); the chosen pill, the main button, the level chip and the active filters white with
   dark words. The category band is the black, blurred.
@@ -1212,6 +1248,27 @@ pictures). Black, white and greys only, on top of the home page's look below:
   pill; **shelves** on a faint white rail; the **book's window**, empty states, the reader's own
   books and the loading boxes dark too. Ratings keep their amber stars.
 - The site's top bar stays the white pill.
+
+**Regular and paid books (Dec 2026, the owner's request, `PaidBooks.tsx`, `paid-books.css`).** Once a
+book is for sale the library has two sides, and two large buttons at the very top (one dark pill,
+520px, the open side white) go between them. The desert scene starts right under them (92px down) and
+is that much shorter, so the search stays on the first screen. The paid side (`/books?view=paid`) is the same black
+page and the same rows as the regular one, with its own title and no search or category pills: the
+owner turned down a gold hall with arches, so no design of its own, no gold, no colour. A paid book is
+on its own side only: shelves, lists, totals and filter counts on the regular side leave it out
+(`library-paid.ts`); a search and the favourites find it, with its price on it. With nothing for sale
+there are no buttons.
+- **The price is the one difference:** a white paper tag, cut to a point with a hole, over the outer
+  edge of the cover (18px bold figures; it lifts with the book). A bought book's tag is a tick and
+  «Yours». Under the title: the Arabic name, then one line, «Pay once, keep it», «Open it any time» or
+  «With your plan». A book that is not locked yet has no tag, even when a price is set, so no
+  price shows for something that is not sold; none is ever made up. The book's window shows the price
+  and «Buy the book» in place of the reading buttons.
+- **Covers without words** (`scripts/german-vocab-books/build_covers.mjs`): woven cloth (green, blue,
+  wine), gold foil lines and corner ornaments, and a paper-cut scene in an arched opening; Uzywa's mark
+  in a gold ring at the foot. The title is always text beside the cover, never on it.
+- **Checks:** `scripts/check-library-look.mjs` (both sides, with and without a price) and
+  `scripts/check-own-books.mjs` (the books really open, for the right readers only).
 
 **The home page's look (Nov 2026, `library-look.css`, everything under `.lb`).** This sits on top
 of the rules below and replaces their look where they differ:
@@ -2109,12 +2166,12 @@ with up to 350 GPU layers. The fixes keep every animation and its look; they mak
   2D `translate()`, so off screen they are plain paint. No `translate3d` "to force the GPU".
 - **Scroll handlers** run only while their section is near the screen (an IntersectionObserver)
   and at most once a frame (`requestAnimationFrame`); never a layout read on every scroll of the
-  whole page (`FeatureExplorer` drift, `IntroCard` catch-up).
+  whole page (`FeatureExplorer` drift, `IntroVideo` catch-up).
 - **Animated canvases** (`src/lib/render-quality.ts`): phones draw at a pixel ratio of 1.5 at most
   (tablets and computers 2); a frame pacer steps the resolution down (100% → 80% → 65%) while frames
   keep being dropped and back up after six smooth seconds. A system cap (iOS Low Power Mode holds
-  animations at 30 fps) is not taken for slowness. Used by the home hero field, Emith's dashes, the
-  intro film and the page heroes' dot field. A new animated canvas uses it too.
+  animations at 30 fps) is not taken for slowness. Used by the home hero field, Emith's dashes
+  and the page heroes' dot field. A new animated canvas uses it too.
 - **Looping animations** move `transform` or `opacity` only. Loading shimmers move a highlight
   (`::after`) with `transform`, not `background-position` (which repaints every frame).
 - **Fonts** are served by the site itself (`src/assets/fonts`, hashed and cached for a year), not
@@ -2161,11 +2218,6 @@ typed letters at once. The fixes keep every animation and its look:
   its own GPU layer while it runs, a few hundred at once; a colour fade is drawn with the text. Tried
   on the live page first: phone 41 → 58 frames a second, WebKit 15–24 → 33. Checks measure a
   letter's colour alpha against its paragraph's. Typed letters (`visibility`) cost little and stay.
-- **The intro film's ring** (`intro-film.ts`, `prepareRing` / `ringPoints`): each dot's fixed sines
-  and cosines are worked out once; a frame only adds the turn with the angle-sum rule (no
-  trigonometry per dot; a test holds it equal to `ringPoint`). The card reads its place only after
-  a scroll or a resize (and twice a second), not on every frame, and its styles are written only
-  when they change. An unchanged style write still costs a style pass on the next frame.
 - **The cube's path numbers** (`formatCoord` in `mascot-shape.ts`) are written from the rounded
   integer, the same text as `toFixed` (tested on a million values, halves included), about three
   times faster; a cube writes a few hundred a frame.
@@ -2609,10 +2661,19 @@ Where it is:
   is never mounted again.
 
 The board's states:
-- Empty (call started, nothing asked yet): a white ruled page with the Uzywa mark, a pen in a blue
-  tile, «هون بتنكتب القواعد والكلمات», one line on how it works (any part of it, or of the chat,
-  goes to Emith), and three things to ask for in the language being learned: two rules and a word
-  list («كلمات عن المطبخ») (white pills; a tap sends the line to Uzywa; dimmed with no call).
+- Empty (call started, nothing asked yet): a ruled notebook page from edge to edge (white, rules
+  #dfe4f0 every 34px, a pale blue #c3d5fb margin 44px from the left, 28px on a phone; the owner's
+  pick), with Emith in the middle (`EmithBoardFilm`, Dec 2026, the owner's pick; she took the place
+  of a pen, a heading, a line and three things to ask for; a screen reader still gets the heading
+  and the line). Her figure is filled white, so the rules pass behind her. Three hand-drawn films
+  take turns, always facing the learner: she peeks over a blue book, hides and pops out with a laugh
+  and a wink; she writes «Hallo» (a German learner) or «Hello» in the air and blows it away; she
+  waits for an answer and jumps when it is right. In the first two she is behind a desk, so no
+  picture ends in a cut figure. Each draws itself in (2.3s), plays once (8 to 11s), rubs itself out
+  and gives way to the next; each opening starts with the next one. Light only: ink #121212 lines
+  and Uzywa's blue #2b6df0 on white, up to 620px wide. The lines are worked out in code
+  (`src/components/rita/emith-film/`, no pictures, no library), fetched only when an empty board
+  shows. The moment Uzywa starts writing they are gone. Reduced motion: one still picture.
 - Writing: a «عم تكتب…» tab with a pulsing dot, and a page whose lines draw themselves in.
 - Written: the guide on the grey page, rising 12px and its parts settling in order (the guide's
   `reveal` option; nothing moves with reduced motion). Each rule of the call is a tab (ink when
@@ -2793,23 +2854,26 @@ feels full when it opens.
 
 ## The owner's screen recordings on the home page (`FeatureVideos`)
 
-Right after the feature rows, two separate sections, each with one of the owner's own screen
+Right after the introduction film, three separate sections, each with one of the owner's own screen
 recordings of the real app (Dec 2026). The recordings are used as they are, not redrawn: the owner
 asked for their videos, not a recreation (a drawn film, `FeatureFilm`, was tried and removed).
 
 - **Free talk:** the learner asks for philosophy words "on the right" and Uzywa writes them on the
-  board. **Flashcards and practice:** the learner selects words on the board, taps Emith, and gets
-  flashcards and multiple-choice practice.
-- **Each section:** a small pill (mic or layers icon), a 42px heading (30px on phones), a short
+  board, after Emith's drawings on the empty board. **Flashcards:** the learner selects words on the
+  board, taps Emith and flips the cards (the first recording, kept as it was; its last seconds also
+  show practice). **Questions:** the same selection turned into multiple-choice questions, with the
+  answer explained and saving to Lecture Lab.
+- **Each section:** a small pill (mic, layers or checklist icon), a 42px heading (30px on phones), a short
   text, three numbered steps and a black "Try free talk" link to `/rita-conversations`, beside the
   recording in a soft grey frame (32px corners). The second section is mirrored and sits on a light
-  grey band so the two read apart. Under 1024px the copy sits above the recording; on phones the
+  grey band so the three read apart. Under 1024px the copy sits above the recording; on phones the
   recording takes the full width.
 - **Playback:** muted, looping, inline on iPhone, no controls and nothing to press (it should not
   look like a player). It loads only as it nears the screen and pauses off screen. If a phone
   refuses autoplay (Low Power Mode), the first frame stays as a picture.
 - **Files:** `public/home/videos/`, made from the originals with no sound, 30 fps: 960px wide for
   phones and 1600px for larger screens, each as MP4 (H.264) and WebM (VP9), plus a poster frame.
-  To swap a recording, replace these files from the new original with the same names and sizes.
+  The iPad's status bar and Safari's address are cropped off the top. To swap a recording, add the
+  new files under a new name and delete the old ones, so no browser keeps showing an old copy.
 - **Words:** in the UI language (Arabic or English).
 - **Check:** `scripts/check-feature-videos.mjs` (Chromium and WebKit in CI).

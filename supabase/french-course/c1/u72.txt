@@ -1,0 +1,206 @@
+@unit 72 | الاقتصاد والعدالة | Economy and justice
+
+@words W1 | المال والدولة | Money and the state
+la déflation | انخفاض عام في الأسعار | deflation | Le pays craint la déflation. | يخشى البلد انخفاضًا عامًا في الأسعار. | The country fears deflation. | 📉
+la conjoncture | الظرف الاقتصادي | economic climate | La conjoncture est mauvaise. | الظرف الاقتصادي سيئ. | The economic climate is poor. | 🌦️
+une récession | ركود | recession | Le pays entre dans une récession. | يدخل البلد في ركود. | The country is entering a recession. | 📉
+la fiscalité | النظام الضريبي | taxation | La fiscalité doit être plus juste. | يجب أن يكون النظام الضريبي أعدل. | Taxation should be fairer. | 🧾
+un paradis fiscal | ملاذ ضريبي | tax haven | Il cache son argent dans un paradis fiscal. | يخفي ماله في ملاذ ضريبي. | He hides his money in a tax haven. | 🏝️
+le patrimoine immobilier | الأملاك العقارية | property assets | Le patrimoine immobilier se transmet. | تُورَّث الأملاك العقارية. | Property assets are passed on. | 🏘️
+la mainmise | السيطرة | stranglehold | On critique la mainmise de trois groupes. | تُنتقد سيطرة ثلاث مجموعات. | Three groups' stranglehold is criticised. | ✊
+spéculer | يضارب | to speculate | Certains osent spéculer sur le blé. | يجرؤ البعض على المضاربة بالقمح. | Some dare to speculate on wheat. | 🌾
+renflouer | ينقذ ماليًا | to bail out | L'État va renflouer la banque. | ستنقذ الدولة البنك ماليًا. | The state will bail out the bank. | 🛟
+creuser l'écart | يوسّع الفجوة | to widen the gap | La crise peut creuser l'écart. | يمكن أن توسّع الأزمة الفجوة. | The crisis can widen the gap. | ↔️
+florissant | مزدهر | flourishing | Son commerce est florissant. | تجارته مزدهرة. | His business is flourishing. | 🌸
+précaire | هش، غير مستقر | insecure, precarious | Son emploi est précaire. | عمله غير مستقر. | Her job is insecure. | 🧊
+* La {conjoncture} est favorable aux petites entreprises. | الظرف مناسب للشركات الصغيرة. | The climate favours small businesses.
+* On a {renfloué} la compagnie aérienne. | أُنقذت شركة الطيران ماليًا. | The airline was bailed out.
+* Beaucoup de contrats restent {précaires}. | تبقى عقود كثيرة غير مستقرة. | Many contracts remain insecure.
+* Un marché {florissant} attire les voleurs. | السوق المزدهرة تجذب اللصوص. | A flourishing market attracts thieves.
+* Il a {spéculé} et tout perdu. | ضارب وخسر كل شيء. | He speculated and lost everything.
+* La {fiscalité} change tous les ans. | يتغير النظام الضريبي كل سنة. | Taxation changes every year.
+
+@lesson S1 | Débattre de chiffres | نقاش بالأرقام | Debating with figures
+intro | الأرقام لا تتكلم وحدها. نستعملها ونشكك فيها بأدب. | Figures don't speak for themselves. Using them, and questioning them politely.
+sum | Les chiffres sont têtus. / Tout dépend de ce que l'on compte. / Rapporté à… | Les chiffres sont têtus. / Tout dépend de ce que l'on compte. / Rapporté à…
+# S'appuyer sur un chiffre | نستند إلى رقم | Leaning on a figure
+rule | Les chiffres parlent d'eux-mêmes. En l'espace de dix ans… Cela revient à… | Les chiffres parlent d'eux-mêmes. En l'espace de dix ans… Cela revient à…
+rule | نقارن: Rapporté au nombre d'habitants، c'est peu. | Comparing: Rapporté au nombre d'habitants, c'est peu.
+- à titre de comparaison | على سبيل المقارنة | by way of comparison
+- rapporté à | بالنسبة إلى | in proportion to
+- en l'espace de | خلال | in the space of
+- un ordre de grandeur | تقدير تقريبي للحجم | a rough idea of scale
+- chiffres à l'appui | مدعومًا بالأرقام | with figures to back it up
+> Elle a démontré le contraire, chiffres à l'appui. | أثبتت العكس مدعومة بالأرقام. | She proved the opposite, with figures to back it up.
+> Cela revient à donner dix euros par personne. | هذا يعادل إعطاء عشرة يوروهات لكل شخص. | That comes down to giving ten euros per person.
+? Il parle toujours chiffres à l'___. | appui / appel / apport | العبارة: chiffres à l'appui. | The phrase: chiffres à l'appui.
+? ___ au nombre d'habitants, le budget est faible. | Rapporté / Reporté / Apporté | بالنسبة إلى: rapporté à. | In proportion to: rapporté à.
+? Les prix ont doublé en l'___ de deux ans. | espace / espèce / étape | العبارة: en l'espace de. | The phrase: en l'espace de.
+? Cela ___ à payer deux fois. | revient / devient / parvient | يعادل: revenir à. | Amounts to: revenir à.
+? Donne-moi un ordre de ___, pas un chiffre exact. | grandeur / largeur / hauteur | العبارة: ordre de grandeur. | The phrase: ordre de grandeur.
+? À ___ de comparaison, voici l'an dernier. | titre / tirage / tir | العبارة: à titre de comparaison. | The phrase: à titre de comparaison.
+# Contester un chiffre | نشكك في رقم | Challenging a figure
+rule | Tout dépend de ce que l'on compte. Ce chiffre cache une réalité plus sombre. | Tout dépend de ce que l'on compte. Ce chiffre cache une réalité plus sombre.
+rule | المتوسط يخفي الفروق: Une moyenne ne dit rien des écarts. | An average hides the gaps: Une moyenne ne dit rien des écarts.
+- l'arbre qui cache la forêt | الشجرة التي تخفي الغابة | the detail that hides the big picture
+- comparer ce qui est comparable | نقارن المتشابه | to compare like with like
+- sorti de son contexte | خارج سياقه | out of context
+- à y regarder de près | عند النظر عن قرب | on closer inspection
+> Ce succès est l'arbre qui cache la forêt. | هذا النجاح هو الشجرة التي تخفي الغابة. | That success hides the bigger picture.
+> À y regarder de près, les plus pauvres n'ont rien gagné. | عند النظر عن قرب لم يكسب الأفقر شيئًا. | On closer inspection, the poorest gained nothing.
+? C'est l'arbre qui cache la ___. | forêt / feuille / montagne | العبارة ثابتة. | A fixed phrase.
+? Il faut comparer ce qui est ___. | comparable / comparant / comparaison | العبارة ثابتة. | A fixed phrase.
+? Votre chiffre est sorti de son ___. | contexte / prétexte / contraste | خارج السياق. | Out of context.
+? À y ___ de près, le calcul est faux. | regarder / regardant / regardé | à y + مصدر. | à y + infinitive.
+? Tout dépend ___ ce que l'on mesure. | de / à / sur | dépendre de. | dépendre de.
+? On fait ___ aux chiffres ce qu'on veut. | dire / dit / disant | faire + مصدر. | faire + infinitive.
+
+@words W2 | العدالة الاجتماعية | Social justice
+la cohésion sociale | التماسك الاجتماعي | social cohesion | L'école doit favoriser la cohésion sociale. | يجب أن تعزز المدرسة التماسك الاجتماعي. | Schools should foster social cohesion. | 🧑‍🤝‍🧑
+un allocataire | مستفيد من إعانة | benefit recipient | Chaque allocataire reçoit une lettre. | يستلم كل مستفيد رسالة. | Each recipient gets a letter. | 📬
+l'ascenseur social | الترقي الاجتماعي | social mobility | On dit que l'ascenseur social est en panne. | يقال إن الترقي الاجتماعي معطل. | They say social mobility has stalled. | 🛗
+l'entraide | التعاون المتبادل | mutual aid | L'entraide ne se décrète pas. | التعاون لا يُفرض بقرار. | Mutual aid can't be decreed. | 🤝
+un seuil de pauvreté | خط الفقر | poverty line | Ils vivent sous un seuil de pauvreté indigne. | يعيشون تحت خط فقر لا يليق. | They live below a shameful poverty line. | 📊
+un nanti | ميسور | wealthy person | On l'accuse d'être un nanti. | يُتهم بأنه من الميسورين. | He's accused of being one of the haves. | 🎩
+redistribuer | يعيد التوزيع | to redistribute | L'impôt sert à redistribuer les richesses. | تفيد الضريبة في إعادة توزيع الثروات. | Tax serves to redistribute wealth. | 🔄
+léser | يضر بحق | to wrong, to disadvantage | Cette règle peut léser les femmes. | قد تضر هذه القاعدة بحق النساء. | This rule may disadvantage women. | ⚖️
+subvenir aux besoins de | يعيل، يلبي حاجات | to provide for | Elle doit subvenir aux besoins de ses frères. | عليها أن تعيل إخوتها. | She has to provide for her brothers. | 🍞
+joindre les deux bouts | يدبّر معيشته | to make ends meet | Il peine à joindre les deux bouts. | يصعب عليه تدبير معيشته. | He struggles to make ends meet. | 🪢
+démuni | معوز | destitute | On aide un homme démuni. | نساعد رجلًا معوزًا. | We're helping a destitute man. | 🥣
+inique | جائر | iniquitous, grossly unfair | Le partage est inique. | القسمة جائرة. | The division is grossly unfair. | 🍰
+* On aide les plus {démunis}. | نساعد الأكثر عوزًا. | We help the most deprived.
+* Il s'est senti {lésé}. | شعر بأن حقه مهضوم. | He felt wronged.
+* L'argent a été {redistribué} aux familles. | أُعيد توزيع المال على العائلات. | The money was redistributed to families.
+* On a voté une loi {inique}. | صُوّت على قانون جائر. | A grossly unfair law was passed.
+* Les {nantis} ne prennent pas le bus. | الميسورون لا يركبون الباص. | The well-off don't take the bus.
+* Un réseau d'{entraide} est né ici. | نشأت هنا شبكة تعاون. | A mutual aid network was born here.
+
+@lesson G1 | Cause et conséquence soutenues | السبب والنتيجة بأسلوب راقٍ | Formal cause and consequence
+intro | parce que تكفي في البيت. في مقال أو رسالة رسمية نحتاج إلى أدق منها. | parce que is enough at home. In an essay or formal letter we need finer tools.
+sum | eu égard à، faute de، à force de، d'autant que. partant، de ce fait، si bien que، au point de. | eu égard à, faute de, à force de, d'autant que. partant, de ce fait, si bien que, au point de.
+# Nuancer la cause | سبب بدقة | Fine-tuning cause
+rule | eu égard à = نظرًا إلى. sous prétexte de = بحجة. à force de + تكرار. faute de = لعدم وجود. | eu égard à = in view of. sous prétexte de = on the pretext of. à force de + repetition. faute de = for lack of.
+rule | d'autant (plus) que = خصوصًا وأن. non que + subjonctif … mais… = ليس لأن… بل. | d'autant (plus) que = all the more so as. non que + subjonctif … mais… = not that… but.
+- eu égard à | نظرًا إلى | in view of
+- à force de travail | بكثرة العمل | by dint of hard work
+- sous prétexte que | بحجة أن | on the pretext that
+- non que… mais… | ليس لأن… بل… | not that… but…
+> Je refuse, non que je sois avare, mais c'est injuste. | أرفض، ليس لأني بخيل بل لأن هذا غير عادل. | I refuse, not that I'm mean, but because it's unfair.
+> Il a tout remboursé à force de travail. | سدد كل شيء بكثرة العمل. | He paid it all back by dint of hard work.
+? Eu ___ à son âge, on l'a dispensé. | égard / égal / écart | العبارة: eu égard à. | The phrase: eu égard à.
+? À ___ de crier, il n'a plus de voix. | force / cause / peine | تكرار: à force de. | Repetition: à force de.
+? Non qu'il ___ pauvre, mais il compte tout. | soit / est / serait | non que + subjonctif. | non que + subjonctif.
+? Il n'a pas payé, sous ___ que la lettre était perdue. | prétexte / contexte / texte | بحجة: sous prétexte que. | On the pretext: sous prétexte que.
+? C'est grave, d'___ plus qu'il y a des enfants. | autant / autre / autrement | العبارة: d'autant plus que. | The phrase: d'autant plus que.
+? ___ de moyens, l'école a fermé. | Faute / Force / Grâce | لعدم وجود: faute de. | For lack of: faute de.
+# Nuancer la conséquence | نتيجة بدقة | Fine-tuning consequence
+rule | partant (راقٍ)، de ce fait، dès lors، aussi + قلب: Aussi a-t-il refusé. | partant (high style), de ce fait, dès lors, aussi + inversion: Aussi a-t-il refusé.
+rule | si bien que + indicatif = فحدث أن. au point de + مصدر = إلى حد أن. | si bien que + indicative = with the result that. au point de + infinitive = to the point of.
+rule | trop … pour que + subjonctif: C'est trop cher pour qu'on l'achète. | trop … pour que + subjonctif: C'est trop cher pour qu'on l'achète.
+- de ce fait | وبسبب ذلك | because of this
+- dès lors | ومن ثم | from then on, hence
+- au point de | إلى حد أن | to the point of
+- Aussi a-t-il refusé. | ولذلك رفض. | And so he refused.
+> Les loyers ont doublé ; aussi beaucoup sont-ils partis. | تضاعفت الإيجارات ولذلك رحل كثيرون. | Rents have doubled, and so many people have left.
+> Il est endetté au point de ne plus dormir. | هو مديون إلى حد أنه لم يعد ينام. | He's so deep in debt that he can't sleep.
+? Il a plu, si ___ que la fête a été annulée. | bien / bon / tant | العبارة: si bien que. | The phrase: si bien que.
+? Elle travaille ___ point d'oublier de manger. | au / à / en | العبارة: au point de. | The phrase: au point de.
+? Ses amis s'ennuyaient ; aussi ___ partis. | sont-ils / ils sont / sont eux | aussi + قلب. | aussi + inversion.
+? C'est trop tard pour qu'on ___ quelque chose. | fasse / fait / fera | pour que + subjonctif. | pour que + subjonctif.
+? De ce ___, le prix a baissé. | fait / faite / fête | العبارة: de ce fait. | The phrase: de ce fait.
+? Il a menti ; dès ___, je ne le crois plus. | lors / alors / hors | العبارة: dès lors. | The phrase: dès lors.
+
+@lesson G2 | Paronymes et faux amis | كلمات متشابهة وخادعة | Lookalikes and false friends
+intro | éminent وimminent، actuellement وليس actually: الفخاخ التي تكشف غير المنتبه. | éminent and imminent, actuellement which isn't actually: traps for the careless.
+sum | éminent بارز، imminent وشيك. actuellement حاليًا. éventuellement ربما. | éminent distinguished, imminent about to happen. actuellement at present. éventuellement possibly.
+# Les paronymes | المتشابهات | Lookalikes
+rule | éminent بارز / imminent وشيك. effraction كسر / infraction مخالفة. | éminent distinguished / imminent impending. effraction break-in / infraction offence.
+rule | prodige معجزة / prodigue مسرف. conjoncture ظرف / conjecture تخمين. | prodige prodigy / prodigue wasteful. conjoncture climate / conjecture guess.
+- une éruption volcanique | ثوران بركان | a volcanic eruption
+- une irruption | اقتحام مفاجئ | a sudden entrance
+- collision | اصطدام | a collision
+- collusion | تواطؤ | collusion
+- perpétrer un crime | يرتكب جريمة | to commit a crime
+- perpétuer une tradition | يديم تقليدًا | to carry on a tradition
+> L'accord est imminent : ils signent demain. | الاتفاق وشيك: سيوقعون غدًا. | The deal is imminent: they sign tomorrow.
+> Les voleurs sont entrés par effraction. | دخل اللصوص بالكسر. | The burglars broke in.
+? Le départ est ___ : montez vite ! | imminent / éminent / émanant | وشيك: imminent. | About to happen: imminent.
+? Il a fait ___ dans la salle sans frapper. | irruption / éruption / interruption | دخل فجأة: faire irruption. | Burst in: faire irruption.
+? Rouler trop vite est une ___. | infraction / effraction / fraction | مخالفة: infraction. | An offence: infraction.
+? Ils veulent ___ la tradition. | perpétuer / perpétrer / pénétrer | يديم: perpétuer. | Carry on: perpétuer.
+? Ce n'est qu'une ___ : on n'a aucune preuve. | conjecture / conjoncture / jointure | تخمين: conjecture. | A guess: conjecture.
+? À huit ans, il joue du Bach : un petit ___ ! | prodige / prodigue / prestige | معجزة: prodige. | A prodigy: prodige.
+# Les faux amis de l'anglais | الأصدقاء الخادعون | False friends with English
+rule | actuellement = حاليًا. éventuellement = ربما. sensible = حساس. assister à = يحضر. | actuellement = currently. éventuellement = possibly. sensible = sensitive. assister à = to attend.
+rule | une librairie = مكتبة بيع. la monnaie = الفكة. décevoir = يخيب. rester = يبقى. | une librairie = bookshop. la monnaie = change. décevoir = to disappoint. rester = to stay.
+- éventuellement | ربما، عند الحاجة | possibly
+- en fait | في الواقع | actually
+- une déception | خيبة أمل | a disappointment
+- supporter | يتحمل | to put up with
+- un préjudice | ضرر | harm, damage
+> Actuellement, il cherche du travail. | هو حاليًا يبحث عن عمل. | He's currently looking for work.
+> Je ne supporte plus ce bruit. | لم أعد أتحمل هذا الضجيج. | I can't stand this noise any more.
+? « Actually, I'm Belgian » = « ___, je suis belge. » | En fait / Actuellement / Actuel | actually = en fait. | actually = en fait.
+? Tu as la ___ sur vingt euros ? | monnaie / argent / money | الفكة: la monnaie. | Change: la monnaie.
+? J'ai ___ à la conférence, au premier rang. | assisté / atteint / aidé | يحضر: assister à. | To attend: assister à.
+? « Éventuellement » signifie ___. | peut-être / finalement / toujours | احتمال. | A possibility.
+? Il a échoué : quelle ___ ! | déception / tromperie / décevant | خيبة: déception. | Disappointment: déception.
+? J'achète mes livres dans une ___. | librairie / bibliothèque / libraire | مكان البيع: librairie. | A shop: librairie.
+
+@lesson R1 | Le pain à deux prix | خبز بسعرين | Bread at two prices
+intro | خبّاز يبيع خبزه بسعر حر. تجربة اقتصادية صغيرة في حي عادي. | A baker lets customers choose their price. A small economic experiment in an ordinary district.
+sum | قرأنا تحقيقًا قصيرًا، وفرقنا بين ما يقيسه الرقم وما لا يقيسه. | We read a short report and told apart what a figure measures and what it can't.
+# L'expérience | التجربة | The experiment
+rule | تحقيق صحفي: أرقام + أصوات + سؤال مفتوح في الآخر. | Reportage: figures + voices + an open question at the end.
+- un boulanger | خباز | a baker
+- à prix libre | بسعر حر | pay what you want
+- une ardoise | لوح (للأسعار أو الديون) | a slate
+- la recette du jour | دخل اليوم | the day's takings
+> Sur l'ardoise, deux prix : « un euro dix » et « ce que vous pouvez ». | على اللوح سعران: «يورو وعشرة» و«ما تستطيعون». | On the slate, two prices: “one euro ten” and “what you can”.
+> « Vous allez faire faillite », a prédit la banque. | توقع البنك: «ستفلسون». | “You'll go bust,” the bank predicted.
+> Un an plus tard, la recette moyenne n'a pas baissé d'un centime. | بعد سنة لم ينقص متوسط الدخل سنتًا واحدًا. | A year on, average takings haven't dropped by a cent.
+> Certains paient cinquante centimes, d'autres laissent trois euros. | البعض يدفع خمسين سنتًا، وآخرون يتركون ثلاثة يوروهات. | Some pay fifty cents; others leave three euros.
+> « Le plus dur, ce n'est pas de donner peu », confie une cliente. | تبوح زبونة: «الأصعب ليس أن تعطي قليلًا». | “The hardest thing isn't giving little,” a customer confides.
+> « C'est de le faire devant les autres. » | «بل أن تفعل ذلك أمام الآخرين». | “It's doing it in front of other people.”
+> Depuis, le boulanger tourne le dos quand la pièce tombe. | ومنذ ذلك الحين يدير الخباز ظهره حين تسقط القطعة النقدية. | Since then, the baker turns his back when the coin drops.
+? Le client peut ___. | choisir son prix / payer plus tard / rapporter le pain | ce que vous pouvez. | ce que vous pouvez.
+? La banque s'est ___. | trompée / enrichie / tue | الدخل لم ينقص. | Takings didn't fall.
+? Les pertes sont compensées par ceux qui ___. | paient plus / mangent moins / ne viennent pas | d'autres laissent trois euros. | d'autres laissent trois euros.
+? La cliente parle surtout de ___. | la honte / la faim / la qualité du pain | الخجل أمام الآخرين. | Shame in front of others.
+? Le boulanger tourne le dos ___. | par délicatesse / par colère / par paresse | لا يريد إحراج أحد. | He doesn't want to embarrass anyone.
+? Le texte suggère que la dignité ___. | compte autant que l'argent / s'achète / n'existe pas | المضمر في النهاية. | What the ending implies.
+# L'argent dans la langue | المال في اللغة | Money in the language
+rule | عبارات: faire faillite، vivre aux crochets de، jeter l'argent par les fenêtres. | Phrases: faire faillite, vivre aux crochets de, jeter l'argent par les fenêtres.
+rule | baisser d'un centime = بمقدار سنت. Il a augmenté de 5 %. | baisser d'un centime = by a cent. Il a augmenté de 5 %.
+- vivre aux crochets de | يعيش على حساب | to live off
+- jeter l'argent par les fenêtres | يبذر المال | to throw money away
+- être à court d'argent | ينقصه المال | to be short of money
+- en avoir pour son argent | يأخذ مقابل ماله | to get one's money's worth
+> À trente ans, il vit aux crochets de ses parents. | في الثلاثين يعيش على حساب والديه. | At thirty, he's living off his parents.
+> Le concert a duré trois heures : on en a eu pour notre argent. | دامت الحفلة ثلاث ساعات: أخذنا مقابل مالنا. | The concert lasted three hours: we got our money's worth.
+? Il jette l'argent par les ___. | fenêtres / portes / murs | العبارة ثابتة. | A fixed phrase.
+? Le magasin a fait ___ en mars. | faillite / faille / failli | العبارة: faire faillite. | The phrase: faire faillite.
+? Le prix a baissé ___ deux euros : quatre au lieu de six. | de / à / en | baisser de + مقدار الفرق. | baisser de + the difference.
+? Je suis à ___ d'argent ce mois-ci. | court / cours / courte | العبارة: à court de. | The phrase: à court de.
+? Elle vit aux ___ de son frère. | crochets / croches / crocs | العبارة: vivre aux crochets de. | The phrase: vivre aux crochets de.
+
+@lesson Q1 | Révision : unité 72 | مراجعة الوحدة 72 | Review: unit 72
+intro | مراجعة الاقتصاد والسبب والنتيجة والكلمات المتشابهة. | Review of the economy, cause and consequence, and lookalikes.
+sum | راجعنا الوحدة 72. التالي: التقنية والإنسان، ومصدر يحل محل الفعل. | Unit 72 reviewed. Next: technology and people, and infinitives that stand alone.
+words
+# Faire les comptes | نجري الحساب | Doing the sums
+rule | non que + subjonctif، si bien que + indicatif. éminent / imminent. actuellement = حاليًا. | non que + subjonctif, si bien que + indicative. éminent / imminent. actuellement = currently.
+- les bons comptes font les bons amis | الحساب الصحيح يصنع الصداقة | good accounts make good friends
+- déshabiller Pierre pour habiller Paul | يأخذ من هذا ليعطي ذاك | to rob Peter to pay Paul
+- l'argent n'a pas d'odeur | المال لا رائحة له | money has no smell
+- au bas mot | على الأقل | at the very least
+> Les travaux coûteront un million, au bas mot. | ستكلف الأعمال مليونًا على الأقل. | The work will cost a million at the very least.
+> Prendre aux écoles pour l'hôpital, c'est déshabiller Pierre pour habiller Paul. | الأخذ من المدارس للمستشفى هو أن نأخذ من هذا لنعطي ذاك. | Taking from schools for hospitals is robbing Peter to pay Paul.
+? Non que je ___ riche, mais je peux t'aider. | sois / suis / serai | non que + subjonctif. | non que + subjonctif.
+? Il travaille ___ dans une banque, depuis mai. | actuellement / éventuellement / dernièrement | حاليًا: actuellement. | Currently: actuellement.
+? Les bons comptes font les bons ___. | amis / clients / contes | المثل ثابت. | A fixed proverb.
+? Il a du mal à joindre les deux ___. | bouts / buts / bords | العبارة: joindre les deux bouts. | The phrase: joindre les deux bouts.
+? Une guerre ___ : tout le monde a peur. | imminente / éminente / immanente | وشيكة: imminente. | About to break out: imminente.
+? Elle a crié, si bien que tout le monde ___. | est venu / vienne / soit venu | si bien que + indicatif. | si bien que + indicative.
+? Un pays où l'on ne paie presque pas d'impôts : un paradis ___. | fiscal / légal / social | العبارة: paradis fiscal. | The phrase: paradis fiscal.
+? Ça vaut mille euros au bas ___. | mot / prix / nombre | العبارة: au bas mot. | The phrase: au bas mot.

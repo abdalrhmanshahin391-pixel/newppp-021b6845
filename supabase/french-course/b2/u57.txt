@@ -1,0 +1,206 @@
+@unit 57 | التعليم والتعلّم | Education and learning
+
+@words W1 | المدرسة والجامعة | School and university
+l'enseignement | التعليم | teaching, education | L'enseignement est gratuit ici. | التعليم مجاني هنا. | Education is free here. | 🏫
+un cursus | مسار دراسي | course of study | Elle suit un cursus en deux langues. | تتبع مسارًا دراسيًا بلغتين. | She's on a two-language course. | 🎓
+un enseignant | معلّم | teacher | C'est un enseignant passionné. | هو معلّم شغوف. | He's a passionate teacher. | 👨‍🏫
+l'illettrisme | الأمية | illiteracy | L'illettrisme existe encore. | ما زالت الأمية موجودة. | Illiteracy still exists. | 📕
+un échec | فشل | failure | Un échec n'est pas la fin du monde. | الفشل ليس نهاية العالم. | A failure isn't the end of the world. | 📉
+l'égalité des chances | تكافؤ الفرص | equal opportunities | L'école défend l'égalité des chances. | تدافع المدرسة عن تكافؤ الفرص. | School stands for equal opportunities. | ⚖️
+un concours | مسابقة، امتحان تنافسي | competitive exam | Il prépare un concours difficile. | يحضّر لامتحان تنافسي صعب. | He's preparing for a tough competitive exam. | 🏆
+assister à | يحضر (درسًا) | to attend | Je dois assister à deux cours. | عليّ أن أحضر درسين. | I have to attend two classes. | 🪑
+redoubler | يعيد السنة | to repeat a year | Il a peur de redoubler. | يخاف أن يعيد السنة. | He's afraid of having to repeat the year. | 🔁
+décrocher | يترك الدراسة | to drop out | Trop de jeunes risquent de décrocher. | كثير من الشباب مهددون بترك الدراسة. | Too many young people are at risk of dropping out. | 📴
+autodidacte | عصامي في تعلمه | self-taught | Ce musicien est autodidacte. | علّم هذا الموسيقي نفسه بنفسه. | This musician is self-taught. | 🎸
+assidu | مواظب | hard-working, regular | C'est un élève assidu. | هو تلميذ مواظب. | He's a diligent pupil. | 📆
+* Cet {enseignant} ne crie jamais. | هذا المعلم لا يصرخ أبدًا. | This teacher never shouts.
+* Son {échec} l'a rendu plus fort. | جعله فشله أقوى. | His failure made him stronger.
+* Elle a {assisté} à la conférence. | حضرت المحاضرة. | She attended the lecture.
+* Deux élèves ont {redoublé} cette année. | أعاد تلميذان السنة هذا العام. | Two pupils repeated the year this time.
+* Elle a réussi le {concours} du premier coup. | نجحت في المسابقة من أول مرة. | She passed the competitive exam first time.
+* Il a {décroché} à quinze ans, puis repris ses études. | ترك الدراسة في الخامسة عشرة ثم عاد إليها. | He dropped out at fifteen, then went back to studying.
+
+@lesson S1 | Demander et donner un conseil d'études | نصيحة عن الدراسة | Advice about studies
+intro | مقابلة مع مرشد: نشرح ميولنا، ونسأل عن المسارات، ونزن الخيارات. | Meeting an adviser: explaining interests, asking about courses and weighing options.
+sum | J'hésite entre… et… / À votre place, je… / Rien ne vous empêche de… | J'hésite entre… et… / À votre place, je… / Rien ne vous empêche de…
+# Exposer sa situation | نشرح وضعنا | Explaining your situation
+rule | التردد: J'hésite entre le droit et l'histoire. Je n'arrive pas à me décider. | Hesitating: J'hésite entre le droit et l'histoire. Je n'arrive pas à me décider.
+rule | الميول: être attiré par، avoir du mal en، être plus à l'aise à l'oral. | Leanings: être attiré par, avoir du mal en, être plus à l'aise à l'oral.
+- hésiter entre… et… | يتردد بين ... و... | to hesitate between
+- être attiré par | يميل إلى | to be drawn to
+- avoir des facilités en | يسهل عليه (مادة) | to be good at
+- une orientation | توجيه دراسي | career guidance
+- faire fausse route | يسلك طريقًا خاطئًا | to be on the wrong track
+> Je suis attirée par la médecine, mais j'ai du mal en chimie. | أميل إلى الطب لكن الكيمياء صعبة عليّ. | I'm drawn to medicine, but I struggle with chemistry.
+> J'ai l'impression d'avoir fait fausse route. | أشعر أنني سلكت طريقًا خاطئًا. | I feel I've been on the wrong track.
+? J'hésite ___ deux écoles. | entre / avec / parmi | hésiter entre. | hésiter entre.
+? Elle est attirée ___ les langues. | par / à / de | être attiré par. | être attiré par.
+? J'ai des facilités ___ maths. | en / au / à | مادة: en maths. | A subject: en maths.
+? Je n'arrive pas ___ me décider. | à / de / pour | arriver à + مصدر. | arriver à + infinitive.
+? Ce métier n'est pas pour moi, j'ai fait ___ route. | fausse / faux / mauvais | العبارة: faire fausse route. | The phrase: faire fausse route.
+? Il est plus à l'___ à l'oral qu'à l'écrit. | aise / aide / avance | العبارة: à l'aise. | The phrase: à l'aise.
+# Conseiller | ننصح | Giving advice
+rule | À votre place، je… (conditionnel). Vous auriez intérêt à… Rien ne vous empêche de… | À votre place, je… (conditional). Vous auriez intérêt à… Rien ne vous empêche de…
+rule | نشجع: Ne baissez pas les bras. Ça vaut la peine d'essayer. | Encouraging: Ne baissez pas les bras. Ça vaut la peine d'essayer.
+- avoir intérêt à | من مصلحته أن | to be well advised to
+- Rien ne vous empêche de… | لا شيء يمنعك من | nothing's stopping you from
+- baisser les bras | يستسلم | to give up
+- valoir la peine | يستحق العناء | to be worth it
+> À votre place, je ferais d'abord un stage. | لو كنت مكانك لبدأت بتدريب عملي. | If I were you, I'd do a placement first.
+> Vous auriez intérêt à revoir les bases. | من مصلحتك أن تراجع الأساسيات. | You'd do well to go over the basics.
+? À votre place, je ___ les deux dossiers. | déposerais / déposerai / déposais | نصيحة: conditionnel. | Advice: conditional.
+? Rien ne t'empêche ___ changer d'avis. | de / à / que | empêcher de. | empêcher de.
+? Tu aurais intérêt ___ dormir avant l'examen. | à / de / pour | avoir intérêt à. | avoir intérêt à.
+? Continue, ne baisse pas les ___ ! | bras / mains / yeux | العبارة: baisser les bras. | The phrase: baisser les bras.
+? Ça vaut la ___ d'essayer. | peine / paix / place | العبارة: valoir la peine. | The phrase: valoir la peine.
+? Et si vous ___ avec un ancien étudiant ? | parliez / parlez / parlerez | اقتراح: et si + imparfait. | A suggestion: et si + imparfait.
+
+@words W2 | كيف نتعلم | How we learn
+un apprentissage | تعلّم | learning process | C'est un apprentissage lent. | هذا تعلّم بطيء. | It's a slow learning process. | 🐢
+l'attention | الانتباه | attention | Il faut capter l'attention des enfants. | يجب جذب انتباه الأطفال. | You have to catch the children's attention. | 👀
+une consigne | تعليمات | instruction | Le professeur a donné une consigne claire. | أعطى المعلم تعليمات واضحة. | The teacher gave a clear instruction. | 📋
+un brouillon | مسودة | rough draft | Fais d'abord un brouillon. | اكتب مسودة أولًا. | Do a rough draft first. | 📝
+la curiosité | الفضول | curiosity | La curiosité ouvre toutes les portes. | الفضول يفتح كل الأبواب. | Curiosity opens every door. | 🚪
+un tuteur | مشرف، مدرّس مساعد | tutor | Chaque étudiant a un tuteur. | لكل طالب مشرف. | Every student has a tutor. | 🧭
+par cœur | عن ظهر قلب | by heart | Il connaît ce poème par cœur. | يعرف هذه القصيدة عن ظهر قلب. | He knows this poem by heart. | ❤️
+assimiler | يستوعب | to take in, to absorb | Le cerveau doit assimiler ces règles. | على الدماغ أن يستوعب هذه القواعد. | The brain has to absorb these rules. | 🧠
+stimuler | يحفّز | to stimulate | Le jeu peut stimuler la mémoire. | يمكن أن يحفّز اللعب الذاكرة. | Play can stimulate memory. | ⚡
+s'épanouir | يزدهر، يتفتح | to blossom, to thrive | Un enfant doit pouvoir s'épanouir. | يجب أن يستطيع الطفل أن يزدهر. | A child must be able to thrive. | 🌸
+ludique | قائم على اللعب | playful, fun | C'est une méthode ludique. | هذه طريقة قائمة على اللعب. | It's a fun method. | 🎲
+distrait | شارد الذهن | absent-minded | Tu es distrait ce matin. | أنت شارد الذهن هذا الصباح. | You're distracted this morning. | 🦋
+* J'ai appris la chanson par {cœur}. | حفظت الأغنية عن ظهر قلب. | I learned the song by heart.
+* Il n'a pas respecté la {consigne}. | لم يلتزم بالتعليمات. | He didn't follow the instruction.
+* Ses questions montrent sa {curiosité}. | أسئلته تدل على فضوله. | His questions show his curiosity.
+* Votre {brouillon} est plein d'idées. | مسودتك مليئة بالأفكار. | Your draft is full of ideas.
+* Elle s'est {épanouie} dans sa nouvelle école. | ازدهرت في مدرستها الجديدة. | She blossomed at her new school.
+* Des activités {ludiques} {stimulent} les élèves. | الأنشطة المبنية على اللعب تحفّز التلاميذ. | Playful activities stimulate the pupils.
+
+@lesson G1 | L'infinitif dans tous ses états | المصدر بكل أشكاله | The infinitive in all its uses
+intro | المصدر فاعل، وأمر، وسؤال، وماضٍ: صيغة واحدة بأدوار كثيرة. | The infinitive as subject, instruction, question and past: one form, many jobs.
+sum | Lire, c'est voyager. / Que faire ? / après avoir lu / ne pas oublier / Merci d'être venu. | Lire, c'est voyager. / Que faire ? / après avoir lu / ne pas oublier / Merci d'être venu.
+# L'infinitif sujet et question | المصدر فاعلًا وسؤالًا | As subject and question
+rule | فاعل: Lire enrichit. ومع c'est: Apprendre، c'est se tromper. | As subject: Lire enrichit. With c'est: Apprendre, c'est se tromper.
+rule | سؤال أو حيرة: Que faire ? Comment dire ? Pourquoi attendre ? | Question or doubt: Que faire ? Comment dire ? Pourquoi attendre ?
+rule | تعليمات: Répondre par une phrase. Ne pas utiliser de dictionnaire. | Instructions: Répondre par une phrase. Ne pas utiliser de dictionnaire.
+- Que faire ? | ماذا نفعل؟ | What should we do?
+- Partir, c'est… | الرحيل هو... | To leave is to…
+- ne pas ouvrir | لا تفتح (تعليمات) | do not open
+- À qui s'adresser ? | إلى من نتوجه؟ | Who should we contact?
+> Enseigner, c'est apprendre deux fois. | التعليم هو أن تتعلم مرتين. | To teach is to learn twice.
+> À qui s'adresser en cas de problème ? | إلى من نتوجه في حال وجود مشكلة؟ | Who should you contact if there's a problem?
+? ___ une langue demande du temps. | Apprendre / Apprenez / Appris | فاعل الجملة: مصدر. | The subject: an infinitive.
+? Vivre, c'est ___. | choisir / choisi / choisit | c'est + مصدر. | c'est + infinitive.
+? La porte est fermée : ___ faire ? | que / quel / où | سؤال بالمصدر: que faire ? | An infinitive question: que faire ?
+? (consigne) ___ les mots difficiles. | Souligner / Soulignant / Souligné | تعليمات: مصدر. | An instruction: the infinitive.
+? Attention : ___ toucher ! | ne pas / pas ne / ne | النفي كله قبل المصدر. | The whole negative comes first.
+? Tout comprendre, ___ impossible ! | c'est / il est / ce sont | العبارة: … c'est … | The pattern: … c'est …
+# L'infinitif passé | المصدر الماضي | The past infinitive
+rule | avoir أو être + participe: après avoir fini، sans être vu، merci d'être venu. | avoir or être + participle: après avoir fini, sans être vu, merci d'être venu.
+rule | المطابقة مع être: Elle est fière d'être arrivée première. | Agreement with être: Elle est fière d'être arrivée première.
+rule | نستعمله حين يكون الفاعل نفسه: Il croit avoir réussi = qu'il a réussi. | Used when the subject is the same: Il croit avoir réussi = qu'il a réussi.
+- après s'être levé | بعد أن نهض | after getting up
+- Je crois avoir compris. | أظن أنني فهمت. | I think I've understood.
+- être puni pour avoir triché | يعاقب لأنه غش | punished for cheating
+- sans avoir révisé | من دون أن يراجع | without having revised
+> Elle se souvient d'avoir pleuré le premier jour. | تتذكر أنها بكت في اليوم الأول. | She remembers crying on the first day.
+> Il a été félicité pour avoir aidé un camarade. | هنّأوه لأنه ساعد زميلًا. | He was praised for helping a classmate.
+? Il est parti sans ___ dit au revoir. | avoir / être / ayant | dire مع avoir. | dire takes avoir.
+? Je pense ___ mon sac au café. | avoir oublié / oublié / d'avoir oublié | penser + مصدر ماضٍ. | penser + past infinitive.
+? Elle est heureuse d'être ___ à temps. | arrivée / arrivé / arriver | être + المطابقة مع elle. | être + agreement with elle.
+? Après s'___ trompé, il a recommencé. | être / avoir / est | الانعكاسي مع être. | Reflexive takes être.
+? Il a été puni ___ avoir copié. | pour / par / de | السبب: pour + مصدر ماضٍ. | The reason: pour + past infinitive.
+? Je regrette de ne pas ___ venu. | être / avoir / étais | venir مع être. | venir takes être.
+
+@lesson G2 | Reprendre sans répéter | نعود إلى الفكرة بلا تكرار | Referring back without repeating
+intro | le وen وy تعود إلى جملة كاملة. وce dernier وcelui-ci تعود إلى شخص أو شيء. | le, en and y can stand for a whole idea; ce dernier and celui-ci for a person or thing.
+sum | Je le sais. J'en suis sûr. J'y pense. ce dernier، celui-ci، cette situation. | Je le sais. J'en suis sûr. J'y pense. ce dernier, celui-ci, cette situation.
+# le, en, y pour une idée | le وen وy للفكرة | le, en, y for an idea
+rule | le = الفكرة كلها: Il est parti ? Je le savais. | le = the whole idea: Il est parti ? Je le savais.
+rule | en = de cela: J'en suis sûr. J'en ai besoin. Qu'en penses-tu ? | en = de cela: J'en suis sûr. J'en ai besoin. Qu'en penses-tu ?
+rule | y = à cela: Pensez-y ! Je m'y attendais. Il n'y peut rien. | y = à cela: Pensez-y ! Je m'y attendais. Il n'y peut rien.
+- Je m'en doutais. | كنت أتوقع ذلك. | I suspected as much.
+- Je m'y attendais. | كنت أنتظر ذلك. | I was expecting it.
+- Je n'y peux rien. | لا أستطيع فعل شيء حيال ذلك. | I can't help it.
+- comme tu le sais | كما تعلم | as you know
+> Il a triché ? Je m'en doutais. | غش؟ كنت أتوقع ذلك. | He cheated? I suspected as much.
+> Le bus est en retard, je n'y peux rien. | الحافلة متأخرة ولا أستطيع فعل شيء. | The bus is late; there's nothing I can do.
+? Elle a échoué ? Je ne ___ savais pas. | le / en / y | savoir quelque chose: le. | savoir quelque chose: le.
+? Il va pleuvoir, j'___ suis certain. | en / y / le | être certain de: en. | être certain de: en.
+? Une grève ? Personne ne s'___ attendait. | y / en / le | s'attendre à: y. | s'attendre à: y.
+? Tu veux arrêter ? ___-y bien ! | Réfléchis / Réfléchit / Réfléchir | أمر مع tu: réfléchis. | Imperative with tu: réfléchis.
+? C'est plus dur que je ne ___ pensais. | le / en / y | penser cela: le. | penser cela: le.
+? Que penses-tu de ce plan ? Qu'___ penses-tu ? | en / y / le | penser de: en. | penser de: en.
+# ce dernier, celui-ci, une telle… | هذا الأخير، هذا | the latter, this one
+rule | ce dernier، cette dernière = آخر من ذُكر: Paul a vu Karim ; ce dernier pleurait. | ce dernier, cette dernière = the last one named: Paul a vu Karim ; ce dernier pleurait.
+rule | اسم يلخص الفكرة: Il a démissionné. Cette décision a surpris. | A noun that sums up the idea: Il a démissionné. Cette décision a surpris.
+rule | ledit، susdit: للنصوص القانونية فقط. | ledit, susdit: legal texts only.
+- ce dernier | هذا الأخير | the latter
+- cette mesure | هذا الإجراء | this measure
+- ce phénomène | هذه الظاهرة | this phenomenon
+- d'où | ومن هنا | hence
+> Le ministre a reçu les élèves ; ces derniers ont posé dix questions. | استقبل الوزير التلاميذ، وطرح هؤلاء عشرة أسئلة. | The minister met the pupils; the latter asked ten questions.
+> Il pleuvait depuis un mois, d'où les inondations. | كانت تمطر منذ شهر، ومن هنا الفيضانات. | It had been raining for a month, hence the floods.
+? Lina a appelé sa mère ; ___ dormait déjà. | cette dernière / ce dernier / ces derniers | mère مؤنث مفرد. | mère is feminine singular.
+? Les prix ont doublé. Cette ___ inquiète les familles. | hausse / baisse / réussite | ارتفعت: hausse. | They rose: hausse.
+? Il a refusé l'offre. Ce ___ a étonné tout le monde. | refus / refusé / refuge | الاسم من refuser. | The noun from refuser.
+? Le métro est en panne, ___ mon retard. | d'où / où / dont | ومن هنا: d'où. | Hence: d'où.
+? On ferme deux classes. Cette ___ est injuste. | décision / hausse / réussite | يلخص الفكرة: décision. | It sums up the idea: décision.
+? J'ai deux filles ; ___-ci est l'aînée. | celle / celui / cette | مؤنث: celle-ci. | Feminine: celle-ci.
+
+@lesson R1 | L'école sans notes | مدرسة بلا علامات | The school with no marks
+intro | مدرسة ألغت العلامات. ماذا يقول التلاميذ والأهل والمعلمون؟ | A school has dropped marks. What do pupils, parents and teachers say?
+sum | قرأنا مقالًا بثلاثة أصوات مختلفة، وتعلمنا كيف نجد موقف كل واحد. | We read an article with three voices and learned to find where each one stands.
+# Trois points de vue | ثلاث وجهات نظر | Three points of view
+rule | لكل صوت موقف. ابحث عن الكلمة التي تكشفه: craindre، soulagé، pourtant… | Each voice has a stance. Find the word that shows it: craindre, soulagé, pourtant…
+- une moyenne | معدّل | an average mark
+- un bulletin | شهادة مدرسية | a school report
+- se comparer | يقارن نفسه بغيره | to compare oneself
+- un repère | علامة مرجعية | a reference point
+> Au collège des Tilleuls, on ne donne plus de notes depuis trois ans. | في مدرسة «الزيزفون» لم تعد تُعطى علامات منذ ثلاث سنوات. | At Les Tilleuls school, no marks have been given for three years.
+> Le bulletin décrit ce que l'élève sait faire et ce qu'il doit encore travailler. | تصف الشهادة ما يعرفه التلميذ وما عليه أن يعمل عليه. | The report describes what pupils can do and what they still need to work on.
+> « Avant, je regardais le chiffre et je jetais la copie », dit Inès, 13 ans. | تروي إيناس (13 عامًا): «كنت أنظر إلى الرقم وأرمي الورقة». | “I used to look at the number and throw the paper away,” says Inès, 13.
+> Son père, lui, s'inquiète : « Comment savoir si elle a le niveau pour le lycée ? » | أما أبوها فيقلق: «كيف نعرف إن كان مستواها يكفي للثانوية؟» | Her father is worried: “How can we know if she's ready for upper school?”
+> Les enseignants reconnaissent que ce système leur prend plus de temps. | يعترف المعلمون أن هذا النظام يأخذ منهم وقتًا أكثر. | The teachers admit that this system takes them longer.
+> Mais aucun ne souhaite revenir en arrière : les élèves osent enfin se tromper. | لكن لا أحد منهم يريد العودة إلى الوراء: صار التلاميذ يتجرؤون على الخطأ. | But none of them want to go back: pupils finally dare to make mistakes.
+> Reste une question, qu'Inès pose en riant : « Et vous, on vous note ? » | يبقى سؤال تطرحه إيناس ضاحكة: «وأنتم، هل يضعون لكم علامات؟» | One question remains, asked by Inès with a laugh: “And you, do you get marked?”
+? Le collège a supprimé les notes il y a ___. | trois ans / treize ans / un mois | depuis trois ans. | depuis trois ans.
+? Avant, Inès ___ les remarques du professeur. | ne lisait pas / adorait / recopiait | je jetais la copie. | je jetais la copie.
+? Le père d'Inès est plutôt ___. | inquiet / enthousiaste / indifférent | Son père s'inquiète. | Son père s'inquiète.
+? Pour les enseignants, l'inconvénient est ___. | le temps / le bruit / le prix | leur prend plus de temps. | leur prend plus de temps.
+? Les enseignants veulent ___. | continuer / revenir aux notes / arrêter d'enseigner | aucun ne souhaite revenir en arrière. | aucun ne souhaite revenir en arrière.
+? Les élèves ont moins peur ___. | de l'erreur / du lycée / de leurs parents | osent enfin se tromper. | osent enfin se tromper.
+# Repérer une position | نحدد الموقف | Spotting a position
+rule | reconnaître que = تنازل. souhaiter، craindre = موقف. décrire = حياد. | reconnaître que = a concession. souhaiter, craindre = a stance. décrire = neutral.
+rule | Reste + اسم = يبقى: Reste une question. | Reste + noun = there remains: Reste une question.
+- être favorable à | يؤيد | to be in favour of
+- être opposé à | يعارض | to be against
+- rester neutre | يبقى محايدًا | to remain neutral
+- revenir en arrière | يعود إلى الوراء | to go back
+> Je suis plutôt favorable à cette réforme. | أنا أؤيد هذا الإصلاح إلى حد ما. | I'm rather in favour of this reform.
+> Reste à convaincre les parents. | يبقى أن نقنع الأهل. | It remains to convince the parents.
+? Je suis opposé ___ ce projet. | à / de / contre | opposé à. | opposé à.
+? Elle est favorable ___ changement. | au / du / le | favorable à + le = au. | favorable à + le = au.
+? On ne peut pas revenir en ___. | arrière / derrière / retard | العبارة: revenir en arrière. | The phrase: revenir en arrière.
+? ___ un problème : qui va payer ? | Reste / Rester / Restent | مفرد: reste. | Singular: reste.
+? Il ne prend pas parti, il reste ___. | neutre / opposé / favorable | لا موقف: neutre. | No side: neutre.
+
+@lesson Q1 | Révision : unité 57 | مراجعة الوحدة 57 | Review: unit 57
+intro | مراجعة التعليم والمصدر والعودة إلى الفكرة بلا تكرار. | Review of education, the infinitive and referring back.
+sum | راجعنا الوحدة 57. التالي: العدالة والقانون. | Unit 57 reviewed. Next: justice and law.
+words
+# Apprendre à apprendre | نتعلم كيف نتعلم | Learning to learn
+rule | infinitif passé للحدث السابق. en = de cela، y = à cela، le = cela. | Past infinitive for an earlier action. en = de cela, y = à cela, le = cela.
+- avoir la bosse des maths | موهوب في الرياضيات | to have a gift for maths
+- sécher un cours | يتغيب عن درس (محكي) | to skip a class
+- sur le bout des doigts | عن ظهر قلب | at one's fingertips
+- se mettre à | يبدأ بـ | to start (doing)
+> Elle connaît ses verbes sur le bout des doigts. | تعرف أفعالها عن ظهر قلب. | She knows her verbs inside out.
+> Il s'est mis à travailler une semaine avant l'examen. | بدأ يدرس قبل الامتحان بأسبوع. | He started working a week before the exam.
+? Il a eu son diplôme sans ___ à un seul cours ! | avoir assisté / être assisté / assisté | assister مع avoir. | assister takes avoir.
+? L'examen est reporté ? Je m'___ doutais. | en / y / le | se douter de: en. | se douter de: en.
+? Personne ne lui a appris le piano : il est ___. | autodidacte / distrait / assidu | علّم نفسه: autodidacte. | Taught himself: autodidacte.
+? ___, c'est recommencer tous les jours. | Apprendre / Apprenant / Appris | المصدر فاعلًا. | The infinitive as subject.
+? Je n'ai pas compris la ___ : il faut écrire ou parler ? | consigne / curiosité / attention | تعليمات: consigne. | The instruction: consigne.
+? Elle a appelé Marc ; ___ n'a pas répondu. | ce dernier / cette dernière / ces derniers | Marc مذكر: ce dernier. | Marc is masculine: ce dernier.
+? Il s'est mis ___ pleuvoir. | à / de / pour | العبارة: se mettre à. | The phrase: se mettre à.
+? Il a tout appris par ___. | cœur / tête / esprit | العبارة: par cœur. | The phrase: par cœur.

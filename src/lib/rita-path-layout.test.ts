@@ -79,7 +79,17 @@ test("merging the saved layout gives the same order back", () => {
 test("blank legacy exercise stops and mixed-media stops have the right map labels", () => {
   const empty = { ...item("A", 1), title: "تدريب بمقاطع الأفلام" };
   assert.equal(exerciseCount(empty), 0);
-  assert.equal(pathItemTitle(empty), "تمارين");
+  // The label follows the site's language (<html lang>); this checks the Arabic one.
+  const globals = globalThis as { document?: unknown };
+  const hadDocument = "document" in globals;
+  const previous = globals.document;
+  globals.document = { documentElement: { lang: "ar" } };
+  try {
+    assert.equal(pathItemTitle(empty), "تمارين");
+  } finally {
+    if (hadDocument) globals.document = previous;
+    else delete globals.document;
+  }
   const custom = { ...empty, title: "محادثة في السوق" };
   assert.equal(pathItemTitle(custom), custom.title);
   const mixed = { ...empty, quiz_count: 3, gif_lines: [5, 8], film_lines: [5] };

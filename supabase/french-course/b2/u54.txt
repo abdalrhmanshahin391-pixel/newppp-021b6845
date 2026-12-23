@@ -1,0 +1,205 @@
+@unit 54 | الاقتصاد والاستهلاك | Economy and consumption
+
+@words W1 | الاقتصاد | The economy
+la croissance | النمو | growth | La croissance ralentit cette année. | يتباطأ النمو هذه السنة. | Growth is slowing this year. | 📈
+une crise | أزمة | crisis | Le pays traverse une crise. | يمر البلد بأزمة. | The country is going through a crisis. | 🌩️
+le pouvoir d'achat | القدرة الشرائية | purchasing power | Le pouvoir d'achat a baissé. | انخفضت القدرة الشرائية. | Purchasing power has fallen. | 🛒
+l'inflation | التضخم | inflation | L'inflation touche surtout les pauvres. | يصيب التضخم الفقراء خصوصًا. | Inflation mainly hits the poor. | 🎈
+un taux | نسبة، معدل | rate | Il y a un taux de 3 %. | توجد نسبة 3٪. | There's a rate of 3%. | 💯
+une hausse | ارتفاع | rise | On annonce une hausse du prix du gaz. | يُعلن عن ارتفاع سعر الغاز. | A rise in the price of gas is announced. | ⬆️
+une baisse | انخفاض | fall | C'est une baisse historique. | هذا انخفاض تاريخي. | It's a historic fall. | ⬇️
+un bénéfice | ربح | profit | La société a fait un bénéfice énorme. | حققت الشركة ربحًا هائلًا. | The company made a huge profit. | 💰
+une usine à l'étranger | مصنع في الخارج | factory abroad | Ils ont ouvert une usine à l'étranger. | فتحوا مصنعًا في الخارج. | They opened a factory abroad. | 🏭
+exporter | يصدّر | to export | Le Maroc va exporter plus de fruits. | سيصدّر المغرب فواكه أكثر. | Morocco is going to export more fruit. | 🚢
+s'enrichir | يغتني | to get rich | Il a réussi à s'enrichir très vite. | نجح في أن يغتني بسرعة كبيرة. | He managed to get rich very fast. | 🤑
+stable | مستقر | stable | Le marché est stable depuis un mois. | السوق مستقر منذ شهر. | The market has been stable for a month. | ⚖️
+* Le {taux} de chômage a encore baissé. | انخفض معدل البطالة ثانية. | The unemployment rate has fallen again.
+* Les {bénéfices} seront partagés. | ستُوزَّع الأرباح. | The profits will be shared.
+* La {hausse} des loyers inquiète les étudiants. | يقلق ارتفاع الإيجارات الطلاب. | The rise in rents worries students.
+* Ce pays {exporte} du café. | يصدّر هذا البلد القهوة. | This country exports coffee.
+* Après la {crise}, l'économie est repartie. | بعد الأزمة انطلق الاقتصاد من جديد. | After the crisis, the economy picked up again.
+* Avec l'{inflation}, tout coûte plus cher. | مع التضخم صار كل شيء أغلى. | With inflation, everything costs more.
+
+@lesson S1 | Commenter un graphique | التعليق على رسم بياني | Commenting on a chart
+intro | نصف الأرقام: ارتفع، انخفض، بقي مستقرًا، ونقول ما الذي يلفت النظر. | Describing figures: up, down, steady, and saying what stands out.
+sum | Ce graphique représente… / Les ventes sont passées de 20 à 35 %. / On constate que… | Ce graphique représente… / Les ventes sont passées de 20 à 35 %. / On constate que…
+# Décrire une évolution | نصف تطورًا | Describing a trend
+rule | augmenter de = بمقدار. passer de … à … = من ... إلى ... | augmenter de = by. passer de … à … = from … to …
+rule | السرعة: légèrement، progressivement، fortement، brusquement. | Speed: légèrement, progressivement, fortement, brusquement.
+- augmenter de 10 % | يرتفع بنسبة 10٪ | to rise by 10%
+- passer de 5 à 8 | ينتقل من 5 إلى 8 | to go from 5 to 8
+- doubler | يتضاعف | to double
+- chuter | ينهار، يهبط بقوة | to plummet
+- rester stable | يبقى مستقرًا | to remain steady
+> Le nombre de visiteurs est passé de 200 à 500 par jour. | انتقل عدد الزوار من 200 إلى 500 في اليوم. | Visitor numbers went from 200 to 500 a day.
+> Les ventes ont légèrement baissé au printemps. | انخفضت المبيعات قليلًا في الربيع. | Sales fell slightly in the spring.
+? Les prix ont augmenté ___ 4 %. | de / à / par | بمقدار: augmenter de. | By: augmenter de.
+? La population est ___ de deux à trois millions. | passée / passé / passer | population مؤنث مع être. | population is feminine, with être.
+? 100 en mai, 200 en juin : le chiffre a ___. | doublé / chuté / stagné | مرتان: doubler. | Twice as much: doubler.
+? Les températures ont ___ en une nuit : de 20 à 2 degrés ! | chuté / doublé / grimpé | هبوط قوي: chuter. | A sharp drop: chuter.
+? De 10 à 10,2 : une hausse ___. | légère / forte / brusque | ارتفاع بسيط: légère. | A small rise: légère.
+? Les loyers sont ___ stables. | restés / restées / resté | loyers مذكر جمع مع être. | loyers is masculine plural, with être.
+# Commenter | نعلّق | Commenting
+rule | نبدأ: Ce graphique représente… ثم: On constate que… On remarque que… | Start: Ce graphique représente… Then: On constate que… On remarque que…
+rule | نفسّر بحذر: Cela s'explique sans doute par… Cela pourrait être dû à… | Explain with care: Cela s'explique sans doute par… Cela pourrait être dû à…
+- on constate que | نلاحظ أن | we can see that
+- cela s'explique par | يُفسَّر ذلك بـ | this is explained by
+- être dû à | يعود سببه إلى | to be due to
+- la majorité de | أغلبية | the majority of
+> On constate que la moitié des achats se fait en ligne. | نلاحظ أن نصف المشتريات يتم عبر الإنترنت. | We can see that half of all purchases are made online.
+> Cette baisse est due à la fermeture de deux usines. | يعود هذا الانخفاض إلى إغلاق مصنعين. | This fall is due to the closure of two factories.
+? Cette hausse ___ par le froid. | s'explique / explique / s'expliquent | العبارة: s'expliquer par. | The phrase: s'expliquer par.
+? La baisse est ___ à la grève. | due / dû / dues | baisse مؤنث: due. | baisse is feminine: due.
+? ___ constate que les jeunes achètent moins. | On / Se / Tu | العبارة: on constate que. | The phrase: on constate que.
+? Ce graphique ___ l'évolution des salaires. | représente / se représente / représentent | الفاعل ce graphique. | The subject is ce graphique.
+? La moitié ___ clients paie par carte. | des / de / les | la moitié de + les = des. | la moitié de + les = des.
+? Le retard est dû ___ mauvais temps. | au / du / par le | dû à + le = au. | dû à + le = au.
+
+@words W2 | الاستهلاك | Consumption
+un consommateur | مستهلك | consumer | C'est un consommateur averti. | هو مستهلك واعٍ. | He's an informed consumer. | 🧍
+le gaspillage | الهدر | waste | Le gaspillage commence chez nous. | يبدأ الهدر عندنا. | Waste starts at home. | 🚮
+un besoin | حاجة | need | C'est un besoin réel ? | هل هذه حاجة حقيقية؟ | Is it a real need? | ❓
+une tentation | إغراء | temptation | Chaque vitrine est une tentation. | كل واجهة إغراء. | Every shop window is a temptation. | 🍩
+le commerce équitable | التجارة العادلة | fair trade | Ce chocolat vient du commerce équitable. | هذه الشوكولاتة من التجارة العادلة. | This chocolate is fair trade. | 🍫
+un crédit | قرض بالتقسيط | credit, loan | Ils ont pris un crédit sur dix ans. | أخذوا قرضًا على عشر سنوات. | They took out a ten-year loan. | 🏦
+une étiquette | ملصق، بطاقة | label | Il manque une étiquette sur ce pot. | ينقص ملصق على هذا المرطبان. | There's a label missing from this jar. | 🏷️
+marchander | يساوم | to haggle | J'adore marchander au souk. | أحب المساومة في السوق. | I love haggling in the souk. | 🗣️
+rembourser | يعيد المال | to refund, to pay back | Le magasin doit te rembourser. | على المحل أن يعيد لك المال. | The shop must refund you. | 💸
+se priver de | يحرم نفسه من | to go without | Il ne veut pas se priver de dessert. | لا يريد أن يحرم نفسه من الحلوى. | He doesn't want to go without dessert. | 🙅
+jetable | يُستعمل مرة واحدة | disposable | C'est un appareil jetable. | هذا جهاز يُستعمل مرة واحدة. | It's a disposable device. | 🥤
+superflu | زائد عن الحاجة | superfluous | Tout cela est superflu. | كل هذا زائد عن الحاجة. | All of that is unnecessary. | 🎁
+* Les {consommateurs} lisent mieux les {étiquettes}. | يقرأ المستهلكون الملصقات أكثر. | Consumers read labels more carefully.
+* La boutique m'a {remboursé} en deux jours. | أعاد لي المحل المال في يومين. | The shop refunded me within two days.
+* On a interdit les gobelets {jetables}. | مُنعت الأكواب ذات الاستعمال الواحد. | Disposable cups have been banned.
+* Ils se sont {privés} de vacances pour acheter cette maison. | حرموا أنفسهم من العطلة ليشتروا هذا البيت. | They went without holidays to buy this house.
+* La publicité crée de faux {besoins}. | تخلق الدعاية حاجات وهمية. | Advertising creates false needs.
+* Sur ce marché, tout le monde {marchande}. | في هذا السوق يساوم الجميع. | Everybody haggles at this market.
+
+@lesson G1 | Quantités et accords | الكميات والمطابقة | Quantities and agreement
+intro | la plupart des gens pensent أم pense؟ كيف يتفق الفعل مع الكمية. | la plupart des gens pensent or pense? How the verb agrees with a quantity.
+sum | la plupart des + جمع. beaucoup de + جمع. la moitié de… 20 % des… الفعل يتبع الاسم غالبًا. | la plupart des + plural verb. beaucoup de + plural verb. la moitié de… 20 % des… usually follow the noun.
+# La plupart, beaucoup, 20 % | معظم، كثير، 20٪ | Most, many, 20%
+rule | la plupart des، beaucoup de، peu de، trop de + اسم جمع: الفعل جمع. | la plupart des, beaucoup de, peu de, trop de + plural noun: plural verb.
+rule | النسب: 20 % des Français pensent. 20 % de la population pense. | Percentages: 20 % des Français pensent. 20 % de la population pense.
+rule | tout le monde، chacun، personne: الفعل مفرد. | tout le monde, chacun, personne: singular verb.
+- La plupart sont d'accord. | معظمهم موافقون. | Most agree.
+- Beaucoup l'ignorent. | كثيرون يجهلون ذلك. | Many don't know that.
+- Tout le monde est là. | الجميع هنا. | Everyone is here.
+- un sur deux | واحد من اثنين | one in two
+> La plupart des clients comparent les prix. | معظم الزبائن يقارنون الأسعار. | Most customers compare prices.
+> Peu de gens savent combien ils dépensent. | قليل من الناس يعرفون كم ينفقون. | Few people know how much they spend.
+? La plupart des jeunes ___ en ligne. | achètent / achète / acheter | la plupart des + جمع. | la plupart des + plural.
+? Tout le monde ___ des bonnes affaires. | profite / profitent / profiter | tout le monde + مفرد. | tout le monde + singular.
+? 30 % de la population ___ à la campagne. | vit / vis / vivre | population مفرد. | population is singular.
+? Beaucoup de magasins ___ fermé. | ont / a / sont | الفعل جمع: ont. | Plural verb: ont.
+? Un Français ___ deux a un compte en ligne. | sur / de / par | العبارة: un sur deux. | The phrase: un sur deux.
+? Chacun ___ payer sa part. | doit / doivent / devoir | chacun + مفرد. | chacun + singular.
+# Le plus de, le moins de, assez pour | الأكثر، الأقل، ما يكفي لـ | The most, the least, enough to
+rule | le plus de + اسم = أكبر عدد من: C'est lui qui a le plus de clients. | le plus de + noun = the most: C'est lui qui a le plus de clients.
+rule | assez … pour، trop … pour + مصدر: J'ai assez d'argent pour partir. | assez … pour, trop … pour + infinitive: J'ai assez d'argent pour partir.
+rule | tant de، tellement de، autant de + اسم. | tant de, tellement de, autant de + noun.
+- autant de… que | بقدر | as many… as
+- le moins de déchets possible | أقل نفايات ممكنة | as little waste as possible
+- une dizaine de | نحو عشرة | about ten
+- la moindre erreur | أصغر خطأ | the slightest mistake
+> Nous produisons le moins de déchets possible. | ننتج أقل قدر ممكن من النفايات. | We produce as little waste as possible.
+> Il y a autant de vendeurs que de clients. | عدد البائعين بقدر عدد الزبائن. | There are as many sellers as customers.
+? C'est ce rayon qui a le ___ de succès. | plus / mieux / très | الأكثر: le plus de. | The most: le plus de.
+? Je n'ai pas ___ d'économies pour acheter. | assez / aussi / si | لا يكفي: pas assez de. | Not enough: pas assez de.
+? Elle gagne autant ___ que lui. | d'argent / argent / de l'argent | autant de + اسم بلا أداة. | autant de + noun without article.
+? Il a vendu une ___ de tapis hier. | dizaine / dixième / dizaines | نحو عشرة: une dizaine. | About ten: une dizaine.
+? Au ___ problème, appelez-moi. | moindre / moins / minimum | العبارة: au moindre problème. | The phrase: au moindre problème.
+? Achète le moins de plastique ___. | possible / pouvoir / peut-être | العبارة: le moins … possible. | The phrase: le moins … possible.
+
+@lesson G2 | Les indéfinis | كلمات غير محددة | Indefinite words
+intro | أي شخص، أي شيء، بعضهم، غيرهم، كل واحد: كلمات صغيرة تتكرر في كل نص. | Anyone, anything, some, others, each: little words found in every text.
+sum | n'importe qui / quoi / quel. certains… d'autres… quiconque. autrui. tel. | n'importe qui / quoi / quel. certains… d'autres… quiconque. autrui. tel.
+# N'importe qui, n'importe quoi | أي شخص، أي شيء | Anyone, anything
+rule | n'importe + qui (شخص)، quoi (شيء)، où، quand، comment، quel + اسم، lequel. | n'importe + qui (person), quoi (thing), où, quand, comment, quel + noun, lequel.
+rule | معنى سلبي أحيانًا: Il dit n'importe quoi = يقول كلامًا فارغًا. | Sometimes negative: Il dit n'importe quoi = he's talking rubbish.
+- n'importe quel jour | أي يوم | any day
+- n'importe laquelle | أي واحدة | any one (feminine)
+- n'importe comment | كيفما اتفق | any old how
+- quiconque | كل من | whoever
+> On trouve ce produit dans n'importe quel magasin. | نجد هذا المنتج في أي محل. | You can find this product in any shop.
+> Ne donne pas ton code à n'importe qui. | لا تعطِ رمزك لأي شخص. | Don't give your code to just anyone.
+? Tu peux venir n'importe ___ jour. | quel / quelle / lequel | jour مذكر: quel. | jour is masculine: quel.
+? Quelle couleur ? – N'importe ___ ! | laquelle / quelle / quoi | بلا اسم بعده، مؤنث: laquelle. | No noun after it, feminine: laquelle.
+? Il range ses affaires n'importe ___ : quel désordre ! | comment / quand / qui | الطريقة: comment. | The way: comment.
+? Un enfant de trois ans mange n'importe ___. | quoi / qui / où | شيء: quoi. | A thing: quoi.
+? Ce n'est pas ___ qui : c'est le directeur ! | n'importe / peu importe / importe | العبارة: n'importe qui. | The phrase: n'importe qui.
+? ___ a goûté ce plat s'en souvient. | Quiconque / Quelconque / Chacun | كل من: quiconque. | Whoever: quiconque.
+# Certains, d'autres, tel | بعضهم، غيرهم، مثل هذا | Some, others, such
+rule | certains … d'autres …: بعضهم ... وغيرهم ... divers، différents قبل الاسم = عدة. | certains … d'autres …: some … others … divers, différents before a noun = various.
+rule | un tel، une telle + اسم = مثل هذا: Une telle offre est rare. | un tel, une telle + noun = such: Une telle offre est rare.
+rule | l'un … l'autre، les uns … les autres. | l'un … l'autre, les uns … les autres.
+- certains disent que | بعضهم يقول إن | some say that
+- d'autres pensent que | وآخرون يظنون أن | others think that
+- une telle somme | مبلغ كهذا | such a sum
+- à diverses reprises | مرات عدة | on several occasions
+> Certains économisent, d'autres dépensent tout. | بعضهم يوفّر وآخرون ينفقون كل شيء. | Some save, others spend everything.
+> Je n'ai jamais vu un tel désordre. | لم أرَ فوضى كهذه قط. | I've never seen such a mess.
+? Certains aiment marchander, ___ détestent ça. | d'autres / des autres / autres | العبارة: certains… d'autres… | The phrase: certains… d'autres…
+? Je ne m'attendais pas à une ___ réponse. | telle / tel / telles | réponse مؤنث مفرد. | réponse is feminine singular.
+? Les deux sœurs s'aident l'une ___. | l'autre / autre / les autres | العبارة: l'une l'autre. | The phrase: l'une l'autre.
+? Nous l'avons prévenu à diverses ___. | reprises / fois / prises | العبارة: à diverses reprises. | The phrase: à diverses reprises.
+? ___ pensent que l'argent fait le bonheur. | Certains / Certaine / Chacun | الفعل جمع: certains. | The verb is plural: certains.
+? Pour ___ raisons, il a refusé. | diverses / divers / diverse | raisons مؤنث جمع. | raisons is feminine plural.
+
+@lesson R1 | Un an sans rien acheter de neuf | سنة بلا شراء أي جديد | A year of buying nothing new
+intro | عائلة تتحدى نفسها سنة كاملة. مقال شخصي فيه أرقام ومشاعر. | A family sets itself a challenge for a year. A personal piece with figures and feelings.
+sum | قرأنا تجربة شخصية، وتعلمنا كيف يستعمل الكاتب الأرقام والسخرية الخفيفة. | We read a personal account and saw how a writer uses figures and light irony.
+# Le défi | التحدي | The challenge
+rule | اقرأ وابحث: ما القاعدة؟ ما الاستثناء؟ ما الذي بقي بعد السنة؟ | Read and look for the rule, the exception and what remained after the year.
+- une brocante | سوق أغراض قديمة | a flea market
+- céder | يستسلم | to give in
+- des sous-vêtements | ملابس داخلية | underwear
+- recoudre | يخيط ثانية | to sew back on
+> Le 1er janvier, nous avons décidé de ne rien acheter de neuf pendant un an. | في الأول من كانون الثاني قررنا ألا نشتري شيئًا جديدًا لسنة. | On 1 January we decided to buy nothing new for a year.
+> Deux exceptions : la nourriture et les sous-vêtements. Il y a des limites. | استثناءان: الطعام والملابس الداخلية. فهناك حدود. | Two exceptions: food and underwear. There are limits.
+> Le premier mois, ma fille a pleuré devant une vitrine. Moi aussi, un peu. | في الشهر الأول بكت ابنتي أمام واجهة محل. وأنا أيضًا، قليلًا. | In the first month my daughter cried in front of a shop window. So did I, a little.
+> Puis nous avons découvert les brocantes, les échanges et la machine à coudre. | ثم اكتشفنا أسواق القديم والتبادل وماكينة الخياطة. | Then we discovered flea markets, swaps and the sewing machine.
+> En juin, le vélo de Tom a été volé. C'est la seule fois où nous avons failli céder. | في حزيران سُرقت دراجة توم. وهي المرة الوحيدة التي كدنا نستسلم فيها. | In June Tom's bike was stolen. It was the only time we nearly gave in.
+> En décembre, nous avions dépensé un tiers de moins que l'année précédente. | في كانون الأول كنا قد أنفقنا أقل بالثلث من السنة السابقة. | By December we had spent a third less than the year before.
+> Et depuis ? Certains réflexes sont restés. D'autres, je l'avoue, ont vite disparu. | ومنذ ذلك الحين؟ بقيت بعض العادات. وغيرها، أعترف، اختفى بسرعة. | And since then? Some habits stuck. Others, I admit, soon vanished.
+? La famille pouvait acheter de la ___ neuve ou fraîche. | nourriture / vaisselle / musique | Deux exceptions : la nourriture… | Deux exceptions : la nourriture…
+? Devant la vitrine, ___ a pleuré. | la fille de l'auteur / la vendeuse / le petit Tom | ma fille a pleuré. Moi aussi. | ma fille a pleuré. Moi aussi.
+? Ils ont failli abandonner à cause ___. | d'un vol / d'une fête / de Noël | le vélo de Tom a été volé. | le vélo de Tom a été volé.
+? À la fin, ils ont dépensé ___ qu'avant. | moins / plus / autant | un tiers de moins. | un tiers de moins.
+? « Nous avons failli céder » : ils ___. | n'ont pas cédé / ont cédé / ont regretté | faillir + مصدر = كاد. | faillir + infinitive = nearly.
+? Aujourd'hui, la famille a gardé ___ habitudes. | quelques / toutes ces / aucune de ces | Certains réflexes sont restés. | Certains réflexes sont restés.
+# Le ton de l'auteur | نبرة الكاتب | The author's tone
+rule | السخرية الخفيفة: Il y a des limites. Moi aussi, un peu. الكاتب يضحك من نفسه. | Light irony: Il y a des limites. Moi aussi, un peu. The writer laughs at themself.
+rule | faillir + مصدر = كاد: J'ai failli tomber = كدت أقع. | faillir + infinitive = nearly: J'ai failli tomber = I nearly fell.
+- j'ai failli oublier | كدت أنسى | I nearly forgot
+- je l'avoue | أعترف بذلك | I admit it
+- l'année précédente | السنة السابقة | the previous year
+- Il y a des limites ! | هناك حدود! | There are limits!
+> J'ai failli acheter ce manteau, puis j'ai regardé le prix. | كدت أشتري هذا المعطف ثم نظرت إلى السعر. | I nearly bought that coat, then I looked at the price.
+> Je suis gourmand, je l'avoue. | أنا أحب الأكل، أعترف. | I love my food, I admit it.
+? J'ai ___ rater mon train, mais je l'ai eu ! | failli / fallu / fini | كدت: j'ai failli. | Nearly: j'ai failli.
+? Il a failli ___ dans l'escalier. | tomber / tombé / tombait | faillir + مصدر. | faillir + infinitive.
+? C'est la seule fois ___ j'ai menti. | où / quand / dont | la fois où. | la fois où.
+? Nous avons dépensé un quart ___ moins. | de / du / des | العبارة: un quart de moins. | The phrase: un quart de moins.
+? J'ai triché, je ___. | l'avoue / en avoue / y avoue | avouer quelque chose: l'. | avouer quelque chose: l'.
+
+@lesson Q1 | Révision : unité 54 | مراجعة الوحدة 54 | Review: unit 54
+intro | مراجعة الاقتصاد والأرقام والكلمات غير المحددة. | Review of the economy, figures and indefinite words.
+sum | راجعنا الوحدة 54. التالي: الأدب والفن، وزمن القصص المكتوبة. | Unit 54 reviewed. Next: literature and art, and the tense of written stories.
+words
+# Compter et dépenser | نحسب وننفق | Counting and spending
+rule | augmenter de، passer de… à… la plupart des + جمع، tout le monde + مفرد. | augmenter de, passer de… à… la plupart des + plural, tout le monde + singular.
+- à crédit | بالتقسيط | on credit
+- hors de prix | باهظ جدًا | ridiculously expensive
+- faire des économies | يوفّر | to save money
+- tel quel | كما هو | as it is
+> Ces chaussures sont hors de prix, laisse tomber. | هذا الحذاء باهظ جدًا، انسَ الأمر. | Those shoes cost a fortune, forget it.
+> La plupart des gens achètent leur voiture à crédit. | معظم الناس يشترون سيارتهم بالتقسيط. | Most people buy their car on credit.
+? Le prix du blé est passé ___ 200 à 250 euros. | de / à / en | passer de … à … | passer de … à …
+? La plupart des usines ___ fermé. | ont / a / sont | جمع مع avoir. | Plural, with avoir.
+? Le produit est cassé : faites-vous ___ ! | rembourser / exporter / priver | يعيدون المال: rembourser. | Get your money back: rembourser.
+? N'importe ___ peut le faire, c'est facile. | qui / quoi / quel | شخص: n'importe qui. | A person: n'importe qui.
+? Avec un ___ salaire, il vit très bien. | tel / telle / tels | salaire مذكر مفرد. | salaire is masculine singular.
+? Tout le monde ___ content. | est / sont / êtes | tout le monde + مفرد. | tout le monde + singular.
+? Jeter du pain, quel ___ ! | gaspillage / bénéfice / besoin | هدر: gaspillage. | A waste: gaspillage.
+? La ___ des ventes a sauvé l'entreprise. | hausse / baisse / crise | ارتفاع المبيعات: hausse. | Sales going up: hausse.

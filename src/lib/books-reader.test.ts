@@ -327,11 +327,14 @@ test("the outline gives ticks, the chapter's end and minutes left", async () => 
   assert.equal(m.secondsPerPage([30, 60]), null);
   assert.equal(m.secondsPerPage([30, 60, 90]), 60);
   assert.equal(m.secondsPerPage([1000, 1000, ...Array(10).fill(30)]), 30);
-  assert.equal(m.minutesLeftLabel(6, 60, false), "باقي ≈ 6 دقايق بالفصل");
-  assert.equal(m.minutesLeftLabel(2, 60, false), "باقي ≈ دقيقتين بالفصل");
-  assert.equal(m.minutesLeftLabel(1, 20, true), "باقي أقل من دقيقة للآخر");
-  assert.equal(m.minutesLeftLabel(30, 60, false), "باقي ≈ 30 دقيقة بالفصل");
-  assert.equal(m.minutesLeftLabel(5, null, false), null);
+  assert.equal(m.minutesLeftLabel(6, 60, false, "ar"), "باقي ≈ 6 دقايق بالفصل");
+  assert.equal(m.minutesLeftLabel(2, 60, false, "ar"), "باقي ≈ دقيقتين بالفصل");
+  assert.equal(m.minutesLeftLabel(1, 20, true, "ar"), "باقي أقل من دقيقة للآخر");
+  assert.equal(m.minutesLeftLabel(30, 60, false, "ar"), "باقي ≈ 30 دقيقة بالفصل");
+  assert.equal(m.minutesLeftLabel(5, null, false, "ar"), null);
+  assert.equal(m.minutesLeftLabel(6, 60, false, "en"), "≈ 6 minutes left in the chapter");
+  assert.equal(m.minutesLeftLabel(1, 60, true, "en"), "≈ 1 minute left in the book");
+  assert.equal(m.minutesLeftLabel(1, 20, true, "en"), "Under a minute left in the book");
 });
 
 test("milestones are crossed once each", async () => {

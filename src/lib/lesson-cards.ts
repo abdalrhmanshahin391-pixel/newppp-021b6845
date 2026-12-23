@@ -7,6 +7,7 @@ import { spokenWord, type PoolSentence, type StopWord } from "./path-words.ts";
 import { CARD_LIMIT, readCards, writeCards, type FlashCardItem } from "./use-flashcards.ts";
 import { newCards, same } from "./study/practice-save.ts";
 import { langKey } from "./language-scope.ts";
+import { uiText } from "./ui-language.ts";
 
 export type LessonCardFace = { front: string; back: string };
 /** What a card holds, so the save list can group it: a word, a sentence or a question. */
@@ -14,8 +15,18 @@ export type LessonCardKind = "word" | "sentence" | "question";
 export type LessonCard = LessonCardFace & { kind: LessonCardKind };
 export type LessonCardPlace = { subject: string; sub: string };
 
-/** The subject suggested the first time (the one the words page always used). */
+/** The subject suggested the first time (the one the words page always used), in Arabic. */
 export const DEFAULT_LESSON_SUBJECT = "كلمات الدروس";
+/** The same first suggestion on an English site. */
+export const DEFAULT_LESSON_SUBJECT_EN = "Lesson words";
+
+/**
+ * The first suggestion in the site's language. It is only a suggestion: once a learner saves, the
+ * subject they chose (either name) is remembered and suggested again, so earlier saves stay put.
+ */
+export function defaultLessonSubject(): string {
+  return uiText(DEFAULT_LESSON_SUBJECT_EN, DEFAULT_LESSON_SUBJECT);
+}
 /** The learner's last chosen subject, per language (a `rita_` key, so it follows their account). */
 const PLACE_KEY = "rita_lesson_cards_subject";
 
@@ -26,7 +37,7 @@ export function lessonCardFaces(words: StopWord[], pool: PoolSentence[]): Lesson
     front: spokenWord(word),
     back: [
       `${word.emoji ? `${word.emoji} ` : ""}${word.meaning}`,
-      word.plural ? `الجمع: die ${word.plural}` : "",
+      word.plural ? `${uiText("Plural", "الجمع")}: die ${word.plural}` : "",
       word.example ? `\n${word.example}` : "",
       word.example_ar,
     ]
@@ -132,8 +143,8 @@ export function savedFronts(place: LessonCardPlace): Set<string> {
 /** Where to suggest saving: the subject chosen last time (or the default) and the lesson's title. */
 export function suggestedPlace(lastSubject: string | null, title: string): LessonCardPlace {
   return {
-    subject: lastSubject?.trim() || DEFAULT_LESSON_SUBJECT,
-    sub: (title.trim() || "كلمات").slice(0, 60),
+    subject: lastSubject?.trim() || defaultLessonSubject(),
+    sub: (title.trim() || uiText("Words", "كلمات")).slice(0, 60),
   };
 }
 

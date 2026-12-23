@@ -313,7 +313,7 @@ export function createMascot(options: MascotOptions = {}) {
 
 export type Mascot = ReturnType<typeof createMascot>;
 
-/** Uzywa at rest: the first paint, the still frame, and what the intro film's dots draw. */
+/** Uzywa at rest: the first paint and the still frame. */
 export function restFrame(size = 200): MascotFrame {
   return mascotFrame(REST_POSE, FACES.neutral, {
     samples: Math.round(clamp(size * 0.6, 48, 168)),

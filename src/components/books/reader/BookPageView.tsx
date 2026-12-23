@@ -20,6 +20,10 @@ import { SETTLE_MS, base64ToBytes } from "@/lib/books-reader";
 import type { HighlightColor } from "@/lib/book-highlights";
 import type { ArabicBlock } from "@/lib/book-page-translation";
 import { layerRange } from "./highlight-layer";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
+
+type Ui = "en" | "ar";
+const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
 
 const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 /** Ghost text draws at most this many line pieces (a dense page has thousands). */
@@ -128,6 +132,8 @@ export const BookPageView = forwardRef<
   },
   textRef,
 ) {
+  const ui = useUiLanguage();
+  const t = (en: string, ar: string) => text(ui, en, ar);
   const box = useRef<HTMLDivElement | null>(null);
   const layer = useRef<HTMLDivElement | null>(null);
   const url = view?.url ?? "";
@@ -376,7 +382,8 @@ export const BookPageView = forwardRef<
     el.classList.add("is-scroll");
   }, [arabicBlocks]);
 
-  const problem = failed || (pictureFailed ? "ما قدرت أفتح الصفحة" : "");
+  const problem =
+    failed || (pictureFailed ? t("I couldn't open the page", "ما قدرت أفتح الصفحة") : "");
 
   return (
     <div
@@ -467,8 +474,8 @@ export const BookPageView = forwardRef<
             className="bkr-pin"
             data-side={marksSide}
             style={{ top: `${pin.top}%` }}
-            aria-label="الملاحظة"
-            title="الملاحظة"
+            aria-label={t("Note", "الملاحظة")}
+            title={t("Note", "الملاحظة")}
             onClick={() => onMark?.(pin.id)}
           >
             <StickyNote size={13} aria-hidden="true" />
@@ -476,7 +483,9 @@ export const BookPageView = forwardRef<
         ))}
       {arabic?.status === "loading" && (
         <div className="bkr-ar is-loading" dir="rtl" role="status">
-          <p className="bkr-ar-wait">يوزيوا عم تترجم الصفحة…</p>
+          <p className="bkr-ar-wait" dir={ui === "ar" ? "rtl" : "ltr"}>
+            {t("Uzywa is translating the page…", "يوزيوا عم تترجم الصفحة…")}
+          </p>
           <div className="bkr-ar-lines" aria-hidden="true">
             {[92, 100, 86, 97, 64, 0, 95, 100, 89, 78, 0, 98, 91, 70].map((w, index) =>
               w ? <i key={index} style={{ width: `${w}%` }} /> : <b key={index} />,
@@ -502,13 +511,23 @@ export const BookPageView = forwardRef<
             })}
           </div>
           <p className="bkr-ar-foot">
-            صفحة {(view?.page ?? 0).toLocaleString("ar-EG")} · ترجمة يوزيوا
+            {ui === "ar"
+              ? `صفحة ${(view?.page ?? 0).toLocaleString("ar-EG")} · ترجمة يوزيوا`
+              : `Page ${view?.page ?? 0} · Translated by Uzywa`}
           </p>
         </div>
       )}
-      {view && !view.hasText && ready && <p className="bkr-badge">صفحة صورة بدون نص، ما بتنحدد</p>}
+      {view && !view.hasText && ready && (
+        <p className="bkr-badge">
+          {t("A picture page with no text: it can't be selected", "صفحة صورة بدون نص، ما بتنحدد")}
+        </p>
+      )}
       {!shown && slow && !problem && (
-        <span className="bkr-spin" role="status" aria-label="جاري تحميل الصفحة">
+        <span
+          className="bkr-spin"
+          role="status"
+          aria-label={t("Loading the page", "جاري تحميل الصفحة")}
+        >
           <Loader2 size={16} className="animate-spin" aria-hidden="true" />
         </span>
       )}
@@ -523,7 +542,7 @@ export const BookPageView = forwardRef<
           }}
         >
           <RotateCcw size={14} aria-hidden="true" />
-          {problem} · جرّب مرة ثانية
+          {problem} · {t("Try again", "جرّب مرة ثانية")}
         </button>
       )}
     </div>

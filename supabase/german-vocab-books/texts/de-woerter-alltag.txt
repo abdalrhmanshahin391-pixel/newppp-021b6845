@@ -1,0 +1,486 @@
+# Begrüßung und Vorstellung | التحية والتعارف
+> أول كلمات تحتاجها عندما تلتقي بشخص جديد.
+W der Gruß, die Grüße | التحية | Viele Grüße an deine Familie! | تحياتي الكثيرة لعائلتك!
+W der Name, die Namen | الاسم | Wie ist Ihr Name, bitte? | ما اسمك من فضلك؟
+W der Vorname, die Vornamen | الاسم الأول | Mein Vorname ist Lina. | اسمي الأول لينا.
+W der Nachname, die Nachnamen | اسم العائلة | Schreiben Sie bitte Ihren Nachnamen hier. | اكتب اسم عائلتك هنا من فضلك.
+W sich vorstellen (stellt sich vor) | يقدّم نفسه | Darf ich mich kurz vorstellen? | هل يمكنني أن أقدّم نفسي باختصار؟
+W kennenlernen (lernt kennen) | يتعرّف على | Ich freue mich, Sie kennenzulernen. | يسعدني أن أتعرّف عليك.
+W kommen aus | يأتي من (أصله من) | Woher kommst du? Ich komme aus Jordanien. | من أين أنت؟ أنا من الأردن.
+W wohnen | يسكن | Ich wohne seit zwei Jahren in Köln. | أسكن في كولونيا منذ سنتين.
+W das Land, die Länder | البلد | Aus welchem Land kommen Sie? | من أي بلد أنت؟
+W die Sprache, die Sprachen | اللغة | Ich spreche drei Sprachen. | أتكلم ثلاث لغات.
+P Guten Morgen! / Guten Tag! / Guten Abend! | صباح الخير! / نهارك سعيد! / مساء الخير!
+P Wie geht es Ihnen? | كيف حالك؟ (بأسلوب رسمي)
+P Mir geht es gut, danke. Und Ihnen? | أنا بخير، شكراً. وأنت؟
+P Freut mich! | تشرّفت!
+P Tschüss! Bis morgen! | مع السلامة! إلى الغد!
+D Tom: Hallo, ich bin Tom. Und du? | توم: مرحباً، أنا توم. وأنت؟
+D Lina: Ich heiße Lina. Ich komme aus Amman. | لينا: اسمي لينا. أنا من عمّان.
+D Tom: Schön! Wohnst du schon lange hier? | توم: جميل! هل تسكنين هنا منذ مدة طويلة؟
+D Lina: Nein, erst seit drei Monaten. | لينا: لا، منذ ثلاثة أشهر فقط.
+T مع الغرباء والكبار ومع الموظفين نقول Sie ونستعمل اسم العائلة: Herr Weber أو Frau Weber. ومع الأصدقاء والعائلة والأطفال نقول du.
+
+# Die Familie | العائلة
+> كلمات تتكلم بها عن أهلك وأقاربك.
+W die Eltern (nur Plural) | الوالدان | Meine Eltern wohnen noch in Irbid. | والداي ما زالا يسكنان في إربد.
+W die Mutter, die Mütter | الأم | Meine Mutter kocht sehr gut. | أمي تطبخ جيداً جداً.
+W der Vater, die Väter | الأب | Mein Vater arbeitet als Lehrer. | أبي يعمل معلّماً.
+W die Geschwister (nur Plural) | الإخوة والأخوات | Hast du Geschwister? | هل عندك إخوة؟
+W der Bruder, die Brüder | الأخ | Mein Bruder ist zwei Jahre älter als ich. | أخي أكبر مني بسنتين.
+W die Schwester, die Schwestern | الأخت | Meine Schwester studiert Medizin. | أختي تدرس الطب.
+W die Großeltern (nur Plural) | الجدّ والجدّة | Am Wochenende besuchen wir die Großeltern. | في نهاية الأسبوع نزور جدّي وجدّتي.
+W der Onkel, die Onkel | العم أو الخال | Mein Onkel hat ein kleines Geschäft. | عمي عنده محل صغير.
+W die Tante, die Tanten | العمة أو الخالة | Meine Tante ruft jeden Freitag an. | خالتي تتصل كل يوم جمعة.
+W verheiratet | متزوّج | Sind Sie verheiratet? Ja, seit fünf Jahren. | هل أنت متزوّج؟ نعم، منذ خمس سنوات.
+W ledig | أعزب / عزباء | Ich bin noch ledig. | أنا ما زلت أعزب.
+W das Kind, die Kinder | الطفل / الولد | Wir haben zwei Kinder, einen Sohn und eine Tochter. | عندنا طفلان، ولد وبنت.
+P Wie viele Geschwister hast du? | كم أخاً وأختاً عندك؟
+P Ich bin das älteste Kind. | أنا الولد الأكبر.
+P Meine Familie ist sehr groß. | عائلتي كبيرة جداً.
+P Wir sehen uns nicht oft. | لا نرى بعضنا كثيراً.
+D Sara: Ist das ein Foto von deiner Familie? | سارة: هل هذه صورة عائلتك؟
+D Omar: Ja. Das sind meine Eltern und meine zwei Brüder. | عمر: نعم. هؤلاء والداي وأخواي الاثنان.
+D Sara: Und das kleine Mädchen? | سارة: والبنت الصغيرة؟
+D Omar: Das ist meine Nichte. Sie ist vier. | عمر: هذه ابنة أخي. عمرها أربع سنوات.
+T الألمانية لا تفرّق بين العم والخال: الكلمة واحدة Onkel. وكذلك العمة والخالة: Tante. وابن الأخ أو الأخت Neffe، وبنت الأخ أو الأخت Nichte.
+
+# Die Wohnung | الشقة والبيت
+> الغرف والأماكن في البيت، وكلمات البحث عن سكن.
+W die Wohnung, die Wohnungen | الشقة | Die Wohnung hat drei Zimmer und einen Balkon. | الشقة فيها ثلاث غرف وشرفة.
+W das Zimmer, die Zimmer | الغرفة | Mein Zimmer ist klein, aber hell. | غرفتي صغيرة لكنها مضيئة.
+W das Wohnzimmer, die Wohnzimmer | غرفة الجلوس | Abends sitzen wir im Wohnzimmer. | في المساء نجلس في غرفة الجلوس.
+W das Schlafzimmer, die Schlafzimmer | غرفة النوم | Das Schlafzimmer liegt nach hinten. | غرفة النوم في الجهة الخلفية.
+W die Küche, die Küchen | المطبخ | Die Küche ist neu. | المطبخ جديد.
+W das Bad, die Bäder | الحمّام | Das Bad hat eine Dusche, aber keine Badewanne. | في الحمّام دُش لكن بلا حوض استحمام.
+W der Flur, die Flure | الممرّ / المدخل | Die Schuhe stehen im Flur. | الأحذية موضوعة في الممرّ.
+W der Balkon, die Balkone | الشرفة | Im Sommer frühstücken wir auf dem Balkon. | في الصيف نفطر على الشرفة.
+W die Miete, die Mieten | الإيجار | Die Miete ist 650 Euro im Monat. | الإيجار 650 يورو في الشهر.
+W der Vermieter, die Vermieter | صاحب البيت (المؤجّر) | Der Vermieter wohnt im Erdgeschoss. | صاحب البيت يسكن في الطابق الأرضي.
+W der Stock / das Stockwerk | الطابق | Ich wohne im dritten Stock. | أسكن في الطابق الثالث.
+W umziehen (zieht um) | ينتقل إلى سكن جديد | Nächsten Monat ziehen wir um. | الشهر القادم سننتقل إلى بيت جديد.
+P Wie groß ist die Wohnung? | ما مساحة الشقة؟
+P Ist die Wohnung noch frei? | هل الشقة ما زالت متاحة؟
+P Sind die Nebenkosten in der Miete enthalten? | هل التكاليف الإضافية داخلة في الإيجار؟
+P Wann kann ich die Wohnung besichtigen? | متى يمكنني أن أعاين الشقة؟
+D Mieter: Guten Tag, ich rufe wegen der Wohnung an. | المستأجر: نهارك سعيد، أتصل بخصوص الشقة.
+D Vermieter: Ja, sie ist noch frei. 60 Quadratmeter, zwei Zimmer. | المؤجّر: نعم، ما زالت متاحة. 60 متراً مربعاً وغرفتان.
+D Mieter: Kann ich sie morgen ansehen? | المستأجر: هل يمكنني أن أراها غداً؟
+D Vermieter: Gerne, um 17 Uhr. | المؤجّر: بكل سرور، الساعة الخامسة مساءً.
+T في إعلانات السكن ترى Kaltmiete أي الإيجار بدون التدفئة والماء، وWarmmiete أي الإيجار مع هذه التكاليف. واسأل دائماً عن Kaution، وهي مبلغ ضمان تدفعه في البداية.
+
+# Möbel und Haushalt | الأثاث وأشغال البيت
+> أشياء البيت والأعمال التي نقوم بها كل يوم.
+W der Tisch, die Tische | الطاولة | Der Tisch steht in der Mitte. | الطاولة في الوسط.
+W der Stuhl, die Stühle | الكرسي | Wir brauchen noch zwei Stühle. | نحتاج كرسيين آخرين.
+W das Bett, die Betten | السرير | Das Bett ist sehr bequem. | السرير مريح جداً.
+W der Schrank, die Schränke | الخزانة | Die Kleider hängen im Schrank. | الملابس معلّقة في الخزانة.
+W das Sofa, die Sofas | الكنبة | Er schläft auf dem Sofa ein. | ينام على الكنبة.
+W das Regal, die Regale | الرفّ | Die Bücher stehen im Regal. | الكتب موضوعة على الرف.
+W die Lampe, die Lampen | المصباح | Mach bitte die Lampe an. | شغّل المصباح من فضلك.
+W die Waschmaschine, die Waschmaschinen | الغسالة | Die Waschmaschine ist kaputt. | الغسالة معطّلة.
+W putzen | ينظّف | Samstags putze ich die Wohnung. | يوم السبت أنظّف الشقة.
+W aufräumen (räumt auf) | يرتّب | Räum bitte dein Zimmer auf! | رتّب غرفتك من فضلك!
+W staubsaugen | ينظّف بالمكنسة الكهربائية | Ich muss noch staubsaugen. | ما زال عليّ أن أكنس بالمكنسة الكهربائية.
+W der Müll | القمامة | Kannst du den Müll rausbringen? | هل يمكنك أن تُخرج القمامة؟
+P Wo soll der Schrank hin? | أين نضع الخزانة؟
+P Die Glühbirne ist durchgebrannt. | المصباح احترق.
+P Wer ist heute mit dem Abwasch dran? | على من دور غسل الصحون اليوم؟
+P Ich wasche heute Wäsche. | سأغسل الملابس اليوم.
+D Mia: Die Küche ist so schmutzig! | ميا: المطبخ متّسخ جداً!
+D Ben: Ich spüle, und du wischst den Boden? | بن: أنا أغسل الصحون، وأنت تمسحين الأرض؟
+D Mia: Okay. Und danach bringe ich den Müll raus. | ميا: حسناً. وبعدها أُخرج القمامة.
+D Ben: Super, dann sind wir schnell fertig. | بن: ممتاز، هكذا ننتهي بسرعة.
+T في ألمانيا يفصلون القمامة: الورق في الحاوية الزرقاء، والبلاستيك في الصفراء، وبقايا الطعام في البنية، والباقي في السوداء أو الرمادية. والقناني لها Pfand، أي مبلغ يرجع لك عندما تعيدها إلى المحل.
+
+# Der Tagesablauf | يومي من الصباح إلى المساء
+> أفعال تصف ما تفعله كل يوم.
+W aufwachen (wacht auf) | يستيقظ | Ich wache jeden Tag um sechs Uhr auf. | أستيقظ كل يوم الساعة السادسة.
+W aufstehen (steht auf) | ينهض من السرير | Am Sonntag stehe ich spät auf. | يوم الأحد أنهض متأخراً.
+W sich waschen | يغتسل | Zuerst wasche ich mich. | أولاً أغتسل.
+W sich anziehen (zieht sich an) | يلبس | Die Kinder ziehen sich schnell an. | الأولاد يلبسون بسرعة.
+W frühstücken | يتناول الفطور | Wir frühstücken zusammen um sieben. | نتناول الفطور معاً الساعة السابعة.
+W losgehen (geht los) | ينطلق / يخرج | Um halb acht gehe ich los. | الساعة السابعة والنصف أخرج من البيت.
+W zu Mittag essen | يتناول الغداء | Ich esse in der Kantine zu Mittag. | أتغدّى في مطعم العمل.
+W nach Hause kommen | يعود إلى البيت | Wann kommst du nach Hause? | متى تعود إلى البيت؟
+W sich ausruhen (ruht sich aus) | يرتاح | Nach der Arbeit ruhe ich mich ein bisschen aus. | بعد العمل أرتاح قليلاً.
+W ins Bett gehen | يذهب إلى النوم | Ich gehe meistens um elf ins Bett. | غالباً أنام الساعة الحادية عشرة.
+W einschlafen (schläft ein) | يغفو | Ich kann nicht einschlafen. | لا أستطيع أن أغفو.
+W der Wecker, die Wecker | المنبّه | Der Wecker klingelt um sechs. | المنبّه يرنّ الساعة السادسة.
+P Ich bin ein Morgenmensch. | أنا من محبي الصباح.
+P Ich habe verschlafen! | نمت أكثر من اللازم وتأخرت!
+P Was machst du nach der Arbeit? | ماذا تفعل بعد العمل؟
+P Am Abend bin ich immer müde. | في المساء أكون متعباً دائماً.
+D Jonas: Du siehst müde aus. | يوناس: تبدو متعباً.
+D Karim: Ja, ich bin heute um fünf aufgestanden. | كريم: نعم، نهضت اليوم الساعة الخامسة.
+D Jonas: Warum so früh? | يوناس: لماذا بهذا الوقت المبكر؟
+D Karim: Mein Zug fährt um sechs. | كريم: قطاري ينطلق الساعة السادسة.
+T كثير من هذه الأفعال تنفصل: aufstehen تصير في الجملة Ich stehe um sieben auf. الجزء الأول (auf) يذهب إلى آخر الجملة.
+
+# Uhrzeit und Datum | الساعة والتاريخ
+> كيف تسأل عن الوقت وتقول التاريخ.
+W die Uhr, die Uhren | الساعة | Meine Uhr geht fünf Minuten vor. | ساعتي متقدمة خمس دقائق.
+W die Stunde, die Stunden | الساعة (ستون دقيقة) | Der Film dauert zwei Stunden. | الفيلم يستمر ساعتين.
+W die Minute, die Minuten | الدقيقة | Ich komme in zehn Minuten. | سآتي بعد عشر دقائق.
+W halb | نصف | Es ist halb drei. | الساعة الثانية والنصف.
+W das Viertel, die Viertel | الربع | Es ist Viertel nach acht. | الساعة الثامنة والربع.
+W der Tag, die Tage | اليوم | Welcher Tag ist heute? | ما هو اليوم؟
+W die Woche, die Wochen | الأسبوع | Ich bin eine Woche im Urlaub. | أنا في إجازة لمدة أسبوع.
+W der Monat, die Monate | الشهر | Im nächsten Monat habe ich Prüfungen. | في الشهر القادم عندي امتحانات.
+W das Jahr, die Jahre | السنة | Ich lerne seit einem Jahr Deutsch. | أتعلّم الألمانية منذ سنة.
+W das Datum, die Daten | التاريخ | Welches Datum haben wir heute? | ما تاريخ اليوم؟
+W pünktlich | في الموعد تماماً | Der Bus ist heute pünktlich. | الحافلة اليوم في موعدها.
+W spät / früh | متأخّر / مبكّر | Es ist schon spät. | الوقت متأخر.
+P Wie spät ist es? | كم الساعة؟
+P Um wie viel Uhr fängt der Kurs an? | في أي ساعة تبدأ الدورة؟
+P Heute ist der dritte Mai. | اليوم هو الثالث من أيار (مايو).
+P Ich habe am 12. Juni Geburtstag. | عيد ميلادي في 12 حزيران (يونيو).
+D Nora: Entschuldigung, wie spät ist es? | نورا: عفواً، كم الساعة؟
+D Mann: Es ist Viertel vor neun. | رجل: الساعة التاسعة إلا ربعاً.
+D Nora: Oh nein, mein Kurs fängt um neun an! | نورا: يا إلهي، دورتي تبدأ الساعة التاسعة!
+D Mann: Dann beeilen Sie sich! | رجل: إذن أسرعي!
+T انتبه: halb drei تعني الثانية والنصف وليس الثالثة والنصف، لأن الألماني يقول «نصف إلى الثالثة». وفي الأخبار والقطارات يستعملون 24 ساعة: 15 Uhr تعني الثالثة بعد الظهر.
+
+# Essen und Trinken | الأكل والشرب
+> الوجبات وأشهر الأطعمة والمشروبات.
+W das Frühstück | الفطور | Zum Frühstück esse ich Brot mit Käse. | على الفطور آكل خبزاً مع الجبن.
+W das Mittagessen | الغداء | Das Mittagessen ist um eins fertig. | الغداء جاهز الساعة الواحدة.
+W das Abendessen | العشاء | Was gibt es zum Abendessen? | ماذا عندنا على العشاء؟
+W das Brot, die Brote | الخبز | Das Brot ist noch warm. | الخبز ما زال ساخناً.
+W das Brötchen, die Brötchen | الخبز الصغير المدوّر | Ich hole frische Brötchen vom Bäcker. | سأجلب خبزاً طازجاً من المخبز.
+W der Käse | الجبن | Dieser Käse ist sehr mild. | هذا الجبن طعمه خفيف جداً.
+W das Ei, die Eier | البيضة | Ich möchte zwei Eier, bitte. | أريد بيضتين من فضلك.
+W das Fleisch | اللحم | Isst du kein Fleisch? | ألا تأكل اللحم؟
+W das Hähnchen, die Hähnchen | الدجاج | Heute gibt es Hähnchen mit Reis. | اليوم عندنا دجاج مع أرز.
+W der Reis | الأرز | Der Reis braucht zwanzig Minuten. | الأرز يحتاج عشرين دقيقة.
+W das Wasser | الماء | Ein Glas Wasser, bitte. | كأس ماء من فضلك.
+W der Saft, die Säfte | العصير | Der Orangensaft ist frisch gepresst. | عصير البرتقال معصور طازجاً.
+W Hunger haben | يكون جائعاً | Ich habe großen Hunger. | أنا جائع جداً.
+W Durst haben | يكون عطشاناً | Hast du Durst? | هل أنت عطشان؟
+P Guten Appetit! | بالهناء والشفاء!
+P Das schmeckt sehr gut. | طعمه لذيذ جداً.
+P Ich esse kein Schweinefleisch. | لا آكل لحم الخنزير.
+P Ist da Alkohol drin? | هل فيه كحول؟
+D Anna: Möchtest du noch etwas Suppe? | آنا: هل تريد مزيداً من الحساء؟
+D Ali: Nein danke, ich bin satt. Aber sie war super lecker! | علي: لا شكراً، شبعت. لكنه كان لذيذاً جداً!
+D Anna: Danke! Und einen Tee zum Schluss? | آنا: شكراً! وكوب شاي في الختام؟
+D Ali: Ja, gerne. | علي: نعم، بكل سرور.
+T إذا كنت لا تأكل لحم الخنزير، اقرأ المكوّنات: Schwein أو Speck أو Schinken كلها من الخنزير. وGelatine قد تكون منه أيضاً. وكلمة vegetarisch تعني بدون لحم.
+
+# Einkaufen im Supermarkt | التسوّق في السوبرماركت
+> الخضار والفواكه وما تحتاجه عند الصندوق.
+W der Supermarkt, die Supermärkte | السوبرماركت | Der Supermarkt hat bis 22 Uhr offen. | السوبرماركت مفتوح حتى الساعة العاشرة مساءً.
+W das Obst | الفواكه | Ich kaufe jede Woche frisches Obst. | أشتري فواكه طازجة كل أسبوع.
+W das Gemüse | الخضار | Das Gemüse kommt aus der Region. | الخضار من المنطقة نفسها.
+W der Apfel, die Äpfel | التفاحة | Ein Kilo Äpfel kostet zwei Euro. | كيلو التفاح بيورويين.
+W die Tomate, die Tomaten | البندورة (الطماطم) | Die Tomaten sind heute im Angebot. | البندورة عليها عرض اليوم.
+W die Kartoffel, die Kartoffeln | البطاطا | Wir brauchen noch Kartoffeln. | ما زلنا نحتاج بطاطا.
+W die Zwiebel, die Zwiebeln | البصلة | Schneid bitte zwei Zwiebeln. | قطّع بصلتين من فضلك.
+W die Milch | الحليب | Die Milch ist im Kühlregal. | الحليب في رفّ التبريد.
+W der Einkaufswagen, die Einkaufswagen | عربة التسوّق | Für den Einkaufswagen brauchst du eine Münze. | لعربة التسوّق تحتاج قطعة نقود معدنية.
+W die Kasse, die Kassen | الصندوق (مكان الدفع) | Bitte zahlen Sie an Kasse drei. | ادفع على الصندوق رقم ثلاثة من فضلك.
+W die Tüte, die Tüten | الكيس | Brauchen Sie eine Tüte? | هل تحتاج كيساً؟
+W das Angebot, die Angebote | العرض (التخفيض) | Diese Woche ist Kaffee im Angebot. | هذا الأسبوع القهوة عليها عرض.
+W der Kassenbon, die Kassenbons | إيصال الشراء | Den Kassenbon brauchen Sie für den Umtausch. | تحتاج إيصال الشراء من أجل التبديل.
+P Wo finde ich den Reis? | أين أجد الأرز؟
+P Ich hätte gern 200 Gramm Käse. | أريد 200 غرام من الجبن.
+P Kann ich mit Karte zahlen? | هل يمكنني أن أدفع بالبطاقة؟
+P Haben Sie das auch in Bio? | هل عندكم هذا أيضاً من الإنتاج العضوي؟
+D Kassiererin: Das macht 23,40 Euro. Sammeln Sie Punkte? | الكاشيرة: المجموع 23,40 يورو. هل تجمع نقاطاً؟
+D Kunde: Nein, danke. Ich zahle mit Karte. | الزبون: لا، شكراً. أدفع بالبطاقة.
+D Kassiererin: Bitte hier hinhalten. Den Bon dazu? | الكاشيرة: قرّب البطاقة هنا من فضلك. هل تريد الإيصال؟
+D Kunde: Nein, nicht nötig. Schönen Tag noch! | الزبون: لا، لا حاجة. يوماً سعيداً!
+T أغلب المحلات في ألمانيا مغلقة يوم الأحد. لذلك اشترِ ما تحتاجه يوم السبت. وفي المخابز الصغيرة أحياناً لا يقبلون إلا النقد، أي Bargeld.
+
+# Im Café und im Restaurant | في المقهى والمطعم
+> كيف تطلب وتدفع وتتكلم مع النادل.
+W die Speisekarte, die Speisekarten | قائمة الطعام | Könnten wir bitte die Speisekarte haben? | هل يمكن أن نحصل على قائمة الطعام من فضلك؟
+W bestellen | يطلب | Wir möchten jetzt bestellen. | نريد أن نطلب الآن.
+W der Kellner / die Kellnerin | النادل / النادلة | Der Kellner bringt die Getränke. | النادل يحضر المشروبات.
+W die Vorspeise, die Vorspeisen | المقبّلات | Als Vorspeise nehme ich eine Suppe. | كمقبّلات آخذ حساء.
+W das Hauptgericht, die Hauptgerichte | الطبق الرئيسي | Das Hauptgericht kommt gleich. | الطبق الرئيسي سيأتي حالاً.
+W die Nachspeise, die Nachspeisen | الحلوى بعد الأكل | Zur Nachspeise gibt es Eis. | للتحلية يوجد بوظة (آيس كريم).
+W das Getränk, die Getränke | المشروب | Was möchten Sie trinken? | ماذا تريد أن تشرب؟
+W die Rechnung, die Rechnungen | الفاتورة | Die Rechnung, bitte! | الحساب من فضلك!
+W getrennt / zusammen | كلٌّ وحده / معاً (في الدفع) | Zahlen Sie zusammen oder getrennt? | هل تدفعون معاً أم كلٌّ وحده؟
+W das Trinkgeld | البقشيش | Zehn Prozent Trinkgeld sind normal. | عشرة بالمئة بقشيش أمر عادي.
+W reservieren | يحجز | Ich möchte einen Tisch für vier Personen reservieren. | أريد أن أحجز طاولة لأربعة أشخاص.
+W lecker | لذيذ | Der Kuchen ist wirklich lecker. | الكعكة لذيذة حقاً.
+P Ist dieser Tisch noch frei? | هل هذه الطاولة ما زالت فارغة؟
+P Ich nehme das Gleiche. | آخذ الشيء نفسه.
+P Was können Sie empfehlen? | ماذا تنصحنا؟
+P Stimmt so. | احتفظ بالباقي.
+D Kellner: Haben Sie schon gewählt? | النادل: هل اخترتم؟
+D Gast: Ja, ich nehme die Gemüsesuppe und dann den Fisch. | الضيف: نعم، آخذ حساء الخضار ثم السمك.
+D Kellner: Und zu trinken? | النادل: وماذا تشرب؟
+D Gast: Ein stilles Wasser, bitte. | الضيف: ماء بلا غاز من فضلك.
+T عند الدفع تقول للنادل المبلغ مع البقشيش مباشرة. إذا كانت الفاتورة 18,50 يورو تقول «20, bitte» فيأخذ 20 ولا يعيد لك الباقي. والماء لا يكون مجانياً عادة: Wasser mit Kohlensäure فيه غاز، وstilles Wasser بلا غاز.
+
+# Kleidung | الملابس
+> قطع الملابس والكلمات التي تحتاجها في محل الملابس.
+W die Kleidung | الملابس | Warme Kleidung ist im Winter wichtig. | الملابس الدافئة مهمّة في الشتاء.
+W die Hose, die Hosen | البنطال | Die Hose ist mir zu lang. | البنطال طويل عليّ.
+W das Hemd, die Hemden | القميص | Er trägt ein weißes Hemd. | يلبس قميصاً أبيض.
+W das T-Shirt, die T-Shirts | القميص القطني (التي شيرت) | Im Sommer trage ich nur T-Shirts. | في الصيف ألبس التي شيرت فقط.
+W der Pullover, die Pullover | الكنزة الصوفية | Der Pullover ist aus Wolle. | الكنزة مصنوعة من الصوف.
+W die Jacke, die Jacken | الجاكيت | Nimm eine Jacke mit, es wird kalt. | خذ معك جاكيت، سيصير الجو بارداً.
+W der Mantel, die Mäntel | المعطف | Mein Mantel hängt an der Garderobe. | معطفي معلّق على المِشجب.
+W die Schuhe (Plural) | الحذاء | Ich brauche neue Schuhe. | أحتاج حذاءً جديداً.
+W die Größe, die Größen | المقاس | Welche Größe haben Sie? | ما مقاسك؟
+W anprobieren (probiert an) | يجرّب (الملابس) | Kann ich die Jacke anprobieren? | هل يمكنني أن أجرّب الجاكيت؟
+W passen | يناسب (في المقاس) | Die Schuhe passen perfekt. | الحذاء مناسب تماماً.
+W die Umkleidekabine, die Umkleidekabinen | غرفة القياس | Die Umkleidekabinen sind hinten links. | غرف القياس في الخلف على اليسار.
+W umtauschen (tauscht um) | يبدّل (يرجّع ويأخذ غيره) | Kann ich das Hemd umtauschen? | هل يمكنني أن أبدّل القميص؟
+P Haben Sie das eine Nummer größer? | هل عندكم هذا بمقاس أكبر؟
+P Das steht dir gut! | هذا يليق بك!
+P Ich schaue nur, danke. | أتفرّج فقط، شكراً.
+P Gibt es das auch in Blau? | هل يوجد هذا باللون الأزرق أيضاً؟
+D Verkäuferin: Kann ich Ihnen helfen? | البائعة: هل يمكنني أن أساعدك؟
+D Kunde: Ja, ich suche eine Winterjacke in Größe M. | الزبون: نعم، أبحث عن جاكيت شتوي بمقاس M.
+D Verkäuferin: Diese hier ist gerade reduziert. | البائعة: هذا هنا عليه تخفيض الآن.
+D Kunde: Die gefällt mir. Ich probiere sie mal an. | الزبون: يعجبني. سأجرّبه.
+T في كثير من المحلات يمكنك أن ترجع البضاعة خلال 14 أو 30 يوماً إذا احتفظت بالإيصال. اسأل قبل الدفع: Kann ich das zurückgeben?
+
+# Geld und Bank | المال والبنك
+> فتح حساب ودفع وتحويل.
+W das Geld | المال | Ich habe kein Geld mehr dabei. | لم يبقَ معي مال.
+W das Bargeld | النقد (الكاش) | Hast du Bargeld? Der Kiosk nimmt keine Karte. | هل معك نقد؟ الكشك لا يقبل البطاقة.
+W die Bank, die Banken | البنك | Die Bank ist neben der Post. | البنك بجانب مكتب البريد.
+W das Konto, die Konten | الحساب البنكي | Ich möchte ein Konto eröffnen. | أريد أن أفتح حساباً بنكياً.
+W der Geldautomat, die Geldautomaten | الصرّاف الآلي | Gibt es hier einen Geldautomaten? | هل يوجد صرّاف آلي هنا؟
+W abheben (hebt ab) | يسحب (مالاً) | Ich hebe hundert Euro ab. | أسحب مئة يورو.
+W überweisen | يحوّل (مالاً) | Ich überweise die Miete am Monatsanfang. | أحوّل الإيجار في بداية الشهر.
+W die Überweisung, die Überweisungen | التحويل البنكي | Die Überweisung dauert einen Tag. | التحويل يستغرق يوماً واحداً.
+W sparen | يوفّر / يدّخر | Wir sparen für den Urlaub. | نوفّر من أجل الإجازة.
+W ausgeben (gibt aus) | يصرف | Ich gebe zu viel Geld für Kaffee aus. | أصرف مالاً كثيراً على القهوة.
+W teuer / billig | غالٍ / رخيص | Das Handy ist zu teuer für mich. | الهاتف غالٍ عليّ.
+W die Gebühr, die Gebühren | الرسوم | Das Konto kostet keine Gebühren. | الحساب بلا رسوم.
+P Wie viel kostet das? | كم سعر هذا؟
+P Ich habe meine Karte verloren. | فقدت بطاقتي.
+P Kann ich das in Raten bezahlen? | هل يمكنني أن أدفع بالتقسيط؟
+P Das ist mir zu teuer. | هذا غالٍ عليّ.
+D Kundin: Ich möchte ein Girokonto eröffnen. | الزبونة: أريد أن أفتح حساباً جارياً.
+D Bankberater: Gern. Haben Sie Ihren Pass und Ihre Meldebescheinigung dabei? | موظف البنك: بكل سرور. هل معك جواز سفرك وشهادة تسجيل السكن؟
+D Kundin: Ja, hier bitte. | الزبونة: نعم، تفضّل.
+D Bankberater: Danke. Die Karte kommt in einer Woche per Post. | موظف البنك: شكراً. البطاقة ستصلك بالبريد بعد أسبوع.
+T رقم حسابك في ألمانيا اسمه IBAN، ويبدأ بـ DE ثم أرقام. تحتاجه للراتب ولدفع الإيجار. ولا تعطِ رقمك السرّي PIN لأي أحد، ولا البنك نفسه يطلبه منك.
+
+# In der Stadt | في المدينة
+> الأماكن في المدينة وكيف تسأل عن الطريق.
+W die Straße, die Straßen | الشارع | In welcher Straße wohnst du? | في أي شارع تسكن؟
+W die Ecke, die Ecken | الزاوية | Die Apotheke ist an der Ecke. | الصيدلية على الزاوية.
+W die Kreuzung, die Kreuzungen | التقاطع | An der Kreuzung gehen Sie links. | عند التقاطع اذهب يساراً.
+W die Ampel, die Ampeln | إشارة المرور | Warte, die Ampel ist rot! | انتظر، الإشارة حمراء!
+W geradeaus | إلى الأمام مباشرة | Gehen Sie immer geradeaus. | امشِ دائماً إلى الأمام مباشرة.
+W links / rechts | يسار / يمين | Das Museum ist rechts. | المتحف على اليمين.
+W gegenüber | مقابل | Das Café ist gegenüber vom Bahnhof. | المقهى مقابل محطة القطار.
+W neben | بجانب | Ich wohne neben einer Schule. | أسكن بجانب مدرسة.
+W der Platz, die Plätze | الساحة | Auf dem Platz gibt es einen Markt. | في الساحة يوجد سوق.
+W das Rathaus, die Rathäuser | البلدية | Das Rathaus ist sehr alt. | مبنى البلدية قديم جداً.
+W die Apotheke, die Apotheken | الصيدلية | Ist hier in der Nähe eine Apotheke? | هل توجد صيدلية قريبة من هنا؟
+W weit / nah | بعيد / قريب | Ist das weit von hier? | هل هذا بعيد عن هنا؟
+P Entschuldigung, wie komme ich zum Bahnhof? | عفواً، كيف أصل إلى محطة القطار؟
+P Können Sie mir das auf der Karte zeigen? | هل يمكنك أن تريني ذلك على الخريطة؟
+P Ich habe mich verlaufen. | أضعت طريقي.
+P Das sind etwa fünf Minuten zu Fuß. | هذا تقريباً خمس دقائق مشياً.
+D Touristin: Entschuldigung, wo ist die Post? | سائحة: عفواً، أين مكتب البريد؟
+D Mann: Gehen Sie geradeaus bis zur Ampel und dann rechts. | رجل: امشي إلى الأمام حتى الإشارة ثم يميناً.
+D Touristin: Ist es weit? | السائحة: هل هو بعيد؟
+D Mann: Nein, nur drei Minuten. Die Post ist neben der Bank. | الرجل: لا، ثلاث دقائق فقط. البريد بجانب البنك.
+T بعد neben وgegenüber وan وin يتغيّر حرف التعريف: der يصير dem، وdie يصير der، مثل: neben dem Bahnhof، an der Ecke.
+
+# Bus und Bahn | الحافلة والقطار
+> المواصلات العامة والتذاكر.
+W der Bus, die Busse | الحافلة | Der Bus kommt alle zehn Minuten. | الحافلة تأتي كل عشر دقائق.
+W die U-Bahn, die U-Bahnen | المترو (القطار تحت الأرض) | Ich fahre mit der U-Bahn zur Arbeit. | أذهب إلى العمل بالمترو.
+W der Zug, die Züge | القطار | Der Zug nach Berlin hat Verspätung. | القطار إلى برلين متأخر.
+W der Bahnhof, die Bahnhöfe | محطة القطار | Wir treffen uns am Bahnhof. | نلتقي في محطة القطار.
+W die Haltestelle, die Haltestellen | موقف الحافلة | Die Haltestelle ist direkt vor dem Haus. | الموقف أمام البيت مباشرة.
+W die Fahrkarte, die Fahrkarten | التذكرة | Die Fahrkarte kaufe ich am Automaten. | أشتري التذكرة من الآلة.
+W einsteigen (steigt ein) | يركب | Bitte schnell einsteigen! | اركبوا بسرعة من فضلكم!
+W aussteigen (steigt aus) | ينزل | Ich steige an der nächsten Haltestelle aus. | أنزل في الموقف القادم.
+W umsteigen (steigt um) | يبدّل (الخط أو القطار) | In Frankfurt müssen Sie umsteigen. | في فرانكفورت يجب أن تبدّل القطار.
+W das Gleis, die Gleise | الرصيف (السكة) | Der Zug fährt von Gleis 7 ab. | القطار ينطلق من الرصيف 7.
+W die Verspätung, die Verspätungen | التأخير | Wir haben zwanzig Minuten Verspätung. | تأخرنا عشرين دقيقة.
+W der Fahrplan, die Fahrpläne | جدول المواعيد | Schau mal auf den Fahrplan. | انظر إلى جدول المواعيد.
+P Einmal nach Hamburg, bitte. | تذكرة واحدة إلى هامبورغ من فضلك.
+P Hin und zurück, bitte. | ذهاب وعودة من فضلك.
+P Fährt dieser Bus zum Zentrum? | هل هذه الحافلة تذهب إلى المركز؟
+P Ist dieser Platz frei? | هل هذا المقعد فارغ؟
+D Kontrolleur: Die Fahrkarten, bitte! | المراقب: التذاكر من فضلكم!
+D Fahrgast: Hier, bitte. Ich habe ein Monatsticket. | الراكب: تفضّل. معي اشتراك شهري.
+D Kontrolleur: Danke. Und Ihr Ausweis? | المراقب: شكراً. وهويتك؟
+D Fahrgast: Moment, hier ist er. | الراكب: لحظة، ها هي.
+T في ألمانيا لا يفحص السائق التذكرة غالباً، لكن المراقبين يأتون فجأة. من يركب بلا تذكرة يدفع غرامة. وفي بعض المدن يجب أن تختم التذكرة في آلة صغيرة اسمها Entwerter قبل الركوب.
+
+# Der Körper | الجسم
+> أعضاء الجسم وكيف تقول أين يؤلمك.
+W der Kopf, die Köpfe | الرأس | Mir tut der Kopf weh. | رأسي يؤلمني.
+W das Auge, die Augen | العين | Sie hat grüne Augen. | عيناها خضراوان.
+W das Ohr, die Ohren | الأذن | Mein linkes Ohr tut weh. | أذني اليسرى تؤلمني.
+W die Nase, die Nasen | الأنف | Meine Nase läuft. | أنفي يسيل.
+W der Mund, die Münder | الفم | Mach bitte den Mund auf. | افتح فمك من فضلك.
+W der Zahn, die Zähne | السنّ | Ich putze zweimal am Tag die Zähne. | أفرّش أسناني مرتين في اليوم.
+W der Hals, die Hälse | الحلق / الرقبة | Ich habe Halsschmerzen. | عندي ألم في الحلق.
+W der Rücken, die Rücken | الظهر | Vom Sitzen tut mir der Rücken weh. | من الجلوس يؤلمني ظهري.
+W der Bauch, die Bäuche | البطن | Ich habe Bauchschmerzen. | عندي ألم في البطن.
+W der Arm, die Arme | الذراع | Er hat sich den Arm gebrochen. | كُسرت ذراعه.
+W die Hand, die Hände | اليد | Wasch dir bitte die Hände. | اغسل يديك من فضلك.
+W das Bein, die Beine | الساق / الرجل | Nach dem Laufen tun mir die Beine weh. | بعد الركض تؤلمني ساقاي.
+W der Fuß, die Füße | القدم | Mein Fuß ist geschwollen. | قدمي متورّمة.
+P Mir tut der Bauch weh. | بطني يؤلمني.
+P Ich fühle mich nicht gut. | لا أشعر أني بخير.
+P Mir ist schlecht. | أشعر بالغثيان.
+P Ich bin erkältet. | عندي زكام.
+D Mutter: Was ist los? Du bist so blass. | الأم: ما بك؟ وجهك شاحب جداً.
+D Sohn: Mir tut der Kopf weh, und der Hals auch. | الابن: رأسي يؤلمني، وحلقي أيضاً.
+D Mutter: Hast du Fieber? Ich hole das Thermometer. | الأم: هل عندك حرارة؟ سأجلب الميزان.
+D Sohn: Ich glaube, ich bleibe heute zu Hause. | الابن: أظن أني سأبقى في البيت اليوم.
+T للتعبير عن الألم تقول: Mir tut ... weh. ومع الجمع: Mir tun die Füße weh. ويمكنك أيضاً أن تقول: Ich habe Kopfschmerzen أو Bauchschmerzen أو Rückenschmerzen.
+
+# Beim Arzt und in der Apotheke | عند الطبيب وفي الصيدلية
+> كيف تحجز موعداً وتشرح ما بك وتأخذ دواءك.
+W der Arzt / die Ärztin | الطبيب / الطبيبة | Ich muss heute zum Arzt. | يجب أن أذهب إلى الطبيب اليوم.
+W die Praxis, die Praxen | العيادة | Die Praxis öffnet um acht Uhr. | العيادة تفتح الساعة الثامنة.
+W der Termin, die Termine | الموعد | Ich hätte gern einen Termin beim Hausarzt. | أريد موعداً عند طبيب العائلة.
+W das Wartezimmer, die Wartezimmer | غرفة الانتظار | Bitte nehmen Sie im Wartezimmer Platz. | تفضّل اجلس في غرفة الانتظار.
+W die Versichertenkarte, die Versichertenkarten | بطاقة التأمين الصحي | Haben Sie Ihre Versichertenkarte dabei? | هل معك بطاقة التأمين الصحي؟
+W das Fieber | الحرارة (الحمّى) | Das Kind hat seit gestern Fieber. | الطفل عنده حرارة منذ أمس.
+W der Husten | السعال | Ich habe einen starken Husten. | عندي سعال قوي.
+W das Rezept, die Rezepte | الوصفة الطبية | Mit dem Rezept gehen Sie zur Apotheke. | بالوصفة تذهب إلى الصيدلية.
+W das Medikament, die Medikamente | الدواء | Nehmen Sie das Medikament nach dem Essen. | خذ الدواء بعد الأكل.
+W die Tablette, die Tabletten | الحبّة (القرص) | Nehmen Sie dreimal täglich eine Tablette. | خذ حبّة ثلاث مرات في اليوم.
+W krankschreiben (schreibt krank) | يعطي إجازة مرضية | Die Ärztin schreibt mich drei Tage krank. | الطبيبة أعطتني إجازة مرضية لثلاثة أيام.
+W gute Besserung | الشفاء العاجل | Gute Besserung! | شفاك الله! (أتمنى لك الشفاء)
+P Seit wann haben Sie die Beschwerden? | منذ متى عندك هذه الأعراض؟
+P Ich bin allergisch gegen Penicillin. | عندي حساسية من البنسلين.
+P Brauche ich dafür ein Rezept? | هل أحتاج وصفة طبية لهذا؟
+P Es ist ein Notfall. | إنها حالة طارئة.
+D Arzthelferin: Praxis Dr. Klein, guten Tag. | مساعدة الطبيب: عيادة الدكتور كلاين، نهارك سعيد.
+D Patient: Guten Tag, ich habe Fieber und Husten. Kann ich heute kommen? | المريض: نهارك سعيد، عندي حرارة وسعال. هل يمكنني أن آتي اليوم؟
+D Arzthelferin: Kommen Sie um elf Uhr. Bringen Sie Ihre Karte mit. | المساعدة: تعال الساعة الحادية عشرة. أحضر بطاقتك معك.
+D Patient: Vielen Dank, bis später. | المريض: شكراً جزيلاً، إلى اللقاء.
+T في حالة الطوارئ الخطيرة اتصل بالرقم 112. وفي الليل أو في عطلة نهاية الأسبوع، عندما تكون العيادات مغلقة، يمكنك أن تتصل بالرقم 116117 للطبيب المناوب.
+
+# Wetter und Jahreszeiten | الطقس وفصول السنة
+> موضوع الحديث المفضّل عند الألمان.
+W das Wetter | الطقس | Wie ist das Wetter heute? | كيف الطقس اليوم؟
+W die Sonne | الشمس | Die Sonne scheint. | الشمس مشرقة.
+W der Regen | المطر | Morgen gibt es viel Regen. | غداً سيكون مطر كثير.
+W regnen | تمطر | Es regnet schon den ganzen Tag. | إنها تمطر طوال اليوم.
+W der Schnee | الثلج | Die Kinder spielen im Schnee. | الأولاد يلعبون في الثلج.
+W der Wind, die Winde | الريح | Heute ist es sehr windig. | اليوم الجو عاصف جداً.
+W die Wolke, die Wolken | الغيمة | Der Himmel ist voller Wolken. | السماء مليئة بالغيوم.
+W warm / kalt | دافئ / بارد | Im Juli ist es meistens warm. | في تموز (يوليو) الجو دافئ غالباً.
+W die Temperatur, die Temperaturen | درجة الحرارة | Die Temperatur liegt bei zehn Grad. | درجة الحرارة حوالي عشر درجات.
+W der Frühling | الربيع | Im Frühling blühen die Bäume. | في الربيع تزهر الأشجار.
+W der Sommer | الصيف | Der Sommer war dieses Jahr sehr heiß. | الصيف كان حاراً جداً هذه السنة.
+W der Herbst | الخريف | Im Herbst fallen die Blätter. | في الخريف تتساقط الأوراق.
+W der Winter | الشتاء | Der Winter in Deutschland ist lang und dunkel. | الشتاء في ألمانيا طويل ومظلم.
+P Es ist schön heute! | الجو جميل اليوم!
+P Es ist zu heiß. | الجو حار جداً.
+P Nimm einen Regenschirm mit! | خذ مظلة معك!
+P Laut Wetterbericht wird es morgen besser. | حسب النشرة الجوية سيتحسّن الجو غداً.
+D Eva: Was für ein Wetter! Schon wieder Regen. | إيفا: يا له من طقس! مطر مرة أخرى.
+D Samir: Bei uns in Jordanien scheint jetzt die Sonne. | سمير: عندنا في الأردن الشمس مشرقة الآن.
+D Eva: Wie warm ist es dort? | إيفا: كم درجة الحرارة هناك؟
+D Samir: Ungefähr 25 Grad. Hier sind es nur acht! | سمير: حوالي 25 درجة. وهنا ثماني درجات فقط!
+T مع الطقس نقول دائماً es: es regnet، es schneit، es ist kalt. وفي ألمانيا يقولون: «لا يوجد طقس سيئ، يوجد فقط لباس غير مناسب»: Es gibt kein schlechtes Wetter, nur falsche Kleidung.
+
+# Freizeit und Hobbys | وقت الفراغ والهوايات
+> ماذا تفعل في وقت فراغك؟
+W die Freizeit | وقت الفراغ | Was machst du in deiner Freizeit? | ماذا تفعل في وقت فراغك؟
+W das Hobby, die Hobbys | الهواية | Mein Hobby ist Fotografieren. | هوايتي التصوير.
+W lesen | يقرأ | Ich lese gern Krimis. | أحب قراءة الروايات البوليسية.
+W spazieren gehen | يتمشّى | Sonntags gehen wir im Park spazieren. | يوم الأحد نتمشّى في الحديقة.
+W Sport machen | يمارس الرياضة | Ich mache dreimal pro Woche Sport. | أمارس الرياضة ثلاث مرات في الأسبوع.
+W schwimmen | يسبح | Im Sommer schwimmen wir im See. | في الصيف نسبح في البحيرة.
+W Rad fahren | يركب الدراجة | Ich fahre mit dem Rad zur Uni. | أذهب إلى الجامعة بالدراجة.
+W kochen | يطبخ | Am Wochenende koche ich für Freunde. | في نهاية الأسبوع أطبخ للأصدقاء.
+W malen | يرسم (بالألوان) | Meine Tochter malt sehr schön. | ابنتي ترسم بشكل جميل جداً.
+W das Kino, die Kinos | السينما | Gehen wir heute Abend ins Kino? | هل نذهب الليلة إلى السينما؟
+W das Konzert, die Konzerte | الحفلة الموسيقية | Das Konzert war fantastisch. | الحفلة كانت رائعة.
+W der Verein, die Vereine | النادي / الجمعية | Er spielt Fußball in einem Verein. | يلعب كرة القدم في نادٍ.
+W sich interessieren für | يهتم بـ | Ich interessiere mich für Geschichte. | أنا مهتم بالتاريخ.
+P Hast du am Wochenende Zeit? | هل عندك وقت في نهاية الأسبوع؟
+P Ich habe keine Lust. | ليس عندي رغبة.
+P Das macht mir Spaß! | هذا يمتعني!
+P Wollen wir zusammen etwas unternehmen? | هل نخرج ونفعل شيئاً معاً؟
+D Lea: Was machst du gern in deiner Freizeit? | ليا: ماذا تحب أن تفعل في وقت فراغك؟
+D Yusuf: Ich spiele Gitarre und gehe oft wandern. | يوسف: أعزف على الغيتار وأذهب كثيراً للمشي في الطبيعة.
+D Lea: Wandern? Toll! Nimmst du mich mal mit? | ليا: المشي في الطبيعة؟ رائع! هل تأخذني معك مرة؟
+D Yusuf: Klar, am Samstag gehen wir in die Berge. | يوسف: طبعاً، يوم السبت سنذهب إلى الجبال.
+T كلمة gern بعد الفعل تعني «أحب أن»: Ich lese gern أي أحب القراءة. وnicht gern تعني لا أحب: Ich koche nicht gern.
+
+# Telefon, Post und Internet | الهاتف والبريد والإنترنت
+> للتواصل وإرسال الرسائل والطرود.
+W das Handy, die Handys | الهاتف المحمول | Mein Handy ist leer. | بطارية هاتفي فارغة.
+W anrufen (ruft an) | يتصل (هاتفياً) | Ich rufe dich heute Abend an. | سأتصل بك الليلة.
+W die Nachricht, die Nachrichten | الرسالة | Schreib mir eine Nachricht! | اكتب لي رسالة!
+W die Telefonnummer, die Telefonnummern | رقم الهاتف | Kannst du mir deine Telefonnummer geben? | هل يمكنك أن تعطيني رقم هاتفك؟
+W erreichen | يصل إلى (شخص بالهاتف) | Ich kann dich nicht erreichen. | لا أستطيع الوصول إليك.
+W der Anrufbeantworter | المجيب الآلي | Sprich auf den Anrufbeantworter. | اترك رسالة على المجيب الآلي.
+W der Brief, die Briefe | الرسالة الورقية | Heute ist ein Brief vom Amt gekommen. | اليوم وصلت رسالة من الدائرة الرسمية.
+W das Paket, die Pakete | الطرد | Der Nachbar hat mein Paket angenommen. | الجار استلم طردي.
+W die Briefmarke, die Briefmarken | طابع البريد | Eine Briefmarke für Jordanien, bitte. | طابع بريد إلى الأردن من فضلك.
+W schicken | يرسل | Ich schicke dir die Fotos per E-Mail. | سأرسل لك الصور بالبريد الإلكتروني.
+W das Passwort, die Passwörter | كلمة السر | Wie ist das Passwort für das WLAN? | ما كلمة السر للواي فاي؟
+W herunterladen (lädt herunter) | يحمّل (من الإنترنت) | Lade die App herunter. | حمّل التطبيق.
+P Wer spricht da, bitte? | من المتكلم من فضلك؟
+P Die Verbindung ist schlecht. | الاتصال سيئ.
+P Kann ich später zurückrufen? | هل يمكنني أن أعاود الاتصال لاحقاً؟
+P Ich möchte das Paket abholen. | أريد أن أستلم الطرد.
+D Kunde: Ich habe eine Benachrichtigung bekommen. Ein Paket liegt hier. | الزبون: وصلني إشعار. هناك طرد لي هنا.
+D Mitarbeiterin: Zeigen Sie mir bitte den Zettel und Ihren Ausweis. | الموظفة: أريني الورقة وهويتك من فضلك.
+D Kunde: Bitte schön. | الزبون: تفضّلي.
+D Mitarbeiterin: Danke. Hier ist Ihr Paket. Unterschreiben Sie bitte hier. | الموظفة: شكراً. هذا طردك. وقّع هنا من فضلك.
+T عندما يرد الألماني على الهاتف يقول اسم عائلته عادة، مثل: «Müller». وأنت أيضاً قل اسمك في بداية المكالمة: «Hallo, hier ist Ahmad».
+
+# Ämter und Formulare | الدوائر الرسمية والاستمارات
+> كلمات مهمة جداً لمن يعيش في ألمانيا.
+W das Amt, die Ämter | الدائرة الرسمية | Morgen muss ich zum Amt. | غداً يجب أن أذهب إلى الدائرة الرسمية.
+W die Behörde, die Behörden | الجهة الحكومية | Die Behörde hat mir einen Brief geschrieben. | الجهة الحكومية أرسلت لي رسالة.
+W das Formular, die Formulare | الاستمارة | Füllen Sie bitte dieses Formular aus. | املأ هذه الاستمارة من فضلك.
+W ausfüllen (füllt aus) | يملأ (استمارة) | Ich fülle den Antrag zu Hause aus. | أملأ الطلب في البيت.
+W der Antrag, die Anträge | الطلب الرسمي | Der Antrag dauert vier Wochen. | معاملة الطلب تأخذ أربعة أسابيع.
+W unterschreiben | يوقّع | Bitte unterschreiben Sie unten. | وقّع في الأسفل من فضلك.
+W der Ausweis, die Ausweise | الهوية | Ich brauche eine Kopie von Ihrem Ausweis. | أحتاج نسخة من هويتك.
+W der Reisepass, die Reisepässe | جواز السفر | Mein Reisepass ist nur noch ein Jahr gültig. | جواز سفري صالح لسنة واحدة فقط.
+W sich anmelden (meldet sich an) | يسجّل (سكنه أو نفسه) | Nach dem Umzug müssen Sie sich anmelden. | بعد الانتقال يجب أن تسجّل عنوانك.
+W die Unterlagen (Plural) | الأوراق والمستندات | Bringen Sie alle Unterlagen mit. | أحضر كل الأوراق معك.
+W die Frist, die Fristen | المهلة / الموعد النهائي | Die Frist endet am 30. März. | المهلة تنتهي في 30 آذار (مارس).
+W gültig | صالح (ساري المفعول) | Ist mein Visum noch gültig? | هل تأشيرتي ما زالت صالحة؟
+P Ich habe einen Termin um zehn Uhr. | عندي موعد الساعة العاشرة.
+P Welche Unterlagen brauche ich? | ما الأوراق التي أحتاجها؟
+P Können Sie das bitte langsamer sagen? | هل يمكنك أن تقول ذلك ببطء أكثر؟
+P Wo muss ich unterschreiben? | أين يجب أن أوقّع؟
+D Beamtin: Ihre Meldebescheinigung, bitte. | الموظفة: شهادة تسجيل السكن من فضلك.
+D Mann: Hier. Ich möchte meine neue Adresse eintragen lassen. | الرجل: تفضّلي. أريد أن أسجّل عنواني الجديد.
+D Beamtin: Haben Sie die Bestätigung vom Vermieter? | الموظفة: هل معك تأكيد من صاحب البيت؟
+D Mann: Ja, hier ist sie. | الرجل: نعم، ها هو.
+T في الدوائر الألمانية تحتاج غالباً موعداً مسبقاً، وتحجزه على الإنترنت. لا ترمِ أي رسالة رسمية: انظر إلى التاريخ والمهلة، واطلب المساعدة إذا لم تفهم.
+
+# Gefühle | المشاعر
+> كيف تقول ما تشعر به.
+W das Gefühl, die Gefühle | الشعور | Ich habe ein gutes Gefühl. | عندي شعور جيد.
+W glücklich | سعيد | Ich bin heute sehr glücklich. | أنا سعيد جداً اليوم.
+W traurig | حزين | Warum bist du so traurig? | لماذا أنت حزين هكذا؟
+W müde | متعب | Nach der Arbeit bin ich immer müde. | بعد العمل أكون متعباً دائماً.
+W wütend | غاضب | Er war wütend auf seinen Bruder. | كان غاضباً من أخيه.
+W nervös | متوتر | Vor der Prüfung bin ich nervös. | قبل الامتحان أكون متوتراً.
+W Angst haben | يخاف | Ich habe Angst vor Hunden. | أخاف من الكلاب.
+W sich freuen auf | يفرح بشيء قادم / يتطلّع إلى | Ich freue mich auf die Ferien. | أتطلّع إلى العطلة.
+W sich freuen über | يفرح بشيء حصل | Sie freut sich über das Geschenk. | فرحت بالهدية.
+W sich ärgern über | ينزعج من | Ich ärgere mich über den Lärm. | أنا منزعج من الضجيج.
+W überrascht | متفاجئ | Ich war total überrascht. | كنت متفاجئاً تماماً.
+W das Heimweh | الحنين إلى الوطن | Manchmal habe ich Heimweh. | أحياناً أشتاق إلى الوطن.
+W einsam | وحيد | Am Anfang war ich oft einsam. | في البداية كنت أشعر بالوحدة كثيراً.
+P Wie fühlst du dich? | كيف تشعر؟
+P Das freut mich für dich! | أنا سعيد من أجلك!
+P Mach dir keine Sorgen. | لا تقلق.
+P Das tut mir leid. | أنا آسف لذلك.
+D Mira: Du bist so still heute. Alles okay? | ميرا: أنت هادئ جداً اليوم. هل كل شيء بخير؟
+D Hasan: Ich habe Heimweh. Ich vermisse meine Familie. | حسن: أشتاق إلى الوطن. أفتقد عائلتي.
+D Mira: Das verstehe ich. Ruf sie doch heute an. | ميرا: أفهم ذلك. اتصل بهم اليوم.
+D Hasan: Gute Idee. Danke, dass du fragst. | حسن: فكرة جيدة. شكراً لأنك سألت.
+T انتبه إلى الفرق: sich freuen auf لشيء في المستقبل (Ich freue mich auf das Wochenende)، وsich freuen über لشيء حصل أو موجود الآن (Ich freue mich über deinen Besuch).

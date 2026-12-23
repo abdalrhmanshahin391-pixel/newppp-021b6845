@@ -2,6 +2,10 @@
 // Emith requests; once translated, «الأصل | العربية») and «فهّمني الصفحة» (Dec 19 2026: the whole
 // page explained simply in Emith's column for 3 requests). Styles: `.bkr-trans` in book-reader.css.
 import { Languages, Lightbulb, Loader2 } from "lucide-react";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
+
+type Ui = "en" | "ar";
+const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
 
 export function PageHelpPills({
   translation,
@@ -20,21 +24,26 @@ export function PageHelpPills({
   explaining: boolean;
   onExplain: () => void;
 }) {
+  const ui = useUiLanguage();
+  const t = (en: string, ar: string) => text(ui, en, ar);
+  // The pills keep their right-to-left order (the switch's thumb slides by it); each button's own
+  // words read in the site's direction.
+  const dir = ui === "ar" ? "rtl" : "ltr";
   return (
     <div className="bkr-trans" dir="rtl">
       {translation === "ready" ? (
         <div
           className="bkr-trans-seg"
           role="group"
-          aria-label="لغة الصفحة"
+          aria-label={t("Page language", "لغة الصفحة")}
           data-on={showArabic ? "ar" : "original"}
         >
           <span className="bkr-trans-thumb" aria-hidden="true" />
           <button type="button" aria-pressed={!showArabic} onClick={() => onShowArabic(false)}>
-            الأصل
+            {t("Original", "الأصل")}
           </button>
           <button type="button" aria-pressed={showArabic} onClick={() => onShowArabic(true)}>
-            العربية
+            {t("Arabic", "العربية")}
           </button>
         </div>
       ) : (
@@ -43,7 +52,11 @@ export function PageHelpPills({
           className="bkr-trans-go"
           disabled={translation === "loading"}
           onClick={onTranslate}
-          title="تترجم الصفحة كاملة للعربي، وبتنحسب من طلبات إيمث حسب طولها"
+          dir={dir}
+          title={t(
+            "Translates the whole page into Arabic; it counts against your Emith requests by its length",
+            "تترجم الصفحة كاملة للعربي، وبتنحسب من طلبات إيمث حسب طولها",
+          )}
         >
           <span className="bkr-trans-icon" aria-hidden="true">
             {translation === "loading" ? (
@@ -52,8 +65,12 @@ export function PageHelpPills({
               <Languages size={14} />
             )}
           </span>
-          <span>{translation === "loading" ? "عم تترجم…" : "ترجم الصفحة"}</span>
-          {translation !== "loading" && <small>حسب الطول</small>}
+          <span>
+            {translation === "loading"
+              ? t("Translating…", "عم تترجم…")
+              : t("Translate page", "ترجم الصفحة")}
+          </span>
+          {translation !== "loading" && <small>{t("by length", "حسب الطول")}</small>}
         </button>
       )}
       <button
@@ -61,13 +78,19 @@ export function PageHelpPills({
         className="bkr-trans-go bkr-explain-go"
         disabled={explaining}
         onClick={onExplain}
-        title="إيمث بتشرحلك الصفحة كلها ببساطة، وبتنحسب حسب طول الشرح"
+        dir={dir}
+        title={t(
+          "Emith explains the whole page simply; it counts by the length of the explanation",
+          "إيمث بتشرحلك الصفحة كلها ببساطة، وبتنحسب حسب طول الشرح",
+        )}
       >
         <span className="bkr-trans-icon" aria-hidden="true">
           {explaining ? <Loader2 size={14} className="animate-spin" /> : <Lightbulb size={14} />}
         </span>
-        <span>{explaining ? "عم تشرح…" : "فهّمني الصفحة"}</span>
-        {!explaining && <small>حسب الطول</small>}
+        <span>
+          {explaining ? t("Explaining…", "عم تشرح…") : t("Explain page", "فهّمني الصفحة")}
+        </span>
+        {!explaining && <small>{t("by length", "حسب الطول")}</small>}
       </button>
     </div>
   );

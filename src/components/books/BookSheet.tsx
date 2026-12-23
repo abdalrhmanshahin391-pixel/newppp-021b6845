@@ -6,7 +6,7 @@ import {
   useState,
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
-import { BookOpenText, Heart, Loader2, Star, X } from "lucide-react";
+import { BookOpenText, Heart, Loader2, ShoppingBag, Star, X } from "lucide-react";
 import { toast } from "@/lib/toast";
 import { BookObject, CATEGORY_ICON } from "./BookObject";
 import {
@@ -19,6 +19,13 @@ import {
 } from "@/lib/books";
 import { useNavigate } from "@tanstack/react-router";
 import { bookFileLink, favoriteBook, rateBook, trackBook } from "@/lib/books-data";
+import {
+  bookCheckoutHref,
+  offerPrice,
+  offerState,
+  ownBookSlug,
+  type BookOffer,
+} from "@/lib/book-store";
 import { openWelcome } from "@/lib/auth-dialog";
 import { useServiceOpen } from "@/components/plan/ServiceLock";
 
@@ -32,6 +39,8 @@ const BookFileUpload = lazy(() =>
  * the phase 3 database) the reader's own stars and favourite. Opening it and starting to read are
  * counted once a day for a signed-in reader. An admin, on a book without a file, gets
  * «ارفع ملف الكتاب» in place of the disabled button (readers still see «الملف لسا مش جاهز»).
+ * One of Uzywa's own books that is sold (`offer`, locked and not bought) has «Buy the book» in
+ * place of the reading buttons; a bought one opens without a subscription.
  */
 export function BookSheet({
   book,
@@ -44,6 +53,7 @@ export function BookSheet({
   mine = null,
   onChanged,
   isAdmin = false,
+  offer = null,
 }: {
   book: Book;
   category: BookCategory | null;
@@ -55,6 +65,7 @@ export function BookSheet({
   mine?: { favorite: boolean; rating: number | null } | null;
   onChanged?: () => void;
   isAdmin?: boolean;
+  offer?: BookOffer | null;
 }) {
   const t = (en: string, ar: string) => (ui === "ar" ? ar : en);
   const close = useRef<HTMLButtonElement>(null);
@@ -77,6 +88,7 @@ export function BookSheet({
   // Any book with a file opens in the site's reader, straight from its PDF (nothing to prepare).
   const navigate = useNavigate();
   const mayOpen = useServiceOpen();
+  const sale = offer ? offerState(offer, isAdmin) : null;
 
   // Opening the book counts as a view (signed-in readers, once a day).
   useEffect(() => {
@@ -159,7 +171,7 @@ export function BookSheet({
       return;
     }
     // Without a subscription the library shows, but a book does not open.
-    if (!mayOpen()) return;
+    if (sale !== "yours" && !mayOpen()) return;
     if (phase3) void trackBook(book.id, "read");
     if (!pdf) {
       void navigate({ to: "/books/$bookId/read", params: { bookId: book.id } });
@@ -170,7 +182,9 @@ export function BookSheet({
     const win = window.open("", "_blank");
     setOpening(true);
     try {
-      const url = await bookFileLink(filePath);
+      const url = ownBookSlug(filePath)
+        ? URL.createObjectURL(await (await import("@/lib/own-book-client")).ownBookBlob(book.id))
+        : await bookFileLink(filePath);
       if (win) win.location.href = url;
       else window.location.assign(url);
     } catch (cause) {
@@ -183,6 +197,16 @@ export function BookSheet({
     } finally {
       setOpening(false);
     }
+  }
+
+  function buy() {
+    if (!offer) return;
+    const href = bookCheckoutHref(offer);
+    if (!signedIn) {
+      openWelcome(href);
+      return;
+    }
+    void navigate({ to: "/checkout", search: { book: offer.slug } as never });
   }
 
   return (
@@ -227,7 +251,7 @@ export function BookSheet({
             <span className="bk-chip is-level">{book.level}</span>
             {book.pages && (
               <span className="bk-chip">
-                {book.pages} {t("pages", "صفحة")}
+                {book.pages} {t(book.pages === 1 ? "page" : "pages", "صفحة")}
               </span>
             )}
             {hours && (
@@ -237,6 +261,12 @@ export function BookSheet({
             )}
             <span className="bk-chip">{languageName}</span>
           </div>
+          {offer && sale === "buy" && (
+            <p className="bk-price">
+              <b>{offerPrice(offer)}</b>
+              <span>{t("Pay once, yours to keep", "بتدفع مرة وحدة وبيضل إلك")}</span>
+            </p>
+          )}
           {phase3 && (
             <p className="bk-rating">
               {ratingShown({ rating_count: numbers.count, rating_avg: numbers.avg }) ? (
@@ -266,7 +296,12 @@ export function BookSheet({
             </p>
           )}
           <div className="bk-actions">
-            {isAdmin && !filePath ? (
+            {sale === "buy" ? (
+              <button type="button" className="bk-btn is-primary" onClick={buy}>
+                <ShoppingBag size={17} aria-hidden="true" />
+                {t("Buy the book", "اشتري الكتاب")}
+              </button>
+            ) : isAdmin && !filePath ? (
               <Suspense fallback={null}>
                 <BookFileUpload book={book} onUploaded={setUploadedPath} />
               </Suspense>
@@ -289,7 +324,7 @@ export function BookSheet({
                   : t("The file is not ready yet", "الملف لسا مش جاهز")}
               </button>
             )}
-            {filePath && signedIn && (
+            {filePath && signedIn && sale !== "buy" && (
               <button
                 type="button"
                 className="bk-btn"

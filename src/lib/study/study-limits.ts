@@ -23,7 +23,11 @@ export const MAX_TABLE_PIECES = 48;
 export const MAX_NOTE_CHARS = 1000;
 
 /** The kind words a learner sees at a limit: never an error, and reading keeps working. */
-export function limitMessage(scope: "minute" | "day"): string {
+export function limitMessage(scope: "minute" | "day", ui: "en" | "ar" = "ar"): string {
+  if (ui === "en")
+    return scope === "minute"
+      ? "You've done a lot this minute 👏 Uzywa will be back in a minute. Reading and regular voice still work."
+      : "You've done a lot today 👏 This will be back tomorrow. Reading and regular voice still work.";
   return scope === "minute"
     ? "اشتغلت كثير هالدقيقة 👏 يوزيوا بترجعلك بعد دقيقة. القراءة والصوت العادي شغّالين."
     : "اشتغلت كثير اليوم 👏 هالإجراء بيرجع بكرا. القراءة والصوت العادي شغّالين.";

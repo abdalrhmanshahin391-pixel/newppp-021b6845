@@ -21,6 +21,7 @@ test("pages that are a service are locked, pages that only show them are not", (
     "/books/notebook",
     "/wordcraft",
     "/repeat",
+    "/shadowing",
     "/study",
     "/study/pairs",
     "/study/lectures/new",

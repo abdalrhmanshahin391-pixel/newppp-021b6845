@@ -1,0 +1,206 @@
+@unit 55 | الفن والأدب | Art and literature
+
+@words W1 | الكتب والكتّاب | Books and writers
+une nouvelle | قصة قصيرة | short story | J'ai lu une nouvelle de dix pages. | قرأت قصة قصيرة من عشر صفحات. | I read a ten-page short story. | 📖
+un recueil | مجموعة (قصائد، قصص) | collection | Il publie un recueil de poèmes. | ينشر مجموعة قصائد. | He's publishing a collection of poems. | 📚
+un narrateur | راوٍ | narrator | C'est un narrateur qui ment. | هذا راوٍ يكذب. | He's a narrator who lies. | 🗣️
+une intrigue | حبكة | plot | Ce livre a une intrigue compliquée. | لهذا الكتاب حبكة معقدة. | This book has a complicated plot. | 🕸️
+un chapitre | فصل | chapter | Il reste un chapitre à lire. | بقي فصل للقراءة. | There's one chapter left to read. | 🔖
+un manuscrit | مخطوطة | manuscript | On a retrouvé un manuscrit ancien. | عُثر على مخطوطة قديمة. | An old manuscript has been found. | 📜
+une métaphore | استعارة | metaphor | « La mer des sables » est une métaphore. | «بحر الرمال» استعارة. | “The sea of sand” is a metaphor. | 🌊
+un éditeur | ناشر | publisher | Elle cherche un éditeur. | تبحث عن ناشر. | She's looking for a publisher. | 🏢
+rédiger | يكتب، يحرر | to write, to draft | Je dois rédiger un résumé. | عليّ أن أكتب ملخصًا. | I have to write a summary. | ✍️
+s'inspirer de | يستلهم من | to draw inspiration from | Il aime s'inspirer de la vie réelle. | يحب أن يستلهم من الحياة الواقعية. | He likes to draw on real life. | 💡
+captivant | آسر | gripping | C'est un récit captivant. | هذه قصة آسرة. | It's a gripping story. | 🧲
+posthume | يُنشر بعد الموت | posthumous | Ce roman posthume a eu un grand succès. | لاقت هذه الرواية المنشورة بعد وفاة كاتبها نجاحًا كبيرًا. | This posthumous novel was a great success. | 🕯️
+* Le {narrateur} est un vieux marin. | الراوي بحار عجوز. | The narrator is an old sailor.
+* L'{intrigue} se passe à Damas. | تدور الحبكة في دمشق. | The plot is set in Damascus.
+* Elle a {rédigé} ce texte en une nuit. | كتبت هذا النص في ليلة. | She wrote this text in one night.
+* Le premier {chapitre} est très lent. | الفصل الأول بطيء جدًا. | The first chapter is very slow.
+* Le peintre s'est {inspiré} de son village. | استلهم الرسام من قريته. | The painter drew inspiration from his village.
+* Son {éditeur} a refusé le {manuscrit}. | رفض ناشره المخطوطة. | His publisher turned down the manuscript.
+
+@lesson S1 | Parler d'un livre | نتكلم عن كتاب | Talking about a book
+intro | نقدّم كتابًا، ونقول ما أعجبنا وما لم يعجبنا، ولمن ننصح به. | Presenting a book, saying what we liked and didn't, and who we'd recommend it to.
+sum | C'est l'histoire de… / Le style est… / Je le recommande à ceux qui… | C'est l'histoire de… / Le style est… / Je le recommande à ceux qui…
+# Présenter un livre | نقدّم كتابًا | Presenting a book
+rule | الموضوع: L'auteur y raconte… Le livre retrace… Il est question de… | The subject: L'auteur y raconte… Le livre retrace… Il est question de…
+rule | الأسلوب: une écriture simple، des phrases courtes، un ton ironique. | The style: une écriture simple, des phrases courtes, un ton ironique.
+- retracer | يسرد مسار | to retrace
+- il est question de | يدور الأمر حول | it deals with
+- un ton ironique | نبرة ساخرة | an ironic tone
+- une écriture soignée | كتابة متقنة | a careful style
+- dévorer un livre | يلتهم كتابًا | to devour a book
+> Le roman retrace la vie d'une famille sur trois générations. | تسرد الرواية حياة عائلة على مدى ثلاثة أجيال. | The novel follows a family over three generations.
+> J'ai dévoré ce livre en deux soirées. | التهمت هذا الكتاب في سهرتين. | I devoured this book in two evenings.
+? Dans ce livre, il est ___ d'un voyage en mer. | question / problème / histoire | العبارة: il est question de. | The phrase: il est question de.
+? L'auteur ___ son enfance à Tunis. | retrace / se retrace / retracent | الفاعل l'auteur. | The subject is l'auteur.
+? J'ai lu le roman, l'auteur ___ parle de la guerre. | y / en / lui | في الرواية: y. | In the novel: y.
+? C'est passionnant : je l'ai ___ en une nuit ! | dévoré / mangé / avalée | العبارة: dévorer un livre. | The phrase: dévorer un livre.
+? Son écriture est très ___. | soignée / soigné / soignante | écriture مؤنث. | écriture is feminine.
+? Le livre a été traduit ___ vingt langues. | en / à / sur | traduire en. | traduire en.
+# Critiquer et recommander | ننتقد وننصح | Criticising and recommending
+rule | نوازن: Le début traîne un peu، mais la fin est bouleversante. | Balance it: Le début traîne un peu, mais la fin est bouleversante.
+rule | recommander à ceux qui…، à quiconque aime… | recommander à ceux qui…, à quiconque aime…
+- traîner en longueur | يطول بلا داعٍ | to drag on
+- bouleversant | مؤثر جدًا | deeply moving
+- à ne pas manquer | لا يُفوَّت | not to be missed
+- laisser indifférent | لا يترك أثرًا | to leave cold
+> Je le recommande à tous ceux qui aiment les histoires vraies. | أنصح به كل من يحب القصص الحقيقية. | I recommend it to anyone who loves true stories.
+> Ce poème ne laisse personne indifférent. | هذه القصيدة لا تترك أحدًا بلا تأثر. | This poem leaves nobody cold.
+? Je recommande ce livre ___ ceux qui aiment rire. | à / de / chez | recommander à quelqu'un. | recommander à quelqu'un.
+? Le film ___ en longueur, j'ai dormi. | traîne / traînes / entraîne | العبارة: traîner en longueur. | The phrase: traîner en longueur.
+? Une exposition à ne pas ___ ! | manquer / manque / perdue | العبارة: à ne pas manquer. | The phrase: à ne pas manquer.
+? Cette musique me laisse ___. | indifférent / différent / indifférence | العبارة: laisser indifférent. | The phrase: laisser indifférent.
+? La fin est ___, j'ai pleuré. | bouleversante / bouleversant / bouleversée | fin مؤنث. | fin is feminine.
+? Ceux ___ aiment le calme adoreront. | qui / que / dont | الفاعل: ceux qui. | The subject: ceux qui.
+
+@words W2 | الفن | Art
+un tableau de maître | لوحة لفنان كبير | old master | Il possède un tableau de maître. | يملك لوحة لفنان كبير. | He owns an old master. | 🖼️
+un chef d'orchestre | قائد أوركسترا | conductor | C'est un chef d'orchestre exigeant. | هو قائد أوركسترا متطلب. | He's a demanding conductor. | 🎼
+une toile | لوحة قماش | canvas | Elle a vendu une toile hier. | باعت لوحة أمس. | She sold a canvas yesterday. | 🎨
+une esquisse | رسم أولي | sketch | Ce n'est qu'une esquisse. | هذا مجرد رسم أولي. | It's only a sketch. | ✏️
+un mécène | راعي فنون | patron | Un mécène paie le festival. | يموّل راعٍ المهرجان. | A patron pays for the festival. | 🤵
+une vente aux enchères | مزاد | auction | Il y a une vente aux enchères demain. | يوجد مزاد غدًا. | There's an auction tomorrow. | 🔨
+la postérité | الأجيال القادمة | posterity | Il voulait rester dans la postérité. | أراد أن يبقى في ذاكرة الأجيال. | He wanted to go down in posterity. | ⏳
+interpréter | يؤدي، يفسّر | to perform, to interpret | Elle va interpréter une chanson arabe. | ستؤدي أغنية عربية. | She's going to perform an Arabic song. | 🎤
+évoquer | يستحضر، يذكر | to evoke, to mention | Ce tableau veut évoquer la solitude. | تريد هذه اللوحة أن تستحضر الوحدة. | This painting tries to evoke solitude. | 💭
+s'exprimer | يعبّر عن نفسه | to express oneself | On peut s'exprimer sans mots. | يمكننا أن نعبّر بلا كلمات. | You can express yourself without words. | 🗯️
+méconnu | غير معروف كما يستحق | little-known | C'est un artiste méconnu. | هو فنان غير معروف كما يستحق. | He's an underrated artist. | 🕶️
+éphémère | عابر | short-lived | La beauté de la neige est éphémère. | جمال الثلج عابر. | The beauty of snow is short-lived. | ❄️
+* Cette {toile} {évoque} un port la nuit. | تستحضر هذه اللوحة ميناءً ليلًا. | This canvas evokes a harbour at night.
+* Le pianiste a {interprété} Chopin. | عزف عازف البيانو شوبان. | The pianist played Chopin.
+* Il s'{exprime} mieux par la danse. | يعبّر عن نفسه أفضل بالرقص. | He expresses himself better through dance.
+* Longtemps {méconnue}, elle est aujourd'hui célèbre. | كانت مجهولة طويلًا وهي اليوم مشهورة. | Long overlooked, she's famous today.
+* On a trouvé des {esquisses} dans un grenier. | عُثر على رسوم أولية في علّية. | Sketches were found in an attic.
+* C'est une œuvre {éphémère}, faite de sable. | هذا عمل عابر مصنوع من الرمل. | It's a short-lived work, made of sand.
+
+@lesson G1 | Lire le passé simple | نقرأ passé simple | Reading the passé simple
+intro | زمن الروايات والتاريخ. لا نستعمله في الكلام، لكن يجب أن نفهمه. | The tense of novels and history. We don't speak it, but we must recognise it.
+sum | il parla، ils parlèrent. il finit، ils finirent. il fut، il eut، il fit، il vint. | il parla, ils parlèrent. il finit, ils finirent. il fut, il eut, il fit, il vint.
+# Les formes régulières | الصيغ المنتظمة | The regular forms
+rule | -er: il parla، ils parlèrent. نراه غالبًا مع il / elle وils / elles. | -er: il parla, ils parlèrent. You mostly meet it with il / elle and ils / elles.
+rule | -ir و-re: il finit، ils finirent. il répondit، ils répondirent. | -ir, -re: il finit, ils finirent. il répondit, ils répondirent.
+rule | معناه = passé composé: il entra = il est entré. | It means the same as the passé composé: il entra = il est entré.
+- il chanta = il a chanté | غنّى | he sang
+- ils arrivèrent | وصلوا | they arrived
+- elle répondit | أجابت | she answered
+- ils partirent | غادروا | they left
+> Le vieil homme se leva, ouvrit la porte et sortit. | نهض الرجل العجوز وفتح الباب وخرج. | The old man got up, opened the door and went out.
+> Les soldats traversèrent le fleuve à l'aube. | عبر الجنود النهر عند الفجر. | The soldiers crossed the river at dawn.
+? « Elle ferma la fenêtre » = elle ___ la fenêtre. | a fermé / fermera / ferme | passé simple = passé composé. | passé simple = passé composé.
+? « Ils entrèrent » = ils ___. | sont entrés / ont entré / entreront | entrer مع être. | entrer takes être.
+? Dans un roman : « Il ___ longtemps, puis se tut. » | parla / parlera / parlerait | قصة في الماضي: parla. | A past story: parla.
+? « Ils choisirent » vient du verbe ___. | choisir / choir / chercher | choisir ← ils choisirent. | choisir → ils choisirent.
+? « Elle attendit » vient du verbe ___. | attendre / atteindre / entendre | attendre ← elle attendit. | attendre → elle attendit.
+? On emploie le passé simple surtout dans ___. | les romans / les SMS / les conversations | زمن مكتوب. | A written tense.
+# Les formes irrégulières | الصيغ الشاذة | The irregular forms
+rule | être: il fut، ils furent. avoir: il eut، ils eurent. faire: il fit، ils firent. | être: il fut, ils furent. avoir: il eut, ils eurent. faire: il fit, ils firent.
+rule | venir: il vint، ils vinrent. voir: il vit. mettre: il mit. prendre: il prit. | venir: il vint, ils vinrent. voir: il vit. mettre: il mit. prendre: il prit.
+rule | naître: il naquit. mourir: il mourut. savoir: il sut. vouloir: il voulut. | naître: il naquit. mourir: il mourut. savoir: il sut. vouloir: il voulut.
+- il fut (être) | كان | he was
+- il fit (faire) | فعل | he did
+- elle naquit (naître) | وُلدت | she was born
+- ils vinrent (venir) | أتوا | they came
+> Victor Hugo naquit en 1802 et mourut en 1885. | وُلد فيكتور هوغو عام 1802 وتوفي عام 1885. | Victor Hugo was born in 1802 and died in 1885.
+> Il prit son manteau et disparut dans la nuit. | أخذ معطفه واختفى في الليل. | He took his coat and vanished into the night.
+? « Ils eurent peur » : c'est le verbe ___. | avoir / être / voir | avoir peur. | avoir peur.
+? « Il fit nuit » = il ___ nuit. | a fait / a été / est fini | faire ← il fit. | faire → il fit.
+? « Elle vint seule » = elle est ___ seule. | venue / vue / vécue | venir ← elle vint. | venir → elle vint.
+? « Il vit une lumière » = il a ___ une lumière. | vu / vécu / voulu | voir ← il vit. | voir → il vit.
+? « Ils furent surpris » = ils ___ surpris. | ont été / ont eu / ont fait | être ← ils furent. | être → ils furent.
+? « Elle sut la vérité » : c'est le verbe ___. | savoir / suivre / être | savoir ← elle sut. | savoir → elle sut.
+
+@lesson G2 | Un grand homme, un homme grand | رجل عظيم أم طويل؟ | A great man or a tall man?
+intro | مكان الصفة يغيّر المعنى: قبل الاسم رأي، وبعده وصف حرفي. | An adjective's place changes its meaning: before the noun it's figurative, after it literal.
+sum | ancien، cher، propre، pauvre، grand، seul: قبل الاسم معنى، وبعده معنى آخر. | ancien, cher, propre, pauvre, grand, seul: one meaning before the noun, another after.
+# Avant ou après ? | قبل أم بعد؟ | Before or after?
+rule | قبل الاسم: معنى مجازي أو رأي: un pauvre homme = مسكين. | Before the noun: figurative: un pauvre homme = an unfortunate man.
+rule | بعده: معنى حرفي: un homme pauvre = فقير. | After it: literal: un homme pauvre = a man with no money.
+- mon ancienne école | مدرستي السابقة | my former school
+- un meuble ancien | أثاث قديم | an antique piece of furniture
+- ma propre chambre | غرفتي الخاصة | my own room
+- une chambre propre | غرفة نظيفة | a clean room
+- un cher ami | صديق عزيز | a dear friend
+> Mon ancien professeur habite dans une maison ancienne. | أستاذي السابق يسكن في بيت قديم. | My former teacher lives in an old house.
+> J'ai enfin ma propre voiture ! | أخيرًا عندي سيارتي الخاصة! | At last I have my own car!
+? Riche, mais seul et malheureux : quel ___ ! | pauvre homme / homme pauvre / homme sans argent | مسكين: قبل الاسم. | Unfortunate: before the noun.
+? Il n'habite plus ici : c'est mon ___. | ancien voisin / voisin ancien / vieux meuble | سابق: قبل الاسم. | Former: before the noun.
+? Je l'ai vu de mes ___ yeux ! | propres / propre / nettes | «الخاصة بي»: propres قبل الاسم. | “My own”: propres before the noun.
+? Napoléon n'était pas immense, mais c'est un ___. | grand homme / homme grand / homme gros | عظيم: un grand homme. | Great: un grand homme.
+? Lave-les : je veux des mains ___. | propres / chères / anciennes | نظيفة: بعد الاسم. | Clean: after the noun.
+? Une montre à mille euros, c'est une ___. | montre chère / chère montre / montre seule | غالية: بعد الاسم. | Expensive: after the noun.
+# Dernier, seul, certain, même | أخير، وحيد، معيّن، نفسه | Last, only, certain, same
+rule | la dernière semaine = الأخيرة من سلسلة. la semaine dernière = الأسبوع الماضي. | la dernière semaine = the final week. la semaine dernière = last week.
+rule | un seul homme = رجل واحد فقط. un homme seul = رجل وحده. | un seul homme = just one man. un homme seul = a man on his own.
+rule | un certain temps = بعض الوقت. une victoire certaine = فوز مؤكد. | un certain temps = some time. une victoire certaine = a sure victory.
+- le mois dernier | الشهر الماضي | last month
+- le dernier mois | الشهر الأخير | the final month
+- une seule fois | مرة واحدة فقط | only once
+- une preuve certaine | دليل قاطع | certain proof
+> Je n'ai vu ce film qu'une seule fois. | شاهدت هذا الفيلم مرة واحدة فقط. | I've only seen this film once.
+> Un homme seul lisait au fond du café. | كان رجل وحده يقرأ في آخر المقهى. | A man on his own was reading at the back of the café.
+? Il ne reste qu'une ___. | seule place / place seule / seul place | واحدة فقط: une seule. | Just one: une seule.
+? Une ___ mange à cette table, invite-la ! | femme seule / seule femme / femme seul | وحدها: بعد الاسم. | On her own: after the noun.
+? Nous étions à Rome la semaine ___. | dernière / dernier / certaine | الأسبوع الماضي: بعد الاسم. | Last week: after the noun.
+? Décembre est ___ de l'année. | le dernier mois / le mois dernier / la dernière mois | الأخير في السلسلة: قبل الاسم. | The final one: before the noun.
+? Il est absent depuis un ___ temps. | certain / certaine / sûr | بعض الوقت: un certain temps. | Some time: un certain temps.
+? Tu as le ___ âge que moi. | même / propre / pareil | نفسه: le même. | The same: le même.
+
+@lesson R1 | Le portrait oublié | اللوحة المنسية | The forgotten portrait
+intro | قصة قصيرة مكتوبة بـ passé simple. اقرأها كما تقرأ رواية. | A very short story written in the passé simple. Read it as you would a novel.
+sum | قرأنا نصًا أدبيًا كاملًا بـ passé simple، وفهمنا نهايته المفتوحة. | We read a whole literary text in the passé simple and understood its open ending.
+# Une nouvelle en sept phrases | قصة في سبع جمل | A story in seven sentences
+rule | الأفعال بـ passé simple = أحداث. الأفعال بـ imparfait = وصف. | passé simple verbs = events. imparfait verbs = description.
+- un brocanteur | بائع أغراض قديمة | a second-hand dealer
+- un cadre | إطار | a frame
+- au dos de | على ظهر | on the back of
+- frissonner | يرتعش | to shiver
+> Un matin de mars, Élise entra chez un brocanteur pour fuir la pluie. | في صباح من آذار دخلت إليز عند بائع أغراض قديمة هربًا من المطر. | One March morning, Élise went into a second-hand shop to escape the rain.
+> Au fond, derrière un miroir cassé, un portrait la regardait. | في الآخر، خلف مرآة مكسورة، كانت لوحة تنظر إليها. | At the back, behind a broken mirror, a portrait was looking at her.
+> C'était une femme en bleu, qui portait la même bague qu'elle. | كانت امرأة بالأزرق تضع الخاتم نفسه الذي تضعه. | It was a woman in blue, wearing the same ring as hers.
+> « Il est ici depuis toujours, dit le marchand. Personne n'en a voulu. » | قال البائع: «هو هنا منذ زمن بعيد. لم يرده أحد». | “It's been here for ever,” said the dealer. “Nobody wanted it.”
+> Élise retourna le cadre et lut, au dos, une date et trois mots. | قلبت إليز الإطار وقرأت على ظهره تاريخًا وثلاث كلمات. | Élise turned the frame over and read, on the back, a date and three words.
+> Elle frissonna, paya sans marchander et sortit sous la pluie. | ارتعشت ودفعت بلا مساومة وخرجت تحت المطر. | She shivered, paid without haggling and went out into the rain.
+> La date était celle du lendemain. Les mots disaient : « Merci, Élise. » | كان التاريخ تاريخ الغد. وكانت الكلمات تقول: «شكرًا يا إليز». | The date was the next day's. The words said: “Thank you, Élise.”
+? Élise entre dans la boutique à cause ___. | de la pluie / du portrait / de la bague | pour fuir la pluie. | pour fuir la pluie.
+? Le portrait se trouvait derrière ___. | un miroir / une porte / un manteau | derrière un miroir cassé. | derrière un miroir cassé.
+? La femme du portrait portait la même ___ qu'Élise. | bague / robe / montre | la même bague qu'elle. | la même bague qu'elle.
+? Avant Élise, personne n'avait ___ le portrait. | voulu / vu / peint | Personne n'en a voulu. | Personne n'en a voulu.
+? Élise ___ le prix. | n'a pas discuté / a fait baisser / n'a pas pu payer | paya sans marchander. | paya sans marchander.
+? La date écrite est étrange parce qu'elle est dans ___. | le futur / le passé / une autre langue | celle du lendemain. | celle du lendemain.
+# Les effets du récit | حيل القصة | How the story works
+rule | en vouloir، n'en pas vouloir: Personne n'en a voulu = لم يرده أحد. | en vouloir: Personne n'en a voulu = nobody wanted it.
+rule | celui، celle de = ... الخاص بـ: La date était celle du lendemain. | celui, celle de = the one of: La date était celle du lendemain.
+- fuir | يهرب من | to flee
+- une fin ouverte | نهاية مفتوحة | an open ending
+- en silence | بصمت | in silence
+- le suspense | التشويق | suspense
+> J'aime les fins ouvertes qui laissent imaginer la suite. | أحب النهايات المفتوحة التي تتركنا نتخيل البقية. | I like open endings that let you imagine what follows.
+> Ma voix ressemble à celle de mon père. | صوتي يشبه صوت أبي. | My voice is like my father's.
+? « Il ___ la ville » : il est parti vite. | fuit / fuite / fut | fuir ← il fuit. | fuir → il fuit.
+? Ce chien ? Personne n'___ veut. | en / le / y | لا أحد يريده: n'en veut. | Nobody wants it: n'en veut.
+? Mon livre et ___ de Paul sont pareils. | celui / celle / ceux | livre مذكر: celui de. | livre is masculine: celui de.
+? L'histoire se termine sans réponse : c'est une fin ___. | ouverte / ouvert / ouvrante | fin مؤنث. | fin is feminine.
+? Dans un récit, « il pleuvait » sert à ___. | décrire / raconter une action / conclure | imparfait = وصف. | imparfait = description.
+
+@lesson Q1 | Révision : unité 55 | مراجعة الوحدة 55 | Review: unit 55
+intro | مراجعة الأدب والفن وpassé simple ومكان الصفة. | Review of literature, art, the passé simple and adjective position.
+sum | راجعنا الوحدة 55. التالي: الهجرة والهوية. | Unit 55 reviewed. Next: migration and identity.
+words
+# Lire et regarder | نقرأ وننظر | Reading and looking
+rule | il fut = il a été، il eut = il a eu، il fit = il a fait. مكان الصفة يغيّر المعنى. | il fut = il a été, il eut = il a eu, il fit = il a fait. An adjective's place changes its meaning.
+- il était une fois | كان يا ما كان | once upon a time
+- un livre de chevet | كتاب مفضل قرب السرير | a bedside book
+- avoir du goût | عنده ذوق | to have good taste
+- à livre ouvert | كأنه كتاب مفتوح | like an open book
+> Il était une fois un roi qui n'aimait pas les livres. | كان يا ما كان ملك لا يحب الكتب. | Once upon a time there was a king who didn't like books.
+> Je lis en toi à livre ouvert ! | أقرؤك كأنك كتاب مفتوح! | I can read you like a book!
+? « Il fut roi à dix ans » = il ___ roi. | a été / a eu / a fait | être ← il fut. | être → il fut.
+? Son ___ a accepté de publier le livre. | éditeur / mécène / narrateur | من ينشر: éditeur. | The one who publishes: éditeur.
+? J'ai revu mon ___ : il ne travaille plus avec moi. | ancien collègue / collègue ancien / vieux meuble | سابق: قبل الاسم. | Former: before the noun.
+? « Ils ___ la mer » (passé simple de voir). | virent / vinrent / vivent | voir ← ils virent. | voir → ils virent.
+? Ce livre n'a pas laissé les lecteurs ___. | indifférents / indifférent / indifférente | lecteurs مذكر جمع. | lecteurs is masculine plural.
+? Il ___ une fois une petite île. | était / fut / avait | العبارة: il était une fois. | The phrase: il était une fois.
+? Elle dort dans sa ___ chambre, pas avec sa sœur. | propre / chère / certaine | غرفتها الخاصة: propre قبل الاسم. | Her own: propre before the noun.
+? Le ___ raconte l'histoire à la première personne. | narrateur / recueil / chapitre | الراوي: narrateur. | The one telling it: narrateur.

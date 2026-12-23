@@ -1,0 +1,205 @@
+@unit 65 | اللغة والهوية | Language and identity
+
+@words W1 | اللغة تعيش وتموت | How languages live and die
+un locuteur | متحدث بلغة | speaker (of a language) | Il reste un locuteur de cette langue. | بقي متحدث واحد بهذه اللغة. | One speaker of this language remains. | 🗣️
+un dialecte | لهجة | dialect | Au village, on parle un dialecte ancien. | في القرية يتكلمون لهجة قديمة. | In the village they speak an old dialect. | 🏘️
+un idiome | لغة، لسان قوم | language, idiom | Chaque peuple a un idiome qui lui est propre. | لكل شعب لسان خاص به. | Every people has a tongue of its own. | 📜
+le bilinguisme | ثنائية اللغة | bilingualism | Le bilinguisme se cultive dès l'enfance. | تُنمَّى ثنائية اللغة منذ الطفولة. | Bilingualism is nurtured from childhood. | 🔀
+un emprunt | اقتراض لغوي | loanword, borrowing | « Week-end » est un emprunt à l'anglais. | «Week-end» كلمة مقترضة من الإنجليزية. | “Week-end” is borrowed from English. | 🧲
+la syntaxe | تركيب الجملة | syntax | La syntaxe de l'arabe est très souple. | تركيب الجملة العربية مرن جدًا. | Arabic syntax is very flexible. | 🧱
+une tournure | صيغة تعبير | turn of phrase | C'est une tournure un peu vieillie. | هذه صيغة قديمة بعض الشيء. | It's a slightly dated turn of phrase. | 🌀
+véhiculer | ينقل (فكرة) | to convey | Une langue peut véhiculer une vision du monde. | يمكن للغة أن تنقل رؤية للعالم. | A language can convey a view of the world. | 🚚
+s'éteindre | ينقرض | to die out | Des centaines de langues risquent de s'éteindre. | مئات اللغات مهددة بالانقراض. | Hundreds of languages may die out. | 🕯️
+imprégner | يتغلغل في | to permeate | L'histoire vient imprégner chaque mot. | يتغلغل التاريخ في كل كلمة. | History seeps into every word. | 🫗
+foisonnant | غزير، وافر | abundant, teeming | Le français parlé est foisonnant. | الفرنسية المحكية غزيرة. | Spoken French is teeming with life. | 🌿
+intraduisible | لا يُترجَم | untranslatable | Ce proverbe est presque intraduisible. | هذا المثل لا يُترجم تقريبًا. | This proverb is almost untranslatable. | 🚫
+* Les derniers {locuteurs} ont plus de quatre-vingts ans. | آخر المتحدثين تجاوزوا الثمانين. | The last speakers are over eighty.
+* Le français a fait de nombreux {emprunts} à l'arabe. | اقترضت الفرنسية كثيرًا من العربية. | French has borrowed a great deal from Arabic.
+* Ces chansons {véhiculent} une mémoire. | تنقل هذه الأغاني ذاكرة. | These songs carry a memory.
+* Une langue s'{éteint} tous les quinze jours environ. | تنقرض لغة كل أسبوعين تقريبًا. | A language dies out roughly every fortnight.
+* Certaines {tournures} trahissent notre origine. | بعض صيغ التعبير تكشف أصلنا. | Some turns of phrase give away where we're from.
+* Son accent est {imprégné} de soleil. | لهجته مشبعة بالشمس. | His accent is steeped in sunshine.
+
+@lesson S1 | Parler de son rapport aux langues | نتكلم عن علاقتنا باللغات | Talking about your languages
+intro | بأي لغة تحلم؟ وبأي لغة تغضب؟ نحكي علاقتنا باللغات بدقة وبعض الطرافة. | Which language do you dream in, or lose your temper in? Describing it precisely, with a touch of humour.
+sum | Je jongle entre deux langues. / Le mot m'échappe. / Je me surprends à penser en français. | Je jongle entre deux langues. / Le mot m'échappe. / Je me surprends à penser en français.
+# Entre deux langues | بين لغتين | Between two languages
+rule | se surprendre à + مصدر = يجد نفسه يفعل: Je me surprends à compter en français. | se surprendre à + infinitive = to catch oneself: Je me surprends à compter en français.
+rule | Le mot m'échappe. Je l'ai sur le bout de la langue. = الكلمة على طرف لساني. | Le mot m'échappe. Je l'ai sur le bout de la langue. = It's on the tip of my tongue.
+- jongler entre | يتنقل بين | to juggle between
+- m'échapper | يغيب عن بالي | to escape me
+- une langue de cœur | لغة القلب | the language of the heart
+- faire l'effort de | يبذل جهدًا لـ | to make the effort to
+- écorcher un mot | يلفظ كلمة خطأ | to mangle a word
+> Je jongle entre l'arabe à la maison et le français au travail. | أتنقل بين العربية في البيت والفرنسية في العمل. | I juggle Arabic at home and French at work.
+> Le mot juste m'échappe toujours au mauvais moment. | الكلمة المناسبة تغيب عن بالي دائمًا في اللحظة الخطأ. | The right word always escapes me at the wrong moment.
+? Je me ___ à rêver en français. | surprends / surprend / comprends | مع je: je me surprends. | With je: je me surprends.
+? Attends, j'ai le mot sur le bout de la ___. | langue / bouche / main | العبارة: sur le bout de la langue. | The phrase: sur le bout de la langue.
+? Son nom m'___, c'est agaçant. | échappe / échappes / attrape | الفاعل son nom. | The subject is son nom.
+? Au début, j'___ tous les noms de rues. | écorchais / écrasais / écartais | يلفظها خطأ: écorcher. | Mangling them: écorcher.
+? Elle ___ entre quatre langues dans la même journée. | jongle / jonglent / jongler | الفاعل elle. | The subject is elle.
+? Il a fait l'effort ___ nos prénoms. | d'apprendre / à apprendre / pour apprendre | العبارة: faire l'effort de. | The phrase: faire l'effort de.
+# Nuancer un sentiment | ندقق في الشعور | Pinning down a feeling
+rule | الشعور المزدوج: partagé entre… et…، non sans + اسم: non sans fierté. | Mixed feelings: partagé entre… et…, non sans + noun: non sans fierté.
+rule | pour peu que + subjonctif = يكفي أن: Pour peu que je sois fatigué، je mélange tout. | pour peu que + subjonctif = if only slightly: Pour peu que je sois fatigué, je mélange tout.
+- non sans mal | ليس بلا صعوبة | not without difficulty
+- pour peu que | يكفي أن | if only, as soon as
+- être partagé entre | تتنازعه مشاعر | to be torn between
+- se sentir à l'étroit | يشعر بالضيق | to feel cramped
+> J'ai appris le suédois, non sans mal. | تعلمت السويدية بصعوبة. | I learned Swedish, not without difficulty.
+> Pour peu qu'on lui parle dans sa langue, il sourit. | يكفي أن نكلمه بلغته حتى يبتسم. | You only have to speak his language and he smiles.
+? Il parle de son village non ___ émotion. | sans / avec / pas | العبارة: non sans. | The phrase: non sans.
+? Pour peu qu'il ___ un accent, il se moque. | entende / entend / entendra | pour peu que + subjonctif. | pour peu que + subjonctif.
+? Je suis ___ entre la fierté et la gêne. | partagé / partageant / départ | العبارة: être partagé entre. | The phrase: être partagé entre.
+? Dans une seule langue, elle se sent à l'___. | étroit / étroite / endroit | العبارة: à l'étroit. | The phrase: à l'étroit.
+? Pour peu que tu ___ un effort, tu y arriveras. | fasses / fais / feras | pour peu que + subjonctif. | pour peu que + subjonctif.
+? Non sans ___, ils ont fini par se comprendre. | mal / mauvais / malgré | العبارة: non sans mal. | The phrase: non sans mal.
+
+@words W2 | الانتماء | Belonging
+l'appartenance | الانتماء | belonging | L'appartenance à un groupe rassure. | الانتماء إلى مجموعة يطمئن. | Belonging to a group is reassuring. | 🫂
+un clivage | انقسام | divide | L'accent révèle parfois un clivage social. | تكشف اللهجة أحيانًا انقسامًا اجتماعيًا. | An accent sometimes reveals a social divide. | ✂️
+une posture | موقف، وضعية | stance | Sa modestie n'est qu'une posture. | تواضعه مجرد مظهر. | His modesty is only a stance. | 🎭
+un stéréotype | صورة نمطية | stereotype | Le savant distrait est un stéréotype. | العالم الشارد الذهن صورة نمطية. | The absent-minded scientist is a stereotype. | 📦
+une lignée | سلالة، نسب | lineage | Il descend d'une lignée de poètes. | ينحدر من سلالة شعراء. | He comes from a line of poets. | 🌳
+le regard d'autrui | نظرة الآخرين | other people's gaze | Le regard d'autrui nous façonne. | تصوغنا نظرة الآخرين. | Other people's gaze shapes us. | 👁️
+façonner | يصوغ، يشكّل | to shape | Les langues peuvent façonner la pensée. | يمكن للغات أن تصوغ الفكر. | Languages can shape thought. | 🏺
+renier | يتنكر لـ | to disown | Il n'a jamais voulu renier ses origines. | لم يُرد قط أن يتنكر لأصوله. | He never wanted to disown his origins. | 🙈
+se revendiquer | يعلن انتماءه لـ | to claim to be | On peut se revendiquer de deux cultures. | يمكن للمرء أن يعلن انتماءه إلى ثقافتين. | You can claim two cultures as your own. | 🚩
+stigmatiser | يوصم | to stigmatise | Il est injuste de stigmatiser un accent. | من الظلم وصم لهجة ما. | It's unfair to stigmatise an accent. | 🔖
+hybride | هجين | hybrid | Son écriture est hybride. | كتابته هجينة. | His writing is hybrid. | 🧬
+inné | فطري | innate | Le goût des mots n'est pas inné. | حب الكلمات ليس فطريًا. | A taste for words isn't innate. | 🌱
+* L'école nous {façonne} autant que la famille. | تصوغنا المدرسة بقدر ما تصوغنا العائلة. | School shapes us as much as family does.
+* Elle se {revendique} poète avant tout. | تعلن أنها شاعرة قبل كل شيء. | She claims to be a poet above all.
+* On a longtemps {stigmatisé} les patois. | طالما وُصمت اللهجات المحلية. | Local dialects were long stigmatised.
+* Il a {renié} son premier livre. | تنكر لكتابه الأول. | He disowned his first book.
+* Ces {clivages} ne datent pas d'hier. | هذه الانقسامات ليست وليدة الأمس. | These divides are nothing new.
+* Le rire est {inné}, l'humour s'apprend. | الضحك فطري والفكاهة تُتعلَّم. | Laughter is innate, humour is learned.
+
+@lesson G1 | Les valeurs cachées des temps | معانٍ خفية للأزمنة | Hidden values of tenses
+intro | المستقبل قد يكون أمرًا، وimparfait قد يكون أدبًا. الزمن ليس دائمًا وقتًا. | A future can be an order, an imparfait can be politeness. Tense isn't always about time.
+sum | futur = أمر، تخمين. imparfait = أدب، ندم. conditionnel = خبر، دهشة. présent = تاريخ. | futur = an order, a guess. imparfait = politeness, near miss. conditional = hearsay, surprise.
+# Futur et conditionnel | المستقبل والشرطي | Future and conditional
+rule | futur للأمر: Tu fermeras en partant. وللتخمين: On sonne ? Ce sera le facteur. | futur for orders: Tu fermeras en partant. For guesses: On sonne ? Ce sera le facteur.
+rule | conditionnel للدهشة: Toi, tu refuserais ? ولتوزيع الأدوار في اللعب: Je serais le roi. | conditional for disbelief: Toi, tu refuserais ? For make-believe: Je serais le roi.
+rule | futur للتاريخ: Hugo mourra vingt ans plus tard. | futur in historical writing: Hugo mourra vingt ans plus tard.
+- Tu me rappelleras ce soir. | اتصل بي هذا المساء (أمر). | Call me back tonight.
+- Ce sera le voisin. | لا بد أنه الجار. | That'll be the neighbour.
+- On dirait que… | كأن... | it looks as if
+- Il finira ruiné. | سينتهي به الأمر مفلسًا. | He will end up ruined.
+> Né en 1802, il ne connaîtra l'exil qu'à cinquante ans. | وُلد عام 1802 ولن يعرف المنفى إلا في الخمسين. | Born in 1802, he would not know exile until he was fifty.
+> Moi, j'aurais dit une chose pareille ? Jamais ! | أنا قلت شيئًا كهذا؟ أبدًا! | Me, say such a thing? Never!
+? (ordre) Vous ___ ce texte pour lundi. | lirez / lisiez / auriez lu | المستقبل للأمر: lirez. | The future for an order: lirez.
+? Le téléphone sonne ; ce ___ ta mère. | sera / soit / fut | تخمين: ce sera. | A guess: ce sera.
+? « Moi, je ___ le docteur et toi le malade ! » (jeu d'enfants) | serais / sois / fus | لعب الأدوار: conditionnel. | Make-believe: conditional.
+? Né en 1821, Flaubert ___ en 1880. | mourra / mourant / meure | مستقبل تاريخي: mourra. | The historical future: mourra.
+? Quoi ? Il ___ menti ? Je n'y crois pas ! | aurait / aura / ait | دهشة: conditionnel. | Disbelief: conditional.
+? On ___ qu'il va neiger. | dirait / disait / dise | العبارة: on dirait que. | The phrase: on dirait que.
+# Imparfait et présent | الماضي الناقص والحاضر | Imparfait and present
+rule | imparfait للأدب: Je voulais vous demander… Je venais voir si… | imparfait for politeness: Je voulais vous demander… Je venais voir si…
+rule | imparfait لحدث كاد يقع: Une minute de plus، et il se noyait. | imparfait for a near miss: Une minute de plus, et il se noyait.
+rule | présent لمستقبل قريب أو ماضٍ حي: J'arrive ! Et là، il me dit… | present for the near future or a lively past: J'arrive ! Et là, il me dit…
+- Je voulais vous dire… | كنت أودّ أن أقول لك... | I wanted to tell you…
+- Un pas de plus et je tombais. | خطوة أخرى وكنت سأقع. | One more step and I'd have fallen.
+- Je descends dans une minute. | سأنزل بعد دقيقة. | I'll be down in a minute.
+- Qu'est-ce que je vous sers ? | ماذا أقدّم لك؟ | What can I get you?
+> Bonjour, je venais pour l'annonce. | مرحبًا، جئت من أجل الإعلان. | Hello, I've come about the advert.
+> Sans ce coup de frein, nous étions morts. | لولا تلك الفرملة لكنا متنا. | But for that braking, we'd have been dead.
+? Excusez-moi, je ___ savoir si le poste est libre. | voulais / voudrai / voulus | الأدب: imparfait. | Politeness: imparfait.
+? Un mètre de plus, et la voiture ___ dans le ravin. | tombait / tomber / tombant | كاد يقع: imparfait. | A near miss: imparfait.
+? Je ___ te rejoindre dans dix minutes. | viens / venais / venu | حاضر لمستقبل قريب: viens. | Present for the near future: viens.
+? « Un pas de plus et je tombais » : le narrateur ___. | n'est pas tombé / est tombé / va tomber | حدث كاد يقع. | It nearly happened.
+? « Je voulais vous demander un service » exprime ici ___. | la politesse / le regret / l'habitude | imparfait للأدب. | imparfait for politeness.
+? Hier, je marche dans la rue, et là, un inconnu me ___ ! | salue / saluera / saluerait | حاضر الرواية: salue. | Narrative present: salue.
+
+@lesson G2 | Euphémisme et litote | التلطيف وقول الأقل | Saying less than you mean
+intro | الفرنسية تحب التلميح: «ليس سيئًا» قد تعني «رائع». نقرأ ما خلف الكلمات. | French loves understatement: “not bad” can mean “superb”. Reading behind the words.
+sum | litote: Ce n'est pas mal. euphémisme: Il nous a quittés. ironie: Bravo, c'est malin ! | litote: Ce n'est pas mal. euphemism: Il nous a quittés. irony: Bravo, c'est malin !
+# Dire moins | نقول أقل | Saying less
+rule | litote = نفي العكس لنقول أكثر: Je ne te hais point = أحبك. | litote = denying the opposite to say more: Je ne te hais point = I love you.
+rule | euphémisme = نلطّف الصعب: s'éteindre، nous quitter، remercier un employé. | euphemism = softening what is hard: s'éteindre, nous quitter, remercier un employé.
+- Ce n'est pas donné. | ليس رخيصًا (غالٍ). | It's not cheap.
+- Il n'est pas né d'hier. | ليس ساذجًا. | He wasn't born yesterday.
+- remercier un salarié | يستغني عن موظف | to let an employee go
+- un non-voyant | كفيف | a blind person
+- Il n'est plus tout jeune. | لم يعد شابًا. | He's no longer young.
+> Elle n'est pas mécontente de son effet. | هي مسرورة جدًا بأثرها. | She's rather pleased with the effect.
+> L'entreprise a dû remercier dix personnes. | اضطرت الشركة أن تستغني عن عشرة أشخاص. | The firm had to let ten people go.
+? « Ce n'est pas donné » veut dire : c'est ___. | cher / gratuit / perdu | نفي العكس. | Denying the opposite.
+? « On l'a remercié » (au travail) : il a été ___. | licencié / félicité / augmenté | تلطيف: استُغني عنه. | A euphemism for being dismissed.
+? « Il n'est pas bête » : il est plutôt ___. | intelligent / stupide / gentil | litote: ذكي. | litote: clever.
+? « Sa grand-mère nous a quittés » : elle ___. | est morte / est partie en voyage / a déménagé | تلطيف للموت. | A euphemism for dying.
+? « Ce n'est pas la joie » : l'ambiance est ___. | triste / joyeuse / douce | litote: الجو حزين. | litote: the mood is sad.
+? « Il n'est pas né d'hier » : il ___. | a de l'expérience / est très vieux / vient de naître | ليس ساذجًا. | He isn't naive.
+# Dire le contraire | نقول العكس | Saying the opposite
+rule | السخرية: Bravo، c'est malin ! = تصرف غبي. نفهمها من الموقف والنبرة. | Irony: Bravo, c'est malin ! = how silly. Context and tone tell you.
+rule | المبالغة: mourir de faim، attendre des siècles، un temps fou. | Exaggeration: mourir de faim, attendre des siècles, un temps fou.
+- C'est du joli ! | يا للجمال! (سخرية) | That's just great! (ironic)
+- Tu m'étonnes ! | بالطبع! (محكي) | You don't say!
+- mourir de rire | يموت من الضحك | to die laughing
+- Il ne manquait plus que ça ! | لم يكن ينقصنا إلا هذا! | That's all we needed!
+> Une panne en plein désert ? Il ne manquait plus que ça ! | عطل في وسط الصحراء؟ لم يكن ينقصنا إلا هذا! | A breakdown in the desert? That's all we needed!
+> J'ai attendu des siècles avant qu'on me réponde. | انتظرت دهورًا قبل أن يجيبوني. | I waited ages before anyone answered.
+? Il a cassé le vase. « Bravo, c'est ___ ! » | malin / gentil / prudent | سخرية: c'est malin ! | Irony: c'est malin !
+? Il pleut, j'ai perdu mes clés… Il ne manquait plus que ___ ! | ça / ce / quoi | العبارة: il ne manquait plus que ça. | The phrase: il ne manquait plus que ça.
+? « Je meurs de faim » est une ___. | exagération / litote / ironie | مبالغة. | An exaggeration.
+? « Quel temps magnifique ! », dit-il sous l'orage : c'est de l'___. | ironie / euphémisme / habitude | يقول العكس: ironie. | Saying the opposite: irony.
+? Ça m'a pris un temps ___. | fou / folle / sage | العبارة: un temps fou. | The phrase: un temps fou.
+? On a ri aux ___ ! | larmes / yeux / dents | العبارة: rire aux larmes. | The phrase: rire aux larmes.
+
+@lesson R1 | La dernière à le parler | آخر من يتكلمها | The last to speak it
+intro | مقال أدبي عن امرأة تحمل لغة وحدها. اقرأ ببطء. | A literary essay on a woman who carries a whole language alone. Read it slowly.
+sum | قرأنا نصًا عن موت اللغات، وتابعنا الصورة التي بناها الكاتب من أوله إلى آخره. | We read a text on the death of languages and followed the image the writer builds from start to finish.
+# Une langue dans une cuisine | لغة في مطبخ | A language in a kitchen
+rule | تتبّع صورة المفتاح أو الباب أو الضوء: ما الذي تمثله اللغة هنا؟ | Follow the images: what does the language stand for here?
+- un magnétophone | مسجّل صوت | a tape recorder
+- murmurer | يهمس | to murmur
+- un linguiste | عالم لغة | a linguist
+- la rosée | الندى | dew
+> Elle a quatre-vingt-dix ans. Quand elle se tait, une langue entière se tait avec elle. | عمرها تسعون عامًا، وحين تصمت تصمت معها لغة كاملة. | She is ninety, and when she falls silent a whole language falls silent with her.
+> Un linguiste vient le jeudi, avec son magnétophone, et demande des mots. | يأتي عالم لغة يوم الخميس، يضع مسجّله ويسأل عن كلمات. | A linguist comes on Thursdays, sets down his recorder and asks for words.
+> Elle en donne, comme on donne du pain, sans compter. | فتعطيه كما نعطي الخبز، بلا حساب. | She gives them the way one gives bread, without counting.
+> Il existe chez elle onze façons de dire la rosée, et aucune de dire « je t'appartiens ». | في لغتها إحدى عشرة طريقة لقول الندى، ولا طريقة لقول «أنا لك». | Her language has eleven ways to say dew, and none to say “I belong to you”.
+> « À qui parlez-vous, le reste de la semaine ? » lui a-t-il demandé un jour. | سألها يومًا: «مع من تتكلمين بقية الأسبوع؟» | “Who do you talk to, the rest of the week?” he asked her one day.
+> Elle a montré la fenêtre, le chat, une photo. Puis elle a ri. | أشارت إلى النافذة والقط وصورة. ثم ضحكت. | She pointed to the window, the cat, a photograph. Then she laughed.
+> « On ne parle pas une langue pour être compris. On la parle pour ne pas mentir. » | «لا نتكلم لغة لكي نُفهَم. نتكلمها لكي لا نكذب». | “You don't speak a language to be understood. You speak it so as not to lie.”
+? Quand cette femme mourra, ___. | la langue disparaîtra / son fils la remplacera / rien ne changera | une langue entière se tait avec elle. | une langue entière se tait avec elle.
+? Le linguiste vient ___. | une fois par semaine / tous les jours / une fois par an | vient le jeudi. | vient le jeudi.
+? Elle donne ses mots ___. | généreusement / contre de l'argent / avec méfiance | sans compter. | sans compter.
+? Dans sa langue, on ne peut pas dire ___. | « je t'appartiens » / « rosée » / « pain » | et aucune de dire « je t'appartiens ». | et aucune de dire « je t'appartiens ».
+? Le reste de la semaine, elle parle à ___. | son chat, entre autres / ses enfants / ses voisins | la fenêtre, le chat, une photo. | la fenêtre, le chat, une photo.
+? Pour elle, parler sa langue, c'est ___. | rester vraie / être utile / être moderne | pour ne pas mentir. | pour ne pas mentir.
+# Lire entre les lignes | نقرأ بين السطور | Reading between the lines
+rule | comme on donne du pain: التشبيه يقول الكرم والبساطة معًا. | comme on donne du pain: the simile says both generosity and simplicity.
+rule | en يعود إلى كلمة سابقة: Elle en donne = des mots. | en points back: Elle en donne = des mots.
+- sans compter | بلا حساب | without counting
+- à voix basse | بصوت منخفض | in a low voice
+- une image frappante | صورة قوية | a striking image
+- faire écho à | يردد صدى | to echo
+> La dernière phrase fait écho à la première. | الجملة الأخيرة تردد صدى الأولى. | The last sentence echoes the first.
+> Elle parlait à voix basse, comme à elle-même. | كانت تتكلم بصوت منخفض كأنها تخاطب نفسها. | She spoke in a low voice, as if to herself.
+? Des histoires, il ___ raconte sans compter. | en / les / y | des histoires: en. | des histoires: en.
+? Ce passage fait ___ au début du texte. | écho / bruit / voix | العبارة: faire écho à. | The phrase: faire écho à.
+? Il travaille sans ___ ses heures. | compter / conter / comptant | العبارة: sans compter. | The phrase: sans compter.
+? Elle m'a parlé à ___ basse. | voix / voie / vois | العبارة: à voix basse. | The phrase: à voix basse.
+? « Comme on donne du pain » est une ___. | comparaison / question / définition | comme = تشبيه. | comme = a simile.
+
+@lesson Q1 | Révision : unité 65 | مراجعة الوحدة 65 | Review: unit 65
+intro | مراجعة اللغة والهوية والمعاني الخفية والتلميح. | Review of language, identity, hidden meanings and understatement.
+sum | راجعنا الوحدة 65. التالي: عالم العمل اليوم، والجملة الاسمية. | Unit 65 reviewed. Next: today's world of work, and sentences without verbs.
+words
+# Le sens derrière les mots | المعنى خلف الكلمات | The meaning behind the words
+rule | futur للأمر، imparfait للأدب، conditionnel للخبر. pour peu que + subjonctif. | futur for orders, imparfait for politeness, conditional for hearsay. pour peu que + subjonctif.
+- à demi-mot | بالتلميح | with a hint
+- entre les lignes | بين السطور | between the lines
+- au pied de la lettre | حرفيًا | literally
+- peser ses mots | يزن كلامه | to weigh one's words
+> Ne prends pas tout au pied de la lettre. | لا تأخذ كل شيء حرفيًا. | Don't take everything literally.
+> Ils se comprennent à demi-mot. | يفهمان بعضهما بالتلميح. | They understand each other with half a word.
+? Tu ___ la porte en sortant, s'il te plaît. | fermeras / fermais / as fermé | المستقبل للأمر. | The future for a request.
+? Une seconde de plus, et je ___ mon train ! | ratais / rater / ratant | كاد يقع: imparfait. | A near miss: imparfait.
+? « Ce n'est pas mal du tout » est souvent ___. | un compliment / un reproche / une menace | litote إيجابية. | A positive litote.
+? Pour peu qu'on le ___, il se fâche. | contredise / contredit / contredira | pour peu que + subjonctif. | pour peu que + subjonctif.
+? Ce mot d'argot est ___ : aucun équivalent en arabe. | intraduisible / inné / hybride | لا يُترجم: intraduisible. | Can't be translated: intraduisible.
+? Il prend tout au ___ de la lettre. | pied / bout / fond | العبارة: au pied de la lettre. | The phrase: au pied de la lettre.
+? Nos parents et nos amis nous ___. | façonnent / façonne / façonner | الفاعل جمع. | The subject is plural.
+? Quand son dernier locuteur meurt, une langue s'___. | éteint / étend / entend | تنقرض: s'éteindre. | It dies out: s'éteindre.

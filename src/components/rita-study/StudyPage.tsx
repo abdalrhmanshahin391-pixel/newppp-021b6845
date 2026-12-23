@@ -10,8 +10,8 @@ import { studyGuideDownload } from "@/lib/study/study.functions";
 import { studyMakeCards, studyMakeMcq } from "@/lib/study/study-practice.functions";
 import { StudyPracticeBody, type PracticeView } from "./StudyPracticePanel";
 import {
-  PRACTICE_NOTE,
   cardStylesFor,
+  practiceNote,
   questionForUzyra,
   practiceTitle,
   type CardStyle,
@@ -117,7 +117,13 @@ export function StudyPage({
   useEffect(() => {
     readyRef.current = onReady;
   });
-  const { lesson, guide, preview } = data;
+  const { lesson, guide: stored, preview } = data;
+  // A learner who learns through English reads the English copy of the page when it has one.
+  const guide = useMemo(
+    () =>
+      learner === "en" && stored.content_en ? { ...stored, content: stored.content_en } : stored,
+    [learner, stored],
+  );
   const wide = useWide(900);
   const [tab, setTab] = useState<"guide" | "rita">("guide");
   useEffect(() => {
@@ -128,7 +134,10 @@ export function StudyPage({
   const [current, setCurrent] = useState("");
   const [downloading, setDownloading] = useState(false);
   const downloadFn = useServerFn(studyGuideDownload);
-  const title = lesson.title_ar || lesson.title || guide.title;
+  // A page with an English copy also shows its own title to a learner who learns through English.
+  const title =
+    (learner === "en" && stored.content_en ? lesson.title : lesson.title_ar || lesson.title) ||
+    guide.title;
 
   const sections = useMemo(
     () =>
@@ -490,7 +499,7 @@ export function StudyPage({
   function replyPracticeSource(
     reply: ReplySelection,
   ): { quote: string; context: string } | undefined {
-    const checked = checkReplyQuote(reply.exact, reply.reply, MAX_TABLE_CHARS);
+    const checked = checkReplyQuote(reply.exact, reply.reply, MAX_TABLE_CHARS, learner);
     if (!checked.ok) {
       toast.message(checked.message);
       return undefined;
@@ -690,7 +699,7 @@ export function StudyPage({
     }
     if (reply && id === "meaning") {
       if (!replyActions(reply.exact).includes("meaning")) return;
-      const checked = checkReplyQuote(reply.exact, reply.reply);
+      const checked = checkReplyQuote(reply.exact, reply.reply, undefined, learner);
       if (!checked.ok) return void toast.message(checked.message);
       requests.stop();
       setPhrase({ text: reply.exact, context: checked.context.slice(0, MAX_CONTEXT_CHARS) });
@@ -839,7 +848,7 @@ export function StudyPage({
   }
 
   const windowTitle =
-    win?.content === "practice" && practiceView ? practiceTitle(practiceView) : BRAND_NAME;
+    win?.content === "practice" && practiceView ? practiceTitle(practiceView, learner) : BRAND_NAME;
 
   const guidePane = (
     <div className="flex h-full min-h-0 flex-col bg-[#f4f4f8]" dir={tl("rtl", "ltr")}>
@@ -1050,8 +1059,8 @@ export function StudyPage({
             }}
           >
             {win.content === "practice" && practiceView ? (
-              <div className="edith-premium st-practice-window" dir="rtl">
-                <p className="st-practice-window-note">{PRACTICE_NOTE}</p>
+              <div className="edith-premium st-practice-window" dir={tl("rtl", "ltr")}>
+                <p className="st-practice-window-note">{practiceNote(learner)}</p>
                 <StudyPracticeBody
                   key={practiceView.id}
                   view={practiceView}
@@ -1230,6 +1239,7 @@ export function StudyPage({
             phrase={phrase.text}
             context={phrase.context}
             compact
+            learning={lesson.language}
             onPlayingChange={phrasePlaying}
             onClose={closePhrase}
           />

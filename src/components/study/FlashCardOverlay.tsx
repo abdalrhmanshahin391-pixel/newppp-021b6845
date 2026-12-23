@@ -271,7 +271,7 @@ export function FlashCardOverlay({
 
 
   return (
-    <div className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-[#121117]/55 p-4 backdrop-blur-sm md:p-8">
+    <div className="fixed inset-0 z-[55] flex items-start justify-center overflow-y-auto bg-[#121117]/55 p-4 backdrop-blur-sm md:p-8">
       <div className="w-full max-w-5xl rounded-[34px] bg-white p-5 md:p-8">
         {/* header */}
         <div className="flex flex-wrap items-center justify-between gap-3">

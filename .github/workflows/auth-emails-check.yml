@@ -1,0 +1,49 @@
+name: Account emails
+on:
+  pull_request:
+    paths:
+      - "src/lib/email-templates/**"
+      - "src/routes/lovable/email/**"
+      - "src/lib/site.ts"
+      - "scripts/render-auth-emails.tsx"
+      - "scripts/check-auth-emails.mjs"
+      - ".github/workflows/auth-emails-check.yml"
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "src/lib/email-templates/**"
+      - "src/routes/lovable/email/**"
+      - "scripts/render-auth-emails.tsx"
+      - "scripts/check-auth-emails.mjs"
+      - ".github/workflows/auth-emails-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  emails:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Site name and domain
+        run: bun test src/lib/site.test.ts
+      - name: Six emails render with the Uzywa name, logo, link and sender
+        run: bun scripts/render-auth-emails.tsx
+      - name: Types
+        run: bunx tsc --noEmit
+      - name: Pictures, phone and laptop
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-auth-emails.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: auth-emails-preview
+          path: output/auth-emails/*.png
+          if-no-files-found: ignore

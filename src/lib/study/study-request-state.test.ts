@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {
   REFUSED_MESSAGE,
+  refusedMessage,
   ackStep,
   isLive,
   ritaEventStep,
@@ -20,13 +21,16 @@ const request = (state: RequestState, channel: "voice" | "text" = "voice"): Acti
 const ack = (state: string, id = "r1") => ({ type: "rita-study-ack", request_id: id, state });
 
 test("ST-U09: Uzywa's acknowledgement moves the current request on", () => {
+  // Outside a browser the site's language reads as English; the Arabic line stays the same.
+  assert.notEqual(refusedMessage(), "");
+  assert.match(REFUSED_MESSAGE, /يوزيوا ما قدرت تجاوب/);
   assert.deepEqual(ackStep(request("sent"), ack("started")), {
     state: "started",
     timer: "first_audio",
   });
   assert.deepEqual(ackStep(request("sent"), ack("failed")), {
     state: "failed",
-    message: REFUSED_MESSAGE,
+    message: refusedMessage(),
     timer: "clear",
   });
   assert.deepEqual(ackStep(request("started"), ack("cancelled")), {

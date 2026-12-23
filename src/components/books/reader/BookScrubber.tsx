@@ -9,6 +9,7 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
 import { thumbHashToDataURL } from "thumbhash";
 import type { BookManifest } from "@/lib/book-reader-data";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { linksMissing, signPagePaths } from "@/lib/book-reader-data";
 import {
   base64ToBytes,
@@ -51,6 +52,8 @@ export function BookScrubber({
   marks = [],
   pulse = 0,
 }: Props) {
+  const ui = useUiLanguage();
+  const pageOf = (n: number) => (ui === "ar" ? `صفحة ${n} من ${total}` : `Page ${n} of ${total}`);
   // The milestone pulse: a soft 400 ms swell of the line (not with reduced motion).
   const [pulsing, setPulsing] = useState(false);
   useEffect(() => {
@@ -207,11 +210,11 @@ export function BookScrubber({
         className="bkr-scrub-hit"
         role="slider"
         tabIndex={0}
-        aria-label="وين وصلت بالكتاب"
+        aria-label={ui === "ar" ? "وين وصلت بالكتاب" : "How far you are in the book"}
         aria-valuemin={1}
         aria-valuemax={total}
         aria-valuenow={page}
-        aria-valuetext={`صفحة ${page} من ${total}`}
+        aria-valuetext={pageOf(page)}
         aria-orientation="horizontal"
         onPointerDown={onDown}
         onPointerMove={onMove}
@@ -267,9 +270,7 @@ export function BookScrubber({
             </div>
           )}
           <p className="bkr-scrub-label">
-            <span>
-              صفحة {atPage} من {total}
-            </span>
+            <span>{pageOf(atPage)}</span>
             {chapter && (
               <>
                 <span className="bkr-scrub-dot" aria-hidden="true">
@@ -282,7 +283,7 @@ export function BookScrubber({
         </div>
       )}
       <p className="sr-only" aria-live="polite">
-        {dragging && atPage ? `صفحة ${atPage}` : ""}
+        {dragging && atPage ? (ui === "ar" ? `صفحة ${atPage}` : `Page ${atPage}`) : ""}
       </p>
     </div>
   );

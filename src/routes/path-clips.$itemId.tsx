@@ -4,9 +4,12 @@ import { PathClipsPage } from "@/components/rita-lessons/clips-page/PathClipsPag
 
 // A film & GIF stop of the lesson path, on a page of its own.
 export const Route = createFileRoute("/path-clips/$itemId")({
-  head: () => ({
-    meta: [{ title: "أفلام وGIF — Uzywa" }, { name: "robots", content: "noindex" }],
-  }),
+  // The tab's title in the site's language: the root's bootstrap says which (cookie «ysmu-lang»).
+  head: ({ matches }) => {
+    const site = matches[0]?.loaderData as { language?: string } | undefined;
+    const title = site?.language === "ar" ? "أفلام وGIF — Uzywa" : "Clips & GIFs — Uzywa";
+    return { meta: [{ title }, { name: "robots", content: "noindex" }] };
+  },
   component: ClipsRoute,
 });
 

@@ -190,7 +190,7 @@ export function StudyPlayer({
   if (!open) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-white">
+    <div className="fixed inset-0 z-[55] flex flex-col bg-white">
       {/* top bar */}
       <div className="flex items-center gap-3 px-4 pt-4 md:px-8 md:pt-6">
         <button
@@ -380,14 +380,14 @@ export function StudyPlayer({
               <button
                 type="button"
                 onClick={() => grade(false)}
-                className="flex h-14 items-center gap-2 rounded-lg border-2 border-[#121117] bg-[#b3213f] px-6 text-[15px] font-semibold text-white transition-all duration-100 hover:opacity-90 active:scale-95 touch-manipulation select-none"
+                className="flex h-14 items-center gap-2 rounded-lg border-2 border-[#121117] bg-[#b3213f] px-5 sm:px-6 text-[15px] font-semibold text-white transition-all duration-100 hover:opacity-90 active:scale-95 touch-manipulation select-none"
               >
                 <RotateCcw size={16} /> Again
               </button>
               <button
                 type="button"
                 onClick={() => grade(true)}
-                className="rita-pill flex h-14 items-center gap-2 px-7 text-[15px] font-semibold transition-all duration-100 active:scale-95 touch-manipulation select-none"
+                className="rita-pill flex h-14 items-center gap-2 whitespace-nowrap px-5 sm:px-7 text-[15px] font-semibold transition-all duration-100 active:scale-95 touch-manipulation select-none"
               >
                 <Check size={17} /> Got it
               </button>

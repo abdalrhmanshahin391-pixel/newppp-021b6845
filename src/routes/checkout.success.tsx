@@ -5,6 +5,7 @@ import { ArrowRight, CheckCircle2, Loader2 } from "lucide-react";
 import { ProHeader } from "@/components/home/procreate/ProHeader";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { useAuth } from "@/hooks/useAuth";
+import { useBookStore } from "@/hooks/useBookStore";
 import { SUPPORT_EMAIL } from "@/lib/legal-content";
 
 import { activatePlanAfterCheckout } from "@/lib/plans.functions";
@@ -32,22 +33,45 @@ export const Route = createFileRoute("/checkout/success")({
     pack: search.pack === "1" || search.pack === 1 || search.pack === true,
     // Extra call time (call_time_packs).
     time: search.time === "1" || search.time === 1 || search.time === true,
+    // One of Uzywa's own books (book_products): its slug.
+    book:
+      typeof search.book === "string" && /^[a-z0-9_]{3,40}$/.test(search.book) ? search.book : "",
   }),
   component: SuccessPage,
 });
 
 function SuccessPage() {
-  const { plan: slug, free: isFree, pack: isPack, time: isTime } = Route.useSearch();
+  const { plan: slug, free: isFree, pack: isPack, time: isTime, book } = Route.useSearch();
   const { user } = useAuth();
   const qc = useQueryClient();
   const [polling, setPolling] = useState(true);
   const [granted, setGranted] = useState(false);
+
+  // A book: the payment's notification opens it, usually within seconds. Read the section again
+  // until it says the book is this learner's.
+  const store = useBookStore(Boolean(book && user));
+  const bought = store.items.find(({ offer }) => offer.slug === book && offer.owned)?.offer ?? null;
+  const rereadStore = store.refetch;
+  useEffect(() => {
+    if (!book || !user || bought) return;
+    let left = 15;
+    const timer = setInterval(() => {
+      left -= 1;
+      if (left <= 0) {
+        clearInterval(timer);
+        setPolling(false);
+      } else void rereadStore();
+    }, 2000);
+    return () => clearInterval(timer);
+  }, [book, user, bought, rereadStore]);
 
   useEffect(() => {
     if (!user) {
       setPolling(false);
       return;
     }
+    // A book is followed above; no plan changes.
+    if (book) return;
     let cancelled = false;
 
     // Immediately trigger server plan activation so the user doesn't have to wait on webhooks
@@ -106,7 +130,7 @@ function SuccessPage() {
     return () => {
       cancelled = true;
     };
-  }, [user, slug]);
+  }, [user, slug, book]);
 
   return (
     <div
@@ -129,7 +153,36 @@ function SuccessPage() {
         </p>
 
         <div className="mt-9 rounded-[28px] border border-white/10 bg-[#0b0b0f] p-7 text-left">
-          {polling && !granted ? (
+          {book ? (
+            <div className="grid gap-4">
+              <p
+                className="flex items-center gap-3 text-[15.5px] font-semibold text-white"
+                role="status"
+              >
+                {!bought && polling && <Loader2 className="h-4 w-4 animate-spin" />}
+                {bought
+                  ? "Your book is ready. It's yours to keep."
+                  : polling
+                    ? "Opening your book…"
+                    : "Your payment went through. The book can take a minute to open; you'll find it in the library."}
+              </p>
+              {bought ? (
+                <Link
+                  to="/books/$bookId/read"
+                  params={{ bookId: bought.bookId }}
+                  className="rita-btn rita-btn-primary gap-2 self-start"
+                >
+                  Read it now <ArrowRight className="h-4 w-4" />
+                </Link>
+              ) : (
+                !polling && (
+                  <Link to="/books" className="rita-btn rita-btn-secondary gap-2 self-start">
+                    Library <ArrowRight className="h-4 w-4" />
+                  </Link>
+                )
+              )}
+            </div>
+          ) : polling && !granted ? (
             <p className="flex items-center gap-3 text-[15px] font-semibold text-white/50">
               <Loader2 className="h-4 w-4 animate-spin" /> Activating your plan…
             </p>
@@ -152,7 +205,11 @@ function SuccessPage() {
                 Your payment went through. The plan can take a few seconds to appear — refresh this
                 page in a moment, or open your account.
               </p>
-              <Link to="/settings" search={{ section: "plan" }} className="rita-btn rita-btn-secondary gap-2 self-start">
+              <Link
+                to="/settings"
+                search={{ section: "plan" }}
+                className="rita-btn rita-btn-secondary gap-2 self-start"
+              >
                 My plan <ArrowRight className="h-4 w-4" />
               </Link>
             </div>

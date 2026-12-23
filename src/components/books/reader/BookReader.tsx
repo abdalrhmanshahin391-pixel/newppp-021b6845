@@ -13,6 +13,7 @@ import {
 } from "@tanstack/react-query";
 import { Group, Panel, Separator } from "react-resizable-panels";
 import {
+  ArrowLeft,
   ArrowRight,
   Bookmark,
   ChevronLeft,
@@ -51,8 +52,9 @@ import {
 } from "@/components/rita-study/voice-lines";
 import {
   KIND_LABEL,
-  LANGUAGE_NAMES,
+  KIND_LABEL_EN,
   actionItem,
+  explainsInLine,
   languageFromId,
   languageItems,
   type RadialItem,
@@ -108,7 +110,7 @@ import {
 } from "@/lib/books-study.functions";
 import {
   HIGHLIGHT_COLORS,
-  HIGHLIGHT_COLOR_NAMES,
+  highlightColorName,
   highlightErrorText,
   highlightProblem,
   isHighlightColor,
@@ -136,7 +138,7 @@ import { rangeOffsets } from "./highlight-layer";
 import { BookScrubber } from "./BookScrubber";
 import { BookPanel } from "./BookPanel";
 import { PageHelpPills } from "./PageHelpPills";
-import { BOOK_TOOLS, TRANSLATE_ITEM, bookActions, bookRingItems } from "./book-ring";
+import { BOOK_TOOLS, bookActions, bookRingItems, translateItem } from "./book-ring";
 import { BookRitaColumn, type BookAnswer } from "./BookRitaColumn";
 import { useTurnGestures } from "./useTurnGestures";
 import type { MyBookSource } from "@/components/books/mine/my-book-source";
@@ -145,6 +147,10 @@ import "@/components/rita-study/study-meaning.css";
 import "./book-reader.css";
 import { readSplit, SPLIT_KEY, useWide } from "./reader-layout";
 import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { useUiLanguage } from "@/components/language/useUiLanguage";
+
+type Ui = "en" | "ar";
+const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
 
 /** Per browser: how the page fits ("page": all of it in view; "width": the pane's width). */
 const FIT_KEY = "uzyra-book-fit";
@@ -306,6 +312,7 @@ function wordsQuery(bookId: string, page: number, source?: MyBookSource | null) 
 }
 
 const BOOK_PRACTICE_NOTE = "من الجزء اللي حدّدته · بتضل هون طول ما الكتاب مفتوح";
+const BOOK_PRACTICE_NOTE_EN = "From the part you selected · stays here while the book is open";
 
 /**
  * What the reader selected: on the page, or (with `reply`) in one of Uzywa's answers, whose whole
@@ -360,6 +367,10 @@ export function BookReader({
   source?: MyBookSource | null;
 }) {
   const onDevice = source?.kind === "mine" ? source : null;
+  const ui = useUiLanguage();
+  const t = (en: string, ar: string) => text(ui, en, ar);
+  const uiDir = ui === "ar" ? "rtl" : "ltr";
+  const BackIcon = ui === "ar" ? ArrowRight : ArrowLeft;
   const wide = useWide(900);
   const navigate = useNavigate();
   const queryClient = useQueryClient();
@@ -843,7 +854,7 @@ export function BookReader({
       (saved) => setHighlights((list) => list.map((h) => (h.id === shown.id ? saved : h))),
       (error: unknown) => {
         queryClient.setQueryData(highlightKey, before);
-        say(highlightErrorText(error instanceof Error ? error.message : undefined));
+        say(highlightErrorText(error instanceof Error ? error.message : undefined, ui));
       },
     );
   }
@@ -863,7 +874,7 @@ export function BookReader({
     );
     highlightStore.update(id, patch).catch((error: unknown) => {
       queryClient.setQueryData(highlightKey, before);
-      say(highlightErrorText(error instanceof Error ? error.message : undefined));
+      say(highlightErrorText(error instanceof Error ? error.message : undefined, ui));
     });
   }
 
@@ -874,24 +885,29 @@ export function BookReader({
     setHighlights((list) => list.filter((h) => !ids.includes(h.id)));
     highlightStore.remove(ids).then(
       () =>
-        say(gone.length === 1 ? "انشال التظليل" : `انشالت ${gone.length} تظليلات`, [
-          "تراجع",
-          () => {
-            for (const h of gone)
-              saveHighlight({
-                page: h.page,
-                start: h.start,
-                end: h.end,
-                quote: h.quote,
-                color: h.color,
-                note: h.note,
-                replace: [],
-              });
-          },
-        ]),
+        say(
+          gone.length === 1
+            ? t("Highlight removed", "انشال التظليل")
+            : t(`${gone.length} highlights removed`, `انشالت ${gone.length} تظليلات`),
+          [
+            t("Undo", "تراجع"),
+            () => {
+              for (const h of gone)
+                saveHighlight({
+                  page: h.page,
+                  start: h.start,
+                  end: h.end,
+                  quote: h.quote,
+                  color: h.color,
+                  note: h.note,
+                  replace: [],
+                });
+            },
+          ],
+        ),
       () => {
         queryClient.setQueryData(highlightKey, before);
-        say("ما زبط المسح. تأكد من النت.");
+        say(t("It wasn't removed. Check your connection.", "ما زبط المسح. تأكد من النت."));
       },
     );
   }
@@ -914,7 +930,7 @@ export function BookReader({
       clearPicked();
       return;
     }
-    const problem = highlightProblem(plan.start, plan.end, quote);
+    const problem = highlightProblem(plan.start, plan.end, quote, ui);
     if (problem) {
       say(problem);
       return;
@@ -1001,7 +1017,7 @@ export function BookReader({
     const entry: Answer = {
       id,
       action,
-      label: action === "translate" ? TRANSLATE_ITEM.label : actionItem(action).label,
+      label: action === "translate" ? translateItem(ui).label : actionItem(action, ui).label,
       quote: quote.length > 160 ? `${quote.slice(0, 157)}…` : quote,
       page: onPage,
       state: "loading",
@@ -1032,7 +1048,10 @@ export function BookReader({
         settle({ state: "done", text: result.text });
       } else settle({ state: "failed", text: result.message });
     } catch {
-      settle({ state: "failed", text: "ما زبطت هالمرة. جرّب مرة ثانية." });
+      settle({
+        state: "failed",
+        text: t("That didn't work this time. Try again.", "ما زبطت هالمرة. جرّب مرة ثانية."),
+      });
     }
   }
 
@@ -1162,7 +1181,10 @@ export function BookReader({
             view && {
               ...view,
               status: "error",
-              message: "ما زبطت هالمرة. جرّب مرة ثانية.",
+              message: t(
+                "That didn't work this time. Try again.",
+                "ما زبطت هالمرة. جرّب مرة ثانية.",
+              ),
               code: "failed",
             },
         );
@@ -1214,41 +1236,41 @@ export function BookReader({
   const highlightItem: RadialItem = {
     id: "highlight",
     more: true,
-    label: "ظلّل",
+    label: t("Highlight", "ظلّل"),
     Icon: Highlighter,
     color: HIGHLIGHT_RIMS.yellow,
     disabled: !picked || Boolean(picked.reply) || !pickedAt || highlightsMissing,
     disabledReason: highlightsMissing
-      ? "التظليل بيشتغل بعد تحديث قاعدة البيانات"
+      ? t("Highlighting isn't available yet", "التظليل بيشتغل بعد تحديث قاعدة البيانات")
       : picked?.reply
-        ? "التظليل لكلام الكتاب بس"
-        : "حدّد كلمة أو جملة من الصفحة",
+        ? t("Only the book's own words can be highlighted", "التظليل لكلام الكتاب بس")
+        : t("Select a word or a sentence on the page", "حدّد كلمة أو جملة من الصفحة"),
   };
   const highlightRing: RadialItem[] = [
     ...HIGHLIGHT_COLORS.map((c) => ({
       id: `hl:${c}`,
-      label: HIGHLIGHT_COLOR_NAMES[c],
+      label: highlightColorName(c, ui),
       Icon: Highlighter,
       color: HIGHLIGHT_RIMS[c],
       checked: pickedPlan?.inside ? pickedPlan.inside.color === c : undefined,
     })),
-    { id: "hl:note", label: "ملاحظة", Icon: StickyNote, color: "156 193 255" },
+    { id: "hl:note", label: t("Note", "ملاحظة"), Icon: StickyNote, color: "156 193 255" },
     {
       id: "hl:clear",
-      label: "امسح",
+      label: t("Remove", "امسح"),
       Icon: Eraser,
       color: "156 193 255",
       disabled: !pickedTouches.length,
-      disabledReason: "ما في تظليل بالجزء اللي حدّدته",
+      disabledReason: t("No highlight in the part you selected", "ما في تظليل بالجزء اللي حدّدته"),
     },
-    { id: "hl:back", label: "رجوع", Icon: Undo2, color: "156 193 255" },
+    { id: "hl:back", label: t("Back", "رجوع"), Icon: Undo2, color: "156 193 255" },
   ];
   const items: RadialItem[] =
     ringMode === "highlight"
       ? highlightRing
       : ringMode === "language"
         ? languageItems(explanation.value)
-        : [...bookRingItems({ picked, making: Boolean(making) }), highlightItem];
+        : [...bookRingItems({ picked, making: Boolean(making), ui }), highlightItem];
 
   const busy = answers.some((a) => a.state === "loading") || Boolean(making);
   const orbState: OrbState = busy ? "busy" : picked ? "armed" : "idle";
@@ -1351,22 +1373,38 @@ export function BookReader({
       ).then(
         () => {
           if (quiet) return;
-          say(on ? `انحفظت صفحة ${n}` : `انشالت علامة صفحة ${n}`, [
-            "تراجع",
-            () => toggleMark(n, !on, true),
-          ]);
+          const ar = ui === "ar";
+          say(
+            on
+              ? ar
+                ? `انحفظت صفحة ${n}`
+                : `Page ${n} bookmarked`
+              : ar
+                ? `انشالت علامة صفحة ${n}`
+                : `Bookmark on page ${n} removed`,
+            [ar ? "تراجع" : "Undo", () => toggleMark(n, !on, true)],
+          );
         },
         () => {
           queryClient.setQueryData(key, before);
-          say("ما زبطت العلامة. تأكد من النت.");
+          say(
+            ui === "ar"
+              ? "ما زبطت العلامة. تأكد من النت."
+              : "The bookmark wasn't saved. Check your connection.",
+          );
         },
       );
     },
-    [book.id, onDevice, queryClient, say],
+    [book.id, onDevice, queryClient, say, ui],
   );
   // Back where you stopped: «رجعتك لصفحة 87 · من الأول», for 4 s.
   useEffect(() => {
-    if (resumed && startPage > 1) say(`رجعتك لصفحة ${startPage}`, ["من الأول", () => go(1)], 4000);
+    if (resumed && startPage > 1)
+      say(
+        t(`Back to page ${startPage}`, `رجعتك لصفحة ${startPage}`),
+        [t("From the start", "من الأول"), () => go(1)],
+        4000,
+      );
     // Once, when the reader opens.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -1394,8 +1432,9 @@ export function BookReader({
       /* not kept */
     }
     setPulse((n) => n + 1);
-    if (now === 100) say("خلّصت الكتاب 🎉", undefined, 4000);
-  }, [book.id, page, total, say]);
+    if (now === 100)
+      say(ui === "ar" ? "خلّصت الكتاب 🎉" : "You finished the book 🎉", undefined, 4000);
+  }, [book.id, page, total, say, ui]);
 
   // ---- «ترجم الصفحة»: the whole page in Arabic (10 Emith requests, kept on this device) ---------
   const translateFn = useEmithServerFn(bookTranslatePage);
@@ -1441,7 +1480,13 @@ export function BookReader({
     try {
       result = await request;
     } catch {
-      result = { ok: false, message: "ما زبطت الترجمة. تأكد من النت وجرّب مرة ثانية." };
+      result = {
+        ok: false,
+        message: t(
+          "The translation didn't work. Check your connection and try again.",
+          "ما زبطت الترجمة. تأكد من النت وجرّب مرة ثانية.",
+        ),
+      };
     }
     // The reader moved on: the page stays kept for when they come back.
     if (pageNow.current !== onPage) return;
@@ -1466,7 +1511,12 @@ export function BookReader({
     );
     if (done && !replace) {
       if (!wide) setTab("rita");
-      if (done.state === "done") say("شرح هالصفحة موجود بعمود يوزيوا.", undefined, 3000);
+      if (done.state === "done")
+        say(
+          t("This page's explanation is in Uzywa's column.", "شرح هالصفحة موجود بعمود يوزيوا."),
+          undefined,
+          3000,
+        );
       return;
     }
     const id = crypto.randomUUID();
@@ -1474,8 +1524,8 @@ export function BookReader({
     const entry: Answer = {
       id,
       action: "explain_page",
-      label: "فهّمني الصفحة",
-      quote: opening || `صفحة ${onPage}`,
+      label: t("Explain the page", "فهّمني الصفحة"),
+      quote: opening || t(`Page ${onPage}`, `صفحة ${onPage}`),
       page: onPage,
       state: "loading",
       text: "",
@@ -1502,7 +1552,10 @@ export function BookReader({
           : { state: "failed", text: result.message },
       );
     } catch {
-      settle({ state: "failed", text: "ما زبطت هالمرة. جرّب مرة ثانية." });
+      settle({
+        state: "failed",
+        text: t("That didn't work this time. Try again.", "ما زبطت هالمرة. جرّب مرة ثانية."),
+      });
     }
   }
   const explainingHere = answers.some(
@@ -1553,8 +1606,8 @@ export function BookReader({
   const leftLabel = useMemo(() => {
     if (!manifest?.outline.length) return null;
     const end = nextChapterStart(manifest.outline, page, total);
-    return minutesLeftLabel(end - page, secondsPerPage(pace), end > total);
-  }, [manifest, page, total, pace]);
+    return minutesLeftLabel(end - page, secondsPerPage(pace), end > total, ui);
+  }, [manifest, page, total, pace, ui]);
 
   function submitJump(event: FormEvent) {
     event.preventDefault();
@@ -1563,15 +1616,16 @@ export function BookReader({
 
   const failed = current.isError
     ? current.error instanceof Error && current.error.message === "missing_page"
-      ? "هاي الصفحة لسا مش جاهزة."
-      : "ما قدرت أفتح الصفحة. تأكد من النت."
+      ? t("This page isn't ready yet.", "هاي الصفحة لسا مش جاهزة.")
+      : t("I couldn't open the page. Check your connection.", "ما قدرت أفتح الصفحة. تأكد من النت.")
     : "";
 
-  const fitLabel = fit === "page" ? "على قدّ العرض" : "الصفحة كاملة";
+  const fitLabel =
+    fit === "page" ? t("Fit to width", "على قدّ العرض") : t("Whole page", "الصفحة كاملة");
   const PrevIcon = rtlBook ? ChevronRight : ChevronLeft;
   const NextIcon = rtlBook ? ChevronLeft : ChevronRight;
   const bookPane = (
-    <div className="bkr-pane" dir="rtl">
+    <div className="bkr-pane" dir={uiDir}>
       <BookScrubber
         bookId={book.id}
         userId={userId}
@@ -1647,12 +1701,19 @@ export function BookReader({
         {tip && view?.hasText && !scrubbing && !(arabicHere && showArabic) && (
           <div className="bkr-tip" role="note">
             <p>
-              حدّد أي كلمة أو جملة بإصبعك أو بالماوس، وبعدين اكبس على الدائرة.
-              {touchy && " اسحب الصفحة أو اكبس على طرفها لتقلب."}
+              {t(
+                "Select any word or sentence with your finger or the mouse, then tap the circle.",
+                "حدّد أي كلمة أو جملة بإصبعك أو بالماوس، وبعدين اكبس على الدائرة.",
+              )}
+              {touchy &&
+                t(
+                  " Swipe the page or tap its edge to turn it.",
+                  " اسحب الصفحة أو اكبس على طرفها لتقلب.",
+                )}
             </p>
             <button
               type="button"
-              aria-label="سكّر التلميح"
+              aria-label={t("Close the tip", "سكّر التلميح")}
               onClick={() => {
                 setTip(false);
                 writeStore(TIP_KEY, "1");
@@ -1663,7 +1724,7 @@ export function BookReader({
           </div>
         )}
       </div>
-      <nav className="bkr-bar" aria-label="الصفحات">
+      <nav className="bkr-bar" aria-label={t("Pages", "الصفحات")}>
         <div className="bkr-dock">
           <div className="bkr-turn" dir={rtlBook ? "rtl" : "ltr"}>
             <button
@@ -1671,17 +1732,17 @@ export function BookReader({
               className="bkr-btn"
               disabled={page <= 1}
               onClick={() => go(page - 1)}
-              aria-label="الصفحة السابقة"
+              aria-label={t("Previous page", "الصفحة السابقة")}
             >
               <PrevIcon size={18} aria-hidden="true" />
-              <span className="bkr-label">السابقة</span>
+              <span className="bkr-label">{t("Previous", "السابقة")}</span>
             </button>
-            <form onSubmit={submitJump} className="bkr-jump" dir="rtl">
+            <form onSubmit={submitJump} className="bkr-jump" dir={ui === "ar" ? "rtl" : "ltr"}>
               <label className="sr-only" htmlFor="bkr-page">
-                رقم الصفحة
+                {t("Page number", "رقم الصفحة")}
               </label>
               <span className="bkr-label" aria-hidden="true">
-                صفحة
+                {t("Page", "صفحة")}
               </span>
               <input
                 id="bkr-page"
@@ -1692,7 +1753,7 @@ export function BookReader({
                 onFocus={(event) => event.target.select()}
                 onBlur={() => setJump(String(page))}
               />
-              <span>من {total}</span>
+              <span>{t(`of ${total}`, `من ${total}`)}</span>
               {leftLabel && <span className="bkr-left">· {leftLabel}</span>}
             </form>
             <button
@@ -1700,13 +1761,13 @@ export function BookReader({
               className="bkr-btn is-primary"
               disabled={page >= total}
               onClick={() => go(page + 1)}
-              aria-label="الصفحة التالية"
+              aria-label={t("Next page", "الصفحة التالية")}
             >
-              <span className="bkr-label">التالية</span>
+              <span className="bkr-label">{t("Next", "التالية")}</span>
               <NextIcon size={18} aria-hidden="true" />
             </button>
           </div>
-          <div className="bkr-tools" role="group" aria-label="أدوات الصفحة">
+          <div className="bkr-tools" role="group" aria-label={t("Page tools", "أدوات الصفحة")}>
             <BookPanel
               bookId={book.id}
               userId={userId}
@@ -1729,8 +1790,16 @@ export function BookReader({
                 type="button"
                 className={`bkr-icon${marked ? " is-on" : ""}`}
                 aria-pressed={marked}
-                aria-label={marked ? `شيل علامة صفحة ${page}` : `علّم صفحة ${page}`}
-                title={marked ? "شيل العلامة" : "علّم هالصفحة"}
+                aria-label={
+                  marked
+                    ? t(`Remove the bookmark on page ${page}`, `شيل علامة صفحة ${page}`)
+                    : t(`Bookmark page ${page}`, `علّم صفحة ${page}`)
+                }
+                title={
+                  marked
+                    ? t("Remove the bookmark", "شيل العلامة")
+                    : t("Bookmark this page", "علّم هالصفحة")
+                }
                 onClick={() => toggleMark(page, !marked)}
               >
                 <Bookmark size={17} aria-hidden="true" fill={marked ? "currentColor" : "none"} />
@@ -1757,8 +1826,8 @@ export function BookReader({
             <button
               type="button"
               className="bkr-icon"
-              aria-label="صغّر"
-              title="صغّر"
+              aria-label={t("Zoom out", "صغّر")}
+              title={t("Zoom out", "صغّر")}
               disabled={zoom === 0}
               onClick={() => setZoom((z) => Math.max(0, z - 1))}
             >
@@ -1767,8 +1836,8 @@ export function BookReader({
             <button
               type="button"
               className="bkr-icon"
-              aria-label="كبّر"
-              title="كبّر"
+              aria-label={t("Zoom in", "كبّر")}
+              title={t("Zoom in", "كبّر")}
               disabled={zoom === ZOOMS.length - 1}
               onClick={() => setZoom((z) => Math.min(ZOOMS.length - 1, z + 1))}
             >
@@ -1780,12 +1849,15 @@ export function BookReader({
     </div>
   );
 
-  const hint = "حدّد كلمة أو جملة من الصفحة، وبعدين اكبس على الدائرة.";
+  const hint = t(
+    "Select a word or a sentence on the page, then tap the circle.",
+    "حدّد كلمة أو جملة من الصفحة، وبعدين اكبس على الدائرة.",
+  );
   const ritaPane = (
     <div
       ref={setRitaBox}
       className="st-reply-pane relative flex h-full min-h-0 flex-col bg-white"
-      dir="rtl"
+      dir={uiDir}
     >
       <BookRitaColumn
         answers={answers}
@@ -1802,19 +1874,28 @@ export function BookReader({
 
   const meta = useMemo(
     () =>
-      [`صفحة ${picked?.page ?? page}`, kind ? KIND_LABEL[kind] : ""].filter(Boolean).join(" · "),
-    [kind, page, picked?.page],
+      [
+        ui === "ar" ? `صفحة ${picked?.page ?? page}` : `Page ${picked?.page ?? page}`,
+        kind ? (ui === "ar" ? KIND_LABEL : KIND_LABEL_EN)[kind] : "",
+      ]
+        .filter(Boolean)
+        .join(" · "),
+    [kind, page, picked?.page, ui],
   );
 
   return (
     <div
       className="edith-premium bkr-shell flex h-[100dvh] flex-col bg-white text-[var(--pp-ink)]"
-      dir="rtl"
+      dir={uiDir}
     >
       <header className="st-top">
-        <Link to="/books" className="st-top-btn" aria-label="رجوع للمكتبة">
-          <ArrowRight size={15} aria-hidden="true" />
-          <span className="hidden sm:inline">المكتبة</span>
+        <Link
+          to="/books"
+          className="st-top-btn"
+          aria-label={t("Back to the library", "رجوع للمكتبة")}
+        >
+          <BackIcon size={15} aria-hidden="true" />
+          <span className="hidden sm:inline">{t("Library", "المكتبة")}</span>
         </Link>
         <h1 className="sr-only">{book.title}</h1>
         {/* The design makes every h1 a 48px display title, so the visible name is a small line. */}
@@ -1823,7 +1904,9 @@ export function BookReader({
         </p>
         {practiceView && (
           <button type="button" className="st-top-btn is-soft !h-11" onClick={openWindow}>
-            {making ? "جاري تجهيز التدريب…" : "آخر تدريب"}
+            {making
+              ? t("Getting the practice ready…", "جاري تجهيز التدريب…")
+              : t("Last practice", "آخر تدريب")}
           </button>
         )}
         <ReadRing page={page} total={total} />
@@ -1848,7 +1931,10 @@ export function BookReader({
             <Panel id="rita" defaultSize="40" minSize={300}>
               {ritaPane}
             </Panel>
-            <Separator className="st-divider" aria-label="غيّر عرض الكتاب ويوزيوا">
+            <Separator
+              className="st-divider"
+              aria-label={t("Resize the book and Uzywa", "غيّر عرض الكتاب ويوزيوا")}
+            >
               <span className="st-grip" aria-hidden="true" />
             </Separator>
             <Panel id="book" defaultSize="60" minSize={340}>
@@ -1857,11 +1943,15 @@ export function BookReader({
           </Group>
         ) : (
           <>
-            <div role="tablist" aria-label="الكتاب ويوزيوا" className="bkr-switch">
+            <div
+              role="tablist"
+              aria-label={t("The book and Uzywa", "الكتاب ويوزيوا")}
+              className="bkr-switch"
+            >
               {(
                 [
-                  ["book", "الكتاب"],
-                  ["rita", busy ? "يوزيوا بتكتب…" : "يوزيوا"],
+                  ["book", t("Book", "الكتاب")],
+                  ["rita", busy ? t("Uzywa is writing…", "يوزيوا بتكتب…") : t("Uzywa", "يوزيوا")],
                 ] as const
               ).map(([value, label]) => (
                 <button
@@ -1902,7 +1992,11 @@ export function BookReader({
           onHoldEnd={(x, y, from) => radial.current?.release(x, y, from)}
           moving={movingOrb}
           onStopMoving={() => setMovingOrb(false)}
-          label={picked ? "شو بدك نعمل بالتحديد؟" : "حدّد جزء من الصفحة"}
+          label={
+            picked
+              ? t("What should we do with your selection?", "شو بدك نعمل بالتحديد؟")
+              : t("Select part of the page", "حدّد جزء من الصفحة")
+          }
         />
         <RadialMenu
           ref={radial}
@@ -1919,12 +2013,13 @@ export function BookReader({
             ringMode !== "main" || !kind
               ? undefined
               : kind === "sentence" || kind === "rule" || kind === "multi_block"
-                ? "للمعنى والنطق، حدّد كلمة أو عبارة قصيرة."
+                ? t(
+                    "For meaning and pronunciation, select a word or a short phrase.",
+                    "للمعنى والنطق، حدّد كلمة أو عبارة قصيرة.",
+                  )
                 : undefined
           }
-          hint={
-            ringMode === "language" ? `يوزيوا بتشرح بـ: ${LANGUAGE_NAMES[explanation.value]}` : hint
-          }
+          hint={ringMode === "language" ? explainsInLine(explanation.value, ui) : hint}
           canReport={false}
           onLanguage={ringMode === "main" ? () => setRingMode("language") : undefined}
           busy={false}
@@ -1953,7 +2048,10 @@ export function BookReader({
             role="status"
             className="absolute inset-x-3 top-3 z-30 rounded-xl bg-[var(--pp-ink)] px-3 py-2 text-center text-[13px] text-white"
           >
-            حرّك الدائرة بالأسهم (Shift أسرع)، وEnter أو Esc لما تخلص.
+            {t(
+              "Move the circle with the arrow keys (Shift for faster), and press Enter or Esc when you're done.",
+              "حرّك الدائرة بالأسهم (Shift أسرع)، وEnter أو Esc لما تخلص.",
+            )}
           </p>
         )}
         {noteSheet && (
@@ -2008,20 +2106,22 @@ export function BookReader({
         )}
         {win && practiceView && (
           <FloatingWindow
-            title={practiceTitle(practiceView)}
+            title={practiceTitle(practiceView, ui)}
             variant="practice"
             place="book-practice"
             origin={win.at}
             shown={win.shown}
             revealSignal={win.reveal}
-            tabLabel="أظهر نافذة البطاقات"
+            tabLabel={t("Show the cards window", "أظهر نافذة البطاقات")}
             onHidden={() => {
               setWin((current) => current && { ...current, shown: false });
               orbButton.current?.focus({ preventScroll: true });
             }}
           >
-            <div className="edith-premium st-practice-window" dir="rtl">
-              <p className="st-practice-window-note">{BOOK_PRACTICE_NOTE}</p>
+            <div className="edith-premium st-practice-window" dir={uiDir}>
+              <p className="st-practice-window-note">
+                {ui === "ar" ? BOOK_PRACTICE_NOTE : BOOK_PRACTICE_NOTE_EN}
+              </p>
               <StudyPracticeBody
                 key={practiceView.id}
                 view={practiceView}
@@ -2040,7 +2140,7 @@ export function BookReader({
         )}
         {win && !win.shown && practiceView && (
           <WindowDots
-            title={practiceTitle(practiceView)}
+            title={practiceTitle(practiceView, ui)}
             onShow={() => setWin((current) => current && { ...current, shown: true })}
             onClose={() => setWin(null)}
           />

@@ -1,0 +1,205 @@
+@unit 61 | العقل والمشاعر | Mind and feelings
+
+@words W1 | عالم النفس | The inner world
+l'inconscient | اللاوعي | the unconscious | Les rêves viennent de l'inconscient. | تأتي الأحلام من اللاوعي. | Dreams come from the unconscious. | 🌙
+une émotion | عاطفة | emotion | La peur est une émotion utile. | الخوف عاطفة مفيدة. | Fear is a useful emotion. | 💓
+l'estime de soi | تقدير الذات | self-esteem | L'estime de soi se construit petit à petit. | يُبنى تقدير الذات شيئًا فشيئًا. | Self-esteem is built little by little. | 🪞
+un comportement | سلوك | behaviour | C'est un comportement étrange. | هذا سلوك غريب. | That's strange behaviour. | 🚶
+une phobie | رهاب | phobia | Il a une phobie des araignées. | عنده رهاب من العناكب. | He has a phobia of spiders. | 🕷️
+un souvenir d'enfance | ذكرى من الطفولة | childhood memory | Elle raconte un souvenir d'enfance. | تروي ذكرى من الطفولة. | She's telling a childhood memory. | 🧸
+la volonté | الإرادة | willpower | C'est la volonté qui lui manque. | ما ينقصه هو الإرادة. | It's willpower he lacks. | 💪
+ressentir | يشعر بـ | to feel | Tout le monde peut ressentir cela. | يمكن للجميع أن يشعروا بذلك. | Anyone can feel that. | 🌊
+surmonter | يتغلب على | to overcome | Elle a su surmonter sa peur. | عرفت كيف تتغلب على خوفها. | She managed to overcome her fear. | 🧗
+refouler | يكبت | to repress, to hold back | À force de refouler sa colère, il explose. | من كثرة كبت غضبه ينفجر. | He bottles up his anger until he explodes. | 🫙
+apaiser | يهدّئ | to soothe | La musique peut apaiser les esprits. | يمكن للموسيقى أن تهدئ النفوس. | Music can soothe people's minds. | 🎻
+introverti | انطوائي | introverted | Il est introverti, pas impoli. | هو انطوائي لا قليل الأدب. | He's introverted, not rude. | 🐚
+* Son {comportement} surprend ses collègues. | يفاجئ سلوكه زملاءه. | His behaviour surprises his colleagues.
+* Elle a {surmonté} beaucoup d'épreuves. | تغلبت على محن كثيرة. | She has overcome many hardships.
+* Avec de la {volonté}, tout devient possible. | بالإرادة يصير كل شيء ممكنًا. | With willpower, anything becomes possible.
+* Que {ressentez}-vous en ce moment ? | بماذا تشعرون الآن؟ | What are you feeling right now?
+* Ses paroles m'ont {apaisé}. | هدّأني كلامه. | His words calmed me.
+* La joie est une {émotion} contagieuse. | الفرح عاطفة معدية. | Joy is a contagious emotion.
+
+@lesson S1 | Aider un ami qui va mal | نساعد صديقًا حزينًا | Helping a friend who's struggling
+intro | نستمع من دون أن نحكم، ونختار كلمات لا تجرح، ونقترح مساعدة. | Listening without judging, choosing words that don't hurt and offering help.
+sum | Je suis là si tu as besoin. / Tu n'as pas à te justifier. / As-tu pensé à en parler à quelqu'un ? | Je suis là si tu as besoin. / Tu n'as pas à te justifier. / As-tu pensé à en parler à quelqu'un ?
+# Écouter sans juger | نستمع بلا حكم | Listening without judging
+rule | نفتح الباب: Tu as l'air soucieux. Tu veux qu'on en parle ? Prends ton temps. | Opening the door: Tu as l'air soucieux. Tu veux qu'on en parle ? Prends ton temps.
+rule | نتجنب: « Ce n'est rien », « Secoue-toi ». ونقول: Je comprends que ce soit dur. | Avoid “Ce n'est rien”, “Secoue-toi”. Say: Je comprends que ce soit dur.
+- avoir le cœur lourd | قلبه مثقل | to have a heavy heart
+- vider son sac | يفضفض (محكي) | to get it off one's chest
+- tenir le coup | يصمد | to hold up
+- se justifier | يبرر نفسه | to justify oneself
+- à ton rythme | على إيقاعك | at your own pace
+> Tu n'as pas à te justifier, je t'écoute. | لست مضطرًا أن تبرر، أنا أستمع إليك. | You don't have to justify yourself, I'm listening.
+> Ça m'a fait du bien de vider mon sac. | ارتحت حين فضفضت. | It did me good to get it off my chest.
+? Tu veux qu'on ___ parle ? | en / y / le | parler de cela: en. | parler de cela: en.
+? Je comprends que ce ___ difficile. | soit / est / sera | comprendre que + subjonctif (شعور). | comprendre que + subjonctif (a feeling).
+? Elle tient le ___, malgré tout. | coup / cou / bout | العبارة: tenir le coup. | The phrase: tenir le coup.
+? Ça fait du ___ de parler. | bien / bon / mieux | العبارة: faire du bien. | The phrase: faire du bien.
+? Tu n'as pas ___ t'excuser. | à / de / pour | ne pas avoir à = لست مضطرًا. | ne pas avoir à = not have to.
+? Il avait le cœur ___ en quittant la maison. | lourd / lourde / lourds | cœur مذكر: lourd. | cœur is masculine: lourd.
+# Proposer de l'aide | نقترح المساعدة | Offering help
+rule | نقترح ولا نفرض: As-tu pensé à… ? Et si je t'accompagnais ? | Suggest, don't impose: As-tu pensé à… ? Et si je t'accompagnais ?
+rule | نبقى حاضرين: N'hésite pas à m'appeler، même tard. | Staying available: N'hésite pas à m'appeler, même tard.
+- demander de l'aide | يطلب المساعدة | to ask for help
+- un psychologue | معالج نفسي | a psychologist
+- prendre des nouvelles | يطمئن على | to check in on
+- au jour le jour | يومًا بيوم | one day at a time
+> Et si je t'accompagnais chez le médecin ? | ما رأيك أن أرافقك إلى الطبيب؟ | What if I came to the doctor's with you?
+> Demander de l'aide, ce n'est pas être faible. | طلب المساعدة ليس ضعفًا. | Asking for help isn't being weak.
+? As-tu ___ à en parler à un psychologue ? | pensé / penser / pensée | as-tu + participe. | as-tu + participle.
+? N'hésite ___ à m'appeler. | pas / rien / aucun | العبارة: n'hésite pas à. | The phrase: n'hésite pas à.
+? Et si on ___ se promener ? | allait / ira / aille | اقتراح: et si + imparfait. | A suggestion: et si + imparfait.
+? Je passais juste ___ de tes nouvelles. | prendre / prends / pris | passer + مصدر. | passer + infinitive.
+? Avance au jour le ___. | jour / soir / temps | العبارة: au jour le jour. | The phrase: au jour le jour.
+? Je serai là ___ que tu auras besoin de moi. | tant / tout / quand | طالما: tant que. | As long as: tant que.
+
+@words W2 | الطباع والعلاقات | Character and relationships
+un tempérament | طبع | temperament | Elle a un tempérament calme. | طبعها هادئ. | She has a calm temperament. | 🍃
+une contrainte | قيد، ضغط | constraint | L'horaire est une contrainte. | الدوام قيد. | The timetable is a constraint. | ⛓️
+un épanchement | بوح | outpouring | Il regrette un épanchement trop rapide. | يندم على بوح متسرع. | He regrets opening up too fast. | 💧
+la méfiance | الحذر، الريبة | mistrust | La méfiance ruine l'amitié. | الريبة تدمر الصداقة. | Mistrust ruins friendship. | 🦊
+l'empathie | التعاطف | empathy | L'empathie s'apprend. | التعاطف يُتعلَّم. | Empathy can be learned. | 🫂
+un manque | نقص | lack | Il souffre d'un manque de sommeil. | يعاني من نقص في النوم. | He suffers from a lack of sleep. | 🕳️
+une illusion | وهم | illusion | Le bonheur parfait est une illusion. | السعادة الكاملة وهم. | Perfect happiness is an illusion. | 🎩
+se confier à | يبوح لـ | to confide in | Il n'ose pas se confier à son père. | لا يجرؤ أن يبوح لأبيه. | He doesn't dare confide in his father. | 🤫
+s'attacher à | يتعلق بـ | to become attached to | On finit par s'attacher à ce chien. | ينتهي بنا الأمر أن نتعلق بهذا الكلب. | You end up getting attached to that dog. | 🐕
+contrarier | يضايق | to upset, to annoy | Je ne voulais pas te contrarier. | لم أكن أريد أن أضايقك. | I didn't mean to upset you. | 😠
+têtu | عنيد | stubborn | Tu es têtu comme un âne ! | أنت عنيد كالحمار! | You're as stubborn as a mule! | 🐴
+lucide | واعٍ، واضح الرؤية | clear-sighted | Il reste lucide sur ses défauts. | يبقى واعيًا بعيوبه. | He's clear-sighted about his faults. | 💡
+* Elle s'est vite {attachée} à ses élèves. | تعلقت بسرعة بتلاميذها. | She quickly grew attached to her pupils.
+* Cette nouvelle l'a {contrarié}. | ضايقه هذا الخبر. | The news upset him.
+* Il manque d'{empathie}. | ينقصه التعاطف. | He lacks empathy.
+* Ne te fais pas d'{illusions}. | لا توهم نفسك. | Don't kid yourself.
+* Ma grand-mère était {têtue} et drôle. | كانت جدتي عنيدة ومضحكة. | My grandmother was stubborn and funny.
+* Son {tempérament} de feu est célèbre. | طبعه الناري مشهور. | His fiery temperament is well known.
+
+@lesson G1 | Le subjonctif : les cas fins | subjonctif: الحالات الدقيقة | The subjonctif: finer points
+intro | نفس الجملة، صيغتان، معنيان. متى نختار؟ | Same sentence, two moods, two meanings. How to choose?
+sum | le fait que، ce n'est pas que، que + subjonctif في أول الجملة. dire que / dire que + subj. = أمر. | le fait que, ce n'est pas que, que + subjonctif up front. dire que / dire que + subj. = an order.
+# Deux modes, deux sens | صيغتان ومعنيان | Two moods, two meanings
+rule | dire que + indicatif = خبر. dire que + subjonctif = أمر: Dis-lui qu'il vienne. | dire que + indicative = information. dire que + subjonctif = an order: Dis-lui qu'il vienne.
+rule | comprendre que: indicatif = يدرك، subjonctif = يتفهم: Je comprends que tu sois triste. | comprendre que: indicative = to realise, subjonctif = to sympathise: Je comprends que tu sois triste.
+rule | de sorte que: indicatif = نتيجة حصلت، subjonctif = هدف. | de sorte que: indicative = an actual result, subjonctif = an aim.
+- Dis-lui qu'il parte. | قل له أن يرحل. | Tell him to leave.
+- Dis-lui qu'il a gagné. | قل له إنه ربح. | Tell him he's won.
+- J'admets que tu aies raison. | أسلّم بأنك على حق. | I grant that you may be right.
+- J'ai compris qu'il mentait. | أدركت أنه يكذب. | I realised he was lying.
+> Je comprends que tu sois déçu, mais ne baisse pas les bras. | أتفهم أنك محبط، لكن لا تستسلم. | I understand that you're disappointed, but don't give up.
+> Écris au tableau de sorte que tout le monde puisse lire. | اكتب على اللوح بحيث يستطيع الجميع أن يقرؤوا. | Write on the board so that everyone can read it.
+? (ordre) Dites-leur qu'ils se ___ ! | taisent / taisaient / tairont | أمر: subjonctif. | An order: subjonctif.
+? (information) Il m'a dit que tu ___ malade hier. | étais / sois / serais | خبر: indicatif. | Information: indicative.
+? Il a crié, de sorte que tout le monde l'___ entendu. | a / ait / aie | نتيجة حصلت: indicatif. | A real result: indicative.
+? Parle lentement, de sorte qu'il ___ comprendre. | puisse / peut / pourra | هدف: subjonctif. | An aim: subjonctif.
+? J'ai enfin compris que tu ___ : c'était une blague. | plaisantais / plaisantait / plaisanter | أدركت: indicatif. | Realised: indicative.
+? Je comprends que vous ___ en colère, c'est normal. | soyez / êtes / serez | أتفهم الشعور: subjonctif. | Sympathy: subjonctif.
+# le fait que, que… en tête | كون...، أن... في أول الجملة | the fact that, opening with que
+rule | le fait que + subjonctif غالبًا: Le fait qu'il soit timide ne l'excuse pas. | le fait que usually + subjonctif: Le fait qu'il soit timide ne l'excuse pas.
+rule | Que + subjonctif في أول الجملة: Qu'il vienne ou non، je pars. | Que + subjonctif up front: Qu'il vienne ou non, je pars.
+rule | ce n'est pas que + subjonctif، c'est que + indicatif. | ce n'est pas que + subjonctif, c'est que + indicative.
+- que tu le veuilles ou non | شئت أم أبيت | whether you like it or not
+- le fait que ce soit gratuit | كونه مجانيًا | the fact that it's free
+- ce n'est pas que… mais | ليس لأن... بل | it's not that… but
+- soit que… soit que | إما لأن... وإما لأن | whether… or
+> Que tu le veuilles ou non, il faudra en parler. | شئت أم أبيت يجب أن نتكلم في الأمر. | Like it or not, we'll have to talk about it.
+> Ce n'est pas que je sois fatigué, c'est que je m'ennuie. | ليس لأنني متعب بل لأنني أشعر بالملل. | It's not that I'm tired, it's that I'm bored.
+? Le fait qu'elle ___ peur ne change rien. | ait / aie / aient | le fait que + subjonctif. | le fait que + subjonctif.
+? ___ tu sois d'accord ou non, je le ferai. | Que / Si / Quand | que + subjonctif … ou non. | que + subjonctif … ou non.
+? Ce n'est pas qu'il ___ méchant, il est maladroit. | soit / est / sera | ce n'est pas que + subjonctif. | ce n'est pas que + subjonctif.
+? Qu'il ___ beau ou qu'il pleuve, elle court. | fasse / fait / fera | que … ou que + subjonctif. | que … ou que + subjonctif.
+? Que vous le ___ ou non, c'est la règle. | vouliez / voulez / voudrez | que vous vouliez ou non. | que vous vouliez ou non.
+? S'il ne parle pas, c'est qu'il ___ timide. | est / soit / sois | c'est que + indicatif. | c'est que + indicative.
+
+@lesson G2 | Les verbes pronominaux : sens et accord | الأفعال الانعكاسية | Reflexive verbs: meaning and agreement
+intro | لماذا elles se sont lavées لكن elles se sont parlé؟ | Why elles se sont lavées but elles se sont parlé?
+sum | se = مفعول مباشر ← مطابقة. se = à qqn ← بلا مطابقة. المعنى يتغير: douter / se douter. | se = direct object → agreement. se = à qqn → none. Meanings shift: douter / se douter.
+# Accorder ou non ? | نطابق أم لا؟ | Agree or not?
+rule | se = مفعول مباشر: مطابقة: Elles se sont lavées. Ils se sont rencontrés. | se = direct object: agreement: Elles se sont lavées. Ils se sont rencontrés.
+rule | se = à soi: لا مطابقة: Elles se sont parlé (parler à). Ils se sont écrit. | se = to each other: none: Elles se sont parlé (parler à). Ils se sont écrit.
+rule | مع مفعول بعد الفعل: Elle s'est lavé les mains. بلا مطابقة. | With an object after the verb: Elle s'est lavé les mains: no agreement.
+- Ils se sont vus. | رأى بعضهم بعضًا. | They saw each other.
+- Ils se sont téléphoné. | اتصل بعضهم ببعض. | They phoned each other.
+- Elle s'est coupée. | جرحت نفسها. | She cut herself.
+- Elle s'est coupé le doigt. | جرحت إصبعها. | She cut her finger.
+> Les deux amies se sont souri, puis se sont embrassées. | تبادلت الصديقتان الابتسام ثم تعانقتا. | The two friends smiled at each other, then hugged.
+> Elles se sont disputées sans se comprendre. | تشاجرتا من دون أن تفهم إحداهما الأخرى. | They argued without understanding each other.
+? Elles se sont ___ pendant deux heures. | parlé / parlées / parler | parler à: بلا مطابقة. | parler à: no agreement.
+? Ma sœur s'est ___ les cheveux. | lavé / lavée / laver | المفعول بعد الفعل: بلا مطابقة. | The object comes after: no agreement.
+? Ils se sont ___ dans un train. | rencontrés / rencontré / rencontrer | rencontrer quelqu'un: مطابقة. | rencontrer quelqu'un: agreement.
+? Elle s'est ___ en tombant. | blessée / blessé / blesser | se = المفعول: مطابقة. | se = the object: agreement.
+? Nous nous sommes ___ des cartes chaque Noël. | envoyé / envoyés / envoyer | envoyer à، والمفعول بعده: بلا مطابقة. | envoyer à, object after: no agreement.
+? Les jours se sont ___ sans soleil. | succédé / succédés / succéder | succéder à: بلا مطابقة. | succéder à: no agreement.
+# Le sens change ! | المعنى يتغير! | The meaning changes!
+rule | douter de = يشك. se douter de = يتوقع. attendre = ينتظر. s'attendre à = يتوقع. | douter de = to doubt. se douter de = to suspect. attendre = to wait. s'attendre à = to expect.
+rule | passer = يمر. se passer de = يستغني عن. servir = يخدم. se servir de = يستعمل. | passer = to pass. se passer de = to do without. servir = to serve. se servir de = to use.
+- se rendre compte de | يدرك | to realise
+- s'en prendre à | يهاجم | to lash out at
+- se passer de | يستغني عن | to do without
+- s'y prendre | يتدبر الأمر | to go about it
+> Je ne peux pas me passer de musique. | لا أستطيع الاستغناء عن الموسيقى. | I can't do without music.
+> Il s'en prend toujours aux plus faibles. | يهاجم دائمًا الأضعف منه. | He always lashes out at the weakest.
+? Je me ___ qu'il viendrait : j'ai préparé du thé. | doutais / attendais / rendais | توقعت: se douter que. | I suspected: se douter que.
+? Elle s'est rendu ___ de son erreur. | compte / conte / comte | العبارة: se rendre compte. | The phrase: se rendre compte.
+? Peux-tu te passer ___ ton téléphone ? | de / à / sans | se passer de. | se passer de.
+? Je ne sais pas comment m'y ___. | prendre / tenir / donner | العبارة: s'y prendre. | The phrase: s'y prendre.
+? Pour ouvrir, ___-toi de cette clé. | sers / sert / serve | أمر مع tu: sers-toi. | Imperative with tu: sers-toi.
+? Il s'en est ___ à moi sans raison. | pris / mis / fait | العبارة: s'en prendre à. | The phrase: s'en prendre à.
+
+@lesson R1 | Pourquoi rougissons-nous ? | لماذا نحمرّ خجلًا؟ | Why do we blush?
+intro | مقال قصير عن شيء لا نستطيع إخفاءه. هل هو ضعف أم فائدة؟ | A short article on something we can't hide. Is it a weakness, or useful?
+sum | قرأنا مقالًا يبدأ بسؤال وينتهي برأي مفاجئ، وتابعنا حججه. | We read an article that opens with a question and ends on a surprising view, and followed its argument.
+# Une couleur qui parle | لون يتكلم | A colour that speaks
+rule | تابع الحجة: ملاحظة، ثم فرضية، ثم خاتمة. | Follow the argument: an observation, a hypothesis, then a conclusion.
+- rougir | يحمرّ | to blush
+- les joues | الخدان | cheeks
+- la gêne | الإحراج | embarrassment
+- un aveu | اعتراف | a confession
+> Un compliment, un mensonge, un regard : et voilà nos joues qui brûlent. | مجاملة، كذبة، نظرة: وها هي خدودنا تحترق. | A compliment, a lie, a glance, and our cheeks are on fire.
+> Rougir est automatique : plus on veut l'empêcher, plus cela se voit. | الاحمرار تلقائي: كلما أردنا منعه ظهر أكثر. | Blushing is automatic: the more you try to stop it, the more it shows.
+> Darwin y voyait déjà la plus humaine de toutes les expressions. | كان داروين يرى فيه أكثر التعابير إنسانية. | Darwin already saw it as the most human of all expressions.
+> Mais à quoi bon montrer sa gêne, quand on préférerait disparaître ? | لكن ما فائدة إظهار الإحراج حين نفضّل أن نختفي؟ | But why show your embarrassment when you'd rather disappear?
+> Une hypothèse séduisante : rougir serait une manière de s'excuser sans un mot. | فرضية جذابة: قد يكون الاحمرار طريقة للاعتذار بلا كلمة. | One appealing theory: blushing may be a way of apologising without a word.
+> Celui qui rougit avoue qu'il connaît la règle et regrette de l'avoir oubliée. | من يحمرّ يعترف بأنه يعرف القاعدة ويندم على نسيانها. | Someone who blushes admits that they know the rule and are sorry they forgot it.
+> Bref, méfions-nous plutôt de ceux qui ne rougissent jamais. | باختصار، لنحذر بالأحرى ممن لا يحمرّون أبدًا. | In short, let's rather beware of those who never blush.
+? On rougit ___. | sans le vouloir / quand on veut / la nuit | Rougir est automatique. | Rougir est automatique.
+? Quand on essaie de ne pas rougir, ___. | c'est pire / ça s'arrête / on pâlit | plus on veut l'empêcher, plus cela se voit. | plus on veut l'empêcher, plus cela se voit.
+? Pour Darwin, rougir est très ___. | humain / animal / dangereux | la plus humaine de toutes les expressions. | la plus humaine de toutes les expressions.
+? Selon l'hypothèse, rougir, c'est comme ___. | demander pardon / mentir / se mettre en colère | une manière de s'excuser. | une manière de s'excuser.
+? « Rougir serait… » : l'auteur présente ___. | une hypothèse / un fait prouvé / un ordre | conditionnel = غير مؤكد. | conditional = unconfirmed.
+? L'auteur se méfie des gens qui ___. | ne rougissent jamais / rougissent trop / s'excusent | ceux qui ne rougissent jamais. | ceux qui ne rougissent jamais.
+# Suivre l'argument | نتابع الحجة | Following the argument
+rule | voir dans … quelque chose: Il y voit une faiblesse = يعدّه ضعفًا. | voir dans … quelque chose: Il y voit une faiblesse = he sees it as a weakness.
+rule | bref = باختصار. à quoi bon + مصدر = ما الفائدة؟ | bref = in short. à quoi bon + infinitive = what's the use?
+- bref | باختصار | in short
+- séduisant | جذاب | appealing
+- celui qui, ceux qui | من (مفرد، جمع) | the one who, those who
+- sans un mot | بلا كلمة | without a word
+> Certains y voient un signe de faiblesse, d'autres une force. | يراه بعضهم علامة ضعف وآخرون قوة. | Some see it as a sign of weakness, others as a strength.
+> Il est parti sans un mot. | رحل بلا كلمة. | He left without a word.
+? Ce tableau ? J'___ vois une critique de la guerre. | y / en / le | voir dans: y. | voir dans: y.
+? À quoi ___ insister ? Il a dit non. | bon / bien / sert | العبارة: à quoi bon. | The phrase: à quoi bon.
+? ___ qui rit le dernier rit le mieux. | Celui / Ceux / Cela | مفرد: celui qui. | Singular: celui qui.
+? Il est tard, il pleut, je suis fatigué : ___, je rentre. | bref / pourtant / sinon | نلخص: bref. | Summing up: bref.
+? Méfie-toi de ___ qui promettent tout. | ceux / celui / cela | جمع: ceux qui. | Plural: ceux qui.
+
+@lesson Q1 | Révision : unité 61 | مراجعة الوحدة 61 | Review: unit 61
+intro | مراجعة المشاعر وsubjonctif الدقيق والأفعال الانعكاسية. | Review of feelings, the finer subjonctif and reflexive verbs.
+sum | راجعنا الوحدة 61. التالي: المدينة وطرق الكلام. | Unit 61 reviewed. Next: the city and ways of speaking.
+words
+# Au fond de soi | في أعماقنا | Deep down
+rule | se douter = يتوقع، douter = يشك. Elles se sont parlé بلا مطابقة. que tu le veuilles ou non. | se douter = to suspect, douter = to doubt. Elles se sont parlé: no agreement. que tu le veuilles ou non.
+- avoir un coup de cœur | يقع في حب شيء فورًا | to fall for something
+- garder son sang-froid | يحافظ على هدوئه | to keep one's cool
+- se faire du souci | يقلق | to worry
+- être bien dans sa peau | مرتاح مع نفسه | to be comfortable in one's skin
+> Garde ton sang-froid, on va trouver une solution. | حافظ على هدوئك، سنجد حلًا. | Keep your cool, we'll find a solution.
+> Depuis ce voyage, elle est bien dans sa peau. | منذ هذه الرحلة صارت مرتاحة مع نفسها. | Since that trip, she's been comfortable with herself.
+? Ils se sont ___ des mensonges pendant des années. | dit / dits / dites | dire à، والمفعول بعده: بلا مطابقة. | dire à, object after: no agreement.
+? Il a ___ sa peur de l'avion : il part demain. | surmonté / refoulé / contrarié | تغلب عليها: surmonter. | Beaten it: surmonter.
+? Je ne m'___ pas à te voir ici ! | attendais / doutais / rendais | s'attendre à = يتوقع. | s'attendre à = to expect.
+? Le fait que tu ___ là me rassure. | sois / soit / soient | le fait que + subjonctif. | le fait que + subjonctif.
+? Il ne change jamais d'avis : quel homme ___ ! | têtu / lucide / introverti | عنيد: têtu. | Stubborn: têtu.
+? Dis-lui qu'il ___ tout de suite, on l'attend ! | vienne / vient / viendra | أمر: subjonctif. | An order: subjonctif.
+? Elles se sont ___ devant le cinéma. | retrouvées / retrouvé / retrouver | retrouver quelqu'un: مطابقة. | retrouver quelqu'un: agreement.
+? On peut très bien se passer ___ voiture en ville. | de / à / sans | se passer de. | se passer de.

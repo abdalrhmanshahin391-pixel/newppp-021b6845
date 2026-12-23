@@ -1,30 +1,9 @@
 import * as React from 'react'
 
-import {
-  Body,
-  Button,
-  Container,
-  Head,
-  Heading,
-  Hr,
-  Html,
-  Link,
-  Preview,
-  Text,
-} from '@react-email/components'
+import { Button, Text } from '@react-email/components'
 
-import {
-  brandBar,
-  brandName,
-  button,
-  container,
-  footer,
-  h1,
-  hr,
-  link,
-  main,
-  text,
-} from './brand'
+import { button, strong, text } from './brand'
+import { BrandedEmail, FallbackLink } from './layout'
 
 interface EmailChangeEmailProps {
   siteName: string
@@ -45,36 +24,21 @@ export const EmailChangeEmail = ({
   newEmail,
   confirmationUrl,
 }: EmailChangeEmailProps) => (
-  <Html lang="en" dir="ltr">
-    <Head />
-    <Preview>Confirm your new email address for {siteName}</Preview>
-    <Body style={main}>
-      <Container style={container}>
-        <div style={brandBar}>
-          <Text style={brandName}>{siteName}</Text>
-        </div>
-        <Heading style={h1}>Confirm your new email</Heading>
-        <Text style={text}>
-          You asked to change the email on your {siteName} account from{' '}
-          <strong>{oldEmail || email}</strong> to <strong>{newEmail}</strong>.
-        </Text>
-        <Button style={button} href={confirmationUrl}>
-          Confirm change
-        </Button>
-        <Text style={{ ...text, margin: '22px 0 0', fontSize: '13px' }}>
-          Button not working? Open this link:{' '}
-          <Link href={confirmationUrl} style={link}>
-            {confirmationUrl}
-          </Link>
-        </Text>
-        <Hr style={hr} />
-        <Text style={footer}>
-          If you didn&apos;t request this change, ignore this email and your address
-          stays the same.
-        </Text>
-      </Container>
-    </Body>
-  </Html>
+  <BrandedEmail
+    preview={`Confirm your new email address for ${siteName}`}
+    heading="Confirm your new email"
+    footerNote="If you didn't ask for this change, ignore this email and your address stays the same."
+  >
+    <Text style={text}>
+      You asked to change the email on your {siteName} account from{' '}
+      <span style={strong}>{oldEmail || email}</span> to{' '}
+      <span style={strong}>{newEmail}</span>.
+    </Text>
+    <Button style={button} href={confirmationUrl}>
+      Confirm change
+    </Button>
+    <FallbackLink url={confirmationUrl} />
+  </BrandedEmail>
 )
 
 export default EmailChangeEmail

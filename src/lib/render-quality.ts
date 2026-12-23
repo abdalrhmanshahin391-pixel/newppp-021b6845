@@ -1,6 +1,6 @@
 /**
- * Render quality for the site's animated canvases (the home hero's field, Emith's dashes, the
- * intro film, the page heroes' dot fields).
+ * Render quality for the site's animated canvases (the home hero's field, Emith's dashes,
+ * the page heroes' dot fields).
  *
  * The owner's rule is that Uzywa always moves, so a slow phone never gets a still page. Instead,
  * the canvases draw fewer pixels:

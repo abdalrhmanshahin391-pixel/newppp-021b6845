@@ -1,9 +1,9 @@
 // The free conversation's grammar board (Dec 2026). A grammar rule Uzywa explains, or a set of words
 // she gives, is written here, beside the chat on a wide screen and in a sheet from below on a phone,
 // laid out by the lessons' own guide template (GuideFrame, free-talk-board.ts). Empty when the call
-// starts, with a few things to ask for. Selecting on it works as on a lesson; the selection goes to
-// the study circle (Emith, FreeTalkEmith.tsx), which floats over the whole call and works on the
-// chat too.
+// starts, with Emith's films on it (EmithBoardFilm.tsx) until something is written. Selecting on it
+// works as on a lesson; the selection goes to the study circle (Emith, FreeTalkEmith.tsx), which
+// floats over the whole call and works on the chat too.
 import {
   forwardRef,
   useCallback,
@@ -19,12 +19,12 @@ import { GuideFrame, type GuideFrameHandle } from "@/components/rita-study/Guide
 import { markSelection, readSelection } from "@/components/rita-study/selection";
 import { attachTechSelect, drawSelectionFx } from "@/components/rita-study/tech-select";
 import { toast } from "@/lib/toast";
-import { BOARD_SIDE_MIN, boardSuggestions, type FreeBoard } from "@/lib/free-talk-board";
+import { BOARD_SIDE_MIN, type FreeBoard } from "@/lib/free-talk-board";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { readLearnerLanguage } from "@/lib/learner-language";
 import { BOARD_MAX_PIECES } from "@/lib/free-talk-emith";
 import { renderGuideHtml } from "@/lib/guides/guide-html";
-import { UzyraWordmark } from "@/components/brand/UzyraWordmark";
+import { EmithBoardFilm } from "./EmithBoardFilm";
 import type { BoardPick } from "./FreeTalkEmith";
 import { RitaSheet } from "./RitaSheet";
 import "./free-talk-board.css";
@@ -86,11 +86,7 @@ export type BoardProps = {
   activeId: string | null;
   onActive: (id: string) => void;
   side: BoardSide;
-  /** The call is on: the things to ask for work. */
-  live: boolean;
-  /** Sends a line to Uzywa in the call, as if the learner had typed it. */
-  onAsk: (text: string) => void;
-  /** The language being learned ("en", "de"…), for the things to ask for. */
+  /** The language being learned ("en", "de"…), for the word Emith writes on the empty board. */
   learning: string | null;
   /** The sheet's way back to the chat (phones). */
   onClose?: () => void;
@@ -117,8 +113,6 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
     activeId,
     onActive,
     side,
-    live,
-    onAsk,
     learning,
     onClose,
     footer,
@@ -205,8 +199,6 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
     [keepSelection],
   );
 
-  const suggestions = boardSuggestions(learning, learner);
-
   return (
     <div className="edith-premium ft-board-inner" dir={learner === "en" ? "ltr" : "rtl"}>
       <header className="ft-board-head">
@@ -217,7 +209,11 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
           <span className="ft-board-name-text">{t("اللوح", "Board")}</span>
         </span>
         {(boards.length > 0 || writing) && (
-          <div className="ft-board-tabs" role="tablist" aria-label={t("اللي على اللوح", "On the board")}>
+          <div
+            className="ft-board-tabs"
+            role="tablist"
+            aria-label={t("اللي على اللوح", "On the board")}
+          >
             {boards.map((board) => (
               <button
                 key={board.id}
@@ -301,42 +297,17 @@ export const FreeTalkBoard = forwardRef<BoardHandle, BoardProps>(function FreeTa
           </div>
         ) : (
           <div className="ft-board-empty">
-            <div className="ft-board-sheet">
-              <div className="ft-board-sheet-head" aria-hidden="true">
-                <i />
-                <UzyraWordmark size={11} />
-              </div>
-              <div className="ft-board-empty-body">
-                <span className="ft-board-empty-icon" aria-hidden="true">
-                  <PenLine size={28} strokeWidth={1.8} />
-                </span>
-                <h2>{t("هون بتنكتب القواعد والكلمات", "Rules and words are written here")}</h2>
-                <p>
-                  {t(
-                    "اطلب من يوزيوا تشرحلك قاعدة أو تعطيك كلمات عن أي موضوع، وبتكتبها هون مرتبة زي الدروس. حدّد أي جزء منها، أو من المحادثة، واكبس على إيمث.",
-                    "Ask Uzywa to explain a rule or give you words on any topic, and she writes them here, laid out like the lessons. Select any part of it, or of the chat, and tap Emith.",
-                  )}
-                </p>
-                <div className="ft-board-asks">
-                  {suggestions.map((text) => (
-                    <button
-                      key={text}
-                      type="button"
-                      className="ft-board-ask"
-                      disabled={!live}
-                      onClick={() => onAsk(text)}
-                    >
-                      <bdi>{text}</bdi>
-                    </button>
-                  ))}
-                </div>
-                {!live && (
-                  <p className="ft-board-later">
-                    {t("ابدأ المكالمة واطلبها بصوتك.", "Start the call and ask for it aloud.")}
-                  </p>
+            {/* What the board is for, for a screen reader; everyone else sees Emith. */}
+            <div className="sr-only">
+              <h2>{t("هون بتنكتب القواعد والكلمات", "Rules and words are written here")}</h2>
+              <p>
+                {t(
+                  "اطلب من يوزيوا تشرحلك قاعدة أو تعطيك كلمات عن أي موضوع، وبتكتبها هون مرتبة زي الدروس. حدّد أي جزء منها، أو من المحادثة، واكبس على إيمث.",
+                  "Ask Uzywa to explain a rule or give you words on any topic, and she writes them here, laid out like the lessons. Select any part of it, or of the chat, and tap Emith.",
                 )}
-              </div>
+              </p>
             </div>
+            <EmithBoardFilm learning={learning} />
           </div>
         )}
       </div>
@@ -386,7 +357,9 @@ export function BoardCard({
       </span>
       <span className="ft-board-card-text">
         <span className="ft-board-card-title" dir="auto">
-          {writing ? t("يوزيوا عم تكتب…", "Uzywa is writing…") : (board?.title ?? t("القاعدة", "The rule"))}
+          {writing
+            ? t("يوزيوا عم تكتب…", "Uzywa is writing…")
+            : (board?.title ?? t("القاعدة", "The rule"))}
         </span>
         <span className="ft-board-card-sub">
           {writing || !parts

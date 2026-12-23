@@ -53,9 +53,9 @@ const params=new URLSearchParams(location.search);
 window.qaData={plans:${JSON.stringify(PLANS)},paying:params.get('paying')==='1',noCalls:params.get('nocalls')==='1',free:params.get('free')==='1',noFrame:params.get('noframe')==='1',calls:[]};
 const client=new QueryClient({defaultOptions:{queries:{retry:false,refetchOnWindowFocus:false}}});
 const rootRoute=createRootRoute({component:()=> <QueryClientProvider client={client}><Outlet/></QueryClientProvider>});
-const checkout=createRoute({getParentRoute:()=>rootRoute,path:'/checkout',validateSearch:(s)=>s,component:()=>{const s=new URLSearchParams(location.search);return <CheckoutDesign slug={s.get('plan')||''} pack={s.get('pack')||''} time={s.get('time')||''} qty={Number(s.get('qty')||1)}/>}});
+const checkout=createRoute({getParentRoute:()=>rootRoute,path:'/checkout',validateSearch:(s)=>s,component:()=>{const s=new URLSearchParams(location.search);return <CheckoutDesign slug={s.get('plan')||''} pack={s.get('pack')||''} time={s.get('time')||''} book={s.get('book')||''} qty={Number(s.get('qty')||1)}/>}});
 const stub=(path)=>createRoute({getParentRoute:()=>rootRoute,path,component:()=> <h1>Preview {path}</h1>});
-const router=createRouter({routeTree:rootRoute.addChildren([checkout,stub('/'),stub('/pricing'),stub('/login'),stub('/settings'),stub('/terms'),stub('/privacy-policy'),stub('/refund-policy'),stub('/contact'),stub('/dodo-fixture')])});
+const router=createRouter({routeTree:rootRoute.addChildren([checkout,stub('/'),stub('/pricing'),stub('/login'),stub('/settings'),stub('/terms'),stub('/privacy-policy'),stub('/refund-policy'),stub('/contact'),stub('/dodo-fixture'),stub('/books')])});
 createRoot(document.getElementById('app')).render(<RouterProvider router={router}/>);
 `;
 
@@ -75,7 +75,8 @@ const bundle = await build({
       setup(b) {
         b.onResolve(
           {
-            filter: /(^@tanstack\/react-start$|^dodopayments-checkout$|[\\/]useAuth$|\.functions$)/,
+            filter:
+              /(^@tanstack\/react-start$|^dodopayments-checkout$|[\\/]useBookStore$|[\\/]useAuth$|\.functions$)/,
           },
           (args) => ({ path: args.path, namespace: "fixture" }),
         );
@@ -107,6 +108,17 @@ export const DodoPayments={
   },
 };`,
             };
+          // Two of our books: one for sale at a sample price, one already bought.
+          if (path.endsWith("useBookStore"))
+            return {
+              contents: `
+const row=(slug,title,alt)=>({title,alt_title:alt,level:'A2',pages:71,cover_path:'/book-covers/'+slug+'.webp'});
+const items=[
+  {offer:{slug:'woerter_alltag',bookId:'b1',priceCents:900,currency:'USD',locked:true,owned:false},row:row('de-woerter-alltag','Wörter für jeden Tag','معاني الحياة اليومية بالألماني')},
+  {offer:{slug:'woerter_arbeit',bookId:'b2',priceCents:900,currency:'USD',locked:true,owned:true},row:row('de-woerter-arbeit','Wörter für die Arbeit','معاني الشغل والعمل بالألماني')},
+];
+export const useBookStore=()=>({loading:false,items,refetch(){}});`,
+            };
           if (path.endsWith("useAuth"))
             return {
               contents: `export function useAuth(){return {user:{id:'u1',email:'learner@example.com'},profile:null,loading:false,isAdmin:false}}`,
@@ -121,7 +133,7 @@ export async function myEmithTopUp(){await wait();return {canBuy:!q().free,bough
 export async function listCallTimePacks(){await wait();return [{slug:'call_hour',name:'Call time top-up',seconds:3600,price_cents:300,currency:'USD',max_quantity:20}]}
 export async function myCallTimeTopUp(){await wait();return {canBuy:!q().noCalls,boughtSeconds:0}}
 export async function checkoutInfo(input){await wait();q().calls.push(['checkoutInfo',input.data]);return {ok:true,environment:'sandbox',currentPlan:q().paying&&input.data.kind==='plan'?'uzyra':null}}
-const price=(d)=>d.kind==='plan'?(q().plans.find(p=>p.slug===d.slug)||{price_cents:0}).price_cents:300*d.quantity;
+const price=(d)=>d.kind==='plan'?(q().plans.find(p=>p.slug===d.slug)||{price_cents:0}).price_cents:d.kind==='book'?900:300*d.quantity;
 export async function startCheckout(input){await wait();q().calls.push(['startCheckout',input.data]);sessionStorage.setItem('qaStarted',JSON.stringify(input.data));return {ok:true,mode:'test',url:'/dodo-fixture?cents='+price(input.data)+(input.data.discountCode?'&code='+input.data.discountCode:'')}}
 export async function switchMyPlan(input){await wait();q().calls.push(['switchMyPlan',input.data]);return input.data.planSlug==='uzyra'?{ok:true,done:false,dueTodayCents:0,currency:'USD',samePlan:true}:{ok:true,done:!input.data.preview,dueTodayCents:350,currency:'USD'}}
 `,
@@ -164,7 +176,7 @@ const server = createServer(async (req, res) => {
       return res.end();
     }
   }
-  if (url.pathname.startsWith("/fonts/") || url.pathname.startsWith("/media/")) {
+  if (/^\/(fonts|media|book-covers)\//.test(url.pathname)) {
     const base = resolve(root, "public"),
       path = resolve(base, "." + url.pathname);
     if (!path.startsWith(base + sep)) {
@@ -306,6 +318,37 @@ try {
     });
     assert.equal((await lastCall(page3, "open")).options.payButtonText, "Pay");
     await page3.close();
+
+    // One of our own books: its cover and price, one copy; a book already bought is not sold again.
+    const bookPage = await browser.newPage({ viewport: { width, height: 900 } });
+    bookPage.on("pageerror", (error) => errors.push(error.message));
+    bookPage.on("request", (r) => {
+      if (!r.url().startsWith(origin) && !r.url().startsWith("data:")) remote.push(r.url());
+    });
+    await bookPage.goto(origin + "/checkout?book=woerter_alltag");
+    await formShown(bookPage);
+    await bookPage.getByRole("heading", { level: 1, name: "Buy the book" }).waitFor();
+    const more = bookPage.getByRole("button", { name: "Details" });
+    if (await more.isVisible()) await more.click();
+    await bookPage.getByText("Wörter für jeden Tag").waitFor();
+    assert.match(await bookPage.locator(".co-price-num").innerText(), /\$9\.00/);
+    assert.deepEqual(await lastCall(bookPage, "startCheckout"), {
+      kind: "book",
+      slug: "woerter_alltag",
+      quantity: 1,
+    });
+    await bookPage.evaluate(() => document.fonts.ready);
+    await bookPage.waitForTimeout(400);
+    await noSidewaysOn(bookPage, "book");
+    await shot(bookPage, `${width}-book`);
+    await bookPage.goto(origin + "/checkout?book=woerter_arbeit");
+    await bookPage.getByText("This book is already yours.").waitFor();
+    assert.equal(
+      await lastCall(bookPage, "startCheckout"),
+      null,
+      "a bought book opens no checkout",
+    );
+    await bookPage.close();
 
     // Extra call time: three hours, $9, sent to Dodo as three steps of the hour.
     const page5 = await browser.newPage({ viewport: { width, height: 900 } });

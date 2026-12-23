@@ -4,9 +4,12 @@ import { PathWordsPage } from "@/components/rita-lessons/words-page/PathWordsPag
 
 // The words of a path «كلمات» stop (vocabulary with voice), on a page of its own.
 export const Route = createFileRoute("/path-words/$itemId")({
-  head: () => ({
-    meta: [{ title: "كلمات — Uzywa" }, { name: "robots", content: "noindex" }],
-  }),
+  // The tab's title in the site's language: the root's bootstrap says which (cookie «ysmu-lang»).
+  head: ({ matches }) => {
+    const site = matches[0]?.loaderData as { language?: string } | undefined;
+    const title = site?.language === "ar" ? "كلمات — Uzywa" : "Words — Uzywa";
+    return { meta: [{ title }, { name: "robots", content: "noindex" }] };
+  },
   component: WordsRoute,
 });
 

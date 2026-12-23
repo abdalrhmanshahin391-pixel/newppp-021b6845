@@ -1,6 +1,6 @@
-// The owner's two screen recordings on the home page (`FeatureVideos`), on a plain page with no
+// The owner's three screen recordings on the home page (`FeatureVideos`), on a plain page with no
 // account or database, at phone, iPad (both ways) and laptop sizes, in Arabic and English:
-// - two separate sections, each with its own heading, text, steps and link;
+// - three separate sections, each with its own heading, text, steps and link;
 // - each recording plays by itself (muted, looping, inline) with no controls, and waits off screen;
 // - nothing spills sideways; laptop: copy beside the recording, the second section mirrored;
 //   smaller screens: copy above the recording.
@@ -122,6 +122,7 @@ const browser = await pw[engine].launch({
   ...(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {}),
 });
 const errors = [];
+const SECTIONS = 3;
 
 const SIZES = [
   { name: "phone", width: 390, height: 844, touch: true },
@@ -161,9 +162,9 @@ for (const size of SIZES) {
     await page.waitForSelector(".uz-fv-video");
     const tag = `${size.name}-${lang}`;
 
-    // Two sections, each with its own heading, steps and link.
-    assert.equal(await page.locator("section.uz-fv").count(), 2, `${tag}: two sections`);
-    for (let n = 0; n < 2; n++) {
+    // Three sections, each with its own heading, steps and link.
+    assert.equal(await page.locator("section.uz-fv").count(), SECTIONS, `${tag}: three sections`);
+    for (let n = 0; n < SECTIONS; n++) {
       const section = page.locator("section.uz-fv").nth(n);
       assert.equal(await section.locator("h2").count(), 1);
       assert.equal(await section.locator(".uz-fv-steps li").count(), 3);
@@ -176,12 +177,12 @@ for (const size of SIZES) {
     }
 
     // Off screen nothing loads or plays.
-    for (let n = 0; n < 2; n++) {
+    for (let n = 0; n < SECTIONS; n++) {
       const s = await videoState(page, n);
       assert.equal(s.paused, true, `${tag}: video ${n} waits off screen`);
     }
 
-    for (let n = 0; n < 2; n++) {
+    for (let n = 0; n < SECTIONS; n++) {
       const section = page.locator("section.uz-fv").nth(n);
       await section.locator(".uz-fv-video").evaluate((el) => {
         const box = el.getBoundingClientRect();
@@ -209,7 +210,7 @@ for (const size of SIZES) {
       if (size.width >= 1024) {
         const copyFirst = lang === "ar" ? copy.x > media.x : copy.x < media.x;
         // The second section is mirrored.
-        assert.equal(copyFirst, n === 0, `${tag}: section ${n} side`);
+        assert.equal(copyFirst, n % 2 === 0, `${tag}: section ${n} side`);
         assert.ok(
           Math.abs(copy.y + copy.height / 2 - (media.y + media.height / 2)) < media.height,
           "beside",
@@ -232,10 +233,10 @@ for (const size of SIZES) {
       }
     }
 
-    // Scrolled away again, both wait.
+    // Scrolled away again, they all wait.
     await page.evaluate(() => scrollTo(0, 0));
     await page.waitForTimeout(500);
-    for (let n = 0; n < 2; n++) {
+    for (let n = 0; n < SECTIONS; n++) {
       assert.equal(
         (await videoState(page, n)).paused,
         true,

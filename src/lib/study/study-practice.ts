@@ -770,6 +770,11 @@ export function practiceUserMessage(quote: string, context: string): string {
 export const PRACTICE_NOTE = "من الجزء اللي حدّدته · متاحة خلال زيارة الدرس الحالية";
 export const PRACTICE_NOTE_EN = "From the part you selected · here for this visit to the lesson";
 
+/** PRACTICE_NOTE in the site's language: use this to show it. */
+export function practiceNote(ui: "ar" | "en"): string {
+  return ui === "ar" ? PRACTICE_NOTE : PRACTICE_NOTE_EN;
+}
+
 /** A practice's title: «فلاش كاردز» or «تمارين اختيار». */
 export function practiceTitle(view: { action: string }, learner: "ar" | "en" = "ar"): string {
   if (learner === "en") return view.action === "make_cards" ? "Flashcards" : "Multiple choice";

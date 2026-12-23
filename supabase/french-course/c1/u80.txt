@@ -1,0 +1,197 @@
+@unit 80 | مراجعة C1 والاختبار | C1 review and final test
+
+@words W1 | كلمات الكاتب المتمكن | A confident writer's words
+en filigrane | بين السطور، خفيةً | between the lines, implicitly | On lit en filigrane une vraie tendresse. | نقرأ بين السطور حنانًا حقيقيًا. | Between the lines, there's real tenderness. | 💧
+à l'aune de | بمقياس | by the yardstick of | On juge un livre à l'aune de ses ventes. | يُحكم على الكتاب بمقياس مبيعاته. | A book is judged by the yardstick of its sales. | 📏
+à brûle-pourpoint | فجأة بلا تمهيد | point-blank, out of the blue | Il m'a posé la question à brûle-pourpoint. | طرح عليّ السؤال فجأة. | He asked me the question point-blank. | 🎯
+de but en blanc | بلا مقدمات | just like that | Elle a refusé de but en blanc. | رفضت بلا مقدمات. | She refused just like that. | ⚪
+à l'envi | بتنافس، بكثرة | in rivalry, over and over | Les journaux répètent à l'envi cette rumeur. | تتنافس الجرائد في تكرار هذه الإشاعة. | The papers repeat this rumour over and over. | 📣
+peu ou prou | إلى حد ما | more or less | Ils disent peu ou prou la même chose. | يقولون الشيء نفسه إلى حد ما. | They're saying more or less the same thing. | ⚖️
+au demeurant | على كل حال، مع ذلك | for all that, incidentally | Ce livre, au demeurant fort drôle, est trop long. | هذا الكتاب، وهو مضحك جدًا، طويل أكثر من اللازم. | This book, very funny for all that, is too long. | 📖
+le cas d'école | مثال نموذجي | textbook case | C'est le cas d'école par excellence. | هذا هو المثال النموذجي بامتياز. | It's the textbook case par excellence. | 🏫
+un florilège | مختارات | selection, anthology | Voici un florilège de ses meilleures phrases. | هذه مختارات من أفضل جمله. | Here's a selection of his best lines. | 💐
+étoffer | يُغني (نصًا) | to flesh out | Il faut étoffer ton introduction. | يجب أن تُغني مقدمتك. | You need to flesh out your introduction. | 🧵
+élaguer | يحذف الزائد | to prune, to trim | Il est temps d'élaguer le texte. | حان وقت حذف الزائد من النص. | It's time to prune the text. | ✂️
+percutant | مؤثر، قوي الوقع | punchy, hard-hitting | Son titre est percutant. | عنوانه قوي الوقع. | His title is punchy. | 🥊
+* Elle a {étoffé} son récit de quelques détails. | أغنت روايتها ببعض التفاصيل. | She fleshed out her account with a few details.
+* J'ai {élagué} trois pages inutiles. | حذفت ثلاث صفحات بلا فائدة. | I cut three useless pages.
+* On devine, {en filigrane}, une critique du roi. | نلمح بين السطور نقدًا للملك. | One can make out an implicit criticism of the king.
+* Il lui a demandé sa main {de but en blanc}. | طلب يدها بلا مقدمات. | He proposed to her just like that.
+* Cela revient, {peu ou prou}, au même prix. | هذا يعادل السعر نفسه إلى حد ما. | It comes to more or less the same price.
+* Des slogans {percutants} couvrent les murs. | تغطي الجدران شعارات قوية الوقع. | Punchy slogans cover the walls.
+
+@lesson S1 | Improviser un discours | ارتجال خطاب | Giving an impromptu speech
+intro | عرس، وداع، جائزة: يطلبون منك كلمة الآن. ثلاث دقائق تكفي. | A wedding, a farewell, a prize: you're asked to say a few words, now. Three minutes will do.
+sum | On m'a demandé de dire quelques mots. / Je serai bref. / Levons nos verres à… | On m'a demandé de dire quelques mots. / Je serai bref. / Levons nos verres à…
+# Se lancer | ننطلق | Getting going
+rule | الافتتاح: Je serai bref. Pris de court، je vous livrerai une anecdote. | Opening: Je serai bref. Pris de court, je vous livrerai une anecdote.
+rule | قصة واحدة صغيرة أفضل من عشر صفات: Le jour où je l'ai rencontrée… | One small story beats ten adjectives: Le jour où je l'ai rencontrée…
+- au pied levé | بلا تحضير | at a moment's notice
+- prendre la parole | يأخذ الكلمة | to take the floor
+- avoir le trac | يخاف من الجمهور | to have stage fright
+- détendre l'atmosphère | يلطّف الجو | to lighten the mood
+- chercher ses mots | يبحث عن كلماته | to be lost for words
+> Il a remplacé l'orateur au pied levé. | حلّ محل الخطيب بلا تحضير. | He stood in for the speaker at a moment's notice.
+> Une plaisanterie suffit à détendre l'atmosphère. | تكفي نكتة لتلطيف الجو. | One joke is enough to lighten the mood.
+? J'ai toujours le ___ avant de parler en public. | trac / truc / troc | خوف من الجمهور: le trac. | Stage fright: le trac.
+? Elle a chanté au pied ___, sans répéter. | levé / lever / lavé | العبارة: au pied levé. | The phrase: au pied levé.
+? Je serai ___ : deux minutes, pas plus. | bref / brève / brefs | مختصر: bref. | Short: bref.
+? Permettez-moi de ___ la parole. | prendre / tenir / mettre | العبارة: prendre la parole. | The phrase: prendre la parole.
+? Son rire a ___ l'atmosphère. | détendu / tendu / entendu | العبارة: détendre l'atmosphère. | The phrase: détendre l'atmosphère.
+? Ému, il cherchait ses ___. | mots / lettres / noms | العبارة: chercher ses mots. | The phrase: chercher ses mots.
+# Remercier et finir | نشكر ونختم | Thanking and closing
+rule | الشكر: Je tiens à remercier… sans qui rien n'aurait été possible. | Thanks: Je tiens à remercier… sans qui rien n'aurait été possible.
+rule | الخاتمة: Je conclurai par ces mots. Levons nos verres à… | The close: Je conclurai par ces mots. Levons nos verres à…
+- sans qui | الذي لولاه | without whom
+- le mot de la fin | كلمة الختام | the last word
+- porter un toast | يرفع نخبًا | to propose a toast
+- du fond du cœur | من أعماق القلب | from the bottom of one's heart
+> Merci à Lina, sans qui ce livre n'existerait pas. | شكرًا للينا التي لولاها لما وُجد هذا الكتاب. | Thanks to Lina, without whom this book wouldn't exist.
+> Je vous remercie du fond du cœur. | أشكركم من أعماق القلب. | I thank you from the bottom of my heart.
+? Merci à mes parents, sans ___ je ne serais pas là. | qui / que / dont | أشخاص بعد sans: qui. | People after sans: qui.
+? Je ___ à remercier toute l'équipe. | tiens / veux / dois | tenir à + مصدر. | tenir à + infinitive.
+? Merci du ___ du cœur. | fond / fonds / bout | العبارة: du fond du cœur. | The phrase: du fond du cœur.
+? Je vous laisse le mot de la ___. | fin / faim / fois | العبارة: le mot de la fin. | The phrase: le mot de la fin.
+? Il a ___ un toast aux mariés. | porté / apporté / posé | العبارة: porter un toast. | The phrase: porter un toast.
+? Je conclurai ___ une citation. | par / de / pour | conclure par. | conclure par.
+
+@words W2 | آخر الجواهر | A few last gems
+avoir plus d'un tour dans son sac | واسع الحيلة | to have more than one trick up one's sleeve | Elle dit avoir plus d'un tour dans son sac. | تقول إنها واسعة الحيلة. | She says she has more than one trick up her sleeve. | 🎩
+prendre la tangente | يهرب بخفة | to slip away | Il a su prendre la tangente avant la fin. | عرف كيف يهرب بخفة قبل النهاية. | He managed to slip away before the end. | 💨
+avoir l'embarras du choix | يحتار من كثرة الخيارات | to be spoilt for choice | Ici, on peut avoir l'embarras du choix. | هنا قد نحتار من كثرة الخيارات. | Here you can be spoilt for choice. | 🍬
+tirer son épingle du jeu | يخرج رابحًا من موقف صعب | to come out of it well | Elle a su tirer son épingle du jeu. | عرفت كيف تخرج رابحة. | She managed to come out of it well. | 📌
+mettre de l'eau dans son vin | يخفف من مطالبه | to tone it down | Il va devoir mettre de l'eau dans son vin. | سيضطر إلى تخفيف مطالبه. | He'll have to tone down his demands. | 🍷
+rendre à César ce qui est à César | يعطي كل ذي حق حقه | to give credit where it's due | Il faut rendre à César ce qui est à César. | يجب إعطاء كل ذي حق حقه. | Credit where credit's due. | 🏛️
+une plume | قلم الكاتب، أسلوبه | a writer's pen, style | Elle a une plume remarquable. | لديها أسلوب كتابة رائع. | She writes remarkably well. | 🪶
+la concision | الإيجاز | conciseness | La concision demande du travail. | الإيجاز يحتاج إلى عمل. | Conciseness takes work. | 🤏
+la verve | الطلاقة والحماس في الكلام | verve, eloquence | Il raconte avec la verve d'un conteur. | يروي بطلاقة الحكواتي. | He tells it with a storyteller's verve. | 🔥
+un clin d'œil | غمزة، إشارة لطيفة | wink, nod | Le titre est un clin d'œil à Molière. | العنوان إشارة لطيفة إلى موليير. | The title is a nod to Molière. | 😉
+désopilant | مضحك جدًا | hilarious | Son dernier sketch est désopilant. | مشهده الأخير مضحك جدًا. | His latest sketch is hilarious. | 🤣
+alambiqué | معقّد بلا داعٍ | convoluted | Son raisonnement est alambiqué. | استدلاله معقّد بلا داعٍ. | His reasoning is convoluted. | 🧪
+* Il a {tiré son épingle du jeu}, comme toujours. | خرج رابحًا كعادته. | He came out of it well, as always.
+* Vous avez {l'embarras du choix}. | أمامكم خيارات كثيرة تحيّر. | You're spoilt for choice.
+* Un {clin d'œil} suffit entre amis. | تكفي غمزة بين الأصدقاء. | Between friends, a wink is enough.
+* Quelle {verve} ! On l'écouterait des heures. | يا لها من طلاقة! نستمع إليه ساعات. | What eloquence! You could listen for hours.
+* C'est une histoire {désopilante}. | هذه قصة مضحكة جدًا. | It's a hilarious story.
+* Des phrases {alambiquées} cachent souvent le vide. | كثيرًا ما تخفي الجمل المعقدة الفراغ. | Convoluted sentences often hide emptiness.
+
+@lesson G1 | Bilan : les outils du C1 | خلاصة أدوات C1 | Round-up: the C1 toolkit
+intro | أهم ما بنيناه من الوحدة 65 إلى الآن، جنبًا إلى جنب. | The key points since unit 65, side by side.
+sum | subjonctif بعد si tant est que، non que، il importe que. indicatif بعد si bien que، toujours est-il que. | subjonctif after si tant est que, non que, il importe que. indicative after si bien que, toujours est-il que.
+# Le bon mode | الصيغة الصحيحة | The right mood
+rule | subjonctif: à supposer que، pour peu que، non que، il importe que، si … soit-il. | subjonctif: à supposer que, pour peu que, non que, il importe que, si … soit-il.
+rule | indicatif: si bien que، à mesure que، il va de soi que. conditionnel: quand bien même. | indicative: si bien que, à mesure que, il va de soi que. conditionnel: quand bien même.
+- non qu'il soit lent | ليس لأنه بطيء | not that he's slow
+- si bien qu'il est parti | فكانت النتيجة أنه رحل | with the result that he left
+- quand bien même il pleuvrait | حتى لو أمطرت | even if it rained
+- il fût, il eût | صيغ أدبية | literary forms
+> Il importe que tu relises, non que ce soit mauvais, mais c'est long. | من المهم أن تعيد القراءة، ليس لأنه سيئ بل لأنه طويل. | You need to reread it: not that it's bad, but it's long.
+> Pour peu qu'on l'écoute, il devient passionnant. | يكفي أن نستمع إليه ليصبح ممتعًا. | You only have to listen and he becomes fascinating.
+? Il a neigé, si bien que l'école ___ fermée. | est / soit / fût | si bien que + indicatif. | si bien que + indicative.
+? À supposer qu'il ___, que lui dirais-tu ? | vienne / vient / viendra | à supposer que + subjonctif. | à supposer que + subjonctif.
+? Non que je t'en ___, mais j'attendais mieux. | veuille / veux / voudrai | non que + subjonctif. | non que + subjonctif.
+? Il va de soi que tu ___ invité. | es / sois / fusses | il va de soi que + indicatif. | il va de soi que + indicative.
+? Quand bien même tu ___ cent fois, je dirais non. | demanderais / demandes / demanderas | quand bien même + conditionnel. | quand bien même + conditionnel.
+? « Bien qu'il eût raison » = bien qu'il ___ raison. | ait / a / aura | eût = ait. | eût = ait.
+# Les accords et les pièges | المطابقة والفخاخ | Agreements and traps
+rule | fait + مصدر ثابت. il impersonnel ← فعل مفرد. la plupart des ← فعل جمع. | fait + infinitive is fixed. impersonal il → singular verb. la plupart des → plural verb.
+rule | quoique / quoi que، quant / quand، davantage، censé / sensé، imminent / éminent. | quoique / quoi que, quant / quand, davantage, censé / sensé, imminent / éminent.
+- les robes qu'elle a fait faire | الفساتين التي فصّلتها | the dresses she had made
+- il reste deux places | بقي مكانان | there are two seats left
+- quoi que tu fasses | مهما فعلت | whatever you do
+- quelque trois cents pages | نحو ثلاثمئة صفحة | some three hundred pages
+> La plupart des lecteurs s'arrêtent au titre. | معظم القراء يتوقفون عند العنوان. | Most readers stop at the title.
+> Il manque deux chaises, et il en arrive trois demain. | ينقص كرسيان وسيصل ثلاثة غدًا. | We're two chairs short, and three are coming tomorrow.
+? Les livres qu'il a ___ traduire sont beaux. | fait / faits / faites | fait + مصدر: ثابت. | fait + infinitive: fixed.
+? Il ___ encore trois questions. | reste / restent / rester | مع il: مفرد. | With il: singular.
+? ___ que tu dises, je pars. | Quoi / Quoique / Quand | مهما: quoi que. | Whatever: quoi que.
+? Vous êtes ___ connaître la règle. | censé / sensé / sensée | مفترض: censé. | Supposed: censé.
+? La plupart des élèves ___ réussi. | ont / a / est | la plupart des + جمع. | la plupart des + plural.
+? L'orage est ___ : rentrons ! | imminent / éminent / prééminent | وشيك: imminent. | About to break: imminent.
+
+@lesson G2 | Synthèse et style | التلخيص والأسلوب | Synthesis and style
+intro | نجمع أفكار نصوص كثيرة في صفحة واحدة بصوتنا نحن. | Bringing several texts together on one page, in our own voice.
+sum | نقاط مشتركة، اختلافات، خلاصة. نحذف الزائد، ونختار الفعل الدقيق. | Common ground, differences, conclusion. Cut the padding, choose the exact verb.
+# Confronter des sources | نقابل المصادر | Setting sources side by side
+rule | يتفقون: Les deux auteurs s'accordent sur… À l'instar de X، Y estime que… | They agree: Les deux auteurs s'accordent sur… À l'instar de X, Y estime que…
+rule | يختلفون: Là où X voit un progrès، Y dénonce un danger. | They differ: Là où X voit un progrès, Y dénonce un danger.
+- là où | بينما، حيث | whereas, where
+- à l'inverse | على العكس | conversely
+- il ressort de | يتضح من | it emerges from
+- un dénominateur commun | قاسم مشترك | a common denominator
+> Là où l'un parle de liberté, l'autre voit une contrainte. | حيث يتكلم أحدهما عن حرية يرى الآخر قيدًا. | Where one speaks of freedom, the other sees a constraint.
+> Il ressort de ces textes que le doute est utile. | يتضح من هذه النصوص أن الشك مفيد. | What emerges from these texts is that doubt is useful.
+? À l'___ de son maître, elle peint la nuit. | instar / instant / instinct | مثل: à l'instar de. | Like: à l'instar de.
+? Les deux auteurs s'accordent ___ ce point. | sur / de / avec | s'accorder sur + اسم. | s'accorder sur + noun.
+? Là ___ Paul rit, Marie s'inquiète. | où / que / quand | للمقابلة: là où. | A contrast: là où.
+? Il ___ de l'enquête que le témoin mentait. | ressort / ressortent / ressortir | مع il: مفرد. | With il: singular.
+? Le premier texte est optimiste ; le second, à l'___, est sombre. | inverse / envers / avers | على العكس: à l'inverse. | Conversely: à l'inverse.
+? Dans une synthèse, on évite ___. | « Moi, je » / « selon l'auteur » / « en revanche » | التلخيص محايد. | A synthesis stays neutral.
+# Alléger, préciser | نخفف وندقق | Lightening, sharpening
+rule | نحذف: le fait que، il y a … qui، au niveau de. نختار فعلًا بدل faire وavoir. | Cut le fait que, il y a … qui, au niveau de. Replace faire and avoir with an exact verb.
+rule | Il y a des gens qui pensent = Certains pensent. faire une erreur = commettre une erreur. | Il y a des gens qui pensent = Certains pensent. faire une erreur = commettre une erreur.
+- au niveau de | «على مستوى» (كلمة حشو) | “in terms of” (padding)
+- commettre une erreur | يرتكب خطأ | to make a mistake
+- mener une enquête | يجري تحقيقًا | to conduct an inquiry
+- dresser un bilan | يضع حصيلة | to take stock
+> Certains préfèrent se taire. | البعض يفضّل السكوت. | Some prefer to stay silent.
+> La police mène l'enquête depuis mardi. | تجري الشرطة التحقيق منذ الثلاثاء. | The police have been investigating since Tuesday.
+? Version plus légère de « il y a des élèves qui dorment » : ___. | des élèves dorment / il y a que des élèves dorment / les élèves qui dorment | نحذف il y a … qui. | Drop il y a … qui.
+? Le comité a ___ un bilan positif. | dressé / adressé / redressé | العبارة: dresser un bilan. | The phrase: dresser un bilan.
+? Il a ___ une grave erreur. | commis / commise / remis | المفعول بعد الفعل: بلا مطابقة. | The object follows: no agreement.
+? « Au niveau du prix, c'est cher » = ___. | c'est cher / le niveau est cher / le prix monte | عبارة حشو. | Padding.
+? Des chercheurs ___ une étude sur le sommeil. | mènent / amènent / promènent | العبارة: mener une étude. | The phrase: mener une étude.
+? Pour un texte plus léger, il faut ___. | élaguer / étoffer / répéter | نحذف الزائد: élaguer. | Cut the excess: élaguer.
+
+@lesson Q1 | Révision : unité 80 | مراجعة الوحدة 80 | Review: unit 80
+intro | مراجعة أخيرة قبل الاختبار: كلمات الكاتب، والخطاب، والتلخيص. | One last review before the test: a writer's words, the speech, the synthesis.
+sum | أنت جاهز للاختبار النهائي لمستوى C1! | You're ready for the C1 final test!
+words
+# Le dernier virage | المنعطف الأخير | The last bend
+rule | اقرأ الجملة كاملة، واسأل: ما المعنى؟ ثم: ما الصيغة؟ | Read the whole sentence. First ask what it means, then which form it needs.
+- la cerise sur le gâteau | اللمسة الأخيرة الحلوة | the icing on the cake
+- en un mot comme en cent | باختصار شديد | in a nutshell
+- avoir le dernier mot | له الكلمة الأخيرة | to have the last word
+- toucher au but | يقترب من هدفه | to be nearly there
+> Courage, nous touchons au but ! | تشجعوا، نحن قريبون من الهدف! | Come on, we're nearly there!
+> Et, cerise sur le gâteau, il fait beau. | واللمسة الأخيرة الحلوة أن الطقس جميل. | And, icing on the cake, the weather's lovely.
+? Il veut toujours avoir le dernier ___. | mot / cri / tour | العبارة: avoir le dernier mot. | The phrase: avoir le dernier mot.
+? Il m'a demandé cela à ___-pourpoint. | brûle / belle / prête | العبارة: à brûle-pourpoint. | The phrase: à brûle-pourpoint.
+? Ton texte est trop court : il faut l'___. | étoffer / élaguer / étouffer | نُغني النص: étoffer. | Flesh out: étoffer.
+? Sois moins exigeant, mets de l'eau dans ton ___. | vin / thé / verre | العبارة: mettre de l'eau dans son vin. | The phrase: mettre de l'eau dans son vin.
+? Un style compliqué pour rien est ___. | alambiqué / percutant / désopilant | معقّد: alambiqué. | Convoluted: alambiqué.
+? Courage, nous touchons au ___ ! | but / bout / bord | العبارة: toucher au but. | The phrase: toucher au but.
+? Je dois tout à ma sœur, sans ___ j'aurais abandonné. | qui / que / dont | أشخاص: sans qui. | People: sans qui.
+? On devine une critique en ___. | filigrane / filature / fil | بين السطور: en filigrane. | Between the lines: en filigrane.
+
+@lesson Q2 | Test final C1 | الاختبار النهائي C1 | C1 final test
+intro | خذ وقتك. في هذا المستوى قد يكون الفرق حرفًا واحدًا، فاقرأ الجملة كلها أولًا. | Take your time. At this level one letter can make the difference, so read the whole sentence first.
+sum | مبروك من القلب! أنهيت الدورة الفرنسية كاملة من A1 إلى C1. راجع ما أخطأت فيه، ثم اقرأ واسمع وتكلم كل يوم: الفرنسية الآن لغتك أيضًا. | Warmest congratulations! You've finished the whole French course, from A1 to C1. Review what you missed, then read, listen and speak every day: French is yours now too.
+# Grammaire et style | القواعد والأسلوب | Grammar and style
+rule | تذكّر: subjonctif، conditionnel، المطابقة، حروف الجر، والصيغ الأدبية. | Remember: subjonctif, conditionnel, agreement, prepositions and literary forms.
+- si tant est que | إن كان أصلًا | if indeed
+- il s'en est fallu de peu | كاد | it very nearly happened
+- comme si de rien n'était | كأن شيئًا لم يكن | as if nothing had happened
+> Il est reparti comme si de rien n'était. | رحل كأن شيئًا لم يكن. | He left as if nothing had happened.
+? Si sages ___-ils, ces conseils arrivent trop tard. | soient / sont / seraient | si … soient-ils: subjonctif. | si … soient-ils: subjonctif.
+? Eût-il ___ plus tôt, il aurait eu une place. | réservé / réserver / réservait | eût + participe = plus-que-parfait. | eût + participle.
+? Il ___ des bruits étranges, la nuit. | court / courent / courir | il غير شخصي: مفرد. | Impersonal il: singular.
+? Elle s'est ___ construire une maison. | fait / faite / faites | fait + مصدر: ثابت. | fait + infinitive: fixed.
+? « Je reviendrai ! » → Il fit ses valises. Il ___ ! | reviendrait / reviendra / revienne | منقول حر: futur ← conditionnel. | Free indirect: futur → conditionnel.
+? Je crains qu'elle n'___ oublié notre rendez-vous. | ait / a / aurait | craindre que + subjonctif passé. | craindre que + past subjonctif.
+? Plus d'un lecteur ___ pleuré à la fin. | a / ont / sont | plus d'un + مفرد. | plus d'un + singular.
+? ___ la situation, la réunion est reportée. | Eu égard à / Quand à / Au regard | نظرًا إلى: eu égard à. | In view of: eu égard à.
+# Sens et nuances | المعنى والفروق الدقيقة | Meaning and nuance
+rule | انتبه إلى ما لا تقوله الجملة، وإلى السجل، وإلى الكلمات المتشابهة. | Watch for what the sentence leaves unsaid, for register and for lookalikes.
+- à demi-mot | بنصف كلمة | without spelling it out
+- au sens propre | بالمعنى الحرفي | literally
+- au sens figuré | بالمعنى المجازي | figuratively
+> Ils se comprennent à demi-mot. | يفهمان بعضهما بنصف كلمة. | They understand each other without spelling it out.
+? « Ce n'est pas mauvais », dit avec un sourire, signifie ___. | c'est très bon / c'est mauvais / c'est froid | litote: نقول أقل لنعني أكثر. | A litotes: saying less to mean more.
+? « Même Léa a ri » laisse entendre que Léa ___. | rit rarement / rit toujours / n'a pas ri | المضمر في même. | What même implies.
+? Les ___ entre voisins ont duré dix ans. | différends / différents / différant | خلافات: différends. | Disagreements: différends.
+? Le vote est joué d'avance : on dit que « les ___ sont jetés ». | dés / des / cartes | العبارة: les dés sont jetés. | The phrase: les dés sont jetés.
+? « Un vieil ami » est un ami ___. | de longue date / très âgé / ancien et perdu | الصفة قبل الاسم. | The adjective comes before the noun.
+? Dans « la ville retient son souffle », on trouve une ___. | personnification / comparaison / litote | المدينة لا تتنفس. | A city doesn't breathe.
+? « Il s'est fait plumer au casino » : il a ___. | tout perdu / tout gagné / mangé du poulet | معنى مجازي: خسر ماله. | Figurative: he lost his money.
+? Elle parle peu, mais ses mots sont ___. | percutants / alambiqués / fugaces | قوية الوقع: percutants. | Hard-hitting: percutants.

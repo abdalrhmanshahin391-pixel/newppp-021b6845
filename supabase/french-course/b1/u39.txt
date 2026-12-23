@@ -1,0 +1,202 @@
+@unit 39 | عالم العمل | The world of work
+
+@words W1 | البحث عن عمل | Looking for a job
+une candidature | طلب توظيف | job application | J'ai envoyé une candidature hier. | أرسلت طلب توظيف أمس. | I sent in an application yesterday. | 📨
+un recruteur | مسؤول التوظيف | recruiter | Un recruteur m'a appelé. | اتصل بي مسؤول توظيف. | A recruiter called me. | 🧑‍💼
+une expérience | خبرة، تجربة | experience | Elle a une expérience solide. | عندها خبرة قوية. | She has solid experience. | 🎒
+un atout | نقطة قوة | asset, strength | Parler deux langues est un atout. | التكلم بلغتين نقطة قوة. | Speaking two languages is an asset. | 🃏
+le chômage | البطالة | unemployment | Le chômage baisse dans la région. | تنخفض البطالة في المنطقة. | Unemployment is falling in the region. | 📉
+un employeur | صاحب عمل | employer | Il cherche un employeur sérieux. | يبحث عن صاحب عمل جادّ. | He's looking for a reliable employer. | 🏢
+un temps partiel | دوام جزئي | part-time job | Elle préfère un temps partiel. | تفضّل دوامًا جزئيًا. | She prefers a part-time job. | 🕓
+postuler | يقدّم طلب عمل | to apply | Il hésite à postuler pour ce poste. | يتردد في التقدم لهذه الوظيفة. | He's hesitating about applying for this job. | ✍️
+recruter | يوظّف | to recruit | L'hôpital va recruter vingt infirmiers. | سيوظف المستشفى عشرين ممرضًا. | The hospital is going to recruit twenty nurses. | 👥
+démissionner | يستقيل | to resign | Il a décidé de démissionner. | قرر أن يستقيل. | He decided to resign. | 🚪
+qualifié | مؤهَّل | qualified | On cherche un technicien qualifié. | نبحث عن فني مؤهل. | We're looking for a qualified technician. | 🛠️
+disponible | متاح، متفرغ | available | Je suis disponible dès lundi. | أنا متاح ابتداءً من الاثنين. | I'm available from Monday. | ✅
+* Elle a {postulé} pour trois emplois. | تقدمت لثلاث وظائف. | She applied for three jobs.
+* Votre {expérience} nous intéresse. | خبرتكم تهمنا. | Your experience interests us.
+* Il est au {chômage} depuis six mois. | هو بلا عمل منذ ستة أشهر. | He has been unemployed for six months.
+* Il a {démissionné} pour créer son entreprise. | استقال ليؤسس شركته. | He resigned to start his own business.
+* Quels sont vos {atouts} ? | ما هي نقاط قوتكم؟ | What are your strengths?
+* Nous {recrutons} des vendeurs {disponibles} le week-end. | نوظف بائعين متفرغين في نهاية الأسبوع. | We're recruiting salespeople who are available at weekends.
+
+@lesson S1 | L'entretien d'embauche | مقابلة العمل | The job interview
+intro | نقدّم أنفسنا في مقابلة عمل: الخبرة، نقاط القوة، والأسئلة الصعبة. | We present ourselves at an interview: experience, strengths and the awkward questions.
+sum | Parlez-moi de vous. / Je suis motivé par ce poste parce que… / Quelles sont vos prétentions ? | Parlez-moi de vous. / Je suis motivé par ce poste parce que… / Quelles sont vos prétentions ?
+# Parlez-moi de vous. | حدثنا عن نفسك | Tell me about yourself
+rule | نقدّم المسار: J'ai travaillé pendant… Je me suis occupé de… J'ai appris à… | Your background: J'ai travaillé pendant… Je me suis occupé de… J'ai appris à…
+rule | الدافع: Ce qui m'intéresse، c'est… Je souhaite évoluer. | Your motivation: Ce qui m'intéresse, c'est… Je souhaite évoluer.
+- s'occuper de | يهتم بـ، يتولى | to be in charge of
+- être à l'aise avec | مرتاح في التعامل مع | to be comfortable with
+- évoluer | يتطور | to develop, to progress
+- travailler en équipe | يعمل ضمن فريق | to work in a team
+- le poste | الوظيفة | the position
+> Pendant deux ans, je me suis occupée des réservations dans un hôtel. | لمدة سنتين توليت الحجوزات في فندق. | For two years I was in charge of bookings at a hotel.
+> Je suis à l'aise avec les clients difficiles. | أنا مرتاح في التعامل مع الزبائن الصعبين. | I'm comfortable with difficult customers.
+? Je me suis ___ des commandes. | occupé / travaillé / intéressé | العبارة: s'occuper de. | The phrase: s'occuper de.
+? J'aime travailler ___ équipe. | en / à / par | العبارة: en équipe. | The phrase: en équipe.
+? Elle est à l'___ avec les ordinateurs. | aise / facile / aide | العبارة: être à l'aise. | The phrase: être à l'aise.
+? ___ m'intéresse, c'est le contact avec les gens. | Ce qui / Ce que / Qui | ce qui + فعل. | ce qui + verb.
+? Je suis très ___ par ce poste. | motivé / motif / motiver | صفة: motivé. | An adjective: motivé.
+? J'ai travaillé dans une banque ___ trois ans, jusqu'en 2020. | pendant / depuis / il y a | انتهت المدة: pendant. | The time is over: pendant.
+# Les questions difficiles | الأسئلة الصعبة | The difficult questions
+rule | العيب نقوله بذكاء: J'ai tendance à… mais j'apprends à… | Admit a weakness cleverly: J'ai tendance à… mais j'apprends à…
+rule | الراتب: Quelles sont vos prétentions salariales ? – Entre … et … | Salary: Quelles sont vos prétentions salariales ? – Entre … et …
+- avoir tendance à | يميل إلى | to tend to
+- les prétentions salariales | الراتب المطلوب | salary expectations
+- une période d'essai | فترة تجربة | a trial period
+- tenir au courant | يُبقيه على اطلاع | to keep informed
+> J'ai tendance à vouloir tout faire moi-même, mais j'apprends à déléguer. | أميل إلى أن أفعل كل شيء بنفسي لكنني أتعلم أن أوزّع العمل. | I tend to want to do everything myself, but I'm learning to delegate.
+> Nous vous tiendrons au courant d'ici lundi. | سنُبقيك على اطلاع قبل يوم الاثنين. | We'll let you know by Monday.
+? J'ai tendance ___ parler trop vite. | à / de / en | avoir tendance à. | avoir tendance à.
+? Il y a une période d'___ de deux mois. | essai / attente / étape | فترة تجربة: période d'essai. | A trial period: période d'essai.
+? On vous ___ au courant. | tiendra / tiendrons / tenir | on: مفرد غائب. | on: third person singular.
+? J'apprends ___ dire non. | à / de / pour | apprendre à. | apprendre à.
+? Quelles sont vos prétentions ___ ? | salariales / salaires / salariés | صفة مؤنث جمع. | A feminine plural adjective.
+? Je peux commencer ___ le 1er mars. | dès / pendant / il y a | ابتداءً من: dès. | From: dès.
+
+@words W2 | العمل والعلاقات المهنية | Work relationships
+une entreprise | شركة | company | Elle dirige une entreprise de transport. | تدير شركة نقل. | She runs a transport company. | 🏭
+un chef d'équipe | رئيس فريق | team leader | Il est devenu un chef d'équipe respecté. | صار رئيس فريق محترمًا. | He has become a respected team leader. | 🧢
+une promotion | ترقية | promotion | Elle a obtenu une promotion. | حصلت على ترقية. | She got a promotion. | 📈
+une grève | إضراب | strike | Il y a une grève des trains. | يوجد إضراب في القطارات. | There's a train strike. | ✊
+un conflit | نزاع | conflict | On a réglé un conflit au bureau. | حللنا نزاعًا في المكتب. | We settled a conflict at the office. | ⚡
+un syndicat | نقابة | trade union | Un syndicat défend les employés. | تدافع النقابة عن الموظفين. | A union defends employees. | 🛡️
+une responsabilité | مسؤولية | responsibility | Il a pris une responsabilité énorme. | تحمّل مسؤولية ضخمة. | He took on a huge responsibility. | 🎖️
+diriger | يدير | to run, to manage | Il rêve de diriger un hôtel. | يحلم بإدارة فندق. | He dreams of running a hotel. | 🧭
+négocier | يفاوض | to negotiate | On peut négocier le prix. | يمكننا أن نفاوض على السعر. | We can negotiate the price. | 🤝
+licencier | يفصل من العمل | to lay off, to dismiss | L'usine va licencier cent personnes. | سيفصل المصنع مئة شخص. | The factory is going to lay off a hundred people. | 📦
+rentable | مربح | profitable | Ce magasin n'est plus rentable. | لم يعد هذا المحل مربحًا. | This shop is no longer profitable. | 💹
+compétent | كفؤ | competent | C'est un médecin compétent. | هذا طبيب كفؤ. | He's a competent doctor. | 🏅
+* Elle {dirige} une équipe de dix personnes. | تدير فريقًا من عشرة أشخاص. | She manages a team of ten.
+* Ils ont {négocié} toute la nuit. | تفاوضوا طوال الليل. | They negotiated all night.
+* Les employés sont en {grève} depuis lundi. | الموظفون في إضراب منذ الاثنين. | The staff have been on strike since Monday.
+* Il a été {licencié} sans raison. | فُصل من عمله بلا سبب. | He was dismissed for no reason.
+* Mon {entreprise} a cinquante ans. | عمر شركتي خمسون سنة. | My company is fifty years old.
+* Avec cette {promotion}, elle gagne plus. | بهذه الترقية تكسب أكثر. | With this promotion she earns more.
+
+@lesson G1 | Le pronom relatif dont | الضمير dont | The relative pronoun dont
+intro | dont يحل محل de + شيء: le film dont je parle = الفيلم الذي أتكلم عنه. | dont replaces de + something: le film dont je parle = the film I'm talking about.
+sum | parler de ← dont je parle. le toit de la maison ← la maison dont le toit est rouge. | parler de → dont je parle. le toit de la maison → la maison dont le toit est rouge.
+# l'homme dont je parle | الرجل الذي أتكلم عنه | The man I'm talking about
+rule | مع كل فعل بعده de: parler de، avoir besoin de، se souvenir de، rêver de. | With every verb that takes de: parler de, avoir besoin de, se souvenir de, rêver de.
+rule | وكذلك الصفات مع de: être fier de، être content de: un travail dont je suis fier. | Also adjectives with de: être fier de, être content de: un travail dont je suis fier.
+- le livre dont j'ai besoin | الكتاب الذي أحتاج إليه | the book I need
+- la fille dont il rêve | الفتاة التي يحلم بها | the girl he dreams of
+- un voyage dont je me souviens | رحلة أتذكرها | a trip I remember
+- le résultat dont elle est fière | النتيجة التي تفتخر بها | the result she's proud of
+> Voilà l'outil dont tu as besoin. | هذه هي الأداة التي تحتاج إليها. | Here's the tool you need.
+> C'est un sujet dont on ne parle jamais ici. | هذا موضوع لا نتكلم عنه هنا أبدًا. | It's a subject we never talk about here.
+? C'est l'acteur ___ tout le monde parle. | dont / que / qui | parler de: dont. | parler de: dont.
+? C'est le livre ___ j'ai acheté. | que / dont / qui | acheter بلا de: que. | acheter without de: que.
+? Prends les papiers ___ tu as besoin. | dont / que / où | avoir besoin de: dont. | avoir besoin de: dont.
+? C'est une aventure ___ je me souviendrai toujours. | dont / que / qui | se souvenir de: dont. | se souvenir de: dont.
+? Le collègue ___ m'a aidé est parti. | qui / dont / que | بعده فعل: qui. | A verb follows: qui.
+? Elle a un fils ___ elle est très fière. | dont / que / qui | être fier de: dont. | être fier de: dont.
+# une maison dont le toit est rouge | بيت سقفه أحمر | A house whose roof is red
+rule | للملكية: une femme dont le fils est médecin = امرأة ابنها طبيب. | For possession: une femme dont le fils est médecin = a woman whose son is a doctor.
+rule | بعد dont أداة التعريف لا الملكية: dont le toit، لا dont son toit. | After dont use the article, not a possessive: dont le toit, never dont son toit.
+rule | dont = «منهم» أيضًا: dix personnes، dont trois enfants. | dont can also mean “including”: dix personnes, dont trois enfants.
+- un ami dont le père est juge | صديق أبوه قاضٍ | a friend whose father is a judge
+- un film dont j'ai oublié le titre | فيلم نسيت عنوانه | a film whose title I've forgotten
+- cinq blessés, dont deux graves | خمسة جرحى منهم اثنان خطيران | five injured, two seriously
+- la façon dont il parle | الطريقة التي يتكلم بها | the way he speaks
+> J'ai un voisin dont le chien aboie toute la nuit. | عندي جار ينبح كلبه طوال الليل. | I have a neighbour whose dog barks all night.
+> Je n'aime pas la façon dont il nous regarde. | لا تعجبني الطريقة التي ينظر بها إلينا. | I don't like the way he looks at us.
+? Je connais une école ___ les professeurs sont excellents. | dont / que / qui | أساتذتها: dont les. | Whose teachers: dont les.
+? J'ai un ami dont ___ frère est pilote. | le / son / leur | بعد dont أداة التعريف. | After dont, the article.
+? Il y avait vingt invités, ___ dix enfants. | dont / de / que | منهم: dont. | Including: dont.
+? C'est une chanson dont j'ai oublié ___ paroles. | les / ses / leurs | بعد dont أداة التعريف. | After dont, the article.
+? J'adore la façon ___ tu cuisines. | dont / que / qui | la façon dont. | la façon dont.
+? L'homme ___ la voiture est mal garée doit la déplacer. | dont / qui / que | سيارته: dont la voiture. | Whose car: dont la voiture.
+
+@lesson G2 | Ce qui, ce que, ce dont | ما الذي...: ce qui، ce que، ce dont | What: ce qui, ce que, ce dont
+intro | عندما لا نذكر الشيء باسمه نقول «ما»: ما يعجبني، ما أريد، ما أحتاج إليه. | When there's no noun to point to, we say “what”: what I like, what I want, what I need.
+sum | ce qui + فعل، ce que + فاعل، ce dont مع de، ce à quoi مع à. | ce qui + verb, ce que + subject, ce dont with de, ce à quoi with à.
+# ce qui me plaît, ce que j'aime | ما يعجبني، ما أحبه | What pleases me, what I like
+rule | ce qui: فاعل: Dis-moi ce qui se passe. ce que: مفعول: Fais ce que tu veux. | ce qui: subject: Dis-moi ce qui se passe. ce que: object: Fais ce que tu veux.
+rule | للتأكيد: Ce que j'aime، c'est le silence. | To stress something: Ce que j'aime, c'est le silence.
+- ce qui se passe | ما يحدث | what's going on
+- ce que tu dis | ما تقوله | what you're saying
+- ce qui est sûr | الأمر المؤكد | what's certain
+- tout ce que je sais | كل ما أعرفه | all I know
+> Ce qui m'énerve, c'est le bruit. | ما يغضبني هو الضجيج. | What annoys me is the noise.
+> Je n'ai pas compris ce qu'il a dit. | لم أفهم ما قاله. | I didn't understand what he said.
+? Je ne sais pas ___ se passe. | ce qui / ce que / qui | بعده فعل: ce qui. | A verb follows: ce qui.
+? Fais ___ tu veux ! | ce que / ce qui / que | بعده فاعل: ce que. | A subject follows: ce que.
+? ___ me plaît ici, c'est le calme. | Ce qui / Ce que / Ce dont | بعده فعل: ce qui. | A verb follows: ce qui.
+? Montre-moi ___ tu as acheté. | ce que / ce qui / qu'est-ce que | بعده فاعل: ce que. | A subject follows: ce que.
+? C'est tout ___ je sais. | ce que / ce qui / que | tout ce que + فاعل. | tout ce que + subject.
+? Je n'entends pas ___ dit. | ce qu'elle / ce qui elle / qu'elle | ce que ← ce qu' قبل حرف علة. | ce que → ce qu' before a vowel.
+# ce dont j'ai besoin | ما أحتاج إليه | What I need
+rule | مع أفعال de: ce dont: C'est ce dont je rêve. | With de-verbs: ce dont: C'est ce dont je rêve.
+rule | مع أفعال à: ce à quoi: Voilà ce à quoi je pense. | With à-verbs: ce à quoi: Voilà ce à quoi je pense.
+- ce dont j'ai besoin | ما أحتاج إليه | what I need
+- ce dont je me souviens | ما أتذكره | what I remember
+- ce à quoi je pense | ما أفكر فيه | what I'm thinking about
+- n'importe quoi | أي شيء، كلام فارغ | anything, nonsense
+> Dis-moi ce dont tu as envie pour ton anniversaire. | قل لي ما ترغب فيه لعيد ميلادك. | Tell me what you'd like for your birthday.
+> Ce à quoi je m'intéresse, c'est l'histoire de l'île. | ما يهمني هو تاريخ الجزيرة. | What I'm interested in is the island's history.
+? Une bonne nuit, c'est ___ j'ai besoin. | ce dont / ce que / ce qui | avoir besoin de: ce dont. | avoir besoin de: ce dont.
+? C'est ___ je rêve depuis l'enfance. | ce dont / ce que / ce qui | rêver de: ce dont. | rêver de: ce dont.
+? Voilà ce ___ quoi je pense. | à / de / dont | penser à: ce à quoi. | penser à: ce à quoi.
+? Raconte-moi ___ tu te souviens. | ce dont / ce que / ce qui | se souvenir de: ce dont. | se souvenir de: ce dont.
+? ___ je veux, c'est la vérité. | Ce que / Ce dont / Ce qui | vouloir بلا de: ce que. | vouloir without de: ce que.
+? Il dit n'importe ___ ! | quoi / que / quel | كلام فارغ: n'importe quoi. | Nonsense: n'importe quoi.
+
+@lesson R1 | Le phare de Kerlann (7) : La femme du port | منارة كيرلان (7): امرأة الميناء | The Kerlann lighthouse (7)
+intro | تبحث ياسمين عمّن يحمل الحرفين A.M. وتجد اسمين. | Yasmine looks for people with the initials A.M. She finds two.
+sum | A.M. قد تكون رئيسة البلدية آن مورفان، أو أخاها آلان الذي لا يتكلم عنه أحد. | A.M. could be the mayor, Anne Morvan, or her brother Alan, whom nobody ever mentions.
+# Deux noms | اسمان | Two names
+rule | اقرأ وابحث عن dont وce qui وce que. ماذا يحل كل واحد محله؟ | Read and find dont, ce qui and ce que. What does each one stand for?
+- un filet de pêche | شبكة صيد | a fishing net
+- recoudre | يخيط ثانية، يرقع | to mend, to sew up
+- baisser la voix | يخفض صوته | to lower one's voice
+- un frère cadet | أخ أصغر | a younger brother
+> Au port, une vieille femme recousait un filet. C'était Soizic. | في الميناء كانت امرأة عجوز ترقع شبكة. إنها سوازيك. | At the harbour an old woman was mending a net. It was Soizic.
+> « Je cherche quelqu'un dont le nom commence par A.M. », a dit Yasmine. | قالت ياسمين: «أبحث عن شخص يبدأ اسمه بـ A.M.». | “I'm looking for someone whose name begins with A.M.,” said Yasmine.
+> « Il y a Anne Morvan, la maire. Et puis il y a celui dont on ne parle pas. » | «هناك آن مورفان، رئيسة البلدية. وهناك ذاك الذي لا نتكلم عنه». | “There's Anne Morvan, the mayor. And there's the one we don't talk about.”
+> Soizic a baissé la voix : « Alan, son frère cadet. Il avait dix-neuf ans. » | خفضت سوازيك صوتها: «آلان، أخوها الأصغر. كان عمره تسع عشرة سنة». | Soizic lowered her voice. “Alan, her younger brother. He was nineteen.”
+> « Il aidait le gardien. La mer, c'était tout ce qu'il aimait. » | «كان يساعد الحارس. كان البحر كل ما يحبه». | “He helped the keeper. The sea was all he loved.”
+> « Qu'est-ce qu'il est devenu ? – Demandez plutôt à sa sœur ce qu'elle a fait. » | «ماذا حلّ به؟ – اسألي أخته بالأحرى عما فعلته هي». | “What became of him?” “You'd better ask his sister what she did.”
+? Soizic est en train de ___. | recoudre un filet / vendre du poisson / écrire | une vieille femme recousait un filet. | une vieille femme recousait un filet.
+? Alan est ___ d'Anne Morvan. | le frère / le fils / le mari | son frère cadet. | son frère cadet.
+? En 1987, Alan avait ___ ans. | 19 / 29 / 16 | Il avait dix-neuf ans. | Il avait dix-neuf ans.
+? Alan ___ le gardien. | aidait / accusait / détestait | Il aidait le gardien. | Il aidait le gardien.
+? Il aimait surtout ___. | la mer / l'école / la musique | La mer, c'était tout ce qu'il aimait. | La mer, c'était tout ce qu'il aimait.
+? Soizic conseille d'interroger ___. | la maire / le curé / Malo | Demandez à sa sœur. | Demandez à sa sœur.
+# Parler de quelqu'un | نتكلم عن شخص | Talking about someone
+rule | Qu'est-ce qu'il est devenu ? = ماذا حلّ به؟ | Qu'est-ce qu'il est devenu ? = what became of him?
+rule | plutôt = بالأحرى، إلى حد ما: Demandez plutôt à Paul. Il est plutôt gentil. | plutôt = rather: Demandez plutôt à Paul. Il est plutôt gentil.
+- Qu'est-ce qu'elle est devenue ? | ماذا حلّ بها؟ | What became of her?
+- celui dont on parle | الذي نتكلم عنه | the one we're talking about
+- plutôt | بالأحرى | rather
+- tout ce qu'il a | كل ما يملكه | all he has
+> Ton ancien voisin, qu'est-ce qu'il est devenu ? | جارك القديم، ماذا حلّ به؟ | Your old neighbour, what became of him?
+> Prends plutôt le bleu, il te va mieux. | خذ الأزرق بالأحرى، يليق بك أكثر. | Take the blue one instead, it suits you better.
+? Je cherche une rue ___ le nom commence par B. | dont / que / qui | اسمه: dont le nom. | Whose name: dont le nom.
+? Qu'est-ce qu'elle est ___, ta cousine ? | devenue / devenu / devenir | الفاعل مؤنث. | The subject is feminine.
+? Il a donné tout ___ avait. | ce qu'il / ce qui il / que il | tout ce que ← tout ce qu'il. | tout ce que → tout ce qu'il.
+? Ne crie pas, ___ la voix ! | baisse / monte / casse | بصوت أخفض: baisser la voix. | More quietly: baisser la voix.
+? N'appelle pas, viens ___ me voir. | plutôt / presque / pourtant | بالأحرى: plutôt. | Rather: plutôt.
+
+@lesson Q1 | Révision : unité 39 | مراجعة الوحدة 39 | Review: unit 39
+intro | مراجعة العمل والمقابلات، وdont، وce qui وce que وce dont. | Review of work, interviews, dont, ce qui, ce que and ce dont.
+sum | راجعنا الوحدة 39. التالي: الأشياء والتقنية، وlequel وauquel. | Unit 39 reviewed. Next: objects and technology, with lequel and auquel.
+words
+# Relier sans répéter | نربط بلا تكرار | Linking without repeating
+rule | qui + فعل. que + فاعل. dont مع de. وبلا اسم: ce qui، ce que، ce dont. | qui + verb. que + subject. dont with de. With no noun: ce qui, ce que, ce dont.
+- le projet dont il s'occupe | المشروع الذي يتولاه | the project he's in charge of
+- ce qui compte | المهم | what matters
+- ce que j'ai appris | ما تعلمته | what I've learned
+- ce dont je suis sûr | ما أنا متأكد منه | what I'm sure of
+> Le client dont je m'occupe est très exigeant. | الزبون الذي أهتم به كثير المطالب. | The client I look after is very demanding.
+> Ce qui compte, c'est la qualité du travail. | المهم هو جودة العمل. | What matters is the quality of the work.
+? C'est une promotion ___ elle rêvait. | dont / que / qui | rêver de: dont. | rêver de: dont.
+? Dis-moi ___ ne va pas. | ce qui / ce que / ce dont | بعده فعل: ce qui. | A verb follows: ce qui.
+? Le poste ___ nous parlions est encore libre. | dont / que / qui | parler de: dont. | parler de: dont.
+? J'ai un chef ___ les idées sont excellentes. | dont / qui / que | أفكاره: dont les idées. | Whose ideas: dont les idées.
+? Il n'aimait plus son travail, alors il a ___. | démissionné / recruté / négocié | استقال: démissionner. | He resigned: démissionner.
+? ___ j'ai besoin, c'est de temps. | Ce dont / Ce que / Ce qui | avoir besoin de: ce dont. | avoir besoin de: ce dont.
+? Les trains ne roulent pas : c'est la ___. | grève / promotion / candidature | إضراب: la grève. | A strike: la grève.
+? Je suis ___ dès demain. | disponible / rentable / grave | متفرغ: disponible. | Free to start: disponible.

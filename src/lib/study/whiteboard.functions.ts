@@ -8,6 +8,8 @@ import { plainBoardReply, readBoardReply, readFirstBoardRow } from "./board-repl
 import type { BoardStep } from "./whiteboard";
 import { MAX_REQUEST_SEGMENTS } from "./study-resolve";
 import { WHITEBOARD_DIRECTION as direction } from "./whiteboard-prompt";
+import { getRequestHeader } from "@tanstack/react-start/server";
+import { languageFromCookie, pickText as say, type UiLanguage } from "@/lib/ui-language";
 
 const input = z.object({
   lessonId: z.string().uuid(),
@@ -103,6 +105,7 @@ export const studyBoardStep = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => input.parse(data))
   .handler(async ({ data, context }): Promise<Result> => {
+    const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
     // Subscribers only (src/lib/service-access.ts).
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     // The Uzywa Lite plans leave the whiteboard out: refuse before anything is read or counted.
@@ -111,19 +114,28 @@ export const studyBoardStep = createServerFn({ method: "POST" })
       return { ok: false, message: BOARD_NOT_IN_PLAN_TEXT, notInPlan: true };
     const { resolveRitaV3Key } = await import("@/lib/rita-provider-key.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
-    if (!key) return { ok: false, message: "خدمة شرح السبورة غير متاحة حاليًا." };
+    if (!key)
+      return {
+        ok: false,
+        message: say(
+          ui,
+          "The whiteboard explanation isn't available right now.",
+          "خدمة شرح السبورة غير متاحة حاليًا.",
+        ),
+      };
     const requestId = crypto.randomUUID();
-    const checked = await resolveRequest(context, {
-      ...data,
-      requestId,
-      action: "explain",
-      channel: "text",
-    });
+    const checked = await resolveRequest(
+      context,
+      { ...data, requestId, action: "explain", channel: "text" },
+      ui,
+    );
     if ("result" in checked)
       return {
         ok: false,
         message:
-          checked.result && !checked.result.ok ? checked.result.message : "تعذّر فتح الفقرة.",
+          checked.result && !checked.result.ok
+            ? checked.result.message
+            : say(ui, "Couldn't open the passage.", "تعذّر فتح الفقرة."),
       };
     const { quote, context: surrounding } = checked.resolved;
     // The board's voice takes from the same time as calls. Used up: stop before spending anything.
@@ -198,7 +210,15 @@ export const studyBoardStep = createServerFn({ method: "POST" })
         if (!retry.ok) return { ok: false, message: PRACTICE_FAILURE_TEXT[retry.reason] };
         step = readBoardReply(retry.reply, heading);
       }
-      if (!step) return { ok: false, message: "تعذّر قراءة الشرح. جرّب مرة ثانية." };
+      if (!step)
+        return {
+          ok: false,
+          message: say(
+            ui,
+            "Couldn't read the explanation. Try again.",
+            "تعذّر قراءة الشرح. جرّب مرة ثانية.",
+          ),
+        };
       if (!speaks) return { ok: true, step, audio: null, voice: Promise.resolve(voice) };
       if (step.narration.length > 440)
         return { ok: true, step, audio: null, voice: Promise.resolve<BoardVoiceNote>("off") };

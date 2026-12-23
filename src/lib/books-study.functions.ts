@@ -33,6 +33,8 @@ import {
   canTranslate,
   pageQuote,
 } from "@/lib/books-reader";
+import { getRequestHeader } from "@tanstack/react-start/server";
+import { languageFromCookie, pickText as say, type UiLanguage } from "@/lib/ui-language";
 
 const NOT_APPLIED = /could not find|does not exist|schema cache|PGRST20[0-9]|42883|42P01/i;
 
@@ -104,6 +106,14 @@ const WRONG_KIND: Partial<Record<StudyAction, string>> = {
   compare_arabic: "حدّد عبارة أو جملة من الصفحة عشان نقارنها بالعربي.",
   common_mistake: "حدّد جملة أو عبارة من الصفحة عشان نعرض غلطة مرتبطة فيها.",
 };
+const WRONG_KIND_EN: Partial<Record<StudyAction, string>> = {
+  word_by_word: "Select a sentence or phrase on the page so we can break down how it's built.",
+  each_word: "Select a sentence or phrase on the page so we can give you the meaning of each word.",
+  why_form:
+    "Select a word or short form on the page so we can explain why the writer used it here.",
+  compare_arabic: "Select a phrase or sentence on the page so we can compare it with Arabic.",
+  common_mistake: "Select a sentence or phrase on the page so we can show a mistake related to it.",
+};
 
 /** Checks the page and the selection and counts the request; the page's own quote and context. */
 async function resolveBookRequest(
@@ -111,9 +121,14 @@ async function resolveBookRequest(
   context: { supabase: any; userId: string },
   data: BookData,
   action: StudyAction | "translate",
+  ui: UiLanguage,
 ): Promise<{ quote: string; context: string; kind: string } | { result: Failure }> {
   const unavailable = {
-    result: { ok: false, code: "unavailable", message: "هاي الصفحة مش متاحة هلأ." } as Failure,
+    result: {
+      ok: false,
+      code: "unavailable",
+      message: say(ui, "This page isn't available right now.", "هاي الصفحة مش متاحة هلأ."),
+    } as Failure,
   };
   let pageText: string;
   let book: { title?: unknown; author?: unknown };
@@ -156,33 +171,67 @@ async function resolveBookRequest(
       result: {
         ok: false,
         code: "selection",
-        message: "ما لقيت هاد النص بالصفحة. حدّده من الصفحة نفسها مرة ثانية.",
+        message: say(
+          ui,
+          "I couldn't find that text on the page. Select it on the page itself again.",
+          "ما لقيت هاد النص بالصفحة. حدّده من الصفحة نفسها مرة ثانية.",
+        ),
       },
     };
   const kind = bookSelectionKind(found.quote);
   if (action === "translate") {
     if (!canTranslate(found.quote))
       return {
-        result: { ok: false, code: "selection", message: "التحديد كبير. حدّد فقرة أو فقرتين." },
+        result: {
+          ok: false,
+          code: "selection",
+          message: say(
+            ui,
+            "That selection is too long. Select a paragraph or two.",
+            "التحديد كبير. حدّد فقرة أو فقرتين.",
+          ),
+        },
       };
   } else if (
     kind === "too_long" &&
     !(action === "make_cards" && canMakeCards(found.quote)) &&
     !(action === "gist" && canGist(found.quote))
   )
-    return { result: { ok: false, code: "selection", message: "التحديد كبير. حدّد جزء أصغر." } };
+    return {
+      result: {
+        ok: false,
+        code: "selection",
+        message: say(
+          ui,
+          "That selection is too long. Select a smaller part.",
+          "التحديد كبير. حدّد جزء أصغر.",
+        ),
+      },
+    };
   // A long paragraph is fine for cards and «فهّمني» (checked just above); other kind rules do not
   // apply to it.
   const longCards = kind === "too_long" && (action === "make_cards" || action === "gist");
   if (kind === "non_text")
-    return { result: { ok: false, code: "selection", message: "حدّد كلمة أو جملة من الصفحة." } };
+    return {
+      result: {
+        ok: false,
+        code: "selection",
+        message: say(ui, "Select a word or sentence on the page.", "حدّد كلمة أو جملة من الصفحة."),
+      },
+    };
   if (
     action !== "translate" &&
     !longCards &&
     WRONG_KIND[action] &&
     !availableActions(kind).includes(action)
   )
-    return { result: { ok: false, code: "selection", message: WRONG_KIND[action]! } };
+    return {
+      result: {
+        ok: false,
+        code: "selection",
+        message: say(ui, WRONG_KIND_EN[action]!, WRONG_KIND[action]!),
+      },
+    };
 
   const { data: quota, error } = await context.supabase.rpc(
     data.own ? "books_take_my_study_quota" : "books_take_study_quota",
@@ -204,7 +253,11 @@ async function resolveBookRequest(
         result: {
           ok: false,
           code: "unavailable",
-          message: "يوزيوا لسا مش مفعّلة على كتبك الخاصة. جرّب بعدين.",
+          message: say(
+            ui,
+            "Uzywa isn't turned on for your own books yet. Try later.",
+            "يوزيوا لسا مش مفعّلة على كتبك الخاصة. جرّب بعدين.",
+          ),
         },
       };
     if (!missing) console.warn("Book study quota check failed", error.message);
@@ -214,11 +267,21 @@ async function resolveBookRequest(
         result: {
           ok: false,
           code: "rate_limited",
-          message: limitMessage(quota.scope === "day" ? "day" : "minute"),
+          message: limitMessage(quota.scope === "day" ? "day" : "minute", ui),
           retryAfter: Number(quota.retry_after) || 60,
         },
       };
-    return { result: { ok: false, code: "failed", message: "ما قدرت أبعث الطلب. جرّب كمان شوي." } };
+    return {
+      result: {
+        ok: false,
+        code: "failed",
+        message: say(
+          ui,
+          "I couldn't send the request. Try again in a bit.",
+          "ما قدرت أبعث الطلب. جرّب كمان شوي.",
+        ),
+      },
+    };
   }
   const where = `From the book «${String(book.title ?? "").slice(0, 200)}»${
     book.author ? ` by ${String(book.author).slice(0, 120)}` : ""
@@ -274,13 +337,23 @@ export const bookStudyText = createServerFn({ method: "POST" })
     ),
   )
   .handler(async ({ data, context }): Promise<BookTextResult> => {
+    const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
     // Subscribers only (src/lib/service-access.ts).
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
-    const outcome = await resolveBookRequest(context, data, data.action);
+    const outcome = await resolveBookRequest(context, data, data.action, ui);
     if ("result" in outcome) return outcome.result;
     const { resolveRitaV3Key } = await import("@/lib/rita-v3.server");
     const key = await resolveRitaV3Key("groq", "GROQ_API_KEY");
-    if (!key) return { ok: false, code: "failed", message: "يوزيوا مش متاحة هلأ. جرّب كمان شوي." };
+    if (!key)
+      return {
+        ok: false,
+        code: "failed",
+        message: say(
+          ui,
+          "Uzywa isn't available right now. Try again in a bit.",
+          "يوزيوا مش متاحة هلأ. جرّب كمان شوي.",
+        ),
+      };
     const { startEmithMeter } = await import("@/lib/emith-meter.server");
     const meter = await startEmithMeter(context, "book_text");
     if (!meter.ok) return { ok: false, code: "failed", message: meter.message };
@@ -320,13 +393,37 @@ export const bookStudyText = createServerFn({ method: "POST" })
           signal: AbortSignal.timeout(data.action === "translate" ? 30_000 : 15_000),
         });
         if (response.status === 429)
-          return { ok: false, code: "failed", message: "يوزيوا مشغولة شوي. جرّب كمان لحظات." };
+          return {
+            ok: false,
+            code: "failed",
+            message: say(
+              ui,
+              "Uzywa is a little busy. Try again in a moment.",
+              "يوزيوا مشغولة شوي. جرّب كمان لحظات.",
+            ),
+          };
         if (!response.ok)
-          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+          return {
+            ok: false,
+            code: "failed",
+            message: say(
+              ui,
+              "Uzywa took too long to answer. Try again.",
+              "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+            ),
+          };
         const json = await response.json();
         const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
         if (!text)
-          return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+          return {
+            ok: false,
+            code: "failed",
+            message: say(
+              ui,
+              "Uzywa took too long to answer. Try again.",
+              "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+            ),
+          };
         return {
           ok: true,
           quote: outcome.quote,
@@ -335,7 +432,15 @@ export const bookStudyText = createServerFn({ method: "POST" })
             : text.slice(0, 8000),
         };
       } catch {
-        return { ok: false, code: "failed", message: "تأخرت يوزيوا بالرد. جرّب مرة ثانية." };
+        return {
+          ok: false,
+          code: "failed",
+          message: say(
+            ui,
+            "Uzywa took too long to answer. Try again.",
+            "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+          ),
+        };
       }
     });
   });
@@ -381,11 +486,12 @@ export const bookMakeCards = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => parse(BookInput, data))
   .handler(async ({ data, context }): Promise<BookCardsResult> => {
+    const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
     // Subscribers only (src/lib/service-access.ts).
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const key = await practiceKey();
     if (!key) return NO_KEY;
-    const outcome = await resolveBookRequest(context, data, "make_cards");
+    const outcome = await resolveBookRequest(context, data, "make_cards", ui);
     if ("result" in outcome) return outcome.result;
     const meter = await emithMeter(context, "book_cards");
     if (!meter.ok) return meter;
@@ -412,11 +518,12 @@ export const bookMakeMcq = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((data: unknown) => parse(BookInput, data))
   .handler(async ({ data, context }): Promise<BookMcqResult> => {
+    const ui: UiLanguage = languageFromCookie(getRequestHeader("cookie")) ?? "en";
     // Subscribers only (src/lib/service-access.ts).
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const key = await practiceKey();
     if (!key) return NO_KEY;
-    const outcome = await resolveBookRequest(context, data, "make_mcq");
+    const outcome = await resolveBookRequest(context, data, "make_mcq", ui);
     if ("result" in outcome) return outcome.result;
     const meter = await emithMeter(context, "book_mcq");
     if (!meter.ok) return meter;

@@ -2,7 +2,6 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {
   boardContent,
-  boardSuggestions,
   boardsFrom,
   circleLine,
   hasBoardMarker,
@@ -155,10 +154,6 @@ test("the circle's voice slices reach Uzywa as a request line", () => {
   // «بالعربي» already names its language.
   assert.equal(circleLine("compare_arabic", "I work", "en"), "[بالعربي] «I work»");
   assert.ok(circleLine("try_aloud", "a ".repeat(400)).length < 340);
-  assert.equal(boardSuggestions("de")[0], "اشرحلي Akkusativ");
-  assert.equal(boardSuggestions(null).length, 3);
-  // Words go on the board too: the empty board offers a word list to ask for.
-  assert.equal(boardSuggestions("en")[2], "كلمات عن المطبخ");
 });
 
 test("a learner who learns through English gets the circle in English", () => {
@@ -166,6 +161,4 @@ test("a learner who learns through English gets the circle in English", () => {
   assert.equal(voiceSliceLabel("compare_arabic"), "بالعربي");
   // The answer is in English already, so no language is named.
   assert.equal(circleLine("why_form", "gehst", "en", "en"), "[Why this form?] «gehst»");
-  assert.equal(boardSuggestions("de", "en")[0], "Explain der, die, das");
-  assert.equal(boardSuggestions("de")[0], "اشرحلي Akkusativ");
 });

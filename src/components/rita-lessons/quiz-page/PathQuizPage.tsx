@@ -16,6 +16,8 @@ import {
 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
+import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { explanationFor, pathTitleFor } from "@/lib/path-titles-en";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import {
   installSoundUnlock,
@@ -68,15 +70,16 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
   }, []);
 
   const stop = useQuery({
-    queryKey: ["path-quiz-stop", itemId],
+    queryKey: ["path-quiz-stop", itemId, currentLearnerLanguage()],
     queryFn: async () => {
       const r = await supabase
         .from("rita_path_items")
-        .select("title")
+        .select("title,language")
         .eq("id", itemId)
         .maybeSingle();
       if (r.error) throw r.error;
-      return (r.data as { title: string } | null)?.title ?? "";
+      const row = r.data as { title: string; language: string | null } | null;
+      return pathTitleFor(row?.title ?? "", currentLearnerLanguage(), row?.language);
     },
     refetchOnWindowFocus: false,
   });
@@ -270,7 +273,8 @@ function Round({
       if (r.error) throw r.error;
       const result = r.data as { answer: number; explanation: string | null };
       const right = result.answer === choice;
-      setMarks((old) => [...old, { choice, ...result }]);
+      const explanation = explanationFor(result.explanation, currentLearnerLanguage());
+      setMarks((old) => [...old, { choice, answer: result.answer, explanation }]);
       if (right) rightAnswerSound();
       else wrongAnswerSound();
       setReaction(right ? "right" : "wrong");

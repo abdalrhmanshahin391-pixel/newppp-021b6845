@@ -130,16 +130,22 @@ export function voiceErrorMessage(error: unknown, arabic: boolean): string {
     : "Uzywa's connection stopped. Reconnect to try again.";
 }
 
-export function voiceStateWord(phase: VoicePhase, mood: string, muted: boolean): string {
-  if (phase === "failed") return "الاتصال متوقّف";
-  if (phase === "connecting") return "عم نوصلك بيوزيوا…";
+export function voiceStateWord(
+  phase: VoicePhase,
+  mood: string,
+  muted: boolean,
+  arabic: boolean,
+): string {
+  const say = (ar: string, en: string) => (arabic ? ar : en);
+  if (phase === "failed") return say("الاتصال متوقّف", "Connection stopped");
+  if (phase === "connecting") return say("عم نوصلك بيوزيوا…", "Connecting you to Uzywa…");
   // Connected, Uzywa not listening yet (her bot-ready waits until she can hear).
-  if (phase === "waiting") return "يوزيوا عم تتجهّز…";
-  if (phase === "ended") return "انتهت المكالمة";
-  if (phase === "idle") return "ابدأ مع يوزيوا";
-  if (mood === "talking" || mood === "laughing") return "بتحكي…";
-  if (mood === "thinking") return "بتفكر…";
-  return muted ? "المايك مسكّر" : "بسمعك…";
+  if (phase === "waiting") return say("يوزيوا عم تتجهّز…", "Uzywa is getting ready…");
+  if (phase === "ended") return say("انتهت المكالمة", "Call ended");
+  if (phase === "idle") return say("ابدأ مع يوزيوا", "Start with Uzywa");
+  if (mood === "talking" || mood === "laughing") return say("بتحكي…", "Speaking…");
+  if (mood === "thinking") return say("بتفكر…", "Thinking…");
+  return muted ? say("المايك مسكّر", "Mic is off") : say("بسمعك…", "Listening…");
 }
 
 /** A content-free reason for diagnostics: the refusal code, or a coarse kind of failure. */

@@ -1,0 +1,487 @@
+# Jemanden kennenlernen | التعرّف على شخص
+> أين وكيف نتعرّف على أشخاص جدد.
+W kennenlernen (lernt kennen) | يتعرّف على | Wo habt ihr euch kennengelernt? | أين تعرّفتما على بعضكما؟
+W treffen | يلتقي | Ich habe sie auf einer Hochzeit getroffen. | التقيت بها في حفل زفاف.
+W die Bekanntschaft, die Bekanntschaften | المعرفة (التعارف) | Das war eine schöne Bekanntschaft. | كانت معرفة جميلة.
+W der Bekannte / die Bekannte | الشخص المعروف (من المعارف) | Er ist ein Bekannter von meinem Bruder. | هو من معارف أخي.
+W der Freundeskreis, die Freundeskreise | دائرة الأصدقاء | Ich möchte meinen Freundeskreis erweitern. | أريد أن أوسّع دائرة أصدقائي.
+W vorstellen (stellt vor) | يعرّف شخصاً على آخر | Darf ich dir meine Freundin Lea vorstellen? | هل يمكنني أن أعرّفك على صديقتي ليا؟
+W zufällig | بالصدفة | Wir haben uns ganz zufällig im Zug getroffen. | التقينا بالصدفة تماماً في القطار.
+W der Single, die Singles | الشخص غير المرتبط | Bist du Single? | هل أنت غير مرتبط؟
+W die Party, die Partys | الحفلة | Auf der Party kannte ich niemanden. | في الحفلة لم أكن أعرف أحداً.
+W der Kurs, die Kurse | الدورة | Im Sprachkurs lernt man viele Leute kennen. | في دورة اللغة يتعرّف المرء على أشخاص كثيرين.
+W schüchtern | خجول | Am Anfang war er sehr schüchtern. | في البداية كان خجولاً جداً.
+W offen | منفتح | Sie ist offen und spricht mit allen. | هي منفتحة وتتكلم مع الجميع.
+W der erste Eindruck | الانطباع الأول | Der erste Eindruck war sehr positiv. | الانطباع الأول كان إيجابياً جداً.
+P Kennen wir uns nicht von irgendwoher? | ألا نعرف بعضنا من مكان ما؟
+P Woher kennst du Max? | من أين تعرف ماكس؟
+P Schön, dich kennenzulernen! | سعيد بالتعرّف عليك!
+P Bist du auch zum ersten Mal hier? | هل أنت أيضاً هنا للمرة الأولى؟
+D Laura: Hallo! Du bist auch im Fotokurs, oder? | لورا: مرحباً! أنت أيضاً في دورة التصوير، أليس كذلك؟
+D Sami: Ja, genau. Ich bin Sami. | سامي: نعم، بالضبط. أنا سامي.
+D Laura: Ich bin Laura. Deine Bilder letzte Woche waren toll! | لورا: أنا لورا. صورك الأسبوع الماضي كانت رائعة!
+D Sami: Danke, das ist nett. Deine auch! | سامي: شكراً، هذا لطيف. وصورك أيضاً!
+T الألمان يتعرّفون كثيراً من خلال الهوايات والنوادي والدورات والعمل. الاشتراك في نشاط تحبه طريقة طبيعية للتعرّف على أشخاص يشاركونك الاهتمامات.
+
+# Ins Gespräch kommen | بدء الحديث
+> كيف تبدأ حديثاً خفيفاً وتستمر فيه.
+W das Gespräch, die Gespräche | الحديث / المحادثة | Wir hatten ein langes Gespräch. | كان بيننا حديث طويل.
+W der Smalltalk | الحديث الخفيف | Smalltalk über das Wetter ist immer einfach. | الحديث الخفيف عن الطقس سهل دائماً.
+W ansprechen (spricht an) | يبدأ الكلام مع شخص | Ich habe mich nicht getraut, sie anzusprechen. | لم أجرؤ على أن أكلّمها.
+W sich trauen | يجرؤ | Trau dich und sag einfach Hallo! | تشجّع وقل مرحباً ببساطة!
+W das Thema, die Themen | الموضوع | Wir haben viele gemeinsame Themen. | عندنا مواضيع مشتركة كثيرة.
+W fragen | يسأل | Darf ich dich etwas fragen? | هل يمكنني أن أسألك شيئاً؟
+W erzählen | يحكي | Erzähl mal, was machst du so? | احكِ لي، ماذا تفعل عادة؟
+W zuhören (hört zu) | يُصغي | Sie kann sehr gut zuhören. | هي تُجيد الإصغاء.
+W lachen | يضحك | Wir haben den ganzen Abend gelacht. | ضحكنا طوال السهرة.
+W witzig | مضحك / خفيف الظل | Er ist wirklich witzig. | هو خفيف الظل حقاً.
+W interessant | مثير للاهتمام | Das klingt interessant! | هذا يبدو مثيراً للاهتمام!
+W peinlich | محرج | Das war mir ein bisschen peinlich. | كان هذا محرجاً لي قليلاً.
+W die Pause, die Pausen | الصمت / الاستراحة | Nach der Frage gab es eine kurze Pause. | بعد السؤال كان هناك صمت قصير.
+P Was machst du so beruflich? | ماذا تعمل؟
+P Wie gefällt dir die Stadt? | كيف تجد المدينة؟
+P Erzähl mir mehr darüber! | احكِ لي أكثر عن ذلك!
+P Ach wirklich? Ich auch! | حقاً؟ وأنا أيضاً!
+D Tim: Ist hier noch frei? | تيم: هل هذا المكان فارغ؟
+D Rana: Ja, klar. Setz dich. | رنا: نعم، طبعاً. اجلس.
+D Tim: Danke. Kommst du oft in dieses Café? | تيم: شكراً. هل تأتين كثيراً إلى هذا المقهى؟
+D Rana: Fast jeden Tag. Hier gibt es den besten Kuchen der Stadt. | رنا: تقريباً كل يوم. هنا أفضل كعك في المدينة.
+T اسأل أسئلة مفتوحة تبدأ بـ Was أو Wie أو Warum، فهي تفتح الحديث أكثر من أسئلة نعم ولا. وتجنّب في البداية الأسئلة الشخصية جداً عن المال أو العمر أو الدين.
+
+# Das Aussehen | الشكل والمظهر
+> كلمات لوصف شكل شخص بلطف.
+W das Aussehen | المظهر | Das Aussehen ist nicht das Wichtigste. | المظهر ليس أهم شيء.
+W aussehen (sieht aus) | يبدو (في الشكل) | Du siehst heute toll aus! | تبدو رائعاً اليوم!
+W groß / klein | طويل / قصير | Er ist ziemlich groß, fast zwei Meter. | هو طويل نوعاً ما، حوالي مترين.
+W schlank | نحيف (رشيق) | Sie ist schlank und sportlich. | هي رشيقة ورياضية.
+W die Haare (Plural) | الشعر | Sie hat lange, dunkle Haare. | عندها شعر طويل داكن.
+W lockig | مجعّد | Seine Haare sind kurz und lockig. | شعره قصير ومجعّد.
+W blond | أشقر | Ihr Bruder ist blond. | أخوها أشقر.
+W der Bart, die Bärte | اللحية | Der Bart steht dir gut. | اللحية تليق بك.
+W das Lächeln | الابتسامة | Sie hat ein schönes Lächeln. | عندها ابتسامة جميلة.
+W hübsch | جميل / لطيف الشكل | Das Kleid ist sehr hübsch. | الفستان جميل جداً.
+W attraktiv | جذّاب | Ich finde ihn attraktiv. | أجده جذّاباً.
+W gepflegt | أنيق / مهتم بمظهره | Er ist immer sehr gepflegt. | هو دائماً أنيق جداً.
+W der Stil | الأسلوب (في اللباس) | Ich mag deinen Stil. | يعجبني أسلوبك.
+P Wie sieht er aus? | كيف شكله؟
+P Sie hat braune Augen und trägt eine Brille. | عيناها بنيتان وتلبس نظارة.
+P Er sieht seinem Vater ähnlich. | يشبه أباه.
+P Ich erkenne dich an der roten Jacke. | سأعرفك من الجاكيت الأحمر.
+D Nour: Und wie sieht dein neuer Kollege aus? | نور: وكيف شكل زميلك الجديد؟
+D Clara: Groß, dunkle Haare, kurzer Bart. Und er lächelt immer. | كلارا: طويل، شعر داكن، لحية قصيرة. ويبتسم دائماً.
+D Nour: Klingt sympathisch! | نور: يبدو لطيفاً!
+D Clara: Ist er auch. Aber er ist schon vergeben. | كلارا: وهو كذلك. لكنه مرتبط.
+T تكلّم عن المظهر بلطف واحترام. والتعليق على وزن شخص أو جسمه يُعتبر في ألمانيا غير مهذّب، حتى لو كان القصد مدحاً.
+
+# Der Charakter | الشخصية والصفات
+> صفات تصف بها نفسك والآخرين.
+W der Charakter, die Charaktere | الشخصية / الطبع | Er hat einen starken Charakter. | عنده شخصية قوية.
+W nett | لطيف | Deine Schwester ist sehr nett. | أختك لطيفة جداً.
+W ehrlich | صادق | Ehrlichkeit ist mir sehr wichtig. | الصدق مهم جداً بالنسبة لي.
+W zuverlässig | يُعتمد عليه | Er ist ein zuverlässiger Freund. | هو صديق يُعتمد عليه.
+W humorvoll | عنده حس فكاهة | Ich suche jemanden, der humorvoll ist. | أبحث عن شخص عنده حس فكاهة.
+W geduldig | صبور | Sie ist sehr geduldig mit Kindern. | هي صبورة جداً مع الأطفال.
+W ruhig | هادئ | Er ist eher ruhig und nachdenklich. | هو هادئ ويحب التفكير.
+W ehrgeizig | طموح | Sie ist ehrgeizig und will viel erreichen. | هي طموحة وتريد أن تحقق الكثير.
+W großzügig | كريم | Mein Opa ist sehr großzügig. | جدي كريم جداً.
+W eifersüchtig | غيور | Bist du leicht eifersüchtig? | هل تغار بسهولة؟
+W romantisch | رومانسي | Er ist ein echter Romantiker. | هو رومانسي حقيقي.
+W die Eigenschaft, die Eigenschaften | الصفة | Welche Eigenschaften magst du an anderen? | ما الصفات التي تحبها في الآخرين؟
+W sympathisch | محبوب / لطيف المعشر | Ich fand ihn sofort sympathisch. | أحببته من أول لقاء.
+P Wie würdest du dich beschreiben? | كيف تصف نفسك؟
+P Meine Freunde sagen, ich bin ... | أصدقائي يقولون إني ...
+P Mir ist Ehrlichkeit am wichtigsten. | الصدق هو الأهم بالنسبة لي.
+P Wir sind sehr verschieden. | نحن مختلفان جداً.
+D Leon: Was ist dir bei einem Partner wichtig? | ليون: ما المهم بالنسبة لك في الشريك؟
+D Dana: Ehrlichkeit und Humor. Und er muss Familie mögen. | دانا: الصدق وخفة الظل. ويجب أن يحب العائلة.
+D Leon: Und Aussehen? | ليون: والشكل؟
+D Dana: Ist nicht so wichtig. Der Charakter zählt. | دانا: ليس مهماً جداً. الشخصية هي المهمة.
+T كثير من الصفات تنفى بالبادئة un-: ehrlich و unehrlich، geduldig و ungeduldig، zuverlässig و unzuverlässig.
+
+# Komplimente | المجاملات
+> كيف تمدح شخصاً بلطف وتردّ على المديح.
+W das Kompliment, die Komplimente | المجاملة / الإطراء | Danke für das Kompliment! | شكراً على الإطراء!
+W ein Kompliment machen | يجامل / يمدح | Er hat mir ein schönes Kompliment gemacht. | قال لي إطراءً جميلاً.
+W gefallen | يعجب | Dein Kleid gefällt mir sehr. | فستانك يعجبني جداً.
+W stehen | يليق بـ (الملابس) | Die Farbe steht dir wirklich gut. | اللون يليق بك حقاً.
+W bewundern | يُعجَب بـ / يقدّر | Ich bewundere deine Geduld. | أُعجب بصبرك.
+W klug | ذكي | Du bist wirklich klug. | أنت ذكي حقاً.
+W die Stimme, die Stimmen | الصوت | Du hast eine schöne Stimme. | صوتك جميل.
+W beeindruckend | مثير للإعجاب | Deine Arbeit ist beeindruckend. | عملك مثير للإعجاب.
+W ernst gemeint | بجدية / من القلب | Das war ernst gemeint! | كان هذا من القلب!
+W schmeicheln | يتملّق / يُطري | Du schmeichelst mir! | أنت تُطريني!
+W rot werden | يحمرّ وجهه خجلاً | Bei dem Kompliment ist sie rot geworden. | احمرّ وجهها من الإطراء.
+W ehrlich gesagt | بصراحة | Ehrlich gesagt finde ich dich sehr interessant. | بصراحة أجدك مثيراً جداً للاهتمام.
+P Du hast ein tolles Lachen. | ضحكتك رائعة.
+P Mit dir kann man so gut reden. | من السهل جداً الحديث معك.
+P Das ist lieb von dir. | هذا لطيف منك.
+P Danke, das freut mich! | شكراً، هذا يسعدني!
+D Yara: Du kochst echt gut! Das Essen ist fantastisch. | يارا: أنت تطبخ جيداً حقاً! الطعام رائع.
+D Ben: Danke, das freut mich! Es ist ein Rezept von meiner Mutter. | بن: شكراً، هذا يسعدني! إنها وصفة من أمي.
+D Yara: Dann musst du sie von mir grüßen. | يارا: إذن سلّم لي عليها.
+D Ben: Mache ich! | بن: سأفعل!
+T أفضل المجاملات تكون عن شيء اختاره الشخص بنفسه: أسلوبه أو ضحكته أو أفكاره أو عمله. وعندما يمدحك أحد، قل ببساطة Danke، فهذا أفضل من رفض المديح.
+
+# Interessen und Gemeinsamkeiten | الاهتمامات المشتركة
+> كيف تكتشف ما يجمعك بالآخر.
+W das Interesse, die Interessen | الاهتمام | Wir haben ähnliche Interessen. | عندنا اهتمامات متشابهة.
+W gemeinsam | مشترك / معاً | Was habt ihr gemeinsam? | ما المشترك بينكما؟
+W die Gemeinsamkeit, die Gemeinsamkeiten | الشيء المشترك | Wir haben viele Gemeinsamkeiten. | عندنا أشياء مشتركة كثيرة.
+W der Geschmack | الذوق | Wir haben denselben Musikgeschmack. | عندنا الذوق الموسيقي نفسه.
+W die Leidenschaft, die Leidenschaften | الشغف | Reisen ist meine große Leidenschaft. | السفر شغفي الكبير.
+W reisen | يسافر | Ich reise gern in neue Länder. | أحب السفر إلى بلدان جديدة.
+W die Natur | الطبيعة | Am Wochenende bin ich gern in der Natur. | في نهاية الأسبوع أحب أن أكون في الطبيعة.
+W der Film, die Filme | الفيلم | Welche Filme magst du? | أي أفلام تحب؟
+W die Musik | الموسيقى | Ohne Musik kann ich nicht leben. | لا أستطيع العيش بدون موسيقى.
+W der Lieblingsort, die Lieblingsorte | المكان المفضّل | Das ist mein Lieblingsort in der Stadt. | هذا مكاني المفضّل في المدينة.
+W ausprobieren (probiert aus) | يجرّب | Ich möchte gern Klettern ausprobieren. | أحب أن أجرّب التسلّق.
+W begeistert | متحمّس جداً | Sie war von dem Konzert begeistert. | كانت متحمسة جداً بسبب الحفلة.
+P Was machst du am liebsten? | ماذا تحب أن تفعل أكثر شيء؟
+P Das mache ich auch gern! | وأنا أيضاً أحب ذلك!
+P Hast du Lust, das mal zusammen zu machen? | هل عندك رغبة أن نفعل ذلك معاً مرة؟
+P Davon habe ich noch nie gehört. | لم أسمع بذلك من قبل.
+D Paula: Ich lese gerade ein Buch über Japan. | باولا: أقرأ الآن كتاباً عن اليابان.
+D Adam: Wirklich? Ich war letztes Jahr dort! | آدم: حقاً؟ كنت هناك السنة الماضية!
+D Paula: Wie spannend! Du musst mir alles erzählen. | باولا: مشوّق جداً! يجب أن تحكي لي كل شيء.
+D Adam: Gern. Ich zeige dir auch meine Fotos. | آدم: بكل سرور. وسأريك صوري أيضاً.
+T Lieblings- تعني «المفضّل»، وتُلصق بأي اسم: Lieblingsfilm الفيلم المفضّل، Lieblingsessen الأكل المفضّل، Lieblingsfarbe اللون المفضّل.
+
+# Kontakt austauschen | تبادل أرقام التواصل
+> كيف تطلب رقم شخص أو تعطيه رقمك بأدب.
+W die Nummer, die Nummern | الرقم | Kann ich deine Nummer haben? | هل يمكنني أن آخذ رقمك؟
+W austauschen (tauscht aus) | يتبادل | Sollen wir Nummern austauschen? | هل نتبادل الأرقام؟
+W in Kontakt bleiben | يبقى على تواصل | Lass uns in Kontakt bleiben! | لنبقَ على تواصل!
+W sich melden | يتواصل / يكلّم | Ich melde mich am Wochenende bei dir. | سأكلّمك في نهاية الأسبوع.
+W schreiben | يكتب (رسالة) | Schreib mir einfach, wenn du Zeit hast. | اكتب لي ببساطة عندما يكون عندك وقت.
+W das soziale Netzwerk | شبكة التواصل الاجتماعي | Bist du in sozialen Netzwerken? | هل أنت على شبكات التواصل الاجتماعي؟
+W folgen | يتابع | Ich folge dir auf Instagram. | أتابعك على إنستغرام.
+W das Profil, die Profile | الملف الشخصي | Ich schicke dir den Link zu meinem Profil. | سأرسل لك رابط ملفي الشخصي.
+W die Visitenkarte, die Visitenkarten | بطاقة العمل | Hier ist meine Visitenkarte. | هذه بطاقتي.
+W absagen (sagt ab) | يعتذر عن (يرفض) | Ich muss leider absagen. | للأسف يجب أن أعتذر.
+W höflich | مؤدّب | Sie hat höflich Nein gesagt. | قالت لا بأدب.
+W der Mut | الشجاعة | Ich habe all meinen Mut zusammengenommen. | جمعت كل شجاعتي.
+P Es war schön, mit dir zu reden. | كان جميلاً أن أتكلم معك.
+P Darf ich dir mal schreiben? | هل يمكنني أن أكتب لك؟
+P Lieber nicht, aber danke. | أفضّل لا، لكن شكراً.
+P Gib mir dein Handy, ich tippe meine Nummer ein. | أعطني هاتفك، سأكتب رقمي.
+D Elias: Ich muss jetzt los. Es war ein toller Abend. | إلياس: يجب أن أذهب الآن. كانت سهرة رائعة.
+D Hiba: Ja, fand ich auch. | هبة: نعم، وأنا أيضاً.
+D Elias: Wollen wir Nummern austauschen? | إلياس: هل نتبادل الأرقام؟
+D Hiba: Gern. Schreib mir, dann habe ich deine auch. | هبة: بكل سرور. اكتب لي، وهكذا يصير رقمك عندي أيضاً.
+T إذا قال لك أحد لا أو «Lieber nicht»، فاقبل ذلك بلطف ولا تسأل مرة أخرى. الاحترام أهم شيء في التعارف.
+
+# Online-Dating | التعارف عبر الإنترنت
+> كلمات تطبيقات التعارف ونصائح للأمان.
+W die Dating-App, die Dating-Apps | تطبيق التعارف | Viele Paare lernen sich heute über eine Dating-App kennen. | كثير من الأزواج يتعرّفون اليوم عبر تطبيق.
+W das Match, die Matches | التطابق (إعجاب متبادل) | Wir hatten ein Match und haben sofort geschrieben. | حصل بيننا تطابق وكتبنا فوراً.
+W liken | يُعجب بـ (على التطبيق) | Sie hat mein Profil geliked. | أعجبها ملفي الشخصي.
+W das Profilbild, die Profilbilder | صورة الملف الشخصي | Dein Profilbild ist sehr natürlich. | صورة ملفك طبيعية جداً.
+W die Beschreibung, die Beschreibungen | الوصف | In der Beschreibung steht, dass er gern kocht. | في الوصف مكتوب أنه يحب الطبخ.
+W echt | حقيقي | Ist das Foto echt? | هل الصورة حقيقية؟
+W das Fake-Profil, die Fake-Profile | الحساب المزيّف | Vorsicht vor Fake-Profilen! | احذر من الحسابات المزيفة!
+W vorsichtig | حذِر | Sei beim ersten Treffen vorsichtig. | كن حذراً في اللقاء الأول.
+W blockieren | يحظر | Wenn jemand unhöflich ist, kannst du ihn blockieren. | إذا كان أحد غير مؤدب يمكنك أن تحظره.
+W melden | يبلّغ عن | Ich habe das Profil gemeldet. | بلّغت عن الحساب.
+W öffentlich | عام / في مكان عام | Trefft euch das erste Mal an einem öffentlichen Ort. | التقيا أول مرة في مكان عام.
+W die Absicht, die Absichten | النيّة | Was sind deine Absichten? | ما هي نيّتك؟
+W ernsthaft | جاد | Ich suche etwas Ernsthaftes. | أبحث عن علاقة جادة.
+P Ich suche eine feste Beziehung. | أبحث عن علاقة ثابتة.
+P Ich möchte erst mal schreiben und mich kennenlernen. | أريد أولاً أن نكتب ونتعرّف.
+P Wie lange bist du schon auf der App? | منذ متى أنت على التطبيق؟
+P Ich schicke kein Geld. | لا أرسل مالاً.
+D Mia: Er will, dass ich ihm Geld schicke. Für ein Flugticket. | ميا: يريد أن أرسل له مالاً. من أجل تذكرة طيران.
+D Selin: Was? Ihr habt euch noch nie gesehen! | سيلين: ماذا؟ لم تريا بعضكما أبداً!
+D Mia: Ja, das ist komisch, oder? | ميا: نعم، هذا غريب، أليس كذلك؟
+D Selin: Sehr komisch. Blockier ihn und melde das Profil. | سيلين: غريب جداً. احظريه وبلّغي عن الحساب.
+T قواعد أمان مهمة: لا ترسل مالاً لشخص تعرّفت عليه على الإنترنت، ولا تعطِ عنوان بيتك في البداية، والتقِ أول مرة في مكان عام، وقل لصديق أين أنت.
+
+# Chatten und Nachrichten | المحادثة بالرسائل
+> كلمات الرسائل والعبارات المختصرة.
+W chatten | يدردش (بالرسائل) | Wir chatten jeden Abend. | ندردش كل مساء.
+W die Sprachnachricht, die Sprachnachrichten | الرسالة الصوتية | Sie schickt lieber Sprachnachrichten. | تفضّل أن ترسل رسائل صوتية.
+W antworten | يردّ | Er antwortet immer sehr schnell. | يردّ دائماً بسرعة كبيرة.
+W das Emoji, die Emojis | الوجه التعبيري | Sie benutzt viele Emojis. | تستعمل وجوهاً تعبيرية كثيرة.
+W tippen | يكتب (على الهاتف) | Ich sehe, dass du gerade tippst. | أرى أنك تكتب الآن.
+W gelesen | مقروءة | Er hat die Nachricht gelesen, aber nicht geantwortet. | قرأ الرسالة لكنه لم يردّ.
+W sich Zeit lassen | لا يستعجل | Lass dir ruhig Zeit mit der Antwort. | لا تستعجل في الرد.
+W ghosten | يختفي فجأة بلا تفسير | Nach drei Dates hat er mich geghostet. | بعد ثلاثة مواعيد اختفى فجأة بلا تفسير.
+W das Missverständnis, die Missverständnisse | سوء الفهم | Im Chat gibt es schnell Missverständnisse. | في الرسائل يحدث سوء الفهم بسرعة.
+W ironisch | ساخر | Das war ironisch gemeint! | كان ذلك سخرية!
+W der Videoanruf, die Videoanrufe | مكالمة الفيديو | Wollen wir heute einen Videoanruf machen? | هل نعمل مكالمة فيديو اليوم؟
+W die Abkürzung, die Abkürzungen | الاختصار | "LG" ist eine Abkürzung für "Liebe Grüße". | «LG» اختصار لـ «تحيات حارة».
+P Guten Morgen! Gut geschlafen? | صباح الخير! هل نمت جيداً؟
+P Ich denke an dich. | أفكر فيك.
+P Sorry, ich war beschäftigt. | آسف، كنت مشغولاً.
+P Ich freue mich schon auf Samstag! | أتطلّع إلى يوم السبت!
+D Jan: Hey, wie war dein Tag? | يان: أهلاً، كيف كان يومك؟
+D Lina: Lang, aber gut! Und deiner? | لينا: طويل، لكنه جيد! ويومك أنت؟
+D Jan: Stressig. Aber jetzt schreibe ich mit dir, also ist alles gut. | يان: مرهق. لكني الآن أكتب معك، فكل شيء بخير.
+D Lina: Wie süß! | لينا: ما ألطفك!
+T اختصارات منتشرة في الرسائل: LG أي Liebe Grüße، vllt أي vielleicht (ربما)، hdl أي hab dich lieb (أحبك، بين الأصدقاء والعائلة أيضاً)، و gn8 أي gute Nacht (تصبح على خير).
+
+# Sich verabreden | الاتفاق على موعد
+> كيف تقترح لقاءً وتتفق على الوقت والمكان.
+W sich verabreden | يتفق على موعد | Wir haben uns für Freitag verabredet. | اتفقنا على موعد يوم الجمعة.
+W die Verabredung, die Verabredungen | الموعد (للقاء) | Ich habe heute Abend eine Verabredung. | عندي موعد الليلة.
+W das Date, die Dates | الموعد الغرامي | Wie war dein Date? | كيف كان موعدك؟
+W einladen (lädt ein) | يدعو | Darf ich dich auf einen Kaffee einladen? | هل يمكنني أن أدعوك إلى فنجان قهوة؟
+W Zeit haben | عنده وقت | Hast du am Samstag Zeit? | هل عندك وقت يوم السبت؟
+W vorhaben (hat vor) | ينوي / عنده خطة | Was hast du am Wochenende vor? | ماذا تنوي أن تفعل في نهاية الأسبوع؟
+W passen | يناسب (الوقت) | Passt dir 19 Uhr? | هل الساعة السابعة مساءً تناسبك؟
+W abholen (holt ab) | يأخذ شخصاً من مكان | Soll ich dich abholen? | هل آتي لآخذك؟
+W der Treffpunkt, die Treffpunkte | مكان اللقاء | Unser Treffpunkt ist vor dem Kino. | مكان لقائنا أمام السينما.
+W verschieben | يؤجّل | Können wir das auf nächste Woche verschieben? | هل يمكن أن نؤجّل ذلك إلى الأسبوع القادم؟
+W sich verspäten | يتأخر | Ich verspäte mich zehn Minuten, sorry! | سأتأخر عشر دقائق، آسف!
+W spontan | عفوي / بلا تخطيط مسبق | Wollen wir spontan ins Kino gehen? | هل نذهب إلى السينما بشكل عفوي؟
+P Hast du Lust, etwas trinken zu gehen? | هل عندك رغبة أن نخرج لنشرب شيئاً؟
+P Wann und wo treffen wir uns? | متى وأين نلتقي؟
+P Da kann ich leider nicht. Wie wäre es mit Sonntag? | للأسف لا أستطيع في ذلك الوقت. ما رأيك بيوم الأحد؟
+P Ich freue mich! Bis dann! | أنا سعيد! إلى اللقاء!
+D Karim: Hast du diese Woche Zeit für einen Spaziergang am See? | كريم: هل عندك وقت هذا الأسبوع لنزهة على البحيرة؟
+D Johanna: Gern! Donnerstag nach der Arbeit? | يوهانا: بكل سرور! الخميس بعد العمل؟
+D Karim: Perfekt. Um sechs am Bootsverleih? | كريم: ممتاز. الساعة السادسة عند مكان تأجير القوارب؟
+D Johanna: Abgemacht! | يوهانا: اتفقنا!
+T الألمان يحبون التخطيط ويتفقون على المواعيد قبل أيام غالباً. وإذا تأخرت، أرسل رسالة قبل الموعد، فالتأخير بلا كلام يُعتبر قلة احترام.
+
+# Das erste Date | الموعد الأول
+> ماذا تقول وماذا تفعل في اللقاء الأول.
+W aufgeregt | متوتّر ومتحمّس | Vor dem ersten Date war ich total aufgeregt. | قبل الموعد الأول كنت متوتراً جداً.
+W das Treffen, die Treffen | اللقاء | Das Treffen war sehr entspannt. | كان اللقاء مريحاً جداً.
+W sich unterhalten | يتحادث | Wir haben uns stundenlang unterhalten. | تحادثنا لساعات.
+W bezahlen | يدفع | Wer bezahlt beim ersten Date? | من يدفع في الموعد الأول؟
+W spendieren | يدفع عن غيره (يعزم) | Heute spendiere ich dir den Kaffee. | اليوم أنا أدفع ثمن قهوتك.
+W getrennt zahlen | يدفع كل واحد حسابه | Wollen wir getrennt zahlen? | هل يدفع كل واحد حسابه؟
+W entspannt | مرتاح / هادئ | Die Atmosphäre war ganz entspannt. | الجو كان مريحاً تماماً.
+W die Atmosphäre | الجو | Das Restaurant hat eine schöne Atmosphäre. | المطعم جوّه جميل.
+W ehrlich sein | يكون صادقاً | Sei einfach du selbst und sei ehrlich. | كن نفسك وكن صادقاً.
+W sich wohlfühlen | يشعر بالراحة | Ich habe mich mit ihm sehr wohlgefühlt. | شعرت بالراحة معه جداً.
+W das zweite Date | الموعد الثاني | Ich hoffe auf ein zweites Date. | آمل أن يكون هناك موعد ثانٍ.
+W nach Hause bringen | يوصل إلى البيت | Soll ich dich nach Hause bringen? | هل أوصلك إلى البيت؟
+P Du siehst schön aus heute. | تبدين جميلة اليوم.
+P Ich hatte einen wunderschönen Abend. | قضيت سهرة رائعة جداً.
+P Wollen wir das bald wiederholen? | هل نكرّر ذلك قريباً؟
+P Schreib mir, wenn du gut zu Hause bist. | اكتب لي عندما تصل إلى البيت بسلامة.
+D Max: Das war ein schöner Abend. Danke! | ماكس: كانت سهرة جميلة. شكراً!
+D Leila: Ja, fand ich auch. Das Essen war super. | ليلى: نعم، وأنا أيضاً. الأكل كان رائعاً.
+D Max: Hättest du Lust auf ein zweites Treffen? | ماكس: هل عندك رغبة في لقاء ثانٍ؟
+D Leila: Sehr gern. Nächstes Mal zeige ich dir mein Lieblingscafé. | ليلى: بكل سرور. في المرة القادمة سأريك مقهاي المفضّل.
+T في ألمانيا لا توجد قاعدة ثابتة لمن يدفع. كثيرون يدفعون getrennt، وآخرون يدعون. ويمكنك أن تسأل ببساطة: Wollen wir getrennt zahlen oder darf ich dich einladen?
+
+# Zusammen ausgehen | الخروج معاً
+> أفكار للقاءات ونشاطات مشتركة.
+W ausgehen (geht aus) | يخرج (للتنزّه أو السهر) | Wir gehen heute Abend aus. | سنخرج الليلة.
+W der Spaziergang, die Spaziergänge | النزهة مشياً | Nach dem Essen machen wir einen Spaziergang. | بعد الأكل نتمشّى.
+W das Picknick, die Picknicks | النزهة مع الأكل في الطبيعة | Lass uns ein Picknick im Park machen. | لنعمل نزهة مع الأكل في الحديقة.
+W das Museum, die Museen | المتحف | Am Sonntag gehen wir ins Museum. | يوم الأحد نذهب إلى المتحف.
+W die Ausstellung, die Ausstellungen | المعرض | Die Ausstellung über Ägypten ist toll. | المعرض عن مصر رائع.
+W die Eisdiele, die Eisdielen | محل البوظة | Gehen wir noch zur Eisdiele? | هل نذهب أيضاً إلى محل البوظة؟
+W der Sonnenuntergang, die Sonnenuntergänge | غروب الشمس | Wir sehen uns den Sonnenuntergang am Fluss an. | نشاهد غروب الشمس عند النهر.
+W der Ausflug, die Ausflüge | الرحلة القصيرة | Am Wochenende machen wir einen Ausflug in die Berge. | في نهاية الأسبوع نقوم برحلة إلى الجبال.
+W das Ticket, die Tickets | التذكرة | Ich habe zwei Tickets für das Konzert. | معي تذكرتان للحفلة.
+W der Vorschlag, die Vorschläge | الاقتراح | Hast du einen Vorschlag? | هل عندك اقتراح؟
+W überraschen | يفاجئ | Ich möchte sie mit einem Ausflug überraschen. | أريد أن أفاجئها برحلة.
+W gemütlich | مريح ودافئ | Das Café ist klein und gemütlich. | المقهى صغير ومريح.
+P Worauf hast du Lust? | ماذا تحب أن نفعل؟
+P Ich überlasse dir die Entscheidung. | أترك القرار لك.
+P Ich habe eine Überraschung für dich. | عندي مفاجأة لك.
+P Das war eine super Idee! | كانت فكرة رائعة!
+D Zaid: Was wollen wir am Samstag machen? | زيد: ماذا نفعل يوم السبت؟
+D Anna: Wie wäre es mit dem Flohmarkt und danach Picknick? | آنا: ما رأيك بسوق الأغراض المستعملة ثم نزهة مع أكل؟
+D Zaid: Gute Idee! Ich mache den Hummus. | زيد: فكرة جيدة! أنا أحضّر الحمّص.
+D Anna: Und ich bringe Obst und Kuchen mit. | آنا: وأنا أجلب الفواكه والكعك.
+T عبارة Wie wäre es mit ...? طريقة لطيفة جداً لتقترح شيئاً: Wie wäre es mit einem Kaffee? أي ما رأيك بفنجان قهوة؟
+
+# Verliebt sein | الوقوع في الحب
+> كلمات المشاعر الجميلة في بداية الحب.
+W sich verlieben in | يقع في حب | Ich habe mich in ihn verliebt. | وقعت في حبه.
+W verliebt | واقع في الحب | Sie ist total verliebt. | هي واقعة في الحب تماماً.
+W die Liebe | الحب | Die Liebe kommt oft, wenn man nicht sucht. | الحب يأتي غالباً عندما لا تبحث عنه.
+W lieben | يحب (حباً عميقاً) | Ich liebe dich. | أحبك.
+W mögen | يحب (إعجاباً) | Ich mag dich sehr. | أحبك كثيراً (معجب بك جداً).
+W vermissen | يشتاق إلى / يفتقد | Ich vermisse dich jetzt schon. | أشتاق إليك من الآن.
+W das Herz, die Herzen | القلب | Mein Herz klopft ganz schnell. | قلبي يدق بسرعة كبيرة.
+W die Schmetterlinge im Bauch | فراشات في البطن (شعور الحب الأول) | Wenn ich ihn sehe, habe ich Schmetterlinge im Bauch. | عندما أراه أشعر بفراشات في بطني.
+W schwärmen für | مُعجب جداً بـ | Sie schwärmt für ihren Nachbarn. | هي معجبة جداً بجارها.
+W die Liebe auf den ersten Blick | الحب من النظرة الأولى | Glaubst du an Liebe auf den ersten Blick? | هل تؤمن بالحب من النظرة الأولى؟
+W das Gefühl, die Gefühle | الشعور | Ich weiß nicht, ob er meine Gefühle erwidert. | لا أعرف إن كان يبادلني مشاعري.
+W gestehen | يعترف | Er hat ihr endlich seine Liebe gestanden. | اعترف لها أخيراً بحبه.
+W der Schatz | العزيز / الحبيب (تدليل) | Guten Morgen, Schatz! | صباح الخير يا عزيزي!
+P Ich denke die ganze Zeit an dich. | أفكر فيك طوال الوقت.
+P Ich habe mich in dich verliebt. | لقد وقعت في حبك.
+P Mit dir ist alles schöner. | معك كل شيء أجمل.
+P Ich bin so froh, dass ich dich kenne. | أنا سعيد جداً لأني أعرفك.
+D Sara: Du lächelst die ganze Zeit. Was ist los? | سارة: أنت تبتسمين طوال الوقت. ما الأمر؟
+D Lena: Ich glaube, ich bin verliebt. | لينا: أظن أني وقعت في الحب.
+D Sara: Echt? In wen? Erzähl! | سارة: حقاً؟ بمن؟ احكي!
+D Lena: In Tarek aus meinem Kurs. Er ist so lieb. | لينا: بطارق من دورتي. هو لطيف جداً.
+T Ich liebe dich كلمة قوية في الألمانية، يقولها الناس عادة في علاقة جادة. وفي البداية يقولون أكثر: Ich mag dich أو Ich hab dich gern.
+
+# Die Beziehung | العلاقة
+> كلمات العلاقة بين شخصين.
+W die Beziehung, die Beziehungen | العلاقة | Wir sind seit einem Jahr in einer Beziehung. | نحن في علاقة منذ سنة.
+W der Freund / die Freundin | الحبيب / الحبيبة (أو الصديق) | Das ist meine Freundin Maria. | هذه صديقتي (حبيبتي) ماريا.
+W der Partner / die Partnerin | الشريك / الشريكة | Mein Partner arbeitet in Hamburg. | شريكي يعمل في هامبورغ.
+W zusammen sein | يكونان معاً (مرتبطين) | Seit wann seid ihr zusammen? | منذ متى أنتما مرتبطان؟
+W das Vertrauen | الثقة | Vertrauen ist in einer Beziehung das Wichtigste. | الثقة هي أهم شيء في العلاقة.
+W vertrauen | يثق بـ | Ich vertraue dir. | أنا أثق بك.
+W treu | وفيّ | Er ist ihr immer treu geblieben. | بقي وفياً لها دائماً.
+W der Respekt | الاحترام | Respekt muss von beiden Seiten kommen. | الاحترام يجب أن يأتي من الطرفين.
+W die Fernbeziehung, die Fernbeziehungen | علاقة عن بُعد | Eine Fernbeziehung ist nicht immer leicht. | العلاقة عن بُعد ليست سهلة دائماً.
+W der Alltag | الحياة اليومية | Im Alltag zeigt sich, ob man zusammenpasst. | في الحياة اليومية يظهر إذا كنتما متناسبين.
+W zusammenziehen (zieht zusammen) | يسكنان معاً | Nächstes Jahr wollen wir zusammenziehen. | السنة القادمة نريد أن نسكن معاً.
+W zusammenpassen (passt zusammen) | يتناسبان | Ich glaube, wir passen gut zusammen. | أظن أننا نتناسب جيداً.
+W kompliziert | معقّد | Es ist kompliziert. | الأمر معقّد.
+P Wir sind ein Paar. | نحن ثنائي.
+P Ich bin glücklich vergeben. | أنا مرتبط وسعيد.
+P Du bist mir sehr wichtig. | أنت مهم جداً بالنسبة لي.
+P Wir verbringen viel Zeit zusammen. | نقضي وقتاً كثيراً معاً.
+D Kollegin: Bist du eigentlich in einer Beziehung? | زميلة: هل أنت مرتبط في الحقيقة؟
+D Hamza: Ja, meine Verlobte lebt noch in Jordanien. | حمزة: نعم، خطيبتي ما زالت تعيش في الأردن.
+D Kollegin: Oh, eine Fernbeziehung. Ist das schwer? | الزميلة: أوه، علاقة عن بُعد. هل هذا صعب؟
+D Hamza: Manchmal. Aber wir telefonieren jeden Tag. | حمزة: أحياناً. لكننا نتكلم كل يوم بالهاتف.
+T انتبه: mein Freund أو meine Freundin قد تعني الحبيب أو مجرد صديق، حسب السياق. لتوضّح أنه صديق فقط قل: ein Freund von mir أو eine Freundin von mir.
+
+# Werte und Zukunft | القيم والمستقبل
+> حديث جاد عن الحياة والعائلة والأحلام.
+W der Wert, die Werte | القيمة | Wir haben die gleichen Werte. | عندنا القيم نفسها.
+W wichtig | مهم | Familie ist mir sehr wichtig. | العائلة مهمة جداً بالنسبة لي.
+W die Zukunft | المستقبل | Wie stellst du dir deine Zukunft vor? | كيف تتخيّل مستقبلك؟
+W der Traum, die Träume | الحلم | Mein Traum ist ein Haus am Meer. | حلمي بيت على البحر.
+W sich wünschen | يتمنّى | Ich wünsche mir später zwei Kinder. | أتمنى أن يكون عندي طفلان لاحقاً.
+W die Religion, die Religionen | الدين | Religion spielt in meinem Leben eine große Rolle. | الدين يلعب دوراً كبيراً في حياتي.
+W der Glaube | الإيمان | Mein Glaube gibt mir Kraft. | إيماني يعطيني القوة.
+W die Kultur, die Kulturen | الثقافة | Wir kommen aus verschiedenen Kulturen. | نحن من ثقافتين مختلفتين.
+W die Tradition, die Traditionen | العادة / التقليد | In meiner Familie sind Traditionen wichtig. | في عائلتي العادات مهمة.
+W der Kompromiss, die Kompromisse | الحل الوسط | In einer Beziehung braucht man Kompromisse. | في العلاقة نحتاج حلولاً وسطاً.
+W die Ehe | الزواج | Für mich ist die Ehe ein Versprechen fürs Leben. | الزواج بالنسبة لي وعد مدى الحياة.
+W ernst nehmen | يأخذ على محمل الجد | Ich nehme unsere Beziehung sehr ernst. | آخذ علاقتنا على محمل الجد.
+P Was ist dir im Leben wichtig? | ما المهم بالنسبة لك في الحياة؟
+P Wo siehst du dich in fünf Jahren? | أين ترى نفسك بعد خمس سنوات؟
+P Darüber müssen wir ehrlich reden. | يجب أن نتكلم عن هذا بصراحة.
+P Für mich ist das sehr wichtig. | هذا مهم جداً بالنسبة لي.
+D Omar: Kannst du dir vorstellen, später in Jordanien zu leben? | عمر: هل يمكنك أن تتخيّلي أن تعيشي لاحقاً في الأردن؟
+D Julia: Vielleicht ein paar Jahre. Und du hier in Deutschland? | يوليا: ربما بضع سنوات. وأنت هنا في ألمانيا؟
+D Omar: Ja, das kann ich mir gut vorstellen. | عمر: نعم، أستطيع أن أتخيّل ذلك جيداً.
+D Julia: Dann finden wir bestimmt einen Weg. | يوليا: إذن سنجد طريقاً بالتأكيد.
+T تكلّما عن الأمور المهمة مبكراً: الدين والعائلة والأولاد والمكان الذي تريدان العيش فيه. الصراحة في البداية توفّر مشاكل كثيرة لاحقاً.
+
+# Streit und Versöhnung | الخلاف والصلح
+> كيف تتكلم عن الخلاف وتعتذر وتتصالح.
+W der Streit | الخلاف / الشجار | Wir hatten gestern einen kleinen Streit. | كان بيننا خلاف صغير أمس.
+W sich streiten | يتشاجر / يختلف | Worüber habt ihr euch gestritten? | على ماذا اختلفتما؟
+W sauer | زعلان / منزعج | Bist du noch sauer auf mich? | هل ما زلت زعلاناً مني؟
+W verletzen | يجرح | Deine Worte haben mich verletzt. | كلماتك جرحتني.
+W enttäuscht | خائب الأمل | Ich bin enttäuscht, dass du nicht gekommen bist. | أنا خائب الأمل لأنك لم تأتِ.
+W die Entschuldigung, die Entschuldigungen | الاعتذار | Ich nehme deine Entschuldigung an. | أقبل اعتذارك.
+W sich entschuldigen | يعتذر | Ich möchte mich bei dir entschuldigen. | أريد أن أعتذر لك.
+W verzeihen | يسامح | Kannst du mir verzeihen? | هل يمكنك أن تسامحني؟
+W sich versöhnen | يتصالح | Nach dem Streit haben wir uns schnell versöhnt. | بعد الخلاف تصالحنا بسرعة.
+W die Eifersucht | الغيرة | Eifersucht macht vieles kaputt. | الغيرة تخرّب أشياء كثيرة.
+W missverstehen | يسيء الفهم | Du hast mich falsch verstanden. | لقد فهمتني بشكل خاطئ.
+W in Ruhe reden | يتكلم بهدوء | Lass uns in Ruhe darüber reden. | لنتكلم عن ذلك بهدوء.
+P Es tut mir leid, das war nicht so gemeint. | أنا آسف، لم أقصد ذلك.
+P Ich brauche ein bisschen Zeit für mich. | أحتاج قليلاً من الوقت لنفسي.
+P Ich verstehe, warum du sauer bist. | أفهم لماذا أنت زعلان.
+P Lass uns wieder gut sein. | لنتصالح ونرجع كما كنا.
+D Rania: Du hast mich den ganzen Abend nicht angerufen. | رانيا: لم تتصل بي طوال المساء.
+D Lukas: Mein Handy war leer. Es tut mir wirklich leid. | لوكاس: بطارية هاتفي كانت فارغة. أنا آسف حقاً.
+D Rania: Ich habe mir Sorgen gemacht. | رانيا: لقد قلقت عليك.
+D Lukas: Das verstehe ich. Nächstes Mal sage ich vorher Bescheid. | لوكاس: أفهم ذلك. في المرة القادمة سأخبرك مسبقاً.
+T Sauer معناها الحرفي «حامض»، لكن في الكلام اليومي تعني «زعلان» أو «غاضب»: Ich bin sauer auf dich أي أنا زعلان منك.
+
+# Grenzen und Respekt | الحدود والاحترام
+> كيف تقول ما تريد وما لا تريد بوضوح.
+W die Grenze, die Grenzen | الحد | Jeder Mensch hat seine Grenzen. | لكل إنسان حدوده.
+W respektieren | يحترم | Ich respektiere deine Entscheidung. | أحترم قرارك.
+W Nein sagen | يقول لا | Man darf immer Nein sagen. | يحق للمرء دائماً أن يقول لا.
+W das Einverständnis | الموافقة | Ohne Einverständnis geht nichts. | بدون موافقة لا يحدث شيء.
+W unangenehm | مزعج / غير مريح | Diese Frage ist mir unangenehm. | هذا السؤال غير مريح لي.
+W drängen | يُلحّ / يضغط على | Bitte dräng mich nicht. | لا تضغط عليّ من فضلك.
+W das Tempo | السرعة / الإيقاع | Lass uns das in unserem Tempo machen. | لنفعل ذلك بالسرعة التي تناسبنا.
+W der Abstand | المسافة | Ich brauche gerade etwas Abstand. | أحتاج الآن بعض المسافة.
+W die Privatsphäre | الخصوصية | Bitte respektier meine Privatsphäre. | احترم خصوصيتي من فضلك.
+W die Belästigung | التحرّش / الإزعاج | Belästigung ist in Deutschland strafbar. | التحرّش يعاقب عليه القانون في ألمانيا.
+W sich sicher fühlen | يشعر بالأمان | Ich will mich bei dir sicher fühlen. | أريد أن أشعر بالأمان معك.
+W klar | واضح | Ich sage es ganz klar: Nein. | أقولها بوضوح تام: لا.
+P Nein, danke. Das möchte ich nicht. | لا، شكراً. لا أريد ذلك.
+P Das geht mir zu schnell. | هذا سريع جداً بالنسبة لي.
+P Bitte hör auf. | توقّف من فضلك.
+P Danke, dass du das respektierst. | شكراً لأنك تحترم ذلك.
+D Felix: Komm doch noch mit zu der Party! | فيليكس: تعالي معنا إلى الحفلة!
+D Amira: Nein, danke. Ich möchte nach Hause. | أميرة: لا، شكراً. أريد أن أعود إلى البيت.
+D Felix: Okay, kein Problem. Soll ich dich zur Bahn bringen? | فيليكس: حسناً، لا مشكلة. هل أوصلك إلى القطار؟
+D Amira: Das ist nett, danke. | أميرة: هذا لطيف، شكراً.
+T Nein يعني لا. الشخص المحترم يقبل الرفض بدون ضغط ولا أسئلة. وإذا شعرت بخطر أو تحرّش، اطلب المساعدة من الناس حولك أو اتصل بالشرطة على 110.
+
+# Familie und Freunde kennenlernen | التعرّف على الأهل والأصدقاء
+> لقاء أهل الشريك وأصدقائه.
+W die Familie, die Familien | العائلة | Am Sonntag lerne ich seine Familie kennen. | يوم الأحد سأتعرّف على عائلته.
+W die Schwiegereltern (Plural) | أهل الزوج أو الزوجة | Meine Schwiegereltern sind sehr herzlich. | أهل زوجي ودودون جداً.
+W die Schwiegermutter, die Schwiegermütter | الحماة (أم الزوج أو الزوجة) | Meine Schwiegermutter kocht fantastisch. | حماتي تطبخ بشكل رائع.
+W der Schwiegervater, die Schwiegerväter | الحمو (أبو الزوج أو الزوجة) | Mit meinem Schwiegervater spiele ich Schach. | ألعب الشطرنج مع حموي.
+W besuchen | يزور | Wir besuchen am Wochenende ihre Eltern. | نزور أهلها في نهاية الأسبوع.
+W der Eindruck, die Eindrücke | الانطباع | Ich will einen guten Eindruck machen. | أريد أن أترك انطباعاً جيداً.
+W das Mitbringsel, die Mitbringsel | الهدية الصغيرة للزيارة | Bring ein kleines Mitbringsel mit, zum Beispiel Blumen. | أحضر هدية صغيرة معك، مثلاً ورداً.
+W herzlich | ودود / من القلب | Sie haben mich sehr herzlich empfangen. | استقبلوني بحفاوة كبيرة.
+W aufgenommen werden | يُستقبَل / يُقبَل (في مجموعة) | Ich wurde in die Familie gut aufgenommen. | استُقبلت في العائلة بشكل جيد.
+W die Clique, die Cliquen | الشلّة (مجموعة الأصدقاء) | Am Freitag triffst du meine Clique. | يوم الجمعة ستلتقي بشلّتي.
+W akzeptieren | يتقبّل | Seine Eltern haben mich sofort akzeptiert. | أهله تقبّلوني فوراً.
+W nervös | متوتر | Ich bin nervös wegen des Essens mit deinen Eltern. | أنا متوتر بسبب العشاء مع أهلك.
+P Vielen Dank für die Einladung! | شكراً جزيلاً على الدعوة!
+P Ich habe schon viel von Ihnen gehört. | سمعت عنكم الكثير.
+P Bei Ihnen ist es sehr gemütlich. | بيتكم مريح ودافئ جداً.
+P Darf ich beim Abwasch helfen? | هل يمكنني أن أساعد في غسل الصحون؟
+D Mutter: Schön, dass Sie da sind! Kommen Sie herein. | الأم: سعداء بوجودك! تفضّل بالدخول.
+D Nabil: Vielen Dank für die Einladung. Die Blumen sind für Sie. | نبيل: شكراً جزيلاً على الدعوة. هذا الورد لك.
+D Mutter: Oh, wie lieb! Setzen Sie sich, das Essen ist gleich fertig. | الأم: أوه، ما ألطفك! اجلس، الأكل سيجهز حالاً.
+D Nabil: Es riecht wunderbar! | نبيل: الرائحة رائعة!
+T عند زيارة أهل الشريك لأول مرة، كن في الموعد، وأحضر هدية صغيرة مثل الورد أو الحلوى، وخاطب الأهل بـ Sie حتى يقولوا لك du.
+
+# Besondere Tage und Geschenke | المناسبات الخاصة والهدايا
+> أعياد الميلاد والذكرى السنوية والهدايا.
+W der Geburtstag, die Geburtstage | عيد الميلاد | Alles Gute zum Geburtstag! | كل عام وأنت بخير!
+W der Jahrestag, die Jahrestage | الذكرى السنوية | Morgen ist unser erster Jahrestag. | غداً ذكرانا السنوية الأولى.
+W das Geschenk, die Geschenke | الهدية | Das Geschenk ist wunderschön! | الهدية جميلة جداً!
+W schenken | يهدي | Was schenkst du ihr zum Geburtstag? | ماذا ستهديها في عيد ميلادها؟
+W die Überraschung, die Überraschungen | المفاجأة | Ich plane eine Überraschung für ihn. | أخطّط لمفاجأة له.
+W der Blumenstrauß, die Blumensträuße | باقة الورد | Er hat mir einen Blumenstrauß mitgebracht. | أحضر لي باقة ورد.
+W die Rose, die Rosen | الوردة | Rote Rosen sind ein Zeichen der Liebe. | الورود الحمراء علامة على الحب.
+W die Karte, die Karten | البطاقة | Ich habe dir eine Karte geschrieben. | كتبت لك بطاقة.
+W feiern | يحتفل | Wie wollen wir feiern? | كيف نحتفل؟
+W der Valentinstag | عيد الحب | Am Valentinstag gehen viele Paare essen. | في عيد الحب يخرج كثير من الأزواج للعشاء.
+W sich bedanken | يشكر | Ich möchte mich für das Geschenk bedanken. | أريد أن أشكرك على الهدية.
+W die Erinnerung, die Erinnerungen | الذكرى | Das Foto ist eine schöne Erinnerung. | الصورة ذكرى جميلة.
+P Das wäre doch nicht nötig gewesen! | لم يكن هناك داعٍ لذلك! (عند استلام هدية)
+P Ich hoffe, es gefällt dir. | أتمنى أن يعجبك.
+P Mach es auf! | افتحه!
+P Auf viele weitere Jahre! | إلى سنوات كثيرة أخرى معاً!
+D Noah: Alles Gute zum Jahrestag, Schatz! Hier, für dich. | نوح: كل عام ونحن معاً يا عزيزتي! تفضّلي، هذا لك.
+D Huda: Oh, was ist das? Darf ich es aufmachen? | هدى: أوه، ما هذا؟ هل يمكنني أن أفتحه؟
+D Noah: Natürlich! | نوح: طبعاً!
+D Huda: Ein Fotoalbum von unserem Jahr! Das ist so schön. | هدى: ألبوم صور من سنتنا! هذا جميل جداً.
+T في ألمانيا لا يهنّئون بعيد الميلاد قبل اليوم نفسه، لأن ذلك يُعتبر نذير سوء. وعادة يفتح الشخص الهدية أمامك مباشرة ويشكرك.
+
+# Verlobung und Hochzeit | الخطوبة والزفاف
+> كلمات الطلب والخطوبة والعرس.
+W der Heiratsantrag, die Heiratsanträge | طلب الزواج | Er hat ihr am Meer einen Heiratsantrag gemacht. | طلب يدها للزواج على البحر.
+W sich verloben | يخطب | Wir haben uns im Sommer verlobt. | خطبنا في الصيف.
+W die Verlobung, die Verlobungen | الخطوبة | Die Verlobung feiern wir mit der Familie. | نحتفل بالخطوبة مع العائلة.
+W der Verlobte / die Verlobte | الخطيب / الخطيبة | Das ist mein Verlobter, Rami. | هذا خطيبي رامي.
+W heiraten | يتزوّج | Wir heiraten im Mai. | سنتزوّج في أيار (مايو).
+W die Hochzeit, die Hochzeiten | العرس / الزفاف | Die Hochzeit war wunderschön. | العرس كان جميلاً جداً.
+W die Braut, die Bräute | العروس | Die Braut trägt ein weißes Kleid. | العروس تلبس فستاناً أبيض.
+W der Bräutigam, die Bräutigame | العريس | Der Bräutigam war sehr aufgeregt. | العريس كان متوتراً جداً.
+W der Ring, die Ringe | الخاتم | Der Ring passt perfekt. | الخاتم مناسب تماماً.
+W das Standesamt, die Standesämter | مكتب الأحوال المدنية | Wir heiraten zuerst auf dem Standesamt. | نتزوّج أولاً في مكتب الأحوال المدنية.
+W die Gäste (Plural) | الضيوف | Wir haben hundert Gäste eingeladen. | دعونا مئة ضيف.
+W das Ehepaar, die Ehepaare | الزوجان | Das neue Ehepaar fährt nach Italien. | الزوجان الجديدان يسافران إلى إيطاليا.
+W die Flitterwochen (Plural) | شهر العسل | Wo verbringt ihr die Flitterwochen? | أين ستقضيان شهر العسل؟
+P Willst du mich heiraten? | هل تتزوّجينني؟
+P Ja, ich will! | نعم، أقبل!
+P Herzlichen Glückwunsch zur Hochzeit! | مبروك الزواج!
+P Wir wünschen euch alles Gute für die Zukunft. | نتمنى لكما كل الخير في المستقبل.
+D Freundin: Zeig mal den Ring! Wie schön! | صديقة: أريني الخاتم! ما أجمله!
+D Salma: Danke! Er hat mich gestern gefragt. | سلمى: شكراً! طلب يدي أمس.
+D Freundin: Und wann ist die Hochzeit? | الصديقة: ومتى العرس؟
+D Salma: Nächsten Sommer, in Amman und hier. | سلمى: الصيف القادم، في عمّان وهنا.
+T في ألمانيا الزواج الرسمي يكون في Standesamt فقط، وبعده يمكن أن يكون هناك احتفال ديني أو عرس كبير. ويحتاج الأجانب أوراقاً كثيرة، فابدأ بالسؤال مبكراً.

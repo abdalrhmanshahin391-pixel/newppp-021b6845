@@ -5,8 +5,6 @@ import {
   subscriptionLabel,
   settingsDate,
   settingsText as t,
-  SETTINGS_METERS,
-  settingsAllowance,
   type SettingsLang,
 } from "@/lib/settings";
 
@@ -219,23 +217,14 @@ export function PlanSettings({
     </>
   );
 }
-export function UsageSettings({
-  lang,
-  query,
-}: {
-  lang: SettingsLang;
-  query: SettingsData["plan"];
-}) {
-  const data = query.data;
-  if (!data && query.isError)
-    return <SettingsFailure lang={lang} onRetry={() => void query.refetch()} />;
-  if (!data) return <SettingsLoading lang={lang} />;
+export function UsageSettings({ lang }: { lang: SettingsLang }) {
+  const voice = useVoiceTime();
+  const requests = useGroqRequests();
+  const refreshing = voice.isFetching || requests.isFetching;
   const format = (number: number) =>
     new Intl.NumberFormat(lang === "ar" ? "ar-JO" : "en-GB", { maximumFractionDigits: 0 }).format(
       number,
     );
-  if (!data.plan || !data.usage)
-    return <SettingsFailure lang={lang} onRetry={() => void query.refetch()} />;
   return (
     <>
       <p className="settings-section-note">
@@ -245,72 +234,20 @@ export function UsageSettings({
           "هذه حدود الخدمات الفعلية على حسابك، وتشمل رصيد الباقات الإضافية.",
         )}
       </p>
-      {query.isError && (
-        <SettingsNotice kind="error">
-          {t(
-            lang,
-            "Couldn’t refresh. Your last loaded balance is shown.",
-            "تعذّر التحديث. المعروض هو آخر رصيد تم تحميله.",
-          )}
-        </SettingsNotice>
-      )}
       <div className="settings-usage-list">
         <PlanAllowances lang={lang} format={format} />
-        {SETTINGS_METERS.map((meter) => {
-          const balance = settingsAllowance(data, meter);
-          return (
-            <div key={meter.key} className="settings-usage-row">
-              <div className="settings-usage-heading">
-                <h3>{t(lang, meter.en, meter.ar)}</h3>
-                <span>
-                  {balance.total === null
-                    ? t(lang, "Unlimited", "غير محدود")
-                    : balance.total === undefined
-                      ? t(lang, "Not available", "غير متاح")
-                      : t(
-                          lang,
-                          `${format(balance.left!)} remaining`,
-                          `${format(balance.left!)} متبقي`,
-                        )}
-                </span>
-              </div>
-              {balance.total !== null && balance.total !== undefined && balance.total > 0 && (
-                <div
-                  className="settings-meter"
-                  role="progressbar"
-                  aria-label={t(lang, meter.en, meter.ar)}
-                  aria-valuemin={0}
-                  aria-valuemax={balance.total}
-                  aria-valuenow={Math.min(balance.used, balance.total)}
-                  aria-valuetext={t(
-                    lang,
-                    `${format(balance.used)} used of ${format(balance.total)}`,
-                    `${format(balance.used)} مستخدم من ${format(balance.total)}`,
-                  )}
-                >
-                  <span style={{ width: `${balance.percent}%` }} />
-                </div>
-              )}
-              <p className="settings-hint">
-                {t(lang, `${format(balance.used)} used`, `${format(balance.used)} مستخدم`)}
-                {balance.total !== null &&
-                  balance.total !== undefined &&
-                  ` · ${t(lang, `${format(balance.total)} total`, `${format(balance.total)} إجمالي`)}`}
-                {balance.extra > 0 &&
-                  ` · ${t(lang, `${format(balance.extra)} from extra packs`, `${format(balance.extra)} من الباقات الإضافية`)}`}
-              </p>
-            </div>
-          );
-        })}
       </div>
       <div className="settings-actions">
         <button
           type="button"
           className="settings-button settings-button-secondary"
-          disabled={query.isFetching}
-          onClick={() => void query.refetch()}
+          disabled={refreshing}
+          onClick={() => {
+            void voice.refetch();
+            void requests.refetch();
+          }}
         >
-          {query.isFetching
+          {refreshing
             ? t(lang, "Refreshing…", "جاري التحديث…")
             : t(lang, "Refresh balance", "تحديث الرصيد")}
         </button>
