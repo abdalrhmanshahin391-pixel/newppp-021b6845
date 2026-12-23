@@ -511,7 +511,14 @@
   }
   .sh-step {
     align-items: flex-start;
-    gap: 14px;
+    gap: 12px;
+  }
+  .sh-step .sh-dates {
+    font-size: 13.5px;
+    white-space: nowrap;
+  }
+  .sh-step .sh-dates > span {
+    gap: 5px;
   }
   .sh-set > ol {
     gap: 18px;

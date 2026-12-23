@@ -559,6 +559,17 @@ async function sessions(size, ui) {
     "the hard one waits in the review",
   );
   await shot(page, `${name}-later`);
+  await page.locator(".sh-turn").evaluate((node) => {
+    scrollTo(0, node.getBoundingClientRect().top + scrollY - 20);
+  });
+  // The dates fit on their line and stay clear of the arrow.
+  const wide = await page.evaluate(() =>
+    [...document.querySelectorAll(".sh-step > span:nth-child(2)")].some(
+      (one) => one.scrollWidth > one.clientWidth + 1,
+    ),
+  );
+  assert.ok(!wide, "a date runs out of its place");
+  await shot(page, `${name}-list`);
 
   // A finished one opens again, and can be called unfinished and finished by hand.
   await step(1).click();
