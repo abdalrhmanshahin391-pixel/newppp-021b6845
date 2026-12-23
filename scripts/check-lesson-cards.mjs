@@ -287,11 +287,16 @@ try {
         (await flip.innerText()).includes("Guten Morgen"),
         `${tag}: the first card's front shows`,
       );
-      assert.ok((await flip.innerText()).includes("صباح الخير"), `${tag}: its back is on the card`);
+      assert.ok(
+        !(await flip.innerText()).includes("صباح الخير"),
+        `${tag}: its back is hidden before the flip`,
+      );
       await page.getByRole("button", { name: "Show answer" }).click();
       await page
         .getByRole("button", { name: "Got it" })
         .waitFor({ state: "visible", timeout: 3000 });
+      await page.waitForTimeout(300);
+      assert.ok((await flip.innerText()).includes("صباح الخير"), `${tag}: its back shows after it`);
       await page.waitForTimeout(700);
       await shot(page, `${tag}-review`);
       await page.close();

@@ -33,6 +33,7 @@ import { Route as RitaLessonsRouteImport } from './routes/rita-lessons'
 import { Route as RitaLiveRouteImport } from './routes/rita-live'
 import { Route as RitaStudyRouteImport } from './routes/rita-study'
 import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as ShadowingRouteImport } from './routes/shadowing'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as StartRouteImport } from './routes/start'
 import { Route as StudyRouteImport } from './routes/study'
@@ -59,6 +60,7 @@ import { Route as AdminPromoCodesRouteImport } from './routes/admin.promo-codes'
 import { Route as AdminPublishRouteImport } from './routes/admin.publish'
 import { Route as AdminRitaVoiceRouteImport } from './routes/admin.rita-voice'
 import { Route as AdminRitaxAnnouncementsRouteImport } from './routes/admin.ritax-announcements'
+import { Route as AdminShadowingVoiceRouteImport } from './routes/admin.shadowing-voice'
 import { Route as AdminStudySampleRouteImport } from './routes/admin.study-sample'
 import { Route as AdminSupportRouteImport } from './routes/admin.support'
 import { Route as AdminToolkitRouteImport } from './routes/admin.toolkit'
@@ -88,6 +90,7 @@ import { Route as AdminRitaQualityIssueIdRouteImport } from './routes/admin.rita
 import { Route as AdminSpacesIndexRouteImport } from './routes/admin.spaces.index'
 import { Route as AdminSpacesSpaceIdRouteImport } from './routes/admin.spaces.$spaceId'
 import { Route as ApiAdminGenerateImageRouteImport } from './routes/api/admin/generate-image'
+import { Route as ApiAdminVoicePackRouteImport } from './routes/api/admin/voice-pack'
 import { Route as ApiGermanScoreRouteImport } from './routes/api/german/score'
 import { Route as ApiGermanTtsRouteImport } from './routes/api/german/tts'
 import { Route as ApiPublicArchiveSolverRouteImport } from './routes/api/public/archive-solver'
@@ -237,6 +240,11 @@ const SettingsRoute = SettingsRouteImport.update({
   path: '/settings',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ShadowingRoute = ShadowingRouteImport.update({
+  id: '/shadowing',
+  path: '/shadowing',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
@@ -367,6 +375,11 @@ const AdminRitaVoiceRoute = AdminRitaVoiceRouteImport.update({
 const AdminRitaxAnnouncementsRoute = AdminRitaxAnnouncementsRouteImport.update({
   id: '/admin/ritax-announcements',
   path: '/admin/ritax-announcements',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminShadowingVoiceRoute = AdminShadowingVoiceRouteImport.update({
+  id: '/admin/shadowing-voice',
+  path: '/admin/shadowing-voice',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminStudySampleRoute = AdminStudySampleRouteImport.update({
@@ -513,6 +526,11 @@ const AdminSpacesSpaceIdRoute = AdminSpacesSpaceIdRouteImport.update({
 const ApiAdminGenerateImageRoute = ApiAdminGenerateImageRouteImport.update({
   id: '/api/admin/generate-image',
   path: '/api/admin/generate-image',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAdminVoicePackRoute = ApiAdminVoicePackRouteImport.update({
+  id: '/api/admin/voice-pack',
+  path: '/api/admin/voice-pack',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiGermanScoreRoute = ApiGermanScoreRouteImport.update({
@@ -683,6 +701,7 @@ export interface FileRoutesByFullPath {
   '/rita-live': typeof RitaLiveRoute
   '/rita-study': typeof RitaStudyRoute
   '/settings': typeof SettingsRoute
+  '/shadowing': typeof ShadowingRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/start': typeof StartRoute
   '/study': typeof StudyRouteWithChildren
@@ -708,6 +727,7 @@ export interface FileRoutesByFullPath {
   '/admin/publish': typeof AdminPublishRoute
   '/admin/rita-voice': typeof AdminRitaVoiceRoute
   '/admin/ritax-announcements': typeof AdminRitaxAnnouncementsRoute
+  '/admin/shadowing-voice': typeof AdminShadowingVoiceRoute
   '/admin/study-sample': typeof AdminStudySampleRoute
   '/admin/support': typeof AdminSupportRoute
   '/admin/toolkit': typeof AdminToolkitRoute
@@ -736,6 +756,7 @@ export interface FileRoutesByFullPath {
   '/admin/rita-quality/$issueId': typeof AdminRitaQualityIssueIdRoute
   '/admin/spaces/$spaceId': typeof AdminSpacesSpaceIdRoute
   '/api/admin/generate-image': typeof ApiAdminGenerateImageRoute
+  '/api/admin/voice-pack': typeof ApiAdminVoicePackRoute
   '/api/german/score': typeof ApiGermanScoreRoute
   '/api/german/tts': typeof ApiGermanTtsRoute
   '/api/public/archive-solver': typeof ApiPublicArchiveSolverRoute
@@ -792,6 +813,7 @@ export interface FileRoutesByTo {
   '/rita-live': typeof RitaLiveRoute
   '/rita-study': typeof RitaStudyRoute
   '/settings': typeof SettingsRoute
+  '/shadowing': typeof ShadowingRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/start': typeof StartRoute
   '/terms': typeof TermsRoute
@@ -816,6 +838,7 @@ export interface FileRoutesByTo {
   '/admin/publish': typeof AdminPublishRoute
   '/admin/rita-voice': typeof AdminRitaVoiceRoute
   '/admin/ritax-announcements': typeof AdminRitaxAnnouncementsRoute
+  '/admin/shadowing-voice': typeof AdminShadowingVoiceRoute
   '/admin/study-sample': typeof AdminStudySampleRoute
   '/admin/support': typeof AdminSupportRoute
   '/admin/toolkit': typeof AdminToolkitRoute
@@ -844,6 +867,7 @@ export interface FileRoutesByTo {
   '/admin/rita-quality/$issueId': typeof AdminRitaQualityIssueIdRoute
   '/admin/spaces/$spaceId': typeof AdminSpacesSpaceIdRoute
   '/api/admin/generate-image': typeof ApiAdminGenerateImageRoute
+  '/api/admin/voice-pack': typeof ApiAdminVoicePackRoute
   '/api/german/score': typeof ApiGermanScoreRoute
   '/api/german/tts': typeof ApiGermanTtsRoute
   '/api/public/archive-solver': typeof ApiPublicArchiveSolverRoute
@@ -901,6 +925,7 @@ export interface FileRoutesById {
   '/rita-live': typeof RitaLiveRoute
   '/rita-study': typeof RitaStudyRoute
   '/settings': typeof SettingsRoute
+  '/shadowing': typeof ShadowingRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/start': typeof StartRoute
   '/study': typeof StudyRouteWithChildren
@@ -926,6 +951,7 @@ export interface FileRoutesById {
   '/admin/publish': typeof AdminPublishRoute
   '/admin/rita-voice': typeof AdminRitaVoiceRoute
   '/admin/ritax-announcements': typeof AdminRitaxAnnouncementsRoute
+  '/admin/shadowing-voice': typeof AdminShadowingVoiceRoute
   '/admin/study-sample': typeof AdminStudySampleRoute
   '/admin/support': typeof AdminSupportRoute
   '/admin/toolkit': typeof AdminToolkitRoute
@@ -954,6 +980,7 @@ export interface FileRoutesById {
   '/admin/rita-quality/$issueId': typeof AdminRitaQualityIssueIdRoute
   '/admin/spaces/$spaceId': typeof AdminSpacesSpaceIdRoute
   '/api/admin/generate-image': typeof ApiAdminGenerateImageRoute
+  '/api/admin/voice-pack': typeof ApiAdminVoicePackRoute
   '/api/german/score': typeof ApiGermanScoreRoute
   '/api/german/tts': typeof ApiGermanTtsRoute
   '/api/public/archive-solver': typeof ApiPublicArchiveSolverRoute
@@ -1012,6 +1039,7 @@ export interface FileRouteTypes {
     | '/rita-live'
     | '/rita-study'
     | '/settings'
+    | '/shadowing'
     | '/sitemap.xml'
     | '/start'
     | '/study'
@@ -1037,6 +1065,7 @@ export interface FileRouteTypes {
     | '/admin/publish'
     | '/admin/rita-voice'
     | '/admin/ritax-announcements'
+    | '/admin/shadowing-voice'
     | '/admin/study-sample'
     | '/admin/support'
     | '/admin/toolkit'
@@ -1065,6 +1094,7 @@ export interface FileRouteTypes {
     | '/admin/rita-quality/$issueId'
     | '/admin/spaces/$spaceId'
     | '/api/admin/generate-image'
+    | '/api/admin/voice-pack'
     | '/api/german/score'
     | '/api/german/tts'
     | '/api/public/archive-solver'
@@ -1121,6 +1151,7 @@ export interface FileRouteTypes {
     | '/rita-live'
     | '/rita-study'
     | '/settings'
+    | '/shadowing'
     | '/sitemap.xml'
     | '/start'
     | '/terms'
@@ -1145,6 +1176,7 @@ export interface FileRouteTypes {
     | '/admin/publish'
     | '/admin/rita-voice'
     | '/admin/ritax-announcements'
+    | '/admin/shadowing-voice'
     | '/admin/study-sample'
     | '/admin/support'
     | '/admin/toolkit'
@@ -1173,6 +1205,7 @@ export interface FileRouteTypes {
     | '/admin/rita-quality/$issueId'
     | '/admin/spaces/$spaceId'
     | '/api/admin/generate-image'
+    | '/api/admin/voice-pack'
     | '/api/german/score'
     | '/api/german/tts'
     | '/api/public/archive-solver'
@@ -1229,6 +1262,7 @@ export interface FileRouteTypes {
     | '/rita-live'
     | '/rita-study'
     | '/settings'
+    | '/shadowing'
     | '/sitemap.xml'
     | '/start'
     | '/study'
@@ -1254,6 +1288,7 @@ export interface FileRouteTypes {
     | '/admin/publish'
     | '/admin/rita-voice'
     | '/admin/ritax-announcements'
+    | '/admin/shadowing-voice'
     | '/admin/study-sample'
     | '/admin/support'
     | '/admin/toolkit'
@@ -1282,6 +1317,7 @@ export interface FileRouteTypes {
     | '/admin/rita-quality/$issueId'
     | '/admin/spaces/$spaceId'
     | '/api/admin/generate-image'
+    | '/api/admin/voice-pack'
     | '/api/german/score'
     | '/api/german/tts'
     | '/api/public/archive-solver'
@@ -1339,6 +1375,7 @@ export interface RootRouteChildren {
   RitaLiveRoute: typeof RitaLiveRoute
   RitaStudyRoute: typeof RitaStudyRoute
   SettingsRoute: typeof SettingsRoute
+  ShadowingRoute: typeof ShadowingRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   StartRoute: typeof StartRoute
   StudyRoute: typeof StudyRouteWithChildren
@@ -1364,6 +1401,7 @@ export interface RootRouteChildren {
   AdminPublishRoute: typeof AdminPublishRoute
   AdminRitaVoiceRoute: typeof AdminRitaVoiceRoute
   AdminRitaxAnnouncementsRoute: typeof AdminRitaxAnnouncementsRoute
+  AdminShadowingVoiceRoute: typeof AdminShadowingVoiceRoute
   AdminStudySampleRoute: typeof AdminStudySampleRoute
   AdminSupportRoute: typeof AdminSupportRoute
   AdminToolkitRoute: typeof AdminToolkitRoute
@@ -1388,6 +1426,7 @@ export interface RootRouteChildren {
   AdminRitaQualityIssueIdRoute: typeof AdminRitaQualityIssueIdRoute
   AdminSpacesSpaceIdRoute: typeof AdminSpacesSpaceIdRoute
   ApiAdminGenerateImageRoute: typeof ApiAdminGenerateImageRoute
+  ApiAdminVoicePackRoute: typeof ApiAdminVoicePackRoute
   ApiGermanScoreRoute: typeof ApiGermanScoreRoute
   ApiGermanTtsRoute: typeof ApiGermanTtsRoute
   ApiPublicArchiveSolverRoute: typeof ApiPublicArchiveSolverRoute
@@ -1587,6 +1626,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SettingsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/shadowing': {
+      id: '/shadowing'
+      path: '/shadowing'
+      fullPath: '/shadowing'
+      preLoaderRoute: typeof ShadowingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap.xml': {
       id: '/sitemap.xml'
       path: '/sitemap.xml'
@@ -1767,6 +1813,13 @@ declare module '@tanstack/react-router' {
       path: '/admin/ritax-announcements'
       fullPath: '/admin/ritax-announcements'
       preLoaderRoute: typeof AdminRitaxAnnouncementsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/shadowing-voice': {
+      id: '/admin/shadowing-voice'
+      path: '/admin/shadowing-voice'
+      fullPath: '/admin/shadowing-voice'
+      preLoaderRoute: typeof AdminShadowingVoiceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/study-sample': {
@@ -1970,6 +2023,13 @@ declare module '@tanstack/react-router' {
       path: '/api/admin/generate-image'
       fullPath: '/api/admin/generate-image'
       preLoaderRoute: typeof ApiAdminGenerateImageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/admin/voice-pack': {
+      id: '/api/admin/voice-pack'
+      path: '/api/admin/voice-pack'
+      fullPath: '/api/admin/voice-pack'
+      preLoaderRoute: typeof ApiAdminVoicePackRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/german/score': {
@@ -2218,6 +2278,7 @@ const rootRouteChildren: RootRouteChildren = {
   RitaLiveRoute: RitaLiveRoute,
   RitaStudyRoute: RitaStudyRoute,
   SettingsRoute: SettingsRoute,
+  ShadowingRoute: ShadowingRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   StartRoute: StartRoute,
   StudyRoute: StudyRouteWithChildren,
@@ -2244,6 +2305,7 @@ const rootRouteChildren: RootRouteChildren = {
   AdminPublishRoute: AdminPublishRoute,
   AdminRitaVoiceRoute: AdminRitaVoiceRoute,
   AdminRitaxAnnouncementsRoute: AdminRitaxAnnouncementsRoute,
+  AdminShadowingVoiceRoute: AdminShadowingVoiceRoute,
   AdminStudySampleRoute: AdminStudySampleRoute,
   AdminSupportRoute: AdminSupportRoute,
   AdminToolkitRoute: AdminToolkitRoute,
@@ -2268,6 +2330,7 @@ const rootRouteChildren: RootRouteChildren = {
   AdminRitaQualityIssueIdRoute: AdminRitaQualityIssueIdRoute,
   AdminSpacesSpaceIdRoute: AdminSpacesSpaceIdRoute,
   ApiAdminGenerateImageRoute: ApiAdminGenerateImageRoute,
+  ApiAdminVoicePackRoute: ApiAdminVoicePackRoute,
   ApiGermanScoreRoute: ApiGermanScoreRoute,
   ApiGermanTtsRoute: ApiGermanTtsRoute,
   ApiPublicArchiveSolverRoute: ApiPublicArchiveSolverRoute,

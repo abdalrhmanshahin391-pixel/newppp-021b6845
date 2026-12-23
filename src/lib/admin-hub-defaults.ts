@@ -41,6 +41,7 @@ import {
   Megaphone,
   Tag,
   KeyRound,
+  AudioLines,
   Mail,
   type LucideIcon,
 } from "lucide-react";
@@ -86,6 +87,7 @@ export const ICONS: Record<string, LucideIcon> = {
   Gift,
   Megaphone,
   Tag,
+  AudioLines,
   KeyRound,
   Mail,
 };
@@ -185,6 +187,13 @@ export const DEFAULT_LAYOUT: HubLayout = {
           label: "Review & publish lessons",
           labelAr: "المراجعة والنشر",
           icon: "Rocket",
+        },
+        {
+          id: "/admin/shadowing-voice",
+          to: "/admin/shadowing-voice",
+          label: "Shadowing voice",
+          labelAr: "صوت الشادوينق",
+          icon: "AudioLines",
         },
         {
           id: "/admin/clips",

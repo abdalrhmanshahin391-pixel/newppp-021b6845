@@ -1,0 +1,47 @@
+name: Shadowing voice for the browser
+# Turns the two open voices into models a learner's own device can run (scripts/voice-engine), times
+# and checks them in real browser engines, and keeps them beside the recorded clips in the
+# "shadowing-voice-v1" release, from which /admin/shadowing-voice copies them to the site.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: shadowing-voice-engine
+  cancel-in-progress: true
+jobs:
+  engine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - run: |
+          pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro==0.9.4" "misaki[en]==0.9.4" soundfile numpy huggingface_hub onnx onnxruntime faster-whisper
+          python scripts/voice-engine/export_engine.py out
+          ls -la out
+      - run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+          bun build src/lib/voice/maker.worker.ts --outfile "$RUNNER_TEMP/worker.js" --target browser
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" timeout 900 node scripts/voice-engine/bench.mjs out "$RUNNER_TEMP/worker.js" | tee out/bench.txt
+          python scripts/voice-engine/check.py out/said | tee out/heard.txt
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view shadowing-voice-v1 >/dev/null 2>&1 || gh release create shadowing-voice-v1 --prerelease --title "Shadowing voice v1" --notes "The recorded voice of the shadowing page: German by Thorsten (Kokoro, Apache 2.0), English by Heart (Kokoro, Apache 2.0). Copied to the site from /admin/shadowing-voice."
+          gh release upload shadowing-voice-v1 out/de.onnx out/en.onnx out/de.json out/en.json --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: browser-voice-check
+          path: |
+            out/*.txt
+            out/*.flac

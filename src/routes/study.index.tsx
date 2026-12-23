@@ -1,8 +1,9 @@
 import { LanguageGate } from "@/components/language/LanguageGate";
 import { LanguageScopeNote } from "@/components/language/LanguageScopeNote";
 import { useMemo, useRef, useState } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import {
+  AudioLines,
   BookOpen,
   FolderPlus,
   GraduationCap,
@@ -99,6 +100,7 @@ function StudyBoard() {
   const [importOpen, setImportOpen] = useState(false);
   const [sessionScope, setSessionScope] = useState<SessionScope>("all");
   const flags = useCardFlags();
+  const navigate = useNavigate();
   const [cardsMode, setCardsMode] = useState<"create" | "gallery">("create");
   const [playing, setPlaying] = useState<{ title: string; cards: FlashCardItem[] } | null>(null);
   const levels = useRef({ input: 0, output: 0 });
@@ -204,6 +206,17 @@ function StudyBoard() {
   };
 
   const studyRail: RailItem[] = [
+    {
+      label: "Say them out loud",
+      hint: target ? `Shadowing: ${target.sub}` : "Shadowing: all your cards",
+      icon: <AudioLines size={17} />,
+      tone: "sky",
+      onClick: () =>
+        void navigate({
+          to: "/shadowing",
+          search: target ? { subject: target.subject, sub: target.sub } : {},
+        }),
+    },
     {
       label: "Add subject",
       hint: "New",
