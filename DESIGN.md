@@ -1238,6 +1238,27 @@ is the only colour besides the covers:
   books and the loading boxes dark too. Ratings keep their amber stars.
 - The site's top bar stays the white pill.
 
+**Regular and paid books (Dec 2026, the owner's request, `PaidBooks.tsx`, `paid-books.css`).** Once a
+book is for sale the library has two sides, and two large buttons at the very top (one dark pill,
+520px, the open side white) go between them. The desert scene starts right under them (92px down) and
+is that much shorter, so the search stays on the first screen. The paid side (`/books?view=paid`) is the same black
+page and the same rows as the regular one, with its own title and no search or category pills: the
+owner turned down a gold hall with arches, so no design of its own, no gold, no colour. A paid book is
+on its own side only: shelves, lists, totals and filter counts on the regular side leave it out
+(`library-paid.ts`); a search and the favourites find it, with its price on it. With nothing for sale
+there are no buttons.
+- **The price is the one difference:** a white paper tag, cut to a point with a hole, over the outer
+  edge of the cover (18px bold figures; it lifts with the book). A bought book's tag is a tick and
+  «Yours». Under the title: the Arabic name, then one line, «Pay once, keep it», «Open it any time» or
+  «With your plan». A book that is not locked yet has no tag, even when a price is set, so no
+  price shows for something that is not sold; none is ever made up. The book's window shows the price
+  and «Buy the book» in place of the reading buttons.
+- **Covers without words** (`scripts/german-vocab-books/build_covers.mjs`): woven cloth (green, blue,
+  wine), gold foil lines and corner ornaments, and a paper-cut scene in an arched opening; Uzywa's mark
+  in a gold ring at the foot. The title is always text beside the cover, never on it.
+- **Checks:** `scripts/check-library-look.mjs` (both sides, with and without a price) and
+  `scripts/check-own-books.mjs` (the books really open, for the right readers only).
+
 **The home page's look (Nov 2026, `library-look.css`, everything under `.lb`).** This sits on top
 of the rules below and replaces their look where they differ:
 - **Top:** `PageHero` (the home field of marks, «[cube] Library», «Read real books at your level.»

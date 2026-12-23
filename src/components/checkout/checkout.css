@@ -1040,3 +1040,22 @@
   width: 100%;
   border: 0;
 }
+
+/* One of Uzywa's own books: its cover beside its name, on a solid card so that the lines drawn
+   behind the summary do not run through its text. */
+.co-item:has(.co-item-book) {
+  position: relative;
+  z-index: 1;
+  background: #1b1b1b;
+}
+.co-item-book {
+  justify-content: flex-start;
+  align-items: center;
+}
+.co-item-book img {
+  flex: none;
+  width: 84px;
+  height: 126px;
+  border-radius: 3px 7px 7px 3px;
+  box-shadow: 0 14px 26px -12px rgba(0, 0, 0, 0.9);
+}

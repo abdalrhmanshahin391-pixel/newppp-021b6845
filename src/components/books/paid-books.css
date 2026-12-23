@@ -1,0 +1,184 @@
+/* ===========================================================================
+   The paid books of the library (PaidBooks.tsx): the two buttons at the top, and the price on a
+   book. Everything else on the paid side is the library's own page (library-dark.css): black, white
+   and greys, the same rows.
+   =========================================================================== */
+
+/* ── The two buttons: one dark pill, the open side white ── */
+.pw-bar {
+  position: absolute;
+  inset: 24px 16px auto;
+  z-index: 6;
+  display: flex;
+  justify-content: center;
+}
+.lb-top {
+  position: relative;
+}
+/* The scene (LibraryStar) starts under the buttons and gives up their height, so that the search
+   stays on the first screen; the marks round its star fade out before they reach them. */
+.lb.lb-dark .lb-top[data-ways] .ph-hero {
+  --ways: 92px;
+  --ls-art: clamp(320px, min(16vw + 245px, 54vh - 92px), 440px);
+  padding-top: var(--ways);
+}
+.lb-top[data-ways] .ls-scene {
+  top: var(--ways);
+  -webkit-mask-image: linear-gradient(transparent, #000 44px);
+  mask-image: linear-gradient(transparent, #000 44px);
+}
+.pw {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: min(100%, 520px);
+  padding: 5px;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-radius: 999px;
+  background: rgb(19 19 24 / 0.92);
+  font-family: var(--lb-font);
+}
+.pw-thumb {
+  position: absolute;
+  inset-block: 5px;
+  inset-inline-start: 5px;
+  width: calc(50% - 5px);
+  border-radius: 999px;
+  background: #fff;
+  transition: translate 420ms var(--lb-ease);
+}
+.pw[data-paid] .pw-thumb {
+  translate: 100% 0;
+}
+[dir="rtl"] .pw[data-paid] .pw-thumb {
+  translate: -100% 0;
+}
+.pw-way {
+  position: relative;
+  display: grid;
+  gap: 1px;
+  align-content: center;
+  justify-items: center;
+  min-height: 62px;
+  padding: 8px 10px;
+  border-radius: 999px;
+  color: #f5f5f7;
+  cursor: pointer;
+  transition: color 260ms ease;
+}
+.pw-way b {
+  font-size: 17px;
+  font-weight: 550;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+.pw-way span {
+  color: #a4a4ae;
+  font-size: 13px;
+  line-height: 1.4;
+  transition: color 260ms ease;
+}
+.pw-way[aria-pressed="true"] {
+  color: #121212;
+}
+.pw-way[aria-pressed="true"] span {
+  color: #55555d;
+}
+.pw-way:focus-visible {
+  outline: 2px solid #8db4ff;
+  outline-offset: 3px;
+}
+
+/* ── The price tag: white paper, cut to a point with a hole, over the cover's outer edge ── */
+.pt {
+  position: absolute;
+  top: 14px;
+  right: -12px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 34px;
+  padding: 0 12px 0 25px;
+  background: radial-gradient(circle at 13px 50%, transparent 3px, #fff 3.6px);
+  clip-path: polygon(0 50%, 11px 0, 100% 0, 100% 100%, 11px 100%);
+  color: #121212;
+  direction: ltr;
+  font:
+    700 18px/1 "Google Sans Flex",
+    "Uzyra Arabic",
+    "Figtree",
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+/* A row that fits whole has no fading edges, which would dim the tag of its outer book. */
+.lb .lb-row[data-start][data-end]:has(.pt) .bk-row {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.pt[data-state="yours"] {
+  font-size: 14px;
+  letter-spacing: 0;
+}
+.pt-note {
+  width: 100%;
+  margin-top: 5px;
+  color: #f5f5f7;
+  font:
+    500 13px/1.4 "Uzyra Arabic",
+    "Google Sans Flex",
+    "Figtree",
+    sans-serif;
+  text-align: start;
+}
+/* A paid book says what it is in Arabic under its German name: both whole, never cut short, and
+   level with its neighbours. */
+.lb .bk-item:has(.pt-note) {
+  align-content: start;
+}
+.lb .bk-item:has(.pt-note) .bk-item-title {
+  max-height: none;
+  -webkit-line-clamp: 4;
+}
+.lb .bk-item-author.is-what {
+  white-space: normal;
+}
+
+/* The price in the book's own window (BookSheet). */
+.bk-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin-top: 16px;
+}
+.bk-price b {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.bk-price span {
+  color: var(--pp-muted);
+  font-size: 15px;
+}
+
+@media (max-width: 699px) {
+  .pw-bar {
+    top: 18px;
+  }
+  .lb.lb-dark .lb-top[data-ways] .ph-hero {
+    --ways: 82px;
+  }
+  .pw-way {
+    min-height: 58px;
+  }
+  .pw-way b {
+    font-size: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pw-thumb {
+    transition: none;
+  }
+}

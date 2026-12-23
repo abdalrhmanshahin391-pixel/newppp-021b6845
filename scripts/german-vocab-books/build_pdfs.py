@@ -1,7 +1,7 @@
 """Builds the vocabulary shelf's PDFs («كتب للمعاني») from supabase/german-vocab-books
 (books.json + texts/<slug>.txt).
 
-Each book becomes public/starter-books/<slug>.pdf: A5, a title page, a page on how to use the
+Each book becomes src/server-files/own-books/<slug>.pdf: A5, a title page, a page on how to use the
 book, a linked table of contents, one chapter per topic (words with their meaning and an example
 sentence, useful sentences, a short dialogue and a tip), an alphabetical word list, and a note
 about the edition. German is set in a serif face, the Arabic meanings in Noto Naskh Arabic. The
@@ -53,7 +53,7 @@ from reportlab.platypus.flowables import Flowable
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "supabase" / "german-vocab-books" / "books.json"
 TEXTS = ROOT / "supabase" / "german-vocab-books" / "texts"
-OUT = ROOT / "public" / "starter-books"
+OUT = ROOT / "src" / "server-files" / "own-books"
 
 rl_config.invariant = 1  # same bytes for the same input
 

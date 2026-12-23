@@ -11,7 +11,7 @@ import {
   isSiteCover,
   searchText,
 } from "./books.ts";
-import { isSiteBookFile } from "./starter-book-files.ts";
+import { OWN_BOOK_SLUGS, ownBookSlug } from "./book-store.ts";
 import {
   buildGermanVocabBooksSql,
   coverPathOf,
@@ -167,12 +167,14 @@ test("no book clashes with the other shelves (same folder for files, same title 
   }
 });
 
-test("every book has its PDF in the site, opened as it is", () => {
+test("every book has its PDF inside the server, and no public copy", () => {
+  assert.deepEqual([...OWN_BOOK_SLUGS].sort(), books.map((b) => b.slug).sort());
   for (const b of books) {
     const path = filePathOf(b.slug);
-    assert.ok(isSiteBookFile(path), `${b.slug}: ${path} is a site file`);
-    const file = new URL(`public${path}`, root);
-    assert.ok(existsSync(file), `${b.slug}: ${path} exists`);
+    assert.equal(ownBookSlug(path), b.slug, `${b.slug}: ${path} is one of our own books`);
+    assert.ok(!existsSync(new URL(`public${path}`, root)), `${b.slug}: not a public file`);
+    const file = new URL(`src/server-files/own-books/${b.slug}.pdf`, root);
+    assert.ok(existsSync(file), `${b.slug}: its file exists`);
     const bytes = readFileSync(file);
     assert.equal(bytes.subarray(0, 5).toString(), "%PDF-", b.slug);
     const pages = bytes.toString("latin1").match(/\/Type\s*\/Page[^s]/g)?.length ?? 0;

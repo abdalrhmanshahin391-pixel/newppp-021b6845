@@ -89,6 +89,7 @@ import { Route as AdminRitaQualityIssueIdRouteImport } from './routes/admin.rita
 import { Route as AdminSpacesIndexRouteImport } from './routes/admin.spaces.index'
 import { Route as AdminSpacesSpaceIdRouteImport } from './routes/admin.spaces.$spaceId'
 import { Route as ApiAdminGenerateImageRouteImport } from './routes/api/admin/generate-image'
+import { Route as ApiBooksFileRouteImport } from './routes/api/books/file'
 import { Route as ApiGermanScoreRouteImport } from './routes/api/german/score'
 import { Route as ApiGermanTtsRouteImport } from './routes/api/german/tts'
 import { Route as ApiPublicArchiveSolverRouteImport } from './routes/api/public/archive-solver'
@@ -522,6 +523,11 @@ const ApiAdminGenerateImageRoute = ApiAdminGenerateImageRouteImport.update({
   path: '/api/admin/generate-image',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiBooksFileRoute = ApiBooksFileRouteImport.update({
+  id: '/api/books/file',
+  path: '/api/books/file',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiGermanScoreRoute = ApiGermanScoreRouteImport.update({
   id: '/api/german/score',
   path: '/api/german/score',
@@ -749,6 +755,7 @@ export interface FileRoutesByFullPath {
   '/admin/rita-quality/$issueId': typeof AdminRitaQualityIssueIdRoute
   '/admin/spaces/$spaceId': typeof AdminSpacesSpaceIdRoute
   '/api/admin/generate-image': typeof ApiAdminGenerateImageRoute
+  '/api/books/file': typeof ApiBooksFileRoute
   '/api/german/score': typeof ApiGermanScoreRoute
   '/api/german/tts': typeof ApiGermanTtsRoute
   '/api/public/archive-solver': typeof ApiPublicArchiveSolverRoute
@@ -859,6 +866,7 @@ export interface FileRoutesByTo {
   '/admin/rita-quality/$issueId': typeof AdminRitaQualityIssueIdRoute
   '/admin/spaces/$spaceId': typeof AdminSpacesSpaceIdRoute
   '/api/admin/generate-image': typeof ApiAdminGenerateImageRoute
+  '/api/books/file': typeof ApiBooksFileRoute
   '/api/german/score': typeof ApiGermanScoreRoute
   '/api/german/tts': typeof ApiGermanTtsRoute
   '/api/public/archive-solver': typeof ApiPublicArchiveSolverRoute
@@ -971,6 +979,7 @@ export interface FileRoutesById {
   '/admin/rita-quality/$issueId': typeof AdminRitaQualityIssueIdRoute
   '/admin/spaces/$spaceId': typeof AdminSpacesSpaceIdRoute
   '/api/admin/generate-image': typeof ApiAdminGenerateImageRoute
+  '/api/books/file': typeof ApiBooksFileRoute
   '/api/german/score': typeof ApiGermanScoreRoute
   '/api/german/tts': typeof ApiGermanTtsRoute
   '/api/public/archive-solver': typeof ApiPublicArchiveSolverRoute
@@ -1084,6 +1093,7 @@ export interface FileRouteTypes {
     | '/admin/rita-quality/$issueId'
     | '/admin/spaces/$spaceId'
     | '/api/admin/generate-image'
+    | '/api/books/file'
     | '/api/german/score'
     | '/api/german/tts'
     | '/api/public/archive-solver'
@@ -1194,6 +1204,7 @@ export interface FileRouteTypes {
     | '/admin/rita-quality/$issueId'
     | '/admin/spaces/$spaceId'
     | '/api/admin/generate-image'
+    | '/api/books/file'
     | '/api/german/score'
     | '/api/german/tts'
     | '/api/public/archive-solver'
@@ -1305,6 +1316,7 @@ export interface FileRouteTypes {
     | '/admin/rita-quality/$issueId'
     | '/admin/spaces/$spaceId'
     | '/api/admin/generate-image'
+    | '/api/books/file'
     | '/api/german/score'
     | '/api/german/tts'
     | '/api/public/archive-solver'
@@ -1413,6 +1425,7 @@ export interface RootRouteChildren {
   AdminRitaQualityIssueIdRoute: typeof AdminRitaQualityIssueIdRoute
   AdminSpacesSpaceIdRoute: typeof AdminSpacesSpaceIdRoute
   ApiAdminGenerateImageRoute: typeof ApiAdminGenerateImageRoute
+  ApiBooksFileRoute: typeof ApiBooksFileRoute
   ApiGermanScoreRoute: typeof ApiGermanScoreRoute
   ApiGermanTtsRoute: typeof ApiGermanTtsRoute
   ApiPublicArchiveSolverRoute: typeof ApiPublicArchiveSolverRoute
@@ -2005,6 +2018,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiAdminGenerateImageRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/books/file': {
+      id: '/api/books/file'
+      path: '/api/books/file'
+      fullPath: '/api/books/file'
+      preLoaderRoute: typeof ApiBooksFileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/german/score': {
       id: '/api/german/score'
       path: '/api/german/score'
@@ -2309,6 +2329,7 @@ const rootRouteChildren: RootRouteChildren = {
   AdminRitaQualityIssueIdRoute: AdminRitaQualityIssueIdRoute,
   AdminSpacesSpaceIdRoute: AdminSpacesSpaceIdRoute,
   ApiAdminGenerateImageRoute: ApiAdminGenerateImageRoute,
+  ApiBooksFileRoute: ApiBooksFileRoute,
   ApiGermanScoreRoute: ApiGermanScoreRoute,
   ApiGermanTtsRoute: ApiGermanTtsRoute,
   ApiPublicArchiveSolverRoute: ApiPublicArchiveSolverRoute,

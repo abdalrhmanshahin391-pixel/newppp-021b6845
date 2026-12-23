@@ -13,6 +13,7 @@
 // it is, and the learner may buy again whenever they like.
 // It also sells extra call time (?time=call_hour&qty=3): hours of calls on top of a plan with calls
 // (not Books Reader or Uzywa Lite), an hour for $3 a step, chosen the same way.
+// And one of Uzywa's own books (?book=woerter_alltag), bought once: no plan needed, no quantity.
 // A learner who already pays for a plan and picks another one is not sold a second subscription:
 // the page shows what is due today and changes the running subscription instead (switchMyPlan).
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -23,6 +24,7 @@ import { ArrowLeft, ChevronDown, Loader2, Lock, Minus, Plus, X } from "lucide-re
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import { useDotField } from "@/components/page-hero/useDotField";
 import { useAuth } from "@/hooks/useAuth";
+import { useBookStore } from "@/hooks/useBookStore";
 import { listEmithPacks, myEmithTopUp } from "@/lib/emith-packs.functions";
 import { clampSteps, maxSteps, stepsTotal } from "@/lib/emith-packs";
 import { listCallTimePacks, myCallTimeTopUp } from "@/lib/call-time-packs.functions";
@@ -115,6 +117,7 @@ export function CheckoutDesign({
   slug,
   pack = "",
   time = "",
+  book = "",
   qty = 1,
   billing = "three_months",
 }: {
@@ -122,6 +125,8 @@ export function CheckoutDesign({
   pack?: string;
   /** Extra call time (call_time_packs) instead of a plan. */
   time?: string;
+  /** One of Uzywa's own books (book_products) instead of a plan. */
+  book?: string;
   /** Steps of the top-up asked for (from the pricing page); changed here with − / +. */
   qty?: number;
   /** The period asked for on the pricing page (Uzywa plans are monthly). */
@@ -166,6 +171,16 @@ export function CheckoutDesign({
     queryFn: () => fetchTimeAccess(),
   });
   const timePack = wantsTime ? (timePacks.data ?? []).find((p) => p.slug === time) : undefined;
+  // A book instead: its name, cover and price, and whether this learner has it already.
+  const wantsBook = Boolean(book && !pack && !time);
+  const store = useBookStore(wantsBook);
+  const offered = wantsBook ? store.items.find(({ offer }) => offer.slug === book) : undefined;
+  const bookOffer = offered?.offer.locked ? offered.offer : undefined;
+  const ownsBook = Boolean(offered?.offer.owned);
+  const bookText = (key: string) => {
+    const value = offered?.row[key];
+    return typeof value === "string" ? value : "";
+  };
   const [stepsAsked, setSteps] = useState(qty);
   const sold = topUp ?? timePack;
   const steps = sold ? clampSteps(sold, stepsAsked) : 1;
@@ -174,7 +189,13 @@ export function CheckoutDesign({
   // Signed in on a free plan: top-ups are for subscribers; call time for plans with calls.
   const notSubscribed = Boolean(topUp && user && access.data && !access.data.canBuy);
   const noCallPlan = Boolean(timePack && user && timeAccess.data && !timeAccess.data.canBuy);
-  const isLoading = pack ? packs.isLoading : wantsTime ? timePacks.isLoading : plansLoading;
+  const isLoading = pack
+    ? packs.isLoading
+    : wantsTime
+      ? timePacks.isLoading
+      : wantsBook
+        ? store.loading
+        : plansLoading;
   // The paid plans with daily call time, cheapest first: Uzywa, Plus, Pro, Max. Books Reader (no
   // calls) can be bought here too, but is not one of the switcher's steps.
   const paid = useMemo(() => (data ?? []).filter((p) => p.price_cents > 0), [data]);
@@ -188,7 +209,13 @@ export function CheckoutDesign({
   const plan = paid.find((p) => p.slug === slug) ?? rungs[0];
   const onLadder = Boolean(plan && rungs.some((p) => p.slug === plan.slug));
   const currency =
-    (pack ? topUp?.currency : wantsTime ? timePack?.currency : plan?.currency) ?? "USD";
+    (pack
+      ? topUp?.currency
+      : wantsTime
+        ? timePack?.currency
+        : wantsBook
+          ? bookOffer?.currency
+          : plan?.currency) ?? "USD";
   const price = plan ? money(plan.price_cents, currency) : "";
 
   const summary = useRef<HTMLElement>(null);
@@ -233,9 +260,13 @@ export function CheckoutDesign({
       ? timePack
         ? ({ kind: "time", slug: timePack.slug } as const)
         : null
-      : plan
-        ? ({ kind: "plan", slug: plan.slug } as const)
-        : null;
+      : wantsBook
+        ? bookOffer && !ownsBook
+          ? ({ kind: "book", slug: bookOffer.slug } as const)
+          : null
+        : plan
+          ? ({ kind: "plan", slug: plan.slug } as const)
+          : null;
   const itemKey = item ? `${item.kind}:${item.slug}` : "";
   // A top-up waits until we know this learner may buy one.
   const packReady = pack
@@ -491,7 +522,9 @@ export function CheckoutDesign({
           ? `/checkout?pack=${pack}${steps > 1 ? `&qty=${steps}` : ""}`
           : wantsTime
             ? `/checkout?time=${time}${steps > 1 ? `&qty=${steps}` : ""}`
-            : `/checkout?plan=${plan?.slug ?? slug}`,
+            : wantsBook
+              ? `/checkout?book=${book}`
+              : `/checkout?plan=${plan?.slug ?? slug}`,
       } as never,
     });
 
@@ -604,7 +637,11 @@ export function CheckoutDesign({
         <canvas ref={canvas} className="co-field" aria-hidden="true" />
         <div className="co-sum-in">
           <div className="co-brand">
-            <Link to="/pricing" className="co-back" aria-label="Back to plans">
+            <Link
+              to={wantsBook ? "/books" : "/pricing"}
+              className="co-back"
+              aria-label={wantsBook ? "Back to the library" : "Back to plans"}
+            >
               <ArrowLeft size={18} />
             </Link>
             <span className="co-cube" aria-hidden="true">
@@ -613,7 +650,7 @@ export function CheckoutDesign({
             <span className="co-brand-name">Uzywa</span>
           </div>
 
-          {isLoading && !(pack ? topUp : wantsTime ? timePack : plan) ? (
+          {isLoading && !(pack ? topUp : wantsTime ? timePack : wantsBook ? bookOffer : plan) ? (
             <div className="co-skeleton" aria-label="Loading your order" />
           ) : pack ? (
             !topUp ? (
@@ -781,6 +818,70 @@ export function CheckoutDesign({
                     </p>
                   </div>
                   {orderLines(money(timeOrder!.price_cents, timeOrder!.currency))}
+                </div>
+              </>
+            )
+          ) : wantsBook ? (
+            ownsBook ? (
+              <p className="co-empty">
+                This book is already yours. <Link to="/books">Open it in the library</Link>.
+              </p>
+            ) : !bookOffer || bookOffer.priceCents === null ? (
+              <p className="co-empty">
+                This book is not on sale right now. <Link to="/books">See the library</Link>.
+              </p>
+            ) : (
+              <>
+                <h1 className="co-sub">Buy the book</h1>
+                <div className="co-price-row">
+                  <p className="co-price">
+                    <span className="co-price-num">
+                      {money(bookOffer.priceCents, bookOffer.currency)}
+                    </span>
+                    <span className="co-per">
+                      paid
+                      <br />
+                      once
+                    </span>
+                  </p>
+                  <button
+                    type="button"
+                    className="co-details"
+                    aria-expanded={details}
+                    onClick={() => setDetails((v) => !v)}
+                  >
+                    Details <ChevronDown size={16} />
+                  </button>
+                </div>
+                <div className="co-more">
+                  <div className="co-item">
+                    <div className="co-item-top co-item-book">
+                      {bookText("cover_path").startsWith("/") && (
+                        <img src={bookText("cover_path")} alt="" width={84} height={126} />
+                      )}
+                      <div>
+                        <p className="co-item-name" dir="auto">
+                          {bookText("title")}
+                        </p>
+                        <p className="co-muted" dir="auto">
+                          {bookText("alt_title")}
+                        </p>
+                        <p className="co-muted">
+                          {[
+                            bookText("level"),
+                            offered?.row.pages ? `${offered.row.pages} pages` : "",
+                          ]
+                            .filter(Boolean)
+                            .join(" · ")}
+                        </p>
+                      </div>
+                    </div>
+                    <p className="co-muted co-keep">
+                      Read it on Uzywa whenever you like, with or without a plan. Emith's help
+                      inside the book comes with a plan.
+                    </p>
+                  </div>
+                  {orderLines(money(bookOffer.priceCents, bookOffer.currency))}
                 </div>
               </>
             )
@@ -1030,11 +1131,13 @@ export function CheckoutDesign({
           )}
 
           <p className="co-legal">
-            {pack || wantsTime
-              ? `You are charged once for this top-up. It does not renew; buy again whenever you like. You can get a full refund within ${REFUND_DAYS} days, no reason needed.`
-              : monthly
-                ? `Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`
-                : `Your plan renews ${period.renews} at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the period you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`}
+            {wantsBook
+              ? `You are charged once for this book and it stays in your account. You can get a full refund within ${REFUND_DAYS} days, no reason needed.`
+              : pack || wantsTime
+                ? `You are charged once for this top-up. It does not renew; buy again whenever you like. You can get a full refund within ${REFUND_DAYS} days, no reason needed.`
+                : monthly
+                  ? `Your plan renews every month at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the month you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`
+                  : `Your plan renews ${period.renews} at the price shown until you cancel. Cancel any time in Settings; you keep access until the end of the period you paid for. Every payment can be refunded in full within ${REFUND_DAYS} days, no reason needed.`}
           </p>
 
           <p className="co-mor">

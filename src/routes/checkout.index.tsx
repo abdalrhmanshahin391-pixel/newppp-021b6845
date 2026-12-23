@@ -28,6 +28,8 @@ export const Route = createFileRoute("/checkout/")({
     pack: typeof s.pack === "string" && /^[a-z0-9_]{3,40}$/.test(s.pack) ? s.pack : "",
     // Extra call time (call_time_packs), bought on top of a plan with calls.
     time: typeof s.time === "string" && /^[a-z0-9_]{3,40}$/.test(s.time) ? s.time : "",
+    // One of Uzywa's own books (book_products), bought once.
+    book: typeof s.book === "string" && /^[a-z0-9_]{3,40}$/.test(s.book) ? s.book : "",
     // Steps of the top-up (250 requests, or an hour of calls, each); kept inside the pack's range.
     qty: Math.min(100, Math.max(1, Math.floor(Number(s.qty)) || 1)),
     billing: s.billing === "yearly" || s.billing === "once" ? s.billing : "three_months",
@@ -71,6 +73,8 @@ function CheckoutFallback() {
 
 // The order is shown here; the card is taken on Dodo Payments' secure page (see CheckoutDesign).
 function CheckoutPage() {
-  const { plan, pack, time, qty, billing } = Route.useSearch();
-  return <CheckoutDesign slug={plan} pack={pack} time={time} qty={qty} billing={billing} />;
+  const { plan, pack, time, book, qty, billing } = Route.useSearch();
+  return (
+    <CheckoutDesign slug={plan} pack={pack} time={time} book={book} qty={qty} billing={billing} />
+  );
 }
