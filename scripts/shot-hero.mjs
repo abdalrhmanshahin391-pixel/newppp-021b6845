@@ -3,8 +3,8 @@
 // in Arabic and English:
 // - ProHome renders the sections most important first: hero, the owner's film, the
 //   owner's three recordings, the lessons, the library, the games, Emith, Under the hood;
-// - Emith sits between «Meet» and «Uzywa Ultra», on the words' own line, moves nothing when she
-//   arrives, and her paper plane goes round the words and lands in her hair;
+// - Emith stands between «Meet» and «Uzywa Ultra», moves nothing when she arrives, drops onto the
+//   big cube while the words close up, and comes back to the line;
 // - the lessons card fits and its stops rise in; it links to the lessons;
 // - the library is the black of /books, with real covers that load, and two real screenshots;
 // - the games show a real Wordcraft round and the real game cards of /games;
@@ -27,10 +27,24 @@ const STUBS = {
   "@/hooks/useAuth": `export const useAuth=()=>({user:window.__anon?null:{id:'u1',email:'sara@example.com'},profile:{username:'sara',full_name:'Sara Ahmad'},isAdmin:true,isRealAdmin:true,viewAsLearner:false,isGolden:false,loading:false});export const setViewAsLearner=()=>{};`,
   "@/integrations/supabase/client": `export const supabase={auth:{signOut:async()=>{}}};`,
   "@/lib/auth-dialog": `export const openWelcome=()=>{};`,
-  "@/hooks/usePlan": `export const usePlan=()=>({data:{plan:{max_flashcards:200,max_ai_questions:50,max_summaries:10,max_todo_tasks:100,max_calendar_items:100,max_groups:3},usage:{flashcards:150,ai_questions:48,summaries:10,todo_tasks:5,calendar_items:3,groups:0},grants:{},offer_name:'Study offer',offer_expires_at:new Date(Date.now()+5*86400000).toISOString()},planName:'Free',isAdmin:false});`,
-  "@/hooks/useVoiceTime": `export const useVoiceTime=()=>({seconds:240,isError:false,data:{resetsAt:'2026-12-01T00:00:00Z',limitSeconds:600,unlimited:false,period:'2026-11'}});`,
+  // The usage card's learners (window.__usage, from ?usage=): none is the old fixture (a free
+  // plan with a little call time); uzywa pays with calls and extra hours; reader is Books Reader
+  // (no calls); low has 3 minutes and no Emith requests left; free has no calls at all.
+  "@/hooks/usage-fixtures": `const daily={uzywa:1,low:1};
+const plans={uzywa:{slug:'uzywa',name:'Uzywa',price_cents:1700,billing_months:1,free_talk_seconds:1800,free_talk_period:'daily'},low:{slug:'uzywa',name:'Uzywa',price_cents:1700,billing_months:1,free_talk_seconds:1800,free_talk_period:'daily'},reader:{slug:'books_reader',name:'Books Reader',price_cents:499,billing_months:1,free_talk_seconds:0,free_talk_period:'daily'},free:{slug:'free',name:'Free',price_cents:0,free_talk_seconds:0,free_talk_period:'monthly'}};
+const voices={uzywa:[1260+7200,1800,7200],low:[180,1800,0],reader:[0,0,0],free:[0,0,0]};
+const emith={uzywa:[750,512,250],low:[750,0,0],reader:[1500,1320,0],free:[30,22,0]};
+export const who=()=>window.__usage||null;
+export const plan=()=>plans[who()]||null;
+export const voice=()=>{const v=voices[who()];if(!v)return{seconds:240,isError:false,isLoading:false,data:{resetsAt:'2026-12-01T00:00:00Z',limitSeconds:600,unlimited:false,period:'2026-11'}};return{seconds:v[0],isError:false,isLoading:false,data:{resetsAt:'2026-12-21T00:00:00+03:00',limitSeconds:v[1],boughtSeconds:v[2],boughtUsable:v[2]>0,unlimited:false,period:daily[who()]?'2026-12-20':'2026-12'}}};
+export const requests=()=>{const e=emith[who()];if(!e)return{isError:false,isLoading:false,data:{unlimited:false,plan:'uzyra',used:120,limit:1000,left:880,period:'2026-11',resetsAt:'2026-12-01T00:00:00Z'}};return{isError:false,isLoading:false,data:{unlimited:false,plan:plans[who()].slug,used:e[0]-e[1],limit:e[0],left:e[1],bought:e[2],period:'2026-12',resetsAt:'2027-01-01T00:00:00+03:00'}}};
+export const paid=()=>['uzywa','low','reader'].includes(who());
+export const calls=()=>['uzywa','low'].includes(who());`,
+  "@/hooks/usePlan": `import {plan} from '@/hooks/usage-fixtures';export const usePlan=()=>{const p=plan();if(p)return{data:{plan:p,usage:{},grants:{},offer_name:null,offer_expires_at:null},planName:p.name,isAdmin:false};return{data:{plan:{max_flashcards:200,max_ai_questions:50,max_summaries:10,max_todo_tasks:100,max_calendar_items:100,max_groups:3},usage:{flashcards:150,ai_questions:48,summaries:10,todo_tasks:5,calendar_items:3,groups:0},grants:{},offer_name:'Study offer',offer_expires_at:new Date(Date.now()+5*86400000).toISOString()},planName:'Free',isAdmin:false}};`,
+  "@/hooks/useVoiceTime": `import {voice} from '@/hooks/usage-fixtures';export const useVoiceTime=()=>voice();`,
   "@/hooks/useDailyStreak": `export const useDailyStreak=()=>({data:{today:'2026-12-19',days:['2026-12-18','2026-12-19'],current:2,best:2,activeToday:true,celebrate:null,tracked:true},isPending:false,isError:false,refetch:()=>{}});`,
-  "@/hooks/useGroqRequests": `export const useGroqRequests=()=>({isError:false,data:{unlimited:false,plan:'uzyra',used:120,limit:1000,left:880,period:'2026-11',resetsAt:'2026-12-01T00:00:00Z'}});`,
+  "@/hooks/useGroqRequests": `import {requests} from '@/hooks/usage-fixtures';export const useGroqRequests=()=>requests();`,
+  "@/hooks/useUsageOffers": `import {paid,calls} from '@/hooks/usage-fixtures';export const useEmithTopUp=()=>{const ok=paid();return{canBuy:ok,pack:{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD'},href:ok?'/checkout?pack=emith_250':null}};export const useCallTimeTopUp=()=>{const ok=calls();return{canBuy:ok,pack:{slug:'call_hour',name:'Call hour',seconds:3600,price_cents:300,currency:'USD'},href:ok?'/checkout?time=call_hour':null}};export const useStartingPrice=()=>'$17';`,
   "@/hooks/useEmithPack": `export const useEmithPack=()=>({pack:{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD'},href:'/checkout?pack=emith_250'});`,
   "@/hooks/useLearningLanguage": `export const VOICE_SESSION_ERROR='voice-session';
 const languages=[{code:'en',name_native:'English',name_ar:'الإنجليزية'},{code:'de',name_native:'Deutsch',name_ar:'الألمانية'},{code:'ar',name_native:'العربية',name_ar:'العربية'},{code:'fr',name_native:'Français',name_ar:'الفرنسية'}];
@@ -223,10 +237,10 @@ const sizes=[["phone",390,844,3],["ipad",834,1194,2],["laptop",1440,900,2],["ipa
 for(const [n,w,h,d] of sizes){
   const c=await browser.newContext({viewport:{width:w,height:h},deviceScaleFactor:d,hasTouch:n!=="laptop",isMobile:n==="phone"});
   const p=await c.newPage();p.on("pageerror",e=>console.log(n,e.message));
-  await p.clock.install();await p.goto(origin+"/?lang=en");await p.waitForSelector('.uz-ultra-emith[data-film="on"]',{state:"attached"});
-  await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(2600);await p.clock.pauseAt(new Date(Date.now()+3000));
-  console.log(n,await p.evaluate(()=>JSON.stringify([".rh-bar",".uz-ultra-lockup",".uz-ultra-emith",".uz-ultra-title",".uz-ultra-cube"].map(s=>{const r=document.querySelector(s).getBoundingClientRect();return [r.left,r.top,r.right,r.bottom].map(Math.round)}))));
-  const film=n==="ipad-wide",step=film?1000/30:400,count=film?360:30;
+  await p.clock.install({time:0});await p.goto(origin+"/?lang=en");await p.waitForSelector('.uz-ultra-emith[data-film="on"]',{state:"attached"});
+  await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(400);await p.clock.pauseAt(2600);
+  console.log(n,await p.evaluate(()=>JSON.stringify([".rh-bar",".uz-ultra-lockup",".uz-ultra-place",".uz-ultra-title",".uz-ultra-cube"].map(s=>{const r=document.querySelector(s).getBoundingClientRect();return [r.left,r.top,r.right,r.bottom].map(Math.round)}))));
+  const film=n==="ipad-wide",step=film?1000/30:700,count=film?660:30;
   for(let i=0;i<count;i++){await p.clock.runFor(Math.round((i+1)*step)-Math.round(i*step));
     await p.screenshot({path:resolve(root,"pics",`${n}-${String(i).padStart(3,"0")}.jpg`),type:"jpeg",quality:film?88:92,...(film?{clip:{x:0,y:0,width:w,height:760}}:{})});}
   await c.close();
