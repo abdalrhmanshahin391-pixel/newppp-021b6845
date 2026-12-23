@@ -9,7 +9,8 @@ const ask = async (file, from) => {
   return `${answer?.status ?? 0} ${(await answer?.text().catch(() => ""))?.slice(0, 30) ?? ""}`;
 };
 
-while (!/^200 (kept|there)/.test(await ask("clips-de", 0))) {
+// "there": the site has read the same bytes back from its own copy.
+while (!/^200 there/.test(await ask("clips-de", 0))) {
   console.log("the live site does not have it yet");
   await wait(300);
 }
