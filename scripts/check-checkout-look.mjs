@@ -50,7 +50,7 @@ import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@t
 import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {CheckoutDesign} from './src/components/checkout/CheckoutDesign';
 const params=new URLSearchParams(location.search);
-window.qaData={plans:${JSON.stringify(PLANS)},paying:params.get('paying')==='1',noCalls:params.get('nocalls')==='1',noFrame:params.get('noframe')==='1',calls:[]};
+window.qaData={plans:${JSON.stringify(PLANS)},paying:params.get('paying')==='1',noCalls:params.get('nocalls')==='1',free:params.get('free')==='1',noFrame:params.get('noframe')==='1',calls:[]};
 const client=new QueryClient({defaultOptions:{queries:{retry:false,refetchOnWindowFocus:false}}});
 const rootRoute=createRootRoute({component:()=> <QueryClientProvider client={client}><Outlet/></QueryClientProvider>});
 const checkout=createRoute({getParentRoute:()=>rootRoute,path:'/checkout',validateSearch:(s)=>s,component:()=>{const s=new URLSearchParams(location.search);return <CheckoutDesign slug={s.get('plan')||''} pack={s.get('pack')||''} time={s.get('time')||''} book={s.get('book')||''} qty={Number(s.get('qty')||1)}/>}});
@@ -129,7 +129,7 @@ const wait=()=>new Promise(r=>setTimeout(r,20));
 const q=()=>window.qaData;
 export async function listPlans(){await wait();return structuredClone(q().plans)}
 export async function listEmithPacks(){await wait();return [{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD',max_quantity:20,active:true}]}
-export async function myEmithTopUp(){await wait();return {canBuy:true,bought:0}}
+export async function myEmithTopUp(){await wait();return {canBuy:!q().free,bought:0}}
 export async function listCallTimePacks(){await wait();return [{slug:'call_hour',name:'Call time top-up',seconds:3600,price_cents:300,currency:'USD',max_quantity:20}]}
 export async function myCallTimeTopUp(){await wait();return {canBuy:!q().noCalls,boughtSeconds:0}}
 export async function checkoutInfo(input){await wait();q().calls.push(['checkoutInfo',input.data]);return {ok:true,environment:'sandbox',currentPlan:q().paying&&input.data.kind==='plan'?'uzyra':null}}
@@ -386,7 +386,7 @@ try {
     const page6 = await browser.newPage({ viewport: { width, height: 900 } });
     page6.on("pageerror", (error) => errors.push(error.message));
     await page6.goto(origin + "/checkout?time=call_hour&nocalls=1");
-    await page6.getByText("Extra call time is for plans with calls.").waitFor();
+    await page6.getByRole("heading", { name: "Extra call time is for plans with calls" }).waitFor();
     await page6.waitForTimeout(300);
     assert.equal(
       await page6.getByRole("button", { name: "Continue to secure payment" }).count(),
@@ -396,6 +396,22 @@ try {
     assert.equal(await page6.locator("#co-dodo").isVisible(), false);
     await shot(page6, `${width}-calltime-nocalls`);
     await page6.close();
+
+    // A learner on the free plan who opens an Emith top-up link: no form, only the way to a plan.
+    const page7 = await browser.newPage({ viewport: { width, height: 900 } });
+    page7.on("pageerror", (error) => errors.push(error.message));
+    await page7.goto(origin + "/checkout?pack=emith_250&free=1");
+    await page7.getByRole("heading", { name: "Top-ups are for subscribers" }).waitFor();
+    await page7.waitForTimeout(300);
+    assert.equal(
+      await page7.getByRole("button", { name: "Continue to secure payment" }).count(),
+      0,
+    );
+    assert.ok(await page7.getByRole("link", { name: "See the plans" }).isVisible());
+    assert.equal(await lastCall(page7, "startCheckout"), null, "no checkout is opened");
+    assert.equal(await page7.locator("#co-dodo").isVisible(), false);
+    await shot(page7, `${width}-emith-free`);
+    await page7.close();
 
     // A learner who already pays: the plan changes instead of a second subscription.
     const page4 = await browser.newPage({ viewport: { width, height: 900 } });
