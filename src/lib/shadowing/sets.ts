@@ -27,8 +27,16 @@ export type CardSet = {
   done: string;
   /** When it was last opened, in ms. */
   used: number;
+  /** For each session that was started: when for the first time, and when last, in ms. */
+  times?: Record<string, [first: number, last: number]>;
 };
-export type Session<T> = { n: number; items: T[]; how: number };
+export type Session<T> = {
+  n: number;
+  items: T[];
+  how: number;
+  /** Missing when it was never started, or only before the times were kept. */
+  time?: [first: number, last: number];
+};
 
 export const shortKey = (key: string) => key.slice(0, LETTERS).padEnd(LETTERS, ".");
 const cardsOf = (set: CardSet) => set.cards.match(new RegExp(`.{${LETTERS}}`, "g")) ?? [];
@@ -47,6 +55,27 @@ export const isSet = (value: unknown): value is CardSet => {
     set.from.every((one) => typeof one === "string") &&
     Number.isFinite(set.used)
   );
+};
+
+const isTime = (value: unknown): value is [number, number] =>
+  Array.isArray(value) && value.length === 2 && value.every((n) => Number.isFinite(n) && n > 0);
+
+/** When the set was made: its name says it ("s" and the ms, see setName). */
+export function madeAt(set: CardSet): number | null {
+  const ms = /^s[0-9a-z]{8}$/.test(set.id) ? parseInt(set.id.slice(1), 36) : NaN;
+  // A year that this page existed in, or the name says something else.
+  return ms > Date.UTC(2026, 0) && ms < Date.UTC(2050, 0) ? ms : null;
+}
+export const setName = (now: number) => `s${now.toString(36)}`;
+
+/** The set with one of its sessions started now. */
+export const started = (set: CardSet, n: number, now: number): CardSet => {
+  const before = set.times?.[n];
+  return {
+    ...set,
+    used: now,
+    times: { ...set.times, [n]: [isTime(before) ? before[0] : now, now] },
+  };
 };
 
 export function newSet(
@@ -76,6 +105,7 @@ export function sessionsOf<T>(set: CardSet, board: Map<string, T>): Session<T>[]
     n,
     items: cards.slice(n * EACH, (n + 1) * EACH).flatMap((key) => board.get(key) ?? []),
     how: Number(set.done[n] ?? 0),
+    time: isTime(set.times?.[n]) ? set.times[n] : undefined,
   })).filter((one) => one.items.length);
 }
 

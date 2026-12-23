@@ -49,8 +49,12 @@ export function readSets(): CardSet[] {
   }
 }
 
-export function saveSet(set: CardSet): CardSet[] {
-  const sets = keep(readSets(), set);
+/** `instead`: the set it takes the place of. */
+export function saveSet(set: CardSet, instead?: string): CardSet[] {
+  const sets = keep(
+    readSets().filter((one) => one.id !== instead),
+    set,
+  );
   write(SETS, sets);
   return sets;
 }
