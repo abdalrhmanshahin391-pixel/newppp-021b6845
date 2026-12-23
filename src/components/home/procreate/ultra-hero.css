@@ -66,12 +66,13 @@
   text-align: center;
 }
 
-/* «Meet», Emith at her desk, and the name, on one line: her desk is drawn on the words' own line. */
+/* «Meet», a place for Emith, and the name, on one line: she stands on the words' own line. */
 .uz-ultra-lockup {
-  --emith: 132px;
+  --emith: 100px;
+  position: relative;
+  z-index: 2;
   display: inline-flex;
   align-items: baseline;
-  gap: 6px;
   margin: 0;
   font-size: 32px;
   font-weight: 450;
@@ -84,37 +85,40 @@
      held animation but from the end of one that lets go. One layer, kept on purpose. */
   animation: uz-ultra-rise 0.7s cubic-bezier(0.23, 1, 0.32, 1) both;
 }
-/* Her place is kept from the first paint. The paper plane flies out of it, round the words. */
-.uz-ultra-emith {
+.uz-ultra-place {
   display: block;
   flex: none;
-  width: calc(var(--emith) * 186 / 197);
+  width: calc(var(--emith) * 0.44);
   height: var(--emith);
+  margin-inline: 6px;
+}
+/* The page's top is her stage. She is in front of the cube and behind the words: she drops down
+   behind the headline and comes up behind it, and never covers a letter. */
+.uz-ultra-emith {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
   overflow: visible;
   pointer-events: none;
-}
-@media (width <= 1600px) {
-  .uz-ultra-lockup {
-    --emith: 116px;
-  }
 }
 @media (width <= 767px) {
   .uz-ultra-lockup {
     --emith: 88px;
-    gap: 4px;
     font-size: 24px;
     line-height: 22px;
     letter-spacing: -0.48px;
   }
-}
-@media (width <= 360px) {
-  .uz-ultra-lockup {
-    --emith: 80px;
+  .uz-ultra-place {
+    margin-inline: 4px;
   }
 }
 
 /* The headline, typed in. Its weight and settings come from the reference too. */
 .uz-ultra .uz-ultra-title {
+  position: relative;
+  z-index: 2;
   max-width: 15ch;
   margin: clamp(36px, 5vh, 56px) 0 0;
   font-family: var(--ultra-font);
@@ -188,6 +192,8 @@
   width: clamp(168px, 20vw, 264px);
   height: clamp(168px, 20vw, 264px);
   margin-top: clamp(48px, 8vh, 88px);
+  /* Emith's weight presses it down from above (EmithHeroFilm). */
+  transform-origin: 50% 88%;
   /* backwards, not both: it ends on the cube's own style, and a held animation keeps a GPU layer. */
   animation: uz-ultra-rise 0.9s cubic-bezier(0.23, 1, 0.32, 1) 0.5s backwards;
 }

@@ -32,8 +32,8 @@ jobs:
         run: bunx tsc --noEmit
       - name: Home letter timing (shared by Under the hood)
         run: node --test src/components/home/procreate/feature-explorer.test.ts
-      - name: Emith's paper plane, every moment of it
-        run: node --test --experimental-strip-types src/components/rita/emith-film/plane.test.ts
+      - name: Emith's visit to the cube, every moment of it
+        run: node --test --experimental-strip-types src/components/rita/emith-film/visit.test.ts
       - name: The home page, phone / iPad / laptop, Arabic and English
         run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1

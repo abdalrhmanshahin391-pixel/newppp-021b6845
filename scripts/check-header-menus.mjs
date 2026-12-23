@@ -18,10 +18,24 @@ const STUBS = {
   "@/hooks/useAuth": `export const useAuth=()=>({user:window.__anon?null:{id:'u1',email:'sara@example.com'},profile:{username:'sara',full_name:'Sara Ahmad'},isAdmin:true,isRealAdmin:true,viewAsLearner:false,isGolden:false,loading:false});export const setViewAsLearner=()=>{};`,
   "@/integrations/supabase/client": `export const supabase={auth:{signOut:async()=>{}}};`,
   "@/lib/auth-dialog": `export const openWelcome=()=>{};`,
-  "@/hooks/usePlan": `export const usePlan=()=>({data:{plan:{max_flashcards:200,max_ai_questions:50,max_summaries:10,max_todo_tasks:100,max_calendar_items:100,max_groups:3},usage:{flashcards:150,ai_questions:48,summaries:10,todo_tasks:5,calendar_items:3,groups:0},grants:{},offer_name:'Study offer',offer_expires_at:new Date(Date.now()+5*86400000).toISOString()},planName:'Free',isAdmin:false});`,
-  "@/hooks/useVoiceTime": `export const useVoiceTime=()=>({seconds:240,isError:false,data:{resetsAt:'2026-12-01T00:00:00Z',limitSeconds:600,unlimited:false,period:'2026-11'}});`,
+  // The usage card's learners (window.__usage, from ?usage=): none is the old fixture (a free
+  // plan with a little call time); uzywa pays with calls and extra hours; reader is Books Reader
+  // (no calls); low has 3 minutes and no Emith requests left; free has no calls at all.
+  "@/hooks/usage-fixtures": `const daily={uzywa:1,low:1};
+const plans={uzywa:{slug:'uzywa',name:'Uzywa',price_cents:1700,billing_months:1,free_talk_seconds:1800,free_talk_period:'daily'},low:{slug:'uzywa',name:'Uzywa',price_cents:1700,billing_months:1,free_talk_seconds:1800,free_talk_period:'daily'},reader:{slug:'books_reader',name:'Books Reader',price_cents:499,billing_months:1,free_talk_seconds:0,free_talk_period:'daily'},free:{slug:'free',name:'Free',price_cents:0,free_talk_seconds:0,free_talk_period:'monthly'}};
+const voices={uzywa:[1260+7200,1800,7200],low:[180,1800,0],reader:[0,0,0],free:[0,0,0]};
+const emith={uzywa:[750,512,250],low:[750,0,0],reader:[1500,1320,0],free:[30,22,0]};
+export const who=()=>window.__usage||null;
+export const plan=()=>plans[who()]||null;
+export const voice=()=>{const v=voices[who()];if(!v)return{seconds:240,isError:false,isLoading:false,data:{resetsAt:'2026-12-01T00:00:00Z',limitSeconds:600,unlimited:false,period:'2026-11'}};return{seconds:v[0],isError:false,isLoading:false,data:{resetsAt:'2026-12-21T00:00:00+03:00',limitSeconds:v[1],boughtSeconds:v[2],boughtUsable:v[2]>0,unlimited:false,period:daily[who()]?'2026-12-20':'2026-12'}}};
+export const requests=()=>{const e=emith[who()];if(!e)return{isError:false,isLoading:false,data:{unlimited:false,plan:'uzyra',used:120,limit:1000,left:880,period:'2026-11',resetsAt:'2026-12-01T00:00:00Z'}};return{isError:false,isLoading:false,data:{unlimited:false,plan:plans[who()].slug,used:e[0]-e[1],limit:e[0],left:e[1],bought:e[2],period:'2026-12',resetsAt:'2027-01-01T00:00:00+03:00'}}};
+export const paid=()=>['uzywa','low','reader'].includes(who());
+export const calls=()=>['uzywa','low'].includes(who());`,
+  "@/hooks/usePlan": `import {plan} from '@/hooks/usage-fixtures';export const usePlan=()=>{const p=plan();if(p)return{data:{plan:p,usage:{},grants:{},offer_name:null,offer_expires_at:null},planName:p.name,isAdmin:false};return{data:{plan:{max_flashcards:200,max_ai_questions:50,max_summaries:10,max_todo_tasks:100,max_calendar_items:100,max_groups:3},usage:{flashcards:150,ai_questions:48,summaries:10,todo_tasks:5,calendar_items:3,groups:0},grants:{},offer_name:'Study offer',offer_expires_at:new Date(Date.now()+5*86400000).toISOString()},planName:'Free',isAdmin:false}};`,
+  "@/hooks/useVoiceTime": `import {voice} from '@/hooks/usage-fixtures';export const useVoiceTime=()=>voice();`,
   "@/hooks/useDailyStreak": `export const useDailyStreak=()=>({data:{today:'2026-12-19',days:['2026-12-18','2026-12-19'],current:2,best:2,activeToday:true,celebrate:null,tracked:true},isPending:false,isError:false,refetch:()=>{}});`,
-  "@/hooks/useGroqRequests": `export const useGroqRequests=()=>({isError:false,data:{unlimited:false,plan:'uzyra',used:120,limit:1000,left:880,period:'2026-11',resetsAt:'2026-12-01T00:00:00Z'}});`,
+  "@/hooks/useGroqRequests": `import {requests} from '@/hooks/usage-fixtures';export const useGroqRequests=()=>requests();`,
+  "@/hooks/useUsageOffers": `import {paid,calls} from '@/hooks/usage-fixtures';export const useEmithTopUp=()=>{const ok=paid();return{canBuy:ok,pack:{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD'},href:ok?'/checkout?pack=emith_250':null}};export const useCallTimeTopUp=()=>{const ok=calls();return{canBuy:ok,pack:{slug:'call_hour',name:'Call hour',seconds:3600,price_cents:300,currency:'USD'},href:ok?'/checkout?time=call_hour':null}};export const useStartingPrice=()=>'$17';`,
   "@/hooks/useEmithPack": `export const useEmithPack=()=>({pack:{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD'},href:'/checkout?pack=emith_250'});`,
   "@/hooks/useLearningLanguage": `export const VOICE_SESSION_ERROR='voice-session';
 const languages=[{code:'en',name_native:'English',name_ar:'الإنجليزية'},{code:'de',name_native:'Deutsch',name_ar:'الألمانية'},{code:'ar',name_native:'العربية',name_ar:'العربية'},{code:'fr',name_native:'Français',name_ar:'الفرنسية'}];
@@ -121,8 +135,9 @@ const server = createServer(async (req, res) => {
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   const ar = url.searchParams.get("lang") === "ar";
   const anon = url.searchParams.get("anon") === "1";
+  const usage = url.searchParams.get("usage");
   res.end(
-    `<!doctype html><html lang="${ar ? "ar" : "en"}" dir="${ar ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body><div id="app"></div><script>window.__lang="${ar ? "ar" : "en"}";window.__anon=${anon};</script><script src="/client.js"></script></body></html>`,
+    `<!doctype html><html lang="${ar ? "ar" : "en"}" dir="${ar ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body><div id="app"></div><script>window.__lang="${ar ? "ar" : "en"}";window.__anon=${anon};window.__usage=${JSON.stringify(usage)};</script><script src="/client.js"></script></body></html>`,
   );
 });
 await new Promise((done) => server.listen(0, "127.0.0.1", done));
@@ -264,7 +279,7 @@ const OPEN = '.uz-mp-host[data-state="open"]';
 
 async function openPage(
   viewport,
-  { lang = "en", anon = false, touch = false, reduced = false, video = false } = {},
+  { lang = "en", anon = false, touch = false, reduced = false, video = false, usage = "" } = {},
 ) {
   const context = await browser.newContext({
     viewport,
@@ -275,7 +290,9 @@ async function openPage(
   });
   const page = await context.newPage();
   page.on("pageerror", (e) => errors.push(e.message));
-  await page.goto(`${origin}/?lang=${lang}${anon ? "&anon=1" : ""}`);
+  await page.goto(
+    `${origin}/?lang=${lang}${anon ? "&anon=1" : ""}${usage ? "&usage=" + usage : ""}`,
+  );
   await page.locator(".rh-bar").waitFor();
   await page.waitForTimeout(300);
   return { context, page };
@@ -517,6 +534,113 @@ try {
     await page.screenshot({ path: resolve(out, engine + "-phone-sheet.png") });
     assert.deepEqual(await colourOffenders(page), [], "the phone sheet has no colour");
     await context.close();
+  }
+
+  // ---- The usage card (Dec 20 2026): the plan's name, a meter each for calls and Emith requests,
+  // top-ups only for those who may buy, an invitation on the free plan, and a chip that always says
+  // something (never "—"). On a desktop and an iPad on its side it hangs from the chip; on an iPad
+  // standing up and a phone it opens in the menu sheet.
+  const USAGE = {
+    uzywa: { plan: "Uzywa", chip: "2 h 21 min", emith: true, time: true, plans: false },
+    low: { plan: "Uzywa", chip: "3 min", emith: true, time: true, plans: false },
+    reader: { plan: "Books Reader", chip: "1,320", emith: true, time: false, plans: false },
+    free: { plan: null, chip: "22", emith: false, time: false, plans: true },
+  };
+  const usageLook = (page) =>
+    page.evaluate(() => {
+      const card = [...document.querySelectorAll(".uz-usage")].find((el) => el.offsetParent);
+      const chip = document.querySelector(".rh-credits-chip .rh-chip-time");
+      return {
+        chip: chip?.textContent?.trim() ?? null,
+        plan: card?.querySelector(".uz-usage-plan")?.textContent ?? null,
+        meters: card ? card.querySelectorAll(".uz-usage-meter").length : 0,
+        // The top-up pills (the fixture's Link keeps only the path, so read their words).
+        emith: [...(card?.querySelectorAll(".uz-usage-add") ?? [])].some((a) =>
+          a.textContent.includes("Emith"),
+        ),
+        time: [...(card?.querySelectorAll(".uz-usage-add") ?? [])].some((a) =>
+          a.textContent.includes("Call time"),
+        ),
+        plans: Boolean(card?.querySelector('a[href="/pricing"]')),
+        background: card
+          ? getComputedStyle(card.closest(".uz-mp-box, .uz-usage-inline, .uz-usage-card") ?? card)
+              .backgroundColor
+          : null,
+        text: card?.innerText ?? "",
+      };
+    });
+  /** A picture of the card for the log: around the open panel, or the whole phone screen. */
+  async function usageShot(page, name, full) {
+    await page.screenshot({ path: resolve(out, engine + "-usage-" + name + ".png") });
+    if (!process.env.PRINT_PREVIEW || engine !== "chromium") return;
+    const size = page.viewportSize();
+    // Around the open panel and the chip above it, whatever the panel's place under the bar.
+    const box = full ? null : await page.locator(`${OPEN} .uz-mp-surface`).boundingBox();
+    const left = box ? Math.max(0, Math.min(box.x - 40, size.width - 520)) : 0;
+    const clip = full
+      ? { x: 0, y: 0, width: size.width, height: size.height }
+      : {
+          x: left,
+          y: 0,
+          width: Math.min(520, size.width - left),
+          height: Math.min(size.height, Math.ceil((box?.y ?? 0) + (box?.height ?? 600) + 40)),
+        };
+    const jpg = await page.screenshot({ type: "jpeg", quality: 72, clip });
+    console.log(`PREVIEW usage-${name} ${jpg.toString("base64")}`);
+  }
+  for (const [usage, want] of Object.entries(USAGE)) {
+    for (const viewport of [
+      { name: "desktop", width: 1280, height: 860 },
+      { name: "ipad", width: 1180, height: 820, touch: true },
+    ]) {
+      const { context, page } = await openPage(
+        { width: viewport.width, height: viewport.height },
+        { usage, touch: Boolean(viewport.touch) },
+      );
+      const chip = page.locator(".rh-credits-chip");
+      assert.equal((await usageLook(page)).chip, want.chip, `${usage}: the chip says ${want.chip}`);
+      if (viewport.touch) await chip.tap();
+      else await chip.click();
+      await page.waitForTimeout(700);
+      const look = await usageLook(page);
+      assert.equal(
+        look.background,
+        "rgb(12, 12, 16)",
+        `${usage}: the card is the books page's black`,
+      );
+      if (want.plan) assert.equal(look.plan, want.plan, `${usage}: the plan's name`);
+      assert.equal(look.emith, want.emith, `${usage}: an Emith top-up only for subscribers`);
+      assert.equal(look.time, want.time, `${usage}: call time only for plans with calls`);
+      assert.equal(look.plans, want.plans, `${usage}: the free plan is shown the plans`);
+      assert.ok(look.meters >= 1, `${usage}: at least one meter`);
+      assert.ok(!look.text.includes("—"), `${usage}: no bare dash`);
+      assert.equal((await surfaceBox(page)).width, 320, "the card is 320 wide");
+      assert.deepEqual(await colourOffenders(page), [], `${usage}: the card has no colour`);
+      await usageShot(page, `${viewport.name}-${usage}`, false);
+      await context.close();
+    }
+    for (const viewport of [
+      { name: "ipad-tall", width: 820, height: 1180 },
+      { name: "phone", width: 390, height: 844 },
+    ]) {
+      const { context, page } = await openPage(
+        { width: viewport.width, height: viewport.height },
+        { usage, touch: true },
+      );
+      await page.locator(".rh-burger").tap();
+      await page.locator("dialog.rh-sheet-wrap[open]").waitFor();
+      await page.locator("dialog.rh-sheet-wrap .uz-usage-row").tap();
+      await page.locator(".uz-usage-inline .uz-usage").waitFor();
+      await page.waitForTimeout(400);
+      const look = await usageLook(page);
+      assert.equal(look.background, "rgb(12, 12, 16)", `${usage}: black in the sheet too`);
+      assert.equal(look.emith, want.emith, `${usage}: the sheet's Emith top-up`);
+      assert.equal(look.plans, want.plans, `${usage}: the sheet's way to the plans`);
+      assert.ok(!look.text.includes("—"), `${usage}: no bare dash in the sheet`);
+      assert.deepEqual(await colourOffenders(page), [], `${usage}: the sheet's card has no colour`);
+      await usageShot(page, `${viewport.name}-${usage}`, true);
+      await context.close();
+    }
   }
 
   results.push({ engine, acceptance: "passed", errors });

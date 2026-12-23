@@ -16,15 +16,18 @@ scale (107/72/56/40/44/36px at >1600/≤1600/≤1024/≤767/≤425/≤360). Keep
 add a subline or a second claim.
 
 **Emith in the first line** (Dec 2026, the owner's request, in place of a small cube;
-`EmithHeroFilm.tsx`, drawn by `emith-film/plane.ts` with the board films' pen): she sits at her desk,
-and the desk's edge is drawn on the words' own line. She blows on the nose of a paper plane and throws
-it; it flies over the name, back under the line and round «Meet» with a dashed blue trail (like the
-field's marks) while she shades her eyes to look for it, lands in her bun from behind, makes her laugh
-and slides into her hand. 12 seconds, then again. 116px tall (132px above 1600, 88px on phones, 80px
-at 360 and under) with a large head and few lines, so her face and glasses read; where she is smaller
-her pen is fuller. Her place is kept from the first paint, she is fetched after the words, draws
-herself in over 1.5s, stops off the screen, and is one still picture with reduced motion. Hidden from
-screen readers. The plane never crosses a letter.
+`EmithHeroFilm.tsx`, drawn by `emith-film/visit.ts` with the board films' pen): small, whole and
+standing on the words' own line. White coat, blue top, ink trousers, blue shoes: few lines and solid
+trousers, so she reads at this size. A 19-second visit, then again: she waves, drops through the gap
+and behind the headline onto the big cube (it squashes under her, and «Meet» and «Uzywa Ultra» close
+up), sits on it and says «Hallo!», «Bonjour!» or «Hello!» (one a visit) in a hand-drawn bubble; the
+cube listens (its real listening mood, with her voice) and says it back in a blue one; she claps,
+stands up, hops, and the cube throws her back up into the line, where the words make room. She is in
+front of the cube and always behind the words, so she never covers a letter. 100px tall, 88px on
+phones. (A first version, larger, cut at the desk, with a paper plane, was turned down by the owner:
+too big, half a body, and no paper plane.) Her place is kept from the first paint, she is fetched after
+the words, draws herself in over 1.4s, stops off the screen, and with reduced motion is one still
+picture and nothing else moves. Hidden from screen readers.
 
 ## Home introduction film (`IntroVideo`)
 
