@@ -507,7 +507,14 @@
   }
   .sh-step,
   .sh-inside {
-    padding-inline: 14px;
+    padding-inline: 16px;
+  }
+  .sh-step {
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .sh-set > ol {
+    gap: 18px;
   }
   .sh-find .sh-pill {
     padding: 0 15px;
@@ -556,7 +563,31 @@
   color: #06130d;
 }
 .sh-kept {
-  margin-bottom: 20px;
+  margin-bottom: 34px;
+}
+/* Small and quiet, but always in the same place: the calendar and the clock. */
+.sh-dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: 8px;
+  color: var(--sh-muted);
+  font-size: 14.5px;
+}
+.sh-dates > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.sh-dates svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  color: var(--sh-dim);
+}
+.sh-dates time {
+  color: var(--sh-ink);
+  font-variant-numeric: tabular-nums;
 }
 .sh .sh-kept h2 {
   margin-bottom: 10px;
@@ -566,7 +597,7 @@
 }
 .sh-kept ul {
   display: flex;
-  gap: 10px;
+  gap: 18px;
   margin: 0 -20px;
   padding: 0 20px 4px;
   overflow-x: auto;
@@ -579,7 +610,7 @@
   display: none;
 }
 .sh-kept li {
-  flex: 0 0 min(270px, 78vw);
+  flex: 0 0 min(310px, 82vw);
   scroll-snap-align: start;
 }
 .sh-kept button {
@@ -588,12 +619,16 @@
   align-content: start;
   width: 100%;
   height: 100%;
-  padding: 16px 18px;
-  border: 1px solid var(--sh-line);
-  border-radius: 22px;
-  background: var(--sh-card);
+  padding: 20px 22px;
+  border: 1px solid rgb(255 255 255 / 0.18);
+  border-radius: 24px;
+  background: #18181f;
   color: var(--sh-ink);
   text-align: start;
+}
+.sh-kept .sh-dates {
+  display: grid;
+  margin-top: 14px;
 }
 .sh-kept b {
   display: block;
@@ -620,7 +655,7 @@
 }
 .sh-set {
   display: grid;
-  gap: 16px;
+  gap: 28px;
   max-width: 800px;
   margin: 0 auto;
   padding: 18px 20px 80px;
@@ -665,7 +700,20 @@
 .sh-path {
   display: flex;
   gap: 4px;
-  margin-top: 14px;
+  margin-top: 20px;
+}
+.sh-turn {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin-bottom: -8px;
+}
+.sh .sh-turn h2 {
+  color: var(--sh-ink);
+  font-size: 22px;
+  font-weight: 600;
 }
 .sh-path > i {
   flex: 1;
@@ -718,29 +766,35 @@
   min-height: 48px;
   padding: 0;
 }
+/* Every session is its own card, with the page's black showing between them; the open one is
+   lighter, and its list of cards lies in a box of its own inside it. */
 .sh-set > ol {
   display: grid;
-  gap: 10px;
+  gap: 22px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 .sh-set > ol > li {
   overflow: hidden;
-  border: 1px solid var(--sh-line);
-  border-radius: 24px;
-  background: var(--sh-card);
+  border: 1px solid rgb(255 255 255 / 0.16);
+  border-radius: 28px;
+  background: #18181f;
 }
 .sh-set > ol > li[data-open] {
-  border-color: rgb(255 255 255 / 0.4);
+  border-color: rgb(255 255 255 / 0.55);
+  background: #20202a;
+}
+.sh-never {
+  margin-top: 6px;
 }
 .sh-step {
   display: flex;
   align-items: center;
   gap: 16px;
   width: 100%;
-  min-height: 80px;
-  padding: 12px 18px;
+  min-height: 96px;
+  padding: 20px 24px;
   border: 0;
   background: none;
   color: var(--sh-ink);
@@ -799,7 +853,7 @@
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: var(--sh-card);
+  background: #18181f;
   font-size: 18px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
@@ -810,10 +864,13 @@
 .sh-ring[data-done] > span {
   color: var(--sh-green);
 }
+[data-open] .sh-ring > span {
+  background: #20202a;
+}
 .sh-inside {
   display: grid;
-  gap: 12px;
-  padding: 0 18px 14px;
+  gap: 16px;
+  padding: 0 24px 24px;
 }
 .sh-two {
   display: grid;
@@ -839,7 +896,9 @@
 }
 .sh-inside ul {
   margin: 0;
-  padding: 0;
+  padding: 6px 16px;
+  border-radius: 20px;
+  background: #0f0f14;
   list-style: none;
 }
 .sh-inside li + li {

@@ -29,14 +29,18 @@ import {
   isSet,
   keep,
   KEPT,
+  madeAt,
   newSet,
   nextOf,
   SAID,
   sessionsOf,
+  setName,
   shortKey,
+  started,
   tickedIn,
   withNew,
 } from "./sets.ts";
+import { dateText, lastText } from "./when.ts";
 
 const states = (text: string, heard: string, lang: "de" | "en" = "de") => {
   const judged = judge(text, heard, lang);
@@ -309,4 +313,31 @@ test("ten sets are kept; the one not opened for the longest time makes room", ()
   );
   assert.ok(sets.every(isSet));
   assert.ok(!isSet({ ...sets[0], cards: "abc" }) && !isSet(null));
+});
+
+test("a session keeps when it was started first and last, and an unknown time stays unknown", () => {
+  const made = Date.UTC(2026, 11, 23, 17);
+  const items = many(70);
+  let set = newSet(setName(made), "mix", [], items, made);
+  assert.equal(madeAt(set), made);
+  assert.equal(madeAt({ ...set, id: "old" }), null);
+  set = started(started(set, 1, made + 5), 1, made + 900);
+  const all = sessionsOf(set, boardOf(items));
+  assert.deepEqual(all[1].time, [made + 5, made + 900]);
+  assert.equal(all[0].time, undefined, "never started");
+  assert.equal(set.used, made + 900);
+  // Kept before the times were: finished, and nobody knows when.
+  const before = finish({ ...set, times: undefined }, 0, HEARD);
+  assert.equal(sessionsOf(before, boardOf(items))[0].time, undefined);
+  assert.deepEqual(withNew(set, many(3, 900)).times, set.times, "new cards change no date");
+});
+
+test("dates are written plainly, with today and yesterday by name", () => {
+  const now = new Date(2026, 11, 23, 20, 10).getTime();
+  const at = (day: number, hour: number) => new Date(2026, 11, day, hour, 5).getTime();
+  assert.match(lastText("ar", at(23, 0), now), /^اليوم، 12:05/);
+  assert.match(lastText("en", at(22, 23), now), /^Yesterday, 11:05/);
+  assert.match(lastText("en", at(21, 23), now), /^21 December, 11:05/);
+  assert.match(dateText("en", at(23, 8), now), /^23 December, 8:05/);
+  assert.match(dateText("en", new Date(2025, 0, 2, 8).getTime(), now), /^2 January 2025/);
 });

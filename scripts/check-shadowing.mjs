@@ -486,6 +486,7 @@ async function sessions(size, ui) {
       .locator('.sh-step[aria-expanded="true"]', { hasText: ar ? `الجلسة ${n}` : `Session ${n}` })
       .waitFor({ timeout: 8000 });
   const inside = page.locator(".sh-inside li button");
+  const cards = (at) => at.locator(".sh-inside [aria-expanded=false]").click();
   await page.locator(".sh-subject").first().waitFor();
   assert.equal(await page.locator(".sh-kept").count(), 0, "nothing kept yet");
   await subject(page, HOME).locator("header .sh-box").click();
@@ -494,8 +495,20 @@ async function sessions(size, ui) {
   await page.locator(".is-sets").click();
   await isOpen(1);
   assert.equal(await page.locator(".sh-step").count(), 10, "ten at a time");
-  assert.equal(await inside.count(), 30);
   await shot(page, `${name}-start`);
+  assert.match(await step(1).innerText(), ar ? /لسا ما فتحتها/ : /Not opened yet/);
+  assert.equal(await page.locator(".sh-set header time").count(), 1, "the day it was made");
+  await cards(page);
+  assert.equal(await inside.count(), 30);
+  await shot(page, `${name}-cards`);
+  // Nothing touches the next session.
+  const [end, start] = await page.evaluate(() => {
+    const [a, b] = [...document.querySelectorAll(".sh-set > ol > li")].map((li) =>
+      li.getBoundingClientRect(),
+    );
+    return [a.bottom, b.top];
+  });
+  assert.ok(start - end >= 18, `${start - end}px between two sessions`);
 
   // Listening: a card is ticked in the player, and hearing the last card finishes the session.
   await page.locator(".sh-two .sh-go").first().click();
@@ -512,6 +525,11 @@ async function sessions(size, ui) {
   );
 
   // Speaking: 28 ticked by hand, so only two are left to say; one goes well and one does not.
+  assert.match(
+    await step(1).innerText(),
+    ar ? /بديتها[^]*آخر مرة\s*اليوم/ : /Started[^]*Last used\s*Today/,
+  );
+  await cards(page);
   for (let i = 2; i < 30; i += 1) await inside.nth(i).click();
   assert.match(await step(2).innerText(), /28/);
   const right = await inside.nth(0).locator("bdi").innerText();
@@ -573,15 +591,29 @@ async function sessions(size, ui) {
   await again.goto(`${address}&ui=${ui}`);
   await now.waitFor();
   assert.match(await now.innerText(), /3/, "the address opens it too");
-  await again.locator(".sh-set > .sh-row .sh-pill").last().click();
+  await again.locator(".sh-turn .sh-pill").last().click();
   assert.equal(await again.locator(".sh-step").count(), 8, "sessions 11 to 18");
   await again.locator(".sh-step").last().click();
+  await cards(again);
   assert.equal(await again.locator(".sh-inside li").count(), 10, "the last ten cards");
   await again.locator(".sh-back").click();
   await again.locator(".sh-subject").first().waitFor();
   await again.goBack();
   await now.waitFor();
   await again.goBack();
+
+  // A set from before the dates were kept says so, and shows none.
+  if (size === "phone") {
+    await again.evaluate(() => {
+      const key = "rita_@de_shadowing_sets";
+      const [{ times, ...set }] = JSON.parse(localStorage.getItem(key));
+      localStorage.setItem(key, JSON.stringify([{ ...set, id: "old" }]));
+    });
+    await again.goto(`${origin}/shadowing?ui=${ui}&set=old`);
+    await now.waitFor();
+    assert.equal(await again.locator(".sh-set time").count(), 0, "no made-up date");
+    assert.match(await again.locator(".sh-step").first().innerText(), /مش محفوظ/);
+  }
 
   // Ten more picks: the oldest makes room, and its ticks are still there when it is picked anew.
   if (size === "ipad") {
