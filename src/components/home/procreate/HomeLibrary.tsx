@@ -24,7 +24,13 @@ const med = (title: string, level: BookLevel, file: string): ShelfBook => ({
  * (public/book-covers), in the three groups a new visitor cares about. Fixed here so the home page
  * does not wait on the catalogue; the shelves link to /books for the live list.
  */
-const SHELVES: { key: string; title: Text; books: ShelfBook[] }[] = [
+const SHELVES: {
+  key: string;
+  title: Text;
+  /** Where the books come from and what they are for, when a visitor should know it. */
+  note?: Text;
+  books: ShelfBook[];
+}[] = [
   {
     key: "stories",
     title: { en: "Stories in German, written by Uzywa", ar: "قصص بالألماني من يوزيوا" },
@@ -79,6 +85,10 @@ const SHELVES: { key: string; title: Text; books: ShelfBook[] }[] = [
   {
     key: "medical",
     title: { en: "German medical books", ar: "كتب طب بالألماني" },
+    note: {
+      en: "Free-licence books from German Wikibooks (CC BY-SA 4.0), here for practising medical German. Not medical advice.",
+      ar: "كتب من ويكي بوكس الألماني برخصة مفتوحة (CC BY-SA 4.0)، للتدرّب على الألماني الطبي بس، ومش نصيحة طبية.",
+    },
     books: [
       med("Erste Hilfe", "B2", "erste-hilfe"),
       med("Anamnese und klinische Untersuchung", "B2", "anamnese-und-klinische-untersuchung"),
@@ -207,6 +217,7 @@ export function HomeLibrary() {
                 ))}
               </div>
               <div className="bk-board" aria-hidden="true" />
+              {shelf.note && <p className="uz-hl-note">{shelf.note[lang]}</p>}
             </section>
           ))}
         </div>

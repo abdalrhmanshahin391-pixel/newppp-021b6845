@@ -64,3 +64,4 @@ guides-worker/samples/
 /output/home-features/
 # Sanitized, local-only workflow evaluation records (never credentials or private payloads)
 /output/agent-workflow-pilot/
+/output/legal-preview/
