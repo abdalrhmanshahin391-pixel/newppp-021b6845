@@ -117,7 +117,7 @@ sum | comparaison بـ comme، métaphore بلا comme، oxymore ضدان معً
 # Les images | الصور | Images
 rule | comparaison: بأداة (comme، tel). métaphore: بلا أداة: Cette ville est un four. | comparaison: with a tool word (comme, tel). métaphore: without: Cette ville est un four.
 rule | personnification: نعطي الشيء صفات إنسان: Le vent hurle. | personnification: giving a thing human traits: Le vent hurle.
-rule | métonymie: الجزء أو الوعاء بدل الشيء: boire un verre، lire un Balzac. | métonymie: the container or author for the thing: boire un verre, lire un Balzac.
+rule | métonymie: الوعاء أو المؤلف بدل الشيء: boire un verre، lire un Balzac. | métonymie: the container or author for the thing: boire un verre, lire un Balzac.
 - une comparaison | تشبيه | a simile
 - une métaphore | استعارة | a metaphor
 - une personnification | تشخيص | a personification

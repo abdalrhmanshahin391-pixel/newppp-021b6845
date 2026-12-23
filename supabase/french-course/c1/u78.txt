@@ -148,7 +148,7 @@ rule | un des … qui + جمع: C'est un des hommes qui ont marché sur la Lune.
 ? Bon nombre d'___ eux sont partis. | entre / en / après | العبارة: bon nombre d'entre eux. | The phrase: bon nombre d'entre eux.
 
 @lesson R1 | Le facteur de Mars | ساعي بريد المريخ | The postman of Mars
-intro | خيال علمي هادئ: كيف تصل رسالة تحتاج إلى سنوات؟ | Gentle science fiction: how do you deliver a letter that takes years?
+intro | خيال علمي هادئ: كيف تصل رسالة تحتاج إلى أشهر؟ | Gentle science fiction: how do you deliver a letter that takes months?
 sum | قرأنا قصة عن المسافة، ورأينا أن أبعد مسافة ليست في الفضاء. | We read a story about distance and saw that the greatest one isn't in space.
 # Courrier lent | بريد بطيء | Slow post
 rule | القصة تلعب على معنيين لكلمة distance: الكيلومترات والصمت. | The story plays on two meanings of distance: kilometres and silence.

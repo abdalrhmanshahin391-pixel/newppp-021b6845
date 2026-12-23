@@ -151,7 +151,7 @@ rule | convenir à يناسب / convenir de يتفق على. | convenir à to su
 intro | آلة تقلّد صوت رجل رحل. قصة خيال قريب جدًا منا. | A machine imitates the voice of a man who has gone. Fiction that sits very close to home.
 sum | قرأنا قصة خيال علمي قصيرة، وناقشنا ما تعطيه الآلة وما لا تعطيه. | We read a short piece of science fiction and weighed what the machine gives and what it can't.
 # Un cadeau | هدية | A present
-rule | القصة لا تحكم. انتبه إلى فعل الأم الأخير: هو الجواب. | The story passes no judgement. Watch the mother's last action: it is the answer.
+rule | القصة لا تحكم. انتبه إلى ما تفعله جان في الآخر: هو الجواب. | The story passes no judgement. Watch what Jeanne does last: it is the answer.
 - une enceinte | سماعة، مكبر صوت | a speaker
 - imiter | يقلّد | to imitate
 - débrancher | يفصل من الكهرباء | to unplug

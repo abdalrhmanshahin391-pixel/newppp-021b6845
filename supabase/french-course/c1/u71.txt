@@ -151,7 +151,7 @@ rule | il s'en est fallu de peu que = كاد. encore faut-il que = بشرط أن
 intro | حفيدة تكتب من المستقبل إلى جدتها. لا تلومها، وهذا أصعب. | A granddaughter writes to her grandmother from the future. She lays no blame, which is harder to bear.
 sum | قرأنا رسالة متخيَّلة، ورأينا كيف يؤثر اللوم المضمر أكثر من الصريح. | We read an imagined letter and saw how unspoken blame can move us more than open blame.
 # Chère grand-mère | جدتي العزيزة | Dear Grandmother
-rule | انتبه إلى الأفعال: ما كان ممكنًا (vous pouviez) وما حدث فعلًا. | Watch the verbs: what was possible (vous pouviez) and what really happened.
+rule | انتبه إلى الأفعال: ما كانوا يعرفونه (vous saviez) وما فعلته الجدة (tu as planté). | Watch the verbs: what they all knew (vous saviez) and what she did (tu as planté).
 - un verger | بستان فاكهة | an orchard
 - la canicule | موجة الحر | the heatwave
 - un étang | بركة ماء | a pond
