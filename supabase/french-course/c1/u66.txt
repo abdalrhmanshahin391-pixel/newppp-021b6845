@@ -1,0 +1,204 @@
+@unit 66 | العمل والمعنى | Work and meaning
+
+@words W1 | سوق العمل | The labour market
+l'ubérisation | تحويل العمل إلى مهام عبر التطبيقات | the gig economy | L'ubérisation touche aussi les livreurs. | اقتصاد التطبيقات يشمل عمال التوصيل أيضًا. | The gig economy affects couriers too. | 🛵
+un sous-traitant | مقاول من الباطن | subcontractor | On a confié la tâche à un sous-traitant. | أُسندت المهمة إلى مقاول من الباطن. | The task was given to a subcontractor. | 🧱
+une pénurie | نقص حاد | shortage | Il y a une pénurie de soignants. | يوجد نقص حاد في الطاقم الصحي. | There's a shortage of care workers. | 📭
+la cadence | وتيرة العمل | pace, work rate | La cadence est devenue infernale. | صارت وتيرة العمل جهنمية. | The pace has become hellish. | ⏱️
+un cadre | إطار إداري، مدير | executive, manager | On recrute un cadre expérimenté. | يوظفون إطارًا ذا خبرة. | They're recruiting an experienced manager. | 👔
+le prestige | المكانة | prestige | Le prestige ne remplit pas l'assiette. | المكانة لا تملأ الصحن. | Prestige doesn't put food on the plate. | 🏅
+délocaliser | ينقل المصنع إلى الخارج | to relocate abroad | Le groupe veut délocaliser sa production. | تريد المجموعة نقل إنتاجها إلى الخارج. | The group wants to move production abroad. | 🌍
+s'investir | يبذل نفسه في | to throw oneself into | Il aime s'investir dans des projets utiles. | يحب أن يبذل نفسه في مشاريع مفيدة. | He likes to throw himself into useful projects. | 🔥
+revaloriser | يرفع قيمة | to raise the status or pay of | Il faut revaloriser les métiers manuels. | يجب رفع قيمة المهن اليدوية. | Manual trades must be given more recognition. | 📈
+cumuler | يجمع بين | to combine, to hold several | Beaucoup doivent cumuler deux emplois. | كثيرون مضطرون أن يجمعوا بين عملين. | Many have to hold two jobs. | ➕
+pénible | شاق | arduous | C'est un travail pénible et mal payé. | هذا عمل شاق وقليل الأجر. | It's arduous, badly paid work. | 🥵
+gratifiant | مُرضٍ، يمنح الرضا | rewarding | Enseigner est gratifiant. | التعليم يمنح الرضا. | Teaching is rewarding. | 🌟
+* L'usine a été {délocalisée} l'an dernier. | نُقل المصنع إلى الخارج السنة الماضية. | The factory was moved abroad last year.
+* La {pénurie} de logements s'aggrave. | يتفاقم نقص المساكن. | The housing shortage is getting worse.
+* Ils {cumulent} les heures supplémentaires. | يجمعون الساعات الإضافية. | They pile up overtime.
+* Elle s'est beaucoup {investie} dans ce club. | بذلت الكثير في هذا النادي. | She has put a great deal into this club.
+* Les {sous-traitants} n'ont pas été payés. | لم يُدفع للمقاولين من الباطن. | The subcontractors haven't been paid.
+* Porter ces sacs toute la journée est {pénible}. | حمل هذه الأكياس طوال اليوم شاق. | Carrying these bags all day is gruelling.
+
+@lesson S1 | Parler de son métier avec recul | نتكلم عن مهنتنا بنظرة ناقدة | Reflecting on your job
+intro | ليس «ماذا تعمل؟» بل «ماذا يعني لك؟». نتكلم عن المعنى والحدود والاختيارات. | Not “what do you do?” but “what does it mean to you?”: purpose, limits and choices.
+sum | J'y trouve mon compte. / Je ne me reconnais plus dans… / Encore faut-il que le jeu en vaille la chandelle. | J'y trouve mon compte. / Je ne me reconnais plus dans… / Encore faut-il que le jeu en vaille la chandelle.
+# Ce qui donne du sens | ما يعطي معنى | What gives meaning
+rule | y trouver son compte = يجد فيه فائدته. se reconnaître dans = يرى نفسه في. | y trouver son compte = to get something out of it. se reconnaître dans = to identify with.
+rule | tirer une satisfaction de: J'en tire une vraie fierté. | tirer une satisfaction de: J'en tire une vraie fierté.
+- y trouver son compte | يجد فيه فائدته | to get something out of it
+- se reconnaître dans | يرى نفسه في | to identify with
+- avoir le feu sacré | عنده شغف حقيقي | to have a true passion
+- un gagne-pain | مصدر رزق | a livelihood
+- faire bouillir la marmite | يؤمّن لقمة العيش | to put food on the table
+> Ce n'est qu'un gagne-pain, mais j'y trouve mon compte. | هو مجرد مصدر رزق، لكنني أجد فيه فائدتي. | It's only a living, but I get something out of it.
+> Je ne me reconnais plus dans les valeurs de l'entreprise. | لم أعد أرى نفسي في قيم الشركة. | I no longer identify with the company's values.
+? Le salaire est bas, mais j'y trouve mon ___. | compte / conte / calcul | العبارة: y trouver son compte. | The phrase: y trouver son compte.
+? Elle ne se ___ plus dans ce milieu. | reconnaît / connaît / reconnaissent | العبارة: se reconnaître dans. | The phrase: se reconnaître dans.
+? Il chante mal, mais il a le feu ___ ! | sacré / secret / vert | العبارة: avoir le feu sacré. | The phrase: avoir le feu sacré.
+? J'___ tire une grande satisfaction. | en / y / le | tirer de cela: en. | tirer de cela: en.
+? C'est un simple ___-pain. | gagne / gain / mange | العبارة: un gagne-pain. | The phrase: un gagne-pain.
+? Il faut bien faire bouillir la ___ ! | marmite / soupe / casserole | العبارة: faire bouillir la marmite. | The phrase: faire bouillir la marmite.
+# Dire ses limites | نضع حدودنا | Setting your limits
+rule | نرفض بحزم وأدب: Je ne suis pas en mesure de… Cela dépasse mes attributions. | A firm, polite no: Je ne suis pas en mesure de… Cela dépasse mes attributions.
+rule | valoir la chandelle: Le jeu en vaut-il la chandelle ? = هل يستحق العناء؟ | valoir la chandelle: Le jeu en vaut-il la chandelle ? = is it worth it?
+- être en mesure de | قادر على (رسمي) | to be in a position to
+- dépasser les bornes | يتجاوز الحدود | to go too far
+- mettre les points sur les i | يوضح الأمور تمامًا | to spell things out
+- une charge mentale | عبء ذهني | mental load
+> Je ne suis pas en mesure de finir avant lundi. | لست قادرًا على الإنهاء قبل الاثنين. | I'm not in a position to finish before Monday.
+> Il a fallu mettre les points sur les i. | كان لا بد من توضيح الأمور تمامًا. | Things had to be spelled out.
+? Je ne suis pas en ___ de vous répondre. | mesure / moyen / cadre | العبارة: être en mesure de. | The phrase: être en mesure de.
+? M'appeler à minuit ! Il dépasse les ___. | bornes / bords / barres | العبارة: dépasser les bornes. | The phrase: dépasser les bornes.
+? Le jeu en vaut la ___. | chandelle / bougie / lampe | العبارة ثابتة: chandelle. | A fixed phrase: chandelle.
+? Mettons les ___ sur les i. | points / accents / traits | العبارة: mettre les points sur les i. | The phrase: mettre les points sur les i.
+? Cette tâche ___ mes attributions. | dépasse / dépassent / dépasser | الفاعل cette tâche. | The subject is cette tâche.
+? Le jeu ___ vaut-il la chandelle ? | en / y / le | en = de cela. | en = de cela.
+
+@words W2 | العلاقات في العمل | Relations at work
+une ingérence | تدخّل | interference | C'est une ingérence dans ma vie privée. | هذا تدخّل في حياتي الخاصة. | It's interference in my private life. | 👃
+un préavis | إشعار مسبق | notice (period) | Il doit respecter un préavis de trois mois. | عليه أن يلتزم بإشعار مدته ثلاثة أشهر. | He has to give three months' notice. | 📅
+un licenciement | تسريح من العمل | redundancy, dismissal | Elle conteste un licenciement abusif. | تعترض على تسريح تعسفي. | She's contesting an unfair dismissal. | 📦
+la rétribution | المقابل المادي | remuneration | La rétribution n'est pas la seule motivation. | المقابل المادي ليس الدافع الوحيد. | Pay isn't the only motivation. | 💶
+une concertation | تشاور | consultation | Rien ne se fera sans une concertation. | لن يحصل شيء بلا تشاور. | Nothing will be done without consultation. | 🗣️
+un bras de fer | لَيّ ذراع، مواجهة | power struggle | Un bras de fer oppose les deux camps. | مواجهة تجري بين المعسكرين. | A power struggle pits the two sides. | 💪
+fédérer | يوحّد | to unite, bring together | Un bon projet peut fédérer une équipe. | يمكن لمشروع جيد أن يوحّد فريقًا. | A good project can unite a team. | 🧲
+désamorcer | ينزع فتيل | to defuse | Son humour a su désamorcer le conflit. | عرفت فكاهته كيف تنزع فتيل النزاع. | His humour defused the conflict. | 💣
+s'acquitter de | يؤدي (واجبًا) | to carry out, discharge | Il faut s'acquitter de cette dette. | يجب تأدية هذا الدين. | This debt must be paid. | ✅
+évincer | يقصي | to oust | On a voulu évincer la directrice. | أرادوا إقصاء المديرة. | They wanted to oust the director. | 🚪
+chevronné | متمرس | seasoned, experienced | C'est un reporter chevronné. | هو مراسل متمرس. | He's a seasoned reporter. | 🎖️
+laxiste | متساهل | lax | Le contrôle est trop laxiste. | المراقبة متساهلة جدًا. | The checks are too lax. | 🪶
+* Il a donné son {préavis} hier. | قدّم إشعاره أمس. | He handed in his notice yesterday.
+* Une {concertation} s'ouvre avec les syndicats. | يبدأ تشاور مع النقابات. | Talks are opening with the unions.
+* Le fondateur a été {évincé} par ses associés. | أقصى الشركاء المؤسس. | The founder was ousted by his partners.
+* Elle s'est {acquittée} de sa mission. | أدت مهمتها. | She carried out her assignment.
+* Ce succès a {fédéré} tout le service. | وحّد هذا النجاح القسم كله. | That success brought the whole department together.
+* Un mot a suffi à {désamorcer} la crise. | كفت كلمة لنزع فتيل الأزمة. | One word was enough to defuse the crisis.
+
+@lesson G1 | La phrase sans verbe | الجملة بلا فعل | The verbless sentence
+intro | «صمت. ليل. لا أحد.» الجملة الاسمية تعطي قوة وسرعة. | “Silence. Night. No one.” Verbless sentences bring force and speed.
+sum | Titre: Hausse des prix. وصف: Partout, le silence. رأي: Dommage ! تكثيف: d'où, à quand. | Headline: Hausse des prix. Description: Partout, le silence. Opinion: Dommage ! Shorthand: d'où, à quand.
+# Titres et descriptions | عناوين وأوصاف | Headlines and descriptions
+rule | في العناوين نحول الفعل إلى اسم: On ferme l'usine ← Fermeture de l'usine. | In headlines the verb becomes a noun: On ferme l'usine → Fermeture de l'usine.
+rule | في الوصف: Partout، des valises. Pas un bruit. Plus personne. | In description: Partout, des valises. Pas un bruit. Plus personne.
+rule | السؤال القصير: À quand la reprise ? À quoi bon ? Pourquoi moi ? | Short questions: À quand la reprise ? À quoi bon ? Pourquoi moi ?
+- Pas un bruit. | لا صوت. | Not a sound.
+- À quand… ? | متى إذن...؟ | When will there be…?
+- Fin de la grève | انتهاء الإضراب | End of the strike
+- Rien à signaler. | لا شيء يُذكر. | Nothing to report.
+> Midi. Pas une ombre, pas un passant. | الظهيرة. لا ظل ولا عابر. | Noon. Not a shadow, not a soul.
+> À quand une vraie réforme du travail ? | متى إذن إصلاح حقيقي للعمل؟ | When will we see real labour reform?
+? On a arrêté les travaux. → ___ des travaux | Arrêt / Arrête / Arrêté | الاسم: un arrêt. | The noun: un arrêt.
+? À ___ la semaine de quatre jours ? | quand / quoi / qui | العبارة: à quand + اسم. | The phrase: à quand + noun.
+? ___ un bruit dans la maison. | Pas / Non / Rien | العبارة: pas un + اسم. | The phrase: pas un + noun.
+? Le nombre d'accidents a reculé. → ___ des accidents | Recul / Reculé / Reculer | الاسم: un recul. | The noun: un recul.
+? ___ personne dans les rues. | Plus / Pas / Aucun | العبارة: plus personne. | The phrase: plus personne.
+? Les négociations ont repris. → ___ des négociations | Reprise / Repris / Reprendre | الاسم: une reprise. | The noun: une reprise.
+# L'apposition | البدل والوصف المفصول | Apposition
+rule | نضع الوصف بين فاصلتين: Karim، père de trois enfants، a tout quitté. | Put the description between commas: Karim, père de trois enfants, a tout quitté.
+rule | المهنة بلا أداة: Nour، ingénieure، … وفي البداية: Ancien pompier، il… | A profession takes no article: Nour, ingénieure, … Up front: Ancien pompier, il…
+rule | ما في البداية يعود إلى الفاعل: Fatiguée، elle est partie. | What opens the sentence refers to the subject: Fatiguée, elle est partie.
+- fils d'ouvrier | ابن عامل | the son of a factory worker
+- signe des temps | علامة العصر | a sign of the times
+- chose rare | وهذا نادر | a rare thing
+- à peine diplômé | ما إن تخرج | barely graduated
+> Fils d'ouvrier, il dirige aujourd'hui trois usines. | ابن عامل، وهو يدير اليوم ثلاثة مصانع. | A worker's son, he now runs three factories.
+> Le patron, chose rare, a présenté ses excuses. | اعتذر المدير، وهذا نادر. | The boss, a rare thing, apologised.
+? Lina, ___, travaille de nuit. | infirmière / infirmier / infirmerie | البدل يطابق Lina، وبلا أداة. | It agrees with Lina, with no article.
+? Ancien ___, il sait garder son calme. | pompier / pompière / pompiers | يطابق il، وبلا أداة. | It agrees with il, with no article.
+? ___ par le bruit, les voisins ont appelé la police. | Réveillés / Réveillé / Réveillant | يطابق les voisins. | It agrees with les voisins.
+? ___ des temps, même le marché est en ligne. | Signe / Signes / Signer | العبارة: signe des temps. | The phrase: signe des temps.
+? À peine ___, elles ont trouvé un poste. | diplômées / diplômé / diplômée | يطابق elles. | It agrees with elles.
+? Il a démissionné, ___ rare dans cette maison. | chose / choses / quelque chose | العبارة: chose rare. | The phrase: chose rare.
+
+@lesson G2 | Le mot précis | الكلمة الدقيقة | The precise word
+intro | faire وdire وavoir وmettre تصلح لكل شيء، ولذلك لا تقول شيئًا. نستبدلها. | faire, dire, avoir, mettre fit everywhere, so they say little. Let's replace them.
+sum | faire un discours ← prononcer. dire un secret ← confier. avoir un poste ← occuper. | faire un discours → prononcer. dire un secret → confier. avoir un poste → occuper.
+# Remplacer faire et avoir | بدائل faire وavoir | Replacing faire and avoir
+rule | faire: dresser une liste، mener une enquête، prononcer un discours، parcourir 10 km. | faire: dresser une liste, mener une enquête, prononcer un discours, parcourir 10 km.
+rule | avoir: occuper un poste، jouir d'une bonne santé، rencontrer des difficultés. | avoir: occuper un poste, jouir d'une bonne santé, rencontrer des difficultés.
+- dresser une liste | يضع قائمة | to draw up a list
+- occuper un poste | يشغل منصبًا | to hold a post
+- jouir de | يتمتع بـ | to enjoy
+- rencontrer un obstacle | يواجه عائقًا | to meet with an obstacle
+> À quatre-vingts ans, elle jouit d'une santé de fer. | في الثمانين تتمتع بصحة من حديد. | At eighty, she enjoys iron health.
+> Il occupe ce poste depuis la création de l'entreprise. | يشغل هذا المنصب منذ تأسيس الشركة. | He has held this post since the company was founded.
+? faire une liste → ___ une liste | dresser / adresser / redresser | فعل أدق: dresser. | More precise: dresser.
+? avoir un poste → ___ un poste | occuper / employer / habiter | فعل أدق: occuper. | More precise: occuper.
+? faire 20 kilomètres → ___ 20 kilomètres | parcourir / recourir / secourir | فعل أدق: parcourir. | More precise: parcourir.
+? avoir des problèmes → ___ des problèmes | rencontrer / raconter / rentrer | فعل أدق: rencontrer. | More precise: rencontrer.
+? faire un discours → ___ un discours | prononcer / annoncer / renoncer | فعل أدق: prononcer. | More precise: prononcer.
+? Il ___ d'une excellente réputation. | jouit / joue / joint | jouir de. | jouir de.
+# Remplacer dire et mettre | بدائل dire وmettre | Replacing dire and mettre
+rule | dire: confier un secret، formuler une critique، soutenir que، rétorquer. | dire: confier un secret, formuler une critique, soutenir que, rétorquer.
+rule | mettre: enfiler un pull، installer un logiciel، placer son argent، consacrer du temps. | mettre: enfiler un pull, installer un logiciel, placer son argent, consacrer du temps.
+- formuler une critique | يوجّه نقدًا | to voice a criticism
+- rétorquer | يردّ بحدة | to retort
+- enfiler | يلبس بسرعة | to slip on
+- consacrer du temps à | يكرّس وقتًا لـ | to devote time to
+> « Cela ne vous regarde pas ! » rétorqua-t-elle. | ردّت بحدة: «هذا لا يعنيك!» | “That's none of your business!” she retorted.
+> Il consacre ses dimanches à ses petits-enfants. | يكرّس أيام الأحد لأحفاده. | He devotes his Sundays to his grandchildren.
+? dire un secret → ___ un secret | confier / défier / méfier | فعل أدق: confier. | More precise: confier.
+? mettre un manteau → ___ un manteau | enfiler / défiler / filer | فعل أدق: enfiler. | More precise: enfiler.
+? mettre du temps à lire → ___ du temps à la lecture | consacrer / sacrer / conserver | فعل أدق: consacrer. | More precise: consacrer.
+? « C'est faux ! » ___-t-il aussitôt. | rétorqua / raconta / retourna | ردّ بحدة: rétorquer. | Answered sharply: rétorquer.
+? dire une critique → ___ une critique | formuler / former / informer | فعل أدق: formuler. | More precise: formuler.
+? mettre de l'argent dans une société → ___ de l'argent | placer / plaire / placarder | فعل أدق: placer. | More precise: placer.
+
+@lesson R1 | Éloge du geste lent | مديح الحركة البطيئة | In praise of slow work
+intro | بورتريه حرفيّة تركت مكتبًا زجاجيًا لتصلح الكراسي. | A portrait of a craftswoman who left a glass office to mend chairs.
+sum | قرأنا بورتريه صحفيًا، ورأينا كيف تصنع التفاصيل والأرقام شخصية. | We read a newspaper portrait and saw how details and figures bring someone to life.
+# De l'open space à l'atelier | من المكتب المفتوح إلى الورشة | From open plan to workshop
+rule | لاحظ الجمل الاسمية والبدل: كيف تسرّع النص؟ | Notice the verbless sentences and appositions: how do they speed the text up?
+- la paille | القش | straw
+- un tableur | برنامج جداول | a spreadsheet
+- une écharde | شظية خشب | a splinter
+- le vernis | الورنيش | varnish
+> Trente-huit ans, des échardes plein les mains : Maud rempaille des chaises. | 38 عامًا، ويدان مليئتان بالشظايا: مود تعيد حشو الكراسي بالقش. | Thirty-eight, hands full of splinters: Maud re-straws chairs.
+> Il y a cinq ans, cadre dans une banque, elle vivait dans les tableurs. | قبل خمس سنوات كانت مديرة في بنك وتعيش بين الجداول. | Five years ago, a bank executive, she lived in spreadsheets.
+> « Un soir, j'ai compris que je ne savais pas expliquer mon métier à ma fille. » | «ذات مساء فهمت أنني لا أعرف كيف أشرح مهنتي لابنتي». | “One evening I realised I couldn't explain my job to my daughter.”
+> Une chaise demande onze heures. Elle en vend quatre par mois. | الكرسي يحتاج إحدى عشرة ساعة. وهي تبيع أربعة في الشهر. | A chair takes eleven hours. She sells four a month.
+> Le jeu n'en vaut pas la chandelle ? Elle a fait le calcul, et haussé les épaules. | لا يستحق العناء؟ حسبتها وهزت كتفيها. | Not worth it? She did the sums, and shrugged.
+> Le romantisme, très peu pour elle : le dos souffre, les clients marchandent. | الرومانسية ليست لها: الظهر يتألم والزبائن يساومون. | No romance for her: her back aches, customers haggle.
+> « Mais quand ma fille demande ce que j'ai fait aujourd'hui, je lui dis : assieds-toi. » | «لكن حين تسألني ابنتي ماذا فعلت اليوم أقول لها: اجلسي». | “But when my daughter asks what I did today, I tell her: sit down.”
+? Avant, Maud travaillait ___. | dans une banque / dans un atelier / dans une école | cadre dans une banque. | cadre dans une banque.
+? Elle a changé de vie parce que son travail lui semblait ___. | vide de sens / mal payé / dangereux | je ne savais pas expliquer mon métier. | je ne savais pas expliquer mon métier.
+? Pour réparer une chaise, il lui faut ___ heures. | onze / quatre / cinq | Une chaise demande onze heures. | Une chaise demande onze heures.
+? Financièrement, ce choix ___. | n'est pas rentable / l'a enrichie / ne change rien | le jeu n'en vaut pas la chandelle. | le jeu n'en vaut pas la chandelle.
+? « Le romantisme, très peu pour elle » : elle ___. | voit les difficultés / rêve beaucoup / n'aime pas l'amour | الظهر والمساومة. | Her back, the haggling.
+? « Assieds-toi » veut dire que son travail est ___. | visible et utile / fatigant / terminé | يمكن الجلوس على ما صنعته. | You can sit on what she made.
+# Les ressorts du portrait | أدوات البورتريه | How a portrait works
+rule | très peu pour moi = لا يناسبني أبدًا. plein les mains = كثير جدًا في اليدين. | très peu pour moi = not for me. plein les mains = hands full of.
+rule | الاقتباس الأخير يلخص الشخصية: ابحث عنه في كل بورتريه. | The last quotation sums the person up: look for it in every portrait.
+- très peu pour moi | هذا ليس لي | not for me
+- une reconversion | تغيير مهنة | a career change
+- le savoir-faire | الخبرة العملية | know-how
+- sur un coup de tête | باندفاع | on a whim
+> Se lever à cinq heures ? Très peu pour moi ! | الاستيقاظ في الخامسة؟ ليس لي أبدًا! | Getting up at five? Not for me!
+> Elle n'a pas tout quitté sur un coup de tête. | لم تترك كل شيء باندفاع. | She didn't give it all up on a whim.
+? Les discours, très ___ pour moi ! | peu / petit / moins | العبارة: très peu pour moi. | The phrase: très peu pour moi.
+? Il a acheté cette moto sur un coup de ___. | tête / main / pied | باندفاع: un coup de tête. | On a whim: un coup de tête.
+? Ce fromager transmet son savoir-___. | faire / fait / dire | خبرة عملية: savoir-faire. | Know-how: savoir-faire.
+? Elle a de la peinture ___ les cheveux. | plein / pleine / pleins | plein قبل الاسم في هذه العبارة ثابت. | In this phrase plein never changes.
+? Elle a réussi sa ___ : la voilà boulangère. | reconversion / conversation / conservation | تغيير مهنة: reconversion. | A career change: reconversion.
+
+@lesson Q1 | Révision : unité 66 | مراجعة الوحدة 66 | Review: unit 66
+intro | مراجعة عالم العمل والجملة الاسمية والكلمة الدقيقة. | Review of the world of work, verbless sentences and the precise word.
+sum | راجعنا الوحدة 66. التالي: البحث العلمي، والاقتباس وإعادة الصياغة. | Unit 66 reviewed. Next: research, quoting and rephrasing.
+words
+# À l'ouvrage | إلى العمل | Down to work
+rule | الاسم بدل الفعل في العناوين. البدل بلا أداة. الفعل الدقيق بدل faire وdire. | Nouns for verbs in headlines. No article in apposition. A precise verb for faire and dire.
+- à tour de bras | بكثرة وبقوة | left, right and centre
+- sur le tas | بالممارسة | on the job
+- tirer son épingle du jeu | ينجو بمهارة | to come out of it well
+- un vivier de talents | منبع مواهب | a pool of talent
+> Il a appris le métier sur le tas. | تعلم المهنة بالممارسة. | He learned the trade on the job.
+> Dans la crise, elle a tiré son épingle du jeu. | خرجت من الأزمة بمهارة. | She came out of the crisis well.
+? L'hôpital recrute : il y a une ___ d'infirmiers. | pénurie / cadence / rétribution | نقص: pénurie. | A shortage: pénurie.
+? Les prix ont baissé. → ___ des prix | Baisse / Basse / Baissé | الاسم: une baisse. | The noun: une baisse.
+? Elle ___ le poste de rédactrice en chef. | occupe / s'occupe / occupent | فعل أدق: occuper un poste. | More precise: occuper un poste.
+? Il a appris à cuisiner sur le ___. | tas / temps / tapis | العبارة: sur le tas. | The phrase: sur le tas.
+? Avant de partir, il doit un ___ d'un mois. | préavis / avis / préjugé | إشعار: préavis. | Notice: préavis.
+? ___ de la mer, elle a horreur de la montagne. | Amoureuse / Amoureux / Aimer | البدل يطابق elle. | It agrees with elle.
+? Il a ___ la moitié de la planète à vélo. | parcouru / couru / recouru | قطع مسافة: parcourir. | Covered a distance: parcourir.
+? Son sourire a ___ la dispute. | désamorcé / délocalisé / cumulé | نزع الفتيل: désamorcer. | Defused it: désamorcer.

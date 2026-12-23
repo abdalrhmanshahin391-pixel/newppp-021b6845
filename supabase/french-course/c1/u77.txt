@@ -1,0 +1,204 @@
+@unit 77 | التاريخ والذاكرة | History and memory
+
+@words W1 | ما يبقى من الماضي | What the past leaves behind
+une stèle | نصب حجري | stele, memorial stone | Une stèle rappelle la bataille. | يذكّر نصب حجري بالمعركة. | A memorial stone recalls the battle. | 🪨
+des archives | أرشيف | archives | Elle fouille des archives oubliées. | تنقّب في أرشيف منسي. | She's digging through forgotten archives. | 🗄️
+un fléau | آفة، كارثة | scourge | La peste fut un fléau. | كان الطاعون كارثة. | The plague was a scourge. | 🐀
+un devoir de mémoire | واجب الذاكرة | duty to remember | On évoque un devoir de mémoire. | يُتحدث عن واجب الذاكرة. | People speak of a duty to remember. | 🕯️
+une commémoration | إحياء ذكرى | commemoration | Une commémoration aura lieu sur la place. | سيقام إحياء ذكرى في الساحة. | A commemoration will be held in the square. | 🎖️
+un exode | نزوح جماعي | exodus | La guerre a provoqué un exode. | سببت الحرب نزوحًا جماعيًا. | The war caused an exodus. | 🚶
+les annales | سجلات التاريخ | the annals | Cette défaite restera dans les annales. | ستبقى هذه الهزيمة في سجلات التاريخ. | This defeat will go down in the annals. | 📜
+exhumer | يستخرج من الأرض، ينبش | to unearth | On vient d'exhumer une lettre de 1790. | استُخرجت للتو رسالة من 1790. | A letter from 1790 has just been unearthed. | ⛏️
+perpétrer | يرتكب (جريمة) | to perpetrate | Qui a pu perpétrer ce massacre ? | من ارتكب هذه المجزرة؟ | Who could have perpetrated this massacre? | 🗡️
+assiéger | يحاصر | to besiege | L'armée se prépare à assiéger la ville. | يستعد الجيش لمحاصرة المدينة. | The army prepares to besiege the city. | 👑
+révolu | انقضى، ولّى | bygone, over | Ce temps est révolu. | هذا الزمن ولّى. | Those days are gone. | ⌛
+séculaire | عمره قرون | centuries-old | C'est un arbre séculaire. | هذه شجرة عمرها قرون. | It's a centuries-old tree. | 🌳
+* On a {exhumé} des pièces d'or. | استُخرجت قطع ذهبية. | Gold coins were unearthed.
+* Des crimes ont été {perpétrés} ici. | ارتُكبت جرائم هنا. | Crimes were perpetrated here.
+* L'{exode} a vidé les campagnes. | أفرغ النزوح الأرياف. | The exodus emptied the countryside.
+* Une époque {révolue} revient dans ce film. | يعود زمن ولّى في هذا الفيلم. | A bygone era returns in this film.
+* Ces traditions {séculaires} résistent. | تقاوم هذه التقاليد القديمة. | These age-old traditions hold out.
+* On dépose des fleurs devant la {stèle}. | توضع الزهور أمام النصب. | Flowers are laid at the memorial stone.
+
+@lesson S1 | Raconter l'histoire | رواية التاريخ | Telling history
+intro | نروي حدثًا تاريخيًا أمام زوار: نجذبهم، نضعهم في الزمن، ونميز الأسطورة من الواقع. | Telling visitors about the past: drawing them in, setting the period, sorting legend from fact.
+sum | Nous sommes en 1789. / Selon la légende… / Rien n'est moins sûr. | Nous sommes en 1789. / Selon la légende… / Rien n'est moins sûr.
+# Planter le décor | نرسم المشهد | Setting the scene
+rule | حاضر الرواية: Nous sommes en 1348. La peste entre dans la ville. | The historical present: Nous sommes en 1348. La peste entre dans la ville.
+rule | نحدد الزمن: à l'aube du XXe siècle، sous le règne de، au lendemain de la guerre. | Placing it: à l'aube du XXe siècle, sous le règne de, au lendemain de la guerre.
+- à l'aube de | في فجر | at the dawn of
+- au lendemain de | غداة | in the aftermath of
+- sous le règne de | في عهد | in the reign of
+- remonter à | يعود إلى | to date back to
+- de longue date | منذ زمن طويل | long-standing
+> Nous sommes à Paris, au lendemain de la guerre. | نحن في باريس غداة الحرب. | We are in Paris, just after the war.
+> Cette querelle remonte au XVIIe siècle. | تعود هذه الخصومة إلى القرن السابع عشر. | This quarrel dates back to the 17th century.
+? Ce pont ___ au Moyen Âge. | remonte / descend / démonte | يعود إلى: remonter à. | Dates back: remonter à.
+? À l'___ du siècle, tout semblait possible. | aube / aile / aise | في الفجر: à l'aube de. | At the dawn: à l'aube de.
+? Sous le ___ de Louis XIV, on bâtit Versailles. | règne / rang / règle | في عهد: sous le règne de. | In the reign: sous le règne de.
+? Au ___ de la victoire, la ville danse. | lendemain / demain / fond | غداة: au lendemain de. | In the aftermath: au lendemain de.
+? Ce sont des amis de longue ___. | date / datte / dette | العبارة: de longue date. | The phrase: de longue date.
+? Nous ___ en 1789 : le peuple a faim. | sommes / avons / allons | حاضر الرواية: nous sommes en. | The historical present: nous sommes en.
+# La légende et les faits | الأسطورة والوقائع | Legend and fact
+rule | نقل بلا تأكيد: On raconte que… À en croire la légende… Or, rien n'est moins sûr. | Reporting with caution: On raconte que… À en croire la légende… Or, rien n'est moins sûr.
+rule | L'histoire a retenu que… Les historiens s'accordent à dire que… | L'histoire a retenu que… Les historiens s'accordent à dire que…
+- à en croire | إذا صدّقنا | if … is to be believed
+- rien n'est moins sûr | هذا ليس مؤكدًا | that's far from certain
+- s'accorder à dire | يتفقون على القول | to agree in saying
+- une idée reçue | فكرة شائعة خاطئة | a popular misconception
+> À en croire la légende, un trésor dort sous l'église. | إذا صدّقنا الأسطورة فهناك كنز تحت الكنيسة. | If legend is to be believed, treasure lies under the church.
+> C'est une idée reçue : Napoléon n'était pas petit. | هذه فكرة شائعة خاطئة: لم يكن نابليون قصيرًا. | It's a misconception: Napoleon wasn't short.
+? À en ___ les témoins, il faisait nuit. | croire / croit / cru | العبارة: à en croire. | The phrase: à en croire.
+? Il serait mort ici ? Rien n'est moins ___. | sûr / sur / sûre | العبارة: rien n'est moins sûr. | The phrase: rien n'est moins sûr.
+? Les historiens s'accordent ___ dire qu'il mentait. | à / de / pour | s'accorder à dire. | s'accorder à dire.
+? Une idée ___ n'est pas forcément vraie. | reçue / reçu / recette | العبارة: une idée reçue. | The phrase: une idée reçue.
+? L'histoire a ___ son nom. | retenu / retenue / contenu | نطابق؟ لا: المفعول بعد الفعل. | No agreement: the object follows.
+? On ___ que le roi parlait à ses chiens. | raconte / racontent / raconter | on + فعل مفرد. | on + singular verb.
+
+@words W2 | الصراع والسلام | Conflict and peace
+une trêve | هدنة | truce | Les deux camps signent une trêve. | يوقّع الطرفان هدنة. | The two sides sign a truce. | 🏳️
+un joug | نير، قهر | yoke | Le peuple vit sous un joug étranger. | يعيش الشعب تحت نير أجنبي. | The people live under a foreign yoke. | ⛓️
+un affranchi | عبد محرَّر | freed slave | Il est né d'un affranchi. | وُلد لعبد محرَّر. | He was born to a freed slave. | 🔓
+une insurrection | انتفاضة | uprising | Une insurrection éclate à Lyon. | تندلع انتفاضة في ليون. | An uprising breaks out in Lyon. | 🔥
+la réconciliation | المصالحة | reconciliation | La réconciliation prend des générations. | تستغرق المصالحة أجيالًا. | Reconciliation takes generations. | 🤝
+un rescapé | ناجٍ | survivor | Un rescapé raconte son histoire. | يروي ناجٍ قصته. | A survivor tells his story. | 🛟
+abdiquer | يتنازل عن العرش | to abdicate | Le tsar finit par abdiquer. | تنازل القيصر عن العرش في النهاية. | The tsar eventually abdicated. | 👑
+piller | ينهب | to loot | Les soldats se mirent à piller le village. | راح الجنود ينهبون القرية. | The soldiers began to loot the village. | 🏚️
+fomenter | يدبّر (مؤامرة) | to foment | On l'accuse de fomenter une révolte. | يُتهم بتدبير تمرد. | He's accused of fomenting a revolt. | 🧨
+asseoir son pouvoir | يرسّخ سلطته | to consolidate one's power | Il épouse la reine pour asseoir son pouvoir. | يتزوج الملكة ليرسّخ سلطته. | He marries the queen to consolidate his power. | 🪑
+sanglant | دموي | bloody | Ce fut un combat sanglant. | كانت معركة دموية. | It was a bloody battle. | 🩸
+apatride | عديم الجنسية | stateless | La guerre l'a rendu apatride. | جعلته الحرب عديم الجنسية. | The war left him stateless. | 🧳
+* La ville fut {pillée} en une nuit. | نُهبت المدينة في ليلة. | The town was looted in one night.
+* Il {abdiqua} en faveur de son fils. | تنازل عن العرش لابنه. | He abdicated in favour of his son.
+* Le complot fut {fomenté} à la cour. | دُبّرت المؤامرة في البلاط. | The plot was hatched at court.
+* Les {rescapés} se réunissent chaque été. | يجتمع الناجون كل صيف. | The survivors meet every summer.
+* La {trêve} n'a duré que trois jours. | لم تدم الهدنة سوى ثلاثة أيام. | The truce lasted only three days.
+* Une répression {sanglante} a suivi. | تبع ذلك قمع دموي. | A bloody crackdown followed.
+
+@lesson G1 | La concordance au subjonctif | توافق الأزمنة مع subjonctif | Matching tenses in the subjonctif
+intro | الفعل في subjonctif: في الوقت نفسه أم قبله؟ وماذا يفعل الأدب؟ | Is the subjonctif action at the same time, or earlier? And what does literature do?
+sum | نفس الوقت أو بعده: subjonctif présent. قبله: subjonctif passé. الأدب: imparfait وplus-que-parfait. | Same time or later: subjonctif présent. Earlier: subjonctif passé. Literature: imparfait and plus-que-parfait.
+# Dans la langue courante | في اللغة العادية | In everyday French
+rule | présent للحدث نفسه أو بعده: Je doute qu'il vienne. Je doutais qu'il vienne. | présent for the same time or later: Je doute qu'il vienne. Je doutais qu'il vienne.
+rule | passé (ait / soit + participe) لحدث سابق: Je doute qu'il soit venu hier. | passé (ait / soit + participle) for an earlier event: Je doute qu'il soit venu hier.
+- avant qu'il parte | قبل أن يرحل | before he leaves
+- jusqu'à ce qu'il ait fini | حتى ينتهي | until he has finished
+- le seul qui ait survécu | الوحيد الذي نجا | the only one who survived
+- bien qu'il ait menti | رغم أنه كذب | although he lied
+> C'est le plus vieux récit que l'on ait retrouvé. | هذه أقدم رواية عُثر عليها. | It's the oldest account ever found.
+> Je regrette que vous n'ayez pas connu mon père. | يؤسفني أنكم لم تعرفوا أبي. | I'm sorry you never knew my father.
+? Je suis triste qu'il ___ hier sans dire adieu. | soit parti / parte / partait | حدث سابق: subjonctif passé. | Earlier event: subjonctif passé.
+? Je voulais que tu ___ avec nous demain. | viennes / sois venu / venais | بعده: subjonctif présent. | Later: subjonctif présent.
+? C'est la plus belle lettre que j'___ jamais lue. | aie / ai / aurai | صفة التفضيل + que + subjonctif. | Superlative + que + subjonctif.
+? Attends jusqu'à ce que j'___ fini. | aie / ai / aurai | jusqu'à ce que + subjonctif. | jusqu'à ce que + subjonctif.
+? Bien qu'elle ___ toute la nuit, elle est fatiguée. | ait dormi / dorme / a dormi | فعل سابق بعد bien que. | An earlier action after bien que.
+? Il est possible que le prince ___ empoisonné ce soir-là. | ait été / soit été / a été | مبني للمجهول في الماضي: ait été. | A past passive: ait été.
+# Dans la langue littéraire | في اللغة الأدبية | In literary French
+rule | فعل رئيسي في الماضي ← subjonctif imparfait: Il voulait qu'elle partît. | Past main verb → subjonctif imparfait: Il voulait qu'elle partît.
+rule | حدث أسبق ← plus-que-parfait: Il doutait qu'elle fût partie. | An even earlier event → plus-que-parfait: Il doutait qu'elle fût partie.
+rule | نفهمها ونكتب بدلًا منها: parte، soit partie. | We understand them, but write parte, soit partie.
+- qu'il vécût | أن يعيش (أدبي) | that he live
+- qu'ils eussent fui | أن يكونوا قد هربوا | that they had fled
+- quoiqu'il fût roi | رغم أنه كان ملكًا | although he was king
+- fussent-ils mille | ولو كانوا ألفًا | even were they a thousand
+> Il ordonna que l'on fermât les portes. | أمر بإغلاق الأبواب. | He ordered the gates to be shut.
+> On ignorait qu'il eût un frère ; nul n'en parlait. | كنا نجهل أن له أخًا، ولم يتكلم عنه أحد. | It wasn't known that he had a brother; no one spoke of it.
+? « Il voulait qu'elle partît » : on dit plutôt « qu'elle ___ ». | parte / part / partira | subjonctif présent. | The subjonctif présent.
+? « Il doutait qu'elle fût partie » : on dit plutôt « qu'elle ___ ». | soit partie / parte / était partie | subjonctif passé. | The subjonctif passé.
+? « Quoiqu'il fût malade » = quoiqu'il ___ malade. | soit / fut / sera | fût = soit. | fût = soit.
+? « Qu'ils eussent fui » : le verbe est ___. | fuir / fumer / être | الـ participe: fui. | The participle: fui.
+? « Il ordonna qu'on fermât » : l'action de fermer vient ___. | après l'ordre / avant l'ordre / jamais | الأمر أولًا ثم الفعل. | First the order, then the action.
+? Ces formes se rencontrent surtout dans ___. | les romans / les SMS / les menus | لغة أدبية. | Literary language.
+
+@lesson G2 | Les connecteurs de temps | روابط الزمن | Time connectors
+intro | à mesure que، sitôt que، d'ici à ce que: خيوط الزمن في نص طويل. | à mesure que, sitôt que, d'ici à ce que: the threads of time in a long text.
+sum | sitôt que، aussi longtemps que، à mesure que + indicatif. d'ici à ce que، en attendant que + subjonctif. | sitôt que, aussi longtemps que, à mesure que + indicative. d'ici à ce que, en attendant que + subjonctif.
+# En même temps, aussitôt | معًا، فورًا | At the same time, at once
+rule | à mesure que = كلما تدريجيًا. tant que = ما دام. tandis que = بينما. (+ indicatif) | à mesure que = as, gradually. tant que = as long as. tandis que = while. (+ indicative)
+rule | sitôt que، dès lors que = ما إن. مختصرة: Sitôt dit، sitôt fait. | sitôt que, dès lors que = as soon as. Short form: Sitôt dit, sitôt fait.
+rule | à peine + قلب … que: À peine fut-il roi qu'il fit la guerre. | à peine + inversion … que: À peine fut-il roi qu'il fit la guerre.
+- à mesure que | كلما | as, in step with
+- aussi longtemps que | طالما | for as long as
+- sitôt dit, sitôt fait | قيل ففُعل | no sooner said than done
+- entre-temps | في هذه الأثناء | meanwhile
+> À mesure que l'on creuse, la ville ancienne apparaît. | كلما حفرنا ظهرت المدينة القديمة. | As we dig, the ancient city emerges.
+> À peine la paix fut-elle signée que tout recommença. | ما إن وُقّع السلام حتى بدأ كل شيء من جديد. | No sooner was peace signed than it all began again.
+? À ___ que je lis, je comprends mieux. | mesure / moins / condition | تدريجيًا: à mesure que. | Gradually: à mesure que.
+? À peine ___ sorti qu'il plut. | était-il / il était / être | à peine + قلب. | à peine + inversion.
+? Sitôt ___, sitôt fait. | dit / dite / dire | العبارة: sitôt dit, sitôt fait. | The phrase: sitôt dit, sitôt fait.
+? Tant que tu ___ là, je suis tranquille. | es / sois / seras | tant que + indicatif. | tant que + indicative.
+? Il est parti une heure. ___, le courrier est arrivé. | Entre-temps / Désormais / Jadis | في هذه الأثناء. | Meanwhile.
+? Aussi ___ que je vivrai, je m'en souviendrai. | longtemps / long / longuement | العبارة: aussi longtemps que. | The phrase: aussi longtemps que.
+# Avant, après, d'ici là | قبل وبعد وحتى ذلك | Before, after, until then
+rule | en attendant que، d'ici à ce que، avant que + subjonctif. après que + indicatif. | en attendant que, d'ici à ce que, avant que + subjonctif. après que + indicative.
+rule | jadis، naguère، désormais، dorénavant: قديمًا، منذ قريب، من الآن. | jadis long ago, naguère not long ago, désormais / dorénavant from now on.
+- jadis | قديمًا | in days gone by
+- naguère | منذ عهد قريب | not so long ago
+- dorénavant | من الآن فصاعدًا | from now on
+- d'ici là | حتى ذلك الحين | until then
+> D'ici à ce qu'il réponde, nous serons vieux. | حتى يرد سنكون قد شخنا. | By the time he replies, we'll be old.
+> Jadis, un moulin tournait ici. | قديمًا كانت هنا طاحونة تدور. | Long ago, a mill used to turn here.
+? En attendant qu'il ___, jouons aux cartes. | revienne / revient / reviendra | en attendant que + subjonctif. | en attendant que + subjonctif.
+? Après que la reine ___, on ferma le palais. | fut morte / soit morte / meure | après que + indicatif. | après que + indicative.
+? ___, les chevaliers vivaient ici. | Jadis / Dorénavant / Désormais | زمن بعيد: jadis. | A distant past: jadis.
+? ___, vous entrerez par la porte de gauche. | Dorénavant / Naguère / Jadis | من الآن: dorénavant. | From now on: dorénavant.
+? Je t'appelle lundi. D'ici ___, repose-toi. | là / ici / loin | العبارة: d'ici là. | The phrase: d'ici là.
+? « Naguère » signifie ___. | il y a peu de temps / il y a mille ans / bientôt | من n'a guère: منذ قليل. | From n'a guère: not long since.
+
+@lesson R1 | La clé | المفتاح | The key
+intro | مفتاح بلا باب ينتقل من جيل إلى جيل. قصة عن بيت لم يبق. | A key with no door is handed down the generations. The story of a house that's gone.
+sum | قرأنا قصة عن الذاكرة العائلية، ورأينا شيئًا صغيرًا يحمل تاريخًا كاملًا. | We read about family memory and saw a small object carry a whole history.
+# Trois générations | ثلاثة أجيال | Three generations
+rule | تابع المفتاح: ماذا يعني للجد، وللأم، ثم للراوي؟ | Follow the key: what does it mean to the grandfather, the mother and then the narrator?
+- une serrure | قفل | a lock
+- rouillé | صدئ | rusty
+- un tiroir | دُرج | a drawer
+- hériter de | يرث | to inherit
+> Mon grand-père avait emporté la clé, croyant revenir le lundi. | كان جدي قد أخذ المفتاح ظنًا منه أنه سيعود يوم الاثنين. | My grandfather had taken the key, thinking he'd be back on Monday.
+> C'était pendant la guerre. Laquelle ? Il changeait de date. | كان ذلك أثناء الحرب. أي حرب؟ كان يغيّر التاريخ. | It was during the war. Which one? He kept changing the date.
+> Ma mère la rangea dans un tiroir, avec les choses qui coupent. | وضعته أمي في دُرج مع الأشياء التي تجرح. | My mother put it away in a drawer, with the things that cut.
+> J'en ai hérité l'hiver dernier. Elle est rouillée, plus lourde qu'on ne croit. | ورثته الشتاء الماضي. إنه صدئ وأثقل مما نظن. | I inherited it last winter. It's rusty, heavier than you'd think.
+> Je suis allé voir. À la place de la maison, il y a une école. | ذهبت لأرى. في مكان البيت توجد مدرسة. | I went to look. Where the house stood, there's a school.
+> Un enfant m'a demandé ce que j'ouvrais avec ça. | سألني طفل ماذا أفتح بهذا. | A child asked me what I opened with it.
+> « Une histoire », ai-je dit. Il s'est assis pour écouter. | قلت: «قصة». فجلس ليستمع. | “A story,” I said. He sat down to listen.
+? Le grand-père pensait partir ___. | quelques jours / pour toujours / un an | croyant revenir le lundi. | croyant revenir le lundi.
+? « Il changeait de date » suggère que l'histoire ___. | se répète partout / est drôle / est fausse | المنفى حدث في أماكن كثيرة. | Exile has happened in many places.
+? « Avec les choses qui coupent » : pour la mère, la clé ___. | fait mal / est utile / est en or | استعارة للألم. | A metaphor for pain.
+? La maison ___. | n'existe plus / est à vendre / est rouillée | في مكانها مدرسة. | A school stands there.
+? La clé « ouvre » finalement ___. | un récit / une école / un tiroir | Une histoire. | Une histoire.
+? La fin montre que la mémoire ___. | se transmet / s'efface / se vend | الطفل يجلس ليستمع. | The child sits down to listen.
+# Transmettre | ننقل | Passing on
+rule | hériter d'une maison (de + شيء). léguer qqch à qqn = يورّث. | hériter d'une maison (de + thing). léguer qqch à qqn = to bequeath.
+rule | plus … qu'on ne croit: ne زائدة بلا معنى نفي. | plus … qu'on ne croit: this ne isn't negative.
+- léguer | يورّث | to bequeath
+- de génération en génération | من جيل إلى جيل | from generation to generation
+- faire table rase du passé | يمحو الماضي | to wipe the slate clean
+- les racines | الجذور | roots
+> Elle lui a légué ses recettes et son humour. | ورّثته وصفاتها وحس فكاهتها. | She left him her recipes and her sense of humour.
+> On ne fait pas table rase du passé. | لا نستطيع محو الماضي. | You can't wipe out the past.
+? Il a hérité ___ la ferme de son oncle. | de / à / par | hériter de + شيء. | hériter de + thing.
+? Ce plat se transmet de génération ___ génération. | en / à / par | العبارة: de … en … | The pattern: de … en …
+? Son oncle lui a ___ sa montre. | légué / léguée / hérité | المفعول بعد الفعل: légué. | The object follows: légué.
+? Il veut faire table ___ du passé. | rase / rasée / basse | العبارة: faire table rase. | The phrase: faire table rase.
+? C'est plus loin qu'on ___ le croit. | ne / pas / n'en | ne زائدة بعد المقارنة. | An extra ne after a comparison.
+
+@lesson Q1 | Révision : unité 77 | مراجعة الوحدة 77 | Review: unit 77
+intro | مراجعة التاريخ وتوافق الأزمنة وروابط الزمن. | Review of history, matching tenses and time connectors.
+sum | راجعنا الوحدة 77. التالي: الفضاء والحدود، والمقارنة المتقدمة. | Unit 77 reviewed. Next: space and frontiers, and advanced comparisons.
+words
+# Le fil du temps | خيط الزمن | The thread of time
+rule | sitôt que، après que + indicatif. avant que، en attendant que + subjonctif. | sitôt que, après que + indicative. avant que, en attendant que + subjonctif.
+- Paris ne s'est pas fait en un jour | روما لم تُبنَ في يوم | Rome wasn't built in a day
+- tomber aux oubliettes | يُنسى تمامًا | to sink into oblivion
+- marquer d'une pierre blanche | يوم لا يُنسى | to make a red-letter day of
+- l'histoire se répète | التاريخ يعيد نفسه | history repeats itself
+> Ce jour est à marquer d'une pierre blanche. | هذا يوم لا يُنسى. | This is a red-letter day.
+> Le projet est tombé aux oubliettes. | نُسي المشروع تمامًا. | The project has sunk into oblivion.
+? Je doute qu'ils ___ hier : la porte est fermée. | soient venus / viennent / viendront | حدث سابق: subjonctif passé. | Earlier: subjonctif passé.
+? À peine avait-il parlé ___ la foule cria. | que / car / puis | à peine … que. | à peine … que.
+? L'affaire est tombée aux ___. | oubliettes / oublis / oubliés | العبارة: tomber aux oubliettes. | The phrase: tomber aux oubliettes.
+? « Il exigea qu'on se tût » = qu'on se ___. | taise / tait / tue | tût = taise. | tût = taise.
+? Un arbre ___ a plusieurs centaines d'années. | séculaire / révolu / sanglant | عمره قرون: séculaire. | Centuries old: séculaire.
+? Le roi a renoncé au trône : il a ___. | abdiqué / pillé / fomenté | تنازل: abdiquer. | Gave up the throne: abdiquer.
+? ___ que l'on avance, la brume se lève. | À mesure / À force / Quoi | تدريجيًا: à mesure que. | Gradually: à mesure que.
+? Paris ne s'est pas ___ en un jour. | fait / faite / faire | المثل ثابت. | A fixed proverb.

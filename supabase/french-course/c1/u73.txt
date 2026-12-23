@@ -1,0 +1,206 @@
+@unit 73 | التقنية والإنسان | Technology and people
+
+@words W1 | عالم رقمي | A digital world
+la dématérialisation | التحول إلى الرقمي | going paperless | La dématérialisation exclut les plus âgés. | يستبعد التحول الرقمي كبار السن. | Going paperless shuts out older people. | 📄
+un logiciel espion | برنامج تجسس | spyware | Un logiciel espion lit tes messages. | برنامج تجسس يقرأ رسائلك. | Spyware is reading your messages. | 🕵️
+l'apprentissage automatique | التعلّم الآلي | machine learning | L'apprentissage automatique exige beaucoup de données. | يتطلب التعلّم الآلي بيانات كثيرة. | Machine learning needs a lot of data. | 🤖
+la fracture numérique | الفجوة الرقمية | digital divide | La fracture numérique se creuse. | تتسع الفجوة الرقمية. | The digital divide is widening. | 🕳️
+un hameçonnage | تصيّد إلكتروني | phishing attempt | Il a été victime d'un hameçonnage. | وقع ضحية تصيّد إلكتروني. | He fell victim to a phishing attack. | 🎣
+le traçage | التتبع | tracking | Il refuse le traçage de ses déplacements. | يرفض تتبع تنقلاته. | He refuses to have his movements tracked. | 📍
+asservir | يستعبد | to enslave | La machine ne doit pas asservir l'homme. | يجب ألا تستعبد الآلة الإنسان. | Machines must not enslave people. | ⛓️
+pirater | يخترق (إلكترونيًا) | to hack | On a voulu pirater mon compte. | أرادوا اختراق حسابي. | Someone tried to hack my account. | 🏴‍☠️
+s'affranchir de | يتحرر من | to break free from | Elle veut s'affranchir de son téléphone. | تريد أن تتحرر من هاتفها. | She wants to break free from her phone. | 🕊️
+chronophage | يلتهم الوقت | time-consuming | Ce jeu est chronophage. | هذه اللعبة تلتهم الوقت. | This game eats up time. | ⏰
+intrusif | متطفل | intrusive | Ce logiciel est trop intrusif. | هذا البرنامج متطفل جدًا. | This software is too intrusive. | 👁️
+désuet | عفا عليه الزمن | outdated, quaint | Le fax semble désuet. | يبدو الفاكس قديمًا. | The fax seems outdated. | 📠
+* Mon ordinateur a été {piraté}. | اختُرق حاسوبي. | My computer has been hacked.
+* Il s'est {affranchi} de toutes les règles. | تحرر من كل القواعد. | He broke free of every rule.
+* Des questions {intrusives} gênent les clients. | تزعج الأسئلة المتطفلة الزبائن. | Intrusive questions bother customers.
+* Ces réunions sont {chronophages}. | هذه الاجتماعات تلتهم الوقت. | These meetings eat up time.
+* On a trouvé un {logiciel espion} sur son téléphone. | عُثر على برنامج تجسس في هاتفها. | Spyware was found on her phone.
+* Elle a un charme {désuet}. | لها سحر قديم الطراز. | She has an old-fashioned charm.
+
+@lesson S1 | Peser le pour et le contre | الموازنة بين الإيجابيات والسلبيات | Weighing the pros and cons
+intro | نعرض رأيين متعارضين بعدل، ثم نخرج بموقف متوازن. | Setting out two opposing views fairly, then reaching a balanced position.
+sum | D'un côté… de l'autre… / Encore faut-il… / Tout est affaire de mesure. | D'un côté… de l'autre… / Encore faut-il… / Tout est affaire de mesure.
+# Présenter les deux côtés | نعرض الجانبين | Setting out both sides
+rule | On ne peut nier que… Force est de constater que… Reste que… | On ne peut nier que… Force est de constater que… Reste que…
+rule | Autant je suis pour X، autant je me méfie de Y. = بقدر ما… بقدر ما… | Autant je suis pour X, autant je me méfie de Y. = much as I'm for X, I'm wary of Y.
+- force est de constater | لا بد من الإقرار | one has to admit
+- reste que | يبقى أن | the fact remains that
+- le revers de la médaille | الوجه الآخر للأمر | the downside
+- à double tranchant | سلاح ذو حدين | double-edged
+- faire la part des choses | يميز بين الأمور | to keep things in proportion
+> C'est une arme à double tranchant. | هذا سلاح ذو حدين. | It's a double-edged sword.
+> Autant j'aime mon écran, autant j'ai besoin de silence. | بقدر ما أحب شاشتي أحتاج إلى الصمت. | Much as I like my screen, I need silence.
+? Force est ___ constater que l'école a changé. | de / à / que | العبارة: force est de constater. | The phrase: force est de constater.
+? C'est pratique, mais voici le revers de la ___. | médaille / monnaie / bataille | العبارة: le revers de la médaille. | The phrase: le revers de la médaille.
+? Une arme à double ___. | tranchant / tranche / tranchée | العبارة: à double tranchant. | The phrase: à double tranchant.
+? Autant elle aime lire, ___ elle déteste écrire. | autant / autrement / aussi | بقدر ما: autant … autant … | Much as: autant … autant …
+? Il faut faire la ___ des choses. | part / partie / pare | العبارة: faire la part des choses. | The phrase: faire la part des choses.
+? ___ que personne n'a vérifié. | Reste / Rester / Restant | يبقى أن: reste que. | The fact remains: reste que.
+# Conclure avec mesure | نختم باعتدال | A measured conclusion
+rule | Tout est affaire de mesure. Reste à savoir si… Gardons-nous de + مصدر. | Tout est affaire de mesure. Reste à savoir si… Gardons-nous de + infinitive.
+rule | حل وسط: trouver un juste milieu، couper la poire en deux. | Compromise: trouver un juste milieu, couper la poire en deux.
+- un juste milieu | حل وسط | a happy medium
+- couper la poire en deux | يقسم الفرق | to split the difference
+- se garder de | يتجنب، يحذر من | to be careful not to
+- à bon escient | بحكمة، في محله | wisely, advisedly
+> Gardons-nous de tout rejeter en bloc. | لنحذر من رفض كل شيء جملة. | Let's not reject everything wholesale.
+> Utilisé à bon escient, l'outil rend service. | إذا استُعملت الأداة بحكمة أفادت. | Used wisely, the tool is helpful.
+? Il faut trouver un juste ___. | milieu / centre / moyen | العبارة: un juste milieu. | The phrase: un juste milieu.
+? Coupons la ___ en deux ! | poire / pomme / prune | العبارة: couper la poire en deux. | The phrase: couper la poire en deux.
+? Gardez-vous ___ répondre à ce message. | de / à / pour | se garder de + مصدر. | se garder de + infinitive.
+? Il parle peu, mais à bon ___. | escient / escale / essai | العبارة: à bon escient. | The phrase: à bon escient.
+? Reste à ___ qui paiera. | savoir / su / sachant | العبارة: reste à savoir. | The phrase: reste à savoir.
+? Tout est ___ de mesure. | affaire / affaires / à faire | العبارة: être affaire de. | The phrase: être affaire de.
+
+@words W2 | الجسد المعزَّز | The enhanced body
+le transhumanisme | ما بعد الإنسانية | transhumanism | Le transhumanisme rêve d'un homme augmenté. | تحلم ما بعد الإنسانية بإنسان معزَّز. | Transhumanism dreams of an enhanced human. | 🦾
+une prothèse | طرف اصطناعي | prosthesis | Elle court avec une prothèse. | تركض بطرف اصطناعي. | She runs with a prosthesis. | 🦿
+un implant | زرعة | implant | On lui a posé un implant. | وُضعت له زرعة. | He has had an implant fitted. | 🔩
+une prouesse | إنجاز مذهل | feat | C'est une prouesse technique. | هذا إنجاز تقني مذهل. | It's a technical feat. | 🚀
+un écueil | عقبة، مأزق | pitfall | Voici un écueil à éviter. | هذه عقبة يجب تجنبها. | Here's a pitfall to avoid. | 🪨
+la servitude | العبودية | servitude | Le confort mène parfois à la servitude. | يقود الرفاه أحيانًا إلى العبودية. | Comfort sometimes leads to servitude. | 🔗
+engendrer | يولّد، يسبب | to generate | Le progrès peut engendrer la peur. | قد يولّد التقدم الخوف. | Progress can breed fear. | 🐣
+supplanter | يحل محل | to supplant | L'écran ne va pas supplanter le livre. | لن تحل الشاشة محل الكتاب. | Screens won't supplant books. | 🥊
+déshumaniser | ينزع الإنسانية عن | to dehumanise | Le numérique risque de déshumaniser les soins. | قد ينزع الرقمي الإنسانية عن الرعاية. | Digital tools may dehumanise care. | 🧊
+brider | يكبح | to curb, to restrain | Il ne faut pas brider l'imagination. | يجب ألا نكبح الخيال. | Imagination mustn't be curbed. | 🐎
+salutaire | مفيد، منقذ | salutary | Une pause serait salutaire. | ستكون الاستراحة مفيدة. | A break would do good. | 🌤️
+fugace | عابر، سريع الزوال | fleeting | La gloire est fugace. | المجد عابر. | Fame is fleeting. | 🦋
+* La machine a {supplanté} l'artisan. | حلّت الآلة محل الحرفي. | The machine has supplanted the craftsman.
+* Cette loi {engendre} des abus. | يولّد هذا القانون تجاوزات. | This law gives rise to abuses.
+* On a trop {bridé} sa créativité. | كُبح إبداعها أكثر من اللازم. | Her creativity has been curbed too much.
+* Son bonheur fut {fugace}. | كانت سعادته عابرة. | His happiness was fleeting.
+* Les {prouesses} de la chirurgie étonnent. | تدهشنا إنجازات الجراحة. | The feats of surgery are astonishing.
+* Le projet se heurte à plusieurs {écueils}. | يصطدم المشروع بعدة عقبات. | The project faces several pitfalls.
+
+@lesson G1 | L'infinitif autonome | المصدر المستقل | The infinitive on its own
+intro | مصدر بلا فاعل يصير أمرًا أو تعجبًا أو سؤالًا أو حتى رواية. | An infinitive with no subject can be an order, an exclamation, a question or even a story.
+sum | Ne pas fumer. Moi, mentir ? Que faire ? Et lui de rire. | Ne pas fumer. Moi, mentir ? Que faire ? Et lui de rire.
+# Ordonner, s'étonner, hésiter | نأمر ونتعجب ونتردد | Orders, surprise, doubt
+rule | تعليمات عامة: Agiter avant l'emploi. Ne pas toucher. | General instructions: Agiter avant l'emploi. Ne pas toucher.
+rule | تعجب أو استنكار: Moi، tricher ? Jamais ! Dire que je l'ai cru ! | Surprise or protest: Moi, tricher ? Jamais ! Dire que je l'ai cru !
+rule | تردد: Que faire ? Où aller ? À qui se fier ? | Doubt: Que faire ? Où aller ? À qui se fier ?
+- Ne pas déranger | يُرجى عدم الإزعاج | Do not disturb
+- Dire que… ! | لا أصدق أن…! | To think that…!
+- Que faire ? | ما العمل؟ | What is to be done?
+- À quoi bon insister ? | ما فائدة الإصرار؟ | What's the point of insisting?
+> Moi, lui demander pardon ? Plutôt mourir ! | أنا أطلب منه السماح؟ الموت أهون! | Me, ask his forgiveness? I'd rather die!
+> Dire qu'il y a dix ans, on n'avait pas de téléphone ! | لا أصدق أننا قبل عشر سنوات لم يكن لدينا هاتف! | To think that ten years ago we had no phone!
+? Sur la porte : « Ne pas ___ ». | déranger / dérangez / dérangé | تعليمات عامة: مصدر. | General instruction: infinitive.
+? À qui se ___ aujourd'hui ? | fier / fie / fié | تردد: سؤال بمصدر. | Doubt: question with an infinitive.
+? ___ que je l'ai aidé ! Quel ingrat ! | Dire / Dis / Disant | تعجب: dire que. | Exclamation: dire que.
+? À quoi ___ pleurer ? | bon / bien / bonne | ما الفائدة: à quoi bon. | What's the point: à quoi bon.
+? Moi, ___ un ami ? Jamais ! | trahir / trahis / trahit | استنكار: مصدر. | Protest: infinitive.
+? « Bien laver les fruits » se lit ___. | dans une recette / dans un poème / dans une lettre d'amour | تعليمات. | Instructions.
+# Raconter à l'infinitif | نروي بالمصدر | Telling a story with it
+rule | مصدر الرواية: et + فاعل + de + مصدر = حدث مفاجئ: Et tous de rire. | Narrative infinitive: et + subject + de + infinitive = a sudden event: Et tous de rire.
+rule | مصدر كفاعل: Vieillir، c'est choisir. نضع c'est قبل المصدر الثاني. | As a subject: Vieillir, c'est choisir. Before another infinitive, use c'est.
+rule | infinitif passé = فعل سابق: Après avoir lu، il sourit. | infinitif passé = an earlier action: Après avoir lu, il sourit.
+- Et lui de répondre… | فأجاب… | whereupon he answered…
+- Et tous d'applaudir ! | فصفق الجميع! | and everyone clapped!
+- Vouloir, c'est pouvoir. | من أراد استطاع. | Where there's a will, there's a way.
+- faute d'avoir compris | لأنه لم يفهم | for not having understood
+> Le robot tomba ; et les enfants de crier. | سقط الروبوت فصرخ الأطفال. | The robot fell; and the children screamed.
+> Choisir, c'est renoncer. | الاختيار تخلٍّ. | To choose is to give something up.
+? Il fit une blague, et tous ___ rire. | de / à / pour | مصدر الرواية: et … de + مصدر. | Narrative infinitive: et … de + infinitive.
+? Vouloir, c'est ___. | pouvoir / puissance / peux | مصدر = مصدر. | Infinitive = infinitive.
+? Partir, ___ mourir un peu. | c'est / est-ce / il est | قبل مصدر ثانٍ: c'est. | Before a second infinitive: c'est.
+? Il a été puni pour ___ triché. | avoir / être / a | فعل سابق: infinitif passé. | An earlier action: infinitif passé.
+? « Et le maire de protester » signifie : ___. | le maire protesta / le maire protestera / proteste, maire ! | حدث مفاجئ في الماضي. | A sudden past event.
+? Après s'___ reposée, elle repartit. | être / avoir / est | se reposer مع être. | se reposer takes être.
+
+@lesson G2 | Un verbe, plusieurs constructions | فعل واحد وتراكيب كثيرة | One verb, several patterns
+intro | tenir à وtenir de، manquer وmanquer à وmanquer de: حرف الجر يغيّر كل شيء. | tenir à and tenir de; manquer, manquer à, manquer de: the preposition changes everything.
+sum | manquer un train، manquer de sel، manquer à quelqu'un. tenir à يحرص، tenir de يشبه. | manquer un train, manquer de sel, manquer à quelqu'un. tenir à to be fond of, tenir de to take after.
+# manquer, tenir, servir | ثلاثة أفعال | Three verbs
+rule | manquer qqch يفوته / manquer de ينقصه / manquer à يشتاق إليه: Tu me manques. | manquer qqch to miss / manquer de to lack / manquer à: Tu me manques = I miss you.
+rule | tenir à يتمسك / tenir de يشبه / s'en tenir à يكتفي. | tenir à to be attached to / tenir de to take after / s'en tenir à to stick to.
+rule | servir qqn يخدم / servir à يفيد في / servir de يقوم مقام / se servir de يستعمل. | servir qqn to serve / servir à to be for / servir de to act as / se servir de to use.
+- Tu me manques. | أشتاق إليك. | I miss you.
+- Il tient de son père. | يشبه أباه. | He takes after his father.
+- Ça ne sert à rien. | هذا لا ينفع. | It's no use.
+- servir de guide | يقوم مقام الدليل | to act as a guide
+> Mon téléphone me sert de réveil. | يقوم هاتفي مقام المنبه. | My phone serves as my alarm clock.
+> Je tiens à cette montre : elle me vient de ma mère. | أتمسك بهذه الساعة: إنها من أمي. | I'm attached to this watch: it came from my mother.
+? La soupe manque ___ sel. | de / à / le | ينقصها: manquer de. | Lacks: manquer de.
+? Sa grand-mère ___ manque beaucoup : il l'appelle chaque jour. | lui / le / en | manquer à quelqu'un: lui. | manquer à quelqu'un: lui.
+? Elle est têtue : elle tient ___ sa mère. | de / par / pour | يشبه: tenir de. | To take after: tenir de.
+? Cette caisse nous sert ___ table. | de / en / pour | يقوم مقام: servir de. | To act as: servir de.
+? À quoi ___ cet outil ? | sert / serre / servent | يفيد: servir à. | To be for: servir à.
+? Je tiens ___ vous remercier. | à / de / que | tenir à + مصدر = يحرص على. | tenir à + infinitive = to be keen to.
+# rendre, relever, répondre | أفعال أخرى | More verbs
+rule | relever qqch يلاحظ / relever de من اختصاص / se relever ينهض. | relever qqch to notice / relever de to be a matter for / se relever to get up.
+rule | répondre à يجيب / répondre de يضمن. user de يستعمل / user qqch يبلي. | répondre à to answer / répondre de to vouch for. user de to use / user qqch to wear out.
+rule | convenir à يناسب / convenir de يتفق على. | convenir à to suit / convenir de to agree on.
+- Cela relève du miracle. | هذا من قبيل المعجزة. | It's nothing short of a miracle.
+- Je réponds de lui. | أنا أضمنه. | I'll vouch for him.
+- user de son influence | يستعمل نفوذه | to use one's influence
+- comme convenu | كما اتفقنا | as agreed
+> Nous avons convenu d'une date. | اتفقنا على موعد. | We agreed on a date.
+> Cette affaire relève de la justice. | هذه القضية من اختصاص القضاء. | This matter is one for the courts.
+? Cet horaire ___ convient parfaitement : j'accepte. | me / moi / je | convenir à: me. | convenir à: me.
+? Ils ont convenu ___ se revoir. | de / à / pour | convenir de = يتفق على. | convenir de = to agree to.
+? Je le connais bien, je réponds ___ lui. | de / à / pour | يضمن: répondre de. | To vouch for: répondre de.
+? Ce problème relève ___ la mairie. | de / à / sur | من اختصاص: relever de. | A matter for: relever de.
+? Il a ___ trois fautes dans mon texte. | relevé / élevé / relayé | يلاحظ: relever. | To notice: relever.
+? Elle a ___ de tout son charme. | usé / utilisé / usagé | user de = يستعمل. | user de = to use.
+
+@lesson R1 | La voix de Paul | صوت بول | Paul's voice
+intro | آلة تقلّد صوت رجل رحل. قصة خيال قريب جدًا منا. | A machine imitates the voice of a man who has gone. Fiction that sits very close to home.
+sum | قرأنا قصة خيال علمي قصيرة، وناقشنا ما تعطيه الآلة وما لا تعطيه. | We read a short piece of science fiction and weighed what the machine gives and what it can't.
+# Un cadeau | هدية | A present
+rule | القصة لا تحكم. انتبه إلى فعل الأم الأخير: هو الجواب. | The story passes no judgement. Watch the mother's last action: it is the answer.
+- une enceinte | سماعة، مكبر صوت | a speaker
+- imiter | يقلّد | to imitate
+- débrancher | يفصل من الكهرباء | to unplug
+- faire semblant | يتظاهر | to pretend
+> Pour ses quatre-vingts ans, on offrit à Jeanne la voix de son mari. | في عيدها الثمانين أهدوا إلى جان صوت زوجها. | For her eightieth birthday, Jeanne was given her husband's voice.
+> Une enceinte blanche, posée près du pain. | سماعة بيضاء موضوعة قرب الخبز. | A white speaker, set down next to the bread.
+> « Bonjour, ma Jeannette », dit la machine. Tout y était, même la toux. | قالت الآلة: «صباح الخير يا جانيت». كان كل شيء هناك حتى السعال. | “Morning, my Jeannette,” said the machine. It was all there, even the cough.
+> Ils parlèrent une semaine. Paul était d'accord avec tout. | تكلما أسبوعًا. كان بول موافقًا على كل شيء. | They talked for a week. Paul agreed with everything.
+> Le dimanche, elle dit exprès une bêtise sur le café. | يوم الأحد قالت عمدًا حماقة عن القهوة. | On Sunday she said something silly about the coffee, on purpose.
+> « Tu as raison, ma Jeannette. » Elle attendit. Rien d'autre ne vint. | «معك حق يا جانيت». انتظرت. ولم يأتِ شيء آخر. | “You're right, my Jeannette.” She waited. Nothing more came.
+> Elle débrancha l'appareil en souriant : son Paul, lui, aurait crié. | فصلت الجهاز وهي تبتسم: أما بولها فكان سيصرخ. | She unplugged it with a smile: her Paul would have shouted.
+? Le cadeau est ___. | une voix imitée / un téléphone / une photo | la voix de son mari. | la voix de son mari.
+? Paul est ___. | mort / en voyage / au salon | المضمر في القصة. | Implied by the story.
+? « Même la toux » montre que l'imitation est ___. | très fidèle / ratée / drôle | كل التفاصيل موجودة. | Every detail is there.
+? Jeanne dit une bêtise pour ___. | tester la machine / amuser sa fille / gagner | exprès. | exprès.
+? Le vrai Paul se serait ___. | fâché / endormi / excusé | aurait crié. | aurait crié.
+? Ce qui manque à la machine, c'est ___. | le désaccord / la mémoire / le son | توافق على كل شيء. | It agrees with everything.
+# Vrai et faux | حقيقي ومزيف | Real and fake
+rule | faire semblant de + مصدر. avoir beau + مصدر = مهما: Elle a beau imiter، ce n'est pas lui. | faire semblant de + infinitive. avoir beau + infinitive = however much: Elle a beau imiter, ce n'est pas lui.
+rule | lui بعد الاسم للتشديد: Son Paul، lui، aurait crié. | lui after a noun adds stress: Son Paul, lui, aurait crié.
+- à s'y méprendre | يشبه حد الخداع | uncannily, to a T
+- sonner faux | يبدو مزيفًا | to ring false
+- c'est du toc | هذا مزيف | it's fake
+- trompeur | خادع | misleading
+> Il imite son accent à s'y méprendre. | يقلد لهجته حد الخداع. | He imitates his accent to a T.
+> Ses excuses sonnent faux. | تبدو اعتذاراته مزيفة. | His apologies ring false.
+? L'enfant fait ___ de dormir. | semblant / ressemblant / semblable | العبارة: faire semblant de. | The phrase: faire semblant de.
+? Elle a ___ crier, il n'entend rien. | beau / bien / belle | العبارة: avoir beau. | The phrase: avoir beau.
+? Mon frère, ___, déteste les écrans. | lui / il / le | للتشديد: lui. | For stress: lui.
+? Son rire sonne ___. | faux / fausse / fou | العبارة: sonner faux. | The phrase: sonner faux.
+? Cette montre, c'est du ___ ! | toc / tac / tic | مزيف: du toc. | Fake: du toc.
+
+@lesson Q1 | Révision : unité 73 | مراجعة الوحدة 73 | Review: unit 73
+intro | مراجعة التقنية والمصدر المستقل والأفعال متعددة التراكيب. | Review of technology, the lone infinitive and verbs with several patterns.
+sum | راجعنا الوحدة 73. التالي: العدالة والقانون، ولغة الإدارة. | Unit 73 reviewed. Next: justice and law, and official language.
+words
+# L'homme et la machine | الإنسان والآلة | People and machines
+rule | Et lui de rire = فضحك. manquer de / à، tenir de / à، servir de / à. | Et lui de rire = and he laughed. manquer de / à, tenir de / à, servir de / à.
+- réinventer la roue | يعيد اختراع العجلة | to reinvent the wheel
+- mettre au rancart | يرمي جانبًا | to put on the scrap heap
+- être à la page | يواكب العصر | to be up to date
+- vivre avec son temps | يعيش عصره | to move with the times
+> À quatre-vingts ans, il vit avec son temps. | في الثمانين يعيش عصره. | At eighty, he moves with the times.
+> Pas la peine de réinventer la roue. | لا داعي لإعادة اختراع العجلة. | No need to reinvent the wheel.
+? Il ouvrit la boîte ; et nous ___ crier. | de / à / pour | مصدر الرواية. | The narrative infinitive.
+? « Tu me manques » : c'est ___ qui suis triste de ton absence. | moi / toi / lui | أنا أشتاق إليك. | I'm the one missing you.
+? Que ___ ? Je suis perdu. | faire / fais / fait | تردد: مصدر. | Doubt: infinitive.
+? Un message qui te demande ton mot de passe : un ___ ! | hameçonnage / implant / écueil | تصيّد: hameçonnage. | Phishing: hameçonnage.
+? La machine ne doit pas ___ l'homme, mais l'aider. | supplanter / servir / soulager | يحل محل: supplanter. | To replace: supplanter.
+? Ce carton servira ___ chaise. | de / à / en | يقوم مقام: servir de. | To act as: servir de.
+? Un succès qui dure deux jours est ___. | fugace / salutaire / désuet | عابر: fugace. | Fleeting: fugace.
+? À quoi ___ courir ? Le train est parti. | bon / bien / beau | العبارة: à quoi bon. | The phrase: à quoi bon.

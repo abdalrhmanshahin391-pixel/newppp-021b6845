@@ -1,0 +1,206 @@
+@unit 71 | البيئة والمستقبل | The planet's future
+
+@words W1 | كوكب تحت الضغط | A planet under strain
+l'empreinte carbone | البصمة الكربونية | carbon footprint | Il calcule l'empreinte carbone du voyage. | يحسب البصمة الكربونية للرحلة. | He works out the trip's carbon footprint. | 👣
+la frugalité | القناعة والاكتفاء بالقليل | frugality | La frugalité n'est pas la misère. | القناعة ليست البؤس. | Frugality isn't poverty. | 🌿
+la montée des eaux | ارتفاع مستوى البحر | rising sea levels | La montée des eaux menace le village. | يهدد ارتفاع البحر القرية. | Rising sea levels threaten the village. | 🌊
+un puits de carbone | مخزن طبيعي للكربون | carbon sink | L'océan est un puits de carbone. | المحيط مخزن طبيعي للكربون. | The ocean is a carbon sink. | 🌳
+la déforestation | إزالة الغابات | deforestation | La déforestation s'accélère. | تتسارع إزالة الغابات. | Deforestation is speeding up. | 🪓
+un point de non-retour | نقطة اللاعودة | point of no return | On approche d'un point de non-retour. | نقترب من نقطة اللاعودة. | We're nearing a point of no return. | 🚨
+endiguer | يحدّ من، يحتوي | to contain, to stem | Comment endiguer la pollution ? | كيف نحد من التلوث؟ | How can pollution be contained? | 🧱
+dilapider | يبدّد | to squander | Nous allons dilapider nos réserves. | سنبدّد احتياطينا. | We're going to squander our reserves. | 🪫
+se raréfier | يصبح نادرًا | to become scarce | L'eau va se raréfier. | سيصبح الماء نادرًا. | Water will become scarce. | 💧
+aride | قاحل | arid | C'est une région aride. | هذه منطقة قاحلة. | It's an arid region. | 🏜️
+nocif | ضار | harmful | Ce gaz est nocif. | هذا الغاز ضار. | This gas is harmful. | ☠️
+caniculaire | شديد الحر | scorching | On annonce un été caniculaire. | يُتوقع صيف شديد الحر. | A scorching summer is forecast. | 🥵
+* Les abeilles se {raréfient}. | يصبح النحل نادرًا. | Bees are becoming scarce.
+* On a {dilapidé} les réserves de poisson. | بُدّدت مخزونات السمك. | Fish stocks have been squandered.
+* Ces fumées {nocives} viennent de l'usine. | تأتي هذه الأدخنة الضارة من المصنع. | These harmful fumes come from the factory.
+* Un mur ne suffira pas à {endiguer} la mer. | لن يكفي جدار لاحتواء البحر. | A wall won't be enough to hold back the sea.
+* La forêt joue le rôle de {puits de carbone}. | تؤدي الغابة دور مخزن للكربون. | Forests act as carbon sinks.
+* Les terres {arides} gagnent du terrain. | تتوسع الأراضي القاحلة. | Arid land is spreading.
+
+@lesson S1 | Interpeller un responsable | مساءلة مسؤول | Challenging someone in charge
+intro | في اجتماع عام، نسأل بوضوح ونطالب بالتزام له تاريخ. | At a public meeting: asking clearly and demanding a dated commitment.
+sum | Je me fais le porte-parole de… / Qu'attendez-vous pour… ? / Pouvez-vous vous engager sur une date ? | Je me fais le porte-parole de… / Qu'attendez-vous pour… ? / Pouvez-vous vous engager sur une date ?
+# Prendre la parole | نأخذ الكلمة | Taking the floor
+rule | نعرّف بأنفسنا: Je me fais le porte-parole des riverains. J'aimerais attirer votre attention sur… | Introduce yourself: Je me fais le porte-parole des riverains. J'aimerais attirer votre attention sur…
+rule | نذكّر بالوعود: Vous vous étiez engagé à… Où en est-on ? | Recall promises: Vous vous étiez engagé à… Où en est-on ?
+- un riverain | ساكن مجاور | a local resident
+- le porte-parole de | المتحدث باسم | the spokesperson for
+- attirer l'attention sur | يلفت الانتباه إلى | to draw attention to
+- Où en est-on ? | أين وصلنا؟ | Where do things stand?
+- tenir ses engagements | يفي بالتزاماته | to keep one's commitments
+> Vous vous étiez engagé à fermer l'usine. Où en est-on ? | كنتم قد التزمتم بإغلاق المصنع. أين وصلنا؟ | You had undertaken to close the factory. Where do things stand?
+> J'aimerais attirer votre attention sur l'état de la rivière. | أود أن ألفت انتباهكم إلى حال النهر. | I'd like to draw your attention to the state of the river.
+? Je me fais le ___ des habitants. | porte-parole / porte-avions / haut-parleur | المتحدث باسم: porte-parole. | Spokesperson: porte-parole.
+? Vous vous étiez engagé ___ replanter des arbres. | à / de / pour | s'engager à + مصدر. | s'engager à + infinitive.
+? Où ___ est-on du projet ? | en / y / on | العبارة: où en est-on. | The phrase: où en est-on.
+? La maire a ___ ses engagements. | tenu / tenue / tenus | tenir ses engagements: tenu. | tenir ses engagements: tenu.
+? Il attire notre attention ___ un danger. | sur / à / de | attirer l'attention sur. | attirer l'attention sur.
+? Les ___ se plaignent du bruit de la route voisine. | riverains / rivaux / arrivants | سكان الجوار: riverains. | People living nearby: riverains.
+# Obtenir un engagement | نحصل على التزام | Getting a commitment
+rule | Pouvez-vous vous engager sur une date ? À quelle échéance ? Par écrit ? | Pouvez-vous vous engager sur une date ? À quelle échéance ? Par écrit ?
+rule | نرفض التأجيل: On ne peut plus se permettre d'attendre. Il y a urgence. | Refusing delay: On ne peut plus se permettre d'attendre. Il y a urgence.
+- à court terme | على المدى القصير | in the short term
+- une échéance | موعد نهائي | a deadline
+- remettre à plus tard | يؤجل | to put off
+- passer à l'acte | ينتقل إلى الفعل | to take action
+> On ne peut plus se permettre d'attendre dix ans. | لم يعد بإمكاننا أن ننتظر عشر سنوات. | We can no longer afford to wait ten years.
+> Assez de discours : il est temps de passer à l'acte. | كفى خطابات: حان وقت الفعل. | Enough speeches: it's time to act.
+? Pouvez-vous vous engager ___ une date ? | sur / de / en | s'engager sur + اسم. | s'engager sur + noun.
+? Ne remettez pas à plus ___ ce que vous pouvez faire. | tard / tôt / loin | العبارة: remettre à plus tard. | The phrase: remettre à plus tard.
+? Il faut passer à l'___. | acte / actif / accès | العبارة: passer à l'acte. | The phrase: passer à l'acte.
+? Il y a ___ : l'eau monte. | urgence / urgent / urgemment | العبارة: il y a urgence. | The phrase: il y a urgence.
+? À court ___, la mesure est efficace. | terme / temps / durée | العبارة: à court terme. | The phrase: à court terme.
+? On ne peut pas se permettre ___ perdre un an. | de / à / pour | se permettre de. | se permettre de.
+
+@words W2 | نتحرك | Taking action
+l'autosuffisance | الاكتفاء الذاتي | self-sufficiency | Le village vise l'autosuffisance. | تسعى القرية إلى الاكتفاء الذاتي. | The village is aiming for self-sufficiency. | 🥕
+la surconsommation | الاستهلاك المفرط | overconsumption | Il dénonce la surconsommation. | يندد بالاستهلاك المفرط. | He condemns overconsumption. | 🛍️
+l'obsolescence programmée | تقصير عمر المنتج عمدًا | planned obsolescence | La loi punit l'obsolescence programmée. | يعاقب القانون على تقصير عمر المنتجات. | The law punishes planned obsolescence. | 📱
+un garde-fou | ضابط، حاجز أمان | safeguard | Il manque un garde-fou. | ينقص ضابط. | A safeguard is missing. | 🚧
+l'écoanxiété | القلق البيئي | eco-anxiety | L'écoanxiété touche les jeunes. | يصيب القلق البيئي الشباب. | Eco-anxiety affects young people. | 😰
+le greenwashing | التجميل البيئي الكاذب | greenwashing | Le greenwashing trompe les clients. | يخدع التجميل البيئي الكاذب الزبائن. | Greenwashing misleads customers. | 🎭
+pallier | يعوّض عن (نقص) | to make up for | Il faut pallier le manque d'eau. | يجب تعويض نقص الماء. | The lack of water must be made up for. | 🩹
+se prémunir contre | يحتاط من | to guard against | On doit se prémunir contre les incendies. | يجب الاحتياط من الحرائق. | We must guard against fires. | 🛡️
+s'accommoder de | يتأقلم مع | to put up with | On ne peut pas s'accommoder de cette pollution. | لا يمكن التأقلم مع هذا التلوث. | We can't put up with this pollution. | 🤷
+infléchir | يغيّر مسار | to shift, to bend | Il est encore temps d'infléchir la courbe. | ما زال هناك وقت لتغيير المنحنى. | There's still time to bend the curve. | ↘️
+drastique | صارم، جذري | drastic | C'est une réduction drastique. | هذا تخفيض جذري. | It's a drastic cut. | ✂️
+vain | عبث، بلا جدوى | vain, futile | Tout effort n'est pas vain. | ليس كل جهد عبثًا. | Not every effort is in vain. | 🍃
+* Le vent {pallie} le manque de soleil. | تعوّض الرياح نقص الشمس. | Wind makes up for the lack of sun.
+* Des mesures {drastiques} s'imposent. | لا بد من إجراءات جذرية. | Drastic measures are called for.
+* Il s'{accommode} de peu. | يكتفي بالقليل. | He makes do with little.
+* La loi prévoit un {garde-fou}. | ينص القانون على ضابط. | The law provides a safeguard.
+* Leurs efforts n'ont pas été {vains}. | لم تذهب جهودهم سدى. | Their efforts were not in vain.
+* La {surconsommation} a un prix. | للاستهلاك المفرط ثمن. | Overconsumption has a price.
+
+@lesson G1 | L'hypothèse avancée | الفرضية المتقدمة | Advanced conditions
+intro | أبعد من si: à supposer que، pour peu que، quand bien même. | Beyond si: à supposer que, pour peu que, quand bien même.
+sum | à supposer que، pour peu que، si tant est que + subjonctif. quand bien même، au cas où + conditionnel. | à supposer que, pour peu que, si tant est que + subjonctif. quand bien même, au cas où + conditionnel.
+# Avec le subjonctif | مع subjonctif | With the subjonctif
+rule | à supposer que = لنفترض أن: À supposer qu'il ait raison, que faire ? | à supposer que = supposing: À supposer qu'il ait raison, que faire ?
+rule | pour peu que = يكفي أن: Pour peu qu'il pleuve, tout pousse. | pour peu que = if only just: Pour peu qu'il pleuve, tout pousse.
+rule | si tant est que = هذا إن كان أصلًا (شك): Sauvons-la, si tant est que ce soit possible. | si tant est que = if indeed (doubt): Sauvons-la, si tant est que ce soit possible.
+- à supposer que | لنفترض أن | supposing that
+- pour peu que | يكفي أن | if … even slightly
+- si tant est que | إن كان أصلًا | if indeed
+- que … ou que … | سواء … أو … | whether … or …
+> Pour peu qu'on lui parle gentiment, il accepte. | يكفي أن نكلمه بلطف فيقبل. | Speak to him nicely and he'll agree.
+> Qu'il pleuve ou qu'il vente, elle marche. | سواء أمطرت أو هبت الريح فهي تمشي. | Come rain or wind, she walks.
+? À supposer que tu ___ raison, qu'est-ce que ça change ? | aies / as / auras | à supposer que + subjonctif. | à supposer que + subjonctif.
+? Pour peu qu'il ___ froid, la plante meurt. | fasse / fait / fera | pour peu que + subjonctif. | pour peu que + subjonctif.
+? Le coupable, si tant est qu'il y en ___ un, est loin. | ait / a / aura | si tant est que + subjonctif. | si tant est que + subjonctif.
+? Qu'il ___ ou non, nous partons. | vienne / vient / viendra | que … ou non + subjonctif. | que … ou non + subjonctif.
+? ___ peu qu'on l'encourage, il réussit tout. | Pour / Par / À | العبارة: pour peu que. | The phrase: pour peu que.
+? « Si tant est que ce soit vrai » exprime ___. | un doute / une certitude / un ordre | شك في صحة الأمر. | Doubt about whether it's true.
+# Avec le conditionnel ou sans que | مع conditionnel أو بلا que | With the conditionnel, or without que
+rule | quand bien même + conditionnel = حتى لو: Quand bien même il s'excuserait, je partirais. | quand bien même + conditionnel = even if: Quand bien même il s'excuserait, je partirais.
+rule | بلا que: Sans ton aide، à moins d'un miracle، faute de quoi، auquel cas. | Without que: Sans ton aide, à moins d'un miracle, faute de quoi, auquel cas.
+rule | فعلان في conditionnel = si شفهية: Tu me le dirais, je ne te croirais pas. | Two conditionals = a spoken si: Tu me le dirais, je ne te croirais pas.
+- quand bien même | حتى لو | even if
+- faute de quoi | وإلا | failing which
+- auquel cas | وفي هذه الحالة | in which case
+- à moins d'un miracle | إلا بمعجزة | barring a miracle
+> Agissons maintenant, faute de quoi il sera trop tard. | لنتحرك الآن وإلا فات الأوان. | Let's act now, failing which it will be too late.
+> Il pourrait pleuvoir, auquel cas on restera ici. | قد تمطر، وفي هذه الحالة سنبقى هنا. | It might rain, in which case we'll stay here.
+? Quand bien même on me ___, je refuserais. | paierait / paie / paiera | quand bien même + conditionnel. | quand bien même + conditionnel.
+? Payez avant lundi, ___ de quoi le contrat sera annulé. | faute / face / fait | وإلا: faute de quoi. | Failing which: faute de quoi.
+? À moins ___, l'espèce disparaîtra. | d'un miracle / qu'un miracle / un miracle | à moins de + اسم. | à moins de + noun.
+? Le train peut être en retard, ___ cas je t'appelle. | auquel / duquel / lequel | العبارة: auquel cas. | The phrase: auquel cas.
+? Tu me l'aurais dit, je ___ venu. | serais / suis / serai | conditionnel passé مرتين = si. | Two past conditionals = si.
+? Au cas où il ___, prends un parapluie. | pleuvrait / pleuve / pleuvra | au cas où + conditionnel. | au cas où + conditionnel.
+
+@lesson G2 | Devoir, pouvoir, falloir | الوجوب والاحتمال | Must, may, need
+intro | Il a dû partir: اضطر أم على الأرجح؟ وsavoir الذي يعني القدرة. | Il a dû partir: had to, or must have? And savoir meaning to be able to.
+sum | devoir: واجب، احتمال، خطة. pouvoir: قدرة، إذن، احتمال. il se peut que + subjonctif. | devoir: duty, likelihood, plan. pouvoir: ability, permission, chance. il se peut que + subjonctif.
+# Les sens de devoir | معاني devoir | Meanings of devoir
+rule | واجب: Tu dois partir. احتمال: Il doit être malade. خطة: Elle doit arriver à six heures. | Duty: Tu dois partir. Likelihood: Il doit être malade. Plan: Elle doit arriver à six heures.
+rule | Tu devrais = نصيحة. Tu aurais dû = لوم على ما مضى. | Tu devrais = advice. Tu aurais dû = a reproach about the past.
+rule | Il a dû partir = اضطر، أو على الأرجح ذهب. السياق يقرر. | Il a dû partir = he had to, or he must have. Context decides.
+- Il doit être tard. | لا بد أن الوقت متأخر. | It must be late.
+- On aurait dû agir. | كان علينا أن نتحرك. | We should have acted.
+- Il devait venir… | كان من المقرر أن يأتي… | He was supposed to come…
+- comme il se doit | كما يجب | as is right and proper
+> Il devait planter des arbres, il a construit un parking. | كان من المقرر أن يزرع أشجارًا فبنى موقف سيارات. | He was meant to plant trees; he built a car park.
+> J'ai dû oublier mes clés au bureau. | لا بد أني نسيت مفاتيحي في المكتب. | I must have left my keys at the office.
+? Il n'est pas là : il ___ manquer son train. | a dû / a su / a fallu | احتمال: a dû. | Likelihood: a dû.
+? Tu ___ m'écouter ! Maintenant, c'est trop tard. | aurais dû / devrais / dois | لوم على الماضي. | A reproach about the past.
+? « Il devait partir hier » signifie : ___. | c'était prévu / il est sûrement parti / il a eu raison | خطة سابقة. | It was the plan.
+? Tu as toujours mal ? Tu ___ voir un médecin demain. | devrais / aurais dû / as dû | نصيحة: conditionnel. | Advice: conditionnel.
+? « Elle doit avoir trente ans » exprime ___. | une supposition / un ordre / un regret | تقدير. | An estimate.
+? On l'a reçu comme il se ___. | doit / peut / sait | العبارة: comme il se doit. | The phrase: comme il se doit.
+# Pouvoir, savoir, falloir | القدرة والاحتمال | Being able, needing
+rule | il se peut que + subjonctif = ربما: Il se peut qu'il neige. | il se peut que + subjonctif = perhaps: Il se peut qu'il neige.
+rule | savoir nager = مهارة. pouvoir nager = الظرف يسمح. | savoir nager = a skill. pouvoir nager = conditions allow it.
+rule | il s'en est fallu de peu que = كاد. encore faut-il que = بشرط أن. | il s'en est fallu de peu que = very nearly. encore faut-il que = provided, though, that.
+- il se peut que | ربما | it may be that
+- on ne saurait | لا يجوز، لا يمكن | one cannot
+- n'en pouvoir plus | لم يعد يحتمل | to be at the end of one's tether
+- encore faut-il que | يبقى أن | but first … must
+> On ne saurait réduire l'écologie au tri des déchets. | لا يمكن اختزال البيئة في فرز النفايات. | Ecology cannot be reduced to sorting waste.
+> Tu peux réussir ; encore faut-il que tu travailles. | يمكنك أن تنجح، ويبقى أن تعمل. | You can succeed, but first you must work.
+? Il se peut qu'elle ___ malade. | soit / est / sera | il se peut que + subjonctif. | il se peut que + subjonctif.
+? Il ___ lire depuis l'âge de quatre ans. | sait / peut / connaît | مهارة: savoir. | A skill: savoir.
+? J'ai la jambe cassée : je ne ___ pas courir. | peux / sais / connais | الظرف لا يسمح: pouvoir. | Conditions don't allow it: pouvoir.
+? Je suis épuisé, je n'en ___ plus ! | peux / sais / dois | العبارة: n'en pouvoir plus. | The phrase: n'en pouvoir plus.
+? C'est un bon projet ; encore ___-il qu'on le finance. | faut / doit / peut | العبارة: encore faut-il que. | The phrase: encore faut-il que.
+? On ne ___ trop vous remercier. | saurait / sait / sache | on ne saurait = لا يمكن. | on ne saurait = one cannot.
+
+@lesson R1 | Lettre de 2080 | رسالة من سنة 2080 | A letter from 2080
+intro | حفيدة تكتب من المستقبل إلى جدتها. لا تلومها، وهذا أصعب. | A granddaughter writes to her grandmother from the future. She lays no blame, which is harder to bear.
+sum | قرأنا رسالة متخيَّلة، ورأينا كيف يؤثر اللوم المضمر أكثر من الصريح. | We read an imagined letter and saw how unspoken blame can move us more than open blame.
+# Chère grand-mère | جدتي العزيزة | Dear Grandmother
+rule | انتبه إلى الأفعال: ما كان ممكنًا (vous pouviez) وما حدث فعلًا. | Watch the verbs: what was possible (vous pouviez) and what really happened.
+- un verger | بستان فاكهة | an orchard
+- la canicule | موجة الحر | the heatwave
+- un étang | بركة ماء | a pond
+- en vouloir à | يحقد على، يلوم | to hold it against
+> Chère grand-mère, je t'écris du verger que tu as planté. | جدتي العزيزة، أكتب إليك من البستان الذي زرعتِه. | Dear Grandmother, I'm writing from the orchard you planted.
+> Ici, trois pommiers sur dix ont survécu à la dernière canicule. | هنا نجت ثلاث أشجار تفاح من عشر من موجة الحر الأخيرة. | Three apple trees out of ten survived the last heatwave.
+> L'étang où tu nageais s'appelle toujours l'étang. On y joue au ballon. | البركة التي كنتِ تسبحين فيها ما زال اسمها البركة. نلعب فيها الكرة. | The pond where you swam is still called the pond. We play football in it.
+> J'ai trouvé tes journaux : tu savais, vous saviez tous. | وجدت دفاترك: كنتِ تعرفين، كنتم كلكم تعرفون. | I found your diaries: you knew, all of you knew.
+> Je ne t'en veux pas. J'essaie seulement de comprendre. | لا ألومك. أحاول فقط أن أفهم. | I don't hold it against you. I'm only trying to understand.
+> À la page du 3 mai, tu as écrit : « Demain, je m'y mets. » | في صفحة 3 أيار كتبتِ: «غدًا أبدأ». | On the page for 3 May you wrote: “Tomorrow I'll get started.”
+> Le 4 mai, tu as planté dix pommiers. Merci pour les trois. | في 4 أيار زرعتِ عشر أشجار تفاح. شكرًا على الثلاث. | On 4 May, you planted ten apple trees. Thank you for the three.
+? La lettre est écrite ___. | dans un verger / à la plage / en ville | je t'écris du verger. | je t'écris du verger.
+? On peut jouer au ballon dans l'étang parce qu'il est ___. | sec / profond / propre | المضمر: لا ماء فيه. | Unsaid: there's no water in it.
+? Combien de pommiers sont morts ? ___ | Sept. / Trois. / Dix. | عشر ناقص ثلاث. | Ten minus three.
+? La jeune fille en veut à sa grand-mère : ___. | non / oui / on ne sait pas | Je ne t'en veux pas. | Je ne t'en veux pas.
+? Le lendemain du 3 mai, la grand-mère ___. | a agi / a oublié / est partie | Le 4 mai, tu as planté. | Le 4 mai, tu as planté.
+? « Merci pour les trois » est un remerciement ___. | mélangé de regret / moqueur / officiel | شكر فيه حسرة. | Thanks tinged with regret.
+# Reprocher sans accuser | نلوم بلا اتهام | Reproach without blame
+rule | en vouloir à quelqu'un de + مصدر: Il m'en veut d'avoir menti. | en vouloir à quelqu'un de + infinitive: Il m'en veut d'avoir menti.
+rule | s'y mettre = يبدأ العمل. s'y prendre = يتصرف بطريقة. | s'y mettre = to get down to it. s'y prendre = to go about it.
+- s'y mettre | يبدأ العمل | to get started
+- s'y prendre bien | يحسن التصرف | to go about it well
+- à qui la faute ? | من المذنب؟ | whose fault is it?
+- faire sa part | يقوم بدوره | to do one's bit
+> Ne m'en veux pas, j'ai fait de mon mieux. | لا تلمني، فعلت أفضل ما عندي. | Don't hold it against me, I did my best.
+> Il s'y prend mal avec les enfants. | لا يحسن التصرف مع الأطفال. | He goes about it the wrong way with children.
+? Elle m'en ___ d'être parti. | veut / peut / vaut | العبارة: en vouloir à. | The phrase: en vouloir à.
+? Il est tard, il faut s'___ mettre. | y / en / là | يبدأ العمل: s'y mettre. | To get started: s'y mettre.
+? Chacun doit faire sa ___. | part / pare / port | العبارة: faire sa part. | The phrase: faire sa part.
+? Tu t'y ___ mal : regarde comme je fais. | prends / mets / tiens | العبارة: s'y prendre mal. | The phrase: s'y prendre mal.
+? Ne lui en ___ pas, il est jeune. | veux / veut / vouloir | الأمر المنفي: ne lui en veux pas. | Negative command: ne lui en veux pas.
+
+@lesson Q1 | Révision : unité 71 | مراجعة الوحدة 71 | Review: unit 71
+intro | مراجعة البيئة والفرضية المتقدمة وdevoir وpouvoir. | Review of the environment, advanced conditions, devoir and pouvoir.
+sum | راجعنا الوحدة 71. التالي: الاقتصاد والعدالة الاجتماعية، والأسباب والنتائج. | Unit 71 reviewed. Next: the economy and social justice, causes and consequences.
+words
+# Et si ? | وماذا لو؟ | What if?
+rule | pour peu que، à supposer que + subjonctif. quand bien même + conditionnel. il a dû = اضطر أو على الأرجح. | pour peu que, à supposer que + subjonctif. quand bien même + conditionnel. il a dû = had to, or must have.
+- après moi le déluge | من بعدي الطوفان | after me, the flood
+- une goutte d'eau dans l'océan | قطرة في بحر | a drop in the ocean
+- les petits ruisseaux font les grandes rivières | القليل مع القليل كثير | every little helps
+- scier la branche sur laquelle on est assis | يؤذي نفسه بنفسه | to shoot oneself in the foot
+> Mon geste n'est qu'une goutte d'eau dans l'océan. | فعلي مجرد قطرة في بحر. | What I do is just a drop in the ocean.
+> En polluant, nous scions la branche sur laquelle nous sommes assis. | حين نلوّث نؤذي أنفسنا بأنفسنا. | By polluting, we're shooting ourselves in the foot.
+? Pour peu que tu ___ attention, tu entendras la mer. | fasses / fais / feras | pour peu que + subjonctif. | pour peu que + subjonctif.
+? Il se moque de l'avenir : après moi le ___ ! | déluge / désert / délai | العبارة ثابتة. | A fixed phrase.
+? Personne ne répond : ils ___ sortir. | ont dû / ont su / auraient | احتمال: ont dû. | Likelihood: ont dû.
+? Les petits ___ font les grandes rivières. | ruisseaux / rideaux / oiseaux | المثل ثابت. | A fixed proverb.
+? Quarante degrés à l'ombre : une chaleur ___ ! | caniculaire / drastique / vaine | حر شديد: caniculaire. | Extreme heat: caniculaire.
+? Quand bien même il ___ raison, il n'aurait pas dû crier. | aurait / a / aura | quand bien même + conditionnel. | quand bien même + conditionnel.
+? Un produit conçu pour s'user vite : l'obsolescence ___. | programmée / programme / progressive | العبارة: obsolescence programmée. | The phrase: obsolescence programmée.
+? Il se peut qu'il ___ ce soir. | pleuve / pleut / pleuvra | il se peut que + subjonctif. | il se peut que + subjonctif.

@@ -1,0 +1,205 @@
+@unit 70 | الفن والجمال | Art and beauty
+
+@words W1 | أمام اللوحة | In front of the painting
+un fusain | رسم بالفحم | charcoal drawing | Ce portrait est un fusain. | هذه الصورة رسم بالفحم. | This portrait is a charcoal drawing. | 🖼️
+un vernissage | افتتاح معرض | exhibition opening | Le vernissage a lieu ce soir. | افتتاح المعرض هذا المساء. | The opening is tonight. | 🥂
+une ébauche | رسم أولي | rough sketch | Ce n'est qu'une ébauche. | هذا رسم أولي فقط. | It's only a rough sketch. | ✏️
+le clair-obscur | تباين الضوء والظل | light and shade | Il maîtrise le clair-obscur. | يتقن تباين الضوء والظل. | He has mastered light and shade. | 🌗
+un camaïeu | تدرّجات لون واحد | shades of one colour | Le mur est peint dans un camaïeu de bleus. | الجدار مطلي بتدرّجات الأزرق. | The wall is painted in shades of blue. | 🎨
+un marchand d'art | تاجر لوحات | art dealer | Un marchand d'art a acheté tout l'atelier. | اشترى تاجر لوحات كل ما في المرسم. | An art dealer bought up the whole studio. | 💰
+un faussaire | مزوّر | forger | Un faussaire a trompé les experts. | خدع مزوّر الخبراء. | A forger fooled the experts. | 🕵️
+esquisser | يرسم بخطوط أولية | to sketch | Elle aime esquisser des visages. | تحب رسم الوجوه بخطوط أولية. | She likes sketching faces. | 🖊️
+peaufiner | يصقل، يتقن | to polish, to fine-tune | Il lui reste à peaufiner les détails. | بقي عليه أن يصقل التفاصيل. | He still has to polish the details. | ✨
+épuré | بسيط ونقي الخطوط | pared-down | J'aime ce style épuré. | أحب هذا الأسلوب البسيط. | I like this pared-down style. | ⬜
+criard | صارخ (لون) | garish | Le jaune est trop criard. | الأصفر صارخ جدًا. | The yellow is too garish. | 🟡
+saisissant | آسر، مدهش | striking | L'effet est saisissant. | الأثر مدهش. | The effect is striking. | 😮
+* Il {peaufine} sa toile depuis des mois. | يصقل لوحته منذ أشهر. | He's been perfecting his canvas for months.
+* Le {vernissage} a attiré la foule. | جذب افتتاح المعرض الجمهور. | The opening drew a crowd.
+* Elle a {esquissé} un sourire. | رسمت ابتسامة خفيفة. | She gave a faint smile.
+* C'était l'œuvre d'un {faussaire}. | كان ذلك عمل مزوّر. | It was the work of a forger.
+* Ces couleurs {criardes} me gênent. | تزعجني هذه الألوان الصارخة. | These garish colours bother me.
+* La ressemblance est {saisissante}. | الشبه مدهش. | The resemblance is striking.
+
+@lesson S1 | Commenter une œuvre | التعليق على عمل فني | Commenting on a work of art
+intro | نصف اللوحة، ثم نقول ما تفعله بنا، ثم نفسرها من دون يقين زائد. | Describing a picture, saying what it does to us, then reading it without being too sure.
+sum | Au premier plan… À l'arrière-plan… / Ce qui frappe, c'est… / On peut y voir… | Au premier plan… À l'arrière-plan… / Ce qui frappe, c'est… / On peut y voir…
+# Décrire | نصف | Describing
+rule | المكان: au premier plan، à l'arrière-plan، en haut à gauche، au centre. | Placing: au premier plan, à l'arrière-plan, en haut à gauche, au centre.
+rule | الأثر: Ce qui frappe d'emblée, c'est… Le regard est attiré par… | Effect: Ce qui frappe d'emblée, c'est… Le regard est attiré par…
+- au premier plan | في المقدمة | in the foreground
+- à l'arrière-plan | في الخلفية | in the background
+- une nature morte | طبيعة صامتة | a still life
+- d'emblée | من الوهلة الأولى | straight away
+- se détacher sur | يبرز على | to stand out against
+> Une silhouette sombre se détache sur le ciel. | يبرز شكل قاتم على السماء. | A dark figure stands out against the sky.
+> Ce qui frappe d'emblée, c'est le silence du tableau. | ما يلفت من الوهلة الأولى هو صمت اللوحة. | What strikes you straight away is the painting's silence.
+? Au premier ___, on voit une femme assise. | plan / plat / plein | العبارة: au premier plan. | The phrase: au premier plan.
+? Une corbeille de fruits, une cruche : c'est une nature ___. | morte / vivante / mortelle | العبارة: une nature morte. | The phrase: une nature morte.
+? Ce ___ frappe, c'est la lumière. | qui / que / dont | فاعل frappe: qui. | Subject of frappe: qui.
+? L'arbre se détache ___ la neige. | sur / en / à | se détacher sur. | se détacher sur.
+? Le regard est ___ par le rouge de la robe. | attiré / tiré / étiré | attiré par = مجذوب إلى. | attiré par = drawn to.
+? D'___, on sent la tristesse. | emblée / emblème / ensemble | من الوهلة الأولى: d'emblée. | Straight away: d'emblée.
+# Interpréter | نفسّر | Interpreting
+rule | On peut y voir… Tout porte à croire que… Libre à chacun de… | On peut y voir… Tout porte à croire que… Libre à chacun de…
+rule | رأي ملطَّف: Je reste sur ma faim. Je suis passé à côté. | A gentle criticism: Je reste sur ma faim. Je suis passé à côté.
+- On peut y voir… | يمكن أن نرى فيه | one can see in it
+- rester sur sa faim | يبقى غير راضٍ | to be left wanting more
+- passer à côté de | يفوته المعنى | to miss the point of
+- ne laisser personne indifférent | لا يترك أحدًا غير مبالٍ | to leave nobody indifferent
+> On peut y voir une critique de la guerre. | يمكن أن نرى فيها نقدًا للحرب. | One can read it as a criticism of war.
+> Cette œuvre ne laisse personne indifférent. | هذا العمل لا يترك أحدًا غير مبالٍ. | This work leaves nobody indifferent.
+? L'exposition est trop courte, je reste sur ma ___. | faim / fin / soif | العبارة: rester sur sa faim. | The phrase: rester sur sa faim.
+? On peut ___ voir un autoportrait. | y / en / lui | في اللوحة: y. | In the picture: y.
+? Libre à chacun ___ penser ce qu'il veut. | de / à / pour | libre à … de. | libre à … de.
+? Tout porte à croire que la toile ___ fausse. | est / soit / être | porter à croire que + indicatif. | porter à croire que + indicative.
+? Je suis passé à ___ de ce film. | côté / coté / cote | العبارة: passer à côté de. | The phrase: passer à côté de.
+? Cette statue ne laisse personne ___. | indifférent / différent / indifféremment | العبارة: ne laisser personne indifférent. | The phrase: ne laisser personne indifférent.
+
+@words W2 | المبدع وعمله | The artist and the work
+un chef-d'œuvre | تحفة فنية | masterpiece | C'est un chef-d'œuvre absolu. | هذه تحفة مطلقة. | It's an absolute masterpiece. | 🏆
+un courant artistique | تيار فني | art movement | Chaque époque a un courant artistique dominant. | لكل عصر تيار فني سائد. | Each period has a dominant art movement. | 🌀
+l'avant-garde | الطليعة الفنية | the avant-garde | Elle appartient à l'avant-garde. | تنتمي إلى الطليعة. | She belongs to the avant-garde. | 🚩
+une muse | ملهمة | muse | Il a trouvé une muse. | وجد ملهمة. | He has found a muse. | 🧚
+une mise en scène | إخراج مسرحي | staging, direction | C'est une mise en scène audacieuse. | هذا إخراج جريء. | It's a bold production. | 🎭
+un virtuose | عازف بارع | virtuoso | Ce pianiste est un virtuose. | هذا العازف بارع. | This pianist is a virtuoso. | 🎹
+transcender | يتجاوز، يسمو على | to transcend | L'art peut transcender la douleur. | يمكن أن يسمو الفن على الألم. | Art can transcend pain. | 🕊️
+sublimer | يجمّل، يرتقي بـ | to sublimate, to enhance | La lumière vient sublimer la scène. | يأتي الضوء ليجمّل المشهد. | The light enhances the scene. | 💫
+dépoussiérer | ينفض الغبار عن، يجدد | to dust off | Il veut dépoussiérer les classiques. | يريد تجديد الكلاسيكيات. | He wants to dust off the classics. | 🧹
+hétéroclite | خليط غير متجانس | motley, ill-assorted | Sa collection est hétéroclite. | مجموعته خليط غير متجانس. | His collection is a motley one. | 🧺
+inachevé | غير مكتمل | unfinished | Le portrait est resté inachevé. | بقيت الصورة غير مكتملة. | The portrait was left unfinished. | 🚧
+kitsch | مبتذل الذوق | kitsch, tacky | Ce vase est un peu kitsch. | هذه المزهرية مبتذلة قليلًا. | This vase is a bit kitsch. | 🦩
+* Ce décor {sublime} la danseuse. | يجمّل هذا الديكور الراقصة. | This set shows the dancer at her best.
+* Son {chef-d'œuvre} est au Louvre. | تحفته في اللوفر. | His masterpiece is in the Louvre.
+* La {mise en scène} sauve la pièce. | الإخراج ينقذ المسرحية. | The staging saves the play.
+* Des objets {hétéroclites} remplissent la scène. | تملأ المسرح أشياء غير متجانسة. | A motley mix of objects fills the stage.
+* On a publié son roman {inachevé}. | نُشرت روايته غير المكتملة. | His unfinished novel has been published.
+* Elle {transcende} le genre. | تتجاوز هذا النوع الفني. | She transcends the genre.
+
+@lesson G1 | La place des mots | موضع الكلمات | Where words go
+intro | un grand homme أم un homme grand؟ الموضع يغيّر المعنى. | un grand homme or un homme grand? The position changes the meaning.
+sum | قبل الاسم: معنى مجازي أو رأي. بعده: معنى حرفي. الظرف القصير بين avoir والـ participe. | Before the noun: figurative or opinion. After: literal. Short adverbs sit between avoir and the participle.
+# L'adjectif qui change de sens | صفة يتغير معناها | Adjectives that change meaning
+rule | un grand homme عظيم، un homme grand طويل. un pauvre homme مسكين، un homme pauvre فقير. | un grand homme great, un homme grand tall. un pauvre homme pitiful, un homme pauvre poor.
+rule | mon ancienne maison السابقة، une maison ancienne قديمة. sa propre chambre خاصة، une chambre propre نظيفة. | mon ancienne maison former, une maison ancienne old. sa propre chambre own, une chambre propre clean.
+- un brave homme | رجل طيب | a decent man
+- un homme brave | رجل شجاع | a brave man
+- un sacré menteur | كذاب كبير | a real liar
+- un simple employé | مجرد موظف | a mere employee
+- une curieuse histoire | قصة غريبة | a strange story
+> Son ancien atelier est devenu un musée. | أصبح مرسمه السابق متحفًا. | Her former studio has become a museum.
+> Ce n'est pas un expert, c'est un simple amateur. | ليس خبيرًا، إنه مجرد هاوٍ. | He's no expert, just a mere amateur.
+? Napoléon, qui n'était pas très grand, fut un ___. | grand homme / homme grand / homme large | عظيم: قبل الاسم. | Great: before the noun.
+? Le ___, il a tout perdu et il pleure ! | pauvre homme / homme pauvre / homme pauvret | مسكين: قبل الاسم. | Pitiful: before the noun.
+? Il l'a peint de ses ___. | propres mains / mains propres / propriétés | الخاصة به: قبل الاسم. | His own: before the noun.
+? Mon ___ habite maintenant au Canada. | ancien voisin / voisin ancien / voisin antique | السابق: قبل الاسم. | Former: before the noun.
+? Elle a lavé la table : la voilà avec une table ___. | propre / ancienne / simple | نظيفة: بعد الاسم. | Clean: after the noun.
+? Il a sauvé l'enfant du feu : c'est un homme ___. | brave / simple / curieux | شجاع: homme brave. | Courageous: homme brave.
+# L'adverbe bien placé | الظرف في مكانه | Placing the adverb
+rule | bien، mal، trop، déjà، souvent، toujours بين avoir/être والـ participe: Il a mal dormi. | bien, mal, trop, déjà, souvent, toujours go between avoir/être and the participle: Il a mal dormi.
+rule | الزمان والمكان في الأول أو الآخر: Hier، elle a peint dehors. | Time and place go first or last: Hier, elle a peint dehors.
+rule | الموضع يغيّر المعنى: Il a bien parlé. / Il a parlé bien trop tard. | Position changes the meaning: Il a bien parlé. / Il a parlé bien trop tard.
+- Il a beaucoup lu. | قرأ كثيرًا. | He has read a lot.
+- sans trop y croire | من دون كثير اقتناع | without really believing it
+- Heureusement, il a plu. | لحسن الحظ أمطرت. | Luckily, it rained.
+- Il a plu heureusement. | أمطرت بطريقة سعيدة (غريب). | It rained happily. (odd)
+> Il a toujours su dessiner. | عرف الرسم دائمًا. | He has always known how to draw.
+> Elle a longuement regardé la toile sans rien dire. | نظرت طويلًا إلى اللوحة من دون كلام. | She looked at the canvas for a long time, saying nothing.
+? Quelle phrase est correcte ? ___ | J'ai mal compris. / J'ai compris mal. / Mal j'ai compris. | الظرف القصير في الوسط. | Short adverb in the middle.
+? Tu as ___ ? | déjà mangé / déjà manger / déjà mange | déjà بين avoir والـ participe. | déjà between avoir and the participle.
+? Où placer « hier » ? ___ | Il est parti hier. / Il hier est parti. / Hier est il parti. | الزمان في الآخر. | Time goes last.
+? « Franchement, il parle » et « il parle franchement » : le sens est ___. | différent / identique / contraire | الأول رأي المتكلم، والثاني طريقة الكلام. | First, the speaker's comment; second, how he speaks.
+? Ils ont ___ ri hier soir. | bien / bon / bonne | ظرف قبل الـ participe: bien. | An adverb before the participle: bien.
+? Elle a ___ cette toile. | beaucoup aimé / aimée beaucoup / beaucoup aimer | beaucoup في الوسط. | beaucoup in the middle.
+
+@lesson G2 | Les figures de style | الصور البلاغية | Figures of speech
+intro | métaphore، oxymore، hyperbole: نسمّي الصور ونصنعها. | métaphore, oxymore, hyperbole: naming images and making them.
+sum | comparaison بـ comme، métaphore بلا comme، oxymore ضدان معًا، hyperbole مبالغة، anaphore تكرار. | comparaison with comme, métaphore without, oxymore two opposites, hyperbole exaggeration, anaphore repetition.
+# Les images | الصور | Images
+rule | comparaison: بأداة (comme، tel). métaphore: بلا أداة: Cette ville est un four. | comparaison: with a tool word (comme, tel). métaphore: without: Cette ville est un four.
+rule | personnification: نعطي الشيء صفات إنسان: Le vent hurle. | personnification: giving a thing human traits: Le vent hurle.
+rule | métonymie: الجزء أو الوعاء بدل الشيء: boire un verre، lire un Balzac. | métonymie: the container or author for the thing: boire un verre, lire un Balzac.
+- une comparaison | تشبيه | a simile
+- une métaphore | استعارة | a metaphor
+- une personnification | تشخيص | a personification
+- une métonymie | مجاز مرسل | a metonymy
+> La mer léchait les pieds de la falaise. | كان البحر يلعق أقدام المنحدر. | The sea was licking the feet of the cliff.
+> Ses mots étaient des couteaux. | كانت كلماته سكاكين. | His words were knives.
+? « Fort comme un lion » : une ___. | comparaison / métaphore / métonymie | أداة: comme. | The tool word: comme.
+? « Cet homme est un lion » : une ___. | métaphore / comparaison / litote | بلا أداة تشبيه. | No tool word.
+? « Le soleil sourit aux passants » : une ___. | personnification / comparaison / métonymie | الشمس لا تبتسم. | The sun doesn't smile.
+? « J'ai mangé toute l'assiette » : une ___. | métonymie / personnification / comparaison | الطبق = الطعام. | The plate = the food.
+? « Tel un fantôme, il traversa la salle » : une ___. | comparaison / métaphore / métonymie | أداة: tel. | The tool word: tel.
+? Comment changer « Il court comme une flèche » en métaphore ? ___ | C'est une flèche ! / Il court vite. / On dirait une flèche. | نحذف أداة التشبيه. | Drop the tool word.
+# Les effets | المؤثرات | Effects
+rule | oxymore: ضدان متلاصقان (un silence assourdissant). antithèse: ضدان في جملة. | oxymore: two opposites side by side (un silence assourdissant). antithèse: opposites in one sentence.
+rule | hyperbole: مبالغة (Je meurs de faim). anaphore: تكرار في أول كل جملة. | hyperbole: exaggeration (Je meurs de faim). anaphore: the same opening each time.
+- un silence assourdissant | صمت يصم الآذان | a deafening silence
+- mourir de rire | يموت من الضحك | to die laughing
+- une gradation | تدرّج | a build-up
+- une répétition | تكرار | a repetition
+> Je te l'ai dit mille fois : ferme la porte ! | قلت لك ألف مرة: أغلق الباب! | I've told you a thousand times: shut the door!
+> Paris bouge, Paris crie, Paris rit, Paris ne dort jamais. | باريس تتحرك وتصرخ وتضحك ولا تنام أبدًا. | Paris moves, Paris shouts, Paris laughs, Paris never sleeps.
+? « Une obscure clarté » : un ___. | oxymore / euphémisme / anaphore | ضدان متلاصقان. | Two opposites side by side.
+? « J'attends depuis des siècles ! » : une ___. | hyperbole / litote / anaphore | مبالغة. | An exaggeration.
+? « Partir sans bruit, partir sans mot, partir seul » : une ___. | anaphore / antithèse / métonymie | تكرار partir. | partir is repeated.
+? « Il rit le jour, il pleure la nuit » : une ___. | antithèse / métonymie / litote | ضدان في جملة. | Opposites in one sentence.
+? « Je t'aime, je t'adore, je te vénère » : une ___. | gradation / comparaison / métonymie | تصاعد. | It builds up.
+? « Un merveilleux malheur » associe deux mots ___. | opposés / proches / identiques | oxymore. | An oxymore.
+
+@lesson R1 | Le gardien du musée | حارس المتحف | The museum guard
+intro | حارس يجلس منذ عشرين سنة أمام اللوحة نفسها. ماذا يرى ولا يراه الزوار؟ | A guard has sat facing the same painting for twenty years. What does he see that visitors miss?
+sum | قرأنا نصًا عن النظر البطيء، ووجدنا فيه صورًا بلاغية. | We read a text about looking slowly and found its figures of speech.
+# Vingt ans, une toile | عشرون سنة، لوحة واحدة | Twenty years, one painting
+rule | ابحث عن الصور: من يتكلم في اللوحة؟ ومن ينظر إلى من؟ | Look for the images: who speaks in the painting? Who is watching whom?
+- un gardien | حارس | a guard
+- un cadre doré | إطار ذهبي | a gilt frame
+- en moyenne | في المتوسط | on average
+- cligner des yeux | يرمش | to blink
+> On me paie pour surveiller une dame qui ne bouge pas. | يدفعون لي لأراقب سيدة لا تتحرك. | I'm paid to watch over a lady who doesn't move.
+> Elle non plus ne me quitte pas des yeux. | وهي أيضًا لا ترفع عينيها عني. | She doesn't take her eyes off me either.
+> Les visiteurs lui accordent neuf secondes en moyenne : j'ai compté. | يعطيها الزوار تسع ثوانٍ في المتوسط: لقد عددت. | Visitors give her nine seconds on average: I've counted.
+> Ils lèvent leur téléphone, la capturent et s'en vont, rassasiés. | يرفعون هواتفهم ويلتقطونها ويذهبون وقد شبعوا. | They raise their phones, capture her and leave, sated.
+> Moi, il m'a fallu six ans pour remarquer sa main gauche. | أما أنا فاحتجت إلى ست سنوات لألاحظ يدها اليسرى. | It took me six years to notice her left hand.
+> Elle serre une lettre. Le peintre l'a presque effacée. | إنها تقبض على رسالة. والرسام كاد يمحوها. | She's clutching a letter. The painter almost rubbed it out.
+> Je prends ma retraite vendredi. Qui lui demandera si elle a répondu ? | أتقاعد يوم الجمعة. من سيسألها هل ردّت؟ | I retire on Friday. Who will ask her whether she replied?
+? Le narrateur est ___. | gardien de musée / peintre / touriste | On me paie pour surveiller. | On me paie pour surveiller.
+? La « dame » est ___. | un personnage peint / sa femme / une visiteuse | une dame qui ne bouge pas. | une dame qui ne bouge pas.
+? « Neuf secondes » montre que les visiteurs ___. | regardent trop vite / sont passionnés / sont perdus | نظر سريع جدًا. | Far too quick a look.
+? « Rassasiés » compare les visiteurs à des gens qui ___. | ont mangé / ont dormi / ont couru | rassasié = شبع. | rassasié = full after eating.
+? Le détail découvert après six ans est ___. | une lettre / une bague / une signature | Elle serre une lettre. | Elle serre une lettre.
+? La dernière phrase montre que, pour lui, la dame est ___. | presque vivante / mal peinte / sans intérêt | يتكلم عنها كأنها إنسان. | He speaks of her as a person.
+# Le regard et la langue | النظر واللغة | Eyes and language
+rule | عبارات بـ yeux: ne pas quitter des yeux، coûter les yeux de la tête، sauter aux yeux. | Phrases with yeux: ne pas quitter des yeux, coûter les yeux de la tête, sauter aux yeux.
+rule | Il m'a fallu six ans pour… = احتجت إلى ست سنوات. | Il m'a fallu six ans pour… = it took me six years.
+- sauter aux yeux | واضح جدًا | to be blindingly obvious
+- coûter les yeux de la tête | غالٍ جدًا | to cost an arm and a leg
+- fermer les yeux sur | يتغاضى عن | to turn a blind eye to
+- à vue d'œil | بالعين المجردة، بسرعة | visibly
+> Cette toile coûte les yeux de la tête. | هذه اللوحة غالية جدًا. | That painting costs an arm and a leg.
+> L'erreur saute aux yeux. | الخطأ واضح جدًا. | The mistake is blindingly obvious.
+? Il m'a ___ deux heures pour comprendre. | fallu / falloir / faut | falloir في passé composé: il m'a fallu. | falloir in the passé composé: il m'a fallu.
+? La différence ___ aux yeux. | saute / tombe / coule | العبارة: sauter aux yeux. | The phrase: sauter aux yeux.
+? Le patron ferme les yeux ___ nos retards. | sur / à / de | العبارة: fermer les yeux sur. | The phrase: fermer les yeux sur.
+? L'enfant grandit à vue d'___. | œil / yeux / œuf | العبارة: à vue d'œil. | The phrase: à vue d'œil.
+? Elle ne le quitte pas ___ yeux. | des / les / aux | العبارة: ne pas quitter des yeux. | The phrase: ne pas quitter des yeux.
+
+@lesson Q1 | Révision : unité 70 | مراجعة الوحدة 70 | Review: unit 70
+intro | مراجعة الفن وموضع الكلمات والصور البلاغية. | Review of art, word position and figures of speech.
+sum | راجعنا الوحدة 70. التالي: البيئة والمستقبل، والفرضية المتقدمة. | Unit 70 reviewed. Next: environment and the future, and advanced conditions.
+words
+# L'œil et le mot | العين والكلمة | The eye and the word
+rule | الموضع يغيّر المعنى: un ancien ami، un meuble ancien. الصورة تحتاج إلى اسم. | Position changes meaning: un ancien ami, un meuble ancien. Images have names.
+- des goûts et des couleurs… | لكل ذوقه | there's no accounting for taste
+- en voir de toutes les couleurs | يمر بكل شيء | to go through the mill
+- faire tache | لا ينسجم | to stick out like a sore thumb
+- une croûte | لوحة رديئة | a daub
+> Ce fauteuil moderne fait tache dans le salon. | هذا الكرسي الحديث لا ينسجم مع الصالون. | That modern armchair sticks out like a sore thumb.
+> On ne discute pas des goûts et des couleurs. | لا نقاش في الأذواق والألوان. | There's no accounting for taste.
+? Un meuble qui a deux siècles est un meuble ___. | ancien / propre / simple | قديم: بعد الاسم. | Old: after the noun.
+? Il est mort avant la fin : son tableau est ___. | inachevé / épuré / criard | غير مكتمل: inachevé. | Unfinished: inachevé.
+? « Un soleil noir » : un ___. | oxymore / comparatif / pseudonyme | ضدان متلاصقان. | Two opposites side by side.
+? Il a ___ : il est fatigué. | mal dormi / mal dormir / mauvais dormi | mal في الوسط. | mal in the middle.
+? Une imitation vendue comme vraie est l'œuvre d'un ___. | faussaire / gardien / virtuose | مزوّر: faussaire. | A forger: faussaire.
+? Avec toi, j'en ai vu de toutes les ___ ! | couleurs / nuances / toiles | العبارة ثابتة. | A fixed phrase.
+? Celui qui vend des tableaux est un ___ d'art. | marchand / faussaire / musée | التاجر: un marchand d'art. | A dealer: un marchand d'art.
+? Ce ___ frappe, c'est la solitude du personnage. | qui / que / quoi | فاعل: ce qui. | Subject: ce qui.
