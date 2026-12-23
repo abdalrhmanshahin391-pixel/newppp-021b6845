@@ -24,6 +24,7 @@ import {
   spokenWord,
 } from "./path-words.ts";
 import { contentProblems, lessonForLearner, parseLessonContent } from "./rita-lesson-content.ts";
+import { titleWords } from "./title-words.ts";
 
 const ARABIC = /[\u0600-\u06ff]/;
 const ready = Object.keys(LEVELS).filter((level) => existsSync(join(SOURCE, level)));
@@ -153,4 +154,15 @@ test("a French word is said with its article", () => {
   assert.equal(spokenWord({ word: "école", article: "l'" }), "l'école");
   assert.equal(spokenWord({ word: "chien", article: "le" }), "le chien");
   assert.equal(spokenWord({ word: "Hund", article: "der" }), "der Hund");
+});
+
+test("a lesson's name shown word by word keeps French words together inside Arabic", () => {
+  assert.deepEqual(titleWords("C1-U65-G1 · معانٍ خفية"), ["C1-U65-G1", "·", "معانٍ", "خفية"]);
+  assert.deepEqual(titleWords("اسم الفاعل وصيغة en … -ant"), [
+    "اسم",
+    "الفاعل",
+    "وصيغة",
+    "en … -ant",
+  ]);
+  assert.deepEqual(titleWords("A1-U02-G1 · a / an"), ["A1-U02-G1", "·", "a", "/", "an"]);
 });

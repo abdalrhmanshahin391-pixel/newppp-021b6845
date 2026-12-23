@@ -1,0 +1,205 @@
+@unit 75 | العلاقات والمشاعر | Relationships and feelings
+
+@words W1 | القلب وتقلباته | The ups and downs of the heart
+un coup de foudre | حب من أول نظرة | love at first sight | Entre eux, ce fut un coup de foudre. | كان بينهما حب من أول نظرة. | It was love at first sight between them. | ⚡
+la rancune | الضغينة | grudge, resentment | Il a gardé de la rancune contre elle. | ظل يحمل لها ضغينة. | He still holds a grudge against her. | 🧱
+la jalousie maladive | الغيرة المرضية | pathological jealousy | La jalousie maladive détruit un couple. | الغيرة المرضية تدمر العلاقة. | Pathological jealousy destroys a couple. | 🐍
+une brouille | خصام | falling-out | Une brouille les sépare depuis Noël. | يفرقهما خصام منذ عيد الميلاد. | A falling-out has kept them apart since Christmas. | 🌩️
+un quiproquo | التباس، سوء فهم مضحك | mix-up | Ce n'était qu'un quiproquo. | كان مجرد التباس. | It was only a mix-up. | 🔀
+la complicité | الألفة والتفاهم | closeness, rapport | Leur regard dit la complicité. | نظرتهما تقول الألفة. | Their look speaks of closeness. | 🫶
+s'éprendre de | يقع في غرام | to fall in love with | Il va s'éprendre de la première venue. | سيقع في غرام أول من تأتي. | He'll fall in love with the first woman who comes along. | 💘
+se réconcilier | يتصالح | to make up | Ils ont fini par se réconcilier. | انتهى بهما الأمر إلى التصالح. | They made up in the end. | 🤝
+éconduire | يصدّ، يرفض | to turn away, to reject | Elle sait éconduire un prétendant avec grâce. | تعرف كيف ترفض خاطبًا بلطف. | She knows how to turn a suitor down gracefully. | 🚪
+s'épancher | يفضفض | to pour one's heart out | Il n'aime pas s'épancher en public. | لا يحب أن يفضفض أمام الناس. | He doesn't like pouring his heart out in public. | 💧
+rancunier | حقود | unforgiving, resentful | Mon oncle est rancunier. | عمي حقود. | My uncle bears grudges. | 😠
+fusionnel | شديد التعلق | very close, inseparable | C'est un couple fusionnel. | هذان زوجان شديدا التعلق. | They're an inseparable couple. | 🧲
+* Ils se sont {réconciliés} devant un café. | تصالحا أمام فنجان قهوة. | They made up over a coffee.
+* Il s'est {épris} d'une danseuse. | وقع في غرام راقصة. | He fell in love with a dancer.
+* Un simple {quiproquo} a tout gâché. | أفسد التباس بسيط كل شيء. | A simple mix-up spoilt everything.
+* Elle est moins {rancunière} qu'avant. | هي أقل حقدًا من قبل. | She holds fewer grudges than before.
+* Elle l'a poliment {éconduit}. | رفضته بأدب. | She politely turned him down.
+* Sans {rancune} ? Sans rancune ! | بلا ضغينة؟ بلا ضغينة! | No hard feelings? No hard feelings!
+
+@lesson S1 | Se confier, consoler | الفضفضة والمواساة | Confiding and comforting
+intro | صديق يتألم. ماذا نقول، وماذا يحسن ألا نقول؟ | A friend is hurting. What to say, and what's better left unsaid?
+sum | J'en ai gros sur le cœur. / Je suis là si tu as besoin. / Ça passera, mais prends ton temps. | J'en ai gros sur le cœur. / Je suis là si tu as besoin. / Ça passera, mais prends ton temps.
+# Se confier | نفضفض | Opening up
+rule | J'en ai gros sur le cœur. Je n'arrive pas à tourner la page. Ça me travaille. | J'en ai gros sur le cœur. Je n'arrive pas à tourner la page. Ça me travaille.
+rule | نطلب الكتمان: Ça reste entre nous. Garde-le pour toi. | Asking for discretion: Ça reste entre nous. Garde-le pour toi.
+- en avoir gros sur le cœur | قلبه مثقل | to have a heavy heart
+- tourner la page | يطوي الصفحة | to move on
+- vider son sac | يقول كل ما في قلبه | to get it off one's chest
+- entre quatre yeux | على انفراد | in private
+- se ronger les sangs | يأكله القلق | to worry oneself sick
+> Vide ton sac, ça te fera du bien. | قل كل ما في قلبك، سيريحك هذا. | Get it off your chest, it'll do you good.
+> Il lui a parlé entre quatre yeux. | كلّمه على انفراد. | He spoke to him in private.
+? J'en ai ___ sur le cœur. | gros / grand / fort | العبارة: en avoir gros sur le cœur. | The phrase: en avoir gros sur le cœur.
+? C'est fini avec Léo : j'ai tourné la ___. | page / feuille / plage | العبارة: tourner la page. | The phrase: tourner la page.
+? Elle m'a tout raconté : elle a ___ son sac. | vidé / rempli / porté | العبارة: vider son sac. | The phrase: vider son sac.
+? Dis-le-moi entre quatre ___. | yeux / mains / dents | العبارة: entre quatre yeux. | The phrase: entre quatre yeux.
+? Je me ronge les ___ depuis hier. | sangs / cheveux / sens | العبارة: se ronger les sangs. | The phrase: se ronger les sangs.
+? Garde-le ___ toi : c'est un secret. | pour / par / à | يبقى سرًا: garde-le pour toi. | A secret: garde-le pour toi.
+# Consoler | نواسي | Comforting
+rule | نعترف بالألم: Je comprends que tu sois triste. Tu as le droit de pleurer. | Accept the pain: Je comprends que tu sois triste. Tu as le droit de pleurer.
+rule | نعرض مساعدة محددة: Je passe te prendre à six heures. لا: Tu n'as qu'à l'oublier. | Offer something concrete: Je passe te prendre à six heures. Not: Tu n'as qu'à l'oublier.
+- remonter le moral à | يرفع معنويات | to cheer up
+- une épaule pour pleurer | كتف للبكاء عليها | a shoulder to cry on
+- avoir le cœur sur la main | كريم القلب | to be big-hearted
+- changer les idées à | يلهيه عن همومه | to take someone's mind off things
+> Viens au cinéma, ça te changera les idées. | تعال إلى السينما، سينسيك هذا همومك. | Come to the cinema, it'll take your mind off things.
+> Je comprends que tu lui en veuilles. | أفهم أنك غاضب منه. | I understand that you're angry with him.
+? Je comprends que tu ___ en colère. | sois / es / seras | comprendre que (مشاعر) + subjonctif. | comprendre que (feelings) + subjonctif.
+? Ta visite m'a remonté le ___. | moral / morale / mérite | العبارة: remonter le moral. | The phrase: remonter le moral.
+? Sortons, ça te changera les ___. | idées / avis / têtes | العبارة: changer les idées. | The phrase: changer les idées.
+? Elle est généreuse, elle a le cœur sur la ___. | main / table / tête | العبارة: avoir le cœur sur la main. | The phrase: avoir le cœur sur la main.
+? Tu as le droit ___ pleurer. | de / à / pour | avoir le droit de. | avoir le droit de.
+? Je suis ___ si tu as besoin de parler. | là / las / la | هنا من أجلك: je suis là. | Here for you: je suis là.
+
+@words W2 | طباع الناس | What people are like
+un entremetteur | وسيط زواج | matchmaker | Mon cousin est un entremetteur maladroit. | ابن عمي وسيط زواج أخرق. | My cousin is a clumsy matchmaker. | 💌
+un goujat | رجل فظ | boor | Quel comportement ! C'est un goujat. | يا له من سلوك! إنه رجل فظ. | What behaviour! He's a boor. | 🙄
+une crapule | شخص حقير | scoundrel | Cet escroc est une crapule. | هذا المحتال حقير. | That swindler is a scoundrel. | 🦹
+la tendresse | الحنان | tenderness | Il cache la tendresse qu'il a pour elle. | يخفي الحنان الذي يحمله لها. | He hides the tenderness he feels for her. | 🧸
+le tact | اللباقة | tact | Il manque de tact, or le tact s'apprend. | تنقصه اللباقة، واللباقة تُتعلَّم. | He lacks tact, and tact can be learned. | 🪶
+une lubie | نزوة غريبة | whim, fad | C'est encore une lubie de mon père. | هذه نزوة أخرى من نزوات أبي. | It's another of my father's whims. | 🎈
+amadouer | يستميل بالكلام اللطيف | to coax, to win round | Elle sait amadouer le chat. | تعرف كيف تستميل القط. | She knows how to win the cat round. | 🐈
+froisser | يجرح شعور | to hurt, to offend | Je ne voulais pas te froisser. | لم أكن أريد أن أجرح شعورك. | I didn't mean to offend you. | 📄
+rabrouer | ينهر | to snub, to rebuff | Pourquoi rabrouer cet enfant ? | لماذا تنهر هذا الطفل؟ | Why snap at that child? | 😤
+prévenant | مراعٍ، لطيف | considerate | Il est très prévenant avec elle. | هو مراعٍ جدًا معها. | He's very considerate towards her. | 🌹
+taciturne | قليل الكلام | taciturn | Son voisin est taciturne. | جاره قليل الكلام. | His neighbour is a man of few words. | 🤐
+exubérant | مفعم بالحيوية | exuberant | Ma tante est d'un naturel exubérant. | عمتي بطبعها مفعمة بالحيوية. | My aunt is exuberant by nature. | 🎉
+* Je l'ai {froissé} sans le vouloir. | جرحت شعوره من دون قصد. | I hurt his feelings without meaning to.
+* On l'a {rabroué} devant tout le monde. | نهروه أمام الجميع. | He was snubbed in front of everyone.
+* Il a {amadoué} le gardien avec un gâteau. | استمال الحارس بكعكة. | He won the guard over with a cake.
+* Une infirmière {prévenante} l'a rassuré. | طمأنته ممرضة لطيفة. | A considerate nurse reassured him.
+* C'est une question de {tact}. | هذه مسألة لباقة. | It's a question of tact.
+* Tu changes d'avis à chaque {lubie}. | تغيّر رأيك مع كل نزوة. | You change your mind with every whim.
+
+@lesson G1 | Le discours indirect libre | الكلام المنقول الحر | Free indirect speech
+intro | الراوي يتكلم بصوت الشخصية بلا «قال إن». سر من أسرار الرواية. | The narrator slips into a character's voice with no “he said that”. One of the novel's secrets.
+sum | Il soupira. Que faire ? Elle ne viendrait plus. = أفكاره هو، بأفعال imparfait وconditionnel. | Il soupira. Que faire ? Elle ne viendrait plus. = his own thoughts, in the imparfait and conditionnel.
+# Trois façons de rapporter | ثلاث طرق للنقل | Three ways to report
+rule | مباشر: Il dit : « Je suis perdu ! » غير مباشر: Il dit qu'il était perdu. | Direct: Il dit : « Je suis perdu ! » Indirect: Il dit qu'il était perdu.
+rule | حر: Il s'arrêta. Il était perdu ! بلا فعل قول ولا que، ويبقى التعجب. | Free: Il s'arrêta. Il était perdu ! No saying verb, no que, but the exclamation stays.
+- le discours direct | الكلام المباشر | direct speech
+- le discours indirect | الكلام غير المباشر | indirect speech
+- le discours indirect libre | الكلام المنقول الحر | free indirect speech
+- le narrateur | الراوي | the narrator
+> Elle relut la lettre. Partir ? Il voulait partir ! | أعادت قراءة الرسالة. يرحل؟ يريد أن يرحل! | She reread the letter. Leave? He wanted to leave!
+> Il consulta sa montre. Décidément, elle se moquait de lui. | نظر إلى ساعته. لا شك أنها تسخر منه. | He checked his watch. She was clearly making a fool of him.
+? « Il cria : "Je pars !" » : discours ___. | direct / indirect / indirect libre | كلامه نفسه بين علامتين. | His exact words in quotes.
+? « Il cria qu'il partait » : discours ___. | indirect / direct / indirect libre | فعل قول + que. | A saying verb + que.
+? « Il ouvrit la porte. Ah non, il partait ! » : discours ___. | indirect libre / direct / indirect | لا فعل قول ولا que. | No saying verb, no que.
+? Dans l'indirect libre, « je » devient ___. | il ou elle / tu / nous | الراوي يتكلم عنه. | The narrator speaks of him or her.
+? Dans l'indirect libre, on garde ___. | les exclamations / les guillemets / le verbe dire | يبقى صوت الشخصية. | The character's voice stays.
+? « Elle soupira. Quel ennui ! » : qui s'ennuie ? ___ | elle / le narrateur / le lecteur | فكرتها هي. | It's her thought.
+# Les temps et les indices | الأزمنة والعلامات | Tenses and clues
+rule | présent ← imparfait. futur ← conditionnel. passé composé ← plus-que-parfait. | présent → imparfait. futur → conditionnel. passé composé → plus-que-parfait.
+rule | العلامات: ! و؟، وdécidément، bien sûr، après tout، وكلمات الشخصية نفسها. | Clues: ! and ?, décidément, bien sûr, après tout, and the character's own words.
+rule | demain ← le lendemain غالبًا، وقد يبقى demain ليقربنا من الشخصية. | demain → usually le lendemain, but demain may stay to keep us close to the character.
+- après tout | في النهاية | after all
+- décidément | لا شك أن | clearly, really
+- à quoi bon ? | ما الفائدة؟ | what's the use?
+- tant pis | لا بأس | too bad
+> Il se leva. Tant pis, il irait seul ! | نهض. لا بأس، سيذهب وحده! | He stood up. Too bad, he'd go alone!
+> Elle sourit. Après tout, n'avait-elle pas gagné ? | ابتسمت. في النهاية ألم تكن قد ربحت؟ | She smiled. After all, hadn't she won?
+? « Je réussirai ! » → Il serra les poings. Il ___ ! | réussirait / réussira / réussît | futur ← conditionnel. | futur → conditionnel.
+? « Je suis trop vieux. » → Il soupira. Il ___ trop vieux. | était / est / sera | présent ← imparfait. | présent → imparfait.
+? « J'ai tout perdu ! » → Elle pleura. Elle ___ tout perdu ! | avait / a / aurait | passé composé ← plus-que-parfait. | passé composé → plus-que-parfait.
+? « Que ferai-je ? » → Il hésita. Que ___-il ? | ferait / fera / fit | futur ← conditionnel. | futur → conditionnel.
+? Quel mot montre la voix du personnage ? « Il partait, ___ ! » | hélas / hier / ensuite | كلمة شعور. | A word of feeling.
+? « Ils m'aiment. » → Elle rougit. Ils ___ ! | l'aimaient / m'aimaient / l'aiment | m' ← l'، وaiment ← aimaient. | m' → l', aiment → aimaient.
+
+@lesson G2 | Les expressions idiomatiques | العبارات الاصطلاحية | Idioms
+intro | poser un lapin بلا أرنب، وavoir le cafard بلا حشرة: عبارات لا تُترجم حرفيًا. | poser un lapin with no rabbit and avoir le cafard with no insect: idioms you can't translate word for word.
+sum | تعلمنا عبارات بالحيوانات والجسم، ومتى نستعملها. | We learned idioms with animals and the body, and when to use them.
+# Le zoo de la langue | حديقة حيوانات اللغة | The language zoo
+rule | معنى العبارة كاملة لا كلماتها: avoir un chat dans la gorge = صوته مبحوح. | Read the whole phrase, not the words: avoir un chat dans la gorge = to have a frog in one's throat.
+rule | السجل مهم: أغلبها للكلام والرسائل الودية لا للتقارير. | Mind the register: most suit speech and friendly messages, not reports.
+- poser un lapin à | يخلف موعدًا | to stand someone up
+- avoir le cafard | مكتئب المزاج | to feel down
+- donner sa langue au chat | يستسلم أمام لغز | to give up guessing
+- quand les poules auront des dents | في المشمش، أي أبدًا | when pigs fly
+- passer du coq à l'âne | يقفز من موضوع إلى آخر | to jump from one subject to another
+> Je l'ai attendu une heure : il m'a posé un lapin. | انتظرته ساعة: لقد أخلف الموعد. | I waited an hour: he stood me up.
+> Je ne trouve pas, je donne ma langue au chat. | لا أجد الجواب، أستسلم. | I can't guess, I give up.
+? Il n'est pas venu : il m'a posé un ___. | lapin / chat / lièvre | العبارة: poser un lapin. | The phrase: poser un lapin.
+? Il remboursera quand les ___ auront des dents. | poules / vaches / souris | العبارة ثابتة. | A fixed phrase.
+? Depuis son départ, elle a le ___. | cafard / canard / renard | العبارة: avoir le cafard. | The phrase: avoir le cafard.
+? Tu passes du coq à l'___ ! | âne / âme / oie | العبارة: du coq à l'âne. | The phrase: du coq à l'âne.
+? J'ai un ___ dans la gorge. | chat / rat / chien | صوت مبحوح. | A hoarse voice.
+? Alors, tu donnes ta ___ au chat ? | langue / main / queue | العبارة ثابتة. | A fixed phrase.
+# Le corps qui parle | الجسم يتكلم | The body talks
+rule | avoir + الجزء: avoir le bras long له نفوذ، avoir les chevilles qui enflent مغرور. | avoir + a body part: avoir le bras long to have influence, avoir les chevilles qui enflent to be big-headed.
+rule | لا نغيّر الكلمات: on dit casser les pieds، jamais briser les pieds. | Don't change the words: it's casser les pieds, never briser les pieds.
+- avoir le bras long | له نفوذ | to have connections
+- casser les pieds à | يزعج | to get on someone's nerves
+- avoir un poil dans la main | كسول جدًا | to be bone idle
+- à l'œil | مجانًا (عامي) | for free
+- mettre les pieds dans le plat | يقول ما يحرج الجميع | to put one's foot in it
+> Il a un poil dans la main : il ne fait rien. | هو كسول جدًا: لا يفعل شيئًا. | He's bone idle: he does nothing.
+> Elle a mis les pieds dans le plat en parlant du divorce. | أحرجت الجميع حين تكلمت عن الطلاق. | She put her foot in it by mentioning the divorce.
+? Il connaît le ministre : il a le bras ___. | long / grand / large | العبارة: avoir le bras long. | The phrase: avoir le bras long.
+? Arrête, tu me casses les ___ ! | pieds / bras / mains | العبارة: casser les pieds. | The phrase: casser les pieds.
+? Il ne travaille jamais : il a un ___ dans la main. | poil / clou / fil | العبارة ثابتة. | A fixed phrase.
+? On a mangé à l'___ : le patron est un ami. | œil / oreille / eau | مجانًا: à l'œil. | For free: à l'œil.
+? Il a encore mis les pieds dans le ___. | plat / pot / plan | العبارة ثابتة. | A fixed phrase.
+? Dans un rapport officiel, on évite ___. | « casser les pieds » / « importuner » / « déranger » | عبارة عامية. | An informal phrase.
+
+@lesson R1 | Le banc | المقعد | The bench
+intro | مشهد قصير مكتوب كله من داخل رأس رجل ينتظر. | A short scene written entirely from inside a waiting man's head.
+sum | قرأنا نصًا بالكلام المنقول الحر، وسمعنا الشخصية من خلال الراوي. | We read a text in free indirect speech and heard the character through the narrator.
+# Il attend | هو ينتظر | He's waiting
+rule | ميّز: ما يراه الراوي (passé simple) وما يفكر فيه الرجل (imparfait، conditionnel، !). | Tell apart what the narrator sees (passé simple) and what the man thinks (imparfait, conditionnel, !).
+- un banc | مقعد | a bench
+- un bouquet | باقة زهور | a bunch of flowers
+- faner | يذبل | to wilt
+- se rasseoir | يجلس من جديد | to sit back down
+> Il posa le bouquet sur le banc. Elle viendrait, bien sûr. | وضع الباقة على المقعد. ستأتي بالطبع. | He put the flowers on the bench. She would come, of course.
+> Midi dix. Les bus n'étaient jamais à l'heure, dans ce quartier ! | الثانية عشرة وعشر دقائق. الباصات لا تأتي أبدًا في موعدها في هذا الحي! | Ten past twelve. The buses were never on time around here!
+> Une femme approcha. Non. Celle-ci était trop grande. | اقتربت امرأة. لا. هذه طويلة جدًا. | A woman came near. No. This one was too tall.
+> Et s'il s'était trompé de jour ? Jeudi. Elle avait bien dit jeudi ? | وماذا لو أخطأ في اليوم؟ الخميس. لقد قالت الخميس، أليس كذلك؟ | What if he'd got the day wrong? Thursday. She had said Thursday, hadn't she?
+> Une heure. Il se leva, fit trois pas, se rassit. Encore cinq minutes. | الواحدة. نهض وخطا ثلاث خطوات ثم جلس. خمس دقائق أخرى. | One o'clock. He got up, took three steps, sat down again. Five more minutes.
+> « Vous attendez quelqu'un ? » demanda une voix. | سأل صوت: «هل تنتظر أحدًا؟» | “Are you waiting for someone?” asked a voice.
+> Il regarda le banc, les fleurs, la dame. Après tout, il restait une place. | نظر إلى المقعد والزهور والسيدة. في النهاية بقي مكان شاغر. | He looked at the bench, the flowers, the lady. After all, there was room for one more.
+? L'homme a rendez-vous avec ___. | une femme / son patron / un ami | Elle viendrait. | Elle viendrait.
+? « Elle viendrait, bien sûr » est la pensée ___. | de l'homme / de la femme / d'un passant | كلام منقول حر. | Free indirect speech.
+? Il accuse d'abord ___. | les bus / le temps / la femme | Les bus n'étaient jamais à l'heure. | Les bus n'étaient jamais à l'heure.
+? « Encore cinq minutes » montre qu'il ___. | espère toujours / va partir / a sommeil | يؤجل الرحيل. | He keeps putting off leaving.
+? À la fin, une ___ lui parle. | inconnue / cousine / vendeuse | une voix … la dame. | une voix … la dame.
+? La dernière phrase annonce ___. | peut-être une rencontre / une dispute / un départ | نهاية مفتوحة. | An open ending.
+# Écrire de l'intérieur | نكتب من الداخل | Writing from the inside
+rule | جمل بلا فعل = أفكار سريعة: Midi dix. Non. Encore cinq minutes. | Verbless sentences = quick thoughts: Midi dix. Non. Encore cinq minutes.
+rule | Et si + imparfait / plus-que-parfait = خوف أو احتمال. | Et si + imparfait / plus-que-parfait = a fear or a possibility.
+- se tromper de jour | يخطئ في اليوم | to get the day wrong
+- à l'improviste | فجأة بلا موعد | unexpectedly
+- de guerre lasse | بعد أن أعياه الأمر | tired of resisting
+- faire les cent pas | يمشي ذهابًا وإيابًا | to pace up and down
+> Il faisait les cent pas devant la gare. | كان يمشي ذهابًا وإيابًا أمام المحطة. | He was pacing up and down outside the station.
+> Et si elle avait eu un accident ? | وماذا لو وقع لها حادث؟ | What if she'd had an accident?
+? Je me suis trompé ___ numéro. | de / à / le | se tromper de. | se tromper de.
+? Et s'il ___ malade ? Il faut l'appeler ! | était / serait / soit | et si + imparfait. | et si + imparfait.
+? Il fait les ___ pas dans le couloir. | cent / mille / dix | العبارة: faire les cent pas. | The phrase: faire les cent pas.
+? Elle est arrivée à l'___ : rien n'était prêt. | improviste / imprévue / improvisée | العبارة: à l'improviste. | The phrase: à l'improviste.
+? De guerre ___, il a dit oui. | lasse / basse / passée | العبارة: de guerre lasse. | The phrase: de guerre lasse.
+
+@lesson Q1 | Révision : unité 75 | مراجعة الوحدة 75 | Review: unit 75
+intro | مراجعة العلاقات والكلام المنقول الحر والعبارات الاصطلاحية. | Review of relationships, free indirect speech and idioms.
+sum | راجعنا الوحدة 75. التالي: التعلّم مدى الحياة، ومصاعب الإملاء. | Unit 75 reviewed. Next: lifelong learning, and spelling traps.
+words
+# Affaires de cœur | شؤون القلب | Matters of the heart
+rule | المنقول الحر: لا que ولا « ». futur ← conditionnel. العبارة الاصطلاحية لا تتغير. | Free indirect speech: no que, no « ». futur → conditionnel. Idioms don't change.
+- loin des yeux, loin du cœur | البعيد عن العين بعيد عن القلب | out of sight, out of mind
+- qui se ressemble s'assemble | الطيور على أشكالها تقع | birds of a feather flock together
+- un amour de jeunesse | حب الصبا | a childhood sweetheart
+- à cœur ouvert | بصراحة تامة | openly
+> Ils se sont parlé à cœur ouvert toute la nuit. | تكلما بصراحة تامة طوال الليل. | They talked openly all night.
+> Elle a retrouvé son amour de jeunesse. | التقت من جديد حب صباها. | She has found her childhood sweetheart again.
+? Il soupira. Personne ne l'___ jamais ! | aimerait / aimera / aimât | منقول حر: conditionnel. | Free indirect: conditionnel.
+? Loin des yeux, loin du ___. | cœur / corps / nez | المثل ثابت. | A fixed proverb.
+? Il ne pardonne jamais : il est ___. | rancunier / prévenant / exubérant | حقود: rancunier. | Bears grudges: rancunier.
+? Elle parle peu : elle est ___. | taciturne / exubérante / fusionnelle | قليل الكلام: taciturne. | Says little: taciturne.
+? Qui se ressemble s'___. | assemble / ressemble / rassemble | المثل ثابت. | A fixed proverb.
+? Il ne voulait pas te ___ : excuse-le. | froisser / amadouer / réconcilier | يجرح الشعور: froisser. | To offend: froisser.
+? Elle a changé d'avis : ce n'était qu'une ___. | lubie / crapule / brouille | نزوة: lubie. | A whim: lubie.
+? J'ai le ___ : rien ne me fait envie. | cafard / lapin / poil | مزاج كئيب. | Feeling low.

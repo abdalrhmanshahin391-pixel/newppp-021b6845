@@ -390,6 +390,15 @@ const LOOKS = {
     if (lang === "en") assert.doesNotMatch(text, ARABIC, `${tag}: only French and English`);
     else assert.match(text, ARABIC, tag);
     await page.waitForTimeout(900);
+    // Beside the guide (laptop), an Arabic name's words run from right to left.
+    const title = page.locator("h1.ft-title");
+    if (lang === "ar" && (await title.isVisible())) {
+      const [first, second] = await title
+        .locator(".ft-word")
+        .evaluateAll((words) => words.map((word) => word.getBoundingClientRect().left));
+      assert.ok(first > second, `${tag}: the name reads from right to left`);
+      checks += 1;
+    }
     await shot(page, tag);
     checks += 1;
   },

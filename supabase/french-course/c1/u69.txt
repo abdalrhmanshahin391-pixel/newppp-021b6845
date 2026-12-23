@@ -1,0 +1,206 @@
+@unit 69 | الطب والأخلاق | Medicine and ethics
+
+@words W1 | الطب الحديث | Modern medicine
+un pronostic | توقع سير المرض | prognosis | Les médecins réservent un pronostic. | يتحفظ الأطباء على التوقع. | The doctors are reserving a prognosis. | 📈
+un essai clinique | تجربة سريرية | clinical trial | Elle participe à un essai clinique. | تشارك في تجربة سريرية. | She's taking part in a clinical trial. | 🧪
+une greffe | زراعة عضو | transplant | Il attend une greffe du cœur. | ينتظر زراعة قلب. | He's waiting for a heart transplant. | ❤️‍🩹
+un placebo | دواء وهمي | placebo | La moitié des patients reçoit un placebo. | يأخذ نصف المرضى دواءً وهميًا. | Half the patients get a placebo. | 💊
+les soins palliatifs | الرعاية التلطيفية | palliative care | Les soins palliatifs apaisent la douleur. | تهدئ الرعاية التلطيفية الألم. | Palliative care eases pain. | 🕊️
+une séquelle | أثر دائم | after-effect | Sa toux est une séquelle de la maladie. | سعاله أثر من آثار المرض. | His cough is an after-effect of the illness. | 🩹
+dépister | يكشف مبكرًا | to screen for | On peut dépister cette maladie très tôt. | يمكن كشف هذا المرض مبكرًا جدًا. | This disease can be detected very early. | 🔍
+enrayer | يوقف (انتشار) | to halt, to curb | Il faut enrayer l'épidémie. | يجب وقف الوباء. | The epidemic must be halted. | 🛑
+administrer | يعطي (دواء) | to administer | L'infirmier va administrer le vaccin. | سيعطي الممرض اللقاح. | The nurse will administer the vaccine. | 💉
+atténuer | يخفف | to lessen | Ce sirop peut atténuer la toux. | يمكن أن يخفف هذا الشراب السعال. | This syrup can ease a cough. | 🌬️
+bénéfique | نافع | beneficial | Le rire est bénéfique. | الضحك نافع. | Laughter is good for you. | 😄
+invasif | تدخّلي (جراحيًا) | invasive | C'est un examen peu invasif. | هذا فحص قليل التدخل. | It's a minimally invasive test. | 🔬
+* La {greffe} a réussi. | نجحت الزراعة. | The transplant was successful.
+* Ce traitement {atténue} les symptômes. | يخفف هذا العلاج الأعراض. | This treatment lessens the symptoms.
+* On a {dépisté} deux cas dans l'école. | كُشفت حالتان في المدرسة. | Two cases were detected in the school.
+* Le {pronostic} est plutôt encourageant. | التوقع مشجع إلى حد ما. | The prognosis is fairly encouraging.
+* Rien n'a pu {enrayer} la maladie. | لم يستطع شيء وقف المرض. | Nothing could halt the disease.
+* Une marche quotidienne est {bénéfique}. | المشي اليومي نافع. | A daily walk is beneficial.
+
+@lesson S1 | Annoncer une nouvelle délicate | إبلاغ خبر حساس | Breaking delicate news
+intro | كيف نقول خبرًا صعبًا بصدق ولطف؟ الكلمات والوقفات والحضور. | How to give hard news honestly and gently: the words, the pauses, being present.
+sum | Je préfère être franc avec vous. / Prenez le temps qu'il vous faut. / Nous ne vous laisserons pas seul. | Je préfère être franc avec vous. / Prenez le temps qu'il vous faut. / Nous ne vous laisserons pas seul.
+# Préparer le terrain | نمهّد | Preparing the ground
+rule | نمهّد: J'ai une nouvelle difficile à vous annoncer. Souhaitez-vous être accompagné ? | Prepare: J'ai une nouvelle difficile à vous annoncer. Souhaitez-vous être accompagné ?
+rule | الصدق بلا قسوة: Je préfère être franc. Je ne vous cache pas que… + indicatif. | Honest, not harsh: Je préfère être franc. Je ne vous cache pas que… + indicative.
+- avec ménagement | برفق | gently
+- ne pas cacher que | لا يخفي أن | to be honest that
+- aller droit au but | يدخل في الموضوع مباشرة | to get straight to the point
+- prendre des gants | يتكلم بحذر | to handle with kid gloves
+- encaisser le choc | يتحمل الصدمة | to absorb the shock
+> Je ne vous cache pas que la situation est sérieuse. | لا أخفي عليكم أن الوضع جدي. | I won't hide from you that the situation is serious.
+> Il lui a parlé avec ménagement. | كلّمه برفق. | He spoke to him gently.
+? Il faut lui annoncer cela avec ___. | ménagement / management / déménagement | برفق: avec ménagement. | Gently: avec ménagement.
+? Je ne vous cache pas que l'opération ___ risquée. | est / soit / être | ne pas cacher que + indicatif. | ne pas cacher que + indicative.
+? Allons droit ___ but. | au / à / vers | العبارة: aller droit au but. | The phrase: aller droit au but.
+? Il a dit la vérité sans prendre de ___. | gants / mains / bottes | العبارة: prendre des gants. | The phrase: prendre des gants.
+? Laissez-lui le temps d'___ le choc. | encaisser / embrasser / entasser | العبارة: encaisser le choc. | The phrase: encaisser le choc.
+? Prenez le temps qu'il vous ___. | faut / faux / fait | العبارة: le temps qu'il vous faut. | The phrase: le temps qu'il vous faut.
+# Rester présent | نبقى حاضرين | Staying present
+rule | لا وعود كاذبة: Je ne peux rien vous promettre، mais nous ferons tout pour… | No false promises: Je ne peux rien vous promettre, mais nous ferons tout pour…
+rule | نترك المجال: Avez-vous des questions ? Voulez-vous que j'appelle quelqu'un ? | Leave room: Avez-vous des questions ? Voulez-vous que j'appelle quelqu'un ?
+- faire tout son possible | يفعل كل ما يستطيع | to do one's utmost
+- se raccrocher à | يتشبث بـ | to cling to
+- garder la tête froide | يحافظ على هدوئه | to keep a cool head
+- être d'un grand secours | يفيد كثيرًا | to be a great help
+> Votre présence m'a été d'un grand secours. | أفادني حضوركم كثيرًا. | Your presence was a great help to me.
+> Elle se raccroche au moindre espoir. | تتشبث بأصغر أمل. | She clings to the slightest hope.
+? Voulez-vous que je ___ votre fille ? | prévienne / préviens / préviendrai | vouloir que + subjonctif. | vouloir que + subjonctif.
+? Il se raccroche ___ ses souvenirs. | à / de / sur | se raccrocher à. | se raccrocher à.
+? Nous ferons tout notre ___. | possible / pouvoir / probable | العبارة: faire tout son possible. | The phrase: faire tout son possible.
+? Tes conseils m'ont été d'un grand ___. | secours / secouer / recours | العبارة: d'un grand secours. | The phrase: d'un grand secours.
+? Garde la tête ___ ! | froide / froid / fraîche | العبارة: garder la tête froide. | The phrase: garder la tête froide.
+? Je ne peux ___ vous promettre. | rien / nul / personne | لا أستطيع أن أعد بشيء: rien. | Can't promise anything: rien.
+
+@words W2 | أسئلة أخلاقية | Ethical questions
+le consentement | الموافقة | consent | Sans le consentement du patient, rien ne se fait. | من دون موافقة المريض لا يُفعل شيء. | Nothing is done without the patient's consent. | ✍️
+le secret médical | السر الطبي | medical confidentiality | Il a violé le secret médical. | انتهك السر الطبي. | He breached medical confidentiality. | 🤐
+l'acharnement thérapeutique | الإفراط في العلاج | aggressive overtreatment | La loi interdit l'acharnement thérapeutique. | يمنع القانون الإفراط في العلاج. | The law forbids overtreatment. | ⚖️
+la fin de vie | نهاية العمر | end of life | On débat de la fin de vie. | يدور نقاش حول نهاية العمر. | End of life is being debated. | 🌅
+la dignité | الكرامة | dignity | Il réclame la dignité pour tous. | يطالب بالكرامة للجميع. | He demands dignity for all. | 👑
+un dilemme | معضلة | dilemma | C'est un dilemme sans bonne réponse. | هذه معضلة بلا جواب جيد. | It's a dilemma with no right answer. | ⚔️
+la génétique | علم الوراثة | genetics | La génétique avance à grands pas. | يتقدم علم الوراثة بخطوات كبيرة. | Genetics is advancing in leaps and bounds. | 🧬
+prolonger | يطيل | to prolong | Faut-il prolonger la vie à tout prix ? | هل نطيل الحياة بأي ثمن؟ | Should life be prolonged at any cost? | ⏳
+préconiser | يوصي بـ | to recommend | Le comité va préconiser la prudence. | ستوصي اللجنة بالحذر. | The committee will recommend caution. | 📋
+transgresser | يتعدى على (قاعدة) | to transgress | On ne peut pas transgresser cette règle. | لا يمكن تعدي هذه القاعدة. | This rule cannot be broken. | 🚷
+éthique | أخلاقي | ethical | Est-ce vraiment éthique ? | هل هذا أخلاقي فعلًا؟ | Is it really ethical? | 🧭
+inéluctable | محتوم | inescapable | Ce changement est inéluctable. | هذا التغيير محتوم. | This change is inescapable. | 🌊
+* L'Académie {préconise} trois visites par an. | توصي الأكاديمية بثلاث زيارات سنويًا. | The Academy recommends three visits a year.
+* On a {prolongé} l'essai de six mois. | مُدّدت التجربة ستة أشهر. | The trial was extended by six months.
+* Tout être humain a droit à la {dignité}. | لكل إنسان الحق في الكرامة. | Every human being has a right to dignity.
+* Il est face à un {dilemme} cruel. | يواجه معضلة قاسية. | He faces a cruel dilemma.
+* Son {consentement} écrit est nécessaire. | موافقته الكتابية ضرورية. | His written consent is required.
+* Il a {transgressé} toutes les règles. | تعدى كل القواعد. | He broke every rule.
+
+@lesson G1 | La négation subtile | النفي الدقيق | Subtle negatives
+intro | من دون أن، ليس إلا، ولا أي: النفي الذي يصنع أسلوبًا. | Without so much as, nothing but, no… whatsoever: negatives that make a style.
+sum | ne … point، nul، ne … nullement، pas le moindre. ne وحدها مع savoir، cesser، oser، pouvoir. | ne … point, nul, ne … nullement, pas le moindre. ne alone with savoir, cesser, oser, pouvoir.
+# Renforcer la négation | نقوّي النفي | Strengthening a negative
+rule | pas du tout، nullement، en aucun cas، pas le moindre + اسم. | pas du tout, nullement, en aucun cas, pas le moindre + noun.
+rule | nul = aucun (رسمي): Nul n'est parfait. Nulle autre solution n'existe. | nul = aucun (formal): Nul n'est parfait. Nulle autre solution n'existe.
+rule | في أول الجملة: En aucun cas le médecin ne doit mentir. | Up front: En aucun cas le médecin ne doit mentir.
+- en aucun cas | بأي حال | under no circumstances
+- pas le moindre doute | بلا أدنى شك | not the slightest doubt
+- nullement | إطلاقًا | not in the least
+- sans l'ombre d'un doute | بلا ظل من الشك | beyond a shadow of doubt
+> Il n'y a pas la moindre trace d'infection. | لا يوجد أدنى أثر للالتهاب. | There isn't the slightest trace of infection.
+> Nul ne peut être soigné contre son gré. | لا يجوز علاج أحد رغمًا عنه. | No one may be treated against their will.
+? Je n'en ai pas la ___ idée. | moindre / minimum / moins | العبارة: pas la moindre idée. | The phrase: pas la moindre idée.
+? En ___ cas vous ne devez signer ici. | aucun / rien / pas | العبارة: en aucun cas. | The phrase: en aucun cas.
+? ___ n'est censé tout savoir. | Nul / Pas / Rien | لا أحد (رسمي): nul. | No one (formal): nul.
+? Il n'est ___ responsable de cette erreur. | nullement / nulle / nullité | إطلاقًا: nullement. | Not at all: nullement.
+? C'est lui, sans l'___ d'un doute. | ombre / ombré / ampleur | العبارة: sans l'ombre d'un doute. | The phrase: sans l'ombre d'un doute.
+? On l'a opéré contre son ___. | gré / gris / grès | رغمًا عنه: contre son gré. | Against his will: contre son gré.
+# ne sans pas | ne بلا pas | ne without pas
+rule | مع savoir، pouvoir، oser، cesser في الأسلوب الراقي: Je ne sais que faire. Il ne cesse de tousser. | With savoir, pouvoir, oser, cesser in high style: Je ne sais que faire. Il ne cesse de tousser.
+rule | ne … que = فقط. ne … pas que = ليس فقط. | ne … que = only. ne … pas que = not only.
+rule | que ne + فعل ؟ = لماذا لا؟ (أدبي): Que ne l'avez-vous dit ! | que ne + verb = why not? (literary): Que ne l'avez-vous dit !
+- Il ne cesse de… | لا يكف عن | he never stops …ing
+- Je ne sais que dire. | لا أدري ماذا أقول. | I don't know what to say.
+- si je ne me trompe | إن لم أخطئ | if I'm not mistaken
+- Il n'y a pas que ça. | ليس هذا فقط. | That's not all.
+> La recherche ne cesse de progresser. | لا يكف البحث عن التقدم. | Research never stops progressing.
+> Il n'y a pas que l'argent dans la vie. | ليس المال كل شيء في الحياة. | Money isn't everything in life.
+? Je ne sais ___ répondre à cette lettre. | que / qui / dont | الأسلوب الراقي: je ne sais que. | High style: je ne sais que.
+? Il ne ___ de se plaindre. | cesse / casse / cessent | العبارة: ne cesser de. | The phrase: ne cesser de.
+? Il n'y a pas ___ les jeunes qui tombent malades. | que / de / rien | ليس فقط: pas que. | Not only: pas que.
+? Si je ne me ___, vous êtes chirurgien. | trompe / tromper / trompes | العبارة: si je ne me trompe. | The phrase: si je ne me trompe.
+? « Je n'ose le croire » = je n'ose ___ le croire. | pas / rien / personne | oser: pas محذوفة. | oser: pas is left out.
+? Elle ne boit ___ de l'eau. | que / seulement / rien | فقط: ne … que. | Only: ne … que.
+
+@lesson G2 | Les mots savants | الكلمات العلمية | Learned words
+intro | hydro، chrono، -logie، -phobe: بعشرين جزءًا يونانيًا تفهم مئات الكلمات. | hydro, chrono, -logie, -phobe: with twenty Greek parts you can read hundreds of words.
+sum | bio- حياة، chrono- زمن، hydro- ماء. -logie علم، -phobe خوف، -cide قتل، -vore أكل. | bio- life, chrono- time, hydro- water. -logie study, -phobe fear, -cide killing, -vore eating.
+# Devant : bio-, chrono-, hydro- | في الأول | At the front
+rule | bio- حياة، géo- أرض، hydro- ماء، chrono- زمن، psycho- نفس. | bio- life, géo- earth, hydro- water, chrono- time, psycho- mind.
+rule | poly- كثير، mono- واحد، omni- كل، pseudo- كاذب، auto- ذاتي. | poly- many, mono- one, omni- all, pseudo- false, auto- self.
+- polyglotte | يتكلم لغات كثيرة | speaking many languages
+- omniprésent | حاضر في كل مكان | ever-present
+- pseudonyme | اسم مستعار | pseudonym
+- chronologique | حسب الزمن | chronological
+- déshydraté | مصاب بالجفاف | dehydrated
+> Le sucre est omniprésent dans notre alimentation. | السكر حاضر في كل مكان في غذائنا. | Sugar is everywhere in our food.
+> Classez les faits par ordre chronologique. | رتّبوا الوقائع حسب الزمن. | Put the facts in chronological order.
+? « Hydro » dans « hydravion » évoque ___. | l'eau / l'air / le temps | hydro- = ماء. | hydro- = water.
+? Une personne qui parle six langues est ___. | polyglotte / monolingue / autodidacte | poly- = كثير. | poly- = many.
+? « Chronomètre » : un appareil qui mesure ___. | le temps / la chaleur / le poids | chrono- = زمن. | chrono- = time.
+? George Sand est un ___ : son vrai nom était Aurore Dupin. | pseudonyme / synonyme / homonyme | اسم كاذب: pseudo-. | A false name: pseudo-.
+? Un texte écrit sur sa propre vie : une ___biographie. | auto / bio / photo | auto- = ذاتي. | auto- = self.
+? Qui est partout à la fois = ___ | omniprésent / omnivore / polyvalent | omni- = كل. | omni- = all.
+# Derrière : -logie, -phobe, -cide | في الآخر | At the end
+rule | -logie علم، -logue مختص، -thérapie علاج، -phobe يخاف أو يكره، -phile يحب. | -logie study, -logue expert, -thérapie treatment, -phobe fears or hates, -phile loves.
+rule | -cide قاتل، -vore آكل، -graphe كاتب، -mètre مقياس. | -cide killing, -vore eating, -graphe writing, -mètre measuring.
+- un cardiologue | طبيب قلب | a heart specialist
+- un insecticide | مبيد حشرات | an insecticide
+- claustrophobe | يخاف الأماكن المغلقة | claustrophobic
+- un carnivore | آكل لحوم | a carnivore
+- un cinéphile | محب للسينما | a film lover
+> Ma cardiologue m'a prescrit de la marche. | وصفت لي طبيبة القلب المشي. | My heart specialist prescribed walking.
+> Je suis claustrophobe : je prends l'escalier. | أخاف الأماكن المغلقة: أصعد الدرج. | I'm claustrophobic: I take the stairs.
+? Un animal qui mange de l'herbe est un ___. | herbivore / herbicide / herbier | -vore = يأكل. | -vore = eats.
+? Un produit qui tue les herbes est un ___. | herbicide / herbivore / herboriste | -cide = يقتل. | -cide = kills.
+? Il adore les livres anciens : c'est un ___. | bibliophile / bibliothèque / bibliophobe | -phile = يحب. | -phile = loves.
+? La science de l'esprit : la ___. | psychologie / psychose / psychologue | -logie = علم. | -logie = the study of.
+? Soigner par l'eau : l'___. | hydrothérapie / hydrologie / hydratation | -thérapie = علاج. | -thérapie = treatment.
+? Il a peur des étrangers, il les rejette : il est ___. | xénophobe / xénophile / claustrophobe | -phobe = يخاف أو يكره. | -phobe = fears or hates.
+
+@lesson R1 | La chambre 12 | الغرفة 12 | Room 12
+intro | شهادة ممرضة ليلية. نص قصير عن الحدود بين العلاج والحضور. | A night nurse's account: a short text on where care ends and presence begins.
+sum | قرأنا شهادة بلا أبطال، ورأينا قوة الأسلوب المتحفظ. | We read an account with no heroes and saw the strength of restraint.
+# Nuit de garde | نوبة ليلية | On night duty
+rule | النص لا يقول «حزنت». ابحث عن الأفعال والأشياء التي تقول ذلك بدلًا منه. | The text never says “I was sad”. Find the actions and objects that say it instead.
+- une perfusion | محلول وريدي | a drip
+- la veilleuse | ضوء ليلي خافت | the night light
+- un fauteuil roulant | كرسي متحرك | a wheelchair
+- s'assoupir | يغفو | to doze off
+> Trois heures du matin. Chambre 12, monsieur Albert ne dort pas. | الثالثة صباحًا. الغرفة 12، السيد ألبير لا ينام. | Three in the morning. Room 12: Monsieur Albert isn't asleep.
+> « Vous avez mal ? – Non. J'écoute. » On n'entend rien, justement. | «هل تتألم؟ – لا. أنا أستمع». لا يُسمع شيء بالضبط. | “Are you in pain?” “No. I'm listening.” There is, precisely, nothing to hear.
+> Je vérifie la perfusion, je redresse l'oreiller : les gestes qu'on m'a appris. | أتفقد المحلول وأرفع الوسادة: الحركات التي علموني إياها. | I check the drip and straighten the pillow: the things I was taught.
+> Puis je fais ce qu'on ne m'a pas appris : je m'assois. | ثم أفعل ما لم يعلموني إياه: أجلس. | Then I do what I wasn't taught: I sit down.
+> Il me parle d'un vélo rouge, d'une côte, d'un été sans fin. | يحدثني عن دراجة حمراء وعن منحدر وعن صيف بلا نهاية. | He tells me about a red bike, a hill, an endless summer.
+> Le règlement prévoit quatre minutes par chambre. J'en prends quarante. | النظام ينص على أربع دقائق لكل غرفة. وأنا آخذ أربعين. | The rules allow four minutes a room. I take forty.
+> Le lendemain, le lit est fait. Dehors, un gamin descend la côte en criant. | في اليوم التالي السرير مرتب. وفي الخارج طفل ينزل المنحدر صارخًا. | The next day the bed is made. Outside, a kid races down the hill, shouting.
+? La narratrice travaille ___. | la nuit / le matin / le week-end | Trois heures du matin. | Trois heures du matin.
+? Monsieur Albert ___. | est réveillé / souffre beaucoup / appelle au secours | monsieur Albert ne dort pas. | monsieur Albert ne dort pas.
+? Ce qu'on ne lui a pas appris, c'est à ___. | rester près du malade / vérifier la perfusion / conduire | je m'assois. | je m'assois.
+? Elle reste ___ fois plus longtemps que prévu. | dix / quatre / deux | quatre minutes … quarante. | quatre minutes … quarante.
+? « Le lit est fait » laisse comprendre que monsieur Albert ___. | est mort / est guéri / a changé d'étage | المضمر: رحل. | Unsaid: he has gone.
+? L'enfant à la fin rappelle ___. | les souvenirs d'Albert / la narratrice / le médecin | un vélo, une côte, un été. | un vélo, une côte, un été.
+# L'art de la retenue | فن التحفظ | The art of restraint
+rule | جملة قصيرة + شيء ملموس = عاطفة بلا كلمة عاطفة. | A short sentence + a concrete object = feeling without the word.
+rule | justement هنا = بالضبط هذا هو الأمر. | justement here = that's exactly the point.
+- la retenue | التحفظ | restraint
+- sans pathos | بلا مبالغة عاطفية | without melodrama
+- en dire long | يدل على الكثير | to speak volumes
+- laisser entendre | يلمّح | to imply
+> Une chaise vide en dit plus long qu'un discours. | كرسي فارغ يقول أكثر من خطاب. | An empty chair says more than a speech.
+> Elle raconte la guerre sans pathos. | تروي الحرب بلا مبالغة عاطفية. | She tells of the war without melodrama.
+? Un regard en dit parfois ___. | long / longtemps / loin | العبارة: en dire long. | The phrase: en dire long.
+? Elle raconte sa maladie sans ___. | pathos / pathologie / patience | بلا مبالغة: sans pathos. | Without melodrama: sans pathos.
+? Il a laissé ___ qu'il partait. | entendre / entendu / attendre | laisser + مصدر. | laisser + infinitive.
+? On admire la ___ de ce style : rien de trop. | retenue / retenu / rétention | التحفظ: la retenue. | Restraint: la retenue.
+? Il prévoyait dix minutes, il ___ a pris trente. | en / les / y | des minutes: en. | des minutes: en.
+
+@lesson Q1 | Révision : unité 69 | مراجعة الوحدة 69 | Review: unit 69
+intro | مراجعة الطب والأخلاق والنفي الدقيق والكلمات العلمية. | Review of medicine, ethics, subtle negatives and learned words.
+sum | راجعنا الوحدة 69. التالي: الفن والجمال، وصور البلاغة. | Unit 69 reviewed. Next: art and beauty, and figures of speech.
+words
+# Soigner les mots | نعتني بالكلمات | Caring for words
+rule | ne cesse de، ne sais que، nul ne. -logie علم، -phobe خوف، -cide قتل. | ne cesse de, ne sais que, nul ne. -logie study, -phobe fear, -cide killing.
+- mieux vaut prévenir que guérir | الوقاية خير من العلاج | prevention is better than cure
+- reprendre du poil de la bête | يستعيد عافيته | to perk up again
+- un remède de cheval | علاج قوي جدًا | kill-or-cure remedy
+- avoir une santé de fer | صحته من حديد | to have an iron constitution
+> Après une semaine au lit, il reprend du poil de la bête. | بعد أسبوع في السرير يستعيد عافيته. | After a week in bed he's perking up again.
+> Mets ton écharpe : mieux vaut prévenir que guérir. | البس وشاحك: الوقاية خير من العلاج. | Put your scarf on: prevention is better than cure.
+? Il n'y a pas le ___ doute : c'est bénin. | moindre / mineur / moins | العبارة: pas le moindre doute. | The phrase: pas le moindre doute.
+? Mieux vaut ___ que guérir. | prévenir / prévoir / parvenir | المثل: mieux vaut prévenir que guérir. | The proverb: mieux vaut prévenir que guérir.
+? Le mal est ___ : on ne peut pas l'éviter. | inéluctable / bénéfique / invasif | محتوم: inéluctable. | Can't be escaped: inéluctable.
+? Il ne cesse ___ tousser. | de / à / que | ne cesser de. | ne cesser de.
+? Un médicament sans substance active : un ___. | placebo / pronostic / dilemme | دواء وهمي: placebo. | A dummy drug: placebo.
+? Elle étudie les animaux : elle est ___. | zoologue / zoophobe / herbivore | -logue = مختص. | -logue = expert.
+? Le comité ___ trois mois de repos. | préconise / préconisent / transgresse | يوصي: préconiser. | Recommends: préconiser.
+? ___ ne peut lire dans l'avenir. | Nul / Nuls / Quelqu'un | لا أحد: nul. | No one: nul.
