@@ -849,8 +849,9 @@ await Promise.all(
         const card = await page
           ?.locator(".is-now, .sh-card")
           .first()
-          .innerText()
-          .catch(() => "");
+          .innerText({ timeout: 2000 })
+          .catch(() => page.locator("main").innerText({ timeout: 2000 }))
+          .catch(() => "a page that does not answer");
         await page
           ?.screenshot({ path: resolve(out, `${engine}-FAILED-${name}.png`) })
           .catch(() => {});
