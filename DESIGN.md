@@ -8,12 +8,23 @@ under it grow into short dashes that point away from its centre and are pushed o
 back to faint dots. Black only, never coloured. Plain WebGL, no library; it draws only while on
 screen and holds still with reduced motion.
 
-Order: «Meet», Uzywa's cube (30px, its usual idle life) and «Uzywa Ultra» on one line; the headline
+Order: «Meet», Emith and «Uzywa Ultra» on one line; the headline
 «Learn a language by speaking it.», typed in letter by letter with a caret that blinks out; then
-the cube again, large (168–264px). No buttons here: «Start learning» stays in the top bar and the
+Uzywa's cube, large (168–264px). No buttons here: «Start learning» stays in the top bar and the
 next sections. The headline is the page's only `h1`, in Google Sans Flex 450 with its own size
 scale (107/72/56/40/44/36px at >1600/≤1600/≤1024/≤767/≤425/≤360). Keep it short and plain; do not
 add a subline or a second claim.
+
+**Emith in the first line** (Dec 2026, the owner's request, in place of a small cube;
+`EmithHeroFilm.tsx`, drawn by `emith-film/plane.ts` with the board films' pen): she sits at her desk,
+and the desk's edge is drawn on the words' own line. She blows on the nose of a paper plane and throws
+it; it flies over the name, back under the line and round «Meet» with a dashed blue trail (like the
+field's marks) while she shades her eyes to look for it, lands in her bun from behind, makes her laugh
+and slides into her hand. 12 seconds, then again. 116px tall (132px above 1600, 88px on phones, 80px
+at 360 and under) with a large head and few lines, so her face and glasses read; where she is smaller
+her pen is fuller. Her place is kept from the first paint, she is fetched after the words, draws
+herself in over 1.5s, stops off the screen, and is one still picture with reduced motion. Hidden from
+screen readers. The plane never crosses a letter.
 
 ## Home introduction film (`IntroVideo`)
 

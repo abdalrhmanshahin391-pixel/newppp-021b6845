@@ -1,4 +1,4 @@
-/* The top of the home page: the dot field, Uzywa's mark and name, the typed headline, the cube. */
+/* The top of the home page: the dot field, Emith in «Meet Uzywa Ultra», the typed headline, the cube. */
 .uz-ultra {
   --ultra-ink: #121117;
   --ultra-font: "Google Sans Flex", "Figtree", Helvetica, Arial, sans-serif;
@@ -62,15 +62,16 @@
   align-items: center;
   max-width: 1440px;
   margin: 0 auto;
-  padding: clamp(128px, 16vh, 176px) 16px clamp(72px, 10vh, 120px);
+  padding: clamp(96px, 12vh, 140px) 16px clamp(72px, 10vh, 120px);
   text-align: center;
 }
 
-/* «Meet», Uzywa's mark, and the name, on one line (the mark is 30px tall). */
+/* «Meet», Emith at her desk, and the name, on one line: her desk is drawn on the words' own line. */
 .uz-ultra-lockup {
+  --emith: 132px;
   display: inline-flex;
-  align-items: center;
-  gap: 10px;
+  align-items: baseline;
+  gap: 6px;
   margin: 0;
   font-size: 32px;
   font-weight: 450;
@@ -83,29 +84,39 @@
      held animation but from the end of one that lets go. One layer, kept on purpose. */
   animation: uz-ultra-rise 0.7s cubic-bezier(0.23, 1, 0.32, 1) both;
 }
-.uz-ultra-mark {
+/* Her place is kept from the first paint. The paper plane flies out of it, round the words. */
+.uz-ultra-emith {
   display: block;
-  width: 34px;
-  height: 30px;
   flex: none;
+  width: calc(var(--emith) * 186 / 197);
+  height: var(--emith);
+  overflow: visible;
+  pointer-events: none;
+}
+@media (width <= 1600px) {
+  .uz-ultra-lockup {
+    --emith: 116px;
+  }
 }
 @media (width <= 767px) {
   .uz-ultra-lockup {
-    gap: 8px;
+    --emith: 88px;
+    gap: 4px;
     font-size: 24px;
     line-height: 22px;
     letter-spacing: -0.48px;
   }
-  .uz-ultra-mark {
-    width: 25px;
-    height: 22px;
+}
+@media (width <= 360px) {
+  .uz-ultra-lockup {
+    --emith: 80px;
   }
 }
 
 /* The headline, typed in. Its weight and settings come from the reference too. */
 .uz-ultra .uz-ultra-title {
   max-width: 15ch;
-  margin: clamp(40px, 6vh, 64px) 0 0;
+  margin: clamp(36px, 5vh, 56px) 0 0;
   font-family: var(--ultra-font);
   font-size: var(--ultra-size);
   font-weight: 450;
