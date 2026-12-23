@@ -603,6 +603,9 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+[dir="rtl"] .sh-kept b {
+  text-align: right;
+}
 .sh-kept small {
   color: var(--sh-muted);
   font-size: 14.5px;

@@ -48,9 +48,7 @@ export function KeptSets({
         {sets.map((set) => (
           <li key={set.id}>
             <button type="button" onClick={() => onOpen(set.id)}>
-              <b>
-                <bdi>{set.name}</bdi>
-              </b>
+              <b dir="auto">{set.name}</b>
               <small>
                 {set.finished === set.of
                   ? t("All sessions finished", "خلصت كل الجلسات")
