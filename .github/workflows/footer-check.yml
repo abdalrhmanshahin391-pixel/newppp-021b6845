@@ -7,8 +7,6 @@ on:
       - "src/components/rita/emith-film/**"
       - "scripts/check-footer.mjs"
       - ".github/workflows/footer-check.yml"
-  push:
-    branches: ["claude/footer-emith-scene-k2nin4"]
   workflow_dispatch:
 permissions:
   contents: read
