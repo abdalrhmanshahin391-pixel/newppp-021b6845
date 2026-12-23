@@ -198,12 +198,19 @@ export function hurryClip(text: string, lang: VoiceLang): void {
   letGo(line.findIndex((one) => one.name === wanted));
 }
 
-/** The text in the free voice, made on this device; null while the voice is not on it. */
-export async function makeClip(text: string, lang: VoiceLang): Promise<MadeClip | null> {
+/**
+ * The text in the free voice, made on this device; null while the voice is not on it. `bring`:
+ * then it is sent for.
+ */
+export async function makeClip(
+  text: string,
+  lang: VoiceLang,
+  bring = true,
+): Promise<MadeClip | null> {
   const before = await kept(text, lang);
   if (before) return before;
   if (open[lang] !== "ready") {
-    bringVoice(lang);
+    if (bring) bringVoice(lang);
     return null;
   }
   if (busy) {

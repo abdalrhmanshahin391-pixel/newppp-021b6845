@@ -1,4 +1,5 @@
-// The shadowing page (/shadowing) and the Repeat game (/repeat), offline: the real pages with a
+// The shadowing page (/shadowing), the Repeat game (/repeat) and a lesson's words stop (/words),
+// which speak in the same voice, offline: the real pages with a
 // learner's flashcards in storage (one subject of 520), a pretend speech recogniser that "hears"
 // whatever each step needs, and one real clip in place of all of them. Sign-in and the header are
 // fixtures; nothing reaches the network. The pages run under an iPad's rules: a player or the
@@ -26,14 +27,16 @@ import React from 'react';
 import {createRoot} from 'react-dom/client';
 import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@tanstack/react-router';
 import {ShadowingPage} from './src/components/shadowing/ShadowingPage';
+import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {RepeatPage} from './src/components/repeat/RepeatPage';
+import {PathWordsPage} from './src/components/rita-lessons/words-page/PathWordsPage';
 import {setLanguageScope} from './src/lib/language-scope';
 setLanguageScope({active:'de',legacy:'de'});
 const rootRoute=createRootRoute({component:()=> <Outlet/>});
 const page=(path,component)=>createRoute({getParentRoute:()=>rootRoute,path,component});
 const Shadow=()=>{const q=new URLSearchParams(location.search);return <ShadowingPage subject={q.get('subject')??undefined} sub={q.get('sub')??undefined}/>};
-const router=createRouter({routeTree:rootRoute.addChildren([page('/shadowing',Shadow),page('/repeat',RepeatPage),page('/study',()=><h1>Flashcards</h1>),page('/games',()=><h1>Games</h1>)])});
-createRoot(document.getElementById('app')).render(<RouterProvider router={router}/>);
+const router=createRouter({routeTree:rootRoute.addChildren([page('/shadowing',Shadow),page('/repeat',RepeatPage),page('/words',()=><PathWordsPage itemId="stop"/>),page('/study',()=><h1>Flashcards</h1>),page('/games',()=><h1>Games</h1>)])});
+createRoot(document.getElementById('app')).render(<QueryClientProvider client={new QueryClient()}><RouterProvider router={router}/></QueryClientProvider>);
 `;
 const FIXTURES = {
   "react-i18next": `export function useTranslation(){return {i18n:{language:window.__ui,changeLanguage(){}},t:k=>k}}`,
@@ -41,7 +44,7 @@ const FIXTURES = {
   SiteHeader: `import React from 'react';export function SiteHeader(){return React.createElement('header',{style:{background:'#fff',color:'#111',height:64,display:'flex',alignItems:'center',padding:'0 24px'}},React.createElement('strong',{style:{letterSpacing:'.32em',fontSize:15}},'UZYWA'))}`,
   LessonCardSave: `export function LessonCardSave(){return null}`,
   maker: `export function hurryClip(){}
-export async function makeClip(){return window.__maker?window.__maker():null}
+export async function makeClip(text,lang,bring){if(bring!==false)window.__bring=true;return null}
 export function bringVoice(){}
 export function watchDownload(tell){window.__download=tell;tell(null);return ()=>{}}`,
   config: `export function getSupabasePublicConfig(){return {url:location.origin+'/store',publishableKey:'x'}}`,
@@ -82,7 +85,9 @@ const bundle = await build({
           }),
         );
         b.onLoad({ filter: /.*/, namespace: "supabase" }, () => ({
-          contents: `export const supabase={auth:{getSession:async()=>({data:{session:null}}),onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}})}};export async function getLegacySupabase(){return supabase}`,
+          contents: `const row=t=>t==='rita_path_items'?{title:'W1',language:window.__stop.language}:t==='rita_path_words'?{words:window.__stop.words,sentences:[],exercises:['reverse'],version:'v1'}:null;
+const chain=t=>{const c=new Proxy({},{get:(_,k)=>k==='then'?undefined:k==='maybeSingle'?async()=>({data:row(t),error:null}):()=>c});return c};
+export const supabase={from:chain,auth:{getSession:async()=>({data:{session:null}}),onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}})}};export async function getLegacySupabase(){return supabase}`,
         }));
       },
     },
@@ -100,6 +105,7 @@ for (const file of [
   "src/components/shadowing/ShadowPicker.tsx",
   "src/components/shadowing/ListenPlayer.tsx",
   "src/components/repeat/RepeatPage.tsx",
+  "src/components/rita-lessons/words-page/PathWordsPage.tsx",
 ])
   for (const token of (await readFile(resolve(root, file), "utf8")).match(/[\w!:/.[\]#%(),+-]+/g) ??
     [])
@@ -172,7 +178,34 @@ const BOARD = [
   ],
 ];
 const ALL = 520 + 154 + 33 + 3;
+// A words stop of a German lesson, with one word that nobody recorded, and one of a French lesson.
+const word = (id, article, text, meaning, example) => ({
+  id: `word-${id}`,
+  word: text,
+  article,
+  meaning,
+  example,
+  example_ar: "مثال",
+  emoji: "",
+  audio: `words/0b6c1f7e-6f0a-4c39-9a64-5f3f3c1e2a10/word-${id}-w-abc.mp3`,
+});
+const STOPS = {
+  de: [
+    word(1, "der", "Hund", "كلب", "Der Hund schläft."),
+    word(2, "die", "Katze", "قطة", "Die Katze trinkt Milch."),
+    word(3, "das", "Quietschding", "لعبة", "Das Quietschding ist neu."),
+    word(4, null, "laufen", "يركض", "Wir laufen nach Hause."),
+  ],
+  fr: [
+    word(5, "le", "chien", "كلب", "Le chien dort."),
+    word(6, "la", "maison", "بيت", "La maison est grande."),
+    word(7, null, "manger", "ياكل", "Je veux manger."),
+  ],
+};
 const SAID = [
+  ...STOPS.de
+    .filter((one) => one.id !== "word-3")
+    .flatMap((one) => [[one.article, one.word].filter(Boolean).join(" "), one.example]),
   "Die Straße ist schön.",
   "Nach der Brücke ist die Kirche.",
   ...BOARD.flatMap(([, , cards]) => cards.map((card) => card.front)),
@@ -229,7 +262,8 @@ if (process.argv.includes("--serve")) {
   await new Promise(() => {});
 }
 
-function seed({ board, options }) {
+function seed({ board, stops, options }) {
+  window.__stop = { language: options.stop ?? "de", words: stops[options.stop ?? "de"] };
   const scoped = (key) => key.replace("rita_", "rita_@de_");
   const slug = (s) => s.trim().toLowerCase().replace(/\s+/g, "-");
   if (!localStorage.getItem("uzywa_active_language")) {
@@ -371,7 +405,7 @@ async function open(path, [width, height], options = {}) {
     if (!r.url().startsWith(origin) && !/^(data|blob):/.test(r.url()))
       errors.push("remote " + r.url());
   });
-  await page.addInitScript(seed, { board: BOARD, options });
+  await page.addInitScript(seed, { board: BOARD, stops: STOPS, options });
   await page.goto(origin + path);
   return { page, errors, close: () => context.close() };
 }
@@ -516,34 +550,46 @@ async function session(size, ui) {
   assert.equal(await count(page), 120, "what the flashcards page sent is ticked");
   await page.locator(".sh-panel .sh-row button").last().click();
   await page.locator(".sh-size button").first().click();
-  await page.evaluate(() => (window.__heard = "einen schönen tag noch"));
+  // What the learner says to each card, known before the card comes; anything else is silence.
+  await page.evaluate(() => {
+    window.__say = {
+      "Einen schönen Tag noch!": "einen schönen tag noch",
+      "Die Straße ist schön.": "die straße ist schon",
+      "Der Zug hat zehn Minuten Verspätung.": "der zug hat zehn",
+      "Nach der Brücke ist die Kirche.": "nach der brucke ist die kirche",
+      "Können Sie das bitte wiederholen?": "können sie das bitte wiederholen",
+    };
+    window.__heard = () =>
+      window.__say[document.querySelector(".sh-line").getAttribute("aria-label")] ?? "";
+  });
   await page.locator(".sh-act .sh-go").last().click();
   await until(page, "speaking");
   const before = await places(page);
   const still = async (when) =>
-    assert.equal(String(await places(page)), String(before), `nothing moved: ${when}: ${before} became ${await places(page)}`);
+    assert.equal(
+      String(await places(page)),
+      String(before),
+      `nothing moved: ${when}: ${before} became ${await places(page)}`,
+    );
   await shot(page, `${name}-listen`);
   await until(page, "right");
   await still("right");
   await shot(page, `${name}-right`);
 
-  await page.evaluate(() => (window.__heard = "die straße ist schon"));
   await until(page, "judged");
   assert.match(await page.locator(".sh-line span[data-look=near]").innerText(), /schön/);
   assert.match(await page.locator(".sh-help").innerText(), /schon/);
   await still("close");
   await shot(page, `${name}-close`);
   // Tried again and right: it comes back tomorrow.
-  await page.evaluate(() => (window.__heard = "die straße ist schön"));
+  await page.evaluate(() => (window.__say["Die Straße ist schön."] = "die straße ist schön"));
   await press(page, "جرّب", "Try again").click();
   await until(page, "right");
 
-  await page.evaluate(() => (window.__heard = "der zug hat zehn"));
   await until(page, "judged");
   assert.equal(await page.locator(".sh-line span[data-look=miss]").count(), 2);
   await still("missing");
   await shot(page, `${name}-missing`);
-  await page.evaluate(() => (window.__heard = ""));
   const next = press(page, "الكرت اللي بعده", "Next card");
   await next.click();
 
@@ -551,7 +597,6 @@ async function session(size, ui) {
   await until(page, "judged");
   await still("silent");
   await shot(page, `${name}-silent`);
-  await page.evaluate(() => (window.__heard = "nach der brucke ist die kirche"));
   await next.click();
   await until(page, "judged");
   await page.locator(".sh-mine").click();
@@ -561,7 +606,6 @@ async function session(size, ui) {
   assert.equal(await page.evaluate(() => window.__played.at(-1).pace), 0.75, "slow");
   await press(page, "إيقاف", "Pause").click();
   await until(page, "paused");
-  await page.evaluate(() => (window.__heard = "können sie das bitte wiederholen"));
   await press(page, "جرّب", "Try again").click();
   await until(page, "right");
 
@@ -574,8 +618,12 @@ async function session(size, ui) {
   // Right first time twice (10, 10), later (11), wrong (01), "I said it right" (10); unheard: none.
   assert.deepEqual(kinds, ["01", "10", "10", "10", "11"], "what was saved");
 
-  // The rest are skipped unheard; the wrong one comes once more at the end.
-  await page.evaluate(() => (window.__heard = ""));
+  // The rest are skipped unheard; the wrong one comes once more at the end, and is said right.
+  await page.evaluate(
+    () =>
+      (window.__say["Der Zug hat zehn Minuten Verspätung."] =
+        "der zug hat zehn minuten verspätung"),
+  );
   for (let i = 0; i < 20 && !(await page.locator(".sh-end").count()); i += 1) {
     if (
       await page
@@ -583,7 +631,6 @@ async function session(size, ui) {
         .filter({ hasText: ar ? "مرة ثانية" : "Once more" })
         .count()
     ) {
-      await page.evaluate(() => (window.__heard = "der zug hat zehn minuten verspätung"));
       await still("once more");
       await until(page, "right");
       break;
@@ -637,12 +684,14 @@ async function deviceVoice() {
   await page.route("**/api/voice/**", (route) => route.fulfill({ status: 502, body: "" }));
   await page.locator(".sh-one[aria-checked=true]").first().waitFor();
   await page.locator(".sh-panel .sh-row button").last().click();
-  await page.evaluate(() => (window.__heard = "i understand the philosopher is socrates"));
+  // Said back rightly, whichever card is on.
+  await page.evaluate(
+    () => (window.__heard = () => document.querySelector(".sh-line").getAttribute("aria-label")),
+  );
   await page.locator(".sh-act .sh-go").last().click();
   await page.locator(".sh-aside").waitFor({ timeout: 15000 });
   await shot(page, "ipad-ar-device-voice");
   await until(page, "right"); // heard and judged in English
-  await page.evaluate(() => (window.__heard = "die freiheit"));
   await page.locator(".sh-count", { hasText: "2/3" }).waitFor();
   await until(page, "right");
   const spoken = await page.evaluate(() => window.__spoken);
@@ -672,6 +721,55 @@ async function refused() {
     await noRuleBroken(page, errors, "refused");
     await close();
   }
+}
+
+/** A lesson's words stop: the free voice says each word, from the learner's own tap on. */
+async function wordsStop(size, ui) {
+  const { page, errors, close } = await open(`/words?ui=${ui}`, SIZES[size]);
+  const name = `words-${size}-${ui}`;
+  const heard = () =>
+    page.evaluate(() => window.__played.filter((one) => one.reached > 0.4).map((one) => one.pace));
+  const sounds = async (n, what) => {
+    await page
+      .waitForFunction(
+        (want) => window.__played.filter((one) => one.reached > 0.4).length >= want,
+        n,
+        {
+          timeout: 8000,
+        },
+      )
+      .catch(() => assert.fail(`${what}: ${n} sounds expected`));
+  };
+  const next = page.locator("footer .pqp-btn-dark, .pqp-foot .pqp-btn-dark, .pqp-btn-dark").last();
+  await page.locator(".pwp-say").first().waitFor();
+  await page.locator(".pwp-say").first().click();
+  await sounds(1, "the speaker");
+  await page.locator(".pwp-say-slow").first().click();
+  await sounds(2, "slowly");
+  assert.equal((await heard()).at(-1), 0.75);
+  await shot(page, name);
+  await next.click();
+  await sounds(3, "the next card, by itself");
+  // Nobody recorded the third word: the device's voice says it, in German, and nothing is sent for.
+  await next.click();
+  await page.waitForFunction(() => window.__spoken.some((one) => /Quietschding/.test(one.text)));
+  const spoken = await page.evaluate(() => window.__spoken);
+  assert.ok(spoken.every((one) => one.lang === "de-DE" && /Quietschding/.test(one.text)));
+  assert.equal(await page.evaluate(() => window.__bring), undefined, "no 115 MB for a lesson");
+  await noRuleBroken(page, errors, name);
+  await close();
+}
+
+/** A French stop: the free voice does not speak it, so the browser does, as before. */
+async function frenchStop() {
+  const { page, errors, close } = await open("/words?ui=ar", SIZES.phone, { stop: "fr" });
+  await page.locator(".pwp-say").first().click();
+  await page.waitForFunction(() => window.__spoken.some((one) => one.text === "le chien"));
+  const spoken = await page.evaluate(() => window.__spoken);
+  assert.ok(spoken.every((one) => one.lang === "fr-FR"));
+  assert.equal(await page.evaluate(() => window.__bring), undefined);
+  await noRuleBroken(page, errors, "French");
+  await close();
 }
 
 async function repeat(size, ui) {
@@ -722,15 +820,22 @@ const jobs = {
   "laptop-en": () => session("laptop", "en"),
   "phone-en": () => session("phone", "en"),
   others,
+  "words-ipad": () => wordsStop("ipad", "en"),
+  "words-upright": () => wordsStop("upright", "ar"),
+  "words-phone": () => wordsStop("phone", "ar"),
+  "words-laptop": () => wordsStop("laptop", "en"),
+  "words-french": frenchStop,
   "repeat-ipad": () => repeat("ipad", "en"),
   "repeat-phone": () => repeat("phone", "ar"),
   "repeat-laptop": () => repeat("laptop", "ar"),
 };
 const failures = [];
+const waiting = Object.entries(jobs).filter(([name]) => !only || only.includes(name));
+// A few at a time: on a crowded machine a page answers later than a learner ever would.
 await Promise.all(
-  Object.entries(jobs)
-    .filter(([name]) => !only || only.includes(name))
-    .map(async ([name, job]) => {
+  Array.from({ length: 6 }, async () => {
+    for (let next = waiting.shift(); next; next = waiting.shift()) {
+      const [name, job] = next;
       try {
         current = name;
         await job();
@@ -744,8 +849,9 @@ await Promise.all(
         const card = await page
           ?.locator(".is-now, .sh-card")
           .first()
-          .innerText()
-          .catch(() => "");
+          .innerText({ timeout: 2000 })
+          .catch(() => page.locator("main").innerText({ timeout: 2000 }))
+          .catch(() => "a page that does not answer");
         await page
           ?.screenshot({ path: resolve(out, `${engine}-FAILED-${name}.png`) })
           .catch(() => {});
@@ -753,7 +859,8 @@ await Promise.all(
         console.log("  errors:", page?.errors);
         console.log("FAILED", name, String(error?.message ?? error).slice(0, 900));
       }
-    }),
+    }
+  }),
 );
 const paid = asked.filter((path) => path.startsWith("PAID"));
 if (paid.length) {

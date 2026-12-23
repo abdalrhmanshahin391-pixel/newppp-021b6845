@@ -7,7 +7,7 @@ import {
   repeatSounds,
   type Hearing,
 } from "@/components/repeat/repeat-voice";
-import { wakeAudio } from "@/lib/voice/audio";
+import { restAudio, wakeAudio } from "@/lib/voice/audio";
 import { prepareVoice, sayText, SLOW, type SaidBy } from "@/lib/voice/free-voice";
 import { watchDownload } from "@/lib/voice/maker";
 import type { ShadowItem } from "@/lib/shadowing/cards";
@@ -43,7 +43,10 @@ export function useStage() {
   useEffect(() => {
     window.scrollTo({ top: 0 });
     document.documentElement.classList.add("sh-open");
-    return () => document.documentElement.classList.remove("sh-open");
+    return () => {
+      document.documentElement.classList.remove("sh-open");
+      restAudio();
+    };
   }, []);
 }
 

@@ -7,6 +7,7 @@ on:
       - "src/lib/shadowing/**"
       - "src/lib/voice/**"
       - "src/lib/repeat/**"
+      - "src/components/rita-lessons/words-page/**"
       - "src/routes/shadowing.tsx"
       - "public/voice-engine/**"
       - "scripts/check-shadowing.mjs"

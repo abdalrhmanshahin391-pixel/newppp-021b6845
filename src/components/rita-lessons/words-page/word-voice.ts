@@ -1,44 +1,22 @@
-// The voice of a words stop: each word's recorded MP3 (made once by the admin, in the public
-// word-audio bucket) decoded into the page's sound and played at once on a tap or when a card
-// shows. Before a file is ready, or for a language without a studio voice, the browser speaks.
-import { getSupabasePublicConfig } from "@/integrations/supabase/config";
-import { decodeClip, leadingSilence, playClip, soundOn } from "@/components/rita-study/tech-sound";
-import { WORDS_AUDIO_BUCKET } from "@/lib/path-words";
+// The voice of a words stop: the site's free voice (Thorsten for German, Heart for English), the
+// same one as the shadowing page. Every lesson's words are recorded in it already, so an admin
+// records nothing. A language it does not speak is said by the browser.
+import { soundOn } from "@/components/rita-study/tech-sound";
+import type { ShadowLang } from "@/lib/shadowing/cards";
+import { restAudio, wakeAudio } from "@/lib/voice/audio";
+import { prepareVoice, sayText, SLOW } from "@/lib/voice/free-voice";
 
-const decoded = new Map<string, Promise<AudioBuffer | null>>();
-const ready = new Map<string, { buffer: AudioBuffer; from: number }>();
+/** The free voice's name for a lesson's language, or null when it does not speak it. */
+export const freeVoiceOf = (language: string): ShadowLang | null =>
+  language === "de" || language === "en" ? language : null;
 
-export function wordAudioUrl(path: string): string {
-  const { url } = getSupabasePublicConfig();
-  return `${url}/storage/v1/object/public/${WORDS_AUDIO_BUCKET}/${path
-    .split("/")
-    .map(encodeURIComponent)
-    .join("/")}`;
+/** Starts getting a text's voice ready (call for the next words while this one shows). */
+export function prepareWord(text: string, language: string): void {
+  const lang = freeVoiceOf(language);
+  if (lang && text) void prepareVoice(text, lang, { bring: false });
 }
 
-/** Starts fetching and decoding a file (call for the next words while this one shows). */
-export function prepareWordAudio(path: string): Promise<AudioBuffer | null> {
-  if (!path) return Promise.resolve(null);
-  let job = decoded.get(path);
-  if (!job) {
-    job = fetch(wordAudioUrl(path))
-      .then((response) => (response.ok ? response.arrayBuffer() : null))
-      .then((data) => (data ? decodeClip(data) : null))
-      .then((buffer) => {
-        if (buffer) ready.set(path, { buffer, from: leadingSilence(buffer) });
-        else decoded.delete(path);
-        return buffer;
-      })
-      .catch(() => {
-        decoded.delete(path);
-        return null;
-      });
-    decoded.set(path, job);
-  }
-  return job;
-}
-
-const SPEECH_TAG: Record<string, string> = { en: "en-US", de: "de-DE", fr: "fr-FR" };
+const SPEECH_TAG: Record<string, string> = { fr: "fr-FR" };
 
 function browserSay(text: string, language: string, slow: boolean) {
   if (typeof window === "undefined" || !("speechSynthesis" in window) || !text) return;
@@ -55,54 +33,33 @@ function browserSay(text: string, language: string, slow: boolean) {
   synth.speak(utterance);
 }
 
-let element: HTMLAudioElement | null = null;
+let saying: AbortController | null = null;
 
 /**
  * Says a word or sentence. `asked`: the learner tapped the speaker, so it plays even with the
- * page's sounds off (through an audio element, which the tap allows). A card showing by itself
- * plays only with sounds on, and only if the file is already decoded or comes within a moment.
+ * page's sounds off. A card showing by itself plays only with sounds on.
  */
 export async function sayWord(
-  path: string,
   text: string,
   language: string,
   { asked = false, slow = false }: { asked?: boolean; slow?: boolean } = {},
 ): Promise<void> {
-  if (!asked && !soundOn()) return;
-  if (asked && !soundOn()) {
-    if (path) {
-      element?.pause();
-      element = new Audio(wordAudioUrl(path));
-      try {
-        await element.play();
-        return;
-      } catch {
-        /* fall back to the browser voice */
-      }
-    }
+  if (!text || (!asked && !soundOn())) return;
+  if (asked) wakeAudio(); // inside the tap, before anything waits
+  const lang = freeVoiceOf(language);
+  if (!lang) {
     browserSay(text, language, slow);
     return;
   }
-  const kept = path ? ready.get(path) : undefined;
-  if (kept) {
-    if (typeof window !== "undefined") window.speechSynthesis?.cancel();
-    playClip(kept.buffer, 0.95, kept.from);
-    return;
-  }
-  if (path) {
-    const asked_at = performance.now();
-    const buffer = await prepareWordAudio(path);
-    const late = performance.now() - asked_at > (asked ? 4_000 : 900);
-    if (buffer && !late) {
-      playClip(buffer, 0.95, ready.get(path)?.from ?? 0);
-      return;
-    }
-    if (buffer) return;
-  }
-  browserSay(text, language, slow);
+  saying?.abort();
+  saying = new AbortController();
+  await sayText(text, lang, { signal: saying.signal, pace: slow ? SLOW : 1, bring: false });
 }
 
+/** Stops the voice, and gives the sound back so that the microphone may open. */
 export function stopWordVoice() {
-  element?.pause();
+  saying?.abort();
+  saying = null;
   if (typeof window !== "undefined") window.speechSynthesis?.cancel();
+  restAudio();
 }
