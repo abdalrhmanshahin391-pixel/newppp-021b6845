@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
+import type { OrbMode } from "@/components/rita-live/orb-dynamics";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import {
   basePixelRatio,
@@ -93,7 +94,7 @@ function compile(gl: WebGLRenderingContext, type: number, source: string) {
 /**
  * The top of the home page: a quiet field of black marks with a soft ring that follows the
  * pointer (or drifts on its own) and lifts the marks under it into dashes; «Meet Uzywa Ultra» with
- * Emith at her desk between the words; the headline typed in letter by letter; and Uzywa's cube,
+ * Emith between the words, who drops in on the cube now and then; the headline typed in letter by letter; and Uzywa's cube,
  * large, below it.
  *
  * The field is plain WebGL (no library), draws only while on screen, and holds still with reduced
@@ -103,6 +104,9 @@ export function UltraHero() {
   const section = useRef<HTMLElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const levels = useRef({ input: 0, output: 0 });
+  const place = useRef<HTMLSpanElement>(null);
+  const cube = useRef<HTMLDivElement>(null);
+  const [mode, setMode] = useState<OrbMode>("idle");
   const [moving, setMoving] = useState(true);
 
   useEffect(() => {
@@ -285,7 +289,7 @@ export function UltraHero() {
       <div className="uz-ultra-inner">
         <p className="uz-ultra-lockup">
           <span>Meet</span>
-          <EmithHeroFilm active={moving} />
+          <span ref={place} className="uz-ultra-place" aria-hidden="true" />
           <span>Uzywa Ultra</span>
         </p>
         <h1 id="uz-ultra-title" className="uz-ultra-title">
@@ -308,9 +312,10 @@ export function UltraHero() {
             ))}
           </span>
         </h1>
-        <div className="uz-ultra-cube">
-          <RitaCube levelsRef={levels} mode="idle" label="Uzywa" active={moving} />
+        <div ref={cube} className="uz-ultra-cube">
+          <RitaCube levelsRef={levels} mode={mode} label="Uzywa" active={moving} />
         </div>
+        <EmithHeroFilm active={moving} place={place} cube={cube} levels={levels} onMode={setMode} />
       </div>
     </section>
   );
