@@ -20,8 +20,10 @@ jobs:
       - run: |
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit
           mkdir -p experiments
-          for i in 1 2 3 4 5 6; do echo "alone $i"; ONLY=refused timeout 100 node scripts/check-shadowing.mjs 2>&1 | grep -v "^ok [a-z]*-" ; done > experiments/refused.txt 2>&1 || true
-          for i in 1 2 3; do echo "crowd $i"; ONLY=refused,words-ipad,words-phone,words-laptop,words-upright,repeat-ipad timeout 100 node scripts/check-shadowing.mjs 2>&1; done >> experiments/refused.txt 2>&1 || true
+          for i in 1 2 3 4 5 6; do echo "alone $i"; ONLY=refused timeout 60 node scripts/check-refused-tmp.mjs 2>&1; done > experiments/refused.txt 2>&1 || true
+          git fetch -q origin main && git checkout -q FETCH_HEAD -- src scripts/check-shadowing.mjs
+          for i in 1 2 3 4 5 6; do echo "main $i"; ONLY=refused timeout 60 node scripts/check-shadowing.mjs 2>&1; done >> experiments/refused.txt 2>&1 || true
+          git reset -q; git checkout -q -- src scripts
           cp output/shadowing/*FAILED* experiments/ || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
