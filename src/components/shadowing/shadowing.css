@@ -648,6 +648,9 @@
 [dir="rtl"] .sh-kept b {
   text-align: right;
 }
+[dir="ltr"] .sh-kept b {
+  text-align: left;
+}
 .sh-kept small {
   color: var(--sh-muted);
   font-size: 14.5px;
