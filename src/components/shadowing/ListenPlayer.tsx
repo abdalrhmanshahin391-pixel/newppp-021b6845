@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Pause, Play, Repeat, Shuffle, SkipBack, SkipForward, X } from "lucide-react";
 import type { ShadowItem } from "@/lib/shadowing/cards";
-import { shuffled } from "@/lib/shadowing/progress";
+import { shuffled, type Marks } from "@/lib/shadowing/progress";
+import { isTicked } from "@/lib/shadowing/sets";
 import { playQuiet, wakeAudio } from "@/lib/voice/audio";
 import { prepareVoice, sayText } from "@/lib/voice/free-voice";
 import { useStage } from "./ShadowSession";
+import { TickMark } from "./ShadowSets";
 
 export type QueueItem = ShadowItem & {
   /** The subject and sub-subject it comes from. */
@@ -47,11 +49,18 @@ export function ListenPlayer({
   lang,
   scope,
   items,
+  marks,
+  onTick,
+  onEnded,
   onQuit,
 }: {
   lang: "en" | "ar";
   scope: string;
   items: QueueItem[];
+  marks: Marks;
+  onTick: (item: ShadowItem, on: boolean) => void;
+  /** Told when the last card was heard; `more` when it starts over by itself. */
+  onEnded?: (more: boolean) => void;
   onQuit: () => void;
 }) {
   const t = (en: string, ar: string) => (lang === "ar" ? ar : en);
@@ -74,6 +83,8 @@ export function ListenPlayer({
   // What the running loop reads, so a change never has to start it over.
   const now = useRef({ queue, at, how });
   now.current = { queue, at, how };
+  const ended = useRef(onEnded);
+  ended.current = onEnded;
   const run = useRef<AbortController | null>(null);
 
   const stop = useCallback(() => {
@@ -127,8 +138,10 @@ export function ListenPlayer({
             stop();
             setAt(0);
             write(PLACE, { scope, key: "" });
+            ended.current?.(false);
             return;
           }
+          ended.current?.(true);
           n = 0;
         }
       }
@@ -270,7 +283,15 @@ export function ListenPlayer({
             {item.meaning && <p className="sh-meaning">{item.meaning}</p>}
           </div>
         </div>
-        <Queue queue={queue} at={at} label={t("All the cards", "كل الكروت")} onPick={go} />
+        <Queue
+          queue={queue}
+          at={at}
+          marks={marks}
+          label={t("All the cards", "كل الكروت")}
+          tick={t("I know it", "بعرفه")}
+          onPick={go}
+          onTick={onTick}
+        />
       </div>
 
       <footer className="sh-dock">
@@ -369,13 +390,19 @@ export function ListenPlayer({
 function Queue({
   queue,
   at,
+  marks,
   label,
+  tick,
   onPick,
+  onTick,
 }: {
   queue: QueueItem[];
   at: number;
+  marks: Marks;
   label: string;
+  tick: string;
   onPick: (at: number) => void;
+  onTick: (item: ShadowItem, on: boolean) => void;
 }) {
   const box = useRef<HTMLDivElement>(null);
   const [view, setView] = useState({ top: 0, height: 700 });
@@ -409,18 +436,27 @@ function Queue({
         {queue.slice(first, last).map((item, i) => {
           const n = first + i;
           return (
-            <li key={n} style={{ transform: `translateY(${n * ROW}px)`, height: ROW }}>
-              <button
-                type="button"
-                aria-current={n === at || undefined}
-                onClick={() => onPick(n)}
-                dir="ltr"
-              >
+            <li
+              key={n}
+              dir="ltr"
+              data-now={n === at || undefined}
+              style={{ transform: `translateY(${n * ROW}px)`, height: ROW }}
+            >
+              <button type="button" aria-current={n === at || undefined} onClick={() => onPick(n)}>
                 <small>{n + 1}</small>
                 <span>
                   <b lang={item.lang}>{item.text}</b>
                   {item.meaning && <bdi>{item.meaning}</bdi>}
                 </span>
+              </button>
+              <button
+                type="button"
+                role="checkbox"
+                aria-checked={isTicked(marks[item.key])}
+                aria-label={`${tick}: ${item.text}`}
+                onClick={() => onTick(item, !isTicked(marks[item.key]))}
+              >
+                <TickMark />
               </button>
             </li>
           );

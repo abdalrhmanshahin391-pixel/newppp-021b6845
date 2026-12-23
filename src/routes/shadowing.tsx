@@ -4,8 +4,8 @@ import { ShadowingPage } from "@/components/shadowing/ShadowingPage";
 import { RequireSignIn } from "@/components/study/RequireSignIn";
 import { siteUrl } from "@/lib/site";
 
-/** `subject` and `sub`: where the flashcards page sent the learner from. */
-type ShadowingSearch = { subject?: string; sub?: string };
+/** `subject` and `sub`: where the flashcards page sent the learner from. `set`: the open set of sessions. */
+type ShadowingSearch = { subject?: string; sub?: string; set?: string };
 const name = (value: unknown) =>
   (typeof value === "string" || typeof value === "number") && String(value).trim()
     ? String(value).slice(0, 200)
@@ -15,6 +15,7 @@ export const Route = createFileRoute("/shadowing")({
   validateSearch: (search: Record<string, unknown>): ShadowingSearch => ({
     subject: name(search.subject),
     sub: name(search.sub),
+    set: name(search.set),
   }),
   head: () => ({
     meta: [
@@ -32,11 +33,11 @@ export const Route = createFileRoute("/shadowing")({
 });
 
 function Page() {
-  const { subject, sub } = Route.useSearch();
+  const { subject, sub, set } = Route.useSearch();
   return (
     <RequireSignIn>
       <LanguageGate>
-        <ShadowingPage subject={subject} sub={sub} />
+        <ShadowingPage subject={subject} sub={sub} set={set} />
       </LanguageGate>
     </RequireSignIn>
   );

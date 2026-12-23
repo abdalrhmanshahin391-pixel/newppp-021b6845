@@ -21,6 +21,22 @@ import {
   type Marks,
 } from "./progress.ts";
 import { clipWords } from "./clip.ts";
+import {
+  BY_HAND,
+  finish,
+  HEARD,
+  isFinished,
+  isSet,
+  keep,
+  KEPT,
+  newSet,
+  nextOf,
+  SAID,
+  sessionsOf,
+  shortKey,
+  tickedIn,
+  withNew,
+} from "./sets.ts";
 
 const states = (text: string, heard: string, lang: "de" | "en" = "de") => {
   const judged = judge(text, heard, lang);
@@ -236,4 +252,61 @@ test("each card is said in its own language, whatever the deck's name says", () 
   ] as const)
     assert.equal(languageOf(line), lang, line);
   assert.equal(shadowItem({ front: "Restaurant", back: "مطعم" }, "en")?.lang, "en");
+});
+
+const boardOf = (items: { key: string }[]) => new Map(items.map((i) => [shortKey(i.key), i]));
+
+test("a big pick becomes sessions of thirty in the board's order, and no card is left out", () => {
+  const items = many(520);
+  const sessions = sessionsOf(newSet("s1", "mix", ["Home"], items, 1), boardOf(items));
+  assert.equal(sessions.length, 18);
+  assert.deepEqual(
+    sessions.flatMap((one) => one.items.map((i) => i.key)),
+    items.map((i) => i.key),
+  );
+  assert.equal(sessions.at(-1)?.items.length, 10);
+});
+
+test("a finished session stays finished, the next one is offered, and it can be opened again", () => {
+  const items = many(70);
+  let set = finish(newSet("s1", "mix", [], items, 1), 0, HEARD);
+  const all = () => sessionsOf(set, boardOf(items));
+  assert.equal(nextOf(all(), {})?.n, 1);
+  set = finish(finish(set, 0, SAID), 0, HEARD);
+  assert.equal(all()[0].how, HEARD | SAID, "both ways are remembered");
+  set = finish(set, 0, HEARD | SAID | BY_HAND, false);
+  assert.equal(nextOf(all(), {})?.n, 0);
+  // Every card ticked finishes a session too; one that went wrong since takes its tick back.
+  const marks: Marks = Object.fromEntries(items.slice(0, 30).map((i) => [i.key, [1, 5, 0]]));
+  assert.ok(isFinished(all()[0], marks));
+  marks.k3 = [0, 5, 1];
+  assert.equal(tickedIn(all()[0].items, marks), 29);
+  assert.ok(!isFinished(all()[0], marks));
+});
+
+test("cards added later join at the end and open their session; deleted ones move nothing", () => {
+  const items = many(40);
+  let set = newSet("s1", "mix", [], items, 1);
+  set = finish(finish(set, 0, SAID), 1, SAID);
+  assert.equal(withNew(set, items).done, "22", "nothing new changes nothing");
+  const more = [...many(3, 900), ...items]; // on top of the board
+  const grown = withNew(set, more);
+  assert.equal(grown.done, "20");
+  const sessions = sessionsOf(grown, boardOf(more.filter((i) => i.key !== "k5")));
+  assert.equal(sessions[0].items.length, 29);
+  assert.equal(sessions[1].items[0].key, "k30");
+  assert.equal(sessions[1].items.at(-1)?.key, "k902");
+});
+
+test("ten sets are kept; the one not opened for the longest time makes room", () => {
+  let sets = Array.from({ length: KEPT }, (_, i) => newSet(`s${i}`, "mix", [`${i}`], many(31), i));
+  sets = keep(sets, { ...sets[0], used: 50 }); // opened again
+  assert.equal(sets.length, KEPT);
+  sets = keep(sets, newSet("new", "mix", ["n"], many(31), 60));
+  assert.deepEqual(
+    sets.map((one) => one.id),
+    ["new", "s0", "s9", "s8", "s7", "s6", "s5", "s4", "s3", "s2"],
+  );
+  assert.ok(sets.every(isSet));
+  assert.ok(!isSet({ ...sets[0], cards: "abc" }) && !isSet(null));
 });

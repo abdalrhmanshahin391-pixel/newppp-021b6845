@@ -389,18 +389,6 @@
   background: var(--sh-raise);
   color: var(--sh-ink);
 }
-.sh-size {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  color: var(--sh-muted);
-}
-.sh-size .sh-pill {
-  width: 50px;
-  padding: 0;
-  font-variant-numeric: tabular-nums;
-}
 .sh-mix {
   color: var(--sh-muted);
   font-size: 14.5px;
@@ -456,9 +444,6 @@
   .sh-panel > .sh-row {
     order: -2;
   }
-  .sh-panel > .sh-size {
-    order: -1;
-  }
   .sh-panel > .sh-mix {
     display: none;
   }
@@ -513,6 +498,17 @@
   .sh-box {
     width: 54px;
   }
+  .sh-kept ul {
+    margin-inline: -14px;
+    padding-inline: 14px;
+  }
+  .sh-set {
+    padding-inline: 14px;
+  }
+  .sh-step,
+  .sh-inside {
+    padding-inline: 14px;
+  }
   .sh-find .sh-pill {
     padding: 0 15px;
   }
@@ -528,6 +524,353 @@
   .sh-end .sh-row > * {
     width: 100%;
   }
+}
+
+/* ── Sessions of thirty ── */
+.sh-mark {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 2px solid rgb(255 255 255 / 0.3);
+  border-radius: 50%;
+  color: transparent;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease;
+}
+.sh-mark svg {
+  width: 16px;
+  height: 16px;
+}
+[data-now] .sh-mark {
+  border-color: rgb(0 0 0 / 0.3);
+}
+[data-hard] .sh-mark {
+  border-color: var(--sh-amber);
+}
+[aria-checked="true"] > .sh-mark {
+  border-color: var(--sh-green);
+  background: var(--sh-green);
+  color: #06130d;
+}
+.sh-kept {
+  margin-bottom: 20px;
+}
+.sh .sh-kept h2 {
+  margin-bottom: 10px;
+  color: var(--sh-ink);
+  font-size: 20px;
+  font-weight: 600;
+}
+.sh-kept ul {
+  display: flex;
+  gap: 10px;
+  margin: 0 -20px;
+  padding: 0 20px 4px;
+  overflow-x: auto;
+  list-style: none;
+  scrollbar-width: none;
+  scroll-snap-type: x proximity;
+  scroll-padding: 20px;
+}
+.sh-kept ul::-webkit-scrollbar {
+  display: none;
+}
+.sh-kept li {
+  flex: 0 0 min(270px, 78vw);
+  scroll-snap-align: start;
+}
+.sh-kept button {
+  display: grid;
+  gap: 4px;
+  align-content: start;
+  width: 100%;
+  height: 100%;
+  padding: 16px 18px;
+  border: 1px solid var(--sh-line);
+  border-radius: 22px;
+  background: var(--sh-card);
+  color: var(--sh-ink);
+  text-align: start;
+}
+.sh-kept b {
+  display: block;
+  overflow: hidden;
+  font-size: 17px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+[dir="rtl"] .sh-kept b {
+  text-align: right;
+}
+.sh-kept small {
+  color: var(--sh-muted);
+  font-size: 14.5px;
+}
+.sh-kept .sh-known {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+}
+.sh-kept .sh-known i + i {
+  background: var(--sh-green);
+}
+.sh-set {
+  display: grid;
+  gap: 16px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 18px 20px 80px;
+}
+.sh-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--sh-muted);
+}
+.sh-back svg {
+  width: 20px;
+  height: 20px;
+}
+[dir="rtl"] .sh-back svg {
+  transform: scaleX(-1);
+}
+.sh .sh-set h1 {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  color: var(--sh-ink);
+  font-size: clamp(28px, 5vw, 44px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.sh .sh-set [dir="rtl"] h1 {
+  letter-spacing: 0;
+}
+.sh-set header p {
+  color: var(--sh-muted);
+  font-size: 17px;
+}
+/* The whole way at a glance: a piece for each session, filled by its ticks. */
+.sh-path {
+  display: flex;
+  gap: 4px;
+  margin-top: 14px;
+}
+.sh-path > i {
+  flex: 1;
+  min-width: 1px;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: rgb(255 255 255 / 0.12);
+}
+.sh-path > i > i {
+  display: block;
+  height: 100%;
+  background: #fff;
+}
+.sh-path > i[data-done],
+.sh-path > i[data-done] > i {
+  background: var(--sh-green);
+}
+.sh-again {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 1px solid rgb(245 184 75 / 0.4);
+  border-radius: 22px;
+}
+.sh-again > svg {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  color: var(--sh-amber);
+}
+.sh-again > span {
+  flex: 1;
+  min-width: 0;
+}
+.sh-again :is(b, small) {
+  display: block;
+}
+.sh-again b {
+  font-weight: 600;
+}
+.sh-again small {
+  color: var(--sh-muted);
+  font-size: 14.5px;
+}
+.sh-again .sh-pill {
+  flex: none;
+  width: 48px;
+  min-height: 48px;
+  padding: 0;
+}
+.sh-set > ol {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sh-set > ol > li {
+  overflow: hidden;
+  border: 1px solid var(--sh-line);
+  border-radius: 24px;
+  background: var(--sh-card);
+}
+.sh-set > ol > li[data-open] {
+  border-color: rgb(255 255 255 / 0.4);
+}
+.sh-step {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 80px;
+  padding: 12px 18px;
+  border: 0;
+  background: none;
+  color: var(--sh-ink);
+  text-align: start;
+}
+.sh-step > span:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+.sh-step b {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  font-size: 19px;
+  font-weight: 600;
+}
+.sh-step em {
+  padding: 1px 10px;
+  border-radius: 99px;
+  background: rgb(76 195 138 / 0.16);
+  color: var(--sh-green);
+  font-size: 13.5px;
+  font-style: normal;
+  font-weight: 600;
+}
+.sh-step em[data-now] {
+  background: #fff;
+  color: #121212;
+}
+.sh-step small {
+  display: block;
+  color: var(--sh-muted);
+  font-size: 14.5px;
+}
+.sh-step > svg {
+  flex: none;
+  color: var(--sh-muted);
+  transition: transform 180ms var(--sh-ease);
+}
+.sh-step[aria-expanded="true"] > svg {
+  transform: rotate(180deg);
+}
+.sh-ring {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: conic-gradient(#fff var(--part), rgb(255 255 255 / 0.14) 0);
+}
+.sh-ring > span {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--sh-card);
+  font-size: 18px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.sh-ring[data-done] {
+  background: conic-gradient(var(--sh-green) var(--part), rgb(76 195 138 / 0.3) 0);
+}
+.sh-ring[data-done] > span {
+  color: var(--sh-green);
+}
+.sh-inside {
+  display: grid;
+  gap: 12px;
+  padding: 0 18px 14px;
+}
+.sh-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.sh .sh-two .sh-go {
+  gap: 12px;
+  min-height: 66px;
+  padding: 8px 14px;
+  border-radius: 22px;
+}
+.sh-two svg {
+  flex: none;
+  width: 25px;
+  height: 25px;
+}
+.sh-two small {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.72;
+}
+.sh-inside ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sh-inside li + li {
+  border-top: 1px solid rgb(255 255 255 / 0.07);
+}
+.sh-inside li button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 60px;
+  padding: 8px 4px;
+  border: 0;
+  background: none;
+  color: var(--sh-ink);
+  text-align: start;
+}
+.sh-inside li span {
+  flex: 1;
+  min-width: 0;
+}
+.sh-inside li :is(bdi, small) {
+  display: block;
+  overflow-wrap: anywhere;
+}
+[dir="rtl"] .sh-inside li bdi {
+  text-align: right;
+}
+.sh-inside li small {
+  color: var(--sh-muted);
+  font-size: 14.5px;
 }
 
 /* ── A session and the player: one screen that never scrolls ── */
@@ -937,6 +1280,7 @@ html.sh-open body {
   list-style: none;
 }
 .sh-queue li {
+  display: flex;
   position: absolute;
   inset-inline: 0;
   top: 0;
@@ -945,17 +1289,26 @@ html.sh-open body {
   display: flex;
   align-items: center;
   gap: 12px;
-  width: 100%;
+  flex: 1;
+  min-width: 0;
   height: 100%;
-  padding: 0 18px 0 12px;
+  padding: 0 0 0 12px;
   border: 0;
   background: none;
   color: var(--sh-ink);
   text-align: left;
 }
-.sh-queue button[aria-current] {
+.sh-queue li[data-now] {
   background: #fff;
+}
+.sh-queue li[data-now] button {
   color: #121212;
+}
+.sh-queue button + button {
+  flex: none;
+  justify-content: center;
+  width: 60px;
+  padding: 0;
 }
 .sh-queue small {
   flex: none;
