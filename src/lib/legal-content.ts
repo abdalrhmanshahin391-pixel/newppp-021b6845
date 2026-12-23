@@ -21,7 +21,7 @@ export const SUPPORT_REPLY = "within 2 business days";
 // The owner's choice (Dec 20 2026): 14 days. Requests come to us by email; Dodo Payments lets the
 // seller issue a refund for 30 days from the payment.
 export const REFUND_DAYS = 14;
-export const LEGAL_UPDATED = "20 December 2026";
+export const LEGAL_UPDATED = "23 December 2026";
 export const PRIVACY_UPDATED = "19 December 2026";
 
 const RESELLER =
@@ -61,6 +61,7 @@ Our current plans, what each one includes and their prices are published at ${SI
 - Books Reader plan: a monthly subscription for the book reader and book study tools.
 - Emith top-ups: one-time purchases of extra Emith requests for subscribers. A top-up does not renew and is not a subscription. Bought requests do not expire; they are used after the month's own requests, and only while you have a paid plan.
 - Extra call time: one-time purchases of extra hours of calls with ${SITE_NAME}, for subscribers to a plan with calls (not Books Reader or ${SITE_NAME} Lite). It is used after the plan's own call minutes, does not expire while you are on a plan with calls, does not renew and is not a subscription.
+- Books for sale: one-time purchases of a book written by ${SITE_NAME}, at the price shown on the book. A bought book stays open for you without a plan. It does not renew and is not a subscription.
 Each written answer from Emith uses part of a request or more, according to its real length, as the pricing page explains. An answer that fails uses nothing. Talking in a call uses call minutes, not requests.
 Unused daily call minutes do not carry over to the next day, and unused monthly allowances do not carry over to the next month, unless the pricing page says otherwise.
 All prices are shown and charged in US dollars (USD).
@@ -135,7 +136,7 @@ Questions about a charge, invoice or refund can also be answered by Dodo Payment
 export const REFUND_EN = `Last updated: ${LEGAL_UPDATED}
 
 1. Summary
-If you are not happy with ${SITE_NAME}, email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of any payment and you will get a full refund of that payment. You do not need to give a reason. This applies to first payments, renewals, Emith top-ups and extra call time alike.
+If you are not happy with ${SITE_NAME}, email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of any payment and you will get a full refund of that payment. You do not need to give a reason. This applies to first payments, renewals, Emith top-ups, extra call time and books bought one at a time alike.
 
 2. Who handles refunds
 ${RESELLER}
@@ -148,8 +149,9 @@ Every payment for a plan is covered by a ${REFUND_DAYS}-day money-back guarantee
 Each renewal, whether monthly or at the end of a ${SITE_NAME} Lite period, is covered by the same ${REFUND_DAYS}-day guarantee as your first payment. If a renewal charged you after you meant to stop, email us and we will refund it and cancel the plan.
 To avoid future renewals, choose "Cancel subscription" in Settings, in the Billing & invoices section, at any time before the renewal date. You keep your plan until the end of the billing period you already paid for.
 
-5. Emith top-ups
+5. Top-ups, extra call time and books
 An Emith top-up is covered by the same ${REFUND_DAYS}-day money-back guarantee, counted from the date of purchase. When it is refunded, the top-up's remaining requests are removed from your account. The same applies to extra call time: when it is refunded, its remaining time is removed from your account.
+A book bought one at a time is covered by the same ${REFUND_DAYS}-day money-back guarantee, counted from the date of purchase.
 
 6. After ${REFUND_DAYS} days
 After ${REFUND_DAYS} days, and up to 30 days after the payment, we still refund in full when:
