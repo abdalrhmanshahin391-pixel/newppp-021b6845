@@ -1,0 +1,25 @@
+name: Pictures of the home top (trial branch, never merge)
+on:
+  push:
+    branches: [claude/home-emith-pictures]
+permissions:
+  contents: write
+jobs:
+  pics:
+    if: ${{ !contains(github.event.head_commit.message, '[pics]') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" node scripts/shot-hero.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f pics && git commit -q -m "[pics] pictures" && git push
