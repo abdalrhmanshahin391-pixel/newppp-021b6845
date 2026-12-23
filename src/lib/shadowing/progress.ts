@@ -1,5 +1,5 @@
 // Shadowing: what the learner has mastered, what is hard and what is due, and which cards a
-// session of 15, 20 or 30 takes. Pure: no DOM, the storage part is in progress-store.ts.
+// session takes. Pure: no DOM, the storage part is in progress-store.ts.
 // Progress belongs to the spoken text, not to the card's place, so moving or renaming a
 // sub-subject keeps it.
 import type { ShadowItem } from "./cards.ts";
@@ -11,7 +11,6 @@ export type Marks = Record<string, Mark>;
 /** How many days until a card said right comes back, by the level it reached. */
 export const RETURNS = [1, 3, 7, 16, 35];
 export const MASTERED = 4;
-export const SIZES = [15, 20, 30] as const;
 
 /** How one card ended in a session. */
 export type Outcome =
