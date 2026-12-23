@@ -317,7 +317,7 @@ try {
           timeout: 60000,
         });
       await page.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
-      await page.waitForTimeout(900); // the line has risen into its place
+      await page.waitForTimeout(1700); // the line and the cube have risen into their places
       const first = await line();
       await film("line");
       assert.ok(
