@@ -675,12 +675,14 @@ async function deviceVoice() {
   await page.route("**/api/voice/**", (route) => route.fulfill({ status: 502, body: "" }));
   await page.locator(".sh-one[aria-checked=true]").first().waitFor();
   await page.locator(".sh-panel .sh-row button").last().click();
-  await page.evaluate(() => (window.__heard = "i understand the philosopher is socrates"));
+  // Said back rightly, whichever card is on.
+  await page.evaluate(
+    () => (window.__heard = () => document.querySelector(".sh-line").getAttribute("aria-label")),
+  );
   await page.locator(".sh-act .sh-go").last().click();
   await page.locator(".sh-aside").waitFor({ timeout: 15000 });
   await shot(page, "ipad-ar-device-voice");
   await until(page, "right"); // heard and judged in English
-  await page.evaluate(() => (window.__heard = "die freiheit"));
   await page.locator(".sh-count", { hasText: "2/3" }).waitFor();
   await until(page, "right");
   const spoken = await page.evaluate(() => window.__spoken);
