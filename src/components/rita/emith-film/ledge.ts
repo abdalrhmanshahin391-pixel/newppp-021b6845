@@ -230,7 +230,7 @@ export function ledgeFilm(): Film {
     const at =
       u < TAP ? mix(on, base, smooth((u - 3.9) / 2.2)) : mix(base, on, smooth((u - 7) / 1.4));
     const k = lift(t);
-    return [at[0] + 34 * k, at[1] - (u > 5 ? 26 : 6) * k];
+    return [at[0] + 34 * k, at[1] - lerp(6, 26, smooth((u - 4.3) / 1.6)) * k];
   };
 
   function scene(t: number, seed = 0, intro = 1) {

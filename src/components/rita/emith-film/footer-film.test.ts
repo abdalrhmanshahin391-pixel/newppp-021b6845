@@ -29,21 +29,20 @@ test("the loop ends where it began", () => {
   assert.deepEqual(lineEnd(film.T), lineEnd(0));
 });
 
-test("she never jumps: no line moves far in a sixtieth of a second", () => {
-  // Not the blue: the blush on her cheeks fades in by itself.
+test("she never jumps: no part of her moves far in a sixtieth of a second", () => {
+  // Her shapes, not the small lines of her face: eyes shut and cheeks blush at once.
   const first = (t: number) =>
     film
       .scene(t, 0)
-      .filter((l) => l.fill !== "blue")
+      .filter((l) => l.alone)
       .map((l) => numbers(l.d)[0]);
   let last = first(0);
   for (let t = 1 / 60; t < film.T; t += 1 / 60) {
     const now = first(t);
-    // Eyes change shape when she blinks or laughs, so each line is held against its nearest one.
     for (const p of now)
       if (p) {
         const far = Math.min(...last.map((q) => (q ? Math.hypot(p[0] - q[0], p[1] - q[1]) : 1e9)));
-        assert.ok(far < 30, `a line at ${p} moved ${far.toFixed(1)} at ${t.toFixed(2)}`);
+        assert.ok(far < 14, `a shape at ${p} moved ${far.toFixed(1)} at ${t.toFixed(2)}`);
       }
     last = now;
   }
