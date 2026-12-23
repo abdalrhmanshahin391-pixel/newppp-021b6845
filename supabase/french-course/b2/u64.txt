@@ -1,0 +1,198 @@
+@unit 64 | مراجعة B2 والاختبار | B2 review and final test
+
+@words W1 | كلمات للكتابة الدقيقة | Words for precise writing
+dorénavant | من الآن فصاعدًا | from now on | Je serai prudent dorénavant. | سأكون حذرًا من الآن فصاعدًا. | I'll be careful from now on. | ⏭️
+a priori | مبدئيًا | on the face of it | C'est a priori une bonne idée. | هذه مبدئيًا فكرة جيدة. | On the face of it, it's a good idea. | 🔎
+en l'occurrence | في هذه الحالة | in this case | Le coupable est, en l'occurrence, le chat. | المذنب في هذه الحالة هو القط. | The culprit, in this case, is the cat. | 🐈
+de surcroît | وفوق ذلك | what's more | Il est doué et, de surcroît, modeste. | هو موهوب وفوق ذلك متواضع. | He's gifted and, what's more, modest. | ➕
+en vain | عبثًا | in vain | J'ai essayé de l'appeler en vain. | حاولت الاتصال به عبثًا. | I tried to ring him in vain. | 🕳️
+à l'improviste | فجأة بلا موعد | unexpectedly | Elle est arrivée à l'improviste. | وصلت فجأة بلا موعد. | She turned up out of the blue. | 🎈
+soi-disant | المزعوم | so-called | Son soi-disant ami l'a trahi. | خانه صديقه المزعوم. | His so-called friend betrayed him. | 🎭
+grosso modo | إجمالًا | roughly | On a, grosso modo, fini. | انتهينا إجمالًا. | We've more or less finished. | 📏
+vis-à-vis de | تجاه | towards, regarding | Il est froid vis-à-vis de ses voisins. | هو بارد تجاه جيرانه. | He's cold towards his neighbours. | ↔️
+en guise de | بمثابة | by way of | Il a haussé les épaules en guise de réponse. | هز كتفيه بمثابة جواب. | He shrugged by way of an answer. | 🤷
+d'emblée | من البداية | right away | Elle m'a plu d'emblée. | أعجبتني من البداية. | I liked her right away. | ⚡
+somme toute | في المحصلة | all in all | La journée fut, somme toute, agréable. | كان اليوم في المحصلة لطيفًا. | All in all, it was a pleasant day. | 🧮
+* {Dorénavant}, le magasin ouvrira à dix heures. | من الآن فصاعدًا سيفتح المحل الساعة العاشرة. | From now on the shop will open at ten.
+* On l'a cherché partout, {en vain}. | بحثنا عنه في كل مكان عبثًا. | We looked for him everywhere, in vain.
+* Des amis ont débarqué {à l'improviste}. | حضر أصدقاء فجأة. | Friends turned up unannounced.
+* Il a refusé {d'emblée}. | رفض من البداية. | He refused straight away.
+* C'est loin et, {de surcroît}, il pleut. | المكان بعيد وفوق ذلك تمطر. | It's far, and what's more it's raining.
+* Il m'a offert des fleurs {en guise d'}excuses. | أهداني أزهارًا بمثابة اعتذار. | He gave me flowers by way of an apology.
+
+@lesson S1 | Écrire une lettre officielle | نكتب رسالة رسمية | Writing an official letter
+intro | رسالة شكوى أو طلب: الصيغ الثابتة، والترتيب، والخاتمة الشهيرة. | A complaint or a request: set phrases, order and that famous closing line.
+sum | Madame, Monsieur, / Je me permets de vous écrire… / Veuillez agréer mes salutations distinguées. | Madame, Monsieur, / Je me permets de vous écrire… / Veuillez agréer mes salutations distinguées.
+# Commencer la lettre | نبدأ الرسالة | Starting the letter
+rule | الموضوع أولًا: Objet : réclamation. ثم: Madame، Monsieur، بلا cher. | The subject first: Objet : réclamation. Then: Madame, Monsieur, with no cher.
+rule | السبب: Je me permets de vous écrire au sujet de… Suite à notre entretien… | The reason: Je me permets de vous écrire au sujet de… Suite à notre entretien…
+- l'objet | الموضوع | the subject line
+- se permettre de | يسمح لنفسه أن | to take the liberty of
+- suite à | على إثر | further to
+- ci-joint | مرفق طيه | enclosed
+- dans les plus brefs délais | في أقرب وقت | as soon as possible
+> Suite à notre conversation, vous trouverez ci-joint mon dossier. | على إثر حديثنا تجدون طيه ملفي. | Further to our conversation, please find my file enclosed.
+> Je vous serais reconnaissante de me répondre rapidement. | أكون شاكرة لو أجبتموني بسرعة. | I would be grateful for a quick reply.
+? Je me ___ de vous écrire au sujet de ma facture. | permets / permet / permettre | مع je: je me permets. | With je: je me permets.
+? ___ à notre entretien, je vous confirme mon accord. | Suite / Après / Selon | العبارة: suite à. | The phrase: suite à.
+? Vous trouverez ___ une copie du contrat. | ci-joint / si joint / joindre | مرفق: ci-joint. | Enclosed: ci-joint.
+? Merci de répondre dans les plus ___ délais. | brefs / courtes / vite | العبارة: dans les plus brefs délais. | The phrase: dans les plus brefs délais.
+? Je vous ___ reconnaissant de me rappeler. | serais / sois / étais | العبارة: je vous serais reconnaissant. | The phrase: je vous serais reconnaissant.
+? Je vous écris au ___ de l'annonce parue hier. | sujet / objet / thème | العبارة: au sujet de. | The phrase: au sujet de.
+# Demander et conclure | نطلب ونختم | Asking and closing
+rule | الطلب: Je vous prie de bien vouloir… J'attire votre attention sur… | The request: Je vous prie de bien vouloir… J'attire votre attention sur…
+rule | الخاتمة: Veuillez agréer، Madame، l'expression de mes salutations distinguées. | The close: Veuillez agréer, Madame, l'expression de mes salutations distinguées.
+- bien vouloir | يتفضل بـ | to be so kind as to
+- attirer l'attention sur | يلفت الانتباه إلى | to draw attention to
+- dans l'attente de | في انتظار | awaiting
+- veuillez | تفضلوا بـ | please (formal)
+> Je vous prie de bien vouloir me rembourser cette somme. | أرجو أن تتفضلوا بإعادة هذا المبلغ. | I would ask you to refund this amount.
+> Dans l'attente de votre réponse, je reste à votre disposition. | في انتظار جوابكم أبقى رهن تصرفكم. | I look forward to your reply and remain at your disposal.
+? Je vous prie de bien ___ patienter. | vouloir / voulu / veuillez | العبارة: bien vouloir + مصدر. | The phrase: bien vouloir + infinitive.
+? ___ agréer, Monsieur, mes salutations distinguées. | Veuillez / Voulez / Vouliez | الأمر المهذب: veuillez. | The polite imperative: veuillez.
+? J'attire votre attention ___ ce point. | sur / à / de | العبارة: attirer l'attention sur. | The phrase: attirer l'attention sur.
+? Dans l'___ de vous lire… | attente / entente / attention | العبارة: dans l'attente de. | The phrase: dans l'attente de.
+? Je reste à votre ___. | disposition / position / décision | العبارة: à votre disposition. | The phrase: à votre disposition.
+? Dans une lettre officielle, on évite ___. | « Salut ! » / « Madame » / « Veuillez » | كلمة محكية. | An informal word.
+
+@words W2 | عبارات مجازية | Idioms
+tourner la page | يطوي الصفحة | to turn the page, move on | Il est temps de tourner la page. | حان وقت طي الصفحة. | It's time to move on. | 📖
+mettre les pieds dans le plat | يقول ما لا يجب قوله | to put one's foot in it | Il adore mettre les pieds dans le plat. | يحب أن يقول ما لا يجب قوله. | He loves putting his foot in it. | 🦶
+avoir du pain sur la planche | عنده عمل كثير | to have a lot on one's plate | On va avoir du pain sur la planche. | سيكون عندنا عمل كثير. | We're going to have a lot on our plate. | 🍞
+jeter l'éponge | يستسلم | to throw in the towel | Ce n'est pas le moment de jeter l'éponge. | ليس هذا وقت الاستسلام. | This is no time to throw in the towel. | 🧽
+se mettre au travail | يبدأ العمل | to get down to work | Il faut se mettre au travail. | يجب أن نبدأ العمل. | We must get down to work. | 🛠️
+prendre la mouche | يغضب بسرعة | to fly off the handle | Il est facile de lui faire prendre la mouche. | من السهل إغضابه. | It's easy to make him fly off the handle. | 🪰
+faire d'une pierre deux coups | يصيب عصفورين بحجر | to kill two birds with one stone | On peut faire d'une pierre deux coups. | يمكننا أن نصيب عصفورين بحجر. | We can kill two birds with one stone. | 🪨
+donner un coup de main | يمد يد المساعدة | to lend a hand | Viens me donner un coup de main. | تعال ساعدني. | Come and give me a hand. | 🤝
+passer l'éponge | يصفح | to let bygones be bygones | Pour cette fois, je veux bien passer l'éponge. | هذه المرة أقبل أن أصفح. | This time I'm willing to let it go. | 🫧
+avoir le bras long | له نفوذ | to have influence | Il doit avoir le bras long. | لا بد أن له نفوذًا. | He must have friends in high places. | 💪
+tomber à pic | يأتي في وقته | to come at just the right time | Ton aide va tomber à pic. | ستأتي مساعدتك في وقتها. | Your help will come just at the right time. | ⏱️
+avoir la tête ailleurs | ذهنه في مكان آخر | to be miles away | Je dois avoir la tête ailleurs aujourd'hui. | لا بد أن ذهني في مكان آخر اليوم. | I must be miles away today. | 💭
+* Oublie-le et {tourne la page}. | انسه واطوِ الصفحة. | Forget him and move on.
+* Après deux échecs, il a {jeté l'éponge}. | استسلم بعد فشلين. | After two failures he threw in the towel.
+* Tu {tombes à pic} : j'ai besoin d'aide ! | جئت في وقتك: أحتاج إلى مساعدة! | You've come at just the right moment: I need help!
+* Elle {a la tête ailleurs}, elle est amoureuse. | ذهنها في مكان آخر، هي عاشقة. | She's miles away, she's in love.
+* Excuse-toi et il {passera l'éponge}. | اعتذر وسيصفح. | Apologise and he'll let it go.
+* Allez, {mettons-nous au travail} ! | هيا، لنبدأ العمل! | Come on, let's get to work!
+
+@lesson G1 | Bilan : les modes et les temps | خلاصة الصيغ والأزمنة | Round-up: moods and tenses
+intro | كل ما بنيناه في B2 في درس واحد: subjonctif ماضٍ، ومستقبل مكتمل، وشروط. | All we built in B2 in one lesson: past subjonctif, future perfect and conditions.
+sum | que tu aies fait / tu auras fait / tu aurais fait / ayant fait: كل صيغة ومكانها. | que tu aies fait / tu auras fait / tu aurais fait / ayant fait: each in its place.
+# Quatre formes de faire | أربع صيغ من faire | Four forms of faire
+rule | que tu aies fait = بعد شعور أو شك. tu auras fait = قبل لحظة في المستقبل. | que tu aies fait = after feeling or doubt. tu auras fait = before a future moment.
+rule | tu aurais fait = شرط لم يتحقق أو خبر غير مؤكد. ayant fait = بعد أن. | tu aurais fait = an unreal condition or unconfirmed news. ayant fait = having done.
+- que j'aie compris | أن أكون قد فهمت | that I understood
+- j'aurai compris | أكون قد فهمت | I will have understood
+- j'aurais compris | لكنت فهمت | I would have understood
+- ayant compris | بعد أن فهمت | having understood
+> Je doute qu'il ait compris, mais demain il aura oublié. | أشك أنه فهم، لكنه سيكون قد نسي غدًا. | I doubt he understood, but by tomorrow he'll have forgotten.
+> Ayant compris son erreur, il s'est excusé. | بعد أن فهم خطأه اعتذر. | Having realised his mistake, he apologised.
+? Dès que tu ___ signé, je t'enverrai la clé. | auras / aies / aurais | futur antérieur بعد dès que. | Future perfect after dès que.
+? Je suis ravi que tu ___ accepté. | aies / auras / as | شعور: subjonctif passé. | A feeling: past subjonctif.
+? Sans ton message, j'___ raté l'examen. | aurais / aurai / aie | شرط لم يتحقق: conditionnel passé. | Unreal: past conditional.
+? ___ trop mangé, il s'est endormi. | Ayant / Étant / Aurait | بعد أن: ayant + participe. | Having: ayant + participle.
+? Le voleur ___ fui vers le sud, dit la radio. | aurait / ait / aura | خبر غير مؤكد: conditionnel. | Unconfirmed news: conditional.
+? Attends que j'___ rangé mes affaires. | aie / aurai / ai | attendre que + subjonctif. | attendre que + subjonctif.
+# Le bon mode après la conjonction | الصيغة بعد أداة الربط | The mood after the conjunction
+rule | subjonctif: à moins que، quoique، sans que، de peur que، pourvu que، où que. | subjonctif: à moins que, quoique, sans que, de peur que, pourvu que, où que.
+rule | indicatif: tandis que، puisque، dès que، si bien que، depuis que. | indicative: tandis que, puisque, dès que, si bien que, depuis que.
+rule | conditionnel: au cas où، quand bien même = حتى لو. | conditional: au cas où, quand bien même = even if.
+- sans que tu le saches | من دون أن تعرف | without your knowing
+- si bien qu'il est parti | بحيث رحل | so that he left
+- quand bien même il viendrait | حتى لو جاء | even if he came
+- de peur qu'il ne tombe | خوفًا من أن يقع | for fear that he might fall
+> Elle est sortie sans que personne ne l'entende. | خرجت من دون أن يسمعها أحد. | She went out without anyone hearing her.
+> Quand bien même tu aurais raison, reste poli. | حتى لو كنت على حق، ابقَ مهذبًا. | Even if you were right, stay polite.
+? Il est entré sans que je le ___. | voie / vois / verrai | sans que + subjonctif. | sans que + subjonctif.
+? Il a tant plu, si bien que la route ___ coupée. | est / soit / serait | نتيجة: indicatif. | A result: indicative.
+? Quand bien même il ___ des excuses, je refuserais. | ferait / fait / fasse | quand bien même + conditionnel. | quand bien même + conditional.
+? Quoiqu'il ___ froid, elle sort sans manteau. | fasse / fait / fera | quoique + subjonctif. | quoique + subjonctif.
+? Prends un double au cas où tu ___ ta clé. | perdrais / perdes / perds | au cas où + conditionnel. | au cas où + conditional.
+? Puisque tu ___ tout, explique-nous ! | sais / saches / saurais | puisque + indicatif. | puisque + indicative.
+
+@lesson G2 | Écrire un texte cohérent | نكتب نصًا مترابطًا | Writing a text that holds together
+intro | الجمل الصحيحة لا تكفي: نربطها، ونتجنب التكرار، وننوّع البدايات. | Correct sentences aren't enough: link them, avoid repeats, vary the openings.
+sum | الربط بالمعنى: or، dès lors، à cet égard. الإحالة: ce dernier، celui-ci، un tel. | Linking ideas: or, dès lors, à cet égard. Referring back: ce dernier, celui-ci, un tel.
+# Relier les phrases | نربط الجمل | Linking sentences
+rule | dès lors = لذلك، ومنذ ذلك الحين. à cet égard = في هذا الصدد. en outre = إضافة إلى ذلك. | dès lors = therefore, from then on. à cet égard = in this respect. en outre = furthermore.
+rule | لا نبدأ كل جملة بالفاعل: Depuis dix ans، … Contrairement à… Ayant… | Don't open every sentence with the subject: Depuis dix ans, … Contrairement à… Ayant…
+- dès lors | لذلك، منذ ذلك الحين | therefore, from then on
+- en outre | إضافة إلى ذلك | furthermore
+- à cet égard | في هذا الصدد | in this respect
+- en définitive | في نهاية المطاف | ultimately
+> Le train est supprimé ; dès lors, comment venir travailler ? | أُلغي القطار، فكيف نأتي إلى العمل إذن؟ | The train has been cancelled; how, then, are we to get to work?
+> En définitive, le choix appartient aux habitants. | في نهاية المطاف الخيار للسكان. | Ultimately, the choice belongs to the residents.
+? Le loyer est élevé ; en ___, le quartier est bruyant. | outre / contre / vain | إضافة: en outre. | Adding: en outre.
+? Il a été condamné ; dès ___, il n'a plus d'amis. | lors / ici / hier | العبارة: dès lors. | The phrase: dès lors.
+? À cet ___, votre exemple est parfait. | égard / écart / gré | في هذا الصدد: à cet égard. | In this respect: à cet égard.
+? En ___, je dirais que l'idée est bonne. | définitive / définition / définir | العبارة: en définitive. | The phrase: en définitive.
+? Tous les hommes sont mortels ; ___, Socrate est un homme… | or / car / sinon | خطوة في الاستدلال: or. | A step in the reasoning: or.
+? ___ à son frère, Hadi adore lire. | Contrairement / Contraire / Malgré | contrairement à. | contrairement à.
+# Éviter les répétitions | نتجنب التكرار | Avoiding repetition
+rule | نبدّل الاسم: Paris ← la capitale ← la Ville Lumière. أو ضمير: elle، celle-ci. | Swap the noun: Paris → la capitale → la Ville Lumière. Or a pronoun: elle, celle-ci.
+rule | نبدّل الفعل العام: faire une erreur ← commettre. avoir un succès ← remporter. | Swap the vague verb: faire une erreur → commettre. avoir un succès → remporter.
+- commettre une erreur | يرتكب خطأ | to make a mistake
+- remporter un succès | يحقق نجاحًا | to score a success
+- éprouver de la joie | يشعر بالفرح | to feel joy
+- exercer un métier | يمارس مهنة | to practise a trade
+> Il exerce ce métier depuis trente ans avec passion. | يمارس هذه المهنة بشغف منذ ثلاثين سنة. | He has practised this trade with passion for thirty years.
+> Victor Hugo publie ce roman en 1862. L'écrivain a soixante ans. | ينشر فيكتور هوغو هذه الرواية عام 1862. الكاتب في الستين. | Victor Hugo publishes this novel in 1862. The writer is sixty.
+? faire une erreur → ___ une erreur | commettre / remporter / exercer | فعل أدق: commettre. | A more precise verb: commettre.
+? avoir une victoire → ___ une victoire | remporter / éprouver / commettre | فعل أدق: remporter. | A more precise verb: remporter.
+? faire un métier → ___ un métier | exercer / éprouver / commettre | فعل أدق: exercer. | A more precise verb: exercer.
+? sentir de la honte → ___ de la honte | éprouver / prouver / exercer | فعل أدق: éprouver. | A more precise verb: éprouver.
+? J'ai lu deux romans ; ___-ci est le meilleur. | celui / celle / ceux | roman مذكر مفرد: celui-ci. | roman is masculine singular: celui-ci.
+? Amman grandit vite. La ___ compte quatre millions d'habitants. | capitale / campagne / nation | بديل للاسم: la capitale. | Another name for it: la capitale.
+
+@lesson Q1 | Révision : unité 64 | مراجعة الوحدة 64 | Review: unit 64
+intro | مراجعة العبارات والرسالة الرسمية والصيغ قبل الاختبار النهائي. | Review of idioms, the official letter and moods before the final test.
+sum | أنت جاهز للاختبار النهائي لمستوى B2! | You're ready for the B2 final test!
+words
+# Dernière ligne droite | المرحلة الأخيرة | The home stretch
+rule | راجع: الصيغ بعد أدوات الربط، والمطابقة، والعبارات الثابتة. | Go over the moods after conjunctions, agreement and set phrases.
+- la dernière ligne droite | المرحلة الأخيرة | the home stretch
+- mettre toutes les chances de son côté | يستعد بكل الوسائل | to give oneself every chance
+- à la hauteur | على قدر المسؤولية | up to the task
+- sur le tard | في وقت متأخر من العمر | late in life
+> Il a appris à nager sur le tard. | تعلم السباحة في سن متأخرة. | He learned to swim late in life.
+> Tu es à la hauteur, j'en suis certaine. | أنت على قدر المسؤولية، أنا متأكدة. | You're up to it, I'm certain.
+? Il a jeté l'___ après trois essais. | éponge / épaule / épreuve | يستسلم: jeter l'éponge. | To give up: jeter l'éponge.
+? J'ai du ___ sur la planche : dix pages à rendre ! | pain / plat / pied | العبارة: du pain sur la planche. | The phrase: du pain sur la planche.
+? Veuillez ___ mes salutations distinguées. | agréer / agréez / agréé | veuillez + مصدر. | veuillez + infinitive.
+? J'ai cherché mes clés en ___. | vain / vin / vent | بلا نتيجة: en vain. | With no result: en vain.
+? Il est parti sans que nous ___ lui parler. | puissions / pouvons / pourrons | sans que + subjonctif. | sans que + subjonctif.
+? D'___, il m'a dit non. | emblée / ensemble / emploi | من البداية: d'emblée. | Right away: d'emblée.
+? Elle a ___ une erreur de calcul. | commis / remporté / éprouvé | commettre une erreur. | commettre une erreur.
+? Quand bien même il ___, nous sortirions. | pleuvrait / pleut / pleuve | quand bien même + conditionnel. | quand bien même + conditional.
+
+@lesson Q2 | Test final B2 | الاختبار النهائي B2 | B2 final test
+intro | أربعون دقيقة تقريبًا. اقرأ الجملة كاملة، وانتبه للمعنى قبل القاعدة. | About forty minutes. Read the whole sentence and think of the meaning before the rule.
+sum | مبروك! أنهيت مستوى B2. إذا كانت أكثر أجوبتك صحيحة فابدأ C1، وإلا فارجع إلى الوحدات التي أخطأت فيها. | Congratulations, you've finished B2! If most answers were right, start C1. If not, go back to the units where you slipped.
+# Grammaire | القواعد | Grammar
+rule | تذكّر: subjonctif، participe، pronoms، concordance، prépositions. | Remember: subjonctif, participles, pronouns, sequence of tenses, prepositions.
+- ce à quoi je pense | ما أفكر فيه | what I'm thinking of
+- quel que soit le jour | أيًّا كان اليوم | whatever the day
+- elles se sont écrit | كتبت إحداهما للأخرى | they wrote to each other
+> Quelle que soit ta décision, préviens-moi avant que je ne parte. | أيًّا كان قرارك أعلمني قبل أن أغادر. | Whatever you decide, let me know before I leave.
+? ___ que soient vos raisons, prévenez-nous. | Quelles / Quels / Quelle | raisons مؤنث جمع. | raisons is feminine plural.
+? D'ici demain soir, nous ___ tout rangé. | aurons / avons / serons | d'ici + futur antérieur. | d'ici + future perfect.
+? C'est l'outil grâce ___ il a réparé le toit. | auquel / duquel / dont | grâce à + lequel = auquel. | grâce à + lequel = auquel.
+? Je cherche un guide qui ___ arabe. | parle / parles / parler | صيغة الغائب المفرد. | Third person singular.
+? Bien qu'elle ___ tôt, elle a raté l'avion. | soit partie / ait parti / est partie | bien que + subjonctif passé مع être. | bien que + past subjonctif with être.
+? Les deux sœurs se sont ___ au téléphone. | parlé / parlées / parler | se parler: بلا مطابقة. | se parler: no agreement.
+? Il a été accusé ___ devant le juge. | d'avoir menti / à avoir menti / pour mentir | accuser de + مصدر ماضٍ. | accuser de + past infinitive.
+? Plus la ville grandit, ___ on s'y sent seul. | plus / aussi / très | plus… plus… | plus… plus…
+# Sens et société | المعنى والمجتمع | Meaning and society
+rule | هنا الكلمات والعبارات. تخيّل من يتكلم ولمن. | This part is about words and phrases. Picture who is speaking, and to whom.
+- tirer la sonnette d'alarme | يدق ناقوس الخطر | to sound the alarm
+- faire l'unanimité | يحظى بالإجماع | to win everyone over
+- prendre conscience de | يدرك | to become aware of
+> Les médecins tirent la sonnette d'alarme. | يدق الأطباء ناقوس الخطر. | Doctors are sounding the alarm.
+? Le tribunal l'a ___ : il sort libre. | acquitté / condamné / accusé | خرج حرًا: acquitter. | He walks free: acquitter.
+? ___ de budget, le festival est annulé. | Faute / Force / Grâce | لا مال: faute de. | No money: faute de.
+? L'usine a fait ___ : deux cents emplois perdus. | faillite / fortune / fusion | أفلس: faire faillite. | Went bankrupt: faire faillite.
+? Avant de partager une info, il faut ___ les sources. | recouper / refouler / démolir | يقارن المصادر: recouper. | Cross-check: recouper.
+? Le niveau de la mer monte à cause de la ___ des glaces. | fonte / fuite / hausse | ذوبان: la fonte. | Melting: la fonte.
+? Elle a dû ___ sa peur de parler en public. | surmonter / surpasser / succéder | تتغلب على: surmonter. | Overcome: surmonter.
+? C'est rapide, mais au ___ de la qualité. | détriment / profit / moyen | على حساب: au détriment de. | At the expense of: au détriment de.
+? Ce projet ne fait pas l'___ : beaucoup sont contre. | unanimité / unité / union | العبارة: faire l'unanimité. | The phrase: faire l'unanimité.
