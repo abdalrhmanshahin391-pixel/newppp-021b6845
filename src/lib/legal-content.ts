@@ -17,7 +17,7 @@ export { SITE_DOMAIN, SITE_NAME, SUPPORT_EMAIL };
 // The seller named on every legal page. Dodo Payments compares the site with the account it verified
 // (ID and bank account), so this has to be the real name of the person who holds that account.
 export const SELLER_NAME = "Laith Ahmad Omar Shahin";
-export const SELLER_CITY = "Amman, Jordan";
+export const SELLER_CITY = "Yerevan, Armenia";
 export const SUPPORT_REPLY = "within 2 business days";
 /** Days after any payment (first, renewal or top-up) in which we refund in full, no reason needed. */
 // The owner's choice (Dec 20 2026): 14 days. Requests come to us by email; Dodo Payments lets the

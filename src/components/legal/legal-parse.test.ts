@@ -38,6 +38,8 @@ test("the published policies carry what a Merchant of Record reviews", () => {
   for (const text of [TERMS_EN, REFUND_EN, PRIVACY_EN, COPYRIGHT_EN]) {
     assert.match(text, /Laith Ahmad Omar Shahin/);
     assert.doesNotMatch(text, /Shaheen/);
+    assert.match(text, /Yerevan, Armenia/);
+    assert.doesNotMatch(text, /Amman, Jordan/);
   }
   assert.match(TERMS_EN, /US dollars \(USD\)/);
   assert.match(TERMS_EN, /renew automatically at the end of each billing period/);
