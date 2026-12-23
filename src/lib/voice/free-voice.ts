@@ -1,42 +1,46 @@
 // The free voice that says the learner's cards and the Repeat game's sentences: Thorsten for
 // German, Heart for English (both open models). Three places, in order:
-// 1. recorded once by scripts/voice-library and kept in the site's word-audio storage, or beside
-//    the site itself for the Repeat sentences;
-// 2. made on the learner's own device by the very same voice, for a card nobody recorded;
-// 3. the browser's own voice, when the device can do neither; the page says so.
+// 1. recorded once by scripts/voice-library: /api/voice, or beside the site for Repeat's sentences;
+// 2. made on the learner's own device by the very same voice, once that voice is on it (maker.ts);
+// 3. the browser's own voice, at once, while the free voice is still on its way or cannot come.
 // No paid voice is ever asked.
 import { textKey, type ShadowLang } from "@/lib/shadowing/cards";
-import { clipWords, guessWords, stretch, type WordTimes } from "@/lib/shadowing/clip";
-import { voiceFileUrl } from "@/lib/shadowing/voice-library";
-import { audio, browserVoice, playBuffer } from "./audio";
+import { clipWords, guessWords, type WordTimes } from "@/lib/shadowing/clip";
+import { browserVoice, playClip, wavFile } from "./audio";
 import { BUNDLED } from "./bundled";
 import { hurryClip, makeClip } from "./maker";
+import { clipUrl } from "./voice-files";
 
-const SLOW = 0.72;
+export const SLOW = 0.75;
+/** The recordings are MP3 of 48 kbit a second. */
+const BYTES_A_SECOND = 6000;
+/** A card being waited for is not kept longer than this: the browser's voice says it instead. */
+const PATIENCE_MS = 3000;
+const KEPT = 80;
 
-type Clip = { buffer: AudioBuffer; words: WordTimes; slow?: AudioBuffer };
+type Clip = { address: string; words: WordTimes };
 const clips = new Map<string, Promise<Clip | null>>();
 
-const clipOf = (text: string, buffer: AudioBuffer, times: WordTimes | null): Clip => ({
-  buffer,
-  words:
-    times?.length === text.split(/\s+/).filter(Boolean).length
-      ? times
-      : guessWords(text, buffer.duration),
-});
+function clipOf(text: string, file: Blob, seconds: number, times: WordTimes | null): Clip {
+  const fits = times?.length === text.split(/\s+/).filter(Boolean).length;
+  return {
+    address: URL.createObjectURL(file),
+    words: fits && times ? times : guessWords(text, seconds),
+  };
+}
 
 async function recorded(text: string, lang: ShadowLang): Promise<Clip | null> {
-  const c = audio();
-  if (!c) return null;
   try {
     const key = textKey(text);
-    const file = `${lang}/${key}.mp3`;
-    const beside = BUNDLED[lang].includes(key);
-    const response = await fetch(beside ? `/voice/${file}` : voiceFileUrl(file));
+    const address = BUNDLED[lang].includes(key)
+      ? `/voice/${lang}/${key}.mp3`
+      : await clipUrl(key, lang);
+    if (!address) return null;
+    const response = await fetch(address);
     if (!response.ok) return null;
     const data = await response.arrayBuffer();
-    const times = clipWords(data);
-    return clipOf(text, await c.decodeAudioData(data), times);
+    const file = new Blob([data], { type: "audio/mpeg" });
+    return clipOf(text, file, data.byteLength / BYTES_A_SECOND, clipWords(data));
   } catch {
     return null;
   }
@@ -44,11 +48,9 @@ async function recorded(text: string, lang: ShadowLang): Promise<Clip | null> {
 
 async function made(text: string, lang: ShadowLang): Promise<Clip | null> {
   const clip = await makeClip(text, lang);
-  const c = audio();
-  if (!clip || !c) return null;
-  const buffer = c.createBuffer(1, clip.audio.length, clip.rate);
-  buffer.copyToChannel(clip.audio, 0);
-  return clipOf(text, buffer, clip.words);
+  if (!clip) return null;
+  const file = wavFile(clip.audio, clip.rate);
+  return clipOf(text, file, clip.audio.length / clip.rate, clip.words);
 }
 
 /** Starts getting a text's voice ready (call for the next cards while this one plays). */
@@ -62,49 +64,62 @@ export function prepareVoice(text: string, lang: ShadowLang): Promise<Clip | nul
   void job.then((clip) => {
     if (!clip) clips.delete(id);
   });
+  if (clips.size > KEPT) {
+    const [oldest, old] = clips.entries().next().value!;
+    clips.delete(oldest);
+    // Later, in case it is the one being heard.
+    void old.then((clip) => clip && setTimeout(() => URL.revokeObjectURL(clip.address), 60_000));
+  }
   return job;
 }
 
-function slowed(clip: Clip): AudioBuffer {
-  const c = audio();
-  if (clip.slow || !c) return clip.slow ?? clip.buffer;
-  const { buffer } = clip;
-  const data = stretch(buffer.getChannelData(0), buffer.sampleRate, SLOW);
-  clip.slow = c.createBuffer(1, data.length, buffer.sampleRate);
-  clip.slow.getChannelData(0).set(data);
-  return clip.slow;
+/** Before a tap: fetches the text only if it was recorded, so looking at a page costs very little. */
+export async function peekVoice(text: string, lang: ShadowLang): Promise<void> {
+  const key = textKey(text);
+  if (BUNDLED[lang].includes(key) || (await clipUrl(key, lang))) await prepareVoice(text, lang);
 }
 
-/** Whose voice said it: "browser" when neither a recording nor this device could. */
+/** Whose voice said it: "browser" when neither a recording nor this device had it in time. */
 export type SaidBy = "voice" | "browser";
 
-/** Says the text; `onWord` gets how many words have started. Resolves at the end, or when stopped. */
+/**
+ * Says the text; `onWord` gets how many words have started. "blocked" means that nothing was heard:
+ * the browser wants a tap first, or something took the sound away.
+ */
 export async function sayText(
   text: string,
   lang: ShadowLang,
   opts: {
     signal: AbortSignal;
-    slow?: boolean;
-    /** The clip is ready and starts now. */
+    pace?: number;
+    /** The voice starts now. */
     onStart?: (by: SaidBy) => void;
     onWord?: (started: number) => void;
   },
-): Promise<void> {
-  const { signal, slow, onStart, onWord } = opts;
+): Promise<"said" | "stopped" | "blocked"> {
+  const { signal, pace = 1, onStart, onWord } = opts;
   const job = prepareVoice(text, lang);
   hurryClip(text, lang);
-  const clip = await job;
-  if (signal.aborted) return;
-  onStart?.(clip ? "voice" : "browser");
-  if (!clip) {
-    // The browser's voice tells nothing about its place, so the whole text is lit.
-    onWord?.(Infinity);
-    return browserVoice(text, signal, lang);
+  const clip = await Promise.race([
+    job,
+    new Promise<null>((resolve) => setTimeout(() => resolve(null), PATIENCE_MS)),
+  ]);
+  if (signal.aborted) return "stopped";
+  let heard: boolean;
+  if (clip) {
+    onStart?.("voice");
+    let last = -1;
+    heard = await playClip(clip.address, {
+      signal,
+      pace,
+      onTime: (seconds) => {
+        const started = clip.words.filter(([start]) => start <= seconds).length;
+        if (started !== last) onWord?.((last = started));
+      },
+    });
+  } else {
+    onStart?.("browser");
+    heard = await browserVoice(text, lang, { signal, pace, onWord });
   }
-  const pace = slow ? SLOW : 1;
-  let last = -1;
-  await playBuffer(slow ? slowed(clip) : clip.buffer, signal, 0, (seconds) => {
-    const started = clip.words.filter(([start]) => start / pace <= seconds).length;
-    if (started !== last) onWord?.((last = started));
-  });
+  return signal.aborted ? "stopped" : heard ? "said" : "blocked";
 }

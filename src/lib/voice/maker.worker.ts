@@ -1,8 +1,9 @@
 // Says a text in the site's free voice on the learner's own device, off the page's main thread.
-// The parts are served by the site (public/voice-engine: the runtime and the pronunciation
-// dictionary) and by the word-audio storage (the voice model, about 115 MB, kept on the device after
-// the first time). Nothing the learner wrote leaves the device.
+// The parts are served by the site: public/voice-engine (the runtime, the pronunciation dictionary
+// and what the model knows) and /api/voice (the voice model, about 115 MB, kept on the device after
+// the first time; a download that broke off goes on where it stopped). Nothing the learner wrote leaves the device.
 import type { MakerReply, MakerRequest } from "./maker-messages.ts";
+import { modelUrl, PIECE } from "./voice-files.ts";
 import { phonemesOf, tidy, wordTimes, type Dictionary, type VoiceLang } from "./phonemes.ts";
 
 const RATE = 24000;
@@ -71,21 +72,15 @@ async function piece(address: string): Promise<ArrayBuffer> {
   const response = await fetch(address);
   if (!response.ok) throw new Error(`voice model ${response.status}`);
   const data = await response.arrayBuffer();
-  await store
-    ?.put(address, new Response(data.slice(0), { headers: { "Content-Type": "audio/mpeg" } }))
-    .catch(() => undefined);
+  await store?.put(address, new Response(data.slice(0))).catch(() => undefined);
   return data;
 }
 
-async function openVoice(
-  lang: VoiceLang,
-  folder: string,
-  progress: (share: number) => void,
-): Promise<Voice> {
-  const about = JSON.parse(new TextDecoder().decode(await piece(`${folder}/${lang}.mp3`))) as {
-    pieces: number;
+async function openVoice(lang: VoiceLang, progress: (share: number) => void): Promise<Voice> {
+  const response = await fetch(`${ENGINE}/${lang}.json`);
+  if (!response.ok) throw new Error(`voice model ${response.status}`);
+  const about = (await response.json()) as {
     bytes: number;
-    piece: number;
     vocab: Record<string, number>;
     style: number[][];
     scale: number;
@@ -93,16 +88,16 @@ async function openVoice(
   const model = new Uint8Array(about.bytes);
   let next = 0;
   let got = 0;
-  // Four at a time: quick on a good line, and gentle on a phone.
+  // Three at a time: quick on a good line, and it leaves room for the clips being played.
   await Promise.all(
-    Array.from({ length: 4 }, async () => {
-      while (next < about.pieces) {
-        const n = next;
-        next += 1;
-        const data = await piece(`${folder}/${lang}-${String(n).padStart(2, "0")}.mp3`);
-        model.set(new Uint8Array(data), n * about.piece);
-        got += 1;
-        progress(got / about.pieces);
+    Array.from({ length: 3 }, async () => {
+      while (next < about.bytes) {
+        const from = next;
+        next += PIECE;
+        const data = await piece(modelUrl(lang, from, Math.min(next, about.bytes) - 1));
+        model.set(new Uint8Array(data), from);
+        got += data.byteLength;
+        progress(got / about.bytes);
       }
     }),
   );
@@ -115,7 +110,7 @@ async function make(request: MakerRequest): Promise<void> {
   const { id, lang, text } = request;
   let voice = voices.get(lang);
   if (!voice) {
-    voice = openVoice(lang, request.model, (share) => reply({ id, kind: "progress", share }));
+    voice = openVoice(lang, (share) => reply({ id, kind: "progress", share }));
     voices.set(lang, voice);
     voice.catch(() => voices.delete(lang));
   }
@@ -124,6 +119,7 @@ async function make(request: MakerRequest): Promise<void> {
     theDictionary(),
     theRuntime(),
   ]);
+  if (text === null) return reply({ id, kind: "open" });
   const symbols = [...phonemesOf(text, lang, say)].filter((s) => s in vocab);
   if (!symbols.length) throw new Error("nothing to say");
   const row = style[Math.min(style.length, symbols.length) - 1];

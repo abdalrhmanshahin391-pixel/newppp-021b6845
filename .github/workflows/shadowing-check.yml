@@ -32,8 +32,8 @@ jobs:
           node-version: "22"
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
-      - name: The judge, the planner and the pronunciation rules
-        run: node --test src/lib/shadowing/shadowing.test.ts src/lib/repeat/match.test.ts src/lib/service-access.test.ts
+      - name: The judge, the planner, the recordings' places and the pronunciation rules
+        run: node --test src/lib/shadowing/shadowing.test.ts src/lib/voice/voice-files.test.ts src/lib/repeat/match.test.ts src/lib/service-access.test.ts
       - run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps ${{ matrix.browser }}

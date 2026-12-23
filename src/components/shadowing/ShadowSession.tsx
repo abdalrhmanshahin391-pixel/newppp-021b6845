@@ -1,27 +1,33 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Check, Pause, Play, RotateCcw, SkipForward, X } from "lucide-react";
-import { hearingMode, listen, repeatSounds, type Hearing } from "@/components/repeat/repeat-voice";
+import {
+  hearingMode,
+  LAST_WORDS_MS,
+  listen,
+  repeatSounds,
+  type Hearing,
+} from "@/components/repeat/repeat-voice";
 import { wakeAudio } from "@/lib/voice/audio";
-import { prepareVoice, sayText, type SaidBy } from "@/lib/voice/free-voice";
+import { prepareVoice, sayText, SLOW, type SaidBy } from "@/lib/voice/free-voice";
 import { watchDownload } from "@/lib/voice/maker";
-import type { ShadowItem, ShadowLang } from "@/lib/shadowing/cards";
+import type { ShadowItem } from "@/lib/shadowing/cards";
 import { judge, type Judged, type JudgedWord } from "@/lib/shadowing/judge";
 import type { Outcome } from "@/lib/shadowing/progress";
 import { soundName, soundTip } from "@/lib/shadowing/tips";
 
 type Lang = "en" | "ar";
 type Phase = "loading" | "speaking" | "listening" | "judged" | "paused" | "right";
-type Problem = null | "denied" | "off" | "failed";
+/** "mute": the voice would not sound, and the browser wants a tap before it does. */
+type Problem = null | "denied" | "off" | "failed" | "mute";
 
 /** How one card of the session went: its result, and the sound that gave trouble. */
 export type ShadowResult = { item: ShadowItem; outcome: Outcome; sound: string | null };
 
-/** Silence this long before the first word, or after the last new word, ends a try. */
-const FIRST_WORD_MS = 8000;
-const AFTER_WORD_MS = 2400;
-/** The recogniser's last words can come a moment after it is told to stop. */
-const LAST_WORDS_MS = 900;
-const NEXT_AFTER_MS = 1200;
+/** Silence this long ends a try: before the first word, in the middle, and once all was said. */
+const FIRST_WORD_MS = 6500;
+const AFTER_WORD_MS = 2200;
+const ALL_SAID_MS = 900;
+const NEXT_AFTER_MS = 750;
 /** How many cards ahead get their voice ready. */
 const AHEAD = 3;
 
@@ -30,6 +36,15 @@ type Run = { abort: AbortController; hearing: Hearing | null; timers: number[] }
 
 export function clock(seconds: number) {
   return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
+}
+
+/** A player fills the screen: the page behind it neither scrolls nor bounces while it is open. */
+export function useStage() {
+  useEffect(() => {
+    window.scrollTo({ top: 0 });
+    document.documentElement.classList.add("sh-open");
+    return () => document.documentElement.classList.remove("sh-open");
+  }, []);
 }
 
 /** The word a hint can talk about: the first one that came out close. */
@@ -46,7 +61,6 @@ const bareWord = (word: string) => word.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$
  */
 export function ShadowSession({
   lang,
-  speech,
   scope,
   items,
   onOutcome,
@@ -54,7 +68,6 @@ export function ShadowSession({
   onQuit,
 }: {
   lang: Lang;
-  speech: ShadowLang;
   scope: string;
   items: ShadowItem[];
   /** Told as each card ends, so leaving in the middle keeps what was done. */
@@ -74,7 +87,6 @@ export function ShadowSession({
   const [download, setDownload] = useState<number | null>(null);
   const [showMeaning, setShowMeaning] = useState(false);
   const [past, setPast] = useState<{ item: ShadowItem; right: boolean } | null>(null);
-  const [seconds, setSeconds] = useState(0);
 
   const run = useRef<Run | null>(null);
   const slowRef = useRef(false);
@@ -146,7 +158,7 @@ export function ShadowSession({
   const hear = useCallback(
     (at: number) => {
       const current = newRun();
-      const { text } = turns[at].item;
+      const { text, lang: speech } = turns[at].item;
       const live = () => run.current === current && !current.abort.signal.aborted;
       let heard = "";
       let settled = false;
@@ -192,7 +204,10 @@ export function ShadowSession({
         maxMs: 3000 + text.split(" ").length * 800,
         onHeard: (words) => {
           if (settled || !live()) return;
-          if (words !== heard && hearingMode() === "live") silence(AFTER_WORD_MS);
+          if (words !== heard && hearingMode() === "live") {
+            const all = words.split(/\s+/).length >= text.split(/\s+/).length;
+            silence(all ? ALL_SAID_MS : AFTER_WORD_MS);
+          }
           heard = words;
           const soFar = judge(text, heard, speech);
           setJudged(soFar);
@@ -206,34 +221,39 @@ export function ShadowSession({
       });
       if (hearingMode() === "live") silence(FIRST_WORD_MS);
     },
-    [move, newRun, record, speech, turns],
+    [move, newRun, record, turns],
   );
 
   const say = useCallback(
     (at: number) => {
       const current = newRun();
-      const { text } = turns[at].item;
+      const { text, lang: speech } = turns[at].item;
       setJudged(null);
       setProblem(null);
       setLit(0);
       setPhase("loading");
       void sayText(text, speech, {
         signal: current.abort.signal,
-        slow: slowRef.current,
+        pace: slowRef.current ? SLOW : 1,
         onStart: (by) => {
           setSaidBy(by);
           setPhase("speaking");
           // Only now, so the card on the screen is never kept waiting by the ones after it.
           turns
             .slice(at + 1, at + 1 + AHEAD)
-            .forEach((next) => void prepareVoice(next.item.text, speech));
+            .forEach((next) => void prepareVoice(next.item.text, next.item.lang));
         },
         onWord: setLit,
-      }).then(() => {
-        if (run.current === current && !current.abort.signal.aborted) hear(at);
+      }).then((how) => {
+        if (run.current !== current || current.abort.signal.aborted) return;
+        // Nothing was heard, so there is nothing to say back yet.
+        if (how === "blocked") {
+          setProblem("mute");
+          setPhase("paused");
+        } else hear(at);
       });
     },
-    [hear, newRun, speech, turns],
+    [hear, newRun, turns],
   );
 
   // Each new card is said, then listened for. (`say` changes when a card is queued again; that must
@@ -245,16 +265,15 @@ export function ShadowSession({
     trouble.current = null;
     setShowMeaning(false);
     sayRef.current(index);
-    window.scrollTo({ top: 0 });
   }, [index]);
   useEffect(() => stopRun, [stopRun]);
+  useStage();
   useEffect(() => watchDownload(setDownload), []);
 
   useEffect(() => {
     const id = window.setInterval(() => {
       if (standing.current) return;
       secondsRef.current += 1;
-      setSeconds(secondsRef.current);
     }, 1000);
     return () => window.clearInterval(id);
   }, []);
@@ -272,6 +291,7 @@ export function ShadowSession({
   }, [stopRun]);
 
   const { item, again } = turns[index];
+  const speech = item.lang;
   const shown = useMemo(() => item.text.split(/\s+/).filter(Boolean), [item.text]);
   const total = items.length;
   const verdict = phase === "judged" ? judged?.verdict : null;
@@ -298,12 +318,7 @@ export function ShadowSession({
 
   const label =
     phase === "loading"
-      ? download !== null
-        ? t(
-            `Getting the voice onto your device, first time only (115 MB): ${Math.round(download * 100)}%`,
-            `عم ننزّل الصوت على جهازك، أول مرة بس (115 ميجا): ${Math.round(download * 100)}%`,
-          )
-        : t("Getting the voice ready…", "عم نجهّز الصوت…")
+      ? t("Getting ready…", "عم نجهّز…")
       : phase === "speaking"
         ? t("Listen…", "اسمع…")
         : phase === "listening"
@@ -311,7 +326,9 @@ export function ShadowSession({
           : phase === "right"
             ? t("Well done! That's right", "أحسنت! طلعت صح")
             : phase === "paused"
-              ? t("Paused", "متوقف")
+              ? problem === "mute"
+                ? t("Tap ▶ to hear it", "اضغط ▶ عشان تسمعها")
+                : t("Paused", "متوقف")
               : problem === "denied" || problem === "off"
                 ? t("The microphone is off", "المايك مسكّر")
                 : verdict === "close"
@@ -329,6 +346,10 @@ export function ShadowSession({
           : "";
 
   const retry = phase === "judged" || phase === "paused";
+  const sayAgain = () => {
+    wakeAudio();
+    say(index);
+  };
   const leave = () => advance(index, tries.current ? "wrong" : "unheard");
 
   return (
@@ -341,27 +362,24 @@ export function ShadowSession({
         >
           <X aria-hidden="true" />
         </button>
-        <span>{scope}</span>
+        <span>
+          <bdi>{scope}</bdi>
+        </span>
         <span className="sh-top-end" aria-hidden="true" />
       </header>
 
-      <div className="sh-feed" data-help={phase === "judged" || undefined}>
-        {past && (
-          <div className="sh-card is-past">
-            {past.right && (
-              <span className="sh-tick">
-                <Check strokeWidth={3} aria-hidden="true" />
-              </span>
-            )}
-            <p className="sh-line" dir="ltr" lang={speech}>
-              {past.item.text}
-            </p>
-            <p className="sh-meaning">{past.item.meaning}</p>
-          </div>
-        )}
-        <div className="sh-card is-now" key={index} data-phase={phase}>
+      <div className="sh-stage">
+        <p className="sh-past" dir="ltr" data-right={past?.right || undefined}>
+          {past && (
+            <>
+              {past.right && <Check strokeWidth={3} aria-hidden="true" />}
+              <span lang={past.item.lang}>{past.item.text}</span>
+            </>
+          )}
+        </p>
+        <div className="sh-card" data-phase={phase}>
           {phase === "right" && (
-            <span className="sh-tick is-new">
+            <span className="sh-tick">
               <Check strokeWidth={3} aria-hidden="true" />
             </span>
           )}
@@ -369,7 +387,7 @@ export function ShadowSession({
             {phase === "listening" && <span className="sh-mic" aria-hidden="true" />}
             {label}
           </p>
-          {(item.word || again) && (
+          <div className="sh-body" key={index}>
             <p className="sh-tags">
               {again && <span>{t("Once more", "مرة ثانية")}</span>}
               {item.word && (
@@ -381,194 +399,185 @@ export function ShadowSession({
                 </span>
               )}
             </p>
-          )}
-          <p className="sh-line" dir="ltr" lang={speech} aria-label={item.text}>
-            {shown.map((word, n) => (
-              <span key={n} data-look={lookOf(n) || undefined}>
-                {word}
-                {n < shown.length - 1 ? " " : ""}
-              </span>
-            ))}
-          </p>
-          {item.meaning &&
-            (showMeaning || phase === "right" ? (
-              <p className="sh-meaning">{item.meaning}</p>
-            ) : (
-              <button type="button" className="sh-show" onClick={() => setShowMeaning(true)}>
-                {t("Show translation", "إظهار الترجمة")}
-              </button>
-            ))}
-          {saidBy === "browser" && phase !== "loading" && (
-            <p className="sh-aside">
-              {t(
-                "This card is in your browser's own voice: ours isn't available on this device yet.",
-                "هالكرت بصوت المتصفح، لأن صوتنا مش متوفر على هالجهاز لسا.",
-              )}
+            <p
+              className="sh-line"
+              dir="ltr"
+              lang={speech}
+              aria-label={item.text}
+              data-long={item.text.length > 48 || undefined}
+            >
+              {shown.map((word, n) => (
+                <span key={n} data-look={lookOf(n) || undefined}>
+                  {word}
+                  {n < shown.length - 1 ? " " : ""}
+                </span>
+              ))}
             </p>
-          )}
-
-          {phase === "judged" && (
-            <div className="sh-help">
-              {problem === "denied" ? (
-                <p>
-                  {t(
-                    "Allow the microphone for this site in the browser settings, then tap ▶.",
-                    "اسمح للموقع يستخدم المايك من إعدادات المتصفح، وبعدين اضغط ▶.",
-                  )}
-                </p>
-              ) : problem === "off" ? (
-                <p>
-                  {t(
-                    "Turn on Dictation in the device settings (General, Keyboard), then tap ▶.",
-                    "فعّل الإملاء (Dictation) من إعدادات الجهاز: عام، وبعدها لوحة المفاتيح، وبعدين اضغط ▶.",
-                  )}
-                </p>
-              ) : verdict === "silent" || problem ? (
-                <>
-                  <p>{t("This doesn't count against you.", "ما بتنحسب عليك.")}</p>
-                  <p>
-                    {t(
-                      "Bring the microphone closer or find a quieter spot, and try again.",
-                      "قرّب المايك أو روح لمكان أهدى، وجرّب كمان مرة.",
-                    )}
-                  </p>
-                </>
-              ) : close ? (
-                <>
-                  <p>
-                    {t("Heard:", "انسمعت:")}{" "}
-                    <bdi dir="ltr" lang={speech}>
-                      {close.heard}
-                    </bdi>
-                  </p>
-                  {tip && close.sound && (
-                    <p>
-                      <b>
-                        {close.sound === "length" || close.sound === "article" ? (
-                          t(soundName(close.sound).en, soundName(close.sound).ar)
-                        ) : (
-                          <>
-                            {t("Mind the", "انتبه لصوت")} <bdi dir="ltr">{close.sound}</bdi>
-                          </>
-                        )}
-                        .
-                      </b>{" "}
-                      {t(tip.en, tip.ar)}
-                    </p>
-                  )}
-                  {close.heard && (
-                    <p className="sh-pair" dir="ltr">
-                      {[bareWord(close.text), close.heard].map((word, n) => (
-                        <button
-                          key={word + n}
-                          type="button"
-                          className="sh-pill"
-                          onClick={() => {
-                            wakeAudio();
-                            const current = newRun();
-                            void sayText(word, speech, { signal: current.abort.signal });
-                          }}
-                        >
-                          <Play size={14} aria-hidden="true" /> {word}
-                        </button>
-                      ))}
-                    </p>
-                  )}
-                </>
+            {item.meaning &&
+              (showMeaning || phase === "right" ? (
+                <p className="sh-meaning">{item.meaning}</p>
               ) : (
-                <>
+                <button type="button" className="sh-show" onClick={() => setShowMeaning(true)}>
+                  {t("Show translation", "إظهار الترجمة")}
+                </button>
+              ))}
+            {phase === "judged" && (
+              <div className="sh-help">
+                {problem === "denied" ? (
                   <p>
                     {t(
-                      "The words with dots under them didn't come through.",
-                      "الكلمات اللي تحتها نقط ما انسمعت.",
+                      "Allow the microphone for this site in the browser settings, then tap ▶.",
+                      "اسمح للموقع يستخدم المايك من إعدادات المتصفح، وبعدين اضغط ▶.",
                     )}
                   </p>
+                ) : problem === "off" ? (
                   <p>
                     {t(
-                      "Hear it slowly, then say it again.",
-                      "اسمعها على البطيء، وقولها مرة ثانية.",
+                      "Turn on Dictation in the device settings (General, Keyboard), then tap ▶.",
+                      "فعّل الإملاء (Dictation) من إعدادات الجهاز: عام، وبعدها لوحة المفاتيح، وبعدين اضغط ▶.",
                     )}
                   </p>
-                </>
-              )}
-            </div>
-          )}
-
-          <div
-            className="sh-controls"
-            dir="ltr"
-            role="group"
-            aria-label={t("Card controls", "تحكم البطاقة")}
-          >
-            <button
-              type="button"
-              onClick={() => {
-                wakeAudio();
-                say(index);
-              }}
-              disabled={phase === "right"}
-              aria-label={t("Hear it again", "اسمعها كمان مرة")}
-            >
-              <RotateCcw aria-hidden="true" />
-            </button>
-            {retry ? (
-              <button
-                type="button"
-                className="is-main"
-                onClick={() => {
-                  wakeAudio();
-                  if (phase === "paused" && !tries.current) say(index);
-                  else hear(index);
-                }}
-                aria-label={t("Try again", "جرّب كمان مرة")}
-              >
-                <Play aria-hidden="true" />
-              </button>
-            ) : (
-              <button
-                type="button"
-                onClick={() => {
-                  stopRun();
-                  setPhase("paused");
-                }}
-                disabled={phase === "right"}
-                aria-label={t("Pause", "إيقاف")}
-              >
-                <Pause aria-hidden="true" />
-              </button>
+                ) : verdict === "silent" || problem ? (
+                  <p>
+                    {t(
+                      "This doesn't count against you. Bring the microphone closer and try again.",
+                      "ما بتنحسب عليك. قرّب المايك وجرّب كمان مرة.",
+                    )}
+                  </p>
+                ) : close ? (
+                  <>
+                    <p>
+                      {t("Heard:", "انسمعت:")}{" "}
+                      <bdi dir="ltr" lang={speech}>
+                        {close.heard}
+                      </bdi>
+                    </p>
+                    {tip && close.sound && (
+                      <p>
+                        <b>
+                          {close.sound === "length" || close.sound === "article" ? (
+                            t(soundName(close.sound).en, soundName(close.sound).ar)
+                          ) : (
+                            <>
+                              {t("Mind the", "انتبه لصوت")} <bdi dir="ltr">{close.sound}</bdi>
+                            </>
+                          )}
+                          .
+                        </b>{" "}
+                        {t(tip.en, tip.ar)}
+                      </p>
+                    )}
+                    {close.heard && (
+                      <p className="sh-pair" dir="ltr">
+                        {[bareWord(close.text), close.heard].map((word, n) => (
+                          <button
+                            key={word + n}
+                            type="button"
+                            className="sh-pill"
+                            onClick={() => {
+                              wakeAudio();
+                              const current = newRun();
+                              void sayText(word, speech, { signal: current.abort.signal });
+                            }}
+                          >
+                            <Play size={14} aria-hidden="true" /> {word}
+                          </button>
+                        ))}
+                      </p>
+                    )}
+                  </>
+                ) : (
+                  <p>
+                    {t(
+                      "The words with dots under them didn't come through. Hear it slowly, then say it again.",
+                      "الكلمات اللي تحتها نقط ما انسمعت. اسمعها على البطيء، وقولها مرة ثانية.",
+                    )}
+                  </p>
+                )}
+                {verdict !== "silent" && !problem && (
+                  <button type="button" className="sh-mine" onClick={() => advance(index, "mine")}>
+                    {t("I'm sure I said it right", "أنا متأكد إني قلتها صح")}
+                  </button>
+                )}
+              </div>
             )}
-            <button
-              type="button"
-              onClick={leave}
-              disabled={phase === "right"}
-              aria-label={t("Next card", "الكرت اللي بعده")}
-            >
-              <SkipForward aria-hidden="true" />
-            </button>
-            <button
-              type="button"
-              className="sh-slow"
-              aria-pressed={slow}
-              disabled={phase === "right"}
-              onClick={() => {
-                slowRef.current = !slow;
-                setSlow(!slow);
-                wakeAudio();
-                say(index);
-              }}
-            >
-              {t("Slow", "بطيء")}
-            </button>
           </div>
-          {phase === "judged" && verdict !== "silent" && !problem && (
-            <button type="button" className="sh-mine" onClick={() => advance(index, "mine")}>
-              {t("I'm sure I said it right", "أنا متأكد إني قلتها صح")}
-            </button>
+          {saidBy === "browser" && (
+            <p className="sh-aside">
+              {download !== null
+                ? t(
+                    `Your device's voice for now. Ours is on its way: ${Math.round(download * 100)}%`,
+                    `هاد صوت جهازك مؤقتًا. صوتنا بالطريق: ${Math.round(download * 100)}%`,
+                  )
+                : t("Your device's voice", "صوت جهازك")}
+            </p>
           )}
         </div>
       </div>
 
-      <footer className="sh-bar">
+      <footer className="sh-dock">
+        <div
+          className="sh-controls"
+          dir="ltr"
+          role="group"
+          aria-label={t("Card controls", "تحكم البطاقة")}
+        >
+          <button
+            type="button"
+            onClick={sayAgain}
+            disabled={phase === "right"}
+            aria-label={t("Hear it again", "اسمعها كمان مرة")}
+          >
+            <RotateCcw aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            className="sh-slow"
+            aria-pressed={slow}
+            disabled={phase === "right"}
+            onClick={() => {
+              slowRef.current = !slow;
+              setSlow(!slow);
+              sayAgain();
+            }}
+          >
+            {t("Slow", "بطيء")}
+          </button>
+          <button
+            type="button"
+            className="is-main"
+            disabled={phase === "right"}
+            onClick={() => {
+              if (!retry) {
+                stopRun();
+                setPhase("paused");
+                return;
+              }
+              if (phase === "paused" && !tries.current) sayAgain();
+              else {
+                wakeAudio();
+                hear(index);
+              }
+            }}
+            aria-label={retry ? t("Try again", "جرّب كمان مرة") : t("Pause", "إيقاف")}
+          >
+            {retry ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
+          </button>
+          <span className="sh-count" aria-hidden="true">
+            {Math.min(index + 1, total)}/{total}
+          </span>
+          <button
+            type="button"
+            onClick={() => {
+              wakeAudio();
+              leave();
+            }}
+            disabled={phase === "right"}
+            aria-label={t("Next card", "الكرت اللي بعده")}
+          >
+            <SkipForward aria-hidden="true" />
+          </button>
+        </div>
         <span
           className="sh-track"
           role="progressbar"
@@ -578,9 +587,6 @@ export function ShadowSession({
           aria-label={t("Cards done", "الكروت اللي خلصت")}
         >
           <span style={{ transform: `scaleX(${index / turns.length})` }} />
-        </span>
-        <span dir="ltr">
-          {Math.min(index + 1, total)}/{total} · {clock(seconds)}
         </span>
       </footer>
     </div>

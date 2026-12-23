@@ -10,5 +10,6 @@ Loaded by `src/lib/voice/maker.worker.ts` only, and only when a card has no reco
   https://github.com/echogarden-project/espeak-ng (branch `fork`). Changed here: the data file was
   cut down to German and English; the program itself is the package's.
 
-The voice itself (Thorsten for German, Heart for English, both Apache 2.0) is not here: it is built
-by `scripts/voice-engine` and copied to the word-audio storage from `/admin/shadowing-voice`.
+`de.json` and `en.json` say what each voice model knows. The models themselves (Thorsten for German,
+Heart for English, both Apache 2.0) are not here: `scripts/voice-engine` builds them into the
+`shadowing-voice-v1` release, and `/api/voice` serves them from there.

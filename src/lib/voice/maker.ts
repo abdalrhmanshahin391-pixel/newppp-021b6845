@@ -1,8 +1,8 @@
-// The page's side of maker.worker.ts: asks for a text in the free voice, keeps every clip on the
-// device, and tells the page how far the first download is.
+// The page's side of maker.worker.ts: the free voice on the learner's own device, for the cards that
+// nobody recorded. The voice is 115 MB, so it comes in the background while the learner already
+// practises with the browser's voice, once per device, and nobody ever waits for it.
 import type { WordTimes } from "@/lib/shadowing/clip";
 import { textKey } from "@/lib/shadowing/cards";
-import { VOICE_FOLDER, voiceFileUrl } from "@/lib/shadowing/voice-library";
 import type { MakerReply, MakerRequest } from "./maker-messages";
 import type { VoiceLang } from "./phonemes";
 
@@ -10,14 +10,18 @@ export type MadeClip = { audio: Float32Array<ArrayBuffer>; rate: number; words: 
 
 const CACHE = "uzywa-made-voice-v1";
 const MAX_KEPT = 500;
-/** A device that has not answered by then is too slow for this: the browser's voice steps in. */
-const PATIENCE_MS = 90_000;
+/** No news from the voice for this long: this device or line is too slow for it. */
+const PATIENCE_MS = 60_000;
+/** After a line that broke, the download is not tried again sooner than this. */
+const RETRY_MS = 60_000;
 
 let worker: Worker | null = null;
-/** Set after a failure that would only repeat (no model yet, no memory): stops asking this visit. */
+/** Set after a failure that would only repeat (no memory, a wrong sound): stops for this visit. */
 let broken = false;
 let nextId = 0;
 const waiting = new Map<number, (reply: MakerReply) => void>();
+const open: Partial<Record<VoiceLang, "coming" | "ready">> = {};
+let lastTry = 0;
 
 const watchers = new Set<(share: number | null) => void>();
 let share: number | null = null;
@@ -30,6 +34,18 @@ export function watchDownload(tell: (share: number | null) => void): () => void 
   watchers.add(tell);
   tell(share);
   return () => void watchers.delete(tell);
+}
+
+function giveUp(reason: string) {
+  broken = true;
+  worker?.terminate();
+  worker = null;
+  delete open.de;
+  delete open.en;
+  setShare(null);
+  const left = [...waiting.entries()];
+  waiting.clear();
+  left.forEach(([id, answer]) => answer({ id, kind: "failed", reason }));
 }
 
 function theWorker(): Worker | null {
@@ -45,18 +61,85 @@ function theWorker(): Worker | null {
   return worker;
 }
 
-function giveUp(reason: string) {
-  broken = true;
-  worker?.terminate();
-  worker = null;
-  setShare(null);
-  const left = [...waiting.entries()];
-  waiting.clear();
-  left.forEach(([id, answer]) => answer({ id, kind: "failed", reason }));
+async function ask(lang: VoiceLang, text: string | null): Promise<MakerReply> {
+  const id = (nextId += 1);
+  const at = theWorker();
+  if (!at) return { id, kind: "failed", reason: "no voice here" };
+  return new Promise((resolve) => {
+    let timer = 0;
+    const patience = () => {
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => giveUp("too slow"), PATIENCE_MS);
+    };
+    patience();
+    waiting.set(id, (reply) => {
+      if (reply.kind === "progress") {
+        patience();
+        setShare(reply.share);
+        if (reply.share === 1) mark(true);
+        return;
+      }
+      window.clearTimeout(timer);
+      waiting.delete(id);
+      resolve(reply);
+    });
+    const request: MakerRequest = { id, lang, text };
+    at.postMessage(request);
+  });
 }
 
-const address = (text: string, lang: VoiceLang) =>
-  `/__made-voice/${VOICE_FOLDER}/${lang}/${textKey(text)}`;
+// A device without the memory for the voice closes the whole tab, and nothing can catch that. So a
+// mark is left while the voice is being opened; a mark that is still there at the next visit says
+// that the tab died, and this device keeps to the browser's voice.
+const MARK = "uzywa-voice-opening";
+function mark(on: boolean) {
+  try {
+    if (on) localStorage.setItem(MARK, "1");
+    else localStorage.removeItem(MARK);
+  } catch {
+    /* a private window */
+  }
+}
+/** Read once, before this visit leaves a mark of its own. */
+const diedHere = (() => {
+  try {
+    return localStorage.getItem(MARK) !== null;
+  } catch {
+    return false;
+  }
+})();
+/** Left on purpose while it was opening: that is no failure. */
+const left = () => {
+  if (!diedHere) mark(false);
+};
+
+/** A learner who saves data, or is on a phone line that says so, is not sent 115 MB. */
+function dearLine(): boolean {
+  const line = (navigator as unknown as { connection?: { saveData?: boolean; type?: string } })
+    .connection;
+  return Boolean(line?.saveData) || line?.type === "cellular";
+}
+
+/** Brings the voice to this device, quietly; asking again changes nothing. */
+export function bringVoice(lang: VoiceLang): void {
+  if (typeof Worker === "undefined" || broken || diedHere || open[lang] || dearLine()) return;
+  if (Object.values(open).includes("coming") || Date.now() - lastTry < RETRY_MS) return;
+  open[lang] = "coming";
+  window.addEventListener("pagehide", left, { once: true });
+  void ask(lang, null).then((answer) => {
+    mark(false);
+    setShare(null);
+    if (answer.kind === "open") open[lang] = "ready";
+    else {
+      delete open[lang];
+      lastTry = Date.now();
+      if (answer.kind === "failed" && !/voice model|fetch|network|load/i.test(answer.reason))
+        if (!broken) giveUp(answer.reason);
+    }
+  });
+}
+
+const address = (text: string, lang: VoiceLang) => `/__made-voice/v1/${lang}/${textKey(text)}`;
 
 async function kept(text: string, lang: VoiceLang): Promise<MadeClip | null> {
   try {
@@ -93,69 +176,55 @@ async function keep(text: string, lang: VoiceLang, clip: MadeClip): Promise<void
   }
 }
 
-/** Texts waiting their turn: one is made at a time, and the one on the screen goes first. */
-const line: { name: string; go: () => void }[] = [];
+/**
+ * Texts waiting their turn: one is made at a time, in the order they will be heard. Making a
+ * sentence takes about as long as hearing it, so a text whose moment has come and is not even begun
+ * is let go (the browser's voice says it), and the time goes to the ones after it.
+ */
+const line: { name: string; go: (yours: boolean) => void }[] = [];
+const MAX_WAITING = 4;
 let wanted = "";
 let busy = false;
 const nameOf = (text: string, lang: VoiceLang) => `${lang}:${text}`;
+const letGo = (at: number) => at >= 0 && line.splice(at, 1)[0].go(false);
 function nextInLine() {
-  const first = line.findIndex((one) => one.name === wanted);
-  const [next] = line.splice(Math.max(0, first), 1);
+  const next = line.shift();
   busy = Boolean(next);
-  next?.go();
+  next?.go(true);
 }
-/** The learner is waiting for this one now: it is made before the ones prepared ahead. */
+/** The learner hears this one now. */
 export function hurryClip(text: string, lang: VoiceLang): void {
   wanted = nameOf(text, lang);
+  letGo(line.findIndex((one) => one.name === wanted));
 }
 
-/** The text in the free voice, made on this device; null when this device cannot. */
+/** The text in the free voice, made on this device; null while the voice is not on it. */
 export async function makeClip(text: string, lang: VoiceLang): Promise<MadeClip | null> {
   const before = await kept(text, lang);
   if (before) return before;
-  if (busy) await new Promise<void>((go) => line.push({ name: nameOf(text, lang), go }));
+  if (open[lang] !== "ready") {
+    bringVoice(lang);
+    return null;
+  }
+  if (busy) {
+    const name = nameOf(text, lang);
+    if (name === wanted) return null;
+    if (line.length >= MAX_WAITING) letGo(0);
+    if (!(await new Promise<boolean>((go) => line.push({ name, go })))) return null;
+  }
   busy = true;
   try {
-    return await makeNow(text, lang);
+    const answer = await ask(lang, text);
+    if (answer.kind === "done") {
+      const clip = { audio: answer.audio, rate: answer.rate, words: answer.words };
+      void keep(text, lang, clip);
+      return clip;
+    }
+    // Asking again for every card would not help.
+    if (answer.kind === "failed" && !broken && !/nothing to say/.test(answer.reason))
+      giveUp(answer.reason);
+    return null;
   } finally {
     nextInLine();
   }
-}
-
-async function makeNow(text: string, lang: VoiceLang): Promise<MadeClip | null> {
-  const at = theWorker();
-  if (!at) return null;
-  const id = (nextId += 1);
-  const answer = await new Promise<MakerReply>((resolve) => {
-    let timer = 0;
-    const patience = () => {
-      window.clearTimeout(timer);
-      timer = window.setTimeout(() => giveUp("too slow"), PATIENCE_MS);
-    };
-    patience();
-    waiting.set(id, (reply) => {
-      if (reply.kind === "progress") {
-        patience();
-        setShare(reply.share < 1 ? reply.share : null);
-        return;
-      }
-      window.clearTimeout(timer);
-      waiting.delete(id);
-      resolve(reply);
-    });
-    const request: MakerRequest = { id, lang, text, model: voiceFileUrl("engine") };
-    at.postMessage(request);
-  });
-  if (answer.kind !== "done") {
-    // No model on the site yet, or no memory for it: asking again for every card would not help.
-    if (
-      answer.kind === "failed" &&
-      /voice model|memory|alloc|the voice|import/i.test(answer.reason)
-    )
-      if (!broken) giveUp(answer.reason);
-    return null;
-  }
-  const clip = { audio: answer.audio, rate: answer.rate, words: answer.words };
-  void keep(text, lang, clip);
-  return clip;
 }

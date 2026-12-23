@@ -2,7 +2,8 @@
 
     python export_engine.py <output folder>
 
-Writes <lang>.onnx (eight-bit) and <lang>.json (the symbols the model knows and the voice's style),
+Writes <lang>.onnx (eight-bit) and <lang>.json (its size, the symbols it knows and the voice's style;
+copy it to public/voice-engine),
 then says a few sentences with both the full and the small model, to compare them.
 """
 import json
@@ -63,7 +64,7 @@ for lang, repo, voice in (("de", "Thorsten-Voice/Kokoro", "voices/thorsten.pt"),
     quantize_dynamic(str(full), str(small), weight_type=QuantType.QUInt8)
     # The voice's style for every length up to 130 symbols, as whole numbers of a 1/4096.
     kept = style[:130].squeeze(1).numpy()
-    (out / f"{lang}.json").write_text(json.dumps({"vocab": model.vocab, "style": np.round(kept * 4096).astype(int).tolist(), "scale": 4096}))
+    (out / f"{lang}.json").write_text(json.dumps({"vocab": model.vocab, "style": np.round(kept * 4096).astype(int).tolist(), "scale": 4096, "bytes": small.stat().st_size}))
     sessions = {name: ort.InferenceSession(str(path), providers=["CPUExecutionProvider"]) for name, path in (("full", full), ("small", small))}
     print(lang, {name: round(path.stat().st_size / 1e6, 1) for name, path in (("full", full), ("small", small))}, flush=True)
     g2p = EspeakG2P(language="de" if lang == "de" else "en-us")

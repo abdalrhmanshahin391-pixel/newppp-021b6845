@@ -1,6 +1,6 @@
 name: Shadowing voice
 # Records the shadowing page's voice (scripts/voice-library) on GitHub's free machines and keeps it
-# as a release, from which /admin/shadowing-voice copies it to the site. Run it by hand when the
+# as a release, from which the site's /api/voice serves it. Run it by hand when the
 # lessons get new words; nothing here touches the site or its database.
 on:
   workflow_dispatch:
@@ -58,5 +58,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/voice-library/index.py out
-          gh release view shadowing-voice-v1 >/dev/null 2>&1 || gh release create shadowing-voice-v1 --prerelease --title "Shadowing voice v1" --notes "The recorded voice of the shadowing page: German by Thorsten (Kokoro, Apache 2.0), English by Heart (Kokoro, Apache 2.0). Copied to the site from /admin/shadowing-voice."
+          gh release view shadowing-voice-v1 >/dev/null 2>&1 || gh release create shadowing-voice-v1 --prerelease --title "Shadowing voice v1" --notes "The recorded voice of the shadowing page: German by Thorsten (Kokoro, Apache 2.0), English by Heart (Kokoro, Apache 2.0). Served by the site through /api/voice."
           gh release upload shadowing-voice-v1 out/voice-*.json out/index.json out/doubts.json --clobber
+      # The site keeps every stretch for good (see src/lib/voice/voice-files.ts), so the joined files
+      # are left here to be put in under a new name, together with their lists.
+      - run: node scripts/voice-library/pack.mjs out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clips
+          path: |
+            out/clips-*.bin
+            public/voice/*.txt

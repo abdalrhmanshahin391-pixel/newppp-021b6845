@@ -379,8 +379,11 @@ function RepeatGame({
       setPhase("speaking");
       const next = round[at + 1];
       if (next) void prepareVoice(next.en, speech);
-      void sayText(round[at].en, speech, { signal: current.abort.signal }).then(() => {
-        if (run.current === current && !current.abort.signal.aborted) hear(at);
+      void sayText(round[at].en, speech, { signal: current.abort.signal }).then((how) => {
+        if (run.current !== current || current.abort.signal.aborted) return;
+        // Nothing was heard, so there is nothing to repeat yet: ▶ says it, from inside a tap.
+        if (how === "blocked") setPhase("paused");
+        else hear(at);
       });
     },
     [hear, newRun, round, speech],

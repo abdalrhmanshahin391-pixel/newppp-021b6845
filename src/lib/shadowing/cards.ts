@@ -9,6 +9,8 @@ export type ShadowItem = {
   key: string;
   text: string;
   meaning: string;
+  /** The language it is said and heard in: a learner's German deck can hold English cards. */
+  lang: ShadowLang;
   /** The card's own word, when `text` is the example sentence around it. */
   word: string | null;
 };
@@ -59,6 +61,40 @@ export function textKey(text: string): string {
   return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36);
 }
 
+// Which of the two languages a line is in: words that only one of them uses, and German's letters.
+const GERMAN = new Set(
+  "in an was so hat bin der die das den dem des ein eine einen einem einer eines und oder aber nicht kein keine keinen ich du er sie es wir ihr mich dich sich mir dir ihm ihnen uns euch mein meine meinen dein sein seine ihre ihren unser ist sind bin bist war waren wird werden wurde worden habe hast hat haben hatte kann kannst können muss müssen soll sollen will wollen möchte darf mag auf aus bei mit nach seit von vom zu zum zur für ohne gegen über unter vor hinter neben zwischen am im ins beim wie wo wer wen wem wann warum welche welcher wenn weil dass ob als auch noch schon nur sehr mehr hier dort heute morgen gestern jetzt immer nie bitte danke ja nein gut guten geht kommt macht gibt mal doch man alle alles viel viele vielen dank etwas nichts herr frau stimmt".split(
+    " ",
+  ),
+);
+const ENGLISH = new Set(
+  "the a an and or but not no i you he she it we they me him her us them my your his its our their this that these those is are am was were be been being do does did have has had can could will would shall should may might must to of in on at by for with from about into over after before between under up out off as if than then when where why how what who which there here very more most much many some any all every each just also too get got gets go goes going make makes take takes want need know think say said tell please thanks thank yes good morning".split(
+    " ",
+  ),
+);
+
+/** German or English, by the line's own words; null when nothing tells ("Restaurant"). */
+export function languageOf(line: string): ShadowLang | null {
+  if (/[äöüß]/i.test(line)) return "de";
+  const words = line.toLowerCase().match(/\p{L}+(?:'\p{L}+)?/gu) ?? [];
+  let german = 0;
+  let english = 0;
+  for (const word of words) {
+    const de = GERMAN.has(word.replace(/'.*/, ""));
+    const en = ENGLISH.has(word) || (!de && /'(?:s|t|re|ve|ll|d|m)$/.test(word));
+    if (de && !en) german += 1;
+    if (en && !de) english += 1;
+  }
+  // A noun in the middle of a German sentence has a capital; English only gives one to names.
+  if (
+    german === english &&
+    /\p{Ll} \p{Lu}\p{Ll}+(?:ung|heit|keit|schaft|chen|lich|en|er|e)\b/u.test(line)
+  )
+    german += 1;
+  if (german === english) return null;
+  return german > english ? "de" : "en";
+}
+
 const plain = (word: string) =>
   word
     .toLowerCase()
@@ -88,7 +124,15 @@ const firstSentence = (lines: string[]) =>
     .find((sentence) => speakable(sentence) && wordsOf(sentence).length >= 3);
 
 /** What one card gives to say, or null when it has nothing sayable. */
-export function shadowItem(card: { front: string; back: string }): ShadowItem | null {
+export function shadowItem(
+  card: { front: string; back: string },
+  deck: ShadowLang = "de",
+): ShadowItem | null {
+  const item = whatToSay(card);
+  return item && { ...item, lang: languageOf(item.text) ?? deck };
+}
+
+function whatToSay(card: { front: string; back: string }): Omit<ShadowItem, "lang"> | null {
   const front = (card.front ?? "").split("\n").map(cleanLine).filter(Boolean);
   const back = (card.back ?? "").split("\n").map(cleanLine).filter(Boolean);
   const said = front.find(speakable) ?? firstSentence(front);
@@ -129,12 +173,15 @@ export const unsaid = (cards: { id?: string; front: string; back: string }[]) =>
   cards.filter((card) => !isSampleCard(card) && !shadowItem(card)).length;
 
 /** Every text of the learner's own cards once, in card order. */
-export function shadowItems(cards: { id?: string; front: string; back: string }[]): ShadowItem[] {
+export function shadowItems(
+  cards: { id?: string; front: string; back: string }[],
+  deck: ShadowLang = "de",
+): ShadowItem[] {
   const seen = new Set<string>();
   const out: ShadowItem[] = [];
   for (const card of cards) {
     if (isSampleCard(card)) continue;
-    const item = shadowItem(card);
+    const item = shadowItem(card, deck);
     if (!item || seen.has(item.key)) continue;
     seen.add(item.key);
     out.push(item);

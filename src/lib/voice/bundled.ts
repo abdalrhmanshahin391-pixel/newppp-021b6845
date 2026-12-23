@@ -1,5 +1,5 @@
 // The recorded clips that ship with the site (public/voice): the Repeat game's sentences, by
-// textKey(). Written by scripts/bundle-repeat-voice.mjs.
+// textKey().
 export const BUNDLED: Record<"de" | "en", string[]> = {
   de: [
     "150ukl8qpe1",

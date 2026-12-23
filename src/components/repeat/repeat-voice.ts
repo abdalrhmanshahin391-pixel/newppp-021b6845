@@ -5,7 +5,7 @@
 // end instead.
 import { recogniser, type Recognition } from "@/lib/browser-speech-recogniser";
 import { ttsHeaders } from "@/lib/tts-auth";
-import { audio, SPEECH_TAG } from "@/lib/voice/audio";
+import { audio, holdMic, SPEECH_TAG } from "@/lib/voice/audio";
 import type { RepeatLang } from "@/lib/repeat/match";
 
 // ---------- Game sounds ----------------------------------------------------------------------
@@ -62,8 +62,10 @@ export function hearingMode(): HearingMode {
   return "none";
 }
 
-/** Asks for the microphone once, from the "Start" tap. False when it was refused. */
+let allowed = false;
+/** Asks for the microphone once a visit, from the "Start" tap. False when it was refused. */
 export async function askForMicrophone(): Promise<boolean> {
+  if (allowed) return true;
   if (!navigator.mediaDevices?.getUserMedia) return hearingMode() === "live";
   // Already allowed: the recogniser opens the microphone itself. Opening it here too would switch
   // an iPad to its quiet "call" sound just as the first sentence starts.
@@ -75,13 +77,17 @@ export async function askForMicrophone(): Promise<boolean> {
       /* this browser cannot tell: ask below */
     }
   }
+  const release = holdMic();
   try {
     const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
     stream.getTracks().forEach((track) => track.stop());
+    allowed = true;
     return true;
   } catch (error) {
     const name = (error as { name?: string })?.name;
     return !(name === "NotAllowedError" || name === "SecurityError");
+  } finally {
+    release();
   }
 }
 
@@ -110,6 +116,9 @@ export function listen(opts: {
   return listenClip(opts);
 }
 
+/** The recogniser's last words can come this long after it is told to stop. */
+export const LAST_WORDS_MS = 700;
+
 function listenLive(
   Live: new () => Recognition,
   opts: { onHeard: (text: string) => void; onEnd: (why: HearingEnd) => void; lang?: RepeatLang },
@@ -119,9 +128,11 @@ function listenLive(
   let before = "";
   let current: Recognition | null = null;
   let restarts: number[] = [];
+  const release = holdMic();
   const end = (why: HearingEnd) => {
     if (ended) return;
     ended = true;
+    release();
     opts.onEnd(why);
   };
   const begin = () => {
@@ -179,6 +190,16 @@ function listenLive(
       } catch {
         end("ended");
       }
+      // Safari does not always say that it stopped; the microphone must not stay open.
+      window.setTimeout(() => {
+        if (ended) return;
+        try {
+          current?.abort();
+        } catch {
+          /* already gone */
+        }
+        end("ended");
+      }, LAST_WORDS_MS);
     },
   };
 }
@@ -194,6 +215,7 @@ function listenClip(opts: {
   let timer = 0;
   let cancelled = false;
   const chunks: Blob[] = [];
+  const release = holdMic();
   const stop = () => {
     window.clearTimeout(timer);
     if (recorder && recorder.state !== "inactive") recorder.stop();
@@ -202,11 +224,13 @@ function listenClip(opts: {
     try {
       stream = await navigator.mediaDevices.getUserMedia({ audio: true });
     } catch {
+      release();
       opts.onEnd("denied");
       return;
     }
     if (cancelled) {
       stream.getTracks().forEach((track) => track.stop());
+      release();
       opts.onEnd("ended");
       return;
     }
@@ -216,6 +240,7 @@ function listenClip(opts: {
     };
     recorder.onstop = async () => {
       stream?.getTracks().forEach((track) => track.stop());
+      release();
       const type = recorder?.mimeType || "audio/webm";
       const clip = new Blob(chunks, { type });
       try {

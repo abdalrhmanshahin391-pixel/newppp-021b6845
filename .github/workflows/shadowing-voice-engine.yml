@@ -1,7 +1,7 @@
 name: Shadowing voice for the browser
 # Turns the two open voices into models a learner's own device can run (scripts/voice-engine), times
 # and checks them in real browser engines, and keeps them beside the recorded clips in the
-# "shadowing-voice-v1" release, from which /admin/shadowing-voice copies them to the site.
+# "shadowing-voice-v1" release, from which the site's /api/voice serves them.
 on:
   workflow_dispatch:
 permissions:
@@ -37,7 +37,7 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view shadowing-voice-v1 >/dev/null 2>&1 || gh release create shadowing-voice-v1 --prerelease --title "Shadowing voice v1" --notes "The recorded voice of the shadowing page: German by Thorsten (Kokoro, Apache 2.0), English by Heart (Kokoro, Apache 2.0). Copied to the site from /admin/shadowing-voice."
+          gh release view shadowing-voice-v1 >/dev/null 2>&1 || gh release create shadowing-voice-v1 --prerelease --title "Shadowing voice v1" --notes "The recorded voice of the shadowing page: German by Thorsten (Kokoro, Apache 2.0), English by Heart (Kokoro, Apache 2.0). Served by the site through /api/voice."
           gh release upload shadowing-voice-v1 out/de.onnx out/en.onnx out/de.json out/en.json --clobber
       - uses: actions/upload-artifact@v4
         with:

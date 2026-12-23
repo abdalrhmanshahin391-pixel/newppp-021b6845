@@ -1,9 +1,12 @@
 // The shadowing page (/shadowing) and the Repeat game (/repeat), offline: the real pages with a
 // learner's flashcards in storage (one subject of 520), a pretend speech recogniser that "hears"
-// whatever each step needs, and silent clips in place of the voice files. Sign-in and the header
-// are fixtures; nothing reaches the network. Walks a session through right, close, missing, unheard
-// and "I said it right", checks what is saved, and takes pictures at phone, iPad (both ways) and
-// laptop sizes in Arabic and English.
+// whatever each step needs, and one real clip in place of all of them. Sign-in and the header are
+// fixtures; nothing reaches the network. The pages run under an iPad's rules: a player or the
+// device's voice that no tap has started stays silent, sound needs the "playback" session and the
+// microphone needs it given back. Ticks subjects, listens to them, and walks a session through
+// right, close, missing, unheard and "I said it right"; checks what is saved, that a card nobody
+// heard is never "say it back", and that nothing moves from card to card; and takes pictures at
+// phone, iPad (both ways) and laptop sizes in Arabic and English.
 // Run: PLAYWRIGHT_MODULE=… BROWSER=webkit node scripts/check-shadowing.mjs   (--serve to open it by hand)
 import { build } from "esbuild";
 import { compile } from "@tailwindcss/node";
@@ -11,6 +14,8 @@ import { mkdir, readFile } from "node:fs/promises";
 import { extname, resolve, sep } from "node:path";
 import { createServer } from "node:http";
 import assert from "node:assert/strict";
+import { textKey } from "../src/lib/shadowing/cards.ts";
+import { KEY_LETTERS } from "../src/lib/voice/voice-files.ts";
 
 const root = process.cwd();
 const out = resolve(root, process.env.OUT_DIR || "output/shadowing");
@@ -37,6 +42,7 @@ const FIXTURES = {
   LessonCardSave: `export function LessonCardSave(){return null}`,
   maker: `export function hurryClip(){}
 export async function makeClip(){return window.__maker?window.__maker():null}
+export function bringVoice(){}
 export function watchDownload(tell){window.__download=tell;tell(null);return ()=>{}}`,
   config: `export function getSupabasePublicConfig(){return {url:location.origin+'/store',publishableKey:'x'}}`,
 };
@@ -91,6 +97,8 @@ const candidates = new Set();
 for (const file of [
   "src/components/shadowing/ShadowingPage.tsx",
   "src/components/shadowing/ShadowSession.tsx",
+  "src/components/shadowing/ShadowPicker.tsx",
+  "src/components/shadowing/ListenPlayer.tsx",
   "src/components/repeat/RepeatPage.tsx",
 ])
   for (const token of (await readFile(resolve(root, file), "utf8")).match(/[\w!:/.[\]#%(),+-]+/g) ??
@@ -98,21 +106,79 @@ for (const file of [
     candidates.add(token);
 const css = compiler.build([...candidates]) + outText(".css");
 
-// One second of a quiet hum stands in for every voice file.
-const wav = Buffer.alloc(44 + 24000 * 2);
-wav.write("RIFF", 0);
-wav.writeUInt32LE(36 + 48000, 4);
-wav.write("WAVEfmt ", 8);
-wav.writeUInt32LE(16, 16);
-wav.writeUInt16LE(1, 20);
-wav.writeUInt16LE(1, 22);
-wav.writeUInt32LE(24000, 24);
-wav.writeUInt32LE(48000, 28);
-wav.writeUInt16LE(2, 32);
-wav.writeUInt16LE(16, 34);
-wav.write("data", 36);
-wav.writeUInt32LE(48000, 40);
-for (let i = 0; i < 24000; i += 1) wav.writeInt16LE(Math.round(600 * Math.sin(i / 20)), 44 + i * 2);
+// One of the site's own recordings stands in for every card's.
+const { BUNDLED } = await import("../src/lib/voice/bundled.ts");
+const clip = await readFile(resolve(root, `public/voice/de/${BUNDLED.de[0]}.mp3`));
+
+// ── The learner's board ──
+// 520 cards in the first subject, a sub-subject of our sample cards that must not show up, and
+// smaller subjects, one of them with English cards among the German ones.
+const numbered = (n, tag) =>
+  Array.from({ length: n }, (_, i) => ({
+    id: `${tag}${i}`,
+    front: `Das ist Karte ${tag} ${i + 1}.`,
+    back: `كرت ${i + 1}`,
+  }));
+const HOME = "بيت ومدينة";
+const WORK = "شغل ومستشفى";
+const BOARD = [
+  [
+    HOME,
+    "البيت",
+    [
+      ...[
+        ["Einen schönen Tag noch!", "يومك سعيد"],
+        ["schön", "حلو\n\nDie Straße ist schön.\nالشارع حلو."],
+        ["Der Zug hat zehn Minuten Verspätung.", "القطار متأخر عشر دقايق"],
+        ["Ich möchte bitte zahlen.", "بدي أدفع لو سمحت"],
+        [
+          "die Brücke",
+          "🌉 الجسر\nالجمع: die Brücken\n\nNach der Brücke ist die Kirche.\nبعد الجسر في الكنيسة.",
+        ],
+        ["Können Sie das bitte wiederholen?", "ممكن تعيدها لو سمحت؟"],
+      ].map(([front, back], i) => ({ id: `r${i}`, front, back })),
+      ...numbered(114, "a"),
+    ],
+  ],
+  [HOME, "المدينة", numbered(96, "b")],
+  [HOME, "المواصلات", numbered(88, "c")],
+  [HOME, "الأكل والمطعم بكلمات أطول من المعتاد", numbered(104, "e")],
+  [HOME, "التسوّق", numbered(62, "f")],
+  [HOME, "الطقس", numbered(50, "g")],
+  [WORK, "عند الدكتور", numbered(84, "d")],
+  [
+    WORK,
+    "المقابلة",
+    [...numbered(70, "m"), { id: "n1", front: "ملاحظة بالعربي", back: "بدون ألماني" }],
+  ],
+  ["Anatomie und Physiologie für das zweite Semester", "Knochen", numbered(33, "k")],
+  [
+    "Zwei Sprachen",
+    "Mix",
+    [
+      {
+        id: "z1",
+        front: "I understand the philosopher is Socrates.",
+        back: "Der Philosoph ist Sokrates.",
+      },
+      { id: "z2", front: "die Freiheit", back: "the freedom" },
+      { id: "z3", front: "Wir gehen heute ins Kino.", back: "We are going to the cinema today." },
+    ],
+  ],
+  [
+    "Sample subject — German A1",
+    "Sample · Greetings",
+    [{ id: "demo-1-abc", front: "Guten Morgen!", back: "صباح الخير" }],
+  ],
+];
+const ALL = 520 + 154 + 33 + 3;
+const SAID = [
+  "Die Straße ist schön.",
+  "Nach der Brücke ist die Kirche.",
+  ...BOARD.flatMap(([, , cards]) => cards.map((card) => card.front)),
+];
+const listOf = (texts) =>
+  texts.map((text) => `${textKey(text).slice(0, KEY_LETTERS)} ${clip.length}`).join("\n");
 
 const asked = [];
 const server = createServer(async (req, res) => {
@@ -125,10 +191,11 @@ const server = createServer(async (req, res) => {
     res.setHeader("Content-Type", "text/css");
     return res.end(css);
   }
-  if (url.pathname.startsWith("/store/") || url.pathname.startsWith("/voice/")) {
-    asked.push(url.pathname);
+  if (/^\/voice\/\w\w\.txt$/.test(url.pathname))
+    return res.end(url.pathname.includes("de") ? listOf(SAID) : "");
+  if (/^\/(api\/)?voice\//.test(url.pathname)) {
     res.setHeader("Content-Type", "audio/mpeg");
-    return res.end(wav);
+    return res.end(clip);
   }
   if (url.pathname.startsWith("/api/")) {
     asked.push("PAID " + url.pathname);
@@ -162,63 +229,92 @@ if (process.argv.includes("--serve")) {
   await new Promise(() => {});
 }
 
-// A learner's own board: 520 cards in the first subject, a sub-subject of our sample cards that
-// must not show up, and two smaller subjects.
-function seed(options) {
+function seed({ board, options }) {
   const scoped = (key) => key.replace("rita_", "rita_@de_");
   const slug = (s) => s.trim().toLowerCase().replace(/\s+/g, "-");
-  localStorage.clear();
-  localStorage.setItem("uzywa_active_language", "de");
-  localStorage.setItem("uzywa_legacy_language", "de");
-  const real = [
-    ["Einen schönen Tag noch!", "يومك سعيد"],
-    ["schön", "حلو\n\nDie Straße ist schön.\nالشارع حلو."],
-    ["Der Zug hat zehn Minuten Verspätung.", "القطار متأخر عشر دقايق"],
-    ["Ich möchte bitte zahlen.", "بدي أدفع لو سمحت"],
-    [
-      "die Brücke",
-      "🌉 الجسر\nالجمع: die Brücken\n\nNach der Brücke ist die Kirche.\nبعد الجسر في الكنيسة.",
-    ],
-    ["Können Sie das bitte wiederholen?", "ممكن تعيدها لو سمحت؟"],
-  ];
-  const board = [];
-  const put = (subject, sub, cards) => {
-    let row = board.find((s) => s.name === subject);
-    if (!row) board.push((row = { name: subject, subs: [] }));
-    row.subs.push({ name: sub });
-    localStorage.setItem(scoped(`rita_fc_${slug(subject)}_${slug(sub)}`), JSON.stringify(cards));
-  };
-  const fill = (n, tag) =>
-    Array.from({ length: n }, (_, i) => ({
-      id: `${tag}${i}`,
-      front: `Das ist Karte ${tag} ${i + 1}.`,
-      back: `كرت ${i + 1}`,
-    }));
-  if (!options.empty) {
-    put("بيت ومدينة", "البيت", [
-      ...real.map(([front, back], i) => ({ id: `r${i}`, front, back })),
-      ...fill(114, "a"),
-    ]);
-    for (const [sub, n] of [
-      ["المدينة", 96],
-      ["المواصلات", 88],
-      ["الأكل والمطعم بكلمات أطول من المعتاد", 104],
-      ["التسوّق", 62],
-      ["الطقس", 50],
-    ])
-      put("بيت ومدينة", sub, fill(n, "x" + n));
-    put("شغل ومستشفى", "عند الدكتور", fill(84, "d"));
-    put("شغل ومستشفى", "المقابلة", [
-      ...fill(70, "m"),
-      { id: "n1", front: "ملاحظة بالعربي", back: "بدون ألماني" },
-    ]);
-    put("Anatomie und Physiologie für das zweite Semester", "Knochen", fill(33, "k"));
+  if (!localStorage.getItem("uzywa_active_language")) {
+    localStorage.setItem("uzywa_active_language", "de");
+    localStorage.setItem("uzywa_legacy_language", "de");
+    const subjects = [];
+    for (const [subject, sub, cards] of board) {
+      if (options.empty && !subject.startsWith("Sample")) continue;
+      let row = subjects.find((s) => s.name === subject);
+      if (!row) subjects.push((row = { name: subject, subs: [] }));
+      row.subs.push({ name: sub });
+      localStorage.setItem(scoped(`rita_fc_${slug(subject)}_${slug(sub)}`), JSON.stringify(cards));
+    }
+    localStorage.setItem(scoped("rita_study_subjects"), JSON.stringify(subjects));
   }
-  put("Sample subject — German A1", "Sample · Greetings", [
-    { id: "demo-1-abc", front: "Guten Morgen!", back: "صباح الخير" },
-  ]);
-  localStorage.setItem(scoped("rita_study_subjects"), JSON.stringify(board));
-  if (options.marks) localStorage.setItem(scoped("rita_shadowing"), JSON.stringify(options.marks));
+
+  // ── An iPad's rules ──
+  window.__broken = []; // rules that the page broke
+  window.__played = []; // each clip that sounded: how far it got
+  window.__spoken = []; // what the device's own voice said
+  window.__deafen = Boolean(options.mute); // the device refuses all sound
+  let tapping = false;
+  window.addEventListener(
+    "click",
+    () => {
+      tapping = true;
+      setTimeout(() => (tapping = false), 0);
+    },
+    true,
+  );
+  const session = { type: "auto" };
+  Object.defineProperty(navigator, "audioSession", { configurable: true, value: session });
+  const woken = new WeakSet();
+  const play = HTMLMediaElement.prototype.play;
+  HTMLMediaElement.prototype.play = function () {
+    if (tapping) woken.add(this);
+    if (window.__deafen || !woken.has(this))
+      return Promise.reject(new DOMException("needs a tap", "NotAllowedError"));
+    if (session.type !== "playback") window.__broken.push("played in the wrong session");
+    const one = { from: this.currentSrc || this.src, reached: 0, pace: this.playbackRate };
+    window.__played.push(one);
+    const src = this.src;
+    const look = () => {
+      if (this.src === src) one.reached = Math.max(one.reached, this.currentTime);
+      else this.removeEventListener("timeupdate", look);
+    };
+    this.addEventListener("timeupdate", look);
+    return play.call(this);
+  };
+  let voiceWoken = false;
+  const synth = {
+    speaking: false,
+    pending: false,
+    paused: false,
+    getVoices: () => [],
+    resume() {},
+    cancel() {
+      const now = this.now;
+      this.now = null;
+      this.speaking = false;
+      now?.onend?.({});
+    },
+    speak(one) {
+      if (tapping) voiceWoken = true;
+      if (window.__deafen || !voiceWoken) return;
+      if (!one.text.trim()) return;
+      this.now = one;
+      this.speaking = true;
+      setTimeout(() => {
+        if (this.now !== one) return;
+        window.__spoken.push({ text: one.text, lang: one.lang });
+        one.onstart?.({});
+        setTimeout(() => {
+          if (this.now !== one) return;
+          this.now = null;
+          this.speaking = false;
+          one.onend?.({});
+        }, 700);
+      }, 60);
+    },
+  };
+  Object.defineProperty(window, "speechSynthesis", { configurable: true, value: synth });
+  window.SpeechSynthesisUtterance = function (text) {
+    this.text = text;
+  };
 
   // The recogniser hears what the check tells it to; the microphone is always allowed.
   window.__heard = "";
@@ -226,6 +322,7 @@ function seed(options) {
   class Ear {
     start() {
       window.__starts += 1;
+      if (session.type === "playback") window.__broken.push("listened in the wrong session");
       this.timer = setTimeout(() => {
         const text = typeof window.__heard === "function" ? window.__heard() : window.__heard;
         const words = text.split(" ").filter(Boolean);
@@ -268,15 +365,20 @@ async function open(path, [width, height], options = {}) {
   const page = await context.newPage();
   page.job = job;
   const errors = [];
+  page.errors = errors;
   page.on("pageerror", (error) => errors.push(error.message));
   page.on("request", (r) => {
     if (!r.url().startsWith(origin) && !/^(data|blob):/.test(r.url()))
       errors.push("remote " + r.url());
   });
-  await page.addInitScript(seed, options);
+  await page.addInitScript(seed, { board: BOARD, options });
   await page.goto(origin + path);
   return { page, errors, close: () => context.close() };
 }
+const noRuleBroken = async (page, errors, name) => {
+  assert.deepEqual(errors, [], name);
+  assert.deepEqual(await page.evaluate(() => window.__broken), [], `${name}: an iPad's rules`);
+};
 async function shot(page, name, fullPage = false) {
   await page.waitForTimeout(500);
   const wide = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
@@ -289,69 +391,178 @@ async function shot(page, name, fullPage = false) {
   assert.deepEqual(small, [], `${name}: buttons too small to tap`);
   await page.screenshot({ path: resolve(out, `${engine}-${name}.png`), fullPage });
 }
-const label = (page) => page.locator(".sh-card.is-now").getAttribute("data-phase");
 const until = (page, phase) =>
-  page.waitForFunction(
-    (p) => document.querySelector(".sh-card.is-now")?.dataset.phase === p,
-    phase,
-    { timeout: 15000 },
+  page.waitForFunction((p) => document.querySelector(".sh-card")?.dataset.phase === p, phase, {
+    timeout: 15000,
+  });
+const press = (page, ar, en) =>
+  page.locator(".sh-controls").getByRole("button", { name: new RegExp(`${ar}|${en}`) });
+/** Where the card, the words and the buttons are: the same on every card. */
+const places = (page) =>
+  page.evaluate(() =>
+    [".sh-card", ".sh-line", ".sh-controls"].map((name) => {
+      const box = document.querySelector(name).getBoundingClientRect();
+      return [Math.round(box.top), name === ".sh-line" ? 0 : Math.round(box.height)].join("+");
+    }),
   );
+const subject = (page, name) => page.locator(".sh-subject").filter({ hasText: name });
+const count = async (page) =>
+  Number((await page.locator(".sh-ready h2").innerText()).match(/\d+/)?.[0]);
 
-/** Walks a sub-subject's hard, due and new cards; the order is ours because the size is small. */
+/** Ticks things on the board and reads what the panel says. */
+async function picker(size, ui) {
+  const { page, errors, close } = await open(`/shadowing?ui=${ui}`, SIZES[size]);
+  const name = `${size}-${ui}`;
+  await page.locator(".sh-subject").first().waitFor();
+  assert.equal(await page.locator(".sh-subject").count(), 4, "our own sample cards are left out");
+  assert.equal(await count(page), ALL, "nothing ticked is all of it");
+  await shot(page, `${name}-board`, true);
+  await subject(page, WORK).locator("header .sh-box").click();
+  assert.equal(await count(page), 154);
+  await page.locator(".sh-one").filter({ hasText: "المدينة" }).click();
+  assert.equal(await count(page), 154 + 96, "from two subjects");
+  assert.equal(
+    await subject(page, HOME).locator("header .sh-box").getAttribute("aria-checked"),
+    "mixed",
+  );
+  await shot(page, `${name}-picked`);
+  await page.locator(".sh-find input").fill("knoch");
+  assert.equal(await page.locator(".sh-one").count(), 1);
+  await page.locator(".sh-one").click();
+  await page.locator(".sh-find input").fill("");
+  assert.equal(await count(page), 154 + 96 + 33);
+  await page.reload();
+  await page.locator(".sh-subject").first().waitFor();
+  assert.equal(await count(page), 154 + 96 + 33, "remembered");
+  await page.locator(".sh-find .sh-pill").click();
+  assert.equal(await count(page), ALL);
+  await noRuleBroken(page, errors, name);
+  await close();
+}
+
+/** The hands-free player over the whole board. */
+async function listen(size, ui) {
+  const { page, errors, close } = await open(`/shadowing?ui=${ui}`, SIZES[size]);
+  const name = `${size}-${ui}`;
+  const at = async () => Number((await page.locator("p.sh-count").innerText()).split("/")[0]);
+  const reach = (n) =>
+    page.waitForFunction(
+      (want) => Number(document.querySelector("p.sh-count").textContent.split("/")[0]) === want,
+      n,
+      { timeout: 15000 },
+    );
+  await page.locator(".sh-act .sh-go").first().click();
+  await page.locator(".sh-queue li").first().waitFor();
+  assert.ok((await page.locator(".sh-queue li").count()) < 40, "the list draws what is seen");
+  const before = await places(page);
+  await page.waitForTimeout(700);
+  await shot(page, `${name}-player`);
+  await reach(3); // by itself
+  assert.equal(String(await places(page)), String(before), "nothing moved");
+  const sounded = await page.evaluate(
+    () => window.__played.filter((one) => one.from.startsWith("blob:") && one.reached > 0.5).length,
+  );
+  assert.ok(sounded >= 2, `${sounded} clips were really heard`);
+  assert.equal(await page.evaluate(() => window.__starts), 0, "no microphone");
+
+  await page.locator(".sh-queue button").filter({ hasText: "Können Sie das" }).click();
+  await reach(6);
+  await page.locator(".sh-how button").first().click();
+  assert.match(await page.locator(".sh-how button").first().innerText(), /1\.25/);
+  await page.waitForTimeout(300);
+  assert.equal(await page.evaluate(() => window.__played.at(-1).pace), 1.25);
+  await page.locator(".sh-how button").nth(1).click();
+  await press(page, "إيقاف", "Pause").click();
+  const stopped = await at();
+  await page.waitForTimeout(1500);
+  assert.equal(await at(), stopped, "paused");
+  await press(page, "^خلط", "Shuffle").click();
+  await reach(1);
+  await press(page, "الكرت اللي قبله", "Card before").click();
+  await reach(ALL);
+  await shot(page, `${name}-player-end`);
+  await press(page, "^خلط", "Shuffle").click();
+  const left = await at();
+  await page.locator(".sh-top button").click();
+  // It starts again where it stopped.
+  await page.locator(".sh-act .sh-go").first().click();
+  await reach(left);
+
+  // The last card ends it.
+  await page.locator(".sh-top button").click();
+  await subject(page, "Zwei Sprachen").locator("header .sh-box").click();
+  await page.locator(".sh-act .sh-go").first().click();
+  await reach(3);
+  await press(page, "تشغيل", "Play").waitFor({ timeout: 25000 });
+  assert.equal(await at(), 1);
+  const spoken = await page.evaluate(() => window.__spoken);
+  assert.ok(
+    spoken.length && spoken.every((one) => one.lang === "en-US" && /Socrates/.test(one.text)),
+    "the English card is said in English: " + JSON.stringify(spoken),
+  );
+  await noRuleBroken(page, errors, name);
+  await close();
+}
+
+/** Walks a sub-subject's new cards, which come in the board's order: the written ones first. */
 async function session(size, ui) {
   const ar = ui === "ar";
   const { page, errors, close } = await open(
-    `/shadowing?ui=${ui}&subject=${encodeURIComponent("بيت ومدينة")}&sub=${encodeURIComponent("البيت")}`,
+    `/shadowing?ui=${ui}&subject=${encodeURIComponent(HOME)}&sub=${encodeURIComponent("البيت")}`,
     SIZES[size],
   );
   const name = `${size}-${ui}`;
-  await page.locator(".sh-sub").first().waitFor();
-  assert.equal(await page.locator(".sh-sub").count(), 6, "the six sub-subjects");
-  const text = await page.locator("main").innerText();
-  assert.ok(text.includes("520"), "520 cards counted");
-  assert.ok(!text.includes("Sample"), "our own sample cards are not practised");
-  await shot(page, `${name}-home`, true);
-
-  // New cards come in the board's order, so the first six are the written ones.
-  await page.getByRole("button", { name: ar ? /^جديدة/ : /^New/ }).click();
+  await page.locator(".sh-one[aria-checked=true]").waitFor();
+  assert.equal(await count(page), 120, "what the flashcards page sent is ticked");
+  await page.locator(".sh-panel .sh-row button").last().click();
   await page.locator(".sh-size button").first().click();
   await page.evaluate(() => (window.__heard = "einen schönen tag noch"));
-  await page.locator("[data-wanted] .sh-pill").click();
+  await page.locator(".sh-act .sh-go").last().click();
   await until(page, "speaking");
+  const before = await places(page);
+  const still = async (when) =>
+    assert.equal(String(await places(page)), String(before), `nothing moved: ${when}: ${before} became ${await places(page)}`);
   await shot(page, `${name}-listen`);
   await until(page, "right");
+  await still("right");
   await shot(page, `${name}-right`);
 
   await page.evaluate(() => (window.__heard = "die straße ist schon"));
   await until(page, "judged");
   assert.match(await page.locator(".sh-line span[data-look=near]").innerText(), /schön/);
   assert.match(await page.locator(".sh-help").innerText(), /schon/);
+  await still("close");
   await shot(page, `${name}-close`);
   // Tried again and right: it comes back tomorrow.
   await page.evaluate(() => (window.__heard = "die straße ist schön"));
-  await page.locator(".sh-controls .is-main").click();
+  await press(page, "جرّب", "Try again").click();
   await until(page, "right");
 
   await page.evaluate(() => (window.__heard = "der zug hat zehn"));
   await until(page, "judged");
   assert.equal(await page.locator(".sh-line span[data-look=miss]").count(), 2);
+  await still("missing");
   await shot(page, `${name}-missing`);
   await page.evaluate(() => (window.__heard = ""));
-  await page.locator(".sh-controls button").nth(2).click();
+  const next = press(page, "الكرت اللي بعده", "Next card");
+  await next.click();
 
   await until(page, "listening");
   await until(page, "judged");
+  await still("silent");
   await shot(page, `${name}-silent`);
   await page.evaluate(() => (window.__heard = "nach der brucke ist die kirche"));
-  await page.locator(".sh-controls button").nth(2).click();
+  await next.click();
   await until(page, "judged");
   await page.locator(".sh-mine").click();
   await page.locator(".sh-controls .sh-slow").click();
   await until(page, "speaking");
-  await page.locator(".sh-controls button").nth(1).click();
-  assert.equal(await label(page), "paused");
+  await page.waitForTimeout(200);
+  assert.equal(await page.evaluate(() => window.__played.at(-1).pace), 0.75, "slow");
+  await press(page, "إيقاف", "Pause").click();
+  await until(page, "paused");
   await page.evaluate(() => (window.__heard = "können sie das bitte wiederholen"));
-  await page.locator(".sh-controls .is-main").click();
+  await press(page, "جرّب", "Try again").click();
   await until(page, "right");
 
   const marks = await page.evaluate(() =>
@@ -372,12 +583,12 @@ async function session(size, ui) {
         .filter({ hasText: ar ? "مرة ثانية" : "Once more" })
         .count()
     ) {
-      await shot(page, `${name}-again`);
       await page.evaluate(() => (window.__heard = "der zug hat zehn minuten verspätung"));
+      await still("once more");
       await until(page, "right");
       break;
     }
-    await page.locator(".sh-controls button").nth(2).click();
+    if (await next.isEnabled()) await next.click();
     await page.waitForTimeout(120);
   }
   await page.locator(".sh-end").waitFor({ timeout: 15000 });
@@ -385,52 +596,82 @@ async function session(size, ui) {
   assert.match(await page.locator(".sh-sound strong").innerText(), /ö|ü/);
   await shot(page, `${name}-end`, true);
   await page.locator(".sh-end button").last().click();
-  await page.locator(".sh-sub").first().waitFor();
-  assert.deepEqual(errors, [], name);
+  await page.locator(".sh-subject").first().waitFor();
+  await noRuleBroken(page, errors, name);
   await close();
 }
 
 async function others() {
-  for (const [name, path, options] of [
-    ["empty-ar", "/shadowing?ui=ar", { empty: true }],
-    ["empty-en", "/shadowing?ui=en", { empty: true }],
-  ]) {
-    const { page, errors, close } = await open(path, SIZES.phone, options);
+  for (const ui of ["ar", "en"]) {
+    const { page, errors, close } = await open(`/shadowing?ui=${ui}`, SIZES.phone, { empty: true });
     await page.locator(".sh-empty").waitFor();
-    await shot(page, name, true);
-    assert.deepEqual(errors, [], name);
+    await shot(page, `empty-${ui}`, true);
+    assert.deepEqual(errors, [], "empty");
     await close();
   }
-  {
-    const { page, errors, close } = await open(
-      "/shadowing?ui=ar&subject=" + encodeURIComponent("شغل ومستشفى"),
-      SIZES.upright,
-    );
-    await page.locator(".sh-left").waitFor();
-    await shot(page, "upright-ar-left-out", true);
-    // Going to another tab while a card is finishing must not freeze the session.
-    await page.evaluate(() => (window.__heard = "das ist karte d 1"));
-    await page.locator(".sh-size button").first().click();
-    await page.getByRole("button", { name: /^جديدة/ }).click();
-    await page.locator(".sh-sub .sh-pill").first().click();
-    await until(page, "right");
-    await page.evaluate(() => {
-      Object.defineProperty(document, "hidden", { configurable: true, value: true });
-      document.dispatchEvent(new Event("visibilitychange"));
-    });
-    await page.locator(".sh-bar", { hasText: "2/15" }).waitFor({ timeout: 5000 });
-    assert.deepEqual(errors, [], "left out");
-    await close();
-  }
-  // No voice on the site and none on the device: the browser's own voice, and the page says so.
-  const { page, errors, close } = await open("/shadowing?ui=ar", SIZES.phone);
-  await page.route("**/store/**", (route) => route.fulfill({ status: 400, body: "{}" }));
-  await page.locator(".sh-sub .sh-pill").first().waitFor();
-  await page.locator(".sh-sub .sh-pill").first().click();
-  await page.locator(".sh-aside").waitFor({ timeout: 15000 });
-  await shot(page, "phone-ar-browser-voice");
-  assert.deepEqual(errors, [], "browser voice");
+  // Going to another tab while a card is finishing must not freeze the session.
+  const { page, errors, close } = await open(
+    "/shadowing?ui=ar&subject=" + encodeURIComponent(WORK),
+    SIZES.upright,
+  );
+  await page.locator(".sh-left").waitFor();
+  await page.evaluate(() => (window.__heard = "das ist karte d 1"));
+  await page.locator(".sh-panel .sh-row button").last().click();
+  await page.locator(".sh-act .sh-go").last().click();
+  await until(page, "right");
+  await page.evaluate(() => {
+    Object.defineProperty(document, "hidden", { configurable: true, value: true });
+    document.dispatchEvent(new Event("visibilitychange"));
+  });
+  await page.locator(".sh-count", { hasText: "2/20" }).waitFor({ timeout: 5000 });
+  await noRuleBroken(page, errors, "another tab");
   await close();
+}
+
+/** No recording can be reached: the device's own voice says it, in the card's own language. */
+async function deviceVoice() {
+  const { page, errors, close } = await open(
+    "/shadowing?ui=ar&subject=" + encodeURIComponent("Zwei Sprachen"),
+    SIZES.ipad,
+  );
+  await page.route("**/api/voice/**", (route) => route.fulfill({ status: 502, body: "" }));
+  await page.locator(".sh-one[aria-checked=true]").first().waitFor();
+  await page.locator(".sh-panel .sh-row button").last().click();
+  await page.evaluate(() => (window.__heard = "i understand the philosopher is socrates"));
+  await page.locator(".sh-act .sh-go").last().click();
+  await page.locator(".sh-aside").waitFor({ timeout: 15000 });
+  await shot(page, "ipad-ar-device-voice");
+  await until(page, "right"); // heard and judged in English
+  await page.evaluate(() => (window.__heard = "die freiheit"));
+  await page.locator(".sh-count", { hasText: "2/3" }).waitFor();
+  await until(page, "right");
+  const spoken = await page.evaluate(() => window.__spoken);
+  assert.deepEqual(
+    spoken.slice(0, 2).map((one) => one.lang),
+    ["en-US", "de-DE"],
+  );
+  await noRuleBroken(page, errors, "device voice");
+  await close();
+}
+
+/** All sound refused: the page asks for a tap and never says "say it back" after a silence. */
+async function refused() {
+  for (const way of ["first", "last"]) {
+    const { page, errors, close } = await open("/shadowing?ui=en", SIZES.ipad, { mute: true });
+    await page.locator(".sh-act .sh-go")[way]().click();
+    await page.locator(".sh-label", { hasText: "Tap" }).waitFor({ timeout: 12000 });
+    assert.equal(await page.evaluate(() => window.__starts), 0, "nothing heard, nothing to say");
+    await shot(page, `ipad-en-refused-${way}`);
+    await page.evaluate(() => (window.__deafen = false));
+    await page.locator(".sh-controls .is-main").click();
+    await page.waitForFunction(
+      () => window.__played.some((one) => one.from.startsWith("blob:") && one.reached > 0.4),
+      null,
+      { timeout: 8000 },
+    );
+    await noRuleBroken(page, errors, "refused");
+    await close();
+  }
 }
 
 async function repeat(size, ui) {
@@ -460,11 +701,21 @@ async function repeat(size, ui) {
     path: resolve(out, `${engine}-repeat-${size}-${ui}-end.png`),
     fullPage: true,
   });
-  assert.deepEqual(errors, [], `repeat ${size}`);
+  await noRuleBroken(page, errors, `repeat ${size}`);
   await close();
 }
 
 const jobs = {
+  "board-ipad": () => picker("ipad", "en"),
+  "board-upright": () => picker("upright", "en"),
+  "board-phone": () => picker("phone", "ar"),
+  "board-laptop": () => picker("laptop", "ar"),
+  "listen-ipad": () => listen("ipad", "en"),
+  "listen-upright": () => listen("upright", "ar"),
+  "listen-phone": () => listen("phone", "en"),
+  "listen-laptop": () => listen("laptop", "en"),
+  "device-voice": deviceVoice,
+  refused,
   "phone-ar": () => session("phone", "ar"),
   "ipad-ar": () => session("ipad", "ar"),
   "upright-ar": () => session("upright", "ar"),
@@ -491,7 +742,7 @@ await Promise.all(
           .flatMap((c) => c.pages())
           .find((p) => p.job === name);
         const card = await page
-          ?.locator(".is-now")
+          ?.locator(".is-now, .sh-card")
           .first()
           .innerText()
           .catch(() => "");
@@ -499,6 +750,7 @@ await Promise.all(
           ?.screenshot({ path: resolve(out, `${engine}-FAILED-${name}.png`) })
           .catch(() => {});
         console.log("  stopped at:", String(card).replace(/\s+/g, " "));
+        console.log("  errors:", page?.errors);
         console.log("FAILED", name, String(error?.message ?? error).slice(0, 900));
       }
     }),

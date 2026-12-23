@@ -61,24 +61,9 @@ export function tally(items: ShadowItem[], marks: Marks, today: number): Tally {
   return out;
 }
 
-export type Square = { shade: 0 | 1 | 2 | 3; hard: boolean };
-export const SQUARE = 10;
-/** The map of a sub-subject: one square for every ten cards, darker to whiter as they are learnt. */
-export function squares(items: ShadowItem[], marks: Marks): Square[] {
-  const out: Square[] = [];
-  for (let i = 0; i < items.length; i += SQUARE) {
-    const group = items.slice(i, i + SQUARE).map((item) => marks[item.key]);
-    const share = group.reduce((n, m) => n + Math.min(MASTERED, m?.[0] ?? 0), 0);
-    const part = share / (group.length * MASTERED);
-    const shade = !group.some(Boolean) ? 0 : part >= 0.95 ? 3 : part >= 0.5 ? 2 : 1;
-    out.push({ shade, hard: group.some((m) => m?.[2] === 1) });
-  }
-  return out;
-}
-
 export type Kind = "mix" | "hard" | "due" | "new";
 
-function shuffled<T>(list: T[], random: () => number): T[] {
+export function shuffled<T>(list: T[], random: () => number): T[] {
   const out = [...list];
   for (let i = out.length - 1; i > 0; i -= 1) {
     const j = Math.floor(random() * (i + 1));

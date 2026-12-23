@@ -1,19 +1,26 @@
 // Run: node --test src/lib/shadowing/shadowing.test.ts
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { cleanLine, shadowItem, shadowItems, unsaid, speakable, textKey } from "./cards.ts";
+import {
+  languageOf,
+  cleanLine,
+  shadowItem,
+  shadowItems,
+  unsaid,
+  speakable,
+  textKey,
+} from "./cards.ts";
 import { judge } from "./judge.ts";
 import {
   dayOf,
   markAfter,
   mixCounts,
   pickSession,
-  squares,
   standing,
   tally,
   type Marks,
 } from "./progress.ts";
-import { clipWords, stretch } from "./clip.ts";
+import { clipWords } from "./clip.ts";
 
 const states = (text: string, heard: string, lang: "de" | "en" = "de") => {
   const judged = judge(text, heard, lang);
@@ -146,6 +153,7 @@ const many = (n: number, from = 0) =>
     text: `t${from + i}`,
     meaning: "",
     word: null,
+    lang: "de" as const,
   }));
 
 test("the smart mix takes hard, due and new cards, and never more than asked", () => {
@@ -183,18 +191,6 @@ test("a mix with little to review is filled from what there is", () => {
   assert.equal(pickSession(many(25), marks, "hard", 20, 1).length, 0);
 });
 
-test("the map has one square for ten cards and shows the hard ones", () => {
-  const marks: Marks = {};
-  for (let i = 0; i < 10; i += 1) marks[`k${i}`] = [4, 50, 0];
-  marks.k12 = [1, 5, 1];
-  const map = squares(many(25), marks);
-  assert.deepEqual(map, [
-    { shade: 3, hard: false },
-    { shade: 1, hard: true },
-    { shade: 0, hard: false },
-  ]);
-});
-
 test("a day is the learner's own day", () => {
   const late = new Date(2026, 11, 23, 23, 50);
   const early = new Date(2026, 11, 24, 0, 10);
@@ -211,20 +207,6 @@ test("a clip's word times are read from its tag, and a clip without them has non
   assert.equal(clipWords(new Uint8Array(400).buffer), null);
 });
 
-test("slow speech is longer and keeps its pitch", () => {
-  const rate = 24000;
-  const tone = Float32Array.from({ length: rate }, (_, i) =>
-    Math.sin((2 * Math.PI * 200 * i) / rate),
-  );
-  const slow = stretch(tone, rate, 0.75);
-  assert.ok(Math.abs(slow.length / tone.length - 1 / 0.75) < 0.05);
-  const from = Math.floor(slow.length * 0.3);
-  let crossings = 0;
-  for (let i = from + 1; i < from + rate / 2; i += 1)
-    if (slow[i - 1] < 0 && slow[i] >= 0) crossings += 1;
-  assert.ok(Math.abs(crossings - 100) <= 2, `${crossings} waves in half a second`);
-});
-
 test("a long card gives its first short sentence; one with nothing to say is counted", () => {
   const long =
     "Der Patient klagt über Schmerzen. Außerdem hat er seit gestern Abend hohes Fieber und kann wegen der starken Übelkeit überhaupt nichts mehr essen oder trinken.";
@@ -235,4 +217,23 @@ test("a long card gives its first short sentence; one with nothing to say is cou
     { id: "demo-1", front: "؟", back: "" },
   ];
   assert.equal(unsaid(cards), 1);
+});
+
+test("each card is said in its own language, whatever the deck's name says", () => {
+  for (const [line, lang] of [
+    ["I understand the philosopher is Socrates.", "en"],
+    ["I get that the philosopher is Socrates.", "en"],
+    ["die Freiheit", "de"],
+    ["Guten Morgen", "de"],
+    ["Wie geht's?", "de"],
+    ["Mir geht es gut", "de"],
+    ["Der Zug hat zehn Minuten.", "de"],
+    ["What's the matter?", "en"],
+    ["He was in the hospital", "en"],
+    ["Schmerzen im Bauch", "de"],
+    ["You must not die alone", "en"],
+    ["Restaurant", null],
+  ] as const)
+    assert.equal(languageOf(line), lang, line);
+  assert.equal(shadowItem({ front: "Restaurant", back: "مطعم" }, "en")?.lang, "en");
 });

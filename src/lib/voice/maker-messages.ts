@@ -4,12 +4,13 @@ import type { VoiceLang } from "./phonemes.ts";
 export type MakerRequest = {
   id: number;
   lang: VoiceLang;
-  text: string;
-  /** Address of the folder that holds the voice model's pieces. */
-  model: string;
+  /** null: only bring the voice to the device and open it. */
+  text: string | null;
 };
 export type MakerReply =
+  /** 1 = all of it is here, and it is being opened now. */
   | { id: number; kind: "progress"; share: number }
+  | { id: number; kind: "open" }
   | {
       id: number;
       kind: "done";
