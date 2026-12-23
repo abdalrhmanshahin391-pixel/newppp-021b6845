@@ -484,7 +484,11 @@ try {
       const look = async (what) => {
         await page.evaluate(() => document.fonts.ready);
         await page.waitForTimeout(1800);
-        assert.equal(await page.locator(".bk-shelf .bk-item").count(), 2, `${name}: ${what}: books`);
+        assert.equal(
+          await page.locator(".bk-shelf .bk-item").count(),
+          2,
+          `${name}: ${what}: books`,
+        );
         assert.equal(
           await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
           false,
