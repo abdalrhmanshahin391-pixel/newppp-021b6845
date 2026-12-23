@@ -1,10 +1,10 @@
 /* ===========================================================================
    The library on the sign-in page's black (Dec 2026, owner's pick), on top of library-look.css:
-   the whole page is #0c0c10 with white text. The top has the sign-in page's field of white marks
-   ringing out every 2.6s from a white cup of tea on two books, its steam rising slowly
-   (LibraryTea.tsx). Under it: the white search pill, dark pills (the chosen one white), the book of
+   the whole page is #0c0c10 with white text. The top is a hand-drawn night scene, a man on a dune
+   looking up at one star (LibraryStar.tsx), the only colour on the page: his brown robe and blue
+   book. Under it: the white search pill, dark pills (the chosen one white), the book of
    the week as a dark card with a hairline, shelves on a faint white rail, and the book's window
-   dark. Black, white and greys only. Everything is scoped to `.lb.lb-dark`.
+   dark. The rest is black, white and greys only. Everything is scoped to `.lb.lb-dark`.
    =========================================================================== */
 .lb.lb-dark {
   --lb-ink: #f5f5f7;
@@ -25,17 +25,28 @@
   color-scheme: dark;
 }
 
-/* ── The top: the field of white marks and the cup of tea ── */
+/* ── The top: the desert scene, its place above the words ── */
 .lb.lb-dark .ph-hero {
   --ph-ink: #f5f5f7;
   --ph-muted: #a4a4ae;
-  padding-top: 40px;
+  /* The picture's height: never so tall that the search leaves the first screen of a laptop. */
+  --ls-art: clamp(340px, min(16vw + 337px, 54vh), 500px);
+  padding-top: 0;
   background: var(--lb-black);
 }
-.lb.lb-dark .ph-hero .uz-splash-field {
-  -webkit-mask-image: linear-gradient(#000 62%, transparent);
-  mask-image: linear-gradient(#000 62%, transparent);
+.ls-place {
+  height: calc(var(--ls-art) + 6px);
 }
+/* It runs on under the words by half its height; there the dune has sunk into the page's black. */
+.ls-scene {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  height: calc(var(--ls-art) * 1.5);
+  pointer-events: none;
+}
+
+/* The cup of tea (now only in the home page's library part). */
 .lt-tea {
   position: relative;
   z-index: 1;
