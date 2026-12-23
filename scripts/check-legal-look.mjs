@@ -61,7 +61,9 @@ const bundle = await build({
           if (path === "@tanstack/react-start")
             return { contents: "export const useServerFn=f=>f;" };
           if (path.endsWith("useAuth"))
-            return { contents: "export const useAuth=()=>({user:null,profile:null,loading:false});" };
+            return {
+              contents: "export const useAuth=()=>({user:null,profile:null,loading:false});",
+            };
           if (path.endsWith("useSiteSettings"))
             return { contents: "export const useSiteSettings=()=>({offers_page_enabled:true});" };
           if (path.endsWith("legacy-client"))
@@ -89,7 +91,11 @@ const compiler = await compile(await readFile(resolve(root, "src/styles.css"), "
   onDependency: () => {},
 });
 const candidates = new Set();
-for (const file of ["src/routes/offers.tsx", "src/routes/contact.tsx", "src/components/LegalPage.tsx"])
+for (const file of [
+  "src/routes/offers.tsx",
+  "src/routes/contact.tsx",
+  "src/components/LegalPage.tsx",
+])
   for (const token of (await readFile(resolve(root, file), "utf8")).match(/[\w!:/.[\]#%(),+-]+/g) ??
     [])
     candidates.add(token);

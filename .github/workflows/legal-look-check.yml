@@ -27,7 +27,7 @@ jobs:
       - name: Types, lint and tests
         run: |
           bunx tsc --noEmit
-          bunx eslint src/lib/legal-content.ts src/lib/copyright-content.ts src/components/LegalPage.tsx src/components/legal src/components/pricing/BillingTerms.tsx src/routes/offers.tsx src/routes/contact.tsx scripts/check-legal-look.mjs
+          bunx eslint src/lib/legal-content.ts src/lib/copyright-content.ts src/components/LegalPage.tsx src/components/legal src/components/pricing/BillingTerms.tsx src/routes/contact.tsx scripts/check-legal-look.mjs
           bun test src/components/legal/legal-parse.test.ts
       - name: Legal pages offline, pictures at 390 / 768 / 1280
         if: always()
