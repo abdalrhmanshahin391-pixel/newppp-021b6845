@@ -3,6 +3,8 @@
 // in Arabic and English:
 // - ProHome renders the sections most important first: hero, the owner's film, the
 //   owner's three recordings, the lessons, the library, the games, Emith, Under the hood;
+// - Emith stands between «Meet» and «Uzywa Ultra», moves nothing when she arrives, drops onto the
+//   big cube while the words close up, and comes back to the line;
 // - the lessons card fits and its stops rise in; it links to the lessons;
 // - the library is the black of /books, with real covers that load, and two real screenshots;
 // - the games show a real Wordcraft round and the real game cards of /games;
@@ -283,6 +285,78 @@ try {
         `${tag}: sections in order`,
       );
 
+      // Emith in the first line: her place is kept before she comes, and she stands on the words' line.
+      const line = () =>
+        page.evaluate(() => {
+          const box = (s) => {
+            const r = document.querySelector(s).getBoundingClientRect();
+            return [r.left, r.top + scrollY, r.right, r.bottom + scrollY].map(Math.round);
+          };
+          const [meet, name] = [
+            ".uz-ultra-lockup > span:first-child",
+            ".uz-ultra-lockup > span:last-child",
+          ].map(box);
+          return {
+            meet,
+            name,
+            place: box(".uz-ultra-place"),
+            title: box(".uz-ultra-title"),
+            cube: box(".uz-ultra-cube"),
+          };
+        });
+      const hers = () =>
+        page.evaluate(() => {
+          const r = document.querySelector(".uz-ultra-emith g").getBoundingClientRect();
+          return [r.left, r.top + scrollY, r.right, r.bottom + scrollY].map(Math.round);
+        });
+      const shot = (name) =>
+        page.screenshot({ path: resolve(out, `${engine}-${tag}-emith-${name}.png`) });
+      const film = (where) =>
+        page.waitForSelector(`.uz-ultra-emith[data-where="${where}"]`, {
+          state: "attached",
+          timeout: 60000,
+        });
+      await page.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
+      await page.waitForTimeout(1700); // the line and the cube have risen into their places
+      const first = await line();
+      await film("line");
+      assert.ok(
+        first.meet[2] <= first.place[0] && first.place[2] <= first.name[0],
+        `${tag}: her place is between the words (${JSON.stringify(first)})`,
+      );
+      assert.ok(
+        first.meet[0] >= 16 && first.name[2] <= size.width - 16,
+        `${tag}: one line, inside`,
+      );
+      assert.ok(first.place[1] >= 90, `${tag}: clear of the top bar (${first.place[1]})`);
+      assert.ok(first.place[3] < first.title[1], `${tag}: clear of the headline`);
+      await page.waitForTimeout(1300);
+      assert.deepEqual(await line(), first, `${tag}: nothing moves when she comes`);
+      await shot("line");
+      // She drops onto the cube: the words close up behind her, the headline and the cube stay.
+      await film("cube");
+      await page.waitForTimeout(3600);
+      const away = await line();
+      assert.ok(
+        away.name[0] - away.meet[2] < 16 && away.name[0] > away.meet[2],
+        `${tag}: the words close up (${JSON.stringify(away)})`,
+      );
+      assert.deepEqual(away.title, first.title, `${tag}: the headline stays`);
+      const seat = await hers();
+      assert.ok(
+        seat[1] > first.title[3] - 24 &&
+          seat[3] < first.cube[1] + (first.cube[3] - first.cube[1]) / 2,
+        `${tag}: she sits on the cube, over its eyes (${seat}, ${first.cube})`,
+      );
+      assert.ok(seat[0] >= 0 && seat[2] <= size.width, `${tag}: what they say fits (${seat})`);
+      await shot("cube");
+      await preview(page.locator(".uz-ultra"), `${tag}-hero`);
+      // And back: the words make room again.
+      await film("line");
+      await page.waitForTimeout(2600);
+      assert.deepEqual((await line()).meet, first.meet, `${tag}: the line is as it was`);
+      await shot("back");
+
       // The lessons: drawn for the home page; the stops rise in, the link goes to the lessons.
       assert.equal(await page.locator(".uz-ls").getAttribute("dir"), lang === "ar" ? "rtl" : "ltr");
       assert.equal(await page.locator(".uz-ls-cta").getAttribute("href"), "/rita-lessons");
@@ -496,7 +570,7 @@ try {
     }
   }
 
-  // Reduced motion: the books are there at once.
+  // Reduced motion: the books are there at once, and Emith is one still picture.
   const context = await browser.newContext({
     viewport: { width: 1280, height: 800 },
     reducedMotion: "reduce",
@@ -510,6 +584,11 @@ try {
     .locator(".uz-hl .bk-item")
     .evaluateAll((els) => els.every((el) => getComputedStyle(el).opacity === "1"));
   assert.ok(still, "reduced motion: books shown at once");
+  await page.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
+  const emith = () => page.locator(".uz-ultra-emith g").innerHTML();
+  const picture = await emith();
+  await page.waitForTimeout(600);
+  assert.ok(picture.length > 1000 && (await emith()) === picture, "reduced motion: Emith is still");
   await context.close();
 
   assert.deepEqual(errors, [], errors.join("\n"));

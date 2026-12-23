@@ -8,12 +8,26 @@ under it grow into short dashes that point away from its centre and are pushed o
 back to faint dots. Black only, never coloured. Plain WebGL, no library; it draws only while on
 screen and holds still with reduced motion.
 
-Order: «Meet», Uzywa's cube (30px, its usual idle life) and «Uzywa Ultra» on one line; the headline
+Order: «Meet», Emith and «Uzywa Ultra» on one line; the headline
 «Learn a language by speaking it.», typed in letter by letter with a caret that blinks out; then
-the cube again, large (168–264px). No buttons here: «Start learning» stays in the top bar and the
+Uzywa's cube, large (168–264px). No buttons here: «Start learning» stays in the top bar and the
 next sections. The headline is the page's only `h1`, in Google Sans Flex 450 with its own size
 scale (107/72/56/40/44/36px at >1600/≤1600/≤1024/≤767/≤425/≤360). Keep it short and plain; do not
 add a subline or a second claim.
+
+**Emith in the first line** (Dec 2026, the owner's request, in place of a small cube;
+`EmithHeroFilm.tsx`, drawn by `emith-film/visit.ts` with the board films' pen): small, whole and
+standing on the words' own line. White coat, blue top, ink trousers, blue shoes: few lines and solid
+trousers, so she reads at this size. A 19-second visit, then again: she waves, drops through the gap
+and behind the headline onto the big cube (it squashes under her, and «Meet» and «Uzywa Ultra» close
+up), sits on it and says «Hallo!», «Bonjour!» or «Hello!» (one a visit) in a hand-drawn bubble; the
+cube listens (its real listening mood, with her voice) and says it back in a blue one; she claps,
+stands up, hops, and the cube throws her back up into the line, where the words make room. She is in
+front of the cube and always behind the words, so she never covers a letter. 100px tall, 88px on
+phones. (A first version, larger, cut at the desk, with a paper plane, was turned down by the owner:
+too big, half a body, and no paper plane.) Her place is kept from the first paint, she is fetched after
+the words, draws herself in over 1.4s, stops off the screen, and with reduced motion is one still
+picture and nothing else moves. Hidden from screen readers.
 
 ## Home introduction film (`IntroVideo`)
 

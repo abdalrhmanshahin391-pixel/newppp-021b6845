@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - "src/components/home/procreate/**"
+      - "src/components/rita/emith-film/**"
       - "src/components/learn/PlayCardArt.tsx"
       - "src/components/books/BookObject.tsx"
       - "src/components/books/LibraryTea.tsx"
@@ -31,6 +32,8 @@ jobs:
         run: bunx tsc --noEmit
       - name: Home letter timing (shared by Under the hood)
         run: node --test src/components/home/procreate/feature-explorer.test.ts
+      - name: Emith's visit to the cube, every moment of it
+        run: node --test --experimental-strip-types src/components/rita/emith-film/visit.test.ts
       - name: The home page, phone / iPad / laptop, Arabic and English
         run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
