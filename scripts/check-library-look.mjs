@@ -4,7 +4,8 @@
 // network. Saves screenshots at 390, 834, 1194 and 1280, in English and Arabic, to
 // output/library-preview (LABEL=before saves them under a "before-" name, for a run on main's code).
 // Fails on page errors, sideways scrolling, remote requests, a missing shelf or book of the week,
-// and, on the dark page, a missing cup of tea or a page that is not the sign-in page's black.
+// and, on the dark page, a page that is not the sign-in page's black or a desert scene that is
+// missing, empty, still when it should move, moving under reduced motion, or in the search's way.
 // Run: PLAYWRIGHT_MODULE=… node scripts/check-library-look.mjs   (--serve to open it by hand)
 import { build } from "esbuild";
 import { compile } from "@tailwindcss/node";
@@ -222,6 +223,7 @@ const types = {
   ".png": "image/png",
   ".svg": "image/svg+xml",
   ".jpg": "image/jpeg",
+  ".json": "application/json",
 };
 const server = createServer(async (req, res) => {
   const url = new URL(req.url, "http://localhost");
@@ -285,6 +287,90 @@ const sizes = [
   [1194, 834],
   [1280, 800],
 ];
+
+/** What the scene shows: how much of it is the robe's brown, white line and blue book, and a sum that
+ * changes when anything moves. */
+const look = (page) =>
+  page.evaluate(() => {
+    const el = document.querySelector(".ls-scene");
+    const { data } = el.getContext("2d").getImageData(0, 0, el.width, el.height);
+    let brown = 0,
+      white = 0,
+      blue = 0,
+      sum = 0;
+    for (let i = 0; i < data.length; i += 4) {
+      const [r, g, b] = [data[i], data[i + 1], data[i + 2]];
+      if (Math.abs(r - 108) < 6 && Math.abs(g - 68) < 6 && Math.abs(b - 48) < 6) brown++;
+      if (r > 225 && g > 225 && b > 215) white++;
+      if (r < 60 && g > 90 && g < 125 && b > 220) blue++;
+      sum = (sum * 31 + r + g * 3 + b * 7) >>> 0;
+    }
+    return { brown, white, blue, sum };
+  });
+
+async function checkScene(page, name) {
+  await page.locator('.ls-scene[data-ready="true"]').waitFor({ timeout: 15000 });
+  // It draws itself in within seconds (a machine with no graphics chip takes longer), then his robe
+  // moves.
+  const from = Date.now();
+  let first = await look(page);
+  while (Date.now() - from < 15000 && first.brown < 1500) {
+    await page.waitForTimeout(500);
+    first = await look(page);
+  }
+  const drawn = Date.now() - from;
+  await page.waitForTimeout(1500);
+  first = await look(page);
+  if (first.brown <= 1500 && process.env.PRINT_PREVIEW) {
+    const jpg = await page.screenshot({ type: "jpeg", quality: 60 });
+    console.log(`PREVIEW failed-${name} ${jpg.toString("base64")}`);
+  }
+  assert.ok(
+    first.brown > 1500 && first.white > 800 && first.blue > 60,
+    `${name}: ${JSON.stringify(first)}`,
+  );
+  const pace = await page.evaluate(
+    () =>
+      new Promise((done) => {
+        let n = 0;
+        const from = performance.now();
+        const next = (now) => {
+          n++;
+          if (now - from > 1500) done(Math.round((n * 1000) / (now - from)));
+          else requestAnimationFrame(next);
+        };
+        requestAnimationFrame(next);
+      }),
+  );
+  assert.notEqual((await look(page)).sum, first.sum, `${name}: the scene moves`);
+  const box = await page.evaluate(() => {
+    const at = (q) => document.querySelector(q).getBoundingClientRect();
+    return { words: at(".ph-kicker").top, place: at(".ls-place").bottom, search: at(".bk-search") };
+  });
+  assert.ok(box.words >= box.place - 1, `${name}: the words begin under the scene`);
+  assert.ok(box.search.bottom < page.viewportSize().height, `${name}: the search is in view`);
+  console.log(
+    `${name}: scene ${JSON.stringify(first)}, drawn after ${drawn}ms, ${pace} pictures a second`,
+  );
+}
+
+/** Reduced motion: one finished picture that stays as it is. */
+async function checkStill() {
+  if (label) return;
+  const page = await browser.newPage({
+    viewport: { width: 834, height: 1194 },
+    reducedMotion: "reduce",
+  });
+  await page.goto(`${origin}/books?ui=en`);
+  await page.locator('.ls-scene[data-ready="true"]').waitFor({ timeout: 15000 });
+  await page.waitForTimeout(400);
+  const first = await look(page);
+  await page.waitForTimeout(900);
+  assert.ok(first.brown > 1500, "reduced motion: he is there");
+  assert.equal((await look(page)).sum, first.sum, "reduced motion: nothing moves");
+  await page.close();
+}
+
 try {
   for (const lang of ["en", "ar"])
     for (const [width, height] of sizes) {
@@ -327,9 +413,8 @@ try {
         false,
         `${name}: sideways scroll`,
       );
-      // The sign-in page's black with the cup of tea (since Dec 2026), when this branch has it.
+      // The sign-in page's black under the desert scene (before it, a cup of tea).
       if (await page.locator(".lb-dark").count()) {
-        assert.equal(await page.locator(".lt-tea svg").count(), 1, `${name}: cup of tea`);
         assert.equal(
           await page.evaluate(
             () => getComputedStyle(document.querySelector(".lb-dark")).backgroundColor,
@@ -337,13 +422,15 @@ try {
           "rgb(12, 12, 16)",
           `${name}: black page`,
         );
+        if (await page.locator(".ls-scene").count()) await checkScene(page, name);
+        else assert.equal(await page.locator(".lt-tea svg").count(), 1, `${name}: cup of tea`);
       }
       await page.screenshot({ path: resolve(out, `${name}-top.png`) });
       await page.screenshot({ path: resolve(out, `${name}-full.png`), fullPage: true });
       // Small copies that can be printed into the job log (PRINT_PREVIEW=1), for readers who
       // can't download the artifact.
-      if (process.env.PRINT_PREVIEW && engine === "chromium")
-        for (const full of [false, true]) {
+      if (process.env.PRINT_PREVIEW)
+        for (const full of engine === "chromium" ? [false, true] : [false]) {
           const jpg = await page.screenshot({ type: "jpeg", quality: 60, fullPage: full });
           console.log(`PREVIEW ${name}-${full ? "full" : "top"} ${jpg.toString("base64")}`);
         }
@@ -351,6 +438,7 @@ try {
       assert.deepEqual(remote, [], `${name}: remote requests`);
       await page.close();
     }
+  await checkStill();
   console.log(`Library preview checked in ${engine}; screenshots in ${out}.`);
 } finally {
   await browser.close();

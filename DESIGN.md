@@ -1212,15 +1212,24 @@ moment; then one last ring opens out, the book grows to 106% (0.45s) and the scr
 Errors skip it and show the plain message as before. Reduced motion: no field, nothing turns,
 fades only.
 
-**The library on the sign-in page's black (Dec 2026, the owner's pick, `library-dark.css` and
-`LibraryTea.tsx`, under `.lb.lb-dark`).** Replaces the painted storybook night (removed with its
-pictures). Black, white and greys only, on top of the home page's look below:
-- **Top:** `PageHero` on #0c0c10 with `SplashField` in white marks (the sign-in page's field) as its
-  `art`, a ring opening out every 2.6s from a white line drawing of a cup of tea on two books
-  (`top`), its steam rising slowly in three curls and a soft light breathing under it; the marks stay
-  soft behind the words (`innerRef`). White title, light grey lead, the search the same white pill
-  (dark words, a black «Search», the blue focus ring), the counts in grey with white numbers. No
-  Emith, no epigraph. Reduced motion: no field, the steam still and faint.
+**The library on the sign-in page's black (Dec 2026, the owner's pick, `library-dark.css`, under
+`.lb.lb-dark`).** Black, white and greys, on top of the home page's look below; the scene at the top
+is the only colour besides the covers:
+- **Top (Dec 2026, the owner's pick, in place of the cup of tea):** `LibraryStar.tsx` and
+  `star/desert.ts`, passed to `PageHero` as `art` and `top`. A man of our own (short beard, long hair
+  swept back) in a plain brown robe with a cloth belt stands on a dune at night, a blue book with a
+  small star in his hand, looking up at one star. Emith's pen: off-white lines (#f6f4ee) on #0c0c10,
+  flat brown (#6c4430, shadow #38231a, light #906247), Uzywa's blue only on the book. The field of
+  faint white marks rings out from the star. The ground draws itself first, then he does, then the
+  star lights (3.4s); after that his robe, hair and the sand move in an 8s loop that closes on
+  itself. The dune sinks into the page's black and the title begins right under it, so nothing is
+  drawn behind words. Height `--ls-art`: 340 to 500px, at most 54% of the window, so the search stays
+  on the first screen. One canvas, no library; code and movement
+  (`public/media/library/desert-star.json`) load after the page and its place is kept; it stops off
+  the screen; reduced motion: one still picture. White title, light grey lead, the search the same
+  white pill (dark words, a black «Search», the blue focus ring), the counts in grey with white
+  numbers. No Emith, no epigraph. The cup of tea (`LibraryTea.tsx`) stays in the home page's library
+  part.
 - **Page:** #0c0c10 all the way down. Pills, buttons, chips, tags and selects dark (#17171d with a
   white hairline); the chosen pill, the main button, the level chip and the active filters white with
   dark words. The category band is the black, blurred.
