@@ -14,7 +14,6 @@ import {
   X,
 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/legacy-client";
-import { ttsHeaders } from "@/lib/tts-auth";
 import {
   adminDraftStopWords,
   adminSaveStopWords,
@@ -25,7 +24,6 @@ import {
   MAX_STOP_SENTENCES,
   MAX_STOP_WORDS,
   MIN_STOP_WORDS,
-  WORDS_AUDIO_BUCKET,
   WORD_EXERCISES,
   WORD_EXERCISE_LABEL,
   cleanStopSentence,
@@ -33,11 +31,7 @@ import {
   cleanStopWord,
   cleanStopWords,
   gapIn,
-  hasStudioVoice,
-  isSlowAudio,
-  missingAudio,
   spokenWord,
-  unusedAudio,
   wordExerciseList,
   type Article,
   type StopSentence,
@@ -46,7 +40,7 @@ import {
 } from "@/lib/path-words";
 import { moveEntry } from "@/lib/film-clips";
 import { useWorkspaceDraft, useWorkspaceGuard, useWorkspaceTask } from "../admin/WorkspaceGuard";
-import { sayWord } from "../words-page/word-voice";
+import { freeVoiceOf, sayWord } from "../words-page/word-voice";
 
 const BLANK: Omit<StopWord, "id"> = {
   word: "",
@@ -251,55 +245,6 @@ export function WordStopEditor({
     }
   }
 
-  /** Records the voices still missing. Returns the lists with their files and how many failed. */
-  async function recordVoices(clean: StopWord[], cleanSentences: StopSentence[]) {
-    if (!hasStudioVoice(language)) return { words: clean, sentences: cleanSentences, failed: 0 };
-    const jobs = missingAudio(stop.id, clean, language, cleanSentences);
-    const next = clean.map((word) => ({ ...word }));
-    const nextSentences = cleanSentences.map((sentence) => ({ ...sentence }));
-    const keep = (job: (typeof jobs)[number], value: string) => {
-      if (job.kind === "word") next[job.index][job.field] = value;
-      else nextSentences[job.index][job.field] = value;
-    };
-    let done = 0;
-    let failed = 0;
-    const signedIn = await ttsHeaders();
-    if (!signedIn) throw new Error("سجّل دخولك من جديد عشان نقدر نسجّل النطق.");
-    const headers: Record<string, string> = signedIn;
-    setProgress(jobs.length ? `عم نسجّل النطق… 0 / ${jobs.length}` : "");
-    const queue = [...jobs];
-    async function worker() {
-      for (let job = queue.shift(); job; job = queue.shift()) {
-        try {
-          const response = await fetch("/api/german/tts", {
-            method: "POST",
-            headers,
-            body: JSON.stringify({
-              text: job.text,
-              lang: language,
-              style: isSlowAudio(job.field) ? "slow" : "fast",
-            }),
-          });
-          if (!response.ok) throw new Error(String(response.status));
-          const blob = await response.blob();
-          if (blob.size < 512) throw new Error("empty");
-          const uploaded = await supabase.storage
-            .from(WORDS_AUDIO_BUCKET)
-            .upload(job.path, blob, { contentType: "audio/mpeg", upsert: true });
-          if (uploaded.error) throw new Error(uploaded.error.message);
-          keep(job, job.path);
-        } catch {
-          keep(job, "");
-          failed += 1;
-        }
-        done += 1;
-        setProgress(`عم نسجّل النطق… ${done} / ${jobs.length}`);
-      }
-    }
-    await Promise.all([worker(), worker(), worker()]);
-    return { words: next, sentences: nextSentences, failed };
-  }
-
   async function publish() {
     setBusy(true);
     setError("");
@@ -307,31 +252,17 @@ export function WordStopEditor({
     try {
       if (ready.length < MIN_STOP_WORDS)
         throw new Error(`المحطة بدها ${MIN_STOP_WORDS} كلمات على الأقل (كلمة ومعناها).`);
-      const voiced = await recordVoices(ready, readySentences);
       setProgress("عم ننشر…");
       const result = await saveFn({
-        data: { itemId: stop.id, words: voiced.words, sentences: voiced.sentences, exercises },
+        data: { itemId: stop.id, words: ready, sentences: readySentences, exercises },
       });
       setWords(result.words);
       setSentences(result.sentences);
       setFresh(new Set());
-      // Files no word uses any more (a word changed or was removed) are cleared away.
-      const folder = `words/${stop.id}`;
-      const listed = await supabase.storage.from(WORDS_AUDIO_BUCKET).list(folder, { limit: 1000 });
-      const stale = unusedAudio(
-        (listed.data ?? []).map((file) => `${folder}/${file.name}`),
-        result.words,
-        result.sentences,
-      );
-      if (stale.length) await supabase.storage.from(WORDS_AUDIO_BUCKET).remove(stale);
       finish();
       guard?.saved();
       setSaved(true);
-      setNote(
-        voiced.failed
-          ? `انحفظت المحطة. ${voiced.failed} تسجيل ما زبط، فبتحكي الكلمة بصوت المتصفح لحد ما تنشر مرة ثانية.`
-          : "انحفظت المحطة وصارت جاهزة للطلاب.",
-      );
+      setNote("انحفظت المحطة وصارت جاهزة للطلاب.");
       await onSaved();
     } catch (cause) {
       setError(message(cause));
@@ -524,9 +455,7 @@ export function WordStopEditor({
                       className="rita-btn rita-btn-quiet rita-btn-sm !px-2"
                       aria-label={`اسمع ${word.word}`}
                       disabled={!word.word}
-                      onClick={() =>
-                        void sayWord(word.audio, spokenWord(word), language, { asked: true })
-                      }
+                      onClick={() => void sayWord(spokenWord(word), language, { asked: true })}
                     >
                       <Volume2 size={16} />
                     </button>
@@ -739,9 +668,7 @@ export function WordStopEditor({
                         className="rita-btn rita-btn-quiet rita-btn-sm !px-2"
                         aria-label="اسمع الجملة"
                         disabled={!sentence.text}
-                        onClick={() =>
-                          void sayWord(sentence.audio, sentence.text, language, { asked: true })
-                        }
+                        onClick={() => void sayWord(sentence.text, language, { asked: true })}
                       >
                         <Volume2 size={16} />
                       </button>
@@ -909,9 +836,9 @@ export function WordStopEditor({
         </div>
       </fieldset>
 
-      {!hasStudioVoice(language) && (
+      {!freeVoiceOf(language) && (
         <p className="rounded-xl bg-[#fff6e5] p-3 text-[13px] text-[#6b4100]">
-          النطق المسجّل متاح للإنجليزي والألماني. بهاي اللغة بتحكي الكلمات بصوت المتصفح.
+          صوت الموقع بيحكي الألماني والإنجليزي. بهاي اللغة بتنحكى الكلمات بصوت المتصفح.
         </p>
       )}
       {progress && (

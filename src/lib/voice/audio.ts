@@ -21,6 +21,9 @@ function sessionFor(use: "playback" | "auto") {
   }
 }
 
+/** The page has nothing more to say: whatever comes next, a call included, finds the sound free. */
+export const restAudio = () => sessionFor("auto");
+
 let micInUse: Promise<void> | null = null;
 /** Call before opening the microphone; call the answer once it is closed again. */
 export function holdMic(): () => void {

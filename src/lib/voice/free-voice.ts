@@ -46,19 +46,26 @@ async function recorded(text: string, lang: ShadowLang): Promise<Clip | null> {
   }
 }
 
-async function made(text: string, lang: ShadowLang): Promise<Clip | null> {
-  const clip = await makeClip(text, lang);
+async function made(text: string, lang: ShadowLang, bring: boolean): Promise<Clip | null> {
+  const clip = await makeClip(text, lang, bring);
   if (!clip) return null;
   const file = wavFile(clip.audio, clip.rate);
   return clipOf(text, file, clip.audio.length / clip.rate, clip.words);
 }
 
+/** False on a page that is not worth 115 MB: it uses the voice only if the device has it. */
+type Bring = { bring?: boolean };
+
 /** Starts getting a text's voice ready (call for the next cards while this one plays). */
-export function prepareVoice(text: string, lang: ShadowLang): Promise<Clip | null> {
+export function prepareVoice(
+  text: string,
+  lang: ShadowLang,
+  { bring = true }: Bring = {},
+): Promise<Clip | null> {
   const id = `${lang}:${text}`;
   const known = clips.get(id);
   if (known) return known;
-  const job = recorded(text, lang).then((clip) => clip ?? made(text, lang));
+  const job = recorded(text, lang).then((clip) => clip ?? made(text, lang, bring));
   clips.set(id, job);
   // A failure is not remembered: the next try asks again.
   void job.then((clip) => {
@@ -95,10 +102,10 @@ export async function sayText(
     /** The voice starts now. */
     onStart?: (by: SaidBy) => void;
     onWord?: (started: number) => void;
-  },
+  } & Bring,
 ): Promise<"said" | "stopped" | "blocked"> {
-  const { signal, pace = 1, onStart, onWord } = opts;
-  const job = prepareVoice(text, lang);
+  const { signal, pace = 1, onStart, onWord, bring } = opts;
+  const job = prepareVoice(text, lang, { bring });
   hurryClip(text, lang);
   const clip = await Promise.race([
     job,

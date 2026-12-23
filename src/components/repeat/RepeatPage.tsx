@@ -9,7 +9,7 @@ import { allSaid, mergeSaid, sentenceWords, wordsSaid, type RepeatLang } from "@
 import { pickRound, ROUND_SIZE, sentencesFor, type RepeatSentence } from "@/lib/repeat/sentences";
 import { useActiveLanguage, useLanguageResolved } from "@/lib/language-scope";
 import { askForMicrophone, hearingMode, listen, repeatSounds, type Hearing } from "./repeat-voice";
-import { wakeAudio } from "@/lib/voice/audio";
+import { restAudio, wakeAudio } from "@/lib/voice/audio";
 import { prepareVoice, sayText } from "@/lib/voice/free-voice";
 import { LessonCardSave } from "@/components/rita-lessons/LessonCardSave";
 import { sentenceCards } from "@/lib/lesson-cards";
@@ -402,7 +402,13 @@ function RepeatGame({
     }
   }, [index, say]);
 
-  useEffect(() => stopRun, [stopRun]);
+  useEffect(
+    () => () => {
+      stopRun();
+      restAudio();
+    },
+    [stopRun],
+  );
 
   useEffect(() => {
     const id = window.setInterval(() => {
