@@ -1,6 +1,7 @@
 import { Link, type LinkProps } from "@tanstack/react-router";
 import { ArrowUp, ArrowUpRight } from "lucide-react";
 import { UzyraWordmark } from "@/components/brand/UzyraWordmark";
+import { EmithFooterFilm } from "@/components/footer/EmithFooterFilm";
 import { BRAND_NAME } from "@/lib/brand";
 import { openCookieSettings } from "@/lib/cookie-consent";
 
@@ -122,15 +123,7 @@ export function SiteFooterView({
       </div>
 
       <div className="uz-footer-art" aria-hidden="true" dir="ltr">
-        <svg
-          className="uz-footer-thread"
-          viewBox="0 0 1400 300"
-          fill="none"
-          preserveAspectRatio="none"
-          focusable="false"
-        >
-          <path d="M-70 240 C180 240 190 50 420 50 S780 270 1010 180 S1210 20 1470 20" />
-        </svg>
+        <EmithFooterFilm />
         <UzyraWordmark withMark={false} size={240} className="uz-footer-signature" />
       </div>
     </footer>

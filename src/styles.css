@@ -7162,7 +7162,8 @@ html.rita-app,
   }
 }
 
-/* Closing signature. Static on arrival; no scroll or startup animation work. */
+/* Closing signature. Emith's drawing on the letters is fetched only when the footer is near
+   (EmithFooterFilm.tsx); nothing listens to scrolling. */
 .uz-footer {
   --uf-ink: #121117;
   --uf-paper: #f2f2f5;
@@ -7380,9 +7381,12 @@ html.rita-app,
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  max-width: 1520px;
-  margin: 20px auto 0;
-  padding: 30px 14px 0;
+  /* the letters' size, and Emith's drawing's width: she is taller than the letters everywhere */
+  --uf-em: clamp(68px, 19.4vw, 290px);
+  --uf-film: min(100vw - 24px, 240px + 32vw, 760px);
+  margin-top: 12px;
+  /* her place over the letters: 375 of the drawing's 945 units stand on their tops */
+  padding: calc(var(--uf-film) * 0.397 - var(--uf-em) * 0.17 + 8px) 14px 0;
   isolation: isolate;
   overflow: hidden;
   pointer-events: none;
@@ -7392,7 +7396,18 @@ html.rita-app,
   z-index: 1;
   margin-bottom: -0.13em;
   color: #3d3c47;
-  font-size: clamp(68px, 19.4vw, 290px) !important;
+  font-size: var(--uf-em) !important;
+}
+/* She lies on the letters' tops (0.7em up), with the line's end coming out of the U's opening. */
+.uz-footer-emith {
+  position: absolute;
+  z-index: 2;
+  bottom: calc(var(--uf-em) * 0.7 - var(--uf-film) * 0.0476);
+  left: calc(50% - var(--uf-em) * 1.861 - var(--uf-film) * 0.1005);
+  width: var(--uf-film);
+  height: auto;
+  aspect-ratio: 945 / 420;
+  overflow: visible;
 }
 .uz-footer-thread {
   position: absolute;
@@ -7405,6 +7420,8 @@ html.rita-app,
 .uz-footer-thread path {
   stroke: var(--uf-blue);
   stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
 }
 @media (min-width: 640px) {
@@ -7420,8 +7437,7 @@ html.rita-app,
     margin-top: 56px;
   }
   .uz-footer-art {
-    margin-top: 32px;
-    padding-top: 48px;
+    margin-top: 20px;
   }
 }
 @media (min-width: 1100px) {
