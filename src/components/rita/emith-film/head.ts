@@ -67,11 +67,12 @@ export type Pose = {
   band?: number;
   /** Steam on her glasses, from the bottom up: 0 clear, 1 all over. */
   fog?: number;
+  /** Degrees her bun sits lower round the back of her head, to leave room for a hat. */
+  nape?: number;
 };
-export function head(S: Sheet, f: Pose, o = 0) {
-  const id0 = S.id; // each line keeps its own wobble, whatever else is drawn
-  const th = f.thick || 1,
-    yaw = f.yaw || 0,
+/** Where a point of the head's drawing lands for a pose, at a depth (0 her ears, 1 her face). */
+export function headAt(f: Pose) {
+  const yaw = f.yaw || 0,
     pitch = f.pitch || 0,
     s = f.s,
     st = f.stretch || 1;
@@ -79,20 +80,29 @@ export function head(S: Sheet, f: Pose, o = 0) {
     const [u, v] = rot(((x - 192) * s) / Math.sqrt(st), (y - 300) * s * st, f.roll * RAD);
     return [u + f.x, v + f.y];
   };
-  const at =
-    (z: number) =>
+  return (z: number) =>
     (p: Pt): Pt => {
       const x = (p[0] - HC[0]) * (1 - 0.05 * Math.abs(yaw) * (z > 0.3 ? 1.6 : 0.4)) + yaw * 15 * z,
         y = p[1] - HC[1] + pitch * 12 * z;
       return world(HC[0] + x, HC[1] + y);
     };
-  const bun = f.bun || [0, 0, 0];
+}
+export function head(S: Sheet, f: Pose, o = 0) {
+  const id0 = S.id; // each line keeps its own wobble, whatever else is drawn
+  const th = f.thick || 1,
+    s = f.s,
+    at = headAt(f);
+  const bun = f.bun || [0, 0, 0],
+    nape = (f.nape || 0) * RAD;
   const bunAt =
     (z: number) =>
     (p: Pt): Pt => {
       const [u, v] = rot(p[0] - 146, p[1] - 128, (bun[2] || 0) * RAD);
       const k = clamp((134 - p[1]) / 60);
-      return at(z)([146 + u + bun[0] * k, 128 + v + bun[1] * k]);
+      const q: Pt = [146 + u + bun[0] * k, 128 + v + bun[1] * k];
+      if (!nape) return at(z)(q);
+      const [a, b] = rot(q[0] - HC[0], q[1] - HC[1], -nape);
+      return at(z)([HC[0] + a, HC[1] + b]);
     };
   // the bun sits behind the hair
   S.mask(HAIR[0].p.map(bunAt(-0.75)), o);

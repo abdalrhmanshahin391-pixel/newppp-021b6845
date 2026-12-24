@@ -1,9 +1,10 @@
 import { Link } from "@tanstack/react-router";
 import { BookObject, UzyraIcon } from "@/components/books/BookObject";
-import { LibraryTea } from "@/components/books/LibraryTea";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import type { BookLevel } from "@/lib/books";
 import { useShown } from "./ag-hooks";
+import { EmithLibraryFilm } from "./EmithLibraryFilm";
+import "@/components/books/library-dark.css";
 import "@/components/books/library-look.css";
 import "./home-library.css";
 
@@ -148,8 +149,8 @@ const SHELVES: {
 ];
 
 /**
- * The home page's library, in the library's own look (Dec 2026): the black of /books, its cup of
- * tea on two books, its heading, and shelves of the books that are really there, German stories
+ * The home page's library, in the library's own look (Dec 2026): the black of /books, Emith on
+ * her pile of books, its heading, and shelves of the books that are really there, German stories
  * by Uzywa and German medical books first. Under them, real screenshots of a book's page and of a
  * book open in the reader with Uzywa beside it.
  */
@@ -162,7 +163,7 @@ export function HomeLibrary() {
     <section className="uz-hl" dir={ar ? "rtl" : "ltr"} lang={lang} aria-labelledby="uz-hl-title">
       <div className="uz-hl-card lb lb-dark">
         <header className="uz-hl-head">
-          <LibraryTea />
+          <EmithLibraryFilm />
           <p className="uz-hl-kicker">
             <UzyraIcon size={14} />
             {t("Library", "المكتبة")}
