@@ -374,6 +374,16 @@
   border-radius: 999px;
 }
 
+/* A small iPad on its side: an admin's bar closes up a little to make room for the button. */
+@media (min-width: 1024px) and (max-width: 1179.98px) {
+  .rh-bar:has(.uz-admin-test) .uz-header-nav {
+    gap: 14px;
+  }
+  .rh-bar:has(.uz-admin-test) .rh-actions {
+    gap: 6px;
+  }
+}
+
 /* In the card during a test: the last request and the test so far. */
 .uz-usage-test {
   display: grid;
