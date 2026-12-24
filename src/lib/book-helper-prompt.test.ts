@@ -128,9 +128,20 @@ test("the words table keeps only words the reader selected", () => {
   assert.doesNotMatch(kept, /Wichtigste|Bart/);
   // No row left: the table and its title go, the watch-out line stays.
   assert.equal(
-    keepToSelection(table("| Bart | beard |\n! z"), quote),
-    `It means: x\n${SHEET_MARKER}\n# The idea, simply\n- y\n! z`,
+    keepToSelection(table("| Bart | beard |\n! z means one thing here"), quote),
+    `It means: x\n${SHEET_MARKER}\n# The idea, simply\n- y\n! z means one thing here`,
   );
+  // What the model really left (Dec 24 2026): an empty watch-out line, one that says nothing, and an
+  // example in bold from end to end.
+  for (const empty of ["!", "! sieht + aus"])
+    assert.equal(
+      keepToSelection(
+        `${SHEET_MARKER}\n= **Du siehst heute toll aus!** — you look great\n${empty}`,
+        "aus",
+      ),
+      `${SHEET_MARKER}\n= Du siehst heute toll aus! — you look great`,
+    );
+  assert.match(keepToSelection("= **Das Aussehen** ist x. — y", "Das Aussehen"), /\*\*Das Auss/);
   // At most the size's rows, and an answer with no sheet is left alone.
   const many = "Rot blau gelb weiß schwarz braun rosa.";
   const all = many

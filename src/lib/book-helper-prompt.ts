@@ -191,8 +191,8 @@ function wasSelected(cell: string, selected: string[]): boolean {
 
 /**
  * The last word on «فهّمني»: the words table keeps only words the reader selected (none at all for
- * a word or a short phrase, whose meaning is the first line), and a title left with nothing under
- * it goes too. Takes the answer as tidyHelperAnswer leaves it, so a table starts with its head.
+ * a word or a short phrase, whose meaning is the first line), and a title or a watch-out line left
+ * with nothing to say goes too. Takes the answer as tidyHelperAnswer leaves it, so a table starts with its head.
  */
 export function keepToSelection(text: string, quote: string): string {
   const { rows: most } = GIST_LIMITS[gistSize(quote)];
@@ -203,7 +203,10 @@ export function keepToSelection(text: string, quote: string): string {
   for (const line of text.split("\n")) {
     if (!line.startsWith("|")) {
       head = "";
-      out.push(line);
+      // The model sometimes leaves the watch-out line empty, or with a word or two that say nothing.
+      if (line.startsWith("!") && (line.match(/\p{L}+/gu)?.length ?? 0) < 4) continue;
+      // An example in bold from end to end shows no key word.
+      out.push(line.replace(/^= \*\*([^*]*\S \S+ [^*]*)\*\*(?= —)/, "= $1"));
     } else if (!head) {
       head = line;
       rows = 0;

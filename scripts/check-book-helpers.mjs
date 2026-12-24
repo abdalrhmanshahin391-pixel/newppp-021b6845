@@ -65,36 +65,41 @@ const PAGE = `هالصفحة عن: هايدي بتطلع الجبل وبتشوف
 = Oben stand eine kleine **Hütte**. — فوق كان في بيت خشب صغير.
 ! Hütte مش أي بيت: هو بيت صغير من خشب بالجبل.`;
 
-// «Explain it» on what a learner selected (Dec 24 2026), in English as the site is now.
+// «Explain it» on what a learner selected, in English as the site is now: the model's own answers
+// (asked once each, Dec 24 2026), tidied as the server tidies them.
 const PICKED = [
   {
     quote: "Das Aussehen",
-    text: `It means: how a person looks (their appearance).
+    text: `It means: the appearance, how someone looks
 [[SHEET]]
 # The idea, simply
-- It is the word for what you see when you look at someone.
-= **Das Aussehen** ist nicht das Wichtigste. — Looks are not the most important thing.`,
+- the word for “appearance” or “looks”
+= **Das Aussehen** ist nicht das Wichtigste. — the appearance is not the most important thing
+!`,
   },
   {
     quote: "aussehen (sieht aus)",
-    text: `It means: to look (how someone looks).
+    text: `It means: to look like something, to appear
+
 [[SHEET]]
 # The idea, simply
-- You say it when you talk about how a person looks today.
-= Du **siehst** heute toll **aus**! — You look great today!
-! The verb splits: "aus" goes to the end of the sentence.`,
+- used to talk about how someone or something looks
+= **Du siehst heute toll aus!** — you look great today
+! sieht aus is the present form of aussehen, with “sieht” as the verb and “aus” placed after it.`,
   },
   {
     quote: "Er ist ziemlich groß, fast zwei Meter.",
     text: `It means: He is quite tall, almost two meters.
 [[SHEET]]
 # The idea, simply
-- It says how tall a man is.
+- He is very tall, close to two meters.
 # Words to know
 | Word | Meaning |
-| ziemlich | quite |
-| groß | tall |
-| fast | almost |`,
+| ziemlich | quite, fairly |
+| groß | tall, big |
+| fast | almost |
+| Meter | meter (unit of length) |
+! "ziemlich" can be confusing because it means “quite” not “exactly”.`,
   },
 ];
 
@@ -110,6 +115,7 @@ import {PageHelpPills} from './src/components/books/reader/PageHelpPills';
 import {I18nextProvider} from 'react-i18next';
 import {createUiI18n} from './src/i18n';
 import {keepToSelection} from './src/lib/book-helper-prompt';
+import {tidyHelperAnswer} from './src/lib/study/study-text-prompt';
 import {BookRitaColumn} from './src/components/books/reader/BookRitaColumn';
 import './src/components/rita-study/study-meaning.css';
 import './src/components/books/reader/book-reader.css';
@@ -153,7 +159,7 @@ function Column(){
   </div>;
 }
 function Picked(){
-  const answers=${JSON.stringify(PICKED)}.map((a,i)=>({id:String(i),label:'Explain it',page:10,state:'done',quote:a.quote,text:keepToSelection(a.text,a.quote)}));
+  const answers=${JSON.stringify(PICKED)}.map((a,i)=>({id:String(i),label:'Explain it',page:10,state:'done',quote:a.quote,text:keepToSelection(tidyHelperAnswer('gist',a.text,true),a.quote)}));
   return <div style={{display:'flex',height:'100vh',background:'#efefef'}} dir="ltr">
     <div className="st-reply-pane" style={{position:'relative',flex:'1 1 0',minWidth:0,display:'flex',flexDirection:'column',background:'#fff'}}>
       <BookRitaColumn answers={answers} hint="Select a word or a sentence on the page, then tap the circle." onRetry={()=>{}}/>
