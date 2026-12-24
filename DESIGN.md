@@ -178,6 +178,29 @@ look studied, our own code.
   no float. Checked by `scripts/check-feature-explorer.mjs` (dashes drawn and turning, typed title,
   pose changes on its own and on a tap, still under reduced motion).
 
+## About us (`/about`, `src/components/about`)
+
+Dec 2026, the owner's request; the facts are the owner's. English only. White, ink and the home page's
+type; the only blue is in Emith's drawing. Order: who we are beside Emith, why we built Uzywa, the
+two universities (the owner wants them before the middle of the page), two rows with real screenshots
+(the book reader, flashcards from the owner's own recording), Germany with a shelf of the library's
+German medical covers, AquaQBank on an ink card, one closing line. Linked from the footer's first column and from Resources.
+
+- **Words:** plain and without inflated claims. Other apps are spoken of in general, never by name.
+  «20,000+ questions», «500+ sources and PDFs» and «500+ students» are the owner's figures for
+  AquaQBank; change them only on the owner's word. No people are named.
+- **Universities:** the emblems stand for where the team studies. Keep the line that neither
+  university runs or endorses Uzywa, and keep the emblems as they are: no redrawing, no recolouring.
+  Yerevan's is the university's own line emblem on its own navy.
+- **Emith the surgeon** (`EmithSurgeonFilm.tsx`, drawn by `emith-film/operation.ts` with the board
+  films' pen): whole, in blue scrubs, dotted cap, mask and gloves, on a card of ruled paper. The
+  patient is an open book. A 17-second round: hands up, she takes a knot of scribble out of the page
+  with tweezers, drops it in the dish, puts in six blue stitches, the monitor's line turns into an even
+  beat, she pulls her mask down, smiles, gives a thumbs-up and winks, and the next page turns over. No
+  person is operated on and nothing bleeds. She draws herself in over 2s, plays 30 pictures a second
+  at most, stops off the screen, and is one still picture with reduced motion.
+- **Check:** `operation.test.ts` and `scripts/check-about-page.mjs`.
+
 ## Who can open what
 
 Signed out, a visitor can read about Uzywa but not use it. Open to everyone: the home page, the

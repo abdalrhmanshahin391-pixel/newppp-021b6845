@@ -33,6 +33,7 @@ const SHORT = "تصارع الأفكار، زي لما يكون مخك ما بس
 const LONG = Array.from({ length: 6 }, () => SHORT).join(" ");
 
 const HARNESS = `
+import { flushSync } from "react-dom";
 import { createRoot } from "react-dom/client";
 import { ReplyReveal, useLearnerReveal } from "./ChatReveal";
 import { ChatText } from "./ChatText";
@@ -64,7 +65,8 @@ function draw() {
 }
 window.harness = {
   start() { root = createRoot(document.getElementById("root")); },
-  set(next) { state = { ...state, ...next }; draw(); },
+  // On the page before set() returns: a slow browser may put React's own drawing off for long.
+  set(next) { state = { ...state, ...next }; flushSync(draw); },
 };
 `;
 
@@ -102,6 +104,21 @@ const shown = (page: Page, selector: string) =>
     (sel: never) =>
       (document.querySelector(sel as string)?.textContent ?? "").replace(/\s+/g, " ").trim(),
     selector,
+  );
+
+/** The page's text after `ms` on the page's own clock, the one the words are written by. */
+const shownAfter = (page: Page, selector: string, ms: number) =>
+  page.evaluate(
+    (arg: never) => {
+      const [sel, wait] = arg as [string, number];
+      return new Promise<string>((done) =>
+        setTimeout(
+          () => done((document.querySelector(sel)?.textContent ?? "").replace(/\s+/g, " ").trim()),
+          wait,
+        ),
+      );
+    },
+    [selector, ms],
   );
 
 async function openPage(browser: Browser, code: { js: string; css: string }) {
@@ -162,9 +179,8 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
       await set(page, {
         reply: { ...base, key: "a", speaking: true, heardWords: all.slice(0, 3) },
       });
-      await page.waitForTimeout(500);
       assert.equal(
-        await shown(page, "#reply"),
+        await shownAfter(page, "#reply", 500),
         all.slice(0, 3).join(" "),
         `${type.name()}: follows the voice`,
       );
@@ -173,9 +189,8 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
       await set(page, { reply: { ...base, key: "a", speaking: true, heardWords: all } });
       // The newest word fades in whole (no mask, no half-drawn letters), and the browser really
       // runs the fade: caught part way, it is lighter than full.
-      await page.waitForTimeout(30);
-      assert.ok(
-        await page.evaluate(() =>
+      await page.waitForFunction(
+        () =>
           Array.from(document.querySelectorAll<HTMLElement>("#reply .cx-rv-in")).some((el) => {
             const style = getComputedStyle(el) as CSSStyleDeclaration & {
               webkitMaskImage?: string;
@@ -183,8 +198,8 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
             const masked = /gradient|url/.test(style.maskImage || style.webkitMaskImage || "");
             return style.animationName === "cx-rv-in" && Number(style.opacity) < 1 && !masked;
           }),
-        ),
-        `${type.name()}: the newest word fades in whole`,
+        undefined,
+        { timeout: 2000 },
       );
       await page.waitForFunction(
         (expected: never) =>
@@ -244,8 +259,13 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
       await set(page, {
         reply: { ...base, key: "g", speaking: true, heardWords: all.slice(0, 3) },
       });
-      await page.waitForTimeout(300);
-      assert.equal(await shown(page, "#reply"), all.slice(0, 3).join(" "));
+      await page.waitForFunction(
+        (expected: never) =>
+          (document.querySelector("#reply")?.textContent ?? "").replace(/\s+/g, " ").trim() ===
+          expected,
+        all.slice(0, 3).join(" "),
+        { timeout: 2000 },
+      );
       await set(page, {
         reply: { ...base, key: "g", live: false, speaking: false, heardWords: all.slice(0, 3) },
       });
@@ -259,8 +279,13 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
 
       // Her voice plays but no word was reported: it is written at about her pace, not at once.
       await set(page, { reply: { ...base, key: "b", speaking: true } });
-      await page.waitForTimeout(700);
-      const paced = words(await shown(page, "#reply")).length;
+      // Counted from her first word, which a slow machine draws later.
+      await page.waitForFunction(
+        () => (document.querySelector("#reply")?.textContent ?? "").trim() !== "",
+        undefined,
+        { timeout: 3000 },
+      );
+      const paced = words(await shownAfter(page, "#reply", 700)).length;
       assert.ok(paced >= 1 && paced < all.length, `${type.name()}: paced ${paced}/${all.length}`);
 
       // A long explanation is written out at once, without waiting for the voice.
@@ -283,11 +308,15 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
         { timeout: 2000 },
       );
 
-      // A stopped answer: the plain line with its stop mark, at once.
+      // A stopped answer: the plain line with its stop mark, as soon as React has drawn it.
       await set(page, {
         reply: { ...base, key: "e", live: false, interruptedAt: 20, heardWords: all.slice(0, 3) },
       });
-      assert.ok((await shown(page, "#reply")).includes("توقفت هنا"));
+      await page.waitForFunction(
+        () => (document.querySelector("#reply")?.textContent ?? "").includes("توقفت هنا"),
+        undefined,
+        { timeout: 2000 },
+      );
 
       // The learner's words grow in their own bubble: the same element, new words added.
       await set(page, { you: { text: "موضوع تصارع الأفكار هذا كيف", live: true } });

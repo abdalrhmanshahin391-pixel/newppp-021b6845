@@ -13,6 +13,7 @@ export function footerColumns(ar: boolean, offersEnabled: boolean): FooterColumn
         { label: ar ? "محادثة حرة" : "Free conversation", to: "/rita-conversations" },
         { label: ar ? "محادثة حيّة" : "Live conversation", to: "/rita-live" },
         { label: ar ? "دروس يوزيوا" : "Uzywa's lessons", to: "/rita-lessons" },
+        { label: ar ? "من نحن" : "About us", to: "/about" },
       ],
     },
     {
