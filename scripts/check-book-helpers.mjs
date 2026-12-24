@@ -7,6 +7,8 @@
 //    (flashcards, highlight) under it; a long sentence dims «معنى ونطق» and keeps «فهّمني»;
 //  - a paragraph of 1000 characters still opens «فهّمني» and «ترجملي», not «كلمة كلمة»;
 //  - both pills show, in one row on a 390px phone, with their costs (١٠ and ٣);
+//  - «Explain it» in English on two words, a dictionary entry and a sentence: short answers about the
+//    selection only (no words table for two words), the three together on one iPad column;
 //  - the answers show as tidy sheets (titles, a words table, examples), with no raw marker;
 //  - no sideways scroll, no page errors, no remote requests.
 // Saves screenshots to output/book-helpers. PRINT_PREVIEW=1 prints small JPEG copies into the log.
@@ -63,6 +65,44 @@ const PAGE = `هالصفحة عن: هايدي بتطلع الجبل وبتشوف
 = Oben stand eine kleine **Hütte**. — فوق كان في بيت خشب صغير.
 ! Hütte مش أي بيت: هو بيت صغير من خشب بالجبل.`;
 
+// «Explain it» on what a learner selected, in English as the site is now: the model's own answers
+// (asked once each, Dec 24 2026), tidied as the server tidies them.
+const PICKED = [
+  {
+    quote: "Das Aussehen",
+    text: `It means: the appearance, how someone looks
+[[SHEET]]
+# The idea, simply
+- the word for “appearance” or “looks”
+= **Das Aussehen** ist nicht das Wichtigste. — the appearance is not the most important thing
+!`,
+  },
+  {
+    quote: "aussehen (sieht aus)",
+    text: `It means: to look like something, to appear
+
+[[SHEET]]
+# The idea, simply
+- used to talk about how someone or something looks
+= **Du siehst heute toll aus!** — you look great today
+! sieht aus is the present form of aussehen, with “sieht” as the verb and “aus” placed after it.`,
+  },
+  {
+    quote: "Er ist ziemlich groß, fast zwei Meter.",
+    text: `It means: He is quite tall, almost two meters.
+[[SHEET]]
+# The idea, simply
+- He is very tall, close to two meters.
+# Words to know
+| Word | Meaning |
+| ziemlich | quite, fairly |
+| groß | tall, big |
+| fast | almost |
+| Meter | meter (unit of length) |
+! "ziemlich" can be confusing because it means “quite” not “exactly”.`,
+  },
+];
+
 const LONG = "Heidi lief schnell den Berg hinauf, und die Sonne war heiß. ".repeat(17).trim();
 
 const entry = `
@@ -74,6 +114,8 @@ import {bookRingItems} from './src/components/books/reader/book-ring';
 import {PageHelpPills} from './src/components/books/reader/PageHelpPills';
 import {I18nextProvider} from 'react-i18next';
 import {createUiI18n} from './src/i18n';
+import {keepToSelection} from './src/lib/book-helper-prompt';
+import {tidyHelperAnswer} from './src/lib/study/study-text-prompt';
 import {BookRitaColumn} from './src/components/books/reader/BookRitaColumn';
 import './src/components/rita-study/study-meaning.css';
 import './src/components/books/reader/book-reader.css';
@@ -116,9 +158,23 @@ function Column(){
     <BookRitaColumn answers={shown} hint="حدّد كلمة أو جملة من الصفحة، وبعدين اكبس على الدائرة." onRetry={()=>{}}/>
   </div>;
 }
+function Picked(){
+  const answers=${JSON.stringify(PICKED)}.map((a,i)=>({id:String(i),label:'Explain it',page:10,state:'done',quote:a.quote,text:keepToSelection(tidyHelperAnswer('gist',a.text,true),a.quote)}));
+  return <div style={{display:'flex',height:'100vh',background:'#efefef'}} dir="ltr">
+    <div className="st-reply-pane" style={{position:'relative',flex:'1 1 0',minWidth:0,display:'flex',flexDirection:'column',background:'#fff'}}>
+      <BookRitaColumn answers={answers} hint="Select a word or a sentence on the page, then tap the circle." onRetry={()=>{}}/>
+    </div>
+    {innerWidth>=768&&<div style={{flex:'1 1 0',margin:16,padding:'48px 40px',background:'#fff',fontFamily:'Georgia,serif',fontSize:18,lineHeight:1.9}}>
+      <h2 style={{fontSize:26,marginBottom:20}}>3. <mark style={{background:'#dbe6fd'}}>Das Aussehen</mark></h2>
+      <p><b>das Aussehen</b><br/><i>Das Aussehen ist nicht das Wichtigste.</i></p>
+      <p><b>aussehen (sieht aus)</b><br/><i>Du siehst heute toll aus!</i></p>
+      <p><b>groß / klein</b><br/><i>Er ist ziemlich groß, fast zwei Meter.</i></p>
+    </div>}
+  </div>;
+}
 // In Arabic, as these pictures have always been (the pills follow the site's language). The site
 // itself is always English now, so the Arabic words are set directly, not through LanguageProvider.
-createRoot(document.getElementById('app')).render(<I18nextProvider i18n={createUiI18n('ar')}>{view==='pills'?<Pills/>:view==='column'?<Column/>:<Wheel/>}</I18nextProvider>);
+createRoot(document.getElementById('app')).render(<I18nextProvider i18n={createUiI18n(view==='picked'?'en':'ar')}>{view==='picked'?<Picked/>:view==='pills'?<Pills/>:view==='column'?<Column/>:<Wheel/>}</I18nextProvider>);
 `;
 
 const result = await build({
@@ -211,7 +267,7 @@ const server = createServer(async (req, res) => {
   }
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   res.end(
-    `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"></head><body style="margin:0"><div id="app"></div><script>try{localStorage.setItem('uzyra-study-sound','off')}catch{}</script><script src="/client.js"></script></body></html>`,
+    `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"></head><body style="margin:0"><div id="app"></div><script>try{localStorage.setItem('uzyra-study-sound','off');localStorage.setItem('rita_learner_language',location.search.includes('view=picked')?'en':'ar')}catch{}</script><script src="/client.js"></script></body></html>`,
   );
 });
 await new Promise((done) =>
@@ -219,7 +275,7 @@ await new Promise((done) =>
 );
 const origin = "http://127.0.0.1:" + server.address().port;
 if (process.argv.includes("--serve")) {
-  console.log(`Book helpers preview: ${origin}/?view=wheel | pills | column`);
+  console.log(`Book helpers preview: ${origin}/?view=wheel | pills | column | picked`);
   await new Promise(() => {});
 }
 
@@ -269,6 +325,31 @@ const enabled = (page, id) =>
     .evaluate((el) => !el.disabled && el.getAttribute("aria-disabled") !== "true");
 
 try {
+  // «Explain it» on what was selected, on a phone, an iPad upright and an iPad on its side.
+  for (const [width, height] of [
+    [390, 844],
+    [820, 1180],
+    [1194, 834],
+  ]) {
+    const name = `picked-${width}`;
+    const { page, done } = await open("/?view=picked", width, height);
+    const answers = page.locator(".uz-rc-rita");
+    await answers.nth(PICKED.length - 1).waitFor();
+    await page.waitForTimeout(600);
+    assert.doesNotMatch(await page.locator(".uz-rc-chat").innerText(), /\[\[SHEET\]\]/, name);
+    for (const [i, tables] of [0, 0, 1].entries())
+      assert.equal(await answers.nth(i).locator("table").count(), tables, `${name}: table ${i}`);
+    await page
+      .locator(".uz-rc-you")
+      .first()
+      .evaluate((el) => el.scrollIntoView({ block: "start" }));
+    await page.waitForTimeout(300);
+    await preview(page, `${name}-first`);
+    await answers.nth(PICKED.length - 1).evaluate((el) => el.scrollIntoView({ block: "end" }));
+    await page.waitForTimeout(300);
+    await preview(page, `${name}-last`);
+    await done(name);
+  }
   for (const [width, height] of sizes) {
     // The wheel on a short sentence: four slices, two small buttons, all usable but highlight's.
     {

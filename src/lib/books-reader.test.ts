@@ -368,3 +368,15 @@ test("a whole paragraph can still make flashcards; the other options keep the sh
   assert.ok(!canMakeCards("x ".repeat(MAX_CARDS_CHARS)));
   assert.ok(!canMakeCards("مرحبا بك في الكتاب"), "an Arabic-only selection makes no cards");
 });
+
+test("the selection is found where it reads the same, not at an earlier look-alike", () => {
+  const page =
+    "3. Das Aussehen\nDas Aussehen ist nicht alles.\naussehen (sieht aus)\nDu siehst toll aus!";
+  assert.equal(pageQuote("aussehen", page, 30)?.quote, "aussehen");
+  assert.match(pageQuote("aussehen", page, 30)?.context ?? "", /sieht/);
+  assert.equal(pageQuote("Aussehen", page, 30)?.context.startsWith("3. Das"), true);
+  // A whole word before the same letters inside a longer one.
+  assert.match(pageQuote("aus", page, 24)?.context ?? "", /sieht/);
+  // Other capitals or spaces are still found.
+  assert.equal(pageQuote("DAS  AUSSEHEN", page)?.quote, "Das Aussehen");
+});
