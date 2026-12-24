@@ -129,7 +129,7 @@ const bundle = await build({
 const wait=()=>new Promise(r=>setTimeout(r,20));
 export async function listPlans(){await wait();return structuredClone(window.qaData.plans)}
 export async function myPlanUsage(){await wait();return window.qaData.signedIn?{plan:window.qaData.plans[0],is_admin:false}:null}
-export async function listEmithPacks(){await wait();return [{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD',max_quantity:20,active:true}]}
+export async function listEmithPacks(){await wait();return [[250,200],[500,300],[1000,500],[2000,800]].map(([n,c])=>({slug:'emith_pack_'+n,name:'Emith top-up',requests:n,price_cents:c,currency:'USD',max_quantity:1}))}
 export async function listCallTimePacks(){await wait();return [{slug:'call_hour',name:'Call time top-up',seconds:3600,price_cents:300,currency:'USD',max_quantity:20}]}
 export async function myCallTimeTopUp(){await wait();return {canBuy:true,boughtSeconds:0}}
 export async function updateSiteSettings(){return {}}
@@ -238,6 +238,38 @@ try {
     );
     // The two add-ons with voice: the Emith top-up, then extra call time in the same card.
     assert.equal(await page.locator(".et").count(), 2, "Emith top-up and extra call time");
+    // The Emith top-up: four packs, one picked at a time, each at its own price.
+    const emithCard = page.locator(".et").nth(0);
+    assert.deepEqual(
+      (await emithCard.locator(".et-pack").allInnerTexts()).map((t) =>
+        t.replace(/\s+/g, " ").trim(),
+      ),
+      [
+        "250 requests $2",
+        "500 requests Save $1 $3",
+        "1,000 requests Save $3 $5",
+        "2,000 requests Save $8 $8",
+      ],
+    );
+    assert.equal((await emithCard.locator(".et-price b").textContent())?.trim(), "$2");
+    await emithCard.getByRole("radio", { name: /^2,000 requests/ }).click();
+    assert.equal((await emithCard.locator(".et-price b").textContent())?.trim(), "$8");
+    await emithCard.getByRole("radio", { name: /^2,000 requests/ }).press("ArrowUp");
+    assert.equal((await emithCard.locator(".et-price b").textContent())?.trim(), "$5");
+    assert.equal(await emithCard.getByRole("radio", { checked: true }).count(), 1, "one pack");
+    assert.equal(
+      await emithCard.locator(".et-packs").evaluate((el) => getComputedStyle(el).borderTopWidth),
+      "0px",
+      "no box around the packs",
+    );
+    // Every row is easy to tap and nothing in it is cut or pushed out.
+    for (const row of await emithCard.locator(".et-pack").all()) {
+      const fit = await row.evaluate((el) => ({
+        height: el.getBoundingClientRect().height,
+        cut: el.scrollWidth > el.clientWidth + 1,
+      }));
+      assert.ok(fit.height >= 44 && !fit.cut, `${engine} ${width} pack row ${JSON.stringify(fit)}`);
+    }
     const timeCard = page.locator(".et").nth(1);
     assert.equal(
       (await timeCard.getByRole("heading", { level: 2 }).textContent())?.trim(),
@@ -262,6 +294,11 @@ try {
     }
     await page.evaluate(() => scrollTo(0, 0));
     await page.waitForTimeout(150);
+    assert.match(
+      (await page.locator(".pr-faq").textContent()) ?? "",
+      /250 for \$2, 500 for \$3, 1,000 for \$5 or 2,000 for \$8/,
+    );
+    assert.doesNotMatch((await page.locator("body").textContent()) ?? "", /\$3 for every 250/);
     // The page is dark and the plan text is light.
     const bg = await page.evaluate(
       () => getComputedStyle(document.querySelector(".pr-dark")).backgroundColor,
@@ -322,6 +359,15 @@ try {
       }
     assert.deepEqual(errors, [], `${engine} ${width} page errors`);
     assert.deepEqual(remote, [], `${engine} ${width} remote requests`);
+    // Buying goes on with the pack that is picked (signed out: to sign up, then the checkout).
+    await page
+      .locator(".et")
+      .nth(0)
+      .getByRole("radio", { name: /^500 requests/ })
+      .click();
+    await page.locator(".et").nth(0).getByRole("button", { name: "Top up" }).click();
+    await page.getByRole("heading", { name: "Preview /register" }).waitFor();
+    assert.match(decodeURIComponent(page.url()), /\/checkout\?pack=emith_pack_500/);
     await page.close();
   }
   // The site is English only (Dec 2026): an old Arabic link still opens it in English, left to right.

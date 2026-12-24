@@ -8,11 +8,11 @@
 // offered. Tax comes from the buyer's country: the form tells us the figures (checkout.breakdown)
 // and the summary shows them. A promotion code typed here opens the form again with the code.
 // If the form cannot load, a button opens the same checkout as Dodo's own page instead.
-// The same page sells an Emith top-up (?pack=emith_250&qty=4): requests on top of a plan, for
-// subscribers only, in steps of the pack (250 for $3 a step) chosen here with − / +; the plan stays as
-// it is, and the learner may buy again whenever they like.
+// The same page sells an Emith top-up (?pack=emith_pack_500): one pack of requests on top of a plan,
+// for subscribers only. Every pack on sale can be picked here; the plan stays as it is, and the
+// learner may buy again whenever they like. An old link (250 a step) opens on the nearest pack.
 // It also sells extra call time (?time=call_hour&qty=3): hours of calls on top of a plan with calls
-// (not Books Reader or Uzywa Lite), an hour for $3 a step, chosen the same way.
+// (not Books Reader or Uzywa Lite), an hour for $3 a step, chosen here with − / +.
 // And one of Uzywa's own books (?book=woerter_alltag), bought once: no plan needed, no quantity.
 // A learner who already pays for a plan and picks another one is not sold a second subscription:
 // the page shows what is due today and changes the running subscription instead (switchMyPlan).
@@ -26,7 +26,7 @@ import { useDotField } from "@/components/page-hero/useDotField";
 import { useAuth } from "@/hooks/useAuth";
 import { useBookStore } from "@/hooks/useBookStore";
 import { listEmithPacks, myEmithTopUp } from "@/lib/emith-packs.functions";
-import { clampSteps, maxSteps, stepsTotal } from "@/lib/emith-packs";
+import { askedPack, clampSteps, maxSteps, packPrice, packsOnSale } from "@/lib/emith-packs";
 import { listCallTimePacks, myCallTimeTopUp } from "@/lib/call-time-packs.functions";
 import { hoursFigure, hoursWords, timeStepsTotal } from "@/lib/call-time-packs";
 import { listPlans } from "@/lib/plans.functions";
@@ -127,7 +127,7 @@ export function CheckoutDesign({
   time?: string;
   /** One of Uzywa's own books (book_products) instead of a plan. */
   book?: string;
-  /** Steps of the top-up asked for (from the pricing page); changed here with − / +. */
+  /** Hours of call time asked for (from the pricing page); changed here with − / +. */
   qty?: number;
   /** The period asked for on the pricing page (Uzywa plans are monthly). */
   billing?: string;
@@ -154,7 +154,9 @@ export function CheckoutDesign({
     enabled: Boolean(pack && user),
     queryFn: () => fetchTopUp(),
   });
-  const topUp = pack ? (packs.data ?? []).find((p) => p.slug === pack) : undefined;
+  const packsHere = packsOnSale(packs.data);
+  const [packPicked, setPackPicked] = useState("");
+  const topUp = pack ? (askedPack(packs.data, packPicked || pack, qty) ?? undefined) : undefined;
   // Extra call time instead: what is sold, and whether this learner's plan has calls.
   const wantsTime = Boolean(time && !pack);
   const fetchTimePacks = useServerFn(listCallTimePacks);
@@ -182,9 +184,8 @@ export function CheckoutDesign({
     return typeof value === "string" ? value : "";
   };
   const [stepsAsked, setSteps] = useState(qty);
-  const sold = topUp ?? timePack;
-  const steps = sold ? clampSteps(sold, stepsAsked) : 1;
-  const order = topUp ? stepsTotal(topUp, steps) : null;
+  // Emith packs and books are bought one at a time; call time in steps of an hour.
+  const steps = timePack ? clampSteps(timePack, stepsAsked) : 1;
   const timeOrder = timePack ? timeStepsTotal(timePack, steps) : null;
   // Signed in on a free plan: top-ups are for subscribers; call time for plans with calls.
   const notSubscribed = Boolean(topUp && user && access.data && !access.data.canBuy);
@@ -519,7 +520,7 @@ export function CheckoutDesign({
       to: "/login",
       search: {
         next: pack
-          ? `/checkout?pack=${pack}${steps > 1 ? `&qty=${steps}` : ""}`
+          ? `/checkout?pack=${topUp?.slug ?? pack}`
           : wantsTime
             ? `/checkout?time=${time}${steps > 1 ? `&qty=${steps}` : ""}`
             : wantsBook
@@ -662,11 +663,11 @@ export function CheckoutDesign({
                 <h1 className="co-sub">Top up Emith</h1>
                 <div className="co-price-row">
                   <p className="co-price">
-                    <span key={order!.price_cents} className="co-price-num">
-                      {money(order!.price_cents, order!.currency)}
+                    <span key={topUp.price_cents} className="co-price-num">
+                      {money(topUp.price_cents, topUp.currency)}
                     </span>
                     <span className="co-per">
-                      {order!.requests.toLocaleString("en-US")}
+                      {topUp.requests.toLocaleString("en-US")}
                       <br />
                       requests
                     </span>
@@ -681,48 +682,43 @@ export function CheckoutDesign({
                   </button>
                 </div>
 
-                <div className="co-more">
-                  <div className="co-qty" role="group" aria-label="How many Emith requests">
-                    <button
-                      type="button"
-                      aria-label={`${topUp.requests.toLocaleString("en-US")} fewer`}
-                      disabled={steps <= 1}
-                      onClick={() => setSteps(steps - 1)}
-                    >
-                      <Minus size={16} aria-hidden="true" />
-                    </button>
-                    <span aria-live="polite">
-                      {order!.requests.toLocaleString("en-US")} requests
-                    </span>
-                    <button
-                      type="button"
-                      aria-label={`${topUp.requests.toLocaleString("en-US")} more`}
-                      disabled={steps >= maxSteps(topUp)}
-                      onClick={() => setSteps(steps + 1)}
-                    >
-                      <Plus size={16} aria-hidden="true" />
-                    </button>
-                    <small>
-                      {money(topUp.price_cents, topUp.currency)} for every{" "}
-                      {topUp.requests.toLocaleString("en-US")}
-                    </small>
+                {packsHere.length > 1 && (
+                  <div className="co-packs" role="radiogroup" aria-label="How many Emith requests">
+                    {packsHere.map((p) => (
+                      <button
+                        key={p.slug}
+                        type="button"
+                        role="radio"
+                        aria-checked={p.slug === topUp.slug}
+                        aria-label={`${p.requests.toLocaleString("en-US")} requests for ${packPrice(p)}`}
+                        className="co-pack"
+                        disabled={frame === "paying"}
+                        onClick={() => setPackPicked(p.slug)}
+                      >
+                        <b>{p.requests.toLocaleString("en-US")}</b>
+                        <span>{packPrice(p)}</span>
+                      </button>
+                    ))}
                   </div>
+                )}
+
+                <div className="co-more">
                   <div className="co-item">
                     <div className="co-item-top">
                       <div>
                         <p className="co-item-name">
-                          {order!.requests.toLocaleString("en-US")} Emith requests
+                          {topUp.requests.toLocaleString("en-US")} Emith requests
                         </p>
                         <p className="co-muted">A top-up, your plan stays the same</p>
                         <p className="co-muted">Used after your monthly requests</p>
                       </div>
                       <span className="co-item-price">
-                        {money(order!.price_cents, order!.currency)}
+                        {money(topUp.price_cents, topUp.currency)}
                       </span>
                     </div>
                     <div className="co-figs">
                       <div>
-                        <b>{order!.requests.toLocaleString("en-US")}</b>
+                        <b>{topUp.requests.toLocaleString("en-US")}</b>
                         <span>Emith requests</span>
                       </div>
                       <div>
@@ -734,7 +730,7 @@ export function CheckoutDesign({
                       They don't expire while you're subscribed. Buy again whenever you like.
                     </p>
                   </div>
-                  {orderLines(money(order!.price_cents, order!.currency))}
+                  {orderLines(money(topUp.price_cents, topUp.currency))}
                 </div>
               </>
             )

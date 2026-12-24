@@ -365,7 +365,7 @@ picking a conversation up again.
 `/settings?section=account|security|plan|usage|billing` combines profile and plan management.
 The plan section has an «Emith top-up» row (Dec 2026): what is left this month and from top-ups, a
 red line at a fifth left or none, and the blue «Top up Emith» button to the checkout (the amount is
-chosen there; the hint says «$3 for every 250 Emith requests, as many as you need»); on a free
+picked there; the hint lists the packs on sale with their prices); on a free
 plan it says top-ups are for subscribers, with a link to the plans. Usage adds «… from top-ups» to
 the Emith requests line. The credits card's Emith number shows «+ 250 from top-ups», «You're running
 low.» (red, like its bar) at a fifth left, and a full-width ink «Top up Emith» pill when low or
@@ -729,18 +729,17 @@ It is look only: nothing is charged or sent; the buttons and codes say payments 
 2026 the button «Continue to secure payment» opens Dodo Payments' hosted checkout (Dodo takes the
 card on its own page) and Dodo brings the learner back to /checkout/success.
 
-The same page sells an **Emith top-up** (`/checkout?pack=emith_250&qty=4`, Dec 2026): «Top up
-Emith», the price with the requests beside it («$12.00 / 1,000 requests»), then, in place of the
-plan switcher, − / + (36px outlined circles) around «1,000 requests» with «$3.00 for every 250»
-under them (1 to `max_quantity` steps; the amount from the pricing page, kept through sign-in), the
-line «1,000 Emith requests · A top-up, your plan stays the same · Used after your monthly requests»,
-two figures («1,000 / Emith requests», «200 / boards in calls»), «They don't expire while you're
-subscribed. Buy again whenever you like.», and «Pay $12.00» with «It does not renew; buy again
-whenever you like.». Top-ups are for subscribers: signed in on a free plan, an orange note above
-the button says «Top-ups are for subscribers. Choose a plan first…» and the pay button is grey and
-disabled. The pack has its own one-time Dodo product (`emith_packs
-.dodo_product_test` / `dodo_product_live`, $3) sold with the quantity; the webhook adds requests × quantity once per
-payment (`emith_pack_grant(…, p_quantity)`) and leaves the plan as it is.
+The same page sells an **Emith top-up** (`/checkout?pack=emith_pack_500`, Dec 2026): «Top up
+Emith», the price with the requests beside it («$3.00 / 500 requests»), then the four packs side by
+side (requests over price, 56px tall, the picked one white), always in view, also on a phone where
+the rest folds under «Details». Under them the line «500 Emith requests · A top-up, your plan stays
+the same · Used after your monthly requests», two figures and «They don't expire while you're
+subscribed. Buy again whenever you like.». One purchase is one pack, 2,000 requests at most (the
+server and a check on `emith_packs` refuse more); there is no limit on buying again. An old link
+(`pack=emith_250&qty=4`) opens on the nearest pack. Top-ups are for subscribers: on a free plan the
+form is not shown, only «Top-ups are for subscribers» and the way to the plans. Each pack has its own
+one-time Dodo product (`emith_packs.dodo_product_test` / `dodo_product_live`); the webhook adds its
+requests once per payment (`emith_pack_grant`) and leaves the plan as it is.
 
 ## Learn (`/learn`) and Games (`/games`): the home page's frame
 
@@ -867,27 +866,29 @@ sign-in (`free_talk_budget_mine`), like the Emith number, so it does not depend 
 the card is titled «Admin» for admins.
 
 **Emith top-up** (`EmithTopUpCard`, `emith-top-up-card.css`, Dec 2026): Emith requests on top of a
-plan, for subscribers, **in any amount and as often as the learner likes**: steps of the pack (250
-for $3 a step, so 500 for $6 … 5,000 for $60), up to `emith_packs.max_quantity` steps (20) in one
-payment (`emith_packs`; 20261204100000, 20261210150000). No «once» anywhere. It sits under the row
+plan, for subscribers, in **four packs** at the owner's prices of Dec 24 2026: 250 for $2, 500 for
+$3, 1,000 for $5, 2,000 for $8 (`emith_packs`; 20261224110000). One purchase is one pack, so 2,000 at
+most, and the learner may buy again as often as they like. Before that it was $3 for every 250, in
+steps; that pack is kept switched off for payments already made. It sits under the row
 (under Books Reader), 44px down: a grey card in the plans' colour (24px corners, 28px padding) in
 three columns. Start: Emith (the home page's pixel-art idea pose, 150px) standing on the card's
 bottom edge. Middle: «Add-on» (white pill, blue text, a bolt) and «For subscribers», «Emith top-up»
-(28 to 34px), one line («Ran out before the 1st? Add as many Emith requests as you need, and come
-back for more whenever you like.») and three facts with blue checks in white dots («Used after your
-monthly requests», «Kept while you're subscribed», «Buy again any time»). End: a white builder
-(20px corners, soft shadow, max 440px): «How many?» and «$3 for every 250», then − / + (44px grey
-circles) around the amount (40px, «Emith requests»), a meter of 20 steps (30px, 4px gaps; filled
-steps blue, empty #ececf2) with a transparent range input over it for taps, drags and keys, the
-scale «250 … 5,000», a hairline, and the price (32px) with «N boards in calls» beside the ink pill
-«Top up» whose arrow nudges on hover. Emith cheers on hover and for a moment whenever the amount
-changes. Signed out, the pill goes to sign-up and then the checkout with the amount; on a free
+(28 to 34px), one line («Ran out before the 1st? Pick a pack of Emith requests, and come back for
+another whenever you like.») and three facts with blue checks in white dots («Used after your
+monthly requests», «Kept while you're subscribed», «Buy again any time»). End: a white panel
+(20px corners, soft shadow, max 440px): «Pick a pack» and «Bigger packs cost less per request», then
+one row a pack (48px, 14px corners, a radio dot; the picked one ringed in blue): the requests, a small
+blue «Save $3», the price. The saving is worked out from the table against buying the smallest pack
+again and again, and shows only when there is one. Then a hairline, and the price (32px) with
+«$3 less than buying 250 at a time» (or «Paid once, never renews») beside the ink pill
+«Top up» whose arrow nudges on hover. Emith cheers on hover and for a moment whenever the pick
+changes. Signed out, the pill goes to sign-up and then the checkout with the pack; on a free
 plan it reads «Choose a plan first» with a line under the facts and goes back up to the plans.
-Under 1060px Emith (92px) peeks over the top end corner and the builder's head makes room for her;
-under 760px the builder drops under the text. Logical sides throughout, so it mirrors on
+Under 1060px Emith (92px) peeks over the top end corner and the panel's head makes room for her;
+under 760px the panel drops under the text. Logical sides throughout, so it mirrors on
 right-to-left pages. Reduced motion: no fades. Hidden on «Pay once», and while no top-up is on sale.
 A question «What if my Emith requests run out?» says calls go on without new boards, and that a
-paid plan can add $3 for every 250, as many as needed, again whenever they like.
+paid plan can add a pack, naming each with its price, again whenever they like.
 
 **Books Reader** (`books_reader`, $17 a month, 10,000 Groq requests, no calls) is not a fifth card
 in that row: it sits under the row in a wide card of its own (`BooksReaderCard`,

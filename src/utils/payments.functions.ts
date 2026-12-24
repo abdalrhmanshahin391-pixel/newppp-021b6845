@@ -7,6 +7,7 @@ import { getRequestHeader } from "@tanstack/react-start/server";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { CHECKOUT_LOOK, dodoCheckoutUrl, productIdFor, type PayEnv } from "@/lib/dodo-payments";
+import { EMITH_MAX_PER_PURCHASE, mostInOnePurchase } from "@/lib/emith-packs";
 import { SITE_DOMAIN, siteUrl } from "@/lib/site";
 
 /**
@@ -105,10 +106,19 @@ async function productFor(
       .select("*")
       .eq("slug", item.slug)
       .maybeSingle();
-    if (!data || data.active === false) return { ok: false, error: "That top-up is not on sale." };
+    if (!data || data.active === false)
+      return {
+        ok: false,
+        error: "That top-up is no longer on sale. Refresh this page to see the ones on sale now.",
+      };
     stored = productIdFor(data, env);
     const most = Number(data.max_quantity);
     if (Number.isInteger(most) && most >= 1) maxQuantity = most;
+    // One purchase adds 2,000 Emith requests at most, whatever the page or the table says.
+    if (item.kind === "pack") {
+      maxQuantity = mostInOnePurchase(data);
+      if (maxQuantity < 1) return { ok: false, error: EMITH_ONE_PURCHASE };
+    }
   }
   if (!stored) {
     console.error(`Checkout: ${item.kind} ${item.slug} has no Dodo product saved (${env}).`);
@@ -118,6 +128,8 @@ async function productFor(
   if (found.ok && maxQuantity) found.product.maxQuantity = maxQuantity;
   return found;
 }
+
+const EMITH_ONE_PURCHASE = `One purchase adds up to ${EMITH_MAX_PER_PURCHASE.toLocaleString("en-US")} Emith requests. You can buy again right after it.`;
 
 const EMITH_TOP_UP_SUBSCRIBERS_ONLY =
   "Emith top-ups are for subscribers. Choose a plan first, then come back for more Emith requests.";
@@ -312,7 +324,13 @@ export const startCheckout = createServerFn({ method: "POST" })
       found.product.maxQuantity &&
       data.quantity > found.product.maxQuantity
     )
-      return { ok: false, error: `You can buy up to ${found.product.maxQuantity} at once.` };
+      return {
+        ok: false,
+        error:
+          data.kind === "pack"
+            ? EMITH_ONE_PURCHASE
+            : `You can buy up to ${found.product.maxQuantity} at once.`,
+      };
     if (data.kind === "plan") {
       const running = await runningSubscription(context.supabase, context.userId, env);
       if (running)

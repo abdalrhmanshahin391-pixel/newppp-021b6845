@@ -4,7 +4,7 @@ import { useAuth } from "./useAuth";
 import { listEmithPacks, myEmithTopUp } from "@/lib/emith-packs.functions";
 import { listCallTimePacks, myCallTimeTopUp } from "@/lib/call-time-packs.functions";
 import { listPlans } from "@/lib/plans.functions";
-import { mainPack, topUpHref, type EmithPack } from "@/lib/emith-packs";
+import { mainPack, packsOnSale, topUpHref, type EmithPack } from "@/lib/emith-packs";
 import { mainCallTimePack, timeTopUpHref, type CallTimePack } from "@/lib/call-time-packs";
 import { startingPrice } from "@/lib/usage-card";
 
@@ -12,8 +12,14 @@ import { startingPrice } from "@/lib/usage-card";
  * The Emith top-up, only when this learner may buy it (a paid plan or an admin, as the server
  * decides): `href` is null for a free plan, while it is being checked and when none is on sale,
  * so a top-up button never shows to someone who cannot buy. Same query keys as the checkout.
+ * `pack` is the smallest one, where the button starts; the checkout shows them all (`packs`).
  */
-export function useEmithTopUp(): { pack: EmithPack | null; href: string | null; canBuy: boolean } {
+export function useEmithTopUp(): {
+  pack: EmithPack | null;
+  packs: EmithPack[];
+  href: string | null;
+  canBuy: boolean;
+} {
   const { user } = useAuth();
   const fetchPacks = useServerFn(listEmithPacks);
   const fetchAccess = useServerFn(myEmithTopUp);
@@ -32,7 +38,12 @@ export function useEmithTopUp(): { pack: EmithPack | null; href: string | null; 
   });
   const canBuy = access.data?.canBuy === true;
   const pack = mainPack(packs.data);
-  return { pack, canBuy, href: canBuy && pack ? topUpHref(pack) : null };
+  return {
+    pack,
+    packs: packsOnSale(packs.data),
+    canBuy,
+    href: canBuy && pack ? topUpHref(pack) : null,
+  };
 }
 
 /** Extra call time, only when this learner's plan has calls (or an admin); otherwise no `href`. */

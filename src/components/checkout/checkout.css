@@ -942,7 +942,56 @@
   }
 }
 
-/* An Emith top-up: how many, in steps of the pack, in place of the plan switcher. */
+/* An Emith top-up: the packs, in place of the plan switcher. Outside the folded details, so a phone
+   shows them at once. */
+.co-packs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(68px, 1fr));
+  gap: 8px;
+  margin-top: 24px;
+}
+.co-pack {
+  display: grid;
+  gap: 1px;
+  place-content: center;
+  min-height: 56px;
+  padding: 6px 4px;
+  border: 1px solid var(--co-dark-line);
+  border-radius: 14px;
+  background: transparent;
+  color: #fff !important;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition:
+    background 0.25s var(--co-ease),
+    color 0.25s var(--co-ease);
+}
+.co-pack b {
+  font-size: 16px;
+  font-weight: 500;
+}
+.co-pack span {
+  color: var(--co-dark-muted);
+  font-size: 13px;
+}
+.co-pack:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+.co-pack[aria-checked="true"] {
+  border-color: #fff;
+  background: #fff;
+  color: var(--co-ink) !important;
+}
+.co-pack[aria-checked="true"] span {
+  color: #55555e;
+}
+.co-pack:focus-visible {
+  outline: 2px solid #3c82f6;
+  outline-offset: 3px;
+}
+
+/* Extra call time: how many hours, in place of the plan switcher. */
 .co-qty {
   display: flex;
   flex-wrap: wrap;

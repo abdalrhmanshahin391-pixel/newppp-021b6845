@@ -13,7 +13,14 @@ import {
   timeTopUpHref,
   type CallTimePack,
 } from "@/lib/call-time-packs";
-import { isPaidPlan, mainPack, packPrice, topUpHref, type EmithPack } from "@/lib/emith-packs";
+import {
+  isPaidPlan,
+  packPrice,
+  packsInWords,
+  packsOnSale,
+  topUpHref,
+  type EmithPack,
+} from "@/lib/emith-packs";
 import { REFUND_DAYS, SUPPORT_EMAIL } from "@/lib/legal-content";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
@@ -251,7 +258,7 @@ const COUNTING: { icon: LucideIcon; title: string; text: string; examples: strin
 /** Questions under the services. Edit the wording here; keep every answer true for Uzywa. */
 const QUESTIONS: {
   q: string;
-  a: string | ((pack: EmithPack) => string);
+  a: string | ((packs: EmithPack[]) => string);
   /** An answer about extra call time, shown only while it is on sale. */
   time?: (pack: CallTimePack) => string;
   packs?: boolean;
@@ -279,8 +286,8 @@ const QUESTIONS: {
   },
   {
     q: "What if my Emith requests run out?",
-    a: (pack) =>
-      `Calls go on as usual, without new boards, and Emith's written answers wait until the 1st. Or top up: on a paid plan you can add Emith requests at any time, ${packPrice(pack)} for every ${pack.requests.toLocaleString("en-US")}, as many as you need, and buy again whenever you like. Top-ups are used after your monthly requests and don't expire while you're subscribed.`,
+    a: (packs) =>
+      `Calls go on as usual, without new boards, and Emith's written answers wait until the 1st. Or top up: on a paid plan you can add Emith requests at any time, ${packsInWords(packs)}, and buy again whenever you like. Top-ups are used after your monthly requests and don't expire while you're subscribed.`,
     topUp: true,
   },
   {
@@ -463,7 +470,7 @@ function PricingPage() {
     enabled: !!user,
   });
 
-  // The Emith top-up on sale (none: no card, no row, no question).
+  // The Emith top-ups on sale (none: no card, no row, no question).
   const fetchPacks = useServerFn(listEmithPacks);
   const { data: packs } = useQuery({
     queryKey: ["emith-packs"],
@@ -471,7 +478,8 @@ function PricingPage() {
     staleTime: 60_000,
     queryFn: () => fetchPacks(),
   });
-  const topUp = mainPack(packs);
+  const topUps = packsOnSale(packs);
+  const topUp = topUps.length > 0;
 
   // Extra call time on sale, and whether this learner may buy it (a paid plan with calls: not
   // Books Reader or Uzywa Lite). The server decides; null while that is not known.
@@ -544,20 +552,17 @@ function PricingPage() {
 
   // Top-ups are for subscribers: null while that is not known (signed out, or still loading).
   const subscriber = mine ? Boolean((mine as any).is_admin || isPaidPlan(mine.plan)) : null;
-  const buyTopUp = (steps: number) => {
-    if (demo || !topUp) return;
+  const buyTopUp = (pack: EmithPack) => {
+    if (demo) return;
     if (!user) {
-      navigate({ to: "/register", search: { next: topUpHref(topUp, steps) } as any });
+      navigate({ to: "/register", search: { next: topUpHref(pack) } as any });
       return;
     }
     if (subscriber === false) {
       window.scrollTo({ top: 0, behavior: "smooth" });
       return;
     }
-    navigate({
-      to: "/checkout",
-      search: (steps > 1 ? { pack: topUp.slug, qty: steps } : { pack: topUp.slug }) as any,
-    });
+    navigate({ to: "/checkout", search: { pack: pack.slug } as any });
   };
 
   const buyTime = (steps: number) => {
@@ -899,7 +904,7 @@ function PricingPage() {
         )}
 
         {!isLoading && topUp && !lifetime && live.length > 0 && (
-          <EmithTopUpCard pack={topUp} blocked={subscriber === false} onBuy={buyTopUp} />
+          <EmithTopUpCard packs={topUps} blocked={subscriber === false} onBuy={buyTopUp} />
         )}
 
         {!isLoading && timePack && !lifetime && !withoutVoice && live.length > 0 && (
@@ -1065,7 +1070,7 @@ function PricingPage() {
                       : ""
                     : typeof item.a === "function"
                       ? topUp
-                        ? item.a(topUp)
+                        ? item.a(topUps)
                         : ""
                       : item.a}
                 </p>
