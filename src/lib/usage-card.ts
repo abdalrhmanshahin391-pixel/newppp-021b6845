@@ -72,7 +72,11 @@ export function chipView(
   facts: ChipFacts,
   lang: Lang = "en",
 ): { icon: "clock" | "emith"; text: string; level: MeterLevel } {
-  if (facts.admin) return { icon: "clock", text: "∞", level: "ok" };
+  // An admin has no limits, except in their test of 500 requests: then the chip counts them.
+  if (facts.admin)
+    return typeof facts.emithLeft === "number"
+      ? { icon: "emith", text: n(facts.emithLeft, lang), level: facts.emithLevel }
+      : { icon: "clock", text: "∞", level: "ok" };
   if (facts.hasCalls && facts.callSeconds !== undefined) {
     if (facts.callSeconds === null) return { icon: "clock", text: "∞", level: "ok" };
     return { icon: "clock", text: timeWords(facts.callSeconds, lang), level: facts.callLevel };
@@ -81,6 +85,19 @@ export function chipView(
     return { icon: "emith", text: n(facts.emithLeft, lang), level: facts.emithLevel };
   if (facts.loading) return { icon: "clock", text: "…", level: "ok" };
   return { icon: "emith", text: lang === "ar" ? "خطتي" : "Plan", level: "ok" };
+}
+
+/** What an answer took, from thousandths of a request: "0.406", "3.675", "0". */
+export function requestsWords(milli: number, lang: Lang = "en"): string {
+  return (Math.max(0, milli) / 1000).toLocaleString(lang === "ar" ? "ar-JO" : "en-US", {
+    maximumFractionDigits: 3,
+  });
+}
+
+/** A small real cost in dollars: "$0.00041", "$0.013", "$1.20" (Western digits everywhere). */
+export function costWords(usd: number): string {
+  if (!(usd > 0)) return "$0";
+  return `$${usd.toFixed(usd >= 1 ? 2 : usd >= 0.01 ? 3 : 5)}`;
 }
 
 type PriceLike = {

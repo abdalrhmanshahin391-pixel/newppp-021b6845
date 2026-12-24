@@ -315,7 +315,112 @@
   font-weight: 700;
 }
 
+/* Admins: ∞ or 500, beside the chip (and beside its row in the phone menu). The press area is a
+   full 44px; only the track inside it is drawn. */
+.uz-usage-line {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.uz-usage-line > .uz-usage-row {
+  flex: 1;
+  min-width: 0;
+}
+.uz-admin-test {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.uz-admin-test[aria-busy="true"] {
+  opacity: 0.55;
+}
+.uz-admin-test-track {
+  display: inline-flex;
+  padding: 2px;
+  border-radius: 999px;
+  background: #ececec;
+}
+.uz-admin-test-track > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 26px;
+  padding: 0 7px;
+  border-radius: 999px;
+  color: #5c5c5c;
+  font:
+    600 12.5px/1 var(--font-grotesk),
+    Arial,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  transition:
+    background-color 0.18s,
+    color 0.18s;
+}
+.uz-admin-test-track > span[data-on="true"] {
+  background: #181719;
+  color: #fff;
+}
+.uz-admin-test:focus-visible {
+  outline: 2px solid #181719;
+  outline-offset: -2px;
+  border-radius: 999px;
+}
+
+/* A small iPad on its side: an admin's bar closes up a little to make room for the button. */
+@media (min-width: 1024px) and (max-width: 1179.98px) {
+  .rh-bar:has(.uz-admin-test) .uz-header-nav {
+    gap: 14px;
+  }
+  .rh-bar:has(.uz-admin-test) .rh-actions {
+    gap: 6px;
+  }
+}
+
+/* In the card during a test: the last request and the test so far. */
+.uz-usage-test {
+  display: grid;
+  gap: 8px;
+  margin: 4px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid rgb(255 255 255 / 0.12);
+}
+.uz-usage-test > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.uz-usage-test dt {
+  flex: none;
+  color: rgb(255 255 255 / 0.6);
+  font-size: 12.5px;
+}
+.uz-usage-test dd {
+  display: grid;
+  gap: 1px;
+  margin: 0;
+  text-align: end;
+}
+.uz-usage-test b {
+  font-size: 14px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.uz-usage-test span {
+  color: rgb(255 255 255 / 0.6);
+  font-size: 12px;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .uz-admin-test-track > span,
   .uz-usage-track i,
   .uz-usage-add,
   .uz-usage-go {

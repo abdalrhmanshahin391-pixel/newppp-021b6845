@@ -6,25 +6,7 @@ import type {
   EmithToolUsage,
   EmithUsageView,
 } from "@/lib/emith-usage-admin.functions";
-
-/** Each tool as the admin knows it. */
-export const EMITH_TOOL_NAMES: Record<string, string> = {
-  page_translate: "ترجم الصفحة",
-  page_explain: "فهّمني الصفحة",
-  book_text: "مساعد الكتاب (تحديد)",
-  book_cards: "بطاقات من كتاب",
-  book_mcq: "أسئلة من كتاب",
-  study_text: "شرح بالدرس",
-  study_reply: "شرح جواب يوزيوا",
-  study_ask: "سؤال بالدرس",
-  cards: "بطاقات بالدرس",
-  mcq: "أسئلة بالدرس",
-  coach: "تصحيح الجملة",
-  word_game: "لعبة الكلمات",
-  whiteboard: "اللوح بالدرس",
-  talk_board: "بطاقات وأسئلة من اللوح",
-  call_board: "لوح بالمكالمة",
-};
+import { emithToolName } from "@/lib/emith-tool-names";
 
 const RANGES = [
   { days: 1, label: "آخر 24 ساعة" },
@@ -35,7 +17,7 @@ const RANGES = [
 const number = (n: number) => Math.round(n).toLocaleString("en-US");
 const dollars = (n: number, digits = 4) => `$${n.toFixed(digits)}`;
 const requests = (n: number) => n.toLocaleString("en-US", { maximumFractionDigits: 2 });
-const toolName = (tool: string) => EMITH_TOOL_NAMES[tool] ?? tool;
+const toolName = (tool: string) => emithToolName(tool, "ar");
 
 function Totals({ tools, prices }: { tools: EmithToolUsage[]; prices: EmithMeterPrices }) {
   const sum = (key: keyof EmithToolUsage) => tools.reduce((s, t) => s + Number(t[key]), 0);
