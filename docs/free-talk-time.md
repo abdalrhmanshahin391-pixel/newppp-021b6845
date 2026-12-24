@@ -56,6 +56,11 @@ payments never count. Admins have no limit on either.
 - **Purchases (Dodo Payments webhook):** a new subscription or a one-time purchase puts the learner on
   its plan at once; a renewal moves the period end; a plan change (Dodo's change-plan) moves the
   plan; a cancellation puts the learner on another running subscription's plan, else the free plan.
+- **An admin's test of 500 requests** (`20261224100000_emith_admin_test.sql`): admins have no limit
+  unless they press the button beside the top bar's counter. Then their own answers go through the
+  same hold, settle and refusal as a learner's, on a fresh 500 for every switch (its own period,
+  `test-1`, `test-2`, ...; bought requests and the month are untouched). Calls stay unlimited. The
+  switch is `emith_admin_test_set`, admins only, their own account only.
 - **Calls are not requests:** the word extraction during a call (`/api/rita/extract`) runs only
   while the learner has a call (or two minutes after its time).
 

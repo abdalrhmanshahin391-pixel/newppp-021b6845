@@ -44,6 +44,8 @@ on:
       - "src/components/header/**"
       - "src/components/home/procreate/ProHeader.tsx"
       - "src/components/CreditsMeter.tsx"
+      - "src/components/AdminEmithTest.tsx"
+      - "src/hooks/useEmithAdminTest.ts"
       - "src/components/usage-card.css"
       - "src/lib/usage-card*"
       - "src/hooks/useUsageOffers.ts"
