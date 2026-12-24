@@ -28,7 +28,7 @@ jobs:
       - name: Types and lint
         run: |
           bunx tsc --noEmit
-          bunx eslint src/components/books/LibraryPage.tsx src/components/books/LibraryTea.tsx src/components/books/LibraryStar.tsx src/components/books/star src/components/page-hero scripts/check-library-look.mjs
+          bunx eslint src/components/books/LibraryPage.tsx src/components/books/LibraryStar.tsx src/components/books/star src/components/page-hero scripts/check-library-look.mjs
           node --test --experimental-strip-types src/components/books/star/desert.test.ts
       - name: Browsers
         run: |

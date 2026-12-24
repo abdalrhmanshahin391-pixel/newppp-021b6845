@@ -447,7 +447,7 @@ try {
         false,
         `${name}: sideways scroll`,
       );
-      // The sign-in page's black under the desert scene (before it, a cup of tea).
+      // The sign-in page's black under the desert scene.
       if (await page.locator(".lb-dark").count()) {
         assert.equal(
           await page.evaluate(
@@ -456,8 +456,7 @@ try {
           "rgb(12, 12, 16)",
           `${name}: black page`,
         );
-        if (await page.locator(".ls-scene").count()) await checkScene(page, name);
-        else assert.equal(await page.locator(".lt-tea svg").count(), 1, `${name}: cup of tea`);
+        await checkScene(page, name);
       }
       // The regular side: its button is the white one, and no paid book is on a shelf.
       const ways = page.locator(".pw-way");

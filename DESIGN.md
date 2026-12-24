@@ -74,10 +74,24 @@ lessons (`HomeLessons`) → library (`HomeLibrary`) → games (`HomeGames`) → 
 - **Lessons:** drawn for the home page at the owner's wish («design it yourself»), not a
   screenshot: copy beside a path card on the lessons page's soft blue, level steps A1–C1, unit 1
   and its stops (words, grammar with audio, reading with clips, review) in Uzywa's blue.
-- **Library:** the black of /books (`.lb.lb-dark`), the cup of tea, the library's heading, three
-  shelves of covers that are really in the library (German stories by Uzywa, German medical books,
+- **Library:** the black of /books (`.lb.lb-dark`), Emith on her pile of books, the library's
+  heading, three shelves of covers that are really in the library (German stories by Uzywa, German medical books,
   English classics), and two real screenshots (`public/home/services/book-sheet.webp`,
   `book-reader.webp`) taken from the live site with no learner data in them.
+- **Emith in the library** (Dec 2026, the owner's request, in place of a cup of tea on two books;
+  `EmithLibraryFilm.tsx`, drawn by `emith-film/summit.ts` with the board films' pen): in a French
+  general's hat with a blue cockade, a white coat with a high blue collar, blue cuffs and light blue
+  epaulettes, a blue waistcoat and cape, white breeches and tall boots. She stands on a pile of five
+  books with the levels on their spines, A1 at the bottom and C1 under her boot, one hand in her
+  waistcoat, an open book in the other. On the black page she is white paper with black lines, so
+  her face stays the one of her other drawings; hat and boots are the page's black with a light
+  line. Her bun sits low at the back, under the hat. A 14-second round: she reads and turns a page,
+  looks up at you, a gust fills the cape and turns the pages, she catches her hat, laughs, winks and
+  reads on. 400px tall, 320px under 768px, always whole; her place is kept from the start. She is
+  fetched when the library is near, comes in over 1.7s (the books open out one after the other, then
+  she springs up like a pop-up book), draws 30 pictures a second at most and stops off the screen.
+  Reduced motion: one still picture. Hidden from screen readers. Checked by `summit.test.ts` and
+  `scripts/check-home-page.mjs`.
 - **Games:** a real screenshot of a Wordcraft round (`public/home/services/wordcraft.webp`) and the
   three game cards of /games (`.uz-play`, their own colours).
 - Screenshots are real captures of the site; replace them with new captures, never drawings.
@@ -1253,8 +1267,7 @@ is the only colour besides the covers:
   (`public/media/library/desert-star.json`) load after the page and its place is kept; it stops off
   the screen; reduced motion: one still picture. White title, light grey lead, the search the same
   white pill (dark words, a black «Search», the blue focus ring), the counts in grey with white
-  numbers. No Emith, no epigraph. The cup of tea (`LibraryTea.tsx`) stays in the home page's library
-  part.
+  numbers. No Emith, no epigraph.
 - **Page:** #0c0c10 all the way down. Pills, buttons, chips, tags and selects dark (#17171d with a
   white hairline); the chosen pill, the main button, the level chip and the active filters white with
   dark words. The category band is the black, blurred.
