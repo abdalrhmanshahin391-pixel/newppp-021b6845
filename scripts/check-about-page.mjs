@@ -120,6 +120,8 @@ const open = async (width, height, options = {}) => {
     if (!r.url().startsWith(origin) && !r.url().startsWith("data:")) wrong.push(r.url());
   });
   await page.goto(origin + "/");
+  // On the smallest phone her drawing starts under the fold, and she waits until she is on screen.
+  await page.locator(FILM).evaluate((svg) => svg.scrollIntoView({ block: "center" }));
   await page.locator(`${FILM}[data-film="on"] path`).first().waitFor({ state: "attached" });
   await page.evaluate(() => document.fonts.ready);
   return {
@@ -177,6 +179,7 @@ try {
             .map((el) => el.textContent),
           squashed: [...document.querySelectorAll(".uz-ab main img")]
             .filter((i) => {
+              if (getComputedStyle(i).objectFit === "cover") return false;
               const r = i.getBoundingClientRect();
               return (
                 r.width &&
@@ -197,6 +200,7 @@ try {
       await page.waitForTimeout(400);
       assert.notEqual(await picture(page), before, `${name}: she moves`);
       await page.waitForTimeout(5500); // she is stitching
+      await page.evaluate(() => scrollTo(0, 0));
       await keep(page, `${name}-top`);
       await keep(page, `${name}-page`, { fullPage: true, scale: "css" });
       await close();

@@ -231,7 +231,7 @@ function book(S: Sheet, t: number, front: number, shut: number, turn: number, o:
   // the tear: open where no stitch has reached it yet
   const wound = (sewn: number, tight: number) => {
     const open = (k: number) =>
-      Math.sin(clamp(k) * Math.PI) ** 0.7 * 5.6 * smooth((k - sewn) / 0.22 + 0.35) * (1 - tight);
+      Math.sin(clamp(k) * Math.PI) ** 0.7 * 4.3 * smooth((k - sewn) / 0.22 + 0.35) * (1 - tight);
     const hi = run((k) => {
         const p = tearAt(k);
         return [p[0], p[1] - open(k) - 0.4];
@@ -1140,7 +1140,7 @@ export function operationFilm(): Film {
       S.line(a.inner, 3.4, 0.7);
       // the glove's rolled edge
       const band = tube([mix(j.E, j.W, 0.78), j.W], [10.4, 10]);
-      S.mask(disc(j.W[0], j.W[1], 8.6), 0.72, "sky");
+      S.mask(disc(j.W[0], j.W[1], 7), 0.72, "sky");
       S.mask(band.ring, 0.72, "sky");
       S.line([...band.ring, band.ring[0]], 2.9, 0.72, "ink", 0, 1, 0.9);
       // the short sleeve over the top of the arm

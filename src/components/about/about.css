@@ -172,7 +172,7 @@
 .uz-ab-row h2 {
   font-size: 36px;
 }
-.uz-ab-shot {
+.uz-ab .uz-ab-shot {
   overflow: hidden;
   border-radius: 28px;
   background: var(--ab-soft);
@@ -386,12 +386,19 @@
   .uz-ab-paper {
     border-radius: 24px;
   }
-  .uz-ab-shot {
+  .uz-ab .uz-ab-shot {
     padding: 10px;
     border-radius: 20px;
   }
+  /* the part of each screenshot that can be read on a phone: the book's page, the flashcard */
   .uz-ab-shot img {
+    aspect-ratio: 1;
     border-radius: 10px;
+    object-fit: cover;
+    object-position: 100% 50%;
+  }
+  .uz-ab-row-flip .uz-ab-shot img {
+    object-position: 72% 50%;
   }
   /* three covers fit; the last two would be stamps */
   .uz-ab-books {
