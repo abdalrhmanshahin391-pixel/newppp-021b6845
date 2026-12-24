@@ -194,7 +194,7 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
       - name: Build the site's requests for real lesson selections
-        run: node scripts/study-helpers-probe.ts > study-helpers-cases.json
+        run: node scripts/book-explain-probe.ts > study-helpers-cases.json
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
