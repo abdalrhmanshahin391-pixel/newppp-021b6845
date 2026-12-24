@@ -283,6 +283,11 @@
 .pr-dark .et-bars i[data-on="true"] {
   background: linear-gradient(180deg, #4a85f6, var(--pr-blue-deep));
 }
+/* The page's switches have an edge and a fill; the list of packs has neither. */
+.pr-dark .et-packs[role="radiogroup"] {
+  border: 0;
+  background: none;
+}
 .pr-dark .et-pack {
   background: rgb(255 255 255 / 0.05);
 }

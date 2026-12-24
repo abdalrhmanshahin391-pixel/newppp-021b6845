@@ -257,6 +257,11 @@ try {
     await emithCard.getByRole("radio", { name: /^2,000 requests/ }).press("ArrowUp");
     assert.equal((await emithCard.locator(".et-price b").textContent())?.trim(), "$5");
     assert.equal(await emithCard.getByRole("radio", { checked: true }).count(), 1, "one pack");
+    assert.equal(
+      await emithCard.locator(".et-packs").evaluate((el) => getComputedStyle(el).borderTopWidth),
+      "0px",
+      "no box around the packs",
+    );
     // Every row is easy to tap and nothing in it is cut or pushed out.
     for (const row of await emithCard.locator(".et-pack").all()) {
       const fit = await row.evaluate((el) => ({

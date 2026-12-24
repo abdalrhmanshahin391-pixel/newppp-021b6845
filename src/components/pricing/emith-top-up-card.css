@@ -346,6 +346,7 @@
   font-variant-numeric: tabular-nums;
 }
 .et-price span {
+  text-wrap: balance;
   color: var(--et-soft);
   font-size: 12.5px;
   line-height: 1.4;
