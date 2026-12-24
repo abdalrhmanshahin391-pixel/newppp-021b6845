@@ -181,14 +181,14 @@ look studied, our own code.
 ## About us (`/about`, `src/components/about`)
 
 Dec 2026, the owner's request; the facts are the owner's. English only. White, ink and the home page's
-type; the only blue is in Emith's drawing. Order: who we are beside Emith, why we built Uzywa, two
-rows with real screenshots (the book reader, flashcards from the owner's own recording), Germany with
-a shelf of the library's German medical covers, the two universities, AquaQBank on an ink card, one
-closing line. Linked from the footer's first column and from Resources.
+type; the only blue is in Emith's drawing. Order: who we are beside Emith, why we built Uzywa, the
+two universities (the owner wants them before the middle of the page), two rows with real screenshots
+(the book reader, flashcards from the owner's own recording), Germany with a shelf of the library's
+German medical covers, AquaQBank on an ink card, one closing line. Linked from the footer's first column and from Resources.
 
 - **Words:** plain and without inflated claims. Other apps are spoken of in general, never by name.
-  «20,000+ questions» and «500+ sources and PDFs» are the owner's figures for AquaQBank; change them
-  only on the owner's word. No people are named.
+  «20,000+ questions», «500+ sources and PDFs» and «500+ students» are the owner's figures for
+  AquaQBank; change them only on the owner's word. No people are named.
 - **Universities:** the emblems stand for where the team studies. Keep the line that neither
   university runs or endorses Uzywa, and keep the emblems as they are: no redrawing, no recolouring.
   Yerevan's is the university's own line emblem on its own navy.

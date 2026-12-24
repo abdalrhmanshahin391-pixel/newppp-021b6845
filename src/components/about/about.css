@@ -279,14 +279,14 @@
 .uz-ab-figures {
   display: flex;
   flex-wrap: wrap;
-  gap: 20px 48px;
+  gap: 20px 32px;
 }
 .uz-ab-figures div {
   display: flex;
   flex-direction: column-reverse;
 }
 .uz-ab-figures dd {
-  font-size: 48px;
+  font-size: 42px;
   font-weight: 450;
   line-height: 1.1;
   letter-spacing: -1px;

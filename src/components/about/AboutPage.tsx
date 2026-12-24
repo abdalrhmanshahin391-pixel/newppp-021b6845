@@ -17,9 +17,9 @@ const BOOKS = [
 ] as const;
 
 /**
- * About us (Dec 2026, the owner's request and facts): who the team is, why they built Uzywa, what
- * it does for a serious learner, the two universities they study at, and AquaQBank, which they made
- * first. English only, like the site. The two AquaQBank figures are the owner's own. The universities
+ * About us (Dec 2026, the owner's request and facts): who the team is, why they built Uzywa, the two
+ * universities they study at, what Uzywa does for a serious learner, and AquaQBank, which they made
+ * first. English only, like the site. The three AquaQBank figures are the owner's own. The universities
  * are named as the places where the team studies, never as partners.
  */
 export function AboutPage() {
@@ -63,6 +63,44 @@ export function AboutPage() {
               Uzywa brings that same method to learning a language.
             </p>
           </div>
+        </section>
+
+        <section className="uz-ab-unis" aria-labelledby="uz-ab-unis-title">
+          <h2 id="uz-ab-unis-title">One team, two universities.</h2>
+          <ul>
+            <li className="uz-ab-uni">
+              <span className="uz-ab-emblem uz-ab-emblem-mutah">
+                <img
+                  src="/about/mutah-emblem.webp"
+                  alt="Emblem of Mutah University"
+                  width={559}
+                  height={640}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </span>
+              <h3>Mutah University</h3>
+              <p>Al-Karak, Jordan</p>
+            </li>
+            <li className="uz-ab-uni">
+              <span className="uz-ab-emblem uz-ab-emblem-ysmu">
+                <img
+                  src="/about/ysmu-emblem.webp"
+                  alt="Emblem of Yerevan State Medical University after Mkhitar Heratsi"
+                  width={640}
+                  height={640}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </span>
+              <h3>Yerevan State Medical University</h3>
+              <p>Yerevan, Armenia</p>
+            </li>
+          </ul>
+          <p className="uz-ab-note">
+            These are the universities where we study. Uzywa is our own project; neither university
+            runs or endorses it.
+          </p>
         </section>
 
         <section className="uz-ab-how" aria-label="How Uzywa helps you study">
@@ -145,44 +183,6 @@ export function AboutPage() {
           </ul>
         </section>
 
-        <section className="uz-ab-unis" aria-labelledby="uz-ab-unis-title">
-          <h2 id="uz-ab-unis-title">One team, two universities.</h2>
-          <ul>
-            <li className="uz-ab-uni">
-              <span className="uz-ab-emblem uz-ab-emblem-mutah">
-                <img
-                  src="/about/mutah-emblem.webp"
-                  alt="Emblem of Mutah University"
-                  width={559}
-                  height={640}
-                  loading="lazy"
-                  decoding="async"
-                />
-              </span>
-              <h3>Mutah University</h3>
-              <p>Al-Karak, Jordan</p>
-            </li>
-            <li className="uz-ab-uni">
-              <span className="uz-ab-emblem uz-ab-emblem-ysmu">
-                <img
-                  src="/about/ysmu-emblem.webp"
-                  alt="Emblem of Yerevan State Medical University after Mkhitar Heratsi"
-                  width={640}
-                  height={640}
-                  loading="lazy"
-                  decoding="async"
-                />
-              </span>
-              <h3>Yerevan State Medical University</h3>
-              <p>Yerevan, Armenia</p>
-            </li>
-          </ul>
-          <p className="uz-ab-note">
-            These are the universities where we study. Uzywa is our own project; neither university
-            runs or endorses it.
-          </p>
-        </section>
-
         <section className="uz-ab-aqua" aria-labelledby="uz-ab-aqua-title">
           <div className="uz-ab-aqua-card">
             <div className="uz-ab-aqua-copy">
@@ -198,6 +198,10 @@ export function AboutPage() {
                 </div>
                 <div>
                   <dt>sources and PDFs</dt>
+                  <dd>500+</dd>
+                </div>
+                <div>
+                  <dt>students</dt>
                   <dd>500+</dd>
                 </div>
               </dl>
