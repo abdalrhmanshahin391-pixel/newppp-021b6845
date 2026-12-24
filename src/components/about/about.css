@@ -419,7 +419,8 @@
     height: 132px;
   }
   .uz-ab-emblem-ysmu img {
-    height: 158px;
+    width: min(158px, 92%);
+    height: auto;
   }
   .uz-ab-uni h3 {
     font-size: 17px;
