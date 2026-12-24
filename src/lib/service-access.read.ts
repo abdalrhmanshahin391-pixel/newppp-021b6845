@@ -3,6 +3,7 @@
 // Shared by the server checks (service-access.server.ts) and the page (useServiceAccess), so both
 // read the same facts. Once the SQL rule (20261218190000) is in, my_service_access() answers in
 // one call; before that, the same facts are read one by one.
+import { isAdminStatus } from "@/lib/groq-requests";
 import { planIsPaid, serviceAccessOf, type ServiceAccess } from "@/lib/service-access";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -19,9 +20,9 @@ export async function readServiceAccess(
   userId: string,
   readDb: AnyClient = userDb,
 ): Promise<ServiceAccess> {
-  // groq_request_status() is the learner's proven plan (quota_plan_slug) or "unlimited" for admins.
+  // groq_request_status() is the learner's proven plan (quota_plan_slug) or "admin" for admins.
   const { data: status, error } = await userDb.rpc("groq_request_status");
-  let admin = Boolean(status?.unlimited);
+  let admin = isAdminStatus(status);
   if (!admin && error) {
     const { data: role } = await userDb.rpc("has_role", { _user_id: userId, _role: "admin" });
     admin = Boolean(role);

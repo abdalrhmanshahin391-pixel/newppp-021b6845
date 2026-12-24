@@ -266,30 +266,28 @@ const state = (page) => page.evaluate(() => {
   const el = document.querySelector(".uz-hl-emith"), r = el.getBoundingClientRect();
   return JSON.stringify({ y: Math.round(scrollY), h: document.documentElement.scrollHeight, top: Math.round(r.top), height: r.height, film: el.dataset.film, paths: el.querySelectorAll("path").length, raf: window.__raf, vis: document.visibilityState });
 });
-for (const [name, reduced, spin, way] of [["A reduced as the check", 1, 0, "if"], ["B motion", 0, 0, "if"], ["C reduced, rAF spinning", 1, 1, "if"], ["D reduced, middle", 1, 0, "mid"]]) {
-  const context = await browser.newContext({ viewport: { width: 1280, height: 800 }, ...(reduced ? { reducedMotion: "reduce" } : {}) });
+
+for (const [name, first, way] of [["A as the check now", "if", "mid"], ["B as before", "if", "if"], ["C no first visit", "", "mid"], ["D slow first visit", "slow", "mid"]]) {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 800 }, reducedMotion: "reduce" });
   const page = await context.newPage();
   page.on("pageerror", (e) => console.log("ERR", e.message));
-  page.on("console", (m) => console.log("CONSOLE", m.text().slice(0, 400)));
-  await page.addInitScript(`window.__spin=${spin}`);
   await page.addInitScript(spy);
+  const mark = async (n) => console.log(n, await state(page), "drawn while up", await page.evaluate(() => window.__log.length));
   console.log("== " + name);
   await page.goto(origin + "/");
   await page.waitForSelector(".uz-hl");
-  console.log("start", await state(page));
-  await page.locator(".uz-hl").scrollIntoViewIfNeeded();
-  console.log("library", await state(page));
+  if (first) await page.locator(".uz-hl").scrollIntoViewIfNeeded();
+  if (first === "slow") await page.waitForTimeout(1500);
+  await mark("library");
   await page.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
   await page.waitForTimeout(600);
-  console.log("top", await state(page));
+  await mark("top");
   if (way === "if") await page.locator(".uz-hl-emith").scrollIntoViewIfNeeded();
   else await toMiddle(page, ".uz-hl-emith");
-  for (const wait of [100, 400, 1000, 3000]) {
+  for (const wait of [0, 50, 400, 1000, 3000]) {
     await page.waitForTimeout(wait);
-    console.log("+" + wait, await state(page));
+    await mark("+" + wait);
   }
-  const drawn = await page.waitForFunction(() => document.querySelectorAll(".uz-hl-emith path").length > 60, undefined, { timeout: 4000 }).then(() => "yes", () => "no");
-  console.log("waitForFunction", drawn, await state(page));
   console.log((await page.evaluate(() => window.__log)).join("\n"));
   await context.close();
 }

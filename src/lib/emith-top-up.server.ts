@@ -1,7 +1,8 @@
+import { isAdminStatus } from "@/lib/groq-requests";
 import { isPaidPlan, type EmithTopUpAccess } from "@/lib/emith-packs";
 
 /**
- * May this learner buy an Emith top-up: admins (unlimited) and learners on a plan they really pay
+ * May this learner buy an Emith top-up: admins (also in their test of 500) and learners on a plan they really pay
  * for (groq_request_status's plan is quota_plan_slug: the free plan while a paid one is unpaid).
  * Books Reader is a paid plan, so its readers may top up. `supabase` is the learner's own client.
  */
@@ -12,7 +13,7 @@ export async function emithTopUpAccess(supabase: any): Promise<EmithTopUpAccess>
     return { canBuy: false, bought: 0 };
   }
   const bought = Math.max(0, Number(status?.bought ?? 0) || 0);
-  if (status?.unlimited) return { canBuy: true, bought };
+  if (isAdminStatus(status)) return { canBuy: true, bought };
   const slug = typeof status?.plan === "string" ? status.plan : "";
   if (!slug) return { canBuy: false, bought };
   const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");

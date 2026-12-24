@@ -627,8 +627,8 @@ try {
   await page.waitForTimeout(600);
   assert.ok(picture.length > 1000 && (await emith()) === picture, "reduced motion: Emith is still");
   const reader = () => page.locator(".uz-hl-emith g").innerHTML();
-  await page.locator(".uz-hl-emith").scrollIntoViewIfNeeded();
-  // She is drawn once the browser reports her near, which a busy runner (WebKit) does late.
+  // Not scrollIntoViewIfNeeded: in WebKit it leaves the page where it is for an SVG.
+  await toMiddle(page, ".uz-hl-emith");
   await page.waitForFunction(
     () => document.querySelectorAll(".uz-hl-emith path").length > 60,
     undefined,
