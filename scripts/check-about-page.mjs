@@ -216,13 +216,28 @@ try {
       const { page, close } = await open(1194, 834);
       await page.waitForTimeout(500);
       await page.evaluate(() => scrollTo(0, 2600));
-      // The browser says she is off the screen when it gets to it; from then on nothing is drawn.
-      let rest = "";
-      for (let i = 0; i < 20 && (await picture(page)) !== rest; i++) {
-        rest = await picture(page);
-        await page.waitForTimeout(400);
-      }
-      await page.waitForTimeout(600);
+      // A busy browser may take a while to say she is off the screen, and draws nothing meanwhile:
+      // wait until it has said so and has drawn two more frames. From then on she must not move.
+      const frames = () =>
+        page.evaluate(
+          () => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))),
+        );
+      await page.evaluate(
+        (film) =>
+          new Promise((done) => {
+            const watch = new IntersectionObserver((entries) => {
+              if (entries.at(-1).isIntersecting) return;
+              watch.disconnect();
+              done();
+            });
+            watch.observe(document.querySelector(film));
+          }),
+        FILM,
+      );
+      await frames();
+      const rest = await picture(page);
+      await page.waitForTimeout(800);
+      await frames();
       assert.ok((await page.evaluate(() => scrollY)) > 2000, "the page stayed scrolled");
       assert.equal(await picture(page), rest, "still off the screen");
       const aqua = page.getByRole("link", { name: "Visit AquaQBank" });
