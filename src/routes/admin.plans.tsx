@@ -34,10 +34,12 @@ import {
   adminListPlanGrants,
   adminRevokePlanGrant,
   adminSavePlan,
-  adminSendAllToDodo,
+  adminDodoCatalog,
+  adminSendOneToDodo,
   adminSyncPlanPrices,
   type AdminPlan,
   type DodoPlanInspection,
+  type DodoItemKind,
   type DodoProductIds,
   type ManualPlanGrant,
   type SyncResult,
@@ -136,7 +138,8 @@ function AdminPlansPage() {
   const save = useServerFn(adminSavePlan);
   const syncPrices = useServerFn(adminSyncPlanPrices);
   const inspectDodo = useServerFn(adminInspectDodoProducts);
-  const sendAll = useServerFn(adminSendAllToDodo);
+  const readCatalog = useServerFn(adminDodoCatalog);
+  const sendOne = useServerFn(adminSendOneToDodo);
   const remove = useServerFn(adminDeletePlan);
   const findStudent = useServerFn(adminFindGrantStudent);
   const createGrant = useServerFn(adminCreatePlanGrant);
@@ -147,6 +150,19 @@ function AdminPlansPage() {
   const [saved, setSaved] = useState<Record<string, string>>({});
   const [selected, setSelected] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  // The last "Send to Dodo": one line for every item, kept on the page (not only a toast).
+  const [sendReport, setSendReport] = useState<{
+    mode: string;
+    running: boolean;
+    problems: string[];
+    rows: Array<{
+      key: string;
+      kind: DodoItemKind;
+      name: string;
+      state: "waiting" | "sending" | "done" | "failed";
+      text: string;
+    }>;
+  } | null>(null);
   const [who, setWho] = useState("");
   const [whoPlan, setWhoPlan] = useState("");
   const [grantMatch, setGrantMatch] = useState<any>(null);
@@ -159,23 +175,56 @@ function AdminPlansPage() {
     if (!loading && !isAdmin) guardRedirect(navigate);
   }, [loading, isAdmin, navigate]);
 
-  // Sends the plans on the pricing page (and the Emith top-ups) to Dodo. Only on a press: opening
-  // this page never changes the Dodo catalog, and hidden plans are never touched.
+  // Sends everything the site sells (the pricing page's plans, the Emith top-ups, call time and the
+  // books for sale) to Dodo, one item per request, and keeps a line for each on the page. Only on a
+  // press: opening this page never changes the Dodo catalog, and hidden plans are never touched.
   async function sendAllToDodo() {
     setBusy(true);
     try {
-      const res = (await sendAll({})) as {
-        ok: boolean;
-        env: string;
-        results: Array<{ slug: string; name: string; sync: SyncResult }>;
+      const catalog = (await readCatalog({})) as {
+        mode: string;
+        problems: string[];
+        items: Array<{ kind: DodoItemKind; slug: string; name: string; hasProduct: boolean }>;
       };
-      const mode = modeName(res.env);
-      const failed = res.results.flatMap((r) => r.sync.failed.map((f) => `${r.name}: ${f.reason}`));
-      if (failed.length > 0) toast.error(`Dodo (${mode} mode): ${failed.join("; ")}`);
-      else toast.success(`Dodo (${mode} mode) now has every plan on the pricing page and the top-ups.`);
+      const rows = catalog.items.map((item) => ({
+        key: `${item.kind}:${item.slug}`,
+        kind: item.kind,
+        name: item.name,
+        state: "waiting" as const,
+        text: "",
+      }));
+      setSendReport({ mode: catalog.mode, running: true, problems: catalog.problems, rows });
+      let failures = catalog.problems.length;
+      for (const item of catalog.items) {
+        const key = `${item.kind}:${item.slug}`;
+        const mark = (state: "sending" | "done" | "failed", text: string) =>
+          setSendReport((r) =>
+            r ? { ...r, rows: r.rows.map((x) => (x.key === key ? { ...x, state, text } : x)) } : r,
+          );
+        mark("sending", "");
+        try {
+          const res = (await sendOne({ data: { kind: item.kind, slug: item.slug } })) as {
+            sync: SyncResult;
+          };
+          if (res.sync.failed.length > 0) {
+            failures++;
+            mark("failed", res.sync.failed.map((f) => f.reason).join("; "));
+          } else mark("done", res.sync.done.join("; ") || "Nothing to send.");
+        } catch (e: any) {
+          failures++;
+          mark("failed", e?.message || "Could not reach Dodo");
+        }
+      }
+      setSendReport((r) => (r ? { ...r, running: false } : r));
+      if (failures > 0)
+        toast.error(
+          `Dodo (${catalog.mode} mode): ${failures} item(s) need attention. See the list.`,
+        );
+      else toast.success(`Dodo (${catalog.mode} mode) now has everything the site sells.`);
       await qc.invalidateQueries({ queryKey: ["admin-plans"] });
       await qc.invalidateQueries({ queryKey: ["admin-dodo-inspect"] });
     } catch (e: any) {
+      setSendReport((r) => (r ? { ...r, running: false } : r));
       toast.error(e?.message || "Could not reach Dodo");
     } finally {
       setBusy(false);
@@ -391,9 +440,11 @@ function AdminPlansPage() {
             <div>
               <p className="text-sm font-black text-[#121117]">Dodo catalog</p>
               <p className="text-xs font-semibold text-[#4b4a5c]">
-                Sends every plan shown on the pricing page, and the Emith top-ups, to Dodo with its
-                price and renewal period, in the site's current payment mode
+                Sends everything the site sells to Dodo: every plan on the pricing page, the Emith
+                top-ups, call time and the books for sale, each with its price (and renewal period),
+                in the site's current payment mode
                 {activeEnv ? ` (${modeName(activeEnv)} mode)` : ""}. Hidden plans are left as they are.
+                Press it again after any price change.
               </p>
             </div>
           </div>
@@ -406,6 +457,60 @@ function AdminPlansPage() {
             Send plans to Dodo <ArrowRight size={14} />
           </button>
         </div>
+        {sendReport && (
+          <div
+            className="mt-3 rounded-2xl border border-black/[0.07] bg-white p-4 text-xs"
+            role="status"
+            aria-live="polite"
+          >
+            <p className="mb-2 font-black text-[#121117]">
+              {sendReport.running ? "Sending to Dodo" : "Sent to Dodo"} ({sendReport.mode} mode)
+            </p>
+            {sendReport.problems.map((problem) => (
+              <p key={problem} className="mb-1 font-semibold text-[#b42318]">
+                {problem}
+              </p>
+            ))}
+            <ul className="grid gap-1">
+              {sendReport.rows.map((row) => (
+                <li key={row.key} className="flex gap-2">
+                  <span
+                    className={
+                      row.state === "failed"
+                        ? "font-black text-[#b42318]"
+                        : row.state === "done"
+                          ? "font-black text-[#067647]"
+                          : "font-black text-[#4b4a5c]"
+                    }
+                    aria-hidden="true"
+                  >
+                    {row.state === "failed"
+                      ? "✗"
+                      : row.state === "done"
+                        ? "✓"
+                        : row.state === "sending"
+                          ? "…"
+                          : "○"}
+                  </span>
+                  <span className="font-semibold text-[#121117]">
+                    {row.name}
+                    {row.text ? (
+                      <span
+                        className={
+                          row.state === "failed"
+                            ? "block font-normal text-[#b42318]"
+                            : "block font-normal text-[#4b4a5c]"
+                        }
+                      >
+                        {row.text}
+                      </span>
+                    ) : null}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         <div className="mt-8 grid gap-6 lg:grid-cols-[19rem_minmax(0,1fr)]">
           {/* -------------------------------------------------- plan list */}
