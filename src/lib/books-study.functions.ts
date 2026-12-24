@@ -24,7 +24,12 @@ import {
   type StudyCard,
   type StudyMcq,
 } from "@/lib/study/study-practice";
-import { bookHelperRequest, canGist, type BookHelper } from "@/lib/book-helper-prompt";
+import {
+  bookHelperRequest,
+  canGist,
+  keepToSelection,
+  type BookHelper,
+} from "@/lib/book-helper-prompt";
 import { tidyHelperAnswer } from "@/lib/study/study-text-prompt";
 import {
   PAGE_LIMITS,
@@ -371,8 +376,7 @@ export const bookStudyText = createServerFn({ method: "POST" })
                   language: data.language,
                   quote: outcome.quote,
                   context: outcome.context,
-                  // A long paragraph («فهّمني» takes one) is answered as several sentences.
-                  kind: outcome.kind === "too_long" ? "multi_block" : outcome.kind,
+                  kind: outcome.kind,
                 })
               : {
                   model: "openai/gpt-oss-120b",
@@ -424,12 +428,14 @@ export const bookStudyText = createServerFn({ method: "POST" })
               "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
             ),
           };
+        const tidy = helper ? tidyHelperAnswer(helper, text, data.language === "en") : text;
         return {
           ok: true,
           quote: outcome.quote,
-          text: helper
-            ? tidyHelperAnswer(helper, text, data.language === "en").slice(0, 4000)
-            : text.slice(0, 8000),
+          text: (helper === "gist" ? keepToSelection(tidy, outcome.quote) : tidy).slice(
+            0,
+            helper ? 4000 : 8000,
+          ),
         };
       } catch {
         return {
