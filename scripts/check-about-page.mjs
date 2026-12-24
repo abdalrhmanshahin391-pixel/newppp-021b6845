@@ -171,6 +171,11 @@ try {
             box.right <= frame.right + 1 &&
             box.bottom <= frame.bottom + 1,
           h1: document.querySelectorAll("h1").length,
+          figures: new Set(
+            [...document.querySelectorAll(".uz-ab-figures div")].map((el) =>
+              Math.round(el.getBoundingClientRect().top),
+            ),
+          ).size,
           low: [...document.querySelectorAll(".uz-ab main a")]
             .filter((a) => a.getBoundingClientRect().height < 43.5)
             .map((a) => a.textContent),
@@ -192,6 +197,7 @@ try {
       assert.equal(look.sideways, false, `${name}: sideways scroll`);
       assert.ok(look.whole, `${name}: Emith's drawing is cut`);
       assert.equal(look.h1, 1, `${name}: one h1`);
+      if (width > 1100) assert.equal(look.figures, 1, `${name}: AquaQBank's figures in one line`);
       assert.deepEqual(look.low, [], `${name}: links under 44px high`);
       assert.deepEqual(look.wide, [], `${name}: words past the edge`);
       assert.deepEqual(look.squashed, [], `${name}: pictures out of shape`);
@@ -210,9 +216,14 @@ try {
       const { page, close } = await open(1194, 834);
       await page.waitForTimeout(500);
       await page.evaluate(() => scrollTo(0, 2600));
-      await page.waitForTimeout(400);
-      const rest = await picture(page);
+      // The browser says she is off the screen when it gets to it; from then on nothing is drawn.
+      let rest = "";
+      for (let i = 0; i < 20 && (await picture(page)) !== rest; i++) {
+        rest = await picture(page);
+        await page.waitForTimeout(400);
+      }
       await page.waitForTimeout(600);
+      assert.ok((await page.evaluate(() => scrollY)) > 2000, "the page stayed scrolled");
       assert.equal(await picture(page), rest, "still off the screen");
       const aqua = page.getByRole("link", { name: "Visit AquaQBank" });
       assert.equal(await aqua.getAttribute("href"), "https://www.aquaqbank.com");

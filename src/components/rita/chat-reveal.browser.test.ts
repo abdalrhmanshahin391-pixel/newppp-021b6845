@@ -244,8 +244,13 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
       await set(page, {
         reply: { ...base, key: "g", speaking: true, heardWords: all.slice(0, 3) },
       });
-      await page.waitForTimeout(300);
-      assert.equal(await shown(page, "#reply"), all.slice(0, 3).join(" "));
+      await page.waitForFunction(
+        (expected: never) =>
+          (document.querySelector("#reply")?.textContent ?? "").replace(/\s+/g, " ").trim() ===
+          expected,
+        all.slice(0, 3).join(" "),
+        { timeout: 2000 },
+      );
       await set(page, {
         reply: { ...base, key: "g", live: false, speaking: false, heardWords: all.slice(0, 3) },
       });
@@ -259,6 +264,12 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
 
       // Her voice plays but no word was reported: it is written at about her pace, not at once.
       await set(page, { reply: { ...base, key: "b", speaking: true } });
+      // Counted from her first word, which a slow machine draws later.
+      await page.waitForFunction(
+        () => (document.querySelector("#reply")?.textContent ?? "").trim() !== "",
+        undefined,
+        { timeout: 3000 },
+      );
       await page.waitForTimeout(700);
       const paced = words(await shown(page, "#reply")).length;
       assert.ok(paced >= 1 && paced < all.length, `${type.name()}: paced ${paced}/${all.length}`);
@@ -283,11 +294,15 @@ test("the free conversation writes in step with the voice, in Chromium and WebKi
         { timeout: 2000 },
       );
 
-      // A stopped answer: the plain line with its stop mark, at once.
+      // A stopped answer: the plain line with its stop mark, as soon as React has drawn it.
       await set(page, {
         reply: { ...base, key: "e", live: false, interruptedAt: 20, heardWords: all.slice(0, 3) },
       });
-      assert.ok((await shown(page, "#reply")).includes("توقفت هنا"));
+      await page.waitForFunction(
+        () => (document.querySelector("#reply")?.textContent ?? "").includes("توقفت هنا"),
+        undefined,
+        { timeout: 2000 },
+      );
 
       // The learner's words grow in their own bubble: the same element, new words added.
       await set(page, { you: { text: "موضوع تصارع الأفكار هذا كيف", live: true } });
