@@ -628,13 +628,15 @@ try {
   assert.ok(picture.length > 1000 && (await emith()) === picture, "reduced motion: Emith is still");
   const reader = () => page.locator(".uz-hl-emith g").innerHTML();
   await page.locator(".uz-hl-emith").scrollIntoViewIfNeeded();
-  await page.waitForTimeout(400);
+  // She is drawn once the browser reports her near, which a busy runner (WebKit) does late.
+  await page.waitForFunction(
+    () => document.querySelectorAll(".uz-hl-emith path").length > 60,
+    undefined,
+    { timeout: 8000 },
+  );
   const reading = await reader();
   await page.waitForTimeout(600);
-  assert.ok(
-    reading.length > 1000 && (await reader()) === reading,
-    "reduced motion: Emith in the library is still",
-  );
+  assert.ok((await reader()) === reading, "reduced motion: Emith in the library is still");
   await context.close();
 
   // Sharp copies of the library's top, for a close look at the drawing.
