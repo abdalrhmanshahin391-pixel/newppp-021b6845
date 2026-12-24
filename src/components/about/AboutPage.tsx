@@ -202,7 +202,7 @@ export function AboutPage() {
                 </div>
                 <div>
                   <dt>students</dt>
-                  <dd>500+</dd>
+                  <dd>400+</dd>
                 </div>
               </dl>
               <a
