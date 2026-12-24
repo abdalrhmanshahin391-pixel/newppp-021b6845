@@ -4,6 +4,8 @@ export type GroqRequestStatus = {
   /** The plan the allowance comes from ("admin" for admins). */
   plan?: string;
   used: number | null;
+  /** The same in thousandths of a request. */
+  usedMilli?: number | null;
   /** null: no cap. */
   limit: number | null;
   /** Left of this month's own requests. */
@@ -16,7 +18,37 @@ export type GroqRequestStatus = {
   /** "YYYY-MM", Amman time. */
   period: string;
   resetsAt: string | null;
+  /**
+   * Only in an admin's test of 500 requests (20261224100000_emith_admin_test.sql): the run so far.
+   * `unlimited` is false then and `plan` stays "admin".
+   */
+  test?: EmithTestReport | null;
 };
+
+/** An admin's test so far, as the database counted it. */
+export type EmithTestReport = {
+  /** Answers that arrived. */
+  answers: number;
+  /** What the model really cost in this run, in dollars (failed answers too). */
+  costUsd: number;
+  /** The last finished answer; null before the first. */
+  last: {
+    tool: string;
+    /** false: it failed, so nothing was taken. */
+    delivered: boolean;
+    /** What it took, in thousandths of a request. */
+    takenMilli: number;
+    costUsd: number | null;
+    at: string | null;
+  } | null;
+};
+
+/** The account is an admin's: without a limit, or in a test of 500 requests. */
+export function isAdminStatus(
+  status: { unlimited?: unknown; plan?: unknown } | null | undefined,
+): boolean {
+  return Boolean(status?.unlimited) || status?.plan === "admin";
+}
 
 /** What the learner reads when a request is turned away because their requests are used up. */
 export const GROQ_REQUESTS_USED_TEXT =

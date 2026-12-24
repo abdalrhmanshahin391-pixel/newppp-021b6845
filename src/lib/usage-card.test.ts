@@ -3,9 +3,11 @@ import assert from "node:assert/strict";
 import {
   allowanceWords,
   chipView,
+  costWords,
   meter,
   money,
   perWords,
+  requestsWords,
   startingPrice,
   timeWords,
 } from "./usage-card.ts";
@@ -74,4 +76,30 @@ test("plans start at the cheapest monthly plan", () => {
     "$17",
   );
   assert.equal(startingPrice([]), null);
+});
+
+test("an admin's test of 500 requests shows on the chip; without it, no limit", () => {
+  const admin = { ...base, admin: true, hasCalls: true, callSeconds: null };
+  assert.equal(chipView({ ...admin, emithLeft: null }).text, "∞");
+  assert.deepEqual(chipView({ ...admin, emithLeft: 499.5 }), {
+    icon: "emith",
+    text: "499.5",
+    level: "ok",
+  });
+  assert.deepEqual(chipView({ ...admin, emithLeft: 0, emithLevel: "out" }), {
+    icon: "emith",
+    text: "0",
+    level: "out",
+  });
+});
+
+test("what a request took and cost, as they are", () => {
+  assert.equal(requestsWords(477), "0.477");
+  assert.equal(requestsWords(3675), "3.675");
+  assert.equal(requestsWords(12000), "12");
+  assert.equal(requestsWords(0), "0");
+  assert.equal(costWords(0.00047693), "$0.00048");
+  assert.equal(costWords(0.0123), "$0.012");
+  assert.equal(costWords(1.2), "$1.20");
+  assert.equal(costWords(0), "$0");
 });

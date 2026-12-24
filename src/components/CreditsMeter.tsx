@@ -6,6 +6,8 @@ import { useGroqRequests } from "@/hooks/useGroqRequests";
 import { useCallTimeTopUp, useEmithTopUp, useStartingPrice } from "@/hooks/useUsageOffers";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { usePlan } from "@/hooks/usePlan";
+import { useEmithAdminTest } from "@/hooks/useEmithAdminTest";
+import { AdminEmithReport, AdminEmithSwitch } from "@/components/AdminEmithTest";
 import { useDismiss } from "@/components/header/useDismiss";
 import { MenuPanel, useInMenuGroup, useMenuTrigger } from "@/components/header/MenuGroup";
 import { boughtLeft, groqRequestLevel, totalLeft } from "@/lib/groq-requests";
@@ -30,6 +32,8 @@ const EMITH_WAVE = "/media/home/emith/emith-wave.webp";
  * the call time left, the Emith requests left on a plan without calls, or "Plan". Top-up buttons
  * show only to learners who may buy them (the server decides, see useUsageOffers); a free plan gets
  * an invitation to the plans instead. `inline` shows the card in the flow (the phone menu).
+ * An admin also has a button beside the chip: no limit, or a test of 500 Emith requests (Dec 24
+ * 2026); the chip then counts those and the card says what the last request took and cost.
  */
 export function CreditsMeter({
   open: controlled,
@@ -48,6 +52,7 @@ export function CreditsMeter({
   const requests = useGroqRequests();
   const emithTopUp = useEmithTopUp();
   const timeTopUp = useCallTimeTopUp();
+  const adminTest = useEmithAdminTest(ar);
   const [own, setOwn] = useState(false);
   const open = controlled ?? own;
   const setOpen = useCallback(
@@ -127,7 +132,7 @@ export function CreditsMeter({
           `مكالمات ${allowanceWords(talkSeconds, row?.free_talk_period, "ar")}`,
         )
       : null,
-    capped && status.limit! > 0
+    capped && !status.test && status.limit! > 0
       ? tr(
           `${number(status.limit!)} Emith requests a month`,
           `${number(status.limit!)} طلب Emith بالشهر`,
@@ -187,7 +192,15 @@ export function CreditsMeter({
               : tr(`Renews ${date(status.resetsAt)}`, `بتتجدد ${date(status.resetsAt)}`)
             : null,
         ]}
-      />
+      >
+        {admin && status.test && (
+          <AdminEmithReport
+            report={status.test}
+            usedMilli={Number(status.usedMilli ?? 0) || 0}
+            lang={lang}
+          />
+        )}
+      </Meter>
     ) : null;
 
   const canAdd = Boolean(emithTopUp.href || timeTopUp.href);
@@ -228,7 +241,11 @@ export function CreditsMeter({
         <div className="min-w-0">
           <p className="uz-usage-kicker">{admin ? tr("Admin", "أدمن") : tr("Your plan", "خطتك")}</p>
           <p className="uz-usage-plan">
-            {admin ? tr("Everything open", "كل إشي مفتوح") : plan.planName}
+            {!admin
+              ? plan.planName
+              : status?.test
+                ? tr("Testing with 500", "تجربة بـ500 طلب")
+                : tr("Everything open", "كل إشي مفتوح")}
           </p>
         </div>
       </div>
@@ -298,20 +315,23 @@ export function CreditsMeter({
   if (inline) {
     return (
       <div ref={box}>
-        <button
-          type="button"
-          data-rh-trigger
-          onClick={() => setOpen(!open)}
-          aria-expanded={open}
-          aria-controls={panelId}
-          className="rh-item uz-usage-row"
-        >
-          {chipIcon}
-          {admin ? tr("Admin", "أدمن") : plan.planName}
-          <span dir="auto" className="rh-item-dim">
-            · {chip.text}
-          </span>
-        </button>
+        <div className="uz-usage-line">
+          <button
+            type="button"
+            data-rh-trigger
+            onClick={() => setOpen(!open)}
+            aria-expanded={open}
+            aria-controls={panelId}
+            className="rh-item uz-usage-row"
+          >
+            {chipIcon}
+            {admin ? tr("Admin", "أدمن") : plan.planName}
+            <span dir="auto" className="rh-item-dim">
+              · {chip.text}
+            </span>
+          </button>
+          <AdminEmithSwitch test={adminTest} lang={lang} />
+        </div>
         {open && (
           <div id={panelId} className="uz-usage-inline" aria-label={label}>
             {body}
@@ -322,7 +342,7 @@ export function CreditsMeter({
   }
 
   return (
-    <div className="relative" ref={box}>
+    <div className="uz-usage-line relative" ref={box}>
       <button
         ref={trigger.ref}
         type="button"
@@ -341,6 +361,7 @@ export function CreditsMeter({
           {chip.text}
         </span>
       </button>
+      <AdminEmithSwitch test={adminTest} lang={lang} />
       <MenuPanel
         id="credits"
         open={open}
@@ -372,7 +393,7 @@ function EmithFace({ size, className }: { size: number; className: string }) {
   );
 }
 
-/** One meter: what it counts, the big number, how full, and one line on extras and refills. */
+/** One meter: what it counts, the big number, how full, one line on extras and refills, and more. */
 function Meter({
   icon,
   label,
@@ -382,6 +403,7 @@ function Meter({
   big,
   of,
   notes,
+  children,
 }: {
   icon: ReactNode;
   label: string;
@@ -391,6 +413,7 @@ function Meter({
   big: string;
   of: string | null;
   notes: (string | null)[];
+  children?: ReactNode;
 }) {
   const shown = notes.filter(Boolean) as string[];
   const percent = Math.round(Math.max(0, Math.min(1, share)) * 100);
@@ -420,6 +443,7 @@ function Meter({
           {shown.join(" · ")}
         </p>
       )}
+      {children}
     </section>
   );
 }

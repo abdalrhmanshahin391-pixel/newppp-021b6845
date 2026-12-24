@@ -92,7 +92,7 @@ export const readEmithUsage = createServerFn({ method: "POST" })
       context.supabase
         .from("emith_calls")
         .select(
-          "created_at, tool, status, unlimited, input_tokens, output_tokens, reasoning_tokens, cost_usd, charged_milli",
+          "created_at, tool, status, unlimited, period, input_tokens, output_tokens, reasoning_tokens, cost_usd, charged_milli",
         )
         .order("created_at", { ascending: false })
         .limit(40),
@@ -121,7 +121,8 @@ export const readEmithUsage = createServerFn({ method: "POST" })
       at: String(r.created_at),
       tool: String(r.tool),
       status: r.status,
-      admin: !!r.unlimited,
+      // An admin's answer: without a limit, or in their test of 500 requests.
+      admin: !!r.unlimited || String(r.period).startsWith("test-"),
       inputTokens: numOrNull(r.input_tokens),
       outputTokens: numOrNull(r.output_tokens),
       reasoningTokens: numOrNull(r.reasoning_tokens),
