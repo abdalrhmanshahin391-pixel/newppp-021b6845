@@ -30,7 +30,8 @@ export const Route = createFileRoute("/checkout/")({
     time: typeof s.time === "string" && /^[a-z0-9_]{3,40}$/.test(s.time) ? s.time : "",
     // One of Uzywa's own books (book_products), bought once.
     book: typeof s.book === "string" && /^[a-z0-9_]{3,40}$/.test(s.book) ? s.book : "",
-    // Steps of the top-up (250 requests, or an hour of calls, each); kept inside the pack's range.
+    // Hours of extra call time, kept inside the pack's range. Emith packs are bought one at a time;
+    // an old Emith link (250 requests a step) still opens on the pack nearest to what it asked for.
     qty: Math.min(100, Math.max(1, Math.floor(Number(s.qty)) || 1)),
     billing: s.billing === "yearly" || s.billing === "once" ? s.billing : "three_months",
   }),

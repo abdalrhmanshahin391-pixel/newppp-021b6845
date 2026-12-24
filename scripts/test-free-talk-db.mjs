@@ -675,6 +675,65 @@ try {
   await denied(packSteps(424, "txn_steps_4", 21), "emith_pack_bad_quantity");
   await denied(packSteps(424, "txn_steps_5", 0), "emith_pack_bad_quantity");
   await expect(emithStatus(424, "bought"), "6250");
+  // Four cheaper packs (20261224110000_emith_top_up_packs.sql): one pack a purchase, 2,000 at most.
+  await exec(
+    "alter table public.emith_packs add column if not exists dodo_product_test text, add column if not exists dodo_product_live text",
+  );
+  await exec("update public.emith_packs set dodo_product_test='pdt_old' where slug='emith_250'");
+  const packs = await readFile(
+    new URL("../supabase/migrations/20261224110000_emith_top_up_packs.sql", import.meta.url),
+    "utf8",
+  );
+  await db.exec(packs);
+  await db.exec(packs);
+  checks++;
+  await expect(
+    "select string_agg(requests || ':' || price_cents || ':' || max_quantity, ' ' order by sort) from public.emith_packs where active",
+    "250:200:1 500:300:1 1000:500:1 2000:800:1",
+  );
+  // The old pack is off sale with its price and Dodo product as they were; the new ones have none.
+  await expect(
+    "select active || ':' || price_cents || ':' || dodo_product_test from public.emith_packs where slug='emith_250'",
+    "false:300:pdt_old",
+  );
+  await expect(
+    "select count(*)::int from public.emith_packs where active and (dodo_product_test is not null or dodo_product_live is not null)",
+    0,
+  );
+  // What was bought before stays; a payment already on its way for the old pack still counts.
+  await expect(emithStatus(424, "bought"), "6250");
+  await expect(packSteps(424, "txn_old_late", 4), "7250");
+  await expect(packSteps(424, "txn_old_late", 4, "granted"), "false");
+  const newPack = (u, size, tx, quantity = 1, field = "bought", env = "live") =>
+    `select public.emith_pack_grant('${id(u)}','emith_pack_${size}','${tx}','${env}',${quantity})->>'${field}'`;
+  await exec(`insert into auth.users values('${id(425)}',now())`);
+  // Each pack adds exactly its requests, once per payment.
+  await expect(newPack(425, 250, "txn_p_250"), "250");
+  await expect(newPack(425, 500, "txn_p_500"), "750");
+  await expect(newPack(425, 1000, "txn_p_1000"), "1750");
+  await expect(newPack(425, 2000, "txn_p_2000"), "3750");
+  await expect(newPack(425, 2000, "txn_p_2000", 1, "granted"), "false");
+  await expect(emithStatus(425, "bought"), "3750");
+  // The limit is one purchase's, not the learner's: the next one adds as much again.
+  await expect(newPack(425, 2000, "txn_p_2000_b"), "5750");
+  await expect(newPack(425, 2000, "txn_p_2000_c"), "7750");
+  await denied(newPack(425, 2000, "txn_p_two", 2), "emith_pack_bad_quantity");
+  await denied(newPack(425, 250, "txn_p_nine", 9), "emith_pack_bad_quantity");
+  await expect(newPack(425, 2000, "txn_p_test", 1, "bought", "sandbox"), "7750");
+  // Nothing over 2,000 in one purchase can be put on sale.
+  await denied(
+    "update public.emith_packs set max_quantity=2 where slug='emith_pack_2000'",
+    "emith_packs_one_purchase_check",
+  );
+  await denied(
+    "update public.emith_packs set active=true where slug='emith_250'",
+    "emith_packs_one_purchase_check",
+  );
+  // A price the owner changes later is not put back by running the file again.
+  await exec("update public.emith_packs set price_cents=900 where slug='emith_pack_2000'");
+  await db.exec(packs);
+  await expect("select price_cents from public.emith_packs where slug='emith_pack_2000'", 900);
+  await exec("update public.emith_packs set price_cents=800 where slug='emith_pack_2000'");
   // Who may call what: all of it is the server's.
   await expect(
     `select not has_function_privilege('authenticated','public.emith_board_take(uuid, text, integer)','EXECUTE') and not has_function_privilege('authenticated','public.emith_pack_grant(uuid, text, text, text, integer)','EXECUTE') and not has_function_privilege('anon','public.emith_pack_grant(uuid, text, text, text, integer)','EXECUTE') and not has_function_privilege('authenticated','public.emith_bought_left(uuid)','EXECUTE') and not has_table_privilege('authenticated','public.emith_pack_purchases','SELECT') and not has_table_privilege('anon','public.emith_packs','SELECT')`,

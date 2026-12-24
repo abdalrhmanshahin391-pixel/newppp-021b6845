@@ -354,11 +354,12 @@ function PlanAllowances({
 function EmithTopUpRow({ lang }: { lang: SettingsLang }) {
   const requests = useGroqRequests();
   // Whether this learner may buy one is the server's answer (a paid plan or an admin).
-  const { pack, canBuy: paid } = useEmithTopUp();
+  const { pack, packs, canBuy: paid } = useEmithTopUp();
   const r = requests.data;
   if (!pack || !r || r.unlimited || r.limit === null || r.left === null) return null;
   const format = (n: number) => n.toLocaleString(lang === "ar" ? "ar-JO" : "en-US");
-  const price = packPrice(pack);
+  const list = (en: boolean) =>
+    packs.map((p) => `${format(p.requests)} ${en ? "for " : "بـ"}${packPrice(p)}`);
   const level = groqRequestLevel(r);
   const bought = boughtLeft(r);
   return (
@@ -366,8 +367,8 @@ function EmithTopUpRow({ lang }: { lang: SettingsLang }) {
       label={t(lang, "Emith top-up", "شحن طلبات Emith")}
       hint={t(
         lang,
-        `${price} for every ${format(pack.requests)} Emith requests, as many as you need and as often as you like. Used after your monthly ones; they don't expire while you're subscribed.`,
-        `كل ${format(pack.requests)} طلب Emith بـ${price}، قد ما بدك وكل ما بدك. بتنصرف بعد طلبات الشهر وما بتنتهي طول ما اشتراكك شغال.`,
+        `Emith requests: ${list(true).join(", ")}. Pick one, and buy again as often as you like. Used after your monthly ones; they don't expire while you're subscribed.`,
+        `طلبات Emith: ${list(false).join("، ")}. اختار وحدة، وارجع اشحن كل ما بدك. بتنصرف بعد طلبات الشهر وما بتنتهي طول ما اشتراكك شغال.`,
       )}
     >
       <p>

@@ -287,8 +287,9 @@ async function syncPlanToDodo(plan: AdminPlan, env: Env): Promise<SyncResult> {
 }
 
 /**
- * An Emith top-up (emith_packs) as a one-time Dodo product: one step of the pack (the webhook
- * grants requests times the quantity bought). Creates the product when missing, keeps its name and
+ * An Emith top-up (emith_packs) as a one-time Dodo product: one pack (the webhook grants its
+ * requests times the quantity bought). A pack that is switched off keeps its product and price
+ * untouched, so an old payment still means what it did. Creates the product when missing, keeps its name and
  * amount in step, and stores the id in the pack's column for the server's payment mode.
  */
 async function syncEmithPackToDodo(pack: Record<string, any>, env: Env): Promise<SyncResult> {
@@ -310,10 +311,10 @@ async function syncEmithPackToDodo(pack: Record<string, any>, env: Env): Promise
     label,
     savedId: productIdFor(pack, env),
     name: label,
-    description: `${pack.requests} Emith requests for every step, on top of a plan`,
+    description: `${pack.requests} Emith requests, on top of a plan`,
     price: oneTimePrice(pack),
     metadata: { packSlug: String(pack.slug) },
-    priceWords: `${amount(cents, String(pack.currency ?? "USD"))} a step`,
+    priceWords: `${amount(cents, String(pack.currency ?? "USD"))}, one-time`,
   });
 }
 
