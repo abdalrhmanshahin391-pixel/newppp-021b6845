@@ -71,7 +71,7 @@ export function EmithLibraryFilm() {
       ([entry]) => {
         if (!entry.isIntersecting) return;
         near.disconnect();
-        start().catch(() => undefined);
+        start().catch((e) => console.log("FILM", String(e), e?.stack));
       },
       { rootMargin: "900px 0px" },
     );
