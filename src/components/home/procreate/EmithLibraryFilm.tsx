@@ -56,10 +56,10 @@ export function EmithLibraryFilm() {
         paint(film.scene(Math.max(0, clock - COME_IN), seed, Math.min(1, clock / COME_IN)));
       };
       watch = new IntersectionObserver(
-        ([entry]) => {
+        (entries) => {
           cancelAnimationFrame(request);
           last = 0;
-          if (entry.isIntersecting) request = requestAnimationFrame(tick);
+          if (entries[entries.length - 1].isIntersecting) request = requestAnimationFrame(tick);
         },
         { threshold: 0.25 },
       );
@@ -68,8 +68,8 @@ export function EmithLibraryFilm() {
 
     // If the drawing can't be fetched, the library is just its words and its books.
     const near = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) return;
+      (entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
         near.disconnect();
         start().catch(() => undefined);
       },
