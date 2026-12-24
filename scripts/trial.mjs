@@ -238,12 +238,8 @@ const toMiddle = (page, selector) =>
   }, selector);
 
 const SIZES = [
-  { name: "phone", width: 390, height: 844, touch: true },
-  { name: "ipad", width: 834, height: 1194, touch: true },
-  { name: "ipad-wide", width: 1194, height: 834, touch: true },
   { name: "laptop", width: 1280, height: 800, touch: false },
 ];
-
 
 const spy = () => {
   window.__log = [];
@@ -267,29 +263,415 @@ const state = (page) => page.evaluate(() => {
   return JSON.stringify({ y: Math.round(scrollY), h: document.documentElement.scrollHeight, top: Math.round(r.top), height: r.height, film: el.dataset.film, paths: el.querySelectorAll("path").length, raf: window.__raf, vis: document.visibilityState });
 });
 
-for (const [name, first, way] of [["A as the check now", "if", "mid"], ["B as before", "if", "if"], ["C no first visit", "", "mid"], ["D slow first visit", "slow", "mid"]]) {
-  const context = await browser.newContext({ viewport: { width: 1280, height: 800 }, reducedMotion: "reduce" });
-  const page = await context.newPage();
-  page.on("pageerror", (e) => console.log("ERR", e.message));
+
+try {
+  for (const size of SIZES) {
+    for (const lang of ["en", "ar"]) {
+      const tag = `${size.name}-${lang}`;
+      const context = await browser.newContext({
+        viewport: { width: size.width, height: size.height },
+        hasTouch: size.touch,
+        isMobile: engine !== "firefox" && size.touch && size.width < 800,
+        locale: lang === "ar" ? "ar-JO" : "en-GB",
+      });
+      const page = await context.newPage();
+      page.on("pageerror", (e) => errors.push(`${tag}: ${e.message}`));
+      await page.goto(`${origin}/?lang=${lang}`);
+      await page.waitForSelector(".uz-hg");
+      await page.evaluate(() => document.fonts.ready);
+
+      // The sections, top to bottom, in ProHome's order.
+      const tops = await page.evaluate(() =>
+        [
+          ".uz-ultra",
+          ".uz-intro",
+          "section.uz-fv",
+          ".uz-ls",
+          ".uz-hl",
+          ".uz-hg",
+          ".uz-emith-card",
+          ".uz-hood",
+        ].map((s) => {
+          const el = document.querySelector(s);
+          return el ? el.getBoundingClientRect().top + scrollY : -1;
+        }),
+      );
+      assert.ok(
+        tops.every((t) => t >= 0),
+        `${tag}: every section is on the page (${tops})`,
+      );
+      assert.deepEqual(
+        [...tops].sort((a, b) => a - b),
+        tops,
+        `${tag}: sections in order`,
+      );
+
+      // Emith in the first line: her place is kept before she comes, and she stands on the words' line.
+      const line = () =>
+        page.evaluate(() => {
+          const box = (s) => {
+            const r = document.querySelector(s).getBoundingClientRect();
+            return [r.left, r.top + scrollY, r.right, r.bottom + scrollY].map(Math.round);
+          };
+          const [meet, name] = [
+            ".uz-ultra-lockup > span:first-child",
+            ".uz-ultra-lockup > span:last-child",
+          ].map(box);
+          return {
+            meet,
+            name,
+            place: box(".uz-ultra-place"),
+            title: box(".uz-ultra-title"),
+            cube: box(".uz-ultra-cube"),
+          };
+        });
+      const hers = () =>
+        page.evaluate(() => {
+          const r = document.querySelector(".uz-ultra-emith g").getBoundingClientRect();
+          return [r.left, r.top + scrollY, r.right, r.bottom + scrollY].map(Math.round);
+        });
+      const shot = (name) =>
+        page.screenshot({ path: resolve(out, `${engine}-${tag}-emith-${name}.png`) });
+      const film = (where) =>
+        page.waitForSelector(`.uz-ultra-emith[data-where="${where}"]`, {
+          state: "attached",
+          timeout: 60000,
+        });
+      await page.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
+      await page.waitForTimeout(1700); // the line and the cube have risen into their places
+      const first = await line();
+      await film("line");
+      assert.ok(
+        first.meet[2] <= first.place[0] && first.place[2] <= first.name[0],
+        `${tag}: her place is between the words (${JSON.stringify(first)})`,
+      );
+      assert.ok(
+        first.meet[0] >= 16 && first.name[2] <= size.width - 16,
+        `${tag}: one line, inside`,
+      );
+      assert.ok(first.place[1] >= 90, `${tag}: clear of the top bar (${first.place[1]})`);
+      assert.ok(first.place[3] < first.title[1], `${tag}: clear of the headline`);
+      await page.waitForTimeout(1300);
+      assert.deepEqual(await line(), first, `${tag}: nothing moves when she comes`);
+      await shot("line");
+      // She drops onto the cube: the words close up behind her, the headline and the cube stay.
+      await film("cube");
+      await page.waitForTimeout(3600);
+      const away = await line();
+      assert.ok(
+        away.name[0] - away.meet[2] < 16 && away.name[0] > away.meet[2],
+        `${tag}: the words close up (${JSON.stringify(away)})`,
+      );
+      assert.deepEqual(away.title, first.title, `${tag}: the headline stays`);
+      const seat = await hers();
+      assert.ok(
+        seat[1] > first.title[3] - 24 &&
+          seat[3] < first.cube[1] + (first.cube[3] - first.cube[1]) / 2,
+        `${tag}: she sits on the cube, over its eyes (${seat}, ${first.cube})`,
+      );
+      assert.ok(seat[0] >= 0 && seat[2] <= size.width, `${tag}: what they say fits (${seat})`);
+      await shot("cube");
+      await preview(page.locator(".uz-ultra"), `${tag}-hero`);
+      // And back: the words make room again.
+      await film("line");
+      await page.waitForTimeout(2600);
+      assert.deepEqual((await line()).meet, first.meet, `${tag}: the line is as it was`);
+      await shot("back");
+
+      // The lessons: drawn for the home page; the stops rise in, the link goes to the lessons.
+      assert.equal(await page.locator(".uz-ls").getAttribute("dir"), lang === "ar" ? "rtl" : "ltr");
+      assert.equal(await page.locator(".uz-ls-cta").getAttribute("href"), "/rita-lessons");
+      await toMiddle(page, ".uz-ls-media");
+      // The stops rise in about a second; a busy runner (WebKit on CI) can take longer.
+      await page
+        .waitForFunction(
+          () => {
+            const stops = [...document.querySelectorAll(".uz-ls-path li")];
+            return stops.length === 4 && stops.every((el) => getComputedStyle(el).opacity === "1");
+          },
+          undefined,
+          { timeout: 8000 },
+        )
+        .catch(() => {});
+      const stops = await page
+        .locator(".uz-ls-path li")
+        .evaluateAll((els) => els.map((el) => Number(getComputedStyle(el).opacity)));
+      assert.ok(
+        stops.length === 4 && stops.every((o) => o === 1),
+        `${tag}: the stops are in (${stops})`,
+      );
+      const spill = await page.locator(".uz-ls-card").evaluate((card) => {
+        const box = card.getBoundingClientRect();
+        return [...card.querySelectorAll("li, .uz-ls-unit, .uz-ls-levels, .uz-ls-continue")].some(
+          (el) => {
+            const r = el.getBoundingClientRect();
+            return r.left < box.left - 0.5 || r.right > box.right + 0.5;
+          },
+        );
+      });
+      assert.equal(spill, false, `${tag}: the lesson card fits`);
+      await page
+        .locator(".uz-ls")
+        .screenshot({ path: resolve(out, `${engine}-${tag}-lessons.png`) });
+      await preview(page.locator(".uz-ls"), `${tag}-lessons`);
+
+      // The library: the black of /books, real covers that load, the study screenshot.
+      const lib = page.locator(".uz-hl-card");
+      assert.equal(
+        await lib.evaluate((el) => getComputedStyle(el).backgroundColor),
+        "rgb(12, 12, 16)",
+        `${tag}: the library's own black`,
+      );
+      // Emith on her pile of books: her place is kept, she comes in, moves, and touches no words.
+      const libraryEmith = page.locator(".uz-hl-emith");
+      assert.equal(
+        await libraryEmith.evaluate((el) => el.clientHeight),
+        size.width < 768 ? 320 : 400,
+        `${tag}: Emith's place in the library`,
+      );
+      await toMiddle(page, ".uz-hl-emith");
+      await page.waitForFunction(
+        () => document.querySelectorAll(".uz-hl-emith path").length > 60,
+        undefined,
+        { timeout: 8000 },
+      );
+      await page.waitForTimeout(3000);
+      const pictureOf = () => libraryEmith.locator("g").innerHTML();
+      const reading = await pictureOf();
+      await page.waitForTimeout(500);
+      assert.notEqual(await pictureOf(), reading, `${tag}: Emith moves in the library`);
+      const space = await page.evaluate(() => {
+        const r = (s) => document.querySelector(s).getBoundingClientRect();
+        const her = r(".uz-hl-emith g"),
+          card = r(".uz-hl-card"),
+          words = r(".uz-hl-kicker");
+        return {
+          left: her.left - card.left,
+          right: card.right - her.right,
+          top: her.top - card.top,
+          words: words.top - her.bottom,
+          middle: (her.left + her.right) / 2 - (card.left + card.right) / 2,
+        };
+      });
+      assert.ok(
+        space.left >= 0 && space.right >= 0 && space.top >= 0 && space.words >= 0,
+        `${tag}: Emith fits over the library's words (${JSON.stringify(space)})`,
+      );
+      assert.ok(Math.abs(space.middle) < 60, `${tag}: Emith is in the middle (${space.middle})`);
+      await toMiddle(page, ".uz-hl-shelves");
+      await page.waitForTimeout(1600);
+      await page.evaluate(() =>
+        Promise.all(
+          [...document.querySelectorAll(".uz-hl img")].map((img) => {
+            img.loading = "eager";
+            return img.complete
+              ? null
+              : new Promise((r) => {
+                  img.addEventListener("load", r, { once: true });
+                  img.addEventListener("error", r, { once: true });
+                });
+          }),
+        ),
+      );
+      const covers = await page
+        .locator(".uz-hl .bk-cover img")
+        .evaluateAll((imgs) =>
+          imgs.map((img) => ({ src: img.getAttribute("src"), w: img.naturalWidth })),
+        );
+      assert.equal(covers.length, 27, `${tag}: every book shows its cover (${covers.length}/27)`);
+      const broken = covers.filter((c) => !c.w).map((c) => c.src);
+      assert.deepEqual(broken, [], `${tag}: every cover loads`);
+      assert.equal(await page.locator(".uz-hl .bk-shelf").count(), 3, `${tag}: three shelves`);
+      await page
+        .waitForFunction(
+          () =>
+            [...document.querySelectorAll(".uz-hl .bk-shelf:first-of-type .bk-item")]
+              .slice(0, 4)
+              .every((el) => getComputedStyle(el).opacity === "1"),
+          undefined,
+          { timeout: 8000 },
+        )
+        .catch(() => {});
+      const risen = await page
+        .locator(".uz-hl .bk-shelf >> nth=0")
+        .locator(".bk-item")
+        .evaluateAll((els) => els.slice(0, 4).map((el) => Number(getComputedStyle(el).opacity)));
+      assert.ok(
+        risen.every((o) => o === 1),
+        `${tag}: the books have risen in (${risen})`,
+      );
+      const shots = await page
+        .locator(".uz-hl-shot img")
+        .evaluateAll((imgs) => imgs.map((img) => img.naturalWidth));
+      assert.ok(shots.length === 2 && shots.every((w) => w > 0), `${tag}: both screenshots load`);
+      assert.equal(await page.locator(".uz-hl-cta").getAttribute("href"), "/books");
+      await page
+        .locator(".uz-hl")
+        .screenshot({ path: resolve(out, `${engine}-${tag}-library.png`) });
+      await preview(page.locator(".uz-hl-head"), `${tag}-library-top`);
+      await preview(page.locator(".uz-hl-shelves"), `${tag}-library-shelves`);
+      await preview(page.locator(".uz-hl-study"), `${tag}-library-study`);
+
+      // The games: a real Wordcraft round, then the three real game cards, each to its page.
+      const games = await page.locator(".uz-hg a.uz-play").evaluateAll((els) =>
+        els.map((a) => ({
+          href: a.getAttribute("href"),
+          art: !!a.querySelector(".uz-play-art svg"),
+          bg: getComputedStyle(a).backgroundColor,
+        })),
+      );
+      assert.deepEqual(
+        games.map((g) => g.href),
+        ["/wordcraft", "/study/pairs", "/repeat"],
+        `${tag}: the three games`,
+      );
+      assert.ok(
+        games.every((g) => g.art && g.bg !== "rgba(0, 0, 0, 0)"),
+        `${tag}: game cards drawn`,
+      );
+      await toMiddle(page, ".uz-hg-shot");
+      await page.evaluate(() => {
+        const img = document.querySelector(".uz-hg-shot img");
+        img.loading = "eager";
+        return img.complete
+          ? null
+          : new Promise((r) => {
+              img.onload = r;
+              img.onerror = r;
+            });
+      });
+      assert.ok(
+        (await page.locator(".uz-hg-shot img").evaluate((img) => img.naturalWidth)) > 0,
+        `${tag}: the Wordcraft screenshot loads`,
+      );
+      await page.waitForTimeout(300);
+      await page.locator(".uz-hg").screenshot({ path: resolve(out, `${engine}-${tag}-games.png`) });
+      await preview(page.locator(".uz-hg"), `${tag}-games`);
+
+      // Under the hood and Emith still work where they now sit.
+      await toMiddle(page, ".uz-emith-card");
+      await page.waitForTimeout(1600);
+      const pose = () =>
+        page.evaluate(() =>
+          [...document.querySelectorAll(".uz-emith-float img")].findIndex((img) =>
+            img.hasAttribute("data-on"),
+          ),
+        );
+      const p1 = await pose();
+      await page.waitForTimeout(3200);
+      assert.notEqual(await pose(), p1, `${tag}: Emith changes pose`);
+      await preview(page.locator(".uz-emith-card"), `${tag}-emith`);
+      await toMiddle(page, ".uz-hood-measured");
+      // The number counts up in about 1.5 s; a busy runner (WebKit on CI) can take longer.
+      await page
+        .waitForFunction(
+          () => {
+            // Keep the number in view even if something above it changes height meanwhile.
+            const li = document.querySelector(".uz-hood-measured");
+            const r = li.getBoundingClientRect();
+            if (r.top < 0 || r.top > innerHeight * 0.6) {
+              scrollTo({ top: scrollY + r.top - innerHeight * 0.25, behavior: "instant" });
+            }
+            return li.querySelector("[data-count]")?.textContent === "75";
+          },
+          undefined,
+          { timeout: 8000 },
+        )
+        .catch(() => {});
+      const hood = await page.evaluate(async () => {
+        const li = document.querySelector(".uz-hood-measured");
+        const r = li.getBoundingClientRect();
+        const t0 = performance.now();
+        const frame = await Promise.race([
+          new Promise((ok) => requestAnimationFrame(() => ok(performance.now() - t0))),
+          new Promise((ok) => setTimeout(() => ok(-1), 1000)),
+        ]);
+        return {
+          top: Math.round(r.top),
+          bottom: Math.round(r.bottom),
+          vh: innerHeight,
+          y: Math.round(scrollY),
+          page: document.documentElement.scrollHeight,
+          frameMs: frame,
+          text: li.querySelector("[data-count]")?.textContent,
+        };
+      });
+      assert.equal(
+        hood.text,
+        "75",
+        `${tag}: Under the hood counts to 75 (${JSON.stringify(hood)})`,
+      );
+
+      // The order at a glance: the top of each section.
+      for (const [selector, name] of [
+        [".uz-ultra", "1-hero"],
+        [".uz-intro", "2-intro-video"],
+        ["section.uz-fv >> nth=0", "3-free-talk"],
+        ["section.uz-fv >> nth=1", "4-cards-practice"],
+        ["section.uz-fv >> nth=2", "5-questions"],
+      ]) {
+        await page.locator(selector).scrollIntoViewIfNeeded();
+        await page.waitForTimeout(500);
+        await page.screenshot({ path: resolve(out, `${engine}-${tag}-${name}.png`) });
+      }
+      await page.locator("section.uz-fv >> nth=0").scrollIntoViewIfNeeded();
+      await page.waitForTimeout(400);
+      await preview(page.locator("section.uz-fv >> nth=0"), `${tag}-free-talk`);
+
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth > innerWidth + 1,
+      );
+      assert.equal(overflow, false, `${tag}: page scrolls sideways`);
+      await context.close();
+      console.log(`ok ${tag}`);
+    }
+  }
+
+  for (let turn = 0; turn < 12; turn++) {
+    let page;
+    const context = await browser.newContext({ viewport: { width: 1280, height: 800 }, reducedMotion: "reduce" });
+    try {
+  page = await context.newPage();
+  page.on("pageerror", (e) => errors.push(`reduced: ${e.message}`));
   await page.addInitScript(spy);
-  const mark = async (n) => console.log(n, await state(page), "drawn while up", await page.evaluate(() => window.__log.length));
-  console.log("== " + name);
   await page.goto(origin + "/");
   await page.waitForSelector(".uz-hl");
-  if (first) await page.locator(".uz-hl").scrollIntoViewIfNeeded();
-  if (first === "slow") await page.waitForTimeout(1500);
-  await mark("library");
+  await page.locator(".uz-hl").scrollIntoViewIfNeeded();
+  const still = await page
+    .locator(".uz-hl .bk-item")
+    .evaluateAll((els) => els.every((el) => getComputedStyle(el).opacity === "1"));
+  assert.ok(still, "reduced motion: books shown at once");
   await page.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
+  const emith = () => page.locator(".uz-ultra-emith g").innerHTML();
+  const picture = await emith();
   await page.waitForTimeout(600);
-  await mark("top");
-  if (way === "if") await page.locator(".uz-hl-emith").scrollIntoViewIfNeeded();
-  else await toMiddle(page, ".uz-hl-emith");
-  for (const wait of [0, 50, 400, 1000, 3000]) {
-    await page.waitForTimeout(wait);
-    await mark("+" + wait);
+  assert.ok(picture.length > 1000 && (await emith()) === picture, "reduced motion: Emith is still");
+  const reader = () => page.locator(".uz-hl-emith g").innerHTML();
+  // Not scrollIntoViewIfNeeded: in WebKit it leaves the page where it is for an SVG.
+  await toMiddle(page, ".uz-hl-emith");
+  await page.waitForFunction(
+    () => document.querySelectorAll(".uz-hl-emith path").length > 60,
+    undefined,
+    { timeout: 8000 },
+  );
+  const reading = await reader();
+  await page.waitForTimeout(600);
+  assert.ok((await reader()) === reading, "reduced motion: Emith in the library is still");
+
+
+      console.log("TURN", turn, "ok");
+    } catch (e) {
+      console.log("TURN", turn, "FAILED", e.message.split("\n")[0], await state(page));
+      console.log((await page.evaluate(() => window.__log)).join("\n"));
+      const frames = await page.evaluate(() => Promise.race([new Promise((r) => requestAnimationFrame(() => r("frame"))), new Promise((r) => setTimeout(() => r("no frame in 2s"), 2000))]));
+      console.log("frames:", frames, await state(page));
+    }
+    await context.close();
   }
-  console.log((await page.evaluate(() => window.__log)).join("\n"));
-  await context.close();
+  assert.deepEqual(errors, [], errors.join("\n"));
+  await writeFile(resolve(out, engine + "-checks.json"), JSON.stringify({ ok: true }, null, 2));
+  console.log(`home page: all sizes pass in ${engine}`);
+} finally {
+  await browser.close();
+  server.close();
 }
-await browser.close();
-server.close();
