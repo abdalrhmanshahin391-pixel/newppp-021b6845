@@ -627,10 +627,16 @@ try {
   await page.waitForTimeout(600);
   assert.ok(picture.length > 1000 && (await emith()) === picture, "reduced motion: Emith is still");
   const reader = () => page.locator(".uz-hl-emith g").innerHTML();
-  // Not scrollIntoViewIfNeeded: in WebKit it leaves the page where it is for an SVG.
-  await toMiddle(page, ".uz-hl-emith");
+  // Keep her in view while she is drawn: right after the jumps above, a browser can drop the scroll.
   await page.waitForFunction(
-    () => document.querySelectorAll(".uz-hl-emith path").length > 60,
+    () => {
+      const el = document.querySelector(".uz-hl-emith");
+      const { top } = el.getBoundingClientRect();
+      if (top < 0 || top > innerHeight * 0.6) {
+        scrollTo({ top: scrollY + top - innerHeight * 0.25, behavior: "instant" });
+      }
+      return el.querySelectorAll("path").length > 60;
+    },
     undefined,
     { timeout: 8000 },
   );
