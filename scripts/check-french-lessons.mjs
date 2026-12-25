@@ -1,8 +1,8 @@
-// The French path, a words stop, an exercises stop and a study page, with the real pages and the real
-// course (scripts/build-french-course-sql.mjs), in a real browser at phone, iPad and laptop sizes, for
+// The French (or Spanish: COURSE=spanish) path, a words stop, an exercises stop and a study page, with the
+// real pages and the real course (scripts/build-<course>-course-sql.mjs), in a real browser at phone, iPad and laptop sizes, for
 // a learner who learns through Arabic and one who learns through English. No account, database or AI is
 // contacted: the course's rows are handed over the way the database gives them. Checks that each page
-// opens with its French, speaks the learner's language, marks a right and a wrong answer, and never
+// opens with its language, speaks the learner's language, marks a right and a wrong answer, and never
 // scrolls sideways. PRINT_PREVIEW=1 prints small JPEG copies into the log.
 //   node scripts/check-french-lessons.mjs [level] [unit]
 import assert from "node:assert/strict";
@@ -11,10 +11,23 @@ import { createServer } from "node:http";
 import { extname, resolve } from "node:path";
 import { build } from "esbuild";
 import { compile } from "@tailwindcss/node";
-import { LEVELS, buildLevel } from "./build-french-course-sql.mjs";
+
+const COURSES = {
+  french: { code: "fr", name_en: "French", name_native: "Français", name_ar: "الفرنسية", sort: 30 },
+  spanish: {
+    code: "es",
+    name_en: "Spanish",
+    name_native: "Español",
+    name_ar: "الإسبانية",
+    sort: 40,
+  },
+};
+const courseName = process.env.COURSE || "french";
+const LANGUAGE = COURSES[courseName];
+const { LEVELS, buildLevel } = await import(`./build-${courseName}-course-sql.mjs`);
 
 const root = process.cwd();
-const out = resolve(root, "output/french-lessons");
+const out = resolve(root, `output/${courseName}-lessons`);
 await mkdir(out, { recursive: true });
 const level = process.argv[2] || "a1";
 const unit = Number(process.argv[3] || LEVELS[level].units[0]);
@@ -28,9 +41,15 @@ const find = (part) => {
 };
 const words = find("W1");
 const quiz = find("T1");
-const guide = course.guides.find((item) => item.code.toUpperCase().endsWith(`${code}-G1`));
-assert.ok(guide, `${code}-G1 page`);
-const lessonRow = course.lessons.find(({ lesson }) => lesson.title.startsWith(`${code}-G1`)).lesson;
+// The grammar page; a unit without grammar (Spanish 1) shows its second speaking lesson.
+const pageCode = ["G1", "S2"].find((part) =>
+  course.guides.some((item) => item.code.toUpperCase() === `${code}-${part}`),
+);
+const guide = course.guides.find((item) => item.code.toUpperCase() === `${code}-${pageCode}`);
+assert.ok(guide, `${code} study page`);
+const lessonRow = course.lessons.find(({ lesson }) =>
+  lesson.title.startsWith(`${code}-${pageCode} `),
+).lesson;
 const path = {
   items: course.layout
     .map((row, i) => ({ row, i }))
@@ -72,8 +91,8 @@ const path = {
     }),
 };
 const DATA = {
-  words: { row: { title: words.title, language: "fr" }, content: words },
-  quiz: { row: { title: quiz.title, language: "fr" }, content: quiz },
+  words: { row: { title: words.title, language: LANGUAGE.code }, content: words },
+  quiz: { row: { title: quiz.title, language: LANGUAGE.code }, content: quiz },
   path,
   study: {
     lesson: {
@@ -81,7 +100,7 @@ const DATA = {
       title: lessonRow.title,
       title_ar: lessonRow.title_ar,
       topic: lessonRow.topic,
-      language: "fr",
+      language: LANGUAGE.code,
       objectives: [],
     },
     guide: {
@@ -112,7 +131,7 @@ export const supabase={from:chain,
   "@/integrations/supabase/lazy": `import {supabase} from '@/integrations/supabase/legacy-client';export const getLegacySupabase=async()=>supabase;export const getSupabase=async()=>supabase;export const preloadSupabase=()=>{};`,
   "@/hooks/useServiceAccess": `export const useServiceAccess=()=>({loading:false,locked:false,data:null});`,
   "@/hooks/useLearningLanguage": `
-const FR={code:'fr',name_en:'French',name_native:'Français',name_ar:'الفرنسية',direction:'ltr',speech_code:'fr',flag_country:'fr',voice_enabled:false,enabled:true,sort:30};
+const FR=${JSON.stringify({ ...LANGUAGE, direction: "ltr", speech_code: LANGUAGE.code, flag_country: LANGUAGE.code, voice_enabled: false, enabled: true })};
 export const LANGUAGES_QUERY_KEY=['learning-languages'];export const VOICE_SESSION_ERROR='voice-session-active';
 export const useLanguageRegistry=()=>({all:[FR],enabled:[FR],fromDb:true,isLoading:false,refetch(){}});
 export const useLearningLanguage=()=>({language:FR,languages:[FR],pending:false,ready:true,needsChoice:false,setLanguage:async()=>({})});`,
@@ -132,14 +151,14 @@ import {StudyPage} from '@/components/rita-study/StudyPage';
 import {PathWordsPage} from '@/components/rita-lessons/words-page/PathWordsPage';
 import {PathQuizPage} from '@/components/rita-lessons/quiz-page/PathQuizPage';
 import {LessonPathView} from '@/components/rita-lessons/LessonPathView';
-setLanguageScope({active:'fr',legacy:'en'});
+setLanguageScope({active:'${LANGUAGE.code}',legacy:'en'});
 i18n.use(initReactI18next).init({lng:window.__lang,fallbackLng:'en',resources:{ar:{translation:{}},en:{translation:{}}},interpolation:{escapeValue:false}});
 const d=window.__data;
 const PAGES={
  words:()=><PathWordsPage itemId="stop"/>,
  quiz:()=><PathQuizPage itemId="stop"/>,
  study:()=><StudyPage data={d}/>,
- path:()=><LessonPathView lessons={d.lessons} items={d.items} reviews={[]} error="" isAdmin={false} language="fr" onOpenLesson={()=>{}} onReload={async()=>{}} onLevelChange={()=>{}}/>,
+ path:()=><LessonPathView lessons={d.lessons} items={d.items} reviews={[]} error="" isAdmin={false} language="${LANGUAGE.code}" onOpenLesson={()=>{}} onReload={async()=>{}} onLevelChange={()=>{}}/>,
 };
 const Page=PAGES[window.__kind];
 const r=createRootRoute({component:()=><Outlet/>,notFoundComponent:()=><p>left the page</p>});
@@ -387,7 +406,8 @@ const LOOKS = {
     const frame = page.frameLocator("iframe");
     await frame.locator("[data-seg]").first().waitFor({ timeout: 12000 });
     const text = await frame.locator("body").innerText();
-    if (lang === "en") assert.doesNotMatch(text, ARABIC, `${tag}: only French and English`);
+    if (lang === "en")
+      assert.doesNotMatch(text, ARABIC, `${tag}: only ${LANGUAGE.name_en} and English`);
     else assert.match(text, ARABIC, tag);
     await page.waitForTimeout(900);
     // Beside the guide (laptop), an Arabic name's words run from right to left.
@@ -417,4 +437,4 @@ if (failures.length) {
   console.error(failures.join("\n\n"));
   process.exit(1);
 }
-console.log(`French lessons ${code}: ${checks} checks passed (${engine}).`);
+console.log(`${LANGUAGE.name_en} lessons ${code}: ${checks} checks passed (${engine}).`);

@@ -14,6 +14,7 @@ import {
   resolveSelection,
 } from "./study-resolve";
 import { checkReplyQuote } from "./reply-quote";
+import { COURSE_LANGUAGES } from "@/lib/course-language";
 import { SHEET_MARKER } from "@/lib/rita-sheet";
 import { ASSISTANT_IDENTITY_PROMPT } from "@/lib/brand";
 import {
@@ -121,9 +122,9 @@ async function takeQuota(
   return null;
 }
 
-/** The helpers' instructions take their examples from German; a French lesson says so up front. */
-const FRENCH_LESSON_NOTE =
-  "The language being learned in this lesson is French: where the instructions say German, read French.";
+/** The helpers' instructions take their examples from German; another language's lesson says so up front. */
+const lessonNote = (name: string) =>
+  `The language being learned in this lesson is ${name}: where the instructions say German, read ${name}.`;
 
 /** What to select instead, for an action that suits only some selections. */
 const WRONG_KIND: Partial<Record<StudyAction, string>> = {
@@ -178,15 +179,15 @@ export async function resolveRequest(
       } as const,
     };
 
-  if (lesson.language === "fr") resolved.context = `${FRENCH_LESSON_NOTE}\n${resolved.context}`;
+  const course = lesson.language ? COURSE_LANGUAGES[lesson.language] : null;
+  if (course) resolved.context = `${lessonNote(course.name)}\n${resolved.context}`;
 
   const wrongKind = WRONG_KIND[data.action];
   if (wrongKind && !availableActions(resolved.kind).includes(data.action)) {
     const written = say(ui, WRONG_KIND_EN[data.action] ?? wrongKind, wrongKind);
-    const message =
-      lesson.language === "fr"
-        ? written.replace("بالألماني", "بالفرنسي").replace("German", "French")
-        : written;
+    const message = course
+      ? written.replace("بالألماني", course.inArabic).replace("German", course.name)
+      : written;
     return { result: { ok: false, code: "selection", message } as const };
   }
 

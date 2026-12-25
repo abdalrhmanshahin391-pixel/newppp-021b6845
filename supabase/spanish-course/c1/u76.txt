@@ -1,0 +1,214 @@
+@unit 76 | التعليم ونقل المعرفة | Teaching and passing on knowledge
+
+@words W1 | فن التعليم | The art of teaching
+el docente | المعلّم، عضو هيئة التدريس | teacher, educator | Un buen docente pregunta más que explica. | المعلّم الجيد يسأل أكثر مما يشرح. | A good teacher asks more than he explains. | 👩‍🏫
+la pedagogía | علم التربية | pedagogy | La pedagogía empieza por escuchar al niño. | يبدأ علم التربية بالإصغاء إلى الطفل. | Pedagogy begins with listening to the child. | 🧒
+el temario | محتوى المقرر | syllabus | No nos dio tiempo a acabar el temario. | لم يكفِنا الوقت لإنهاء محتوى المقرر. | We didn't have time to finish the syllabus. | 📑
+la clase magistral | المحاضرة التقليدية | formal lecture | La clase magistral no ha muerto. | لم تمت المحاضرة التقليدية. | The formal lecture is not dead. | 🏛️
+la evaluación continua | التقييم المستمر | continuous assessment | La evaluación continua premia la constancia. | التقييم المستمر يكافئ المثابرة. | Continuous assessment rewards steady work. | 📊
+las clases de refuerzo | دروس التقوية | remedial classes | Las clases de refuerzo son los martes. | دروس التقوية أيام الثلاثاء. | Remedial classes are on Tuesdays. | 💪
+la tutoría | ساعة الإرشاد مع المعلّم | tutorial | Pidió una tutoría para revisar el trabajo. | طلب ساعة إرشاد لمراجعة البحث. | He asked for a tutorial to go over the paper. | 🤝
+inculcar | يغرس (قيمة) | to instil | Quiso inculcar en sus hijos el amor a los libros. | أراد أن يغرس في أولاده حب الكتب. | He wanted to instil a love of books in his children. | 🌱
+asimilar | يستوعب | to absorb, to take in | Necesito tiempo para asimilar tanta teoría. | أحتاج إلى وقت لأستوعب كل هذه النظريات. | I need time to absorb so much theory. | 🧠
+memorístico | قائم على الحفظ | based on rote learning | El examen era puramente memorístico. | كان الامتحان قائمًا على الحفظ وحده. | The exam was purely a matter of rote learning. | 🦜
+lúdico | قائم على اللعب | playful, game-based | Propone un método lúdico para enseñar álgebra. | يقترح طريقة قائمة على اللعب لتعليم الجبر. | She suggests a game-based way to teach algebra. | 🎲
+ameno | ممتع وخفيف | enjoyable, engaging | El profesor logra que el latín resulte ameno. | ينجح المعلّم في جعل اللاتينية ممتعة. | The teacher manages to make Latin enjoyable. | 😊
+* Me {inculcaron} el respeto por la palabra dada. | غرسوا فيّ احترام الوعد. | They instilled in me respect for one's word.
+* Todavía no he {asimilado} la noticia. | لم أستوعب الخبر بعد. | I still haven't taken in the news.
+* Sus conferencias son {amenas} y rigurosas a la vez. | محاضراته ممتعة ودقيقة معًا. | His talks are engaging and rigorous at once.
+* Este año el {temario} incluye poesía andalusí. | يشمل المقرر هذا العام الشعر الأندلسي. | This year's syllabus includes Andalusi poetry.
+* Los {docentes} reclaman grupos más pequeños. | يطالب المعلّمون بصفوف أصغر. | Teachers are calling for smaller groups.
+* Aprender no es un ejercicio {memorístico}. | التعلّم ليس تمرينًا على الحفظ. | Learning is not an exercise in memorising.
+
+@lesson S1 | Debatir sobre la escuela | نناقش موضوع المدرسة | Debating school
+intro | الجميع كان تلميذًا، فللجميع رأي في المدرسة. نتعلّم أن نطرح السؤال بدقة وأن نقترح حلًا واقعيًا. | Everyone has been to school, so everyone has a view. We learn to frame the question precisely and suggest something realistic.
+sum | نطرح: ¿Hasta qué punto…? No basta con + مصدر. نقترح: Bastaría con que + imperfecto de subjuntivo. | Raise it: ¿Hasta qué punto…? No basta con + infinitive. Suggest: Bastaría con que + imperfect subjunctive.
+# Plantear el problema | طرح المشكلة | Framing the problem
+rule | سؤال يفتح النقاش: ¿Hasta qué punto es útil repetir curso? | A question that opens a debate: ¿Hasta qué punto es útil repetir curso?
+rule | لنقول إن شيئًا غير كافٍ: no basta con + مصدر: No basta con prohibir. | To say something isn't enough: no basta con + infinitive: No basta con prohibir.
+rule | لنقلب التوقّع: lejos de + مصدر: Lejos de ayudar, la nota asusta. | To turn an expectation around: lejos de + infinitive: Lejos de ayudar, la nota asusta.
+- hasta qué punto | إلى أي حد | to what extent
+- no basta con | لا يكفي أن | it isn't enough to
+- lejos de | بعيدًا عن أن، بدل أن | far from
+- dar por supuesto | يفترض مسبقًا | to take for granted
+- poner sobre la mesa | يطرح للنقاش | to put on the table
+> ¿Hasta qué punto puede la escuela sustituir a la familia? | إلى أي حد يمكن للمدرسة أن تحلّ محل العائلة؟ | To what extent can school replace the family?
+> Lejos de motivarlos, tantos deberes los agotan. | بدل أن تحفّزهم هذه الواجبات الكثيرة فإنها ترهقهم. | Far from motivating them, so much homework wears them out.
+? No basta ___ comprar ordenadores: hay que saber usarlos. | con / de / a | no basta con + مصدر. | no basta con + infinitive.
+? ¿Hasta qué ___ influye el barrio en las notas? | punto / parte / lugar | العبارة: hasta qué punto. | The phrase: hasta qué punto.
+? Lejos ___ mejorar, los resultados han caído. | de / a / por | lejos de + مصدر. | lejos de + infinitive.
+? Damos por ___ que todos tienen un escritorio en casa. | supuesto / suponer / suposición | العبارة: dar por supuesto. | The phrase: dar por supuesto.
+? La directora puso el tema sobre la ___ en la primera reunión. | mesa / silla / pared | العبارة: poner sobre la mesa. | The phrase: poner sobre la mesa.
+? Lejos de ___, el castigo los volvió más rebeldes. | calmarlos / calmándolos / calmados | بعد de يأتي المصدر. | After de comes the infinitive.
+# Proponer una salida | نقترح مخرجًا | Suggesting a way out
+rule | اقتراح متواضع: Bastaría con que los grupos fueran más pequeños. | A modest proposal: Bastaría con que los grupos fueran más pequeños.
+rule | استعجال: urge + مصدر: Urge formar a más maestros. | Urgency: urge + infinitive: Urge formar a más maestros.
+rule | de poco sirve + مصدر + si…: De poco sirve cambiar la ley si nadie la aplica. | de poco sirve + infinitive + si…: De poco sirve cambiar la ley si nadie la aplica.
+- bastaría con que | يكفي لو أن | it would be enough if
+- urge + infinitivo | من المُلحّ أن | there's an urgent need to
+- de poco sirve | لا فائدة تُذكر من | there's little point in
+- a largo plazo | على المدى الطويل | in the long term
+- predicar con el ejemplo | يعطي القدوة بأفعاله | to practise what you preach
+> Urge devolver al maestro el tiempo de leer. | من المُلحّ أن نعيد إلى المعلّم وقت القراءة. | We urgently need to give teachers back time to read.
+> Si pedimos silencio, prediquemos con el ejemplo. | إن طلبنا الصمت فلنكن القدوة. | If we ask for silence, let's set the example.
+? Bastaría con que cada alumno ___ un libro al mes. | leyera / lee / leerá | bastaría con que + imperfecto de subjuntivo. | bastaría con que + imperfect subjunctive.
+? ___ reparar el tejado antes de que lleguen las lluvias. | Urge / Urgen / Urgente | urge + مصدر: الفعل مفرد. | urge + infinitive: singular verb.
+? De poco ___ tener pantallas si no hay conexión. | sirve / sirva / sirven | مع المصدر الفعل مفرد: de poco sirve. | With an infinitive the verb is singular: de poco sirve.
+? Los frutos no se ven enseguida, sino a largo ___. | plazo / tiempo / camino | العبارة: a largo plazo. | The phrase: a largo plazo.
+? Si quieres que lean, predica con el ___: lee tú. | ejemplo / modelo / consejo | العبارة: predicar con el ejemplo. | The phrase: predicar con el ejemplo.
+? De poco sirve ___ la ley si nadie la respeta. | cambiar / cambiando / cambie | de poco sirve + مصدر. | de poco sirve + infinitive.
+
+@words W2 | المعرفة والثقافة | Knowledge and culture
+la sabiduría | الحكمة | wisdom | La sabiduría rara vez levanta la voz. | نادرًا ما ترفع الحكمة صوتها. | Wisdom rarely raises its voice. | 🦉
+la erudición | سعة الاطلاع | erudition | Su erudición asombraba a sus colegas. | سعة اطلاعه كانت تدهش زملاءه. | His erudition amazed his colleagues. | 📚
+el acervo | الرصيد الثقافي المتوارث | (cultural) heritage, store | Los refranes son parte del acervo popular. | الأمثال جزء من الرصيد الشعبي. | Proverbs are part of the popular heritage. | 🏺
+el bagaje | الزاد المعرفي | background, experience | Llegó con un bagaje cultural enorme. | وصل بزاد ثقافي هائل. | He arrived with an enormous cultural background. | 🎒
+la divulgación | تبسيط العلوم ونشرها | popularisation (of science) | Se dedica a la divulgación científica. | يعمل في تبسيط العلوم للناس. | She works in popular science. | 📡
+el discípulo | التلميذ (لدى معلّم كبير) | disciple, pupil | El discípulo acabó superando al maestro. | تفوّق التلميذ على أستاذه في النهاية. | The pupil ended up surpassing the master. | 🧎
+la ignorancia | الجهل | ignorance | La ignorancia suele ser muy atrevida. | الجهل جريء جدًا في العادة. | Ignorance tends to be very bold. | 🙈
+la enciclopedia | الموسوعة | encyclopedia | Mi abuelo consultaba la enciclopedia a diario. | كان جدي يراجع الموسوعة كل يوم. | My grandfather consulted the encyclopedia daily. | 📖
+ahondar | يتعمّق | to go deeper | El curso permite ahondar en la historia árabe. | تتيح الدورة التعمّق في التاريخ العربي. | The course lets you go deeper into Arab history. | ⛏️
+perpetuar | يُديم، يخلّد | to perpetuate | Contar cuentos es perpetuar una memoria. | رواية الحكايات إدامةٌ للذاكرة. | Telling stories is a way to perpetuate a memory. | ♾️
+docto | عالم، واسع المعرفة | learned | Era un hombre docto y sencillo. | كان رجلًا عالمًا ومتواضعًا. | He was a learned and unassuming man. | 🎓
+analfabeto | أُمّي لا يقرأ ولا يكتب | illiterate | Su bisabuelo era analfabeto y recitaba poemas. | كان والد جده أُمّيًا ويُلقي القصائد. | His great-grandfather was illiterate and recited poems. | ✍️
+* {Ahondemos} un poco más en esta cuestión. | لنتعمّق أكثر قليلًا في هذه المسألة. | Let's go a little deeper into this question.
+* Ciertos errores se {perpetúan} de libro en libro. | تستمر بعض الأخطاء من كتاب إلى كتاب. | Certain mistakes live on from book to book.
+* Tuvo cientos de {discípulos} en Córdoba. | كان له مئات التلاميذ في قرطبة. | He had hundreds of disciples in Córdoba.
+* Lo que sabía formaba parte de su {bagaje} familiar. | كان ما يعرفه جزءًا من زاده العائلي. | What he knew came from his family background.
+* Preguntar no es prueba de {ignorancia}. | السؤال ليس دليلًا على الجهل. | Asking is no proof of ignorance.
+* La {erudición} sin claridad sirve de poco. | سعة الاطلاع بلا وضوح قليلة النفع. | Erudition without clarity is of little use.
+
+@lesson G1 | El estilo nominal | الأسلوب الاسمي | The nominal style
+intro | الصحافة والبحث الجامعي يحبّان الأسماء: بدل جملة كاملة اسم واحد مع حروف الجر. نتعلّم كيف نبنيه ومتى نتركه. | Newspapers and academic writing love nouns: one noun and a few prepositions replace a whole clause. We learn to build it, and when to drop it.
+sum | Como faltan profesores… ← Ante la falta de profesores. وإن كثرت الأسماء نعود إلى الفعل. | Como faltan profesores… → Ante la falta de profesores. When nouns pile up, go back to the verb.
+# De la frase al nombre | من الجملة إلى الاسم | From clause to noun
+rule | الفعل يصير اسمًا وفاعله يأتي بعد de: Cierran la escuela ← el cierre de la escuela. | The verb becomes a noun, linked with de: Cierran la escuela → el cierre de la escuela.
+rule | من قام بالفعل يأتي بعد por: la lectura del poema por los alumnos. | The doer comes after por: la lectura del poema por los alumnos.
+rule | الظرف يصير صفة: leer lentamente ← una lectura lenta. | An adverb turns into an adjective: leer lentamente → una lectura lenta.
+- el cierre | الإغلاق | closure
+- la puesta en marcha | الإطلاق، بدء التشغيل | launch
+- el aumento | الزيادة | rise
+- la toma de decisiones | اتخاذ القرارات | decision-making
+- la falta de | نقص | lack of
+> Tras la aprobación de la reforma, llegaron las dudas. | بعد إقرار الإصلاح جاءت الشكوك. | After the reform was passed, the doubts came.
+> Ante el aumento de alumnos, se abrirá otra aula. | أمام زيادة عدد التلاميذ سيُفتح صف آخر. | Given the rise in pupils, another classroom will open.
+? «Cerraron la biblioteca» → «el ___ de la biblioteca». | cierre / cerrado / cerradura | اسم الفعل cerrar: el cierre. | The noun from cerrar: el cierre.
+? «Leer atentamente» → «una lectura ___». | atenta / atento / atentamente | الظرف يصير صفة توافق lectura. | The adverb becomes an adjective agreeing with lectura.
+? El descubrimiento del cráter ___ dos niñas salió en la prensa. | por / para / a | من قام بالفعل: por. | The doer: por.
+? ___ la falta de aulas, dan clase en el comedor. | Ante / Bajo / Sobre | السبب الذي نواجهه: ante. | The situation faced: ante.
+? «Pusieron en marcha el plan» → «la ___ en marcha del plan». | puesta / posición / poniente | العبارة: la puesta en marcha. | The phrase: la puesta en marcha.
+? «Los precios aumentan» → «el aumento ___ los precios». | de / por / a | فاعل الفعل يأتي بعد de. | The subject of the verb follows de.
+# Volver al verbo | العودة إلى الفعل | Back to the verb
+rule | سلسلة من de تُثقل النص: el inicio del proceso de revisión del texto = empezar a revisar el texto. | A chain of de weighs a text down: el inicio del proceso de revisión del texto = empezar a revisar.
+rule | فعل ضعيف + اسم = فعل واحد: realizar una compra ← comprar. | Weak verb + noun = one verb: realizar una compra → comprar.
+rule | الصفة العلاقية تختصر de + اسم، وتأتي بعد الاسم: reforma educativa. | A relational adjective replaces de + noun and always follows: reforma educativa.
+- llevar a cabo | يُنجز، يقوم بـ | to carry out
+- proceder a la lectura | يشرع في القراءة | to proceed to read
+- estudiantil | طلابي | student (adjective)
+- urbano | حضري | urban
+- marítimo | بحري | maritime
+> En vez de «realizar una pregunta», diga «preguntar». | بدل «القيام بطرح سؤال» قل «يسأل». | Instead of “carry out a question”, say “ask”.
+> El transporte marítimo contamina menos que el aéreo. | النقل البحري يلوّث أقل من الجوي. | Sea transport pollutes less than air transport.
+? Versión más ligera de «efectuar un pago»: ___. | pagar / la realización del pago / hacer efectivo el pago | فعل واحد يكفي. | One verb is enough.
+? «Las protestas de los estudiantes» = las protestas ___. | estudiantiles / estudiosas / estudiadas | صفة علاقية: estudiantil. | The relational adjective: estudiantil.
+? La forma natural es «___». | la reforma educativa / la educativa reforma / la reforma de educativa | الصفة العلاقية بعد الاسم. | A relational adjective follows the noun.
+? «Un puerto del río» = un puerto ___. | fluvial / marítimo / pluvial | río ← fluvial، وpluvial للمطر. | río → fluvial; pluvial is about rain.
+? El equipo llevó a ___ una encuesta en veinte colegios. | cabo / punto / lado | العبارة: llevar a cabo. | The phrase: llevar a cabo.
+? ¿Qué frase es más clara? «___». | Hay que corregir el texto / Procede la realización de la corrección / Es de corrección procedente | الفعل أوضح من سلسلة أسماء. | A verb is clearer than a string of nouns.
+
+@lesson G2 | Prefijos y raíces cultas | البادئات والجذور المتخصصة | Prefixes and learned roots
+intro | كلمات طويلة كثيرة تنفتح إن عرفنا أجزاءها. نتعلّم البادئات الحيّة والجذور اليونانية واللاتينية التي تتكرّر في كل علم. | Many long words open up once we know their parts. We learn the living prefixes and the Greek and Latin roots found in every science.
+sum | in- وdes- وre- وsobre- وpre-، ومعها جذور: crono، bio، -logía، -fobia، poli-. | in-, des-, re-, sobre-, pre-, plus roots: crono, bio, -logía, -fobia, poli-.
+# Prefijos vivos | بادئات حيّة | Living prefixes
+rule | النفي in- يتغيّر: im- قبل p وb، وi- قبل l، وir- قبل r: imposible، ilegal، irreal. | Negative in- changes: im- before p and b, i- before l, ir- before r: imposible, ilegal, irreal.
+rule | البادئة تلتصق بالكلمة، وr بين حرفي علة تُكتب rr: antirrobo، prerromano. | A prefix is joined to its word, and r between vowels is written rr: antirrobo, prerromano.
+rule | des- تعكس الفعل: hacer ← deshacer. وre- تعيده: leer ← releer. | des- reverses an action: hacer → deshacer. re- repeats it: leer → releer.
+- desaprender | ينسى عمدًا ما تعلّمه | to unlearn
+- sobrevalorar | يبالغ في التقدير | to overrate
+- infravalorar | يقلّل من القيمة | to underrate
+- posguerra | ما بعد الحرب | post-war period
+- extraescolar | خارج الدوام المدرسي | after-school (adjective)
+> Hay ideas que conviene desaprender. | ثمة أفكار من الأفضل أن ننساها عمدًا. | There are ideas it's best to unlearn.
+> Las actividades extraescolares empiezan en octubre. | تبدأ الأنشطة خارج الدوام في تشرين الأول. | After-school activities start in October.
+? Lo contrario de «legible» es ___. | ilegible / inlegible / deslegible | قبل l نكتب i-: ilegible. | Before l we write i-: ilegible.
+? Todos lo admiran demasiado: está ___. | sobrevalorado / infravalorado / devaluado | تقدير أكثر من اللازم: sobre-. | Too much value: sobre-.
+? La forma correcta es «una alarma ___». | antirrobo / antirobo / anti-robo | تلتصق البادئة وتُكتب rr. | The prefix is joined and r becomes rr.
+? Lo contrario de «regular» es ___. | irregular / inregular / desregular | قبل r نكتب ir-: irregular. | Before r we write ir-: irregular.
+? No entendí el poema hasta que lo ___ tres veces. | releí / desleí / elegí | إعادة القراءة: releer. | Reading again: releer.
+? Al volver del viaje, ___ la maleta y lo guardó todo en el armario. | deshizo / rehízo / predijo | عكس hacer la maleta: deshacer. | The reverse of hacer la maleta: deshacer.
+# Raíces griegas y latinas | جذور يونانية ولاتينية | Greek and Latin roots
+rule | الجذر يحمل معنى: crono = زمن، bio = حياة، hidro = ماء، grafo = كتابة. | A root carries a meaning: crono = time, bio = life, hidro = water, grafo = writing.
+rule | النهايات: -logía = علم، -fobia = خوف، -cracia = حكم، -teca = مكان حفظ. | Endings: -logía = study of, -fobia = fear, -cracia = rule, -teca = a place that keeps things.
+rule | poli- = كثير، mono- = واحد، omni- = كل، auto- = ذاتي. | poli- = many, mono- = one, omni- = all, auto- = self.
+- cronología | ترتيب زمني | chronology
+- hemeroteca | أرشيف الصحف | newspaper archive
+- omnipresente | حاضر في كل مكان | omnipresent
+- monótono | رتيب، على نغمة واحدة | monotonous
+- caligrafía | فن الخط | calligraphy
+> La caligrafía árabe es un arte y una disciplina. | الخط العربي فن وانضباط. | Arabic calligraphy is an art and a discipline.
+> Busqué la noticia en la hemeroteca municipal. | بحثت عن الخبر في أرشيف الصحف البلدي. | I looked for the story in the city newspaper archive.
+? Quien habla muchas lenguas es ___. | políglota / monolingüe / bígamo | poli- = كثير. | poli- = many.
+? El miedo a los espacios cerrados es la ___. | claustrofobia / claustrología / claustroteca | -fobia = خوف. | -fobia = fear.
+? Los periódicos antiguos se guardan en la ___. | hemeroteca / cronología / hidrografía | -teca = مكان حفظ. | -teca = a place that keeps things.
+? El instrumento que mide el tiempo de una carrera es el ___. | cronómetro / termómetro / pluviómetro | crono = زمن. | crono = time.
+? Una energía que viene del agua es ___. | hidráulica / biológica / eólica | hidro- = ماء. | hidro- = water.
+? «Omnipresente» significa que está ___. | en todas partes / en una sola parte / en ninguna parte | omni- = كل. | omni- = all.
+
+@lesson R1 | Carta a don Anselmo | رسالة إلى المعلّم أنسيلمو | A letter to Don Anselmo
+intro | بعد ثلاثين عامًا تكتب مهندسة إلى معلّم قريتها. رسالة شكر بلا كلمات كبيرة، فيها تفاصيل صغيرة فقط. | Thirty years on, an engineer writes to her village schoolteacher: a thank-you letter with no big words, only small details.
+sum | قرأنا رسالة شكر، ورأينا أن التفصيل الصغير أقوى من المديح الكبير. | We read a thank-you letter and saw that a small detail is worth more than high praise.
+# La carta | الرسالة | The letter
+rule | لاحظ: لا تقول «كنت معلّمًا عظيمًا»، بل تحكي ما فعله. | Notice that she never says “you were a great teacher”: she tells what he did.
+- la tiza | الطباشير | chalk
+- el pupitre | مقعد التلميذ | school desk
+- la vergüenza | الخجل | shame, embarrassment
+- de memoria | عن ظهر قلب | by heart
+> Querido don Anselmo: no se acordará de mí. Yo era la niña del último pupitre. | عزيزي المعلّم أنسيلمو: لن تتذكّرني. كنت طفلة المقعد الأخير. | Dear Don Anselmo, you won't remember me. I was the girl at the last desk.
+> Un día me preguntó qué ancho tenía el río y, por vergüenza, dije que no lo sabía. | سألتني يومًا كم عرض النهر، ومن الخجل قلت إني لا أعرف. | One day you asked me how wide the river was and, out of shyness, I said I didn't know.
+> «Yo tampoco», contestó usted. Cerró el libro, cogió una cuerda y nos llevó a medirlo. | أجبتَ: «ولا أنا». أغلقتَ الكتاب وأخذت حبلًا وأخذتنا لنقيسه. | “Nor do I,” you replied. You shut the book, picked up a rope and took us to measure it.
+> Volvimos empapados y llenos de barro; mi madre no se lo ha perdonado todavía. | عدنا مبتلّين ملطّخين بالطين، وأمي لم تسامحك حتى الآن. | We came back soaked and covered in mud; my mother still hasn't forgiven you.
+> He olvidado los afluentes que aprendí de memoria. Aquella cuerda, no. | نسيت الروافد التي حفظتها عن ظهر قلب. أما ذلك الحبل فلا. | I've forgotten the tributaries I learned by heart. That rope, I haven't.
+> Hoy construyo puentes. El primero, aunque nadie lo sepa, lo empezó usted. | اليوم أبني الجسور. أولها، وإن لم يعرف أحد، بدأته أنت. | Today I build bridges. The first one, though nobody knows it, was begun by you.
+? La niña no contestó bien porque ___. | le daba vergüenza / no había estudiado / odiaba el río | قالت: por vergüenza. | She says: por vergüenza.
+? Al decir «yo tampoco», el maestro ___. | la ayudó a no sentirse mal / se burló de ella / mostró que era vago | جعل الجهل بداية بحث مشترك. | He turned not knowing into a shared search.
+? Para medir el río usaron ___. | una cuerda / un libro / un mapa | أخذ المعلّم حبلًا. | The teacher took a rope.
+? De la madre se dice, con humor, que ___. | sigue enfadada por el barro / fue maestra / los acompañó al río | لم تسامحه حتى الآن. | She still hasn't forgiven him.
+? La autora ha olvidado ___. | lo que aprendió de memoria / la cuerda / a su maestro | نسيت أسماء الروافد. | She has forgotten the tributaries.
+? El «primer puente» de la carta es ___. | una imagen de lo que él le enseñó / un puente del pueblo / un examen | صورة مجازية: بدأ المعلّم طريقها. | A metaphor: he set her on her path.
+# Las palabras del recuerdo | كلمات الذكرى | The words of memory
+rule | المستقبل للتخمين: No se acordará de mí = أظن أنك لا تذكرني. | The future expresses a guess: No se acordará de mí = you probably don't remember me.
+rule | نقدّم المفعول لنبرزه ثم نعيده بضمير: El primero lo empezó usted. | Bring the object forward to stress it, then repeat it as a pronoun: El primero lo empezó usted.
+- no se lo ha perdonado | لم تسامحه على ذلك | she hasn't forgiven him for it
+- saberse algo de memoria | يحفظه عن ظهر قلب | to know something by heart
+- estar en deuda con | مدين لـ | to be indebted to
+- marcar un antes y un después | يشكّل نقطة تحوّل | to be a turning point
+> Estaré siempre en deuda con usted. | سأبقى مدينة لك دائمًا. | I shall always be indebted to you.
+> Aquella tarde marcó un antes y un después. | شكّل عصر ذلك اليوم نقطة تحوّل. | That afternoon was a turning point.
+? Han pasado años: usted no se ___ de mí, supongo. | acordará / acordaba / acuerde | المستقبل للتخمين: no se acordará. | The future for a guess: no se acordará.
+? Los nombres de los ríos ___ aprendí de memoria. | los / les / se | المفعول المقدَّم يُعاد بضمير: los. | The fronted object is repeated: los.
+? Estoy en deuda ___ mi primera maestra. | con / a / por | العبارة: estar en deuda con. | The phrase: estar en deuda con.
+? Se sabe todo el poema de ___. | memoria / recuerdo / corazón | العبارة: de memoria. | The phrase: de memoria.
+? Aquel viaje marcó un antes y un ___ en su vida. | después / luego / detrás | العبارة: un antes y un después. | The phrase: un antes y un después.
+? Le mentí y todavía no me ___ ha perdonado. | lo / le / la | me + lo: يسامحني على ذلك. | me + lo: forgiven me for it.
+
+@lesson Q1 | Repaso: unidad 76 | مراجعة الوحدة 76 | Review: unit 76
+intro | مراجعة كلمات التعليم والمعرفة، والأسلوب الاسمي، والبادئات والجذور. | A review of teaching and knowledge words, the nominal style, prefixes and roots.
+sum | راجعنا الوحدة 76. التالي: الأجيال، ولغة الشارع، والإسبانية في أمريكا. | Unit 76 reviewed. Next: generations, street language and the Spanish of the Americas.
+words
+# Aprender a aprender | نتعلّم كيف نتعلّم | Learning to learn
+rule | من الجملة إلى الاسم: faltan libros ← la falta de libros. | From clause to noun: faltan libros → la falta de libros.
+rule | اقرأ الكلمة الطويلة من أجزائها: hemero + teca = مكان حفظ الصحف. | Read a long word by its parts: hemero + teca = a place that keeps newspapers.
+- quemarse las cejas | يسهر على الدراسة | to burn the midnight oil
+- no saber ni jota | لا يفقه شيئًا | not to have a clue
+- perder el hilo | يفقد تسلسل الكلام | to lose the thread
+- saber latín | داهية، يعرف كل شيء | to be very sharp
+> Se quemó las cejas para sacar esa nota. | سهر الليالي ليحصل على تلك العلامة. | He burned the midnight oil to get that mark.
+> De química no sé ni jota. | لا أفقه شيئًا في الكيمياء. | I haven't a clue about chemistry.
+? No sabe ni ___ de alemán. | jota / hache / eme | العبارة: no saber ni jota. | The phrase: no saber ni jota.
+? ___ la falta de papel, escribían en la arena. | Ante / Hacia / Sobre | السبب الذي نواجهه: ante. | The situation faced: ante.
+? Los abuelos le ___ el amor a la tierra. | inculcaron / asimilaron / ahondaron | يغرس قيمة: inculcar. | To instil a value: inculcar.
+? No basta con ___: hay que comprender. | memorizar / memorizando / memorice | no basta con + مصدر. | no basta con + infinitive.
+? Lo contrario de «responsable» es ___. | irresponsable / inresponsable / desresponsable | قبل r نكتب ir-. | Before r we write ir-.
+? Bastaría con que nos ___ una hora más. | dieran / dan / darán | bastaría con que + imperfecto de subjuntivo. | bastaría con que + imperfect subjunctive.
+? «Las calles de la ciudad» = las calles ___. | urbanas / fluviales / rurales | صفة علاقية: urbano. | The relational adjective: urbano.
+? Un libro que enseña y divierte es ___. | ameno / docto / memorístico | ممتع: ameno. | Enjoyable: ameno.

@@ -1,0 +1,210 @@
+@unit 58 | المدن والمساحات | Cities and spaces
+
+@words W1 | تخطيط المدن | Town planning
+el urbanismo | تخطيط المدن | town planning | Estudia urbanismo en Barcelona. | يدرس تخطيط المدن في برشلونة. | He studies town planning in Barcelona. | 🏙️
+la vivienda social | الإسكان الاجتماعي | social housing | Faltan pisos de vivienda social. | تنقص شقق الإسكان الاجتماعي. | There's a shortage of social housing. | 🏘️
+la infraestructura | البنية التحتية | infrastructure | Hay que renovar la infraestructura del agua. | يجب تجديد البنية التحتية للمياه. | The water infrastructure needs renewing. | 🚰
+la periferia | أطراف المدينة | outskirts | Vive en la periferia y trabaja en el centro. | يسكن في الأطراف ويعمل في المركز. | He lives on the outskirts and works in the centre. | 🗺️
+el solar | قطعة أرض خالية | vacant plot | En ese solar van a hacer un parque. | سيقيمون حديقة على تلك الأرض الخالية. | They're going to make a park on that empty plot. | 🟫
+la gentrificación | الاستطباق، غلاء الحي وطرد سكانه | gentrification | La gentrificación expulsa a los vecinos. | غلاء الحي يطرد سكانه. | Gentrification pushes residents out. | 💸
+la fachada | واجهة المبنى | facade | Han pintado la fachada de azul. | دهنوا الواجهة بالأزرق. | They've painted the facade blue. | 🏛️
+el hormigón | الخرسانة | concrete | El puente es de hormigón. | الجسر من الخرسانة. | The bridge is made of concrete. | 🌉
+la densidad | الكثافة | density | La densidad de población es muy alta. | الكثافة السكانية عالية جدًا. | Population density is very high. | 👥
+rehabilitar | يرمّم، يجدّد (مبنى) | to renovate | Es mejor rehabilitar que construir de nuevo. | الترميم أفضل من البناء من جديد. | It's better to renovate than to build again. | 🛠️
+edificar | يشيّد، يبني | to build | Está prohibido edificar cerca de la playa. | يُمنع البناء قرب الشاطئ. | Building near the beach is forbidden. | 🏗️
+habitable | صالح للسكن | habitable, fit to live in | El piso es viejo, pero habitable. | الشقة قديمة لكنها صالحة للسكن. | The flat is old but fit to live in. | 🏚️
+* {Rehabilitaron} el edificio sin echar a nadie. | رمّموا المبنى دون إخراج أحد. | They renovated the building without evicting anyone.
+* En la {periferia} los alquileres son más bajos. | الإيجارات أقل في الأطراف. | Rents are lower on the outskirts.
+* El {solar} lleva diez años vacío. | الأرض خالية منذ عشر سنوات. | The plot has been empty for ten years.
+* Se {edificó} demasiado y sin ningún plan. | بُني الكثير ومن دون أي خطة. | Too much was built, and with no plan at all.
+* El {hormigón} ha sustituido a los árboles. | حلّت الخرسانة محل الأشجار. | Concrete has replaced the trees.
+* Hay que proteger las {fachadas} antiguas. | يجب حماية الواجهات القديمة. | Old facades must be protected.
+
+@lesson S1 | Presentar un proyecto | نقدّم مشروعًا | Presenting a project
+intro | نقترح مشروعًا على مجلس الحي: نصف المشكلة، ونحدّد الهدف، ثم نتكلم عن المراحل والكلفة. | We put a project to the neighbourhood council: describe the problem, set the goal, then talk about stages and cost.
+sum | El proyecto consiste en… / Tiene como objetivo… / Se llevará a cabo en dos fases. / El coste asciende a… | El proyecto consiste en… / Tiene como objetivo… / Se llevará a cabo en dos fases. / El coste asciende a…
+# El problema y el objetivo | المشكلة والهدف | The problem and the goal
+rule | نصف الوضع: Actualmente, el solar está abandonado. | Describe the situation: Actualmente, el solar está abandonado.
+rule | نعرّف المشروع: El proyecto consiste en crear un jardín. | Define the project: El proyecto consiste en crear un jardín.
+rule | الهدف: Tiene como objetivo reducir el ruido. أو con el fin de reducir… | The goal: Tiene como objetivo reducir el ruido. Or: con el fin de reducir…
+- consistir en | يتمثّل في | to consist of
+- tener como objetivo | يهدف إلى | to aim to
+- con el fin de | بهدف | in order to
+- estar abandonado | مهجور | to be derelict
+- actualmente | حاليًا | currently
+> El proyecto consiste en convertir el solar en un huerto para el barrio. | يتمثل المشروع في تحويل الأرض إلى بستان للحي. | The project consists of turning the plot into a neighbourhood garden.
+> Tiene como objetivo que los mayores salgan más de casa. | يهدف إلى أن يخرج كبار السن أكثر. | It aims to get older people out more.
+? El proyecto consiste ___ ampliar las aceras. | en / de / a | الفعل: consistir en. | The verb: consistir en.
+? Lo hacemos con el ___ de mejorar el barrio. | fin / final / punto | بهدف: con el fin de. | In order to: con el fin de.
+? Queremos convertir el aparcamiento ___ una plaza. | en / a / por | الفعل: convertir algo en. | The verb: convertir algo en.
+? La fábrica está ___ desde 1998; nadie entra. | abandonada / abandonado / abandonando | fábrica مؤنث: abandonada. | fábrica is feminine: abandonada.
+? El plan tiene como objetivo que haya menos ___. | ruido / parques / árboles | الهدف المنطقي: ضجيج أقل. | The logical goal: less noise.
+? ___, aquí no hay ni un árbol; en dos años habrá cien. | Actualmente / Anteriormente / Próximamente | الآن: actualmente. | Now: actualmente.
+# Fases, plazos y coste | مراحل ومُهل وكلفة | Stages, deadlines and cost
+rule | التنفيذ: El plan se llevará a cabo en dos fases. | Carrying it out: El plan se llevará a cabo en dos fases.
+rule | المدة: en un plazo de seis meses، antes de fin de año. | Time frame: en un plazo de seis meses, antes de fin de año.
+rule | الكلفة: El coste asciende a 40.000 euros. وفي أمريكا اللاتينية: el costo. | Cost: El coste asciende a 40.000 euros. In Latin America: el costo.
+- llevar a cabo | ينفّذ | to carry out
+- en un plazo de | خلال مدة | within (a period of)
+- ascender a | يبلغ (مبلغًا) | to come to, to amount to
+- financiar | يموّل | to fund
+> Las obras se llevarán a cabo en verano, cuando no hay clase. | ستُنفَّذ الأعمال في الصيف حين لا توجد دروس. | The works will be carried out in summer, when there's no school.
+> El coste asciende a treinta mil euros y lo financia el ayuntamiento. | تبلغ الكلفة ثلاثين ألف يورو وتموّلها البلدية. | The cost comes to thirty thousand euros and the council is funding it.
+? La primera fase se llevará a ___ en mayo. | cabo / fin / plazo | العبارة: llevar a cabo. | The phrase: llevar a cabo.
+? El presupuesto asciende ___ medio millón. | a / en / de | الفعل: ascender a. | The verb: ascender a.
+? Las obras terminarán en un ___ de tres meses. | plazo / fin / coste | مدة محددة: un plazo. | A set period: un plazo.
+? ¿Quién va a ___ el proyecto? No tenemos dinero. | financiar / ascender / consistir | يدفع المال: financiar. | To pay for it: financiar.
+? El proyecto se divide en tres ___: estudio, obras e inauguración. | fases / costes / fines | مراحل: fases. | Stages: fases.
+? Las obras se ___ a cabo el año que viene. | llevarán / llevará / llevar | الفاعل las obras: جمع. | The subject is las obras: plural.
+
+@words W2 | التنقّل والفضاء العام | Mobility and public space
+la zona peatonal | منطقة المشاة | pedestrian area | En la zona peatonal juegan los niños. | يلعب الأطفال في منطقة المشاة. | Children play in the pedestrian area. | 🚸
+el carril bici | مسار الدراجات | cycle lane | El carril bici llega hasta la universidad. | يصل مسار الدراجات إلى الجامعة. | The cycle lane goes all the way to the university. | 🚲
+el transporte compartido | النقل المشترك | shared transport | El transporte compartido reduce los atascos. | يقلل النقل المشترك الازدحام. | Shared transport cuts traffic jams. | 🚐
+el abono mensual | الاشتراك الشهري | monthly pass | Con el abono mensual viajo más barato. | أسافر بسعر أرخص بالاشتراك الشهري. | I travel more cheaply with the monthly pass. | 🎫
+la accesibilidad | سهولة الوصول للجميع | accessibility | La accesibilidad de la estación es mala. | سهولة الوصول إلى المحطة سيئة. | Accessibility at the station is poor. | ♿
+la rampa | المنحدر | ramp | Han puesto una rampa en la entrada. | وضعوا منحدرًا عند المدخل. | They've put a ramp at the entrance. | 📐
+el bordillo | حافة الرصيف | kerb | Tropecé con el bordillo. | تعثرت بحافة الرصيف. | I tripped on the kerb. | 🧱
+el mobiliario urbano | أثاث الشارع | street furniture | Los bancos son parte del mobiliario urbano. | المقاعد جزء من أثاث الشارع. | Benches are part of the street furniture. | 🪑
+la afluencia | الإقبال، تدفّق الناس | influx, turnout | La afluencia de público fue enorme. | كان إقبال الناس هائلًا. | The turnout was huge. | 🚶
+desplazarse | يتنقّل | to get around, to travel | Es fácil desplazarse en metro. | التنقل بالمترو سهل. | It's easy to get around by metro. | 🚇
+peatonalizar | يحوّل إلى شارع للمشاة | to pedestrianise | Quieren peatonalizar la calle principal. | يريدون تحويل الشارع الرئيسي للمشاة. | They want to pedestrianise the main street. | 🚷
+transitado | مزدحم بالحركة | busy (with traffic) | Es el cruce más transitado de la ciudad. | إنه أكثر تقاطعات المدينة ازدحامًا. | It's the busiest junction in the city. | 🚦
+* Han {peatonalizado} todo el centro. | حوّلوا كل المركز للمشاة. | They've pedestrianised the whole centre.
+* Mucha gente se {desplaza} en bicicleta. | يتنقل كثير من الناس بالدراجة. | Many people get around by bike.
+* Aparcó encima del {bordillo} y le pusieron una multa. | أوقف سيارته على حافة الرصيف فخالفوه. | He parked on the kerb and got a fine.
+* Es una calle muy {transitada} por las mañanas. | هذا شارع مزدحم جدًا في الصباح. | It's a very busy street in the mornings.
+* Las {rampas} ayudan también a los cochecitos. | تساعد المنحدرات عربات الأطفال أيضًا. | Ramps help pushchairs too.
+* La {afluencia} baja cuando llueve. | يقل الإقبال حين تمطر. | Numbers drop when it rains.
+
+@lesson G1 | De ahí que, de modo que, tan… que | التعبير عن النتيجة | Expressing consequence
+intro | كيف نقول «لذلك» و«إلى درجة أن» بأسلوب أرقى؟ وانتبه: de ahí que يأخذ subjuntivo دائمًا. | How to say “hence” and “so… that” with more style. Careful: de ahí que always takes the subjuntivo.
+sum | tan / tanto… que + indicativo. de modo que + indicativo (نتيجة) أو subjuntivo (غاية). de ahí que + subjuntivo. | tan / tanto… que + indicativo. de modo que + indicativo (result) or subjuntivo (purpose). de ahí que + subjuntivo.
+# Tan, tanto, tal… que | إلى درجة أن | So… that
+rule | tan + صفة أو ظرف: Es tan ruidosa que nadie duerme. | tan + adjective or adverb: Es tan ruidosa que nadie duerme.
+rule | tanto يطابق الاسم: tanto tráfico، tantas obras. وبعد الفعل ثابت: Crece tanto que… | tanto agrees with the noun: tanto tráfico, tantas obras. After a verb it's fixed: Crece tanto que…
+rule | tal + اسم (رسمي): Había tal ruido que no oía nada. وهناك: hasta tal punto que. | tal + noun (formal): Había tal ruido que no oía nada. Also: hasta tal punto que.
+- tan caro que | غالٍ إلى درجة أن | so expensive that
+- tantos coches que | سيارات كثيرة إلى درجة أن | so many cars that
+- hasta tal punto que | إلى حدّ أن | to such an extent that
+- de tal manera que | بطريقة تجعل | in such a way that
+> Los pisos son tan caros que los jóvenes se van a la periferia. | الشقق غالية إلى درجة أن الشباب ينتقلون إلى الأطراف. | Flats are so dear that young people move to the outskirts.
+> El barrio cambió hasta tal punto que no lo reconocí. | تغيّر الحي إلى حد أنني لم أعرفه. | The area changed so much that I didn't recognise it.
+? Hay ___ obras que no se puede aparcar. | tantas / tan / tanto | obras مؤنث جمع: tantas. | obras is feminine plural: tantas.
+? El metro va ___ lleno que espero al siguiente. | tan / tanto / tal | قبل صفة: tan. | Before an adjective: tan.
+? La ciudad ha crecido ___ que ya toca el aeropuerto. | tanto / tan / tantos | بعد الفعل: tanto. | After a verb: tanto.
+? Había ___ humo que cerraron la calle. | tal / tan / tales | قبل اسم مفرد: tal. | Before a singular noun: tal.
+? La plaza cambió hasta tal ___ que me perdí. | punto / modo / parte | العبارة: hasta tal punto que. | The phrase: hasta tal punto que.
+? El piso es tan oscuro que siempre ___ encender la luz. | hay que / haya que / hubiera que | tan… que + indicativo. | tan… que + indicativo.
+# De modo que y de ahí que | لذلك ومن هنا | So that and hence
+rule | de modo que + indicativo = نتيجة: Cerraron el puente, de modo que fui andando. | de modo que + indicativo = result: Cerraron el puente, de modo que fui andando.
+rule | de modo que + subjuntivo = غاية: Ponlo de modo que se vea. | de modo que + subjuntivo = purpose: Ponlo de modo que se vea.
+rule | de ahí que + subjuntivo دائمًا: No hay bancos, de ahí que nadie se quede. | de ahí que + subjuntivo always: No hay bancos, de ahí que nadie se quede.
+rule | لذلك: por eso، por lo tanto، así que + indicativo. | So: por eso, por lo tanto, así que + indicativo.
+- de ahí que | ومن هنا فإن | hence
+- de modo que | بحيث، ولذلك | so that, so
+- de ahí su nombre | ومن هنا اسمه | hence its name
+- por lo tanto | وبالتالي | therefore
+> La calle es muy estrecha, de ahí que hayan prohibido los camiones. | الشارع ضيق جدًا، ومن هنا منعوا الشاحنات. | The street is very narrow, hence the ban on lorries.
+> Diseñaron la rampa de modo que todos pudieran subir solos. | صمموا المنحدر بحيث يستطيع الجميع الصعود وحدهم. | They designed the ramp so that everyone could go up unaided.
+? Los alquileres han subido, de ahí que muchos ___. | se marchen / se marchan / se marcharán | de ahí que + subjuntivo. | de ahí que + subjuntivo.
+? Ayer perdí el tren, de modo que ___ tarde. | llegué / llegara / llegue | نتيجة وقعت: indicativo. | A real result: indicativo.
+? Coloca el cartel de modo que todos lo ___ bien. | vean / ven / verán | غاية: subjuntivo. | A purpose: subjuntivo.
+? No hay sombra, ___ nadie quiera sentarse aquí. | de ahí que / por eso / así que | الفعل subjuntivo، إذن: de ahí que. | The verb is subjuntivo, so: de ahí que.
+? El puente es rojo, de ___ su nombre: Puente Rojo. | ahí / allí / aquí | العبارة: de ahí + اسم. | The phrase: de ahí + noun.
+? El solar es público; por lo ___, podemos usarlo. | tanto / tan / tal | العبارة: por lo tanto. | The phrase: por lo tanto.
+
+@lesson G2 | Ya que, dado que, debido a | التعبير عن السبب | Expressing cause
+intro | ليست porque وحدها: أدوات السبب تختلف بحسب ما يأتي بعدها، جملة أو اسم، وبحسب الأسلوب. | Porque isn't alone: causal links differ by what follows, a clause or a noun, and by style.
+sum | ya que، puesto que، dado que + جملة. debido a، a causa de، gracias a + اسم. Como في أول الجملة. | ya que, puesto que, dado que + clause. debido a, a causa de, gracias a + noun. Como at the start.
+# Con una frase: ya que, puesto que | مع جملة: ya que | With a clause: ya que
+rule | ya que للسبب المعروف: Ya que estás aquí, ayúdame. | ya que for a known reason: Ya que estás aquí, ayúdame.
+rule | puesto que وdado que أكثر رسمية، وكلها مع indicativo. | puesto que and dado que are more formal; all take the indicativo.
+rule | como يأتي في أول الجملة: Como llovía, cogí el metro. | como comes first in the sentence: Como llovía, cogí el metro.
+- ya que | بما أن | since, as
+- puesto que | نظرًا إلى أن | given that
+- dado que | حيث إن | in view of the fact that
+- como llueve | بما أنها تمطر | as it's raining
+> Dado que no hay presupuesto, las obras se retrasarán. | بما أنه لا توجد ميزانية فستتأخر الأعمال. | Given that there's no budget, the works will be delayed.
+> Ya que vas al centro, ¿me traes el abono? | بما أنك ذاهب إلى المركز، هل تحضر لي الاشتراك؟ | Since you're going to the centre, could you bring me the pass?
+? ___ no había sitio, aparqué lejos. | Como / Así que / Debido a | السبب في أول الجملة: como. | The reason comes first: como.
+? Puesto que el edificio ___ peligroso, lo han cerrado. | es / sea / fuera | puesto que + indicativo. | puesto que + indicativo.
+? ___ que estás de pie, abre la ventana, por favor. | Ya / Como / Debido | بما أن: ya que. | Since: ya que.
+? ___ que la calle es peatonal, no pueden entrar coches. | Dado / Dada / Dados | قبل que ثابت: dado que. | Before que it's fixed: dado que.
+? No fui a la reunión ___ estaba enfermo. | porque / como / a causa de | السبب في آخر الجملة: porque. | The reason comes last: porque.
+? Puesto ___ nadie se opone, aprobamos el plan. | que / de / a | العبارة: puesto que. | The phrase: puesto que.
+# Con un nombre: debido a, gracias a | مع اسم: debido a | With a noun: debido a
+rule | debido a + اسم: debido al ruido، debido a las obras. مع جملة: debido a que… | debido a + noun: debido al ruido, debido a las obras. With a clause: debido a que…
+rule | gracias a لسبب جيد، por culpa de لسبب سيئ، a causa de محايد. | gracias a for a good cause, por culpa de for a bad one, a causa de is neutral.
+rule | dado + اسم يطابق: dado el precio، dada la situación. | dado + noun agrees: dado el precio, dada la situación.
+- debido a la lluvia | بسبب المطر | owing to the rain
+- gracias a tu ayuda | بفضل مساعدتك | thanks to your help
+- por culpa del ruido | بسبب الضجيج (لوم) | because of the noise
+- por falta de dinero | لنقص المال | for lack of money
+> Gracias a la nueva rampa, mi abuela va sola al mercado. | بفضل المنحدر الجديد تذهب جدتي وحدها إلى السوق. | Thanks to the new ramp, my grandmother goes to the market alone.
+> El proyecto se canceló por falta de dinero. | أُلغي المشروع لنقص المال. | The project was cancelled for lack of money.
+? El tren se detuvo debido ___ fuerte viento. | al / el / del | debido a + el = debido al. | debido a + el = debido al.
+? Gracias ___ carril bici, tardo diez minutos menos. | al / por el / del | العبارة: gracias a. | The phrase: gracias a.
+? ¡Hemos perdido el vuelo ___ del atasco! | por culpa / gracias / debido | سبب سيئ قبل de: por culpa de. | A bad cause before de: por culpa de.
+? ___ la situación, cerraremos antes. | Dada / Dado / Dadas | situación مؤنث: dada. | situación is feminine: dada.
+? El parque cerró debido a ___ había obras. | que / las / la | قبل جملة: debido a que. | Before a clause: debido a que.
+? No rehabilitan la casa por ___ de dinero. | falta / culpa / falto | لنقصه: por falta de. | For lack of it: por falta de.
+
+@lesson R1 | La plaza que se quedó sin bancos | الساحة التي بقيت بلا مقاعد | The square that lost its benches
+intro | مقال رأي قصير: ماذا يحدث لساحة حين نزيل مقاعدها؟ | A short opinion piece: what happens to a square when its benches are taken away?
+sum | قرأنا مقال رأي عن المدينة التي تدعونا إلى المرور لا إلى البقاء. | We read an opinion piece on cities that invite us to pass through, not to stay.
+# Una plaza de paso | ساحة للعبور فقط | A square for passing through
+rule | في المقال ثلاث خطوات: ما حدث، ورد فعل الجيران، ورأي الكاتبة. | The article has three steps: what happened, the neighbours' reaction and the writer's view.
+- la reforma | التجديد | refurbishment
+- molestar | يزعج | to bother
+- la silla plegable | كرسي قابل للطي | folding chair
+- merecer | يستحق | to deserve
+> En la última reforma, la plaza de mi barrio ganó una fuente y perdió sus doce bancos. | في آخر تجديد ربحت ساحة حيّنا نافورة وخسرت مقاعدها الاثني عشر. | In the last refurbishment my local square gained a fountain and lost its twelve benches.
+> Según el ayuntamiento, se quitaron debido a las quejas por el ruido nocturno. | تقول البلدية إنها أُزيلت بسبب الشكاوى من ضجيج الليل. | According to the council, they were removed owing to complaints about night noise.
+> El ruido, en efecto, desapareció; también desaparecieron los mayores y los niños. | اختفى الضجيج فعلًا، واختفى أيضًا كبار السن والأطفال. | The noise did indeed vanish; so did the elderly and the children.
+> Un martes, doña Amalia bajó con una silla plegable; el viernes ya éramos veinte. | في يوم ثلاثاء نزلت السيدة أماليا بكرسي قابل للطي، ويوم الجمعة صرنا عشرين. | One Tuesday Doña Amalia came down with a folding chair; by Friday there were twenty of us.
+> No protestábamos: charlábamos, y quizá esa era la mejor protesta. | لم نكن نحتج، كنا نتحدث، وربما كان ذلك أفضل احتجاج. | We weren't protesting: we were chatting, and maybe that was the best protest.
+> Una ciudad donde solo se puede pasar, pero no quedarse, no merece llamarse ciudad. | مدينة نمر بها فقط ولا نبقى فيها لا تستحق أن تسمى مدينة. | A city where you can only pass through, but not stay, doesn't deserve to be called a city.
+? Con la reforma, la plaza perdió ___. | los bancos / la fuente / los árboles | perdió sus doce bancos. | perdió sus doce bancos.
+? El ayuntamiento justificó la medida por ___. | el ruido de noche / el precio / la falta de espacio | quejas por el ruido nocturno. | quejas por el ruido nocturno.
+? Después de la reforma, los mayores ___. | dejaron de ir / hicieron más ruido / pidieron otra fuente | desaparecieron los mayores. | desaparecieron los mayores.
+? Doña Amalia fue la primera en ___. | llevar una silla / quejarse del ruido / escribir al alcalde | bajó con una silla plegable. | bajó con una silla plegable.
+? Los vecinos se reunían para ___. | charlar / construir bancos / limpiar la fuente | charlábamos. | charlábamos.
+? Para la autora, una ciudad debe permitir ___. | quedarse / solo pasar / conducir | solo pasar no basta: quedarse. | solo pasar isn't enough: quedarse.
+# Escribir una opinión | نكتب رأيًا | Writing an opinion
+rule | según + مصدر الخبر: Según el ayuntamiento… والفعل بعدها indicativo. | según + the source: Según el ayuntamiento… The verb with it is in the indicativo.
+rule | en efecto = فعلًا (تأكيد). en cambio = بالمقابل (تضاد). | en efecto = indeed (confirms). en cambio = by contrast (contrasts).
+rule | merecer + مصدر أو اسم: Merece llamarse ciudad. Merece un premio. | merecer + infinitive or noun: Merece llamarse ciudad. Merece un premio.
+- en efecto | فعلًا، بالفعل | indeed
+- en cambio | بالمقابل | by contrast
+- merecer la pena | يستحق العناء | to be worth it
+- estar de paso | عابر، مارّ فقط | to be passing through
+> Merece la pena luchar por los espacios comunes. | يستحق العناء أن نناضل من أجل الأماكن المشتركة. | It's worth fighting for shared spaces.
+> El centro está vacío; en cambio, la periferia está llena de vida. | المركز فارغ، أما الأطراف فمليئة بالحياة. | The centre is empty; the outskirts, by contrast, are full of life.
+? ___ los vecinos, el parque está mejor que antes. | Según / Segundo / Seguido | مصدر الرأي: según. | The source of the view: según.
+? Dijeron que llovería y, en ___, llovió. | efecto / cambio / contra | تأكيد: en efecto. | It confirms: en efecto.
+? Mi calle es ruidosa; la tuya, en ___, es muy tranquila. | cambio / efecto / seguida | تضاد: en cambio. | A contrast: en cambio.
+? Merece la ___ visitar el casco antiguo. | pena / vez / vida | العبارة: merecer la pena. | The phrase: merecer la pena.
+? Solo estoy de ___: mañana sigo hacia Granada. | paso / pie / pausa | عابر: estar de paso. | Passing through: estar de paso.
+? Este barrio merece ___ un parque. | tener / tenga / teniendo | merecer + مصدر. | merecer + infinitive.
+
+@lesson Q1 | Repaso: unidad 58 | مراجعة الوحدة 58 | Review: unit 58
+intro | مراجعة المدينة وأدوات النتيجة والسبب. | Review of the city and of links for consequence and cause.
+sum | راجعنا الوحدة 58. التالي: الصحة والأخلاق. | Unit 58 reviewed. Next: health and ethics.
+words
+# La ciudad en palabras | المدينة بالكلمات | The city in words
+rule | de ahí que + subjuntivo. ya que + indicativo. debido a + اسم. tan / tanto… que + indicativo. | de ahí que + subjuntivo. ya que + indicativo. debido a + noun. tan / tanto… que + indicativo.
+- a dos pasos | على بعد خطوتين | a stone's throw away
+- en pleno centro | في قلب المركز | right in the centre
+- dar un rodeo | يسلك طريقًا أطول | to take a detour
+- a pie de calle | على مستوى الشارع | at street level
+> Vivo en pleno centro, a dos pasos del mercado. | أسكن في قلب المركز، على بعد خطوتين من السوق. | I live right in the centre, a stone's throw from the market.
+> La calle estaba cortada, de modo que dimos un rodeo. | كان الشارع مغلقًا فسلكنا طريقًا أطول. | The street was closed, so we took a detour.
+? El barrio se puso de moda, de ahí que los precios ___. | subieran / subieron / subirán | de ahí que + subjuntivo. | de ahí que + subjuntivo.
+? Van a ___ el edificio viejo en vez de derribarlo. | rehabilitar / peatonalizar / desplazar | يرمّم: rehabilitar. | To renovate: rehabilitar.
+? El concierto se suspendió debido ___ lluvia. | a la / la / por la | debido a + اسم. | debido a + noun.
+? Hay ___ gente en el metro que no cabe nadie más. | tanta / tan / tantas | gente مؤنث مفرد: tanta. | gente is feminine singular: tanta.
+? ___ el autobús no llegaba, fuimos a pie. | Como / Debido a / De ahí que | السبب في أول الجملة: como. | The reason comes first: como.
+? Quien va en silla de ruedas necesita una ___. | rampa / fachada / densidad | منحدر: rampa. | A ramp: rampa.
+? El ayuntamiento llevará a ___ las obras en julio. | cabo / plazo / coste | العبارة: llevar a cabo. | The phrase: llevar a cabo.
+? Vive lejos del centro, en la ___. | periferia / afluencia / fachada | أطراف المدينة: la periferia. | The outskirts: la periferia.

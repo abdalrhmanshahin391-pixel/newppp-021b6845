@@ -1,0 +1,214 @@
+@unit 42 | البيئة | The environment
+
+@words W1 | المناخ والتلوّث | Climate and pollution
+el cambio climático | التغيّر المناخي | climate change | El cambio climático afecta a todos los países. | يؤثّر التغيّر المناخي في كل البلدان. | Climate change affects every country. | 🌍
+la sequía | الجفاف | drought | La sequía ha durado tres años. | استمر الجفاف ثلاث سنوات. | The drought has lasted three years. | 🏜️
+la inundación | الفيضان | flood | La inundación destruyó el puente. | دمّر الفيضان الجسر. | The flood destroyed the bridge. | 🌊
+la ola de calor | موجة الحر | heatwave | Esta semana llega una ola de calor. | تصل هذا الأسبوع موجة حر. | A heatwave is coming this week. | 🥵
+el incendio forestal | حريق الغابات | forest fire | El incendio forestal empezó de noche. | بدأ حريق الغابة ليلًا. | The forest fire started at night. | 🔥
+el vertido | تسرّب أو رمي مواد ملوّثة | spill, dumping of waste | El vertido ha matado muchos peces. | قتلت المواد المتسرّبة أسماكًا كثيرة. | The spill has killed a lot of fish. | 🛢️
+el residuo | النفاية | waste, residue | Este residuo es peligroso para el agua. | هذه النفاية خطرة على الماء. | This waste is dangerous for the water. | 🗑️
+la escasez | النقص، الشحّ | shortage | En Jordania hay escasez de agua. | في الأردن شحّ في الماء. | There's a shortage of water in Jordan. | 🚱
+el deshielo | ذوبان الجليد | thaw, melting of the ice | El deshielo sube el nivel del mar. | ذوبان الجليد يرفع مستوى البحر. | Melting ice raises the sea level. | 🧊
+el humo | الدخان | smoke | El humo no deja respirar. | الدخان لا يسمح بالتنفّس. | The smoke makes it impossible to breathe. | 💨
+provocar | يسبّب | to cause | Una botella puede provocar un incendio. | قد تسبّب زجاجة حريقًا. | A bottle can cause a fire. | 💥
+empeorar | يسوء | to get worse | La situación va a empeorar en verano. | سيسوء الوضع في الصيف. | The situation will get worse in summer. | 📉
+* La falta de lluvia {provocó} una gran {sequía}. | سبّب نقص المطر جفافًا شديدًا. | The lack of rain caused a severe drought.
+* El aire ha {empeorado} mucho en las grandes ciudades. | ساء الهواء كثيرًا في المدن الكبيرة. | The air has got much worse in big cities.
+* Los bomberos apagaron tres {incendios} forestales. | أطفأ رجال الإطفاء ثلاثة حرائق غابات. | Firefighters put out three forest fires.
+* La fábrica tira sus {residuos} al río. | يرمي المصنع نفاياته في النهر. | The factory dumps its waste in the river.
+* Durante la {ola} de calor cerraron los parques. | أُغلقت الحدائق خلال موجة الحر. | They closed the parks during the heatwave.
+* Las {inundaciones} dejaron a cien familias sin casa. | تركت الفيضانات مئة عائلة بلا بيت. | The floods left a hundred families homeless.
+
+@lesson S1 | Proponer soluciones | نقترح حلولًا | Suggesting solutions
+intro | نصف مشكلة بيئية ونبيّن سببها، ثم نقترح حلًا بأكثر من طريقة. | We describe an environmental problem and its cause, then suggest solutions in several ways.
+sum | Cada vez hay menos agua. / Es por culpa de… / Se podría… / Propongo que… / ¿Y si…? | Cada vez hay menos agua. / Es por culpa de… / Se podría… / Propongo que… / ¿Y si…?
+# Hablar del problema | نتحدّث عن المشكلة | Talking about the problem
+rule | شيء يزيد أو ينقص تدريجيًا: cada vez más، cada vez menos. Cada vez hay menos árboles. | Something growing or shrinking: cada vez más, cada vez menos. Cada vez hay menos árboles.
+rule | سبب سيئ: por culpa de. سبب جيد: gracias a. وسبب محايد: debido a. | A bad cause: por culpa de. A good cause: gracias a. A neutral one: debido a.
+rule | نرتّب الفكرة: El problema es que… Lo más grave es que… | Set out the idea: El problema es que… Lo más grave es que…
+- cada vez más calor | حرّ يزداد شيئًا فشيئًا | hotter and hotter
+- por culpa del humo | بسبب الدخان | because of the smoke
+- gracias a la lluvia | بفضل المطر | thanks to the rain
+- debido a la sequía | بسبب الجفاف | due to the drought
+- Lo más grave es que… | والأخطر أنّ… | The most serious thing is that…
+> Cada vez llueve menos y los pueblos se quedan sin agua. | يقلّ المطر شيئًا فشيئًا وتبقى القرى بلا ماء. | It rains less and less and villages are running out of water.
+> Gracias a los vecinos, el incendio no llegó a las casas. | بفضل الجيران لم يصل الحريق إلى البيوت. | Thanks to the neighbours, the fire didn't reach the houses.
+? Cada ___ hay más coches en el centro. | vez / día que / año de | العبارة: cada vez más. | The phrase: cada vez más.
+? ___ a los bomberos, nadie resultó herido. | Gracias / Culpa / Causa | نتيجة جيدة: gracias a. | A good result: gracias a.
+? El río huele mal por ___ de la fábrica. | culpa / gracias / causa a | سبب سيئ: por culpa de. | A bad cause: por culpa de.
+? El vuelo se canceló debido ___ humo. | al / del / el | debido a + el = al. | debido a + el = al.
+? El problema es ___ nadie quiere pagar. | que / de / cual | العبارة: el problema es que. | The phrase: el problema es que.
+? Cada vez vienen ___ pájaros: antes había miles. | menos / más / muchos | كانوا آلافًا، فالعدد ينقص: menos. | There used to be thousands: menos.
+# Se podría… | يمكننا أن… | We could…
+rule | اقتراح عام بالشرطي: Se podría hacer más، Deberíamos usar menos plástico. | A general suggestion in the conditional: Se podría hacer más, Deberíamos usar menos plástico.
+rule | بعد propongo que نستعمل subjuntivo: Propongo que vayamos en bici. | Propongo que + subjunctive: Propongo que vayamos en bici.
+rule | سؤال يفتح الفكرة: ¿Y si vamos en tren? أو ¿Qué os parece si…? | A question to float an idea: ¿Y si vamos en tren? or ¿Qué os parece si…?
+- Se podría hacer más. | يمكن عمل المزيد. | More could be done.
+- Deberíamos actuar ya. | علينا أن نتحرّك الآن. | We should act now.
+- Lo mejor sería esperar. | الأفضل أن ننتظر. | The best thing would be to wait.
+- ¿Qué os parece si…? | ما رأيكم لو…؟ | How about…?
+- Es una buena idea, pero… | فكرة جيدة، لكن… | It's a good idea, but…
+> Propongo que pongamos menos el aire acondicionado. | أقترح أن نستعمل المكيّف أقل. | I suggest we use the air conditioning less.
+> ¿Y si compartimos el coche para ir al trabajo? | ماذا لو تشاركنا السيارة للذهاب إلى العمل؟ | What if we shared a car to go to work?
+? Propongo que ___ un huerto en el barrio. | hagamos / hacemos / haremos | proponer que + subjuntivo. | proponer que + subjunctive.
+? ___ apagar las luces al salir: es muy fácil. | Deberíamos / Debiendo / Debidas | اقتراح: deberíamos + مصدر. | A suggestion: deberíamos + infinitive.
+? ¿Qué os ___ si vamos en tranvía? | parece / parecéis / parecen | العبارة: ¿Qué os parece si…? | The phrase: ¿Qué os parece si…?
+? Lo mejor ___ usar botellas de cristal. | sería / estaría / habría | lo mejor sería + مصدر. | lo mejor sería + infinitive.
+? ¿Y ___ hablamos con el ayuntamiento? | si / que / cuando | نفتح فكرة: ¿Y si…? | Floating an idea: ¿Y si…?
+? Se podría ___ el agua de la lluvia. | recoger / recoge / recogido | podría + مصدر. | podría + infinitive.
+
+@words W2 | الحلول والطاقة والحيوانات المهدَّدة | Solutions, energy and animals in danger
+el panel solar | اللوح الشمسي | solar panel | Cada casa tiene un panel solar. | في كل بيت لوح شمسي. | Every house has a solar panel. | ☀️
+renovable | متجدّد | renewable | El viento es una energía renovable. | الريح طاقة متجدّدة. | Wind is a renewable energy. | 🌬️
+sostenible | مستدام | sustainable | Queremos una ciudad más sostenible. | نريد مدينة أكثر استدامة. | We want a more sustainable city. | 🌿
+reutilizar | يعيد استعمال شيء | to reuse | Es fácil reutilizar las bolsas. | من السهل إعادة استعمال الأكياس. | It's easy to reuse bags. | 🛍️
+reducir | يقلّل | to reduce | Hay que reducir el uso del plástico. | يجب تقليل استعمال البلاستيك. | We must reduce the use of plastic. | ➖
+proteger | يحمي | to protect | Debemos proteger los bosques. | علينا أن نحمي الغابات. | We must protect the forests. | 🛡️
+plantar | يزرع (شجرة) | to plant | Vamos a plantar cien olivos. | سنزرع مئة شجرة زيتون. | We're going to plant a hundred olive trees. | 🌳
+la especie | النوع (من الحيوان أو النبات) | species | Es una especie muy rara. | هذا نوع نادر جدًا. | It's a very rare species. | 🦋
+en peligro de extinción | مهدَّد بالانقراض | endangered | El tigre está en peligro de extinción. | النمر مهدَّد بالانقراض. | The tiger is endangered. | ⚠️
+el lince | الوشق | lynx | El lince ibérico vive en España y Portugal. | يعيش الوشق الأيبيري في إسبانيا والبرتغال. | The Iberian lynx lives in Spain and Portugal. | 🐆
+la ballena | الحوت | whale | Vimos una ballena cerca de la costa. | رأينا حوتًا قرب الساحل. | We saw a whale near the coast. | 🐋
+la reserva natural | المحميّة الطبيعية | nature reserve | En la reserva natural no se puede acampar. | لا يُسمح بالتخييم في المحميّة الطبيعية. | You can't camp in the nature reserve. | 🏞️
+* Hemos {reducido} la basura a la mitad. | خفّضنا القمامة إلى النصف. | We've cut our rubbish by half.
+* Esta ley {protege} a las {ballenas}. | يحمي هذا القانون الحيتان. | This law protects whales.
+* Los niños {plantaron} un árbol en el patio. | زرع الأطفال شجرة في الساحة. | The children planted a tree in the playground.
+* Muchas {especies} desaparecen cada año. | تختفي أنواع كثيرة كل سنة. | Many species disappear every year.
+* Pusieron {paneles} solares en el tejado del colegio. | وُضعت ألواح شمسية على سطح المدرسة. | They put solar panels on the school roof.
+* Yo {reutilizo} los botes de cristal. | أنا أعيد استعمال المرطبانات الزجاجية. | I reuse glass jars.
+
+@lesson G1 | Suponer: será, quizás, a lo mejor | نخمّن: لعلّه، ربما | Guessing: will be, perhaps
+intro | لا نعرف الحقيقة لكننا نخمّن: مرة بزمن المستقبل، ومرة بكلمات مثل quizás وa lo mejor. | We don't know for sure, so we guess: with the future tense, or with words like quizás and a lo mejor.
+sum | Estará en casa = لعلّه في البيت. A lo mejor está en casa. Puede que esté en casa. | Estará en casa = he's probably at home. A lo mejor está en casa. Puede que esté en casa.
+# ¿Dónde estará? | أين هو يا ترى؟ | Where can he be?
+rule | المستقبل يعبّر عن تخمين عن الآن: ¿Qué hora será? – Serán las tres. | The future can express a guess about now: ¿Qué hora será? – Serán las tres.
+rule | قارن: Está enfermo (أعرف). Estará enfermo (أظنّ). | Compare: Está enfermo (I know). Estará enfermo (I suppose).
+rule | للتقريب مع الأرقام: Tendrá unos cuarenta años. | For rough numbers: Tendrá unos cuarenta años.
+- ¿Quién será? | من يكون يا ترى؟ | Who can it be?
+- Estará durmiendo. | لعلّه نائم. | He must be asleep.
+- Tendrá prisa. | لعلّها مستعجلة. | She's probably in a hurry.
+- Costará unos cien euros. | لعلّ سعره نحو مئة يورو. | It probably costs about 100 euros.
+> Huele a humo. ¿Habrá un incendio cerca? | أشمّ رائحة دخان. هل هناك حريق قريب يا ترى؟ | I can smell smoke. Could there be a fire nearby?
+> No contesta: estará conduciendo. | لا يردّ، لعلّه يقود السيارة. | He's not answering: he's probably driving.
+? No tengo reloj, pero ___ las cinco, supongo. | serán / sean / fueran | لا أعرف، أخمّن: serán. | I don't know, I'm guessing: serán.
+? Llaman a la puerta. ¿Quién ___? No espero a nadie. | será / fue / sea | تخمين عن الآن: será. | A guess about now: será.
+? Lo sé seguro: Marta ___ en el jardín, la estoy viendo. | está / estará / estaría | أعرف ولا أخمّن: está. | I know, I'm not guessing: está.
+? No conozco a ese señor; ___ el padre de Leo, supongo. | será / fuera / sea | supongo = أخمّن: será. | supongo = I'm guessing: será.
+? No sé su edad, pero ___ unos treinta años. | tendrá / tuvo / tenga | تقريب: tendrá. | A rough figure: tendrá.
+? ¿Por qué no ha venido Rana? – No lo sé, ___ mucho trabajo. | tendrá / tener / tenga | تخمين: tendrá mucho trabajo. | A guess: tendrá mucho trabajo.
+# Quizás, a lo mejor, puede que | ربما، لعلّ، قد | Perhaps, maybe, may
+rule | A lo mejor + indicativo دائمًا: A lo mejor llueve mañana. | A lo mejor always takes the indicative: A lo mejor llueve mañana.
+rule | Puede que وEs posible que + subjuntivo: Puede que llueva. | Puede que and Es posible que + subjunctive: Puede que llueva.
+rule | Quizás وtal vez تقبلان الصيغتين، والـ subjuntivo أكثر شكًا: Quizás venga. | Quizás and tal vez take either mood; the subjunctive sounds less sure: Quizás venga.
+- A lo mejor es verdad. | لعلّه صحيح. | Maybe it's true.
+- Puede que sea verdad. | قد يكون صحيحًا. | It may be true.
+- Tal vez tengas razón. | ربما أنت على حق. | Perhaps you're right.
+- Probablemente vendrán. | سيأتون على الأرجح. | They'll probably come.
+> Quizás sea demasiado tarde para algunas especies. | ربما فات الأوان لبعض الأنواع. | It may be too late for some species.
+> A lo mejor el ayuntamiento nos da los árboles gratis. | لعلّ البلدية تعطينا الأشجار مجانًا. | Maybe the council will give us the trees for free.
+? A lo mejor ___ esta tarde: hay nubes. | llueve / llueva / lloviera | a lo mejor + indicativo. | a lo mejor + indicative.
+? Puede que la situación ___ el año que viene. | mejore / mejora / mejorará | puede que + subjuntivo. | puede que + subjunctive.
+? Es posible que ___ linces en esta sierra. | haya / hay / habrá | es posible que + subjuntivo. | es posible que + subjunctive.
+? ___ lo mejor no han recibido el mensaje. | A / Por / En | العبارة: a lo mejor. | The phrase: a lo mejor.
+? ___ que tengan problemas con la luz. | Puede / Quizás / A lo mejor | puede وحدها تأتي مع que. | Only puede is followed by que.
+? No veo el coche de Pablo: a lo mejor no ___ en casa. | está / esté / estar | a lo mejor + indicativo. | a lo mejor + indicative.
+
+@lesson G2 | El imperfecto de subjuntivo | صيغة subjuntivo في الماضي | The imperfect subjunctive
+intro | صيغة جديدة لأمنية بعيدة أو لشيء غير حقيقي: tuviera، fuera، hablara. | A new form for distant wishes and unreal things: tuviera, fuera, hablara.
+sum | ellos hablaron ← hablara، ellos tuvieron ← tuviera. Ojalá pudiera. Me gustaría que vinieras. | ellos hablaron → hablara, ellos tuvieron → tuviera. Ojalá pudiera. Me gustaría que vinieras.
+# hablaron → hablara | كيف نبنيه؟ | How to build it
+rule | خذ ellos في indefinido واحذف ron وضع ra: hablaron ← hablara، comieron ← comiera. | Take ellos in the indefinido, drop -ron, add -ra: hablaron → hablara, comieron → comiera.
+rule | النهايات: -ra، -ras، -ra، -ramos، -rais، -ran. مع nosotros نضع accent: habláramos. | Endings: -ra, -ras, -ra, -ramos, -rais, -ran. nosotros has an accent: habláramos.
+rule | الشاذ يتبع ellos أيضًا: tuvieron ← tuviera، fueron ← fuera، hicieron ← hiciera. | Irregulars follow ellos too: tuvieron → tuviera, fueron → fuera, hicieron → hiciera.
+= pudieron → pudiera | poder | poder
+= dijeron → dijera | decir، بلا i | decir, no i
+= estuvieron → estuviera | estar | estar
+= hubo, hubieron → hubiera | haber | haber
+- como si fuera fácil | كأنه سهل | as if it were easy
+- si tuviera tiempo | لو كان عندي وقت | if I had time
+- si pudieras | لو كنت تستطيع | if you could
+> Habla del bosque como si fuera su casa. | يتكلّم عن الغابة كأنها بيته. | He talks about the forest as if it were his home.
+> Gastamos agua como si no hubiera sequía. | نستهلك الماء كأنه لا يوجد جفاف. | We use water as if there were no drought.
+? ellos vivieron → yo ___ | viviera / viva / viviré | نحذف ron ونضع ra: viviera. | Drop -ron, add -ra: viviera.
+? ellos fueron → nosotros ___ | fuéramos / fuimos / seamos | fueron ← fuéramos مع accent. | fueron → fuéramos, with an accent.
+? Me mira como si yo ___ un fantasma. | fuera / soy / sea | como si + imperfecto de subjuntivo. | como si + imperfect subjunctive.
+? ellos hicieron → tú ___ | hicieras / hagas / hacías | hicieron ← hicieras. | hicieron → hicieras.
+? Compra ropa como si ___ millonaria. | fuera / será / sería | بعد como si لا نستعمل condicional: fuera. | No conditional after como si: fuera.
+? ellos dijeron → ella ___ | dijera / dijiera / diga | dijeron بلا i: dijera. | dijeron has no i: dijera.
+# Ojalá, me gustaría que | ليت، أودّ لو | If only, I'd like…
+rule | Ojalá + presente: ممكن (Ojalá llueva). Ojalá + imperfecto: صعب أو بعيد (Ojalá lloviera). | Ojalá + present: possible (Ojalá llueva). Ojalá + imperfect: unlikely (Ojalá lloviera).
+rule | بعد condicional + que نستعمل هذه الصيغة: Me gustaría que vinieras. | After a conditional + que, use this form: Me gustaría que vinieras.
+rule | الشخص نفسه: مصدر. Me gustaría ayudar. شخص آخر: Me gustaría que ayudaras. | Same person: infinitive, Me gustaría ayudar. Another person: Me gustaría que ayudaras.
+- Ojalá pudiera ir. | ليتني أستطيع الذهاب. | If only I could go.
+- Ojalá fuera verdad. | ليت ذلك صحيح. | If only it were true.
+- Me encantaría que vinieras. | أحبّ كثيرًا لو تأتي. | I'd love you to come.
+- Sería mejor que esperáramos. | الأفضل لو ننتظر. | It would be better if we waited.
+> Me gustaría que mis hijos conocieran las ballenas en el mar. | أودّ لو يعرف أولادي الحيتان في البحر. | I'd like my children to see whales in the sea.
+> Ojalá hubiera más trenes y menos aviones. | ليت القطارات أكثر والطائرات أقل. | If only there were more trains and fewer planes.
+? Me gustaría que la gente ___ menos plástico. | usara / usa / usará | me gustaría que + imperfecto de subjuntivo. | me gustaría que + imperfect subjunctive.
+? Ojalá ___ alas para volar, pero no soy un pájaro. | tuviera / tenga / tendré | أمنية مستحيلة: tuviera. | An impossible wish: tuviera.
+? A mí me gustaría ___ en una reserva natural. | trabajar / que yo trabajara / trabajo | الشخص نفسه: مصدر. | The same person: infinitive.
+? Sería bueno que los coches ___ menos ruido. | hicieran / hacen / harían | sería bueno que + imperfecto de subjuntivo. | sería bueno que + imperfect subjunctive.
+? Me encantaría que tú ___ a la fiesta. | vinieras / vendrías / vienes | me encantaría que + vinieras. | me encantaría que + vinieras.
+? Ojalá ___ hablar con los animales. ¡Qué pena que sea imposible! | pudiera / pueda / podré | مستحيل: ojalá pudiera. | Impossible: ojalá pudiera.
+
+@lesson R1 | La cinta de Valencia (10): Desde Lyon | شريط فالنسيا (10): من ليون | The Valencia tape (10): From Lyon
+intro | الحارسة السابقة قالت إن المغنّية اسمها ريميديوس، وعندها رسالة منها. اليوم تفتح الدُّرج. | The old caretaker said the singer was Remedios and that she had a letter from her. Today she opens the drawer.
+sum | هاجرت ريميديوس إلى ليون، وكتبت إلى إلفيرا عام 1976 أن تحتفظ ببطاقات خوليان. فمن هو خوليان؟ | Remedios emigrated to Lyon. In 1976 she wrote asking Elvira to keep Julián's postcards. So who is Julián?
+# La carta | الرسالة | The letter
+rule | اقرأ وابحث عن التخمين: será، quizás، a lo mejor، puede que. | Read and look for the guesses: será, quizás, a lo mejor, puede que.
+- el cajón | الدُّرج | the drawer
+- el sobre | الظرف | the envelope
+- emigrar | يهاجر | to emigrate
+- la postal | البطاقة البريدية | the postcard
+> Elvira buscó en un cajón durante diez minutos y sacó un sobre amarillo. | بحثت إلفيرا في الدُّرج عشر دقائق وأخرجت ظرفًا أصفر. | Elvira searched a drawer for ten minutes and took out a yellow envelope.
+> —El sello es de Francia —dijo Samir—. Quizás emigró para trabajar. | قال سمير: «الطابع من فرنسا. ربما هاجرت لتعمل». | “The stamp is French,” said Samir. “Perhaps she emigrated to work.”
+> La carta era de Lyon, de enero de 1976. La letra era pequeña y clara. | كانت الرسالة من ليون، من كانون الثاني 1976، بخط صغير وواضح. | The letter was from Lyon, from January 1976, in small, clear handwriting.
+> «Trabajo en una fábrica de telas. Hace frío, pero estoy bien.» | «أعمل في مصنع أقمشة. الجو بارد لكنني بخير». | “I work in a cloth factory. It's cold, but I'm fine.”
+> «No canto mucho. A lo mejor vuelvo un día y te canto en la escalera.» | «لا أغنّي كثيرًا. لعلّي أعود يومًا وأغنّي لك على الدرج». | “I don't sing much. Maybe I'll come back one day and sing on the stairs.”
+> «Si llegan postales de Julián, guárdalas. Ojalá supiera dónde está.» | «إن وصلت بطاقات من خوليان فاحتفظي بها. ليتني أعرف أين هو». | “If any postcards from Julián arrive, keep them. If only I knew where he was.”
+> Samir leyó otra vez el nombre. —¿Y quién será ese Julián? | قرأ سمير الاسم مرة أخرى. «ومن يكون خوليان هذا يا ترى؟» | Samir read the name again. “And who can this Julián be?”
+? Elvira guardaba la carta en ___. | un cajón / una maleta / un libro | Elvira buscó en un cajón. | Elvira buscó en un cajón.
+? El sello del sobre es ___. | francés / italiano / español | El sello es de Francia. | El sello es de Francia.
+? En Lyon, Remedios trabajaba en una ___. | fábrica / escuela / panadería | una fábrica de telas. | una fábrica de telas.
+? En Francia, Remedios cantaba ___. | poco / todos los días / en un teatro | No canto mucho. | No canto mucho.
+? Le pidió a Elvira que guardara ___. | las postales / las telas / las llaves | Si llegan postales de Julián, guárdalas. | Si llegan postales de Julián, guárdalas.
+? Cuando escribió la carta, Remedios ___ dónde estaba Julián. | no sabía / sabía / olvidó | Ojalá supiera dónde está. | Ojalá supiera dónde está.
+# Escribir a alguien que está lejos | نكتب إلى شخص بعيد | Writing to someone far away
+rule | نبدأ: Querida Elvira: (نقطتان لا فاصلة). وننتهي: Un abrazo fuerte. | Begin: Querida Elvira: (a colon, not a comma). End: Un abrazo fuerte.
+rule | الشوق: Te echo de menos. وفي أمريكا اللاتينية: Te extraño. | Missing someone: Te echo de menos. In Latin America: Te extraño.
+rule | دعاء وتمنٍّ: Que estés bien. Ojalá nos veamos pronto. | Good wishes: Que estés bien. Ojalá nos veamos pronto.
+- Querida Elvira: | عزيزتي إلفيرا، | Dear Elvira,
+- Te echo de menos. | أشتاق إليك. | I miss you.
+- Un abrazo fuerte. | عناق حارّ (ختام رسالة). | A big hug.
+- Escríbeme pronto. | اكتبي لي قريبًا. | Write to me soon.
+> Echo de menos el mar y el ruido del tren. | أشتاق إلى البحر وصوت القطار. | I miss the sea and the noise of the train.
+> Espero que todos estéis bien de salud. | آمل أن تكونوا جميعًا بصحة جيدة. | I hope you're all in good health.
+? Os echo de ___, sobre todo por la noche. | menos / más / nunca | العبارة: echar de menos. | The phrase: echar de menos.
+? ___ Samir: ¿Cómo estás? | Querido / Querida / Quiero | سمير رجل: Querido. | Samir is a man: Querido.
+? Ojalá nos ___ pronto: tengo ya el billete. | veamos / vemos / vernos | ojalá + subjuntivo. | ojalá + subjunctive.
+? Un ___ fuerte, Remedios. | abrazo / saludar / recuerdos | ختام الرسالة: Un abrazo fuerte. | Ending a letter: Un abrazo fuerte.
+? En Francia ella echaba ___ menos a sus vecinos. | de / a / por | العبارة: echar de menos a alguien. | The phrase: echar de menos a alguien.
+
+@lesson Q1 | Repaso: unidad 42 | مراجعة الوحدة 42 | Review: unit 42
+intro | نراجع كلمات البيئة والتخمين وصيغة tuviera. | We review environment words, guessing and forms like tuviera.
+sum | انتهت الوحدة 42! في الوحدة القادمة: المجتمع والتضامن، وجمل «لو». | Unit 42 done! Next: society and solidarity, and sentences with «if I had».
+words
+# Quizás todavía sea posible | ربما ما زال ممكنًا | Perhaps it's still possible
+rule | تخمين: estará، a lo mejor está، puede que esté. | Guessing: estará, a lo mejor está, puede que esté.
+rule | أمنية بعيدة: ojalá tuviera، me gustaría que vinieras. | Distant wishes: ojalá tuviera, me gustaría que vinieras.
+- Serán las diez. | لعلّها العاشرة. | It must be about ten.
+- Puede que tengas razón. | قد تكون على حق. | You may be right.
+- Ojalá fuera tan fácil. | ليت الأمر سهل هكذا. | If only it were that easy.
+- Cada vez hace más calor. | يزداد الحر شيئًا فشيئًا. | It's getting hotter and hotter.
+> Me gustaría que hubiera más árboles en mi calle. | أودّ لو كانت في شارعي أشجار أكثر. | I'd like there to be more trees in my street.
+> A lo mejor el año que viene ponemos paneles solares. | لعلّنا نضع ألواحًا شمسية في السنة القادمة. | Maybe we'll put in solar panels next year.
+? No sé dónde está el gato; ___ en la cocina, como siempre. | estará / estuviera / estar | تخمين: estará. | A guess: estará.
+? Me gustaría que mi ciudad ___ más limpia. | fuera / es / será | me gustaría que + fuera. | me gustaría que + fuera.
+? No ha llovido en dos años: es una gran ___. | sequía / inundación / especie | بلا مطر: sequía. | No rain: sequía.
+? Puede que el lince ___ en esta zona. | viva / vive / vivirá | puede que + subjuntivo. | puede que + subjunctive.
+? No tires la caja: la podemos ___. | reutilizar / empeorar / provocar | نستعملها مرة أخرى: reutilizar. | We can use it again: reutilizar.
+? A lo mejor mis primos ___ mañana. | vienen / vengan / vinieran | a lo mejor + indicativo. | a lo mejor + indicative.
+? En España, el oso pardo está en ___ de extinción. | peligro / escasez / reserva | العبارة: en peligro de extinción. | The phrase: en peligro de extinción.
+? Propongo que ___ todos juntos a limpiar la playa. | vayamos / vamos / iremos | proponer que + subjuntivo. | proponer que + subjunctive.

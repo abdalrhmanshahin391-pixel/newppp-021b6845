@@ -1,20 +1,26 @@
 import { FRENCH_TITLES_EN } from "./path-titles-french.ts";
+import { SPANISH_TITLES_EN } from "./path-titles-spanish.ts";
+
+const TITLES: Record<string, Record<string, string>> = {
+  fr: FRENCH_TITLES_EN,
+  es: SPANISH_TITLES_EN,
+};
 
 /**
  * The title of a path unit or stop as this learner reads it: English for someone who learns French
- * through English. Every other language's titles, and a title not listed, show as written.
+ * or Spanish through English. Every other language's titles, and a title not listed, show as written.
  */
 export function pathTitleFor(
   title: string,
   learner: string | null | undefined,
   language: string | null | undefined,
 ): string {
-  if (learner !== "en" || language !== "fr") return title;
-  return FRENCH_TITLES_EN[title.trim()] ?? title;
+  if (learner !== "en") return title;
+  return TITLES[language ?? ""]?.[title.trim()] ?? title;
 }
 
 /**
- * A quiz answer's explanation as this learner reads it. The French stops keep two lines, Arabic then
+ * A quiz answer's explanation as this learner reads it. The French and Spanish stops keep two lines, Arabic then
  * English; anything written another way shows whole.
  */
 export function explanationFor(

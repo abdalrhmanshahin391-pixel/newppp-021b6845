@@ -1,0 +1,211 @@
+@unit 46 | مشاكل السفر | Travel problems
+
+@words W1 | المطارات والمطالبات | Airports and claims
+la cancelación | الإلغاء | cancellation | La cancelación se anunció por la noche. | أُعلن الإلغاء ليلًا. | The cancellation was announced at night. | 🚫
+la huelga | الإضراب | strike | Mañana hay huelga de trenes. | غدًا إضراب في القطارات. | There's a train strike tomorrow. | 🪧
+la compensación | التعويض | compensation | Pedimos una compensación a la compañía. | طلبنا تعويضًا من الشركة. | We asked the company for compensation. | 💶
+el imprevisto | الأمر الطارئ | unforeseen problem | Ha surgido un imprevisto. | طرأ أمر غير متوقّع. | Something has come up. | ❗
+la conexión | الرحلة التالية، الاتصال | connection | Perdí la conexión con Buenos Aires. | فاتتني الرحلة التالية إلى بوينس آيرس. | I missed my connection to Buenos Aires. | 🔗
+el trayecto | المسافة، الطريق بين مكانين | journey, stretch | El trayecto dura cuarenta minutos. | تستغرق الطريق أربعين دقيقة. | The journey takes forty minutes. | 🛤️
+el justificante | الوثيقة المثبِتة | proof, written evidence | Guarde el justificante del hotel. | احتفظ بوثيقة الفندق. | Keep the hotel receipt as proof. | 📄
+la lista de espera | قائمة الانتظار | waiting list | Estamos en la lista de espera. | نحن على قائمة الانتظار. | We're on the waiting list. | 📋
+averiarse | يتعطّل | to break down | El autobús acaba de averiarse. | تعطّلت الحافلة قبل قليل. | The bus has just broken down. | 🔧
+reprogramar | يحدّد موعدًا جديدًا | to reschedule | Van a reprogramar todos los vuelos. | سيحدّدون مواعيد جديدة لكل الرحلات. | They're going to reschedule all the flights. | 🗓️
+desviar | يحوّل المسار | to divert | Tuvieron que desviar el avión. | اضطرّوا إلى تحويل مسار الطائرة. | They had to divert the plane. | ↪️
+a última hora | في آخر لحظة | at the last minute | Cambiaron la salida a última hora. | غيّروا موعد الانطلاق في آخر لحظة. | They changed the departure at the last minute. | ⏱️
+* {Desviaron} nuestro vuelo a Sevilla por la niebla. | حوّلوا رحلتنا إلى إشبيلية بسبب الضباب. | They diverted our flight to Seville because of the fog.
+* El tren se {averió} en mitad del campo. | تعطّل القطار وسط الحقول. | The train broke down in the middle of the countryside.
+* La {huelga} afecta a más de cien vuelos. | يؤثّر الإضراب في أكثر من مئة رحلة. | The strike affects more than a hundred flights.
+* Sin el {justificante} no le devolverán el dinero. | بلا الوثيقة لن يعيدوا إليك المال. | Without proof they won't give you your money back.
+* Compré el billete a última {hora} y pagué más. | اشتريت التذكرة في آخر لحظة ودفعت أكثر. | I bought the ticket at the last minute and paid more.
+* Siempre llevo dinero extra para los {imprevistos}. | أحمل دائمًا مالًا إضافيًا للأمور الطارئة. | I always carry extra money for emergencies.
+
+@lesson S1 | Resolver un problema de viaje | نحلّ مشكلة في السفر | Sorting out a travel problem
+intro | رحلة أُلغيت أو حقيبة سُرقت: نشرح ما حدث، ونسأل عن الحلول، ونقدّم بلاغًا. | A cancelled flight or a stolen bag: we explain what happened, ask for options and file a report.
+sum | Han cancelado mi vuelo. ¿Qué alternativas hay? / Me han robado el bolso. Quiero poner una denuncia. | Han cancelado mi vuelo. ¿Qué alternativas hay? / Me han robado el bolso. Quiero poner una denuncia.
+# En el mostrador de la compañía | عند مكتب شركة الطيران | At the airline desk
+rule | نشرح بجملة واحدة: Han cancelado mi vuelo y tengo una conexión en Madrid. | Explain in one sentence: Han cancelado mi vuelo y tengo una conexión en Madrid.
+rule | نسأل عن الحلول: ¿Qué alternativas hay? ¿Me pueden poner en otro vuelo? | Ask for options: ¿Qué alternativas hay? ¿Me pueden poner en otro vuelo?
+rule | من يدفع؟ ¿Quién se hace cargo del hotel? = من يتحمّل تكلفة الفندق؟ | Who pays? ¿Quién se hace cargo del hotel? = Who covers the hotel?
+- ¿Qué alternativas hay? | ما البدائل؟ | What are the options?
+- hacerse cargo de | يتحمّل، يتكفّل بـ | to cover, to take charge of
+- poner en otro vuelo | يحجز له على رحلة أخرى | to put on another flight
+- por escrito | خطّيًا | in writing
+- ¿Cuánto tardará? | كم سيستغرق؟ | How long will it take?
+> Han cancelado mi vuelo. ¿Me pueden poner en el de esta noche? | أُلغيت رحلتي. هل يمكنكم أن تحجزوا لي على رحلة هذه الليلة؟ | My flight's been cancelled. Can you put me on tonight's?
+> La compañía se hace cargo del hotel y de la cena. | تتكفّل الشركة بالفندق والعشاء. | The airline is paying for the hotel and dinner.
+? ¿Me pueden ___ en el próximo vuelo? | poner / quitar / hacer | العبارة: poner en otro vuelo. | The phrase: poner en otro vuelo.
+? ¿Quién se hace ___ de los gastos? | cargo / cuenta / parte | العبارة: hacerse cargo de. | The phrase: hacerse cargo de.
+? Quiero la respuesta ___ escrito, por favor. | por / en / de | العبارة: por escrito. | The phrase: por escrito.
+? ¿Qué ___ hay? Mañana trabajo y tengo que volver hoy. | alternativas / huelgas / denuncias | نسأل عن الحلول: alternativas. | Asking for options: alternativas.
+? Necesito que me ___ un justificante del retraso. | den / dan / darán | necesito que + subjuntivo. | necesito que + subjunctive.
+? Si pierdo la ___, no llegaré a la boda de mi hermana. | conexión / cancelación / compensación | رحلة ثانية تنتظرني: conexión. | A second flight is waiting: conexión.
+# En la comisaría | في مركز الشرطة | At the police station
+rule | السرقة: Me han robado el móvil. الفقدان: He perdido el móvil. | Theft: Me han robado el móvil. Loss: He perdido el móvil.
+rule | البلاغ: Quiero poner una denuncia. وسيسألونك: ¿Cuándo se dio cuenta? | Reporting it: Quiero poner una denuncia. They'll ask: ¿Cuándo se dio cuenta?
+rule | نصف الظروف بالـ imperfecto: Estaba en el metro, había mucha gente. | Describe the scene in the imperfecto: Estaba en el metro, había mucha gente.
+- poner una denuncia | يقدّم بلاغًا | to file a report
+- darse cuenta de | ينتبه إلى | to realise, to notice
+- Sin querer. | من غير قصد. | By accident.
+- ¿Vio a alguien? | هل رأيت أحدًا؟ | Did you see anyone?
+- Firme aquí. | وقّع هنا. | Sign here.
+> Estaba haciendo una foto y alguien se llevó mi mochila. | كنت ألتقط صورة فأخذ أحدهم حقيبتي. | I was taking a photo and someone took my backpack.
+> Me di cuenta en el hotel, al buscar el pasaporte. | انتبهت إلى ذلك في الفندق وأنا أبحث عن جواز السفر. | I noticed at the hotel, when I looked for my passport.
+? Me ___ robado la cartera en el tranvía. | han / he / hay | لا نعرف من: han robado. | We don't know who: han robado.
+? Quiero ___ una denuncia. | poner / decir / tomar | العبارة: poner una denuncia. | The phrase: poner una denuncia.
+? ¿Cuándo se dio ___ de que no tenía el bolso? | cuenta / cargo / idea | العبارة: darse cuenta de. | The phrase: darse cuenta de.
+? ___ en la cola cuando un chico me empujó. | Estaba / Estuve / He estado | خلفية الحدث: estaba. | The background scene: estaba.
+? No me lo robaron: lo ___ yo en el taxi, por despistado. | dejé / quité / robé | نسيته بنفسي: lo dejé. | I left it there myself: lo dejé.
+? Firme ___, por favor: es su declaración. | aquí / allí está / esto en | العبارة: Firme aquí. | The phrase: Firme aquí.
+
+@words W2 | أشياء ضائعة وشرطة وسفارة | Lost things, police, embassy
+la comisaría | مركز الشرطة | police station | La comisaría está abierta toda la noche. | مركز الشرطة مفتوح طوال الليل. | The police station is open all night. | 🚓
+la denuncia | البلاغ، الشكوى للشرطة | police report | Necesita una copia de la denuncia. | تحتاج إلى نسخة من البلاغ. | You need a copy of the police report. | 📝
+el robo | السرقة | theft, robbery | El robo fue en la estación. | حدثت السرقة في المحطة. | The theft happened at the station. | 🕵️
+el carterista | النشّال | pickpocket | Un carterista trabaja muy rápido. | يعمل النشّال بسرعة كبيرة. | A pickpocket works very fast. | 🧤
+la embajada | السفارة | embassy | La embajada cierra a las dos. | تغلق السفارة عند الثانية. | The embassy closes at two. | 🏛️
+el consulado | القنصلية | consulate | Pida cita en el consulado. | احجز موعدًا في القنصلية. | Make an appointment at the consulate. | 🛂
+el testigo | الشاهد | witness | Un testigo lo vio todo. | رأى شاهد كل شيء. | A witness saw everything. | 👁️
+los objetos perdidos | المفقودات | lost property | Pregunta en la oficina de objetos perdidos. | اسأل في مكتب المفقودات. | Ask at the lost property office. | ☂️
+robar | يسرق | to steal | Intentaron robar un coche. | حاولوا سرقة سيارة. | They tried to steal a car. | 🥷
+recuperar | يستعيد | to get back | Es difícil recuperar un móvil robado. | من الصعب استعادة هاتف مسروق. | It's hard to get a stolen phone back. | 🔙
+bloquear | يوقف، يحظر | to block | Tienes que bloquear la tarjeta ahora mismo. | عليك أن توقف البطاقة حالًا. | You have to block the card right now. | 🔒
+caducado | منتهي الصلاحية | expired | Este pasaporte está caducado. | جواز السفر هذا منتهي الصلاحية. | This passport has expired. | ⌛
+* Me {robaron} la mochila en la playa. | سرقوا حقيبتي على الشاطئ. | They stole my backpack on the beach.
+* Por suerte, {recuperé} mis documentos en dos días. | لحسن الحظ استعدت وثائقي خلال يومين. | Luckily, I got my documents back in two days.
+* Dos {testigos} hablaron con la policía. | تحدّث شاهدان مع الشرطة. | Two witnesses spoke to the police.
+* Su tarjeta está {caducada}: pida otra. | بطاقتك منتهية الصلاحية، اطلب غيرها. | Your card has expired: ask for another one.
+* Ya he {bloqueado} el móvil perdido. | لقد أوقفت الهاتف الضائع. | I've already blocked the lost phone.
+* Cuidado con los {carteristas} en el metro. | احذر النشّالين في المترو. | Watch out for pickpockets on the metro.
+
+@lesson G1 | Aunque, a pesar de | مع أنّ، رغم | Although, in spite of
+intro | نقول إن شيئًا حدث رغم وجود عائق، حقيقي أو متوقّع. | We say something happens in spite of an obstacle, real or possible.
+sum | Aunque llueve, salgo (حقيقة). Aunque llueva, saldré (حتى لو). A pesar de la lluvia, salgo. | Aunque llueve, salgo (a fact). Aunque llueva, saldré (even if). A pesar de la lluvia, salgo.
+# Aunque llueve, aunque llueva | مع أنها تمطر، حتى لو أمطرت | Although it rains, even if
+rule | خبر حقيقي نُعلم به: aunque + indicativo. Aunque estaba cansado, siguió andando. | A fact we report: aunque + indicative. Aunque estaba cansado, siguió andando.
+rule | احتمال لا نعرفه = حتى لو: aunque + subjuntivo. Aunque llueva, iremos. | Something not known yet = even if: aunque + subjunctive. Aunque llueva, iremos.
+rule | في المستقبل نقول aunque مع subjuntivo حين نقصد «مهما حدث»: Aunque tardes, te esperaré. | For the future, meaning «whatever happens»: Aunque tardes, te esperaré.
+- aunque es caro | مع أنه غالٍ (أعرف) | although it's expensive
+- aunque sea caro | حتى لو كان غاليًا | even if it's expensive
+- aunque no quieras | حتى لو لم تُرد | even if you don't want to
+- aunque era tarde | مع أن الوقت كان متأخرًا | although it was late
+> Aunque el vuelo salió con retraso, llegamos a la hora. | مع أن الرحلة تأخّرت وصلنا في الموعد. | Although the flight left late, we arrived on time.
+> Aunque me paguen el doble, no volveré a esa empresa. | حتى لو دفعوا لي الضعف لن أعود إلى تلك الشركة. | Even if they pay me double, I won't go back to that company.
+? Aunque ayer ___ mal, fui a trabajar. | dormí / dormiré / dormir | حدث حقيقي في الماضي: indicativo. | A real past fact: indicative.
+? No sé si lloverá, pero aunque ___, saldremos. | llueva / llueve / lloverá | لا أعرف: subjuntivo. | It isn't known: subjunctive.
+? Aunque mañana me ___ de rodillas, le diré que no. | lo pida / lo pide / lo pidió | مهما حدث: subjuntivo. | Whatever happens: subjunctive.
+? ___ no hablo portugués, entendí casi todo. | Aunque / Porque / Si | عائق لم يمنع: aunque. | An obstacle that didn't matter: aunque.
+? Todavía no sé el precio, pero aunque ___ caro, lo compraré. | sea / es / será | لا أعرف السعر: sea. | The price isn't known: sea.
+? El hotel era cómodo, ___ estaba lejos del centro. | aunque / porque / para que | تعارض: aunque. | A contrast: aunque.
+# A pesar de la lluvia | رغم المطر | In spite of the rain
+rule | a pesar de + اسم أو مصدر: A pesar del frío, salimos. A pesar de tener prisa, esperó. | a pesar de + noun or infinitive: A pesar del frío, salimos. A pesar de tener prisa, esperó.
+rule | a pesar de que + جملة: A pesar de que tenía prisa, esperó. | a pesar de que + clause: A pesar de que tenía prisa, esperó.
+rule | وحدها: a pesar de todo، a pesar de eso = رغم ذلك. | On its own: a pesar de todo, a pesar de eso = in spite of that.
+- a pesar del ruido | رغم الضجيج | in spite of the noise
+- a pesar de estar enfermo | رغم أنه مريض | in spite of being ill
+- a pesar de todo | رغم كل شيء | in spite of everything
+- a pesar de que llovía | رغم أنها كانت تمطر | even though it was raining
+> A pesar de la huelga, algunos trenes salieron. | رغم الإضراب انطلقت بعض القطارات. | In spite of the strike, some trains ran.
+> A pesar de haber perdido las maletas, nos lo pasamos muy bien. | رغم أننا فقدنا الحقائب قضينا وقتًا رائعًا. | In spite of losing our cases, we had a great time.
+? A pesar ___ viento, el barco salió. | del / de / el | a pesar de + el = del. | a pesar de + el = del.
+? ___ la huelga, llegamos a tiempo. | A pesar de / Aunque / A pesar de que | قبل اسم: a pesar de. | Before a noun: a pesar de.
+? A pesar de ___ cansados, siguieron buscando. | estar / estaban / estando | a pesar de + مصدر. | a pesar de + infinitive.
+? A pesar de ___ tenía miedo, habló con el ladrón. | que / lo / si | قبل جملة: a pesar de que. | Before a clause: a pesar de que.
+? El viaje fue un desastre, pero ___ de todo nos reímos mucho. | a pesar / aunque / por culpa | العبارة: a pesar de todo. | The phrase: a pesar de todo.
+? ___ hacía frío, se bañaron en el mar. | Aunque / A pesar de / Por | قبل فعل مصرّف: aunque. | Before a conjugated verb: aunque.
+
+@lesson G2 | Pensar en, soñar con, depender de | أفعال مع حرف جر | Verbs with a preposition
+intro | كثير من الأفعال الإسبانية له حرف جر خاص به، ولا يشبه العربية دائمًا. نحفظ الاثنين معًا. | Many Spanish verbs come with their own preposition, often not the one you'd expect. Learn them as a pair.
+sum | pensar en، confiar en، soñar con، contar con، acordarse de، depender de، negarse a، preocuparse por. | pensar en, confiar en, soñar con, contar con, acordarse de, depender de, negarse a, preocuparse por.
+# ¿En qué piensas? | بمَ تفكّر؟ | What are you thinking about?
+rule | مع en: pensar en، confiar en، fijarse en، insistir en، tardar en. | With en: pensar en, confiar en, fijarse en, insistir en, tardar en.
+rule | مع con: soñar con، contar con، casarse con، encontrarse con. | With con: soñar con, contar con, casarse con, encontrarse con.
+rule | في السؤال يأتي الحرف أولًا: ¿En qué piensas? ¿Con quién sueñas? | In a question the preposition comes first: ¿En qué piensas? ¿Con quién sueñas?
+- Confío en ti. | أثق بك. | I trust you.
+- Sueño con el mar. | أحلم بالبحر. | I dream about the sea.
+- El tren tarda en llegar. | يتأخّر القطار في الوصول. | The train is taking its time.
+- Fíjate en ese cartel. | انتبه إلى تلك اللافتة. | Look at that sign.
+> Insistió en pagar él, y eso que no tenía dinero. | أصرّ على أن يدفع هو مع أنه لم يكن معه مال. | He insisted on paying, even though he had no money.
+> ¿Con quién te encontraste en la embajada? | بمن التقيت في السفارة؟ | Who did you bump into at the embassy?
+? Llevo todo el día pensando ___ ti. | en / de / con | pensar en. | pensar en.
+? Anoche soñé ___ mi antigua casa. | con / de / en | soñar con. | soñar con.
+? Puedes confiar ___ ella: nunca miente. | en / con / a | confiar en. | confiar en.
+? ¿___ quién se casó tu primo? – Con una chica de Quito. | Con / De / A | casarse con. | casarse con.
+? La policía tardó veinte minutos ___ llegar. | en / a / por | tardar en + مصدر. | tardar en + infinitive.
+? ¿___ en qué hotel dormimos? No lo recuerdo. | Te fijaste / Soñaste / Contaste | fijarse en = ينتبه إلى. | fijarse en = to notice.
+# Me acuerdo de ti | أتذكّرك | I remember you
+rule | مع de: acordarse de، olvidarse de، depender de، quejarse de، darse cuenta de. | With de: acordarse de, olvidarse de, depender de, quejarse de, darse cuenta de.
+rule | مع a: negarse a، atreverse a، acostumbrarse a. ومع por: preocuparse por. | With a: negarse a, atreverse a, acostumbrarse a. With por: preocuparse por.
+rule | قارن: Recuerdo tu nombre = Me acuerdo de tu nombre. | Compare: Recuerdo tu nombre = Me acuerdo de tu nombre.
+- Depende del tiempo. | يعتمد على الطقس. | It depends on the weather.
+- Se negó a firmar. | رفض أن يوقّع. | He refused to sign.
+- No te preocupes por mí. | لا تقلق عليّ. | Don't worry about me.
+- Me olvidé de llamarte. | نسيت أن أتّصل بك. | I forgot to call you.
+> Me di cuenta de que mi pasaporte estaba caducado en el aeropuerto. | انتبهت في المطار إلى أن جواز سفري منتهي الصلاحية. | I realised at the airport that my passport had expired.
+> Los viajeros se quejaron de la falta de información. | اشتكى المسافرون من نقص المعلومات. | The passengers complained about the lack of information.
+? ¿Te acuerdas ___ aquel hotel tan ruidoso? | de / en / a | acordarse de. | acordarse de.
+? El precio depende ___ la temporada. | de / en / a | depender de، لا en. | depender de, not en.
+? El encargado se negó ___ devolvernos el dinero. | a / de / en | negarse a + مصدر. | negarse a + infinitive.
+? Mis padres se preocupan mucho ___ mí. | por / en / a | preocuparse por. | preocuparse por.
+? No me ___ de su cara, lo siento. | acuerdo / recuerdo / pienso | مع de: acordarse. | With de: acordarse.
+? Nunca me acostumbraré ___ volar. | a / en / por | acostumbrarse a. | acostumbrarse a.
+
+@lesson R1 | La cinta de Valencia (14): La huelga | شريط فالنسيا (14): الإضراب | The Valencia tape (14): The strike
+intro | سمير وجد ريميديوس: تغنّي في جوقة في أليكانتي. معه التذكرة والشريط، لكن اليوم ليس سهلًا. | Samir has found Remedios in a choir in Alicante. He has his ticket and the tape, but it won't be easy.
+sum | رغم الإضراب وصل سمير، وسمعت ريميديوس صوتها بعد خمسين سنة. ثم وصلت رسالة من مجهولة… | In spite of the strike Samir got there, and Remedios heard her own voice. Then came a message from a stranger…
+# Con cuatro horas de retraso | بتأخّر أربع ساعات | Four hours late
+rule | اقرأ وابحث عن aunque وa pesar de، وعن الأفعال مع حرف جر. | Read and look for aunque, a pesar de and verbs with a preposition.
+- el andén | رصيف القطار | the platform
+- los servicios mínimos | الحدّ الأدنى من الخدمة | minimum service
+- el silencio | الصمت | silence
+- vibrar | يهتزّ | to vibrate
+> Había huelga. En el andén, Samir se dio cuenta de que su tren no salía. | كان هناك إضراب. على الرصيف انتبه سمير إلى أن قطاره لن ينطلق. | There was a strike. On the platform Samir realised his train wasn't leaving.
+> A pesar de los servicios mínimos, solo quedaban plazas para la noche. | رغم الحدّ الأدنى من الخدمة لم تبقَ أماكن إلا لليل. | In spite of the minimum service, there were only seats left for the evening.
+> Llamó a la directora: —Aunque llegue tarde, llegaré. No se vayan, por favor. | اتّصل بالقائدة: «حتى لو تأخّرت فسأصل. لا تغادروا من فضلكم». | He called the director. “Even if I'm late, I'll be there. Please don't leave.”
+> Un autobús, un taxi y cuatro horas de retraso: la sala estaba casi vacía. | حافلة وسيارة أجرة وتأخّر أربع ساعات: كانت القاعة شبه خالية. | A bus, a taxi and four hours late: the hall was almost empty.
+> Una mujer de pelo blanco lo esperaba. Samir no dijo nada y puso la cinta. | كانت امرأة بيضاء الشعر تنتظره. لم يقل سمير شيئًا وشغّل الشريط. | A white-haired woman was waiting. Samir said nothing and played the tape.
+> Hubo un largo silencio. —Me había olvidado de esa chica —dijo Remedios. | ساد صمت طويل. قالت ريميديوس: «كنت قد نسيت تلك الفتاة». | There was a long silence. “I had forgotten that girl,” said Remedios.
+> El móvil vibró: «Oí en internet la canción de la radio. Julián era mi padre». | اهتزّ الهاتف: «سمعت على الإنترنت أغنية الراديو. خوليان كان والدي». | His phone vibrated: “I heard the radio song online. Julián was my father.”
+? El tren de Samir no salió por ___. | la huelga / la nieve / un accidente | Había huelga. | Había huelga.
+? Quedaban plazas solo ___. | para la noche / para la mañana / para el lunes | solo quedaban plazas para la noche. | solo quedaban plazas para la noche.
+? Samir llegó con ___ horas de retraso. | cuatro / dos / diez | cuatro horas de retraso. | cuatro horas de retraso.
+? En la sala lo esperaba ___. | Remedios / todo el coro / Vicente | Una mujer de pelo blanco lo esperaba. | Una mujer de pelo blanco lo esperaba.
+? Al llegar, Samir ___. | puso la cinta / cantó / pidió perdón | no dijo nada y puso la cinta. | no dijo nada y puso la cinta.
+? El mensaje era ___ de Julián. | de un hijo o una hija / de un hermano / de un vecino | Julián era mi padre. | Julián era mi padre.
+# Llegar tarde y disculparse | نتأخّر ونعتذر | Being late and apologising
+rule | الاعتذار: Siento llegar tarde. Siento haberle hecho esperar. | Apologising: Siento llegar tarde. Siento haberle hecho esperar.
+rule | السبب: Es que había huelga. es que تقدّم العذر. | The reason: Es que había huelga. es que introduces an excuse.
+rule | الجواب: No pasa nada. No se preocupe. Más vale tarde que nunca. | The answer: No pasa nada. No se preocupe. Más vale tarde que nunca.
+- Siento llegar tarde. | آسف على التأخّر. | Sorry I'm late.
+- Es que… | السبب أنّ… | The thing is…
+- Más vale tarde que nunca. | أن تصل متأخرًا خير من ألّا تصل. | Better late than never.
+- con retraso | بتأخّر | late, delayed
+> Siento llegar tarde: es que se ha averiado el autobús. | آسف على التأخّر، السبب أن الحافلة تعطّلت. | Sorry I'm late: the thing is, the bus broke down.
+> No se preocupe, nosotros también acabamos de llegar. | لا تقلق، نحن أيضًا وصلنا قبل قليل. | Don't worry, we've only just arrived too.
+? Siento ___ tarde. | llegar / llego / llegando | الشخص نفسه: siento + مصدر. | The same person: siento + infinitive.
+? No he podido venir antes: ___ que había mucho tráfico. | es / por / hay | العذر: es que. | An excuse: es que.
+? Más ___ tarde que nunca. | vale / es / hay | المثل: Más vale tarde que nunca. | The proverb: Más vale tarde que nunca.
+? El avión aterrizó ___ una hora de retraso. | con / en / por | العبارة: con retraso. | The phrase: con retraso.
+? – Perdón por el retraso. – No ___ nada, siéntate. | pasa / hace / es | العبارة: no pasa nada. | The phrase: no pasa nada.
+
+@lesson Q1 | Repaso: unidad 46 | مراجعة الوحدة 46 | Review: unit 46
+intro | نراجع مشاكل السفر وaunque وa pesar de والأفعال مع حرف جر. | We review travel problems, aunque, a pesar de and verbs with prepositions.
+sum | انتهت الوحدة 46! في الوحدة القادمة: عادات الشعوب، ونهاية قصة الشريط. | Unit 46 done! Next: customs around the world, and the end of the tape story.
+words
+# A pesar de todo | رغم كل شيء | In spite of everything
+rule | aunque + فعل، a pesar de + اسم أو مصدر، a pesar de que + جملة. | aunque + verb, a pesar de + noun or infinitive, a pesar de que + clause.
+rule | en: pensar، confiar. con: soñar، contar. de: acordarse، depender. a: negarse. | en: pensar, confiar. con: soñar, contar. de: acordarse, depender. a: negarse.
+- ¿En qué piensas? | بمَ تفكّر؟ | What are you thinking about?
+- No depende de mí. | الأمر ليس بيدي. | It isn't up to me.
+- a pesar del miedo | رغم الخوف | in spite of fear
+- sin problemas | بلا مشاكل | without any problems
+> Aunque perdamos la conexión, encontraremos una solución. | حتى لو فاتتنا الرحلة التالية فسنجد حلًا. | Even if we miss the connection, we'll find a solution.
+> A pesar de la denuncia, nunca recuperé mi cámara. | رغم البلاغ لم أستعد كاميرتي أبدًا. | In spite of the police report, I never got my camera back.
+? Me han robado: tengo que ir a la ___. | comisaría / huelga / compensación | مركز الشرطة: la comisaría. | The police station: la comisaría.
+? A pesar de ___ sin dinero, no pidió ayuda. | quedarse / se quedó / quedando | a pesar de + مصدر. | a pesar de + infinitive.
+? Los pasajeros se quejaron ___ servicio. | del / al / en el | quejarse de + el = del. | quejarse de + el = del.
+? Puede que esté cerrado, pero aunque ___ cerrado, pasaremos a ver. | esté / está / estará | احتمال: aunque + subjuntivo. | A possibility: aunque + subjunctive.
+? Tu pasaporte está ___ desde mayo: no puedes viajar. | caducado / robado / desviado | انتهت صلاحيته: caducado. | Out of date: caducado.
+? ¿___ qué has soñado esta noche? | Con / De / En | soñar con. | soñar con.
+? ___ teníamos billete, no nos dejaron subir. | Aunque / A pesar de / Para que | قبل فعل مصرّف: aunque. | Before a conjugated verb: aunque.
+? Cancelaron el vuelo a última ___. | hora / vez / día | العبارة: a última hora. | The phrase: a última hora.

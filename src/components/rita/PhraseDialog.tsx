@@ -18,6 +18,7 @@ import {
   type PhraseExplanation,
   type PronounceStyle,
 } from "@/lib/rita-phrase";
+import { COURSE_LANGUAGES, type CourseLanguage } from "@/lib/course-language";
 import type { LearningItem } from "@/lib/rita-learning";
 import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { learnerText as lt } from "@/lib/learner-language";
@@ -61,8 +62,8 @@ export function PhraseDialog({
   context?: string;
   /** A non-modal study card with one pronunciation action. */
   compact?: boolean;
-  /** Set in a French lesson: the meaning is asked for in French and the browser's voice says it. */
-  learning?: "fr";
+  /** Set in a French or Spanish lesson: the meaning is asked for that language, and the browser says it. */
+  learning?: CourseLanguage;
   onClose: () => void;
   onPlayingChange?: (playing: boolean) => void;
   /** Called once per phrase with the word and its meaning, so it lands in the learner's Words list. */
@@ -151,10 +152,10 @@ export function PhraseDialog({
     };
   }, [explainFn, text, context, cacheContext, english, learning, attempt]);
 
-  // In a French lesson the browser's French voice can say a phrase before (or without) its meaning.
-  const french = learning === "fr" && explanation?.lang !== "en";
+  // In a French or Spanish lesson the browser's voice can say a phrase before (or without) its meaning.
+  const course = explanation?.lang === "en" ? undefined : learning;
   const lang =
-    french || explanation?.lang === "en"
+    course || explanation?.lang === "en"
       ? "en"
       : explanation?.lang === "de"
         ? "de"
@@ -170,13 +171,13 @@ export function PhraseDialog({
     onWord({
       term: text,
       meaning: explanation.translation_ar,
-      language: french ? "fr" : lang,
+      language: course ?? lang,
       kind: text.split(/\s+/).length > 2 ? "sentence" : "word",
       article: null,
       plural: null,
     });
     setSaved(true);
-  }, [explanation, french, lang, onWord, text]);
+  }, [explanation, course, lang, onWord, text]);
 
   const play = useCallback(
     async (style: PronounceStyle) => {
@@ -186,11 +187,15 @@ export function PhraseDialog({
       setBusy(style);
       setPlaying(null);
       stopPhraseAudio();
-      if (french) {
+      if (course) {
         setBusy(null);
         setPlaying(style);
         onPlayingChange?.(true);
-        const spoken = await speakPhrase(text, "fr-FR", style === "fast" ? 0.95 : 0.7);
+        const spoken = await speakPhrase(
+          text,
+          COURSE_LANGUAGES[course].speech,
+          style === "fast" ? 0.95 : 0.7,
+        );
         if (mine !== token.current) return;
         setPlaying(null);
         if (!spoken) setAudioError(true);
@@ -222,7 +227,7 @@ export function PhraseDialog({
       if (!played) setAudioError(true);
       onPlayingChange?.(false);
     },
-    [french, lang, onPlayingChange, text],
+    [course, lang, onPlayingChange, text],
   );
 
   if (compact)
@@ -329,7 +334,7 @@ export function PhraseDialog({
           <div className="min-w-0">
             {lang && (
               <p className="text-sm font-bold text-[var(--pp-accent-text)]">
-                {french ? "Français" : lang === "de" ? "Deutsch" : "English"}
+                {course ? COURSE_LANGUAGES[course].native : lang === "de" ? "Deutsch" : "English"}
               </p>
             )}
             <h2 dir="ltr" className="break-words text-[30px] font-bold leading-9">

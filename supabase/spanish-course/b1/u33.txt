@@ -1,0 +1,210 @@
+@unit 33 | ذكريات ورحلات | Memories and journeys
+
+@words W1 | تجارب السفر | Travel experiences
+el recorrido | الجولة، المسار | route, tour | El recorrido dura unas tres horas. | تستغرق الجولة نحو ثلاث ساعات. | The tour takes about three hours. | 🗺️
+la etapa | المرحلة | stage, leg of a trip | La primera etapa fue la más dura. | كانت المرحلة الأولى هي الأصعب. | The first stage was the hardest. | 🥾
+el itinerario | خط سير الرحلة | itinerary | Cambiamos el itinerario por la lluvia. | غيّرنا خط سير الرحلة بسبب المطر. | We changed the itinerary because of the rain. | 🧭
+el viajero | المسافر | traveller | Un buen viajero pregunta y escucha. | المسافر الجيد يسأل ويستمع. | A good traveller asks and listens. | 🧳
+la aventura | المغامرة | adventure | Cruzar el desierto fue una aventura. | كان عبور الصحراء مغامرة. | Crossing the desert was an adventure. | 🏜️
+recorrer | يجوب، يطوف في | to travel around | Queremos recorrer el sur de Chile. | نريد أن نجوب جنوب تشيلي. | We want to travel around the south of Chile. | 🚙
+alojarse | يقيم (في فندق أو بيت) | to stay (somewhere) | Es más cómodo alojarse cerca del centro. | الإقامة قرب المركز أكثر راحة. | It's more convenient to stay near the centre. | 🏨
+descubrir | يكتشف | to discover | Viajar es descubrir otras formas de vivir. | السفر هو اكتشاف طرق أخرى للعيش. | To travel is to discover other ways of living. | 🔎
+regatear | يساوم في السعر | to haggle | En este mercado es normal regatear. | المساومة أمر عادي في هذا السوق. | It's normal to haggle in this market. | 💬
+echar de menos | يشتاق إلى | to miss (someone) | Es normal echar de menos a la familia. | من الطبيعي أن نشتاق إلى العائلة. | It's normal to miss your family. | 💭
+inolvidable | لا يُنسى | unforgettable | Fue un viaje inolvidable para todos. | كانت رحلة لا تُنسى للجميع. | It was an unforgettable trip for everyone. | 🌟
+por el camino | في الطريق | on the way | Compramos fruta por el camino. | اشترينا فاكهة في الطريق. | We bought fruit on the way. | 🛤️
+* {Recorrimos} la isla en bicicleta. | طفنا في الجزيرة بالدراجات. | We went round the island by bike.
+* Nos {alojamos} en casa de una familia peruana. | أقمنا عند عائلة بيروفية. | We stayed with a Peruvian family.
+* Te he {echado} mucho de menos este mes. | اشتقت إليك كثيرًا هذا الشهر. | I've missed you a lot this month.
+* {Descubrí} esta playa por casualidad. | اكتشفت هذا الشاطئ بالصدفة. | I discovered this beach by chance.
+* Mi madre {regateó} y pagó la mitad. | ساومت أمي ودفعت نصف السعر. | My mother haggled and paid half.
+* Hicimos el viaje en tres {etapas}. | قمنا بالرحلة على ثلاث مراحل. | We did the trip in three stages.
+
+@lesson S1 | Contar un viaje | نحكي عن رحلة | Telling people about a trip
+intro | كيف نبدأ حكاية رحلة ونشدّ السامع؟ وكيف نتفاعل عندما يحكي لنا صديق ما حدث معه؟ | How do we start a travel story and keep people listening? And how do we react when a friend tells us theirs?
+sum | نبدأ: ¿Sabes lo que me pasó? Resulta que… ونتفاعل: ¡No me digas! ¿Y entonces qué hiciste? | We begin: ¿Sabes lo que me pasó? Resulta que… We react: ¡No me digas! ¿Y entonces qué hiciste?
+# Empezar y terminar | نبدأ وننهي | Beginning and ending
+rule | نبدأ الحكاية: ¿Sabes lo que me pasó en Lima? Resulta que perdí el móvil. | To begin a story: ¿Sabes lo que me pasó en Lima? Resulta que perdí el móvil.
+rule | نختم: Total, que llegamos a las tres de la mañana. Al final todo salió bien. | To round it off: Total, que llegamos a las tres de la mañana. Al final todo salió bien.
+- ¿Sabes lo que me pasó? | أتعرف ماذا حدث لي؟ | Do you know what happened to me?
+- Resulta que… | الذي حدث أنّ... | It turns out that…
+- Total, que… | وخلاصة الأمر أنّ... | So, to cut a long story short…
+- Al final todo salió bien. | في النهاية سار كل شيء على ما يرام. | In the end it all turned out well.
+- Fue una experiencia única. | كانت تجربة فريدة. | It was a unique experience.
+> Resulta que el hotel no tenía nuestra reserva. | الذي حدث أن الفندق لم يجد حجزنا. | It turned out the hotel didn't have our booking.
+> Total, que dormimos los cuatro en una habitación. | وخلاصة الأمر أننا نمنا نحن الأربعة في غرفة واحدة. | So in the end the four of us slept in one room.
+? ¿Sabes ___ me pasó en Quito? ¡Perdí el pasaporte! | lo que / el que / cual | شيء غير محدد: lo que me pasó. | Something not named: lo que me pasó.
+? ___ que el autobús ya había salido y no había otro. | Resulta / Resultado / Resultan | العبارة ثابتة: Resulta que. | The phrase is fixed: Resulta que.
+? Total, ___ volvimos a casa andando. | que / de / lo | العبارة: Total, que… | The phrase: Total, que…
+? Al ___ encontramos las llaves y todo salió bien. | final / finalmente / acabado | العبارة: al final = في النهاية. | The phrase: al final = in the end.
+? Aquel viaje a Petra fue ___ experiencia única. | una / un / uno | experiencia مؤنث. | experiencia is feminine.
+? Al final todo ___ bien y nadie se enfadó. | salió / salieron / salí | todo مفرد: todo salió bien. | todo is singular: todo salió bien.
+# Reaccionar a una historia | نتفاعل مع الحكاية | Reacting to a story
+rule | للدهشة: ¡No me digas! ¿En serio? وللتعاطف: ¡Qué mala suerte! | Surprise: ¡No me digas! ¿En serio? Sympathy: ¡Qué mala suerte!
+rule | نسأل ليكمل صاحب الحكاية: ¿Y entonces qué hiciste? ¿Y cómo acabó? | Ask, so that the story goes on: ¿Y entonces qué hiciste? ¿Y cómo acabó?
+- ¡No me digas! | غير معقول! | You don't say!
+- ¡Qué mala suerte! | يا له من حظ سيئ! | What bad luck!
+- ¡Qué susto! | يا لها من فزعة! | What a fright!
+- ¡Qué envidia! | كم أغبطك! | I'm so jealous!
+- ¿Y cómo acabó? | وكيف انتهى الأمر؟ | And how did it end?
+> ¿En serio? ¿Y entonces qué hicisteis? | حقًا؟ وماذا فعلتم عندها؟ | Really? And then what did you do?
+> A mí me pasó algo parecido en Marruecos. | حدث لي شيء مشابه في المغرب. | Something similar happened to me in Morocco.
+? Perdimos el avión por dos minutos. – ¡Qué mala ___! | suerte / envidia / prisa | العبارة: ¡Qué mala suerte! | The phrase: ¡Qué mala suerte!
+? Un perro enorme salió de la oscuridad. – ¡Qué ___! | susto / envidia / sueño | خوف مفاجئ: ¡Qué susto! | A sudden fright: ¡Qué susto!
+? Pasamos una semana en una playa del Caribe. – ¡Qué ___! | envidia / susto / retraso | نغبط صاحب الرحلة: ¡Qué envidia! | We wish we'd been there: ¡Qué envidia!
+? ¡No me ___! ¿Otra vez perdiste la maleta? | digas / dices / decir | العبارة أمر منفي: No me digas. | The phrase is a negative command: No me digas.
+? Se rompió el coche en el desierto. – ¿Y ___ qué hicisteis? | entonces / aunque / todavía | entonces = عندها، بعد ذلك. | entonces = then, at that point.
+? A mí también me ___ algo parecido en Perú. | pasó / pasé / pasaron | الفاعل algo: algo me pasó. | The subject is algo: algo me pasó.
+
+@words W2 | أماكن ومواقف محرجة | Places and mishaps
+el contratiempo | عائق طارئ | setback, mishap | Tuvimos un pequeño contratiempo con los billetes. | واجهنا عائقًا صغيرًا بخصوص التذاكر. | We had a small setback with the tickets. | 🚧
+el callejón | الزقاق | alley | El callejón no tenía salida. | لم يكن للزقاق مخرج. | The alley was a dead end. | 🧱
+el mirador | المطلّ | viewpoint | Desde el mirador se ve toda la bahía. | من المطلّ يُرى الخليج كله. | From the viewpoint you can see the whole bay. | 🔭
+el acantilado | الجرف البحري | cliff | No te acerques tanto al acantilado. | لا تقترب كثيرًا من الجرف. | Don't get so close to the cliff. | 🪨
+pintoresco | جميل وله طابع خاص | picturesque | Es un barrio pintoresco de casas blancas. | إنه حي ذو طابع خاص، بيوته بيضاء. | It's a picturesque district of white houses. | 🏘️
+animado | مليء بالحياة | lively | El puerto está muy animado por la noche. | الميناء مليء بالحياة ليلًا. | The harbour is very lively at night. | 🎉
+solitario | خالٍ من الناس | lonely, deserted | Era un camino solitario entre montañas. | كان طريقًا خاليًا بين الجبال. | It was a lonely road between mountains. | 🌫️
+quedarse tirado | يعلق في الطريق | to be stranded | Nadie quiere quedarse tirado en la carretera. | لا أحد يريد أن يعلق في الطريق السريع. | Nobody wants to be stranded on the road. | 🛻
+equivocarse de | يخطئ في (الشارع، الباب) | to get the wrong (street…) | Aquí es fácil equivocarse de calle. | من السهل هنا أن تخطئ في الشارع. | It's easy to take the wrong street here. | 🔀
+asustarse | يفزع | to get scared | No hay que asustarse por un ruido. | لا داعي للفزع بسبب صوت. | There's no need to get scared by a noise. | 😱
+tropezar | يتعثّر | to trip, to stumble | Es fácil tropezar en esta escalera. | من السهل أن تتعثّر على هذا الدرج. | It's easy to trip on these stairs. | 🤕
+menos mal | الحمد لله، لحسن الحظ | thank goodness | Todos estamos bien, menos mal. | كلنا بخير، الحمد لله. | We're all fine, thank goodness. | 😮‍💨
+* Nos {equivocamos} de tren y acabamos en Toledo. | أخطأنا في القطار وانتهينا في طليطلة. | We took the wrong train and ended up in Toledo.
+* {Tropecé} con una piedra y me caí. | تعثّرت بحجر ووقعت. | I tripped over a stone and fell.
+* El niño se {asustó} al oír el trueno. | فزع الطفل عند سماع الرعد. | The child got scared when he heard the thunder.
+* El coche se rompió y nos {quedamos} tirados. | تعطلت السيارة وعلقنا في الطريق. | The car broke down and we were stranded.
+* Las calles del centro son muy {animadas}. | شوارع المركز مليئة بالحياة. | The streets in the centre are very lively.
+* Subimos al {mirador} para ver la puesta de sol. | صعدنا إلى المطلّ لنرى الغروب. | We climbed to the viewpoint to see the sunset.
+
+@lesson G1 | Los pasados juntos | الأزمنة الماضية معًا | The past tenses together
+intro | نعرف أربعة أزمنة للماضي. الآن نستعملها معًا في الحكاية الواحدة: لكل زمن دوره. | We know four past tenses. Now we use them together in one story, where each has its own job.
+sum | he ido: تجربة. fui: حدث انتهى. era: وصف وخلفية. había ido: حدث قبل حدث آخر. | he ido: an experience. fui: a finished event. era: description, background. había ido: earlier than another past event.
+# ¿He ido o fui? | تجربة أم حدث انتهى؟ | Experience or finished event?
+rule | وقت انتهى (ayer، en 2020، hace un mes): Ayer fui a Toledo. | A finished time (ayer, en 2020, hace un mes): Ayer fui a Toledo.
+rule | تجربة في الحياة أو وقت لم ينتهِ: Nunca he ido a Cuba. Este año he viajado mucho. | A life experience or a time not over yet: Nunca he ido a Cuba. Este año he viajado mucho.
+rule | في أمريكا اللاتينية يقولون كثيرًا: Hoy fui، وفي إسبانيا: Hoy he ido. | In Latin America people often say: Hoy fui. In Spain: Hoy he ido.
+= ayer, en 2020, hace un mes | fui, viajé, vi | fui, viajé, vi
+= este año, alguna vez, nunca | he ido, he viajado, he visto | he ido, he viajado, he visto
+- ¿Has estado alguna vez en Petra? | هل زرت البتراء من قبل؟ | Have you ever been to Petra?
+- Estuve allí hace dos años. | كنت هناك قبل سنتين. | I was there two years ago.
+- Nunca he visto nada igual. | لم أرَ شيئًا كهذا قط. | I've never seen anything like it.
+> He visitado Granada tres veces; la última fue en mayo. | زرت غرناطة ثلاث مرات، آخرها في أيار. | I've visited Granada three times; the last was in May.
+> Hace un mes conocimos a un viajero de Bolivia. | قبل شهر تعرّفنا إلى مسافر من بوليفيا. | A month ago we met a traveller from Bolivia.
+? ¿Has ___ alguna vez en México? | estado / estuviste / estar | has + اسم المفعول: estado. | has + participle: estado.
+? El año pasado ___ cinco días en Quito. | pasamos / hemos pasado / pasábamos | وقت انتهى ومدة محددة: pasamos. | A finished time with a set length: pasamos.
+? Hace un mes ___ a mi prima en Sevilla. | visité / he visitado / visito | hace un mes وقت انتهى: visité. | hace un mes is a finished time: visité.
+? En mi vida he ___ un paisaje tan bonito. | visto / viendo / ver | he + اسم المفعول: visto. | he + participle: visto.
+? Este verano mis hermanos ___ recorrido el norte a pie. | han / son / están | الزمن المركب مع haber: han recorrido. | The perfect uses haber: han recorrido.
+? En 2015 mi padre ___ su primer viaje en avión. | hizo / ha hecho / hacía | حدث واحد في سنة انتهت: hizo. | One event in a finished year: hizo.
+# Era, fue, había sido | الخلفية والحدث وما قبله | Background, event, before that
+rule | الوصف والخلفية بـ imperfecto: Llovía y no había nadie en la calle. | Description and background: Llovía y no había nadie en la calle.
+rule | الحدث الذي يحرّك القصة بـ indefinido: De repente se fue la luz. | The event that moves the story on: De repente se fue la luz.
+rule | ما حدث قبل ذلك بـ había + اسم المفعول: El tren ya había salido. | What had happened before: había + participle: El tren ya había salido.
+- Llovía a cántaros. | كان المطر ينهمر بغزارة. | It was pouring with rain.
+- Se fue la luz. | انقطعت الكهرباء. | The lights went out.
+- El tren ya había salido. | كان القطار قد غادر. | The train had already left.
+- No habíamos reservado nada. | لم نكن قد حجزنا شيئًا. | We hadn't booked anything.
+> Era de noche y no conocíamos el pueblo. | كان الوقت ليلًا ولم نكن نعرف القرية. | It was night and we didn't know the village.
+> Llamé al hotel, pero ya habían dado mi habitación. | اتصلت بالفندق لكنهم كانوا قد أعطوا غرفتي لغيري. | I rang the hotel, but they'd already given my room away.
+? Cuando llegamos, el tren ya ___. Lo perdimos por un minuto. | había salido / ha salido / sale | غادر قبل وصولنا: había salido. | It left before we arrived: había salido.
+? ___ las ocho y la calle estaba vacía. | Eran / Fueron / Han sido | الساعة في الماضي: eran. | Clock time in the past: eran.
+? Estábamos cenando cuando ___ la luz. | se fue / se iba / se ha ido | حدث مفاجئ قطع العشاء: se fue. | A sudden event breaks in: se fue.
+? Yo nunca ___ en avión antes de aquel verano. | había viajado / he viajado / viajo | قبل وقت ماضٍ: había viajado. | Before a past moment: había viajado.
+? El hotel ___ pequeño, pero tenía un jardín precioso. | era / fue / ha sido | وصف مكان: era. | Describing a place: era.
+? Estaba cansado porque no ___ en toda la noche. | había dormido / duerme / ha dormir | السبب حدث قبل التعب: había dormido. | The cause came earlier: había dormido.
+
+@lesson G2 | Contar una historia | نروي حكاية | Telling a story
+intro | كلمات صغيرة تربط الأحداث: al principio، de repente، al final. وطريقة سهلة بدل cuando: al + مصدر. | Little words link the events: al principio, de repente, al final. And an easy alternative to cuando: al + infinitive.
+sum | De repente + indefinido للمفاجأة. و Al llegar = Cuando llegué. | De repente + the simple past for a surprise. And Al llegar = Cuando llegué.
+# De repente… | فجأة... | Suddenly…
+rule | نصف المشهد أولًا ثم نكسره: Caminábamos por la playa y, de repente, oímos un grito. | Set the scene, then break it: Caminábamos por la playa y, de repente, oímos un grito.
+rule | نرتّب الأحداث: al principio، un rato después، en ese momento، por fin. | Put events in order: al principio, un rato después, en ese momento, por fin.
+- al principio | في البداية | at first
+- de repente | فجأة | suddenly
+- en ese momento | في تلك اللحظة | at that moment
+- un rato después | بعد فترة قصيرة | a little while later
+- por fin | أخيرًا | at last
+> Al principio todo iba bien, pero en ese momento sonó el teléfono. | في البداية كان كل شيء جيدًا، لكن الهاتف رن في تلك اللحظة. | At first all was going well, but then the phone rang.
+> Un rato después salió el sol y seguimos el camino. | بعد فترة قصيرة أشرقت الشمس وأكملنا الطريق. | A while later the sun came out and we went on.
+? Caminábamos tranquilos y, de ___, oímos un grito. | repente / rápido / momento | العبارة: de repente = فجأة. | The phrase: de repente = suddenly.
+? Al ___ no entendía a nadie, pero poco a poco aprendí. | principio / primero / primera | العبارة: al principio = في البداية. | The phrase: al principio = at first.
+? Esperamos tres horas y por ___ llegó el autobús. | fin / final / acabar | العبارة: por fin = أخيرًا. | The phrase: por fin = at last.
+? Un ___ después encontramos el camino. | rato / hora / semana | un مذكر: un rato. | un is masculine: un rato.
+? En ese ___ alguien llamó a la puerta. | momento / vez / noche | ese مذكر: en ese momento. | ese is masculine: en ese momento.
+? Estaba leyendo en el balcón y de repente ___ un ruido. | oí / oía / oír | حدث مفاجئ: oí. | A sudden event: oí.
+# Al llegar… | عند الوصول... | On arriving…
+rule | المعنى عندما: Al llegar, llamé a mi madre = Cuando llegué, llamé a mi madre. | It means when: Al llegar, llamé a mi madre = Cuando llegué, llamé a mi madre.
+rule | الضمير يلتصق بالمصدر: Al verme, sonrió. | The pronoun joins the infinitive: Al verme, sonrió.
+rule | مع antes وdespués نحتاج de: antes de salir، después de cenar. | antes and después need de: antes de salir, después de cenar.
+- al abrir la puerta | عند فتح الباب | on opening the door
+- al verme | عندما رآني | when he saw me
+- al salir del hotel | عند الخروج من الفندق | on leaving the hotel
+- antes de subir | قبل الصعود | before going up
+= al + llegar | = cuando llegué, cuando llegó… | = cuando llegué, cuando llegó…
+> Al salir del metro, me equivoqué de calle. | عند خروجي من المترو أخطأت في الشارع. | On leaving the metro I took the wrong street.
+> Al vernos, la dueña del hostal nos abrió la puerta. | عندما رأتنا صاحبة النُّزل فتحت لنا الباب. | When she saw us, the hostel owner opened the door.
+? Al ___ la maleta, vi que no era la mía. | abrir / abrí / abriendo | بعد al مصدر: abrir. | After al, the infinitive: abrir.
+? Al ___, el perro corrió hacia mí. | verme / me ver / me vio | الضمير بعد المصدر: verme. | The pronoun follows the infinitive: verme.
+? ___ bajar del tren, tropecé y me caí. | Al / El / Cuando | قبل المصدر: al. cuando يحتاج فعلًا مصرّفًا. | Before an infinitive: al. cuando needs a conjugated verb.
+? Antes ___ irnos, dimos las gracias a la familia. | de / que / a | antes de + مصدر. | antes de + infinitive.
+? Cuando llegué, todos dormían. = Al ___, todos dormían. | llegar / llegué / llegado | cuando llegué = al llegar. | cuando llegué = al llegar.
+? Después de ___ la montaña, descansamos una hora. | subir / subimos / subiendo | بعد de مصدر: subir. | After de, the infinitive: subir.
+
+@lesson R1 | La cinta de Valencia (1): El rastro | شريط فالنسيا (1): سوق الأحد | The Valencia tape (1): The flea market
+intro | تبدأ هنا قصة جديدة ترافقنا في مستوى B1: سمير، مهندس صوت من إربد يعيش في فالنسيا، يشتري شيئًا قديمًا. | A new story begins and stays with us through B1: Samir, a sound engineer from Irbid living in Valencia, buys something old.
+sum | اشترى سمير آلة تسجيل قديمة، ووجد في داخلها شريطًا نسيه أحدهم. ماذا يوجد على الشريط؟ | Samir bought an old tape recorder and found a forgotten tape inside. What is on it?
+# Una grabadora vieja | آلة تسجيل قديمة | An old tape recorder
+rule | اقرأ وانتبه إلى الأزمنة: الوصف (era، tenía) والأحداث (vio، pagó) وما قبلها (había sacado). | Read and watch the tenses: description (era, tenía), events (vio, pagó) and what came before (había sacado).
+- el rastro | سوق الأغراض المستعملة | flea market
+- la grabadora | آلة التسجيل | tape recorder
+- la cinta | الشريط | tape
+- el polvo | الغبار | dust
+> Samir, de Irbid, tenía 28 años y trabajaba en un pequeño estudio de sonido de Valencia. | كان سمير من إربد، عمره 28 عامًا، ويعمل في استوديو صوت صغير في فالنسيا. | Samir, from Irbid, was 28 and worked in a small sound studio in Valencia.
+> Un domingo, al pasar por el rastro, vio una grabadora vieja entre platos y lámparas. | في يوم أحد، وهو يمر بالسوق، رأى آلة تسجيل قديمة بين الصحون والمصابيح. | One Sunday at the flea market, he saw an old tape recorder among plates and lamps.
+> «Quince euros, y no me haga preguntas», dijo el vendedor de mal humor. | قال البائع بمزاج سيئ: «خمسة عشر يورو، ولا تسألني شيئًا». | “Fifteen euros, and don't ask me any questions,” said the seller in a bad mood.
+> Samir pagó sin regatear, porque siempre le habían gustado los aparatos antiguos. | دفع سمير دون أن يساوم، لأنه أحب دائمًا الأجهزة القديمة. | Samir paid without haggling, because he had always liked old devices.
+> En casa le quitó el polvo y, de repente, la tapa se abrió sola. | في البيت أزال عنها الغبار، وفجأة انفتح الغطاء وحده. | At home he wiped off the dust and suddenly the lid opened by itself.
+> Dentro había una cinta que nadie había sacado en muchos años. | في داخلها كان شريط لم يخرجه أحد منذ سنوات طويلة. | Inside was a tape that nobody had taken out for many years.
+? Samir trabaja en un estudio de ___. | sonido / baile / fotografía | un pequeño estudio de sonido. | un pequeño estudio de sonido.
+? Samir vio la grabadora un ___. | domingo / viernes / martes | Un domingo, al pasar por el rastro… | Un domingo, al pasar por el rastro…
+? El vendedor estaba de mal ___. | humor / suerte / amor | de mal humor = بمزاج سيئ. | de mal humor = in a bad mood.
+? Samir pagó ___ euros. | quince / cinco / cincuenta | «Quince euros…» | «Quince euros…»
+? Samir no regateó porque ___. | le gustan los aparatos antiguos / tenía mucha prisa / conocía al vendedor | siempre le habían gustado los aparatos antiguos. | siempre le habían gustado los aparatos antiguos.
+? Dentro de la grabadora había ___. | una cinta / una carta / unas pilas | Dentro había una cinta. | Dentro había una cinta.
+# Frases para contar | جمل تفيدنا في الحكي | Useful phrases for stories
+rule | sin + مصدر = دون أن: Pagó sin regatear. Salió sin decir nada. | sin + infinitive = without …ing: Pagó sin regatear. Salió sin decir nada.
+rule | ننقل الكلام: dijo، preguntó، contestó. ويأتي الفاعل بعدها: preguntó Samir. | To quote someone: dijo, preguntó, contestó. The subject follows: preguntó Samir.
+- de mal humor | بمزاج سيئ | in a bad mood
+- sin decir nada | دون أن يقول شيئًا | without saying anything
+- quitar el polvo | يمسح الغبار | to dust
+- contestar | يجيب | to answer
+> Se marchó sin decir adiós. | رحل دون أن يودّع أحدًا. | He left without saying goodbye.
+> «¿Funciona?», preguntó Samir. | سأل سمير: «هل تعمل؟» | “Does it work?” asked Samir.
+? Entró en la sala sin ___ ruido. | hacer / hace / haciendo | sin + مصدر: sin hacer. | sin + infinitive: sin hacer.
+? «¿Cuánto cuesta?», ___ Samir. | preguntó / contestó / pagó | هذا سؤال: preguntó. | It is a question: preguntó.
+? «Son quince euros», ___ el vendedor. | contestó / preguntó / contesté | جواب، والفاعل هو: contestó. | An answer, and the subject is he: contestó.
+? Hoy mi jefe está ___ buen humor. | de / en / con | العبارة: estar de buen humor. | The phrase: estar de buen humor.
+? Se fue ___ despedirse de nadie. | sin / para / hasta | دون أن يودّع: sin despedirse. | Without saying goodbye: sin despedirse.
+? Voy a ___ el polvo de los muebles. | quitar / tirar / apagar | العبارة: quitar el polvo. | The phrase: quitar el polvo.
+
+@lesson Q1 | Repaso: unidad 33 | مراجعة الوحدة 33 | Review: unit 33
+intro | مراجعة كلمات السفر، والأزمنة الماضية الأربعة، وطريقة رواية الحكاية. | Review of travel words, the four past tenses, and how to tell a story.
+sum | راجعنا الوحدة 33. التالي: الدراسة والتعلّم، وصيغة جديدة مهمة جدًا: subjuntivo. | Unit 33 reviewed. Next: studying and learning, and a very important new form: the subjunctive.
+words
+# Un viaje para contar | رحلة تستحق أن تُحكى | A trip worth telling
+rule | الخلفية: era de noche. الحدث: se fue la luz. ما قبله: ya había cenado. تجربة: he viajado mucho. | Background: era de noche. Event: se fue la luz. Before: ya había cenado. Experience: he viajado mucho.
+rule | نربط بـ de repente، al final، و al + مصدر: al llegar. | Link with de repente, al final, and al + infinitive: al llegar.
+- Era de noche. | كان الوقت ليلًا. | It was night.
+- Ya había cenado. | كنت قد تعشيت. | I had already had dinner.
+- al volver a casa | عند العودة إلى البيت | on getting back home
+- ¡Qué viaje! | يا لها من رحلة! | What a trip!
+> Hacía sol y paseábamos por el puerto cuando vimos un delfín. | كان الجو مشمسًا وكنا نتمشى في الميناء عندما رأينا دلفينًا. | It was sunny and we were strolling by the harbour when we saw a dolphin.
+> Al volver al hotel, conté la historia a todos. | عند العودة إلى الفندق حكيت القصة للجميع. | On getting back to the hotel, I told everyone the story.
+? El verano pasado ___ una semana en Costa Rica. | estuvimos / hemos estado / estábamos | وقت انتهى ومدة محددة: estuvimos. | A finished time, a set length: estuvimos.
+? Cuando llegué al aeropuerto, mi avión ya ___. | había despegado / ha despegado / despega | قبل وصولي: había despegado. | Before I arrived: había despegado.
+? Al ___ la llave, me di cuenta de que era otra puerta. | sacar / saqué / sacando | al + مصدر: sacar. | al + infinitive: sacar.
+? Vivo en Chile y echo de ___ a mis padres. | menos / más / nada | العبارة: echar de menos = يشتاق. | The phrase: echar de menos = to miss.
+? Hacía calor y todos ___ cuando sonó el teléfono. | dormían / durmieron / han dormido | خلفية للحدث: dormían. | Background to the event: dormían.
+? Nos equivocamos ___ autobús y llegamos tarde. | de / a / por | الفعل مع de: equivocarse de. | The verb takes de: equivocarse de.
+? Nos quedamos ___ en la carretera durante dos horas. | tirados / animados / pintorescos | quedarse tirado = يعلق في الطريق. | quedarse tirado = to be stranded.
+? ¿Sabes lo que nos pasó? ___ que el hotel estaba cerrado. | Resulta / Además / Entonces | نبدأ بـ Resulta que. | We begin with Resulta que.

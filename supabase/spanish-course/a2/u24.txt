@@ -1,0 +1,214 @@
+@unit 24 | وقت الفراغ والثقافة | Free time and culture
+
+@words W1 | المسرح والمتحف | Theatre and museum
+la obra de teatro | المسرحية | play | Es una obra de teatro para niños. | إنها مسرحية للأطفال. | It's a play for children. | 🎭
+el escenario | خشبة المسرح | stage | Hay tres actores en el escenario. | على الخشبة ثلاثة ممثلين. | There are three actors on the stage. | 🎬
+la taquilla | شبّاك التذاكر | ticket office | La taquilla abre a las cinco. | يفتح شبّاك التذاكر في الخامسة. | The ticket office opens at five. | 🎟️
+la butaca | مقعد المسرح أو السينما | (theatre) seat | Mi butaca está al lado del pasillo. | مقعدي بجانب الممر. | My seat is next to the aisle. | 💺
+la fila | الصف (من المقاعد أو الناس) | row, queue | Estamos en la fila siete. | نحن في الصف السابع. | We're in row seven. | 🔢
+el público | الجمهور | audience | El público está muy contento. | الجمهور سعيد جدًا. | The audience is very happy. | 👥
+la exposición | المعرض | exhibition | La exposición termina el domingo. | ينتهي المعرض يوم الأحد. | The exhibition ends on Sunday. | 🖼️
+la visita guiada | الجولة مع مرشد | guided tour | La visita guiada dura una hora. | تستمر الجولة مع المرشد ساعة. | The guided tour lasts an hour. | 🧭
+el cartel | الملصق، الإعلان على الجدار | poster | Me gusta el cartel de esta obra. | يعجبني ملصق هذه المسرحية. | I like the poster for this play. | 📜
+aplaudir | يصفّق | to clap, to applaud | Todos empiezan a aplaudir. | يبدأ الجميع بالتصفيق. | Everyone starts to clap. | 👏
+agotado | نافد (بيع كله) | sold out | El concierto está agotado. | تذاكر الحفلة نفدت. | The concert is sold out. | 🚫
+la función | العرض (في المسرح) | performance, show | La función empieza a las ocho. | يبدأ العرض في الثامنة. | The performance starts at eight. | 🕗
+* Las entradas para el sábado están {agotadas}. | تذاكر يوم السبت نفدت. | The tickets for Saturday are sold out.
+* El público {aplaudió} durante cinco minutos. | صفّق الجمهور خمس دقائق. | The audience clapped for five minutes.
+* La {función} del sábado es a las nueve. | عرض يوم السبت في التاسعة. | Saturday's performance is at nine.
+* Nuestras {butacas} están muy cerca del escenario. | مقاعدنا قريبة جدًا من الخشبة. | Our seats are very near the stage.
+* Hay una {fila} muy larga delante del cine. | أمام السينما صف طويل جدًا من الناس. | There's a very long queue outside the cinema.
+* He visto una {exposición} de fotos antiguas. | رأيت معرضًا لصور قديمة. | I've seen an exhibition of old photos.
+
+@lesson S1 | Proponer un plan | نقترح برنامجًا | Suggesting a plan
+intro | نقترح على صديق مسرحية أو معرضًا، ونتفق على الموعد، ثم نشتري التذاكر من الشبّاك. | We suggest a play or an exhibition to a friend, agree on a time and buy the tickets at the box office.
+sum | ¿Te apetece ir al teatro? ¿Qué te parece el sábado? وعند الشبّاك: Dos entradas para las ocho. | ¿Te apetece ir al teatro? ¿Qué te parece el sábado? At the ticket office: Dos entradas para las ocho.
+# ¿Te apetece? | هل ترغب في ذلك؟ | Do you fancy it?
+rule | ¿Te apetece + مصدر؟ = هل ترغب في…؟: ¿Te apetece ver una exposición? | ¿Te apetece + infinitive? = Do you fancy…?: ¿Te apetece ver una exposición?
+rule | ¿Qué te parece + اسم؟ ومع جملة نضيف si: ¿Qué te parece si vamos el sábado? | ¿Qué te parece + noun? With a clause add si: ¿Qué te parece si vamos el sábado?
+rule | يعجبنا: ¡Buena idea! وإن لم يعجبنا: No me apetece mucho. ¿Por qué no…? | We like it: ¡Buena idea! We don't: No me apetece mucho. ¿Por qué no…?
+- ¿Te apetece un té? | هل ترغب في شاي؟ | Do you fancy a tea?
+- ¡Qué buena idea! | يا لها من فكرة جيدة! | What a good idea!
+- Me parece bien. | أراه مناسبًا. | That's fine with me.
+- Prefiero el domingo. | أفضّل يوم الأحد. | I'd rather go on Sunday.
+- No me apetece mucho. | لا رغبة لي كثيرًا. | I don't really feel like it.
+> ¿Te apetece ver una comedia esta noche? – ¡Sí, qué buena idea! | هل ترغب في مشاهدة مسرحية كوميدية الليلة؟ – نعم، فكرة جيدة! | Do you fancy seeing a comedy tonight? – Yes, what a good idea!
+> ¿Qué te parece si comemos algo antes de la película? | ما رأيك أن نأكل شيئًا قبل الفيلم؟ | How about having something to eat before the film?
+? ¿Te ___ ir al museo mañana? | apetece / apeteces / apetecen | مع المصدر: apetece. | With an infinitive: apetece.
+? ¿Qué te parece ___ vamos en metro? | si / de / a | اقتراح بجملة: ¿Qué te parece si…? | Suggesting with a clause: ¿Qué te parece si…?
+? ¿Vamos al teatro? – Sí, me parece ___. | bien / buena / buenos | العبارة: Me parece bien. | The phrase: Me parece bien.
+? Hoy no me apetece ___: estoy cansada. | salir / salgo / salido | بعد apetece المصدر: salir. | After apetece, the infinitive: salir.
+? ¿Una visita guiada? ¡Qué ___ idea! | buena / bien / buen | idea مؤنث: buena. | idea is feminine: buena.
+? ¿Te ___ unos churros? | apetecen / apetece / apeteces | churros جمع: apetecen، مثل gustan. | churros is plural: apetecen, like gustan.
+# En la taquilla | عند شبّاك التذاكر | At the ticket office
+rule | نطلب: Dos entradas para la obra de las ocho، por favor. | We ask: Dos entradas para la obra de las ocho, por favor.
+rule | quedar = يبقى: ¿Quedan entradas? والجواب: Quedan dos. Solo queda una. | quedar = to be left: ¿Quedan entradas? The answer: Quedan dos. Solo queda una.
+rule | نسأل عن الخصم: ¿Hay descuento para estudiantes? | Ask for a discount: ¿Hay descuento para estudiantes?
+- ¿Quedan entradas? | هل بقيت تذاكر؟ | Are there any tickets left?
+- ¿A qué hora empieza? | في أي ساعة يبدأ العرض؟ | What time does it start?
+- ¿Hay descuento? | هل هناك خصم؟ | Is there a discount?
+- cerca del escenario | قرب الخشبة | near the stage
+- Lo siento, está agotado. | آسف، نفدت التذاكر. | Sorry, it's sold out.
+> ¿Quedan entradas para esta noche? – Solo quedan dos, en la última fila. | هل بقيت تذاكر لهذه الليلة؟ – بقيت اثنتان فقط في الصف الأخير. | Any tickets left for tonight? – Only two, in the last row.
+> Soy estudiante. ¿Hay descuento? – Sí, son seis euros. | أنا طالب. هل هناك خصم؟ – نعم، السعر ستة يورو. | I'm a student. Is there a discount? – Yes, that's six euros.
+? Buenas tardes. Dos entradas ___ la obra de las ocho. | para / por / en | تذاكر لعرض: entradas para. | Tickets for a show: entradas para.
+? ¿___ entradas para mañana? – Sí, muchas. | Quedan / Queda / Quedas | entradas جمع: quedan. | entradas is plural: quedan.
+? Solo ___ una entrada, en la fila dos. | queda / quedan / quedo | una entrada مفرد: queda. | una entrada is singular: queda.
+? Lo siento, no quedan entradas: está ___. | agotado / gratuito / guiado | لم تبقَ تذاكر: agotado. | No tickets left: agotado.
+? ¿Hay ___ para estudiantes? – Sí, pagan la mitad. | descuento / público / cartel | يدفعون النصف: descuento. | They pay half: descuento.
+? ¿A qué ___ empieza la película? – A las nueve. | hora / fila / sala | نسأل عن الساعة: ¿A qué hora…? | We ask the time: ¿A qué hora…?
+
+@words W2 | الأفلام والكتب والآراء | Films, books and opinions
+el argumento | الحبكة، قصة الفيلم | plot | El argumento es muy sencillo. | الحبكة بسيطة جدًا. | The plot is very simple. | 🧩
+el actor | الممثل | actor | El actor es de Colombia. | الممثل من كولومبيا. | The actor is from Colombia. | 🤵
+la escena | المشهد | scene | La última escena es muy triste. | المشهد الأخير حزين جدًا. | The last scene is very sad. | 🎞️
+la comedia | الكوميديا، العمل المضحك | comedy | Es una comedia para toda la familia. | إنها كوميديا لكل العائلة. | It's a comedy for all the family. | 😂
+el estreno | العرض الأول | premiere, opening | El estreno es el viernes. | العرض الأول يوم الجمعة. | The premiere is on Friday. | 🌟
+los subtítulos | الترجمة المكتوبة على الشاشة | subtitles | Veo series con subtítulos en español. | أشاهد مسلسلات مع ترجمة إسبانية. | I watch series with Spanish subtitles. | 💬
+la actriz | الممثلة | actress | La actriz habla muy rápido. | تتكلم الممثلة بسرعة كبيرة. | The actress speaks very fast. | 👩‍🎤
+el autor | المؤلف | author | El autor del libro es chileno. | مؤلف الكتاب تشيلي. | The author of the book is Chilean. | ✒️
+el final | النهاية | ending | El final de la película es triste. | نهاية الفيلم حزينة. | The film has a sad ending. | 🔚
+emocionante | مشوّق، مثير | exciting | Es una historia emocionante. | إنها قصة مشوّقة. | It's an exciting story. | 🤩
+el éxito | النجاح | success | La película es un éxito. | الفيلم ناجح جدًا. | The film is a success. | 🏅
+recomendar | يوصي بـ، ينصح بـ | to recommend | ¿Me puedes recomendar una novela? | هل يمكنك أن توصي لي برواية؟ | Can you recommend me a novel? | 👍
+* La obra fue un gran {éxito} en México. | حققت المسرحية نجاحًا كبيرًا في المكسيك. | The play was a great success in Mexico.
+* Te {recomiendo} este libro: es precioso. | أنصحك بهذا الكتاب: إنه رائع. | I recommend this book: it's lovely.
+* No me gustó el {final} de la novela. | لم تعجبني نهاية الرواية. | I didn't like the ending of the novel.
+* Los niños se ríen en todas las {escenas}. | يضحك الأولاد في كل المشاهد. | The children laugh in every scene.
+* La película es en inglés, con {subtítulos}. | الفيلم بالإنجليزية ومعه ترجمة. | The film is in English, with subtitles.
+* Los {actores} salen al escenario y saludan. | يخرج الممثلون إلى الخشبة ويحيّون الجمهور. | The actors come on stage and wave.
+
+@lesson G1 | Desde, desde hace, hace | منذ وقبل | Since, for, ago
+intro | «أدرس منذ سنة» و«درست قبل سنة»: في الإسبانية نفرّق بينهما بـ desde hace وhace. | “I've been studying for a year” and “I studied a year ago”: Spanish tells them apart with desde hace and hace.
+sum | ما زال مستمرًا: مضارع + desde (تاريخ) أو desde hace (مدة). وانتهى: ماضٍ + hace (قبل). | Still going on: present + desde (a date) or desde hace (a length of time). Finished: past + hace (ago).
+# Estudio desde hace un año | أدرس منذ سنة | I've been studying for a year
+rule | desde + تاريخ أو نقطة بداية: Vivo aquí desde 2022، desde marzo، desde el lunes. | desde + a date or starting point: Vivo aquí desde 2022, desde marzo, desde el lunes.
+rule | desde hace + مدة: Vivo aquí desde hace dos años. | desde hace + a length of time: Vivo aquí desde hace dos años.
+rule | الشيء ما زال مستمرًا، فالفعل مضارع: Estudio español desde enero. | It's still going on, so the verb is in the present: Estudio español desde enero.
+- desde ayer | منذ أمس | since yesterday
+- desde hace una hora | منذ ساعة | for an hour
+- ¿Desde cuándo? | منذ متى؟ | Since when?
+- desde pequeño | منذ الصغر | since I was little
+- desde hace mucho | منذ وقت طويل | for a long time
+> Trabajo en este teatro desde hace seis meses. | أعمل في هذا المسرح منذ ستة أشهر. | I've been working at this theatre for six months.
+> ¿Desde cuándo tocas la guitarra? – Desde 2020. | منذ متى تعزف على الجيتار؟ – منذ 2020. | How long have you played the guitar? – Since 2020.
+? Vivo en Granada ___ 2022. | desde / desde hace / hace | تاريخ بداية: desde. | A starting date: desde.
+? Estudio español ___ dos años. | desde hace / desde / en | مدة ما زالت مستمرة: desde hace. | A length of time still going on: desde hace.
+? ¿Desde ___ conoces a Marta? – Desde marzo. | cuándo / cuánto / dónde | منذ متى: ¿Desde cuándo? | Since when: ¿Desde cuándo?
+? Trabajo aquí desde hace ___. | tres meses / marzo / el lunes | بعد desde hace مدة: tres meses. | After desde hace, a length of time: tres meses.
+? Desde hace un año ___ clases de teatro. ¡Me encantan! | tomo / tomé / tomaré | ما زال مستمرًا: المضارع tomo. | Still going on: the present, tomo.
+? No veo a Omar ___ el verano. | desde / desde hace / hace | نقطة بداية (الصيف): desde. | A starting point (the summer): desde.
+# Lo vi hace tres días | رأيته قبل ثلاثة أيام | I saw it three days ago
+rule | hace + مدة + فعل ماضٍ = قبل: Vi la película hace tres días. | hace + time + a past verb = ago: Vi la película hace tres días.
+rule | hace + مدة + que + مضارع = منذ: Hace dos años que vivo aquí. | hace + time + que + present = for: Hace dos años que vivo aquí.
+rule | hace لا يتغير أبدًا: hace un día، hace diez días. | hace never changes: hace un día, hace diez días.
+- hace un rato | قبل قليل | a while ago
+- hace mucho tiempo | قبل وقت طويل | a long time ago
+- hace poco | منذ وقت قريب | recently, not long ago
+- ¿Cuánto tiempo hace? | قبل كم من الوقت؟ | How long ago?
+> Compré las entradas hace una semana. | اشتريت التذاكر قبل أسبوع. | I bought the tickets a week ago.
+> Hace media hora que espero delante del cine. | أنتظر أمام السينما منذ نصف ساعة. | I've been waiting outside the cinema for half an hour.
+? Vi esa película ___ tres días. | hace / desde / desde hace | انتهى في الماضي: hace = قبل. | Finished in the past: hace = ago.
+? ¿Cuánto tiempo ___ que esperas? – Media hora. | hace / hacen / está | السؤال: ¿Cuánto tiempo hace que…? | The question: ¿Cuánto tiempo hace que…?
+? ___ cinco años que vivimos aquí. | Hace / Hacen / Desde | hace بالمفرد دائمًا. | Always singular hace.
+? Hace un mes ___ una exposición muy buena en Bilbao. | visité / visito / visitaré | قبل شهر: فعل ماضٍ، visité. | A month ago: a past verb, visité.
+? El museo abrió hace ___. | dos meses / marzo / ayer | بعد hace مدة: dos meses. | After hace, a length of time: dos meses.
+? Hace dos años que Sara ___ en Sevilla y está muy contenta allí. | vive / vivió / vivirá | hace … que مع شيء مستمر: مضارع. | hace … que for something still going on: present.
+
+@lesson G2 | Dije, pude, quise, puse | قلت، استطعت، أردت، وضعت | I said, I could, I wanted, I put
+intro | نعرف fui وhice وestuve وtuve. نضيف الآن أفعالًا نحتاجها كل يوم: قال، استطاع، أراد، وضع، جاء، نام. | We know fui, hice, estuve and tuve. Now more everyday verbs: said, could, wanted, put, came, slept.
+sum | جذر جديد + -e، -iste، -o، -imos، -isteis، -ieron: pude، puse، quise، vine، dije. وأيضًا: pidió، durmió. | New stem + -e, -iste, -o, -imos, -isteis, -ieron: pude, puse, quise, vine, dije. Also: pidió, durmió.
+# Dije, pude, vine | قلت، استطعت، جئت | I said, I could, I came
+rule | الجذور: poder ← pud-، poner ← pus-، saber ← sup-، querer ← quis-، venir ← vin-. | The stems: poder → pud-, poner → pus-, saber → sup-, querer → quis-, venir → vin-.
+rule | النهايات بلا نبرة: pude، pudiste، pudo، pudimos، pudisteis، pudieron. | The endings have no accent: pude, pudiste, pudo, pudimos, pudisteis, pudieron.
+rule | decir ← dije، traer ← traje، ومع ellos النهاية -eron: dijeron، trajeron. | decir → dije, traer → traje. With ellos the ending is -eron: dijeron, trajeron.
+- yo dije | قلتُ | I said
+- tú pusiste | وضعتَ | you put
+- ella quiso | أرادت | she wanted
+- nosotros vinimos | جئنا | we came
+- vosotros supisteis | عرفتم | you all found out
+- ellos trajeron | أحضروا | they brought
+> Quise comprar entradas, pero no pude: estaba todo agotado. | أردت أن أشتري تذاكر ولم أستطع: كل شيء نفد. | I wanted to buy tickets, but I couldn't: it was all sold out.
+> Mis primos vinieron a cenar y trajeron un pastel. | جاء أولاد عمي للعشاء وأحضروا كعكة. | My cousins came to dinner and brought a cake.
+? Ayer Marta me ___ la verdad. | dijo / dije / dijeron | decir مع ella: dijo. | decir with ella: dijo.
+? Yo no ___ ir al concierto porque estaba enfermo. | pude / pudo / pudieron | poder مع yo: pude. | poder with yo: pude.
+? Mis amigos me ___ que la obra era muy buena. | dijeron / dijo / dijimos | مع ellos وبلا i: dijeron. | With ellos and no i: dijeron.
+? ¿Dónde ___ tú las entradas? No las encuentro. | pusiste / puso / pusisteis | poner مع tú: pusiste. | poner with tú: pusiste.
+? Mis tíos ___ en tren el sábado pasado. | vinieron / vino / vinimos | venir مع ellos: vinieron. | venir with ellos: vinieron.
+? Leo no ___ ver la película otra vez. | quiso / quise / quisieron | querer مع él: quiso. | querer with él: quiso.
+# Pidió, durmió, vio | طلب، نام، رأى | He ordered, he slept, he saw
+rule | مع él وellos فقط: e ← i: pedí، لكن pidió، pidieron. ومثله preferir وsentir. | Only with él and ellos, e → i: pedí, but pidió, pidieron. The same for preferir and sentir.
+rule | o ← u: dormí، لكن durmió، durmieron. ومثله morir: murió. | o → u: dormí, but durmió, durmieron. The same for morir: murió.
+rule | قصيرة وبلا نبرة: ver ← vi، viste، vio. وdar ← di، diste، dio. | Short, with no accent: ver → vi, viste, vio. dar → di, diste, dio.
+- pidió un té | طلب شايًا | he ordered a tea
+- durmieron mal | ناموا بشكل سيئ | they slept badly
+- prefirió esperar | فضّل أن ينتظر | he preferred to wait
+- vi la escena | رأيت المشهد | I saw the scene
+- me dio su libro | أعطاني كتابه | he gave me his book
+> Yo pedí pescado y Rana pidió una sopa. | طلبتُ سمكًا وطلبت رنا شوربة. | I ordered fish and Rana ordered soup.
+> Vimos la película en casa y los niños se durmieron. | شاهدنا الفيلم في البيت ونام الأولاد. | We watched the film at home and the children fell asleep.
+? Anoche el bebé ___ diez horas. | durmió / dormí / durmieron | dormir مع él: durmió. | dormir with él: durmió.
+? Yo pedí un té y Omar ___ un zumo. | pidió / pidieron / pedí | pedir مع él: pidió. | pedir with él: pidió.
+? Mis padres ___ en un hotel pequeño. | durmieron / durmió / dormimos | مع ellos: durmieron. | With ellos: durmieron.
+? Yo ___ esa comedia el año pasado. | vi / vio / viste | ver مع yo: vi وبلا نبرة. | ver with yo: vi, no accent.
+? Al final, la actriz ___ las gracias al público. | dio / di / dieron | dar مع ella: dio. | dar with ella: dio.
+? Aquel día, Sara ___ el teatro al cine. | prefirió / preferí / prefirieron | preferir مع ella: prefirió. | preferir with ella: prefirió.
+
+@lesson R1 | El mapa de Cádiz (6): La foto | خريطة قادس (6): الصورة | The map of Cádiz (6): The photo
+intro | قال موظف الميناء إن مقهى البحّارة كان في مكان النجمة، ونصح نادية بزيارة معرض للصور القديمة. | The port clerk said a sailors' café used to stand at the star, and told Nadia to visit an exhibition of old photos.
+sum | في صورة من عام 1968 يظهر يوسف الشاب بجانب رجل أمام ورشة قوارب. من هو هذا الرجل؟ | In a photo from 1968, young Yusuf stands next to a man outside a boat workshop. Who is that man?
+# En la exposición | في المعرض | At the exhibition
+rule | اقرأ وابحث عن الأفعال الشاذة: vinieron، pude، vi، puse. ما مصدر كل فعل؟ | Read and find the irregular verbs: vinieron, pude, vi, puse. What is the infinitive of each?
+- el taller | الورشة | workshop
+- sonreír | يبتسم | to smile
+- el cristal | الزجاج | glass
+- debajo de | تحت | under, below
+> El sábado, Álvaro y su hermana vinieron a buscarme y fuimos a la exposición. | يوم السبت جاء ألبارو وأخته ليأخذاني وذهبنا إلى المعرض. | On Saturday Álvaro and his sister came to pick me up and we went to the exhibition.
+> Había fotos del puerto y del mercado. No pude verlas todas. | كانت هناك صور للميناء وللسوق. لم أستطع أن أراها كلها. | There were photos of the port and the market. I couldn't see them all.
+> De repente vi una foto de un taller de barcos, de hace más de cincuenta años. | فجأة رأيت صورة لورشة قوارب، عمرها أكثر من خمسين سنة. | Suddenly I saw a photo of a boat workshop, from more than fifty years ago.
+> Dos hombres jóvenes sonreían delante de un barco. ¡Uno era mi abuelo Yusuf! | كان شابان يبتسمان أمام قارب. وكان أحدهما جدّي يوسف! | Two young men were smiling in front of a boat. One of them was my grandfather Yusuf!
+> Puse la mano en el cristal y no pude decir nada. | وضعت يدي على الزجاج ولم أستطع أن أقول شيئًا. | I put my hand on the glass and couldn't say anything.
+> Debajo leí: «Taller de barcos, 1968». ¿Y el otro hombre? No había ningún nombre. | تحتها قرأت: «ورشة قوارب، 1968». والرجل الآخر؟ لم يكن هناك أي اسم. | Below it I read: “Boat workshop, 1968”. And the other man? There was no name.
+? Nadia fue a la exposición con Álvaro y ___. | su hermana / Doña Pilar / su madre | Álvaro y su hermana vinieron a buscarme. | Álvaro y su hermana vinieron a buscarme.
+? En la exposición había fotos del ___. | puerto y del mercado / hospital y del parque / aeropuerto | Había fotos del puerto y del mercado. | Había fotos del puerto y del mercado.
+? La foto importante era de un ___. | taller de barcos / café / teatro | Vi una foto de un taller de barcos. | Vi una foto de un taller de barcos.
+? En la foto había dos ___. | hombres / mujeres / niños | Dos hombres jóvenes sonreían. | Dos hombres jóvenes sonreían.
+? Uno de los hombres era ___. | Yusuf / Álvaro / el director | ¡Uno era mi abuelo Yusuf! | ¡Uno era mi abuelo Yusuf!
+? Debajo de la foto no había ___. | nombres / fecha / letras | No había ningún nombre. | No había ningún nombre.
+# Hablar de una foto | نتكلم عن صورة | Talking about a photo
+rule | المكان في الصورة: a la izquierda، a la derecha، en el centro، al fondo. | Where things are: a la izquierda, a la derecha, en el centro, al fondo.
+rule | uno … el otro = أحدهما … والآخر: Uno era alto y el otro era bajo. | uno … el otro = one … the other: Uno era alto y el otro era bajo.
+rule | صورة من زمن: una foto de 1968، una foto de hace cincuenta años. | A photo from a certain time: una foto de 1968, una foto de hace cincuenta años.
+- a la izquierda | على اليسار | on the left
+- al fondo | في الخلفية | in the background
+- en blanco y negro | بالأبيض والأسود | in black and white
+- uno … el otro | أحدهما … والآخر | one … the other
+> En esta foto estoy a la derecha, y al fondo se ve el mar. | أنا في هذه الصورة على اليمين، وفي الخلفية يظهر البحر. | In this photo I'm on the right, and you can see the sea in the background.
+> Tengo dos hermanos: uno vive en Amán y el otro, en Aqaba. | عندي أخوان: أحدهما يعيش في عمّان والآخر في العقبة. | I have two brothers: one lives in Amman and the other in Aqaba.
+? En la foto, mi madre está ___ la derecha. | a / en / de | العبارة: a la derecha. | The phrase: a la derecha.
+? Tengo dos perros: uno es negro y ___ es blanco. | el otro / otro uno / el otros | الثاني من اثنين: el otro. | The second of two: el otro.
+? Es una foto ___ hace treinta años. | de / en / por | صورة من زمن: de hace treinta años. | A photo from a time: de hace treinta años.
+? Es una foto antigua, en blanco y ___. | negro / negra / rojo | العبارة: en blanco y negro. | The phrase: en blanco y negro.
+? Delante está la casa y al ___ hay montañas. | fondo / detrás / lejos | في الخلفية: al fondo. | In the background: al fondo.
+
+@lesson Q1 | Repaso: unidad 24 | مراجعة الوحدة 24 | Review: unit 24
+intro | مراجعة المسرح والمتحف والأفلام، وdesde وhace، والأفعال الماضية الشاذة. | Review of theatre, museums and films, desde and hace, and the irregular past verbs.
+sum | راجعنا الوحدة 24. التالي: كيف يبدو الناس وما طباعهم وماذا يلبسون. | Unit 24 reviewed. Next: what people look like, their character and their clothes.
+words
+# ¿Qué tal la película? | كيف كان الفيلم؟ | How was the film?
+rule | desde + بداية، desde hace + مدة (مستمر)، hace + مدة (قبل). | desde + a start, desde hace + a length of time (still going), hace + time (ago).
+rule | pude، puse، quise، supe، vine، dije، traje. وأيضًا: pidió، durmió، vio، dio. | pude, puse, quise, supe, vine, dije, traje. Also: pidió, durmió, vio, dio.
+- La vi hace un mes. | شاهدتها قبل شهر. | I saw it a month ago.
+- Me pareció aburrida. | وجدتها مملّة. | I found it boring.
+- Te la recomiendo. | أنصحك بها. | I recommend it to you.
+- No pude terminarla. | لم أستطع أن أنهيها. | I couldn't finish it.
+> Hace dos semanas vinieron mis tíos y vimos una obra de teatro. | قبل أسبوعين جاء أعمامي وشاهدنا مسرحية. | Two weeks ago my aunt and uncle came and we saw a play.
+> Me gusta el cine desde pequeño, pero hace un año que no voy. | أحب السينما منذ الصغر لكنني لم أذهب منذ سنة. | I've loved the cinema since I was little, but I haven't been for a year.
+? Trabajo en el museo ___ enero. | desde / desde hace / hace | نقطة بداية: desde. | A starting point: desde.
+? Vi la exposición ___ una semana. | hace / desde / desde hace | قبل أسبوع: hace una semana. | A week ago: hace una semana.
+? Anoche no ___ dormir. Había mucho ruido en mi calle. | pude / puse / pudiste | poder مع yo: pude. | poder with yo: pude.
+? Los actores ___ que era su última obra. | dijeron / dijo / dijisteis | decir مع ellos: dijeron. | decir with ellos: dijeron.
+? No quedan entradas: están ___. | agotadas / gratuitas / guiadas | لم تبقَ تذاكر: agotadas. | No tickets left: agotadas.
+? Al final de la obra, el ___ aplaudió mucho. | público / estreno / escenario | من يصفّق هو الجمهور: el público. | The audience claps: el público.
+? ¿Te ___ ver una comedia esta tarde? | apetece / apetecen / apeteces | مع المصدر: apetece. | With an infinitive: apetece.
+? El camarero vino y Sara ___ un helado. | pidió / pedí / pidieron | pedir مع ella: pidió. | pedir with ella: pidió.

@@ -1,0 +1,214 @@
+@unit 27 | السفر والمطار | Travel and the airport
+
+@words W1 | في المطار والطائرة | At the airport and on the plane
+el vuelo | الرحلة الجوية | flight | Mi vuelo sale a las siete. | تقلع رحلتي في السابعة. | My flight leaves at seven. | ✈️
+la tarjeta de embarque | بطاقة الصعود إلى الطائرة | boarding pass | Tengo la tarjeta de embarque en el móvil. | بطاقة الصعود على هاتفي. | I have my boarding pass on my phone. | 🎫
+la puerta de embarque | بوابة الصعود | boarding gate | ¿Dónde está la puerta de embarque? | أين بوابة الصعود؟ | Where is the boarding gate? | 🚪
+el mostrador | مكتب الاستقبال، الكاونتر | counter, desk | Hay mucha gente en el mostrador. | هناك ناس كثيرون عند الكاونتر. | There are a lot of people at the desk. | 🛎️
+la aduana | الجمارك | customs | En la aduana abrieron mi maleta. | في الجمارك فتحوا حقيبتي. | They opened my suitcase at customs. | 🛃
+el retraso | التأخير | delay | El avión tiene un retraso de dos horas. | الطائرة متأخرة ساعتين. | The plane has a two-hour delay. | ⏳
+la ventanilla | النافذة (في طائرة أو حافلة) | window (of a plane or bus) | Desde la ventanilla veo las nubes. | من النافذة أرى الغيوم. | I can see the clouds from the window. | 🪟
+el asiento | المقعد | seat | Perdone, este es mi asiento. | عفوًا، هذا مقعدي. | Excuse me, this is my seat. | 💺
+la escala | التوقف في الطريق (ترانزيت) | stopover | Hacemos escala en Madrid. | نتوقف في مدريد في الطريق. | We have a stopover in Madrid. | 🔁
+despegar | تقلع (الطائرة) | to take off | El avión va a despegar ahora. | ستقلع الطائرة الآن. | The plane is going to take off now. | 🛫
+aterrizar | تهبط (الطائرة) | to land | Acabamos de aterrizar en Amán. | هبطنا الآن في عمّان. | We've just landed in Amman. | 🛬
+facturar | يسلّم الحقائب للشحن | to check in (luggage) | Quiero facturar dos maletas. | أريد أن أشحن حقيبتين. | I want to check in two suitcases. | 🧳
+* Nuestro avión {despegó} con una hora de retraso. | أقلعت طائرتنا متأخرة ساعة. | Our plane took off an hour late.
+* ¿Prefiere {ventanilla} o pasillo? | هل تفضّل النافذة أم الممر؟ | Do you prefer window or aisle?
+* {Aterrizamos} en Bogotá a medianoche. | هبطنا في بوغوتا عند منتصف الليل. | We landed in Bogotá at midnight.
+* No he {facturado} nada, solo llevo una mochila. | لم أشحن شيئًا، معي حقيبة ظهر فقط. | I haven't checked anything in, I've only got a backpack.
+* Los {asientos} de este avión son pequeños. | مقاعد هذه الطائرة صغيرة. | The seats on this plane are small.
+* El {vuelo} directo es más caro. | الرحلة المباشرة أغلى. | The direct flight is more expensive.
+
+@lesson S1 | En el aeropuerto | في المطار | At the airport
+intro | نسلّم الحقائب ونختار المقعد، ونحلّ مشكلة صغيرة: تأخير أو حقيبة لم تصل. | We check in our luggage, choose a seat and solve a small problem: a delay or a suitcase that hasn't arrived.
+sum | Quisiera facturar esta maleta. وعند المشكلة: Mi maleta no ha llegado. ¿Qué puedo hacer? | Quisiera facturar esta maleta. And for a problem: Mi maleta no ha llegado. ¿Qué puedo hacer?
+# En el mostrador | عند الكاونتر | At the check-in desk
+rule | نطلب بلطف بـ Quisiera + مصدر: Quisiera facturar esta maleta. | Ask politely with Quisiera + infinitive: Quisiera facturar esta maleta.
+rule | الموظف يخاطبنا بـ usted: ¿Lleva equipaje de mano? ¿Me deja su pasaporte? | The clerk uses usted: ¿Lleva equipaje de mano? ¿Me deja su pasaporte?
+- ¿Me deja su pasaporte? | هل تعطيني جواز سفرك؟ | May I have your passport?
+- ¿Ventanilla o pasillo? | نافذة أم ممر؟ | Window or aisle?
+- el equipaje de mano | أمتعة اليد | hand luggage
+- un billete de ida y vuelta | تذكرة ذهاب وعودة | a return ticket
+- Aquí tiene. | تفضّل. | Here you are.
+> Quisiera un asiento de ventanilla, por favor. | أودّ مقعدًا بجانب النافذة من فضلك. | I'd like a window seat, please.
+> Embarcan a las diez por la puerta doce. | الصعود في العاشرة من البوابة اثنتي عشرة. | Boarding is at ten, gate twelve.
+? Buenos días, ___ facturar esta maleta. | quisiera / quiere / quieres | طلب مهذب: quisiera. | A polite request: quisiera.
+? Señor, ¿me ___ su pasaporte, por favor? | deja / dejas / dejo | مع usted: deja. | With usted: deja.
+? ¿Prefiere ventanilla o ___? | pasillo / aduana / retraso | المقعد بجانب الممر: pasillo. | A seat by the aisle: pasillo.
+? Voy y vuelvo: quiero un billete de ida y ___. | vuelta / vuelo / viaje | ذهاب وعودة: ida y vuelta. | There and back: ida y vuelta.
+? ¿Su pasaporte? – Sí, aquí ___. | tiene / tienes / hay | مع usted: Aquí tiene. | With usted: Aquí tiene.
+? Esta mochila es mi equipaje de ___: va conmigo. | mano / pie / casa | حقيبة نحملها معنا: equipaje de mano. | The bag you keep with you: equipaje de mano.
+# Hay un problema | هناك مشكلة | There's a problem
+rule | نشرح المشكلة بـ pretérito perfecto: Mi maleta no ha llegado. He perdido el vuelo. | Explain the problem with the pretérito perfecto: Mi maleta no ha llegado. He perdido el vuelo.
+rule | ثم نسأل: ¿Qué puedo hacer? ¿Cuándo sale el próximo vuelo? | Then ask: ¿Qué puedo hacer? ¿Cuándo sale el próximo vuelo?
+- He perdido el vuelo. | فاتتني الرحلة. | I've missed the flight.
+- Han cancelado el vuelo. | ألغوا الرحلة. | They've cancelled the flight.
+- Mi maleta está rota. | حقيبتي مكسورة. | My suitcase is broken.
+- El vuelo sale con retraso. | الرحلة متأخرة. | The flight is late leaving.
+- rellenar un formulario | يعبّئ نموذجًا | to fill in a form
+> Perdone, mi maleta no ha llegado. ¿Qué puedo hacer? | عفوًا، لم تصل حقيبتي. ماذا أفعل؟ | Excuse me, my suitcase hasn't arrived. What can I do?
+> Su maleta llegará mañana y la llevaremos a su hotel. | ستصل حقيبتك غدًا وسنأخذها إلى فندقك. | Your suitcase will arrive tomorrow and we'll take it to your hotel.
+? Espero desde hace una hora y mi maleta no ha ___. | llegado / llegar / llega | بعد ha: llegado. | After ha: llegado.
+? Llegué tarde al aeropuerto y ___ el vuelo. | perdí / perdió / pierde | yo في الماضي: perdí. | yo in the past: perdí.
+? El vuelo no sale hoy: lo han ___. | cancelado / aterrizado / facturado | لن تقلع اليوم: cancelado. | It isn't leaving today: cancelado.
+? El avión sale ___ dos horas de retraso. | con / por / a | العبارة: con retraso. | The phrase: con retraso.
+? Hay que ___ este formulario con su nombre. | rellenar / despegar / asar | نعبّئ نموذجًا: rellenar. | To fill in a form: rellenar.
+? ¿Cuándo sale el ___ vuelo a Lima? | próximo / próxima / pasado | vuelo مذكر، والموعد قادم: próximo. | vuelo is masculine and still to come: próximo.
+
+@words W2 | العطلة والسياحة | Holidays and tourism
+la arena | الرمل | sand | Los niños juegan con la arena. | يلعب الأطفال بالرمل. | The children play with the sand. | 🏖️
+la sombrilla | مظلة الشاطئ | beach umbrella | Hace mucho sol, abre la sombrilla. | الشمس قوية، افتح المظلة. | It's very sunny, open the beach umbrella. | ⛱️
+el crucero | الرحلة البحرية بالسفينة | cruise | Mis tíos hicieron un crucero por el Nilo. | قام عمي وزوجته برحلة نيلية. | My aunt and uncle went on a Nile cruise. | 🛳️
+la muralla | السور القديم | (city) wall | La muralla es del siglo quince. | يعود السور إلى القرن الخامس عشر. | The wall is from the fifteenth century. | 🏰
+el seguro de viaje | تأمين السفر | travel insurance | ¿Tienes seguro de viaje? | هل عندك تأمين سفر؟ | Do you have travel insurance? | 🛡️
+la oficina de turismo | مكتب السياحة | tourist office | En la oficina de turismo hay mapas gratis. | في مكتب السياحة خرائط مجانية. | There are free maps at the tourist office. | ℹ️
+el guía | المرشد السياحي | tour guide | El guía habla tres idiomas. | المرشد يتكلم ثلاث لغات. | The guide speaks three languages. | 🚩
+la temporada alta | موسم الذروة | high season | En temporada alta todo es más caro. | في موسم الذروة كل شيء أغلى. | Everything is more expensive in high season. | 📈
+cancelar | يلغي | to cancel | Tuvimos que cancelar el viaje. | اضطررنا إلى إلغاء الرحلة. | We had to cancel the trip. | 🚫
+hacer turismo | يقوم بالسياحة | to go sightseeing | En abril es agradable hacer turismo. | السياحة في نيسان ممتعة. | It's pleasant to go sightseeing in April. | 🗺️
+quejarse | يشتكي | to complain | Fue a la recepción para quejarse. | ذهب إلى الاستقبال ليشتكي. | He went to reception to complain. | 😤
+perderse | يضيع، يتوه | to get lost | Es fácil perderse en el centro. | من السهل أن تتوه في وسط المدينة. | It's easy to get lost in the centre. | 🧭
+* Nos {perdimos} en las calles de Granada. | تُهنا في شوارع غرناطة. | We got lost in the streets of Granada.
+* El hotel ha {cancelado} nuestra reserva. | ألغى الفندق حجزنا. | The hotel has cancelled our booking.
+* Los {turistas} hacen fotos del castillo. | يصوّر السيّاح القلعة. | The tourists are taking photos of the castle.
+* {Recorrimos} Perú en autobús. | تجوّلنا في بيرو بالحافلة. | We travelled around Peru by bus.
+* Mi padre siempre se {queja} del ruido. | أبي يشتكي دائمًا من الضجة. | My father always complains about the noise.
+* La {arena} de esta playa es blanca. | رمل هذا الشاطئ أبيض. | The sand on this beach is white.
+
+@lesson G1 | Por y para | الفرق بين por وpara | Por and para
+intro | por وpara يترجمان أحيانًا بكلمة واحدة، لكن para تنظر إلى الهدف، وpor تنظر إلى السبب أو الطريق. | por and para are sometimes translated the same way, but para looks at the goal and por at the reason or the way.
+sum | para: هدف، شخص، وجهة، موعد نهائي. por: سبب، مرور، وسيلة، وقت من اليوم، سعر. | para: goal, person, destination, deadline. por: cause, passing through, means, part of the day, price.
+# Para: la meta | para: الهدف | Para: the goal
+rule | para + مصدر = لكي: Ahorro para viajar. para + شخص: Es para ti. | para + infinitive = in order to: Ahorro para viajar. para + person: Es para ti.
+rule | الوجهة: Salgo para Lima. الموعد النهائي: Lo necesito para el lunes. | Destination: Salgo para Lima. Deadline: Lo necesito para el lunes.
+rule | الرأي: Para mí، es el mejor hotel. | An opinion: Para mí, es el mejor hotel.
+- Es para mi madre. | إنه لأمي. | It's for my mother.
+- para descansar | لكي أرتاح | in order to rest
+- el autobús para Sevilla | الحافلة المتجهة إلى إشبيلية | the bus to Seville
+- para mañana | لموعد أقصاه غدًا | (due) for tomorrow
+- una mesa para dos | طاولة لشخصين | a table for two
+> Estudio español para trabajar en México. | أدرس الإسبانية لكي أعمل في المكسيك. | I'm studying Spanish so I can work in Mexico.
+> Necesito el pasaporte para el viernes. | أحتاج جواز السفر قبل يوم الجمعة. | I need the passport by Friday.
+? Toma, este regalo es ___ ti. | para / por / de | شخص يستلم الهدية: para. | The person who receives it: para.
+? Ahorro dinero ___ viajar a Chile. | para / por / en | الهدف + مصدر: para. | A goal + infinitive: para.
+? El vuelo ___ Buenos Aires sale a las diez. | para / por / en | الوجهة: para. | The destination: para.
+? Termina el trabajo ___ el lunes: el martes es tarde. | para / por / en | الموعد النهائي: para. | A deadline: para.
+? ¿___ qué sirve esto? – Es para abrir la maleta. | Para / Por / En | نسأل عن الغرض: ¿Para qué? | Asking about the purpose: ¿Para qué?
+? Una mesa ___ cuatro personas, por favor. | para / por / en | لمن الطاولة: para. | Who the table is for: para.
+# Por: la causa y el camino | por: السبب والطريق | Por: the cause and the way
+rule | السبب: Cerraron por la nieve. الشكر: Gracias por todo. | Cause: Cerraron por la nieve. Thanks: Gracias por todo.
+rule | المرور والمكان: El tren pasa por Toledo. الوسيلة: por teléfono، por correo. | Passing through: El tren pasa por Toledo. Means: por teléfono, por correo.
+rule | وقت اليوم: por la mañana. السعر والمبادلة: Lo compré por diez euros. | Part of the day: por la mañana. Price, exchange: Lo compré por diez euros.
+- por la lluvia | بسبب المطر | because of the rain
+- por la tarde | بعد الظهر | in the afternoon
+- pasear por la playa | يتمشى على الشاطئ | to walk along the beach
+- por teléfono | بالهاتف | by phone
+- por eso | لهذا السبب | that's why
+> No salimos por el mal tiempo. | لم نخرج بسبب الطقس السيئ. | We didn't go out because of the bad weather.
+> Viajamos por todo el sur en coche. | سافرنا في كل الجنوب بالسيارة. | We travelled all over the south by car.
+? Cerraron el aeropuerto ___ la nieve. | por / para / en | الثلج هو السبب: por. | The snow is the cause: por.
+? El autobús pasa ___ Córdoba antes de llegar a Cádiz. | por / para / a | المرور من مكان: pasar por. | Going through a place: pasar por.
+? Hablo con mis padres ___ teléfono. | por / para / en | الوسيلة: por teléfono. | The means: por teléfono.
+? Muchas gracias ___ tu ayuda. | por / para / de | نشكر بـ gracias por. | We thank with gracias por.
+? Compré esta sombrilla ___ doce euros. | por / para / desde | السعر: por. | The price: por.
+? Trabajo por la mañana ___ estudiar por la tarde. | para / por / de | الهدف + مصدر: para estudiar. | The goal + infinitive: para estudiar.
+
+@lesson G2 | Me lo, te lo, se lo | ضميران معًا | Two pronouns together
+intro | «أعطني إياه، أرسلها لك»: بالإسبانية نضع ضميرين معًا، والشخص يأتي أولًا. | “Give it to me, I'll send it to you”: Spanish puts two pronouns together, and the person comes first.
+sum | الشخص ثم الشيء: me lo، te la، nos los. وle أو les قبل lo، la، los، las تصبح se: Se lo doy. | Person, then thing: me lo, te la, nos los. And le or les before lo, la, los, las becomes se: Se lo doy.
+# Te lo doy | أعطيك إياه | I'll give it to you
+rule | الترتيب: الشخص (me، te، nos، os) ثم الشيء (lo، la، los، las): Te lo doy. | The order: person (me, te, nos, os), then thing (lo, la, los, las): Te lo doy.
+rule | lo أو la حسب الاسم: el billete ← Te lo doy. la maleta ← Te la doy. | lo or la depends on the noun: el billete → Te lo doy. la maleta → Te la doy.
+rule | مع المصدر والأمر في الآخر وبكلمة واحدة: ¿Puedes dármelo? ¡Dámelo! | With an infinitive or a command, at the end in one word: ¿Puedes dármelo? ¡Dámelo!
+- Te lo doy. | أعطيك إياه. | I'll give it to you.
+- Me la regaló Sara. | أهدتني إياها سارة. | Sara gave it to me as a present.
+- Nos los envían hoy. | يرسلونها لنا اليوم. | They're sending them to us today.
+- ¿Me lo explicas? | هل تشرحه لي؟ | Can you explain it to me?
+- Quiero enseñártelo. | أريد أن أريك إياه. | I want to show it to you.
+> ¿Tienes un folleto? ¿Me lo dejas un momento? | هل عندك كتيّب؟ هل تعيرني إياه لحظة؟ | Do you have a leaflet? Can you lend it to me for a moment?
+> La maleta es nueva: me la compró mi hermano. | الحقيبة جديدة: اشتراها لي أخي. | The suitcase is new: my brother bought it for me.
+? ¿Me dejas tu mochila? – Sí, ___ dejo. | te la / te lo / la te | mochila مؤنث: te la. | mochila is feminine: te la.
+? ¿Quién te compró el billete? – ___ compró mi padre. | Me lo / Te lo / Lo me | لي = me، والتذكرة = lo. | To me = me, the ticket = lo.
+? ¿Nos envían las llaves? – Sí, ___ envían hoy. | nos las / las nos / nos los | الشخص ثم las: nos las. | Person first, then las: nos las.
+? Tengo dos fotos del viaje. ¿___ enseño, Lina? | Te las / Te los / Las te | fotos مؤنث جمع: te las. | fotos is feminine plural: te las.
+? Necesito tu folleto. ¿Puedes ___? | dármelo / me lo dar / dármela | بعد puedes: المصدر + me + lo. | After puedes: infinitive + me + lo.
+? No entiendo este mapa. ¿Me ___ explicas? | lo / la / le | mapa مذكر رغم -a: lo. | mapa is masculine in spite of -a: lo.
+# Se lo doy | أعطيه إياه | I'll give it to him or her
+rule | لا نقول أبدًا le lo أو les lo. نقول se lo: ¿El libro? Se lo di a Omar. | We never say le lo or les lo. We say se lo: ¿El libro? Se lo di a Omar.
+rule | se هنا = له، لها، لهم، لحضرتك. وللتوضيح نضيف a ella، a ellos، a usted. | se here = to him, her, them or you (usted). To make it clear add a ella, a ellos, a usted.
+- Se lo di a mi tía. | أعطيته لعمتي. | I gave it to my aunt.
+- Se las envié ayer. | أرسلتها لهم أمس. | I sent them to them yesterday.
+- Ya se lo he dicho. | قلته له من قبل. | I've already told him.
+- Dáselo. | أعطه إياه. | Give it to him.
+- ¿Se la envuelvo? | هل أغلّفها لحضرتك؟ | Shall I wrap it for you?
+> Mis padres querían ver las fotos y se las enseñé. | أراد والداي أن يريا الصور فأريتهما إياها. | My parents wanted to see the photos and I showed them to them.
+> ¿Su pasaporte, señor? Se lo devuelvo ahora mismo. | جواز سفرك يا سيدي؟ أعيده لك حالًا. | Your passport, sir? I'll give it back to you right now.
+? ¿Le diste el billete a Omar? – Sí, ___ di ayer. | se lo / le lo / se la | le + lo = se lo. | le + lo = se lo.
+? ¿Les enviaste las fotos a tus tíos? – Sí, ___ envié. | se las / les las / se los | les + las = se las. | les + las = se las.
+? Ana quiere ver mi casa. Mañana ___ enseño. | se la / le la / se lo | le + la = se la. | le + la = se la.
+? ¿El folleto? ___ di a un turista. | Se lo / Le lo / Lo le | الشخص أولًا، وle تصبح se. | Person first, and le becomes se.
+? Son las llaves de Marta: tienes que ___. | dárselas / dárselos / dárselo | llaves مؤنث جمع: las. | llaves is feminine plural: las.
+? Este regalo es para tu tía. ¡___! | Dáselo / Dásela / Le lo da | regalo مذكر: da + se + lo. | regalo is masculine: da + se + lo.
+
+@lesson R1 | El mapa de Cádiz (9): El autobús a Tarifa | خريطة قادس (9): الحافلة إلى طريفة | The map of Cádiz (9): The bus to Tarifa
+intro | إينيس، حفيدة الخبّاز، تعرف مانويل: إنه عمها. والآن تحكي لنادية أين ذهب. | Inés, the baker's granddaughter, knows Manuel: he's her uncle. Now she tells Nadia where he went.
+sum | انتقل مانويل إلى طريفة ثم انقطعت رسائله. نادية وإينيس تبحثان عنه عند المنارة. | Manuel moved to Tarifa and then his letters stopped. Nadia and Inés are looking for him at the lighthouse.
+# La última carta | الرسالة الأخيرة | The last letter
+rule | اقرأ وابحث عن por وpara، وعن جملة فيها ضميران معًا. | Read and look for por and para, and a sentence with two pronouns together.
+- la carta | الرسالة | letter
+- la dirección | العنوان | address
+- el faro | المنارة | lighthouse
+- el viento | الريح | wind
+> «Mi tío se fue a Tarifa por trabajo hace muchos años», me contó Inés. | حكت لي إينيس: «ذهب عمي إلى طريفة للعمل قبل سنوات كثيرة». | “My uncle went to Tarifa for work many years ago,” Inés told me.
+> «Nos escribía cartas, pero un día dejó de escribir.» | «كان يكتب لنا رسائل، لكنه توقف يومًا عن الكتابة». | “He used to write us letters, but one day he stopped writing.”
+> Inés guardaba la última carta. Me la dio y la leí dos veces. | كانت إينيس تحتفظ بالرسالة الأخيرة. أعطتني إياها فقرأتها مرتين. | Inés kept the last letter. She gave it to me and I read it twice.
+> No había dirección, solo el dibujo de un faro. | لم يكن فيها عنوان، بل رسم منارة فقط. | There was no address, only a drawing of a lighthouse.
+> «¿Vamos?», me preguntó. «El autobús para Tarifa sale a las nueve.» | سألتني: «هل نذهب؟ الحافلة إلى طريفة تنطلق في التاسعة». | “Shall we go?” she asked me. “The bus to Tarifa leaves at nine.”
+> Al día siguiente salimos. Yo llevaba el mapa en la mochila. | في اليوم التالي انطلقنا. كانت الخريطة في حقيبة ظهري. | The next day we left. I had the map in my backpack.
+> El autobús pasó por pueblos blancos. Por la ventanilla vimos África. | مرّت الحافلة بقرى بيضاء. ومن النافذة رأينا إفريقيا. | The bus went through white villages. Through the window we saw Africa.
+> Bajamos. El viento era muy fuerte. Al fondo estaba el faro. | نزلنا. كانت الريح قوية جدًا. وفي آخر الطريق كانت المنارة. | We got off. The wind was very strong. In the distance stood the lighthouse.
+? Manuel se fue a Tarifa por ___. | trabajo / amor / la nieve | إينيس: por trabajo. | Inés: por trabajo.
+? Un día Manuel dejó de ___. | escribir / trabajar / viajar | Un día dejó de escribir. | Un día dejó de escribir.
+? En la última carta había un ___. | dibujo / billete / mapa | Solo el dibujo de un faro. | Solo el dibujo de un faro.
+? El autobús sale a las ___. | nueve / dos / siete | El autobús para Tarifa sale a las nueve. | El autobús para Tarifa sale a las nueve.
+? Nadia llevaba el mapa en la ___. | mochila / maleta / mano | Yo llevaba el mapa en la mochila. | Yo llevaba el mapa en la mochila.
+? En Tarifa hacía mucho ___. | viento / calor / frío | El viento era muy fuerte. | El viento era muy fuerte.
+# Al día siguiente | في اليوم التالي | The next day
+rule | في الحكاية: al día siguiente (في اليوم التالي). أما mañana فهي غدًا بالنسبة إلى الآن. | In a story: al día siguiente (the next day). mañana is tomorrow, counted from now.
+rule | hace + مدة + فعل ماضٍ = قبل: Se fue hace diez años. | hace + time with a past verb = ago: Se fue hace diez años.
+- al día siguiente | في اليوم التالي | the next day
+- hace muchos años | قبل سنوات كثيرة | many years ago
+- al fondo | في آخر المكان، بعيدًا | at the back, in the distance
+- Dejó de escribir. | توقف عن الكتابة. | He stopped writing.
+- dos veces | مرتين | twice
+> Llegamos de noche y al día siguiente fuimos a la playa. | وصلنا ليلًا، وفي اليوم التالي ذهبنا إلى الشاطئ. | We arrived at night and the next day we went to the beach.
+> Al fondo de la calle hay una panadería. | في آخر الشارع يوجد مخبز. | There's a bakery at the end of the street.
+? Llegué un lunes y al día ___ visité el faro. | siguiente / mañana / último | في الحكاية: al día siguiente. | In a story: al día siguiente.
+? Mi tío se mudó aquí ___ diez años. | hace / desde / en | قبل عشر سنوات: hace. | Ten years ago: hace.
+? En 2010 mi padre dejó ___ fumar. | de / a / en | dejar de + مصدر. | dejar de + infinitive.
+? ___ fondo del pasillo está el baño. | Al / El / En | العبارة: al fondo de. | The phrase: al fondo de.
+? ¿Esta carta? ___ dio mi abuela ayer. | Me la / Me lo / La me | carta مؤنث: me la. | carta is feminine: me la.
+? Leí la carta una vez, y otra más: dos ___. | veces / vez / horas | جمع vez: veces. | The plural of vez: veces.
+
+@lesson Q1 | Repaso: unidad 27 | مراجعة الوحدة 27 | Review: unit 27
+intro | مراجعة المطار والعطلة، والفرق بين por وpara، والضميرين معًا. | Review of the airport and holidays, por and para, and two pronouns together.
+sum | راجعنا الوحدة 27. التالي: الطبيعة والرحلات، والشرط بـ si، والنهي. | Unit 27 reviewed. Next: nature and trips, conditions with si, and telling someone not to do something.
+words
+# Listos para viajar | جاهزون للسفر | Ready to travel
+rule | para للهدف والشخص والوجهة. por للسبب والمرور والوسيلة. | para for goal, person and destination. por for cause, passing through and means.
+rule | me lo، te lo، nos lo، لكن le + lo = se lo. | me lo, te lo, nos lo, but le + lo = se lo.
+- ¡Buen viaje! | رحلة سعيدة! | Have a good trip!
+- Te lo prometo. | أعدك بذلك. | I promise you.
+- Pasamos por Madrid. | نمرّ بمدريد. | We're going through Madrid.
+- Lo dejo para mañana. | أؤجّله إلى الغد. | I'll leave it for tomorrow.
+> ¿La tarjeta de embarque? Se la di al señor del mostrador. | بطاقة الصعود؟ أعطيتها للرجل عند الكاونتر. | The boarding pass? I gave it to the man at the desk.
+> Vamos por la costa para ver el mar. | نذهب من طريق الساحل لنرى البحر. | We're going along the coast to see the sea.
+? Ya estamos cerca de Amán: el avión va a ___. | aterrizar / facturar / cancelar | عند الوصول تهبط الطائرة: aterrizar. | On arrival a plane lands: aterrizar.
+? Perdimos el autobús ___ el tráfico. | por / para / desde | السبب: por. | The cause: por.
+? He comprado una guía ___ viajar por Colombia. | para / por / en | الهدف + مصدر: para. | A goal + infinitive: para.
+? ¿El pasaporte? ___ di a la policía, y ya me lo han devuelto. | Se lo / Le lo / Se la | le + lo = se lo. | le + lo = se lo.
+? Hay un ___ de tres horas: el vuelo no sale a tiempo. | retraso / asiento / folleto | الرحلة تتأخر: retraso. | The flight is late: retraso.
+? ¡Qué fotos tan bonitas! ¿___ envías? | Me las / Me los / Las me | fotos مؤنث جمع: me las. | fotos is feminine plural: me las.
+? El hotel está sucio: voy a la recepción para ___. | quejarme / perderme / despegar | أشتكي: quejarme. | To complain: quejarme.
+? Gracias ___ el folleto, es muy útil. | por / para / de | gracias por + اسم. | gracias por + noun.

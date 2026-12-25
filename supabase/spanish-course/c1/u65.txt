@@ -1,0 +1,213 @@
+@unit 65 | اللغة والهوية | Language and identity
+
+@words W1 | حياة اللغات وموتها | How languages live and die
+el hablante | المتحدّث بلغة ما | speaker (of a language) | Es el último hablante de su lengua. | هو آخر متحدّث بلغته. | He's the last speaker of his language. | 🗣️
+el léxico | المعجم، مفردات اللغة | lexicon, vocabulary | El léxico de los pescadores es riquísimo. | مفردات الصيادين غنية جدًا. | The vocabulary of fishermen is extremely rich. | 📚
+el arabismo | كلمة إسبانية من أصل عربي | word borrowed from Arabic | «Almohada» es un arabismo muy conocido. | كلمة almohada (وسادة) من الكلمات العربية الأصل المشهورة. | “Almohada” is a well-known Arabic loanword. | 🕌
+el anglicismo | كلمة دخيلة من الإنجليزية | word borrowed from English | La empresa abusa del anglicismo innecesario. | تفرط الشركة في استعمال الكلمات الإنجليزية بلا حاجة. | The company overuses unnecessary English words. | 💼
+el neologismo | كلمة مستحدثة | newly coined word | Cada invento trae su propio neologismo. | كل اختراع يأتي بكلمته الجديدة. | Every invention brings its own new word. | ✨
+la etimología | أصل الكلمة وتاريخها | etymology, word origin | Me fascina la etimología de los apellidos. | يسحرني أصل أسماء العائلات. | I'm fascinated by the origin of surnames. | 🔎
+la pervivencia | الاستمرار في البقاء | survival over time | La escuela garantiza la pervivencia del idioma. | المدرسة تضمن بقاء اللغة. | School guarantees the survival of the language. | 🌳
+extinguirse | ينقرض، ينطفئ | to die out | Una lengua puede extinguirse en dos generaciones. | قد تنقرض لغة خلال جيلين. | A language can die out in two generations. | 🕯️
+revitalizar | يُحيي من جديد | to revive, to revitalise | Intentan revitalizar la lengua con canciones. | يحاولون إحياء اللغة بالأغاني. | They're trying to revive the language with songs. | 🌱
+caer en desuso | يبطل استعماله | to fall out of use | Muchos refranes acaban por caer en desuso. | كثير من الأمثال يبطل استعمالها في النهاية. | Many proverbs end up falling out of use. | 🍂
+minoritario | قليل الانتشار، خاص بأقلية | minority (adjective) | Aquel dialecto minoritario tiene su propia radio. | لتلك اللهجة القليلة الانتشار إذاعتها الخاصة. | That minority dialect has its own radio station. | 📻
+cooficial | رسمي إلى جانب لغة أخرى | co-official | El gallego es lengua cooficial en Galicia. | الغاليسية لغة رسمية إلى جانب الإسبانية في غاليسيا. | Galician is a co-official language in Galicia. | 🏛️
+* Quedan apenas veinte {hablantes}, todos ancianos. | لم يبقَ سوى عشرين متحدّثًا، كلهم مسنّون. | Barely twenty speakers are left, all of them elderly.
+* La palabra {cayó} en desuso hace décadas. | بطل استعمال الكلمة منذ عقود. | The word fell out of use decades ago.
+* Con la abuela se {extinguió} aquel idioma. | انقرضت تلك اللغة برحيل الجدة. | That language died out with the grandmother.
+* Los jóvenes han {revitalizado} el dialecto en internet. | أحيا الشباب اللهجة على الإنترنت. | Young people have revived the dialect online.
+* Los {arabismos} abundan en el vocabulario agrícola. | تكثر الكلمات العربية الأصل في مفردات الزراعة. | Arabic loanwords abound in farming vocabulary.
+* Son lenguas {minoritarias}, pero muy vivas. | إنها لغات قليلة الانتشار لكنها حية جدًا. | They're minority languages, but very much alive.
+
+@lesson S1 | Mi relación con las lenguas | علاقتي باللغات | My relationship with languages
+intro | نصف مستوانا بلا أرقام ولا شهادات، ونحكي ما يتغيّر فينا حين ننتقل من لغة إلى أخرى. | We describe our level without grades or certificates, and say what changes in us when we switch languages.
+sum | صرنا نقول: Me defiendo en francés. Tengo el inglés oxidado. Cuando me enfado, me sale el árabe. | We can say: Me defiendo en francés. Tengo el inglés oxidado. Cuando me enfado, me sale el árabe.
+# El nivel, sin notas | المستوى بلا علامات | Your level, without grades
+rule | defenderse en = يدبّر أموره بلغة ما: Me defiendo en italiano. | defenderse en = to get by in a language: Me defiendo en italiano.
+rule | tener algo oxidado = صدئ من قلة الاستعمال: Tengo el francés muy oxidado. | tener algo oxidado = to be rusty: Tengo el francés muy oxidado.
+rule | الفعل dominar (يتقن) بلا حرف جر: Domina el alemán. ونقول: Lo habla con soltura. | dominar (to master) takes no preposition: Domina el alemán. We also say: Lo habla con soltura.
+- defenderse en un idioma | يدبّر أموره بلغة | to get by in a language
+- hablar con soltura | يتكلم بطلاقة | to speak with ease
+- tener buen oído | له أذن موسيقية جيدة | to have a good ear
+- no dar pie con bola | لا يصيب في شيء | to get everything wrong
+- a marchas forzadas | بوتيرة مكثّفة جدًا | at top speed, intensively
+> Con el alemán no doy pie con bola, pero en italiano me defiendo. | في الألمانية لا أصيب في شيء، أما الإيطالية فأدبّر أموري بها. | I get everything wrong in German, but I get by in Italian.
+> Aprendió español a marchas forzadas antes del traslado. | تعلّمت الإسبانية بوتيرة مكثّفة قبل الانتقال. | She learnt Spanish at top speed before the move.
+? No soy ningún experto, pero me ___ en portugués. | defiendo / domino / oxido | يدبّر أموره بلغة: defenderse en. | To get by in a language: defenderse en.
+? Llevo años sin hablar inglés: lo tengo ___. | oxidado / fluido / soltado | من قلة الاستعمال: tenerlo oxidado. | From lack of use: tenerlo oxidado.
+? Samira ___ el francés: hasta escribe poesía en esa lengua. | domina / se defiende / chapurrea | تكتب الشعر، إذن dominar. | She writes poetry in it, so dominar.
+? Tras un año en Quito, habla con mucha ___. | soltura / suelta / solución | العبارة: hablar con soltura. | The phrase: hablar con soltura.
+? Imita cualquier acento: tiene muy buen ___. | oído / oreja / voz | العبارة: tener buen oído. | The phrase: tener buen oído.
+? Hoy no doy pie con ___: he confundido todos los verbos. | bola / mano / paso | العبارة: no dar pie con bola. | The phrase: no dar pie con bola.
+# Entre dos lenguas | بين لغتين | Between two languages
+rule | ما يخرج منا تلقائيًا: Cuando me enfado, me sale el árabe. | What comes out by itself: Cuando me enfado, me sale el árabe.
+rule | se me escapa = يفلت مني: A veces se me escapa un «yalla». | se me escapa = it slips out: A veces se me escapa un «yalla».
+rule | نفكر ونحلم ونحسب بلغة مع en: Sueño en español, pero cuento en árabe. | We think, dream and count en a language: Sueño en español, pero cuento en árabe.
+- tenerlo en la punta de la lengua | الكلمة على طرف لساني | to have it on the tip of your tongue
+- irse por las ramas | يخرج عن الموضوع | to beat about the bush
+- perder el miedo a equivocarse | يتخلص من خوف الخطأ | to lose the fear of mistakes
+- sentirse como pez en el agua | يشعر كأنه في بيته | to feel in one's element
+> La palabra la tengo en la punta de la lengua, pero solo me sale en árabe. | الكلمة على طرف لساني، لكنها لا تخرج إلا بالعربية. | The word is on the tip of my tongue, but it only comes out in Arabic.
+> En español me siento más atrevida; en árabe, más yo. | بالإسبانية أشعر أنني أجرأ، وبالعربية أشعر أنني أنا. | In Spanish I feel bolder; in Arabic, more myself.
+? Cuando me asusto, siempre me ___ el árabe. | sale / salgo / salen | الفاعل el árabe: me sale. | The subject is el árabe: me sale.
+? Perdona, a veces se me ___ palabras de mi dialecto. | escapan / escapa / escapo | الفاعل palabras جمع: escapan. | The subject is palabras, plural: escapan.
+? Vive en Lima desde niño y ya sueña ___ español. | en / de / por | نحلم بلغة: soñar en. | To dream in a language: soñar en.
+? Lo tengo en la ___ de la lengua… ¡ah, sí, «alféizar»! | punta / puerta / boca | العبارة: en la punta de la lengua. | The phrase: en la punta de la lengua.
+? Contesta a la pregunta y no te vayas por las ___. | ramas / hojas / raíces | العبارة: irse por las ramas. | The phrase: irse por las ramas.
+? Lo importante es perder el miedo ___ equivocarse. | a / en / con | البناء: perder el miedo a. | The pattern: perder el miedo a.
+
+@words W2 | اللهجات وازدواجية اللغة | Accents and bilingualism
+el deje | أثر لهجة خفيف في الكلام | slight accent, lilt | Conserva un deje andaluz muy simpático. | ما زال في كلامه أثر أندلسي لطيف. | He still has a charming hint of Andalusian. | 🎶
+el seseo | نطق z وc مثل s | pronouncing z and c as s | El seseo es general en América. | نطق z مثل s عامّ في أمريكا اللاتينية. | Pronouncing z as s is the norm in Latin America. | 🌎
+la entonación | التنغيم | intonation | La entonación distingue la pregunta de la orden. | التنغيم يميّز السؤال من الأمر. | Intonation tells a question from an order. | 🎵
+el habla | الكلام، طريقة الكلام (مؤنث) | speech, way of speaking (feminine) | El habla de la isla es muy melodiosa. | كلام أهل الجزيرة موسيقي جدًا. | The island's way of speaking is very melodious. | 💬
+bilingüe | ثنائي اللغة | bilingual | Creció en un hogar bilingüe. | نشأت في بيت ثنائي اللغة. | She grew up in a bilingual home. | 👪
+la fluidez | الطلاقة | fluency | La fluidez llega con las horas de charla. | الطلاقة تأتي مع ساعات الحديث. | Fluency comes with hours of chatting. | 🌊
+el estigma | وصمة | stigma | Su acento rural era un estigma en la capital. | كانت لهجته الريفية وصمة في العاصمة. | His rural accent was a stigma in the capital. | 🏷️
+chapurrear | يتكلم لغة تكلّمًا ركيكًا | to speak a few broken words of | Empezó por chapurrear cuatro frases en italiano. | بدأ بتركيب بضع جمل ركيكة بالإيطالية. | He began by stumbling through a few phrases of Italian. | 🧩
+trabarse | يتلعثم | to get tongue-tied | Es normal trabarse al hablar en público. | من الطبيعي أن نتلعثم عند الكلام أمام الناس. | It's normal to get tongue-tied when speaking in public. | 😖
+delatar | يفضح، يشي بـ | to give away, to betray | Una sola vocal puede delatar tu origen. | قد يفضح حرف علة واحد أصلك. | A single vowel can give away your origin. | 🕵️
+desenvolverse | يتصرف بيُسر، يدبّر أموره | to manage, to handle oneself | Sabe desenvolverse en cualquier reunión. | يعرف كيف يتصرف في أي اجتماع. | He knows how to handle himself in any meeting. | 🧭
+alternar | ينتقل بين شيئين بالتناوب | to alternate, to switch between | Los niños suelen alternar dos lenguas sin esfuerzo. | يتنقل الأطفال عادة بين لغتين بلا جهد. | Children usually switch between two languages effortlessly. | 🔄
+* En cuanto abrió la boca, lo {delató} la erre. | ما إن فتح فمه حتى فضحه حرف الراء. | The moment he opened his mouth, his r gave him away.
+* Me {trabé} dos veces durante la presentación. | تلعثمت مرتين أثناء العرض. | I got tongue-tied twice during the presentation.
+* Se {desenvuelve} con soltura en tres idiomas. | تتصرف بيسر في ثلاث لغات. | She handles herself easily in three languages.
+* Mi padre {chapurrea} el turco desde joven. | أبي يتكلم تركية ركيكة منذ شبابه. | My father has spoken broken Turkish since his youth.
+* Nadie debería avergonzarse de su {deje}. | لا ينبغي لأحد أن يخجل من لهجته. | No one should be ashamed of their accent.
+* En casa {alternamos} el árabe y el español. | في البيت نتنقل بين العربية والإسبانية. | At home we switch between Arabic and Spanish.
+
+@lesson G1 | El hecho de que… y otros matices | أن... وظلال المعنى | El hecho de que and fine shades
+intro | نربط فكرة كاملة باسم أو فعل: متى نقول que ومتى de que، وكيف يغيّر subjuntivo المعنى؟ | We attach a whole idea to a noun or a verb: when is it que, when de que, and how does the subjunctive change the meaning?
+sum | الاسم أو الفعل الذي يحتاج de يحتفظ به قبل que. وsubjuntivo يقدّم الفكرة دون أن يؤكدها. | A noun or verb that needs de keeps it before que. The subjunctive puts an idea forward without asserting it.
+# ¿Que o de que? | que أم de que؟ | Que or de que?
+rule | اختبر بالسؤال: ¿De qué te alegras? إذن Me alegro de que vengas. | Test it with a question: ¿De qué te alegras? So: Me alegro de que vengas.
+rule | ¿Qué piensas? بلا de، إذن: Pienso que es tarde. قول «pienso de que» خطأ. | ¿Qué piensas? has no de, so: Pienso que es tarde. «Pienso de que» is wrong.
+rule | الاسم + de que: el hecho de que، la idea de que، la prueba de que. | Noun + de que: el hecho de que, la idea de que, la prueba de que.
+- estar seguro de que | يكون متأكدًا من أن | to be sure that
+- darse cuenta de que | ينتبه إلى أن | to realise that
+- la impresión de que | الانطباع بأن | the impression that
+- a pesar de que | على الرغم من أن | even though
+- es posible que | من الممكن أن | it's possible that
+> Tengo la impresión de que mi acento les hace gracia. | لدي انطباع بأن لهجتي تضحكهم. | I have the impression that my accent amuses them.
+> Creo que nadie se ha dado cuenta de que soy extranjera. | أظن أن أحدًا لم ينتبه إلى أنني أجنبية. | I don't think anyone has realised that I'm foreign.
+? Estoy segura ___ esa palabra viene del árabe. | de que / que / de | estar seguro de + que: de que. | estar seguro de + que: de que.
+? Opino ___ las lenguas no se imponen: se contagian. | que / de que / de | opinar algo بلا de: opino que. | opinar algo, no de: opino que.
+? No me di cuenta ___ me hablaba en catalán. | de que / que / a que | العبارة: darse cuenta de. | The phrase: darse cuenta de.
+? La idea ___ hay acentos mejores que otros es absurda. | de que / que / con que | اسم + جملة: la idea de que. | Noun + clause: la idea de que.
+? Me dijeron ___ el curso empezaba en marzo. | que / de que / con que | decir algo بلا de: dijeron que. | decir algo, no de: dijeron que.
+? Se alegró ___ su hija quisiera aprender árabe. | de que / que / en que | alegrarse de algo، إذن de que. | alegrarse de algo, so de que.
+# Presentar o afirmar | نطرح الفكرة أم نؤكدها؟ | Putting forward or asserting
+rule | في أول الجملة: El hecho de que hables tres lenguas te ayudará. الفعل غالبًا subjuntivo. | At the start: El hecho de que hables tres lenguas te ayudará. The verb is usually subjunctive.
+rule | صيغة أقصر: El que tenga acento no quiere decir que hable mal. | A shorter form: El que tenga acento no quiere decir que hable mal.
+rule | ليس سببًا حقيقيًا: No porque + subjuntivo. No lo digo porque seas tú. | A rejected cause takes the subjunctive: No lo digo porque seas tú, sino porque es verdad.
+rule | شخص نعرفه: que habla. شخص نبحث عنه: que hable. | Someone we know: que habla. Someone we're looking for: que hable.
+- El que calle no significa que esté de acuerdo. | سكوته لا يعني موافقته. | His silence doesn't mean he agrees.
+- De ahí que se enfadara. | ومن هنا غضبه. | Hence his anger.
+- No es que no quiera; es que no puedo. | ليس أنني لا أريد، بل لا أستطيع. | It's not that I don't want to; I can't.
+- que yo sepa | على حد علمي | as far as I know
+> El hecho de que una lengua tenga pocos hablantes no la hace menos valiosa. | كون اللغة قليلة المتحدثين لا يجعلها أقل قيمة. | The fact that a language has few speakers doesn't make it less valuable.
+> Que yo sepa, nadie ha estudiado todavía ese dialecto. | على حد علمي، لم يدرس أحد تلك اللهجة بعد. | As far as I know, nobody has studied that dialect yet.
+? El que ___ con acento no significa que hables mal. | hables / hablar / hablando | في أول الجملة: el que + subjuntivo. | At the start: el que + subjunctive.
+? Que yo ___, esa lengua no tiene gramática escrita. | sepa / sé / sabía | العبارة ثابتة: que yo sepa. | A set phrase: que yo sepa.
+? Era lengua minoritaria; de ahí que casi nadie la ___. | conociera / conocía / conoció | de ahí que + subjuntivo دائمًا. | de ahí que always takes the subjunctive.
+? No es que me ___ tu acento; al contrario, me encanta. | moleste / molesta / molestará | no es que + subjuntivo. | no es que + subjunctive.
+? Busco a alguien que ___ quechua; ¿conoces a alguien? | hable / habla / habló | شخص غير معروف بعد: hable. | Someone not yet identified: hable.
+? No lo digo porque ___ mi hermana, sino porque cantas bien. | seas / serás / ser | سبب ننفيه: no porque + subjuntivo. | A rejected cause: no porque + subjunctive.
+
+@lesson G2 | Lo bueno, lo guapa que es | أجمل ما في الأمر وكم هي جميلة | The many uses of lo and the article
+intro | كلمة صغيرة، lo، تصنع اسمًا من صفة وتعبّر عن الدهشة. والأداة el تقول أحيانًا أكثر مما نظن. | The small word lo turns an adjective into an idea and expresses degree. And the article el says more than we might think.
+sum | lo + صفة = فكرة. lo + صفة موافقة + que = كم. lo de = موضوع. los jordanos somos = نحن منهم. | lo + adjective = an idea. lo + agreeing adjective + que = how much. lo de = the matter of. los jordanos somos = we Jordanians.
+# Los poderes de lo | قدرات lo | The powers of lo
+rule | lo + صفة مذكر مفرد = فكرة: Lo difícil es empezar. | lo + masculine singular adjective = an idea: Lo difícil es empezar.
+rule | lo + صفة تتبع الاسم + que = كم: ¡No sabes lo guapa que está! | lo + adjective that agrees + que = how: ¡No sabes lo guapa que está!
+rule | lo + ظرف + que: Me sorprende lo bien que hablas. | lo + adverb + que: Me sorprende lo bien que hablas.
+rule | lo de = موضوع نعرفه: ¿Te has enterado de lo de Marcos? | lo de = something we both know about: ¿Te has enterado de lo de Marcos?
+- lo peor de todo | أسوأ ما في الأمر | the worst thing of all
+- a lo grande | على نطاق كبير، ببذخ | in style, in a big way
+- a lo lejos | في البعيد | in the distance
+- por lo visto | على ما يبدو | apparently
+- en lo que va de año | منذ بداية العام حتى الآن | so far this year
+> Lo curioso es lo rápido que olvidamos las palabras de los abuelos. | الغريب كم ننسى بسرعة كلمات أجدادنا. | The odd thing is how fast we forget our grandparents' words.
+> Lo de los acentos lo hablamos mañana con calma. | موضوع اللهجات نناقشه غدًا بهدوء. | Let's discuss the accents business calmly tomorrow.
+? No te imaginas lo ___ que son esas montañas. | altas / altos / alto | الصفة تتبع montañas: altas. | The adjective agrees with montañas: altas.
+? ___ mejor del viaje fue la gente. | Lo / El / La | فكرة وليست اسمًا: lo mejor. | An idea, not a noun: lo mejor.
+? Me asombra lo ___ que pronuncias la jota. | bien / buena / bueno | مع فعل نستعمل ظرفًا: lo bien que. | With a verb we use an adverb: lo bien que.
+? ¿Sabes algo de lo ___ Omar? Dicen que cambia de trabajo. | de / que / por | موضوع عمر: lo de Omar. | The matter of Omar: lo de Omar.
+? Celebraron la boda a lo ___: seiscientos invitados. | grande / lejos / mejor | ببذخ: a lo grande. | In style: a lo grande.
+? Ya sabes lo ___ que es mi suegra con la limpieza. | exigente / exigentes / exigir | suegra مفرد: exigente. | suegra is singular: exigente.
+# El artículo que lo dice todo | أداة تقول كل شيء | The article that says it all
+rule | los + جنسية + فعل مع nosotros: Los jordanos somos hospitalarios. | los + nationality + a nosotros verb includes the speaker: Los jordanos somos hospitalarios.
+rule | مكان في زمن معيّن يأخذ الأداة: el Madrid de los ochenta، la España rural. | A place in one of its faces takes the article: el Madrid de los ochenta, la España rural.
+rule | الأداة تغني عن الاسم: los de aquí، la del abrigo rojo، los que hablan. | The article can stand for the noun: los de aquí, la del abrigo rojo, los que hablan.
+- las que nos quedamos | نحن اللواتي بقينا | those of us who stayed
+- el Amán de mi infancia | عمّان طفولتي | the Amman of my childhood
+- los hay que protestan | هناك من يحتجّ | there are some who protest
+- ni lo uno ni lo otro | لا هذا ولا ذاك | neither one nor the other
+> Los que crecimos con dos lenguas no traducimos: elegimos. | نحن الذين كبرنا بلغتين لا نترجم، بل نختار. | Those of us who grew up with two languages don't translate: we choose.
+> El Cádiz de mi bisabuelo ya solo existe en las palabras. | قادس جدّي الأكبر لم تعد موجودة إلا في الكلمات. | My great-grandfather's Cádiz now exists only in words.
+? Soy de Irbid, y los jordanos ___ muy orgullosos de nuestro café. | estamos / están / estáis | المتكلم منهم: los jordanos estamos. | The speaker is one of them: los jordanos estamos.
+? ___ Bagdad de los poetas ya no existe. | El / Lo / Los | مدينة في زمن معيّن: el Bagdad de… | A city at one moment: el Bagdad de…
+? Mi profesora es ___ del vestido azul. | la / lo / ella | الأداة تغني عن الاسم: la del vestido. | The article replaces the noun: la del vestido.
+? Los hay ___ aprenden solo escuchando la radio. | que / quien / de | العبارة: los hay que. | The phrase: los hay que.
+? Ni lo uno ni ___ otro: ni acento ni gramática, sino valor. | lo / el / la | العبارة: ni lo uno ni lo otro. | The phrase: ni lo uno ni lo otro.
+? Las que ___ en Jordania mezclamos el árabe y el inglés sin pensar. | crecimos / crecieron / crecisteis | الفعل mezclamos يدلّ على نحن: crecimos. | mezclamos shows it's “we”: crecimos.
+
+@lesson R1 | Palabras con pasaporte | كلمات تحمل جواز سفر | Words with a passport
+intro | مقال شخصي: كاتبة تكتشف في مطبخ جارتها الإسبانية أن جزءًا من لغة جدتها وصل قبلها. | A personal essay: in her Spanish neighbour's kitchen, a writer discovers that part of her grandmother's language got there before her.
+sum | قرأنا مقالًا يربط الكلمات بالهوية، ولاحظنا كيف تحمل صورة واحدة النص كله. | We read an essay linking words and identity, and saw how a single image can carry a whole text.
+# La cocina de Remedios | مطبخ ريميديوس | Remedios's kitchen
+rule | اقرأ وابحث عن الجملة التي تلخّص موقف الكاتبة: ماذا تعني لها هذه الكلمات؟ | Read and look for the sentence that sums up the writer's view: what do these words mean to her?
+- una vecina de rellano | جارة في الطابق نفسه | a neighbour on the same landing
+- cruzar el mar | يعبر البحر | to cross the sea
+- la aduana | الجمارك | customs
+- un huésped | ضيف، نزيل | a guest, a lodger
+> El primer invierno en Granada, yo contaba los días y las palabras. | في شتائي الأول في غرناطة كنت أعدّ الأيام والكلمات. | My first winter in Granada, I counted the days and the words.
+> Remedios, mi vecina de rellano, me enseñaba español entre cazuelas. | ريميديوس جارتي في الطابق كانت تعلّمني الإسبانية بين القدور. | Remedios, from across the landing, taught me Spanish among her pots.
+> «Pásame el aceite, el azúcar, las aceitunas», decía, y yo sonreía. | كانت تقول «ناوليني الزيت والسكر والزيتون» وأنا أبتسم. | “Pass me the oil, the sugar, the olives,” she'd say, and I'd smile.
+> Tardé en explicarle por qué: aquellas palabras eran también de mi abuela. | تأخرت في شرح السبب: كانت تلك كلمات جدتي أيضًا. | It took me a while to tell her why: those words were my grandmother's too.
+> Habían cruzado el mar siglos antes que yo, sin maleta y sin aduana. | عبرت البحر قبلي بقرون، بلا حقيبة ولا جمارك. | They had crossed the sea centuries before me, with no suitcase and no customs.
+> Se quedaron, cambiaron de acento y hoy nadie las llama extranjeras. | بقيت وغيّرت لهجتها، ولا أحد اليوم يسمّيها أجنبية. | They stayed, changed their accent, and today nobody calls them foreign.
+> Desde entonces, cuando me preguntan si me siento de aquí, no discuto. | منذ ذلك الحين، حين يسألونني إن كنت أشعر أنني من هنا، لا أجادل. | Since then, when people ask if I feel I belong here, I don't argue.
+> Digo «ojalá», que ya es media respuesta, y pido otra taza de café. | أقول ojalá، وهي نصف جواب، وأطلب فنجان قهوة آخر. | I say “ojalá”, which is half an answer, and ask for another cup of coffee.
+? Al principio, la narradora se siente ___ en Granada. | una recién llegada / como en su casa / una turista feliz | كانت تعدّ الأيام والكلمات. | She was counting the days and the words.
+? Sonríe porque ___. | reconoce palabras de su lengua / Remedios pronuncia mal / no entiende nada | كانت الكلمات كلمات جدتها أيضًا. | The words were her grandmother's too.
+? Quienes cruzaron el mar «sin maleta» son ___. | las palabras / sus abuelos / los turistas | Habían cruzado تعود على aquellas palabras. | Habían cruzado refers to aquellas palabras.
+? «Cambiaron de acento» quiere decir que las palabras ___. | se adaptaron al español / se perdieron / se escriben en árabe | بقيت وتغيّر نطقها. | They stayed and their sound changed.
+? La autora compara en silencio las palabras con ___. | ella misma / Remedios / la cocina | كلاهما جاء من وراء البحر. | Both came from across the sea.
+? «Ojalá» es «media respuesta» porque ___. | también viene del árabe / es una palabra corta / Remedios no la conoce | ojalá أصلها عربي وتحمل الانتماءين. | ojalá comes from Arabic and holds both identities.
+# La lengua del ensayo | لغة المقال | The language of the essay
+rule | لتأخير حدث: tardar en + infinitivo. Tardé en explicárselo. | To say something took time: tardar en + infinitive. Tardé en explicárselo.
+rule | تشخيص الأشياء: كلمات تسافر وتبقى. Las palabras viajan sin maleta. | Personification: things act like people. Las palabras viajan sin maleta.
+- siglos antes que yo | قبلي بقرون | centuries before me
+- desde entonces | منذ ذلك الحين | since then
+- entre cazuelas | بين القدور، أثناء الطبخ | among the pots and pans
+- ya es media respuesta | وهذا نصف جواب | that's already half an answer
+> Tardó años en sentirse parte del barrio. | احتاج إلى سنوات ليشعر أنه جزء من الحي. | It took him years to feel part of the neighbourhood.
+> Llegó antes que nadie y desde entonces no se ha ido. | وصلت قبل الجميع ولم ترحل منذ ذلك الحين. | She got there before anyone, and hasn't left since.
+? Las palabras tardaron siglos ___ hacerse españolas. | en / a / para | البناء: tardar en + infinitivo. | The pattern: tardar en + infinitive.
+? Mi abuelo llegó a Chile mucho antes ___ yo naciera. | de que / a que / de | antes de que + جملة بـ subjuntivo. | antes de que + a clause in the subjunctive.
+? Llegué antes ___ tú: a las ocho en punto. | que / de / de que | مع شخص نقارنه: antes que tú. | Comparing with a person: antes que tú.
+? Aprendió a cocinar en 2010 y, desde ___, no come fuera. | entonces / luego / después | العبارة: desde entonces. | The phrase: desde entonces.
+? «La nostalgia llama a la puerta» es un ejemplo de ___. | personificación / traducción / comparación | شيء يتصرف كإنسان: تشخيص. | A thing acting like a person: personification.
+
+@lesson Q1 | Repaso: unidad 65 | مراجعة الوحدة 65 | Review: unit 65
+intro | مراجعة حياة اللغات واللهجات، وde que، وقدرات lo والأداة. | Review of how languages live, accents, de que, and the powers of lo and the article.
+sum | راجعنا الوحدة 65. التالي: الذاكرة والتاريخ، وأزمنة تحمل معاني غير متوقعة. | Unit 65 reviewed. Next: memory and history, and tenses with unexpected meanings.
+words
+# Lengua y matiz | اللغة وظلال المعنى | Language and nuance
+rule | اسأل: ¿de qué? لتعرف de que. وتذكّر: lo guapas que son، الصفة تتبع الاسم. | Ask ¿de qué? to find de que. And remember: lo guapas que son, the adjective agrees.
+- por así decirlo | إن جاز التعبير | so to speak
+- a mi modo de ver | من وجهة نظري | in my view
+- dicho de otro modo | بعبارة أخرى | in other words
+- hablando en plata | بصراحة ووضوح | to put it bluntly
+> Es, por así decirlo, mi segunda lengua materna. | إنها، إن جاز التعبير، لغتي الأم الثانية. | It is, so to speak, my second mother tongue.
+> Hablando en plata: si no la hablas, se pierde. | بصراحة: إن لم تتكلمها ضاعت. | To put it bluntly: if you don't speak it, it's lost.
+? Se marchó de Cuba hace años, pero conserva el ___ de La Habana. | deje / estigma / hablante | أثر اللهجة: el deje. | The trace of an accent: el deje.
+? Ese término ha caído en ___: ya nadie lo usa. | desuso / olvidado / fluidez | العبارة: caer en desuso. | The phrase: caer en desuso.
+? Tengo la sensación ___ nos escuchan. | de que / que / a que | اسم + de que. | Noun + de que.
+? No sabéis lo ___ que estaban las niñas en su primer día. | nerviosas / nerviosos / nervioso | تتبع niñas: nerviosas. | It agrees with niñas: nerviosas.
+? El español lo tengo oxidado, pero en italiano me ___. | defiendo / trabo / delato | يدبّر أموره: defenderse. | To get by: defenderse.
+? El que ___ joven no le quita razón. | sea / ser / siendo | el que + subjuntivo في أول الجملة. | el que + subjunctive at the start.
+? ¿Te has enterado de ___ de la reunión? ¡Hubo hasta gritos! | lo / el / la | موضوع الاجتماع: lo de la reunión. | The business of the meeting: lo de la reunión.
+? Los árabes ___ muchas palabras en común con los españoles: mira nuestro «ojalá». | tenemos / tienen / tenéis | nuestro يدلّ على أن المتكلم منهم. | nuestro shows the speaker is one of them.

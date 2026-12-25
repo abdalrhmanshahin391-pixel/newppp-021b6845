@@ -1,0 +1,211 @@
+@unit 56 | الهجرة والهوية | Migration and identity
+
+@words W1 | الهجرة | Migration
+el inmigrante | المهاجر (القادم) | immigrant | Mi vecino es un inmigrante de Perú. | جاري مهاجر من بيرو. | My neighbour is an immigrant from Peru. | 🧳
+el refugiado | اللاجئ | refugee | El refugiado busca un lugar seguro. | يبحث اللاجئ عن مكان آمن. | A refugee is looking for a safe place. | ⛺
+la frontera | الحدود | border | Cruzamos la frontera de noche. | عبرنا الحدود ليلًا. | We crossed the border at night. | 🚧
+el asilo | اللجوء | asylum | Pidió asilo al llegar al aeropuerto. | طلب اللجوء عند وصوله إلى المطار. | He asked for asylum on arriving at the airport. | 🛂
+el permiso de residencia | تصريح الإقامة | residence permit | Mi permiso de residencia caduca en mayo. | ينتهي تصريح إقامتي في مايو. | My residence permit expires in May. | 🪪
+la acogida | الاستقبال، الاحتضان | welcome, reception | La acogida del barrio fue muy cálida. | كان استقبال الحي دافئًا جدًا. | The neighbourhood's welcome was very warm. | 🤗
+la travesía | رحلة العبور الطويلة | crossing, long journey | La travesía en barco duró tres semanas. | دامت رحلة العبور بالسفينة ثلاثة أسابيع. | The crossing by ship lasted three weeks. | 🚢
+el desarraigo | فقدان الجذور | uprooting | El poema habla del desarraigo. | تتحدث القصيدة عن فقدان الجذور. | The poem is about being uprooted. | 🍂
+emigrar | يهاجر من بلده | to emigrate | Mis tíos tuvieron que emigrar muy jóvenes. | اضطُر أعمامي إلى الهجرة وهم صغار جدًا. | My uncles had to emigrate very young. | 🐦
+establecerse | يستقر في مكان | to settle | Decidieron establecerse en Santiago. | قرّروا أن يستقروا في سانتياغو. | They decided to settle in Santiago. | 🏠
+acoger | يستقبل، يؤوي | to take in, to welcome | El pueblo quiere acoger a dos familias. | تريد القرية أن تستقبل عائلتين. | The village wants to take in two families. | 🫶
+recién llegado | واصل حديثًا | newly arrived | Está recién llegado y no conoce a nadie. | وصل حديثًا ولا يعرف أحدًا. | He has just arrived and knows nobody. | 👋
+* Mi bisabuelo {emigró} con una sola maleta. | هاجر جدّ أبي بحقيبة واحدة. | My great-grandfather emigrated with a single suitcase.
+* Una vecina la {acogió} en su casa. | آوتها جارة في بيتها. | A neighbour took her in.
+* Los {inmigrantes} abrieron comercios en el centro. | فتح المهاجرون محلات في وسط المدينة. | The immigrants opened shops in the centre.
+* Se {establecieron} cerca de la estación. | استقروا قرب المحطة. | They settled near the station.
+* Hay clases gratuitas para los {recién llegados}. | هناك دروس مجانية للواصلين حديثًا. | There are free classes for newcomers.
+* Los {refugiados} viven ahora en pisos pequeños. | يعيش اللاجئون الآن في شقق صغيرة. | The refugees now live in small flats.
+
+@lesson S1 | Contar un cambio de vida | الحديث عن تغيّر في الحياة | Telling how your life changed
+intro | كيف نروي انتقالنا إلى بلد آخر: منذ متى، وما كان أصعب شيء، وما ربحناه وما نشتاق إليه. | How to tell the story of moving to another country: how long ago, what was hardest, what you gained and what you miss.
+sum | Llevo seis años viviendo aquí. / Lo que más me costó fue… / Echo de menos… / Ha valido la pena. | Llevo seis años viviendo aquí. / Lo que más me costó fue… / Echo de menos… / Ha valido la pena.
+# Los primeros meses | الأشهر الأولى | The first few months
+rule | المدة حتى الآن: llevar + مدة + gerundio: Llevo seis años viviendo aquí. | How long so far: llevar + time + gerundio: Llevo seis años viviendo aquí.
+rule | الصعوبة: Lo que más me costó fue entender los chistes. | What was hard: Lo que más me costó fue entender los chistes.
+rule | التعوّد: acostumbrarse a: Me he acostumbrado a cenar tarde. | Getting used to it: acostumbrarse a: Me he acostumbrado a cenar tarde.
+- al principio | في البداية | at first
+- lo que más me costó | أصعب ما واجهته | what I found hardest
+- acostumbrarse a | يعتاد على | to get used to
+- desde que vivo aquí | منذ أن سكنت هنا | since I've lived here
+- empezar de cero | يبدأ من الصفر | to start from scratch
+> Al principio entendía las palabras, pero no las bromas. | في البداية كنت أفهم الكلمات ولا أفهم النكات. | At first I understood the words but not the jokes.
+> Con cuarenta años tuvo que empezar de cero. | في الأربعين اضطُر إلى أن يبدأ من الصفر. | At forty he had to start from scratch.
+? Llevo seis años ___ en Granada. | viviendo / vivir / vivido | llevar + مدة + gerundio. | llevar + time + gerundio.
+? Lo que más me ___ fue hablar por teléfono. | costó / costé / costaron | فاعله الشيء الصعب، مفرد: costó. | Its subject is the hard thing, singular: costó.
+? Al ___ no conocía a nadie. | principio / primero / primer | العبارة: al principio. | The phrase: al principio.
+? Por fin me he acostumbrado ___ cenar tarde. | a / de / por | acostumbrarse a. | acostumbrarse a.
+? Vine a estudiar un máster y al final me ___ para siempre. | quedé / dejé / puse | بقيت: quedarse. | To stay: quedarse.
+? Desde ___ vivo aquí, sueño en dos lenguas. | que / cuando / como | قبل فعل: desde que. | Before a verb: desde que.
+# Lo que gané y lo que perdí | ما ربحته وما خسرته | What I gained and lost
+rule | الشوق: echar de menos: Echo de menos el olor de mi barrio. وفي أمريكا أيضًا: extrañar. | Missing something: echar de menos: Echo de menos el olor de mi barrio. In America also extrañar.
+rule | بين عالمين: No soy ni de aquí ni de allí. | Between two worlds: No soy ni de aquí ni de allí.
+rule | الحصيلة: Ha valido la pena. A la larga، fue lo mejor. | Summing up: Ha valido la pena. A la larga, fue lo mejor.
+- ni de aquí ni de allí | لا من هنا ولا من هناك | from neither here nor there
+- sentirse como en casa | يشعر أنه في بيته | to feel at home
+- con el tiempo | مع الوقت | in time
+- a la larga | على المدى البعيد | in the long run
+- valer la pena | يستحق العناء | to be worth it
+> Con el tiempo, aquella ciudad gris también fue mía. | مع الوقت صارت تلك المدينة الرمادية مدينتي أيضًا. | In time, that grey city became mine too.
+> Echo de menos a mi gente, pero aquí me siento como en casa. | أشتاق إلى أهلي، لكنني هنا أشعر أنني في بيتي. | I miss my people, but I feel at home here.
+? Echo ___ menos el pan de mi abuela. | de / a / por | العبارة: echar de menos. | The phrase: echar de menos.
+? A veces siento que no soy ni de aquí ___ de allí. | ni / y / o | العبارة: ni… ni… | The phrase: ni… ni…
+? Con el ___, me acostumbré al frío. | tiempo / momento / rato | مع الوقت: con el tiempo. | In time: con el tiempo.
+? En este café me siento como en ___. | casa / piso / hogar | العبارة: como en casa. | The phrase: como en casa.
+? Ha ___ la pena: volvería a hacerlo. | valido / valor / valiendo | haber + participio: valido. | haber + participio: valido.
+? A la ___, aprender el idioma fue lo mejor que hice. | larga / largo / lejos | على المدى البعيد: a la larga. | In the long run: a la larga.
+
+@words W2 | الجذور والانتماء | Roots and belonging
+las raíces | الجذور، الأصول | roots | Nunca ha olvidado sus raíces. | لم ينسَ أصوله قط. | He has never forgotten his roots. | 🌳
+la pertenencia | الانتماء | belonging | Necesitamos un sentimiento de pertenencia. | نحتاج إلى شعور بالانتماء. | We need a feeling of belonging. | 🧷
+la nostalgia | الحنين | nostalgia, homesickness | Mira las fotos con nostalgia. | ينظر إلى الصور بحنين. | He looks at the photos with nostalgia. | 📷
+el mestizaje | امتزاج الشعوب والثقافات | mixing of peoples and cultures | El mestizaje se nota en la cocina. | يظهر امتزاج الثقافات في الطبخ. | You can see the mixing of cultures in the food. | 🌽
+la patria | الوطن | homeland | Para ella, la patria es la infancia. | الوطن بالنسبة إليها هو الطفولة. | For her, one's homeland is childhood. | 🏞️
+el hogar | البيت (بدفئه وأهله) | home | Encontró un hogar lejos de su país. | وجد بيتًا دافئًا بعيدًا عن بلده. | He found a home far from his country. | 🔥
+el origen | الأصل | origin | Nadie debe avergonzarse de su origen. | لا ينبغي لأحد أن يخجل من أصله. | Nobody should be ashamed of their origins. | 📍
+los antepasados | الأجداد القدامى | ancestors | Mis antepasados cultivaban olivos. | كان أجدادي يزرعون الزيتون. | My ancestors grew olives. | 🫒
+integrarse | يندمج | to fit in, to integrate | Le costó poco integrarse en el equipo. | اندمج في الفريق بسهولة. | He found it easy to fit into the team. | 🧩
+añorar | يحنّ إلى | to long for, to miss | Es normal añorar la comida de casa. | من الطبيعي أن نحنّ إلى طعام البيت. | It's normal to miss home cooking. | 🍲
+renunciar a | يتخلّى عن | to give up | No quiero renunciar a mi apellido. | لا أريد أن أتخلى عن اسم عائلتي. | I don't want to give up my surname. | ✋
+ajeno | غريب، يخص غيرنا | foreign, belonging to others | Aquel mundo le parecía ajeno. | كان ذلك العالم يبدو له غريبًا. | That world seemed foreign to him. | 🚪
+* Se ha {integrado} sin perder su acento. | اندمج من دون أن يفقد لكنته. | He has fitted in without losing his accent.
+* {Añoraba} el mar de su pueblo. | كان يحنّ إلى بحر قريته. | He longed for the sea of his village.
+* No {renuncies} nunca a tu lengua. | لا تتخلَّ أبدًا عن لغتك. | Never give up your language.
+* Mis {raíces} están en dos continentes. | جذوري في قارتين. | My roots are in two continents.
+* Su familia es de {origen} libanés. | عائلته من أصل لبناني. | His family is of Lebanese origin.
+* Aprendió a vivir en una lengua {ajena}. | تعلّمت أن تعيش بلغة ليست لغتها. | She learned to live in a language not her own.
+
+@lesson G1 | Por más que, si bien, y eso que | مهما، مع أن... | However much, although, even though
+intro | aunque ليست وحيدة. نتعلّم طرقًا أخرى لقول «مع ذلك»: للحديث اليومي، وللكتابة الرسمية، وللمبالغة. | aunque isn't alone. Here are other ways to say “even so”: for everyday talk, formal writing and emphasis.
+sum | Por más que insistas, no iré. Por muy lejos que esté… Si bien es caro… (رسمي) … y eso que lleva un año aquí. | Por más que insistas, no iré. Por muy lejos que esté… Si bien es caro… (formal) … y eso que lleva un año aquí.
+# Por más que, por muy… que | مهما... | However much, however…
+rule | مهما فعلتَ لاحقًا: por más que + subjuntivo: Por más que insistas، no iré. | However much you do later: por más que + subjuntivo: Por más que insistas, no iré.
+rule | حدث فعلًا: indicativo: Por más que lo busqué، no lo encontré. | It really happened: indicativo: Por más que lo busqué, no lo encontré.
+rule | مع صفة أو ظرف: por muy lejos que esté. ومع اسم: por muchas cartas que… | With an adjective or adverb: por muy lejos que esté. With a noun: por muchas cartas que…
+- por más que lo intento | مهما حاولت | however hard I try
+- por mucho que te duela | مهما آلمك ذلك | however much it hurts you
+- por muy difícil que sea | مهما كان صعبًا | however difficult it is
+- por mucha prisa que tengas | مهما كنت مستعجلًا | however much of a hurry you're in
+> Por muy lejos que viva, siempre vuelve en verano. | مهما سكن بعيدًا، يعود دائمًا في الصيف. | However far away he lives, he always comes back in summer.
+> Por más que se lo explico, no lo entiende. | مهما شرحت له لا يفهم. | However much I explain, he doesn't understand.
+? Por más que ___, no te lo voy a contar. | insistas / insistirás / insistir | محاولة لاحقة: subjuntivo. | A later attempt: subjuntivo.
+? Por ___ cansada que esté, siempre llama a su madre. | muy / mucho / tanto | قبل صفة: por muy… que. | Before an adjective: por muy… que.
+? Por ___ ropa que lleves, tendrás frío. | mucha / mucho / muy | قبل اسم مؤنث: mucha. | Before a feminine noun: mucha.
+? Por muy caro que ___ el billete, iré a verla. | sea / es / será | por muy… que + subjuntivo. | por muy… que + subjuntivo.
+? Ayer, por más que ___, no encontramos la calle. | preguntamos / preguntemos / preguntaremos | حدث فعلًا أمس: indicativo. | It really happened yesterday: indicativo.
+? Por mucho ___ corras, no llegarás a tiempo. | que / como / cuando | العبارة: por mucho que. | The phrase: por mucho que.
+# Si bien, aun cuando, y eso que | مع أن، حتى لو | Although, even if, and yet
+rule | في الكتابة الرسمية: si bien + indicativo: Si bien es joven، tiene experiencia. | In formal writing: si bien + indicativo: Si bien es joven, tiene experiencia.
+rule | حتى لو: aun cuando + subjuntivo للفرضية: Aun cuando fuera rico، viviría aquí. | Even if: aun cuando + subjuntivo for a hypothesis: Aun cuando fuera rico, viviría aquí.
+rule | في الكلام، بعد الجملة: y eso que + indicativo: Tiene frío، y eso que lleva abrigo. | In speech, after the main clause: y eso que + indicativo: Tiene frío, y eso que lleva abrigo.
+- si bien es cierto que | صحيح أن... (لكن) | while it is true that
+- aun cuando fuera verdad | حتى لو كان صحيحًا | even if it were true
+- y eso que es nuevo | مع أنه جديد | even though he's new
+- y aun así | ومع ذلك | and even so
+> Habla genial, y eso que solo lleva un año aquí. | يتكلم بشكل رائع، مع أنه هنا منذ سنة فقط. | He speaks brilliantly, even though he's only been here a year.
+> Si bien nació en Chile, conserva la lengua de sus abuelos. | مع أنها وُلدت في تشيلي، تحافظ على لغة أجدادها. | Although born in Chile, she keeps her grandparents' language.
+? Cocina de maravilla, y ___ que nadie le enseñó. | eso / esto / así | العبارة: y eso que. | The phrase: y eso que.
+? Si ___ el sueldo es bajo, el ambiente es excelente. | bien / aun / pues | مع أن (رسمي): si bien. | Although (formal): si bien.
+? Aun cuando ___ rico, seguiría trabajando. | fuera / es / será | فرضية: aun cuando + subjuntivo. | A hypothesis: aun cuando + subjuntivo.
+? Si bien el viaje ___ largo, llegaron con buen humor. | fue / fuera / sea | si bien + indicativo دائمًا. | si bien always takes indicativo.
+? Se perdió, y eso que ___ un mapa. | llevaba / llevara / llevar | y eso que + indicativo. | y eso que + indicativo.
+? «Y eso que» sirve para ___. | añadir un contraste / dar una causa / poner una condición | معناها: مع أن. | It means: even though.
+
+@lesson G2 | Pase lo que pase | مهما حدث | Come what may
+intro | عبارات قوية يتكرر فيها الفعل: مهما حدث، أينما ذهبت، مهما قالوا. ومعها cualquiera وte guste o no. | Strong phrases that repeat the verb: come what may, wherever you go, whatever they say. Plus cualquiera and te guste o no.
+sum | pase lo que pase، vayas donde vayas، sea quien sea، sea como sea. Te guste o no… Cualquier persona que… | pase lo que pase, vayas donde vayas, sea quien sea, sea como sea. Te guste o no… Cualquier persona que…
+# El verbo se repite | الفعل يتكرر | The verb is repeated
+rule | subjuntivo + أداة وصل + الفعل نفسه: Pase lo que pase، aquí tienes tu casa. | subjuntivo + relative + the same verb: Pase lo que pase, aquí tienes tu casa.
+rule | الأداة تتغيّر: donde للمكان، quien للشخص، como للطريقة: sea quien sea. | The relative changes: donde for place, quien for people, como for manner: sea quien sea.
+rule | في الماضي: imperfecto de subjuntivo: pasara lo que pasara. | In the past: imperfecto de subjuntivo: pasara lo que pasara.
+- vayas donde vayas | أينما ذهبت | wherever you go
+- sea quien sea | أيًّا كان الشخص | whoever it may be
+- sea como sea | بأي طريقة، على كل حال | one way or another
+- digan lo que digan | مهما قالوا | whatever they say
+- cueste lo que cueste | مهما كلّف الأمر | whatever it costs
+> Vayas donde vayas, llevarás contigo tu acento. | أينما ذهبت ستحمل معك لكنتك. | Wherever you go, you'll take your accent with you.
+> Terminaré la carrera, cueste lo que cueste. | سأنهي دراستي مهما كلّف الأمر. | I'll finish my degree, whatever it takes.
+? Pase lo que ___, aquí tienes tu casa. | pase / pasa / pasará | الفعل نفسه بالصيغة نفسها: pase. | The same verb in the same form: pase.
+? Vayas ___ vayas, no te olvides de escribir. | donde / quien / cual | المكان: donde. | A place: donde.
+? Digan lo que ___, no pienso cambiar de nombre. | digan / dicen / dirán | الفعل يتكرر بصيغة subjuntivo. | The verb is repeated in the subjuntivo.
+? Llaman a la puerta. Sea ___ sea, no abras. | quien / donde / cuando | شخص مجهول: sea quien sea. | An unknown person: sea quien sea.
+? «Cueste lo que cueste» significa: «___». | no importa el precio / solo si es barato / no sé cuánto vale | مهما كلّف الأمر. | At any price.
+? Prometió que, ___ lo que pasara, volvería a casa. | pasara / pase / pasaba | في الماضي: pasara lo que pasara. | In the past: pasara lo que pasara.
+# Cualquiera, te guste o no | أيّ، شئت أم أبيت | Any, like it or not
+rule | قبل اسم: cualquier: cualquier país. ووحده: cualquiera: Cualquiera lo sabe. | Before a noun: cualquier: cualquier país. On its own: cualquiera: Cualquiera lo sabe.
+rule | مع شرط: cualquiera que، dondequiera que + subjuntivo: dondequiera que estés. | With que: cualquiera que, dondequiera que + subjuntivo: dondequiera que estés.
+rule | شئت أم أبيت: Te guste o no. ومع indicativo: tanto si vienes como si no. | Like it or not: Te guste o no. With indicativo: tanto si vienes como si no.
+- a cualquier hora | في أي وقت | at any time
+- dondequiera que estés | أينما كنت | wherever you are
+- quieras o no | شئت أم أبيت | whether you want to or not
+- tanto si… como si no | سواء... أم لا | whether… or not
+> Tanto si vienes como si no, te guardo un plato. | سواء أتيت أم لا، سأحتفظ لك بطبق. | Whether you come or not, I'll keep you a plate.
+> Te guste o no, esa también es tu historia. | شئت أم أبيت، هذه أيضًا قصتك. | Like it or not, that's your story too.
+? Aceptaré ___ trabajo: necesito empezar ya. | cualquier / cualquiera / quienquiera | قبل اسم: cualquier. | Before a noun: cualquier.
+? Es muy fácil: ___ puede hacerlo. | cualquiera / cualquier / cualquieras | وحده بلا اسم: cualquiera. | On its own, with no noun: cualquiera.
+? Dondequiera que ___, te encontraremos. | vayas / vas / irás | dondequiera que + subjuntivo. | dondequiera que + subjuntivo.
+? Te ___ o no, hay que pagar el alquiler. | guste / gusta / gustará | العبارة: te guste o no. | The phrase: te guste o no.
+? Tanto si llueve ___ si no, saldremos a las ocho. | como / pero / y | العبارة: tanto si… como si… | The phrase: tanto si… como si…
+? Puedes llamarme a ___ hora del día. | cualquier / cualquiera / todo | قبل اسم، مذكرًا أو مؤنثًا: cualquier. | Before a noun, masculine or feminine: cualquier.
+
+@lesson R1 | Las dos llaves | المفتاحان | The two keys
+intro | مريم من سانتياغو في تشيلي، وفي مطبخها مفتاحان معلّقان. لكل منهما حكاية. | Mariam lives in Santiago, Chile. Two keys hang in her kitchen, and each has a story.
+sum | قرأنا قصة عائلة بين بلدين، وتعلّمنا الفرق بين recordar وacordarse de. | We read the story of a family between two countries, and learned the difference between recordar and acordarse de.
+# Una llave en el bolsillo | مفتاح في الجيب | A key in a pocket
+rule | ابحث عن معنى كل مفتاح في السطر الأخير. | Look for the meaning of each key in the last line.
+- el bisabuelo | جدّ الأب أو الأم | the great-grandfather
+- la tela | القماش | cloth, fabric
+- colgar | يتدلّى، يعلّق | to hang
+- la cueca | رقصة تشيلية | a Chilean dance
+> Hace más de un siglo, el bisabuelo de Mariam salió de Belén con una llave en el bolsillo. | قبل أكثر من قرن خرج جدّ والد مريم من بيت لحم وفي جيبه مفتاح. | Over a century ago, Mariam's great-grandfather left Bethlehem with a key in his pocket.
+> Tras una larga travesía en barco, abrió una tienda de telas en Santiago de Chile. | بعد رحلة طويلة بالسفينة فتح محل أقمشة في سانتياغو في تشيلي. | After a long crossing by ship, he opened a fabric shop in Santiago, Chile.
+> Decía «bantalón» en vez de «pantalón», y aun así vendía más que nadie. | كان يقول bantalón بدل pantalón، ومع ذلك كان يبيع أكثر من الجميع. | He said “bantalón” instead of “pantalón”, and even so he sold more than anyone.
+> Hoy la llave cuelga en la cocina de Mariam, profesora, junto a la de su propia casa. | اليوم يتدلّى المفتاح في مطبخ مريم المعلّمة، بجانب مفتاح بيتها. | Today the key hangs in the kitchen of Mariam, a teacher, next to her own house key.
+> Baila cueca y dabke. ¿Se siente chilena o palestina? «¿Y por qué elegir?», contesta. | ترقص الكويكا والدبكة. هل تشعر أنها تشيلية أم فلسطينية؟ تجيب: «ولماذا أختار؟». | She dances cueca and dabke. Does she feel Chilean or Palestinian? “Why choose?” she says.
+> «Una llave abre mi casa; la otra me recuerda que antes hubo otra puerta». | «مفتاح يفتح بيتي، والآخر يذكّرني بأنه كان هناك باب آخر من قبل». | “One key opens my house; the other reminds me that there was another door before.”
+? El bisabuelo viajó a Chile ___. | en barco / en avión / en tren | في النص: una larga travesía en barco. | The text: una larga travesía en barco.
+? En Santiago, el bisabuelo vendía ___. | telas / llaves / libros | في النص: una tienda de telas. | The text: una tienda de telas.
+? Al bisabuelo le costaba pronunciar la letra ___. | pe / be / erre | كان يقول bantalón بدل pantalón. | He said bantalón instead of pantalón.
+? Ahora la llave antigua está en ___. | la cocina / la tienda / un museo | في النص: cuelga en la cocina. | The text: cuelga en la cocina.
+? Mariam trabaja como ___. | profesora / bailarina / vendedora | في النص: Mariam, profesora. | The text: Mariam, profesora.
+? Entre sus dos identidades, Mariam ___. | no quiere elegir / prefiere la chilena / ha olvidado una | في النص: ¿Y por qué elegir? | The text: ¿Y por qué elegir?
+# Recordar y acordarse | يتذكر ويذكّر | Remembering and reminding
+rule | يتذكر: recordar algo = acordarse de algo: Me acuerdo de su voz. | To remember: recordar algo = acordarse de algo: Me acuerdo de su voz.
+rule | يذكّرني بـ: me recuerda a: Esta canción me recuerda a mi infancia. | To remind of: me recuerda a: Esta canción me recuerda a mi infancia.
+rule | en vez de = بدلًا من: Dijo «be» en vez de «pe». | en vez de = instead of: Dijo «be» en vez de «pe».
+- acordarse de | يتذكر | to remember
+- me recuerda a | يذكّرني بـ | it reminds me of
+- en vez de | بدلًا من | instead of
+- junto a | بجانب | next to
+> ¿Te acuerdas de la tienda del abuelo? | هل تتذكر محل الجد؟ | Do you remember Grandad's shop?
+> El olor a jazmín me recuerda a Amán. | رائحة الياسمين تذكّرني بعمّان. | The smell of jasmine reminds me of Amman.
+? Esta canción me recuerda ___ mi infancia. | a / de / en | يذكّرني بـ: recordar a. | To remind of: recordar a.
+? No me acuerdo ___ su cara. | de / a / en | acordarse de. | acordarse de.
+? Colgó la foto junto ___ la ventana. | a / de / con | junto a. | junto a.
+? Se equivocó: se llevó mi llave en ___ de la suya. | vez / modo / caso | بدلًا من: en vez de. | Instead of: en vez de.
+? La receta pasó de mi abuela ___ mi madre. | a / en / por | من... إلى...: de… a… | From… to…: de… a…
+
+@lesson Q1 | Repaso: unidad 56 | مراجعة الوحدة 56 | Review: unit 56
+intro | مراجعة كلمات الهجرة والجذور، وطرق قول «مع ذلك» و«مهما حدث». | Review of migration and roots vocabulary, and ways to say “even so” and “come what may”.
+sum | راجعنا الوحدة 56. التالي: التعليم والمستقبل. | Unit 56 reviewed. Next: education and the future.
+words
+# Ni de aquí ni de allí | لا من هنا ولا من هناك | From neither here nor there
+rule | por más que وpor muy… que لما لم يحدث بعد + subjuntivo. si bien وy eso que + indicativo. | por más que and por muy… que for what hasn't happened + subjuntivo. si bien and y eso que + indicativo.
+rule | pase lo que pase، sea quien sea، te guste o no: دائمًا subjuntivo. | pase lo que pase, sea quien sea, te guste o no: always subjuntivo.
+- echar raíces | يمدّ جذوره، يستقر | to put down roots
+- abrirse camino | يشقّ طريقه | to make one's way
+- volver a empezar | يبدأ من جديد | to start again
+- por parte de madre | من جهة الأم | on one's mother's side
+> Por parte de madre soy marroquí, y por parte de padre, colombiano. | أنا مغربي من جهة أمي، وكولومبي من جهة أبي. | I'm Moroccan on my mother's side and Colombian on my father's.
+> Pase lo que pase, sabrá abrirse camino. | مهما حدث، سيعرف كيف يشقّ طريقه. | Whatever happens, she'll be able to make her way.
+? Por más que ___ los años, no olvidaré esta calle. | pasen / pasan / pasarán | لم يحدث بعد: subjuntivo. | Not yet happened: subjuntivo.
+? Ha echado raíces aquí, y eso que ___ para un mes. | venía / viniera / venir | y eso que + indicativo. | y eso que + indicativo.
+? Llevan tres años ___ el permiso de residencia. | esperando / esperar / esperado | llevar + مدة + gerundio. | llevar + time + gerundio.
+? Sea ___ sea, encontraremos una solución. | como / quien / quién | الطريقة: sea como sea. | The manner: sea como sea.
+? Si bien la acogida ___ buena, echaba de menos su país. | fue / fuera / sea | si bien + indicativo. | si bien + indicativo.
+? No quiere ___ a su lengua por nada del mundo. | renunciar / añorar / acoger | يتخلى عن: renunciar a. | To give up: renunciar a.
+? Aquí puede entrar ___: no hace falta invitación. | cualquiera / cualquier / dondequiera | وحده بلا اسم: cualquiera. | On its own, with no noun: cualquiera.
+? Mis abuelos ___ de Líbano y se establecieron en Brasil. | emigraron / integraron / acogieron | خرجوا من بلدهم: emigrar. | They left their country: emigrar.

@@ -1,0 +1,209 @@
+@unit 72 | الجسد والعواطف | The body and emotions
+
+@words W1 | الجسد يتكلم | The body speaks
+el escalofrío | القشعريرة | shiver | Un escalofrío le recorrió la espalda. | سرت قشعريرة في ظهره. | A shiver ran down his spine. | 🥶
+el hormigueo | التنميل | tingling, pins and needles | Siento un hormigueo en los dedos. | أشعر بتنميل في أصابعي. | I feel a tingling in my fingers. | 🐜
+el latido | نبضة القلب | heartbeat | Oí el latido de mi propio corazón. | سمعت نبض قلبي أنا. | I heard the beat of my own heart. | 💓
+el vértigo | الدوار من الارتفاع | vertigo, dizziness | Las alturas me dan vértigo. | الأماكن المرتفعة تصيبني بالدوار. | Heights make me dizzy. | 🎢
+la punzada | وخزة ألم | stab, sharp pain | Sentí una punzada en el costado. | شعرت بوخزة في جنبي. | I felt a sharp pain in my side. | 📌
+la mueca | تكشيرة، تعبير بالوجه | grimace | Probó el limón e hizo una mueca. | ذاق الليمون فكشّر. | He tasted the lemon and pulled a face. | 😖
+la sien | الصدغ | temple (side of the head) | Me late la sien cuando no duermo. | ينبض صدغي حين لا أنام. | My temple throbs when I don't sleep. | 🤕
+ruborizarse | يحمرّ خجلًا | to blush | No pudo evitar ruborizarse ante el elogio. | لم تستطع ألا تحمرّ خجلًا أمام المديح. | She couldn't help blushing at the praise. | 😊
+sobresaltarse | يُجفل، ينتفض من المفاجأة | to be startled, to jump | Es fácil sobresaltarse con un ruido así. | من السهل أن يُجفل المرء من ضجة كهذه. | It's easy to be startled by a noise like that. | 😨
+parpadear | يرمش | to blink | Me miró sin parpadear. | نظرت إليّ دون أن ترمش. | She looked at me without blinking. | 👁️
+tiritar | يرتجف من البرد | to shiver with cold | El niño no paraba de tiritar. | لم يكفّ الطفل عن الارتجاف. | The child wouldn't stop shivering. | ❄️
+entumecido | خدِر، متيبّس | numb, stiff | Tengo el brazo entumecido de dormir encima. | ذراعي خدِرة لأنني نمت عليها. | My arm is numb from sleeping on it. | 🦾
+* Se {ruborizó} al oír su nombre. | احمرّت خجلًا حين سمعت اسمها. | She blushed on hearing her name.
+* Salimos del mar {tiritando} de frío. | خرجنا من البحر نرتجف من البرد. | We came out of the sea shivering with cold.
+* Teníamos las manos {entumecidas} por la nieve. | كانت أيدينا خدِرة من الثلج. | Our hands were numb from the snow.
+* Me {sobresalté} al oír el portazo. | أجفلت حين سمعت الباب يُصفق. | I jumped when I heard the door slam.
+* {Parpadeó} dos veces, como despertando de un sueño. | رمش مرتين كأنه يصحو من حلم. | He blinked twice, as if waking from a dream.
+* Podía contar los {latidos} en aquel silencio. | كان بإمكاني عدّ النبضات في ذلك الصمت. | I could count the heartbeats in that silence.
+
+@lesson S1 | Poner palabras a lo que sentimos | نضع كلمات لما نشعر به | Finding words for what we feel
+intro | الإسبانية تصف المشاعر من خلال الجسد: عقدة في الحلق، روح تسقط إلى القدمين. نتعلّم هذه الصور ونفرّق بين الظلال. | Spanish describes feelings through the body: a knot in the throat, a soul falling to one's feet. We learn these images and finer shades.
+sum | صرنا نقول: Se me puso la piel de gallina. Más que triste، estoy decepcionada. | We can say: Se me puso la piel de gallina. Más que triste, estoy decepcionada.
+# El cuerpo habla por nosotros | الجسد يتكلم عنا | The body speaks for us
+rule | البناء: se me + فعل + الجزء من الجسد: Se me hizo un nudo en la garganta. | The pattern: se me + verb + part of the body: Se me hizo un nudo en la garganta.
+rule | الفعل يتبع الشيء: Se me pusieron los pelos de punta. | The verb agrees with the thing: Se me pusieron los pelos de punta.
+rule | se me cayó el alma a los pies = خيبة أو حزن مفاجئ. | se me cayó el alma a los pies = my heart sank.
+- Se me puso la piel de gallina. | اقشعرّ جلدي. | I got goose bumps.
+- Se me encogió el corazón. | انقبض قلبي. | My heart ached.
+- Se me saltaron las lágrimas. | طفرت الدموع من عينيّ. | Tears came to my eyes.
+- tener el corazón en un puño | قلبه في قبضته من القلق | to have one's heart in one's mouth
+- Me flaquearon las piernas. | خانتني ساقاي. | My legs gave way.
+> Al ver la casa en ruinas, se me cayó el alma a los pies. | حين رأيت البيت مهدّمًا انكسر قلبي. | When I saw the house in ruins, my heart sank.
+> Cantó sin micrófono y se nos puso la piel de gallina. | غنّت بلا ميكروفون فاقشعرّت أبداننا. | She sang without a microphone and we got goose bumps.
+? Se me puso la piel de ___ al oír el himno. | gallina / pollo / pato | العبارة: la piel de gallina. | The phrase: la piel de gallina.
+? Se me ___ las lágrimas cuando nos despedimos. | saltaron / saltó / salté | الفاعل lágrimas جمع: saltaron. | The subject is lágrimas, plural: saltaron.
+? Se me cayó el alma a los ___ al leer la carta de rechazo. | pies / suelos / zapatos | العبارة: caérsele a uno el alma a los pies. | The phrase: caérsele a uno el alma a los pies.
+? Estuvimos con el corazón en un ___ hasta que llamó el médico. | puño / dedo / bolsillo | العبارة: con el corazón en un puño. | The phrase: con el corazón en un puño.
+? Vio la película de terror y se le ___ los pelos de punta. | pusieron / puso / pusimos | الفاعل los pelos جمع: pusieron. | The subject is los pelos, plural: pusieron.
+? Al ver al perro abandonado se me ___ el corazón. | encogió / encogí / encogieron | الفاعل el corazón مفرد: encogió. | The subject is el corazón, singular: encogió.
+# Buscar el matiz justo | نبحث عن الظل الدقيق | Finding the exact shade
+rule | más que X، Y = الأدق أن نقول Y: Más que enfadado، estoy dolido. | más que X, Y = Y is more accurate: Más que enfadado, estoy dolido.
+rule | no tanto X como Y = ليس X بقدر ما هو Y: No es tanto miedo como vergüenza. | no tanto X como Y = less X than Y: No es tanto miedo como vergüenza.
+rule | no caber en sí de = يفيض بـ: No cabe en sí de alegría. | no caber en sí de = to be bursting with: No cabe en sí de alegría.
+- una mezcla de alivio y culpa | خليط من الراحة والذنب | a mix of relief and guilt
+- estar hecho polvo | منهك تمامًا (جسدًا أو نفسًا) | to be worn out, shattered
+- tener un no sé qué | فيه شيء لا يوصف | to have a certain something
+- tomárselo a pecho | يأخذ الأمر على محمل شخصي | to take it to heart
+- estar en una nube | يحلّق من السعادة | to be on cloud nine
+> No es tanto tristeza como cansancio de fingir que todo va bien. | ليس حزنًا بقدر ما هو تعب من التظاهر بأن كل شيء بخير. | It's not so much sadness as being tired of pretending all is well.
+> Desde que aprobó, está en una nube. | منذ أن نجحت وهي تحلّق من السعادة. | Since she passed, she's been on cloud nine.
+? No es ___ envidia como admiración. | tanto / tan / más | البناء: no es tanto… como… | The pattern: no es tanto… como…
+? Más ___ enfadada, estoy decepcionada. | que / de / como | البناء: más que. | The pattern: más que.
+? Ha nacido su nieta y no cabe en ___ de alegría. | sí / se / si | العبارة: no caber en sí، بعلامة نبرة. | The phrase: no caber en sí, with an accent.
+? No te lo tomes a ___: era una broma. | pecho / corazón / cabeza | العبارة: tomarse algo a pecho. | The phrase: tomarse algo a pecho.
+? Llevo tres noches sin dormir: estoy hecha ___. | polvo / arena / tierra | العبارة: estar hecho polvo. | The phrase: estar hecho polvo.
+? Esa canción tiene un no sé ___ que me emociona. | qué / que / cuál | العبارة: un no sé qué، بعلامة نبرة. | The phrase: un no sé qué, with an accent.
+
+@words W2 | أهواء وظلال | Passions and shades
+el apego | التعلّق (بشخص أو شيء) | attachment | Siente un apego enorme por su abuela. | تشعر بتعلّق شديد بجدتها. | She feels a deep attachment to her grandmother. | 🧸
+el rencor | الضغينة | grudge, resentment | No le guardo ningún rencor. | لا أحمل له أي ضغينة. | I bear him no grudge. | 🪨
+el hastío | السأم | weariness, tedium | Tanta comodidad acabó en hastío. | انتهت كل تلك الراحة إلى سأم. | So much comfort ended in tedium. | 🥱
+la congoja | الغمّ، الكرب | anguish, distress | La congoja no la dejaba hablar. | لم يدعها الغمّ تتكلم. | Anguish wouldn't let her speak. | 😢
+el sosiego | السكينة والهدوء | calm, peace | Solo encuentra sosiego junto al mar. | لا تجد الهدوء إلا قرب البحر. | She only finds peace by the sea. | 🌊
+el anhelo | التوق | longing, yearning | Su mayor anhelo era volver a verlos. | كان أكبر توق لديه أن يراهم ثانية. | His greatest longing was to see them again. | 🌠
+la desazón | الضيق، القلق الغامض | unease | Aquel silencio le produjo cierta desazón. | أثار فيه ذلك الصمت شيئًا من الضيق. | That silence made him somewhat uneasy. | 😟
+el arrebato | نوبة انفعال مفاجئة | fit, outburst | En un arrebato, rompió todas las fotos. | في نوبة انفعال مزّق كل الصور. | In a fit of passion, he tore up all the photos. | 💥
+derrumbarse | ينهار (نفسيًا) | to break down, to collapse | Contuvo el llanto para no derrumbarse. | كتم بكاءه كي لا ينهار. | He held back his tears so as not to break down. | 🏚️
+sobreponerse | يتغلب على ألمه | to pull oneself together, to overcome | Tardó años en sobreponerse a la pérdida. | احتاج إلى سنوات ليتغلب على الفقد. | It took him years to get over the loss. | 🌅
+ensimismado | شارد، غارق في نفسه | lost in thought | Se quedó ensimismado mirando la lluvia. | بقي شاردًا ينظر إلى المطر. | He sat lost in thought, watching the rain. | 💭
+entrañable | عزيز على القلب، دافئ | endearing, dear | Es un personaje entrañable, lleno de defectos. | إنه شخصية قريبة من القلب، مليئة بالعيوب. | He's an endearing character, full of flaws. | 🫶
+* Se {derrumbó} en cuanto colgó el teléfono. | انهارت ما إن أغلقت الهاتف. | She broke down as soon as she hung up.
+* Se {sobrepuso} al miedo y salió a escena. | تغلبت على الخوف وصعدت إلى المسرح. | She overcame her fear and went on stage.
+* Los dos paseaban {ensimismados}, sin hablar. | كان الاثنان يمشيان شاردين بلا كلام. | The two walked along lost in thought, not speaking.
+* Guardo recuerdos {entrañables} de aquella escuela. | أحتفظ بذكريات عزيزة من تلك المدرسة. | I have fond memories of that school.
+* Tiene {arrebatos} de generosidad inexplicables. | لديه نوبات كرم لا تفسير لها. | He has inexplicable fits of generosity.
+* El {rencor} pesa más a quien lo lleva. | الضغينة أثقل على من يحملها. | A grudge weighs most on the one who carries it.
+
+@lesson G1 | Se me murió la planta | من يتأثر بالحدث؟ | Who is affected?
+intro | ضمير صغير مثل me أو le يقول من تأثّر بما حدث: بحزن أو فرح أو مصلحة. العربية تقول شيئًا قريبًا: «ماتت لي نبتة». | A small pronoun such as me or le says who is touched by an event, sadly, gladly or otherwise. English often leaves it out.
+sum | se me murió = تأثّرتُ. no te me vayas = عاطفة. le lavó la cara = الجسد. me comí la tarta entera = كلها. | se me murió = it affected me. no te me vayas = affection. le lavó la cara = body. me comí la tarta = all of it.
+# Me afecta a mí | الأمر يمسّني | It touches me
+rule | se + me / te / le… لحدث يصيبنا: Se me ha muerto la planta. | se + me / te / le… for something that happens to us: Se me ha muerto la planta.
+rule | للعاطفة أو العتاب في الكلام: No te me pongas triste. El niño no me come. | For affection or worry in speech: No te me pongas triste. El niño no me come.
+rule | الترتيب: se ثم te ثم me / le: No te me caigas. Se le olvidó. | The order: se, then te, then me / le: No te me caigas. Se le olvidó.
+- Se nos hizo de noche. | أدركنا الليل. | Night fell on us.
+- No te me vayas todavía. | لا تتركني الآن. | Don't you go leaving me yet.
+- Se le ha casado la hija. | تزوجت ابنته (وهو متأثر). | His daughter has gone and got married.
+- ¡Cuídamelo mucho! | اعتنِ به من أجلي! | Take good care of him for me!
+> Se me ha hecho mayor sin que me diera cuenta. | لقد كبر عليّ دون أن أنتبه. | He's grown up on me without my noticing.
+> Doctora, el niño no me duerme desde el lunes. | يا دكتورة، الطفل لا ينام منذ الاثنين. | Doctor, my little one hasn't slept since Monday.
+? ¡Qué pena! A Zaid se ___ ha muerto el canario. | le / lo / les | a Zaid = le. | a Zaid = le.
+? Charlando, charlando, se ___ hizo tarde a los dos. | nos / nosotros / les a | المتأثر نحن: se nos hizo tarde. | We're affected: se nos hizo tarde.
+? No ___ enfades, hija, que era una broma. | te me / me te / se te | الترتيب: te ثم me. | The order: te, then me.
+? A mis tíos se les ___ todas las tomateras con la helada. | secaron / secó / secaron a | الفاعل tomateras جمع: secaron. | The subject is tomateras, plural: secaron.
+? «El niño no me come» quiere decir que la madre ___. | está preocupada / come demasiado / no cocina | الضمير me يعبّر عن القلق. | The pronoun me shows her concern.
+? Se me ___ la voz al hablar de mi abuelo. | quebró / quebré / quebraron | الفاعل la voz مفرد: quebró. | The subject is la voz, singular: quebró.
+# El cuerpo y lo entero | الجسد والشيء كله | The body, and all of it
+rule | الجسد والملابس: ضمير + el / la لا mi / su: Le lavó la cara. Me quité el abrigo. | Body and clothes: pronoun + el / la, not mi / su: Le lavó la cara. Me quité el abrigo.
+rule | ما أُخذ أو أُصلح: Le robaron el bolso. Me arreglaron el coche. | Things taken or repaired: Le robaron el bolso. Me arreglaron el coche.
+rule | comerse، beberse، leerse + كمية محددة = كله: Me leí la novela en un día. | comerse, beberse, leerse + a definite amount = all of it: Me leí la novela en un día.
+- saberse el poema de memoria | يحفظ القصيدة عن ظهر قلب | to know the poem by heart
+- Me duele la cabeza. | يؤلمني رأسي. | My head aches.
+- Le temblaban las manos. | كانت يداه ترتجفان. | His hands were trembling.
+- Se comió el plato entero. | أكل الصحن كله. | He ate the whole plateful.
+> La enfermera le tomó el pulso y le secó la frente. | جسّت الممرضة نبضه ومسحت جبينه. | The nurse took his pulse and wiped his forehead.
+> Se bebió la limonada de un trago y se le congeló la sonrisa. | شرب الليمونادة دفعة واحدة فتجمّدت ابتسامته. | He drank the lemonade in one gulp and his smile froze.
+? Hace frío: ponte ___ bufanda antes de salir. | la / tu la / a la | مع ponerse: الأداة لا الملكية. | With ponerse: the article, not a possessive.
+? La abuela ___ peinaba el pelo a mi hermana cada mañana. | le / la / se | الشعر مفعول مباشر، والأخت: le. | The hair is the direct object, so my sister is le.
+? ___ comí la pizza entera yo solo. | Me / Mi / Se | الكمية كلها: comerse. | The whole amount: comerse.
+? A Laila ___ robaron la mochila en el tren. | le / la / se | المتأثرة لا المسروق: le. | The person affected: le.
+? Nora se ___ la canción de memoria. | sabe / entiende / aprende de | يحفظ تمامًا: saberse algo. | To know by heart: saberse algo.
+? Me duelen ___ pies de tanto andar. | los / mis los / unos | الجسد مع الأداة: los pies. | The body takes the article: los pies.
+
+@lesson G2 | Dar, echar, quedar | عبارات بثلاثة أفعال | Set phrases with three verbs
+intro | ثلاثة أفعال قصيرة تصنع عشرات العبارات. نحفظها كوحدة، ونتخيّل موقفًا لكل واحدة. | Three short verbs make dozens of phrases. Learn each as a unit, and picture a situation for it.
+sum | me ha dado por correr. se echó a llorar. echar en cara. quedarse de piedra. quedan por hacer tres cosas. | me ha dado por correr. se echó a llorar. echar en cara. quedarse de piedra. quedan por hacer tres cosas.
+# Dar y echar | dar وechar | Dar and echar
+rule | darle a uno por + infinitivo = صار يحب فجأة: Le ha dado por pintar. | darle a uno por + infinitive = to take to: Le ha dado por pintar.
+rule | echarse a + infinitivo = بدأ فجأة: Se echó a reír. | echarse a + infinitive = to burst into: Se echó a reír.
+rule | echar a perder = يُفسد. echar en cara = يعاتب على شيء. | echar a perder = to ruin. echar en cara = to throw in someone's face.
+- echar una mano | يمدّ يد المساعدة | to lend a hand
+- echar en cara | يعاتب، يذكّر بمنّة أو خطأ | to reproach someone with
+- dar rienda suelta a | يطلق العنان لـ | to give free rein to
+- dar largas | يماطل | to put someone off
+- echar leña al fuego | يصبّ الزيت على النار | to add fuel to the fire
+> Desde que se jubiló, le ha dado por tocar el violín a medianoche. | منذ تقاعده صار يعزف الكمان عند منتصف الليل. | Since he retired, he's taken to playing the violin at midnight.
+> Me echó en cara que no la hubiera llamado. | عاتبتني لأنني لم أتصل بها. | She reproached me for not having called her.
+? Al ver el regalo, se echó ___ llorar. | a / en / por | البداية المفاجئة: echarse a. | A sudden start: echarse a.
+? Últimamente le ha dado ___ coleccionar piedras. | por / a / en | العبارة: darle a uno por. | The phrase: darle a uno por.
+? La lluvia echó a ___ la cosecha. | perder / perdida / caer | أفسد: echar a perder. | To ruin: echar a perder.
+? No eches ___ al fuego: ya están bastante enfadados. | leña / agua / carbones de | العبارة: echar leña al fuego. | The phrase: echar leña al fuego.
+? Le pido la fecha y siempre me da ___. | largas / largos / lejos | يماطل: dar largas. | To put off: dar largas.
+? Siempre me echa en ___ el dinero que me prestó. | cara / cabeza / boca | العبارة: echar en cara. | The phrase: echar en cara.
+# Quedar y quedarse | quedar وquedarse | Quedar and quedarse
+rule | quedar bien / mal = يترك انطباعًا جيدًا أو سيئًا: Quedé fatal con mi suegra. | quedar bien / mal = to make a good or bad impression: Quedé fatal con mi suegra.
+rule | quedarse + حالة: quedarse de piedra، quedarse en blanco. | quedarse + a state: quedarse de piedra, quedarse en blanco.
+rule | quedar por + infinitivo = ما زال ينقص: Quedan dos cartas por escribir. | quedar por + infinitive = still to be done: Quedan dos cartas por escribir.
+- quedarse de piedra | يُصعق من الدهشة | to be stunned
+- quedarse en blanco | ينسى كل شيء فجأة | to go blank
+- quedarse con las ganas | يبقى الأمر في نفسه | to be left wanting
+- quedar en ridículo | يصبح أضحوكة | to make a fool of oneself
+> Me quedé con las ganas de decirle cuánto lo admiraba. | بقي في نفسي أن أقول له كم أعجب به. | I never got to tell him how much I admired him.
+> Tenía el discurso preparado, pero me quedé en blanco. | كان خطابي جاهزًا، لكنني نسيت كل شيء. | I had my speech ready, but my mind went blank.
+? En pleno examen me quedé en ___: no recordaba ni mi nombre. | blanco / negro / nada | العبارة: quedarse en blanco. | The phrase: quedarse en blanco.
+? Cuando supo la noticia, se quedó de ___. | piedra / hierro / pared | العبارة: quedarse de piedra. | The phrase: quedarse de piedra.
+? Todavía quedan tres maletas ___ deshacer. | por / de / a | لم تُنجز بعد: quedar por. | Not done yet: quedar por.
+? Llegó tarde y sin regalo: quedó muy ___. | mal / malo / peor de | انطباع سيئ: quedar mal. | A bad impression: quedar mal.
+? No había entradas y nos quedamos con las ___. | ganas / gracias / gustos | العبارة: quedarse con las ganas. | The phrase: quedarse con las ganas.
+? Se equivocó de sala y dio el discurso en otra boda: quedó en ___. | ridículo / risa / broma | العبارة: quedar en ridículo. | The phrase: quedar en ridículo.
+
+@lesson R1 | Emociones sin nombre | مشاعر بلا اسم | Emotions without a name
+intro | صفحة من قاموس متخيَّل: كلمات اخترعناها لمشاعر نعرفها جميعًا ولا نجد لها اسمًا. | A page from an imaginary dictionary: words we've made up for feelings everyone knows but nobody can name.
+sum | قرأنا تعريفات ساخرة وحنونة، وتعلّمنا أن نعرّف شعورًا بدقة. | We read definitions both wry and tender, and learnt how to define a feeling precisely.
+# Pequeño diccionario imposible | قاموس صغير مستحيل | A small, impossible dictionary
+rule | الكلمات الست مخترعة: لا تبحث عنها في القاموس، بل خمّن من أي كلمتين صُنعت. | All six words are invented: don't look them up; guess which words each one is made from.
+- la despedida | الوداع | the farewell
+- el andén | رصيف القطار | the platform
+- la madrugada | ما قبل الفجر | the small hours
+- encoger | ينكمش | to shrink
+> Andenia: tristeza dulce de quien se queda en el andén agitando la mano. | أندينيا: حزن عذب لمن يبقى على الرصيف ملوّحًا بيده. | Andenia: the sweet sadness of the one left on the platform, waving.
+> Risarrepentida: culpa que sigue a una carcajada en el momento menos oportuno. | ريسارّيبنتيدا: ذنب يتبع ضحكة عالية في أسوأ لحظة. | Risarrepentida: the guilt that follows a loud laugh at the worst moment.
+> Madruglucidez: certeza, a las cuatro de la mañana, de haberlo entendido todo. | مادروغلوثيديث: يقين في الرابعة فجرًا بأنك فهمت كل شيء. | Madruglucidez: the certainty, at 4 a.m., of having understood everything.
+> Casajena: extrañeza de volver al cuarto de la infancia y encontrarlo encogido. | كاساخينا: غرابة العودة إلى غرفة الطفولة فتجدها قد انكمشت. | Casajena: the strangeness of going back to your childhood room and finding it shrunk.
+> Contestalgia: respuesta brillante que se nos ocurre ya en la escalera. | كونتيستالخيا: الجواب الذكي الذي يخطر لنا بعد أن نصل إلى الدرج. | Contestalgia: the brilliant reply we think of once we're on the stairs.
+> Silentura: ternura de dos que callan juntos sin que haga falta hablar. | سيلنتورا: حنان اثنين يصمتان معًا دون حاجة إلى كلام. | Silentura: the tenderness of two people silent together, with no need to talk.
+? La «andenia» la siente ___. | quien se queda / quien viaja / el conductor del tren | من يبقى على الرصيف. | The one left on the platform.
+? La «madruglucidez» probablemente ___. | desaparece por la mañana / dura toda la vida / es un sueño profundo | يقين الرابعة فجرًا ساخر. | The 4 a.m. certainty is meant ironically.
+? El cuarto está «encogido» porque ___. | quien vuelve ha crecido / lo han reformado / está vacío | الغرفة لم تتغيّر، بل نحن كبرنا. | The room hasn't changed; we've grown.
+? La «contestalgia» llega ___. | demasiado tarde / en plena discusión / antes de hablar | الجواب يخطر على الدرج بعد الفوات. | The answer comes on the stairs, too late.
+? «Silentura» une dos palabras: ___. | silencio y ternura / silla y cintura / silbar y lectura | صمت + حنان. | Silence + tenderness.
+? El tono de este diccionario es ___. | tierno e irónico / científico y frío / severo | يبتسم ويتفهّم. | It smiles, and understands.
+# Definir un sentimiento | نعرّف شعورًا | Defining a feeling
+rule | بناء التعريف: اسم + de quien / de + infinitivo: tristeza de quien se queda. | How a definition is built: noun + de quien / de + infinitive: tristeza de quien se queda.
+rule | de haberlo entendido = بأنه فهمه من قبل: infinitivo compuesto. | de haberlo entendido = of having understood: the perfect infinitive.
+- se me ocurre una idea | تخطر لي فكرة | an idea occurs to me
+- en el momento menos oportuno | في أسوأ لحظة | at the worst moment
+- sin que haga falta | دون حاجة | without any need
+- a deshora | في وقت غير مناسب | at an odd hour
+> El orgullo de haber llegado hasta aquí no se compra. | الفخر بالوصول إلى هنا لا يُشترى. | The pride of having come this far can't be bought.
+> Las mejores respuestas se me ocurren siempre a deshora. | أفضل الأجوبة تخطر لي دائمًا في غير وقتها. | The best answers always occur to me at the wrong time.
+? Siento la alegría de ___ ayudado a alguien. | haber / he / habido | بعد de: infinitivo compuesto. | After de: the perfect infinitive.
+? A Marta siempre se ___ ocurren ideas geniales en la ducha. | le / la / les | a Marta = le. | a Marta = le.
+? Es la calma de ___ ya no espera nada. | quien / el / que | التعريف: de quien + فعل. | A definition: de quien + verb.
+? Lo entendió sin que ___ falta explicárselo. | hiciera / hacía / hizo | sin que + subjuntivo، في الماضي. | sin que + subjunctive, in the past.
+? Se me ___ tres nombres para el gato. | ocurren / ocurre / ocurro | الفاعل tres nombres جمع: ocurren. | The subject is tres nombres, plural: ocurren.
+
+@lesson Q1 | Repaso: unidad 72 | مراجعة الوحدة 72 | Review: unit 72
+intro | مراجعة كلمات الجسد والعواطف، والضمائر التي تقول من تأثّر، وعبارات dar وechar وquedar. | Review of words for body and emotions, pronouns that show who is affected, and phrases with dar, echar and quedar.
+sum | راجعنا الوحدة 72. التالي: التقنية والإنسان، ونوازن بين الإيجابيات والسلبيات. | Unit 72 reviewed. Next: technology and people, and weighing pros and cons.
+words
+# Cuerpo y alma | الجسد والروح | Body and soul
+rule | se me + فعل يتبع الشيء. ponerse la bufanda، لا «su bufanda». comerse algo = كله. | se me + a verb that agrees with the thing. ponerse la bufanda, not «su bufanda». comerse algo = all of it.
+- con el alma en vilo | في قلق وترقّب | in suspense, on tenterhooks
+- hacer de tripas corazón | يتشجّع رغمًا عنه | to pluck up courage
+- a flor de piel | على السطح، سريع الظهور (شعور) | close to the surface (of feelings)
+- no dar crédito | لا يصدّق ما يرى أو يسمع | to be unable to believe it
+> Hice de tripas corazón y entré a pedirle perdón. | تشجّعت رغم كل شيء ودخلت أعتذر منه. | I plucked up my courage and went in to apologise to him.
+> Estos días tiene los nervios a flor de piel. | هذه الأيام أعصابه مشدودة. | His nerves are on edge these days.
+? Se me ___ los ojos de lágrimas al verla. | llenaron / llenó / llené | الفاعل los ojos جمع: llenaron. | The subject is los ojos, plural: llenaron.
+? No le guardo ___: aquello ya pasó. | rencor / latido / hastío | ضغينة: guardar rencor. | A grudge: guardar rencor.
+? Se puso ___ gafas y leyó la carta. | las / sus las / a las | الأداة لا الملكية: las gafas. | The article, not a possessive: las gafas.
+? De pronto, todos se ___ a reír. | echaron / dieron / quedaron | بداية مفاجئة: echarse a. | A sudden start: echarse a.
+? ¡No doy ___ a lo que veo! | crédito / rienda / cuenta de | لا أصدّق: no dar crédito. | I can't believe it: no dar crédito.
+? Se ha leído las mil páginas ___ dos días. | en / por / desde | leerse كاملًا خلال مدة: en dos días. | Finishing it all within a period: en dos días.
+? Quedan dos habitaciones ___ pintar. | por / a / en | لم تُنجز بعد: quedar por. | Not done yet: quedar por.
+? No es ___ dolor como un hormigueo extraño. | tanto / tan / más | البناء: no es tanto… como… | The pattern: no es tanto… como…

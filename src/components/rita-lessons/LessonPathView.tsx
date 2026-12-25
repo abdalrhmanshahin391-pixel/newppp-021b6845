@@ -5,6 +5,7 @@ import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useS
 import type { ContentRequest } from "./admin/PathContentPanel";
 import type { PointerEvent as ReactPointerEvent } from "react";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { courseLanguage } from "@/lib/course-language";
 import { pathTitleFor } from "@/lib/path-titles-en";
 import { toast } from "@/lib/toast";
 import {
@@ -292,10 +293,10 @@ export function LessonPathView({
 }) {
   const saveFn = useServerFn(adminSavePathLayout);
   const learnerChoice = useLearnerLanguage().value;
-  // A learner who learns French through English reads the units and stops in English (admins edit the originals).
+  // A learner who learns French or Spanish through English reads the units and stops in English (admins edit the originals).
   const shownItems = useMemo(
     () =>
-      learnerChoice === "en" && language === "fr" && !isAdmin
+      learnerChoice === "en" && courseLanguage(language) && !isAdmin
         ? items.map((item) => ({ ...item, title: pathTitleFor(item.title, "en", language) }))
         : items,
     [isAdmin, items, language, learnerChoice],

@@ -1,0 +1,213 @@
+@unit 41 | عالم العمل | The world of work
+
+@words W1 | المقابلة والعقد | Interview and contract
+la vacante | وظيفة شاغرة | vacancy | Hay una vacante en el hotel. | توجد وظيفة شاغرة في الفندق. | There's a vacancy at the hotel. | 📌
+el candidato | المتقدّم إلى الوظيفة | candidate, applicant | El candidato habla tres idiomas. | المتقدّم يتكلّم ثلاث لغات. | The candidate speaks three languages. | 🧑‍💼
+la jornada completa | الدوام الكامل | full-time work | Busco un trabajo de jornada completa. | أبحث عن عمل بدوام كامل. | I'm looking for a full-time job. | 🕘
+el periodo de prueba | فترة التجربة | trial period | El periodo de prueba dura dos meses. | تستمر فترة التجربة شهرين. | The trial period lasts two months. | ⏳
+la disponibilidad | التفرّغ، الاستعداد للعمل في وقت ما | availability | ¿Tiene disponibilidad los fines de semana? | هل يمكنك العمل في عطلة نهاية الأسبوع؟ | Are you available at weekends? | 📆
+el punto fuerte | نقطة القوة | strong point | Mi punto fuerte es la organización. | نقطة قوّتي هي التنظيم. | My strong point is organisation. | 💪
+el requisito | الشرط المطلوب | requirement | El inglés es un requisito importante. | الإنجليزية شرط مهم. | English is an important requirement. | ☑️
+contratar | يوظّف | to hire | Quieren contratar a dos ingenieras. | يريدون توظيف مهندستين. | They want to hire two engineers. | 🤝
+despedir | يفصل من العمل | to dismiss, to fire | La empresa no quiere despedir a nadie. | لا تريد الشركة أن تفصل أحدًا. | The company doesn't want to fire anyone. | 📦
+incorporarse | يباشر العمل | to start (a job) | ¿Cuándo puede incorporarse? | متى يمكنك أن تباشر العمل؟ | When can you start? | 🚪
+dominar | يتقن | to master, to be fluent in | Hay que dominar dos idiomas. | يجب إتقان لغتين. | You have to be fluent in two languages. | 🧠
+la remuneración | الأجر (كلمة رسمية) | pay (formal word) | La remuneración depende de la experiencia. | الأجر يعتمد على الخبرة. | Pay depends on experience. | 💶
+* Se presentaron cuarenta {candidatos} para una sola {vacante}. | تقدّم أربعون شخصًا لوظيفة شاغرة واحدة. | Forty candidates applied for a single vacancy.
+* Me {contrataron} después de la segunda entrevista. | وظّفوني بعد المقابلة الثانية. | They hired me after the second interview.
+* No cumplo todos los {requisitos}, pero aprendo rápido. | لا أستوفي كل الشروط لكنني أتعلّم بسرعة. | I don't meet every requirement, but I learn fast.
+* Samira se {incorpora} el lunes que viene. | تباشر سميرة العمل يوم الاثنين القادم. | Samira starts next Monday.
+* ¿Cuáles son sus puntos {fuertes}? | ما نقاط قوّتك؟ | What are your strong points?
+* La fábrica ha {despedido} a treinta trabajadores. | فصل المصنع ثلاثين عاملًا. | The factory has laid off thirty workers.
+
+@lesson S1 | Una entrevista de trabajo | مقابلة عمل | A job interview
+intro | نتحدّث عن خبرتنا ونقاط قوّتنا، ونسأل بأدب عن الدوام والأجر والعقد. | We talk about our experience and strong points, and politely ask about hours, pay and contract.
+sum | Tengo tres años de experiencia en… / Se me da bien… / Me gustaría saber si… / ¿Cuándo podría incorporarse? | Tengo tres años de experiencia en… / Se me da bien… / Me gustaría saber si… / ¿Cuándo podría incorporarse?
+# Hablar de uno mismo | نتحدّث عن أنفسنا | Talking about yourself
+rule | الخبرة: Tengo tres años de experiencia en ventas. والعمل السابق: Trabajé de camarero. | Experience: Tengo tres años de experiencia en ventas. A past job: Trabajé de camarero.
+rule | ما نجيده: Se me da bien hablar con la gente. ومع اسم جمع: Se me dan bien los idiomas. | What you're good at: Se me da bien hablar con la gente. With a plural noun: Se me dan bien los idiomas.
+rule | لا نقول عيبًا وحده، بل نضيف الحل: Soy un poco lento, pero muy cuidadoso. | Don't leave a weakness on its own, add the good side: Soy un poco lento, pero muy cuidadoso.
+- Trabajé de recepcionista. | عملتُ موظّف استقبال. | I worked as a receptionist.
+- Se me da bien organizar. | أجيد التنظيم. | I'm good at organising.
+- Me adapto a los cambios. | أتأقلم مع التغييرات. | I adapt to change.
+- Trabajo bien en equipo. | أعمل جيّدًا ضمن فريق. | I work well in a team.
+- cuidadoso | دقيق، حريص | careful
+> Tengo cuatro años de experiencia en hoteles y se me dan bien los idiomas. | لديّ أربع سنوات من الخبرة في الفنادق وأجيد اللغات. | I have four years' experience in hotels and I'm good at languages.
+> Me interesa este puesto porque me encanta trabajar con niños. | تهمّني هذه الوظيفة لأنني أحبّ العمل مع الأطفال. | I'm interested in this job because I love working with children.
+? Tengo cinco años ___ experiencia. | de / en / con | نقول: años de experiencia. | We say: años de experiencia.
+? Se me ___ bien los números. | dan / da / doy | الأرقام جمع: se me dan. | The numbers are plural: se me dan.
+? De joven trabajé ___ camarera en un café. | de / en / a | trabajar de + المهنة. | trabajar de + job.
+? Me ___ mucho esta vacante, por eso le escribo. | interesa / intereso / interesan | الفاعل: esta vacante. | The subject is esta vacante.
+? Soy un poco tímido, ___ trabajo muy bien en equipo. | pero / porque / si | نقابل العيب بميزة: pero. | We balance a weakness with a plus: pero.
+? Se me da bien ___ problemas. | resolver / resuelvo / resolviendo | se me da bien + مصدر. | se me da bien + infinitive.
+# Preguntar por las condiciones | نسأل عن الشروط | Asking about the conditions
+rule | السؤال المهذّب: Me gustaría saber si hay periodo de prueba. | A polite question: Me gustaría saber si hay periodo de prueba.
+rule | الدوام: a jornada completa، a media jornada. والعقد: indefinido (دائم) أو temporal (مؤقّت). | Hours: a jornada completa, a media jornada. Contract: indefinido (permanent) or temporal (temporary).
+- a media jornada | بنصف دوام | part-time
+- un contrato indefinido | عقد دائم | a permanent contract
+- un contrato temporal | عقد مؤقّت | a temporary contract
+- ¿Cuál es el horario? | ما ساعات الدوام؟ | What are the hours?
+- Quedamos a la espera. | ننتظر الردّ. | We look forward to hearing back.
+> ¿Podría decirme cuántas horas se trabaja a la semana? | هل يمكنك أن تقول لي كم ساعة العمل في الأسبوع؟ | Could you tell me how many hours a week it is?
+> Le llamaremos antes del viernes, tanto si es sí como si es no. | سنتّصل بك قبل يوم الجمعة سواء كان الجواب نعم أو لا. | We'll call you before Friday, whether it's a yes or a no.
+? Me gustaría saber ___ el contrato es temporal. | si / que / cual | سؤال جوابه نعم أو لا: si. | A yes/no question: si.
+? Estudio por la mañana, así que busco algo ___ media jornada. | a / en / con | نقول: a media jornada. | We say: a media jornada.
+? No es para siempre: es un contrato ___. | temporal / indefinido / completo | مدّته محدّدة: temporal. | It has an end date: temporal.
+? ¿___ es el horario? – De nueve a cinco. | Cuál / Qué / Cuánto | نقول: ¿Cuál es el horario? | We ask: ¿Cuál es el horario?
+? ¿___ decirme cuál es el sueldo, por favor? | Podría / Pueda / Puedo | طلب مهذّب مع usted: ¿Podría…? | A polite request with usted: ¿Podría…?
+? El primer mes es ___ prueba. | de / en / a | العبارة: un mes de prueba. | The phrase: un mes de prueba.
+
+@words W2 | الاجتماعات والزملاء | Meetings and colleagues
+el orden del día | جدول الأعمال | agenda (of a meeting) | El orden del día tiene cinco puntos. | في جدول الأعمال خمس نقاط. | The agenda has five items. | 📋
+el acta | محضر الاجتماع (كلمة مؤنثة) | minutes (feminine word) | ¿Quién escribe el acta hoy? | من يكتب المحضر اليوم؟ | Who's writing the minutes today? | 📝
+el plazo | المهلة | deadline, time allowed | El plazo termina el jueves. | تنتهي المهلة يوم الخميس. | The deadline is Thursday. | ⏰
+la propuesta | الاقتراح | proposal | Tu propuesta me parece excelente. | يبدو لي اقتراحك ممتازًا. | I think your proposal is excellent. | 💡
+el encargado | المسؤول عن قسم أو محل | manager, person in charge | Pregúntale al encargado de la tienda. | اسأل المسؤول عن المحل. | Ask the shop manager. | 🧑‍🔧
+el ascenso | الترقية | promotion | Por fin ha conseguido un ascenso. | حصل أخيرًا على ترقية. | She's finally got a promotion. | 📈
+la sede | المقر الرئيسي | head office | La sede está en Bogotá. | المقر في بوغوتا. | The head office is in Bogotá. | 🏢
+aplazar | يؤجّل | to postpone | Tenemos que aplazar la reunión. | علينا أن نؤجّل الاجتماع. | We have to postpone the meeting. | 📅
+encargarse de | يتولّى | to take care of | ¿Quién quiere encargarse de las fotos? | من يريد أن يتولّى أمر الصور؟ | Who wants to take care of the photos? | 🙋
+colaborar | يتعاون | to work together | Nos gusta colaborar con otros equipos. | نحبّ أن نتعاون مع فرق أخرى. | We like working with other teams. | 🤲
+repartir | يوزّع | to share out, to hand out | Hay que repartir las tareas. | يجب توزيع المهام. | The tasks have to be shared out. | 🗂️
+eficaz | فعّال | effective, efficient | Es una compañera muy eficaz. | هي زميلة فعّالة جدًا. | She's a very efficient colleague. | ⚡
+* La jefa ha {aplazado} la reunión hasta el martes. | أجّلت المديرة الاجتماع إلى الثلاثاء. | The boss has put the meeting off until Tuesday.
+* Yo me {encargo} de los clientes de México. | أنا أتولّى أمر زبائن المكسيك. | I look after the clients in Mexico.
+* Nos {repartimos} el trabajo entre los tres. | وزّعنا العمل بيننا نحن الثلاثة. | We shared the work between the three of us.
+* Con un {plazo} tan corto es imposible terminar. | بمهلة قصيرة كهذه يستحيل أن ننتهي. | With such a short deadline it's impossible to finish.
+* Nadie votó en contra de la {propuesta}. | لم يصوّت أحد ضدّ الاقتراح. | Nobody voted against the proposal.
+* Las reuniones cortas suelen ser más {eficaces}. | الاجتماعات القصيرة تكون عادةً أكثر فعالية. | Short meetings are usually more effective.
+
+@lesson G1 | El estilo indirecto: dice que, dijo que | نقل الكلام: يقول إنه، قال إنه | Reported speech
+intro | ننقل كلام شخص آخر دون أن نكرّر كلماته حرفيًا. الشخص يتغيّر، والزمن يتغيّر أحيانًا. | We pass on what someone said without quoting. The person changes, and sometimes the tense does too.
+sum | Dice que está cansado: الزمن نفسه. Dijo que estaba cansado: يرجع الزمن خطوة. | Dice que está cansado: same tense. Dijo que estaba cansado: one step back in time.
+# Dice que… | يقول إن… | He says that…
+rule | مع dice que يبقى الزمن كما هو ويتغيّر الشخص: «Estoy bien» ← Dice que está bien. | With dice que the tense stays, the person changes: «Estoy bien» → Dice que está bien.
+rule | تتغيّر أيضًا الضمائر والملكية: «Mi jefe me llama» ← Dice que su jefe lo llama. | Pronouns and possessives change too: «Mi jefe me llama» → Dice que su jefe lo llama.
+rule | لا نحذف que أبدًا: Dice que viene. وأفعال أخرى: contar، explicar، añadir، contestar. | Never drop que: Dice que viene. Other verbs: contar, explicar, añadir, contestar.
+- añadir | يضيف | to add
+- asegurar | يؤكّد | to assure, to claim
+- Me cuenta que está bien. | تحكي لي أنها بخير. | She tells me she's fine.
+= «Tengo prisa» → Dice que tiene prisa. | أنا ← هو | I → he, she
+= «Vivo con mi tía» → Dice que vive con su tía. | mi ← su | my → his, her
+> Omar dice que su empresa busca a dos programadores. | يقول عمر إن شركته تبحث عن مبرمجَين. | Omar says his company is looking for two programmers.
+> Lucía asegura que ella no ha borrado el archivo. | تؤكّد لوثيا أنها لم تحذف الملف. | Lucía insists she hasn't deleted the file.
+? «Tengo una idea.» → Elena dice que ___ una idea. | tiene / tengo / tienes | أنا تصير هي: tiene. | I becomes she: tiene.
+? «Mi ordenador no funciona.» → Rami dice que ___ ordenador no funciona. | su / mi / tu | mi تصير su. | mi becomes su.
+? El encargado dice ___ hoy cerramos antes. | que / de / a | خبر: decir que. | A piece of news: decir que.
+? «No podemos ir.» → Mis colegas dicen que no ___ venir. | pueden / podemos / podéis | نحن تصير هم: pueden. | We becomes they: pueden.
+? «Me levanto a las seis.» → Dice que ___ levanta a las seis. | se / me / te | me تصير se. | me becomes se.
+? «He terminado el informe.» → Sara dice que ___ terminado el informe. | ha / he / había | الزمن نفسه مع dice: ha terminado. | Same tense after dice: ha terminado.
+# Dijo que… | قال إن… | He said that…
+rule | بعد dijo que يرجع الزمن: «Trabajo aquí» ← Dijo que trabajaba allí. | After dijo que, go back in time: «Trabajo aquí» → Dijo que trabajaba allí.
+rule | المستقبل يصير شرطيًا: «Llamaré» ← Dijo que llamaría. والماضي يصير había + participio. | The future becomes conditional: «Llamaré» → Dijo que llamaría. The past becomes había + participle.
+rule | الوقت يتغيّر: hoy ← ese día، mañana ← al día siguiente، ayer ← el día anterior. | Time words change: hoy → ese día, mañana → al día siguiente, ayer → el día anterior.
+= «Estoy en Quito» → Dijo que estaba en Quito. | presente ← imperfecto | presente → imperfecto
+= «Iré» → Dijo que iría. | futuro ← condicional | futuro → condicional
+= «He comido» → Dijo que había comido. | perfecto ← pluscuamperfecto | perfecto → pluscuamperfecto
+- al día siguiente | في اليوم التالي | the next day
+- el día anterior | في اليوم السابق | the day before
+- esa semana | في ذلك الأسبوع | that week
+> La directora nos dijo que habría cambios al día siguiente. | قالت لنا المديرة إنه ستكون هناك تغييرات في اليوم التالي. | The director told us there would be changes the next day.
+> Contestó que ya había enviado el contrato. | أجاب أنه كان قد أرسل العقد. | He replied that he had already sent the contract.
+? «Vivo en Lima.» → En la entrevista dijo que ___ en Lima. | vivía / vivirá / viva | presente ← imperfecto. | presente → imperfecto.
+? «Os ayudaré.» → Marta nos prometió que nos ___. | ayudaría / ayudó / ayude | futuro ← condicional. | futuro → condicional.
+? «He perdido la llave.» → Contó que ___ perdido la llave. | había / habría / hay | perfecto ← había + participio. | perfecto → había + participle.
+? «Mañana firmo.» → Dijo que firmaba ___. | al día siguiente / el día anterior / ayer | mañana ← al día siguiente. | mañana → al día siguiente.
+? «No conozco a nadie.» → Dijo que no ___ a nadie. | conocía / conoció / conocería | presente ← imperfecto. | presente → imperfecto.
+? «Llegué tarde.» → Admitió que ___ tarde. | había llegado / llegaría / llegaba | حدث انتهى قبل ذلك: había llegado. | It happened earlier: había llegado.
+
+@lesson G2 | Preguntas y órdenes indirectas | الأسئلة والأوامر المنقولة | Reporting questions and orders
+intro | ننقل سؤالًا بـ si أو بكلمة استفهام، وننقل طلبًا أو أمرًا بـ que مع subjuntivo. | We report a question with si or a question word, and a request or order with que plus the subjunctive.
+sum | Pregunta si vienes. / Pregunta dónde vives. / Dice que vengas (أمر). / Dice que vienes (خبر). | Pregunta si vienes. / Pregunta dónde vives. / Dice que vengas (an order). / Dice que vienes (news).
+# Me pregunta si… | يسألني إن كنت… | He asks me if…
+rule | سؤال جوابه نعم أو لا: si. «¿Vienes?» ← Pregunta si vengo. | A yes/no question: si. «¿Vienes?» → Pregunta si vengo.
+rule | مع كلمة استفهام تبقى الكلمة ويبقى عليها accent: Quiere saber cuándo empiezo. | A question word stays and keeps its accent: Quiere saber cuándo empiezo.
+rule | في الماضي يرجع الزمن: Me preguntó si hablaba árabe. | In the past, go back in time: Me preguntó si hablaba árabe.
+- No sé si puedo. | لا أعرف إن كنت أستطيع. | I don't know if I can.
+- Quiere saber quién soy. | يريد أن يعرف من أنا. | He wants to know who I am.
+- Me preguntó qué hacía. | سألني ماذا أفعل. | She asked me what I was doing.
+= «¿Dónde está?» → Pregunta dónde está. | نحتفظ بـ dónde | dónde stays
+> Me preguntaron si tenía coche y cuánto quería ganar. | سألوني إن كان عندي سيارة وكم أريد أن أكسب. | They asked me if I had a car and how much I wanted to earn.
+> Los clientes quieren saber por qué se ha aplazado la reunión. | يريد الزبائن أن يعرفوا لماذا أُجّل الاجتماع. | The clients want to know why the meeting has been postponed.
+? «¿Hablas francés?» → Me pregunta ___ hablo francés. | si / que / qué | سؤال نعم أو لا: si. | A yes/no question: si.
+? «¿Cuándo empiezas?» → Quiere saber ___ empiezo. | cuándo / si / que | تبقى كلمة الاستفهام: cuándo. | The question word stays: cuándo.
+? No sé ___ vive el nuevo compañero: ¿en el centro? | dónde / donde / que | سؤال منقول عن المكان: dónde مع accent. | A reported question about place: dónde with accent.
+? «¿Estás casada?» → En la entrevista me preguntó si ___ casada. | estaba / estuve / estaré | presente ← imperfecto. | presente → imperfecto.
+? El jefe pregunta ___ ha escrito el acta. ¿Has sido tú? | quién / qué / cuál | نسأل عن الشخص: quién. | We ask about the person: quién.
+? «¿Has comido?» → Me preguntó si ___ comido. | había / haya / habría | perfecto ← había + participio. | perfecto → había + participle.
+# Dice que vengas | يقول لك أن تأتي | He says to come
+rule | الأمر يصير que + subjuntivo: «Ven» ← Dice que vengas. | An order becomes que + subjunctive: «Ven» → Dice que vengas.
+rule | خبر أم أمر؟ Dice que Ana viene (خبر). Dice que Ana venga (أمر). | News or order? Dice que Ana viene (news). Dice que Ana venga (order).
+rule | مثلها: pedir que، aconsejar que، prohibir que. Me ha pedido que lo ayude. | The same with pedir que, aconsejar que, prohibir que: Me ha pedido que lo ayude.
+- Dice que esperes. | يقول لك أن تنتظر. | He says to wait.
+- Me pide que hable. | يطلب منّي أن أتكلّم. | She asks me to speak.
+- Nos aconseja que ahorremos. | ينصحنا أن ندّخر. | He advises us to save.
+= «No salgas» → Dice que no salgas. | نفي ← subjuntivo نفسه | negative → same subjunctive
+> La profesora ha dicho que leamos el capítulo dos para mañana. | قالت المعلّمة أن نقرأ الفصل الثاني للغد. | The teacher has told us to read chapter two for tomorrow.
+> Dile a Pablo que me llame cuando pueda. | قل لبابلو أن يتّصل بي عندما يستطيع. | Tell Pablo to call me when he can.
+? «Siéntate.» → Dice que me ___. | siente / siento / sentar | أمر منقول: subjuntivo. | A reported order: subjunctive.
+? La jefa nos pide que ___ antes mañana. | lleguemos / llegamos / llegaremos | pedir que + subjuntivo. | pedir que + subjunctive.
+? «Tengo hambre.» → El niño dice que ___ hambre. | tiene / tenga / tener | خبر لا أمر: indicativo. | News, not an order: indicative.
+? «Haz una copia.» → Me ha dicho que ___ una copia. | haga / hago / hacer | أمر منقول: que haga. | A reported order: que haga.
+? El médico me aconseja que no ___ tanto. | trabaje / trabajo / trabajaré | aconsejar que + subjuntivo. | aconsejar que + subjunctive.
+? Dile a Rana que ___ a la reunión: la necesitamos. | venga / viene / vendrá | نطلب منها: que venga. | It's a request: que venga.
+
+@lesson R1 | La cinta de Valencia (9): La portera | شريط فالنسيا (9): حارسة المبنى | The Valencia tape (9): The caretaker
+intro | سمير دخل المبنى ذا البلاط الأزرق قبل هدمه ليعرف من غنّى على الشريط القديم. | Samir got into the building with the blue tiles before it is pulled down, looking for the singer on the old tape.
+sum | صار للصوت اسم: ريميديوس. عملت في مصنع التبغ، ثم رحلت. وهناك رسالة عليها طابع أجنبي… | The voice has a name: Remedios. She worked at the tobacco factory, then left. And there's a letter with a foreign stamp…
+# Doña Elvira | السيدة إلفيرا | Doña Elvira
+rule | اقرأ وابحث عن الكلام المنقول: ماذا قالت إلفيرا بالضبط؟ | Read and find the reported speech: what exactly did Elvira say?
+- la portera | حارسة المبنى | the caretaker
+- el tercero | الطابق الثالث | the third floor
+- la fábrica de tabacos | مصنع التبغ | the tobacco factory
+- el sello | الطابع البريدي | the stamp
+> Al salir, Samir vio a una anciana en la puerta. Era Elvira, la antigua portera. | عند خروجه رأى سمير عجوزًا عند الباب. كانت إلفيرا، حارسة المبنى السابقة. | On his way out, Samir saw an old woman. It was Elvira, the former caretaker.
+> Samir le preguntó si conocía a la mujer de la cinta y le puso la canción. | سألها سمير إن كانت تعرف امرأة الشريط وأسمعها الأغنية. | Samir asked if she knew the woman on the tape and played her the song.
+> Elvira cerró los ojos y dijo que aquella voz era la de Remedios, la chica del tercero. | أغمضت إلفيرا عينيها وقالت إن ذلك الصوت صوت ريميديوس، فتاة الطابق الثالث. | Elvira closed her eyes and said it was the voice of Remedios, from the third floor.
+> Contó que trabajaba en la fábrica de tabacos y que cantaba siempre en la escalera. | حكت أن ريميديوس كانت تعمل في مصنع التبغ وكانت تغنّي دائمًا على الدرج. | She said that Remedios worked at the tobacco factory and always sang on the stairs.
+> —¿Y dónde está ahora? —No lo sé, hijo. Se fue una noche de 1975 con una maleta pequeña. | «وأين هي الآن؟» «لا أعرف يا بنيّ. رحلت في ليلة من عام 1975 بحقيبة صغيرة.» | “Where is she now?” “I don't know, son. She left one night in 1975 with a small case.”
+> Después añadió en voz baja que guardaba una carta suya en casa, con un sello extranjero. | ثم أضافت بصوت منخفض أنها تحتفظ في بيتها برسالة منها عليها طابع أجنبي. | Then she added quietly that she still had a letter from her at home, with a foreign stamp.
+? Elvira fue ___ del edificio. | la portera / la dueña / la arquitecta | Elvira, la antigua portera. | Elvira, la antigua portera.
+? Elvira reconoció a Remedios por ___. | la voz / una foto / el vestido | dijo que aquella voz era la de Remedios. | dijo que aquella voz era la de Remedios.
+? Remedios vivía en el ___ piso. | tercer / primer / segundo | la chica del tercero. | la chica del tercero.
+? Remedios trabajaba en ___. | una fábrica / un teatro / una tienda | la fábrica de tabacos. | la fábrica de tabacos.
+? Se marchó en ___. | 1975 / 1974 / 1985 | una noche de 1975. | una noche de 1975.
+? La carta tenía un sello ___. | extranjero / español / falso | con un sello extranjero. | con un sello extranjero.
+# Hacer hablar a alguien | نشجّع أحدًا على الكلام | Getting someone to talk
+rule | نشجّع بلطف: Tómese su tiempo. ¿Y qué pasó después? | Encourage gently: Tómese su tiempo. ¿Y qué pasó después?
+rule | نتأكّد من الفهم: ¿Quiere decir que se fue sola? | Check you've understood: ¿Quiere decir que se fue sola?
+rule | aquel للبعيد في الزمن: aquella voz، en aquella época. | aquel is for things far back in time: aquella voz, en aquella época.
+- Tómese su tiempo. | خذ وقتك (مع usted). | Take your time.
+- ¿Quiere decir que…? | هل تقصد أن…؟ | Do you mean that…?
+- en aquella época | في ذلك الزمن | in those days
+- en voz baja | بصوت منخفض | in a low voice
+- ¿Se acuerda de…? | هل تتذكّر…؟ | Do you remember…?
+> ¿Se acuerda usted de los vecinos de aquella época? | هل تتذكّرين جيران ذلك الزمن؟ | Do you remember the neighbours from those days?
+> ¿Quiere decir que nadie volvió a verla? | هل تقصدين أن أحدًا لم يرَها بعد ذلك؟ | Do you mean that nobody ever saw her again?
+? Tómese su ___, no tenemos prisa. | tiempo / hora / rato | العبارة: tomarse su tiempo. | The phrase: tomarse su tiempo.
+? En ___ época no había móviles. | aquella / aquel / aquello | época مؤنثة: aquella. | época is feminine: aquella.
+? ¿Se acuerda usted ___ su nombre? | de / a / en | acordarse de. | acordarse de.
+? El bebé duerme, habla ___ voz baja. | en / a / por | العبارة: en voz baja. | The phrase: en voz baja.
+? ¿Quiere ___ que la casa está vacía? | decir / dice / diga | العبارة: querer decir. | The phrase: querer decir.
+
+@lesson Q1 | Repaso: unidad 41 | مراجعة الوحدة 41 | Review: unit 41
+intro | نراجع كلمات العمل ونقل الكلام: الخبر والسؤال والأمر. | We review work words and reported speech: news, questions and orders.
+sum | انتهت الوحدة 41! في الوحدة القادمة نتحدّث عن البيئة ونعبّر عن الاحتمال. | Unit 41 done! Next we talk about the environment and say what may be true.
+words
+# Me han dicho que… | قالوا لي إن… | I've been told that…
+rule | خبر: que + indicativo. سؤال: si أو كلمة استفهام. أمر: que + subjuntivo. | News: que + indicative. Question: si or a question word. Order: que + subjunctive.
+rule | بعد dijo: presente ← imperfecto، futuro ← condicional، perfecto ← pluscuamperfecto. | After dijo: presente → imperfecto, futuro → condicional, perfecto → pluscuamperfecto.
+- Me han dicho que sí. | قالوا لي نعم. | They told me yes.
+- Pregunta si estás libre. | يسأل إن كنت متفرّغًا. | He's asking if you're free.
+- Dice que te calmes. | يقول لك أن تهدأ. | She says to calm down.
+- Dijo que lo haría. | قال إنه سيفعل ذلك. | He said he'd do it.
+> Me preguntaron cuál era mi punto fuerte y contesté que la paciencia. | سألوني ما نقطة قوّتي فأجبت أنها الصبر. | They asked what my strong point was and I said patience.
+> El encargado dice que repartamos las tareas antes del lunes. | يقول المسؤول أن نوزّع المهام قبل يوم الاثنين. | The manager says we should share out the tasks before Monday.
+? «Volveré.» → Remedios dijo que ___. | volvería / vuelve / vuelva | futuro ← condicional. | futuro → condicional.
+? La sala está ocupada: hay que ___ la reunión hasta mañana. | aplazar / contratar / dominar | نؤجّل: aplazar. | Put off: aplazar.
+? «Cierra la puerta.» → Dice que ___ la puerta. | cierre / cierro / cerrar | أمر منقول: subjuntivo. | A reported order: subjunctive.
+? Me preguntó ___ sabía conducir. Le dije que sí. | si / qué / cuál | سؤال نعم أو لا: si. | A yes/no question: si.
+? Los dos primeros meses son el ___ de prueba. | periodo / requisito / ascenso | العبارة: el periodo de prueba. | The phrase: el periodo de prueba.
+? «Estamos cansados.» → Dicen que ___ cansados. | están / estamos / estén | نحن تصير هم، وهو خبر: están. | We becomes they, and it's news: están.
+? Yo me encargo ___ la música y tú de la comida. | de / con / a | encargarse de. | encargarse de.
+? Ha trabajado muy bien y le han dado un ___. | ascenso / plazo / acta | مكافأة على العمل: ascenso. | A reward for good work: ascenso.

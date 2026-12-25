@@ -1,0 +1,217 @@
+@unit 47 | عادات وثقافات | Customs and cultures
+
+@words W1 | العادات والآداب | Customs and manners
+la costumbre | العادة | custom, habit | Es una costumbre muy antigua. | هذه عادة قديمة جدًا. | It's a very old custom. | 🪔
+los modales | آداب السلوك | manners | Sus hijos tienen buenos modales. | أولادها حسنو الأدب. | Her children have good manners. | 🎩
+la cortesía | اللباقة، المجاملة | politeness | Le di las gracias por cortesía. | شكرته من باب اللباقة. | I thanked him out of politeness. | 🙏
+el gesto | الإيماءة، الحركة باليد أو الوجه | gesture | Ese gesto significa «ven aquí». | تلك الإيماءة تعني «تعال هنا». | That gesture means “come here”. | 🤌
+el anfitrión | المُضيف | host | El anfitrión nos recibió en la puerta. | استقبلنا المُضيف عند الباب. | Our host met us at the door. | 🤵
+la sobremesa | الجلسة بعد الطعام للحديث | time spent talking at the table after a meal | En España la sobremesa puede durar horas. | قد تستمر الجلسة بعد الطعام في إسبانيا ساعات. | In Spain, the chat after a meal can last for hours. | ☕
+tutear | يخاطب بـ tú | to call someone tú | ¿Nos podemos tutear? | هل يمكننا أن نتخاطب بـ tú؟ | Can we call each other tú? | 🗣️
+ceder el asiento | يترك مقعده لغيره | to give up your seat | Es amable ceder el asiento a los mayores. | من اللطف أن تترك مقعدك لكبار السن. | It's kind to give up your seat to older people. | 💺
+el saludo | التحية، طريقة السلام | greeting | El saludo cambia de un país a otro. | تختلف طريقة السلام من بلد إلى آخر. | Greetings change from one country to another. | 🤝
+descalzarse | يخلع حذاءه | to take your shoes off | Aquí es normal descalzarse al entrar. | من الطبيعي هنا أن نخلع الحذاء عند الدخول. | Here it's normal to take your shoes off when you come in. | 👞
+maleducado | قليل الأدب | rude | No seas maleducado y saluda. | لا تكن قليل الأدب وسلّم. | Don't be rude, say hello. | 😤
+mal visto | غير مقبول اجتماعيًا | frowned upon | Está mal visto llegar sin avisar. | من غير المقبول أن تأتي دون إخبار. | It's frowned upon to turn up without warning. | 👀
+* Un chico me {cedió} el asiento en el autobús. | ترك لي شاب مقعده في الحافلة. | A boy gave me his seat on the bus.
+* En mi casa todos nos {descalzamos}. | في بيتي كلنا نخلع أحذيتنا. | In my home we all take our shoes off.
+* Cada país tiene sus {costumbres}. | لكل بلد عاداته. | Every country has its customs.
+* Mi jefa me {tutea}, pero yo la trato de usted. | تخاطبني مديرتي بـ tú وأنا أخاطبها بـ usted. | My boss calls me tú, but I call her usted.
+* Contestó a mi {saludo} con una sonrisa. | ردّ على تحيتي بابتسامة. | He answered my greeting with a smile.
+* Los {anfitriones} prepararon comida para veinte personas. | أعدّ المضيفون طعامًا لعشرين شخصًا. | The hosts made food for twenty people.
+
+@lesson S1 | Comparar costumbres | نقارن العادات | Comparing customs
+intro | نشرح عادات بلدنا، ونقارنها بغيرها باحترام، ونسأل عمّا هو مقبول وما ليس كذلك. | We explain our country's customs, compare them respectfully and ask what is and isn't done.
+sum | En mi país se suele… / mientras que aquí… / Me llama la atención que… / ¿Está mal visto…? | En mi país se suele… / mientras que aquí… / Me llama la atención que… / ¿Está mal visto…?
+# En mi país… | في بلدي… | In my country…
+rule | نشرح عادة عامة: En mi país se suele comer a las tres. | Explain a general habit: En mi país se suele comer a las tres.
+rule | نقابل بين عادتين: mientras que. Allí se cena pronto, mientras que aquí se cena tarde. | Contrast two habits with mientras que: Allí se cena pronto, mientras que aquí se cena tarde.
+rule | الأدب: Es de buena educación llevar un regalo. Es de mala educación no saludar. | Manners: Es de buena educación llevar un regalo. Es de mala educación no saludar.
+- se suele + infinitivo | من المعتاد أن… | people usually…
+- mientras que | في حين أن | whereas
+- Es de buena educación… | من حسن الأدب أن… | It's good manners to…
+- igual que en mi país | كما في بلدي | just as in my country
+- Lo normal es… | الطبيعي هو… | The normal thing is…
+> En Jordania se suele ofrecer café a las visitas. | في الأردن من المعتاد أن نقدّم القهوة للضيوف. | In Jordan people usually offer coffee to visitors.
+> Aquí se dan dos besos, mientras que allí se dan la mano. | هنا يتبادلون قبلتين على الخد، في حين يتصافحون هناك. | Here people kiss on both cheeks, whereas there they shake hands.
+? En mi país se ___ comer con toda la familia los viernes. | suele / suelen / soler | نقول: se suele + مصدر. | We say: se suele + infinitive.
+? Aquí la gente cena a las diez, ___ que en Londres cena a las siete. | mientras / aunque / para | مقابلة: mientras que. | A contrast: mientras que.
+? Es ___ buena educación llamar antes de ir. | de / por / a | العبارة: es de buena educación. | The phrase: es de buena educación.
+? ¿Vosotros también os besáis? – No, nos damos la ___. | mano / cara / mesa | المصافحة: dar la mano. | To shake hands: dar la mano.
+? Aquí se desayuna poco, igual ___ en mi país. | que / de / a | العبارة: igual que. | The phrase: igual que.
+? Lo normal ___ quitarse los zapatos en la entrada. | es / está / hay | العبارة: lo normal es + مصدر. | The phrase: lo normal es + infinitive.
+# Me llama la atención que… | يلفت نظري أنّ… | What strikes me is…
+rule | الدهشة + que + subjuntivo: Me sorprende que cenéis tan tarde. | Surprise + que + subjunctive: Me sorprende que cenéis tan tarde.
+rule | نسأل قبل أن نخطئ: ¿Está mal visto comer con las manos? ¿Puedo entrar así? | Ask before you get it wrong: ¿Está mal visto comer con las manos? ¿Puedo entrar así?
+rule | نعتذر عن خطأ بلا قصد: Perdón, no lo sabía. No quería molestar. | Apologise for a mistake: Perdón, no lo sabía. No quería molestar.
+- Me sorprende que… | يدهشني أنّ… | It surprises me that…
+- Me llama la atención. | يلفت نظري. | It strikes me.
+- ¿Está mal visto? | هل هذا غير مقبول؟ | Is it frowned upon?
+- No lo sabía. | لم أكن أعرف ذلك. | I didn't know.
+- acostumbrarse a | يعتاد على | to get used to
+> Al principio me sorprendió que todos hablaran tan alto. | في البداية أدهشني أن الجميع يتكلّمون بصوت عالٍ. | At first I was surprised that everyone spoke so loudly.
+> Ya me he acostumbrado a comer a las tres. | لقد اعتدت أن أتغدّى عند الثالثة. | I've got used to having lunch at three.
+? Me sorprende que nadie ___ puntual aquí. | llegue / llega / llegará | دهشة + que + subjuntivo. | Surprise + que + subjunctive.
+? Me ___ la atención que las tiendas cierren a mediodía. | llama / llamo / llaman | العبارة: me llama la atención. | The phrase: me llama la atención.
+? Perdón, no lo ___: es mi primera semana aquí. | sabía / supe / sepa | حالة في الماضي: no lo sabía. | A past state: no lo sabía.
+? ¿Está mal ___ preguntar la edad? | visto / vista / ver | العبارة: estar mal visto. | The phrase: estar mal visto.
+? Todavía no me he acostumbrado ___ horario español. | al / del / en el | acostumbrarse a + el = al. | acostumbrarse a + el = al.
+? Al llegar me sorprendió que la cena ___ tan tarde. | fuera / fue / sería | me sorprendió que + imperfecto de subjuntivo. | me sorprendió que + imperfect subjunctive.
+
+@words W2 | الصور النمطية والهوية والطعام | Stereotypes, identity and food culture
+el estereotipo | الصورة النمطية | stereotype | Eso es solo un estereotipo. | هذه مجرد صورة نمطية. | That's only a stereotype. | 🎭
+el prejuicio | الحكم المسبق | prejudice | Viajar cura más de un prejuicio. | السفر يشفي من كثير من الأحكام المسبقة. | Travel cures many a prejudice. | 🧱
+el choque cultural | الصدمة الثقافية | culture shock | El choque cultural duró un par de meses. | استمرت الصدمة الثقافية شهرين تقريبًا. | The culture shock lasted a couple of months. | 💥
+la hospitalidad | كرم الضيافة | hospitality | Gracias por vuestra hospitalidad. | شكرًا على كرم ضيافتكم. | Thank you for your hospitality. | 🏡
+la gastronomía | فن الطبخ، المطبخ المحلي | food culture, cuisine | La gastronomía peruana es famosa. | المطبخ البيروفي مشهور. | Peruvian cuisine is famous. | 👨‍🍳
+el plato típico | الطبق التقليدي | traditional dish | El mansaf es un plato típico jordano. | المنسف طبق تقليدي أردني. | Mansaf is a traditional Jordanian dish. | 🍽️
+la mezcla | الخليط | mixture | Su música es una mezcla de culturas. | موسيقاها خليط من الثقافات. | Her music is a mixture of cultures. | 🌀
+la diversidad | التنوّع | diversity | La diversidad enriquece el barrio. | التنوّع يُغني الحي. | Diversity enriches the neighbourhood. | 🌈
+la curiosidad | الفضول، حبّ المعرفة | curiosity | Pregunto por curiosidad, no por criticar. | أسأل من باب الفضول لا للنقد. | I'm asking out of curiosity, not to criticise. | 🔎
+generalizar | يعمّم | to generalise | No se puede generalizar así. | لا يمكن التعميم هكذا. | You can't generalise like that. | 🫧
+heredar | يرث | to inherit | Me gustaría heredar sus recetas. | أودّ أن أرث وصفاتها. | I'd like to inherit her recipes. | 🗝️
+tolerante | متسامح | tolerant | Mi abuelo era un hombre tolerante. | كان جدي رجلًا متسامحًا. | My grandfather was a tolerant man. | 🕊️
+* {Heredó} de su padre el amor por la cocina. | ورث عن أبيه حبّ الطبخ. | He inherited his love of cooking from his father.
+* No todos los {estereotipos} son negativos. | ليست كل الصور النمطية سلبية. | Not all stereotypes are negative.
+* La paella es una {mezcla} de arroz y otros ingredientes. | البايلا خليط من الأرز ومكوّنات أخرى. | Paella is a mixture of rice and other ingredients.
+* Vivir fuera me ha hecho más {tolerante}. | العيش في الخارج جعلني أكثر تسامحًا. | Living abroad has made me more tolerant.
+* Probamos tres {platos} típicos de Colombia. | جرّبنا ثلاثة أطباق تقليدية من كولومبيا. | We tried three traditional Colombian dishes.
+* La gente con {prejuicios} se pierde muchas cosas. | من عنده أحكام مسبقة تفوته أشياء كثيرة. | People with prejudices miss out on a lot.
+
+@lesson G1 | Lo, el, un o nada | lo أم el أم un أم بلا أداة؟ | Lo, el, un or nothing
+intro | متى نقول me gusta el café ومتى bebo café؟ ومتى نقول lo bueno ومتى el bueno؟ | Why me gusta el café but bebo café? And when is it lo bueno, when el bueno?
+sum | عمومًا: el, la. كمية غير محددة أو مهنة: بلا أداة. lo + صفة = الشيء الـ… ولا نقول un otro. | In general: el, la. Some of it, or a job: no article. lo + adjective = the … thing. Never «un otro».
+# El café o café | القهوة عمومًا أم بعض القهوة؟ | Coffee, or some coffee?
+rule | الشيء عمومًا يأخذ أداة: Me gusta el té. La paciencia es importante. | Things in general take an article: Me gusta el té. La paciencia es importante.
+rule | كمية غير محددة بلا أداة: Bebo té. Compro pan. Hay leche. | An unspecified amount has no article: Bebo té. Compro pan. Hay leche.
+rule | المهنة بلا أداة: Es médica. ومع صفة: Es una médica excelente. | Jobs have no article: Es médica. With an adjective: Es una médica excelente.
+- Tengo hambre. | أنا جائع. | I'm hungry.
+- un té sin azúcar | شاي بلا سكر | a tea without sugar
+- No tiene coche. | ليس عنده سيارة. | He hasn't got a car.
+- El azúcar es malo. | السكر مضرّ. | Sugar is bad for you.
+- el lunes, los lunes | يوم الاثنين، كل اثنين | on Monday, on Mondays
+> Me encanta el pescado, pero hoy he comprado pollo. | أحبّ السمك كثيرًا لكنني اشتريت اليوم دجاجًا. | I love fish, but today I bought chicken.
+> Mi vecina es profesora; es una profesora muy querida. | جارتي معلّمة، وهي معلّمة محبوبة جدًا. | My neighbour is a teacher; she's a much-loved teacher.
+? Me gusta mucho ___ árabe. | la comida / comida / una comida | الشيء عمومًا: la comida. | In general: la comida.
+? ¿En qué trabaja tu hermano? – Es ___. | ingeniero / un ingeniero / el ingeniero | المهنة وحدها بلا أداة. | A job on its own, no article.
+? Tomo el café sin ___. | leche / la leche / una leche | بعد sin بلا أداة. | No article after sin.
+? ___ es muy importante para mí: me encanta conocer gente. | La hospitalidad / Hospitalidad / Hospitalidades | فكرة عامة في أول الجملة: la. | A general idea as subject: la.
+? Ana es ___ maravillosa. | una actriz / actriz / actrices | مهنة مع وصف: una actriz. | A job with a description: una actriz.
+? ___ no abrimos: es nuestro día libre. | Los lunes / Lunes / Al lunes | عادة أسبوعية: los lunes. | A weekly habit: los lunes.
+# Lo bueno, el bueno | الشيء الجيد، الشخص الجيد | The good thing, the good one
+rule | lo + صفة = الشيء الـ…: Lo bueno es que hace sol. | lo + adjective = the … thing: Lo bueno es que hace sol.
+rule | el، la + صفة = واحد نعرفه: ¿Qué abrigo quieres? – El rojo. | el, la + adjective = the … one: ¿Qué abrigo quieres? – El rojo.
+rule | otro وmedio بلا un: Dame otro café. Media hora más. | otro and medio never take un: Dame otro café. Media hora más.
+- lo típico | الشيء المعتاد | the usual thing
+- lo contrario | العكس | the opposite
+- lo mío | ما يخصّني، ما أجيده | my thing
+- otra vez | مرة أخرى | again
+- la verde o la azul | الخضراء أو الزرقاء | the green one or the blue one
+> Lo mejor de vivir fuera es que aprendes a reírte de ti mismo. | أفضل ما في العيش في الخارج أنك تتعلّم أن تضحك من نفسك. | The best thing about living abroad is that you learn to laugh at yourself.
+> Esta taza está rota; dame la otra, la grande. | هذا الفنجان مكسور، أعطني الآخر، الكبير. | This cup is broken; give me the other one, the big one.
+? ___ difícil es entender las bromas. | Lo / El / La | الشيء الصعب: lo difícil. | The difficult thing: lo difícil.
+? De estas dos camisas prefiero ___ blanca. | la / lo / una | القميص الأبيض من بينهما: la blanca. | The white one of the two: la blanca.
+? ¿Me traes ___ vaso, por favor? Este está sucio. | otro / un otro / lo otro | otro بلا un. | otro without un.
+? Dijo una cosa e hizo ___ contrario. | lo / el / la | العكس: lo contrario. | The opposite: lo contrario.
+? Te espero ___ hora más y me voy. | media / una media / medio | media بلا una. | media without una.
+? ¿Qué libro es tuyo? – ___ azul, el que está abierto. | El / Lo / Un | الكتاب الأزرق: el azul. | The blue one: el azul.
+
+@lesson G2 | Formar palabras | بناء الكلمات | Building words
+intro | نفهم كلمات كثيرة دون قاموس إذا عرفنا بدايتها ونهايتها. | You can understand many words without a dictionary if you know their beginnings and endings.
+sum | des-, in-, im- للنفي وre- للتكرار. ‎-dad, -ción للأسماء، ‎-ero, -ista للمهن، ‎-able للممكن. | des-, in-, im- negate, re- repeats. -dad and -ción make nouns, -ero and -ista jobs, -able «can be done».
+# Imposible, desordenado, rehacer | البدايات: im، des، re | Beginnings: im-, des-, re-
+rule | in- وim- للنفي مع الصفات: útil ← inútil، posible ← imposible (im قبل p وb). | in- and im- negate adjectives: útil → inútil, posible → imposible (im- before p and b).
+rule | قبل r نكتب irr وقبل l نكتب il: real ← irreal، legal ← ilegal. | Before r and l: real → irreal, legal → ilegal.
+rule | des- للعكس: hacer ← deshacer. وre- للتكرار: hacer ← rehacer. | des- is the opposite: hacer → deshacer. re- means again: hacer → rehacer.
+= justo → injusto | عادل ← ظالم | fair → unfair
+= responsable → irresponsable | مسؤول ← غير مسؤول | responsible → irresponsible
+- desaparecer | يختفي | to disappear
+- desconocido | مجهول | unknown
+- impaciente | قليل الصبر | impatient
+- releer | يقرأ ثانيةً | to reread
+> Es imposible ordenar esta habitación: ¡es un desorden! | يستحيل ترتيب هذه الغرفة: يا لها من فوضى! | It's impossible to tidy this room: what a mess!
+> Releí la carta tres veces porque la letra era casi ilegible. | أعدت قراءة الرسالة ثلاث مرات لأن الخط كان شبه غير مقروء. | I reread the letter three times because the writing was almost illegible.
+? No tiene paciencia: es una persona ___. | impaciente / inpaciente / despaciente | قبل p نكتب im. | Before p, write im-.
+? Aparcar aquí no es legal: es ___. | ilegal / inlegal / deslegal | legal ← ilegal. | legal → ilegal.
+? Ayer hizo la maleta y hoy la ___ porque no viaja. | deshace / rehace / hace | العكس: deshacer. | The opposite: deshacer.
+? Es una conducta ___: dejó solos a los niños. | irresponsable / inresponsable / desresponsable | قبل r: irr. | Before r: irr-.
+? No conozco a ese hombre: es un ___. | desconocido / inconocido / reconocido | عكس conocido هو desconocido. | The opposite of conocido is desconocido.
+? Me gustó tanto el libro que lo quiero ___. | releer / desleer / inleer | مرة ثانية: re-. | Once more: re-.
+# Amable, amabilidad, amablemente | النهايات | Endings
+rule | أسماء مؤنثة: ‎-dad (amable ← amabilidad) و‎-ción (celebrar ← celebración). | Feminine nouns: -dad (amable → amabilidad) and -ción (celebrar → celebración).
+rule | المهن: ‎-ero (pan ← panadero) و‎-ista (piano ← pianista، للرجل والمرأة). | Jobs: -ero (pan → panadero) and -ista (piano → pianista, for men and women).
+rule | الممكن: ‎-able، ‎-ible (comer ← comestible، lavar ← lavable). | What can be done: -able, -ible (lavar → lavable, comer → comestible).
+= diverso → diversidad | متنوّع ← تنوّع | diverse → diversity
+= invitar → invitación | يدعو ← دعوة | to invite → invitation
+- la sinceridad | الصراحة | honesty
+- el pastelero | صانع الحلويات | pastry cook
+- el taxista, la taxista | سائق سيارة الأجرة، السائقة | taxi driver
+- reciclable | قابل لإعادة التدوير | recyclable
+> La generosidad de la gente me sorprendió más que los monumentos. | أدهشني كرم الناس أكثر من المعالم. | People's generosity surprised me more than the monuments.
+> Mi prima es dentista y su marido es zapatero. | ابنة خالي طبيبة أسنان وزوجها إسكافي. | My cousin is a dentist and her husband is a shoemaker.
+? Vende y arregla relojes: es ___. | relojero / relojista / relojador | reloj ← relojero. | reloj → relojero.
+? Gracias por tu ___: eres muy amable. | amabilidad / amablidad / amableza | amable ← amabilidad. | amable → amabilidad.
+? La ___ de la fiesta fue un éxito. | organización / organizamiento / organizadad | organizar ← organización. | organizar → organización.
+? Este jersey es ___: puedes meterlo en la lavadora. | lavable / lavado / lavadero | يمكن غسله: lavable. | It can be washed: lavable.
+? Mi tía es una gran ___: toca en una orquesta. | pianista / pianisto / pianera | -ista للرجل والمرأة. | -ista for men and women.
+? Todas las ciudades necesitan más ___. | seguridad / seguración / segureza | seguro ← seguridad. | seguro → seguridad.
+
+@lesson R1 | La cinta de Valencia (15): El final | شريط فالنسيا (15): النهاية | The Valencia tape (15): The end
+intro | سمعت ريميديوس الشريط، ووصلت رسالة من ابنة خوليان. هذه آخر حلقة من القصة. | Remedios has heard the tape, and Julián's daughter has written. This is the last episode.
+sum | لم يسمع خوليان الأغنية قط، لكن ابنته سمعتها. وبعد خمسين سنة سجّل سمير نهايتها. | Julián never heard the song, but his daughter did. Fifty years later, Samir recorded its ending.
+# La última estrofa | المقطع الأخير | The last verse
+rule | اقرأ وابحث عن lo + صفة، وعن كلمات بنيت من كلمات أخرى. | Read and look for lo + adjective, and for words built from other words.
+- la estrofa | المقطع (من أغنية) | the verse (of a song)
+- grabar | يسجّل | to record
+- morir | يموت | to die
+- la misma ciudad | المدينة نفسها | the same city
+> Clara, la hija de Julián, llegó de Francia con miedo y mucha curiosidad. | وصلت كلارا، ابنة خوليان، من فرنسا وبها خوف وفضول كبير. | Clara, Julián's daughter, came from France, scared and very curious.
+> —Mi padre murió hace tres años. Nunca oyó esta canción. | «مات أبي قبل ثلاث سنوات. لم يسمع هذه الأغنية قط». | “My father died three years ago. He never heard this song.”
+> —En Francia vivió siempre en Lyon —añadió. Remedios la miró, incrédula. | وأضافت: «في فرنسا عاش دائمًا في ليون». نظرت إليها ريميديوس غير مصدّقة. | “In France he always lived in Lyon,” she added. Remedios stared in disbelief.
+> ¡Lo increíble era que habían vivido cuatro años en la misma ciudad! | العجيب أنهما عاشا أربع سنوات في المدينة نفسها! | The incredible thing was that they had lived in the same city for four years!
+> Los tres escucharon la cinta juntos. Al final, Remedios se levantó. | استمع الثلاثة إلى الشريط معًا. وفي النهاية وقفت ريميديوس. | The three of them listened to the tape together. Then Remedios stood up.
+> —Falta una estrofa. La escribí después, por si volvía. | «ينقص مقطع. كتبته بعد ذلك، لعلّه يعود». | “There's a verse missing. I wrote it later, in case he came back.”
+> Samir encendió la vieja grabadora, y la voz de Remedios llenó la sala. | شغّل سمير آلة التسجيل القديمة، وملأ صوت ريميديوس القاعة. | Samir switched on the old tape recorder, and Remedios's voice filled the room.
+? Clara es ___ de Julián. | la hija / la hermana / la nieta | Clara, la hija de Julián. | Clara, la hija de Julián.
+? Julián murió hace ___. | tres años / cincuenta años / un mes | murió hace tres años. | murió hace tres años.
+? Lo increíble era que los dos habían vivido ___. | en Lyon / en Alicante / en Madrid | «…vivió siempre en Lyon»، وهي أيضًا عاشت هناك. | «…vivió siempre en Lyon», and she had lived there too.
+? Escucharon la cinta ___. | tres personas / dos personas / todo el coro | Los tres escucharon la cinta juntos. | Los tres escucharon la cinta juntos.
+? Remedios se levantó para ___. | cantar la parte que faltaba / irse a casa / llamar a Elvira | Falta una estrofa. | Falta una estrofa.
+? Samir ___ el final de la canción. | grabó / escribió / borró | encendió la vieja grabadora. | encendió la vieja grabadora.
+# Contar el final de una historia | نحكي نهاية قصة | Telling how a story ends
+rule | نختم القصة: Al final… Desde entonces… Así terminó la historia. | Closing a story: Al final… Desde entonces… Así terminó la historia.
+rule | por si + فعل = تحسّبًا لأن: Lo guardó por si volvía. | por si + verb = in case: Lo guardó por si volvía.
+rule | nunca قبل الفعل بلا no: Nunca la oyó. وبعده مع no: No la oyó nunca. | nunca before the verb needs no no: Nunca la oyó. After it, it does: No la oyó nunca.
+- Al final… | في النهاية… | In the end…
+- desde entonces | منذ ذلك الحين | since then
+- por si vuelve | تحسّبًا لأن يعود | in case he comes back
+- Así terminó todo. | هكذا انتهى كل شيء. | That's how it all ended.
+> Al final Samir le regaló la cinta a Clara y se quedó con una copia. | في النهاية أهدى سمير الشريط لكلارا واحتفظ بنسخة. | In the end Samir gave the tape to Clara and kept a copy.
+> Desde entonces, los tres se llaman todos los domingos. | منذ ذلك الحين يتّصل الثلاثة بعضهم ببعض كل يوم أحد. | Since then, the three of them have called each other every Sunday.
+? Llévate el paraguas ___ si llueve. | por / para / de | تحسّبًا: por si. | In case: por si.
+? Se conocieron en 2010 y ___ entonces son amigos. | desde / hasta / en | منذ ذلك الحين: desde entonces. | Since then: desde entonces.
+? Al ___, todos se abrazaron y terminó la película. | final / fin de / último | نختم القصة: al final. | Closing a story: al final.
+? No he visto ___ una puesta de sol tan bonita. | nunca / siempre / ya no | no + فعل + nunca. | no + verb + nunca.
+? Así ___ la historia de la cinta. | terminó / terminaron / terminar | الفاعل: la historia. | The subject is la historia.
+
+@lesson Q1 | Repaso: unidad 47 | مراجعة الوحدة 47 | Review: unit 47
+intro | نراجع كلمات العادات والثقافة، والأدوات، وبناء الكلمات. | We review customs and culture, the articles and word building.
+sum | انتهت الوحدة 47! بقيت وحدة واحدة: مراجعة المستوى B1 والاختبار النهائي. | Unit 47 done! One to go: the B1 review and the final test.
+words
+# Lo interesante de viajar | الممتع في السفر | What's interesting about travel
+rule | عمومًا: la hospitalidad. كمية: pan. مهنة: es médica. الشيء الـ: lo bueno. | In general: la hospitalidad. Some: pan. A job: es médica. The … thing: lo bueno.
+rule | im- قبل p: imposible. ‎-dad, -ción أسماء مؤنثة. | im- before p: imposible. -dad and -ción are feminine nouns.
+- Lo malo es que… | السيئ في الأمر أنّ… | The bad thing is that…
+- la hospitalidad árabe | كرم الضيافة العربي | Arab hospitality
+- Me llama la atención. | يلفت نظري. | It strikes me.
+- otra costumbre | عادة أخرى | another custom
+> Lo bonito de la sobremesa es que nadie mira el reloj. | الجميل في الجلسة بعد الطعام أن لا أحد ينظر إلى الساعة. | The nice thing about the after-meal chat is that nobody looks at the clock.
+> En casa de mis abuelos es imposible irse con hambre. | في بيت جدّيّ يستحيل أن تغادر جائعًا. | At my grandparents' it's impossible to leave hungry.
+? ___ más me gusta de este país es la gente. | Lo que / El que / Que | الشيء الذي: lo que. | The thing that: lo que.
+? No hay que ___: no todos somos iguales. | generalizar / heredar / tutear | نحكم على الجميع: generalizar. | Judging everybody: generalizar.
+? Quiero ___ zumo, por favor. | otro / un otro / uno otro | otro بلا un. | otro without un.
+? En el autobús le ___ el asiento a una señora mayor. | cedí / heredé / tuteé | نترك المقعد: ceder el asiento. | Give up your seat: ceder el asiento.
+? Me gusta la ___ de esta ciudad: hay gente de todo el mundo. | diversidad / diversez / diversación | diverso ← diversidad. | diverso → diversidad.
+? Es ___ entrar sin llave. | imposible / inposible / desposible | قبل p نكتب im. | Before p, write im-.
+? Mi padre trabaja de ___ en un hospital. | enfermero / un enfermero / el enfermero | المهنة بلا أداة. | A job, no article.
+? Me sorprende que la sobremesa ___ tres horas. | dure / dura / durará | دهشة + que + subjuntivo. | Surprise + que + subjunctive.

@@ -1,0 +1,211 @@
+@unit 66 | الذاكرة والتاريخ | Memory and history
+
+@words W1 | من صفحات التاريخ | Pages of history
+la dinastía | السلالة الحاكمة | dynasty | La dinastía nazarí gobernó Granada. | حكمت السلالة النصرية غرناطة. | The Nasrid dynasty ruled Granada. | 👑
+el cronista | المؤرّخ، كاتب الأخبار | chronicler | El cronista viajaba siempre con el rey. | كان كاتب الأخبار يسافر دائمًا مع الملك. | The chronicler always travelled with the king. | 🖋️
+el asedio | الحصار | siege | El asedio duró más de ocho meses. | دام الحصار أكثر من ثمانية أشهر. | The siege lasted more than eight months. | 🏰
+el apogeo | الأوج | height, heyday | La ciudad vivió su apogeo en el siglo X. | عاشت المدينة أوجها في القرن العاشر. | The city was at its height in the tenth century. | 🌞
+la decadencia | الانحطاط، التراجع | decline | Las guerras aceleraron la decadencia del imperio. | عجّلت الحروب انحطاط الإمبراطورية. | Wars sped up the empire's decline. | 📉
+el pergamino | الرَّقّ، المخطوط الجلدي | parchment | Un pergamino medieval no soporta la humedad. | الرَّقّ القديم من العصور الوسطى لا يتحمل الرطوبة. | A medieval parchment can't stand damp. | 📜
+el yacimiento | الموقع الأثري | archaeological site | El yacimiento se descubrió por casualidad. | اكتُشف الموقع الأثري بالصدفة. | The site was discovered by chance. | ⛏️
+el vestigio | الأثر الباقي | vestige, remains | No queda ni un vestigio de la muralla. | لم يبقَ أي أثر من السور. | Not a trace of the wall remains. | 🧱
+el legado | الإرث | legacy | El legado andalusí sigue vivo en la arquitectura. | ما زال الإرث الأندلسي حيًا في العمارة. | The legacy of al-Andalus lives on in architecture. | 🏛️
+la hazaña | المأثرة، العمل البطولي | feat, heroic deed | Cruzar el desierto a pie fue una hazaña. | كان عبور الصحراء مشيًا عملًا بطوليًا. | Crossing the desert on foot was a feat. | 🏜️
+remontarse | يعود (إلى زمن قديم) | to date back | La costumbre parece remontarse a los romanos. | يبدو أن العادة تعود إلى الرومان. | The custom seems to date back to the Romans. | ⏪
+desencadenar | يُطلق، يتسبب في اندلاع | to trigger, to unleash | Un rumor puede desencadenar una revuelta. | قد تتسبب إشاعة في اندلاع تمرّد. | A rumour can trigger a revolt. | 💥
+* El origen del mercado se {remonta} al siglo XII. | يعود أصل السوق إلى القرن الثاني عشر. | The market's origins go back to the twelfth century.
+* La subida del pan {desencadenó} las protestas. | تسبّب ارتفاع سعر الخبز في اندلاع الاحتجاجات. | The rise in the price of bread set off the protests.
+* Los {yacimientos} están protegidos por la ley. | المواقع الأثرية يحميها القانون. | Archaeological sites are protected by law.
+* Los abuelos contaban sus {hazañas} junto al fuego. | كان الأجداد يروون مآثرهم قرب النار. | Grandparents told of their feats by the fire.
+* El reino entró en plena {decadencia}. | دخلت المملكة في انحطاط تام. | The kingdom went into full decline.
+* Los {cronistas} no siempre eran imparciales. | لم يكن كتّاب الأخبار محايدين دائمًا. | Chroniclers weren't always impartial.
+
+@lesson S1 | Contar un hecho histórico | نروي حدثًا تاريخيًا | Telling a historical event
+intro | نضع الحدث في زمنه، ونربطه بأسبابه ونتائجه، ونميّز ما ثبت مما يُروى فقط. | We place an event in time, link it to causes and results, and separate what's proven from what's merely told.
+sum | صرنا نقول: a mediados de، en vísperas de، a raíz de، marcó un antes y un después. | We can say: a mediados de, en vísperas de, a raíz de, marcó un antes y un después.
+# Situar en el tiempo | نحدّد الزمن | Setting it in time
+rule | بداية ووسط ونهاية فترة: a principios de، a mediados de، a finales de siglo. | The start, middle and end of a period: a principios de, a mediados de, a finales de siglo.
+rule | en vísperas de = قبيل. en plena guerra = في خضمّ الحرب. | en vísperas de = on the eve of. en plena guerra = in the middle of the war.
+rule | القرون بالأرقام الرومانية بعد الاسم: el siglo XV. والعقود: los años veinte. | Centuries take Roman numerals after the noun: el siglo XV. Decades: los años veinte.
+- a mediados del siglo XIX | في منتصف القرن التاسع عشر | in the mid-nineteenth century
+- en vísperas de la batalla | قبيل المعركة | on the eve of the battle
+- corría el año 1812 | كان ذلك في عام 1812 | it was the year 1812
+- de la noche a la mañana | بين ليلة وضحاها | overnight
+- a lo largo de los siglos | على مرّ القرون | over the centuries
+> Corría el año 1812 cuando un viajero suizo llegó a Petra. | كان ذلك في عام 1812 حين وصل رحّالة سويسري إلى البتراء. | It was 1812 when a Swiss traveller reached Petra.
+> En plena sequía, reapareció el campanario del pueblo hundido. | في ذروة الجفاف ظهر من جديد برج القرية الغارقة. | At the height of the drought, the drowned village's bell tower reappeared.
+? Nació en 1848, es decir, a ___ del siglo XIX. | mediados / medianos / medias | وسط الفترة: a mediados de. | The middle of a period: a mediados de.
+? En ___ de la boda, dos días antes, el novio desapareció. | vísperas / vistas / vueltas | قبيل: en vísperas de. | On the eve of: en vísperas de.
+? ___ el año 1910 cuando se inauguró la estación. | Corría / Pasaba / Andaba | صيغة الرواية: corría el año… | The storytelling formula: corría el año…
+? El puerto se arruinó de la noche a la ___. | mañana / tarde / madrugada | العبارة: de la noche a la mañana. | The phrase: de la noche a la mañana.
+? Lo llamaron en ___ noche: eran las tres y media. | plena / llena / entera | في منتصف الشيء تمامًا: en plena noche. | Right in the middle of: en plena noche.
+? El motor de vapor cambió la industria del ___. | siglo XIX / XIX siglo / siglo diecinueveavo | الرقم بعد الاسم: siglo XIX. | The number follows the noun: siglo XIX.
+# Causas, huellas y versiones | أسباب وآثار وروايات | Causes, traces and versions
+rule | a raíz de = على إثر: A raíz del incendio, se reconstruyó el barrio. | a raíz de = in the wake of: A raíz del incendio, se reconstruyó el barrio.
+rule | النتيجة: dar lugar a، poner fin a، marcar un antes y un después. | Results: dar lugar a, poner fin a, marcar un antes y un después.
+rule | ما لم يثبت: cuenta la leyenda que، se cree que، según las crónicas. | What isn't proven: cuenta la leyenda que, se cree que, según las crónicas.
+- dar lugar a un conflicto | يؤدي إلى نزاع | to give rise to a conflict
+- poner fin a la guerra | يضع حدًا للحرب | to put an end to the war
+- marcar un antes y un después | يشكّل نقطة تحوّل | to be a turning point
+- cuenta la leyenda que | تروي الأسطورة أن | legend has it that
+- salir a la luz | ينكشف، يظهر للعلن | to come to light
+> A raíz de la epidemia, la capital se trasladó al norte. | على إثر الوباء نُقلت العاصمة إلى الشمال. | In the wake of the epidemic, the capital was moved north.
+> Las cartas salieron a la luz cien años más tarde. | انكشفت الرسائل بعد مئة عام. | The letters came to light a hundred years later.
+? El tratado puso ___ a diez años de guerra. | fin / final / meta | العبارة: poner fin a. | The phrase: poner fin a.
+? El descubrimiento de la tumba marcó un antes y un ___. | después / luego / ahora | العبارة: un antes y un después. | The phrase: un antes y un después.
+? A ___ del terremoto, muchas familias emigraron. | raíz / fondo / punto | على إثر: a raíz de. | In the wake of: a raíz de.
+? Aquel malentendido dio ___ a una larga enemistad. | lugar / sitio / plaza | العبارة: dar lugar a. | The phrase: dar lugar a.
+? ___ la leyenda que bajo el castillo duerme un tesoro. | Cuenta / Dicen / Habla | الفاعل la leyenda مفرد: cuenta la leyenda. | The subject is la leyenda: cuenta la leyenda.
+? Los documentos secretos salieron a la ___ en 1995. | luz / calle abierta / vista de | انكشف: salir a la luz. | To come to light: salir a la luz.
+
+@words W2 | الذاكرة والشهادة | Memory and testimony
+el testimonio | الشهادة، الإفادة | testimony, account | Grabamos el testimonio de los más ancianos. | سجّلنا شهادة أكبر الناس سنًا. | We recorded the accounts of the oldest people. | 🎙️
+el olvido | النسيان | oblivion, forgetting | Escribe para salvar su pueblo del olvido. | تكتب لتنقذ قريتها من النسيان. | She writes to save her village from oblivion. | 🌫️
+la añoranza | الحنين | longing, homesickness | Habla de su tierra con añoranza. | يتكلم عن أرضه بحنين. | He speaks of his homeland with longing. | 🕊️
+la laguna | فجوة (في الذاكرة) | gap (in memory) | Su relato tiene más de una laguna. | في روايته أكثر من فجوة. | There's more than one gap in his story. | 🕳️
+el superviviente | الناجي | survivor | El único superviviente perdió la memoria. | الناجي الوحيد فقد ذاكرته. | The only survivor lost his memory. | 🛟
+evocar | يستحضر، يذكّر بـ | to evoke, to call to mind | Ese olor consigue evocar toda mi infancia. | تلك الرائحة تستحضر طفولتي كلها. | That smell manages to bring back my whole childhood. | 🌸
+desempolvar | ينفض الغبار عن، يستعيد | to dust off | Quiere desempolvar los viejos álbumes familiares. | تريد أن تنفض الغبار عن ألبومات العائلة القديمة. | She wants to dust off the old family albums. | 🧹
+aferrarse | يتشبث | to cling | De nada sirve aferrarse al pasado. | لا فائدة من التشبث بالماضي. | There's no point clinging to the past. | 🧗
+desvanecerse | يتلاشى | to fade away | Los recuerdos empiezan a desvanecerse pronto. | تبدأ الذكريات بالتلاشي مبكرًا. | Memories soon begin to fade. | 💨
+borroso | ضبابي، غير واضح | blurred, hazy | Guardo un recuerdo borroso de aquella casa. | أحتفظ بذكرى ضبابية عن ذلك البيت. | I have a hazy memory of that house. | 🌁
+imborrable | لا يُمحى | indelible, unforgettable | La primera clase dejó un recuerdo imborrable. | ترك الدرس الأول ذكرى لا تُمحى. | The first lesson left an unforgettable memory. | 💎
+hacer memoria | يحاول أن يتذكر | to try to remember | Si intentas hacer memoria, lo recordarás. | إن حاولت أن تتذكر فستتذكره. | If you try to think back, you'll remember it. | 🤔
+* La vieja canción {evocaba} los veranos en Tiro. | كانت الأغنية القديمة تستحضر أصياف صور. | The old song called up the summers in Tyre.
+* Se {aferra} a la idea de volver algún día. | يتشبث بفكرة العودة يومًا ما. | He clings to the idea of going back one day.
+* Tengo {lagunas}: no recuerdo ni su cara. | في ذاكرتي فجوات: لا أذكر حتى وجهه. | I have gaps: I don't even remember his face.
+* Con los años, aquella voz se {desvaneció}. | مع السنين تلاشى ذلك الصوت. | Over the years, that voice faded away.
+* {Haz} memoria: ¿quién cerró la puerta aquel día? | حاول أن تتذكر: من أغلق الباب ذلك اليوم؟ | Think back: who closed the door that day?
+* El archivo {desempolvó} unas cartas inéditas. | نفض الأرشيف الغبار عن رسائل لم تُنشر. | The archive dug out some unpublished letters.
+
+@lesson G1 | Tiempos con otros valores | أزمنة بمعانٍ أخرى | Tenses with other values
+intro | الحاضر قد يروي الماضي، والماضي قد يكون أدبًا، والمستقبل قد يكون أمرًا. الزمن في الإسبانية ليس دائمًا وقتًا. | The present can tell the past, the past can be politeness, the future an order. In Spanish, tense isn't always about time.
+sum | presente = تاريخ وكاد. imperfecto = أدب ولعب. futuro = أمر وتخمين. condicional = تقدير في الماضي. | presente = history, near misses. imperfecto = politeness, play. futuro = orders, guesses. condicional = past estimates.
+# Viajar con los tiempos | نسافر بالأزمنة | Travelling with tenses
+rule | presente histórico يقرّب الحدث: En 1605 Cervantes publica el Quijote. | The historical present brings events close: En 1605 Cervantes publica el Quijote.
+rule | casi / por poco + presente = كاد يحدث: Ayer casi me caigo. | casi / por poco + present = it nearly happened: Ayer casi me caigo.
+rule | futuro في السيرة: Nacida en Chile, ganará el Nobel en 1945. | The future in biographies: Nacida en Chile, ganará el Nobel en 1945.
+rule | imperfecto لخاتمة مشهدية: Dos días después, moría el rey. | The imperfect as a scenic ending: Dos días después, moría el rey.
+- Por poco pierdo el tren. | كدت أن يفوتني القطار. | I nearly missed the train.
+- En 1492, Colón llega a América. | في 1492 يصل كولومبوس إلى أمريكا. | In 1492, Columbus reaches America.
+- Años más tarde sería reina. | بعد سنوات ستصبح ملكة. | Years later she would be queen.
+- Y va y me dice que no. | فإذا به يقول لي لا. | And then he goes and tells me no.
+> Cervantes pasa cinco años cautivo en Argel; volverá a España en 1580. | يقضي ثيربانتس خمس سنوات أسيرًا في الجزائر، وسيعود عام 1580. | Cervantes spends five years captive in Algiers; he will return in 1580.
+> El otro día por poco me atropella una bici. | قبل أيام كادت دراجة تدهسني. | The other day a bike nearly ran me over.
+? Anoche por poco me ___ dormido al volante. | quedo / quedaré / quede | por poco + presente لحدث كاد يقع. | por poco + present for a near miss.
+? Nacido en 1547, Cervantes ___ en 1616. | morirá / muera / moriría de | مستقبل السيرة: morirá. | The future used in biographies: morirá.
+? «En 711 los musulmanes cruzan el Estrecho»: aquí el presente ___. | narra el pasado / expresa un plan / da una orden | هذا presente histórico. | This is the historical present.
+? «Casi me caigo por la escalera» quiere decir que ___. | no me caí / me caí / me caeré | casi + presente: لم يحدث. | casi + present: it didn't happen.
+? Entonces era solo una niña; con el tiempo ___ la mejor pianista del país. | sería / sea / fuera a | مستقبل يُرى من الماضي: condicional. | The future seen from the past: conditional.
+? Ayer estoy tan tranquila en casa y de pronto ___ el teléfono. | suena / sonará / suene | نكمل الرواية بالحاضر: suena. | The story carries on in the present: suena.
+# Cortesía, juego y sospecha | أدب ولعب وتخمين | Politeness, play and guesses
+rule | الأدب: Quería pedirle un favor. ألطف من Quiero. | Politeness: Quería pedirle un favor. Softer than Quiero.
+rule | لعب الأطفال: Yo era el capitán y tú el pirata. | Children's games: Yo era el capitán y tú el pirata.
+rule | تخمين الآن: Serán las diez. تخمين في الماضي: Serían las diez. | A guess about now: Serán las diez. About the past: Serían las diez.
+rule | futuro للأمر: Ahora mismo te sentarás y pedirás perdón. | The future as an order: Ahora mismo te sentarás y pedirás perdón.
+- ¿Qué deseaba? | ماذا تريد حضرتك؟ | What would you like?
+- Tendría unos treinta años. | كان عمره نحو الثلاثين. | He must have been about thirty.
+- ¡Tú harás lo que yo diga! | ستفعل ما أقوله! | You'll do as I say!
+- ¿Se puede saber qué hacías ahí? | هل لي أن أعرف ماذا كنت تفعل هناك؟ | May I ask what you were doing there?
+> Venía a preguntar por el anuncio del piso. | جئت أسأل عن إعلان الشقة. | I've come to ask about the flat advert.
+> Cuando llegó la carta, yo tendría unos siete años. | حين وصلت الرسالة كان عمري نحو سبع سنوات. | When the letter came, I must have been about seven.
+? Buenos días, ___ hablar con la directora, por favor. | quería / quise / querré | الأدب: imperfecto. | Politeness: the imperfect.
+? No vi el reloj, pero ___ las cuatro cuando oímos el ruido. | serían / serán / sean | تخمين عن الماضي: condicional. | A guess about the past: conditional.
+? «Jugamos a que tú ___ la médica y yo el enfermo.» | eras / fuiste / habrás sido | لعب الأدوار: imperfecto. | Make-believe: the imperfect.
+? ¿Quién llama ahora? – No sé, ___ el cartero. | será / fue / sería | تخمين عن الآن: futuro. | A guess about now: the future.
+? «No matarás» expresa ___. | una orden / una duda / un recuerdo | futuro للأمر والنهي. | The future as a command.
+? En la tienda: «¿Qué ___, señora?» | deseaba / deseó / haya deseado | سؤال مهذب من البائع: imperfecto. | A shop assistant's polite question: the imperfect.
+
+@lesson G2 | Hubo terminado, cantara | صيغ أدبية نقرؤها ونفهمها | Literary forms
+intro | صيغ لا نقولها في المقهى لكننا نلقاها في الروايات والصحف: هدفنا أن نفهمها، ونستعملها بحذر في الكتابة. | Forms you won't say in a café but will meet in novels and newspapers: the aim is to understand them and use them sparingly in writing.
+sum | apenas hubo salido = ما إن خرج. la casa que fuera de su padre = التي كانت لأبيه. | apenas hubo salido = as soon as he had left. la casa que fuera de su padre = that had been his father's.
+# El pretérito anterior | الماضي السابق | The past anterior
+rule | hubo + participio = حدث انتهى مباشرة قبل حدث آخر. وهي صيغة كتابية. | hubo + participle = finished just before another past event. Written style only.
+rule | يأتي بعد: apenas، en cuanto، no bien، una vez que. Apenas hubo cenado، salió. | It follows apenas, en cuanto, no bien, una vez que: Apenas hubo cenado, salió.
+rule | في الكلام نقول: En cuanto cenó، salió. | In speech we say: En cuanto cenó, salió.
+- Apenas hubo amanecido… | ما إن طلع الفجر... | Dawn had barely broken when…
+- No bien hubieron llegado… | ما إن وصلوا... | No sooner had they arrived than…
+- Una vez que hubo firmado… | بعد أن وقّع... | Once he had signed…
+- Érase una vez… | كان يا ما كان... | Once upon a time…
+> Apenas hubo pronunciado su nombre, se arrepintió. | ما إن نطق باسمها حتى ندم. | He had hardly spoken her name when he regretted it.
+> No bien hubieron cruzado el río, empezó la tormenta. | ما إن عبروا النهر حتى بدأت العاصفة. | No sooner had they crossed the river than the storm began.
+? Apenas ___ leído la carta, la quemó. | hubo / hubiera / haya | apenas + hubo + participio. | apenas + hubo + participle.
+? No bien ___ cerrado las puertas, los soldados se durmieron. | hubieron / hubo / hayan | الفاعل los soldados جمع: hubieron. | The subject is los soldados: hubieron.
+? Una vez que hubo ___ el discurso, bajó del estrado. | concluido / concluyó / concluir | بعد hubo يأتي participio. | hubo is followed by a participle.
+? En una conversación normal diríamos: «En cuanto ___, me llamó». | llegó / hubo llegado / hubiera llegado | في الكلام: indefinido. | In speech: the simple past.
+? ___ una vez un rey que no sabía dormir. | Érase / Estaba / Hubo sido | بداية الحكايات: érase una vez. | How tales begin: érase una vez.
+? «Apenas hubo salido, sonó el teléfono»: primero ocurrió ___. | la salida / la llamada / todo a la vez | hubo salido سابق لـ sonó. | hubo salido comes before sonó.
+# Cantara por había cantado | cantara بمعنى había cantado | Cantara meaning “had sung”
+rule | في الأدب والصحافة: la casa que fuera de Lorca = que había sido. ليست subjuntivo في المعنى. | In literature and the press: la casa que fuera de Lorca = que había sido. Not subjunctive in meaning.
+rule | نجدها في جملة موصولة عن حقيقة ماضية. وفي كتابتك، الأفضل: había cantado. | It appears in relative clauses about past facts. In your own writing, prefer había cantado.
+rule | quisiera، debiera، pudiera قد تحلّ محل الشرطي: Debieras descansar = deberías. | quisiera, debiera, pudiera can replace the conditional: Debieras descansar = deberías.
+- el que fuera su maestro | من كان معلّمه | the man who had been his teacher
+- quien tanto la quisiera | من أحبها كثيرًا | he who had loved her so
+- Quisiera hacerle una pregunta. | أودّ أن أسألك سؤالًا. | I'd like to ask you a question.
+- Más te valiera callar. | كان خيرًا لك أن تسكت. | You'd do better to keep quiet.
+- antaño | في الماضي البعيد (أدبي) | in days gone by
+> Vendieron la imprenta que fundara su bisabuelo en 1890. | باعوا المطبعة التي أسسها جدهم الأكبر عام 1890. | They sold the printing house their great-grandfather had founded in 1890.
+> Falleció ayer la que fuera directora del museo durante treinta años. | توفيت أمس من كانت مديرة المتحف ثلاثين عامًا. | The woman who had been the museum's director for thirty years died yesterday.
+? «El puente que construyeran los romanos» significa: que ___ los romanos. | habían construido / construirían / construyan | cantara = había cantado. | cantara = había cantado.
+? «Regresó al pueblo que lo viera nacer» quiere decir que allí ___. | nació / quería nacer / no nació | subjuntivo هنا شكل فقط، والحدث حقيقي. | Only the form is subjunctive; the fact is real.
+? «___ usted ser más prudente» equivale a «Debería usted ser más prudente». | Debiera / Debiese de / Deba | debiera = deberías / debería. | debiera can stand for debería.
+? En un correo a un compañero, lo más natural es: «el informe que ___ Laila». | escribió / escribiera / hubo escrito | خارج الأدب: indefinido. | Outside literature: the simple past.
+? Buenos días, ___ hacerle una consulta. | quisiera / quiera / quisiese de | طلب مهذب: quisiera. | A polite request: quisiera.
+? La plaza donde ___ había mercado es hoy un aparcamiento. | antaño / mañana / hogaño | في الماضي البعيد: antaño. | In days gone by: antaño.
+
+@lesson R1 | El pueblo bajo el agua | القرية تحت الماء | The village under the water
+intro | شهادة مسجّلة: إلفيرا، 86 عامًا، تتذكر قريتها التي غمرتها مياه سدّ. القصة والقرية من خيالنا، لكن قرى كثيرة عرفت هذا المصير. | A recorded account: Elvira, 86, remembers her village, drowned by a reservoir. Story and village are invented, but many real ones met this fate.
+sum | قرأنا شهادة شفوية، ورأينا كيف تختلط الدقة بالنسيان وكيف تتبدّل الأزمنة فيها. | We read an oral testimony and saw how precision mixes with forgetting, and how tenses shift.
+# Habla Elvira, 86 años | تتكلم إلفيرا، 86 عامًا | Elvira speaks, aged 86
+rule | انتبه إلى الأزمنة: متى تروي إلفيرا بالماضي ومتى تقفز إلى الحاضر؟ | Watch the tenses: when does Elvira use the past, and when does she jump into the present?
+- el embalse | خزان السد | the reservoir
+- el campanario | برج الجرس | the bell tower
+- la mudanza | نقل الأثاث | the move, removal
+- la sequía | الجفاف | the drought
+> Yo tendría doce años. Decían que venía el progreso, y vino en forma de agua. | كان عمري نحو اثني عشر عامًا. قالوا إن التقدّم قادم، فجاء ماءً. | I must have been twelve. They said progress was coming, and it came as water.
+> Hicimos la mudanza en un carro. Mi madre barrió la casa antes de cerrarla. | نقلنا أثاثنا في عربة. وكنست أمي البيت قبل أن تغلقه. | We moved out on a cart. My mother swept the house before locking it.
+> «¿Para qué barres?», le digo. Y me contesta: «Para que el agua la encuentre limpia». | أقول لها: «لماذا تكنسين؟» فتجيبني: «ليجده الماء نظيفًا». | “Why sweep?” I say. And she answers: “So the water finds it clean.”
+> De los vecinos tengo lagunas, ya ve usted; de la escoba, ninguna. | أما الجيران فذاكرتي عنهم فيها فجوات كما ترى، وأما المكنسة فلا. | My memory of the neighbours has gaps, you see; of that broom, none.
+> Hace dos veranos, con la sequía, asomó el campanario y fuimos a verlo. | قبل صيفين، مع الجفاف، ظهر رأس برج الجرس فذهبنا لنراه. | Two summers ago, in the drought, the bell tower rose from the water and we went to look.
+> La gente hacía fotos. Yo buscaba con los ojos una puerta que ya no estaba. | كان الناس يلتقطون الصور، وكنت أبحث بعينيّ عن باب لم يعد هناك. | People were taking photos. My eyes were searching for a door that was no longer there.
+? Elvira tenía ___ doce años cuando dejó el pueblo. | aproximadamente / más de / exactamente | tendría = تقدير في الماضي. | tendría = an estimate about the past.
+? El pueblo desapareció por ___. | la construcción de un embalse / una guerra / un terremoto | التقدّم «جاء ماءً»: خزان السد. | Progress “came as water”: the reservoir.
+? La madre barrió la casa ___. | por dignidad y cariño / para poder venderla / porque llegaban invitados | تودّع بيتها باحترام. | She says goodbye to her home with respect.
+? «Le digo» y «me contesta» están en presente para ___. | hacer viva la escena / hablar del futuro / dar una orden | presente histórico يحيي المشهد. | The historical present brings the scene alive.
+? Lo que Elvira recuerda con más nitidez es ___. | un detalle doméstico / a los vecinos / la fecha exacta | المكنسة بلا فجوات. | No gaps where the broom is concerned.
+? El campanario se volvió a ver gracias a ___. | la falta de lluvia / unas obras / unos buzos | con la sequía: قلّ الماء. | con la sequía: there was less water.
+# La voz del testigo | صوت الشاهد | The witness's voice
+rule | علامات الكلام الشفوي: ya ve usted، figúrese، vamos، qué quiere que le diga. | Signs of speech: ya ve usted, figúrese, vamos, qué quiere que le diga.
+rule | حذف الفعل: De los vecinos tengo lagunas; de la escoba، ninguna. | Leaving out the verb: De los vecinos tengo lagunas; de la escoba, ninguna.
+- figúrese | تخيّل حضرتك | just imagine
+- qué quiere que le diga | ماذا أقول لك | what can I say
+- si no recuerdo mal | إن لم تخنّي الذاكرة | if I remember rightly
+- como si fuera ayer | كأنه أمس | as if it were yesterday
+> Lo recuerdo como si fuera ayer: olía a pan y a lluvia. | أذكره كأنه أمس: كانت تفوح رائحة خبز ومطر. | I remember it as if it were yesterday: it smelled of bread and rain.
+> Si no recuerdo mal, éramos sesenta familias; hoy quedamos cuatro. | إن لم تخنّي الذاكرة كنا ستين عائلة، وبقينا اليوم أربعًا. | If I remember rightly, there were sixty families of us; four remain today.
+? Me acuerdo de todo como si ___ ayer. | fuera / fue / será | como si + imperfecto de subjuntivo. | como si + imperfect subjunctive.
+? Si no recuerdo ___, el molino estaba junto al río. | mal / malo / peor | العبارة: si no recuerdo mal. | The phrase: si no recuerdo mal.
+? De mi abuelo guardo una foto; de mi abuela, ___. | ninguna / nada de / nadie | نحذف الفعل والاسم: ninguna (foto). | Verb and noun are dropped: ninguna (foto).
+? Éramos doce en dos habitaciones, ___ usted. | figúrese / figúrate / figuraros | مع usted: figúrese. | With usted: figúrese.
+? Qué quiere que le ___: aquello no volverá. | diga / digo / dice | querer que + subjuntivo: diga. | querer que + subjunctive: diga.
+
+@lesson Q1 | Repaso: unidad 66 | مراجعة الوحدة 66 | Review: unit 66
+intro | مراجعة رواية التاريخ، ومعاني الأزمنة الخفية، والصيغ الأدبية. | Review of telling history, the hidden values of tenses, and literary forms.
+sum | راجعنا الوحدة 66. التالي: السلطة والسياسة، وكيف نحلّل خطابًا. | Unit 66 reviewed. Next: power and politics, and how to analyse a speech.
+words
+# Memoria y tiempos | الذاكرة والأزمنة | Memory and tenses
+rule | tendría = تقدير في الماضي. quería = أدب. casi me caigo = لم أقع. hubo salido = كتابي. | tendría = past estimate. quería = politeness. casi me caigo = I didn't fall. hubo salido = written.
+- pasar a la historia | يدخل التاريخ | to go down in history
+- caer en el olvido | يطويه النسيان | to sink into oblivion
+- en tiempos de Maricastaña | في قديم الزمان | way back when
+- refrescar la memoria | ينعش الذاكرة | to refresh one's memory
+> Deja que te refresque la memoria: me debes un café. | دعني أنعش ذاكرتك: أنت مدين لي بقهوة. | Let me refresh your memory: you owe me a coffee.
+> Pasó a la historia por una frase que quizá nunca dijo. | دخل التاريخ بسبب جملة ربما لم يقلها قط. | He went down in history for a phrase he may never have said.
+? La tradición de los patios se ___ a la época romana. | remonta / desvanece / aferra | يعود إلى زمن: remontarse a. | To date back: remontarse a.
+? Sin libros ni museos, su obra caería en el ___. | olvido / apogeo / legado | العبارة: caer en el olvido. | The phrase: caer en el olvido.
+? La foto está tan ___ que no se distinguen las caras. | borrosa / imborrable / plena | غير واضحة: borrosa. | Not clear: borrosa.
+? A ___ de la crisis de 1929, cerraron miles de fábricas. | raíz / vísperas / mediados | على إثر: a raíz de. | In the wake of: a raíz de.
+? Ayer por poco me ___ el autobús: ¡qué susto! | atropella / atropellará / atropelle | por poco + presente. | por poco + present.
+? Cuando murió su padre, ella ___ unos diez años; no sé la edad exacta. | tendría / tendrá / tenga | تقدير في الماضي: condicional. | A past estimate: conditional.
+? «La escuela que fundara su abuela» quiere decir que la abuela ___. | la había fundado / quería fundarla / la fundaría | cantara = había cantado. | cantara = había cantado.
+? El único ___ del naufragio contó lo ocurrido. | superviviente / vestigio / asedio | الناجي: el superviviente. | The survivor: el superviviente.

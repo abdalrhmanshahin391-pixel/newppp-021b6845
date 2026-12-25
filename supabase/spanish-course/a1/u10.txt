@@ -1,0 +1,231 @@
+@unit 10 | الهوايات | Hobbies
+
+@words W1 | الهوايات والرياضة | Hobbies and sport
+el tiempo libre | وقت الفراغ | free time | Tengo poco tiempo libre. | عندي وقت فراغ قليل. | I have little free time. | 🌤️
+la afición | الهواية | hobby | Mi afición es la cocina. | هوايتي الطبخ. | My hobby is cooking. | 🧩
+el deporte | الرياضة | sport | El deporte es muy bueno. | الرياضة مفيدة جدًا. | Sport is very good. | 🏅
+el fútbol | كرة القدم | football | El fútbol es un deporte de equipo. | كرة القدم رياضة جماعية. | Football is a team sport. | ⚽
+el baloncesto | كرة السلة | basketball | Mi hermano juega al baloncesto. | أخي يلعب كرة السلة. | My brother plays basketball. | 🏀
+la natación | السباحة (رياضة) | swimming | Tengo clase de natación hoy. | عندي درس سباحة اليوم. | I have a swimming class today. | 🏊
+el ajedrez | الشطرنج | chess | Mi abuelo juega al ajedrez. | جدي يلعب الشطرنج. | My grandfather plays chess. | ♟️
+la fotografía | التصوير | photography | Marta estudia fotografía. | مارتا تدرس التصوير. | Marta studies photography. | 📷
+el gimnasio | النادي الرياضي | gym | El gimnasio abre a las siete. | النادي الرياضي يفتح في السابعة. | The gym opens at seven. | 🏋️
+el partido | المباراة | match, game | El partido es a las ocho. | المباراة في الثامنة. | The match is at eight. | 🥅
+jugar | يلعب | to play | Los niños quieren jugar. | الأطفال يريدون أن يلعبوا. | The children want to play. | 🤾
+nadar | يسبح | to swim | Quiero nadar en la piscina. | أريد أن أسبح في المسبح. | I want to swim in the pool. | 🌊
+* ¿{Juegas} al fútbol con nosotros? | هل تلعب كرة القدم معنا؟ | Do you play football with us?
+* Omar {nada} todos los lunes. | عمر يسبح كل يوم اثنين. | Omar swims every Monday.
+* ¿Qué {aficiones} tienes? | ما هواياتك؟ | What hobbies do you have?
+* Hay veinte personas en el {gimnasio}. | في النادي الرياضي عشرون شخصًا. | There are twenty people in the gym.
+* Hoy hay un {partido} en la tele. | اليوم توجد مباراة على التلفاز. | There is a match on TV today.
+* En mi {tiempo} libre leo mucho. | في وقت فراغي أقرأ كثيرًا. | In my free time I read a lot.
+
+@lesson S1 | Mi tiempo libre | وقت فراغي | My free time
+intro | نحكي عمّا نفعله في وقت الفراغ: نلعب ونقرأ ونعزف، ونسأل الآخرين عن هواياتهم. | We talk about what we do in our free time: playing, reading, music. We also ask others about their hobbies.
+sum | السؤال: ¿Qué haces en tu tiempo libre? والجواب: Juego al fútbol, toco la guitarra. | The question: ¿Qué haces en tu tiempo libre? The answer: Juego al fútbol, toco la guitarra.
+# ¿Qué haces los viernes? | ماذا تفعل أيام الجمعة؟ | What do you do on Fridays?
+rule | السؤال الجاهز لصديق: ¿Qué haces en tu tiempo libre? | A ready-made question for a friend: ¿Qué haces en tu tiempo libre?
+rule | jugar يتغيّر: juego، juegas، juega، لكن jugamos. | jugar changes: juego, juegas, juega, but jugamos.
+rule | قبل الرياضة نضع a: juego al fútbol، juego al tenis. | Before a sport we use a: juego al fútbol, juego al tenis.
+- Juego al fútbol. | ألعب كرة القدم. | I play football.
+- Monto en bici. | أركب الدراجة. | I ride my bike.
+- Leo novelas. | أقرأ روايات. | I read novels.
+- Escucho música. | أستمع إلى الموسيقى. | I listen to music.
+- Voy al cine. | أذهب إلى السينما. | I go to the cinema.
+> En mi tiempo libre escucho música y leo. | في وقت فراغي أستمع إلى الموسيقى وأقرأ. | In my free time I listen to music and read.
+> Los viernes jugamos al fútbol en el parque. | أيام الجمعة نلعب كرة القدم في الحديقة. | On Fridays we play football in the park.
+? Omar, ¿qué ___ tú los viernes? | haces / hace / hacen | مع tú: haces. | With tú: haces.
+? Yo ___ al fútbol con mis amigos. | juego / jugo / juega | مع yo: juego (u تصير ue). | With yo: juego (u becomes ue).
+? Nosotros ___ al tenis los lunes. | jugamos / juegas / juegan | مع nosotros لا تتغيّر u: jugamos. | With nosotros the u stays: jugamos.
+? Lina juega ___ baloncesto. | al / a la / en | jugar + al + رياضة مذكرة. | jugar + al + a masculine sport.
+? Mi hermana ___ música en el autobús. | escucha / juega / monta | نستمع إلى الموسيقى: escuchar música. | We listen to music: escuchar música.
+? Yo ___ en bici los domingos. | monto / juego / leo | ركوب الدراجة: montar en bici. | To ride a bike: montar en bici.
+# Toco la guitarra | أعزف على الغيتار | I play the guitar
+rule | للآلات الموسيقية نستعمل tocar: Toco la guitarra. وللألعاب jugar: Juego al ajedrez. | For instruments we use tocar: Toco la guitarra. For games, jugar: Juego al ajedrez.
+rule | لنسأل عن الهواية: ¿Cuál es tu afición? – Mi afición es la fotografía. | To ask about a hobby: ¿Cuál es tu afición? – Mi afición es la fotografía.
+- Toco el piano. | أعزف على البيانو. | I play the piano.
+- Toco el laúd. | أعزف على العود. | I play the oud (lute).
+- Juego a las cartas. | ألعب الورق. | I play cards.
+- ¿Cuál es tu afición? | ما هوايتك؟ | What is your hobby?
+> Mi primo toca el laúd en una orquesta. | ابن عمي يعزف على العود في فرقة موسيقية. | My cousin plays the oud in an orchestra.
+> Mi afición es el ajedrez: juego con mi abuelo. | هوايتي الشطرنج: ألعب مع جدي. | My hobby is chess: I play with my grandfather.
+? Lina ___ la guitarra muy bien. | toca / juega / monta | مع الآلات الموسيقية: tocar. | With instruments: tocar.
+? Mi abuelo ___ al ajedrez. | juega / toca / escucha | الشطرنج لعبة: jugar. | Chess is a game: jugar.
+? Yo ___ el piano en casa. | toco / juego / nado | البيانو آلة موسيقية: tocar. | The piano is an instrument: tocar.
+? – ¿Cuál es tu ___? – La fotografía. | afición / partido / equipo | التصوير هواية: afición. | Photography is a hobby: afición.
+? Los niños juegan ___ cartas. | a las / al / en el | cartas مؤنث جمع: a las. | cartas is feminine plural: a las.
+? ¿Tocas ___ guitarra? | la / al / de | tocar بلا a: tocar la guitarra. | tocar has no a: tocar la guitarra.
+
+@words W2 | الموسيقى والسينما والقراءة | Music, cinema and reading
+la música | الموسيقى | music | La música árabe es bonita. | الموسيقى العربية جميلة. | Arabic music is beautiful. | 🎵
+la canción | الأغنية | song | Es una canción muy triste. | هذه أغنية حزينة جدًا. | It's a very sad song. | 🎶
+la guitarra | الغيتار | guitar | La guitarra es de mi tío. | الغيتار لعمي. | The guitar is my uncle's. | 🎸
+el concierto | الحفلة الموسيقية | concert | El concierto es el sábado. | الحفلة الموسيقية يوم السبت. | The concert is on Saturday. | 🎤
+el cantante | المغنّي | singer | El cantante es de México. | المغنّي من المكسيك. | The singer is from Mexico. | 👨‍🎤
+el cine | السينما | cinema | El cine está en el centro. | السينما في وسط المدينة. | The cinema is in the centre. | 🎦
+la película | الفيلم | film | La película termina a las diez. | الفيلم ينتهي في العاشرة. | The film ends at ten. | 🎬
+la serie | المسلسل | (TV) series | Veo una serie turca. | أشاهد مسلسلًا تركيًا. | I'm watching a Turkish series. | 📺
+la novela | الرواية | novel | Esta novela tiene trescientas páginas. | هذه الرواية من ثلاثمئة صفحة. | This novel has three hundred pages. | 📕
+la revista | المجلة | magazine | Compro una revista de deportes. | أشتري مجلة رياضية. | I buy a sports magazine. | 📖
+el periódico | الجريدة | newspaper | Mi padre lee el periódico. | أبي يقرأ الجريدة. | My father reads the newspaper. | 📰
+divertido | مسلٍّ، ممتع | fun, funny | Este juego es muy divertido. | هذه اللعبة ممتعة جدًا. | This game is great fun. | 😄
+* ¿Vemos una {película} esta noche? | هل نشاهد فيلمًا الليلة؟ | Shall we watch a film tonight?
+* Mis hijos cantan {canciones} en español. | أولادي يغنّون أغاني بالإسبانية. | My children sing songs in Spanish.
+* La {cantante} es muy famosa. | المغنّية مشهورة جدًا. | The singer is very famous.
+* Mi abuela lee dos {periódicos} al día. | جدتي تقرأ جريدتين في اليوم. | My grandmother reads two newspapers a day.
+* Las series españolas son {divertidas}. | المسلسلات الإسبانية مسلية. | Spanish series are fun.
+* Hoy hay un {concierto} en la plaza. | اليوم توجد حفلة موسيقية في الساحة. | There is a concert in the square today.
+
+@lesson G1 | Gustar y encantar | يعجبني ويعجبني جدًا | Liking and loving things
+intro | لا نقول بالإسبانية «أنا أحب القهوة» بل «تعجبني القهوة»: Me gusta el café. الشيء هو الفاعل، تمامًا مثل «يعجبني» بالعربية. | Spanish does not say “I like coffee” but “coffee pleases me”: Me gusta el café. The thing you like is the subject.
+sum | شيء واحد أو فعل: me gusta. أشياء كثيرة: me gustan. والضمائر: me، te، le، nos، os، les. | One thing or a verb: me gusta. Several things: me gustan. The pronouns: me, te, le, nos, os, les.
+# Me gusta, me gustan | يعجبني، تعجبني | I like it, I like them
+rule | شيء واحد: Me gusta el té. أشياء كثيرة: Me gustan los gatos. | One thing: Me gusta el té. Several things: Me gustan los gatos.
+rule | مع فعل نستعمل gusta والمصدر: Me gusta leer. Me gusta nadar. | With a verb we use gusta + infinitive: Me gusta leer. Me gusta nadar.
+rule | النفي: No me gusta el café. | The negative: No me gusta el café.
+- Me gusta el cine. | تعجبني السينما. | I like the cinema.
+- Me gustan las series. | تعجبني المسلسلات. | I like series.
+- Me gusta cantar. | أحب الغناء. | I like singing.
+- No me gusta el frío. | لا أحب البرد. | I don't like the cold.
+- ¿Te gusta? | هل يعجبك؟ | Do you like it?
+> Me gusta mucho la música de Marruecos. | تعجبني موسيقى المغرب كثيرًا. | I like Moroccan music a lot.
+> No me gustan las películas tristes. | لا تعجبني الأفلام الحزينة. | I don't like sad films.
+? Me ___ la música árabe. | gusta / gustan / gusto | la música مفرد: gusta. | la música is singular: gusta.
+? Me ___ las películas divertidas. | gustan / gusta / gusto | las películas جمع: gustan. | las películas is plural: gustan.
+? Me gusta ___ en el mar. | nadar / nado / nada | بعد gusta يأتي المصدر. | After gusta we use the infinitive.
+? ¿Te ___ los deportes? | gustan / gusta / gustas | los deportes جمع: gustan. | los deportes is plural: gustan.
+? No me ___ cocinar. | gusta / gustan / gusto | مع الفعل دائمًا gusta. | With a verb it is always gusta.
+? Me gustan ___. | los gatos / el café / leer | gustan تحتاج جمعًا. | gustan needs a plural.
+# Te gusta, le gusta, nos gusta | يعجبك، يعجبه، يعجبنا | You, he, we like it
+rule | الضمير يدل على الشخص: me، te، le (هو، هي، usted). | The pronoun shows the person: me, te, le (he, she, usted).
+rule | والجمع: nos، os، les. في أمريكا اللاتينية يقولون les بدل os. | The plural: nos, os, les. In Latin America people say les instead of os.
+rule | مع اسم الشخص نضع a قبله: A Omar le gusta el té. | With a name we put a first: A Omar le gusta el té.
+- te gusta | يعجبك | you like it
+- A Lina le gusta. | يعجب لينا. | Lina likes it.
+- nos gusta | يعجبنا | we like it
+- os gusta | يعجبكم | you (plural) like it
+- A mis padres les gusta. | يعجب والديّ. | My parents like it.
+> A mi hermana le gustan las novelas históricas. | أختي تعجبها الروايات التاريخية. | My sister likes historical novels.
+> A mis amigos les gusta jugar al baloncesto. | أصدقائي يحبون لعب كرة السلة. | My friends like playing basketball.
+? Omar, ¿___ gusta el fútbol, hijo? | te / me / os | نسأل شخصًا واحدًا (tú): te. | Asking one person (tú): te.
+? A mi madre ___ gusta leer. | le / se / me | هي: le gusta. | She: le gusta.
+? A mis hermanos ___ gusta el ajedrez. | les / nos / os | هم: les gusta. | They: les gusta.
+? A Lina y a mí ___ gusta cantar. | nos / les / me | لينا وأنا = نحن: nos. | Lina and I = we: nos.
+? Hijos, ¿a vosotros ___ gusta la película? | os / te / nos | مع vosotros: os. | With vosotros: os.
+? A Pablo no ___ los museos. | le gustan / le gusta / gustan | هو: le، والجمع: gustan. | He: le, and a plural: gustan.
+# ¡Me encanta! | أحبه جدًا! | I love it!
+rule | me encanta أقوى من me gusta، ولا نضع معها mucho: Me encanta el cine. | me encanta is stronger than me gusta and never takes mucho: Me encanta el cine.
+rule | للتأكيد: a mí me gusta، a ti te gusta، a él le gusta. | For emphasis: a mí me gusta, a ti te gusta, a él le gusta.
+rule | الرفض القوي: No me gusta nada. | A strong no: No me gusta nada.
+- Me encanta leer. | أعشق القراءة. | I love reading.
+- Me gusta mucho. | يعجبني كثيرًا. | I like it a lot.
+- No me gusta mucho. | لا يعجبني كثيرًا. | I don't like it much.
+- No me gusta nada. | لا يعجبني أبدًا. | I don't like it at all.
+- A mí me gusta, ¿y a ti? | أنا يعجبني، وأنت؟ | I like it, and you?
+> A mí me encantan las canciones antiguas. | أنا أعشق الأغاني القديمة. | I love old songs.
+> A mi abuelo no le gusta nada el gimnasio. | جدي لا يحب النادي الرياضي أبدًا. | My grandfather doesn't like the gym at all.
+? ¡Me ___ esta canción! | encanta / encantan / encanto | أغنية واحدة: encanta. | One song: encanta.
+? Me encantan ___. | las novelas / el cine / nadar | encantan تحتاج جمعًا. | encantan needs a plural.
+? A ___ me gusta el té. | mí / yo / tú | بعد a نقول mí، لا yo. | After a we say mí, not yo.
+? ¿A ___ te gusta el ajedrez? | ti / tú / yo | بعد a نقول ti، لا tú. | After a we say ti, not tú.
+? No me gusta ___ esta película: es horrible. | nada / muy / encanta | لا يعجبني أبدًا: no me gusta nada. | Not at all: no me gusta nada.
+? A mi hijo ___ los gatos. | le encantan / le encanta / encantan | هو: le، والجمع: encantan. | He: le, and a plural: encantan.
+
+@lesson G2 | Siempre, a veces, nunca | دائمًا، أحيانًا، أبدًا | Always, sometimes, never
+intro | كم مرة نفعل الشيء؟ وكيف نوافق الآخر أو نخالفه بكلمة واحدة: también, tampoco, sí, no؟ | How often do we do something? And how do we agree or disagree in one word: también, tampoco, sí, no?
+sum | siempre، a veces، nunca. وللموافقة: A mí también. A mí tampoco. | siempre, a veces, nunca. To agree: A mí también. A mí tampoco.
+# ¿Cuántas veces? | كم مرة؟ | How often?
+rule | من الأكثر إلى الأقل: siempre، a veces، casi nunca، nunca. | From most to least: siempre, a veces, casi nunca, nunca.
+rule | nunca قبل الفعل بلا no: Nunca nado. وبعد الفعل مع no: No nado nunca. | nunca before the verb takes no «no»: Nunca nado. After the verb it does: No nado nunca.
+rule | العدد: una vez a la semana، dos veces al mes، todos los días. | Counting: una vez a la semana, dos veces al mes, todos los días.
+- siempre | دائمًا | always
+- a veces | أحيانًا | sometimes
+- casi nunca | نادرًا، لا … تقريبًا | hardly ever
+- nunca | أبدًا | never
+- todos los días | كل يوم | every day
+- una vez a la semana | مرة في الأسبوع | once a week
+> Siempre leo un poco por la noche. | دائمًا أقرأ قليلًا في الليل. | I always read a little at night.
+> No veo nunca la tele por la mañana. | لا أشاهد التلفاز أبدًا في الصباح. | I never watch TV in the morning.
+? Voy al gimnasio ___ los días. | todos / todo / todas | los días مذكر جمع: todos. | los días is masculine plural: todos.
+? ___ veo series: no me gustan nada. | Nunca / Siempre / Todos | لا تعجبني أبدًا، إذن: Nunca. | I don't like them at all, so: Nunca.
+? ¿El café? No, gracias. No bebo ___ café. | nunca / nadie / también | الجملة منفية: No bebo nunca. | The sentence is negative: No bebo nunca.
+? Juego al tenis una ___ a la semana. | vez / veces / día | una + مفرد: una vez. | una + singular: una vez.
+? Nadamos dos ___ al mes. | veces / vez / todos | dos + جمع: dos veces. | dos + plural: dos veces.
+? A ___ leo el periódico, pero no todos los días. | veces / vez / nunca | العبارة: a veces = أحيانًا. | The phrase: a veces = sometimes.
+# También y tampoco | أيضًا، ولا أنا | Me too, me neither
+rule | الأول قال نعم وأنا مثله: – Me gusta el té. – A mí también. | The first says yes and so do I: – Me gusta el té. – A mí también.
+rule | الأول قال لا وأنا مثله: – No me gusta el té. – A mí tampoco. | The first says no and so do I: – No me gusta el té. – A mí tampoco.
+rule | مع الأفعال الأخرى نقول yo: – Nado mucho. – Yo también. | With other verbs we say yo: – Nado mucho. – Yo también.
+- A mí también. | وأنا أيضًا (يعجبني). | Me too. (I like it)
+- A mí tampoco. | ولا أنا (لا يعجبني). | Me neither. (I don't like it)
+- Yo también. | وأنا أيضًا (أفعل ذلك). | So do I.
+- Yo tampoco. | ولا أنا (لا أفعل ذلك). | Neither do I.
+- A mí sí. A mí no. | أنا نعم. أنا لا. | I do. I don't.
+> – No me gusta esta serie. – A mí tampoco. | – لا يعجبني هذا المسلسل. – ولا أنا. | – I don't like this series. – Me neither.
+> – Toco el piano. – ¡Yo también! | – أعزف على البيانو. – وأنا أيضًا! | – I play the piano. – So do I!
+? – Me gusta el cine. – A mí ___. | también / tampoco / nunca | الجملة مثبتة: también. | The sentence is positive: también.
+? – No me gusta el ajedrez. – A mí ___. | tampoco / también / nunca | الجملة منفية: tampoco. | The sentence is negative: tampoco.
+? – Juego al baloncesto. – ___ también. | Yo / A mí / Me | الفعل juego وليس gusta: Yo también. | The verb is juego, not gusta: Yo también.
+? – Me encantan los gatos. – ___ también. | A mí / Yo / Mi | مع encantar نقول: A mí también. | With encantar we say: A mí también.
+? – No me gusta nadar. – Pues a mí ___: ¡me encanta! | sí / también / tampoco | رأيي مختلف: a mí sí. | My opinion is different: a mí sí.
+? – Me gustan las cartas. – Pues a mí ___: son aburridas. | no / sí / también | رأيي مختلف: a mí no. | My opinion is different: a mí no.
+
+@lesson R1 | Lectura: El club de los jueves | نص للقراءة: نادي الخميس | Reading: The Thursday club
+intro | كل خميس يلتقي أربعة أصدقاء في مكتبة صغيرة. لكل واحد منهم هواية مختلفة. | Every Thursday four friends meet in a small library. Each one has a different hobby.
+sum | فهمنا هوايات الأصدقاء الأربعة، وصرنا نقارن بين أذواق الناس بـ pero. | We understood the four friends' hobbies and can compare people's tastes with pero.
+# Cuatro amigos | أربعة أصدقاء | Four friends
+rule | اقرأ وابحث: من يحب ماذا؟ وانتبه إلى le gusta وles gusta. | Read and find out: who likes what? Look out for le gusta and les gusta.
+- la gente | الناس | people
+- tímido | خجول | shy
+- la enfermería | التمريض | nursing
+- pierde | يخسر | loses
+> Me llamo Samira y soy de Irbid. Vivo en Málaga y estudio enfermería. | اسمي سميرة وأنا من إربد. أسكن في مالقة وأدرس التمريض. | My name is Samira and I'm from Irbid. I live in Málaga and study nursing.
+> Los jueves voy a una biblioteca pequeña con tres amigos. | أيام الخميس أذهب إلى مكتبة صغيرة مع ثلاثة أصدقاء. | On Thursdays I go to a small library with three friends.
+> A Diego le gustan las novelas y a mí me encantan las canciones. | دييغو تعجبه الروايات وأنا أعشق الأغاني. | Diego likes novels and I love songs.
+> Carla juega al ajedrez dos veces a la semana. Nunca pierde. | كارلا تلعب الشطرنج مرتين في الأسبوع. لا تخسر أبدًا. | Carla plays chess twice a week. She never loses.
+> Tarek es tímido, pero toca la guitarra muy bien. | طارق خجول، لكنه يعزف على الغيتار جيدًا جدًا. | Tarek is shy, but he plays the guitar very well.
+> A las ocho Tarek toca, yo canto y la gente escucha. | في الثامنة طارق يعزف وأنا أغنّي والناس يستمعون. | At eight Tarek plays, I sing and people listen.
+? Los amigos van a la biblioteca los ___. | jueves / viernes / lunes | النص: Los jueves voy a una biblioteca. | The text: Los jueves voy a una biblioteca.
+? Samira estudia ___. | enfermería / música / fotografía | النص: estudio enfermería. | The text: estudio enfermería.
+? A ___ le gustan las novelas. | Diego / Tarek / Carla | النص: A Diego le gustan las novelas. | The text: A Diego le gustan las novelas.
+? Carla juega al ajedrez ___ veces a la semana. | dos / tres / ocho | النص: dos veces a la semana. | The text: dos veces a la semana.
+? Tarek toca ___. | la guitarra / el piano / el laúd | النص: toca la guitarra muy bien. | The text: toca la guitarra muy bien.
+? A las ocho Samira ___. | canta / lee / juega | سميرة تقول: yo canto. | Samira says: yo canto.
+# Hablar de los demás | الكلام عن الآخرين | Talking about other people
+rule | للمقارنة: A Diego le gusta leer, pero a Carla no. | To compare: A Diego le gusta leer, pero a Carla no.
+rule | la gente مفرد بالإسبانية: La gente escucha. | la gente is singular in Spanish: La gente escucha.
+rule | bien تصف الفعل: Toca muy bien. | bien describes the verb: Toca muy bien.
+- La gente canta. | الناس يغنّون. | People are singing.
+- Canta muy bien. | يغنّي جيدًا جدًا. | He sings very well.
+- Es muy tímida. | هي خجولة جدًا. | She is very shy.
+- con mis amigos | مع أصدقائي | with my friends
+> A la gente le gusta esta canción. | الناس تعجبهم هذه الأغنية. | People like this song.
+> Diego lee mucho, pero no juega al ajedrez. | دييغو يقرأ كثيرًا لكنه لا يلعب الشطرنج. | Diego reads a lot, but he doesn't play chess.
+? La gente ___ la música. | escucha / escuchan / escuchas | la gente مفرد: escucha. | la gente is singular: escucha.
+? Tarek toca muy ___. | bien / bueno / buena | نصف الفعل بـ bien. | We describe a verb with bien.
+? A Samira le gusta cantar, ___ a Carla no. | pero / y / o | نقارن بـ pero. | We compare with pero.
+? Carla ___ pierde: juega muy bien. | nunca / siempre / también | لا تخسر أبدًا: nunca pierde. | She never loses: nunca pierde.
+? Samira no es ___: canta delante de mucha gente. | tímida / tímido / tímidas | سميرة مؤنث مفرد: tímida. | Samira is feminine singular: tímida.
+? A la gente ___ gusta el concierto. | le / les / se | la gente مفرد: le gusta. | la gente is singular: le gusta.
+
+@lesson Q1 | Repaso: unidad 10 | مراجعة الوحدة 10 | Review: unit 10
+intro | مراجعة الهوايات وفعل gustar وكلمات التكرار. | Review of hobbies, the verb gustar and words for how often.
+sum | راجعنا الوحدة 10. التالي: المدينة والمواصلات والسؤال عن الطريق. | Unit 10 reviewed. Next: the city, transport and asking the way.
+words
+# Lo que me gusta | ما يعجبني | What I like
+rule | مفرد أو مصدر: me gusta. جمع: me gustan. | Singular or infinitive: me gusta. Plural: me gustan.
+rule | مع اسم الشخص: A Omar le gusta. A mis amigos les gusta. | With a name: A Omar le gusta. A mis amigos les gusta.
+- Me gusta el deporte. | تعجبني الرياضة. | I like sport.
+- Nos gustan los conciertos. | تعجبنا الحفلات الموسيقية. | We like concerts.
+- Nunca juego solo. | لا ألعب وحدي أبدًا. | I never play alone.
+- ¿Y a vosotros? | وأنتم؟ | And you? (plural)
+> A mi padre le encanta el fútbol, pero a mí no. | أبي يعشق كرة القدم، أما أنا فلا. | My father loves football, but I don't.
+> Voy al cine una vez al mes con mi prima. | أذهب إلى السينما مرة في الشهر مع ابنة عمي. | I go to the cinema once a month with my cousin.
+? A mis padres ___ gusta el teatro. | les / nos / os | هم: les gusta. | They: les gusta.
+? Me ___ las canciones de esta cantante. | encantan / encanta / encanto | canciones جمع: encantan. | canciones is plural: encantan.
+? Nora ___ el piano y yo canto. | toca / juega / lee | مع الآلات: tocar. | With instruments: tocar.
+? ¿___ al ajedrez conmigo? | Juegas / Tocas / Escuchas | الشطرنج لعبة: jugar. | Chess is a game: jugar.
+? – No me gustan las cartas. – A mí ___. | tampoco / también / nunca | الجملة منفية: tampoco. | The sentence is negative: tampoco.
+? Hago deporte tres ___ a la semana. | veces / vez / tiempos | tres + جمع: tres veces. | tres + plural: tres veces.
+? El ___ es a las nueve: juegan España y Jordania. | partido / periódico / cantante | بين فريقين: مباراة = partido. | Between two teams: a match = partido.
+? A nosotros nos gusta ___ novelas. | leer / leemos / lee | بعد gusta يأتي المصدر. | After gusta we use the infinitive.

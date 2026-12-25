@@ -1,0 +1,210 @@
+@unit 62 | العلاقات والتواصل | Relationships and communication
+
+@words W1 | سوء الفهم | Misunderstandings
+el malentendido | سوء الفهم | misunderstanding | Todo fue un malentendido. | كان كل شيء سوء فهم. | It was all a misunderstanding. | 🤷
+la insinuación | التلميح | hint, insinuation | No me gustó su insinuación. | لم يعجبني تلميحه. | I didn't like his insinuation. | 🎯
+la discreción | الكتمان، التحفّظ | discretion | Te pido discreción absoluta. | أطلب منك كتمانًا تامًا. | I ask you for complete discretion. | 🤐
+la franqueza | الصراحة | frankness | Te agradezco la franqueza. | أشكرك على صراحتك. | I appreciate your frankness. | 🗣️
+el chisme | القيل والقال، النميمة | piece of gossip | Ese chisme no es verdad. | تلك النميمة ليست صحيحة. | That bit of gossip isn't true. | 🤫
+desahogarse | يفضفض | to get things off one's chest | A veces hace falta desahogarse. | أحيانًا يحتاج المرء أن يفضفض. | Sometimes you need to get things off your chest. | 😮‍💨
+sincerarse | يفتح قلبه بصدق | to open up | Decidió sincerarse con su hermana. | قرر أن يفتح قلبه لأخته. | He decided to open up to his sister. | 💬
+guardar silencio | يلزم الصمت | to keep silent | Prefirió guardar silencio. | فضّل أن يلزم الصمت. | He preferred to keep silent. | 🔇
+malinterpretar | يسيء الفهم | to misinterpret | Es fácil malinterpretar un mensaje. | من السهل إساءة فهم رسالة. | It's easy to misinterpret a message. | 📱
+hiriente | جارح | hurtful | Fue un comentario hiriente. | كان تعليقًا جارحًا. | It was a hurtful remark. | 💔
+susceptible | سريع التأثّر، حسّاس | touchy | No seas tan susceptible. | لا تكن حساسًا إلى هذا الحد. | Don't be so touchy. | 🌵
+distante | متباعد، فاتر | distant | Lo noto distante desde el lunes. | ألاحظ أنه فاتر منذ الاثنين. | He's seemed distant since Monday. | 🧊
+* {Malinterpretaste} mis palabras. | أسأت فهم كلماتي. | You misinterpreted my words.
+* Me {desahogué} con mi mejor amiga. | فضفضت لأفضل صديقاتي. | I poured my heart out to my best friend.
+* Todos {guardaron} silencio unos segundos. | لزم الجميع الصمت بضع ثوانٍ. | Everyone kept silent for a few seconds.
+* Le falta {discreción}: se lo cuenta todo a todos. | ينقصه الكتمان: يحكي كل شيء للجميع. | He lacks discretion: he tells everyone everything.
+* A mi vecino le encantan los {chismes}. | جاري يعشق القيل والقال. | My neighbour loves gossip.
+* Dijo cosas {hirientes} y luego se arrepintió. | قال أشياء جارحة ثم ندم. | He said hurtful things and then regretted it.
+
+@lesson S1 | Aclarar un malentendido | نوضّح سوء فهم | Clearing up a misunderstanding
+intro | حين يسوء الفهم: نسأل بهدوء، ونوضّح ما قصدناه، ونعتذر دون أن نلوم الآخر. | When things go wrong: ask calmly, explain what you meant and apologise without blaming the other person.
+sum | Creo que ha habido un malentendido. / Lo que quería decir es que… / No era mi intención. | Creo que ha habido un malentendido. / Lo que quería decir es que… / No era mi intención.
+# Preguntar y explicar | نسأل ونوضّح | Asking and explaining
+rule | نبدأ بهدوء: Creo que ha habido un malentendido. ¿Te ha molestado algo? | Start calmly: Creo que ha habido un malentendido. ¿Te ha molestado algo?
+rule | نوضّح القصد: Lo que quería decir es que… No me refería a ti. | Explain your meaning: Lo que quería decir es que… No me refería a ti.
+rule | نتأكد: ¿Quieres decir que…? Si te he entendido bien… | Check: ¿Quieres decir que…? Si te he entendido bien…
+- referirse a | يقصد، يشير إلى | to refer to, to mean
+- lo que quería decir | ما أردت قوله | what I meant
+- sentarle mal a alguien | يزعجه، يضايقه | to upset someone
+- sacar de contexto | يخرجه من سياقه | to take out of context
+- ¿a qué viene eso? | ما مناسبة هذا الكلام؟ | where's that coming from?
+> No me refería a tu trabajo, sino al mío. | لم أكن أقصد عملك بل عملي. | I didn't mean your work, I meant mine.
+> Me parece que te sentó mal lo que dije ayer. | يبدو لي أن ما قلته أمس ضايقك. | I think what I said yesterday upset you.
+? No me refería ___ ti. | a / de / con | referirse a. | referirse a.
+? Creo que ha ___ un malentendido. | habido / estado / sido | الفعل haber للوجود: ha habido. | haber for existence: ha habido.
+? ___ que quería decir es que te necesito. | Lo / El / La | ما أردت قوله: lo que. | What I meant: lo que.
+? A Laila le ___ mal tu broma. | sentó / sintió / se sentó | sentarle mal a alguien. | sentarle mal a alguien.
+? Has sacado mis palabras ___ contexto. | de / en / por | العبارة: sacar de contexto. | The phrase: sacar de contexto.
+? Si te he entendido ___, no vienes. | bien / bueno / buen | مع الفعل ظرف: bien. | With a verb, an adverb: bien.
+# Disculparse y arreglarlo | نعتذر ونصلح الأمر | Apologising and mending it
+rule | الاعتذار: No era mi intención molestarte. Siento haberte hablado así. | Apologise: No era mi intención molestarte. Siento haberte hablado así.
+rule | قبول الاعتذار: No te preocupes, no tiene importancia. Olvidémoslo. | Accepting it: No te preocupes, no tiene importancia. Olvidémoslo.
+rule | «أنا» لا «أنت»: Me dolió que no me avisaras أفضل من Nunca avisas. | “I”, not “you”: Me dolió que no me avisaras is better than Nunca avisas.
+- sin querer | دون قصد | unintentionally
+- hacer las paces | يتصالح | to make up
+- borrón y cuenta nueva | نطوي الصفحة ونبدأ من جديد | a clean slate
+- darle vueltas a algo | يفكر في الأمر كثيرًا | to keep turning something over
+> Perdona, te hablé mal sin querer: estaba agotada. | عذرًا، كلمتك بقسوة دون قصد: كنت مرهقة. | Sorry, I was rude without meaning to: I was exhausted.
+> Venga, hagamos las paces: borrón y cuenta nueva. | هيا نتصالح: نطوي الصفحة ونبدأ من جديد. | Come on, let's make up: a clean slate.
+? No era mi ___ hacerte daño. | intención / atención / intensidad | قصدي: mi intención. | What I meant: mi intención.
+? Siento ___ contestado así. | haberte / te he / habiéndote | sentir + مصدر للفاعل نفسه. | sentir + infinitive, same subject.
+? Me dolió que no me ___. | avisaras / avisaste / avisarás | me dolió que + subjuntivo. | me dolió que + subjuntivo.
+? Lo hice sin ___, te lo prometo. | querer / quiero / queriendo | sin + مصدر. | sin + infinitive.
+? Discutieron, pero ya han hecho las ___. | paces / vueltas / cuentas | يتصالح: hacer las paces. | To make up: hacer las paces.
+? No le des más ___: ya está olvidado. | vueltas / paces / cuentas | العبارة: darle vueltas a algo. | The phrase: darle vueltas a algo.
+
+@words W2 | عبارات من الجسم | Idioms of the body
+meter la pata | يرتكب حماقة، يخطئ | to put one's foot in it | Tengo miedo de meter la pata. | أخاف أن أخطئ خطأ محرجًا. | I'm afraid of putting my foot in it. | 🦶
+tomar el pelo | يمازح، يخدع مازحًا | to pull someone's leg | ¿Me quieres tomar el pelo? | هل تريد أن تمزح معي؟ | Are you trying to pull my leg? | 😜
+dar la espalda | يدير ظهره، يتخلى عن | to turn one's back on | No puedes dar la espalda a tu familia. | لا يمكنك أن تتخلى عن عائلتك. | You can't turn your back on your family. | 🔙
+hablar por los codos | يثرثر كثيرًا | to talk non-stop | Le gusta hablar por los codos. | يحب الثرثرة بلا توقف. | He likes to talk non-stop. | 💬
+hacer la vista gorda | يغضّ الطرف | to turn a blind eye | El jefe suele hacer la vista gorda. | اعتاد المدير أن يغض الطرف. | The boss usually turns a blind eye. | 🙈
+dar la cara | يتحمّل المسؤولية ويواجه | to face up to things | Si te equivocas, tienes que dar la cara. | إن أخطأت فعليك أن تواجه. | If you make a mistake, you have to face up to it. | 🧍
+no pegar ojo | لا يغمض له جفن | not to sleep a wink | Es horrible no pegar ojo en toda la noche. | من الفظيع ألا يغمض لك جفن طوال الليل. | It's awful not to sleep a wink all night. | 🥱
+ser uña y carne | لا يفترقان، صديقان حميمان | to be inseparable | Pasaron de no hablarse a ser uña y carne. | انتقلا من القطيعة إلى صداقة لا تنفصل. | They went from not speaking to being inseparable. | 👯
+costar un riñón | يكلّف ثروة | to cost a fortune | Ese viaje va a costar un riñón. | ستكلف تلك الرحلة ثروة. | That trip is going to cost a fortune. | 💰
+de pies a cabeza | من الرأس إلى القدم | from head to toe | Se mojó de pies a cabeza. | ابتلّ من رأسه إلى قدميه. | He got soaked from head to toe. | 🌧️
+a ojo | بالتقدير، تقريبًا | by eye, roughly | Mi abuela cocina a ojo. | جدتي تطبخ بالتقدير. | My grandmother cooks by eye. | 👁️
+codo con codo | جنبًا إلى جنب | side by side | Trabajamos codo con codo. | عملنا جنبًا إلى جنب. | We worked side by side. | 💪
+* {Metí} la pata al preguntar por su antiguo marido. | أخطأت حين سألت عن زوجها السابق. | I put my foot in it by asking about her ex-husband.
+* Anoche no {pegué} ojo por el calor. | لم يغمض لي جفن البارحة من الحر. | I didn't sleep a wink last night because of the heat.
+* No te enfades, te está {tomando} el pelo. | لا تغضب، إنه يمازحك. | Don't be cross, he's pulling your leg.
+* Mis hermanas son {uña} y carne. | أختاي لا تفترقان. | My sisters are inseparable.
+* Habla por los {codos}, pero es muy simpático. | يثرثر كثيرًا لكنه لطيف جدًا. | He talks non-stop, but he's very nice.
+* Nadie quiso dar la {cara} por el error. | لم يرد أحد أن يتحمل مسؤولية الخطأ. | Nobody would take responsibility for the mistake.
+
+@lesson G1 | Contar con, dar con, tratarse de | الحرف يغيّر معنى الفعل | The preposition changes the verb
+intro | contar يحكي، لكن contar con يعتمد على. حرف صغير بعد الفعل يصنع فعلًا جديدًا. | contar is to tell, but contar con is to rely on. A small word after the verb makes a new verb.
+sum | contar con يعتمد على، dar con يعثر على، tratar de يحاول، tratarse de الأمر يتعلق بـ، pensar en يفكر في. | contar con: rely on; dar con: find; tratar de: try to; tratarse de: be about; pensar en: think about.
+# Contar, dar, quedar | ثلاثة أفعال كثيرة المعاني | Three verbs, many meanings
+rule | contar algo = يحكي. contar con = يعتمد على: Cuenta conmigo. | contar algo = to tell. contar con = to rely on: Cuenta conmigo.
+rule | dar con = يعثر على: Por fin di con la respuesta. dar a = يطل على: El balcón da al mar. | dar con = to hit upon: Por fin di con la respuesta. dar a = to overlook: El balcón da al mar.
+rule | quedar en = يتفق على: Quedamos en vernos. quedar con = يتواعد مع: Quedé con Nora. | quedar en = to agree to: Quedamos en vernos. quedar con = to meet up with: Quedé con Nora.
+- contar con alguien | يعتمد على أحد | to rely on someone
+- dar con la solución | يعثر على الحل | to find the solution
+- dar a la calle | يطل على الشارع | to look onto the street
+- quedar en algo | يتفق على شيء | to agree on something
+> Sabes que puedes contar con nosotros para lo que sea. | تعرف أنك تستطيع الاعتماد علينا في أي شيء. | You know you can count on us for anything.
+> Quedamos en que él llamaría primero. | اتفقنا على أن يتصل هو أولًا. | We agreed that he would call first.
+? No te preocupes, cuenta ___: te ayudaré. | conmigo / a mí / de mí | contar con + mí = conmigo. | contar con + mí = conmigo.
+? Después de una hora, dimos ___ la casa. | con / a / en | يعثر على: dar con. | To find: dar con.
+? Mi ventana da ___ un patio muy tranquilo. | a / con / de | يطل على: dar a. | To look onto: dar a.
+? Quedamos ___ repartir los gastos. | en / con / a | يتفق على: quedar en. | To agree to: quedar en.
+? He quedado ___ mis primos a las ocho. | con / en / de | يتواعد مع: quedar con. | To meet up with: quedar con.
+? El hotel cuenta ___ piscina y gimnasio. | con / de / en | هنا contar con = فيه، لديه. | Here contar con = to have.
+# Tratar de, pensar en, acabar por | يحاول، يفكر، ينتهي به | Trying, thinking, ending up
+rule | tratar de + مصدر = يحاول. tratarse de = الأمر يتعلق بـ، بلا فاعل: Se trata de tu futuro. | tratar de + infinitive = to try. tratarse de = to be a matter of, no subject: Se trata de tu futuro.
+rule | pensar en = يفكر في. pensar de = رأيه في: ¿Qué piensas de Leo? | pensar en = to think about. pensar de = to have an opinion of: ¿Qué piensas de Leo?
+rule | acabar por + مصدر = ينتهي به الأمر: Acabó por confesar. | acabar por + infinitive = to end up …ing: Acabó por confesar.
+- fijarse en | ينتبه إلى | to notice
+- darse cuenta de | يدرك | to realise
+- renunciar a | يتخلى عن | to give up
+- depender de | يعتمد على، يتوقف على | to depend on
+> No se trata de tener razón, sino de entendernos. | ليس الأمر أن نكون على حق، بل أن نتفاهم. | It's not about being right, but about understanding each other.
+> Me fijé en que hablaba más bajo que de costumbre. | انتبهت إلى أنه يتكلم أخفض من عادته. | I noticed he was speaking more quietly than usual.
+? No es grave: se trata ___ un pequeño error. | de / en / con | tratarse de. | tratarse de.
+? Pienso mucho ___ mis abuelos. | en / de / a | يفكر في: pensar en. | To think about: pensar en.
+? Dime tu opinión sincera: ¿qué piensas ___ mi novela? | de / en / a | رأي: pensar de. | An opinion: pensar de.
+? ¿Te has fijado ___ su nuevo peinado? | en / de / a | fijarse en. | fijarse en.
+? Tras mucho dudar, acabó ___ aceptar. | por / para / a | acabar por + مصدر. | acabar por + infinitive.
+? Trató ___ explicarse, pero nadie lo escuchó. | de / a / con | يحاول: tratar de. | To try: tratar de.
+
+@lesson G2 | Ser listo, estar listo | صفات تتغيّر مع ser وestar | Adjectives that switch with ser and estar
+intro | es listo ذكي، está listo جاهز. صفات كثيرة تغيّر معناها بحسب الفعل، ومعها عبارات يومية. | es listo is clever, está listo is ready. Many adjectives change meaning with the verb; plus some everyday idioms.
+sum | ser rico غني، estar rico لذيذ. ser aburrido ممل، estar aburrido يشعر بالملل. estar en las nubes شارد. | ser rico: wealthy; estar rico: tasty. ser aburrido: boring; estar aburrido: bored. estar en las nubes: daydreaming.
+# Dos verbos, dos sentidos | فعلان ومعنيان | Two verbs, two meanings
+rule | ser listo ذكي، estar listo جاهز. ser rico غني، estar rico لذيذ. | ser listo clever, estar listo ready. ser rico wealthy, estar rico tasty.
+rule | ser malo شرير أو رديء، estar malo مريض أو فاسد. ser verde أخضر، estar verde غير ناضج. | ser malo bad, estar malo ill or gone off. ser verde green, estar verde unripe.
+rule | ser atento لطيف، estar atento منتبه. ser vivo ذكي وحيوي، estar vivo على قيد الحياة. | ser atento thoughtful, estar atento paying attention. ser vivo sharp, estar vivo alive.
+- La sopa está rica. | الحساء لذيذ. | The soup is tasty.
+- El plátano está verde. | الموزة غير ناضجة. | The banana isn't ripe.
+- La leche está mala. | الحليب فاسد. | The milk has gone off.
+- Es un chico muy despierto. | إنه فتى فطن جدًا. | He's a very bright boy.
+- Ya estoy despierto. | أنا مستيقظ الآن. | I'm awake now.
+> Es muy atento: siempre pregunta por mi familia. | هو لطيف جدًا: يسأل دائمًا عن عائلتي. | He's very thoughtful: he always asks after my family.
+> Estad atentos, que lo explico una sola vez. | انتبهوا، سأشرح مرة واحدة فقط. | Pay attention, I'm only explaining it once.
+? ¿Nos vamos? – Un minuto, aún no ___ lista. | estoy / soy / tengo | جاهزة: estar lista. | Ready: estar lista.
+? Resuelve todo en un segundo: ___ muy lista. | es / está / tiene | ذكية: ser lista. | Clever: ser lista.
+? No comas ese tomate, todavía ___ verde. | está / es / hay | غير ناضج: estar verde. | Unripe: estar verde.
+? ¡Qué bien cocinas! El arroz ___ riquísimo. | está / es / hace | لذيذ: estar rico. | Tasty: estar rico.
+? Omar no viene: ___ malo, tiene fiebre. | está / es / tiene | مريض: estar malo. | Ill: estar malo.
+? No tengo nada que hacer: ___ aburrida. | estoy / soy / tengo | أشعر بالملل: estar aburrida. | Bored: estar aburrida.
+# Modismos con ser y estar | عبارات مع ser وestar | Idioms with ser and estar
+rule | ser pan comido = سهل جدًا. ser un cero a la izquierda = لا أهمية له. | ser pan comido = a piece of cake. ser un cero a la izquierda = to count for nothing.
+rule | estar en las nubes = شارد. estar por las nubes = غالٍ جدًا. | estar en las nubes = to be miles away. estar por las nubes = to be sky-high (prices).
+rule | estar entre la espada y la pared = بين نارين. estar de broma = يمزح. | estar entre la espada y la pared = between a rock and a hard place. estar de broma = to be joking.
+- ser pan comido | سهل جدًا | to be a piece of cake
+- estar en las nubes | شارد الذهن | to be daydreaming
+- estar por las nubes | سعره مرتفع جدًا | to be sky-high
+- estar de broma | يمزح | to be joking
+> Perdona, ¿qué decías? Estaba en las nubes. | عذرًا، ماذا كنت تقول؟ كنت شاردًا. | Sorry, what were you saying? I was miles away.
+> Para ella, hablar en público es pan comido. | الكلام أمام الناس سهل جدًا بالنسبة إليها. | For her, speaking in public is a piece of cake.
+? Este ejercicio es pan ___: lo hice en un minuto. | comido / comida / comiendo | العبارة: ser pan comido. | The phrase: ser pan comido.
+? El aceite está ___ las nubes: doce euros el litro. | por / en / a | غالٍ: por las nubes. | Expensive: por las nubes.
+? No escucha la clase: está ___ las nubes. | en / por / de | شارد: en las nubes. | Daydreaming: en las nubes.
+? ¿Cien euros por un café? ¡Estás de ___! | broma / prisa / vuelta | يمزح: estar de broma. | Joking: estar de broma.
+? Nadie me pide opinión: soy un cero a la ___. | izquierda / derecha / espalda | العبارة: un cero a la izquierda. | The phrase: un cero a la izquierda.
+? Si hablo, malo; si callo, peor: estoy entre la ___ y la pared. | espada / espalda / esponja | العبارة: entre la espada y la pared. | The phrase: entre la espada y la pared.
+
+@lesson R1 | El punto final | النقطة في آخر السطر | The full stop
+intro | كلمة إسبانية من أربعة أحرف ونقطة في آخرها كادتا تفسدان صداقة. مقال قصير عن الرسائل المكتوبة. | A four-letter word with a full stop nearly ruined a friendship. A short article about written messages.
+sum | قرأنا كيف نملأ نحن الفراغ حين تغيب نبرة الصوت. | We read how we fill the gap ourselves when the tone of voice is missing.
+# Vale. | حسنًا. | OK.
+rule | كلمة Vale تعني «حسنًا» في إسبانيا، وفي أمريكا اللاتينية يقال غالبًا Está bien أو Dale أو Ok. | Vale means “OK” in Spain; in Latin America people often say Está bien, Dale or Ok.
+- el punto | النقطة | full stop
+- el tono | النبرة | tone
+- enfadado | غاضب | angry
+- a propósito | عن قصد | on purpose
+> Marta escribió a Rana tres párrafos llenos de planes para el verano. | كتبت مارتا إلى رنا ثلاث فقرات مليئة بخطط للصيف. | Marta wrote Rana three paragraphs full of plans for the summer.
+> Rana contestó: «Vale.». Una palabra y un punto. | أجابت رنا: «حسنًا.». كلمة ونقطة. | Rana answered: “OK.” One word and a full stop.
+> Marta leyó ese punto cien veces: le pareció frío, casi un portazo. | قرأت مارتا تلك النقطة مئة مرة: بدت لها باردة، كأنها صفق باب. | Marta read that full stop a hundred times: it seemed cold, almost a slammed door.
+> Dejó de escribirle y esperó una disculpa que no llegaba. | توقفت عن الكتابة إليها وانتظرت اعتذارًا لم يصل. | She stopped writing to her and waited for an apology that didn't come.
+> Cuatro días después, Rana la llamó: había contestado desde un autobús, con una sola mano. | بعد أربعة أيام اتصلت رنا: كانت قد أجابت من حافلة، بيد واحدة. | Four days later Rana rang: she had answered from a bus, with one hand.
+> «El teléfono pone el punto solo», dijo. Rieron, pero Marta sigue mirando los puntos. | قالت: «الهاتف يضع النقطة وحده». ضحكتا، لكن مارتا ما زالت تنظر إلى النقاط. | “The phone adds it itself,” she said. They laughed, but Marta still looks at full stops.
+? El mensaje de Marta era ___. | largo / muy corto / anónimo | tres párrafos. | tres párrafos.
+? A Marta le molestó ___. | el tono de la respuesta / el precio del viaje / una llamada | le pareció frío. | le pareció frío.
+? Al leer la respuesta, Marta ___. | dejó de escribir / llamó enseguida / pidió perdón | dejó de escribirle. | dejó de escribirle.
+? Rana escribió poco porque ___. | iba en autobús / estaba enfadada / no quería viajar | desde un autobús. | desde un autobús.
+? ¿Quién puso el punto? ___. | El teléfono / Marta / Un amigo | el teléfono pone el punto solo. | el teléfono pone el punto solo.
+? El texto muestra que por escrito es fácil ___. | malinterpretar / viajar / llamar | falta el tono de voz. | The tone of voice is missing.
+# Mensajes sin voz | رسائل بلا صوت | Messages without a voice
+rule | dejar de + مصدر = يتوقف عن: Dejó de escribirle. | dejar de + infinitive = to stop …ing: Dejó de escribirle.
+rule | seguir + gerundio = ما زال: Sigue mirando los puntos. | seguir + gerundio = still: Sigue mirando los puntos.
+rule | por escrito = كتابةً. en persona = وجهًا لوجه. de viva voz = شفهيًا. | por escrito = in writing. en persona = face to face. de viva voz = by word of mouth.
+- por escrito | كتابةً | in writing
+- en persona | شخصيًا | in person
+- lleno de | مليء بـ | full of
+- pedir disculpas | يعتذر | to apologise
+> Las cosas importantes se dicen en persona. | الأمور المهمة تُقال وجهًا لوجه. | Important things are said face to face.
+> Quiero verlo por escrito, por favor. | أريد أن أراه مكتوبًا من فضلك. | I want to see it in writing, please.
+? Dejó ___ hablarme sin explicar por qué. | de / a / en | dejar de + مصدر. | dejar de + infinitive.
+? La carta estaba llena ___ errores. | de / con / en | lleno de. | lleno de.
+? Necesito el contrato ___ escrito. | por / en / de | العبارة: por escrito. | The phrase: por escrito.
+? Al día siguiente me ___ disculpas. | pidió / preguntó / puso | العبارة: pedir disculpas. | The phrase: pedir disculpas.
+? Prefiero decírselo en ___, no por teléfono. | persona / personal / gente | وجهًا لوجه: en persona. | Face to face: en persona.
+? No fue un accidente: lo hizo a ___. | propósito / propuesta / proposición | عن قصد: a propósito. | On purpose: a propósito.
+
+@lesson Q1 | Repaso: unidad 62 | مراجعة الوحدة 62 | Review: unit 62
+intro | مراجعة التواصل وعبارات الجسم والأفعال مع حروفها. | Review of communication, body idioms and verbs with their prepositions.
+sum | راجعنا الوحدة 62. التالي: الكتابة والأسلوب. | Unit 62 reviewed. Next: writing and style.
+words
+# Entenderse | نتفاهم | Understanding each other
+rule | contar con يعتمد على. dar con يعثر على. ser listo ذكي، estar listo جاهز. | contar con rely on. dar con find. ser listo clever, estar listo ready.
+- hablando se entiende la gente | بالكلام يتفاهم الناس | talking is how we understand each other
+- leer entre líneas | يقرأ ما بين السطور | to read between the lines
+- ir al grano | يدخل في الموضوع مباشرة | to get to the point
+- hacerse el sordo | يتظاهر بأنه لا يسمع | to pretend not to hear
+> Tengo poco tiempo, así que voy al grano. | وقتي قليل، لذلك أدخل في الموضوع مباشرة. | I don't have much time, so I'll get to the point.
+> No lo dijo claramente, pero supe leer entre líneas. | لم يقلها بوضوح لكنني عرفت أن أقرأ ما بين السطور. | He didn't say it clearly, but I could read between the lines.
+? No me des la ___ ahora: te necesito. | espalda / cara / vista | يتخلى عن: dar la espalda. | To abandon: dar la espalda.
+? Le pregunté por su marido y están divorciados: ¡qué manera de ___ la pata! | meter / dar / echar | خطأ محرج: meter la pata. | An awkward mistake: meter la pata.
+? Siempre está ahí: puedes contar ___ ella. | con / a / de | contar con. | contar con.
+? Tenemos cinco minutos; ve al ___, por favor. | grano / pelo / ojo | العبارة: ir al grano. | The phrase: ir al grano.
+? La comida ya ___ lista: ¡a la mesa! | está / es / hay | جاهزة: estar lista. | Ready: estar lista.
+? Yo no quería ofenderte: todo es un ___. | malentendido / secreto / chisme | سوء فهم: malentendido. | A misunderstanding: malentendido.
+? El guardia vio el coche mal aparcado, pero hizo la vista ___. | gorda / larga / corta | يغض الطرف: hacer la vista gorda. | To turn a blind eye: hacer la vista gorda.
+? No se trata ___ dinero, sino de respeto. | de / con / en | tratarse de. | tratarse de.

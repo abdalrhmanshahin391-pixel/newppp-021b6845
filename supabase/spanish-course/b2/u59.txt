@@ -1,0 +1,209 @@
+@unit 59 | الصحة والأخلاق | Health and ethics
+
+@words W1 | الأخلاق الطبية | Medical ethics
+la bioética | الأخلاقيات الحيوية | bioethics | La bioética no da respuestas fáciles. | الأخلاقيات الحيوية لا تعطي أجوبة سهلة. | Bioethics doesn't give easy answers. | 🧬
+el consentimiento | الموافقة | consent | Sin su consentimiento no pueden operarlo. | لا يستطيعون إجراء العملية له دون موافقته. | They can't operate on him without his consent. | ✍️
+el secreto profesional | السرّ المهني | professional confidentiality | El secreto profesional protege al enfermo. | يحمي السر المهني المريض. | Professional confidentiality protects the patient. | 🤐
+el donante | المتبرّع | donor | Buscan un donante de sangre compatible. | يبحثون عن متبرع بالدم مناسب. | They're looking for a compatible blood donor. | 🩸
+el trasplante | زراعة عضو | transplant | El trasplante de riñón duró seis horas. | استغرقت زراعة الكلية ست ساعات. | The kidney transplant took six hours. | 🏥
+el ensayo clínico | التجربة السريرية | clinical trial | Participa en un ensayo clínico. | يشارك في تجربة سريرية. | He's taking part in a clinical trial. | 🧪
+el dilema | المعضلة | dilemma | Es un dilema para toda la familia. | إنها معضلة للعائلة كلها. | It's a dilemma for the whole family. | ⚖️
+el pronóstico | توقّع سير المرض | prognosis | El pronóstico es bueno. | التوقعات الطبية جيدة. | The prognosis is good. | 📋
+padecer | يعاني (مرضًا) | to suffer from | Es duro padecer una enfermedad rara. | من القاسي أن يعاني المرء مرضًا نادرًا. | It's hard to suffer from a rare disease. | 🤕
+prolongar | يطيل | to prolong | No quiere prolongar el tratamiento. | لا يريد أن يطيل العلاج. | He doesn't want to prolong the treatment. | ⏳
+incurable | غير قابل للشفاء | incurable | Hoy esa enfermedad ya no es incurable. | لم يعد ذلك المرض اليوم بلا شفاء. | Today that disease is no longer incurable. | 💊
+hereditario | وراثي | hereditary | Es un problema hereditario del corazón. | إنها مشكلة وراثية في القلب. | It's a hereditary heart problem. | 🧫
+* {Padece} asma desde los cinco años. | يعاني الربو منذ الخامسة. | He's had asthma since he was five.
+* El hospital tiene un comité de {bioética}. | في المستشفى لجنة أخلاقيات. | The hospital has a bioethics committee.
+* Los {donantes} siguen siendo pocos. | ما زال المتبرعون قليلين. | Donors are still few.
+* Firmó el {consentimiento} antes de la operación. | وقّع الموافقة قبل العملية. | He signed the consent form before the operation.
+* La calvicie puede ser {hereditaria}. | قد يكون الصلع وراثيًا. | Baldness can be hereditary.
+* Ese medicamento {prolonga} la vida varios años. | يطيل ذلك الدواء الحياة عدة سنوات. | That medicine prolongs life by several years.
+
+@lesson S1 | Matizar una opinión | نوضّح رأينا بدقّة | Giving a nuanced opinion
+intro | في المواضيع الصعبة لا يكفي نعم أو لا: نقول «يتوقف على»، و«من جهة… ومن جهة»، ونعترف بما لا نعرفه. | On hard topics yes or no isn't enough: we say “it depends”, “on the one hand… on the other”, and admit what we don't know.
+sum | Depende de… / Por un lado… por otro… / Hasta cierto punto… / No lo tengo del todo claro. | Depende de… / Por un lado… por otro… / Hasta cierto punto… / No lo tengo del todo claro.
+# Depende: dos caras | يتوقف على: وجهان | It depends: two sides
+rule | Depende de + اسم: Depende de la edad. Depende de si… : Depende de si hay dolor. | Depende de + noun: Depende de la edad. Depende de si…: Depende de si hay dolor.
+rule | وجهان: Por un lado, salva vidas; por otro, es muy caro. | Two sides: Por un lado, salva vidas; por otro, es muy caro.
+rule | موافقة جزئية: Hasta cierto punto tienes razón. | Partial agreement: Hasta cierto punto tienes razón.
+- depende de si | يتوقف على ما إذا | it depends on whether
+- por un lado | من جهة | on the one hand
+- hasta cierto punto | إلى حد ما | up to a point
+- salvo en casos graves | إلا في الحالات الخطيرة | except in serious cases
+- a primera vista | للوهلة الأولى | at first sight
+> A primera vista parece justo, pero depende de quién decida. | للوهلة الأولى يبدو عادلًا، لكن الأمر يتوقف على من يقرر. | At first sight it seems fair, but it depends on who decides.
+> Por un lado, el paciente quiere saber; por otro, tiene miedo. | من جهة يريد المريض أن يعرف، ومن جهة أخرى هو خائف. | On the one hand the patient wants to know; on the other, they're afraid.
+? Depende ___ la edad del paciente. | de / en / a | الفعل: depender de. | The verb: depender de.
+? Depende de ___ hay camas libres o no. | si / que / cual | سؤال نعم أو لا: depende de si. | A yes/no question: depende de si.
+? Por un ___, es rápido; por otro, es caro. | lado / punto / caso | العبارة: por un lado… por otro. | The phrase: por un lado… por otro.
+? Hasta cierto ___, estoy de acuerdo contigo. | punto / lado / modo | العبارة: hasta cierto punto. | The phrase: hasta cierto punto.
+? A primera ___ parece fácil, pero no lo es. | vista / cara / hora | للوهلة الأولى: a primera vista. | At first sight: a primera vista.
+? Nadie puede entrar, ___ en casos graves. | salvo / según / mediante | استثناء: salvo. | An exception: salvo.
+# Reconocer dudas y límites | نعترف بالشك والحدود | Admitting doubts and limits
+rule | شك: No lo tengo del todo claro. No sabría decirte. | Doubt: No lo tengo del todo claro. No sabría decirte.
+rule | تخفيف: Yo no diría que sea injusto, sino que es incompleto. | Softening: Yo no diría que sea injusto, sino que es incompleto.
+rule | احترام: Respeto tu decisión, aunque yo haría otra cosa. | Respect: Respeto tu decisión, aunque yo haría otra cosa.
+- no del todo | ليس تمامًا | not entirely
+- no sabría decirte | لا أستطيع أن أجزم لك | I couldn't tell you
+- ponerse en el lugar de | يضع نفسه مكان | to put oneself in someone's place
+- dicho esto | ومع ذلك أقول | that said
+> No lo tengo del todo claro: necesito más información. | الأمر ليس واضحًا لي تمامًا: أحتاج معلومات أكثر. | I'm not entirely sure: I need more information.
+> Yo no diría que sea un error, sino una decisión difícil. | لا أقول إنه خطأ، بل قرار صعب. | I wouldn't say it's a mistake, but a hard decision.
+? No lo tengo del ___ claro. | todo / nada / mucho | العبارة: del todo. | The phrase: del todo.
+? Yo no diría que ___ egoísta. | sea / ser / siendo | رأي منفي: subjuntivo. | A negated opinion: subjuntivo.
+? No es una regla, ___ un consejo. | sino / pero / si no | تصحيح بعد نفي: sino. | A correction after a negative: sino.
+? Ponte ___ lugar del enfermo. | en el / al / por el | العبارة: ponerse en el lugar de. | The phrase: ponerse en el lugar de.
+? ¿Es grave? No ___ decirte: no soy médico. | sabría / sepa / saber | تلطيف: condicional. | Softening: condicional.
+? El plan es bueno. Dicho ___, faltan médicos. | esto / este / esta | العبارة ثابتة: dicho esto. | A fixed phrase: dicho esto.
+
+@words W2 | الرعاية والشيخوخة | Care and ageing
+la vejez | الشيخوخة | old age | La vejez no es una enfermedad. | الشيخوخة ليست مرضًا. | Old age isn't an illness. | 👵
+el envejecimiento | تقدّم العمر | ageing | El envejecimiento de la población preocupa. | يثير تقدّم أعمار السكان القلق. | The ageing of the population is a concern. | 🕰️
+la residencia de mayores | دار المسنّين | care home | Trabaja en una residencia de mayores. | تعمل في دار للمسنين. | She works in a care home. | 🏡
+el cuidador | مقدّم الرعاية | carer | El cuidador también necesita descansar. | مقدّم الرعاية يحتاج الراحة أيضًا. | The carer needs rest too. | 🧑‍🦽
+la dependencia | الاعتماد على الغير | dependency | La ley de dependencia ayuda a las familias. | يساعد قانون رعاية غير القادرين العائلات. | The dependency law helps families. | 🩼
+los cuidados paliativos | الرعاية التلطيفية | palliative care | Los cuidados paliativos alivian el dolor. | تخفف الرعاية التلطيفية الألم. | Palliative care relieves pain. | 🕊️
+la dignidad | الكرامة | dignity | Quiere vivir su vejez con dignidad. | يريد أن يعيش شيخوخته بكرامة. | He wants to live his old age with dignity. | 🌟
+la demencia | الخرف | dementia | Mi tía cuida a un señor con demencia. | تعتني عمتي برجل مصاب بالخرف. | My aunt looks after a man with dementia. | 🧠
+velar por | يسهر على | to watch over, to safeguard | Su trabajo es velar por los enfermos. | عملها أن تسهر على المرضى. | Her job is to watch over the sick. | 🕯️
+valerse por sí mismo | يعتمد على نفسه | to manage on one's own | El abuelo quiere valerse por sí mismo. | يريد الجد أن يعتمد على نفسه. | Grandfather wants to manage on his own. | 🚶
+lúcido | صافي الذهن | lucid, clear-headed | A los noventa años sigue lúcido. | ما زال صافي الذهن في التسعين. | At ninety he's still clear-headed. | 💡
+frágil | هشّ، ضعيف | frail | Está más frágil desde la caída. | صار أضعف منذ وقوعه. | He's been frailer since the fall. | 🥚
+* Mi abuela tiene cien años y está muy {lúcida}. | عمر جدتي مئة عام وهي صافية الذهن جدًا. | My grandmother is a hundred and very clear-headed.
+* Las {cuidadoras} piden mejores horarios. | تطالب مقدّمات الرعاية بدوام أفضل. | The carers are asking for better hours.
+* Ya no puede {valerse} por sí misma. | لم تعد قادرة على الاعتماد على نفسها. | She can no longer manage on her own.
+* La enfermera {veló} por él toda la noche. | سهرت عليه الممرضة طوال الليل. | The nurse watched over him all night.
+* Hay que tratar a todos con {dignidad}. | يجب معاملة الجميع بكرامة. | Everyone must be treated with dignity.
+* El {envejecimiento} empieza antes de lo que creemos. | يبدأ التقدم في العمر أبكر مما نظن. | Ageing starts earlier than we think.
+
+@lesson G1 | Se me cayó: los valores de se | معاني se | Se me cayó: the uses of se
+intro | ضمير صغير بمعانٍ كثيرة: se me cayó (دون قصد)، se vive bien (الناس)، se lava (نفسه). | A small pronoun with many meanings: se me cayó (by accident), se vive bien (people in general), se lava (himself).
+sum | se + me / te / le + فعل = حدث دون قصد. se + مفرد = الناس. irse، dormirse، comerse: يتغير المعنى. | se + me / te / le + verb = an accident. se + singular = people. irse, dormirse, comerse: the meaning shifts.
+# Se me cayó: sin querer | دون قصد | By accident
+rule | الحدث غير مقصود: Se me cayó el vaso = وقع مني الكأس. | The event is unintended: Se me cayó el vaso = I dropped the glass (by accident).
+rule | الفعل يطابق الشيء: Se me cayó la taza. Se me cayeron las tazas. | The verb agrees with the thing: Se me cayó la taza. Se me cayeron las tazas.
+rule | الضمير يدل على الشخص: se me، se te، se le، se nos، se os، se les. | The pronoun shows the person: se me, se te, se le, se nos, se os, se les.
+- Se me olvidó la cita. | نسيت الموعد. | I forgot the appointment.
+- Se le rompieron las gafas. | انكسرت نظارته. | His glasses broke.
+- Se nos acabó el tiempo. | انتهى وقتنا. | We ran out of time.
+- Se te ha perdido algo. | ضاع منك شيء. | You've lost something.
+> A la enfermera se le cayeron las pastillas al suelo. | وقعت الحبوب من الممرضة على الأرض. | The nurse dropped the pills on the floor.
+> Perdona, se me olvidó llamarte después de la consulta. | عذرًا، نسيت أن أتصل بك بعد موعد الطبيب. | Sorry, I forgot to call you after the appointment.
+? ¡Ay! Se me ___ las llaves en el ascensor. | han caído / ha caído / he caído | llaves جمع: han caído. | llaves is plural: han caído.
+? A mi padre se ___ olvidó tomar la pastilla. | le / lo / me | a mi padre: se le. | a mi padre: se le.
+? A nosotros se nos ___ el coche en la autopista. | estropeó / estropearon / estropeamos | الفاعل el coche: مفرد. | The subject is el coche: singular.
+? No fue a propósito: el vaso se ___ cayó. | me / mí / yo | دون قصد: se me cayó. | By accident: se me cayó.
+? ¿A ti ___ ha acabado el jarabe? | se te / te se / se ti | الترتيب: se ثم te. | The order: se, then te.
+? A Nora se le ___ los nombres: tiene mala memoria. | olvidan / olvida / olvido | nombres جمع: olvidan. | nombres is plural: olvidan.
+# Otros valores de se | معانٍ أخرى | Other uses of se
+rule | الناس عمومًا: Aquí se vive bien. وللشيء: Se venden pisos. | People in general: Aquí se vive bien. With things: Se venden pisos.
+rule | مع شخص محدد فعل مفرد + a: Se atendió a los heridos. | With specific people: singular verb + a: Se atendió a los heridos.
+rule | يتغير المعنى: ir / irse، dormir / dormirse، comer / comerse (كله). | The meaning shifts: ir / irse, dormir / dormirse, comer / comerse (all of it).
+- Se durmió enseguida. | غفا على الفور. | He fell asleep at once.
+- Se comió toda la sopa. | أكل الحساء كله. | He ate up all the soup.
+- Se fue sin despedirse. | رحل دون وداع. | He left without saying goodbye.
+- No se puede fumar. | ممنوع التدخين. | You can't smoke.
+> En esta planta se cuida a los pacientes más frágiles. | في هذا الطابق يُعتنى بأضعف المرضى. | On this floor the frailest patients are cared for.
+> Me dormí en la sala de espera y perdí mi turno. | غفوت في قاعة الانتظار وفاتني دوري. | I fell asleep in the waiting room and missed my turn.
+? En este pueblo se ___ muy bien. | vive / viven / vivir | الناس عمومًا: فعل مفرد. | People in general: singular verb.
+? Se ___ enfermeros con experiencia: tres plazas. | necesitan / necesita / necesitar | الفاعل جمع: necesitan. | Plural noun: necesitan.
+? Se ___ a los heridos en el hospital más cercano. | atendió / atendieron / atender | شخص محدد مع a: مفرد. | People with a: singular verb.
+? Estaba tan cansada que ___ en el sofá a los dos minutos. | se durmió / durmió / se dormía | لحظة الغفوة: dormirse. | The moment of falling asleep: dormirse.
+? No queda nada: el niño ___ comió todo el arroz. | se / le / lo | أكله كله: comerse. | He ate all of it: comerse.
+? ¿Ya ___? ¡Pero si acabas de llegar! | te vas / vas / se va | يغادر: irse. | To leave: irse.
+
+@lesson G2 | Fue una pena que hubiera… | نعلّق على الماضي | Commenting on the past
+intro | نعطي رأينا في شيء مضى: من المؤسف أنه حدث، كان من العدل أن يحدث. أي زمن نختار؟ | We judge something in the past: it's a pity it happened, it was fair that it did. Which tense do we pick?
+sum | Es una pena que haya… / Fue una pena que hubiera… / Me alegró que viniera. | Es una pena que haya… / Fue una pena que hubiera… / Me alegró que viniera.
+# Juzgar ahora, juzgar ayer | حكم اليوم وحكم الأمس | Judging now, judging then
+rule | حكم الآن على ماضٍ: Es una pena que se haya ido. | Judging the past now: Es una pena que se haya ido.
+rule | حكم في الماضي على ما قبله: Fue una pena que se hubiera ido. | Judging then what came before: Fue una pena que se hubiera ido.
+rule | في الوقت نفسه أو بعده: Fue lógico que pidiera otra opinión. | Same time or later: Fue lógico que pidiera otra opinión.
+- es una pena que | من المؤسف أن | it's a pity that
+- fue injusto que | كان من الظلم أن | it was unfair that
+- era lógico que | كان من المنطقي أن | it was logical that
+- me alegró que | أفرحني أن | I was glad that
+> Es una lástima que no hayan encontrado un donante todavía. | من المؤسف أنهم لم يجدوا متبرعًا بعد. | It's a shame they haven't found a donor yet.
+> Fue una suerte que la ambulancia hubiera llegado antes. | كان من الحظ أن سيارة الإسعاف وصلت قبل ذلك. | It was lucky that the ambulance had got there first.
+? Es una pena que ayer no ___ hablar con ella. | pudieras / puedes / podrás | رأي في ماضٍ: subjuntivo. | A view on the past: subjuntivo.
+? Cuando llegué, me extrañó que ya se ___. | hubieran ido / habían ido / habrían ido | ما قبل الماضي: hubieran ido. | Before a past moment: hubieran ido.
+? Me alegra que ya te ___ el alta. | hayan dado / han dado / habrían dado | حكم الآن: hayan dado. | Judging now: hayan dado.
+? Fue lógico que el médico ___ más pruebas. | pidiera / pide / pidió | رأي + que: subjuntivo. | Opinion + que: subjuntivo.
+? Era evidente que el paciente ___ mucho dolor. | tenía / tuviera / tenga | حقيقة واضحة: indicativo. | An evident fact: indicativo.
+? Ojalá me lo ___ antes de la operación; ya es tarde. | hubieras dicho / dices / dirás | تمنٍّ لماضٍ لم يحدث. | A wish about an unreal past.
+# Está bien que, qué raro que | تعليقات من الحياة | Everyday comments
+rule | رأي: Está bien que، qué raro que، menos mal que. | Reactions: Está bien que, qué raro que, menos mal que.
+rule | انتبه: menos mal que + indicativo: Menos mal que viniste. | Careful: menos mal que + indicativo: Menos mal que viniste.
+rule | لا que مع الفاعل نفسه: Siento haber llegado tarde. | No que when the subject is the same: Siento haber llegado tarde.
+- ¡Qué raro que no conteste! | غريب أنه لا يجيب! | How odd that he isn't answering!
+- Menos mal que has venido. | الحمد لله أنك جئت. | Thank goodness you've come.
+- Siento haberte molestado. | آسف لأنني أزعجتك. | I'm sorry to have bothered you.
+- Más vale que descanses. | الأفضل أن ترتاح. | You'd better rest.
+> Menos mal que llevabas el casco. | الحمد لله أنك كنت تلبس الخوذة. | Thank goodness you were wearing your helmet.
+> Qué raro que no te hayan llamado del hospital. | غريب أن المستشفى لم يتصل بك. | It's odd that the hospital hasn't called you.
+? Menos mal que ___ el seguro el mes pasado. | pagaste / pagaras / pagues | menos mal que + indicativo. | menos mal que + indicativo.
+? ¡Qué raro que mi madre no ___ el teléfono! | coja / coge / cogerá | qué raro que + subjuntivo. | qué raro que + subjuntivo.
+? Siento mucho ___ tarde ayer. | haber llegado / que he llegado / llegando | الفاعل نفسه: مصدر. | Same subject: infinitive.
+? Más vale que te ___ la vacuna antes del viaje. | pongas / pones / pondrás | más vale que + subjuntivo. | más vale que + subjuntivo.
+? Está bien que ellos mismos ___. | decidan / deciden / decidirán | está bien que + subjuntivo. | está bien que + subjuntivo.
+? Me alegro de ___ hoy aquí; gracias por invitarme. | estar / esté / que estoy | الفاعل نفسه: مصدر. | Same subject: infinitive.
+
+@lesson R1 | Turno de noche | مناوبة ليلية | Night shift
+intro | ممرضة تكتب عن ليلة تعلّمت فيها أن الصمت قد يكون علاجًا. | A nurse writes about a night when she learned that silence can be a treatment.
+sum | قرأنا شهادة عن الرعاية: أحيانًا لا نستطيع الشفاء، لكننا نستطيع أن نبقى. | We read an account of care: sometimes we can't cure, but we can stay.
+# La habitación 214 | الغرفة 214 | Room 214
+rule | انتبه للأزمنة: imperfecto يرسم الجو، وindefinido يحرّك القصة. | Watch the tenses: the imperfecto sets the scene, the indefinido moves the story.
+- la manta | البطانية | blanket
+- apretar la mano | يضغط على اليد | to squeeze someone's hand
+- la mentira piadosa | كذبة بيضاء | white lie
+- el turno | المناوبة | shift
+> Don Ramiro tenía noventa y un años, estaba lúcido y no podía dormir. | كان السيد راميرو في الحادية والتسعين، صافي الذهن ولا يستطيع النوم. | Don Ramiro was ninety-one, clear-headed and unable to sleep.
+> A las tres me preguntó: «Dígame la verdad, ¿voy a volver a casa?». | في الثالثة سألني: «قولي لي الحقيقة، هل سأعود إلى البيت؟». | At three he asked me: “Tell me the truth, am I going home again?”
+> Pensé en una mentira piadosa, pero no me salió. | فكرت في كذبة بيضاء، لكنها لم تخرج مني. | I thought of a white lie, but it wouldn't come out.
+> «No lo sé», le dije, y me senté a su lado sin soltarle la mano. | قلت له: «لا أعرف»، وجلست إلى جانبه دون أن أترك يده. | “I don't know,” I said, and sat down beside him without letting go of his hand.
+> No me pidió nada más; me habló de su huerto hasta que amaneció. | لم يطلب مني شيئًا آخر، وحدّثني عن بستانه حتى طلع الفجر. | He asked for nothing else; he told me about his garden until dawn.
+> Aquella noche no lo curé, pero se me quitó el miedo a no tener respuesta. | تلك الليلة لم أشفه، لكن زال عني الخوف من ألا أملك جوابًا. | I didn't cure him that night, but I lost my fear of having no answer.
+? Don Ramiro estaba despierto porque ___. | no podía dormir / tenía hambre / esperaba a su hijo | no podía dormir. | no podía dormir.
+? El paciente quería saber si ___. | volvería a casa / lo operarían / tenía visita | ¿voy a volver a casa? | ¿voy a volver a casa?
+? La enfermera finalmente ___. | dijo que no lo sabía / mintió / llamó al médico | «No lo sé», le dije. | «No lo sé», le dije.
+? Mientras lo escuchaba, ella ___. | le daba la mano / escribía / preparaba café | sin soltarle la mano. | sin soltarle la mano.
+? Don Ramiro habló de ___. | su huerto / su trabajo / su familia | me habló de su huerto. | me habló de su huerto.
+? Esa noche la enfermera aprendió a ___. | aceptar que no lo sabe todo / curar mejor / decir mentiras | el miedo a no tener respuesta. | el miedo a no tener respuesta.
+# Acompañar con palabras | نرافق بالكلمات | Being there with words
+rule | sin + مصدر = دون أن: sin soltarle la mano، sin decir nada. | sin + infinitive = without …ing: sin soltarle la mano, sin decir nada.
+rule | no me sale = لا أستطيع فعله أو قوله: No me sale la palabra. | no me sale = I can't get it out or do it: No me sale la palabra.
+rule | hasta que + indicativo لماضٍ: hasta que amaneció. وللمستقبل subjuntivo: hasta que amanezca. | hasta que + indicativo for the past: hasta que amaneció. For the future, subjuntivo: hasta que amanezca.
+- se me quitó el miedo | زال عني الخوف | my fear went away
+- no me sale | لا أستطيع (قوله أو فعله) | I can't manage it
+- al lado de | إلى جانب | beside
+- dar la mano | يمسك بيده، يصافح | to hold or shake hands
+> Se me quitó el dolor de cabeza en cuanto salí a caminar. | زال عني الصداع ما إن خرجت أمشي. | My headache went as soon as I went out for a walk.
+> Me quedaré aquí hasta que llegue tu hermana. | سأبقى هنا حتى تصل أختك. | I'll stay here until your sister arrives.
+? Salió de la habitación sin ___ ruido. | hacer / haciendo / hizo | sin + مصدر. | sin + infinitive.
+? Quiero decirlo en español, pero no me ___ la palabra. | sale / salgo / salen | la palabra لا تخرج: no me sale. | The word won't come out: no me sale.
+? Esperaré hasta que ___ el médico. | venga / viene / vendrá | مستقبل: subjuntivo. | The future: subjuntivo.
+? Ayer no cené hasta que ___ mi padre. | llegó / llegue / llegará | ماضٍ وقع: indicativo. | A real past event: indicativo.
+? Con la pastilla se me ___ la fiebre en una hora. | quitó / quité / quitaron | la fiebre مفرد: se me quitó. | la fiebre is singular: se me quitó.
+? Le ___ la mano al nuevo director y me presenté. | di / hice / puse | العبارة: dar la mano. | The phrase: dar la mano.
+
+@lesson Q1 | Repaso: unidad 59 | مراجعة الوحدة 59 | Review: unit 59
+intro | مراجعة الرعاية، ومعاني se، والتعليق على الماضي. | Review of care, the uses of se and commenting on the past.
+sum | راجعنا الوحدة 59. التالي: الاقتصاد والمجتمع. | Unit 59 reviewed. Next: the economy and society.
+words
+# Cuidar y decidir | نعتني ونقرر | Caring and deciding
+rule | se me cayó = دون قصد. fue + صفة + que + subjuntivo. menos mal que + indicativo. | se me cayó = by accident. fue + adjective + que + subjuntivo. menos mal que + indicativo.
+- más vale prevenir que curar | الوقاية خير من العلاج | prevention is better than cure
+- estar en buenas manos | في أيدٍ أمينة | to be in good hands
+- ponerse en lo peor | يتوقع الأسوأ | to imagine the worst
+- ley de vida | سنّة الحياة | a fact of life
+> Tranquilo, tu padre está en buenas manos. | اطمئن، أبوك في أيدٍ أمينة. | Don't worry, your father is in good hands.
+> No te pongas en lo peor: el pronóstico es bueno. | لا تتوقع الأسوأ: التوقعات جيدة. | Don't imagine the worst: the prognosis is good.
+? A Rana se le ___ dos platos mientras fregaba. | rompieron / rompió / rompieran | الفاعل dos platos: جمع. | The subject is dos platos: plural.
+? El médico no puede contarlo: es ___ profesional. | secreto / dilema / ensayo | السر المهني: secreto profesional. | Confidentiality: secreto profesional.
+? Fue injusto que lo ___ sin escucharlo antes. | juzgaran / juzgaron / juzgarán | رأي + que: subjuntivo. | Opinion + que: subjuntivo.
+? Su abuelo también tenía este problema: es ___. | hereditario / lúcido / incurable | من جيل إلى جيل: hereditario. | From one generation to the next: hereditario.
+? Menos mal que ___ ayer: nos ayudaste mucho. | viniste / vinieras / vengas | menos mal que + indicativo. | menos mal que + indicativo.
+? Todo depende ___ si el paciente está de acuerdo. | de / en / a | depender de. | depender de.
+? Antes de operar, el paciente firma su ___. | consentimiento / pronóstico / envejecimiento | الموافقة: el consentimiento. | Consent: el consentimiento.
+? Me quedé en el hospital hasta que ___ el alta a mi hermano. | dieron / den / darán | ماضٍ وقع: indicativo. | A real past event: indicativo.

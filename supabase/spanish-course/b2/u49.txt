@@ -1,0 +1,216 @@
+@unit 49 | العمل يتغيّر | Work is changing
+
+@words W1 | أشكال جديدة للعمل | New forms of work
+el teletrabajo | العمل عن بُعد | remote work | El teletrabajo me ahorra dos horas diarias. | يوفّر لي العمل عن بُعد ساعتين كل يوم. | Remote work saves me two hours a day. | 🏡
+el autónomo | العامل لحسابه الخاص | self-employed worker | Un autónomo organiza su propio horario. | العامل لحسابه ينظّم دوامه بنفسه. | A self-employed worker organises their own hours. | 🧰
+la automatización | الأتمتة | automation | La automatización ha cambiado muchas fábricas. | غيّرت الأتمتة مصانع كثيرة. | Automation has changed many factories. | 🤖
+la conciliación | التوفيق بين العمل والعائلة | work-life balance | La empresa quiere mejorar la conciliación familiar. | تريد الشركة تحسين التوفيق بين العمل والعائلة. | The company wants to improve work-life balance. | ⚖️
+la plantilla | مجموع موظفي الشركة | staff, workforce | La plantilla ha crecido este año. | ازداد عدد موظفي الشركة هذا العام. | The staff has grown this year. | 👥
+la jornada reducida | الدوام المخفّض | reduced working hours | Pidió la jornada reducida al nacer su hija. | طلبت دوامًا مخفّضًا عند ولادة ابنتها. | She asked for reduced hours when her daughter was born. | 🕑
+el nómada digital | الرحّالة الرقمي | digital nomad | Un nómada digital trabaja desde cualquier país. | يعمل الرحّالة الرقمي من أي بلد. | A digital nomad works from any country. | 🎒
+la precariedad | عدم الاستقرار في العمل | job insecurity | La precariedad preocupa sobre todo a los jóvenes. | يقلق عدم الاستقرار في العمل الشباب خصوصًا. | Job insecurity worries young people most of all. | 📉
+la desconexión | الانقطاع عن العمل بعد الدوام | switching off from work | Defienden el derecho a la desconexión. | يدافعون عن الحق في الانقطاع عن العمل بعد الدوام. | They defend the right to switch off from work. | 🔌
+reinventarse | يبدأ مسارًا مهنيًا جديدًا | to reinvent oneself | A los cincuenta tuvo que reinventarse. | في الخمسين اضطُر إلى أن يبدأ مسارًا جديدًا. | At fifty he had to reinvent himself. | 🦋
+delegar | يفوّض المهام | to delegate | Un buen jefe sabe delegar. | المدير الجيد يعرف كيف يفوّض المهام. | A good boss knows how to delegate. | 🤲
+presencial | حضوري (ليس عن بُعد) | in person, on site | El curso es presencial, no por vídeo. | الدورة حضورية وليست بالفيديو. | The course is in person, not by video. | 🏢
+* Muchos {autónomos} trabajan también los domingos. | كثير من العاملين لحسابهم يعملون أيام الأحد أيضًا. | Many self-employed people work on Sundays too.
+* Mi hermana se {reinventó} y ahora diseña jardines. | غيّرت أختي مهنتها وهي الآن تصمّم الحدائق. | My sister reinvented herself and now designs gardens.
+* El director {delega} demasiadas tareas en ella. | يفوّض إليها المدير مهامّ أكثر من اللازم. | The director delegates too many tasks to her.
+* Gracias al {teletrabajo}, vivo cerca del mar. | بفضل العمل عن بُعد أسكن قرب البحر. | Thanks to remote work, I live near the sea.
+* Tenemos dos días {presenciales} y tres en casa. | لدينا يومان حضوريان وثلاثة في البيت. | We have two days on site and three at home.
+* La {plantilla} votó a favor del cambio. | صوّت الموظفون لصالح التغيير. | The staff voted in favour of the change.
+
+@lesson S1 | Negociar condiciones | التفاوض على الشروط | Negotiating conditions
+intro | نطلب شيئًا في العمل من دون أن نأمر: نفتح الموضوع، ونبرّر، ونقترح حلًا وسطًا، ونثبّت الاتفاق كتابيًا. | Asking for something at work without giving orders: open the subject, justify it, offer a middle way and get the deal in writing.
+sum | Me gustaría hablar de… / Estoy dispuesto a… a cambio de… / ¿Y si lo dejáramos en…? / Quedamos en eso. | Me gustaría hablar de… / Estoy dispuesto a… a cambio de… / ¿Y si lo dejáramos en…? / Quedamos en eso.
+# Abrir la negociación | نفتح باب التفاوض | Opening the negotiation
+rule | نبدأ بلطف بصيغة الشرطي: Me gustaría hablar de mis condiciones. | Start politely with the conditional: Me gustaría hablar de mis condiciones.
+rule | نبرّر الطلب: Teniendo en cuenta mis resultados، pido una subida. | Give a reason: Teniendo en cuenta mis resultados, pido una subida.
+rule | نعطي ونأخذ: Estoy dispuesto a… a cambio de… | Give and take: Estoy dispuesto a… a cambio de…
+- una subida de sueldo | زيادة في الراتب | a pay rise
+- teniendo en cuenta | مع الأخذ في الاعتبار | taking into account
+- plantear una duda | يطرح تساؤلًا | to raise a question
+- estar dispuesto a | يكون مستعدًا لـ | to be willing to
+- a cambio de | مقابل | in exchange for
+> Me gustaría plantearle un cambio en mi horario. | أودّ أن أطرح على حضرتك تغييرًا في دوامي. | I'd like to suggest a change in my hours.
+> Estoy dispuesta a viajar más a cambio de un día libre. | أنا مستعدة للسفر أكثر مقابل يوم إجازة. | I'm willing to travel more in exchange for a day off.
+? Estoy dispuesta ___ asumir más responsabilidades. | a / de / por | estar dispuesto a + مصدر. | estar dispuesto a + infinitive.
+? Acepto el turno de noche ___ cambio de dos días libres. | a / en / por | العبارة: a cambio de. | The phrase: a cambio de.
+? ___ en cuenta mis resultados, creo que merezco más. | Teniendo / Tenido / Tener | العبارة بصيغة gerundio: teniendo en cuenta. | The phrase uses the gerundio: teniendo en cuenta.
+? Me ___ hablar de mi sueldo, si tiene un momento. | gustaría / gustaré / gustado | طلب لطيف: الشرطي me gustaría. | A polite request: conditional me gustaría.
+? Gano lo mismo desde hace cinco años: quiero pedir una ___ de sueldo. | subida / salida / bajada | زيادة الراتب: una subida de sueldo. | A pay rise: una subida de sueldo.
+? ¿Podría ___ una duda sobre el contrato? | plantearle / le planteo / planteándole | بعد poder مصدر، والضمير ملتصق به: plantearle. | After poder, an infinitive with the pronoun attached: plantearle.
+# Proponer y ceder | نقترح ونتنازل | Proposing and giving way
+rule | نقترح حلًا وسطًا بـ ¿Y si…? مع imperfecto de subjuntivo: ¿Y si lo dejáramos en tres días? | Suggest a middle way with ¿Y si…? + imperfecto de subjuntivo: ¿Y si lo dejáramos en tres días?
+rule | نرفض بلطف: Lo entiendo، pero me temo que no es suficiente. | Refuse politely: Lo entiendo, pero me temo que no es suficiente.
+rule | نثبّت الاتفاق: Quedamos en eso. ¿Me lo confirma por escrito? | Seal the deal: Quedamos en eso. ¿Me lo confirma por escrito?
+- un término medio | حل وسط | a middle way
+- me temo que no | أخشى أن الجواب لا | I'm afraid not
+- por escrito | كتابيًا | in writing
+- llegar a un acuerdo | يتوصّل إلى اتفاق | to reach an agreement
+- quedamos en eso | اتفقنا على ذلك | that's settled then
+> ¿Y si probáramos el nuevo horario durante tres meses? | ما رأيك أن نجرّب الدوام الجديد ثلاثة أشهر؟ | What if we tried the new timetable for three months?
+> Me temo que no puedo aceptar menos de veinte días. | أخشى أنني لا أستطيع قبول أقل من عشرين يومًا. | I'm afraid I can't accept fewer than twenty days.
+? ¿Y si lo ___ en dos días a la semana? | dejáramos / dejaremos / dejaríamos | اقتراح: ¿y si…? + dejáramos. لا مستقبل ولا شرطي بعد si. | A suggestion: ¿y si…? + dejáramos. No future or conditional after si.
+? Por fin hemos llegado ___ un acuerdo. | a / en / con | العبارة: llegar a un acuerdo. | The phrase: llegar a un acuerdo.
+? ¿Me lo puede confirmar ___ escrito? | por / a / de | كتابيًا: por escrito. | In writing: por escrito.
+? Me ___ que esa fecha es imposible. | temo / teme / temes | المتكلم أنا: me temo. | The speaker is yo: me temo.
+? Ni cinco días ni uno: busquemos un ___ medio. | término / tiempo / trato | حل وسط: un término medio. | A middle way: un término medio.
+? Perfecto, quedamos ___ eso y el lunes firmamos. | en / a / por | نتفق على: quedar en. | To agree on: quedar en.
+
+@words W2 | التفاوض والشروط | Negotiation and conditions
+el convenio | الاتفاقية الجماعية للعمل | collective agreement | El convenio fija el salario del sector. | تحدّد الاتفاقية الجماعية رواتب القطاع. | The collective agreement sets the sector's pay. | 📑
+la cláusula | البند في العقد | clause | Hay una cláusula que no entiendo. | هناك بند لا أفهمه. | There's a clause I don't understand. | 🔎
+la indemnización | التعويض المالي | compensation, severance pay | Cobró una indemnización cuando cerró la fábrica. | حصل على تعويض عندما أُغلق المصنع. | He got compensation when the factory closed. | 💶
+el sindicato | النقابة | trade union | El sindicato representa a los trabajadores. | تمثّل النقابة العمّال. | The union represents the workers. | 📢
+la antigüedad | الأقدمية في العمل | seniority, length of service | La antigüedad cuenta para el sueldo. | تُحسب الأقدمية في الراتب. | Seniority counts towards pay. | ⏳
+la contraoferta | العرض المقابل | counter-offer | Mañana les enviaremos una contraoferta. | غدًا سنرسل إليهم عرضًا مقابلًا. | Tomorrow we'll send them a counter-offer. | 🔄
+el incentivo | الحافز | incentive | Un buen ambiente es el mejor incentivo. | الجو الجيد هو أفضل حافز. | A good atmosphere is the best incentive. | 🎯
+el anexo | ملحق العقد | annex, appendix | El anexo explica los detalles del horario. | يشرح الملحق تفاصيل الدوام. | The annex explains the details of the timetable. | 📎
+ceder | يتنازل | to give way | Ninguna de las partes quiere ceder. | لا يريد أي من الطرفين أن يتنازل. | Neither side wants to give way. | 🏳️
+pactar | يتفق على شروط | to agree terms | Es mejor pactar las condiciones antes. | من الأفضل الاتفاق على الشروط مسبقًا. | It's better to agree the terms beforehand. | 🤝
+exigir | يطالب بـ | to demand | Puedes exigir una copia firmada. | يمكنك أن تطالب بنسخة موقّعة. | You can demand a signed copy. | ☝️
+vinculante | مُلزِم | binding | El acuerdo es vinculante para todos. | الاتفاق مُلزِم للجميع. | The agreement is binding on everyone. | 🔗
+* La empresa {cedió} en el tema del horario. | تنازلت الشركة في موضوع الدوام. | The company gave way on working hours.
+* Hemos {pactado} un aumento del tres por ciento. | اتفقنا على زيادة ثلاثة في المئة. | We've agreed on a three per cent rise.
+* El cliente {exige} una respuesta inmediata. | يطالب الزبون بجواب فوري. | The client demands an immediate answer.
+* Los {sindicatos} convocaron una reunión urgente. | دعت النقابات إلى اجتماع عاجل. | The unions called an urgent meeting.
+* Nos ofrecen {incentivos} por llegar a los objetivos. | يعرضون علينا حوافز مقابل بلوغ الأهداف. | They offer us incentives for reaching our targets.
+* Lee bien las {cláusulas} antes de firmar. | اقرأ البنود جيدًا قبل أن توقّع. | Read the clauses carefully before signing.
+
+@lesson G1 | El futuro y el condicional compuestos | المستقبل المركّب والشرطي المركّب | The future and conditional perfect
+intro | زمنان جديدان بفعل haber: ما سيكون قد انتهى (habré terminado)، وما كان يمكن أن يحدث (habría terminado). | Two new tenses with haber: what will have finished (habré terminado) and what would have happened (habría terminado).
+sum | Para el viernes habré terminado: سأكون قد أنهيت. Yo habría esperado: كنت سأنتظر، لكن ذلك لم يحدث. | Para el viernes habré terminado: I'll have finished. Yo habría esperado: I would have waited, but it didn't happen.
+# El futuro compuesto | المستقبل المركّب | The future perfect
+rule | haber في المستقبل + participio: habré hecho، habrás visto، habremos vuelto. | haber in the future + participio: habré hecho, habrás visto, habremos vuelto.
+rule | فعل سيكون قد انتهى قبل لحظة في المستقبل: A las ocho ya habré terminado. | Something that will be over before a future moment: A las ocho ya habré terminado.
+rule | كلمات تساعدنا: para el viernes، antes de junio، dentro de un año، ya. | Words that help: para el viernes, antes de junio, dentro de un año, ya.
+= habré, habrás, habrá | أنا، أنت، هو / هي | I, you, he / she
+= habremos, habréis, habrán | نحن، أنتم، هم | we, you (plural), they
+- Ya habré salido. | سأكون قد خرجت. | I'll have left already.
+- Lo habremos resuelto. | سنكون قد حللنا الأمر. | We'll have solved it.
+- Habrán firmado. | سيكونون قد وقّعوا. | They'll have signed.
+> Para el viernes habremos firmado el convenio. | قبل يوم الجمعة سنكون قد وقّعنا الاتفاقية. | By Friday we'll have signed the agreement.
+> En 2050 algunas profesiones habrán desaparecido. | في عام 2050 ستكون بعض المهن قد اختفت. | By 2050 some professions will have disappeared.
+? El próximo lunes ya ___ el informe: solo me queda una página. | habré terminado / había terminado / terminaba | ينتهي قبل لحظة في المستقبل: habré terminado. | Finished before a future moment: habré terminado.
+? No corras: cuando llegues, nosotros ya ___. | habremos cenado / habríamos cenado / cenábamos | قبل وصولك في المستقبل: habremos cenado. | Before your future arrival: habremos cenado.
+? Y vosotros, ¿ya ___ elegido antes de junio? | habréis / habrán / habremos | مع vosotros: habréis. | With vosotros: habréis.
+? Dentro de un año, ellos se ___ reinventado. | habrán / habrá / serán | مع ellos: habrán + participio. | With ellos: habrán + participio.
+? A las diez ya habré ___ a casa. | vuelto / volvido / volver | participio من volver شاذ: vuelto. | The participio of volver is irregular: vuelto.
+? En diez años, la automatización ___ cambiado este oficio. | habrá / habrán / será | الفاعل مفرد: la automatización habrá cambiado. | The subject is singular: la automatización habrá cambiado.
+# El condicional compuesto | الشرطي المركّب | The conditional perfect
+rule | haber في الشرطي + participio: habría dicho، habrías ido، habríamos podido. | haber in the conditional + participio: habría dicho, habrías ido, habríamos podido.
+rule | شيء كان ممكنًا لكنه لم يحدث: Yo no habría firmado ese contrato. | Something possible that did not happen: Yo no habría firmado ese contrato.
+rule | مستقبل نراه من الماضي: Dijo que a las ocho ya habría llegado. | A future seen from the past: Dijo que a las ocho ya habría llegado.
+= habría, habrías, habría | أنا، أنت، هو / هي | I, you, he / she
+= habríamos, habríais, habrían | نحن، أنتم، هم | we, you (plural), they
+- Yo habría esperado. | أنا كنت سأنتظر. | I would have waited.
+- Habría sido mejor. | كان ذلك سيكون أفضل. | It would have been better.
+- Tú no habrías dicho eso. | أنت ما كنت لتقول ذلك. | You wouldn't have said that.
+> En tu lugar, yo habría pedido más tiempo. | لو كنت مكانك لطلبت وقتًا أكثر. | In your place, I would have asked for more time.
+> Nos prometieron que en mayo ya habrían pagado. | وعدونا بأنهم في مايو سيكونون قد دفعوا. | They promised us that by May they would have paid.
+? Tú ya firmaste, pero yo no ___ esa cláusula. | habría aceptado / habré aceptado / acepté | لم يحدث، رأي عن الماضي: habría aceptado. | It didn't happen, a view on the past: habría aceptado.
+? Aquel lunes dijo que el viernes siguiente ya ___ terminado. | habría / habrá / haya | مستقبل من وجهة نظر الماضي: habría. | A future seen from the past: habría.
+? Nosotros ___ ido contigo, pero nadie nos avisó. | habríamos / habremos / hemos | لم نذهب: habríamos ido. | We didn't go: habríamos ido.
+? ¡Qué pena! Habría ___ mejor esperar un poco. | sido / siendo / ser | habría + participio: sido. | habría + participio: sido.
+? ¿Tú qué ___ hecho ayer en mi lugar? Yo no supe qué decir. | habrías / habrás / has | نتخيّل ما لم يحدث: habrías hecho. | Imagining what didn't happen: habrías hecho.
+? Con aquel sueldo, mis padres no ___ podido comprar una casa. | habrían / habríamos / habría | الفاعل mis padres: habrían. | The subject is mis padres: habrían.
+
+@lesson G2 | Habrá salido: suponer sobre el pasado | لعلّه خرج: التخمين عن الماضي | Guessing about the past
+intro | في B1 قلنا Estará en casa لنخمّن الآن. اليوم نخمّن ما حدث: Habrá salido، وما كان: Serían las diez. | In B1 we said Estará en casa to guess about now. Today we guess about what happened: Habrá salido, and how things were: Serían las diez.
+sum | Ha salido = أعرف. Habrá salido = أظن. Serían las diez = كانت العاشرة تقريبًا. | Ha salido = I know. Habrá salido = I suppose. Serían las diez = it was probably about ten.
+# Habrá salido | لعلّه خرج | He must have gone out
+rule | المستقبل البسيط تخمين عن الآن: Estará en casa. والمركّب تخمين عن حدث انتهى: Habrá salido. | The simple future guesses about now: Estará en casa. The future perfect guesses about something finished: Habrá salido.
+rule | نعرف: Ha salido. لا نعرف لكن نظن: Habrá salido. | We know: Ha salido. We don't know but suppose: Habrá salido.
+rule | وفي السؤال نتساءل مع أنفسنا: ¿Quién habrá llamado? | In a question we wonder: ¿Quién habrá llamado?
+- Se habrá dormido. | لعلّه نام. | He must have fallen asleep.
+- Habrán perdido el tren. | لعلّهم فوّتوا القطار. | They must have missed the train.
+- ¿Dónde lo habré puesto? | تُرى أين وضعته؟ | Where can I have put it?
+- Habrá sido un error. | لعلّه كان خطأ. | It must have been a mistake.
+> No contesta: se habrá dejado el móvil en casa. | لا يجيب: لعلّه نسي هاتفه في البيت. | He's not answering: he must have left his phone at home.
+> ¿Quién habrá escrito este mensaje tan raro? | تُرى من كتب هذه الرسالة الغريبة؟ | I wonder who wrote this strange message.
+? No está su coche. Supongo que ya se ___. | habrá ido / vaya / haber ido | تخمين عن حدث انتهى: habrá ido. | A guess about something finished: habrá ido.
+? ¿Dónde ___ puesto las llaves? ¡No las veo! | habré / haya / hubo | أتساءل مع نفسي: habré puesto. | Wondering to myself: habré puesto.
+? El suelo está mojado: ___ llovido esta noche. | habrá / habrán / será | llover بلا فاعل، مفرد دائمًا: habrá llovido. | llover has no subject, always singular: habrá llovido.
+? Lo sé seguro, la acabo de ver: Ana ya ___ llegado. | ha / habrá / habría | نعرف ولا نخمّن: ha llegado. | We know, we're not guessing: ha llegado.
+? Mis primos llegan tarde. Habrán ___ el autobús. | perdido / perdidos / perder | بعد haber لا يتغيّر participio: perdido. | After haber the participio never changes: perdido.
+? «Habrá olvidado la cita» significa: ___. | creo que la olvidó / sé que la olvidó / va a olvidarla | habrá + participio = أظن أنه فعل. | habrá + participio = I suppose he did.
+# Serían las diez | كانت العاشرة تقريبًا | It must have been ten
+rule | تخمين عن حال في الماضي: الشرطي البسيط. Serían las diez cuando llamó. | Guessing about how things were: the simple conditional. Serían las diez cuando llamó.
+rule | تخمين عن حدث أسبق من الماضي: الشرطي المركّب. No tenía hambre: ya habría comido. | Guessing about something before a past moment: the conditional perfect. No tenía hambre: ya habría comido.
+= está → estará | تخمين عن الآن | a guess about now
+= ha ido → habrá ido | تخمين عن حدث انتهى | a guess about a finished event
+= estaba → estaría | تخمين عن حال في الماضي | a guess about a past state
+= había ido → habría ido | تخمين عن حدث أسبق | a guess about an earlier event
+- Tendría veinte años. | كان عمره عشرين تقريبًا. | He must have been about twenty.
+- Estaría enfermo. | لعلّه كان مريضًا. | He was probably ill.
+- Ya se habría marchado. | لعلّه كان قد رحل. | He had probably left already.
+> Cuando lo conocí, tendría unos cuarenta años. | عندما عرفته كان في الأربعين تقريبًا. | When I met him, he must have been about forty.
+> Nadie abrió la puerta: ya se habrían marchado. | لم يفتح أحد الباب: لعلّهم كانوا قد رحلوا. | Nobody opened the door: they had probably left already.
+? No miré el reloj, pero ___ las once cuando oímos el ruido. | serían / serán / sean | وقت تقريبي في الماضي: serían. | An approximate time in the past: serían.
+? Ayer no dijo nada en toda la reunión: ___ cansado. | estaría / estará / esté | تخمين عن أمس: estaría. | A guess about yesterday: estaría.
+? Cuando entré, la sala estaba vacía: ya se ___ ido todos. | habrían / habría / hayan | الفاعل todos، قبل دخولي: habrían ido. | The subject is todos, before I came in: habrían ido.
+? Cuando se casó, mi abuelo ___ unos veinte años. | tendría / tendrá / tenga | عمر تقريبي في الماضي: tendría. | An approximate age in the past: tendría.
+? «Había ido» se convierte, en una suposición, en «___». | habría ido / habrá ido / iría | había ← habría. | había → habría.
+? No tenían hambre cuando llegaron: ya ___ en el avión. | habrían comido / comerán / hayan comido | أسبق من الوصول: habrían comido. | Earlier than arriving: habrían comido.
+
+@lesson R1 | Un pueblo con buena conexión | قرية باتصال جيد | A village with a good connection
+intro | قصة قرية صغيرة (متخيّلة) كادت مدرستها تُغلق، ثم وصل إليها عمّال من نوع جديد. | The story of a small (imaginary) village whose school nearly closed, until a new kind of worker arrived.
+sum | فهمنا فوائد العمل عن بُعد للقرية ومشكلاته، وتعلّمنا كيف نصف التحوّلات: convertir en، por falta de. | We saw what remote work brings to a village, good and bad, and how to describe change: convertir en, por falta de.
+# La oficina del molino | مكتب الطاحونة | The office in the mill
+rule | ابحث في النص عن ثلاثة أشياء: المشكلة الأولى، والحل، والمشكلة الجديدة. | Look for three things in the text: the first problem, the solution and the new problem.
+- un molino | طاحونة | a mill
+- el alcalde | رئيس البلدية | the mayor
+- los alquileres | الإيجارات | rents
+- a pie | مشيًا | on foot
+> En Valdeluna, un pueblo pequeño, la escuela iba a cerrar por falta de niños. | في قرية بالديلونا الصغيرة كانت المدرسة ستُغلق لقلة الأطفال. | In Valdeluna, a small village, the school was going to close for lack of children.
+> El alcalde tuvo una idea: instaló internet rápido y convirtió el viejo molino en oficina. | خطرت لرئيس البلدية فكرة: ركّب إنترنت سريعًا وحوّل الطاحونة القديمة إلى مكتب. | The mayor had an idea: he put in fast internet and turned the old mill into an office.
+> En dos años han llegado veinte familias, entre ellas la de Hala, una diseñadora jordana. | في سنتين وصلت عشرون عائلة، منها عائلة هالة، وهي مصمّمة أردنية. | In two years twenty families have arrived, among them that of Hala, a Jordanian designer.
+> «Por la mañana tengo reuniones con tres países; por la tarde compro el pan a pie», cuenta. | تحكي: «في الصباح عندي اجتماعات مع ثلاثة بلدان، وبعد الظهر أشتري الخبز مشيًا». | “Mornings, I meet with three countries; afternoons, I walk to buy bread,” she says.
+> No todo es perfecto: los alquileres han subido y el frío cansa a los recién llegados. | ليس كل شيء مثاليًا: ارتفعت الإيجارات، والبرد يُتعب القادمين الجدد. | Not everything is perfect: rents have gone up, and the cold wears the newcomers out.
+> El alcalde sonríe: «En junio la escuela habrá cumplido cien años. Y sigue abierta». | يبتسم رئيس البلدية: «في يونيو ستكون المدرسة قد أتمّت مئة عام. وما زالت مفتوحة». | The mayor smiles: “In June the school will have turned a hundred. And it is still open.”
+? La escuela iba a cerrar porque había pocos ___. | niños / maestros / libros | في النص: por falta de niños. | The text: por falta de niños.
+? Los nuevos vecinos trabajan en ___. | un antiguo molino / la escuela / el ayuntamiento | في النص: convirtió el viejo molino en oficina. | The text: convirtió el viejo molino en oficina.
+? En dos años han llegado ___ familias. | veinte / cien / tres | في النص: han llegado veinte familias. | The text: han llegado veinte familias.
+? Por la mañana, Hala ___. | habla con gente de varios países / compra el pan / da clase en la escuela | في النص: tengo reuniones con tres países. | The text: tengo reuniones con tres países.
+? Un problema nuevo del pueblo es que ___. | las casas cuestan más / internet va muy lento / la escuela ha cerrado | في النص: los alquileres han subido. | The text: los alquileres han subido.
+? Al final, el alcalde está ___ porque la escuela sigue abierta. | contento / enfadado / preocupado | في النص: El alcalde sonríe. | The text: El alcalde sonríe.
+# Contar un cambio | نحكي عن تحوّل | Describing a change
+rule | نحوّل شيئًا إلى آخر: convertir algo en: Convirtió el molino en oficina. | To turn something into something else: convertir algo en: Convirtió el molino en oficina.
+rule | شيء يتحوّل بنفسه: convertirse en: El pueblo se ha convertido en un modelo. | Something becomes something else: convertirse en: El pueblo se ha convertido en un modelo.
+rule | السبب نقص شيء: por falta de + اسم: por falta de tiempo. | The reason is a lack: por falta de + noun: por falta de tiempo.
+- por falta de | بسبب نقص | for lack of
+- convertirse en | يتحوّل إلى | to turn into
+- cansarse de | يملّ من | to get tired of
+- entre ellos | من بينهم | among them
+- cumplir cien años | يُتمّ مئة عام | to turn a hundred
+> El garaje se ha convertido en un taller de costura. | تحوّل المرآب إلى مشغل خياطة. | The garage has turned into a sewing workshop.
+> No pudimos abrir antes por falta de dinero. | لم نستطع أن نفتح قبل ذلك لنقص المال. | We couldn't open earlier for lack of money.
+? Han convertido la fábrica ___ un museo. | en / a / de | convertir algo en. | convertir algo en.
+? Solo se apuntaron dos: cancelaron el curso por ___ de alumnos. | falta / exceso / medio | نقص الطلاب: por falta de. | Not enough students: por falta de.
+? Temen que los jóvenes se ___ del pueblo. | vayan / van / iban | temer que + subjuntivo: vayan. | temer que + subjuntivo: vayan.
+? Al final nos cansamos ___ esperar. | de / a / por | cansarse de. | cansarse de.
+? Han venido diez familias, entre ___ la mía. | ellas / ellos / suyas | familias مؤنث: entre ellas. | familias is feminine: entre ellas.
+? La vieja estación se ha ___ en una biblioteca. | convertido / convertida / convertir | بعد haber لا يتغيّر participio: convertido. | After haber the participio never changes: convertido.
+
+@lesson Q1 | Repaso: unidad 49 | مراجعة الوحدة 49 | Review: unit 49
+intro | مراجعة كلمات العمل الجديد والتفاوض، والزمنين المركّبين، والتخمين عن الماضي. | Review of new work and negotiation words, the two compound tenses, and guessing about the past.
+sum | راجعنا الوحدة 49. التالي: الإعلام والمعلومة، وكيف ننقل خبرًا بحذر. | Unit 49 reviewed. Next: the media and information, and how to pass on news with care.
+words
+# Un trabajo a medida | عمل على مقاسنا | Work made to measure
+rule | Para junio habré acabado: ينتهي قبل يونيو. Yo no habría firmado: لم يحدث. | Para junio habré acabado: over before June. Yo no habría firmado: it didn't happen.
+rule | Habrá salido: أظن أنه خرج. Serían las diez: كانت العاشرة تقريبًا. | Habrá salido: I suppose he went out. Serían las diez: it was about ten.
+- a tiempo parcial | بدوام جزئي | part-time
+- por cuenta propia | لحسابه الخاص | self-employed, on one's own account
+- las horas extra | ساعات العمل الإضافية | overtime
+- poner condiciones | يضع شروطًا | to set conditions
+> Habría aceptado el puesto, pero quedaba demasiado lejos. | كنت سأقبل الوظيفة، لكنها كانت بعيدة جدًا. | I would have accepted the job, but it was too far away.
+> Para fin de año habremos pactado otro convenio. | قبل نهاية العام سنكون قد اتفقنا على اتفاقية أخرى. | By the end of the year we'll have agreed another deal.
+? El próximo jueves ya ___ enviado la contraoferta. | habremos / habríamos / habíamos | قبل لحظة في المستقبل: habremos enviado. | Before a future moment: habremos enviado.
+? Nadie contesta al teléfono: se ___ ido todos a comer. | habrán / habrá / serán | تخمين، والفاعل todos: habrán ido. | A guess with the subject todos: habrán ido.
+? Yo, en tu caso, ___ pedido un día más. ¡Qué lástima! | habría / habré / hube | لم يحدث: habría pedido. | It didn't happen: habría pedido.
+? La empresa no quiso ___ y la reunión acabó sin acuerdo. | ceder / delegar / reinventarse | يتنازل: ceder. | To give way: ceder.
+? Estoy dispuesto ___ trabajar algún sábado. | a / de / en | estar dispuesto a. | estar dispuesto a.
+? No recuerdo bien la hora: ___ las doce cuando firmaron. | serían / serán / habrán | وقت تقريبي في الماضي: serían. | An approximate time in the past: serían.
+? Trabaja por su cuenta, no tiene jefe: es ___. | autónomo / sindicato / plantilla | يعمل لحسابه: autónomo. | Works for himself: autónomo.
+? Un acuerdo ___ obliga a las dos partes. | vinculante / presencial / parcial | مُلزِم: vinculante. | Binding: vinculante.

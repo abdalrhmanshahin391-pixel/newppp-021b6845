@@ -1,0 +1,228 @@
+@unit 7 | الأكل والمقهى | Food and the café
+
+@words W1 | في المقهى | At the café
+el café | القهوة | coffee | El café con leche es para mí. | القهوة بالحليب لي. | The coffee with milk is for me. | ☕
+el té | الشاي | tea | Bebo té con mi abuela. | أشرب الشاي مع جدتي. | I drink tea with my grandmother. | 🍵
+el agua | الماء (كلمة مؤنثة) | water (a feminine word) | El agua está fría. | الماء بارد. | The water is cold. | 💧
+la leche | الحليب | milk | Hay leche en la mesa. | يوجد حليب على الطاولة. | There's milk on the table. | 🥛
+el zumo | العصير (في أمريكا: jugo) | juice (America: jugo) | Un zumo de naranja, por favor. | عصير برتقال من فضلك. | An orange juice, please. | 🧃
+el azúcar | السكر | sugar | Bebo el café sin azúcar. | أشرب القهوة بلا سكر. | I drink coffee without sugar. | 🍬
+el bocadillo | السندويشة | sandwich (baguette) | Quiero un bocadillo de queso. | أريد سندويشة جبن. | I want a cheese sandwich. | 🥪
+la tostada | الخبز المحمّص | toast | Como una tostada con aceite. | آكل خبزًا محمّصًا مع زيت. | I eat toast with olive oil. | 🍞
+el vaso | الكأس | glass | Un vaso de agua, por favor. | كأس ماء من فضلك. | A glass of water, please. | 🥤
+la taza | الفنجان | cup | La taza es pequeña y azul. | الفنجان صغير وأزرق. | The cup is small and blue. | 🫖
+la cuenta | الحساب، الفاتورة | bill | La cuenta, por favor. | الحساب من فضلك. | The bill, please. | 🧾
+el camarero | النادل | waiter | El camarero es muy rápido. | النادل سريع جدًا. | The waiter is very quick. | 🤵
+* {Quiero} un té sin azúcar. | أريد شايًا بلا سكر. | I want a tea without sugar.
+* ¿{Cuánto} es, por favor? | كم الحساب من فضلك؟ | How much is it, please?
+* ¿Qué {desea}, señora? | ماذا تطلبين يا سيدتي؟ | What would you like, madam?
+* Para mí, un {zumo} de naranja. | لي عصير برتقال. | An orange juice for me.
+* Tengo {sed}: quiero agua. | أنا عطشان: أريد ماء. | I'm thirsty: I want some water.
+* Un café con {leche}, por favor. | قهوة بالحليب من فضلك. | A coffee with milk, please.
+
+@lesson S1 | En el bar | في المقهى | In the café
+intro | في إسبانيا كلمة bar تعني غالبًا المقهى الصغير: قهوة وعصير وسندويشات. نتعلّم كيف نطلب وكيف ندفع. | In Spain a “bar” is often simply the local café: coffee, juice and sandwiches. We learn to order and to pay.
+sum | صرنا نطلب: Un café، por favor. ونسأل: ¿Cuánto es? ونقول: Tengo hambre. | We can order: Un café, por favor. We can ask: ¿Cuánto es? And say: Tengo hambre.
+# ¿Qué desea? | ماذا تطلب؟ | What would you like?
+rule | أسهل طلب: اسم الشيء ثم por favor: Un té، por favor. | The easiest order: the thing + por favor: Un té, por favor.
+rule | لكل شخص طلبه: Para mí، un café. Para ella، un zumo. | One thing per person: Para mí, un café. Para ella, un zumo.
+rule | con = مع، sin = بلا: con leche، sin azúcar. | con = with, sin = without: con leche, sin azúcar.
+- ¿Qué desea? | ماذا تطلب؟ | What would you like?
+- Para mí, un té. | لي شاي. | A tea for me.
+- un café con leche | قهوة بالحليب | a coffee with milk
+- sin azúcar | بلا سكر | without sugar
+- Aquí tiene. | تفضّل. | Here you are.
+> ¿Qué desean? – Para mí, un té sin azúcar. | ماذا تطلبون؟ – لي شاي بلا سكر. | What would you like? – A tea without sugar for me.
+> Un bocadillo de queso y un agua, por favor. | سندويشة جبن وماء من فضلك. | A cheese sandwich and a water, please.
+? Un café, por ___. | favor / nada / hola | الطلب بأدب: por favor. | To be polite: por favor.
+? ___ mí, un zumo de naranja. | Para / Con / De | «لي» = para mí. | “For me” = para mí.
+? No quiero azúcar: un té ___ azúcar. | sin / con / de | «بلا» = sin. | “Without” = sin.
+? Quiero leche: un café ___ leche. | con / sin / para | «مع» = con. | “With” = con.
+? – ¿Qué ___, señor? – Un té. | desea / llama / soy | سؤال النادل: ¿Qué desea? | The waiter's question: ¿Qué desea?
+? Un bocadillo ___ queso, por favor. | de / en / a | ماذا في السندويشة؟ de queso. | What's in the sandwich? de queso.
+# La cuenta, por favor | الحساب من فضلك | The bill, please
+rule | نسأل عن الثمن: ¿Cuánto es? والجواب: Son cinco euros. | To ask the price: ¿Cuánto es? The answer: Son cinco euros.
+rule | نقول السعر هكذا: 2,50 € = dos euros con cincuenta. | Prices are said like this: 2,50 € = dos euros con cincuenta.
+- La cuenta, por favor. | الحساب من فضلك. | The bill, please.
+- ¿Cuánto es? | كم الحساب؟ | How much is it?
+- Son diez euros. | عشرة يورو. | It's ten euros.
+- ¿Algo más? | شيء آخر؟ | Anything else?
+- Nada más, gracias. | لا شيء آخر، شكرًا. | Nothing else, thank you.
+> ¿Cuánto es? – Son tres euros con veinte. | كم الحساب؟ – ثلاثة يورو وعشرون سنتًا. | How much is it? – Three euros twenty.
+> ¿Algo más? – No, gracias. La cuenta, por favor. | شيء آخر؟ – لا، شكرًا. الحساب من فضلك. | Anything else? – No, thanks. The bill, please.
+? Quiero pagar: la ___, por favor. | cuenta / taza / hora | نريد أن ندفع: la cuenta. | We want to pay: la cuenta.
+? ¿___ es? – Son ocho euros. | Cuánto / Cuándo / Quién | نسأل عن الثمن بـ Cuánto. | We ask the price with Cuánto.
+? ¿Algo más? – ___ más, gracias. | Nada / Sí / Algo | لا شيء آخر: Nada más. | Nothing else: Nada más.
+? ¿Cuánto es? – ___ seis euros, señora. | Son / Es / Hay | ستة يورو جمع: Son. | Six euros is plural: Son.
+? ¿Cuánto es? – Dos euros ___ cincuenta. | con / en / de | 2,50 = dos con cincuenta. | 2,50 = dos con cincuenta.
+# Tengo hambre, tengo sed | أنا جائع، أنا عطشان | I'm hungry, I'm thirsty
+rule | الجوع والعطش مع tener: Tengo hambre. Tengo sed. | Hunger and thirst take tener: Tengo hambre. Tengo sed.
+rule | نزيد المعنى بـ mucha: Tengo mucha hambre. | To make it stronger, use mucha: Tengo mucha hambre.
+rule | agua مؤنثة لكن نقول el agua ليسهل النطق: el agua fría. | agua is feminine, but we say el agua because it's easier to say: el agua fría.
+- Tengo hambre. | أنا جائع. | I'm hungry.
+- Tengo mucha sed. | أنا عطشان جدًا. | I'm very thirsty.
+- ¿Tienes hambre? | هل أنت جائع؟ | Are you hungry?
+- agua fría | ماء بارد | cold water
+> Tengo mucha hambre. ¿Comemos? | أنا جائع جدًا. هل نأكل؟ | I'm very hungry. Shall we eat?
+> Omar tiene sed: bebe un vaso de agua. | عمر عطشان: يشرب كأس ماء. | Omar is thirsty: he drinks a glass of water.
+? ___ hambre: quiero un bocadillo. | Tengo / Soy / Estoy | الجوع مع tener: Tengo. | Hunger takes tener: Tengo.
+? Tengo ___: quiero agua. | sed / hambre / pan | نريد ماء = sed. | We want water = sed.
+? Los niños ___ mucha hambre. | tienen / son / tiene | الأولاد = هم: tienen. | The children = they: tienen.
+? ___ agua está muy fría. | El / La / Los | نقول el agua. | We say el agua.
+? Tengo ___ sed. | mucha / muy / mucho | sed مؤنث: mucha sed. | sed is feminine: mucha sed.
+
+@words W2 | الأكل والوجبات | Food and meals
+el desayuno | الفطور | breakfast | El desayuno es a las ocho. | الفطور الساعة الثامنة. | Breakfast is at eight. | 🥐
+la comida | الطعام، الغداء | food, lunch | La comida de mi madre es muy buena. | طعام أمي لذيذ جدًا. | My mother's food is very good. | 🍲
+la cena | العشاء | dinner | La cena es a las nueve. | العشاء الساعة التاسعة. | Dinner is at nine. | 🌙
+el pan | الخبز | bread | Como pan con queso. | آكل الخبز مع الجبن. | I eat bread with cheese. | 🥖
+el arroz | الأرز | rice | Hoy hay arroz con pollo. | اليوم يوجد أرز بالدجاج. | Today there's chicken with rice. | 🍚
+el pollo | الدجاج | chicken | Quiero pollo con ensalada. | أريد دجاجًا مع سلطة. | I want chicken with salad. | 🍗
+el pescado | السمك | fish | El pescado es para Lina. | السمك للينا. | The fish is for Lina. | 🐟
+la ensalada | السلطة | salad | Prefiero la ensalada sin sal. | أفضّل السلطة بلا ملح. | I prefer salad without salt. | 🥗
+la sopa | الشوربة | soup | La sopa está muy caliente. | الشوربة ساخنة جدًا. | The soup is very hot. | 🥣
+la fruta | الفاكهة | fruit | Como fruta por la mañana. | آكل الفاكهة صباحًا. | I eat fruit in the morning. | 🍎
+el huevo | البيضة | egg | Quiero un huevo con pan. | أريد بيضة مع خبز. | I want an egg with bread. | 🥚
+el postre | الحلوى بعد الأكل | dessert | De postre hay fruta. | للحلوى توجد فاكهة. | There's fruit for dessert. | 🍮
+* No como {carne}, como pescado. | لا آكل اللحم، آكل السمك. | I don't eat meat, I eat fish.
+* De {primero}, una sopa. | طبقي الأول شوربة. | Soup as a first course.
+* ¿Qué {quieres} de postre? | ماذا تريد للحلوى؟ | What do you want for dessert?
+* En España la {cena} es tarde. | في إسبانيا العشاء متأخر. | In Spain dinner is late.
+* {Prefiero} el arroz con pollo. | أفضّل الأرز بالدجاج. | I prefer rice with chicken.
+* ¿{Puedo} comer aquí? | هل يمكنني أن آكل هنا؟ | Can I eat here?
+
+@lesson G1 | Querer y preferir | يريد ويفضّل | To want and to prefer
+intro | فعلان مهمان في كل مطعم: querer (يريد) وpreferir (يفضّل). الحرف e في الوسط يصير ie، إلا مع nosotros وvosotros. | Two verbs you need in every restaurant: querer (to want) and preferir (to prefer). The e in the middle becomes ie, except with nosotros and vosotros.
+sum | quiero، quieres، quiere، queremos، queréis، quieren. وكذلك prefiero، preferimos. | quiero, quieres, quiere, queremos, queréis, quieren. In the same way: prefiero, preferimos.
+# Quiero, queremos | الحرف e يصير ie | e becomes ie
+rule | querer: quiero، quieres، quiere، quieren. | querer: quiero, quieres, quiere, quieren.
+rule | nosotros وvosotros بلا تغيير: queremos، queréis. | nosotros and vosotros don't change: queremos, queréis.
+rule | preferir مثلها: prefiero، prefieres، prefiere، preferimos، preferís، prefieren. | preferir is the same: prefiero, prefieres, prefiere, preferimos, preferís, prefieren.
+- quiero té | أريد شايًا | I want tea
+- ¿quieres agua? | هل تريد ماء؟ | do you want water?
+- prefiere el pan | يفضّل الخبز | he prefers bread
+- queremos comer | نريد أن نأكل | we want to eat
+- prefieren la sopa | يفضّلون الشوربة | they prefer the soup
+> Quiero arroz, pero mi hermano prefiere pan. | أريد أرزًا، لكن أخي يفضّل الخبز. | I want rice, but my brother prefers bread.
+> ¿Queréis postre? – No, queremos café. | هل تريدون حلوى؟ – لا، نريد قهوة. | Do you want dessert? – No, we want coffee.
+? Yo ___ un zumo, por favor. | quiero / quiere / quieres | yo: quiero. | yo: quiero.
+? Nosotros ___ dos cafés. | queremos / quieren / quiere | nosotros بلا ie: queremos. | nosotros has no ie: queremos.
+? Mi padre ___ el té. | prefiere / prefiero / prefieren | أبي = هو: prefiere. | My father = he: prefiere.
+? ¿Tú ___ pollo o pescado? | prefieres / prefiere / preferís | tú: prefieres. | tú: prefieres.
+? Los niños ___ fruta. | quieren / quiere / queremos | الأولاد = هم: quieren. | The children = they: quieren.
+? ¿Vosotros ___ comer ahora? | queréis / quieren / quieres | vosotros بلا ie: queréis. | vosotros has no ie: queréis.
+# Quiero comer | أريد أن آكل | I want to eat
+rule | بعد querer وpreferir نضع اسمًا أو فعلًا بصيغة المصدر: Quiero pan. Quiero comer. | After querer and preferir use a noun or an infinitive: Quiero pan. Quiero comer.
+rule | لا نقول que بين الفعلين هنا: Quiero beber agua. | There is no que between the two verbs here: Quiero beber agua.
+rule | بأدب أكثر: Quería un café = أودّ قهوة. | More polite: Quería un café = I'd like a coffee.
+- Quiero beber agua. | أريد أن أشرب ماء. | I want to drink water.
+- Prefiero comer en casa. | أفضّل أن آكل في البيت. | I prefer to eat at home.
+- ¿Qué quieres comer? | ماذا تريد أن تأكل؟ | What do you want to eat?
+- Quería un café. | أودّ قهوة. | I'd like a coffee.
+> Hoy no quiero comer carne, prefiero la ensalada. | اليوم لا أريد أن آكل اللحم، أفضّل السلطة. | I don't want to eat meat today, I prefer the salad.
+> Marta quiere aprender árabe. | مارتا تريد أن تتعلّم العربية. | Marta wants to learn Arabic.
+? Quiero ___ un té. | beber / bebo / bebe | بعد quiero المصدر: beber. | After quiero use the infinitive: beber.
+? Lina prefiere ___ en casa. | cenar / cena / ceno | بعد prefiere المصدر: cenar. | After prefiere use the infinitive: cenar.
+? No ___ carne: soy vegetariano. | quiero / quiere / quieres | أتكلم عن نفسي (soy): quiero. | I'm talking about myself (soy): quiero.
+? ¿Qué quieres ___? – Arroz con pollo. | comer / comes / como | بعد quieres المصدر: comer. | After quieres use the infinitive: comer.
+? Mis padres quieren ___ en Madrid. | vivir / viven / vive | بعد quieren المصدر: vivir. | After quieren use the infinitive: vivir.
+? ¿Quieres café? – No, gracias, ___ el té. | prefiero / prefiere / prefieres | أجيب عن نفسي: prefiero. | I answer for myself: prefiero.
+
+@lesson G2 | Poder y pedir | يستطيع ويطلب | Can, and to ask for
+intro | فعلان آخران يتغيّر حرفهما الأوسط: poder (يستطيع) تصير puedo، وpedir (يطلب) تصير pido. | Two more verbs that change in the middle: poder (can) becomes puedo, and pedir (to ask for, to order) becomes pido.
+sum | o ← ue: puedo، podemos. و e ← i: pido، pedimos. ومع nosotros لا تغيير. | o → ue: puedo, podemos. e → i: pido, pedimos. No change with nosotros.
+# ¿Puedo…? | هل أستطيع؟ | Can I…?
+rule | poder: puedo، puedes، puede، podemos، podéis، pueden. | poder: puedo, puedes, puede, podemos, podéis, pueden.
+rule | بعده فعل بصيغة المصدر: ¿Puedo pagar? = هل يمكنني أن أدفع؟ | It is followed by an infinitive: ¿Puedo pagar? = Can I pay?
+rule | نطلب مساعدة بأدب: ¿Puedes abrir la puerta? | Ask for help politely: ¿Puedes abrir la puerta?
+- ¿Puedo pagar? | هل يمكنني أن أدفع؟ | Can I pay?
+- No puedo comer más. | لا أستطيع أن آكل أكثر. | I can't eat any more.
+- ¿Puedes repetir? | هل يمكنك أن تعيد؟ | Can you repeat?
+- Podemos quedar hoy. | يمكننا أن نلتقي اليوم. | We can meet today.
+- No pueden venir. | لا يستطيعون المجيء. | They can't come.
+> ¿Podemos comer aquí? – Sí, claro. | هل يمكننا أن نأكل هنا؟ – نعم، طبعًا. | Can we eat here? – Yes, of course.
+> Omar no puede beber leche. | عمر لا يستطيع أن يشرب الحليب. | Omar can't drink milk.
+? ¿___ pagar con tarjeta? – Sí, claro, puede pagar con tarjeta. | Puedo / Podéis / Puedes | الجواب puede، فأنا أسأل عن نفسي: puedo. | The answer is puede, so I ask about myself: puedo.
+? Nosotros no ___ comer tarde. | podemos / pueden / puede | nosotros بلا ue: podemos. | nosotros has no ue: podemos.
+? Omar, ¿tú ___ abrir la ventana, por favor? | puedes / puede / podéis | tú: puedes. | tú: puedes.
+? Mi abuela no ___ comer azúcar. | puede / puedo / pueden | جدتي = هي: puede. | My grandmother = she: puede.
+? ¿Puedes ___ más despacio? | hablar / hablas / hablo | بعد puedes المصدر: hablar. | After puedes use the infinitive: hablar.
+? Mis amigos no ___ quedar hoy. | pueden / puede / podemos | أصدقائي = هم: pueden. | My friends = they: pueden.
+# Pido un té | أطلب شايًا | I order a tea
+rule | pedir: pido، pides، pide، pedimos، pedís، piden. | pedir: pido, pides, pide, pedimos, pedís, piden.
+rule | نطلب شيئًا مباشرة بلا حرف: Pido la cuenta. | What you ask for comes straight after it: Pido la cuenta.
+rule | لا تخلط: pedir = يطلب شيئًا، preguntar = يسأل سؤالًا. | Don't mix them up: pedir = ask for a thing, preguntar = ask a question.
+- pido un café | أطلب قهوة | I order a coffee
+- ¿qué pides? | ماذا تطلب؟ | what are you having?
+- pedimos la cuenta | نطلب الحساب | we ask for the bill
+- piden arroz | يطلبون الأرز | they order rice
+- pregunto la hora | أسأل عن الساعة | I ask the time
+> Yo pido la sopa. ¿Tú qué pides? | أنا أطلب الشوربة. وأنت ماذا تطلب؟ | I'm having the soup. What are you having?
+> Siempre pedimos pescado aquí. | نطلب السمك هنا دائمًا. | We always order fish here.
+? Yo ___ una ensalada. | pido / pide / pides | yo: pido. | yo: pido.
+? Sara ___ un zumo al camarero. | pide / pregunta / pido | نطلب شيئًا: pedir. سارة: pide. | Asking for a thing: pedir. Sara: pide.
+? Nosotros ___ la cuenta. | pedimos / piden / pido | nosotros بلا تغيير: pedimos. | nosotros doesn't change: pedimos.
+? Lina ___: «¿Qué hora es?» | pregunta / pide / puede | هذا سؤال: preguntar. | This is a question: preguntar.
+? Mis hermanos ___ pollo con arroz. | piden / pide / pedís | إخوتي = هم: piden. | My brothers = they: piden.
+? ¿Qué ___ tú de postre? | pides / pide / pedís | tú: pides. | tú: pides.
+
+@lesson R1 | Lectura: Comemos en el bar de Rosa | نص للقراءة: نأكل عند روسا | Reading: Lunch at Rosa's
+intro | عمر ومارتا جائعان بعد الدرس، فيذهبان إلى مقهى روسا. ماذا يطلبان؟ وكم يدفعان؟ | Omar and Marta are hungry after class, so they go to Rosa's café. What do they order, and how much do they pay?
+sum | فهمنا الحوار، وصرنا نطلب وجبة كاملة: أولًا وثانيًا وحلوى. | We understood the dialogue and can order a whole meal: first course, second course and dessert.
+# ¿Qué queréis comer? | ماذا تريدان أن تأكلا؟ | What would you like to eat?
+rule | «menú del día» وجبة الظهر بسعر واحد: طبق أول وثانٍ وحلوى. | The “menú del día” is a set lunch at one price: first course, second course and dessert.
+- de primero | الطبق الأول | as a first course
+- de segundo | الطبق الثاني | as a second course
+- los dos | كلاهما | both of them
+- claro | طبعًا | of course
+> Rosa: ¡Hola, chicos! ¿Qué queréis comer? | روسا: مرحبًا! ماذا تريدان أن تأكلا؟ | Rosa: Hi there! What would you like to eat?
+> Marta: El menú del día. De primero, sopa. | مارتا: وجبة اليوم. الطبق الأول شوربة. | Marta: The menu of the day. Soup as a first course.
+> Omar: Yo prefiero la ensalada. ¿Tiene carne? | عمر: أنا أفضّل السلطة. هل فيها لحم؟ | Omar: I prefer the salad. Does it have meat in it?
+> Rosa: No, solo tomate y huevo. ¿Y de segundo? | روسا: لا، فقط بندورة وبيض. والطبق الثاني؟ | Rosa: No, just tomato and egg. And the second course?
+> Omar: Pescado para los dos. Y agua, por favor. | عمر: سمك لنا نحن الاثنين. وماء من فضلك. | Omar: Fish for both of us. And water, please.
+> Rosa: Muy bien. De postre hay fruta. | روسا: جيد جدًا. للحلوى توجد فاكهة. | Rosa: Very good. There's fruit for dessert.
+> Marta: ¡Qué rico! Rosa, ¿puedo pedir la cuenta? | مارتا: ما ألذّه! روسا، هل يمكنني أن أطلب الحساب؟ | Marta: Delicious! Rosa, can I ask for the bill?
+> Rosa: Claro. Son veinticuatro euros. | روسا: طبعًا. أربعة وعشرون يورو. | Rosa: Of course. It's twenty-four euros.
+? De primero, Marta pide ___. | sopa / ensalada / fruta | مارتا: De primero, sopa. | Marta: De primero, sopa.
+? Omar prefiere ___. | la ensalada / la sopa / la carne | عمر: Yo prefiero la ensalada. | Omar: Yo prefiero la ensalada.
+? En la ensalada hay tomate y ___. | huevo / pollo / queso | روسا: solo tomate y huevo. | Rosa: solo tomate y huevo.
+? De segundo, los dos comen ___. | pescado / pollo / arroz | عمر: Pescado para los dos. | Omar: Pescado para los dos.
+? De postre hay ___. | fruta / pan / leche | روسا: De postre hay fruta. | Rosa: De postre hay fruta.
+? La cuenta son ___ euros. | veinticuatro / catorce / cuarenta | روسا: Son veinticuatro euros. | Rosa: Son veinticuatro euros.
+# Como en España | نأكل مثل أهل إسبانيا | Eating the Spanish way
+rule | الوجبات أفعال أيضًا: desayunar (يفطر)، comer (يتغدّى)، cenar (يتعشّى). | Meals are verbs too: desayunar (have breakfast), comer (have lunch), cenar (have dinner).
+rule | لنمدح الطعام: ¡Qué rico! أو Está muy bueno. | To praise food: ¡Qué rico! or Está muy bueno.
+rule | للسؤال عن المكوّنات: ¿Tiene carne? ¿Lleva leche? | To ask what's in it: ¿Tiene carne? ¿Lleva leche?
+- Desayuno a las siete. | أفطر الساعة السابعة. | I have breakfast at seven.
+- Cenamos a las nueve. | نتعشّى الساعة التاسعة. | We have dinner at nine.
+- ¡Qué rico! | ما ألذّه! | Delicious!
+- ¡Buen provecho! | صحتين! بالهناء والشفاء! | Enjoy your meal!
+> Desayuno café y una tostada. | أفطر قهوة وخبزًا محمّصًا. | I have coffee and toast for breakfast.
+> Perdón, ¿la sopa tiene carne? | عفوًا، هل في الشوربة لحم؟ | Excuse me, is there meat in the soup?
+? Por la mañana, a las siete, ___ café y pan. | desayuno / ceno / pregunto | صباحًا = desayunar. | In the morning = desayunar.
+? A las nueve de la noche, mi familia ___. | cena / desayuna / cenar | مساءً = cenar. عائلتي = هي: cena. | In the evening = cenar. My family = it: cena.
+? El pescado está muy bueno. ¡Qué ___! | rico / rica / ricos | نمدح الطعام، وpescado مذكر: ¡Qué rico! | To praise food; pescado is masculine: ¡Qué rico!
+? No como carne. ¿La ensalada ___ carne? | tiene / quiere / pide | «فيها» = tiene. | “Does it have…” = tiene.
+? De ___ quiero una sopa y de segundo, pollo. | primero / postre / primera | قبل الثاني يأتي الأول: de primero. | Before the second comes the first: de primero.
+
+@lesson Q1 | Repaso: unidad 7 | مراجعة الوحدة 7 | Review: unit 7
+intro | مراجعة الطلب في المقهى، والوجبات، والأفعال querer، preferir، poder، pedir. | Review of ordering in a café, meals, and the verbs querer, preferir, poder, pedir.
+sum | راجعنا الوحدة 7. التالي: التسوّق والأسعار. | Unit 7 reviewed. Next: shopping and prices.
+words
+# A la mesa | إلى المائدة | At the table
+rule | e ← ie: quiero، prefiero. و o ← ue: puedo. و e ← i: pido. | e → ie: quiero, prefiero. o → ue: puedo. e → i: pido.
+rule | مع nosotros لا تغيير: queremos، podemos، pedimos. | No change with nosotros: queremos, podemos, pedimos.
+- ¿Podéis esperar? | هل يمكنكم الانتظار؟ | Can you wait?
+- Preferimos el arroz. | نفضّل الأرز. | We prefer the rice.
+- ¿Quién pide postre? | من يطلب الحلوى؟ | Who's having dessert?
+- un vaso de leche | كأس حليب | a glass of milk
+> Tengo hambre, pero no puedo comer ahora. | أنا جائع لكني لا أستطيع أن آكل الآن. | I'm hungry, but I can't eat now.
+> Mis tíos quieren café y yo pido un té. | أعمامي يريدون قهوة وأنا أطلب شايًا. | My uncles want coffee and I'm having tea.
+? Zaid y yo ___ un café. | queremos / quieren / quiero | زيد وأنا = نحن: queremos. | Zaid and I = we: queremos.
+? Mi madre ___ el té sin azúcar. | prefiere / prefieren / prefiero | أمي = هي: prefiere. | My mother = she: prefiere.
+? No ___ ir hoy: tengo clase. | puedo / puede / podéis | أنا (tengo): puedo. | I (tengo): puedo.
+? Los niños tienen ___: quieren agua. | sed / hambre / años | يريدون ماء = sed. | They want water = sed.
+? ¿Quieres ___ en casa o en el bar? | comer / comes / come | بعد quieres المصدر: comer. | After quieres use the infinitive: comer.
+? Camarero, ¿___ es? – Son quince euros. | cuánto / cuándo / cómo | نسأل عن الثمن: ¿Cuánto es? | To ask the price: ¿Cuánto es?
+? Mis primas ___ pescado de segundo. | piden / pide / pedimos | بنات عمي = هنّ: piden. | My cousins = they: piden.
+? ___ agua está en la mesa. | El / La / Los | نقول el agua. | We say el agua.

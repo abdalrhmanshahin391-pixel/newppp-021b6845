@@ -1,4 +1,5 @@
 // Shapes shared by the study page and its server functions (no server code here).
+import type { CourseLanguage } from "@/lib/course-language";
 import type { GuideContent } from "@/lib/guides/guide-content";
 
 export type StudyLessonData = {
@@ -7,8 +8,8 @@ export type StudyLessonData = {
     title: string;
     title_ar: string;
     topic: string;
-    /** Set on a French lesson, so Uzywa's written help knows which language it is about. */
-    language?: "fr";
+    /** Set on a French or Spanish lesson, so Uzywa's written help knows which language it is about. */
+    language?: CourseLanguage;
     objectives: { id: string; text: string; text_ar: string }[];
   };
   guide: {

@@ -1,0 +1,251 @@
+@unit 12 | يومي من الصبح للمسا | My day from morning to night
+
+@words W1 | روتين اليوم | Daily routine
+despertarse | يستيقظ | to wake up | A Omar no le gusta despertarse tarde. | عمر لا يحب أن يستيقظ متأخرًا. | Omar doesn't like waking up late. | 🌅
+levantarse | ينهض من السرير | to get up | Mi hijo no quiere levantarse. | ابني لا يريد أن ينهض. | My son doesn't want to get up. | 🛏️
+ducharse | يستحمّ (دش) | to have a shower | Ella prefiere ducharse por la noche. | هي تفضّل أن تستحمّ ليلًا. | She prefers to shower at night. | 🚿
+lavarse | يغسل (يديه، وجهه) | to wash (oneself) | El niño puede lavarse solo. | الولد يستطيع أن يغتسل وحده. | The boy can wash by himself. | 🧼
+vestirse | يلبس ثيابه | to get dressed | A la niña le gusta vestirse sola. | البنت تحب أن تلبس وحدها. | The girl likes getting dressed by herself. | 👗
+peinarse | يمشّط شعره | to comb one's hair | Leo no quiere peinarse hoy. | ليو لا يريد أن يمشّط شعره اليوم. | Leo doesn't want to comb his hair today. | 💇
+afeitarse | يحلق ذقنه | to shave | Mi padre prefiere afeitarse en casa. | أبي يفضّل أن يحلق في البيت. | My father prefers to shave at home. | 🪒
+cepillarse | يفرّش (أسنانه، شعره) | to brush (one's teeth, hair) | Sara quiere cepillarse los dientes. | سارة تريد أن تفرّش أسنانها. | Sara wants to brush her teeth. | 🪥
+acostarse | يذهب إلى النوم | to go to bed | Mi abuela prefiere acostarse pronto. | جدتي تفضّل أن تنام مبكرًا. | My grandmother prefers to go to bed early. | 🌙
+el despertador | المنبّه | alarm clock | El despertador suena a las seis. | المنبّه يرنّ في السادسة. | The alarm rings at six. | ⏰
+la rutina | الروتين | routine | Mi rutina es muy sencilla. | روتيني بسيط جدًا. | My routine is very simple. | 🔁
+temprano | مبكرًا، باكرًا | early | Los viernes no salgo temprano. | أيام الجمعة لا أخرج مبكرًا. | On Fridays I don't go out early. | 🐓
+* Me {levanto} a las siete. | أنهض في السابعة. | I get up at seven.
+* Lina se {ducha} por la mañana. | لينا تستحمّ في الصباح. | Lina has a shower in the morning.
+* ¿A qué hora te {acuestas}? | متى تذهب إلى النوم؟ | What time do you go to bed?
+* Los niños se {lavan} las manos. | الأطفال يغسلون أيديهم. | The children wash their hands.
+* Mi tío se {afeita} todos los días. | عمي يحلق ذقنه كل يوم. | My uncle shaves every day.
+* No oigo nunca el {despertador}. | لا أسمع المنبّه أبدًا. | I never hear the alarm clock.
+
+@lesson S1 | Mi día | يومي | My day
+intro | نحكي عن يوم كامل بالساعة: من المنبّه إلى النوم. أفعال الصباح معها كلمة صغيرة me، نحفظها الآن كما هي. | We tell a whole day with times, from the alarm to bedtime. The morning verbs carry a small word, me: for now we learn them as they are.
+sum | صرنا نحكي يومنا: Me levanto a las siete، me ducho، desayuno y salgo de casa. | We can tell our day: Me levanto a las siete, me ducho, desayuno y salgo de casa.
+# Por la mañana | في الصباح | In the morning
+rule | أفعال الصباح معها me: me despierto، me levanto، me ducho، me visto. | Morning verbs come with me: me despierto, me levanto, me ducho, me visto.
+rule | الساعة مع a: Me levanto a las siete. | The time takes a: Me levanto a las siete.
+rule | نرتّب: primero، luego، después. | We put things in order: primero, luego, después.
+- Me despierto. | أستيقظ. | I wake up.
+- Me levanto. | أنهض. | I get up.
+- Me ducho. | أستحمّ. | I have a shower.
+- Me visto. | ألبس ثيابي. | I get dressed.
+- Desayuno. | أتناول الفطور. | I have breakfast.
+- Salgo de casa. | أخرج من البيت. | I leave home.
+> Me levanto a las seis y luego me ducho. | أنهض في السادسة ثم أستحمّ. | I get up at six and then I have a shower.
+> Desayuno pan con aceite y salgo a las siete y media. | أفطر خبزًا بالزيت وأخرج في السابعة والنصف. | I have bread and oil for breakfast and leave at half past seven.
+? Yo ___ levanto a las siete. | me / mi / yo | الكلمة الصغيرة مع yo هي me. | The small word with yo is me.
+? Me levanto ___ las seis y media. | a / en / de | الساعة مع a: a las seis. | The time takes a: a las seis.
+? Primero me ducho y ___ me visto. | luego / nunca / hasta | الخطوة الثانية: luego = ثم. | The second step: luego = then.
+? Me ___: una camisa blanca y un pantalón. | visto / ducho / acuesto | ثياب: me visto. | Clothes: me visto.
+? En la cocina ___ café con leche y pan. | desayuno / me levanto / me ducho | خبز وقهوة: desayuno. | Bread and coffee: desayuno.
+? El ___ suena a las seis de la mañana. | despertador / semáforo / partido | المنبّه يرنّ: el despertador. | The alarm clock rings: el despertador.
+# Por la tarde y por la noche | بعد الظهر وفي الليل | In the afternoon and at night
+rule | por la mañana، por la tarde، por la noche: وقت بلا ساعة محددة. | por la mañana, por la tarde, por la noche: no exact time.
+rule | مع ساعة محددة نقول de: a las ocho de la tarde. | With an exact time we say de: a las ocho de la tarde.
+rule | في إسبانيا يتأخر الغداء (الثانية) والعشاء (التاسعة). | In Spain lunch (two o'clock) and dinner (nine o'clock) are late.
+- Vuelvo a casa. | أعود إلى البيت. | I go back home.
+- Ceno a las nueve. | أتعشّى في التاسعة. | I have dinner at nine.
+- Me acuesto tarde. | أنام متأخرًا. | I go to bed late.
+- Duermo ocho horas. | أنام ثماني ساعات. | I sleep eight hours.
+- antes de cenar | قبل العشاء | before dinner
+- después de cenar | بعد العشاء | after dinner
+> Por la tarde hago los deberes y juego un poco. | بعد الظهر أعمل واجباتي وألعب قليلًا. | In the afternoon I do my homework and play a little.
+> Me acuesto a las once de la noche. | أنام في الحادية عشرة ليلًا. | I go to bed at eleven at night.
+? Me acuesto a las once ___ la noche. | de / por / en | مع ساعة محددة: de la noche. | With an exact time: de la noche.
+? Leo un poco ___ la noche, en la cama. | por / de / con | بلا ساعة محددة: por la noche. | No exact time: por la noche.
+? Tengo sueño: me ___. | acuesto / levanto / ducho | نعسان، إذن أذهب إلى النوم. | I'm sleepy, so I go to bed.
+? ___ de cenar me lavo los dientes y me acuesto. | Después / Antes / Luego | ننام بعد العشاء: después de. | We go to bed after dinner: después de.
+? En mi casa ___ sopa a las nueve de la noche. | cenamos / desayunamos / nos levantamos | طعام الليل: cenar. | The evening meal: cenar.
+? Por la tarde ___ a casa en autobús. | vuelvo / me visto / duermo | أعود إلى البيت: vuelvo a casa. | I go back home: vuelvo a casa.
+
+@words W2 | أعمال البيت | Housework
+limpiar | ينظّف | to clean | Hoy podemos limpiar la cocina. | اليوم يمكننا أن ننظّف المطبخ. | We can clean the kitchen today. | 🧽
+barrer | يكنس | to sweep | No me gusta barrer. | لا أحب الكنس. | I don't like sweeping. | 🍂
+fregar | يغسل الصحون، يمسح الأرض | to wash up, to mop | ¿Quién quiere fregar los platos? | من يريد أن يغسل الصحون؟ | Who wants to wash the dishes? | 🫧
+planchar | يكوي | to iron | Pablo prefiere planchar por la noche. | بابلو يفضّل الكيّ ليلًا. | Pablo prefers to iron at night. | 👔
+ordenar | يرتّب | to tidy | Voy a mi cuarto a ordenar mis cosas. | أذهب إلى غرفتي لأرتّب أشيائي. | I'm going to my room to tidy my things. | 📦
+la basura | القمامة | rubbish | ¿Quién baja la basura hoy? | من يُنزل القمامة اليوم؟ | Who takes the rubbish down today? | 🗑️
+la escoba | المكنسة | broom | La escoba está detrás de la puerta. | المكنسة خلف الباب. | The broom is behind the door. | 🧹
+sucio | وسخ، متّسخ | dirty | El suelo está muy sucio. | الأرض وسخة جدًا. | The floor is very dirty. | 🐾
+limpio | نظيف | clean | El baño ya está limpio. | الحمّام صار نظيفًا. | The bathroom is clean now. | ✨
+hacer la cama | يرتّب السرير | to make the bed | A Leo no le gusta hacer la cama. | ليو لا يحب ترتيب السرير. | Leo doesn't like making the bed. | 🛌
+poner la mesa | يجهّز المائدة | to set the table | Los niños pueden poner la mesa. | الأطفال يستطيعون تجهيز المائدة. | The children can set the table. | 🍽️
+la colada | غسيل الملابس | the washing, laundry | Mi marido hace la colada. | زوجي يغسل الملابس. | My husband does the washing. | 🧺
+* Los sábados {limpiamos} toda la casa. | أيام السبت ننظّف كل البيت. | On Saturdays we clean the whole house.
+* Yo {friego} los platos después de comer. | أنا أغسل الصحون بعد الغداء. | I wash the dishes after lunch.
+* Las ventanas están {sucias}. | النوافذ وسخة. | The windows are dirty.
+* ¿Quién saca la {basura} esta noche? | من يُخرج القمامة الليلة؟ | Who takes the rubbish out tonight?
+* Mi hermana {plancha} las camisas. | أختي تكوي القمصان. | My sister irons the shirts.
+* Hago la {cama} todas las mañanas. | أرتّب السرير كل صباح. | I make the bed every morning.
+
+@lesson G1 | Los verbos reflexivos | الأفعال المنعكسة | Reflexive verbs
+intro | lavar = يغسل شيئًا، lavarse = يغتسل. الفرق ضمير صغير يعود على الفاعل ويتغيّر مع الشخص. | lavar = to wash something, lavarse = to wash oneself. The difference is a small pronoun that points back to the subject and changes with the person.
+sum | me، te، se، nos، os، se. الضمير قبل الفعل: No me levanto. ومع المصدر بعده: Quiero levantarme. | me, te, se, nos, os, se. The pronoun goes before the verb: No me levanto. With an infinitive it can go after: Quiero levantarme.
+# me, te, se, nos, os, se | الضمائر | The pronouns
+rule | المفرد: me levanto، te levantas، se levanta. | Singular: me levanto, te levantas, se levanta.
+rule | الجمع: nos levantamos، os levantáis، se levantan. | Plural: nos levantamos, os levantáis, se levantan.
+rule | مع usted وustedes نقول se: ¿A qué hora se levanta usted? | With usted and ustedes we say se: ¿A qué hora se levanta usted?
+- me levanto | أنهض | I get up
+- te levantas | تنهض | you get up
+- se levanta | هو ينهض | he gets up
+- nos levantamos | ننهض | we get up
+- os levantáis | تنهضون | you (plural) get up
+- se levantan | هم ينهضون | they get up
+> Mis padres se levantan a las cinco. | والداي ينهضان في الخامسة. | My parents get up at five.
+> Nosotros nos duchamos por la noche. | نحن نستحمّ ليلًا. | We shower at night.
+? Tú ___ duchas muy rápido. | te / me / se | مع tú: te. | With tú: te.
+? Marta ___ peina en el baño. | se / me / te | مع ella: se. | With ella: se.
+? Nosotros ___ levantamos a las seis. | nos / os / se | مع nosotros: nos. | With nosotros: nos.
+? Vosotros ___ acostáis muy tarde. | os / nos / se | مع vosotros: os. | With vosotros: os.
+? Los niños se ___ las manos. | lavan / lava / lavamos | مع los niños: se lavan. | With los niños: se lavan.
+? Señor Ruiz, ¿a qué hora ___ usted? | se levanta / te levantas / me levanto | مع usted: se levanta. | With usted: se levanta.
+# Me despierto, me acuesto, me visto | أفعال يتغيّر وسطها | Verbs that change inside
+rule | e تصير ie: despertarse ← me despierto، لكن nos despertamos. | e becomes ie: despertarse → me despierto, but nos despertamos.
+rule | o تصير ue: acostarse ← me acuesto، لكن nos acostamos. | o becomes ue: acostarse → me acuesto, but nos acostamos.
+rule | e تصير i: vestirse ← me visto، لكن nos vestimos. | e becomes i: vestirse → me visto, but nos vestimos.
+- te despiertas | تستيقظ | you wake up
+- se acuesta | هي تنام | she goes to bed
+- nos acostamos | ننام | we go to bed
+- se visten | يلبسون ثيابهم | they get dressed
+- me duermo | أغفو | I fall asleep
+> Me despierto a las seis, pero me levanto a las siete. | أستيقظ في السادسة لكنني أنهض في السابعة. | I wake up at six, but I get up at seven.
+> Los sábados nos acostamos tarde. | أيام السبت ننام متأخرين. | On Saturdays we go to bed late.
+? Yo me ___ a las seis y media. | despierto / despierta / despertamos | مع yo: e تصير ie، me despierto. | With yo: e becomes ie, me despierto.
+? Lina se ___ a las diez. | acuesta / acuesto / acostamos | مع ella: o تصير ue، se acuesta. | With ella: o becomes ue, se acuesta.
+? Nosotros nos ___ a las once. | acostamos / acostáis / acuestan | مع nosotros لا يتغيّر الوسط: acostamos. | With nosotros there is no change: acostamos.
+? El niño se ___ solo. | viste / visto / visten | مع él: e تصير i، se viste. | With él: e becomes i, se viste.
+? ¿A qué hora te ___ tú? | despiertas / despierta / despertamos | مع tú: te despiertas. | With tú: te despiertas.
+? Mis hijas se ___ rápido. | visten / vestimos / viste | مع ellas: se visten. | With ellas: se visten.
+# No me levanto, quiero levantarme | مكان الضمير | Where the pronoun goes
+rule | الضمير قبل الفعل مباشرة، وno قبله: No me afeito. | The pronoun goes right before the verb, and no before it: No me afeito.
+rule | مع المصدر نلصقه في الآخر: Quiero ducharme. ¿Puedes acostarte? | With an infinitive we attach it at the end: Quiero ducharme. ¿Puedes acostarte?
+rule | في الأمر يلتصق أيضًا: ¡Levántate! ¡Lávate las manos! | It is attached to the imperative too: ¡Levántate! ¡Lávate las manos!
+- No me levanto. | لا أنهض. | I don't get up.
+- Quiero acostarme. | أريد أن أنام. | I want to go to bed.
+- ¿Quieres ducharte? | هل تريد أن تستحمّ؟ | Do you want to have a shower?
+- ¡Levántate! | انهض! | Get up!
+- Me lavo las manos. | أغسل يديّ. | I wash my hands.
+> Los viernes no nos levantamos temprano. | أيام الجمعة لا ننهض مبكرًا. | On Fridays we don't get up early.
+> Hijo, lávate las manos: vamos a comer. | يا بني، اغسل يديك: سنأكل. | Son, wash your hands: we're going to eat.
+? Los domingos ___ temprano. | no me levanto / me no levanto / no levanto me | الترتيب: no + me + فعل. | The order: no + me + verb.
+? Estoy cansado: quiero ___. | acostarme / me acostar / acostarse | مع yo: acostarme. | With yo: acostarme.
+? ¿Quieres ___ antes de salir? | ducharte / te duchar / ducharse | مع tú: ducharte. | With tú: ducharte.
+? ¡Son las ocho, Leo! ¡___! | Levántate / Levantarte / Te levanta | الأمر والضمير ملتصقان: levántate. | The imperative with the pronoun attached: levántate.
+? Me lavo ___ manos antes de comer. | las / mi / los | نقول las manos، لا mis manos. | We say las manos, not mis manos.
+? Preferimos ___ por la noche. | ducharnos / ducharse / nos duchar | مع nosotros: ducharnos. | With nosotros: ducharnos.
+
+@lesson G2 | ¿Ser o estar? | ser أم estar؟ | Ser or estar?
+intro | للإسبانية فعلان بمعنى «يكون». ser للهوية وما يصف الشيء دائمًا، وestar للمكان والحالة الآن. | Spanish has two verbs for “to be”: ser for identity and what something is like, estar for where it is and how it is now.
+sum | ser: من هو، من أين، مهنته، صفاته. estar: أين هو، وكيف حاله الآن. | ser: who, where from, job, what it is like. estar: where it is and how it is right now.
+# Ser: cómo es | ser: ما هو وكيف هو | Ser: what it is like
+rule | الهوية والأصل والمهنة: Soy Omar. Soy de Zarqa. Soy médico. | Identity, origin, job: Soy Omar. Soy de Zarqa. Soy médico.
+rule | الصفات الدائمة: Mi casa es grande. Lina es alta. | Lasting qualities: Mi casa es grande. Lina es alta.
+rule | الوقت أيضًا مع ser: Son las tres. Hoy es martes. | Time also takes ser: Son las tres. Hoy es martes.
+- Es enfermera. | هي ممرّضة. | She is a nurse.
+- Somos de Jordania. | نحن من الأردن. | We are from Jordan.
+- La mesa es de madera. | الطاولة من خشب. | The table is made of wood.
+- Es la una. | الساعة الواحدة. | It's one o'clock.
+> Mi abuelo es de Nablus y es muy simpático. | جدي من نابلس وهو لطيف جدًا. | My grandfather is from Nablus and he is very nice.
+> La cocina es pequeña, pero es bonita. | المطبخ صغير لكنه جميل. | The kitchen is small but pretty.
+? Mi hermana ___ médica. | es / está / son | المهنة مع ser. | A job takes ser.
+? Nosotros ___ de Jordania. | somos / estamos / son | الأصل مع ser. | Origin takes ser.
+? Hoy ___ miércoles. | es / está / estamos | الأيام مع ser: hoy es. | Days take ser: hoy es.
+? La silla ___ de madera. | es / está / hay | المادة مع ser: es de madera. | Material takes ser: es de madera.
+? ___ las cuatro de la tarde. | Son / Están / Es | الساعة مع ser: son las cuatro. | The time takes ser: son las cuatro.
+? Esta ___ mi amiga Rana. | es / está / estás | الهوية مع ser. | Identity takes ser.
+# Estar: dónde y cómo está | estar: أين وكيف الآن | Estar: where and how now
+rule | المكان: El baño está al fondo. | Place: El baño está al fondo.
+rule | الحالة الآن: Estoy cansada. La sopa está fría. | How it is now: Estoy cansada. La sopa está fría.
+rule | bien وmal دائمًا مع estar: Estoy bien. | bien and mal always take estar: Estoy bien.
+- Estoy enfermo. | أنا مريض. | I'm ill.
+- Está contenta. | هي سعيدة (الآن). | She's happy (now).
+- El café está frío. | القهوة باردة. | The coffee is cold.
+- Está abierto. | هو مفتوح. | It's open.
+- Estamos en casa. | نحن في البيت. | We are at home.
+> El suelo está sucio y la escoba no está aquí. | الأرض وسخة والمكنسة ليست هنا. | The floor is dirty and the broom isn't here.
+> Hoy estoy muy cansado y un poco triste. | اليوم أنا متعب جدًا وحزين قليلًا. | Today I'm very tired and a bit sad.
+? Mi madre ___ en la cocina. | está / es / son | المكان مع estar. | A place takes estar.
+? ¡Uf! Mi café ___ frío ahora. | está / es / hay | حالة الآن: está frío. | Its state now: está frío.
+? ¿Cómo estás? – ___ muy bien. | Estoy / Soy / Es | مع bien: estar. | With bien: estar.
+? La tienda ___ cerrada hoy. | está / es / hay | مفتوح ومغلق مع estar. | Open and closed take estar.
+? Hoy los niños ___ cansados. | están / son / es | حالة الآن: están cansados. | How they are now: están cansados.
+? La escoba no ___ aquí. | está / es / hay | مكان الشيء: está. | Where a thing is: está.
+# ¿Es o está? | es أم está؟ | Es or está?
+rule | قارن: Lina es alegre (طبعها). Lina está contenta (الآن). | Compare: Lina es alegre (her character). Lina está contenta (now).
+rule | es aburrido = مملّ. está aburrido = يشعر بالملل. | es aburrido = boring. está aburrido = bored.
+rule | اسأل نفسك: ما هو؟ ser. أين هو أو كيف حاله الآن؟ estar. | Ask yourself: what is it? ser. Where is it, or how is it now? estar.
+- El libro es aburrido. | الكتاب مملّ. | The book is boring.
+- Pablo está aburrido. | بابلو يشعر بالملل. | Pablo is bored.
+- ¿Cómo es tu casa? | كيف هو بيتك؟ (صفاته) | What is your house like?
+- ¿Cómo está tu padre? | كيف حال أبيك؟ | How is your father?
+> Mi cuarto es grande, pero hoy está sucio. | غرفتي كبيرة لكنها اليوم وسخة. | My room is big, but today it's dirty.
+> Amán es la capital de Jordania y está cerca de Zarqa. | عمّان عاصمة الأردن وهي قريبة من الزرقاء. | Amman is the capital of Jordan and it's near Zarqa.
+? Málaga ___ una ciudad y está en el sur. | es / está / hay | ما هي؟ مدينة: ser. | What is it? A city: ser.
+? Para mí, las películas largas ___ aburridas. | son / están / es | الأفلام مملّة: ser aburrido. | The films are boring: ser aburrido.
+? Leo no tiene juguetes y hoy ___ aburrido. | está / es / hay | يشعر بالملل الآن: estar aburrido. | He's bored now: estar aburrido.
+? – ¿Cómo ___ tu padre? – Mejor, gracias. | está / es / son | نسأل عن حاله: está. | We ask how he is: está.
+? – ¿Cómo ___ tu casa? – Grande y bonita. | es / está / hay | نسأل عن صفاته: es. | We ask what it is like: es.
+? Mis platos son blancos, pero ahora ___ sucios. | están / son / es | حالة الآن: están sucios. | How they are now: están sucios.
+
+@lesson R1 | Lectura: Tres amigos en un piso | نص للقراءة: ثلاثة أصدقاء في شقة | Reading: Three friends in a flat
+intro | زيد يسكن مع زميلين في شقة في بلنسية. لكل واحد روتين مختلف، والمطبخ دائمًا وسخ! | Zaid shares a flat in Valencia with two friends. Each has a different routine, and the kitchen is always dirty!
+sum | فهمنا روتين الأصدقاء الثلاثة وحلّهم لأعمال البيت، وصرنا نقول cada uno وentre todos. | We understood the three friends' routines and how they share the housework, and can say cada uno and entre todos.
+# El plan de Zaid | خطة زيد | Zaid's plan
+rule | اقرأ واسأل: من ينهض أولًا؟ من ينام أخيرًا؟ وما الحل للمطبخ؟ | Read and ask: who gets up first? Who goes to bed last? And what is the solution for the kitchen?
+- el compañero de piso | زميل السكن | flatmate
+- mientras Zaid duerme | بينما زيد نائم | while Zaid is asleep
+- entre todos | جميعًا معًا | all together
+- el horario | جدول المواعيد | timetable
+> Zaid vive en un piso con Iván y con Hugo. | زيد يسكن في شقة مع إيفان وأوغو. | Zaid lives in a flat with Iván and Hugo.
+> Iván trabaja en un hospital: se levanta a las cinco. | إيفان يعمل في مستشفى: ينهض في الخامسة. | Iván works in a hospital: he gets up at five.
+> Se ducha, se viste y sale mientras Zaid duerme. | يستحمّ ويلبس ويخرج بينما زيد نائم. | He showers, gets dressed and leaves while Zaid is asleep.
+> Hugo es cocinero. Vuelve a casa a la una de la noche. | أوغو طبّاخ. يعود إلى البيت في الواحدة ليلًا. | Hugo is a cook. He comes home at one in the morning.
+> Zaid tiene clase a las nueve y siempre llega tarde. | زيد عنده درس في التاسعة ويصل دائمًا متأخرًا. | Zaid has class at nine and always arrives late.
+> ¡Y la cocina está siempre sucia! | والمطبخ دائمًا وسخ! | And the kitchen is always dirty!
+> Hoy hay un horario en la puerta: uno friega, uno barre y uno plancha. | اليوم على الباب جدول: واحد يغسل الصحون وواحد يكنس وواحد يكوي. | Today there is a timetable on the door: one washes up, one sweeps, one irons.
+> Los sábados limpian entre todos. | وأيام السبت ينظّفون جميعًا معًا. | On Saturdays they clean all together.
+? ¿Quién se levanta a las cinco? – ___. | Iván / Zaid / Hugo | النص: Iván se levanta a las cinco. | The text: Iván se levanta a las cinco.
+? Iván trabaja en ___. | un hospital / un restaurante / una tienda | النص: trabaja en un hospital. | The text: trabaja en un hospital.
+? Hugo es ___. | cocinero / médico / estudiante | النص: Hugo es cocinero. | The text: Hugo es cocinero.
+? Zaid tiene clase a las ___. | nueve / cinco / ocho | النص: tiene clase a las nueve. | The text: tiene clase a las nueve.
+? El horario está en ___. | la puerta / la cocina / el baño | النص: un horario en la puerta. | The text: un horario en la puerta.
+? Los tres limpian el piso ___. | los sábados / los lunes / todos los días | النص: Los sábados limpian entre todos. | The text: Los sábados limpian entre todos.
+# Vivir con otros | العيش مع الآخرين | Living with others
+rule | لتوزيع العمل: uno friega, otro barre (واحد يغسل وآخر يكنس). | To share out the work: uno friega, otro barre (one washes up, another sweeps).
+rule | le toca a… = دوره: Hoy le toca a Zaid. Hoy me toca a mí. | le toca a… = it's his turn: Hoy le toca a Zaid. Hoy me toca a mí.
+- Hoy me toca a mí. | اليوم دوري أنا. | Today it's my turn.
+- ¿A quién le toca? | دور من؟ | Whose turn is it?
+- cada uno | كل واحد | each one
+- Llega tarde. | يصل متأخرًا. | He arrives late.
+> Hoy le toca a Hugo fregar los platos. | اليوم دور أوغو في غسل الصحون. | Today it's Hugo's turn to wash the dishes.
+> Cada uno hace su cama por la mañana. | كل واحد يرتّب سريره في الصباح. | Each one makes his bed in the morning.
+? ¿A quién le ___ hoy? – A Iván. | toca / tocan / toco | العبارة: le toca a… | The phrase: le toca a…
+? Hoy me toca a ___ barrer. | mí / yo / me | بعد a نقول mí. | After a we say mí.
+? Uno plancha y ___ barre. | otro / otra vez / cada | واحد … وآخر: uno … otro. | One … another: uno … otro.
+? Cada uno ___ su cama. | hace / hacen / hago | cada uno مفرد: hace. | cada uno is singular: hace.
+? La cocina ___ sucia hoy: limpiamos entre todos. | está / es / hay | حالة الآن: está sucia. | Its state now: está sucia.
+? Zaid siempre llega ___: su clase es a las nueve y él llega a las diez. | tarde / temprano / nunca | بعد الموعد بساعة: tarde. | An hour after the time: tarde.
+
+@lesson Q1 | Repaso: unidad 12 | مراجعة الوحدة 12 | Review: unit 12
+intro | مراجعة روتين اليوم والأفعال المنعكسة وser وestar. | Review of the daily routine, reflexive verbs, ser and estar.
+sum | راجعنا الوحدة 12. التالي: الطقس والملابس. | Unit 12 reviewed. Next: weather and clothes.
+words
+# Mi día en una página | يومي في صفحة | My day on one page
+rule | الضمير يتبع الفاعل: me، te، se، nos، os، se. | The pronoun follows the subject: me, te, se, nos, os, se.
+rule | ser = ما هو. estar = أين هو وكيف حاله الآن. | ser = what it is. estar = where it is and how it is now.
+- Nos levantamos tarde. | ننهض متأخرين. | We get up late.
+- ¿Te duchas ahora? | هل تستحمّ الآن؟ | Are you having a shower now?
+- El baño está limpio. | الحمّام نظيف. | The bathroom is clean.
+- Mi rutina es sencilla. | روتيني بسيط. | My routine is simple.
+> Mi hermano se despierta tarde y sale sin desayunar. | أخي يستيقظ متأخرًا ويخرج بلا فطور. | My brother wakes up late and leaves without breakfast.
+> La casa es grande y hoy está muy limpia. | البيت كبير وهو اليوم نظيف جدًا. | The house is big and today it's very clean.
+? Mis hermanas ___ acuestan a las diez. | se / nos / os | مع ellas: se. | With ellas: se.
+? Yo me ___ muy rápido por la mañana. | visto / viste / visten | مع yo: me visto. | With yo: me visto.
+? No quiero ___ tarde mañana. | levantarme / me levantar / levantarse | مع yo: levantarme. | With yo: levantarme.
+? Mi padre ___ alto y muy inteligente. | es / está / hay | الصفات الدائمة مع ser. | Lasting qualities take ser.
+? Las llaves ___ en la mesa. | están / son / hay | المكان مع estar. | A place takes estar.
+? El suelo está sucio: ¿dónde está la ___? | escoba / basura / colada | للكنس نحتاج المكنسة. | To sweep we need the broom.
+? Vamos a comer: ¿puedes poner la ___? | mesa / cama / basura | قبل الأكل: poner la mesa. | Before a meal: poner la mesa.
+? ¿Vosotros ___ laváis los dientes después de comer? | os / nos / se | مع vosotros: os. | With vosotros: os.

@@ -1,0 +1,211 @@
+@unit 63 | الكتابة والأسلوب | Writing and style
+
+@words W1 | النص والكتابة | Text and writing
+el párrafo | الفقرة | paragraph | Cada párrafo desarrolla una idea. | كل فقرة تطوّر فكرة. | Each paragraph develops one idea. | 📄
+la redacción | التحرير، موضوع الإنشاء | writing, essay | Entregó la redacción sin faltas. | سلّمت موضوع الإنشاء بلا أخطاء. | She handed in the essay with no mistakes. | 📝
+la tilde | علامة النبرة | written accent | Se te ha olvidado una tilde. | نسيت علامة نبرة. | You've forgotten an accent. | ✍️
+la mayúscula | الحرف الكبير | capital letter | Los días no se escriben con mayúscula. | لا تُكتب الأيام بحرف كبير. | Days aren't written with a capital. | 🔠
+el renglón | السطر | line (of writing) | Deja un renglón en blanco. | اترك سطرًا فارغًا. | Leave a blank line. | 📏
+el índice | الفهرس | table of contents | Busca el capítulo en el índice. | ابحث عن الفصل في الفهرس. | Look for the chapter in the table of contents. | 📑
+la cita textual | الاقتباس الحرفي | direct quotation | Empieza con una cita textual. | يبدأ باقتباس حرفي. | It begins with a direct quotation. | 💬
+la hoja en blanco | الصفحة البيضاء | blank page | La hoja en blanco da miedo. | الصفحة البيضاء تخيف. | The blank page is scary. | 📃
+redactar | يكتب، يصوغ | to write, to draft | Tengo que redactar un informe. | عليّ أن أكتب تقريرًا. | I have to write a report. | ⌨️
+tachar | يشطب | to cross out | Puedes tachar lo que sobra. | يمكنك أن تشطب الزائد. | You can cross out what isn't needed. | ❌
+resumir | يلخّص | to summarise | Intenta resumir el texto en tres líneas. | حاول أن تلخص النص في ثلاثة أسطر. | Try to summarise the text in three lines. | ✂️
+extenso | مطوّل | lengthy | Es un artículo extenso pero claro. | إنه مقال مطوّل لكنه واضح. | It's a lengthy but clear article. | 📚
+* {Redacté} la carta tres veces. | كتبت الرسالة ثلاث مرات. | I drafted the letter three times.
+* {Tacha} esa palabra: está repetida. | اشطب تلك الكلمة: إنها مكررة. | Cross out that word: it's repeated.
+* «Café» lleva {tilde}; «casa», no. | «Café» تأخذ علامة نبرة و«casa» لا. | “Café” has an accent; “casa” doesn't.
+* Los primeros {párrafos} son los más difíciles. | الفقرات الأولى هي الأصعب. | The first paragraphs are the hardest.
+* {Resumió} toda su vida en una frase. | لخّص حياته كلها في جملة. | He summed up his whole life in one sentence.
+* Los nombres de países llevan {mayúscula}. | أسماء البلدان تُكتب بحرف كبير. | Names of countries take a capital.
+
+@lesson S1 | Escribir un correo formal | نكتب بريدًا رسميًا | Writing a formal email
+intro | بريد إلى جامعة أو شركة: تحية مناسبة، سبب الكتابة في جملة، طلب واضح مهذب، وختام. | An email to a university or company: a suitable greeting, your reason in one sentence, a clear, polite request and a closing.
+sum | Estimada señora Ruiz: / Me dirijo a usted para… / Le agradecería que me informara… / Atentamente, | Estimada señora Ruiz: / Me dirijo a usted para… / Le agradecería que me informara… / Atentamente,
+# Abrir el correo | نبدأ البريد | Opening the email
+rule | التحية تنتهي بنقطتين لا بفاصلة: Estimado señor Haddad: | The greeting ends with a colon, not a comma: Estimado señor Haddad:
+rule | السبب: Me dirijo a usted para solicitar… أو Le escribo en relación con… | The reason: Me dirijo a usted para solicitar… or Le escribo en relación con…
+rule | لا نعرف الاسم: A quien corresponda: أو Estimados señores: | When you don't know the name: A quien corresponda: or Estimados señores:
+- me dirijo a usted para | أتوجّه إليكم من أجل | I am writing to you to
+- en relación con | بخصوص | regarding
+- a quien corresponda | إلى من يهمه الأمر | to whom it may concern
+- en respuesta a su correo | ردًا على بريدكم | in reply to your email
+- el asunto del correo | موضوع البريد | the email's subject line
+> Le escribo en relación con el curso de verano anunciado en su página. | أكتب إليكم بخصوص الدورة الصيفية المعلنة في موقعكم. | I am writing about the summer course advertised on your site.
+> En respuesta a su correo del lunes, le envío mis datos. | ردًا على بريدكم يوم الاثنين أرسل إليكم بياناتي. | In reply to Monday's email, I am sending you my details.
+? ___ señora Ruiz: | Estimada / Estimado / Estimadas | señora مؤنث: Estimada. | señora is feminine: Estimada.
+? Me ___ a usted para pedirle información. | dirijo / dirige / dirigió | الفاعل أنا: me dirijo. | The subject is I: me dirijo.
+? Le escribo en relación ___ la beca. | con / de / por | العبارة: en relación con. | The phrase: en relación con.
+? A quien ___: | corresponda / corresponde / corresponder | عبارة ثابتة: a quien corresponda. | A set phrase: a quien corresponda.
+? En ___ a su mensaje del día 3, adjunto mi título. | respuesta / pregunta / responder | العبارة: en respuesta a. | The phrase: en respuesta a.
+? Le escribo ___ solicitar una plaza en el curso. | para / porque / de | الهدف: para + مصدر. | Purpose: para + infinitive.
+# Pedir con cortesía y cerrar | نطلب بأدب ونختم | Polite requests and closing
+rule | الطلب: Le agradecería que me enviara el programa. بعدها subjuntivo imperfecto. | Requests: Le agradecería que me enviara el programa. It takes the imperfecto de subjuntivo.
+rule | قبل الختام: Quedo a la espera de su respuesta. | Before closing: Quedo a la espera de su respuesta.
+rule | الختام: Atentamente، أو Reciba un cordial saludo. | Closing: Atentamente, or Reciba un cordial saludo.
+- le agradecería que | أكون شاكرًا لو | I would be grateful if
+- quedo a la espera de | بانتظار | I look forward to
+- un cordial saludo | تحية طيبة | kind regards
+- de antemano | مسبقًا، سلفًا | in advance
+> Le agradecería que me confirmara la fecha de la entrevista. | أكون شاكرًا لو أكدتم لي موعد المقابلة. | I would be grateful if you could confirm the interview date.
+> Gracias de antemano por su ayuda. | شكرًا مسبقًا على مساعدتكم. | Thank you in advance for your help.
+? Le agradecería que me ___ el programa. | enviara / envía / enviará | agradecería que + subjuntivo. | agradecería que + subjuntivo.
+? Quedo a la ___ de su respuesta. | espera / esperanza / esperar | العبارة: quedo a la espera. | The phrase: quedo a la espera.
+? Señor Haddad, ___ usted un cordial saludo. | reciba / recibes / recibo | صيغة رسمية مع usted: reciba. | The formal usted form: reciba.
+? Le doy las gracias de ___. | antemano / antes / antiguo | مسبقًا: de antemano. | In advance: de antemano.
+? ¿___ usted tan amable de llamarme? | Sería / Seas / Siendo | طلب مهذب: condicional. | A polite request: condicional.
+? Un cierre formal para un correo: «___». | Atentamente / Besitos / Nos vemos | للرسمي: Atentamente. | For formal use: Atentamente.
+
+@words W2 | الأسلوب والرسائل الرسمية | Style and formal letters
+el destinatario | المرسَل إليه | addressee | El destinatario no abrió el sobre. | لم يفتح المرسَل إليه الظرف. | The addressee didn't open the envelope. | 📬
+el encabezado | رأس الرسالة | heading, header | La fecha va en el encabezado. | يوضع التاريخ في رأس الرسالة. | The date goes in the heading. | 🔝
+la despedida | عبارة الختام، الوداع | closing, farewell | La despedida debe ser breve. | يجب أن تكون عبارة الختام قصيرة. | The closing should be brief. | 👋
+el acuse de recibo | إشعار الاستلام | acknowledgement of receipt | Envió la carta con acuse de recibo. | أرسلت الرسالة مع إشعار استلام. | She sent the letter with acknowledgement of receipt. | 📨
+la fórmula de cortesía | عبارة المجاملة | polite formula | Olvidó la fórmula de cortesía. | نسي عبارة المجاملة. | He forgot the polite formula. | 🎩
+adjuntar | يُرفق | to attach | No olvides adjuntar el currículum. | لا تنسَ أن ترفق السيرة الذاتية. | Don't forget to attach your CV. | 📎
+dirigirse a | يخاطب، يتوجّه إلى | to address, to speak to | No sabe cómo dirigirse a la directora. | لا يعرف كيف يخاطب المديرة. | He doesn't know how to address the head. | 🧭
+atentamente | مع فائق الاحترام | yours sincerely | Firmó «Atentamente, Sara Haddad». | وقّعت: «مع فائق الاحترام، سارة حداد». | She signed “Yours sincerely, Sara Haddad”. | 🖋️
+conciso | موجز | concise | Sea claro y conciso, por favor. | كن واضحًا وموجزًا من فضلك. | Be clear and concise, please. | 🎯
+rebuscado | متكلَّف، معقّد | affected, convoluted | Su estilo es demasiado rebuscado. | أسلوبه متكلف أكثر من اللازم. | His style is too convoluted. | 🌀
+fluido | سلس | fluent, flowing | El texto es fluido y ameno. | النص سلس وممتع. | The text is flowing and enjoyable. | 🌊
+en nombre de | باسم، نيابةً عن | on behalf of | Escribo en nombre de toda la clase. | أكتب باسم الصف كله. | I'm writing on behalf of the whole class. | 🙋
+* Le {adjunto} los documentos solicitados. | أرفق لكم الوثائق المطلوبة. | I attach the documents requested.
+* Se {dirigió} al público con mucha calma. | خاطب الجمهور بهدوء كبير. | He addressed the audience very calmly.
+* Las respuestas deben ser {concisas}. | يجب أن تكون الأجوبة موجزة. | The answers must be concise.
+* Evita las frases {rebuscadas}. | تجنّب الجمل المتكلفة. | Avoid convoluted sentences.
+* El nombre del {destinatario} estaba mal escrito. | كان اسم المرسل إليه مكتوبًا خطأً. | The addressee's name was misspelt.
+* Su prosa es ligera y {fluida}. | نثره خفيف وسلس. | His prose is light and flowing.
+
+@lesson G1 | Conectores del texto | أدوات الربط في النص | Linking words in a text
+intro | النص الجيد طريق فيه إشارات: إضافة، تضاد، نتيجة، توضيح. نتعلم أدوات أرقى من y وpero. | A good text is a road with signs: adding, contrasting, concluding, explaining. We learn smarter links than y and pero.
+sum | asimismo يضيف، no obstante يعارض، por consiguiente يستنتج، es decir يوضّح، en definitiva يختم. | asimismo adds, no obstante contrasts, por consiguiente concludes, es decir explains, en definitiva closes.
+# Añadir y oponer | نضيف ونعارض | Adding and contrasting
+rule | إضافة: asimismo، además، incluso (حتى). | Adding: asimismo, además, incluso (even).
+rule | تضاد: no obstante، ahora bien، en cambio، بعدها جملة كاملة. | Contrast: no obstante, ahora bien, en cambio, followed by a full clause.
+rule | مع اسم أو مصدر: a pesar de، en vez de. En vez de quejarte, escribe. | With a noun or infinitive: a pesar de, en vez de. En vez de quejarte, escribe.
+- asimismo | كذلك | likewise, also
+- no obstante | غير أن، مع ذلك | nevertheless
+- ahora bien | لكن (تحفّظ) | that said, however
+- en vez de | بدلًا من | instead of
+- incluso | حتى | even
+> El texto es breve; no obstante, lo dice todo. | النص قصير، ومع ذلك يقول كل شيء. | The text is short; nevertheless, it says it all.
+> Puede enviarlo por correo. Asimismo, puede entregarlo en mano. | يمكنكم إرساله بالبريد، وكذلك تسليمه باليد. | You may post it. You may also hand it in.
+? El hotel es caro; no ___, está siempre lleno. | obstante / obstáculo / bastante | العبارة: no obstante. | The phrase: no obstante.
+? En ___ de llamar, prefiero escribir. | vez / cambio / caso | en vez de + مصدر. | en vez de + infinitive.
+? Habla cuatro idiomas, ___ chino. | incluso / no obstante / en vez de | يضيف ما يفاجئ: incluso. | Adds something surprising: incluso.
+? Es una buena idea. Ahora ___, ¿quién la paga? | bien / mal / bueno | تحفّظ: ahora bien. | A reservation: ahora bien.
+? A pesar ___ las faltas, se entiende todo. | de / a / en | a pesar de + اسم. | a pesar de + noun.
+? Escribe novelas. ___, colabora en dos revistas. | Asimismo / En vez de / A pesar de | إضافة وبعدها جملة: asimismo. | It adds a full clause: asimismo.
+# Concluir y precisar | نستنتج ونوضّح | Concluding and clarifying
+rule | نتيجة: por consiguiente، por lo tanto، de ahí que + subjuntivo. | Result: por consiguiente, por lo tanto, de ahí que + subjuntivo.
+rule | توضيح: es decir، o sea (عامية)، mejor dicho (نصحّح). | Clarifying: es decir, o sea (informal), mejor dicho (correcting ourselves).
+rule | ختام: en definitiva، en conclusión. مثال: por ejemplo، como muestra. | Closing: en definitiva, en conclusión. Example: por ejemplo, como muestra.
+- por consiguiente | وبالتالي | consequently
+- mejor dicho | بالأحرى، بعبارة أصح | or rather
+- en definitiva | في النهاية، خلاصة القول | in the end, all in all
+- respecto a | بخصوص، فيما يتعلق بـ | with regard to
+> No firmó el contrato; por consiguiente, no hay acuerdo. | لم يوقّع العقد، وبالتالي لا يوجد اتفاق. | He didn't sign the contract; consequently, there's no agreement.
+> Llegará tarde o, mejor dicho, muy tarde. | سيصل متأخرًا، أو بالأحرى متأخرًا جدًا. | He'll be late or, rather, very late.
+? Faltan dos firmas; por ___, no es válido. | consiguiente / siguiente / conseguido | العبارة: por consiguiente. | The phrase: por consiguiente.
+? Vive aquí desde 2010 o, mejor ___, desde 2011. | dicho / hecho / dice | نصحّح: mejor dicho. | Correcting oneself: mejor dicho.
+? Es monolingüe, es ___, solo habla una lengua. | decir / dicho / hablar | للتوضيح: es decir. | To clarify: es decir.
+? En ___, el libro merece la pena. | definitiva / definitivo / definir | العبارة: en definitiva. | The phrase: en definitiva.
+? Con respecto ___ precio, hablaremos mañana. | al / del / el | con respecto a + el = al. | con respecto a + el = al.
+? La carta no tenía sello, de ahí que no ___. | llegara / llegó / llegará | de ahí que + subjuntivo. | de ahí que + subjuntivo.
+
+@lesson G2 | Del registro coloquial al formal | من العامي إلى الرسمي | From informal to formal
+intro | الفكرة نفسها بثوبين: ما نقوله لصديق، وما نكتبه في تقرير. | The same idea in two outfits: what we tell a friend and what we write in a report.
+sum | un montón de ← numerosos. pedir ← solicitar. currar ← trabajar. ونحذف o sea وbueno وpues. | un montón de → numerosos. pedir → solicitar. currar → trabajar. And we drop o sea, bueno and pues.
+# Cambiar las palabras | نبدّل الكلمات | Changing the words
+rule | عامية إسبانيا: el curro (العمل)، molar (يعجب)، pillar (يفهم، يمسك)، majo (لطيف). | Informal in Spain: el curro (work), molar (to be cool), pillar (to get, to catch), majo (nice).
+rule | الأفعال العامة تصير أدق: hacer un informe ← redactar، dar ayuda ← prestar. | Vague verbs get precise: hacer un informe → redactar, dar ayuda → prestar.
+rule | الكميات: un montón de، mogollón ← numerosos، gran cantidad de. | Quantities: un montón de, mogollón → numerosos, gran cantidad de.
+- numerosos | عديد من (رسمي) | numerous
+- disponer de | يملك، تتوفر لديه (رسمي) | to have available (formal)
+- finalizar | ينتهي (رسمي) | to conclude (formal)
+- un montón de | كومة من، كثير (عامية) | loads of (informal)
+- mola mucho | رائع (عامية إسبانيا) | it's really cool (Spain)
+> Coloquial: «Tengo un montón de curro». Formal: «Tengo mucho trabajo». | عامية: عندي كومة شغل. رسمية: لدي عمل كثير. | Informal: “I've got loads on”. Formal: “I have a lot of work”.
+> El centro dispone de veinte aulas y una biblioteca. | يضم المركز عشرين قاعة ومكتبة. | The centre has twenty classrooms and a library.
+? un montón de quejas → ___ quejas (formal) | numerosas / mogollón de / montones de | quejas مؤنث، رسمي: numerosas. | quejas is feminine, formal: numerosas.
+? «Este sitio mola» (formal) → «Este lugar es ___». | muy agradable / guay / la caña | molar عامية: agradable رسمية. | molar is informal: agradable is neutral.
+? pedir un permiso → ___ un permiso (formal) | solicitar / pillar / currar | رسمي: solicitar. | Formal: solicitar.
+? El curso ___ en junio: el examen es el día 30. (formal) | finaliza / dispone / presta | ينتهي: finalizar. | To end: finalizar.
+? La sala dispone ___ aire acondicionado. | de / con / a | disponer de. | disponer de.
+? «No lo pillo» = no lo ___. | entiendo / tengo / quiero | pillar عامية = يفهم. | pillar (informal) = to understand.
+# Cambiar la frase | نبدّل الجملة | Changing the sentence
+rule | نحذف كلمات الكلام: bueno، pues، o sea، es que. | Leave out speech fillers: bueno, pues, o sea, es que.
+rule | tú ← usted، quiero ← quisiera، manda ← le ruego que mande. | tú → usted, quiero → quisiera, manda → le ruego que mande.
+rule | جمل بلا فاعل شخصي: Se ruega silencio. Se informa a los alumnos de que… | Impersonal sentences: Se ruega silencio. Se informa a los alumnos de que…
+- le ruego que | أرجو منكم أن | I kindly ask you to
+- se ruega silencio | يُرجى الصمت | silence, please
+- quisiera saber | أود أن أعرف | I would like to know
+- disculpe las molestias | نعتذر عن الإزعاج | sorry for the inconvenience
+> Le ruego que me responda antes del viernes. | أرجو أن تجيبوني قبل يوم الجمعة. | I kindly ask you to reply before Friday.
+> Se informa a los usuarios de que el ascensor no funciona. | نُعلم المستخدمين أن المصعد معطّل. | Users are informed that the lift is out of order.
+? Le ruego que me ___ el recibo. | envíe / envía / enviará | rogar que + subjuntivo. | rogar que + subjuntivo.
+? «Quiero hablar con el director» (más cortés) → «___ hablar con el director». | Quisiera / Quiera / Querré | صيغة مهذبة: quisiera. | The polite form: quisiera.
+? Se ___ no pisar el césped. | ruega / ruegue / rogando | لافتة رسمية: se ruega. | A formal notice: se ruega.
+? «Dime tu nombre» (con usted) → «___ su nombre». | Dígame / Dime / Decidme | أمر مع usted: dígame. | Imperative with usted: dígame.
+? ¿Qué palabra sobra en un informe? ___. | «O sea» / «Asimismo» / «Por lo tanto» | o sea من لغة الكلام. | o sea belongs to speech.
+? Se informa a los viajeros ___ que el tren llegará tarde. | de / en / a | informar a alguien de que. | informar a alguien de que.
+
+@lesson R1 | Carta a mi despertador | رسالة إلى منبّهي | Letter to my alarm clock
+intro | رسالة شكوى رسمية جدًا إلى جهاز صغير جدًا. لاحظ كيف يصنع الأسلوب الرسمي الضحك. | A very formal complaint to a very small device. Notice how the formal style makes us smile.
+sum | قرأنا رسالة ساخرة تطبّق كل قواعد الرسالة الرسمية. | We read a playful letter that follows every rule of the formal letter.
+# Estimado despertador: | عزيزي المنبّه: | Dear alarm clock,
+rule | انتبه للترتيب: التحية، السبب، الشكوى، الطلب، الختام. | Follow the order: greeting, reason, complaint, request, closing.
+- la avería | العطل | fault
+- el incumplimiento | الإخلال، عدم الالتزام | breach, failure to comply
+- la almohada | الوسادة | pillow
+- rogar | يرجو | to request
+> Me dirijo a usted para presentar una queja por los hechos del pasado lunes. | أتوجه إليكم لأقدّم شكوى بشأن ما حدث يوم الاثنين الماضي. | I am writing to complain about the events of last Monday.
+> Según nuestro acuerdo, usted debía sonar a las siete en punto. | بحسب اتفاقنا كان عليكم أن ترنّوا في السابعة تمامًا. | Under our agreement, you were due to ring at seven sharp.
+> No obstante, guardó silencio hasta las nueve, sin aviso previo ni explicación. | غير أنكم لزمتم الصمت حتى التاسعة، بلا إنذار ولا تفسير. | However, you kept silent until nine, with no warning or explanation.
+> Por consiguiente, llegué tarde a mi primera entrevista de trabajo. | وبالتالي وصلت متأخرًا إلى أول مقابلة عمل لي. | Consequently, I was late for my first job interview.
+> Le ruego que recuerde que su puesto en la mesilla no es para siempre. | أرجو أن تتذكروا أن مكانكم قرب السرير ليس أبديًا. | Kindly remember that your place on the bedside table is not for ever.
+> P. D.: Reconozco que fui yo quien olvidó cambiarle las pilas. | ملاحظة: أعترف أنني أنا من نسي تبديل البطاريات. | P.S. I admit that I was the one who forgot to change your batteries.
+? El autor escribe a ___. | un objeto / un compañero / su jefe | Estimado despertador. | Estimado despertador.
+? El lunes, el despertador ___. | sonó dos horas tarde / sonó antes / se cayó | debía sonar a las siete; sonó a las nueve. | It was due at seven; it rang at nine.
+? Por eso, el autor ___. | llegó tarde / perdió el tren / durmió poco | llegué tarde a mi primera entrevista. | llegué tarde a mi primera entrevista.
+? «Su puesto no es para siempre» es ___. | una amenaza / una disculpa / una invitación | تهديد خفيف: سيستبدله. | A mild threat: he may replace it.
+? El verdadero culpable es ___. | el autor / el despertador / la empresa | olvidó cambiarle las pilas. | olvidó cambiarle las pilas.
+? El texto hace gracia porque el tono es ___. | demasiado formal / muy triste / grosero | رسالة رسمية إلى جهاز. | A formal letter to a device.
+# Fórmulas de una queja | صيغ الشكوى | Complaint formulas
+rule | presentar una queja por = يقدّم شكوى بشأن: por los hechos، por el retraso. | presentar una queja por = to complain about: por los hechos, por el retraso.
+rule | deber في الماضي = كان من المفترض: Usted debía sonar a las siete. | deber in the past = was supposed to: Usted debía sonar a las siete.
+rule | soy yo quien / fui yo quien + فعل للغائب: Fui yo quien olvidó… | soy yo quien / fui yo quien + third person: Fui yo quien olvidó…
+- sin aviso previo | دون إنذار مسبق | without prior notice
+- a las siete en punto | في السابعة تمامًا | at seven sharp
+- presentar una queja | يقدّم شكوى | to make a complaint
+- exigir una solución | يطالب بحل | to demand a solution
+> Quisiera presentar una queja por el retraso del pedido. | أود أن أقدّم شكوى بشأن تأخر الطلبية. | I would like to complain about the delay to my order.
+> El paquete debía llegar el martes, pero llegó el viernes. | كان يفترض أن يصل الطرد الثلاثاء لكنه وصل الجمعة. | The parcel was due on Tuesday, but it came on Friday.
+? Deseo ___ una queja formal. | presentar / prestar / preguntar | العبارة: presentar una queja. | The phrase: presentar una queja.
+? Cortaron el agua sin ___ previo. | aviso / avisar / avisado | العبارة: sin aviso previo. | The phrase: sin aviso previo.
+? El tren sale a las ocho en ___: ni un minuto más. | punto / cuenta / tiempo | تمامًا: en punto. | Exactly: en punto.
+? No fuiste tú: fui yo ___ rompió el vaso. | quien / cual / quienes | fui yo quien. | fui yo quien.
+? Me quejo ___ servicio: nadie me atendió. | del / al / en el | quejarse de + el = del. | quejarse de + el = del.
+? El técnico ___ venir ayer, pero no vino. | debía / deberá / deba | كان من المفترض: debía. | He was supposed to: debía.
+
+@lesson Q1 | Repaso: unidad 63 | مراجعة الوحدة 63 | Review: unit 63
+intro | مراجعة الرسالة الرسمية وأدوات الربط ومستويات اللغة. | Review of the formal letter, links and registers.
+sum | راجعنا الوحدة 63. التالي: مراجعة B2 والاختبار النهائي. | Unit 63 reviewed. Next: B2 review and final test.
+words
+# Palabra por palabra | كلمة بكلمة | Word for word
+rule | رسمي: Estimado… : ثم الطلب مع subjuntivo ثم Atentamente. ولا كلمات عامية. | Formal: Estimado… : then a request with the subjuntivo, then Atentamente. No slang.
+- al pie de la letra | حرفيًا | to the letter
+- de puño y letra | بخط يده | in one's own handwriting
+- tener buena letra | خطه جميل | to have nice handwriting
+- en pocas palabras | باختصار | in a few words
+> Siguió las instrucciones al pie de la letra. | اتبع التعليمات حرفيًا. | He followed the instructions to the letter.
+> Es una carta escrita de su puño y letra. | إنها رسالة مكتوبة بخط يده. | It's a letter in his own handwriting.
+? No olvides ___ el archivo al correo. | adjuntar / tachar / resumir | يُرفق: adjuntar. | To attach: adjuntar.
+? Le agradecería que me ___ cuanto antes. | respondiera / responderá / respondió | agradecería que + subjuntivo. | agradecería que + subjuntivo.
+? «Árbol» se escribe con ___ en la a. | tilde / renglón / párrafo | علامة النبرة: la tilde. | The written accent: la tilde.
+? Escribe «quiero información» de manera formal: «___». | Quisiera solicitar información / Dame información / Oye, ¿tienes información? | مهذب ورسمي: quisiera. | Polite and formal: quisiera.
+? No estudió; por ___, suspendió. | consiguiente / ejemplo / escrito | نتيجة: por consiguiente. | A result: por consiguiente.
+? Hablo en ___ de mis compañeros, que no han podido venir. | nombre / hombre / número | نيابةً عنهم: en nombre de. | On their behalf: en nombre de.
+? Diez páginas son muchas: hay que ser más ___. | conciso / extenso / rebuscado | موجز: conciso. | Brief: conciso.
+? Cumplió la orden al ___ de la letra. | pie / puño / punto | حرفيًا: al pie de la letra. | To the letter: al pie de la letra.

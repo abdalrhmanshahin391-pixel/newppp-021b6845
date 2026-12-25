@@ -1,0 +1,214 @@
+@unit 73 | التقنية والإنسان | Technology and us
+
+@words W1 | العالم الرقمي | The digital world
+el algoritmo | الخوارزمية | algorithm | Un algoritmo decide qué vídeos veo. | خوارزمية تقرّر أي مقاطع أشاهد. | An algorithm decides which videos I see. | 🧮
+la huella digital | الأثر الرقمي | digital footprint | Tu huella digital no se borra nunca del todo. | أثرك الرقمي لا يُمحى تمامًا أبدًا. | Your digital footprint is never fully erased. | 👣
+la brecha digital | الفجوة الرقمية | digital divide | La brecha digital aísla a muchos mayores. | الفجوة الرقمية تعزل كثيرًا من كبار السن. | The digital divide isolates many older people. | 🕳️
+el sesgo | التحيّز | bias | El programa heredó el sesgo de sus autores. | ورث البرنامج تحيّز من صنعوه. | The program inherited its authors' bias. | ⚖️
+el cortafuegos | الجدار الناري | firewall | El cortafuegos bloqueó el ataque. | صدّ الجدار الناري الهجوم. | The firewall blocked the attack. | 🧱
+el ciberacoso | التنمّر الإلكتروني | cyberbullying | El ciberacoso no termina al salir de clase. | لا ينتهي التنمّر الإلكتروني عند الخروج من المدرسة. | Cyberbullying doesn't end when school does. | 🎭
+cifrar | يشفّر | to encrypt | Conviene cifrar los datos de los pacientes. | من الأفضل تشفير بيانات المرضى. | It's wise to encrypt patients' data. | 🔐
+rastrear | يتعقّب | to track, to trace | Es fácil rastrear un móvil encendido. | من السهل تعقّب هاتف مشغَّل. | It's easy to track a phone that is on. | 🛰️
+recabar | يجمع (معلومات) | to gather (data, information) | Necesitan permiso para recabar esos datos. | يحتاجون إلى إذن لجمع تلك البيانات. | They need permission to gather that data. | 🗂️
+suplantar | ينتحل شخصية غيره | to impersonate | Es delito suplantar a otra persona. | انتحال شخصية شخص آخر جريمة. | Impersonating another person is a crime. | 🥸
+acaparar | يستحوذ على | to monopolise, to grab | Las pantallas quieren acaparar nuestra atención. | تريد الشاشات الاستحواذ على انتباهنا. | Screens want to grab all our attention. | 🧲
+obsoleto | قديم تجاوزه الزمن | obsolete | Mi portátil ya está obsoleto. | صار حاسوبي المحمول قديمًا تجاوزه الزمن. | My laptop is already obsolete. | 📼
+* Alguien {suplantó} mi identidad en la red. | انتحل أحدهم هويتي على الشبكة. | Someone stole my identity online.
+* Los mensajes van {cifrados} de extremo a extremo. | الرسائل مشفّرة من طرف إلى طرف. | The messages are encrypted end to end.
+* La aplicación {recaba} más datos de los necesarios. | يجمع التطبيق بيانات أكثر من اللازم. | The app gathers more data than it needs.
+* Tres empresas {acaparan} casi todo el mercado. | ثلاث شركات تستحوذ على السوق كلها تقريبًا. | Three companies corner almost the whole market.
+* Todo algoritmo arrastra los {sesgos} de sus datos. | كل خوارزمية تحمل تحيّزات بياناتها. | Every algorithm carries the biases of its data.
+* La policía {rastreó} la llamada en minutos. | تعقّبت الشرطة المكالمة خلال دقائق. | The police traced the call within minutes.
+
+@lesson S1 | Sopesar los pros y los contras | نزن الإيجابيات والسلبيات | Weighing up pros and cons
+intro | التقنية نادرًا ما تكون خيرًا خالصًا أو شرًا خالصًا. نتعلّم كيف نزن الوجهين ثم نصل إلى حكم. | Technology is rarely all good or all bad. We learn to weigh both sides and then reach a verdict.
+sum | نزن: por un lado، por otro، a costa de. ونحكم: con todo، a fin de cuentas، compensa. | We weigh: por un lado, por otro, a costa de. We judge: con todo, a fin de cuentas, compensa.
+# Las dos caras | الوجهان | Both sides
+rule | نقابل بين الوجهين: Por un lado, ahorra tiempo; por otro, nos aísla. | Set the two sides against each other: Por un lado, ahorra tiempo; por otro, nos aísla.
+rule | لنقول إن الربح له ثمن: a costa de + اسم. Gana tiempo a costa de su salud. | To say a gain has a price: a costa de + noun. Gana tiempo a costa de su salud.
+rule | ما ينفع ويضرّ معًا: un arma de doble filo. | Something that helps and harms at once: un arma de doble filo.
+- un arma de doble filo | سلاح ذو حدّين | a double-edged sword
+- a costa de | على حساب | at the expense of
+- el reverso de la moneda | الوجه الآخر للعملة | the other side of the coin
+- traer consigo | يجلب معه | to bring with it
+- no todo son ventajas | ليس كل شيء مزايا | it's not all advantages
+> El teletrabajo es un arma de doble filo: libera y a la vez encadena. | العمل عن بُعد سلاح ذو حدّين: يحرّر ويقيّد معًا. | Remote work is a double-edged sword: it frees and it chains.
+> Todo avance trae consigo problemas nuevos. | كل تقدّم يجلب معه مشكلات جديدة. | Every advance brings new problems with it.
+? Creció la producción, pero a ___ de la calidad. | costa / coste / cuesta | العبارة الثابتة: a costa de. | The set phrase: a costa de.
+? Las redes son un arma de doble ___. | filo / hilo / fila | العبارة: arma de doble filo، أي حدّ السكين. | The phrase: arma de doble filo, the edge of a blade.
+? Por un lado nos acerca; por ___, nos distrae. | otro / otra / demás | lado مذكر: por otro (lado). | lado is masculine: por otro (lado).
+? Cada invento trae ___ nuevos riesgos. | consigo / contigo / con sí | مع الغائب: con + sí = consigo. | Third person: con + sí = consigo.
+? La comodidad tiene un precio: es el reverso de la ___. | moneda / cartera / mesa | العبارة: el reverso de la moneda. | The phrase: el reverso de la moneda.
+? En la vida digital no todo ___ ventajas. | son / está / hay | مع todo + اسم جمع يأتي الفعل جمعًا: no todo son ventajas. | todo + ser + plural noun takes a plural verb: no todo son ventajas.
+# Inclinar la balanza | نرجّح الكفة | Tipping the balance
+rule | الشيء compensa إذا كان ربحه أكبر من ثمنه: No compensa arreglarlo. | Something compensa when the gain outweighs the cost: No compensa arreglarlo.
+rule | نعترف بالعيب ثم نثبت على رأينا: Con todo, sigo a favor. | Admit the flaw, then hold your view: Con todo, sigo a favor.
+rule | للحكم الأخير: a fin de cuentas، puestos a elegir. | For the final verdict: a fin de cuentas, puestos a elegir.
+- a fin de cuentas | في نهاية المطاف | when all is said and done
+- con todo | مع كل ذلك | even so
+- puestos a elegir | إن كان لا بد من الاختيار | if we have to choose
+- salir a cuenta | يكون مجديًا (ماليًا) | to be worth it (money-wise)
+- decantarse por | يميل إلى خيار، يختاره | to come down in favour of
+> Es caro y lento; con todo, me decanto por el tren. | هو غالٍ وبطيء، ومع كل ذلك أختار القطار. | It's expensive and slow; even so, I choose the train.
+> A fin de cuentas, una máquina solo hace lo que le pedimos. | في نهاية المطاف لا تفعل الآلة إلا ما نطلبه منها. | In the end, a machine only does what we ask.
+? Repararlo cuesta más que uno nuevo: no ___. | compensa / compone / compara | غير مجدٍ: no compensa. | Not worth it: no compensa.
+? Al final me decanté ___ el modelo más sencillo. | por / a / con | الفعل مع حرفه: decantarse por. | The verb and its preposition: decantarse por.
+? Puestos a ___, prefiero la cámara antigua. | elegir / elegido / eligiendo | puestos a + مصدر. | puestos a + infinitive.
+? A fin de ___, lo importante es la gente. | cuentas / cuentos / cuenta | العبارة بالجمع: a fin de cuentas. | The phrase is plural: a fin de cuentas.
+? Tiene defectos; ___, es el mejor programa que hay. | con todo / por eso / de ahí | تنازل ثم تأكيد: con todo. | Concede, then insist: con todo.
+? Con tantos descuentos, sale a ___ comprar dos. | cuenta / cuento / coste | العبارة: salir a cuenta. | The phrase: salir a cuenta.
+
+@words W2 | الإنسان المعزَّز | The enhanced human
+la prótesis | الطرف الاصطناعي | prosthesis | La prótesis le permite volver a correr. | الطرف الاصطناعي يسمح له بالركض من جديد. | The prosthesis lets him run again. | 🦿
+el implante | الزرعة (الطبية) | implant | Con el implante oye incluso los susurros. | مع الزرعة يسمع حتى الهمس. | With the implant he hears even whispers. | 🦻
+el marcapasos | منظّم ضربات القلب | pacemaker | Mi abuelo lleva un marcapasos. | يحمل جدي منظّمًا لضربات القلب. | My grandfather has a pacemaker. | 💓
+el exoesqueleto | الهيكل الخارجي الآلي | exoskeleton | El exoesqueleto ayuda a levantar peso. | يساعد الهيكل الخارجي على رفع الأثقال. | The exoskeleton helps with lifting weights. | 🦾
+la longevidad | طول العمر | longevity | La longevidad no garantiza la felicidad. | طول العمر لا يضمن السعادة. | Longevity does not guarantee happiness. | 🐢
+la inteligencia artificial | الذكاء الاصطناعي | artificial intelligence | La inteligencia artificial redacta, pero no siente. | الذكاء الاصطناعي يكتب لكنه لا يشعر. | Artificial intelligence writes but doesn't feel. | 🤖
+el aprendizaje automático | التعلّم الآلي | machine learning | El aprendizaje automático necesita muchos ejemplos. | يحتاج التعلّم الآلي إلى أمثلة كثيرة. | Machine learning needs many examples. | 📈
+la proeza | الإنجاز الخارق | feat | Trasplantar una mano es una proeza. | زراعة يد إنجاز خارق. | Transplanting a hand is quite a feat. | 🏅
+potenciar | يعزّز | to boost, to enhance | Prometen potenciar la memoria con un chip. | يَعِدون بتعزيز الذاكرة بشريحة. | They promise to boost memory with a chip. | 🚀
+desdibujar | يطمس الحدود، يجعلها غير واضحة | to blur | La técnica puede desdibujar la frontera de lo humano. | يمكن للتقنية أن تطمس حدود ما هو إنساني. | Technology can blur the limits of the human. | 🌫️
+sobrehumano | فوق طاقة البشر | superhuman | Hizo un esfuerzo sobrehumano para levantarse. | بذل جهدًا فوق طاقة البشر كي ينهض. | He made a superhuman effort to get up. | 🦸
+reemplazable | يمكن استبداله | replaceable | Nadie quiere sentirse reemplazable. | لا أحد يريد أن يشعر بأنه قابل للاستبدال. | Nobody wants to feel replaceable. | 🔁
+* Los límites entre máquina y cuerpo se {desdibujan}. | تنطمس الحدود بين الآلة والجسد. | The limits between machine and body are blurring.
+* Le colocaron una {prótesis} de titanio. | ركّبوا له طرفًا اصطناعيًا من التيتانيوم. | They fitted him with a titanium prosthesis.
+* El ejercicio {potencia} la capacidad de concentración. | تعزّز الرياضة القدرة على التركيز. | Exercise boosts the ability to concentrate.
+* Aquella operación fue una {proeza} de la medicina. | كانت تلك العملية إنجازًا خارقًا في الطب. | That operation was a feat of medicine.
+* ¿Somos todos {reemplazables} por una máquina? | هل يمكن لآلة أن تحلّ محلنا جميعًا؟ | Can we all be replaced by a machine?
+* Los {implantes} dentales han bajado de precio. | انخفض سعر زرعات الأسنان. | Dental implants have come down in price.
+
+@lesson G1 | El infinitivo independiente | المصدر المستقل | The infinitive on its own
+intro | في الإسبانية قد يقف المصدر وحده في الجملة: في اللافتات، وفي الأوامر السريعة، وفي العتاب. نتعلّم متى يصح ذلك. | A Spanish infinitive can stand alone: on signs, in quick orders and in reproaches. We learn when that is right.
+sum | لافتة: No tocar. أمر سريع: ¡A trabajar! عتاب: Haberlo dicho. استغراب: ¿Rendirme yo? | A sign: No tocar. A quick order: ¡A trabajar! A reproach: Haberlo dicho. Disbelief: ¿Rendirme yo?
+# Avisos y órdenes | لافتات وأوامر | Signs and orders
+rule | في التعليمات المكتوبة للجميع نستعمل المصدر: No tocar. Agitar antes de usar. | Written instructions for everyone use the infinitive: No tocar. Agitar antes de usar.
+rule | لدفع الناس إلى الحركة: ¡A + مصدر!: ¡A dormir! | To get people moving: ¡A + infinitive!: ¡A dormir!
+rule | لشخص أمامك صيغة الأمر أصح: Sentaos، لا Sentaros. وللمنع: Nada de gritar. | To someone in front of you the imperative is correct: Sentaos, not Sentaros. To forbid: Nada de gritar.
+- No pisar el césped | ممنوع المشي على العشب | Keep off the grass
+- Conservar en frío | يُحفظ باردًا | Keep refrigerated
+- ¡A callar! | اسكتوا! | Be quiet!
+- Nada de móviles. | لا هواتف! | No phones.
+- Se ruega guardar silencio. | يُرجى التزام الصمت. | Please keep quiet.
+> No abrir la aplicación durante la copia de seguridad. | يُمنع فتح التطبيق أثناء النسخ الاحتياطي. | Do not open the app during the backup.
+> Venga, se acabó el juego: ¡a estudiar! | هيا، انتهى اللعب: إلى الدراسة! | Come on, playtime is over: go and study!
+? Cartel en un museo: «No ___ las obras». | tocar / tocando / tocado | تعليمات عامة: مصدر. | A public notice: infinitive.
+? Son las once, niños: ¡___ dormir! | a / de / por | الحث على الحركة: ¡A dormir! | Getting people moving: ¡A dormir!
+? Chicos, ___ aquí, que empieza la película. | sentaos / sentaros / sentados | أمر لـ vosotros: sentaos (نحذف d). | Command to vosotros: sentaos (the d drops).
+? Mañana hay examen, así que nada ___ salir esta noche. | de / a / en | للمنع: nada de + مصدر. | To forbid: nada de + infinitive.
+? En el frasco pone: «___ bien antes de usar». | Agitar / Agitando / Agitado | تعليمات على عبوة: مصدر. | Instructions on a bottle: infinitive.
+? Se ruega no ___ comida en la sala. | introducir / introduzca / introduciendo | se ruega + مصدر. | se ruega + infinitive.
+# Reproche y sorpresa | عتاب واستغراب | Reproach and surprise
+rule | haber + participio للعتاب على فرصة فاتت: Haber estudiado = كان عليك أن تدرس. | haber + participle reproaches a missed chance: Haber estudiado = you should have studied.
+rule | مصدر + ضمير الفاعل للاستغراب والرفض: ¿Rendirme yo? ¡Jamás! | Infinitive + subject pronoun shows disbelief or refusal: ¿Rendirme yo? ¡Jamás!
+rule | لا نبدأ كلامًا رسميًا بمصدر وحده: Quisiera decir que…، لا Decir que… | Don't open formal speech with a bare infinitive: Quisiera decir que…, not Decir que…
+- ¡Haberlo dicho! | كان عليك أن تقول! | You should have said so!
+- ¡Haber llamado! | كان عليك أن تتصل! | You should have called!
+- ¿Yo, mentir? | أنا أكذب؟ | Me, lie?
+- por pedir que no quede | لا ضرر في الطلب | there's no harm in asking
+- ¡Ni hablar! | مستحيل، لا نقاش! | No way!
+> – Me he perdido. – ¡Haber mirado el mapa! | – ضعتُ. – كان عليك أن تنظر في الخريطة! | – I got lost. – You should have looked at the map!
+> ¿Fiarme yo de una máquina? Ni hablar. | أنا أثق بآلة؟ مستحيل. | Me, trust a machine? No way.
+? – No quedan entradas. – ¡___ comprado antes! | Haberlas / Habiéndolas / Habidas | عتاب: haber + participio. | A reproach: haber + participle.
+? ¿Pedirle perdón ___? ¡Si fue ella quien gritó! | yo / me / mí | مع المصدر ضمير الفاعل: yo. | The infinitive takes a subject pronoun: yo.
+? – Tengo hambre. – Pues ___ desayunado. | haber / has / habido | عتاب على الماضي: haber desayunado. | A reproach about the past: haber desayunado.
+? Apertura correcta de un discurso: «___ dar las gracias a todos». | Quisiera / Decir / Por | لا نبدأ بمصدر وحده: Quisiera dar. | No bare infinitive to open: Quisiera dar.
+? «¡Haber avisado!» significa que ___. | no avisaste / avisaste a tiempo / vas a avisar | العتاب على شيء لم يحدث. | It reproaches something that did not happen.
+? ¿___ yo a las seis en domingo? ¡Qué ocurrencia! | Levantarme / Levanto / Levántate | استغراب: مصدر + yo. | Disbelief: infinitive + yo.
+
+@lesson G2 | Un verbo, muchos usos | فعل واحد واستعمالات كثيرة | One verb, many uses
+intro | حرف جر صغير يغيّر معنى الفعل كله: quedar en ليست quedarse con، وdar por ليست dar para. | One small preposition changes the whole verb: quedar en is not quedarse con, and dar por is not dar para.
+sum | quedar en = نتفق على، quedarse con = نحتفظ بـ، dar por = نعدّ الشيء كذا، dar para = يكفي لـ. | quedar en = agree to, quedarse con = keep, dar por = consider, dar para = be enough for.
+# Quedar y quedarse | quedar وquedarse | Quedar and quedarse
+rule | quedar en + مصدر = نتفق على: Quedamos en vernos el lunes. | quedar en + infinitive = to agree to: Quedamos en vernos el lunes.
+rule | quedarse con = نحتفظ أو نختار: Quédate con el cambio. quedarse sin = يفرغ منا. | quedarse with con = to keep, to take: Quédate con el cambio. quedarse sin = to run out of.
+rule | quedar por + مصدر = ما زال باقيًا: Queda mucho por hacer. | quedar por + infinitive = still to be done: Queda mucho por hacer.
+- quedar en llamarse | يتفقان على الاتصال | to agree to call each other
+- quedarse con la vuelta | يحتفظ بالباقي | to keep the change
+- quedarse sin batería | تفرغ بطاريته | to run out of battery
+- queda por ver | يبقى أن نرى | it remains to be seen
+- quedar mal | يترك انطباعًا سيئًا | to make a bad impression
+> Quedamos en que tú traías el cargador. | اتفقنا على أن تُحضر أنت الشاحن. | We agreed that you'd bring the charger.
+> Queda por ver si la máquina entiende la ironía. | يبقى أن نرى هل تفهم الآلة السخرية. | It remains to be seen whether the machine gets irony.
+? ¿En qué quedamos? – ___ vernos a las ocho en la plaza. | En / Con / Por | الاتفاق: quedar en + مصدر. | Agreeing: quedar en + infinitive.
+? Me gustan los dos, pero me quedo ___ el azul. | con / en / por | الاختيار: quedarse con. | Choosing: quedarse con.
+? No pude avisarte: me quedé ___ batería. | sin / con / de | فرغت البطارية: quedarse sin. | It ran out: quedarse sin.
+? Hemos avanzado, pero aún queda mucho ___ hacer. | por / en / con | ما لم يُنجز بعد: quedar por + مصدر. | Not yet done: quedar por + infinitive.
+? Llegué sin regalo y quedé fatal ___ mis suegros. | con / en / por | الانطباع عند شخص: quedar mal con. | The impression on someone: quedar mal con.
+? Quédese ___ el cambio, gracias. | con / a / de | يحتفظ بالباقي: quedarse con. | Keep the change: quedarse con.
+# Dar por, dar para, darle por | dar مع حروفها | Dar and its prepositions
+rule | dar por + صفة = نعدّه كذا: Lo dieron por perdido. darse por vencido = يستسلم. | dar por + adjective = to consider: Lo dieron por perdido. darse por vencido = to give up.
+rule | dar para = يكفي لـ: El sueldo no da para más. | dar para = to be enough for: El sueldo no da para más.
+rule | darle a uno por + مصدر = يولع فجأة بـ: Le ha dado por cocinar. | darle a uno por + infinitive = to take up suddenly: Le ha dado por cocinar.
+- dar por hecho | يعدّ الأمر مؤكدًا | to take for granted
+- darse por vencido | يستسلم | to give up
+- darse por aludido | يشعر أنه المقصود | to take the hint
+- no dar para más | لا يكفي لأكثر من ذلك | to be stretched to the limit
+- dar que pensar | يدفع إلى التفكير | to make one think
+> No des por hecho que la máquina acierta. | لا تعدّ إصابة الآلة أمرًا مؤكدًا. | Don't take it for granted that the machine is right.
+> Ahora le ha dado por coleccionar teléfonos viejos. | ولع الآن فجأة بجمع الهواتف القديمة. | Now he's taken to collecting old phones.
+? Lo buscaron tres días y lo dieron ___ desaparecido. | por / para / en | نعدّه كذا: dar por. | Consider: dar por.
+? Con ese dinero no me da ___ un billete de avión. | para / por / en | يكفي لـ: dar para. | Be enough for: dar para.
+? A mi padre le ha dado ___ aprender ruso. | por / a / con | ولع مفاجئ: darle por + مصدر. | A sudden craze: darle por + infinitive.
+? Mi hermano lo intentó mil veces sin darse por ___. | vencido / vencer / venciendo | يستسلم: darse por + participio. | To give up: darse por + participle.
+? Critiqué a los que gritan, y él se dio por ___. | aludido / aludir / alusión | العبارة: darse por aludido. | The phrase: darse por aludido.
+? Aquel libro me dio ___ pensar durante semanas. | que / como / si | العبارة: dar que pensar. | The phrase: dar que pensar.
+
+@lesson R1 | Mi reloj me felicita | ساعتي تهنّئني | My watch congratulates me
+intro | عمود ساخر من جريدة: كاتبة تلبس ساعة ذكية تراقب كل شيء. ابحث عن السخرية بين السطور. | A satirical newspaper column: a writer wears a smart watch that monitors everything. Look for the irony between the lines.
+sum | قرأنا عمودًا ساخرًا، ورأينا كيف تمدح الكاتبة الشيء كي تنتقده. | We read a satirical column and saw how the writer praises something in order to criticise it.
+# La columna | العمود | The column
+rule | السخرية هنا في المبالغة: الكاتبة تتكلم عن الساعة كأنها مدير أو أم. | The irony lies in exaggeration: the writer treats the watch as if it were a boss or a mother.
+- la muñeca | المعصم | wrist
+- dar la enhorabuena | يهنّئ | to congratulate
+- regañar | يوبّخ | to tell off
+- a hurtadillas | خلسةً | on the sly
+> Desde enero llevo en la muñeca un reloj que me quiere mucho. | منذ يناير أحمل على معصمي ساعة تحبني كثيرًا. | Since January I've worn on my wrist a watch that loves me dearly.
+> Cuando doy diez mil pasos, me da la enhorabuena con fuegos artificiales. | حين أمشي عشرة آلاف خطوة تهنّئني بألعاب نارية. | When I take ten thousand steps, it congratulates me with fireworks.
+> Mi marido, que me ha visto subir un piano, jamás ha llegado a tanto. | زوجي الذي رآني أحمل بيانو على الدرج لم يبلغ قط هذا الحد. | My husband, who has seen me carry a piano upstairs, never went that far.
+> A cambio, me regaña: a las once de la noche vibra y me manda a la cama. | في المقابل توبّخني: في الحادية عشرة ليلًا تهتز وترسلني إلى السرير. | In return, it tells me off: at eleven at night it buzzes and sends me to bed.
+> El martes leí hasta las dos, a hurtadillas, con el reloj metido en un cajón. | يوم الثلاثاء قرأت حتى الثانية خلسةً، والساعة في الدرج. | On Tuesday I read until two, on the sly, with the watch shut in a drawer.
+> A la mañana siguiente me preguntó, preocupado, si seguía viva. | في الصباح التالي سألتني بقلق هل ما زلت حية. | The next morning it asked me, worried, whether I was still alive.
+? La autora habla del reloj como si fuera ___. | una persona / un juguete / una joya | الساعة «تحب» و«توبّخ». | The watch “loves” and “tells off”.
+? El reloj la felicita por ___. | caminar mucho / subir un piano / leer de noche | النص: diez mil pasos. | The text: diez mil pasos.
+? Con la frase del piano insinúa que su marido ___. | la felicita poco / es muy fuerte / toca el piano | لم يبلغ زوجها قط هذا الحد في التهنئة. | He never went that far in praising her.
+? El martes leyó con el reloj en un cajón para que él no ___. | se enterara / se rompiera / se mojara | «a hurtadillas» = خلسةً. | “a hurtadillas” = on the sly.
+? A la mañana siguiente, el reloj ___. | no tenía datos de ella / estaba roto / la felicitó | كان في الدرج فلم يسجّل شيئًا. | It was in the drawer, so it had recorded nothing.
+? El tono general del texto es ___. | irónico / trágico / técnico | تمدح الساعة لتنتقد المراقبة. | She praises the watch to mock being monitored.
+# El lenguaje de la columna | لغة العمود | The language of the column
+rule | ننسب إلى الآلة مشاعر الإنسان فنسخر منها: un reloj que me quiere mucho. | Giving a machine human feelings makes fun of it: un reloj que me quiere mucho.
+rule | llegar a tanto = يبلغ هذا الحد. meter en un cajón = يضعه في درج. | llegar a tanto = to go that far. meter en un cajón = to put away in a drawer.
+- a cambio | في المقابل | in return
+- no llegar a tanto | لا يبلغ هذا الحد | not to go that far
+- mandar a la cama | يرسل إلى السرير | to send to bed
+- estar pendiente de | يتابع باهتمام مستمر | to keep a constant eye on
+> Nos dan el servicio gratis y, a cambio, se llevan nuestros datos. | يعطوننا الخدمة مجانًا، وفي المقابل يأخذون بياناتنا. | They give us the service free and, in return, take our data.
+> Vive pendiente de lo que diga el reloj. | يعيش وهو يتابع ما تقوله الساعة. | He lives hanging on whatever the watch says.
+? Leía a ___ para que nadie la viera. | hurtadillas / tientas / gatas | خلسةً: a hurtadillas. | On the sly: a hurtadillas.
+? Me presta su coche y, a ___, yo le doy clases. | cambio / cambios / cambiar | العبارة: a cambio. | The phrase: a cambio.
+? Está siempre pendiente ___ la pantalla. | de / a / por | pendiente مع de: estar pendiente de. | The adjective takes de: estar pendiente de.
+? Es despistado, pero no llega ___ tanto como olvidar su boda. | a / de / por | العبارة: llegar a tanto. | The phrase: llegar a tanto.
+? Todos le dieron la ___ por el premio. | enhorabuena / buenaventura / bienvenida | التهنئة: dar la enhorabuena. | Congratulating: dar la enhorabuena.
+? El reloj no siente nada: que «me quiere» es una ___. | ironía / queja / orden | معنى غير حرفي للسخرية. | Not meant literally: irony.
+
+@lesson Q1 | Repaso: unidad 73 | مراجعة الوحدة 73 | Review: unit 73
+intro | مراجعة كلمات التقنية، والمصدر المستقل، وquedar وdar مع حروفهما. | A review of technology words, the independent infinitive, and quedar and dar with their prepositions.
+sum | راجعنا الوحدة 73. التالي: قاعة المحكمة، ولغة القانون والإدارة. | Unit 73 reviewed. Next: the courtroom, and the language of law and administration.
+words
+# Máquinas y personas | آلات وبشر | Machines and people
+rule | الحرف جزء من الفعل: quedar en، quedarse con، dar por، dar para. | The preposition is part of the verb: quedar en, quedarse con, dar por, dar para.
+rule | المصدر وحده: لافتة (No tocar)، حثّ (¡A trabajar!)، عتاب (Haberlo dicho). | The bare infinitive: a sign (No tocar), a push (¡A trabajar!), a reproach (Haberlo dicho).
+- dar por sentado | يعدّه أمرًا مسلّمًا به | to take as read
+- quedar en nada | ينتهي إلى لا شيء | to come to nothing
+- a costa de | على حساب | at the expense of
+- con todo | مع كل ذلك | even so
+> El proyecto del robot cocinero quedó en nada. | انتهى مشروع الروبوت الطباخ إلى لا شيء. | The robot cook project came to nothing.
+> No demos por sentado que lo nuevo es mejor. | لا نعدّ الجديد أفضل كأنه أمر مسلّم به. | Let's not take it as read that new means better.
+? Se acabó el descanso: ¡___ trabajar! | a / de / para | الحث: ¡A trabajar! | A push: ¡A trabajar!
+? Quedamos ___ mandarnos el informe el jueves. | en / con / a | نتفق على: quedar en. | Agree to: quedar en.
+? Los médicos ya daban ___ perdida la mano. | por / para / en | نعدّه كذا: dar por. | Consider: dar por.
+? Un ___ bloqueó los intentos de entrar en la red. | cortafuegos / marcapasos / implante | يحمي الشبكة: el cortafuegos. | It protects a network: el cortafuegos.
+? – ¡Está cerrado! – ¡___ mirado el horario! | Haber / Has / Habiendo | عتاب: haber + participio. | A reproach: haber + participle.
+? Alguien abrió una cuenta con mi foto: me ___. | suplantaron / rastrearon / cifraron | انتحال الشخصية: suplantar. | Posing as someone: suplantar.
+? Ahorran dinero a ___ de la seguridad. | costa / costo / cuesta | العبارة: a costa de. | The phrase: a costa de.
+? La diferencia de acceso a internet se llama ___ digital. | brecha / huella / proeza | الفجوة: la brecha digital. | The divide: la brecha digital.

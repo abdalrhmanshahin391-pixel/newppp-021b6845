@@ -1,0 +1,212 @@
+@unit 14 | الجسم والصحة | Body and health
+
+@words W1 | أعضاء الجسم | Parts of the body
+la cabeza | الرأس | head | Tengo el gorro en la cabeza. | القبعة على رأسي. | I have my hat on my head. | 🙆
+el ojo | العين | eye | Leo tiene un ojo rojo. | عين ليو حمراء. | Leo has a red eye. | 👁️
+la nariz | الأنف | nose | El payaso tiene la nariz roja. | أنف المهرّج أحمر. | The clown has a red nose. | 👃
+la boca | الفم | mouth | Abra la boca, por favor. | افتح فمك من فضلك. | Open your mouth, please. | 👄
+la oreja | الأذن | ear | El gato tiene una oreja blanca. | القط له أذن بيضاء. | The cat has one white ear. | 👂
+el cuello | الرقبة | neck | La jirafa tiene el cuello largo. | رقبة الزرافة طويلة. | The giraffe has a long neck. | 🦒
+la espalda | الظهر | back | Llevo la mochila en la espalda. | أحمل الحقيبة على ظهري. | I carry the backpack on my back. | 🎒
+el brazo | الذراع | arm | No puedo mover el brazo. | لا أستطيع أن أحرّك ذراعي. | I can't move my arm. | 💪
+la mano | اليد (مؤنث) | hand (feminine) | Escribo con la mano izquierda. | أكتب بيدي اليسرى. | I write with my left hand. | ✋
+la pierna | الساق | leg | Tengo la pierna derecha cansada. | ساقي اليمنى متعبة. | My right leg is tired. | 🦵
+el pie | القدم | foot | Este zapato es para el pie derecho. | هذه الفردة للقدم اليمنى. | This shoe is for the right foot. | 🦶
+el estómago | المعدة | stomach | Tengo el estómago vacío. | معدتي فارغة. | My stomach is empty. | 🍽️
+* Mi hermana tiene los {ojos} verdes. | عينا أختي خضراوان. | My sister has green eyes.
+* Lávate las {manos} antes de comer. | اغسل يديك قبل الأكل. | Wash your hands before eating.
+* Los futbolistas tienen las {piernas} fuertes. | لاعبو كرة القدم سيقانهم قوية. | Footballers have strong legs.
+* Los elefantes tienen las {orejas} grandes. | الفيلة لها آذان كبيرة. | Elephants have big ears.
+* El bebé mueve los {brazos}. | الطفل يحرّك ذراعيه. | The baby is moving its arms.
+* Estos zapatos son pequeños para mis {pies}. | هذا الحذاء صغير على قدميّ. | These shoes are too small for my feet.
+
+@lesson S1 | En el médico | عند الطبيب | At the doctor's
+intro | نحجز موعدًا، ونشرح للطبيب ما بنا، ونفهم أسئلته ونصائحه. الطبيب يخاطبنا بـ usted. | We make an appointment, tell the doctor what is wrong and understand the questions and advice. The doctor uses usted.
+sum | صرنا نقول: Tengo fiebre. Me duele la cabeza. ونفهم: ¿Qué le pasa? | We can say: Tengo fiebre. Me duele la cabeza. And understand: ¿Qué le pasa?
+# Pedir hora | حجز موعد | Making an appointment
+rule | لنحجز موعدًا: Quiero pedir hora con la doctora. | To make an appointment: Quiero pedir hora con la doctora.
+rule | نسأل بلطف: ¿Puede ser mañana por la tarde? | Ask politely: ¿Puede ser mañana por la tarde?
+rule | في أمريكا اللاتينية يقولون غالبًا: sacar un turno أو pedir una cita. | In Latin America people often say: sacar un turno or pedir una cita.
+- pedir hora | يحجز موعدًا | to make an appointment
+- ¿Es urgente? | هل الأمر مستعجل؟ | Is it urgent?
+- ¿Tiene hora hoy? | هل يوجد موعد اليوم؟ | Is there an appointment today?
+- la sala de espera | غرفة الانتظار | the waiting room
+- la enfermera | الممرّضة | the nurse
+> Buenos días, quiero pedir hora con el doctor Vega. | صباح الخير، أريد أن أحجز موعدًا مع الدكتور بيغا. | Good morning, I'd like an appointment with Dr Vega.
+> ¿Puede ser el martes a las diez? | هل يمكن أن يكون يوم الثلاثاء في العاشرة؟ | Would Tuesday at ten be possible?
+? Quiero ___ hora con la doctora. | pedir / poner / salir | العبارة: pedir hora. | The phrase: pedir hora.
+? ¿Puede ___ mañana a las nueve? | ser / es / estar | العبارة: ¿Puede ser…? | The phrase: ¿Puede ser…?
+? Quiero ver a la doctora. ¿Tiene ___ hoy? | hora / vez / día | موعد عند الطبيب: hora. | A doctor's appointment: hora.
+? Espere en la ___ de espera, por favor. | sala / calle / cocina | غرفة الانتظار: la sala de espera. | The waiting room: la sala de espera.
+? ¿Es ___? – Sí, tengo mucha fiebre. | urgente / divertido / barato | حرارة عالية: الأمر مستعجل. | A high fever is urgent.
+? La doctora puede el martes ___ las diez. | a / en / de | الساعة مع a. | The time takes a.
+# ¿Qué le pasa? | ما بك؟ | What's the matter?
+rule | الطبيب يسأل: ¿Qué le pasa? والصديق يسأل: ¿Qué te pasa? | A doctor asks: ¿Qué le pasa? A friend asks: ¿Qué te pasa?
+rule | المرض مع tener: Tengo fiebre، tengo tos، tengo gripe. | Illness takes tener: Tengo fiebre, tengo tos, tengo gripe.
+rule | المدة: desde ayer (منذ أمس)، desde el lunes. | Since when: desde ayer, desde el lunes.
+- No me encuentro bien. | لست بخير، أشعر بتعب. | I don't feel well.
+- Tengo fiebre. | عندي حرارة. | I have a temperature.
+- Tengo tos. | عندي سعال. | I have a cough.
+- desde ayer | منذ أمس | since yesterday
+- ¡Que se mejore! | شفاك الله! (usted) | Get well soon! (formal)
+> – ¿Qué le pasa? – No me encuentro bien. | – ما بك؟ – لست بخير. | – What's the matter? – I don't feel well.
+> Tengo fiebre y mucha tos desde el lunes. | عندي حرارة وسعال شديد منذ يوم الاثنين. | I've had a temperature and a bad cough since Monday.
+? Buenos días, señor. ¿Qué ___ pasa? | le / te / se | مع usted: le. | With usted: le.
+? Leo, ¿qué ___ pasa? ¿Estás enfermo? | te / le / se | مع صديق: te. | With a friend: te.
+? ___ fiebre y tos. | Tengo / Soy / Estoy | المرض مع tener. | Illness takes tener.
+? No me encuentro ___, doctora. | bien / buena / bueno | العبارة: encontrarse bien. | The phrase: encontrarse bien.
+? Estoy en la cama ___ ayer. | desde / hasta / para | منذ أمس: desde ayer. | Since yesterday: desde ayer.
+? Tengo ___ tos por la noche. | mucha / muy / mucho | tos مؤنث: mucha tos. | tos is feminine: mucha tos.
+
+@words W2 | المرض والصيدلية | Illness and the pharmacy
+la fiebre | الحرارة، الحمّى | fever, temperature | El niño tiene mucha fiebre. | الولد حرارته عالية. | The boy has a high temperature. | 🤒
+la tos | السعال | cough | Tengo tos por la noche. | عندي سعال في الليل. | I have a cough at night. | 😷
+el resfriado | الزكام | cold | Es un resfriado, no es grave. | هذا زكام، ليس خطيرًا. | It's a cold, it isn't serious. | 🤧
+la gripe | الإنفلونزا | flu | Mi jefe está en casa con gripe. | مديري في البيت بسبب الإنفلونزا. | My boss is at home with flu. | 🦠
+el dolor | الألم | pain | Tengo un dolor muy fuerte. | عندي ألم شديد جدًا. | I have a very bad pain. | 💥
+la alergia | الحساسية | allergy | Tengo alergia al polvo. | عندي حساسية من الغبار. | I'm allergic to dust. | 🌼
+la pastilla | حبّة الدواء | pill, tablet | Una pastilla por la noche, por favor. | حبّة واحدة في الليل من فضلك. | One tablet at night, please. | 💊
+el jarabe | شراب الدواء | syrup | El jarabe es para la tos. | الشراب للسعال. | The syrup is for the cough. | 🍯
+el termómetro | ميزان الحرارة | thermometer | ¿Dónde está el termómetro? | أين ميزان الحرارة؟ | Where is the thermometer? | 🌡️
+la farmacia | الصيدلية | pharmacy | La farmacia está abierta por la noche. | الصيدلية مفتوحة في الليل. | The pharmacy is open at night. | 🏥
+la consulta | العيادة | doctor's surgery | La consulta está en la primera planta. | العيادة في الطابق الأول. | The surgery is on the first floor. | 🩺
+enfermo | مريض | ill, sick | Mi abuelo está enfermo. | جدي مريض. | My grandfather is ill. | 🛌
+* ¿Tiene {alergia} a algún medicamento? | هل عندك حساسية من دواء ما؟ | Are you allergic to any medicine?
+* Tomo dos {pastillas} al día. | آخذ حبّتين في اليوم. | I take two tablets a day.
+* La niña está {enferma} hoy. | البنت مريضة اليوم. | The girl is ill today.
+* Compro el jarabe en la {farmacia}. | أشتري الشراب من الصيدلية. | I buy the syrup at the pharmacy.
+* La {consulta} abre a las ocho. | العيادة تفتح في الثامنة. | The surgery opens at eight.
+* Con el té caliente la {tos} mejora. | مع الشاي الساخن يتحسّن السعال. | Hot tea makes the cough better.
+
+@lesson G1 | Me duele la cabeza | رأسي يؤلمني | My head hurts
+intro | فعل doler يعمل مثل gustar ومثل «يؤلمني» بالعربية تمامًا: العضو هو الفاعل، والشخص ضمير صغير. | The verb doler works like gustar: the part of the body is the subject and the person is a small pronoun.
+sum | Me duele la cabeza. Me duelen los pies. ولا نقول mi cabeza. | Me duele la cabeza. Me duelen los pies. And we don't say mi cabeza.
+# Me duele, me duelen | يؤلمني | It hurts, they hurt
+rule | عضو واحد: Me duele la espalda. أكثر من واحد: Me duelen los ojos. | One part: Me duele la espalda. More than one: Me duelen los ojos.
+rule | مع الجسم نستعمل el، la، los، las: Me duele la mano، لا mi mano. | With the body we use el, la, los, las: Me duele la mano, not mi mano.
+rule | الضمائر مثل gustar: me، te، le، nos، os، les. | The pronouns are the same as with gustar: me, te, le, nos, os, les.
+- Me duele la cabeza. | رأسي يؤلمني. | My head hurts.
+- Me duelen los pies. | قدماي تؤلمانني. | My feet hurt.
+- ¿Te duele la garganta? | هل يؤلمك حلقك؟ | Does your throat hurt?
+- A Lina le duele el brazo. | لينا تؤلمها ذراعها. | Lina's arm hurts.
+- No me duele nada. | لا يؤلمني شيء. | Nothing hurts.
+> Me duele el estómago desde ayer. | معدتي تؤلمني منذ أمس. | My stomach has hurt since yesterday.
+> A mi abuela le duelen las rodillas en invierno. | جدتي تؤلمها ركبتاها في الشتاء. | My grandmother's knees hurt in winter.
+? Me ___ la espalda. | duele / duelen / duelo | عضو واحد: duele. | One part: duele.
+? Me ___ las piernas. | duelen / duele / dueles | piernas جمع: duelen. | piernas is plural: duelen.
+? Me duele ___ cabeza. | la / mi / el | مع الجسم نقول la cabeza. | With the body we say la cabeza.
+? A Omar ___ duele el cuello. | le / se / lo | مع Omar: le duele. | With Omar: le duele.
+? Hijo, ¿___ duelen los ojos? | te / se / os | نسأل tú: te duelen. | We ask tú: te duelen.
+? A mis padres ___ duele la espalda. | les / los / nos | هم: les duele. | They: les duele.
+# Tengo dolor, estoy mareado | طرق أخرى لنقول ما بنا | Other ways to say it
+rule | الاسم مع tener: Tengo dolor de cabeza. Tengo dolor de estómago. | The noun takes tener: Tengo dolor de cabeza. Tengo dolor de estómago.
+rule | الحالة مع estar وتتبع الشخص: Estoy mareado (رجل)، estoy mareada (امرأة). | A state takes estar and agrees: Estoy mareado (man), estoy mareada (woman).
+rule | دوار أو غثيان = mareado. زكام: Estoy resfriado. | Dizzy or sick = mareado. With a cold: Estoy resfriado.
+- Tengo dolor de cabeza. | عندي صداع. | I have a headache.
+- Tengo dolor de muelas. | عندي ألم أسنان. | I have toothache.
+- Estoy mareada. | أشعر بدوار (امرأة). | I feel dizzy. (a woman says it)
+- Estoy resfriado. | أنا مزكوم (رجل). | I have a cold. (a man says it)
+- Estoy mejor. | أنا أحسن. | I'm better.
+> Huda está mareada: necesita agua. | هدى تشعر بدوار: تحتاج إلى ماء. | Huda is dizzy: she needs water.
+> No voy a clase, tengo dolor de estómago. | لا أذهب إلى الدرس، عندي ألم في المعدة. | I'm not going to class, I have a stomach ache.
+? Tengo dolor ___ cabeza. | de / en / a la | العبارة: dolor de cabeza. | The phrase: dolor de cabeza.
+? Lina está ___. | mareada / mareado / mareo | لينا امرأة: mareada. | Lina is a woman: mareada.
+? Omar ___ resfriado. | está / es / hay | حالة الآن: estar resfriado. | How he is now: estar resfriado.
+? ___ dolor de estómago. | Tengo / Estoy / Soy | مع الاسم dolor: tener. | With the noun dolor: tener.
+? Voy al dentista: tengo dolor de ___. | muelas / pies / espalda | طبيب الأسنان: dolor de muelas. | The dentist: dolor de muelas.
+? Mis hijas están ___: tienen fiebre. | enfermas / enferma / enfermos | مؤنث جمع: enfermas. | Feminine plural: enfermas.
+
+@lesson G2 | Tengo que, hay que, debo | يجب أن… | I have to, one must, I should
+intro | ثلاث طرق لنقول ما هو ضروري. بعدها كلها يأتي المصدر: Tengo que descansar. | Three ways to say what is necessary. All of them are followed by the infinitive: Tengo que descansar.
+sum | tengo que = يجب عليّ. hay que = يجب (للجميع). debes = ينبغي لك (نصيحة). | tengo que = I have to. hay que = one has to (everyone). debes = you should (advice).
+# Tengo que descansar | يجب أن أرتاح | I have to rest
+rule | tener que + مصدر: Tengo que ir al médico. ولا ننسى que. | tener que + infinitive: Tengo que ir al médico. Don't forget que.
+rule | يتغيّر tener مع الشخص: tengo، tienes، tiene، tenemos، tenéis، tienen. | tener changes with the person: tengo, tienes, tiene, tenemos, tenéis, tienen.
+rule | النفي: No tienes que venir = لست مضطرًا أن تأتي. | The negative: No tienes que venir = you don't have to come.
+- Tengo que estudiar. | يجب أن أدرس. | I have to study.
+- Tienes que dormir. | يجب أن تنام. | You have to sleep.
+- Tenemos que esperar. | يجب أن ننتظر. | We have to wait.
+- No tienes que pagar. | لست مضطرًا أن تدفع. | You don't have to pay.
+> Tengo que tomar este jarabe tres veces al día. | يجب أن آخذ هذا الشراب ثلاث مرات في اليوم. | I have to take this syrup three times a day.
+> Omar está enfermo: tiene que quedarse en casa. | عمر مريض: يجب أن يبقى في البيت. | Omar is ill: he has to stay at home.
+? Tengo ___ ir a la farmacia. | que / de / a | tener que + مصدر. | tener que + infinitive.
+? Marta tiene que ___ agua. | beber / bebe / bebo | بعد que يأتي المصدر. | After que we use the infinitive.
+? Nosotros ___ que esperar aquí. | tenemos / tienen / tengo | مع nosotros: tenemos que. | With nosotros: tenemos que.
+? Tienes fiebre: ___ que descansar, hijo. | tienes / tienen / tengo | مع tú: tienes que. | With tú: tienes que.
+? Es gratis: no ___ que pagar, señora. | tiene / tienes / tienen | مع usted: no tiene que. | With usted: no tiene que.
+? Los niños tienen que ___ a las nueve. | acostarse / se acuestan / acuestan | المصدر مع الضمير: acostarse. | The infinitive with its pronoun: acostarse.
+# Hay que, deber | للجميع، وللنصيحة | For everyone, and for advice
+rule | hay que ثابت، للجميع: Hay que lavarse las manos. | hay que never changes and is for everyone: Hay que lavarse las manos.
+rule | deber = ينبغي: debo، debes، debe، debemos، debéis، deben + مصدر بلا que. | deber = should, must: debo, debes, debe, debemos, debéis, deben + infinitive, no que.
+rule | النصيحة بالنفي: No debes fumar = لا ينبغي أن تدخّن. | To advise against: No debes fumar = you shouldn't smoke.
+- Hay que beber agua. | يجب شرب الماء. | One has to drink water.
+- Debes descansar. | ينبغي أن ترتاح. | You should rest.
+- No debes trabajar hoy. | لا ينبغي أن تعمل اليوم. | You shouldn't work today.
+- Debemos ayudar. | ينبغي أن نساعد. | We should help.
+> Para estar sano, hay que dormir ocho horas. | لتكون سليمًا يجب النوم ثماني ساعات. | To be healthy one has to sleep eight hours.
+> Usted debe comer más fruta y menos azúcar. | ينبغي أن تأكل فاكهة أكثر وسكرًا أقل. | You should eat more fruit and less sugar.
+? En el hospital ___ que hablar bajo. | hay / es / debe | للجميع، بلا شخص: hay que. | For everyone, no person: hay que.
+? Debes ___ más agua. | beber / que beber / bebes | deber + مصدر بلا que. | deber + infinitive, no que.
+? Usted no ___ fumar. | debe / debes / debo | مع usted: debe. | With usted: debe.
+? Hay que ___ las manos antes de comer. | lavarse / se lava / lavas | بعد hay que يأتي المصدر. | After hay que we use the infinitive.
+? Chicos, vosotros ___ hacer deporte. | debéis / debemos / deben | مع vosotros: debéis. | With vosotros: debéis.
+? Tenemos examen mañana: ___ estudiar hoy. | debemos / hay / tenemos | بلا que: debemos + مصدر. | With no que: debemos + infinitive.
+
+@lesson R1 | Lectura: Un día en la cama | نص للقراءة: يوم في السرير | Reading: A day in bed
+intro | نادر يستيقظ مريضًا يوم الامتحان. يتصل بالعيادة ثم تصله رسالة تفرحه. | Nader wakes up ill on the day of an exam. He phones the surgery, and then gets a message that makes him happy.
+sum | فهمنا يوم نادر ونصائح الطبيبة، وصرنا نتمنى الشفاء لصديق. | We understood Nader's day and the doctor's advice, and can wish a friend a quick recovery.
+# Nader está enfermo | نادر مريض | Nader is ill
+rule | اقرأ وابحث عن ثلاث نصائح من الطبيبة. ما الفعل الذي يأتي بعد tiene que؟ | Read and find three pieces of advice from the doctor. What form comes after tiene que?
+- el examen | الامتحان | exam
+- la garganta | الحلق | throat
+- débil | ضعيف | weak
+- el caldo | المرق | broth
+> Son las siete. Nader se despierta con dolor de cabeza y mucha fiebre. | الساعة السابعة. نادر يستيقظ مع صداع وحرارة عالية. | It's seven o'clock. Nader wakes up with a headache and a high temperature.
+> Hoy tiene un examen, pero está muy débil. | عنده اليوم امتحان لكنه ضعيف جدًا. | He has an exam today, but he is very weak.
+> Va a la consulta y la doctora mira su garganta: está roja. | يذهب إلى العيادة وتنظر الطبيبة إلى حلقه: هو أحمر. | He goes to the surgery and the doctor looks at his throat: it's red.
+> «Es gripe. Tiene que beber mucho, dormir y tomar este jarabe». | «هذه إنفلونزا. يجب أن تشرب كثيرًا وتنام وتأخذ هذا الشراب». | “It's flu. You have to drink a lot, sleep and take this syrup.”
+> Por la tarde, su vecina Rosa le trae un caldo caliente. | بعد الظهر تحضر له جارته روسا مرقًا ساخنًا. | In the afternoon his neighbour Rosa brings him hot broth.
+> Y su profesor escribe: «Tranquilo, el examen es el lunes». | وأستاذه يكتب: «لا تقلق، الامتحان يوم الاثنين». | And his teacher writes: “Don't worry, the exam is on Monday.”
+? Nader se despierta a las ___. | siete / nueve / ocho | النص: Son las siete. | The text: Son las siete.
+? A Nader le duele ___. | la cabeza / la espalda / el pie | النص: con dolor de cabeza. | The text: con dolor de cabeza.
+? Su garganta está ___. | roja / blanca / débil | النص: mira su garganta: está roja. | The text: mira su garganta: está roja.
+? Nader tiene ___. | gripe / alergia / dolor de muelas | الطبيبة: Es gripe. | The doctor: Es gripe.
+? Rosa es su ___. | vecina / doctora / profesora | النص: su vecina Rosa. | The text: su vecina Rosa.
+? Al final, el examen es ___. | el lunes / hoy / mañana | الأستاذ: el examen es el lunes. | The teacher: el examen es el lunes.
+# Desear salud | نتمنى الشفاء | Wishing someone well
+rule | لصديق مريض: ¡Que te mejores! ولشخص لا نعرفه: ¡Que se mejore! | To a friend who is ill: ¡Que te mejores! To someone we don't know: ¡Que se mejore!
+rule | كيف تطمئن؟ Tranquilo (لرجل)، Tranquila (لامرأة) = لا تقلق. | How to reassure: Tranquilo (to a man), Tranquila (to a woman) = don't worry.
+- ¡Que te mejores! | سلامتك! | Get well soon!
+- Tranquila. | لا تقلقي. | Don't worry. (to a woman)
+- No es grave. | الأمر ليس خطيرًا. | It isn't serious.
+- ¿Estás mejor? | هل أنت أحسن؟ | Are you better?
+> Tranquilo, Nader, no es grave. | لا تقلق يا نادر، الأمر ليس خطيرًا. | Don't worry, Nader, it isn't serious.
+> ¡Que te mejores! Un abrazo. | سلامتك! مع محبتي. | Get well soon! A hug.
+? Adiós, Omar. ¡Que te ___! | mejores / mejoras / mejor | العبارة الجاهزة: ¡Que te mejores! | The ready-made phrase: ¡Que te mejores!
+? ___, mamá: ya no tengo fiebre. | Tranquila / Tranquilo / Tranquilas | لامرأة واحدة: Tranquila. | To one woman: Tranquila.
+? Es un resfriado: no es ___. | grave / mejor / débil | ليس خطيرًا: no es grave. | Not serious: no es grave.
+? Hoy ya no tengo tos: estoy ___. | mejor / enfermo / grave | لا سعال، إذن أنا أحسن. | No cough, so I'm better.
+? Nader tiene que ___ el jarabe. | tomar / toma / tome | بعد tiene que يأتي المصدر. | After tiene que we use the infinitive.
+? Señor, ¡que ___ mejore! | se / te / me | مع usted: que se mejore. | With usted: que se mejore.
+
+@lesson Q1 | Repaso: unidad 14 | مراجعة الوحدة 14 | Review: unit 14
+intro | مراجعة الجسم والمرض وme duele وtener que. | Review of the body, illness, me duele and tener que.
+sum | راجعنا الوحدة 14. التالي: نحكي لأول مرة عن الماضي! | Unit 14 reviewed. Next: talking about the past for the first time!
+words
+# ¿Qué te pasa? | ما بك؟ | What's the matter?
+rule | مفرد: me duele. جمع: me duelen. | Singular: me duele. Plural: me duelen.
+rule | tener que، hay que، deber: بعدها المصدر دائمًا. | tener que, hay que, deber: always followed by the infinitive.
+- Me duele todo. | كل جسمي يؤلمني. | Everything hurts.
+- Tengo que salir. | يجب أن أخرج. | I have to go out.
+- Hay que esperar. | يجب الانتظار. | One has to wait.
+- Debes comer. | ينبغي أن تأكل. | You should eat.
+> Me duelen los ojos: tengo que apagar el ordenador. | عيناي تؤلمانني: يجب أن أطفئ الحاسوب. | My eyes hurt: I have to turn off the computer.
+> Para la tos hay que beber algo caliente. | للسعال يجب شرب شيء ساخن. | For a cough one has to drink something hot.
+? A mi hijo ___ duelen las orejas. | le / les / se | ابن واحد: le duelen. | One son: le duelen.
+? Me ___ mucho el brazo. | duele / duelen / duelo | ذراع واحدة: duele. | One arm: duele.
+? Vosotros ___ que descansar. | tenéis / tenemos / tienen | مع vosotros: tenéis que. | With vosotros: tenéis que.
+? En la biblioteca ___ que hablar bajo. | hay / es / debe | للجميع: hay que. | For everyone: hay que.
+? No debes ___ sin desayunar. | salir / sales / que salir | deber + مصدر. | deber + infinitive.
+? ¿Tengo fiebre? Vamos a mirar el ___. | termómetro / jarabe / estómago | نقيس الحرارة بميزان الحرارة. | We take a temperature with a thermometer.
+? Lina tiene ___ a los gatos. | alergia / gripe / dolor | حساسية من القطط: alergia a. | Allergic to cats: alergia a.
+? Rana está ___: tiene gripe. | enferma / enfermo / enfermera | رنا امرأة: enferma. | Rana is a woman: enferma.

@@ -39,7 +39,6 @@ import {
   buildWordSteps,
   cleanStopSentences,
   cleanStopWords,
-  FRENCH_ARTICLES,
   gapIn,
   sameSentence,
   sentencePool,
@@ -739,16 +738,10 @@ function Marked({ text, focus }: { text: string; focus: string }) {
   );
 }
 
-const FRENCH = new Set<string>(FRENCH_ARTICLES);
-
 function ArticleChip({ word }: { word: StopWord }) {
   if (!word.article) return null;
   return (
-    <span
-      className="pwp-article"
-      data-article={word.article}
-      lang={FRENCH.has(word.article) ? "fr" : "de"}
-    >
+    <span className="pwp-article" data-article={word.article}>
       {word.article}
     </span>
   );

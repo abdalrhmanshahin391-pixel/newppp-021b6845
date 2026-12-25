@@ -1,0 +1,211 @@
+@unit 30 | الخدمات والإجراءات | Services and paperwork
+
+@words W1 | في البنك والبريد | At the bank and the post office
+la cuenta corriente | الحساب الجاري | current account | Quiero abrir una cuenta corriente. | أريد أن أفتح حسابًا جاريًا. | I want to open a current account. | 🏦
+el cajero automático | الصراف الآلي | cash machine | El cajero automático no funciona. | الصراف الآلي معطّل. | The cash machine isn't working. | 🏧
+la transferencia | الحوالة البنكية | bank transfer | Hice una transferencia a mi hermano. | أرسلت حوالة إلى أخي. | I made a transfer to my brother. | 💸
+la oficina de correos | مكتب البريد | post office | La oficina de correos está cerrada. | مكتب البريد مغلق. | The post office is closed. | 🏤
+la firma | التوقيع | signature | Falta una firma en esta página. | ينقص توقيع في هذه الصفحة. | There's a signature missing on this page. | ✍️
+el sobre | الظرف | envelope | Pon la carta en un sobre. | ضع الرسالة في ظرف. | Put the letter in an envelope. | ✉️
+el sello | الطابع البريدي | stamp | ¿Cuánto cuesta un sello para Jordania? | بكم الطابع إلى الأردن؟ | How much is a stamp to Jordan? | 📮
+el código postal | الرمز البريدي | postcode | ¿Cuál es tu código postal? | ما رمزك البريدي؟ | What's your postcode? | 📍
+el buzón | صندوق البريد | letterbox, postbox | No hay nada en el buzón. | لا شيء في صندوق البريد. | There's nothing in the letterbox. | 📪
+el cartero | ساعي البريد | postman | El cartero pasa a las once. | يمرّ ساعي البريد في الحادية عشرة. | The postman comes at eleven. | 📬
+el remitente | المُرسِل | sender | Escribe el remitente detrás del sobre. | اكتب اسم المُرسِل خلف الظرف. | Write the sender's name on the back of the envelope. | 🖋️
+sacar dinero | يسحب نقودًا | to take out money | Aquí puedes sacar dinero sin tarjeta. | هنا يمكنك سحب النقود بلا بطاقة. | You can take out money here without a card. | 💶
+* He enviado el {paquete} esta mañana. | أرسلت الطرد هذا الصباح. | I sent the parcel this morning.
+* {Firme} aquí abajo, por favor. | وقّع هنا في الأسفل من فضلك. | Sign down here, please.
+* Compra dos {sellos} y un sobre. | اشترِ طابعين وظرفًا. | Buy two stamps and an envelope.
+* Ayer {saqué} cien euros del cajero. | أمس سحبت مئة يورو من الصراف. | Yesterday I took out a hundred euros from the cash machine.
+* La oficina de {correos} abre a las nueve. | يفتح مكتب البريد في التاسعة. | The post office opens at nine.
+* La {transferencia} tarda dos días. | تستغرق الحوالة يومين. | The transfer takes two days.
+
+@lesson S1 | En la oficina | في الدائرة الرسمية | At the office
+intro | في الدوائر الرسمية وعند المصلّح نحتاج جملًا مهذبة: نطلب موعدًا، ونسأل عن الأوراق والوقت والسعر. | In offices and repair shops we need polite sentences: ask for an appointment, and about papers, time and price.
+sum | Quería pedir cita. ¿Qué documentos necesito? ¿Cuánto tarda? ¿Cuánto me va a costar? | Quería pedir cita. ¿Qué documentos necesito? ¿Cuánto tarda? ¿Cuánto me va a costar?
+# Quería pedir cita | أودّ أن أطلب موعدًا | I'd like an appointment
+rule | نبدأ الطلب بلطف بـ Quería + مصدر، ومعناها هنا: أودّ الآن. | Start politely with Quería + infinitive. Here it means “I'd like to”, now.
+rule | pedir = يطلب شيئًا، preguntar = يسأل سؤالًا: Pido cita. Pregunto el precio. | pedir = to ask for something, preguntar = to ask a question: Pido cita. Pregunto el precio.
+- Quería pedir cita. | أودّ أن أطلب موعدًا. | I'd like to make an appointment.
+- ¿Quién es el último? | من الأخير في الدور؟ | Who's last in the queue?
+- hacer cola | يقف في الدور | to queue
+- ¿Qué documentos necesito? | ما الوثائق التي أحتاجها؟ | What documents do I need?
+- Le falta una foto. | تنقصك صورة. | You're missing a photo.
+> Quería renovar mi permiso. ¿Qué tengo que traer? | أودّ تجديد تصريحي. ماذا عليّ أن أحضر؟ | I'd like to renew my permit. What do I have to bring?
+> Le falta una copia: vuelva mañana, por favor. | تنقصك نسخة: عد غدًا من فضلك. | You're missing a copy: come back tomorrow, please.
+? Buenos días, yo ___ abrir una cuenta. | quería / querías / querían | طلب مهذب مع yo: quería. | A polite request with yo: quería.
+? ¿Qué documentos ___ traer? – El pasaporte y dos fotos. | tengo que / tengo / hay | الواجب: tener que + مصدر. | An obligation: tener que + infinitive.
+? ¿___ es el último de la cola? – Soy yo. | Quién / Qué / Cómo | نسأل عن شخص: quién. | Asking about a person: quién.
+? Para venir a esta oficina hay que ___ cita. | pedir / preguntar / contestar | نطلب شيئًا: pedir. | To ask for something: pedir.
+? No sé el horario. Voy a ___ en la entrada. | preguntar / pedir / decir | نسأل سؤالًا: preguntar. | To ask a question: preguntar.
+? Señor, le ___ dos fotos: solo hay una copia. | faltan / falta / faltas | dos fotos جمع: faltan. | dos fotos is plural: faltan.
+# ¿Cuánto tarda? | كم يستغرق؟ | How long does it take?
+rule | tardar للوقت: ¿Cuánto tarda en arreglarlo? costar للسعر: ¿Cuánto cuesta? | tardar for time: ¿Cuánto tarda en arreglarlo? costar for the price: ¿Cuánto cuesta?
+rule | estar listo = يكون جاهزًا: La tele estará lista el lunes. | estar listo = to be ready: La tele estará lista el lunes.
+- ¿Cuándo estará listo? | متى سيكون جاهزًا؟ | When will it be ready?
+- ¿Cuánto me va a costar? | كم سيكلفني؟ | How much will it cost me?
+- la garantía | الكفالة | guarantee
+- pasar a recogerlo | يمرّ ليأخذه | to come and pick it up
+- unos cuarenta euros | نحو أربعين يورو | about forty euros
+> ¿Cuánto tarda en arreglar el ordenador? – Tres días. | كم تحتاج لإصلاح الحاسوب؟ – ثلاثة أيام. | How long will you take to fix the computer? – Three days.
+> Tiene garantía, así que no tiene que pagar nada. | عليه كفالة، لذلك لا تدفع شيئًا. | It's under guarantee, so you don't have to pay anything.
+? ¿Cuánto ___ en arreglar el móvil? – Dos días. | tarda / cuesta / paga | الجواب وقت: tarda. | The answer is a time: tarda.
+? ¿Cuándo ___ lista la lavadora? | estará / será / tendrá | جاهز: estar listo. | To be ready: estar listo.
+? ¿Cuánto me va a ___? – Unos sesenta euros. | costar / tardar / salir | الجواب سعر: costar. | The answer is a price: costar.
+? La tele está lista: puede pasar a ___. | recogerla / recogerlo / recogerlas | la tele مؤنث مفرد: la. | la tele is feminine singular: la.
+? Tiene dos años de ___: no tiene que pagar. | garantía / cita / cola | إصلاح بلا دفع: garantía. | A free repair: garantía.
+? Arreglarlo es ___ caro: compraré uno nuevo. | demasiado / mucho / demasiada | قبل الصفة: demasiado ثابتة. | Before an adjective: demasiado never changes.
+
+@words W2 | المعاملات والتصليح | Paperwork and repairs
+el formulario | النموذج، الاستمارة | form | El formulario tiene tres páginas. | الاستمارة ثلاث صفحات. | The form has three pages. | 📋
+el trámite | المعاملة الرسمية | piece of official paperwork | Es un trámite largo y aburrido. | إنها معاملة طويلة ومملّة. | It's a long and boring procedure. | 🗂️
+el carné de identidad | بطاقة الهوية | identity card | He perdido el carné de identidad. | أضعت بطاقة الهوية. | I've lost my identity card. | 🪪
+el visado | التأشيرة | visa | Mi visado termina en marzo. | تنتهي تأشيرتي في آذار. | My visa runs out in March. | 🛂
+la fotocopia | النسخة المصوّرة | photocopy | Necesito una fotocopia del pasaporte. | أحتاج نسخة عن جواز السفر. | I need a photocopy of the passport. | 📑
+el funcionario | الموظف الحكومي | civil servant, clerk | El funcionario fue muy amable. | كان الموظف لطيفًا جدًا. | The clerk was very kind. | 🧑‍💼
+la cita previa | الموعد المسبق | prior appointment | Sin cita previa no se puede entrar. | لا يمكن الدخول بلا موعد مسبق. | You can't get in without an appointment. | 📅
+rellenar | يعبّئ (نموذجًا) | to fill in | Hay que rellenar esta hoja. | يجب تعبئة هذه الورقة. | You have to fill in this sheet. | 📝
+renovar | يجدّد | to renew | Tengo que renovar el pasaporte. | عليّ أن أجدّد جواز السفر. | I have to renew my passport. | 🔄
+el fontanero | السبّاك | plumber | El fontanero llega en una hora. | يصل السبّاك بعد ساعة. | The plumber will be here in an hour. | 🚰
+el electricista | الكهربائي | electrician | Mi primo es electricista. | ابن عمي كهربائي. | My cousin is an electrician. | 💡
+arreglar | يصلح | to repair, to fix | ¿Puede arreglar esta lámpara? | هل يمكنك إصلاح هذا المصباح؟ | Can you fix this lamp? | 🔧
+* ¿Ha {rellenado} usted el formulario? | هل عبّأت حضرتك الاستمارة؟ | Have you filled in the form?
+* El {fontanero} ha arreglado la ducha. | أصلح السبّاك الدش. | The plumber has fixed the shower.
+* Traiga dos {fotocopias} y una foto. | أحضر نسختين وصورة. | Bring two photocopies and a photo.
+* Mi hermana {renovó} su carné ayer. | جدّدت أختي بطاقتها أمس. | My sister renewed her card yesterday.
+* Los {funcionarios} trabajan hasta las dos. | يعمل الموظفون حتى الثانية. | The clerks work until two.
+* Para este viaje no necesitas {visado}. | لا تحتاج تأشيرة لهذه الرحلة. | You don't need a visa for this trip.
+
+@lesson G1 | Ya había salido | الماضي الذي قبل الماضي | The past before the past
+intro | عندما نحكي عن شيئين في الماضي ونريد أن نقول أيهما حدث أولًا، نستعمل había + participio. | When we tell about two things in the past and want to show which came first, we use había + participle.
+sum | había، habías، había، habíamos، habíais، habían + hablado. الأقدم يأخذ había: Ya había salido. | había, habías, había, habíamos, habíais, habían + hablado. The earlier action takes había: Ya había salido.
+# Había + participio | كان قد فعل | Had done
+rule | había، habías، había، habíamos، habíais، habían + hablado، comido، salido. | había, habías, había, habíamos, habíais, habían + hablado, comido, salido.
+rule | نفس participios الشاذة: hecho، dicho، visto، escrito، puesto، vuelto، abierto، roto. | The same irregular participles: hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto.
+rule | لا نضع شيئًا بين había والـ participio: Nunca había visto el mar. | Nothing goes between había and the participle: Nunca había visto el mar.
+- Había comido. | كنت قد أكلت. | I had eaten.
+- Habías salido. | كنت قد خرجت. | You had gone out.
+- Habíamos vuelto. | كنا قد عدنا. | We had come back.
+- Se habían ido. | كانوا قد ذهبوا. | They had left.
+- No lo había visto. | لم أكن قد رأيته. | I hadn't seen him.
+> Cuando fui a Cádiz, nunca había visto el océano. | عندما ذهبت إلى قادس لم أكن قد رأيت المحيط قط. | When I went to Cádiz, I had never seen the ocean.
+> Encontré el sobre que había perdido en marzo. | وجدت الظرف الذي كنت قد أضعته في آذار. | I found the envelope I had lost in March.
+? Cuando fui a Lima, yo nunca ___ subido a un avión. | había / he / habías | قبل سفر ماضٍ، مع yo: había. | Before a past trip, with yo: había.
+? Ana estaba triste: ___ perdido su cartera. | había / habían / habías | Ana مفرد غائب: había. | Ana is he/she/it: había.
+? Cuando entramos, la película ya había ___. | empezado / empezar / empezaba | بعد había: participio. | After había: the participle.
+? Omar y yo ya ___ comido cuando llegaste. | habíamos / habían / había | Omar y yo = نحن: habíamos. | Omar y yo = we: habíamos.
+? Encontré la carta que mi tío había ___. | escrito / escribir / escribió | escribir ← escrito. | escribir → escrito.
+? Mis padres no me ___ dicho la verdad. | habían / habías / habíamos | mis padres جمع غائب: habían. | mis padres = they: habían.
+# ¿Qué pasó antes? | ماذا حدث أولًا؟ | What happened first?
+rule | الحدث الأقدم يأخذ había: Cuando llegué (2)، el tren ya había salido (1). | The earlier action takes había: Cuando llegué (2), el tren ya había salido (1).
+rule | قارن: Cuando llegué، Ana salió = وصلتُ ثم خرجت آنا. había salido = خرجت قبل وصولي. | Compare: Cuando llegué, Ana salió = I arrived, then she left. había salido = she left before that.
+rule | نشرح به السبب: Estaba cansado porque no había dormido. | It often gives the reason: Estaba cansado porque no había dormido.
+- Ya había salido. | كان قد خرج. | He had already left.
+- Todavía no había llegado. | لم يكن قد وصل بعد. | He hadn't arrived yet.
+- porque no había dormido | لأنه لم يكن قد نام | because he hadn't slept
+- el día que nos habíamos visto | اليوم الذي كنا قد التقينا فيه | the day we had met
+> Fui al banco a las tres, pero ya había cerrado. | ذهبت إلى البنك في الثالثة، لكنه كان قد أغلق. | I went to the bank at three, but it had already closed.
+> El paquete volvió porque yo no había puesto sellos. | عاد الطرد لأنني لم أكن قد وضعت طوابع. | The parcel came back because I hadn't put stamps on it.
+? Llegué a las 9:10, y el tren de las 9 ya ___. | había salido / sale / saldrá | خرج قبل وصولي: había salido. | It left before I got there: había salido.
+? Ayer estaba cansada porque no ___ bien. | había dormido / duermo / dormiré | السبب أقدم من التعب: había dormido. | The cause is earlier: había dormido.
+? Cuando llegué, Ana ya se había ido. ¿Hablé con ella? – ___. | No / Sí / Un rato | ذهبت قبل وصولي: لم أتكلم معها. | She left before I arrived, so I didn't.
+? No pude pagar: ___ la cartera en casa. | había dejado / dejaré / dejo | نسيت المحفظة قبل ذلك: había dejado. | That happened earlier: había dejado.
+? El funcionario me preguntó si ya ___ el formulario. | había rellenado / rellenaré / rellenar | قبل السؤال: había rellenado. | Before the question: había rellenado.
+? Cuando me llamaste, todavía no ___ tu carta. | había leído / leeré / leo | لم يكن قد حدث بعد: había leído. | It hadn't happened yet: había leído.
+
+@lesson G2 | El mío, la tuya | لي ولك | Mine and yours
+intro | بدل أن نكرر «هاتفي، هاتفك» نقول: el mío، el tuyo. نتعلّم أشكالها ومتى نضع قبلها أداة. | Instead of repeating “my phone, your phone”, we say el mío, el tuyo. We learn the forms and when they need an article.
+sum | mío، tuyo، suyo، nuestro، vuestro تتبع الشيء: Esta llave es mía. ومع أداة: La mía es roja. | mío, tuyo, suyo, nuestro, vuestro agree with the thing: Esta llave es mía. With an article: La mía es roja.
+# Es mío | إنه لي | It's mine
+rule | بعد ser نقول mío، tuyo، suyo، nuestro، vuestro: Este sobre es mío. | After ser we say mío, tuyo, suyo, nuestro, vuestro: Este sobre es mío.
+rule | تتبع الشيء لا صاحبه: La maleta es mía (حتى لو كنت رجلًا). Los libros son míos. | They agree with the thing, not the owner: La maleta es mía (even if you are a man). Los libros son míos.
+rule | suyo = له، لها، لهم، لحضرتك. وبعد الاسم: un amigo mío (صديق لي). | suyo = his, hers, theirs, yours (usted). After a noun: un amigo mío (a friend of mine).
+- Es mío. | إنه لي. | It's mine.
+- Esta llave es tuya. | هذا المفتاح لك. | This key is yours.
+- ¿Es suyo, señora? | هل هو لكِ يا سيدتي؟ | Is it yours, madam?
+- Son nuestros. | إنها لنا. | They're ours.
+- una amiga mía | صديقة لي | a friend of mine
+> ¿De quién es este paquete? – Es nuestro. | لمن هذا الطرد؟ – إنه لنا. | Whose is this parcel? – It's ours.
+> Una prima mía trabaja en el banco. | إحدى بنات عمي تعمل في البنك. | A cousin of mine works at the bank.
+? Esta chaqueta es ___: la compré ayer. | mía / mío / mi | chaqueta مؤنث، وبعد ser: mía. | chaqueta is feminine, and after ser: mía.
+? Omar, ¿estos zapatos son ___? | tuyos / tuyo / tus | zapatos جمع مذكر: tuyos. | zapatos is masculine plural: tuyos.
+? Ese coche es de mis padres: es ___. | suyo / su / suyos | coche مفرد مذكر: suyo. | coche is masculine singular: suyo.
+? Vivimos aquí desde 2010: la casa es ___. | nuestra / nuestro / nuestras | casa مؤنث مفرد: nuestra. | casa is feminine singular: nuestra.
+? Un amigo ___ trabaja en ese hospital. | mío / mi / mía | بعد الاسم: un amigo mío. | After the noun: un amigo mío.
+? Señora, ¿esta firma es ___? | suya / tuya / suyo | مع usted، وfirma مؤنث: suya. | With usted, and firma is feminine: suya.
+# El mío, la tuya | الذي لي، التي لك | Mine, yours
+rule | كي لا نكرر الاسم: el، la، los، las + mío: Tu móvil es nuevo، el mío es viejo. | To avoid repeating the noun: el, la, los, las + mío: Tu móvil es nuevo, el mío es viejo.
+rule | الأداة تتبع الاسم المحذوف: (la maleta) la mía، (las llaves) las tuyas. | The article agrees with the missing noun: (la maleta) la mía, (las llaves) las tuyas.
+- Este no es el mío. | هذا ليس الذي لي. | This one isn't mine.
+- ¿Y la tuya? | والتي لك؟ | And yours?
+- El suyo es más caro. | الذي له أغلى. | His is more expensive.
+- los nuestros y los vuestros | التي لنا والتي لكم | ours and yours
+> Mi piso es pequeño. ¿Cómo es el tuyo? | شقتي صغيرة. كيف شقتك؟ | My flat is small. What's yours like?
+> Tus fotos salieron bien, pero las mías no. | صورك خرجت جيدة، أما صوري فلا. | Your photos came out well, but mine didn't.
+? Mi móvil no funciona. ¿Me dejas ___? | el tuyo / la tuya / tuyo | móvil مذكر: el tuyo. | móvil is masculine: el tuyo.
+? Tu casa es grande, pero ___ tiene jardín. | la mía / el mío / mía | casa مؤنث: la mía. | casa is feminine: la mía.
+? Aquí están mis llaves. ¿Y ___, Lina? | las tuyas / los tuyos / tuyas | llaves مؤنث جمع: las tuyas. | llaves is feminine plural: las tuyas.
+? Nuestro vuelo sale hoy. Y ___, chicos, ¿cuándo sale? | el vuestro / la vuestra / vuestro | vuelo مذكر: el vuestro. | vuelo is masculine: el vuestro.
+? Estos son mis sobres, señor, y esos son ___. | los suyos / las suyas / el suyo | sobres مذكر جمع: los suyos. | sobres is masculine plural: los suyos.
+? Esta no es mi maleta: ___ es azul. | la mía / mía / mi | في أول الجملة مع أداة: la mía. | As the subject it needs an article: la mía.
+
+@lesson R1 | El mapa de Cádiz (12): La otra mitad | خريطة قادس (12): النصف الآخر | The map of Cádiz (12): The other half
+intro | مانويل حيّ ويريد أن يرى الخريطة. تعود نادية وإينيس إلى طريفة يوم السبت. | Manuel is alive and wants to see the map. On Saturday Nadia and Inés go back to Tarifa.
+sum | كانت الخريطة نصفين: قادس رسمها مانويل، وعمّان رسمها يوسف. بقي سرّ واحد: النجمة الحمراء. | The map had two halves: Manuel drew Cádiz and Yusuf drew Amman. One secret is left: the red star.
+# En casa de Manuel | في بيت مانويل | At Manuel's house
+rule | اقرأ وابحث عن había + participio، وعن el mío وla suya. | Read and look for había + participle, and for el mío and la suya.
+- la mitad | النصف | half
+- la cicatriz | الندبة | scar
+- despacio | ببطء | slowly
+- cada uno | كل واحد | each one
+> El sábado volvimos a Tarifa. Manuel nos esperaba en la puerta. | يوم السبت عدنا إلى طريفة. كان مانويل ينتظرنا عند الباب. | On Saturday we went back to Tarifa. Manuel was waiting for us at the door.
+> Tenía la cicatriz de la foto. «Tienes los ojos de Yusuf», me dijo. | كانت له الندبة التي في الصورة. قال لي: «عيناكِ عينا يوسف». | He had the scar from the photo. “You have Yusuf's eyes,” he told me.
+> Puse el mapa en la mesa. Él sacó un sobre y lo abrió despacio. | وضعت الخريطة على الطاولة. أخرج هو ظرفًا وفتحه ببطء. | I put the map on the table. He took out an envelope and opened it slowly.
+> Dentro había otro papel roto. ¡Era la otra mitad del mío! | كانت في داخله ورقة أخرى ممزّقة. إنها النصف الآخر لورقتي! | Inside there was another torn piece of paper. It was the other half of mine!
+> En mi mitad estaba Cádiz. En la suya, las calles de Amán. | في نصفي كانت قادس. وفي نصفه شوارع عمّان. | On my half was Cádiz. On his, the streets of Amman.
+> «Yo dibujé mi ciudad y tu abuelo dibujó la suya», dijo Manuel. | قال مانويل: «أنا رسمت مدينتي وجدّك رسم مدينته». | “I drew my city and your grandfather drew his,” said Manuel.
+> «Lo habíamos hecho juntos. El último día lo rompimos: una parte cada uno.» | «كنا قد رسمناها معًا. وفي اليوم الأخير شققناها: جزء لكل واحد». | “We had made it together. On the last day we tore it: one part each.”
+> «¿Y la estrella roja?», pregunté. «Mañana, en Cádiz, te la enseño.» | سألت: «والنجمة الحمراء؟» «غدًا في قادس أُريكِ إياها». | “And the red star?” I asked. “Tomorrow, in Cádiz, I'll show you.”
+? Manuel esperaba a Nadia en ___. | la puerta / el faro / la estación | Nos esperaba en la puerta. | Nos esperaba en la puerta.
+? Nadia tiene los ojos de ___. | Yusuf / Manuel / Inés | Tienes los ojos de Yusuf. | Tienes los ojos de Yusuf.
+? Manuel guardaba su papel en ___. | un sobre / una lata / un libro | Él sacó un sobre. | Él sacó un sobre.
+? En la mitad de Manuel está ___. | Amán / Cádiz / Tarifa | En la suya, las calles de Amán. | En la suya, las calles de Amán.
+? ___ dibujó las calles de Cádiz. | Manuel / Yusuf / Inés | مانويل: Yo dibujé mi ciudad. | Manuel: Yo dibujé mi ciudad.
+? Mañana Manuel le enseñará a Nadia ___. | la estrella / otra carta / una foto | Mañana, en Cádiz, te la enseño. | Mañana, en Cádiz, te la enseño.
+# La mitad para cada uno | النصف لكل واحد | Half for each of us
+rule | la mitad de = نصف: la mitad del pan. أما medio فقبل الاسم مباشرة: medio pan. | la mitad de = half of: la mitad del pan. medio goes straight before the noun: medio pan.
+rule | antes de + مصدر، después de + مصدر: Antes de salir، cierra la puerta. | antes de + infinitive, después de + infinitive: Antes de salir, cierra la puerta.
+- la mitad de la clase | نصف الصف | half the class
+- cada persona | كل شخص | each person
+- antes de irse | قبل أن يذهب | before leaving
+- después de comer | بعد الأكل | after eating
+- en dos partes | في جزأين | in two parts
+> La mitad de mis amigos vive en el extranjero. | نصف أصدقائي يعيشون في الخارج. | Half of my friends live abroad.
+> Antes de firmar, lee todo el papel. | قبل أن توقّع اقرأ الورقة كلها. | Before you sign, read the whole paper.
+? La ___ de los alumnos habla árabe. | mitad / media / medio | قبل de: la mitad. | Before de: la mitad.
+? Antes de ___, apagué la luz. | salir / salí / salía | antes de + مصدر. | antes de + infinitive.
+? Somos tres y hay tres dulces: uno para ___ uno. | cada / todo / mucho | لكل واحد: para cada uno. | For each one: para cada uno.
+? Después de ___ el visado, compré el billete. | recibir / recibí / recibido | después de + مصدر. | después de + infinitive.
+? Yo tengo mi mapa y Manuel tiene ___. | el suyo / la suya / su | mapa مذكر: el suyo. | mapa is masculine: el suyo.
+
+@lesson Q1 | Repaso: unidad 30 | مراجعة الوحدة 30 | Review: unit 30
+intro | مراجعة البنك والبريد والمعاملات، وhabía + participio، وel mío. | Review of the bank, the post office and paperwork, había + participle, and el mío.
+sum | راجعنا الوحدة 30. التالي: المشاعر والصداقة، وaunque وsin embargo. | Unit 30 reviewed. Next: feelings and friendship, aunque and sin embargo.
+words
+# Todo en regla | كل الأوراق جاهزة | All in order
+rule | الأقدم في الماضي: había + participio. Ya había cerrado. | The earlier past: había + participle. Ya había cerrado.
+rule | بعد ser: es mío. وبدل الاسم مع أداة: el mío. | After ser: es mío. In place of a noun, with an article: el mío.
+- Quería enviar este paquete. | أودّ إرسال هذا الطرد. | I'd like to send this parcel.
+- ¿Dónde tengo que firmar? | أين يجب أن أوقّع؟ | Where do I have to sign?
+- Esta carta no es mía. | هذه الرسالة ليست لي. | This letter isn't mine.
+- Nunca lo había pensado. | لم أكن قد فكرت في ذلك قط. | I had never thought of that.
+> Fui a renovar el carné, pero había olvidado las fotos. | ذهبت لأجدد البطاقة لكنني كنت قد نسيت الصور. | I went to renew my card, but I had forgotten the photos.
+> Mi banco abre por la tarde. ¿Y el tuyo? | مصرفي يفتح بعد الظهر. ومصرفك؟ | My bank opens in the afternoon. What about yours?
+? Necesito dinero: voy al ___ de la esquina. | cajero automático / buzón / cartero | لسحب النقود: cajero automático. | To take out cash: cajero automático.
+? Cuando llegó el cartero, nosotros ya ___ salido. | habíamos / habían / había | nosotros: habíamos. | nosotros: habíamos.
+? Ese paraguas es ___: lo olvidé aquí ayer. | mío / mía / mi | paraguas مذكر، وبعد ser: mío. | paraguas is masculine, and after ser: mío.
+? Hay agua en el suelo de la cocina: llama al ___. | fontanero / electricista / cartero | مشكلة ماء: fontanero. | A water problem: fontanero.
+? ¿Cuánto ___ en llegar el paquete? – Una semana. | tarda / cuesta / falta | المدة: tardar en. | How long: tardar en.
+? Quería ___ cita para el jueves, por favor. | pedir / preguntar / firmar | نطلب موعدًا: pedir cita. | To ask for an appointment: pedir cita.
+? Mi mochila es negra, ___ es verde, ¿verdad, Leo? | la tuya / el tuyo / tuya | mochila مؤنث: la tuya. | mochila is feminine: la tuya.
+? No entró en el cine porque ya ___ la película. | había visto / ve / verá | رآها قبل ذلك: había visto. | He saw it earlier: había visto.

@@ -1,0 +1,227 @@
+@unit 34 | الدراسة والتعلّم | Studying and learning
+
+@words W1 | الجامعة | University
+la facultad | الكلية | faculty | La facultad de Medicina está lejos. | كلية الطب بعيدة. | The faculty of Medicine is far away. | 🏛️
+la beca | المنحة الدراسية | scholarship | Gracias a la beca puedo estudiar aquí. | بفضل المنحة أستطيع أن أدرس هنا. | Thanks to the scholarship I can study here. | 🎓
+la matrícula | التسجيل ورسومه | enrolment, tuition fee | La matrícula se paga en septiembre. | تُدفع رسوم التسجيل في أيلول. | The enrolment fee is paid in September. | 🧾
+el catedrático | الأستاذ الجامعي الكبير | full professor | El catedrático contestó todas las dudas. | أجاب الأستاذ عن كل الأسئلة. | The professor answered all the questions. | 👨‍🏫
+el semestre | الفصل الدراسي | semester | El primer semestre termina en enero. | ينتهي الفصل الأول في كانون الثاني. | The first semester ends in January. | 📆
+el máster | الماجستير | master's degree | Hace el máster en Buenos Aires. | يدرس الماجستير في بوينس آيرس. | He's doing his master's in Buenos Aires. | 📜
+la tesis | أطروحة الدكتوراه | thesis | Su tesis trata sobre el agua. | أطروحتها عن الماء. | Her thesis is about water. | 📚
+matricularse | يسجّل في الجامعة | to enrol | El viernes es el último día para matricularse. | الجمعة آخر يوم للتسجيل. | Friday is the last day to enrol. | 📝
+licenciarse | يتخرّج في الجامعة | to graduate | Quiere licenciarse antes del verano. | تريد أن تتخرّج قبل الصيف. | She wants to graduate before the summer. | 👩‍🎓
+asistir a | يحضر (درسًا، لقاءً) | to attend | Es obligatorio asistir a las prácticas. | حضور الدروس العملية إلزامي. | It's compulsory to attend the practical classes. | 🙋
+cursar | يدرس (سنة أو تخصصًا) | to take, to study (a course) | Piensa cursar tercero en Granada. | ينوي أن يدرس السنة الثالثة في غرناطة. | He plans to do his third year in Granada. | 🏫
+a distancia | عن بُعد | by distance learning | Muchos trabajan y estudian a distancia. | كثيرون يعملون ويدرسون عن بُعد. | Many people work and study by distance learning. | 💻
+* Me han dado una {beca} para estudiar en Chile. | أعطوني منحة لأدرس في تشيلي. | I've been given a scholarship to study in Chile.
+* Me {matriculé} tarde y perdí mi plaza. | سجّلت متأخرًا فخسرت مقعدي. | I enrolled late and lost my place.
+* ¿Has {asistido} a la primera clase? | هل حضرت المحاضرة الأولى؟ | Did you attend the first class?
+* Mi hermana {cursa} segundo de Farmacia. | تدرس أختي السنة الثانية في الصيدلة. | My sister is in second year of Pharmacy.
+* Se {licenció} en Derecho hace tres años. | تخرّج في الحقوق قبل ثلاث سنوات. | He graduated in Law three years ago.
+* La biblioteca de la {facultad} cierra a las diez. | تغلق مكتبة الكلية في العاشرة. | The faculty library closes at ten.
+
+@lesson S1 | Hablar de estudios | نتحدث عن الدراسة | Talking about your studies
+intro | نقول ماذا ندرس وفي أي سنة نحن، وما الذي نجيده وما الذي يصعب علينا. | We say what we study and which year we're in, what we're good at and what we find hard.
+sum | Estoy en tercero de Farmacia. الجيد: Se me dan bien los idiomas. الصعب: Me cuesta concentrarme. | Estoy en tercero de Farmacia. Good at it: Se me dan bien los idiomas. Hard: Me cuesta concentrarme.
+# ¿Qué estudias? | ماذا تدرس؟ | What do you study?
+rule | السنة الدراسية: Estoy en segundo de Medicina. والتخصص بلا أداة: Estudio Medicina. | Your year: Estoy en segundo de Medicina. The subject has no article: Estudio Medicina.
+rule | ما بقي عليك: Me queda un examen. Me quedan dos asignaturas. | What is left: Me queda un examen. Me quedan dos asignaturas.
+- ¿Qué carrera estudias? | أي تخصص تدرس؟ | What degree are you doing?
+- Estoy en tercero de Farmacia. | أنا في السنة الثالثة صيدلة. | I'm in third year of Pharmacy.
+- Me quedan dos asignaturas. | بقيت عليّ مادتان. | I have two subjects left.
+- Estoy de exámenes. | أنا في فترة الامتحانات. | I'm in the middle of exams.
+- Me licencié en Historia. | تخرّجت في التاريخ. | I graduated in History.
+> Estoy en cuarto de Ingeniería y me quedan tres asignaturas. | أنا في السنة الرابعة هندسة وبقيت عليّ ثلاث مواد. | I'm in fourth year of Engineering and have three subjects left.
+> Esta semana no salgo: estoy de exámenes. | لن أخرج هذا الأسبوع، فأنا في فترة الامتحانات. | I'm not going out this week: I've got exams.
+? Estoy ___ tercero de Medicina. | en / a / por | السنة الدراسية: estar en tercero. | Your year of study: estar en tercero.
+? ¿Qué carrera ___? – Historia del Arte. | estudias / enseñas / asistes | نسأل طالبًا: ¿Qué carrera estudias? | We ask a student: ¿Qué carrera estudias?
+? Me ___ dos asignaturas para terminar la carrera. | quedan / queda / quedo | الفاعل جمع: dos asignaturas quedan. | The subject is plural: dos asignaturas quedan.
+? No puedo ir al cine: estoy ___ exámenes. | de / a / por | العبارة: estar de exámenes. | The phrase: estar de exámenes.
+? Me licencié ___ Derecho en Granada. | en / a / por | licenciarse en + التخصص. | licenciarse en + subject.
+? Mi primo quiere estudiar ___ en Chile. | Medicina / la Medicina / una Medicina | التخصص بلا أداة: estudiar Medicina. | The subject has no article: estudiar Medicina.
+# Se me da bien | أنا جيد في... | I'm good at…
+rule | Se me da bien el dibujo = أنا جيد في الرسم. ومع الجمع: Se me dan bien los idiomas. | Se me da bien el dibujo = I'm good at drawing. Plural: Se me dan bien los idiomas.
+rule | نغيّر الشخص: se te da bien، se le da bien، se nos da mal. | Change the person: se te da bien, se le da bien, se nos da mal.
+rule | الصعوبة: Me cuesta + مصدر: Me cuesta hablar en público. | Something hard: Me cuesta + infinitive: Me cuesta hablar en público.
+- Se me da bien cocinar. | أنا جيد في الطبخ. | I'm good at cooking.
+- Se me dan mal los números. | أنا ضعيف في الأرقام. | I'm bad with numbers.
+- Se le da bien enseñar. | هي جيدة في التعليم. | She's good at teaching.
+- Me cuesta estudiar de noche. | يصعب عليّ أن أدرس ليلًا. | I find it hard to study at night.
+> A mi hermano se le dan muy bien las matemáticas. | أخي جيد جدًا في الرياضيات. | My brother is very good at maths.
+> Al principio me costaba entender a los profesores. | في البداية كان يصعب عليّ فهم الأساتذة. | At first I found it hard to understand the teachers.
+? Se me ___ bien los idiomas. | dan / da / doy | los idiomas جمع: se me dan. | los idiomas is plural: se me dan.
+? A Lina se ___ da muy bien la química. | le / la / me | عن لينا: se le da bien. | About Lina: se le da bien.
+? Se me da ___ dibujar: mis gatos parecen sillas. | mal / malo / mala | العبارة: se me da mal. | The phrase: se me da mal.
+? Me ___ concentrarme con tanto ruido. | cuesta / cuestan / cuesto | قبل المصدر مفرد: me cuesta. | Before an infinitive, singular: me cuesta.
+? ¿Y a ti, qué deportes se ___ dan bien? | te / me / le | a ti تأخذ te: se te dan bien. | a ti goes with te: se te dan bien.
+? Nos cuesta ___ los nombres de los huesos. | recordar / recordamos / recordando | me cuesta + مصدر: recordar. | me cuesta + infinitive: recordar.
+
+@words W2 | طرق الدراسة والامتحانات | Study methods and exams
+el esquema | المخطط | outline, diagram | Un buen esquema cabe en una página. | المخطط الجيد تكفيه صفحة واحدة. | A good outline fits on one page. | 🗂️
+el resumen | الملخص | summary | Escribe un resumen de cada tema. | اكتب ملخصًا لكل موضوع. | Write a summary of each topic. | 📋
+el borrador | المسودة | draft | Este texto es solo un borrador. | هذا النص مجرد مسودة. | This text is only a draft. | ✏️
+la calificación | العلامة، التقدير | mark, grade | La calificación final sale el lunes. | تصدر العلامة النهائية يوم الاثنين. | The final mark comes out on Monday. | 💯
+el truco | الحيلة، الطريقة الذكية | trick, tip | Te enseño un truco para estudiar mejor. | سأعلّمك حيلة لتدرس أفضل. | I'll show you a trick to study better. | 🪄
+subrayar | يضع خطًا تحت | to underline | No sirve de nada subrayar todo el libro. | لا فائدة من وضع خط تحت كل الكتاب. | Underlining the whole book is no use. | 🖍️
+memorizar | يحفظ عن ظهر قلب | to memorise | Entender es mejor que memorizar. | الفهم أفضل من الحفظ. | Understanding is better than memorising. | 🧠
+concentrarse | يركّز | to concentrate | Es difícil concentrarse con tanto ruido. | من الصعب التركيز مع كل هذا الضجيج. | It's hard to concentrate with so much noise. | 🎯
+distraerse | يتشتّت انتباهه | to get distracted | Con el móvil es fácil distraerse. | من السهل أن يتشتّت الانتباه مع الهاتف. | It's easy to get distracted with a phone. | 🦋
+esforzarse | يبذل جهدًا | to make an effort | Hay que esforzarse un poco cada día. | يجب بذل بعض الجهد كل يوم. | You have to make a little effort every day. | 💪
+ponerse al día | يعوّض ما فاته | to catch up | Necesita una semana para ponerse al día. | يحتاج أسبوعًا ليعوّض ما فاته. | He needs a week to catch up. | ⏩
+aprovechar | يستفيد من، يستغل | to make the most of | Hay que aprovechar bien el tiempo. | يجب أن نستغل الوقت جيدًا. | You have to make good use of time. | ⏳
+* {Subraya} solo las ideas importantes. | ضع خطًا تحت الأفكار المهمة فقط. | Underline only the important ideas.
+* No me {concentro} con la tele encendida. | لا أركّز والتلفاز مفتوح. | I can't concentrate with the TV on.
+* Me {distraigo} con cualquier cosa. | أتشتّت بأي شيء. | I get distracted by anything.
+* Se {esforzó} mucho y aprobó todo. | بذل جهدًا كبيرًا ونجح في كل المواد. | He worked very hard and passed everything.
+* {Aprovecho} el viaje en metro para repasar. | أستغل رحلة المترو للمراجعة. | I use the metro ride to revise.
+* Los {resúmenes} me ayudan a recordar. | تساعدني الملخصات على التذكّر. | Summaries help me remember.
+
+@lesson G1 | El presente de subjuntivo | صيغة subjuntivo في المضارع | The present subjunctive
+intro | نستعمل subjuntivo عندما لا نخبر عن واقع، بل نريد أن يفعل شخص آخر شيئًا: Quiero que hables. | We use the subjunctive not to state a fact but, for example, when we want someone else to do something: Quiero que hables.
+sum | hablo ← hable، como ← coma، vivo ← viva. شخصان مختلفان: Quiero que estudies. شخص واحد: Quiero estudiar. | hablo → hable, como → coma, vivo → viva. Two people: Quiero que estudies. One person: Quiero estudiar.
+# Hable, coma, viva | الصيغ المنتظمة | The regular forms
+rule | نحذف o من صيغة yo ونبدّل الحرف: hablo ← hable، como ← coma، vivo ← viva. | Drop the -o of the yo form and swap the vowel: hablo → hable, como → coma, vivo → viva.
+rule | أفعال -ar تأخذ e، وأفعال -er و-ir تأخذ a. | -ar verbs take e; -er and -ir verbs take a.
+rule | صيغتا yo وél متطابقتان: Quiere que yo hable. Quiere que él hable. | yo and él have the same form: Quiere que yo hable. Quiere que él hable.
+= hablar: hable, hables, hable | hablemos, habléis, hablen | hablemos, habléis, hablen
+= comer: coma, comas, coma | comamos, comáis, coman | comamos, comáis, coman
+= vivir: viva, vivas, viva | vivamos, viváis, vivan | vivamos, viváis, vivan
+- Quiero que comas algo. | أريد أن تأكل شيئًا. | I want you to eat something.
+- Quiere que hablemos con él. | يريد أن نتكلم معه. | He wants us to talk to him.
+- ¿Quieres que abra la ventana? | أتريد أن أفتح النافذة؟ | Do you want me to open the window?
+> Mis padres quieren que viva cerca de la facultad. | يريد والداي أن أسكن قرب الكلية. | My parents want me to live near the faculty.
+> El profesor quiere que escribamos un resumen. | يريد الأستاذ أن نكتب ملخصًا. | The teacher wants us to write a summary.
+? Quiero que mi hijo ___ inglés en la escuela. | aprenda / aprende / aprender | aprendo ← aprenda. | aprendo → aprenda.
+? El profesor quiere que nosotros ___ en voz alta. | leamos / leemos / leer | مع nosotros: leamos. | With nosotros: leamos.
+? Mi madre quiere que yo ___ más verdura. | coma / como / comer | como ← coma. | como → coma.
+? Quiero que vosotros ___ con el director. | habléis / habláis / hablad | مع vosotros: habléis. | With vosotros: habléis.
+? ¿Quieres que te ___ un té? – Sí, gracias. | prepare / preparo / preparar | preparo ← prepare. | preparo → prepare.
+? La profesora quiere que los alumnos ___ el texto. | escriban / escriben / escribir | escribo ← escriban مع الجمع. | escribo → escriban in the plural.
+# Dos personas, dos verbos | شخصان وفعلان | Two people, two verbs
+rule | شخصان مختلفان: Quiero que (tú) estudies. | Two different people: Quiero que (tú) estudies.
+rule | الشخص نفسه: مصدر بلا que: Quiero estudiar. | The same person: infinitive, no que: Quiero estudiar.
+rule | مع saber que وver que نخبر عن واقع، فلا subjuntivo: Sé que estudias mucho. | saber que and ver que state a fact, so no subjunctive: Sé que estudias mucho.
+- Quiero estudiar más. | أريد أن أدرس أكثر. | I want to study more.
+- Quiero que estudies más. | أريد أن تدرس أنت أكثر. | I want you to study more.
+- Sé que estudias mucho. | أعرف أنك تدرس كثيرًا. | I know you study a lot.
+- Necesito que me ayudes. | أحتاج إلى أن تساعدني. | I need you to help me.
+> Omar quiere cursar un máster, pero su padre quiere que trabaje. | يريد عمر أن يدرس الماجستير، لكن أباه يريد أن يعمل. | Omar wants to do a master's, but his father wants him to work.
+> Necesito que me expliques este esquema. | أحتاج إلى أن تشرح لي هذا المخطط. | I need you to explain this outline to me.
+? Quiero ___ una beca para el año que viene. | pedir / pida / pido | الشخص نفسه: مصدر. | The same person: infinitive.
+? Mi padre quiere que yo ___ Medicina. | estudie / estudio / estudiar | شخصان: que + subjuntivo. | Two people: que + subjunctive.
+? Omar trabaja y por eso quiere ___ a distancia. | estudiar / estudie / estudia | عمر يريد لنفسه: مصدر. | Omar wants it for himself: infinitive.
+? Sé que Marta ___ en la biblioteca todos los días. | estudia / estudie / estudiar | saber que يخبر عن واقع: estudia. | saber que states a fact: estudia.
+? Necesito que tú me ___ con el borrador. | ayudes / ayudas / ayudar | شخصان: que me ayudes. | Two people: que me ayudes.
+? Lina quiere ___ sus amigas asistan a la charla. | que / a / de | شخصان مختلفان: نحتاج que. | Two different people: we need que.
+
+@lesson G2 | Subjuntivos irregulares | صيغ subjuntivo الشاذة | Irregular subjunctives
+intro | معظم الصيغ الشاذة تأتي من صيغة yo: tengo ← tenga. ويبقى ستة أفعال نحفظها: sea، esté، vaya، sepa، dé، haya. | Most irregular forms come from the yo form: tengo → tenga. Only six must be memorised: sea, esté, vaya, sepa, dé, haya.
+sum | tengo ← tenga، hago ← haga. ستة خاصة: sea، esté، vaya، sepa، dé، haya. وتغيّر الجذر: pueda لكن podamos. | tengo → tenga, hago → haga. Six special ones: sea, esté, vaya, sepa, dé, haya. Stem change: pueda but podamos.
+# Tenga, haga, diga | من صيغة yo | From the yo form
+rule | نبدأ من yo: tengo ← tenga، hago ← haga، digo ← diga، conozco ← conozca. | Start from yo: tengo → tenga, hago → haga, digo → diga, conozco → conozca.
+rule | يبقى التغيير في كل الأشخاص: tengas، tengamos، tengáis، tengan. | The change stays in every person: tengas, tengamos, tengáis, tengan.
+- Quiero que tengas suerte. | أتمنى لك الحظ. | I want you to be lucky.
+- No quiero que digas nada. | لا أريد أن تقول شيئًا. | I don't want you to say anything.
+- Quiere que hagamos un esquema. | يريد أن نعمل مخططًا. | He wants us to make an outline.
+- Necesito que vengas pronto. | أحتاج إلى أن تأتي قريبًا. | I need you to come soon.
+= salir, poner, traer | salga, ponga, traiga | salga, ponga, traiga
+> Quiero que conozcas a mi catedrático; es muy amable. | أريد أن تتعرّف إلى أستاذي، إنه لطيف جدًا. | I want you to meet my professor; he's very kind.
+> ¿Necesitas que te traiga algo de la biblioteca? | هل تحتاج أن أحضر لك شيئًا من المكتبة؟ | Do you need me to bring you anything from the library?
+? Quiero que tú ___ cuidado con el ordenador. | tengas / tienes / tener | tengo ← tengas. | tengo → tengas.
+? El médico quiere que mi abuelo ___ ejercicio. | haga / hace / hacer | hago ← haga. | hago → haga.
+? Es un secreto. No quiero que ___ nada a nadie. | digas / dices / decir | digo ← digas. | digo → digas.
+? Quiero que ___ a mi hermana; te va a caer bien. | conozcas / conoces / conocer | conozco ← conozcas. | conozco → conozcas.
+? ¿Quieres que yo ___ la mesa? | ponga / pongo / poner | pongo ← ponga. | pongo → ponga.
+? Mi madre quiere que mis primos ___ a cenar. | vengan / vienen / venir | vengo ← vengan. | vengo → vengan.
+# Sea, esté, vaya, sepa, dé, haya | ستة أفعال نحفظها | Six to memorise
+rule | نحفظها: ser ← sea، estar ← esté، ir ← vaya، saber ← sepa، dar ← dé، hay ← haya. | ser: sea. estar: esté. ir: vaya. saber: sepa. dar: dé. hay: haya.
+rule | تُصرّف مثل غيرها: vaya، vayas، vayamos، vayáis، vayan. | They change like the others: vaya, vayas, vayamos, vayáis, vayan.
+- Quiero que seas feliz. | أريد أن تكون سعيدًا. | I want you to be happy.
+- Quiero que estés tranquilo. | أريد أن تكون هادئًا. | I want you to stay calm.
+- Quiere que vayamos juntos. | يريد أن نذهب معًا. | He wants us to go together.
+- No quiero que haya problemas. | لا أريد أن تكون هناك مشاكل. | I don't want there to be problems.
+- Necesito que me des tu correo. | أحتاج إلى أن تعطيني بريدك. | I need you to give me your email.
+> No quiero que nadie sepa mi calificación. | لا أريد أن يعرف أحد علامتي. | I don't want anyone to know my mark.
+> La jefa quiere que estemos allí a las nueve en punto. | تريد المديرة أن نكون هناك في التاسعة تمامًا. | The boss wants us to be there at nine sharp.
+? Quiero que el examen ___ fácil. | sea / es / ser | ser ← sea. | ser → sea.
+? Necesito que vosotros ___ aquí a las ocho. | estéis / estáis / estar | estar مع vosotros: estéis. | estar with vosotros: estéis.
+? El director quiere que yo ___ a la reunión. | vaya / voy / ir | ir ← vaya. | ir → vaya.
+? Quiero que mis padres ___ la verdad. | sepan / saben / saber | saber ← sepan. | saber → sepan.
+? Necesito que tú me ___ una respuesta hoy. | des / das / dar | dar مع tú: des. | dar with tú: des.
+? No quiero que ___ ruido durante el examen. | haya / hay / haber | hay ← haya. | hay → haya.
+# Pueda, pida, busque | تغيّر الجذر والكتابة | Stem and spelling changes
+rule | يتغيّر الجذر إلا مع nosotros وvosotros: pueda، piense، لكن podamos، pensemos. | The stem changes except with nosotros and vosotros: pueda, piense, but podamos, pensemos.
+rule | أفعال -ir تتغيّر دائمًا: pida، pidamos؛ duerma، durmamos. | -ir verbs change everywhere: pida, pidamos; duerma, durmamos.
+rule | الكتابة تحفظ الصوت: buscar ← busque، llegar ← llegue، empezar ← empiece. | The spelling keeps the sound: buscar → busque, llegar → llegue, empezar → empiece.
+- Quiero que puedas elegir. | أريد أن تستطيع الاختيار. | I want you to be able to choose.
+- Quiere que lleguemos a tiempo. | يريد أن نصل في الوقت المحدد. | He wants us to arrive on time.
+- No quiero que pierdas el tren. | لا أريد أن يفوتك القطار. | I don't want you to miss the train.
+- ¿Quieres que busque el libro? | أتريد أن أبحث عن الكتاب؟ | Do you want me to look for the book?
+> Quiero que los niños duerman antes de las nueve. | أريد أن ينام الأطفال قبل التاسعة. | I want the children to be asleep before nine.
+> Necesito que me paguéis la matrícula esta semana. | أحتاج إلى أن تدفعوا لي رسوم التسجيل هذا الأسبوع. | I need you to pay me the enrolment fee this week.
+? No quiero que ___ tarde al examen, Leo. | llegues / llegas / llegar | llegar ← llegues، مع u لحفظ الصوت. | llegar → llegues, with u to keep the sound.
+? ¿Quieres que yo ___ otra silla? | busque / busco / buscar | buscar ← busque. | buscar → busque.
+? Necesito que el curso ___ pronto. | empiece / empieza / empezar | empezar ← empiece. | empezar → empiece.
+? El profesor quiere que ___ ayuda si no entendemos. | pidamos / pedimos / pedir | أفعال -ir تتغيّر أيضًا مع nosotros: pidamos. | -ir verbs also change with nosotros: pidamos.
+? Quiero que vosotros ___ venir también. | podáis / podéis / poder | مع vosotros لا يتغيّر الجذر: podáis. | No stem change with vosotros: podáis.
+? El médico quiere que mi padre ___ ocho horas. | duerma / duerme / dormir | duermo ← duerma. | duermo → duerma.
+
+@lesson R1 | La cinta de Valencia (2): La voz | شريط فالنسيا (2): الصوت | The Valencia tape (2): The voice
+intro | في الحلقة الماضية وجد سمير شريطًا داخل آلة تسجيل قديمة. اليوم يستمع إليه مع زميلته أمبارو. | Last time Samir found a tape inside an old recorder. Today he listens to it with his colleague Amparo.
+sum | على الشريط امرأة تغني لرجل اسمه خوليان، والأغنية بلا نهاية. فمن هي؟ | On the tape a woman sings for a man called Julián, and the song has no ending. Who is she?
+# Marzo de 1974 | آذار 1974 | March 1974
+rule | اقرأ وابحث عن صيغة subjuntivo بعد quiero que. | Read and find the subjunctive after quiero que.
+- la voz | الصوت (صوت إنسان) | voice
+- lejano | بعيد | distant
+- cortarse | ينقطع | to cut out, to stop
+- faltar | ينقص | to be missing
+> Al día siguiente, Samir escuchó la cinta en el estudio con Amparo, su compañera. | في اليوم التالي استمع سمير إلى الشريط في الاستوديو مع زميلته أمبارو. | The next day Samir listened to the tape at the studio with his colleague Amparo.
+> Al principio solo se oía un ruido, como de lluvia lejana. | في البداية لم يُسمع سوى صوت يشبه مطرًا بعيدًا. | At first you could only hear a noise, like distant rain.
+> Después empezó a cantar una mujer, despacio, sin guitarra ni piano. | ثم بدأت امرأة تغني ببطء، بلا غيتار ولا بيانو. | Then a woman began to sing, slowly, with no guitar or piano.
+> De repente la canción se cortó: faltaba el final. | وفجأة انقطعت الأغنية: كانت النهاية ناقصة. | Suddenly the song cut out: the ending was missing.
+> Entonces la voz dijo: «Para Julián, si algún día vuelves. Marzo de 1974». | عندها قال الصوت: «إلى خوليان، إن عدت يومًا. آذار 1974». | Then the voice said: “For Julián, if you come back some day. March 1974.”
+> «Quiero que la oigas otra vez», dijo Samir. Amparo lo miró preocupada. | قال سمير: «أريد أن تسمعيه مرة أخرى». نظرت إليه أمبارو بقلق. | “I want you to hear it again,” said Samir. Amparo looked at him, worried.
+? Samir escucha la cinta con ___. | su compañera / su hermana / el vendedor | con Amparo, su compañera. | con Amparo, su compañera.
+? Al principio se oye un ruido como de ___. | lluvia / tren / fiesta | como de lluvia lejana. | como de lluvia lejana.
+? La mujer canta ___. | sin música / con un piano / con una guitarra | sin guitarra ni piano. | sin guitarra ni piano.
+? A la canción le falta ___. | el final / el principio / la voz | faltaba el final. | faltaba el final.
+? El mensaje es para ___. | Julián / Samir / Amparo | «Para Julián…» | «Para Julián…»
+? Samir quiere que Amparo ___ la cinta otra vez. | oiga / oye / oír | شخصان: quiere que oiga. | Two people: quiere que oiga.
+# Hablar de una voz | نصف صوتًا | Describing a voice
+rule | نصف الصوت: una voz dulce، grave، aguda، ronca. | We describe a voice: una voz dulce, grave, aguda, ronca.
+rule | sin… ni… للنفي المزدوج: sin guitarra ni piano. | sin… ni… for two missing things: sin guitarra ni piano.
+rule | se oye للمفرد وse oyen للجمع: Se oye un ruido. Se oyen voces. | se oye for one thing, se oyen for several: Se oye un ruido. Se oyen voces.
+- una voz dulce | صوت عذب | a sweet voice
+- una voz grave | صوت غليظ | a deep voice
+- una voz ronca | صوت مبحوح | a hoarse voice
+- en voz baja | بصوت منخفض | in a low voice
+> Hablaba en voz baja para no despertar a los niños. | كانت تتكلم بصوت منخفض كي لا توقظ الأطفال. | She was speaking in a low voice so as not to wake the children.
+> Se oyen voces en la calle. | تُسمع أصوات في الشارع. | You can hear voices in the street.
+? La cantante tiene una voz ___. | dulce / dulces / dulzura | الصفة مع voz المفردة: dulce. | The adjective with singular voz: dulce.
+? Se ___ unos pasos en la escalera. | oyen / oye / oyes | unos pasos جمع: se oyen. | unos pasos is plural: se oyen.
+? Salió a la calle sin abrigo ___ paraguas. | ni / o no / pero | العبارة: sin… ni… | The phrase: sin… ni…
+? En la biblioteca hay que hablar en voz ___. | baja / bajo / alta | voz مؤنث، وفي المكتبة بهدوء: en voz baja. | voz is feminine, and we keep quiet there: en voz baja.
+? Hoy tengo la voz ___ porque ayer grité mucho. | ronca / ronco / roncas | voz مؤنث: ronca. | voz is feminine: ronca.
+? Mi abuelo tiene una voz muy ___, como un tambor grande. | grave / aguda / baja | مثل طبل كبير: grave. | Like a big drum: grave.
+
+@lesson Q1 | Repaso: unidad 34 | مراجعة الوحدة 34 | Review: unit 34
+intro | مراجعة كلمات الجامعة والدراسة، وصيغة subjuntivo المنتظمة والشاذة. | Review of university and study words, and of regular and irregular subjunctives.
+sum | راجعنا الوحدة 34. التالي: الأحلام والأماني، ومعها ojalá القادمة من العربية. | Unit 34 reviewed. Next: dreams and wishes, with ojalá, a word that came from Arabic.
+words
+# Quiero que lo intentes | أريد أن تحاول | I want you to try
+rule | شخصان: que + subjuntivo: Quiero que vengas. شخص واحد: مصدر: Quiero venir. | Two people: que + subjunctive: Quiero que vengas. One person: infinitive: Quiero venir.
+rule | احفظ: sea، esté، vaya، sepa، dé، haya. والبقية من yo: hago ← haga. | Memorise: sea, esté, vaya, sepa, dé, haya. The rest come from yo: hago → haga.
+- Quiero que lo intentes. | أريد أن تحاول. | I want you to try.
+- Quiere que salgamos ya. | يريد أن نخرج الآن. | He wants us to leave now.
+- Se me da bien escribir. | أنا جيد في الكتابة. | I'm good at writing.
+- Tengo que ponerme al día. | عليّ أن أعوّض ما فاتني. | I have to catch up.
+> Quiero que hagas un esquema antes de escribir el borrador. | أريد أن تعمل مخططًا قبل كتابة المسودة. | I want you to make an outline before writing the draft.
+> Mis abuelos quieren que sea médica, pero yo prefiero la música. | يريد جدّاي أن أكون طبيبة، لكني أفضّل الموسيقى. | My grandparents want me to be a doctor, but I prefer music.
+? Quiero que tú ___ conmigo a la facultad. | vayas / vas / ir | ir ← vayas. | ir → vayas.
+? Este año quiero ___ más tiempo a leer. | dedicar / dedique / dedico | الشخص نفسه: مصدر. | The same person: infinitive.
+? La profesora quiere que nosotros ___ las frases importantes. | subrayemos / subrayamos / subrayar | مع nosotros: subrayemos. | With nosotros: subrayemos.
+? Se me ___ bien las ciencias. | dan / da / dé | las ciencias جمع: dan. | las ciencias is plural: dan.
+? Falté dos semanas y tengo que ponerme al ___. | día / año / resumen | العبارة: ponerse al día. | The phrase: ponerse al día.
+? Con esta ___ no pago la matrícula. ¡Qué suerte! | beca / tesis / etapa | المنحة تدفع الرسوم: beca. | A scholarship covers the fees: beca.
+? No quiero que ___ problemas con el examen. | haya / hay / es | hay ← haya. | hay → haya.
+? Sé que Omar ___ mucho este semestre. | trabaja / trabaje / trabajar | واقع بعد saber que: trabaja. | A fact after saber que: trabaja.

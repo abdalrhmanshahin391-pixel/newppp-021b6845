@@ -1,0 +1,208 @@
+@unit 36 | المشاعر والعلاقات | Feelings and relationships
+
+@words W1 | مشاعر دقيقة | Shades of feeling
+el alivio | الارتياح بعد القلق | relief | Sentí un gran alivio al oír tu voz. | شعرت بارتياح كبير عند سماع صوتك. | I felt great relief on hearing your voice. | 😌
+la rabia | الغيظ | rage, anger | Lloraba de rabia después del partido. | كان يبكي من الغيظ بعد المباراة. | He was crying with rage after the match. | 😤
+la ternura | الحنان | tenderness | Miraba a su nieta con ternura. | كان ينظر إلى حفيدته بحنان. | He looked at his granddaughter with tenderness. | 🥰
+el orgullo | الفخر | pride | Habla de su hija con orgullo. | يتكلم عن ابنته بفخر. | He speaks of his daughter with pride. | 🏅
+el entusiasmo | الحماسة | enthusiasm | Empezó el curso con mucho entusiasmo. | بدأت الدورة بحماسة كبيرة. | She started the course with great enthusiasm. | 🔥
+la decepción | خيبة الأمل | disappointment | El final de la serie fue una decepción. | كانت نهاية المسلسل خيبة أمل. | The end of the series was a disappointment. | 😞
+emocionarse | يتأثر حتى الدموع | to be moved | Es fácil emocionarse con esta canción. | من السهل أن نتأثر بهذه الأغنية. | It's easy to be moved by this song. | 🥹
+conmover | يؤثّر في القلب | to move, to touch | Su historia puede conmover a cualquiera. | يمكن لقصتها أن تؤثّر في أي إنسان. | Her story can move anybody. | 💓
+avergonzarse de | يخجل من | to be ashamed of | No hay que avergonzarse de los errores. | لا يجب أن نخجل من الأخطاء. | You shouldn't be ashamed of mistakes. | 🙈
+indignado | ساخط، مستاء جدًا | outraged | El cliente salió indignado de la tienda. | خرج الزبون من المتجر ساخطًا. | The customer left the shop outraged. | 😠
+desanimado | محبط | discouraged | Lo vi cansado y un poco desanimado. | رأيته متعبًا ومحبطًا قليلًا. | He looked tired and a bit discouraged to me. | 🥀
+sensible | حسّاس | sensitive | Mi hermano es más sensible que yo. | أخي أكثر حساسية مني. | My brother is more sensitive than me. | 🌸
+* Me {emocioné} al ver a mis abuelos. | تأثرت عند رؤية جدّيّ. | I was moved when I saw my grandparents.
+* La carta {conmovió} a toda la familia. | أثّرت الرسالة في العائلة كلها. | The letter moved the whole family.
+* ¡Qué {alivio}! Las llaves estaban en el coche. | يا للارتياح! كانت المفاتيح في السيارة. | What a relief! The keys were in the car.
+* No me {avergüenzo} de mi acento. | لا أخجل من لهجتي. | I'm not ashamed of my accent.
+* Los vecinos están {indignados} con el ruido. | الجيران ساخطون بسبب الضجيج. | The neighbours are outraged by the noise.
+* No te {desanimes}, todo va a mejorar. | لا تُحبَط، كل شيء سيتحسّن. | Don't get discouraged, everything will get better.
+
+@lesson S1 | Expresar emociones | نعبّر عن المشاعر | Expressing emotions
+intro | نعبّر عن الفرح والغيظ والأسف بجمل قصيرة: ¡Qué alegría! ¡Qué rabia! وبعبارة Me da pena. | We express joy, anger and sorrow in short phrases: ¡Qué alegría! ¡Qué rabia! and with Me da pena.
+sum | ¡Qué alivio! ¡Qué rabia! Estoy harto de esperar. و Me da vergüenza cantar. Me dan miedo las arañas. | ¡Qué alivio! ¡Qué rabia! Estoy harto de esperar. And Me da vergüenza cantar. Me dan miedo las arañas.
+# ¡Qué alegría! | يا للفرحة! | What a joy!
+rule | qué + اسم للتعبير السريع: ¡Qué alegría verte! ¡Qué rabia! | qué + noun for a quick reaction: ¡Qué alegría verte! ¡Qué rabia!
+rule | للضيق الشديد: Estoy harto de esperar. والمرأة تقول: Estoy harta. | When you've had enough: Estoy harto de esperar. A woman says: Estoy harta.
+- ¡Qué alegría verte! | يا لفرحتي برؤيتك! | How lovely to see you!
+- ¡Qué rabia! | شيء يغيظ! | How annoying!
+- ¡Qué alivio! | يا للارتياح! | What a relief!
+- ¡Qué vergüenza! | يا للخجل! | How embarrassing!
+- Estoy harto de este ruido. | ضقت ذرعًا بهذا الضجيج. | I'm fed up with this noise.
+> ¡Qué vergüenza! Llamé «mamá» a la profesora. | يا للخجل! ناديت المعلّمة «ماما». | How embarrassing! I called the teacher “Mum”.
+> Estamos hartos de promesas; queremos soluciones. | مللنا الوعود، نريد حلولًا. | We're fed up with promises; we want solutions.
+? Han encontrado al niño y está bien. – ¡Qué ___! | alivio / rabia / decepción | انتهى القلق: ¡Qué alivio! | The worry is over: ¡Qué alivio!
+? ¡Qué alegría ___! Hacía años que no venías. | verte / te ver / te veo | qué alegría + مصدر، والضمير في آخره: verte. | qué alegría + infinitive with the pronoun at the end: verte.
+? Perdí el autobús por un segundo. ¡Qué ___! | rabia / ternura / alegría | شيء يغيظ: ¡Qué rabia! | Something annoying: ¡Qué rabia!
+? Marta está harta ___ esperar en la cola. | de / a / en | estar harto de. | estar harto de.
+? Nora suspendió dos exámenes y está ___. | desanimada / desanimado / orgullosa | نورا امرأة وعلاماتها سيئة: desanimada. | Nora is a woman and did badly: desanimada.
+? Se me olvidó tu nombre delante de todos. ¡Qué ___! | vergüenza / orgullo / alivio | موقف محرج: ¡Qué vergüenza! | An awkward moment: ¡Qué vergüenza!
+# Me da pena, me da miedo | يحزنني، يخيفني | It makes me sad, it scares me
+rule | dar + شعور: Me da miedo volar. Me da pena irme. | dar + feeling: Me da miedo volar. Me da pena irme.
+rule | مع الجمع dan: Me dan miedo las arañas. | With a plural: dan: Me dan miedo las arañas.
+rule | لأشخاص آخرين: te da، le da، nos da، les da. | For other people: te da, le da, nos da, les da.
+- Me da vergüenza bailar. | أخجل من الرقص. | I'm shy about dancing.
+- Me da pena irme. | يحزنني أن أرحل. | I'm sad to be leaving.
+- Le dan miedo los perros. | يخاف من الكلاب. | He's afraid of dogs.
+- Me da igual. | لا فرق عندي. | I don't mind either way.
+- Me da rabia perder. | تغيظني الخسارة. | I hate losing.
+> A mi abuela le da ternura ver a los niños jugar. | يحنّ قلب جدتي عندما ترى الأطفال يلعبون. | It warms my grandmother's heart to see the children playing.
+> ¿Té o café? – Me da igual, gracias. | شاي أم قهوة؟ – لا فرق عندي، شكرًا. | Tea or coffee? – I don't mind, thanks.
+? Me ___ vergüenza cantar delante de todos. | da / dan / doy | قبل المصدر مفرد: me da. | Before an infinitive, singular: me da.
+? Me ___ miedo las serpientes. | dan / da / doy | las serpientes جمع: me dan. | las serpientes is plural: me dan.
+? A Omar ___ da pena dejar el piso. | le / lo / se | a Omar تأخذ le. | a Omar goes with le.
+? ¿Te da vergüenza ___ en público? | hablar / hablas / hables | الشخص نفسه: مصدر. | The same person: infinitive.
+? Nos da ___ tener que irnos tan pronto. | pena / triste / tristes | بعد dar اسم لا صفة: pena. | After dar a noun, not an adjective: pena.
+? ¿Vamos al cine o al parque? – Me da ___, elige tú. | igual / iguales / lo mismo que | العبارة: me da igual. | The phrase: me da igual.
+
+@words W2 | العائلة والحياة المشتركة | Family and living together
+la convivencia | العيش المشترك | living together | La convivencia con mis primos es fácil. | العيش مع أبناء عمي سهل. | Living with my cousins is easy. | 🏠
+la confianza | الثقة | trust | La confianza se gana poco a poco. | تُكتسب الثقة شيئًا فشيئًا. | Trust is earned little by little. | 🤝
+el apoyo | الدعم | support | Gracias por tu apoyo en estos meses. | شكرًا على دعمك في هذه الأشهر. | Thank you for your support these months. | 🫂
+el compromiso | الالتزام | commitment | Casarse es un compromiso para toda la vida. | الزواج التزام مدى الحياة. | Getting married is a lifelong commitment. | 💍
+los gemelos | التوأمان | twins | Los gemelos se visten siempre igual. | يلبس التوأمان دائمًا الملابس نفسها. | The twins always dress the same. | 👯
+el hijo único | الابن الوحيد | only child | Omar es el hijo único de esa familia. | عمر هو الابن الوحيد لتلك العائلة. | Omar is that family's only child. | 👦
+criar | يربّي | to bring up, to raise | No es fácil criar a cinco hijos. | ليس من السهل تربية خمسة أبناء. | It isn't easy to bring up five children. | 🐣
+confiar en | يثق بـ | to trust | Necesito confiar en mis amigos. | أحتاج إلى أن أثق بأصدقائي. | I need to trust my friends. | 🔐
+regañar | يوبّخ | to tell off | Mi abuelo nunca quería regañar a nadie. | لم يكن جدي يريد أن يوبّخ أحدًا أبدًا. | My grandfather never wanted to tell anyone off. | ☝️
+hacer las paces | يتصالح | to make up | Después de una pelea hay que hacer las paces. | بعد الشجار يجب أن نتصالح. | After a fight you have to make up. | 🕊️
+ponerse de acuerdo | يتفق | to agree, to reach an agreement | Tardaron horas en ponerse de acuerdo. | احتاجوا ساعات حتى يتفقوا. | It took them hours to agree. | ✅
+tener en común | يكون بينهم شيء مشترك | to have in common | Podemos ser amigos sin tener en común los gustos. | يمكن أن نكون صديقين دون أن تكون أذواقنا مشتركة. | We can be friends without having the same tastes in common. | 🧩
+* {Confío} en ti más que en nadie. | أثق بك أكثر من أي أحد. | I trust you more than anyone.
+* Me {regañaron} por llegar tarde. | وبّخوني لأنني تأخرت. | They told me off for being late.
+* Nos {criamos} en la misma calle. | تربّينا في الشارع نفسه. | We grew up on the same street.
+* Discutieron ayer, pero ya han hecho las {paces}. | تشاجرا أمس لكنهما تصالحا. | They argued yesterday but they've made up.
+* Nunca nos {ponemos} de acuerdo sobre la cena. | لا نتفق أبدًا على العشاء. | We never agree about dinner.
+* Tenemos muchas cosas en {común}. | بيننا أشياء كثيرة مشتركة. | We have a lot in common.
+
+@lesson G1 | Me alegra que, me molesta que | يسعدني أن، يزعجني أن | Me alegra que, me molesta que
+intro | عندما يكون شعورنا بسبب ما يفعله شخص آخر نستعمل subjuntivo: Me alegra que estés aquí. | When our feeling is about what somebody else does, we use the subjunctive: Me alegra que estés aquí.
+sum | شخص آخر: Me molesta que grites. الشخص نفسه: Me molesta gritar. أسف: Siento que no puedas venir. | Someone else: Me molesta que grites. The same person: Me molesta gritar. Sorry: Siento que no puedas venir.
+# Me alegra que estés aquí | يسعدني أنك هنا | I'm glad you're here
+rule | me alegra، me gusta، me molesta، me sorprende + que + subjuntivo: Me gusta que cantes. | me alegra, me gusta, me molesta, me sorprende + que + subjunctive: Me gusta que cantes.
+rule | وكذلك me da pena que، me da miedo que: Me da pena que te vayas. | Also me da pena que, me da miedo que: Me da pena que te vayas.
+- Me alegra que estés aquí. | يسعدني أنك هنا. | I'm glad you're here.
+- Me molesta que fumen aquí. | يزعجني أنهم يدخّنون هنا. | It bothers me that people smoke here.
+- Me sorprende que no lo sepas. | يدهشني أنك لا تعرف ذلك. | I'm surprised you don't know.
+- Me da pena que te vayas. | يحزنني أنك سترحل. | I'm sad that you're leaving.
+> A mi madre le encanta que cenemos todos juntos. | تحب أمي كثيرًا أن نتعشى جميعًا معًا. | My mother loves it when we all have dinner together.
+> ¿Te molesta que abra la ventana? | هل يزعجك أن أفتح النافذة؟ | Do you mind if I open the window?
+? Me alegra que ___ mejor, abuelo. | estés / estás / estar | me alegra que + subjuntivo: estés. | me alegra que + subjunctive: estés.
+? A Nora le molesta que sus hermanos ___ en la cocina. | griten / gritan / gritar | me molesta que + subjuntivo: griten. | me molesta que + subjunctive: griten.
+? Me sorprende que Leo no ___ la respuesta. | sepa / sabe / saber | saber ← sepa. | saber → sepa.
+? Nos da pena que vosotros os ___ tan pronto. | vayáis / vais / ir | ir مع vosotros: vayáis. | ir with vosotros: vayáis.
+? ¿Te gusta que te ___ flores? | regalen / regalan / regalar | te gusta que + subjuntivo: regalen. | te gusta que + subjunctive: regalen.
+? Les preocupa que su hija ___ sola de noche. | vuelva / vuelve / volver | les preocupa que + subjuntivo: vuelva. | les preocupa que + subjunctive: vuelva.
+# Me alegra verte | يسعدني أن أراك | I'm glad to see you
+rule | الشخص نفسه: مصدر: Me alegra verte. Me molesta llegar tarde. | The same person: infinitive: Me alegra verte. Me molesta llegar tarde.
+rule | شخص آخر: Estoy contento de que vengas. Tengo miedo de que se pierda. | Someone else: Estoy contento de que vengas. Tengo miedo de que se pierda.
+rule | للأسف: Siento llegar tarde. Siento que estés enfermo. | To say sorry: Siento llegar tarde. Siento que estés enfermo.
+- Siento llegar tarde. | آسف على التأخر. | I'm sorry I'm late.
+- Siento que no puedas venir. | يؤسفني أنك لا تستطيع المجيء. | I'm sorry you can't come.
+- Estoy contenta de que vengas. | أنا مسرورة لأنك ستأتي. | I'm happy you're coming.
+- Tengo miedo de perderme. | أخاف أن أضيع. | I'm afraid of getting lost.
+> Estoy orgullosa de que mi hijo sea tan sensible. | أنا فخورة لأن ابني حسّاس هكذا. | I'm proud that my son is so sensitive.
+> Tenemos miedo de que no se pongan de acuerdo. | نخاف ألّا يتفقوا. | We're afraid they won't agree.
+? Me molesta ___ tarde, así que siempre salgo pronto. | llegar / llegue / llego | الشخص نفسه: مصدر. | The same person: infinitive.
+? Siento mucho que tu abuela ___ enferma. | esté / está / estar | أسف على حال شخص آخر: subjuntivo. | Sorry about someone else: subjunctive.
+? Estoy contento de ___ hoy con vosotros. | estar / esté / estoy | الشخص نفسه: de + مصدر. | The same person: de + infinitive.
+? Tengo miedo de que el niño se ___. | caiga / cae / caer | شخص آخر: de que + subjuntivo. | Someone else: de que + subjunctive.
+? ¡Hola, Rana! Me alegra mucho ___. | verte / que te vea / te veo | أنا المسرور وأنا أراك: مصدر. | I'm glad and I see you: infinitive.
+? Lina está contenta de que su padre ___ en ella. | confíe / confía / confiar | شخصان: de que + subjuntivo. | Two people: de que + subjunctive.
+
+@lesson G2 | Ponerse, quedarse, volverse, hacerse | أربعة أفعال بمعنى «صار» | Four ways to say “become”
+intro | العربية تقول «صار» في كل مرة، أما الإسبانية فتختار فعلًا حسب نوع التغيّر: ponerse، quedarse، volverse، hacerse. | English says “get” or “become”; Spanish picks a verb by the kind of change: ponerse, quedarse, volverse, hacerse.
+sum | ponerse rojo: مؤقت. quedarse solo: نتيجة. volverse egoísta: تغيّر في الطبع. hacerse médico: باختيار أو مع الزمن. | ponerse rojo: temporary. quedarse solo: a result. volverse egoísta: character. hacerse médico: by choice or with time.
+# Ponerse y quedarse | حالة مؤقتة، ونتيجة | A passing state, a result
+rule | ponerse + صفة: شعور أو لون يأتي ويذهب: Se puso rojo. Me pongo nervioso. | ponerse + adjective: a mood or colour that comes and goes: Se puso rojo. Me pongo nervioso.
+rule | quedarse: الحال بعد حدث: Se quedó solo. Me quedé sin palabras. | quedarse: the state something leaves you in: Se quedó solo. Me quedé sin palabras.
+- ponerse nervioso | يتوتّر | to get nervous
+- ponerse rojo | يحمرّ وجهه | to go red
+- quedarse callado | يلزم الصمت | to go quiet
+- quedarse dormido | يغفو | to fall asleep
+- quedarse sin palabras | يعجز عن الكلام | to be left speechless
+> Al oír su nombre, se puso rojo como un tomate. | عندما سمع اسمه احمرّ وجهه كالبندورة. | On hearing his name he went as red as a tomato.
+> Me quedé dormida en el autobús y me pasé de parada. | غفوت في الحافلة وتجاوزت موقفي. | I fell asleep on the bus and missed my stop.
+? Siempre se ___ nerviosa antes de un examen. | pone / hace / queda | شعور مؤقت: ponerse nerviosa. | A passing mood: ponerse nerviosa.
+? La noticia fue tan fuerte que me ___ sin palabras. | quedé / puse / hice | نتيجة: quedarse sin palabras. | A result: quedarse sin palabras.
+? La película era tan larga que nos ___ dormidos. | quedamos / pusimos / hicimos | العبارة: quedarse dormido. | The phrase: quedarse dormido.
+? Cuando le dicen algo bonito, Pablo se ___ rojo. | pone / hace / convierte | لون يأتي ويذهب: ponerse rojo. | A colour that comes and goes: ponerse rojo.
+? Después de la enfermedad, mi tío se ___ sordo. | quedó / puso / hizo | نتيجة تبقى بعد مرض: quedarse. | What an illness leaves behind: quedarse.
+? Mi padre se ___ muy contento cuando leyó tu carta. | puso / hizo / volvió | شعور في لحظته: ponerse contento. | A mood of the moment: ponerse contento.
+# Volverse, hacerse, convertirse en | تغيّر يدوم | A lasting change
+rule | volverse + صفة: الطبع يتغيّر، غالبًا إلى الأسوأ: Se ha vuelto egoísta. | volverse + adjective: a change of character, often for the worse: Se ha vuelto egoísta.
+rule | hacerse: مهنة أو تغيّر باختيارنا أو مع الزمن: Se hizo médica. Nos hacemos mayores. | hacerse: a job, a choice, or the passing of time: Se hizo médica. Nos hacemos mayores.
+rule | convertirse en + اسم: تحوّل كبير: El pueblo se convirtió en ciudad. | convertirse en + noun: a big change: El pueblo se convirtió en ciudad.
+- volverse loco | يُجنّ | to go mad
+- hacerse mayor | يكبر في السن | to grow old, to grow up
+- hacerse amigos | يصيران صديقين | to become friends
+- convertirse en | يتحوّل إلى | to turn into
+> Desde que es famoso, se ha vuelto muy desconfiado. | منذ أن اشتهر صار كثير الشك. | Since he became famous he's grown very distrustful.
+> El viejo cine se ha convertido en una biblioteca. | تحوّلت دار السينما القديمة إلى مكتبة. | The old cinema has been turned into a library.
+? Estudió por las noches y se ___ abogada. | hizo / puso / quedó | مهنة باختيارها: hacerse abogada. | A job she chose: hacerse abogada.
+? Desde que es rico, se ha ___ muy egoísta. | vuelto / quedado / estado | تغيّر في الطبع: volverse. | A change of character: volverse.
+? ¡Baja esa música, que me voy a ___ loco! | volver / convertir / ser | العبارة: volverse loco. | The phrase: volverse loco.
+? La fábrica se ha convertido ___ un museo. | en / a / de | convertirse en + اسم. | convertirse en + noun.
+? Nora y yo nos ___ amigas en la universidad. | hicimos / pusimos / convertimos | العبارة: hacerse amigas. | The phrase: hacerse amigas.
+? Mis padres se hacen ___ y necesitan ayuda. | mayores / dormidos / nerviosos | مع الزمن: hacerse mayor. | With the passing of time: hacerse mayor.
+
+@lesson R1 | La cinta de Valencia (4): El vendedor | شريط فالنسيا (4): البائع | The Valencia tape (4): The seller
+intro | في الحلقة الماضية قرر سمير أن يعود إلى السوق ليسأل البائع عن صاحبة الشريط. | Last time Samir decided to go back to the market and ask the seller about the owner of the tape.
+sum | البائع نادم على بيع آلة التسجيل، لكنه قال أمرًا مهمًا: كانت في شقة فارغة قرب البحر. | The seller regrets selling the recorder, but he did say something useful: it came from an empty flat near the sea.
+# El hombre del rastro | رجل السوق | The man at the market
+rule | اقرأ وانتبه إلى مشاعر البائع: se puso pálido، me quedé sin palabras، me da rabia que. | Read and notice the seller's feelings: se puso pálido, me quedé sin palabras, me da rabia que.
+- pálido | شاحب | pale
+- arrepentirse de | يندم على | to regret
+- bajo el brazo | تحت ذراعه | under his arm
+- vacío | فارغ | empty
+> El domingo siguiente, Samir volvió al rastro con la grabadora bajo el brazo. | في الأحد التالي عاد سمير إلى السوق وآلة التسجيل تحت ذراعه. | The next Sunday, Samir went back to the market with the recorder under his arm.
+> Al verla, el vendedor se puso pálido. «¡Le dije que nada de preguntas!», gritó. | عندما رآها البائع شحب وجهه وصاح: «قلت لك: لا أسئلة!» | When he saw it, the seller went pale. “I told you: no questions!” he shouted.
+> Luego bajó la voz: «Escuché la cinta una noche y me quedé sin palabras». | ثم خفض صوته: «استمعت إلى الشريط ذات ليلة فعجزت عن الكلام». | Then he lowered his voice: “I listened to the tape one night and was left speechless.”
+> «Me arrepiento de venderla. Me da rabia que la tenga otro. ¡Le doy cincuenta euros!» | «أنا نادم على بيعها. يغيظني أن تكون عند غيري. أعطيك خمسين يورو!» | “I regret selling it. I hate somebody else having it. I'll give you fifty euros!”
+> «Siento que esté triste, pero no la vendo», dijo Samir. «¿De dónde la sacó?» | قال سمير: «يؤسفني أنك حزين، لكني لن أبيعها. من أين جئت بها؟» | “I'm sorry you're sad, but I'm not selling it,” said Samir. “Where did you get it?”
+> El hombre se quedó callado. «De un piso vacío, cerca del mar. No sé nada más». | صمت الرجل ثم قال: «من شقة فارغة قرب البحر. لا أعرف أكثر من ذلك». | The man went quiet. “From an empty flat near the sea. That's all I know.”
+? Al ver la grabadora, el vendedor se puso ___. | pálido / contento / rojo | el vendedor se puso pálido. | el vendedor se puso pálido.
+? El vendedor había ___ la cinta. | escuchado / roto / grabado | «Escuché la cinta una noche…» | «Escuché la cinta una noche…»
+? El vendedor se arrepiente de ___ la grabadora. | vender / comprar / limpiar | «Me arrepiento de venderla». | «Me arrepiento de venderla».
+? El vendedor le ofrece a Samir ___ euros. | cincuenta / quince / quinientos | «¡Le doy cincuenta euros!» | «¡Le doy cincuenta euros!»
+? Samir ___ la grabadora. | no quiere vender / vende / tira | «No la vendo», dijo Samir. | «No la vendo», dijo Samir.
+? La grabadora estaba en ___. | un piso vacío / un barco / una escuela | «De un piso vacío, cerca del mar». | «De un piso vacío, cerca del mar».
+# Enfadarse y pedir perdón | الغضب والاعتذار | Getting angry, saying sorry
+rule | arrepentirse de + مصدر: Me arrepiento de gritar. No me arrepiento de nada. | arrepentirse de + infinitive: Me arrepiento de gritar. No me arrepiento de nada.
+rule | nada de + اسم = ممنوع، لا: ¡Nada de preguntas! ¡Nada de excusas! | nada de + noun = no… at all: ¡Nada de preguntas! ¡Nada de excusas!
+- levantar la voz | يرفع صوته | to raise one's voice
+- bajar la voz | يخفض صوته | to lower one's voice
+- ¡Nada de excusas! | بلا أعذار! | No excuses!
+- No era mi intención. | لم أقصد ذلك. | I didn't mean to.
+> Perdona, no era mi intención levantar la voz. | سامحني، لم أقصد أن أرفع صوتي. | Sorry, I didn't mean to raise my voice.
+> No me arrepiento de empezar de cero. | لا أندم على البدء من الصفر. | I don't regret starting from scratch.
+? Me arrepiento ___ hablarte así. | de / a / con | arrepentirse de. | arrepentirse de.
+? No ___ arrepiento de nada. | me / se / te | أنا: me arrepiento. | With yo: me arrepiento.
+? ¡Nada ___ móviles en la mesa! | de / con / a | العبارة: nada de + اسم. | The phrase: nada de + noun.
+? El bebé duerme. Baja la ___, por favor. | voz / mano / cabeza | نتكلم أهدأ: bajar la voz. | To speak more softly: bajar la voz.
+? Perdona, no ___ mi intención. | era / estaba / había | العبارة: no era mi intención. | The phrase: no era mi intención.
+? A Samir le sorprende que el vendedor ___ tan triste. | esté / está / estar | le sorprende que + subjuntivo. | le sorprende que + subjunctive.
+
+@lesson Q1 | Repaso: unidad 36 | مراجعة الوحدة 36 | Review: unit 36
+intro | مراجعة كلمات المشاعر والعائلة، وMe alegra que، وأفعال التغيّر الأربعة. | Review of feelings and family, Me alegra que, and the four verbs of change.
+sum | راجعنا الوحدة 36. التالي: نمط الحياة والصحة، ونصائح مع Es importante que. | Unit 36 reviewed. Next: lifestyle and health, and advice with Es importante que.
+words
+# Lo que sentimos | ما نشعر به | What we feel
+rule | شعور + شخص آخر: Me alegra que vengas. الشخص نفسه: Me alegra venir. | A feeling about someone else: Me alegra que vengas. The same person: Me alegra venir.
+rule | «صار»: ponerse triste، quedarse solo، volverse loco، hacerse médico. | “Become”: ponerse triste, quedarse solo, volverse loco, hacerse médico.
+- Me alegra que lo digas. | يسعدني أن تقول ذلك. | I'm glad you say so.
+- Se puso triste. | حزن. | He became sad.
+- Hicieron las paces. | تصالحا. | They made up.
+- Confía en mí. | ثق بي. | Trust me.
+> A mi hermana le molesta que la comparen con su gemela. | يزعج أختي أن يقارنوها بتوأمها. | It bothers my sister when people compare her with her twin.
+> Se hicieron amigos porque tenían mucho en común. | صارا صديقين لأن بينهما أشياء كثيرة مشتركة. | They became friends because they had a lot in common.
+? Me encanta que mis hijos ___ juntos. | jueguen / juegan / jugar | me encanta que + subjuntivo: jueguen. | me encanta que + subjunctive: jueguen.
+? Al recibir el premio, se ___ sin palabras. | quedó / puso / hizo | quedarse sin palabras. | quedarse sin palabras.
+? Siento ___ tan tarde. ¿Dormías? | llamar / llame / llamo | الشخص نفسه: siento + مصدر. | The same person: siento + infinitive.
+? Con los años, mi abuelo se ha ___ más paciente. | vuelto / quedado / estado | تغيّر في الطبع: volverse. | A change of character: volverse.
+? No está enfadada, solo tiene una gran ___: nadie la llamó. | decepción / ternura / confianza | خيبة أمل: decepción. | Disappointment: decepción.
+? Se pelearon, pero ya han hecho las ___. | paces / maletas / etapas | العبارة: hacer las paces. | The phrase: hacer las paces.
+? A Lina y a mí nos ___ miedo las tormentas. | dan / da / damos | las tormentas جمع: dan. | las tormentas is plural: dan.
+? Me preocupa que Samir no ___ bien. | duerma / duerme / dormir | me preocupa que + subjuntivo: duerma. | me preocupa que + subjunctive: duerma.
