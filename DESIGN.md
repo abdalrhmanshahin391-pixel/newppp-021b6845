@@ -1416,6 +1416,11 @@ under its shelf (8 fixed tones in `src/lib/books.ts`). No points, coins, streaks
   (Standard Ebooks); «The Book of Five Rings» is a draft with a drawn cover until the admin uploads
   a file they have the right to use. Covers are 2:3 and show their own title band: no overlay is
   added by the page.
+- **French story shelf** (`supabase/french-books/`, 30 books, A1 to B2, the French twin of the German
+  one): 18 new stories by Uzywa and 12 old French classics told again in simple words. The covers are
+  drawn in code (`scripts/french-books/build_covers.py`): one flat scene each, with the title in
+  white on a dark box, like the German ones. They stand on the shelves the library already has.
+  «New arrivals» is left out for a learner when none of the newest books are in their language.
 - **Labels are black and white:** the Uzywa mark replaces every category and shelf icon; the book sheet's
   category label is a black pill with the white mark and name; shelf heads show the white mark on a small black
   square; category buttons have black dots; shelf boards and sheet backgrounds lose the category tint. Covers

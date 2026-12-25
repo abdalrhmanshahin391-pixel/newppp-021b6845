@@ -323,7 +323,10 @@ export type DiscoverResult = {
   phase2: boolean;
 };
 
-const PER_SHELF = 12;
+// The most the database sends for a shelf (books_discover caps it there). The page then keeps only
+// the learner's language, so a shelf cut at 12 books of every language would hide some of theirs
+// (Easy Readers has German and French books).
+const PER_SHELF = 24;
 
 /**
  * The discover page: the book of the week, the admin's shelves, picks in this visit's order
