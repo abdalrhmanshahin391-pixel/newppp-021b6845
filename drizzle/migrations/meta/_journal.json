@@ -465,38 +465,38 @@
       "breakpoints": true
     },
     {
-      "idx": 66,
-      "version": "7",
-      "when": 1798020009000,
-      "tag": "0066_spanish_a1",
-      "breakpoints": true
-    },
-    {
       "idx": 67,
       "version": "7",
       "when": 1798020010000,
-      "tag": "0067_spanish_a2",
+      "tag": "0067_spanish_a1",
       "breakpoints": true
     },
     {
       "idx": 68,
       "version": "7",
       "when": 1798020011000,
-      "tag": "0068_spanish_b1",
+      "tag": "0068_spanish_a2",
       "breakpoints": true
     },
     {
       "idx": 69,
       "version": "7",
       "when": 1798020012000,
-      "tag": "0069_spanish_b2",
+      "tag": "0069_spanish_b1",
       "breakpoints": true
     },
     {
       "idx": 70,
       "version": "7",
       "when": 1798020013000,
-      "tag": "0070_spanish_c1",
+      "tag": "0070_spanish_b2",
+      "breakpoints": true
+    },
+    {
+      "idx": 71,
+      "version": "7",
+      "when": 1798020014000,
+      "tag": "0071_spanish_c1",
       "breakpoints": true
     }
   ]

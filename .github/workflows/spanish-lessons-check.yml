@@ -1,7 +1,5 @@
 name: Spanish lessons
 on:
-  push:
-    branches: [claude/spanish-path-w7w0om]
   pull_request:
     paths:
       - "supabase/spanish-course/**"
