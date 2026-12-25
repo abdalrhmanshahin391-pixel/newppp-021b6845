@@ -69,6 +69,8 @@ export function makeCourse({
   /** An Arabic text of the source: with `arabicMarks` it carries its direction marks everywhere. */
   function arabic(value) {
     if (!arabicMarks || !ARABIC_LETTER.test(value)) return value;
+    // Only forms of the language, listed with Arabic commas: a line that reads left to right.
+    if (!/[\u0620-\u064a]/.test(value)) return value.replaceAll("،", ",");
     // ¿ and ¡ open a phrase, so they stay on the left of it inside an Arabic line.
     return plainArabic(value).replace(/[¿¡]+(?=[A-Za-zÀ-ÿ])/g, "\u200e$&");
   }
