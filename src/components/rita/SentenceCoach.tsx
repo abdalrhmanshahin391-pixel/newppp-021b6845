@@ -23,10 +23,11 @@ import {
   type CoachAnswer,
   type CoachStyle,
 } from "@/lib/sentence-coach";
-import { verdictOf, type GrammarMark } from "@/lib/rita-grammar-mark";
+import { looksEnglish, verdictOf, type GrammarMark } from "@/lib/rita-grammar-mark";
 import { guessPhraseLang } from "@/lib/rita-phrase";
+import { COURSE_LANGUAGES, courseLanguage } from "@/lib/course-language";
 import { LANGUAGE_CODE_PATTERN } from "@/lib/learning-language";
-import { getPhraseAudio, playPhraseUrl, stopPhraseAudio } from "@/lib/phrase-cache";
+import { getPhraseAudio, playPhraseUrl, speakPhrase, stopPhraseAudio } from "@/lib/phrase-cache";
 import { Link } from "@tanstack/react-router";
 import { useGroqRequests } from "@/hooks/useGroqRequests";
 import { groqRequestLevel } from "@/lib/groq-requests";
@@ -171,11 +172,17 @@ export function SentenceCoach({
     return () => window.removeEventListener("keydown", onKey);
   }, [onClose]);
 
+  // The site's recorded voice speaks German and English; the browser says French and Spanish. A line
+  // the learner said in English stays with the English voice.
+  const learned = courseLanguage(learning);
+  const course = !say && looksEnglish(sentence) ? undefined : learned;
   // ---- hearing a sentence ----------------------------------------------------------------------
   const lang: "de" | "en" =
     learning === "de" || learning === "en"
       ? learning
-      : ((guessPhraseLang(sentence) ?? "en") as "de" | "en");
+      : learned
+        ? "en"
+        : ((guessPhraseLang(sentence) ?? "en") as "de" | "en");
   const [playing, setPlaying] = useState<string | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const token = useRef(0);
@@ -196,6 +203,16 @@ export function SentenceCoach({
       const mine = ++token.current;
       stopPhraseAudio();
       setPlaying(null);
+      if (course) {
+        setBusy(null);
+        setPlaying(text);
+        onPlayingChange?.(true);
+        await speakPhrase(text, COURSE_LANGUAGES[course].speech, 0.95);
+        if (mine !== token.current) return;
+        setPlaying(null);
+        onPlayingChange?.(false);
+        return;
+      }
       setBusy(text);
       const url = await getPhraseAudio(text, lang, "fast", async () => {
         const headers = await ttsHeaders();
@@ -218,7 +235,7 @@ export function SentenceCoach({
       setPlaying(null);
       onPlayingChange?.(false);
     },
-    [lang, onPlayingChange, playing, stop],
+    [course, lang, onPlayingChange, playing, stop],
   );
 
   // The learner's Emith requests, read again after every answer (useEmithServerFn).
@@ -255,7 +272,9 @@ export function SentenceCoach({
       ? lt("بالإنجليزي", "in English")
       : learning === "de"
         ? lt("بالألماني", "in German")
-        : lt("باللغة اللي بتتعلمها", "in the language you're learning");
+        : learned
+          ? lt(COURSE_LANGUAGES[learned].inArabic, `in ${COURSE_LANGUAGES[learned].name}`)
+          : lt("باللغة اللي بتتعلمها", "in the language you're learning");
 
   // ---- saving as flashcards -------------------------------------------------------------------
   const board = useStudySubjects();

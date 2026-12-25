@@ -44,6 +44,8 @@ import {
   type ChatLine,
   type EmithSource,
 } from "@/lib/free-talk-emith";
+import { courseLanguage } from "@/lib/course-language";
+import { getActiveLanguage } from "@/lib/language-scope";
 import { guideSegmentMap, type GuideSegment } from "@/lib/guides/guide-blocks";
 import type { LearningItem } from "@/lib/rita-learning";
 import type { PracticeAction, SelectionKind, StudyAction } from "@/lib/study/study-actions";
@@ -726,6 +728,7 @@ export function FreeTalkEmith({
           phrase={phrase.text}
           context={phrase.context}
           compact
+          learning={courseLanguage(getActiveLanguage())}
           onPlayingChange={phrasePlaying}
           onWord={onWord}
           onClose={() => {

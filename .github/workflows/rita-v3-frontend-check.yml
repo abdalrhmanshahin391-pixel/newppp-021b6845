@@ -8,6 +8,7 @@ on:
       - "src/lib/text-language*"
       - "src/lib/rita-learning*"
       - "src/lib/rita-grammar-mark*"
+      - "src/lib/filler-language*"
       - "src/lib/sentence-coach*"
       - "src/lib/free-talk-board*"
       - "src/lib/free-talk-emith*"
@@ -190,6 +191,7 @@ jobs:
           node --test src/lib/book-page-translation.test.ts
           node --test src/lib/book-helper-prompt.test.ts
           node --test src/lib/rita-grammar-mark.test.ts
+          node --test src/lib/filler-language.test.ts
           node --test src/lib/sentence-coach.test.ts src/lib/free-talk-cards.test.ts
           node --test src/lib/free-talk-board.test.ts
           node --test src/lib/free-talk-emith.test.ts

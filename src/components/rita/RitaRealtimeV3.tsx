@@ -87,6 +87,8 @@ import {
   LessonResultCard,
   LessonResultChip,
 } from "@/components/rita-lessons/LessonPanels";
+import { courseLanguage } from "@/lib/course-language";
+import { fillerLanguage } from "@/lib/filler-language";
 import { dbLanguage, getActiveLanguage, setVoiceSessionActive } from "@/lib/language-scope";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
 import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
@@ -1085,15 +1087,11 @@ export function RitaRealtimeV3({
       const spoken = lastUserText.current;
       // No "mm…" after a command, a thinking sound or a one-word answer: it would sound off.
       if (skipsFiller(spoken)) return;
-      const detected = /[\u0600-\u06ff]/u.test(spoken)
-        ? "ar"
-        : /[äöüß]|\b(?:ich|du|der|die|das|nicht|bitte|danke|guten|morgen)\b/iu.test(spoken)
-          ? "de"
-          : languageRef.current === "en" || languageRef.current === "ar"
-            ? languageRef.current
-            : dialect.startsWith("ar")
-              ? "ar"
-              : "en";
+      const detected = fillerLanguage(spoken, {
+        learning: getActiveLanguage(),
+        explains: languageRef.current,
+        dialect,
+      });
       const confident = currentTurnHasFinalTranscript.current && spoken.trim().length >= 3;
       const index = confident ? fillerSequence.current++ % 3 : 0;
       const controller = new AbortController();
@@ -2699,7 +2697,7 @@ export function RitaRealtimeV3({
                 <p className="uz-rc-word ft-dock-note">{stateWord}</p>
               )}
               {error && (
-                <p className="uz-rc-error ft-dock-note" role="alert">
+                <p className="uz-rc-error ft-dock-note" role="alert" dir="auto">
                   {error}
                 </p>
               )}
@@ -2819,7 +2817,12 @@ export function RitaRealtimeV3({
         </FlyingCube>
 
         {phrase && (
-          <PhraseDialog phrase={phrase} onClose={closePhrase} onPlayingChange={phrasePlaying} />
+          <PhraseDialog
+            phrase={phrase}
+            learning={courseLanguage(learningCode)}
+            onClose={closePhrase}
+            onPlayingChange={phrasePlaying}
+          />
         )}
         {freeTalk &&
           coachFor &&
@@ -3283,7 +3286,12 @@ export function RitaRealtimeV3({
       {exercises && <ExerciseWindow run={lessonRun} />}
 
       {phrase && (
-        <PhraseDialog phrase={phrase} onClose={closePhrase} onPlayingChange={phrasePlaying} />
+        <PhraseDialog
+          phrase={phrase}
+          learning={courseLanguage(learningCode)}
+          onClose={closePhrase}
+          onPlayingChange={phrasePlaying}
+        />
       )}
 
       {lesson.result && !resultDismissed && (
