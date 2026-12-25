@@ -11,8 +11,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import bot
 from rita_cartesia_tts import RitaCartesiaTTSService
 from rita_completeness import Ending, ending_of, looks_complete, looks_complete_short_unpunctuated
-from rita_course_languages import COURSE_LANGUAGES, course_language, spoken_course_language
-from rita_course_voice_probe import LINES, match
+from rita_course_languages import (
+    COURSE_LANGUAGES,
+    CourseMarks,
+    course_language,
+    spoken_course_language,
+)
+from rita_course_voice_probe import LINES, match, middle_try
 from rita_dialect import LANGUAGE_NAMES, asks_how_to_say, greeting_for
 from rita_dialogue_acts import Act, classify, interrupts_speaking_bot
 from rita_free_talk_prompt import BOARD_LOOK, free_talk_greeting, free_talk_prompt
@@ -170,3 +175,32 @@ def test_the_probe_reads_the_language_the_mark_and_the_wait():
     assert {talk.target["code"] for talk in TALKS} == {"en", "de", "fr", "es"}
     assert match("L'hôtel, c'est ici.", "l hotel c est ici") == 1
     assert {line[0] for line in LINES} == {"fr", "es"}
+
+
+@pytest.mark.parametrize(
+    ("pieces", "said"),
+    [
+        (["[[OK]] ¿Cómo ", "estás؟"], "[[OK]] ¿Cómo estás?"),
+        (["Enchanté، Sami", "؟"], "Enchanté, Sami?"),
+        (["\"ojalá\" ", "يعني إن شاء الله، ", "واضح؟"], '"ojalá" يعني إن شاء الله، واضح؟'),
+        (["شو يعني ", "dommage؟"], "شو يعني dommage؟"),
+    ],
+)
+def test_a_french_or_spanish_sentence_keeps_its_own_marks(pieces, said):
+    marks = CourseMarks()
+    assert "".join(marks.feed(piece) for piece in pieces) == said
+    marks.reset()
+    assert marks.feed("Hola؟") == "Hola?"
+
+
+def test_the_middle_hearing_stands_for_a_line():
+    tries = [{"match": 0.6, "ok": False}, {"match": 1.0, "ok": True}, {"match": 0.9, "ok": True}]
+    assert middle_try(tries) == {"match": 0.9, "ok": True, "matches": [0.6, 1.0, 0.9]}
+
+
+def test_a_word_question_and_the_mark_rules_reach_the_french_and_spanish_prompts_only():
+    rule = "What a word or phrase means: say it aloud"
+    for target in (FRENCH, SPANISH):
+        assert rule in free_talk_prompt(target)
+        assert "One mark at most" in free_talk_prompt(target)
+    assert rule not in free_talk_prompt({"code": "de", "name": "German", "speechCode": "de"})

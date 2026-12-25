@@ -19,6 +19,13 @@ import React,{useEffect,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import {FreeTalkEmith} from './src/components/rita/FreeTalkEmith';
 import './src/components/rita/free-talk-board.css';
+import './src/components/rita/free-talk.css';
+// The line under the dock when a call fails (RitaRealtimeV3), on the page's right-to-left side.
+const dockLines=["Uzywa's voice is not available for this language yet.","صوت Uzywa مش متوفر لهاي اللغة لهلأ."];
+function Dock(){
+  return <div className="uz-rc-page" dir="rtl">{dockLines.map(t=>
+    <p key={t} className="uz-rc-error ft-dock-note" role="alert" dir="auto">{t}</p>)}</div>;
+}
 function Page(){
   const stage=useRef(null),chat=useRef(null),hold=useRef(false);
   const [ready,setReady]=useState(false);
@@ -40,7 +47,7 @@ window.qaSelect=(wanted)=>{
   const sel=document.getSelection();sel.removeAllRanges();sel.addRange(range);
   document.dispatchEvent(new Event('selectionchange'));
 };
-createRoot(document.getElementById('app')).render(<Page/>);
+createRoot(document.getElementById('app')).render(new URLSearchParams(location.search).has('dock')?<Dock/>:<Page/>);
 `;
 
 const result = await build({
@@ -212,6 +219,41 @@ try {
     assert.ok(look.top > size.height / 3, "it is not in the top corner: " + JSON.stringify(look));
     assert.ok(look.width <= 340, "it keeps its card width");
     await shot(page, `${size.name}-meaning`);
+    await context.close();
+  }
+  for (const size of [
+    { name: "phone", width: 390, height: 844 },
+    { name: "ipad", width: 1194, height: 834 },
+    { name: "laptop", width: 1280, height: 800 },
+  ]) {
+    const context = await browser.newContext({ viewport: size });
+    const page = await context.newPage();
+    page.on("pageerror", (error) => errors.push(error.message));
+    await page.goto(origin + "/?dock=1");
+    await page.locator(".uz-rc-error").first().waitFor();
+    const lines = await page.locator(".uz-rc-error").evaluateAll((els) =>
+      els.map((el) => {
+        const text = el.firstChild;
+        const at = (from) => {
+          const range = document.createRange();
+          range.setStart(text, from);
+          range.setEnd(text, from + 1);
+          return range.getBoundingClientRect();
+        };
+        const stop = at(text.length - 1);
+        const before = at(text.length - 2);
+        return { stopIsAfter: stop.left > before.left, wide: el.scrollWidth > el.clientWidth };
+      }),
+    );
+    assert.deepEqual(
+      lines,
+      [
+        { stopIsAfter: true, wide: false },
+        { stopIsAfter: false, wide: false },
+      ],
+      `the full stop ends the line in its own direction (${size.name})`,
+    );
+    await shot(page, `${size.name}-dock-line`);
     await context.close();
   }
   assert.deepEqual(errors, [], "no page errors");

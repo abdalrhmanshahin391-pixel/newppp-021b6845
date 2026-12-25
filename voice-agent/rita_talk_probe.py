@@ -32,6 +32,8 @@ from dataclasses import dataclass
 from statistics import mean
 from typing import Any
 
+from rita_course_languages import CourseMarks
+
 SENTENCE_END = re.compile(r"[.!?؟]+(?:[\"'”»]?)(?:\s|$)")
 QUESTION = re.compile(r"[?؟]")
 WORD = re.compile(r"\S+")
@@ -483,6 +485,8 @@ async def play(client, talk: Talk) -> list[dict[str, Any]]:
             response = await client.chat.completions.create(**params)
             choice = response.choices[0]
             raw = (choice.message.content or "").strip()
+            if talk.target in (FR, ES):  # as the live worker does (rita_groq_llm.py)
+                raw = CourseMarks().feed(raw)
         except Exception as error:  # a network or quota problem fails the turn, never passes it
             out.append({"text": turn.text, "problems": [f"request error: {type(error).__name__}"]})
             break

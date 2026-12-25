@@ -599,6 +599,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
         turn_options=None if raw_chat else (lambda: explain_options(state)),
         # A line that reads cut off gets [[WAIT]]: Uzywa stays quiet and keeps listening.
         on_wait=(lambda: on_model_wait()) if raw_chat and patience > 0 else None,
+        course_marks=course_language(state.learning) is not None,
         settings=GroqLLMService.Settings(
             model=LLM_MODEL,
             temperature=FREE_TALK_SETTINGS["temperature"],

@@ -392,3 +392,27 @@ def spoken_course_language(text: str, learning: object) -> str | None:
     if sum(map(len, words)) < 4 and not (own and not english):
         return None
     return "en" if english > own else language.code
+
+
+class CourseMarks:
+    """The Arabic ؟ ، ؛ in a sentence of the language learned, as its own marks: feed the pieces of
+    one answer in order. The model sometimes ends "¿Cómo estás" with the Arabic question mark for
+    an Arabic speaker. An answer with an Arabic letter in it so far keeps its marks."""
+
+    _SWAP = str.maketrans("؟،؛", "?,;")
+    _LETTER = re.compile("[\u0621-\u064a]")
+
+    def __init__(self) -> None:
+        self.reset()
+
+    def reset(self) -> None:
+        self._arabic = False
+
+    def feed(self, piece: str) -> str:
+        if self._arabic:
+            return piece
+        found = self._LETTER.search(piece)
+        if not found:
+            return piece.translate(self._SWAP)
+        self._arabic = True
+        return piece[: found.start()].translate(self._SWAP) + piece[found.start() :]
