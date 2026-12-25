@@ -1,0 +1,211 @@
+@unit 45 | الثقافة والفن | Culture and art
+
+@words W1 | الرسم والموسيقى | Art and music
+la obra maestra | التحفة الفنية | masterpiece | Este cuadro es una obra maestra. | هذه اللوحة تحفة فنية. | This painting is a masterpiece. | 🏆
+el pintor | الرسّام | painter | El pintor trabajaba siempre de noche. | كان الرسّام يعمل دائمًا ليلًا. | The painter always worked at night. | 🎨
+el retrato | الصورة الشخصية المرسومة | portrait | Es el retrato de su madre. | هذه صورة مرسومة لأمه. | It's the portrait of his mother. | 🖼️
+la melodía | اللحن | melody | No puedo olvidar esa melodía. | لا أستطيع أن أنسى ذلك اللحن. | I can't forget that melody. | 🎵
+el ritmo | الإيقاع | rhythm | Me gusta el ritmo de la cumbia. | يعجبني إيقاع الكومبيا. | I like the rhythm of cumbia. | 🥁
+el coro | الجوقة، الكورال | choir | El coro ensaya los sábados. | تتدرّب الجوقة أيام السبت. | The choir rehearses on Saturdays. | 👩‍🎤
+la orquesta | الأوركسترا | orchestra | La orquesta tiene ochenta músicos. | في الأوركسترا ثمانون موسيقيًا. | The orchestra has eighty musicians. | 🎻
+el compositor | الملحّن | composer | El compositor escribió la canción en una noche. | كتب الملحّن الأغنية في ليلة واحدة. | The composer wrote the song in one night. | 🎼
+ensayar | يتدرّب على عرض | to rehearse | Tenemos que ensayar otra vez. | علينا أن نتدرّب مرة أخرى. | We have to rehearse again. | 🎭
+componer | يلحّن، يؤلّف موسيقى | to compose | Aprendió a componer sin profesor. | تعلّم التلحين بلا معلّم. | He learned to compose without a teacher. | ✍️
+inspirarse en | يستوحي من | to be inspired by | Suele inspirarse en la naturaleza. | يستوحي عادةً من الطبيعة. | She usually takes inspiration from nature. | 💡
+emotivo | مؤثّر | moving, touching | El final es muy emotivo. | النهاية مؤثّرة جدًا. | The ending is very moving. | 🥹
+* ¿Quién {compuso} esta canción tan triste? | من لحّن هذه الأغنية الحزينة جدًا؟ | Who composed this very sad song?
+* El artista se {inspiró} en las fachadas de Petra. | استوحى الفنان من واجهات البتراء. | The artist was inspired by the façades of Petra.
+* Los músicos han {ensayado} toda la tarde. | تدرّب الموسيقيون طوال بعد الظهر. | The musicians have rehearsed all afternoon.
+* Es una historia {emotiva} sobre dos hermanas. | هي قصة مؤثّرة عن أختين. | It's a moving story about two sisters.
+* Mi tía canta en un {coro} desde hace años. | تغنّي خالتي في جوقة منذ سنوات. | My aunt has been singing in a choir for years.
+* En el salón había tres {retratos} antiguos. | كانت في الصالة ثلاث صور مرسومة قديمة. | There were three old portraits in the living room.
+
+@lesson S1 | Recomendar una obra | ننصح بعمل فني | Recommending a work
+intro | نحكي عن كتاب أو فيلم أو معرض دون أن نكشف النهاية، ثم ننصح به أو لا ننصح. | We describe a book, film or exhibition without giving away the end, and say whether we recommend it.
+sum | Trata de… / Está basada en… / Te la recomiendo. / No te la pierdas. / No me convenció. | Trata de… / Está basada en… / Te la recomiendo. / No te la pierdas. / No me convenció.
+# ¿De qué trata? | عمّ يتحدّث؟ | What's it about?
+rule | الموضوع: Trata de una familia que emigra. الفعل مع de. | The subject: Trata de una familia que emigra. The verb takes de.
+rule | الأصل: Está basada en hechos reales. والمكان: La historia tiene lugar en Lima. | The source: Está basada en hechos reales. The place: La historia tiene lugar en Lima.
+rule | نحكي القصة بالحاضر: El protagonista vuelve a su pueblo y descubre un secreto. | We tell the story in the present: El protagonista vuelve a su pueblo y descubre un secreto.
+- tratar de | يتحدّث عن (موضوع) | to be about
+- estar basado en | مبنيّ على | to be based on
+- tener lugar | تجري أحداثه، يحدث | to take place
+- el protagonista | البطل، الشخصية الرئيسية | the main character
+- No te cuento el final. | لن أحكي لك النهاية. | I won't tell you the ending.
+> La novela trata de una mujer que encuentra una caja llena de cartas. | تتحدّث الرواية عن امرأة تجد صندوقًا مليئًا بالرسائل. | The novel is about a woman who finds a box full of letters.
+> La película está basada en un cuento y tiene lugar en un tren. | الفيلم مبنيّ على قصة قصيرة وتجري أحداثه في قطار. | The film is based on a short story and takes place on a train.
+? El libro trata ___ dos amigos que cruzan el desierto. | de / en / con | الموضوع: tratar de. | The subject: tratar de.
+? La serie está basada ___ hechos reales. | en / de / a | estar basado en. | estar basado en.
+? La historia tiene ___ en un barco. | lugar / sitio / parte | العبارة: tener lugar. | The phrase: tener lugar.
+? La película está ___ en una novela muy famosa. | basada / basado / basa | película مؤنثة: basada. | película is feminine: basada.
+? La ___ es una niña de diez años que lo cuenta todo. | protagonista / orquesta / melodía | الشخصية الرئيسية: la protagonista. | The main character: la protagonista.
+? ¡No me cuentes el ___! Todavía no la he visto. | final / finales / fin de | نهاية القصة: el final. | The end of a story: el final.
+# Te la recomiendo | أنصحك بها | I recommend it
+rule | ننصح: Te lo recomiendo (el libro)، Te la recomiendo (la película). | Recommending: Te lo recomiendo (el libro), Te la recomiendo (la película).
+rule | أقوى: Tienes que verla. No te la pierdas. | Stronger: Tienes que verla. No te la pierdas.
+rule | رأي سلبي بلطف: No está mal, pero se me hizo larga. No me convenció. | A gentle negative: No está mal, pero se me hizo larga. No me convenció.
+- No te lo pierdas. | لا تفوّته. | Don't miss it.
+- Me encantó de principio a fin. | أعجبني كثيرًا من أوله إلى آخره. | I loved it from start to finish.
+- Se me hizo largo. | بدا لي طويلًا. | It felt long to me.
+- No me convenció. | لم يقنعني. | I wasn't convinced.
+- Es para todos los públicos. | هو مناسب للجميع. | It's suitable for everyone.
+> Si te gusta la música andina, te recomiendo que escuches este disco. | إذا كنت تحبّ موسيقى الأنديز فأنصحك أن تستمع إلى هذا الألبوم. | If you like Andean music, I recommend you listen to this album.
+> La exposición termina el domingo: ¡no te la pierdas! | ينتهي المعرض يوم الأحد: لا تفوّته! | The exhibition ends on Sunday: don't miss it!
+? ¿Conoces esta novela? Te ___ recomiendo. | la / lo / le | novela مؤنثة: la. | novela is feminine: la.
+? Te recomiendo que ___ este cuento. | leas / lees / leerás | recomendar que + subjuntivo. | recomendar que + subjunctive.
+? Es un concierto único: ¡no te lo ___! | pierdas / pierdes / perder | نهي: no + subjuntivo. | Negative command: no + subjunctive.
+? La obra duró cuatro horas: se me ___ larga. | hizo / puso / volvió | العبارة: se me hizo larga. | The phrase: se me hizo larga.
+? El libro no ___ mal, pero el final es un poco tonto. | está / es / hay | العبارة: no está mal. | The phrase: no está mal.
+? Me gustó de principio ___ fin. | a / en / por | العبارة: de principio a fin. | The phrase: de principio a fin.
+
+@words W2 | المهرجانات والأدب | Festivals and literature
+el festival | المهرجان | festival | El festival dura diez días. | يستمر المهرجان عشرة أيام. | The festival lasts ten days. | 🎪
+la feria del libro | معرض الكتاب | book fair | La feria del libro es en junio. | معرض الكتاب في حزيران. | The book fair is in June. | 📚
+el poeta | الشاعر | poet | El poeta leyó dos textos nuevos. | قرأ الشاعر نصّين جديدين. | The poet read two new texts. | 🪶
+el verso | بيت الشعر، السطر الشعري | line of a poem | Sé de memoria el primer verso. | أحفظ أول بيت عن ظهر قلب. | I know the first line by heart. | 📜
+el capítulo | الفصل (في كتاب) | chapter | El último capítulo me hizo llorar. | أبكاني الفصل الأخير. | The last chapter made me cry. | 📖
+el lector | القارئ | reader | Cada lector entiende otra cosa. | يفهم كل قارئ شيئًا مختلفًا. | Each reader understands something different. | 🤓
+la portada | الغلاف الأمامي | cover | La portada es azul y negra. | الغلاف أزرق وأسود. | The cover is blue and black. | 📘
+el premio | الجائزة | prize | Ganó un premio con su primer libro. | فاز بجائزة عن كتابه الأول. | She won a prize with her first book. | 🥇
+publicar | ينشر | to publish | Sueña con publicar sus poemas. | يحلم بنشر قصائده. | He dreams of publishing his poems. | 🖨️
+traducir | يترجم | to translate | No es fácil traducir un poema. | ليس من السهل ترجمة قصيدة. | It isn't easy to translate a poem. | 🔁
+entretenido | مسلٍّ | entertaining | Es un libro muy entretenido. | هو كتاب مسلٍّ جدًا. | It's a very entertaining book. | 🍿
+imprescindible | لا غنى عنه | essential, a must | Es una visita imprescindible. | هي زيارة لا غنى عنها. | It's a must-see. | ⭐
+* Ha {traducido} tres novelas del árabe al español. | ترجمت ثلاث روايات من العربية إلى الإسبانية. | She has translated three novels from Arabic into Spanish.
+* El libro se {publicó} el año pasado en México. | نُشر الكتاب السنة الماضية في المكسيك. | The book was published last year in Mexico.
+* No juzgues un libro por su {portada}. | لا تحكم على كتاب من غلافه. | Don't judge a book by its cover.
+* La película es {entretenida}, pero nada más. | الفيلم مسلٍّ لا أكثر. | The film is entertaining, but nothing more.
+* Los {lectores} hicieron cola durante una hora. | وقف القرّاء في الطابور ساعة. | The readers queued for an hour.
+* Le dieron el {premio} a una escritora colombiana. | مُنحت الجائزة لكاتبة كولومبية. | The prize went to a Colombian writer.
+
+@lesson G1 | Llevar, seguir, soler, estar a punto de | أفعال مساعدة مفيدة | Useful verb phrases
+intro | أربعة أفعال تقول: منذ متى، وما زال، وعادةً، وعلى وشك. | Four verb phrases that say how long, still, usually and about to.
+sum | Llevo dos años cantando. Sigo cantando. Suelo cantar. Estoy a punto de cantar. | Llevo dos años cantando. Sigo cantando. Suelo cantar. Estoy a punto de cantar.
+# Llevo dos años aprendiendo | أتعلّم منذ سنتين | I've been learning for 2 years
+rule | llevar + المدّة + gerundio = يفعل منذ: Llevo dos años aprendiendo español. | llevar + length of time + gerundio = have been doing: Llevo dos años aprendiendo español.
+rule | seguir + gerundio = ما زال يفعل: Sigue viviendo en Alicante. | seguir + gerundio = still doing: Sigue viviendo en Alicante.
+rule | بالنفي مع sin + مصدر: Llevo un mes sin verla. Sigue sin contestar. | Negative with sin + infinitive: Llevo un mes sin verla. Sigue sin contestar.
+- Llevo una hora esperando. | أنتظر منذ ساعة. | I've been waiting for an hour.
+- Sigue lloviendo. | ما زالت تمطر. | It's still raining.
+- Llevo días sin dormir. | لم أنم منذ أيام. | I haven't slept for days.
+- ¿Sigues trabajando ahí? | أما زلت تعمل هناك؟ | Are you still working there?
+> El coro lleva treinta años cantando en la misma sala. | تغنّي الجوقة منذ ثلاثين سنة في القاعة نفسها. | The choir has been singing in the same hall for thirty years.
+> Tiene noventa años y sigue pintando todos los días. | عمرها تسعون سنة وما زالت ترسم كل يوم. | She's ninety and still paints every day.
+? ___ tres horas ensayando y estamos cansados. | Llevamos / Hacemos / Somos | llevar + مدّة + gerundio. | llevar + length of time + gerundio.
+? Mi abuelo sigue ___ poemas a los ochenta años. | escribiendo / escribir / escrito | seguir + gerundio. | seguir + gerundio.
+? Llevo una semana ___ noticias de él. | sin tener / no tener / sin teniendo | النفي: sin + مصدر. | The negative: sin + infinitive.
+? ¿Cuánto tiempo ___ viviendo en Bogotá? – Dos años. | llevas / haces / eres | نقول: llevas viviendo. | We say: llevas viviendo.
+? El festival terminó ayer, pero la gente ___ hablando de él. | sigue / lleva / suele | ما زالوا يتحدّثون: sigue hablando. | They're still talking: sigue hablando.
+? Lina lleva un año ___ la guitarra. | tocando / tocar / tocado | llevar + gerundio. | llevar + gerundio.
+# Suelo leer, estoy a punto de… | عادةً أقرأ، أنا على وشك… | I usually read, I'm about to
+rule | soler + مصدر = عادةً: Suelo leer antes de dormir. وفي الماضي: solía. | soler + infinitive = usually: Suelo leer antes de dormir. In the past: solía.
+rule | estar a punto de + مصدر = على وشك: El concierto está a punto de empezar. | estar a punto de + infinitive = about to: El concierto está a punto de empezar.
+rule | في الماضي: شيء كاد يحدث: Estuve a punto de caerme. | In the past, something that nearly happened: Estuve a punto de caerme.
+- Suelo ir a pie. | أذهب عادةً ماشيًا. | I usually walk.
+- Solíamos vernos allí. | كنا نلتقي هناك عادةً. | We used to meet there.
+- Está a punto de salir. | هو على وشك الخروج. | He's about to leave.
+- Estuve a punto de llorar. | كدت أبكي. | I nearly cried.
+> En verano solemos ir a los conciertos al aire libre. | نذهب عادةً في الصيف إلى الحفلات في الهواء الطلق. | In summer we usually go to open-air concerts.
+> Corred, las puertas están a punto de cerrarse. | اركضوا، الأبواب على وشك أن تُغلق. | Run, the doors are about to close.
+? Los domingos ___ desayunar tarde, casi siempre a las once. | suelo / llevo / sigo | عادة + مصدر: suelo. | A habit + infinitive: suelo.
+? Callad: la obra está a punto ___ empezar. | de / a / por | العبارة: estar a punto de. | The phrase: estar a punto de.
+? De niña ___ dibujar en las paredes, casi cada día. | solía / suele / soler | عادة في الماضي: solía. | A past habit: solía.
+? ¡Qué susto! ___ a punto de perder el vuelo, pero llegué. | Estuve / Estoy / Estaré | كاد يحدث في الماضي: estuve a punto de. | It nearly happened: estuve a punto de.
+? Mis primos suelen ___ en agosto. | venir / vienen / viniendo | soler + مصدر. | soler + infinitive.
+? El sol está a ___ de salir: el cielo ya está rosa. | punto / tiempo / hora | العبارة: a punto de. | The phrase: a punto de.
+
+@lesson G2 | ¡Qué bonito! No sabes lo bonito que es | ما أجمله! لا تعرف كم هو جميل | How lovely! You can't imagine
+intro | نعبّر عن الإعجاب والدهشة: ¡Qué…!، ¡Cuánto…!، ¡Cómo…!، ثم داخل جملة: lo … que. | We show admiration and surprise with ¡Qué…!, ¡Cuánto…!, ¡Cómo…!, then inside a sentence with lo … que.
+sum | ¡Qué voz tan bonita! / ¡Cuánta gente! / ¡Cómo canta! / No sabes lo bien que canta. | ¡Qué voz tan bonita! / ¡Cuánta gente! / ¡Cómo canta! / No sabes lo bien que canta.
+# ¡Qué voz tan bonita! | ما أجمل هذا الصوت! | What a beautiful voice!
+rule | qué + صفة أو ظرف: ¡Qué interesante! ¡Qué bien canta! | qué + adjective or adverb: ¡Qué interesante! ¡Qué bien canta!
+rule | qué + اسم + tan أو más + صفة: ¡Qué voz tan bonita! ولا نقول: qué una voz. | qué + noun + tan or más + adjective: ¡Qué voz tan bonita! There's no una here.
+rule | الكمية: ¡Cuánta gente! ¡Cuánto has crecido! والطريقة: ¡Cómo baila! | Amount: ¡Cuánta gente! ¡Cuánto has crecido! Manner: ¡Cómo baila!
+- ¡Qué lástima! | يا للأسف! | What a pity!
+- ¡Qué día más largo! | يا له من يوم طويل! | What a long day!
+- ¡Cuántos cuadros! | كم من اللوحات! | So many paintings!
+- ¡Cómo llueve! | يا لهذا المطر! | How it's raining!
+> ¡Qué cuadro tan extraño! ¿Qué representa? | يا لها من لوحة غريبة! ماذا تمثّل؟ | What a strange painting! What does it show?
+> ¡Cuánto tiempo sin verte! Estás igual que siempre. | كم مضى من الوقت دون أن أراك! أنت كما أنت. | It's been so long! You haven't changed.
+? ¡Qué canción ___ triste! | tan / tanto / mucho | qué + اسم + tan + صفة. | qué + noun + tan + adjective.
+? ¡___ gente hay en la feria! | Cuánta / Cuánto / Qué tan | gente مؤنثة مفردة: cuánta. | gente is feminine singular: cuánta.
+? ¡Qué ___ toca el piano! Parece un profesional. | bien / bueno / buen | مع فعل: bien. | With a verb: bien.
+? ¡___ bailan esos niños! Me encanta. | Cómo / Cuál / Quién | الطريقة: cómo. | The manner: cómo.
+? ¡Qué ___ tan original! | portada / una portada / la portada | بعد qué بلا أداة. | No article after qué.
+? ¡___ libros tienes! No caben en la casa. | Cuántos / Cuántas / Cuánto | libros مذكّر جمع: cuántos. | libros is masculine plural: cuántos.
+# No sabes lo bonita que es | لا تعرف كم هي جميلة | You can't imagine how lovely
+rule | داخل جملة: lo + صفة + que. الصفة تتبع الاسم وlo لا يتغيّر: lo bonita que es la casa. | Inside a sentence: lo + adjective + que. The adjective agrees, lo never changes: lo bonita que es la casa.
+rule | مع ظرف: No sabes lo bien que canta. ومع فعل: lo mucho que trabaja. | With an adverb: No sabes lo bien que canta. With a verb: lo mucho que trabaja.
+rule | lo + صفة وحدها = الشيء الـ…: Lo importante es participar. Lo mejor fue el final. | lo + adjective alone = the … thing: Lo importante es participar. Lo mejor fue el final.
+- lo cansados que están | كم هم متعبون | how tired they are
+- lo cerca que vives | كم تسكن قريبًا | how close you live
+- lo mucho que te quiero | كم أحبّك | how much I love you
+- lo más difícil | أصعب شيء | the hardest thing
+> Me sorprendió lo jóvenes que eran los músicos. | فاجأني كم كان الموسيقيون صغار السن. | I was surprised at how young the musicians were.
+> Lo mejor de la feria fue hablar con los escritores. | أفضل ما في المعرض كان الحديث مع الكتّاب. | The best part of the fair was talking to the writers.
+? No te imaginas ___ caras que son las entradas. | lo / las / tan | lo لا يتغيّر: lo caras que son. | lo never changes: lo caras que son.
+? No sabes lo ___ que es mi hermana. | generosa / generoso / generosidad | الصفة تتبع hermana: generosa. | The adjective agrees with hermana: generosa.
+? Me encanta lo bien ___ escribes. | que / como / cuanto | lo + ظرف + que. | lo + adverb + que.
+? ___ importante es que estamos todos juntos. | Lo / El / La | الشيء المهم: lo importante. | The important thing: lo importante.
+? Ya he visto lo ___ que trabajáis: ¡doce horas! | mucho / muchos / muy | مع فعل: lo mucho que. | With a verb: lo mucho que.
+? ___ peor del viaje fue el calor. | Lo / La / El que | الشيء الأسوأ: lo peor. | The worst thing: lo peor.
+
+@lesson R1 | La cinta de Valencia (13): El coro | شريط فالنسيا (13): الجوقة | The Valencia tape (13): The choir
+intro | بطاقة قديمة تقول إن ريميديوس عادت وسكنت في أليكانتي. سمير يواصل البحث. | An old postcard says Remedios came back and lived in Alicante. Samir goes on searching.
+sum | ريميديوس حيّة، عمرها 78 سنة، وما زالت تغنّي في جوقة. وغدًا سيركب سمير القطار إليها. | Remedios is alive, 78, and still sings in a choir. Tomorrow Samir will take the train to see her.
+# Una llamada más | مكالمة أخرى | One more call
+rule | اقرأ وابحث عن llevar وseguir وsoler وestar a punto de. | Read and look for llevar, seguir, soler and estar a punto de.
+- colgar | يُنهي المكالمة | to hang up
+- la directora del coro | قائدة الجوقة | the choir director
+- cumplir años | يبلغ عمرًا، يحتفل بعيد ميلاده | to have a birthday
+- el billete de tren | تذكرة القطار | the train ticket
+> Samir lleva tres semanas llamando a todos los coros de Alicante. | يتّصل سمير منذ ثلاثة أسابيع بكل جوقات أليكانتي. | Samir has been phoning every choir in Alicante for three weeks.
+> Nadie conoce a Remedios. Él está a punto de rendirse, pero sigue marcando. | لا أحد يعرف ريميديوس. هو على وشك الاستسلام لكنه يواصل الاتصال. | Nobody knows Remedios. He's about to give up, but he keeps dialling.
+> Una tarde contesta la directora de un coro pequeño, cerca del puerto. | ذات مساء تردّ عليه قائدة جوقة صغيرة قرب الميناء. | One afternoon the director of a small choir near the harbour answers.
+> —¿Remedios? Claro. Acaba de cumplir setenta y ocho años. ¡Y cómo canta! | «ريميديوس؟ طبعًا. بلغت الثامنة والسبعين قبل أيام. وما أجمل غناءها!» | “Remedios? Of course. She's just turned seventy-eight. And how she sings!”
+> —No sabe usted lo joven que es su voz. Suele venir la primera. | «لا تعرف كم صوتها شابّ. وهي عادةً أول من يصل». | “You can't imagine how young her voice is. She's usually the first to arrive.”
+> —¿Y habla de Valencia? —Nunca. Pero hay una canción que no quiere cantar. | «وهل تتحدّث عن فالنسيا؟» «أبدًا. لكن هناك أغنية لا تريد أن تغنّيها». | “Does she talk about Valencia?” “Never. But there's one song she won't sing.”
+> Samir colgó y compró un billete de tren para el día siguiente. | أنهى سمير المكالمة واشترى تذكرة قطار لليوم التالي. | Samir hung up and bought a train ticket for the next day.
+? Samir lleva ___ llamando a los coros. | tres semanas / tres días / un año | lleva tres semanas llamando. | lleva tres semanas llamando.
+? El coro de Remedios está cerca ___. | del puerto / de la estación / del museo | un coro pequeño, cerca del puerto. | un coro pequeño, cerca del puerto.
+? Remedios tiene ahora ___ años. | 78 / 68 / 87 | setenta y ocho años. | setenta y ocho años.
+? La voz de Remedios sigue siendo ___. | joven / débil / muy grave | lo joven que es su voz. | lo joven que es su voz.
+? Normalmente, Remedios llega ___ al ensayo. | la primera / tarde / la última | Suele venir la primera. | Suele venir la primera.
+? Remedios nunca habla ___. | de Valencia / del coro / de música | ¿Y habla de Valencia? Nunca. | ¿Y habla de Valencia? Nunca.
+# Hablar de la voz y la edad | نتحدّث عن الصوت والعمر | Talking about voice and age
+rule | الصوت: una voz grave (غليظ)، aguda (رفيع)، dulce، ronca. | Voices: una voz grave (deep), aguda (high), dulce, ronca (hoarse).
+rule | العمر: Acaba de cumplir setenta años. Tiene unos setenta. | Age: Acaba de cumplir setenta años. Tiene unos setenta.
+rule | ser el primero en + مصدر: Es la primera en llegar. | ser el primero en + infinitive: Es la primera en llegar.
+- una voz grave | صوت غليظ | a deep voice
+- una voz aguda | صوت رفيع | a high voice
+- una voz ronca | صوت مبحوح | a hoarse voice
+- cantar de memoria | يغنّي عن ظهر قلب | to sing by heart
+> Mi abuela tiene una voz dulce y un poco ronca. | لجدتي صوت عذب ومبحوح قليلًا. | My grandmother has a sweet, slightly hoarse voice.
+> Siempre es el primero en llegar y el último en irse. | هو دائمًا أول من يصل وآخر من يغادر. | He's always the first to arrive and the last to leave.
+? Ayer mi hija ___ quince años y le hicimos una tarta. | cumplió / tuvo / hizo | يوم الميلاد: cumplir años. | A birthday: cumplir años.
+? Es la primera ___ llegar y la última en irse. | en / de / por | ser la primera en + مصدر. | ser la primera en + infinitive.
+? Ese cantante tiene una voz muy ___, como un trueno. | grave / aguda / dulce | مثل الرعد: grave. | Like thunder: grave.
+? Se sabe todas las canciones de ___. | memoria / cabeza en / voz | العبارة: de memoria. | The phrase: de memoria.
+? Me duele la garganta y tengo la voz ___. | ronca / ronco / aguada | voz مؤنثة: ronca. | voz is feminine: ronca.
+
+@lesson Q1 | Repaso: unidad 45 | مراجعة الوحدة 45 | Review: unit 45
+intro | نراجع كلمات الفن والأدب وllevar وseguir وsoler وlo … que. | We review art and literature words, llevar, seguir, soler and lo … que.
+sum | انتهت الوحدة 45! في الوحدة القادمة: مشاكل السفر، وإضراب في محطة القطار. | Unit 45 done! Next: travel problems, and a strike at the station.
+words
+# ¡Cómo canta! | ما أجمل غناءها! | How she sings!
+rule | llevar وseguir + gerundio، soler وestar a punto de + مصدر. | llevar and seguir + gerundio, soler and estar a punto de + infinitive.
+rule | داخل جملة أطول: ¡Qué voz tan bonita! ← No sabes lo bonita que es su voz. | ¡Qué voz tan bonita! → No sabes lo bonita que es su voz.
+- Sigo sin entenderlo. | ما زلت لا أفهمه. | I still don't understand it.
+- Llevo aquí desde enero. | أنا هنا منذ كانون الثاني. | I've been here since January.
+- ¡Qué maravilla! | يا للروعة! | How wonderful!
+- lo antes posible | في أقرب وقت ممكن | as soon as possible
+> El pintor lleva dos meses trabajando en el mismo retrato. | يعمل الرسّام منذ شهرين على الصورة نفسها. | The painter has been working on the same portrait for two months.
+> No te imaginas lo entretenido que es este libro. | لا تتخيّل كم هذا الكتاب مسلٍّ. | You can't imagine how entertaining this book is.
+? Llevo media hora ___ la entrada en el bolso. | buscando / buscar / buscado | llevar + gerundio. | llevar + gerundio.
+? No sabes lo ___ que están mis hijos con el festival. | contentos / contento / contentas | الصفة تتبع mis hijos: contentos. | The adjective agrees with mis hijos: contentos.
+? Escribe en árabe, pero quiere ___ sus libros al español. | traducir / ensayar / componer | من لغة إلى أخرى: traducir. | From one language to another: traducir.
+? ¡Silencio! La orquesta está ___ punto de empezar. | a / en / de | العبارة: a punto de. | The phrase: a punto de.
+? ¡Qué novela ___ entretenida! | tan / tanta / muy | qué + اسم + tan + صفة. | qué + noun + tan + adjective.
+? En invierno solemos ___ en casa. | quedarnos / quedándonos / nos quedamos | soler + مصدر. | soler + infinitive.
+? Todos los turistas la visitan: es una ciudad ___. | imprescindible / ronca / ensayada | لا بدّ من زيارتها: imprescindible. | You have to see it: imprescindible.
+? Tiene ochenta años y ___ nadando cada mañana. | sigue / suele / está a punto de | ما زال يفعل: seguir + gerundio. | Still doing it: seguir + gerundio.

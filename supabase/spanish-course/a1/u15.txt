@@ -1,0 +1,232 @@
+@unit 15 | نهاية الأسبوع الماضية | Last weekend
+
+@words W1 | نخرج ونتسلّى | Going out and having fun
+pasear | يتمشّى | to go for a walk | Me gusta pasear por la playa. | أحب التمشّي على الشاطئ. | I like walking along the beach. | 🚶
+visitar | يزور | to visit | Hoy vamos a visitar a mis tíos. | اليوم نذهب لزيارة عمي وعمتي. | Today we're visiting my aunt and uncle. | 🏡
+salir | يخرج | to go out | ¿Quieres salir esta tarde? | هل تريد أن تخرج عصر اليوم؟ | Do you want to go out this afternoon? | 🚪
+divertirse | يستمتع، يتسلّى | to have fun | Los niños quieren divertirse. | الأطفال يريدون أن يتسلّوا. | The children want to have fun. | 🎢
+aburrirse | يملّ، يشعر بالملل | to get bored | Aquí nadie puede aburrirse. | هنا لا أحد يمكن أن يملّ. | Nobody can get bored here. | 🥱
+perder | يخسر، يضيّع | to lose | A nadie le gusta perder. | لا أحد يحب الخسارة. | Nobody likes losing. | 😞
+la playa | الشاطئ | beach | La playa está llena de gente. | الشاطئ مليء بالناس. | The beach is full of people. | 🏖️
+la excursión | الرحلة القصيرة | day trip | La excursión sale a las ocho. | الرحلة تنطلق في الثامنة. | The day trip leaves at eight. | 🥾
+el pícnic | النزهة مع الطعام | pícnic | Hacemos un pícnic en el campo. | نعمل نزهة في الريف. | We're having a pícnic in the country. | 🧺
+la barbacoa | الشواء | barbecue | El viernes hay barbacoa en casa. | يوم الجمعة شواء في البيت. | There's a barbecue at home on Friday. | 🍖
+sacar fotos | يلتقط صورًا | to take photos | En el museo no puedes sacar fotos. | في المتحف لا يمكنك التقاط الصور. | You can't take photos in the museum. | 📸
+el pueblo | القرية، البلدة | village, small town | Mis abuelos viven en un pueblo. | جدي وجدتي يسكنان في قرية. | My grandparents live in a village. | 🏘️
+* Los domingos {paseamos} por el centro. | أيام الأحد نتمشّى في وسط المدينة. | On Sundays we walk around the centre.
+* Mi equipo {gana} todos los partidos. | فريقي يفوز بكل المباريات. | My team wins every match.
+* Lina {saca} fotos de los gatos. | لينا تلتقط صورًا للقطط. | Lina takes photos of cats.
+* Siempre {pierdo} las llaves. | دائمًا أضيّع المفاتيح. | I always lose my keys.
+* Hay muchos {pueblos} blancos en Andalucía. | في الأندلس قرى بيضاء كثيرة. | There are many white villages in Andalusia.
+* ¿Te {diviertes} en la fiesta, Omar? | هل تستمتع في الحفلة يا عمر؟ | Are you having fun at the party, Omar?
+
+@lesson S1 | ¿Qué has hecho? | ماذا فعلت؟ | What have you done?
+intro | نحكي لأول مرة عن الماضي القريب: ماذا فعلنا اليوم وفي نهاية الأسبوع، وهل كان ممتعًا. نحفظ الجمل كما هي. | For the first time we talk about the recent past: what we have done today and this weekend, and whether it was fun. We learn whole sentences.
+sum | السؤال: ¿Qué has hecho? والجواب: He ido a la playa. He comido con mi familia. | The question: ¿Qué has hecho? The answer: He ido a la playa. He comido con mi familia.
+# He ido, he visto | ذهبتُ، رأيتُ | I've been, I've seen
+rule | السؤال الجاهز: ¿Qué has hecho hoy? = ماذا فعلت اليوم؟ | The ready-made question: ¿Qué has hecho hoy? = What have you done today?
+rule | الجواب يبدأ بـ he: He ido al cine. He comido en casa. | The answer starts with he: He ido al cine. He comido en casa.
+rule | مع نحن: hemos. Hemos visto una película. | With we: hemos. Hemos visto una película.
+- He ido a la playa. | ذهبتُ إلى الشاطئ. | I've been to the beach.
+- He visto un partido. | شاهدتُ مباراة. | I've watched a match.
+- He estado en casa. | كنتُ في البيت. | I've been at home.
+- Hemos comido fuera. | أكلنا خارج البيت. | We've eaten out.
+- No he hecho nada. | لم أفعل شيئًا. | I haven't done anything.
+> ¿Qué has hecho hoy? – He ido al mercado. | ماذا فعلت اليوم؟ – ذهبتُ إلى السوق. | What have you done today? – I've been to the market.
+> Este fin de semana hemos visitado a mi abuela. | في نهاية هذا الأسبوع زرنا جدتي. | This weekend we've visited my grandmother.
+? Lina, ¿qué has ___ hoy? | hecho / hacer / haces | العبارة: ¿Qué has hecho? | The phrase: ¿Qué has hecho?
+? Yo ___ ido a la playa. | he / has / hemos | مع yo: he. | With yo: he.
+? Omar y yo ___ visto un partido. | hemos / he / has | عمر وأنا = نحن: hemos. | Omar and I = we: hemos.
+? Hoy he ___ al gimnasio. | ido / ir / voy | العبارة: he ido = ذهبتُ. | The phrase: he ido = I've been.
+? He ___ una película en la tele. | visto / ver / veo | العبارة: he visto = شاهدتُ. | The phrase: he visto = I've seen.
+? Estoy cansado: hoy no ___ hecho nada en casa. | he / has / ha | مع yo: no he hecho nada. | With yo: no he hecho nada.
+# ¿Qué tal el fin de semana? | كيف كانت العطلة؟ | How was the weekend?
+rule | نسأل: ¿Qué tal el fin de semana? ونجيب: Ha sido genial. | We ask: ¿Qué tal el fin de semana? And answer: Ha sido genial.
+rule | لشيء ممل: Ha sido un poco aburrido. | For something dull: Ha sido un poco aburrido.
+rule | للتعبير عن الاهتمام: ¿De verdad? ¡Qué bien! ¡Qué pena! | To show interest: ¿De verdad? ¡Qué bien! ¡Qué pena!
+- Ha sido genial. | كان رائعًا. | It's been great.
+- Ha sido aburrido. | كان مملًا. | It's been boring.
+- ¡Qué bien! | هذا جميل! | How nice!
+- ¡Qué pena! | يا للأسف! | What a pity!
+- ¿De verdad? | حقًا؟ | Really?
+> – Hemos ganado el partido. – ¡Qué bien! | – فزنا بالمباراة. – هذا جميل! | – We've won the match. – How nice!
+> La excursión ha sido genial, pero muy larga. | كانت الرحلة رائعة لكنها طويلة جدًا. | The trip has been great, but very long.
+? – He perdido el móvil. – ¡Qué ___! | pena / bien / genial | خبر سيئ: ¡Qué pena! | Bad news: ¡Qué pena!
+? – He ganado un viaje. – ¡Qué ___! | bien / pena / mal | خبر سعيد: ¡Qué bien! | Good news: ¡Qué bien!
+? La barbacoa ha ___ genial. | sido / ser / es | العبارة: ha sido = كان. | The phrase: ha sido = it has been.
+? ¿Qué ___ el fin de semana? | tal / bien / mucho | العبارة: ¿Qué tal…? | The phrase: ¿Qué tal…?
+? He dormido casi toda la película: ha sido ___. | aburrida / genial / divertida | نمتُ، إذن الفيلم ممل. | I slept, so the film was boring.
+? – Tengo cinco gatos. – ¿De ___? ¡Son muchos! | verdad / nada / pena | للتعجب: ¿De verdad? = حقًا؟ | To show surprise: ¿De verdad?
+
+@words W2 | حفلة مع الأصدقاء | A party with friends
+la fiesta | الحفلة | party | La fiesta empieza a las seis. | الحفلة تبدأ في السادسة. | The party starts at six. | 🎉
+el globo | البالون | balloon | La niña quiere un globo rojo. | البنت تريد بالونًا أحمر. | The girl wants a red balloon. | 🎈
+la broma | المزحة | joke, prank | Es una broma, no es verdad. | هذه مزحة، ليست حقيقة. | It's a joke, it isn't true. | 😜
+la sorpresa | المفاجأة | surprise | Tenemos una sorpresa para Nora. | عندنا مفاجأة لنورا. | We have a surprise for Nora. | 🎊
+el juego | اللعبة | game | Este juego es para cuatro personas. | هذه اللعبة لأربعة أشخاص. | This game is for four people. | 🎲
+el baile | الرقص | dance | El dabke es un baile tradicional. | الدبكة رقصة تقليدية. | Dabke is a traditional dance. | 🪩
+conocer | يتعرّف على، يعرف | to meet, to know | Quiero conocer a tus amigos. | أريد أن أتعرّف على أصدقائك. | I want to meet your friends. | 🤝
+contar | يحكي، يَعُدّ | to tell, to count | Mi tío quiere contar una historia. | عمي يريد أن يحكي قصة. | My uncle wants to tell a story. | 🗣️
+volver | يعود | to come back | Tenemos que volver a las diez. | يجب أن نعود في العاشرة. | We have to come back at ten. | 🔙
+romper | يكسر | to break | ¡Cuidado, vas a romper el vaso! | انتبه، ستكسر الكوب! | Careful, you're going to break the glass! | 🔨
+olvidar | ينسى | to forget | No quiero olvidar tu nombre. | لا أريد أن أنسى اسمك. | I don't want to forget your name. | 🤔
+juntos | معًا | together | Los sábados cenamos todos juntos. | أيام السبت نتعشّى كلنا معًا. | On Saturdays we all have dinner together. | 👭
+* Hoy he {conocido} a una chica de Perú. | اليوم تعرّفتُ على فتاة من بيرو. | Today I've met a girl from Peru.
+* Hay veinte {globos} en el salón. | في غرفة الجلوس عشرون بالونًا. | There are twenty balloons in the living room.
+* Mi abuelo {cuenta} historias muy divertidas. | جدي يحكي قصصًا مسلية جدًا. | My grandfather tells very funny stories.
+* ¡Qué {sorpresa}! ¿Es para mí? | يا لها من مفاجأة! هل هي لي؟ | What a surprise! Is it for me?
+* Hemos {vuelto} a casa muy tarde. | عدنا إلى البيت متأخرين جدًا. | We've come home very late.
+* Mis primas estudian {juntas}. | بنات عمي يدرسن معًا. | My cousins study together.
+
+@lesson G1 | El pretérito perfecto | الماضي القريب | The present perfect
+intro | الماضي القريب كلمتان: haber في المضارع + صيغة تنتهي بـ -ado أو -ido. الكلمة الثانية لا تتغيّر أبدًا. | The recent past is two words: haber in the present + a form in -ado or -ido. The second word never changes.
+sum | he، has، ha، hemos، habéis، han + hablado، comido، vivido. | he, has, ha, hemos, habéis, han + hablado, comido, vivido.
+# He hablado, he comido | كيف نكوّنه؟ | How to form it
+rule | haber: he، has، ha، hemos، habéis، han. | haber: he, has, ha, hemos, habéis, han.
+rule | -ar: hablar ← hablado. -er و-ir: comer ← comido، vivir ← vivido. | -ar: hablar → hablado. -er and -ir: comer → comido, vivir → vivido.
+rule | الصيغة ثابتة مع الجميع: Ella ha comido. Ellos han comido. | The form is the same for everyone: Ella ha comido. Ellos han comido.
+- he trabajado | عملتُ | I've worked
+- has comido | أكلتَ | you've eaten
+- ha salido | خرج | he has gone out
+- hemos ganado | فزنا | we've won
+- habéis dormido | نمتم | you (plural) have slept
+- han llegado | وصلوا | they have arrived
+> Esta mañana he trabajado mucho. | هذا الصباح عملتُ كثيرًا. | I've worked a lot this morning.
+> Mis padres han llegado hoy de Madaba. | والداي وصلا اليوم من مادبا. | My parents have arrived from Madaba today.
+? Hoy yo ___ comido en la universidad. | he / ha / has | مع yo: he. | With yo: he.
+? Lina ___ salido con sus amigas. | ha / han / he | مع Lina: ha. | With Lina: ha.
+? Los niños han ___ toda la tarde. | jugado / jugados / jugar | الصيغة لا تتغيّر: jugado. | The form never changes: jugado.
+? ¿Vosotros ___ visitado el museo? | habéis / hemos / han | مع vosotros: habéis. | With vosotros: habéis.
+? Mi hermana ha ___ una paella. | cocinado / cocinada / cocinar | لا تصير مؤنثة: ha cocinado. | It doesn't become feminine: ha cocinado.
+? Hemos ___ mucho pescado hoy. | comido / comer / como | comer من -er: comido. | comer is an -er verb: comido.
+# Hoy, esta semana, nunca | متى نستعمله؟ | When we use it
+rule | وقت لم ينته: hoy، esta semana، este año. Hoy he estudiado mucho. | Time that isn't over: hoy, esta semana, este año. Hoy he estudiado mucho.
+rule | تجارب الحياة: ¿Has estado alguna vez en Petra? – No, nunca. | Life experience: ¿Has estado alguna vez en Petra? – No, nunca.
+rule | في أمريكا اللاتينية يقولون غالبًا صيغة ماضٍ أخرى نتعلّمها في الوحدة 16. | Latin America often uses another past, which we learn in unit 16.
+- esta mañana | هذا الصباح | this morning
+- esta semana | هذا الأسبوع | this week
+- este año | هذه السنة | this year
+- alguna vez | في حياتك، مرة ما | ever
+- tres veces | ثلاث مرات | three times
+> He estado tres veces en Marruecos. | كنتُ في المغرب ثلاث مرات. | I've been to Morocco three times.
+> Este año hemos aprendido mucho. | هذه السنة تعلّمنا كثيرًا. | This year we've learned a lot.
+? ¿Has comido ___ vez comida mexicana? | alguna / nunca / siempre | للسؤال عن التجربة: alguna vez. | To ask about experience: alguna vez.
+? ¿El desierto? No, no he estado ___ allí. | nunca / nada / alguna | بعد no نقول nunca. | After no we say nunca.
+? Esta semana ___ tres exámenes. ¡Qué cansada estoy! | he tenido / tener / he tener | he + tenido. | he + tenido.
+? He estado dos ___ en Granada. | veces / vez / día | dos + جمع: dos veces. | dos + plural: dos veces.
+? ¿Has ___ alguna vez en un hotel de cinco estrellas? | estado / estar / está | has + estado. | has + estado.
+? Este año mis primos ___ viajado mucho. | han / ha / hemos | مع mis primos: han. | With mis primos: han.
+# Me he levantado, no he comido | الضمير والنفي | Pronouns and the negative
+rule | لا شيء يدخل بين الكلمتين: No he comido. ¿Has comido bien? | Nothing goes between the two words: No he comido. ¿Has comido bien?
+rule | الضمير قبل haber: Me he levantado tarde. ¿Te has duchado? | The pronoun goes before haber: Me he levantado tarde. ¿Te has duchado?
+rule | الترتيب في النفي: no + me + he: No me he peinado. | The order in the negative: no + me + he: No me he peinado.
+- Me he levantado. | نهضتُ. | I've got up.
+- Se ha dormido. | غفا. | He has fallen asleep.
+- No he terminado. | لم أنهِ. | I haven't finished.
+- Me ha gustado mucho. | أعجبني كثيرًا. | I've liked it a lot.
+> Hoy me he levantado a las once. | اليوم نهضتُ في الحادية عشرة. | Today I got up at eleven.
+> El concierto me ha gustado mucho. | الحفلة الموسيقية أعجبتني كثيرًا. | I've enjoyed the concert a lot.
+? Hoy ___ levantado tarde. | me he / he me / me | الضمير قبل haber: me he. | The pronoun goes before haber: me he.
+? Todavía ___ comido. ¡Tengo hambre! | no he / he no / no | النفي قبل haber: no he. | no goes before haber: no he.
+? Las chicas ___ divertido mucho. | se han / han se / se ha | الجمع والضمير أولًا: se han. | Plural, pronoun first: se han.
+? ¿Te ___ gustado la película, Omar? | ha / has / han | الفيلم مفرد: ha gustado. | One film: ha gustado.
+? Hoy ___ duchado. | no me he / me no he / no he me | الترتيب: no + me + he. | The order: no + me + he.
+? Niños, ¿vosotros os ___ lavado las manos? | habéis / hemos / han | مع vosotros: os habéis. | With vosotros: os habéis.
+
+@lesson G2 | Hecho, visto, ya, todavía no | صيغ خاصة، وya وtodavía no | Special forms, already and not yet
+intro | بعض الأفعال الشائعة لها صيغة خاصة نحفظها: hacer ← hecho. ثم نتعلّم «قد فعلت» و«لم أفعل بعد». | Some very common verbs have a special form to learn by heart: hacer → hecho. Then we learn “already” and “not yet”.
+sum | hecho، visto، escrito، puesto، vuelto، roto، abierto، dicho. و: Ya he comido. Todavía no he comido. | hecho, visto, escrito, puesto, vuelto, roto, abierto, dicho. And: Ya he comido. Todavía no he comido.
+# Hecho, visto, escrito | صيغ نحفظها | Forms to learn
+rule | hacer ← hecho، decir ← dicho، ver ← visto. | hacer → hecho, decir → dicho, ver → visto.
+rule | escribir ← escrito، abrir ← abierto، romper ← roto. | escribir → escrito, abrir → abierto, romper → roto.
+rule | poner ← puesto، volver ← vuelto. | poner → puesto, volver → vuelto.
+- he hecho la cama | رتّبتُ السرير | I've made the bed
+- has visto | رأيتَ | you've seen
+- ha escrito | كتب | he has written
+- hemos vuelto | عدنا | we've come back
+- han roto un plato | كسروا صحنًا | they've broken a plate
+- ha dicho que sí | قال نعم | he has said yes
+> Mi hermano ha roto mis gafas. | أخي كسر نظارتي. | My brother has broken my glasses.
+> He escrito tres correos y he abierto la tienda. | كتبتُ ثلاث رسائل وفتحتُ المحل. | I've written three emails and opened the shop.
+? Yo he ___ los deberes. | hecho / hacer / hago | hacer ← hecho. نحفظها. | hacer → hecho. Learn it by heart.
+? ¿Has ___ mi móvil? | visto / ver / veo | ver ← visto. نحفظها. | ver → visto. Learn it by heart.
+? El gato ha ___ un vaso. | roto / rompido / romper | romper ← roto. نحفظها. | romper → roto. Learn it by heart.
+? Lina ha ___ una carta a su abuela. | escrito / escribir / escribe | escribir ← escrito. نحفظها. | escribir → escrito. Learn it by heart.
+? ¿Quién ha ___ la ventana? Hace frío. | abierto / abrir / abre | abrir ← abierto. نحفظها. | abrir → abierto. Learn it by heart.
+? ¿Dónde he ___ las llaves? | puesto / poner / pongo | poner ← puesto. نحفظها. | poner → puesto. Learn it by heart.
+# Ya y todavía no | قد فعلت، لم أفعل بعد | Already and not yet
+rule | ya = انتهى الأمر: Ya he comido = أكلتُ (وانتهيت). | ya = it's done: Ya he comido = I've already eaten.
+rule | todavía no = ليس بعد: Todavía no he comido. | todavía no = not yet: Todavía no he comido.
+rule | السؤال والجواب القصير: ¿Ya has llegado? – No, todavía no. | Question and short answer: ¿Ya has llegado? – No, todavía no.
+- Ya he terminado. | انتهيتُ. | I've already finished.
+- Todavía no ha venido. | لم يأتِ بعد. | He hasn't come yet.
+- ¿Ya has comido? | هل أكلت؟ | Have you eaten yet?
+- Todavía no. | ليس بعد. | Not yet.
+> El tren ya ha salido. ¡Qué pena! | القطار قد انطلق. يا للأسف! | The train has already left. What a pity!
+> Todavía no hemos visto la mezquita de Córdoba. | لم نرَ مسجد قرطبة بعد. | We haven't seen the Mosque of Córdoba yet.
+? – ¿Quieres comer? – No, gracias, ___ he comido. | ya / todavía no / nunca | أكلتُ وانتهيت: ya. | I've finished eating: ya.
+? Espera, por favor: ___ he terminado. | todavía no / ya / siempre | لم أنتهِ بعد: todavía no. | I haven't finished yet: todavía no.
+? – ¿Ya ha llegado Omar? – No, ___ no. | todavía / ya / nunca | ليس بعد: todavía no. | Not yet: todavía no.
+? El tren ___ ha salido: tenemos que esperar otro. | ya / todavía no / nunca | القطار ذهب: ya ha salido. | The train has gone: ya ha salido.
+? Ya hemos ___ de la playa. | vuelto / volvido / volver | volver ← vuelto. نحفظها. | volver → vuelto. Learn it by heart.
+? Todavía no me ha ___ su nombre. | dicho / decido / decir | decir ← dicho. نحفظها. | decir → dicho. Learn it by heart.
+
+@lesson R1 | Lectura: Un sábado sin móvil | نص للقراءة: سبت بلا هاتف | Reading: A Saturday with no phone
+intro | دانا نسيت هاتفها في بيت خالتها، فعاشت يوم سبت مختلفًا تمامًا. تكتب لصديقتها في المساء. | Dana left her phone at her aunt's house and has had a completely different Saturday. She writes to her friend in the evening.
+sum | فهمنا يوم دانا بلا هاتف، وصرنا نحكي عن يومنا بالماضي القريب. | We understood Dana's day without a phone and can tell our own day in the present perfect.
+# El correo de Dana | رسالة دانا | Dana's email
+rule | اقرأ وضع خطًا تحت كل فعل ماضٍ. كم صيغة خاصة وجدت؟ | Read and underline every past form. How many special ones did you find?
+- la pantalla | الشاشة | screen
+- sin móvil | بلا هاتف | without a phone
+- el banco | المقعد | bench
+- el sobrino | ابن الأخ أو الأخت | nephew
+> Hola, Irene: hoy he pasado el día sin móvil. ¡Está en casa de mi tía! | مرحبًا يا إيريني: اليوم قضيتُ يومي بلا هاتف. هو في بيت خالتي! | Hi, Irene: today I've spent the day without my phone. It's at my aunt's house!
+> Por la mañana he hecho pan con mi madre. | في الصباح خبزتُ مع أمي. | In the morning I've made bread with my mother.
+> Después he paseado por el pueblo y he conocido a una vecina de noventa años. | بعد ذلك تمشّيتُ في القرية وتعرّفتُ على جارة عمرها تسعون سنة. | Then I've walked around the village and met a neighbour who is ninety.
+> Hemos hablado una hora en un banco. ¡Qué historias ha contado! | تكلّمنا ساعة على مقعد. يا لها من قصص حكتها! | We've talked for an hour on a bench. What stories she has told!
+> Mis sobrinos y yo hemos jugado al fútbol. Han ganado ellos, claro. | لعبتُ مع أولاد أختي كرة القدم. فازوا هم طبعًا. | My nephews and I have played football. They won, of course.
+> Ahora son las nueve y todavía no he mirado una pantalla. | الساعة الآن التاسعة ولم أنظر إلى شاشة بعد. | It's nine o'clock now and I still haven't looked at a screen.
+? El móvil de Dana está en casa de su ___. | tía / madre / vecina | النص: en casa de mi tía. | The text: en casa de mi tía.
+? Por la mañana, Dana ha hecho ___. | pan / deporte / la cama | النص: he hecho pan. | The text: he hecho pan.
+? La vecina tiene ___ años. | noventa / setenta / nueve | النص: una vecina de noventa años. | The text: una vecina de noventa años.
+? Dana y la vecina han hablado en ___. | un banco / la playa / la cocina | النص: una hora en un banco. | The text: una hora en un banco.
+? Han ganado el partido ___. | los sobrinos / Dana / las vecinas | النص: Han ganado ellos. | The text: Han ganado ellos.
+? Dana todavía no ha mirado ___. | una pantalla / un libro / el pueblo | النص: todavía no he mirado una pantalla. | The text: todavía no he mirado una pantalla.
+# Contar mi día | أحكي يومي | Telling my day
+rule | نرتّب: por la mañana، después، por la tarde، ahora. | We put things in order: por la mañana, después, por la tarde, ahora.
+rule | للتعجب من شيء: ¡Qué + اسم! ¡Qué historias! ¡Qué sorpresa! | To exclaim: ¡Qué + noun! ¡Qué historias! ¡Qué sorpresa!
+rule | conocer a + شخص: He conocido a Rosa. لا ننسى a. | conocer a + person: He conocido a Rosa. Don't forget a.
+- He pasado un buen día. | قضيتُ يومًا جميلًا. | I've had a good day.
+- He conocido a Rosa. | تعرّفتُ على روسا. | I've met Rosa.
+- ¡Qué historia! | يا لها من قصة! | What a story!
+- claro | طبعًا | of course
+> Por la tarde hemos visitado a los vecinos. | بعد الظهر زرنا الجيران. | In the afternoon we've visited the neighbours.
+> Hoy he olvidado el paraguas en el autobús. | اليوم نسيتُ المظلة في الحافلة. | Today I've left my umbrella on the bus.
+? Hoy he conocido ___ tu hermano. | a / de / con | مع الأشخاص: conocer a. | With people: conocer a.
+? Hemos ___ un buen día en el campo. | pasado / pasear / paso | pasar ← pasado: قضينا يومًا. | pasar → pasado: we've spent a day.
+? He ___ las llaves en casa. ¡Qué pena! | olvidado / olvido / olvidar | he + olvidado. | he + olvidado.
+? ¡___ sorpresa! ¿Cuándo has llegado? | Qué / Cómo / Muy | للتعجب مع اسم: ¡Qué…! | To exclaim with a noun: ¡Qué…!
+? Hoy hemos visitado ___ mi abuela. | a / en / de | مع الأشخاص: visitar a. | With people: visitar a.
+? La vecina ha ___ una historia. | contado / contada / contar | الصيغة لا تتغيّر: contado. | The form never changes: contado.
+
+@lesson Q1 | Repaso: unidad 15 | مراجعة الوحدة 15 | Review: unit 15
+intro | مراجعة الماضي القريب والصيغ الخاصة وya وtodavía no. | Review of the present perfect, special forms, ya and todavía no.
+sum | راجعنا الوحدة 15. التالي: السفر، والماضي الذي انتهى. | Unit 15 reviewed. Next: travel, and the finished past.
+words
+# ¿Qué has hecho hoy? | ماذا فعلت اليوم؟ | What have you done today?
+rule | haber + -ado أو -ido. الكلمة الثانية ثابتة. | haber + -ado or -ido. The second word never changes.
+rule | خاصة: hecho، visto، escrito، puesto، roto، abierto، dicho، vuelto. | Special: hecho, visto, escrito, puesto, roto, abierto, dicho, vuelto.
+- Ya he llegado. | وصلتُ. | I've arrived.
+- ¿Has desayunado? | هل أفطرت؟ | Have you had breakfast?
+- Hemos perdido. | خسرنا. | We've lost.
+- Me he dormido. | غفوتُ. | I've fallen asleep.
+> Hoy no he ido a clase: he estado enferma. | اليوم لم أذهب إلى الدرس: كنتُ مريضة. | I haven't gone to class today: I've been ill.
+> ¿Ya habéis puesto la mesa? – No, todavía no. | هل جهّزتم المائدة؟ – لا، ليس بعد. | Have you set the table yet? – No, not yet.
+? Esta semana nosotros ___ trabajado mucho. | hemos / han / habéis | مع nosotros: hemos. | With nosotros: hemos.
+? Mi equipo ha ___ el partido: ¡dos a uno! | ganado / ganados / ganar | الصيغة ثابتة: ganado. | The form never changes: ganado.
+? ¿Quién ha ___ esto? ¿Tú, Leo? | escrito / escribe / escribir | escribir ← escrito. نحفظها. | escribir → escrito. Learn it by heart.
+? – ¿Ya has visto la película? – No, ___ no. | todavía / ya / siempre | ليس بعد: todavía no. | Not yet: todavía no.
+? Hoy mi hija ___ levantado a las seis. | se ha / ha se / se han | مع ella: se ha. | With ella: se ha.
+? Hemos nadado y tomado el sol en la ___. | playa / broma / fiesta | نسبح ونتشمّس على الشاطئ. | We swim and sunbathe on the beach.
+? ¿Has estado alguna ___ en Petra? | vez / veces / día | العبارة: alguna vez. | The phrase: alguna vez.
+? El niño llora: ha perdido su ___ rojo. | globo / fiesta / baile | أحمر ويطير: el globo. | Red and it flies away: el globo.

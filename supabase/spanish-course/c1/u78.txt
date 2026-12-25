@@ -1,0 +1,212 @@
+@unit 78 | السرد والتخييل | Narration and fiction
+
+@words W1 | صنعة الحكاية | The craft of storytelling
+el monólogo interior | المونولوج الداخلي | interior monologue | El capítulo es un largo monólogo interior. | الفصل كله مونولوج داخلي طويل. | The chapter is one long interior monologue. | 💭
+la elipsis | الحذف الزمني في السرد | ellipsis, gap in the story | Una elipsis nos ahorra veinte años de viaje. | يوفّر علينا الحذف عشرين سنة من السفر. | An ellipsis spares us twenty years of travel. | ⏭️
+la digresión | الاستطراد | digression | Perdona la digresión: vuelvo al tema. | عذرًا على الاستطراد، أعود إلى الموضوع. | Forgive the digression: back to the subject. | 🌀
+el trasfondo | الخلفية الخفية | underlying background | La comedia tiene un trasfondo triste. | للكوميديا خلفية حزينة خفية. | The comedy has a sad undercurrent. | 🖼️
+el giro inesperado | التحوّل المفاجئ | unexpected twist | El giro inesperado llega en la última línea. | يأتي التحوّل المفاجئ في السطر الأخير. | The unexpected twist comes in the last line. | ↩️
+la verosimilitud | قابلية التصديق | plausibility | A la historia le falta verosimilitud. | تنقص القصةَ قابليةُ التصديق. | The story lacks plausibility. | 🎯
+el antihéroe | البطل المضاد | antihero | El protagonista es un antihéroe torpe y tierno. | البطل شخصية مضادة خرقاء ورقيقة. | The main character is a clumsy, tender antihero. | 🧥
+el microrrelato | القصة القصيرة جدًا | flash fiction, micro-story | Un buen microrrelato cabe en una servilleta. | القصة القصيرة جدًا الجيدة تكفيها ورقة منديل. | A good micro-story fits on a napkin. | 📄
+entrelazar | يشابك، ينسج معًا | to interweave | Logra entrelazar tres épocas distintas. | ينجح في نسج ثلاثة أزمنة مختلفة معًا. | She manages to interweave three different periods. | 🪢
+desembocar | ينتهي إلى، يصبّ في | to lead to, to end in | Todo parece desembocar en una traición. | يبدو أن كل شيء ينتهي إلى خيانة. | Everything seems to lead to a betrayal. | 🌊
+trepidante | سريع الإيقاع | fast-paced | El ritmo trepidante no da respiro al lector. | الإيقاع السريع لا يترك للقارئ فرصة ليتنفس. | The breakneck pace gives the reader no rest. | 🏎️
+enrevesado | معقّد ومتشابك | convoluted | Es un argumento enrevesado, lleno de primos. | إنها حبكة معقّدة مليئة بأبناء العم. | It's a convoluted plot, full of cousins. | 🕸️
+* La novela {entrelaza} dos voces de mujer. | تنسج الرواية صوتَي امرأتين. | The novel interweaves two women's voices.
+* La discusión {desembocó} en una larga amistad. | انتهى الجدال إلى صداقة طويلة. | The argument led to a long friendship.
+* Sus {digresiones} son mejores que la historia. | استطراداته أفضل من القصة. | His digressions are better than the story.
+* Publicó cien {microrrelatos} en un solo libro. | نشر مئة قصة قصيرة جدًا في كتاب واحد. | He published a hundred micro-stories in one book.
+* Las instrucciones eran demasiado {enrevesadas}. | كانت التعليمات معقّدة أكثر من اللازم. | The instructions were too convoluted.
+* El final es {trepidante} y triste a la vez. | النهاية سريعة الإيقاع وحزينة معًا. | The ending is fast-paced and sad at once.
+
+@lesson S1 | Analizar un relato | نحلّل قصة | Analysing a story
+intro | التحليل ليس تلخيصًا: لا نقول ماذا يحدث فقط، بل كيف يُحكى ولماذا يؤثّر فينا. | Analysis isn't a summary: we say not only what happens but how it is told and why it works on us.
+sum | كيف: arranca، gira en torno a، dosifica. والتأويل: da a entender que، no es casual que + subjuntivo. | How: arranca, gira en torno a, dosifica. Interpreting: da a entender que, no es casual que + subjunctive.
+# Cómo está contado | كيف تُحكى القصة | How it is told
+rule | البداية من وسط الحدث: El relato arranca en plena huida. | Starting in the middle of things: El relato arranca en plena huida.
+rule | الموضوع: girar en torno a: Todo gira en torno a una carta perdida. | The subject: girar en torno a: Todo gira en torno a una carta perdida.
+rule | الراوي يتحكم في ما نعرفه: El narrador dosifica la información. | The narrator controls what we know: El narrador dosifica la información.
+- arrancar | يبدأ (فجأة) | to open, to get going
+- girar en torno a | يدور حول | to revolve around
+- dosificar la información | يعطي المعلومات بالتدريج | to release information little by little
+- mantener en vilo | يُبقي في ترقّب | to keep in suspense
+- a ojos de | في نظر | in the eyes of
+> La autora nos mantiene en vilo hasta la última página. | تُبقينا الكاتبة في ترقّب حتى الصفحة الأخيرة. | The author keeps us in suspense to the last page.
+> Vemos la guerra a ojos de un niño de seis años. | نرى الحرب بعيني طفل في السادسة. | We see the war through the eyes of a six-year-old.
+? La trama gira ___ torno a un reloj parado. | en / a / de | العبارة: girar en torno a. | The phrase: girar en torno a.
+? El relato ___ en plena tormenta, sin presentar a nadie. | arranca / arrastra / arregla | يبدأ فجأة: arrancar. | It opens abruptly: arrancar.
+? El suspense nos mantuvo en ___ toda la noche. | vilo / hilo / velo | العبارة: mantener en vilo. | The phrase: mantener en vilo.
+? El narrador ___ los datos: da uno en cada capítulo. | dosifica / adivina / olvida | معلومة بعد معلومة: dosificar. | A little at a time: dosificar.
+? A ___ de su hija, el padre era un gigante. | ojos / ojo / oídos | في نظرها: a ojos de. | In her eyes: a ojos de.
+? Resumir es decir qué pasa; analizar, decir ___. | cómo se cuenta / cuánto cuesta / quién lo vende | التحليل يهتم بطريقة السرد. | Analysis looks at the telling.
+# Interpretar sin inventar | نؤوّل ولا نخترع | Interpreting, not inventing
+rule | التلميح: El final da a entender que ella lo sabía. | A hint: El final da a entender que ella lo sabía.
+rule | لا نؤمن بالصدفة في الأدب: No es casual que la casa esté vacía. | In fiction nothing is chance: No es casual que la casa esté vacía.
+rule | قراءة ممكنة: Cabe leer el río como símbolo del tiempo. | One possible reading: Cabe leer el río como símbolo del tiempo.
+- dar a entender | يُلمّح، يوحي بـ | to imply
+- no es casual que | ليس من قبيل الصدفة أن | it is no accident that
+- cabe leer… como | يمكن قراءة… على أنه | it can be read as
+- dejar un cabo suelto | يترك أمرًا بلا حل | to leave a loose end
+- entre líneas | بين السطور | between the lines
+> No es casual que todos los relojes marquen la misma hora. | ليس من قبيل الصدفة أن تشير كل الساعات إلى الوقت نفسه. | It's no accident that all the clocks show the same time.
+> El cuento deja un cabo suelto a propósito. | تترك القصة أمرًا بلا حل عمدًا. | The story leaves a loose end on purpose.
+? No es casual que la niña ___ siempre de rojo. | vista / viste / vestirá | no es casual que + subjuntivo. | no es casual que + subjunctive.
+? Con ese silencio, el autor da a ___ que mienten. | entender / entendido / entienda | العبارة: dar a entender que. | The phrase: dar a entender que.
+? ___ leer el viaje como una huida. | Cabe / Cabo / Caben | يمكن: cabe + مصدر. | It is possible: cabe + infinitive.
+? Nunca sabemos quién escribió la nota: es un ___ suelto. | cabo / cable / lado | أمر بلا حل: un cabo suelto. | Something unsolved: un cabo suelto.
+? Hay que saber leer entre ___. | líneas / letras / hojas | العبارة: leer entre líneas. | The phrase: leer entre líneas.
+? El final da a entender que el viejo ya lo ___. | sabía / supiera / sepa | dar a entender que + indicativo. | dar a entender que + indicative.
+
+@words W2 | الخيال والسينما | Imagination and cinema
+el guion | السيناريو | script, screenplay | Escribió el guion en tres semanas. | كتب السيناريو في ثلاثة أسابيع. | She wrote the script in three weeks. | 📝
+el rodaje | التصوير (السينمائي) | shooting, filming | La lluvia retrasó el rodaje un mes. | أخّر المطر التصوير شهرًا. | The rain delayed filming by a month. | 🎬
+el primer plano | اللقطة القريبة | close-up | Un primer plano de sus manos lo dice todo. | لقطة قريبة ليديه تقول كل شيء. | A close-up of his hands says it all. | 🔍
+el decorado | الديكور (السينمائي) | set, scenery | La calle entera era un decorado de cartón. | كان الشارع كله ديكورًا من الكرتون. | The whole street was a cardboard set. | 🏘️
+el cortometraje | الفيلم القصير | short film | Su primer cortometraje dura nueve minutos. | مدة فيلمه القصير الأول تسع دقائق. | His first short film lasts nine minutes. | 🎞️
+el doblaje | الدبلجة | dubbing | Prefiero los subtítulos al doblaje. | أفضّل الترجمة المكتوبة على الدبلجة. | I prefer subtitles to dubbing. | 🎙️
+la ensoñación | حلم اليقظة | daydream, reverie | El timbre la sacó de su ensoñación. | أخرجها الجرس من حلم اليقظة. | The bell pulled her out of her daydream. | ☁️
+el espejismo | السراب | mirage | El lago que veían era un espejismo. | كانت البحيرة التي رأوها سرابًا. | The lake they saw was a mirage. | 🌵
+ambientar | يجعل أحداث القصة في زمان أو مكان | to set (a story) | Decidió ambientar la película en Petra. | قرّر أن تدور أحداث الفيلم في البتراء. | He decided to set the film in Petra. | 🏜️
+encarnar | يؤدي دور، يجسّد شخصية | to play, to embody | Le propusieron encarnar a un viejo pirata. | عرضوا عليه أن يؤدي دور قرصان عجوز. | They offered him the part of an old pirate. | ⚓
+onírico | شبيه بالحلم | dreamlike | La escena tiene un aire onírico. | في المشهد جو شبيه بالحلم. | The scene has a dreamlike quality. | 🌙
+ficticio | خيالي، غير حقيقي | fictitious | El pueblo es ficticio, pero lo reconocemos. | القرية خيالية لكننا نعرفها. | The village is fictitious, yet we recognise it. | 🗺️
+* La actriz {encarna} a una jueza incorruptible. | تؤدي الممثلة دور قاضية نزيهة. | The actress plays an incorruptible judge.
+* La serie está {ambientada} en los años veinte. | تدور أحداث المسلسل في العشرينيات. | The series is set in the twenties.
+* Todos los personajes son {ficticios}. | كل الشخصيات خيالية. | All the characters are fictitious.
+* El {rodaje} empezó en el desierto. | بدأ التصوير في الصحراء. | Filming began in the desert.
+* Aquella victoria fue solo un {espejismo}. | كان ذلك الفوز مجرد سراب. | That victory was just a mirage.
+* Los {decorados} se construyeron a mano. | بُنيت الديكورات يدويًا. | The sets were built by hand.
+
+@lesson G1 | El estilo indirecto libre | الكلام المنقول الحر | Free indirect speech
+intro | صوت بين الراوي والشخصية: لا قال ولا أن، ومع ذلك نسمع الشخصية تفكّر داخل جملة الراوي. | A voice halfway between narrator and character: no “he said that”, yet we hear the character thinking inside the narrator's sentence.
+sum | لا فعل قول ولا que، الأزمنة تتراجع إلى الماضي، والتعجب والسؤال وmañana تبقى كما هي. | No verb of saying, no que; tenses shift back, while exclamations, questions and mañana stay as they are.
+# Reconocer la voz | نتعرّف إلى الصوت | Recognising the voice
+rule | مباشر: Pensó: «No iré». غير مباشر: Pensó que no iría. حر: No iría. ¡Ni loco! | Direct: Pensó: «No iré». Indirect: Pensó que no iría. Free: No iría. ¡Ni loco!
+rule | العلامات: لا que، وأسئلة وتعجب، وكلمات الشخصية نفسها. | The signs: no que, questions and exclamations, the character's own words.
+rule | نفهم من السياق أن الرأي للشخصية لا للراوي: ¡Qué hombre tan pesado! | Context tells us the opinion is the character's, not the narrator's: ¡Qué hombre tan pesado!
+- ¡Ni loco! | مستحيل، لست مجنونًا! | No way!
+- ¿Y si…? | وماذا لو…؟ | What if…?
+- al fin y al cabo | في نهاية الأمر | after all
+- ¿Qué iba a hacer? | ماذا كان بوسعه أن يفعل؟ | What was he to do?
+> Marta colgó. ¡Otra vez con lo mismo! ¿Es que no se cansaba? | أغلقت مارتا الخط. الموضوع نفسه من جديد! ألا يتعب؟ | Marta hung up. That again! Did he never get tired of it?
+> Miró el sobre. No lo abriría. Al fin y al cabo, ya sabía la respuesta. | نظر إلى الظرف. لن يفتحه. فهو يعرف الجواب في نهاية الأمر. | He looked at the envelope. He wouldn't open it. After all, he knew the answer.
+? «Salió a la calle. ¡Qué frío hacía, por Dios!» La exclamación es ___. | del personaje / del lector / de un vecino | نسمع شعور الشخصية داخل السرد. | We hear the character's feeling inside the narration.
+? ¿Cuál es estilo indirecto libre? «___». | No iría. ¡Ni loco! / Pensó que no iría. / Pensó: «No iré». | بلا pensó وبلا que. | With neither pensó nor que.
+? En el estilo indirecto libre no aparece ___. | un verbo como «dijo que» / ningún verbo / ninguna pregunta | يغيب فعل القول. | The verb of saying is missing.
+? Ana leyó la nota. ¿Y si ___ una trampa? No contestó. | era / sea / ser | السؤال داخل السرد الماضي: era. | A question inside past narration: era.
+? «Pensó que era tarde» es estilo ___. | indirecto / directo / indirecto libre | فيه pensó que. | It has pensó que.
+? «El jefe entró. ¡Menudo sabio!» La ironía es ___. | de un personaje / del propio jefe / de nadie | رأي الشخصية في المدير. | It is a character's view of the boss.
+# Transformar la frase | نحوّل الجملة | Transforming the sentence
+rule | الأزمنة: presente ← imperfecto، futuro ← condicional، perfecto ← pluscuamperfecto. | Tenses: presente → imperfecto, futuro → condicional, perfecto → pluscuamperfecto.
+rule | الضمائر إلى الغائب: «Estoy harto» ← Estaba harto. | Pronouns move to the third person: «Estoy harto» → Estaba harto.
+rule | قد تبقى mañana وaquí وahora: Mañana empezaría de nuevo. | Mañana, aquí and ahora may stay: Mañana empezaría de nuevo.
+= «Volveré» → Volvería. | futuro → condicional | futuro → condicional
+= «Lo he perdido» → Lo había perdido. | perfecto → pluscuamperfecto | perfecto → pluscuamperfecto
+- mañana sería otro día | غدًا يوم آخر | tomorrow would be another day
+- ahora lo entendía | الآن فهم | now he understood
+- ¿quién se creía que era? | من يظن نفسه؟ | who did he think he was?
+> «Mañana hablaré con ella» → Mañana hablaría con ella. | «غدًا سأتكلم معها» ← غدًا سيتكلم معها. | “Tomorrow I'll talk to her” → Tomorrow he would talk to her.
+> Había perdido las llaves. ¡Precisamente hoy! | لقد أضاع المفاتيح. اليوم بالذات! | He'd lost his keys. Today of all days!
+? «¡Nunca lo sabrán!» → Cerró la puerta. ¡Nunca lo ___! | sabrían / sabrán / sepan | futuro ← condicional. | futuro → condicional.
+? «Estoy harta de esperar» → Miró el reloj. ___ harta de esperar. | Estaba / Estoy / Esté | presente ← imperfecto. | presente → imperfecto.
+? «¿He cerrado el gas?» → Se detuvo. ¿ ___ cerrado el gas? | Había / He / Haya | perfecto ← pluscuamperfecto. | perfecto → pluscuamperfecto.
+? «Mi hermano tiene razón» → Suspiró. ___ hermano tenía razón. | Su / Mi / Tu | الضمير إلى الغائب: su. | The possessive moves to the third person: su.
+? «Mañana será otro día» → Apagó la luz. Mañana ___ otro día. | sería / será / fuera | mañana تبقى، والفعل condicional. | mañana stays; the verb turns conditional.
+? «¿Quién se cree que es?» → Lo vio pasar. ¿Quién se ___ que era? | creía / cree / creyera | presente ← imperfecto. | presente → imperfecto.
+
+@lesson G2 | Cohesión: sustituir y omitir | تماسك النص: الاستبدال والحذف | Cohesion: replacing and omitting
+intro | النص المتماسك لا يكرّر الاسم في كل جملة ولا يضيّع القارئ. نستبدل بذكاء ونحذف ما يُفهم. | A cohesive text neither repeats the noun every time nor loses the reader. We replace with care and leave out what is understood.
+sum | نستبدل بـ ello وtal cosa وel animal، ونحذف الفعل بفاصلة: Ana pidió té; Omar, café. | Replace with ello, tal cosa, el animal. Leave out the verb with a comma: Ana pidió té; Omar, café.
+# Sustituir | الاستبدال | Replacing
+rule | كلمة أعمّ بدل التكرار: Vio un gato. El animal temblaba. | A more general word avoids repetition: Vio un gato. El animal temblaba.
+rule | ello يلخّص فكرة كاملة بعد حرف جر: Mintió, y por ello lo echaron. | ello sums up a whole idea after a preposition: Mintió, y por ello lo echaron.
+rule | este = الأقرب ذكرًا، وaquel = الأبعد: Vinieron Ana y Eva; esta, tarde. | este = the last one mentioned, aquel = the earlier one: Vinieron Ana y Eva; esta, tarde.
+- por ello | لذلك | for that reason
+- tal cosa | شيء كهذا | such a thing
+- el mismo, la misma | هو نفسه، هي نفسها | the same one
+- el primero… el segundo | الأول… الثاني | the former… the latter
+- hacerlo | يفعل ذلك | to do so
+> Prometió escribir, pero nunca lo hizo. | وعد بأن يكتب لكنه لم يفعل قط. | He promised to write but never did.
+> Yo jamás he dicho tal cosa. | لم أقل شيئًا كهذا قط. | I have never said such a thing.
+? Trajo una guitarra vieja. El ___ había sido de su abuelo. | instrumento / animal / edificio | كلمة أعمّ: el instrumento. | A more general word: el instrumento.
+? Llegó sin invitación y, a pesar de ___, lo trataron bien. | ello / él / la | يلخّص الفكرة كلها: ello. | It sums up the whole idea: ello.
+? Quise llamarte, pero no ___ hice por miedo a despertarte. | lo / la / le | يحلّ محل llamarte: lo hice. | It stands for llamarte: lo hice.
+? Tengo un hijo y una hija; ___ es médica; aquel, músico. | esta / este / esto | الأقرب ذكرًا una hija: esta. | The last mentioned is una hija: esta.
+? ¿Que yo le grité? Jamás haría ___ cosa. | tal / cual / tan | شيء كهذا: tal cosa. | Such a thing: tal cosa.
+? Compró dos novelas: la primera es triste; la ___, divertida. | segunda / segundo / dos | الأولى… الثانية. | The first… the second.
+# Omitir | الحذف | Leaving out
+rule | نحذف الفعل المكرّر ونضع فاصلة مكانه: Omar estudia Derecho; su hermana, Física. | Drop a repeated verb and put a comma in its place: Omar estudia Derecho; su hermana, Física.
+rule | نحذف الاسم ونُبقي الأداة: la casa de Ana y la de Omar. | Drop the noun and keep the article: la casa de Ana y la de Omar.
+rule | نكتفي بـ sí أو no أو también: Ella lo sabía; yo, no. | sí, no or también is enough: Ella lo sabía; yo, no.
+- la de Omar | التي لعمر | Omar's (one)
+- los que llegaron | الذين وصلوا | those who arrived
+- yo, no | أما أنا فلا | I don't / I didn't
+- ella también | هي أيضًا | so does she
+> Unos cantaban; otros, en cambio, lloraban. | كان بعضهم يغني، أما آخرون فكانوا يبكون. | Some were singing; others, however, were crying.
+> Mi maleta es la roja, no la de ruedas. | حقيبتي هي الحمراء، لا ذات العجلات. | My case is the red one, not the one with wheels.
+? Yo pedí arroz; ella, ___. | pescado / pidió / pidiendo | الفاصلة مكان pidió، فيبقى المفعول وحده. | The comma stands for pidió; only the object is left.
+? Prefiero los cuentos de Rulfo a ___ de ese autor. | los / les / lo | نحذف cuentos ونُبقي الأداة. | Drop cuentos, keep the article.
+? A Samir no le gustó el final; a mí, ___. | sí / si / así | نكتفي بـ sí، وعليها نبرة. | sí is enough, with an accent.
+? La versión de Nora y ___ de su hermano no coinciden. | la / el / lo | versión مؤنث: la de. | versión is feminine: la de.
+? ___ que llegaron tarde se sentaron en el suelo. | Los / Ellos / Les | الاسم محذوف: los que. | The noun is dropped: los que.
+? Omar no vino, y su primo ___. | tampoco / también / siempre | بعد النفي: tampoco. | After a negative: tampoco.
+
+@lesson R1 | Entre el cuarto y el quinto | بين الرابع والخامس | Between the fourth and the fifth
+intro | قصة قصيرة مكتوبة بالكلام المنقول الحر: رجل ذاهب إلى مقابلة عمل، ومصعد يتوقّف. | A micro-story in free indirect speech: a man on his way to a job interview, and a lift that stops.
+sum | قرأنا قصة نسمع فيها أفكار البطل بلا فعل قول، ثم تفاجئنا الجملة الأخيرة. | We read a story where we hear the hero's thoughts with no verb of saying, until the last line surprises us.
+# El ascensor | المصعد | The lift
+rule | ميّز بين ما يحدث (indefinido) وما يفكّر فيه توماس (imperfecto، condicional، ¿?). | Tell events (indefinido) from Tomás's thoughts (imperfecto, condicional, ¿?).
+- el ascensor | المصعد | lift
+- el interfono | جهاز الاتصال الداخلي | intercom
+- atascado | عالق | stuck
+- sudar | يتعرّق | to sweat
+> El ascensor se paró entre el cuarto y el quinto. Perfecto. Precisamente hoy. | توقّف المصعد بين الرابع والخامس. رائع. اليوم بالذات. | The lift stopped between the fourth and the fifth. Perfect. Today of all days.
+> Tomás miró el reloj: las nueve menos cinco. Pensarían que era un informal. | نظر توماس إلى الساعة: التاسعة إلا خمس دقائق. سيظنون أنه غير ملتزم. | Tomás looked at his watch: five to nine. They'd think he was unreliable.
+> ¿Y si gritaba? No, qué ridículo. Un ingeniero no grita en los ascensores. | وماذا لو صرخ؟ لا، يا للسخافة. المهندس لا يصرخ في المصاعد. | What if he shouted? No, how ridiculous. Engineers don't shout in lifts.
+> Apretó el botón rojo. «¿Sí?», dijo una voz de mujer, tranquila, casi divertida. | ضغط الزر الأحمر. قال صوت امرأة هادئ يكاد يكون مرحًا: «نعم؟» | He pressed the red button. “Yes?” said a woman's voice, calm, almost amused.
+> Hablaron veinte minutos: del miedo, de sus fallos, de un puente que se le resistió. | تكلما عشرين دقيقة: عن الخوف، وعن أخطائه، وعن جسر استعصى عليه. | They talked for twenty minutes: of fear, his mistakes, a bridge that beat him.
+> Cuando se abrió la puerta, la voz añadió: «Suba sin prisa. La entrevista ya está hecha». | حين فُتح الباب أضاف الصوت: «اصعد على مهلك. لقد انتهت المقابلة». | When the door opened, the voice added: “No need to hurry. The interview is over.”
+? «Perfecto. Precisamente hoy» es un pensamiento ___. | irónico de Tomás / sincero del narrador / de la mujer | سخرية توماس داخل السرد. | Tomás's irony inside the narration.
+? Tomás no grita porque ___. | le parece ridículo / nadie lo oiría / no tiene voz | يفكّر: qué ridículo. | He thinks: qué ridículo.
+? «Pensarían que era un informal» expresa ___. | un temor de Tomás / un hecho seguro / una orden | condicional لأفكاره. | The conditional carries his thought.
+? La mujer del interfono era ___. | quien lo entrevistaba / una vecina / la técnica del ascensor | قالت إن المقابلة انتهت. | She says the interview is over.
+? Durante la conversación, Tomás habló ___. | con sinceridad / con arrogancia / de los vecinos | تكلم عن الخوف وعن أخطائه. | He talked about fear and his mistakes.
+? El giro final hace que ___. | releamos la conversación / olvidemos el ascensor / dudemos de la hora | نفهم أن الحديث كان المقابلة. | We realise the chat was the interview.
+# Contar en poco espacio | نحكي في مساحة صغيرة | Telling it in a small space
+rule | جملة بلا فعل تعطي إيقاع الفكرة: Perfecto. Precisamente hoy. | A verbless sentence has the rhythm of thought: Perfecto. Precisamente hoy.
+rule | resistírsele a uno = يستعصي عليه: Se me resiste la química. | resistírsele a uno = to defeat, to elude: Se me resiste la química.
+- precisamente hoy | اليوم بالذات | today of all days
+- se me resiste | يستعصي عليّ | it defeats me
+- romper el hielo | يكسر الجليد | to break the ice
+- a bocajarro | مباشرة وبلا تمهيد | point-blank
+> Las matemáticas siempre se me han resistido. | لطالما استعصت عليّ الرياضيات. | Maths has always defeated me.
+> Me lo preguntó a bocajarro: «¿Eres feliz?». | سألني بلا تمهيد: «هل أنت سعيد؟» | He asked me point-blank: “Are you happy?”
+? A Tomás se ___ resistió un puente. | le / lo / les | resistírsele a uno: se le resistió. | resistírsele a uno: se le resistió.
+? Contó una anécdota para romper el ___. | hielo / vidrio / hueso | العبارة: romper el hielo. | The phrase: romper el hielo.
+? Me lo soltó a ___, sin saludar siquiera. | bocajarro / bocadillo / bocanada | بلا تمهيد: a bocajarro. | With no warning: a bocajarro.
+? ¿Se avería ___ hoy, el día de la entrevista? | precisamente / previamente / prácticamente | اليوم بالذات: precisamente hoy. | Today of all days: precisamente hoy.
+? Los verbos irregulares se me ___. | resisten / resiste / resisto | الفاعل los verbos: جمع. | The subject is los verbos: plural.
+? «Silencio. Nada. Un paso.» Son frases ___. | sin verbo / en futuro / de relativo | جمل اسمية سريعة. | Quick, verbless sentences.
+
+@lesson Q1 | Repaso: unidad 78 | مراجعة الوحدة 78 | Review: unit 78
+intro | مراجعة كلمات السرد والسينما، والكلام المنقول الحر، وتماسك النص. | A review of narration and cinema words, free indirect speech and cohesion.
+sum | راجعنا الوحدة 78. التالي: المناظرة الكبرى، والرد على الحجج، والتنقيط. | Unit 78 reviewed. Next: the big debate, answering arguments, and punctuation.
+words
+# Fundido en negro | تتلاشى الصورة | Fade to black
+rule | منقول حر: لا «dijo que»، والأزمنة ماضية، والتعجب باقٍ. | Free indirect speech: no «dijo que», past tenses, exclamations kept.
+rule | نستبدل (ello، tal cosa) ونحذف (la de، yo no) كي لا نكرّر. | Replace (ello, tal cosa) and leave out (la de, yo no) to avoid repeating.
+- érase una vez | كان يا ما كان | once upon a time
+- de película | رائع كأنه في فيلم | like something out of a film
+- montarse una película | ينسج أوهامًا | to imagine things
+- colorín, colorado | توتة توتة خلصت الحتوتة | and that's the end of the story
+> No te montes películas: solo llega tarde. | لا تنسج أوهامًا، إنه متأخر فحسب. | Don't go imagining things: he's just late.
+> Y colorín, colorado, este cuento se ha acabado. | وتوتة توتة خلصت الحتوتة. | And that's the end of the story.
+? «¡No volveré!» → Cogió el abrigo. ¡No ___! | volvería / volverá / vuelva | futuro ← condicional. | futuro → condicional.
+? Mis padres viven en Irbid; mis tíos, ___ Zarqa. | en / viven / a | الفاصلة مكان viven، ويبقى حرف الجر en. | The comma stands for viven; the preposition en stays.
+? Todo ___ en torno a una herencia. | gira / vuelve / regresa | يدور حول: girar en torno a. | To revolve around: girar en torno a.
+? Era imposible, y a pesar de ___ lo intentó. | ello / él / la | يلخّص الفكرة: ello. | It sums up the idea: ello.
+? Un ___ de los ojos llenó la pantalla. | primer plano / doblaje / guion | اللقطة القريبة: el primer plano. | A close-up: el primer plano.
+? No es casual que la última escena ___ de noche. | ocurra / ocurre / ocurrirá | no es casual que + subjuntivo. | no es casual que + subjunctive.
+? Omite diez años de la historia: es una ___. | elipsis / digresión / ensoñación | حذف زمني: la elipsis. | A gap in time: la elipsis.
+? El agua que creyó ver en el desierto era un ___. | espejismo / decorado / doblaje | السراب: el espejismo. | A mirage: el espejismo.

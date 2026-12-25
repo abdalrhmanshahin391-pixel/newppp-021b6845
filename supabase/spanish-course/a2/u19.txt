@@ -1,0 +1,215 @@
+@unit 19 | الطفولة والذكريات | Childhood and memories
+
+@words W1 | المدرسة والطفولة | School and childhood
+la infancia | الطفولة | childhood | Mi infancia fue muy feliz. | كانت طفولتي سعيدة جدًا. | My childhood was very happy. | 🧒
+el colegio | المدرسة (للأطفال) | school (for children) | Mi colegio estaba cerca de casa. | كانت مدرستي قريبة من البيت. | My school was near home. | 🏫
+la guardería | الحضانة | nursery, day care | Mi hermana va a la guardería. | أختي تذهب إلى الحضانة. | My sister goes to nursery. | 🍼
+la maestra | معلّمة المدرسة الابتدائية | primary school teacher | La maestra era muy simpática. | كانت المعلّمة لطيفة جدًا. | The teacher was very nice. | 👩‍🏫
+el recreo | الفرصة، الاستراحة في المدرسة | break, playtime | Jugamos al fútbol en el recreo. | نلعب كرة القدم في الفرصة. | We play football at break time. | ⚽
+el uniforme | الزي المدرسي | uniform | El uniforme es azul y blanco. | الزي المدرسي أزرق وأبيض. | The uniform is blue and white. | 👔
+los deberes | الواجبات المدرسية | homework | Hago los deberes por la tarde. | أعمل الواجبات بعد الظهر. | I do my homework in the afternoon. | 📝
+el cuento | القصة، الحكاية | story, tale | Mi abuela me lee un cuento. | جدتي تقرأ لي قصة. | My grandmother reads me a story. | 📖
+castigar | يعاقب | to punish | No quiero castigar a los niños. | لا أريد أن أعاقب الأولاد. | I don't want to punish the children. | 😠
+portarse bien | يتصرف بأدب | to behave well | Hay que portarse bien en clase. | يجب التصرف بأدب في الصف. | You have to behave well in class. | 😇
+travieso | مشاغب، شقي | naughty, mischievous | Mi primo Leo es muy travieso. | ابن عمي ليو مشاغب جدًا. | My cousin Leo is very naughty. | 😈
+tímido | خجول | shy | Zaid es un niño tímido. | زيد ولد خجول. | Zaid is a shy boy. | 🙈
+* Los niños salen al {recreo} a las once. | يخرج الأولاد إلى الفرصة في الحادية عشرة. | The children go out for break at eleven.
+* ¿Ya has hecho los {deberes}? | هل عملت واجباتك؟ | Have you done your homework yet?
+* Mi hermana pequeña es muy {tímida}. | أختي الصغيرة خجولة جدًا. | My little sister is very shy.
+* Hoy los niños se han {portado} muy bien. | تصرّف الأولاد اليوم بأدب كبير. | The children have behaved very well today.
+* La maestra ha {castigado} a dos niños. | عاقبت المعلّمة ولدين. | The teacher has punished two children.
+* En mi {colegio} no llevamos uniforme. | في مدرستي لا نلبس زيًا مدرسيًا. | At my school we don't wear a uniform.
+
+@lesson S1 | De pequeño… | عندما كنت صغيرًا… | When I was little…
+intro | نحكي عن طفولتنا بجمل جاهزة: أين كنا نعيش، وكيف كنا، وماذا كنا نحب. القاعدة تأتي في الدرس التالي. | We talk about our childhood with ready-made sentences: where we lived, what we were like, what we loved. The rule comes in the next lesson.
+sum | نبدأ بـ De pequeño أو De pequeña، ثم: vivía en…، tenía…، me gustaba… | We start with De pequeño or De pequeña, then: vivía en…, tenía…, me gustaba…
+# ¿Cómo eras de pequeño? | كيف كنت وأنت صغير؟ | What were you like as a child?
+rule | De pequeño (يقولها رجل)، De pequeña (تقولها امرأة) = عندما كنت صغيرًا. | De pequeño (a man), De pequeña (a woman) = when I was little.
+rule | المعنى نفسه: De niño، De niña، Cuando era pequeño. | The same meaning: De niño, De niña, Cuando era pequeño.
+rule | نصف أنفسنا بـ era: Era tímido. ونسأل بـ eras: ¿Cómo eras? | We describe ourselves with era: Era tímido. We ask with eras: ¿Cómo eras?
+- De pequeña, era muy tímida. | كنت خجولة جدًا وأنا صغيرة. | As a child, I was very shy.
+- Cuando era niño… | عندما كنت طفلًا… | When I was a child…
+- ¿Cómo eras tú? | كيف كنت أنت؟ | What were you like?
+- Vivía en un pueblo. | كنت أعيش في قرية. | I lived in a village.
+- Tenía un perro. | كان عندي كلب. | I had a dog.
+> De pequeño, Omar era muy travieso. | كان عمر مشاغبًا جدًا وهو صغير. | As a child, Omar was very naughty.
+> Cuando era niña, vivía con mis abuelos. | عندما كنت طفلة كنت أعيش مع جدّي وجدتي. | When I was a girl, I lived with my grandparents.
+? Soy Sara. De ___, vivía en Irbid. | pequeña / pequeño / pequeñas | سارة امرأة: De pequeña. | Sara is a woman: De pequeña.
+? Soy Omar. De ___, tenía una bicicleta roja. | niño / niña / niñas | عمر رجل: De niño. | Omar is a man: De niño.
+? Cuando ___ pequeño, vivía en Aqaba. | era / soy / eres | Cuando era pequeño = عندما كنت صغيرًا. | Cuando era pequeño = when I was little.
+? ¿Cómo ___ tú de pequeña? | eras / era / son | مع tú: eras. | With tú: eras.
+? De pequeña, ___ un gato blanco. | tenía / tener / tienes | Tenía un gato = كان عندي قط. | Tenía un gato = I had a cat.
+? De niño, yo ___ en un pueblo pequeño. | vivía / vives / vivir | Vivía en = كنت أعيش في. | Vivía en = I lived in.
+# Me gustaba, no me gustaba | كنت أحب ولا أحب | I used to like, I didn't like
+rule | Me gusta في الماضي: Me gustaba el recreo. ومع الجمع: Me gustaban los cuentos. | Me gusta in the past: Me gustaba el recreo. With a plural: Me gustaban los cuentos.
+rule | Antes = في الماضي، Ahora = الآن: Antes no me gustaba leer. Ahora sí. | Antes = before, Ahora = now: Antes no me gustaba leer. Ahora sí.
+- Me gustaba dibujar. | كنت أحب الرسم. | I used to like drawing.
+- Me gustaban los animales. | كنت أحب الحيوانات. | I used to like animals.
+- ¿Qué te gustaba? | ماذا كنت تحب؟ | What did you use to like?
+- Antes no, ahora sí. | في الماضي لا، والآن نعم. | Not before, but now I do.
+- Me daba miedo el agua. | كنت أخاف من الماء. | I was afraid of water.
+> Me gustaba mucho el recreo, pero no me gustaban los deberes. | كنت أحب الفرصة كثيرًا لكنني لم أكن أحب الواجبات. | I really liked break time, but I didn't like homework.
+> Antes me gustaba el té con mucho azúcar. Ahora no. | كنت أحب الشاي بسكر كثير. الآن لا. | I used to like tea with a lot of sugar. Not now.
+? De pequeña, me ___ los cuentos de mi abuela. | gustaban / gustaba / gusta | los cuentos جمع: gustaban. | los cuentos is plural: gustaban.
+? De niño, me ___ el recreo. | gustaba / gustaban / gustan | el recreo مفرد: gustaba. | el recreo is singular: gustaba.
+? ¿Qué te ___ hacer de pequeño? | gustaba / gustaban / gustas | قبل المصدر: gustaba. | Before an infinitive: gustaba.
+? ___ no me gustaba el café, pero ahora sí. | Antes / Mañana / Ahora | Antes = في الماضي، عكس ahora. | Antes = before, the opposite of ahora.
+? De pequeño, me daba ___ el perro del vecino. | miedo / cuento / recreo | Me daba miedo = كنت أخاف. | Me daba miedo = I was afraid of.
+? Antes no me gustaba nadar, pero ___ nado todos los días. | ahora / antes / ayer | المضارع nado مع ahora. | The present nado goes with ahora.
+
+@words W2 | الألعاب والذكريات | Toys and memories
+el juguete | اللعبة (التي نلعب بها) | toy | Este juguete es de mi hijo. | هذه اللعبة لابني. | This toy is my son's. | 🧸
+la muñeca | الدمية | doll | La muñeca tiene un vestido rojo. | للدمية فستان أحمر. | The doll has a red dress. | 🪆
+la pelota | الكرة | ball | ¿Dónde está mi pelota? | أين كرتي؟ | Where's my ball? | 🏐
+la cometa | الطائرة الورقية | kite | La cometa vuela muy alto. | الطائرة الورقية تطير عاليًا جدًا. | The kite flies very high. | 🪁
+el columpio | الأرجوحة | swing | Hay un columpio en el parque. | في الحديقة أرجوحة. | There's a swing in the park. | 🛝
+el escondite | لعبة الغميضة | hide-and-seek | ¿Jugamos al escondite? | هل نلعب الغميضة؟ | Shall we play hide-and-seek? | 🫣
+el caramelo | حبّة الحلوى، السكرة | sweet, candy | Mi abuelo me da un caramelo. | جدّي يعطيني حبّة حلوى. | My grandfather gives me a sweet. | 🍬
+los dibujos animados | الرسوم المتحركة | cartoons | Los niños ven dibujos animados. | الأولاد يشاهدون الرسوم المتحركة. | The children are watching cartoons. | 📺
+la canica | الكرة الزجاجية الصغيرة، الجلّة | marble (glass ball) | He perdido una canica verde. | أضعت كرة زجاجية خضراء. | I've lost a green marble. | 🔮
+el álbum | ألبوم الصور | album | El álbum tiene fotos antiguas. | في الألبوم صور قديمة. | The album has old photos. | 📔
+recordar | يتذكّر | to remember | No puedo recordar su nombre. | لا أستطيع أن أتذكّر اسمه. | I can't remember his name. | 🧠
+crecer | يكبر، ينمو | to grow (up) | Los niños comen bien para crecer. | يأكل الأولاد جيدًا لكي يكبروا. | Children eat well to grow. | 🌱
+* Antes jugábamos con una {pelota} vieja. | كنا نلعب بكرة قديمة. | We used to play with an old ball.
+* ¿{Recuerdas} a nuestra primera maestra? | هل تتذكّر معلّمتنا الأولى؟ | Do you remember our first teacher?
+* Tengo buenos {recuerdos} de mi infancia. | عندي ذكريات جميلة من طفولتي. | I have good memories of my childhood.
+* Mi padre {creció} en un pueblo pequeño. | كبر أبي في قرية صغيرة. | My father grew up in a small village.
+* Los {juguetes} están en una caja grande. | الألعاب في صندوق كبير. | The toys are in a big box.
+* Mi hermano rompió mi {cometa} azul. | كسر أخي طائرتي الورقية الزرقاء. | My brother broke my blue kite.
+
+@lesson G1 | El imperfecto | الماضي المستمر | The imperfect
+intro | hablaba تعني «كنت أتكلم». نستعمل هذا الماضي للعادات القديمة ولوصف الناس والأماكن. | hablaba means “I used to speak” or “I was speaking”. We use this past for old habits and to describe people and places.
+sum | -ar ← hablaba. أما -er و-ir ← comía، vivía. ثلاثة أفعال شاذة فقط: era، iba، veía. | -ar → hablaba. -er and -ir → comía, vivía. Only three irregular verbs: era, iba, veía.
+# Hablaba, comía, vivía | كنت أتكلم، آكل، أعيش | I used to speak, eat, live
+rule | أفعال -ar: hablaba، hablabas، hablaba، hablábamos، hablabais، hablaban. | -ar verbs: hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban.
+rule | أفعال -er و-ir لها النهايات نفسها: comía، comías، comía، comíamos، comíais، comían. | -er and -ir verbs share the endings: comía, comías, comía, comíamos, comíais, comían.
+rule | صيغة yo مثل صيغة él: yo vivía، él vivía. والنبرة على í دائمًا. | The yo form is the same as the él form: yo vivía, él vivía. The í always has an accent.
+- yo jugaba | كنت ألعب | I used to play
+- tú estudiabas | كنت تدرس | you used to study
+- ella leía | كانت تقرأ | she used to read
+- nosotros cenábamos | كنا نتعشى | we used to have dinner
+- vosotros vivíais | كنتم تعيشون | you all used to live
+- ellos dormían | كانوا ينامون | they used to sleep
+> Todos los días jugábamos al escondite en la calle. | كنا نلعب الغميضة في الشارع كل يوم. | Every day we used to play hide-and-seek in the street.
+> Mi abuela hacía pan los viernes. | كانت جدتي تخبز الخبز أيام الجمعة. | My grandmother used to make bread on Fridays.
+? De niños, mis hermanos y yo ___ en el parque. | jugábamos / jugaban / jugabais | mis hermanos y yo = nosotros: -ábamos. | mis hermanos y yo = nosotros: -ábamos.
+? De pequeña, Lina ___ muchos cuentos. | leía / leían / leíamos | مع ella: leía. | With ella: leía.
+? Antes, tú ___ en un hospital, ¿no? | trabajabas / trabajaba / trabajaban | مع tú: -abas. | With tú: -abas.
+? Mis abuelos ___ en una casa con jardín. | vivían / vivía / vivíais | مع ellos: vivían. | With ellos: vivían.
+? Vosotros ___ mucho chocolate de pequeños. | comíais / comían / comíamos | مع vosotros: -íais. | With vosotros: -íais.
+? De niño, yo ___ dibujos animados los sábados y no salía de casa. | miraba / mirabas / mirábamos | مع yo: -aba. | With yo: -aba.
+# Era, iba, veía | كنت، كنت أذهب، كنت أرى | I was, I used to go, I used to see
+rule | ser: era، eras، era، éramos، erais، eran. | ser: era, eras, era, éramos, erais, eran.
+rule | ir: iba، ibas، iba، íbamos، ibais، iban. ver: veía، veías، veía… | ir: iba, ibas, iba, íbamos, ibais, iban. ver: veía, veías, veía…
+rule | hay في الماضي: había، للمفرد وللجمع: Había un árbol. Había dos árboles. | hay in the past: había, for one or many: Había un árbol. Había dos árboles.
+- éramos amigos | كنا أصدقاء | we were friends
+- íbamos a pie | كنا نذهب مشيًا | we used to go on foot
+- veían la tele | كانوا يشاهدون التلفاز | they used to watch TV
+- había un columpio | كانت هناك أرجوحة | there was a swing
+- hacía calor | كان الجو حارًا | it was hot
+> Mi colegio era pequeño y tenía un patio con árboles. | كانت مدرستي صغيرة وكان فيها ساحة وأشجار. | My school was small and had a playground with trees.
+> Antes no había móviles y nos veíamos en la plaza. | لم تكن هناك هواتف محمولة وكنا نلتقي في الساحة. | There were no mobiles then and we used to meet in the square.
+? De pequeños, Omar y yo ___ muy traviesos. | éramos / eran / erais | مع nosotros: éramos. | With nosotros: éramos.
+? Los veranos yo siempre ___ a la playa con mis padres, y me encantaba. | iba / iban / ibas | الكلام عن yo: iba. | It's about yo: iba.
+? Antes ___ muchos árboles en esta calle. | había / habían / eran | بمعنى «يوجد»: había دائمًا بالمفرد. | For “there were”: always había, singular.
+? Mi primera maestra ___ alta y simpática. | era / iba / eran | للوصف بـ ser: era. | To describe with ser: era.
+? ¿Tú ___ al colegio en autobús? | ibas / iba / eras | ir مع tú: ibas. | ir with tú: ibas.
+? Por la tarde, los niños ___ dibujos animados en la tele. | veían / veía / iban | ver مع ellos: veían. | ver with ellos: veían.
+
+@lesson G2 | ¿Imperfecto o indefinido? | الوصف أم الحدث؟ | Imperfect or indefinido?
+intro | عندنا الآن ماضيان: jugaba (كنت ألعب) وjugué (لعبتُ). الأول للصورة والعادة، والثاني لما حدث وانتهى. | We now have two pasts: jugaba (I used to play) and jugué (I played). The first is for the picture and habits, the second for what happened.
+sum | العادة والوصف: imperfecto. الحدث الواحد: indefinido. Dormía cuando sonó el teléfono. | Habits and descriptions: imperfecto. A single event: indefinido. Dormía cuando sonó el teléfono.
+# Siempre jugaba. Un día gané. | عادة أم مرة واحدة؟ | A habit or just once?
+rule | العادة القديمة: imperfecto مع siempre، todos los días، antes: Siempre jugaba aquí. | An old habit: imperfecto with siempre, todos los días, antes: Siempre jugaba aquí.
+rule | حدث مرة واحدة: indefinido مع ayer، un día، el lunes: Un día gané. | Something that happened once: indefinido with ayer, un día, el lunes: Un día gané.
+rule | العمر والساعة في الماضي: imperfecto دائمًا: Tenía seis años. Eran las dos. | Age and clock time in the past: always imperfecto: Tenía seis años. Eran las dos.
+- Antes vivía en Zarqa. | كنت أعيش في الزرقاء. | I used to live in Zarqa.
+- En 2020 viajé a Málaga. | سافرت إلى مالقة عام 2020. | In 2020 I travelled to Málaga.
+- Tenía diez años. | كان عمري عشر سنوات. | I was ten years old.
+- Eran las ocho. | كانت الساعة الثامنة. | It was eight o'clock.
+- Un día perdí la pelota. | يومًا ما أضعت الكرة. | One day I lost the ball.
+> De pequeño comía en casa de mi abuela todos los viernes. | كنت آكل عند جدتي كل جمعة وأنا صغير. | As a child I used to eat at my grandmother's every Friday.
+> Ayer comí con mi abuela en un restaurante. | أمس أكلت مع جدتي في مطعم. | Yesterday I ate with my grandmother in a restaurant.
+? Ayer ___ con Marta en el parque. | jugué / jugaba / juego | ayer وحدث انتهى: jugué. | ayer and a finished event: jugué.
+? Cuando ___ seis años, empecé el colegio. | tenía / tuve / tengo | العمر في الماضي: tenía. | Age in the past: tenía.
+? Antes no me ___ el pescado, pero ahora me encanta. | gustaba / gustó / gusta | antes للوصف القديم: gustaba. | antes for how things were: gustaba.
+? Cuando salimos de la fiesta, ___ las once. | eran / fueron / son | الساعة في الماضي: eran. | Clock time in the past: eran.
+? El lunes pasado Omar ___ un coche nuevo. | compró / compraba / compra | حدث مرة واحدة: compró. | It happened once: compró.
+? De niña, cada noche ___ un cuento y después dormía. | leía / leí / leo | cada noche عادة: leía. | cada noche is a habit: leía.
+# La escena y el hecho | المشهد والحدث | The scene and the event
+rule | المشهد (الجو، المكان، ماذا كنا نعمل): imperfecto: Era de noche y llovía. | The scene (weather, place, what was going on): imperfecto: Era de noche y llovía.
+rule | ثم يقع الحدث: indefinido: De repente, sonó el teléfono. | Then something happens: indefinido: De repente, sonó el teléfono.
+rule | نجمعهما بـ cuando: Dormía cuando llegaste. | We join them with cuando: Dormía cuando llegaste.
+- Era de noche. | كان الليل قد حلّ. | It was night.
+- De repente… | فجأة… | Suddenly…
+- Entonces… | عندئذ… | Then…
+- Al final… | في النهاية… | In the end…
+- Dormía cuando llegaste. | كنت نائمًا عندما وصلت. | I was asleep when you arrived.
+> Llovía mucho y no había nadie en la calle. De repente, oí un ruido. | كانت تمطر بشدة ولا أحد في الشارع. فجأة سمعت صوتًا. | It was raining hard and nobody was about. Suddenly, I heard a noise.
+> Estaba en la cocina cuando llamó mi hermano. | كنت في المطبخ عندما اتصل أخي. | I was in the kitchen when my brother phoned.
+? Anoche dormía y, de repente, ___ el teléfono. | sonó / sonaba / suena | de repente يأتي بعدها الحدث: sonó. | de repente brings the event: sonó.
+? Cuando llegué a casa, mi madre ya ___. | dormía / durmió / duerme | المشهد عند وصولي: dormía. | The scene when I arrived: dormía.
+? ___ sol, los niños jugaban y yo leía tranquilo. | Hacía / Hizo / Hace | نصف المشهد: Hacía sol. | We describe the scene: Hacía sol.
+? Caminaba por la playa cuando ___ un reloj de oro. | encontré / encontraba / encuentro | الحدث المفاجئ: encontré. | The sudden event: encontré.
+? Entré en el salón. En la mesa ___ dos cartas y una foto. | había / hubo / hay | وصف ما رأيته: había. | Describing what I saw: había.
+? Estábamos en el cine y, de repente, un niño ___ a llorar. | empezó / empezaba / empieza | الحدث في مشهد: empezó. | The event in the scene: empezó.
+
+@lesson R1 | El mapa de Cádiz (1): La maleta | خريطة قادس (1): الحقيبة | The map of Cádiz (1): The suitcase
+intro | قصة جديدة في 13 حلقة. تحكيها نادية: عمرها 24 سنة، من عمّان، تدرس الصيدلة والإسبانية. تبدأ القصة بحقيبة قديمة. | A new story in 13 episodes, told by Nadia: she is 24, from Amman, and studies pharmacy and Spanish. It starts with an old suitcase.
+sum | في حقيبة الجد يوسف خريطة لقادس عليها نجمة حمراء وتوقيع «M., 1968». من هو M؟ | In Grandfather Yusuf's suitcase there is a map of Cádiz with a red star, signed “M., 1968”. Who is M.?
+# La maleta de Yusuf | حقيبة يوسف | Yusuf's suitcase
+rule | اقرأ وابحث: أي أفعال تصف (era، estaba)، وأيها يحكي ما حدث (abrió، leí)؟ | Read and look: which verbs describe (era, estaba), and which say what happened (abrió, leí)?
+- la maleta | حقيبة السفر | suitcase
+- la estrella | النجمة | star
+- dibujado a mano | مرسوم باليد | drawn by hand
+- roto | مكسور، ممزّق | broken, torn
+> De niña, yo veía en casa la vieja maleta de mi abuelo Yusuf. Siempre estaba cerrada. | كنت أرى في البيت، وأنا صغيرة، حقيبة جدّي يوسف القديمة. كانت مغلقة دائمًا. | As a girl, I used to see my grandfather Yusuf's old suitcase. It was always closed.
+> Mi abuelo ya no está con nosotros. El sábado, mi abuela abrió por fin la maleta. | لم يعد جدّي معنا. ويوم السبت فتحت جدتي الحقيبة أخيرًا. | My grandfather is no longer with us. On Saturday, my grandmother finally opened it.
+> Dentro había fotos, un reloj viejo y un papel amarillo. | في داخلها كانت صور وساعة قديمة وورقة صفراء. | Inside there were photos, an old watch and a yellow piece of paper.
+> Era un mapa de Cádiz, dibujado a mano, con una pequeña estrella roja. | كانت خريطة لمدينة قادس مرسومة باليد، عليها نجمة حمراء صغيرة. | It was a map of Cádiz, drawn by hand, with a small red star.
+> Un lado del papel estaba roto. Abajo leí: «M., 1968». | كان أحد جانبي الورقة ممزّقًا. وفي الأسفل قرأت: «M., 1968». | One side of the paper was torn. At the bottom I read: “M., 1968”.
+> «Abuela, ¿quién es M.?» «No lo sé, hija. Yusuf nunca hablaba de Cádiz.» | «جدتي، من هو M؟» «لا أعرف يا ابنتي. لم يكن يوسف يتكلم عن قادس أبدًا». | “Grandma, who is M.?” “I don't know, dear. Yusuf never talked about Cádiz.”
+? Cuando Nadia era niña, la maleta estaba ___. | cerrada / abierta / rota | Siempre estaba cerrada. | Siempre estaba cerrada.
+? ___ abrió la maleta el sábado. | La abuela / Nadia / Yusuf | Mi abuela abrió por fin la maleta. | Mi abuela abrió por fin la maleta.
+? En la maleta había fotos, un papel y ___. | un reloj / una carta / una muñeca | Dentro había fotos, un reloj viejo… | Dentro había fotos, un reloj viejo…
+? El papel amarillo era un ___ de Cádiz. | mapa / cuento / libro | Era un mapa de Cádiz. | Era un mapa de Cádiz.
+? En el mapa hay una estrella ___. | roja / azul / amarilla | Con una pequeña estrella roja. | Con una pequeña estrella roja.
+? La abuela ___ quién es M. | no sabe / sabe muy bien / dice | الجدة: No lo sé, hija. | The grandmother: No lo sé, hija.
+# Describir un hallazgo | نصف ما وجدنا | Describing a find
+rule | نصف ما في الداخل بـ había: Dentro había fotos. وفي الأسفل: Abajo… | We say what is inside with había: Dentro había fotos. At the bottom: Abajo…
+rule | estar + صفة للحالة، والصفة تتبع الاسم: La caja estaba rota. El libro estaba roto. | estar + adjective for a state, and it agrees: La caja estaba rota. El libro estaba roto.
+- dentro | في الداخل | inside
+- arriba | في الأعلى | at the top, above
+- abajo | في الأسفل | at the bottom, below
+- un lado | جانب، جهة | one side
+- ya no | لم يعد | no longer
+> La puerta estaba abierta y dentro no había nadie. | كان الباب مفتوحًا ولم يكن في الداخل أحد. | The door was open and there was nobody inside.
+> Mi abuelo ya no trabajaba, pero iba al puerto cada día. | لم يعد جدّي يعمل، لكنه كان يذهب إلى الميناء كل يوم. | My grandfather no longer worked, but he went to the port every day.
+? Dentro de la caja ___ tres cartas. | había / habían / eran | había بالمفرد دائمًا. | Always singular había.
+? La ventana estaba ___. | rota / roto / rotos | la ventana مؤنث: rota. | la ventana is feminine: rota.
+? El museo estaba ___ el lunes, y volvimos a casa. | cerrado / cerrada / cerrados | el museo مذكر: cerrado. | el museo is masculine: cerrado.
+? Mi abuela ya ___ vive en el pueblo. Ahora vive con nosotros. | no / sí / nunca | ya no = لم يعد. | ya no = no longer.
+? El mapa estaba dibujado ___ mano. | a / en / por | العبارة: a mano. | The phrase: a mano.
+? Arriba está el título y ___, al final de la página, el nombre. | abajo / dentro / antes | نهاية الصفحة: abajo. | The end of the page: abajo.
+
+@lesson Q1 | Repaso: unidad 19 | مراجعة الوحدة 19 | Review: unit 19
+intro | مراجعة الطفولة والألعاب، والماضي المستمر، والفرق بينه وبين indefinido. | Review of childhood, toys, the imperfect, and how it differs from the indefinido.
+sum | راجعنا الوحدة 19. التالي: الأقارب والأعياد، والضميران le وles، والمستقبل. | Unit 19 reviewed. Next: relatives, feasts, le and les, and the future.
+words
+# Antes y ahora | في الماضي والآن | Then and now
+rule | العادة والوصف: jugaba، comía، era، iba. والحدث الواحد: jugué، comí، fui. | Habits and descriptions: jugaba, comía, era, iba. A single event: jugué, comí, fui.
+rule | العمر والساعة: Tenía diez años. Eran las ocho. | Age and clock time: Tenía diez años. Eran las ocho.
+- De niña, era muy tímida. | كنت خجولة جدًا وأنا صغيرة. | As a girl, I was very shy.
+- Íbamos al colegio a pie. | كنا نذهب إلى المدرسة مشيًا. | We used to walk to school.
+- Un día me perdí. | يومًا ما تهت. | One day I got lost.
+- ¡Qué recuerdos! | يا لها من ذكريات! | What memories!
+> Antes jugábamos en la calle; ahora los niños juegan con el móvil. | كنا نلعب في الشارع، والآن يلعب الأولاد بالهاتف. | We used to play in the street; now children play on their phones.
+> Tenía cinco años cuando nació mi hermana. | كان عمري خمس سنوات عندما ولدت أختي. | I was five when my sister was born.
+? De pequeño, yo ___ al colegio con mi primo todos los días. | iba / fui / voy | عادة قديمة: iba. | An old habit: iba.
+? Nosotros ___ en una casa muy vieja cuando era niño. | vivíamos / vivían / vivisteis | مع nosotros: vivíamos. | With nosotros: vivíamos.
+? Anoche estaba en casa y, de repente, ___ mi primo de Chile. | llamó / llamaba / llama | الحدث المفاجئ: llamó. | The sudden event: llamó.
+? Me ___ mucho los cuentos de la maestra. | gustaban / gustaba / gusto | los cuentos جمع: gustaban. | los cuentos is plural: gustaban.
+? A las once los niños salían al ___ y jugaban en el patio. | recreo / cuento / uniforme | الفرصة بين الحصص: el recreo. | The break between lessons: el recreo.
+? Hacía viento y los niños jugaban con la ___. | cometa / muñeca / guardería | مع الريح نلعب بـ la cometa. | With the wind we fly la cometa.
+? En mi clase ___ treinta niños. | había / habían / estaba | «كان هناك» = había للجمع أيضًا. | “There were” = había, for the plural too.
+? ___ las cinco cuando terminó la clase. | Eran / Era / Fueron | مع las cinco: eran. | With las cinco: eran.

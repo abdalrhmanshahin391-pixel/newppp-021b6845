@@ -1,0 +1,212 @@
+@unit 28 | الطبيعة والرحلات | Nature and trips
+
+@words W1 | الطبيعة والحيوانات | Nature and animals
+el bosque | الغابة | forest | Hay un bosque cerca del pueblo. | توجد غابة قرب القرية. | There's a forest near the village. | 🌲
+el lago | البحيرة | lake | Nadamos en un lago muy frío. | سبحنا في بحيرة باردة جدًا. | We swam in a very cold lake. | 🏞️
+la cascada | الشلال | waterfall | La cascada hace mucho ruido. | الشلال صوته عالٍ. | The waterfall makes a lot of noise. | 💦
+la cueva | الكهف | cave | La cueva es oscura y fría. | الكهف مظلم وبارد. | The cave is dark and cold. | 🪨
+el pájaro | الطائر، العصفور | bird | Un pájaro canta en el árbol. | عصفور يغرّد على الشجرة. | A bird is singing in the tree. | 🐦
+el caballo | الحصان | horse | Mi hermana tiene un caballo blanco. | عند أختي حصان أبيض. | My sister has a white horse. | 🐴
+la oveja | النعجة، الخروف | sheep | Una oveja se ha perdido. | ضاعت نعجة. | A sheep has got lost. | 🐑
+la cabra | العنزة، الماعز | goat | La cabra sube por las rocas. | العنزة تصعد على الصخور. | The goat climbs up the rocks. | 🐐
+el camello | الجمل | camel | En Wadi Rum monté en un camello. | في وادي رم ركبت جملًا. | I rode a camel in Wadi Rum. | 🐫
+el zorro | الثعلب | fox | De noche vimos un zorro. | رأينا ثعلبًا في الليل. | We saw a fox at night. | 🦊
+la abeja | النحلة | bee | La abeja busca flores. | النحلة تبحث عن الأزهار. | The bee is looking for flowers. | 🐝
+la mariposa | الفراشة | butterfly | ¡Qué mariposa tan bonita! | ما أجمل هذه الفراشة! | What a beautiful butterfly! | 🦋
+* Las {abejas} hacen la miel. | النحل يصنع العسل. | Bees make honey.
+* Mi tío tiene veinte {ovejas} y un perro. | عند عمي عشرون نعجة وكلب. | My uncle has twenty sheep and a dog.
+* Los {camellos} beben mucha agua. | الجمال تشرب ماءً كثيرًا. | Camels drink a lot of water.
+* Los {pájaros} cantan por la mañana. | تغرّد العصافير في الصباح. | The birds sing in the morning.
+* El agua de la {cascada} está helada. | ماء الشلال مثلّج. | The water of the waterfall is freezing.
+* Andamos tres horas por el {bosque}. | مشينا ثلاث ساعات في الغابة. | We walked in the forest for three hours.
+
+@lesson S1 | Una excursión | رحلة في الطبيعة | A day out in nature
+intro | ندعو الأصدقاء إلى رحلة ونجهّز الأغراض، ثم نتكلم في الطريق. | We invite friends on a trip, get our things ready, and talk along the way.
+sum | ¿Te apuntas? ¿A qué hora quedamos? وفي الطريق: ¿Falta mucho? – Ya casi llegamos. | ¿Te apuntas? ¿A qué hora quedamos? And on the way: ¿Falta mucho? – Ya casi llegamos.
+# ¿Te apuntas? | هل تنضم إلينا؟ | Are you coming along?
+rule | ندعو بـ ¿Te apuntas? ونقبل بـ ¡Me apunto! | Invite with ¿Te apuntas? Accept with ¡Me apunto!
+rule | llevar = يأخذ معه إلى هناك، traer = يحضر إلى هنا: Llevo agua al lago. Trae pan a mi casa. | llevar = to take there, traer = to bring here: Llevo agua al lago. Trae pan a mi casa.
+- ¿Te apuntas? | هل تنضم إلينا؟ | Are you coming along?
+- ¡Me apunto! | أنا معكم! | Count me in!
+- ropa cómoda | ملابس مريحة | comfortable clothes
+- ¿Quién trae la comida? | من يحضر الطعام؟ | Who's bringing the food?
+- quedar en la estación | نلتقي في المحطة | to meet at the station
+> El sábado vamos al lago. ¿Te apuntas? | يوم السبت نذهب إلى البحيرة. هل تنضم إلينا؟ | We're going to the lake on Saturday. Are you coming along?
+> Yo llevo los bocadillos y tú llevas el agua. | أنا آخذ الشطائر وأنت تأخذ الماء. | I'll take the sandwiches and you take the water.
+? Vamos a la montaña el domingo. ¿Te ___? | apuntas / apunta / apunto | مع te: apuntas. | With te: apuntas.
+? ¡Qué buena idea! ¡___ apunto! | Me / Te / Se | مع yo: me apunto. | With yo: me apunto.
+? ¿A qué hora ___? – A las ocho, en la estación. | quedamos / quedo / quedar | نحن نلتقي: quedamos. | We meet: quedamos.
+? Ven a mi casa y ___ tu guitarra, por favor. | trae / lleva / va | الإحضار إلى هنا: traer. | Bringing something here: traer.
+? Mañana voy al lago y ___ una mochila pequeña. | llevo / traigo / vengo | الأخذ إلى هناك: llevar. | Taking something there: llevar.
+? Vamos a andar mucho: ponte ropa ___. | cómoda / cómodo / cómodas | ropa مؤنث مفرد: cómoda. | ropa is feminine singular: cómoda.
+# ¿Falta mucho? | هل بقي الكثير؟ | Is it much further?
+rule | نسأل عن الباقي بـ ¿Falta mucho? والجواب: No، ya casi llegamos. | Ask how much is left with ¿Falta mucho? The answer: No, ya casi llegamos.
+rule | نتعجّب بـ ¡Qué + اسم + tan + صفة! ¡Qué lago tan bonito! | Exclaim with ¡Qué + noun + tan + adjective! ¡Qué lago tan bonito!
+- ¿Falta mucho? | هل بقي الكثير؟ | Is it much further?
+- Ya casi llegamos. | كدنا نصل. | We're almost there.
+- Estoy agotado. | أنا منهك. | I'm exhausted.
+- ¿Descansamos un rato? | هل نستريح قليلًا؟ | Shall we rest for a while?
+- ¡Ánimo! | تشجّع! | Come on, keep going!
+> ¡Ánimo! Solo falta un kilómetro. | تشجّع! بقي كيلومتر واحد فقط. | Come on! There's only one kilometre left.
+> Mira, una cascada. ¡Qué sitio tan tranquilo! | انظر، شلال. ما أهدأ هذا المكان! | Look, a waterfall. What a peaceful place!
+? ¿Falta ___? – No, solo diez minutos. | mucho / muy / mucha | بعد الفعل: mucho. | After a verb: mucho.
+? ¡Qué bosque ___ grande! | tan / tanto / muy | ¡Qué + اسم + tan + صفة! | ¡Qué + noun + tan + adjective!
+? He andado seis horas y estoy ___. | agotado / abierto / cerrado | منهك من التعب: agotado. | Very tired: agotado.
+? ¿Descansamos un ___ debajo de este árbol? | rato / vez / lejos | قليلًا من الوقت: un rato. | A short time: un rato.
+? ¡Ánimo! Ya ___ llegamos: veo la casa. | casi / nunca / tampoco | كدنا نصل: ya casi. | Almost there: ya casi.
+? Solo ___ dos kilómetros. | faltan / falta / faltamos | dos kilómetros جمع: faltan. | dos kilómetros is plural: faltan.
+
+@words W2 | التخييم وحماية الطبيعة | Camping and protecting nature
+la tienda de campaña | الخيمة | tent | Dormimos en una tienda de campaña. | نمنا في خيمة. | We slept in a tent. | ⛺
+el saco de dormir | كيس النوم | sleeping bag | Mi saco de dormir es muy caliente. | كيس نومي دافئ جدًا. | My sleeping bag is very warm. | 🛌
+la linterna | المصباح اليدوي | torch, flashlight | Sin linterna no veo nada. | بلا مصباح لا أرى شيئًا. | I can't see anything without a torch. | 🔦
+la hoguera | نار المخيّم | campfire, bonfire | Cantamos alrededor de la hoguera. | غنّينا حول نار المخيّم. | We sang around the campfire. | 🔥
+la cerilla | عود الثقاب | match (for a fire) | Solo queda una cerilla. | لم يبقَ إلا عود ثقاب واحد. | There's only one match left. | 🕯️
+el sendero | الدرب، المسار | path, trail | Este sendero va hasta el río. | هذا الدرب يصل إلى النهر. | This path goes to the river. | 🥾
+el mosquito | البعوضة | mosquito | Un mosquito no me dejó dormir. | لم تتركني بعوضة أنام. | A mosquito kept me awake. | 🦟
+la cuerda | الحبل | rope | Ata la cuerda a ese árbol. | اربط الحبل بتلك الشجرة. | Tie the rope to that tree. | 🪢
+acampar | يخيّم | to camp | Aquí no se puede acampar. | ممنوع التخييم هنا. | You can't camp here. | 🏕️
+respetar | يحترم | to respect | Hay que respetar a los animales. | يجب أن نحترم الحيوانات. | We must respect animals. | 🤝
+reciclar | يعيد التدوير | to recycle | Es fácil reciclar el papel. | من السهل إعادة تدوير الورق. | It's easy to recycle paper. | ♻️
+ensuciar | يوسّخ | to make dirty | No quiero ensuciar el suelo. | لا أريد أن أوسّخ الأرض. | I don't want to get the floor dirty. | 👣
+* {Acampamos} cerca del lago dos noches. | خيّمنا قرب البحيرة ليلتين. | We camped near the lake for two nights.
+* En casa {reciclamos} el vidrio y el plástico. | في البيت نعيد تدوير الزجاج والبلاستيك. | At home we recycle glass and plastic.
+* Me han picado tres {mosquitos}. | لسعتني ثلاث بعوضات. | Three mosquitoes have bitten me.
+* Los niños se han {ensuciado} las manos. | وسّخ الأطفال أيديهم. | The children have got their hands dirty.
+* Este parque {protege} a los pájaros. | هذه الحديقة تحمي الطيور. | This park protects birds.
+* Compra {cerillas} y una linterna. | اشترِ أعواد ثقاب ومصباحًا. | Buy matches and a torch.
+
+@lesson G1 | Si hace sol, iremos | الشرط بـ si | Conditions with si
+intro | نقول «إذا» بكلمة si الصغيرة. بعدها المضارع دائمًا، حتى لو كان الكلام عن الغد. | We say “if” with the small word si. After it we use the present, even when we talk about tomorrow.
+sum | Si + مضارع، ثم مستقبل أو مضارع أو أمر: Si llueve، nos quedaremos en casa. | Si + present, then future, present or command: Si llueve, nos quedaremos en casa.
+# Si llueve, no iremos | إذا أمطرت فلن نذهب | If it rains, we won't go
+rule | بعد si الشرطية نضع المضارع، لا المستقبل: Si llueve mañana، no iremos. | After si (if) use the present, not the future: Si llueve mañana, no iremos.
+rule | في الجزء الثاني المستقبل أو المضارع: Si quieres، te ayudo. Si quieres، te ayudaré. | The other half takes the future or the present: Si quieres, te ayudo. Si quieres, te ayudaré.
+rule | si بلا نبرة = إذا، وsí مع نبرة = نعم. | si without an accent = if, sí with an accent = yes.
+- Si llueve, me quedo. | إذا أمطرت أبقى. | If it rains, I'm staying.
+- Si quieres, vamos juntos. | إذا أردت نذهب معًا. | If you like, we'll go together.
+- si no hay nadie | إذا لم يكن هناك أحد | if there's no one
+- si tengo tiempo | إذا كان عندي وقت | if I have time
+> Si hace sol el sábado, iremos al lago. | إذا كان الجو مشمسًا يوم السبت فسنذهب إلى البحيرة. | If it's sunny on Saturday, we'll go to the lake.
+> No veremos el zorro si haces ruido. | لن نرى الثعلب إذا أصدرت صوتًا. | We won't see the fox if you make a noise.
+? Si ___ mañana, no iremos al bosque. | llueve / lloverá / llover | بعد si: المضارع. | After si: the present.
+? Si mañana hace sol, mis amigos y yo ___. | acamparemos / acamparán / acamparé | mis amigos y yo = نحن: -emos. | mis amigos y yo = we: -emos.
+? Si ___ temprano, veremos muchos pájaros. | salimos / saldremos / salir | بعد si: المضارع. | After si: the present.
+? Si no ___ agua, tendrás mucha sed. | llevas / llevarás / llevar | tú بعد si: llevas. | tú after si: llevas.
+? ¿Te apuntas a la excursión? – ¡___, claro! | Sí / Si / Así | نعم: sí مع نبرة. | Yes: sí with an accent.
+? Si tengo dinero, ___ una tienda de campaña nueva. | compraré / compré / comprar | النتيجة في المستقبل: compraré. | The result is in the future: compraré.
+# Si tienes frío, ven | إذا بردت فتعال | If you're cold, come
+rule | si + مضارع + أمر: Si ves un zorro، dímelo. | si + present + command: Si ves un zorro, dímelo.
+rule | si no (كلمتان) = وإلا: Corre; si no، perderemos el autobús. | si no (two words) = otherwise: Corre; si no, perderemos el autobús.
+rule | نسأل: ¿Qué hacemos si llueve? ¿Y si nos perdemos? | Ask: ¿Qué hacemos si llueve? ¿Y si nos perdemos?
+- Si puedes, llámame. | إذا استطعت فاتصل بي. | If you can, call me.
+- ¿Y si nos perdemos? | وإذا تُهنا؟ | And what if we get lost?
+- Date prisa; si no, llegaremos tarde. | أسرع، وإلا سنتأخر. | Hurry up, or we'll be late.
+- si te duele el pie | إذا كانت قدمك تؤلمك | if your foot hurts
+> Si tienes sed, bebe agua de mi botella. | إذا عطشت فاشرب من زجاجتي. | If you're thirsty, drink water from my bottle.
+> ¿Qué hacemos si no hay autobús? – Llamamos a mi padre. | ماذا نفعل إذا لم تكن هناك حافلة؟ – نتصل بأبي. | What do we do if there's no bus? – We call my father.
+? Si tienes frío, Leo, ___ cerca de la hoguera. | ven / vengo / venir | نصيحة لـ tú: الأمر ven. | Advice to tú: the command ven.
+? ¿Qué hacemos ___ llueve? | si / sí / sino | إذا: si بلا نبرة. | If: si without an accent.
+? Date prisa; ___, perderemos el tren. | si no / sino / sí | وإلا: si no كلمتان. | Otherwise: si no, two words.
+? Si ___ a Marta, dile que la espero aquí. | ves / verás / ver | بعد si مضارع: tú ves. | Present after si: tú ves.
+? Si necesita ayuda, señora, ___ a este número. | llame / llama / llamo | أمر مع usted: llame. | A command with usted: llame.
+? Te ayudo si me ___ tu linterna. | dejas / dejarás / dejar | si في آخر الجملة: المضارع أيضًا. | si later in the sentence: still the present.
+
+@lesson G2 | ¡No lo toques! | النهي: لا تفعل | Negative commands: don't!
+intro | الأمر المثبت: Toca. أما النهي فله صيغة أخرى: No toques. نتعلّمها مع tú وusted. | The positive command is Toca. “Don't” has another form: No toques. We learn it with tú and usted.
+sum | -ar ← no hables، no hable. و-er و-ir ← no comas، no coma. والضمير قبل الفعل: No lo toques. | -ar → no hables, no hable. -er, -ir → no comas, no coma. The pronoun goes before the verb: No lo toques.
+# No corras, no grites | لا تركض، لا تصرخ | Don't run, don't shout
+rule | نقلب الحركة: أفعال -ar تأخذ e: no hables. أفعال -er و-ir تأخذ a: no comas، no abras. | Swap the vowel: -ar verbs take e: no hables. -er and -ir verbs take a: no comas, no abras.
+rule | نبدأ من صيغة yo: hago ← no hagas، pongo ← no pongas، tengo ← no tengas. | Start from the yo form: hago → no hagas, pongo → no pongas, tengo → no tengas.
+rule | شواذ: no vayas (ir)، no seas (ser). ومع usted نحذف s: no hable، no vaya. | Irregular: no vayas (ir), no seas (ser). With usted drop the s: no hable, no vaya.
+- No grites. | لا تصرخ. | Don't shout.
+- No abras la puerta. | لا تفتح الباب. | Don't open the door.
+- No tengas miedo. | لا تخف. | Don't be afraid.
+- No vayas solo. | لا تذهب وحدك. | Don't go alone.
+- No haga fuego, señor. | لا تشعل النار يا سيدي. | Don't light a fire, sir.
+= tocar | toco ← no toques | toco → no toques
+> No corras, el sendero es peligroso. | لا تركض، الدرب خطير. | Don't run, the path is dangerous.
+> No tires basura al río, por favor. | لا ترمِ القمامة في النهر من فضلك. | Don't throw rubbish in the river, please.
+? Leo, no ___ esa planta, por favor. | toques / toca / toco | النهي من tocar: no toques. | “Don't” with tocar: no toques.
+? No ___ tan rápido, Sara: es peligroso. | corras / corre / corro | correr فعل -er: يأخذ a. | correr is an -er verb: it takes a.
+? Señor Ruiz, no ___ fuego en el bosque. | haga / hagas / haz | مع usted بلا s: no haga. | With usted, no s: no haga.
+? No ___ miedo, Lina, el perro es bueno. | tengas / ten / tengo | tengo ← no tengas. | tengo → no tengas.
+? Omar, no ___ solo a la cueva. | vayas / ve / voy | ir شاذ: no vayas. | ir is irregular: no vayas.
+? No ___ la ventana, hija: hay mosquitos. | abras / abre / abro | abrir فعل -ir: يأخذ a. | abrir is an -ir verb: it takes a.
+# No lo toques, no te vayas | لا تلمسه، لا ترحل | Don't touch it, don't leave
+rule | في الأمر المثبت الضمير في الآخر: Tócalo. وفي النهي قبل الفعل: No lo toques. | In a positive command the pronoun goes at the end: Tócalo. In a negative one, before: No lo toques.
+rule | الأفعال الانعكاسية: Siéntate ← No te sientes. Preocúpate ← No te preocupes. | Reflexive verbs: Siéntate → No te sientes. Preocúpate → No te preocupes.
+rule | ومع ضميرين: No me lo digas. No se lo digas a Ana. | With two pronouns: No me lo digas. No se lo digas a Ana.
+- No lo hagas. | لا تفعل ذلك. | Don't do it.
+- No te preocupes. | لا تقلق. | Don't worry.
+- No me lo digas. | لا تقل لي. | Don't tell me.
+- No te vayas. | لا ترحل. | Don't leave.
+- No se preocupe, señora. | لا تقلقي يا سيدتي. | Don't worry, madam.
+> ¿La serpiente? No la toques y no te muevas. | الأفعى؟ لا تلمسها ولا تتحرك. | The snake? Don't touch it and don't move.
+> No te olvides del saco de dormir. | لا تنسَ كيس النوم. | Don't forget your sleeping bag.
+? La mariposa es muy delicada: no ___. | la toques / tócala / toques la | في النهي الضمير قبل الفعل. | In “don't” the pronoun goes before the verb.
+? El sitio es perfecto para la tienda: ___ aquí. | ponla / la pon / la pongas | أمر مثبت: الضمير في الآخر. | Positive command: the pronoun goes at the end.
+? No te ___, ya casi llegamos. | preocupes / preocupa / preocupo | النهي من preocuparse: no te preocupes. | “Don't” with preocuparse: no te preocupes.
+? ¿Las botellas? No ___ tires al lago. | las / los / la | botellas مؤنث جمع: las. | botellas is feminine plural: las.
+? Es una sorpresa para Ana: no ___ lo digas. | se / le / la | le + lo = se lo. | le + lo = se lo.
+? La roca está mojada: no ___ sientes ahí. | te / se / me | sentarse مع tú: no te sientes. | sentarse with tú: no te sientes.
+
+@lesson R1 | El mapa de Cádiz (10): El faro | خريطة قادس (10): المنارة | The map of Cádiz (10): The lighthouse
+intro | وصلت نادية وإينيس إلى طريفة لتبحثا عن مانويل. ليس معهما إلا رسم منارة. | Nadia and Inés have arrived in Tarifa to look for Manuel. All they have is a drawing of a lighthouse.
+sum | المنارة مغلقة والعاصفة قوية، لكن امرأة في المقهى تعرف جار مانويل. تركت لها نادية رقمها. | The lighthouse is closed and the storm is strong, but a woman in the café knows a neighbour of Manuel's. Nadia leaves her number.
+# La tormenta | العاصفة | The storm
+rule | اقرأ وابحث عن جملتين بـ si، وعن صيغتين للنهي. | Read and find two sentences with si and two negative commands.
+- la tormenta | العاصفة | storm
+- gritar | يصرخ | to shout
+- sonreír | يبتسم | to smile
+- un vecino suyo | أحد جيرانه | a neighbour of his
+> El faro estaba cerrado. Con el viento, Inés y yo no podíamos hablar. | كانت المنارة مغلقة. ومع الريح لم نستطع أنا وإينيس أن نتكلم. | The lighthouse was closed. In the wind, Inés and I couldn't talk.
+> El cielo estaba negro y empezó una tormenta muy fuerte. | كانت السماء سوداء وبدأت عاصفة قوية جدًا. | The sky was black and a very strong storm began.
+> «¡Entra, hija, no te quedes ahí!», gritó una mujer desde un café. | صاحت امرأة من مقهى: «ادخلي يا ابنتي، لا تبقي هناك!» | “Come in, dear, don't stay out there!” shouted a woman from a café.
+> Esperamos allí dos horas, con un té caliente. | انتظرنا هناك ساعتين مع شاي ساخن. | We waited there for two hours, with a hot tea.
+> «¿Manuel? Ya no trabaja en el faro», nos dijo la mujer. | قالت لنا المرأة: «مانويل؟ لم يعد يعمل في المنارة». | “Manuel? He doesn't work at the lighthouse any more,” the woman told us.
+> «Pero un vecino suyo viene aquí a veces. Si quieres, le pregunto.» | «لكن أحد جيرانه يأتي إلى هنا أحيانًا. إذا أردتِ أسأله». | “But a neighbour of his comes here sometimes. If you like, I'll ask him.”
+> Le di mi número. «Si lo ve, déselo, por favor.» | أعطيتها رقمي. «إذا رأيته فأعطيه إياه من فضلك». | I gave her my number. “If you see him, please give it to him.”
+> La mujer miró mi mapa y sonrió: «No lo pierdas.» | نظرت المرأة إلى خريطتي وابتسمت: «لا تضيّعيها». | The woman looked at my map and smiled: “Don't lose it.”
+? El faro estaba ___. | cerrado / abierto / roto | El faro estaba cerrado. | El faro estaba cerrado.
+? Nadia e Inés esperaron en ___. | un café / el faro / el autobús | Gritó una mujer desde un café… Esperamos allí. | Gritó una mujer desde un café… Esperamos allí.
+? Esperaron ___ horas. | dos / tres / cinco | Esperamos allí dos horas. | Esperamos allí dos horas.
+? Manuel ya no ___ en el faro. | trabaja / duerme / canta | Ya no trabaja en el faro. | Ya no trabaja en el faro.
+? Al café viene a veces ___ de Manuel. | un vecino / un hermano / una hija | Un vecino suyo viene aquí a veces. | Un vecino suyo viene aquí a veces.
+? Nadia le dio a la mujer su ___. | número / mapa / linterna | Le di mi número. | Le di mi número.
+# Llegar tarde, dejar entrar | التأخر والسماح | Being late, letting in
+rule | dejar + مصدر = يسمح: No me deja salir. أما dejar de + مصدر = يتوقف: Dejó de llover. | dejar + infinitive = to let: No me deja salir. But dejar de + infinitive = to stop: Dejó de llover.
+rule | llegar tarde (متأخرًا)، llegar pronto (مبكرًا)، llegar a tiempo (في الوقت). | llegar tarde (late), llegar pronto (early), llegar a tiempo (on time).
+- No me deja salir. | لا يسمح لي بالخروج. | He doesn't let me go out.
+- Ha dejado de llover. | توقف المطر. | It has stopped raining.
+- llegar a tiempo | يصل في الوقت | to arrive on time
+- ¿Sabe dónde vive? | هل تعرف أين يسكن؟ | Do you know where he lives?
+> Cuando dejó de llover, salimos del café. | عندما توقف المطر خرجنا من المقهى. | When it stopped raining, we left the café.
+> Mi madre no me deja acampar sola. | أمي لا تسمح لي بالتخييم وحدي. | My mother doesn't let me camp alone.
+? Mis padres no me dejan ___ en el bosque. | acampar / de acampar / acampo | يسمح: dejar + مصدر. | To let: dejar + infinitive.
+? Salimos cuando ___ de llover. | dejó / dejamos / dejar | توقف المطر: dejó de. | The rain stopped: dejó de.
+? El tren sale ahora y ya estamos aquí: llegamos a ___. | tiempo / tarde / veces | في الوقت: a tiempo. | On time: a tiempo.
+? El café cerró hace una hora: llegas ___. | tarde / pronto / a tiempo | بعد الموعد: tarde. | After the time: tarde.
+? De repente empezó ___ nevar. | a / de / en | empezar a + مصدر. | empezar a + infinitive.
+
+@lesson Q1 | Repaso: unidad 28 | مراجعة الوحدة 28 | Review: unit 28
+intro | مراجعة الطبيعة والتخييم، والشرط بـ si، والنهي مع الضمائر. | Review of nature and camping, si + present, and negative commands with pronouns.
+sum | راجعنا الوحدة 28. التالي: الهاتف والحاسوب والرسائل، وse habla، وestaba hablando. | Unit 28 reviewed. Next: phones, computers and messages, se habla, and estaba hablando.
+words
+# En plena naturaleza | في قلب الطبيعة | Out in nature
+rule | si + مضارع، ثم مستقبل أو أمر: Si ves basura، recógela. | si + present, then future or command: Si ves basura, recógela.
+rule | Ponlo aquí، لكن: No lo pongas aquí. | Ponlo aquí, but: No lo pongas aquí.
+- No hagas ruido. | لا تصدر صوتًا. | Don't make any noise.
+- Si puedo, iré. | إذا استطعت فسأذهب. | If I can, I'll go.
+- No te muevas. | لا تتحرك. | Don't move.
+- ¿Y si hace frío? | وإذا كان الجو باردًا؟ | And what if it's cold?
+> Si no respetas la naturaleza, perderemos este bosque. | إذا لم تحترم الطبيعة فسنخسر هذه الغابة. | If you don't respect nature, we'll lose this forest.
+> No des comida a los pájaros: no es buena para ellos. | لا تعطِ الطيور طعامًا: ليس جيدًا لها. | Don't give the birds food: it isn't good for them.
+? Si ___ buen tiempo, dormiremos en la tienda. | hace / hará / hizo | بعد si: المضارع. | After si: the present.
+? No ___ en el lago, Omar: el agua está muy fría. | nades / nada / nado | nadar فعل -ar: no nades. | nadar is an -ar verb: no nades.
+? Está oscuro: necesito la ___. | linterna / cuerda / cascada | للضوء: linterna. | For light: linterna.
+? ¿La hoguera? No ___ aquí, señor. | la haga / hágala / la hace | نهي مع usted: no la haga. | “Don't” with usted: no la haga.
+? El animal que hace miel es la ___. | abeja / oveja / cabra | النحلة تصنع العسل: abeja. | It makes honey: abeja.
+? Toma el mapa; si ___, nos perderemos. | no / sí / nunca | وإلا: si no. | Otherwise: si no.
+? ¿Te ___ a la excursión del viernes? | apuntas / apuntes / apunta | دعوة: ¿Te apuntas? | An invitation: ¿Te apuntas?
+? No ___ preocupes, tengo otra linterna. | te / se / me | مع tú: no te preocupes. | With tú: no te preocupes.

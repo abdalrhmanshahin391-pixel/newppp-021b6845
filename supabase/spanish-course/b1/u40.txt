@@ -1,0 +1,204 @@
+@unit 40 | الأشياء والتقنية | Objects and technology
+
+@words W1 | الأجهزة وتعليمات الاستعمال | Devices and instructions
+el aparato | الجهاز | device, appliance | Este aparato gasta mucha luz. | هذا الجهاز يستهلك كهرباء كثيرة. | This device uses a lot of electricity. | 📟
+el manual | دليل الاستعمال | manual | Lee el manual antes de empezar. | اقرأ دليل الاستعمال قبل أن تبدأ. | Read the manual before you start. | 📘
+el mando a distancia | جهاز التحكم عن بُعد | remote control | He perdido el mando a distancia otra vez. | أضعت جهاز التحكم مرة أخرى. | I've lost the remote control again. | 📺
+el cable | السلك | cable | El cable es demasiado corto. | السلك قصير أكثر من اللازم. | The cable is too short. | 🔌
+la pila | البطارية الصغيرة | (small) battery | Se ha gastado la pila del reloj. | انتهت بطارية الساعة. | The battery in the clock has run out. | 🔋
+la tecla | المفتاح (في لوحة المفاتيح) | key (on a keyboard) | La tecla roja no responde. | المفتاح الأحمر لا يستجيب. | The red key doesn't respond. | ⌨️
+la avería | العطل | breakdown, fault | La avería tardó dos días en arreglarse. | احتاج إصلاح العطل يومين. | The fault took two days to be fixed. | 🧯
+la pieza | القطعة | part, piece | Falta una pieza pequeña de metal. | تنقص قطعة معدنية صغيرة. | A small metal part is missing. | ⚙️
+pulsar | يضغط على (زر) | to press | Hay que pulsar el botón dos veces. | يجب الضغط على الزر مرتين. | You have to press the button twice. | 👆
+enchufar | يوصل بالكهرباء | to plug in | No olvides enchufar la nevera. | لا تنسَ أن توصل الثلاجة بالكهرباء. | Don't forget to plug the fridge in. | ⚡
+estropearse | يتعطّل، يتلف | to break down | Un móvil mojado puede estropearse. | الهاتف المبلول قد يتعطّل. | A wet phone may break down. | 🛑
+actualizar | يحدّث | to update | Tengo que actualizar el programa. | عليّ أن أحدّث البرنامج. | I have to update the program. | 🔄
+* {Pulsa} la tecla verde para empezar. | اضغط على المفتاح الأخضر للبدء. | Press the green key to start.
+* Se ha {estropeado} la lavadora. | تعطلت الغسالة. | The washing machine has broken down.
+* ¿Has {enchufado} el ordenador? | هل وصلت الحاسوب بالكهرباء؟ | Have you plugged the computer in?
+* Nadie lee el {manual} de instrucciones. | لا أحد يقرأ دليل التعليمات. | Nobody reads the instruction manual.
+* El juguete necesita cuatro {pilas}. | تحتاج اللعبة إلى أربع بطاريات. | The toy needs four batteries.
+* El móvil se {actualiza} por la noche. | يتحدّث الهاتف ليلًا. | The phone updates at night.
+
+@lesson S1 | Explicar una avería | نشرح عطلًا | Explaining a fault
+intro | جهازك تعطّل واتصلت بخدمة الزبائن. نصف المشكلة بوضوح ثم نتبع التعليمات خطوة بخطوة. | Your device has broken and you ring customer service. We describe the problem clearly, then follow the steps.
+sum | العطل: Se apaga solo. Hace un ruido raro. والحل: Basta con pulsar aquí. Solo tiene que reiniciarlo. | The fault: Se apaga solo. Hace un ruido raro. The fix: Basta con pulsar aquí. Solo tiene que reiniciarlo.
+# ¿Qué le pasa? | ما مشكلته؟ | What's wrong with it?
+rule | نصف العطل: No enciende. Se apaga solo. La pantalla se queda en negro. | Describe the fault: No enciende. Se apaga solo. La pantalla se queda en negro.
+rule | نقول متى بدأ: Desde ayer no funciona. Desde la última actualización va muy lento. | Say when it began: Desde ayer no funciona. Desde la última actualización va muy lento.
+- No enciende. | لا يشتغل. | It won't switch on.
+- Se apaga solo. | ينطفئ وحده. | It switches itself off.
+- Hace un ruido raro. | يصدر صوتًا غريبًا. | It makes a strange noise.
+- Se me ha caído al suelo. | وقع مني على الأرض. | I've dropped it on the floor.
+- Va muy lento. | بطيء جدًا. | It's very slow.
+> La tableta se calienta mucho y se apaga sola. | يسخن الجهاز اللوحي كثيرًا وينطفئ وحده. | The tablet gets very hot and switches itself off.
+> Se me cayó el móvil y ahora la pantalla se queda en negro. | وقع مني الهاتف والآن تبقى الشاشة سوداء. | I dropped my phone and now the screen stays black.
+? El ordenador se apaga ___ cada diez minutos. | solo / sola / solos | ordenador مذكر مفرد: solo. | ordenador is masculine singular: solo.
+? La lavadora hace un ruido muy ___. | raro / rara / raros | ruido مذكر مفرد: raro. | ruido is masculine singular: raro.
+? Desde la última actualización, el móvil ___ muy lento. | va / vas / van | el móvil مفرد: va lento. | el móvil is singular: va lento.
+? Se me ha ___ la cámara y no enciende. | caído / caer / cayendo | ha + اسم المفعول: caído. | ha + participle: caído.
+? La pantalla se queda en ___. | negro / negra / negros | العبارة: quedarse en negro. | The phrase: quedarse en negro.
+? ¿Desde ___ no funciona? – Desde ayer por la mañana. | cuándo / dónde / quién | نسأل عن بداية العطل: ¿Desde cuándo? | To ask when it began: ¿Desde cuándo?
+# Paso a paso | خطوة بخطوة | Step by step
+rule | الحل السهل: Basta con pulsar este botón. Solo tiene que apagarlo. | The easy fix: Basta con pulsar este botón. Solo tiene que apagarlo.
+rule | نرتّب الخطوات: Primero… Luego… Por último… | Put the steps in order: Primero… Luego… Por último…
+rule | نقترح: ¿Ha probado a reiniciarlo? | Make a suggestion: ¿Ha probado a reiniciarlo?
+- Basta con reiniciarlo. | يكفي أن تعيد تشغيله. | You just need to restart it.
+- Solo tiene que esperar. | ما عليك إلا أن تنتظر. | You only have to wait.
+- Mantén pulsada la tecla. | أبقِ المفتاح مضغوطًا. | Hold the key down.
+- ¿Ha probado a cambiar la pila? | هل جرّبت تغيير البطارية؟ | Have you tried changing the battery?
+> Primero desenchúfelo, luego espere un minuto y vuelva a enchufarlo. | افصله أولًا، ثم انتظر دقيقة، وأعد وصله. | First unplug it, then wait a minute and plug it in again.
+> Si no funciona, llévelo a la tienda con la factura. | إن لم يعمل فخذه إلى المتجر مع الفاتورة. | If it doesn't work, take it to the shop with the receipt.
+? Basta ___ pulsar la tecla roja. | con / de / a | العبارة: basta con + مصدر. | The phrase: basta con + infinitive.
+? Solo tiene ___ esperar un minuto. | que / de / a | العبارة: solo tiene que + مصدر. | The phrase: solo tiene que + infinitive.
+? ¿Ha probado a ___ el cable? | cambiar / cambie / cambia | probar a + مصدر. | probar a + infinitive.
+? Primero apágalo y ___ espera un minuto. | luego / aunque / hasta | الخطوة التالية: luego. | The next step: luego.
+? Leo, ___ pulsada la tecla diez segundos. | mantén / mantenga / mantienes | أمر مع tú: mantén، مثل ten. | A tú command: mantén, like ten.
+? Señora, si el móvil sigue igual, ___ a la tienda. | llévelo / llévalo / lo lleve | أمر مثبت لحضرتك: llévelo. | A formal affirmative command: llévelo.
+
+@words W2 | الاختراع والمستقبل | Inventions and the future
+el invento | الاختراع | invention | La rueda fue un gran invento. | كانت العجلة اختراعًا عظيمًا. | The wheel was a great invention. | 🛞
+el robot | الروبوت | robot | El robot limpia mientras trabajo. | ينظّف الروبوت وأنا أعمل. | The robot cleans while I work. | 🤖
+el avance | التقدّم العلمي | advance, breakthrough | Es un avance enorme para la medicina. | إنه تقدّم هائل في الطب. | It's a huge advance for medicine. | 🚀
+la desventaja | العيب، السلبية | disadvantage | El precio es la única desventaja. | السعر هو العيب الوحيد. | The price is the only disadvantage. | 👎
+la patente | براءة الاختراع | patent | Pidió la patente de su lámpara. | طلبت براءة اختراع لمصباحها. | She applied for a patent for her lamp. | 📑
+el sensor | المستشعر | sensor | El sensor nota si alguien entra. | يشعر المستشعر إن دخل أحد. | The sensor notices if someone comes in. | 📡
+sustituir | يحلّ محلّ | to replace | Una máquina no puede sustituir a un amigo. | لا يمكن لآلة أن تحل محل صديق. | A machine can't replace a friend. | 🔁
+facilitar | يسهّل | to make easier | Esta aplicación puede facilitar tu trabajo. | يمكن لهذا التطبيق أن يسهّل عملك. | This app can make your work easier. | 🪄
+depender de | يعتمد على | to depend on | No quiero depender de una pantalla. | لا أريد أن أعتمد على شاشة. | I don't want to depend on a screen. | 🔗
+automático | آلي | automatic | El riego del huerto es automático. | ريّ البستان آلي. | The watering of the vegetable garden is automatic. | 🚿
+resistente | متين | tough, hard-wearing | Es un material ligero y resistente. | إنها مادة خفيفة ومتينة. | It's a light, tough material. | 🧱
+tarde o temprano | عاجلًا أم آجلًا | sooner or later | Todo aparato falla tarde o temprano. | كل جهاز يتعطل عاجلًا أم آجلًا. | Every device fails sooner or later. | ⏰
+* Todo {depende} del precio. | كل شيء يعتمد على السعر. | It all depends on the price.
+* Este {invento} cambió la vida de millones. | غيّر هذا الاختراع حياة الملايين. | This invention changed the lives of millions.
+* Los robots han {sustituido} a varios empleados. | حلّت الروبوتات محل عدة موظفين. | Robots have replaced several employees.
+* Las puertas {automáticas} no se abren sin luz. | الأبواب الآلية لا تُفتح بلا كهرباء. | Automatic doors don't open without electricity.
+* Internet {facilita} el trabajo a distancia. | يسهّل الإنترنت العمل عن بُعد. | The internet makes working remotely easier.
+* Cada {avance} trae nuevas preguntas. | كل تقدّم يحمل أسئلة جديدة. | Every advance brings new questions.
+
+@lesson G1 | Para que, antes de que, sin que | كي، قبل أن، دون أن | Para que, antes de que, sin que
+intro | ثلاث عبارات بعدها دائمًا subjuntivo إذا اختلف الشخصان. وإن كان الشخص واحدًا نحذف que ونستعمل المصدر. | Three phrases that always take the subjunctive when there are two different people. With one person, drop que and use the infinitive.
+sum | شخصان: Te lo doy para que lo leas. شخص واحد: Lo compro para leerlo. وكذلك antes de (que) وsin (que). | Two people: Te lo doy para que lo leas. One person: Lo compro para leerlo. The same with antes de (que) and sin (que).
+# Para que lo entiendas | كي تفهمه | So that you understand it
+rule | شخصان مختلفان: para que + subjuntivo: Te llamo para que me ayudes. | Two different people: para que + subjunctive: Te llamo para que me ayudes.
+rule | الشخص نفسه: para + مصدر: Te llamo para pedir ayuda. | The same person: para + infinitive: Te llamo para pedir ayuda.
+- para que lo sepas | لكي تعرف ذلك | so that you know
+- para que nadie se pierda | كي لا يضيع أحد | so that nobody gets lost
+- para no olvidarlo | كي لا أنساه | so as not to forget it
+- ¿Para qué sirve? | لماذا يُستعمل؟ | What is it for?
+> Te dejo el manual para que aprendas a usarlo. | أترك لك دليل الاستعمال كي تتعلم استعماله. | I'm leaving you the manual so that you learn to use it.
+> He comprado un sensor para ahorrar luz. | اشتريت مستشعرًا لأوفّر الكهرباء. | I've bought a sensor to save electricity.
+? Te dejo las instrucciones para que las ___. | leas / lees / leer | شخصان: para que + subjuntivo. | Two people: para que + subjunctive.
+? Uso este cable para ___ el móvil. | cargar / cargue / cargo | الشخص نفسه: para + مصدر. | The same person: para + infinitive.
+? Habla más alto para que te ___ todos. | oigan / oyen / oír | شخصان: oigan. | Two different people: oigan.
+? Bajo la música para que el bebé no se ___. | despierte / despierta / despertar | شخصان: despierte. | Two people: despierte.
+? Te llamo para ___ me ayudes con el robot. | que / de / a | قبل subjuntivo نحتاج que. | Before the subjunctive we need que.
+? Pongo dos alarmas para no ___ tarde. | llegar / llegue / llego | الشخص نفسه: مصدر. | The same person: infinitive.
+# Antes de que se rompa | قبل أن ينكسر | Before it breaks
+rule | antes de que + subjuntivo: Vámonos antes de que llueva. والشخص نفسه: antes de salir. | antes de que + subjunctive: Vámonos antes de que llueva. The same person: antes de salir.
+rule | sin que + subjuntivo: Sale sin que nadie lo vea. والشخص نفسه: Sale sin hablar. | sin que + subjunctive: Sale sin que nadie lo vea. The same person: Sale sin hablar.
+- antes de que sea tarde | قبل فوات الأوان | before it's too late
+- antes de que te vayas | قبل أن ترحل | before you go
+- sin que nadie lo sepa | دون أن يعرف أحد | without anyone knowing
+- sin hacer ruido | دون إحداث صوت | without making a noise
+> Guarda el trabajo antes de que se apague el ordenador. | احفظ عملك قبل أن ينطفئ الحاسوب. | Save your work before the computer switches off.
+> El robot limpia la casa sin que yo haga nada. | ينظّف الروبوت البيت دون أن أفعل شيئًا. | The robot cleans the house without my doing anything.
+? Guarda el archivo antes de que se ___ la luz. | vaya / va / ir | antes de que + subjuntivo: vaya. | antes de que + subjunctive: vaya.
+? Apaga siempre el horno antes de ___ de casa. | salir / salgas / sales | الشخص نفسه: antes de + مصدر. | The same person: antes de + infinitive.
+? Mi hija sale de la habitación sin que yo la ___. | vea / veo / ver | sin que + subjuntivo: vea. | sin que + subjunctive: vea.
+? No puedo abrir la caja sin ___ la tapa. | romper / rompa / rompo | الشخص نفسه: sin + مصدر. | The same person: sin + infinitive.
+? Tenemos que llegar antes ___ que cierren. | de / a / por | العبارة: antes de que. | The phrase: antes de que.
+? La puerta se abre sin que tú ___ nada. | toques / tocas / tocar | sin que + subjuntivo: toques. | sin que + subjunctive: toques.
+
+@lesson G2 | Cuando + subjuntivo | cuando مع المستقبل | Cuando + subjunctive
+intro | الجملة نفسها بمعنيين: Cuando llego عادةً، و Cuando llegue في المستقبل. | One word, two meanings: Cuando llego is a habit, Cuando llegue is about the future.
+sum | مستقبل: Cuando llegue, te llamaré. عادة: Cuando llego, me ducho. ومثلها en cuanto وhasta que. | Future: Cuando llegue, te llamaré. Habit: Cuando llego, me ducho. The same goes for en cuanto and hasta que.
+# Cuando llegue, te llamaré | عندما أصل سأتصل بك | When I arrive, I'll call you
+rule | المستقبل: cuando + subjuntivo، لا مستقبل أبدًا: Cuando llegue, te llamaré. | The future: cuando + subjunctive, never the future tense: Cuando llegue, te llamaré.
+rule | العادة والماضي: indicativo: Cuando llego, ceno. Cuando llegué, cené. | Habits and the past: indicative: Cuando llego, ceno. Cuando llegué, cené.
+rule | السؤال ¿Cuándo? يأخذ المستقبل: ¿Cuándo vendrás? | The question ¿Cuándo? does take the future: ¿Cuándo vendrás?
+- cuando seas mayor | عندما تكبر | when you're older
+- cuando tenga tiempo | عندما يكون عندي وقت | when I have time
+- cuando quieras | متى شئت | whenever you like
+- Cuando llueve, no salgo. | عندما تمطر لا أخرج. | When it rains, I don't go out.
+> Cuando arreglen el ascensor, subiremos la nevera. | عندما يصلحون المصعد سنرفع الثلاجة. | When they fix the lift, we'll take the fridge up.
+> Cuando era niño, desmontaba todos los relojes. | عندما كنت طفلًا كنت أفكك كل الساعات. | When I was a child, I used to take all the clocks apart.
+? Mañana, cuando ___ a Lima, te llamaré. | llegue / llego / llegaré | المستقبل: cuando + subjuntivo. | The future: cuando + subjunctive.
+? Todos los días, cuando ___ a casa, me quito los zapatos. | llego / llegue / llegar | عادة: indicativo. | A habit: indicative.
+? Te lo explicaré cuando ___ tiempo, hija. | tengas / tienes / tendrás | المستقبل: subjuntivo: tengas. | The future: subjunctive: tengas.
+? Cuando mis hijos ___ mayores, viajaré más. | sean / son / serán | المستقبل: subjuntivo: sean. | The future: subjunctive: sean.
+? Cuando ___ el ordenador, trabajaba en una biblioteca. | se estropeó / se estropee / se estropeará | حدث في الماضي: indicativo. | A past event: indicative.
+? ¿Cuándo ___ el técnico? – Pasado mañana. | vendrá / venga / venir | السؤال ¿cuándo? يأخذ المستقبل. | The question ¿cuándo? takes the future.
+# En cuanto, hasta que | حالما، حتى | As soon as, until
+rule | en cuanto = حالما، وhasta que = حتى: مع المستقبل subjuntivo: En cuanto lo sepa, te aviso. | en cuanto = as soon as, hasta que = until: for the future, subjunctive: En cuanto lo sepa, te aviso.
+rule | في الماضي indicativo: Esperé hasta que llegó. En cuanto me vio, sonrió. | In the past, indicative: Esperé hasta que llegó. En cuanto me vio, sonrió.
+- en cuanto pueda | حالما أستطيع | as soon as I can
+- hasta que vuelvas | حتى تعود | until you come back
+- hasta que me llamen | إلى أن يتصلوا بي | until they ring me
+- En cuanto me vio, sonrió. | ابتسم حالما رآني. | He smiled as soon as he saw me.
+> No enchufe el aparato hasta que esté seco. | لا توصل الجهاز بالكهرباء حتى يجف. | Don't plug the device in until it's dry.
+> En cuanto termine la actualización, reinícialo. | أعد تشغيله حالما ينتهي التحديث. | As soon as the update is finished, restart it.
+? En cuanto yo ___ algo, te aviso. | sepa / sé / saber | المستقبل: subjuntivo: sepa. | The future: subjunctive: sepa.
+? Espera aquí hasta que yo ___. | vuelva / vuelvo / volver | المستقبل: subjuntivo: vuelva. | The future: subjunctive: vuelva.
+? No tires la caja hasta que el aparato ___ bien. | funcione / funciona / funcionar | لم يحدث بعد: subjuntivo. | It hasn't happened yet: subjunctive.
+? Ayer esperamos hasta que ___ la lluvia. | paró / pare / parar | في الماضي: indicativo. | In the past: indicative.
+? Avísame ___ termines, por favor. | en cuanto / antes de / para | حالما تنتهي: en cuanto. والأخريان تحتاجان que. | As soon as: en cuanto. The other two would need que.
+? En cuanto ___ la noticia, mi madre me llamó. | oyó / oiga / oír | في الماضي: indicativo: oyó. | In the past: indicative: oyó.
+
+@lesson R1 | La cinta de Valencia (8): Antes de que caiga | شريط فالنسيا (8): قبل أن ينهار | The Valencia tape (8): Before it falls
+intro | في الحلقة الماضية وجد سمير وأمبارو البيت الأزرق، لكنه سيُهدم بعد أيام قليلة. | Last time Samir and Amparo found the blue house, but it is to be pulled down in a few days.
+sum | دخل سمير البيت بإذن البلدية، ووجد على الجدار حرفين: J. وR. فمن هي R؟ | Samir went in with the council's permission and found two letters on the wall: J. and R. So who is R.?
+# Dentro de la casa azul | داخل البيت الأزرق | Inside the blue house
+rule | اقرأ وابحث عن antes de que وعن cuando مع المستقبل. | Read and look for antes de que, and for cuando with the future.
+- el permiso | الإذن | permission
+- la linterna | المصباح اليدوي | torch
+- la vía | السكة الحديدية | railway line
+- el lápiz | قلم الرصاص | pencil
+> «Tenemos que entrar antes de que la derriben», dijo Samir. | قال سمير: «يجب أن ندخل قبل أن يهدموه». | “We have to get in before they pull it down,” said Samir.
+> El ayuntamiento les dio permiso: una hora, con casco y linterna. | أعطتهما البلدية إذنًا: ساعة واحدة، مع خوذة ومصباح يدوي. | The council gave them permission: one hour, with helmets and a torch.
+> «Cuando oigáis la sirena, salid enseguida», les dijo un obrero en la entrada. | قال لهما عامل عند المدخل: «عندما تسمعان الصفارة اخرجا فورًا». | “When you hear the siren, come straight out,” a workman told them at the entrance.
+> En el tercer piso, una habitación daba a las viejas vías del tren. | في الطابق الثالث كانت غرفة تطل على سكة القطار القديمة. | On the third floor, one room looked out on the old railway line.
+> Samir puso la cinta allí mismo, y la voz llenó otra vez la habitación. | شغّل سمير الشريط هناك نفسه، فملأ الصوت الغرفة من جديد. | Samir played the tape right there, and the voice filled the room again.
+> En la pared, alguien había escrito a lápiz: «J. y R., 1973». Abajo sonó la sirena. | على الجدار كتب أحدهم بقلم رصاص: «J. وR.، 1973». وفي الأسفل انطلقت الصفارة. | Written on the wall in pencil: “J. and R., 1973.” Downstairs the siren sounded.
+? Samir quiere entrar antes de que ___ la casa. | derriben / derriban / derribar | antes de que + subjuntivo. | antes de que + subjunctive.
+? El permiso es para ___. | una hora / un día / una semana | una hora, con casco y linterna. | una hora, con casco y linterna.
+? Tienen que salir cuando ___ la sirena. | oigan / oyen / oirán | المستقبل: cuando + subjuntivo. | The future: cuando + subjunctive.
+? La habitación está en el ___ piso. | tercer / primer / quinto | En el tercer piso… | En el tercer piso…
+? En la pared hay ___ escritas a lápiz. | dos letras / tres cartas / dos canciones | «J. y R., 1973». | «J. y R., 1973».
+? La habitación daba a ___. | las vías del tren / las montañas / un parque | una habitación daba a las vías del tren. | una habitación daba a las vías del tren.
+# Lugares y letras | أماكن وحروف | Places and letters
+rule | dar a = يطل على: La ventana da al mar. El balcón da a la calle. | dar a = to look out on: La ventana da al mar. El balcón da a la calle.
+rule | الطوابق: el primer piso، el tercer piso، لكن el segundo، el cuarto. | Floors: el primer piso, el tercer piso, but el segundo, el cuarto.
+- dar al mar | يطل على البحر | to look out on the sea
+- escribir a lápiz | يكتب بقلم رصاص | to write in pencil
+- enseguida | فورًا | straight away
+- la entrada | المدخل | the entrance
+> Mi habitación da a un patio lleno de plantas. | تطل غرفتي على ساحة داخلية مليئة بالنباتات. | My room looks out on a courtyard full of plants.
+> Rellene el formulario a mano y en letras mayúsculas. | املأ الاستمارة بخط اليد وبحروف كبيرة. | Fill in the form by hand and in capital letters.
+? El balcón ___ a la plaza. | da / está / es | العبارة: dar a. | The phrase: dar a.
+? Vivo en el ___ piso, sin ascensor. | tercer / tercero / terceros | قبل اسم مذكر: tercer. | Before a masculine noun: tercer.
+? Firme con bolígrafo, no ___ lápiz. | a / de / por | العبارة: escribir a lápiz. | The phrase: escribir a lápiz.
+? Las ventanas del salón ___ al parque. | dan / da / son | ventanas جمع: dan al parque. | ventanas is plural: dan al parque.
+? Espere aquí, vuelvo ___. | enseguida / anoche / todavía | سأعود فورًا: enseguida. | Back straight away: enseguida.
+
+@lesson Q1 | Repaso: unidad 40 | مراجعة الوحدة 40 | Review: unit 40
+intro | مراجعة الأجهزة والاختراعات، وPara que وAntes de que وSin que، وCuando مع المستقبل. | Review of devices and inventions, para que, antes de que, sin que, and cuando for the future.
+sum | راجعنا الوحدة 40. وصلنا إلى نصف B1! التالي: عالم العمل، وكيف ننقل كلام الآخرين. | Unit 40 reviewed. You're halfway through B1! Next: the world of work and reporting what people say.
+words
+# Cuando lo arregles… | عندما تصلحه... | When you fix it…
+rule | شخصان: para que lo uses، antes de que salgas. الشخص نفسه: para usarlo، antes de salir. | Two people: para que lo uses, antes de que salgas. The same person: para usarlo, antes de salir.
+rule | مستقبل: cuando llegue، en cuanto pueda، hasta que venga. عادة أو ماضٍ: indicativo. | Future: cuando llegue, en cuanto pueda, hasta que venga. Habit or past: indicative.
+- cuando esté listo | عندما يصبح جاهزًا | when it's ready
+- para que funcione | كي يعمل | so that it works
+- sin que se rompa | دون أن ينكسر | without it breaking
+- hasta que lo arreglen | إلى أن يصلحوه | until they fix it
+> Cambia la pila para que el reloj no se pare. | غيّر البطارية كي لا تتوقف الساعة. | Change the battery so that the clock doesn't stop.
+> Cuando tenga la patente, venderé mi invento. | عندما أحصل على براءة الاختراع سأبيع اختراعي. | When I have the patent, I'll sell my invention.
+? Cuando ___ el nuevo modelo, compraré uno. | salga / sale / saldrá | المستقبل: cuando + subjuntivo. | The future: cuando + subjunctive.
+? Te lo escribo para que no lo ___. | olvides / olvidas / olvidar | شخصان: para que + subjuntivo. | Two people: para que + subjunctive.
+? Cierra bien la caja para ___ el polvo. | evitar / evites / evitas | الشخص نفسه: para + مصدر. | The same person: para + infinitive.
+? Todas las noches, cuando ___, leo un poco. | me acuesto / me acueste / acostarme | عادة: indicativo. | A habit: indicative.
+? No abras la puerta hasta que yo te lo ___. | diga / digo / decir | لم يحدث بعد: subjuntivo. | It hasn't happened yet: subjunctive.
+? El mando no funciona: hay que cambiar las ___. | pilas / averías / patentes | الطاقة من البطاريات: pilas. | Its power comes from batteries: pilas.
+? Se ha ___ el horno y no puedo hacer pan. | estropeado / facilitado / actualizado | تعطّل: estropearse. | It broke down: estropearse.
+? Salid antes de que ___ de noche. | sea / es / ser | antes de que + subjuntivo. | antes de que + subjunctive.

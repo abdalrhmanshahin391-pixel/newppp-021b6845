@@ -1,0 +1,235 @@
+@unit 11 | المدينة والطريق | Getting around town
+
+@words W1 | أماكن في المدينة | Places in town
+la plaza | الساحة | square | La plaza es muy antigua. | الساحة قديمة جدًا. | The square is very old. | ⛲
+el parque | الحديقة العامة | park | Hay muchos niños en el parque. | في الحديقة أطفال كثيرون. | There are many children in the park. | 🌳
+el museo | المتحف | museum | El museo cierra los lunes. | المتحف يغلق أيام الاثنين. | The museum closes on Mondays. | 🏛️
+la biblioteca | المكتبة (لاستعارة الكتب) | library | Estudio en la biblioteca. | أدرس في المكتبة. | I study in the library. | 📚
+la estación | المحطة | station | La estación está cerca. | المحطة قريبة. | The station is nearby. | 🚉
+la parada | موقف الحافلة | (bus) stop | La parada está en esta calle. | الموقف في هذا الشارع. | The stop is on this street. | 🚏
+el puente | الجسر | bridge | El río pasa por debajo del puente. | النهر يمرّ تحت الجسر. | The river runs under the bridge. | 🌉
+la mezquita | المسجد | mosque | La mezquita de Córdoba es famosa. | مسجد قرطبة مشهور. | The Mosque of Córdoba is famous. | 🕌
+el ayuntamiento | مبنى البلدية | town hall | El ayuntamiento está en la plaza. | البلدية في الساحة. | The town hall is on the square. | 🏢
+el centro | وسط المدينة | town centre | Vivo en el centro. | أسكن في وسط المدينة. | I live in the centre. | 🏙️
+la piscina | المسبح | swimming pool | La piscina abre en junio. | المسبح يفتح في حزيران. | The pool opens in June. | 🏊
+el estadio | الملعب، الاستاد | stadium | El estadio es enorme. | الملعب ضخم. | The stadium is huge. | 🏟️
+* Los sábados vamos al {parque}. | أيام السبت نذهب إلى الحديقة. | On Saturdays we go to the park.
+* ¿Dónde está la {estación} de tren? | أين محطة القطار؟ | Where is the train station?
+* En Madrid hay muchos {museos}. | في مدريد متاحف كثيرة. | There are many museums in Madrid.
+* La {biblioteca} abre a las nueve. | المكتبة تفتح في التاسعة. | The library opens at nine.
+* Hay un café en la {plaza}. | يوجد مقهى في الساحة. | There is a café in the square.
+* Hay cinco {puentes} en mi ciudad. | في مدينتي خمسة جسور. | There are five bridges in my city.
+
+@lesson S1 | Preguntar el camino | السؤال عن الطريق | Asking the way
+intro | نحن في مدينة جديدة ونبحث عن مكان. كيف نسأل الناس في الشارع بلطف، وكيف نفهم الجواب؟ | We are in a new city looking for a place. How do we ask people in the street politely, and understand the answer?
+sum | Perdone، ¿dónde está…? والجواب: Está a la derecha، está cerca، a cinco minutos. | Perdone, ¿dónde está…? And the answer: Está a la derecha, está cerca, a cinco minutos.
+# Perdone, ¿dónde está…? | عفوًا، أين…؟ | Excuse me, where is…?
+rule | نبدأ بـ Perdona (لشاب) أو Perdone (لشخص لا نعرفه، usted). | We start with Perdona (to a young person) or Perdone (to someone we don't know, usted).
+rule | مكان محدد: ¿Dónde está el museo? أي مكان: ¿Hay una farmacia por aquí? | A definite place: ¿Dónde está el museo? Any one: ¿Hay una farmacia por aquí?
+rule | سؤال مفيد: ¿Para ir a la estación? | A useful question: ¿Para ir a la estación?
+- Perdone, señora. | عفوًا يا سيدتي. | Excuse me, madam.
+- ¿Hay un banco por aquí? | هل يوجد بنك قريب من هنا؟ | Is there a bank around here?
+- ¿Para ir al centro? | كيف أذهب إلى وسط المدينة؟ | How do I get to the centre?
+- No soy de aquí. | لست من هنا. | I'm not from here.
+- Muy amable. | هذا لطف منك. | That's very kind.
+> Perdone, ¿dónde está la parada del autobús? | عفوًا، أين موقف الحافلة؟ | Excuse me, where is the bus stop?
+> Lo siento, no soy de aquí. | آسف، لست من هنا. | I'm sorry, I'm not from here.
+? ___, señora. ¿Dónde está el museo? | Perdone / Perdona / Adiós | السيدة: usted، إذن Perdone. | A lady: usted, so Perdone.
+? ¿Dónde ___ la estación, por favor? | está / hay / están | نسأل عن مكان محدد بـ está. | We ask about a definite place with está.
+? ¿___ una farmacia por aquí? | Hay / Está / Es | una farmacia = أي صيدلية: hay. | una farmacia = any pharmacy: hay.
+? ¿Para ___ al centro, por favor? | ir / voy / va | بعد para يأتي المصدر. | After para we use the infinitive.
+? Lo siento, no soy ___ aquí. | de / en / a | العبارة: ser de aquí. | The phrase: ser de aquí.
+? ¿Hay un banco ___ aquí? | por / a / en | por aquí = قريب من هنا. | por aquí = around here.
+# A la derecha, a la izquierda | يمينًا ويسارًا | Right and left
+rule | الاتجاه: a la derecha (يمينًا)، a la izquierda (يسارًا)، todo recto (إلى الأمام). | Direction: a la derecha (right), a la izquierda (left), todo recto (straight on).
+rule | البعد: está cerca، está lejos، está a diez minutos. | Distance: está cerca, está lejos, está a diez minutos.
+rule | للترتيب: la primera calle، la segunda calle، la tercera calle. | Order: la primera calle, la segunda calle, la tercera calle.
+- a la izquierda | يسارًا | on the left
+- la primera calle | الشارع الأول | the first street
+- la segunda calle | الشارع الثاني | the second street
+- Está lejos. | هو بعيد. | It's far.
+- a cinco minutos a pie | خمس دقائق مشيًا | five minutes on foot
+> El museo está en la segunda calle a la derecha. | المتحف في الشارع الثاني على اليمين. | The museum is on the second street on the right.
+> La estación está a diez minutos a pie. | المحطة على بعد عشر دقائق مشيًا. | The station is ten minutes away on foot.
+? La plaza está ___ la izquierda. | a / de / con | العبارة: a la izquierda. | The phrase: a la izquierda.
+? El museo está ___: a dos minutos de aquí. | cerca / lejos / recto | دقيقتان فقط: cerca. | Only two minutes: cerca.
+? Es la ___ calle a la derecha. | primera / primero / primer | calle مؤنث: primera. | calle is feminine: primera.
+? El estadio está ___: a diez kilómetros. | lejos / cerca / todo | عشرة كيلومترات: lejos. | Ten kilometres: lejos.
+? Está a cinco minutos ___ pie. | a / en / con | مشيًا: a pie. | On foot: a pie.
+? Primera, ___, tercera. | segunda / segundo / dos | الترتيب بالمؤنث: primera، segunda، tercera. | The feminine order: primera, segunda, tercera.
+
+@words W2 | المواصلات والاتجاهات | Transport and directions
+el autobús | الحافلة | bus | El autobús llega a las ocho. | الحافلة تصل في الثامنة. | The bus arrives at eight. | 🚌
+el metro | المترو | underground | El metro es rápido y barato. | المترو سريع ورخيص. | The underground is fast and cheap. | 🚇
+el tren | القطار | train | El tren sale a las diez. | القطار ينطلق في العاشرة. | The train leaves at ten. | 🚆
+el coche | السيارة | car | Mi coche es pequeño. | سيارتي صغيرة. | My car is small. | 🚗
+el taxi | سيارة الأجرة | taxi | Vamos en taxi al hotel. | نذهب إلى الفندق بسيارة أجرة. | We go to the hotel by taxi. | 🚕
+la bicicleta | الدراجة | bicycle | Voy al trabajo en bicicleta. | أذهب إلى العمل بالدراجة. | I go to work by bicycle. | 🚲
+el semáforo | الإشارة الضوئية | traffic light | El semáforo está rojo. | الإشارة حمراء. | The traffic light is red. | 🚦
+la esquina | زاوية الشارع | (street) corner | El banco está en la esquina. | البنك عند الزاوية. | The bank is on the corner. | 📐
+girar | ينعطف | to turn | Aquí no puedes girar. | هنا لا يمكنك أن تنعطف. | You can't turn here. | ↩️
+cruzar | يقطع، يعبر | to cross | No puedes cruzar la calle ahora. | لا يمكنك أن تقطع الشارع الآن. | You can't cross the street now. | 🚸
+a la derecha | على اليمين | on the right, to the right | La parada está a la derecha. | الموقف على اليمين. | The stop is on the right. | 👉
+todo recto | إلى الأمام مباشرة | straight on | Para ir a la plaza, todo recto. | إلى الساحة: إلى الأمام مباشرة. | For the square, straight on. | ⬆️
+* El {semáforo} está verde: vamos. | الإشارة خضراء: هيا. | The light is green: let's go.
+* Mi hermano va en {metro} a clase. | أخي يذهب إلى الدرس بالمترو. | My brother goes to class by underground.
+* ¿A qué hora sale el {autobús}? | متى تنطلق الحافلة؟ | What time does the bus leave?
+* Hay dos {taxis} en la plaza. | توجد سيارتا أجرة في الساحة. | There are two taxis in the square.
+* La farmacia está en esta {esquina}. | الصيدلية عند هذه الزاوية. | The pharmacy is on this corner.
+* Los {trenes} de España son rápidos. | قطارات إسبانيا سريعة. | Trains in Spain are fast.
+
+@lesson G1 | Hago, salgo, pongo, vengo | أفعال تأخذ go مع yo | Verbs with -go for yo
+intro | أفعال كثيرة الاستعمال يتغيّر شكلها مع yo فقط وتنتهي بـ go: hacer، salir، poner، venir. | Some very common verbs have a special yo form ending in -go: hacer, salir, poner, venir.
+sum | yo hago، salgo، pongo، vengo، tengo. وباقي الأشخاص عادية تقريبًا: sales، hace، ponemos. | yo hago, salgo, pongo, vengo, tengo. The other persons are nearly regular: sales, hace, ponemos.
+# Hacer y poner | يفعل ويضع | To do and to put
+rule | hacer: hago، haces، hace، hacemos، hacéis، hacen. | hacer: hago, haces, hace, hacemos, hacéis, hacen.
+rule | poner: pongo، pones، pone، ponemos، ponéis، ponen. | poner: pongo, pones, pone, ponemos, ponéis, ponen.
+rule | hacer = يفعل ويصنع: Hago deporte. Hago una tarta. | hacer = to do and to make: Hago deporte. Hago una tarta.
+- hago | أفعل، أصنع | I do, I make
+- haces | تفعل | you do
+- hacemos | نفعل | we do
+- pongo | أضع | I put
+- pone | هو يضع | he puts
+> Hago los deberes en la biblioteca. | أعمل واجباتي في المكتبة. | I do my homework in the library.
+> Pongo el móvil en la mochila. | أضع الهاتف في حقيبة الظهر. | I put my phone in my backpack.
+? Yo ___ deporte en el parque. | hago / hace / hacen | مع yo: hago. | With yo: hago.
+? ¿Qué ___ tú los sábados? | haces / hago / hacéis | مع tú: haces. | With tú: haces.
+? Yo ___ el libro en la mesa. | pongo / pones / pone | مع yo: pongo. | With yo: pongo.
+? Nosotros ___ una paella. | hacemos / hacéis / hacen | مع nosotros: hacemos. | With nosotros: hacemos.
+? Mi padre ___ las llaves en la mesa. | pone / pongo / pones | هو: pone. | He: pone.
+? Mis hijos ___ los deberes por la tarde. | hacen / hace / hago | هم: hacen. | They: hacen.
+# Salir y venir | يخرج ويأتي | To go out and to come
+rule | salir: salgo، sales، sale، salimos، salís، salen. | salir: salgo, sales, sale, salimos, salís, salen.
+rule | venir: vengo، vienes، viene، venimos، venís، vienen. لاحظ ie. | venir: vengo, vienes, viene, venimos, venís, vienen. Notice the ie.
+rule | salir de = يخرج من. venir a = يأتي إلى. venir de = يأتي من. | salir de = to leave a place. venir a = to come to. venir de = to come from.
+- salgo de casa | أخرج من البيت | I leave home
+- El tren sale. | القطار ينطلق. | The train leaves.
+- vengo | آتي | I come
+- ¿Vienes? | هل تأتي؟ | Are you coming?
+- vienen | هم يأتون | they come
+> Salgo de casa a las siete y media. | أخرج من البيت في السابعة والنصف. | I leave home at half past seven.
+> Mis primos vienen a Amán en verano. | أبناء عمي يأتون إلى عمّان في الصيف. | My cousins come to Amman in summer.
+? Yo ___ de casa a las ocho. | salgo / sales / sale | مع yo: salgo. | With yo: salgo.
+? El autobús ___ a las seis. | sale / salgo / salen | الحافلة مفرد: sale. | One bus: sale.
+? Yo ___ de la estación. | vengo / viene / venimos | مع yo: vengo. | With yo: vengo.
+? Marta, ¿tú ___ al cine con nosotros? | vienes / viene / vienen | مع tú: vienes (e تصير ie). | With tú: vienes (e becomes ie).
+? Salimos ___ la clase a la una. | de / en / con | نخرج من: salir de. | To leave a place: salir de.
+? Mis abuelos ___ a comer el viernes. | vienen / vienes / venimos | هم: vienen. | They: vienen.
+# Vamos en metro | نذهب بالمترو | We go by underground
+rule | وسيلة النقل مع en: voy en metro، en tren، en coche. | Transport takes en: voy en metro, en tren, en coche.
+rule | لكن مشيًا: a pie. | But on foot: a pie.
+rule | الركوب والنزول في المترو والحافلة: subir a، bajar de. | Getting on and off: subir a, bajar de.
+- en tren | بالقطار | by train
+- en coche | بالسيارة | by car
+- a pie | مشيًا | on foot
+- Subo al autobús. | أصعد إلى الحافلة. | I get on the bus.
+- Bajo del metro. | أنزل من المترو. | I get off the underground.
+> Voy a la universidad en autobús y vuelvo a pie. | أذهب إلى الجامعة بالحافلة وأعود مشيًا. | I go to university by bus and walk back.
+> Bajamos en la próxima parada. | ننزل في الموقف القادم. | We get off at the next stop.
+? Voy a Sevilla ___ tren. | en / a / con | وسيلة النقل مع en. | Transport takes en.
+? La casa está cerca. Vamos ___ pie. | a / en / por | مشيًا: a pie. | On foot: a pie.
+? ¿Vienes en ___ o a pie? | coche / parada / puente | السيارة وسيلة نقل: en coche. | A car is a means of transport: en coche.
+? Subimos ___ autobús en la plaza. | al / del / en | الصعود: subir a. | To get on: subir a.
+? Bajo ___ metro en el centro. | del / al / en | النزول: bajar de. | To get off: bajar de.
+? ___ del autobús en la plaza. | Bajamos / Subimos / Ponemos | مع del النزول: bajar del autobús. | With del we get off: bajar del autobús.
+
+@lesson G2 | Gira, sigue, toma | فعل الأمر | The imperative
+intro | لنشرح الطريق نستعمل الأمر: انعطف، تابع، خذ. شكل مع tú وشكل مع usted. | To give directions we use the imperative: turn, go on, take. One form for tú and one for usted.
+sum | tú: gira، cruza، sigue. usted: gire، cruce، siga. | tú: gira, cruza, sigue. usted: gire, cruce, siga.
+# Con un amigo: tú | مع صديق: tú | With a friend: tú
+rule | أمر tú مثل المضارع مع él: él gira ← ¡gira! él come ← ¡come! | The tú imperative looks like the él form: él gira → ¡gira! él come → ¡come!
+rule | أفعال قصيرة شاذة: haz (hacer)، pon (poner)، sal (salir)، ven (venir)، ve (ir). | Short irregular ones: haz (hacer), pon (poner), sal (salir), ven (venir), ve (ir).
+rule | الفعل seguir يصير sigue: Sigue todo recto. | seguir → sigue: Sigue todo recto.
+- Gira a la derecha. | انعطف يمينًا. | Turn right.
+- Cruza la plaza. | اقطع الساحة. | Cross the square.
+- Sigue todo recto. | تابع إلى الأمام. | Go straight on.
+- Toma la segunda calle. | خذ الشارع الثاني. | Take the second street.
+- Ven aquí. | تعالَ إلى هنا. | Come here.
+- Pon el libro aquí. | ضع الكتاب هنا. | Put the book here.
+> Cruza la calle y gira a la izquierda. | اقطع الشارع وانعطف يسارًا. | Cross the street and turn left.
+> Sal del metro y sigue todo recto. | اخرج من المترو وتابع إلى الأمام. | Leave the underground and go straight on.
+? Omar, ___ a la derecha en la esquina. | gira / girar / giran | الأمر مع tú: gira. | The tú imperative: gira.
+? Lina, ___ todo recto hasta el semáforo, por favor. | sigue / seguir / siguen | seguir ← sigue. | seguir → sigue.
+? Hijo, ¡___ aquí ahora! | ven / venir / vienen | venir شاذ: ven. | venir is irregular: ven.
+? Marta, ___ la mesa, por favor. | pon / poner / ponen | poner شاذ: pon. | poner is irregular: pon.
+? Pablo, por favor, ___ tus deberes ahora. | haz / hacer / hacen | hacer شاذ: haz. | hacer is irregular: haz.
+? Sara, ¡___ más despacio, por favor! | come / comer / comen | مثل él: come. | Like the él form: come.
+# Con respeto: usted | باحترام: usted | With respect: usted
+rule | أفعال -ar تأخذ e: gire، cruce، tome. | -ar verbs take e: gire, cruce, tome.
+rule | أفعال -er و-ir تأخذ a: coma، abra، siga. | -er and -ir verbs take a: coma, abra, siga.
+rule | cruzar ← cruce (z تصير c قبل e). ir ← vaya. | cruzar → cruce (z becomes c before e). ir → vaya.
+- Gire a la izquierda. | انعطف يسارًا (usted). | Turn left. (formal)
+- Tome el metro. | خذ المترو (usted). | Take the underground. (formal)
+- Cruce el puente. | اعبر الجسر (usted). | Cross the bridge. (formal)
+- Siga todo recto. | تابع إلى الأمام (usted). | Go straight on. (formal)
+- Perdone. | عفوًا (usted). | Excuse me. (formal)
+> Señora, siga todo recto y gire a la derecha. | سيدتي، تابعي إلى الأمام وانعطفي يمينًا. | Madam, go straight on and turn right.
+> Tome el autobús 12 y baje en la plaza. | خذ الحافلة 12 وانزل في الساحة. | Take bus 12 and get off at the square.
+? Señor Ruiz, por favor, ___ la primera calle. | tome / toma / tomas | مع usted: tome. | With usted: tome.
+? Señora, por favor, ___ a la izquierda. | gire / gira / giro | مع usted: gire. | With usted: gire.
+? Señor, ___ el puente, por favor. | cruce / cruza / cruces | مع usted: cruce. | With usted: cruce.
+? Doctora, ___ todo recto, por favor. | siga / sigue / sigo | مع usted: siga. | With usted: siga.
+? Nora, hija, ___ la calle con cuidado. | cruza / cruce / crucen | ابنتي: tú، إذن cruza. | My daughter: tú, so cruza.
+? Señora, ___ la puerta, por favor. | abra / abre / abro | مع usted: abra. | With usted: abra.
+
+@lesson R1 | Lectura: ¿Dónde está el museo? | نص للقراءة: أين المتحف؟ | Reading: Where is the museum?
+intro | سلمى في غرناطة لأول مرة. تريد أن تصل إلى المتحف قبل الخامسة، فتسأل الناس. | Salma is in Granada for the first time. She wants to get to the museum before five, so she asks people.
+sum | فهمنا وصف طريق كاملًا، وصرنا نستعمل hasta وdespués لنرتّب الخطوات. | We understood a whole route and can put the steps in order with hasta and después.
+# Una tarde en Granada | عصر يوم في غرناطة | An afternoon in Granada
+rule | اقرأ الحوار وارسم الطريق على ورقة. انتبه: السيد يستعمل usted والبنت تستعمل tú. | Read and draw the route on paper. Notice: the man uses usted and the girl uses tú.
+- hasta | حتى، إلى | as far as, until
+- después | بعد ذلك | then, afterwards
+- cerrado | مغلق | closed
+- al final de | في آخر | at the end of
+> Salma: Perdone, señor. ¿Para ir al museo? | سلمى: عفوًا يا سيدي. كيف أذهب إلى المتحف؟ | Salma: Excuse me, sir. How do I get to the museum?
+> Señor: Siga todo recto hasta el semáforo. | السيد: تابعي إلى الأمام حتى الإشارة. | Man: Go straight on as far as the traffic light.
+> Señor: Después, gire a la izquierda y cruce el puente. | السيد: بعد ذلك انعطفي يسارًا واعبري الجسر. | Man: Then turn left and cross the bridge.
+> Salma: Muchas gracias. ¿Está lejos? | سلمى: شكرًا جزيلًا. هل هو بعيد؟ | Salma: Thank you very much. Is it far?
+> Señor: No, a diez minutos a pie. | السيد: لا، عشر دقائق مشيًا. | Man: No, ten minutes on foot.
+> Salma: Hola, perdona. ¿Es este el museo? | سلمى: مرحبًا، عفوًا. هل هذا هو المتحف؟ | Salma: Hi, excuse me. Is this the museum?
+> Chica: Sí, pero hoy es lunes: está cerrado. | البنت: نعم، لكن اليوم الاثنين: هو مغلق. | Girl: Yes, but today is Monday: it's closed.
+> Chica: ¡Ven a la mezquita conmigo! Está al final de la calle. | البنت: تعالي معي إلى المسجد! هو في آخر الشارع. | Girl: Come to the mosque with me! It's at the end of the street.
+? Salma quiere ir ___. | al museo / a la estación / al puente | سلمى: ¿Para ir al museo? | Salma: ¿Para ir al museo?
+? El señor dice: «Siga hasta el ___». | semáforo / parque / estadio | النص: hasta el semáforo. | The text: hasta el semáforo.
+? Después, Salma gira ___. | a la izquierda / a la derecha / todo recto | النص: gire a la izquierda. | The text: gire a la izquierda.
+? El museo está a ___ minutos a pie. | diez / cinco / doce | السيد: a diez minutos a pie. | The man: a diez minutos a pie.
+? El museo está cerrado porque es ___. | lunes / domingo / jueves | البنت: hoy es lunes. | The girl: hoy es lunes.
+? La mezquita está al ___ de la calle. | final / centro / lado | النص: al final de la calle. | The text: al final de la calle.
+# Explicar un camino | شرح طريق | Explaining a route
+rule | نرتّب الخطوات: Primero… Después… Al final… | We put the steps in order: Primero… Después… Al final…
+rule | hasta = حتى: Sigue hasta la plaza. | hasta = as far as: Sigue hasta la plaza.
+rule | conmigo = معي، contigo = معك. لا نقول con mí. | conmigo = with me, contigo = with you. We never say con mí.
+- Primero, sigue recto. | أولًا، تابع إلى الأمام. | First, go straight on.
+- hasta la esquina | حتى الزاوية | as far as the corner
+- conmigo | معي | with me
+- contigo | معك | with you
+> Primero cruza la plaza y después toma la calle de la derecha. | أولًا اقطع الساحة ثم خذ الشارع الأيمن. | First cross the square, then take the street on the right.
+> Voy contigo hasta la parada. | أذهب معك حتى الموقف. | I'll go with you as far as the stop.
+? Sigue todo recto ___ la plaza. | hasta / de / con | نتابع حتى الساحة: hasta. | We go on as far as the square: hasta.
+? ___ cruza la calle; después gira a la derecha. | Primero / Al final / Hasta | الخطوة الأولى: Primero. | The first step: Primero.
+? ¿Vienes ___ al parque? Voy solo. | conmigo / con mí / con yo | معي: conmigo. | With me: conmigo.
+? Quiero hablar ___, Omar. ¿Tienes tiempo? | contigo / con ti / con tú | معك: contigo. | With you: contigo.
+? La biblioteca está ___ hoy: es domingo. | cerrada / cerrado / cierra | biblioteca مؤنث: cerrada. | biblioteca is feminine: cerrada.
+? La estación está al final ___ la avenida. | de / en / a | العبارة: al final de. | The phrase: al final de.
+
+@lesson Q1 | Repaso: unidad 11 | مراجعة الوحدة 11 | Review: unit 11
+intro | مراجعة أماكن المدينة والمواصلات وأفعال go وفعل الأمر. | Review of places in town, transport, the -go verbs and the imperative.
+sum | راجعنا الوحدة 11. التالي: يومنا من الاستيقاظ إلى النوم. | Unit 11 reviewed. Next: our day from waking up to going to bed.
+words
+# Por la ciudad | في المدينة | Around town
+rule | مع yo: hago، pongo، salgo، vengo. | With yo: hago, pongo, salgo, vengo.
+rule | الأمر: tú gira، toma، sigue. usted: gire، tome، siga. | The imperative: tú gira, toma, sigue. usted: gire, tome, siga.
+- ¿Está cerca? | هل هو قريب؟ | Is it near?
+- Tomo el metro. | آخذ المترو. | I take the underground.
+- Sigue hasta el puente. | تابع حتى الجسر. | Go on as far as the bridge.
+- Vengo del centro. | آتي من وسط المدينة. | I'm coming from the centre.
+> Perdone, ¿hay una parada de taxis por aquí? | عفوًا، هل يوجد موقف سيارات أجرة قريب؟ | Excuse me, is there a taxi rank around here?
+> Sí, gire a la derecha y siga hasta la esquina. | نعم، انعطف يمينًا وتابع حتى الزاوية. | Yes, turn right and go on as far as the corner.
+? Yo ___ del trabajo a las cinco. | salgo / sale / salen | مع yo: salgo. | With yo: salgo.
+? Señora, por favor, ___ la segunda calle. | tome / toma / tomo | مع usted: tome. | With usted: tome.
+? El semáforo está ___: no podemos cruzar. | rojo / verde / cerca | الإشارة الحمراء تعني توقّف. | A red light means stop.
+? Vamos a Toledo ___ autobús. | en / a / por | وسيلة النقل مع en. | Transport takes en.
+? Esperamos el autobús en la ___. | parada / piscina / mezquita | ننتظر الحافلة في الموقف. | We wait for the bus at the stop.
+? Amigo, ¡___ a mi casa esta tarde! | ven / viene / venir | venir مع tú: ven. | venir with tú: ven.
+? Leo y estudio en la ___. | biblioteca / piscina / esquina | نقرأ وندرس في المكتبة. | We read and study in the library.
+? Yo ___ la bicicleta al lado de la puerta. | pongo / pone / ponen | مع yo: pongo. | With yo: pongo.

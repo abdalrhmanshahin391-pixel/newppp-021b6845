@@ -1,0 +1,212 @@
+@unit 71 | الاقتصاد والعولمة | Economy and globalisation
+
+@words W1 | عالم مترابط | A connected world
+la globalización | العولمة | globalisation | La globalización acerca mercados y aleja decisiones. | العولمة تقرّب الأسواق وتُبعد القرارات. | Globalisation brings markets closer and decisions further away. | 🌐
+el arancel | الرسم الجمركي | tariff, customs duty | Subieron el arancel sobre el acero. | رفعوا الرسم الجمركي على الفولاذ. | They raised the tariff on steel. | 🛃
+la deslocalización | نقل الإنتاج إلى الخارج | offshoring | La deslocalización dejó sin trabajo a medio pueblo. | نقل المصنع إلى الخارج ترك نصف القرية بلا عمل. | Offshoring left half the town out of work. | 🏭
+la cadena de suministro | سلسلة التوريد | supply chain | Un solo barco paralizó la cadena de suministro. | سفينة واحدة شلّت سلسلة التوريد. | A single ship brought the supply chain to a halt. | 🚢
+la multinacional | الشركة المتعددة الجنسيات | multinational company | La multinacional tiene sede en doce países. | للشركة المتعددة الجنسيات مقرات في اثني عشر بلدًا. | The multinational has offices in twelve countries. | 🏢
+el monopolio | الاحتكار | monopoly | Un monopolio fija los precios que quiere. | الاحتكار يفرض الأسعار التي يريدها. | A monopoly sets whatever prices it wants. | 🎩
+la mano de obra | اليد العاملة | labour, workforce | Falta mano de obra cualificada en el sector. | تنقص اليد العاملة المؤهلة في القطاع. | There's a lack of skilled labour in the sector. | 👷
+el desabastecimiento | نفاد السلع من الأسواق | shortage of supplies | El desabastecimiento vació las farmacias. | نفاد السلع أفرغ الصيدليات. | The supply shortage emptied the pharmacies. | 🚱
+la franquicia | الامتياز التجاري | franchise | Abrió una franquicia en el centro comercial. | فتحت فرعًا بامتياز تجاري في المركز التجاري. | She opened a franchise in the shopping centre. | 🏪
+abaratar | يخفّض السعر أو الكلفة | to make cheaper | Buscan abaratar los costes del transporte. | يريدون خفض تكاليف النقل. | They're looking to cut transport costs. | ✂️
+encarecer | يرفع السعر | to make more expensive | La sequía puede encarecer el aceite. | قد يرفع الجفاف سعر الزيت. | The drought may push up the price of oil. | 🫒
+autosuficiente | مكتفٍ ذاتيًا | self-sufficient | Ningún país es del todo autosuficiente. | لا يوجد بلد مكتفٍ ذاتيًا تمامًا. | No country is entirely self-sufficient. | 🌾
+* Los {aranceles} encarecen los productos importados. | الرسوم الجمركية ترفع أسعار السلع المستوردة. | Tariffs make imported goods more expensive.
+* El envío masivo {abarató} la ropa. | خفّض الشحن بالجملة أسعار الملابس. | Mass shipping made clothes cheaper.
+* La isla es {autosuficiente} en energía. | الجزيرة مكتفية ذاتيًا في الطاقة. | The island is self-sufficient in energy.
+* Tras las inundaciones, se {encareció} la fruta. | بعد الفيضانات ارتفع سعر الفاكهة. | After the floods, fruit became more expensive.
+* Las {multinacionales} compiten con el comercio local. | الشركات الكبرى تنافس التجارة المحلية. | Multinationals compete with local shops.
+* El {desabastecimiento} duró hasta la primavera. | استمر نقص السلع حتى الربيع. | The shortages lasted until spring.
+
+@lesson S1 | Argumentar con cifras | نحاجج بالأرقام | Arguing with figures
+intro | الرقم لا يتكلم وحده: نحن من نجعله يتكلم. نتعلّم أن نقرأ النسب ونقارنها ونحذر من خداعها. | A figure doesn't speak for itself: we make it speak. We learn to read percentages, compare them and beware their tricks.
+sum | صرنا نقول: uno de cada cuatro، ronda los mil euros، en términos absolutos، a grandes rasgos. | We can say: uno de cada cuatro, ronda los mil euros, en términos absolutos, a grandes rasgos.
+# Leer una cifra | نقرأ رقمًا | Reading a figure
+rule | ascender a = يبلغ. rondar = يقارب، بلا حرف جر: El alquiler ronda los ochocientos euros. | ascender a = to amount to. rondar = to be around, no preposition: ronda los ochocientos euros.
+rule | uno de cada cuatro = 25 %. والفعل غالبًا مفرد: Uno de cada cuatro jóvenes ahorra. | uno de cada cuatro = 25 %. The verb is usually singular: Uno de cada cuatro jóvenes ahorra.
+rule | duplicarse، triplicarse = صار ضعفين، ثلاثة أضعاف. reducirse a la mitad = صار النصف. | duplicarse, triplicarse = to double, treble. reducirse a la mitad = to halve.
+- ascender a dos millones | يبلغ مليونين | to amount to two million
+- rondar el diez por ciento | يقارب عشرة بالمئة | to be around ten per cent
+- dos de cada tres | اثنان من كل ثلاثة | two out of three
+- reducirse a la mitad | ينخفض إلى النصف | to be cut by half
+- por debajo de la media | تحت المتوسط | below average
+> La deuda asciende a dos millones y se ha triplicado en un año. | يبلغ الدين مليونين، وقد تضاعف ثلاث مرات خلال عام. | The debt amounts to two million and has trebled in a year.
+> Uno de cada cinco hogares gasta más de lo que gana. | واحد من كل خمسة بيوت ينفق أكثر مما يكسب. | One in five households spends more than it earns.
+? Las pérdidas ___ a tres millones de euros. | ascienden / rondan / superan | مع a: ascender a. | With a: ascender a.
+? El precio ___ los cien euros, no lo sé exactamente. | ronda / asciende / consta | يقارب، بلا حرف جر: rondar. | To be around, no preposition: rondar.
+? El 25 % es lo mismo que uno de cada ___. | cuatro / cinco / veinticinco | ربع: uno de cada cuatro. | A quarter: one in four.
+? Pasó de cien a trescientos empleados: la plantilla se ha ___. | triplicado / duplicado / reducido | ثلاثة أضعاف: triplicarse. | Three times as many: triplicarse.
+? De ochenta a cuarenta: las ventas se redujeron a la ___. | mitad / medio / media | العبارة: reducirse a la mitad. | The phrase: reducirse a la mitad.
+? Con un seis, está por ___ de la media, que es un siete. | debajo / encima / delante | أقل من المتوسط: por debajo de. | Lower than average: por debajo de.
+# Cifras con honradez | أرقام بأمانة | Figures, honestly used
+rule | ميّز: en términos absolutos (العدد) و en términos relativos (النسبة). | Tell apart: en términos absolutos (the number) and en términos relativos (the share).
+rule | a grandes rasgos = بصورة عامة. al detalle = بالتفصيل. | a grandes rasgos = broadly speaking. al detalle = in detail.
+rule | لنقد رقم: La cifra es engañosa. Conviene matizarla. ¿Con respecto a qué? | To question a figure: La cifra es engañosa. Conviene matizarla. ¿Con respecto a qué?
+- a grandes rasgos | بصورة عامة | broadly speaking
+- con respecto al año pasado | مقارنة بالعام الماضي | compared with last year
+- hacer números | يحسب التكاليف | to do the sums
+- no salen las cuentas | الحسابات لا تستقيم | it doesn't add up
+- ser la punta del iceberg | قمة جبل الجليد | to be the tip of the iceberg
+> En términos absolutos crece; por habitante, en cambio, disminuye. | يزداد بالأرقام المطلقة، أما لكل فرد فيتراجع. | It grows in absolute terms; per inhabitant, however, it shrinks.
+> Por muchas vueltas que le demos, no salen las cuentas. | مهما قلّبنا الأمر، فالحسابات لا تستقيم. | However we look at it, it doesn't add up.
+? A grandes ___, el informe es positivo, aunque faltan detalles. | rasgos / rastros / pasos | العبارة: a grandes rasgos. | The phrase: a grandes rasgos.
+? Las ventas han subido un 4 % con ___ al año anterior. | respecto / cuenta / motivo | العبارة: con respecto a. | The phrase: con respecto a.
+? Gano mil, gasto mil doscientos: no ___ las cuentas. | salen / cuentan / suben | العبارة: no salen las cuentas. | The phrase: no salen las cuentas.
+? Diez denuncias son solo la punta del ___. | iceberg / volcán / dedo | العبارة: la punta del iceberg. | The phrase: la punta del iceberg.
+? Antes de comprar el local, hay que hacer ___. | números / cifras de / cuentos | العبارة: hacer números. | The phrase: hacer números.
+? «Hay más accidentes en verano» puede ser ___: también hay más coches. | engañoso / absoluto / exacto | رقم بلا سياق قد يخدع. | A figure without context can mislead.
+
+@words W2 | الأزمة والمال | Crisis and finance
+la recesión | الركود الاقتصادي | recession | La recesión golpeó primero a los jóvenes. | ضرب الركود الشباب أولًا. | The recession hit young people first. | 📉
+el rescate | خطة الإنقاذ (المالي) | bailout, rescue | El rescate costó miles de millones. | كلّفت خطة الإنقاذ المليارات. | The bailout cost billions. | 🛟
+la burbuja | الفقاعة | bubble | La burbuja inmobiliaria acabó por estallar. | انفجرت الفقاعة العقارية في النهاية. | The property bubble finally burst. | 🫧
+el déficit | العجز | deficit | El déficit creció por tercer año consecutivo. | ازداد العجز للسنة الثالثة على التوالي. | The deficit grew for the third year running. | ➖
+el superávit | الفائض | surplus | Con el superávit repararon dos escuelas. | بالفائض أصلحوا مدرستين. | They used the surplus to repair two schools. | ➕
+el desplome | الانهيار المفاجئ | collapse, sharp fall | Nadie previó el desplome de los precios. | لم يتوقع أحد انهيار الأسعار. | No one foresaw the collapse in prices. | 🏚️
+la austeridad | التقشّف | austerity | La austeridad no afecta a todos por igual. | التقشّف لا يصيب الجميع بالتساوي. | Austerity doesn't affect everyone equally. | 🥖
+el repunte | الانتعاش، الارتفاع من جديد | upturn, recovery | Se nota un ligero repunte del empleo. | يُلاحظ انتعاش طفيف في التوظيف. | There's a slight upturn in employment. | 📈
+especular | يضارب | to speculate | Es inmoral especular con el trigo. | المضاربة بالقمح غير أخلاقية. | It's immoral to speculate in wheat. | 🎰
+tambalearse | يترنّح | to totter, to wobble | El negocio empezó a tambalearse en otoño. | بدأ المشروع يترنّح في الخريف. | The business began to totter in the autumn. | 🫨
+solvente | قادر على السداد | solvent, creditworthy | El banco solo presta a un cliente solvente. | لا يقرض البنك إلا زبونًا قادرًا على السداد. | The bank only lends to a solvent customer. | 💳
+apretarse el cinturón | يشدّ الحزام، يقتصد | to tighten one's belt | Este mes toca apretarse el cinturón. | هذا الشهر علينا أن نشدّ الحزام. | This month we have to tighten our belts. | 🥋
+* La empresa se {tambalea}, pero no cae. | الشركة تترنّح لكنها لا تسقط. | The company is tottering, but it isn't falling.
+* {Especularon} con viviendas y lo perdieron todo. | ضاربوا بالمساكن فخسروا كل شيء. | They speculated in housing and lost everything.
+* Nos {apretamos} el cinturón durante dos años. | شددنا الحزام سنتين. | We tightened our belts for two years.
+* Las {burbujas} siempre parecen eternas desde dentro. | الفقاعات تبدو أبدية دائمًا من الداخل. | From inside, bubbles always look eternal.
+* Son compañías {solventes} y sin deudas. | إنها شركات ملتزمة ماليًا وبلا ديون. | They're solvent companies with no debts.
+* Tras el {desplome}, muchos ahorradores se arruinaron. | بعد الانهيار أفلس كثير من المدّخرين. | After the crash, many savers were ruined.
+
+@lesson G1 | Causa y consecuencia | السبب والنتيجة | Cause and consequence
+intro | «بسبب» ليست كلمة واحدة: السبب قد يكون تكرارًا أو فضلًا أو ذنبًا. والنتيجة أيضًا درجات. | “Because” isn't just one word: a cause can be repetition, merit or blame. Consequences come in shades too.
+sum | a fuerza de insistir، de tanto gritar، por culpa de، habida cuenta de. والنتيجة: hasta tal punto que، con lo cual. | a fuerza de insistir, de tanto gritar, por culpa de, habida cuenta de. Results: hasta tal punto que, con lo cual.
+# Matices de la causa | ظلال السبب | Shades of cause
+rule | a fuerza de + infinitivo = بفضل الإصرار: A fuerza de insistir، lo logró. | a fuerza de + infinitive = by dint of: A fuerza de insistir, lo logró.
+rule | de tanto + infinitivo = من كثرة: De tanto gritar se quedó sin voz. | de tanto + infinitive = from so much: De tanto gritar se quedó sin voz.
+rule | gracias a (نتيجة طيبة). por culpa de (سيئة). debido a (محايد). | gracias a (good result). por culpa de (bad). debido a (neutral).
+rule | por + صفة أو مصدر: Le pasa por ingenuo. Lo multaron por aparcar mal. | por + adjective or infinitive: Le pasa por ingenuo. Lo multaron por aparcar mal.
+- a fuerza de paciencia | بطول الصبر | by dint of patience
+- de tanto repetirlo | من كثرة تكراره | from repeating it so much
+- habida cuenta de | بالنظر إلى (رسمي) | in view of (formal)
+- a falta de pruebas | لعدم وجود أدلة | for lack of evidence
+- so pretexto de | بحجة (أدبي) | on the pretext of (literary)
+> A fuerza de recortar gastos, acabaron recortando clientes. | من كثرة ما قلّصوا النفقات انتهوا بتقليص الزبائن. | By cutting costs over and over, they ended up cutting customers.
+> Habida cuenta de los riesgos, el banco denegó el préstamo. | بالنظر إلى المخاطر رفض البنك القرض. | In view of the risks, the bank refused the loan.
+? A ___ de practicar, aprendió a negociar en tres idiomas. | fuerza / falta / punto | بالإصرار والتكرار: a fuerza de. | Through persistence: a fuerza de.
+? De ___ mirar la pantalla, me duelen los ojos. | tanto / mucho de / tantos | من كثرة: de tanto + infinitivo. | From so much: de tanto + infinitive.
+? Perdimos el contrato por ___ de un correo mal escrito. | culpa / gracia / favor | نتيجة سيئة: por culpa de. | A bad result: por culpa de.
+? ___ a su ayuda, salvamos la empresa. ¡Qué suerte tenerla! | Gracias / Culpa / Pese | نتيجة طيبة: gracias a. | A good result: gracias a.
+? ¿Te han engañado otra vez? Eso te pasa por ___. | confiado / confianza de / confiando | por + صفة: por confiado. | por + adjective: por confiado.
+? ___ cuenta de la crisis, aplazaron la inversión. | Habida / Habido / Haber | العبارة: habida cuenta de. | The phrase: habida cuenta de.
+# Matices de la consecuencia | ظلال النتيجة | Shades of consequence
+rule | hasta tal punto que = إلى حد أن، مع indicativo: Subió hasta tal punto que nadie compraba. | hasta tal punto que + indicative: Subió hasta tal punto que nadie compraba.
+rule | con lo cual / por lo que / de manera que = ومن ثمّ. por consiguiente رسمية. | con lo cual / por lo que / de manera que = and so. por consiguiente is formal.
+rule | tanto … que: Debían tanto que vendieron la casa. tal + اسم + que: tal calor que. | tanto … que: Debían tanto que vendieron la casa. tal + noun + que: tal calor que.
+rule | conque للتنبيه: Mañana madrugamos، conque a dormir. | conque introduces a prompt: Mañana madrugamos, conque a dormir.
+- por consiguiente | وبالتالي (رسمي) | consequently (formal)
+- hasta el punto de | إلى حد أن | to the point of
+- de ahí el retraso | ومن هنا التأخير | hence the delay
+- traer consigo | يجلب معه، يستتبع | to bring with it
+> Cerró el puerto, con lo cual la fruta se quedó en los camiones. | أُغلق الميناء، فبقيت الفاكهة في الشاحنات. | The port closed, and so the fruit was left in the lorries.
+> El miedo trae consigo decisiones absurdas. | الخوف يجلب معه قرارات عبثية. | Fear brings absurd decisions with it.
+? Los precios subieron hasta tal ___ que cerraron las tiendas. | punto / modo / hora | العبارة: hasta tal punto que. | The phrase: hasta tal punto que.
+? Debían ___ dinero que tuvieron que vender el taller. | tanto / tan / tal de | قبل الاسم: tanto dinero que. | Before a noun: tanto dinero que.
+? No hay presupuesto, ___ lo cual no habrá congreso. | con / de / a | العبارة: con lo cual. | The phrase: con lo cual.
+? El tren sale a las seis, ___ date prisa. | conque / con que / porque | نتيجة وتنبيه: conque، كلمة واحدة. | A result and a prompt: conque, one word.
+? La crisis trajo ___ un cambio de costumbres. | consigo / con él / contigo | العبارة: traer consigo. | The phrase: traer consigo.
+? Hacía ___ calor que se derretía el asfalto. | tal / tan / cuanto | قبل اسم مفرد: tal calor que. | Before a singular noun: tal calor que.
+
+@lesson G2 | Verbos de régimen | أفعال وحروفها | Verbs and their prepositions
+intro | في اللغة الرسمية أفعال لا تعيش بلا حرف جر معيّن. حفظ الفعل مع حرفه يوفّر علينا أخطاء كثيرة. | Formal Spanish has verbs that can't live without a set preposition. Learning verb and preposition together saves many mistakes.
+sum | abogar por، prescindir de، carecer de، incurrir en، redundar en، atenerse a، hacer frente a. | abogar por, prescindir de, carecer de, incurrir en, redundar en, atenerse a, hacer frente a.
+# Por y de | مع por و de | With por and de
+rule | por للموقف المؤيد: abogar por، apostar por، velar por. | por for what you support: abogar por, apostar por, velar por.
+rule | de للنقص والترك: carecer de، prescindir de، desistir de، privar de. | de for lacking and giving up: carecer de, prescindir de, desistir de, privar de.
+rule | adolecer de = يعاني من عيب، وليس «ينقصه»: Adolece de falta de rigor. | adolecer de = to suffer from a fault, not “to lack”: Adolece de falta de rigor.
+- abogar por | يدافع عن، يدعو إلى | to advocate
+- apostar por | يراهن على، يختار بثقة | to be committed to
+- carecer de | يفتقر إلى | to lack
+- prescindir de | يستغني عن | to do without
+- desistir de | يتراجع عن، يعدل عن | to give up, to desist from
+> El sindicato aboga por una semana de cuatro días. | تدعو النقابة إلى أسبوع من أربعة أيام عمل. | The union is calling for a four-day week.
+> El plan carece de fondos y adolece de exceso de optimismo. | الخطة تفتقر إلى التمويل وتعاني من فرط التفاؤل. | The plan lacks funds and suffers from excessive optimism.
+? La economista aboga ___ bajar los impuestos a las pequeñas empresas. | por / de / en | نؤيد: abogar por. | To support: abogar por.
+? El pueblo carece ___ conexión a internet. | de / en / por | نقص: carecer de. | To lack: carecer de.
+? Podemos prescindir ___ los adornos, pero no de la calidad. | de / a / con | نستغني عن: prescindir de. | To do without: prescindir de.
+? Tras tres negativas, desistió ___ pedir el crédito. | de / en / por | تراجع عن: desistir de. | To give up: desistir de.
+? La ciudad ha apostado ___ el turismo cultural. | por / de / con | نختار بثقة: apostar por. | To commit to: apostar por.
+? «El informe adolece de imprecisión» significa que el informe ___. | es impreciso / es muy preciso / necesita imprecisión | adolecer de = فيه عيب. | adolecer de = to have a fault.
+# En, a y con | مع en و a و con | With en, a and con
+rule | en للوقوع والأثر: incurrir en un error، redundar en beneficio de، repercutir en. | en for falling into and effects: incurrir en un error, redundar en beneficio de, repercutir en.
+rule | a للالتزام والمواجهة: atenerse a، ceñirse a، hacer frente a، renunciar a. | a for keeping to and facing: atenerse a, ceñirse a, hacer frente a, renunciar a.
+rule | con: contar con، cumplir con، romper con. | con: contar con, cumplir con, romper con.
+- incurrir en un delito | يرتكب جنحة | to commit an offence
+- repercutir en los precios | ينعكس على الأسعار | to affect prices
+- atenerse a las consecuencias | يتحمّل العواقب | to face the consequences
+- ceñirse al presupuesto | يلتزم بالميزانية | to stick to the budget
+> La subida del petróleo repercute en el precio del pan. | ارتفاع سعر النفط ينعكس على سعر الخبز. | The rise in oil prices affects the price of bread.
+> Quien no se atenga al contrato, que se atenga a las consecuencias. | من لا يلتزم بالعقد فليتحمّل العواقب. | Anyone who doesn't abide by the contract must face the consequences.
+? La empresa incurrió ___ una falta grave. | en / de / a | نقع في خطأ: incurrir en. | To fall into a fault: incurrir en.
+? Conviene ceñirse ___ los hechos comprobados. | a / en / de | نلتزم بـ: ceñirse a. | To stick to: ceñirse a.
+? Formar a los empleados redunda ___ beneficio de todos. | en / por / de | العبارة: redundar en beneficio de. | The phrase: redundar en beneficio de.
+? Tuvo que hacer frente ___ todas las deudas de su socio. | a / con / de | نواجه: hacer frente a. | To face: hacer frente a.
+? Estás avisado: atente ___ las consecuencias. | a / con / de | العبارة: atenerse a las consecuencias. | The phrase: atenerse a las consecuencias.
+? El cierre de la frontera repercutió ___ las exportaciones. | en / a / por | أثر على: repercutir en. | To have an effect on: repercutir en.
+
+@lesson R1 | Autobiografía de una camiseta | سيرة ذاتية لقميص قطني | Autobiography of a T-shirt
+intro | قطعة ملابس تحكي حياتها: قصة متخيَّلة بأرقام متخيَّلة، لكنها تجعلنا ننظر إلى خزانتنا بعين أخرى. | A garment tells its life: an invented story with invented figures, but it makes us look at our wardrobe differently.
+sum | قرأنا سيرة ساخرة، ورأينا كيف يقول الراوي الغريب ما لا نريد سماعه. | We read a wry life story and saw how an unusual narrator can say what we'd rather not hear.
+# He viajado más que tú | سافرتُ أكثر منك | I've travelled more than you
+rule | الراوي شيء لا إنسان: انتبه إلى ما يعرفه وما يسخر منه. | The narrator is a thing, not a person: notice what it knows and what it mocks.
+- el algodón | القطن | cotton
+- coser | يخيط | to sew
+- la etiqueta | البطاقة على الملابس | the label
+- el armario | الخزانة | the wardrobe
+> Nací flor de algodón en un campo al que nunca volveré. | وُلدتُ زهرة قطن في حقل لن أعود إليه أبدًا. | I was born a cotton flower in a field I'll never return to.
+> Me hilaron en un país, me tiñeron en otro y me cosieron en un tercero. | غزلوني في بلد، وصبغوني في آخر، وخاطوني في ثالث. | I was spun in one country, dyed in another and sewn in a third.
+> La mujer que me cosió tardó once minutos. De ella no habla mi etiqueta. | المرأة التي خاطتني احتاجت إلى إحدى عشرة دقيقة. بطاقتي لا تذكرها. | The woman who sewed me took eleven minutes. My label doesn't mention her.
+> Crucé dos océanos en un contenedor, apretada entre mil hermanas idénticas. | عبرتُ محيطين في حاوية، محشورة بين ألف أخت متطابقة. | I crossed two oceans in a container, squeezed among a thousand identical sisters.
+> Tú me compraste por menos de lo que cuesta un desayuno, y te pareció cara. | اشتريتني بأقل من ثمن فطور، وبدوتُ لك غالية. | You bought me for less than a breakfast costs, and thought me dear.
+> Llevo un año en tu armario. Me has puesto dos veces. Sigo esperando. | أنا في خزانتك منذ عام. لبستني مرتين. وما زلت أنتظر. | I've been in your wardrobe for a year. You've worn me twice. I'm still waiting.
+? La camiseta se fabricó ___. | en varios países / en un solo taller / en casa del dueño | غُزلت وصُبغت وخيطت في ثلاثة بلدان. | Spun, dyed and sewn in three countries.
+? «De ella no habla mi etiqueta» denuncia que ___. | la trabajadora es invisible / la etiqueta es pequeña / la mujer era anónima por gusto | لا أحد يذكر من خاطتها. | Nobody mentions who sewed it.
+? Las «mil hermanas idénticas» son ___. | otras camisetas / las trabajadoras / las flores del campo | قمصان متطابقة في الحاوية. | Identical T-shirts in the container.
+? El comprador pensó que la camiseta era ___. | cara / una ganga / de mala calidad | te pareció cara. | te pareció cara.
+? El final critica sobre todo ___. | comprar sin necesidad / la moda masculina / el precio del transporte | لُبست مرتين في عام. | Worn twice in a year.
+? El tono de la camiseta es ___. | irónico y melancólico / técnico y neutro / alegre y publicitario | تسخر وتنتظر. | It mocks, and it waits.
+# Seguir la cadena | نتبع السلسلة | Following the chain
+rule | الترتيب بلا تكرار: en un país، en otro، en un tercero. | Listing without repeating: en un país, en otro, en un tercero.
+rule | مقارنة بجملة: menos de lo que cuesta، más de lo que crees. | Comparing with a clause: menos de lo que cuesta, más de lo que crees.
+- hecho a mano | مصنوع يدويًا | handmade
+- de usar y tirar | للاستعمال مرة واحدة | disposable
+- costar un ojo de la cara | يكلّف ثروة | to cost an arm and a leg
+- una ganga | صفقة رابحة، ثمن زهيد | a bargain
+> Vivimos en una cultura de usar y tirar. | نعيش في ثقافة الاستعمال والرمي. | We live in a throwaway culture.
+> El abrigo me costó un ojo de la cara, pero lleva conmigo quince años. | كلّفني المعطف ثروة، لكنه معي منذ خمسة عشر عامًا. | The coat cost me an arm and a leg, but I've had it for fifteen years.
+? Reparar es más barato de ___ parece. | lo que / que / el que | مقارنة بجملة: de lo que. | Comparing with a clause: de lo que.
+? El reloj me costó un ___ de la cara. | ojo / diente / dedo | العبارة: costar un ojo de la cara. | The phrase: costar un ojo de la cara.
+? Lo diseñan en un país y lo montan en ___. | otro / un otro / el otro país de | otro بلا un. | otro never takes un.
+? Son vasos de usar y ___. | tirar / tirado / tiran | العبارة: de usar y tirar. | The phrase: de usar y tirar.
+? ¿Cuarenta euros por una mesa de roble? ¡Es una ___! | ganga / burbuja / deuda | ثمن زهيد: una ganga. | A very low price: una ganga.
+
+@lesson Q1 | Repaso: unidad 71 | مراجعة الوحدة 71 | Review: unit 71
+intro | مراجعة كلمات الاقتصاد، والأرقام، والسبب والنتيجة، والأفعال مع حروفها. | Review of economic words, figures, cause and consequence, and verbs with their prepositions.
+sum | راجعنا الوحدة 71. التالي: الجسد والعواطف، وكيف نسمّي ما نشعر به. | Unit 71 reviewed. Next: body and emotions, and putting names to what we feel.
+words
+# Cuentas claras | حسابات واضحة | Clear accounts
+rule | rondar بلا حرف. ascender a. carecer de. abogar por. incurrir en. de tanto + infinitivo. | rondar takes no preposition. ascender a. carecer de. abogar por. incurrir en. de tanto + infinitive.
+- salir a cuenta | يستحق ثمنه، مربح | to be worth it
+- a partes iguales | بالتساوي | in equal shares
+- estar en números rojos | حسابه مكشوف | to be in the red
+- tirar la casa por la ventana | ينفق بلا حساب | to spare no expense
+> Estamos en números rojos desde febrero. | حسابنا مكشوف منذ فبراير. | We've been in the red since February.
+> Para la boda tiraron la casa por la ventana. | أنفقوا في العرس بلا حساب. | They spared no expense for the wedding.
+? Al subir el ___, los coches importados cuestan más. | arancel / superávit / monopolio | الرسم الجمركي: arancel. | Customs duty: arancel.
+? Dos años seguidos sin crecer: el país está en ___. | recesión / repunte / rescate | تراجع متواصل: recesión. | Continuous decline: recesión.
+? La ayuda asciende ___ mil euros por familia. | a / por / en | العبارة: ascender a. | The pattern: ascender a.
+? De ___ usarlo, se rompió. | tanto / tan / tal | من كثرة: de tanto + infinitivo. | From so much: de tanto + infinitive.
+? El ministro abogó ___ una reforma profunda. | por / de / en | نؤيد: abogar por. | To support: abogar por.
+? El proyecto carece ___ financiación. | de / por / en | نقص: carecer de. | To lack: carecer de.
+? Mi cuenta está en números ___: debo doscientos euros. | rojos / negros / verdes | مدين: en números rojos. | Overdrawn: en números rojos.
+? Llovió hasta tal ___ que se inundó el mercado. | punto / tanto / fondo | العبارة: hasta tal punto que. | The phrase: hasta tal punto que.

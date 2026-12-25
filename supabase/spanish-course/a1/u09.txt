@@ -1,0 +1,213 @@
+@unit 9 | البيت | The home
+
+@words W1 | الغرف والعمارة | Rooms and the building
+la casa | البيت | house, home | Mi casa está en Irbid. | بيتي في إربد. | My house is in Irbid. | 🏡
+el piso | الشقة (في أمريكا: departamento) | flat (America: departamento) | Vivo en un piso pequeño. | أسكن في شقة صغيرة. | I live in a small flat. | 🏘️
+la habitación | الغرفة | room | Mi habitación es azul. | غرفتي زرقاء. | My room is blue. | 🛏️
+la cocina | المطبخ | kitchen | Comemos en la cocina. | نأكل في المطبخ. | We eat in the kitchen. | 🍳
+el baño | الحمّام | bathroom | El baño está aquí. | الحمّام هنا. | The bathroom is here. | 🛁
+el salón | غرفة الجلوس | living room | Leemos y hablamos en el salón. | نقرأ ونتكلم في غرفة الجلوس. | We read and talk in the living room. | 📺
+el balcón | الشرفة، البلكونة | balcony | El balcón es muy bonito. | الشرفة جميلة جدًا. | The balcony is very pretty. | 🌇
+la terraza | التراس | terrace | Cenamos en la terraza. | نتعشّى على التراس. | We have dinner on the terrace. | ⛱️
+el jardín | حديقة البيت | garden | En el jardín hay un árbol. | في الحديقة شجرة. | There's a tree in the garden. | 🌳
+el ascensor | المصعد | lift | El ascensor no funciona hoy. | المصعد لا يعمل اليوم. | The lift isn't working today. | 🛗
+la escalera | الدرج | stairs | La escalera es muy larga. | الدرج طويل جدًا. | The stairs are very long. | 🪜
+el edificio | المبنى، العمارة | building | El edificio tiene cinco plantas. | المبنى من خمسة طوابق. | The building has five floors. | 🏢
+* Mi piso tiene dos {habitaciones}. | شقتي فيها غرفتان. | My flat has two bedrooms.
+* La {cocina} es pequeña, pero bonita. | المطبخ صغير لكنه جميل. | The kitchen is small but pretty.
+* ¿Dónde está el {baño}, por favor? | أين الحمّام من فضلك؟ | Where is the bathroom, please?
+* Vivo en la {tercera} planta. | أسكن في الطابق الثالث. | I live on the third floor.
+* El edificio no tiene {ascensor}. | المبنى ليس فيه مصعد. | The building has no lift.
+* Hay muchas flores en el {jardín}. | توجد أزهار كثيرة في الحديقة. | There are a lot of flowers in the garden.
+
+@lesson S1 | Mi piso | شقتي | My flat
+intro | نصف بيتنا: كم غرفة فيه؟ في أي طابق؟ كيف شكله؟ جمل قصيرة نحكيها لكل من يسأل. | We describe our home: how many rooms, which floor, what it's like. Short sentences for anyone who asks.
+sum | صرنا نقول: Mi piso tiene dos habitaciones. Vivo en la segunda planta. | We can say: Mi piso tiene dos habitaciones. Vivo en la segunda planta.
+# ¿Cómo es tu piso? | كيف شقتك؟ | What's your flat like?
+rule | نصف البيت بـ es وtiene: Es pequeño. Tiene dos habitaciones. | Describe a home with es and tiene: Es pequeño. Tiene dos habitaciones.
+rule | الصفة تتبع الاسم: un piso grande، una cocina pequeña. | The adjective follows and matches the noun: un piso grande, una cocina pequeña.
+- ¿Cómo es tu piso? | كيف شقتك؟ | What's your flat like?
+- Es grande y nuevo. | كبيرة وجديدة. | It's big and new.
+- Tiene tres habitaciones. | فيها ثلاث غرف. | It has three bedrooms.
+- La cocina es pequeña. | المطبخ صغير. | The kitchen is small.
+- No tiene balcón. | ليس فيها شرفة. | It has no balcony.
+> Mi casa es vieja, pero tiene un jardín grande. | بيتي قديم لكن فيه حديقة كبيرة. | My house is old, but it has a big garden.
+> El piso de Marta es tranquilo y barato. | شقة مارتا هادئة ورخيصة. | Marta's flat is quiet and cheap.
+? Mi piso ___ dos baños. | tiene / es / hay | «فيه» = tiene. | “It has” = tiene.
+? La cocina es ___. | pequeña / pequeño / pequeños | cocina مؤنث: pequeña. | cocina is feminine: pequeña.
+? El salón es muy ___. | bonito / bonita / bonitas | salón مذكر: bonito. | salón is masculine: bonito.
+? ¿___ es tu casa? – Es grande y blanca. | Cómo / Quién / Dónde | نسأل عن الوصف بـ Cómo. | We ask for a description with Cómo.
+? Cocino en la ___. | cocina / escalera / cama | نطبخ في المطبخ: cocina. | We cook in the kitchen: cocina.
+? El piso no ___ ascensor. | tiene / es / está | «ليس فيه» = no tiene. | “It doesn't have” = no tiene.
+# Vivo en la segunda planta | أسكن في الطابق الثاني | I live on the second floor
+rule | planta مؤنث: la primera planta، la segunda، la tercera. | planta is feminine: la primera planta, la segunda, la tercera.
+rule | primero وtercero يفقدان o قبل اسم مذكر: el primer piso، el tercer piso. | primero and tercero lose the o before a masculine noun: el primer piso, el tercer piso.
+rule | نصف العنوان: Vivo en la calle Luna، número 8، segundo piso. | Give an address: Vivo en la calle Luna, número 8, segundo piso.
+- la planta baja | الطابق الأرضي | the ground floor
+- la primera planta | الطابق الأول | the first floor
+- la segunda planta | الطابق الثاني | the second floor
+- la cuarta planta | الطابق الرابع | the fourth floor
+- Vivo con dos amigos. | أسكن مع صديقين. | I live with two friends.
+> Vivo en la quinta planta, pero hay ascensor. | أسكن في الطابق الخامس لكن يوجد مصعد. | I live on the fifth floor, but there's a lift.
+> Mis abuelos viven en la planta baja. | جدّاي يسكنان في الطابق الأرضي. | My grandparents live on the ground floor.
+? Vivo en la ___ planta (3). | tercera / tercero / tercer | planta مؤنث: tercera. | planta is feminine: tercera.
+? Sara vive en el ___ piso (1). | primer / primero / primera | قبل اسم مذكر: primer. | Before a masculine noun: primer.
+? La tienda está en la planta ___: no hay escalera. | baja / alta / segunda | الطابق الأرضي = planta baja. | The ground floor = planta baja.
+? Vivo ___ la calle Sol. | en / de / a | نسكن «في»: en. | You live “in”: en.
+? Primera, segunda, ___, cuarta. | tercera / quinta / tres | بعد الثانية: tercera. | After second comes tercera.
+? Vivo ___ mi hermano y dos amigos. | con / en / de | «مع» = con. | “With” = con.
+
+@words W2 | الأثاث والأجهزة | Furniture and appliances
+la cama | السرير | bed | La cama es grande y cómoda. | السرير كبير ومريح. | The bed is big and comfortable. | 🛌
+el sofá | الكنبة | sofa | El gato está en el sofá. | القط على الكنبة. | The cat is on the sofa. | 🛋️
+el armario | الخزانة | wardrobe | El armario está al lado de la puerta. | الخزانة بجانب الباب. | The wardrobe is next to the door. | 🚪
+la estantería | رف الكتب | bookshelf | Los libros están en la estantería. | الكتب على الرف. | The books are on the bookshelf. | 📚
+la lámpara | المصباح | lamp | La lámpara está encima de la mesa. | المصباح فوق الطاولة. | The lamp is on top of the table. | 💡
+la nevera | الثلاجة | fridge | La leche está en la nevera. | الحليب في الثلاجة. | The milk is in the fridge. | 🧊
+la lavadora | الغسالة | washing machine | La lavadora está en el baño. | الغسالة في الحمّام. | The washing machine is in the bathroom. | 🧺
+el horno | الفرن | oven | El pollo está en el horno. | الدجاج في الفرن. | The chicken is in the oven. | 🔥
+el espejo | المرآة | mirror | Hay un espejo en el baño. | توجد مرآة في الحمّام. | There's a mirror in the bathroom. | 🪞
+la alfombra | السجادة | rug, carpet | La alfombra roja es de Marruecos. | السجادة الحمراء من المغرب. | The red rug is from Morocco. | 🧶
+la ducha | الدُّش | shower | El baño tiene una ducha nueva. | في الحمّام دُش جديد. | The bathroom has a new shower. | 🚿
+cómodo | مريح | comfortable | Este sofá es muy cómodo. | هذه الكنبة مريحة جدًا. | This sofa is very comfortable. | 😌
+* Las llaves {están} en la mesa. | المفاتيح على الطاولة. | The keys are on the table.
+* El perro está {debajo} de la cama. | الكلب تحت السرير. | The dog is under the bed.
+* La silla está al {lado} de la ventana. | الكرسي بجانب النافذة. | The chair is next to the window.
+* ¿Dónde {está} mi móvil? | أين هاتفي؟ | Where's my phone?
+* En el salón {hay} un sofá verde. | في غرفة الجلوس كنبة خضراء. | There's a green sofa in the living room.
+* La {nevera} está en la cocina. | الثلاجة في المطبخ. | The fridge is in the kitchen.
+
+@lesson G1 | Estar: ¿dónde está? | الفعل estar: أين؟ | Estar: where is it?
+intro | لنقول أين الشيء أو الشخص لا نستعمل ser بل فعلًا آخر: estar. ومعه كلمات المكان: فوق، تحت، بجانب. | To say where something or someone is, Spanish doesn't use ser but another verb: estar. With it come the place words: on top of, under, next to.
+sum | estoy، estás، está، estamos، estáis، están. والمكان: encima de، debajo de، al lado de. | estoy, estás, está, estamos, estáis, están. Places: encima de, debajo de, al lado de.
+# estoy, estás, está | تصريف estar | The forms of estar
+rule | estar: estoy، estás، está، estamos، estáis، están. | estar: estoy, estás, está, estamos, estáis, están.
+rule | المكان دائمًا مع estar: Amán está en Jordania. Estoy en casa. | Place always takes estar: Amán está en Jordania. Estoy en casa.
+rule | النبرة مهمة: está = موجود، لكن esta = هذه. | The accent matters: está = is, but esta = this.
+- Estoy en casa. | أنا في البيت. | I'm at home.
+- ¿Dónde estás? | أين أنت؟ | Where are you?
+- El baño está aquí. | الحمّام هنا. | The bathroom is here.
+- Estamos en la cocina. | نحن في المطبخ. | We're in the kitchen.
+- Las llaves están allí. | المفاتيح هناك. | The keys are over there.
+> ¿Dónde está Lina? – Está en el balcón. | أين لينا؟ – على الشرفة. | Where's Lina? – She's on the balcony.
+> Mis padres están en Irbid y yo estoy en Madrid. | والداي في إربد وأنا في مدريد. | My parents are in Irbid and I'm in Madrid.
+? Yo ___ en el salón. | estoy / soy / está | المكان مع estar، و yo: estoy. | Place takes estar, and yo: estoy.
+? La nevera ___ en la cocina. | está / es / esta | المكان: está بنبرة. | Place: está, with an accent.
+? ¿Dónde ___ mis gafas? | están / son / está | gafas جمع: están. | gafas is plural: están.
+? Nosotros ___ en la terraza. | estamos / somos / están | nosotros: estamos. | nosotros: estamos.
+? Omar, ¿dónde ___ tú? | estás / eres / está | tú: estás. | tú: estás.
+? Madrid ___ en España. | está / es / están | مكان المدينة أيضًا مع está. | The place of a city takes está too.
+# encima, debajo, al lado | فوق، تحت، بجانب | On top, under, next to
+rule | بعد كلمة المكان نضع de: encima de la mesa، debajo de la cama. | After a place word put de: encima de la mesa, debajo de la cama.
+rule | كلمتان تندمجان: de + el = del: al lado del sofá. | Two words join up: de + el = del: al lado del sofá.
+rule | entre (بين) بلا de: entre la mesa y la puerta. | entre (between) has no de: entre la mesa y la puerta.
+- encima de | فوق | on top of
+- debajo de | تحت | under
+- al lado de | بجانب | next to
+- delante de | أمام | in front of
+- detrás de | خلف | behind
+- dentro de | داخل | inside
+> La mochila está detrás de la puerta. | حقيبة الظهر خلف الباب. | The backpack is behind the door.
+> La mesa está entre el sofá y la ventana. | الطاولة بين الكنبة والنافذة. | The table is between the sofa and the window.
+? El gato está debajo ___ la mesa. | de / en / a | بعد debajo نضع de. | After debajo comes de.
+? La lámpara está al lado ___ sofá. | del / de el / de la | de + el = del. | de + el = del.
+? El baño está ___ la cocina y el salón. | entre / al lado / dentro | بين شيئين: entre. | Between two things: entre.
+? La leche fría está ___ de la nevera. | dentro / encima / detrás | الحليب البارد داخل الثلاجة: dentro. | Cold milk is inside the fridge: dentro.
+? Los vasos no están debajo de la mesa, están ___. | encima / entre / dentro | عكس debajo هو encima. | The opposite of debajo is encima.
+? La silla está ___ lado de la ventana. | al / el / en | العبارة: al lado de. | The phrase: al lado de.
+
+@lesson G2 | ¿Hay o está? | hay أم está؟ | Hay or está?
+intro | كلتاهما قد تعني «يوجد»، لكن hay لشيء نذكره أول مرة، وestá لشيء نعرفه ونسأل عن مكانه. | Both can mean “there is” or “is”, but hay is for something new, and está is for something we know and want to find.
+sum | hay un، hay dos، hay libros. لكن: el libro está، mi casa está، Omar está. | hay un, hay dos, hay libros. But: el libro está, mi casa está, Omar está.
+# Hay un sofá. El sofá está… | شيء جديد وشيء معروف | Something new, something known
+rule | hay مع un، una، رقم، أو اسم بلا أداة: Hay un sofá. Hay dos sillas. | hay goes with un, una, a number or no article: Hay un sofá. Hay dos sillas.
+rule | está مع el، la، mi، tu أو اسم شخص: El sofá está aquí. Omar está en casa. | está goes with el, la, mi, tu or a name: El sofá está aquí. Omar está en casa.
+rule | للجمع: hay لا تتغيّر، أما está فتصير están. | In the plural hay never changes, but está becomes están.
+- Hay una lámpara. | يوجد مصباح. | There's a lamp.
+- La lámpara está aquí. | المصباح هنا. | The lamp is here.
+- Hay dos camas. | يوجد سريران. | There are two beds.
+- Las camas están allí. | السريران هناك. | The beds are over there.
+- No hay espejo. | لا توجد مرآة. | There's no mirror.
+> En mi calle hay una farmacia. Está al lado del banco. | في شارعي صيدلية. هي بجانب البنك. | There's a chemist's in my street. It's next to the bank.
+> Hay un gato en el jardín. ¡Es el gato de Sara! | يوجد قط في الحديقة. إنه قط سارة! | There's a cat in the garden. It's Sara's cat!
+? En el salón ___ un sofá. | hay / está / es | مع un: hay. | With un: hay.
+? El sofá ___ en el salón. | está / hay / es | مع el: está. | With el: está.
+? En la cocina ___ cuatro sillas. | hay / están / son | مع رقم: hay. | With a number: hay.
+? Mis libros ___ en la estantería. | están / hay / está | مع mis وللجمع: están. | With mis, plural: están.
+? Mi madre ___ en la cocina. | está / hay / es | شخص نعرفه: está. | A person we know: está.
+? En la casa no ___ ascensor. | hay / está / es | اسم بلا أداة: hay. | A noun with no article: hay.
+# ¿Qué hay? ¿Dónde está? | ماذا يوجد؟ أين هو؟ | What is there? Where is it?
+rule | نسأل عن الأشياء: ¿Qué hay en la mesa? | To ask what there is: ¿Qué hay en la mesa?
+rule | نسأل عن مكان شيء نعرفه: ¿Dónde está el baño? | To ask where a known thing is: ¿Dónde está el baño?
+rule | نبحث عن شيء أيًّا كان: ¿Hay un banco por aquí? | When any one will do: ¿Hay un banco por aquí?
+- ¿Qué hay en la nevera? | ماذا يوجد في الثلاجة؟ | What's in the fridge?
+- ¿Dónde está el baño? | أين الحمّام؟ | Where's the bathroom?
+- ¿Hay un banco por aquí? | هل يوجد بنك قريب؟ | Is there a bank near here?
+- Está cerca. | هو قريب. | It's near.
+- Está lejos. | هو بعيد. | It's far.
+> ¿Hay un supermercado por aquí? – Sí, está muy cerca. | هل يوجد سوبرماركت هنا؟ – نعم، قريب جدًا. | Is there a supermarket near here? – Yes, it's very near.
+> ¿Dónde están los vasos? – En el armario de la cocina. | أين الكؤوس؟ – في خزانة المطبخ. | Where are the glasses? – In the kitchen cupboard.
+? ¿Dónde ___ la ducha? | está / hay / es | مع la ونسأل عن المكان: está. | With la, asking for a place: está.
+? ¿___ una farmacia por aquí? | Hay / Está / Es | أي صيدلية، مع una: hay. | Any chemist's, with una: hay.
+? ¿Qué ___ en el armario? – Dos camisas. | hay / está / es | ماذا يوجد؟ hay. | What is there? hay.
+? ¿Dónde ___ los platos? | están / hay / está | مع los وللجمع: están. | With los, plural: están.
+? El hospital está ___: a dos minutos. | cerca / lejos / debajo | دقيقتان فقط = cerca. | Only two minutes = cerca.
+? Hay ___ espejo en el baño. | un / el / mi | بعد hay لا نضع el أو mi: un. | After hay never el or mi: un.
+
+@lesson R1 | Lectura: El piso nuevo de Zaid | نص للقراءة: شقة زيد الجديدة | Reading: Zaid's new flat
+intro | زيد يدرس في غرناطة وانتقل إلى شقة جديدة. يكتب لأخته نورا ويصف لها المكان. | Zaid is studying in Granada and has a new flat. He writes to his sister Nora and describes it.
+sum | فهمنا رسالة زيد، وصرنا نصف غرفتنا وأين كل شيء فيها. | We understood Zaid's message and can describe our own room and where everything is.
+# Hola, Nora: | مرحبًا يا نورا | Hello, Nora
+rule | اقرأ وارسم الغرفة: أين السرير؟ أين الطاولة؟ أين القط؟ | Read and draw the room: where is the bed, where is the desk, where is the cat?
+- por fin | أخيرًا | at last
+- el centro | وسط المدينة | town centre
+- tranquilo | هادئ | quiet
+- las vistas | المنظر، الإطلالة | the view
+> Hola, Nora: ¡por fin tengo piso! Está en el centro de Granada. | مرحبًا يا نورا: أخيرًا عندي شقة! هي في وسط غرناطة. | Hello, Nora: at last I have a flat! It's in the centre of Granada.
+> Es pequeño, pero tranquilo. Está en la cuarta planta y no hay ascensor. | صغيرة لكنها هادئة. في الطابق الرابع ولا يوجد مصعد. | It's small but quiet. It's on the fourth floor and there's no lift.
+> Hay dos habitaciones, una cocina y un baño. Vivo con Pablo. | فيها غرفتان ومطبخ وحمّام. أسكن مع بابلو. | There are two bedrooms, a kitchen and a bathroom. I live with Pablo.
+> En mi habitación, la cama está al lado de la ventana. | في غرفتي السرير بجانب النافذة. | In my room the bed is next to the window.
+> Mi mesa está entre la cama y el armario. Es perfecta para estudiar. | طاولتي بين السرير والخزانة. ممتازة للدراسة. | My desk is between the bed and the wardrobe. It's perfect for studying.
+> Pablo tiene un gato, Leo. Ahora está debajo de mi cama. | بابلو عنده قط اسمه ليو. الآن هو تحت سريري. | Pablo has a cat, Leo. Right now he's under my bed.
+? El piso de Zaid está ___. | en el centro / muy lejos / en un pueblo | زيد: Está en el centro. | Zaid: Está en el centro.
+? El edificio no tiene ___. | ascensor / escalera / puerta | زيد: no hay ascensor. | Zaid: no hay ascensor.
+? En el piso hay ___ habitaciones. | dos / tres / cuatro | زيد: Hay dos habitaciones. | Zaid: Hay dos habitaciones.
+? La cama está al lado de la ___. | ventana / puerta / cocina | زيد: al lado de la ventana. | Zaid: al lado de la ventana.
+? La mesa está entre la cama y ___. | el armario / el sofá / la puerta | زيد: entre la cama y el armario. | Zaid: entre la cama y el armario.
+? El gato está ___. | debajo de la cama / encima de la mesa / en la cocina | زيد: debajo de mi cama. | Zaid: debajo de mi cama.
+# Describe tu habitación | صف غرفتك | Describe your room
+rule | ابدأ بـ hay لتقول ماذا يوجد، ثم está لتقول أين: Hay una cama. Está aquí. | Start with hay to say what there is, then está to say where: Hay una cama. Está aquí.
+rule | رتّب الوصف: En mi habitación… (في غرفتي)، A la derecha… (على اليمين). | Give your description some order: En mi habitación… (in my room), A la derecha… (on the right).
+- En mi habitación hay… | في غرفتي يوجد… | In my room there is…
+- a la izquierda | على اليسار | on the left
+- a la derecha | على اليمين | on the right
+- Tiene buenas vistas. | إطلالتها جميلة. | It has a good view.
+> A la derecha hay un armario y a la izquierda está mi cama. | على اليمين خزانة وعلى اليسار سريري. | On the right there's a wardrobe and on the left is my bed.
+> Mi habitación es pequeña, pero tiene mucha luz. | غرفتي صغيرة لكنها مضيئة جدًا. | My room is small, but it gets a lot of light.
+? En mi habitación ___ una mesa y dos sillas. | hay / está / es | مع una: hay. | With una: hay.
+? ___ la izquierda hay una lámpara. | A / En / De | العبارة: a la izquierda. | The phrase: a la izquierda.
+? Mi cama ___ al lado de la puerta. | está / hay / es | مع mi والمكان: está. | With mi and a place: está.
+? Vivo en un piso ___: no hay coches en la calle. | tranquilo / caro / rojo | لا سيارات = tranquilo. | No cars = tranquilo.
+? ¡Por ___ tengo piso! | fin / favor / tarde | أخيرًا = por fin. | At last = por fin.
+
+@lesson Q1 | Repaso: unidad 9 | مراجعة الوحدة 9 | Review: unit 9
+intro | مراجعة الغرف والأثاث، والفعل estar مع المكان، والفرق بين hay وestá. | Review of rooms and furniture, estar with places, and hay or está.
+sum | راجعنا الوحدة 9. التالي: الهوايات والفعل gustar. | Unit 9 reviewed. Next: hobbies and the verb gustar.
+words
+# ¿Dónde está todo? | أين كل شيء؟ | Where is everything?
+rule | المكان مع estar: estoy، estás، está، estamos، estáis، están. | Place takes estar: estoy, estás, está, estamos, estáis, están.
+rule | hay un sofá (شيء جديد)، el sofá está aquí (شيء نعرفه). | hay un sofá (new), el sofá está aquí (known).
+- detrás del sofá | خلف الكنبة | behind the sofa
+- delante de la casa | أمام البيت | in front of the house
+- ¿Dónde estáis? | أين أنتم؟ | Where are you all?
+- la segunda planta | الطابق الثاني | the second floor
+> La lavadora está en la cocina, al lado del horno. | الغسالة في المطبخ بجانب الفرن. | The washing machine is in the kitchen, next to the oven.
+> En la terraza hay una mesa y seis sillas. | على التراس طاولة وستة كراسي. | On the terrace there's a table and six chairs.
+? ¿Dónde ___ el espejo? | está / hay / es | مع el والمكان: está. | With el and a place: está.
+? En el edificio ___ un ascensor nuevo. | hay / está / es | مع un: hay. | With un: hay.
+? Mis hermanas ___ en el jardín. | están / son / hay | المكان وللجمع: están. | Place, plural: están.
+? La alfombra está debajo ___ sofá. | del / de la / de el | de + el = del. | de + el = del.
+? Vivo en la ___ planta (1). | primera / primero / primer | planta مؤنث: primera. | planta is feminine: primera.
+? El queso está en la ___. | nevera / cama / lavadora | الجبن في الثلاجة: nevera. | Cheese goes in the fridge: nevera.
+? La mesa está ___ la cama y el armario. | entre / al lado / encima | بين شيئين: entre. | Between two things: entre.
+? El sofá es viejo, pero muy ___. | cómodo / cómoda / cómodos | sofá مذكر: cómodo. | sofá is masculine: cómodo.

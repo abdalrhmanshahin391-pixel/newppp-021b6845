@@ -1,0 +1,215 @@
+@unit 79 | النقاش النهائي | The final debate
+
+@words W1 | الحجة والرد | Argument and rebuttal
+la falacia | المغالطة | fallacy | Atacar a la persona es una falacia clásica. | مهاجمة الشخص مغالطة معروفة. | Attacking the person is a classic fallacy. | 🪤
+la evasiva | الجواب المراوغ | evasive answer | Contestó con una evasiva y miró al techo. | أجاب جوابًا مراوغًا ونظر إلى السقف. | He gave an evasive answer and looked at the ceiling. | 🙄
+el contraejemplo | المثال المضاد | counterexample | Basta un contraejemplo para negar esa regla. | يكفي مثال مضاد واحد لنفي تلك القاعدة. | One counterexample is enough to disprove that rule. | 🦢
+la salvedad | التحفّظ، الاستثناء | proviso, reservation | Acepto, con una sola salvedad. | أوافق بتحفّظ واحد فقط. | I accept, with just one reservation. | 📎
+el ponente | المتحدث في ندوة | speaker (at a conference) | El ponente dispone de quince minutos. | أمام المتحدث خمس عشرة دقيقة. | The speaker has fifteen minutes. | 🧑‍🏫
+esgrimir | يتذرّع بـ، يشهر (حجة) | to wield, to put forward | Suele esgrimir siempre los mismos argumentos. | اعتاد أن يشهر الحجج نفسها دائمًا. | He always wields the same arguments. | 🤺
+apuntalar | يدعم (رأيًا)، يسند | to shore up, to support | Necesita cifras para apuntalar su tesis. | يحتاج إلى أرقام ليدعم رأيه. | He needs figures to shore up his case. | 🪵
+desmontar | يفكّك (حجة) | to take apart, to demolish | Es fácil desmontar esa teoría. | من السهل تفكيك تلك النظرية. | It's easy to take that theory apart. | 🔩
+irrefutable | لا يُدحض | irrefutable | Presentó una prueba irrefutable. | قدّم دليلًا لا يُدحض. | He presented irrefutable proof. | 🗿
+endeble | هشّ، ضعيف | flimsy, weak | Es un razonamiento endeble. | إنه استدلال هشّ. | It's a flimsy piece of reasoning. | 🍂
+tajante | قاطع، حاسم | categorical, blunt | Su respuesta fue un no tajante. | كان جوابه «لا» قاطعة. | His answer was a flat no. | 🪓
+ecuánime | منصف متّزن | fair-minded, even-handed | Se busca un moderador ecuánime. | مطلوب مدير حوار منصف. | Wanted: an even-handed moderator. | ⚖️
+* {Esgrimió} una ley que ya no existe. | تذرّع بقانون لم يعد موجودًا. | He brandished a law that no longer exists.
+* La abogada {desmontó} el argumento pieza a pieza. | فكّكت المحامية الحجة قطعة قطعة. | The lawyer took the argument apart piece by piece.
+* Con dos ejemplos {apuntaló} su teoría. | دعمت نظريتها بمثالين. | She shored up her theory with two examples.
+* Déjate de {evasivas} y contesta. | كفى مراوغة وأجب. | Stop dodging and answer.
+* Las excusas eran cada vez más {endebles}. | صارت الأعذار أضعف فأضعف. | The excuses grew flimsier and flimsier.
+* Hecha esta {salvedad}, sigo adelante. | بعد هذا التحفّظ أتابع كلامي. | With that proviso, I'll go on.
+
+@lesson S1 | Un debate de verdad | مناظرة حقيقية | A real debate
+intro | في المناظرة الحقيقية نربح بالإصغاء بقدر ما نربح بالكلام. نأخذ الكلمة ونعطيها ونرد بلا تجريح. | In a real debate you win as much by listening as by speaking. We take the floor, give it up and answer without wounding.
+sum | الكلمة: Si me permite. الصلب: Vayamos al grano. الرد المهذّب: Con el debido respeto. | The floor: Si me permite. The point: Vayamos al grano. A polite reply: Con el debido respeto.
+# Tomar y ceder la palabra | نأخذ الكلمة ونعطيها | Taking and yielding the floor
+rule | نقاطع بأدب: Si me permite un inciso… وندافع عن دورنا: Déjeme terminar. | Interrupt politely: Si me permite un inciso… Hold your turn: Déjeme terminar.
+rule | نعطي الكلمة: Le cedo la palabra. ونأخذها: Tomo la palabra. | Give the floor: Le cedo la palabra. Take it: Tomo la palabra.
+rule | نعود إلى الصلب: Vayamos al grano. أو No nos desviemos del tema. | Back to the point: Vayamos al grano. Or: No nos desviemos del tema.
+- hacer un inciso | يفتح قوسًا في الكلام | to make an aside
+- ceder la palabra | يعطي الكلمة | to yield the floor
+- ir al grano | يدخل في صلب الموضوع | to get to the point
+- desviarse del tema | يخرج عن الموضوع | to wander off the subject
+- quitar la palabra | يقطع الكلام على أحد | to cut someone off
+> Si me permite un inciso, esa cifra es de hace diez años. | اسمح لي بملاحظة: ذلك الرقم عمره عشر سنوات. | If I may interject, that figure is ten years old.
+> Vayamos al grano: ¿quién lo va a pagar? | لندخل في صلب الموضوع: من سيدفع؟ | Let's get to the point: who's going to pay?
+? Ya he terminado; le ___ la palabra a mi compañera. | cedo / quito / debo | يعطي الكلمة: ceder la palabra. | To yield the floor: ceder la palabra.
+? Queda un minuto: vayamos al ___. | grano / trigo / campo | العبارة: ir al grano. | The phrase: ir al grano.
+? Si me ___ un inciso, añadiré un dato. | permite / permita / permitir | مع usted: si me permite. | With usted: si me permite.
+? No nos desviemos ___ tema, por favor. | del / al / en el | desviarse de. | desviarse de.
+? Haré un breve ___ y vuelvo enseguida a lo principal. | inciso / incisivo / indicio | ملاحظة جانبية: un inciso. | An aside: un inciso.
+? Déjeme ___, que todavía no he acabado. | terminar / terminando / terminado | dejar + مصدر. | dejar + infinitive.
+# Responder sin herir | نرد بلا تجريح | Answering without wounding
+rule | ننتقد الفكرة لا الشخص: Con el debido respeto, ese dato no es exacto. | Criticise the idea, not the person: Con el debido respeto, ese dato no es exacto.
+rule | eso no quita que + subjuntivo = لا يمنع أن: Eso no quita que sea caro. | eso no quita que + subjunctive = it doesn't alter the fact that: Eso no quita que sea caro.
+rule | ننتقل من التنازل إلى الرد: Dicho esto, hay un problema. | Moving from concession to reply: Dicho esto, hay un problema.
+- con el debido respeto | مع كامل الاحترام | with all due respect
+- eso no quita que | هذا لا يمنع أن | that doesn't alter the fact that
+- dicho esto | بعد أن قلنا هذا | that said
+- me temo que | أخشى أن | I'm afraid that
+- ponerse en el lugar de | يضع نفسه مكان | to put oneself in someone's place
+> Tiene razón en parte; dicho esto, falta lo esencial. | معك حق جزئيًا، ومع ذلك فالجوهر غائب. | You're partly right; that said, the main thing is missing.
+> Me temo que está usted mezclando dos cosas. | أخشى أن حضرتك تخلط بين أمرين. | I'm afraid you're confusing two things.
+? Es barato, pero eso no quita que ___ peligroso. | sea / es / será | eso no quita que + subjuntivo. | eso no quita que + subjunctive.
+? Con el ___ respeto, no comparto su opinión. | debido / debiendo / deber | العبارة: con el debido respeto. | The phrase: con el debido respeto.
+? ___ esto, paso a la segunda cuestión. | Dicho / Dicha / Dichos | esto محايد: dicho esto. | esto is neuter: dicho esto.
+? Antes de juzgar, ponte en su ___. | lugar / cargo / parte | العبارة: ponerse en el lugar de. | The phrase: ponerse en el lugar de.
+? La respuesta más respetuosa es: «___». | No comparto esa idea / Usted no entiende nada / Eso es una tontería | ننتقد الفكرة لا الشخص. | Criticise the idea, not the person.
+? Me ___ que esa cifra no es correcta. | temo / teme / tema | مخالفة مهذّبة: me temo que. | Polite disagreement: me temo que.
+
+@words W2 | فن الخطابة | Rhetoric
+la oratoria | فن الخطابة | public speaking, oratory | Da clases de oratoria a futuros abogados. | يدرّس الخطابة لمحامي المستقبل. | She teaches public speaking to future lawyers. | 🎤
+la elocuencia | البلاغة | eloquence | Su silencio tuvo más elocuencia que mil frases. | كان صمته أبلغ من ألف جملة. | His silence had more eloquence than a thousand sentences. | 🕊️
+el auditorio | الجمهور المستمع، القاعة | audience, auditorium | El auditorio escuchaba sin pestañear. | كان الجمهور يصغي دون أن يرمش. | The audience listened without blinking. | 👥
+la pregunta retórica | السؤال البلاغي | rhetorical question | Una pregunta retórica no espera respuesta. | السؤال البلاغي لا ينتظر جوابًا. | A rhetorical question expects no answer. | ❓
+la anáfora | تكرار الكلمة في أول الجمل | anaphora | La anáfora da ritmo a su discurso. | التكرار في أوائل الجمل يعطي خطابه إيقاعًا. | Anaphora gives rhythm to his speech. | 🔁
+la muletilla | كلمة حشو متكررة | filler word | «¿Vale?» es su muletilla favorita. | كلمة vale هي لازمته المفضلة. | “¿Vale?” is his favourite filler. | 🩼
+la perorata | خطبة طويلة مملة | long tedious speech | Nos soltó una perorata sobre la puntualidad. | ألقى علينا خطبة مملة عن دقة المواعيد. | He gave us a long lecture on punctuality. | 🥱
+la labia | طلاقة اللسان | gift of the gab | Ese vendedor tiene mucha labia. | لذلك البائع لسان طليق. | That salesman has the gift of the gab. | 👅
+recalcar | يشدّد على | to stress, to emphasise | Quiero recalcar un punto. | أريد أن أشدّد على نقطة. | I want to stress one point. | 🖍️
+apelar | يناشد، يخاطب | to appeal (to) | Prefiere apelar a la razón. | يفضّل أن يخاطب العقل. | She prefers to appeal to reason. | 🙏
+balbucear | يتمتم، يتلعثم | to stammer | Solo pudo balbucear una disculpa. | لم يستطع إلا أن يتمتم باعتذار. | He could only stammer an apology. | 😶
+grandilocuente | متكلّف الفخامة | pompous, grandiloquent | Evita el tono grandilocuente. | تجنّب النبرة المتكلّفة. | Avoid a pompous tone. | 🎺
+* La ministra {recalcó} la urgencia del plan. | شدّدت الوزيرة على ضرورة الخطة العاجلة. | The minister stressed the urgency of the plan.
+* El orador {apeló} a la solidaridad de todos. | ناشد الخطيب تضامن الجميع. | The speaker appealed to everyone's solidarity.
+* {Balbuceó} unas palabras y se sentó. | تمتم ببضع كلمات ثم جلس. | He stammered a few words and sat down.
+* Sus {muletillas} distraen de lo que dice. | كلمات الحشو عنده تصرف عمّا يقوله. | His filler words distract from what he says.
+* Aguantamos la {perorata} hasta el final. | احتملنا الخطبة المملة حتى آخرها. | We sat through the long speech to the end.
+* Con esa {labia} vendería arena en el desierto. | بهذا اللسان يبيع الرمل في الصحراء. | With that patter he could sell sand in the desert.
+
+@lesson G1 | Conceder y refutar | نسلّم ثم نردّ | Conceding and refuting
+intro | أقوى رد يبدأ بالاعتراف بما هو صحيح عند الآخر. نتعلّم أدوات التنازل ثم أدوات الدحض. | The strongest reply begins by admitting what is right in the other view. We learn the tools of concession, then those of refutation.
+sum | تنازل: Si bien es cierto que… Puede que + subjuntivo, pero… دحض: De ser así… Nada más lejos de la realidad. | Conceding: Si bien es cierto que… Puede que + subjunctive, pero… Refuting: De ser así… Nada más lejos de la realidad.
+# Conceder | التنازل | Conceding
+rule | si bien + indicativo = صحيح أن: Si bien es cierto que ayuda, no basta. | si bien + indicative = although: Si bien es cierto que ayuda, no basta.
+rule | puede que + subjuntivo، ثم pero: Puede que tenga razón, pero no lo demuestra. | puede que + subjunctive, then pero: Puede que tenga razón, pero no lo demuestra.
+rule | por mucho que + subjuntivo لما لن يغيّر النتيجة: Por mucho que grite, no convence. | por mucho que + subjunctive when it won't change anything: Por mucho que grite, no convence.
+- si bien es cierto que | صحيح أن | while it is true that
+- puede que | قد، ربما | it may be that
+- por mucho que | مهما | however much
+- aun así | ومع ذلك | even so
+- dar la razón en parte | يوافق جزئيًا | to agree in part
+> Si bien es cierto que cuesta caro, dura toda la vida. | صحيح أنه غالٍ، لكنه يدوم مدى الحياة. | While it's true that it's expensive, it lasts a lifetime.
+> Puede que exagere, pero el problema existe. | قد يكون مبالغًا، لكن المشكلة موجودة. | He may be exaggerating, but the problem is real.
+? Si bien es cierto que la ley ___ antigua, sigue siendo útil. | es / sea / fuera | es cierto que + indicativo. | es cierto que + indicative.
+? Puede que el plan ___ dinero, pero ahorra tiempo. | cueste / cuesta / costará | puede que + subjuntivo. | puede que + subjunctive.
+? Por mucho que ___, mañana no cambiará de idea. | insistas / insistes / insistirás | مستقبل غير مؤكد: subjuntivo. | A future, unreal effort: subjunctive.
+? Le expliqué los riesgos; aun ___, firmó. | así / si / tan | العبارة: aun así، بلا نبرة على aun. | The phrase: aun así, no accent on aun.
+? Te doy la razón ___ parte, pero no del todo. | en / por / a | العبارة: en parte. | The phrase: en parte.
+? ___ bien el informe es largo, se lee con gusto. | Si / Como / Tan | si bien = مع أن. | si bien = although.
+# Refutar | الدحض | Refuting
+rule | نفترض صحة الفكرة ثم نُظهر نتيجتها: De ser así, nadie compraría libros. | Assume the idea is true, then show where it leads: De ser así, nadie compraría libros.
+rule | نفي قاطع: Nada más lejos de la realidad. | A flat denial: Nada más lejos de la realidad.
+rule | no por + مصدر أو صفة = ليس لأنه… : No por repetirlo será verdad. | no por + infinitive or adjective = just because… doesn't: No por repetirlo será verdad.
+- de ser así | لو كان الأمر كذلك | if that were so
+- nada más lejos de la realidad | لا شيء أبعد عن الحقيقة | nothing could be further from the truth
+- no por ello | ليس لهذا السبب | not for all that
+- caer por su propio peso | واضح بذاته، ينهار من نفسه | to be self-evident
+- no se sostiene | لا يصمد (الرأي) | it doesn't hold up
+> No por hablar más alto tendrás más razón. | ليس لأنك ترفع صوتك يكون الحق معك. | Talking louder won't make you any more right.
+> ¿Que los jóvenes no leen? Nada más lejos de la realidad. | الشباب لا يقرؤون؟ لا شيء أبعد عن الحقيقة. | Young people don't read? Nothing could be further from the truth.
+? De ser así, las bibliotecas ___ vacías, y están llenas. | estarían / estén / estaban | de + مصدر = si…، والنتيجة condicional. | de + infinitive = si…, so the result is conditional.
+? Dicen que es fácil. Nada más ___ de la realidad. | lejos / lejano / allá | العبارة: nada más lejos de. | The phrase: nada más lejos de.
+? No ___ caro es necesariamente mejor. | por / para / con | no por + صفة. | no por + adjective.
+? Ese argumento no se ___: parte de un dato falso. | sostiene / contiene / retiene | لا يصمد: no se sostiene. | It doesn't hold up: no se sostiene.
+? Es viejo, pero no por ___ deja de ser válido. | ello / él / la | يشير إلى الفكرة: no por ello. | It refers to the whole idea: no por ello.
+? ¿Cómo ___ a ser gratis si nos cobran la entrada? | va / vaya / fuera | دحض بالسؤال: ¿Cómo va a…? | Refuting with a question: ¿Cómo va a…?
+
+@lesson G2 | La puntuación y el énfasis | التنقيط والتشديد | Punctuation and emphasis
+intro | الفاصلة قد تقلب المعنى، وكلمة مثل sí que أو hasta قد ترفع الصوت دون أن نصرخ. | A comma can turn the meaning round, and a word like sí que or hasta can raise your voice without shouting.
+sum | فاصلتان حول que = الجميع. بلا فاصلة = بعضهم. والتشديد: sí que، hasta، ni siquiera. | Commas around que = all of them. No commas = only some. Emphasis: sí que, hasta, ni siquiera.
+# Una coma lo cambia todo | فاصلة تغيّر كل شيء | One comma changes everything
+rule | Los niños, que dormían, no oyeron nada = كلهم. وبلا فاصلتين = النائمون فقط. | Los niños, que dormían, no oyeron nada = all of them. Without commas = only those asleep.
+rule | لا فاصلة بين الفاعل والفعل، مهما طال الفاعل. | Never put a comma between subject and verb, however long the subject is.
+rule | المنادى بين فاصلتين: Vamos a comer, niños. وبلا فاصلة نأكل الأولاد! | The person addressed is set off: Vamos a comer, niños. Without the comma we eat the children!
+- No, espera. | لا، انتظر. | No, wait.
+- No espera. | هو لا ينتظر. | He doesn't wait.
+- punto y coma | فاصلة منقوطة | semicolon
+- dos puntos | نقطتان رأسيتان | colon
+- puntos suspensivos | نقاط الحذف | ellipsis (dots)
+- la raya | شرطة طويلة (للحوار) | dash (for dialogue)
+> Los vecinos, que lo sabían, callaron. | الجيران، وكلهم كانوا يعرفون، سكتوا. | The neighbours, who all knew, kept quiet.
+> Los vecinos que lo sabían callaron. | الجيران الذين كانوا يعرفون سكتوا. | The neighbours who knew kept quiet.
+? «Los alumnos, que estudiaron, aprobaron»: aprobaron ___. | todos / algunos / muy pocos | بين فاصلتين: que تشمل الجميع. | Between commas, que covers them all.
+? «Los alumnos que estudiaron aprobaron»: aprobaron ___. | solo los que estudiaron / todos los de la clase / los que no estudiaron | بلا فاصلة: que تحدّد جزءًا. | With no commas, que picks out a group.
+? «No, quiero ir» significa que la persona ___. | desea ir / no desea ir / ya ha ido | لا، ثم: أريد أن أذهب. | No; and then: I want to go.
+? En «Perdonad, imposible cumplir la condena», la persona queda ___. | libre / presa / herida | الفاصلة بعد «perdonad»: عفو. | The comma after “perdonad” means a pardon.
+? Antes de una enumeración anunciada escribimos ___. | dos puntos / punto y coma / puntos suspensivos | Compré tres cosas: pan، té y sal. | Compré tres cosas: pan, té y sal.
+? En un diálogo escrito, cada intervención empieza con ___. | una raya / unos corchetes / un punto y coma | الشرطة الطويلة تفتح الكلام. | The dash opens each speech.
+# Subrayar con palabras | نشدّد بالكلمات | Emphasising with words
+rule | sí que يؤكّد عكس المتوقع: Este sí que es bueno. | sí que stresses, often against expectation: Este sí que es bueno.
+rule | hasta = حتى، في الإثبات؛ ni siquiera = ولا حتى، في النفي. | hasta = even, in affirmative sentences; ni siquiera = not even, in negative ones.
+rule | نقدّم ما نريد إبرازه: A mí nadie me engaña. Eso no lo acepto. | Put first what you want to stress: A mí nadie me engaña. Eso no lo acepto.
+- sí que | فعلًا، حقًا | really, indeed
+- ni siquiera | ولا حتى | not even
+- eso sí | لكن بشرط، مع ملاحظة أن | mind you
+- lo que se dice… | بمعنى الكلمة | what you'd really call…
+- ni mucho menos | ولا بأي شكل | far from it
+> Hasta los críticos más duros aplaudieron. | حتى أقسى النقاد صفّقوا. | Even the harshest critics applauded.
+> Puedes ir; eso sí, vuelve antes de las diez. | يمكنك الذهاب، لكن عُد قبل العاشرة. | You can go; mind you, be back by ten.
+? Este problema ___ que es difícil, no el de ayer. | sí / si / así | للتأكيد: sí que، بنبرة. | For emphasis: sí que, with an accent.
+? Está tan enfadado que ni ___ me saluda. | siquiera / hasta / también | ولا حتى: ni siquiera. | Not even: ni siquiera.
+? Era tan sencillo que ___ un niño lo habría resuelto. | hasta / ni siquiera / tampoco | حتى، في الإثبات: hasta. | Even, in the affirmative: hasta.
+? Esa mentira no ___ acepto de nadie. | la / le / lo | المفعول المقدَّم مؤنث: la. | The fronted object is feminine: la.
+? No es tonto, ni mucho ___. | menos / más / poco | العبارة: ni mucho menos. | The phrase: ni mucho menos.
+? Te presto el coche; eso ___, devuélvemelo limpio. | sí / no / también | شرط مضاف: eso sí. | An added condition: eso sí.
+
+@lesson R1 | Elogio del desacuerdo | في مديح الاختلاف | In praise of disagreement
+intro | خطبة قصيرة تلقيها طالبة في ختام نادي المناظرات. لاحظ التكرار والأسئلة البلاغية. | A short speech given by a student at the close of a debating club. Look out for repetition and rhetorical questions.
+sum | قرأنا خطبة تدافع عن الاختلاف المحترم، ورأينا أدوات الخطيب في العمل. | We read a speech defending respectful disagreement and saw a speaker's tools at work.
+# El discurso | الخطبة | The speech
+rule | ابحث عن الأدوات: anáfora (تكرار الفتحة)، وسؤال بلاغي، ومثال شخصي. | Find the tools: anaphora (a repeated opening), a rhetorical question, a personal example.
+- el desacuerdo | الاختلاف في الرأي | disagreement
+- terco | عنيد | stubborn
+- ceder | يتنازل | to give way
+- agradecer | يشكر | to be grateful for
+> Compañeros: vengo a defender algo con mala fama, el desacuerdo. | زملائي: جئت أدافع عن شيء سيئ السمعة: الاختلاف. | Friends, I've come to defend something with a bad name: disagreement.
+> Discrepar no es gritar. Discrepar no es odiar. Discrepar es tomarse en serio al otro. | الاختلاف ليس صراخًا. الاختلاف ليس كراهية. الاختلاف أن نأخذ الآخر على محمل الجد. | To disagree is not to shout or to hate. To disagree is to take the other seriously.
+> ¿Para qué sirve un amigo que siempre nos da la razón? Para eso ya está el espejo. | ما نفع صديق يوافقنا دائمًا؟ لهذا توجد المرآة. | What use is a friend who always agrees? We have mirrors for that.
+> Mi abuela y su vecina discutieron cuarenta años por el mismo limonero. | تجادلت جدتي وجارتها أربعين سنة على شجرة الليمون نفسها. | My grandmother and her neighbour argued for forty years over the same lemon tree.
+> Eran tercas las dos. Pero cuando una enfermó, la otra le llevó limonada cada tarde. | كانتا عنيدتين. لكن حين مرضت إحداهما كانت الأخرى تحمل إليها عصير الليمون كل عصر. | Both were stubborn. But when one fell ill, the other took her lemonade every afternoon.
+> Ojalá sepamos discutir así: sin ceder en lo esencial y sin dejar a nadie con sed. | ليتنا نتقن الجدال هكذا: لا نتنازل عن الجوهر ولا نترك أحدًا عطشان. | May we argue like that: never yielding on what matters, never leaving anyone thirsty.
+? La oradora defiende ___. | el desacuerdo respetuoso / el silencio / tener siempre razón | تدافع عن الاختلاف المحترم. | She defends respectful disagreement.
+? La repetición de «Discrepar» al inicio de cada frase es una ___. | anáfora / muletilla / falacia | تكرار مقصود في أول الجمل. | A deliberate repetition at the start of sentences.
+? El espejo representa a quien ___. | nunca nos contradice / nos critica / nos ayuda | المرآة تعيد صورتنا فقط. | A mirror only gives us back ourselves.
+? Las dos mujeres discutían por ___. | un árbol / una receta / una herencia | شجرة الليمون. | The lemon tree.
+? La limonada demuestra que, pese a todo, ___. | se querían / dejaron de discutir / vendían limones | اعتنت بها رغم الخلاف. | She cared for her in spite of the quarrel.
+? «Sin dejar a nadie con sed» quiere decir discutir ___. | sin perder la humanidad / con una bebida / hasta cansarse | صورة تعود إلى عصير الليمون. | An image that goes back to the lemonade.
+# Las herramientas del orador | أدوات الخطيب | The speaker's tools
+rule | نعرّف بالنفي أولًا ثم بالإثبات: Discrepar no es gritar; es escuchar. | Define by denying first, then stating: Discrepar no es gritar; es escuchar.
+rule | الختام بأمنية: Ojalá sepamos… وبصورة تذكّر بالقصة. | Close with a wish: Ojalá sepamos… and with an image that echoes the story.
+- tener mala fama | سيئ السمعة | to have a bad name
+- tomarse en serio | يأخذه على محمل الجد | to take seriously
+- discrepar de | يختلف مع | to disagree with
+- dar pie a | يفسح المجال لـ | to give rise to
+> Discrepo de usted, y se lo digo con aprecio. | أختلف مع حضرتك، وأقولها بتقدير. | I disagree with you, and I say so with affection.
+> Aquella frase dio pie a un malentendido. | تلك الجملة أدّت إلى سوء فهم. | That sentence gave rise to a misunderstanding.
+? Discrepo ___ la conclusión del informe. | de / a / por | discrepar de. | discrepar de.
+? Nadie se tomó en ___ su amenaza. | serio / seria / seriedad | العبارة: tomarse en serio، ثابتة. | The phrase never changes: tomarse en serio.
+? Ese barrio tiene ___ fama, pero es muy tranquilo. | mala / mal / malo | fama مؤنث: mala fama. | fama is feminine: mala fama.
+? Ojalá ___ escucharnos mejor el año que viene. | sepamos / sabemos / sabremos | ojalá + subjuntivo. | ojalá + subjunctive.
+? Su broma dio ___ a muchas críticas. | pie / mano / brazo | يفسح المجال: dar pie a. | To give rise to: dar pie a.
+? «¿Quién no ha cometido un error?» es una pregunta retórica: equivale a «___». | todos los cometemos / dime quién fue / nadie los comete | سؤال لا ينتظر جوابًا. | A question that expects no answer.
+
+@lesson Q1 | Repaso: unidad 79 | مراجعة الوحدة 79 | Review: unit 79
+intro | مراجعة كلمات الحجة والخطابة، والتنازل والدحض، والتنقيط والتشديد. | A review of argument and rhetoric words, conceding and refuting, punctuation and emphasis.
+sum | راجعنا الوحدة 79. بقيت محطة واحدة: مراجعة C1 والاختبار النهائي. | Unit 79 reviewed. One stop left: the C1 review and the final test.
+words
+# La última palabra | الكلمة الأخيرة | The last word
+rule | تنازل ثم رد: Si bien…, Puede que…, pero… ثم De ser así… | Concede, then answer: Si bien…, Puede que…, pero… then De ser así…
+rule | التشديد: sí que، hasta، ni siquiera، eso sí. | Emphasis: sí que, hasta, ni siquiera, eso sí.
+- tener la última palabra | له الكلمة الفصل | to have the final say
+- dar el brazo a torcer | يتراجع عن رأيه | to give in
+- hacer oídos sordos | يتجاهل ما يسمع | to turn a deaf ear
+- salirse por la tangente | يتهرّب من السؤال | to dodge the question
+> Es terca: nunca da el brazo a torcer. | هي عنيدة لا تتراجع أبدًا. | She's stubborn: she never gives in.
+> Le pregunté por el dinero y se salió por la tangente. | سألته عن المال فتهرّب من السؤال. | I asked about the money and he dodged the question.
+? Sabe que se equivoca, pero no da el ___ a torcer. | brazo / pie / dedo | العبارة: dar el brazo a torcer. | The phrase: dar el brazo a torcer.
+? Puede que ___ razón, pero no tiene pruebas. | tenga / tiene / tendrá | puede que + subjuntivo. | puede que + subjunctive.
+? Un argumento que parece válido y no lo es se llama ___. | falacia / evasiva / anáfora | مغالطة: la falacia. | A fallacy: la falacia.
+? Me escuchó sin pestañear, y ___ siquiera me interrumpió. | ni / no / hasta | ولا حتى: ni siquiera. | Not even: ni siquiera.
+? No por correr más ___ antes: el tráfico es el mismo. | llegarás / llegues / llegaras | no por + مصدر، ثم indicativo. | no por + infinitive, then the indicative.
+? El político evitó la respuesta y se salió por la ___. | tangente / ventana / palabra | العبارة: salirse por la tangente. | The phrase: salirse por la tangente.
+? Hablemos claro y vayamos al ___. | grano / inciso / turno | العبارة: ir al grano. | The phrase: ir al grano.
+? «Los pasajeros, que tenían billete, subieron»: tenían billete ___. | todos / solo algunos / pocos | بين فاصلتين: الجميع. | Between commas: all of them.

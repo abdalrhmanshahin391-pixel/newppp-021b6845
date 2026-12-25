@@ -1,0 +1,209 @@
+@unit 23 | الشغل والمكتب | Work and the office
+
+@words W1 | المكتب والهاتف | Office and telephone
+el despacho | غرفة المكتب | (private) office | El despacho de la directora es grande. | مكتب المديرة كبير. | The director's office is big. | 🚪
+la reunión | الاجتماع | meeting | La reunión empieza a las diez. | يبدأ الاجتماع في العاشرة. | The meeting starts at ten. | 👥
+el informe | التقرير | report | Tengo que escribir un informe. | عليّ أن أكتب تقريرًا. | I have to write a report. | 📄
+la agenda | المفكرة، جدول المواعيد | diary, planner | Apunto las citas en mi agenda. | أسجّل المواعيد في مفكرتي. | I write my appointments in my diary. | 📒
+la fotocopiadora | آلة تصوير الأوراق | photocopier | La fotocopiadora no funciona hoy. | آلة التصوير لا تعمل اليوم. | The photocopier isn't working today. | 🖨️
+la grapadora | الكبّاسة، الدبّاسة | stapler | ¿Me das la grapadora, por favor? | هل تعطيني الكبّاسة من فضلك؟ | Can you give me the stapler, please? | 📎
+la llamada | المكالمة | (phone) call | Espero una llamada importante. | أنتظر مكالمة مهمة. | I'm waiting for an important call. | 📞
+el recado | الرسالة (نتركها لشخص) | message (left for someone) | ¿Quiere dejar un recado? | هل تريد حضرتك أن تترك رسالة؟ | Would you like to leave a message? | 🗒️
+la extensión | الرقم الداخلي | extension (number) | Mi extensión es la 204. | رقمي الداخلي 204. | My extension is 204. | 🔢
+marcar | يطلب (رقمًا) | to dial | Hay que marcar el cero primero. | يجب طلب الصفر أولًا. | You have to dial zero first. | ☎️
+colgar | يُغلق الخط | to hang up | ¡No, no vas a colgar ahora! | لا، لن تغلق الخط الآن! | No, you're not going to hang up now! | 📵
+atender | يخدم (زبونًا)، يهتم بـ | to attend to, to serve | Ahora no puedo atender a nadie. | لا أستطيع أن أخدم أحدًا الآن. | I can't attend to anyone now. | 🙋
+* El jefe está en una {reunión} hasta las doce. | المدير في اجتماع حتى الثانية عشرة. | The boss is in a meeting until twelve.
+* He {marcado} el número, pero nadie contesta. | طلبت الرقم لكن لا أحد يجيب. | I've dialled the number, but nobody answers.
+* Tengo tres {llamadas} de mi hermana. | عندي ثلاث مكالمات من أختي. | I have three calls from my sister.
+* El señor Ruiz ha {colgado} muy enfadado. | أغلق السيد رويث الخط وهو غاضب جدًا. | Mr Ruiz hung up very angry.
+* Una señora nos {atendió} muy bien. | خدمتنا سيدة بشكل ممتاز. | A lady attended to us very well.
+* Los {informes} están encima de la mesa. | التقارير فوق الطاولة. | The reports are on the table.
+
+@lesson S1 | Al teléfono | على الهاتف | On the phone
+intro | نرد على الهاتف، ونسأل عن شخص، ونترك له رسالة: جمل قصيرة نحتاجها في العمل والبيت. | We answer the phone, ask for someone and leave a message: short sentences for work and home.
+sum | ¿Dígame? – ¿Está Marta? – ¿De parte de quién? – De Omar. – No está. ¿Quiere dejar un recado? | ¿Dígame? – ¿Está Marta? – ¿De parte de quién? – De Omar. – No está. ¿Quiere dejar un recado?
+# ¿Dígame? | نعم، تفضّل؟ | Hello?
+rule | نرد على الهاتف في إسبانيا: ¿Diga? أو ¿Dígame? وفي أمريكا: ¿Aló? وفي المكسيك: ¿Bueno? | Answering the phone in Spain: ¿Diga? or ¿Dígame? In America: ¿Aló? In Mexico: ¿Bueno?
+rule | نسأل عن شخص بـ estar: ¿Está Marta? ويسألنا الآخر من نحن: ¿De parte de quién? | Ask for someone with estar: ¿Está Marta? The other person asks who we are: ¿De parte de quién?
+rule | نعرّف بأنفسنا: Soy Omar أو De Omar. | We say who we are: Soy Omar or De Omar.
+- ¿Está Marta, por favor? | هل مارتا موجودة من فضلك؟ | Is Marta there, please?
+- ¿De parte de quién? | من المتكلم؟ | Who's calling?
+- Un momento, por favor. | لحظة من فضلك. | One moment, please.
+- Ahora se pone. | سيكلّمك الآن. | He's just coming to the phone.
+- No está en este momento. | ليس موجودًا الآن. | He's not in at the moment.
+> ¿Dígame? – Buenos días, ¿está el señor Ruiz? – Sí, un momento. | نعم، تفضّل؟ – صباح الخير، هل السيد رويث موجود؟ – نعم، لحظة. | Hello? – Good morning, is Mr Ruiz there? – Yes, one moment.
+> ¿De parte de quién? – De Sara Haddad, de la universidad. | من المتكلم؟ – سارة حداد، من الجامعة. | Who's calling? – Sara Haddad, from the university.
+? El teléfono suena. Contestas: «¿___?» | Dígame / Adiós / Perdón | نرد في إسبانيا: ¿Dígame? | In Spain we answer: ¿Dígame?
+? Buenas tardes, ¿___ la señora Haddad? – No, ha salido. | está / es / hay | نسأل عن شخص على الهاتف: ¿Está…? | We ask for someone on the phone: ¿Está…?
+? ¿De ___ de quién? – De Omar. | parte / parque / número | العبارة: ¿De parte de quién? | The phrase: ¿De parte de quién?
+? ¿Está Pablo? – Sí, ahora se ___. | pone / está / llama | سيكلّمك: ahora se pone. | He's coming: ahora se pone.
+? Lo siento, Marta no ___ en este momento. | está / es / hay | ليست موجودة: no está. | She's not in: no está.
+? Un ___, por favor. Ahora le paso con ella. | momento / recado / despacho | لحظة: un momento. | One moment: un momento.
+# Dejar un recado | نترك رسالة | Leaving a message
+rule | ¿Quiere dejar un recado? والجواب: Sí، dígale que ha llamado Omar. | ¿Quiere dejar un recado? The answer: Sí, dígale que ha llamado Omar.
+rule | الخط مشغول: Está comunicando. وفي أمريكا: Está ocupado. | The line is busy: Está comunicando. In America: Está ocupado.
+rule | رقم خطأ: Se ha equivocado de número. والاعتذار: Perdone. | Wrong number: Se ha equivocado de número. To apologise: Perdone.
+- Está comunicando. | الخط مشغول. | The line is busy.
+- No le oigo bien. | لا أسمع حضرتك جيدًا. | I can't hear you well.
+- Llamaré más tarde. | سأتصل لاحقًا. | I'll call later.
+- Se ha cortado. | انقطع الخط. | We've been cut off.
+- Dígale que he llamado. | أخبره أنني اتصلت. | Tell him I called.
+> No está. ¿Quiere dejar un recado? – No, gracias, llamaré más tarde. | ليس موجودًا. هل تريد أن تترك رسالة؟ – لا، شكرًا، سأتصل لاحقًا. | He's not in. Do you want to leave a message? – No, thanks, I'll call later.
+> Perdone, me he equivocado de número. – No pasa nada. | عفوًا، أخطأت في الرقم. – لا بأس. | Sorry, I've got the wrong number. – That's all right.
+? El director no está. ¿Quiere dejar un ___? | recado / despacho / momento | نترك رسالة: dejar un recado. | We leave a message: dejar un recado.
+? No puedo hablar con Leo: está ___. | comunicando / marcando un recado / colgado de número | الخط مشغول: está comunicando. | The line is busy: está comunicando.
+? ¿Marta? No, aquí no vive Marta. Se ha equivocado ___ número. | de / en / a | equivocarse de número. | equivocarse de número.
+? ¿Puede hablar más alto? No le ___ bien. | oigo / digo / llamo | لا أسمعك: no le oigo. | I can't hear you: no le oigo.
+? ¿Quiere dejar un recado? – No, gracias, ___ más tarde. | llamaré / llamé / llamaba | لاحقًا ← المستقبل: llamaré. | Later → the future: llamaré.
+? Por favor, ___ que ha llamado Nora. | dígale / dígalo / dígala | أخبره هو: decir + le. | Tell him: decir + le.
+
+@words W2 | البحث عن عمل | Looking for a job
+el empleo | الوظيفة، العمل | job, employment | Busco un empleo en Sevilla. | أبحث عن وظيفة في إشبيلية. | I'm looking for a job in Seville. | 🔎
+el puesto | المنصب، الوظيفة المحددة | position, post | Es un puesto muy interesante. | إنه منصب مثير للاهتمام. | It's a very interesting position. | 🪪
+el currículum | السيرة الذاتية | CV | He enviado mi currículum por correo. | أرسلت سيرتي الذاتية بالبريد. | I've sent my CV by email. | 📃
+la experiencia | الخبرة | experience | Tengo dos años de experiencia. | عندي خبرة سنتين. | I have two years' experience. | 🌟
+las prácticas | التدريب العملي | internship, placement | Hago las prácticas en un hospital. | أعمل تدريبي العملي في مستشفى. | I'm doing my placement in a hospital. | 🩺
+la empresa | الشركة | company | La empresa tiene cien empleados. | في الشركة مئة موظف. | The company has a hundred employees. | 🏭
+el sueldo | الراتب | salary | El sueldo no es muy alto. | الراتب ليس مرتفعًا جدًا. | The salary isn't very high. | 💰
+la jornada | يوم العمل، الدوام | working day | Mi jornada es de ocho horas. | دوامي ثماني ساعات. | My working day is eight hours. | ⏰
+el paro | البطالة | unemployment | Mi primo está en el paro. | ابن عمي عاطل عن العمل. | My cousin is unemployed. | 📉
+la carrera | الدراسة الجامعية، المسيرة المهنية | degree, career | Terminó la carrera el año pasado. | أنهى دراسته الجامعية السنة الماضية. | He finished his degree last year. | 🎓
+solicitar | يقدّم طلبًا لـ | to apply for | Quiero solicitar ese puesto. | أريد أن أقدّم طلبًا لذلك المنصب. | I want to apply for that position. | 📨
+cobrar | يتقاضى (راتبًا) | to earn, to be paid | Quiero cobrar un poco más. | أريد أن أتقاضى أكثر قليلًا. | I want to be paid a bit more. | 💳
+* Mi hermana {cobra} 1500 euros al mes. | تتقاضى أختي 1500 يورو في الشهر. | My sister earns 1500 euros a month.
+* Rana ha {solicitado} un puesto en Madrid. | قدّمت رنا طلبًا لمنصب في مدريد. | Rana has applied for a position in Madrid.
+* Estuve seis meses en el {paro}. | بقيت ستة أشهر بلا عمل. | I was unemployed for six months.
+* En verano haré las {prácticas} en una farmacia. | سأعمل تدريبي في صيدلية في الصيف. | In summer I'll do my placement in a pharmacy.
+* Las {empresas} grandes pagan mejores sueldos. | الشركات الكبيرة تدفع رواتب أفضل. | Big companies pay better salaries.
+* Todavía no tengo mucha {experiencia}. | ليس عندي خبرة كبيرة بعد. | I don't have much experience yet.
+
+@lesson G1 | El relativo que | الاسم الموصول que | The relative que
+intro | que تعني الذي والتي والذين. بها نجعل من جملتين جملة واحدة، وهي لا تتغير أبدًا. | que means who, which and that. It makes one sentence out of two, and it never changes.
+sum | el chico que trabaja aquí، las llaves que buscas: دائمًا que، ولا نحذفها أبدًا. | el chico que trabaja aquí, las llaves que buscas: always que, and we never leave it out.
+# El chico que trabaja aquí | الشاب الذي يعمل هنا | The guy who works here
+rule | que للأشخاص والأشياء، للمفرد والجمع: la chica que… los informes que… | que is for people and things, one or many: la chica que… los informes que…
+rule | جملتان ← جملة واحدة: Tengo un amigo. Trabaja aquí. ← Tengo un amigo que trabaja aquí. | Two sentences → one: Tengo un amigo. Trabaja aquí. → Tengo un amigo que trabaja aquí.
+rule | الفعل بعد que يتبع الاسم الذي قبلها: los chicos que trabajan aquí. | The verb after que agrees with the noun before it: los chicos que trabajan aquí.
+- la chica que canta | الفتاة التي تغني | the girl who is singing
+- el tren que sale a las dos | القطار الذي ينطلق في الثانية | the train that leaves at two
+- los amigos que vienen | الأصدقاء الذين يأتون | the friends who are coming
+- una empresa que busca gente | شركة تبحث عن موظفين | a company that is looking for people
+> La señora que está al teléfono es mi jefa. | السيدة التي على الهاتف هي مديرتي. | The lady who is on the phone is my boss.
+> Vivo con dos chicos que estudian Medicina. | أسكن مع شابين يدرسان الطب. | I live with two guys who study medicine.
+? La chica ___ trabaja en recepción es mi prima. | que / quien / donde | التي تعمل: que. | The one who works: que.
+? Busco la agenda ___ estaba en la mesa. | que / donde / quien | المفكرة التي كانت: que للأشياء أيضًا. | The diary that was: que, for things too.
+? Los compañeros que ___ en mi despacho son simpáticos. | trabajan / trabaja / trabajo | الفعل يتبع los compañeros: trabajan. | The verb agrees with los compañeros: trabajan.
+? Tengo un jefe que ___ cuatro idiomas. | habla / hablan / hablar | الفعل يتبع un jefe: habla. | The verb agrees with un jefe: habla.
+? Tengo un amigo. Vive en Chile. = Tengo un amigo ___ en Chile. | que vive / quien vive / que vivir | نجمع الجملتين بـ que + فعل مصرّف. | We join them with que + a conjugated verb.
+? El autobús ___ va al centro es el 5. | que / donde / quien | الباص الذي يذهب: que. | The bus that goes: que.
+# El informe que he escrito | التقرير الذي كتبته | The report I've written
+rule | que أيضًا للمفعول: el informe que he escrito = التقرير الذي كتبته. | que is also for the object: el informe que he escrito = the report (that) I've written.
+rule | لا نحذف que أبدًا: el libro que leo. وفي الإنجليزية يمكن حذفها. | We never leave que out: el libro que leo. English can: the book I'm reading.
+rule | لا نضيف ضميرًا كما في العربية: el libro que leo، وليس que lo leo. | No extra pronoun: el libro que leo, not que lo leo.
+- el café que bebes | القهوة التي تشربها | the coffee you drink
+- la foto que me gusta | الصورة التي تعجبني | the photo I like
+- los zapatos que compré | الحذاء الذي اشتريته | the shoes I bought
+- lo primero que hago | أول شيء أفعله | the first thing I do
+> El sueldo que me ofrecen es bajo. | الراتب الذي يعرضونه عليّ منخفض. | The salary they're offering me is low.
+> La chica que conocí ayer trabaja en esta empresa. | الفتاة التي تعرّفت إليها أمس تعمل في هذه الشركة. | The girl I met yesterday works at this company.
+? El informe ___ he escrito es muy largo. | que / quien / donde | التقرير الذي كتبته: que. | The report I've written: que.
+? El correo que ___ ayer era de la empresa. | recibí / lo recibí / le recibí | لا ضمير إضافي بعد que. | No extra pronoun after que.
+? He perdido el bolígrafo ___ me regalaste. | que / quien / donde | القلم الذي أهديتني إياه: que. | The pen you gave me: que.
+? La señora ___ conocimos en la reunión es la directora. | que / donde / cuando | السيدة التي عرفناها: que. | The lady we met: que.
+? Las fotos que ___ en Granada son preciosas. | hiciste / las hiciste / les hiciste | بعد que بلا ضمير: que hiciste. | After que, no pronoun: que hiciste.
+? Es el puesto que yo ___. | quiero / lo quiero / quiere | مع yo وبلا ضمير إضافي: quiero. | With yo and no extra pronoun: quiero.
+
+@lesson G2 | Donde, quien, lo que | حيث، من، ما | Where, whom, what
+intro | للمكان donde، وللشخص بعد con أو para نقول quien، ولـ «الشيء الذي» نقول lo que. | donde for a place, quien for a person after con or para, and lo que for “the thing that”.
+sum | la casa donde vivo، el amigo con quien hablo، lo que quiero decir. | la casa donde vivo, el amigo con quien hablo, lo que quiero decir.
+# Donde vivo, con quien trabajo | حيث أسكن، من أعمل معه | Where I live, who I work with
+rule | donde للمكان الذي يحدث فيه الشيء: la ciudad donde vivo. وبلا نبرة لأنها ليست سؤالًا. | donde is for the place where something happens: la ciudad donde vivo. No accent: it's not a question.
+rule | للأشخاص بعد حرف الجر: quien، والجمع quienes: la chica con quien trabajo. | For people after a preposition: quien, plural quienes: la chica con quien trabajo.
+rule | بلا حرف جر نقول que: la chica que trabaja aquí. | Without a preposition we say que: la chica que trabaja aquí.
+- la casa donde nací | البيت الذي ولدت فيه | the house where I was born
+- el bar donde comemos | المطعم الذي نأكل فيه | the bar where we eat
+- el amigo con quien viajo | الصديق الذي أسافر معه | the friend I travel with
+- la jefa para quien trabajo | المديرة التي أعمل عندها | the boss I work for
+> Este es el despacho donde trabaja mi padre. | هذا هو المكتب الذي يعمل فيه أبي. | This is the office where my father works.
+> El compañero con quien comparto despacho es de Chile. | الزميل الذي أتشارك معه المكتب من تشيلي. | The colleague I share an office with is from Chile.
+? La oficina ___ trabajo está en el centro. | donde / que / quien | المكتب الذي أعمل فيه: donde. | The office I work in: donde.
+? La señora con ___ hablé era muy amable. | quien / donde / cuando | شخص بعد con: quien. | A person after con: quien.
+? Este es el bar ___ desayuno todos los días. | donde / que / quien | أفطر في المقهى: donde. | I have breakfast in the bar: donde.
+? La ciudad ___ más me gusta es Granada. | que / donde / quien | المدينة نفسها تعجبني: que. | I like the city itself: que.
+? Los amigos con ___ vivo son estudiantes. | quienes / quien / donde | جمع بعد con: quienes. | Plural after con: quienes.
+? El profesor ___ enseña español es de México. | que / con quien / donde | بلا حرف جر: que. | No preposition: que.
+# Lo que quiero decir | ما أريد أن أقوله | What I mean
+rule | lo que = ما، الشيء الذي: No entiendo lo que dices. | lo que = what, the thing that: No entiendo lo que dices.
+rule | كل ما = todo lo que: Tengo todo lo que necesito. | everything that = todo lo que: Tengo todo lo que necesito.
+rule | إذا سبقها اسم نقول que فقط: el libro que leo، لكن lo que leo. | After a noun, just que: el libro que leo, but lo que leo.
+- lo que pasa es que… | الذي يحدث هو أن… | the thing is that…
+- lo que más me gusta | أكثر ما يعجبني | what I like most
+- todo lo que sé | كل ما أعرفه | everything I know
+- lo que quieres | ما تريده | what you want
+> Lo que más me gusta de mi trabajo es la gente. | أكثر ما يعجبني في عملي هو الناس. | What I like most about my job is the people.
+> ¿Has oído lo que ha dicho el jefe? | هل سمعت ما قاله المدير؟ | Did you hear what the boss said?
+? No entiendo ___ dice el director. | lo que / que / donde | الشيء الذي يقوله: lo que. | The thing he says: lo que.
+? ___ más me gusta de este trabajo es el horario. | Lo que / Que / Quien | أكثر ما يعجبني: Lo que más me gusta. | What I like most: Lo que más me gusta.
+? Haz todo ___ te digo, por favor. | lo que / que / quien | كل ما: todo lo que. | Everything that: todo lo que.
+? El correo ___ he recibido es muy largo. | que / lo que / quien | قبلها اسم (el correo): que فقط. | There's a noun before it: just que.
+? Hago ___ puedo, pero es difícil. | lo que / que / donde | أفعل ما أستطيع: lo que puedo. | I do what I can: lo que puedo.
+? La empresa ___ busca enfermeros está en Sevilla. | que / lo que / donde | الشركة التي تبحث: que. | The company that is looking: que.
+
+@lesson R1 | El mapa de Cádiz (5): La llamada | خريطة قادس (5): المكالمة | The map of Cádiz (5): The phone call
+intro | التوى كاحل نادية، ونصحها جارها ألبارو بالاتصال بالميناء: هناك يحفظون أوراقًا قديمة. | Nadia has twisted her ankle. Her neighbour Álvaro advised her to phone the port, where they keep old papers.
+sum | في مكان النجمة كان هناك مقهى للبحّارة. والآن على نادية أن ترى معرض الصور القديمة. | At the star there used to be a sailors' café. Now Nadia has to see the exhibition of old photos.
+# El Café La Estrella | مقهى النجمة | The Star Café
+rule | اقرأ وابحث عن que وdonde: عن أي اسم تتكلم كل واحدة؟ | Read and find que and donde: which noun does each one describe?
+- el marinero | البحّار | sailor
+- delante del mar | أمام البحر | facing the sea
+- con el pie en alto | والقدم مرفوعة | with my foot up
+- cerrar | يُغلق | to close
+> El jueves, con el pie en alto, marqué el número del puerto. «¿Dígame?» | يوم الخميس، وقدمي مرفوعة، طلبت رقم الميناء. «نعم، تفضّل؟» | On Thursday, with my foot up, I dialled the port's number. “Hello?”
+> «Buenos días. Busco información sobre un hombre que vivió aquí en 1968.» | «صباح الخير. أبحث عن معلومات عن رجل عاش هنا عام 1968». | “Good morning. I'm looking for information about a man who lived here in 1968.”
+> «¿De parte de quién?» «De Nadia, su nieta. Tengo un mapa que tiene una estrella roja.» | «من المتكلم؟» «نادية، حفيدته. عندي خريطة عليها نجمة حمراء». | “Who's calling?” “Nadia, his granddaughter. I have a map that has a red star.”
+> «¿Una estrella? ¿En el lugar donde hay un banco, delante del mar?» «¡Sí!» | «نجمة؟ في المكان الذي فيه مقعد أمام البحر؟» «نعم!» | “A star? In the place where there's a bench, facing the sea?” “Yes!”
+> «Allí estaba el Café La Estrella, donde se reunían los marineros. Cerró en 1980.» | «هناك كان مقهى النجمة، حيث كان يجتمع البحّارة. أُغلق عام 1980». | “That's where the Star Café was, where the sailors used to meet. It closed in 1980.”
+> «Lo que necesita usted es una foto. Hay una exposición esta semana.» | «ما تحتاجين إليه هو صورة. هناك معرض هذا الأسبوع». | “What you need is a photo. There's an exhibition this week.”
+? Nadia llamó ___. | al puerto / a la universidad / a su abuela | Marqué el número del puerto. | Marqué el número del puerto.
+? Busca información sobre ___. | un hombre que vivió allí / un barco nuevo / un empleo | Un hombre que vivió aquí en 1968. | Un hombre que vivió aquí en 1968.
+? El banco está ___. | delante del mar / en la estación / en el mercado | Un banco, delante del mar. | Un banco, delante del mar.
+? En el lugar de la estrella había antes ___. | un café / un hotel / una escuela | Allí estaba el Café La Estrella. | Allí estaba el Café La Estrella.
+? En el café se reunían los ___. | marineros / médicos / estudiantes | Donde se reunían los marineros. | Donde se reunían los marineros.
+? El café cerró en ___. | 1980 / 1968 / 2001 | Cerró en 1980. | Cerró en 1980.
+# Pedir información | نطلب معلومات | Asking for information
+rule | información sobre = معلومات عن: Busco información sobre los cursos. وهي مفرد بالإسبانية. | información sobre = information about: Busco información sobre los cursos. It is singular.
+rule | نطلب بلطف: Quería una información. ¿Me puede ayudar? | Ask politely: Quería una información. ¿Me puede ayudar?
+- ¿Me puede ayudar? | هل يمكن لحضرتك أن تساعدني؟ | Can you help me?
+- sobre | عن (موضوع) | about
+- Lo que necesito es… | ما أحتاج إليه هو… | What I need is…
+- Muy amable. | هذا لطف منك. | That's very kind of you.
+> Buenos días, busco información sobre las prácticas de verano. | صباح الخير، أبحث عن معلومات عن التدريب الصيفي. | Good morning, I'm looking for information about summer placements.
+> Lo que necesito es el nombre de la persona que atiende por la tarde. | ما أحتاج إليه هو اسم الشخص الذي يخدم بعد الظهر. | What I need is the name of the person who is there in the afternoon.
+? Busco información ___ los cursos de español. | sobre / donde / quien | معلومات عن: información sobre. | Information about: información sobre.
+? Buenos días. ¿Me ___ ayudar, por favor? | puede / poder / pueda usted | طلب مهذّب مع usted: puede. | A polite request with usted: puede.
+? ___ necesito es una foto de 1968. | Lo que / Que / Donde | الشيء الذي أحتاجه: Lo que. | The thing I need: Lo que.
+? Es el lugar ___ se reunían los marineros. | donde / quien / lo que | مكان: donde. | A place: donde.
+? Muchas gracias, señora. Muy ___. | amable / amables / amablemente | نشكر شخصًا واحدًا: muy amable. | Thanking one person: muy amable.
+
+@lesson Q1 | Repaso: unidad 23 | مراجعة الوحدة 23 | Review: unit 23
+intro | مراجعة المكتب والهاتف والبحث عن عمل، وque وdonde وquien وlo que. | Review of the office, the phone, job hunting, and que, donde, quien, lo que.
+sum | راجعنا الوحدة 23. التالي: المسرح والمتحف والأفلام، وأفعال ماضية جديدة. | Unit 23 reviewed. Next: theatre, museums, films, and new past tense verbs.
+words
+# El trabajo que busco | العمل الذي أبحث عنه | The job I'm looking for
+rule | que = الذي، التي، الذين. donde للمكان. con quien للشخص بعد حرف الجر. | que = who, which, that. donde for a place. con quien for a person after a preposition.
+rule | lo que = ما، الشيء الذي: Lo que busco es un empleo. | lo que = what, the thing that: Lo que busco es un empleo.
+- la empresa donde trabajo | الشركة التي أعمل فيها | the company I work for
+- el puesto que solicito | المنصب الذي أطلبه | the position I'm applying for
+- ¿Con quién hablo? | مع من أتكلم؟ | Who am I speaking to?
+- Le paso con el director. | سأحوّلك إلى المدير. | I'll put you through to the director.
+> El puesto que solicito está en una empresa donde hablan árabe. | المنصب الذي أطلبه في شركة يتكلمون فيها العربية. | The position I'm applying for is in a company where Arabic is spoken.
+> Todo lo que sé lo he aprendido en las prácticas. | كل ما أعرفه تعلّمته في التدريب العملي. | Everything I know I learned on my placement.
+? El empleo ___ busco es de media jornada. | que / lo que / quien | قبلها اسم (el empleo): que. | There's a noun before it: que.
+? La empresa ___ hago las prácticas está en Málaga. | donde / que / quien | أتدرّب في الشركة: donde. | I do my placement there: donde.
+? Las personas con ___ trabajo son muy simpáticas. | quienes / quien / donde | جمع بعد con: quienes. | Plural after con: quienes.
+? No recuerdo ___ me has dicho. | lo que / que / donde | الشيء الذي قلته: lo que. | The thing you said: lo que.
+? ¿De ___ de quién, por favor? | parte / puesto / paro | العبارة: ¿De parte de quién? | The phrase: ¿De parte de quién?
+? No tengo trabajo: estoy en el ___. | paro / sueldo / puesto | بلا عمل: en el paro. | Without a job: en el paro.
+? Para solicitar el puesto hay que enviar el ___. | currículum / recado / sueldo | نرسل السيرة الذاتية: el currículum. | We send a CV: el currículum.
+? Su ___ es de 1200 euros al mes. | sueldo / jornada / extensión | المال كل شهر: el sueldo. | The money each month: el sueldo.

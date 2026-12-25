@@ -1,0 +1,241 @@
+@unit 8 | التسوّق | Shopping
+
+@words W1 | المحلات والدفع | Shops and paying
+la tienda | المحل، الدكان | shop | La tienda abre a las diez. | المحل يفتح الساعة العاشرة. | The shop opens at ten. | 🏪
+el supermercado | السوبرماركت | supermarket | Voy al supermercado los sábados. | أذهب إلى السوبرماركت أيام السبت. | I go to the supermarket on Saturdays. | 🛒
+la panadería | المخبز | bakery | En la panadería hay pan caliente. | في المخبز يوجد خبز ساخن. | There's warm bread in the bakery. | 🥖
+la librería | المكتبة (لبيع الكتب) | bookshop | Compro libros en la librería. | أشتري الكتب من المكتبة. | I buy books at the bookshop. | 📚
+el precio | السعر | price | El precio es muy bueno. | السعر جيد جدًا. | The price is very good. | 🏷️
+el dinero | المال، النقود | money | No tengo mucho dinero. | ليس عندي مال كثير. | I don't have much money. | 💵
+la tarjeta | البطاقة | card | Pago con tarjeta. | أدفع بالبطاقة. | I pay by card. | 💳
+la bolsa | الكيس | bag | ¿Quiere una bolsa, señora? | هل تريدين كيسًا يا سيدتي؟ | Would you like a bag, madam? | 🛍️
+caro | غالٍ | expensive | El reloj es muy caro. | الساعة غالية جدًا. | The watch is very expensive. | 💎
+barato | رخيص | cheap | Aquí el café es barato. | القهوة هنا رخيصة. | Coffee is cheap here. | 🪙
+comprar | يشتري | to buy | Quiero comprar una mochila. | أريد أن أشتري حقيبة ظهر. | I want to buy a backpack. | 🎒
+pagar | يدفع | to pay | ¿Puedo pagar con tarjeta? | هل يمكنني أن أدفع بالبطاقة؟ | Can I pay by card? | 💶
+* ¿Cuánto {cuesta} el libro? | كم سعر الكتاب؟ | How much is the book?
+* {Busco} una camisa blanca. | أبحث عن قميص أبيض. | I'm looking for a white shirt.
+* Es muy {caro}: cuesta cien euros. | هو غالٍ جدًا: سعره مئة يورو. | It's very expensive: it costs a hundred euros.
+* ¿{Paga} con tarjeta, señor? | هل تدفع بالبطاقة يا سيدي؟ | Are you paying by card, sir?
+* Mi madre {compra} pan todos los días. | أمي تشتري الخبز كل يوم. | My mother buys bread every day.
+* Las {tiendas} abren los domingos. | المحلات تفتح أيام الأحد. | The shops are open on Sundays.
+
+@lesson S1 | En la tienda | في المحل | In the shop
+intro | ندخل محلًا، نقول ماذا نريد، نسأل عن السعر، ثم ندفع. أربع خطوات وجمل قصيرة. | We go into a shop, say what we want, ask the price and pay. Four steps and short sentences.
+sum | صرنا نقول: Busco una mochila. ¿Cuánto cuesta? Pago con tarjeta. | We can say: Busco una mochila. ¿Cuánto cuesta? Pago con tarjeta.
+# Busco una mochila | أبحث عن حقيبة | I'm looking for a backpack
+rule | نقول ماذا نريد: Busco una mochila أو Quería una mochila. | Say what you want: Busco una mochila or Quería una mochila.
+rule | نسأل هل يوجد عندهم: ¿Tienen mochilas? | Ask if they have it: ¿Tienen mochilas?
+rule | إن كنا نتفرّج فقط: Solo estoy mirando، gracias. | If you're just looking: Solo estoy mirando, gracias.
+- ¿Le ayudo? | هل أساعد حضرتك؟ | Can I help you?
+- Busco un regalo. | أبحث عن هدية. | I'm looking for a present.
+- ¿Tienen relojes? | هل عندكم ساعات؟ | Do you have watches?
+- ¿Lo tienen en azul? | هل هو عندكم بالأزرق؟ | Do you have it in blue?
+- Solo estoy mirando. | أتفرّج فقط. | I'm just looking.
+> Buenos días. Busco un cuaderno para mi hija. | صباح الخير. أبحث عن دفتر لابنتي. | Good morning. I'm looking for a notebook for my daughter.
+> ¿Le ayudo? – No, gracias. Solo estoy mirando. | هل أساعدك؟ – لا، شكرًا. أتفرّج فقط. | Can I help? – No, thanks. I'm just looking.
+? Hola, ___ una mochila negra. | busco / soy / voy | نقول ماذا نريد: busco. | Say what you want: busco.
+? ¿___ mochilas azules? – Sí, tenemos dos. | Tienen / Son / Van | الجواب tenemos، فالسؤال tienen. | The answer is tenemos, so the question is tienen.
+? ¿Le ayudo? – No, gracias. Solo estoy ___. | mirando / buscas / tienda | أتفرّج فقط = Solo estoy mirando. | Just looking = Solo estoy mirando.
+? Busco un reloj ___ mi padre. | para / con / en | لمن الهدية؟ para. | Who is it for? para.
+? La camisa blanca es bonita. ¿La tienen ___ azul? | en / a / por | اللون في السؤال مع en: en azul. | For a colour use en: en azul.
+? Quiero comprar pan: voy a la ___. | panadería / librería / tarjeta | الخبز من المخبز: panadería. | Bread comes from the bakery: panadería.
+# ¿Cuánto cuesta? | كم السعر؟ | How much is it?
+rule | لشيء واحد: ¿Cuánto cuesta? ولأكثر من شيء: ¿Cuánto cuestan? | One thing: ¿Cuánto cuesta? More than one: ¿Cuánto cuestan?
+rule | للرأي في السعر: Es caro. Es barato. وللمؤنث: Es cara، es barata. | To comment on the price: Es caro. Es barato. Feminine: Es cara, es barata.
+- ¿Cuánto cuesta el libro? | كم سعر الكتاب؟ | How much is the book?
+- ¿Cuánto cuestan las gafas? | كم سعر النظارة؟ | How much are the glasses?
+- Cuesta doce euros. | سعره اثنا عشر يورو. | It costs twelve euros.
+- Es muy cara. | هي غالية جدًا. | It's very expensive.
+- ¿Hay algo más barato? | هل يوجد شيء أرخص؟ | Is there anything cheaper?
+> ¿Cuánto cuesta la mochila verde? – Veinte euros. | كم سعر حقيبة الظهر الخضراء؟ – عشرون يورو. | How much is the green backpack? – Twenty euros.
+> Los cuadernos son baratos: cuestan un euro. | الدفاتر رخيصة: سعر الواحد يورو. | The notebooks are cheap: they cost one euro.
+? ¿Cuánto ___ el diccionario? | cuesta / cuestan / cuestas | شيء واحد: cuesta. | One thing: cuesta.
+? ¿Cuánto ___ los tomates? | cuestan / cuesta / cuestas | أكثر من شيء: cuestan. | More than one: cuestan.
+? La mochila es muy ___: cuesta doscientos euros. | cara / caro / barata | mochila مؤنث والسعر عالٍ: cara. | mochila is feminine and the price is high: cara.
+? Los lápices son ___: cuestan veinte céntimos. | baratos / caros / baratas | lápices مذكر والسعر قليل: baratos. | lápices is masculine and the price is low: baratos.
+? ¿Hay algo más ___? No tengo mucho dinero. | barato / caro / caliente | ليس عندي مال كثير: más barato. | I don't have much money: más barato.
+# ¿Cómo paga? | كيف تدفع؟ | How are you paying?
+rule | بالبطاقة: con tarjeta. نقدًا: en efectivo. | By card: con tarjeta. In cash: en efectivo.
+rule | عند القرار نقول: Me lo llevo = سآخذه. | When you decide to buy: Me lo llevo = I'll take it.
+- Pago con tarjeta. | أدفع بالبطاقة. | I'm paying by card.
+- Pago en efectivo. | أدفع نقدًا. | I'm paying in cash.
+- Me lo llevo. | سآخذه. | I'll take it.
+- ¿Quiere una bolsa? | هل تريد كيسًا؟ | Would you like a bag?
+> Me lo llevo. ¿Puedo pagar en efectivo? | سآخذه. هل يمكنني أن أدفع نقدًا؟ | I'll take it. Can I pay in cash?
+> ¿Con tarjeta o en efectivo? – Con tarjeta. | بالبطاقة أم نقدًا؟ – بالبطاقة. | Card or cash? – Card.
+? No tengo dinero aquí. Pago ___ tarjeta. | con / en / de | بالبطاقة = con tarjeta. | By card = con tarjeta.
+? No tengo tarjeta. Pago ___ efectivo. | en / con / a | نقدًا = en efectivo. | In cash = en efectivo.
+? El reloj es bonito y barato. ¡Me lo ___! | llevo / gusta / es | سآخذه = Me lo llevo. | I'll take it = Me lo llevo.
+? ¿___ una bolsa, señor? | Quiere / Quieres / Quiero | señor = usted: quiere. | señor = usted: quiere.
+? ¿Con ___ o en efectivo? | tarjeta / bolsa / precio | طريقتان للدفع: tarjeta أو efectivo. | Two ways to pay: tarjeta or efectivo.
+
+@words W2 | في السوق | At the market
+el mercado | السوق | market | En el mercado hay fruta buena. | في السوق فاكهة جيدة. | There's good fruit at the market. | 🧺
+el kilo | الكيلو | kilo | Un kilo de arroz, por favor. | كيلو أرز من فضلك. | A kilo of rice, please. | ⚖️
+el litro | اللتر | litre | Compro un litro de leche. | أشتري لتر حليب. | I'm buying a litre of milk. | 🥛
+la botella | الزجاجة | bottle | Quiero una botella de agua. | أريد زجاجة ماء. | I want a bottle of water. | 🍼
+la lata | العلبة المعدنية | tin, can | Hay una lata de atún en la mesa. | توجد علبة تونة على الطاولة. | There's a tin of tuna on the table. | 🥫
+la zanahoria | الجزرة | carrot | Hay una zanahoria en la ensalada. | توجد جزرة في السلطة. | There's a carrot in the salad. | 🥕
+la caja | العلبة، الصندوق | box | Es una caja de té verde. | هذه علبة شاي أخضر. | It's a box of green tea. | 🗃️
+la docena | الدزينة (12) | dozen | Quiero una docena de huevos. | أريد دزينة بيض. | I want a dozen eggs. | 🥚
+el tomate | البندورة، الطماطم | tomato | La ensalada lleva tomate y queso. | في السلطة بندورة وجبن. | The salad has tomato and cheese. | 🍅
+la patata | البطاطا (في أمريكا: papa) | potato (America: papa) | Hay una patata en la sopa. | توجد حبة بطاطا في الشوربة. | There's a potato in the soup. | 🥔
+la manzana | التفاحة | apple | Como una manzana al día. | آكل تفاحة كل يوم. | I eat an apple a day. | 🍏
+la naranja | البرتقالة | orange | La naranja es muy dulce. | البرتقالة حلوة جدًا. | The orange is very sweet. | 🍊
+* Un {kilo} de tomates, por favor. | كيلو بندورة من فضلك. | A kilo of tomatoes, please.
+* ¿{Cuántas} manzanas quiere? | كم تفاحة تريد حضرتك؟ | How many apples would you like?
+* Medio kilo de {naranjas} y nada más. | نصف كيلو برتقال ولا شيء آخر. | Half a kilo of oranges and nothing else.
+* Necesito dos {botellas} de agua. | أحتاج زجاجتي ماء. | I need two bottles of water.
+* {Estas} patatas son muy baratas. | هذه البطاطا رخيصة جدًا. | These potatoes are very cheap.
+* En el {mercado} hay mucha gente. | في السوق ناس كثيرون. | There are a lot of people at the market.
+
+@lesson G1 | Este, ese, aquel | هذا، ذاك، ذلك | This, that, that one over there
+intro | نشير إلى الأشياء بثلاث كلمات: قريب مني (este)، قريب منك (ese)، بعيد عنّا (aquel). وكلها تتبع الاسم. | We point at things with three words: near me (este), near you (ese), far from both of us (aquel). They all match the noun.
+sum | este، esta، estos، estas. وese، esa، esos، esas. وaquel، aquella، aquellos، aquellas. | este, esta, estos, estas. ese, esa, esos, esas. aquel, aquella, aquellos, aquellas.
+# este libro, esta mesa | القريب: este | Near me: este
+rule | este للمذكر وesta للمؤنث: este libro، esta mesa. | este is masculine, esta is feminine: este libro, esta mesa.
+rule | الجمع: estos libros، estas mesas. | The plural: estos libros, estas mesas.
+rule | انتبه: المذكر المفرد este، لكن الجمع estos وليس estes. | Careful: masculine is este, but the plural is estos, not estes.
+- este mercado | هذا السوق | this market
+- esta bolsa | هذا الكيس | this bag
+- estos huevos | هذا البيض | these eggs
+- estas naranjas | هذا البرتقال | these oranges
+- esta semana | هذا الأسبوع | this week
+> ¿Cuánto cuestan estas manzanas? | كم سعر هذا التفاح؟ | How much are these apples?
+> Este queso es barato y muy bueno. | هذا الجبن رخيص ولذيذ جدًا. | This cheese is cheap and very good.
+? ___ tomate es muy rojo. | Este / Esta / Estos | tomate مذكر: este. | tomate is masculine: este.
+? ___ tienda es muy cara. | Esta / Este / Estas | tienda مؤنث: esta. | tienda is feminine: esta.
+? ___ libros son de Lina. | Estos / Este / Estas | libros جمع مذكر: estos. | libros is masculine plural: estos.
+? ___ patatas son para la cena. | Estas / Estos / Esta | patatas جمع مؤنث: estas. | patatas is feminine plural: estas.
+? ¿Cuánto cuesta ___ paquete de té? | este / esta / esto | paquete مذكر: este. | paquete is masculine: este.
+? ¿Qué es ___? – Es un kilo de arroz. | esto / este / estos | شيء لا نعرفه وبلا اسم بعده: esto. | An unknown thing, with no noun after it: esto.
+# ese, aquel | الأبعد: ese، aquel | Further away: ese, aquel
+rule | ese لشيء قريب من الآخر أو ليس قريبًا جدًا: ese reloj، esa bolsa. | ese is for something near the other person or not so near: ese reloj, esa bolsa.
+rule | aquel لشيء بعيد: aquel coche، aquella casa. | aquel is for something far away: aquel coche, aquella casa.
+rule | ثلاث كلمات تساعدنا: aquí (هنا)، ahí (هناك قربك)، allí (هناك بعيدًا). | Three words that help: aquí (here), ahí (there, near you), allí (over there).
+- ese paquete | ذاك الباكيت | that packet
+- esas gafas | تلك النظارة | those glasses
+- aquel edificio | ذلك المبنى البعيد | that building over there
+- aquella tienda | ذلك المحل البعيد | that shop over there
+- aquí, ahí, allí | هنا، هناك، هناك بعيدًا | here, there, over there
+> Este reloj es caro, pero ese es barato. | هذه الساعة غالية، لكن تلك رخيصة. | This watch is expensive, but that one is cheap.
+> ¿Ves aquella casa blanca, allí? Es de mi tío. | هل ترى ذلك البيت الأبيض هناك؟ هو لعمي. | Can you see that white house over there? It's my uncle's.
+? Aquí, en mi mano, tengo un libro. ___ libro es nuevo. | Este / Aquel / Esta | في يدي = قريب: este. | In my hand = near: este.
+? ¿Ves ___ casa, allí, muy lejos? | aquella / esta / aquel | بعيد ومؤنث: aquella. | Far and feminine: aquella.
+? Tú tienes una bolsa. ¿Qué hay en ___ bolsa? | esa / ese / aquellos | قريب منك ومؤنث: esa. | Near you and feminine: esa.
+? ¿Cuánto cuestan ___ zapatos, ahí? | esos / ese / esas | zapatos جمع مذكر: esos. | zapatos is masculine plural: esos.
+? ___ coches de allí son muy caros. | Aquellos / Aquel / Estos | allí = بعيد، وجمع: aquellos. | allí = far, and plural: aquellos.
+? Las manzanas de aquí son rojas, pero ___ de allí son verdes. | aquellas / estas / aquellos | allí ومؤنث جمع: aquellas. | allí, feminine plural: aquellas.
+
+@lesson G2 | Mucho, poco, ¿cuánto? | كثير، قليل، كم؟ | A lot, a little, how much?
+intro | كم نريد؟ كثيرًا أم قليلًا؟ هذه الكلمات تتبع الاسم: mucho pan، mucha leche. ثم نتعلّم الأرقام حتى الألف. | How much do we want, a lot or a little? These words match the noun: mucho pan, mucha leche. Then we count up to a thousand.
+sum | mucho، mucha، muchos، muchas. وmuy قبل الصفة. والأرقام: cien، doscientos، mil. | mucho, mucha, muchos, muchas. muy goes before an adjective. Numbers: cien, doscientos, mil.
+# mucho pan, mucha leche | الكمية | Quantities
+rule | mucho وpoco وcuánto تتبع الاسم: mucho pan، mucha leche. | mucho, poco and cuánto match the noun: mucho pan, mucha leche.
+rule | في الجمع: muchos libros، pocas tiendas، ¿cuántos huevos? | In the plural: muchos libros, pocas tiendas, ¿cuántos huevos?
+rule | un poco de = قليل من، ولا يتغيّر: un poco de agua. | un poco de = a little, and it never changes: un poco de agua.
+- mucho dinero | مال كثير | a lot of money
+- mucha gente | ناس كثيرون | a lot of people
+- pocos tomates | بندورة قليلة | few tomatoes
+- pocas naranjas | برتقال قليل | few oranges
+- ¿Cuánta leche? | كم من الحليب؟ | How much milk?
+> En el mercado hay mucha fruta y poca gente. | في السوق فاكهة كثيرة وناس قليلون. | At the market there's a lot of fruit and few people.
+> ¿Cuántos huevos quiere? – Media docena. | كم بيضة تريد؟ – نصف دزينة. | How many eggs would you like? – Half a dozen.
+? Hay ___ gente en la tienda. | mucha / mucho / muchas | gente مفرد مؤنث: mucha. | gente is feminine singular: mucha.
+? No tengo ___ dinero hoy. | mucho / mucha / muchos | dinero مذكر: mucho. | dinero is masculine: mucho.
+? ¿___ manzanas quieres? – Seis. | Cuántas / Cuántos / Cuánta | manzanas جمع مؤنث: cuántas. | manzanas is feminine plural: cuántas.
+? En esta calle hay ___ tiendas: solo dos. | pocas / muchas / pocos | محلان فقط = قليل، ومؤنث: pocas. | Only two = few, feminine: pocas.
+? ¿___ arroz compro? – Un kilo. | Cuánto / Cuánta / Cuántos | arroz مفرد مذكر: cuánto. | arroz is masculine singular: cuánto.
+? Quiero un poco ___ queso. | de / en / con | قليل من = un poco de. | A little = un poco de.
+# muy o mucho | جدًا أم كثيرًا؟ | “Very” or “a lot”?
+rule | muy (جدًا) قبل الصفة: muy caro، muy buena. | muy (very) goes before an adjective: muy caro, muy buena.
+rule | mucho قبل الاسم: mucho pan. وبعد الفعل لا يتغيّر: Compro mucho. | mucho goes before a noun: mucho pan. After a verb it never changes: Compro mucho.
+- muy barato | رخيص جدًا | very cheap
+- Trabajo mucho. | أعمل كثيرًا. | I work a lot.
+- Muy bien. | جيد جدًا. | Very well.
+- Come poco. | يأكل قليلًا. | He doesn't eat much.
+> El mercado es muy grande y yo compro mucho. | السوق كبير جدًا وأنا أشتري كثيرًا. | The market is very big and I buy a lot.
+> Mi abuelo habla poco, pero escucha mucho. | جدي يتكلم قليلًا لكنه يستمع كثيرًا. | My grandfather says little but listens a lot.
+? El reloj es ___ caro. | muy / mucho / mucha | قبل الصفة: muy. | Before an adjective: muy.
+? Mi hermana estudia ___. | mucho / muy / mucha | بعد الفعل: mucho. | After a verb: mucho.
+? Hay ___ libros en la librería. | muchos / muy / mucho | قبل اسم جمع: muchos. | Before a plural noun: muchos.
+? Estas naranjas son ___ buenas. | muy / muchas / mucho | قبل الصفة: muy. | Before an adjective: muy.
+? No quiero postre: por la noche como ___. | poco / poca / muy | بعد الفعل ولا يتغيّر: poco. | After a verb, no change: poco.
+# de cien a mil | من مئة إلى ألف | From 100 to 1,000
+rule | 100 = cien، ومع رقم بعدها ciento: ciento veinte. | 100 = cien, but with another number after it, ciento: ciento veinte.
+rule | المئات تتبع الاسم: doscientos libros، doscientas casas. | The hundreds match the noun: doscientos libros, doscientas casas.
+rule | احفظ الشواذ: quinientos (500)، setecientos (700)، novecientos (900). | Learn the irregular ones: quinientos (500), setecientos (700), novecientos (900).
+- ciento uno | مئة وواحد، 101 | one hundred and one, 101
+- doscientos, trescientos | 200، 300 | 200, 300
+- quinientos | خمسمئة، 500 | five hundred, 500
+- setecientos, novecientos | 700، 900 | 700, 900
+- mil | ألف، 1000 | a thousand, 1,000
+> El ordenador cuesta seiscientos cincuenta euros. | سعر الحاسوب ستمئة وخمسون يورو. | The computer costs six hundred and fifty euros.
+> En mi universidad hay mil estudiantes. | في جامعتي ألف طالب. | There are a thousand students at my university.
+? El móvil cuesta ___ veinte euros (120). | ciento / cien / cientos | بعد المئة رقم آخر: ciento. | Another number follows: ciento.
+? El libro tiene ___ páginas (200). | doscientas / doscientos / dos cien | páginas مؤنث: doscientas. | páginas is feminine: doscientas.
+? 500 euros: ___ euros. | quinientos / cincuenta / cinco cientos | 500 شاذ: quinientos. | 500 is irregular: quinientos.
+? Quinientos y quinientos son ___. | mil / cien / diez | 500 + 500 = 1000: mil. | 500 + 500 = 1,000: mil.
+? 700 personas: ___ personas. | setecientas / sesenta / setenta | personas مؤنث، و700 = setecientas. | personas is feminine, and 700 = setecientas.
+
+@lesson R1 | Lectura: En el mercado | نص للقراءة: في السوق | Reading: At the market
+intro | رنا تدرس في إشبيلية. اليوم تشتري الخضار والفاكهة من سوق الحي وتتكلم مع البائع. | Rana is a student in Seville. Today she buys fruit and vegetables at the local market and talks to the seller.
+sum | فهمنا الحوار، وصرنا نشتري بالكيلو ونسأل عن المجموع. | We understood the dialogue and can buy by the kilo and ask for the total.
+# Rana compra fruta | رنا تشتري الفاكهة | Rana buys fruit
+rule | اقرأ واكتب قائمة رنا: ماذا تشتري؟ كم؟ وبأي سعر؟ | Read and write Rana's list: what does she buy, how much of it and at what price?
+- medio kilo | نصف كيلو | half a kilo
+- el kilo a dos euros | الكيلو بيوروين | two euros a kilo
+- dulce | حلو | sweet
+- en total | المجموع | in total
+> Vendedor: ¡Buenos días! ¿Qué quiere, señorita? | البائع: صباح الخير! ماذا تريدين يا آنسة؟ | Seller: Good morning! What would you like, miss?
+> Rana: ¿Cuánto cuestan estos tomates? | رنا: كم سعر هذه البندورة؟ | Rana: How much are these tomatoes?
+> Vendedor: Dos euros el kilo. Son muy buenos. | البائع: الكيلو بيوروين. هي ممتازة. | Seller: Two euros a kilo. They're very good.
+> Rana: Un kilo, por favor. Y seis naranjas. | رنا: كيلو من فضلك. وست برتقالات. | Rana: A kilo, please. And six oranges.
+> Vendedor: ¿De estas o de aquellas? | البائع: من هذه أم من تلك؟ | Seller: These ones or those ones?
+> Rana: ¿Cuáles son más dulces? | رنا: أيها أحلى؟ | Rana: Which ones are sweeter?
+> Vendedor: Aquellas. ¿Algo más? | البائع: تلك. شيء آخر؟ | Seller: Those ones. Anything else?
+> Rana: Nada más. ¿Cuánto es en total? | رنا: لا شيء آخر. كم المجموع؟ | Rana: Nothing else. How much is it in total?
+> Vendedor: Cuatro euros con cincuenta. | البائع: أربعة يورو ونصف. | Seller: Four euros fifty.
+? Rana compra un kilo de ___. | tomates / naranjas / patatas | رنا تسأل عن البندورة وتقول: Un kilo. | Rana asks about the tomatoes and says: Un kilo.
+? Los tomates cuestan ___ euros el kilo. | dos / cuatro / seis | البائع: Dos euros el kilo. | The seller: Dos euros el kilo.
+? Rana quiere ___ naranjas. | seis / dos / diez | رنا: Y seis naranjas. | Rana: Y seis naranjas.
+? Las naranjas más dulces son ___. | aquellas / estas / las verdes | البائع: Aquellas. | The seller: Aquellas.
+? Rana paga ___ euros con cincuenta. | cuatro / dos / catorce | البائع: Cuatro euros con cincuenta. | The seller: Cuatro euros con cincuenta.
+? Rana no compra ___. | patatas / tomates / naranjas | لا توجد patatas في الحوار. | There are no patatas in the dialogue.
+# Un kilo de… | كيلو من… | A kilo of…
+rule | بعد الكمية نضع de بلا أداة: un kilo de patatas، una botella de agua. | After a quantity use de with no article: un kilo de patatas, una botella de agua.
+rule | medio للمذكر وmedia للمؤنث، بلا un: medio kilo، media docena. | medio is masculine, media feminine, with no un: medio kilo, media docena.
+- un litro de leche | لتر حليب | a litre of milk
+- media docena de huevos | نصف دزينة بيض | half a dozen eggs
+- una lata de tomate | علبة بندورة | a tin of tomatoes
+- ¿Cuánto es en total? | كم المجموع؟ | How much is it in total?
+> Quiero medio kilo de queso y un paquete de arroz. | أريد نصف كيلو جبن وباكيت أرز. | I want half a kilo of cheese and a packet of rice.
+> Compro dos litros de leche para la semana. | أشتري لترين من الحليب للأسبوع. | I buy two litres of milk for the week.
+? Un kilo ___ patatas, por favor. | de / de las / con | بعد الكمية: de بلا أداة. | After a quantity: de, no article.
+? ___ docena de huevos, por favor. | Media / Medio / Una media | docena مؤنث وبلا una: media docena. | docena is feminine, with no una: media docena.
+? Compro una ___ de agua. | botella / docena / tarjeta | الماء في زجاجة: botella. | Water comes in a bottle: botella.
+? ¿Cuánto es en ___? – Nueve euros. | total / precio / dinero | المجموع = en total. | In total = en total.
+? Quiero ___ kilo de fruta: 500 gramos. | medio / media / un | 500 غرام = medio kilo. | 500 grams = medio kilo.
+
+@lesson Q1 | Repaso: unidad 8 | مراجعة الوحدة 8 | Review: unit 8
+intro | مراجعة التسوّق والأسعار، وكلمات الإشارة، والكميات، والأرقام حتى الألف. | Review of shopping and prices, this and that, quantities, and numbers up to a thousand.
+sum | راجعنا الوحدة 8. التالي: البيت وغرفه. | Unit 8 reviewed. Next: the home and its rooms.
+words
+# Vamos de compras | نذهب للتسوّق | Going shopping
+rule | الإشارة: este (قريب)، ese (أبعد)، aquel (بعيد). | Pointing: este (near), ese (further), aquel (far).
+rule | الكمية تتبع الاسم: mucho pan، mucha fruta، pocos huevos. | Quantity words match the noun: mucho pan, mucha fruta, pocos huevos.
+- este precio | هذا السعر | this price
+- aquellos libros | تلك الكتب البعيدة | those books over there
+- trescientos euros | ثلاثمئة يورو | three hundred euros
+- Compro poco. | أشتري قليلًا. | I don't buy much.
+> Esta panadería es muy buena y no es cara. | هذا المخبز ممتاز وليس غاليًا. | This bakery is very good and it isn't expensive.
+> ¿Cuánto cuestan esos relojes? – Cien euros. | كم سعر تلك الساعات؟ – مئة يورو. | How much are those watches? – A hundred euros.
+? ¿Cuánto ___ estas gafas? | cuestan / cuesta / cuestas | gafas جمع: cuestan. | gafas is plural: cuestan.
+? ___ naranjas de aquí son muy dulces. | Estas / Estos / Aquellas | aquí = قريب، ومؤنث: estas. | aquí = near, feminine: estas.
+? La tienda es ___ cara. | muy / mucha / mucho | قبل الصفة: muy. | Before an adjective: muy.
+? Hoy hay ___ gente en el mercado. | mucha / muy / muchos | gente مؤنث مفرد: mucha. | gente is feminine singular: mucha.
+? Un litro ___ leche, por favor. | de / de la / con | بعد الكمية: de. | After a quantity: de.
+? No tengo tarjeta. ¿Puedo pagar ___ efectivo? | en / con / por | نقدًا = en efectivo. | In cash = en efectivo.
+? El sofá cuesta ___ cincuenta euros (150). | ciento / cien / cientos | بعد المئة رقم آخر: ciento. | Another number follows: ciento.
+? ¿___ tomates compro? – Cuatro. | Cuántos / Cuántas / Cuánta | tomates جمع مذكر: cuántos. | tomates is masculine plural: cuántos.

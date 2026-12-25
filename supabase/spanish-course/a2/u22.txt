@@ -1,0 +1,212 @@
+@unit 22 | الصحة والحركة | Health and exercise
+
+@words W1 | الإصابات والطوارئ | Injuries and emergencies
+el accidente | الحادث | accident | Ha visto un accidente en la calle. | رأى حادثًا في الشارع. | He's seen an accident in the street. | 💥
+la ambulancia | سيارة الإسعاف | ambulance | La ambulancia llega en diez minutos. | تصل سيارة الإسعاف خلال عشر دقائق. | The ambulance will be here in ten minutes. | 🚑
+las urgencias | قسم الطوارئ | emergency department | Vamos a urgencias ahora mismo. | نذهب إلى الطوارئ الآن حالًا. | We're going to the emergency department right now. | 🏥
+la herida | الجرح | wound, cut | La herida es pequeña. | الجرح صغير. | The cut is small. | 🩸
+la venda | الضمادة، الرباط الطبي | bandage | Lleva una venda en la mano. | على يده ضمادة. | He has a bandage on his hand. | 🤕
+la tirita | لاصق الجروح | plaster, band-aid | ¿Tienes una tirita, por favor? | هل معك لاصق جروح من فضلك؟ | Do you have a plaster, please? | 🩹
+el tobillo | الكاحل | ankle | Me duele el tobillo derecho. | يؤلمني كاحلي الأيمن. | My right ankle hurts. | 🦶
+el hueso | العظم | bone | El hueso no está roto. | العظم غير مكسور. | The bone isn't broken. | 🦴
+la radiografía | صورة الأشعة | X-ray | La radiografía está bien. | صورة الأشعة سليمة. | The X-ray is fine. | 🩻
+caerse | يقع، يسقط | to fall over | Es fácil caerse en la nieve. | من السهل أن نقع في الثلج. | It's easy to fall over in the snow. | 🧊
+torcerse | يلتوي (الكاحل مثلًا) | to twist, to sprain | Duele mucho torcerse un pie. | التواء القدم مؤلم جدًا. | Twisting a foot hurts a lot. | 😖
+romperse | ينكسر | to break | Este vaso puede romperse. | هذه الكأس قد تنكسر. | This glass can break. | 🥛
+* Me he {caído} en la escalera. | وقعتُ على الدرج. | I've fallen on the stairs.
+* Leo se ha {torcido} el tobillo jugando al fútbol. | التوى كاحل ليو وهو يلعب كرة القدم. | Leo has twisted his ankle playing football.
+* Sara se ha {roto} el brazo derecho. | انكسرت ذراع سارة اليمنى. | Sara has broken her right arm.
+* ¡Por favor, llame a una {ambulancia}! | من فضلك اتصل بالإسعاف! | Please call an ambulance!
+* La médica mira la {radiografía} de mi mano. | تنظر الطبيبة إلى صورة أشعة يدي. | The doctor is looking at my hand X-ray.
+* No hay heridos en el {accidente} de esta mañana. | لا جرحى في حادث هذا الصباح. | Nobody was hurt in this morning's accident.
+
+@lesson S1 | ¿Qué te ha pasado? | ماذا حدث لك؟ | What happened to you?
+intro | نشرح ما حدث لنا بعد وقعة أو إصابة، ونطلب المساعدة في حالة طارئة. | We explain what happened after a fall or an injury, and ask for help in an emergency.
+sum | Me he caído. Me he roto el brazo. Me he torcido el tobillo. وللمساعدة: ¡Ayuda! ¡Llame a una ambulancia! | Me he caído. Me he roto el brazo. Me he torcido el tobillo. For help: ¡Ayuda! ¡Llame a una ambulancia!
+# Me he roto el brazo | انكسرت ذراعي | I've broken my arm
+rule | نسأل: ¿Qué te ha pasado? ومع usted: ¿Qué le ha pasado? | We ask: ¿Qué te ha pasado? With usted: ¿Qué le ha pasado?
+rule | نجيب بفعل مع me: Me he caído. Me he cortado. Me he quemado. | We answer with a verb and me: Me he caído. Me he cortado. Me he quemado.
+rule | مع أجزاء الجسم el أو la وليس mi: Me he roto el brazo. | With parts of the body use el or la, not mi: Me he roto el brazo.
+- Me he caído. | وقعت. | I've fallen over.
+- Me he torcido el tobillo. | التوى كاحلي. | I've twisted my ankle.
+- Me he cortado el dedo. | جرحت إصبعي. | I've cut my finger.
+- Me he quemado la mano. | حرقت يدي. | I've burnt my hand.
+- ¿Te has hecho daño? | هل تأذّيت؟ | Have you hurt yourself?
+> ¿Qué te ha pasado en la mano? – Me he quemado en la cocina. | ماذا حدث ليدك؟ – حرقتها في المطبخ. | What happened to your hand? – I burnt it in the kitchen.
+> Marta se ha roto una pierna y no puede ir a trabajar. | انكسرت ساق مارتا ولا تستطيع الذهاب إلى العمل. | Marta has broken a leg and can't go to work.
+? ¿Qué te ha ___, Omar? – Me he caído. | pasado / caído / estado | السؤال: ¿Qué te ha pasado? | The question: ¿Qué te ha pasado?
+? Me he torcido ___ tobillo. | el / la / mío | نقول el tobillo وليس mi tobillo هنا. | Here we say el tobillo, not mi tobillo.
+? Sara se ha ___ la pierna. Tiene que estar en la cama. | roto / caído / dormido | romperse la pierna ← roto. | romperse la pierna → roto.
+? Con el cuchillo me ___ cortado un dedo. | he / ha / has | مع yo: me he cortado. | With yo: me he cortado.
+? Señora, ¿qué ___ ha pasado? | le / se / la | مع usted: le ha pasado. | With usted: le ha pasado.
+? El té estaba muy caliente y me he ___ la boca. | quemado / torcido / caído | شيء ساخن: quemarse. | Something hot: quemarse.
+# ¡Ayuda! | النجدة! | Help!
+rule | للنجدة: ¡Ayuda! أو ¡Socorro! ورقم الطوارئ في إسبانيا وأوروبا 112. | To call for help: ¡Ayuda! or ¡Socorro! The emergency number in Spain and Europe is 112.
+rule | نشرح باختصار: من، ماذا، أين: Un hombre se ha caído en la calle Mayor. | Say briefly who, what, where: Un hombre se ha caído en la calle Mayor.
+- ¡Llame a una ambulancia! | اتصل بالإسعاف! (usted) | Call an ambulance! (usted)
+- Es una urgencia. | إنها حالة طارئة. | It's an emergency.
+- ¿Dónde está usted? | أين حضرتك الآن؟ | Where are you?
+- No puede respirar bien. | لا يستطيع التنفس جيدًا. | He can't breathe well.
+- ¡Rápido, por favor! | بسرعة من فضلك! | Quickly, please!
+> ¡Ayuda, por favor! Mi padre se ha caído y no contesta. | النجدة من فضلك! وقع أبي ولا يجيب. | Help, please! My father has fallen and isn't answering.
+> Estamos en la plaza de España, al lado del banco. | نحن في ساحة إسبانيا بجانب البنك. | We're in Plaza de España, next to the bank.
+? ¡___! Una mujer se ha caído en el agua. | Socorro / Felicidades / Buen viaje | نطلب النجدة: ¡Socorro! | Calling for help: ¡Socorro!
+? Señor, por favor, ¡___ a una ambulancia! | llame / llamar / llamas | الأمر مع usted: llame. | Command with usted: llame.
+? En España, el número de urgencias es el ___. | 112 / 200 / 24 | رقم الطوارئ في أوروبا: 112. | The emergency number in Europe: 112.
+? ¿Dónde ___ usted? – En la calle del Mar. | está / es / hay | للمكان: estar. | For a place: estar.
+? ¡Rápido, llame al 112! Es una ___. | urgencia / tirita / venda | حالة طارئة: una urgencia. | An emergency: una urgencia.
+? Mi abuela no puede ___ bien. ¡Rápido! | respirar / respira / respirando | بعد puede يأتي المصدر. | After puede comes the infinitive.
+
+@words W2 | اللياقة والعادات الصحية | Fitness and healthy habits
+el hábito | العادة (الشخصية) | habit | Desayunar bien es un buen hábito. | الفطور الجيد عادة حسنة. | Having a good breakfast is a good habit. | 🔁
+entrenar | يتدرّب | to train | Voy a entrenar tres veces por semana. | سأتدرّب ثلاث مرات في الأسبوع. | I'm going to train three times a week. | 🏋️
+el entrenador | المدرّب | coach, trainer | El entrenador nos ayuda mucho. | يساعدنا المدرّب كثيرًا. | The coach helps us a lot. | 🧢
+estirar | يمدّ (العضلات) | to stretch | Hay que estirar después de correr. | يجب مدّ العضلات بعد الجري. | You have to stretch after running. | 🤸
+respirar | يتنفّس | to breathe | Es importante respirar despacio. | من المهم أن نتنفّس ببطء. | It's important to breathe slowly. | 🌬️
+sudar | يتعرّق | to sweat | Es normal sudar en verano. | من الطبيعي أن نتعرّق في الصيف. | It's normal to sweat in summer. | 💧
+el músculo | العضلة | muscle | Este músculo está cansado. | هذه العضلة متعبة. | This muscle is tired. | 💪
+saludable | صحي | healthy | La fruta es muy saludable. | الفاكهة صحية جدًا. | Fruit is very healthy. | 🍏
+estar en forma | يكون بلياقة جيدة | to be fit | Camino mucho para estar en forma. | أمشي كثيرًا لكي أكون بلياقة جيدة. | I walk a lot to be fit. | 🏃
+fumar | يدخّن | to smoke | Aquí no se puede fumar. | التدخين ممنوع هنا. | You can't smoke here. | 🚭
+el descanso | الاستراحة، الراحة | break, rest | Necesito un descanso. | أحتاج إلى استراحة. | I need a break. | 😌
+el paso | الخطوة | step | Da un paso a la izquierda, por favor. | خطوة إلى اليسار من فضلك. | Take a step to the left, please. | 👣
+* ¡{Respira} despacio y no hables! | تنفّس ببطء ولا تتكلم! | Breathe slowly and don't talk!
+* Mi hermana {entrena} con un equipo de baloncesto. | تتدرّب أختي مع فريق كرة سلة. | My sister trains with a basketball team.
+* Dormir poco es un mal {hábito}. | النوم القليل عادة سيئة. | Sleeping too little is a bad habit.
+* Después del partido me duelen los {músculos}. | بعد المباراة تؤلمني عضلاتي. | My muscles hurt after the match.
+* Mi abuelo está en {forma} porque camina mucho. | جدّي بلياقة جيدة لأنه يمشي كثيرًا. | My grandfather is fit because he walks a lot.
+* El {entrenador} dice que tenemos que descansar. | يقول المدرّب إن علينا أن نرتاح. | The coach says we have to rest.
+
+@lesson G1 | Dar consejos | إعطاء النصائح | Giving advice
+intro | صديقنا متعب أو مريض: نعطيه نصيحة لطيفة بـ deberías، أو نقترح عليه شيئًا بـ ¿Por qué no…? | A friend is tired or ill: we give kind advice with deberías or suggest something with ¿Por qué no…?
+sum | Deberías descansar. ¿Por qué no vas al médico? Te aconsejo dormir más. Lo mejor es caminar. | Deberías descansar. ¿Por qué no vas al médico? Te aconsejo dormir más. Lo mejor es caminar.
+# Deberías descansar | ينبغي أن ترتاح | You should rest
+rule | deberías + مصدر = ينبغي أن (نصيحة لطيفة): Deberías beber más agua. | deberías + infinitive = you should (kind advice): Deberías beber más agua.
+rule | الصيغ: debería، deberías، debería، deberíamos، deberíais، deberían. | The forms: debería, deberías, debería, deberíamos, deberíais, deberían.
+rule | tienes que أقوى: واجب. وdeberías ألطف: نصيحة. | tienes que is stronger: you have to. deberías is softer: advice.
+- Deberías dormir más. | ينبغي أن تنام أكثر. | You should sleep more.
+- No deberías fumar. | لا ينبغي أن تدخّن. | You shouldn't smoke.
+- Debería ver a un médico. | ينبغي لحضرتك أن ترى طبيبًا. | You should see a doctor. (usted)
+- Deberíamos salir. | ينبغي أن نخرج. | We should go out.
+- Deberíais comer fruta. | ينبغي أن تأكلوا فاكهة. | You all should eat fruit.
+> Trabajas demasiado. Deberías hacer un descanso. | أنت تعمل أكثر من اللازم. ينبغي أن تأخذ استراحة. | You work too much. You should take a break.
+> No deberíamos comer tan tarde. | لا ينبغي أن نأكل في وقت متأخر هكذا. | We shouldn't eat so late.
+? Estás muy cansado, Omar. ___ dormir más. | Deberías / Debería / Deberían | نصيحة لـ tú: deberías. | Advice to tú: deberías.
+? Señor Ruiz, usted ___ ver a un médico. | debería / deberías / deberíais | مع usted: debería. | With usted: debería.
+? Deberíamos ___ más agua en verano. | beber / bebemos / bebido | بعد deberíamos المصدر. | After deberíamos, the infinitive.
+? Vosotros ___ hacer más deporte. | deberíais / deberían / deberíamos | مع vosotros: deberíais. | With vosotros: deberíais.
+? Los niños ___ acostarse antes. | deberían / debería / deberíais | مع ellos: deberían. | With ellos: deberían.
+? Tienes fiebre, Rana. No ___ salir hoy. | deberías / debería / deberíamos | نكلّم رنا بـ tú: deberías. | We say tú to Rana: deberías.
+# ¿Por qué no vas al médico? | لماذا لا تذهب إلى الطبيب؟ | Why don't you see a doctor?
+rule | اقتراح: ¿Por qué no + مضارع?: ¿Por qué no descansas un poco? | A suggestion: ¿Por qué no + present?: ¿Por qué no descansas un poco?
+rule | ¿Y si + مضارع?: ¿Y si vamos al parque? = ما رأيك لو نذهب إلى الحديقة؟ | ¿Y si + present?: ¿Y si vamos al parque? = How about going to the park?
+rule | Te aconsejo، Te recomiendo، Lo mejor es + مصدر: Lo mejor es descansar. | Te aconsejo, Te recomiendo, Lo mejor es + infinitive: Lo mejor es descansar.
+- ¿Por qué no comes algo? | لماذا لا تأكل شيئًا؟ | Why don't you eat something?
+- ¿Y si caminamos? | ما رأيك لو نمشي؟ | How about walking?
+- Te aconsejo esperar. | أنصحك بأن تنتظر. | I advise you to wait.
+- Le recomiendo este gel. | أوصي حضرتك بهذا الجل. | I recommend this gel to you. (usted)
+- Lo mejor es dormir. | الأفضل هو النوم. | The best thing is to sleep.
+> ¿Te duele la cabeza? ¿Por qué no apagas el ordenador? | هل يؤلمك رأسك؟ لماذا لا تطفئ الحاسوب؟ | Does your head hurt? Why don't you switch off the computer?
+> Para estar en forma, te aconsejo subir por la escalera. | لكي تكون بلياقة جيدة، أنصحك بأن تصعد على الدرج. | To be fit, I advise you to take the stairs.
+? Te duele mucho. ¿___ no vas a urgencias? | Por qué / Porque / Qué | سؤال: por qué بكلمتين ومع النبرة. | A question: por qué, two words and an accent.
+? ¿Por qué no ___ tú y yo a nadar? | vamos / ir / van | tú y yo = nosotros: vamos. | tú y yo = nosotros: vamos.
+? Lo mejor es ___ un poco cada día. | caminar / camina / caminas | بعد Lo mejor es المصدر. | After Lo mejor es, the infinitive.
+? ¿Y ___ salimos a correr mañana? | si / sí / tan | اقتراح: ¿Y si…? وsi بلا نبرة. | A suggestion: ¿Y si…? with no accent.
+? Señor Ruiz, ___ recomiendo este gimnasio. | le / lo / les | لحضرتك: le. | To you (usted): le.
+? Te aconsejo ___ menos café por la noche. | beber / bebes / bebe | بعد te aconsejo المصدر. | After te aconsejo, the infinitive.
+
+@lesson G2 | Acabar de, volver a, dejar de | للتو، مرة أخرى، يتوقف عن | Just, again, start, stop
+intro | أربعة أفعال مع مصدر تقول الكثير بكلمات قليلة: فعلتُ للتو، أفعل مرة أخرى، أبدأ، أتوقف. | Four verbs with an infinitive say a lot in few words: have just done, do again, start, stop.
+sum | acabar de للتو، volver a مرة أخرى، empezar a يبدأ، dejar de يتوقف عن. وبعدها المصدر دائمًا. | acabar de have just, volver a do again, empezar a start, dejar de stop. An infinitive always follows.
+# Acabo de llegar, vuelvo a llamar | وصلتُ للتو، أتصل ثانية | I've just arrived, I'll call again
+rule | acabar de + مصدر = فعل الشيء للتو: Acabo de comer. | acabar de + infinitive = to have just done something: Acabo de comer.
+rule | volver a + مصدر = يفعله مرة أخرى: Vuelvo a llamar mañana. | volver a + infinitive = to do it again: Vuelvo a llamar mañana.
+rule | الفعل الأول فقط يتصرّف: acabo، acabas، acaba… vuelvo، vuelves، vuelve… | Only the first verb changes: acabo, acabas, acaba… vuelvo, vuelves, vuelve…
+- Acabo de llegar. | وصلتُ للتو. | I've just arrived.
+- Acaban de salir. | خرجوا للتو. | They've just left.
+- Vuelvo a empezar. | أبدأ من جديد. | I'm starting again.
+- ¿Puedes volver a leerlo? | هل يمكنك أن تقرأه مرة أخرى؟ | Can you read it again?
+> No tengo hambre, gracias. Acabo de desayunar. | لست جائعًا، شكرًا. أفطرتُ للتو. | I'm not hungry, thanks. I've just had breakfast.
+> Me he vuelto a torcer el tobillo. ¡Qué mala suerte! | التوى كاحلي مرة أخرى. يا للحظ السيئ! | I've twisted my ankle again. What bad luck!
+? Acabo ___ llegar a casa y estoy cansado. | de / a / en | acabar de + مصدر. | acabar de + infinitive.
+? No contesta. Vuelvo ___ llamar a las cinco. | a / de / que | volver a + مصدر. | volver a + infinitive.
+? No tengo hambre: ___ de comer. | acabo / quiero / empiezo | أكلتُ للتو: acabo de comer. | I've just eaten: acabo de comer.
+? No lo he entendido. ¿Puedes ___ a explicarlo? | volver / acabar / dejar | مرة أخرى: volver a. | Again: volver a.
+? El autobús ___ de salir. ¡Mira, está allí! | acaba / acabo / acaban | el autobús مفرد: acaba. | el autobús is singular: acaba.
+? El examen salió mal. Tengo que volver a ___ en junio. | estudiar / estudio / estudiado | بعد volver a المصدر. | After volver a, the infinitive.
+# Empezar a, dejar de | يبدأ، يتوقف عن | Start and stop
+rule | empezar a + مصدر = يبدأ: Empiezo a entrenar hoy. | empezar a + infinitive = to start: Empiezo a entrenar hoy.
+rule | dejar de + مصدر = يتوقف عن: Mi padre dejó de fumar. | dejar de + infinitive = to stop, to give up: Mi padre dejó de fumar.
+rule | تذكّر الحرف: empezar a، volver a، لكن acabar de، dejar de. | Remember the little word: empezar a, volver a, but acabar de, dejar de.
+- Empiezo a entender. | بدأتُ أفهم. | I'm starting to understand.
+- Ha dejado de llover. | توقف المطر. | It has stopped raining.
+- Deja de hablar. | توقف عن الكلام. | Stop talking.
+- Empezó a correr. | بدأ يركض. | He started running.
+- No deja de reír. | لا يتوقف عن الضحك. | She doesn't stop laughing.
+> Ha empezado a llover, pero los niños no dejan de jugar. | بدأ المطر لكن الأولاد لا يتوقفون عن اللعب. | It's started raining, but the children don't stop playing.
+> Marta dejó de tomar azúcar y ahora duerme mejor. | توقفت مارتا عن تناول السكر وهي الآن تنام أفضل. | Marta gave up sugar and now she sleeps better.
+? A los treinta años, mi padre empezó ___ correr. | a / de / en | empezar a + مصدر. | empezar a + infinitive.
+? Mi tío ha dejado ___ fumar. ¡Enhorabuena! | de / a / en | dejar de + مصدر. | dejar de + infinitive.
+? ¡___ de gritar, Leo! El bebé duerme. | Deja / Empieza / Sigue | توقف عن: dejar de. | To stop: dejar de.
+? En enero ___ a ir al gimnasio y todavía voy. | empecé / dejé / acabé | بداية + a: empecé a. | A beginning + a: empecé a.
+? Me duele la rodilla: he ___ de correr. | dejado / empezado / aprendido | توقفت عن الجري: dejado de. | I've stopped running: dejado de.
+? Dejé de ___ café por la noche. | tomar / tomo / tomé | بعد dejar de المصدر. | After dejar de, the infinitive.
+
+@lesson R1 | El mapa de Cádiz (4): El escalón | خريطة قادس (4): الدرجة | The map of Cádiz (4): The step
+intro | نادية في قادس، في غرفتها عند دونيا بيلار. في مكان النجمة لم تجد إلا مقعدًا قديمًا، لكنها تواصل البحث. | Nadia is in Cádiz, in her room at Doña Pilar's. At the star she found only an old bench, but she keeps looking.
+sum | التوى كاحل نادية، وساعدها جارها ألبارو الممرض، وأعطاها فكرة: الاتصال بالميناء. | Nadia twisted her ankle. Her neighbour Álvaro, a nurse, helped her and gave her an idea: to phone the port.
+# Un paso en falso | خطوة خاطئة | A false step
+rule | اقرأ وابحث عن النصيحتين: إحداهما بـ deberías والأخرى بـ ¿Por qué no…? | Read and find the two pieces of advice: one with deberías, one with ¿Por qué no…?
+- un escalón | درجة (من الدرج) | a step (of stairs)
+- el enfermero | الممرّض | nurse (a man)
+- el hielo | الثلج، الجليد | ice
+- guardar | يحفظ، يخبّئ | to keep, to put away
+> La primera semana caminé todo el día con el mapa en la mano. | في الأسبوع الأول مشيت طوال اليوم والخريطة في يدي. | In the first week I walked all day with the map in my hand.
+> El martes, en una calle estrecha, no vi un escalón y me caí. «¡Ay, mi tobillo!» | يوم الثلاثاء، في شارع ضيّق، لم أرَ درجة فوقعت. «آخ، كاحلي!» | On Tuesday, in a narrow street, I missed a step and fell. “Ow, my ankle!”
+> Un chico dejó sus bolsas en el suelo y corrió a ayudarme. | ترك شاب أكياسه على الأرض وركض ليساعدني. | A young man left his bags on the ground and ran to help me.
+> «Soy Álvaro, tu vecino del segundo, y soy enfermero. ¿Puedes mover el pie?» | «أنا ألبارو، جارك من الطابق الثاني، وأنا ممرّض. هل تستطيعين تحريك قدمك؟» | “I'm Álvaro, your neighbour from the second floor. I'm a nurse. Can you move your foot?”
+> «No está roto, pero deberías descansar tres días. Y mucho hielo.» | «ليس مكسورًا، لكن ينبغي أن ترتاحي ثلاثة أيام. وثلج كثير». | “It isn't broken, but you should rest for three days. And plenty of ice.”
+> En casa miró el mapa: «¿Por qué no llamas al puerto? Allí guardan papeles viejos». | في البيت نظر إلى الخريطة: «لماذا لا تتصلين بالميناء؟ هناك يحفظون أوراقًا قديمة». | At home he looked at the map: “Why don't you phone the port? They keep old papers there.”
+? Nadia se cayó porque no vio ___. | un escalón / un coche / la estrella | No vi un escalón y me caí. | No vi un escalón y me caí.
+? A Nadia le dolía ___. | el tobillo / el brazo / la cabeza | «¡Ay, mi tobillo!» | «¡Ay, mi tobillo!»
+? Álvaro es ___ y vecino de Nadia. | enfermero / médico / portero | Soy tu vecino y soy enfermero. | Soy tu vecino y soy enfermero.
+? El hueso ___ roto. | no está / está / ha | ألبارو: No está roto. | Álvaro: No está roto.
+? Nadia debería ___ tres días. | descansar / caminar / viajar | Deberías descansar tres días. | Deberías descansar tres días.
+? En el puerto guardan ___. | papeles viejos / barcos rotos / mapas nuevos | Allí guardan papeles viejos. | Allí guardan papeles viejos.
+# Ayudar a alguien | نساعد شخصًا | Helping someone
+rule | قبل الشخص نضع a: Ayudo a Nadia. Llamo a mi vecino. | We put a before a person: Ayudo a Nadia. Llamo a mi vecino.
+rule | الغاية بعد فعل حركة: correr a ayudar، ir a ver، venir a comer. | A purpose after a verb of movement: correr a ayudar, ir a ver, venir a comer.
+- ¿Puedes moverlo? | هل تستطيع تحريكه؟ | Can you move it?
+- el suelo | الأرض، الأرضية | the ground, the floor
+- todo el día | طوال اليوم | all day
+- Tranquila, no es nada. | اطمئني، الأمر بسيط. | Don't worry, it's nothing.
+> Mi vecina viene a verme y me trae sopa. | تأتي جارتي لتراني وتحضر لي شوربة. | My neighbour comes to see me and brings me soup.
+> He dejado la bolsa en el suelo para ayudar a una señora. | تركت الكيس على الأرض لأساعد سيدة. | I put the bag on the ground to help a lady.
+? Álvaro ayuda ___ Nadia. | a / de / con | قبل الشخص: a. | Before a person: a.
+? Mis tíos vienen ___ visitarme mañana. | a / de / en | venir a + مصدر. | venir a + infinitive.
+? He trabajado ___ el día y quiero dormir. | todo / toda / todos | el día مذكر مفرد: todo. | el día is masculine singular: todo.
+? Ponte ___ en el pie: es bueno para el dolor. | hielo / suelo / escalón | الثلج يخفّف الألم: hielo. | Ice eases the pain: hielo.
+? ___, señora, no es nada grave. | Tranquila / Tranquilo / Tranquilas | señora مؤنث مفرد: tranquila. | señora is feminine singular: tranquila.
+? El libro está en el ___, al lado de la cama. | suelo / hielo / tobillo | على الأرض: en el suelo. | On the floor: en el suelo.
+
+@lesson Q1 | Repaso: unidad 22 | مراجعة الوحدة 22 | Review: unit 22
+intro | مراجعة الإصابات والعادات الصحية، والنصائح، وacabar de وvolver a وempezar a وdejar de. | Review of injuries, healthy habits, advice, and acabar de, volver a, empezar a, dejar de.
+sum | راجعنا الوحدة 22. التالي: المكتب والهاتف والبحث عن عمل. | Unit 22 reviewed. Next: the office, the telephone and looking for a job.
+words
+# ¡Cuídate! | اعتنِ بنفسك! | Take care of yourself!
+rule | ما حدث: Me he caído. Me he roto el brazo. النصيحة: Deberías ir a urgencias. | What happened: Me he caído. Me he roto el brazo. The advice: Deberías ir a urgencias.
+rule | acabar de، dejar de، لكن volver a، empezar a. وبعدها كلها المصدر. | acabar de, dejar de, but volver a, empezar a. All with an infinitive.
+- ¡Que te mejores! | سلامتك! | Get well soon!
+- Ya estoy mejor. | أنا الآن أحسن. | I'm better now.
+- ¿Es grave? | هل الأمر خطير؟ | Is it serious?
+- Acabo de tomarlo. | أخذته للتو. | I've just taken it.
+> Acabo de volver de urgencias. No es grave, pero tengo que descansar. | عدتُ للتو من الطوارئ. ليس الأمر خطيرًا لكن عليّ أن أرتاح. | I've just come back from A&E. It isn't serious, but I have to rest.
+> Deberías empezar a caminar un poco cada día. | ينبغي أن تبدأ بالمشي قليلًا كل يوم. | You should start walking a little every day.
+? Me he ___ y me duele la rodilla. | caído / roto / puesto | caerse ← me he caído. | caerse → me he caído.
+? Para ver el hueso, el médico necesita una ___. | radiografía / tirita / ambulancia | نرى العظم بصورة الأشعة. | We see the bone on an X-ray.
+? Tú ___ hacer un descanso. Trabajas demasiado. | deberías / debería / deberíais | مع tú: deberías. | With tú: deberías.
+? ¿Leo? Acaba ___ salir. | de / a / en | خرج للتو: acaba de salir. | He's just left: acaba de salir.
+? He ___ de comer tanto pan. Ahora estoy mejor. | dejado / empezado / aprendido | توقفت عن: dejar de. | To give up: dejar de.
+? Marta se ha roto ___ pierna. | la / su / las | مع أجزاء الجسم: la. | With parts of the body: la.
+? ¿Y ___ vamos a pie? Es más saludable. | si / sí / por qué | اقتراح: ¿Y si…? | A suggestion: ¿Y si…?
+? Mi ___ me ayuda a estar en forma. | entrenador / hábito / hueso | يساعدنا على اللياقة: el entrenador. | He helps us get fit: el entrenador.

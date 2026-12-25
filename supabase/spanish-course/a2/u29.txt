@@ -1,0 +1,212 @@
+@unit 29 | التقنية والتواصل | Technology and communication
+
+@words W1 | الهاتف والحاسوب | Phone and computer
+la pantalla | الشاشة | screen | La pantalla está sucia. | الشاشة متّسخة. | The screen is dirty. | 🖥️
+el teclado | لوحة المفاتيح | keyboard | Mi teclado no tiene letras árabes. | لوحة مفاتيحي بلا حروف عربية. | My keyboard has no Arabic letters. | ⌨️
+el ratón | الفأرة | mouse | Este ratón funciona sin cable. | هذه الفأرة تعمل بلا سلك. | This mouse works without a cable. | 🖱️
+el cargador | الشاحن | charger | ¿Me dejas tu cargador? | هل تعيرني شاحنك؟ | Can you lend me your charger? | 🔌
+la batería | البطارية | battery | La batería dura todo el día. | البطارية تدوم طوال اليوم. | The battery lasts all day. | 🔋
+el enchufe | المقبس الكهربائي | socket, plug | Hay un enchufe detrás del sofá. | يوجد مقبس خلف الأريكة. | There's a socket behind the sofa. | ⚡
+la impresora | الطابعة | printer | La impresora no tiene papel. | لا يوجد ورق في الطابعة. | The printer has no paper. | 🖨️
+los auriculares | السماعات | headphones | Uso auriculares en el autobús. | أستعمل السماعات في الحافلة. | I use headphones on the bus. | 🎧
+encender | يشغّل | to turn on | No puedo encender el ordenador. | لا أستطيع تشغيل الحاسوب. | I can't turn on the computer. | 💡
+apagar | يطفئ | to turn off | No olvides apagar la luz. | لا تنسَ أن تطفئ الضوء. | Don't forget to turn off the light. | 📴
+imprimir | يطبع | to print | Tengo que imprimir dos páginas. | عليّ أن أطبع صفحتين. | I have to print two pages. | 📃
+cargar | يشحن (البطارية) | to charge | Necesito cargar el móvil. | أحتاج أن أشحن هاتفي. | I need to charge my phone. | 🔁
+* Se ha roto la {pantalla} de mi móvil. | انكسرت شاشة هاتفي. | My phone screen has broken.
+* {Enciende} la lámpara, por favor. | شغّل المصباح من فضلك. | Turn on the lamp, please.
+* ¿Has {imprimido} los billetes? | هل طبعت التذاكر؟ | Have you printed the tickets?
+* Olvidé el {cargador} en el hotel. | نسيت الشاحن في الفندق. | I forgot the charger at the hotel.
+* {Apagamos} los móviles antes de la clase. | نطفئ الهواتف قبل الحصة. | We turn off our phones before class.
+* Mis {auriculares} nuevos suenan muy bien. | صوت سماعاتي الجديدة ممتاز. | My new headphones sound very good.
+
+@lesson S1 | No funciona | إنه لا يعمل | It isn't working
+intro | جهاز تعطّل؟ نشرح المشكلة بجملة بسيطة، ثم نفهم الحلول التي يقترحها الناس. | A device has broken down? We explain the problem in a simple sentence, then understand the solutions people suggest.
+sum | المشكلة: No funciona. Me he quedado sin batería. والحل: ¿Has probado a apagarlo? | The problem: No funciona. Me he quedado sin batería. The solution: ¿Has probado a apagarlo?
+# ¿Qué le pasa? | ما مشكلته؟ | What's wrong with it?
+rule | الجملة الأهم: No funciona. وللجمع: Los auriculares no funcionan. | The key sentence: No funciona. In the plural: Los auriculares no funcionan.
+rule | quedarse sin = نفد منه: Me he quedado sin batería. | quedarse sin = to run out of: Me he quedado sin batería.
+rule | estar + roto للحالة: La pantalla está rota. El cargador está roto. | estar + roto for the state: La pantalla está rota. El cargador está roto.
+- Mi móvil no funciona. | هاتفي لا يعمل. | My phone isn't working.
+- No hay cobertura. | لا توجد تغطية. | There's no signal.
+- Se ha bloqueado. | توقف عن الاستجابة. | It has frozen.
+- Internet va muy lento. | الإنترنت بطيء جدًا. | The Internet is very slow.
+- Me he quedado sin batería. | فرغت بطاريتي. | I've run out of battery.
+> El ordenador se ha bloqueado y no puedo escribir. | تجمّد الحاسوب ولا أستطيع الكتابة. | The computer has frozen and I can't type.
+> No te oigo bien, aquí no hay cobertura. | لا أسمعك جيدًا، لا توجد تغطية هنا. | I can't hear you well, there's no signal here.
+? Mis auriculares no ___. | funcionan / funciona / funciono | auriculares جمع: funcionan. | auriculares is plural: funcionan.
+? Me he quedado ___ batería: necesito un cargador. | sin / con / de | نفدت البطارية: quedarse sin. | To run out of: quedarse sin.
+? En la montaña no hay ___: no puedo llamar. | cobertura / pantalla / impresora | تغطية الهاتف: cobertura. | A phone signal: cobertura.
+? Se cayó mi móvil y la pantalla está ___. | rota / roto / rotas | pantalla مؤنث مفرد: rota. | pantalla is feminine singular: rota.
+? El teclado se ___ bloqueado. | ha / he / han | teclado مفرد: se ha bloqueado. | teclado is singular: se ha bloqueado.
+? Internet va muy ___: la página tarda diez minutos. | lento / rápido / temprano | تأخذ عشر دقائق: lento. | It takes ten minutes: lento.
+# ¿Has probado a…? | هل جرّبت أن…؟ | Have you tried…?
+rule | نقترح حلًا بـ ¿Has probado a + مصدر? ¿Has probado a cargarlo? | Suggest a solution with ¿Has probado a + infinitive? ¿Has probado a cargarlo?
+rule | أو بالأمر: Pulsa este botón. Espera un minuto y enciéndelo otra vez. | Or with a command: Pulsa este botón. Espera un minuto y enciéndelo otra vez.
+- pulsar un botón | يضغط زرًا | to press a button
+- reiniciar | يعيد التشغيل | to restart
+- ¿Me echas una mano? | هل تساعدني؟ | Can you give me a hand?
+- el servicio técnico | مركز الصيانة | technical support
+- Ya funciona. | صار يعمل. | It's working now.
+> ¿Has probado a apagarlo y encenderlo? | هل جرّبت أن تطفئه وتشغّله؟ | Have you tried turning it off and on?
+> Lleva el móvil al servicio técnico: ellos lo arreglan. | خذ الهاتف إلى مركز الصيانة: هم يصلحونه. | Take the phone to technical support: they'll fix it.
+? ¿Has probado ___ reiniciar el ordenador? | a / de / en | probar a + مصدر. | probar a + infinitive.
+? ¿Por qué no ___ al servicio técnico, Omar? | llamas / llames / llamando | اقتراح: ¿Por qué no + مضارع؟ | A suggestion: ¿Por qué no + present?
+? ¿Has ___ el cargador en el enchufe? | puesto / poner / pones | بعد has: puesto. | After has: puesto.
+? Lina, ___ este botón cinco segundos y espera. | pulsa / pulso / pulsado | أمر مع tú: pulsa. | A command with tú: pulsa.
+? No entiendo este programa. ¿Me ___ una mano? | echas / pones / haces | العبارة: echar una mano. | The phrase: echar una mano.
+? ¡Gracias! Ahora el ratón ya ___. | funciona / bloquea / rompe | صار يعمل: ya funciona. | It works now: ya funciona.
+
+@words W2 | الإنترنت والرسائل | Internet and messages
+el enlace | الرابط | link | Te mando el enlace por correo. | أرسل لك الرابط بالبريد. | I'll send you the link by email. | 🔗
+la contraseña | كلمة السر | password | No digas a nadie tu contraseña. | لا تقل كلمة سرّك لأحد. | Don't tell anyone your password. | 🔑
+la página web | صفحة الويب، الموقع | web page | La página web está en español. | الموقع بالإسبانية. | The web page is in Spanish. | 🌐
+el archivo | الملف | file | El archivo es demasiado grande. | الملف كبير أكثر من اللازم. | The file is too big. | 📁
+el mensaje de voz | الرسالة الصوتية | voice message | Escucha mi mensaje de voz. | استمع إلى رسالتي الصوتية. | Listen to my voice message. | 🎙️
+el usuario | المستخدم | user | Escribe aquí tu nombre de usuario. | اكتب هنا اسم المستخدم. | Write your user name here. | 👤
+el buscador | محرّك البحث | search engine | Escribe la palabra en el buscador. | اكتب الكلمة في محرّك البحث. | Type the word into the search engine. | 🔍
+descargar | ينزّل، يحمّل من الإنترنت | to download | Voy a descargar esta aplicación. | سأنزّل هذا التطبيق. | I'm going to download this app. | ⬇️
+borrar | يحذف، يمحو | to delete | Quiero borrar estas fotos. | أريد أن أحذف هذه الصور. | I want to delete these photos. | 🗑️
+enviar | يرسل | to send | ¿Puedes enviar el correo ahora? | هل يمكنك إرسال البريد الآن؟ | Can you send the email now? | 📨
+grabar | يسجّل (صوتًا أو فيديو) | to record | Me gusta grabar vídeos cortos. | أحب تسجيل مقاطع قصيرة. | I like recording short videos. | 🎥
+conectarse | يتصل (بالإنترنت) | to connect, to go online | Es difícil conectarse en el tren. | من الصعب الاتصال بالإنترنت في القطار. | It's hard to get online on the train. | 📶
+* He olvidado mi {contraseña} otra vez. | نسيت كلمة السر مرة أخرى. | I've forgotten my password again.
+* No abras ese {enlace}, es peligroso. | لا تفتح هذا الرابط، إنه خطير. | Don't open that link, it's dangerous.
+* {Borré} el mensaje sin leerlo. | حذفت الرسالة دون أن أقرأها. | I deleted the message without reading it.
+* Estamos {descargando} la película. | نحن ننزّل الفيلم. | We're downloading the film.
+* Mi abuela me {envía} fotos del jardín. | جدتي ترسل لي صور الحديقة. | My grandmother sends me photos of the garden.
+* Han {grabado} la canción en casa. | سجّلوا الأغنية في البيت. | They've recorded the song at home.
+
+@lesson G1 | Se habla español | نتكلم الإسبانية هنا: صيغة se | Spanish spoken here: se
+intro | عندما لا يهم من يفعل الشيء نستعمل se: Se habla español (هنا يتكلمون الإسبانية). | When it doesn't matter who does it, we use se: Se habla español (Spanish is spoken here).
+sum | se + مفرد أو جمع حسب الشيء: Se vende coche. Se venden coches. وللسؤال: ¿Se puede entrar? | se + singular or plural, depending on the thing: Se vende coche. Se venden coches. To ask: ¿Se puede entrar?
+# Se vende, se venden | للبيع | For sale
+rule | se + فعل، بلا فاعل: Aquí se habla árabe. نجدها كثيرًا على اللافتات. | se + verb, with no subject: Aquí se habla árabe. You often see it on signs.
+rule | الشيء المفرد مع فعل مفرد، والجمع مع جمع: Se vende casa. Se venden casas. | Singular thing, singular verb; plural thing, plural verb: Se vende casa. Se venden casas.
+rule | بلا اسم بعده يبقى الفعل مفردًا: Aquí se come muy bien. | With no noun after it, the verb stays singular: Aquí se come muy bien.
+- Se habla inglés. | نتكلم الإنجليزية هنا. | English spoken.
+- Se alquila habitación. | غرفة للإيجار. | Room to let.
+- Se arreglan móviles. | نصلح الهواتف. | Phones repaired.
+- Se come bien. | الأكل هنا جيد. | The food is good here.
+- Se necesita camarero. | مطلوب نادل. | Waiter wanted.
+> En Paraguay se hablan español y guaraní. | في باراغواي يتكلمون الإسبانية والغوارانية. | Spanish and Guaraní are spoken in Paraguay.
+> En esta tienda se compran y se venden libros usados. | في هذا المتجر تُشترى الكتب المستعملة وتُباع. | Second-hand books are bought and sold in this shop.
+? En Argentina se ___ español. | habla / hablan / hablar | español مفرد: se habla. | español is singular: se habla.
+? En esa tienda se ___ móviles usados. | venden / vende / vender | móviles جمع: se venden. | móviles is plural: se venden.
+? Se ___ casa con jardín. Llamar por la tarde. | alquila / alquilan / alquilar | casa مفرد: se alquila. | casa is singular: se alquila.
+? En este restaurante se ___ muy bien. | come / comen / comer | لا اسم بعده: مفرد. | No noun after it: singular.
+? Aquí ___ arreglan ordenadores. | se / los / le | اللافتة بلا فاعل: se. | A sign with no subject: se.
+? En España se ___ tarde por la noche. | cena / cenan / cenar | لا اسم بعده: مفرد. | No noun after it: singular.
+# ¿Se puede entrar? | هل يمكن الدخول؟ | Can one come in?
+rule | نسأل عن المسموح: ¿Se puede + مصدر? والمنع: No se puede. | Ask what is allowed: ¿Se puede + infinitive? Forbidden: No se puede.
+rule | نشرح الطريقة: ¿Cómo se hace? Primero se pulsa este botón. | Explain how to do something: ¿Cómo se hace? Primero se pulsa este botón.
+- ¿Se puede? | هل يمكنني الدخول؟ | May I come in?
+- No se puede aparcar. | ممنوع الوقوف. | No parking.
+- ¿Cómo se hace? | كيف نفعل ذلك؟ | How is it done?
+- ¿Cómo se dice en español? | كيف تُقال بالإسبانية؟ | How do you say it in Spanish?
+- Se ve muy bien. | يُرى جيدًا جدًا. | You can see it very well.
+> En el hospital no se puede hablar alto. | في المستشفى لا يجوز الكلام بصوت عالٍ. | You can't talk loudly in the hospital.
+> ¿Cómo se descarga este archivo? – Se pulsa aquí. | كيف يُنزَّل هذا الملف؟ – نضغط هنا. | How do you download this file? – You press here.
+? ¿Se ___ entrar? – No, está cerrado. | puede / pueden / poder | بعد se هنا مفرد: puede. | Here se takes the singular: puede.
+? ¿Cómo ___ escribe tu apellido? | se / te / lo | نسأل عن الطريقة: se escribe. | Asking how: se escribe.
+? En clase no ___ puede usar el móvil. | se / te / le | المنع العام: no se puede. | A general ban: no se puede.
+? Primero se ___ el nombre de usuario. | escribe / escriben / escribir | nombre مفرد: se escribe. | nombre is singular: se escribe.
+? En mi país se ___ mucho té. | bebe / beben / beber | té مفرد: se bebe. | té is singular: se bebe.
+? Desde aquí se ___ las montañas. | ven / ve / ver | montañas جمع: se ven. | montañas is plural: se ven.
+
+@lesson G2 | Estaba hablando cuando… | كنت أتكلم عندما… | I was talking when…
+intro | نصف ما كان يحدث في لحظة معيّنة في الماضي: Estaba durmiendo cuando sonó el teléfono. | We say what was going on at one moment in the past: Estaba durmiendo cuando sonó el teléfono.
+sum | estaba + -ando / -iendo للخلفية، وindefinido لما حدث فجأة. وmientras لحدثين في وقت واحد. | estaba + -ando / -iendo for the background, the indefinido for what suddenly happened. mientras for two things at the same time.
+# Estaba + gerundio | كنت أفعل | I was doing
+rule | estaba، estabas، estaba، estábamos، estabais، estaban + comiendo. | estaba, estabas, estaba, estábamos, estabais, estaban + comiendo.
+rule | حدث قاطع حدثًا آخر: Estaba comiendo (الخلفية) cuando llegó Ana (الحدث). | One action breaks into another: Estaba comiendo (background) cuando llegó Ana (event).
+rule | تذكّر الشواذ: leer ← leyendo، dormir ← durmiendo، decir ← diciendo. | Remember the irregular ones: leer → leyendo, dormir → durmiendo, decir → diciendo.
+- Estaba leyendo. | كنت أقرأ. | I was reading.
+- ¿Qué estabas haciendo? | ماذا كنت تفعل؟ | What were you doing?
+- Estábamos cenando. | كنا نتعشى. | We were having dinner.
+- Estaban durmiendo. | كانوا نائمين. | They were sleeping.
+> Estaba escribiendo un correo cuando se apagó el ordenador. | كنت أكتب رسالة عندما انطفأ الحاسوب. | I was writing an email when the computer went off.
+> A las ocho estábamos viendo las noticias. | في الثامنة كنا نشاهد الأخبار. | At eight we were watching the news.
+? Yo ___ durmiendo cuando sonó el teléfono. | estaba / estoy / era | الخلفية في الماضي: estaba. | Background in the past: estaba.
+? Cuando llegué, mis hermanos estaban ___. | jugando / jugar / juegan | بعد estaban: gerundio. | After estaban: the gerund.
+? ¿Qué ___ haciendo tú ayer a las ocho? | estabas / estás / eras | ayer مع tú: estabas. | ayer, with tú: estabas.
+? Nora estaba ___ un mensaje cuando la llamé. | leyendo / leer / lee | leer ← leyendo. | leer → leyendo.
+? Estábamos cenando cuando se ___ la luz. | fue / va / irá | الحدث المفاجئ: indefinido. | The sudden event: indefinido.
+? Lina y yo ___ esperando el autobús cuando te vimos. | estábamos / estaban / estaba | Lina y yo = نحن: estábamos. | Lina y yo = we: estábamos.
+# Mientras y cuando | بينما وعندما | While and when
+rule | mientras + حدثان معًا: Mientras yo cocinaba، Omar ponía la mesa. | mientras + two things at once: Mientras yo cocinaba, Omar ponía la mesa.
+rule | mientras بعدها فعل، وdurante بعدها اسم: mientras comía، durante la comida. | mientras is followed by a verb, durante by a noun: mientras comía, durante la comida.
+rule | cuando + حدث واحد: Cuando llegué، no había nadie. | cuando + a single event: Cuando llegué, no había nadie.
+- mientras dormías | بينما كنت نائمًا | while you were sleeping
+- cuando te vi | عندما رأيتك | when I saw you
+- durante el viaje | خلال الرحلة | during the trip
+- al mismo tiempo | في الوقت نفسه | at the same time
+> Mientras se descargaba el archivo, preparé un té. | بينما كان الملف ينزل حضّرت شايًا. | While the file was downloading, I made some tea.
+> Cuando abrí el mensaje, estaba en el metro. | عندما فتحت الرسالة كنت في المترو. | When I opened the message, I was on the metro.
+? ___ yo cocinaba, mi hermana ponía la mesa. | Mientras / Durante / Pero | حدثان معًا + فعل: mientras. | Two things at once + verb: mientras.
+? ___ la película, mi hijo se durmió. | Durante / Mientras / Cuando | بعده اسم: durante. | A noun follows: durante.
+? Estaba en la ducha ___ llamaste. | cuando / durante / desde | حدث واحد + فعل: cuando. | A single event + verb: cuando.
+? Omar, no uses el móvil mientras ___. | conduces / conducir / conduciendo | mientras + فعل مصرّف. | mientras + a conjugated verb.
+? Cuando ___ a casa, vi que no tenía las llaves. | llegué / llego / llegaré | حدث واحد في الماضي: llegué. | A single past event: llegué.
+? Ayer, mientras tú ___, yo limpié toda la casa. | dormías / duermes / dormirás | الخلفية في الماضي: imperfecto. | Background in the past: imperfecto.
+
+@lesson R1 | El mapa de Cádiz (11): Un mensaje de voz | خريطة قادس (11): رسالة صوتية | The map of Cádiz (11): A voice message
+intro | تركت نادية رقمها في مقهى طريفة. كانت تبحث عن مانويل، صديق جدّها. | Nadia left her number in the café in Tarifa. She was looking for Manuel, her grandfather's friend.
+sum | مانويل حيّ وعمره 82 سنة، ويريد أن يرى الخريطة. وهو أيضًا يحتفظ بشيء. | Manuel is alive, he is 82, and he wants to see the map. And he has kept something too.
+# Un número desconocido | رقم غير معروف | An unknown number
+rule | اقرأ وابحث عن estaba + gerundio، وعن mientras، وعن فعل مع se. | Read and look for estaba + gerund, mientras, and a verb with se.
+- desconocido | غير معروف | unknown
+- el aparato | الجهاز | device, machine
+- la voz | الصوت (صوت إنسان) | voice
+- temblar | يرتجف | to tremble
+> Dos días después, estaba estudiando en casa cuando sonó el móvil. | بعد يومين كنت أدرس في البيت عندما رنّ الهاتف. | Two days later, I was studying at home when my phone rang.
+> Era un número desconocido y no contesté. Luego oí el mensaje. | كان رقمًا غير معروف فلم أردّ. ثم سمعت الرسالة. | It was an unknown number and I didn't answer. Then I heard the message.
+> «Hola, Nadia. Soy Manuel. Tengo 82 años y no entiendo estos aparatos.» | «مرحبًا يا نادية. أنا مانويل. عمري 82 سنة ولا أفهم هذه الأجهزة». | “Hello, Nadia. I'm Manuel. I'm 82 and I don't understand these machines.”
+> «Mi vecino me dio tu número. ¿Buscas al amigo de Yusuf? Soy yo.» | «أعطاني جاري رقمك. هل تبحثين عن صديق يوسف؟ إنه أنا». | “My neighbour gave me your number. You want Yusuf's friend? It's me.”
+> Mientras lo escuchaba, me temblaban las manos. | بينما كنت أستمع إليه كانت يداي ترتجفان. | While I was listening to him, my hands were trembling.
+> Detrás de su voz se oía el mar. | ومن وراء صوته كان يُسمع البحر. | Behind his voice you could hear the sea.
+> «Ven el sábado y trae el mapa, por favor. Yo también guardo algo.» | «تعالي يوم السبت وأحضري الخريطة من فضلك. أنا أيضًا أحتفظ بشيء». | “Come on Saturday and bring the map, please. I have kept something too.”
+> Escuché el mensaje cinco veces. No lo borraré nunca. | استمعت إلى الرسالة خمس مرات. لن أحذفها أبدًا. | I listened to the message five times. I'll never delete it.
+? Cuando sonó el móvil, Nadia estaba ___. | estudiando / durmiendo / cocinando | Estaba estudiando en casa. | Estaba estudiando en casa.
+? Nadia no contestó: era un número ___. | desconocido / de Amán / de Inés | Era un número desconocido. | Era un número desconocido.
+? Manuel tiene ___ años. | 82 / 72 / 68 | Tengo 82 años. | Tengo 82 años.
+? El ___ le dio a Manuel el número de Nadia. | vecino / panadero / médico | Mi vecino me dio tu número. | Mi vecino me dio tu número.
+? En el mensaje se oye también ___. | el mar / el viento / una radio | Se oía el mar. | Se oía el mar.
+? Manuel quiere ver a Nadia el ___. | sábado / lunes / viernes | Ven el sábado. | Ven el sábado.
+# Llamadas y mensajes | مكالمات ورسائل | Calls and messages
+rule | sonar (يرنّ)، contestar (يردّ)، colgar (يغلق الخط)، dejar un mensaje (يترك رسالة). | sonar (to ring), contestar (to answer), colgar (to hang up), dejar un mensaje (to leave a message).
+rule | se oye، se ve = يُسمع، يُرى: Desde aquí se oye el mar. | se oye, se ve = you can hear, you can see: Desde aquí se oye el mar.
+- Deja un mensaje. | اترك رسالة. | Leave a message.
+- después de la señal | بعد الإشارة | after the tone
+- No cuelgues. | لا تغلق الخط. | Don't hang up.
+- Te llamo más tarde. | أتصل بك لاحقًا. | I'll call you later.
+- No se oye nada. | لا يُسمع شيء. | You can't hear anything.
+> Ahora no puedo contestar. Deja tu mensaje después de la señal. | لا أستطيع الرد الآن. اترك رسالتك بعد الإشارة. | I can't answer right now. Leave your message after the tone.
+> ¿Sí? ¿Quién es? Habla más alto, no se oye bien. | نعم؟ من معي؟ ارفع صوتك، لا يُسمع جيدًا. | Hello? Who is it? Speak up, I can't hear you well.
+? El teléfono ___, pero nadie contestó. | sonó / colgó / borró | رنّ: sonó. | It rang: sonó.
+? Si no contesto, ___ un mensaje. | deja / dejas / dejar | أمر مع tú: deja. | A command with tú: deja.
+? Desde mi habitación ___ el mar. | se oye / se oyen / me oye | el mar مفرد: se oye. | el mar is singular: se oye.
+? Llamé tres veces, pero nadie me ___. | contestó / contestaron / contesté | nadie مفرد: contestó. | nadie is singular: contestó.
+? Espera, no ___: quiero hablar contigo. | cuelgues / cuelga / cuelgo | نهي من colgar: no cuelgues. | “Don't” with colgar: no cuelgues.
+
+@lesson Q1 | Repaso: unidad 29 | مراجعة الوحدة 29 | Review: unit 29
+intro | مراجعة الأجهزة والإنترنت، وse habla، وestaba hablando، وmientras. | Review of devices and the Internet, se habla, estaba hablando, and mientras.
+sum | راجعنا الوحدة 29. التالي: البنك والبريد والمعاملات، والماضي قبل الماضي. | Unit 29 reviewed. Next: the bank, the post office, paperwork, and the past before the past.
+words
+# ¿Estás en línea? | هل أنت متصل؟ | Are you online?
+rule | se + فعل يتبع الشيء: Se borra el archivo. Se borran los archivos. | se + verb follows the thing: Se borra el archivo. Se borran los archivos.
+rule | estaba + gerundio للخلفية، ثم الحدث: Estaba leyendo cuando llamaste. | estaba + gerund for the background, then the event: Estaba leyendo cuando llamaste.
+- Estoy en línea. | أنا متصل. | I'm online.
+- ¿Se puede pagar con tarjeta? | هل يمكن الدفع بالبطاقة؟ | Can you pay by card?
+- Estaba hablando contigo. | كنت أتكلم معك. | I was talking to you.
+- No me llega el mensaje. | لا تصلني الرسالة. | I'm not getting the message.
+> Mientras tú buscabas el enlace, yo descargué el archivo. | بينما كنت تبحث عن الرابط نزّلت أنا الملف. | While you were looking for the link, I downloaded the file.
+> Aquí no se puede fumar, señor. | التدخين ممنوع هنا يا سيدي. | You can't smoke here, sir.
+? No puedo entrar: he olvidado la ___. | contraseña / impresora / pantalla | كلمة السر: contraseña. | The secret word: contraseña.
+? En esta calle se ___ dos pisos. | alquilan / alquila / alquilar | dos pisos جمع: se alquilan. | dos pisos is plural: se alquilan.
+? ¿Qué estabais ___ cuando se fue la luz? | haciendo / hacer / hecho | بعد estabais: gerundio. | After estabais: the gerund.
+? ___ esperaba el tren, leí tu mensaje. | Mientras / Durante / Desde | بعده فعل: mientras. | A verb follows: mientras.
+? ¿Has probado ___ cargar la batería? | a / de / por | probar a + مصدر. | probar a + infinitive.
+? El móvil está ___: no hay luz en la pantalla. | apagado / encendido / grabado | بلا ضوء: apagado. | No light: apagado.
+? ¿Se ___ hacer fotos en el museo? – No, está prohibido. | puede / pueden / puedes | السؤال عن المسموح: ¿Se puede? | Asking what is allowed: ¿Se puede?
+? Te mandé un ___ de voz. ¿Lo has oído? | mensaje / usuario / teclado | رسالة صوتية: mensaje de voz. | A voice message: mensaje de voz.

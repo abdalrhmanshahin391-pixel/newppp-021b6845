@@ -1,0 +1,210 @@
+@unit 57 | التعليم والمستقبل | Education and the future
+
+@words W1 | نظام المدرسة | The school system
+la enseñanza pública | التعليم الحكومي | state education | La enseñanza pública llega a todos los barrios. | يصل التعليم الحكومي إلى كل الأحياء. | State education reaches every neighbourhood. | 🏫
+el bachillerato | المرحلة الثانوية العليا | upper secondary school | Terminó el bachillerato con muy buena nota. | أنهى المرحلة الثانوية بمعدل جيد جدًا. | He finished upper secondary with a very good mark. | 🎓
+la formación profesional | التعليم المهني | vocational training | La formación profesional abre muchas puertas. | يفتح التعليم المهني أبوابًا كثيرة. | Vocational training opens many doors. | 🔧
+el abandono escolar | التسرّب من المدرسة | dropping out of school | El abandono escolar ha bajado este año. | انخفض التسرب من المدرسة هذا العام. | The school dropout rate has fallen this year. | 🚪
+el plan de estudios | الخطة الدراسية | curriculum | Van a cambiar el plan de estudios. | سيغيّرون الخطة الدراسية. | They're going to change the curriculum. | 🗂️
+el profesorado | الهيئة التدريسية | teaching staff | El profesorado pide grupos más pequeños. | تطالب الهيئة التدريسية بمجموعات أصغر. | The teaching staff are asking for smaller groups. | 👩‍🏫
+el alumnado | مجموع الطلاب | student body | El alumnado participa en las decisiones. | يشارك الطلاب في القرارات. | The students take part in the decisions. | 🧑‍🎓
+la escolarización | الالتحاق بالمدارس | schooling | La escolarización de las niñas ha aumentado. | ازداد التحاق البنات بالمدارس. | Girls' schooling has increased. | 📈
+el acoso escolar | التنمّر في المدرسة | bullying at school | El centro actúa contra el acoso escolar. | تتحرك المدرسة ضد التنمر. | The school is taking action against bullying. | 🛑
+la brecha educativa | الفجوة التعليمية | educational gap | La brecha educativa empieza muy pronto. | تبدأ الفجوة التعليمية في وقت مبكر جدًا. | The educational gap starts very early. | 🌉
+impartir | يعطي (دروسًا)، يدرّس | to teach, to give (classes) | Le gusta impartir clases a adultos. | يحب إعطاء الدروس للكبار. | He likes teaching classes to adults. | 🗣️
+repetir curso | يعيد السنة الدراسية | to repeat a year | Nadie quiere repetir curso. | لا أحد يريد أن يعيد السنة. | Nobody wants to repeat a year. | 🔁
+* Mi hermano {repitió} curso y ahora es ingeniero. | أعاد أخي السنة وهو الآن مهندس. | My brother repeated a year and now he's an engineer.
+* Rana {imparte} un taller de robótica los sábados. | تقدّم رنا ورشة للروبوتات أيام السبت. | Rana teaches a robotics workshop on Saturdays.
+* Estudió {formación} profesional y encontró trabajo enseguida. | درست التعليم المهني ووجدت عملًا فورًا. | She did vocational training and found work straight away.
+* El {profesorado} se reúne una vez al mes. | تجتمع الهيئة التدريسية مرة في الشهر. | The teaching staff meet once a month.
+* El nuevo {plan} de estudios incluye más prácticas. | تتضمن الخطة الدراسية الجديدة تدريبًا عمليًا أكثر. | The new curriculum includes more practical work.
+* Sin internet en casa, la {brecha} crece. | من دون إنترنت في البيت تكبر الفجوة. | Without internet at home, the gap grows.
+
+@lesson S1 | Exponer una idea | نعرض فكرة | Presenting an idea
+intro | عرض قصير أمام الصف: كيف نفتتح الموضوع، ونرتّب الأفكار، ونعطي مثالًا، ونختم بوضوح. | A short talk in class: how to open the subject, order your ideas, give an example and close clearly.
+sum | Me gustaría hablarles de… / En primer lugar… / Pongamos por caso… / En resumidas cuentas… | Me gustaría hablarles de… / En primer lugar… / Pongamos por caso… / En resumidas cuentas…
+# Abrir y ordenar | نفتتح ونرتّب | Opening and ordering
+rule | نفتتح بلطف: Me gustaría hablarles de… أو Mi exposición trata de… | Open politely: Me gustaría hablarles de… or Mi exposición trata de…
+rule | نعلن الخطة: La he dividido en tres partes. ثم: en primer lugar، a continuación، por último. | Announce the plan: La he dividido en tres partes. Then: en primer lugar, a continuación, por último.
+rule | للانتقال إلى فكرة جديدة: Pasemos ahora a… أو En cuanto a… | To move to a new idea: Pasemos ahora a… or En cuanto a…
+- la exposición trata de | يتناول العرض | the talk is about
+- en primer lugar | أولًا | first of all
+- a continuación | بعد ذلك | next
+- en cuanto a | أما بالنسبة إلى | as for
+- abordar un tema | يتناول موضوعًا | to tackle a subject
+> Mi exposición trata de la escuela rural y la he dividido en tres partes. | يتناول عرضي المدرسة الريفية وقد قسمته إلى ثلاثة أجزاء. | My talk is about rural schools and I've split it into three parts.
+> Pasemos ahora a las causas del problema. | لننتقل الآن إلى أسباب المشكلة. | Let's now move on to the causes of the problem.
+? Mi exposición trata ___ la enseñanza a distancia. | de / en / a | الفعل: tratar de. | The verb: tratar de.
+? En primer ___, veremos los datos. | lugar / parte / vez | العبارة: en primer lugar. | The phrase: en primer lugar.
+? En ___ a los horarios, hay dos propuestas. | cuanto / cuando / cuenta | أما بالنسبة إلى: en cuanto a. | As for: en cuanto a.
+? ___ ahora a la segunda parte. | Pasemos / Pasamos de / Pasar | لننتقل: Pasemos + a. | Let's move on: Pasemos + a.
+? He dividido la charla ___ tres partes. | en / de / a | الفعل: dividir en. | The verb: dividir en.
+? Hoy voy a ___ un tema delicado. | abordar / bordar / borrar | يتناول: abordar. | To tackle: abordar.
+# Dar ejemplos y cerrar | نعطي أمثلة ونختم | Giving examples and closing
+rule | مثال: Pongamos por caso una clase de cuarenta alumnos. | An example: Pongamos por caso una clase de cuarenta alumnos.
+rule | نشرح بكلمات أخرى: es decir، dicho de otro modo. | Say it another way: es decir, dicho de otro modo.
+rule | نختم: En resumidas cuentas… Quisiera terminar con una pregunta. | Close: En resumidas cuentas… Quisiera terminar con una pregunta.
+- pongamos por caso | لنأخذ مثلًا | let's take as an example
+- dicho de otro modo | بعبارة أخرى | in other words
+- en resumidas cuentas | خلاصة القول | in short
+- quedo a su disposición | أنا تحت تصرفكم | I'm at your disposal
+> Hay un profesor para cada diez niños; dicho de otro modo, hay tiempo para todos. | هناك معلم لكل عشرة أطفال، بعبارة أخرى يوجد وقت للجميع. | There's one teacher for ten children; in other words, time for all.
+> En resumidas cuentas, enseñar bien exige tiempo. | خلاصة القول إن التعليم الجيد يحتاج وقتًا. | In short, good teaching takes time.
+? ___ por caso una escuela con veinte alumnos. | Pongamos / Ponemos / Pusimos | العبارة: Pongamos por caso. | The phrase: Pongamos por caso.
+? Es bilingüe; es ___, habla dos lenguas. | decir / dicho / dice | للشرح: es decir. | To explain: es decir.
+? En ___ cuentas, el plan funciona. | resumidas / resumen / resumidos | cuentas مؤنث جمع: resumidas. | cuentas is feminine plural: resumidas.
+? Dicho de otro ___, faltan profesores. | modo / parte / lugar | العبارة: dicho de otro modo. | The phrase: dicho de otro modo.
+? Quisiera terminar ___ una pregunta para ustedes. | con / de / a | نختم بشيء: terminar con. | To close with something: terminar con.
+? Gracias. Quedo a su ___ para cualquier duda. | disposición / exposición / posición | العبارة: a su disposición. | The phrase: a su disposición.
+
+@words W2 | المهارات والميول | Skills and vocation
+la vocación | الميل المهني، الشغف بمهنة | vocation | Descubrió su vocación a los treinta años. | اكتشف ميله المهني في الثلاثين. | He discovered his vocation at thirty. | 🧭
+la destreza | المهارة | skill | Trabaja la madera con mucha destreza. | يعمل بالخشب بمهارة كبيرة. | He works wood with great skill. | 🪵
+la aptitud | القابلية، الأهلية | aptitude | Tiene una gran aptitud para las matemáticas. | لديها قابلية كبيرة للرياضيات. | She has a great aptitude for maths. | 🧮
+la perseverancia | المثابرة | perseverance | Sin perseverancia no hay progreso. | لا تقدّم من دون مثابرة. | Without perseverance there is no progress. | 🧗
+el mentor | المرشد، الموجّه | mentor | Mi mentor me enseñó a escuchar. | علّمني مرشدي أن أصغي. | My mentor taught me to listen. | 🤝
+el tutor | المعلم المسؤول عن الصف | form teacher, tutor | El tutor habla con las familias. | يتحدث المعلم المسؤول مع العائلات. | The form teacher talks to the families. | 🧑‍🏫
+orientar | يرشد، يوجّه | to guide, to advise | Su trabajo es orientar a los jóvenes. | عملها أن ترشد الشباب. | Her job is to guide young people. | 🪧
+desempeñar | يؤدي (وظيفة، دورًا) | to perform, to carry out | Quiere desempeñar un cargo importante. | يريد أن يشغل منصبًا مهمًا. | He wants to hold an important post. | 💼
+destacar | يبرز، يتميّز | to stand out | Es difícil destacar en un grupo tan bueno. | من الصعب التميز في مجموعة بهذه الجودة. | It's hard to stand out in such a good group. | 🌟
+autodidacta | متعلّم بنفسه | self-taught | Es un músico autodidacta. | هو موسيقي علّم نفسه بنفسه. | He's a self-taught musician. | 🎸
+polifacético | متعدد المواهب | versatile, many-sided | Es un artista polifacético. | هو فنان متعدد المواهب. | He's a versatile artist. | 🎭
+capacitado | مؤهَّل | qualified, able | Está capacitado para dirigir el equipo. | هو مؤهل لقيادة الفريق. | He's qualified to lead the team. | ✅
+* Ella {destaca} por su paciencia. | هي تتميز بصبرها. | She stands out for her patience.
+* Omar {desempeña} un papel clave en la escuela. | يؤدي عمر دورًا أساسيًا في المدرسة. | Omar plays a key role at the school.
+* Nos {orientaron} sobre las carreras con más futuro. | أرشدونا إلى التخصصات الأكثر مستقبلًا. | They advised us on the degrees with the best prospects.
+* Las chicas están muy {capacitadas} para el puesto. | الفتيات مؤهلات جدًا للوظيفة. | The girls are very well qualified for the job.
+* Enseñar no es un trabajo, es una {vocación}. | التعليم ليس عملًا بل رسالة. | Teaching isn't a job, it's a vocation.
+* Aprendió informática sola: es {autodidacta}. | تعلمت الحاسوب وحدها: هي عصامية التعليم. | She learned computing alone: she's self-taught.
+
+@lesson G1 | Decir que venga, decir que viene | الصيغة تغيّر المعنى | The mood changes the meaning
+intro | بعض الأفعال لها معنيان: مع indicativo ننقل خبرًا، ومع subjuntivo نطلب أو نعبّر عن شعور. | Some verbs have two meanings: with the indicativo they report a fact, with the subjuntivo they ask for something or express a feeling.
+sum | Dice que viene (خبر). Dice que vengas (طلب). Siento que… : أحس أو يؤسفني بحسب الصيغة. | Dice que viene (a fact). Dice que vengas (a request). Siento que…: I sense or I'm sorry, depending on the mood.
+# Informar o pedir | خبر أم طلب؟ | Telling or asking
+rule | decir que + indicativo = خبر: Dice que la clase empieza a las ocho. | decir que + indicativo = a fact: Dice que la clase empieza a las ocho.
+rule | decir que + subjuntivo = طلب: Dice que cierres la puerta. | decir que + subjuntivo = a request: Dice que cierres la puerta.
+rule | مثله: insistir en que، escribir que، avisar de que، gritar que. | The same with: insistir en que, escribir que, avisar de que, gritar que.
+- Dice que estudias mucho. | يقول إنك تدرس كثيرًا. | He says you study a lot.
+- Dice que estudies mucho. | يقول لك أن تدرس كثيرًا. | He tells you to study a lot.
+- Insiste en que es tarde. | يصرّ على أن الوقت متأخر. | He insists that it's late.
+- Insiste en que vayamos. | يصرّ على أن نذهب. | He insists on us going.
+> El tutor dice que Zaid participa, pero que hable más despacio. | يقول المعلم إن زيدًا يشارك، ويطلب أن يتكلم أبطأ. | The tutor says Zaid takes part, but asks him to speak more slowly.
+> Nos escribió que había llegado y que no la esperáramos. | كتبت لنا أنها وصلت وألا ننتظرها. | She wrote that she had arrived and not to wait for her.
+? Mi madre me dice que ___ ya, que voy a llegar tarde. | salga / salgo / salía | طلب: subjuntivo. | A request: subjuntivo.
+? La directora dice que el examen de ayer ___ fácil. | fue / sea / fuera | خبر عن الماضي: indicativo. | A fact about the past: indicativo.
+? Dile a Omar que no ___ ruido: el bebé duerme. | haga / hace / hará | نطلب منه: haga. | We're asking him: haga.
+? Insisto en que ___ a comer: hay comida para ocho. | te quedes / te quedas / te quedabas | إصرار على طلب: subjuntivo. | Insisting on a request: subjuntivo.
+? Me ha escrito que ya ___ a Bogotá y que está bien. | ha llegado / haya llegado / llegue | خبر: indicativo. | A fact: indicativo.
+? «Dice que vengas» significa: ___. | te pide que vengas / sabe que vienes / cree que vienes | subjuntivo بعد decir = طلب. | subjuntivo after decir = a request.
+# Sentir, entender, parecer | الشعور والفهم والرأي | Feeling, understanding, seeming
+rule | sentir que + indicativo = يحس: Siento que algo va mal. + subjuntivo = يأسف: Siento que te vayas. | sentir que + indicativo = to sense: Siento que algo va mal. + subjuntivo = to be sorry: Siento que te vayas.
+rule | entender que + subjuntivo = يراه طبيعيًا: Entiendo que estés cansado. | entender que + subjuntivo = to find it natural: Entiendo que estés cansado.
+rule | me parece que + indicativo (رأي)، لكن me parece bien / mal que + subjuntivo. | me parece que + indicativo (an opinion), but me parece bien / mal que + subjuntivo.
+- Siento que me escuchan. | أحس أنهم يصغون إليّ. | I feel that they listen to me.
+- Siento que no me escuchen. | يؤسفني أنهم لا يصغون إليّ. | I'm sorry they don't listen to me.
+- Me parece que llueve. | يبدو لي أنها تمطر. | I think it's raining.
+- Me parece bien que salgas. | أرى خروجك أمرًا جيدًا. | I think it's fine for you to go out.
+> En aquella escuela sentí por primera vez que alguien creía en mí. | في تلك المدرسة أحسست لأول مرة أن أحدًا يؤمن بي. | At that school I felt for the first time that someone believed in me.
+> Entiendo que quieras cambiar de carrera, pero piénsalo bien. | أفهم أنك تريد تغيير تخصصك، لكن فكّر جيدًا. | I understand you wanting to change degree, but think it over.
+? Siento mucho que no ___ venir ayer a mi graduación. | pudieras / puedes / podrás | أسف على شيء ماضٍ: pudieras. | Being sorry about the past: pudieras.
+? Al entrar en el aula, sentí que todos me ___. | miraban / miren / hayan mirado | إحساس: indicativo. | A sensation: indicativo.
+? «Siento que te vayas» significa: ___. | lamento que te vayas / noto que te vas / sé que te vas | sentir + subjuntivo = يأسف. | sentir + subjuntivo = to be sorry.
+? Me parece bien que los niños ___ a programar. | aprendan / aprenden / aprenderán | me parece bien que + subjuntivo. | me parece bien que + subjuntivo.
+? Me parece que Rana ___ enferma: hoy no ha venido. | está / esté / estuviera | رأي: me parece que + indicativo. | An opinion: me parece que + indicativo.
+? «Entiendo que cobres más» = me parece ___ que cobres más. | normal / dudoso / falso | entender + subjuntivo = يراه طبيعيًا. | entender + subjuntivo = to find it natural.
+
+@lesson G2 | El estilo indirecto completo | الكلام المنقول كاملًا | Full reported speech
+intro | لا ننقل الكلمات فقط بل النية أيضًا: حذّر، لام، اقترح، وعد. ونغيّر الزمن وكلمات الوقت. | We report not just words but intentions: he warned, blamed, suggested, promised. And we shift tenses and time words.
+sum | Me advirtió que… Me sugirió que + subjuntivo. Me reprochó que hubiera… mañana ← al día siguiente. | Me advirtió que… Me sugirió que + subjuntivo. Me reprochó que hubiera… mañana → al día siguiente.
+# El verbo cuenta la intención | الفعل يكشف النية | The verb shows the intention
+rule | خبر + indicativo: advertir، prometer، reconocer. Me prometió que me ayudaría. | Statements + indicativo: advertir, prometer, reconocer. Me prometió que me ayudaría.
+rule | طلب + subjuntivo: sugerir، aconsejar، exigir. Me sugirió que hablara con el tutor. | Requests + subjuntivo: sugerir, aconsejar, exigir. Me sugirió que hablara con el tutor.
+rule | لوم أو شكر على ماضٍ: Me reprochó que no hubiera llamado. Me agradeció que lo hubiera ayudado. | Blame or thanks for the past: Me reprochó que no hubiera llamado. Me agradeció que lo hubiera ayudado.
+- advertir | يحذّر، ينبّه | to warn
+- reprochar | يلوم على | to reproach
+- sugerir | يقترح | to suggest
+- reconocer | يقرّ، يعترف | to admit
+- exigir | يطالب بحزم | to demand
+> La profesora nos advirtió que el examen sería difícil. | نبّهتنا المعلمة إلى أن الامتحان سيكون صعبًا. | The teacher warned us that the exam would be hard.
+> Mi padre me reprochó que hubiera dejado el curso sin avisar. | لامني أبي لأنني تركت الدورة دون إخباره. | My father reproached me for leaving the course without saying so.
+? «Si no estudias, suspenderás». Me ___ que suspendería si no estudiaba. | advirtió / agradeció / reconoció | تنبيه إلى خطر: advertir. | Pointing out a risk: advertir.
+? Nos sugirió que ___ una pausa. | hiciéramos / hicimos / haríamos | sugerir que + subjuntivo. | sugerir que + subjuntivo.
+? «Es verdad, me equivoqué». Pablo ___ que se había equivocado. | reconoció / sugirió / exigió | يقرّ بخطئه: reconocer. | He admits his mistake: reconocer.
+? Me reprochó que no lo ___ antes. | hubiera avisado / avisaré / avisar | لوم على ماضٍ: hubiera avisado. | Blame about the past: hubiera avisado.
+? Los padres exigieron que el centro ___ más profesores. | contratara / contrataría / contrató | exigir que + subjuntivo. | exigir que + subjuntivo.
+? «Te ayudaré, de verdad». Me ___ que me ayudaría. | prometió / reprochó / exigió | وعد: prometer. | A promise: prometer.
+# Cambian el tiempo y el lugar | يتغيّر الزمان والمكان | Time and place shift
+rule | بعد dijo que: vengo ← venía، vine ← había venido، vendré ← vendría، ven ← que viniera. | After dijo que: vengo → venía, vine → había venido, vendré → vendría, ven → que viniera.
+rule | mañana ← al día siguiente، ayer ← el día anterior، aquí ← allí. | mañana → al día siguiente, ayer → el día anterior, aquí → allí.
+rule | السؤال: Me preguntó si trabajaba y qué quería estudiar. | Questions: Me preguntó si trabajaba y qué quería estudiar.
+= hoy → aquel día | في ذلك اليوم | that day
+- al día siguiente | في اليوم التالي | the next day
+- el día anterior | في اليوم السابق | the day before
+- dos días después | بعد يومين | two days later
+> «Mañana os traeré las notas». Dijo que al día siguiente nos traería las notas. | «غدًا أحضر لكم العلامات». قال إنه سيحضرها في اليوم التالي. | “I'll bring your marks tomorrow.” He said he'd bring them the next day.
+> Me preguntó por qué había elegido aquella carrera. | سألتني لماذا اخترت ذلك التخصص. | She asked me why I had chosen that degree.
+? «Llegué ayer». En 2010 me contó que había llegado ___. | el día anterior / al día siguiente / mañana | ayer ← el día anterior. | ayer → el día anterior.
+? «Ven a mi despacho». Me pidió que ___ a su despacho. | fuera / iría / fui | أمر منقول: que + subjuntivo. | A reported order: que + subjuntivo.
+? «¿Tienes tiempo?». Me preguntó ___ tenía tiempo. | si / que / cuál | سؤال جوابه نعم أو لا: si. | A yes/no question: si.
+? «He perdido el libro». Me explicó que ___ el libro. | había perdido / ha perdido ayer / perdiera | he perdido ← había perdido. | he perdido → había perdido.
+? «Aprobaré». Aseguró que ___. | aprobaría / aprobara / haya aprobado | aprobaré ← aprobaría. | aprobaré → aprobaría.
+? «No corráis». Nos dijo que no ___. | corriéramos / corríamos / correríamos | نهي منقول: subjuntivo. | A reported prohibition: subjuntivo.
+
+@lesson R1 | El autobús que aprendió a enseñar | الحافلة التي تعلّمت أن تعلّم | The bus that learned to teach
+intro | صورة قلمية: سائق متقاعد يحوّل حافلة قديمة إلى صف متنقل في القرى. | A portrait: a retired driver turns an old bus into a classroom that travels between villages.
+sum | قرأنا قصة رجل تأخر في التعلم ثم حمل المدرسة إلى غيره. | We read about a man who learned late in life and then took school to others.
+# Un aula con ruedas | صف على عجلات | A classroom on wheels
+rule | لاحظ كلام الآخرين المنقول: كيف تغيّر رأيهم بين البداية والنهاية؟ | Notice what others say: how does their opinion change from start to end?
+- jubilarse | يتقاعد | to retire
+- la chatarra | الخردة | scrap metal
+- el asiento | المقعد | seat
+- la pizarra | السبورة | board
+> Fermín condujo durante treinta años el único autobús que unía cinco pueblos de la sierra. | قاد فيرمين ثلاثين سنة الحافلة الوحيدة التي تصل خمس قرى في الجبال. | For thirty years Fermín drove the only bus that linked five mountain villages.
+> Había dejado la escuela a los once años y siempre sintió que le faltaba algo. | كان قد ترك المدرسة في الحادية عشرة، وشعر دائمًا أن شيئًا ينقصه. | He had left school at eleven and always felt that something was missing.
+> A los sesenta y cinco se jubiló, terminó el bachillerato y compró su autobús por muy poco. | تقاعد في الخامسة والستين وأنهى الثانوية واشترى حافلته بثمن قليل. | At sixty-five he retired, finished school and bought his bus for very little.
+> Le decían que lo vendiera como chatarra; él quitó los asientos y puso una pizarra. | كانوا يقولون له أن يبيعها خردة، أما هو فأزال المقاعد ووضع سبورة. | People told him to sell it for scrap; he took out the seats and put in a board.
+> Hoy, dos maestras jóvenes viajan con él y enseñan a leer a mayores y a programar a niños. | اليوم تسافر معه معلمتان شابتان تعلّمان الكبار القراءة والصغار البرمجة. | Today two young teachers travel with him, teaching the old to read and children to code.
+> «Antes llevaba a la gente a la escuela —dice—; ahora llevo la escuela a la gente». | «كنت أنقل الناس إلى المدرسة، يقول، والآن أنقل المدرسة إلى الناس». | “I used to take people to school,” he says; “now I take school to people.”
+? Antes de jubilarse, Fermín era ___. | conductor / maestro / mecánico | condujo el único autobús. | condujo el único autobús.
+? Fermín terminó el bachillerato ___. | después de jubilarse / a los once años / antes de conducir | se jubiló, terminó el bachillerato. | se jubiló, terminó el bachillerato.
+? Al principio, la gente le aconsejaba que ___ el autobús. | vendiera / arreglara / pintara | que lo vendiera como chatarra. | que lo vendiera como chatarra.
+? Dentro del autobús, donde había asientos, ahora hay ___. | un aula / una cocina / una tienda | quitó los asientos y puso una pizarra. | quitó los asientos y puso una pizarra.
+? Las dos maestras enseñan ___. | a mayores y a niños / solo a niños / solo a mayores | a leer a mayores y a programar a niños. | a leer a mayores y a programar a niños.
+? La última frase quiere decir que ahora ___. | la escuela viaja / los alumnos viajan / nadie estudia | llevo la escuela a la gente. | llevo la escuela a la gente.
+# Palabras del retrato | كلمات من النص | Words from the portrait
+rule | faltarle algo a alguien = ينقصه: Me falta tiempo. A Fermín le faltaba algo. | faltarle algo a alguien = to lack: Me falta tiempo. A Fermín le faltaba algo.
+rule | enseñar a + مصدر: Enseña a leer. والشخص بـ a: Enseña a leer a los mayores. | enseñar a + infinitive: Enseña a leer. The person also takes a: Enseña a leer a los mayores.
+rule | العمر بـ a: a los once años، a los sesenta y cinco. | Age takes a: a los once años, a los sesenta y cinco.
+- me falta práctica | تنقصني الممارسة | I lack practice
+- por muy poco | بثمن قليل جدًا | for very little
+- unir dos pueblos | يصل بين قريتين | to link two villages
+- vender como chatarra | يبيعه خردة | to sell for scrap
+> A mi grupo le faltan dos libros. | ينقص مجموعتي كتابان. | My group is two books short.
+> Mi abuela aprendió a escribir a los setenta años. | تعلمت جدتي الكتابة في السبعين. | My grandmother learned to write at seventy.
+? A los alumnos les ___ mesas y sillas. | faltan / falta / faltamos | الفاعل mesas y sillas: جمع. | The subject is mesas y sillas: plural.
+? Ella enseña ___ nadar a los pequeños. | a / de / en | enseñar a + مصدر. | enseñar a + infinitive.
+? Empezó a trabajar ___ los dieciocho años. | a / en / de | العمر بـ a. | Age takes a.
+? Compró la bicicleta ___ muy poco dinero. | por / de / a | الثمن مع comprar: por. | The price with comprar: por.
+? Mi padre se ___ el año pasado; ya no trabaja. | jubiló / despidió / contrató | يتقاعد: jubilarse. | To retire: jubilarse.
+? El puente ___ las dos orillas. | une / unen / unir | الفاعل el puente: مفرد. | The subject is el puente: singular.
+
+@lesson Q1 | Repaso: unidad 57 | مراجعة الوحدة 57 | Review: unit 57
+intro | مراجعة التعليم، ومعنى الصيغة، والكلام المنقول. | Review of education, the meaning of the mood and reported speech.
+sum | راجعنا الوحدة 57. التالي: المدن والمساحات. | Unit 57 reviewed. Next: cities and spaces.
+words
+# Aprender toda la vida | نتعلّم طوال الحياة | Learning for life
+rule | خبر + indicativo، طلب أو شعور + subjuntivo. وفي الماضي نرجع الزمن خطوة. | A fact + indicativo, a request or feeling + subjuntivo. In the past the tense steps back.
+- nunca es tarde para aprender | لم يفت الأوان للتعلّم أبدًا | it's never too late to learn
+- aprender de los errores | يتعلم من الأخطاء | to learn from mistakes
+- hincar los codos | يدرس بجد (عامية) | to hit the books
+- con los ojos cerrados | بسهولة تامة | with one's eyes closed
+> Si quieres aprobar, tendrás que hincar los codos. | إن أردت النجاح فعليك أن تدرس بجد. | If you want to pass, you'll have to hit the books.
+> Me dijo que nunca era tarde para aprender. | قال لي إن الأوان لا يفوت أبدًا للتعلم. | He told me it was never too late to learn.
+? Laila aprendió sola a tocar el laúd: es ___. | autodidacta / polifacética / obligatoria | علّمت نفسها: autodidacta. | She taught herself: autodidacta.
+? El médico me dijo que ___ menos sal, y le hago caso. | comiera / comía / había comido | نصيحة منقولة: subjuntivo. | Reported advice: subjuntivo.
+? El ___ escolar baja cuando hay becas: menos jóvenes dejan los estudios. | abandono / acoso / alumnado | ترك الدراسة: el abandono escolar. | Leaving school: el abandono escolar.
+? Me aconsejó que ___ con un orientador. | hablara / hablaba / hablaría | aconsejar que + subjuntivo. | aconsejar que + subjuntivo.
+? «Mañana lloverá». Dijo que ___ llovería. | al día siguiente / el día anterior / ayer | mañana ← al día siguiente. | mañana → al día siguiente.
+? Desde que cambié de clase, siento que ___ mejor. | aprendo / aprenda / aprendiera | إحساس بواقع: indicativo. | Sensing a fact: indicativo.
+? La doctora Haddad ___ clases en la universidad. | imparte / desempeña / destaca | يعطي دروسًا: impartir clases. | To give classes: impartir clases.
+? ¿Me reprochas que te ___ la verdad aquel día? | dijera / digo / diré | reprochar que + subjuntivo. | reprochar que + subjuntivo.

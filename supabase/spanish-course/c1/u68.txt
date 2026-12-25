@@ -1,0 +1,212 @@
+@unit 68 | الفلسفة والحياة | Philosophy and life
+
+@words W1 | أسئلة كبيرة | The big questions
+el libre albedrío | حرية الإرادة | free will | Sin el libre albedrío no habría culpa. | لولا حرية الإرادة لما كان هناك ذنب. | Without free will there would be no guilt. | 🔀
+la paradoja | المفارقة | paradox | Es una paradoja: cuanto más tengo, menos disfruto. | إنها مفارقة: كلما ملكت أكثر استمتعت أقل. | It's a paradox: the more I have, the less I enjoy. | ♾️
+la premisa | المقدمة المنطقية | premise | Si la premisa es falsa, el resto cae. | إن كانت المقدمة خاطئة سقط الباقي. | If the premise is false, the rest collapses. | 🧱
+la esencia | الجوهر | essence | La esencia del problema es otra. | جوهر المشكلة شيء آخر. | The essence of the problem lies elsewhere. | 💧
+el aforismo | الحكمة الموجزة | aphorism | Un buen aforismo cabe en una servilleta. | الحكمة الجيدة يتسع لها منديل ورقي. | A good aphorism fits on a napkin. | 📝
+la finitud | المحدودية، أن لكل شيء نهاية | finiteness | La finitud da valor a cada instante. | معرفتنا بالنهاية تعطي كل لحظة قيمتها. | Knowing things end gives every moment its value. | ⏳
+la quietud | السكينة | stillness, quiet | La quietud de la noche invita a pensar. | سكينة الليل تدعو إلى التفكير. | The stillness of the night invites thought. | 🌙
+el escepticismo | الشكوكية، مذهب الشك | scepticism | Su escepticismo no le impide ilusionarse. | شكّه لا يمنعه من الحماس. | His scepticism doesn't stop him getting excited. | 🤨
+indagar | يتقصّى، يبحث بعمق | to inquire, to probe | La filosofía consiste en indagar sin prisa. | الفلسفة هي أن نتقصّى بلا عجلة. | Philosophy means inquiring without haste. | 🔍
+trascender | يتجاوز (حدًا أو زمنًا) | to go beyond, to transcend | Las grandes preguntas suelen trascender su época. | الأسئلة الكبرى تتجاوز عادة عصرها. | Great questions tend to transcend their time. | 🌌
+efímero | زائل، عابر | ephemeral, fleeting | El éxito es efímero; la rutina, no. | النجاح عابر، أما الروتين فلا. | Success is fleeting; routine isn't. | 🦋
+ineludible | لا مفرّ منه | inescapable | Llegó el momento ineludible de elegir. | جاءت لحظة الاختيار التي لا مفرّ منها. | The inescapable moment of choosing had come. | 🚧
+* La fama es {efímera}, pero la vergüenza dura. | الشهرة عابرة، لكن الخجل يدوم. | Fame is fleeting, but embarrassment lasts.
+* Partes de una {premisa} que nadie ha demostrado. | تنطلق من مقدمة لم يثبتها أحد. | You start from a premise nobody has proven.
+* Llevan siglos {indagando} qué es la justicia. | يتقصّون منذ قرون ما هي العدالة. | They've been inquiring into justice for centuries.
+* Su obra {trascendió} las fronteras de su país. | تجاوزت أعماله حدود بلده. | His work went beyond his country's borders.
+* Buscaba la {quietud} lejos de las pantallas. | كانت تبحث عن السكينة بعيدًا عن الشاشات. | She sought quiet away from screens.
+* La vida está llena de {paradojas}. | الحياة مليئة بالمفارقات. | Life is full of paradoxes.
+
+@lesson S1 | Discutir una idea abstracta | نناقش فكرة مجردة | Discussing an abstract idea
+intro | ما الحرية؟ هل السعادة هدف؟ نتعلّم أن نعرّف ونميّز ونعترض، بلا أن نضيع في الكلمات الكبيرة. | What is freedom? Is happiness a goal? We learn to define, distinguish and object without getting lost in big words.
+sum | صرنا نقول: ¿Qué entiendes por…? Una cosa es… y otra muy distinta… Eso no se sostiene. | We can say: ¿Qué entiendes por…? Una cosa es… y otra muy distinta… Eso no se sostiene.
+# Definir y distinguir | نعرّف ونميّز | Defining and distinguishing
+rule | entender por = يقصد بكلمة: ¿Qué entiendes por «éxito»? | entender por = to mean by a word: ¿Qué entiendes por «éxito»?
+rule | للتمييز: Una cosa es oír y otra muy distinta es escuchar. | To draw a line: Una cosa es oír y otra muy distinta es escuchar.
+rule | en la medida en que = بقدر ما: Soy libre en la medida en que elijo. | en la medida en que = to the extent that: Soy libre en la medida en que elijo.
+- ¿Qué entiendes por eso? | ماذا تقصد بذلك؟ | What do you mean by that?
+- en el fondo | في الحقيقة، في العمق | deep down, basically
+- hasta qué punto | إلى أي حد | to what extent
+- en sentido estricto | بالمعنى الدقيق | strictly speaking
+- rizar el rizo | يعقّد ما هو بسيط | to overcomplicate things
+> ¿Hasta qué punto somos responsables de lo que ignoramos? | إلى أي حد نحن مسؤولون عمّا نجهله؟ | To what extent are we responsible for what we don't know?
+> Una cosa es perdonar y otra muy distinta es olvidar. | المسامحة شيء، والنسيان شيء آخر تمامًا. | Forgiving is one thing; forgetting is quite another.
+? Antes de discutir: ¿qué entiendes ___ «felicidad»? | por / para / a | entender por = يقصد بـ. | entender por = to mean by.
+? Una cosa es saberlo y ___ muy distinta es hacerlo. | otra / otro / una otra | تعود على cosa، وبلا una: otra. | It refers to cosa, and never takes una: otra.
+? Somos libres en la medida ___ podemos elegir. | en que / que / de que | العبارة: en la medida en que. | The phrase: en la medida en que.
+? Parece egoísta, pero en el ___ solo tiene miedo. | fondo / centro / suelo | العبارة: en el fondo. | The phrase: en el fondo.
+? ¿Hasta qué ___ influye el azar en una vida? | punto / medida / límites | العبارة: hasta qué punto. | The phrase: hasta qué punto.
+? Era una pregunta sencilla: no hace falta rizar el ___. | rizo / pelo / nudo | العبارة: rizar el rizo. | The phrase: rizar el rizo.
+# Objetar con elegancia | نعترض بلباقة | Objecting gracefully
+rule | dar por sentado = يعدّه مسلّمًا به: Das por sentado que todos quieren lo mismo. | dar por sentado = to take for granted: Das por sentado que todos quieren lo mismo.
+rule | نختبر الفكرة: Llevado al extremo, ese argumento no se sostiene. | Test an idea: Llevado al extremo, ese argumento no se sostiene.
+rule | مثال افتراضي: Pongamos por caso que nadie mintiera nunca. | An imagined case: Pongamos por caso que nadie mintiera nunca.
+- dar por sentado | يعدّه أمرًا مسلّمًا به | to take for granted
+- no se sostiene | لا يصمد أمام النقد | it doesn't hold water
+- pongamos por caso | لنفترض مثلًا | let's say, for instance
+- darle la vuelta a algo | يقلب الفكرة رأسًا على عقب | to turn something around
+- caer por su propio peso | واضح بذاته | to be self-evident
+> Démosle la vuelta: ¿y si el fracaso fuera necesario? | لنقلب الفكرة: ماذا لو كان الفشل ضروريًا؟ | Let's turn it around: what if failure were necessary?
+> Das por sentado que el progreso siempre mejora la vida. | تفترض كأمر مسلّم به أن التقدم يحسّن الحياة دائمًا. | You take it for granted that progress always improves life.
+? No des por ___ que me parece bien: pregúntame. | sentado / sentada / sentar | العبارة: dar por sentado. | The phrase: dar por sentado.
+? Tu teoría es bonita, pero no se ___: hay mil ejemplos en contra. | sostiene / obtiene / contiene | لا تصمد: no se sostiene. | It doesn't hold: no se sostiene.
+? ___ por caso que un robot pudiera sufrir. ¿Tendría derechos? | Pongamos / Ponemos / Pondremos | العبارة: pongamos por caso. | The phrase: pongamos por caso.
+? Llevado al ___, ese principio nos prohibiría hasta respirar. | extremo / final / límites | العبارة: llevado al extremo. | The phrase: llevado al extremo.
+? Que todos vamos a morir cae por su propio ___. | peso / pie / paso | العبارة: caer por su propio peso. | The phrase: caer por su propio peso.
+? Hay que ___ la vuelta a la pregunta: ¿quién no es libre? | darle / darlo / hacerle | العبارة: darle la vuelta a algo. | The phrase: darle la vuelta a algo.
+
+@words W2 | الأخلاق والمعنى | Ethics and meaning
+la virtud | الفضيلة | virtue | La paciencia es una virtud poco fotogénica. | الصبر فضيلة لا تلفت الأنظار. | Patience is a virtue that doesn't photograph well. | 🌟
+la templanza | الاعتدال، ضبط النفس | temperance, self-control | Respondió al insulto con admirable templanza. | ردّ على الإهانة بضبط نفس يثير الإعجاب. | He met the insult with admirable self-control. | ⚖️
+la rectitud | الاستقامة | integrity, uprightness | Siempre actuó con rectitud, incluso a solas. | تصرّف دائمًا باستقامة حتى حين يكون وحده. | He always acted with integrity, even when alone. | 📐
+la mezquindad | الدناءة، ضيق النفس | meanness, pettiness | Negarle un saludo fue pura mezquindad. | كان رفض السلام عليه دناءة خالصة. | Refusing to greet him was sheer pettiness. | 🪙
+el altruismo | الإيثار | altruism | Donó un riñón por puro altruismo. | تبرّعت بكلية بدافع الإيثار المحض. | She donated a kidney out of pure altruism. | 💝
+la plenitud | الامتلاء، اكتمال الرضا | fulfilment, fullness | Encontró la plenitud cuidando un huerto. | وجد الرضا الكامل في العناية ببستان. | He found fulfilment tending a garden. | 🌻
+la ecuanimidad | الإنصاف واتزان النفس | even-handedness, composure | Juzga con ecuanimidad incluso a sus rivales. | يحكم بإنصاف حتى على منافسيه. | He judges even his rivals fairly. | 🧘
+obrar | يتصرف (أخلاقيًا) | to act (morally) | Prefiero obrar bien a tener razón. | أفضّل أن أتصرف بالخير على أن أكون على حق. | I'd rather do right than be right. | 🛠️
+discernir | يميّز (بين الأمور) | to discern | A veces cuesta discernir lo justo de lo legal. | يصعب أحيانًا التمييز بين العادل والقانوني. | It's sometimes hard to tell what's fair from what's legal. | 👁️
+anteponer | يقدّم شيئًا على غيره | to put before, to prioritise | Suele anteponer el deber al placer. | يقدّم عادة الواجب على المتعة. | He usually puts duty before pleasure. | 🥇
+íntegro | نزيه، مستقيم | upright, of integrity | Era un juez íntegro y discreto. | كان قاضيًا نزيهًا ومتحفظًا. | He was an upright, discreet judge. | 🧑‍⚖️
+predicar con el ejemplo | يكون قدوة بأفعاله | to practise what you preach | Los padres deben predicar con el ejemplo. | على الآباء أن يكونوا قدوة بأفعالهم. | Parents should practise what they preach. | 👣
+* {Antepuso} la amistad a su propio interés. | قدّمت الصداقة على مصلحتها. | She put friendship before her own interest.
+* {Obró} con prudencia y nadie salió perjudicado. | تصرّف بحكمة ولم يتضرر أحد. | He acted prudently and nobody was harmed.
+* Ella {predica} con el ejemplo: siempre recicla. | هي قدوة بأفعالها: تعيد التدوير دائمًا. | She practises what she preaches: she always recycles.
+* Nadie puso en duda la {rectitud} de aquel juez. | لم يشكّك أحد في استقامة ذلك القاضي. | Nobody questioned that judge's integrity.
+* La generosidad es una de sus {virtudes}. | الكرم من فضائله. | Generosity is one of his virtues.
+* Son personas {íntegras}, incapaces de engañar. | إنهم أناس نزيهون لا يستطيعون الخداع. | They're upright people, incapable of deceit.
+
+@lesson G1 | El orden de las palabras | ترتيب الكلمات | Word order
+intro | ترتيب الكلمات حرّ في الإسبانية، لكنه ليس بلا معنى: المعروف أولًا، والجديد في الآخر. | Spanish word order is free, but never meaningless: what's known goes first, what's new goes last.
+sum | الجديد في آخر الجملة: Ha llamado Omar. والمفعول المقدَّم يكرَّر بضمير: Ese libro lo leí. | What's new comes last: Ha llamado Omar. A fronted object is repeated by a pronoun: Ese libro lo leí.
+# Lo nuevo, al final | الجديد في الآخر | What's new goes last
+rule | ¿Quién ha llamado? – Ha llamado Omar. الجواب في آخر الجملة. | ¿Quién ha llamado? – Ha llamado Omar. The answer sits at the end.
+rule | مع أفعال الظهور والحدوث يأتي الفاعل غالبًا بعدها: Ha llegado una carta. | With verbs of appearing and happening the subject usually follows: Ha llegado una carta.
+rule | في الجملة الموصولة يتأخر الفاعل كثيرًا: el libro que escribió mi abuelo. | In relative clauses the subject often comes last: el libro que escribió mi abuelo.
+- Faltan dos sillas. | ينقص كرسيان. | Two chairs are missing.
+- Me preocupa el futuro. | المستقبل يقلقني. | The future worries me.
+- Lo ha dicho Nora. | نورا هي التي قالته. | It was Nora who said it.
+- Se ha ido la luz. | انقطعت الكهرباء. | The power's gone out.
+> – ¿Quién paga hoy? – Pago yo. | – من يدفع اليوم؟ – أنا أدفع. | – Who's paying today? – I am.
+> De pronto apareció un niño con una linterna. | فجأة ظهر طفل يحمل مصباحًا. | Suddenly a child appeared with a torch.
+? – ¿Quién ha roto el jarrón? – ___. | Lo ha roto el gato / El gato ha roto / Ha roto el gato | الضمير lo للمزهرية، والجديد (el gato) في الآخر. | lo stands for the vase; the new information (el gato) goes last.
+? – ¿Quién llama? – ___, tu primo Zaid. | Soy yo / Es yo / Soy mí | الجواب الطبيعي: Soy yo. | The natural answer: Soy yo.
+? Es la casa que ___ con sus propias manos. | construyó mi abuelo / construyó a mi abuelo / construyó por mi abuelo | في الموصولة: الفعل ثم الفاعل. | In a relative clause: verb, then subject.
+? No podemos empezar: ___ tres invitados. | faltan / falta / faltamos | الفاعل المتأخر جمع: faltan. | The subject after the verb is plural: faltan.
+? – ¿Qué ha pasado? – ___ un accidente en la esquina. | Ha habido / Han habido / Ha hecho | haber بمعنى «حدث» مفرد دائمًا. | haber = there has been, always singular.
+? A mi abuela le ___ las conversaciones largas. | encantaban / encantaba / encantabas | الفاعل conversaciones بعد الفعل: جمع. | The subject conversaciones follows the verb: plural.
+# Poner algo delante | نقدّم ما نتكلم عنه | Moving something to the front
+rule | مفعول معرّف مقدَّم + ضمير: Esa pregunta ya la contestó Kant. | A definite object at the front + pronoun: Esa pregunta ya la contestó Kant.
+rule | مع a: A tu hermano no lo entiendo. A ellos les da igual. | With a: A tu hermano no lo entiendo. A ellos les da igual.
+rule | نفي مقدَّم بلا no: Nada me dijo. Nunca lo sabremos. | A negative word at the front drops no: Nada me dijo. Nunca lo sabremos.
+rule | للتركيز بلا ضمير: Eso digo yo. Mucho pides tú. | For emphasis, no pronoun: Eso digo yo. Mucho pides tú.
+- El pan lo compro yo. | الخبز أشتريه أنا. | I'll buy the bread.
+- De política no hablo. | السياسة لا أتكلم فيها. | Politics I don't discuss.
+- Poco me importa. | قلّما يهمني ذلك. | Little do I care.
+- Ni siquiera me saludó. | حتى إنه لم يسلّم عليّ. | He didn't even greet me.
+> La felicidad no la busco: a veces me encuentra ella a mí. | السعادة لا أبحث عنها، بل هي التي تجدني أحيانًا. | Happiness I don't look for: sometimes it finds me.
+> A los estoicos les preocupaba sobre todo la vida diaria. | كان الرواقيون يهتمون خاصة بالحياة اليومية. | What concerned the Stoics above all was daily life.
+? Esa película ya ___ hemos visto tres veces. | la / le / se | المفعول المقدَّم يكرَّر: la. | The fronted object is repeated: la.
+? A mis padres no ___ gusta que llegue tarde. | les / le / los | a mis padres = les. | a mis padres = les.
+? Nadie ___ avisado del cambio: estamos todos sorprendidos. | nos ha / no nos ha / nos han | نفي مقدَّم بلا no، والفعل مفرد. | A negative first means no «no», and the verb is singular.
+? Los platos ___ friego yo; tú descansa. | los / les / lo | platos مذكر جمع: los. | platos is masculine plural: los.
+? ___ filosofía entiendo poco, pero me encanta escuchar. | De / A / La | entender de algo: يتقدّم الحرف معه. | entender de algo: the preposition moves with it.
+? A Rana ___ vi ayer en la biblioteca. | la / se / lo | رنا مفعول مباشر مؤنث: la. | Rana is a feminine direct object: la.
+
+@lesson G2 | De haberlo sabido | لو كنت أعلم | Had I known
+intro | الشرط لا يحتاج دائمًا إلى si. هناك طرق أقصر وأبلغ، وأخرى نسمعها كل يوم. | A condition doesn't always need si. There are shorter, more elegant ways, and others you hear every day.
+sum | De haberlo sabido = si lo hubiera sabido. Si lo llego a saber… عامية. De no ser por ti… Yo que tú… | De haberlo sabido = si lo hubiera sabido. Si lo llego a saber… (spoken). De no ser por ti… Yo que tú…
+# Condiciones sin si | شرط بلا si | Conditions without si
+rule | de haber + participio = si hubiera: De haberlo sabido، no habría venido. | de haber + participle = si hubiera: De haberlo sabido, no habría venido.
+rule | de + infinitivo للحاضر والمستقبل: De seguir así، suspenderás. | de + infinitive for present and future: De seguir así, suspenderás.
+rule | de no ser por = لولا: De no ser por ella, me habría rendido. | de no ser por = if it weren't for: De no ser por ella, me habría rendido.
+- De no ser por ti… | لولاك... | If it weren't for you…
+- De seguir lloviendo… | إن استمر المطر... | If it keeps raining…
+- De ser cierto… | إن صحّ ذلك... | If it's true…
+- en su lugar | لو كنت مكانه | in his place
+- Yo que tú… | لو كنت مكانك... | If I were you…
+> De haber nacido en otro siglo, ¿pensarías lo mismo? | لو وُلدت في قرن آخر، هل كنت ستفكر بالطريقة نفسها؟ | Had you been born in another century, would you think the same?
+> De no ser por el azar, nunca nos habríamos conocido. | لولا المصادفة لما تعارفنا أبدًا. | Had it not been for chance, we'd never have met.
+? De ___ sabido, te habría esperado. | haberlo / habiéndolo / hubiera | de + haber + participio، والضمير بعد haber. | de + haber + participle, with the pronoun attached.
+? De no ser ___ mi maestra, hoy no escribiría. | por / de / para | العبارة: de no ser por. | The phrase: de no ser por.
+? De ___ cierto lo que dice, tendremos que cambiarlo todo. | ser / siendo / sea | de + infinitivo. | de + infinitive.
+? Yo ___ tú, no firmaría sin leerlo dos veces. | que / como / de | لو كنت مكانك: yo que tú. | If I were you: yo que tú.
+? De haber estudiado, ___ el examen. | habrías aprobado / has aprobado / apruebes | نتيجة لم تقع: condicional compuesto. | An unreal result: conditional perfect.
+? «De seguir así, enfermará» equivale a «Si ___ así, enfermará». | sigue / siguiera / seguirá | شرط ممكن: si + presente. | An open condition: si + present.
+# Condiciones mezcladas | شروط مختلطة | Mixed conditions
+rule | سبب ماضٍ ونتيجة الآن: Si hubiera elegido Medicina، ahora sería médica. | Past cause, present result: Si hubiera elegido Medicina, ahora sería médica.
+rule | سبب دائم ونتيجة ماضية: Si fuera cobarde، no lo habría dicho. | Permanent cause, past result: Si fuera cobarde, no lo habría dicho.
+rule | في الكلام: Si lo llego a saber، no vengo = لو عرفت لما جئت. | In speech: Si lo llego a saber, no vengo = had I known, I wouldn't have come.
+rule | بعد por si يأتي indicativo: Llévate el paraguas por si llueve. | por si (acaso) + indicative: Llévate el paraguas por si llueve.
+- Si lo llego a saber… | لو كنت أعلم... (عامية) | If I'd known… (spoken)
+- por si las moscas | تحسّبًا لأي طارئ (عامية) | just in case (informal)
+- si no llega a ser por él | لولاه (عامية) | if it hadn't been for him
+- en el peor de los casos | في أسوأ الأحوال | in the worst case
+> Si no hubiera perdido aquel tren, hoy viviría en otro país. | لو لم يفتني ذلك القطار لكنت أعيش اليوم في بلد آخر. | If I hadn't missed that train, I'd be living in another country today.
+> Si llegas a venir un minuto antes, lo ves con tus propios ojos. | لو جئت قبل دقيقة لرأيته بعينيك. | If you'd come a minute earlier, you'd have seen it for yourself.
+? Si no me hubieras ayudado entonces, hoy no ___ aquí. | estaría / habré estado / estuve | نتيجة الآن: condicional simple. | A result now: simple conditional.
+? Si ___ más ambicioso, ya habría cambiado de empresa. | fuera / sea / sería | صفة دائمة غير واقعة: fuera. | A trait he doesn't have: fuera.
+? Si lo ___ a saber, me quedo en casa. | llego / llegue / llegaría | صيغة عامية: si llego a + infinitivo. | A spoken pattern: si llego a + infinitive.
+? Coge las llaves por si no ___ nadie en casa. | hay / haber / habiendo | por si + indicativo. | por si + indicative.
+? Llévate un jersey, por si las ___. | moscas / mosquitos / abejas | العبارة: por si las moscas. | The phrase: por si las moscas.
+? Si Omar no ___ tan testarudo, ayer habría pedido perdón. | fuera / hubiera / sería | tan testarudo صفة دائمة: fuera. | A permanent trait: fuera.
+
+@lesson R1 | El relojero que vendía minutos | الساعاتي الذي كان يبيع الدقائق | The watchmaker who sold minutes
+intro | حكاية فلسفية قصيرة: ساعاتي يعرض بضاعة غريبة، وزبون متعجّل يظن أنه وجد صفقة العمر. | A short philosophical fable: a watchmaker offers strange goods, and a customer in a hurry thinks he's found a bargain.
+sum | قرأنا حكاية رمزية، وفسّرنا نهايتها، ولاحظنا كيف يؤخّر الكاتب المعلومة المهمة. | We read a fable, interpreted its ending, and saw how the writer holds back the key information.
+# En la tienda de don Anselmo | في دكان دون أنسيلمو | In Don Anselmo's shop
+rule | الحكاية لا تشرح مغزاها. ابحث عنه في جواب الساعاتي الأخير. | A fable doesn't explain its moral. Look for it in the watchmaker's last answer.
+- el escaparate | واجهة المحل | the shop window
+- un letrero | لافتة، يافطة | a sign
+- regatear | يساوم | to haggle
+- un frasco | قارورة صغيرة | a small jar
+> En el escaparate de don Anselmo colgaba un letrero: «Se venden minutos». | في واجهة دون أنسيلمو عُلّقت لافتة: «دقائق للبيع». | In Don Anselmo's window hung a sign: “Minutes for sale.”
+> Entró un hombre con prisa, de esos que miran el reloj antes que la cara. | دخل رجل مستعجل، من أولئك الذين ينظرون إلى الساعة قبل الوجه. | In came a man in a hurry, the kind who looks at the clock before the face.
+> «Póngame sesenta», dijo. Y empezó a regatear, porque regatear era lo suyo. | قال: «أعطني ستين». وراح يساوم، فالمساومة هوايته. | “I'll take sixty,” he said. And he began to haggle, for haggling was his thing.
+> Discutieron el precio largo rato. Anselmo, encantado; el otro, sin sentarse. | تجادلا في السعر وقتًا طويلًا: أنسيلمو مسرور، والآخر لم يجلس. | They argued over the price at length: Anselmo delighted, the other man still standing.
+> Al fin, el cliente pagó, abrió el frasco y lo encontró vacío. | أخيرًا دفع الزبون وفتح القارورة فوجدها فارغة. | At last the customer paid, opened the jar and found it empty.
+> «¿Y mis minutos?». «Acaba usted de gastarlos», contestó el relojero. | «وأين دقائقي؟» فأجاب الساعاتي: «لقد أنفقتها للتو». | “Where are my minutes?” “You've just spent them,” the watchmaker replied.
+? El cliente es un hombre ___. | impaciente / distraído / pobre | ينظر إلى الساعة قبل الوجه. | He looks at the clock before the face.
+? «Regatear era lo suyo» significa que ___. | se le daba bien y le gustaba / era su oficio / le daba vergüenza | lo suyo = ما يحبه ويتقنه. | lo suyo = what he's good at and enjoys.
+? Durante la discusión, Anselmo ___. | disfruta / se enfada / se aburre | النص يقول: encantado. | The text says: encantado.
+? El frasco está vacío porque los minutos ___. | se fueron en regatear / eran falsos / los robó alguien | أنفقها وهو يساوم. | He spent them haggling.
+? La moraleja podría ser: ___. | el tiempo se pierde queriendo ganarlo / nunca compres relojes / lo barato sale caro | ضاع وقته وهو يحاول أن يربح وقتًا. | He lost time while trying to gain it.
+? «De esos que miran el reloj antes que la cara» describe a quien ___. | valora más la prisa que a la gente / colecciona relojes / no ve bien de cerca | الوقت عنده قبل الناس. | Time matters to him more than people.
+# Contar con economía | نروي بأقل الكلمات | Telling it briefly
+rule | حذف الفعل: Anselmo، encantado; el otro، sin sentarse. | Dropping the verb: Anselmo, encantado; el otro, sin sentarse.
+rule | de esos que + فعل جمع: Es de esos que nunca dudan. | de esos que + plural verb: Es de esos que nunca dudan.
+rule | acabar de + infinitivo = للتو: Acaba usted de gastarlos. | acabar de + infinitive = to have just: Acaba usted de gastarlos.
+- lo mío es escuchar | ما أحسنه هو الإصغاء | listening is my thing
+- largo rato | وقتًا طويلًا | for a long while
+- de esos que nunca dudan | من أولئك الذين لا يشكّون أبدًا | the kind who never doubt
+- sin mediar palabra | دون أن ينطق بكلمة | without a word
+> Lo suyo no son los números: lo suyo es la gente. | الأرقام ليست ميدانه، بل الناس. | Numbers aren't her thing: people are.
+> Pagó sin mediar palabra y salió a la calle. | دفع دون أن ينطق بكلمة وخرج إلى الشارع. | He paid without a word and went out into the street.
+? Es de esos que ___ antes de saludar. | preguntan / pregunta / preguntar | الفعل يتبع esos: جمع. | The verb agrees with esos: plural.
+? ___ mío es la cocina, no la filosofía. | Lo / El / La | ما أحسنه: lo mío. | What I'm good at: lo mío.
+? No tengo hambre: acabo ___ comer. | de / por / a | للتو: acabar de. | To have just: acabar de.
+? Se marchó sin ___ palabra. | mediar / medir / mediando | العبارة: sin mediar palabra. | The phrase: sin mediar palabra.
+? Hablaron ___ rato, hasta que se hizo de noche. | largo / larga / mucho de | rato مذكر: largo rato. | rato is masculine: largo rato.
+
+@lesson Q1 | Repaso: unidad 68 | مراجعة الوحدة 68 | Review: unit 68
+intro | مراجعة كلمات الفلسفة والأخلاق، وترتيب الجملة، والشرط بلا si. | Review of words for philosophy and ethics, word order, and conditions without si.
+sum | راجعنا الوحدة 68. التالي: العلم والشك، ودرجات اليقين. | Unit 68 reviewed. Next: science and doubt, and degrees of certainty.
+words
+# Pensar en español | نفكّر بالإسبانية | Thinking in Spanish
+rule | الجديد في الآخر: Pago yo. والمقدَّم يكرَّر: El café lo pago yo. والشرط: de haberlo sabido. | New goes last: Pago yo. Fronted is repeated: El café lo pago yo. Condition: de haberlo sabido.
+- dar que pensar | يدعو إلى التفكير | to give food for thought
+- sentar cabeza | يستقر ويتعقّل | to settle down
+- al fin y al cabo | في نهاية المطاف | after all
+- consultarlo con la almohada | يؤجل القرار إلى الصباح | to sleep on it
+> No decidas ahora: consúltalo con la almohada. | لا تقرر الآن: نم على الأمر ثم قرر. | Don't decide now: sleep on it.
+> Su último libro da que pensar. | كتابه الأخير يدعو إلى التفكير. | His latest book gives food for thought.
+? Si la ___ es falsa, la conclusión no vale nada. | premisa / plenitud / finitud | المقدمة المنطقية: la premisa. | The starting point of an argument: la premisa.
+? Un político debería ___ el bien común a su interés. | anteponer / discernir / trascender | يقدّم على غيره: anteponer. | To put before: anteponer.
+? A los niños ___ aburren los discursos. | les / le / se | a los niños = les. | a los niños = les.
+? De ___ llegado antes, habríamos encontrado sitio. | haber / habido / hubiera | de haber + participio. | de haber + participle.
+? Los billetes ___ compré yo la semana pasada. | los / les / se | المفعول المقدَّم يكرَّر: los. | The fronted object is repeated: los.
+? Si hubiéramos ahorrado, ahora ___ tranquilos. | estaríamos / hemos estado / estuvimos | سبب ماضٍ ونتيجة الآن. | Past cause, present result.
+? Das por ___ que todos piensan como tú. | sentado / sentida / asentado | العبارة: dar por sentado. | The phrase: dar por sentado.
+? Al fin y al ___, nadie nos obligó a venir. | cabo / final / fondo | العبارة: al fin y al cabo. | The phrase: al fin y al cabo.

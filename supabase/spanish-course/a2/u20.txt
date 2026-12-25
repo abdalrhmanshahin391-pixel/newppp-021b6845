@@ -1,0 +1,215 @@
+@unit 20 | الأعياد والأقارب | Feasts and relatives
+
+@words W1 | الأقارب ومحطات الحياة | Relatives and life events
+el pariente | القريب (من العائلة) | relative | Omar es un pariente de mi madre. | عمر قريب لأمي. | Omar is a relative of my mother's. | 👪
+el sobrino | ابن الأخ أو الأخت | nephew | Mi sobrino tiene dos años. | ابن أخي عمره سنتان. | My nephew is two years old. | 👦
+el nieto | الحفيد | grandson | Su nieto estudia en Madrid. | حفيدها يدرس في مدريد. | Her grandson studies in Madrid. | 👨‍🎓
+el suegro | والد الزوج أو الزوجة، الحمو | father-in-law | Mi suegro cocina muy bien. | حمويَ يطبخ جيدًا جدًا. | My father-in-law cooks very well. | 👴
+la cuñada | أخت الزوج أو الزوجة، زوجة الأخ | sister-in-law | Mi cuñada se llama Rana. | زوجة أخي اسمها رنا. | My sister-in-law's name is Rana. | 👩
+el gemelo | التوأم | twin | Leo tiene un hermano gemelo. | لليو أخ توأم. | Leo has a twin brother. | 👬
+el bebé | الرضيع | baby | El bebé duerme mucho. | الرضيع ينام كثيرًا. | The baby sleeps a lot. | 👶
+la boda | العرس، حفل الزفاف | wedding | La boda es el sábado. | العرس يوم السبت. | The wedding is on Saturday. | 💒
+el nacimiento | الولادة، الميلاد | birth | Hoy celebramos el nacimiento de Sara. | نحتفل اليوم بولادة سارة. | Today we're celebrating Sara's birth. | 🎀
+nacer | يُولَد | to be born | El bebé va a nacer en mayo. | سيولد الطفل في أيار. | The baby is going to be born in May. | 🐣
+casarse | يتزوّج | to get married | Mi hermano quiere casarse en verano. | يريد أخي أن يتزوّج في الصيف. | My brother wants to get married in summer. | 💍
+jubilarse | يتقاعد | to retire | Mi padre va a jubilarse pronto. | سيتقاعد أبي قريبًا. | My father is going to retire soon. | 🪑
+* Mis {sobrinos} juegan en el jardín. | يلعب أولاد أخي في الحديقة. | My nephews are playing in the garden.
+* Mi hermana y su marido se {casaron} en junio. | تزوّجت أختي وزوجها في حزيران. | My sister and her husband got married in June.
+* Yo {nací} en Amán en 2001. | وُلدتُ في عمّان عام 2001. | I was born in Amman in 2001.
+* Todos nuestros {parientes} vienen a la fiesta. | يأتي كل أقاربنا إلى الحفلة. | All our relatives are coming to the party.
+* Mi abuelo se {jubiló} el año pasado. | تقاعد جدّي السنة الماضية. | My grandfather retired last year.
+* Marta tiene dos {nietos} y una nieta. | لمارتا حفيدان وحفيدة. | Marta has two grandsons and a granddaughter.
+
+@lesson S1 | ¡Felicidades! | مبروك! | Congratulations!
+intro | نهنّئ ونتمنى ونقدّم هدية ونشكر: كلمات نحتاجها في كل مناسبة. | We congratulate, wish people well, give a present and say thank you: words for every occasion.
+sum | ¡Felicidades! ¡Feliz cumpleaños! Toma, es para ti. – ¡Muchas gracias, no hacía falta! | ¡Felicidades! ¡Feliz cumpleaños! Toma, es para ti. – ¡Muchas gracias, no hacía falta!
+# Felicitar y desear | نهنّئ ونتمنى | Congratulating and wishing
+rule | في عيد الميلاد: ¡Felicidades! أو ¡Feliz cumpleaños! وفي أول السنة: ¡Feliz Año Nuevo! | On a birthday: ¡Felicidades! or ¡Feliz cumpleaños! At New Year: ¡Feliz Año Nuevo!
+rule | للنجاح أو العرس أو المولود: ¡Enhorabuena! وفي أمريكا يقولون أيضًا: ¡Felicitaciones! | For a success, a wedding or a baby: ¡Enhorabuena! In America people also say: ¡Felicitaciones!
+rule | قبل الامتحان: ¡Mucha suerte! وللمواساة: Lo siento mucho. | Before an exam: ¡Mucha suerte! To comfort someone: Lo siento mucho.
+- ¡Enhorabuena! | مبروك! | Congratulations!
+- ¡Mucha suerte! | حظًا سعيدًا! | Good luck!
+- ¡Feliz Eid! | عيد سعيد! | Happy Eid!
+- ¡Buen viaje! | رحلة سعيدة! | Have a good trip!
+- Lo siento mucho. | أنا آسف جدًا (للمواساة). | I'm very sorry.
+> ¿Has aprobado el examen? ¡Enhorabuena, Nora! | هل نجحت في الامتحان؟ مبروك يا نورا! | Have you passed the exam? Congratulations, Nora!
+> ¡Feliz cumpleaños, abuela! Hoy cumples ochenta años. | عيد ميلاد سعيد يا جدتي! اليوم تبلغين الثمانين. | Happy birthday, Grandma! You turn eighty today.
+? Es el uno de enero: ¡Feliz ___ Nuevo! | Año / Cumpleaños / Viaje | العبارة: Feliz Año Nuevo. | The phrase: Feliz Año Nuevo.
+? Mañana tengo un examen. – ¡Mucha ___! | suerte / boda / nada | قبل الامتحان: ¡Mucha suerte! | Before an exam: ¡Mucha suerte!
+? ¿Te has casado? ¡___! Estoy muy contento. | Enhorabuena / Lo siento mucho / Mucha suerte mañana | نهنّئ على الزواج: ¡Enhorabuena! | We congratulate on a wedding: ¡Enhorabuena!
+? Mi abuelo está en el hospital. – Lo ___ mucho. | siento / gusto / deseo | للمواساة: Lo siento mucho. | To comfort: Lo siento mucho.
+? Hoy cumples veinte años: ¡___ cumpleaños! | Feliz / Felices / Buenas | العبارة: Feliz cumpleaños. | The phrase: Feliz cumpleaños.
+? ¿Sales ahora para Málaga? ¡Buen ___! | viaje / suerte / tarde | viaje مذكر: Buen viaje. | viaje is masculine: Buen viaje.
+# Dar un regalo | نقدّم هدية | Giving a present
+rule | عند تقديم الهدية: Toma، es para ti. ومع usted: Tome، es para usted. | When giving a present: Toma, es para ti. With usted: Tome, es para usted.
+rule | نشكر بلطف: ¡Qué bonito! ¡No hacía falta! والرد: De nada. | Kind thanks: ¡Qué bonito! ¡No hacía falta! The answer: De nada.
+rule | بعد gracias نقول por: Gracias por el regalo. | After gracias comes por: Gracias por el regalo.
+- Toma, es para ti. | خذ، هذه لك. | Here, it's for you.
+- ¡No hacía falta! | لم يكن هناك داعٍ! | You shouldn't have!
+- ¡Ábrelo! | افتحه! | Open it!
+- Me encanta. | يعجبني كثيرًا. | I love it.
+- Gracias por todo. | شكرًا على كل شيء. | Thanks for everything.
+> Toma, Rana, es para ti. ¡Ábrelo ahora! | خذي يا رنا، هذه لك. افتحيها الآن! | Here, Rana, it's for you. Open it now!
+> ¡Qué pulsera más bonita! Gracias por el regalo. | يا له من سوار جميل! شكرًا على الهدية. | What a pretty bracelet! Thank you for the present.
+? Toma, Leo, es ___ ti. | para / por / de | هدية لك: para ti. | A present for you: para ti.
+? Muchas gracias ___ las flores. | por / para / a | بعد gracias: por. | After gracias: por.
+? ¿Un regalo para mí? ¡No hacía ___! | falta / suerte / nada | العبارة: No hacía falta. | The phrase: No hacía falta.
+? Señora Ruiz, este regalo es para ___. | usted / tú / su | نخاطبها بـ usted. | We address her with usted.
+? ¡Qué bufanda más ___! | bonita / bonito / bonitas | la bufanda مؤنث: bonita. | la bufanda is feminine: bonita.
+? Toma, Leo, tu regalo. ¡___ ahora mismo! | Ábrelo / Ábrela / Te abre | الأمر، والضمير بعد الفعل: ábrelo. | A command, with the pronoun after it: ábrelo.
+
+@words W2 | الأعياد والتقاليد | Feasts and traditions
+la tradición | التقليد، العادة المتوارثة | tradition | Es una tradición muy antigua. | إنه تقليد قديم جدًا. | It's a very old tradition. | 🏺
+el día festivo | يوم العطلة الرسمية | public holiday | Mañana es día festivo en Jordania. | غدًا عطلة رسمية في الأردن. | Tomorrow is a public holiday in Jordan. | 📅
+la Nochevieja | ليلة رأس السنة | New Year's Eve | En Nochevieja cenamos en familia. | في ليلة رأس السنة نتعشى مع العائلة. | On New Year's Eve we have dinner as a family. | 🎆
+los fuegos artificiales | الألعاب النارية | fireworks | Vemos los fuegos artificiales desde casa. | نشاهد الألعاب النارية من البيت. | We watch the fireworks from home. | 🎇
+el desfile | الموكب، الاستعراض | parade | El desfile empieza a las seis. | يبدأ الموكب في السادسة. | The parade starts at six. | 🥁
+el disfraz | الزي التنكري | costume, fancy dress | Lleva un disfraz de león. | يلبس زيًا تنكريًا على شكل أسد. | He's wearing a lion costume. | 🎭
+el farol | الفانوس | lantern | Ponemos un farol en la ventana. | نضع فانوسًا في الشباك. | We put a lantern in the window. | 🏮
+el ayuno | الصيام | fast, fasting | El ayuno termina con dátiles y agua. | ينتهي الصيام بالتمر والماء. | The fast ends with dates and water. | 🌙
+adornar | يزيّن | to decorate | Vamos a adornar la casa. | سنزيّن البيت. | We're going to decorate the house. | ✨
+felicitar | يهنّئ | to congratulate | Quiero felicitar a tu hermana. | أريد أن أهنّئ أختك. | I want to congratulate your sister. | 🎉
+abrazar | يعانق | to hug | Voy a abrazar a mis abuelos. | سأعانق جدّي وجدتي. | I'm going to hug my grandparents. | 🤗
+reunirse | يجتمع | to get together | La familia quiere reunirse en diciembre. | تريد العائلة أن تجتمع في كانون الأول. | The family wants to get together in December. | 🍽️
+* En el Eid toda la familia se {reúne}. | في العيد تجتمع العائلة كلها. | At Eid the whole family gets together.
+* En {Nochevieja}, los españoles comen doce uvas. | في ليلة رأس السنة يأكل الإسبان اثنتي عشرة حبة عنب. | On New Year's Eve, Spaniards eat twelve grapes.
+* Los niños han {adornado} la clase. | زيّن الأولاد الصف. | The children have decorated the classroom.
+* Las calles están llenas de {faroles}. | الشوارع مليئة بالفوانيس. | The streets are full of lanterns.
+* Mi abuela me {abrazó} en el aeropuerto. | عانقتني جدتي في المطار. | My grandmother hugged me at the airport.
+* Los niños llevan {disfraces} en Carnaval. | يلبس الأولاد أزياء تنكرية في الكرنفال. | Children wear costumes at Carnival.
+
+@lesson G1 | Le, les | الضميران le وles | The pronouns le and les
+intro | عرفنا le في Le gusta. نستعمله أيضًا مع كل فعل فيه «أعطيه، أكتب لها»: من يستلم الشيء أو الكلام. | We know le from Le gusta. We also use it with “I give him, I write to her”: the person who gets the thing or the words.
+sum | شخص واحد: le doy. أكثر من شخص: les doy. ونقول أيضًا: Le doy el libro a Marta. | One person: le doy. Several people: les doy. We also say: Le doy el libro a Marta.
+# Le doy, les escribo | أعطيه، أكتب لهم | I give him, I write to them
+rule | le = له، لها، لحضرتك. les = لهم، لهنّ، لحضراتكم. لا فرق بين المذكر والمؤنث. | le = to him, to her, to you (usted). les = to them, to you (ustedes). No masculine or feminine.
+rule | قبل الفعل المصرّف: Le doy un regalo. وفي الماضي: Le he dado un regalo. | Before the conjugated verb: Le doy un regalo. In the past: Le he dado un regalo.
+rule | بعد المصدر والأمر وملتصقًا بهما: Quiero darle un regalo. Dale un beso. | After an infinitive or a command, joined to it: Quiero darle un regalo. Dale un beso.
+- Le doy un regalo. | أعطيه هدية. / أعطيها هدية. | I give him / her a present.
+- Les escribo un correo. | أكتب لهم بريدًا. | I write them an email.
+- ¿Le traigo un té? | هل أحضر لحضرتك شايًا؟ | Shall I bring you a tea? (usted)
+- Voy a decirles la verdad. | سأقول لهم الحقيقة. | I'm going to tell them the truth.
+- Dale las gracias. | اشكره. / اشكرها. | Thank him / her.
+> Es el cumpleaños de Rana. Le doy un libro y una tarjeta. | اليوم عيد ميلاد رنا. أعطيها كتابًا وبطاقة. | It's Rana's birthday. I give her a book and a card.
+> Mis primos viven lejos, pero les escribo cada semana. | أولاد عمي يعيشون بعيدًا لكنني أكتب لهم كل أسبوع. | My cousins live far away, but I write to them every week.
+? Es el cumpleaños de mi suegra. ___ doy unas flores. | Le / Les / La | شخص واحد يستلم: le. | One person receives: le.
+? Mis sobrinos están contentos: ___ he comprado unos disfraces. | les / le / los | أكثر من شخص: les. | Several people: les.
+? Señor Ruiz, ¿___ traigo un café? | le / lo / les | مع usted: le. | With usted: le.
+? Mi tía está sola. Voy a ___ una carta. | escribirle / escribirles / le escribir | بعد المصدر وملتصقًا به: escribirle. | After the infinitive, joined to it: escribirle.
+? A mis abuelos ___ encantan los fuegos artificiales. | les / le / los | a mis abuelos: les. | a mis abuelos: les.
+? Hoy es el cumpleaños de Marta: ¡___ un abrazo! | dale / dales / le da | أمر + شخص واحد: dale. | A command + one person: dale.
+# ¿Lo o le? | lo أم le؟ | lo or le?
+rule | الشيء الذي نعطيه: lo، la، los، las. والشخص الذي يستلم: le، les. | The thing we give: lo, la, los, las. The person who gets it: le, les.
+rule | ¿La carta? La escribí ayer. لكن: Le escribí una carta a Sara. | ¿La carta? La escribí ayer. But: Le escribí una carta a Sara.
+rule | نكرّر الشخص مع a حتى مع وجود le: Le doy el libro a Marta. هذا عادي جدًا. | We repeat the person with a, even with le: Le doy el libro a Marta. This is quite normal.
+- Compro las velas. Las compro. | أشتري الشموع. أشتريها. | I buy the candles. I buy them.
+- Le compro velas a mi tía. | أشتري شموعًا لعمتي. | I buy candles for my aunt.
+- ¿El pan? Lo tengo aquí. | الخبز؟ هو عندي هنا. | The bread? I have it here.
+- Les digo la verdad. | أقول لهم الحقيقة. | I tell them the truth.
+> Le he enseñado las fotos de la boda a mi abuela. | أريت جدتي صور العرس. | I've shown my grandmother the wedding photos.
+> ¿Los regalos? Los he dejado en el salón. | الهدايا؟ تركتها في غرفة الجلوس. | The presents? I've left them in the living room.
+? ¿La carta? ___ escribí ayer por la noche. | La / Le / Lo | الشيء نفسه، مؤنث: la. | The thing itself, feminine: la.
+? Ayer ___ escribí una carta a mi suegra. | le / la / les | الشخص الذي يستلم: le. | The person who gets it: le.
+? ¿Los regalos? ___ tengo en el coche. | Los / Les / Le | الأشياء، جمع مذكر: los. | The things, masculine plural: los.
+? ___ he dado las gracias a los invitados. | Les / Los / Las | a los invitados: les. | a los invitados: les.
+? ¿Las velas? ___ he puesto en la mesa. | Las / Les / Los | الأشياء، جمع مؤنث: las. | The things, feminine plural: las.
+? Siempre ___ digo la verdad a mi hermana. | le / la / lo | a mi hermana تستلم الكلام: le. | a mi hermana gets the words: le.
+
+@lesson G2 | El futuro simple | المستقبل البسيط | The simple future
+intro | مستقبل بكلمة واحدة: hablaré (سأتكلم). نستعمله للوعود والتوقعات والخطط البعيدة. | A one-word future: hablaré (I will speak). We use it for promises, predictions and distant plans.
+sum | المصدر + -é، -ás، -á، -emos، -éis، -án. والشواذ: tendré، haré، vendré، podré، saldré، diré. | Infinitive + -é, -ás, -á, -emos, -éis, -án. Irregular: tendré, haré, vendré, podré, saldré, diré.
+# Hablaré, comeré, viviré | سأتكلم، سآكل، سأعيش | I will speak, eat, live
+rule | المصدر كاملًا + النهاية، ونهايات واحدة لكل الأفعال: hablar ← hablaré. | The whole infinitive + the ending, the same for all verbs: hablar → hablaré.
+rule | النهايات: -é، -ás، -á، -emos، -éis، -án. النبرة على الكل إلا -emos. | The endings: -é, -ás, -á, -emos, -éis, -án. All have an accent except -emos.
+rule | voy a comer خطة قريبة، وcomeré وعد أو توقّع: Te ayudaré. | voy a comer is a near plan, comeré a promise or prediction: Te ayudaré.
+- yo hablaré | سأتكلم | I will speak
+- tú comerás | ستأكل | you will eat
+- ella vivirá | ستعيش | she will live
+- nosotros celebraremos | سنحتفل | we will celebrate
+- vosotros abriréis | ستفتحون | you all will open
+- ellos llegarán | سيصلون | they will arrive
+> Te ayudaré con la fiesta, te lo prometo. | سأساعدك في الحفلة، أعدك بذلك. | I'll help you with the party, I promise.
+> El año que viene celebraremos el Eid en Amán. | السنة القادمة سنحتفل بالعيد في عمّان. | Next year we'll celebrate Eid in Amman.
+? Mañana yo ___ a mi cuñada. | llamaré / llamará / llamarán | مع yo: -é. | With yo: -é.
+? Tú ___ los regalos después de la cena. | abrirás / abrirá / abriréis | مع tú: -ás. | With tú: -ás.
+? Mi marido y yo ___ el Eid con mis padres. | celebraremos / celebrarán / celebraréis | mi marido y yo = nosotros: -emos. | mi marido y yo = nosotros: -emos.
+? Mis parientes de Chile ___ el viernes. | llegarán / llegará / llegaremos | مع ellos: -án. | With ellos: -án.
+? Vosotros ___ en la mesa grande. | comeréis / comerán / comeremos | مع vosotros: -éis. | With vosotros: -éis.
+? El bebé de Sara ___ en marzo. | nacerá / nacerás / nacerán | el bebé مفرد: -á. | el bebé is singular: -á.
+# Tendré, haré, vendré | سيكون عندي، سأعمل، سآتي | I'll have, I'll do, I'll come
+rule | الجذر يتغير والنهايات نفسها: tener ← tendré، venir ← vendré، salir ← saldré، poner ← pondré. | The stem changes, the endings stay: tener → tendré, venir → vendré, salir → saldré, poner → pondré.
+rule | وأيضًا: hacer ← haré، decir ← diré، poder ← podré، querer ← querré، saber ← sabré. | Also: hacer → haré, decir → diré, poder → podré, querer → querré, saber → sabré.
+rule | hay في المستقبل: habrá، للمفرد وللجمع: Habrá muchos invitados. | hay in the future: habrá, for one or many: Habrá muchos invitados.
+- tendré tiempo | سيكون عندي وقت | I'll have time
+- harás una tarta | ستعمل كعكة | you'll make a cake
+- vendrá mañana | سيأتي غدًا | he'll come tomorrow
+- podremos bailar | سنستطيع أن نرقص | we'll be able to dance
+- habrá música | ستكون هناك موسيقى | there will be music
+- dirán que sí | سيقولون نعم | they'll say yes
+> Vendremos a tu boda y haremos muchas fotos. | سنأتي إلى عرسك وسنلتقط صورًا كثيرة. | We'll come to your wedding and take a lot of photos.
+> Mañana hará sol y podréis comer en el jardín. | غدًا سيكون الجو مشمسًا وستستطيعون الأكل في الحديقة. | It'll be sunny tomorrow and you'll be able to eat in the garden.
+? El sábado Marta ___ treinta años. | tendrá / será / tendrán | العمر مع tener: tendrá. | Age goes with tener: tendrá.
+? Yo ___ una tarta para la fiesta del domingo. | haré / hará / harás | hacer مع yo: haré. | hacer with yo: haré.
+? Mis tíos ___ de Chile en diciembre. | vendrán / vendrá / vendremos | venir مع ellos: vendrán. | venir with ellos: vendrán.
+? El viernes ___ muchos niños en el desfile. | habrá / habrán / hará | سيكون هناك: habrá بالمفرد دائمًا. | There will be: always singular habrá.
+? ¿Tú ___ venir a la boda de mi sobrino? | podrás / podrá / podréis | poder مع tú: podrás. | poder with tú: podrás.
+? Nosotros ___ de casa a las ocho. | saldremos / saldrán / saldréis | salir مع nosotros: saldremos. | salir with nosotros: saldremos.
+
+@lesson R1 | El mapa de Cádiz (2): El viernes en familia | خريطة قادس (2): الجمعة مع العائلة | The map of Cádiz (2): Friday with the family
+intro | وجدت نادية في حقيبة جدّها خريطة لقادس عليها توقيع «M., 1968». يوم الجمعة تسأل العائلة عنها. | In her grandfather's suitcase Nadia found a map of Cádiz signed “M., 1968”. On Friday she asks the family about it.
+sum | كان الجد يعمل على سفينة وقضى سنة في قادس. لا أحد يعرف M، ونادية ستذهب لتبحث. | Grandfather worked on a ship and spent a year in Cádiz. Nobody knows M., and Nadia will go and look.
+# La comida del viernes | غداء الجمعة | Friday lunch
+rule | اقرأ وابحث عن le وles: من هو الشخص في كل مرة؟ | Read and find le and les: who is the person each time?
+- enseñar | يُري، يعلّم | to show, to teach
+- un barco | سفينة | a ship
+- pasar un año | يقضي سنة | to spend a year
+- contestar | يجيب | to answer
+> El viernes, toda la familia comió en casa de mi abuela y yo les enseñé el mapa. | يوم الجمعة أكلت العائلة كلها عند جدتي وأريتهم الخريطة. | On Friday the whole family ate at my grandmother's and I showed them the map.
+> «Yo sé una cosa», contestó mi tía Huda. «De joven, papá trabajaba en un barco.» | أجابت عمتي هدى: «أنا أعرف شيئًا. كان أبي يعمل على سفينة في شبابه». | “I know something,” answered my aunt Huda. “As a young man, Dad worked on a ship.”
+> «En 1968 pasó un año en Cádiz. Después volvió a Amán y se casó con mamá.» | «في 1968 قضى سنة في قادس. ثم عاد إلى عمّان وتزوّج أمي». | “In 1968 he spent a year in Cádiz. Then he came back to Amman and married Mum.”
+> «¿Y quién es M.?», les pregunté. Pero nadie lo sabía. | سألتهم: «ومن هو M؟» لكن لم يكن أحد يعرف. | “And who is M.?” I asked them. But nobody knew.
+> Mi abuela miró la estrella roja: «Nadia, hija, tú hablas español». | نظرت جدتي إلى النجمة الحمراء: «نادية، يا ابنتي، أنتِ تتكلمين الإسبانية». | My grandmother looked at the red star: “Nadia, dear, you speak Spanish.”
+> «Es verdad», le contesté. «Este verano iré a Cádiz y buscaré la estrella.» | أجبتها: «هذا صحيح. هذا الصيف سأذهب إلى قادس وأبحث عن النجمة». | “That's true,” I answered. “This summer I'll go to Cádiz and look for the star.”
+? La familia comió en casa de ___. | la abuela / la tía Huda / Nadia | Toda la familia comió en casa de mi abuela. | Toda la familia comió en casa de mi abuela.
+? De joven, Yusuf trabajaba en ___. | un barco / una escuela / un hospital | De joven, papá trabajaba en un barco. | De joven, papá trabajaba en un barco.
+? Huda es la ___ de Yusuf. | hija / hermana / nieta | هدى تقول عنه: papá. | Huda calls him: papá.
+? Yusuf pasó ___ en Cádiz. | un año / un mes / diez años | En 1968 pasó un año en Cádiz. | En 1968 pasó un año en Cádiz.
+? ¿Quién es M.? ___ lo sabía. | Nadie / La abuela / La tía Huda | Pero nadie lo sabía. | Pero nadie lo sabía.
+? En verano, Nadia ___. | irá a Cádiz / se casará / comprará un barco | Este verano iré a Cádiz. | Este verano iré a Cádiz.
+# Hablar en la mesa | نتكلم حول المائدة | Talking at the table
+rule | مع هذه الأفعال يأتي الشخص بـ le أو les: enseñar، preguntar، contestar، contar، decir. | These verbs take the person with le or les: enseñar, preguntar, contestar, contar, decir.
+rule | pasar = يقضي وقتًا: Pasé un mes en Granada. ونقول: Pasó algo = حدث شيء. | pasar = to spend time: Pasé un mes en Granada. We also say: Pasó algo = something happened.
+- de joven | في الشباب | as a young man / woman
+- volver a casa | يعود إلى البيت | to go back home
+- Es verdad. | هذا صحيح. | That's true.
+- buscar | يبحث عن | to look for
+> El profesor nos pregunta y nosotros le contestamos en español. | المعلّم يسألنا ونحن نجيبه بالإسبانية. | The teacher asks us and we answer him in Spanish.
+> De joven, mi abuela pasó dos años en Beirut. | قضت جدتي سنتين في بيروت في شبابها. | When she was young, my grandmother spent two years in Beirut.
+? A los niños ___ cuento la historia del mapa. | les / le / los | a los niños: les. | a los niños: les.
+? Mi hermano me pregunta y yo ___ contesto. | le / me / les | أجيبه هو: le. | I answer him: le.
+? El año pasado ___ un mes en Granada con mi tía. | pasé / busqué / pregunté | pasar = يقضي وقتًا. | pasar = to spend time.
+? ¿Qué haces? – ___ mis llaves. No sé dónde están. | Busco / Enseño / Contesto | buscar = يبحث عن. | buscar = to look for.
+? De ___, mi abuelo jugaba al fútbol. Ahora tiene ochenta años. | joven / viejo / verdad | de joven = في الشباب. | de joven = when he was young.
+? Mañana ___ enseñaré las fotos a mis primas. | les / las / le | a mis primas: les، حتى للمؤنث. | a mis primas: les, for women too.
+
+@lesson Q1 | Repaso: unidad 20 | مراجعة الوحدة 20 | Review: unit 20
+intro | مراجعة الأقارب والأعياد، وle وles، والمستقبل البسيط. | Review of relatives, feasts, le and les, and the simple future.
+sum | راجعنا الوحدة 20. التالي: نبحث عن بيت جديد ونقارن بين البيوت. | Unit 20 reviewed. Next: looking for a new home and comparing.
+words
+# ¡Lo celebraremos! | سنحتفل بهذا! | We'll celebrate it!
+rule | le = له، لها، لحضرتك. les = لهم. ونكرّر الشخص: Le escribo a mi tía. | le = to him, her, you (usted). les = to them. We repeat the person: Le escribo a mi tía.
+rule | المستقبل: المصدر + النهاية. والشواذ: tendr-، vendr-، saldr-، pondr-، har-، dir-، podr-، habrá. | Future: infinitive + ending. Irregular: tendr-, vendr-, saldr-, pondr-, har-, dir-, podr-, habrá.
+- Le regalaré un reloj. | سأهديه ساعة. | I'll give him a watch.
+- Les daremos las gracias. | سنشكرهم. | We'll thank them.
+- ¡Ya verás! | سترى! | You'll see!
+- ¡Felices fiestas! | أعياد سعيدة! | Happy holidays!
+> ¿Cuándo les dirás la noticia a tus padres? | متى ستخبر والديك بالخبر؟ | When will you tell your parents the news?
+> Seremos veinte en la mesa: ¡habrá mucho trabajo en la cocina! | سنكون عشرين حول المائدة: سيكون هناك عمل كثير في المطبخ! | There'll be twenty of us at the table: there'll be a lot of work in the kitchen!
+? A mis vecinos ___ he regalado una tarta. | les / los / le | a mis vecinos: les. | a mis vecinos: les.
+? Mi abuela ___ muy contenta de verte. | estará / estaré / tendrá | contenta مع estar: estará. | contenta goes with estar: estará.
+? Llamo a Rana y ___ cuento la noticia. | le / la / les | أحكي لها: le. | I tell her: le.
+? En la fiesta ___ música y fuegos artificiales. | habrá / habrán / estará | سيكون هناك: habrá. | There will be: habrá.
+? El hijo de mi hermana es mi ___. | sobrino / nieto / suegro | ابن الأخت: el sobrino. | A sister's son: el sobrino.
+? ¿Has tenido un hijo? ¡___! | Enhorabuena / Lo siento / Buen viaje | للمولود الجديد: ¡Enhorabuena! | For a new baby: ¡Enhorabuena!
+? Mis primas ___ a la boda en autobús. | vendrán / vendrá / vendréis | venir مع ellas: vendrán. | venir with ellas: vendrán.
+? Antes de Ramadán ponemos ___ en la calle. | faroles / disfraces / bodas | في رمضان نضع الفوانيس: los faroles. | For Ramadan we put up lanterns: los faroles.

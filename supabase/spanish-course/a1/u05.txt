@@ -1,0 +1,224 @@
+@unit 5 | يومي وعملي | My day and my work
+
+@words W1 | المهن وأماكن العمل | Jobs and workplaces
+el médico | الطبيب | doctor | El médico habla con mi padre. | الطبيب يتكلم مع أبي. | The doctor is talking to my father. | 🩺
+la enfermera | الممرضة | nurse (woman) | La enfermera es muy simpática. | الممرضة لطيفة جدًا. | The nurse is very nice. | 💉
+el ingeniero | المهندس | engineer | El ingeniero trabaja en Amán. | المهندس يعمل في عمّان. | The engineer works in Amman. | 📐
+el profesor | المعلّم | teacher | El profesor escribe en la pizarra. | المعلّم يكتب على اللوح. | The teacher is writing on the board. | 🧑‍🏫
+el dependiente | البائع في محل | shop assistant | El dependiente ayuda a mi madre. | البائع يساعد أمي. | The shop assistant is helping my mother. | 🛍️
+el cocinero | الطباخ | cook | El cocinero trabaja por la noche. | الطباخ يعمل ليلًا. | The cook works at night. | 🍳
+el conductor | السائق | driver | El conductor del autobús es mi tío. | سائق الحافلة هو عمي. | The bus driver is my uncle. | 🚌
+el trabajo | العمل | work, job | Busco trabajo en Madrid. | أبحث عن عمل في مدريد. | I'm looking for work in Madrid. | 💼
+la oficina | المكتب | office | Mi hermana trabaja en una oficina. | أختي تعمل في مكتب. | My sister works in an office. | 🏢
+el hospital | المستشفى | hospital | El hospital es grande y nuevo. | المستشفى كبير وجديد. | The hospital is big and new. | 🏥
+la fábrica | المصنع | factory | En la fábrica trabajan cien personas. | يعمل في المصنع مئة شخص. | A hundred people work in the factory. | 🏭
+el compañero | الزميل | colleague, classmate | Mi compañero se llama Pablo. | زميلي اسمه بابلو. | My colleague's name is Pablo. | 🤝
+* ¿A qué te {dedicas}? | ماذا تعمل؟ | What do you do for a living?
+* Soy {estudiante} de medicina. | أنا طالب طب. | I'm a medical student.
+* Mi madre es {profesora} de inglés. | أمي معلّمة إنجليزية. | My mother is an English teacher.
+* Mi hermano {trabaja} en un hospital. | أخي يعمل في مستشفى. | My brother works in a hospital.
+* Mis {compañeros} son muy simpáticos. | زملائي لطفاء جدًا. | My colleagues are very nice.
+* Mi primo es {ingeniero}. | ابن عمي مهندس. | My cousin is an engineer.
+
+@lesson S1 | ¿A qué te dedicas? | ماذا تعمل؟ | What do you do?
+intro | سؤال نسمعه في كل تعارف: ماذا تعمل؟ نجيب بالمهنة ومكان العمل، بلا أداة قبل المهنة. | A question we hear every time we meet someone: what do you do? We answer with the job and the workplace, with no article before the job.
+sum | صرنا نقول: Soy enfermera. Trabajo en un hospital. ونسأل: ¿A qué te dedicas? | We can say: Soy enfermera. Trabajo en un hospital. And ask: ¿A qué te dedicas?
+# Soy médico, soy médica | أنا طبيب، أنا طبيبة | I'm a doctor
+rule | نسأل صديقًا: ¿A qué te dedicas? وبالاحترام: ¿A qué se dedica usted? | Ask a friend: ¿A qué te dedicas? With respect: ¿A qué se dedica usted?
+rule | بعد soy لا نضع un قبل المهنة: Soy médico. | After soy there is no un before the job: Soy médico.
+rule | للمرأة: médica، ingeniera، profesora. أما estudiante وdentista فللجميع. | For a woman: médica, ingeniera, profesora. But estudiante and dentista are for everyone.
+- ¿A qué te dedicas? | ماذا تعمل؟ | What do you do?
+- Soy ingeniera. | أنا مهندسة. | I'm an engineer. (a woman)
+- Es enfermero. | هو ممرض. | He's a nurse.
+- Soy estudiante. | أنا طالب (أو طالبة). | I'm a student.
+- Es dentista. | هو طبيب أسنان (أو هي). | He's (or she's) a dentist.
+> Soy estudiante y mi hermana es dentista. | أنا طالب وأختي طبيبة أسنان. | I'm a student and my sister is a dentist.
+> Señor Ruiz, ¿a qué se dedica usted? – Soy cocinero. | سيد رويث، ماذا تعمل؟ – أنا طباخ. | Mr Ruiz, what do you do? – I'm a cook.
+? ¿A qué te ___, Omar? | dedicas / llamas / hablas | العبارة: ¿A qué te dedicas? | The phrase: ¿A qué te dedicas?
+? Mi hermana es ___. | ingeniera / ingeniero / una ingeniero | أختي امرأة: ingeniera. | My sister is a woman: ingeniera.
+? Mi padre es ___. | médico / médica / médicos | أبي رجل: médico. | My father is a man: médico.
+? Trabaja en un autobús: es ___. | conductor / cocinero / médico | من يقود الحافلة = conductor. | Someone who drives a bus = conductor.
+? Trabaja en un restaurante: es ___. | cocinera / dentista / enfermera | في المطعم = cocinera. | In a restaurant = cocinera.
+? ¿A qué ___ dedica usted, señora? | se / te / me | مع usted: se dedica. | With usted: se dedica.
+# ¿Dónde trabajas? | أين تعمل؟ | Where do you work?
+rule | المكان مع en: Trabajo en un hospital. Trabajo en casa. | The place takes en: Trabajo en un hospital. Trabajo en casa.
+rule | الوقت مع por: por la mañana (صباحًا)، por la tarde (بعد الظهر)، por la noche (ليلًا). | The time takes por: por la mañana (morning), por la tarde (afternoon), por la noche (night).
+- ¿Dónde trabajas? | أين تعمل؟ | Where do you work?
+- Trabajo en una oficina. | أعمل في مكتب. | I work in an office.
+- Trabajo en casa. | أعمل في البيت. | I work at home.
+- por la mañana | صباحًا | in the morning
+- Busco trabajo. | أبحث عن عمل. | I'm looking for work.
+> Por la mañana trabajo en una tienda. | صباحًا أعمل في محل. | In the morning I work in a shop.
+> Lina trabaja en un hospital, por la noche. | لينا تعمل في مستشفى، ليلًا. | Lina works in a hospital, at night.
+? Trabajo ___ una fábrica. | en / de / por | المكان مع en. | The place takes en.
+? Trabajo por ___ mañana. | la / el / una | العبارة: por la mañana. | The phrase: por la mañana.
+? ¿___ trabajas? – En una oficina. | Dónde / Quién / Cuál | نسأل عن المكان بـ dónde. | We ask about a place with dónde.
+? La enfermera trabaja en ___. | un hospital / un taxi / un autobús | الممرضة في المستشفى. | A nurse works in a hospital.
+? Yo ___ en casa. | trabajo / trabajas / soy | مع yo: trabajo. | With yo: trabajo.
+? No tengo trabajo: ___ trabajo. | busco / soy / hay | «أبحث عن» = busco. | “I'm looking for” = busco.
+
+@words W2 | أفعال كل يوم (-ar) | Everyday verbs (-ar)
+trabajar | يعمل | to work | Me gusta trabajar por la mañana. | أحب أن أعمل صباحًا. | I like to work in the morning. | 🛠️
+hablar | يتكلم | to speak, talk | Es fácil hablar con Lina. | من السهل أن نتكلم مع لينا. | It's easy to talk to Lina. | 💬
+estudiar | يدرس | to study | Es bueno estudiar con amigos. | الدراسة مع الأصدقاء جيدة. | It's good to study with friends. | 📖
+escuchar | يستمع إلى | to listen to | Es importante escuchar a la profesora. | من المهم أن نستمع إلى المعلّمة. | It's important to listen to the teacher. | 🎧
+mirar | ينظر إلى | to look at | Me gusta mirar las fotos de Amán. | أحب أن أنظر إلى صور عمّان. | I like looking at the photos of Amman. | 👀
+buscar | يبحث عن | to look for | Necesito buscar mis llaves. | أحتاج أن أبحث عن مفاتيحي. | I need to look for my keys. | 🔍
+llegar | يصل | to arrive | No es bueno llegar tarde. | ليس جيدًا أن نصل متأخرين. | It isn't good to arrive late. | 🏁
+llamar | يتصل بـ، ينادي | to call | Necesito llamar a mi madre. | أحتاج أن أتصل بأمي. | I need to call my mother. | 📞
+ayudar | يساعد | to help | ¿Puedes ayudar a Omar, por favor? | هل يمكنك أن تساعد عمر من فضلك؟ | Can you help Omar, please? | 🫶
+enseñar | يعلّم، يُري | to teach, show | Es bonito enseñar español. | تعليم الإسبانية جميل. | It's lovely to teach Spanish. | 🍎
+descansar | يرتاح | to rest | Hoy necesito descansar. | اليوم أحتاج أن أرتاح. | I need to rest today. | 🛋️
+terminar | ينتهي، يُنهي | to finish | Necesito terminar el trabajo hoy. | أحتاج أن أُنهي العمل اليوم. | I need to finish the work today. | ✔️
+* {Trabajo} en una oficina. | أعمل في مكتب. | I work in an office.
+* {Estudiamos} español en Amán. | ندرس الإسبانية في عمّان. | We study Spanish in Amman.
+* ¿{Hablas} inglés con tus compañeros? | هل تتكلم الإنجليزية مع زملائك؟ | Do you speak English with your colleagues?
+* Marta {llega} a casa por la tarde. | مارتا تصل إلى البيت بعد الظهر. | Marta gets home in the afternoon.
+* Mis padres {escuchan} la radio. | والداي يستمعان إلى الراديو. | My parents listen to the radio.
+* {Busco} mis gafas. | أبحث عن نظارتي. | I'm looking for my glasses.
+
+@lesson G1 | Los verbos en -ar | أفعال تنتهي بـ -ar | -ar verbs in the present
+intro | أغلب الأفعال الإسبانية تنتهي بـ -ar. نحذف -ar ونضع نهاية جديدة لكل شخص، والقاعدة واحدة للجميع. | Most Spanish verbs end in -ar. Take off -ar and add a new ending for each person. One rule for all of them.
+sum | النهايات: -o، -as، -a، -amos، -áis، -an. | The endings: -o, -as, -a, -amos, -áis, -an.
+# hablo, hablas, habla | المفرد | One person
+rule | نحذف -ar ونضيف النهاية: hablar ← hablo، hablas، habla. | Take off -ar and add the ending: hablar → hablo, hablas, habla.
+rule | النهاية تدلّ على الشخص، فلا نحتاج yo أو tú: Trabajo aquí. | The ending shows who it is, so you don't need yo or tú: Trabajo aquí.
+rule | مع usted مثل él: ¿Habla usted árabe? | usted is like él: ¿Habla usted árabe?
+- yo estudio | أنا أدرس | I study
+- tú estudias | أنت تدرس | you study
+- él estudia | هو يدرس | he studies
+- ella escucha | هي تستمع | she listens
+- usted trabaja | حضرتك تعمل | you work (formal)
+> Estudio español por la tarde. | أدرس الإسبانية بعد الظهر. | I study Spanish in the afternoon.
+> ¿Trabajas en un hospital? – No, estudio. | هل تعمل في مستشفى؟ – لا، أدرس. | Do you work in a hospital? – No, I study.
+? Yo ___ en una oficina. | trabajo / trabajas / trabaja | yo: -o. | yo: -o.
+? Tú ___ muy bien el árabe. | hablas / habla / hablo | tú: -as. | tú: -as.
+? Mi hermana ___ medicina. | estudia / estudio / estudias | أختي = هي: -a. | My sister = she: -a.
+? Señor, ¿___ usted a la profesora? | busca / buscas / busco | usted: -a. | usted: -a.
+? Yo ___ a mi madre por la noche. | llamo / llama / llamas | yo: -o. | yo: -o.
+? Omar ___ a su compañero. | ayuda / ayudas / ayudo | عمر = هو: -a. | Omar = he: -a.
+# hablamos, habláis, hablan | الجمع | More than one person
+rule | nosotros hablamos، vosotros habláis، ellos hablan. | nosotros hablamos, vosotros habláis, ellos hablan.
+rule | مع vosotros توجد نبرة: habláis، trabajáis. | vosotros has an accent mark: habláis, trabajáis.
+rule | في أمريكا اللاتينية: ustedes hablan بدل vosotros habláis. | In Latin America: ustedes hablan instead of vosotros habláis.
+- nosotros trabajamos | نحن نعمل | we work
+- vosotros llegáis | أنتم تصلون | you arrive (a group)
+- ellos buscan | هم يبحثون | they look for
+- ellas enseñan | هنّ يعلّمن | they teach (women)
+- ustedes descansan | حضراتكم ترتاحون | you rest (a group, formal)
+> Mis padres trabajan en una fábrica. | والداي يعملان في مصنع. | My parents work in a factory.
+> Lina y yo estudiamos en casa. | أنا ولينا ندرس في البيت. | Lina and I study at home.
+? Nosotros ___ español en clase. | hablamos / hablan / habláis | nosotros: -amos. | nosotros: -amos.
+? Mis hermanos ___ en la universidad. | estudian / estudia / estudiamos | إخوتي = هم: -an. | My brothers = they: -an.
+? ¿Vosotros ___ hoy? | descansáis / descansan / descansamos | vosotros: -áis. | vosotros: -áis.
+? Pablo y yo ___ trabajo. | buscamos / buscan / busco | بابلو وأنا = نحن: -amos. | Pablo and I = we: -amos.
+? Las enfermeras ___ a las ocho. | llegan / llega / llegáis | الممرضات = هنّ: -an. | The nurses = they: -an.
+? Tú y Sara ___ mucho, ¿no? | trabajáis / trabajamos / trabajas | أنت وسارة = أنتما: -áis. | You and Sara = you two: -áis.
+
+@lesson G2 | La negación | النفي | Saying no
+intro | النفي بالإسبانية سهل جدًا: كلمة no قبل الفعل، وانتهى. ونتعلّم أيضًا nada: لا شيء. | Negatives are very easy in Spanish: put no before the verb and that's it. We also learn nada: nothing.
+sum | No trabajo hoy. No tengo nada. والمهنة بلا أداة: No soy médico. | No trabajo hoy. No tengo nada. And jobs with no article: No soy médico.
+# No trabajo hoy | لا أعمل اليوم | I'm not working today
+rule | no قبل الفعل مباشرة: No hablo francés. | no goes right before the verb: No hablo francés.
+rule | في الجواب قد نقول no مرتين: ¿Trabajas hoy? – No, no trabajo hoy. | In an answer you may say no twice: ¿Trabajas hoy? – No, no trabajo hoy.
+- No trabajo hoy. | لا أعمل اليوم. | I'm not working today.
+- No estudia aquí. | لا يدرس هنا. | He doesn't study here.
+- No, no hablo inglés. | لا، لا أتكلم الإنجليزية. | No, I don't speak English.
+- ¿No descansas? | ألا ترتاح؟ | Aren't you resting?
+- Mi hermana no trabaja. | أختي لا تعمل. | My sister doesn't work.
+> No trabajo los viernes: descanso en casa. | لا أعمل أيام الجمعة: أرتاح في البيت. | I don't work on Fridays: I rest at home.
+> ¿Eres de aquí? – No, no soy de aquí. | هل أنت من هنا؟ – لا، لست من هنا. | Are you from here? – No, I'm not from here.
+? Yo ___ francés. | no hablo / hablo no / no hablar | no ثم الفعل: no hablo. | no, then the verb: no hablo.
+? ¿Trabajas hoy? – No, ___ trabajo hoy. | no / sí / nada | نعيد no قبل الفعل. | Say no again before the verb.
+? Mi padre ___ en un hospital. | no trabaja / trabaja no / no trabajo | أبي = هو: no trabaja. | My father = he: no trabaja.
+? Nosotros ___ de España. | no somos / somos no / no son | no ثم somos. | no, then somos.
+? ¿Tienes hermanos? – ___, no tengo hermanos. | No / Sí / Nada | الجواب نفي: No. | The answer is negative: No.
+? Pablo no ___ hoy, descansa. | trabaja / no trabaja / trabajar | كلمة no موجودة، نضع الفعل فقط: trabaja. | no is already there, so add only the verb: trabaja.
+# No busco nada | لا أبحث عن شيء | I'm not looking for anything
+rule | «لا شيء» = nada. نضع no قبل الفعل وnada بعده: No tengo nada. | “Nothing” = nada. Put no before the verb and nada after it: No tengo nada.
+rule | no و nada معًا صحيح بالإسبانية، ليس مثل الإنجليزية. | no and nada together are correct in Spanish, unlike English.
+- No tengo nada. | ليس عندي شيء. | I have nothing.
+- No hay nada en la mesa. | لا يوجد شيء على الطاولة. | There's nothing on the table.
+- No busco nada. | لا أبحث عن شيء. | I'm not looking for anything.
+- nada más | لا شيء آخر | nothing else
+> ¿Qué hay en la mochila? – No hay nada. | ماذا يوجد في الحقيبة؟ – لا شيء. | What's in the backpack? – There's nothing.
+> Hoy no estudio nada: descanso. | اليوم لا أدرس شيئًا: أرتاح. | I'm not studying anything today: I'm resting.
+? No tengo ___ en la mochila. | nada / no / sin | no … nada: لا شيء. | no … nada: nothing.
+? ¿Qué buscas? – ___ busco nada. | No / Sí / Nada | قبل الفعل نضع no. | Put no before the verb.
+? En la mesa no ___ nada. | hay / es / son | «لا يوجد شيء» = no hay nada. | “There is nothing” = no hay nada.
+? La mochila no tiene libros y no tiene papel: no tiene ___. | nada / también / mucho | الحقيبة فارغة: nada. | The bag is empty: nada.
+? ¿Algo más? – No, gracias, nada ___. | más / no / muy | لا شيء آخر = nada más. | Nothing else = nada más.
+# Es médico, no profesor | المهنة بلا أداة | Jobs with no article
+rule | بعد ser لا نضع أداة قبل المهنة: Omar es profesor. | After ser there's no article before a job: Omar es profesor.
+rule | لكن حين نتكلم عن الشخص نضع el: El profesor habla con Lina. | But when we talk about the person, use el: El profesor habla con Lina.
+- Soy vendedor. | أنا بائع. | I'm a salesman.
+- No es ingeniero. | هو ليس مهندسًا. | He isn't an engineer.
+- Son estudiantes. | هم طلاب. | They're students.
+- El conductor llega tarde. | السائق يصل متأخرًا. | The driver is late.
+> Marta no es médica, es enfermera. | مارتا ليست طبيبة، بل ممرضة. | Marta isn't a doctor, she's a nurse.
+> El médico no habla árabe. | الطبيب لا يتكلم العربية. | The doctor doesn't speak Arabic.
+? Omar es ___. | ingeniero / la ingeniera / una ingeniera | بعد es المهنة بلا أداة. | After es the job has no article.
+? ___ profesora habla con Zaid. | La / El / Las | نتكلم عن شخص نعرفه: la profesora. | We talk about a person we know: la profesora.
+? Mis primas son ___. | médicas / médicos / médica | primas جمع مؤنث: médicas. | primas is feminine plural: médicas.
+? Lina no es ___, es estudiante. | profesora / profesor / profesores | لينا امرأة: profesora. | Lina is a woman: profesora.
+? ___ conductor del autobús es simpático. | El / La / Los | نتكلم عن شخص محدّد: el conductor. | We mean one particular person: el conductor.
+? Pablo y Marta ___ estudiantes. | son / es / hay | هما: son. | They: son.
+
+@lesson R1 | Lectura: Dos hermanos, dos trabajos | نص للقراءة: أخوان وعملان | Reading: Two jobs
+intro | طارق وأمل أخ وأخت من إربد ويسكنان في بلنسية. نقرأ عن عمل كل واحد. | Tarek and Amal are brother and sister from Irbid. They live in Valencia. We read about each one's job.
+sum | فهمنا النص، وصرنا نحكي عن عملنا بأفعال -ar. | We understood the text and can talk about our own work with -ar verbs.
+# Tarek y Amal | طارق وأمل | Tarek and Amal
+rule | ضع خطًا تحت كل فعل. انظر إلى النهاية: -a لشخص واحد، -an لشخصين. | Underline each verb. Look at the ending: -a for one person, -an for two.
+- el autobús | الحافلة | bus
+- la universidad | الجامعة | university
+- juntos | معًا | together
+- cansado | متعب | tired
+> Tarek y Amal son hermanos. Son de Irbid, pero viven en Valencia. | طارق وأمل أخ وأخت. هما من إربد لكنهما يسكنان في بلنسية. | Tarek and Amal are brother and sister. They're from Irbid but live in Valencia.
+> Tarek es conductor de autobús. Trabaja por la noche. | طارق سائق حافلة. يعمل ليلًا. | Tarek is a bus driver. He works at night.
+> Amal enseña árabe en la universidad. Trabaja por la mañana. | أمل تعلّم العربية في الجامعة. تعمل صباحًا. | Amal teaches Arabic at the university. She works in the morning.
+> Por la tarde, Amal llega a casa y habla con su hermano. | بعد الظهر تصل أمل إلى البيت وتتكلم مع أخيها. | In the afternoon Amal gets home and talks to her brother.
+> Los viernes no trabajan. Descansan juntos y llaman a sus padres. | أيام الجمعة لا يعملان. يرتاحان معًا ويتصلان بوالديهما. | On Fridays they don't work. They rest together and call their parents.
+> Tarek está cansado, pero su trabajo es bueno. | طارق متعب لكن عمله جيد. | Tarek is tired, but his job is good.
+? Tarek y Amal son ___. | hermanos / primos / compañeros de clase | في النص: son hermanos. | The text says: son hermanos.
+? Tarek es ___. | conductor / profesor / médico | في النص: conductor de autobús. | The text says: conductor de autobús.
+? Tarek trabaja por la ___. | noche / mañana / tarde | في النص: Trabaja por la noche. | The text says: Trabaja por la noche.
+? Amal ___ árabe en la universidad. | enseña / estudia / escucha | في النص: Amal enseña árabe. | The text says: Amal enseña árabe.
+? Los viernes, los dos ___. | descansan / trabajan / estudian | في النص: Descansan juntos. | The text says: Descansan juntos.
+? Los viernes llaman a sus ___. | padres / compañeros / tíos | في النص: llaman a sus padres. | The text says: llaman a sus padres.
+# Habla de tu trabajo | تكلم عن عملك | Talk about your work
+rule | قبل الشخص نضع a بعد هذه الأفعال: Llamo a mi madre. Ayudo a Omar. | Put a before a person after these verbs: Llamo a mi madre. Ayudo a Omar.
+rule | كلمتان تندمجان: a + el = al: Ayudo al médico. | Two words join up: a + el = al: Ayudo al médico.
+rule | مع الأشياء لا نضع a: Busco un libro. | With things there's no a: Busco un libro.
+- Llamo a mi padre. | أتصل بأبي. | I call my father.
+- Ayudo al profesor. | أساعد المعلّم. | I help the teacher.
+- Llego a casa. | أصل إلى البيت. | I get home.
+- Trabajamos juntos. | نعمل معًا. | We work together.
+> Amal llama a su hermano por la mañana. | أمل تتصل بأخيها صباحًا. | Amal calls her brother in the morning.
+> Escucho la radio en el autobús. | أستمع إلى الراديو في الحافلة. | I listen to the radio on the bus.
+? Tarek llama ___ su madre. | a / en / por | قبل الشخص: a. | Before a person: a.
+? La enfermera ayuda ___ médico. | al / a la / del | a + el = al. | a + el = al.
+? Busco ___ para mi hermano. | un libro / a un libro / al libro | مع الأشياء بلا a. | No a with things.
+? Amal y yo trabajamos ___ en la universidad. | juntos / casa / nada | معًا = juntos. | Together = juntos.
+? Amal llega ___ casa por la tarde. | a / de la / por | نصل «إلى»: llegar a. | You arrive “to”: llegar a.
+
+@lesson Q1 | Repaso: unidad 5 | مراجعة الوحدة 5 | Review: unit 5
+intro | مراجعة المهن وأماكن العمل، وأفعال -ar، والنفي بـ no وnada. | Review of jobs and workplaces, -ar verbs, and negatives with no and nada.
+sum | راجعنا الوحدة 5. التالي: الوقت والمواعيد وأفعال جديدة. | Unit 5 reviewed. Next: time, plans and new verbs.
+words
+# Trabajo y estudio | أعمل وأدرس | I work and I study
+rule | النهايات: -o، -as، -a، -amos، -áis، -an. | The endings: -o, -as, -a, -amos, -áis, -an.
+rule | النفي: no قبل الفعل: No trabajo hoy. | Negative: no before the verb: No trabajo hoy.
+- Buscamos trabajo. | نبحث عن عمل. | We're looking for work.
+- No terminan hoy. | لا ينتهون اليوم. | They don't finish today.
+- ¿Llamas a tu tía? | هل تتصل بخالتك؟ | Are you calling your aunt?
+- la ingeniera | المهندسة | the engineer (woman)
+> Mi prima no estudia: trabaja en una fábrica. | ابنة عمي لا تدرس: تعمل في مصنع. | My cousin doesn't study: she works in a factory.
+> ¿A qué se dedican tus padres? | ماذا يعمل والداك؟ | What do your parents do?
+? Mi tía es ___. | enfermera / una enfermero / enfermero | خالتي امرأة: enfermera. | My aunt is a woman: enfermera.
+? Los estudiantes ___ a la profesora. | escuchan / escucha / escucháis | الطلاب = هم: -an. | The students = they: -an.
+? Yo ___ en Madrid, soy ingeniero. | trabajo / trabaja / trabajas | yo: -o. | yo: -o.
+? Hoy no hay ___ en la mesa. | nada / no / también | no … nada. | no … nada.
+? Mi hermano y yo ___ juntos. | estudiamos / estudian / estudio | أنا وأخي = نحن: -amos. | My brother and I = we: -amos.
+? ¿Hablas francés? – No, ___ francés. | no hablo / hablo no / no hablas | no ثم الفعل مع yo: no hablo. | no, then the yo form: no hablo.
+? El cocinero trabaja en un ___. | restaurante / taxi / autobús | الطباخ في المطعم. | A cook works in a restaurant.
+? ¿___ qué te dedicas? | A / De / En | العبارة: ¿A qué te dedicas? | The phrase: ¿A qué te dedicas?

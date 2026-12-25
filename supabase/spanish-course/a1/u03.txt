@@ -1,0 +1,229 @@
+@unit 3 | العائلة | The family
+
+@words W1 | أفراد العائلة | Family members
+la familia | العائلة | family | Mi familia es grande. | عائلتي كبيرة. | My family is big. | 🏡
+el padre | الأب | father | Mi padre se llama Hasan. | اسم أبي حسن. | My father's name is Hasan. | 👨
+la madre | الأم | mother | Mi madre es de Nablus. | أمي من نابلس. | My mother is from Nablus. | 👩
+el hermano | الأخ | brother | Mi hermano es estudiante. | أخي طالب. | My brother is a student. | 👦
+la hermana | الأخت | sister | Mi hermana se llama Rana. | اسم أختي رنا. | My sister's name is Rana. | 👧
+el hijo | الابن | son | Su hijo tiene cinco años. | ابنها عمره خمس سنوات. | Her son is five years old. | 🧒
+el abuelo | الجد | grandfather | Mi abuelo vive con nosotros. | جدي يسكن معنا. | My grandfather lives with us. | 👴
+la abuela | الجدة | grandmother | Mi abuela habla mucho. | جدتي تتكلم كثيرًا. | My grandmother talks a lot. | 👵
+el tío | العم، الخال | uncle | Mi tío vive en México. | خالي يسكن في المكسيك. | My uncle lives in Mexico. | 🧔
+la prima | ابنة العم أو الخال | cousin (girl) | Mi prima Sara es de Irbid. | ابنة عمي سارة من إربد. | My cousin Sara is from Irbid. | 👱‍♀️
+el marido | الزوج | husband | Su marido es español. | زوجها إسباني. | Her husband is Spanish. | 🤵
+la mujer | المرأة، الزوجة | woman, wife | La mujer de Pablo es Marta. | زوجة بابلو هي مارتا. | Pablo's wife is Marta. | 👰
+* Esta es mi {familia}. | هذه عائلتي. | This is my family.
+* {Tengo} un hermano y dos hermanas. | عندي أخ وأختان. | I have one brother and two sisters.
+* ¿Tienes {hermanos}, Omar? | هل عندك إخوة يا عمر؟ | Do you have any brothers or sisters, Omar?
+* Mi {tía} es la hermana de mi madre. | خالتي هي أخت أمي. | My aunt is my mother's sister.
+* Mis {abuelos} viven en Irbid. | جدّاي يسكنان في إربد. | My grandparents live in Irbid.
+* Mis {padres} se llaman Hasan y Mona. | والداي اسمهما حسن ومنى. | My parents are called Hasan and Mona.
+
+@lesson S1 | Mi familia | عائلتي | My family
+intro | نقدّم العائلة: من هذا؟ كم أخًا عندك؟ كيف شكله؟ جمل قصيرة نستعملها مع كل صديق جديد. | We introduce our family: who is this, how many brothers do you have, what is he like? Short sentences for every new friend.
+sum | صرنا نقول: Este es mi padre. Tengo dos hermanos. Mi hermana es alta. | We can say: Este es mi padre. Tengo dos hermanos. Mi hermana es alta.
+# Esta es mi madre | هذه أمي | This is my mother
+rule | نقدّم رجلًا: Este es mi padre. وامرأة: Esta es mi madre. | Introduce a man: Este es mi padre. A woman: Esta es mi madre.
+rule | لنقول «عندي» نستعمل Tengo: Tengo un hermano. | To say “I have”: Tengo. Tengo un hermano.
+rule | hermanos تعني الإخوة والأخوات معًا، وpadres تعني الأب والأم. | hermanos can mean brothers and sisters together; padres means mother and father.
+- ¿Quién es? | من هذا؟ | Who is it?
+- Este es mi padre. | هذا أبي. | This is my father.
+- Esta es mi abuela. | هذه جدتي. | This is my grandmother.
+- ¿Tienes hermanos? | هل عندك إخوة؟ | Do you have brothers or sisters?
+- Soy hijo único. | أنا وحيد (لا إخوة لي). | I'm an only child. (a man says it)
+> Esta es mi hermana Nora y este es su hijo. | هذه أختي نورا وهذا ابنها. | This is my sister Nora and this is her son.
+> ¿Tienes hermanos? – Sí, tengo tres hermanos. | هل عندك إخوة؟ – نعم، عندي ثلاثة إخوة. | Do you have brothers? – Yes, I have three.
+? ___ es mi madre. | Esta / Este / Tengo | أمي امرأة: Esta es. | My mother is a woman: Esta es.
+? ___ es mi abuelo. | Este / Esta / Tú | جدي رجل: Este es. | My grandfather is a man: Este es.
+? Yo ___ un hermano y una hermana. | tengo / soy / eres | «عندي» = tengo. | “I have” = tengo.
+? El padre de mi madre es mi ___. | abuelo / tío / hermano | أبو الأم = الجد. | Mother's father = grandfather.
+? La hija de mi tío es mi ___. | prima / tía / abuela | ابنة العم = prima. | Uncle's daughter = cousin.
+? Mis ___ se llaman Hasan y Mona: son mi padre y mi madre. | padres / hermanos / hijos | الأب والأم = padres. | Father and mother = padres.
+# ¿Cómo es? | كيف شكله؟ | What is he like?
+rule | نسأل عن الشكل والطبع: ¿Cómo es tu hermano? | To ask what someone is like: ¿Cómo es tu hermano?
+rule | الجواب: Es ثم الصفة. للرجل -o وللمرأة -a: Es alto، es alta. | Answer: Es + adjective. -o for a man, -a for a woman: Es alto, es alta.
+rule | صفات تنتهي بـ -e أو حرف ساكن لا تتغيّر: Es inteligente. Es joven. | Adjectives in -e or a consonant don't change: Es inteligente. Es joven.
+- ¿Cómo es tu hermano? | كيف شكل أخيك وطبعه؟ | What's your brother like?
+- Es alto y moreno. | هو طويل وأسمر. | He's tall and dark.
+- Es muy simpática. | هي لطيفة جدًا. | She's very nice.
+- Es inteligente. | هو ذكي (أو هي ذكية). | He's (or she's) clever.
+- Es un poco serio. | هو جدّي قليلًا. | He's a bit serious.
+> Mi abuela es baja y muy simpática. | جدتي قصيرة ولطيفة جدًا. | My grandmother is short and very nice.
+> ¿Cómo es tu primo? – Es alto y muy serio. | كيف شكل ابن عمك؟ – طويل وجدّي جدًا. | What's your cousin like? – He's tall and very serious.
+? Mi hermana es ___. | alta / alto / altos | أختي امرأة: alta. | My sister is a woman: alta.
+? Mi tío es ___. | bajo / baja / bajas | عمي رجل: bajo. | My uncle is a man: bajo.
+? ¿___ es tu hermano? – Es alto y simpático. | Cómo / Dónde / Cuándo | نسأل عن الشكل بـ Cómo. | We ask what someone is like with Cómo.
+? Mi abuela es muy ___. | simpática / simpático / simpáticos | جدتي امرأة: simpática. | My grandmother is a woman: simpática.
+? Lina es muy ___. | inteligente / simpático / altas | نهاية -e لا تتغيّر: Lina es inteligente. | Words in -e don't change: Lina es inteligente.
+? Mi padre ___ alto y moreno. | es / tiene / soy | للوصف نستعمل es. | To describe we use es.
+
+@words W2 | الوصف والعمر والأرقام | Looks, age and numbers
+alto | طويل | tall | Mi padre es muy alto. | أبي طويل جدًا. | My father is very tall. | 🦒
+bajo | قصير | short | Mi tío es bajo. | عمي قصير. | My uncle is short. | 📏
+joven | شاب، صغير السن | young | Mi profesora es joven. | معلّمتي شابة. | My teacher is young. | 🌱
+mayor | كبير السن، أكبر سنًّا | older, elderly | Mi abuelo es muy mayor. | جدي كبير في السن جدًا. | My grandfather is very old. | 🧓
+guapo | وسيم | good-looking | Tu hermano es guapo. | أخوك وسيم. | Your brother is good-looking. | 😎
+simpático | لطيف | nice, friendly | Omar es muy simpático. | عمر لطيف جدًا. | Omar is very nice. | 😊
+moreno | أسمر، شعره أسود | dark-haired, dark-skinned | Mi primo es moreno. | ابن عمي أسمر. | My cousin is dark-haired. | 🧑‍🦱
+el año | السنة | year | El año tiene doce meses. | في السنة اثنا عشر شهرًا. | A year has twelve months. | 📆
+treinta | ثلاثون | thirty | Mi tía tiene treinta años. | خالتي عمرها ثلاثون سنة. | My aunt is thirty. | 🎂
+cuarenta | أربعون | forty | Son cuarenta euros. | أربعون يورو. | It's forty euros. | 💶
+cincuenta | خمسون | fifty | Mi madre tiene cincuenta años. | أمي عمرها خمسون سنة. | My mother is fifty. | 🌷
+cien | مئة | one hundred | El libro tiene cien páginas. | في الكتاب مئة صفحة. | The book has a hundred pages. | 💯
+* ¿Cuántos {años} tienes? | كم عمرك؟ | How old are you?
+* Tengo {veintidós} años. | عمري اثنتان وعشرون سنة. | I'm twenty-two.
+* Mi hermana es {alta} y morena. | أختي طويلة وسمراء. | My sister is tall and dark.
+* Mi abuelo tiene {ochenta} años. | جدي عمره ثمانون سنة. | My grandfather is eighty.
+* Mi primo es {joven} y simpático. | ابن عمي شاب ولطيف. | My cousin is young and nice.
+* Mi tía tiene treinta y {cinco} años. | خالتي عمرها خمس وثلاثون سنة. | My aunt is thirty-five.
+
+@lesson G1 | Tener: tengo, tienes, tiene | الفعل tener: عندي | The verb tener: to have
+intro | الفعل tener يعني «عندي، عندك، عنده». ونستعمله أيضًا للعمر، وهذا مختلف عن الإنجليزية. | tener means “to have”. We also use it for age, which is different from English.
+sum | tengo، tienes، tiene، tenemos، tenéis، tienen. والعمر: Tengo veinte años. | tengo, tienes, tiene, tenemos, tenéis, tienen. Age: Tengo veinte años.
+# tengo, tienes, tiene | المفرد | One person
+rule | yo tengo (عندي)، tú tienes (عندك)، él أو ella tiene (عنده، عندها). | yo tengo (I have), tú tienes (you have), él or ella tiene (he or she has).
+rule | مع usted مثل él: ¿Tiene usted hijos? | usted is like él: ¿Tiene usted hijos?
+rule | للنفي نضع no قبل الفعل: No tengo hermanos. | For the negative put no before the verb: No tengo hermanos.
+- tengo un hijo | عندي ابن | I have a son
+- tienes un gato | عندك قط | you have a cat
+- tiene dos casas | عنده بيتان | he has two houses
+- No tengo hermanos. | ليس عندي إخوة. | I have no brothers or sisters.
+- ¿Tiene usted hijos? | هل عند حضرتك أولاد؟ | Do you have children? (formal)
+> Tengo una hermana, pero no tengo hermanos. | عندي أخت، لكن ليس عندي إخوة. | I have a sister, but I don't have brothers.
+> Sara tiene un hijo y una hija. | سارة عندها ابن وابنة. | Sara has a son and a daughter.
+? Yo ___ dos hermanas. | tengo / tienes / tiene | yo: tengo. | yo: tengo.
+? Mi tía ___ tres hijos. | tiene / tengo / tienes | خالتي = هي: tiene. | My aunt = she: tiene.
+? ¿Tú ___ un perro? | tienes / tiene / tengo | tú: tienes. | tú: tienes.
+? Señora Ruiz, ¿___ usted hijos? | tiene / tienes / tengo | usted: tiene. | usted: tiene.
+? Yo no ___ hermanos: soy hijo único. | tengo / soy / tiene | yo: tengo. و no قبل الفعل. | yo: tengo, with no before it.
+? Omar ___ un gato negro. | tiene / es / tienes | عمر عنده قط: tiene. | Omar has a cat: tiene.
+# tenemos, tenéis, tienen | الجمع | More than one person
+rule | nosotros tenemos، vosotros tenéis، ellos tienen. | nosotros tenemos, vosotros tenéis, ellos tienen.
+rule | لاحظ: tienes وtiene وtienen فيها ie، أما tenemos وtenéis فلا. | Notice: tienes, tiene, tienen have ie, but tenemos and tenéis don't.
+- tenemos una casa | عندنا بيت | we have a house
+- tenéis un hijo | عندكم ابن | you have a son (a group)
+- tienen dos hijas | عندهم ابنتان | they have two daughters
+- ¿Tenéis hijos? | هل عندكم أولاد؟ | Do you have children? (to a couple)
+> Mi marido y yo tenemos dos hijos. | أنا وزوجي عندنا ولدان. | My husband and I have two sons.
+> Mis abuelos tienen una casa muy bonita. | جدّاي عندهما بيت جميل جدًا. | My grandparents have a very beautiful house.
+? Nosotros ___ una casa en Irbid. | tenemos / tienen / tenéis | nosotros: tenemos. | nosotros: tenemos.
+? Vosotros ___ una familia muy grande. | tenéis / tienen / tenemos | vosotros: tenéis. | vosotros: tenéis.
+? Mis padres ___ cuatro hijos. | tienen / tiene / tenemos | والداي = هما: tienen. | My parents = they: tienen.
+? Mi hermana y yo ___ un gato. | tenemos / tienen / tengo | أنا وأختي = نحن: tenemos. | My sister and I = we: tenemos.
+? Pablo y Marta ___ una hija. | tienen / tenéis / tiene | بابلو ومارتا = هما: tienen. | Pablo and Marta = they: tienen.
+? Ellas no ___ hermanos. | tienen / tenemos / tiene | ellas: tienen. | ellas: tienen.
+# Tengo veinte años | عمري عشرون سنة | I'm twenty years old
+rule | العمر مع tener وليس ser: Tengo veinte años. | Age takes tener, not ser: Tengo veinte años.
+rule | من 21 إلى 29 كلمة واحدة: veintiuno، veintidós، veintitrés. | 21 to 29 are one word: veintiuno, veintidós, veintitrés.
+rule | من 31 إلى 99 نضع y بين الكلمتين: treinta y dos. | From 31 to 99 put y between the two words: treinta y dos.
+- ¿Cuántos años tienes? | كم عمرك؟ | How old are you?
+- veintiséis | ستة وعشرون، 26 | twenty-six, 26
+- sesenta, setenta | 60، 70 | 60, 70
+- ochenta, noventa | 80، 90 | 80, 90
+- cuarenta y tres | ثلاثة وأربعون، 43 | forty-three, 43
+> ¿Cuántos años tiene tu abuela? – Setenta y dos. | كم عمر جدتك؟ – اثنتان وسبعون سنة. | How old is your grandmother? – Seventy-two.
+> Mi hermano tiene veinticinco años. | أخي عمره خمس وعشرون سنة. | My brother is twenty-five.
+? Yo ___ veinte años. | tengo / soy / es | العمر مع tener: tengo. | Age takes tener: tengo.
+? ¿Cuántos ___ tienes? | años / días / hermanas | السؤال عن العمر: ¿Cuántos años tienes? | Asking about age: ¿Cuántos años tienes?
+? Mi tío tiene 32 años: tiene ___ años. | treinta y dos / treinta dos / dos y treinta | بعد 30 نكتب y: treinta y dos. | After 30 write y: treinta y dos.
+? Treinta y diez son ___. | cuarenta / catorce / sesenta | 30 + 10 = 40: cuarenta. | 30 + 10 = 40: cuarenta.
+? Cincuenta y cincuenta son ___. | cien / cinco / quince | 50 + 50 = 100: cien. | 50 + 50 = 100: cien.
+? Veinte y tres son ___. | veintitrés / trece / treinta y tres | 20 + 3 كلمة واحدة: veintitrés. | 20 + 3 is one word: veintitrés.
+
+@lesson G2 | Mi, tu, su | كتابي، كتابك، كتابه: mi، tu، su | My, your, his: mi, tu, su
+intro | بالعربية نضيف الياء والكاف والهاء في آخر الكلمة. بالإسبانية كلمة صغيرة قبل الاسم: mi casa. | Arabic adds a letter at the end of the word. Spanish puts a small word before the noun, like English: mi casa.
+sum | mi، tu، su، nuestro، vuestro، su. وللجمع نزيد s: mis hermanos. | mi, tu, su, nuestro, vuestro, su. For plurals add s: mis hermanos.
+# mi casa, mis hermanos | mi، tu، su | mi, tu, su
+rule | mi (ـي)، tu (ـك)، su (ـه، ـها): mi padre، tu madre، su hijo. | mi (my), tu (your), su (his, her): mi padre, tu madre, su hijo.
+rule | مع الجمع نزيد s: mi hermano ← mis hermanos. | With a plural add s: mi hermano → mis hermanos.
+rule | tu بلا نبرة = ـك. و tú بنبرة = أنت: Tú eres mi amigo. | tu with no accent = your. tú with an accent = you: Tú eres mi amigo.
+- mi casa | بيتي | my house
+- tu nombre | اسمك | your name
+- su apellido | اسم عائلته أو عائلتها | his or her surname
+- mis tíos | أعمامي أو أخوالي | my uncles and aunts
+- tus libros | كتبك | your books
+> Mi madre y mis tías son de Nablus. | أمي وخالاتي من نابلس. | My mother and my aunts are from Nablus.
+> Omar vive con su hermano. | عمر يسكن مع أخيه. | Omar lives with his brother.
+? Yo tengo un hermano. ___ hermano es alto. | Mi / Tu / Su | عندي أنا: mi. | I have him: mi.
+? Rana tiene un hijo. ___ hijo se llama Leo. | Su / Mi / Tu | عندها هي: su. | She has him: su.
+? ¿Tú tienes un gato? ¿Cómo se llama ___ gato? | tu / tú / mi | «قطك» = tu بلا نبرة. | “Your cat” = tu, no accent.
+? Tengo dos hermanas. ___ hermanas son altas. | Mis / Mi / Sus | الأخوات جمع: mis. | The sisters are plural: mis.
+? ___ eres muy simpático, Pablo. | Tú / Tu / Mi | «أنت» = tú بنبرة. | “You” = tú, with an accent.
+? Omar tiene tres hijos. ___ hijos son guapos. | Sus / Su / Tus | أولاده جمع: sus. | His children are plural: sus.
+# nuestro, vuestro, su | ـنا، ـكم، ـهم | our, your, their
+rule | nuestro (ـنا) وvuestro (ـكم) يتغيّران: nuestro padre، nuestra madre. | nuestro (our) and vuestro (your) change: nuestro padre, nuestra madre.
+rule | للجمع: nuestros hijos، nuestras hijas. | For plurals: nuestros hijos, nuestras hijas.
+rule | su تعني أيضًا «ـهم» و«حضرتك»: su casa = بيتهم أو بيت حضرتك. | su also means “their” and formal “your”: su casa = their house or your house.
+- nuestro abuelo | جدنا | our grandfather
+- nuestra casa | بيتنا | our house
+- vuestro hijo | ابنكم | your son (Spain)
+- su clase | صفهم | their class
+- ¿Cuál es su nombre? | ما اسم حضرتك؟ | What's your name? (formal)
+> Nuestra abuela tiene ochenta años. | جدتنا عمرها ثمانون سنة. | Our grandmother is eighty.
+> Señor Ruiz, ¿cómo se llama su mujer? | سيد رويث، ما اسم زوجتك؟ | Mr Ruiz, what's your wife's name?
+? Somos hermanos. ___ padre es de Amán. | Nuestro / Nuestra / Vuestro | نحن + أب مذكر: nuestro. | We + a masculine noun: nuestro.
+? Vivimos aquí: esta es ___ casa. | nuestra / nuestro / nuestros | casa مؤنث: nuestra. | casa is feminine: nuestra.
+? Vosotros tenéis una hija. ¿Cómo se llama ___ hija? | vuestra / vuestro / nuestra | vosotros + مؤنث: vuestra. | vosotros + feminine: vuestra.
+? Mis tíos tienen una casa. ___ casa es grande. | Su / Tu / Nuestro | «بيتهم» = su casa. | “Their house” = su casa.
+? Señora, ¿cuál es ___ número de teléfono? | su / tu / tus | مع الاحترام: su. | With respect: su.
+? Tenemos dos hijos. ___ hijos son pequeños. | Nuestros / Nuestro / Nuestras | الأولاد جمع مذكر: nuestros. | Masculine plural: nuestros.
+
+@lesson R1 | Lectura: Una foto de familia | نص للقراءة: صورة العائلة | Reading: A family photo
+intro | لاورا من المكسيك وتسكن في مدريد. تُري زميلها صورة عائلتها وتحكي عن كل شخص. | Laura is from Mexico and lives in Madrid. She shows a classmate a photo of her family and tells us about each person.
+sum | فهمنا وصف العائلة، وصرنا نصف صورة لعائلتنا. | We understood the description of a family and can describe a photo of our own.
+# La foto de Laura | صورة لاورا | Laura's photo
+rule | اقرأ وارسم شجرة العائلة: من هو الأب؟ من هي الأخت؟ كم عمر كل واحد؟ | Read and draw the family tree: who is the father, who is the sister, how old is each one?
+- la foto | الصورة | photo
+- la médica | الطبيبة | doctor (a woman)
+- cerca | قريبًا | near, close
+- todos | الجميع | everyone
+> En la foto está mi familia. Somos seis. | في الصورة عائلتي. نحن ستة. | My family is in the photo. There are six of us.
+> Mi padre se llama Diego. Es alto y muy serio. | اسم أبي دييغو. هو طويل وجدّي جدًا. | My father's name is Diego. He is tall and very serious.
+> Mi madre se llama Ana y es médica. Tiene cincuenta años. | اسم أمي آنا وهي طبيبة. عمرها خمسون سنة. | My mother's name is Ana and she's a doctor. She is fifty.
+> Tengo dos hermanos: Luis tiene veinte años y Eva, quince. | عندي أخ وأخت: لويس عمره عشرون سنة وإيفا خمس عشرة. | I have a brother and a sister: Luis is twenty and Eva is fifteen.
+> Mi abuela Rosa vive con mis padres. Es baja y muy simpática. | جدتي روسا تسكن مع والديّ. هي قصيرة ولطيفة جدًا. | My grandmother Rosa lives with my parents. She is short and very nice.
+> Yo vivo en Madrid, pero mi familia vive en México. | أنا أسكن في مدريد لكن عائلتي تسكن في المكسيك. | I live in Madrid, but my family lives in Mexico.
+? En la familia de Laura son ___. | seis / cinco / siete | لاورا: Somos seis. | Laura: Somos seis.
+? El padre de Laura es alto y muy ___. | serio / simpático / bajo | لاورا: Es alto y muy serio. | Laura: Es alto y muy serio.
+? Ana es la ___ de Laura. | madre / hermana / abuela | لاورا: Mi madre se llama Ana. | Laura: Mi madre se llama Ana.
+? Luis tiene ___ años. | veinte / quince / cincuenta | لاورا: Luis tiene veinte años. | Laura: Luis tiene veinte años.
+? La abuela de Laura se llama ___. | Rosa / Eva / Ana | لاورا: mi abuela Rosa. | Laura: mi abuela Rosa.
+? La familia de Laura vive en ___. | México / Madrid / Amán | لاورا: mi familia vive en México. | Laura: mi familia vive en México.
+# Habla de tu familia | تكلم عن عائلتك | Talk about your family
+rule | للعلاقة نستعمل de: la hermana de Laura = أخت لاورا. | To show who belongs to whom use de: la hermana de Laura = Laura's sister.
+rule | كم أنتم؟ Somos seis. | To say how many you are: Somos seis.
+- la hermana de Laura | أخت لاورا | Laura's sister
+- Somos cinco. | نحن خمسة. | There are five of us.
+- Vive con mis padres. | يسكن مع والديّ. | He lives with my parents.
+- Estoy casado. | أنا متزوج (رجل). | I'm married. (a man says it)
+- Estoy soltera. | أنا عزباء (امرأة). | I'm single. (a woman says it)
+> El hermano de Sara vive con su abuela. | أخو سارة يسكن مع جدته. | Sara's brother lives with his grandmother.
+> Somos cinco en casa: mis padres, mis hermanas y yo. | نحن خمسة في البيت: والداي وأختاي وأنا. | There are five of us at home: my parents, my sisters and I.
+? Luis es el hermano ___ Laura. | de / en / con | أخو لاورا: el hermano de Laura. | Laura's brother: el hermano de Laura.
+? En mi casa ___ siete. | somos / tenemos / tengo | كم نحن؟ Somos siete. | How many are we? Somos siete.
+? Mi abuelo vive ___ mis padres. | con / de / y | «مع» = con. | “With” = con.
+? Omar tiene mujer y dos hijos: está ___. | casado / soltero / único | له زوجة = casado. | He has a wife = casado.
+? Eva es la hermana ___ Luis. | de / con / su | أخت لويس: la hermana de Luis. | Luis's sister: la hermana de Luis.
+
+@lesson Q1 | Repaso: unidad 3 | مراجعة الوحدة 3 | Review: unit 3
+intro | مراجعة العائلة والوصف والعمر، والفعل tener، وكلمات mi، tu، su. | Review of family, describing people, age, the verb tener, and mi, tu, su.
+sum | راجعنا الوحدة 3. التالي: الأشياء من حولنا والألوان. | Unit 3 reviewed. Next: the things around us and colours.
+words
+# Mi familia y yo | عائلتي وأنا | My family and I
+rule | tener: tengo، tienes، tiene، tenemos، tenéis، tienen. | tener: tengo, tienes, tiene, tenemos, tenéis, tienen.
+rule | للوصف ser: Es alto. وللعمر tener: Tiene diez años. | Describing takes ser: Es alto. Age takes tener: Tiene diez años.
+- mis primos | أبناء عمي | my cousins
+- nuestra madre | أمنا | our mother
+- noventa años | تسعون سنة | ninety years
+- ¿Cómo es tu tío? | كيف شكل عمك؟ | What's your uncle like?
+> Mi hermana es joven: tiene dieciocho años. | أختي صغيرة: عمرها ثماني عشرة سنة. | My sister is young: she's eighteen.
+> Nuestro abuelo es mayor, pero es muy fuerte. | جدنا كبير في السن لكنه قوي جدًا. | Our grandfather is old, but he's very strong.
+? Mi abuela ___ setenta años. | tiene / es / tengo | العمر مع tener: tiene. | Age takes tener: tiene.
+? Mi abuela ___ muy simpática. | es / tiene / soy | الوصف مع ser: es. | Describing takes ser: es.
+? El hermano de mi padre es mi ___. | tío / primo / abuelo | أخو الأب = العم. | Father's brother = uncle.
+? Tengo dos primos. ___ primos viven en Madrid. | Mis / Mi / Sus | جمع وعندي أنا: mis. | Plural and mine: mis.
+? Mis hermanos y yo ___ una casa. | tenemos / tienen / tenéis | أنا وإخوتي = نحن: tenemos. | My brothers and I = we: tenemos.
+? ¿___ años tienes, Sara? | Cuántos / Cómo / Cuál | العمر: ¿Cuántos años tienes? | Age: ¿Cuántos años tienes?
+? Cuarenta y diez son ___. | cincuenta / catorce / cinco | 40 + 10 = 50: cincuenta. | 40 + 10 = 50: cincuenta.
+? Lina, ¿cómo se llama ___ hermana? | tu / tú / tus | «أختك» = tu بلا نبرة. | “Your sister” = tu, no accent.

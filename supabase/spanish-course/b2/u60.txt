@@ -1,0 +1,210 @@
+@unit 60 | الاقتصاد والمجتمع | Economy and society
+
+@words W1 | عالم الاقتصاد | The economy
+la inflación | التضخّم | inflation | La inflación ha subido otra vez. | ارتفع التضخم مرة أخرى. | Inflation has gone up again. | 📈
+la deuda | الدَّين | debt | Tardaron diez años en pagar la deuda. | احتاجوا عشر سنوات لسداد الدين. | It took them ten years to pay off the debt. | 💳
+la quiebra | الإفلاس | bankruptcy | La fábrica está al borde de la quiebra. | المصنع على حافة الإفلاس. | The factory is on the verge of bankruptcy. | 📉
+la inversión | الاستثمار | investment | Educar es una buena inversión. | التعليم استثمار جيد. | Education is a good investment. | 🌱
+el inversor | المستثمر | investor | El inversor quiere resultados rápidos. | يريد المستثمر نتائج سريعة. | The investor wants quick results. | 💼
+el crecimiento | النموّ | growth | El crecimiento es lento este año. | النمو بطيء هذا العام. | Growth is slow this year. | 📊
+la bolsa de valores | سوق الأسهم | stock exchange | La bolsa de valores abre a las nueve. | تفتح سوق الأسهم في التاسعة. | The stock exchange opens at nine. | 🏦
+la subvención | الدعم المالي | subsidy, grant | Recibieron una subvención para abrir el taller. | حصلوا على دعم مالي لفتح الورشة. | They got a grant to open the workshop. | 💶
+la tasa de paro | معدل البطالة | unemployment rate | La tasa de paro bajó en verano. | انخفض معدل البطالة في الصيف. | The unemployment rate fell in summer. | 🧾
+endeudarse | يستدين | to get into debt | Es peligroso endeudarse para ir de vacaciones. | من الخطر أن تستدين لتذهب في عطلة. | It's risky to get into debt to go on holiday. | 🪙
+rentable | مُربح | profitable | El negocio ya es rentable. | صار المشروع مربحًا. | The business is now profitable. | 💰
+a corto plazo | على المدى القصير | in the short term | Es una solución a corto plazo. | إنه حل على المدى القصير. | It's a short-term solution. | ⏱️
+* Con esta {inflación}, el sueldo no alcanza. | مع هذا التضخم لا يكفي الراتب. | With this inflation, the salary doesn't stretch.
+* Se {endeudaron} para abrir la panadería. | استدانوا ليفتحوا المخبز. | They got into debt to open the bakery.
+* Tiene {deudas} con tres bancos. | عليه ديون لثلاثة مصارف. | He has debts with three banks.
+* Los {inversores} prefieren negocios {rentables}. | يفضّل المستثمرون المشاريع المربحة. | Investors prefer profitable businesses.
+* Sin {subvenciones}, muchos teatros cerrarían. | من دون دعم مالي ستغلق مسارح كثيرة. | Without subsidies, many theatres would close.
+* A largo {plazo}, saldrá más barato. | على المدى الطويل سيكون أرخص. | In the long term it'll be cheaper.
+
+@lesson S1 | Comentar datos | نعلّق على أرقام | Commenting on data
+intro | أمامنا رسم بياني: نقول ماذا ارتفع وماذا انخفض وبكم، ونقدّر الأعداد، ونحذر من المبالغة. | We have a chart: we say what rose and fell and by how much, estimate numbers, and avoid exaggerating.
+sum | Según la gráfica… / Ha aumentado un 5 %. / Ha pasado de… a… / Tres de cada diez… | Según la gráfica… / Ha aumentado un 5 %. / Ha pasado de… a… / Tres de cada diez…
+# Subir, bajar, mantenerse | يرتفع، ينخفض، يستقر | Up, down, steady
+rule | المقدار بـ un: Ha subido un 5 %. ومن… إلى: Ha pasado de 100 a 120. | The amount takes un: Ha subido un 5 %. From… to: Ha pasado de 100 a 120.
+rule | السرعة: ligeramente، de forma progresiva، bruscamente، de golpe. | The speed: ligeramente, de forma progresiva, bruscamente, de golpe.
+rule | الاستقرار: Se mantiene estable en torno al 10 %. | Stability: Se mantiene estable en torno al 10 %.
+- la gráfica muestra | يُظهر الرسم البياني | the chart shows
+- ha pasado de… a… | انتقل من … إلى … | it has gone from… to…
+- mantenerse estable | يبقى مستقرًا | to remain stable
+- bruscamente | بشكل حاد ومفاجئ | sharply
+- el descenso | الانخفاض | the fall
+> El precio del pan ha subido un 8 % en un año. | ارتفع سعر الخبز 8 % في عام. | The price of bread has risen by 8% in a year.
+> La gráfica muestra un descenso progresivo desde 2015. | يُظهر الرسم انخفاضًا تدريجيًا منذ 2015. | The chart shows a gradual fall since 2015.
+? El alquiler ha subido ___ 10 % en dos años. | un / por / de | المقدار: un 10 %. | The amount: un 10 %.
+? El precio ha ___ de 20 a 25 euros. | pasado / subida / llegado | من… إلى: pasar de… a. | From… to: pasar de… a.
+? La tasa se ___ estable: siempre un 12 %. | mantiene / baja / aumenta | لا تغيّر: mantenerse estable. | No change: mantenerse estable.
+? En una sola semana, las ventas cayeron ___. | bruscamente / ligero / estable | مع الفعل ظرف: bruscamente. | The verb needs an adverb: bruscamente.
+? La gráfica ___ un descenso de los precios. | muestra / muestran / demuestre | الفاعل la gráfica: مفرد. | The subject is la gráfica: singular.
+? De 80 a 60: es un ___. | descenso / aumento / crecimiento | أقل من قبل: descenso. | Less than before: descenso.
+# Proporciones y prudencia | النِّسب والحذر | Proportions and caution
+rule | النسب: tres de cada diez، la mitad de، un tercio de، la mayoría de. | Proportions: tres de cada diez, la mitad de, un tercio de, la mayoría de.
+rule | بعد la mayoría de + جمع، الفعل جمع عادة: La mayoría de los jóvenes alquilan. | After la mayoría de + plural, the verb is usually plural: La mayoría de los jóvenes alquilan.
+rule | الحذر: Los datos sugieren que… No significa necesariamente que + subjuntivo. | Caution: Los datos sugieren que… No significa necesariamente que + subjuntivo.
+- uno de cada cuatro | واحد من كل أربعة | one in four
+- un tercio de | ثلث | a third of
+- la mitad de | نصف | half of
+- en torno a | نحو، قرابة | around
+> Dos de cada tres familias alquilan su casa. | عائلتان من كل ثلاث تستأجران بيتهما. | Two out of three families rent their home.
+> Esto no significa necesariamente que vivan mejor. | هذا لا يعني بالضرورة أنهم يعيشون أفضل. | This doesn't necessarily mean that they live better.
+? Tres de ___ diez empleados van en bici. | cada / todo / cualquier | العبارة: tres de cada diez. | The phrase: tres de cada diez.
+? Treinta de sesenta: la ___ de la clase. | mitad / media / tercio | 30 من 60: la mitad. | 30 out of 60: la mitad.
+? Veinte de sesenta: un ___ del grupo. | tercio / tercero / medio | 20 من 60: un tercio. | 20 out of 60: un tercio.
+? Eso no significa que el país ___ más rico. | sea / es / será | معنى منفي: subjuntivo. | A negated meaning: subjuntivo.
+? El paro está en ___ al 11 %. | torno / vuelta / cerca | تقريبًا: en torno a. | Approximately: en torno a.
+? Los datos ___ que la situación mejora, pero no lo prueban. | sugieren / niegan / impiden | بحذر: sugerir. | With caution: sugerir.
+
+@words W2 | التجارة العادلة واللامساواة | Fair trade and inequality
+el comercio justo | التجارة العادلة | fair trade | El café de comercio justo cuesta un poco más. | قهوة التجارة العادلة أغلى قليلًا. | Fair trade coffee costs a little more. | ☕
+el productor | المنتِج | producer | El productor recibe un precio digno. | يحصل المنتج على سعر لائق. | The producer gets a decent price. | 👨‍🌾
+la materia prima | المادة الأولية | raw material | El cacao es la materia prima del chocolate. | الكاكاو هو المادة الأولية للشوكولاتة. | Cocoa is the raw material of chocolate. | 🌰
+la cosecha | الحصاد، المحصول | harvest | La cosecha de aceituna empieza en otoño. | يبدأ قطاف الزيتون في الخريف. | The olive harvest starts in autumn. | 🫒
+el intermediario | الوسيط | middleman | El intermediario se queda con casi todo. | يأخذ الوسيط كل شيء تقريبًا. | The middleman keeps almost everything. | 🔗
+la explotación | الاستغلال | exploitation | Denuncian la explotación de los trabajadores. | يدينون استغلال العمال. | They denounce the exploitation of workers. | ⛏️
+el umbral de pobreza | خط الفقر | poverty line | Muchos viven bajo el umbral de pobreza. | يعيش كثيرون تحت خط الفقر. | Many live below the poverty line. | 📏
+equitativo | منصف | equitable, fair | Buscan un sistema más equitativo. | يبحثون عن نظام أكثر إنصافًا. | They're looking for a fairer system. | 🍰
+la riqueza | الثروة | wealth | La riqueza está en pocas manos. | الثروة في أيدٍ قليلة. | Wealth is in few hands. | 💎
+abastecer | يموّن، يزوّد | to supply | Esta huerta puede abastecer a todo el pueblo. | يستطيع هذا البستان تموين القرية كلها. | This market garden can supply the whole village. | 🚚
+exportar | يصدّر | to export | Quieren exportar aceite a Asia. | يريدون تصدير الزيت إلى آسيا. | They want to export oil to Asia. | 🚢
+desfavorecido | محروم، أقل حظًا | underprivileged | Trabaja en un barrio desfavorecido. | يعمل في حي محروم. | He works in an underprivileged area. | 🏚️
+* Jordania {exporta} fruta y verdura. | يصدّر الأردن الفواكه والخضار. | Jordan exports fruit and vegetables.
+* La {cosecha} de este año ha sido excelente. | كان محصول هذا العام ممتازًا. | This year's harvest has been excellent.
+* Los {productores} venden sin {intermediarios}. | يبيع المنتجون دون وسطاء. | The producers sell without middlemen.
+* La cooperativa {abastece} a veinte tiendas. | تزوّد التعاونية عشرين متجرًا. | The cooperative supplies twenty shops.
+* La {riqueza} del país no llega a todos. | ثروة البلد لا تصل إلى الجميع. | The country's wealth doesn't reach everyone.
+* Ayudan a las familias más {desfavorecidas}. | يساعدون العائلات الأكثر حرمانًا. | They help the most underprivileged families.
+
+@lesson G1 | Del verbo al nombre | من الفعل إلى الاسم | From verb to noun
+intro | لغة الأخبار والتقارير تحب الأسماء: بدل «ارتفعت الأسعار» نكتب «ارتفاع الأسعار». | News and reports love nouns: instead of “prices rose” we write “the rise in prices”.
+sum | اللاحقة -ción للمؤنث و-miento للمذكر، وأسماء قصيرة: el aumento، la subida، el cierre. Los precios suben ← la subida de los precios. | -ción is feminine, -miento masculine, plus short nouns: el aumento, la subida, el cierre. Los precios suben → la subida de los precios.
+# Los sufijos y su género | اللواحق وجنسها | Endings and their gender
+rule | اللاحقتان -ción و-sión للمؤنث: crear ← la creación، invertir ← la inversión. | -ción and -sión are feminine: crear → la creación, invertir → la inversión.
+rule | اللاحقة -miento للمذكر: crecer ← el crecimiento، lanzar ← el lanzamiento. | -miento is masculine: crecer → el crecimiento, lanzar → el lanzamiento.
+rule | أسماء قصيرة: aumentar ← el aumento، cerrar ← el cierre، subir ← la subida، comprar ← la compra. | Short nouns: aumentar → el aumento, cerrar → el cierre, subir → la subida, comprar → la compra.
+- la reducción | التخفيض | reduction
+- el lanzamiento | الإطلاق | launch
+- el cierre | الإغلاق | closure
+- la pérdida | الخسارة | loss
+- el desarrollo | التطوير، التنمية | development
+> El cierre de la fábrica dejó a ochenta personas sin trabajo. | ترك إغلاق المصنع ثمانين شخصًا بلا عمل. | The factory closure left eighty people without work.
+> La creación de empleo es la prioridad. | خلق فرص العمل هو الأولوية. | Job creation is the priority.
+? reducir los gastos → la ___ de los gastos | reducción / reducimiento / reducida | reducir ← la reducción. | reducir → la reducción.
+? la empresa crece → ___ de la empresa | el crecimiento / la crecimiento / la crecición | اللاحقة -miento للمذكر: el crecimiento. | -miento is masculine: el crecimiento.
+? cierran el banco → el ___ del banco | cierre / cierro / cerrado | الاسم القصير: el cierre. | The short noun: el cierre.
+? perder dinero → la ___ de dinero | pérdida / perdición / perdida | الخسارة: la pérdida، بعلامة. | Loss: la pérdida, with an accent.
+? los precios suben → la ___ de los precios | subida / subición / subimiento | subir ← la subida. | subir → la subida.
+? lanzan un producto → el ___ de un producto | lanzamiento / lanzación / lanzada | lanzar ← el lanzamiento. | lanzar → el lanzamiento.
+# Escribir titulares | نكتب عناوين | Writing headlines
+rule | الفاعل والمفعول بـ de: Venden el hospital ← la venta del hospital. | Subject and object take de: Venden el hospital → la venta del hospital.
+rule | الظرف يصير صفة: suben rápidamente ← una subida rápida. | The adverb becomes an adjective: suben rápidamente → una subida rápida.
+rule | مَن فعله بـ por parte de: la compra del solar por parte del banco. | The doer takes por parte de: la compra del solar por parte del banco.
+- la puesta en marcha | بدء التشغيل | start-up, launch
+- la toma de decisiones | اتخاذ القرارات | decision-making
+- por parte de | من جانب | by, on the part of
+- la falta de acuerdo | غياب الاتفاق | lack of agreement
+> «Fuerte subida del precio del aceite». | «ارتفاع حاد في سعر الزيت». | “Sharp rise in the price of oil.”
+> La puesta en marcha del plan depende del ministerio. | يتوقف بدء تنفيذ الخطة على الوزارة. | Launching the plan depends on the ministry.
+? El paro baja lentamente. → ___ del paro | Lenta bajada / Lento bajada / Lentamente bajada | bajada مؤنث وتحتاج صفة: lenta. | bajada is feminine and needs an adjective: lenta.
+? Llegan los turistas. → la llegada ___ turistas | de los / los / a los | الفاعل يأخذ de. | The subject takes de.
+? Todos toman decisiones. → la ___ de decisiones | toma / tomada / tomadura | العبارة: la toma de decisiones. | The phrase: la toma de decisiones.
+? la venta del edificio por ___ de un inversor | parte / causa / medio | مَن فعله: por parte de. | The doer: por parte de.
+? Ponen en marcha la app. → la ___ en marcha de la app | puesta / ponida / posición | العبارة: la puesta en marcha. | The phrase: la puesta en marcha.
+? Mejoran las condiciones. → la ___ de las condiciones | mejora / mejor / mejorada | mejorar ← la mejora. | mejorar → la mejora.
+
+@lesson G2 | Más de lo que, el doble de | مقارنات دقيقة | Precise comparisons
+intro | نقارن مع جملة كاملة: «أغلى مما ظننت»، ومع أعداد: «ضعف»، «ثلاث مرات أكثر». | Comparing with a whole clause: “dearer than I thought”, and with numbers: “twice as”, “three times more”.
+sum | más caro de lo que pensaba / más gente de la que esperaba / más de cien / el doble de / tres veces más que. | más caro de lo que pensaba / más gente de la que esperaba / más de cien / el doble de / tres veces más que.
+# Más de lo que pensaba | أكثر مما ظننت | More than I thought
+rule | مع صفة أو فعل: Es más caro de lo que pensaba. | With an adjective or verb: Es más caro de lo que pensaba.
+rule | مع اسم يطابق: más dinero del que tengo، más gente de la que cabe، más días de los que dijo. | With a noun it agrees: más dinero del que tengo, más gente de la que cabe, más días de los que dijo.
+rule | مع عدد de لا que: más de cien euros. لكن no más que = فقط: No tengo más que cien euros. | With a number de, not que: más de cien euros. But no más que = only: No tengo más que cien euros.
+- más de lo necesario | أكثر من اللازم | more than necessary
+- menos de lo esperado | أقل من المتوقع | less than expected
+- peor de lo que creía | أسوأ مما كنت أظن | worse than I thought
+- más de la mitad | أكثر من النصف | more than half
+> La crisis fue más larga de lo que habían anunciado. | كانت الأزمة أطول مما أعلنوا. | The crisis was longer than they had announced.
+> Vinieron más personas de las que esperábamos. | جاء أشخاص أكثر مما توقعنا. | More people came than we expected.
+? El curso es más difícil de ___ parecía. | lo que / que / el que | مع صفة: de lo que. | With an adjective: de lo que.
+? Compró más manzanas de ___ necesitaba. | las que / lo que / los que | manzanas مؤنث جمع: de las que. | manzanas is feminine plural: de las que.
+? Gasta más dinero ___ gana. | del que / de la que / de los que | dinero مذكر مفرد: del que. | dinero is masculine singular: del que.
+? El proyecto cuesta más ___ un millón de euros. | de / que / a | قبل عدد: más de. | Before a number: más de.
+? No pongas más sal de lo ___. | necesario / necesaria / necesidad | العبارة: de lo necesario. | The phrase: de lo necesario.
+? Había menos sillas de ___ pedimos. | las que / que / la que | sillas مؤنث جمع: de las que. | sillas is feminine plural: de las que.
+# El doble de, cuanto, cada vez más | ضعف، بقدر ما، أكثر فأكثر | Double, as much as, ever more
+rule | مضاعفات: Gana el doble que yo. Cuesta tres veces más que antes. | Multiples: Gana el doble que yo. Cuesta tres veces más que antes.
+rule | أكثر فأكثر أو أقل فأقل: cada vez más، cada vez menos. Es cada vez más caro. | cada vez más / menos = more and more / less and less: Es cada vez más caro.
+rule | cuanto = كل ما: Gasta cuanto gana = todo lo que gana. | cuanto = all that: Gasta cuanto gana = todo lo que gana.
+- el doble de lo normal | ضعف المعتاد | twice the usual
+- la mitad que antes | نصف ما كان سابقًا | half as much as before
+- cada vez menos | أقل فأقل | less and less
+- tres veces más | ثلاث مرات أكثر | three times more
+> Trabajan el doble y cobran la mitad. | يعملون الضعف ويتقاضون النصف. | They work twice as much and earn half.
+> Hizo cuanto pudo para salvar la empresa. | فعل كل ما يستطيع لإنقاذ الشركة. | He did all he could to save the company.
+? Yo gano mil y él dos mil: gana ___ que yo. | el doble / la mitad / igual | 2000 = ضعف 1000. | 2,000 = twice 1,000.
+? La vida es ___ vez más cara. | cada / alguna / toda | أكثر فأكثر: cada vez más. | More and more: cada vez más.
+? El piso cuesta tres ___ más que en 2000. | veces / vez / tiempos | تكرار العدد: tres veces más. | Multiplying: tres veces más.
+? Antes costaba diez y ahora cinco: cuesta la ___ que antes. | mitad / media / doble | 5 = نصف 10. | 5 = half of 10.
+? Hicimos ___ pudimos, pero no bastó. | cuanto / cuantos / cual | كل ما: cuanto. | All that: cuanto.
+? Pagamos el doble ___ lo normal por el hotel. | de / a / con | العبارة: el doble de lo normal. | The phrase: el doble de lo normal.
+
+@lesson R1 | El precio de una camiseta | ثمن قميص | The price of a T-shirt
+intro | تحقيق قصير: مَن يربح حين ندفع عشرة يورو ثمن قميص؟ (الأرقام مثال للشرح.) | A short report: who earns what when we pay ten euros for a T-shirt? (The figures are an example.)
+sum | قرأنا كيف يُقسَّم السعر، وما الذي يستطيع المستهلك أن يسأل عنه. | We read how a price is divided and what a consumer can ask about.
+# ¿A quién le pagamos? | لمن ندفع؟ | Who are we paying?
+rule | تابع الأرقام: من يأخذ أكثر؟ ومن يأخذ أقل؟ | Follow the figures: who gets most, and who least?
+- la etiqueta | البطاقة، الملصق | label
+- la costurera | الخيّاطة | seamstress
+- el céntimo | السنت | cent
+- quedarse con | يأخذ لنفسه | to keep
+> Una profesora de instituto llevó a clase una camiseta de diez euros y una pregunta. | أحضرت معلمة ثانوي إلى الصف قميصًا ثمنه عشرة يورو وسؤالًا. | A secondary school teacher took to class a ten-euro T-shirt and a question.
+> «¿Cuánto gana la costurera?». Los alumnos respondieron: dos euros, quizá tres. | «كم تربح الخياطة؟». أجاب الطلاب: يوروان، وربما ثلاثة. | “How much does the seamstress earn?” The students answered: two euros, maybe three.
+> En el ejemplo que ella había preparado, ganaba menos de veinte céntimos. | في المثال الذي أعدّته كانت تربح أقل من عشرين سنتًا. | In the example she had prepared, the seamstress earned less than twenty cents.
+> La tienda se quedaba con la mitad; el resto se iba en transporte, tela y publicidad. | كان المتجر يأخذ النصف، ويذهب الباقي للنقل والقماش والإعلان. | The shop kept half; the rest went on transport, fabric and advertising.
+> Un chico propuso no comprar nunca más; una compañera, preguntar antes de comprar. | اقترح فتى عدم الشراء أبدًا، واقترحت زميلة أن نسأل قبل الشراء. | A boy suggested never buying again; a classmate, asking before buying.
+> La clase escribió a cinco marcas. Contestó una sola, y dio las gracias por la pregunta. | كتب الصف إلى خمس شركات. أجابت واحدة فقط وشكرتهم على السؤال. | The class wrote to five brands. Only one replied, and thanked them for the question.
+? La camiseta costaba ___. | diez euros / tres euros / veinte euros | una camiseta de diez euros. | una camiseta de diez euros.
+? Los alumnos creían que la costurera ganaba ___. | más de lo que gana / menos de lo que gana / nada | respondieron dos o tres euros. | respondieron dos o tres euros.
+? En el ejemplo, la tienda recibía ___. | cinco euros / dos euros / veinte céntimos | la mitad de diez. | la mitad de diez.
+? La compañera propuso ___. | informarse antes / no comprar más / comprar menos ropa | preguntar antes de comprar. | preguntar antes de comprar.
+? ¿Cuántas marcas no contestaron? ___. | Cuatro / Cinco / Una | cinco marcas, contestó una sola. | cinco marcas, contestó una sola.
+? La profesora quería que los alumnos ___. | se hicieran preguntas / aprendieran a coser / cambiaran de tienda | llevó a clase una pregunta. | llevó a clase una pregunta.
+# Verbos del dinero | أفعال المال | Money verbs
+rule | quedarse con algo = يأخذه: Se quedó con el cambio. | quedarse con algo = to keep it: Se quedó con el cambio.
+rule | irse en = يُنفق على: El sueldo se me va en el alquiler. | irse en = to be spent on: El sueldo se me va en el alquiler.
+rule | proponer + مصدر أو que + subjuntivo: Propongo salir. Propongo que salgamos. | proponer + infinitive or que + subjuntivo: Propongo salir. Propongo que salgamos.
+- el resto | الباقي | the rest
+- dar las gracias por | يشكر على | to thank for
+- salir caro | يكلّف غاليًا | to turn out expensive
+- a la larga | مع الوقت، في النهاية | in the long run
+> Lo barato, a la larga, sale caro. | الرخيص يكلّف غاليًا مع الوقت. | In the long run, cheap things turn out expensive.
+> Se me va medio sueldo en gasolina. | يذهب نصف راتبي على البنزين. | Half my salary goes on petrol.
+? Quédate ___ el cambio, gracias. | con / de / en | quedarse con. | quedarse con.
+? El dinero se nos va ___ facturas. | en / de / por | irse en = يُنفق على. | irse en = to be spent on.
+? Propongo que ___ un fondo común. | hagamos / hacemos / haremos | proponer que + subjuntivo. | proponer que + subjuntivo.
+? Nos dio las gracias ___ la ayuda. | por / de / a | dar las gracias por. | dar las gracias por.
+? La reparación nos ha ___ muy cara: quinientos euros. | salido / pasado / puesto | العبارة: salir caro. | The phrase: salir caro.
+? A la ___, estudiar es rentable. | larga / largo / largura | العبارة: a la larga. | The phrase: a la larga.
+
+@lesson Q1 | Repaso: unidad 60 | مراجعة الوحدة 60 | Review: unit 60
+intro | مراجعة الأرقام والأسماء والمقارنات الدقيقة. | Review of figures, nouns and precise comparisons.
+sum | راجعنا الوحدة 60. التالي: الفن والجمال. | Unit 60 reviewed. Next: art and beauty.
+words
+# Cuentas claras | حسابات واضحة | Clear accounts
+rule | más de lo que + جملة، más de + عدد. واللاحقة -ción مؤنث، -miento مذكر. | más de lo que + clause, más de + number. -ción feminine, -miento masculine.
+- costar un ojo de la cara | يكلّف ثروة | to cost an arm and a leg
+- llegar a fin de mes | يكفيه راتبه حتى آخر الشهر | to make ends meet
+- estar sin un duro | مفلس (عامية إسبانيا) | to be broke (Spain)
+- apretarse el cinturón | يشدّ الحزام، يقتصد | to tighten one's belt
+> Con dos hijos y un sueldo, les cuesta llegar a fin de mes. | بولدين وراتب واحد يصعب عليهم إكمال الشهر. | With two children and one salary, they struggle to make ends meet.
+> La reparación me costó un ojo de la cara. | كلّفني التصليح ثروة. | The repair cost me an arm and a leg.
+? La obra duró más de lo ___ habían previsto. | que / cual / cuanto | de lo que + جملة. | de lo que + clause.
+? Todo sube: la ___ está en un 9 %. | inflación / subvención / cosecha | ارتفاع الأسعار: la inflación. | Rising prices: la inflación.
+? desarrollar la región → ___ de la región | el desarrollo / la desarrollación / el desarrollamiento | desarrollar ← el desarrollo. | desarrollar → el desarrollo.
+? La empresa no pudo pagar y acabó en ___. | quiebra / riqueza / crecimiento | الإفلاس: la quiebra. | Bankruptcy: la quiebra.
+? Uno de ___ cinco jóvenes busca trabajo. | cada / todos / los que | العبارة: uno de cada cinco. | The phrase: uno de cada cinco.
+? Había más ruido ___ esperábamos. | del que / de la que / de los que | ruido مذكر مفرد: del que. | ruido is masculine singular: del que.
+? El negocio gana dinero: es ___. | rentable / desfavorecido / a corto plazo | مُربح: rentable. | Profitable: rentable.
+? Hay que gastar menos: toca apretarse el ___. | cinturón / ojo / plazo | العبارة: apretarse el cinturón. | The phrase: apretarse el cinturón.

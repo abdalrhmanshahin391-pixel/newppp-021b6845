@@ -1,0 +1,231 @@
+@unit 6 | الوقت والمواعيد | Time and plans
+
+@words W1 | الأيام والوقت | Days and time words
+el lunes | يوم الاثنين | Monday | El lunes estudio en casa. | يوم الاثنين أدرس في البيت. | On Monday I study at home. | 😴
+el jueves | يوم الخميس | Thursday | El jueves tengo clase de español. | يوم الخميس عندي درس إسبانية. | On Thursday I have a Spanish class. | 📌
+el sábado | يوم السبت | Saturday | El sábado no trabajo. | يوم السبت لا أعمل. | I don't work on Saturday. | 🎉
+el domingo | يوم الأحد | Sunday | El domingo es mi día libre. | يوم الأحد هو يوم عطلتي. | Sunday is my day off. | ☀️
+la semana | الأسبوع | week | Trabajo cinco días a la semana. | أعمل خمسة أيام في الأسبوع. | I work five days a week. | 🗓️
+hoy | اليوم | today | Hoy es viernes. | اليوم الجمعة. | Today is Friday. | 📍
+mañana | غدًا | tomorrow | Mañana llego temprano. | غدًا أصل باكرًا. | I'll arrive early tomorrow. | ➡️
+ahora | الآن | now | Ahora estudio español. | الآن أدرس الإسبانية. | I'm studying Spanish now. | ⏱️
+la hora | الساعة (الوقت) | hour, time | ¿Qué hora es, por favor? | كم الساعة من فضلك؟ | What time is it, please? | 🕐
+el mediodía | الظهر | noon, midday | Al mediodía descanso un poco. | عند الظهر أرتاح قليلًا. | At noon I rest a little. | 🌞
+el minuto | الدقيقة | minute | Un minuto, por favor. | دقيقة من فضلك. | One minute, please. | ⏳
+tarde | متأخرًا | late | El autobús llega tarde hoy. | الحافلة تصل متأخرة اليوم. | The bus is late today. | 🐢
+* Son las {dos} y media. | الساعة الثانية والنصف. | It's half past two.
+* La clase es a las {nueve}. | الدرس الساعة التاسعة. | The class is at nine.
+* ¿A qué {hora} quedamos? | في أي ساعة نلتقي؟ | What time shall we meet?
+* Hoy es {martes}. | اليوم الثلاثاء. | Today is Tuesday.
+* El {miércoles} no hay clase. | يوم الأربعاء لا يوجد درس. | There's no class on Wednesday.
+* ¿Quedamos el fin de {semana}? | هل نلتقي في عطلة نهاية الأسبوع؟ | Shall we meet at the weekend?
+
+@lesson S1 | ¿Quedamos a las cinco? | هل نلتقي الساعة الخامسة؟ | Shall we meet at five?
+intro | نسأل عن الساعة، ونتفق على موعد مع صديق: أي يوم؟ في أي ساعة؟ أين؟ | We ask the time and arrange to meet a friend: which day, what time and where.
+sum | صرنا نقول: Son las tres. La clase es a las cinco. ¿Quedamos el sábado? | We can say: Son las tres. La clase es a las cinco. ¿Quedamos el sábado?
+# ¿Qué hora es? | كم الساعة؟ | What time is it?
+rule | الساعة الواحدة مفرد: Es la una. والباقي جمع: Son las dos، son las tres. | One o'clock is singular: Es la una. The others are plural: Son las dos, son las tres.
+rule | نزيد الدقائق مع y: y cuarto (والربع)، y media (والنصف)، y diez. | Add minutes with y: y cuarto (quarter past), y media (half past), y diez (ten past).
+rule | بعد النصف نطرح مع menos: las tres menos cuarto = الثالثة إلا ربعًا. | After half past, use menos: las tres menos cuarto = quarter to three.
+- Es la una. | الساعة الواحدة. | It's one o'clock.
+- Son las cuatro y media. | الساعة الرابعة والنصف. | It's half past four.
+- Son las seis y cuarto. | الساعة السادسة والربع. | It's quarter past six.
+- Son las diez menos cuarto. | الساعة العاشرة إلا ربعًا. | It's quarter to ten.
+- ¿Tienes hora? | هل تعرف كم الساعة؟ | Do you have the time?
+> ¿Qué hora es? – Son las ocho y diez. | كم الساعة؟ – الثامنة وعشر دقائق. | What time is it? – It's ten past eight.
+> Es la una y media. Ahora descanso. | الساعة الواحدة والنصف. الآن أرتاح. | It's half past one. Now I'm having a rest.
+? ¿Qué hora ___? | es / son / hay | السؤال دائمًا: ¿Qué hora es? | The question is always: ¿Qué hora es?
+? ___ las cuatro. | Son / Es / Hay | أربع ساعات جمع: Son las cuatro. | Four is plural: Son las cuatro.
+? ___ la una y cuarto. | Es / Son / Hay | الواحدة مفرد: Es la una. | One is singular: Es la una.
+? 5:30: son las cinco y ___. | media / cuarto / medio | النصف = y media. | Half past = y media.
+? 7:15: son las siete y ___. | cuarto / media / cuatro | الربع = y cuarto. | Quarter past = y cuarto.
+? 8:45: son las nueve ___ cuarto. | menos / y / más | التاسعة إلا ربعًا: menos cuarto. | Quarter to nine: menos cuarto.
+# ¿A qué hora es la clase? | متى الدرس؟ | What time is the class?
+rule | لوقت الموعد نضع a: La clase es a las nueve. | For the time of an event use a: La clase es a las nueve.
+rule | للأيام نضع el وليس en: El lunes trabajo. | For days use el, not en: El lunes trabajo.
+rule | كل اثنين: los lunes. من… إلى: de lunes a viernes. | Every Monday: los lunes. From… to: de lunes a viernes.
+- a las nueve de la mañana | الساعة 9 صباحًا | at 9 in the morning
+- a las seis de la tarde | الساعة 6 مساءً | at 6 in the evening
+- el viernes | يوم الجمعة | on Friday
+- los martes | أيام الثلاثاء | on Tuesdays
+- de lunes a miércoles | من الاثنين إلى الأربعاء | from Monday to Wednesday
+> La clase es los martes a las seis de la tarde. | الدرس أيام الثلاثاء الساعة السادسة مساءً. | The class is on Tuesdays at six in the evening.
+> Trabajo de domingo a jueves. | أعمل من الأحد إلى الخميس. | I work from Sunday to Thursday.
+? La clase es ___ las diez. | a / en / de | وقت الموعد مع a. | The time of an event takes a.
+? ___ viernes no trabajo. | El / En / A | اليوم مع el: el viernes. | Days take el: el viernes.
+? Trabajo de lunes ___ jueves. | a / y / en | من… إلى: de… a. | From… to: de… a.
+? El médico llega a las ocho ___ la mañana. | de / con / a | بعد الساعة: de la mañana. | After the hour: de la mañana.
+? El tren llega a ___ una. | la / las / el | الواحدة مفرد: a la una. | One is singular: a la una.
+? Todos ___ martes estudio con Sara. | los / el / las | كل ثلاثاء: todos los martes. | Every Tuesday: todos los martes.
+# ¿Quedamos? | هل نلتقي؟ | Shall we meet?
+rule | quedar يعني نتفق على لقاء: ¿Quedamos mañana? | quedar means to arrange to meet: ¿Quedamos mañana?
+rule | نوافق: Vale. Perfecto. Muy bien. وفي أمريكا اللاتينية نسمع كثيرًا: Está bien. | To agree: Vale. Perfecto. Muy bien. In Latin America you often hear: Está bien.
+rule | نعتذر ونقترح: Lo siento، el lunes trabajo. ¿Y el martes? | Say sorry and suggest: Lo siento, el lunes trabajo. ¿Y el martes?
+- ¿Quedamos mañana? | هل نلتقي غدًا؟ | Shall we meet tomorrow?
+- ¿Dónde quedamos? | أين نلتقي؟ | Where shall we meet?
+- Vale, perfecto. | حسنًا، ممتاز. | OK, perfect.
+- Lo siento, no puedo. | آسف، لا أستطيع. | Sorry, I can't.
+- Nos vemos el sábado. | نلتقي يوم السبت. | See you on Saturday.
+> ¿Quedamos a las siete? – Vale, a las siete. | نلتقي السابعة؟ – حسنًا، السابعة. | Shall we meet at seven? – OK, at seven.
+> Lo siento, el jueves trabajo. ¿Y el viernes? | آسف، يوم الخميس أعمل. والجمعة؟ | Sorry, I work on Thursday. What about Friday?
+? ¿___ mañana a las cinco? – Vale. | Quedamos / Hay / Somos | نقترح موعدًا: ¿Quedamos? | To suggest meeting: ¿Quedamos?
+? ¿Quedamos el sábado? – ___, el sábado trabajo. | Lo siento / Vale / Perfecto | لا يستطيع، فيعتذر: Lo siento. | He can't, so he says sorry: Lo siento.
+? ¿A qué ___ quedamos? – A las seis. | hora / día / número | الجواب ساعة: ¿A qué hora? | The answer is a time: ¿A qué hora?
+? ¿Dónde quedamos? – ___ | En la calle Sol. / A las ocho. / El martes. | نسأل عن المكان: En la calle Sol. | The question is about a place: En la calle Sol.
+? ¿Quedamos mañana? – ___, perfecto. | Vale / Lo siento / Nada | نوافق بـ Vale. | We agree with Vale.
+? Muy bien, nos ___ el domingo. | vemos / hay / somos | العبارة: Nos vemos. | The phrase: Nos vemos.
+
+@words W2 | أفعال -er و-ir | -er and -ir verbs
+comer | يأكل | to eat | Me gusta comer en casa. | أحب أن آكل في البيت. | I like eating at home. | 🍽️
+beber | يشرب | to drink | Es bueno beber agua. | شرب الماء مفيد. | It's good to drink water. | 🥤
+leer | يقرأ | to read | Me gusta leer por la noche. | أحب أن أقرأ ليلًا. | I like reading at night. | 📚
+escribir | يكتب | to write | Necesito escribir mi nombre aquí. | أحتاج أن أكتب اسمي هنا. | I need to write my name here. | ✍️
+vivir | يسكن، يعيش | to live | Es bonito vivir en Irbid. | العيش في إربد جميل. | It's nice to live in Irbid. | 🏠
+abrir | يفتح | to open | ¿Puedes abrir la ventana? | هل يمكنك أن تفتح النافذة؟ | Can you open the window? | 🔓
+aprender | يتعلّم | to learn | Es fácil aprender español. | تعلّم الإسبانية سهل. | It's easy to learn Spanish. | 🧠
+comprender | يفهم | to understand | Ahora puedo comprender el libro. | الآن أستطيع أن أفهم الكتاب. | Now I can understand the book. | 💡
+correr | يركض | to run | Me gusta correr por la mañana. | أحب أن أركض صباحًا. | I like running in the morning. | 🏃
+recibir | يستقبل، يتلقّى | to receive | Es bonito recibir una carta. | من الجميل أن تتلقى رسالة. | It's nice to get a letter. | 📬
+vender | يبيع | to sell | Necesito vender mi coche viejo. | أحتاج أن أبيع سيارتي القديمة. | I need to sell my old car. | 🏷️
+decidir | يقرّر | to decide | Necesito decidir la hora hoy. | أحتاج أن أقرّر الساعة اليوم. | I need to decide the time today. | 🤔
+* {Como} en casa con mi familia. | آكل في البيت مع عائلتي. | I eat at home with my family.
+* Mis tíos {viven} en México. | أعمامي يسكنون في المكسيك. | My uncles live in Mexico.
+* ¿{Lees} mucho, Omar? | هل تقرأ كثيرًا يا عمر؟ | Do you read a lot, Omar?
+* La tienda {abre} a las diez. | المحل يفتح الساعة العاشرة. | The shop opens at ten.
+* {Aprendemos} español de lunes a jueves. | نتعلّم الإسبانية من الاثنين إلى الخميس. | We learn Spanish from Monday to Thursday.
+* Mañana {voy} al hospital. | غدًا أذهب إلى المستشفى. | I'm going to the hospital tomorrow.
+
+@lesson G1 | Los verbos en -er, -ir | أفعال -er و-ir | -er and -ir verbs
+intro | بقي نوعان من الأفعال: -er مثل comer، و-ir مثل vivir. نهاياتهما متشابهة، فنتعلّمهما معًا. | Two kinds of verb are left: -er, like comer, and -ir, like vivir. Their endings are nearly the same, so we learn them together.
+sum | -er: -o، -es، -e، -emos، -éis، -en. و-ir تختلف فقط في -imos و-ís. | -er: -o, -es, -e, -emos, -éis, -en. -ir differs only in -imos and -ís.
+# como, comes, come | المفرد | One person
+rule | نحذف -er أو -ir ونضيف: -o، -es، -e: como، comes، come. | Take off -er or -ir and add -o, -es, -e: como, comes, come.
+rule | vivir بالطريقة نفسها: vivo، vives، vive. | vivir works the same way: vivo, vives, vive.
+rule | مع -ar نقول habla، ومع -er و-ir نقول come، vive. | With -ar we say habla, but with -er and -ir: come, vive.
+- yo como | أنا آكل | I eat
+- tú bebes | أنت تشرب | you drink
+- él escribe | هو يكتب | he writes
+- ella lee | هي تقرأ | she reads
+- usted vive | حضرتك تسكن | you live (formal)
+> Vivo en Madrid y aprendo español. | أسكن في مدريد وأتعلّم الإسبانية. | I live in Madrid and I'm learning Spanish.
+> Mi abuelo lee por la mañana y bebe té. | جدي يقرأ صباحًا ويشرب الشاي. | My grandfather reads in the morning and drinks tea.
+? Yo ___ en Amán. | vivo / vive / vives | yo: -o. | yo: -o.
+? Mi madre ___ un libro. | lee / lea / lees | أمي = هي: -e. | My mother = she: -e.
+? Tú ___ mucho café, Zaid. | bebes / bebe / bebas | tú: -es. | tú: -es.
+? El profesor ___ en la pizarra. | escribe / escriba / escribes | المعلّم = هو: -e. | The teacher = he: -e.
+? Yo no ___ a mi profesor: habla muy rápido. | comprendo / comprende / comprendes | yo: -o. | yo: -o.
+? ¿Usted ___ aquí, señora? | come / comes / como | usted: -e. | usted: -e.
+# comemos, vivimos | الجمع | More than one person
+rule | مع nosotros: -er ← -emos، و-ir ← -imos: comemos، vivimos. | nosotros: -er → -emos, -ir → -imos: comemos, vivimos.
+rule | مع vosotros: coméis، vivís. | vosotros: coméis, vivís.
+rule | مع ellos النهاية واحدة: comen، viven. | ellos has one ending for both: comen, viven.
+- nosotros bebemos | نحن نشرب | we drink
+- nosotros abrimos | نحن نفتح | we open
+- vosotros aprendéis | أنتم تتعلّمون | you learn (a group)
+- vosotros escribís | أنتم تكتبون | you write (a group)
+- ellos corren | هم يركضون | they run
+> Comemos a las dos y bebemos agua. | نأكل الساعة الثانية ونشرب الماء. | We eat at two and drink water.
+> Mis primos viven y estudian en Valencia. | أبناء عمي يسكنون ويدرسون في بلنسية. | My cousins live and study in Valencia.
+? Nosotros ___ en casa. | comemos / comen / coméis | -er مع nosotros: -emos. | -er with nosotros: -emos.
+? Mi mujer y yo ___ en Madrid. | vivimos / viven / vivís | -ir مع nosotros: -imos. | -ir with nosotros: -imos.
+? Los niños ___ en la calle. | corren / corran / corre | الأولاد = هم: -en. | The boys = they: -en.
+? ¿Vosotros ___ la mochila? | compartís / compartimos / comparten | -ir مع vosotros: -ís. | -ir with vosotros: -ís.
+? Vosotros ___ mucho en clase. | aprendéis / aprendemos / aprenden | -er مع vosotros: -éis. | -er with vosotros: -éis.
+? Las tiendas ___ a las diez. | abren / abran / abre | المحلات = هي جمع: -en. | The shops = they: -en.
+
+@lesson G2 | Ir: voy a, voy al | أذهب إلى… | Going places: ir a
+intro | الفعل ir (يذهب) شاذ وقصير جدًا: voy، vas، va. وبعده غالبًا a. ثم نتعلّم كلمات السؤال. | The verb ir (to go) is irregular and very short: voy, vas, va. It is usually followed by a. Then we learn the question words.
+sum | voy، vas، va، vamos، vais، van + a. وتذكّر: a + el = al. | voy, vas, va, vamos, vais, van + a. Remember: a + el = al.
+# Voy al trabajo | أذهب إلى العمل | I go to work
+rule | الفعل ir: voy، vas، va، vamos، vais، van. | The verb ir: voy, vas, va, vamos, vais, van.
+rule | بعده a ثم المكان: Voy a Madrid. Voy a la oficina. | After it comes a + place: Voy a Madrid. Voy a la oficina.
+rule | a + el = al: نقول Voy al hospital. | a + el = al: Voy al hospital.
+- voy a la clase | أذهب إلى الصف | I go to the class
+- vas a casa | تذهب إلى البيت | you go home
+- va al trabajo | يذهب إلى العمل | he goes to work
+- vamos a Irbid | نذهب إلى إربد | we go to Irbid
+- van en autobús | يذهبون بالحافلة | they go by bus
+> El sábado vamos a casa de mis abuelos. | يوم السبت نذهب إلى بيت جديّ. | On Saturday we go to my grandparents' house.
+> Omar va al trabajo en autobús. | عمر يذهب إلى العمل بالحافلة. | Omar goes to work by bus.
+? Yo ___ a la oficina. | voy / vas / va | yo: voy. | yo: voy.
+? Mis padres ___ a Madrid mañana. | van / va / vamos | والداي = هما: van. | My parents = they: van.
+? Voy ___ hospital. | al / a el / a la | a + el = al. | a + el = al.
+? Sara va ___ universidad. | a la / al / en la | universidad مؤنث: a la. | universidad is feminine: a la.
+? Pablo y yo ___ a clase juntos. | vamos / van / vais | بابلو وأنا = نحن: vamos. | Pablo and I = we: vamos.
+? ¿Tú ___ a casa ahora? | vas / va / vais | tú: vas. | tú: vas.
+# ¿Quién? ¿Cuándo? ¿Por qué? | كلمات السؤال | Question words
+rule | كلمة السؤال تأتي أولًا وعليها نبرة: ¿Cuándo vas? ¿Dónde vives? | The question word comes first and has an accent: ¿Cuándo vas? ¿Dónde vives?
+rule | «إلى أين» = adónde: ¿Adónde vas? و«مع من» = con quién. | “Where to” = adónde: ¿Adónde vas? “Who with” = con quién.
+rule | السؤال por qué كلمتان، والجواب porque كلمة واحدة بلا نبرة. | The question por qué is two words; the answer porque is one word with no accent.
+- ¿Adónde vas? | إلى أين تذهب؟ | Where are you going?
+- ¿Cuándo es la clase? | متى الدرس؟ | When is the class?
+- ¿Con quién vives? | مع من تسكن؟ | Who do you live with?
+- ¿Por qué corres? | لماذا تركض؟ | Why are you running?
+- Porque es tarde. | لأن الوقت متأخر. | Because it's late.
+> ¿Por qué estudias español? – Porque vivo en Madrid. | لماذا تدرس الإسبانية؟ – لأني أسكن في مدريد. | Why do you study Spanish? – Because I live in Madrid.
+> ¿Con quién vas a Valencia? – Con mi hermana. | مع من تذهب إلى بلنسية؟ – مع أختي. | Who are you going to Valencia with? – With my sister.
+? ¿___ vas? – A la oficina. | Adónde / Cuándo / Quién | الجواب مكان نذهب إليه: adónde. | The answer is where to: adónde.
+? ¿___ es la clase? – El martes. | Cuándo / Dónde / Quién | الجواب يوم: cuándo. | The answer is a day: cuándo.
+? ¿Con ___ comes? – Con Lina. | quién / qué / cuándo | الجواب شخص: con quién. | The answer is a person: con quién.
+? ¿___ no comes? – Porque no tengo tiempo. | Por qué / Porque / Cuándo | السؤال كلمتان بنبرة: por qué. | The question is two words with an accent: por qué.
+? No trabajo hoy ___ es domingo. | porque / por qué / cuándo | الجواب كلمة واحدة: porque. | The answer is one word: porque.
+? ¿___ lees? – Un libro de español. | Qué / Quién / Dónde | الجواب شيء: qué. | The answer is a thing: qué.
+
+@lesson R1 | Lectura: Mensajes para el sábado | نص للقراءة: رسائل ليوم السبت | Reading: Messages for Saturday
+intro | سارة وبابلو يريدان أن يلتقيا، لكن كل واحد عنده برنامج. نقرأ رسائلهما ونعرف متى الموعد. | Sara and Pablo want to meet up, but they are both busy. We read their messages and find out when they meet.
+sum | فهمنا الرسائل، وصرنا نتفق على موعد: يوم وساعة ومكان. | We understood the messages and can arrange to meet: day, time and place.
+# Sara escribe a Pablo | سارة تكتب لبابلو | Sara writes to Pablo
+rule | ابحث في الرسائل عن ثلاثة أشياء: اليوم والساعة والمكان. | Look for three things in the messages: the day, the time and the place.
+- el parque | الحديقة العامة | park
+- libre | غير مشغول | free
+- tengo clase | عندي درس | I have a class
+- ¡Qué bien! | رائع! | Great!
+> Sara: ¡Hola, Pablo! ¿Quedamos esta semana? | سارة: مرحبًا يا بابلو! هل نلتقي هذا الأسبوع؟ | Sara: Hi, Pablo! Shall we meet this week?
+> Pablo: ¡Vale! ¿El viernes a las seis? | بابلو: حسنًا! يوم الجمعة الساعة السادسة؟ | Pablo: OK! Friday at six?
+> Sara: Lo siento, el viernes tengo clase. ¿Y el sábado? | سارة: آسفة، الجمعة عندي درس. والسبت؟ | Sara: Sorry, I have a class on Friday. How about Saturday?
+> Pablo: El sábado como con mis abuelos, pero a las cinco estoy libre. | بابلو: السبت آكل مع جديّ، لكني غير مشغول الخامسة. | Pablo: On Saturday I eat with my grandparents, but I'm free at five.
+> Sara: Perfecto. ¿Adónde vamos? | سارة: ممتاز. إلى أين نذهب؟ | Sara: Perfect. Where shall we go?
+> Pablo: ¿Vamos al parque? Leemos y hablamos español. | بابلو: نذهب إلى الحديقة؟ نقرأ ونتكلم الإسبانية. | Pablo: Shall we go to the park? We'll read and speak Spanish.
+> Sara: ¡Qué bien! A las cinco y media, en la puerta del parque. | سارة: رائع! الخامسة والنصف عند باب الحديقة. | Sara: Great! Half past five, at the park gate.
+? El viernes Sara tiene ___. | clase / trabajo / una fiesta | سارة: el viernes tengo clase. | Sara: el viernes tengo clase.
+? El sábado Pablo come con sus ___. | abuelos / padres / compañeros | بابلو: como con mis abuelos. | Pablo: como con mis abuelos.
+? Sara y Pablo quedan el ___. | sábado / viernes / domingo | سارة: ¿Y el sábado? | Sara: ¿Y el sábado?
+? Quedan a las cinco y ___. | media / cuarto / diez | سارة: A las cinco y media. | Sara: A las cinco y media.
+? Los dos van ___. | al parque / al hospital / a casa de Sara | بابلو: ¿Vamos al parque? | Pablo: ¿Vamos al parque?
+? En el parque leen y ___. | hablan español / corren mucho / escuchan la radio | بابلو: Leemos y hablamos español. | Pablo: Leemos y hablamos español.
+# Escribe un mensaje | اكتب رسالة | Write a message
+rule | اقتراح مكان: ¿Vamos al parque? = هل نذهب إلى الحديقة؟ | To suggest a place: ¿Vamos al parque? = Shall we go to the park?
+rule | «عند» الساعة: a las cinco. و«في» المكان: en la puerta. | “At” a time: a las cinco. “At” a place: en la puerta.
+- ¿Estás libre el lunes? | هل أنت غير مشغول الاثنين؟ | Are you free on Monday?
+- Tengo clase a las tres. | عندي درس الساعة الثالثة. | I have a class at three.
+- en la puerta del parque | عند باب الحديقة | at the park gate
+- esta semana | هذا الأسبوع | this week
+> ¿Estás libre el jueves? ¿Vamos al parque? | هل أنت غير مشغول الخميس؟ هل نذهب إلى الحديقة؟ | Are you free on Thursday? Shall we go to the park?
+> Esta semana no puedo, trabajo mucho. | هذا الأسبوع لا أستطيع، أعمل كثيرًا. | I can't this week, I'm working a lot.
+? ¿___ al parque el domingo? – Vale. | Vamos / Somos / Hay | نقترح مكانًا: ¿Vamos al…? | To suggest a place: ¿Vamos al…?
+? Quedamos ___ las siete y media. | a / en / de | الساعة مع a. | Times take a.
+? Nos vemos ___ la puerta del hospital. | en / a / de | المكان مع en. | Places take en.
+? El martes no trabajo: estoy ___. | libre / tarde / hora | لا عمل = libre. | No work = libre.
+? ___ semana tengo tres clases. | Esta / Este / Hoy | semana مؤنث: esta semana. | semana is feminine: esta semana.
+
+@lesson Q1 | Repaso: unidad 6 | مراجعة الوحدة 6 | Review: unit 6
+intro | مراجعة الساعة والأيام، وأفعال -er و-ir، والفعل ir، وكلمات السؤال. | Review of the time and the days, -er and -ir verbs, the verb ir and question words.
+sum | راجعنا الوحدة 6. التالي: الأكل والمقهى. | Unit 6 reviewed. Next: food and the café.
+words
+# Mi semana | أسبوعي | My week
+rule | الساعة: Son las dos. الموعد: La clase es a las dos. | The time: Son las dos. An event: La clase es a las dos.
+rule | -er: como، comemos. -ir: vivo، vivimos. و ir: voy، vamos. | -er: como, comemos. -ir: vivo, vivimos. And ir: voy, vamos.
+- Los lunes leo. | أيام الاثنين أقرأ. | I read on Mondays.
+- Es la una menos diez. | الواحدة إلا عشر دقائق. | It's ten to one.
+- ¿Cuándo vais a Madrid? | متى تذهبون إلى مدريد؟ | When are you going to Madrid?
+- Abrimos temprano. | نفتح باكرًا. | We open early.
+> El miércoles voy al médico a las once. | يوم الأربعاء أذهب إلى الطبيب الساعة 11. | On Wednesday I'm going to the doctor at eleven.
+> Mis hermanas aprenden español los sábados. | أخواتي يتعلّمن الإسبانية أيام السبت. | My sisters learn Spanish on Saturdays.
+? ___ la una y media. | Es / Son / A | الواحدة مفرد: Es la una. | One is singular: Es la una.
+? El autobús llega ___ las ocho. | a / en / son | وقت الوصول مع a. | Arrival time takes a.
+? Nosotros ___ en la calle Luna. | vivimos / viven / vivís | -ir مع nosotros: -imos. | -ir with nosotros: -imos.
+? Mi hermana ___ mucho por la noche. | lee / lea / leen | أختي = هي: -e. | My sister = she: -e.
+? Los viernes mis tíos ___ a Irbid. | van / va / vamos | أعمامي = هم: van. | My uncles = they: van.
+? ¿___ corres? – Porque llego tarde. | Por qué / Porque / Dónde | السؤال كلمتان: por qué. | The question is two words: por qué.
+? Hoy es lunes. ___ es martes. | Mañana / Ahora / Tarde | غدًا = mañana. | Tomorrow = mañana.
+? ¿Quedamos el sábado? – ___, el sábado no puedo. | Lo siento / Vale / Perfecto | لا يستطيع: Lo siento. | He can't: Lo siento.

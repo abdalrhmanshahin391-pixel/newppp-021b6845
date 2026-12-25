@@ -1,0 +1,218 @@
+@unit 26 | الطبخ والوصفات | Cooking and recipes
+
+@words W1 | في المطبخ: أدوات وأفعال | In the kitchen: tools and verbs
+la sartén | المقلاة | frying pan | La sartén está muy caliente. | المقلاة ساخنة جدًا. | The frying pan is very hot. | 🍳
+la olla | القدر، الطنجرة | cooking pot | La sopa está en la olla. | الحساء في القدر. | The soup is in the pot. | 🍲
+el bol | الوعاء، الزبدية | mixing bowl | Pon los huevos en un bol. | ضع البيض في وعاء. | Put the eggs in a bowl. | 🥣
+la batidora | الخلاط | blender, mixer | Mi batidora hace mucho ruido. | خلاطي يصدر ضجة كبيرة. | My blender makes a lot of noise. | 🌀
+freír | يقلي | to fry | Voy a freír las patatas. | سأقلي البطاطا. | I'm going to fry the potatoes. | 🍟
+hervir | يغلي | to boil | El agua empieza a hervir. | يبدأ الماء بالغليان. | The water is starting to boil. | ♨️
+asar | يشوي | to roast, to grill | Hoy queremos asar un pollo. | اليوم نريد أن نشوي دجاجة. | Today we want to roast a chicken. | 🍗
+pelar | يقشّر | to peel | ¿Me ayudas a pelar las manzanas? | هل تساعدني في تقشير التفاح؟ | Will you help me peel the apples? | 🍎
+cortar | يقطع | to cut | Hay que cortar el pan. | يجب أن نقطع الخبز. | We have to cut the bread. | 🔪
+mezclar | يخلط | to mix | Ahora tienes que mezclar todo bien. | الآن عليك أن تخلط كل شيء جيدًا. | Now you have to mix everything well. | 🥄
+añadir | يضيف | to add | Puedes añadir un poco de agua. | يمكنك أن تضيف قليلًا من الماء. | You can add a little water. | ➕
+batir | يخفق | to beat, to whisk | Para la tortilla hay que batir tres huevos. | للعجّة يجب أن نخفق ثلاث بيضات. | For the omelette you have to beat three eggs. | 🥚
+* Primero {corta} las verduras en trozos pequeños. | أولًا قطّع الخضار قطعًا صغيرة. | First cut the vegetables into small pieces.
+* Mi madre {fríe} el pescado con poco aceite. | أمي تقلي السمك بقليل من الزيت. | My mother fries the fish with little oil.
+* ¿Has {pelado} las patatas? | هل قشّرت البطاطا؟ | Have you peeled the potatoes?
+* El arroz {hierve} en la olla grande. | الأرز يغلي في القدر الكبيرة. | The rice is boiling in the big pot.
+* {Mezcla} la leche con los huevos. | اخلط الحليب مع البيض. | Mix the milk with the eggs.
+* Ayer {asamos} carne en el jardín. | أمس شوينا لحمًا في الحديقة. | Yesterday we grilled meat in the garden.
+
+@lesson S1 | Una receta | وصفة طبخ | A recipe
+intro | نقرأ وصفة ونشرحها لصديق: المقادير أولًا، ثم الخطوات بالترتيب. | We read a recipe and explain it to a friend: first the amounts, then the steps in order.
+sum | المقادير: hacen falta tres huevos. الترتيب: primero، luego، al final. الوقت: durante diez minutos. | Amounts: hacen falta tres huevos. Order: primero, luego, al final. Time: durante diez minutos.
+# ¿Qué hace falta? | ماذا نحتاج؟ | What do we need?
+rule | hace falta + مفرد، hacen falta + جمع: Hace falta sal. Hacen falta dos limones. | hace falta + singular, hacen falta + plural: Hace falta sal. Hacen falta dos limones.
+rule | المقدار ثم de: una cucharada de aceite، una pizca de sal. | Amount, then de: una cucharada de aceite, una pizca de sal.
+rule | medio وmedia (نصف) بلا un: medio litro، media hora، medio kilo de carne. | medio and media (half) take no un: medio litro, media hora, medio kilo de carne.
+- una cucharada de aceite | ملعقة كبيرة من الزيت | a tablespoon of oil
+- una cucharadita de azúcar | ملعقة صغيرة من السكر | a teaspoon of sugar
+- una pizca de sal | رشّة ملح | a pinch of salt
+- un vaso de leche | كوب حليب | a glass of milk
+- medio kilo de carne | نصف كيلو لحم | half a kilo of meat
+> Para esta sopa hacen falta cuatro tomates. | لهذا الحساء نحتاج أربع حبات طماطم. | For this soup you need four tomatoes.
+> ¿Cuánta leche hace falta? – Medio litro. | كم نحتاج من الحليب؟ – نصف لتر. | How much milk do we need? – Half a litre.
+? Para el pastel ___ tres huevos. | hacen falta / hace falta / haces falta | huevos جمع: hacen falta. | huevos is plural: hacen falta.
+? Para el té ___ agua muy caliente. | hace falta / hacen falta / hago falta | agua مفرد: hace falta. | agua is singular: hace falta.
+? Añade una ___ de sal, muy poca. | pizca / olla / receta | الرشّة الصغيرة: una pizca. | A very small amount: una pizca.
+? Quiero medio kilo ___ tomates. | de / con / en | المقدار + de. | Amount + de.
+? Necesitamos ___ litro de leche. | medio / media / mitad | litro مذكر: medio litro. | litro is masculine: medio litro.
+? Pon una ___ de azúcar en tu té. | cucharadita / sartén / batidora | الملعقة الصغيرة: cucharadita. | A small spoonful: cucharadita.
+# Primero, luego, al final | أولًا، ثم، في النهاية | First, then, at the end
+rule | نرتّب الخطوات: primero (أولًا)، luego أو después (ثم)، al final (في النهاية). | Put the steps in order: primero (first), luego or después (then), al final (at the end).
+rule | المدة بـ durante: Cuece el arroz durante veinte minutos. | Say how long with durante: Cuece el arroz durante veinte minutos.
+- a fuego lento | على نار هادئة | over a low heat
+- en trozos pequeños | قطعًا صغيرة | in small pieces
+- durante diez minutos | لمدة عشر دقائق | for ten minutes
+- Ya está listo. | صار جاهزًا. | It's ready now.
+- ¡Buen provecho! | صحتين وعافية! | Enjoy your meal!
+> Primero lava el arroz y luego añade el agua. | أولًا اغسل الأرز ثم أضف الماء. | First wash the rice and then add the water.
+> La carne tiene que estar dos horas a fuego lento. | يجب أن يبقى اللحم ساعتين على نار هادئة. | The meat has to stay over a low heat for two hours.
+? Primero hierve el agua y ___ añade la pasta. | luego / primero / durante | الخطوة الثانية: luego. | The second step: luego.
+? Cuece el arroz ___ veinte minutos. | durante / desde / entre | المدة بـ durante. | For how long: durante.
+? Cocina la salsa a fuego ___, sin prisa. | lento / tarde / temprano | نار هادئة: a fuego lento. | A low heat: a fuego lento.
+? Corta el pollo ___ trozos pequeños. | en / de / por | cortar en trozos. | cortar en trozos.
+? La comida está ___. ¡A la mesa! | lista / listo / listas | comida مؤنث مفرد: lista. | comida is feminine singular: lista.
+? Corta la fruta, añade el yogur y ___ pon la miel por encima. | al final / primero / antes | الخطوة الأخيرة: al final. | The last step: al final.
+
+@words W2 | المكونات والنكهات | Ingredients and tastes
+la harina | الطحين | flour | La harina está en la bolsa. | الطحين في الكيس. | The flour is in the bag. | 🌾
+el ajo | الثوم | garlic | Esta salsa lleva mucho ajo. | في هذه الصلصة ثوم كثير. | This sauce has a lot of garlic. | 🧄
+la pimienta | الفلفل الأسود | (black) pepper | ¿Me pasas la pimienta, por favor? | هل تناولني الفلفل الأسود من فضلك؟ | Can you pass me the pepper, please? | 🧂
+la canela | القرفة | cinnamon | Me encanta el té con canela. | أعشق الشاي بالقرفة. | I love tea with cinnamon. | 🫖
+la miel | العسل | honey | La miel de este pueblo es famosa. | عسل هذه القرية مشهور. | This village's honey is famous. | 🍯
+la almendra | اللوز، حبة اللوز | almond | Este dulce lleva una almendra encima. | على هذه الحلوى حبة لوز. | This sweet has an almond on top. | 🌰
+el comino | الكمون | cumin | En Jordania usamos mucho comino. | في الأردن نستعمل الكمون كثيرًا. | In Jordan we use a lot of cumin. | 🥘
+salado | مالح | salty | El queso está demasiado salado. | الجبن مالح أكثر من اللازم. | The cheese is too salty. | 🥨
+amargo | مُرّ | bitter | El café sin azúcar es amargo. | القهوة بلا سكر مُرّة. | Coffee without sugar is bitter. | ☕
+picante | حارّ (الطعم) | hot, spicy | No como nada picante. | لا آكل شيئًا حارًّا. | I don't eat anything spicy. | 🌶️
+crudo | نيء | raw | El pollo todavía está crudo. | الدجاج ما زال نيئًا. | The chicken is still raw. | 🥩
+soso | قليل الملح، بلا نكهة | bland, lacking salt | El arroz está un poco soso. | الأرز ينقصه بعض الملح. | The rice is a bit bland. | 🍚
+* Echa un poco de {canela} en la leche. | ضع قليلًا من القرفة في الحليب. | Put a little cinnamon in the milk.
+* Las {almendras} son caras este año. | اللوز غالٍ هذه السنة. | Almonds are expensive this year.
+* La sopa está {sosa}: necesita sal. | الحساء بلا طعم: يحتاج إلى ملح. | The soup is bland: it needs salt.
+* En este plato hay pescado {crudo}. | في هذا الطبق سمك نيء. | There's raw fish in this dish.
+* Esta salsa es muy {picante}, ¡cuidado! | هذه الصلصة حارّة جدًا، انتبه! | This sauce is very hot, careful!
+* Mezcla la {harina} con los huevos. | اخلط الطحين مع البيض. | Mix the flour with the eggs.
+
+@lesson G1 | Ponlo, córtala, dímelo | الأمر مع الضمائر | Commands with pronouns
+intro | في المطبخ نعطي أوامر كثيرة. نتعلّم أفعال الأمر الشاذة، وأين نضع الضمير: ponlo (ضعه). | In the kitchen we give many commands. We learn the irregular ones and where the pronoun goes: ponlo (put it).
+sum | الشواذ: haz، pon، ten، ven، sal، di، ve، sé. والضمير يلتصق بآخر الأمر: córtala، dímelo. | Irregular: haz, pon, ten, ven, sal, di, ve, sé. The pronoun joins the end of the command: córtala, dímelo.
+# Haz, pon, ten, ven | أفعال أمر قصيرة | Short commands
+rule | مع tú ثمانية أفعال شاذة: haz، pon، ten، ven، sal، di، ve (اذهب)، sé (كُن). | With tú, eight verbs are irregular: haz, pon, ten, ven, sal, di, ve (go), sé (be).
+rule | مع usted: haga، ponga، tenga، venga، salga، diga، vaya، sea. | With usted: haga, ponga, tenga, venga, salga, diga, vaya, sea.
+- Haz la ensalada. | حضّر السلطة. | Make the salad.
+- Pon la mesa. | رتّب المائدة. | Set the table.
+- Ten cuidado. | انتبه. | Be careful.
+- Ven aquí. | تعال إلى هنا. | Come here.
+- Di la verdad. | قل الحقيقة. | Tell the truth.
+- Pase y tenga, señora. | تفضّلي يا سيدتي، خذي. | Come in, madam, here you are.
+> Ve al mercado y compra dos kilos de tomates. | اذهب إلى السوق واشترِ كيلوين من الطماطم. | Go to the market and buy two kilos of tomatoes.
+> Venga a la cocina, señor, y diga qué quiere comer. | تعال إلى المطبخ يا سيدي وقل ماذا تريد أن تأكل. | Come to the kitchen, sir, and say what you want to eat.
+? Omar, ___ los vasos en la mesa, por favor. | pon / poner / pongo | poner مع tú: pon. | poner with tú: pon.
+? ___ cuidado, hija: la olla está caliente. | Ten / Tengo / Tiene | العبارة لصديق أو ابن: Ten cuidado. | To family or a friend: Ten cuidado.
+? Señora Gil, ___ por aquí, por favor. | venga / ven / vengo | مع usted: venga. | With usted: venga.
+? Sara, ___ tú la ensalada y yo hago el arroz. | haz / hace / haga | hacer مع tú: haz. | hacer with tú: haz.
+? ___ de la cocina, Leo: el suelo está mojado. | Sal / Sale / Salgo | salir مع tú: sal. | salir with tú: sal.
+? Doctor, ___ la verdad: ¿puedo comer sal? | diga / di / digo | مع usted: diga. | With usted: diga.
+# Ponlo y córtala | ضعه وقطّعها | Put it, cut it
+rule | في الأمر المثبت يلتصق الضمير بآخر الفعل: pon + lo = ponlo، corta + la = córtala. | In a positive command the pronoun joins the end of the verb: pon + lo = ponlo, corta + la = córtala.
+rule | نكتب نبرة ليبقى الصوت في مكانه: corta ← córtala، pela ← pélalas. لكن ponlo، hazlo بلا نبرة. | An accent keeps the stress in place: corta → córtala, pela → pélalas. But ponlo, hazlo have none.
+rule | عبارتان جاهزتان بضميرين: dímelo (قلها لي)، dámelo (أعطني إياه). | Two ready phrases with two pronouns: dímelo (tell me it), dámelo (give it to me).
+- Ponlo en la mesa. | ضعه على الطاولة. | Put it on the table.
+- Córtala en dos. | اقطعها نصفين. | Cut it in two.
+- Pélalas primero. | قشّرها أولًا. | Peel them first.
+- Hazlo así. | افعله هكذا. | Do it like this.
+- Pruébelo, señora. | ذوقيه يا سيدتي. | Try it, madam.
+- Dímelo. | قلها لي. | Tell me.
+> ¿El ajo? Pélalo y córtalo en trozos pequeños. | الثوم؟ قشّره وقطّعه قطعًا صغيرة. | The garlic? Peel it and cut it into small pieces.
+> ¿Cuál es el secreto de tu salsa? ¡Dímelo! | ما سرّ صلصتك؟ قل لي! | What's the secret of your sauce? Tell me!
+? ¿La cebolla? ___ en trozos pequeños, Lina. | Córtala / Córtalo / Córtalas | cebolla مؤنث مفرد: la. | cebolla is feminine singular: la.
+? ¿El arroz? ___ en la olla, Pablo. | Ponlo / Lo pon / Ponla | الأمر المثبت: الضمير في الآخر. | Positive command: the pronoun goes at the end.
+? ¿Las patatas? ___ con este cuchillo, Omar. | Pélalas / Pélalos / Pélala | patatas مؤنث جمع: las. | patatas is feminine plural: las.
+? Estos huevos son para la tortilla: ___ bien. | bátelos / bátelas / bátelo | huevos مذكر جمع: los. | huevos is masculine plural: los.
+? Abuela, ¿cuál es tu secreto? ¡___! | Dímelo / Me lo di / Dilo me | العبارة: di + me + lo. | The phrase: di + me + lo.
+? El té de tu abuelo está listo: ___ a la mesa. | llévalo / llévala / llévalos | té مذكر مفرد: lo. | té is masculine singular: lo.
+
+@lesson G2 | Algo, nada, alguien, nadie | شيء ولا شيء، أحد ولا أحد | Something, nothing, someone, no one
+intro | كلمات صغيرة للحديث عن شيء أو شخص لا نحدّده: algo، alguien، alguno. ونفيها: nada، nadie، ninguno. | Small words for a thing or person we don't specify: algo, alguien, alguno. And their negatives: nada, nadie, ninguno.
+sum | للأشياء algo وnada، وللأشخاص alguien وnadie. وقبل اسم مذكر مفرد: algún، ningún. | For things algo and nada, for people alguien and nadie. Before a masculine singular noun: algún, ningún.
+# ¿Hay alguien? – No hay nadie | هل من أحد؟ – لا أحد | Is anyone there? – No one
+rule | للأشياء: algo (شيء)، nada (لا شيء). للأشخاص: alguien (شخص ما)، nadie (لا أحد). | For things: algo (something), nada (nothing). For people: alguien (someone), nadie (no one).
+rule | بعد الفعل ننفي مرتين: No hay nadie. وقبل الفعل مرة واحدة: Nadie cocina hoy. | After the verb, two negatives: No hay nadie. Before the verb, only one: Nadie cocina hoy.
+rule | نضع a قبلهما إذا كانا مفعولًا به: ¿Conoces a alguien? No veo a nadie. | They take a when they are the object: ¿Conoces a alguien? No veo a nadie.
+- ¿Quieres algo? | هل تريد شيئًا؟ | Do you want something?
+- No quiero nada. | لا أريد شيئًا. | I don't want anything.
+- Hay alguien en la puerta. | هناك شخص عند الباب. | There's someone at the door.
+- No viene nadie. | لا يأتي أحد. | No one is coming.
+- algo dulce | شيء حلو | something sweet
+> Tengo hambre. ¿Hay algo en la nevera? | أنا جائع. هل يوجد شيء في الثلاجة؟ | I'm hungry. Is there anything in the fridge?
+> Nadie hace el arroz como mi madre. | لا أحد يطبخ الأرز مثل أمي. | No one makes rice like my mother.
+? ¿Hay ___ en la cocina? – Sí, está mi tía. | alguien / algo / nada | الجواب شخص: alguien. | The answer is a person: alguien.
+? La nevera está vacía: no hay ___ para comer. | nada / algo / alguien | نفي الأشياء: nada. | No things: nada.
+? ___ sabe el secreto de la abuela, ni mi madre. | Nadie / Alguien / Nada | ولا أحد: nadie قبل الفعل بلا no. | No one: nadie before the verb, without no.
+? Tengo sed, quiero beber ___ frío. | algo / alguien / nadie | شيء بارد: algo frío. | Something cold: algo frío.
+? Es mi primer día: no conozco ___ nadie. | a / de / en | مفعول به شخص: a nadie. | A person as object: a nadie.
+? No quiero comer ___, gracias. No tengo hambre. | nada / nadie / algo | بعد no: nada. | After no: nada.
+# Algún plato, ninguna idea | طبق ما، ولا فكرة | Some dish, no idea
+rule | قبل اسم مذكر مفرد: algún، ningún. وقبل مؤنث: alguna، ninguna. | Before a masculine singular noun: algún, ningún. Before a feminine one: alguna, ninguna.
+rule | الجمع algunos وalgunas = بعض. أما ninguno فنستعمله مفردًا: No tengo ninguna receta. | The plural algunos, algunas = some. But ninguno is used in the singular: No tengo ninguna receta.
+rule | وحده بلا اسم: ¿Quedan huevos? – No، ninguno. | On its own, without a noun: ¿Quedan huevos? – No, ninguno.
+- algún problema | مشكلة ما | some problem
+- ningún problema | لا مشكلة | no problem
+- alguna receta fácil | وصفة سهلة ما | some easy recipe
+- ninguna idea | ولا فكرة | no idea
+- algunos platos | بعض الأطباق | some dishes
+> ¿Conoces alguna receta con miel? – No, ninguna. | هل تعرف وصفة بالعسل؟ – لا، ولا واحدة. | Do you know any recipe with honey? – No, none.
+> Algunos de mis amigos no comen carne. | بعض أصدقائي لا يأكلون اللحم. | Some of my friends don't eat meat.
+? ¿Tienes ___ plato más grande? | algún / alguno / alguna | قبل اسم مذكر مفرد: algún. | Before a masculine singular noun: algún.
+? No queda ___ almendra en la bolsa. | ninguna / ningún / ninguno | almendra مؤنث: ninguna. | almendra is feminine: ninguna.
+? ___ recetas son muy fáciles, otras no. | Algunas / Algunos / Alguna | recetas مؤنث جمع: algunas. | recetas is feminine plural: algunas.
+? No tengo ___ libro de cocina en casa. | ningún / ninguno / ninguna | قبل اسم مذكر: ningún. | Before a masculine noun: ningún.
+? ¿Queda algún huevo? – No, ___. | ninguno / ningún / nadie | وحده بلا اسم: ninguno. | On its own, no noun: ninguno.
+? ___ de mis primos cocinan muy bien. | Algunos / Algún / Ninguno | الفعل جمع: algunos. | The verb is plural: algunos.
+
+@lesson R1 | El mapa de Cádiz (8): La panadería | خريطة قادس (8): المخبز | The map of Cádiz (8): The bakery
+intro | عرفت دونيا بيلار الرجل الذي في الصورة: مانويل، ابن الخبّاز. تذهب نادية إلى المخبز لتسأل عنه. | Doña Pilar recognised the man in the photo: Manuel, the baker's son. Nadia goes to the bakery to ask about him.
+sum | في المخبز وصفة معمول كتبها الجد يوسف بالعربية لصديقه مانويل. ولكن أين مانويل الآن؟ | The bakery has kept a maamoul recipe that Grandfather Yusuf wrote in Arabic for his friend Manuel. But where is Manuel now?
+# Un papel en una lata | ورقة في علبة | A piece of paper in a tin
+rule | اقرأ النص وابحث عن nadie وalgo وعن أفعال الأمر مع ضمير. | Read the text and look for nadie, algo and the commands with a pronoun.
+- la panadería | المخبز | the bakery
+- la nieta | الحفيدة | the granddaughter
+- una lata | علبة معدنية | a tin
+- la sémola | السميد | semolina
+- los dátiles | التمر | dates
+> La panadería todavía existe. Allí conocí a Inés, la nieta del panadero. | ما زال المخبز موجودًا. هناك تعرّفت على إينيس، حفيدة الخبّاز. | The bakery still exists. There I met Inés, the baker's granddaughter.
+> «¿Manuel? Es mi tío», dijo Inés. «Ven, quiero enseñarte algo.» | قالت إينيس: «مانويل؟ إنه عمي. تعالي، أريد أن أُريك شيئًا». | “Manuel? He's my uncle,” said Inés. “Come, I want to show you something.”
+> Abrió una lata vieja. Dentro había un papel escrito en árabe. | فتحت علبة قديمة. كانت في داخلها ورقة مكتوبة بالعربية. | She opened an old tin. Inside was a piece of paper written in Arabic.
+> «Aquí nadie sabe leerlo. Por favor, léelo tú.» | «لا أحد هنا يعرف أن يقرأها. من فضلك اقرئيها أنتِ». | “No one here can read it. Please, you read it.”
+> Leí: sémola, mantequilla, dátiles… ¡Era una receta de maamul! | قرأت: سميد، زبدة، تمر... كانت وصفة معمول! | I read: semolina, butter, dates… It was a recipe for maamoul!
+> Abajo decía: «Para mi amigo Manuel. Hazlos y piensa en mí. Yusuf.» | وفي الأسفل: «لصديقي مانويل. اصنعها وفكّر بي. يوسف». | At the bottom: “For my friend Manuel. Make them and think of me. Yusuf.”
+> «¡Es de mi abuelo!», dije. «¿Y dónde está Manuel ahora?» | قلت: «إنها من جدّي! وأين مانويل الآن؟» | “It's from my grandfather!” I said. “And where is Manuel now?”
+> Inés cerró la lata, muy seria. «Siéntate», me dijo. | أغلقت إينيس العلبة وهي جادّة جدًا وقالت لي: «اجلسي». | Inés closed the tin, very serious. “Sit down,” she said to me.
+? Inés es la ___ del panadero. | nieta / hija / mujer | Inés, la nieta del panadero = الحفيدة. | Inés, la nieta del panadero = granddaughter.
+? Manuel es el ___ de Inés. | tío / abuelo / hermano | إينيس: Es mi tío. | Inés: Es mi tío.
+? El papel estaba dentro de una ___. | lata / olla / maleta | Abrió una lata vieja. | Abrió una lata vieja.
+? El papel está escrito en ___. | árabe / español / inglés | Dentro había un papel escrito en árabe. | Dentro había un papel escrito en árabe.
+? Yusuf escribió ___ para su amigo. | una receta / un poema / una canción | Era una receta de maamul. | Era una receta de maamul.
+? Hasta hoy, ___ en la panadería sabía leer el papel. | nadie / alguien / nada | إينيس: Aquí nadie sabe leerlo. | Inés: Aquí nadie sabe leerlo.
+# Piensa en mí | فكّر بي | Think of me
+rule | pensar en = يفكر في. وبعد حرف الجر نقول mí وti: Pienso en ti. Es para mí. | pensar en = to think of. After a preposition we say mí and ti: Pienso en ti. Es para mí.
+rule | enseñar له معنيان: يُري ويعلّم. Enséñame la foto. Me enseña a cocinar. | enseñar has two meanings, to show and to teach: Enséñame la foto. Me enseña a cocinar.
+- Pienso en ti. | أفكر فيك. | I'm thinking of you.
+- Es para mí. | إنه لي. | It's for me.
+- Quiero enseñarte algo. | أريد أن أريك شيئًا. | I want to show you something.
+- escrito a mano | مكتوب بخط اليد | written by hand
+- todavía existe | ما زال موجودًا | it still exists
+> Mi abuela me enseñó a hacer pan. | علّمتني جدتي أن أصنع الخبز. | My grandmother taught me to make bread.
+> Este plato lo he hecho para ti. | هذا الطبق حضّرته من أجلك. | I made this dish for you.
+? Cuando huelo canela, pienso ___ mi abuela. | en / a / con | pensar en + شخص. | pensar en + person.
+? Toma, este dulce es para ___. | ti / tú / te | بعد para: ti. | After para: ti.
+? Mi tía me enseñó ___ freír pescado. | a / de / en | enseñar a + مصدر. | enseñar a + infinitive.
+? ¿Una carta para ___? ¡Qué sorpresa! | mí / yo / me | بعد para: mí مع نبرة. | After para: mí, with an accent.
+? Ven, voy a ___ mi cocina nueva. | enseñarte / pensarte / leerte | يُري: enseñar. | To show: enseñar.
+? La receta está escrita ___ mano. | a / de / por | العبارة: escrito a mano. | The phrase: escrito a mano.
+
+@lesson Q1 | Repaso: unidad 26 | مراجعة الوحدة 26 | Review: unit 26
+intro | مراجعة الطبخ والمقادير، والأمر مع الضمائر، وalgo وnadie وninguno. | Review of cooking and amounts, commands with pronouns, and algo, nadie and ninguno.
+sum | راجعنا الوحدة 26. التالي: المطار والسفر، والفرق بين por وpara. | Unit 26 reviewed. Next: airports and travel, and the difference between por and para.
+words
+# Cocinamos juntos | نطبخ معًا | Cooking together
+rule | الأمر المثبت + ضمير في كلمة واحدة: Lávalo، pélalo y ponlo en la olla. | Positive command + pronoun in one word: Lávalo, pélalo y ponlo en la olla.
+rule | algún وningún قبل المذكر المفرد. وبعد no نقول nada وnadie. | algún and ningún before a masculine singular. After no we say nada and nadie.
+- Pruébalo. | ذُقه. | Try it.
+- Dame la sartén. | أعطني المقلاة. | Give me the frying pan.
+- No falta nada. | لا ينقص شيء. | Nothing is missing.
+- ¿Alguna pregunta? | هل من سؤال؟ | Any questions?
+> Haz la masa y déjala una hora en la nevera. | حضّر العجين واتركه ساعة في الثلاجة. | Make the dough and leave it in the fridge for an hour.
+> No hay ningún restaurante abierto: cocina tú algo. | لا يوجد أي مطعم مفتوح: اطبخ أنت شيئًا. | There's no restaurant open: you cook something.
+? El pescado está ___: cocínalo cinco minutos más. | crudo / salado / soso | لم ينضج بعد: crudo. | Not cooked yet: crudo.
+? ¿La miel? ___ en el té, está muy rica. | Ponla / Ponlo / La pon | miel مؤنث: ponla. | miel is feminine: ponla.
+? Para el pan ___ harina, agua y sal. | hacen falta / hace falta / hago falta | عدة أشياء: hacen falta. | Several things: hacen falta.
+? No conozco ___ receta con dátiles. | ninguna / ningún / nadie | receta مؤنث: ninguna. | receta is feminine: ninguna.
+? Llaman a la puerta. ¿Esperas a ___? | alguien / algo / nada | شخص عند الباب: alguien. | A person at the door: alguien.
+? Hija, ___ a la cocina y prueba la salsa. | ven / venga / vengo | مع tú: ven. | With tú: ven.
+? Primero bate los huevos con la ___. | batidora / harina / olla | آلة الخفق: batidora. | The machine for beating: batidora.
+? Abuela, estoy lejos, pero pienso mucho en ___. | ti / tú / te | بعد en نقول ti. | After en we say ti.

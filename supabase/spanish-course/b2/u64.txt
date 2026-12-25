@@ -1,0 +1,208 @@
+@unit 64 | مراجعة B2 والاختبار | B2 review and test
+
+@words W1 | أسماء مجرّدة | Abstract nouns
+la carencia | النقص، الحرمان | lack, deficiency | La carencia de médicos es grave. | النقص في الأطباء خطير. | The lack of doctors is serious. | 🕳️
+el auge | الازدهار، الانتشار | boom, rise | El auge de las bicicletas sorprende. | انتشار الدراجات مفاجئ. | The boom in bicycles is surprising. | 📈
+el indicio | المؤشّر، الدليل الأولي | sign, clue | No hay ningún indicio de mejora. | لا يوجد أي مؤشر على التحسن. | There's no sign of improvement. | 🔎
+el alcance | المدى، النطاق | scope, reach | Nadie imaginó el alcance del problema. | لم يتخيل أحد مدى المشكلة. | Nobody imagined the scope of the problem. | 📡
+el ámbito | المجال | field, sphere | Es conocida en el ámbito científico. | هي معروفة في المجال العلمي. | She's well known in the scientific field. | 🔬
+la índole | النوع، الطبيعة | nature, kind | Son problemas de otra índole. | إنها مشكلات من نوع آخر. | These are problems of another kind. | 🏷️
+el enfoque | زاوية النظر، المقاربة | approach, angle | Me gusta el enfoque de tu trabajo. | تعجبني زاوية النظر في عملك. | I like the approach of your work. | 📷
+la postura | الموقف | stance | Cada uno explicó su postura. | شرح كل واحد موقفه. | Each one explained their stance. | 🧍
+el equilibrio | التوازن | balance | Busco un equilibrio entre estudio y descanso. | أبحث عن توازن بين الدراسة والراحة. | I'm looking for a balance between study and rest. | ⚖️
+el afán | الحرص، الرغبة الشديدة | eagerness, zeal | Su afán de aprender no tiene límites. | رغبتها في التعلم بلا حدود. | Her eagerness to learn has no limits. | 🔥
+la huella | الأثر، البصمة | mark, footprint | Aquel viaje dejó huella en mí. | تركت تلك الرحلة أثرًا فيّ. | That trip left its mark on me. | 👣
+el vínculo | الرابط، الصلة | bond, link | El vínculo entre las hermanas es fuerte. | الرابط بين الأختين قوي. | The bond between the sisters is strong. | 🔗
+* Los {indicios} apuntan a un error humano. | تشير الدلائل إلى خطأ بشري. | The signs point to human error.
+* Es una casa llena de {carencias}. | إنه بيت مليء بالنواقص. | It's a house that lacks many things.
+* Trabajan en {ámbitos} muy distintos. | يعملون في مجالات مختلفة جدًا. | They work in very different fields.
+* La fotografía digital vive su mayor {auge}. | يعيش التصوير الرقمي أوج ازدهاره. | Digital photography is enjoying its biggest boom.
+* Siempre mantuvo {vínculos} con su pueblo. | حافظ دائمًا على صلات بقريته. | He always kept links with his village.
+* Las {huellas} en la nieve llegaban hasta la puerta. | كانت الآثار في الثلج تصل إلى الباب. | The footprints in the snow led to the door.
+
+@lesson S1 | Defender una postura | ندافع عن موقف | Defending a stance
+intro | نجمع ما تعلمناه: نعلن موقفنا، ونستبق الاعتراض، ونردّ عليه، ونختم بلا عدوانية. | Bringing it all together: state your stance, foresee the objection, answer it and close without aggression.
+sum | Sostengo que… / Habrá quien diga que… / Si bien es cierto que…, no lo es menos que… / De ahí que… | Sostengo que… / Habrá quien diga que… / Si bien es cierto que…, no lo es menos que… / De ahí que…
+# Afirmar y justificar | نؤكد ونعلّل | Stating and justifying
+rule | موقف: Sostengo que… Estoy convencida de que… + indicativo. | A stance: Sostengo que… Estoy convencida de que… + indicativo.
+rule | تعليل: por una razón muy sencilla، prueba de ello es que… | Reasons: por una razón muy sencilla, prueba de ello es que…
+rule | نفي الرأي: No comparto la idea de que todo sea culpa del móvil. | Rejecting a view: No comparto la idea de que todo sea culpa del móvil.
+- sostener que | يرى ويدافع عن أن | to maintain that
+- prueba de ello es | والدليل على ذلك | proof of this is
+- estar convencido de | مقتنع بـ | to be convinced that
+- no comparto la idea | لا أشاطر الفكرة | I don't share the idea
+- de entrada | بدايةً | for a start
+> Sostengo que leer en papel ayuda a recordar mejor. | أرى أن القراءة على الورق تساعد على التذكر. | I maintain that reading on paper helps you remember better.
+> Funciona: prueba de ello es que ha venido el doble de gente. | الأمر ناجح، والدليل أن الحضور تضاعف. | It works: the proof is that twice as many people came.
+? Estoy convencida ___ que lo lograremos. | de / en / a | convencido de que. | convencido de que.
+? Prueba de ___ es que han repetido el curso tres veces. | ello / ella / él | العبارة: prueba de ello. | The phrase: prueba de ello.
+? ___ que la ciudad necesita más árboles, y lo voy a demostrar. | Sostengo / Dudo / Niego | يدافع عن رأيه: sostener. | Defending a view: sostener.
+? No comparto la idea de que los jóvenes ___ perezosos. | sean / son / serán | رأي مرفوض: subjuntivo. | A rejected view: subjuntivo.
+? Lo digo por una razón muy ___: funciona. | sencilla / sencillo / sencillamente | razón مؤنث: sencilla. | razón is feminine: sencilla.
+? De ___, la propuesta me parece cara. | entrada / salida / entrar | بدايةً: de entrada. | For a start: de entrada.
+# Prever la objeción | نستبق الاعتراض | Foreseeing the objection
+rule | نستبق: Habrá quien diga que es caro. بعد quien يأتي subjuntivo. | Foresee it: Habrá quien diga que es caro. After quien comes the subjuntivo.
+rule | نسلّم ثم نردّ: Si bien es cierto que cuesta más, dura el doble. | Concede, then answer: Si bien es cierto que cuesta más, dura el doble.
+rule | نختم: Por todo ello, propongo que… | Close: Por todo ello, propongo que…
+- habrá quien diga que | قد يقول قائل إن | some will say that
+- si bien es cierto que | وإن كان صحيحًا أن | while it's true that
+- por todo ello | لكل ذلك | for all these reasons
+- llegar a un término medio | يصل إلى حل وسط | to reach a middle ground
+> Habrá quien piense que exagero, pero los datos están ahí. | قد يظن بعضهم أنني أبالغ، لكن الأرقام موجودة. | Some will think I'm exaggerating, but the data are there.
+> Por todo ello, propongo que probemos seis meses. | لكل ذلك أقترح أن نجرّب ستة أشهر. | For all these reasons, I propose a six-month trial.
+? Habrá quien ___ que es imposible. | diga / dice / dirá | habrá quien + subjuntivo. | habrá quien + subjuntivo.
+? Si bien es ___ que tarda más, sale mejor. | cierto / cierta / ciertamente | العبارة: si bien es cierto que. | The phrase: si bien es cierto que.
+? Por todo ___, voto a favor. | ello / el / cual | العبارة: por todo ello. | The phrase: por todo ello.
+? Propongo que ___ otra reunión en mayo. | hagamos / hacemos / haremos | proponer que + subjuntivo. | proponer que + subjuntivo.
+? Tú quieres diez y yo veinte: busquemos un ___ medio. | término / terminal / final | حل وسط: término medio. | A middle ground: término medio.
+? Si bien el plan ___ caro, ahorraremos después. | es / sea / fuera | si bien + indicativo. | si bien + indicativo.
+
+@words W2 | كلمات الدقّة والتلوين | Words of nuance
+el matiz | الفرق الدقيق، اللون الخفيف | nuance, shade | Entre las dos palabras hay un matiz. | بين الكلمتين فرق دقيق. | There's a nuance between the two words. | 🎨
+matizar | يدقّق، يضيف تحفظًا | to qualify, to add nuance | Me gustaría matizar mi respuesta. | أود أن أدقّق جوابي. | I'd like to qualify my answer. | 🖍️
+apenas | بالكاد | hardly, barely | Desde aquí apenas se oye. | من هنا بالكاد يُسمع. | You can hardly hear it from here. | 🤏
+más bien | بالأحرى، أقرب إلى | rather | No es azul, es más bien verde. | ليس أزرق، بل هو أقرب إلى الأخضر. | It isn't blue, it's rather green. | 🟢
+en gran medida | إلى حد كبير | to a great extent | Depende en gran medida del tiempo. | يتوقف إلى حد كبير على الطقس. | It depends to a great extent on the weather. | 📏
+a grandes rasgos | بخطوط عريضة | in broad terms | Te lo explico a grandes rasgos. | أشرحه لك بخطوط عريضة. | I'll explain it in broad terms. | 🖌️
+a medias | بشكل غير كامل | half, not fully | Dejó el trabajo a medias. | ترك العمل غير مكتمل. | He left the work half done. | 🌗
+ni mucho menos | إطلاقًا، على العكس | far from it | No es tonto, ni mucho menos. | ليس غبيًا إطلاقًا. | He isn't stupid, far from it. | 🙅
+impreciso | غير دقيق | imprecise, vague | Ese dato es impreciso. | تلك المعلومة غير دقيقة. | That piece of data is imprecise. | 🌫️
+ambiguo | ملتبس، يحتمل معنيين | ambiguous | El mensaje era ambiguo. | كانت الرسالة ملتبسة. | The message was ambiguous. | ❓
+sutil | دقيق، خفيف | subtle | Hay un cambio muy sutil en su voz. | في صوته تغيّر دقيق جدًا. | There's a very subtle change in his voice. | 🪶
+aparentemente | في الظاهر | apparently | Aparentemente, todo está en orden. | في الظاهر كل شيء على ما يرام. | Apparently, everything is in order. | 👀
+* {Apenas} dormí tres horas. | بالكاد نمت ثلاث ساعات. | I barely slept three hours.
+* Es una ironía muy {sutil}. | إنها سخرية خفيفة جدًا. | It's a very subtle irony.
+* Sus palabras fueron {ambiguas} a propósito. | كانت كلماته ملتبسة عن قصد. | His words were ambiguous on purpose.
+* Entendí la clase solo a {medias}. | لم أفهم الدرس إلا جزئيًا. | I only half understood the lesson.
+* La directora {matizó} sus declaraciones. | خففت المديرة من تصريحاتها ودقّقتها. | The head qualified her statements.
+* Los dos textos dicen lo mismo, con {matices}. | يقول النصان الشيء نفسه مع فروق دقيقة. | The two texts say the same, with some nuances.
+
+@lesson G1 | El subjuntivo, repaso | مراجعة subjuntivo | The subjuntivo, review
+intro | كل استعمالات subjuntivo في مكان واحد: بعد الرأي والشعور، بعد أدوات الربط، ومع غير المحدد. | All the uses of the subjuntivo in one place: after opinions and feelings, after links, and with the unspecified.
+sum | شعور أو طلب أو نفي رأي، وأدوات مثل para que وcon tal de que، وشيء غير معروف: subjuntivo. | A feeling, a request or a denied opinion; links like para que and con tal de que; something unknown: subjuntivo.
+# ¿Qué lo pide? | ما الذي يستدعيه؟ | What calls for it?
+rule | شعور أو طلب أو نفي: Me extraña que calle. Exijo que me escuchen. No creo que venga. | Feeling, request or denial: Me extraña que calle. Exijo que me escuchen. No creo que venga.
+rule | أدوات: para que، sin que، con tal de que، a no ser que، antes de que. | Links: para que, sin que, con tal de que, a no ser que, antes de que.
+rule | شيء غير معروف: Busco a alguien que sepa árabe. والمعروف indicativo: Conozco a alguien que sabe. | Something unknown: Busco a alguien que sepa árabe. Known, indicativo: Conozco a alguien que sabe.
+- con tal de que | شرط أن | provided that
+- a no ser que | إلا إذا | unless
+- pase lo que pase | مهما حدث | whatever happens
+- que yo sepa | على حد علمي | as far as I know
+> Iremos a pie, a no ser que llueva. | سنذهب مشيًا إلا إذا أمطرت. | We'll go on foot unless it rains.
+> Que yo sepa, nadie ha protestado. | على حد علمي لم يحتج أحد. | As far as I know, nobody has complained.
+? Te lo presto con tal de que me lo ___ mañana. | devuelvas / devuelves / devolverás | con tal de que + subjuntivo. | con tal de que + subjuntivo.
+? Necesitamos un piso que ___ ascensor, pero no hay ninguno en el barrio. | tenga / tiene / tendrá | شيء غير موجود بعد: subjuntivo. | Not found yet: subjuntivo.
+? Tengo un vecino que ___ cinco idiomas. | habla / hable / hablara | شخص معروف: indicativo. | A known person: indicativo.
+? Salió sin que nadie lo ___. | viera / vio / veía | sin que + subjuntivo. | sin que + subjuntivo.
+? Pase lo que ___, estaré contigo. | pase / pasa / pasará | العبارة: pase lo que pase. | The phrase: pase lo que pase.
+? Es evidente que el clima ___ cambiando. | está / esté / estuviera | حقيقة واضحة: indicativo. | An evident fact: indicativo.
+# ¿Qué tiempo elijo? | أي زمن أختار؟ | Which tense?
+rule | الفعل الأول حاضر أو مستقبل: venga، haya venido. Dudo que haya venido. | Main verb present or future: venga, haya venido. Dudo que haya venido.
+rule | الفعل الأول ماضٍ أو condicional: viniera، hubiera venido. Dudaba que viniera. | Main verb past or condicional: viniera, hubiera venido. Dudaba que viniera.
+rule | si: Si tuviera tiempo, iría. Si hubiera tenido tiempo, habría ido. لا condicional بعد si. | si: Si tuviera tiempo, iría. Si hubiera tenido tiempo, habría ido. Never the condicional after si.
+- Quiero que vengas. | أريد أن تأتي. | I want you to come.
+- Quería que vinieras. | كنت أريد أن تأتي. | I wanted you to come.
+- Si lo hubiera sabido… | لو كنت أعلم… | If I had known…
+- como si nada | كأن شيئًا لم يكن | as if nothing had happened
+> Si me lo hubieras pedido, te habría ayudado. | لو طلبت مني ذلك لساعدتك. | If you had asked me, I would have helped you.
+> Habla como si lo supiera todo. | يتكلم كأنه يعرف كل شيء. | He talks as if he knew everything.
+? El médico quería que ___ en casa una semana. | me quedara / me quedaba / me quedaría | فعل أول ماضٍ: me quedara. | The main verb is past: me quedara.
+? Si ayer ___ antes, no habrías perdido el tren. | hubieras salido / salieras / habrías salido | ماضٍ لم يحدث: hubieras salido. | An unreal past: hubieras salido.
+? Me trata como si ___ un niño. | fuera / soy / sea | como si + imperfecto de subjuntivo. | como si + imperfecto de subjuntivo.
+? Dudo que ayer ___ a tiempo: había mucho tráfico. | hayan llegado / llegaron / llegarán | شك في ماضٍ: hayan llegado. | Doubt about the past: hayan llegado.
+? Si yo ___ tú, aceptaría. | fuera / sería / soy | شرط غير واقعي: si yo fuera tú. | An unreal condition: si yo fuera tú.
+? Me gustaría que mis padres ___ aquí ahora. | estuvieran / están / estarán | me gustaría que + imperfecto de subjuntivo. | me gustaría que + imperfecto de subjuntivo.
+
+@lesson G2 | Precisar y matizar | ندقّق ونلوّن المعنى | Being precise and nuanced
+intro | B2 ليس كلمات أكثر فقط، بل كلمات أدق: فعل أنسب، وتخفيف ذكي، ومقارنة صحيحة. | B2 isn't just more words but more exact ones: a better verb, a clever softener, a correct comparison.
+sum | plantear un problema، cometer un error، una especie de، digamos، no tanto… como… | plantear un problema, cometer un error, una especie de, digamos, no tanto… como…
+# El verbo preciso | الفعل الأدق | The precise verb
+rule | hacer / tener / dar أفعال عامة. الأدق: cometer un error، plantear una duda، desempeñar un papel. | hacer / tener / dar are vague. More precise: cometer un error, plantear una duda, desempeñar un papel.
+rule | decir ← afirmar، explicar، admitir، susurrar بحسب المعنى. | decir → afirmar, explicar, admitir, susurrar, depending on the sense.
+rule | haber ← existir، surgir، producirse: Surgió un problema. | haber → existir, surgir, producirse: Surgió un problema.
+- cometer un error | يرتكب خطأ | to make a mistake
+- plantear una duda | يطرح شكًا أو سؤالًا | to raise a doubt
+- surgir | يظهر، ينشأ | to arise
+- sentir curiosidad | يشعر بالفضول | to feel curious
+- correr un riesgo | يخوض مخاطرة | to run a risk
+> Durante la obra surgieron varios problemas. | ظهرت عدة مشكلات أثناء الأعمال. | Several problems arose during the works.
+> No quiero correr el riesgo de perderlo todo. | لا أريد أن أخاطر بخسارة كل شيء. | I don't want to run the risk of losing everything.
+? hacer un error → ___ un error | cometer / correr / plantear | التعبير الصحيح: cometer un error. | The right phrase: cometer un error.
+? Si no estudias, ___ el riesgo de suspender. | corres / cometes / sientes | العبارة: correr el riesgo de. | The phrase: correr el riesgo de.
+? Me gustaría ___ una duda sobre el horario. | plantear / cometer / correr | يطرح: plantear. | To raise: plantear.
+? «Sí, fue culpa mía», ___ Pablo. | admitió / negó / preguntó | يقرّ بالذنب: admitir. | Owning up: admitir.
+? «No hagas ruido, duerme el bebé», ___ Rana al oído. | susurró / gritó / firmó | بصوت خافت: susurrar. | In a low voice: susurrar.
+? Todo iba bien hasta que ___ un problema. | surgió / cometió / planteó | ظهر: surgir. | Arose: surgir.
+# Suavizar y ajustar | نخفّف ونضبط | Softening and adjusting
+rule | تقريب: una especie de، digamos، algo así como، más o menos. | Approximating: una especie de, digamos, algo así como, más o menos.
+rule | لا هذا بقدر ذاك: No es tanto un problema de dinero como de tiempo. | Not so much this as that: No es tanto un problema de dinero como de tiempo.
+rule | تصحيح: más que difícil, es largo. No es malo, sino distinto. | Adjusting: más que difícil, es largo. No es malo, sino distinto.
+- una especie de | نوع من | a kind of
+- algo así como | شيء مثل | something like
+- no tanto… como… | ليس… بقدر ما… | not so much… as…
+- ni bueno ni malo | لا جيد ولا سيئ | neither good nor bad
+> El maamul es una especie de galleta rellena de dátiles. | المعمول نوع من الكعك المحشو بالتمر. | Maamoul is a kind of biscuit filled with dates.
+> Más que cansada, estoy preocupada. | أنا قلقة أكثر مما أنا متعبة. | I'm not so much tired as worried.
+? No es tanto una pregunta ___ una crítica. | como / que / sino | العبارة: no tanto… como. | The phrase: no tanto… como.
+? El laúd es una ___ de guitarra antigua. | especie / especia / especial | نوع من: una especie de. | A kind of: una especie de.
+? Más ___ enfadado, está triste. | que / de / como | تصحيح: más que. | Adjusting: más que.
+? No está lejos, ___ mal indicado. | sino / pero / si no | تصحيح بعد نفي: sino. | A correction after a negative: sino.
+? Costó algo ___ como cien euros, no recuerdo bien. | así / tan / si | تقريب: algo así como. | Approximating: algo así como.
+? ¿Te molesta? – No, ni ___ menos: me encanta. | mucho / muy / poco | العبارة: ni mucho menos. | The phrase: ni mucho menos.
+
+@lesson Q1 | Repaso: unidad 64 | مراجعة الوحدة 64 | Review: unit 64
+intro | مراجعة الموقف والتدقيق وsubjuntivo قبل الاختبار النهائي. | Review of stances, nuance and the subjuntivo before the final test.
+sum | أنت جاهز للاختبار النهائي لمستوى B2! | You're ready for the B2 final test!
+words
+# La recta final | المرحلة الأخيرة | The home straight
+rule | راجع: الصيغ بعد أدوات الربط، والفعل الأدق، وعبارات التخفيف. | Go over the moods after links, precise verbs and softening phrases.
+- la recta final | المرحلة الأخيرة | the home straight
+- estar a la altura | على قدر المسؤولية | to be up to the task
+- tirar la toalla | يستسلم | to throw in the towel
+- paso a paso | خطوة خطوة | step by step
+> ¡No tires la toalla ahora, que ya casi está! | لا تستسلم الآن، لقد أوشكت على النهاية! | Don't throw in the towel now, you're nearly there!
+> Estás a la altura del reto, no lo dudes. | أنت على قدر التحدي، لا تشك في ذلك. | You're up to the challenge, don't doubt it.
+? No te rindas, no tires la ___. | toalla / huella / hoja | يستسلم: tirar la toalla. | To give up: tirar la toalla.
+? Me lo contó a grandes ___, sin detalles. | rasgos / matices / indicios | العبارة: a grandes rasgos. | The phrase: a grandes rasgos.
+? Vendrá, a no ser que ___ trabajo. | tenga / tiene / tendrá | a no ser que + subjuntivo. | a no ser que + subjuntivo.
+? La frase tiene dos sentidos: es ___. | ambigua / concisa / extensa | تحتمل معنيين: ambigua. | It has two meanings: ambigua.
+? Todos ___ errores alguna vez. | cometemos / corremos / surgimos | العبارة: cometer errores. | The phrase: cometer errores.
+? Me habló como si me ___ de toda la vida. | conociera / conoce / conozca | como si + imperfecto de subjuntivo. | como si + imperfecto de subjuntivo.
+? Dejó el dibujo a ___: solo hizo la cabeza. | medias / rasgos / pasos | غير مكتمل: a medias. | Unfinished: a medias.
+? Trabaja en el ___ de la salud. | ámbito / alcance / auge | المجال: el ámbito. | The field: el ámbito.
+
+@lesson Q2 | Prueba final B2 | الاختبار النهائي B2 | B2 final test
+intro | أربعون دقيقة تقريبًا. اقرأ الجملة كاملة، وانتبه للمعنى قبل القاعدة. | About forty minutes. Read the whole sentence and think of the meaning before the rule.
+sum | مبروك! أنهيت مستوى B2. إذا كانت أكثر أجوبتك صحيحة فابدأ C1، وإلا فارجع إلى الوحدات التي أخطأت فيها. | Congratulations, you've finished B2! If most answers were right, start C1. If not, go back to the units where you slipped.
+# Gramática | القواعد | Grammar
+rule | تذكّر: صيغة الفعل، والزمن، وحرف الجر، ومكان الصفة. | Remember: the mood, the tense, the preposition and the place of the adjective.
+- lo que quiero decir | ما أريد قوله | what I mean
+- cuanto antes | في أقرب وقت | as soon as possible
+- sea como sea | كيفما كان الأمر | be that as it may
+- de haberlo sabido | لو كنت أعلم | had I known
+> Sea como sea, llámame antes de que cierren. | كيفما كان الأمر، اتصل بي قبل أن يغلقوا. | Be that as it may, call me before they close.
+> Me pidió que le contara todo lo que había visto. | طلب مني أن أحكي له كل ما رأيته. | He asked me to tell him everything I had seen.
+? Para el año que viene, ya ___ la carrera. | habré terminado / he terminado / había terminado | قبل موعد في المستقبل: habré terminado. | Before a future date: habré terminado.
+? Si me ___ entonces, te habría esperado. | hubieras avisado / avisaras / habrías avisado | شرط لم يحدث: hubieras avisado. | An unreal condition: hubieras avisado.
+? La calle es peligrosa, de ahí que la ___ ayer. | cerraran / cerraron / cerrarán | de ahí que + subjuntivo. | de ahí que + subjuntivo.
+? A mis primos se les ___ el tren. | escapó / escaparon / escaparan | الفاعل el tren: مفرد. | The subject is el tren: singular.
+? Mi jefe me ha dicho que ___ más despacio, porque no me entiende. | hable / hablo / hablaría | طلب: decir que + subjuntivo. | A request: decir que + subjuntivo.
+? El viaje fue más corto de ___ esperaba. | lo que / que / el que | مع صفة: de lo que. | With an adjective: de lo que.
+? No es que no ___ ir, es que no puedo. | quiera / quiero / querré | no es que + subjuntivo. | no es que + subjuntivo.
+? Tras ___ la carta, llamó a su hermano. | leer / leyendo / leyó | tras + مصدر. | tras + infinitive.
+# Sentido y sociedad | المعنى والمجتمع | Meaning and society
+rule | هنا الكلمات والعبارات. تخيّل من يتكلم ولمن. | This part is about words and phrases. Picture who is speaking, and to whom.
+- dar la voz de alarma | يدق ناقوس الخطر | to raise the alarm
+- tomar conciencia de | يعي، يدرك | to become aware of
+- a costa de | على حساب | at the expense of
+- estar al tanto de | مطّلع على | to be up to date with
+> Los médicos han dado la voz de alarma. | دقّ الأطباء ناقوس الخطر. | Doctors have raised the alarm.
+> No se puede crecer siempre a costa de los demás. | لا يمكن أن ننمو دائمًا على حساب الآخرين. | You can't always grow at the expense of others.
+? La empresa no pudo pagar sus deudas y fue a la ___. | quiebra / inversión / bolsa | الإفلاس: la quiebra. | Bankruptcy: la quiebra.
+? Puedes contar ___ mí para la mudanza. | con / en / de | يعتمد على: contar con. | To rely on: contar con.
+? Su abuela ya no puede ___ por sí misma. | valerse / velar / padecer | يعتمد على نفسه: valerse. | To manage alone: valerse.
+? Crece rápido, pero a ___ de la calidad. | costa / costo / coste | على حساب: a costa de. | At the expense of: a costa de.
+? Le agradecería que me ___ la fecha por escrito. | confirmara / confirma / confirmó | agradecería que + subjuntivo. | agradecería que + subjuntivo.
+? Todo son rumores: antes de publicar, hay que ___ las fuentes. | contrastar / difundir / inventar | يقارن المصادر ويتحقق: contrastar. | To cross-check: contrastar.
+? Es muy ___: resolvió el problema en un minuto. | listo / rico / distante | ذكي: ser listo. | Clever: ser listo.
+? Le dije lo de la fiesta sorpresa sin querer: ¡metí la ___! | pata / mano / cara | العبارة: meter la pata. | The phrase: meter la pata.

@@ -1,0 +1,210 @@
+@unit 18 | مراجعة A1 والاختبار | A1 review and test
+
+@words W1 | كلمات الربط والرأي | Linking words and opinions
+pero | لكن | but | Es caro, pero es muy bueno. | هو غالٍ لكنه جيد جدًا. | It's expensive, but it's very good. | ⚖️
+porque | لأنّ | because | Bebo agua porque tengo sed. | أشرب الماء لأنني عطشان. | I drink water because I'm thirsty. | 💧
+por eso | لذلك | that's why, so | Llueve, por eso no salimos. | إنها تمطر، لذلك لا نخرج. | It's raining, so we aren't going out. | ➡️
+seguro | متأكد | sure, certain | No estoy seguro. | لست متأكدًا. | I'm not sure. | 🎯
+la opinión | الرأي | opinion | ¿Cuál es tu opinión? | ما رأيك؟ | What's your opinion? | 💬
+la verdad | الحقيقة | truth | Los niños dicen la verdad. | الأطفال يقولون الحقيقة. | Children tell the truth. | 🧒
+creer | يعتقد، يصدّق | to think, to believe | No lo puedo creer. | لا أستطيع أن أصدّق ذلك. | I can't believe it. | 😲
+pensar | يفكّر | to think | Tengo que pensar un poco. | يجب أن أفكّر قليلًا. | I have to think a little. | 🤔
+de acuerdo | موافق | in agreement, OK | Estoy de acuerdo contigo. | أنا موافق معك. | I agree with you. | 🤝
+importante | مهمّ | important | La familia es muy importante. | العائلة مهمة جدًا. | Family is very important. | ⭐
+interesante | مثير للاهتمام | interesting | Es un libro interesante. | هذا كتاب مثير للاهتمام. | It's an interesting book. | 📖
+fácil | سهل | easy | Este juego es fácil. | هذه اللعبة سهلة. | This game is easy. | 👍
+* {Creo} que Lina tiene razón. | أعتقد أن لينا على حق. | I think Lina is right.
+* ¿Qué {piensas} de esta ciudad? | ما رأيك في هذه المدينة؟ | What do you think of this city?
+* No salgo {porque} tengo mucho trabajo. | لا أخرج لأن عندي عملًا كثيرًا. | I'm not going out because I have a lot of work.
+* No estamos de {acuerdo} con el plan. | لسنا موافقين على الخطة. | We don't agree with the plan.
+* Estos libros son muy {interesantes}. | هذه الكتب مثيرة للاهتمام جدًا. | These books are very interesting.
+* En mi {opinión}, el metro es mejor. | في رأيي المترو أفضل. | In my opinion, the underground is better.
+
+@lesson S1 | Todo sobre mí | كل شيء عني | All about me
+intro | نجمع كل ما تعلّمناه لنتكلم عن أنفسنا دقيقة كاملة: من نحن، ماذا نحب، ماذا فعلنا، وماذا سنفعل. | We bring together everything we have learned and talk about ourselves for a whole minute: who we are, what we like, what we did, what we are going to do.
+sum | صرنا نقدّم أنفسنا في فقرة: Me llamo… Soy de… Me gusta… El año que viene voy a… | We can introduce ourselves in a paragraph: Me llamo… Soy de… Me gusta… El año que viene voy a…
+# Me presento | أقدّم نفسي | I introduce myself
+rule | الهوية مع ser، والعمر مع tener: Soy de Karak. Tengo veinte años. | Identity takes ser, age takes tener: Soy de Karak. Tengo veinte años.
+rule | نتكلم عن مدة الدراسة: Estudio español desde enero. | How long you have been studying: Estudio español desde enero.
+rule | الأذواق: Me gusta cocinar. No me gustan los exámenes. | Tastes: Me gusta cocinar. No me gustan los exámenes.
+- Soy de Karak. | أنا من الكرك. | I'm from Karak.
+- Tengo veinte años. | عمري عشرون سنة. | I'm twenty.
+- Vivo con mi familia. | أسكن مع عائلتي. | I live with my family.
+- Estudio medicina. | أدرس الطب. | I study medicine.
+- desde enero | منذ كانون الثاني | since January
+> Me llamo Rami, soy de Karak y estudio medicina. | اسمي رامي وأنا من الكرك وأدرس الطب. | My name is Rami, I'm from Karak and I study medicine.
+> Vivo con mi familia y tengo dos hermanas. | أسكن مع عائلتي وعندي أختان. | I live with my family and I have two sisters.
+? ___ veinte años. | Tengo / Soy / Estoy | العمر مع tener. | Age takes tener.
+? Yo ___ de Karak, en Jordania. | soy / estoy / tengo | الأصل مع ser. | Origin takes ser.
+? Estudio español ___ enero. | desde / hace / entre | منذ: desde. | Since: desde.
+? No me ___ los exámenes. | gustan / gusta / gusto | exámenes جمع: gustan. | exámenes is plural: gustan.
+? Mi hermana ___ médica en Madrid. | es / está / tiene | المهنة مع ser. | A job takes ser.
+? Vivo ___ mis padres y mis hermanas. | con / de / a | مع عائلتي: con. | With my family: con.
+# Doy mi opinión | أقول رأيي | I give my opinion
+rule | أعتقد أنّ = Creo que: Creo que el español es bonito. | I think that = Creo que: Creo que el español es bonito.
+rule | الموافقة: Estoy de acuerdo. Tienes razón. | To agree: Estoy de acuerdo. Tienes razón.
+rule | الاعتراض بلطف: No estoy de acuerdo، lo siento. | To disagree politely: No estoy de acuerdo, lo siento.
+- Creo que sí. | أعتقد نعم. | I think so.
+- Creo que no. | لا أعتقد. | I don't think so.
+- Estoy de acuerdo. | أنا موافق. | I agree.
+- Para mí, es fácil. | بالنسبة لي هو سهل. | For me, it's easy.
+> Creo que Amán es una ciudad muy interesante. | أعتقد أن عمّان مدينة مثيرة للاهتمام جدًا. | I think Amman is a very interesting city.
+> No estoy de acuerdo: para mí, el fútbol es aburrido. | لست موافقًا: بالنسبة لي كرة القدم مملة. | I don't agree: for me, football is boring.
+? Creo ___ el examen es fácil. | que / de / a | العبارة: creo que. | The phrase: creo que.
+? – Este libro es genial. – Sí, ___ de acuerdo. | estoy / soy / tengo | العبارة: estar de acuerdo. | The phrase: estar de acuerdo.
+? – ¿Va a llover? – Creo que ___: hay nubes negras. | sí / no / qué | غيوم سوداء، إذن: creo que sí. | Black clouds, so: creo que sí.
+? Dos y dos son cuatro: tienes ___. | razón / opinión / idea | معك حق: tienes razón. | You're right: tienes razón.
+? Para ___, el español es fácil. | mí / yo / me | بعد para نقول mí. | After para we say mí.
+? ¿Qué ___ tú de esta película? | piensas / piensa / pensar | مع tú: piensas (e تصير ie). | With tú: piensas (e becomes ie).
+
+@words W2 | تعلّم اللغة | Learning a language
+la palabra | الكلمة | word | Esta palabra es muy larga. | هذه الكلمة طويلة جدًا. | This word is very long. | 🔤
+la frase | الجملة | sentence | Escribe una frase con «siempre». | اكتب جملة فيها siempre. | Write a sentence with “siempre”. | 📝
+la gramática | القواعد | grammar | La gramática árabe también es difícil. | القواعد العربية صعبة أيضًا. | Arabic grammar is difficult too. | 📘
+la pronunciación | النطق | pronunciation | Tu pronunciación es muy clara. | نطقك واضح جدًا. | Your pronunciation is very clear. | 👄
+el error | الخطأ | mistake | Hay un error en esta línea. | يوجد خطأ في هذا السطر. | There is a mistake in this line. | ❗
+el ejercicio | التمرين | exercise | El ejercicio tres es largo. | التمرين الثالث طويل. | Exercise three is long. | ✏️
+practicar | يتدرّب | to practise | Tenemos que practicar cada día. | يجب أن نتدرّب كل يوم. | We have to practise every day. | 🗣️
+el nivel | المستوى | level | El nivel de la clase es bueno. | مستوى الصف جيد. | The level of the class is good. | 📶
+el examen | الامتحان | exam | El examen dura una hora. | الامتحان مدته ساعة. | The exam lasts an hour. | 📋
+la pregunta | السؤال | question | Tengo una pregunta, profesora. | عندي سؤال يا معلّمة. | I have a question, miss. | ❓
+la respuesta | الجواب | answer | La respuesta está en el libro. | الجواب في الكتاب. | The answer is in the book. | ✅
+difícil | صعب | difficult | No es difícil, es nuevo. | ليس صعبًا، بل جديد. | It isn't difficult, it's new. | 🧗
+* Hago los {ejercicios} en casa. | أعمل التمارين في البيت. | I do the exercises at home.
+* ¿Tenéis alguna {pregunta}? | هل عندكم أي سؤال؟ | Do you have any questions?
+* No pasa nada: todos hacemos {errores}. | لا بأس: كلنا نخطئ. | It's all right: we all make mistakes.
+* Los {exámenes} son en junio. | الامتحانات في حزيران. | The exams are in June.
+* {Practico} español con mi vecina. | أتدرّب على الإسبانية مع جارتي. | I practise Spanish with my neighbour.
+* Estas palabras son muy {difíciles}. | هذه الكلمات صعبة جدًا. | These words are very difficult.
+
+@lesson G1 | Unir ideas | ربط الأفكار | Joining ideas
+intro | الجمل القصيرة تصير نصًا جميلًا عندما نربطها: و، أو، لكن، لأن، لذلك. | Short sentences become a real text when we join them: and, or, but, because, so.
+sum | y (e)، o (u)، pero، porque، por eso. السبب بعد porque، والنتيجة بعد por eso. | y (e), o (u), pero, porque, por eso. The cause follows porque, the result follows por eso.
+# Y, e, o, u | و، أو | And, or
+rule | y = و، o = أو: té y café، té o café. | y = and, o = or: té y café, té o café.
+rule | قبل كلمة تبدأ بصوت i تصير y ← e: padre e hijo، español e inglés. | Before a word that starts with the sound i, y → e: padre e hijo, español e inglés.
+rule | قبل كلمة تبدأ بصوت o تصير o ← u: siete u ocho. | Before a word that starts with the sound o, o → u: siete u ocho.
+- té o café | شاي أو قهوة | tea or coffee
+- padre e hijo | أب وابن | father and son
+- español e inglés | الإسبانية والإنجليزية | Spanish and English
+- siete u ocho | سبعة أو ثمانية | seven or eight
+> Hablo árabe, español e inglés. | أتكلم العربية والإسبانية والإنجليزية. | I speak Arabic, Spanish and English.
+> ¿Hay siete u ocho estudiantes en la clase? | هل في الصف سبعة طلاب أم ثمانية؟ | Are there seven or eight students in the class?
+? Hablo español ___ inglés. | e / y / u | قبل صوت i: e. | Before the sound i: e.
+? ¿Quieres té ___ café? Solo uno. | o / u / y | نختار واحدًا: o. | We choose one: o.
+? Son siete ___ ocho personas, no sé. | u / o / e | قبل صوت o: u. | Before the sound o: u.
+? Lina ___ Omar son hermanos. | y / e / o | لينا مع عمر: y. | Lina and Omar together: y.
+? Trabajan juntos padre ___ hijo. | e / y / u | h لا تُلفظ، والصوت i: e. | h is silent, so the sound is i: e.
+? ¿Es mujer ___ hombre? No lo sé. | u / o / e | h لا تُلفظ، والصوت o: u. | h is silent, so the sound is o: u.
+# Pero, porque, por eso | لكن، لأن، لذلك | But, because, so
+rule | pero = لكن: Es pequeño، pero es bonito. | pero = but: Es pequeño, pero es bonito.
+rule | porque + السبب: No voy porque estoy enfermo. | porque + the cause: No voy porque estoy enfermo.
+rule | por eso + النتيجة: Estoy enfermo، por eso no voy. | por eso + the result: Estoy enfermo, por eso no voy.
+- porque tengo sueño | لأنني نعسان | because I'm sleepy
+- por eso no voy | لذلك لا أذهب | that's why I'm not going
+- pero no puedo | لكنني لا أستطيع | but I can't
+- también | أيضًا | also
+- por ejemplo | مثلًا | for example
+> Mañana hay examen, por eso estudio esta noche. | غدًا امتحان، لذلك أدرس الليلة. | There's an exam tomorrow, so I'm studying tonight.
+> Quiero ir, pero no puedo porque trabajo. | أريد أن أذهب لكنني لا أستطيع لأنني أعمل. | I want to go, but I can't because I'm working.
+? Tengo hambre, ___ voy a comer algo. | por eso / porque / pero | الأكل نتيجة: por eso. | Eating is the result: por eso.
+? No salgo ___ hace mucho frío. | porque / por eso / o | البرد سبب: porque. | The cold is the cause: porque.
+? Quiero salir, ___ no tengo tiempo. | pero / porque / por eso | رغبة ثم مانع: pero. | A wish, then an obstacle: pero.
+? Me gustan los deportes, ___, la natación. | por ejemplo / por eso / porque | السباحة مثال: por ejemplo. | Swimming is an example: por ejemplo.
+? – ¿Por qué estudias español? – ___ me encanta. | Porque / Por qué / Por eso | السؤال: por qué، والجواب: porque. | The question: por qué. The answer: porque.
+? Mi coche no funciona, ___ voy en autobús. | por eso / porque / o | الحافلة نتيجة: por eso. | Taking the bus is the result: por eso.
+
+@lesson G2 | Presente, pasado, futuro | الأزمنة معًا | Present, past, future
+intro | نضع الأزمنة جنبًا إلى جنب. كلمة الوقت في الجملة تدلّنا على الفعل الصحيح. | We put the tenses side by side. The time word in the sentence tells us which form to use.
+sum | todos los días: estudio. ahora: estoy estudiando. ayer: estudié. mañana: voy a estudiar. | todos los días: estudio. ahora: estoy estudiando. ayer: estudié. mañana: voy a estudiar.
+# ¿Cuándo? La palabra clave | متى؟ كلمة المفتاح | When? The key word
+rule | عادة: siempre، todos los días ← المضارع. الآن: ahora ← estoy + -ando. | A habit: siempre, todos los días → present. Right now: ahora → estoy + -ando.
+rule | hoy، esta semana ← he + -ado. ayer، el año pasado ← hablé. | hoy, esta semana → he + -ado. ayer, el año pasado → hablé.
+rule | mañana، la semana que viene ← voy a + مصدر. | mañana, la semana que viene → voy a + infinitive.
+- Trabajo todos los días. | أعمل كل يوم. | I work every day.
+- Estoy trabajando. | أنا أعمل الآن. | I'm working.
+- Hoy he trabajado. | اليوم عملتُ. | I've worked today.
+- Ayer trabajé. | أمس عملتُ. | I worked yesterday.
+- Mañana voy a trabajar. | غدًا سأعمل. | I'm going to work tomorrow.
+> Ayer llovió, hoy hace sol y mañana va a nevar. | أمس أمطرت واليوم مشمس وغدًا ستثلج. | It rained yesterday, today it's sunny and tomorrow it's going to snow.
+> Siempre ceno en casa, pero anoche cené fuera. | دائمًا أتعشّى في البيت لكنني تعشّيتُ أمس خارجه. | I always have dinner at home, but last night I ate out.
+? Ayer yo ___ con mi abuela. | comí / como / voy a comer | ayer ماضٍ: comí. | ayer is past: comí.
+? La semana que viene ___ a mis tíos. | voy a visitar / visité / he visitado | que viene للمستقبل: voy a visitar. | que viene is future: voy a visitar.
+? ¡Silencio! El bebé ___ ahora. | está durmiendo / durmió / ha dormido | الآن: está durmiendo. | Right now: está durmiendo.
+? Todos los días ___ a las seis. | me levanto / me levanté / me he levantado | عادة: المضارع. | A habit: the present.
+? El año pasado nosotros ___ a Cuba. | viajamos / vamos a viajar / viajan | السنة الماضية، نحن: viajamos. | Last year, we: viajamos.
+? Todavía no ___: tengo mucha hambre. | he comido / ha comido / comer | لم آكل بعد: todavía no he comido. | Not eaten yet: todavía no he comido.
+# Mi vida en tres tiempos | حياتي في ثلاثة أزمنة | My life in three tenses
+rule | نبدأ بالماضي: Nací en Zarqa. Estudié en Irbid. | We start with the past: Nací en Zarqa. Estudié en Irbid.
+rule | ثم الحاضر: Ahora vivo en Amán y trabajo en un banco. | Then the present: Ahora vivo en Amán y trabajo en un banco.
+rule | ثم المستقبل: El año que viene voy a viajar. | Then the future: El año que viene voy a viajar.
+- Nací en 1999. | وُلدتُ سنة 1999. | I was born in 1999.
+- Fui a la universidad. | ذهبتُ إلى الجامعة. | I went to university.
+- Ahora trabajo aquí. | الآن أعمل هنا. | Now I work here.
+- Voy a cambiar de piso. | سأغيّر شقتي. | I'm going to move to another flat.
+> Nací en un pueblo, pero ahora vivo en la capital. | وُلدتُ في قرية لكنني أسكن الآن في العاصمة. | I was born in a village, but now I live in the capital.
+> En 2022 terminé la universidad y empecé a trabajar. | سنة 2022 أنهيتُ الجامعة وبدأتُ العمل. | In 2022 I finished university and started work.
+? Yo ___ en Madaba en 2001. | nací / nació / nazco | الولادة ماضٍ، مع yo: nací. | Birth is in the past, with yo: nací.
+? Ahora mi hermano ___ en un hospital. | trabaja / trabajó / trabajan | الآن: trabaja. | Now: trabaja.
+? En 2018 mi familia ___ a Zarqa. | fue / va / va a ir | سنة انتهت: fue. | A year that is over: fue.
+? El mes que viene ___ un curso nuevo. | voy a empezar / empecé / he empezado | الشهر القادم: voy a empezar. | Next month: voy a empezar.
+? Hace tres años yo ___ en Cádiz. | estuve / estoy / voy a estar | قبل ثلاث سنوات: estuve. | Three years ago: estuve.
+? ¿Qué ___ hacer mañana, Lina? | vas a / fuiste a / has | غدًا: vas a hacer. | Tomorrow: vas a hacer.
+
+@lesson Q1 | Repaso: unidad 18 | مراجعة الوحدة 18 | Review: unit 18
+intro | مراجعة كلمات الربط والرأي والأزمنة قبل الاختبار النهائي. | Review of linking words, opinions and tenses before the final test.
+sum | أنت جاهز للاختبار النهائي لمستوى A1! | You're ready for the A1 final test!
+words
+# Todo junto | كل شيء معًا | All together
+rule | اسأل نفسك دائمًا: متى؟ من الفاعل؟ مذكر أم مؤنث؟ مفرد أم جمع؟ | Always ask yourself: when? who is the subject? masculine or feminine? singular or plural?
+rule | سبب أم نتيجة؟ porque أم por eso؟ | Cause or result? porque or por eso?
+- Tengo una pregunta. | عندي سؤال. | I have a question.
+- No lo sé. | لا أعرف. | I don't know.
+- Tienes razón. | معك حق. | You're right.
+- ¿Es verdad? | هل هذا صحيح؟ | Is it true?
+> Hablo un poco de español porque practico todos los días. | أتكلم قليلًا من الإسبانية لأنني أتدرّب كل يوم. | I speak a little Spanish because I practise every day.
+> Creo que el español es fácil, pero hay que estudiar. | أعتقد أن الإسبانية سهلة، لكن يجب أن ندرس. | I think Spanish is easy, but you have to study.
+? Estoy enfermo, ___ no trabajo hoy. | por eso / porque / o | النتيجة: por eso. | The result: por eso.
+? Mi tío habla francés ___ italiano. | e / y / u | قبل صوت i: e. | Before the sound i: e.
+? Creo ___ tienes razón. | que / porque / a | العبارة: creo que. | The phrase: creo que.
+? Anoche ___ una película con mis primas. | vi / veo / voy a ver | anoche ماضٍ: vi. | anoche is past: vi.
+? ¿Puedo hacer una ___, profesor? | pregunta / respuesta / verdad | في الصف نسأل: una pregunta. | In class we ask: una pregunta.
+? No estoy de ___: para mí es muy difícil. | acuerdo / razón / opinión | العبارة: estar de acuerdo. | The phrase: estar de acuerdo.
+? Mañana Omar ___ a hacer el examen. | va / fue / ha | مستقبل: va a hacer. | Future: va a hacer.
+? Este ejercicio es ___: lo hago en un minuto. | fácil / difícil / fáciles | دقيقة واحدة، إذن سهل. | Only one minute, so it's easy.
+
+@lesson Q2 | Prueba final A1 | الاختبار النهائي A1 | A1 final test
+intro | عشرون دقيقة تقريبًا. اقرأ كل جملة كاملة قبل أن تختار. | About twenty minutes. Read each sentence to the end before you choose.
+sum | مبروك! أنهيت مستوى A1. إذا كانت أكثر أجوبتك صحيحة فابدأ A2، وإلا فارجع إلى الوحدات التي أخطأت فيها. | Congratulations, you've finished A1! If most of your answers were right, start A2. If not, go back to the units where you made mistakes.
+# Gramática | القواعد | Grammar
+rule | راجع بسرعة: ser وestar، الأدوات، gustar، والأزمنة. | A quick reminder: ser and estar, articles, gustar, the tenses.
+- No tengo coche. | ليس عندي سيارة. | I don't have a car.
+- Nos gustan las flores. | تعجبنا الأزهار. | We like flowers.
+- Ha ido a clase. | ذهب إلى الدرس. | He has gone to class.
+- Voy a leerlo. | سأقرؤه. | I'm going to read it.
+> El agua está fría, pero me gusta nadar. | الماء بارد لكنني أحب السباحة. | The water is cold, but I like swimming.
+> Mis abuelos se levantan temprano todos los días. | جدي وجدتي ينهضان مبكرًا كل يوم. | My grandparents get up early every day.
+? Nosotros ___ jordanos y vivimos en Málaga. | somos / estamos / tenemos | الجنسية مع ser: somos. | Nationality takes ser: somos.
+? En mi calle ___ dos farmacias. | hay / están / son | وجود أشياء غير محددة: hay. | For things that exist somewhere: hay.
+? A mis hermanas ___ gusta bailar. | les / se / las | هنّ: les gusta. | They: les gusta.
+? Yo ___ los deberes por la tarde. | hago / hace / haces | مع yo: hago. | With yo: hago.
+? Los domingos mi padre ___ levanta tarde. | se / me / le | مع él: se levanta. | With él: se levanta.
+? Hoy no he ___ la cama. | hecho / hacer / hago | hacer ← hecho. | hacer → hecho.
+? El verano pasado ___ a una isla con mi familia. | fui / voy / he | الصيف الماضي: fui. | Last summer: fui.
+? ¿Las llaves? No ___ encuentro. | las / los / la | مؤنث جمع: las. | Feminine plural: las.
+# Vida diaria | الحياة اليومية | Everyday life
+rule | تخيّل الموقف: أين أنت؟ مع من تتكلم؟ ماذا يقول الناس هنا عادة؟ | Picture the situation: where are you, who are you talking to, what do people usually say here?
+- La cuenta, por favor. | الحساب من فضلك. | The bill, please.
+- Busco la estación. | أبحث عن المحطة. | I'm looking for the station.
+- Quiero pedir hora. | أريد أن أحجز موعدًا. | I'd like to make an appointment.
+- ¿Cuánto cuesta? | كم الثمن؟ | How much is it?
+> Buenos días, doctora. Me duele la garganta desde ayer. | صباح الخير دكتورة. حلقي يؤلمني منذ أمس. | Good morning, doctor. My throat has hurt since yesterday.
+> Perdone, ¿para ir al ayuntamiento? – Todo recto. | عفوًا، كيف أذهب إلى البلدية؟ – إلى الأمام. | Excuse me, how do I get to the town hall? – Straight on.
+? – ¿Cómo ___ usted? – Muy bien, gracias. | está / estás / es | مع usted نسأل عن الحال: está. | Asking how usted is: está.
+? 12:30: son las doce y ___. | media / cuarto / medio | 12:30 = las doce y media. | 12:30 = las doce y media.
+? Señor, siga todo ___ y después gire a la izquierda. | recto / cerca / derecha | إلى الأمام: todo recto. | Straight on: todo recto.
+? Quiero un kilo ___ tomates, por favor. | de / con / a | الكمية مع de: un kilo de. | An amount takes de: un kilo de.
+? Hace mucho frío: ponte el ___. | abrigo / vestido de verano / despertador | للبرد: el abrigo. | For the cold: el abrigo.
+? Tengo tos y ___: necesito un médico. | fiebre / prisa / suerte | مع السعال نذهب إلى الطبيب بسبب الحرارة. | A cough and a temperature: we need a doctor.
+? Camarero, ¿nos ___ la cuenta, por favor? | trae / traigo / traer | نطلب من النادل (usted): trae. | We ask the waiter (usted): trae.
+? – ¿Te apetece venir al cine? – Lo siento, no ___. | puedo / puede / poder | الاعتذار مع yo: no puedo. | To say no, with yo: no puedo.

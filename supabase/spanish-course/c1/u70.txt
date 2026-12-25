@@ -1,0 +1,209 @@
+@unit 70 | الأدب والأسلوب | Literature and style
+
+@words W1 | الشعر وصوره | Poetry and its figures
+la metonimia | الكناية (الجزء عن الكل أو الإناء عن محتواه) | metonymy | En «bebió dos vasos» hay una metonimia. | في «شرب كأسين» كناية. | There is metonymy in “he drank two glasses”. | 🥛
+la estrofa | المقطع الشعري | stanza | La última estrofa lo cambia todo. | المقطع الأخير يغيّر كل شيء. | The last stanza changes everything. | 🧱
+la rima | القافية | rhyme | La rima ayuda a recordar el poema. | القافية تساعد على تذكّر القصيدة. | Rhyme helps you remember the poem. | 🔔
+el soneto | السونيتة (قصيدة من 14 بيتًا) | sonnet | Un soneto tiene siempre catorce versos. | للسونيتة دائمًا أربعة عشر بيتًا. | A sonnet always has fourteen lines. | 🌹
+el poemario | الديوان | book of poems | Publicó su primer poemario a los setenta. | نشر ديوانه الأول في السبعين. | He published his first book of poems at seventy. | 📗
+la metáfora | الاستعارة | metaphor | «Tus ojos son dos pozos» es una metáfora. | «عيناك بئران» استعارة. | “Your eyes are two wells” is a metaphor. | 🎨
+el símil | التشبيه | simile | El símil compara con la palabra «como». | التشبيه يقارن بكلمة como. | A simile compares using the word “como”. | ⚖️
+la hipérbole | المبالغة (البلاغية) | hyperbole | Decir «lloré un río» es una hipérbole. | قول «بكيت نهرًا» مبالغة. | Saying “I cried a river” is hyperbole. | 🌊
+la aliteración | الجناس الصوتي، تكرار الحروف | alliteration | La aliteración imita aquí el viento. | تكرار الأصوات هنا يحاكي الريح. | The alliteration here imitates the wind. | 🍃
+declamar | يُلقي الشعر | to recite aloud | Mi abuelo solía declamar en las bodas. | كان جدي يُلقي الشعر في الأعراس. | My grandfather used to recite at weddings. | 🎙️
+rimar | يتّفق في القافية | to rhyme | Es difícil rimar con «árbol». | من الصعب إيجاد قافية لكلمة árbol. | It's hard to find a rhyme for “árbol”. | 🎵
+sugerente | موحٍ، يثير الخيال | evocative, suggestive | Es un título breve y muy sugerente. | إنه عنوان قصير وموحٍ جدًا. | It's a short and very evocative title. | ✨
+* {Declamó} el poema sin mirar el papel. | ألقى القصيدة دون أن ينظر إلى الورقة. | He recited the poem without looking at the page.
+* Estos {versos} no riman, pero tienen ritmo. | هذه الأبيات بلا قافية لكن لها إيقاع. | These lines don't rhyme, but they have rhythm.
+* La poeta abusa un poco de las {metáforas}. | تفرط الشاعرة قليلًا في الاستعارات. | The poet slightly overuses metaphors.
+* «Corazón» {rima} con «canción». | كلمة corazón على قافية canción. | “Corazón” rhymes with “canción”.
+* Son imágenes {sugerentes}, nunca explicadas. | إنها صور موحية لا تُشرح أبدًا. | They're evocative images, never explained.
+* Memorizó tres {estrofas} en una tarde. | حفظ ثلاثة مقاطع في عصر واحد. | He memorised three stanzas in an afternoon.
+
+@lesson S1 | Comentar un texto | نعلّق على نص أدبي | Commenting on a text
+intro | لا يكفي أن نقول «أعجبني». نقدّم النص، ونصف بناءه، ثم ننتقل من الشكل إلى المعنى. | “I liked it” isn't enough. We introduce the text, describe how it's built, then move from form to meaning.
+sum | صرنا نقول: El poema gira en torno a… Mediante este símil، la autora pone de manifiesto… | We can say: El poema gira en torno a… Mediante este símil, la autora pone de manifiesto…
+# Presentar el texto | نقدّم النص | Introducing the text
+rule | gira en torno a = يدور حول: El relato gira en torno a una ausencia. | gira en torno a = to revolve around: El relato gira en torno a una ausencia.
+rule | البناء: El texto se divide en tres partes. / consta de tres partes. | Structure: El texto se divide en tres partes. / consta de tres partes.
+rule | الراوي ليس المؤلف: el narrador، la voz poética، el yo lírico. | The narrator isn't the author: el narrador, la voz poética, el yo lírico.
+- girar en torno a | يدور حول | to revolve around
+- constar de | يتألف من | to consist of
+- el yo lírico | «أنا» القصيدة | the speaker of the poem
+- a primera vista | للوهلة الأولى | at first sight
+- el hilo conductor | الخيط الرابط | the common thread
+> A primera vista, el poema habla de un árbol; en realidad, habla de un padre. | للوهلة الأولى تتكلم القصيدة عن شجرة، وهي في الحقيقة عن أب. | At first sight, the poem is about a tree; really, it's about a father.
+> El mar es el hilo conductor de los doce relatos. | البحر هو الخيط الرابط بين القصص الاثنتي عشرة. | The sea is the common thread of the twelve stories.
+? La novela gira en ___ a un secreto familiar. | torno / turno / vuelta | العبارة: en torno a. | The phrase: en torno a.
+? El poema ___ de cuatro estrofas. | consta / se divide / contiene | البناء: constar de. | The pattern: constar de.
+? La voz que dice «yo» en un poema es el yo ___. | lírico / autor / lector | في الشعر: el yo lírico. | In poetry: el yo lírico.
+? A primera ___ parece un cuento infantil, pero no lo es. | vista / vez que / mirada | العبارة: a primera vista. | The phrase: a primera vista.
+? La lluvia es el ___ conductor del libro: aparece en cada capítulo. | hilo / cable / camino | العبارة: el hilo conductor. | The phrase: el hilo conductor.
+? El texto se divide ___ dos partes muy distintas. | en / de / por | العبارة: dividirse en. | The pattern: dividirse en.
+# De la forma al sentido | من الشكل إلى المعنى | From form to meaning
+rule | mediante / a través de = بواسطة: Mediante frases cortas crea tensión. | mediante / a través de = by means of: Mediante frases cortas crea tensión.
+rule | poner de manifiesto، de relieve = يُبرز: pone de relieve la soledad. | poner de manifiesto, de relieve = to bring out: pone de relieve la soledad.
+rule | للتأويل الحذر: Cabe interpretar el silencio como una forma de respeto. | For careful interpretation: Cabe interpretar el silencio como una forma de respeto.
+- poner de relieve | يُبرز | to highlight
+- cabe interpretar | يمكن تأويل | one may interpret
+- no en vano | وليس ذلك عبثًا | not for nothing
+- de ahí la sensación de | ومن هنا الإحساس بـ | hence the feeling of
+> No hay un solo adjetivo: de ahí la sensación de frialdad. | لا توجد صفة واحدة، ومن هنا الإحساس بالبرود. | There isn't a single adjective: hence the feeling of coldness.
+> El poema acaba en «casa»; no en vano, todo era un regreso. | تنتهي القصيدة بكلمة «بيت»، وليس عبثًا: كان كل شيء عودة. | The poem ends on “home”; not for nothing, it was all a return.
+? ___ la repetición, el autor crea una sensación de encierro. | Mediante / Durante / Pese | بواسطة: mediante. | By means of: mediante.
+? El contraste pone de ___ la diferencia entre los hermanos. | relieve / releva / realce de | يُبرز: poner de relieve. | To highlight: poner de relieve.
+? ___ interpretar la puerta cerrada como un símbolo. | Cabe / Cabo / Cabría de | يمكن: cabe + infinitivo. | One may: cabe + infinitive.
+? Las frases son brevísimas; de ___ el ritmo nervioso. | ahí / hay / allí | نتيجة: de ahí + اسم. | A result: de ahí + noun.
+? Lo llaman «el poeta del agua»; no en ___, todos sus libros hablan de ríos. | vano / falso / vacío | العبارة: no en vano. | The phrase: no en vano.
+? La metáfora pone de ___ el miedo del personaje. | manifiesto / manifestado / manifestar | العبارة: poner de manifiesto. | The phrase: poner de manifiesto.
+
+@words W2 | نقد وقراءة | Reading and criticism
+el prólogo | المقدمة | prologue, foreword | Se saltó el prólogo, como casi todos. | تخطّى المقدمة مثل الجميع تقريبًا. | He skipped the prologue, like almost everyone. | 📖
+el pasaje | المقطع من نص | passage (of a text) | Subrayó un pasaje sobre la infancia. | وضعت خطًا تحت مقطع عن الطفولة. | She underlined a passage about childhood. | 🖍️
+la relectura | القراءة من جديد | rereading | La novela gana con la relectura. | الرواية تزداد جمالًا بإعادة القراءة. | The novel gets better on rereading. | 🔁
+la hondura | العمق | depth (of feeling, thought) | Es un cuento breve de gran hondura. | قصة قصيرة عميقة جدًا. | It's a short tale of great depth. | 🕳️
+el tópico | الفكرة المبتذلة (وليس «الموضوع») | cliché (not “topic”) | La poesía sobre la luna es un tópico. | الشعر عن القمر فكرة مستهلكة. | Poetry about the moon is a cliché. | 🌕
+el guiño | غمزة، إشارة ذكية إلى عمل آخر | wink, knowing reference | El final es un guiño a Las mil y una noches. | النهاية إشارة ذكية إلى ألف ليلة وليلة. | The ending is a nod to the Thousand and One Nights. | 😉
+desentrañar | يكشف المعنى الخفي | to unravel, to work out | Nadie logra desentrañar el último capítulo. | لا ينجح أحد في كشف معنى الفصل الأخير. | Nobody can work out the last chapter. | 🧶
+ensalzar | يمدح، يمجّد | to praise, to extol | La crítica no dejó de ensalzar la obra. | لم يتوقف النقاد عن مدح العمل. | Critics never stopped praising the work. | 👏
+hilvanar | ينسج (قصصًا أو أفكارًا) | to string together, to weave | Sabe hilvanar anécdotas sin aburrir a nadie. | يعرف كيف ينسج الحكايات دون أن يُملّ أحدًا. | He can string anecdotes together without boring anyone. | 🪡
+sobrio | مقتصد، بلا زخرفة | sober, restrained | Su estilo es sobrio, sin adornos. | أسلوبه مقتصد بلا زخارف. | His style is restrained, without ornament. | ⬜
+recargado | مثقل بالزخارف | overloaded, ornate | El primer capítulo resulta demasiado recargado. | الفصل الأول مثقل جدًا بالزخارف. | The first chapter is far too ornate. | 🎀
+trillado | مستهلك من كثرة التكرار | hackneyed, trite | El amor imposible es un tema trillado. | الحب المستحيل موضوع مستهلك. | Impossible love is a hackneyed subject. | 🥱
+* Todos {ensalzaron} la traducción, y con razón. | مدح الجميع الترجمة، ولهم الحق. | Everyone praised the translation, and rightly so.
+* La autora {hilvana} tres historias en una. | تنسج الكاتبة ثلاث قصص في واحدة. | The author weaves three stories into one.
+* Prefiero las descripciones {sobrias}. | أفضّل الأوصاف المقتصدة. | I prefer restrained descriptions.
+* Es una frase {trillada}: la he leído mil veces. | إنها جملة مستهلكة: قرأتها ألف مرة. | It's a hackneyed phrase: I've read it a thousand times.
+* La novela evita los {tópicos} sobre el desierto. | تتجنب الرواية الأفكار المبتذلة عن الصحراء. | The novel avoids clichés about the desert.
+* Leyó en voz alta dos {pasajes} del diario. | قرأت مقطعين من اليوميات بصوت عالٍ. | She read two passages from the diary aloud.
+
+@lesson G1 | El adjetivo y las figuras | الصفة والصور البلاغية | Adjectives and figures
+intro | الصفة قبل الاسم تلوّنه، وبعده تميّزه. والصور البلاغية ليست للشعراء وحدهم: نستعملها كل يوم. | Before the noun an adjective colours it; after it, it picks it out. And figures of speech aren't only for poets.
+sum | la blanca nieve = صفة أدبية. símil مع como. metáfora بلا como. oxímoron = ضدّان معًا. | la blanca nieve = a literary epithet. A simile has como, a metaphor doesn't. An oxymoron joins opposites.
+# Antes o después del nombre | قبل الاسم أم بعده؟ | Before or after the noun
+rule | قبل الاسم: صفة معروفة أو شاعرية: la blanca nieve، las verdes colinas. | Before: a known or poetic quality: la blanca nieve, las verdes colinas.
+rule | بعد الاسم: تمييز بين أنواع: la camisa blanca، no la azul. | After: it tells one kind from another: la camisa blanca, no la azul.
+rule | المعنى يتغيّر: un simple error = مجرد خطأ. un error simple = خطأ بسيط. | The meaning shifts: un simple error = just a mistake. un error simple = an uncomplicated one.
+- un triste empleado | مجرد موظف بسيط | a mere, lowly clerk
+- un empleado triste | موظف حزين | a sad clerk
+- cierta información | معلومات معيّنة | certain information
+- información cierta | معلومات صحيحة | true information
+- las altas cumbres | القمم العالية (أدبي) | the lofty peaks (literary)
+> Bajaban por la oscura escalera, y la oscura escalera parecía no acabar. | كانوا ينزلون الدرج المظلم، وبدا الدرج المظلم بلا نهاية. | They went down the dark stairs, and the dark stairs seemed endless.
+> No es más que un simple resfriado, pero se queja como un héroe herido. | ليس سوى زكام، لكنه يشتكي كبطل جريح. | It's nothing but a cold, but he moans like a wounded hero.
+? Tranquilo, es un ___: se arregla en un minuto y no tiene importancia. | simple error / error humano grave / grave error | مجرد خطأ: simple قبل الاسم. | Just a mistake: simple goes first.
+? Ponte la ___, que la negra está sucia. | camisa blanca / blanca camisa / camisa blanco | نميّز عن السوداء: الصفة بعد الاسم. | It's told apart from the black one: adjective after.
+? Dispongo de ___ información, pero no puedo decirte cuál. | cierta / ciertas / cierto | معلومات معيّنة: cierta قبل الاسم. | Certain information: cierta before the noun.
+? «Un triste funcionario» en este cuento significa «un funcionario ___». | sin importancia / que llora / de luto | قبل الاسم: triste = بلا أهمية. | Before the noun, triste = lowly.
+? En «la blanca nieve», el adjetivo ___. | no añade información nueva / distingue dos nieves / niega el nombre | الثلج أبيض أصلًا: صفة شاعرية. | Snow is white anyway: a poetic epithet.
+? Son datos comprobados, es decir, información ___. | cierta / incierta / simple | معلومات صحيحة: cierta بعد الاسم. | True information: cierta after the noun.
+# Decir con imágenes | نتكلم بالصور | Speaking in images
+rule | تشبيه: duerme como un tronco. استعارة: es un tronco. | Simile: duerme como un tronco. Metaphor: es un tronco.
+rule | sinestesia تمزج الحواس: una voz dulce، un color chillón. | Synaesthesia mixes the senses: una voz dulce, un color chillón.
+rule | oxímoron يجمع ضدين: un silencio ensordecedor. | An oxymoron joins opposites: un silencio ensordecedor.
+rule | anáfora = تكرار في أول الجمل: Quiero luz، quiero agua، quiero tiempo. | Anaphora repeats an opening: Quiero luz, quiero agua, quiero tiempo.
+- un silencio ensordecedor | صمت يصمّ الآذان | a deafening silence
+- ser un pozo de sabiduría | بئر من الحكمة | to be a fount of wisdom
+- más largo que un día sin pan | طويل بلا نهاية | endlessly long
+- como el agua y el aceite | كالماء والزيت، لا يمتزجان | like oil and water
+> Los dos hermanos son como el agua y el aceite. | الأخوان كالماء والزيت. | The two brothers are like oil and water.
+> Tenía una voz áspera y una mirada tibia. | كان له صوت خشن ونظرة دافئة. | He had a rough voice and a warm gaze.
+? «Eres un sol» es ___. | una metáfora / un símil / una anáfora | لا توجد como: استعارة. | There's no como: a metaphor.
+? «Blanco como la leche» es ___. | un símil / una metáfora / un oxímoron | توجد como: تشبيه. | It has como: a simile.
+? «Te lo he dicho un millón de veces» es ___. | una hipérbole / un oxímoron / una sinestesia | مبالغة: hipérbole. | Exaggeration: hyperbole.
+? «Un silencio ensordecedor» es ___. | un oxímoron / un símil / una anáfora | ضدّان معًا: oxímoron. | Two opposites together: an oxymoron.
+? «Un amarillo chillón» mezcla vista y oído: es una ___. | sinestesia / hipérbole / rima | مزج الحواس: sinestesia. | A mix of senses: synaesthesia.
+? «Sin prisa, sin ruido, sin mapa»: el autor usa la ___. | anáfora / rima / metáfora | تكرار sin في البداية. | The opening sin is repeated.
+
+@lesson G2 | Quienes, cuantos, el cual | أسماء الوصل الفصيحة | Formal relatives
+intro | في الكتابة الراقية نبدّل que أحيانًا بأدوات أدق: quien، cuanto، el cual، cuyo. | In polished writing que sometimes gives way to more precise tools: quien, cuanto, el cual, cuyo.
+sum | quienes = los que. cuanto = todo lo que. la razón por la cual. una autora cuyos libros… | quienes = los que. cuanto = todo lo que. la razón por la cual. una autora cuyos libros…
+# Quien y cuanto | من وكل ما | Those who and all that
+rule | quien / quienes للأشخاص فقط: Quienes lleguen tarde esperarán fuera. | quien / quienes for people only: Quienes lleguen tarde esperarán fuera.
+rule | cuanto = todo lo que. cuantos + اسم = todos los que: cuantos libros pudo. | cuanto = todo lo que. cuantos + noun = all the … that: cuantos libros pudo.
+rule | no hay quien + subjuntivo = لا أحد يستطيع: No hay quien lo entienda. | no hay quien + subjunctive = nobody can: No hay quien lo entienda.
+- Quien calla, otorga. | السكوت علامة الرضا. | Silence means consent.
+- todo cuanto dijo | كل ما قاله | everything he said
+- unos cuantos | بضعة، عدد قليل | a few
+- No hay quien duerma aquí. | لا أحد يستطيع النوم هنا. | It's impossible to sleep here.
+> Leía cuantos poemas caían en sus manos. | كان يقرأ كل قصيدة تقع في يديه. | He read every poem that came his way.
+> Quienes la conocieron hablan de su risa antes que de sus libros. | من عرفوها يتكلمون عن ضحكتها قبل كتبها. | Those who knew her speak of her laugh before her books.
+? ___ quieran participar deben inscribirse antes del lunes. | Quienes / Quien / Los cuales | الفعل quieran جمع: quienes. | quieran is plural: quienes.
+? Apuntaba ___ oía en una libreta roja. | cuanto / cuyo / el cual | كل ما: cuanto = todo lo que. | All that: cuanto = todo lo que.
+? Ayudó a ___ personas se lo pidieron. | cuantas / cuantos / cuanto | تتبع personas: cuantas. | It agrees with personas: cuantas.
+? Con ese ruido no hay ___ se concentre. | quien / que / cual | العبارة: no hay quien + subjuntivo. | The phrase: no hay quien + subjunctive.
+? ___ calla, otorga. | Quien / Que / Cual | المثل: Quien calla، otorga. | The proverb: Quien calla, otorga.
+? Solo quedan ___ ejemplares: cuatro o cinco. | unos cuantos / todos cuantos / cuantos | عدد قليل: unos cuantos. | A few: unos cuantos.
+# El cual, lo cual, cuyo | الذي، وهو ما، الذي له | Which and whose
+rule | el cual يأتي بعد فاصلة أو حرف جر طويل: la mesa debajo de la cual dormía. | el cual follows a comma or a longer preposition: la mesa debajo de la cual dormía.
+rule | lo cual يعود على الجملة كلها: No vino، lo cual me extrañó. | lo cual refers to the whole clause: No vino, lo cual me extrañó.
+rule | cuyo يتبع الشيء المملوك لا المالك: una autora cuyos libros adoro. | cuyo agrees with the thing owned, not the owner: una autora cuyos libros adoro.
+- la razón por la cual | السبب الذي من أجله | the reason why
+- gracias a lo cual | وبفضل ذلك | thanks to which
+- tras lo cual | وبعد ذلك | after which
+- en cuyo caso | وفي هذه الحالة | in which case
+> Escribió doce novelas, la mayoría de las cuales siguen inéditas. | كتب اثنتي عشرة رواية، معظمها لم يُنشر بعد. | He wrote twelve novels, most of which remain unpublished.
+> Puede que llueva, en cuyo caso leeremos los poemas dentro. | قد تمطر، وفي هذه الحالة سنقرأ القصائد في الداخل. | It may rain, in which case we'll read the poems indoors.
+? Es un poeta ___ versos conoce todo el mundo. | cuyos / cuyo / de los cuales | يتبع versos: cuyos. | It agrees with versos: cuyos.
+? Se negó a firmar, ___ sorprendió a todos. | lo cual / el cual / cual | يعود على الجملة كلها: lo cual. | It refers to the whole clause: lo cual.
+? Aquella fue la razón por ___ dejó de escribir. | la cual / lo cual / cuya | تعود على razón المؤنث: la cual. | It refers to razón, feminine: la cual.
+? Hay dos caminos, ninguno de ___ es fácil. | los cuales / lo cual / cuyos | يعود على caminos: los cuales. | It refers to caminos: los cuales.
+? Conocí a una escritora ___ abuelo era de Nablus. | cuyo / cuya / la cual | يتبع abuelo لا escritora: cuyo. | It agrees with abuelo, not escritora: cuyo.
+? Quizá no lleguen a tiempo, en ___ caso empezaremos solos. | cuyo / el cual / lo cual | العبارة: en cuyo caso. | The phrase: en cuyo caso.
+
+@lesson R1 | El limonero: poema y comentario | شجرة الليمون: قصيدة وتعليق | The lemon tree: poem and comment
+intro | قصيدة أصلية على شكل romance: أبيات من ثمانية مقاطع، والأبيات الزوجية لها قافية صوتية واحدة. في كل سطر بيتان. | An original poem in ballad form: eight-syllable lines, with one vowel rhyme in the even lines. Each row below holds two lines.
+sum | قرأنا قصيدة، ورأينا كيف يقول شيء بسيط ما لا يقوله الأب بكلماته. | We read a poem and saw how a simple object says what the father won't say in words.
+# El limonero de mi padre | شجرة ليمون أبي | My father's lemon tree
+rule | اقرأ بصوت عالٍ: القافية في حرفي a-a (tapia، agua، garganta، cartas). | Read it aloud: the rhyme is in the vowels a-a (tapia, agua, garganta, cartas).
+- la tapia | السور الطيني أو الحجري | the garden wall
+- la garganta | الحلق | the throat
+- terco | عنيد | stubborn
+- encender | يُشعل | to light up
+> Un limonero plantó mi padre junto a la tapia. | شجرة ليمون زرع أبي بجانب السور. | A lemon tree my father planted beside the garden wall.
+> No dijo que era un abrazo; dijo: «Que no falte el agua». | لم يقل إنها عناق، بل قال: «لا تدعوها بلا ماء». | He didn't say it was an embrace; he said: “Don't let it go without water.”
+> Yo me fui con dos maletas y una hoja en la garganta. | رحلتُ بحقيبتين وورقة في حلقي. | I left with two suitcases and a leaf in my throat.
+> Él contaba los limones como quien cuenta las cartas. | وكان هو يعدّ حبات الليمون كمن يعدّ الرسائل. | He would count the lemons like someone counting letters.
+> Hoy la casa está vacía, tiene frío la ventana, | اليوم البيت فارغ، والنافذة تشعر بالبرد، | Today the house is empty, the window feels the cold,
+> y el limonero, tan terco, sigue encendiendo las ramas. | وشجرة الليمون، بعنادها، ما زالت تُشعل الأغصان. | and the lemon tree, so stubborn, goes on lighting up its branches.
+? El limonero representa ___. | el cariño que el padre no expresa / la riqueza de la familia / el miedo a viajar | لم يقل إنها عناق، لكننا نفهم ذلك. | He didn't say it was an embrace, but we understand.
+? «Una hoja en la garganta» sugiere ___. | tristeza al partir / hambre / una enfermedad | غصّة الرحيل. | The lump in one's throat on leaving.
+? El padre cuenta los limones como si fueran ___. | noticias de su hijo / monedas / años de trabajo | يعدّها كما تُعدّ الرسائل. | He counts them as one counts letters.
+? «Tiene frío la ventana» es una ___. | personificación / rima / aliteración | النافذة تشعر كإنسان: تشخيص. | A window that feels like a person: personification.
+? Al final, el árbol ___. | sigue dando fruto / se ha secado / ha sido cortado | الليمون يضيء الأغصان. | The lemons light up the branches.
+? El tono de la última imagen es ___. | esperanzado / furioso / burlón | البيت فارغ لكن الشجرة حية. | The house is empty, but the tree is alive.
+# Para comentar el poema | للتعليق على القصيدة | To comment on the poem
+rule | نبدأ من التفصيل: El verbo «encender» convierte los limones en luces. | Start from a detail: El verbo «encender» convierte los limones en luces.
+rule | لا نفسّر كل شيء: El poema sugiere más de lo que dice. | Don't explain everything: El poema sugiere más de lo que dice.
+- convertir en | يحوّل إلى | to turn into
+- un nudo en la garganta | غصّة في الحلق | a lump in one's throat
+- quedarse corto | يقصّر عن الوصف الكافي | to fall short
+- entre líneas | بين السطور | between the lines
+> Leí el poema con un nudo en la garganta. | قرأت القصيدة وفي حلقي غصّة. | I read the poem with a lump in my throat.
+> Todo lo que diga sobre este final se queda corto. | كل ما أقوله عن هذه النهاية يبقى أقل منها. | Whatever I say about this ending falls short.
+? La imagen convierte el árbol ___ una lámpara. | en / a / por | البناء: convertir en. | The pattern: convertir en.
+? Se despidió con un ___ en la garganta. | nudo / hilo / lazo | العبارة: un nudo en la garganta. | The phrase: un nudo en la garganta.
+? El poema sugiere más de ___ dice. | lo que / que / el que | مقارنة بجملة: más de lo que. | Comparing with a clause: más de lo que.
+? Decir que es bonito es quedarse ___: es una maravilla. | corto / breve / bajo | العبارة: quedarse corto. | The phrase: quedarse corto.
+? Hay que leer entre ___: nunca nombra la muerte. | líneas / palabras / letras | العبارة: leer entre líneas. | The phrase: leer entre líneas.
+
+@lesson Q1 | Repaso: unidad 70 | مراجعة الوحدة 70 | Review: unit 70
+intro | مراجعة كلمات الشعر والنقد، ومكان الصفة، والصور، وأسماء الوصل الفصيحة. | Review of poetry and criticism, adjective position, figures of speech and formal relatives.
+sum | راجعنا الوحدة 70. التالي: الاقتصاد والعولمة، والحجة بالأرقام. | Unit 70 reviewed. Next: the economy and globalisation, and arguing with figures.
+words
+# Leer con lupa | نقرأ بعين فاحصة | Reading closely
+rule | cuyo يتبع المملوك. lo cual يعود على جملة. simple قبل الاسم = مجرد. | cuyo agrees with the thing owned. lo cual refers to a clause. simple before the noun = mere.
+- de principio a fin | من أوله إلى آخره | from beginning to end
+- no tener desperdicio | لا يُفوَّت منه شيء | to be excellent throughout
+- al pie de la letra | حرفيًا | to the letter, literally
+- letra pequeña | الشروط المكتوبة بخط صغير | the small print
+> La entrevista no tiene desperdicio: léela entera. | المقابلة ممتازة كلها: اقرأها كاملة. | The interview is superb from start to finish: read it all.
+> No te tomes la metáfora al pie de la letra. | لا تأخذ الاستعارة بمعناها الحرفي. | Don't take the metaphor literally.
+? Su prosa es ___: ni un adjetivo de más. | sobria / recargada / trillada | بلا زخرفة: sobria. | Without ornament: sobria.
+? «Es más lento que una tortuga dormida» es una ___. | hipérbole / rima / estrofa | مبالغة: hipérbole. | Exaggeration: hyperbole.
+? Vive en un pueblo ___ calles no tienen nombre. | cuyas / cuyo / cuyos | يتبع calles: cuyas. | It agrees with calles: cuyas.
+? Perdió el manuscrito, ___ retrasó la publicación un año. | lo cual / la cual / cuyo | يعود على الجملة كلها: lo cual. | It refers to the whole clause: lo cual.
+? ___ hayan leído la novela entenderán el guiño. | Quienes / Quien / Cuanto | الفعل hayan جمع: quienes. | hayan is plural: quienes.
+? Siguió la receta al pie de la ___. | letra / línea / palabra | العبارة: al pie de la letra. | The phrase: al pie de la letra.
+? No es un drama: es un ___ contratiempo. | simple / simples / cierta | مجرد: simple قبل الاسم. | Just a: simple before the noun.
+? La obra gira en ___ a tres generaciones de mujeres. | torno / turno / contorno | العبارة: girar en torno a. | The phrase: girar en torno a.

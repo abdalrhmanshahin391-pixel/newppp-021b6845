@@ -1,0 +1,213 @@
+@unit 25 | الموضة ووصف الناس | Fashion and describing people
+
+@words W1 | الوجه والشعر | Face and hair
+la barba | اللحية | beard | Mi tío lleva barba. | لعمي لحية. | My uncle has a beard. | 🧔
+el bigote | الشارب | moustache | El señor del bigote es mi jefe. | السيد ذو الشارب هو مديري. | The man with the moustache is my boss. | 🥸
+la ceja | الحاجب | eyebrow | Tiene una ceja más alta que la otra. | أحد حاجبيه أعلى من الآخر. | One of his eyebrows is higher than the other. | 🤨
+la frente | الجبين | forehead | Le toco la frente: tiene fiebre. | ألمس جبينه: عنده حرارة. | I touch his forehead: he has a temperature. | 🤒
+el flequillo | الغرّة | fringe, bangs | Nora lleva flequillo desde niña. | لنورا غرّة منذ طفولتها. | Nora has had a fringe since she was a girl. | 💇
+la trenza | الضفيرة | plait, braid | Mi hija lleva una trenza larga. | لابنتي ضفيرة طويلة. | My daughter has a long plait. | 👧
+la peca | حبّة النمش | freckle | Leo tiene una peca en la nariz. | على أنف ليو حبّة نمش. | Leo has a freckle on his nose. | 👃
+la cicatriz | الندبة، أثر الجرح | scar | Tiene una cicatriz en la mano. | على يده ندبة. | He has a scar on his hand. | ✋
+rizado | مجعّد | curly | Tengo el pelo rizado. | شعري مجعّد. | I have curly hair. | 🌀
+liso | أملس، ناعم (للشعر) | straight (hair), smooth | Sara tiene el pelo liso y negro. | شعر سارة أملس وأسود. | Sara has straight black hair. | 👩
+calvo | أصلع | bald | Mi abuelo es calvo. | جدّي أصلع. | My grandfather is bald. | 👨‍🦲
+parecerse | يشبه | to look alike | Los hermanos pueden parecerse mucho. | قد يتشابه الإخوة كثيرًا. | Brothers can look very much alike. | 👯
+* Omar se {parece} mucho a su padre. | يشبه عمر أباه كثيرًا. | Omar looks a lot like his father.
+* Mi hermana tiene muchas {pecas} en la cara. | على وجه أختي نمش كثير. | My sister has a lot of freckles on her face.
+* De niña llevaba dos {trenzas}. | كانت لي ضفيرتان وأنا صغيرة. | As a girl I used to wear two plaits.
+* Pablo tiene los ojos verdes y las {cejas} negras. | عينا بابلو خضراوان وحاجباه أسودان. | Pablo has green eyes and black eyebrows.
+* Mi padre lleva {bigote}, pero no barba. | لأبي شارب لكن ليس له لحية. | My father has a moustache but no beard.
+* Tiene el pelo largo y {rizado}. | شعره طويل ومجعّد. | He has long, curly hair.
+
+@lesson S1 | ¿Cómo es? | كيف شكله؟ | What does he look like?
+intro | نصف شخصًا لا يعرفه الآخر: طوله وشعره وملابسه، ومن يشبه. | We describe someone the other person doesn't know: height, hair, clothes and who they look like.
+sum | ¿Cómo es? – Es alto، tiene el pelo rizado، lleva gafas y se parece a su padre. | ¿Cómo es? – Es alto, tiene el pelo rizado, lleva gafas y se parece a su padre.
+# Es, tiene, lleva | هو، عنده، يلبس | He is, he has, he wears
+rule | السؤال عن الشكل: ¿Cómo es? أما ¿Cómo está? فعن الحال. | To ask about looks: ¿Cómo es? But ¿Cómo está? asks how someone is feeling.
+rule | es + صفة: Es alta. وtiene + el pelo أو los ojos: Tiene el pelo liso. | es + adjective: Es alta. tiene + el pelo or los ojos: Tiene el pelo liso.
+rule | lleva لما نلبسه أو نحمله: Lleva gafas، Lleva barba، Lleva una gorra. | lleva for what we wear or have on: Lleva gafas, Lleva barba, Lleva una gorra.
+- Es alto y delgado. | هو طويل ونحيف. | He's tall and slim.
+- Tiene los ojos marrones. | عيناه بنّيتان. | He has brown eyes.
+- Lleva el pelo corto. | شعره قصير. | He has short hair.
+- Lleva gafas de sol. | يلبس نظارة شمسية. | She's wearing sunglasses.
+- Tiene unos treinta años. | عمره نحو ثلاثين سنة. | He's about thirty.
+> ¿Cómo es tu profesora? – Es baja, morena y lleva el pelo muy corto. | كيف شكل معلّمتك؟ – قصيرة وسمراء وشعرها قصير جدًا. | What's your teacher like? – She's short, dark and has very short hair.
+> Busco a un señor de unos sesenta años que lleva barba blanca. | أبحث عن سيد عمره نحو ستين سنة وله لحية بيضاء. | I'm looking for a man of about sixty who has a white beard.
+? ¿Cómo ___ tu hermano? – Alto y moreno. | es / está / tiene | نسأل عن الشكل بـ ser: ¿Cómo es? | We ask about looks with ser: ¿Cómo es?
+? Mi prima ___ los ojos azules. | tiene / es / está | العيون مع tener: tiene. | Eyes go with tener: tiene.
+? El profesor ___ gafas y un traje gris. | lleva / es / está | ما نلبسه: lleva. | What we wear: lleva.
+? Marta tiene ___ pelo largo. | el / la / los | نقول: tiene el pelo largo. | We say: tiene el pelo largo.
+? ¿Cuántos años tiene? – No sé, ___ cuarenta. | unos / uno / unas | نحو أربعين: unos cuarenta. | About forty: unos cuarenta.
+? Rana ___ delgada y muy alta. | es / tiene / lleva | للوصف بصفة: es. | To describe with an adjective: es.
+# Se parece a su madre | تشبه أمها | She looks like her mother
+rule | parecerse a = يشبه: Me parezco a mi abuela. Se parecen mucho. | parecerse a = to look like: Me parezco a mi abuela. Se parecen mucho.
+rule | لنميّز شخصًا بين الناس: el de la barba، la del vestido rojo. | To point out one person: el de la barba, la del vestido rojo.
+rule | لا نشبهه: No me parezco a él. مختلفان: Son muy diferentes. | We don't look like him: No me parezco a él. Two different people: Son muy diferentes.
+- Me parezco a mi tía. | أشبه خالتي. | I look like my aunt.
+- ¿A quién te pareces? | من تشبه؟ | Who do you look like?
+- Son iguales. | هما متشابهان تمامًا. | They're exactly alike.
+- el de la gorra azul | ذو القبعة الزرقاء | the one in the blue cap
+- la de las gafas | ذات النظارة | the one with the glasses
+> Los gemelos se parecen tanto que yo no sé quién es Leo. | التوأمان يتشابهان كثيرًا حتى إنني لا أعرف من هو ليو. | The twins look so alike that I don't know which one is Leo.
+> ¿Quién es tu jefe? – El de la camisa blanca, al lado de la ventana. | من هو مديرك؟ – ذو القميص الأبيض، بجانب الشباك. | Which one is your boss? – The one in the white shirt, by the window.
+? Sara se parece ___ su abuela. | a / de / con | parecerse a. | parecerse a.
+? Yo me ___ mucho a mi padre. | parezco / parece / pareces | مع yo: me parezco. | With yo: me parezco.
+? ¿Quién es Omar? – ___ de la gorra roja. | El / Lo / La | رجل: el de la gorra. | A man: el de la gorra.
+? ¿Quién es tu tía? – La ___ vestido verde. | del / de la / de | de + el vestido = del. | de + el vestido = del.
+? Mis dos hermanas se ___ mucho. | parecen / parece / parecemos | مع ellas: se parecen. | With ellas: se parecen.
+? ¿A ___ te pareces, a tu padre o a tu madre? | quién / qué / cuál | نسأل عن شخص: ¿A quién? | We ask about a person: ¿A quién?
+
+@words W2 | الطباع وتفاصيل الملابس | Character and clothing details
+paciente | صبور | patient | La maestra es muy paciente. | المعلّمة صبورة جدًا. | The teacher is very patient. | 🧘
+generoso | كريم | generous | Mi suegro es un hombre generoso. | حمويَ رجل كريم. | My father-in-law is a generous man. | 🎁
+sincero | صادق، صريح | sincere, honest | Es un amigo sincero. | إنه صديق صادق. | He's a sincere friend. | 🤝
+cariñoso | حنون | affectionate | Mi hijo es muy cariñoso. | ابني حنون جدًا. | My son is very affectionate. | 🥰
+hablador | كثير الكلام | talkative | Mi primo es simpático y muy hablador. | ابن عمي لطيف وكثير الكلام. | My cousin is nice and very talkative. | 🗣️
+la gorra | القبعة ذات المقدمة | cap | Zaid lleva una gorra azul. | يلبس زيد قبعة زرقاء. | Zaid is wearing a blue cap. | 🧢
+la manga | الكُمّ | sleeve | Busco una camisa de manga larga. | أبحث عن قميص بكُمّ طويل. | I'm looking for a long-sleeved shirt. | 👚
+el bolsillo | الجيب | pocket | Las llaves están en mi bolsillo. | المفاتيح في جيبي. | The keys are in my pocket. | 👖
+el botón | الزر | button | He perdido un botón del abrigo. | فقدت زرًا من المعطف. | I've lost a button off my coat. | 🔘
+la cremallera | السحّاب | zip, zipper | La cremallera de la chaqueta está rota. | سحّاب السترة مكسور. | The jacket's zip is broken. | 🧥
+el algodón | القطن | cotton | Es una camiseta de algodón. | إنه قميص من القطن. | It's a cotton T-shirt. | 👕
+de rayas | مقلّم، مخطط | striped | Lleva un jersey de rayas. | يلبس كنزة مقلّمة. | He's wearing a striped jumper. | 🦓
+* Mis abuelos son muy {generosos} con todos. | جدّي وجدتي كريمان جدًا مع الجميع. | My grandparents are very generous to everyone.
+* Esta chaqueta tiene cuatro {bolsillos}. | في هذه السترة أربعة جيوب. | This jacket has four pockets.
+* Hace calor: llevo una camisa de {manga} corta. | الجو حار: ألبس قميصًا بكُمّ قصير. | It's hot: I'm wearing a short-sleeved shirt.
+* Prefiero la ropa de {algodón} en verano. | أفضّل الملابس القطنية في الصيف. | I prefer cotton clothes in summer.
+* La enfermera fue muy {cariñosa} con los niños. | كانت الممرضة حنونة جدًا مع الأطفال. | The nurse was very affectionate with the children.
+* Este abrigo tiene seis {botones} negros. | في هذا المعطف ستة أزرار سوداء. | This coat has six black buttons.
+
+@lesson G1 | Ser y estar con adjetivos | ser وestar مع الصفات | ser and estar with adjectives
+intro | Es nervioso (طبعه عصبي) وEstá nervioso (متوتر الآن). الفعل يغيّر المعنى، وأحيانًا يغيّره كليًا. | Es nervioso (a nervous person) and Está nervioso (nervous now). The verb changes the meaning, sometimes completely.
+sum | ser للطبع والشكل، estar للحال الآن. ser aburrido ممل، estar aburrido يشعر بالملل. | ser for character and looks, estar for how things are now. ser aburrido is boring, estar aburrido is bored.
+# Es así o está así hoy | هو هكذا أم اليوم فقط؟ | Always like that, or just today?
+rule | ser = الطبع والشكل الدائم: Marta es alegre. | ser = character and usual looks: Marta es alegre.
+rule | estar = الحال الآن أو تغيّر: Hoy Marta está triste. | estar = the state right now, or a change: Hoy Marta está triste.
+rule | estar أيضًا للمفاجأة بالشكل: ¡Qué guapa estás hoy! | estar also for how someone looks today: ¡Qué guapa estás hoy!
+- Es nervioso. | هو عصبي (بطبعه). | He's a nervous person.
+- Está nervioso. | هو متوتر (الآن). | He's nervous (now).
+- Es muy alegre. | طبعها مرح. | She's a cheerful person.
+- Está enfadada. | هي غاضبة. | She's angry.
+- ¡Qué alto estás! | كم كبرت وطلت! | How tall you've got!
+> Omar es muy tranquilo, pero hoy está nervioso por el examen. | عمر هادئ جدًا، لكنه اليوم متوتر بسبب الامتحان. | Omar is a very calm person, but today he's nervous about the exam.
+> El café está frío. ¿Me traes otro? | القهوة باردة. هل تحضر لي غيرها؟ | The coffee is cold. Can you bring me another one?
+? ¿Por qué ___ triste hoy? – He perdido mis llaves. | estás / eres / tienes | حال اليوم: estás. | How you are today: estás.
+? Omar mide 1,95. ___ muy alto. | Es / Está / Tiene | شكله الدائم: es alto. | His usual looks: es alto.
+? ¡Qué guapa ___ hoy con ese vestido! | estás / eres / tienes | كيف تبدو اليوم: estás. | How she looks today: estás.
+? Sara ___ una chica muy sincera. | es / está / tiene | قبل اسم (una chica): ser. | Before a noun (una chica): ser.
+? Los niños ___ cansados después del viaje. | están / son / tienen | حال بعد السفر: están. | A state after the trip: están.
+? No bebas eso: el té ___ frío. | está / es / tiene | حال الشاي الآن: está. | How the tea is now: está.
+# Es aburrido, está aburrido | مملّ أم يشعر بالملل؟ | Boring or bored?
+rule | aburrido: ser = مملّ، estar = يشعر بالملل. malo: ser = سيئ، estar = مريض. | aburrido: ser = boring, estar = bored. malo: ser = bad, estar = ill.
+rule | listo: ser = ذكي، estar = جاهز. rico: ser = غني، estar = لذيذ. | listo: ser = clever, estar = ready. rico: ser = rich, estar = tasty.
+- La clase es aburrida. | الحصة مملّة. | The class is boring.
+- Los alumnos están aburridos. | الطلاب يشعرون بالملل. | The students are bored.
+- Nora es muy lista. | نورا ذكية جدًا. | Nora is very clever.
+- ¿Estás listo? | هل أنت جاهز؟ | Are you ready?
+- La sopa está rica. | الشوربة لذيذة. | The soup is tasty.
+> Leo está malo y no puede venir a la fiesta. | ليو مريض ولا يستطيع أن يأتي إلى الحفلة. | Leo is ill and can't come to the party.
+> Mi tía no es rica, pero es muy generosa. | خالتي ليست غنية لكنها كريمة جدًا. | My aunt isn't rich, but she's very generous.
+? La película ___ muy aburrida: me dormí. | es / está / tiene | الفيلم مملّ: es aburrida. | The film is boring: es aburrida.
+? No tengo nada que hacer. ___ aburrido. | Estoy / Soy / Tengo | أشعر بالملل: estoy aburrido. | I'm bored: estoy aburrido.
+? ¿___ lista, Marta? El taxi ya espera. | Estás / Eres / Tienes | جاهزة: estar lista. | Ready: estar lista.
+? Nora ___ muy lista: lo entiende todo. | es / está / tiene | ذكية: ser lista. | Clever: ser lista.
+? Leo no ha ido al colegio porque ___ malo. | está / es / tiene | مريض: estar malo. | Ill: estar malo.
+? Su familia ___ muy rica: tiene diez casas. | es / está / hace | غنية: ser rica. | Rich: ser rica.
+
+@lesson G2 | Bien, bueno, mejor; -mente | جيد، جيدًا، بهدوء | Good, well, calmly
+intro | bueno يصف الأسماء، وbien يصف الأفعال. وبالنهاية -mente نصنع من الصفة كلمة تصف الفعل: بهدوء، بسهولة. | bueno describes nouns, bien describes verbs. With -mente an adjective becomes a word that describes a verb: calmly, easily.
+sum | un buen amigo، pero canta bien. mejor للحالتين. tranquila + mente ← tranquilamente. | un buen amigo, but canta bien. mejor for both. tranquila + mente → tranquilamente.
+# Un buen cantante canta bien | المغنّي الجيد يغنّي جيدًا | A good singer sings well
+rule | مع الاسم bueno وmalo، وقبل اسم مذكر مفرد buen وmal: un buen libro. | With a noun, bueno and malo; before a masculine singular noun, buen and mal: un buen libro.
+rule | مع الفعل bien وmal، ولا يتغيران: Rana canta bien. Dormimos mal. | With a verb, bien and mal, which never change: Rana canta bien. Dormimos mal.
+rule | mejor وpeor للحالتين، والجمع مع الاسم فقط: Canta mejor. Son mejores. | mejor and peor for both; plural only with a noun: Canta mejor. Son mejores.
+- un buen consejo | نصيحة جيدة | a good piece of advice
+- una buena noticia | خبر جيد | good news
+- Habla bien. | يتكلم جيدًا. | He speaks well.
+- He dormido mal. | نمت بشكل سيئ. | I've slept badly.
+- Hoy me siento mejor. | أشعر اليوم بتحسّن. | I feel better today.
+> Pablo es un buen cocinero: cocina mejor que yo. | بابلو طبّاخ جيد: يطبخ أفضل مني. | Pablo is a good cook: he cooks better than me.
+> Este vestido te queda muy bien. | هذا الفستان يليق بك كثيرًا. | This dress really suits you.
+? Omar habla español muy ___. | bien / bueno / buen | يصف الفعل habla: bien. | It describes the verb habla: bien.
+? Zaid es un ___ amigo. | buen / bueno / bien | قبل اسم مذكر مفرد: buen. | Before a masculine singular noun: buen.
+? He dormido ___ y estoy cansado. | mal / malo / mala | يصف الفعل: mal. | It describes the verb: mal.
+? Hoy Sara canta ___ que ayer. | mejor / más bien / buena | bien ← mejor. | bien → mejor.
+? Estas gafas son ___ que las otras. | mejores / mejor / bien | las gafas جمع: mejores. | las gafas is plural: mejores.
+? Tengo una ___ noticia para ti: ¡has aprobado! | buena / bien / buen | noticia مؤنث: buena. | noticia is feminine: buena.
+# Tranquilamente, fácilmente | بهدوء، بسهولة | Calmly, easily
+rule | الصفة المؤنثة + mente: lenta ← lentamente، tranquila ← tranquilamente. | The feminine adjective + mente: lenta → lentamente, tranquila → tranquilamente.
+rule | بلا مؤنث: fácil ← fácilmente، feliz ← felizmente. وتبقى النبرة كما هي. | No feminine form: fácil → fácilmente, feliz → felizmente. The accent mark stays.
+rule | مع كلمتين نضع -mente في الثانية فقط: Habla lenta y claramente. | With two words, only the second takes -mente: Habla lenta y claramente.
+- normalmente | عادةً | normally
+- rápidamente | بسرعة | quickly
+- especialmente | خصوصًا | especially
+- afortunadamente | لحسن الحظ | fortunately
+- exactamente | بالضبط | exactly
+> Normalmente llevo ropa cómoda, pero hoy voy elegante. | ألبس عادةً ملابس مريحة، لكنني اليوم أنيق. | I normally wear comfortable clothes, but today I'm dressed up.
+> Marta se peina rápidamente y sale de casa. | تمشّط مارتا شعرها بسرعة وتخرج من البيت. | Marta quickly combs her hair and leaves the house.
+? Hay mucha nieve: conduce ___. | lentamente / lenta / lentas | تصف الفعل conduce: lentamente. | It describes the verb conduce: lentamente.
+? Encontramos la casa ___. | fácilmente / fáciles / facilidad | fácil + mente، والنبرة تبقى. | fácil + mente, and the accent stays.
+? ___, nadie está herido. | Afortunadamente / Afortunada / Afortunado | لحسن الحظ: afortunada + mente. | Fortunately: afortunada + mente.
+? El profesor lo explica todo clara y ___. | lentamente / lentos / lentas | النهاية -mente في الكلمة الثانية. | -mente goes on the second word.
+? Es una calle muy ___. | tranquila / tranquilamente / tranquilo | تصف اسمًا مؤنثًا: tranquila. | It describes a feminine noun: tranquila.
+? ___ ceno a las nueve, pero hoy ceno antes. | Normalmente / Normal / Normales | عادةً: normalmente. | Usually: normalmente.
+
+@lesson R1 | El mapa de Cádiz (7): La cicatriz | خريطة قادس (7): الندبة | The map of Cádiz (7): The scar
+intro | في معرض الصور القديمة رأت نادية جدّها يوسف بجانب رجل لا تعرفه. في المساء تكلّم دونيا بيلار عنه. | At the exhibition of old photos Nadia saw her grandfather Yusuf next to a stranger. That evening she tells Doña Pilar about him.
+sum | الرجل ذو الندبة وقبعة البحّار هو مانويل، ابن الخبّاز. M هو مانويل، والمخبز ما زال مفتوحًا! | The man with the scar and the sailor's cap is Manuel, the baker's son. M. is Manuel, and the bakery is still open!
+# El hombre de la gorra | الرجل ذو القبعة | The man in the cap
+rule | اقرأ وارسم الرجل في ذهنك: كيف شكله؟ ماذا يلبس؟ | Read and picture the man: what does he look like? What is he wearing?
+- el panadero | الخبّاز | baker
+- la panadería | المخبز | bakery
+- describir | يصف | to describe
+- pensar | يفكّر | to think
+> Por la noche, en la cocina, le describí a Doña Pilar el hombre de la foto. | في الليل، في المطبخ، وصفت لدونيا بيلار الرجل الذي في الصورة. | That night, in the kitchen, I described the man in the photo to Doña Pilar.
+> «Es alto y delgado, tiene el pelo rizado y una cicatriz en la ceja.» | «هو طويل ونحيف، شعره مجعّد وعلى حاجبه ندبة». | “He's tall and slim, he has curly hair and a scar on his eyebrow.”
+> «¿Una cicatriz? ¿Y lleva una gorra de marinero?», preguntó ella, muy nerviosa. | سألت وهي متوترة جدًا: «ندبة؟ وهل يلبس قبعة بحّار؟» | “A scar? And is he wearing a sailor's cap?” she asked, very nervous.
+> Le enseñé la foto en el móvil. Ella se puso las gafas y sonrió. | أريتها الصورة على الهاتف. لبست نظارتها وابتسمت. | I showed her the photo on my phone. She put on her glasses and smiled.
+> «¡Es Manuel, el hijo del panadero! Era el chico más generoso del barrio.» | «إنه مانويل، ابن الخبّاز! كان أكرم شاب في الحي». | “It's Manuel, the baker's son! He was the most generous boy in the neighbourhood.”
+> «M. de Manuel», pensé. «¿Y la panadería?» «Muy cerca, hija. ¡Todavía está abierta!» | فكّرت: «M من مانويل». «والمخبز؟» «قريب جدًا يا ابنتي. ما زال مفتوحًا!» | “M. for Manuel,” I thought. “And the bakery?” “Very near, dear. It's still open!”
+? El hombre de la foto tiene el pelo ___. | rizado / liso / largo | Tiene el pelo rizado. | Tiene el pelo rizado.
+? Tiene una cicatriz en la ___. | ceja / mano / frente | Una cicatriz en la ceja. | Una cicatriz en la ceja.
+? Lleva una ___ de marinero. | gorra / chaqueta / camiseta | ¿Y lleva una gorra de marinero? | ¿Y lleva una gorra de marinero?
+? Nadia le enseñó la foto a Pilar en ___. | el móvil / un libro / el museo | Le enseñé la foto en el móvil. | Le enseñé la foto en el móvil.
+? Manuel era el hijo del ___. | panadero / marinero / casero | ¡Es Manuel, el hijo del panadero! | ¡Es Manuel, el hijo del panadero!
+? La panadería ___. | todavía está abierta / está cerrada / está muy lejos | ¡Todavía está abierta! | ¡Todavía está abierta!
+# Reconocer a alguien | نتعرّف إلى شخص | Recognising someone
+rule | تفصيل يميّز الشخص مع de: el chico de la gorra، la señora del abrigo rojo. | A detail that identifies someone, with de: el chico de la gorra, la señora del abrigo rojo.
+rule | نتذكّر شخصًا بـ era وtenía وllevaba: Era alto y llevaba gafas. | We remember someone with era, tenía, llevaba: Era alto y llevaba gafas.
+- ¡Ya sé quién es! | عرفت من هو! | I know who it is!
+- Me suena su cara. | وجهه ليس غريبًا عليّ. | His face rings a bell.
+- todavía | ما زال، حتى الآن | still
+- No lo conozco. | لا أعرفه. | I don't know him.
+> Me suena su cara. ¿No es el hermano de Marta? | وجهه ليس غريبًا عليّ. أليس أخا مارتا؟ | His face rings a bell. Isn't he Marta's brother?
+> Mi primer maestro era calvo y llevaba siempre un jersey de rayas. | كان معلّمي الأول أصلع ويلبس دائمًا كنزة مقلّمة. | My first teacher was bald and always wore a striped jumper.
+? La señora ___ abrigo rojo es mi vecina. | del / de la / de | de + el abrigo = del. | de + el abrigo = del.
+? Mi abuelo ___ bigote cuando era joven. | llevaba / lleva / llevará | وصف في الماضي: llevaba. | A description in the past: llevaba.
+? ¿Quién es ese chico? – No sé, no lo ___. | conozco / conoce / parezco | لا أعرفه: no lo conozco. | I don't know him: no lo conozco.
+? Me ___ su cara. ¿Trabaja en el banco? | suena / sueno / suenan | su cara مفرد: me suena. | su cara is singular: me suena.
+? Tiene noventa años y ___ trabaja en su tienda. | todavía / antes / ayer | ما زال يعمل: todavía. | He still works: todavía.
+? El chico ___ las gafas es mi primo. | de / con de / del | بعدها las gafas: de las gafas. | With las gafas: de las gafas.
+
+@lesson Q1 | Repaso: unidad 25 | مراجعة الوحدة 25 | Review: unit 25
+intro | مراجعة وصف الناس وملابسهم وطباعهم، وser وestar مع الصفات، وbien وbueno و-mente. | Review of describing people, clothes and character, ser and estar with adjectives, bien, bueno and -mente.
+sum | راجعنا الوحدة 25. التالي: إلى المطبخ! وصفات ومكوّنات وأوامر مع الضمائر. | Unit 25 reviewed. Next: into the kitchen! Recipes, ingredients and commands with pronouns.
+words
+# ¿Quién es? | من هو؟ | Who is it?
+rule | الشكل والطبع: es، tiene، lleva. الحال الآن: está. | Looks and character: es, tiene, lleva. How someone is now: está.
+rule | bueno مع الاسم وbien مع الفعل. والصفة المؤنثة + mente: lentamente. | bueno with a noun, bien with a verb. Feminine adjective + mente: lentamente.
+- Es calvo y lleva barba. | هو أصلع وله لحية. | He's bald and has a beard.
+- Está muy guapo hoy. | يبدو وسيمًا جدًا اليوم. | He looks very handsome today.
+- Te queda bien. | يليق بك. | It suits you.
+- Se parecen mucho. | يتشابهان كثيرًا. | They look very much alike.
+> Mi hermana es muy paciente, pero hoy está cansada y un poco nerviosa. | أختي صبورة جدًا، لكنها اليوم متعبة ومتوترة قليلًا. | My sister is very patient, but today she's tired and a bit nervous.
+> El señor de la gorra se parece exactamente a tu tío. | السيد ذو القبعة يشبه عمك تمامًا. | The man in the cap looks exactly like your uncle.
+? Rana ___ el pelo liso y largo. | tiene / es / está | الشعر مع tener: tiene. | Hair goes with tener: tiene.
+? No puedo ir a clase: ___ malo. | estoy / soy / tengo | مريض: estar malo. | Ill: estar malo.
+? Pablo se parece ___ su hermano mayor. | a / de / como | parecerse a. | parecerse a.
+? Mi madre cocina muy ___. | bien / buena / bueno | يصف الفعل cocina: bien. | It describes the verb cocina: bien.
+? Siempre dice la verdad: es muy ___. | sincera / rizada / habladora | من يقول الحقيقة: sincera. | Someone who tells the truth: sincera.
+? ¿Dónde está mi móvil? – En el ___ de tu chaqueta. | bolsillo / botón / flequillo | في الجيب: el bolsillo. | In the pocket: el bolsillo.
+? Mi abuelo no tiene pelo: es ___. | calvo / rizado / liso | بلا شعر: calvo. | No hair: calvo.
+? Habla más ___, por favor. No te entiendo. | lentamente / lentas / lenta | يصف الفعل: lentamente. | It describes the verb: lentamente.

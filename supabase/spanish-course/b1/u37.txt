@@ -1,0 +1,221 @@
+@unit 37 | نمط الحياة والصحة | Lifestyle and health
+
+@words W1 | التوتر والنوم والراحة | Stress, sleep and wellbeing
+el insomnio | الأرق | insomnia | El insomnio afecta a mucha gente. | يصيب الأرق كثيرًا من الناس. | Insomnia affects many people. | 🌃
+el agotamiento | الإرهاق | exhaustion | El agotamiento no se cura con café. | لا يُعالَج الإرهاق بالقهوة. | Exhaustion isn't cured with coffee. | 🪫
+el bienestar | الراحة والعافية | wellbeing | Caminar mejora el bienestar. | المشي يحسّن العافية. | Walking improves wellbeing. | 🧘
+la pesadilla | الكابوس | nightmare | Anoche tuve una pesadilla horrible. | رأيت البارحة كابوسًا فظيعًا. | I had a horrible nightmare last night. | 👻
+la ansiedad | القلق الشديد | anxiety | Hablar con alguien reduce la ansiedad. | الحديث مع أحد يخفف القلق. | Talking to somebody reduces anxiety. | 😰
+el ritmo de vida | وتيرة الحياة | pace of life | En el pueblo el ritmo de vida es lento. | وتيرة الحياة في القرية بطيئة. | The pace of life in the village is slow. | 🐢
+bostezar | يتثاءب | to yawn | No puedo dejar de bostezar en clase. | لا أستطيع التوقف عن التثاؤب في الصف. | I can't stop yawning in class. | 🥱
+desconectar | يبتعد عن العمل ويرتاح | to switch off, to unwind | Los viernes necesito desconectar del trabajo. | في أيام الجمعة أحتاج إلى الابتعاد عن العمل. | On Fridays I need to switch off from work. | 📴
+trasnochar | يسهر لوقت متأخر | to stay up late | Es malo trasnochar antes de un examen. | السهر قبل الامتحان أمر سيئ. | It's bad to stay up late before an exam. | 🦉
+respirar hondo | يتنفس بعمق | to breathe deeply | Cierra los ojos e intenta respirar hondo. | أغمض عينيك وحاول أن تتنفس بعمق. | Close your eyes and try to breathe deeply. | 🌬️
+agobiado | مثقل، تحت ضغط | overwhelmed | Está agobiado por los exámenes. | هو مثقل بالامتحانات. | He's overwhelmed by his exams. | 😵
+tomarse un respiro | يأخذ استراحة | to take a breather | Todo el mundo necesita tomarse un respiro. | كل الناس يحتاجون إلى استراحة. | Everybody needs to take a breather. | ☕
+* Anoche {trasnochamos} para terminar el trabajo. | سهرنا البارحة لننهي العمل. | Last night we stayed up late to finish the work.
+* {Bostezo} mucho cuando duermo poco. | أتثاءب كثيرًا عندما أنام قليلًا. | I yawn a lot when I don't sleep much.
+* Estoy {agobiada}: tengo mil cosas pendientes. | أنا مثقلة، عندي ألف شيء لم أنجزه. | I'm overwhelmed: I've got a thousand things to do.
+* En vacaciones {desconecto} por completo. | في العطلة أبتعد عن العمل تمامًا. | On holiday I switch off completely.
+* {Respira} hondo y cuenta hasta diez. | تنفّس بعمق وعُدّ حتى عشرة. | Breathe deeply and count to ten.
+* Tómate un {respiro}, has trabajado mucho. | خذ استراحة، لقد عملت كثيرًا. | Take a breather, you've worked a lot.
+
+@lesson S1 | Aconsejar | نقدّم نصيحة | Giving advice
+intro | ننصح صديقًا متعبًا بأكثر من طريقة، ونردّ على النصيحة بلطف حتى إن لم تعجبنا. | We advise a tired friend in several ways and answer advice politely, even when we don't like it.
+sum | النصيحة: Te aconsejo que duermas más. Lo mejor es descansar. والرد: Tienes razón, te haré caso. | Advice: Te aconsejo que duermas más. Lo mejor es descansar. The reply: Tienes razón, te haré caso.
+# Te aconsejo que… | أنصحك بأن... | I advise you to…
+rule | Te aconsejo que، Te recomiendo que + subjuntivo: Te aconsejo que descanses. | Te aconsejo que, Te recomiendo que + subjunctive: Te aconsejo que descanses.
+rule | مع المصدر: Lo mejor es descansar. Intenta dormir. Deberías comer algo. | With the infinitive: Lo mejor es descansar. Intenta dormir. Deberías comer algo.
+- Te aconsejo que descanses. | أنصحك بأن ترتاح. | I advise you to rest.
+- Te recomiendo que salgas más. | أوصيك بأن تخرج أكثر. | I recommend that you go out more.
+- Lo mejor es hablar. | الأفضل هو الكلام. | The best thing is to talk.
+- Intenta dormir más. | حاول أن تنام أكثر. | Try to sleep more.
+- ¿Has probado a leer? | هل جرّبت القراءة؟ | Have you tried reading?
+> Te recomiendo que apagues el móvil una hora antes de dormir. | أوصيك بأن تطفئ الهاتف قبل النوم بساعة. | I recommend turning off your phone an hour before bed.
+> Si estás agobiado, lo mejor es hacer una lista. | إن كنت تحت ضغط فالأفضل أن تكتب قائمة. | If you're overwhelmed, the best thing is to make a list.
+? Te aconsejo que ___ antes, Leo. | cenes / cenas / cenar | te aconsejo que + subjuntivo. | te aconsejo que + subjunctive.
+? Lo mejor es ___ con un médico. | hablar / hables / hablas | lo mejor es + مصدر. | lo mejor es + infinitive.
+? Señor Ruiz, le recomiendo que ___ menos sal. | tome / toma / tomar | le recomiendo que + subjuntivo: tome. | le recomiendo que + subjunctive: tome.
+? Intenta ___ el trabajo en la oficina. | dejar / dejes / dejas | intentar + مصدر. | intentar + infinitive.
+? ¿Has probado ___ caminar después de cenar? | a / en / por | للنصيحة: probar a + مصدر. | To suggest something: probar a + infinitive.
+? A mis padres ___ recomendaron un hotel tranquilo. | les / los / se | a mis padres تأخذ les. | a mis padres goes with les.
+# Responder a un consejo | نردّ على النصيحة | Answering advice
+rule | نقبل: Tienes razón. Te haré caso. نشكر: Gracias por el consejo. | To accept: Tienes razón. Te haré caso. To thank: Gracias por el consejo.
+rule | نعترض بلطف: Ya lo he intentado, pero… No es tan fácil. | To disagree politely: Ya lo he intentado, pero… No es tan fácil.
+- Tienes razón. | معك حق. | You're right.
+- Te haré caso. | سآخذ بنصيحتك. | I'll take your advice.
+- Ya lo he intentado. | لقد حاولت ذلك. | I've already tried that.
+- No es tan fácil. | الأمر ليس بهذه السهولة. | It's not that easy.
+- Lo tendré en cuenta. | سآخذ ذلك في الاعتبار. | I'll bear it in mind.
+> Ya lo he intentado, pero con mis horarios es imposible. | لقد حاولت ذلك، لكنه مستحيل مع مواعيد عملي. | I've already tried, but it's impossible with my hours.
+> Nunca le hace caso a nadie y luego se queja. | لا يأخذ بنصيحة أحد أبدًا ثم يشتكي. | He never listens to anybody and then complains.
+? ___ razón: duermo demasiado poco. | Tienes / Eres / Estás | العبارة: tener razón. | The phrase: tener razón.
+? Gracias, doctora. Le haré ___. | caso / cuenta / consejo | العبارة: hacer caso. | The phrase: hacer caso.
+? Es buena idea, lo tendré en ___. | cuenta / caso / cuento | العبارة: tener en cuenta. | The phrase: tener en cuenta.
+? Gracias ___ el consejo, Marta. | por / para / de | gracias por + اسم. | gracias por + noun.
+? Ya lo he ___, pero no funciona. | intentado / intentar / intentando | he + اسم المفعول. | he + participle.
+? No es ___ fácil dejar el azúcar. | tan / tanto / tanta | قبل الصفة: tan. | Before an adjective: tan.
+
+@words W2 | التغذية والعلاج | Diet and medical care
+la alimentación | التغذية | diet, nutrition | Una alimentación variada es la mejor medicina. | التغذية المتنوعة أفضل دواء. | A varied diet is the best medicine. | 🥗
+las legumbres | البقوليات | pulses, legumes | Comemos legumbres dos veces por semana. | نأكل البقوليات مرتين في الأسبوع. | We eat pulses twice a week. | 🫘
+el análisis de sangre | فحص الدم | blood test | El análisis de sangre se hace en ayunas. | يُجرى فحص الدم على الريق. | A blood test is done on an empty stomach. | 🩸
+el tratamiento | العلاج | treatment | El tratamiento dura tres semanas. | يستمر العلاج ثلاثة أسابيع. | The treatment lasts three weeks. | 💊
+la tensión | ضغط الدم | blood pressure | La enfermera me tomó la tensión. | قاست الممرضة ضغطي. | The nurse took my blood pressure. | 🩺
+la vacuna | اللقاح | vaccine | La vacuna casi no duele. | اللقاح لا يؤلم تقريبًا. | The vaccine hardly hurts. | 💉
+ayunar | يصوم | to fast | En ramadán es normal ayunar durante el día. | في رمضان من المعتاد الصيام في النهار. | During Ramadan it's usual to fast in the daytime. | 🌙
+recuperarse | يتعافى | to recover | Necesita tiempo para recuperarse. | يحتاج وقتًا ليتعافى. | She needs time to recover. | 🌤️
+saltarse | يفوّت، يتخطى | to skip | No es bueno saltarse el desayuno. | ليس جيدًا أن تفوّت الفطور. | It's not good to skip breakfast. | ⏭️
+evitar | يتجنّب | to avoid | Conviene evitar las bebidas con mucho azúcar. | يُفضَّل تجنّب المشروبات الكثيرة السكر. | It's best to avoid drinks with a lot of sugar. | 🚫
+picar entre horas | يأكل بين الوجبات | to snack between meals | Tengo la costumbre de picar entre horas. | عندي عادة الأكل بين الوجبات. | I have a habit of snacking between meals. | 🍪
+integral | كامل (من الحبوب) | wholegrain | Prefiero el pan integral al blanco. | أفضّل خبز القمح الكامل على الأبيض. | I prefer wholegrain bread to white. | 🍞
+* Me {salté} la comida y ahora me duele la cabeza. | فوّتّ الغداء والآن يؤلمني رأسي. | I skipped lunch and now my head hurts.
+* Mi tío se {recuperó} en pocos días. | تعافى عمي في أيام قليلة. | My uncle recovered in a few days.
+* {Evita} el café por la tarde. | تجنّب القهوة بعد الظهر. | Avoid coffee in the afternoon.
+* Tiene la {tensión} un poco alta. | ضغطه مرتفع قليلًا. | His blood pressure is a little high.
+* Las lentejas y los garbanzos son {legumbres}. | العدس والحمص من البقوليات. | Lentils and chickpeas are pulses.
+* Mi familia {ayuna} y luego cena junta. | تصوم عائلتي ثم تتعشى معًا. | My family fasts and then has dinner together.
+
+@lesson G1 | Es importante que, es verdad que | من المهم أن، صحيح أنّ | Es importante que, es verdad que
+intro | بعد Es… que نسأل أنفسنا: هل هذا رأي وتقييم أم خبر مؤكد؟ الأول مع subjuntivo والثاني مع indicativo. | After Es… que, ask yourself: is it a judgement or a statement of fact? A judgement takes the subjunctive, a fact the indicative.
+sum | تقييم: Es importante que duermas. خبر: Es verdad que duermes poco. نفي الخبر: No es verdad que duerma poco. | Judgement: Es importante que duermas. Fact: Es verdad que duermes poco. Fact denied: No es verdad que duerma poco.
+# Es importante que duermas | من المهم أن تنام | It's important that you sleep
+rule | es importante، necesario، mejor، normal، una pena + que + subjuntivo: Es normal que bosteces. | es importante, necesario, mejor, normal, una pena + que + subjunctive: Es normal que bosteces.
+rule | كلام عام بلا شخص: مصدر: Es importante dormir bien. | A general remark about nobody in particular: infinitive: Es importante dormir bien.
+- Es mejor que esperemos. | من الأفضل أن ننتظر. | It's better for us to wait.
+- Es normal que estés cansado. | من الطبيعي أن تكون متعبًا. | It's normal for you to be tired.
+- Es una pena que no vengas. | من المؤسف ألّا تأتي. | It's a pity you're not coming.
+- Es necesario beber agua. | من الضروري شرب الماء. | It's necessary to drink water.
+> Es importante que no te saltes el tratamiento ningún día. | من المهم ألّا تفوّت العلاج في أي يوم. | It's important that you don't skip the treatment any day.
+> No es bueno trasnochar toda la semana. | ليس جيدًا أن نسهر طوال الأسبوع. | It's not good to stay up late all week.
+? Es importante que tú ___ ocho horas. | duermas / duermes / dormir | تقييم مع شخص: subjuntivo. | A judgement about someone: subjunctive.
+? Es necesario ___ más agua cuando hace calor. | beber / bebas / bebes | كلام عام: مصدر. | A general remark: infinitive.
+? Es mejor que la enfermera te ___ la tensión hoy. | tome / toma / tomar | es mejor que + subjuntivo. | es mejor que + subjunctive.
+? Es normal que un bebé ___ varias veces por la noche. | llore / llora / llorar | es normal que + subjuntivo. | es normal que + subjunctive.
+? Es una pena que vosotros no ___ venir. | podáis / podéis / poder | es una pena que + subjuntivo. | es una pena que + subjunctive.
+? No es bueno ___ de casa sin desayunar. | salir / salgas / sales | كلام عام بلا que: مصدر. | A general remark without que: infinitive.
+# Es verdad que duermes poco | صحيح أنك تنام قليلًا | It's true you sleep little
+rule | خبر مؤكد: es verdad، cierto، evidente، seguro، está claro + que + indicativo. | A fact: es verdad, cierto, evidente, seguro, está claro + que + indicative.
+rule | عند النفي subjuntivo: No es verdad que el pan sea malo. | When you deny it, the subjunctive: No es verdad que el pan sea malo.
+- Es verdad que trabajo mucho. | صحيح أنني أعمل كثيرًا. | It's true that I work a lot.
+- Está claro que te gusta. | واضح أنه يعجبك. | It's clear that you like it.
+- Es evidente que está cansada. | من البديهي أنها متعبة. | It's obvious that she's tired.
+- No es cierto que sea caro. | ليس صحيحًا أنه غالٍ. | It isn't true that it's expensive.
+> Es cierto que las legumbres son baratas y muy sanas. | صحيح أن البقوليات رخيصة وصحية جدًا. | It's true that pulses are cheap and very healthy.
+> No es verdad que todos necesitemos dormir lo mismo. | ليس صحيحًا أننا جميعًا نحتاج إلى القدر نفسه من النوم. | It isn't true that we all need the same amount of sleep.
+? Es verdad que el ejercicio ___ a dormir mejor. | ayuda / ayude / ayudar | خبر مؤكد: indicativo. | A stated fact: indicative.
+? No es verdad que el pan integral ___ malo. | sea / es / ser | نفي الخبر: subjuntivo. | A fact denied: subjunctive.
+? Es evidente que Omar ___ agotado: mira qué cara tiene. | está / esté / estar | خبر واضح: indicativo. | An obvious fact: indicative.
+? Está claro que vosotros ___ un descanso. | necesitáis / necesitéis / necesitar | está claro que + indicativo. | está claro que + indicative.
+? No es cierto que yo ___ mal. ¡Duermo como un bebé! | duerma / duermo / dormir | نفي: no es cierto que + subjuntivo. | A denial: no es cierto que + subjunctive.
+? Es seguro que mañana no ___ clase: lo dice la web. | hay / haya / haber | خبر مؤكد: indicativo. | A certain fact: indicative.
+
+@lesson G2 | El imperativo completo | صيغة الأمر كاملة | All the commands
+intro | نجمع كل صيغ الأمر: لصديق، لأصدقاء، لحضرتك ولحضراتكم، بالإثبات والنفي، ومع الضمائر. | Here are all the commands together: to a friend, to friends, formal, affirmative and negative, and with pronouns.
+sum | descansa، descansad، descanse، descansen. المنفي كله subjuntivo: no trasnoches. الضمير: siéntate، no te sientes. | descansa, descansad, descanse, descansen. All negatives are subjunctive: no trasnoches. Pronouns: siéntate, no te sientes.
+# Descansa, descansad, descanse | الأمر المثبت | Affirmative commands
+rule | tú: descansa، come. vosotros: نبدّل r بـ d: descansad، comed، dormid. | tú: descansa, come. vosotros: change -r to -d: descansad, comed, dormid.
+rule | usted وustedes يأخذان subjuntivo: descanse، descansen. وفي أمريكا ustedes للجميع. | usted and ustedes take the subjunctive: descanse, descansen. In America ustedes is used with everybody.
+rule | ثمانية أفعال شاذة مع tú: di، haz، ve، pon، sal، sé، ten، ven. | Eight irregular tú forms: di, haz, ve, pon, sal, sé, ten, ven.
+- Respira hondo. | تنفّس بعمق (لصديق). | Breathe deeply. (to a friend)
+- Respirad hondo. | تنفّسوا بعمق (لأصدقاء). | Breathe deeply. (to friends)
+- Respire hondo. | تنفّس بعمق (لحضرتك). | Breathe deeply. (formal)
+- Haz una pausa. | خذ استراحة. | Take a break.
+= decir, hacer, poner, tener | di, haz, pon, ten (tú) | di, haz, pon, ten (tú)
+> Ve al médico y haz lo que te diga. | اذهب إلى الطبيب وافعل ما يقوله لك. | Go to the doctor and do what he tells you.
+> Tomen asiento, por favor; el doctor viene enseguida. | تفضلوا بالجلوس، الطبيب قادم حالًا. | Please take a seat; the doctor will be right here.
+? Chicos, ___ hondo tres veces. | respirad / respiráis / respira | أمر لأصدقاء: respirad. | A command to friends: respirad.
+? Señor Ruiz, ___ por aquí, por favor. | pase / pasa / pasad | أمر لحضرتك: pase. | A formal command: pase.
+? Omar, ___ la verdad: ¿trasnochaste ayer? | di / diga / dices | decir مع tú: di. | decir with tú: di.
+? Leo, ___ los deberes antes de cenar. | haz / haga / haces | hacer مع tú: haz. | hacer with tú: haz.
+? Señoras y señores, ___ un momento en la sala. | esperen / espere / espera | لحضراتكم: esperen. | To several people, formal: esperen.
+? ¡Niños, ___ a la mesa, que la sopa se enfría! | venid / ven / venís | أمر لأطفال: venid. | A command to children: venid.
+# No trasnoches | الأمر المنفي | Negative commands
+rule | كل أمر منفي يأخذ subjuntivo: no trasnoches، no trasnochéis، no trasnoche، no trasnochen. | Every negative command is subjunctive: no trasnoches, no trasnochéis, no trasnoche, no trasnochen.
+rule | لاحظ الفرق: Haz ruido. No hagas ruido. Venid. No vengáis. | Compare: Haz ruido. No hagas ruido. Venid. No vengáis.
+- No te rindas. | لا تستسلم. | Don't give up.
+- No comáis tan rápido. | لا تأكلوا بهذه السرعة. | Don't eat so fast.
+- No tengas miedo. | لا تخف. | Don't be afraid.
+- No olvide su cita. | لا تنسَ موعدك (لحضرتك). | Don't forget your appointment. (formal)
+> No tomes café después de las cinco si tienes insomnio. | لا تشرب القهوة بعد الخامسة إن كنت تعاني من الأرق. | Don't drink coffee after five if you have insomnia.
+> No hagáis ruido: el abuelo se está recuperando. | لا تُحدثوا ضجيجًا، فالجد يتعافى. | Don't make any noise: Grandad is recovering.
+? Leo, no ___ la pantalla antes de dormir. | mires / mira / miras | أمر منفي: subjuntivo. | A negative command: subjunctive.
+? Chicos, no ___ tanto ruido. | hagáis / haced / hacéis | haced تصبح no hagáis. | haced becomes no hagáis.
+? Señora, no ___ este medicamento sin agua. | tome / toma / tomad | منفي لحضرتك: no tome. | Negative and formal: no tome.
+? Hija, no ___ entre horas, que cenamos pronto. | piques / pica / picas | منفي مع tú: no piques. | Negative with tú: no piques.
+? Marta, no ___ miedo, es solo una vacuna. | tengas / ten / tienes | ten تصبح no tengas. | ten becomes no tengas.
+? Señores, no ___ todavía, por favor. | salgan / salen / salid | منفي لحضراتكم: no salgan. | Negative to several people, formal: no salgan.
+# Siéntate, no te sientes | الأمر مع الضمائر | Commands with pronouns
+rule | المثبت: الضمير ملتصق في الآخر: siéntate، dímelo، tómeselo. | Affirmative: the pronoun is attached at the end: siéntate, dímelo, tómeselo.
+rule | المنفي: الضمير قبل الفعل: no te sientes، no me lo digas. | Negative: the pronoun goes before the verb: no te sientes, no me lo digas.
+rule | مع vosotros تسقط d قبل os: sentaos، relajaos. | With vosotros the -d drops before os: sentaos, relajaos.
+- Tranquilízate. | اهدأ. | Calm down.
+- Relajaos un poco. | استرخوا قليلًا. | Relax a bit. (to friends)
+- No se preocupe. | لا تقلق (لحضرتك). | Don't worry. (formal)
+- Díselo hoy. | قل له ذلك اليوم. | Tell him today.
+> Siéntese aquí y no se mueva, por favor. | اجلس هنا ولا تتحرك من فضلك. | Sit here and don't move, please.
+> ¿El tratamiento? Tómatelo siempre a la misma hora. | العلاج؟ خذه دائمًا في الساعة نفسها. | The treatment? Always take it at the same time.
+? Niños, ___ en el suelo y escuchad. | sentaos / siéntate / siéntese | أمر لأطفال: sentaos. | A command to children: sentaos.
+? Señora Haddad, ___ aquí, por favor. | siéntese / siéntate / sentaos | أمر لحضرتك: siéntese. | A formal command: siéntese.
+? Mamá, no ___ preocupes tanto. | te / se / os | مع tú: no te preocupes. | With tú: no te preocupes.
+? La sopa quema. No ___ todavía. | te la comas / cómetela / te la comes | منفي: الضمير قبل الفعل: no te la comas. | Negative: pronouns before the verb: no te la comas.
+? Es un secreto: no ___ a nadie. | se lo digas / díselo / se lo dices | منفي: no se lo digas. | Negative: no se lo digas.
+? ¿Necesitas mi libro? Pues ___ y devuélvemelo el lunes. | llévatelo / te lo lleves / llévatela | مثبت، وlibro مذكر: llévatelo. | Affirmative, and libro is masculine: llévatelo.
+
+@lesson R1 | La cinta de Valencia (5): Sin dormir | شريط فالنسيا (5): ليلة بلا نوم | The Valencia tape (5): Sleepless
+intro | في الحلقة الماضية قال البائع إن آلة التسجيل كانت في شقة فارغة قرب البحر. وسمير لا يستطيع النوم. | Last time the seller said the recorder came from an empty flat near the sea. Samir can't sleep.
+sum | نظّف سمير الصوت فسمع خلف الأغنية أجراسًا وصوتًا يشبه الترام. أين تدق هذه الأجراس؟ | Samir cleaned the sound and heard bells and something like a tram behind the song. Where do those bells ring?
+# Las tres de la mañana | الثالثة فجرًا | Three in the morning
+rule | اقرأ وانتبه إلى ما يسمعه سمير خلف الصوت. | Read and notice what Samir hears behind the voice.
+- la campana | الجرس الكبير | bell
+- el golpe | الضربة، الدقّة | stroke, blow
+- el tranvía | الترام | tram
+- encender | يشغّل | to switch on
+> Eran las tres de la mañana y Samir seguía despierto, con aquella voz en la cabeza. | كانت الثالثة فجرًا وسمير ما زال مستيقظًا، وذلك الصوت في رأسه. | It was three in the morning and Samir was still awake, that voice in his head.
+> Se levantó, encendió el ordenador y empezó a limpiar el sonido de la cinta. | نهض وشغّل الحاسوب وبدأ ينظّف صوت الشريط. | He got up, switched on the computer and began to clean the sound of the tape.
+> Quitó el ruido poco a poco. Detrás de la canción había algo más. | أزال الضجيج شيئًا فشيئًا. كان خلف الأغنية شيء آخر. | He removed the noise little by little. Behind the song there was something else.
+> Primero oyó unas campanas: tres golpes largos y uno corto. | سمع أولًا أجراسًا: ثلاث دقات طويلة وواحدة قصيرة. | First he heard some bells: three long strokes and a short one.
+> Después, un ruido de metal, como de un tranvía que pasaba muy cerca. | ثم صوتًا معدنيًا، كأنه ترام يمر قريبًا جدًا. | Then a sound of metal, like a tram passing very close by.
+> A las ocho llamó a Amparo: «¡Ven al estudio! La mujer cantaba con la ventana abierta». | في الثامنة اتصل بأمبارو: «تعالي إلى الاستوديو! كانت المرأة تغني والنافذة مفتوحة». | At eight he rang Amparo: “Come to the studio! The woman was singing with the window open.”
+? A las tres de la mañana Samir estaba ___. | despierto / dormido / en la calle | Samir seguía despierto. | Samir seguía despierto.
+? Samir limpió el sonido con ___. | el ordenador / la grabadora / un móvil | encendió el ordenador. | encendió el ordenador.
+? Detrás de la canción se oían unas ___. | campanas / guitarras / risas | Primero oyó unas campanas. | Primero oyó unas campanas.
+? Las campanas daban tres golpes largos y uno ___. | corto / alto / fuerte | tres golpes largos y uno corto. | tres golpes largos y uno corto.
+? El ruido de metal parecía un ___. | tranvía / avión / barco | como de un tranvía. | como de un tranvía.
+? Samir cree que la mujer cantaba con la ventana ___. | abierta / cerrada / rota | «…con la ventana abierta». | «…con la ventana abierta».
+# Despierto toda la noche | مستيقظ طوال الليل | Awake all night
+rule | seguir + صفة = ما زال: Sigue despierto. Seguía enfermo. | seguir + adjective = still: Sigue despierto. Seguía enfermo.
+rule | parecer للتشبيه: Parece un tranvía. Parecen campanas. | parecer to compare: Parece un tranvía. Parecen campanas.
+- seguir despierto | ما زال مستيقظًا | to be still awake
+- no pegar ojo | لا يغمض له جفن | not to sleep a wink
+- dar vueltas en la cama | يتقلّب في السرير | to toss and turn
+- Parecen campanas. | تبدو كأنها أجراس. | They sound like bells.
+> No he pegado ojo en toda la noche por el calor. | لم يغمض لي جفن طوال الليل بسبب الحر. | I haven't slept a wink all night because of the heat.
+> Dio vueltas en la cama hasta las cinco. | تقلّب في السرير حتى الخامسة. | He tossed and turned until five.
+? Son las dos y los niños ___ despiertos. | siguen / sigue / seguir | los niños جمع: siguen. | los niños is plural: siguen.
+? Con tanto ruido no he pegado ___. | ojo / oído / cama | العبارة: no pegar ojo. | The phrase: no pegar ojo.
+? Estuve dando ___ en la cama toda la noche. | vueltas / golpes / pasos | العبارة: dar vueltas en la cama. | The phrase: dar vueltas en la cama.
+? Escucha: ___ un tren, pero es el viento. | parece / parecen / parecer | un tren مفرد: parece. | un tren is singular: parece.
+? Si no puedes dormir, ___ y lee un rato. | levántate / te levantes / levantarte | أمر مثبت مع tú: levántate. | An affirmative tú command: levántate.
+
+@lesson Q1 | Repaso: unidad 37 | مراجعة الوحدة 37 | Review: unit 37
+intro | مراجعة كلمات الصحة والراحة، وEs importante que وEs verdad que، وكل صيغ الأمر. | Review of health and wellbeing, Es importante que, Es verdad que, and all the commands.
+sum | راجعنا الوحدة 37. التالي: الإعلام والأخبار، وكيف نقول رأينا بـ Creo que وNo creo que. | Unit 37 reviewed. Next: the media and the news, and giving opinions with Creo que and No creo que.
+words
+# Cuídate | اعتنِ بنفسك | Take care of yourself
+rule | تقييم: Es mejor que vayas. خبر: Es verdad que vas. عام: Es mejor ir. | Judgement: Es mejor que vayas. Fact: Es verdad que vas. General: Es mejor ir.
+rule | أمر: ven، venid، venga، vengan. ومنفي: no vengas، no vengáis، no venga، no vengan. | Commands: ven, venid, venga, vengan. Negative: no vengas, no vengáis, no venga, no vengan.
+- Cuídate mucho. | اعتنِ بنفسك جيدًا. | Take good care.
+- Es normal que te canses. | من الطبيعي أن تتعب. | It's normal for you to get tired.
+- Es cierto que ayuda. | صحيح أن ذلك يساعد. | It's true that it helps.
+- No te lo tomes así. | لا تأخذ الأمر هكذا. | Don't take it like that.
+> Te aconsejo que te tomes un respiro y desconectes. | أنصحك بأن تأخذ استراحة وتبتعد عن العمل. | I advise you to take a breather and switch off.
+> No te acuestes tarde: mañana tienes el análisis de sangre. | لا تنم متأخرًا، فغدًا عندك فحص دم. | Don't go to bed late: you have your blood test tomorrow.
+? Es necesario que nosotros ___ el estrés. | evitemos / evitamos / evitar | es necesario que + subjuntivo. | es necesario que + subjunctive.
+? Es verdad que Lina ___ muy poco estos días. | descansa / descanse / descansar | خبر: indicativo. | A fact: indicative.
+? Rana, no te ___ el desayuno. | saltes / salta / saltas | أمر منفي: no te saltes. | A negative command: no te saltes.
+? Te recomiendo que ___ más legumbres. | comas / comes / comer | te recomiendo que + subjuntivo. | te recomiendo que + subjunctive.
+? Ayer trasnoché y hoy no dejo de ___. | bostezar / ayunar / criar | من قلة النوم نتثاءب: bostezar. | From lack of sleep we yawn: bostezar.
+? Señor, ___ aquí y respire hondo. | siéntese / siéntate / sentaos | لحضرتك، مثل respire: siéntese. | Formal, like respire: siéntese.
+? La doctora tiene razón. Voy a hacerle ___. | caso / cuenta / tensión | العبارة: hacer caso. | The phrase: hacer caso.
+? Chicos, no ___ más: ya son las doce. ¡A dormir! | juguéis / jugad / jugáis | منفي مع vosotros: no juguéis. | Negative with vosotros: no juguéis.

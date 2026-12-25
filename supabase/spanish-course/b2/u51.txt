@@ -1,0 +1,211 @@
+@unit 51 | الحوار والجدل | Dialogue and debate
+
+@words W1 | أفعال النقاش | Debating
+discrepar | يختلف في الرأي | to disagree | Podemos discrepar sin enfadarnos. | يمكننا أن نختلف دون أن نغضب. | We can disagree without getting angry. | 🙃
+objetar | يعترض | to object | ¿Alguien tiene algo que objetar? | هل لدى أحد اعتراض؟ | Does anyone have an objection? | ✋
+cuestionar | يشكّك في | to question | Es sano cuestionar las propias ideas. | من الجيد أن نشكّك في أفكارنا. | It's healthy to question your own ideas. | 🤔
+contradecir | يناقض | to contradict | No quiero contradecir a mi abuela. | لا أريد أن أناقض جدتي. | I don't want to contradict my grandmother. | ↔️
+interrumpir | يقاطع | to interrupt | Es de mala educación interrumpir. | من قلة الأدب أن تقاطع. | It's rude to interrupt. | 🚧
+zanjar | يحسم (خلافًا) | to settle (an argument) | Vamos a zanjar este tema hoy. | سنحسم هذا الموضوع اليوم. | Let's settle this matter today. | 🔨
+alzar la voz | يرفع صوته | to raise one's voice | No hace falta alzar la voz. | لا داعي لرفع الصوت. | There's no need to raise your voice. | 📢
+tomar la palabra | يأخذ الكلمة | to take the floor | Le costó tomar la palabra. | كان صعبًا عليه أن يأخذ الكلمة. | He found it hard to take the floor. | 🎤
+el turno de palabra | دور الكلام | turn to speak | Respeta el turno de palabra. | احترم دور الكلام. | Respect the order of speakers. | 🔢
+la polémica | الجدل الحاد | controversy | Su artículo creó una gran polémica. | أثار مقاله جدلًا كبيرًا. | His article caused a great controversy. | 🔥
+la réplica | الرد على ما قيل | reply, comeback | Su réplica fue breve y brillante. | كان ردها قصيرًا ورائعًا. | Her reply was short and brilliant. | 🏓
+rotundo | قاطع | categorical, flat | Su respuesta fue un no rotundo. | كان جوابه «لا» قاطعة. | His answer was a flat no. | 🛑
+* Yo {discrepo} de esa opinión. | أنا أختلف مع هذا الرأي. | I disagree with that opinion.
+* Nadie {cuestiona} tu trabajo, solo el plazo. | لا أحد يشكّك في عملك، بل في الموعد فقط. | Nobody questions your work, only the deadline.
+* Siempre me {interrumpes} en mitad de la frase. | تقاطعني دائمًا في منتصف الجملة. | You always interrupt me in mid-sentence.
+* Los hechos {contradicen} esa teoría. | الوقائع تناقض هذه النظرية. | The facts contradict that theory.
+* La moderadora {zanjó} la discusión con una broma. | حسمت مديرة الحوار النقاش بمزحة. | The moderator settled the argument with a joke.
+* Hoy ha {tomado} la palabra por primera vez. | أخذ الكلمة اليوم لأول مرة. | Today he took the floor for the first time.
+
+@lesson S1 | Debatir con respeto | النقاش باحترام | Debating respectfully
+intro | كيف نختلف من دون أن نجرح؟ نعترف بما هو صحيح في كلام الآخر، وننتقد الفكرة لا الشخص، ونطلب الكلمة بلطف. | How do you disagree without hurting anyone? Admit what is right in the other view, criticise the idea and not the person, and ask politely for the floor.
+sum | Entiendo tu postura, pero… / En eso llevas razón. / Perdona que te interrumpa. / Volvamos al tema. | Entiendo tu postura, pero… / En eso llevas razón. / Perdona que te interrumpa. / Volvamos al tema.
+# Discrepar sin herir | نختلف دون أن نجرح | Disagreeing without hurting
+rule | نعترف ثم نعترض: Entiendo tu postura، pero yo lo veo de otra manera. | Acknowledge, then object: Entiendo tu postura, pero yo lo veo de otra manera.
+rule | ننتقد الفكرة لا صاحبها: Esa idea no me convence. | Criticise the idea, not its owner: Esa idea no me convence.
+rule | نوافق على جزء فقط: Estoy de acuerdo hasta cierto punto. | Agree with part of it: Estoy de acuerdo hasta cierto punto.
+- yo no lo veo así | أنا لا أرى الأمر هكذا | I don't see it that way
+- en eso llevas razón | في هذا أنت على حق | you're right about that
+- no me convence | لا يقنعني | it doesn't convince me
+- estar en contra de | يكون ضد | to be against
+- hasta cierto punto | إلى حد ما | up to a point
+> En eso llevas razón, pero falta un detalle importante. | في هذا أنت على حق، لكن هناك تفصيل مهم ناقص. | You're right about that, but one important detail is missing.
+> Respeto tu opinión, aunque yo no lo veo así. | أحترم رأيك، مع أنني لا أرى الأمر هكذا. | I respect your opinion, although I don't see it that way.
+? Entiendo tu postura, pero no la ___. | comparto / reparto / departo | أشاركك الرأي: compartir una postura. | To share a view: compartir una postura.
+? En eso llevas ___: me equivoqué yo. | razón / verdad / cuenta | العبارة: llevar razón. | The phrase: llevar razón.
+? Muchos vecinos están ___ contra del proyecto. | en / a / por | العبارة: estar en contra de. | The phrase: estar en contra de.
+? Estoy de acuerdo contigo, pero solo hasta ___ punto. | cierto / seguro / claro | العبارة: hasta cierto punto. | The phrase: hasta cierto punto.
+? Tus argumentos no me ___: veo demasiados riesgos. | convencen / convence / convenzo | الفاعل tus argumentos: convencen. | The subject is tus argumentos: convencen.
+? Para criticar con respeto, es mejor decir: «___». | Esa idea me parece arriesgada / Tú no sabes nada / Siempre dices tonterías | ننتقد الفكرة لا الشخص. | We criticise the idea, not the person.
+# Pedir y ceder la palabra | نطلب الكلمة ونعطيها | Asking for and giving the floor
+rule | نقاطع بلطف: Perdona que te interrumpa. بعد perdona que يأتي subjuntivo. | Interrupt politely: Perdona que te interrumpa. perdona que takes subjuntivo.
+rule | نضيف فكرة: Si me permites، me gustaría añadir algo. | Add an idea: Si me permites, me gustaría añadir algo.
+rule | نعيد النقاش إلى موضوعه: Volvamos al tema. Vamos al grano. | Bring the debate back: Volvamos al tema. Vamos al grano.
+- si me permite | إذا سمحت لي حضرتك | if I may
+- perdona que te interrumpa | عذرًا على المقاطعة | sorry to interrupt
+- te cedo la palabra | أعطيك الكلمة | over to you
+- volver al tema | يعود إلى الموضوع | to get back to the subject
+- ir al grano | يدخل في صلب الموضوع | to get to the point
+> Déjame terminar la frase y luego te escucho. | دعني أكمل الجملة ثم أستمع إليك. | Let me finish my sentence and then I'll listen.
+> Perdone que insista, pero no ha contestado a mi pregunta. | عذرًا على الإلحاح، لكنك لم تجب عن سؤالي. | I'm sorry to insist, but you haven't answered my question.
+? Perdona que te ___, pero se nos acaba el tiempo. | interrumpa / interrumpo / interrumpir | perdona que + subjuntivo. | perdona que + subjuntivo.
+? Déjame ___, por favor; después hablas tú. | terminar / termine / terminando | déjame + مصدر. | déjame + infinitive.
+? Si me ___, me gustaría añadir un dato. | permites / permitas / permitirás | si + presente de indicativo. | si + presente de indicativo.
+? Nos hemos ido por las ramas: volvamos ___ tema. | al / en el / del | نعود إلى: volver a. | To go back to: volver a.
+? Tenemos dos minutos, así que ve al ___. | grano / campo / árbol | العبارة: ir al grano. | The phrase: ir al grano.
+? Y ahora te cedo ___ palabra, Samira. | la / una / tu | العبارة: ceder la palabra. | The phrase: ceder la palabra.
+
+@words W2 | الإقناع والاتفاق | Persuasion and agreement
+persuadir | يُقنع بفعل شيء | to persuade | Logró persuadir a toda la clase. | استطاع أن يُقنع الصف كله. | He managed to persuade the whole class. | 🗝️
+disuadir | يثنيه عن الأمر | to dissuade | Nadie me va a disuadir. | لن يثنيني أحد عن ذلك. | Nobody is going to talk me out of it. | 🚫
+coincidir | يتفق في الرأي مع | to agree, to coincide | Solemos coincidir en lo importante. | نتفق عادةً في الأمور المهمة. | We usually agree on what matters. | 🎯
+dar la razón | يعترف بأن الآخر على حق | to admit someone is right | Me tuvo que dar la razón. | اضطُر إلى أن يعترف بأنني على حق. | He had to admit I was right. | 👌
+el consenso | التوافق | consensus | Es difícil alcanzar un consenso. | من الصعب الوصول إلى توافق. | It's hard to reach a consensus. | 🤝
+el punto en común | نقطة الاتفاق | common ground | Busquemos un punto en común. | لنبحث عن نقطة اتفاق. | Let's look for some common ground. | 🧩
+el moderador | مدير الحوار | moderator, chair | El moderador dio la palabra al público. | أعطى مدير الحوار الكلمة للجمهور. | The moderator gave the floor to the audience. | 🗣️
+la concesión | التنازل الذي نقدّمه | concession | Fue una concesión necesaria. | كان ذلك تنازلًا ضروريًا. | It was a necessary concession. | 🎁
+elocuente | بليغ | eloquent | Fue un discurso muy elocuente. | كان خطابًا بليغًا جدًا. | It was a very eloquent speech. | ✨
+conciliador | يميل إلى المصالحة | conciliatory | Habló en un tono conciliador. | تحدّث بنبرة تميل إلى المصالحة. | He spoke in a conciliatory tone. | 🕊️
+el aplauso | التصفيق | applause | El aplauso duró cinco minutos. | دام التصفيق خمس دقائق. | The applause lasted five minutes. | 👏
+sensato | عاقل، منطقي | sensible | Me parece un consejo sensato. | تبدو لي نصيحة منطقية. | It seems sensible advice to me. | 🦉
+* Los dos informes {coinciden} en este punto. | يتفق التقريران في هذه النقطة. | The two reports agree on this point.
+* Me {persuadieron} con buenos argumentos. | أقنعوني بحجج جيدة. | They persuaded me with good arguments.
+* Al final me {dieron} la razón. | في النهاية اعترفوا بأنني على حق. | In the end they admitted I was right.
+* Sus {concesiones} salvaron la negociación. | أنقذت تنازلاته المفاوضات. | His concessions saved the negotiation.
+* Las decisiones se toman por {consenso}. | تُتخذ القرارات بالتوافق. | Decisions are made by consensus.
+* Fue una decisión {sensata}. | كان قرارًا عاقلًا. | It was a sensible decision.
+
+@lesson G1 | Es él quien…, lo que quiero es… | هو الذي...، ما أريده هو... | It's him who…, what I want is…
+intro | بالصوت نشدّد على كلمة، وبالكتابة نغيّر الجملة: Omar lo dijo تصير Fue Omar quien lo dijo. | In speech we stress a word; in writing we rebuild the sentence: Omar lo dijo becomes Fue Omar quien lo dijo.
+sum | للأشخاص: quien، el que. للزمان والمكان والطريقة: cuando، donde، como. وللفكرة: Lo que quiero es… | For people: quien, el que. For time, place and manner: cuando, donde, como. For an idea: Lo que quiero es…
+# Fue Omar quien lo dijo | عمر هو من قال ذلك | It was Omar who said it
+rule | نُبرز الشخص: Fue Omar quien lo dijo = Fue Omar el que lo dijo. | To highlight a person: Fue Omar quien lo dijo = Fue Omar el que lo dijo.
+rule | الجمع: Son ellos quienes / los que deciden. | Plural: Son ellos quienes / los que deciden.
+rule | الزمان والمكان والطريقة: Fue ayer cuando… Es aquí donde… Es así como… | Time, place, manner: Fue ayer cuando… Es aquí donde… Es así como…
+rule | حرف الجر يتكرر: Es a ti a quien busco. | A preposition is repeated: Es a ti a quien busco.
+- Soy yo quien invita. | أنا من يدعو (ويدفع). | I'm the one who's paying.
+- Fue entonces cuando lo entendí. | عندئذ فقط فهمت. | It was then that I understood.
+- Es aquí donde trabajo. | هنا أعمل بالضبط. | This is where I work.
+- Es así como se hace. | هكذا يُفعل ذلك. | This is how it's done.
+> Fue mi abuela quien me enseñó a escuchar. | جدتي هي من علّمتني أن أستمع. | It was my grandmother who taught me to listen.
+> Es contigo con quien quiero hablar, no con él. | معك أنت أريد أن أتكلم، لا معه. | It's you I want to talk to, not him.
+? No fui yo: fue Salma ___ abrió la ventana. | quien / quienes / cual | شخص واحد: quien. | One person: quien.
+? Son mis vecinos ___ se quejan del ruido. | los que / el que / las que | vecinos مذكر جمع: los que. | vecinos is masculine plural: los que.
+? Fue en 2010 ___ nos conocimos. | cuando / donde / quien | زمن: cuando. | A time: cuando.
+? Es en esta plaza ___ quiero celebrar la fiesta. | donde / cuando / quien | مكان: donde. | A place: donde.
+? Es a ti a ___ se lo pregunto. | quien / cual / cuando | حرف الجر يتكرر: a ti a quien. | The preposition is repeated: a ti a quien.
+? Es así ___ se gana un debate: escuchando. | como / quien / cuando | طريقة: es así como. | Manner: es así como.
+# Lo que quiero es… | ما أريده هو... | What I want is…
+rule | نؤخّر المهم إلى آخر الجملة: Lo que necesito es silencio. | We keep the important part for the end: Lo que necesito es silencio.
+rule | مع مشاعر أو رغبة وفاعل آخر: Lo que quiero es que me escuches (subjuntivo). | With feelings or wishes about someone else: Lo que quiero es que me escuches (subjuntivo).
+rule | لنشرح السبب: Lo que pasa es que no tengo tiempo (indicativo). | To explain why: Lo que pasa es que no tengo tiempo (indicativo).
+- Lo que importa es… | المهم هو... | What matters is…
+- Lo que pasa es que… | الأمر هو أن... | The thing is…
+- Lo que me molesta es… | ما يزعجني هو... | What bothers me is…
+- Lo único que pido es… | كل ما أطلبه هو... | All I ask is…
+> Lo que me preocupa es el tono, no las palabras. | ما يقلقني هو النبرة لا الكلمات. | What worries me is the tone, not the words.
+> Lo único que pido es que no gritéis. | كل ما أطلبه هو ألا تصرخوا. | All I ask is that you don't shout.
+? ___ necesito es un poco de silencio. | Lo que / El que / Lo cual | الشيء الذي: lo que. | The thing that: lo que.
+? Lo que más me gusta ___ las discusiones tranquilas. | son / están / hay | الفعل يتبع las discusiones: son. | The verb follows las discusiones: son.
+? Lo que me molesta es que ___ a gritos. | habléis / habláis / hablaréis | إزعاج + que + subjuntivo. | Annoyance + que + subjuntivo.
+? Lo que quiero es que me ___ hasta el final. | escuches / escuchas / escucharás | رغبة + que + subjuntivo. | A wish + que + subjuntivo.
+? Lo que pasa es que hoy no ___ tiempo. | tengo / tenga / tuviera | lo que pasa es que + indicativo. | lo que pasa es que + indicativo.
+? Lo que dijo fue ___ estaba cansada. | que / quien / lo | قال إن: lo que dijo fue que. | He said that: lo que dijo fue que.
+
+@lesson G2 | No es que…, sino que… | ليس الأمر أن... بل إن... | It's not that…, it's that…
+intro | نصحّح ما فهمه الآخر: ننفي سببًا ونقدّم السبب الحقيقي. وهنا يتغيّر الفعل بين subjuntivo وindicativo. | Putting someone right: we reject one reason and give the real one. The verb moves between subjuntivo and indicativo.
+sum | No es que no quiera, es que no puedo. No porque sea caro, sino porque es feo. sino + اسم، sino que + فعل. | No es que no quiera, es que no puedo. No porque sea caro, sino porque es feo. sino + noun, sino que + verb.
+# No es que no quiera | ليس الأمر أنني لا أريد | It's not that I don't want to
+rule | السبب المرفوض: no es que + subjuntivo. الحقيقي: es que + indicativo. | The rejected reason: no es que + subjuntivo. The real one: es que + indicativo.
+rule | No es que no quiera، es que no puedo. | No es que no quiera, es que no puedo.
+rule | والأمر نفسه مع porque: no porque + subjuntivo، sino porque + indicativo. | The same with porque: no porque + subjuntivo, sino porque + indicativo.
+- no es que sea caro | ليس لأنه غالٍ | it's not that it's expensive
+- es que no puedo | الأمر أنني لا أستطيع | it's just that I can't
+- no porque me obliguen | لا لأنهم يجبرونني | not because they force me to
+- sino porque quiero | بل لأنني أريد | but because I want to
+> No es que me caiga mal, es que no lo conozco. | ليس أنني لا أستلطفه، بل لا أعرفه. | It's not that I dislike him, it's that I don't know him.
+> Lo digo no porque esté enfadada, sino porque es verdad. | أقوله لا لأنني غاضبة، بل لأنه الحقيقة. | I say it not because I'm angry but because it's true.
+? No es que no me ___, es que ya he comido. | guste / gusta / gustará | السبب المرفوض: no es que + subjuntivo. | The rejected reason: no es que + subjuntivo.
+? No es que sea difícil, ___ lleva mucho tiempo. | es que / sino / aunque | السبب الحقيقي بفعل: es que. | The real reason, with a verb: es que.
+? Trabaja aquí no porque ___ dinero, sino porque le divierte. | necesite / necesita / necesitará | no porque + subjuntivo. | no porque + subjuntivo.
+? Se fue, no porque ___ aburrido, sino porque perdía el tren. | estuviera / estaba / estará | الماضي: imperfecto de subjuntivo. | In the past: imperfecto de subjuntivo.
+? No es que Pablo ___ antipático, es que es muy tímido. | sea / es / será | no es que + subjuntivo، والطبع مع ser: sea. | no es que + subjuntivo, and character takes ser: sea.
+? No voy, no porque no quiera, ___ porque trabajo. | sino / pero / sino que | السبب الصحيح: sino porque. | The right reason: sino porque.
+# ¿Pero, sino o sino que? | pero أم sino أم sino que؟ | pero, sino or sino que?
+rule | sino يصحّح بعد النفي: No es mi jefa، sino mi compañera. | sino corrects after a negative: No es mi jefa, sino mi compañera.
+rule | قبل فعل مصرّف: sino que. No se calló، sino que siguió hablando. | Before a conjugated verb: sino que. No se calló, sino que siguió hablando.
+rule | pero يضيف ولا يصحّح: Es caro، pero vale la pena. | pero adds, it doesn't correct: Es caro, pero vale la pena.
+- no solo… sino también… | ليس فقط... بل أيضًا... | not only… but also…
+- no uno, sino dos | ليس واحدًا بل اثنان | not one but two
+- sino todo lo contrario | بل العكس تمامًا | quite the opposite
+- sino que además | بل وفوق ذلك | but what's more
+> No solo escucha, sino que además toma notas. | لا يستمع فقط، بل يدوّن ملاحظات أيضًا. | He not only listens, he takes notes as well.
+> No quiero convencerte, sino entenderte. | لا أريد أن أقنعك، بل أن أفهمك. | I don't want to convince you but to understand you.
+? El objetivo no es ganar, ___ entenderse. | sino / pero / sino que | تصحيح + مصدر: sino. | A correction + infinitive: sino.
+? No apagó la tele, ___ subió el volumen. | sino que / sino / que | قبل فعل مصرّف: sino que. | Before a conjugated verb: sino que.
+? Es un libro caro, ___ vale la pena. | pero / sino / sino que | لا نفي ولا تصحيح: pero. | No negative to correct: pero.
+? No solo habla bien, sino que ___ escucha. | también / tampoco / nunca | no solo… sino que también. | no solo… sino que también.
+? Samira no es mi jefa, ___ mi compañera. | sino / pero / sino que | تصحيح + اسم: sino. | A correction + noun: sino.
+? ¿Molestarme? No, ___ todo lo contrario: me encantó. | sino / pero / sino que | العبارة: sino todo lo contrario. | The phrase: sino todo lo contrario.
+
+@lesson R1 | La regla del espejo | قاعدة المرآة | The mirror rule
+intro | مقال رأي قصير: عضوة في نادي مناظرات تحكي عن قاعدة وحيدة غيّرت طريقتها في النقاش. | A short opinion piece: a member of a debating club describes the one rule that changed how she argues.
+sum | فهمنا فكرة الكاتبة: من يلخّص كلام غيره يسمعه حقًا. وتعلّمنا كيف نلخّص ونقارن. | We understood the writer's point: whoever sums up another person's words really hears them. We also learned how to sum up and compare.
+# Repite lo que he dicho | أعد ما قلتُه | Repeat what I said
+rule | ما القاعدة؟ وماذا ربحت الكاتبة وماذا خسرت؟ | What is the rule? What has the writer gained, and lost?
+- soportar | يتحمّل | to stand, to bear
+- resumir | يلخّص | to sum up
+- incómodo | غير مريح | uncomfortable
+- repetir postre | يأخذ من الحلوى مرة ثانية | to have a second dessert
+> En nuestro club de debate hay una sola regla, y al principio nadie la soporta. | في نادي المناظرات عندنا قاعدة واحدة، وفي البداية لا يتحمّلها أحد. | Our debating club has just one rule, and at first nobody can stand it.
+> Antes de contestar, debes resumir lo que ha dicho el otro, y él tiene que aceptarlo. | قبل أن تجيب عليك أن تلخّص ما قاله الآخر، وعليه أن يوافق. | Before you answer, you must sum up what the other person said, and they must agree.
+> La primera noche, Khaled tardó seis minutos en repetir mi idea. Yo tardé nueve. | في الليلة الأولى احتاج خالد إلى ست دقائق ليعيد فكرتي. أما أنا فتسع. | The first night, Khaled took six minutes to repeat my idea. I took nine.
+> No es que pensáramos muy distinto: es que no nos oíamos. | ليس أننا كنا نفكر باختلاف كبير، بل كنا لا نسمع بعضنا. | It wasn't that we thought very differently: we just weren't hearing each other.
+> Desde entonces gano menos discusiones, pero pierdo menos amigos. | منذ ذلك الحين أربح نقاشات أقل، لكنني أخسر أصدقاء أقل. | Since then I win fewer arguments, but I lose fewer friends.
+> Mi hermana se queja: así las cenas duran tres horas. Pero siempre repite postre. | أختي تشتكي: هكذا يدوم العشاء ثلاث ساعات. لكنها دائمًا تأخذ الحلوى مرتين. | My sister complains: dinners last three hours. But she always has a second dessert.
+? Según la regla, antes de contestar hay que ___. | resumir la idea del otro / contar hasta diez / levantar la mano | في النص: debes resumir lo que ha dicho el otro. | The text: debes resumir lo que ha dicho el otro.
+? Al principio, la regla ___. | no le gusta a nadie / divierte a todos / dura una hora | في النص: nadie la soporta. | The text: nadie la soporta.
+? Para repetir la idea de Khaled, la autora necesitó ___ minutos. | nueve / seis / tres | في النص: Yo tardé nueve. | The text: Yo tardé nueve.
+? El verdadero problema era que ___. | no se escuchaban / pensaban muy distinto / hablaban lenguas distintas | في النص: es que no nos oíamos. | The text: es que no nos oíamos.
+? Ahora la autora ___. | conserva más amigos / gana todas las discusiones / ha dejado el club | في النص: pierdo menos amigos. | The text: pierdo menos amigos.
+? La hermana se queja, pero en el fondo ___ en esas cenas. | está a gusto / se aburre / no come nada | دليل ذلك: siempre repite postre. | The clue: siempre repite postre.
+# Si te he entendido bien… | إن كنت قد فهمتك جيدًا... | If I've understood you…
+rule | نلخّص كلام الآخر: Si te he entendido bien، lo que dices es que… | To sum someone up: Si te he entendido bien, lo que dices es que…
+rule | المدة اللازمة: tardar + وقت + en + مصدر: Tardé una hora en decidirme. | Time needed: tardar + time + en + infinitive: Tardé una hora en decidirme.
+- desde entonces | منذ ذلك الحين | since then
+- en el fondo | في الحقيقة، في الأعماق | deep down
+- en otras palabras | بعبارة أخرى | in other words
+- quejarse de | يشتكي من | to complain about
+> En otras palabras, lo que pides es más respeto. | بعبارة أخرى، ما تطلبه هو احترام أكثر. | In other words, what you're asking for is more respect.
+> Tardamos un mes en ponernos de acuerdo. | احتجنا إلى شهر لنتفق. | It took us a month to agree.
+? Tardé una hora ___ encontrar un buen argumento. | en / a / por | tardar + وقت + en + مصدر. | tardar + time + en + infinitive.
+? Si te he entendido ___, lo que pides es más tiempo. | bien / bueno / buen | نصف الفعل: bien. | Describing a verb: bien.
+? Esta es mi idea, y aquella es la ___. | suya / su / suyo | idea مؤنث: la suya. | idea is feminine: la suya.
+? Discutimos en mayo; desde ___ hablamos con más calma. | entonces / pronto / tarde | منذ ذلك الحين: desde entonces. | Since then: desde entonces.
+? Gana ___ discusiones que antes, pero está más tranquila. | menos / menor / mínimo | مع اسم جمع: menos. | With a plural noun: menos.
+? En otras ___: nadie te estaba escuchando. | palabras / frases / voces | العبارة: en otras palabras. | The phrase: en otras palabras.
+
+@lesson Q1 | Repaso: unidad 51 | مراجعة الوحدة 51 | Review: unit 51
+intro | مراجعة كلمات النقاش والإقناع، وإبراز جزء من الجملة، وno es que مع sino. | Review of debate and persuasion words, highlighting part of a sentence, and no es que with sino.
+sum | راجعنا الوحدة 51. التالي: الندم والاختيارات، وما كان يمكن أن يكون. | Unit 51 reviewed. Next: regrets and choices, and what might have been.
+words
+# Un debate de verdad | نقاش حقيقي | A real debate
+rule | للإبراز: Fue ella quien… / Fue allí donde… / Lo que quiero es… | To highlight: Fue ella quien… / Fue allí donde… / Lo que quiero es…
+rule | no es que + subjuntivo، es que + indicativo. sino + اسم، sino que + فعل. | no es que + subjuntivo, es que + indicativo. sino + noun, sino que + verb.
+- dejar claro | يوضّح تمامًا | to make clear
+- ponerse en el lugar de | يضع نفسه مكان | to put oneself in someone's place
+- cambiar de idea | يغيّر رأيه | to change one's mind
+- dicho esto | بعد هذا الكلام | that said
+> Cambiar de idea no es perder, sino aprender. | تغيير الرأي ليس خسارة بل تعلّم. | Changing your mind isn't losing but learning.
+> Lo que cuenta es ponerse en el lugar del otro. | المهم هو أن نضع أنفسنا مكان الآخر. | What counts is putting yourself in the other person's place.
+? Fue el moderador ___ tomó la palabra primero. | quien / donde / quienes | شخص واحد: quien. | One person: quien.
+? No es que no te ___, es que no estoy de acuerdo. | entienda / entiendo / entenderé | no es que + subjuntivo. | no es que + subjuntivo.
+? Fue en aquella reunión ___ empezó la polémica. | donde / quien / como | مكان الحدث: donde. | The place it happened: donde.
+? Lo que pido es que nadie ___ la voz. | alce / alza / alzará | طلب + que + subjuntivo. | A request + que + subjuntivo.
+? No contestó, ___ cambió de tema. | sino que / sino / que | قبل فعل مصرّف: sino que. | Before a conjugated verb: sino que.
+? Los dos ___ en que hay que ahorrar: por fin un punto en común. | coinciden / discrepan / objetan | يتفقان: coincidir en. | To agree: coincidir en.
+? Quería dejar los estudios, pero su tía logró ___. | disuadirlo / persuadirlo / interrumpirlo | ثنته عن ذلك: disuadir. | She talked him out of it: disuadir.
+? Lo acepto no porque me ___, sino porque tienes razón. | convenga / conviene / convendrá | no porque + subjuntivo. | no porque + subjuntivo.

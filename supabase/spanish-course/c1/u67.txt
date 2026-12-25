@@ -1,0 +1,213 @@
+@unit 67 | السلطة والسياسة | Power and politics
+
+@words W1 | في كواليس السياسة | How politics works
+el escaño | المقعد في البرلمان | seat (in parliament) | Perdió el escaño por doce votos. | خسرت مقعدها بفارق اثني عشر صوتًا. | She lost her seat by twelve votes. | 🪑
+la papeleta | ورقة الاقتراع | ballot paper | Metió la papeleta en la urna. | أدخل ورقة الاقتراع في الصندوق. | He put his ballot paper in the box. | 🗳️
+el escrutinio | فرز الأصوات | vote count | El escrutinio terminó pasada la medianoche. | انتهى فرز الأصوات بعد منتصف الليل. | The count ended after midnight. | 🔢
+el mandato | الولاية، مدة الحكم | term of office | Su mandato acaba dentro de un año. | تنتهي ولايته بعد عام. | His term ends in a year. | 📆
+la legislatura | الدورة التشريعية | parliamentary term | La ley no se aprobará esta legislatura. | لن يُقرّ القانون في هذه الدورة التشريعية. | The law won't be passed in this parliament. | 🏛️
+la coalición | الائتلاف | coalition | Tres grupos formaron una coalición frágil. | شكّلت ثلاث مجموعات ائتلافًا هشًا. | Three groups formed a fragile coalition. | 🤝
+el portavoz | الناطق الرسمي | spokesperson | El portavoz no quiso confirmar la noticia. | لم يشأ الناطق الرسمي أن يؤكد الخبر. | The spokesman declined to confirm the news. | 🎤
+el electorado | جمهور الناخبين | electorate | El electorado joven decide cada vez más. | جمهور الناخبين الشباب يزداد تأثيره. | Young voters carry more and more weight. | 👥
+la moción | الاقتراح المعروض للتصويت | motion (in a debate) | La moción salió adelante por un voto. | مرّ الاقتراح بفارق صوت واحد. | The motion was carried by one vote. | 📄
+abstenerse | يمتنع (عن التصويت) | to abstain | Prefirieron abstenerse en la segunda votación. | فضّلوا الامتناع في التصويت الثاني. | They chose to abstain in the second vote. | 🤐
+dimitir | يستقيل من منصب | to resign from office | El ministro se niega a dimitir. | يرفض الوزير أن يستقيل. | The minister refuses to resign. | 🚪
+destituir | يعزل من المنصب | to remove from office | El pleno puede destituir a la presidenta. | يستطيع المجلس أن يعزل الرئيسة. | The assembly can remove the president from office. | ⛔
+* La directora {dimitió} por motivos de salud. | استقالت المديرة لأسباب صحية. | The director resigned for health reasons.
+* Casi la mitad de los vecinos se {abstuvo}. | امتنع نحو نصف السكان عن التصويت. | Almost half the residents abstained.
+* Fue {destituido} tras el informe de los auditores. | عُزل بعد تقرير المدقّقين. | He was removed after the auditors' report.
+* Los {portavoces} se reunieron a puerta cerrada. | اجتمع الناطقون في جلسة مغلقة. | The spokespeople met behind closed doors.
+* Quedan veinte {papeletas} por contar. | بقيت عشرون ورقة اقتراع لم تُعدّ. | There are twenty ballot papers left to count.
+* La {coalición} se rompió a los tres meses. | انهار الائتلاف بعد ثلاثة أشهر. | The coalition broke up after three months.
+
+@lesson S1 | Analizar un discurso | نحلّل خطابًا | Analysing a speech
+intro | لا يهمنا مع من نتفق، بل كيف يُبنى الكلام: ما يقوله المتكلم، وما يلمّح إليه، وما يتجنبه. | What matters here isn't whom we agree with but how words work: what a speaker says, hints at and avoids.
+sum | صرنا نقول: hace hincapié en، da a entender que، echa balones fuera، y elude la pregunta. | We can say: hace hincapié en, da a entender que, echa balones fuera, elude la pregunta.
+# Leer entre líneas | نقرأ ما بين السطور | Reading between the lines
+rule | hacer hincapié en = يشدّد على. dar a entender que = يلمّح إلى أن. | hacer hincapié en = to stress. dar a entender que = to hint that.
+rule | apelar a las emociones، recurrir a las cifras: كلاهما مع a. | apelar a las emociones, recurrir a las cifras: both take a.
+rule | echar balones fuera = يتهرّب من السؤال. | echar balones fuera = to dodge the question.
+- hacer hincapié en | يشدّد على | to stress, to emphasise
+- dar a entender | يلمّح | to imply, to hint
+- eludir una pregunta | يتجنب سؤالًا | to evade a question
+- prometer la luna | يعد بالمستحيل | to promise the earth
+- pasar por alto | يغضّ الطرف عن، يُغفل | to overlook, to skip
+> Hace hincapié en los logros y pasa por alto lo que cuestan. | يشدّد على الإنجازات ويُغفل كلفتها. | He stresses the achievements and skips over what they cost.
+> Cuando le pidieron una fecha, echó balones fuera. | حين طلبوا منه موعدًا تهرّب من السؤال. | When asked for a date, he dodged the question.
+? La oradora hizo ___ en la educación: la nombró diez veces. | hincapié / caso / falta | شدّد على: hacer hincapié en. | To stress: hacer hincapié en.
+? No lo dijo claramente, pero lo dio a ___. | entender / saber que / pensar | العبارة: dar a entender. | The phrase: dar a entender.
+? Le preguntaron por el dinero y echó ___ fuera. | balones / piedras / pelotas de | العبارة: echar balones fuera. | The phrase: echar balones fuera.
+? En campaña prometen la ___ y después no cumplen nada. | luna / nube / noche | العبارة: prometer la luna. | The phrase: prometer la luna.
+? El texto pasa por ___ un dato esencial: no lo menciona. | alto / bajo / encima | يُغفل: pasar por alto. | To skip over: pasar por alto.
+? Para convencer, apela ___ los sentimientos del público. | a / en / de | apelar a + ما نستند إليه. | apelar a + what you appeal to.
+# Palabras que maquillan | كلمات تُجمّل الواقع | Words that wear make-up
+rule | التلطيف يخفي الواقع: «crecimiento negativo» = caída. «ajuste» = recorte. | Euphemisms hide reality: «crecimiento negativo» = a fall. «ajuste» = a cut.
+rule | نحن الغامضة: «Hemos cometido errores». من نحن؟ | The vague we: «Hemos cometido errores». Who exactly is we?
+rule | لتسمية ذلك: llamar a las cosas por su nombre، sin rodeos. | To call it out: llamar a las cosas por su nombre, sin rodeos.
+- llamar a las cosas por su nombre | يسمّي الأشياء بأسمائها | to call a spade a spade
+- sin rodeos | بلا لفّ ولا دوران | without beating about the bush
+- una cortina de humo | ستار من الدخان، تمويه | a smokescreen
+- lavarse las manos | يتنصّل من المسؤولية | to wash one's hands of it
+- una promesa vacía | وعد فارغ | an empty promise
+> No es un «ajuste de personal»: son cuarenta despidos. Hablemos sin rodeos. | ليس «تعديلًا في الموظفين» بل أربعون تسريحًا. لنتكلم بلا مواربة. | It isn't a “staff adjustment”: it's forty layoffs. Let's be blunt.
+> Esa polémica es una cortina de humo para tapar el informe. | ذلك الجدل ستار من الدخان لإخفاء التقرير. | That row is a smokescreen to hide the report.
+? Decir «crecimiento negativo» en lugar de «caída» es un ___. | eufemismo / insulto / refrán | تلطيف الواقع: eufemismo. | Softening reality: eufemismo.
+? Llamemos a las cosas por su ___: esto es un recorte. | nombre / apellido / título | العبارة: llamar a las cosas por su nombre. | The phrase: llamar a las cosas por su nombre.
+? Dímelo sin ___: ¿me vais a despedir? | rodeos / vueltos / curvas | بصراحة: sin rodeos. | Bluntly: sin rodeos.
+? El anuncio era una cortina de ___ para desviar la atención. | humo / niebla / polvo | العبارة: una cortina de humo. | The phrase: una cortina de humo.
+? Dijo que no era asunto suyo y se lavó las ___. | manos / caras / palabras | العبارة: lavarse las manos. | The phrase: lavarse las manos.
+? «Se cometieron errores» es una frase hábil porque ___. | no dice quién los cometió / es muy larga / pide perdón a alguien | الجملة تخفي الفاعل. | The sentence hides who did it.
+
+@words W2 | السلطة والاحتجاج | Power and protest
+la pancarta | اللافتة | banner, placard | En la pancarta solo había una pregunta. | لم يكن على اللافتة سوى سؤال. | There was just one question on the banner. | 🪧
+la consigna | الشعار (في مظاهرة) | slogan, rallying cry | La consigna se oía desde los balcones. | كان الشعار يُسمع من الشرفات. | The slogan could be heard from the balconies. | 📣
+la represalia | الانتقام، الإجراء الانتقامي | reprisal, retaliation | Calló por miedo a una represalia. | سكت خوفًا من إجراء انتقامي. | He kept quiet for fear of reprisals. | ⚠️
+la cúpula | القيادة العليا (وأيضًا القبة) | top leadership (also: dome) | La cúpula del sindicato se reunió ayer. | اجتمعت قيادة النقابة أمس. | The union's leadership met yesterday. | 🔝
+el pulso | المواجهة، ليّ الذراع | test of strength, standoff | Los vecinos ganaron el pulso al ayuntamiento. | كسب السكان المواجهة مع البلدية. | The residents won their standoff with the council. | 💪
+el secretismo | التكتم | secrecy | Tanto secretismo alimenta las sospechas. | كل هذا التكتم يغذّي الشكوك. | So much secrecy fuels suspicion. | 🤫
+acatar | يمتثل لـ | to comply with | Todos tendrán que acatar la sentencia. | على الجميع أن يمتثلوا للحكم. | Everyone will have to comply with the ruling. | 📏
+acallar | يُسكت | to silence | Nadie consiguió acallar las críticas. | لم ينجح أحد في إسكات الانتقادات. | No one managed to silence the criticism. | 🔇
+doblegar | يُخضع | to bend, to make give in | No lograron doblegar a los huelguistas. | لم يفلحوا في إخضاع المضربين. | They failed to make the strikers give in. | 🏋️
+rendir cuentas | يقدّم حسابًا، يُحاسَب | to be accountable | Quien gobierna debe rendir cuentas. | من يحكم عليه أن يُحاسَب. | Those who govern must be accountable. | 🧾
+legítimo | مشروع | legitimate | Es un temor legítimo y hay que escucharlo. | إنه خوف مشروع ويجب الإصغاء إليه. | It's a legitimate fear and deserves a hearing. | ✅
+arbitrario | تعسّفي، اعتباطي | arbitrary | El reparto fue arbitrario e injusto. | كان التوزيع تعسفيًا وغير عادل. | The distribution was arbitrary and unfair. | 🎲
+* Los alcaldes {rindieron} cuentas ante los vecinos. | قدّم رؤساء البلديات حسابهم أمام السكان. | The mayors answered to the residents.
+* {Acataron} la decisión, aunque no la compartían. | امتثلوا للقرار مع أنهم لم يوافقوا عليه. | They complied with the decision, though they disagreed.
+* La multitud coreaba {consignas} bajo la lluvia. | كانت الحشود تردد الشعارات تحت المطر. | The crowd chanted slogans in the rain.
+* Son medidas {arbitrarias}: nadie las ha explicado. | إنها إجراءات تعسفية: لم يشرحها أحد. | They're arbitrary measures: nobody has explained them.
+* Ni las amenazas la {doblegaron}. | حتى التهديدات لم تُخضعها. | Not even threats could break her.
+* Hubo {represalias} contra quienes firmaron la carta. | كانت هناك إجراءات انتقامية ضد من وقّعوا الرسالة. | There were reprisals against those who signed the letter.
+
+@lesson G1 | Atenuar e intensificar | نخفّف ونشدّد | Softening and intensifying
+intro | «سيئ» و«لا يبدو موفّقًا تمامًا»: الفكرة واحدة والوقع مختلف. نتعلّم أن نضبط قوة كلامنا. | “Bad” and “not exactly brilliant”: the same idea, a different impact. We learn to adjust the strength of our words.
+sum | نخفّف: un tanto، más bien، no es precisamente. ونشدّد: de lo más، ni mucho menos، vaya si. | Soften: un tanto, más bien, no es precisamente. Intensify: de lo más, ni mucho menos, vaya si.
+# Bajar el tono | نخفّف النبرة | Toning it down
+rule | قبل الصفة: un tanto، algo، más bien. Es un tanto confuso. | Before an adjective: un tanto, algo, más bien. Es un tanto confuso.
+rule | نفي بدل النقد: No es precisamente barato = es caro. | Denial instead of criticism: No es precisamente barato = es caro.
+rule | condicional وصيغ الرأي: Convendría revisarlo. Yo diría que falta algo. | The conditional and opinion markers: Convendría revisarlo. Yo diría que falta algo.
+rule | que digamos بعد النفي: No es muy puntual، que digamos. | que digamos after a negative: No es muy puntual, que digamos.
+- un tanto exagerado | مبالغ فيه بعض الشيء | somewhat exaggerated
+- más bien tímido | أقرب إلى الخجل | rather shy
+- hasta cierto punto | إلى حد ما | up to a point
+- dejar que desear | لا يرقى إلى المطلوب | to leave something to be desired
+- por decirlo suavemente | بتعبير لطيف | to put it mildly
+> El informe deja bastante que desear, por decirlo suavemente. | التقرير دون المستوى، بتعبير لطيف. | The report leaves a lot to be desired, to put it mildly.
+> No fue un debate muy tranquilo, que digamos. | لم يكن نقاشًا هادئًا جدًا، إن صح القول. | It wasn't exactly a calm debate.
+? «No es precisamente un genio» quiere decir que ___. | no es muy listo / es un genio / es muy preciso | نفي يخفّف النقد. | A denial that softens criticism.
+? El discurso fue ___ largo: se durmieron dos ministros. | un tanto / un tanta / tanto | تخفيف ساخر: un tanto. | An ironic understatement: un tanto.
+? No canta muy bien, ___ digamos. | que / como / lo que | العبارة: que digamos. | The phrase: que digamos.
+? La organización dejó mucho que ___: nadie sabía adónde ir. | desear / querer / pedir | العبارة: dejar que desear. | The phrase: dejar que desear.
+? En una reseña educada: «Quizá ___ acortar el segundo capítulo». | convendría / conviniera a / convino | اقتراح لطيف: convendría. | A gentle suggestion: convendría.
+? Tienes razón hasta cierto ___, pero no del todo. | punto / lugar / lado | إلى حد ما: hasta cierto punto. | Up to a point: hasta cierto punto.
+# Subir el volumen | نرفع الصوت | Turning up the volume
+rule | de lo más + صفة: una sesión de lo más tensa = muy tensa. | de lo más + adjective: una sesión de lo más tensa = muy tensa.
+rule | لنفي قوي: ni mucho menos، en absoluto، ni por asomo. | For strong denial: ni mucho menos, en absoluto, ni por asomo.
+rule | vaya si + فعل = بالتأكيد: ¿Que si protestaron? ¡Vaya si protestaron! | vaya si + verb = did they ever: ¿Que si protestaron? ¡Vaya si protestaron!
+rule | لا نقول muy مع imprescindible، أو enorme. نقول: absolutamente imprescindible. | Don't use muy with imprescindible or enorme. Say: absolutamente imprescindible.
+- de lo más interesante | في غاية التشويق | most interesting
+- ni mucho menos | إطلاقًا، ليس كذلك أبدًا | far from it
+- ni por asomo | ولا بأي شكل | not by a long shot
+- a más no poder | إلى أقصى حد | as much as can be
+- sumamente delicado | دقيق للغاية | extremely delicate
+> No está todo perdido, ni mucho menos. | لم يضع كل شيء، بل بعيدًا عن ذلك. | All is not lost, far from it.
+> Llovía a más no poder y, aun así, la plaza estaba de lo más animada. | كان المطر في أشده، ومع ذلك كانت الساحة في غاية الحيوية. | It was pouring, and even so the square was as lively as could be.
+? Fue una entrevista de lo ___ incómoda. | más / muy / mucho | العبارة: de lo más + صفة. | The phrase: de lo más + adjective.
+? ¿Rendirnos? ¡Ni mucho ___! | menos / más / poco | نفي قوي: ni mucho menos. | Strong denial: ni mucho menos.
+? ¿Que si trabajó? ¡Vaya ___ trabajó! | si / que / cómo de | تأكيد قوي: vaya si. | Strong confirmation: vaya si.
+? Tu presencia es ___ imprescindible. | absolutamente / muy / bastante | صفة قصوى لا تقبل muy. | An extreme adjective doesn't take muy.
+? Gritaban a más no ___. | poder / parar / hacer | العبارة: a más no poder. | The phrase: a más no poder.
+? ¿Le molesta la ventana abierta? – En ___, déjela así. | absoluto / total / seguro | en absoluto = لا، أبدًا. | en absoluto = not at all.
+
+@lesson G2 | Pasivas e impersonales | المبني للمجهول وإخفاء الفاعل | Passives and impersonals
+intro | من فعل ذلك؟ أحيانًا لا نعرف، وأحيانًا لا نريد أن نقول. للإسبانية أربع طرق لإخفاء الفاعل. | Who did it? Sometimes we don't know, sometimes we'd rather not say. Spanish has four ways of hiding the doer.
+sum | se aprobaron las leyes. se detuvo a los culpables. fue elegida por… dicen que. uno se acostumbra. | se aprobaron las leyes. se detuvo a los culpables. fue elegida por… dicen que. uno se acostumbra.
+# ¿Se detuvo o se detuvieron? | se مفرد أم جمع؟ | Singular or plural after se?
+rule | مع الأشياء يتبع الفعل العدد: Se aprobaron tres leyes. | With things the verb agrees: Se aprobaron tres leyes.
+rule | مع أشخاص معيّنين و a يبقى مفردًا: Se detuvo a los culpables. | With specific people and a, it stays singular: Se detuvo a los culpables.
+rule | مع فعل بحرف جر: مفرد أيضًا. Se habló de los presupuestos. | With a verb + preposition, singular too: Se habló de los presupuestos.
+- Se buscan voluntarios. | مطلوب متطوعون. | Volunteers wanted.
+- Se invitó a los vecinos. | دُعي السكان. | The neighbours were invited.
+- Se trata de dos casos distintos. | الأمر يتعلق بحالتين مختلفتين. | These are two different cases.
+- Se vive bien aquí. | العيش هنا طيب. | Life is good here.
+> Se escuchó a todas las partes, pero no se tomaron decisiones. | استُمع إلى جميع الأطراف، لكن لم تُتخذ قرارات. | All sides were heard, but no decisions were taken.
+> Se cuenta con los jóvenes para la foto, no para el presupuesto. | يُعتمد على الشباب للصورة لا للميزانية. | Young people are counted on for the photo, not for the budget.
+? Ayer se ___ tres enmiendas en el pleno. | aprobaron / aprobó / aprobaron a | الأشياء جمع: aprobaron. | Plural things: aprobaron.
+? Se ___ a los diputados ausentes. | multó / multaron / multados | مع a + أشخاص: مفرد. | With a + people: singular.
+? Se ___ de soluciones, pero nadie dio cifras. | habló / hablaron / hablado | hablar de: مفرد دائمًا. | hablar de: always singular.
+? No se ___ de promesas, sino de hechos. | trata / tratan / tratamos | tratarse de مفرد دائمًا. | tratarse de is always singular.
+? Se ___ intérpretes de árabe para el congreso. | necesitan / necesiten / necesitar | غير معيّنين، بلا a: جمع. | Not specific, no a: plural.
+? Se ___ a la nueva alcaldesa con aplausos. | recibió / recibieron / fue recibida | se + مفرد + a + شخص. | se + singular + a + person.
+# Otras maneras de no decir quién | طرق أخرى لإخفاء الفاعل | Other ways of not saying who
+rule | ser + participio في الأخبار، والـ participio يتبع الاسم: La ley fue aprobada. | ser + participle in news style, and it agrees: La ley fue aprobada.
+rule | الشخص الثالث الجمع: Me han robado la cartera. | Third person plural: Me han robado la cartera.
+rule | uno / una مع أفعال فيها se: Uno se acostumbra a todo. | uno / una with reflexive verbs: Uno se acostumbra a todo.
+rule | لا نبني المجهول من المفعول غير المباشر: لا «fui dado» بل me dieron. | An indirect object can't become the subject: not «fui dado», but me dieron.
+- Llaman a la puerta. | هناك من يطرق الباب. | Someone's at the door.
+- Uno nunca sabe. | لا يدري المرء أبدًا. | You never know.
+- La obra fue premiada. | نال العمل جائزة. | The work won a prize.
+- Me dieron las gracias. | شُكرتُ على ذلك. | I was thanked.
+> Una se cansa de repetir lo mismo y de que nadie conteste. | يتعب المرء من تكرار الكلام نفسه ومن ألا يجيب أحد. | One gets tired of repeating the same thing and getting no answer.
+> El acuerdo fue firmado en Lima por los doce países. | وقّعت الدول الاثنتا عشرة الاتفاق في ليما. | The agreement was signed in Lima by the twelve countries.
+? Las nuevas normas ___ publicadas ayer por el ministerio. | fueron / estuvieron / fue | مجهول بفاعل: ser، والجمع: fueron. | Passive with an agent: ser, plural: fueron.
+? La decisión fue muy ___ por la prensa. | criticada / criticado / criticando | participio يتبع decisión: criticada. | The participle agrees with decisión: criticada.
+? «A mí ___ dos entradas para el debate.» | me dieron / fui dado / fueron dado | المفعول غير المباشر لا يصير فاعلًا. | An indirect object can't become the subject.
+? A todo ___ acostumbra uno. | se / le / lo | uno se acostumbra: الفعل انعكاسي. | uno se acostumbra: reflexive verb.
+? ___ a la puerta; ¿puedes abrir tú? | Llaman / Llamamos / Es llamado | فاعل مجهول: جمع الغائب. | Unknown doer: third person plural.
+? El puente fue inaugurado ___ la ministra en persona. | por / de / para | فاعل المجهول مع por. | The agent takes por.
+
+@lesson R1 | El puente a medias | الجسر النصف | Half a bridge
+intro | خطاب متخيَّل لرئيس بلدية يفتتح جسرًا لم يكتمل. نقرأ بابتسامة ونبحث عن الحيل. | An invented speech: a mayor opens an unfinished bridge. We read with a smile and look for the tricks.
+sum | كشفنا حيل الخطاب: التلطيف، والفاعل المخفي، والكلمة الكبيرة مكان الجواب. | We uncovered the tricks: euphemism, the hidden doer, the grand word in place of an answer.
+# Discurso del alcalde de Villaquieta | خطاب رئيس بلدية بيّاكييتا | The mayor of Villaquieta's speech
+rule | اسأل عند كل سطر: ما الذي لا يقوله رئيس البلدية؟ | At every line ask: what is the mayor not saying?
+- inaugurar | يفتتح | to open, to inaugurate
+- la orilla | الضفة | the bank (of a river)
+- un imprevisto | أمر طارئ | an unforeseen event
+- una mirada corta | نظرة ضيقة | a short-sighted view
+> Queridos vecinos: hoy no inauguramos un puente; inauguramos una ilusión. | أيها الجيران الأعزاء: لا نفتتح اليوم جسرًا بل نفتتح حلمًا. | Dear neighbours: today we are not opening a bridge; we are opening a dream.
+> Hay quien dirá que no llega a la otra orilla. Es una mirada un tanto corta. | سيقول بعضهم إنه لا يصل إلى الضفة الأخرى. إنها نظرة ضيقة بعض الشيء. | Some will say it doesn't reach the other bank. A somewhat short-sighted view.
+> Un puente terminado une dos orillas; uno a medias nos une a todos en la espera. | الجسر المكتمل يصل ضفتين، والجسر الناقص يجمعنا كلنا في الانتظار. | A finished bridge joins two banks; an unfinished one joins us all in waiting.
+> Se han producido ciertos imprevistos y se han gastado ciertos fondos. | حدثت بعض الأمور الطارئة، وأُنفقت بعض الأموال. | Certain unforeseen events have occurred, and certain funds have been spent.
+> ¿Que cuándo estará acabado? Me alegra mucho que me hagan esa pregunta. | متى سينتهي؟ يسعدني كثيرًا أن تطرحوا عليّ هذا السؤال. | When will it be finished? I'm very glad you asked me that.
+> Y ahora, si son tan amables, volvamos todos a casa… por el camino largo. | والآن، إن تفضّلتم، فلنعد جميعًا إلى بيوتنا... من الطريق الطويل. | And now, if you'd be so kind, let's all go home… the long way round.
+? El puente ___. | está sin terminar / une ya las dos orillas / se ha hundido | لا يصل إلى الضفة الأخرى. | It doesn't reach the other bank.
+? El alcalde llama «ilusión» al puente para ___. | tapar un fracaso / agradecer un regalo / describir un sueño real | كلمة كبيرة مكان واقع محرج. | A grand word covers an awkward fact.
+? «Se han gastado ciertos fondos» no dice ___. | quién los gastó / que hubo gastos / que ya no están | المجهول يخفي الفاعل. | The passive hides the doer.
+? Ante la pregunta de la fecha, el alcalde ___. | no contesta / da un plazo / pide disculpas | «يسعدني السؤال» ثم لا جواب. | “Glad you asked”, then no answer.
+? «Una mirada un tanto corta» es una crítica ___. | atenuada / brutal / cariñosa | un tanto يخفّف النقد. | un tanto softens the criticism.
+? «Por el camino largo» recuerda que ___. | el puente no sirve / hace buen tiempo / el alcalde camina mucho | لا جسر، إذن الطريق الطويل. | No bridge, so the long way round.
+# Trucos del oficio | حيل المهنة | Tricks of the trade
+rule | no X، sino Y / X; Y: يستبدل الواقع بفكرة أجمل. | Not X but Y: it swaps reality for a prettier idea.
+rule | hay quien + فعل مفرد: Hay quien dirá que… نذكر الخصم دون اسمه. | hay quien + singular verb: Hay quien dirá que… It mentions an opponent without naming them.
+- hay quien dice | هناك من يقول | some people say
+- a medias | غير مكتمل، نصفًا | half-done, by halves
+- si son tan amables | إن تفضّلتم | if you'd be so kind
+- hacerse el sueco | يتظاهر بأنه لم يفهم | to play dumb
+> Hay quien confunde un aplauso con un permiso. | هناك من يخلط بين التصفيق والإذن. | Some people mistake applause for permission.
+> No me gustan las verdades a medias: o todo o nada. | لا أحب أنصاف الحقائق: إما كلها وإما لا شيء. | I don't like half-truths: all or nothing.
+? Hay ___ no perdona una promesa rota. | quien / quienes / cual | الفعل perdona مفرد: hay quien. | perdona is singular: hay quien.
+? Dejó la obra a ___ y se marchó. | medias / medios / mitades | غير مكتملة: a medias. | Unfinished: a medias.
+? Le recordé la deuda y se hizo el ___. | sueco / suizo / turista | العبارة: hacerse el sueco. | The phrase: hacerse el sueco.
+? Pasen por aquí, si son tan ___. | amables / amable / amablemente | تتبع ustedes: amables. | It agrees with ustedes: amables.
+? No es una derrota, ___ una lección. | sino / pero / si no | تصحيح بعد النفي: sino. | A correction after a denial: sino.
+
+@lesson Q1 | Repaso: unidad 67 | مراجعة الوحدة 67 | Review: unit 67
+intro | مراجعة كلمات السياسة، وتحليل الخطاب، والتخفيف والتشديد، والمجهول. | Review of political words, speech analysis, softening and intensifying, and passives.
+sum | راجعنا الوحدة 67. التالي: الفلسفة والحياة، وترتيب الكلمات في الجملة. | Unit 67 reviewed. Next: philosophy and life, and word order.
+words
+# Poder y palabras | السلطة والكلمات | Power and words
+rule | Se detuvo a los culpables، مفرد مع a. لكن: Se aprobaron las leyes. | Se detuvo a los culpables, singular with a. But: Se aprobaron las leyes.
+- tener la sartén por el mango | يمسك بزمام الأمور | to have the upper hand
+- dar la cara | يواجه ويتحمل المسؤولية | to face the music
+- lavar la imagen | يلمّع الصورة | to polish one's image
+- tomar la palabra | يأخذ الكلمة | to take the floor
+> Quien tiene la sartén por el mango rara vez pide permiso. | من يمسك بزمام الأمور قلّما يستأذن. | Those who have the upper hand rarely ask permission.
+> En vez de dar la cara, envió a su portavoz. | بدل أن يواجه الموقف أرسل الناطق باسمه. | Instead of facing the music, he sent his spokesman.
+? Diez diputados se ___: no votaron ni a favor ni en contra. | abstuvieron / dimitieron / doblegaron | لا مع ولا ضد: abstenerse. | Neither for nor against: abstenerse.
+? Un gobierno democrático debe ___ cuentas. | rendir / rendirse / recordar | العبارة: rendir cuentas. | The phrase: rendir cuentas.
+? Se ___ a los responsables del fraude. | identificó / identificaron / identificados | مع a + أشخاص: مفرد. | With a + people: singular.
+? No es muy valiente, que ___. | digamos / decimos / diríamos | العبارة: que digamos. | The phrase: que digamos.
+? ¿Aburrida, la sesión? Al contrario: fue de lo ___ divertida. | más / muy / tan | العبارة: de lo más. | The phrase: de lo más.
+? El ministro no dimitió por voluntad propia: fue ___. | destituido / abstenido / acatado | عُزل: fue destituido. | He was removed: fue destituido.
+? En lugar de contestar, echó balones ___. | fuera / dentro / lejos | العبارة: echar balones fuera. | The phrase: echar balones fuera.
+? Este parque fue diseñado ___ una arquitecta chilena, autora también del puente. | por / para / de | فاعل المجهول مع por. | The agent takes por.

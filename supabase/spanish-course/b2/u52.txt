@@ -1,0 +1,211 @@
+@unit 52 | الندم والاختيارات | Regrets and choices
+
+@words W1 | القرارات والمصير | Decisions and fate
+la encrucijada | مفترق الطرق | crossroads | Me encuentro en una encrucijada. | أنا في مفترق طرق. | I'm at a crossroads. | 🔀
+la casualidad | الصدفة | coincidence, chance | Fue la casualidad la que nos reunió. | الصدفة هي التي جمعتنا. | It was chance that brought us together. | 🎲
+el rumbo | الوجهة، المسار | course, direction | Mi vida cambió de rumbo aquel verano. | تغيّر مسار حياتي في ذلك الصيف. | My life changed course that summer. | 🧭
+la corazonada | الإحساس الداخلي | hunch, gut feeling | Tuve una corazonada y acerté. | راودني إحساس داخلي وأصبت. | I had a hunch and I was right. | 💓
+la alternativa | البديل | alternative | No nos queda otra alternativa. | لم يبقَ لنا بديل آخر. | We have no other alternative. | 🚪
+vacilar | يتردد | to hesitate | Contestó que sí sin vacilar. | أجاب بنعم من دون أن يتردد. | He said yes without hesitating. | 😶
+optar por | يختار (بين بدائل) | to opt for | Voy a optar por la solución más sencilla. | سأختار الحل الأبسط. | I'm going to opt for the simplest solution. | ✅
+descartar | يستبعد | to rule out | No podemos descartar ninguna opción. | لا يمكننا استبعاد أي خيار. | We can't rule out any option. | 🗑️
+echarse atrás | يتراجع عن قراره | to back out | Ya es tarde para echarse atrás. | فات وقت التراجع. | It's too late to back out. | 🔙
+dar el paso | يُقدِم على الخطوة | to take the plunge | Por fin se atrevió a dar el paso. | تجرّأ أخيرًا على الإقدام على الخطوة. | He finally dared to take the plunge. | 👣
+impulsivo | متهوّر، متسرّع | impulsive | Soy demasiado impulsivo cuando compro. | أنا متسرّع جدًا حين أشتري. | I'm too impulsive when I shop. | ⚡
+decisivo | حاسم | decisive | Fue un momento decisivo para mí. | كانت لحظة حاسمة بالنسبة إليّ. | It was a decisive moment for me. | 🏁
+* {Vaciló} un segundo y luego firmó. | تردد ثانية ثم وقّع. | He hesitated for a second, then signed.
+* Al final {optaron} por quedarse en el pueblo. | في النهاية اختاروا البقاء في القرية. | In the end they opted to stay in the village.
+* La policía {descarta} que sea un accidente. | تستبعد الشرطة أن يكون حادثًا. | The police rule out an accident.
+* Prometió ayudarme y luego se {echó} atrás. | وعد بمساعدتي ثم تراجع. | He promised to help me and then backed out.
+* Fue una compra {impulsiva}, lo reconozco. | كان شراءً متسرّعًا، أعترف بذلك. | It was an impulsive purchase, I admit.
+* Nos conocimos por pura {casualidad}. | تعارفنا بمحض الصدفة. | We met by sheer coincidence.
+
+@lesson S1 | Hablar de lo que no fue | الكلام عمّا لم يحدث | Talking about what never was
+intro | نعبّر عن الندم: كان عليّ أن أفعل، كان يمكنك أن تخبرني. ثم نواسي من يندم ونساعده على طيّ الصفحة. | Expressing regret: I should have, you could have told me. Then comforting someone and helping them move on.
+sum | Debería haber llamado. / ¡Podrías haberme avisado! / Lo hecho, hecho está. / La próxima vez saldrá mejor. | Debería haber llamado. / ¡Podrías haberme avisado! / Lo hecho, hecho está. / La próxima vez saldrá mejor.
+# Debería haberlo hecho | كان عليّ أن أفعل | I should have done it
+rule | ندم على ما لم نفعله: debería / tendría que + haber + participio: Debería haber llamado. | Regret for what we didn't do: debería / tendría que + haber + participio: Debería haber llamado.
+rule | عتاب لطيف: podrías + haber + participio: ¡Podrías haberme avisado! | A mild reproach: podrías + haber + participio: ¡Podrías haberme avisado!
+rule | الضمير يلتصق بـ haber: haberlo، haberte، haberme. | The pronoun is attached to haber: haberlo, haberte, haberme.
+- Debería haber esperado. | كان عليّ أن أنتظر. | I should have waited.
+- No debí decirlo. | ما كان يجب أن أقول ذلك. | I shouldn't have said it.
+- Podrías haber preguntado. | كان بإمكانك أن تسأل. | You could have asked.
+- ¿Por qué no lo habré hecho? | تُرى لماذا لم أفعل؟ | I wonder why I didn't do it.
+> Tendría que haberte escuchado: tenías razón. | كان عليّ أن أستمع إليك: كنت على حق. | I should have listened to you: you were right.
+> Deberíamos haber reservado mesa. Está lleno. | كان علينا أن نحجز طاولة. المكان ممتلئ. | We should have booked a table. It's full.
+? Debería ___ llamado antes. Ahora ya es tarde. | haber / he / había | debería + haber + participio. | debería + haber + participio.
+? Perdimos el tren: tendríamos que ___ salido antes. | haber / tener / ser | tener que + haber + participio. | tener que + haber + participio.
+? ¡Podrías ___ avisado! Te esperé una hora. | haberme / me haber / habiéndome | الضمير ملتصق بالمصدر: haberme. | The pronoun is attached to the infinitive: haberme.
+? No ___ haberle gritado: ahora está triste. | debí / deber / debido | فعل مصرّف قبل haber: no debí haberle gritado. | A conjugated verb before haber: no debí haberle gritado.
+? Debería haberte ___ la verdad desde el principio. | dicho / decir / diciendo | haber + participio: dicho. | haber + participio: dicho.
+? Tu hermano lloraba: ___ haberlo consolado, y no hiciste nada. | deberías / deberás / debas | لوم على الماضي: deberías haber… | A reproach about the past: deberías haber…
+# Consolar y pasar página | المواساة وطيّ الصفحة | Comforting and moving on
+rule | مَثَل مشهور: Lo hecho، hecho está = ما فات مات. | A well-known saying: Lo hecho, hecho está = what's done is done.
+rule | نواسي بالأمر المنفي: No le des más vueltas. No te eches la culpa. | Comfort with negative commands: No le des más vueltas. No te eches la culpa.
+rule | De nada sirve + مصدر = لا فائدة من: De nada sirve llorar ahora. | De nada sirve + infinitive = it's no use …ing: De nada sirve llorar ahora.
+- no le des más vueltas | لا تفكر في الأمر أكثر | stop turning it over in your mind
+- ya no tiene remedio | لم يعد هناك حل | it can't be helped now
+- de nada sirve | لا فائدة من | it's no use
+- echarse la culpa | يلوم نفسه | to blame oneself
+- la próxima vez | في المرة القادمة | next time
+> No te castigues tanto: hiciste lo que pudiste. | لا تقسُ على نفسك هكذا: فعلت ما استطعت. | Don't be so hard on yourself: you did what you could.
+> De nada sirve discutir ahora; pensemos en mañana. | لا فائدة من الجدال الآن، لنفكر في الغد. | It's no use arguing now; let's think about tomorrow.
+? Olvídalo ya: lo hecho, hecho ___. | está / es / fue | المَثَل: Lo hecho, hecho está. | The saying: Lo hecho, hecho está.
+? No le des más ___: ya pasó. | vueltas / giros / pasos | العبارة: dar vueltas a algo. | The phrase: dar vueltas a algo.
+? De nada sirve ___ ahora. | lamentarse / lamentándose / lamenta | de nada sirve + مصدر. | de nada sirve + infinitive.
+? Ya no tiene ___: el plazo terminó ayer. | remedio / cura / receta | العبارة: no tener remedio. | The phrase: no tener remedio.
+? Tranquila, la próxima ___ saldrá mejor. | vez / hora / época | العبارة: la próxima vez. | The phrase: la próxima vez.
+? No te ___ la culpa: nadie podía saberlo. | eches / echas / echa | أمر منفي مع tú: no te eches. | A negative command with tú: no te eches.
+
+@words W2 | الندم والفرص الجديدة | Regret and second chances
+arrepentirse | يندم | to regret | No vale la pena arrepentirse ahora. | لا يستحق الأمر أن نندم الآن. | It isn't worth regretting it now. | 😔
+lamentar | يأسف على | to be sorry about, to lament | Es inútil lamentar el pasado. | لا فائدة من الأسف على الماضي. | It's useless to lament the past. | 🥀
+la amargura | المرارة | bitterness | Recuerda aquellos años con amargura. | يتذكر تلك السنوات بمرارة. | He remembers those years with bitterness. | 🍋
+la segunda oportunidad | الفرصة الثانية | second chance | Todos merecemos una segunda oportunidad. | كلنا نستحق فرصة ثانية. | We all deserve a second chance. | 🌱
+el reproche | العتاب، اللوم | reproach | Me lo dijo sin ningún reproche. | قال لي ذلك من دون أي عتاب. | He told me without any reproach. | 👉
+la culpa | الذنب | fault, guilt | La culpa no fue tuya. | لم يكن الذنب ذنبك. | It wasn't your fault. | 🎒
+enmendar | يصلح (خطأ) | to put right | Aún puedes enmendar tu error. | ما زال بإمكانك أن تصلح خطأك. | You can still put your mistake right. | 🩹
+desperdiciar | يضيّع، يهدر | to waste | Sería una pena desperdiciar tanto talento. | من المؤسف إهدار كل هذه الموهبة. | It would be a shame to waste so much talent. | 🚰
+pasar página | يطوي الصفحة | to move on | Ya es hora de pasar página. | حان وقت طيّ الصفحة. | It's time to move on. | 📖
+recapacitar | يعيد التفكير بتعقّل | to think again, to reconsider | Dale tiempo para recapacitar. | امنحه وقتًا ليعيد التفكير. | Give him time to think again. | 🧠
+irreversible | لا رجعة فيه | irreversible | El daño no es irreversible. | الضرر ليس نهائيًا. | The damage isn't irreversible. | ⛔
+en vano | عبثًا | in vain | Lo esperé en vano toda la tarde. | انتظرته عبثًا طوال المساء. | I waited for him in vain all afternoon. | 🌫️
+* Nunca me he {arrepentido} de aquel viaje. | لم أندم قط على تلك الرحلة. | I have never regretted that trip.
+* {Lamento} mucho lo que dije ayer. | آسف كثيرًا على ما قلته أمس. | I'm very sorry about what I said yesterday.
+* No {desperdicies} esta ocasión, Samir. | لا تضيّع هذه الفرصة يا سمير. | Don't waste this chance, Samir.
+* Pidió perdón y {enmendó} su error. | اعتذر وأصلح خطأه. | He apologised and put his mistake right.
+* Estoy harta de tus {reproches}. | سئمت من لومك. | I'm fed up with your reproaches.
+* Había cierta {amargura} en su voz. | كان في صوته شيء من المرارة. | There was a certain bitterness in his voice.
+
+@lesson G1 | Haya hecho, hubiera hecho | أن يكون قد فعل، لو كان قد فعل | Compound past subjuntivo
+intro | subjuntivo له ماضيان مركّبان: haya venido لما حدث قبل الآن، وhubiera venido لما كان قبل لحظة ماضية أو لما لم يحدث. | The subjuntivo has two compound pasts: haya venido for what happened before now, hubiera venido for what came before a past moment or never happened.
+sum | Me alegro de que hayas venido. Me extrañó que no hubiera llamado. Ojalá hubiera estudiado más. | Me alegro de que hayas venido. Me extrañó que no hubiera llamado. Ojalá hubiera estudiado más.
+# Que haya venido | أن يكون قد أتى | That he has come
+rule | haya، hayas، haya، hayamos، hayáis، hayan + participio. | haya, hayas, haya, hayamos, hayáis, hayan + participio.
+rule | الشعور الآن والحدث قبله: Me alegro de que hayas venido. | The feeling is now, the event came before: Me alegro de que hayas venido.
+rule | الحدث الآن أو لاحقًا: presente de subjuntivo: Me alegro de que vengas. | An event now or later: presente de subjuntivo: Me alegro de que vengas.
+rule | ومع المستقبل: Cuando hayas terminado، avísame. | Also for the future: Cuando hayas terminado, avísame.
+- que yo haya visto | أن أكون قد رأيت | that I have seen
+- que hayamos perdido | أن نكون قد خسرنا | that we have lost
+- que se hayan ido | أن يكونوا قد ذهبوا | that they have left
+- que lo hayas dicho | أن تكون قد قلته | that you have said it
+> Es una pena que no hayáis probado el postre. | من المؤسف أنكم لم تذوقوا الحلوى. | It's a shame you haven't tried the dessert.
+> No creo que se haya echado atrás. | لا أظن أنه تراجع. | I don't think he has backed out.
+? Me alegro de que ___ venido, Omar. ¡Qué sorpresa! | hayas / has / habrás | شعور + que + subjuntivo، والحدث انتهى. | A feeling + que + subjuntivo, and the event is over.
+? Espero que no os ___ aburrido en la fiesta. | hayáis / habéis / hayan | مع vosotros: hayáis. | With vosotros: hayáis.
+? Cuando ___ terminado el examen, levanta la mano. | hayas / habrás / has | cuando + مستقبل: subjuntivo. | cuando + a future action: subjuntivo.
+? No creo que mis padres ___ salido todavía. | hayan / han / haya | no creo que + hayan، مع mis padres. | no creo que + hayan, with mis padres.
+? Dudo que Omar ___ mañana a tiempo. | llegue / haya llegado / llegará | غدًا، لم يحدث بعد: llegue. | Tomorrow, not yet happened: llegue.
+? Busco a alguien que ___ vivido en Chile. | haya / ha / habría | شخص غير معروف: subjuntivo. | An unknown person: subjuntivo.
+# Que hubiera venido | لو كان قد أتى | That he had come
+rule | hubiera، hubieras، hubiera، hubiéramos، hubierais، hubieran + participio. | hubiera, hubieras, hubiera, hubiéramos, hubierais, hubieran + participio.
+rule | hubiese hecho = hubiera hecho، المعنى واحد. | hubiese hecho = hubiera hecho, same meaning.
+rule | حدث قبل شعور في الماضي: Me extrañó que no hubiera llamado. | An event before a past feeling: Me extrañó que no hubiera llamado.
+rule | أمنية عن ماضٍ لا يتغيّر: Ojalá hubiera estudiado más. | A wish about a past we can't change: Ojalá hubiera estudiado más.
+- Ojalá lo hubiera sabido | ليتني كنت أعرف | I wish I had known
+- Ojalá no hubiera ido | ليتني لم أذهب | I wish I hadn't gone
+- como si no hubiera pasado nada | كأن شيئًا لم يحدث | as if nothing had happened
+- sin que lo hubiéramos pedido | من دون أن نكون طلبنا ذلك | without our having asked for it
+> Ojalá me hubieras contado la verdad aquel día. | ليتك أخبرتني بالحقيقة في ذلك اليوم. | I wish you had told me the truth that day.
+> Me saludó como si no hubiera pasado nada. | سلّم عليّ كأن شيئًا لم يحدث. | He greeted me as if nothing had happened.
+? ¡He suspendido! Ojalá ___ estudiado más. | hubiera / haya / habría | ندم على ماضٍ لا يتغيّر: hubiera. | Regret about an unchangeable past: hubiera.
+? Me extrañó que Ana no ___ llegado aún. | hubiera / había / habría | شعور في الماضي + que: hubiera. | A past feeling + que: hubiera.
+? Era raro que nadie lo ___ visto. | hubiera / había / habrá | رأي في الماضي + que: hubiera. | A past judgement + que: hubiera.
+? Ojalá no te lo ___ dicho: ahora estás triste. | hubiera / había / habría | ojalá + hubiera للندم. | ojalá + hubiera for regret.
+? «Hubiera dicho» significa lo mismo que «___ dicho». | hubiese / habré / haya | الشكلان متساويان: hubiera، hubiese. | The two forms are equal: hubiera, hubiese.
+? Chicos, me dolió que no me ___ invitado. | hubierais / habíais / habríais | مع vosotros: hubierais. | With vosotros: hubierais.
+
+@lesson G2 | Si hubiera sabido… | لو كنت أعرف... | If I had known…
+intro | نتخيّل ماضيًا آخر: لو عرفت لما وقّعت. وأحيانًا تصل النتيجة إلى اليوم: لو درست الطب لكنت الآن طبيبة. | Imagining a different past: if I had known, I wouldn't have signed. Sometimes the result reaches today: I'd be a doctor now.
+sum | Si hubiera sabido, no habría firmado. Si hubiera estudiado Medicina, ahora sería médica. لا habría بعد si. | Si hubiera sabido, no habría firmado. Si hubiera estudiado Medicina, ahora sería médica. Never habría after si.
+# Otro pasado | ماضٍ آخر | A different past
+rule | الشرط: si + hubiera + participio. النتيجة: habría + participio. | The condition: si + hubiera + participio. The result: habría + participio.
+rule | Si hubiera sabido la verdad، no habría firmado = لم أعرف، ووقّعت. | Si hubiera sabido la verdad, no habría firmado = I didn't know, and I signed.
+rule | في النتيجة يجوز أيضًا hubiera: no hubiera firmado. لكن لا نقول أبدًا si habría. | The result can also take hubiera: no hubiera firmado. But never say si habría.
+= si + hubiera hecho | الشرط | the condition
+= habría hecho / hubiera hecho | النتيجة | the result
+- si lo hubiera sabido | لو كنت عرفت ذلك | if I had known
+- si no hubiera sido por ti | لولاك | if it hadn't been for you
+- habría sido distinto | لكان الأمر مختلفًا | it would have been different
+> Si hubiéramos tomado un taxi, habríamos llegado a tiempo. | لو أخذنا سيارة أجرة لوصلنا في الوقت. | If we had taken a taxi, we would have arrived on time.
+> Si no hubiera sido por ti, me habría perdido. | لولاك لضعت. | If it hadn't been for you, I'd have got lost.
+? Si ___ sabido la verdad, no habría firmado. | hubiera / habría / habré | بعد si لا يأتي habría: hubiera. | No habría after si: hubiera.
+? Si me hubieras llamado, te ___ ayudado. | habría / habré / haya | النتيجة: habría + participio. | The result: habría + participio.
+? Si no ___ llovido, habríamos comido en el jardín. | hubiera / habría / haya | الشرط: si + hubiera. | The condition: si + hubiera.
+? Si hubiéramos salido antes, no ___ el tren. | habríamos perdido / perderemos / habremos perdido | نتيجة لم تحدث: habríamos perdido. | A result that never came: habríamos perdido.
+? ¿Qué habrías hecho tú si te ___ pasado lo mismo? | hubiera / habría / habrá | si + hubiera، حتى في وسط الجملة. | si + hubiera, even in mid-sentence.
+? «Si lo hubiera visto, te lo diría» significa que ___. | no lo vi / lo vi / quizás lo vea mañana | شرط في الماضي لم يتحقق. | A past condition that wasn't met.
+# Ayer y hoy | الأمس واليوم | Yesterday and today
+rule | شرط في الماضي ونتيجة الآن: Si hubiera estudiado Medicina، ahora sería médica. | A past condition with a result now: Si hubiera estudiado Medicina, ahora sería médica.
+rule | صفة دائمة ونتيجة في الماضي: Si fuera más valiente، ayer habría hablado. | A lasting trait with a past result: Si fuera más valiente, ayer habría hablado.
+rule | الكلمات ahora، hoy، ayer، aquel día تدلّ على الزمن المناسب. | Words like ahora, hoy, ayer, aquel día show which tense fits.
+- ahora sería | لكان الآن | he would now be
+- hoy no estaríamos aquí | لما كنا هنا اليوم | we wouldn't be here today
+- si yo fuera así | لو كنت هكذا | if I were like that
+- ayer habría hablado | لتكلّمت أمس | I would have spoken yesterday
+> Si hubieras ahorrado, ahora tendrías tu propia casa. | لو ادّخرت لكان عندك الآن بيتك الخاص. | If you had saved, you'd now have your own house.
+> Si no fuera tan impulsiva, no habría dicho aquello. | لو لم أكن متسرّعة هكذا لما قلت ذلك. | If I weren't so impulsive, I wouldn't have said that.
+? Si hubiera aceptado aquel trabajo, ahora ___ en Lima. | viviría / viva / habré vivido | النتيجة الآن: viviría. | The result now: viviría.
+? Si hubieras dormido más, ahora no ___ tan cansada. | estarías / estarás / estés | النتيجة الآن: estarías. | The result now: estarías.
+? Si ___ más alto, ayer me habrían elegido para el equipo. | fuera / sea / sería | صفة دائمة: si + fuera. | A lasting trait: si + fuera.
+? Si no hubieras comido tanto, ahora no te ___ el estómago. | dolería / dolerá / duela | النتيجة الآن: dolería. | The result now: dolería.
+? Si supiera nadar, el verano pasado ___ ido con vosotros. | habría / habré / haya | النتيجة في الماضي: habría ido. | The result in the past: habría ido.
+? Si mi abuelo no hubiera emigrado, hoy yo no ___ aquí. | estaría / estaré / esté | النتيجة اليوم: estaría. | The result today: estaría.
+
+@lesson R1 | El tren perdido | القطار الذي فات | The missed train
+intro | قصة امرأة فاتها قطار قبل ثلاثين سنة. هل كان ذلك سوء حظ؟ | A woman missed a train thirty years ago. Was it bad luck?
+sum | رأينا كيف يصير الخطأ بداية جديدة، وتعلّمنا iba a وpor مع المصدر. | We saw how a mistake can become a new start, and learned iba a and por + infinitive.
+# Andén dos | الرصيف رقم اثنين | Platform two
+rule | انتبه إلى ما كانت روسا تريده وما حدث فعلًا. | Notice what Rosa wanted and what really happened.
+- el andén | رصيف القطار | the platform
+- la capital | العاصمة | the capital
+- el librero | بائع الكتب | the bookseller
+- jubilarse | يتقاعد | to retire
+> Hace treinta años, Rosa perdió un tren por comprar una novela en la estación. | قبل ثلاثين سنة فات روسا قطار لأنها كانت تشتري رواية في المحطة. | Thirty years ago, Rosa missed a train because she was buying a novel at the station.
+> Iba a una entrevista en la capital. Cuando llegó, ya habían elegido a otro. | كانت ذاهبة إلى مقابلة في العاصمة. حين وصلت كانوا قد اختاروا غيرها. | She was off to an interview in the capital. By then, they'd chosen someone else.
+> «Lloré al volver», recuerda. «Si hubiera corrido, hoy sería directora». | تتذكر: «بكيت عند عودتي. لو ركضت لكنت اليوم مديرة». | “I cried when I got back,” she recalls. “If I'd run, I'd be a director today.”
+> El librero, que se jubilaba aquel mes, la vio y le ofreció un té. Y las llaves. | رآها بائع الكتب الذي كان سيتقاعد ذلك الشهر، فقدّم لها شايًا. والمفاتيح. | The bookseller, who was retiring that month, saw her and offered her tea. And the keys.
+> Hoy la librería del andén dos es suya, y cada tren le trae lectores. | اليوم مكتبة الرصيف الثاني ملكها، وكل قطار يحمل إليها قرّاء. | Today the bookshop on platform two is hers, and every train brings her readers.
+> ¿Se arrepiente? «Solo de una cosa: de no haber terminado nunca aquella novela». | هل تندم؟ «على شيء واحد فقط: أنني لم أنهِ تلك الرواية قط». | Any regrets? “Only one: never having finished that novel.”
+? Rosa perdió el tren porque se paró a ___. | comprar un libro / tomar un té / hablar con el jefe | في النص: por comprar una novela. | The text: por comprar una novela.
+? Viajaba a la capital para ___. | una entrevista / unas vacaciones / abrir una librería | في النص: Iba a una entrevista. | The text: Iba a una entrevista.
+? Cuando llegó, el puesto ya ___. | era de otra persona / no existía / era suyo | في النص: ya habían elegido a otro. | The text: ya habían elegido a otro.
+? El librero iba a ___ pronto. | jubilarse / casarse / viajar a la capital | في النص: se jubilaba aquel mes. | The text: se jubilaba aquel mes.
+? Hoy Rosa es ___. | dueña de una librería / directora de una empresa / escritora | في النص: la librería es suya. | The text: la librería es suya.
+? Rosa solo se arrepiente de ___. | no haber leído el libro entero / no haber corrido / haber aceptado las llaves | في النص: de no haber terminado aquella novela. | The text: de no haber terminado aquella novela.
+# Planes que se rompen | خطط تتغيّر | Plans that fall apart
+rule | iba a + مصدر = كنت سأفعل (ثم تغيّر شيء): Iba a llamarte، pero… | iba a + infinitive = I was going to (then something changed): Iba a llamarte, pero…
+rule | por + مصدر = السبب: Perdió el tren por comprar una novela. | por + infinitive = the reason: Perdió el tren por comprar una novela.
+- iba a decírtelo | كنت سأقول لك ذلك | I was going to tell you
+- quedarse sin | ينفد منه، يبقى بلا | to run out of
+- es suya | هي ملكها | it's hers
+- la dueña | المالكة | the owner (a woman)
+> Íbamos a mudarnos, pero al final nos quedamos. | كنا سننتقل، لكننا بقينا في النهاية. | We were going to move, but in the end we stayed.
+> Se quedó sin entrada por llegar tarde. | بقي بلا تذكرة لأنه وصل متأخرًا. | He was left without a ticket because he arrived late.
+? Perdió el avión ___ dormir demasiado. | por / para / sin | السبب: por + مصدر. | The reason: por + infinitive.
+? ___ a llamarte, pero me quedé sin batería. | Iba / Fuera / Sería | نية لم تتحقق: iba a + مصدر. | An intention that failed: iba a + infinitive.
+? ¿Te arrepientes ___ no haber ido? | de / a / en | arrepentirse de. | arrepentirse de.
+? Compró tantos libros que se quedó ___ dinero. | sin / con / por | لم يبقَ معه مال: quedarse sin. | No money left: quedarse sin.
+? Mi tío me vendió la tienda: ahora es ___. | mía / mí / mi | ضمير ملكية بلا اسم: mía. | A possessive with no noun: mía.
+
+@lesson Q1 | Repaso: unidad 52 | مراجعة الوحدة 52 | Review: unit 52
+intro | مراجعة كلمات القرار والندم، وhaya وhubiera مع participio، والشرط في الماضي. | Review of decision and regret words, haya and hubiera + participio, and conditions in the past.
+sum | راجعنا الوحدة 52. التالي: القوانين والحقوق، وطرق أخرى للشرط. | Unit 52 reviewed. Next: laws and rights, and other ways to set conditions.
+words
+# Si volviera atrás | لو عدت إلى الوراء | If I went back
+rule | Debería haber esperado. Ojalá hubiera esperado: ندم على ما فات. | Debería haber esperado. Ojalá hubiera esperado: regret about the past.
+rule | si + hubiera، ثم habría (ماضٍ) أو sería (الآن). | si + hubiera, then habría (past) or sería (now).
+- volver atrás | يعود إلى الوراء | to go back
+- por suerte | لحسن الحظ | luckily
+- mejor tarde que nunca | أن تأتي متأخرًا خير من ألا تأتي | better late than never
+- a estas alturas | في هذه المرحلة المتأخرة | at this stage
+> A estas alturas, me alegro de que todo haya cambiado. | الآن، وبعد كل ذلك، أنا سعيدة لأن كل شيء تغيّر. | By now, I'm glad that everything has changed.
+> Si volviera atrás, daría el mismo paso. | لو عدت إلى الوراء لأقدمت على الخطوة نفسها. | If I went back, I'd take the same step.
+? Es una pena que no ___ aprovechado la ocasión, Leo. | hayas / has / habrás | رأي + que + subjuntivo. | A judgement + que + subjuntivo.
+? Si ___ optado por la otra casa, ahora tendríamos jardín. | hubiéramos / habríamos / habremos | si + hubiera، لا habría. | si + hubiera, never habría.
+? Debería ___ pedido perdón enseguida. | haber / he / hubiera | debería + haber + participio. | debería + haber + participio.
+? Ojalá no lo ___ vendido: era de mi padre. | hubiera / habría / había | ندم: ojalá + hubiera. | Regret: ojalá + hubiera.
+? No le des más vueltas: es hora de pasar ___. | página / libro / hoja | العبارة: pasar página. | The phrase: pasar página.
+? Dijo que vendría, pero en el último momento se echó ___. | atrás / encima / delante | تراجع: echarse atrás. | To back out: echarse atrás.
+? Si hubieras mirado el mapa, no nos ___ perdido. | habríamos / habremos / hayamos | النتيجة: habríamos + participio. | The result: habríamos + participio.
+? Lo busqué en ___: nadie sabía nada de él. | vano / vacío / nada | عبثًا: en vano. | In vain: en vano.

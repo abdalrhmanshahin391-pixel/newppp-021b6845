@@ -1,0 +1,205 @@
+@unit 38 | الإعلام والأخبار | Media and news
+
+@words W1 | الصحافة والتلفزيون | Press and television
+el titular | عنوان الخبر | headline | Leí el titular, pero no el artículo. | قرأت العنوان ولم أقرأ المقال. | I read the headline but not the article. | 📰
+la primera plana | الصفحة الأولى | front page | Su foto salió en la primera plana. | ظهرت صورتها على الصفحة الأولى. | Her photo was on the front page. | 🗞️
+el reportaje | التقرير الصحفي | report, feature | Vimos un reportaje sobre el desierto. | شاهدنا تقريرًا عن الصحراء. | We watched a report about the desert. | 🎥
+el presentador | مقدّم البرنامج | presenter | El presentador habla muy deprisa. | يتكلم المقدّم بسرعة كبيرة. | The presenter talks very fast. | 🎙️
+la prensa | الصحافة | the press | La prensa internacional habló del caso. | تحدثت الصحافة العالمية عن القضية. | The international press covered the case. | 🖨️
+la emisora | المحطة الإذاعية | radio station | Trabaja en una emisora pequeña. | تعمل في محطة إذاعية صغيرة. | She works at a small radio station. | 📻
+el informativo | نشرة الأخبار | news programme | Mi padre no se pierde el informativo. | لا تفوت أبي نشرة الأخبار. | My father never misses the news. | 📺
+la audiencia | عدد المشاهدين، الجمهور | audience, ratings | El programa tiene poca audiencia. | للبرنامج جمهور قليل. | The programme has a small audience. | 👥
+emitir | يبثّ | to broadcast | Van a emitir el partido a las nueve. | سيبثون المباراة في التاسعة. | They're going to broadcast the match at nine. | 📡
+informar de | يُخبر عن | to report on | Un periodista debe informar de los hechos. | على الصحفي أن يخبر عن الوقائع. | A journalist must report on the facts. | 📤
+en directo | مباشرة على الهواء | live | El concierto se puede ver en directo. | يمكن مشاهدة الحفل مباشرة. | The concert can be watched live. | 🔴
+de última hora | عاجل | breaking, last-minute | Hay una noticia de última hora. | هناك خبر عاجل. | There's some breaking news. | 🚨
+* {Emiten} la entrevista esta noche. | يبثون المقابلة الليلة. | They're broadcasting the interview tonight.
+* El diario {publicó} la lista completa. | نشرت الصحيفة القائمة كاملة. | The paper published the full list.
+* Escucho las noticias en una {emisora} local. | أستمع إلى الأخبار على محطة محلية. | I listen to the news on a local station.
+* Los {titulares} de hoy son todos malos. | عناوين اليوم كلها سيئة. | Today's headlines are all bad.
+* La {presentadora} se rio en directo. | ضحكت المقدّمة على الهواء مباشرة. | The presenter laughed live on air.
+* El {reportaje} dura casi una hora. | يستمر التقرير نحو ساعة. | The report lasts almost an hour.
+
+@lesson S1 | Comentar una noticia | نعلّق على خبر | Talking about the news
+intro | نخبر صديقًا بخبر ونذكر من أين سمعناه، ثم نتفاعل معه: دهشة أو شك أو موافقة. | We pass on a piece of news and say where we heard it, and then react: surprise, doubt or agreement.
+sum | ¿Te has enterado de…? Según la radio… والرد: ¡Qué fuerte! No me lo creo. No me extraña. | ¿Te has enterado de…? Según la radio… And the answer: ¡Qué fuerte! No me lo creo. No me extraña.
+# ¿Te has enterado? | هل سمعت بالخبر؟ | Have you heard?
+rule | enterarse de = يعلم بخبر: Me enteré de la noticia por Nora. | enterarse de = to find out: Me enteré de la noticia por Nora.
+rule | نذكر المصدر: Según la radio… En el periódico dicen que… | Give the source: Según la radio… En el periódico dicen que…
+- ¿Te has enterado de lo de Omar? | هل سمعت بما حدث مع عمر؟ | Have you heard about Omar?
+- Según la prensa… | بحسب الصحافة... | According to the press…
+- Lo he leído en el periódico. | قرأته في الصحيفة. | I read it in the newspaper.
+- El artículo trata de… | يتناول المقال... | The article is about…
+> Me he enterado por la radio de que mañana no hay trenes. | علمت من الراديو أنه لا قطارات غدًا. | I heard on the radio that there are no trains tomorrow.
+> Según el informativo, va a nevar en el norte. | بحسب النشرة ستثلج في الشمال. | According to the news, it's going to snow in the north.
+? ¿Te has ___ de la noticia? | enterado / enterar / enteras | he + اسم المفعول: enterado. | he + participle: enterado.
+? ___ la radio, mañana hay huelga de autobuses. | Según / Sobre / Desde | نذكر المصدر: según. | To give the source: según.
+? Me enteré ___ la boda por mi hermana. | de / en / a | enterarse de. | enterarse de.
+? No es un secreto: lo he leído ___ el periódico. | en / de / a | نقرأ في الصحيفة: en el periódico. | You read things en el periódico.
+? El reportaje trata ___ un barco perdido. | de / a / en | tratar de = يتناول. | tratar de = to be about.
+? En las noticias ___ que va a llover toda la semana. | dicen / digo / decimos | لا نحدّد من يقول: dicen. | We don't say who: dicen.
+# ¡Qué fuerte! | يا للصدمة! | No way!
+rule | للدهشة: ¡Qué fuerte! No me lo puedo creer. وللشك: No me lo creo. | Surprise: ¡Qué fuerte! No me lo puedo creer. Doubt: No me lo creo.
+rule | عندما لا نستغرب: No me extraña. ونسأل: ¿Qué te parece? | When you're not surprised: No me extraña. To ask: ¿Qué te parece?
+- ¡Qué fuerte! | يا للصدمة! | That's shocking!
+- No me lo puedo creer. | لا أستطيع أن أصدّق. | I can't believe it.
+- No me extraña. | لا أستغرب ذلك. | I'm not surprised.
+- ¿Qué te parece? | ما رأيك؟ | What do you think?
+- Me parece exagerado. | يبدو لي مبالغًا فيه. | I think it's exaggerated.
+> ¿Que Leo sale en la primera plana? ¡No me lo puedo creer! | ليو على الصفحة الأولى؟ لا أستطيع أن أصدّق! | Leo on the front page? I can't believe it!
+> No me extraña que ese programa tenga tanta audiencia. | لا أستغرب أن يكون لذلك البرنامج جمهور كبير. | I'm not surprised that programme has such a big audience.
+? ¿Que Omar vive en Japón? ¡Qué ___! No lo sabía. | fuerte / fuertes / fuertemente | العبارة: ¡Qué fuerte! | The phrase: ¡Qué fuerte!
+? ¿Que han cerrado el cine? No me ___ puedo creer. | lo / la / le | الخبر كله: lo. | The whole piece of news: lo.
+? No me ___ que llegue tarde: siempre hace lo mismo. | extraña / extraño / extrañas | الأمر لا يدهشني: no me extraña. | It doesn't surprise me: no me extraña.
+? Y a ti, ¿qué ___ parece esta noticia? | te / me / nos | a ti تأخذ te. | a ti goes with te.
+? Estoy ___ acuerdo con el periodista. | de / en / a | العبارة: estar de acuerdo. | The phrase: estar de acuerdo.
+? Los titulares de hoy me parecen ___. | exagerados / exagerado / exagerada | titulares مذكر جمع. | titulares is masculine plural.
+
+@words W2 | شبكات التواصل والأخبار الكاذبة | Social media and false news
+la red social | شبكة التواصل الاجتماعي | social network | Usa la red social solo para el trabajo. | يستعمل شبكة التواصل للعمل فقط. | He uses the social network only for work. | 📱
+el seguidor | المتابِع | follower | Ayer perdió más de un seguidor. | خسر أمس أكثر من متابع. | He lost more than one follower yesterday. | 👤
+el bulo | الخبر الكاذب، الإشاعة | hoax, false story | Era un bulo y todos lo creyeron. | كان خبرًا كاذبًا وصدّقه الجميع. | It was a hoax and everyone believed it. | 🎈
+la captura de pantalla | لقطة الشاشة | screenshot | Una captura de pantalla no es una prueba. | لقطة الشاشة ليست دليلًا. | A screenshot isn't proof. | 🖼️
+la encuesta | استطلاع الرأي | survey, poll | Según la encuesta, leemos cada vez menos. | بحسب الاستطلاع نقرأ أقل فأقل. | According to the survey, we read less and less. | 📊
+reenviar | يعيد إرسال رسالة | to forward | No debes reenviar mensajes sin leerlos. | لا يجب أن تعيد إرسال رسائل دون قراءتها. | You shouldn't forward messages without reading them. | 📣
+comprobar | يتحقق من | to check | Hay que comprobar la fecha del artículo. | يجب التحقق من تاريخ المقال. | You have to check the date of the article. | ☑️
+engañar | يخدع | to deceive | Es fácil engañar a la gente con una foto. | من السهل خداع الناس بصورة. | It's easy to deceive people with a photo. | 🎭
+darse de baja | يلغي اشتراكه | to unsubscribe | Es muy fácil darse de baja de esta página. | إلغاء الاشتراك في هذا الموقع سهل جدًا. | It's very easy to unsubscribe from this site. | ⛔
+fiable | موثوق | reliable | Busco una página fiable sobre salud. | أبحث عن موقع موثوق عن الصحة. | I'm looking for a reliable site about health. | 🛡️
+sospechoso | مريب | suspicious | Recibí un mensaje sospechoso del banco. | وصلتني رسالة مريبة من البنك. | I got a suspicious message from the bank. | 🕵️
+ser tendencia | يكون الأكثر تداولًا | to be trending | Nadie sabe por qué puede ser tendencia un vídeo. | لا أحد يعرف لماذا قد يصبح فيديو الأكثر تداولًا. | Nobody knows why a video can be trending. | 🚀
+* Nos {engañaron} con una foto antigua. | خدعونا بصورة قديمة. | They deceived us with an old photo.
+* El vídeo se hizo {viral} en una noche. | انتشر الفيديو في ليلة واحدة. | The video went viral overnight.
+* {Comprueba} la fuente antes de compartir. | تحقق من المصدر قبل المشاركة. | Check the source before sharing.
+* Las redes {sociales} no son un periódico. | شبكات التواصل ليست صحيفة. | Social networks aren't a newspaper.
+* Alguien {difundió} un bulo sobre la escuela. | نشر أحدهم خبرًا كاذبًا عن المدرسة. | Somebody spread a false story about the school.
+* Tiene muchos {seguidores}, pero pocos amigos. | عنده متابعون كثيرون وأصدقاء قليلون. | He has many followers but few friends.
+
+@lesson G1 | Creo que, no creo que | أظن أنّ، لا أظن أن | Creo que, no creo que
+intro | كيف نقول رأينا؟ Creo que + indicativo. وعندما ننفي أو نشك يتغيّر الفعل إلى subjuntivo. | How do we give an opinion? Creo que + indicative. When we deny or doubt, the verb changes to the subjunctive.
+sum | Creo que es verdad. No creo que sea verdad. Estoy seguro de que viene. Dudo que venga. | Creo que es verdad. No creo que sea verdad. Estoy seguro de que viene. Dudo que venga.
+# Creo que es, no creo que sea | رأي بالإثبات والنفي | Yes opinion, no opinion
+rule | creo que، pienso que، me parece que + indicativo: Creo que tiene razón. | creo que, pienso que, me parece que + indicative: Creo que tiene razón.
+rule | عند النفي subjuntivo: No creo que tenga razón. No me parece que sea caro. | In the negative, subjunctive: No creo que tenga razón. No me parece que sea caro.
+- Creo que es falso. | أظن أنه كاذب. | I think it's false.
+- No creo que sea falso. | لا أظن أنه كاذب. | I don't think it's false.
+- Me parece que miente. | يبدو لي أنه يكذب. | I think he's lying.
+- No pienso que haya peligro. | لا أظن أن هناك خطرًا. | I don't think there's any danger.
+> Creo que esta página es fiable, porque cita sus fuentes. | أظن أن هذا الموقع موثوق لأنه يذكر مصادره. | I think this site is reliable because it cites its sources.
+> No creo que la foto sea de este año. | لا أظن أن الصورة من هذا العام. | I don't think the photo is from this year.
+? Creo que la noticia ___ verdadera. | es / sea / ser | creo que + indicativo. | creo que + indicative.
+? No creo que Marta ___ ese bulo. | difunda / difunde / difundir | no creo que + subjuntivo. | no creo que + subjunctive.
+? Me parece que el informativo ___ a las nueve. | empieza / empiece / empezar | me parece que + indicativo. | me parece que + indicative.
+? No pienso que los jóvenes ___ menos que antes. | lean / leen / leer | no pienso que + subjuntivo. | no pienso que + subjunctive.
+? Pienso que vosotros ___ razón. | tenéis / tengáis / tener | pienso que + indicativo. | pienso que + indicative.
+? No me parece que ese vídeo ___ gracioso. | sea / es / ser | no me parece que + subjuntivo. | no me parece que + subjunctive.
+# Seguro o dudoso | متأكد أم شاكّ | Certain or doubtful
+rule | يقين + indicativo: Estoy seguro de que viene. Sé que es así. | Certainty + indicative: Estoy seguro de que viene. Sé que es así.
+rule | شك + subjuntivo: Dudo que venga. No estoy seguro de que venga. | Doubt + subjunctive: Dudo que venga. No estoy seguro de que venga.
+rule | السؤال ¿Crees que…? مع indicativo عادةً: ¿Crees que es verdad? | The question ¿Crees que…? usually takes the indicative: ¿Crees que es verdad?
+- Estoy segura de que es un bulo. | أنا متأكدة أنه خبر كاذب. | I'm sure it's a hoax.
+- Dudo que sea una fuente fiable. | أشك في أنه مصدر موثوق. | I doubt it's a reliable source.
+- No estoy seguro de que funcione. | لست متأكدًا أنه يعمل. | I'm not sure it works.
+- ¿Crees que nos engañan? | أتظن أنهم يخدعوننا؟ | Do you think they're deceiving us?
+> Dudo que el presentador conozca toda la historia. | أشك في أن المقدّم يعرف القصة كلها. | I doubt the presenter knows the whole story.
+> Estamos seguros de que alguien va a llamar. | نحن متأكدون أن أحدًا سيتصل. | We're sure somebody will call.
+? Dudo que esa encuesta ___ seria. | sea / es / ser | dudo que + subjuntivo. | dudo que + subjunctive.
+? Estoy seguro de que Nora ___ la verdad. | dice / diga / decir | يقين: indicativo. | Certainty: indicative.
+? No estoy segura de que el museo ___ los lunes. | abra / abre / abrir | غير متأكدة: subjuntivo. | Not certain: subjunctive.
+? Sé que mis vecinos ___ árabe: los oigo hablar. | saben / sepan / saber | معرفة أكيدة: indicativo. | Certain knowledge: indicative.
+? Dudo mucho que nosotros ___ a tiempo. | lleguemos / llegamos / llegar | dudo que + subjuntivo. | dudo que + subjunctive.
+? El mensaje es sospechoso. No creo que lo ___ el banco. | envíe / envía / enviar | no creo que + subjuntivo: envíe. | no creo que + subjunctive: envíe.
+
+@lesson G2 | La pasiva y el se pasivo | المبني للمجهول بطريقتين | The passive and passive se
+intro | لنقول «نُشر الخبر» عندنا طريقتان: fue publicada في الصحف والكتب، و se publicó في كل يوم. | To say “the news was published” there are two ways: fue publicada in papers and books, and se publicó every day.
+sum | La noticia fue publicada por un diario. = Se publicó la noticia. مع الجمع: Se publicaron las fotos. | La noticia fue publicada por un diario. = Se publicó la noticia. Plural: Se publicaron las fotos.
+# Fue publicada por… | نُشرت من قِبل... | It was published by…
+rule | ser + اسم المفعول، ويوافق الاسم: El libro fue escrito. La carta fue escrita. | ser + participle, which agrees with the noun: El libro fue escrito. La carta fue escrita.
+rule | الفاعل مع por: La foto fue tomada por un vecino. | The doer comes with por: La foto fue tomada por un vecino.
+rule | هذه الصيغة للكتابة والأخبار، ونادرة في الكلام. | This form belongs to writing and the news; it is rare in speech.
+- Fue construido en 1920. | بُني عام 1920. | It was built in 1920.
+- Fue escrita por una niña. | كتبتها طفلة. | It was written by a girl.
+- Los ladrones fueron detenidos. | أُلقي القبض على اللصوص. | The thieves were arrested.
+- Las fotos fueron tomadas aquí. | التُقطت الصور هنا. | The photos were taken here.
+> El reportaje fue grabado en una aldea de los Andes. | صُوّر التقرير في قرية في جبال الأنديز. | The report was filmed in a village in the Andes.
+> Las dos niñas fueron encontradas por los bomberos. | عثر رجال الإطفاء على الطفلتين. | The two girls were found by the firefighters.
+? El programa fue ___ en directo. | emitido / emitida / emitir | programa مذكر: emitido. | programa is masculine: emitido.
+? La carta fue escrita ___ una niña de ocho años. | por / de / para | الفاعل مع por. | The doer comes with por.
+? Los resultados ___ publicados ayer. | fueron / fue / han | resultados جمع: fueron. | resultados is plural: fueron.
+? Este puente fue ___ hace dos siglos. | construido / construida / construyó | puente مذكر: construido. | puente is masculine: construido.
+? Las llaves fueron ___ por un turista. | encontradas / encontrados / encontrar | llaves مؤنث جمع: encontradas. | llaves is feminine plural: encontradas.
+? La película ___ vista por mucha gente el año pasado. | fue / tuvo / había | المبني للمجهول مع ser: fue vista. | The passive uses ser: fue vista.
+# Se publicó, se publicaron | نُشر، نُشرت | With se
+rule | الأكثر استعمالًا: se + فعل. مفرد: Se publicó la foto. جمع: Se publicaron las fotos. | The everyday way: se + verb. Singular: Se publicó la foto. Plural: Se publicaron las fotos.
+rule | لا نذكر الفاعل هنا: Se vendió la casa. | The doer is not named here: Se vendió la casa.
+- Se vendió la casa. | بيع البيت. | The house was sold.
+- Se cerraron dos emisoras. | أُغلقت محطتان. | Two radio stations were closed.
+- Se necesita ayuda. | مطلوب مساعدة. | Help is needed.
+- ¿Cómo se hace? | كيف يُعمل؟ | How is it done?
+- Se dicen muchas cosas. | تُقال أشياء كثيرة. | Many things are said.
+> En esta ciudad se publican dos periódicos en árabe. | تُنشر في هذه المدينة صحيفتان بالعربية. | Two newspapers are published in Arabic in this city.
+> El año pasado se construyó un centro de salud. | بُني مركز صحي في العام الماضي. | A health centre was built last year.
+? En la feria se ___ más de mil libros. | vendieron / vendió / vendimos | mil libros جمع: se vendieron. | mil libros is plural: se vendieron.
+? El año pasado se ___ un nuevo hospital. | construyó / construyeron / construido | hospital مفرد: se construyó. | hospital is singular: se construyó.
+? En esta ciudad se ___ dos periódicos. | publican / publica / publicamos | dos periódicos جمع: se publican. | dos periódicos is plural: se publican.
+? Aquí se ___ el mejor pan del barrio. | hace / hacen / hago | el pan مفرد: se hace. | el pan is singular: se hace.
+? ¿Dónde se ___ las entradas? | compran / compra / compramos | las entradas جمع: se compran. | las entradas is plural: se compran.
+? «La lista fue publicada ayer» = «La lista se ___ ayer». | publicó / publicaron / publicaba | la lista مفرد، وحدث انتهى: se publicó. | la lista is singular and the event is over: se publicó.
+
+@lesson R1 | La cinta de Valencia (6): En la radio | شريط فالنسيا (6): في الراديو | The Valencia tape (6): On the radio
+intro | في الحلقة الماضية سمع سمير أجراسًا وصوت ترام خلف الأغنية. اليوم تطلب أمبارو مساعدة صديقة في الإذاعة. | Last time Samir heard bells and a tram behind the song. Today Amparo asks a friend at a radio station for help.
+sum | بُثّت عشر ثوانٍ من الأغنية فاتصل كاذبون كثيرون، ثم اتصل رجل مسنّ يعرف الأجراس. | Ten seconds of the song were broadcast and many false callers rang; then came an old man who knows the bells.
+# Diez segundos | عشر ثوانٍ | Ten seconds
+rule | اقرأ وابحث عن المبني للمجهول، وعن رأي أمبارو بعد creo que وno creo que. | Read and find the passive, and Amparo's opinion after creo que and no creo que.
+- la locutora | مذيعة الراديو | radio presenter
+- reconocer | يتعرّف إلى | to recognise
+- colgar | يغلق الهاتف | to hang up
+- mentir | يكذب | to lie
+> Amparo conocía a la locutora de una emisora local y le contó la historia. | كانت أمبارو تعرف مذيعة في محطة محلية فحكت لها القصة. | Amparo knew the presenter of a local station and told her the story.
+> El viernes se emitieron diez segundos de la canción. «¿Reconoce alguien esta voz?» | يوم الجمعة بُثّت عشر ثوانٍ من الأغنية. «هل يتعرّف أحد إلى هذا الصوت؟» | On Friday ten seconds of the song were broadcast. “Does anyone recognise this voice?”
+> Llamaron veinte personas. Uno decía que era su sobrino; otro pedía dinero. | اتصل عشرون شخصًا. زعم أحدهم أنه ابن أخيها، وطلب آخر مالًا. | Twenty people rang. One claimed to be her nephew; another asked for money.
+> Samir preguntaba siempre lo mismo: «¿Para quién es la canción?». Y todos colgaban. | كان سمير يسأل دائمًا السؤال نفسه: «لمن الأغنية؟» فيغلق الجميع الهاتف. | Samir always asked the same thing: “Who is the song for?” And they all hung up.
+> «Creo que mienten todos», dijo Amparo. «No creo que llame nadie más». | قالت أمبارو: «أظن أنهم جميعًا يكذبون. لا أظن أن أحدًا آخر سيتصل». | “I think they're all lying,” said Amparo. “I don't think anyone else will call.”
+> Entonces llamó un anciano: «No conozco a la cantante, pero conozco esas campanas». | عندها اتصل رجل مسنّ: «لا أعرف المغنية، لكني أعرف تلك الأجراس». | Then an old man rang: “I don't know the singer, but I know those bells.”
+? La locutora es una conocida de ___. | Amparo / Samir / Julián | Amparo conocía a la locutora. | Amparo conocía a la locutora.
+? En la radio se emitieron ___ segundos de la canción. | diez / veinte / cien | se emitieron diez segundos. | se emitieron diez segundos.
+? Una de las personas que llamaron pedía ___. | dinero / un autógrafo / trabajo | otro pedía dinero. | otro pedía dinero.
+? Para descubrir a los que mienten, Samir pregunta ___. | para quién es la canción / cuántos años tienen / dónde viven | «¿Para quién es la canción?» | «¿Para quién es la canción?»
+? Amparo no cree que ___ nadie más. | llame / llama / llamar | no creer que + subjuntivo. | no creer que + subjunctive.
+? El anciano reconoce ___. | las campanas / la voz / la guitarra | «Conozco esas campanas». | «Conozco esas campanas».
+# Al teléfono con un desconocido | على الهاتف مع مجهول | On the phone with a stranger
+rule | للتحقق بلطف: ¿Cómo lo sabe? ¿Está seguro? ¿Puede darme algún detalle? | To check politely: ¿Cómo lo sabe? ¿Está seguro? ¿Puede darme algún detalle?
+rule | lo mismo = الشيء نفسه: Siempre pregunta lo mismo. | lo mismo = the same thing: Siempre pregunta lo mismo.
+- ¿Cómo lo sabe usted? | وكيف تعرف ذلك؟ | How do you know?
+- ¿Puede darme algún detalle? | هل يمكنك أن تعطيني بعض التفاصيل؟ | Can you give me some details?
+- No cuelgue, por favor. | لا تغلق الخط من فضلك. | Please don't hang up.
+- Es una historia larga. | إنها قصة طويلة. | It's a long story.
+> No cuelgue, por favor. ¿Está seguro de que son esas campanas? | لا تغلق الخط من فضلك. هل أنت متأكد أنها تلك الأجراس؟ | Please don't hang up. Are you sure it's those bells?
+> Todos me contaron lo mismo, pero nadie tenía pruebas. | حكى لي الجميع الشيء نفسه، لكن لا أحد عنده دليل. | They all told me the same thing, but nobody had proof.
+? No ___, por favor; enseguida le paso con ella. | cuelgue / cuelga / colgad | أمر منفي لحضرتك: no cuelgue. | A formal negative command: no cuelgue.
+? Señora, ¿___ darme algún detalle más? | puede / puedes / podéis | مع usted: puede. | With usted: puede.
+? Le pregunté tres veces y siempre respondió lo ___. | mismo / misma / mismos | العبارة: lo mismo. | The phrase: lo mismo.
+? No tiene pruebas, así que no creo que ___ la verdad. | diga / dice / decir | no creo que + subjuntivo. | no creo que + subjunctive.
+? Al oír mi pregunta, el hombre ___ y no volvió a llamar. | colgó / colgaba / cuelgue | حدث واحد انتهى: colgó. | One finished event: colgó.
+
+@lesson Q1 | Repaso: unidad 38 | مراجعة الوحدة 38 | Review: unit 38
+intro | مراجعة كلمات الإعلام والشبكات، وCreo que وNo creo que، والمبني للمجهول. | Review of media and social networks, Creo que and No creo que, and the passive.
+sum | راجعنا الوحدة 38. التالي: المدينة والسكن والجيران، وBusco un piso que tenga… | Unit 38 reviewed. Next: city life, housing and neighbours, and Busco un piso que tenga…
+words
+# ¿Verdad o bulo? | حقيقة أم إشاعة؟ | True or false?
+rule | رأي مثبت: Creo que es cierto. منفي أو شك: No creo que sea cierto. Dudo que sea cierto. | Positive opinion: Creo que es cierto. Negative or doubt: No creo que sea cierto. Dudo que sea cierto.
+rule | المجهول: Fue publicado por… Se publicó. Se publicaron. | Passive: Fue publicado por… Se publicó. Se publicaron.
+- Creo que exagera. | أظن أنه يبالغ. | I think he's exaggerating.
+- No creo que exagere. | لا أظن أنه يبالغ. | I don't think he's exaggerating.
+- Fue grabado ayer. | سُجّل أمس. | It was recorded yesterday.
+- Se cometió un error. | حدث خطأ. | A mistake was made.
+> Creo que hay que comprobarlo todo antes de publicarlo. | أظن أنه يجب التحقق من كل شيء قبل نشره. | I think everything must be checked before it's published.
+> Se difundió una foto falsa y mucha gente la compartió. | انتشرت صورة مزيفة وشاركها كثير من الناس. | A false photo was spread and many people shared it.
+? No creo que esa página ___ fiable. | sea / es / ser | no creo que + subjuntivo. | no creo que + subjunctive.
+? Creo que el partido lo ___ en directo esta noche. | emiten / emitan / emitir | creo que + indicativo. | creo que + indicative.
+? La noticia fue ___ por todos los periódicos. | publicada / publicado / publicadas | noticia مؤنث مفرد: publicada. | noticia is feminine singular: publicada.
+? Ayer se ___ dos bulos sobre el hospital. | difundieron / difundió / difunden | dos bulos جمع، وأمس: se difundieron. | dos bulos is plural, and it was yesterday: se difundieron.
+? Solo leí el ___, no el artículo entero. | titular / seguidor / presentador | عنوان الخبر: titular. | The line at the top: titular.
+? Antes de compartir una foto hay que comprobar la ___. | fuente / audiencia / emisora | نتحقق من المصدر: fuente. | We check the source: fuente.
+? Estoy seguro de que Lina ___ la razón. | sabe / sepa / saber | يقين: indicativo. | Certainty: indicative.
+? Este mensaje es muy ___: no lo abras. | sospechoso / fiable / sociable | رسالة مريبة: sospechoso. | A message not to be trusted: sospechoso.

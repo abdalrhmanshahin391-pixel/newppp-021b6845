@@ -1,0 +1,216 @@
+@unit 21 | البيت والانتقال | Home and moving
+
+@words W1 | الإيجار والانتقال | Renting and moving
+el alquiler | الإيجار | rent | El alquiler es de 500 euros. | الإيجار 500 يورو. | The rent is 500 euros. | 💶
+alquilar | يستأجر، يؤجّر | to rent | Quiero alquilar un piso pequeño. | أريد أن أستأجر شقة صغيرة. | I want to rent a small flat. | 🔑
+la fianza | التأمين، مبلغ الضمان | deposit | La fianza es un mes de alquiler. | التأمين إيجار شهر واحد. | The deposit is one month's rent. | 🔐
+los gastos | المصاريف | expenses, bills | Los gastos de luz son altos. | مصاريف الكهرباء عالية. | The electricity bills are high. | 🧾
+la inmobiliaria | مكتب العقارات | estate agency | La inmobiliaria abre a las nueve. | يفتح مكتب العقارات في التاسعة. | The estate agency opens at nine. | 🏢
+el casero | صاحب البيت المؤجَّر | landlord | Mi casero es muy simpático. | صاحب بيتي لطيف جدًا. | My landlord is very nice. | 🧔
+el inquilino | المستأجر | tenant | El inquilino paga cada mes. | يدفع المستأجر كل شهر. | The tenant pays every month. | 🧑
+la mudanza | نقل الأثاث، الرحيل إلى بيت جديد | move, moving house | La mudanza es el próximo sábado. | الرحيل يوم السبت القادم. | The move is next Saturday. | 🚚
+mudarse | ينتقل إلى بيت آخر | to move house | Marta quiere mudarse al centro. | تريد مارتا أن تنتقل إلى وسط المدينة. | Marta wants to move to the centre. | 📦
+compartir | يتشارك في | to share | Voy a compartir piso con Omar. | سأتشارك السكن مع عمر. | I'm going to share a flat with Omar. | 🤝
+amueblado | مفروش | furnished | Es un piso amueblado y barato. | إنها شقة مفروشة ورخيصة. | It's a furnished, cheap flat. | 🛋️
+luminoso | مضيء، مليء بالضوء | bright, full of light | El salón es grande y luminoso. | غرفة الجلوس كبيرة ومضيئة. | The living room is big and bright. | 🌞
+* El {alquiler} ha subido este año. | ارتفع الإيجار هذه السنة. | The rent has gone up this year.
+* Nos {mudamos} a Valencia en septiembre. | سننتقل إلى فالنسيا في أيلول. | We're moving to Valencia in September.
+* La habitación es pequeña, pero muy {luminosa}. | الغرفة صغيرة لكنها مضيئة جدًا. | The room is small but very bright.
+* Zaid {comparte} piso con dos estudiantes. | يتشارك زيد السكن مع طالبين. | Zaid shares a flat with two students.
+* ¿Los {gastos} están incluidos? | هل المصاريف مشمولة؟ | Are the bills included?
+* El {casero} no contesta al teléfono. | صاحب البيت لا يرد على الهاتف. | The landlord isn't answering the phone.
+
+@lesson S1 | Ver un piso | نزور شقة للإيجار | Viewing a flat
+intro | نتصل من أجل إعلان، ونسأل عن السعر والمصاريف، ثم نزور الشقة ونقول رأينا. | We phone about an advert, ask about the price and the bills, then view the flat and say what we think.
+sum | Llamo por el piso. ¿Cuánto cuesta al mes? ¿Cuándo puedo verlo? وفي الزيارة: ¿Cuántos metros tiene? | Llamo por el piso. ¿Cuánto cuesta al mes? ¿Cuándo puedo verlo? At the viewing: ¿Cuántos metros tiene?
+# Llamo por el piso | أتصل بخصوص الشقة | I'm calling about the flat
+rule | نبدأ المكالمة بـ Llamo por + الشيء: Llamo por el piso de la calle Mayor. | Start the call with Llamo por + the thing: Llamo por el piso de la calle Mayor.
+rule | نسأل عن السعر بـ al mes: ¿Cuánto cuesta al mes? والجواب: 600 euros al mes. | Ask the monthly price with al mes: ¿Cuánto cuesta al mes? The answer: 600 euros al mes.
+rule | في إسبانيا piso = شقة. وفي أمريكا اللاتينية: apartamento أو departamento. | In Spain a flat is a piso. In Latin America: apartamento or departamento.
+- ¿Todavía está libre? | هل ما زالت متاحة؟ | Is it still available?
+- ¿Está amueblado? | هل هي مفروشة؟ | Is it furnished?
+- ¿Hay que pagar fianza? | هل يجب دفع تأمين؟ | Is there a deposit to pay?
+- ¿Cuándo puedo verlo? | متى أستطيع أن أراها؟ | When can I see it?
+- con gastos incluidos | المصاريف مشمولة | bills included
+> Buenos días, llamo por el piso de dos habitaciones. ¿Todavía está libre? | صباح الخير، أتصل بخصوص الشقة ذات الغرفتين. هل ما زالت متاحة؟ | Good morning, I'm calling about the two-room flat. Is it still available?
+> Cuesta 700 euros al mes, con gastos incluidos. | إيجارها 700 يورو في الشهر، والمصاريف مشمولة. | It costs 700 euros a month, bills included.
+? Hola, buenos días. ___ por el piso de la calle Sol. | Llamo / Cuesto / Pago | نبدأ المكالمة: Llamo por… | To start the call: Llamo por…
+? ¿Cuánto cuesta ___ mes? – 500 euros. | al / en / a la | في الشهر: al mes. | Per month: al mes.
+? ¿Todavía está ___? – No, lo siento, ya está alquilado. | libre / caro / grande | عكس alquilado: libre. | The opposite of alquilado: libre.
+? El piso no está ___: no hay ni camas ni sillas. | amueblado / amueblada / luminoso | لا أثاث فيه: no está amueblado. | No furniture: no está amueblado.
+? ¿Cuándo puedo ver___? – Mañana a las seis. | lo / le / los | el piso ← lo: verlo. | el piso → lo: verlo.
+? Hay que pagar un mes de ___ antes de entrar. | fianza / mudanza / inquilino | مبلغ الضمان: la fianza. | The deposit: la fianza.
+# La visita | الزيارة | The viewing
+rule | نسأل عن المساحة: ¿Cuántos metros tiene? والجواب: Tiene 60 metros. | To ask about size: ¿Cuántos metros tiene? The answer: Tiene 60 metros.
+rule | dar a = يطلّ على: El salón da a la plaza. La cocina da al patio. | dar a = to look out onto: El salón da a la plaza. La cocina da al patio.
+rule | إن لم نقرر بعد: Lo voy a pensar. وإن أعجبتنا: Me quedo con el piso. | If we haven't decided: Lo voy a pensar. If we like it: Me quedo con el piso.
+- Tiene mucha luz. | فيها ضوء كثير. | It has a lot of light.
+- Da al mar. | تطلّ على البحر. | It looks out onto the sea.
+- Es un poco oscuro. | معتمة قليلًا. | It's a bit dark.
+- Está recién pintado. | مدهونة حديثًا. | It has just been painted.
+- Lo voy a pensar. | سأفكر في الأمر. | I'll think about it.
+> El dormitorio da a una calle tranquila y tiene mucha luz. | غرفة النوم تطلّ على شارع هادئ وفيها ضوء كثير. | The bedroom looks onto a quiet street and gets a lot of light.
+> Me gusta mucho. ¡Me quedo con el piso! | تعجبني كثيرًا. سآخذ الشقة! | I like it a lot. I'll take the flat!
+? ¿Cuántos ___ tiene el piso? – Setenta. | metros / euros / meses | نسأل عن المساحة بالأمتار. | We ask about size in metres.
+? El balcón ___ al mar. ¡Qué bonito! | da / está / hace | يطلّ على: dar a. | To look onto: dar a.
+? No sé todavía. Lo voy a ___. | pensar / pagar / compartir | لم أقرر: Lo voy a pensar. | Not decided yet: Lo voy a pensar.
+? Es perfecto. Me quedo ___ el piso. | con / por / a | العبارة: quedarse con. | The phrase: quedarse con.
+? El pasillo no tiene ventanas: es un poco ___. | oscuro / luminoso / amueblado | بلا شبابيك: oscuro. | No windows: oscuro.
+? La cocina da ___ patio. | al / a la / el | dar a + el patio = da al patio. | dar a + el patio = da al patio.
+
+@words W2 | الحي | The neighbourhood
+el barrio | الحي | neighbourhood | Vivo en un barrio muy tranquilo. | أسكن في حي هادئ جدًا. | I live in a very quiet neighbourhood. | 🏘️
+las afueras | الضواحي، أطراف المدينة | outskirts | Tienen una casa en las afueras. | عندهم بيت في أطراف المدينة. | They have a house on the outskirts. | 🏡
+céntrico | في وسط المدينة | central | El hotel es barato y céntrico. | الفندق رخيص وفي وسط المدينة. | The hotel is cheap and central. | 📍
+ruidoso | كثير الضجيج | noisy | Es un bar muy ruidoso. | إنه مقهى كثير الضجيج. | It's a very noisy café. | 📢
+el ruido | الضجيج، الصوت | noise | No puedo dormir con este ruido. | لا أستطيع أن أنام مع هذا الضجيج. | I can't sleep with this noise. | 🔊
+el timbre | جرس الباب | doorbell | El timbre no funciona. | جرس الباب لا يعمل. | The doorbell isn't working. | 🔔
+el aparcamiento | موقف السيارات | car park | El aparcamiento está lleno. | موقف السيارات ممتلئ. | The car park is full. | 🅿️
+el quiosco | الكشك | kiosk, news-stand | Compro el periódico en el quiosco. | أشتري الجريدة من الكشك. | I buy the newspaper at the kiosk. | 🗞️
+el portero | البوّاب | caretaker, doorman | El portero tiene todas las llaves. | مع البوّاب كل المفاتيح. | The caretaker has all the keys. | 🚪
+la zona verde | المساحة الخضراء | green area | Hay una zona verde muy cerca. | هناك مساحة خضراء قريبة جدًا. | There's a green area very near. | 🌳
+el mercadillo | السوق الشعبي (في الشارع) | street market | Los domingos vamos al mercadillo. | نذهب أيام الأحد إلى السوق الشعبي. | On Sundays we go to the street market. | 🧺
+el ambiente | الأجواء | atmosphere | Este barrio tiene muy buen ambiente. | أجواء هذا الحي جميلة جدًا. | This neighbourhood has a very good atmosphere. | 🎈
+* Mi {barrio} tiene muchas tiendas pequeñas. | في حيّي دكاكين صغيرة كثيرة. | My neighbourhood has a lot of small shops.
+* La calle es {ruidosa} por la noche. | الشارع كثير الضجيج في الليل. | The street is noisy at night.
+* Las casas de las {afueras} son más baratas. | بيوت الضواحي أرخص. | Houses on the outskirts are cheaper.
+* Sara busca una habitación {céntrica}. | تبحث سارة عن غرفة في وسط المدينة. | Sara is looking for a central room.
+* No hay {aparcamiento} delante del edificio. | لا موقف سيارات أمام البناية. | There's no parking in front of the building.
+* Los vecinos hacen mucho {ruido}. | الجيران يعملون ضجيجًا كثيرًا. | The neighbours make a lot of noise.
+
+@lesson G1 | Los comparativos | المقارنة | Comparatives
+intro | أي بيت أكبر؟ أي حي أهدأ؟ نقارن بين شيئين بـ más، menos، tan وtanto. | Which house is bigger? Which area is quieter? We compare two things with más, menos, tan and tanto.
+sum | más … que، menos … que، tan … como، tanto … como. والشاذة: mejor، peor، mayor، menor. | más … que, menos … que, tan … como, tanto … como. Irregular: mejor, peor, mayor, menor.
+# Más que, menos que, tan como | أكثر من، أقل من، مثل | More than, less than, as … as
+rule | أكثر: más + صفة + que: Mi piso es más grande que tu casa. | More: más + adjective + que: Mi piso es más grande que tu casa.
+rule | أقل: menos + صفة + que: El tren es menos caro que el avión. | Less: menos + adjective + que: El tren es menos caro que el avión.
+rule | مثل: tan + صفة + como: Sara es tan alta como Marta. | As … as: tan + adjective + como: Sara es tan alta como Marta.
+- más tranquilo que | أهدأ من | quieter than
+- menos ruidoso que | أقل ضجيجًا من | less noisy than
+- tan caro como | غالٍ مثل | as expensive as
+- más cerca que | أقرب من | nearer than
+- menos luz que | ضوء أقل من | less light than
+> El centro es más ruidoso que las afueras. | وسط المدينة أكثر ضجيجًا من الضواحي. | The centre is noisier than the outskirts.
+> Este barrio es tan bonito como mi barrio de Amán. | هذا الحي جميل مثل حيّي في عمّان. | This neighbourhood is as pretty as mine in Amman.
+? El piso cuesta 500 euros y la casa, 900. El piso es ___ caro que la casa. | menos / más / tan | 500 أقل من 900: menos caro. | 500 is less than 900: menos caro.
+? Mi habitación es más grande ___ la cocina. | que / como / de | más … que. | más … que.
+? Omar mide 1,80 y Leo también. Omar es ___ alto como Leo. | tan / más / tanto | متساويان: tan … como. | They are the same: tan … como.
+? Madrid es ___ grande que Cádiz. | más / menos / tan | مدريد أكبر: más grande que. | Madrid is bigger: más grande que.
+? El metro es tan rápido ___ el tren. | como / que / de | tan … como. | tan … como.
+? Las afueras son ___ ruidosas que el centro: hay pocos coches. | menos / más / tan | سيارات قليلة: menos ruidosas. | Few cars: menos ruidosas.
+# Tanto como, mejor, peor | بقدر، أفضل، أسوأ | As much as, better, worse
+rule | مع الاسم tanto يتبع الاسم: tanto ruido، tanta luz، tantos coches، tantas tiendas … como. | With a noun, tanto agrees: tanto ruido, tanta luz, tantos coches, tantas tiendas … como.
+rule | مع الفعل: tanto como: Trabajo tanto como tú. | With a verb: tanto como: Trabajo tanto como tú.
+rule | bueno ← mejor، malo ← peor. وللعمر: mayor (أكبر) وmenor (أصغر). | bueno → mejor, malo → peor. For age: mayor (older) and menor (younger).
+rule | قبل رقم نقول más de: Hay más de cien pisos. | Before a number we say más de: Hay más de cien pisos.
+- tantos vecinos como | جيران بعدد | as many neighbours as
+- mejor que antes | أفضل من قبل | better than before
+- peor que ayer | أسوأ من أمس | worse than yesterday
+- mi hermana mayor | أختي الكبيرة | my older sister
+- más de diez | أكثر من عشرة | more than ten
+> En esta calle no hay tantas tiendas como en el centro. | ليس في هذا الشارع دكاكين بقدر وسط المدينة. | There aren't as many shops on this street as in the centre.
+> El segundo piso es mejor que el primero: tiene más luz. | الشقة الثانية أفضل من الأولى: فيها ضوء أكثر. | The second flat is better than the first: it has more light.
+? Aquí hay ___ ruido como en el centro. | tanto / tan / tanta | ruido اسم مذكر: tanto. | ruido is a masculine noun: tanto.
+? En mi barrio no hay ___ tiendas como en el centro. | tantas / tantos / tan | tiendas جمع مؤنث: tantas. | tiendas is feminine plural: tantas.
+? Este piso es ___ que el primero: es más grande y más barato. | mejor / peor / bueno | أكبر وأرخص، فهو أفضل: mejor. | Bigger and cheaper, so better: mejor.
+? Mi hermana tiene 30 años y yo, 25. Ella es ___ que yo. | mayor / menor / más | أكبر في العمر: mayor. | Older: mayor.
+? En este edificio viven más ___ cien personas. | de / que / como | قبل رقم: más de. | Before a number: más de.
+? Marta trabaja ___ como su jefe. | tanto / tan / tantos | مع الفعل: tanto como. | With a verb: tanto como.
+
+@lesson G2 | El superlativo | الأكثر والأجمل | The superlative
+intro | ما أجمل حي في المدينة؟ وما الطعام اللذيذ جدًا جدًا؟ نتعلّم el más … de والنهاية -ísimo. | What's the prettiest area in town? And the really, really tasty dish? We learn el más … de and the ending -ísimo.
+sum | الأكثر في مجموعة: la casa más bonita del barrio، el mejor. وجدًا جدًا: carísimo، riquísimo. | The most in a group: la casa más bonita del barrio, el mejor. Very, very: carísimo, riquísimo.
+# La más bonita de la ciudad | الأجمل في المدينة | The prettiest in town
+rule | el أو la أو los أو las + اسم + más + صفة + de: la calle más larga de la ciudad. | el, la, los or las + noun + más + adjective + de: la calle más larga de la ciudad.
+rule | «في» هنا نقولها de وليس en: el barrio más antiguo de Cádiz. | “In” is de here, not en: el barrio más antiguo de Cádiz.
+rule | الشاذة بلا más وتأتي قبل الاسم: el mejor café، la peor habitación. | The irregular ones take no más and go before the noun: el mejor café, la peor habitación.
+- el barrio más bonito | أجمل حي | the prettiest neighbourhood
+- la calle más tranquila | أهدأ شارع | the quietest street
+- los pisos más baratos | أرخص الشقق | the cheapest flats
+- el mejor del mundo | الأفضل في العالم | the best in the world
+- la menos cara | الأقل ثمنًا | the least expensive
+> Es la plaza más antigua de la ciudad. | إنها أقدم ساحة في المدينة. | It's the oldest square in the city.
+> Mi abuela hace el mejor pan del pueblo. | جدتي تصنع أفضل خبز في القرية. | My grandmother makes the best bread in the village.
+? Es el barrio ___ tranquilo de la ciudad. | más / muy / tan | الأهدأ بين الكل: el … más … de. | The quietest of all: el … más … de.
+? Es ___ casa más antigua de la calle. | la / el / las | casa مؤنث مفرد: la. | casa is feminine singular: la.
+? El español es una de las lenguas más habladas ___ mundo. | del / que el / como el | بعد más … نقول de: del mundo. | After más … we say de: del mundo.
+? Aquí hacen el ___ té del barrio. | mejor / más bueno / bien | bueno ← el mejor قبل الاسم. | bueno → el mejor before the noun.
+? Son ___ pisos más baratos del edificio. | los / las / el | pisos جمع مذكر: los. | pisos is masculine plural: los.
+? Leo tiene solo dos años: es el ___ de los hermanos. | menor / mayor / más | الأصغر عمرًا: el menor. | The youngest: el menor.
+# ¡Carísimo! | غالٍ جدًا جدًا! | Really expensive!
+rule | -ísimo = جدًا جدًا: caro ← carísimo، grande ← grandísimo، fácil ← facilísimo. | -ísimo = very, very: caro → carísimo, grande → grandísimo, fácil → facilísimo.
+rule | تتبع الاسم ولا نضع قبلها muy: una casa carísima، unos pisos carísimos. | It agrees, and never takes muy: una casa carísima, unos pisos carísimos.
+rule | الكتابة: rico ← riquísimo، largo ← larguísimo. ومع الفعل: Me gusta muchísimo. | Spelling: rico → riquísimo, largo → larguísimo. With a verb: Me gusta muchísimo.
+- buenísimo | رائع، لذيذ جدًا | really good
+- baratísimo | رخيص جدًا جدًا | really cheap
+- cansadísima | متعبة جدًا جدًا | really tired (a woman)
+- muchísimas gracias | شكرًا جزيلًا جدًا | thank you ever so much
+- lejísimos | بعيد جدًا جدًا | really far away
+> La sopa está riquísima. ¿Qué lleva? | الشوربة لذيذة جدًا. ماذا فيها؟ | The soup is delicious. What's in it?
+> El piso es bonito, pero el alquiler es altísimo. | الشقة جميلة لكن الإيجار مرتفع جدًا جدًا. | The flat is nice, but the rent is sky-high.
+? El alquiler es ___: ¡dos mil euros al mes! | carísimo / carísima / muy carísimo | لا نضع muy قبل -ísimo. | Never muy before -ísimo.
+? La tarta está ___, abuela. | riquísima / riquísimo / riquísimas | la tarta مؤنث: riquísima. | la tarta is feminine: riquísima.
+? Las calles del centro son ___. | estrechísimas / estrechísimos / estrechísima | las calles جمع مؤنث: -ísimas. | las calles is feminine plural: -ísimas.
+? Me gusta ___ este barrio. | muchísimo / muchísima / muy | مع الفعل: muchísimo. | With a verb: muchísimo.
+? La avenida es ___: tiene cinco kilómetros. | larguísima / larguísimo / largo | la avenida مؤنث: larguísima. | la avenida is feminine: larguísima.
+? El examen no es difícil. ¡Es ___! | facilísimo / facilísima / muy facilísimo | el examen مذكر، وبلا muy. | el examen is masculine, and no muy.
+
+@lesson R1 | El mapa de Cádiz (3): Una habitación | خريطة قادس (3): غرفة للإيجار | The map of Cádiz (3): A room
+intro | نادية تريد أن تعرف سر خريطة جدّها. سجّلت في دورة صيفية في قادس، والآن تبحث عن غرفة. | Nadia wants to know the secret of her grandfather's map. She has signed up for a summer course in Cádiz and now needs a room.
+sum | استأجرت نادية غرفة عند دونيا بيلار ووصلت إلى قادس. في مكان النجمة مقعد قديم فقط. | Nadia has rented a room from Doña Pilar and arrived in Cádiz. At the star there is only an old bench.
+# La casa de Doña Pilar | بيت دونيا بيلار | Doña Pilar's house
+rule | اقرأ وابحث عن المقارنات: más … que وla más … de وel mejor. | Read and find the comparisons: más … que, la más … de and el mejor.
+- una voz | صوت (إنسان) | a voice
+- estrecho | ضيّق | narrow
+- un banco | مقعد طويل (وأيضًا: بنك) | a bench (also: a bank)
+- amable | لطيف | kind
+> En mayo busqué una habitación en internet. Las del centro eran carísimas. | في أيار بحثت عن غرفة في الإنترنت. كانت غرف وسط المدينة غالية جدًا. | In May I looked for a room on the internet. The ones in the centre were very expensive.
+> La primera era más barata que las otras, pero estaba lejos del mar. | كانت الأولى أرخص من الباقيات لكنها بعيدة عن البحر. | The first was cheaper than the others, but it was far from the sea.
+> La segunda estaba en una calle estrecha, ¡cerca de la estrella del mapa! Llamé. | كانت الثانية في شارع ضيّق قريب من نجمة الخريطة! فاتصلت. | The second was in a narrow street, near the star on the map! I called.
+> «Soy Pilar», contestó una voz amable. «Es la habitación más luminosa de la casa.» | أجاب صوت لطيف: «أنا بيلار. إنها أكثر غرف البيت ضوءًا». | “I'm Pilar,” a kind voice answered. “It's the brightest room in the house.”
+> «Cuesta 300 euros al mes, y yo hago el mejor café de Cádiz.» ¡Perfecto! | «سعرها 300 يورو في الشهر، وأنا أصنع أفضل قهوة في قادس». ممتاز! | “It's 300 euros a month, and I make the best coffee in Cádiz.” Perfect!
+> En julio llegué y busqué la estrella. Allí solo había un banco viejo y el mar. | في تموز وصلت وبحثت عن مكان النجمة. كان هناك مقعد قديم والبحر فقط. | In July I arrived and looked for the star. There was only an old bench and the sea.
+? Las habitaciones del centro eran ___. | muy caras / baratas / muy oscuras | Las del centro eran carísimas. | Las del centro eran carísimas.
+? La primera habitación estaba ___ del mar. | lejos / cerca / delante | Estaba lejos del mar. | Estaba lejos del mar.
+? La segunda estaba cerca de ___. | la estrella del mapa / la playa más grande / la estación | ¡Cerca de la estrella del mapa! | ¡Cerca de la estrella del mapa!
+? La habitación de Pilar es la más ___ de la casa. | luminosa / ruidosa / oscura | Es la habitación más luminosa. | Es la habitación más luminosa.
+? Nadia paga ___ euros al mes. | 300 / 500 / 700 | Cuesta 300 euros al mes. | Cuesta 300 euros al mes.
+? En el lugar de la estrella había ___. | un banco viejo / un museo / una tienda | Solo había un banco viejo y el mar. | Solo había un banco viejo y el mar.
+# El primero, los otros | الأول والآخرون | The first one, the others
+rule | لا نكرّر الاسم: la habitación primera ← la primera. las habitaciones del centro ← las del centro. | We don't repeat the noun: la primera habitación → la primera. las habitaciones del centro → las del centro.
+rule | نقول نعم أو لا في الكلام المنقول: Dice que sí. Dice que no. | To report a yes or a no: Dice que sí. Dice que no.
+- la primera | الأولى | the first one
+- las otras | الأخريات | the others
+- el de la esquina | الذي في الزاوية | the one on the corner
+- solo | فقط | only
+- Dice que no. | يقول لا. | He says no.
+> Este piso es caro. El de la calle Sol es más barato. | هذه الشقة غالية. التي في شارع سول أرخص. | This flat is expensive. The one on Sol Street is cheaper.
+> Le pregunto al casero y dice que sí. | أسأل صاحب البيت فيقول نعم. | I ask the landlord and he says yes.
+? He visto dos casas. ___ primera es más grande. | La / El / Las | la casa ← la primera. | la casa → la primera.
+? Los pisos del centro son caros. ___ de las afueras son más baratos. | Los / Las / El | los pisos ← los de las afueras. | los pisos → los de las afueras.
+? ¿Se puede fumar? – No, el casero dice ___ no. | que / de / a | الكلام المنقول: dice que no. | Reported: dice que no.
+? No tengo mucho dinero: ___ veinte euros. | solo / todos / otros | فقط: solo. | Only: solo.
+? Esta calle es más ___ que la avenida: no pasan coches. | estrecha / estrecho / estrechas | la calle مؤنث: estrecha. | la calle is feminine: estrecha.
+? Nos sentamos en un ___ del parque. | banco / farol / piso | نجلس على مقعد: un banco. | We sit on a bench: un banco.
+
+@lesson Q1 | Repaso: unidad 21 | مراجعة الوحدة 21 | Review: unit 21
+intro | مراجعة الإيجار والحي، والمقارنة، وel más … de، و-ísimo. | Review of renting, the neighbourhood, comparing, el más … de and -ísimo.
+sum | راجعنا الوحدة 21. التالي: الإصابات والرياضة والنصائح. | Unit 21 reviewed. Next: injuries, exercise and giving advice.
+words
+# ¿Cuál es mejor? | أيهما أفضل؟ | Which one is better?
+rule | أكثر: más … que، أقل: menos … que، مثل: tan … como، وبعدد: tantos … como. | More: más … que. Less: menos … que. As … as: tan … como. As many: tantos … como.
+rule | الأول بين الكل: el más … de، el mejor de. وجدًا جدًا: -ísimo. | First of all: el más … de, el mejor de. Very, very: -ísimo.
+- Es más barato que ese. | هو أرخص من ذاك. | It's cheaper than that one.
+- Es el peor de todos. | هو الأسوأ بين الكل. | It's the worst of all.
+- No es tan fácil. | ليس الأمر بهذه السهولة. | It's not that easy.
+- ¡Está buenísimo! | لذيذ جدًا! | It's delicious!
+> Este piso es más pequeño, pero mucho mejor que el primero. | هذه الشقة أصغر لكنها أفضل بكثير من الأولى. | This flat is smaller, but much better than the first.
+> Es la calle más ruidosa del barrio. ¡No puedo dormir! | إنه أكثر شوارع الحي ضجيجًا. لا أستطيع أن أنام! | It's the noisiest street in the neighbourhood. I can't sleep!
+? Mi barrio es ___ tranquilo como tu barrio. | tan / más / menos | tan … como. | tan … como.
+? Es la casa más bonita ___ pueblo. | del / que el / como el | الأجمل في القرية: del pueblo. | The prettiest in the village: del pueblo.
+? Mi primo tiene 15 años y yo, 20. Él es ___ que yo. | menor / mayor / más | أصغر عمرًا: menor. | Younger: menor.
+? No tengo ___ dinero como tú. | tanto / tan / tanta | dinero مذكر: tanto. | dinero is masculine: tanto.
+? El ___ es de 600 euros al mes. | alquiler / casero / quiosco | المبلغ الشهري: el alquiler. | The monthly amount: el alquiler.
+? Los pisos nuevos son ___. | carísimos / carísimas / muy carísimos | los pisos جمع مذكر، وبلا muy. | los pisos is masculine plural, and no muy.
+? Vamos a ___ a un piso más grande en mayo. | mudarnos / compartir / alquilar | ننتقل إلى: mudarnos a. | To move to: mudarnos a.
+? El salón ___ a una plaza con una fuente. | da / es / tiene | يطلّ على: dar a. | To look onto: dar a.

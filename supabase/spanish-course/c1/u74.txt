@@ -1,0 +1,216 @@
+@unit 74 | العدالة والقانون | Justice and the law
+
+@words W1 | في قاعة المحكمة | In the courtroom
+el acusado | المتهم | defendant | El acusado se declaró inocente. | أعلن المتهم أنه بريء. | The defendant pleaded not guilty. | 🧍
+el fiscal | المدّعي العام | prosecutor | El fiscal pidió dos años de cárcel. | طلب المدّعي العام السجن سنتين. | The prosecutor asked for two years in prison. | 👨‍⚖️
+el jurado | هيئة المحلّفين | jury | El jurado se retiró a deliberar. | انسحبت هيئة المحلّفين للتداول. | The jury withdrew to deliberate. | 👥
+el banquillo | مقعد المتهمين | dock (seat of the accused) | Tres empresarios se sentaron en el banquillo. | جلس ثلاثة رجال أعمال على مقعد المتهمين. | Three businessmen sat in the dock. | 🪑
+la coartada | حجة الغياب عن مكان الجريمة | alibi | Su coartada no convenció a nadie. | حجة غيابه لم تُقنع أحدًا. | His alibi convinced nobody. | 🕰️
+el alegato | المرافعة | closing speech, plea | El alegato de la abogada duró una hora. | استمرت مرافعة المحامية ساعة. | The lawyer's closing speech lasted an hour. | 🗣️
+el veredicto | قرار هيئة المحلّفين | verdict | El veredicto se conocerá el viernes. | سيُعرف القرار يوم الجمعة. | The verdict will be known on Friday. | 📜
+la presunción de inocencia | قرينة البراءة | presumption of innocence | La presunción de inocencia protege a todos. | قرينة البراءة تحمي الجميع. | The presumption of innocence protects everyone. | 🛡️
+el atenuante | الظرف المخفِّف | mitigating circumstance | Confesar puede ser un atenuante. | قد يكون الاعتراف ظرفًا مخفّفًا. | Confessing can be a mitigating circumstance. | 🪶
+absolver | يبرّئ | to acquit | El juez decidió absolver a la enfermera. | قرّر القاضي تبرئة الممرضة. | The judge decided to acquit the nurse. | 🕊️
+comparecer | يمثُل أمام المحكمة | to appear in court | Tendrá que comparecer el lunes a las diez. | عليه أن يمثُل أمام المحكمة يوم الاثنين في العاشرة. | He'll have to appear in court on Monday at ten. | 🚪
+desestimar | يردّ (طلبًا) | to dismiss, to reject | El tribunal puede desestimar la petición. | يمكن للمحكمة أن تردّ الطلب. | The court may dismiss the request. | 🚫
+* La testigo {compareció} con media hora de retraso. | مثُلت الشاهدة متأخرة نصف ساعة. | The witness appeared half an hour late.
+* El tribunal {desestimó} la demanda por falta de pruebas. | ردّت المحكمة الدعوى لعدم كفاية الأدلة. | The court dismissed the claim for lack of evidence.
+* La {absolvieron} de todos los cargos. | برّؤوها من جميع التهم. | She was acquitted of all charges.
+* El {fiscal} interrogó al portero del edificio. | استجوب المدّعي العام بوّاب المبنى. | The prosecutor questioned the building's caretaker.
+* Sin pruebas, prevalece la {presunción de inocencia}. | بلا أدلة تسود قرينة البراءة. | Without evidence, the presumption of innocence prevails.
+* Los nueve miembros del {jurado} votaron en secreto. | صوّت أعضاء هيئة المحلّفين التسعة سرًا. | The nine members of the jury voted in secret.
+
+@lesson S1 | Defender un caso | ندافع عن قضية | Defending a case
+intro | نعرض الوقائع بهدوء، ونبيّن ما ثبت وما لم يثبت، ثم نطلب ما نريد بوضوح. | We set out the facts calmly, show what is proven and what isn't, and then ask clearly for what we want.
+sum | ثبت: Ha quedado probado que. لا دليل: No hay prueba alguna de que + subjuntivo. الطلب: Solicito que. | Proven: Ha quedado probado que. No proof: No hay prueba alguna de que + subjunctive. The request: Solicito que.
+# Exponer los hechos | عرض الوقائع | Setting out the facts
+rule | ما ثبت يأتي بصيغة indicativo: Ha quedado probado que estaba en casa. | What is proven takes the indicative: Ha quedado probado que estaba en casa.
+rule | نفي الدليل يطلب subjuntivo: No hay prueba alguna de que mintiera. | Denying the evidence takes the subjunctive: No hay prueba alguna de que mintiera.
+rule | alguno بعد الاسم في النفي أقوى من ninguno قبله: sin duda alguna. | In a negative, alguno after the noun is stronger than ninguno before it: sin duda alguna.
+- según consta en el acta | وفق ما ورد في المحضر | as stated in the record
+- ha quedado probado que | ثبت أن | it has been proven that
+- sin prueba alguna | بلا أي دليل | without any proof whatsoever
+- los hechos se remontan a | تعود الوقائع إلى | the events date back to
+- alegar | يحتجّ بـ | to plead, to claim
+> Según consta en el acta, la puerta no estaba forzada. | وفق ما ورد في المحضر، لم يكن الباب مكسورًا. | According to the record, the door had not been forced.
+> No hay prueba alguna de que mi cliente saliera esa noche. | لا يوجد أي دليل على أن موكّلي خرج تلك الليلة. | There's no proof whatsoever that my client went out that night.
+? Ha quedado probado que la caja ___ vacía aquella noche. | estaba / estuviera / esté | حقيقة ثابتة: indicativo. | A proven fact: indicative.
+? No existe prueba alguna de que ella ___ la carta. | firmara / firmó / firmaba | نفي الدليل: subjuntivo. | Denied evidence: subjunctive.
+? Lo acusan sin prueba ___. | alguna / alguno / algún | بعد اسم مؤنث: alguna. | After a feminine noun: alguna.
+? Según ___ en el acta, llegó a las nueve. | consta / constar / constan | العبارة: según consta en. | The phrase: según consta en.
+? Los hechos se ___ a 2019. | remontan / montan / levantan | يعود إلى زمن: remontarse a. | To date back: remontarse a.
+? El conductor ___ que el semáforo estaba en verde. | alegó / absolvió / compareció | يحتجّ بـ: alegar que. | To claim in defence: alegar que.
+# Pedir y concluir | نطلب ونختم | Asking and concluding
+rule | الطلب الرسمي مع subjuntivo: Solicito que se archive el caso. | A formal request takes the subjunctive: Solicito que se archive el caso.
+rule | الشك لمصلحة المتهم: más allá de toda duda razonable. | Doubt favours the accused: más allá de toda duda razonable.
+rule | a falta de + اسم = لعدم وجود: a falta de pruebas. | a falta de + noun = for lack of: a falta de pruebas.
+- la carga de la prueba | عبء الإثبات | the burden of proof
+- la duda razonable | الشك المعقول | reasonable doubt
+- a falta de pruebas | لعدم وجود أدلة | for lack of evidence
+- archivar el caso | يحفظ القضية | to close the case
+- en legítima defensa | دفاعًا عن النفس | in self-defence
+> La carga de la prueba recae en quien acusa. | عبء الإثبات يقع على من يتّهم. | The burden of proof falls on the accuser.
+> Por todo ello, solicito que se absuelva a mi clienta. | لكل ما سبق أطلب تبرئة موكّلتي. | For all these reasons, I ask that my client be acquitted.
+? Solicito que se ___ al último testigo. | escuche / escucha / escuchará | solicitar que + subjuntivo. | solicitar que + subjunctive.
+? Lo dejaron en libertad, a ___ de pruebas. | falta / fallo / faltar | العبارة: a falta de. | The phrase: a falta de.
+? La carga de la prueba ___ en quien acusa. | recae / recurre / recorre | يقع العبء على: recaer en. | A burden falls on: recaer en.
+? Empujó al ladrón en legítima ___. | defensa / ofensa / defensor | العبارة: en legítima defensa. | The phrase: en legítima defensa.
+? Debe demostrarse más ___ de toda duda razonable. | allá / acá / lejos | العبارة: más allá de. | The phrase: más allá de.
+? Como nadie denunció, el juez ___ el caso. | archivó / firmó / cometió | أغلق القضية: archivar. | He closed it: archivar.
+
+@words W2 | القانون والإدارة | Law and administration
+el expediente | الملف الرسمي | file, proceedings | Han abierto un expediente contra la empresa. | فتحوا ملفًا رسميًا ضد الشركة. | They have opened proceedings against the company. | 📁
+la normativa | مجموعة اللوائح | regulations | La normativa prohíbe construir en la costa. | تمنع اللوائح البناء على الساحل. | The regulations forbid building on the coast. | 📘
+el recurso | الطعن (القانوني) | (legal) appeal | Tiene diez días para presentar un recurso. | لديك عشرة أيام لتقديم طعن. | You have ten days to lodge an appeal. | 📨
+la jurisprudencia | السوابق القضائية | case law | La jurisprudencia respalda nuestra tesis. | السوابق القضائية تدعم رأينا. | Case law supports our argument. | 📚
+el requerimiento | الإخطار الرسمي بطلب شيء | formal demand, official request | Recibimos un requerimiento del ayuntamiento. | تلقّينا إخطارًا رسميًا من البلدية. | We received an official request from the council. | 📬
+el infractor | المخالف | offender | El infractor pagará una multa de cien euros. | سيدفع المخالف غرامة قدرها مئة يورو. | The offender will pay a hundred-euro fine. | 🚓
+derogar | يُلغي (قانونًا) | to repeal | El Parlamento votó derogar la ley. | صوّت البرلمان على إلغاء القانون. | Parliament voted to repeal the law. | 🗑️
+acreditar | يُثبت بوثيقة | to prove (with documents) | Hay que acreditar tres años de experiencia. | يجب إثبات خبرة ثلاث سنوات. | You must prove three years' experience. | 🪪
+eximir | يُعفي | to exempt | Ese certificado te puede eximir del examen. | يمكن أن تعفيك تلك الشهادة من الامتحان. | That certificate can exempt you from the exam. | 🎟️
+subsanar | يصحّح (خللًا في طلب) | to correct, to put right | Dispone de una semana para subsanar el error. | أمامك أسبوع لتصحيح الخطأ. | You have a week to put the mistake right. | 🩹
+vigente | ساري المفعول | in force | La ley vigente es de 1998. | القانون الساري يعود إلى سنة 1998. | The law in force dates from 1998. | ✅
+preceptivo | إلزامي بحكم القانون | mandatory (by law) | Falta el informe preceptivo del médico. | ينقص تقرير الطبيب الإلزامي. | The mandatory medical report is missing. | 📋
+* La ley fue {derogada} el año pasado. | أُلغي القانون السنة الماضية. | The law was repealed last year.
+* Quedan {eximidos} del pago los menores de edad. | يُعفى القاصرون من الدفع. | Minors are exempt from payment.
+* Contesta al {requerimiento} antes del día quince. | ردّ على الإخطار قبل اليوم الخامس عشر. | Reply to the official request before the fifteenth.
+* El {expediente} lleva meses en un cajón. | الملف في درج منذ أشهر. | The file has been in a drawer for months.
+* ¿Puede usted {acreditar} su domicilio? | هل يمكن لحضرتك إثبات عنوان سكنك؟ | Can you provide proof of address?
+* Nuestro {recurso} fue rechazado sin explicación. | رُفض طعننا بلا تفسير. | Our appeal was rejected without explanation.
+
+@lesson G1 | El lenguaje administrativo | لغة الإدارة | Administrative language
+intro | الرسائل الرسمية تتكلم لغة خاصة: لا «أنا» فيها ولا «أنت». نتعلّم أن نفهمها وأن نعيدها إلى إسبانية واضحة. | Official letters speak a language of their own, with no “I” and no “you”. We learn to understand it and turn it back into plain Spanish.
+sum | se comunica، el abajo firmante، dicho plazo. وصيغة futuro de subjuntivo للقراءة فقط: hubiere، fuere. | se comunica, el abajo firmante, dicho plazo. And the future subjunctive, for reading only: hubiere, fuere.
+# Fórmulas de oficina | عبارات المكاتب | Office formulas
+rule | نخفي الفاعل بـ se: Se comunica a los vecinos que… | The doer hides behind se: Se comunica a los vecinos que…
+rule | dicho بلا أداة قبل الاسم = المذكور: en dicho plazo. أما citado فمع الأداة: en el citado plazo. | dicho with no article before the noun = the aforesaid: en dicho plazo. But citado keeps it: en el citado plazo.
+rule | participio يفتح الجملة: Finalizado el plazo, no se admitirán solicitudes. | A participle opens the sentence: Finalizado el plazo, no se admitirán solicitudes.
+- el abajo firmante | الموقّع أدناه | the undersigned
+- en dicho plazo | خلال المهلة المذكورة | within that period
+- a los efectos oportunos | للإجراء اللازم | for the appropriate purposes
+- proceder al pago | يقوم بالدفع | to make payment
+- hacer constar | يثبت كتابةً | to state for the record
+> Se comunica a los interesados que la oficina permanecerá cerrada. | يُعلَم المعنيون بأن المكتب سيبقى مغلقًا. | Those concerned are informed that the office will remain closed.
+> Revisada la documentación, se aprueba la ayuda. | بعد مراجعة الوثائق تتم الموافقة على المساعدة. | The documents having been reviewed, the grant is approved.
+? ___ comunica a los vecinos el corte de agua del martes. | Se / Le / Lo | نخفي الفاعل: se comunica. | The doer is hidden: se comunica.
+? ___ el plazo, no se aceptarán más solicitudes. | Finalizado / Finalizada / Finalizando | plazo مذكر، والمهلة انتهت: finalizado. | plazo is masculine and it has ended: finalizado.
+? El plazo es de un mes. En ___ plazo deberá pagar. | dicho / el dicho / dicha | dicho بلا أداة ومع المذكر. | dicho: no article, masculine here.
+? El abajo ___ declara que los datos son ciertos. | firmante / firmado / firma | الذي يوقّع: firmante. | The one who signs: firmante.
+? En español claro, «proceder al pago» es ___. | pagar / cobrar / reclamar | إسبانية واضحة: فعل واحد. | Plain Spanish uses one verb: pagar.
+? ___ las solicitudes, se publicará la lista. | Examinadas / Examinados / Examinando | solicitudes مؤنث جمع: examinadas. | solicitudes is feminine plural: examinadas.
+# El futuro de subjuntivo | مستقبل الـ subjuntivo | The future subjunctive
+rule | نجده اليوم في القوانين والأمثال فقط. الصيغة: hubiera ← hubiere، fuera ← fuere. | Today it lives only in laws and proverbs. The form: hubiera → hubiere, fuera → fuere.
+rule | يعبّر عن حالة محتملة: Quien causare daños deberá repararlos. | It expresses a possible case: Quien causare daños deberá repararlos.
+rule | نحن نقول اليوم presente de subjuntivo: Quien cause daños… | Today we use the present subjunctive: Quien cause daños…
+= causare = cause | causar | causar
+= hubiere = haya | haber | haber
+= incumpliere = incumpla | incumplir | incumplir
+- sea cual fuere | أيًّا كان | whatever it may be
+- si procediere | إن كان ذلك واجبًا | should it be applicable
+- quien incumpliere | من يخالف | whoever fails to comply
+> Donde fueres, haz lo que vieres. | حيثما ذهبت فافعل ما ترى الناس يفعلون. | When in Rome, do as the Romans do.
+> El que infringiere esta norma será sancionado. | من يخالف هذه القاعدة يُعاقب. | Anyone who breaks this rule shall be fined.
+? «Quien causare daños» equivale hoy a «quien ___ daños». | cause / causó / causaba | presente de subjuntivo بدل الصيغة القديمة. | Today: the present subjunctive.
+? Artículo 7: «Si ___ testigos, serán escuchados». | hubiere / hubiese habido / haber | نص قانوني عن حالة محتملة: hubiere. | A legal text, a possible case: hubiere.
+? El refrán dice: «Donde fueres, haz lo que ___». | vieres / veías / verás | مثل قديم: fueres، vieres. | An old proverb: fueres, vieres.
+? Todos pagarán, sea cual ___ su edad. | fuere / fue / será | العبارة الثابتة: sea cual fuere. | The set phrase: sea cual fuere.
+? En una charla entre amigos, «si tuvieres tiempo» suena ___. | anticuado / normal / juvenil | لا يُستعمل اليوم في الكلام. | It is not used in speech today.
+? El futuro de subjuntivo de «incumplir» es ___. | incumpliere / incumpliera / incumplirá | النهاية -re: incumpliere. | The ending is -re: incumpliere.
+
+@lesson G2 | Conectores formales | الروابط الرسمية | Formal connectors
+intro | القرار القانوني سلسلة أسباب ونتائج. نتعلّم الروابط التي تحمل هذه السلسلة، وكل رابط بحرفه الصحيح. | A legal decision is a chain of reasons and results. We learn the connectors that hold it together, each with its right preposition.
+sum | السند: en virtud de، conforme a، habida cuenta de. النتيجة: por ende، por consiguiente. التحفظ: no obstante. | Basis: en virtud de, conforme a, habida cuenta de. Result: por ende, por consiguiente. Reservation: no obstante.
+# Basarse en una norma | الاستناد إلى قاعدة | Resting on a rule
+rule | السند القانوني: en virtud de + اسم، conforme a + اسم. | The legal basis: en virtud de + noun, conforme a + noun.
+rule | السبب الذي نراعيه: habida cuenta de + اسم، أو habida cuenta de que. | A reason taken into account: habida cuenta de + noun, or habida cuenta de que.
+rule | en aras de = في سبيل هدف نبيل: en aras de la transparencia. | en aras de = for the sake of a worthy aim: en aras de la transparencia.
+- en virtud de | بموجب | by virtue of
+- conforme a | وفقًا لـ | in accordance with
+- habida cuenta de | مع مراعاة | in view of
+- en aras de | في سبيل | for the sake of
+- a tenor de | استنادًا إلى نص | according to, judging by
+> En virtud del artículo 5, se concede la beca. | بموجب المادة 5 تُمنح المنحة الدراسية. | By virtue of Article 5, the grant is awarded.
+> Habida cuenta de su edad, el juez redujo la pena. | مراعاةً لسنّه خفّف القاضي العقوبة. | In view of his age, the judge reduced the sentence.
+? En ___ del contrato, el dueño debe pagar la reparación. | virtud / virtudes / valor | العبارة: en virtud de. | The phrase: en virtud de.
+? Actuamos conforme ___ la ley. | a / de / con | conforme a + اسم. | conforme a + noun.
+? ___ cuenta de la lluvia, se aplaza el acto. | Habida / Habido / Habiendo | cuenta مؤنث: habida cuenta de. | cuenta is feminine: habida cuenta de.
+? Se publicarán los sueldos en ___ de la transparencia. | aras / alas / eras | في سبيل: en aras de. | For the sake of: en aras de.
+? A ___ de lo dispuesto en la ley, el plazo ha vencido. | tenor / temor / través | استنادًا إلى نص: a tenor de. | According to the text: a tenor de.
+? Habida cuenta ___ nadie se opone, queda aprobado. | de que / que / de | قبل جملة: habida cuenta de que. | Before a clause: habida cuenta de que.
+# Oponer y concluir | نعارض ونستنتج | Opposing and concluding
+rule | تحفّظ: no obstante، ahora bien. وضمان حق آخر: sin perjuicio de. | A reservation: no obstante, ahora bien. Keeping another right safe: sin perjuicio de.
+rule | إضافة: asimismo. نتيجة: por ende، por consiguiente. | Adding: asimismo. Result: por ende, por consiguiente.
+rule | استثناء: salvo que + subjuntivo: salvo que se indique lo contrario. | Exception: salvo que + subjunctive: salvo que se indique lo contrario.
+- no obstante | ومع ذلك | nevertheless
+- asimismo | كذلك | likewise, also
+- por ende | ومن ثَمّ | hence
+- por consiguiente | وبالتالي | consequently
+- sin perjuicio de | دون المساس بـ | without prejudice to
+> No aportó pruebas; por consiguiente, se desestima el recurso. | لم يقدّم أدلة، وبالتالي يُردّ الطعن. | He gave no evidence; consequently, the appeal is dismissed.
+> Pagará la multa, sin perjuicio de su derecho a recurrir. | يدفع الغرامة دون المساس بحقه في الطعن. | He shall pay the fine, without prejudice to his right to appeal.
+? El alumno copió; por ___, su examen queda anulado. | ende / donde / encima | النتيجة: por ende. | A result: por ende.
+? La oferta es buena; ___, tiene un riesgo que conviene conocer. | ahora bien / por ende / asimismo | تحفّظ: ahora bien. | A reservation: ahora bien.
+? Se entrega el informe. ___, se adjuntan dos planos. | Asimismo / No obstante / Por ende | إضافة: asimismo. | Adding: asimismo.
+? La sala abre a las nueve, salvo que se ___ lo contrario. | indique / indica / indicará | salvo que + subjuntivo. | salvo que + subjunctive.
+? Podrá cobrar la ayuda, sin ___ de otros beneficios. | perjuicio / prejuicio / juicio | perjuicio = ضرر، prejuicio = حكم مسبق. | perjuicio = harm; prejuicio = prejudice.
+? Reconoce la deuda; no ___, se niega a pagarla. | obstante / obstáculo / bastante | تعارض: no obstante. | A contrast: no obstante.
+
+@lesson R1 | El juicio del gallo Canelo | محاكمة الديك كانيلو | The trial of Canelo the rooster
+intro | محاكمة متخيَّلة في قرية: جار من المدينة يشتكي على ديك. اقرأ حجج الطرفين ثم حكم القاضية. | An imagined village trial: a neighbour from the city sues over a rooster. Read both sides' arguments, then the judge's ruling.
+sum | قرأنا محاكمة قصيرة: الشكوى، والدفاع، والحكم، وتعابير كل طرف. | We read a short trial: the complaint, the defence, the ruling, and the language of each side.
+# En la sala | في القاعة | In court
+rule | لاحظ: كل طرف يصف الديك بكلمات تخدم حجته. | Notice how each side describes the rooster in words that serve its case.
+- el gallo | الديك | rooster
+- el demandante | المدّعي | plaintiff
+- la vista | جلسة المحكمة | hearing
+- la sentencia | الحكم | ruling
+> El demandante, llegado de la capital en mayo, pedía silencio antes de las ocho. | طالب المدّعي، وقد وصل من العاصمة في أيار، بالهدوء قبل الثامنة. | The plaintiff, who had come from the capital in May, wanted silence before eight.
+> «Ese animal es una alarma sin botón de apagado», alegó su abogado. | احتجّ محاميه: «هذا الحيوان منبّه بلا زر إيقاف». | “That animal is an alarm with no off switch,” his lawyer argued.
+> La dueña, doña Remedios, llevó a la vista una sola prueba: una foto de 1931. | أحضرت المالكة السيدة ريميديوس إلى الجلسة دليلًا واحدًا: صورة من سنة 1931. | The owner, Doña Remedios, brought one single exhibit to the hearing: a photo from 1931.
+> «Es el corral de mi abuela. El gallo ya estaba; el señor, no.» | «هذه حظيرة جدتي. الديك كان هنا، أما السيد فلا.» | “It's my grandmother's yard. The rooster was already here; the gentleman was not.”
+> La jueza lo resolvió en dos líneas: quien compra casa en el campo compra sus sonidos. | حسمت القاضية الأمر في سطرين: من يشتري بيتًا في الريف يشتري أصواته أيضًا. | The judge settled it in two lines: buy a house in the country and you buy its sounds.
+> Al salir, el demandante preguntó, en voz baja, cuánto costaba una gallina. | عند الخروج سأل المدّعي بصوت منخفض كم ثمن الدجاجة. | On the way out, the plaintiff asked in a low voice how much a hen cost.
+? El demandante se queja de ___. | el ruido / el olor / los precios | طالب بالهدوء قبل الثامنة. | He wanted silence before eight.
+? El abogado compara al gallo con ___. | un despertador / un músico / un vecino | منبّه بلا زر إيقاف. | An alarm with no off switch.
+? La foto demuestra que en la casa ___. | siempre hubo gallos / vivía el demandante / no hay corral | الديك كان هناك قبل المدّعي. | Roosters were there before the plaintiff.
+? La jueza da la razón a ___. | doña Remedios / el demandante / ninguno de los dos | من يشتري البيت يشتري أصواته. | Whoever buys the house buys its sounds.
+? La sentencia de la jueza fue ___. | breve / interminable / ambigua | في سطرين فقط. | Only two lines long.
+? La última frase sugiere que el demandante ___. | empieza a adaptarse / va a recurrir / vende la casa | يسأل عن ثمن دجاجة. | He asks the price of a hen.
+# El lenguaje de la sala | لغة القاعة | The language of the court
+rule | الأفعال الثابتة: dictar sentencia، presentar una demanda، aportar una prueba. | Fixed verb pairs: dictar sentencia, presentar una demanda, aportar una prueba.
+rule | dar la razón a = يقرّ بأن الشخص على حق: La jueza le dio la razón. | dar la razón a = to find in favour of: La jueza le dio la razón.
+- dictar sentencia | يُصدر الحكم | to pass judgment
+- presentar una demanda | يرفع دعوى | to file a lawsuit
+- aportar una prueba | يقدّم دليلًا | to provide evidence
+- dar la razón a | يقرّ بأنه على حق | to agree that someone is right
+- perder el pleito | يخسر القضية | to lose the case
+> El juez dictará sentencia en marzo. | سيُصدر القاضي الحكم في آذار. | The judge will pass judgment in March.
+> Más vale un mal acuerdo que un buen pleito. | تسوية سيئة خير من دعوى جيدة. | A bad settlement is better than a good lawsuit.
+? La jueza ___ sentencia el mismo día. | dictó / dijo / hizo | العبارة: dictar sentencia. | The phrase: dictar sentencia.
+? Los vecinos ___ una demanda contra el bar. | presentaron / dictaron / derogaron | العبارة: presentar una demanda. | The phrase: presentar una demanda.
+? El tribunal le dio la ___ a la dueña. | razón / verdad / justicia | العبارة: dar la razón a. | The phrase: dar la razón a.
+? La defensa ___ una prueba decisiva: un vídeo. | aportó / apartó / apretó | يقدّم دليلًا: aportar. | To provide evidence: aportar.
+? Más vale un mal acuerdo ___ un buen pleito. | que / de / como | más vale … que. | más vale … que.
+? Gastó una fortuna en abogados y aun así ___ el pleito. | perdió / faltó / cayó | العبارة: perder el pleito. | The phrase: perder el pleito.
+
+@lesson Q1 | Repaso: unidad 74 | مراجعة الوحدة 74 | Review: unit 74
+intro | مراجعة كلمات المحكمة، ولغة الإدارة، والروابط الرسمية. | A review of courtroom words, administrative language and formal connectors.
+sum | راجعنا الوحدة 74. التالي نضحك: الفكاهة والسخرية وألعاب الكلمات. | Unit 74 reviewed. Next we laugh: humour, irony and wordplay.
+words
+# Visto para sentencia | جاهز للحكم | Ready for judgment
+rule | السند: en virtud de، conforme a. النتيجة: por ende. التحفظ: no obstante. | Basis: en virtud de, conforme a. Result: por ende. Reservation: no obstante.
+rule | ثبت + indicativo، لا دليل على + subjuntivo، نطلب أن + subjuntivo. | Proven + indicative; no proof that + subjunctive; request that + subjunctive.
+- visto para sentencia | جاهز لإصدار الحكم | ready for judgment
+- con arreglo a | وفقًا لـ | in accordance with
+- sentar precedente | يصبح سابقة يُستند إليها | to set a precedent
+- hacer la vista gorda | يتغاضى | to turn a blind eye
+> El caso quedó visto para sentencia. | أصبحت القضية جاهزة لإصدار الحكم. | The case was ready for judgment.
+> Esta decisión sentará precedente. | سيصبح هذا القرار سابقة. | This decision will set a precedent.
+? No hay prueba alguna de que el portero ___ la llave. | tuviera / tenía / tuvo | نفي الدليل: subjuntivo. | Denied evidence: subjunctive.
+? Estaba en el cine con cien testigos: tiene una buena ___. | coartada / sentencia / normativa | حجة الغياب: la coartada. | An alibi: la coartada.
+? ___ la reunión, los asistentes firmaron el acta. | Terminada / Terminado / Terminar | reunión مؤنث: terminada. | reunión is feminine: terminada.
+? El guardia lo vio todo, pero hizo la vista ___. | gorda / corta / larga | يتغاضى: hacer la vista gorda. | To turn a blind eye: hacer la vista gorda.
+? La ley exige ese informe: es ___. | preceptivo / infractor / derogado | يفرضه القانون: preceptivo. | Required by law: preceptivo.
+? En ___ del artículo 12, se anula la multa. | virtud / aras / perjuicio | بموجب: en virtud de. | Under: en virtud de.
+? La ley ya no existe: la ___ en 2015. | derogaron / absolvieron / eximieron | يُلغي قانونًا: derogar. | To repeal: derogar.
+? Faltaba un sello y me dieron diez días para ___ el error. | subsanar / alegar / comparecer | يصحّح خللًا: subsanar. | To put right: subsanar.

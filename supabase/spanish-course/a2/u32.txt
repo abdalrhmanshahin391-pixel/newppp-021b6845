@@ -1,0 +1,208 @@
+@unit 32 | مراجعة A2 والاختبار | A2 review and test
+
+@words W1 | الأخبار وكلمات الربط | News and linking words
+la noticia | الخبر | piece of news | Tengo una buena noticia. | عندي خبر جيد. | I have some good news. | 📰
+la causa | السبب (ما أدى إلى حدث) | cause | Nadie sabe la causa del accidente. | لا أحد يعرف سبب الحادث. | No one knows the cause of the accident. | ❓
+la razón | الحق، المبرّر | reason; being right | Tienes razón, es muy tarde. | معك حق، الوقت متأخر جدًا. | You're right, it's very late. | 👍
+la diferencia | الفرق | difference | ¿Cuál es la diferencia de precio? | ما الفرق في السعر؟ | What's the difference in price? | ⚖️
+la mayoría | الأغلبية، معظم | majority, most | La mayoría de los alumnos ha llegado. | وصل معظم الطلاب. | Most of the students have arrived. | 👥
+la decisión | القرار | decision | Fue una decisión difícil. | كان قرارًا صعبًا. | It was a difficult decision. | 🚦
+el detalle | التفصيل | detail | No olvides ningún detalle. | لا تنسَ أي تفصيل. | Don't forget a single detail. | 🔎
+al principio | في البداية | at first | Al principio no entendía nada. | في البداية لم أكن أفهم شيئًا. | At first I didn't understand anything. | 🌱
+por fin | أخيرًا | at last | ¡Por fin has llegado! | وصلت أخيرًا! | You've arrived at last! | 🏁
+al revés | بالمقلوب، بالعكس | the other way round, inside out | Llevas el jersey al revés. | تلبس الكنزة بالمقلوب. | You're wearing your jumper inside out. | 🔃
+por ejemplo | على سبيل المثال | for example | Me gusta la fruta, por ejemplo, las uvas. | أحب الفواكه، مثل العنب. | I like fruit, grapes for example. | 🍇
+al menos | على الأقل | at least | Duermo al menos siete horas. | أنام سبع ساعات على الأقل. | I sleep at least seven hours. | 🛏️
+* Las {noticias} de hoy son buenas. | أخبار اليوم جيدة. | Today's news is good.
+* Hay que tomar una {decisión} esta semana. | يجب أن نتخذ قرارًا هذا الأسبوع. | We have to make a decision this week.
+* ¡Por {fin} es viernes! | وأخيرًا جاء يوم الجمعة! | It's Friday at last!
+* La {mayoría} de mis amigos vive en Amán. | معظم أصدقائي يعيشون في عمّان. | Most of my friends live in Amman.
+* No tienes {razón}: el banco abre a las nueve. | لست على حق: البنك يفتح في التاسعة. | You're wrong: the bank opens at nine.
+* No veo ninguna {diferencia} entre los dos. | لا أرى أي فرق بين الاثنين. | I can't see any difference between the two.
+
+@lesson S1 | Mi historia | قصتي | My story
+intro | نحكي قصة حياتنا في دقيقة: أين وُلدنا وماذا عشنا، ثم أحلامنا للسنوات القادمة. | We tell the story of our life in one minute: where we were born, what we have lived through, and our dreams for the coming years.
+sum | Nací en Irbid. A los seis años… Dos años después… وللمستقبل: Mi sueño es… Me gustaría… | Nací en Irbid. A los seis años… Dos años después… And for the future: Mi sueño es… Me gustaría…
+# De dónde vengo | من أين أتيت | Where I come from
+rule | المحطات بالماضي indefinido: Nací en 1999. Empecé el colegio a los seis años. | The key moments take the indefinido: Nací en 1999. Empecé el colegio a los seis años.
+rule | الترتيب: al principio، dos años después، al final. والعمر: a los veinte años. | The order: al principio, dos años después, al final. Age: a los veinte años.
+- Nací en Irbid. | وُلدت في إربد. | I was born in Irbid.
+- Crecí en un pueblo. | كبرت في قرية. | I grew up in a village.
+- a los seis años | في السادسة من عمري | at the age of six
+- dos años después | بعد سنتين | two years later
+- Terminé la carrera en 2021. | أنهيت دراستي الجامعية عام 2021. | I finished my degree in 2021.
+> Crecí en Zarqa y a los dieciocho años me mudé a Amán. | كبرت في الزرقاء، وفي الثامنة عشرة انتقلت إلى عمّان. | I grew up in Zarqa and at eighteen I moved to Amman.
+> Al principio echaba de menos a mis padres. | في البداية كنت أشتاق إلى والديّ. | At first I missed my parents.
+? Yo ___ en Irbid en 1999. | nací / nació / nazco | yo في الماضي: nací. | yo in the past: nací.
+? ___ los seis años empecé el colegio. | A / En / De | العمر: a los seis años. | Age: a los seis años.
+? Me mudé en 2015. Dos años ___, en 2017, volví. | después / desde / dentro | من 2015 إلى 2017: dos años después. | From 2015 to 2017: dos años después.
+? De ___, Omar quería ser piloto. | pequeño / pequeña / pequeños | Omar مذكر مفرد: de pequeño. | Omar is a man: de pequeño.
+? Terminé la carrera ___ dos años y ahora trabajo. | hace / desde / dentro de | قبل سنتين: hace. | Two years ago: hace.
+? ___ principio no conocía a nadie. | Al / En / Por | العبارة: al principio. | The phrase: al principio.
+# Adónde voy | إلى أين أمضي | Where I'm going
+rule | للأحلام: Mi sueño es + مصدر. Me gustaría + مصدر. Sueño con + مصدر. | For dreams: Mi sueño es + infinitive. Me gustaría + infinitive. Sueño con + infinitive.
+rule | dentro de = بعد مدة من الآن: Dentro de un año viviré en Quito. | dentro de = in (some time from now): Dentro de un año viviré en Quito.
+- Mi sueño es ser médica. | حلمي أن أصبح طبيبة. | My dream is to be a doctor.
+- Me gustaría vivir aquí. | أودّ أن أعيش هنا. | I'd like to live here.
+- Espero volver pronto. | آمل أن أعود قريبًا. | I hope to come back soon.
+- dentro de dos años | بعد سنتين من الآن | in two years' time
+- algún día | يومًا ما | some day
+> Me gustaría abrir una farmacia en mi barrio. | أودّ أن أفتح صيدلية في حيّي. | I'd like to open a pharmacy in my neighbourhood.
+> Sueño con escribir un libro algún día. | أحلم أن أكتب كتابًا يومًا ما. | I dream of writing a book some day.
+? Mi sueño ___ abrir una escuela de música. | es / está / hay | الحلم هو: es. | My dream is: es.
+? Me ___ trabajar en un hospital. | gustaría / gustarías / gustaríamos | مع مصدر واحد: me gustaría. | With one infinitive: me gustaría.
+? ___ de dos años seré ingeniera. | Dentro / Desde / Después | بعد سنتين من الآن: dentro de. | Two years from now: dentro de.
+? Sueño ___ viajar por toda América. | con / de / a | soñar con + مصدر. | soñar con + infinitive.
+? Espero ___ el examen de junio. | aprobar / apruebo / aprobado | esperar + مصدر. | esperar + infinitive.
+? ¡Hablaré español como tú ___ día! | algún / alguno / ninguno | قبل اسم مذكر مفرد: algún. | Before a masculine singular noun: algún.
+
+@words W2 | الأحلام والتقدّم | Dreams and progress
+el sueño | الحلم، النعاس | dream; sleepiness | Mi sueño es tener una librería. | حلمي أن تكون عندي مكتبة لبيع الكتب. | My dream is to have a bookshop. | 🌙
+el futuro | المستقبل | future | Nadie conoce el futuro. | لا أحد يعرف المستقبل. | No one knows the future. | 🔮
+la oportunidad | الفرصة | opportunity | Este viaje es una gran oportunidad. | هذه الرحلة فرصة عظيمة. | This trip is a great opportunity. | 🚪
+el fracaso | الفشل | failure | Un fracaso no es el final. | الفشل ليس النهاية. | A failure is not the end. | 📉
+el esfuerzo | الجهد | effort | Aprendió español con mucho esfuerzo. | تعلّم الإسبانية بجهد كبير. | He learnt Spanish with a lot of effort. | 💪
+la meta | الهدف، خط النهاية | goal, finishing line | Mi meta es hablar con mis vecinos. | هدفي أن أتكلم مع جيراني. | My goal is to talk with my neighbours. | 🎯
+el progreso | التقدّم | progress | El profesor ha visto tu progreso. | لاحظ المعلّم تقدّمك. | The teacher has seen your progress. | 📈
+conseguir | يحصل على، ينجح في | to get, to manage to | Quiere conseguir una beca. | يريد أن يحصل على منحة. | He wants to get a scholarship. | 🥇
+intentar | يحاول | to try | Voy a intentar llegar a tiempo. | سأحاول أن أصل في الوقت. | I'll try to arrive on time. | 🧗
+aprobar | ينجح (في امتحان) | to pass (an exam) | No es fácil aprobar este examen. | ليس سهلًا النجاح في هذا الامتحان. | It isn't easy to pass this exam. | ✅
+soñar | يحلم | to dream | Es gratis soñar. | الحلم مجاني. | Dreaming is free. | 💤
+imaginar | يتخيّل | to imagine | ¿Puedes imaginar una vida sin móvil? | هل يمكنك أن تتخيّل حياة بلا هاتف؟ | Can you imagine a life without a phone? | 💡
+* Lo {intenté} tres veces y al final lo hice. | حاولت ثلاث مرات وفي النهاية فعلتها. | I tried three times and in the end I did it.
+* ¡He {aprobado} todos los exámenes! | نجحت في كل الامتحانات! | I've passed all my exams!
+* Ha {conseguido} el trabajo de sus sueños. | حصلت على وظيفة أحلامها. | She has got her dream job.
+* Anoche {soñé} con mi abuela. | حلمت أمس بجدتي. | I dreamt about my grandmother last night.
+* Cuéntame tus planes para el {futuro}. | حدّثني عن خططك للمستقبل. | Tell me your plans for the future.
+* Sin {esfuerzo} no hay progreso. | لا تقدّم بلا جهد. | No progress without effort.
+
+@lesson G1 | Todos los pasados | كل صيغ الماضي | All the past tenses
+intro | عندنا الآن أربع طرق للماضي. نجمعها ونتعلّم كيف نختار بينها بكلمة صغيرة في الجملة. | We now have four ways to talk about the past. We bring them together and learn to choose with the help of one small word in the sentence.
+sum | hoy: he hecho. ayer: hice. antes: hacía. ثم الأقدم من كل ذلك: había hecho. | hoy: he hecho. ayer: hice. antes: hacía. And earlier than all of these: había hecho.
+# He hecho, hice, hacía, había hecho | أي ماضٍ أختار؟ | Which past?
+rule | hoy، esta semana، ya، todavía no + he hecho. أما ayer، en 2019 + hice. | hoy, esta semana, ya, todavía no + he hecho. But ayer, en 2019 + hice.
+rule | عادة قديمة: De niño jugaba. وحدث سبق حدثًا آخر: Cuando llegué، ya había salido. | An old habit: De niño jugaba. An action before another one: Cuando llegué, ya había salido.
+rule | في أمريكا اللاتينية يقولون غالبًا hice حيث تقول إسبانيا he hecho: Hoy comí tarde. | Latin America often says hice where Spain says he hecho: Hoy comí tarde.
+- Hoy he comido tarde. | اليوم أكلت متأخرًا. | I ate late today.
+- Ayer comí en casa. | أمس أكلت في البيت. | Yesterday I ate at home.
+- Antes comía mucho pan. | كنت آكل خبزًا كثيرًا. | I used to eat a lot of bread.
+- Ya había comido. | كنت قد أكلت. | I had already eaten.
+- Estaba comiendo. | كنت آكل. | I was eating.
+> Esta semana he ido al gimnasio dos veces. | هذا الأسبوع ذهبت إلى النادي الرياضي مرتين. | I've been to the gym twice this week.
+> En 2020 conseguí mi primer trabajo. | في 2020 حصلت على أول عمل لي. | In 2020 I got my first job.
+? Hoy ___ el autobús y he llegado tarde. | he perdido / perdía / había perdido | hoy، ثم he llegado: he perdido. | hoy, then he llegado: he perdido.
+? En 2019 mi hermano ___ a Perú. | viajó / ha viajado / viajará | en 2019 زمن محدد: viajó. | en 2019 is a finished time: viajó.
+? De niño, Omar ___ al fútbol todos los días. | jugaba / ha jugado / jugará | عادة قديمة: jugaba. | An old habit: jugaba.
+? Cuando llegué, la clase ya ___. | había empezado / ha empezado / empezará | بدأت قبل وصولي: había empezado. | It started before I came: había empezado.
+? Ayer a las ocho ___ cenando. | estábamos / estamos / hemos estado | ما كان يحدث في لحظة ماضية: estábamos. | In progress at a past moment: estábamos.
+? Todavía no ___ ese libro. ¿Me lo dejas? | he leído / leía / había leído | todavía no حتى الآن: he leído. | todavía no, up to now: he leído.
+# La foto y la acción | الصورة والحدث | The scene and the action
+rule | الوصف والوقت والسبب بـ imperfecto: Eran las diez. Hacía frío. Estaba cansada. | Description, time and reasons take the imperfecto: Eran las diez. Hacía frío. Estaba cansada.
+rule | ما حدث بعد ذلك بـ indefinido: De repente sonó el teléfono. | What happened next takes the indefinido: De repente sonó el teléfono.
+- Llovía mucho. | كان المطر غزيرًا. | It was raining hard.
+- De repente oí un ruido. | فجأة سمعت صوتًا. | Suddenly I heard a noise.
+- No había nadie. | لم يكن هناك أحد. | There was nobody there.
+- Entonces abrí la puerta. | عندها فتحت الباب. | Then I opened the door.
+> Era tarde y no había taxis. Entonces llamé a mi hermano. | كان الوقت متأخرًا ولا توجد سيارات أجرة. عندها اتصلت بأخي. | It was late and there were no taxis. Then I called my brother.
+> Mientras mi padre dormía, preparamos la fiesta. | بينما كان أبي نائمًا حضّرنا الحفلة. | While my father was asleep, we got the party ready.
+? Eran las diez de la noche y ___ mucho frío. | hacía / hace / hará | وصف في الماضي: hacía. | Description in the past: hacía.
+? Estábamos cenando y de repente ___ la luz. | se fue / se iba / se irá | حدث مفاجئ: se fue. | A sudden event: se fue.
+? No compré el bolso porque ___ muy caro. | era / será / sea | سبب ووصف في الماضي: era. | A reason, a description in the past: era.
+? Cuando era joven, mi abuela ___ el pelo largo. | tenía / tiene / tendrá | وصف شخص في الماضي: tenía. | Describing a person in the past: tenía.
+? Ayer Sara me ___ su gran secreto. | dijo / dice / dirá | ayer وحدث واحد: dijo. | ayer and a single event: dijo.
+? Mientras yo leía, los niños ___ en el jardín. | jugaban / juegan / jugarán | حدثان معًا في الماضي: imperfecto. | Two things going on in the past: imperfecto.
+
+@lesson G2 | Los pronombres, repaso | مراجعة الضمائر | Pronouns: a review
+intro | lo، la، le، se: كلمات صغيرة توفّر الكلام. نراجع أيها نختار وأين نضعه في الجملة. | lo, la, le, se: small words that save us repeating things. We review which one to choose and where to put it.
+sum | lo، la = الشيء. le، les = لِمن. se lo = معًا. قبل الفعل المصرّف، وبعد المصدر والأمر والـ gerundio. | lo, la = the thing. le, les = to whom. se lo = both. Before a conjugated verb; after an infinitive, a command or a gerund.
+# Lo, la, le, se | أي ضمير؟ | Which pronoun?
+rule | المفعول المباشر: lo، la، los، las. ولِمن: le، les. ¿Ana? La veo y le doy el libro. | Direct object: lo, la, los, las. To whom: le, les. ¿Ana? La veo y le doy el libro.
+rule | الاثنان معًا: me lo، te lo، se lo. Se lo doy a Ana. | Both together: me lo, te lo, se lo. Se lo doy a Ana.
+- La veo. | أراها. | I see her.
+- Le doy el libro. | أعطيها الكتاب. | I give her the book.
+- Se lo doy. | أعطيها إياه. | I give it to her.
+- Les gusta el té. | يحبون الشاي. | They like tea.
+- Me duele la cabeza. | رأسي يؤلمني. | My head hurts.
+> ¿Mis primos? Los llamo mucho y les mando fotos. | أبناء عمي؟ أتصل بهم كثيرًا وأرسل لهم صورًا. | My cousins? I call them a lot and send them photos.
+> El profesor nos dio la nota, pero no nos la explicó. | أعطانا المعلّم العلامة لكنه لم يشرحها لنا. | The teacher gave us the mark, but he didn't explain it to us.
+? ¿Tu hermana? ___ vi ayer en el mercado. | La / Lo / Las | مفعول مباشر مؤنث مفرد: la. | Feminine singular direct object: la.
+? A mis padres ___ escribo cada semana. | les / los / le | لِمن؟ لوالديّ: les. | To whom? To my parents: les.
+? ¿Las fotos? Ya se ___ he enviado a Marta. | las / los / le | fotos مؤنث جمع: se las. | fotos is feminine plural: se las.
+? ¿Me dejas tu paraguas? – Sí, ___ dejo. | te lo / te la / lo te | الشخص أولًا ثم paraguas المذكر: te lo. | Person first, then masculine paraguas: te lo.
+? A Omar ___ encanta el cine. | le / lo / se | encantar مثل gustar: le. | encantar works like gustar: le.
+? ¿El sobre? ___ di al cartero. | Se lo / Le lo / Se la | le + lo = se lo. | le + lo = se lo.
+# ¿Delante o detrás? | قبل الفعل أم بعده؟ | Before or after?
+rule | قبل الفعل المصرّف ومع النهي: Lo compro. No lo compres. | Before a conjugated verb and with “don't”: Lo compro. No lo compres.
+rule | بعد الأمر المثبت وبكلمة واحدة: Cómpralo. | After a positive command, in one word: Cómpralo.
+rule | مع المصدر والـ gerundio المكانان صحيحان: Voy a comprarlo = Lo voy a comprar. | With an infinitive or a gerund both places are right: Voy a comprarlo = Lo voy a comprar.
+- Cómpralo. | اشترِه. | Buy it.
+- No lo compres. | لا تشترِه. | Don't buy it.
+- Voy a comprarlo. | سأشتريه. | I'm going to buy it.
+- Estoy buscándola. | أنا أبحث عنها. | I'm looking for her.
+= Voy a verte. | Te voy a ver. | Te voy a ver.
+> Este libro es buenísimo: léelo y no lo pierdas. | هذا الكتاب رائع: اقرأه ولا تضيّعه. | This book is great: read it and don't lose it.
+> ¿Los billetes? Los puedes comprar en la estación. | التذاكر؟ يمكنك شراؤها في المحطة. | The tickets? You can buy them at the station.
+? ¿La ventana? ___, Leo, hace frío. | Ciérrala / Ciérralo / La cierra | أمر مثبت + la: ciérrala. | Positive command + la: ciérrala.
+? Este vaso es delicado: no ___. | lo toques / tócalo / toques lo | في النهي الضمير قبل الفعل. | In “don't” the pronoun goes before the verb.
+? Es el cumpleaños de Ana. Voy a ___ ahora. | llamarla / la llamar / llámala | voy a + مصدر + la. | voy a + infinitive + la.
+? ¿Ese libro? Estoy ___ ahora mismo. | leyéndolo / lo leyendo / leerlo | gerundio + lo في كلمة واحدة. | Gerund + lo in one word.
+? ¿Tus gafas? No ___ encuentro. | las / los / la | gafas مؤنث جمع: las. | gafas is feminine plural: las.
+? Hijo, ven a la mesa y ___ aquí. | siéntate / te sientas / sentarte | أمر مع فعل انعكاسي: siéntate. | A command with a reflexive verb: siéntate.
+
+@lesson Q1 | Repaso: unidad 32 | مراجعة الوحدة 32 | Review: unit 32
+intro | مراجعة سريعة لكلمات الوحدة، وصيغ الماضي، والضمائر، قبل الاختبار النهائي. | A quick review of the unit's words, the past tenses and the pronouns before the final test.
+sum | أنت جاهز الآن للاختبار النهائي لمستوى A2! | You're ready for the A2 final test now!
+words
+# Todo junto | كل شيء معًا | All together
+rule | hoy: he hecho. ayer: hice. antes: hacía. قبل ذلك: había hecho. | hoy: he hecho. ayer: hice. antes: hacía. Before that: había hecho.
+rule | الضمير قبل الفعل المصرّف، وبعد الأمر المثبت: Lo hago. Hazlo. | The pronoun goes before a conjugated verb, after a positive command: Lo hago. Hazlo.
+- ¡Lo hemos conseguido! | لقد نجحنا! | We've done it!
+- Tienes razón. | معك حق. | You're right.
+- Inténtalo otra vez. | حاول مرة أخرى. | Try again.
+- Ya falta poco. | بقي القليل. | We're nearly there.
+> Al principio no entendía nada; ahora leo cuentos en español. | في البداية لم أكن أفهم شيئًا، والآن أقرأ قصصًا بالإسبانية. | At first I didn't understand anything; now I read stories in Spanish.
+> Si sigues así, el año que viene hablarás muy bien. | إذا واصلت هكذا فستتكلم جيدًا جدًا السنة القادمة. | If you keep this up, you'll speak very well next year.
+? ¡Por ___ has llegado! Te esperaba desde las ocho. | fin / ejemplo / principio | أخيرًا: por fin. | At last: por fin.
+? Dice que llueve mucho, y tiene ___: mira por la ventana. | razón / causa / noticia | معه حق: tiene razón. | He's right: tiene razón.
+? La ___ de mis amigos habla inglés; solo dos no lo hablan. | mayoría / diferencia / meta | معظم: la mayoría de. | Most: la mayoría de.
+? Estudió mucho y ___ el examen con un diez. | aprobó / imaginó / soñó | نجح في الامتحان: aprobó. | He passed the exam: aprobó.
+? No fui a la fiesta porque ___ enfermo. | estaba / estoy / estaré | سبب ووصف في الماضي: estaba. | A reason in the past: estaba.
+? ¿El correo? Ya ___ he enviado a mi jefa. | se lo / le lo / se la | le + lo = se lo. | le + lo = se lo.
+? Hay que beber al ___ un litro de agua cada día. | menos / revés / principio | على الأقل: al menos. | At least: al menos.
+? Ayer ___ con el mar: había peces de todos los colores. | soñé / soñaré / sueño | ayer مع yo: soñé. | ayer with yo: soñé.
+
+@lesson Q2 | Prueba final A2 | الاختبار النهائي A2 | A2 final test
+intro | خمس وعشرون دقيقة تقريبًا. اقرأ كل جملة إلى آخرها قبل أن تختار. | About twenty-five minutes. Read each sentence to the end before you choose.
+sum | مبروك! أنهيت مستوى A2. إذا كانت معظم أجوبتك صحيحة فابدأ B1، وإلا فارجع إلى الوحدات التي أخطأت فيها. | Congratulations, you've finished A2! If most of your answers are right, start B1. If not, go back to the units where you made mistakes.
+# Gramática | القواعد | Grammar
+rule | تذكّر: بعد si المضارع، والأقدم في الماضي بـ había، وفي النهي no toques. | Remember: the present after si, había for the earlier past, and no toques for “don't”.
+- Si puedo, iré. | إذا استطعت فسأذهب. | If I can, I'll go.
+- Es más barato que el mío. | إنه أرخص من الذي لي. | It's cheaper than mine.
+- No se lo digas. | لا تقل له. | Don't tell him.
+- Acabo de llegar. | وصلت الآن. | I've just arrived.
+> Aunque la casa es pequeña, es la más bonita de la calle. | مع أن البيت صغير فهو أجمل بيت في الشارع. | Although the house is small, it's the prettiest in the street.
+> El chico que trabaja aquí habla cuatro idiomas. | الشاب الذي يعمل هنا يتكلم أربع لغات. | The boy who works here speaks four languages.
+? Cuando era pequeña, Rana ___ en un pueblo. | vivía / vivirá / vive | وصف الماضي: vivía. | Describing the past: vivía.
+? Este hotel es ___ que el otro: tiene piscina. | mejor / bueno / bien | المقارنة من bueno: mejor. | The comparative of bueno: mejor.
+? Estudio español ___ dos años. | desde hace / desde / en | مستمر حتى الآن + مدة: desde hace. | Still going on + a length of time: desde hace.
+? La chica ___ vive arriba es enfermera. | que / quien / donde | للأشخاص والأشياء: que. | For people and things: que.
+? Si ___ tiempo, iremos al museo. | tenemos / tendremos / tener | بعد si: المضارع. | After si: the present.
+? Omar, no ___ la puerta, hace frío. | abras / abre / abro | النهي من abrir: no abras. | “Don't” with abrir: no abras.
+? Trabajo mucho ___ pagar mis estudios. | para / por / de | الهدف + مصدر: para. | A goal + infinitive: para.
+? Cuando llegamos, el museo ya ___. | había cerrado / cierra / cerrará | أُغلق قبل وصولنا: había cerrado. | It closed before we arrived: había cerrado.
+# Vida cotidiana | الحياة اليومية | Everyday life
+rule | تخيّل الموقف: أين أنت؟ هل تخاطب صديقًا (tú) أم شخصًا لا تعرفه (usted)؟ | Picture the situation: where are you? Are you talking to a friend (tú) or to someone you don't know (usted)?
+- ¿De parte de quién? | من المتكلم؟ | Who's calling?
+- ¿Me lo puedo probar? | هل يمكنني أن أجرّبه؟ | Can I try it on?
+- Quería pedir cita. | أودّ أن أطلب موعدًا. | I'd like to make an appointment.
+- Lo siento mucho. | يؤسفني ذلك كثيرًا. | I'm so sorry.
+> Llamo por el piso que se alquila en la calle Mayor. | أتصل بخصوص الشقة المعروضة للإيجار في شارع مايور. | I'm calling about the flat to let in Calle Mayor.
+> Perdone, mi maleta no ha llegado. ¿Qué puedo hacer? | عفوًا، لم تصل حقيبتي. ماذا أفعل؟ | Excuse me, my suitcase hasn't arrived. What can I do?
+? ¿Está la señora Gil? – Sí. ¿De ___ de quién? | parte / lado / nombre | على الهاتف: ¿De parte de quién? | On the phone: ¿De parte de quién?
+? Te duele mucho la espalda: ___ ir al médico. | deberías / debería / deberían | نصيحة لـ tú: deberías. | Advice to tú: deberías.
+? El avión no salió a las seis, salió a las ocho, con ___. | retraso / asiento / aduana | تأخر ساعتين: con retraso. | Two hours late: con retraso.
+? Pela las patatas y ___ en la sartén, Nora. | ponlas / ponlos / las pon | أمر + las (patatas): ponlas. | Command + las (patatas): ponlas.
+? Necesito el cargador: mi móvil no tiene ___. | batería / teclado / contraseña | الشاحن للبطارية: batería. | A charger is for the battery: batería.
+? ¿Se ___ aparcar aquí? – No, está prohibido. | puede / pueden / puedes | السؤال عن المسموح: ¿Se puede? | Asking what is allowed: ¿Se puede?
+? ¿Qué te pasa? – Me ___ un poco solo. | siento / siente / sientes | yo: me siento. | yo: me siento.
+? El piso es bonito, pero el ___ es de 900 euros al mes. | alquiler / casero / barrio | مبلغ شهري للسكن: alquiler. | The monthly cost of a flat: alquiler.

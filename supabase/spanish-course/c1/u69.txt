@@ -1,0 +1,209 @@
+@unit 69 | العلم والشك | Science and doubt
+
+@words W1 | المنهج والدليل | Method and evidence
+la muestra | العيّنة | sample | Una muestra de diez personas no basta. | عيّنة من عشرة أشخاص لا تكفي. | A sample of ten people isn't enough. | 🧪
+la variable | المتغيّر | variable | Cambiamos una sola variable cada vez. | نغيّر متغيّرًا واحدًا في كل مرة. | We change just one variable at a time. | 🎛️
+la correlación | الارتباط | correlation | Una correlación no demuestra una causa. | الارتباط لا يثبت السببية. | A correlation doesn't prove a cause. | 📈
+el margen de error | هامش الخطأ | margin of error | El margen de error es del tres por ciento. | هامش الخطأ ثلاثة بالمئة. | The margin of error is three per cent. | 🎯
+la fiabilidad | الموثوقية | reliability | Dudan de la fiabilidad del aparato. | يشكّون في موثوقية الجهاز. | They doubt the reliability of the device. | 🔧
+la conjetura | التخمين، الفرضية غير المثبتة | conjecture | De momento es solo una conjetura. | حتى الآن هو مجرد تخمين. | For now it's only a conjecture. | 💭
+corroborar | يؤكد بأدلة إضافية | to corroborate | Un segundo laboratorio debe corroborar los datos. | على مختبر ثانٍ أن يؤكد البيانات. | A second laboratory must corroborate the data. | ✔️
+extrapolar | يعمّم على حالات أخرى | to extrapolate | Es arriesgado extrapolar esas cifras al país entero. | من المجازفة تعميم تلك الأرقام على البلد كله. | It's risky to extrapolate those figures to the whole country. | 🗺️
+replicar | يعيد التجربة بالنتيجة نفسها | to replicate | Nadie ha conseguido replicar el experimento. | لم ينجح أحد في تكرار التجربة. | Nobody has managed to replicate the experiment. | 🔁
+cotejar | يقارن للتحقق | to compare, to check against | Hay que cotejar la copia con el original. | يجب مقارنة النسخة بالأصل. | The copy must be checked against the original. | 📑
+fehaciente | قاطع، يُعتدّ به (دليل) | conclusive, irrefutable | No existe ninguna prueba fehaciente. | لا يوجد أي دليل قاطع. | There's no conclusive proof. | 🔏
+sesgado | منحاز | biased | Un cuestionario sesgado da resultados inútiles. | استبيان منحاز يعطي نتائج بلا فائدة. | A biased questionnaire gives useless results. | 🎭
+* Los análisis {corroboraron} lo que sospechábamos. | أكدت التحاليل ما كنا نشك فيه. | The tests corroborated what we suspected.
+* {Cotejé} las dos listas y faltaba un nombre. | قارنت القائمتين فوجدت اسمًا ناقصًا. | I compared the two lists and one name was missing.
+* La pregunta está {sesgada}: ya sugiere la respuesta. | السؤال منحاز: يوحي بالجواب. | The question is biased: it already suggests the answer.
+* Controlamos todas las {variables}, salvo la temperatura. | ضبطنا كل المتغيّرات ما عدا الحرارة. | We controlled every variable except temperature.
+* Las {muestras} se conservan a cuatro grados. | تُحفظ العيّنات على أربع درجات. | The samples are kept at four degrees.
+* Entre ambos fenómenos hay una {correlación} débil. | بين الظاهرتين ارتباط ضعيف. | There's a weak correlation between the two phenomena.
+
+@lesson S1 | Expresar grados de certeza | نعبّر عن درجات اليقين | Expressing degrees of certainty
+intro | بين «أنا متأكد» و«لا أدري» درجات كثيرة. نتعلّم أن نقول بالضبط كم نحن واثقون. | Between “I'm certain” and “I've no idea” there are many shades. We learn to say exactly how sure we are.
+sum | صرنا نقول: Me consta que… Todo apunta a que… Cabe la posibilidad de que… | We can say: Me consta que… Todo apunta a que… Cabe la posibilidad de que…
+# De la certeza a la duda | من اليقين إلى الشك | From certainty to doubt
+rule | me consta que = أعلم يقينًا أن، مع indicativo. | me consta que = I know for a fact, with the indicative.
+rule | todo apunta a que + indicativo: كل الدلائل تشير. Todo apunta a que fue un error. | todo apunta a que + indicative: everything suggests. Todo apunta a que fue un error.
+rule | بعد cabe la posibilidad de que يأتي subjuntivo: Cabe la posibilidad de que se retrasen. | cabe la posibilidad de que + subjunctive: Cabe la posibilidad de que se retrasen.
+- sin lugar a dudas | بلا أدنى شك | without a doubt
+- saber a ciencia cierta | يعلم علم اليقين | to know for certain
+- poner la mano en el fuego | يضمن بثقة تامة | to vouch for completely
+- con toda probabilidad | على الأرجح جدًا | in all probability
+- está por ver | لم يتضح بعد | it remains to be seen
+> Me consta que lo revisó, pero no pondría la mano en el fuego por el resultado. | أعلم يقينًا أنه راجعه، لكني لا أضمن النتيجة. | I know for a fact he checked it, but I wouldn't vouch for the result.
+> Si la vacuna servirá también para niños, está por ver. | هل سينفع اللقاح الأطفال أيضًا؟ هذا لم يتضح بعد. | Whether the vaccine will also work for children remains to be seen.
+? Me ___ que han repetido la prueba: yo estaba allí. | consta / cuesta / contesta | أعلم يقينًا: me consta. | I know for a fact: me consta.
+? Todo apunta a que el fallo ___ humano: así lo dicen los tres informes. | fue / sea / fuera a | todo apunta a que + indicativo. | todo apunta a que + indicative.
+? Cabe la posibilidad de que los datos ___ incompletos. | estén / están / estarán | cabe la posibilidad de que + subjuntivo. | cabe la posibilidad de que + subjunctive.
+? Nadie sabe a ciencia ___ qué ocurrió. | cierta / segura / exacta | العبارة: a ciencia cierta. | The phrase: a ciencia cierta.
+? Es honrado: pondría la mano en el ___ por él. | fuego / agua / horno | العبارة: poner la mano en el fuego. | The phrase: poner la mano en el fuego.
+? Es, sin ___ a dudas, el mejor estudio del año. | lugar / sitio / lado | العبارة: sin lugar a dudas. | The phrase: sin lugar a dudas.
+# Reconocer que no se sabe | نعترف بأننا لا نعرف | Admitting we don't know
+rule | poner en duda / en tela de juicio = يشكّك في: Ponen en tela de juicio el método. | poner en duda / en tela de juicio = to question: Ponen en tela de juicio el método.
+rule | no tenerlas todas consigo = غير مطمئن: No las tengo todas conmigo. | no tenerlas todas consigo = to be uneasy: No las tengo todas conmigo.
+rule | صيغ حذرة: Me atrevería a decir que… Hasta donde sabemos… | Careful openings: Me atrevería a decir que… Hasta donde sabemos…
+- poner en tela de juicio | يشكّك في | to call into question
+- me atrevería a decir | أتجرأ على القول | I'd venture to say
+- hasta donde sabemos | بقدر ما نعلم | as far as we know
+- con pies de plomo | بحذر شديد | very cautiously
+- dar palos de ciego | يتخبّط بلا وجهة | to grope in the dark
+> Con un tema tan delicado conviene ir con pies de plomo. | في موضوع دقيق كهذا يحسن السير بحذر شديد. | With such a delicate subject, it's best to tread very carefully.
+> Hasta donde sabemos, el fármaco no tiene efectos graves. | بقدر ما نعلم، ليس للدواء آثار خطيرة. | As far as we know, the drug has no serious effects.
+? Los expertos ponen en tela de ___ esas conclusiones. | juicio / duda / prueba | العبارة: poner en tela de juicio. | The phrase: poner en tela de juicio.
+? Firmé, aunque no las tenía todas ___. | conmigo / consigo / contigo | المتكلم أنا: conmigo. | The speaker is yo: conmigo.
+? Me ___ a decir que nadie lo ha leído entero. | atrevería / atrevo de / atreviera | صيغة حذرة: me atrevería a decir. | A careful opening: me atrevería a decir.
+? En este campo hay que andar con pies de ___. | plomo / oro / hierro | بحذر شديد: con pies de plomo. | Very cautiously: con pies de plomo.
+? Sin un método claro, solo damos palos de ___. | ciego / sordo / mudo | العبارة: dar palos de ciego. | The phrase: dar palos de ciego.
+? Hasta ___ sabemos, esa especie solo vive en la isla. | donde / cuando / quien | العبارة: hasta donde sabemos. | The phrase: hasta donde sabemos.
+
+@words W2 | الخطأ وعدم اليقين | Error and uncertainty
+la incertidumbre | عدم اليقين | uncertainty | Convivir con la incertidumbre también se aprende. | التعايش مع عدم اليقين يُتعلَّم أيضًا. | Living with uncertainty can be learnt too. | 🌫️
+la cautela | الحذر | caution | Los médicos recibieron la noticia con cautela. | تلقّى الأطباء الخبر بحذر. | The doctors received the news with caution. | 🚦
+el desliz | الهفوة | slip, lapse | Fue un desliz sin importancia. | كانت هفوة بلا أهمية. | It was an unimportant slip. | 🍌
+la errata | الخطأ المطبعي | misprint, typo | Hay una errata en la primera página. | هناك خطأ مطبعي في الصفحة الأولى. | There's a misprint on the first page. | 🖨️
+el escollo | العقبة | stumbling block | El principal escollo es la falta de tiempo. | العقبة الرئيسية هي ضيق الوقت. | The main stumbling block is lack of time. | 🪨
+titubear | يتردد في الكلام أو الفعل | to hesitate, to falter | Contestó sin titubear a todas las preguntas. | أجابت عن كل الأسئلة بلا تردد. | She answered every question without hesitating. | 😶
+solventar | يحلّ (مشكلة أو عائقًا) | to resolve, to sort out | Tenemos diez días para solventar los problemas técnicos. | لدينا عشرة أيام لحلّ المشكلات التقنية. | We have ten days to sort out the technical problems. | 🩹
+rectificar | يصحح موقفه أو كلامه | to correct oneself, to rectify | «Rectificar es de sabios», dice el refrán. | يقول المثل: «الرجوع عن الخطأ من الحكمة». | “It's a wise person who admits a mistake,” as the saying goes. | ↩️
+precipitarse | يتسرّع | to rush, to act too hastily | Más vale esperar que precipitarse. | الانتظار خير من التسرّع. | Better to wait than to rush. | 🏃
+descabellado | غير معقول إطلاقًا | far-fetched, crazy | Al principio parecía un proyecto descabellado. | بدا في البداية مشروعًا غير معقول. | At first it seemed a crazy project. | 🤪
+verosímil | قابل للتصديق | plausible, credible | Su excusa es poco verosímil. | عذره صعب التصديق. | His excuse isn't very plausible. | 🤔
+a ciegas | بلا رؤية ولا معلومات | blindly, in the dark | Sin datos, decidimos a ciegas. | بلا بيانات نقرر ونحن لا نرى شيئًا. | Without data, we decide blindly. | 🙈
+* Nos {precipitamos} al publicar la noticia. | تسرّعنا في نشر الخبر. | We were too hasty in publishing the news.
+* El periódico tuvo que {rectificar} al día siguiente. | اضطرت الصحيفة إلى التصحيح في اليوم التالي. | The newspaper had to issue a correction the next day.
+* El testigo {titubeó} antes de dar la fecha. | تردد الشاهد قبل أن يذكر التاريخ. | The witness hesitated before giving the date.
+* Ya hemos {solventado} el fallo del servidor. | حللنا عطل الخادم. | We've already sorted out the server fault.
+* Es una hipótesis {descabellada}, pero divertida. | إنها فرضية غير معقولة لكنها مسلية. | It's a far-fetched hypothesis, but a fun one.
+* El libro salió lleno de {erratas}. | صدر الكتاب مليئًا بالأخطاء المطبعية. | The book came out full of misprints.
+
+@lesson G1 | Deber de, haber de, puede que | نخمّن ونستنتج | Guessing and inferring
+intro | «لا بد أنه نائم»، «ربما نام»، «يستحيل أنه نام»: الإسبانية تلوّن التخمين بأفعال صغيرة. | “He must be asleep”, “he may be”, “he can't be”: Spanish colours its guesses with small verbs.
+sum | debe de = لا بد أنه. no puede = مستحيل. puede que + subjuntivo. a lo mejor + indicativo. | debe de = must be. no puede = can't be. puede que + subjunctive. a lo mejor + indicative.
+# Deber de, tener que, haber de | لا بد أن | Must be, has to be
+rule | deber de + infinitivo = تخمين قوي: Debe de estar enfermo. أما الواجب فبلا de: Debes venir. | deber de + infinitive = a strong guess: Debe de estar enfermo. Duty has no de: Debes venir.
+rule | عن الماضي: Debió de perderse أو Debe de haberse perdido. | About the past: Debió de perderse or Debe de haberse perdido.
+rule | haber de أسلوب رسمي أو أدبي للواجب والمصير: Has de saber que… | haber de is formal or literary for duty and destiny: Has de saber que…
+- Debe de haber una explicación. | لا بد من وجود تفسير. | There must be an explanation.
+- No puede ser verdad. | مستحيل أن يكون صحيحًا. | It can't be true.
+- Tiene que ser él. | لا بد أنه هو. | It has to be him.
+- Algún día habrá de saberse. | سيُعرف ذلك يومًا ما حتمًا. | It's bound to come out one day.
+> No contesta: debió de apagar el móvil al entrar en el laboratorio. | لا يجيب: لا بد أنه أطفأ هاتفه عند دخول المختبر. | He isn't answering: he must have switched off his phone when he entered the lab.
+> Has de saber que no fue fácil llegar hasta aquí. | عليك أن تعلم أن الوصول إلى هنا لم يكن سهلًا. | You must know that getting this far wasn't easy.
+? Lleva abrigo en agosto: ___ de tener fiebre. | debe / puede / hay | تخمين قوي: deber de. | A strong guess: deber de.
+? «Usted ___ respetar las normas» expresa una obligación. | debe / debe de / debió de | الواجب بلا de: debe. | Duty takes no de: debe.
+? Acabo de verla en Lima: no ___ estar en Madrid. | puede / debe de que / tiene | مستحيل: no puede + infinitivo. | Impossible: no puede + infinitive.
+? El suelo está mojado: ___ de llover esta noche. | debió / debía a / hubiera | تخمين عن الماضي: debió de. | A guess about the past: debió de.
+? ___ de saber usted, señor juez, que no miento. | Ha / Es / Tiene | صيغة رسمية: ha de + infinitivo. | A formal pattern: ha de + infinitive.
+? La luz está encendida: ___ que haber alguien. | tiene / debe / ha | استنتاج قوي: tiene que haber. | A strong inference: tiene que haber.
+# Puede que, a lo mejor, igual | ربما بدرجات | Maybe, in shades
+rule | بعد puede que يأتي subjuntivo: Puede que tengas razón. | puede que + subjunctive: Puede que tengas razón.
+rule | a lo mejor + indicativo دائمًا: A lo mejor viene. | a lo mejor always takes the indicative: A lo mejor viene.
+rule | igual و lo mismo بمعنى ربما في الكلام: Igual llueve. ومع indicativo. | igual and lo mismo mean maybe in speech, with the indicative: Igual llueve.
+rule | podría haber + participio = احتمال: Podría haber sido peor. | podría haber + participle = could have: Podría haber sido peor.
+- Puede que no lo sepan. | ربما لا يعرفون ذلك. | They may not know.
+- Igual me equivoco. | ربما أكون مخطئًا (عامية). | I may be wrong. (informal)
+- Pudo ser un accidente. | ربما كان حادثًا. | It may have been an accident.
+- ni por casualidad | ولا حتى بالصدفة | no way, not by any chance
+> Puede que la muestra esté contaminada; habrá que repetirlo todo. | ربما تكون العيّنة ملوثة، وسيتعين إعادة كل شيء. | The sample may be contaminated; we'll have to repeat everything.
+> A lo mejor el error no está en los datos, sino en la pregunta. | ربما ليس الخطأ في البيانات بل في السؤال. | Maybe the mistake isn't in the data but in the question.
+? Puede que ___ una explicación más sencilla. | haya / hay / habrá | puede que + subjuntivo. | puede que + subjunctive.
+? A lo mejor mañana ___ los resultados. | llegan / lleguen / llegaran | a lo mejor + indicativo. | a lo mejor + indicative.
+? No te enfades: igual no ___ el mensaje. | ha visto / haya visto / viera | igual = ربما، مع indicativo. | igual = maybe, with the indicative.
+? ¡Qué suerte! ___ haber sido mucho peor. | Podría / Puede que / Debe | احتمال لم يقع: podría haber sido. | Something that didn't happen: podría haber sido.
+? A lo ___ nos hemos precipitado. | mejor / igual / mismo | العبارة: a lo mejor. | The phrase: a lo mejor.
+? Puede ser que el termómetro no ___ bien. | funcione / funciona / funcionará | puede ser que + subjuntivo. | puede ser que + subjunctive.
+
+@lesson G2 | Como si, sin que, como quien | كأن، دون أن | As if, without, like someone who
+intro | نشبّه بما ليس حقيقيًا، ونصف ما يحدث دون أن يلاحظه أحد، ونسخر بلطف. | We compare with what isn't real, describe what happens unnoticed, and tease gently.
+sum | como si fuera. sin que nadie lo sepa. ¡Ni que fuera tonto! como quien no quiere la cosa. | como si fuera. sin que nadie lo sepa. ¡Ni que fuera tonto! como quien no quiere la cosa.
+# Como si, ni que | كأنّ | As if
+rule | como si + imperfecto de subjuntivo للوقت نفسه: Habla como si lo supiera todo. | como si + imperfect subjunctive for the same time: Habla como si lo supiera todo.
+rule | como si + pluscuamperfecto لوقت أسبق: Está pálido، como si hubiera visto un fantasma. | como si + pluperfect for an earlier time: Está pálido, como si hubiera visto un fantasma.
+rule | ¡Ni que + imperfecto! لردّ ساخر: ¡Ni que yo fuera adivino! | ¡Ni que + imperfect! for an ironic protest: ¡Ni que yo fuera adivino!
+- como si nada | كأن شيئًا لم يكن | as if nothing had happened
+- ¡Ni que fuera tonto! | وكأنني أحمق! | As if I were stupid!
+- hacer como que | يتظاهر بأن | to pretend that
+- Es como si volara. | كأنه يطير. | It's as if he were flying.
+> Me miró como si le hubiera hablado en chino. | نظر إليّ كأنني كلّمته بالصينية. | He looked at me as if I'd spoken Chinese to him.
+> ¿Que lo haga gratis? ¡Ni que fuera millonaria! | أفعلها مجانًا؟ وكأنني مليونيرة! | Do it for free? As if I were a millionaire!
+? Discute conmigo como si ___ experto en genética, y no lo es. | fuera / es / sea | como si + imperfecto de subjuntivo. | como si + imperfect subjunctive.
+? Está agotado, como si no ___ en toda la noche. | hubiera dormido / ha dormido / haya dormido | وقت أسبق: pluscuamperfecto. | An earlier time: pluperfect subjunctive.
+? ¿Una disculpa por escrito? ¡Ni que ___ un crimen! | fuera / es / será | ni que + imperfecto de subjuntivo. | ni que + imperfect subjunctive.
+? Se cayó, se levantó y siguió corriendo como si ___. | nada / nadie / algo | العبارة: como si nada. | The phrase: como si nada.
+? Cuando le hablo de dinero, hace como ___ no me oye. | que / si que / de | يتظاهر: hacer como que. | To pretend: hacer como que.
+? Trata las muestras como si ___ de cristal. | fueran / fuera / sean | muestras جمع: fueran. | muestras is plural: fueran.
+# Sin que, no sea que, como quien | دون أن، خشية أن | Without, in case, like someone
+rule | فاعلان: sin que + subjuntivo. Entró sin que lo oyéramos. فاعل واحد: sin hacer ruido. | Two subjects: sin que + subjunctive. Entró sin que lo oyéramos. One subject: sin hacer ruido.
+rule | no sea que / no vaya a ser que + subjuntivo = خشية أن: Guárdalo، no sea que se pierda. | no sea que / no vaya a ser que + subjunctive = in case: Guárdalo, no sea que se pierda.
+rule | بعد como quien يأتي indicativo: Lo dijo como quien cuenta un secreto. | como quien + indicative: Lo dijo como quien cuenta un secreto.
+- como quien no quiere la cosa | بشكل عابر، كأنه لا يقصد | as if casually
+- como quien dice | كما يقال، إن صح القول | so to speak
+- sin querer | بلا قصد | by accident
+- sin darse cuenta | دون أن ينتبه | without realising
+> Corrigió la fórmula sin que nadie se lo pidiera. | صحّح المعادلة دون أن يطلب منه أحد ذلك. | He corrected the formula without anyone asking him to.
+> Me preguntó el sueldo como quien no quiere la cosa. | سألني عن الراتب بشكل عابر كأنه لا يقصد. | He asked me about my salary, ever so casually.
+? Cambiaron el protocolo sin que nadie nos ___. | avisara / avisó / avisaba | sin que + subjuntivo، والوقت ماضٍ. | sin que + subjunctive, in the past.
+? Apúntalo, no sea que se te ___. | olvide / olvida / olvidará | no sea que + subjuntivo. | no sea que + subjunctive.
+? Salió de la sala sin ___ ruido. | hacer / que haga / haciendo | الفاعل نفسه: sin + infinitivo. | Same subject: sin + infinitive.
+? Soltó la noticia como quien no ___ la cosa. | quiere / quiera / quisiera | العبارة: como quien no quiere la cosa. | The phrase: como quien no quiere la cosa.
+? Llévate una copia, no ___ a ser que falle el ordenador. | vaya / va / fuera de | العبارة: no vaya a ser que. | The phrase: no vaya a ser que.
+? Pasa las páginas como ___ busca un tesoro. | quien / si / que | كمن يبحث: como quien + indicativo. | Like someone who's looking: como quien + indicative.
+
+@lesson R1 | Cuaderno de laboratorio | دفتر المختبر | Laboratory notebook
+intro | يوميات متخيَّلة لباحثة شابة: أسبوع واحد بين الفرح والشك وخطأ صغير يغيّر كل شيء. | An invented diary of a young researcher: one week of joy, doubt and a small mistake that changes everything.
+sum | قرأنا يوميات بأسلوب مختصر، وتتبّعنا درجات اليقين من الاثنين إلى السبت. | We read a diary in note form and followed the degrees of certainty from Monday to Saturday.
+# Semana del 4 al 9 de marzo | أسبوع 4 إلى 9 مارس | Week of 4 to 9 March
+rule | لاحظ الأسلوب التلغرافي: جمل بلا أفعال، وانتبه إلى كلمات الشك واليقين. | Notice the telegraphic style, with verbless sentences, and the words of doubt and certainty.
+- crecer | ينمو | to grow
+- la placa | طبق المختبر | the dish, plate
+- el termostato | منظّم الحرارة | the thermostat
+- una bacteria | بكتيريا | a bacterium
+> Lunes. La placa 7 no crece. Todas las demás, sí. Debe de ser un error mío. | الاثنين. الطبق 7 لا ينمو، وكل الأطباق الأخرى تنمو. لا بد أنه خطأ مني. | Monday. Plate 7 isn't growing. All the others are. It must be my mistake.
+> Martes. Repito la prueba. Mismo resultado. Apenas duermo: puede que sea algo grande. | الثلاثاء. أعيد التجربة. النتيجة نفسها. لا أكاد أنام: ربما يكون شيئًا كبيرًا. | Tuesday. I repeat the test. Same result. I barely sleep: it may be something big.
+> Miércoles. Se lo cuento a Bruno como quien no quiere la cosa. Ya lo sabe media facultad. | الأربعاء. أخبر برونو بشكل عابر. صار نصف الكلية يعرف. | Wednesday. I mention it casually to Bruno. Half the faculty knows by now.
+> Jueves. Cotejo los datos con Hala. Señala el termostato sin decir una palabra. | الخميس. أقارن البيانات مع هالة. تشير إلى منظّم الحرارة دون أن تنطق بكلمة. | Thursday. I check the data with Hala. She points at the thermostat without a word.
+> Viernes. No era un descubrimiento: era un enchufe suelto. Me río, por no llorar. | الجمعة. لم يكن اكتشافًا، بل قابسًا مفكوكًا. أضحك كي لا أبكي. | Friday. It wasn't a discovery: it was a loose plug. I laugh so as not to cry.
+> Sábado. ¿Y por qué las del estante frío resisten tan bien? Otra vez no duermo. | السبت. ولماذا تقاوم أطباق الرف البارد بهذا الشكل الجيد؟ مرة أخرى لا أنام. | Saturday. And why do the ones on the cold shelf survive so well? I'm not sleeping again.
+? El lunes, la investigadora cree que ___. | se ha equivocado / ha hecho un descubrimiento / Hala ha fallado | Debe de ser un error mío. | Debe de ser un error mío.
+? El miércoles, la noticia ___. | corre por la facultad / sigue en secreto / sale en la prensa | نصف الكلية يعرف. | Half the faculty knows.
+? Hala descubre que el problema estaba en ___. | la temperatura / las bacterias / los apuntes | منظّم الحرارة والقابس المفكوك. | The thermostat and the loose plug.
+? «Me río, por no llorar» expresa ___. | decepción con humor / alegría pura / indiferencia | تضحك كي لا تبكي. | She laughs so as not to cry.
+? El sábado, la investigadora ___. | encuentra una nueva pregunta / abandona la ciencia / descansa por fin | سؤال جديد عن الرف البارد. | A new question about the cold shelf.
+? La idea del texto es que un error ___. | puede abrir otro camino / arruina una carrera / se debe ocultar | الخطأ قادها إلى سؤال جديد. | The mistake led her to a new question.
+# El estilo de las notas | أسلوب الملاحظات | Note-taking style
+rule | نحذف ما هو واضح: Mismo resultado = He obtenido el mismo resultado. | Leave out the obvious: Mismo resultado = He obtenido el mismo resultado.
+rule | por no + infinitivo = كي لا: Me río por no llorar. | por no + infinitive = so as not to: Me río por no llorar.
+- apenas duermo | لا أكاد أنام | I barely sleep
+- media facultad | نصف الكلية | half the faculty
+- las del estante frío | أطباق الرف البارد | the ones on the cold shelf
+- otra vez | مرة أخرى | once again
+> Callé por no preocupar a mis padres. | سكتُّ كي لا أقلق والديّ. | I kept quiet so as not to worry my parents.
+> Apenas me quedan muestras: con suerte, para dos pruebas. | لم يبقَ لدي عيّنات تقريبًا: بالكاد لتجربتين إن حالفني الحظ. | I've hardly any samples left: enough for two tests, with luck.
+? Le dije que sí por no ___. | discutir / discuto / discutiendo | por no + infinitivo. | por no + infinitive.
+? Se enteró ___ ciudad en un solo día. | media / medio / mitad | ciudad مؤنث، بلا أداة: media ciudad. | ciudad is feminine and there's no article: media ciudad.
+? Las placas de ayer sirven; ___ de hoy, no. | las / los / ellas | الأداة تغني عن الاسم: las de hoy. | The article replaces the noun: las de hoy.
+? «Mismo resultado» es la forma abreviada de «He obtenido ___ mismo resultado». | el / lo / un | resultado مذكر: el mismo resultado. | resultado is masculine: el mismo resultado.
+? Estaba tan nerviosa que ___ dormí dos horas. | apenas / tampoco / jamás | بالكاد ساعتين: apenas. | Barely two hours: apenas.
+
+@lesson Q1 | Repaso: unidad 69 | مراجعة الوحدة 69 | Review: unit 69
+intro | مراجعة كلمات المنهج والخطأ، ودرجات اليقين، والتخمين، وcomo si. | Review of words for method and error, degrees of certainty, guessing, and como si.
+sum | راجعنا الوحدة 69. التالي: الأدب والأسلوب، والصور البلاغية. | Unit 69 reviewed. Next: literature and style, and figures of speech.
+words
+# ¿Seguro, seguro? | هل أنت متأكد حقًا؟ | Are you quite sure?
+rule | للتذكير: puede que + subjuntivo. a lo mejor + indicativo. como si + imperfecto de subjuntivo. | puede que + subjunctive. a lo mejor + indicative. como si + imperfect subjunctive.
+- salir de dudas | يتخلص من الشك | to find out for sure
+- en caso de duda | في حال الشك | if in doubt
+- por ensayo y error | بالتجربة والخطأ | by trial and error
+- dar en el clavo | يصيب كبد الحقيقة | to hit the nail on the head
+> Llama al hospital y así salimos de dudas. | اتصل بالمستشفى فنتخلص من الشك. | Ring the hospital, and then we'll know for sure.
+> Con esa pregunta has dado en el clavo. | بهذا السؤال أصبت كبد الحقيقة. | You've hit the nail on the head with that question.
+? Dos encuestados no son una ___ suficiente. | muestra / errata / cautela | العيّنة: la muestra. | The sample: la muestra.
+? Hay que ___ la traducción con el texto original. | cotejar / titubear / precipitarse | نقارن للتحقق: cotejar. | To check against: cotejar.
+? Puede que el experimento ___ mal diseñado. | esté / está / estará | puede que + subjuntivo. | puede que + subjunctive.
+? Gasta como si le ___ el dinero. | sobrara / sobra / sobre | como si + imperfecto de subjuntivo. | como si + imperfect subjunctive.
+? Nadie abre: ___ de estar dormidos. | deben / tienen / pueden | تخمين قوي: deber de. | A strong guess: deber de.
+? Aprendí a cocinar por ___ y error. | ensayo / examen / experimento | العبارة: por ensayo y error. | The phrase: por ensayo y error.
+? Entró sin que nadie lo ___. | viera / vio / veía | sin que + subjuntivo. | sin que + subjunctive.
+? El titular tenía una ___: decía «gato» en vez de «gasto». | errata / conjetura / variable | خطأ مطبعي: errata. | A misprint: errata.

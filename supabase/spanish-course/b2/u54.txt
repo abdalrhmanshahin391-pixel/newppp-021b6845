@@ -1,0 +1,211 @@
+@unit 54 | العلم والفضول | Science and curiosity
+
+@words W1 | البحث العلمي | Research
+el laboratorio | المختبر | laboratory | Pasa el día en el laboratorio. | يقضي يومه في المختبر. | He spends his day in the laboratory. | 🧪
+el experimento | التجربة العلمية | experiment | Repitieron el experimento diez veces. | كرّروا التجربة عشر مرات. | They repeated the experiment ten times. | ⚗️
+la hipótesis | الفرضية | hypothesis | De momento es solo una hipótesis. | في الوقت الحالي هي مجرد فرضية. | For now it's only a hypothesis. | 💭
+el microscopio | المجهر | microscope | Mira esta gota por el microscopio. | انظر إلى هذه القطرة بالمجهر. | Look at this drop through the microscope. | 🔬
+la fórmula | الصيغة، المعادلة | formula | Escribió la fórmula en la pizarra. | كتبت الصيغة على اللوح. | She wrote the formula on the board. | 📐
+el hallazgo | الاكتشاف، ما عُثر عليه | finding, discovery | El hallazgo sorprendió a todo el equipo. | فاجأ الاكتشاف الفريق كله. | The finding surprised the whole team. | 💎
+la probeta | أنبوب الاختبار | test tube | Se le cayó la probeta al suelo. | وقع منه أنبوب الاختبار على الأرض. | He dropped the test tube on the floor. | 🧫
+el investigador | الباحث | researcher | Es un investigador muy conocido en su campo. | هو باحث معروف جدًا في مجاله. | He is a very well-known researcher in his field. | 🧑‍🔬
+medir | يقيس | to measure | Vamos a medir la temperatura del agua. | سنقيس حرارة الماء. | We're going to measure the water temperature. | 📏
+observar | يراقب، يلاحظ | to observe | Le encanta observar los insectos. | يحب مراقبة الحشرات. | He loves observing insects. | 👀
+deducir | يستنتج | to deduce | ¿Qué podemos deducir de estos datos? | ماذا يمكننا أن نستنتج من هذه البيانات؟ | What can we deduce from these data? | 🧩
+minucioso | دقيق في التفاصيل | meticulous | Es un trabajo lento y minucioso. | إنه عمل بطيء ودقيق. | It's slow, meticulous work. | 🔎
+* {Midieron} la altura de cada planta. | قاسوا ارتفاع كل نبتة. | They measured the height of each plant.
+* De ahí {dedujo} que el agua estaba contaminada. | استنتجت من ذلك أن الماء ملوّث. | From that she deduced that the water was polluted.
+* Los {experimentos} con animales son polémicos. | التجارب على الحيوانات مثيرة للجدل. | Experiments on animals are controversial.
+* Una investigadora {minuciosa} revisa cada cifra. | الباحثة الدقيقة تراجع كل رقم. | A meticulous researcher checks every figure.
+* {Observa} bien lo que pasa ahora. | راقب جيدًا ما يحدث الآن. | Watch carefully what happens now.
+* Las {investigadoras} trabajaron toda la noche. | عملت الباحثات طوال الليل. | The researchers worked all night.
+
+@lesson S1 | Explicar un proceso | شرح عملية خطوة بخطوة | Explaining a process
+intro | كيف يعمل هذا الشيء؟ نرتّب الخطوات، ونتكلم بصيغة عامة (se mezcla)، ثم نشرح السبب والنتيجة. | How does it work? We put the steps in order, speak impersonally (se mezcla), then explain cause and effect.
+sum | En primer lugar, se limpia… / Una vez seco… / Por último… / Se debe a… / Esto hace que + subjuntivo. | En primer lugar, se limpia… / Una vez seco… / Por último… / Se debe a… / Esto hace que + subjuntivo.
+# Paso a paso | خطوة بعد خطوة | Step after step
+rule | نرتّب: En primer lugar… A continuación… Por último… | Put in order: En primer lugar… A continuación… Por último…
+rule | بصيغة عامة بـ se، والفعل يوافق الشيء: Se mezclan las dos sustancias. | Speak impersonally with se; the verb agrees with the thing: Se mezclan las dos sustancias.
+rule | حالما ينتهي شيء: una vez + participio: Una vez seco، el papel se corta. | As soon as something is done: una vez + participio: Una vez seco, el papel se corta.
+- en primer lugar | أولًا | first of all
+- a continuación | بعد ذلك مباشرة | next
+- una vez frío | بعد أن يبرد | once it is cold
+- dejar reposar | يتركه يرتاح | to leave to stand
+- por último | وأخيرًا | finally
+> Una vez medida la muestra, se anota el resultado. | بعد قياس العيّنة تُدوَّن النتيجة. | Once the sample has been measured, the result is noted down.
+> Se calienta el agua y se deja enfriar una hora. | يُسخَّن الماء ويُترك ساعة ليبرد. | The water is heated and left to cool for an hour.
+? En primer ___, se limpia la superficie. | lugar / sitio / parte | العبارة: en primer lugar. | The phrase: en primer lugar.
+? Se ___ las dos sustancias y se espera. | mezclan / mezcla / mezclar | الفعل يوافق las dos sustancias. | The verb agrees with las dos sustancias.
+? Una ___ secas, las hojas se guardan en un libro. | vez / hora / parte | العبارة: una vez + participio أو صفة. | The phrase: una vez + participio or adjective.
+? Primero se pesa la sal; a ___, se añade el agua. | continuación / siguiente / después | العبارة: a continuación. | The phrase: a continuación.
+? El líquido se deja ___ dos horas. | enfriar / enfría / enfríe | dejar + مصدر. | dejar + infinitive.
+? ___ último, se comparan los resultados. | Por / En / A | العبارة: por último. | The phrase: por último.
+# Causas y efectos | أسباب ونتائج | Causes and effects
+rule | السبب: deberse a: El ruido se debe al viento. | The cause: deberse a: El ruido se debe al viento.
+rule | النتيجة: hacer que + subjuntivo: El calor hace que el metal se dilate. | The effect: hacer que + subjuntivo: El calor hace que el metal se dilate.
+rule | تغيّران معًا: a medida que + indicativo: A medida que sube، se enfría. | Two changes together: a medida que + indicativo: A medida que sube, se enfría.
+- deberse a | يعود سببه إلى | to be due to
+- hacer que | يجعل | to make (something happen)
+- a medida que | كلما، بقدر ما | as (one thing changes)
+- ¿Para qué sirve? | ما فائدته؟ فيمَ يُستعمل؟ | What is it for?
+- gracias a | بفضل | thanks to
+> La luna brilla gracias a la luz del sol. | يلمع القمر بفضل ضوء الشمس. | The moon shines thanks to the light of the sun.
+> A medida que sube la temperatura, el hielo se derrite. | كلما ارتفعت الحرارة ذاب الجليد. | As the temperature rises, the ice melts.
+? El mal olor se debe ___ una reacción química. | a / de / con | deberse a. | deberse a.
+? Esto hace que el agua ___ más deprisa. | hierva / hierve / hervirá | hacer que + subjuntivo. | hacer que + subjuntivo.
+? A medida ___ pasan los días, la planta crece. | que / de / como | العبارة: a medida que. | The phrase: a medida que.
+? ¿Para qué ___ este aparato? – Para medir el viento. | sirve / usa / hace | نسأل عن الاستعمال: servir para. | To ask about use: servir para.
+? El calor ___ que el hielo se derrita. | hace / pone / da | يجعله يحدث: hacer que. | To make it happen: hacer que.
+? La vacuna se descubrió ___ al trabajo de todo un equipo. | gracias / causa / debida | سبب إيجابي: gracias a. | A positive cause: gracias a.
+
+@words W2 | الكون والاكتشافات | The universe and discoveries
+el universo | الكون | the universe | ¿Tiene fin el universo? | هل للكون نهاية؟ | Does the universe have an end? | 🌌
+la galaxia | المجرّة | galaxy | Vivimos en una galaxia con millones de estrellas. | نعيش في مجرّة فيها ملايين النجوم. | We live in a galaxy with millions of stars. | 🌠
+el telescopio | التلسكوب | telescope | Desde la azotea miramos con el telescopio. | ننظر بالتلسكوب من السطح. | We look through the telescope from the roof. | 🔭
+la órbita | المدار | orbit | El satélite ya está en órbita. | القمر الصناعي في المدار الآن. | The satellite is now in orbit. | 🛰️
+la gravedad | الجاذبية | gravity | La gravedad nos mantiene en el suelo. | تبقينا الجاذبية على الأرض. | Gravity keeps us on the ground. | 🍎
+el cohete | الصاروخ الفضائي | rocket | El cohete despega al amanecer. | ينطلق الصاروخ عند الفجر. | The rocket takes off at dawn. | 🚀
+el astronauta | رائد الفضاء | astronaut | De niño quería ser astronauta. | كان يريد في طفولته أن يصير رائد فضاء. | As a child he wanted to be an astronaut. | 🧑‍🚀
+el eclipse | الكسوف أو الخسوف | eclipse | No mires el eclipse sin gafas especiales. | لا تنظر إلى الكسوف من دون نظارة خاصة. | Don't look at the eclipse without special glasses. | 🌘
+el meteorito | النيزك | meteorite | Un meteorito cayó cerca del pueblo. | سقط نيزك قرب القرية. | A meteorite fell near the village. | ☄️
+la expedición | البعثة الاستكشافية | expedition | La expedición salió en primavera. | انطلقت البعثة في الربيع. | The expedition set out in spring. | 🧭
+explorar | يستكشف | to explore | Quieren explorar el fondo del mar. | يريدون استكشاف قاع البحر. | They want to explore the sea floor. | 🗺️
+infinito | لا نهائي | infinite | Me asusta pensar en algo infinito. | يخيفني التفكير في شيء لا نهائي. | Thinking of something infinite scares me. | ♾️
+* La Tierra tarda un año en completar su {órbita}. | تحتاج الأرض إلى سنة لتكمل مدارها. | The Earth takes a year to complete its orbit.
+* Los {astronautas} flotan dentro de la nave. | يطفو رواد الفضاء داخل المركبة. | The astronauts float inside the ship.
+* Este robot {explora} la superficie de Marte. | يستكشف هذا الروبوت سطح المريخ. | This robot explores the surface of Mars.
+* Hay miles de millones de {galaxias}. | هناك آلاف الملايين من المجرّات. | There are billions of galaxies.
+* En la Luna, la {gravedad} es menor. | الجاذبية على القمر أقل. | On the Moon, gravity is weaker.
+* Tu paciencia parece {infinita}. | يبدو صبرك بلا نهاية. | Your patience seems infinite.
+
+@lesson G1 | Usos del gerundio | استعمالات gerundio | Uses of the gerundio
+intro | عرفنا estoy leyendo. واليوم يعمل gerundio وحده: يقول كيف ولماذا ومتى. ونتعلّم أيضًا أين لا يجوز. | We know estoy leyendo. Today the gerundio works alone: it says how, why and when. We also learn where it is wrong.
+sum | Aprendió observando. Aun sabiéndolo, calló. ولا نقول una caja conteniendo ولا antes de saliendo. | Aprendió observando. Aun sabiéndolo, calló. Never una caja conteniendo or antes de saliendo.
+# ¿Cómo? ¿Cuándo? ¿Por qué? | كيف؟ متى؟ لماذا؟ | How? When? Why?
+rule | الطريقة: Aprendió observando a su abuela = بالمراقبة. | Manner: Aprendió observando a su abuela = by watching.
+rule | السبب: Sabiendo que era tarde، tomó un taxi. | Reason: Sabiendo que era tarde, tomó un taxi.
+rule | مع أن: aun + gerundio: Aun sabiéndolo، no dijo nada. | Although: aun + gerundio: Aun sabiéndolo, no dijo nada.
+rule | قضاء الوقت: pasarse + وقت + gerundio: Se pasó la noche leyendo. | Spending time: pasarse + time + gerundio: Se pasó la noche leyendo.
+- aprender haciendo | التعلّم بالممارسة | learning by doing
+- aun siendo difícil | مع أنه صعب | even though it's difficult
+- sabiendo eso | بمعرفة ذلك | knowing that
+- salió corriendo | خرج راكضًا | he ran out
+> Se pasa las noches observando las estrellas. | يقضي لياليه وهو يراقب النجوم. | He spends his nights watching the stars.
+> Aun trabajando mucho, no encontraron la causa. | مع أنهم عملوا كثيرًا لم يجدوا السبب. | Although they worked hard, they didn't find the cause.
+? Descubrió el error ___ los datos otra vez. | repasando / repasado / repasó | الطريقة: gerundio. | Manner: gerundio.
+? ¿Cómo lo aprendiste? – ___ vídeos. | Viendo / Veyendo / Visto | gerundio من ver: viendo. | The gerundio of ver: viendo.
+? Aun ___ la verdad, no dijo nada. | sabiendo / sabido / sabía | مع أن: aun + gerundio. | Although: aun + gerundio.
+? Se pasó la tarde ___ hormigas en el jardín. | observando / observar / observado | pasarse + وقت + gerundio. | pasarse + time + gerundio.
+? No ___ encontrar la solución, pidió ayuda. | pudiendo / podiendo / podido | السبب، وgerundio من poder: pudiendo. | A reason; the gerundio of poder: pudiendo.
+? Entró en el laboratorio ___ una canción. | cantando / cantada / cantó | حال الفاعل أثناء الدخول: cantando. | What he was doing as he came in: cantando.
+# Donde no va el gerundio | حيث لا يصلح gerundio | Where the gerundio is wrong
+rule | لا يصف اسمًا: una caja que contiene agua، لا una caja conteniendo agua. | It doesn't describe a noun: una caja que contiene agua, not una caja conteniendo agua.
+rule | بعد حرف الجر مصدر دائمًا: antes de salir، sin decir nada. | After a preposition, always the infinitive: antes de salir, sin decir nada.
+rule | والفاعل مصدر: Leer es viajar. Me gusta leer. | As a subject, the infinitive: Leer es viajar. Me gusta leer.
+rule | لكن بعد ver وoír يجوز: La vi saliendo del metro. | But it is fine after ver and oír: La vi saliendo del metro.
+- un sobre con fotos | ظرف فيه صور | an envelope containing photos
+- después de comer | بعد الأكل | after eating
+- fumar es malo | التدخين مضر | smoking is bad
+- los oí discutiendo | سمعتهم يتجادلون | I heard them arguing
+> Medir bien exige paciencia. | القياس الجيد يتطلب الصبر. | Measuring well takes patience.
+> Necesitamos un aparato que mida el viento. | نحتاج إلى جهاز يقيس الرياح. | We need a device that measures the wind.
+? Encontré una caja ___ cartas antiguas. | que contenía / conteniendo / contenida | نصف اسمًا: que + فعل. | Describing a noun: que + verb.
+? Me gusta ___ documentales sobre el mar. | ver / viendo / vea | بعد me gusta مصدر. | After me gusta, the infinitive.
+? Antes de ___ el laboratorio, apaga la luz. | cerrar / cerrando / cierras | بعد حرف الجر مصدر. | After a preposition, the infinitive.
+? Vi a Nora ___ hacia la biblioteca. | corriendo / corrido / corría | بعد ver: gerundio أو مصدر. | After ver: gerundio or infinitive.
+? Se marchó sin ___ nada. | decir / diciendo / dicho | sin + مصدر. | sin + infinitive.
+? ___ bien es la base de la ciencia. | Observar / Observando / Observado | فاعل الجملة مصدر. | The subject of a sentence: infinitive.
+
+@lesson G2 | Tras haber, por haber, al + infinitivo | بعد أن، لأنه، عند... | After having, for having, on …ing
+intro | نختصر جملتين في واحدة بالمصدر: متى حدث الأمر، ولماذا. وhaber + participio للحدث الأسبق. | Turning two clauses into one with the infinitive: when something happened, and why. haber + participio marks the earlier event.
+sum | Al salir… Nada más llegar… Tras haber leído… Lo premiaron por haber descubierto… De tanto hablar… | Al salir… Nada más llegar… Tras haber leído… Lo premiaron por haber descubierto… De tanto hablar…
+# ¿Cuándo? | متى؟ | When?
+rule | في اللحظة نفسها: al + مصدر: Al abrir la caja، lo entendió todo. | At the same moment: al + infinitive: Al abrir la caja, lo entendió todo.
+rule | حالما: nada más + مصدر: Nada más llegar، me llamó. | As soon as: nada más + infinitive: Nada más llegar, me llamó.
+rule | بعد: tras أو después de + (haber) + participio: Tras haber leído el informe، firmó. | After: tras or después de + (haber) + participio: Tras haber leído el informe, firmó.
+- al anochecer | عند حلول الليل | at nightfall
+- nada más salir | حالما خرج | as soon as he left
+- tras haber cenado | بعد أن تعشّى | after having dinner
+- sin haber dormido | من دون أن ينام | without having slept
+> Nada más despegar, el cohete perdió la señal. | حالما انطلق الصاروخ فقد الإشارة. | As soon as it took off, the rocket lost the signal.
+> Tras haber repetido la prueba, publicaron el hallazgo. | بعد أن أعادوا الاختبار نشروا الاكتشاف. | After repeating the test, they published the finding.
+? ___ salir del edificio, vimos el eclipse. | Al / En / De | في لحظة الخروج: al + مصدر. | At the moment of leaving: al + infinitive.
+? Tras ___ repetido la prueba, publicaron el resultado. | haber / habiendo / han | tras + مصدر: haber repetido. | tras + infinitive: haber repetido.
+? Nada más ___ a casa, encendió el telescopio. | llegar / llegando / llegó | nada más + مصدر. | nada más + infinitive.
+? Después de ___ leído el informe, cambié de opinión. | haber / tener / he | después de haber + participio. | después de haber + participio.
+? «Tras haber comido, salimos» quiere decir que ___. | primero comimos y luego salimos / primero salimos y luego comimos / no comimos | haber + participio = الأسبق. | haber + participio = the earlier event.
+? Presentó el trabajo sin ___ terminado las conclusiones. | haber / habiendo / ha | sin + haber + participio. | sin + haber + participio.
+# ¿Por qué? | لماذا؟ | Why?
+rule | السبب حدث سابق: por haber + participio: Lo premiaron por haber descubierto una estrella. | The reason is an earlier event: por haber + participio: Lo premiaron por haber descubierto una estrella.
+rule | من كثرة: de tanto + مصدر: De tanto gritar، perdió la voz. | From so much: de tanto + infinitive: De tanto gritar, perdió la voz.
+rule | لوم ساخر: ¡Haber estudiado! = كان عليك أن تدرس. | A blunt reproach: ¡Haber estudiado! = you should have studied.
+- gracias por haber venido | شكرًا على مجيئك | thank you for having come
+- por no haber mirado | لأنه لم ينظر | for not having looked
+- de tanto esperar | من كثرة الانتظار | from waiting so long
+- a pesar de haber perdido | مع أنه خسر | despite having lost
+> La felicitaron por haber encontrado el fallo. | هنّأوها لأنها وجدت الخلل. | They congratulated her on having found the fault.
+> De tanto mirar por el microscopio, le dolían los ojos. | من كثرة النظر بالمجهر آلمته عيناه. | His eyes hurt from looking through the microscope so much.
+? Le dieron el premio ___ haber descubierto una vacuna. | por / para / hasta | السبب: por haber + participio. | The reason: por haber + participio.
+? A pesar ___ haber dormido poco, trabajó muy bien. | de / por / que | a pesar de + مصدر. | a pesar de + infinitive.
+? De tanto ___, se quedó sin voz. | hablar / hablando / hablado | de tanto + مصدر. | de tanto + infinitive.
+? ¿Que no sabes la respuesta? ¡___ estudiado! | Haber / Habido / Habiendo | لوم: ¡haber + participio! | A reproach: ¡haber + participio!
+? Gracias por ___ ayudado con el experimento. | haberme / me haber / habiéndome | الضمير بعد haber: haberme. | The pronoun goes after haber: haberme.
+? Pidió perdón por no ___ contestado antes. | haber / ha / habiendo | por no haber + participio. | por no haber + participio.
+
+@lesson R1 | El hombre que medía la lluvia | الرجل الذي كان يقيس المطر | The man who measured rain
+intro | صورة قلمية لبوّاب مدرسة صنع علمًا من دون أن يدري. | A portrait of a school caretaker who did science without knowing it.
+sum | فهمنا كيف تتحوّل عادة صغيرة إلى كنز علمي، وتعلّمنا por cierto والسؤال غير المباشر بـ si. | We saw how a small habit can become scientific treasure, and learned por cierto and indirect questions with si.
+# Treinta cuadernos | ثلاثون دفترًا | Thirty notebooks
+rule | ما السؤال الذي أراد إيميليو أن يجيب عنه؟ والجواب في السطر الأخير. | What question did Emilio want to answer? The answer is in the last line.
+- el portero | البوّاب | the caretaker
+- un trueno | رعد | a clap of thunder
+- el barro | الطين | mud
+- un valle | وادٍ | a valley
+> Durante cuarenta años, Emilio, portero de una escuela, midió la lluvia cada mañana. | طوال أربعين سنة قاس إيميليو، بوّاب مدرسة، المطر كل صباح. | For forty years Emilio, a school caretaker, measured the rain every morning.
+> No era por obligación: quería saber si, como decía su abuelo, antes llovía más. | لم يكن ملزمًا بذلك: أراد أن يعرف هل كانت تمطر أكثر في الماضي كما قال جده. | Nobody made him: he wanted to know if it once rained more, as his grandfather said.
+> Anotaba la cifra y, al lado, una sola palabra: «truenos», «barro», «nada». | كان يدوّن الرقم، وبجانبه كلمة واحدة: «رعد»، «طين»، «لا شيء». | He noted the figure and, beside it, a single word: “thunder”, “mud”, “nothing”.
+> Tras haber llenado treinta cuadernos, los guardó en una caja de zapatos. | بعد أن ملأ ثلاثين دفترًا وضعها في علبة أحذية. | After filling thirty notebooks, he put them away in a shoebox.
+> Su nieta los llevó a la universidad. Al abrirlos, una investigadora tuvo que sentarse. | حملتها حفيدته إلى الجامعة. حين فتحتها باحثة اضطُرت إلى الجلوس. | His granddaughter took them to the university. A researcher opened them and had to sit.
+> «Nadie tiene datos así de este valle», dijo. El abuelo, por cierto, tenía razón. | قالت: «لا أحد يملك بيانات كهذه عن هذا الوادي». وبالمناسبة، كان الجد على حق. | “Nobody has such data on this valley,” she said. The grandfather, by the way, was right.
+? Emilio trabajaba en ___. | una escuela / una universidad / una zapatería | في النص: portero de una escuela. | The text: portero de una escuela.
+? Medía la lluvia porque ___. | sentía curiosidad / se lo pedía el director / le pagaban | في النص: No era por obligación: quería saber. | The text: No era por obligación: quería saber.
+? Junto a la cifra escribía ___. | una palabra / su nombre / una pregunta | في النص: al lado, una sola palabra. | The text: al lado, una sola palabra.
+? Emilio guardó los cuadernos en ___. | una caja / la biblioteca / el laboratorio | في النص: en una caja de zapatos. | The text: en una caja de zapatos.
+? La investigadora se sentó porque estaba ___. | impresionada / cansada / enfadada | في النص: Nadie tiene datos así. | The text: Nadie tiene datos así.
+? Los datos demostraron que antes ___. | llovía más / llovía menos / no llovía nunca | في النص: El abuelo tenía razón. | The text: El abuelo tenía razón.
+# Contar una vida | نحكي حياة | Telling a life
+rule | مدة انتهت: durante + مدة + indefinido: Durante diez años vivió allí. | A finished period: durante + time + indefinido: Durante diez años vivió allí.
+rule | سؤال غير مباشر جوابه نعم أو لا: si: Quería saber si era verdad. | An indirect yes/no question: si: Quería saber si era verdad.
+- por cierto | بالمناسبة | by the way
+- por obligación | مُلزَمًا، لأنه مضطر | out of obligation
+- al lado | بجانبه | beside it
+- cada mañana | كل صباح | every morning
+> Por cierto, ¿sabes si mañana abre el museo? | بالمناسبة، هل تعرف إن كان المتحف يفتح غدًا؟ | By the way, do you know if the museum is open tomorrow?
+> Durante años guardó el secreto. | كتم السر سنوات. | She kept the secret for years.
+? Durante diez años ___ en Quito y luego volvió a su país. | trabajó / trabaja / trabaje | مدة انتهت: indefinido. | A finished period: indefinido.
+? Quiero saber ___ tienes razón o no. | si / sí / cual | سؤال غير مباشر: si بلا نبرة. | An indirect question: si with no accent.
+? Lo hago porque quiero, no por ___. | obligación / obligado / obligar a | العبارة: por obligación. | The phrase: por obligación.
+? Nos vemos el lunes. Por ___, ¿has visto mi cuaderno? | cierto / seguro / verdad | بالمناسبة: por cierto. | By the way: por cierto.
+? Anota aquí el número y, al ___, la fecha. | lado / lugar / punto | بجانبه: al lado. | Beside it: al lado.
+
+@lesson Q1 | Repaso: unidad 54 | مراجعة الوحدة 54 | Review: unit 54
+intro | مراجعة كلمات البحث والكون، واستعمالات gerundio، والمصدر مع al وtras وpor. | Review of research and universe words, uses of the gerundio, and the infinitive with al, tras and por.
+sum | راجعنا الوحدة 54. التالي: الأدب والقصص. | Unit 54 reviewed. Next: literature and stories.
+words
+# Preguntar, probar, entender | نسأل ونجرّب ونفهم | Ask, try, understand
+rule | gerundio للطريقة: Aprendió observando. وبعد حرف الجر مصدر: sin observar. | gerundio for manner: Aprendió observando. After a preposition, the infinitive: sin observar.
+rule | tras haber، por haber + participio: حدث أسبق. | tras haber, por haber + participio: an earlier event.
+- hacerse preguntas | يسأل نفسه | to ask oneself questions
+- poner a prueba | يختبر | to put to the test
+- dar con la clave | يعثر على المفتاح (الحل) | to hit on the key
+- prueba y error | التجربة والخطأ | trial and error
+> Dieron con la clave a base de prueba y error. | عثروا على الحل بالتجربة والخطأ. | They hit on the answer through trial and error.
+> Al poner a prueba la teoría, encontraron un fallo. | عند اختبار النظرية وجدوا خللًا. | On putting the theory to the test, they found a flaw.
+? Se pasa el día ___ preguntas. | haciendo / hacer / hecho | pasarse + وقت + gerundio. | pasarse + time + gerundio.
+? La multaron ___ haber tirado basura en el parque. | por / para / tras de | السبب: por haber + participio. | The reason: por haber + participio.
+? Al ___ el resultado, todos aplaudieron. | ver / viendo / visto | al + مصدر. | al + infinitive.
+? Busco un libro ___ el sistema solar. | que explique / explicando / explicado | نصف اسمًا: que + فعل. | Describing a noun: que + verb.
+? Antes del experimento, formula una ___: ¿qué crees que pasará? | hipótesis / probeta / órbita | توقّع قبل التجربة: hipótesis. | A prediction before testing: hipótesis.
+? La Luna gira en su ___ alrededor de la Tierra. | órbita / fórmula / hipótesis | المدار: la órbita. | The path round a planet: la órbita.
+? El calor hace que el gas ___. | suba / sube / subirá | hacer que + subjuntivo. | hacer que + subjuntivo.
+? Tras ___ explorado la cueva, dibujaron un mapa. | haber / habiendo / han | tras haber + participio. | tras haber + participio.

@@ -1,0 +1,209 @@
+@unit 53 | القوانين والحقوق | Laws and rights
+
+@words W1 | الحقوق والمواطنة | Rights and citizenship
+la ciudadanía | المواطنة، الجنسية | citizenship | Consiguió la ciudadanía después de diez años. | حصلت على الجنسية بعد عشر سنوات. | She obtained citizenship after ten years. | 🪪
+la Constitución | الدستور | constitution | La Constitución protege a todos por igual. | يحمي الدستور الجميع بالتساوي. | The Constitution protects everyone equally. | 📜
+el deber | الواجب | duty | Pagar impuestos es un deber. | دفع الضرائب واجب. | Paying taxes is a duty. | 📌
+la igualdad de trato | المساواة في المعاملة | equal treatment | La igualdad de trato es un derecho básico. | المساواة في المعاملة حق أساسي. | Equal treatment is a basic right. | 🙌
+la tutela | الوصاية | guardianship | El abuelo tiene la tutela del niño. | الجدّ هو الوصيّ على الطفل. | The grandfather has guardianship of the child. | 🤲
+la discriminación | التمييز | discrimination | La ley prohíbe la discriminación por edad. | يمنع القانون التمييز بسبب العمر. | The law forbids age discrimination. | 🚷
+el menor | القاصر | minor, underage person | Un menor no puede firmar este contrato. | لا يستطيع القاصر توقيع هذا العقد. | A minor can't sign this contract. | 🧒
+garantizar | يضمن | to guarantee | El Estado debe garantizar la educación. | يجب أن تضمن الدولة التعليم. | The state must guarantee education. | 🛡️
+vulnerar | ينتهك (حقًا) | to violate (a right) | Nadie puede vulnerar tus derechos. | لا يحق لأحد أن ينتهك حقوقك. | Nobody may violate your rights. | 💔
+amparar | يحمي (القانون شخصًا) | to protect (by law) | La ley debe amparar a los inquilinos. | يجب أن يحمي القانون المستأجرين. | The law must protect tenants. | ☂️
+inviolable | لا يجوز المساس به | inviolable | El domicilio es inviolable, dice la ley. | يقول القانون إن المسكن لا يجوز المساس به. | The home is inviolable, the law says. | 🔒
+abusivo | مُجحف، استغلالي | unfair, abusive | Me parece un precio abusivo. | يبدو لي سعرًا مُجحفًا. | That seems an unfair price to me. | 😤
+* La ley {garantiza} un juicio justo. | يضمن القانون محاكمة عادلة. | The law guarantees a fair trial.
+* Esa medida {vulnera} la libertad de expresión. | ينتهك هذا الإجراء حرية التعبير. | That measure violates freedom of expression.
+* La Constitución nos {ampara} a todos. | يحمينا الدستور جميعًا. | The Constitution protects us all.
+* Tenemos derechos, pero también {deberes}. | لنا حقوق وعلينا أيضًا واجبات. | We have rights, but also duties.
+* Los {menores} viajan con un adulto. | يسافر القاصرون مع شخص بالغ. | Minors travel with an adult.
+* El contrato tenía cláusulas {abusivas}. | كانت في العقد بنود مُجحفة. | The contract had unfair clauses.
+
+@lesson S1 | Defender un derecho | الدفاع عن حق | Standing up for a right
+intro | صاحب البيت دخل من دون إذن، أو متجر لا يريد أن يعطيك فاتورة. كيف تقول ما لك من حق، بهدوء وحزم؟ | A landlord walks in without asking, or a shop refuses you a receipt. How do you state your rights, calmly and firmly?
+sum | Tengo derecho a… / La ley me ampara. / Exijo que me respondan por escrito. / De lo contrario… | Tengo derecho a… / La ley me ampara. / Exijo que me respondan por escrito. / De lo contrario…
+# Tengo derecho a… | من حقي أن... | I have the right to…
+rule | الحق: tener derecho a + مصدر أو اسم: Tengo derecho a una copia. | A right: tener derecho a + infinitive or noun: Tengo derecho a una copia.
+rule | الاستنكار: ¿Con qué derecho entra usted en mi casa? | Protesting: ¿Con qué derecho entra usted en mi casa?
+rule | لا أحد فوق القانون: Nadie está por encima de la ley. | Nobody is above the law: Nadie está por encima de la ley.
+- hacer valer un derecho | يتمسّك بحقه عمليًا | to assert a right
+- ¿Con qué derecho? | بأي حق؟ | What gives you the right?
+- por encima de la ley | فوق القانون | above the law
+- sin mi permiso | من دون إذني | without my permission
+- por ley | بموجب القانون | by law
+> Por ley, el casero no puede entrar sin mi permiso. | بموجب القانون لا يستطيع المالك الدخول من دون إذني. | By law, the landlord can't come in without my permission.
+> Tenemos derecho a saber quién usa nuestros datos. | من حقنا أن نعرف من يستعمل بياناتنا. | We have the right to know who is using our data.
+? Tengo derecho ___ una factura. | a / por / en | tener derecho a. | tener derecho a.
+? La ley me ___: no pueden echarme sin avisar. | ampara / amparo / amparan | الفاعل la ley: ampara. | The subject is la ley: ampara.
+? Nadie, ni el director, está por ___ de la ley. | encima / cima / alto | العبارة: por encima de. | The phrase: por encima de.
+? No te calles: haz ___ tus derechos. | valer / valor / vale | العبارة: hacer valer. | The phrase: hacer valer.
+? ¿Con ___ derecho abre usted mi correo? | qué / cuál / quién | العبارة: ¿con qué derecho? | The phrase: ¿con qué derecho?
+? El casero entró en casa ___ mi permiso. ¡Qué falta de respeto! | sin / con / por | من دون إذن: sin permiso. | Without permission: sin permiso.
+# Reclamar con firmeza | نطالب بحزم | Complaining firmly
+rule | exigir que وpedir que + subjuntivo: Exijo que me respondan por escrito. | exigir que and pedir que + subjuntivo: Exijo que me respondan por escrito.
+rule | بلغة رسمية: Le ruego que revise mi caso. | In formal language: Le ruego que revise mi caso.
+rule | التنبيه بالعواقب: De lo contrario = وإلا. De lo contrario، pondré una queja. | Warning of consequences: De lo contrario = otherwise. De lo contrario, pondré una queja.
+- de lo contrario | وإلا | otherwise
+- dar un plazo | يحدّد مهلة | to set a deadline
+- dejar constancia de | يثبّت كتابيًا | to put on record
+- en nombre de | باسم، نيابةً عن | on behalf of
+- cuanto antes | في أقرب وقت | as soon as possible
+> Les doy un plazo de diez días para contestar. | أمنحكم مهلة عشرة أيام للرد. | I give you ten days to reply.
+> Quiero dejar constancia de que llamé tres veces. | أريد أن أثبّت أنني اتصلت ثلاث مرات. | I want it on record that I called three times.
+? Exijo que me ___ por escrito. | respondan / responden / responderán | exigir que + subjuntivo. | exigir que + subjuntivo.
+? Le ruego que ___ mi caso cuanto antes. | revise / revisa / revisará | rogar que + subjuntivo، مع usted. | rogar que + subjuntivo, with usted.
+? Paguen antes del día diez; ___ lo contrario, iré a los tribunales. | de / por / en | وإلا: de lo contrario. | Otherwise: de lo contrario.
+? Les ___ un plazo de una semana. | doy / hago / tengo | العبارة: dar un plazo. | The phrase: dar un plazo.
+? Quiero dejar ___ de que nadie nos informó. | constancia / constante / consta | العبارة: dejar constancia de. | The phrase: dejar constancia de.
+? Hablo ___ nombre de todos los inquilinos. | en / de / a | نيابةً عن: en nombre de. | On behalf of: en nombre de.
+
+@words W2 | القواعد والخلافات | Rules and conflicts
+la norma | القاعدة | rule | Es una norma muy sencilla. | إنها قاعدة بسيطة جدًا. | It's a very simple rule. | 📏
+la infracción | المخالفة | offence, infringement | Aparcar aquí es una infracción. | الوقوف هنا مخالفة. | Parking here is an offence. | 🚗
+la sanción | العقوبة | penalty | La sanción puede llegar a mil euros. | قد تصل العقوبة إلى ألف يورو. | The penalty can be as much as a thousand euros. | 💸
+el reglamento | النظام الداخلي | regulations | El reglamento está colgado en la entrada. | النظام الداخلي معلّق عند المدخل. | The regulations are posted at the entrance. | 📋
+la prohibición | المنع | ban | La prohibición empieza en enero. | يبدأ المنع في يناير. | The ban starts in January. | 🚫
+el altercado | المشاجرة | altercation, scuffle | Hubo un altercado en la puerta. | حدثت مشاجرة عند الباب. | There was a scuffle at the door. | 💢
+la mediación | الوساطة | mediation | La mediación evitó un largo juicio. | جنّبت الوساطة محاكمة طويلة. | Mediation avoided a long trial. | 🕊️
+la excepción | الاستثناء | exception | No podemos hacer una excepción. | لا نستطيع أن نقوم باستثناء. | We can't make an exception. | 🌟
+infringir | يخالف (قانونًا) | to break (a rule) | No quería infringir ninguna ley. | لم يُرد أن يخالف أي قانون. | He didn't mean to break any law. | ⚠️
+sancionar | يفرض عقوبة على | to penalise | Van a sancionar a la empresa. | سيفرضون عقوبة على الشركة. | They are going to penalise the company. | 👮
+recurrir | يطعن في قرار | to appeal (a decision) | Pienso recurrir la multa. | أنوي أن أطعن في الغرامة. | I intend to appeal against the fine. | 📨
+llegar a las manos | يتشاجر بالأيدي | to come to blows | Discutieron sin llegar a las manos. | تجادلوا من دون أن يتشاجروا بالأيدي. | They argued without coming to blows. | 🥊
+* {Infringió} el reglamento sin saberlo. | خالف النظام الداخلي من دون أن يعلم. | He broke the regulations without knowing it.
+* El club fue {sancionado} por la violencia del público. | عوقب النادي بسبب عنف الجمهور. | The club was penalised for the violence of its fans.
+* Tiene quince días para {recurrir}. | أمامك خمسة عشر يومًا للطعن. | You have fifteen days to appeal.
+* No hay regla sin {excepción}. | لا قاعدة بلا استثناء. | There's no rule without an exception.
+* Por suerte, no {llegaron} a las manos. | لحسن الحظ لم يتشاجروا بالأيدي. | Luckily, they did not come to blows.
+* Las {normas} de la piscina han cambiado. | تغيّرت قواعد المسبح. | The swimming pool rules have changed.
+
+@lesson G1 | Con tal de que, a no ser que… | بشرط أن، إلا إذا... | As long as, unless
+intro | الشرط ليس si فقط. نتعلّم روابط تضع شرطًا أو استثناءً أو تحذيرًا، وأغلبها مع subjuntivo. | Conditions aren't only about si. Here are linking words for a condition, an exception or a warning, most of them with subjuntivo.
+sum | siempre que / con tal de que = بشرط أن. a no ser que = إلا إذا. Como + subjuntivo = تحذير. por si + indicativo. | siempre que / con tal de que = as long as. a no ser que = unless. Como + subjuntivo = a warning. por si + indicativo.
+# A condición y con excepción | شرط واستثناء | Conditions and exceptions
+rule | بشرط أن: siempre que، siempre y cuando، con tal de que + subjuntivo: Entra، siempre que no hagas ruido. | As long as: siempre que, siempre y cuando, con tal de que + subjuntivo: Entra, siempre que no hagas ruido.
+rule | إلا إذا: a no ser que، a menos que + subjuntivo: Iremos، a no ser que llueva. | Unless: a no ser que, a menos que + subjuntivo: Iremos, a no ser que llueva.
+rule | انتبه: siempre que + indicativo = كلما: Siempre que voy، está cerrado. | Careful: siempre que + indicativo = every time: Siempre que voy, está cerrado.
+- siempre y cuando | شريطة أن | provided that
+- con tal de que | بشرط أن | as long as
+- a no ser que | إلا إذا | unless
+- cada vez que | كلما | every time
+> Te dejo el coche con tal de que conduzcas despacio. | أعيرك السيارة بشرط أن تقود ببطء. | I'll lend you the car as long as you drive slowly.
+> No firmes nada, a no ser que lo hayas leído todo. | لا توقّع شيئًا إلا إذا كنت قد قرأت كل شيء. | Don't sign anything unless you've read it all.
+? Te lo presto con tal de que me lo ___ mañana. | devuelvas / devuelves / devolverás | con tal de que + subjuntivo. | con tal de que + subjuntivo.
+? Iremos en bici, ___ llueva: no quiero mojarme. | a no ser que / con tal de que / siempre que | إلا إذا أمطرت: a no ser que. | Unless it rains: a no ser que.
+? Pueden usar la sala, siempre ___ cuando la dejen limpia. | y / o / que | العبارة: siempre y cuando. | The phrase: siempre y cuando.
+? «Siempre que voy, está cerrado» quiere decir: «___, está cerrado». | cada vez que voy / a condición de que vaya / si no voy | siempre que + indicativo = كلما. | siempre que + indicativo = every time.
+? No habrá sanción, a menos que ___ sin billete. | viajes / viajas / viajarás | a menos que + subjuntivo. | a menos que + subjuntivo.
+? Aceptaré el acuerdo siempre que ___ justo para todos. | sea / es / será | شرط: siempre que + subjuntivo. | A condition: siempre que + subjuntivo.
+# Como lo rompas, lo pagas | إن كسرته فستدفع ثمنه | Break it and you pay
+rule | como + subjuntivo = تحذير أو تهديد: Como lo rompas، lo pagas. | como + subjuntivo = a warning or threat: Como lo rompas, lo pagas.
+rule | como + indicativo في أول الجملة = بما أن: Como llovía، no salimos. | como + indicativo at the start = since: Como llovía, no salimos.
+rule | احتياطًا: por si + indicativo: Lleva el carné por si te lo piden. ومع en caso de que: subjuntivo. | Just in case: por si + indicativo: Lleva el carné por si te lo piden. But en caso de que + subjuntivo.
+- como lo pierdas… | إن أضعته فـ... | if you lose it… (a warning)
+- por si acaso | تحسّبًا، احتياطًا | just in case
+- en caso de que falte | في حال غاب، في حال نقص | in case it is missing
+- como no había sitio | بما أنه لم يكن هناك مكان | since there was no room
+> Como sigas así, te van a echar del equipo. | إن بقيت هكذا فسيطردونك من الفريق. | If you go on like this, they'll throw you off the team.
+> Guarda la factura por si tienes que reclamar. | احتفظ بالفاتورة تحسّبًا لأي شكوى. | Keep the receipt in case you have to complain.
+? Te lo advierto: como ___ a llegar tarde, llamo a tus padres. | vuelvas / vuelves / volverás | تحذير: como + subjuntivo. | A warning: como + subjuntivo.
+? Como no ___ autobuses, ayer vinimos a pie. | había / habrá / haya | سبب حقيقي: como + indicativo. | A real reason: como + indicativo.
+? En caso de que no ___ nadie, llame a este número. | conteste / contesta / contestará | en caso de que + subjuntivo. | en caso de que + subjuntivo.
+? Llévate el carné por si te lo ___ en la puerta. | piden / pidan / pedir | por si + indicativo. | por si + indicativo.
+? «Como lo toques, me enfado» es ___. | una advertencia / una causa / una disculpa | como + subjuntivo = تحذير. | como + subjuntivo = a warning.
+? Ponte el cinturón: ___ te vea la policía sin él, te multa. | como / por si / porque | تحذير مع vea: como. | A warning, with vea: como.
+
+@lesson G2 | De tener tiempo… | لو كان لديّ وقت... | If I had time… without si
+intro | يمكن أن نضع شرطًا من دون si: بـ de مع المصدر، أو بـ gerundio. الجملة تصير أقصر وأكثر رسمية. | You can set a condition without si: with de + infinitive or with the gerundio. The sentence gets shorter and more formal.
+sum | De ser así, lo aceptaría. De haberlo sabido, no habría ido. Saliendo ahora, llegamos. Basta con firmar. | De ser así, lo aceptaría. De haberlo sabido, no habría ido. Saliendo ahora, llegamos. Basta con firmar.
+# De + infinitivo | de مع المصدر | De + infinitive
+rule | de + مصدر = si: De tener tiempo، iría = Si tuviera tiempo، iría. | de + infinitive = si: De tener tiempo, iría = Si tuviera tiempo, iría.
+rule | للماضي: de haber + participio: De haberlo sabido، no habría firmado. | For the past: de haber + participio: De haberlo sabido, no habría firmado.
+rule | النفي بعد de: De no llover، saldremos. | The negative goes after de: De no llover, saldremos.
+- de ser así | إذا كان الأمر كذلك | if so, in that case
+- de haberlo sabido | لو كنت أعرف ذلك | had I known
+- de no ser por ella | لولاها | if it weren't for her
+- de seguir así | إذا استمر الحال هكذا | if things go on like this
+> De ser ciertos esos datos, la ley no se ha cumplido. | إن صحّت هذه البيانات، فالقانون لم يُحترم. | If those figures are true, the law has not been followed.
+> De no haber sido por la mediación, seguirían en guerra. | لولا الوساطة لظلّوا متخاصمين. | If it hadn't been for mediation, they'd still be at war.
+? ___ tener más tiempo, aprendería otra lengua. | De / Si / Que | قبل المصدر: de. أما si فمع فعل مصرّف. | Before an infinitive: de. si needs a conjugated verb.
+? De ___ verdad lo que dices, habría que actuar. | ser / es / fuera | de + مصدر: ser. | de + infinitive: ser.
+? De haberlo ___, habría traído un regalo. | sabido / saber / sabiendo | للماضي: de haber + participio. | For the past: de haber + participio.
+? «De no llover, saldremos» significa: ___. | si no llueve, saldremos / como no llueve, salimos / aunque llueva, saldremos | de no + مصدر = si no. | de no + infinitive = si no.
+? De ___ por su ayuda, habría perdido el juicio. | no ser / no es / no sea | العبارة: de no ser por = لولا. | The phrase: de no ser por = if it weren't for.
+? De seguir conduciendo así, ___ un accidente. | tendrás / tuviste / hayas tenido | نتيجة في المستقبل: tendrás. | A result in the future: tendrás.
+# Condiciones con gerundio | شرط بصيغة gerundio | Conditions with the gerundio
+rule | gerundio في أول الجملة قد يعني شرطًا: Saliendo ahora، llegamos a tiempo. | A gerundio at the start can be a condition: Saliendo ahora, llegamos a tiempo.
+rule | أو يعني «ما دمت أعرف»: Conociendo a Pablo، llegará tarde. | Or it means “knowing…”: Conociendo a Pablo, llegará tarde.
+rule | يكفي أن: basta con + مصدر: Basta con firmar aquí. | It is enough to: basta con + infinitive: Basta con firmar aquí.
+- saliendo ahora | إذا خرجنا الآن | if we leave now
+- yendo juntos | إذا ذهبنا معًا | if we go together
+- conociéndote | ما دمت أعرفك | knowing you
+- basta con | يكفي أن | it is enough to
+> Hablando con calma, todo se arregla. | إذا تكلمنا بهدوء يُحلّ كل شيء. | If we talk calmly, everything can be sorted out.
+> Conociéndote, ya habrás leído el reglamento entero. | ما دمت أعرفك، فلا بد أنك قرأت النظام كله. | Knowing you, you've probably read all the regulations.
+? ___ ahora mismo, llegamos antes de que cierren. | Saliendo / Salido / Salimos | شرط بصيغة gerundio: saliendo. | A condition in the gerundio: saliendo.
+? No vas a solucionar nada ___ mentiras. | diciendo / deciendo / dicho | gerundio من decir شاذ: diciendo. | The gerundio of decir is irregular: diciendo.
+? Para apuntarse, basta ___ enviar un correo. | con / de / por | basta con + مصدر. | basta con + infinitive.
+? ___ juntos a la oficina, nos harán más caso. | Yendo / Iendo / Ido | gerundio من ir: yendo. | The gerundio of ir: yendo.
+? ___ a mi hermana, seguro que ya ha protestado. | Conociendo / Conocido / Conozco | ما دمت أعرفها: conociendo a. | Since I know her: conociendo a.
+? Pagando antes del viernes, usted ___ la mitad de la multa. | se ahorra / se ahorre / ahorrarse | النتيجة بفعل مصرّف: se ahorra. | The result needs a conjugated verb: se ahorra.
+
+@lesson R1 | Tres escalones | ثلاث درجات | Three steps
+intro | هدى تتنقل بكرسي متحرك، وعند باب عمارتها ثلاث درجات. كيف أقنعت جيرانها؟ | Huda uses a wheelchair, and there are three steps at the door of her building. How did she persuade her neighbours?
+sum | رأينا كيف دافعت هدى عن حقها بالأرقام والهدوء، وتعلّمنا salir a وentre todos. | We saw how Huda defended her right with figures and patience, and learned salir a and entre todos.
+# La rampa | المنحدر | The ramp
+rule | اسأل نفسك: بأي شيء أقنعت هدى الجيران؟ بالصراخ أم بالأرقام؟ | Ask yourself: what won the neighbours over, shouting or figures?
+- un escalón | درجة | a step
+- una silla de ruedas | كرسي متحرك | a wheelchair
+- un presupuesto | عرض سعر | a quote, an estimate
+- la comunidad | سكان العمارة (مجتمعين) | the residents' association
+> En la puerta del edificio hay tres escalones. Para la silla de Huda, son una montaña. | عند باب العمارة ثلاث درجات. وهي بالنسبة إلى كرسي هدى جبل. | At the door there are three steps. For Huda's wheelchair, they are a mountain.
+> Pidió una rampa. La comunidad contestó que era cara y que ya se vería. | طلبت منحدرًا. أجاب سكان العمارة بأنه مكلف وبأنهم سيرون لاحقًا. | She asked for a ramp. The residents replied that it was expensive and they'd see.
+> Huda no gritó: leyó la ley, pidió tres presupuestos y los colgó en el ascensor. | لم تصرخ هدى: قرأت القانون، وطلبت ثلاثة عروض أسعار، وعلّقتها في المصعد. | Huda didn't shout: she read the law, got three quotes and put them up in the lift.
+> Debajo escribió: «De pagarla entre todos, sale a dos cafés al mes por vecino». | وكتبت تحتها: «إذا دفعناه معًا، فهو يكلّف كل جار فنجاني قهوة في الشهر». | Underneath she wrote: “If we all pay, it's two coffees a month per neighbour.”
+> En la reunión siguiente hubo once votos a favor y uno en contra. | في الاجتماع التالي كان هناك أحد عشر صوتًا مؤيدًا وصوت واحد معارض. | At the next meeting there were eleven votes in favour and one against.
+> El vecino que votó en contra se rompió un pie en marzo. Es quien más usa la rampa. | الجار الذي صوّت ضد المشروع كُسرت قدمه في مارس. وهو أكثر من يستعمل المنحدر. | The neighbour who voted against broke his foot in March. He uses the ramp most of all.
+? Huda necesita la rampa porque ___. | usa silla de ruedas / vive en el último piso / tiene un bebé | في النص: la silla de Huda. | The text: la silla de Huda.
+? Al principio, los vecinos ___. | no hicieron nada / aceptaron enseguida / llamaron a la policía | في النص: era cara y ya se vería. | The text: era cara y ya se vería.
+? Huda colgó los presupuestos en ___. | el ascensor / la puerta / su ventana | في النص: los colgó en el ascensor. | The text: los colgó en el ascensor.
+? Entre todos, la rampa cuesta a cada vecino ___. | muy poco / un sueldo entero / más que el ascensor | في النص: dos cafés al mes. | The text: dos cafés al mes.
+? En la reunión, votó en contra ___. | una persona / casi todo el mundo / la propia Huda | في النص: uno en contra. | The text: uno en contra.
+? El vecino que votó en contra ___. | acabó necesitando la rampa / se fue del edificio / pagó una multa | في النص: Es quien más usa la rampa. | The text: Es quien más usa la rampa.
+# Convencer con números | نقنع بالأرقام | Convincing with figures
+rule | التكلفة لكل شخص: salir a: Sale a diez euros por persona. | The cost each: salir a: Sale a diez euros por persona.
+rule | معًا، كلٌّ بنصيبه: entre todos: Lo pagamos entre todos. | Together, each doing a share: entre todos: Lo pagamos entre todos.
+- entre todos | نحن جميعًا معًا | all of us together
+- a favor | مؤيد | in favour
+- en contra | معارض | against
+- ya se verá | سنرى لاحقًا | we'll see
+> Alquilamos la furgoneta y nos salió a quince euros. | استأجرنا الشاحنة الصغيرة وكلّفت كلًّا منا خمسة عشر يورو. | We hired the van and it came to fifteen euros each.
+> ¿Una piscina en la azotea? Ya se verá. | مسبح على السطح؟ سنرى لاحقًا. | A pool on the roof? We'll see.
+? El regalo sale ___ doce euros por persona. | a / de / con | تكلفة كل شخص: salir a. | The cost each: salir a.
+? Si limpiamos ___ todos, acabaremos en una hora. | entre / contra / desde | معًا: entre todos. | Together: entre todos.
+? Hubo diez votos a favor y uno en ___. | contra / contrario / contraste | العبارة: en contra. | The phrase: en contra.
+? ¿Habrá ascensor nuevo? – Ya se ___. | verá / vea / verán | العبارة: ya se verá. | The phrase: ya se verá.
+? Omar es ___ más usa la biblioteca. | quien / cual / quienes | شخص واحد، بلا اسم قبله: quien. | One person, with no noun before it: quien.
+
+@lesson Q1 | Repaso: unidad 53 | مراجعة الوحدة 53 | Review: unit 53
+intro | مراجعة كلمات الحقوق والقواعد، وروابط الشرط، والشرط بلا si. | Review of rights and rules vocabulary, linking words for conditions, and conditions without si.
+sum | راجعنا الوحدة 53. التالي: العلم والفضول. | Unit 53 reviewed. Next: science and curiosity.
+words
+# Reglas claras | قواعد واضحة | Clear rules
+rule | siempre que، con tal de que، a no ser que + subjuntivo. por si + indicativo. | siempre que, con tal de que, a no ser que + subjuntivo. por si + indicativo.
+rule | شرط بلا si: De ser así، yendo juntos. | A condition without si: De ser así = si es así. Yendo juntos = si vamos juntos.
+- estar prohibido | يكون ممنوعًا | to be forbidden
+- cumplir la ley | يلتزم بالقانون | to obey the law
+- bajo ningún concepto | تحت أي ظرف (بالنفي) | under no circumstances
+- en vigor | نافذ، ساري المفعول | in force
+> Bajo ningún concepto debe usted abrir esta puerta. | يجب ألا تفتح هذا الباب تحت أي ظرف. | Under no circumstances must you open this door.
+> La nueva norma entra en vigor el lunes. | تدخل القاعدة الجديدة حيّز التنفيذ يوم الاثنين. | The new rule comes into force on Monday.
+? Puedes aparcar aquí con tal de que no ___ la salida. | bloquees / bloqueas / bloquearás | con tal de que + subjuntivo. | con tal de que + subjuntivo.
+? ___ haber leído el reglamento, no habría recibido la multa. | De / Si / Por si | قبل المصدر: de. | Before an infinitive: de.
+? El juez dio la razón a Hala: habían ___ sus derechos. | vulnerado / garantizado / amparado | انتهكوا حقوقها: vulnerar. | They had violated her rights: vulnerar.
+? No estoy de acuerdo con la multa: voy a ___. | recurrirla / garantizarla / infringirla | سأطعن فيها: recurrir. | To appeal against it: recurrir.
+? Guarda el recibo por si ___ algún problema. | hay / haya / habiendo | por si + indicativo. | por si + indicativo.
+? Te aviso: como ___ otra vez, se acaba el juego. | mientas / mientes / mentirás | تحذير: como + subjuntivo. | A warning: como + subjuntivo.
+? Tengo derecho ___ un abogado. | a / por / en | tener derecho a. | tener derecho a.
+? Los domingos abren, a no ser que ___ fiesta. | sea / es / será | a no ser que + subjuntivo. | a no ser que + subjuntivo.
