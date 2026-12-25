@@ -9,6 +9,8 @@ export const BOOKS = {
   open: "22222222-2222-4222-8222-222222222222",
   // A French story book: a file of the site itself, for subscribers like every library book.
   french: "44444444-4444-4444-8444-444444444444",
+  // And a Spanish one.
+  spanish: "55555555-5555-4555-8555-555555555555",
 };
 /** Who may do what: «buyer» bought the locked book and has no plan; «subscriber» has a plan. */
 export const USERS = {
@@ -55,6 +57,12 @@ const LIBRARY = [
     language: "fr",
     level: "A1",
     pages: 9,
+  },
+  {
+    ...book(BOOKS.spanish, "es-un-gato-en-la-maleta", "Un gato en la maleta", "قطة بالشنطة"),
+    language: "es",
+    level: "A1",
+    pages: 10,
   },
 ];
 

@@ -158,9 +158,10 @@ export function LibraryPage({
     enabled: Boolean(user) && phase3,
     staleTime: 60_000,
   });
+  const learning = useActiveLanguage();
   const discover = useQuery({
-    queryKey: [...LIBRARY_QUERY_KEY, "discover", seed, previewIso],
-    queryFn: ({ signal }) => loadDiscover(seed, previewIso, signal),
+    queryKey: [...LIBRARY_QUERY_KEY, "discover", seed, previewIso, learning],
+    queryFn: ({ signal }) => loadDiscover(seed, previewIso, learning, signal),
     enabled: mode === "discover" && Boolean(seed),
     staleTime: 60_000,
     placeholderData: keepPreviousData,
@@ -263,7 +264,6 @@ export function LibraryPage({
   const name = (c: { name_ar: string; name_en: string }) => (ui === "ar" ? c.name_ar : c.name_en);
   // The shelves show the learner's learning language first (a German learner sees German books);
   // one tap shows every language. With no book in that language, every language is shown.
-  const learning = useActiveLanguage();
   const [everyLanguage, setEveryLanguage] = useState(false);
   const learningCount = learning && shelves ? booksIn(shelves, learning) : 0;
   const showLearning = Boolean(learning) && !everyLanguage && learningCount > 0;

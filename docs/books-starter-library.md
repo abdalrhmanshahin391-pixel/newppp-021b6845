@@ -97,3 +97,26 @@ French reader has read them yet.
   `supabase/tests/books/89_books_french_library_test.sql` (the rows), and the two browser checks,
   `check-library-look.mjs` (what a learner of French sees) and `check-own-books.mjs` (a French book
   open in the reader).
+
+## The Spanish story shelf (30 books, Dec 2026)
+
+The Spanish twin of the French shelf, number for number: 8 at A1, 9 at A2, 8 at B1, 5 at B2, 9 to 16
+pages each. Eighteen are new stories written for Uzywa. Twelve retell or shorten works whose authors
+died long ago (Calila e Dimna, don Juan Manuel, Lazarillo de Tormes, Cervantes, Calderón, Samaniego
+and Iriarte, Irving, Alarcón, Bécquer, Galdós, Coloma) or folk tales, in Uzywa's own words, so no
+modern edition or translation is used. The Spanish is Spain's («vosotros», «coche», «móvil»), as the
+last page of every book says; people in the stories set in Peru, Mexico or Uruguay speak as there. No
+native Spanish reader has read them yet.
+
+- **Texts:** `supabase/spanish-books/texts/<slug>.md`. **Titles, levels, Arabic names and
+  descriptions:** `supabase/spanish-books/books.json`.
+- **PDFs:** `python3 scripts/spanish-books/build_pdfs.py` (it writes the page counts back into
+  `books.json`). **Covers:** `python3 scripts/spanish-books/build_covers.py`.
+- **Rows:** `node scripts/build-spanish-books-sql.mjs` builds
+  `supabase/migrations/20261225223000_books_spanish_library.sql` (the drizzle copy is the same file).
+  It only adds, can be run again, and leaves a book the admin already has alone. Publish the site
+  first, then run it: the covers and PDFs are files of the site.
+- **Checks:** `src/lib/books-spanish.test.ts`,
+  `supabase/tests/books/89b_books_spanish_library_test.sql`, and the two browser checks,
+  `check-library-look.mjs` (what a learner of Spanish sees) and `check-own-books.mjs` (a Spanish book
+  open in the reader).
