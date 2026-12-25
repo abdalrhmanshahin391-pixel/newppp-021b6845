@@ -467,25 +467,23 @@ async function checkLearners() {
     for (const title of own) assert.ok(seen.has(title), `${name}: ${title} is on a shelf`);
     if (learner === "fr")
       for (const title of seen) assert.ok(own.has(title), `${name}: ${title} is not French`);
-    // Every cover drawn, going down the page and along each shelf.
-    await page.evaluate(async () => {
-      for (const shelf of document.querySelectorAll(".bk-shelf")) {
-        shelf.scrollIntoView();
-        const row = shelf.querySelector(".bk-row");
-        const way = getComputedStyle(row).direction === "rtl" ? -1 : 1;
-        for (let x = 0; x < row.scrollWidth; x += row.clientWidth) {
-          row.scrollTo({ left: way * x, behavior: "instant" });
-          await new Promise((r) => setTimeout(r, 120));
-        }
-        row.scrollTo({ left: 0, behavior: "instant" });
+    // Every cover drawn once the reader gets to it: a cover off the screen waits to be loaded.
+    const blank = await page.evaluate(async () => {
+      const missing = [];
+      for (const item of document.querySelectorAll(".bk-shelf .bk-item")) {
+        item.scrollIntoView({ block: "center", inline: "center", behavior: "instant" });
+        const until = Date.now() + 5000;
+        const drawn = () => item.querySelector("img")?.naturalWidth > 0;
+        while (!drawn() && Date.now() < until) await new Promise((r) => setTimeout(r, 25));
+        if (!drawn()) missing.push(item.querySelector(".bk-item-title").textContent);
       }
-      scrollTo(0, 0);
+      for (const row of document.querySelectorAll(".bk-row"))
+        row.scrollTo({ left: 0, behavior: "instant" });
+      scrollTo({ top: 0, behavior: "instant" });
+      return missing;
     });
-    await page.waitForTimeout(900);
-    const covers = await page
-      .locator(".bk-shelf .bk-item img")
-      .evaluateAll((all) => all.filter((img) => !img.complete || !img.naturalWidth).length);
-    assert.equal(covers, 0, `${name}: every cover shows`);
+    assert.deepEqual(blank, [], `${name}: every cover shows`);
+    await page.waitForTimeout(500);
     assert.equal(
       await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
       false,
