@@ -5,6 +5,7 @@ on:
       - "src/components/LanguageProvider.tsx"
       - "src/lib/ui-language.ts"
       - "src/components/language/**"
+      - "src/hooks/useLearningLanguage.ts"
       - "src/components/settings/LanguageSettings.tsx"
       - "src/components/rita-study/**"
       - "src/lib/study/study-practice.ts"
