@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { booksIn, discoverIn } from "./library-language.ts";
+import { booksIn, discoverIn, fillShelves } from "./library-language.ts";
 
 const book = (id: string, language: string) => ({ id, language });
 const data = {
@@ -42,4 +42,26 @@ test("counting a language's books, and none for a language without books", () =>
   assert.equal(booksIn(data, "de"), 3);
   assert.equal(booksIn(data, "en"), 5);
   assert.equal(booksIn(data, "fr"), 0);
+});
+
+test("a shelf the database cut gets the rest of the learner's books, in their order", () => {
+  const row = (id: string, category_id: string, sort: number) => ({ id, category_id, sort });
+  const easy = { id: "easy", total: 5, books: [row("g1", "easy", 0), row("s1", "easy", 1)] };
+  const whole = { id: "gothic", total: 1, books: [row("s9", "gothic", 0)] };
+  const own = [
+    row("s3", "easy", 4),
+    row("s1", "easy", 1),
+    row("s2", "easy", 3),
+    row("s9", "gothic", 0),
+    row("s8", "gothic", 1),
+  ];
+  const [first, second] = fillShelves([easy, whole], own);
+  assert.deepEqual(
+    first.books.map((b) => b.id),
+    ["g1", "s1", "s2", "s3"],
+    "none twice, the missing ones after the others",
+  );
+  assert.equal(first.total, 5);
+  assert.equal(second, whole, "a shelf that came whole is left alone");
+  assert.equal(fillShelves([easy], [])[0], easy);
 });

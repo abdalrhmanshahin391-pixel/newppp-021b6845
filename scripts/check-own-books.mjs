@@ -5,8 +5,8 @@
 //  - whoever bought the locked book opens it without a subscription;
 //  - a subscriber who did not buy it gets «Buy the book» with its price, and no reader;
 //  - without a subscription or a purchase, the book stays behind the subscribers' note;
-//  - a French story book of the library opens at its first chapter, and a French sentence that
-//    crosses a line (with its accents, ’ and unbreakable spaces) can be selected for Emith;
+//  - a French and a Spanish story book of the library open at a chapter, and a passage that crosses
+//    a line (with its accents, ’ and unbreakable spaces, or — and ¿) can be selected for Emith;
 //  - the server refuses the file to a signed-out visitor and to a subscriber who did not buy it,
 //    gives the true file to its buyer, and the old public address has no PDF.
 // Run: PLAYWRIGHT_MODULE=… [BROWSER=webkit] node scripts/check-own-books.mjs
@@ -94,6 +94,25 @@ try {
     ["ipad", { viewport: { width: 834, height: 1194 }, hasTouch: true, deviceScaleFactor: 2 }],
     ["phone", { viewport: { width: 390, height: 844 }, hasTouch: true, deviceScaleFactor: 2 }],
     ["laptop", { viewport: { width: 1280, height: 800 } }],
+  ];
+  // A story book of each language: the page opened, a heading on it, and a passage of its text.
+  const STORIES = [
+    [
+      "french",
+      3,
+      "Chapitre 1",
+      "Aujourd\u2019hui, je fais une soupe",
+      "mal au pied",
+      "Aujourd’hui,jefaisunesoupe,ditMamie.Maisjen’aipasdelégumesetj’aimalaupied",
+    ],
+    [
+      "spanish",
+      4,
+      "Capítulo 2",
+      "—¿Necesitas ayuda?",
+      "usted muy amable.",
+      "—¿Necesitasayuda?—Sí,porfavor.Esustedmuyamable.",
+    ],
   ];
   const open = async (screen, user, book, at = "") => {
     const context = await browser.newContext(screen);
@@ -209,37 +228,38 @@ try {
         assert.deepEqual(errors, [], `${name} ${who}: page errors`);
         await context.close();
       }
-      const french = await open(screen, USERS.subscriber, BOOKS.french, "?page=3");
-      await drawn(french.page);
-      const text = french.page.locator(".bkr-text");
-      await text.getByText("Chapitre 1", { exact: false }).first().waitFor({ timeout: 30_000 });
-      const picked = await french.page.evaluate(async () => {
-        localStorage.removeItem("uzyra-book-tip");
-        const layer = document.querySelector(".bkr-text");
-        const walk = document.createTreeWalker(layer, NodeFilter.SHOW_TEXT);
-        const from = "Aujourd\u2019hui, je fais une soupe";
-        const range = document.createRange();
-        for (let node = walk.nextNode(); node; node = walk.nextNode()) {
-          const start = node.data.indexOf(from);
-          if (start >= 0) range.setStart(node, start);
-          const end = node.data.indexOf("mal au pied");
-          if (end >= 0) range.setEnd(node, end + "mal au pied".length);
-        }
-        const selection = getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-        await new Promise((done) => setTimeout(done, 800));
-        // The reader puts its tip away once it has kept a selection it found on the page.
-        return { said: String(selection), kept: localStorage.getItem("uzyra-book-tip") };
-      });
-      assert.equal(
-        picked.said.replace(/\s+/g, ""),
-        "Aujourd’hui,jefaisunesoupe,ditMamie.Maisjen’aipasdelégumesetj’aimalaupied",
-      );
-      assert.equal(picked.kept, "1", `${name}: the reader takes the French sentence`);
-      await shot(french.page, `${name}-french-reads`);
-      assert.deepEqual(french.errors, [], `${name} French: page errors`);
-      await french.context.close();
+      for (const [lang, page, heading, from, to, whole] of STORIES) {
+        const story = await open(screen, USERS.subscriber, BOOKS[lang], `?page=${page}`);
+        await drawn(story.page);
+        const text = story.page.locator(".bkr-text");
+        await text.getByText(heading, { exact: false }).first().waitFor({ timeout: 30_000 });
+        const picked = await story.page.evaluate(
+          async ([from, to]) => {
+            localStorage.removeItem("uzyra-book-tip");
+            const layer = document.querySelector(".bkr-text");
+            const walk = document.createTreeWalker(layer, NodeFilter.SHOW_TEXT);
+            const range = document.createRange();
+            for (let node = walk.nextNode(); node; node = walk.nextNode()) {
+              const start = node.data.indexOf(from);
+              if (start >= 0) range.setStart(node, start);
+              const end = node.data.indexOf(to);
+              if (end >= 0) range.setEnd(node, end + to.length);
+            }
+            const selection = getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            await new Promise((done) => setTimeout(done, 800));
+            // The reader puts its tip away once it has kept a selection it found on the page.
+            return { said: String(selection), kept: localStorage.getItem("uzyra-book-tip") };
+          },
+          [from, to],
+        );
+        assert.equal(picked.said.replace(/\s+/g, ""), whole);
+        assert.equal(picked.kept, "1", `${name}: the reader takes the ${lang} sentence`);
+        await shot(story.page, `${name}-${lang}-reads`);
+        assert.deepEqual(story.errors, [], `${name} ${lang}: page errors`);
+        await story.context.close();
+      }
       const shop = await open(screen, USERS.subscriber, BOOKS.locked);
       // In the learner's own language, Arabic unless they chose English.
       const buy = shop.page.getByRole("link", { name: /Buy the book|اشتري الكتاب/ });
