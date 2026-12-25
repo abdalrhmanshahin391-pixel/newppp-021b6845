@@ -53,7 +53,8 @@ from emith_boards import BOARDS_OFF_NOTE, EmithBoards, boards_off_at_start
 from rita_cartesia_tts import RitaCartesiaTTSService
 from rita_rtvi_privacy import browser_safe_rtvi_options
 from uzyra_voice import VOICE_ID as UZYRA_VOICE_ID
-from rita_dialect import RitaSpeechCleaner
+from rita_course_languages import COURSE_LANGUAGES, course_language
+from rita_dialect import LANGUAGE_NAMES, RitaSpeechCleaner
 from rita_free_talk_prompt import (
     BOARD_LOOK,
     FREE_TALK_PROMPT,
@@ -109,7 +110,7 @@ from rita_sheet import MARKER_LINE, RitaSheetSplitter
 load_dotenv(override=False)
 
 # Soniox v6 (Nov 2026): API-compatible with v5, stronger on accents and on switching language
-# inside a sentence (Arabic, English and German in one call).
+# inside a sentence (Arabic, English and German, French or Spanish in one call).
 STT_MODEL = "stt-rt-v6"
 LLM_MODEL = "openai/gpt-oss-120b"
 # The reply and the model's short reasoning share this budget. Keep enough headroom
@@ -464,6 +465,13 @@ async def bot(args: DailyRunnerArguments):
     )
 
 
+def expected_words(target: dict[str, str] | None) -> list[str]:
+    """Words the recogniser is told to expect: French or Spanish ones for their learners, else the
+    German ones every call had before those languages."""
+    course = course_language(target["code"]) if target else None
+    return list(course.terms) if course else ["German Lab", "Guten Morgen"]
+
+
 def stt_language_hints(body: dict[str, Any]) -> list[Language]:
     """Speech-recognition hints for this session: Arabic, the learner's target language, English."""
     hints: list[Language] = []
@@ -496,6 +504,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
     state = RitaSessionState(
         active_language=call_language if free_conversation else str(body.get("language", "automatic")),
         active_dialect=str(body.get("dialect", "ar-JO")),
+        learning=target["code"] if target else None,
     )
     ledger = TurnLedger(session_id, learn_language=target["code"] if target else None)
     ledger_meta = {"prompt_hash": ""}
@@ -560,9 +569,8 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
                     # The earlier name: learners may still call her by it.
                     "Uzyra",
                     *(["Lamine Yamal", "FC Barcelona"] if is_free_talk(body) else []),
-                    "German Lab",
                     "Flashcards",
-                    "Guten Morgen",
+                    *expected_words(target),
                     # Short commands and answers that must be heard exactly.
                     "خلص",
                     "وقفي",
@@ -653,6 +661,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
         unpunctuated_secs=unpunctuated_commit_secs(body),
         period_secs=period_commit_secs(body),
         patience_secs=patience,
+        learning=target["code"] if target else None,
     )
     user_aggregator, assistant_aggregator = LLMContextAggregatorPair(
         context,
@@ -691,7 +700,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
         # language becomes stable, so TTS must make the same choice.
         return (
             state.active_language
-            if state.active_language in {"ar", "de", "en"}
+            if state.active_language in LANGUAGE_NAMES
             else state.current_turn_language
         )
 
@@ -727,7 +736,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
     router = RitaTurnRouter(
         state=state,
         prepare_turn=prepare_turn,
-        language_of_turn=lambda: turn_language() if turn_language() in {"ar", "de", "en"} else "ar",
+        language_of_turn=lambda: turn_language() if turn_language() in LANGUAGE_NAMES else "ar",
         mode=router_state,
         session_id=session_id,
         trace_id=latency.trace_id,
@@ -933,6 +942,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
             else {
                 "en": "Have a look below.",
                 "de": "Schau unten.",
+                **{code: course.see_below for code, course in COURSE_LANGUAGES.items()},
             }.get(state.reply_language() or learner, "شوف الشرح تحت.")
         )
     )
@@ -953,7 +963,7 @@ async def run_bot(*, room_url: str, token: str, session_id: str, body: dict[str,
             # The [[OK]] / [[FIX]] mark for the learner's sentence: read by the page, never spoken.
             RitaGrammarMarkStrip(),
             sheet_splitter,
-            RitaWordJoiner(),
+            RitaWordJoiner(elision=target is not None and course_language(target["code"]) is not None),
             RitaSpeechCleaner(help_needed=state.help_needed, raw=raw_chat),
             tts,
             # Holds Uzywa's first sound a moment if the learner starts again before it.

@@ -27,13 +27,23 @@ _WORD_ENDS = ".!?؟،,;:؛…)]\"”»'’"
 MAX_HELD_CHARS = 24
 
 
-def split_at_word_boundary(text: str) -> tuple[str, str]:
-    """Return (text that is safe to speak now, the unfinished last word to hold back)."""
+def split_at_word_boundary(text: str, *, elision: bool = False) -> tuple[str, str]:
+    """Return (text that is safe to speak now, the unfinished last word to hold back).
 
-    if not text or text[-1].isspace() or text[-1] in _WORD_ENDS:
+    `elision`: French glues words with an apostrophe (l'hôtel, j'ai), so one after a letter does not
+    end a word there.
+    """
+
+    def ends(at: int) -> bool:
+        char = text[at]
+        if elision and char in "'’" and at > 0 and text[at - 1].isalpha():
+            return False
+        return char.isspace() or char in _WORD_ENDS
+
+    if not text or ends(len(text) - 1):
         return text, ""
     start = len(text)
-    while start > 0 and not text[start - 1].isspace() and text[start - 1] not in _WORD_ENDS:
+    while start > 0 and not ends(start - 1):
         start -= 1
     held = text[start:]
     if len(held) > MAX_HELD_CHARS:
@@ -44,8 +54,9 @@ def split_at_word_boundary(text: str) -> tuple[str, str]:
 class RitaWordJoiner(FrameProcessor):
     """Place between the language model and the voice (before the speech cleaner)."""
 
-    def __init__(self, **kwargs):
+    def __init__(self, *, elision: bool = False, **kwargs):
         super().__init__(**kwargs)
+        self._elision = elision
         self._held = ""
         #: Words that arrived in two or more pieces in the last reply (counts only, never text).
         self.repaired_splits = 0
@@ -61,7 +72,9 @@ class RitaWordJoiner(FrameProcessor):
                 elif isinstance(frame, LLMTextFrame):
                     if self._held and frame.text and not (frame.text[0].isspace() or frame.text[0] in _WORD_ENDS):
                         self.repaired_splits += 1  # this piece continues the word held from before
-                    emit, self._held = split_at_word_boundary(self._held + frame.text)
+                    emit, self._held = split_at_word_boundary(
+                        self._held + frame.text, elision=self._elision
+                    )
                     if not emit:
                         return  # only the start of a word so far; wait for the next piece
                     frame.text = emit

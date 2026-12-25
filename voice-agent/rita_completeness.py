@@ -12,6 +12,7 @@ from __future__ import annotations
 import re
 from enum import StrEnum
 
+from rita_course_languages import course_language
 from rita_dialogue_acts import Act, classify
 
 TERMINAL_MARKS = (".", "?", "!", "؟", "。")
@@ -66,10 +67,10 @@ THINKING_SOUNDS = frozenset(
 
 #: A thinking sound stretched as long as the learner held it, as the recogniser writes it: «آآ»,
 #: «اااا», «إإإ», «ءء», «ممم», «امممم», «هممم», "umm", "uhh", "hmmm", "mmm", "err", "aah", "ahh",
-#: "ähhm". «آه» ("yes") and a plain "ah" are not in it: they are answers, not a search for words.
+#: "ähhm", and the French and Spanish "euh", "heu", "ehm". «آه» ("yes") and a plain "ah" are not in it: they are answers, not a search for words.
 _STRETCHED_THINKING_SOUND = re.compile(
     r"[اآأإ]{2,}|ء{2,}|[اآأإ]*م{2,}|هم{2,}"
-    r"|u+[hm]+|e+r+m*|h+m+|m{2,}|a{2,}h*|ah{2,}|ä+h+m*|ö+h*m+"
+    r"|u+[hm]+|e+r+m*|h+m+|m{2,}|a{2,}h*|ah{2,}|ä+h+m*|ö+h*m+|h*e+u+h*|e+h+m+"
 )
 
 
@@ -114,6 +115,19 @@ SHORT_COMPLETE_PHRASES = frozenset(
         "guten tag",
         "wie gehts",
         "wie geht es",
+        "bonjour",
+        "bonsoir",
+        "salut",
+        "ça va",
+        "comment ça va",
+        "comment vas tu",
+        "comment allez vous",
+        "hola",
+        "buenos días",
+        "buenas tardes",
+        "buenas noches",
+        "qué tal",
+        "cómo estás",
     }
 )
 
@@ -205,10 +219,30 @@ class Ending(StrEnum):
     OPEN = "open"
 
 
-def ending_of(text: str, voice_probability: float | None = None) -> Ending:
+def _own_words(learning: object) -> tuple[frozenset[str], frozenset[str], frozenset[str]]:
+    """(hanging, soft hanging, thinking) words of the French or Spanish being learned.
+
+    They are read only in that learner's call: "des", "es" or "me" end ordinary German and English
+    sentences, so every other call keeps the shared lists above.
+    """
+
+    language = course_language(learning)
+    if language is None:
+        return frozenset(), frozenset(), frozenset()
+    return language.hanging, language.soft_hanging, language.thinking
+
+
+#: "Prends-le." / "Donne-la.": a pronoun after the verb ends the sentence, it does not open one.
+_AFTER_VERB = re.compile(r"\w-(?:le|la|les|tu|je|il|ce|en|y)\W*$", re.IGNORECASE)
+
+
+def ending_of(
+    text: str, voice_probability: float | None = None, learning: object = None
+) -> Ending:
     """Read where the learner's turn so far stops. `text` is the whole turn, all its segments.
 
     `voice_probability` is Smart Turn's probability that the voice finished (None when unknown).
+    `learning` is the language being learned: French and Spanish bring their own words.
     A question or an exclamation is never hanging: the recogniser heard it end.
     """
 
@@ -216,12 +250,17 @@ def ending_of(text: str, voice_probability: float | None = None) -> Ending:
     words = _WORD.findall(cleaned)
     if not words:
         return Ending.OPEN
-    last = words[-1].casefold()
-    if last in STILL_THINKING_WORDS or is_thinking_sound(last):
+    hanging, soft_hanging, thinking = _own_words(learning)
+    last = words[-1].casefold().rstrip("'")
+    if last in STILL_THINKING_WORDS or last in thinking or is_thinking_sound(last):
         return Ending.THINKING
-    if cleaned.endswith(QUESTION_MARKS + ("!",)) or len(words) < MIN_HANGING_WORDS:
+    # "Vivo en." / "J'habite à.": the verb carries its subject, so two words already open a sentence.
+    enough = MIN_HANGING_WORDS - 1 if last in hanging else MIN_HANGING_WORDS
+    if cleaned.endswith(QUESTION_MARKS + ("!",)) or len(words) < enough:
         return Ending.OPEN
-    if last in HANGING_WORDS or _ends_on_filler_like(cleaned, words):
+    if hanging and _AFTER_VERB.search(cleaned):
+        return Ending.OPEN
+    if last in HANGING_WORDS or last in hanging or _ends_on_filler_like(cleaned, words):
         return Ending.HANGING
     voice_unsure = voice_probability is None or voice_probability < SOFT_HANGING_MAX_PROBABILITY
     if not voice_unsure:
@@ -229,7 +268,7 @@ def ending_of(text: str, voice_probability: float | None = None) -> Ending:
     before = words[-2].casefold()
     if (last == "to" and before in _TO_AFTER) or (last == "that" and before in _THAT_AFTER):
         return Ending.OPEN
-    if last in SOFT_HANGING_WORDS or cleaned.endswith(TRAILING_OFF):
+    if last in SOFT_HANGING_WORDS or last in soft_hanging or cleaned.endswith(TRAILING_OFF):
         return Ending.HANGING
     return Ending.OPEN
 
@@ -243,7 +282,13 @@ def _ends_on_filler_like(cleaned: str, words: list[str]) -> bool:
     return before_like.endswith((",", "،")) or words[-2].casefold() in _LIKE_FILLER_BEFORE
 
 
-def looks_complete(text: str) -> bool:
+def _open_course_word(last: str, learning: object) -> bool:
+    """The line stops on a word of the French or Spanish being learned that rarely ends one."""
+
+    return any(last.rstrip("'") in words for words in _own_words(learning))
+
+
+def looks_complete(text: str, learning: object = None) -> bool:
     """True when the transcript is long enough, punctuated as finished, and not mid-clause."""
 
     cleaned = (text or "").strip()
@@ -266,7 +311,8 @@ def looks_complete(text: str) -> bool:
         return False
     if last in CONTINUATION_WORDS:
         return False
-    return not (last in STOP_ONLY_CONTINUATION_WORDS and not cleaned.endswith(QUESTION_MARKS + ("!",)))
+    stop_only = last in STOP_ONLY_CONTINUATION_WORDS or _open_course_word(last, learning)
+    return not (stop_only and not cleaned.endswith(QUESTION_MARKS + ("!",)))
 
 
 def thinking_sound_count(text: str) -> int:
@@ -285,7 +331,7 @@ def ends_on_hesitation(text: str) -> bool:
     return bool(words) and is_hesitation(words[-1])
 
 
-def looks_complete_unpunctuated(text: str) -> bool:
+def looks_complete_unpunctuated(text: str, learning: object = None) -> bool:
     """A final transcript with no closing mark that still reads as a finished sentence.
 
     Speech recognisers often leave the mark off short Arabic turns. Those turns used to wait for
@@ -304,6 +350,7 @@ def looks_complete_unpunctuated(text: str) -> bool:
         not is_hesitation(last)
         and last not in CONTINUATION_WORDS
         and last not in STOP_ONLY_CONTINUATION_WORDS
+        and not _open_course_word(last, learning)
     )
 
 

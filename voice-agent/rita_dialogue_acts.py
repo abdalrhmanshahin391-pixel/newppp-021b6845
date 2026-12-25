@@ -94,10 +94,12 @@ STOP_TOKENS = _set(
     "خلص", "خلاص", "كفاية", "بكفي", "يكفي", "كفى", "وقف", "وقفي", "اوقف", "اوقفي", "ستوب",
     "استوب", "بس", "اسكتي", "اسكت", "انسي", "انسى", "بلاش", "خلصنا",
     "stop", "enough", "halt", "stopp", "genug",
+    "arrête", "arrêtez", "suffit", "basta", "suficiente", "cállate",
 )
 STOP_PHRASES = _phrases(
     "مش لازم تكمل", "مش لازم تكملي", "بكفي هيك", "كفاية هيك", "خلص هيك", "that's enough",
     "that is enough", "hör auf", "hor auf", "ok enough", "stop it", "مش محتاج", "مو محتاج",
+    "ça suffit", "c'est bon ça suffit", "tais toi", "ya basta", "para ya", "ya está bien",
 )
 
 # Words which may accompany a real stop command without turning it into a new request.
@@ -110,44 +112,49 @@ REQUEST_OR_QUESTION = _set(
 # "wait / one moment": a pause request while Uzywa speaks, plain hesitation when idle.
 WAIT_TOKENS = _set(
     "استنى", "استني", "استنوا", "لحظة", "لحظه", "ثانية", "ثانيه", "wait", "moment", "warte",
-    "momentchen", "hold",
+    "momentchen", "hold", "attends", "attendez", "espera", "espere", "momento",
 )
 WAIT_PHRASES = _phrases(
     "hold on", "one moment", "one second", "just a second", "wait a second", "just a moment",
+    "un moment", "une seconde", "un instant", "une minute", "un momento", "un segundo",
     "خليني افكر", "شوي", "بس شوي", "لحظة وحدة", "ثانية وحدة",
 )
 
 HESITATION_TOKENS = _set(
     "امم", "اممم", "ام", "ايم", "يعني", "هم", "مم", "um", "uh", "er", "erm", "hmm", "hm",
-    "ah", "ahm", "ahem",
+    "ah", "ahm", "ahem", "euh", "heu", "ehm",
 )
 
 BACKCHANNEL_TOKENS = _set(
     "اه", "اها", "ايه", "تمام", "طيب", "ماشي", "صح", "يب", "اوكي", "اوك", "اكيد", "حلو",
     "mhm", "mm", "mmhmm", "yeah", "yep", "ok", "okay", "right", "ja", "genau", "uh", "huh",
-    "aha", "sure",
+    "aha", "sure", "ouais", "voilà", "vale", "claro", "bueno",
 )
 # Said alone these are acknowledgements while Uzywa talks; after a question they are answers.
 AMBIGUOUS_YES = _set("ايه", "اه", "اها", "تمام", "طيب", "ماشي", "اوكي", "اوك", "yeah", "yep",
-                     "ok", "okay", "ja", "sure", "right", "صح")
+                     "ok", "okay", "ja", "sure", "right", "صح", "ouais", "vale", "claro")
 STRONG_YES = _set("ايوه", "ايوا", "نعم", "اجل", "اكيد", "طبعا", "yes", "definitely", "klar",
-                  "certainly", "بالطبع")
-YES_PHRASES = _phrases("ايوه اكيد", "اه اكيد", "اكيد ايوه", "yes please", "ja bitte", "of course")
+                  "certainly", "بالطبع", "oui", "sí")
+YES_PHRASES = _phrases("ايوه اكيد", "اه اكيد", "اكيد ايوه", "yes please", "ja bitte", "of course",
+                       "oui bien sûr", "bien sûr", "d'accord", "sí claro", "por supuesto")
 
 NO_TOKENS = _set("لا", "لاء", "لأ", "نو", "نوب", "ناه", "ابدا", "no", "nope", "nah", "nein",
-                 "nee", "never")
-NO_PHRASES = _phrases("لا شكرا", "no thanks", "no thank you", "nein danke", "لا والله", "لا ابدا")
+                 "nee", "never", "non", "jamais", "nunca")
+NO_PHRASES = _phrases("لا شكرا", "no thanks", "no thank you", "nein danke", "لا والله", "لا ابدا",
+                      "non merci", "no gracias")
 
 DONT_KNOW_PHRASES = _phrases(
     "مش عارف", "مش عارفه", "مش عارفين", "ما بعرف", "ما بعرفش", "مدري", "ما ادري", "ما عندي فكره",
     "لا اعرف", "مش متاكد", "مش متاكده", "مش فاكر", "مش فاكره", "مش متاكد بس",
     "i don't know", "i do not know", "no idea", "not sure", "dunno", "keine ahnung",
     "weiss nicht", "ich weiss nicht",
+    "je ne sais pas", "je sais pas", "aucune idée", "no sé", "no lo sé", "ni idea",
 )
 
 CORRECTION_STARTS = _phrases(
     "لا قصدي", "لا اقصد", "قصدي", "اقصد", "مش هيك", "لا مش هيك", "ما قصدت", "مش قصدي", "غلط قصدي", "i meant", "i mean",
     "no i meant", "ich meinte", "nein ich meinte", "not that", "no not that",
+    "je voulais dire", "non je voulais dire", "quería decir", "no quería decir", "quise decir",
     # "No, I told you ..." / "I wasn't talking about P": the learner is repeating what they said.
     "لا انا قلت", "انا قلت لك", "قلت لك", "ما قلت", "مش هاد اللي", "no i told you", "i told you",
     "i wasn t talking about", "i was not talking about", "i didn t say", "i did not say",
@@ -166,7 +173,9 @@ COMPLAINT_PHRASES = _phrases(
     "that s not what i asked", "that is not what i asked", "i didn t ask that", "du verstehst nicht",
     "du verstehst mich nicht", "ما بتفهم", "ما بتفهميني", "ما بتفهمني", "مش فاهمتني", "ما فهمتيني",
     "ما فهمتني", "كلامك غلط", "جوابك غلط", "الجواب غلط", "مش هاد اللي سالت عنه", "ما سالتك عن هاد",
+    "tu ne comprends pas", "tu ne m'as pas compris", "no me entiendes", "no me has entendido",
     # Audio problems.
+    "je ne t'entends pas", "je t'entends pas", "no te oigo", "no te escucho",
     "صوتك مقطع", "الصوت مش واضح", "صوتك مش واضح", "ما بسمعك", "ما عم بسمعك", "i can t hear you",
     "i cannot hear you", "you keep cutting", "the audio is cutting",
     # Uzywa talks over the learner.
@@ -184,6 +193,7 @@ SIMPLIFY_PHRASES = _phrases(
     "easier please", "explain it easier", "dumb it down", "einfacher", "ich bin anfanger",
     "kein experte", "i am a beginner", "i m a beginner", "i am not an expert", "i m not an expert",
     "مو خبير", "مش خبير", "مش خبيره", "مو خبيره", "كاني خبير",
+    "plus simplement", "plus simple", "más simple", "más sencillo", "más fácil",
 )
 
 # "I did not understand": a request for the same idea in other words. Checked after the
@@ -193,26 +203,32 @@ NOT_UNDERSTOOD_PHRASES = _phrases(
     "ما بفهم", "i don t understand", "i didn t understand", "i do not understand",
     "i don t get it", "i didn t get it", "ich verstehe nicht", "ich verstehe das nicht",
     "ich versteh nicht", "keine ahnung was das heisst",
+    "je ne comprends pas", "je comprends pas", "je n'ai pas compris", "j'ai pas compris",
+    "no entiendo", "no lo entiendo", "no entendí", "no he entendido", "no comprendo",
     # "I don't know how it works": a concept the learner is missing, not "how do I say X".
     "ما بعرف كيف حاله", "ما بعرف كيف قاعده", "ما بعرف كيف تشتغل", "ما بعرف كيف يشتغل",
     "ما بعرف كيف استخدم", "ما بعرف شو يعني", "ما بفهم كيف",
 )
 
 CONTINUE_TOKENS = _set("كمل", "كمل", "كملي", "اكمل", "اكملي", "تابع", "تابعي", "continue",
-                       "weiter", "proceed")
-CONTINUE_PHRASES = _phrases("go on", "go ahead", "keep going", "mach weiter", "كمل كمل")
+                       "weiter", "proceed", "continuez", "continúa", "sigue", "siga")
+CONTINUE_PHRASES = _phrases("go on", "go ahead", "keep going", "mach weiter", "كمل كمل",
+                             "vas y")
 
 REPEAT_TOKENS = _set("عيد", "عيدي", "اعد", "اعيدي", "repeat", "nochmal", "wiederholen", "شو",
-                     "ايش", "هاه", "pardon", "wie", "was")
+                     "ايش", "هاه", "pardon", "wie", "was", "répète", "répétez", "quoi",
+                     "repite", "repita", "cómo", "perdón")
 REPEAT_PHRASES = _phrases(
     "مره ثانيه", "مره تانيه", "كمان مره", "ما سمعت", "ما سمعتك", "شو قلت", "say that again",
     "say it again", "once more", "again please", "noch einmal", "what did you say",
-    "ما فهمت شو قلتي", "مره اخرى",
+    "ما فهمت شو قلتي", "مره اخرى", "encore une fois", "tu peux répéter", "otra vez",
+    "una vez más", "puedes repetir",
 )
 
 UNDERSTOOD_PHRASES = _phrases(
     "فهمت", "فهمنا", "فهمت عليك", "تمام فهمت", "اه فهمت", "اها فهمت", "وضحت", "واضح", "got it",
     "i get it", "i understand", "understood", "verstanden", "ich verstehe", "alles klar",
+    "j'ai compris", "je comprends", "compris", "entiendo", "entendido", "lo entiendo", "ya entiendo",
 )
 
 # Words that may surround a short command without changing it ("طيب خلص يا يوزيوا").
@@ -220,13 +236,16 @@ SOFT_TOKENS = _set(
     "يا", "يوزيوا", "uzywa", "يوزرا", "uzyra", "ريتا", "rita", "لو", "سمحت", "سمحتي", "من", "فضلك", "please", "bitte", "بقى", "بقا",
     "هلا", "هلق", "هسا", "الان", "now", "طيب", "اوكي", "ok", "okay", "تمام", "ماشي", "اه",
     "اها", "شكرا", "thanks", "thank", "you", "هيك", "بقول", "قلت", "i", "say", "said",
+    # "s'il te plaît", "por favor"
+    "s", "il", "te", "plaît", "svp", "por", "favor", "merci", "gracias",
 )
 
 # A single word while Uzywa speaks that is still a real interruption (questions).
-QUESTION_INTERRUPTS = _set("ليش", "لماذا", "why", "warum", "كيف", "how", "wieso")
+QUESTION_INTERRUPTS = _set("ليش", "لماذا", "why", "warum", "كيف", "how", "wieso", "pourquoi")
 
 # Negations turn "فهمت" into "I did not understand".
-NEGATION_TOKENS = _set("ما", "مش", "لا", "not", "nicht", "kein", "keine", "don", "didn", "no", "nie")
+NEGATION_TOKENS = _set("ما", "مش", "لا", "not", "nicht", "kein", "keine", "don", "didn", "no", "nie",
+                       "ne", "pas")
 
 
 # -------------------------------------------------------------------------- result
@@ -376,7 +395,7 @@ _INTERRUPTING = frozenset(
 # transcript of them may already stop Uzywa. "خلص" and "بس" start "خلصت" and "بس بدي…",
 # so they wait for the final transcript unless said twice.
 INTERIM_SAFE_STOP = _set("وقف", "وقفي", "اوقف", "اوقفي", "ستوب", "استوب", "stop", "كفايه", "stopp",
-                         "halt", "enough", "genug", "بكفي")
+                         "halt", "enough", "genug", "بكفي", "arrête", "arrêtez", "basta")
 
 
 def interrupts_speaking_bot(text: str, *, final: bool = True) -> tuple[bool, Reading]:
@@ -411,11 +430,13 @@ def interrupts_speaking_bot(text: str, *, final: bool = True) -> tuple[bool, Rea
 
 # ------------------------------------------------------------ Uzywa's own last question
 
-_CHOICE_SPLIT = re.compile(r"\s*(?:[،,]|\bولا\b|\bأو\b|\bاو\b|\bor\b|\boder\b)\s*", re.IGNORECASE)
+_CHOICE_SPLIT = re.compile(r"\s*(?:[،,]|\bولا\b|\bأو\b|\bاو\b|\bor\b|\boder\b|\bou\b|\bo\b)\s*", re.IGNORECASE)
 _WH_WORDS = _set(
     "شو", "ايش", "ليش", "كيف", "متى", "وين", "مين", "كم", "اي", "لماذا", "ماذا", "what", "why",
     "how", "when", "where", "who", "which", "was", "wie", "wo", "wann", "warum", "wer", "welche",
     "welcher", "welches",
+    "quoi", "que", "quel", "quelle", "comment", "pourquoi", "quand", "combien", "qui", "qué",
+    "cómo", "cuándo", "dónde", "cuál", "quién", "cuánto",
 )
 
 
@@ -521,7 +542,7 @@ _OPTION_LEADS = re.compile(
     r"^(?:هل\s+)?(?:بدك|بتحب|بتفضل|حابب|تحب|تفضل|do you want to|would you like to|do you prefer)\s+",
     re.I,
 )
-_OR_WORD = re.compile(r"(?:\bولا\b|\bأو\b|\bاو\b|\bor\b|\boder\b)", re.IGNORECASE)
+_OR_WORD = re.compile(r"(?:\bولا\b|\bأو\b|\bاو\b|\bor\b|\boder\b|\bou\b|\bo\b)", re.IGNORECASE)
 
 
 _OPTION_FILLERS = re.compile(r"^(?:(?:أها|اها|آه|اه|طيب|يعني|ممتاز|تمام|حلو|okay|ok|so|well)[\s،,]+)+", re.I)
@@ -530,7 +551,8 @@ _OPTION_FILLERS = re.compile(r"^(?:(?:أها|اها|آه|اه|طيب|يعني|م
 _FILLER_WORDS = _set(
     "أها", "اها", "آه", "اه", "طيب", "يعني", "ممتاز", "تمام", "حلو", "أهلا", "اهلا", "أهلاً", "اهلاً",
     "مرحبا", "هلا", "أوكي", "اوكي", "أكيد", "okay", "ok", "so", "well", "great", "sure", "hi", "hello",
-    "alright", "gut", "super", "hallo", "ja",
+    "alright", "gut", "super", "hallo", "ja", "bien", "génial", "bonjour", "salut", "vale",
+    "claro", "hola",
 )
 
 
@@ -556,4 +578,8 @@ def clarify_choice(question: Question, language: str) -> str:
         return f"أي واحد: {joined}؟"
     if language == "de":
         return f"Welches: {' oder '.join(options)}?"
+    if language == "fr":
+        return f"Lequel : {' ou '.join(options)} ?"
+    if language == "es":
+        return f"¿Cuál: {' o '.join(options)}?"
     return f"Which one: {' or '.join(options)}?"

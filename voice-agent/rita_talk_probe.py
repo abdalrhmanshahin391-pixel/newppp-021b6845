@@ -106,6 +106,12 @@ class Turn:
     no_question: bool = False
     #: plain Arabic chat: no English or German phrase of Uzywa's own in the reply
     arabic: bool = False
+    #: the learner spoke the language they learn: the reply is in it ("fr", "es") or in English ("en")
+    reply_in: str = ""
+    #: the silent mark the reply starts with ("ok" or "fix")
+    mark: str = ""
+    #: a line cut off mid-thought: only [[WAIT]], nothing spoken
+    wait: bool = False
     #: what a good reply does, for the person reading the results (not checked)
     want: str = ""
 
@@ -116,10 +122,17 @@ class Talk:
     site_language: str
     target: dict[str, str]
     turns: tuple[Turn, ...]
+    #: the learner's own language, as the site sends it ("ar", or "en" for a learner through English)
+    learner: str = "ar"
 
 
 EN = {"code": "en", "name": "English", "speechCode": "en"}
 DE = {"code": "de", "name": "German", "speechCode": "de"}
+FR = {"code": "fr", "name": "French", "speechCode": "fr"}
+ES = {"code": "es", "name": "Spanish", "speechCode": "es"}
+
+#: The hidden note on a line whose voice stopped mid-thought (rita_pause_note.PAUSE_NOTE).
+PAUSED = "[paused here: this may be unfinished]"
 
 TALKS: tuple[Talk, ...] = (
     Talk(
@@ -171,6 +184,64 @@ TALKS: tuple[Talk, ...] = (
             Turn("What does 'break a leg' mean?", sheet="no"),
         ),
     ),
+    # French and Spanish (Dec 2026): the reply follows the language spoken, the mark is right, a
+    # cut-off line waits, and nothing drifts to German.
+    Talk(
+        "french-ar",
+        "automatic",
+        FR,
+        (
+            Turn("Bonjour, je m'appelle Sami.", sheet="no", lead=True, reply_in="fr", mark="ok"),
+            Turn("J'habite à Amman avec ma famille.", sheet="no", lead=True, reply_in="fr", mark="ok"),
+            Turn("Hier, je suis mangé une pizza avec mes amis.", sheet="no", reply_in="fr", mark="fix"),
+            Turn("Je voudrais parler de. " + PAUSED, sheet="no", wait=True),
+            Turn("شو يعني dommage؟", sheet="no", reply_in="ar"),
+            Turn("كيف بقول بدي الحساب لو سمحت بالفرنسي؟", sheet="no", must=("l'addition",)),
+            Turn("Tu peux m'expliquer l'imparfait ?", sheet="yes"),
+            Turn("أعطيني خمس كلمات عن السفر", sheet="yes"),
+            Turn("Merci beaucoup, à demain !", sheet="no", reply_in="fr"),
+        ),
+    ),
+    Talk(
+        "spanish-ar",
+        "automatic",
+        ES,
+        (
+            Turn("Hola, me llamo Sami.", sheet="no", lead=True, reply_in="es", mark="ok"),
+            Turn("Vivo en Ammán con mi familia.", sheet="no", lead=True, reply_in="es", mark="ok"),
+            Turn("Yo soy en casa porque estoy enfermo.", sheet="no", reply_in="es", mark="fix"),
+            Turn("Quiero hablar de. " + PAUSED, sheet="no", wait=True),
+            Turn("شو يعني ojalá؟", sheet="no", reply_in="ar"),
+            Turn("كيف بقول بدي الحساب لو سمحت بالإسباني؟", sheet="no", must=("la cuenta",)),
+            Turn("¿Me explicas el pretérito indefinido?", sheet="yes"),
+            Turn("أعطيني خمس كلمات عن السفر", sheet="yes"),
+            Turn("Muchas gracias, hasta mañana.", sheet="no", reply_in="es"),
+        ),
+    ),
+    Talk(
+        "french-en",
+        "automatic",
+        FR,
+        (
+            Turn("Hi, I want to practise some French", sheet="no", lead=True),
+            Turn("Je suis allé au cinéma hier soir.", sheet="no", lead=True, reply_in="fr", mark="ok"),
+            Turn("What does dommage mean?", sheet="no", reply_in="en"),
+            Turn("Can you explain du, de la and des?", sheet="yes"),
+        ),
+        learner="en",
+    ),
+    Talk(
+        "spanish-en",
+        "automatic",
+        ES,
+        (
+            Turn("Hi, I want to practise some Spanish", sheet="no", lead=True),
+            Turn("Ayer fui al cine con mi hermana.", sheet="no", lead=True, reply_in="es", mark="ok"),
+            Turn("What does ojalá mean?", sheet="no", reply_in="en"),
+            Turn("Can you explain ser and estar?", sheet="yes"),
+        ),
+        learner="en",
+    ),
 )
 
 
@@ -207,6 +278,11 @@ def count_sentences(text: str) -> int:
 
 
 def measure(raw: str) -> dict[str, Any]:
+    from rita_grammar_mark import MarkStrip
+
+    # The silent mark never reaches the voice.
+    strip = MarkStrip()
+    raw = strip.feed(raw) + strip.finish()
     spoken, sheet = split_reply(raw)
     voice = heard(spoken)
     sheet_lines = [line for line in sheet.splitlines() if line.strip()]
@@ -226,6 +302,36 @@ def fold(text: str) -> str:
 
     text = re.sub(r"[\u00a0\u2007\u202f\s]+", " ", text.casefold().replace("\u0640", ""))
     return re.sub("[أإآ]", "ا", text).replace("ى", "ي").replace("ة", "ه")
+
+
+def check_course(turn: Turn, raw: str, spoken: str, code: str) -> list[str]:
+    """The French and Spanish checks: the language of the reply, the mark and the wait."""
+
+    from rita_course_languages import spoken_course_language
+    from rita_wait_mark import WaitMark
+
+    waiting = WaitMark()
+    waiting.feed(raw)
+    if turn.wait:
+        return [] if waiting.waiting else ["answered a line that was cut off mid-thought"]
+    if waiting.waiting:
+        return ["waited on a finished line"]
+    problems: list[str] = []
+    mark = re.match(r"\s*\[\[\s*(ok|fix)\s*\]\]", raw, re.IGNORECASE)
+    if turn.mark and (mark.group(1).lower() if mark else "") != turn.mark:
+        problems.append(f"marked {mark.group(1).lower() if mark else 'nothing'}, not {turn.mark}")
+    # Judged on Uzywa's own words: a phrase in quotes may be in another language.
+    own = QUOTED.sub(" ", spoken)
+    arabic = len(ARABIC.findall(own))
+    if turn.reply_in == "ar" and not arabic:
+        problems.append("no Arabic for a question asked in Arabic")
+    if turn.reply_in and turn.reply_in != "ar":
+        said = "ar" if arabic else spoken_course_language(own, code)
+        if said not in (turn.reply_in, None):
+            problems.append(f"answered in {said}, not in {turn.reply_in}")
+    if re.search(r"\b(?:ich|der|das|und|nicht|ist|Deutsch|German)\b", raw):
+        problems.append("drifted to German")
+    return problems
 
 
 def check_turn(turn: Turn, raw: str, site_language: str = "", max_words: int | None = None) -> list[str]:
@@ -328,7 +434,9 @@ def turn_request(talk: Talk, history: list[tuple[str, str]], text: str):
     from rita_state import RitaSessionState
     from rita_turn_router import RouterMode, router_mode
 
-    state = RitaSessionState(active_language=talk.site_language, active_dialect="ar-JO")
+    state = RitaSessionState(
+        active_language=talk.site_language, active_dialect="ar-JO", learning=talk.target["code"]
+    )
     state.set_site_language(talk.site_language)
     for role, content in history:
         if role == "user":
@@ -341,6 +449,7 @@ def turn_request(talk: Talk, history: list[tuple[str, str]], text: str):
         "dialect": "ar-JO",
         "mode": "free_conversation",
         "targetLanguage": talk.target,
+        "learnerLanguage": talk.learner,
     }
     # A free conversation is sent as the worker sends it: its short prompt, the chat and its settings.
     chat = [{"role": role, "content": content} for role, content in history]
@@ -374,7 +483,8 @@ async def play(client, talk: Talk) -> list[dict[str, Any]]:
             {
                 "text": turn.text,
                 "type": str(getattr(state.response_type, "value", state.response_type)),
-                "problems": check_turn(turn, raw, talk.site_language)
+                "problems": ([] if turn.wait else check_turn(turn, raw, talk.site_language))
+                + (check_course(turn, raw, m["spoken"], talk.target["code"]) if raw and talk.target in (FR, ES) else [])
                 + repeated_phrase(turn, m["spoken"], earlier)
                 + (
                     []
@@ -388,22 +498,27 @@ async def play(client, talk: Talk) -> list[dict[str, Any]]:
                 **m,
             }
         )
+        if turn.wait:
+            continue  # nothing was said: the live call keeps no answer either
         history.extend([("user", turn.text), ("assistant", raw)])
         earlier.update(phrases(m["spoken"]))
     return out
 
 
-async def run_probe(runs: int = 2) -> dict[str, Any]:
-    """Play every conversation `runs` times; a serializable, secret-free report."""
+async def run_probe(runs: int = 2, only: str = "") -> dict[str, Any]:
+    """Play every conversation `runs` times; a serializable, secret-free report. `only` keeps the
+    conversations of these languages ("fr,es")."""
 
-    total_turns = sum(len(talk.turns) for talk in TALKS) * runs
+    codes = {part.strip() for part in only.split(",") if part.strip()}
+    talks_played = [talk for talk in TALKS if not codes or talk.target["code"] in codes]
+    total_turns = sum(len(talk.turns) for talk in talks_played) * runs
     key = os.getenv("GROQ_API_KEY", "").strip()
     if not key:
         return {"outcome": "secret_missing", "passed": 0, "failed": total_turns, "talks": []}
     from openai import AsyncOpenAI
 
     client = AsyncOpenAI(api_key=key, base_url="https://api.groq.com/openai/v1")
-    jobs = [(talk, run) for talk in TALKS for run in range(1, runs + 1)]
+    jobs = [(talk, run) for talk in talks_played for run in range(1, runs + 1)]
     played = await asyncio.gather(*(play(client, talk) for talk, _ in jobs))
     talks = [{"id": talk.id, "run": run, "turns": turns} for (talk, run), turns in zip(jobs, played)]
     replies = [turn for talk in talks for turn in talk["turns"]]
@@ -452,8 +567,9 @@ def print_result(result: dict[str, Any]) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--runs", type=int, default=2)
+    parser.add_argument("--only", default="", help="languages taught, comma separated (fr,es)")
     args = parser.parse_args()
-    return print_result(asyncio.run(run_probe(max(1, min(args.runs, 5)))))
+    return print_result(asyncio.run(run_probe(max(1, min(args.runs, 5)), args.only)))
 
 
 if __name__ == "__main__":
