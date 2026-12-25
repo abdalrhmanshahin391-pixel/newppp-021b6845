@@ -77,12 +77,14 @@ const result = await build({
           (args) => ({ path: args.path, namespace: "fixture" }),
         );
         b.onLoad({ filter: /.*/, namespace: "fixture" }, ({ path }) => {
-          // The learning language: German, already chosen (no account, no database).
+          // The learning language: German, already chosen, of three (no account, no database).
           if (path.endsWith("useLearningLanguage"))
             return {
-              contents: `const de={code:'de',name_en:'German',name_native:'Deutsch',name_ar:'الألمانية',direction:'ltr',speech_code:'de-DE',flag_country:'de',voice_enabled:true,enabled:true,sort:1};
+              contents: `const de={code:'de',name_en:'German',name_native:'Deutsch',name_ar:'الألمانية',direction:'ltr',speech_code:'de-DE',flag_country:'de',voice_enabled:true,enabled:true,sort:20};
+const en={...de,code:'en',name_en:'English',name_native:'English',name_ar:'الإنجليزية',speech_code:'en-GB',flag_country:'gb',sort:10};
+const fr={...de,code:'fr',name_en:'French',name_native:'Français',name_ar:'الفرنسية',speech_code:'fr-FR',flag_country:'fr',voice_enabled:false,sort:30};
 export const VOICE_SESSION_ERROR='voice-session-active';
-export function useLearningLanguage(){return {code:'de',language:de,languages:[de],allLanguages:[de],legacyLanguage:null,schemaReady:true,ready:true,pending:null,error:null,setLanguage:async()=>true}}`,
+export function useLearningLanguage(){return {code:'de',language:de,languages:[en,de,fr],allLanguages:[en,de,fr],legacyLanguage:null,schemaReady:true,ready:true,pending:null,error:null,setLanguage:async()=>true}}`,
             };
           if (path === "@tanstack/react-start")
             return { contents: "export const useServerFn=f=>f;" };
@@ -170,6 +172,7 @@ try {
   // language» is saved, and the site stays English, left to right.
   for (const [device, width, height] of [
     ["phone", 390, 844],
+    ["ipad", 820, 1180],
     ["pc", 1280, 800],
   ]) {
     const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
@@ -188,7 +191,14 @@ try {
         pick,
       );
       await page.waitForTimeout(300);
-      if (pick === "ar") await shot(page, `${device}-settings-languages`);
+      // Every language but the learner's own is there to learn, French included.
+      const learn = page.getByRole("radiogroup", { name: "Learning language" });
+      assert.deepEqual(
+        await learn.locator("bdi").allInnerTexts(),
+        pick === "en" ? ["Deutsch", "Français"] : ["English", "Deutsch", "Français"],
+        `${device}: the languages to learn for someone who speaks ${pick}`,
+      );
+      await shot(page, `${device}-settings-languages-${pick}`);
       assert.equal(await page.evaluate(() => document.documentElement.lang), "en");
       assert.equal(await page.evaluate(() => document.documentElement.dir), "ltr");
       await page.getByRole("heading", { name: "Languages" }).waitFor();
