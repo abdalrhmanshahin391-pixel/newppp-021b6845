@@ -104,6 +104,10 @@ on:
       - "scripts/build-german-books-sql.*"
       - "scripts/german-books/**"
       - "supabase/german-books/**"
+      - "scripts/build-french-books-sql.*"
+      - "scripts/french-books/**"
+      - "supabase/french-books/**"
+      - "drizzle/migrations/0065_books_french_library.sql"
       - "scripts/build-german-medical-books-sql.*"
       - "scripts/german-medical-books/**"
       - "supabase/german-medical-books/**"
@@ -171,6 +175,7 @@ jobs:
           node --test src/lib/books-import.test.ts
           node --test src/lib/books-starter.test.ts
           node --test src/lib/books-german.test.ts
+          node --test src/lib/books-french.test.ts
           node --test src/lib/books-german-medical.test.ts
           node --test src/lib/books-german-vocab.test.ts
           node --test src/lib/book-store.test.ts

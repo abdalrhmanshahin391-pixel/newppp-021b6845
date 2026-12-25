@@ -1171,6 +1171,8 @@ function DiscoverShelves({
           { all: () => onAll({ view: "all", sort: "rating" }) },
         )}
       {data.total >= 6 &&
+        // The newest books can all be in another language (30 French ones came at once).
+        data.newest.length > 0 &&
         shelf("new", t("New arrivals", "وصل جديداً"), data.newest, CATEGORY_COLORS.sky, Sparkles, {
           all: () => onAll({ view: "all", sort: "new" }),
           total: data.total,

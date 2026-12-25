@@ -76,3 +76,24 @@ doubles a file. Keep the page open until it finishes. «The Book of Five Rings»
 
 Add the book to `books.json` (and its `<slug>.webp` cover), run the build script, and apply the
 new migration file under a new date, or add the book in the admin as usual.
+
+## The French story shelf (30 books, Dec 2026)
+
+Graded readers for learners of French, like the 20 German ones: 8 at A1, 9 at A2, 8 at B1, 5 at B2,
+9 to 15 pages each. Eighteen are new stories written for Uzywa. Twelve retell or shorten works whose
+authors died long ago (Perrault, La Fontaine, Leprince de Beaumont, Galland, Voltaire, Hugo, Dumas,
+Verne, Maupassant), in Uzywa's own words, so no modern edition or translation is used. No native
+French reader has read them yet.
+
+- **Texts:** `supabase/french-books/texts/<slug>.md`. **Titles, levels, Arabic names and
+  descriptions:** `supabase/french-books/books.json`.
+- **PDFs:** `python3 scripts/french-books/build_pdfs.py` (it writes the page counts back into
+  `books.json`). **Covers:** `python3 scripts/french-books/build_covers.py`.
+- **Rows:** `node scripts/build-french-books-sql.mjs` builds
+  `supabase/migrations/20261225150000_books_french_library.sql`. It only adds, can be run again, and
+  leaves a book the admin already has alone. Publish the site first, then run it: the covers and PDFs
+  are files of the site.
+- **Checks:** `src/lib/books-french.test.ts` (texts, files and SQL agree),
+  `supabase/tests/books/89_books_french_library_test.sql` (the rows), and the two browser checks,
+  `check-library-look.mjs` (what a learner of French sees) and `check-own-books.mjs` (a French book
+  open in the reader).

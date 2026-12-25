@@ -7,6 +7,8 @@ export const HOST = /(\.supabase\.co|-prod\.lovable\.cloud)$/;
 export const BOOKS = {
   locked: "11111111-1111-4111-8111-111111111111",
   open: "22222222-2222-4222-8222-222222222222",
+  // A French story book: a file of the site itself, for subscribers like every library book.
+  french: "44444444-4444-4444-8444-444444444444",
 };
 /** Who may do what: «buyer» bought the locked book and has no plan; «subscriber» has a plan. */
 export const USERS = {
@@ -45,6 +47,15 @@ const book = (id, slug, title, alt) => ({
 const ROWS = [
   book(BOOKS.locked, "de-woerter-alltag", "Wörter für jeden Tag", "معاني الحياة اليومية بالألماني"),
   book(BOOKS.open, "de-woerter-arbeit", "Wörter für die Arbeit", "معاني الشغل والعمل بالألماني"),
+];
+const LIBRARY = [
+  ...ROWS,
+  {
+    ...book(BOOKS.french, "fr-le-marche-du-samedi", "Le marché du samedi", "سوق يوم السبت"),
+    language: "fr",
+    level: "A1",
+    pages: 9,
+  },
 ];
 
 function whoIs(headers) {
@@ -94,7 +105,7 @@ export function answer(address, headers, sent) {
     return { status: 404, body: { code: "PGRST202", message: "Could not find the function" } };
   if (path === "/rest/v1/books") {
     const id = (url.searchParams.get("id") ?? "").replace(/^eq\./, "");
-    const rows = ROWS.filter((row) => !id || row.id === id);
+    const rows = LIBRARY.filter((row) => !id || row.id === id);
     const one = (headers.get("accept") ?? "").includes("vnd.pgrst.object");
     return { status: 200, body: one ? rows[0] : rows };
   }

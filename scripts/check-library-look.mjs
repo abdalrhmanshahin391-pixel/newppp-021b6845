@@ -6,6 +6,9 @@
 // Fails on page errors, sideways scrolling, remote requests, a missing shelf or book of the week,
 // and, on the dark page, a page that is not the sign-in page's black or a desert scene that is
 // missing, empty, still when it should move, moving under reduced motion, or in the search's way.
+// Then the same page with the German and French story books in it, for a learner of each language:
+// a learner of French finds all thirty French books and no other, a book's sheet opens, and no
+// shelf is empty for a learner of German (the newest books are all French).
 // Run: PLAYWRIGHT_MODULE=… node scripts/check-library-look.mjs   (--serve to open it by hand)
 import { build } from "esbuild";
 import { compile } from "@tailwindcss/node";
@@ -77,6 +80,31 @@ for (const [i, b] of vocab.books.entries())
     sort: i,
     created_at: new Date(Date.UTC(2026, 11, 21 + i)).toISOString(),
   });
+// The story books by Uzywa, German and French, for a learner of each (?learner=fr or de). On the
+// site they came after the other shelves, the French ones last and all at once.
+const readers = { de: [], fr: [] };
+for (const lang of ["de", "fr"]) {
+  const file = `supabase/${lang === "de" ? "german" : "french"}-books/books.json`;
+  const shelf = await readFile(resolve(root, file), "utf8").catch(() => null);
+  for (const [i, b] of (shelf ? JSON.parse(shelf).books : []).entries())
+    readers[lang].push({
+      ...books[0],
+      id: b.slug,
+      title: b.title,
+      alt_title: b.alt_title,
+      author: b.author,
+      description: b.description,
+      category_id: b.category,
+      level: b.level,
+      language: lang,
+      pages: b.pages,
+      year: b.year,
+      cover_path: `/book-covers/${b.slug}.webp`,
+      file_path: `/starter-books/${b.slug}.pdf`,
+      sort: (lang === "de" ? 100 : 200) + i,
+      created_at: new Date(Date.UTC(2026, 11, lang === "de" ? 12 : 25)).toISOString(),
+    });
+}
 const store = ["de-woerter-alltag", "de-woerter-arbeit"].map((slug) => ({
   slug: slug.slice(3).replaceAll("-", "_"),
   price_cents: null,
@@ -127,6 +155,10 @@ import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@t
 import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {Route as Books} from './src/routes/books';
 window.qaDb=${JSON.stringify(DB)};
+if(new URLSearchParams(location.search).has('learner')){
+  window.qaDb.books.push(...${JSON.stringify([...readers.de, ...readers.fr])});
+  window.qaDb.book_categories.push({id:'easy',name_ar:'قصص سهلة',name_en:'Easy Readers',color:'green',icon:'book',sort:9});
+}
 // The paid side as it starts (open, no price), or with a sample price and the lock on (?store=buy).
 const buying=new URLSearchParams(location.search).get('store')==='buy';
 window.qaStore=${JSON.stringify(store)}.map((o,i)=>buying?{...o,price_cents:500,locked:true,owned:i===1}:o);
@@ -178,7 +210,7 @@ const FIXTURES = {
     "export function useAuth(){return {user:null,profile:null,loading:false,isAdmin:false}}\nexport async function refreshAuthProfile(){}",
   "legacy-client": FAKE_SUPABASE,
   lazy: FAKE_SUPABASE + "\nexport async function getLegacySupabase(){return supabase}",
-  useLearningLanguage: `export function useLanguageRegistry(){const all=[{code:'en',name_ar:'الإنجليزية',name_en:'English',name_native:'English',enabled:true},{code:'de',name_ar:'الألمانية',name_en:'German',name_native:'Deutsch',enabled:true}];return {all,enabled:all,fromDb:false,isLoading:false,refetch(){}}}`,
+  useLearningLanguage: `export function useLanguageRegistry(){const all=[{code:'en',name_ar:'الإنجليزية',name_en:'English',name_native:'English',enabled:true},{code:'de',name_ar:'الألمانية',name_en:'German',name_native:'Deutsch',enabled:true},{code:'fr',name_ar:'الفرنسية',name_en:'French',name_native:'Français',enabled:true}];return {all,enabled:all,fromDb:false,isLoading:false,refetch(){}}}`,
 };
 
 const bundle = await build({
@@ -405,7 +437,80 @@ async function checkStill() {
   await page.close();
 }
 
+/** The library of a learner of French or German, with the story books of both on its shelves. */
+async function checkLearners() {
+  if (label) return;
+  for (const [learner, ui, width, height] of [
+    ["fr", "ar", 390, 844],
+    ["fr", "en", 834, 1194],
+    ["fr", "en", 1280, 800],
+    ["de", "en", 1280, 800],
+  ]) {
+    const name = `${engine}-learner-${learner}-${ui}-${width}`;
+    const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
+    const errors = [];
+    page.on("pageerror", (error) => errors.push(error.message));
+    await page.addInitScript((l) => localStorage.setItem("uzywa_active_language", l), learner);
+    await page.goto(`${origin}/books?ui=${ui}&learner=${learner}`);
+    await page.locator('[data-lang-note="only"]').waitFor({ timeout: 15000 });
+    await page.evaluate(() => document.fonts.ready);
+    const shelves = await page.locator(".bk-shelf").evaluateAll((all) =>
+      all.map((shelf) => ({
+        name: shelf.querySelector(".bk-shelf-title").textContent.trim(),
+        titles: [...shelf.querySelectorAll(".bk-item-title")].map((el) => el.textContent.trim()),
+      })),
+    );
+    console.log(`${name}: ${shelves.map((s) => `${s.name} ${s.titles.length}`).join(", ")}`);
+    for (const shelf of shelves) assert.ok(shelf.titles.length, `${name}: ${shelf.name} is empty`);
+    const own = new Set(readers[learner].map((b) => b.title));
+    const seen = new Set(shelves.flatMap((s) => s.titles));
+    for (const title of own) assert.ok(seen.has(title), `${name}: ${title} is on a shelf`);
+    if (learner === "fr")
+      for (const title of seen) assert.ok(own.has(title), `${name}: ${title} is not French`);
+    // Every cover drawn, going down the page and along each shelf.
+    await page.evaluate(async () => {
+      for (const shelf of document.querySelectorAll(".bk-shelf")) {
+        shelf.scrollIntoView();
+        const row = shelf.querySelector(".bk-row");
+        const way = getComputedStyle(row).direction === "rtl" ? -1 : 1;
+        for (let x = 0; x < row.scrollWidth; x += row.clientWidth) {
+          row.scrollTo({ left: way * x, behavior: "instant" });
+          await new Promise((r) => setTimeout(r, 120));
+        }
+        row.scrollTo({ left: 0, behavior: "instant" });
+      }
+      scrollTo(0, 0);
+    });
+    await page.waitForTimeout(900);
+    const covers = await page
+      .locator(".bk-shelf .bk-item img")
+      .evaluateAll((all) => all.filter((img) => !img.complete || !img.naturalWidth).length);
+    assert.equal(covers, 0, `${name}: every cover shows`);
+    assert.equal(
+      await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1),
+      false,
+      `${name}: sideways scroll`,
+    );
+    const keep = async (what, full) => {
+      await page.screenshot({ path: resolve(out, `${name}-${what}.png`), fullPage: full });
+      if (process.env.PRINT_PREVIEW && engine === "chromium") {
+        const jpg = await page.screenshot({ type: "jpeg", quality: 72, fullPage: full });
+        console.log(`PREVIEW ${name}-${what} ${jpg.toString("base64")}`);
+      }
+    };
+    await keep("full", true);
+    const first = readers[learner][0].title;
+    await page.locator(".bk-item", { hasText: first }).first().click();
+    await page.locator("#bk-sheet-title", { hasText: first }).waitFor();
+    await page.waitForTimeout(500);
+    await keep("sheet", false);
+    assert.deepEqual(errors, [], `${name}: page errors`);
+    await page.close();
+  }
+}
+
 try {
+  await checkLearners();
   for (const lang of ["en", "ar"])
     for (const [width, height] of sizes) {
       const page = await browser.newPage({ viewport: { width, height } });

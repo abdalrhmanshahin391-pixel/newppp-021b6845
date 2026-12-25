@@ -456,6 +456,13 @@
       "when": 1798020007000,
       "tag": "0064_emith_top_up_packs",
       "breakpoints": true
+    },
+    {
+      "idx": 65,
+      "version": "7",
+      "when": 1798020008000,
+      "tag": "0065_books_french_library",
+      "breakpoints": true
     }
   ]
 }
