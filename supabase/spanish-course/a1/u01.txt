@@ -1,0 +1,213 @@
+@unit 1 | التعارف والتحية | Greetings and introductions
+
+@words W1 | التحية والوداع | Hello and goodbye
+hola | مرحبًا | hello, hi | Hola, soy Lina. | مرحبًا، أنا لينا. | Hello, I'm Lina. | 👋
+buenos días | صباح الخير | good morning | ¡Buenos días, señora! | صباح الخير يا سيدتي! | Good morning, madam! | 🌅
+buenas tardes | مساء الخير (بعد الظهر) | good afternoon | Buenas tardes, señor Ruiz. | مساء الخير يا سيد رويث. | Good afternoon, Mr Ruiz. | 🌇
+buenas noches | مساء الخير، ليلة سعيدة | good evening, good night | ¡Buenas noches, mamá! | ليلة سعيدة يا أمي! | Good night, Mum! | 🌙
+adiós | مع السلامة | goodbye | ¡Adiós, Pablo! | مع السلامة يا بابلو! | Goodbye, Pablo! | 🚶
+hasta luego | إلى اللقاء | see you later | Hasta luego, Marta. | إلى اللقاء يا مارتا. | See you later, Marta. | 🕒
+hasta mañana | إلى الغد | see you tomorrow | ¡Hasta mañana, Omar! | إلى الغد يا عمر! | See you tomorrow, Omar! | 📅
+gracias | شكرًا | thank you | Muchas gracias, señora. | شكرًا جزيلًا يا سيدتي. | Thank you very much, madam. | 🙏
+por favor | من فضلك | please | Un café, por favor. | قهوة من فضلك. | A coffee, please. | 🤲
+sí | نعم | yes | Sí, soy Omar. | نعم، أنا عمر. | Yes, I'm Omar. | ✅
+no | لا | no | No, soy Pablo. | لا، أنا بابلو. | No, I'm Pablo. | ❌
+perdón | عفوًا، آسف | sorry, excuse me | ¡Perdón, señor! | عفوًا يا سيدي! | Sorry, sir! | 🙇
+* ¡{Hola}! ¿Qué tal? | مرحبًا! كيف الحال؟ | Hi! How are you?
+* Muy {bien}, gracias. | بخير جدًا، شكرًا. | Very well, thank you.
+* Buenas {tardes}, soy Marta. | مساء الخير، أنا مارتا. | Good afternoon, I'm Marta.
+* Muchas {gracias}, señor Ruiz. | شكرًا جزيلًا يا سيد رويث. | Thank you very much, Mr Ruiz.
+* Adiós y hasta {mañana}. | مع السلامة وإلى الغد. | Goodbye and see you tomorrow.
+* Dos cafés, por {favor}. | فنجانا قهوة من فضلك. | Two coffees, please.
+
+@lesson S1 | Me llamo Lina | عرّف بنفسك | Introducing yourself
+intro | نتعلّم أول جمل بالإسبانية: نُحيّي الناس، ونقول اسمنا، ونسأل عن اسم الآخر. لا قواعد الآن، فقط جمل جاهزة نستعملها. | Our first Spanish sentences: greet people, say our name and ask for theirs. No grammar yet, just ready-made sentences to use.
+sum | صرنا نقول: Me llamo Lina. ونسأل: ¿Cómo te llamas? ونجيب: Encantado أو Encantada. | We can say: Me llamo Lina. We can ask: ¿Cómo te llamas? And answer: Encantado or Encantada.
+# Me llamo… | اسمي… | My name is…
+rule | لنقول اسمنا: Me llamo ثم الاسم. ويمكن أيضًا: Soy ثم الاسم. | To say your name: Me llamo + name. You can also say: Soy + name.
+rule | نسأل صديقًا: ¿Cómo te llamas? | Ask a friend: ¿Cómo te llamas?
+rule | بالإسبانية علامة السؤال تأتي مرتين: ¿ في أول السؤال و ? في آخره. والتعجب كذلك: ¡Hola! | Spanish writes the question mark twice: ¿ at the start and ? at the end. The same with exclamations: ¡Hola!
+- Me llamo Lina. | اسمي لينا. | My name is Lina.
+- Soy Omar. | أنا عمر. | I'm Omar.
+- ¿Cómo te llamas? | ما اسمك؟ | What's your name?
+- ¿Y tú? | وأنت؟ | And you?
+- ¿Quién es? | من هذا؟ | Who is it?
+> Hola, me llamo Omar. ¿Y tú? | مرحبًا، اسمي عمر. وأنت؟ | Hello, my name is Omar. And you?
+> Yo soy Marta. | أنا مارتا. | I'm Marta.
+? Hola, me ___ Lina. | llamo / llamas / llama | الجملة الجاهزة: Me llamo. | The ready-made phrase: Me llamo.
+? ¿Cómo te ___? | llamas / llamo / llama | السؤال لصديق: ¿Cómo te llamas? | The question to a friend: ¿Cómo te llamas?
+? ¿___ te llamas? | Cómo / Hola / Gracias | نسأل عن الاسم بـ Cómo. | We ask for a name with Cómo.
+? Hola, ___ Pablo. | soy / tú / te | Soy Pablo = أنا بابلو. | Soy Pablo = I'm Pablo.
+? Me llamo Sara. ¿Y ___? | tú / te / yo | ¿Y tú? = وأنت؟ | ¿Y tú? = And you?
+? ¿Cómo te llamas? – ___ llamo Omar. | Me / Te / Yo | الجواب يبدأ بـ Me: Me llamo. | The answer starts with Me: Me llamo.
+# Mucho gusto | تشرّفنا | Nice to meet you
+rule | بعد التعارف يقول الرجل: Encantado. وتقول المرأة: Encantada. | After meeting someone, a man says: Encantado. A woman says: Encantada.
+rule | Mucho gusto تصلح للجميع. | Mucho gusto works for everyone.
+rule | لنقدّم شخصًا: Este es Omar (رجل)، Esta es Lina (امرأة). | To introduce someone: Este es Omar (a man), Esta es Lina (a woman).
+- Encantado. | تشرّفت (يقولها رجل). | Nice to meet you. (a man says it)
+- Encantada. | تشرّفت (تقولها امرأة). | Nice to meet you. (a woman says it)
+- Mucho gusto. | سعيد بلقائك (للجميع). | Pleased to meet you.
+- Este es Omar. | هذا عمر. | This is Omar.
+- Esta es Lina. | هذه لينا. | This is Lina.
+> Esta es Marta, mi amiga. | هذه مارتا، صديقتي. | This is Marta, my friend.
+> Hola, Marta. ¡Mucho gusto! | مرحبًا يا مارتا. سعيد بلقائك! | Hello, Marta. Pleased to meet you!
+? Soy Omar. ¡___! | Encantado / Encantada / Adiós | عمر رجل: Encantado. | Omar is a man: Encantado.
+? Me llamo Lina. ¡___! | Encantada / Encantado / Perdón | لينا امرأة: Encantada. | Lina is a woman: Encantada.
+? ___ es Pablo, mi amigo. | Este / Esta / Hola | بابلو رجل: Este es. | Pablo is a man: Este es.
+? ___ es mi amiga Sara. | Esta / Este / Yo | سارة امرأة: Esta es. | Sara is a woman: Esta es.
+? Mucho ___, señora Ruiz. | gusto / gracias / favor | العبارة: Mucho gusto. | The phrase: Mucho gusto.
+? Este ___ Omar. | es / soy / me | Este es Omar = هذا عمر. | Este es Omar = this is Omar.
+
+@words W2 | الحروف والأصوات والتهجئة | Letters, sounds and spelling
+el nombre | الاسم | name | Mi nombre es Nora. | اسمي نورا. | My name is Nora. | 👤
+el apellido | اسم العائلة | surname | Mi apellido es Haddad. | اسم عائلتي حداد. | My surname is Haddad. | 🪪
+la letra | الحرف | letter (of the alphabet) | Es la letra A. | هذا هو حرف A. | It's the letter A. | 🔤
+el acento | علامة النبرة (á, é, í) | accent mark (á, é, í) | «Café» tiene un acento. | على كلمة café علامة نبرة. | “Café” has an accent. | ✍️
+el niño | الولد (ñ تُلفظ ني) | boy (ñ sounds like “ny”) | El niño se llama Leo. | اسم الولد ليو. | The boy's name is Leo. | 👦
+la hija | الابنة (j تُلفظ خ، h لا تُلفظ) | daughter (j = strong h, h is silent) | Mi hija se llama Rana. | اسم ابنتي رنا. | My daughter's name is Rana. | 👧
+la calle | الشارع (ll تُلفظ ي) | street (ll sounds like y) | La calle es bonita. | الشارع جميل. | The street is pretty. | 🛣️
+el perro | الكلب (rr راء مشددة) | dog (rr is a rolled r) | El perro se llama Toby. | اسم الكلب توبي. | The dog's name is Toby. | 🐶
+el queso | الجبن (que تُلفظ كِ) | cheese (que sounds like “ke”) | El queso es bueno. | الجبن لذيذ. | The cheese is good. | 🧀
+la ciudad | المدينة (ci تُلفظ مثل ث) | city (ci sounds like “thi” in Spain) | Amán es una ciudad grande. | عمّان مدينة كبيرة. | Amman is a big city. | 🏙️
+el gato | القط (ga تُلفظ غ خفيفة) | cat (ga as in “gas”) | El gato es negro. | القط أسود. | The cat is black. | 🐱
+deletrear | يتهجّى | to spell | ¿Puedes deletrear tu nombre? | هل يمكنك أن تتهجّى اسمك؟ | Can you spell your name? | 🔡
+* ¿Cómo se {escribe}? | كيف تُكتب؟ | How is it written?
+* Se escribe con {hache}. | تُكتب بحرف h. | It's written with an h.
+* Mi {nombre} es Zaid, con zeta. | اسمي زيد، بحرف z. | My name is Zaid, with a z.
+* ¿Es con be o con {uve}? | هل هي بحرف b أم v؟ | Is it with b or with v?
+* Más {despacio}, por favor. | أبطأ من فضلك. | More slowly, please.
+* ¿Puedes {repetir}, por favor? | هل يمكنك أن تعيد من فضلك؟ | Can you repeat, please?
+
+@lesson S2 | ¿Qué tal? | كيف الحال؟ | How are you?
+intro | نسأل عن الحال ونجيب بأكثر من طريقة، ونعرف متى نقول Buenos días ومتى Buenas noches. | We ask how someone is and answer in more than one way, and learn when to say Buenos días or Buenas noches.
+sum | السؤال: ¿Qué tal? أو ¿Cómo estás? والجواب: Muy bien, gracias. ¿Y tú? | The question: ¿Qué tal? or ¿Cómo estás? The answer: Muy bien, gracias. ¿Y tú?
+# ¿Cómo estás? | كيف حالك؟ | How are you?
+rule | السؤال الأسهل: ¿Qué tal? ويصلح مع كل الناس تقريبًا. | The easiest question: ¿Qué tal? It works with almost everyone.
+rule | مع صديق: ¿Cómo estás? ومع شخص لا نعرفه: ¿Cómo está usted? | To a friend: ¿Cómo estás? To someone we don't know: ¿Cómo está usted?
+rule | بعد الجواب نشكر ونسأل: Bien، gracias. ¿Y tú? | After answering, say thanks and ask back: Bien, gracias. ¿Y tú?
+- Muy bien. | بخير جدًا. | Very well.
+- Bien, gracias. | بخير، شكرًا. | Fine, thank you.
+- Regular. | نصف نصف. | So-so.
+- Mal. | لست بخير. | Not well.
+- Estoy cansado. | أنا متعب (رجل). | I'm tired. (a man says it)
+- Estoy cansada. | أنا متعبة (امرأة). | I'm tired. (a woman says it)
+> ¿Qué tal, Omar? ¿Todo bien? | كيف الحال يا عمر؟ كل شيء بخير؟ | How are you, Omar? All well?
+> Hoy estoy muy cansada. | اليوم أنا متعبة جدًا. | I'm very tired today.
+? ¿Qué ___, Pablo? | tal / bien / gracias | العبارة: ¿Qué tal? | The phrase: ¿Qué tal?
+? ¿Cómo ___, Lina? | estás / está usted / tal | لصديقة: ¿Cómo estás? | To a friend: ¿Cómo estás?
+? Muy ___, gracias. ¿Y tú? | bien / buenos / tal | Muy bien = بخير جدًا. | Muy bien = very well.
+? Señor Ruiz, ¿cómo ___? | está usted / estás / te llamas | مع السيد رويث: usted. | With Mr Ruiz: usted.
+? Bien, gracias. ¿Y ___? | tú / te / soy | ¿Y tú? = وأنت؟ | ¿Y tú? = And you?
+? Soy Marta y estoy ___. | cansada / cansado / adiós | مارتا امرأة: cansada. | Marta is a woman: cansada.
+# Un saludo para cada hora | لكل وقت تحية | A greeting for each time of day
+rule | Buenos días: من الصباح حتى الغداء. | Buenos días: from the morning until lunch.
+rule | Buenas tardes: بعد الغداء حتى يحلّ الظلام. | Buenas tardes: after lunch until it gets dark.
+rule | Buenas noches: في الليل، للتحية وقبل النوم. | Buenas noches: at night, as a greeting and before bed.
+- Hasta pronto. | إلى لقاء قريب. | See you soon.
+- Nos vemos. | نراك لاحقًا. | See you around.
+- ¡Que descanses! | نومًا هنيئًا! | Sleep well!
+- Buen fin de semana. | عطلة أسبوع سعيدة. | Have a good weekend.
+> Buenos días, señora Ruiz. ¿Qué tal? | صباح الخير يا سيدة رويث. كيف الحال؟ | Good morning, Mrs Ruiz. How are you?
+> Hasta mañana, Lina. ¡Buenas noches! | إلى الغد يا لينا. ليلة سعيدة! | See you tomorrow, Lina. Good night!
+? Son las ocho de la mañana: ¡___! | Buenos días / Buenas noches / Buenas tardes | الثامنة صباحًا: Buenos días. | 8 in the morning: Buenos días.
+? Son las cinco de la tarde: ¡___! | Buenas tardes / Buenos días / Hasta mañana | الخامسة بعد الظهر: Buenas tardes. | 5 in the afternoon: Buenas tardes.
+? Son las once de la noche: ¡___! | Buenas noches / Buenos días / Buenas tardes | الحادية عشرة ليلًا: Buenas noches. | 11 at night: Buenas noches.
+? ___ días, señor. | Buenos / Buenas / Bien | العبارة: Buenos días. | The phrase: Buenos días.
+? Hasta ___, Pablo. Nos vemos. | pronto / hola / tal | Hasta pronto = إلى لقاء قريب. | Hasta pronto = see you soon.
+? Buen fin de ___, Marta. | semana / mañana / tarde | العبارة: Buen fin de semana. | The phrase: Buen fin de semana.
+
+@lesson S3 | ¿Tú o usted? | tú أم usted؟ | tú or usted?
+intro | لمخاطبة شخص واحد كلمتان: tú للأصدقاء والعائلة، وusted للاحترام. نتعلّمها كجمل جاهزة. | Spanish has two words for “you” to one person: tú for friends and family, usted for respect. We learn them as ready-made sentences.
+sum | مع صديق: ¿Cómo te llamas? ومع شخص لا نعرفه: ¿Cómo se llama usted? | With a friend: ¿Cómo te llamas? With someone we don't know: ¿Cómo se llama usted?
+# ¿Con quién hablo? | مع من أتكلم؟ | Who am I talking to?
+rule | tú: صديق، أخ، طفل، زميل في الصف. وفي إسبانيا يستعملها الناس كثيرًا. | tú: a friend, a brother, a child, a classmate. People in Spain use it a lot.
+rule | usted: شخص كبير في السن، طبيب، مدير، شخص لا نعرفه. | usted: an older person, a doctor, a boss, someone we don't know.
+- ¿Cómo te llamas? | ما اسمك؟ (لصديق) | What's your name? (to a friend)
+- ¿Cómo se llama usted? | ما اسم حضرتك؟ | What's your name? (formal)
+- ¿Y usted? | وحضرتك؟ | And you? (formal)
+- el señor Ruiz | السيد رويث | Mr Ruiz
+- la señora Ruiz | السيدة رويث | Mrs Ruiz
+> Buenos días. ¿Cómo se llama usted? | صباح الخير. ما اسم حضرتك؟ | Good morning. What's your name?
+> Hola, Leo. ¿Cómo estás tú? | مرحبًا يا ليو. كيف حالك أنت؟ | Hi, Leo. How are you?
+? Muy bien, señora. ¿Y ___? | usted / tú / te | مع السيدة: usted. | With a lady we don't know: usted.
+? ¡Hola, papá! ¿Y ___? | tú / usted / se | مع العائلة: tú. | With family: tú.
+? Señor, ¿cómo ___ usted? | se llama / te llamas / me llamo | مع usted: se llama. | With usted: se llama.
+? Marta, ¿cómo ___ hoy? | estás / está usted / soy | مع صديقة: estás. | With a friend: estás.
+? Buenos días, ___ Ruiz. ¿Cómo está usted? | señor / papá / amigo | مع usted نقول señor. | With usted we say señor.
+? «¿Cómo se llama usted?» es para ___. | un médico nuevo / tu hermano / un niño | usted للاحترام. | usted shows respect.
+# Frases que ayudan | جمل تساعدك | Phrases that help
+rule | إذا لم تفهم فلا تسكت: No entiendo. وبعدها: Más despacio، por favor. | If you don't understand, say so: No entiendo. Then: Más despacio, por favor.
+rule | لتعرف كلمة: ¿Cómo se dice «شكرًا» en español? | To find a word: ¿Cómo se dice “thank you” en español?
+- No entiendo. | لا أفهم. | I don't understand.
+- No sé. | لا أعرف. | I don't know.
+- ¿Qué significa? | ماذا يعني؟ | What does it mean?
+- ¿Cómo se dice? | كيف تُقال؟ | How do you say it?
+- De nada. | عفوًا (ردًا على الشكر). | You're welcome.
+- No pasa nada. | لا بأس. | It's all right.
+> Perdón, no entiendo. ¿Puede repetir? | عفوًا، لا أفهم. هل يمكن لحضرتك أن تعيد؟ | Sorry, I don't understand. Can you repeat?
+> ¿Qué significa «calle»? | ماذا تعني كلمة calle؟ | What does “calle” mean?
+? Gracias, Omar. – De ___. | nada / favor / gusto | الرد على الشكر: De nada. | The answer to thanks: De nada.
+? Perdón, no ___. ¿Puedes repetir? | entiendo / llamo / soy | No entiendo = لا أفهم. | No entiendo = I don't understand.
+? ¿Qué ___ «gato»? | significa / se llama / entiendo | نسأل عن المعنى: ¿Qué significa? | To ask for a meaning: ¿Qué significa?
+? ¿Cómo se ___ «good morning» en español? | dice / llama / tal | ¿Cómo se dice…? = كيف تُقال؟ | ¿Cómo se dice…? = How do you say…?
+? Más ___, por favor. No entiendo. | despacio / mañana / nada | Más despacio = أبطأ. | Más despacio = more slowly.
+? ¡Perdón! – No pasa ___. | nada / nadie / tal | No pasa nada = لا بأس. | No pasa nada = it's all right.
+
+@lesson R1 | Lectura: El primer día | نص للقراءة: اليوم الأول | Reading: The first day
+intro | لينا في أول يوم في دورة الإسبانية. نقرأ الحوار ونرى كيف يتعارف الناس. | It is Lina's first day in the Spanish course. We read the dialogue and see how people meet.
+sum | فهمنا حوار اليوم الأول، وصرنا نستعمل جمله لنتعارف. | We understood the first-day dialogue and can use its sentences to meet people.
+# En clase | في الصف | In class
+rule | اقرأ الحوار سطرًا سطرًا. لاحظ متى يقولون tú ومتى يقولون usted. | Read the dialogue line by line. Notice when they say tú and when they say usted.
+- la clase | الصف | the class
+- la profesora | المعلّمة | the teacher (a woman)
+- Llego tarde. | أنا متأخر. | I'm late.
+- Bienvenida. | أهلًا وسهلًا (لامرأة). | Welcome. (to a woman)
+- aquí | هنا | here
+> Lina: Buenos días. ¡Perdón, llego tarde! | لينا: صباح الخير. عفوًا، أنا متأخرة! | Lina: Good morning. Sorry, I'm late!
+> Profesora: No pasa nada. ¿Cómo se llama usted? | المعلّمة: لا بأس. ما اسم حضرتك؟ | Teacher: That's all right. What's your name?
+> Lina: Me llamo Lina Haddad. | لينا: اسمي لينا حداد. | Lina: My name is Lina Haddad.
+> Profesora: Bienvenida, Lina. Yo soy Carmen. | المعلّمة: أهلًا وسهلًا يا لينا. أنا كارمن. | Teacher: Welcome, Lina. I'm Carmen.
+> Pablo: ¡Hola! Yo soy Pablo. ¿Qué tal? | بابلو: مرحبًا! أنا بابلو. كيف الحال؟ | Pablo: Hi! I'm Pablo. How are you?
+> Lina: Muy bien, gracias. ¿Y tú? | لينا: بخير جدًا، شكرًا. وأنت؟ | Lina: Very well, thank you. And you?
+? Lina llega ___. | tarde / mañana / bien | لينا: Llego tarde. | Lina: Llego tarde.
+? La profesora se llama ___. | Carmen / Lina / Marta | المعلّمة: Yo soy Carmen. | The teacher: Yo soy Carmen.
+? El apellido de Lina es ___. | Haddad / Ruiz / Carmen | لينا: Me llamo Lina Haddad. | Lina: Me llamo Lina Haddad.
+? La profesora dice «___» a Lina. | usted / tú / papá | المعلّمة: ¿Cómo se llama usted? | The teacher: ¿Cómo se llama usted?
+? Lina dice «___» a Pablo. | tú / usted / señor | لينا: ¿Y tú? | Lina: ¿Y tú?
+? Lina está muy ___. | bien / mal / cansada | لينا: Muy bien, gracias. | Lina: Muy bien, gracias.
+# Hablamos como Lina | نتكلم مثل لينا | Let's talk like Lina
+rule | نعتذر عن التأخر: Perdón، llego tarde. والجواب: No pasa nada. | Say sorry for being late: Perdón, llego tarde. The answer: No pasa nada.
+rule | نرحّب برجل: Bienvenido. وبامرأة: Bienvenida. | Welcome a man: Bienvenido. A woman: Bienvenida.
+- Bienvenido. | أهلًا وسهلًا (لرجل). | Welcome. (to a man)
+- Yo soy Pablo. | أنا بابلو. | I'm Pablo.
+- Hasta la próxima clase. | إلى الحصة القادمة. | See you next class.
+- ¡Vamos! | هيا بنا! | Let's go!
+> Bienvenido a la clase, Omar. | أهلًا بك في الصف يا عمر. | Welcome to the class, Omar.
+> Gracias, profesora. Hasta mañana. | شكرًا يا معلّمة. إلى الغد. | Thank you, miss. See you tomorrow.
+? ___, Omar. Esta es la clase de español. | Bienvenido / Bienvenida / De nada | عمر رجل: Bienvenido. | Omar is a man: Bienvenido.
+? ¡Perdón! Llego ___. | tarde / tal / gusto | Llego tarde = أنا متأخر. | Llego tarde = I'm late.
+? ___, Marta. ¿Qué tal? | Bienvenida / Bienvenido / Encantado | مارتا امرأة: Bienvenida. | Marta is a woman: Bienvenida.
+? Adiós, profesora. ___ la próxima clase. | Hasta / Muy / Por | نودّع بـ Hasta. | We say goodbye with Hasta.
+? Yo ___ Carmen, la profesora. | soy / tú / llamo | Yo soy Carmen = أنا كارمن. | Yo soy Carmen = I'm Carmen.
+
+@lesson Q1 | Repaso: unidad 1 | مراجعة الوحدة 1 | Review: unit 1
+intro | مراجعة التحيات والتعارف والفرق بين tú وusted. | Review of greetings, introductions, and tú or usted.
+sum | راجعنا الوحدة 1. التالي: البلاد والجنسيات والأرقام، وأول قاعدة. | Unit 1 reviewed. Next: countries, nationalities, numbers and our first grammar.
+words
+# Saludar y presentarse | التحية والتعارف | Greeting and introducing
+rule | مع صديق: ¿Cómo te llamas? ¿Cómo estás? | With a friend: ¿Cómo te llamas? ¿Cómo estás?
+rule | مع شخص لا نعرفه: ¿Cómo se llama usted? ¿Cómo está usted? | With someone we don't know: ¿Cómo se llama usted? ¿Cómo está usted?
+- Me llamo Nora. | اسمي نورا. | My name is Nora.
+- ¿Todo bien? | كل شيء بخير؟ | Is everything OK?
+- Mucho gusto. | سعيد بلقائك. | Pleased to meet you.
+- No entiendo. | لا أفهم. | I don't understand.
+> Hola, soy Nora. ¿Cómo te llamas? | مرحبًا، أنا نورا. ما اسمك؟ | Hello, I'm Nora. What's your name?
+> Buenas tardes, señor. ¿Cómo está usted? | مساء الخير يا سيدي. كيف حال حضرتك؟ | Good afternoon, sir. How are you?
+? Buenos días, me ___ Nora. | llamo / llamas / soy | الجملة: Me llamo. | The phrase: Me llamo.
+? Este ___ mi amigo Pablo. | es / soy / estás | Este es = هذا. | Este es = this is.
+? Doctor, ¿cómo está ___? | usted / tú / te | للاحترام: usted. | For respect: usted.
+? Un té, por ___. | favor / gusto / nada | Por favor = من فضلك. | Por favor = please.
+? Me llamo Sara. ¡___! | Encantada / Encantado / Adiós | سارة امرأة: Encantada. | Sara is a woman: Encantada.
+? Son las diez de la noche. ¡Buenas ___! | noches / días / tardes | العاشرة ليلًا: Buenas noches. | 10 at night: Buenas noches.
+? ¿Qué ___, Omar? ¿Todo bien? | tal / es / soy | العبارة: ¿Qué tal? | The phrase: ¿Qué tal?
+? ¿Cómo se ___ tu apellido? – Con hache. | escribe / llama / dice | نسأل عن الكتابة: ¿Cómo se escribe? | To ask about spelling: ¿Cómo se escribe?
