@@ -174,7 +174,16 @@ def course_lines(course: CourseLanguage | None) -> tuple[str, str]:
     """French or Spanish only: (a line for "How to answer", a line for the marking), each starting
     on a new line; empty for every other language, whose prompt stays as it was."""
 
-    return (f"\n{course.care}", f"\n{course.marking}") if course else ("", "")
+    if course is None:
+        return "", ""
+    care = f"""
+{course.care}
+- What a word or phrase means: say it aloud in one short sentence, with the {course.name} word in Latin
+  letters. Say that you wrote something only when [[SHEET]] and the board come right after it."""
+    marking = f"""
+{course.marking}
+- One mark at most, as the very first thing; after it, never say the same reply again."""
+    return care, marking
 
 
 def course_examples(

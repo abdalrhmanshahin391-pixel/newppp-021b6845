@@ -244,4 +244,4 @@ jobs:
       - name: Hold the French and Spanish conversations inside Modal
         if: always()
         working-directory: voice-agent
-        run: modal run modal_app.py::talk_probe --runs 2 --only fr,es
+        run: modal run modal_app.py::talk_probe --runs 4 --only fr,es

@@ -360,6 +360,8 @@ def check_turn(turn: Turn, raw: str, site_language: str = "", max_words: int | N
         problems.append("a sheet on a chat turn")
     if m["sheet_lines"] > MAX_SHEET_LINES:
         problems.append(f"sheet has {m['sheet_lines']} lines (at most {MAX_SHEET_LINES})")
+    if re.search(r"\S\s*\[\[\s*(?:ok|fix)\s*\]\]", raw, re.IGNORECASE):
+        problems.append("the mark came late, so the reply is said twice")
     # A chat turn keeps the talk going with a question; a phrase to answer with is optional now
     # (forcing one into every reply made the chat sound like a drill).
     if turn.lead and not m["questions"]:
@@ -374,7 +376,11 @@ def check_turn(turn: Turn, raw: str, site_language: str = "", max_words: int | N
         problems.append(f"missing the expected content (one of {', '.join(map(repr, turn.must[:3]))})")
     if site_language == "ar" and not turn.free_language and not ARABIC.search(spoken):
         problems.append("no Arabic for an Arabic speaker")
-    if not m["sheet_lines"] and re.search(r"التفاصيل تحت|details below|see below", spoken, re.IGNORECASE):
+    if not m["sheet_lines"] and re.search(
+        r"التفاصيل تحت|details below|see below|كتبتلك|I wrote the|t'ai écrit|t’ai écrit|he escrito",
+        spoken,
+        re.IGNORECASE,
+    ):
         problems.append("points to a sheet that is not there")
     if not turn.lead and STOCK_QUESTION.search(spoken) and not STOCK_QUESTION.search(turn.text):
         problems.append("a stock question about hobbies instead of the topic")
