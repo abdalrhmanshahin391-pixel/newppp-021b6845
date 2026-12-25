@@ -2,6 +2,7 @@
 // the database rules decide what is visible (a learner sees only published lessons and only the
 // final copy of a linked guide). An admin's preview may open a draft lesson while the switch is off.
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { courseLanguage } from "../course-language.ts";
 import { GuideContentSchema } from "../guides/guide-content.ts";
 import { studySwitchOn } from "./study-access.server.ts";
 import { effectiveExperience } from "./study-experience.ts";
@@ -13,8 +14,7 @@ export type { StudyLessonData };
 type Db = SupabaseClient<any, "public", any>;
 
 export type StudyLessonResult =
-  | { ok: true; data: StudyLessonData }
-  | { ok: false; reason: "unavailable" | "classic" };
+  { ok: true; data: StudyLessonData } | { ok: false; reason: "unavailable" | "classic" };
 
 async function isAdmin(db: Db, userId: string): Promise<boolean> {
   const { data } = await db.rpc("has_role", { _user_id: userId, _role: "admin" });
@@ -77,7 +77,9 @@ export async function loadStudyLesson(
       : null;
 
   const objectives = Array.isArray(lesson.objectives) ? lesson.objectives : [];
-  const french = (lesson.curriculum as { target_language?: string } | null)?.target_language === "fr";
+  const language = courseLanguage(
+    (lesson.curriculum as { target_language?: string } | null)?.target_language,
+  );
   return {
     ok: true,
     data: {
@@ -86,7 +88,7 @@ export async function loadStudyLesson(
         title: String(lesson.title),
         title_ar: String(lesson.title_ar ?? ""),
         topic: String(lesson.topic ?? ""),
-        ...(french ? { language: "fr" as const } : {}),
+        ...(language ? { language } : {}),
         objectives: objectives
           .filter(
             (item): item is Record<string, unknown> => Boolean(item) && typeof item === "object",

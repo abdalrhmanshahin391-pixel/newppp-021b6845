@@ -1,6 +1,7 @@
 // The voice of a words stop: the site's free voice (Thorsten for German, Heart for English), the
 // same one as the shadowing page. Every lesson's words are recorded in it already, so an admin
 // records nothing. A language it does not speak is said by the browser.
+import { COURSE_LANGUAGES, courseLanguage } from "@/lib/course-language";
 import { soundOn } from "@/components/rita-study/tech-sound";
 import type { ShadowLang } from "@/lib/shadowing/cards";
 import { restAudio, wakeAudio } from "@/lib/voice/audio";
@@ -16,19 +17,20 @@ export function prepareWord(text: string, language: string): void {
   if (lang && text) void prepareVoice(text, lang, { bring: false });
 }
 
-const SPEECH_TAG: Record<string, string> = { fr: "fr-FR" };
-
 function browserSay(text: string, language: string, slow: boolean) {
   if (typeof window === "undefined" || !("speechSynthesis" in window) || !text) return;
   const synth = window.speechSynthesis;
   synth.cancel();
   const utterance = new SpeechSynthesisUtterance(text);
-  const tag = SPEECH_TAG[language] ?? language;
+  const course = courseLanguage(language);
+  const tag = course ? COURSE_LANGUAGES[course].speech : language;
   utterance.lang = tag;
   utterance.rate = slow ? 0.7 : 0.95;
-  const voice = synth
-    .getVoices()
-    .find((v) => v.lang?.toLowerCase().replace("_", "-").startsWith(tag.toLowerCase()));
+  // The country's own voice, else any voice of the language (a phone may have only es-MX or es-US).
+  const voices = synth.getVoices();
+  const speaks = (start: string) =>
+    voices.find((v) => v.lang?.toLowerCase().replace("_", "-").startsWith(start.toLowerCase()));
+  const voice = speaks(tag) ?? speaks(`${language}-`);
   if (voice) utterance.voice = voice;
   synth.speak(utterance);
 }

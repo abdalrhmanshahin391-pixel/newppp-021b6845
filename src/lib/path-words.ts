@@ -9,20 +9,37 @@ export const MAX_STOP_SENTENCES = 10;
 
 export type GermanArticle = "der" | "die" | "das";
 export type FrenchArticle = "le" | "la" | "l'" | "les" | "un" | "une" | "des";
-export type Article = GermanArticle | FrenchArticle;
+export type SpanishArticle = "el" | "la" | "los" | "las" | "un" | "una" | "unos" | "unas";
+export type Article = GermanArticle | FrenchArticle | SpanishArticle;
 export const ARTICLES: GermanArticle[] = ["der", "die", "das"];
 export const FRENCH_ARTICLES: FrenchArticle[] = ["le", "la", "l'", "les", "un", "une", "des"];
+export const SPANISH_ARTICLES: SpanishArticle[] = [
+  "el",
+  "la",
+  "los",
+  "las",
+  "un",
+  "una",
+  "unos",
+  "unas",
+];
+
+const ARTICLES_OF: Record<string, Article[]> = {
+  de: ARTICLES,
+  fr: FRENCH_ARTICLES,
+  es: SPANISH_ARTICLES,
+};
 
 /** The articles a language's nouns are shown with; none for a language that is not taught that way. */
 export function articlesOf(language: string): Article[] {
-  return language === "de" ? ARTICLES : language === "fr" ? FRENCH_ARTICLES : [];
+  return ARTICLES_OF[language] ?? [];
 }
 
 export type StopWord = {
   id: string;
   /** The word without its article ("Hund", "apple", "to run"). */
   word: string;
-  /** A German or French noun's article; null for anything else. */
+  /** A German, French or Spanish noun's article; null for anything else. */
   article: Article | null;
   /** A German noun's plural ("Hunde"), or "". */
   plural: string;
@@ -156,9 +173,9 @@ export function cleanStopWord(raw: unknown, language: string): StopWord | null {
       article ??= typed[1].toLowerCase() as Article;
       word = typed[2];
     }
-  } else if (language === "fr") {
-    const given = text(row.article, 3).toLowerCase().replace("’", "'");
-    if (FRENCH_ARTICLES.includes(given as FrenchArticle)) article = given as FrenchArticle;
+  } else {
+    const given = text(row.article, 4).toLowerCase().replace("’", "'") as Article;
+    if (articlesOf(language).includes(given)) article = given;
   }
   const meaning = text(row.meaning, 80);
   if (!word || !meaning) return null;
