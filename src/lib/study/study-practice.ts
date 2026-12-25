@@ -697,7 +697,7 @@ export function forEnglishLearner(prompt: string): string {
 
 THE LEARNER SPEAKS ENGLISH, NOT ARABIC. This overrides every rule above that says Arabic:
 - Write every meaning (the back), question, "why" and "why_not" in short simple English. Never Arabic, never Jordanian wording.
-- Where a rule says the front is never Arabic, it is also never English when the language being learned is German: the front is the German side, and an English side only tells you the meaning.
+- Where a rule says the front is never Arabic, it is also never English when the language being learned is German, French or Spanish: the front is that language's side, and an English side only tells you the meaning.
 - Examples above that show Arabic meanings show the form only; give the meaning in English (Guten Morgen -> Good morning).`;
 }
 
@@ -711,7 +711,7 @@ Return ONLY JSON: {"cards":[{"front":"...","back":"...","note":"..."}]}
 Rules:
 - Aim for ${limit} cards (never more). Choose the ${limit} most useful for a learner: the harder, less common words and the expressions worth knowing. Most texts of this length have ${limit}: count the phrasal verbs, fixed expressions and words used together, not only single hard words. Give fewer only when the text really has fewer worth learning; leave out easy everyday words a learner already knows (book, most, written, things, place). Return {"cards":[]} only when nothing fits.
 - Look for: less common or hard words; phrasal verbs (look after, give up); fixed expressions and idioms (for its own sake, in the long run); words that are used together (take place, make a decision, a subordinate place); in German, nouns with their article and verbs with their preposition.
-- The front is always in the language being learned (English or German), never Arabic. When the SELECTED TEXT pairs Arabic with it (a table with an Arabic column, a word and its translation), the front is the side in the language being learned and the Arabic side only tells you the meaning.
+- The front is always in the language being learned (English, German, French or Spanish), never Arabic. When the SELECTED TEXT pairs Arabic with it (a table with an Arabic column, a word and its translation), the front is the side in the language being learned and the Arabic side only tells you the meaning.
 - The front is copied as written in the SELECTED TEXT: one word or a short expression of at most ${TERM_MAX_WORDS} words. Never a whole sentence. A word broken at a line end with a hyphen ("dis- cusses") is one word: write it whole ("discusses").
 - Leave out names of people and places, numbers, and very common little words (the, a, and, is, to, der, und, ist, ich).
 - The back is the meaning it has in THIS text, in short simple Arabic (Jordanian wording is fine), at most 120 characters. When the front is a changed form (a plural, a past, -ing, -s, a conjugated verb), end the back with its dictionary form in brackets, for example "بيناقش (discuss)". No markdown.

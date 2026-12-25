@@ -37,7 +37,9 @@ class RitaCartesiaTTSService(CartesiaTTSService):
 
     # Cartesia accepts base language tags over its current WebSocket API. The
     # conversation state chooses the tag before Groq begins each response.
-    _LANGUAGE_CODES: ClassVar[dict[str, str]] = {"ar": "ar", "de": "de", "en": "en"}
+    _LANGUAGE_CODES: ClassVar[dict[str, str]] = {
+        code: code for code in ("ar", "de", "en", "fr", "es")
+    }
 
     def __init__(
         self,

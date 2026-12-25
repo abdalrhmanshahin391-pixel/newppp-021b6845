@@ -129,12 +129,12 @@ async def diagnose_content_probe() -> dict[str, Any]:
 
 
 @app.function(secrets=secrets, timeout=600, region="eu")
-async def diagnose_talk_probe(runs: int = 2) -> dict[str, Any]:
+async def diagnose_talk_probe(runs: int = 2, only: str = "") -> dict[str, Any]:
     """Hold the fixed free conversations with the production LLM using Modal's private secret."""
 
     from rita_talk_probe import run_probe
 
-    return await run_probe(runs)
+    return await run_probe(runs, only)
 
 
 @app.function(secrets=secrets, timeout=3600, region="eu")
@@ -178,7 +178,7 @@ async def make_voice_lines(only: str = "") -> dict[str, Any]:
 
 @app.function(secrets=secrets, timeout=45)
 async def diagnose_cartesia_tts() -> dict[str, Any]:
-    """Privately verify Uzywa's voice produces Arabic and German PCM; never return audio or secrets."""
+    """Privately verify Uzywa's voice speaks every language she teaches; never return audio or secrets."""
     import aiohttp
 
     api_key = os.environ.get("CARTESIA_API_KEY", "").strip()
@@ -188,6 +188,8 @@ async def diagnose_cartesia_tts() -> dict[str, Any]:
     requests = (
         ("ar", "يسعدني أساعدك."),
         ("de", "Guten Morgen, wie geht es dir?"),
+        ("fr", "Bonjour, comment ça va ?"),
+        ("es", "Hola, ¿qué tal estás?"),
     )
     results: list[dict[str, Any]] = []
     headers = {
@@ -351,13 +353,40 @@ def content_probe() -> None:
         raise SystemExit(min(failed, 125))
 
 
+@app.function(secrets=secrets, timeout=240, region="eu")
+async def diagnose_course_voice(only: str = "fr,es") -> dict[str, Any]:
+    """Say fixed French and Spanish lines with Uzywa's voice and write down what is heard back."""
+
+    from rita_course_voice_probe import run_probe
+
+    cartesia, soniox = (
+        os.environ.get(name, "").strip() for name in ("CARTESIA_API_KEY", "SONIOX_API_KEY")
+    )
+    if not cartesia or not soniox:
+        return {"outcome": "secret_missing", "lines": []}
+    return await run_probe(cartesia, soniox, only)
+
+
 @app.local_entrypoint()
-def talk_probe(runs: int = 2) -> None:
-    """Play the free conversations in Modal and fail the command when any reply is too long."""
+def course_voice(only: str = "fr,es") -> None:
+    """Uzywa's French and Spanish voice, heard back by the recogniser of a real call."""
+
+    from rita_course_voice_probe import print_result
+
+    failed = print_result(diagnose_course_voice.remote(only))
+    if failed:
+        raise SystemExit(min(failed, 125))
+
+
+@app.local_entrypoint()
+def talk_probe(runs: int = 2, only: str = "") -> None:
+    """Play the free conversations in Modal and fail the command when any reply is too long.
+
+    `only`: the languages taught, comma separated ("fr,es"); empty plays every conversation."""
 
     from rita_talk_probe import print_result
 
-    failed = print_result(diagnose_talk_probe.remote(runs))
+    failed = print_result(diagnose_talk_probe.remote(runs, only))
     if failed:
         raise SystemExit(min(failed, 125))
 
