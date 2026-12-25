@@ -187,7 +187,7 @@ two universities (the owner wants them before the middle of the page), two rows 
 German medical covers, AquaQBank on an ink card, one closing line. Linked from the footer's first column and from Resources.
 
 - **Words:** plain and without inflated claims. Other apps are spoken of in general, never by name.
-  «20,000+ questions», «500+ sources and PDFs» and «500+ students» are the owner's figures for
+  «20,000+ questions», «500+ sources and PDFs» and «400+ students» are the owner's figures for
   AquaQBank; change them only on the owner's word. No people are named.
 - **Universities:** the emblems stand for where the team studies. Keep the line that neither
   university runs or endorses Uzywa, and keep the emblems as they are: no redrawing, no recolouring.
