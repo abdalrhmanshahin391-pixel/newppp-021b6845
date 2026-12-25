@@ -19,6 +19,10 @@ from typing import Any
 #: The share of the words that must come back (a homophone or a dropped "ne" is not a bad voice).
 MIN_MATCH = 0.8
 
+#: Each line is said this many times: one unlucky hearing ("la diction" for "l'addition") is not a
+#: bad voice, so the middle score decides.
+TIMES = 3
+
 #: (language, the voice setting of that turn, what she says). The last line of each language is an
 #: Arabic answer with one phrase of the language in it, spoken with the Arabic setting.
 LINES: tuple[tuple[str, str, str], ...] = (
@@ -92,10 +96,22 @@ async def run_probe(cartesia_key: str, soniox_key: str, only: str = "") -> dict[
     async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=40)) as http:
         # Two at a time: the voice plan allows few lines at once and live calls share it.
         for at in range(0, len(lines), 2):
-            results += await asyncio.gather(
-                *(check_line(http, (cartesia_key, soniox_key), line) for line in lines[at : at + 2])
-            )
+            pair = lines[at : at + 2]
+            rounds = [
+                await asyncio.gather(
+                    *(check_line(http, (cartesia_key, soniox_key), line) for line in pair)
+                )
+                for _ in range(TIMES)
+            ]
+            results += [middle_try(list(tries)) for tries in zip(*rounds, strict=True)]
     return {"outcome": "ok" if all(r["ok"] for r in results) else "failed", "lines": results}
+
+
+def middle_try(tries: list[dict[str, Any]]) -> dict[str, Any]:
+    """The try with the middle score stands for the line; all the scores are kept beside it."""
+
+    ranked = sorted(tries, key=lambda one: one.get("match", 0.0))
+    return {**ranked[len(ranked) // 2], "matches": [one.get("match", 0.0) for one in tries]}
 
 
 def print_result(result: dict[str, Any]) -> int:
@@ -109,7 +125,7 @@ def print_result(result: dict[str, Any]) -> int:
         print(f"{'ok  ' if line['ok'] else 'FAIL'} [{line['language']}/{line['setting']}] {line['said']}")
         print(f"     {line.get('error') or 'heard: ' + line['heard']}")
         if "match" in line:
-            print(f"     match {line['match']}, {line['seconds']} s")
+            print(f"     match {line.get('matches', line['match'])}, {line['seconds']} s")
     failed = sum(not line["ok"] for line in lines)
     print(f"\n{len(lines) - failed} of {len(lines)} lines came back as said")
     return failed

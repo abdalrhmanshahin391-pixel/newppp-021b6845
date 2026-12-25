@@ -179,7 +179,8 @@ def course_lines(course: CourseLanguage | None) -> tuple[str, str]:
     care = f"""
 {course.care}
 - What a word or phrase means: say it aloud in one short sentence, with the {course.name} word in Latin
-  letters. Say that you wrote something only when [[SHEET]] and the board come right after it."""
+  letters. Say that you wrote something only when [[SHEET]] and the board come right after it.
+- A {course.name} sentence keeps its own marks: end its question with ? and never with the Arabic ؟."""
     marking = f"""
 {course.marking}
 - One mark at most, as the very first thing; after it, never say the same reply again."""

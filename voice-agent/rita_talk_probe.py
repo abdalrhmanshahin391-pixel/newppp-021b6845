@@ -322,7 +322,9 @@ def check_course(turn: Turn, raw: str, spoken: str, code: str) -> list[str]:
         problems.append(f"marked {mark.group(1).lower() if mark else 'nothing'}, not {turn.mark}")
     # Judged on Uzywa's own words: a phrase in quotes may be in another language.
     own = QUOTED.sub(" ", spoken)
-    arabic = len(ARABIC.findall(own))
+    arabic = len(ARABIC.findall(re.sub("[؟،؛]", " ", own)))
+    if not arabic and re.search("[؟،؛]", own):
+        problems.append("an Arabic mark in a sentence of the language learned")
     if turn.reply_in == "ar" and not arabic:
         problems.append("no Arabic for a question asked in Arabic")
     if turn.reply_in and turn.reply_in != "ar":
