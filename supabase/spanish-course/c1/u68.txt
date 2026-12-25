@@ -139,7 +139,7 @@ rule | de no ser por = لولا: De no ser por ella, me habría rendido. | de no
 rule | سبب ماضٍ ونتيجة الآن: Si hubiera elegido Medicina، ahora sería médica. | Past cause, present result: Si hubiera elegido Medicina, ahora sería médica.
 rule | سبب دائم ونتيجة ماضية: Si fuera cobarde، no lo habría dicho. | Permanent cause, past result: Si fuera cobarde, no lo habría dicho.
 rule | في الكلام: Si lo llego a saber، no vengo = لو عرفت لما جئت. | In speech: Si lo llego a saber, no vengo = had I known, I wouldn't have come.
-rule | بعد por si يأتي indicativo: Llévate el paraguas por si llueve. | por si (acaso) + indicative: Llévate el paraguas por si llueve.
+rule | بعد por si يأتي غالبًا indicativo: Llévate el paraguas por si llueve. | por si (acaso) usually takes the indicative: Llévate el paraguas por si llueve.
 - Si lo llego a saber… | لو كنت أعلم... (عامية) | If I'd known… (spoken)
 - por si las moscas | تحسّبًا لأي طارئ (عامية) | just in case (informal)
 - si no llega a ser por él | لولاه (عامية) | if it hadn't been for him

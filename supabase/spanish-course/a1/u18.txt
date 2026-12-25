@@ -131,7 +131,7 @@ rule | mañana، la semana que viene ← voy a + مصدر. | mañana, la semana 
 ? Ayer yo ___ con mi abuela. | comí / como / voy a comer | ayer ماضٍ: comí. | ayer is past: comí.
 ? La semana que viene ___ a mis tíos. | voy a visitar / visité / he visitado | que viene للمستقبل: voy a visitar. | que viene is future: voy a visitar.
 ? ¡Silencio! El bebé ___ ahora. | está durmiendo / durmió / ha dormido | الآن: está durmiendo. | Right now: está durmiendo.
-? Todos los días ___ a las seis. | me levanto / me levanté / me he levantado | عادة: المضارع. | A habit: the present.
+? Mi rutina: todos los días ___ a las seis. | me levanto / me levanté / me he levantado | عادة: المضارع. | A habit: the present.
 ? El año pasado nosotros ___ a Cuba. | viajamos / vamos a viajar / viajan | السنة الماضية، نحن: viajamos. | Last year, we: viajamos.
 ? Todavía no ___: tengo mucha hambre. | he comido / ha comido / comer | لم آكل بعد: todavía no he comido. | Not eaten yet: todavía no he comido.
 # Mi vida en tres tiempos | حياتي في ثلاثة أزمنة | My life in three tenses
@@ -146,7 +146,7 @@ rule | ثم المستقبل: El año que viene voy a viajar. | Then the future:
 > En 2022 terminé la universidad y empecé a trabajar. | سنة 2022 أنهيتُ الجامعة وبدأتُ العمل. | In 2022 I finished university and started work.
 ? Yo ___ en Madaba en 2001. | nací / nació / nazco | الولادة ماضٍ، مع yo: nací. | Birth is in the past, with yo: nací.
 ? Ahora mi hermano ___ en un hospital. | trabaja / trabajó / trabajan | الآن: trabaja. | Now: trabaja.
-? En 2018 mi familia ___ a Zarqa. | fue / va / va a ir | سنة انتهت: fue. | A year that is over: fue.
+? En 2018 mi familia ___ a Zarqa. | fue / fui / va a ir | سنة انتهت، وmi familia مفرد: fue. | A year that is over, and mi familia is singular: fue.
 ? El mes que viene ___ un curso nuevo. | voy a empezar / empecé / he empezado | الشهر القادم: voy a empezar. | Next month: voy a empezar.
 ? Hace tres años yo ___ en Cádiz. | estuve / estoy / voy a estar | قبل ثلاث سنوات: estuve. | Three years ago: estuve.
 ? ¿Qué ___ hacer mañana, Lina? | vas a / fuiste a / has | غدًا: vas a hacer. | Tomorrow: vas a hacer.

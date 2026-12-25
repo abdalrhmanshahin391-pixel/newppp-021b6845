@@ -96,7 +96,7 @@ rule | ومع المستقبل: Cuando hayas terminado، avísame. | Also for th
 ? Cuando ___ terminado el examen, levanta la mano. | hayas / habrás / has | cuando + مستقبل: subjuntivo. | cuando + a future action: subjuntivo.
 ? No creo que mis padres ___ salido todavía. | hayan / han / haya | no creo que + hayan، مع mis padres. | no creo que + hayan, with mis padres.
 ? Dudo que Omar ___ mañana a tiempo. | llegue / haya llegado / llegará | غدًا، لم يحدث بعد: llegue. | Tomorrow, not yet happened: llegue.
-? Busco a alguien que ___ vivido en Chile. | haya / ha / habría | شخص غير معروف: subjuntivo. | An unknown person: subjuntivo.
+? No conozco a nadie que ___ vivido en Chile. | haya / ha / habría | ننفي وجود الشخص: subjuntivo. | We say no such person exists: subjuntivo.
 # Que hubiera venido | لو كان قد أتى | That he had come
 rule | hubiera، hubieras، hubiera، hubiéramos، hubierais، hubieran + participio. | hubiera, hubieras, hubiera, hubiéramos, hubierais, hubieran + participio.
 rule | hubiese hecho = hubiera hecho، المعنى واحد. | hubiese hecho = hubiera hecho, same meaning.
@@ -205,7 +205,7 @@ rule | si + hubiera، ثم habría (ماضٍ) أو sería (الآن). | si + hub
 ? Si ___ optado por la otra casa, ahora tendríamos jardín. | hubiéramos / habríamos / habremos | si + hubiera، لا habría. | si + hubiera, never habría.
 ? Debería ___ pedido perdón enseguida. | haber / he / hubiera | debería + haber + participio. | debería + haber + participio.
 ? Ojalá no lo ___ vendido: era de mi padre. | hubiera / habría / había | ندم: ojalá + hubiera. | Regret: ojalá + hubiera.
-? No le des más vueltas: es hora de pasar ___. | página / libro / hoja | العبارة: pasar página. | The phrase: pasar página.
+? No le des más vueltas: es hora de pasar ___. | página / libro / puerta | العبارة: pasar página. | The phrase: pasar página.
 ? Dijo que vendría, pero en el último momento se echó ___. | atrás / encima / delante | تراجع: echarse atrás. | To back out: echarse atrás.
 ? Si hubieras mirado el mapa, no nos ___ perdido. | habríamos / habremos / hayamos | النتيجة: habríamos + participio. | The result: habríamos + participio.
 ? Lo busqué en ___: nadie sabía nada de él. | vano / vacío / nada | عبثًا: en vano. | In vain: en vano.

@@ -165,7 +165,7 @@ rule | اقرأ وابحث عن aunque وa pesar de، وعن الأفعال مع
 > Un autobús, un taxi y cuatro horas de retraso: la sala estaba casi vacía. | حافلة وسيارة أجرة وتأخّر أربع ساعات: كانت القاعة شبه خالية. | A bus, a taxi and four hours late: the hall was almost empty.
 > Una mujer de pelo blanco lo esperaba. Samir no dijo nada y puso la cinta. | كانت امرأة بيضاء الشعر تنتظره. لم يقل سمير شيئًا وشغّل الشريط. | A white-haired woman was waiting. Samir said nothing and played the tape.
 > Hubo un largo silencio. —Me había olvidado de esa chica —dijo Remedios. | ساد صمت طويل. قالت ريميديوس: «كنت قد نسيت تلك الفتاة». | There was a long silence. “I had forgotten that girl,” said Remedios.
-> El móvil de Samir vibró: «Oí la canción en la radio. Julián era mi padre». | اهتزّ هاتف سمير: «سمعت الأغنية في الراديو. خوليان كان والدي». | Samir's phone vibrated: “I heard the song on the radio. Julián was my father.”
+> El móvil vibró: «Oí en internet la canción de la radio. Julián era mi padre». | اهتزّ الهاتف: «سمعت على الإنترنت أغنية الراديو. خوليان كان والدي». | His phone vibrated: “I heard the radio song online. Julián was my father.”
 ? El tren de Samir no salió por ___. | la huelga / la nieve / un accidente | Había huelga. | Había huelga.
 ? Quedaban plazas solo ___. | para la noche / para la mañana / para el lunes | solo quedaban plazas para la noche. | solo quedaban plazas para la noche.
 ? Samir llegó con ___ horas de retraso. | cuatro / dos / diez | cuatro horas de retraso. | cuatro horas de retraso.

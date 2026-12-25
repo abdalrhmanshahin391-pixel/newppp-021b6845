@@ -111,7 +111,7 @@ rule | دوار أو غثيان = mareado. زكام: Estoy resfriado. | Dizzy or
 > No voy a clase, tengo dolor de estómago. | لا أذهب إلى الدرس، عندي ألم في المعدة. | I'm not going to class, I have a stomach ache.
 ? Tengo dolor ___ cabeza. | de / en / a la | العبارة: dolor de cabeza. | The phrase: dolor de cabeza.
 ? Lina está ___. | mareada / mareado / mareo | لينا امرأة: mareada. | Lina is a woman: mareada.
-? Omar ___ resfriado. | está / es / tiene | حالة الآن: estar resfriado. | How he is now: estar resfriado.
+? Omar ___ resfriado. | está / es / hay | حالة الآن: estar resfriado. | How he is now: estar resfriado.
 ? ___ dolor de estómago. | Tengo / Estoy / Soy | مع الاسم dolor: tener. | With the noun dolor: tener.
 ? Voy al dentista: tengo dolor de ___. | muelas / pies / espalda | طبيب الأسنان: dolor de muelas. | The dentist: dolor de muelas.
 ? Mis hijas están ___: tienen fiebre. | enfermas / enferma / enfermos | مؤنث جمع: enfermas. | Feminine plural: enfermas.
@@ -138,7 +138,7 @@ rule | النفي: No tienes que venir = لست مضطرًا أن تأتي. | Th
 # Hay que, deber | للجميع، وللنصيحة | For everyone, and for advice
 rule | hay que ثابت، للجميع: Hay que lavarse las manos. | hay que never changes and is for everyone: Hay que lavarse las manos.
 rule | deber = ينبغي: debo، debes، debe، debemos، debéis، deben + مصدر بلا que. | deber = should, must: debo, debes, debe, debemos, debéis, deben + infinitive, no que.
-rule | المنع: No debes fumar = لا ينبغي أن تدخّن. | To advise against: No debes fumar = you shouldn't smoke.
+rule | النصيحة بالنفي: No debes fumar = لا ينبغي أن تدخّن. | To advise against: No debes fumar = you shouldn't smoke.
 - Hay que beber agua. | يجب شرب الماء. | One has to drink water.
 - Debes descansar. | ينبغي أن ترتاح. | You should rest.
 - No debes trabajar hoy. | لا ينبغي أن تعمل اليوم. | You shouldn't work today.
@@ -172,7 +172,7 @@ rule | اقرأ وابحث عن ثلاث نصائح من الطبيبة. ما ا
 ? Su garganta está ___. | roja / blanca / débil | النص: mira su garganta: está roja. | The text: mira su garganta: está roja.
 ? Nader tiene ___. | gripe / alergia / dolor de muelas | الطبيبة: Es gripe. | The doctor: Es gripe.
 ? Rosa es su ___. | vecina / doctora / profesora | النص: su vecina Rosa. | The text: su vecina Rosa.
-? El examen es ___. | el lunes / hoy / mañana | الأستاذ: el examen es el lunes. | The teacher: el examen es el lunes.
+? Al final, el examen es ___. | el lunes / hoy / mañana | الأستاذ: el examen es el lunes. | The teacher: el examen es el lunes.
 # Desear salud | نتمنى الشفاء | Wishing someone well
 rule | لصديق مريض: ¡Que te mejores! ولشخص لا نعرفه: ¡Que se mejore! | To a friend who is ill: ¡Que te mejores! To someone we don't know: ¡Que se mejore!
 rule | كيف تطمئن؟ Tranquilo (لرجل)، Tranquila (لامرأة) = لا تقلق. | How to reassure: Tranquilo (to a man), Tranquila (to a woman) = don't worry.

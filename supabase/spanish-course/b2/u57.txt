@@ -83,7 +83,7 @@ sum | Dice que viene (خبر). Dice que vengas (طلب). Siento que… : أحس 
 # Informar o pedir | خبر أم طلب؟ | Telling or asking
 rule | decir que + indicativo = خبر: Dice que la clase empieza a las ocho. | decir que + indicativo = a fact: Dice que la clase empieza a las ocho.
 rule | decir que + subjuntivo = طلب: Dice que cierres la puerta. | decir que + subjuntivo = a request: Dice que cierres la puerta.
-rule | مثله: insistir en que، escribir que، avisar de que، gritar que. | The same with: insistir en que, escribir que, avisar de que, gritar que.
+rule | مثله: insistir en que، escribir que، repetir que، gritar que. | The same with: insistir en que, escribir que, repetir que, gritar que.
 - Dice que estudias mucho. | يقول إنك تدرس كثيرًا. | He says you study a lot.
 - Dice que estudies mucho. | يقول لك أن تدرس كثيرًا. | He tells you to study a lot.
 - Insiste en que es tarde. | يصرّ على أن الوقت متأخر. | He insists that it's late.
@@ -164,7 +164,7 @@ rule | لاحظ كلام الآخرين المنقول: كيف تغيّر رأي
 > A los sesenta y cinco se jubiló, terminó el bachillerato y compró su autobús por muy poco. | تقاعد في الخامسة والستين وأنهى الثانوية واشترى حافلته بثمن قليل. | At sixty-five he retired, finished school and bought his bus for very little.
 > Le decían que lo vendiera como chatarra; él quitó los asientos y puso una pizarra. | كانوا يقولون له أن يبيعها خردة، أما هو فأزال المقاعد ووضع سبورة. | People told him to sell it for scrap; he took out the seats and put in a board.
 > Hoy, dos maestras jóvenes viajan con él y enseñan a leer a mayores y a programar a niños. | اليوم تسافر معه معلمتان شابتان تعلّمان الكبار القراءة والصغار البرمجة. | Today two young teachers travel with him, teaching the old to read and children to code.
-> «Antes llevaba a la gente a la escuela —dice—; ahora llevo la escuela a la gente». | «كنت أنقل الناس إلى المدرسة، يقول، والآن أنقل المدرسة إلى الناس». | “I used to take people to school,” he says; “now I take school to people.”
+> «Antes llevaba a la gente a la escuela —dice—; ahora llevo la escuela a la gente». | يقول: «كنت أنقل الناس إلى المدرسة، والآن أنقل المدرسة إلى الناس». | “I used to take people to school,” he says; “now I take school to people.”
 ? Antes de jubilarse, Fermín era ___. | conductor / maestro / mecánico | condujo el único autobús. | condujo el único autobús.
 ? Fermín terminó el bachillerato ___. | después de jubilarse / a los once años / antes de conducir | se jubiló, terminó el bachillerato. | se jubiló, terminó el bachillerato.
 ? Al principio, la gente le aconsejaba que ___ el autobús. | vendiera / arreglara / pintara | que lo vendiera como chatarra. | que lo vendiera como chatarra.
@@ -185,7 +185,7 @@ rule | العمر بـ a: a los once años، a los sesenta y cinco. | Age takes 
 ? Ella enseña ___ nadar a los pequeños. | a / de / en | enseñar a + مصدر. | enseñar a + infinitive.
 ? Empezó a trabajar ___ los dieciocho años. | a / en / de | العمر بـ a. | Age takes a.
 ? Compró la bicicleta ___ muy poco dinero. | por / de / a | الثمن مع comprar: por. | The price with comprar: por.
-? Mi padre se ___ el año pasado; ya no trabaja. | jubiló / despidió / contrató | يتقاعد: jubilarse. | To retire: jubilarse.
+? Mi padre cumplió sesenta y cinco años y se ___: ya no trabaja. | jubiló / contrató / matriculó | يتقاعد: jubilarse. | To retire: jubilarse.
 ? El puente ___ las dos orillas. | une / unen / unir | الفاعل el puente: مفرد. | The subject is el puente: singular.
 
 @lesson Q1 | Repaso: unidad 57 | مراجعة الوحدة 57 | Review: unit 57

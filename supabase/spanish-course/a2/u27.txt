@@ -94,7 +94,7 @@ rule | الرأي: Para mí، es el mejor hotel. | An opinion: Para mí, es el m
 ? Ahorro dinero ___ viajar a Chile. | para / por / en | الهدف + مصدر: para. | A goal + infinitive: para.
 ? El vuelo ___ Buenos Aires sale a las diez. | para / por / en | الوجهة: para. | The destination: para.
 ? Termina el trabajo ___ el lunes: el martes es tarde. | para / por / en | الموعد النهائي: para. | A deadline: para.
-? ¿___ qué sirve esto? – Es para abrir la maleta. | Para / Por / De | نسأل عن الغرض: ¿Para qué? | Asking about the purpose: ¿Para qué?
+? ¿___ qué sirve esto? – Es para abrir la maleta. | Para / Por / En | نسأل عن الغرض: ¿Para qué? | Asking about the purpose: ¿Para qué?
 ? Una mesa ___ cuatro personas, por favor. | para / por / en | لمن الطاولة: para. | Who the table is for: para.
 # Por: la causa y el camino | por: السبب والطريق | Por: the cause and the way
 rule | السبب: Cerraron por la nieve. الشكر: Gracias por todo. | Cause: Cerraron por la nieve. Thanks: Gracias por todo.
@@ -111,7 +111,7 @@ rule | وقت اليوم: por la mañana. السعر والمبادلة: Lo comp
 ? El autobús pasa ___ Córdoba antes de llegar a Cádiz. | por / para / a | المرور من مكان: pasar por. | Going through a place: pasar por.
 ? Hablo con mis padres ___ teléfono. | por / para / en | الوسيلة: por teléfono. | The means: por teléfono.
 ? Muchas gracias ___ tu ayuda. | por / para / de | نشكر بـ gracias por. | We thank with gracias por.
-? Compré esta sombrilla ___ doce euros. | por / para / con | السعر: por. | The price: por.
+? Compré esta sombrilla ___ doce euros. | por / para / desde | السعر: por. | The price: por.
 ? Trabajo por la mañana ___ estudiar por la tarde. | para / por / de | الهدف + مصدر: para estudiar. | The goal + infinitive: para estudiar.
 
 @lesson G2 | Me lo, te lo, se lo | ضميران معًا | Two pronouns together
@@ -205,7 +205,7 @@ rule | me lo، te lo، nos lo، لكن le + lo = se lo. | me lo, te lo, nos lo, 
 > ¿La tarjeta de embarque? Se la di al señor del mostrador. | بطاقة الصعود؟ أعطيتها للرجل عند الكاونتر. | The boarding pass? I gave it to the man at the desk.
 > Vamos por la costa para ver el mar. | نذهب من طريق الساحل لنرى البحر. | We're going along the coast to see the sea.
 ? Ya estamos cerca de Amán: el avión va a ___. | aterrizar / facturar / cancelar | عند الوصول تهبط الطائرة: aterrizar. | On arrival a plane lands: aterrizar.
-? Perdimos el autobús ___ el tráfico. | por / para / en | السبب: por. | The cause: por.
+? Perdimos el autobús ___ el tráfico. | por / para / desde | السبب: por. | The cause: por.
 ? He comprado una guía ___ viajar por Colombia. | para / por / en | الهدف + مصدر: para. | A goal + infinitive: para.
 ? ¿El pasaporte? ___ di a la policía, y ya me lo han devuelto. | Se lo / Le lo / Se la | le + lo = se lo. | le + lo = se lo.
 ? Hay un ___ de tres horas: el vuelo no sale a tiempo. | retraso / asiento / folleto | الرحلة تتأخر: retraso. | The flight is late: retraso.

@@ -183,7 +183,7 @@ rule | que في أول الجملة يكرّر كلامًا أو يشدّد عل
 rule | pero si + indicativo للاعتراض بدهشة: ¡Pero si era ingeniero! | pero si + indicative to object in surprise: ¡Pero si era ingeniero!
 - ser un cabeza dura | عنيد | to be pig-headed
 - a la primera | من أول مرة | at the first attempt
-- venirse arriba | يتحمّس بعد إحباط | to perk up
+- venirse arriba | يزداد حماسًا وثقة | to get fired up
 - quitar hierro | يهوّن الأمر | to play something down
 > ¡Pero si hoy es festivo! No hay clase. | لكن اليوم عطلة! لا دوام. | But it's a holiday today! There's no school.
 > La abuela supo quitarle hierro al asunto. | عرفت الجدة كيف تهوّن الأمر. | Gran knew how to play the matter down.
@@ -192,7 +192,7 @@ rule | pero si + indicativo للاعتراض بدهشة: ¡Pero si era ingeniero
 ? Aprobó el carné a la ___, sin repetir. | primera / primero / principio | من أول مرة: a la primera. | First time round: a la primera.
 ? No fue tan grave: intentó quitarle ___ al asunto. | hierro / plomo / oro | يهوّن الأمر: quitar hierro. | To play it down: quitar hierro.
 ? No hay quien lo convenza: es un cabeza ___. | dura / duro / duras | cabeza مؤنث حتى للرجل: un cabeza dura. | cabeza is feminine even for a man: un cabeza dura.
-? Con los aplausos se vino ___ y cantó otra. | arriba / abajo / encima | تحمّس: venirse arriba. | He perked up: venirse arriba.
+? Con los aplausos se vino ___ y cantó otra. | arriba / abajo / encima | ازداد حماسًا: venirse arriba. | He got fired up: venirse arriba.
 
 @lesson Q1 | Repaso: unidad 77 | مراجعة الوحدة 77 | Review: unit 77
 intro | مراجعة كلمات الأجيال والشارع، والعامية، وإسبانية أمريكا. | A review of generation words, slang, colloquial Spanish and the Spanish of the Americas.

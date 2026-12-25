@@ -37,7 +37,7 @@ rule | نغيّر الضمير فقط: te gustaría، le gustaría، nos gustar�
 ? ¿Qué te ___ hacer después de la carrera? | gustaría / gustarías / gustarían | مع المصدر مفرد: te gustaría. | With an infinitive, singular: te gustaría.
 ? Mi sueño ___ abrir una librería. | es / está / hay | نعرّف الحلم بـ ser. | We say what the dream is with ser.
 ? A mis padres ___ encantaría vivir en el campo. | les / le / los | a mis padres تأخذ les. | a mis padres goes with les.
-? ___ de cinco años me veo en otra ciudad. | Dentro / Desde / Después | وقت في المستقبل: dentro de. | A time in the future: dentro de.
+? ___ de cinco años me veo en otra ciudad. | Dentro / Desde / Hace | وقت في المستقبل: dentro de. | A time in the future: dentro de.
 ? Tengo muchas ganas ___ conocerte. | de / a / con | العبارة: tener ganas de. | The phrase: tener ganas de.
 # Animar a alguien | نشجّع شخصًا | Encouraging someone
 rule | للتشجيع: ¡Ánimo! ¡Inténtalo! No te rindas. | To encourage: ¡Ánimo! ¡Inténtalo! No te rindas.

@@ -98,7 +98,7 @@ rule | لا نضع شيئًا بين había والـ participio: Nunca había vi
 ? Mis padres no me ___ dicho la verdad. | habían / habías / habíamos | mis padres جمع غائب: habían. | mis padres = they: habían.
 # ¿Qué pasó antes? | ماذا حدث أولًا؟ | What happened first?
 rule | الحدث الأقدم يأخذ había: Cuando llegué (2)، el tren ya había salido (1). | The earlier action takes había: Cuando llegué (2), el tren ya había salido (1).
-rule | قارن: Cuando llegué، Ana salió = وصلتُ ثم خرجت. había salido = خرجت قبل وصولي. | Compare: Cuando llegué, Ana salió = I arrived, then she left. había salido = she left before that.
+rule | قارن: Cuando llegué، Ana salió = وصلتُ ثم خرجت آنا. había salido = خرجت قبل وصولي. | Compare: Cuando llegué, Ana salió = I arrived, then she left. había salido = she left before that.
 rule | نشرح به السبب: Estaba cansado porque no había dormido. | It often gives the reason: Estaba cansado porque no había dormido.
 - Ya había salido. | كان قد خرج. | He had already left.
 - Todavía no había llegado. | لم يكن قد وصل بعد. | He hadn't arrived yet.
@@ -164,7 +164,7 @@ rule | اقرأ وابحث عن había + participio، وعن el mío وla suya. 
 > Dentro había otro papel roto. ¡Era la otra mitad del mío! | كانت في داخله ورقة أخرى ممزّقة. إنها النصف الآخر لورقتي! | Inside there was another torn piece of paper. It was the other half of mine!
 > En mi mitad estaba Cádiz. En la suya, las calles de Amán. | في نصفي كانت قادس. وفي نصفه شوارع عمّان. | On my half was Cádiz. On his, the streets of Amman.
 > «Yo dibujé mi ciudad y tu abuelo dibujó la suya», dijo Manuel. | قال مانويل: «أنا رسمت مدينتي وجدّك رسم مدينته». | “I drew my city and your grandfather drew his,” said Manuel.
-> «El último día habíamos roto el papel en dos: una parte para cada uno.» | «في اليوم الأخير كنا قد شققنا الورقة نصفين: جزء لكل واحد». | “On the last day we had torn the paper in two: one part for each of us.”
+> «Lo habíamos hecho juntos. El último día lo rompimos: una parte cada uno.» | «كنا قد رسمناها معًا. وفي اليوم الأخير شققناها: جزء لكل واحد». | “We had made it together. On the last day we tore it: one part each.”
 > «¿Y la estrella roja?», pregunté. «Mañana, en Cádiz, te la enseño.» | سألت: «والنجمة الحمراء؟» «غدًا في قادس أُريكِ إياها». | “And the red star?” I asked. “Tomorrow, in Cádiz, I'll show you.”
 ? Manuel esperaba a Nadia en ___. | la puerta / el faro / la estación | Nos esperaba en la puerta. | Nos esperaba en la puerta.
 ? Nadia tiene los ojos de ___. | Yusuf / Manuel / Inés | Tienes los ojos de Yusuf. | Tienes los ojos de Yusuf.

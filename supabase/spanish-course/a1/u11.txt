@@ -190,7 +190,7 @@ rule | اقرأ الحوار وارسم الطريق على ورقة. انتبه
 > Chica: Sí, pero hoy es lunes: está cerrado. | البنت: نعم، لكن اليوم الاثنين: هو مغلق. | Girl: Yes, but today is Monday: it's closed.
 > Chica: ¡Ven a la mezquita conmigo! Está al final de la calle. | البنت: تعالي معي إلى المسجد! هو في آخر الشارع. | Girl: Come to the mosque with me! It's at the end of the street.
 ? Salma quiere ir ___. | al museo / a la estación / al puente | سلمى: ¿Para ir al museo? | Salma: ¿Para ir al museo?
-? El señor dice: «Siga hasta el ___». | semáforo / parque / estadio | النص: hasta el semáforo. | The text: hasta el semáforo.
+? El señor dice: «Siga todo recto hasta el ___». | semáforo / parque / estadio | النص: hasta el semáforo. | The text: hasta el semáforo.
 ? Después, Salma gira ___. | a la izquierda / a la derecha / todo recto | النص: gire a la izquierda. | The text: gire a la izquierda.
 ? El museo está a ___ minutos a pie. | diez / cinco / doce | السيد: a diez minutos a pie. | The man: a diez minutos a pie.
 ? El museo está cerrado porque es ___. | lunes / domingo / jueves | البنت: hoy es lunes. | The girl: hoy es lunes.

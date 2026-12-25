@@ -174,7 +174,7 @@ rule | الكلمات الست مخترعة: لا تبحث عنها في الق�
 ? El tono de este diccionario es ___. | tierno e irónico / científico y frío / severo | يبتسم ويتفهّم. | It smiles, and understands.
 # Definir un sentimiento | نعرّف شعورًا | Defining a feeling
 rule | بناء التعريف: اسم + de quien / de + infinitivo: tristeza de quien se queda. | How a definition is built: noun + de quien / de + infinitive: tristeza de quien se queda.
-rule | de haberlo entendido = لأنه فهم من قبل: infinitivo compuesto. | de haberlo entendido = of having understood: the perfect infinitive.
+rule | de haberlo entendido = بأنه فهمه من قبل: infinitivo compuesto. | de haberlo entendido = of having understood: the perfect infinitive.
 - se me ocurre una idea | تخطر لي فكرة | an idea occurs to me
 - en el momento menos oportuno | في أسوأ لحظة | at the worst moment
 - sin que haga falta | دون حاجة | without any need

@@ -110,7 +110,7 @@ rule | لنشرح السبب: Lo que pasa es que no tengo tiempo (indicativo). |
 > Lo único que pido es que no gritéis. | كل ما أطلبه هو ألا تصرخوا. | All I ask is that you don't shout.
 ? ___ necesito es un poco de silencio. | Lo que / El que / Lo cual | الشيء الذي: lo que. | The thing that: lo que.
 ? Lo que más me gusta ___ las discusiones tranquilas. | son / están / hay | الفعل يتبع las discusiones: son. | The verb follows las discusiones: son.
-? Lo que me molesta es que ___ a gritos. | habléis / habláis / hablaréis | إزعاج + que + subjuntivo. | Annoyance + que + subjuntivo.
+? Lo que os pido es que no ___ a gritos. | habléis / habláis / hablaréis | طلب + que + subjuntivo. | A request + que + subjuntivo.
 ? Lo que quiero es que me ___ hasta el final. | escuches / escuchas / escucharás | رغبة + que + subjuntivo. | A wish + que + subjuntivo.
 ? Lo que pasa es que hoy no ___ tiempo. | tengo / tenga / tuviera | lo que pasa es que + indicativo. | lo que pasa es que + indicativo.
 ? Lo que dijo fue ___ estaba cansada. | que / quien / lo | قال إن: lo que dijo fue que. | He said that: lo que dijo fue que.
@@ -129,7 +129,7 @@ rule | والأمر نفسه مع porque: no porque + subjuntivo، sino porque +
 > No es que me caiga mal, es que no lo conozco. | ليس أنني لا أستلطفه، بل لا أعرفه. | It's not that I dislike him, it's that I don't know him.
 > Lo digo no porque esté enfadada, sino porque es verdad. | أقوله لا لأنني غاضبة، بل لأنه الحقيقة. | I say it not because I'm angry but because it's true.
 ? No es que no me ___, es que ya he comido. | guste / gusta / gustará | السبب المرفوض: no es que + subjuntivo. | The rejected reason: no es que + subjuntivo.
-? No es que sea difícil, ___ lleva mucho tiempo. | es que / sino / aunque | السبب الحقيقي بفعل: es que. | The real reason, with a verb: es que.
+? No es que sea difícil, ___ lleva mucho tiempo. | es que / sino / porque | السبب الحقيقي بفعل: es que. | The real reason, with a verb: es que.
 ? Trabaja aquí no porque ___ dinero, sino porque le divierte. | necesite / necesita / necesitará | no porque + subjuntivo. | no porque + subjuntivo.
 ? Se fue, no porque ___ aburrido, sino porque perdía el tren. | estuviera / estaba / estará | الماضي: imperfecto de subjuntivo. | In the past: imperfecto de subjuntivo.
 ? No es que Pablo ___ antipático, es que es muy tímido. | sea / es / será | no es que + subjuntivo، والطبع مع ser: sea. | no es que + subjuntivo, and character takes ser: sea.
@@ -149,7 +149,7 @@ rule | pero يضيف ولا يصحّح: Es caro، pero vale la pena. | pero adds
 ? Es un libro caro, ___ vale la pena. | pero / sino / sino que | لا نفي ولا تصحيح: pero. | No negative to correct: pero.
 ? No solo habla bien, sino que ___ escucha. | también / tampoco / nunca | no solo… sino que también. | no solo… sino que también.
 ? Samira no es mi jefa, ___ mi compañera. | sino / pero / sino que | تصحيح + اسم: sino. | A correction + noun: sino.
-? ¿Molestarme? No, ___ todo lo contrario: me encantó. | sino / pero / sino que | العبارة: sino todo lo contrario. | The phrase: sino todo lo contrario.
+? La pregunta no me molestó, ___ todo lo contrario: me encantó. | sino / pero / sino que | العبارة: sino todo lo contrario. | The phrase: sino todo lo contrario.
 
 @lesson R1 | La regla del espejo | قاعدة المرآة | The mirror rule
 intro | مقال رأي قصير: عضوة في نادي مناظرات تحكي عن قاعدة وحيدة غيّرت طريقتها في النقاش. | A short opinion piece: a member of a debating club describes the one rule that changed how she argues.
@@ -207,5 +207,5 @@ rule | no es que + subjuntivo، es que + indicativo. sino + اسم، sino que + 
 ? Lo que pido es que nadie ___ la voz. | alce / alza / alzará | طلب + que + subjuntivo. | A request + que + subjuntivo.
 ? No contestó, ___ cambió de tema. | sino que / sino / que | قبل فعل مصرّف: sino que. | Before a conjugated verb: sino que.
 ? Los dos ___ en que hay que ahorrar: por fin un punto en común. | coinciden / discrepan / objetan | يتفقان: coincidir en. | To agree: coincidir en.
-? Quería dejar los estudios, pero su tía logró ___. | disuadirlo / persuadirlo / interrumpirlo | ثنته عن ذلك: disuadir. | She talked him out of it: disuadir.
+? Quería dejar los estudios, pero su tía logró ___ de esa idea. | disuadirlo / persuadirlo / interrumpirlo | ثنته عن ذلك: disuadir de. | She talked him out of it: disuadir de.
 ? Lo acepto no porque me ___, sino porque tienes razón. | convenga / conviene / convendrá | no porque + subjuntivo. | no porque + subjuntivo.

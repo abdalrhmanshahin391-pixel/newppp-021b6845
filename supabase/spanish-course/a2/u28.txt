@@ -128,11 +128,11 @@ rule | شواذ: no vayas (ir)، no seas (ser). ومع usted نحذف s: no habl
 > No corras, el sendero es peligroso. | لا تركض، الدرب خطير. | Don't run, the path is dangerous.
 > No tires basura al río, por favor. | لا ترمِ القمامة في النهر من فضلك. | Don't throw rubbish in the river, please.
 ? Leo, no ___ esa planta, por favor. | toques / toca / toco | النهي من tocar: no toques. | “Don't” with tocar: no toques.
-? No ___ tan rápido, Sara: es peligroso. | corras / corre / corro | correr فعل -er: يأخذ a. | correr is an -er verb: it takes a.
+? No ___ tan rápido, Sara, por favor: es peligroso. | corras / corre / corro | correr فعل -er: يأخذ a. | correr is an -er verb: it takes a.
 ? Señor Ruiz, no ___ fuego en el bosque. | haga / hagas / haz | مع usted بلا s: no haga. | With usted, no s: no haga.
-? No ___ miedo, Lina, el perro es bueno. | tengas / ten / tengo | tengo ← no tengas. | tengo → no tengas.
-? Omar, no ___ solo a la cueva. | vayas / ve / voy | ir شاذ: no vayas. | ir is irregular: no vayas.
-? No ___ la ventana, hija: hay mosquitos. | abras / abre / abro | abrir فعل -ir: يأخذ a. | abrir is an -ir verb: it takes a.
+? No ___ miedo, Lina, por favor: el perro es bueno. | tengas / ten / tengo | tengo ← no tengas. | tengo → no tengas.
+? Omar, por favor, no ___ solo a la cueva. | vayas / ve / voy | ir شاذ: no vayas. | ir is irregular: no vayas.
+? No ___ la ventana, hija, por favor: hay mosquitos. | abras / abre / abro | abrir فعل -ir: يأخذ a. | abrir is an -ir verb: it takes a.
 # No lo toques, no te vayas | لا تلمسه، لا ترحل | Don't touch it, don't leave
 rule | في الأمر المثبت الضمير في الآخر: Tócalo. وفي النهي قبل الفعل: No lo toques. | In a positive command the pronoun goes at the end: Tócalo. In a negative one, before: No lo toques.
 rule | الأفعال الانعكاسية: Siéntate ← No te sientes. Preocúpate ← No te preocupes. | Reflexive verbs: Siéntate → No te sientes. Preocúpate → No te preocupes.
@@ -203,9 +203,9 @@ rule | Ponlo aquí، لكن: No lo pongas aquí. | Ponlo aquí, but: No lo ponga
 > Si no respetas la naturaleza, perderemos este bosque. | إذا لم تحترم الطبيعة فسنخسر هذه الغابة. | If you don't respect nature, we'll lose this forest.
 > No des comida a los pájaros: no es buena para ellos. | لا تعطِ الطيور طعامًا: ليس جيدًا لها. | Don't give the birds food: it isn't good for them.
 ? Si ___ buen tiempo, dormiremos en la tienda. | hace / hará / hizo | بعد si: المضارع. | After si: the present.
-? No ___ en el lago, Omar: el agua está muy fría. | nades / nada / nado | nadar فعل -ar: no nades. | nadar is an -ar verb: no nades.
+? No ___ en el lago, Omar, por favor: el agua está muy fría. | nades / nada / nado | nadar فعل -ar: no nades. | nadar is an -ar verb: no nades.
 ? Está oscuro: necesito la ___. | linterna / cuerda / cascada | للضوء: linterna. | For light: linterna.
-? ¿La hoguera? No ___ aquí, señor. | la haga / hágala / la hace | نهي مع usted: no la haga. | “Don't” with usted: no la haga.
+? ¿La hoguera? No ___ aquí, señor. | la haga / hágala / la haz | نهي مع usted: no la haga. | “Don't” with usted: no la haga.
 ? El animal que hace miel es la ___. | abeja / oveja / cabra | النحلة تصنع العسل: abeja. | It makes honey: abeja.
 ? Toma el mapa; si ___, nos perderemos. | no / sí / nunca | وإلا: si no. | Otherwise: si no.
 ? ¿Te ___ a la excursión del viernes? | apuntas / apuntes / apunta | دعوة: ¿Te apuntas? | An invitation: ¿Te apuntas?

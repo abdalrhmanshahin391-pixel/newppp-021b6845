@@ -51,10 +51,10 @@ rule | احترام: Respeto tu decisión, aunque yo haría otra cosa. | Respect
 > No lo tengo del todo claro: necesito más información. | الأمر ليس واضحًا لي تمامًا: أحتاج معلومات أكثر. | I'm not entirely sure: I need more information.
 > Yo no diría que sea un error, sino una decisión difícil. | لا أقول إنه خطأ، بل قرار صعب. | I wouldn't say it's a mistake, but a hard decision.
 ? No lo tengo del ___ claro. | todo / nada / mucho | العبارة: del todo. | The phrase: del todo.
-? Yo no diría que ___ egoísta. | sea / es / será | رأي منفي: subjuntivo. | A negated opinion: subjuntivo.
+? Yo no diría que ___ egoísta. | sea / ser / siendo | رأي منفي: subjuntivo. | A negated opinion: subjuntivo.
 ? No es una regla, ___ un consejo. | sino / pero / si no | تصحيح بعد نفي: sino. | A correction after a negative: sino.
 ? Ponte ___ lugar del enfermo. | en el / al / por el | العبارة: ponerse en el lugar de. | The phrase: ponerse en el lugar de.
-? ¿Es grave? No ___ decirte: no soy médico. | sabría / sepa / supiera | تلطيف: condicional. | Softening: condicional.
+? ¿Es grave? No ___ decirte: no soy médico. | sabría / sepa / saber | تلطيف: condicional. | Softening: condicional.
 ? El plan es bueno. Dicho ___, faltan médicos. | esto / este / esta | العبارة ثابتة: dicho esto. | A fixed phrase: dicho esto.
 
 @words W2 | الرعاية والشيخوخة | Care and ageing

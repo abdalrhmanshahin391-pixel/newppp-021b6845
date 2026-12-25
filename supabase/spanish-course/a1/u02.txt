@@ -136,7 +136,7 @@ rule | في أمريكا اللاتينية يقولون ustedes son بدل voso
 intro | كل اسم بالإسبانية مذكر أو مؤنث، مثل العربية. مع المذكر نضع el ومع المؤنث la. | Every Spanish noun is masculine or feminine, as in Arabic. Masculine nouns take el, feminine nouns take la.
 sum | غالبًا: -o مذكر و-a مؤنث. ومع باقي الكلمات نحفظ الاسم مع أداته: el país، la calle. | Usually -o is masculine and -a is feminine. For other words, learn the noun with its article: el país, la calle.
 # el libro, la casa | -o مذكر، -a مؤنث | -o and -a
-rule | الاسم الذي ينتهي بـ -o مذكر غالبًا: el libro. والذي ينتهي بـ -a مؤنث: la casa. | Nouns in -o are usually masculine: el libro. Nouns in -a are feminine: la casa.
+rule | الاسم الذي ينتهي بـ -o مذكر غالبًا: el libro. والذي ينتهي بـ -a مؤنث غالبًا: la casa. | Nouns in -o are usually masculine: el libro. Nouns in -a are usually feminine: la casa.
 rule | للناس نغيّر الحرف الأخير: el amigo، la amiga. | For people, change the last letter: el amigo, la amiga.
 rule | كلمات شاذة نحفظها: el día، el idioma، el problema، la mano. | A few exceptions to learn: el día, el idioma, el problema, la mano.
 - el libro | الكتاب | the book

@@ -50,10 +50,10 @@ rule | نقول السعر هكذا: 2,50 € = dos euros con cincuenta. | Price
 - Nada más, gracias. | لا شيء آخر، شكرًا. | Nothing else, thank you.
 > ¿Cuánto es? – Son tres euros con veinte. | كم الحساب؟ – ثلاثة يورو وعشرون سنتًا. | How much is it? – Three euros twenty.
 > ¿Algo más? – No, gracias. La cuenta, por favor. | شيء آخر؟ – لا، شكرًا. الحساب من فضلك. | Anything else? – No, thanks. The bill, please.
-? Camarero, la ___, por favor. | cuenta / taza de / hora | نريد أن ندفع: la cuenta. | We want to pay: la cuenta.
+? Quiero pagar: la ___, por favor. | cuenta / taza / hora | نريد أن ندفع: la cuenta. | We want to pay: la cuenta.
 ? ¿___ es? – Son ocho euros. | Cuánto / Cuándo / Quién | نسأل عن الثمن بـ Cuánto. | We ask the price with Cuánto.
 ? ¿Algo más? – ___ más, gracias. | Nada / Sí / Algo | لا شيء آخر: Nada más. | Nothing else: Nada más.
-? ___ seis euros, señora. | Son / Es / Hay | ستة يورو جمع: Son. | Six euros is plural: Son.
+? ¿Cuánto es? – ___ seis euros, señora. | Son / Es / Hay | ستة يورو جمع: Son. | Six euros is plural: Son.
 ? ¿Cuánto es? – Dos euros ___ cincuenta. | con / en / de | 2,50 = dos con cincuenta. | 2,50 = dos con cincuenta.
 # Tengo hambre, tengo sed | أنا جائع، أنا عطشان | I'm hungry, I'm thirsty
 rule | الجوع والعطش مع tener: Tengo hambre. Tengo sed. | Hunger and thirst take tener: Tengo hambre. Tengo sed.
@@ -201,9 +201,9 @@ rule | للسؤال عن المكوّنات: ¿Tiene carne? ¿Lleva leche? | To 
 > Perdón, ¿la sopa tiene carne? | عفوًا، هل في الشوربة لحم؟ | Excuse me, is there meat in the soup?
 ? Por la mañana, a las siete, ___ café y pan. | desayuno / ceno / pregunto | صباحًا = desayunar. | In the morning = desayunar.
 ? A las nueve de la noche, mi familia ___. | cena / desayuna / cenar | مساءً = cenar. عائلتي = هي: cena. | In the evening = cenar. My family = it: cena.
-? El pescado está muy bueno. ¡Qué ___! | rico / hambre / caliente | نمدح الطعام: ¡Qué rico! | To praise food: ¡Qué rico!
+? El pescado está muy bueno. ¡Qué ___! | rico / rica / ricos | نمدح الطعام، وpescado مذكر: ¡Qué rico! | To praise food; pescado is masculine: ¡Qué rico!
 ? No como carne. ¿La ensalada ___ carne? | tiene / quiere / pide | «فيها» = tiene. | “Does it have…” = tiene.
-? De ___ quiero una sopa y de segundo, pollo. | primero / postre / cena | قبل الثاني يأتي الأول: de primero. | Before the second comes the first: de primero.
+? De ___ quiero una sopa y de segundo, pollo. | primero / postre / primera | قبل الثاني يأتي الأول: de primero. | Before the second comes the first: de primero.
 
 @lesson Q1 | Repaso: unidad 7 | مراجعة الوحدة 7 | Review: unit 7
 intro | مراجعة الطلب في المقهى، والوجبات، والأفعال querer، preferir، poder، pedir. | Review of ordering in a café, meals, and the verbs querer, preferir, poder, pedir.

@@ -1,10 +1,10 @@
 @unit 70 | الأدب والأسلوب | Literature and style
 
 @words W1 | الشعر وصوره | Poetry and its figures
-la metonimia | الكناية (الجزء عن الكل أو الإناء عن محتواه) | metonymy | En «bebió dos vasos» hay una metonimia. | في «شرب كأسين» كناية. | There is metonymy in “he drank two glasses”. | 🥛
+la metonimia | المجاز المرسل (كذكر الإناء وقصد ما فيه) | metonymy | En «bebió dos vasos» hay una metonimia. | في «شرب كأسين» مجاز مرسل. | There is metonymy in “he drank two glasses”. | 🥛
 la estrofa | المقطع الشعري | stanza | La última estrofa lo cambia todo. | المقطع الأخير يغيّر كل شيء. | The last stanza changes everything. | 🧱
 la rima | القافية | rhyme | La rima ayuda a recordar el poema. | القافية تساعد على تذكّر القصيدة. | Rhyme helps you remember the poem. | 🔔
-el soneto | السونيتة (قصيدة من 14 بيتًا) | sonnet | Un soneto tiene siempre catorce versos. | للسونيتة دائمًا أربعة عشر بيتًا. | A sonnet always has fourteen lines. | 🌹
+el soneto | السونيتة (قصيدة من 14 بيتًا) | sonnet | Un soneto clásico tiene catorce versos. | للسونيتة الكلاسيكية أربعة عشر بيتًا. | A classic sonnet has fourteen lines. | 🌹
 el poemario | الديوان | book of poems | Publicó su primer poemario a los setenta. | نشر ديوانه الأول في السبعين. | He published his first book of poems at seventy. | 📗
 la metáfora | الاستعارة | metaphor | «Tus ojos son dos pozos» es una metáfora. | «عيناك بئران» استعارة. | “Your eyes are two wells” is a metaphor. | 🎨
 el símil | التشبيه | simile | El símil compara con la palabra «como». | التشبيه يقارن بكلمة como. | A simile compares using the word “como”. | ⚖️

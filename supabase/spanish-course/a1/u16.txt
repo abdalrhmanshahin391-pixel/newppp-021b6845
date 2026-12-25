@@ -127,7 +127,7 @@ rule | في إسبانيا: hoy he comido، لكن ayer comí. | In Spain: hoy h
 > Anoche dormí en un hotel muy tranquilo. | ليلة أمس نمتُ في فندق هادئ جدًا. | Last night I slept in a very quiet hotel.
 > Hace dos años viví seis meses en Quito. | قبل سنتين سكنتُ ستة أشهر في كيتو. | Two years ago I lived in Quito for six months.
 ? ___ llegaron mis primos; hoy ya están en la playa. | Ayer / Mañana / Siempre | الفعل llegaron ماضٍ: ayer. | llegaron is past: ayer.
-? La semana ___ visitamos un castillo. | pasada / pasado / próxima | semana مؤنث، والماضي: pasada. | semana is feminine, and past: pasada.
+? La semana ___ visité un castillo. | pasada / pasado / próxima | semana مؤنث، والماضي: pasada. | semana is feminine, and past: pasada.
 ? ___ dos días compré este mapa. | Hace / Hay / Desde | قبل يومين: hace dos días. | Two days ago: hace dos días.
 ? En 2019 yo ___ en Málaga. | trabajé / trabajo / trabajó | سنة انتهت، مع yo: trabajé. | A year that is over, with yo: trabajé.
 ? El año ___ aprendí a nadar. | pasado / pasada / próximo | año مذكر، والماضي: pasado. | año is masculine, and past: pasado.
@@ -227,6 +227,6 @@ rule | شاذ: fui، fue. hice، hizo. estuve، estuvo. tuve، tuvo. | Irregular
 ? Tengo una ___ para dos noches. | reserva / toalla / recepción | حجز في فندق: una reserva. | At a hotel: una reserva.
 ? El verano pasado nosotros ___ en barco a la isla. | fuimos / fueron / fuisteis | مع nosotros: fuimos. | With nosotros: fuimos.
 ? ¿Qué ___ vosotros ayer? | hicisteis / hicieron / hicimos | مع vosotros: hicisteis. | With vosotros: hicisteis.
-? ___ un mes compré esta maleta. | Hace / Hay / En | قبل شهر: hace un mes. | A month ago: hace un mes.
+? ___ un mes compré esta maleta. | Hace / Hay / Desde | قبل شهر: hace un mes. | A month ago: hace un mes.
 ? El ascensor no ___: subimos a pie. | funciona / falta / firma | معطّل: no funciona. | Broken: no funciona.
 ? Mi madre ___ en 1970. | nació / nací / nacieron | مع أمي: nació. | With my mother: nació.

@@ -90,7 +90,7 @@ rule | مع صفة أو ظرف: por muy lejos que esté. ومع اسم: por much
 - por muy difícil que sea | مهما كان صعبًا | however difficult it is
 - por mucha prisa que tengas | مهما كنت مستعجلًا | however much of a hurry you're in
 > Por muy lejos que viva, siempre vuelve en verano. | مهما سكن بعيدًا، يعود دائمًا في الصيف. | However far away he lives, he always comes back in summer.
-> Por más que le explico, no lo entiende. | مهما شرحت له لا يفهم. | However much I explain, he doesn't understand.
+> Por más que se lo explico, no lo entiende. | مهما شرحت له لا يفهم. | However much I explain, he doesn't understand.
 ? Por más que ___, no te lo voy a contar. | insistas / insistirás / insistir | محاولة لاحقة: subjuntivo. | A later attempt: subjuntivo.
 ? Por ___ cansada que esté, siempre llama a su madre. | muy / mucho / tanto | قبل صفة: por muy… que. | Before an adjective: por muy… que.
 ? Por ___ ropa que lleves, tendrás frío. | mucha / mucho / muy | قبل اسم مؤنث: mucha. | Before a feminine noun: mucha.

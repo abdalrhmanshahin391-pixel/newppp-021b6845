@@ -56,11 +56,11 @@ rule | لا نشبهه: No me parezco a él. مختلفان: Son muy diferentes.
 ? ¿Quién es Omar? – ___ de la gorra roja. | El / Lo / La | رجل: el de la gorra. | A man: el de la gorra.
 ? ¿Quién es tu tía? – La ___ vestido verde. | del / de la / de | de + el vestido = del. | de + el vestido = del.
 ? Mis dos hermanas se ___ mucho. | parecen / parece / parecemos | مع ellas: se parecen. | With ellas: se parecen.
-? ¿A ___ te pareces, a tu padre o a tu madre? | quién / qué / cuál | نسأل عن شخص: ¿A quién? | We ask about a person: ¿A quién?
+? ¿A ___ te pareces, a tu padre o a tu madre? | quién / qué / cómo | نسأل عن شخص: ¿A quién? | We ask about a person: ¿A quién?
 
 @words W2 | الطباع وتفاصيل الملابس | Character and clothing details
 paciente | صبور | patient | La maestra es muy paciente. | المعلّمة صبورة جدًا. | The teacher is very patient. | 🧘
-generoso | كريم | generous | Mi suegro es un hombre generoso. | حمويَ رجل كريم. | My father-in-law is a generous man. | 🎁
+generoso | كريم | generous | Mi suegro es un hombre generoso. | والد زوجتي رجل كريم. | My father-in-law is a generous man. | 🎁
 sincero | صادق، صريح | sincere, honest | Es un amigo sincero. | إنه صديق صادق. | He's a sincere friend. | 🤝
 cariñoso | حنون | affectionate | Mi hijo es muy cariñoso. | ابني حنون جدًا. | My son is very affectionate. | 🥰
 hablador | كثير الكلام | talkative | Mi primo es simpático y muy hablador. | ابن عمي لطيف وكثير الكلام. | My cousin is nice and very talkative. | 🗣️
@@ -108,7 +108,7 @@ rule | listo: ser = ذكي، estar = جاهز. rico: ser = غني، estar = لذ
 - La sopa está rica. | الشوربة لذيذة. | The soup is tasty.
 > Leo está malo y no puede venir a la fiesta. | ليو مريض ولا يستطيع أن يأتي إلى الحفلة. | Leo is ill and can't come to the party.
 > Mi tía no es rica, pero es muy generosa. | خالتي ليست غنية لكنها كريمة جدًا. | My aunt isn't rich, but she's very generous.
-? La película ___ muy aburrida: me dormí. | es / está / tiene | الفيلم مملّ: es aburrida. | The film is boring: es aburrida.
+? ___ una película muy aburrida: me dormí. | Es / Está / Son | الفيلم مملّ: es aburrida. | The film is boring: es aburrida.
 ? No tengo nada que hacer. ___ aburrido. | Estoy / Soy / Tengo | أشعر بالملل: estoy aburrido. | I'm bored: estoy aburrido.
 ? ¿___ lista, Marta? El taxi ya espera. | Estás / Eres / Tienes | جاهزة: estar lista. | Ready: estar lista.
 ? Nora ___ muy lista: lo entiende todo. | es / está / tiene | ذكية: ser lista. | Clever: ser lista.

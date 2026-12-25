@@ -52,11 +52,11 @@ rule | معي = conmigo، معك = contigo: Cuenta conmigo. | with me = conmigo,
 > Tranquila, no llores. Todo irá bien. | اهدئي، لا تبكي. سيكون كل شيء بخير. | Calm down, don't cry. Everything will be fine.
 > ¿Has encontrado trabajo? ¡Cuánto me alegro! | وجدت عملًا؟ كم أنا سعيد! | You've found a job? I'm so glad!
 ? Mi abuelo está en el hospital. – Lo ___ mucho. | siento / siente / sé | للمواساة: Lo siento. | To comfort: Lo siento.
-? No ___, Nora, todo irá bien. | llores / llora / lloro | نهي: no llores. | “Don't”: no llores.
+? No ___, Nora, por favor: todo irá bien. | llores / llora / lloro | نهي: no llores. | “Don't”: no llores.
 ? Si necesitas algo, cuenta ___. | conmigo / con mí / con yo | con + yo = conmigo. | con + yo = conmigo.
 ? Tranquilo, todo ___ bien. | irá / iré / irás | todo مفرد غائب: irá. | todo is singular: irá.
 ? ¿Quieres ___ del problema? Yo te escucho. | hablar / decir / contestar | hablar de = يتحدث عن. | hablar de = to talk about.
-? ¡Qué buena noticia! Me ___ mucho por ti. | alegro / alegra / alegras | yo: me alegro. | yo: me alegro.
+? ¡Qué buena noticia! Me ___ mucho por ti. | alegro / alegramos / alegras | yo: me alegro. | yo: me alegro.
 
 @words W2 | الصداقة والحب والخلاف | Friendship, love and arguments
 la amistad | الصداقة | friendship | Nuestra amistad es muy antigua. | صداقتنا قديمة جدًا. | Our friendship is very old. | 🤝
@@ -161,7 +161,7 @@ rule | اقرأ وابحث عن aunque وentonces، وعن أفعال بمعنى
 - junto a | بجانب | next to
 - en silencio | بصمت | in silence
 > El domingo fuimos los tres a Cádiz: Manuel, Inés y yo. | يوم الأحد ذهبنا نحن الثلاثة إلى قادس: مانويل وإينيس وأنا. | On Sunday the three of us went to Cádiz: Manuel, Inés and I.
-> Fuimos al banco de la estrella, delante del mar. Allí estaba antes el café. | ذهبنا إلى مقعد النجمة أمام البحر. هناك كان المقهى سابقًا. | We went to the bench of the star, facing the sea. The café used to be there.
+> Fuimos al banco de la estrella, delante del mar. Detrás estaba antes el café. | ذهبنا إلى مقعد النجمة أمام البحر. خلفه كان المقهى سابقًا. | We went to the bench of the star, by the sea. The café used to be behind it.
 > «Aquí hablábamos cada tarde. Nos llevábamos como hermanos.» | «هنا كنا نتحدث كل مساء. كنا مثل أخوين». | “We used to talk here every afternoon. We were like brothers.”
 > «Prometimos volver a este banco, los dos, con las dos mitades.» | «وعدنا أن نعود إلى هذا المقعد، نحن الاثنان، ومعنا النصفان». | “We promised to come back to this bench, both of us, with the two halves.”
 > «Nos escribimos dos años. Después perdimos las direcciones.» | «تراسلنا سنتين. ثم فقدنا العناوين». | “We wrote to each other for two years. Then we lost the addresses.”

@@ -9,7 +9,7 @@ la idea | الفكرة | idea | Es una idea estupenda. | هذه فكرة رائ�
 ocupado | مشغول | busy | Mi padre siempre está ocupado. | أبي مشغول دائمًا. | My father is always busy. | 📵
 libre | حرّ، غير مشغول | free | ¿Estás libre el jueves? | هل أنت متفرّغ يوم الخميس؟ | Are you free on Thursday? | 🕊️
 avisar | يُخبر مسبقًا | to let someone know | ¿No vienes? Pues tienes que avisar. | ألن تأتي؟ إذن يجب أن تُخبرنا. | You aren't coming? Then you have to let us know. | 📢
-recoger | يأخذ من مكان، يصطحب | to pick up, to collect | Tengo que recoger a mi hija. | يجب أن آخذ ابنتي من المدرسة. | I have to pick up my daughter. | 🚗
+recoger | يأخذ من مكان، يصطحب | to pick up, to collect | Tengo que recoger a mi hija. | يجب أن أذهب لأصطحب ابنتي. | I have to pick up my daughter. | 🚗
 esperar | ينتظر | to wait | No me gusta esperar en la calle. | لا أحب الانتظار في الشارع. | I don't like waiting in the street. | ⏳
 la excusa | العذر، الحجّة | excuse | Leo siempre tiene una excusa. | ليو عنده دائمًا عذر. | Leo always has an excuse. | 🙄
 la lástima | الأمر المؤسف | shame, pity | ¡Qué lástima! Hoy no puedo. | يا للأسف! اليوم لا أستطيع. | What a shame! I can't today. | 😔
@@ -55,7 +55,7 @@ rule | quedar = يتفق على لقاء: ¿A qué hora quedamos? ¿Dónde queda
 ? ¿A qué hora ___ nosotros mañana? | quedamos / quedan / quedar | مع nosotros: quedamos. | With nosotros: quedamos.
 ? Gracias ___ la invitación. | por / para / de | الشكر مع por: gracias por. | Thanks takes por: gracias por.
 ? Hoy no puedo. ¿Y ___ quedamos el jueves? | si / que / como | للاقتراح: ¿Y si…? | To suggest: ¿Y si…?
-? No puedo ir: estoy muy ___. | ocupado / libre / libres | لا يستطيع لأنه مشغول. | They can't come because they're busy.
+? No puedo ir: estoy muy ___. | ocupado / libre / libres | لا أستطيع لأنني مشغول: ocupado. | I can't go because I'm busy: ocupado.
 ? ¡Qué ___! Hoy no puedo salir. | lástima / idea buena / plan | للأسف: ¡Qué lástima! | What a shame: ¡Qué lástima!
 
 @words W2 | الاحتفال والهدايا | Celebrations and gifts

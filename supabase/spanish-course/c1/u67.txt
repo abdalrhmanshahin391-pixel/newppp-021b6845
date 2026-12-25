@@ -103,7 +103,7 @@ rule | que digamos بعد النفي: No es muy puntual، que digamos. | que dig
 rule | de lo más + صفة: una sesión de lo más tensa = muy tensa. | de lo más + adjective: una sesión de lo más tensa = muy tensa.
 rule | لنفي قوي: ni mucho menos، en absoluto، ni por asomo. | For strong denial: ni mucho menos, en absoluto, ni por asomo.
 rule | vaya si + فعل = بالتأكيد: ¿Que si protestaron? ¡Vaya si protestaron! | vaya si + verb = did they ever: ¿Que si protestaron? ¡Vaya si protestaron!
-rule | لا نقول muy مع imprescindible، أو enorme. نقول: absolutamente imprescindible. | Don't use muy with imprescindible or enorme. Say: absolutamente imprescindible.
+rule | لا نقول muy مع imprescindible أو enorme. نقول: absolutamente imprescindible. | Don't use muy with imprescindible or enorme. Say: absolutamente imprescindible.
 - de lo más interesante | في غاية التشويق | most interesting
 - ni mucho menos | إطلاقًا، ليس كذلك أبدًا | far from it
 - ni por asomo | ولا بأي شكل | not by a long shot
@@ -155,7 +155,7 @@ rule | لا نبني المجهول من المفعول غير المباشر: �
 ? ___ a la puerta; ¿puedes abrir tú? | Llaman / Llamamos / Es llamado | فاعل مجهول: جمع الغائب. | Unknown doer: third person plural.
 ? El puente fue inaugurado ___ la ministra en persona. | por / de / para | فاعل المجهول مع por. | The agent takes por.
 
-@lesson R1 | El puente a medias | الجسر النصف | Half a bridge
+@lesson R1 | El puente a medias | نصف جسر | Half a bridge
 intro | خطاب متخيَّل لرئيس بلدية يفتتح جسرًا لم يكتمل. نقرأ بابتسامة ونبحث عن الحيل. | An invented speech: a mayor opens an unfinished bridge. We read with a smile and look for the tricks.
 sum | كشفنا حيل الخطاب: التلطيف، والفاعل المخفي، والكلمة الكبيرة مكان الجواب. | We uncovered the tricks: euphemism, the hidden doer, the grand word in place of an answer.
 # Discurso del alcalde de Villaquieta | خطاب رئيس بلدية بيّاكييتا | The mayor of Villaquieta's speech
@@ -164,7 +164,7 @@ rule | اسأل عند كل سطر: ما الذي لا يقوله رئيس ال�
 - la orilla | الضفة | the bank (of a river)
 - un imprevisto | أمر طارئ | an unforeseen event
 - una mirada corta | نظرة ضيقة | a short-sighted view
-> Queridos vecinos: hoy no inauguramos un puente; inauguramos una ilusión. | أيها الجيران الأعزاء: لا نفتتح اليوم جسرًا بل نفتتح حلمًا. | Dear neighbours: today we are not opening a bridge; we are opening a dream.
+> Queridos vecinos: hoy no inauguramos un puente; inauguramos una ilusión. | أهل البلدة الأعزاء: لا نفتتح اليوم جسرًا بل نفتتح حلمًا. | Dear residents: today we are not opening a bridge; we are opening a dream.
 > Hay quien dirá que no llega a la otra orilla. Es una mirada un tanto corta. | سيقول بعضهم إنه لا يصل إلى الضفة الأخرى. إنها نظرة ضيقة بعض الشيء. | Some will say it doesn't reach the other bank. A somewhat short-sighted view.
 > Un puente terminado une dos orillas; uno a medias nos une a todos en la espera. | الجسر المكتمل يصل ضفتين، والجسر الناقص يجمعنا كلنا في الانتظار. | A finished bridge joins two banks; an unfinished one joins us all in waiting.
 > Se han producido ciertos imprevistos y se han gastado ciertos fondos. | حدثت بعض الأمور الطارئة، وأُنفقت بعض الأموال. | Certain unforeseen events have occurred, and certain funds have been spent.

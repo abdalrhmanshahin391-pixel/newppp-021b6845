@@ -92,10 +92,10 @@ rule | مع usted: haga، ponga، tenga، venga، salga، diga، vaya، sea. | W
 > Ve al mercado y compra dos kilos de tomates. | اذهب إلى السوق واشترِ كيلوين من الطماطم. | Go to the market and buy two kilos of tomatoes.
 > Venga a la cocina, señor, y diga qué quiere comer. | تعال إلى المطبخ يا سيدي وقل ماذا تريد أن تأكل. | Come to the kitchen, sir, and say what you want to eat.
 ? Omar, ___ los vasos en la mesa, por favor. | pon / poner / pongo | poner مع tú: pon. | poner with tú: pon.
-? ___ cuidado, hija: la olla está caliente. | Ten / Tengo / Tiene | العبارة لصديق أو ابن: Ten cuidado. | To family or a friend: Ten cuidado.
+? ___ cuidado, hija: la olla está caliente. | Ten / Tener / Tiene | العبارة لصديق أو ابن: Ten cuidado. | To family or a friend: Ten cuidado.
 ? Señora Gil, ___ por aquí, por favor. | venga / ven / vengo | مع usted: venga. | With usted: venga.
 ? Sara, ___ tú la ensalada y yo hago el arroz. | haz / hace / haga | hacer مع tú: haz. | hacer with tú: haz.
-? ___ de la cocina, Leo: el suelo está mojado. | Sal / Sale / Salgo | salir مع tú: sal. | salir with tú: sal.
+? ___ de la cocina, Leo, por favor: el suelo está mojado. | Sal / Sale / Salgo | salir مع tú: sal. | salir with tú: sal.
 ? Doctor, ___ la verdad: ¿puedo comer sal? | diga / di / digo | مع usted: diga. | With usted: diga.
 # Ponlo y córtala | ضعه وقطّعها | Put it, cut it
 rule | في الأمر المثبت يلتصق الضمير بآخر الفعل: pon + lo = ponlo، corta + la = córtala. | In a positive command the pronoun joins the end of the verb: pon + lo = ponlo, corta + la = córtala.
@@ -168,7 +168,7 @@ rule | اقرأ النص وابحث عن nadie وalgo وعن أفعال الأم
 > «¿Manuel? Es mi tío», dijo Inés. «Ven, quiero enseñarte algo.» | قالت إينيس: «مانويل؟ إنه عمي. تعالي، أريد أن أُريك شيئًا». | “Manuel? He's my uncle,” said Inés. “Come, I want to show you something.”
 > Abrió una lata vieja. Dentro había un papel escrito en árabe. | فتحت علبة قديمة. كانت في داخلها ورقة مكتوبة بالعربية. | She opened an old tin. Inside was a piece of paper written in Arabic.
 > «Aquí nadie sabe leerlo. Por favor, léelo tú.» | «لا أحد هنا يعرف أن يقرأها. من فضلك اقرئيها أنتِ». | “No one here can read it. Please, you read it.”
-> Leí: sémola, mantequilla, dátiles… ¡Era una receta de maamul! | قرأت: سميد، زبدة، تمر... كانت وصفة معمول! | I read: semolina, butter, dates… It was a recipe for maamoul!
+> Leí: sémola, mantequilla, dátiles… ¡Era una receta de maamul! | قرأت: سميد، زبدة، تمر… كانت وصفة معمول! | I read: semolina, butter, dates… It was a recipe for maamoul!
 > Abajo decía: «Para mi amigo Manuel. Hazlos y piensa en mí. Yusuf.» | وفي الأسفل: «لصديقي مانويل. اصنعها وفكّر بي. يوسف». | At the bottom: “For my friend Manuel. Make them and think of me. Yusuf.”
 > «¡Es de mi abuelo!», dije. «¿Y dónde está Manuel ahora?» | قلت: «إنها من جدّي! وأين مانويل الآن؟» | “It's from my grandfather!” I said. “And where is Manuel now?”
 > Inés cerró la lata, muy seria. «Siéntate», me dijo. | أغلقت إينيس العلبة وهي جادّة جدًا وقالت لي: «اجلسي». | Inés closed the tin, very serious. “Sit down,” she said to me.
@@ -210,9 +210,9 @@ rule | algún وningún قبل المذكر المفرد. وبعد no نقول n
 > No hay ningún restaurante abierto: cocina tú algo. | لا يوجد أي مطعم مفتوح: اطبخ أنت شيئًا. | There's no restaurant open: you cook something.
 ? El pescado está ___: cocínalo cinco minutos más. | crudo / salado / soso | لم ينضج بعد: crudo. | Not cooked yet: crudo.
 ? ¿La miel? ___ en el té, está muy rica. | Ponla / Ponlo / La pon | miel مؤنث: ponla. | miel is feminine: ponla.
-? Para el pan ___ harina, agua y sal. | hacen falta / hace falta / hago falta | عدة أشياء: hacen falta. | Several things: hacen falta.
+? Para el pan ___ dos vasos de harina. | hacen falta / hace falta / hago falta | vasos جمع: hacen falta. | vasos is plural: hacen falta.
 ? No conozco ___ receta con dátiles. | ninguna / ningún / nadie | receta مؤنث: ninguna. | receta is feminine: ninguna.
 ? Llaman a la puerta. ¿Esperas a ___? | alguien / algo / nada | شخص عند الباب: alguien. | A person at the door: alguien.
 ? Hija, ___ a la cocina y prueba la salsa. | ven / venga / vengo | مع tú: ven. | With tú: ven.
-? Primero bate los huevos con la ___. | batidora / harina / olla | آلة الخفق: batidora. | The machine for beating: batidora.
+? Primero bate los huevos con la ___. | batidora / sartén / olla | آلة الخفق: batidora. | The machine for beating: batidora.
 ? Abuela, estoy lejos, pero pienso mucho en ___. | ti / tú / te | بعد en نقول ti. | After en we say ti.

@@ -37,9 +37,9 @@ rule | نفي الرأي: No comparto la idea de que todo sea culpa del móvil. 
 ? Estoy convencida ___ que lo lograremos. | de / en / a | convencido de que. | convencido de que.
 ? Prueba de ___ es que han repetido el curso tres veces. | ello / ella / él | العبارة: prueba de ello. | The phrase: prueba de ello.
 ? ___ que la ciudad necesita más árboles, y lo voy a demostrar. | Sostengo / Dudo / Niego | يدافع عن رأيه: sostener. | Defending a view: sostener.
-? No comparto la idea de que los jóvenes ___ perezosos. | sean / son / serán | رأي مرفوض: subjuntivo. | A rejected view: subjuntivo.
+? No comparto la idea de que los jóvenes ___ perezosos. | sean / ser / siendo | رأي مرفوض: subjuntivo. | A rejected view: subjuntivo.
 ? Lo digo por una razón muy ___: funciona. | sencilla / sencillo / sencillamente | razón مؤنث: sencilla. | razón is feminine: sencilla.
-? De ___, la propuesta me parece cara. | entrada / salida / entrar | بدايةً: de entrada. | For a start: de entrada.
+? De ___, la propuesta me parece cara. | entrada / llegada / entrar | بدايةً: de entrada. | For a start: de entrada.
 # Prever la objeción | نستبق الاعتراض | Foreseeing the objection
 rule | نستبق: Habrá quien diga que es caro. بعد quien يأتي subjuntivo. | Foresee it: Habrá quien diga que es caro. After quien comes the subjuntivo.
 rule | نسلّم ثم نردّ: Si bien es cierto que cuesta más, dura el doble. | Concede, then answer: Si bien es cierto que cuesta más, dura el doble.
@@ -143,7 +143,7 @@ rule | تصحيح: más que difícil, es largo. No es malo, sino distinto. | Adj
 - ni bueno ni malo | لا جيد ولا سيئ | neither good nor bad
 > El maamul es una especie de galleta rellena de dátiles. | المعمول نوع من الكعك المحشو بالتمر. | Maamoul is a kind of biscuit filled with dates.
 > Más que cansada, estoy preocupada. | أنا قلقة أكثر مما أنا متعبة. | I'm not so much tired as worried.
-? No es tanto una pregunta ___ una crítica. | como / que / sino | العبارة: no tanto… como. | The phrase: no tanto… como.
+? No es tanto una pregunta ___ una crítica. | como / que / de | العبارة: no tanto… como. | The phrase: no tanto… como.
 ? El laúd es una ___ de guitarra antigua. | especie / especia / especial | نوع من: una especie de. | A kind of: una especie de.
 ? Más ___ enfadado, está triste. | que / de / como | تصحيح: más que. | Adjusting: más que.
 ? No está lejos, ___ mal indicado. | sino / pero / si no | تصحيح بعد نفي: sino. | A correction after a negative: sino.

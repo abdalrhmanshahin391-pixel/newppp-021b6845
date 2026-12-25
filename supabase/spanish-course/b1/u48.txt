@@ -214,11 +214,11 @@ rule | تخيّل الموقف: من يتكلّم، ومع من، وماذا ي�
 - Vale la pena. | يستحقّ ذلك. | It's worth it.
 > Les escribo en relación con la vacante que han publicado esta semana. | أكتب إليكم بخصوص الوظيفة التي نشرتموها هذا الأسبوع. | I am writing about the vacancy you posted this week.
 > No hace falta que me lo devuelvas todo este mes. | لا داعي لأن تعيده إليّ كله هذا الشهر. | You don't have to pay me it all back this month.
-? Antes de darme el contrato, tengo dos meses de ___. | prueba / huelga / garantía | فترة التجربة: periodo de prueba. | The trial period: periodo de prueba.
+? Acabo de empezar en la empresa y tengo dos meses de ___. | prueba / huelga / garantía | فترة التجربة: periodo de prueba. | The trial period: periodo de prueba.
 ? El aparato llegó roto, así que pedí el ___ y me devolvieron el dinero. | reembolso / presupuesto / ascenso | استرداد المال: reembolso. | Money back: reembolso.
 ? No ha llovido en todo el año; la ___ es terrible. | sequía / inundación / escalera | نقص المطر: sequía. | No rain: sequía.
 ? Los trenes no salen hoy porque hay ___. | huelga / sobremesa / encuesta | العمّال متوقّفون: huelga. | The workers have stopped: huelga.
 ? No me he dado ___ de la hora: ¡son las doce! | cuenta / cargo / razón | العبارة: darse cuenta de. | The phrase: darse cuenta de.
 ? Muchas gracias, pero no ___ falta que me acompañes. | hace / es / tiene | العبارة: no hace falta. | The phrase: no hace falta.
-? El lince está en ___ de extinción y hay que protegerlo. | peligro / vertido / escasez | العبارة: en peligro de extinción. | The phrase: en peligro de extinción.
+? La ballena azul está en ___ de extinción y hay que protegerla. | peligro / vertido / escasez | العبارة: en peligro de extinción. | The phrase: en peligro de extinción.
 ? No digas que todos son así: es un ___. | estereotipo / retrato / imprevisto | فكرة عامة خاطئة: estereotipo. | A false general idea: estereotipo.

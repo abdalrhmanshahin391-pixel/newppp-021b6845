@@ -184,10 +184,10 @@ rule | se oye، se ve = يُسمع، يُرى: Desde aquí se oye el mar. | se o
 > Ahora no puedo contestar. Deja tu mensaje después de la señal. | لا أستطيع الرد الآن. اترك رسالتك بعد الإشارة. | I can't answer right now. Leave your message after the tone.
 > ¿Sí? ¿Quién es? Habla más alto, no se oye bien. | نعم؟ من معي؟ ارفع صوتك، لا يُسمع جيدًا. | Hello? Who is it? Speak up, I can't hear you well.
 ? El teléfono ___, pero nadie contestó. | sonó / colgó / borró | رنّ: sonó. | It rang: sonó.
-? Si no contesto, ___ un mensaje. | deja / dejas / dejar | أمر مع tú: deja. | A command with tú: deja.
+? Si no contesto, ___ un mensaje. | deja / dejado / dejar | أمر مع tú: deja. | A command with tú: deja.
 ? Desde mi habitación ___ el mar. | se oye / se oyen / me oye | el mar مفرد: se oye. | el mar is singular: se oye.
 ? Llamé tres veces, pero nadie me ___. | contestó / contestaron / contesté | nadie مفرد: contestó. | nadie is singular: contestó.
-? Espera, no ___: quiero hablar contigo. | cuelgues / cuelga / cuelgo | نهي من colgar: no cuelgues. | “Don't” with colgar: no cuelgues.
+? Por favor, no ___: quiero hablar contigo. | cuelgues / cuelga / cuelgo | نهي من colgar: no cuelgues. | “Don't” with colgar: no cuelgues.
 
 @lesson Q1 | Repaso: unidad 29 | مراجعة الوحدة 29 | Review: unit 29
 intro | مراجعة الأجهزة والإنترنت، وse habla، وestaba hablando، وmientras. | Review of devices and the Internet, se habla, estaba hablando, and mientras.
@@ -208,5 +208,5 @@ rule | estaba + gerundio للخلفية، ثم الحدث: Estaba leyendo cuando
 ? ___ esperaba el tren, leí tu mensaje. | Mientras / Durante / Desde | بعده فعل: mientras. | A verb follows: mientras.
 ? ¿Has probado ___ cargar la batería? | a / de / por | probar a + مصدر. | probar a + infinitive.
 ? El móvil está ___: no hay luz en la pantalla. | apagado / encendido / grabado | بلا ضوء: apagado. | No light: apagado.
-? ¿Se ___ hacer fotos en el museo? – No, está prohibido. | puede / pueden / puedes | السؤال عن المسموح: ¿Se puede? | Asking what is allowed: ¿Se puede?
+? ¿Se ___ entrar con comida en el museo? – No, está prohibido. | puede / pueden / puedes | السؤال عن المسموح: ¿Se puede? | Asking what is allowed: ¿Se puede?
 ? Te mandé un ___ de voz. ¿Lo has oído? | mensaje / usuario / teclado | رسالة صوتية: mensaje de voz. | A voice message: mensaje de voz.

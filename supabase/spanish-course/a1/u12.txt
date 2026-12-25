@@ -184,7 +184,7 @@ rule | اسأل نفسك: ما هو؟ ser. أين هو أو كيف حاله ال
 > Amán es la capital de Jordania y está cerca de Zarqa. | عمّان عاصمة الأردن وهي قريبة من الزرقاء. | Amman is the capital of Jordan and it's near Zarqa.
 ? Málaga ___ una ciudad y está en el sur. | es / está / hay | ما هي؟ مدينة: ser. | What is it? A city: ser.
 ? Para mí, las películas largas ___ aburridas. | son / están / es | الأفلام مملّة: ser aburrido. | The films are boring: ser aburrido.
-? Leo no tiene juguetes y ___ aburrido. | está / es / hay | يشعر بالملل الآن: estar aburrido. | He's bored now: estar aburrido.
+? Leo no tiene juguetes y hoy ___ aburrido. | está / es / hay | يشعر بالملل الآن: estar aburrido. | He's bored now: estar aburrido.
 ? – ¿Cómo ___ tu padre? – Mejor, gracias. | está / es / son | نسأل عن حاله: está. | We ask how he is: está.
 ? – ¿Cómo ___ tu casa? – Grande y bonita. | es / está / hay | نسأل عن صفاته: es. | We ask what it is like: es.
 ? Mis platos son blancos, pero ahora ___ sucios. | están / son / es | حالة الآن: están sucios. | How they are now: están sucios.
@@ -244,7 +244,7 @@ rule | ser = ما هو. estar = أين هو وكيف حاله الآن. | ser = 
 ? Mis hermanas ___ acuestan a las diez. | se / nos / os | مع ellas: se. | With ellas: se.
 ? Yo me ___ muy rápido por la mañana. | visto / viste / visten | مع yo: me visto. | With yo: me visto.
 ? No quiero ___ tarde mañana. | levantarme / me levantar / levantarse | مع yo: levantarme. | With yo: levantarme.
-? Mi primo ___ muy alto y muy simpático. | es / está / hay | الصفات الدائمة مع ser. | Lasting qualities take ser.
+? Mi padre ___ alto y muy inteligente. | es / está / hay | الصفات الدائمة مع ser. | Lasting qualities take ser.
 ? Las llaves ___ en la mesa. | están / son / hay | المكان مع estar. | A place takes estar.
 ? El suelo está sucio: ¿dónde está la ___? | escoba / basura / colada | للكنس نحتاج المكنسة. | To sweep we need the broom.
 ? Vamos a comer: ¿puedes poner la ___? | mesa / cama / basura | قبل الأكل: poner la mesa. | Before a meal: poner la mesa.

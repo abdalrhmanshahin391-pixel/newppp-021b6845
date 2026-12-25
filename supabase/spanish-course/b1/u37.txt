@@ -99,7 +99,7 @@ rule | خبر مؤكد: es verdad، cierto، evidente، seguro، está claro + q
 rule | عند النفي subjuntivo: No es verdad que el pan sea malo. | When you deny it, the subjunctive: No es verdad que el pan sea malo.
 - Es verdad que trabajo mucho. | صحيح أنني أعمل كثيرًا. | It's true that I work a lot.
 - Está claro que te gusta. | واضح أنه يعجبك. | It's clear that you like it.
-- Es evidente que está cansada. | من البديهي أنها متعبة. | It's obvious that she's tired.
+- Es evidente que está cansada. | من الجليّ أنها متعبة. | It's obvious that she's tired.
 - No es cierto que sea caro. | ليس صحيحًا أنه غالٍ. | It isn't true that it's expensive.
 > Es cierto que las legumbres son baratas y muy sanas. | صحيح أن البقوليات رخيصة وصحية جدًا. | It's true that pulses are cheap and very healthy.
 > No es verdad que todos necesitemos dormir lo mismo. | ليس صحيحًا أننا جميعًا نحتاج إلى القدر نفسه من النوم. | It isn't true that we all need the same amount of sleep.

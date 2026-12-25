@@ -123,7 +123,7 @@ sum | الأكثر في مجموعة: la casa más bonita del barrio، el mejor.
 # La más bonita de la ciudad | الأجمل في المدينة | The prettiest in town
 rule | el أو la أو los أو las + اسم + más + صفة + de: la calle más larga de la ciudad. | el, la, los or las + noun + más + adjective + de: la calle más larga de la ciudad.
 rule | «في» هنا نقولها de وليس en: el barrio más antiguo de Cádiz. | “In” is de here, not en: el barrio más antiguo de Cádiz.
-rule | الشاذة بلا más وتأتي قبل الاسم: el mejor café، la peor habitación. | The irregular ones take no más and go before the noun: el mejor café, la peor habitación.
+rule | mejor وpeor بلا más وتأتيان قبل الاسم: el mejor café، la peor habitación. | mejor and peor take no más and go before the noun: el mejor café, la peor habitación.
 - el barrio más bonito | أجمل حي | the prettiest neighbourhood
 - la calle más tranquila | أهدأ شارع | the quietest street
 - los pisos más baratos | أرخص الشقق | the cheapest flats
@@ -177,7 +177,7 @@ rule | اقرأ وابحث عن المقارنات: más … que وla más … d
 ? Nadia paga ___ euros al mes. | 300 / 500 / 700 | Cuesta 300 euros al mes. | Cuesta 300 euros al mes.
 ? En el lugar de la estrella había ___. | un banco viejo / un museo / una tienda | Solo había un banco viejo y el mar. | Solo había un banco viejo y el mar.
 # El primero, los otros | الأول والآخرون | The first one, the others
-rule | لا نكرّر الاسم: la habitación primera ← la primera. las habitaciones del centro ← las del centro. | We don't repeat the noun: la primera habitación → la primera. las habitaciones del centro → las del centro.
+rule | لا نكرّر الاسم: la primera habitación ← la primera. las habitaciones del centro ← las del centro. | We don't repeat the noun: la primera habitación → la primera. las habitaciones del centro → las del centro.
 rule | نقول نعم أو لا في الكلام المنقول: Dice que sí. Dice que no. | To report a yes or a no: Dice que sí. Dice que no.
 - la primera | الأولى | the first one
 - las otras | الأخريات | the others

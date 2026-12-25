@@ -176,7 +176,7 @@ rule | اقرأ وابحث عن tan … que وtanto que وpor مع السعر. |
 # Comprar en una subasta | الشراء في مزاد | Buying at an auction
 rule | السعر مع الأفعال: comprar algo por، vender algo por، pagar algo. | Prices with verbs: comprar algo por, vender algo por, pagar algo.
 rule | نقول إن السعر معقول أو لا: Vale la pena. No vale tanto. | Say whether it's worth it: Vale la pena. No vale tanto.
-rule | casi + indefinido = كاد: Casi lo rompió. | casi + indefinido = nearly did it: Casi lo rompió.
+rule | casi = كاد، مع indefinido أو presente: Casi lo rompió. Casi me quedo sin dinero. | casi = nearly did it, with indefinido or presente: Casi lo rompió. Casi me quedo sin dinero.
 - ¿Quién da más? | من يزيد؟ | Any more bids?
 - Vale la pena. | يستحقّ ذلك. | It's worth it.
 - uno por uno | واحدًا واحدًا | one by one

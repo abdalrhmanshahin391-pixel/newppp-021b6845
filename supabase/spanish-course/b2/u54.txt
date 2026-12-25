@@ -7,7 +7,7 @@ la hipótesis | الفرضية | hypothesis | De momento es solo una hipótesis.
 el microscopio | المجهر | microscope | Mira esta gota por el microscopio. | انظر إلى هذه القطرة بالمجهر. | Look at this drop through the microscope. | 🔬
 la fórmula | الصيغة، المعادلة | formula | Escribió la fórmula en la pizarra. | كتبت الصيغة على اللوح. | She wrote the formula on the board. | 📐
 el hallazgo | الاكتشاف، ما عُثر عليه | finding, discovery | El hallazgo sorprendió a todo el equipo. | فاجأ الاكتشاف الفريق كله. | The finding surprised the whole team. | 💎
-la probeta | أنبوب الاختبار | test tube | Se le cayó la probeta al suelo. | وقع منه أنبوب الاختبار على الأرض. | He dropped the test tube on the floor. | 🧫
+la probeta | المخبار المدرّج (لقياس السوائل) | measuring cylinder | Se le cayó la probeta al suelo. | وقع منه المخبار المدرّج على الأرض. | He dropped the measuring cylinder on the floor. | 🧫
 el investigador | الباحث | researcher | Es un investigador muy conocido en su campo. | هو باحث معروف جدًا في مجاله. | He is a very well-known researcher in his field. | 🧑‍🔬
 medir | يقيس | to measure | Vamos a medir la temperatura del agua. | سنقيس حرارة الماء. | We're going to measure the water temperature. | 📏
 observar | يراقب، يلاحظ | to observe | Le encanta observar los insectos. | يحب مراقبة الحشرات. | He loves observing insects. | 👀
@@ -60,7 +60,7 @@ rule | تغيّران معًا: a medida que + indicativo: A medida que sube، s
 
 @words W2 | الكون والاكتشافات | The universe and discoveries
 el universo | الكون | the universe | ¿Tiene fin el universo? | هل للكون نهاية؟ | Does the universe have an end? | 🌌
-la galaxia | المجرّة | galaxy | Vivimos en una galaxia con millones de estrellas. | نعيش في مجرّة فيها ملايين النجوم. | We live in a galaxy with millions of stars. | 🌠
+la galaxia | المجرّة | galaxy | Vivimos en una galaxia con miles de millones de estrellas. | نعيش في مجرّة فيها مليارات النجوم. | We live in a galaxy with billions of stars. | 🌠
 el telescopio | التلسكوب | telescope | Desde la azotea miramos con el telescopio. | ننظر بالتلسكوب من السطح. | We look through the telescope from the roof. | 🔭
 la órbita | المدار | orbit | El satélite ya está en órbita. | القمر الصناعي في المدار الآن. | The satellite is now in orbit. | 🛰️
 la gravedad | الجاذبية | gravity | La gravedad nos mantiene en el suelo. | تبقينا الجاذبية على الأرض. | Gravity keeps us on the ground. | 🍎
@@ -122,7 +122,7 @@ sum | Al salir… Nada más llegar… Tras haber leído… Lo premiaron por habe
 # ¿Cuándo? | متى؟ | When?
 rule | في اللحظة نفسها: al + مصدر: Al abrir la caja، lo entendió todo. | At the same moment: al + infinitive: Al abrir la caja, lo entendió todo.
 rule | حالما: nada más + مصدر: Nada más llegar، me llamó. | As soon as: nada más + infinitive: Nada más llegar, me llamó.
-rule | بعد: tras أو después de + (haber) + participio: Tras haber leído el informe، firmó. | After: tras or después de + (haber) + participio: Tras haber leído el informe, firmó.
+rule | بعد: tras أو después de + haber + participio: Tras haber leído el informe، firmó. | After: tras or después de + haber + participio: Tras haber leído el informe, firmó.
 - al anochecer | عند حلول الليل | at nightfall
 - nada más salir | حالما خرج | as soon as he left
 - tras haber cenado | بعد أن تعشّى | after having dinner
@@ -202,7 +202,7 @@ rule | tras haber، por haber + participio: حدث أسبق. | tras haber, por h
 > Dieron con la clave a base de prueba y error. | عثروا على الحل بالتجربة والخطأ. | They hit on the answer through trial and error.
 > Al poner a prueba la teoría, encontraron un fallo. | عند اختبار النظرية وجدوا خللًا. | On putting the theory to the test, they found a flaw.
 ? Se pasa el día ___ preguntas. | haciendo / hacer / hecho | pasarse + وقت + gerundio. | pasarse + time + gerundio.
-? La multaron ___ haber tirado basura en el parque. | por / para / tras de | السبب: por haber + participio. | The reason: por haber + participio.
+? La multaron ___ haber tirado basura en el parque. | por / para / hasta | السبب: por haber + participio. | The reason: por haber + participio.
 ? Al ___ el resultado, todos aplaudieron. | ver / viendo / visto | al + مصدر. | al + infinitive.
 ? Busco un libro ___ el sistema solar. | que explique / explicando / explicado | نصف اسمًا: que + فعل. | Describing a noun: que + verb.
 ? Antes del experimento, formula una ___: ¿qué crees que pasará? | hipótesis / probeta / órbita | توقّع قبل التجربة: hipótesis. | A prediction before testing: hipótesis.

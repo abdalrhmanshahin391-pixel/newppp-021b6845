@@ -26,7 +26,7 @@ sum | السؤال: ¿Qué tiempo hace? والجواب: Hace calor، hace frío�
 # Hace sol, llueve | مشمس، ممطر | It's sunny, it's raining
 rule | مع كلمات الطقس نقول hace: hace sol، hace frío، hace viento. | With weather words we say hace: hace sol, hace frío, hace viento.
 rule | المطر والثلج فعلان: llueve (تمطر)، nieva (تثلج). | Rain and snow are verbs: llueve (it rains), nieva (it snows).
-rule | للشدة نقول mucho، لا muy: Hace mucho frío. | For “very” we say mucho, not muy: Hace mucho frío.
+rule | مع أسماء مثل frío وcalor نقول mucho، لا muy: Hace mucho frío. | With nouns like frío and calor, “very” is mucho, not muy: Hace mucho frío.
 - Hace calor. | الجو حارّ. | It's hot.
 - Hace buen tiempo. | الطقس جميل. | The weather is nice.
 - Hace mal tiempo. | الطقس سيئ. | The weather is bad.
@@ -75,7 +75,7 @@ llevar | يرتدي (وأيضًا: يحمل) | to wear, to carry | No quiero lle
 * Omar {lleva} una camisa azul. | عمر يرتدي قميصًا أزرق. | Omar is wearing a blue shirt.
 * Quiero comprar unos {zapatos} negros. | أريد أن أشتري حذاء أسود. | I want to buy some black shoes.
 * Tus {botas} están sucias. | جزمتك وسخة. | Your boots are dirty.
-* Este {pantalón} es demasiado corto. | هذا البنطال قصير جدًا. | These trousers are too short.
+* Este {pantalón} es demasiado corto. | هذا البنطال قصير أكثر من اللازم. | These trousers are too short.
 * Ponte el {jersey}: hace frío. | البس الكنزة: الجو بارد. | Put your jumper on: it's cold.
 * Las {camisetas} de algodón son cómodas. | التيشيرتات القطنية مريحة. | Cotton T-shirts are comfortable.
 
@@ -84,8 +84,8 @@ intro | الصفة الإسبانية مثل العربية: تأتي بعد ا�
 sum | una camisa blanca، unos zapatos negros. وقبل الاسم: un buen libro، una gran ciudad. | una camisa blanca, unos zapatos negros. Before the noun: un buen libro, una gran ciudad.
 # Rojo, roja, rojos, rojas | المذكر والمؤنث والجمع | Gender and number
 rule | الصفة بـ o لها أربعة أشكال: rojo، roja، rojos، rojas. | Adjectives in -o have four forms: rojo, roja, rojos, rojas.
-rule | الصفة بـ e أو حرف ساكن لها شكلان: verde، verdes. azul، azules. | Those in -e or a consonant have two: verde, verdes. azul, azules.
-rule | ألوان من أسماء أشياء لا تتغيّر كثيرًا: rosa، naranja: una falda rosa. | Colours that are names of things have one form for both genders: una falda rosa.
+rule | الصفة بـ e أو حرف ساكن لها عادة شكلان: verde، verdes. azul، azules. لكن: español، española. | Those in -e or a consonant usually have two: verde, verdes. azul, azules. But: español, española.
+rule | ألوان من أسماء أشياء مثل rosa وnaranja لها شكل واحد للمذكر والمؤنث: una falda rosa. | Colours that are names of things have one form for both genders: una falda rosa.
 - una camisa roja | قميص أحمر | a red shirt
 - unos zapatos negros | حذاء أسود | black shoes
 - una falda verde | تنورة خضراء | a green skirt
@@ -94,14 +94,14 @@ rule | ألوان من أسماء أشياء لا تتغيّر كثيرًا: ros
 > Llevo una chaqueta negra y unas botas marrones. | أرتدي سترة سوداء وجزمة بنية. | I'm wearing a black jacket and brown boots.
 > Mis camisetas favoritas son blancas. | تيشيرتاتي المفضّلة بيضاء. | My favourite T-shirts are white.
 ? Busco una falda ___. | negra / negro / negros | falda مؤنث: negra. | falda is feminine: negra.
-? Los zapatos son ___. | marrones / marrón / blancas | جمع بعد حرف ساكن: marrones. | Plural after a consonant: marrones.
+? Los zapatos son ___. | grises / gris / blancas | جمع بعد حرف ساكن: grises. | Plural after a consonant: grises.
 ? Tengo dos camisas ___. | azules / azul / rojos | azul في الجمع: azules. | azul in the plural: azules.
 ? El abrigo es ___. | verde / verdes / rojas | صفة بـ e لها شكل واحد للمفرد: verde. | An -e adjective has one singular form: verde.
 ? Las botas son ___. | rojas / rojos / roja | botas مؤنث جمع: rojas. | botas is feminine plural: rojas.
 ? Este pantalón es muy ___. | largo / larga / largos | pantalón مذكر مفرد: largo. | pantalón is masculine singular: largo.
 # Una camisa blanca | الصفة بعد الاسم | After the noun
 rule | الصفة عادة بعد الاسم: un coche rojo، una ciudad antigua. | The adjective usually comes after the noun: un coche rojo, una ciudad antigua.
-rule | اللون والجنسية والشكل دائمًا بعده: la comida española، una mesa redonda. | Colour, nationality and shape always come after: la comida española, una mesa redonda.
+rule | اللون والجنسية والشكل بعده: la comida española، una mesa redonda. | Colour, nationality and shape come after: la comida española, una mesa redonda.
 rule | الأعداد وmucho وotro قبله: dos camisas، otra falda. | Numbers, mucho and otro come before: dos camisas, otra falda.
 - un vestido largo | فستان طويل | a long dress
 - la ropa barata | الملابس الرخيصة | cheap clothes

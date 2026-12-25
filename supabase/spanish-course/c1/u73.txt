@@ -60,7 +60,7 @@ rule | للحكم الأخير: a fin de cuentas، puestos a elegir. | For the f
 
 @words W2 | الإنسان المعزَّز | The enhanced human
 la prótesis | الطرف الاصطناعي | prosthesis | La prótesis le permite volver a correr. | الطرف الاصطناعي يسمح له بالركض من جديد. | The prosthesis lets him run again. | 🦿
-el implante | الزرعة (الطبية) | implant | Con el implante oye incluso los susurros. | مع الزرعة يسمع حتى الهمس. | With the implant she hears even whispers. | 🦻
+el implante | الزرعة (الطبية) | implant | Con el implante oye incluso los susurros. | مع الزرعة يسمع حتى الهمس. | With the implant he hears even whispers. | 🦻
 el marcapasos | منظّم ضربات القلب | pacemaker | Mi abuelo lleva un marcapasos. | يحمل جدي منظّمًا لضربات القلب. | My grandfather has a pacemaker. | 💓
 el exoesqueleto | الهيكل الخارجي الآلي | exoskeleton | El exoesqueleto ayuda a levantar peso. | يساعد الهيكل الخارجي على رفع الأثقال. | The exoskeleton helps with lifting weights. | 🦾
 la longevidad | طول العمر | longevity | La longevidad no garantiza la felicidad. | طول العمر لا يضمن السعادة. | Longevity does not guarantee happiness. | 🐢
@@ -90,7 +90,7 @@ rule | لشخص أمامك صيغة الأمر أصح: Sentaos، لا Sentaros. 
 - ¡A callar! | اسكتوا! | Be quiet!
 - Nada de móviles. | لا هواتف! | No phones.
 - Se ruega guardar silencio. | يُرجى التزام الصمت. | Please keep quiet.
-> No abrir la aplicación durante la copia de seguridad. | لا تُفتح التطبيق أثناء النسخ الاحتياطي. | Do not open the app during the backup.
+> No abrir la aplicación durante la copia de seguridad. | يُمنع فتح التطبيق أثناء النسخ الاحتياطي. | Do not open the app during the backup.
 > Venga, se acabó el juego: ¡a estudiar! | هيا، انتهى اللعب: إلى الدراسة! | Come on, playtime is over: go and study!
 ? Cartel en un museo: «No ___ las obras». | tocar / tocando / tocado | تعليمات عامة: مصدر. | A public notice: infinitive.
 ? Son las once, niños: ¡___ dormir! | a / de / por | الحث على الحركة: ¡A dormir! | Getting people moving: ¡A dormir!

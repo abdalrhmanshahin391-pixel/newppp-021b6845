@@ -109,7 +109,7 @@ rule | نحن نقول اليوم presente de subjuntivo: Quien cause daños… 
 - si procediere | إن كان ذلك واجبًا | should it be applicable
 - quien incumpliere | من يخالف | whoever fails to comply
 > Donde fueres, haz lo que vieres. | حيثما ذهبت فافعل ما ترى الناس يفعلون. | When in Rome, do as the Romans do.
-> El que infringiere esta norma será sancionado. | من يخالف هذه القاعدة يُعاقب. | Anyone who breaks this rule shall be fined.
+> El que infringiere esta norma será sancionado. | من يخالف هذه القاعدة يُعاقب. | Anyone who breaks this rule shall be penalised.
 ? «Quien causare daños» equivale hoy a «quien ___ daños». | cause / causó / causaba | presente de subjuntivo بدل الصيغة القديمة. | Today: the present subjunctive.
 ? Artículo 7: «Si ___ testigos, serán escuchados». | hubiere / hubiese habido / haber | نص قانوني عن حالة محتملة: hubiere. | A legal text, a possible case: hubiere.
 ? El refrán dice: «Donde fueres, haz lo que ___». | vieres / veías / verás | مثل قديم: fueres، vieres. | An old proverb: fueres, vieres.

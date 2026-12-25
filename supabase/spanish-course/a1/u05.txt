@@ -78,7 +78,7 @@ terminar | ينتهي، يُنهي | to finish | Necesito terminar el trabajo ho
 * {Busco} mis gafas. | أبحث عن نظارتي. | I'm looking for my glasses.
 
 @lesson G1 | Los verbos en -ar | أفعال تنتهي بـ -ar | -ar verbs in the present
-intro | أغلب الأفعال الإسبانية تنتهي بـ -ar. نحذف -ar ونضع نهاية جديدة لكل شخص، والقاعدة واحدة للجميع. | Most Spanish verbs end in -ar. Take off -ar and add a new ending for each person. One rule for all of them.
+intro | أغلب الأفعال الإسبانية تنتهي بـ -ar. نحذف -ar ونضع نهاية جديدة لكل شخص، والقاعدة واحدة لأغلبها. | Most Spanish verbs end in -ar. Take off -ar and add a new ending for each person. One rule for nearly all of them.
 sum | النهايات: -o، -as، -a، -amos، -áis، -an. | The endings: -o, -as, -a, -amos, -áis, -an.
 # hablo, hablas, habla | المفرد | One person
 rule | نحذف -ar ونضيف النهاية: hablar ← hablo، hablas، habla. | Take off -ar and add the ending: hablar → hablo, hablas, habla.
@@ -146,7 +146,7 @@ rule | no و nada معًا صحيح بالإسبانية، ليس مثل الإ�
 ? No tengo ___ en la mochila. | nada / no / sin | no … nada: لا شيء. | no … nada: nothing.
 ? ¿Qué buscas? – ___ busco nada. | No / Sí / Nada | قبل الفعل نضع no. | Put no before the verb.
 ? En la mesa no ___ nada. | hay / es / son | «لا يوجد شيء» = no hay nada. | “There is nothing” = no hay nada.
-? La mochila no tiene libros y no tiene papel: no tiene ___. | nada / también / mucho | الحقيبة فارغة: nada. | The bag is empty: nada.
+? La mochila no tiene libros y no tiene papel: no tiene ___. | nada / también / no | الحقيبة فارغة: nada. | The bag is empty: nada.
 ? ¿Algo más? – No, gracias, nada ___. | más / no / muy | لا شيء آخر = nada más. | Nothing else = nada más.
 # Es médico, no profesor | المهنة بلا أداة | Jobs with no article
 rule | بعد ser لا نضع أداة قبل المهنة: Omar es profesor. | After ser there's no article before a job: Omar es profesor.

@@ -51,7 +51,7 @@ rule | dentro de = بعد مدة من الآن: Dentro de un año viviré en Qui
 > Sueño con escribir un libro algún día. | أحلم أن أكتب كتابًا يومًا ما. | I dream of writing a book some day.
 ? Mi sueño ___ abrir una escuela de música. | es / está / hay | الحلم هو: es. | My dream is: es.
 ? Me ___ trabajar en un hospital. | gustaría / gustarías / gustaríamos | مع مصدر واحد: me gustaría. | With one infinitive: me gustaría.
-? ___ de dos años seré ingeniera. | Dentro / Desde / Después | بعد سنتين من الآن: dentro de. | Two years from now: dentro de.
+? ___ de dos años seré ingeniera. | Dentro / Desde / Detrás | بعد سنتين من الآن: dentro de. | Two years from now: dentro de.
 ? Sueño ___ viajar por toda América. | con / de / a | soñar con + مصدر. | soñar con + infinitive.
 ? Espero ___ el examen de junio. | aprobar / apruebo / aprobado | esperar + مصدر. | esperar + infinitive.
 ? ¡Hablaré español como tú ___ día! | algún / alguno / ninguno | قبل اسم مذكر مفرد: algún. | Before a masculine singular noun: algún.
@@ -147,7 +147,7 @@ rule | مع المصدر والـ gerundio المكانان صحيحان: Voy a 
 ? Es el cumpleaños de Ana. Voy a ___ ahora. | llamarla / la llamar / llámala | voy a + مصدر + la. | voy a + infinitive + la.
 ? ¿Ese libro? Estoy ___ ahora mismo. | leyéndolo / lo leyendo / leerlo | gerundio + lo في كلمة واحدة. | Gerund + lo in one word.
 ? ¿Tus gafas? No ___ encuentro. | las / los / la | gafas مؤنث جمع: las. | gafas is feminine plural: las.
-? Hijo, ven a la mesa y ___ aquí. | siéntate / te sientas / sentarte | أمر مع فعل انعكاسي: siéntate. | A command with a reflexive verb: siéntate.
+? Hijo, ven a la mesa y ___ aquí. | siéntate / se sienta / sentarte | أمر مع فعل انعكاسي: siéntate. | A command with a reflexive verb: siéntate.
 
 @lesson Q1 | Repaso: unidad 32 | مراجعة الوحدة 32 | Review: unit 32
 intro | مراجعة سريعة لكلمات الوحدة، وصيغ الماضي، والضمائر، قبل الاختبار النهائي. | A quick review of the unit's words, the past tenses and the pronouns before the final test.
@@ -187,8 +187,8 @@ rule | تذكّر: بعد si المضارع، والأقدم في الماضي �
 ? Estudio español ___ dos años. | desde hace / desde / en | مستمر حتى الآن + مدة: desde hace. | Still going on + a length of time: desde hace.
 ? La chica ___ vive arriba es enfermera. | que / quien / donde | للأشخاص والأشياء: que. | For people and things: que.
 ? Si ___ tiempo, iremos al museo. | tenemos / tendremos / tener | بعد si: المضارع. | After si: the present.
-? Omar, no ___ la puerta, hace frío. | abras / abre / abro | النهي من abrir: no abras. | “Don't” with abrir: no abras.
-? Trabajo mucho ___ pagar mis estudios. | para / por / de | الهدف + مصدر: para. | A goal + infinitive: para.
+? Omar, por favor, no ___ la puerta: hace frío. | abras / abre / abro | النهي من abrir: no abras. | “Don't” with abrir: no abras.
+? Necesito dinero ___ pagar mis estudios. | para / por / de | الهدف + مصدر: para. | A goal + infinitive: para.
 ? Cuando llegamos, el museo ya ___. | había cerrado / cierra / cerrará | أُغلق قبل وصولنا: había cerrado. | It closed before we arrived: había cerrado.
 # Vida cotidiana | الحياة اليومية | Everyday life
 rule | تخيّل الموقف: أين أنت؟ هل تخاطب صديقًا (tú) أم شخصًا لا تعرفه (usted)؟ | Picture the situation: where are you? Are you talking to a friend (tú) or to someone you don't know (usted)?

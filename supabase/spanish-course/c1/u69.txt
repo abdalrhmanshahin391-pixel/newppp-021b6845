@@ -13,7 +13,7 @@ replicar | يعيد التجربة بالنتيجة نفسها | to replicate | 
 cotejar | يقارن للتحقق | to compare, to check against | Hay que cotejar la copia con el original. | يجب مقارنة النسخة بالأصل. | The copy must be checked against the original. | 📑
 fehaciente | قاطع، يُعتدّ به (دليل) | conclusive, irrefutable | No existe ninguna prueba fehaciente. | لا يوجد أي دليل قاطع. | There's no conclusive proof. | 🔏
 sesgado | منحاز | biased | Un cuestionario sesgado da resultados inútiles. | استبيان منحاز يعطي نتائج بلا فائدة. | A biased questionnaire gives useless results. | 🎭
-* Los análisis {corroboraron} lo que sospechábamos. | أكدت التحاليل ما كنا نشك فيه. | The tests corroborated what we suspected.
+* Los análisis {corroboraron} lo que sospechábamos. | أكدت التحاليل ما كنا نتوقعه. | The tests corroborated what we suspected.
 * {Cotejé} las dos listas y faltaba un nombre. | قارنت القائمتين فوجدت اسمًا ناقصًا. | I compared the two lists and one name was missing.
 * La pregunta está {sesgada}: ya sugiere la respuesta. | السؤال منحاز: يوحي بالجواب. | The question is biased: it already suggests the answer.
 * Controlamos todas las {variables}, salvo la temperatura. | ضبطنا كل المتغيّرات ما عدا الحرارة. | We controlled every variable except temperature.
@@ -111,7 +111,7 @@ rule | podría haber + participio = احتمال: Podría haber sido peor. | pod
 ? Puede que ___ una explicación más sencilla. | haya / hay / habrá | puede que + subjuntivo. | puede que + subjunctive.
 ? A lo mejor mañana ___ los resultados. | llegan / lleguen / llegaran | a lo mejor + indicativo. | a lo mejor + indicative.
 ? No te enfades: igual no ___ el mensaje. | ha visto / haya visto / viera | igual = ربما، مع indicativo. | igual = maybe, with the indicative.
-? ¡Qué suerte! ___ haber sido mucho peor. | Podría / Puede que / Debe | احتمال لم يقع: podría haber sido. | Something that didn't happen: podría haber sido.
+? ¡Qué suerte! ___ haber sido mucho peor. | Podría / Puede que / Habría | احتمال لم يقع: podría haber sido. | Something that didn't happen: podría haber sido.
 ? A lo ___ nos hemos precipitado. | mejor / igual / mismo | العبارة: a lo mejor. | The phrase: a lo mejor.
 ? Puede ser que el termómetro no ___ bien. | funcione / funciona / funcionará | puede ser que + subjuntivo. | puede ser que + subjunctive.
 
@@ -184,7 +184,7 @@ rule | por no + infinitivo = كي لا: Me río por no llorar. | por no + infini
 ? Le dije que sí por no ___. | discutir / discuto / discutiendo | por no + infinitivo. | por no + infinitive.
 ? Se enteró ___ ciudad en un solo día. | media / medio / mitad | ciudad مؤنث، بلا أداة: media ciudad. | ciudad is feminine and there's no article: media ciudad.
 ? Las placas de ayer sirven; ___ de hoy, no. | las / los / ellas | الأداة تغني عن الاسم: las de hoy. | The article replaces the noun: las de hoy.
-? «Mismo resultado» es la forma abreviada de «He obtenido ___ mismo resultado». | el / lo / un | resultado مذكر: el mismo resultado. | resultado is masculine: el mismo resultado.
+? «Mismo resultado» es la forma abreviada de «He obtenido ___ mismo resultado». | el / lo / al | resultado مذكر: el mismo resultado. | resultado is masculine: el mismo resultado.
 ? Estaba tan nerviosa que ___ dormí dos horas. | apenas / tampoco / jamás | بالكاد ساعتين: apenas. | Barely two hours: apenas.
 
 @lesson Q1 | Repaso: unidad 69 | مراجعة الوحدة 69 | Review: unit 69

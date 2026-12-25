@@ -134,12 +134,12 @@ rule | verde وazul لا يتغيّران إلا في الجمع: verdes، azule
 @lesson G2 | Hay | يوجد: hay | There is, there are: hay
 intro | كلمة واحدة تكفي لنقول ماذا يوجد في مكان: hay. لا تتغيّر أبدًا، لا مع المفرد ولا مع الجمع. | One word is enough to say what there is in a place: hay. It never changes, one thing or many.
 sum | hay = يوجد: Hay una mesa. Hay dos sillas. No hay luz. | hay = there is, there are: Hay una mesa. Hay dos sillas. No hay luz.
-# Hay una mesa | يوجد طاولة | There is a table
+# Hay una mesa | توجد طاولة | There is a table
 rule | hay للمفرد وللجمع: Hay un libro. Hay tres libros. | hay works for one or many: Hay un libro. Hay tres libros.
 rule | بعد hay نضع un أو una أو رقمًا، ولا نضع el أو la: Hay una silla. | After hay use un, una or a number, never el or la: Hay una silla.
 rule | حرف h لا يُلفظ: hay تُلفظ «آي». | The h is silent: hay sounds like “eye”.
 - Hay un gato en la casa. | يوجد قط في البيت. | There's a cat in the house.
-- Hay cinco mesas. | يوجد خمس طاولات. | There are five tables.
+- Hay cinco mesas. | توجد خمس طاولات. | There are five tables.
 - Hay libros en la mochila. | توجد كتب في الحقيبة. | There are books in the backpack.
 - ¿Qué hay en la mesa? | ماذا يوجد على الطاولة؟ | What is on the table?
 > En mi clase hay veinte estudiantes. | في صفي عشرون طالبًا. | There are twenty students in my class.
@@ -147,7 +147,7 @@ rule | حرف h لا يُلفظ: hay تُلفظ «آي». | The h is silent: hay
 ? En la mesa ___ un cuaderno. | hay / es / son | «يوجد» = hay. | “There is” = hay.
 ? En la clase ___ quince sillas. | hay / son / tiene | مع الجمع أيضًا: hay. | With plurals too: hay.
 ? Hay ___ mochila en la silla. | una / la / el | بعد hay: una. | After hay: una.
-? ¿Qué ___ en tu mochila? – Un libro y un lápiz. | hay / es / tienes | ماذا يوجد؟ = ¿Qué hay? | What is there? = ¿Qué hay?
+? ¿Qué ___ en tu mochila? – Un libro y un lápiz. | hay / es / son | ماذا يوجد؟ = ¿Qué hay? | What is there? = ¿Qué hay?
 ? Hay ___ perro en la calle. | un / el / una | بعد hay ومع المذكر: un. | After hay, masculine: un.
 ? Hay dos ___ en la clase. | ventanas / ventana / la ventana | بعد رقم 2 نضع الجمع: ventanas. | After two use the plural: ventanas.
 # No hay… | لا يوجد… | There isn't…
@@ -162,7 +162,7 @@ rule | نسأل عن العدد: ¿Cuántos libros hay? وللمؤنث: ¿Cuánt
 ? En la clase ___ reloj. | no hay / hay no / no es | no قبل hay: no hay. | no goes before hay: no hay.
 ? ¿Cuántas ___ hay? – Hay seis. | sillas / libros / lápices | Cuántas للمؤنث: sillas. | Cuántas is feminine: sillas.
 ? ¿___ bolígrafos hay? | Cuántos / Cuántas / Cuál | bolígrafos مذكر: cuántos. | bolígrafos is masculine: cuántos.
-? Gracias, Omar. – No hay ___. | problema / problemas de / el problema | العبارة: No hay problema. | The phrase: No hay problema.
+? ¡Perdón, Omar! – No hay ___. | problema / problemas de / el problema | العبارة: No hay problema. | The phrase: No hay problema.
 ? ¿Hay un diccionario aquí? – No, no ___. | hay / es / tiene | الجواب أيضًا بـ hay. | The answer uses hay too.
 ? ¿Cuántas mochilas hay? – Hay ___. | tres / rojas / la | السؤال عن العدد: tres. | The question asks for a number: tres.
 

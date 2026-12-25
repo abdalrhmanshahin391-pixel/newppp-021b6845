@@ -35,13 +35,13 @@ rule | نرتّب الفكرة: El problema es que… Lo más grave es que… | 
 > Cada vez llueve menos y los pueblos se quedan sin agua. | يقلّ المطر شيئًا فشيئًا وتبقى القرى بلا ماء. | It rains less and less and villages are running out of water.
 > Gracias a los vecinos, el incendio no llegó a las casas. | بفضل الجيران لم يصل الحريق إلى البيوت. | Thanks to the neighbours, the fire didn't reach the houses.
 ? Cada ___ hay más coches en el centro. | vez / día que / año de | العبارة: cada vez más. | The phrase: cada vez más.
-? ___ a los bomberos, nadie resultó herido. | Gracias / Culpa / Debido | نتيجة جيدة: gracias a. | A good result: gracias a.
+? ___ a los bomberos, nadie resultó herido. | Gracias / Culpa / Causa | نتيجة جيدة: gracias a. | A good result: gracias a.
 ? El río huele mal por ___ de la fábrica. | culpa / gracias / causa a | سبب سيئ: por culpa de. | A bad cause: por culpa de.
 ? El vuelo se canceló debido ___ humo. | al / del / el | debido a + el = al. | debido a + el = al.
 ? El problema es ___ nadie quiere pagar. | que / de / cual | العبارة: el problema es que. | The phrase: el problema es que.
 ? Cada vez vienen ___ pájaros: antes había miles. | menos / más / muchos | كانوا آلافًا، فالعدد ينقص: menos. | There used to be thousands: menos.
 # Se podría… | يمكننا أن… | We could…
-rule | اقتراح عام بالشرطي: Se podría plantar más árboles، Deberíamos usar menos plástico. | A general suggestion in the conditional: Se podría hacer más, Deberíamos usar menos plástico.
+rule | اقتراح عام بالشرطي: Se podría hacer más، Deberíamos usar menos plástico. | A general suggestion in the conditional: Se podría hacer más, Deberíamos usar menos plástico.
 rule | بعد propongo que نستعمل subjuntivo: Propongo que vayamos en bici. | Propongo que + subjunctive: Propongo que vayamos en bici.
 rule | سؤال يفتح الفكرة: ¿Y si vamos en tren? أو ¿Qué os parece si…? | A question to float an idea: ¿Y si vamos en tren? or ¿Qué os parece si…?
 - Se podría hacer más. | يمكن عمل المزيد. | More could be done.
@@ -155,7 +155,7 @@ rule | الشخص نفسه: مصدر. Me gustaría ayudar. شخص آخر: Me gus
 
 @lesson R1 | La cinta de Valencia (10): Desde Lyon | شريط فالنسيا (10): من ليون | The Valencia tape (10): From Lyon
 intro | الحارسة السابقة قالت إن المغنّية اسمها ريميديوس، وعندها رسالة منها. اليوم تفتح الدُّرج. | The old caretaker said the singer was Remedios and that she had a letter from her. Today she opens the drawer.
-sum | هاجرت ريميديوس إلى ليون عام 1976. وطلبت من إلفيرا أن تحتفظ ببطاقات خوليان. فمن هو خوليان؟ | Remedios emigrated to Lyon in 1976. She asked Elvira to keep Julián's postcards. So who is Julián?
+sum | هاجرت ريميديوس إلى ليون، وكتبت إلى إلفيرا عام 1976 أن تحتفظ ببطاقات خوليان. فمن هو خوليان؟ | Remedios emigrated to Lyon. In 1976 she wrote asking Elvira to keep Julián's postcards. So who is Julián?
 # La carta | الرسالة | The letter
 rule | اقرأ وابحث عن التخمين: será، quizás، a lo mejor، puede que. | Read and look for the guesses: será, quizás, a lo mejor, puede que.
 - el cajón | الدُّرج | the drawer
@@ -183,7 +183,7 @@ rule | دعاء وتمنٍّ: Que estés bien. Ojalá nos veamos pronto. | Good 
 - Te echo de menos. | أشتاق إليك. | I miss you.
 - Un abrazo fuerte. | عناق حارّ (ختام رسالة). | A big hug.
 - Escríbeme pronto. | اكتبي لي قريبًا. | Write to me soon.
-> Echo de menos el mar y el ruido del tranvía. | أشتاق إلى البحر وصوت الترام. | I miss the sea and the noise of the tram.
+> Echo de menos el mar y el ruido del tren. | أشتاق إلى البحر وصوت القطار. | I miss the sea and the noise of the train.
 > Espero que todos estéis bien de salud. | آمل أن تكونوا جميعًا بصحة جيدة. | I hope you're all in good health.
 ? Os echo de ___, sobre todo por la noche. | menos / más / nunca | العبارة: echar de menos. | The phrase: echar de menos.
 ? ___ Samir: ¿Cómo estás? | Querido / Querida / Quiero | سمير رجل: Querido. | Samir is a man: Querido.
@@ -210,5 +210,5 @@ rule | أمنية بعيدة: ojalá tuviera، me gustaría que vinieras. | Dist
 ? Puede que el lince ___ en esta zona. | viva / vive / vivirá | puede que + subjuntivo. | puede que + subjunctive.
 ? No tires la caja: la podemos ___. | reutilizar / empeorar / provocar | نستعملها مرة أخرى: reutilizar. | We can use it again: reutilizar.
 ? A lo mejor mis primos ___ mañana. | vienen / vengan / vinieran | a lo mejor + indicativo. | a lo mejor + indicative.
-? El oso está en ___ de extinción. | peligro / escasez / reserva | العبارة: en peligro de extinción. | The phrase: en peligro de extinción.
+? En España, el oso pardo está en ___ de extinción. | peligro / escasez / reserva | العبارة: en peligro de extinción. | The phrase: en peligro de extinción.
 ? Propongo que ___ todos juntos a limpiar la playa. | vayamos / vamos / iremos | proponer que + subjuntivo. | proponer que + subjunctive.

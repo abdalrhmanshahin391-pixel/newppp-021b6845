@@ -11,7 +11,7 @@ el fragmento | المقطع | extract | Leyó un fragmento en voz alta. | قرأ
 la biografía | السيرة | biography | Estoy leyendo la biografía de una exploradora. | أقرأ سيرة مستكشِفة. | I'm reading the biography of a woman explorer. | 👤
 hojear | يتصفّح (كتابًا) | to leaf through | Me gusta hojear los libros antes de comprarlos. | أحب أن أتصفّح الكتب قبل شرائها. | I like leafing through books before I buy them. | 📖
 narrar | يروي | to narrate | Sabe narrar con mucho humor. | يعرف كيف يروي بروح مرحة. | He knows how to narrate with great humour. | 🔥
-releer | يعيد القراءة | to reread | Cada verano vuelvo a releer ese libro. | كل صيف أعيد قراءة ذلك الكتاب. | Every summer I reread that book. | 🔁
+releer | يعيد القراءة | to reread | Cada verano me gusta releer ese libro. | كل صيف أحب أن أعيد قراءة ذلك الكتاب. | Every summer I like to reread that book. | 🔁
 cautivador | آسر، يسحر القارئ | captivating | Tiene un estilo cautivador. | له أسلوب آسر. | He has a captivating style. | 🧲
 * La {trama} se complica en el segundo capítulo. | تتعقّد الحبكة في الفصل الثاني. | The plot thickens in the second chapter.
 * La autora {narra} la vida de tres vecinas. | تروي الكاتبة حياة ثلاث جارات. | The author tells the lives of three neighbours.
@@ -25,7 +25,7 @@ intro | نقول عمّ يتحدث الكتاب، وأين يجري، ومن ي�
 sum | Trata de… / Está ambientada en… / Está narrada en primera persona. / Me enganchó. / Se me hizo larga. | Trata de… / Está ambientada en… / Está narrada en primera persona. / Me enganchó. / Se me hizo larga.
 # ¿De qué trata? | عمّ يتحدث؟ | What is it about?
 rule | الموضوع: tratar de: La novela trata de dos hermanas. | The subject: tratar de: La novela trata de dos hermanas.
-rule | المكان والزمان: Está ambientada en el Cairo de los años veinte. | Place and time: Está ambientada en el Cairo de los años veinte.
+rule | المكان والزمان: Está ambientada en El Cairo de los años veinte. | Place and time: Está ambientada en El Cairo de los años veinte.
 rule | الراوي: Está narrada en primera persona / en tercera persona. | The narrator: Está narrada en primera persona / en tercera persona.
 - tratar de | يتحدث عن | to be about
 - estar ambientado en | تدور أحداثه في | to be set in
@@ -35,7 +35,7 @@ rule | الراوي: Está narrada en primera persona / en tercera persona. | Th
 > La novela trata de un cartero que lee cartas ajenas. | تتحدث الرواية عن ساعي بريد يقرأ رسائل غيره. | The novel is about a postman who reads other people's letters.
 > La historia transcurre en una sola noche. | تجري القصة في ليلة واحدة. | The story takes place in a single night.
 ? La novela trata ___ dos hermanas separadas. | de / en / con | الموضوع: tratar de. | The subject: tratar de.
-? Está ___ en el Madrid de los años cincuenta. | ambientada / ambientado / ambiente | la novela مؤنث: ambientada. | la novela is feminine: ambientada.
+? La novela está ___ en el Madrid de los años cincuenta. | ambientada / ambientado / ambiente | la novela مؤنث: ambientada. | la novela is feminine: ambientada.
 ? La historia está narrada ___ primera persona. | en / de / por | العبارة: en primera persona. | The phrase: en primera persona.
 ? ¿De qué ___ el libro? – De un viaje en barco. | trata / cuenta / dice | العبارة: ¿De qué trata? | The phrase: ¿De qué trata?
 ? Todo ___ en un solo día, de la mañana a la noche. | transcurre / recorre / consta | مدة الأحداث: transcurrir. | How long events last: transcurrir.
@@ -159,7 +159,7 @@ rule | انتبه إلى الروائح والأصوات: فيها مفتاح ا
 - el jardinero | البستاني | the gardener
 - un anciano | رجل مسنّ | an old man
 - pelar | يقشّر | to peel
-> Llovía sobre la biblioteca, y en la sala solo se oía el crujido de mi silla. | كانت تمطر على المكتبة، ولم يكن يُسمع في القاعة إلا صرير كرسيّ. | Rain fell on the library; in the room, only the creak of my chair could be heard.
+> Llovía sobre la biblioteca, y en la sala solo se oía el crujido de mi silla. | كانت تمطر على المكتبة، ولم يكن يُسمع في القاعة إلا صرير كرسيّي. | Rain fell on the library; in the room, only the creak of my chair could be heard.
 > Abrí una novela que nadie había pedido desde 1987. Olía a polvo y a naranja. | فتحت رواية لم يطلبها أحد منذ 1987. كانت تفوح منها رائحة الغبار والبرتقال. | I opened a novel nobody had asked for since 1987. It smelled of dust and orange.
 > En la página doce, alguien había escrito a lápiz: «No te fíes del jardinero». | في الصفحة 12 كان أحد قد كتب بالرصاص: «لا تثق بالبستاني». | On page twelve someone had written in pencil: “Don't trust the gardener.”
 > En la cuarenta: «Te lo dije». En la noventa: «Levanta la vista, ya cierran». | في الأربعين: «قلت لك». في التسعين: «ارفع نظرك، سيغلقون الآن». | On page forty: “I told you so.” On page ninety: “Look up, they're closing.”
@@ -186,7 +186,7 @@ rule | أداة الكتابة: a lápiz، a mano، a máquina. | How it's writt
 ? No te fíes ___ él: miente a menudo. | de / en / a | fiarse de. | fiarse de.
 ? Escribió la nota ___ lápiz. | a / de / en | العبارة: a lápiz. | The phrase: a lápiz.
 ? Vive al otro ___ de la calle. | lado / parte / borde | العبارة: al otro lado de. | The phrase: al otro lado de.
-? ¿Por ___ página vas? – Por la noventa. | qué / cuál / cómo | قبل اسم: qué. | Before a noun: qué.
+? ¿Por ___ página vas? – Por la noventa. | qué / quién / cómo | قبل اسم: qué. | Before a noun: qué.
 
 @lesson Q1 | Repaso: unidad 55 | مراجعة الوحدة 55 | Review: unit 55
 intro | مراجعة كلمات الرواية والحواس، وel cual وlo cual وcuyo، وأزمنة الحكاية. | Review of novel and sense words, el cual, lo cual and cuyo, and the tenses of storytelling.

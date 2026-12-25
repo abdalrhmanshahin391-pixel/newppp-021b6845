@@ -319,6 +319,8 @@ export function makeCourse({
   /** The study page of a lesson: rules, table and examples of each part, in one language. */
   function guide(lesson, parts, page, en) {
     const pick = (ar, english) => (en ? english : ar);
+    // A table's Arabic keeps its full stop on its own side.
+    const cell = (ar, english) => pick(arabicMarks ? rightToLeft(ar) : ar, english);
     const columns = [
       { label: native, tone: "blue" },
       { label: en ? "English" : "العربية", tone: "green" },
@@ -347,10 +349,10 @@ export function makeCourse({
         heading: part.fr,
         columns,
         row_headers: false,
-        rows: part.rows.slice(0, 8).map((row) => [row.fr, pick(row.ar, row.en)]),
+        rows: part.rows.slice(0, 8).map((row) => [row.fr, cell(row.ar, row.en)]),
       };
       if (reading) {
-        const lines = part.examples.map((e) => [e.fr, pick(e.ar, e.en)]);
+        const lines = part.examples.map((e) => [e.fr, cell(e.ar, e.en)]);
         for (let i = 0; i < lines.length; i += 8)
           sections.push({ ...table, heading: part.fr, rows: lines.slice(i, i + 8) });
         sections.push({ ...table, heading: pick("كلمات النص", "Words from the text") }, rules);

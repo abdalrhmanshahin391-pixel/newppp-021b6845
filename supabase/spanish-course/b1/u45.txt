@@ -163,7 +163,7 @@ rule | اقرأ وابحث عن llevar وseguir وsoler وestar a punto de. | Re
 > Nadie conoce a Remedios. Él está a punto de rendirse, pero sigue marcando. | لا أحد يعرف ريميديوس. هو على وشك الاستسلام لكنه يواصل الاتصال. | Nobody knows Remedios. He's about to give up, but he keeps dialling.
 > Una tarde contesta la directora de un coro pequeño, cerca del puerto. | ذات مساء تردّ عليه قائدة جوقة صغيرة قرب الميناء. | One afternoon the director of a small choir near the harbour answers.
 > —¿Remedios? Claro. Acaba de cumplir setenta y ocho años. ¡Y cómo canta! | «ريميديوس؟ طبعًا. بلغت الثامنة والسبعين قبل أيام. وما أجمل غناءها!» | “Remedios? Of course. She's just turned seventy-eight. And how she sings!”
-> —No sabe usted lo joven que es su voz. Suele venir la primera. | «لا تعرف كم صوتها شابّ. وهي عادةً أول من يصل». | “You can't imagine how young her voice is. She's usually the first to arrive.”
+> —No sabe usted lo joven que es su voz. Suele venir la primera. | «لا تتصوّر كم يبدو صوتها شابًّا. وهي عادةً أول من يصل». | “You can't imagine how young her voice is. She's usually the first to arrive.”
 > —¿Y habla de Valencia? —Nunca. Pero hay una canción que no quiere cantar. | «وهل تتحدّث عن فالنسيا؟» «أبدًا. لكن هناك أغنية لا تريد أن تغنّيها». | “Does she talk about Valencia?” “Never. But there's one song she won't sing.”
 > Samir colgó y compró un billete de tren para el día siguiente. | أنهى سمير المكالمة واشترى تذكرة قطار لليوم التالي. | Samir hung up and bought a train ticket for the next day.
 ? Samir lleva ___ llamando a los coros. | tres semanas / tres días / un año | lleva tres semanas llamando. | lleva tres semanas llamando.

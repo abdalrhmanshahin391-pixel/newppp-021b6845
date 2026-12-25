@@ -82,7 +82,7 @@ intro | لنقول أين الشيء أو الشخص لا نستعمل ser بل 
 sum | estoy، estás، está، estamos، estáis، están. والمكان: encima de، debajo de، al lado de. | estoy, estás, está, estamos, estáis, están. Places: encima de, debajo de, al lado de.
 # estoy, estás, está | تصريف estar | The forms of estar
 rule | estar: estoy، estás، está، estamos، estáis، están. | estar: estoy, estás, está, estamos, estáis, están.
-rule | المكان دائمًا مع estar: Amán está en Jordania. Estoy en casa. | Place always takes estar: Amán está en Jordania. Estoy en casa.
+rule | مكان الأشياء والناس والمدن مع estar: Amán está en Jordania. Estoy en casa. | The place of things, people and cities takes estar: Amán está en Jordania. Estoy en casa.
 rule | النبرة مهمة: está = موجود، لكن esta = هذه. | The accent matters: está = is, but esta = this.
 - Estoy en casa. | أنا في البيت. | I'm at home.
 - ¿Dónde estás? | أين أنت؟ | Where are you?
@@ -113,7 +113,7 @@ rule | entre (بين) بلا de: entre la mesa y la puerta. | entre (between) ha
 ? La lámpara está al lado ___ sofá. | del / de el / de la | de + el = del. | de + el = del.
 ? El baño está ___ la cocina y el salón. | entre / al lado / dentro | بين شيئين: entre. | Between two things: entre.
 ? La leche fría está ___ de la nevera. | dentro / encima / detrás | الحليب البارد داخل الثلاجة: dentro. | Cold milk is inside the fridge: dentro.
-? Los vasos no están debajo de la mesa, están ___. | encima / entre / dentro | عكس debajo هو encima. | The opposite of debajo is encima.
+? Los vasos no están debajo de la mesa, están ___ de la mesa. | encima / debajo / entre | عكس debajo هو encima. | The opposite of debajo is encima.
 ? La silla está ___ lado de la ventana. | al / el / en | العبارة: al lado de. | The phrase: al lado de.
 
 @lesson G2 | ¿Hay o está? | hay أم está؟ | Hay or está?

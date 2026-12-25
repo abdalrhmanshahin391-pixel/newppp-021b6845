@@ -71,7 +71,7 @@ recalcar | يشدّد على | to stress, to emphasise | Quiero recalcar un punt
 apelar | يناشد، يخاطب | to appeal (to) | Prefiere apelar a la razón. | يفضّل أن يخاطب العقل. | She prefers to appeal to reason. | 🙏
 balbucear | يتمتم، يتلعثم | to stammer | Solo pudo balbucear una disculpa. | لم يستطع إلا أن يتمتم باعتذار. | He could only stammer an apology. | 😶
 grandilocuente | متكلّف الفخامة | pompous, grandiloquent | Evita el tono grandilocuente. | تجنّب النبرة المتكلّفة. | Avoid a pompous tone. | 🎺
-* La ministra {recalcó} la urgencia del plan. | شدّدت الوزيرة على ضرورة الخطة العاجلة. | The minister stressed the urgency of the plan.
+* La ministra {recalcó} la urgencia del plan. | شدّدت الوزيرة على أن الخطة عاجلة. | The minister stressed the urgency of the plan.
 * El orador {apeló} a la solidaridad de todos. | ناشد الخطيب تضامن الجميع. | The speaker appealed to everyone's solidarity.
 * {Balbuceó} unas palabras y se sentó. | تمتم ببضع كلمات ثم جلس. | He stammered a few words and sat down.
 * Sus {muletillas} distraen de lo que dice. | كلمات الحشو عنده تصرف عمّا يقوله. | His filler words distract from what he says.

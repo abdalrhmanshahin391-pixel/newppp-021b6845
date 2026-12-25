@@ -167,14 +167,14 @@ rule | اقرأ وابحث عن lo + صفة، وعن كلمات بنيت من ك
 - la misma ciudad | المدينة نفسها | the same city
 > Clara, la hija de Julián, llegó de Francia con miedo y mucha curiosidad. | وصلت كلارا، ابنة خوليان، من فرنسا وبها خوف وفضول كبير. | Clara, Julián's daughter, came from France, scared and very curious.
 > —Mi padre murió hace tres años. Nunca oyó esta canción. | «مات أبي قبل ثلاث سنوات. لم يسمع هذه الأغنية قط». | “My father died three years ago. He never heard this song.”
-> —Vivió siempre en Lyon —añadió. Remedios la miró, incrédula. | وأضافت: «عاش دائمًا في ليون». نظرت إليها ريميديوس غير مصدّقة. | “He always lived in Lyon,” she added. Remedios stared at her in disbelief.
+> —En Francia vivió siempre en Lyon —añadió. Remedios la miró, incrédula. | وأضافت: «في فرنسا عاش دائمًا في ليون». نظرت إليها ريميديوس غير مصدّقة. | “In France he always lived in Lyon,” she added. Remedios stared in disbelief.
 > ¡Lo increíble era que habían vivido cuatro años en la misma ciudad! | العجيب أنهما عاشا أربع سنوات في المدينة نفسها! | The incredible thing was that they had lived in the same city for four years!
 > Los tres escucharon la cinta juntos. Al final, Remedios se levantó. | استمع الثلاثة إلى الشريط معًا. وفي النهاية وقفت ريميديوس. | The three of them listened to the tape together. Then Remedios stood up.
 > —Falta una estrofa. La escribí después, por si volvía. | «ينقص مقطع. كتبته بعد ذلك، لعلّه يعود». | “There's a verse missing. I wrote it later, in case he came back.”
 > Samir encendió la vieja grabadora, y la voz de Remedios llenó la sala. | شغّل سمير آلة التسجيل القديمة، وملأ صوت ريميديوس القاعة. | Samir switched on the old tape recorder, and Remedios's voice filled the room.
 ? Clara es ___ de Julián. | la hija / la hermana / la nieta | Clara, la hija de Julián. | Clara, la hija de Julián.
 ? Julián murió hace ___. | tres años / cincuenta años / un mes | murió hace tres años. | murió hace tres años.
-? Lo increíble era que los dos habían vivido ___. | en Lyon / en Alicante / en Madrid | Vivió siempre en Lyon, y ella también vivió allí. | Vivió siempre en Lyon, and she had lived there too.
+? Lo increíble era que los dos habían vivido ___. | en Lyon / en Alicante / en Madrid | «…vivió siempre en Lyon»، وهي أيضًا عاشت هناك. | «…vivió siempre en Lyon», and she had lived there too.
 ? Escucharon la cinta ___. | tres personas / dos personas / todo el coro | Los tres escucharon la cinta juntos. | Los tres escucharon la cinta juntos.
 ? Remedios se levantó para ___. | cantar la parte que faltaba / irse a casa / llamar a Elvira | Falta una estrofa. | Falta una estrofa.
 ? Samir ___ el final de la canción. | grabó / escribió / borró | encendió la vieja grabadora. | encendió la vieja grabadora.

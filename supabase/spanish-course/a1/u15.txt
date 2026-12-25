@@ -9,7 +9,7 @@ aburrirse | يملّ، يشعر بالملل | to get bored | Aquí nadie puede 
 perder | يخسر، يضيّع | to lose | A nadie le gusta perder. | لا أحد يحب الخسارة. | Nobody likes losing. | 😞
 la playa | الشاطئ | beach | La playa está llena de gente. | الشاطئ مليء بالناس. | The beach is full of people. | 🏖️
 la excursión | الرحلة القصيرة | day trip | La excursión sale a las ocho. | الرحلة تنطلق في الثامنة. | The day trip leaves at eight. | 🥾
-el pícnic | النزهة مع الطعام | pícnic | Hacemos un pícnic en el campo. | نعمل نزهة في الريف. | We're having a pícnic in the country. | 🧺
+el pícnic | النزهة مع الطعام | picnic | Hacemos un pícnic en el campo. | نعمل نزهة في الريف. | We're having a picnic in the country. | 🧺
 la barbacoa | الشواء | barbecue | El viernes hay barbacoa en casa. | يوم الجمعة شواء في البيت. | There's a barbecue at home on Friday. | 🍖
 sacar fotos | يلتقط صورًا | to take photos | En el museo no puedes sacar fotos. | في المتحف لا يمكنك التقاط الصور. | You can't take photos in the museum. | 📸
 el pueblo | القرية، البلدة | village, small town | Mis abuelos viven en un pueblo. | جدي وجدتي يسكنان في قرية. | My grandparents live in a village. | 🏘️
@@ -33,7 +33,7 @@ rule | مع نحن: hemos. Hemos visto una película. | With we: hemos. Hemos vi
 - Hemos comido fuera. | أكلنا خارج البيت. | We've eaten out.
 - No he hecho nada. | لم أفعل شيئًا. | I haven't done anything.
 > ¿Qué has hecho hoy? – He ido al mercado. | ماذا فعلت اليوم؟ – ذهبتُ إلى السوق. | What have you done today? – I've been to the market.
-> Este fin de semana hemos visitado a mi abuela. | في نهاية هذا الأسبوع زرنا جدتي. | This weekend we've visited my grandmother.
+> Este fin de semana hemos visitado a mi abuela. | في نهاية هذا الأسبوع زرنا جدتي. | This weekend we visited my grandmother.
 ? Lina, ¿qué has ___ hoy? | hecho / hacer / haces | العبارة: ¿Qué has hecho? | The phrase: ¿Qué has hecho?
 ? Yo ___ ido a la playa. | he / has / hemos | مع yo: he. | With yo: he.
 ? Omar y yo ___ visto un partido. | hemos / he / has | عمر وأنا = نحن: hemos. | Omar and I = we: hemos.
@@ -50,7 +50,7 @@ rule | للتعبير عن الاهتمام: ¿De verdad? ¡Qué bien! ¡Qué pe
 - ¡Qué pena! | يا للأسف! | What a pity!
 - ¿De verdad? | حقًا؟ | Really?
 > – Hemos ganado el partido. – ¡Qué bien! | – فزنا بالمباراة. – هذا جميل! | – We've won the match. – How nice!
-> La excursión ha sido genial, pero muy larga. | كانت الرحلة رائعة لكنها طويلة جدًا. | The trip has been great, but very long.
+> La excursión ha sido genial, pero muy larga. | كانت الرحلة رائعة لكنها طويلة جدًا. | The trip was great, but very long.
 ? – He perdido el móvil. – ¡Qué ___! | pena / bien / genial | خبر سيئ: ¡Qué pena! | Bad news: ¡Qué pena!
 ? – He ganado un viaje. – ¡Qué ___! | bien / pena / mal | خبر سعيد: ¡Qué bien! | Good news: ¡Qué bien!
 ? La barbacoa ha ___ genial. | sido / ser / es | العبارة: ha sido = كان. | The phrase: ha sido = it has been.
@@ -71,7 +71,7 @@ volver | يعود | to come back | Tenemos que volver a las diez. | يجب أن 
 romper | يكسر | to break | ¡Cuidado, vas a romper el vaso! | انتبه، ستكسر الكوب! | Careful, you're going to break the glass! | 🔨
 olvidar | ينسى | to forget | No quiero olvidar tu nombre. | لا أريد أن أنسى اسمك. | I don't want to forget your name. | 🤔
 juntos | معًا | together | Los sábados cenamos todos juntos. | أيام السبت نتعشّى كلنا معًا. | On Saturdays we all have dinner together. | 👭
-* Hoy he {conocido} a una chica de Perú. | اليوم تعرّفتُ على فتاة من بيرو. | Today I've met a girl from Peru.
+* Hoy he {conocido} a una chica de Perú. | اليوم تعرّفتُ على فتاة من بيرو. | Today I met a girl from Peru.
 * Hay veinte {globos} en el salón. | في غرفة الجلوس عشرون بالونًا. | There are twenty balloons in the living room.
 * Mi abuelo {cuenta} historias muy divertidas. | جدي يحكي قصصًا مسلية جدًا. | My grandfather tells very funny stories.
 * ¡Qué {sorpresa}! ¿Es para mí? | يا لها من مفاجأة! هل هي لي؟ | What a surprise! Is it for me?
@@ -92,7 +92,7 @@ rule | الصيغة ثابتة مع الجميع: Ella ha comido. Ellos han comi
 - habéis dormido | نمتم | you (plural) have slept
 - han llegado | وصلوا | they have arrived
 > Esta mañana he trabajado mucho. | هذا الصباح عملتُ كثيرًا. | I've worked a lot this morning.
-> Mis padres han llegado hoy de Madaba. | والداي وصلا اليوم من مادبا. | My parents have arrived from Madaba today.
+> Mis padres han llegado hoy de Madaba. | والداي وصلا اليوم من مادبا. | My parents arrived from Madaba today.
 ? Hoy yo ___ comido en la universidad. | he / ha / has | مع yo: he. | With yo: he.
 ? Lina ___ salido con sus amigas. | ha / han / he | مع Lina: ha. | With Lina: ha.
 ? Los niños han ___ toda la tarde. | jugado / jugados / jugar | الصيغة لا تتغيّر: jugado. | The form never changes: jugado.
@@ -123,9 +123,9 @@ rule | الترتيب في النفي: no + me + he: No me he peinado. | The ord
 - Me he levantado. | نهضتُ. | I've got up.
 - Se ha dormido. | غفا. | He has fallen asleep.
 - No he terminado. | لم أنهِ. | I haven't finished.
-- Me ha gustado mucho. | أعجبني كثيرًا. | I've liked it a lot.
+- Me ha gustado mucho. | أعجبني كثيرًا. | I liked it a lot.
 > Hoy me he levantado a las once. | اليوم نهضتُ في الحادية عشرة. | Today I got up at eleven.
-> El concierto me ha gustado mucho. | الحفلة الموسيقية أعجبتني كثيرًا. | I've enjoyed the concert a lot.
+> El concierto me ha gustado mucho. | الحفلة الموسيقية أعجبتني كثيرًا. | I enjoyed the concert a lot.
 ? Hoy ___ levantado tarde. | me he / he me / me | الضمير قبل haber: me he. | The pronoun goes before haber: me he.
 ? Todavía ___ comido. ¡Tengo hambre! | no he / he no / no | النفي قبل haber: no he. | no goes before haber: no he.
 ? Las chicas ___ divertido mucho. | se han / han se / se ha | الجمع والضمير أولًا: se han. | Plural, pronoun first: se han.
@@ -181,10 +181,10 @@ rule | اقرأ وضع خطًا تحت كل فعل ماضٍ. كم صيغة خا�
 - el banco | المقعد | bench
 - el sobrino | ابن الأخ أو الأخت | nephew
 > Hola, Irene: hoy he pasado el día sin móvil. ¡Está en casa de mi tía! | مرحبًا يا إيريني: اليوم قضيتُ يومي بلا هاتف. هو في بيت خالتي! | Hi, Irene: today I've spent the day without my phone. It's at my aunt's house!
-> Por la mañana he hecho pan con mi madre. | في الصباح خبزتُ مع أمي. | In the morning I've made bread with my mother.
-> Después he paseado por el pueblo y he conocido a una vecina de noventa años. | بعد ذلك تمشّيتُ في القرية وتعرّفتُ على جارة عمرها تسعون سنة. | Then I've walked around the village and met a neighbour who is ninety.
-> Hemos hablado una hora en un banco. ¡Qué historias ha contado! | تكلّمنا ساعة على مقعد. يا لها من قصص حكتها! | We've talked for an hour on a bench. What stories she has told!
-> Mis sobrinos y yo hemos jugado al fútbol. Han ganado ellos, claro. | لعبتُ مع أولاد أختي كرة القدم. فازوا هم طبعًا. | My nephews and I have played football. They won, of course.
+> Por la mañana he hecho pan con mi madre. | في الصباح خبزتُ مع أمي. | In the morning I made bread with my mother.
+> Después he paseado por el pueblo y he conocido a una vecina de noventa años. | بعد ذلك تمشّيتُ في القرية وتعرّفتُ على جارة عمرها تسعون سنة. | Then I walked around the village and met a neighbour who is ninety.
+> Hemos hablado una hora en un banco. ¡Qué historias ha contado! | تكلّمنا ساعة على مقعد. يا لها من قصص حكتها! | We talked for an hour on a bench. What stories she told!
+> Mis sobrinos y yo hemos jugado al fútbol. Han ganado ellos, claro. | لعبتُ مع أولاد أختي كرة القدم. فازوا هم طبعًا. | My nephews and I played football. They won, of course.
 > Ahora son las nueve y todavía no he mirado una pantalla. | الساعة الآن التاسعة ولم أنظر إلى شاشة بعد. | It's nine o'clock now and I still haven't looked at a screen.
 ? El móvil de Dana está en casa de su ___. | tía / madre / vecina | النص: en casa de mi tía. | The text: en casa de mi tía.
 ? Por la mañana, Dana ha hecho ___. | pan / deporte / la cama | النص: he hecho pan. | The text: he hecho pan.
@@ -200,8 +200,8 @@ rule | conocer a + شخص: He conocido a Rosa. لا ننسى a. | conocer a + pe
 - He conocido a Rosa. | تعرّفتُ على روسا. | I've met Rosa.
 - ¡Qué historia! | يا لها من قصة! | What a story!
 - claro | طبعًا | of course
-> Por la tarde hemos visitado a los vecinos. | بعد الظهر زرنا الجيران. | In the afternoon we've visited the neighbours.
-> Hoy he olvidado el paraguas en el autobús. | اليوم نسيتُ المظلة في الحافلة. | Today I've left my umbrella on the bus.
+> Por la tarde hemos visitado a los vecinos. | بعد الظهر زرنا الجيران. | In the afternoon we visited the neighbours.
+> Hoy he olvidado el paraguas en el autobús. | اليوم نسيتُ المظلة في الحافلة. | Today I left my umbrella on the bus.
 ? Hoy he conocido ___ tu hermano. | a / de / con | مع الأشخاص: conocer a. | With people: conocer a.
 ? Hemos ___ un buen día en el campo. | pasado / pasear / paso | pasar ← pasado: قضينا يومًا. | pasar → pasado: we've spent a day.
 ? He ___ las llaves en casa. ¡Qué pena! | olvidado / olvido / olvidar | he + olvidado. | he + olvidado.

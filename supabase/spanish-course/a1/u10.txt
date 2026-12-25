@@ -205,7 +205,7 @@ rule | bien تصف الفعل: Toca muy bien. | bien describes the verb: Toca mu
 ? Tarek toca muy ___. | bien / bueno / buena | نصف الفعل بـ bien. | We describe a verb with bien.
 ? A Samira le gusta cantar, ___ a Carla no. | pero / y / o | نقارن بـ pero. | We compare with pero.
 ? Carla ___ pierde: juega muy bien. | nunca / siempre / también | لا تخسر أبدًا: nunca pierde. | She never loses: nunca pierde.
-? Samira no es ___: canta con mucha gente. | tímida / tímido / tímidas | سميرة مؤنث مفرد: tímida. | Samira is feminine singular: tímida.
+? Samira no es ___: canta delante de mucha gente. | tímida / tímido / tímidas | سميرة مؤنث مفرد: tímida. | Samira is feminine singular: tímida.
 ? A la gente ___ gusta el concierto. | le / les / se | la gente مفرد: le gusta. | la gente is singular: le gusta.
 
 @lesson Q1 | Repaso: unidad 10 | مراجعة الوحدة 10 | Review: unit 10
@@ -227,5 +227,5 @@ rule | مع اسم الشخص: A Omar le gusta. A mis amigos les gusta. | With a
 ? ¿___ al ajedrez conmigo? | Juegas / Tocas / Escuchas | الشطرنج لعبة: jugar. | Chess is a game: jugar.
 ? – No me gustan las cartas. – A mí ___. | tampoco / también / nunca | الجملة منفية: tampoco. | The sentence is negative: tampoco.
 ? Hago deporte tres ___ a la semana. | veces / vez / tiempos | tres + جمع: tres veces. | tres + plural: tres veces.
-? El ___ es a las nueve: España y Jordania. | partido / periódico / cantante | بين فريقين: مباراة = partido. | Between two teams: a match = partido.
+? El ___ es a las nueve: juegan España y Jordania. | partido / periódico / cantante | بين فريقين: مباراة = partido. | Between two teams: a match = partido.
 ? A nosotros nos gusta ___ novelas. | leer / leemos / lee | بعد gusta يأتي المصدر. | After gusta we use the infinitive.

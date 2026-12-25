@@ -94,7 +94,7 @@ rule | بعد الجواب نشكر ونسأل: Bien، gracias. ¿Y tú? | After
 > ¿Qué tal, Omar? ¿Todo bien? | كيف الحال يا عمر؟ كل شيء بخير؟ | How are you, Omar? All well?
 > Hoy estoy muy cansada. | اليوم أنا متعبة جدًا. | I'm very tired today.
 ? ¿Qué ___, Pablo? | tal / bien / gracias | العبارة: ¿Qué tal? | The phrase: ¿Qué tal?
-? ¿Cómo ___, Lina? | estás / está usted / tal | لصديقة: ¿Cómo estás? | To a friend: ¿Cómo estás?
+? ¿Cómo ___, amiga? | estás / está usted / tal | لصديقة: ¿Cómo estás? | To a friend: ¿Cómo estás?
 ? Muy ___, gracias. ¿Y tú? | bien / buenos / tal | Muy bien = بخير جدًا. | Muy bien = very well.
 ? Señor Ruiz, ¿cómo ___? | está usted / estás / te llamas | مع السيد رويث: usted. | With Mr Ruiz: usted.
 ? Bien, gracias. ¿Y ___? | tú / te / soy | ¿Y tú? = وأنت؟ | ¿Y tú? = And you?
@@ -110,7 +110,7 @@ rule | Buenas noches: في الليل، للتحية وقبل النوم. | Buen
 > Buenos días, señora Ruiz. ¿Qué tal? | صباح الخير يا سيدة رويث. كيف الحال؟ | Good morning, Mrs Ruiz. How are you?
 > Hasta mañana, Lina. ¡Buenas noches! | إلى الغد يا لينا. ليلة سعيدة! | See you tomorrow, Lina. Good night!
 ? Son las ocho de la mañana: ¡___! | Buenos días / Buenas noches / Buenas tardes | الثامنة صباحًا: Buenos días. | 8 in the morning: Buenos días.
-? Son las cinco de la tarde: ¡___! | Buenas tardes / Buenos días / Hasta mañana | الخامسة بعد الظهر: Buenas tardes. | 5 in the afternoon: Buenas tardes.
+? Son las cinco de la tarde: ¡___! | Buenas tardes / Buenos días / Buenas noches | الخامسة بعد الظهر: Buenas tardes. | 5 in the afternoon: Buenas tardes.
 ? Son las once de la noche: ¡___! | Buenas noches / Buenos días / Buenas tardes | الحادية عشرة ليلًا: Buenas noches. | 11 at night: Buenas noches.
 ? ___ días, señor. | Buenos / Buenas / Bien | العبارة: Buenos días. | The phrase: Buenos días.
 ? Hasta ___, Pablo. Nos vemos. | pronto / hola / tal | Hasta pronto = إلى لقاء قريب. | Hasta pronto = see you soon.
@@ -130,9 +130,9 @@ rule | usted: شخص كبير في السن، طبيب، مدير، شخص لا 
 > Buenos días. ¿Cómo se llama usted? | صباح الخير. ما اسم حضرتك؟ | Good morning. What's your name?
 > Hola, Leo. ¿Cómo estás tú? | مرحبًا يا ليو. كيف حالك أنت؟ | Hi, Leo. How are you?
 ? Muy bien, señora. ¿Y ___? | usted / tú / te | مع السيدة: usted. | With a lady we don't know: usted.
-? ¡Hola, papá! ¿Y ___? | tú / usted / se | مع العائلة: tú. | With family: tú.
+? ¡Hola, amigo! Estoy bien, ¿y ___? | tú / usted / se | مع صديق: tú. | With a friend: tú.
 ? Señor, ¿cómo ___ usted? | se llama / te llamas / me llamo | مع usted: se llama. | With usted: se llama.
-? Marta, ¿cómo ___ hoy? | estás / está usted / soy | مع صديقة: estás. | With a friend: estás.
+? Marta, amiga, ¿cómo ___ hoy? | estás / está usted / soy | مع صديقة: estás. | With a friend: estás.
 ? Buenos días, ___ Ruiz. ¿Cómo está usted? | señor / papá / amigo | مع usted نقول señor. | With usted we say señor.
 ? «¿Cómo se llama usted?» es para ___. | un médico nuevo / tu hermano / un niño | usted للاحترام. | usted shows respect.
 # Frases que ayudan | جمل تساعدك | Phrases that help
@@ -186,7 +186,7 @@ rule | نرحّب برجل: Bienvenido. وبامرأة: Bienvenida. | Welcome a 
 > Gracias, profesora. Hasta mañana. | شكرًا يا معلّمة. إلى الغد. | Thank you, miss. See you tomorrow.
 ? ___, Omar. Esta es la clase de español. | Bienvenido / Bienvenida / De nada | عمر رجل: Bienvenido. | Omar is a man: Bienvenido.
 ? ¡Perdón! Llego ___. | tarde / tal / gusto | Llego tarde = أنا متأخر. | Llego tarde = I'm late.
-? ___, Marta. ¿Qué tal? | Bienvenida / Bienvenido / Encantado | مارتا امرأة: Bienvenida. | Marta is a woman: Bienvenida.
+? ___, Marta. ¿Qué tal? | Bienvenida / Bienvenido / Bienvenidos | مارتا امرأة: Bienvenida. | Marta is a woman: Bienvenida.
 ? Adiós, profesora. ___ la próxima clase. | Hasta / Muy / Por | نودّع بـ Hasta. | We say goodbye with Hasta.
 ? Yo ___ Carmen, la profesora. | soy / tú / llamo | Yo soy Carmen = أنا كارمن. | Yo soy Carmen = I'm Carmen.
 

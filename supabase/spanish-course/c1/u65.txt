@@ -113,7 +113,7 @@ rule | شخص نعرفه: que habla. شخص نبحث عنه: que hable. | Someon
 ? Era lengua minoritaria; de ahí que casi nadie la ___. | conociera / conocía / conoció | de ahí que + subjuntivo دائمًا. | de ahí que always takes the subjunctive.
 ? No es que me ___ tu acento; al contrario, me encanta. | moleste / molesta / molestará | no es que + subjuntivo. | no es que + subjunctive.
 ? Busco a alguien que ___ quechua; ¿conoces a alguien? | hable / habla / habló | شخص غير معروف بعد: hable. | Someone not yet identified: hable.
-? No lo digo porque ___ mi hermana, sino porque canta bien. | seas / eres / serás | سبب ننفيه: no porque + subjuntivo. | A rejected cause: no porque + subjunctive.
+? No lo digo porque ___ mi hermana, sino porque cantas bien. | seas / serás / ser | سبب ننفيه: no porque + subjuntivo. | A rejected cause: no porque + subjunctive.
 
 @lesson G2 | Lo bueno, lo guapa que es | أجمل ما في الأمر وكم هي جميلة | The many uses of lo and the article
 intro | كلمة صغيرة، lo، تصنع اسمًا من صفة وتعبّر عن الدهشة. والأداة el تقول أحيانًا أكثر مما نظن. | The small word lo turns an adjective into an idea and expresses degree. And the article el says more than we might think.
@@ -186,7 +186,7 @@ rule | تشخيص الأشياء: كلمات تسافر وتبقى. Las palabras
 > Tardó años en sentirse parte del barrio. | احتاج إلى سنوات ليشعر أنه جزء من الحي. | It took him years to feel part of the neighbourhood.
 > Llegó antes que nadie y desde entonces no se ha ido. | وصلت قبل الجميع ولم ترحل منذ ذلك الحين. | She got there before anyone, and hasn't left since.
 ? Las palabras tardaron siglos ___ hacerse españolas. | en / a / para | البناء: tardar en + infinitivo. | The pattern: tardar en + infinitive.
-? Mi abuelo llegó a Chile mucho antes ___ yo naciera. | de que / que / de | antes de que + جملة بـ subjuntivo. | antes de que + a clause in the subjunctive.
+? Mi abuelo llegó a Chile mucho antes ___ yo naciera. | de que / a que / de | antes de que + جملة بـ subjuntivo. | antes de que + a clause in the subjunctive.
 ? Llegué antes ___ tú: a las ocho en punto. | que / de / de que | مع شخص نقارنه: antes que tú. | Comparing with a person: antes que tú.
 ? Aprendió a cocinar en 2010 y, desde ___, no come fuera. | entonces / luego / después | العبارة: desde entonces. | The phrase: desde entonces.
 ? «La nostalgia llama a la puerta» es un ejemplo de ___. | personificación / traducción / comparación | شيء يتصرف كإنسان: تشخيص. | A thing acting like a person: personification.

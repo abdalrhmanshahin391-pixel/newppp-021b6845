@@ -131,7 +131,7 @@ rule | التلطيف: Quizá convendría revisar el cálculo. | Softening: Quiz
 ? Lo más cortés para corregir a un colega es: «___». | Quizá convendría revisarlo / Está fatal / Vuelve a hacerlo | نلطّف بـ quizá مع condicional. | Soften with quizá and the conditional.
 ? Es bilingüe; dicho de otro ___, piensa en dos lenguas. | modo / forma / vez | مذكر: de otro modo. | Masculine: de otro modo.
 ? En resumidas ___, no nos conviene. | cuentas / cuentos / cuenta | العبارة: en resumidas cuentas. | The phrase: en resumidas cuentas.
-? En el diario de un juicio, «el curro del acusado» debería ser «el ___ del acusado». | trabajo / marrón / rollo | نغيّر السجل: trabajo. | Change register: trabajo.
+? En el acta de un juicio, «el curro del acusado» debería ser «el ___ del acusado». | trabajo / marrón / rollo | نغيّر السجل: trabajo. | Change register: trabajo.
 ? «Subió arriba, ___ la redundancia.» | valga / vale / valdrá | العبارة الثابتة: valga la redundancia. | The set phrase: valga la redundancia.
 # Ni una palabra de más | لا كلمة زائدة | Not a word too many
 rule | نحذف الحشو: a nivel de، el hecho de que، lo que es. | Cut the padding: a nivel de, el hecho de que, lo que es.

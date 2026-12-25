@@ -26,7 +26,7 @@ sum | صرنا نقول: Este es mi padre. Tengo dos hermanos. Mi hermana es alt
 # Esta es mi madre | هذه أمي | This is my mother
 rule | نقدّم رجلًا: Este es mi padre. وامرأة: Esta es mi madre. | Introduce a man: Este es mi padre. A woman: Esta es mi madre.
 rule | لنقول «عندي» نستعمل Tengo: Tengo un hermano. | To say “I have”: Tengo. Tengo un hermano.
-rule | hermanos تعني الإخوة والأخوات معًا، وpadres تعني الأب والأم. | hermanos can mean brothers and sisters together; padres means mother and father.
+rule | hermanos قد تعني الإخوة والأخوات معًا، وpadres تعني الأب والأم. | hermanos can mean brothers and sisters together; padres means mother and father.
 - ¿Quién es? | من هذا؟ | Who is it?
 - Este es mi padre. | هذا أبي. | This is my father.
 - Esta es mi abuela. | هذه جدتي. | This is my grandmother.
@@ -43,7 +43,7 @@ rule | hermanos تعني الإخوة والأخوات معًا، وpadres تع�
 # ¿Cómo es? | كيف شكله؟ | What is he like?
 rule | نسأل عن الشكل والطبع: ¿Cómo es tu hermano? | To ask what someone is like: ¿Cómo es tu hermano?
 rule | الجواب: Es ثم الصفة. للرجل -o وللمرأة -a: Es alto، es alta. | Answer: Es + adjective. -o for a man, -a for a woman: Es alto, es alta.
-rule | صفات تنتهي بـ -e أو حرف ساكن لا تتغيّر: Es inteligente. Es joven. | Adjectives in -e or a consonant don't change: Es inteligente. Es joven.
+rule | أغلب الصفات المنتهية بـ -e أو حرف ساكن واحدة للرجل والمرأة: Es inteligente. Es joven. | Most adjectives in -e or a consonant are the same for men and women: Es inteligente. Es joven.
 - ¿Cómo es tu hermano? | كيف شكل أخيك وطبعه؟ | What's your brother like?
 - Es alto y moreno. | هو طويل وأسمر. | He's tall and dark.
 - Es muy simpática. | هي لطيفة جدًا. | She's very nice.

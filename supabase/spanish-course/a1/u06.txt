@@ -129,7 +129,7 @@ rule | مع ellos النهاية واحدة: comen، viven. | ellos has one endi
 ? Nosotros ___ en casa. | comemos / comen / coméis | -er مع nosotros: -emos. | -er with nosotros: -emos.
 ? Mi mujer y yo ___ en Madrid. | vivimos / viven / vivís | -ir مع nosotros: -imos. | -ir with nosotros: -imos.
 ? Los niños ___ en la calle. | corren / corran / corre | الأولاد = هم: -en. | The boys = they: -en.
-? ¿Vosotros ___ la mochila? | compartís / compartimos / comparten | -ir مع vosotros: -ís. | -ir with vosotros: -ís.
+? ¿Vosotros ___ la mochila? | abrís / abrimos / abren | -ir مع vosotros: -ís. | -ir with vosotros: -ís.
 ? Vosotros ___ mucho en clase. | aprendéis / aprendemos / aprenden | -er مع vosotros: -éis. | -er with vosotros: -éis.
 ? Las tiendas ___ a las diez. | abren / abran / abre | المحلات = هي جمع: -en. | The shops = they: -en.
 
@@ -204,7 +204,7 @@ rule | «عند» الساعة: a las cinco. و«في» المكان: en la puer
 > Esta semana no puedo, trabajo mucho. | هذا الأسبوع لا أستطيع، أعمل كثيرًا. | I can't this week, I'm working a lot.
 ? ¿___ al parque el domingo? – Vale. | Vamos / Somos / Hay | نقترح مكانًا: ¿Vamos al…? | To suggest a place: ¿Vamos al…?
 ? Quedamos ___ las siete y media. | a / en / de | الساعة مع a. | Times take a.
-? Nos vemos ___ la puerta del hospital. | en / a / de | المكان مع en. | Places take en.
+? Nos vemos ___ la puerta del hospital. | en / con / de | المكان مع en. | Places take en.
 ? El martes no trabajo: estoy ___. | libre / tarde / hora | لا عمل = libre. | No work = libre.
 ? ___ semana tengo tres clases. | Esta / Este / Hoy | semana مؤنث: esta semana. | semana is feminine: esta semana.
 
@@ -221,7 +221,7 @@ rule | -er: como، comemos. -ir: vivo، vivimos. و ir: voy، vamos. | -er: como
 - Abrimos temprano. | نفتح باكرًا. | We open early.
 > El miércoles voy al médico a las once. | يوم الأربعاء أذهب إلى الطبيب الساعة 11. | On Wednesday I'm going to the doctor at eleven.
 > Mis hermanas aprenden español los sábados. | أخواتي يتعلّمن الإسبانية أيام السبت. | My sisters learn Spanish on Saturdays.
-? ___ la una y media. | Es / Son / A | الواحدة مفرد: Es la una. | One is singular: Es la una.
+? ¿Qué hora es? – ___ la una y media. | Es / Son / A | الواحدة مفرد: Es la una. | One is singular: Es la una.
 ? El autobús llega ___ las ocho. | a / en / son | وقت الوصول مع a. | Arrival time takes a.
 ? Nosotros ___ en la calle Luna. | vivimos / viven / vivís | -ir مع nosotros: -imos. | -ir with nosotros: -imos.
 ? Mi hermana ___ mucho por la noche. | lee / lea / leen | أختي = هي: -e. | My sister = she: -e.

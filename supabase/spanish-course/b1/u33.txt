@@ -33,7 +33,7 @@ rule | نختم: Total, que llegamos a las tres de la mañana. Al final todo sal
 - Fue una experiencia única. | كانت تجربة فريدة. | It was a unique experience.
 > Resulta que el hotel no tenía nuestra reserva. | الذي حدث أن الفندق لم يجد حجزنا. | It turned out the hotel didn't have our booking.
 > Total, que dormimos los cuatro en una habitación. | وخلاصة الأمر أننا نمنا نحن الأربعة في غرفة واحدة. | So in the end the four of us slept in one room.
-? ¿Sabes ___ me pasó en Quito? ¡Perdí el pasaporte! | lo que / el que / la que | شيء غير محدد: lo que me pasó. | Something not named: lo que me pasó.
+? ¿Sabes ___ me pasó en Quito? ¡Perdí el pasaporte! | lo que / el que / cual | شيء غير محدد: lo que me pasó. | Something not named: lo que me pasó.
 ? ___ que el autobús ya había salido y no había otro. | Resulta / Resultado / Resultan | العبارة ثابتة: Resulta que. | The phrase is fixed: Resulta que.
 ? Total, ___ volvimos a casa andando. | que / de / lo | العبارة: Total, que… | The phrase: Total, que…
 ? Al ___ encontramos las llaves y todo salió bien. | final / finalmente / acabado | العبارة: al final = في النهاية. | The phrase: al final = in the end.
@@ -59,7 +59,7 @@ rule | نسأل ليكمل صاحب الحكاية: ¿Y entonces qué hiciste? �
 @words W2 | أماكن ومواقف محرجة | Places and mishaps
 el contratiempo | عائق طارئ | setback, mishap | Tuvimos un pequeño contratiempo con los billetes. | واجهنا عائقًا صغيرًا بخصوص التذاكر. | We had a small setback with the tickets. | 🚧
 el callejón | الزقاق | alley | El callejón no tenía salida. | لم يكن للزقاق مخرج. | The alley was a dead end. | 🧱
-el mirador | المطلّ | viewpoint | Desde el mirador se ve toda la bahía. | من المطلّ تُرى الخليج كله. | From the viewpoint you can see the whole bay. | 🔭
+el mirador | المطلّ | viewpoint | Desde el mirador se ve toda la bahía. | من المطلّ يُرى الخليج كله. | From the viewpoint you can see the whole bay. | 🔭
 el acantilado | الجرف البحري | cliff | No te acerques tanto al acantilado. | لا تقترب كثيرًا من الجرف. | Don't get so close to the cliff. | 🪨
 pintoresco | جميل وله طابع خاص | picturesque | Es un barrio pintoresco de casas blancas. | إنه حي ذو طابع خاص، بيوته بيضاء. | It's a picturesque district of white houses. | 🏘️
 animado | مليء بالحياة | lively | El puerto está muy animado por la noche. | الميناء مليء بالحياة ليلًا. | The harbour is very lively at night. | 🎉

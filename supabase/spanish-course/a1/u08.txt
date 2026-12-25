@@ -163,7 +163,7 @@ rule | mucho قبل الاسم: mucho pan. وبعد الفعل لا يتغيّر
 ? Estas naranjas son ___ buenas. | muy / muchas / mucho | قبل الصفة: muy. | Before an adjective: muy.
 ? No quiero postre: por la noche como ___. | poco / poca / muy | بعد الفعل ولا يتغيّر: poco. | After a verb, no change: poco.
 # de cien a mil | من مئة إلى ألف | From 100 to 1,000
-rule | 100 = cien، ومع رقم بعدها ciento: ciento veinte. | 100 = cien, but with another number after it, ciento: ciento veinte.
+rule | 100 = cien، ومع رقم أصغر بعدها ciento: ciento veinte. | 100 = cien, but with a smaller number after it, ciento: ciento veinte.
 rule | المئات تتبع الاسم: doscientos libros، doscientas casas. | The hundreds match the noun: doscientos libros, doscientas casas.
 rule | احفظ الشواذ: quinientos (500)، setecientos (700)، novecientos (900). | Learn the irregular ones: quinientos (500), setecientos (700), novecientos (900).
 - ciento uno | مئة وواحد، 101 | one hundred and one, 101

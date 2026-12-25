@@ -33,7 +33,7 @@ rule | الراوي يتحكم في ما نعرفه: El narrador dosifica la inf
 - mantener en vilo | يُبقي في ترقّب | to keep in suspense
 - a ojos de | في نظر | in the eyes of
 > La autora nos mantiene en vilo hasta la última página. | تُبقينا الكاتبة في ترقّب حتى الصفحة الأخيرة. | The author keeps us in suspense to the last page.
-> Vemos la guerra a ojos de un niño de seis años. | نرى الحرب بعيني طفل في السادسة. | We see the war through the eyes of a six-year-old.
+> A ojos del niño, el abuelo lo sabe todo. | في نظر الطفل، الجد يعرف كل شيء. | In the boy's eyes, his grandfather knows everything.
 ? La trama gira ___ torno a un reloj parado. | en / a / de | العبارة: girar en torno a. | The phrase: girar en torno a.
 ? El relato ___ en plena tormenta, sin presentar a nadie. | arranca / arrastra / arregla | يبدأ فجأة: arrancar. | It opens abruptly: arrancar.
 ? El suspense nos mantuvo en ___ toda la noche. | vilo / hilo / velo | العبارة: mantener en vilo. | The phrase: mantener en vilo.

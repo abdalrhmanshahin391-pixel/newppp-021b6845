@@ -96,7 +96,7 @@ rule | tienes que أقوى: واجب. وdeberías ألطف: نصيحة. | tienes
 ? Deberíamos ___ más agua en verano. | beber / bebemos / bebido | بعد deberíamos المصدر. | After deberíamos, the infinitive.
 ? Vosotros ___ hacer más deporte. | deberíais / deberían / deberíamos | مع vosotros: deberíais. | With vosotros: deberíais.
 ? Los niños ___ acostarse antes. | deberían / debería / deberíais | مع ellos: deberían. | With ellos: deberían.
-? Tienes fiebre, Rana. No ___ salir hoy. | deberías / debería / deberíamos | نكلّم رنا بـ tú: deberías. | We say tú to Rana: deberías.
+? Tienes fiebre, Rana. No ___ salir hoy. | deberías / debería / deberían | نكلّم رنا بـ tú: deberías. | We say tú to Rana: deberías.
 # ¿Por qué no vas al médico? | لماذا لا تذهب إلى الطبيب؟ | Why don't you see a doctor?
 rule | اقتراح: ¿Por qué no + مضارع?: ¿Por qué no descansas un poco? | A suggestion: ¿Por qué no + present?: ¿Por qué no descansas un poco?
 rule | ¿Y si + مضارع?: ¿Y si vamos al parque? = ما رأيك لو نذهب إلى الحديقة؟ | ¿Y si + present?: ¿Y si vamos al parque? = How about going to the park?
@@ -208,5 +208,5 @@ rule | acabar de، dejar de، لكن volver a، empezar a. وبعدها كلها
 ? ¿Leo? Acaba ___ salir. | de / a / en | خرج للتو: acaba de salir. | He's just left: acaba de salir.
 ? He ___ de comer tanto pan. Ahora estoy mejor. | dejado / empezado / aprendido | توقفت عن: dejar de. | To give up: dejar de.
 ? Marta se ha roto ___ pierna. | la / su / las | مع أجزاء الجسم: la. | With parts of the body: la.
-? ¿Y ___ vamos a pie? Es más saludable. | si / sí / por qué | اقتراح: ¿Y si…? | A suggestion: ¿Y si…?
-? Mi ___ me ayuda a estar en forma. | entrenador / hábito / hueso | يساعدنا على اللياقة: el entrenador. | He helps us get fit: el entrenador.
+? ¿Y ___ vamos a pie? Es más saludable. | si / sí / tan | اقتراح: ¿Y si…? | A suggestion: ¿Y si…?
+? Mi ___ me ayuda a estar en forma. | entrenador / herida / hueso | يساعدنا على اللياقة: el entrenador. | He helps us get fit: el entrenador.

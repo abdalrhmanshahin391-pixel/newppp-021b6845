@@ -4,7 +4,7 @@
 el pariente | القريب (من العائلة) | relative | Omar es un pariente de mi madre. | عمر قريب لأمي. | Omar is a relative of my mother's. | 👪
 el sobrino | ابن الأخ أو الأخت | nephew | Mi sobrino tiene dos años. | ابن أخي عمره سنتان. | My nephew is two years old. | 👦
 el nieto | الحفيد | grandson | Su nieto estudia en Madrid. | حفيدها يدرس في مدريد. | Her grandson studies in Madrid. | 👨‍🎓
-el suegro | والد الزوج أو الزوجة، الحمو | father-in-law | Mi suegro cocina muy bien. | حمويَ يطبخ جيدًا جدًا. | My father-in-law cooks very well. | 👴
+el suegro | والد الزوج أو الزوجة، الحمو | father-in-law | Mi suegro cocina muy bien. | والد زوجتي يطبخ جيدًا جدًا. | My father-in-law cooks very well. | 👴
 la cuñada | أخت الزوج أو الزوجة، زوجة الأخ | sister-in-law | Mi cuñada se llama Rana. | زوجة أخي اسمها رنا. | My sister-in-law's name is Rana. | 👩
 el gemelo | التوأم | twin | Leo tiene un hermano gemelo. | لليو أخ توأم. | Leo has a twin brother. | 👬
 el bebé | الرضيع | baby | El bebé duerme mucho. | الرضيع ينام كثيرًا. | The baby sleeps a lot. | 👶

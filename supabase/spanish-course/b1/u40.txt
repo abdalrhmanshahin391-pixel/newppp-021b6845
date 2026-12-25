@@ -158,7 +158,7 @@ rule | اقرأ وابحث عن antes de que وعن cuando مع المستقبل
 > El ayuntamiento les dio permiso: una hora, con casco y linterna. | أعطتهما البلدية إذنًا: ساعة واحدة، مع خوذة ومصباح يدوي. | The council gave them permission: one hour, with helmets and a torch.
 > «Cuando oigáis la sirena, salid enseguida», les dijo un obrero en la entrada. | قال لهما عامل عند المدخل: «عندما تسمعان الصفارة اخرجا فورًا». | “When you hear the siren, come straight out,” a workman told them at the entrance.
 > En el tercer piso, una habitación daba a las viejas vías del tren. | في الطابق الثالث كانت غرفة تطل على سكة القطار القديمة. | On the third floor, one room looked out on the old railway line.
-> Samir puso la cinta allí mismo, y la voz llenó otra vez la habitación. | شغّل سمير الشريط هناك نفسه، فملأ الصوت الغرفة من جديد. | Samir played the tape right there, and the voice filled the room again.
+> Samir puso la cinta allí mismo, y la voz llenó otra vez la habitación. | شغّل سمير الشريط في المكان نفسه، فملأ الصوت الغرفة من جديد. | Samir played the tape right there, and the voice filled the room again.
 > En la pared, alguien había escrito a lápiz: «J. y R., 1973». Abajo sonó la sirena. | على الجدار كتب أحدهم بقلم رصاص: «J. وR.، 1973». وفي الأسفل انطلقت الصفارة. | Written on the wall in pencil: “J. and R., 1973.” Downstairs the siren sounded.
 ? Samir quiere entrar antes de que ___ la casa. | derriben / derriban / derribar | antes de que + subjuntivo. | antes de que + subjunctive.
 ? El permiso es para ___. | una hora / un día / una semana | una hora, con casco y linterna. | una hora, con casco y linterna.

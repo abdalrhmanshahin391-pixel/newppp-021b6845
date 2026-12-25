@@ -188,7 +188,7 @@ rule | السبب نقص شيء: por falta de + اسم: por falta de tiempo. | T
 > No pudimos abrir antes por falta de dinero. | لم نستطع أن نفتح قبل ذلك لنقص المال. | We couldn't open earlier for lack of money.
 ? Han convertido la fábrica ___ un museo. | en / a / de | convertir algo en. | convertir algo en.
 ? Solo se apuntaron dos: cancelaron el curso por ___ de alumnos. | falta / exceso / medio | نقص الطلاب: por falta de. | Not enough students: por falta de.
-? Temen que los jóvenes se ___ del pueblo. | vayan / van / irán | temer que + subjuntivo: vayan. | temer que + subjuntivo: vayan.
+? Temen que los jóvenes se ___ del pueblo. | vayan / van / iban | temer que + subjuntivo: vayan. | temer que + subjuntivo: vayan.
 ? Al final nos cansamos ___ esperar. | de / a / por | cansarse de. | cansarse de.
 ? Han venido diez familias, entre ___ la mía. | ellas / ellos / suyas | familias مؤنث: entre ellas. | familias is feminine: entre ellas.
 ? La vieja estación se ha ___ en una biblioteca. | convertido / convertida / convertir | بعد haber لا يتغيّر participio: convertido. | After haber the participio never changes: convertido.

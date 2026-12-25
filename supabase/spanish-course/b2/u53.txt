@@ -38,7 +38,7 @@ rule | لا أحد فوق القانون: Nadie está por encima de la ley. | No
 ? La ley me ___: no pueden echarme sin avisar. | ampara / amparo / amparan | الفاعل la ley: ampara. | The subject is la ley: ampara.
 ? Nadie, ni el director, está por ___ de la ley. | encima / cima / alto | العبارة: por encima de. | The phrase: por encima de.
 ? No te calles: haz ___ tus derechos. | valer / valor / vale | العبارة: hacer valer. | The phrase: hacer valer.
-? ¿Con ___ derecho abre usted mi correo? | qué / cuál / quién | العبارة: ¿con qué derecho? | The phrase: ¿con qué derecho?
+? ¿Con ___ derecho abre usted mi correo? | qué / cuánto / quién | العبارة: ¿con qué derecho? | The phrase: ¿con qué derecho?
 ? El casero entró en casa ___ mi permiso. ¡Qué falta de respeto! | sin / con / por | من دون إذن: sin permiso. | Without permission: sin permiso.
 # Reclamar con firmeza | نطالب بحزم | Complaining firmly
 rule | exigir que وpedir que + subjuntivo: Exijo que me respondan por escrito. | exigir que and pedir que + subjuntivo: Exijo que me respondan por escrito.

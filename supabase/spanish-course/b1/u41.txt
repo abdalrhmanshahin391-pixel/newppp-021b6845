@@ -110,7 +110,7 @@ rule | الوقت يتغيّر: hoy ← ese día، mañana ← al día siguiente
 > La directora nos dijo que habría cambios al día siguiente. | قالت لنا المديرة إنه ستكون هناك تغييرات في اليوم التالي. | The director told us there would be changes the next day.
 > Contestó que ya había enviado el contrato. | أجاب أنه كان قد أرسل العقد. | He replied that he had already sent the contract.
 ? «Vivo en Lima.» → En la entrevista dijo que ___ en Lima. | vivía / vivirá / viva | presente ← imperfecto. | presente → imperfecto.
-? «Os ayudaré.» → Marta nos prometió que nos ___. | ayudaría / ayudaba / ayude | futuro ← condicional. | futuro → condicional.
+? «Os ayudaré.» → Marta nos prometió que nos ___. | ayudaría / ayudó / ayude | futuro ← condicional. | futuro → condicional.
 ? «He perdido la llave.» → Contó que ___ perdido la llave. | había / habría / hay | perfecto ← había + participio. | perfecto → había + participle.
 ? «Mañana firmo.» → Dijo que firmaba ___. | al día siguiente / el día anterior / ayer | mañana ← al día siguiente. | mañana → al día siguiente.
 ? «No conozco a nadie.» → Dijo que no ___ a nadie. | conocía / conoció / conocería | presente ← imperfecto. | presente → imperfecto.

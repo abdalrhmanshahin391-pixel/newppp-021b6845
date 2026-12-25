@@ -105,12 +105,12 @@ rule | مَن فعله بـ por parte de: la compra del solar por parte del banc
 - la toma de decisiones | اتخاذ القرارات | decision-making
 - por parte de | من جانب | by, on the part of
 - la falta de acuerdo | غياب الاتفاق | lack of agreement
-> «Fuerte subida del precio del aceite». | «ارتفاع حاد في سعر الزيت». | “Sharp rise in the price of oil.”
+> «Fuerte subida del precio del aceite». | «ارتفاع حاد في سعر الزيت». | “Sharp rise in the price of cooking oil.”
 > La puesta en marcha del plan depende del ministerio. | يتوقف بدء تنفيذ الخطة على الوزارة. | Launching the plan depends on the ministry.
 ? El paro baja lentamente. → ___ del paro | Lenta bajada / Lento bajada / Lentamente bajada | bajada مؤنث وتحتاج صفة: lenta. | bajada is feminine and needs an adjective: lenta.
 ? Llegan los turistas. → la llegada ___ turistas | de los / los / a los | الفاعل يأخذ de. | The subject takes de.
 ? Todos toman decisiones. → la ___ de decisiones | toma / tomada / tomadura | العبارة: la toma de decisiones. | The phrase: la toma de decisiones.
-? la venta del edificio por ___ de un inversor | parte / causa / medio | مَن فعله: por parte de. | The doer: por parte de.
+? Un inversor vende el edificio. → la venta del edificio por ___ de un inversor | parte / falta / culpa | مَن فعله: por parte de. | The doer: por parte de.
 ? Ponen en marcha la app. → la ___ en marcha de la app | puesta / ponida / posición | العبارة: la puesta en marcha. | The phrase: la puesta en marcha.
 ? Mejoran las condiciones. → la ___ de las condiciones | mejora / mejor / mejorada | mejorar ← la mejora. | mejorar → la mejora.
 

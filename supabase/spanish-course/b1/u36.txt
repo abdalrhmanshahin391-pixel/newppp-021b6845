@@ -128,7 +128,7 @@ rule | quedarse: الحال بعد حدث: Se quedó solo. Me quedé sin palabra
 ? Siempre se ___ nerviosa antes de un examen. | pone / hace / queda | شعور مؤقت: ponerse nerviosa. | A passing mood: ponerse nerviosa.
 ? La noticia fue tan fuerte que me ___ sin palabras. | quedé / puse / hice | نتيجة: quedarse sin palabras. | A result: quedarse sin palabras.
 ? La película era tan larga que nos ___ dormidos. | quedamos / pusimos / hicimos | العبارة: quedarse dormido. | The phrase: quedarse dormido.
-? Cuando le dicen algo bonito, Pablo se ___ rojo. | pone / hace / queda | لون يأتي ويذهب: ponerse rojo. | A colour that comes and goes: ponerse rojo.
+? Cuando le dicen algo bonito, Pablo se ___ rojo. | pone / hace / convierte | لون يأتي ويذهب: ponerse rojo. | A colour that comes and goes: ponerse rojo.
 ? Después de la enfermedad, mi tío se ___ sordo. | quedó / puso / hizo | نتيجة تبقى بعد مرض: quedarse. | What an illness leaves behind: quedarse.
 ? Mi padre se ___ muy contento cuando leyó tu carta. | puso / hizo / volvió | شعور في لحظته: ponerse contento. | A mood of the moment: ponerse contento.
 # Volverse, hacerse, convertirse en | تغيّر يدوم | A lasting change

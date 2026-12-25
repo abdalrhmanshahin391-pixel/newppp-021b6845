@@ -167,12 +167,12 @@ rule | الراوي شيء لا إنسان: انتبه إلى ما يعرفه و
 > Me hilaron en un país, me tiñeron en otro y me cosieron en un tercero. | غزلوني في بلد، وصبغوني في آخر، وخاطوني في ثالث. | I was spun in one country, dyed in another and sewn in a third.
 > La mujer que me cosió tardó once minutos. De ella no habla mi etiqueta. | المرأة التي خاطتني احتاجت إلى إحدى عشرة دقيقة. بطاقتي لا تذكرها. | The woman who sewed me took eleven minutes. My label doesn't mention her.
 > Crucé dos océanos en un contenedor, apretada entre mil hermanas idénticas. | عبرتُ محيطين في حاوية، محشورة بين ألف أخت متطابقة. | I crossed two oceans in a container, squeezed among a thousand identical sisters.
-> Tú me compraste por menos de lo que cuesta un desayuno, y te pareció cara. | اشتريتني بأقل من ثمن فطور، وبدوتُ لك غالية. | You bought me for less than a breakfast costs, and thought me dear.
+> Tú me compraste por menos de lo que cuesta un desayuno, y te parecí cara. | اشتريتني بأقل من ثمن فطور، وبدوتُ لك غالية. | You bought me for less than a breakfast costs, and thought me dear.
 > Llevo un año en tu armario. Me has puesto dos veces. Sigo esperando. | أنا في خزانتك منذ عام. لبستني مرتين. وما زلت أنتظر. | I've been in your wardrobe for a year. You've worn me twice. I'm still waiting.
 ? La camiseta se fabricó ___. | en varios países / en un solo taller / en casa del dueño | غُزلت وصُبغت وخيطت في ثلاثة بلدان. | Spun, dyed and sewn in three countries.
 ? «De ella no habla mi etiqueta» denuncia que ___. | la trabajadora es invisible / la etiqueta es pequeña / la mujer era anónima por gusto | لا أحد يذكر من خاطتها. | Nobody mentions who sewed it.
 ? Las «mil hermanas idénticas» son ___. | otras camisetas / las trabajadoras / las flores del campo | قمصان متطابقة في الحاوية. | Identical T-shirts in the container.
-? El comprador pensó que la camiseta era ___. | cara / una ganga / de mala calidad | te pareció cara. | te pareció cara.
+? El comprador pensó que la camiseta era ___. | cara / una ganga / de mala calidad | تقول: te parecí cara. | It says: te parecí cara.
 ? El final critica sobre todo ___. | comprar sin necesidad / la moda masculina / el precio del transporte | لُبست مرتين في عام. | Worn twice in a year.
 ? El tono de la camiseta es ___. | irónico y melancólico / técnico y neutro / alegre y publicitario | تسخر وتنتظر. | It mocks, and it waits.
 # Seguir la cadena | نتبع السلسلة | Following the chain
