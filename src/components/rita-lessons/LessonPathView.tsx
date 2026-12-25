@@ -5,6 +5,7 @@ import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useS
 import type { ContentRequest } from "./admin/PathContentPanel";
 import type { PointerEvent as ReactPointerEvent } from "react";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { courseLanguage } from "@/lib/course-language";
 import { pathTitleFor } from "@/lib/path-titles-en";
 import { toast } from "@/lib/toast";
 import {
@@ -103,6 +104,7 @@ import { PathStopSheet } from "./PathStopSheet";
 import { useOffscreenStill } from "./useOffscreenStill";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import { learnerText as lt } from "@/lib/learner-language";
+import { wakeAudio } from "@/lib/voice/audio";
 import { useServiceOpen } from "@/components/plan/ServiceLock";
 
 const PathContentPanel = lazy(() => import("./admin/PathContentPanel"));
@@ -291,11 +293,11 @@ export function LessonPathView({
 }) {
   const saveFn = useServerFn(adminSavePathLayout);
   const learnerChoice = useLearnerLanguage().value;
-  // A learner who learns French or German through English reads the units and stops in English
-  // (admins edit the originals).
+  // A learner who learns French, Spanish or German through English reads the units and stops in
+  // English (admins edit the originals).
   const shownItems = useMemo(
     () =>
-      learnerChoice === "en" && !isAdmin
+      learnerChoice === "en" && (courseLanguage(language) || language === "de") && !isAdmin
         ? items.map((item) => ({ ...item, title: pathTitleFor(item.title, "en", language) }))
         : items,
     [isAdmin, items, language, learnerChoice],
@@ -649,10 +651,12 @@ export function LessonPathView({
       else if (exerciseMode(node.item) === "clips" && node.item.clip_ids?.length)
         // A film & GIF stop opens its own page (watch, understand, practise).
         void navigate({ to: "/path-clips/$itemId", params: { itemId: node.item.id } });
-      else if (exerciseMode(node.item) === "words" && node.item.word_count)
-        // A words stop opens its own page (meet the words, understand, practise).
+      else if (exerciseMode(node.item) === "words" && node.item.word_count) {
+        // A words stop opens its own page (meet the words, understand, practise). Its first word is
+        // said as it opens, which an iPad allows only if this tap opens the sound.
+        wakeAudio();
         void navigate({ to: "/path-words/$itemId", params: { itemId: node.item.id } });
-      else if (exerciseCount(node.item)) setSheet(node.item);
+      } else if (exerciseCount(node.item)) setSheet(node.item);
       else setHint(lt("لسا ما انضافت تمارين لهاي المحطة.", "This stop has no exercises yet."));
       return;
     }

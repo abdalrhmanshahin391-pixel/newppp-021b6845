@@ -56,6 +56,9 @@ export function HeaderResourcesMenu({
           <Link to="/books" data-mp-item onClick={close}>
             {arabic ? "المكتبة" : "Library"}
           </Link>
+          <Link to="/shadowing" data-mp-item onClick={close}>
+            {arabic ? "شادوينق" : "Shadowing"}
+          </Link>
           <button
             type="button"
             data-mp-item
@@ -66,6 +69,9 @@ export function HeaderResourcesMenu({
           >
             {arabic ? "جولة بيوزيوا" : "Tour of Uzywa"}
           </button>
+          <Link to="/about" data-mp-item onClick={close}>
+            {arabic ? "من نحن" : "About us"}
+          </Link>
           {showMobilePricing && (
             <Link to="/pricing" data-mp-item className="ub-mobile" onClick={close}>
               {arabic ? "الأسعار" : "Pricing"}

@@ -1,13 +1,17 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
-  centsPerRequest,
+  EMITH_MAX_PER_PURCHASE,
+  askedPack,
   clampSteps,
   isPaidPlan,
   mainPack,
   maxSteps,
+  mostInOnePurchase,
   packPrice,
-  stepsTotal,
+  packSaving,
+  packsInWords,
+  packsOnSale,
   topUpHref,
   type EmithPack,
 } from "./emith-packs.ts";
@@ -19,41 +23,88 @@ import {
   type GroqRequestStatus,
 } from "./groq-requests.ts";
 
-const pack: EmithPack = {
-  slug: "emith_250",
+const one = (requests: number, price_cents: number): EmithPack => ({
+  slug: `emith_pack_${requests}`,
   name: "Emith top-up",
-  requests: 250,
-  price_cents: 300,
+  requests,
+  price_cents,
   currency: "USD",
-};
+  max_quantity: 1,
+});
+/** The owner's prices, in no order (the page sorts them). */
+const PACKS = [one(1000, 500), one(250, 200), one(2000, 800), one(500, 300)];
+/** The old pack: 250 for $3 a step, up to 20 steps. */
+const OLD: EmithPack = { ...one(250, 300), slug: "emith_250", max_quantity: 20 };
 
-test("a top-up reads as its price and what one request costs", () => {
-  assert.equal(packPrice(pack), "$3");
+test("the four packs, smallest first, each at its own price", () => {
+  assert.deepEqual(
+    packsOnSale(PACKS).map((p) => [p.requests, packPrice(p)]),
+    [
+      [250, "$2"],
+      [500, "$3"],
+      [1000, "$5"],
+      [2000, "$8"],
+    ],
+  );
+  assert.equal(packsInWords(PACKS), "250 for $2, 500 for $3, 1,000 for $5 or 2,000 for $8");
+  assert.equal(packsInWords([OLD]), "250 for $3");
+  assert.equal(packsInWords([]), "");
   assert.equal(packPrice({ price_cents: 250, currency: "USD" }), "$2.50");
   assert.equal(packPrice({ price_cents: 300, currency: "JOD" }), "JD 3");
-  assert.equal(centsPerRequest(pack), "1.2¢");
-  assert.equal(topUpHref(pack), "/checkout?pack=emith_250");
+  assert.equal(topUpHref(PACKS[3]), "/checkout?pack=emith_pack_500");
 });
 
-test("a top-up is bought in steps: 250 for $3, 500 for $6, up to the pack's most", () => {
-  assert.equal(maxSteps(pack), 20);
+test("the saving shown is the real one against buying 250 at a time", () => {
+  // 500 = 2 x $2 - $3, 1,000 = 4 x $2 - $5, 2,000 = 8 x $2 - $8.
+  assert.deepEqual(
+    packsOnSale(PACKS).map((p) => packSaving(p, PACKS)),
+    [0, 100, 300, 800],
+  );
+  assert.equal(packSaving(OLD, [OLD]), 0);
+  assert.equal(packSaving({ ...one(500, 300), currency: "JOD" }, PACKS), 0);
+});
+
+test("one purchase adds 2,000 requests at most", () => {
+  assert.equal(EMITH_MAX_PER_PURCHASE, 2000);
+  for (const pack of PACKS) assert.equal(mostInOnePurchase(pack), 1);
+  // The old pack, before the new prices are applied: 8 x 250, not its own 20.
+  assert.equal(mostInOnePurchase(OLD), 8);
+  assert.equal(mostInOnePurchase({ requests: 2000, max_quantity: 5 }), 1);
+  assert.equal(mostInOnePurchase({ requests: 2500, max_quantity: 1 }), 0);
+  assert.equal(packsOnSale([one(2500, 900)]).length, 0);
+});
+
+test("a checkout address opens on its pack; an old link on the nearest one", () => {
+  const asked = (slug: string, qty?: unknown) => askedPack(PACKS, slug, qty)?.requests;
+  assert.equal(asked("emith_pack_1000"), 1000);
+  // Never more than one of a pack, whatever the address says.
+  assert.equal(asked("emith_pack_250", 8), 250);
+  assert.equal(asked("emith_250"), 250);
+  assert.equal(asked("emith_250", 4), 1000);
+  assert.equal(asked("emith_250", 5), 1000);
+  assert.equal(asked("emith_250", 20), 2000);
+  assert.equal(asked("emith"), 250);
+  assert.equal(asked("emith", "x"), 250);
+  // Before the new prices are applied the old pack is the one on sale.
+  assert.equal(askedPack([OLD], "emith_250")?.price_cents, 300);
+  assert.equal(askedPack([], "emith_250"), null);
+});
+
+test("extra call time keeps its steps, up to the pack's most", () => {
+  assert.equal(maxSteps({}), 20);
   assert.equal(maxSteps({ max_quantity: 40 }), 40);
   assert.equal(maxSteps({ max_quantity: 500 }), 100);
-  assert.equal(clampSteps(pack, 2), 2);
-  assert.equal(clampSteps(pack, 0), 1);
-  assert.equal(clampSteps(pack, 99), 20);
-  assert.equal(clampSteps(pack, "4"), 4);
-  assert.equal(clampSteps(pack, "x"), 1);
-  assert.deepEqual(stepsTotal(pack, 2), { requests: 500, price_cents: 600, currency: "USD" });
-  assert.equal(packPrice(stepsTotal(pack, 20)), "$60");
-  assert.equal(topUpHref(pack, 1), "/checkout?pack=emith_250");
-  assert.equal(topUpHref(pack, 4), "/checkout?pack=emith_250&qty=4");
+  assert.equal(clampSteps({}, 2), 2);
+  assert.equal(clampSteps({}, 0), 1);
+  assert.equal(clampSteps({}, 99), 20);
+  assert.equal(clampSteps({}, "4"), 4);
+  assert.equal(clampSteps({}, "x"), 1);
 });
 
-test("the pack on sale is the first real one", () => {
+test("a top-up button starts from the smallest real pack", () => {
   assert.equal(mainPack(undefined), null);
-  assert.equal(mainPack([{ ...pack, price_cents: 0 }]), null);
-  assert.equal(mainPack([pack, { ...pack, slug: "emith_600", requests: 600 }])?.slug, "emith_250");
+  assert.equal(mainPack([one(250, 0)]), null);
+  assert.equal(mainPack(PACKS)?.requests, 250);
 });
 
 test("only a paid plan may buy one", () => {

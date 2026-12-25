@@ -578,6 +578,7 @@ try {
   for (let n = 420; n <= 423; n++) await exec(`insert into auth.users values('${id(n)}',now())`);
   const emithStatus = (u, field) =>
     `select public.groq_request_status_for('${id(u)}')->>'${field}'`;
+  const emithStatusAll = (u) => `select public.groq_request_status_for('${id(u)}') as c`;
   const packGrant = (u, tx, env = "live", field = "bought") =>
     `select public.emith_pack_grant('${id(u)}','emith_250','${tx}','${env}')->>'${field}'`;
   // A sandbox payment is recorded but adds nothing; a live one adds 250, once per payment.
@@ -674,6 +675,65 @@ try {
   await denied(packSteps(424, "txn_steps_4", 21), "emith_pack_bad_quantity");
   await denied(packSteps(424, "txn_steps_5", 0), "emith_pack_bad_quantity");
   await expect(emithStatus(424, "bought"), "6250");
+  // Four cheaper packs (20261224110000_emith_top_up_packs.sql): one pack a purchase, 2,000 at most.
+  await exec(
+    "alter table public.emith_packs add column if not exists dodo_product_test text, add column if not exists dodo_product_live text",
+  );
+  await exec("update public.emith_packs set dodo_product_test='pdt_old' where slug='emith_250'");
+  const packs = await readFile(
+    new URL("../supabase/migrations/20261224110000_emith_top_up_packs.sql", import.meta.url),
+    "utf8",
+  );
+  await db.exec(packs);
+  await db.exec(packs);
+  checks++;
+  await expect(
+    "select string_agg(requests || ':' || price_cents || ':' || max_quantity, ' ' order by sort) from public.emith_packs where active",
+    "250:200:1 500:300:1 1000:500:1 2000:800:1",
+  );
+  // The old pack is off sale with its price and Dodo product as they were; the new ones have none.
+  await expect(
+    "select active || ':' || price_cents || ':' || dodo_product_test from public.emith_packs where slug='emith_250'",
+    "false:300:pdt_old",
+  );
+  await expect(
+    "select count(*)::int from public.emith_packs where active and (dodo_product_test is not null or dodo_product_live is not null)",
+    0,
+  );
+  // What was bought before stays; a payment already on its way for the old pack still counts.
+  await expect(emithStatus(424, "bought"), "6250");
+  await expect(packSteps(424, "txn_old_late", 4), "7250");
+  await expect(packSteps(424, "txn_old_late", 4, "granted"), "false");
+  const newPack = (u, size, tx, quantity = 1, field = "bought", env = "live") =>
+    `select public.emith_pack_grant('${id(u)}','emith_pack_${size}','${tx}','${env}',${quantity})->>'${field}'`;
+  await exec(`insert into auth.users values('${id(425)}',now())`);
+  // Each pack adds exactly its requests, once per payment.
+  await expect(newPack(425, 250, "txn_p_250"), "250");
+  await expect(newPack(425, 500, "txn_p_500"), "750");
+  await expect(newPack(425, 1000, "txn_p_1000"), "1750");
+  await expect(newPack(425, 2000, "txn_p_2000"), "3750");
+  await expect(newPack(425, 2000, "txn_p_2000", 1, "granted"), "false");
+  await expect(emithStatus(425, "bought"), "3750");
+  // The limit is one purchase's, not the learner's: the next one adds as much again.
+  await expect(newPack(425, 2000, "txn_p_2000_b"), "5750");
+  await expect(newPack(425, 2000, "txn_p_2000_c"), "7750");
+  await denied(newPack(425, 2000, "txn_p_two", 2), "emith_pack_bad_quantity");
+  await denied(newPack(425, 250, "txn_p_nine", 9), "emith_pack_bad_quantity");
+  await expect(newPack(425, 2000, "txn_p_test", 1, "bought", "sandbox"), "7750");
+  // Nothing over 2,000 in one purchase can be put on sale.
+  await denied(
+    "update public.emith_packs set max_quantity=2 where slug='emith_pack_2000'",
+    "emith_packs_one_purchase_check",
+  );
+  await denied(
+    "update public.emith_packs set active=true where slug='emith_250'",
+    "emith_packs_one_purchase_check",
+  );
+  // A price the owner changes later is not put back by running the file again.
+  await exec("update public.emith_packs set price_cents=900 where slug='emith_pack_2000'");
+  await db.exec(packs);
+  await expect("select price_cents from public.emith_packs where slug='emith_pack_2000'", 900);
+  await exec("update public.emith_packs set price_cents=800 where slug='emith_pack_2000'");
   // Who may call what: all of it is the server's.
   await expect(
     `select not has_function_privilege('authenticated','public.emith_board_take(uuid, text, integer)','EXECUTE') and not has_function_privilege('authenticated','public.emith_pack_grant(uuid, text, text, text, integer)','EXECUTE') and not has_function_privilege('anon','public.emith_pack_grant(uuid, text, text, text, integer)','EXECUTE') and not has_function_privilege('authenticated','public.emith_bought_left(uuid)','EXECUTE') and not has_table_privilege('authenticated','public.emith_pack_purchases','SELECT') and not has_table_privilege('anon','public.emith_packs','SELECT')`,
@@ -815,6 +875,172 @@ try {
   await exec("reset role");
   await exec("revoke select on public.user_roles from authenticated");
   await exec("set request.jwt.claim.sub = ''");
+
+  // An admin's test of 500 requests (20261224100000_emith_admin_test.sql): the same holds, prices
+  // and refusals as a learner's; the switch is for admins only, and only for their own account.
+  const adminTest = await readFile(
+    new URL("../supabase/migrations/20261224100000_emith_admin_test.sql", import.meta.url),
+    "utf8",
+  );
+  const learnerBefore = (await exec(emithStatusAll(440))).rows[0].c;
+  await db.exec(adminTest);
+  await db.exec(adminTest);
+  checks++;
+  // Nothing moved for a learner: the same status, word for word, before and after the file.
+  assert.deepEqual((await exec(emithStatusAll(440))).rows[0].c, learnerBefore);
+  checks++;
+  for (const n of [447, 448, 449]) await exec(`insert into auth.users values('${id(n)}',now())`);
+  await exec(`insert into public.user_roles values('${id(449)}','admin')`);
+  await exec("grant select on public.user_roles to authenticated");
+  /** Press the switch as this person, with their own sign-in. */
+  const press = async (u, on) => {
+    await exec(`set request.jwt.claim.sub = '${u ? id(u) : ""}'`);
+    await exec("set role authenticated");
+    try {
+      return (await exec(`select public.emith_admin_test_set(${on}) as c`)).rows[0].c;
+    } finally {
+      await exec("reset role");
+      await exec("set request.jwt.claim.sub = ''");
+    }
+  };
+  const testRows = "select count(*)::int from public.emith_admin_tests";
+  // A learner who calls the switch is refused, nothing is written, and nothing of theirs moves.
+  for (const [who, on, code] of [
+    [447, true, "emith_admin_only"],
+    [447, false, "emith_admin_only"],
+    [0, true, "groq_requests_signed_out"],
+  ]) {
+    await assert.rejects(press(who, on), (e) => e.message.includes(code));
+    checks++;
+  }
+  await expect(testRows, 0);
+  await expect(emithStatus(447, "left"), "500.0");
+  // Even a row written for a learner counts for nothing: the role is read again every time.
+  await exec(`insert into public.emith_admin_tests values('${id(447)}',true,1)`);
+  await expect(`select public.emith_test_period('${id(447)}') is null`);
+  await expect(emithStatus(447, "plan"), "starter");
+  await exec(`delete from public.emith_admin_tests where user_id='${id(447)}'`);
+  // An admin has no limit until they press; then a full 500, for them alone.
+  await expect(emithStatus(300, "unlimited"), "true");
+  let on = await press(300, true);
+  assert.deepEqual(
+    [on.unlimited, on.plan, on.limit, Number(on.left), on.period, on.test.answers, on.test.last],
+    [false, "admin", 500, 500, "test-1", 0, null],
+  );
+  checks++;
+  await expect(emithStatus(449, "unlimited"), "true"); // another admin is not touched
+  await expect(emithStatus(447, "left"), "500.0"); // nor a learner
+  // The same answers take the same from the admin and from a learner, to the thousandth.
+  const sum = (u, period) =>
+    `select coalesce((select used_milli from public.groq_request_usage where user_id='${id(u)}' and period=${period}),0)::int`;
+  const month = "to_char(clock_timestamp() at time zone 'Asia/Amman','YYYY-MM')";
+  const usual = [
+    ["page_translate", 520, 0, 430, 121, true, 477],
+    ["coach", 500, 256, 5000, 4000, true, 3675],
+    ["coach", 400, 0, 200, 100, false, 0],
+    ["book_text", 800, 0, 200, 0, true, 406],
+  ];
+  let total = 0;
+  for (const [tool, i, c, o, r, ok, takes] of usual) {
+    total += takes;
+    for (const u of [447, 300]) {
+      call = await holdId(u, tool);
+      await expect(settle(call, u, i, c, o, r, ok), String(takes));
+      await expect(sum(u, u === 300 ? "'test-1'" : month), total);
+    }
+  }
+  await expect(emithStatus(300, "left"), "495.4");
+  await expect(emithStatus(447, "left"), "495.4");
+  await expect(sum(300, month), 0); // the admin's month is never written
+  // What the last request took and cost, and the test so far; a learner's status has no such part.
+  const report = (await exec(`select public.groq_request_status_for('${id(300)}')->'test' as c`))
+    .rows[0].c;
+  assert.equal(report.answers, 3);
+  assert.deepEqual(
+    [report.last.tool, report.last.delivered, report.last.takenMilli, Number(report.last.costUsd)],
+    ["book_text", true, 406, 0.000406],
+  );
+  assert.ok(
+    Math.abs(Number(report.costUsd) - (0.0004769 + 0.00367404 + 0.000274 + 0.000406)) < 1e-9,
+  );
+  checks += 3;
+  await expect(`select public.groq_request_status_for('${id(447)}') ? 'test'`, false);
+  // A failed answer is said as it is: nothing taken.
+  call = await holdId(300, "cards");
+  await expect(settle(call, 300, 400, 0, 200, 0, false), "0");
+  await expect(
+    `select public.groq_request_status_for('${id(300)}')#>>'{test,last,delivered}'`,
+    "false",
+  );
+  // A board in a call takes from the 500 by its own tokens, once.
+  await exec(`insert into public.rita_v3_sessions values('${id(434)}','${id(300)}')`);
+  await exec(
+    `insert into public.free_talk_sessions(id,user_id,period_key,reserved_seconds,deadline,room_name) values('${id(434)}','${id(300)}','y',60,clock_timestamp()+interval '10 minutes','uzq-${"9".repeat(32)}')`,
+  );
+  const adminBoard = (ref, field) =>
+    `select public.emith_board_charge('${id(434)}','${ref}',100)->>'${field}'`;
+  await expect(adminBoard("board-ref-test-1", "takenMilli"), "71");
+  await expect(adminBoard("board-ref-test-1", "repeated"), "true");
+  await expect(sum(300, "'test-1'"), total + 71);
+  // The older whole-request take counts too, and call time stays without a limit.
+  await expect(many(300, 2, "taken"), "2");
+  await expect(sum(300, "'test-1'"), total + 2071);
+  await expect(`select public.free_talk_budget('${id(300)}')->>'unlimited'`, "true");
+  // Pressing 500 twice does not start again; back to no limit, and 500 again is a fresh 500.
+  on = await press(300, true);
+  assert.deepEqual([on.period, on.usedMilli], ["test-1", total + 2071]);
+  checks++;
+  // An answer still on its way when the test is left is charged to that test, not to the next.
+  const late = await holdId(300, "coach");
+  assert.equal((await press(300, false)).unlimited, true);
+  checks++;
+  await expect(emithStatus(300, "unlimited"), "true");
+  call = await holdId(300, "coach");
+  await expect(settle(call, 300, 500, 256, 5000, 4000), "0");
+  on = await press(300, true);
+  assert.deepEqual([on.period, on.usedMilli, on.test.last], ["test-2", 0, null]);
+  checks++;
+  await expect(settle(late, 300, 500, 256, 5000, 4000), "3675");
+  await expect(sum(300, "'test-1'"), total + 2071 + 3675);
+  await expect(sum(300, "'test-2'"), 0);
+  // At 0 the admin is refused as a learner is, bought requests are left alone, and the switch
+  // still answers.
+  await exec(`select public.emith_pack_grant('${id(300)}','emith_250','txn_admin_1','live')`);
+  await exec(`select public.emith_add_month('${id(300)}','test-2',499800)`);
+  call = await holdId(300, "coach");
+  await expect(`select held_milli from public.emith_calls where id='${call}'`, 200);
+  await expect(settle(call, 300, 520, 0, 430, 0), "200");
+  await expect(emithStatus(300, "left"), "0.0");
+  await denied(hold(300, "coach"), "groq_requests_used");
+  await denied(many(300, 2), "groq_requests_used");
+  await expect(adminBoard("board-ref-test-2", "boardsOff"), "true");
+  await expect(`select public.emith_bought_left('${id(300)}')`, 250);
+  assert.equal((await press(300, false)).unlimited, true);
+  checks++;
+  await holdId(300, "coach");
+  // The speed limit is a learner's too, in the test only.
+  await exec(`delete from public.groq_request_log where user_id='${id(300)}'`);
+  await press(300, true);
+  for (let i = 0; i < 15; i++) await holdId(300, "coach");
+  await denied(hold(300, "coach"), "groq_requests_slow_down");
+  // An admin who stops being one is back on their own plan and month at once.
+  await press(449, true);
+  await exec(`delete from public.user_roles where user_id='${id(449)}'`);
+  await expect(emithStatus(449, "plan"), "starter");
+  await expect(emithStatus(449, "left"), "500.0");
+  await assert.rejects(press(449, true), (e) => e.message.includes("emith_admin_only"));
+  checks++;
+  // The admin page: tests are not counted as charged to learners.
+  await exec(`set request.jwt.claim.sub = '${id(300)}'`);
+  await expect(
+    `select (select sum((t->>'charged_milli')::bigint) from jsonb_array_elements(public.emith_usage_summary(null)) t) = (select sum(charged_milli) from public.emith_calls where period not like 'test-%')`,
+  );
+  await exec("set request.jwt.claim.sub = ''");
+  // Who may call what: a signed-in person has the switch (admins only, above) and nothing else.
+  await expect(
+    `select has_function_privilege('authenticated','public.emith_admin_test_set(boolean)','EXECUTE') and not has_function_privilege('anon','public.emith_admin_test_set(boolean)','EXECUTE') and not has_function_privilege('authenticated','public.emith_test_period(uuid)','EXECUTE') and not has_function_privilege('authenticated','public.emith_test_report(uuid, text)','EXECUTE') and not has_function_privilege('authenticated','public.emith_hold_for(uuid, text)','EXECUTE') and not has_function_privilege('authenticated','public.groq_request_status_for(uuid)','EXECUTE') and not has_table_privilege('authenticated','public.emith_admin_tests','SELECT') and not has_table_privilege('authenticated','public.emith_admin_tests','UPDATE') and not has_table_privilege('anon','public.emith_admin_tests','SELECT')`,
+  );
+  await exec("revoke select on public.user_roles from authenticated");
 
   // Call time top-ups: extra hours on top of a plan with calls, used after the plan's own time.
   const callTime = await readFile(

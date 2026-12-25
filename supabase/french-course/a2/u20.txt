@@ -1,0 +1,209 @@
+@unit 20 | الأعياد والأقارب | Celebrations and relatives
+
+@words W1 | الأعياد والأقارب | Celebrations and relatives
+un oncle | عمّ، خال | uncle | J'ai un oncle à Lyon. | عندي عم في ليون. | I have an uncle in Lyon. | 👨
+une tante | عمّة، خالة | aunt | Elle a une tante très drôle. | عندها خالة مضحكة جدًا. | She has a very funny aunt. | 👩
+un cousin | ابن عم أو خال | cousin | Mon cousin arrive demain. | يصل ابن عمي غدًا. | My cousin arrives tomorrow. | 🧑
+un neveu | ابن الأخ أو الأخت | nephew | Son neveu a deux ans. | ابن أخته عمره سنتان. | Her nephew is two. | 👦
+une nièce | ابنة الأخ أو الأخت | niece | Ma nièce adore danser. | ابنة أخي تعشق الرقص. | My niece loves dancing. | 👧
+un jour férié | يوم عطلة رسمية | public holiday | Lundi, c'est un jour férié. | الاثنين عطلة رسمية. | Monday is a public holiday. | 📅
+un feu d'artifice | ألعاب نارية | fireworks | On regarde un feu d'artifice. | نشاهد ألعابًا نارية. | We're watching fireworks. | 🎆
+une bougie | شمعة | candle | Souffle la dernière bougie ! | انفخ الشمعة الأخيرة! | Blow out the last candle! | 🕯️
+une tradition | تقليد، عادة متوارثة | tradition | C'est une vieille tradition. | هذا تقليد قديم. | It's an old tradition. | 🏺
+fêter | يحتفل بـ | to celebrate | Nous allons fêter ton diplôme. | سنحتفل بشهادتك. | We're going to celebrate your degree. | 🥳
+réunir | يجمع | to bring together | Elle veut réunir toute la famille. | تريد أن تجمع العائلة كلها. | She wants to bring the whole family together. | 👨‍👩‍👧‍👦
+joyeux | سعيد، مبهج | happy, joyful | C'est un moment joyeux. | هذه لحظة سعيدة. | It's a joyful moment. | 😄
+* Joyeux {anniversaire}, Rana ! | عيد ميلاد سعيد يا رنا! | Happy birthday, Rana!
+* Bonne {année} à tous ! | سنة سعيدة للجميع! | Happy New Year, everyone!
+* Le 14 {juillet}, c'est la fête nationale en France. | الرابع عشر من تموز هو العيد الوطني في فرنسا. | The 14th of July is France's national day.
+* Pour l'Aïd, les enfants reçoivent des {cadeaux}. | في العيد يحصل الأطفال على هدايا. | For Eid, children get presents.
+* Mon {cousin} vient avec sa femme et ses enfants. | يأتي ابن عمي مع زوجته وأولاده. | My cousin is coming with his wife and children.
+* Toute la famille se {réunit} chez ma grand-mère. | تجتمع العائلة كلها عند جدتي. | The whole family gets together at my grandmother's.
+
+@lesson S1 | Félicitations ! | مبروك! | Congratulations!
+intro | نهنّئ ونتمنى ونقدّم هدية ونشكر: كلمات نحتاجها في كل مناسبة. | We congratulate, wish, give a present and say thank you: words for every occasion.
+sum | Félicitations ! Bon anniversaire ! C'est pour toi. – Oh, merci, il ne fallait pas ! | Félicitations ! Bon anniversaire ! C'est pour toi. – Oh, merci, il ne fallait pas !
+# Souhaiter | نتمنى للآخرين | Wishing people well
+rule | نتمنى بـ bon / bonne + اسم: Bon voyage، Bonne chance، Bonne année. | We wish with bon / bonne + noun: Bon voyage, Bonne chance, Bonne année.
+rule | للتهنئة: Félicitations ! أو Bravo ! وللمواساة: Je suis désolé pour toi. | To congratulate: Félicitations ! or Bravo ! To comfort: Je suis désolé pour toi.
+- Félicitations ! | مبروك! | Congratulations!
+- Bonne chance ! | حظًا سعيدًا! | Good luck!
+- Bonne fête ! | عيد سعيد! | Happy holiday!
+- Bon courage ! | الله يقويك! | Hang in there!
+- Meilleurs vœux ! | أطيب التمنيات! | Best wishes!
+> Tu te maries ? Félicitations, je suis très contente pour vous ! | ستتزوج؟ مبروك، أنا سعيدة جدًا لكما! | You're getting married? Congratulations, I'm so happy for you!
+> Tu as un examen demain ? Bonne chance ! | عندك امتحان غدًا؟ حظًا سعيدًا! | You have an exam tomorrow? Good luck!
+? Tu pars demain ? ___ voyage ! | Bon / Bonne / Bien | voyage مذكر: Bon. | voyage is masculine: Bon.
+? C'est le 1er janvier : ___ année ! | Bonne / Bon / Joyeux | année مؤنث: Bonne. | année is feminine: Bonne.
+? Vous avez réussi ? ___ ! | Félicitations / Bonne chance / Dommage | للتهنئة بنجاح. | To congratulate on a success.
+? Ton examen est demain ? Bonne ___ ! | chance / fête / nuit | قبل الامتحان: Bonne chance. | Before an exam: Bonne chance.
+? Il a beaucoup de travail : bon ___ ! | courage / appétit / anniversaire | عمل كثير: Bon courage. | A lot of work: Bon courage.
+? ___ anniversaire, maman ! | Joyeux / Joyeuse / Bonne | anniversaire مذكر. | anniversaire is masculine.
+# Offrir un cadeau | نقدّم هدية | Giving a present
+rule | عند تقديم الهدية: Tiens، c'est pour toi. أو Voilà un petit cadeau. | When giving a present: Tiens, c'est pour toi. or Voilà un petit cadeau.
+rule | offrir (يهدي) يُصرف مثل -er: j'offre، tu offres، il offre. | offrir (to give as a present) is conjugated like -er verbs: j'offre, tu offres, il offre.
+- Tiens, c'est pour toi. | خذ، هذه لك. | Here, it's for you.
+- Il ne fallait pas ! | لم يكن هناك داعٍ! | You shouldn't have!
+- Ça me fait plaisir. | هذا يسعدني. | It's my pleasure.
+- Ouvre-le ! | افتحها! | Open it!
+> Oh, merci ! C'est exactement mon parfum préféré ! | شكرًا! هذا عطري المفضل تمامًا! | Oh, thank you! It's exactly my favourite perfume!
+> Qu'est-ce que tu offres à ton père pour son anniversaire ? | ماذا تهدي أباك في عيد ميلاده؟ | What are you giving your father for his birthday?
+? Tiens, c'est ___ toi ! | pour / de / chez | هدية لك: pour toi. | A present for you: pour toi.
+? J'___ un livre à ma nièce. | offre / offres / offrent | مثل أفعال -er: j'offre. | Like -er verbs: j'offre.
+? Oh, merci ! Il ne ___ pas ! | fallait / faisait / faut | العبارة: Il ne fallait pas. | The phrase: Il ne fallait pas.
+? Ça me ___ plaisir. | fait / est / met | faire plaisir. | faire plaisir.
+? Le cadeau ? ___ vite ! | Ouvre-le / L'ouvre / Ouvre-la | الأمر: الضمير بعد الفعل. | Command: the pronoun goes after.
+? Merci ___ les fleurs ! | pour / à / avec | merci pour + اسم. | merci pour + noun.
+
+@words W2 | الهدايا والشكر | Gifts and thanks
+un bijou | قطعة مجوهرات | piece of jewellery | C'est un bijou en or. | هذه قطعة ذهبية. | It's a gold piece of jewellery. | 💍
+un bracelet | سوار | bracelet | Elle porte un bracelet bleu. | تلبس سوارًا أزرق. | She's wearing a blue bracelet. | 📿
+un parfum | عطر | perfume | Ce parfum sent bon. | رائحة هذا العطر جميلة. | This perfume smells nice. | 🧴
+un bouquet | باقة زهور | bunch of flowers | J'ai acheté un bouquet de roses. | اشتريت باقة ورد. | I bought a bunch of roses. | 💐
+une carte | بطاقة | card | Écris-lui une carte. | اكتب له بطاقة. | Write him a card. | 💌
+un invité | ضيف | guest | Un invité a apporté des fleurs. | أحضر أحد الضيوف زهورًا. | A guest brought flowers. | 🧑‍🤝‍🧑
+offrir | يهدي | to give (a present) | Je veux offrir un livre à Paul. | أريد أن أهدي بول كتابًا. | I want to give Paul a book. | 🎁
+recevoir | يستلم، يستقبل | to receive | C'est agréable de recevoir une lettre. | جميل أن يستلم الإنسان رسالة. | It's nice to receive a letter. | 📬
+remercier | يشكر | to thank | Je voudrais remercier mes parents. | أودّ أن أشكر والديّ. | I'd like to thank my parents. | 🙏
+emballer | يغلّف | to wrap | Vous pouvez emballer ce vase ? | هل يمكنك تغليف هذه المزهرية؟ | Can you wrap this vase? | 🎀
+embrasser | يقبّل، يعانق | to kiss, to hug | Je vais embrasser grand-mère. | سأقبّل جدتي. | I'm going to kiss Grandma. | 😘
+prêt | جاهز | ready | Tout est prêt pour ce soir. | كل شيء جاهز لهذا المساء. | Everything is ready for tonight. | ✅
+* Je lui ai {offert} un parfum. | أهديتها عطرًا. | I gave her some perfume.
+* Nous avons {reçu} une belle carte. | استلمنا بطاقة جميلة. | We received a lovely card.
+* Je vous {remercie} pour votre aide. | أشكركم على مساعدتكم. | Thank you for your help.
+* Ce {bracelet} est magnifique ! | هذا السوار رائع! | This bracelet is magnificent!
+* Elle a mis trente {bougies} sur le gâteau. | وضعت ثلاثين شمعة على الكعكة. | She put thirty candles on the cake.
+* Le bouquet est {prêt}, vous pouvez venir. | الباقة جاهزة، يمكنك أن تأتي. | The bouquet is ready, you can come.
+
+@lesson G1 | Lui et leur | الضميران lui وleur | The pronouns lui and leur
+intro | نقول «أعطيه، أكتب لهم» بـ lui وleur. نستعملهما مع أفعال بعدها à + شخص. | We say “I give him, I write to them” with lui and leur, used with verbs that take à + person.
+sum | parler à Paul ← je lui parle. téléphoner à mes parents ← je leur téléphone. | parler à Paul → je lui parle. téléphoner à mes parents → je leur téléphone.
+# Je lui parle, je leur écris | أكلمه، أكتب لهم | I talk to him, I write to them
+rule | à + شخص واحد = lui (له أو لها). à + أكثر من شخص = leur (لهم). | à + one person = lui (to him or her). à + several people = leur (to them).
+rule | مع: parler à، téléphoner à، écrire à، donner à، dire à، offrir à، répondre à. | With: parler à, téléphoner à, écrire à, donner à, dire à, offrir à, répondre à.
+rule | المكان قبل الفعل، وفي الماضي قبل avoir: Je lui ai écrit. | They go before the verb, and in the past before avoir: Je lui ai écrit.
+- Je lui parle. | أكلمه. / أكلمها. | I talk to him / her.
+- Je leur téléphone. | أتصل بهم. | I phone them.
+- Je lui ai dit non. | قلت له لا. | I said no to him.
+- Elle ne leur répond pas. | لا تجيبهم. | She doesn't answer them.
+> C'est l'anniversaire de Claire, je lui offre un livre. | اليوم عيد ميلاد كلير، سأهديها كتابًا. | It's Claire's birthday, I'm giving her a book.
+> Mes cousins sont loin, mais je leur écris souvent. | أولاد عمي بعيدون لكنني أكتب لهم كثيرًا. | My cousins are far away, but I often write to them.
+? Tu parles à Paul ? – Oui, je ___ parle. | lui / leur / le | à Paul: lui. | à Paul: lui.
+? Je téléphone à mes parents : je ___ téléphone. | leur / lui / les | à mes parents: leur. | à mes parents: leur.
+? Elle écrit à sa tante : elle ___ écrit. | lui / la / leur | à sa tante: lui للمؤنث أيضًا. | à sa tante: lui, for a woman too.
+? Tu as répondu aux voisins ? – Oui, je ___ ai répondu. | leur / les / lui | aux voisins: leur. | aux voisins: leur.
+? Je ne ___ dis pas la vérité, c'est une surprise pour elle ! | lui / la / leur | dire à quelqu'un: lui. | dire à quelqu'un: lui.
+? Qu'est-ce que tu ___ as offert, à tes nièces ? | leur / lui / les | à tes nièces: leur. | à tes nièces: leur.
+# le ou lui ? | le أم lui؟ | le or lui?
+rule | مفعول مباشر بلا à: voir، aimer، inviter، connaître، aider ← le، la، les. | Direct object, no à: voir, aimer, inviter, connaître, aider → le, la, les.
+rule | مفعول مع à: parler، dire، donner، demander، plaire ← lui، leur. | Object with à: parler, dire, donner, demander, plaire → lui, leur.
+rule | me وte وnous وvous للحالتين: Il me voit. Il me parle. | me, te, nous, vous work for both: Il me voit. Il me parle.
+- Je le vois. | أراه. | I see him.
+- Je lui parle. | أكلمه. | I talk to him.
+- Je les aide. | أساعدهم. | I help them.
+- Je leur donne la clé. | أعطيهم المفتاح. | I give them the key.
+> Je connais bien Omar : je le vois au bureau et je lui parle tous les jours. | أعرف عمر جيدًا: أراه في المكتب وأكلمه كل يوم. | I know Omar well: I see him at the office and talk to him every day.
+> Tu nous invites et tu nous demandes de cuisiner ? | تدعونا وتطلب منا أن نطبخ؟ | You invite us and ask us to cook?
+? Ma sœur ? Je ___ souvent. | l'aide / lui aide / leur aide | aider مباشر: l'. | aider is direct: l'.
+? Le directeur ? Je ___ téléphoné hier. | lui ai / l'ai / leur ai | téléphoner à: lui. | téléphoner à: lui.
+? Tes amis ? On ___ invite samedi ! | les / leur / lui | inviter مباشر: les. | inviter is direct: les.
+? Mes enfants ? Je ___ raconte une histoire le soir. | leur / les / lui | raconter à: leur. | raconter à: leur.
+? Nour ? Je ___ demandé son numéro. | lui ai / l'ai / leur ai | demander à: lui. | demander à: lui.
+? Ce chanteur ? Je ___ beaucoup. | l'aime / lui aime / leur aime | aimer مباشر، وقبل حرف علة: l'. | aimer is direct, and before a vowel: l'.
+
+@lesson G2 | Le futur simple | المستقبل البسيط | The simple future
+intro | مستقبل بكلمة واحدة: je parlerai (سأتكلم). نستعمله للوعود والخطط البعيدة والتوقعات. | A one-word future: je parlerai (I will speak). We use it for promises, distant plans and predictions.
+sum | المصدر + -ai، -as، -a، -ons، -ez، -ont. الشواذ: serai، aurai، irai، ferai، viendrai، pourrai. | Infinitive + -ai, -as, -a, -ons, -ez, -ont. Irregular: serai, aurai, irai, ferai, viendrai, pourrai.
+# je parlerai, tu finiras | سأتكلم، ستنهي | I will speak, you will finish
+rule | المصدر كاملًا + النهاية: parler ← je parlerai، finir ← tu finiras. | The whole infinitive + the ending: parler → je parlerai, finir → tu finiras.
+rule | أفعال -re تفقد e: prendre ← je prendrai، attendre ← il attendra. | -re verbs lose the e: prendre → je prendrai, attendre → il attendra.
+rule | النهايات مثل avoir: -ai، -as، -a، -ons، -ez، -ont. | The endings look like avoir: -ai, -as, -a, -ons, -ez, -ont.
+- je mangerai | سآكل | I will eat
+- tu finiras | ستنهي | you will finish
+- il partira | سيغادر | he will leave
+- nous prendrons | سنأخذ | we will take
+- vous attendrez | ستنتظرون | you will wait
+- elles danseront | سيرقصن | they will dance
+> Je t'aiderai, c'est promis ! | سأساعدك، هذا وعد! | I'll help you, I promise!
+> L'année prochaine, nous fêterons l'Aïd à Amman. | السنة القادمة سنحتفل بالعيد في عمّان. | Next year we'll celebrate Eid in Amman.
+? Demain, je ___ mes grands-parents. | visiterai / visitera / visiter | je: -ai. | je: -ai.
+? Tu ___ ton cadeau après le dîner. | ouvriras / ouvrira / ouvrirai | tu: -as. | tu: -as.
+? Nous ___ le train de midi. | prendrons / prendreons / prendront | prendr- + ons. | prendr- + ons.
+? Ils ___ devant la gare. | attendront / attendrons / attendra | ils: -ont. | ils: -ont.
+? Elle ___ ses études en juin. | finira / finiras / finirai | elle: -a. | elle: -a.
+? Vous ___ avec nous ? | mangerez / mangerai / mangeront | vous: -ez. | vous: -ez.
+# je serai, j'aurai, j'irai | سأكون، سيكون عندي، سأذهب | I'll be, I'll have, I'll go
+rule | جذور شاذة: être ← ser-، avoir ← aur-، aller ← ir-، faire ← fer-. | Irregular stems: être → ser-, avoir → aur-, aller → ir-, faire → fer-.
+rule | venir ← viendr-، voir ← verr-، pouvoir ← pourr-، vouloir ← voudr-، devoir ← devr-. | venir → viendr-, voir → verr-, pouvoir → pourr-, vouloir → voudr-, devoir → devr-.
+rule | النهايات لا تتغير: je serai، tu seras، il sera. | The endings stay the same: je serai, tu seras, il sera.
+- je serai là | سأكون هنا | I'll be there
+- tu auras faim | ستجوع | you'll be hungry
+- il ira à Paris | سيذهب إلى باريس | he'll go to Paris
+- nous ferons un gâteau | سنعمل كعكة | we'll make a cake
+- vous verrez | سترون | you'll see
+- ils viendront | سيأتون | they'll come
+> Un jour, tu seras grand et tu comprendras. | يومًا ما ستكبر وستفهم. | One day you'll be grown up and you'll understand.
+> Il fera beau demain, nous irons à la plage. | سيكون الجو جميلًا غدًا، سنذهب إلى الشاطئ. | It'll be nice tomorrow, we'll go to the beach.
+? Je ___ chez toi à huit heures. | serai / sera / seras | être ← ser-: je serai. | être → ser-: je serai.
+? Tu ___ vingt ans en mai ! | auras / seras / aura | العمر مع avoir: tu auras. | Age with avoir: tu auras.
+? Nous ___ au mariage samedi. | irons / allerons / iront | aller ← ir-. | aller → ir-.
+? Il ___ froid ce soir. | fera / faira / feras | faire ← fer-. | faire → fer-.
+? Mes cousins ___ de Paris. | viendront / veniront / viendrons | venir ← viendr-. | venir → viendr-.
+? Vous ___ rester dormir chez nous. | pourrez / pouvrez / pouvoir | pouvoir ← pourr-. | pouvoir → pourr-.
+
+@lesson R1 | La lettre de Marseille (2) : Le repas du vendredi | رسالة مرسيليا (2): غداء الجمعة | The letter from Marseille (2)
+intro | يوم الجمعة تجتمع العائلة، والجدة سلمى تحكي أخيرًا عن مادلين. | On Friday the family gets together, and Grandma Salma finally talks about Madeleine.
+sum | مادلين كانت جارة الجدة وصديقتها في عمّان، ثم ضاع العنوان. | Madeleine was Grandma's neighbour and friend in Amman, and then the address was lost.
+# Le repas du vendredi | غداء الجمعة | Friday lunch
+rule | اقرأ وابحث عن lui وleur: على من يعودان في كل مرة؟ | Read and find lui and leur: who do they stand for each time?
+- une maîtresse d'école | معلمة ابتدائي | a primary school teacher
+- déménager | ينتقل إلى بيت آخر | to move house
+- promettre | يَعِد | to promise
+- perdre | يفقد | to lose
+> Vendredi, toute la famille était à table et j'ai montré la lettre. | يوم الجمعة كانت العائلة كلها حول المائدة وأريتهم الرسالة. | On Friday the whole family was at the table and I showed the letter.
+> Ma grand-mère : « Madeleine était ma voisine et ma meilleure amie. » | جدتي: «كانت مادلين جارتي وأعز صديقاتي». | My grandmother: “Madeleine was my neighbour and my best friend.”
+> « Elle était maîtresse d'école ici, à Amman. Je lui apprenais l'arabe. » | «كانت معلمة هنا في عمّان. كنت أعلّمها العربية». | “She was a teacher here in Amman. I was teaching her Arabic.”
+> « En 1973, elle est rentrée à Marseille et je lui ai promis d'écrire. » | «في 1973 عادت إلى مرسيليا ووعدتها أن أكتب». | “In 1973 she went back to Marseille and I promised to write to her.”
+> « Mais nous avons déménagé, et j'ai perdu son adresse. » | «لكننا انتقلنا إلى بيت آخر وفقدت عنوانها». | “But we moved house, and I lost her address.”
+> Je lui ai dit : « Teta, l'adresse est sur l'enveloppe ! Nous lui écrirons ! » | قلت لها: «تيتا، العنوان على الظرف! سنكتب لها!» | I said to her, “Teta, the address is on the envelope! We'll write to her!”
+? La famille mange ensemble le ___. | vendredi / samedi / dimanche | Vendredi, toute la famille était à table. | Vendredi, toute la famille était à table.
+? Madeleine était ___ de Salma. | la voisine / la sœur / la cousine | Madeleine était ma voisine. | Madeleine était ma voisine.
+? Madeleine travaillait dans ___. | une école / un hôpital / une ferme | Elle était maîtresse d'école. | Elle était maîtresse d'école.
+? Salma apprenait à Madeleine ___. | l'arabe / le français / la cuisine | Je lui apprenais l'arabe. | Je lui apprenais l'arabe.
+? Madeleine est rentrée en France en ___. | 1973 / 1974 / 1983 | En 1973, elle est rentrée à Marseille. | En 1973, elle est rentrée à Marseille.
+? Lina veut ___ à Madeleine. | écrire / téléphoner / dire non | Nous lui écrirons ! | Nous lui écrirons !
+# Promettre et raconter | نعد ونحكي | Promising and telling
+rule | promettre à quelqu'un de + مصدر: Je lui ai promis de venir. | promettre à quelqu'un de + infinitive: Je lui ai promis de venir.
+rule | apprendre à = يتعلم، وأيضًا يعلّم شخصًا: Elle m'apprend le français. | apprendre means to learn, and also to teach someone: Elle m'apprend le français.
+- être à table | حول المائدة | to be at the table
+- montrer | يُري | to show
+- ma meilleure amie | أعز صديقاتي | my best friend
+- C'est promis ! | هذا وعد! | I promise!
+> Ils nous ont montré des photos de leur mariage. | أرونا صورًا من عرسهما. | They showed us photos of their wedding.
+> Je te promets de t'appeler ce soir. | أعدك أن أتصل بك هذا المساء. | I promise to call you tonight.
+? Je ___ ai promis de venir, à tes parents. | leur / les / lui | promettre à: leur. | promettre à: leur.
+? Il a promis ___ m'aider. | de / à / pour | promettre de + مصدر. | promettre de + infinitive.
+? Mon père m'a ___ à conduire. | appris / promis / perdu | علّمني: apprendre à. | Taught me: apprendre à.
+? Elle nous a ___ ses photos de vacances. | montré / montrée / montrer | مع avoir بلا مطابقة هنا. | With avoir, no agreement here.
+? Je serai à l'heure, c'est ___ ! | promis / perdu / dommage | وعد: c'est promis. | A promise: c'est promis.
+
+@lesson Q1 | Révision : unité 20 | مراجعة الوحدة 20 | Review: unit 20
+intro | مراجعة الأعياد والهدايا، وlui وleur، والمستقبل البسيط. | Review of celebrations, gifts, lui and leur, and the simple future.
+sum | راجعنا الوحدة 20. التالي: الانتقال إلى بيت جديد والمقارنة. | Unit 20 reviewed. Next: moving house and comparing.
+words
+# On fêtera ça ! | سنحتفل بهذا! | We'll celebrate that!
+rule | lui = له أو لها، leur = لهم. المستقبل: المصدر + النهاية، والشواذ: ser-، aur-، ir-، fer-. | lui = to him or her, leur = to them. Future: infinitive + ending; irregular: ser-, aur-, ir-, fer-.
+- Je lui offrirai une montre. | سأهديه ساعة. | I'll give him a watch.
+- On leur dira merci. | سنشكرهم. | We'll thank them.
+- Tu verras ! | سترى! | You'll see!
+- Bonne fête, maman ! | كل عام وأنتِ بخير يا أمي! | Happy Mother's Day, Mum!
+> Quand est-ce que tu leur annonceras la nouvelle ? | متى ستخبرهم بالخبر؟ | When will you tell them the news?
+> Nous serons vingt à table, il faudra beaucoup de chaises ! | سنكون عشرين حول المائدة، سنحتاج كراسي كثيرة! | There'll be twenty of us at the table, we'll need a lot of chairs!
+? Mes voisins ? Je ___ offert un gâteau. | leur ai / les ai / lui ai | offrir à: leur. | offrir à: leur.
+? Elle ___ contente de te voir. | sera / aura / serai | être ← ser-. | être → ser-.
+? Je téléphone à Emma et je ___ dis merci. | lui / la / leur | dire à Emma: lui. | dire à Emma: lui.
+? Il y ___ un grand feu d'artifice. | aura / sera / auront | سيكون هناك: il y aura. | There will be: il y aura.
+? Merci ___ ton cadeau ! | pour / à / avec | merci pour. | merci pour.
+? Vous ___ au marié et à la mariée : félicitations ! | direz / disez / dirons | dire ← dir-: vous direz. | dire → dir-: vous direz.
+? Le fils de mon frère, c'est mon ___. | neveu / cousin / oncle | ابن الأخ: neveu. | A brother's son: neveu.
+? Nous ___ à Marseille l'été prochain. | irons / sommes allés / allions | المستقبل: irons. | Future: irons.

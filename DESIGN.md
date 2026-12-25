@@ -8,12 +8,26 @@ under it grow into short dashes that point away from its centre and are pushed o
 back to faint dots. Black only, never coloured. Plain WebGL, no library; it draws only while on
 screen and holds still with reduced motion.
 
-Order: «Meet», Uzywa's cube (30px, its usual idle life) and «Uzywa Ultra» on one line; the headline
+Order: «Meet», Emith and «Uzywa Ultra» on one line; the headline
 «Learn a language by speaking it.», typed in letter by letter with a caret that blinks out; then
-the cube again, large (168–264px). No buttons here: «Start learning» stays in the top bar and the
+Uzywa's cube, large (168–264px). No buttons here: «Start learning» stays in the top bar and the
 next sections. The headline is the page's only `h1`, in Google Sans Flex 450 with its own size
 scale (107/72/56/40/44/36px at >1600/≤1600/≤1024/≤767/≤425/≤360). Keep it short and plain; do not
 add a subline or a second claim.
+
+**Emith in the first line** (Dec 2026, the owner's request, in place of a small cube;
+`EmithHeroFilm.tsx`, drawn by `emith-film/visit.ts` with the board films' pen): small, whole and
+standing on the words' own line. White coat, blue top, ink trousers, blue shoes: few lines and solid
+trousers, so she reads at this size. A 19-second visit, then again: she waves, drops through the gap
+and behind the headline onto the big cube (it squashes under her, and «Meet» and «Uzywa Ultra» close
+up), sits on it and says «Hallo!», «Bonjour!» or «Hello!» (one a visit) in a hand-drawn bubble; the
+cube listens (its real listening mood, with her voice) and says it back in a blue one; she claps,
+stands up, hops, and the cube throws her back up into the line, where the words make room. She is in
+front of the cube and always behind the words, so she never covers a letter. 100px tall, 88px on
+phones. (A first version, larger, cut at the desk, with a paper plane, was turned down by the owner:
+too big, half a body, and no paper plane.) Her place is kept from the first paint, she is fetched after
+the words, draws herself in over 1.4s, stops off the screen, and with reduced motion is one still
+picture and nothing else moves. Hidden from screen readers.
 
 ## Home introduction film (`IntroVideo`)
 
@@ -60,10 +74,24 @@ lessons (`HomeLessons`) → library (`HomeLibrary`) → games (`HomeGames`) → 
 - **Lessons:** drawn for the home page at the owner's wish («design it yourself»), not a
   screenshot: copy beside a path card on the lessons page's soft blue, level steps A1–C1, unit 1
   and its stops (words, grammar with audio, reading with clips, review) in Uzywa's blue.
-- **Library:** the black of /books (`.lb.lb-dark`), the cup of tea, the library's heading, three
-  shelves of covers that are really in the library (German stories by Uzywa, German medical books,
+- **Library:** the black of /books (`.lb.lb-dark`), Emith on her pile of books, the library's
+  heading, three shelves of covers that are really in the library (German stories by Uzywa, German medical books,
   English classics), and two real screenshots (`public/home/services/book-sheet.webp`,
   `book-reader.webp`) taken from the live site with no learner data in them.
+- **Emith in the library** (Dec 2026, the owner's request, in place of a cup of tea on two books;
+  `EmithLibraryFilm.tsx`, drawn by `emith-film/summit.ts` with the board films' pen): in a French
+  general's hat with a blue cockade, a white coat with a high blue collar, blue cuffs and light blue
+  epaulettes, a blue waistcoat and cape, white breeches and tall boots. She stands on a pile of five
+  books with the levels on their spines, A1 at the bottom and C1 under her boot, one hand in her
+  waistcoat, an open book in the other. On the black page she is white paper with black lines, so
+  her face stays the one of her other drawings; hat and boots are the page's black with a light
+  line. Her bun sits low at the back, under the hat. A 14-second round: she reads and turns a page,
+  looks up at you, a gust fills the cape and turns the pages, she catches her hat, laughs, winks and
+  reads on. 400px tall, 320px under 768px, always whole; her place is kept from the start. She is
+  fetched when the library is near, comes in over 1.7s (the books open out one after the other, then
+  she springs up like a pop-up book), draws 30 pictures a second at most and stops off the screen.
+  Reduced motion: one still picture. Hidden from screen readers. Checked by `summit.test.ts` and
+  `scripts/check-home-page.mjs`.
 - **Games:** a real screenshot of a Wordcraft round (`public/home/services/wordcraft.webp`) and the
   three game cards of /games (`.uz-play`, their own colours).
 - Screenshots are real captures of the site; replace them with new captures, never drawings.
@@ -149,6 +177,29 @@ look studied, our own code.
 - Runs only on screen in a visible tab. Reduced motion: one still frame, the first pose, no typing,
   no float. Checked by `scripts/check-feature-explorer.mjs` (dashes drawn and turning, typed title,
   pose changes on its own and on a tap, still under reduced motion).
+
+## About us (`/about`, `src/components/about`)
+
+Dec 2026, the owner's request; the facts are the owner's. English only. White, ink and the home page's
+type; the only blue is in Emith's drawing. Order: who we are beside Emith, why we built Uzywa, the
+two universities (the owner wants them before the middle of the page), two rows with real screenshots
+(the book reader, flashcards from the owner's own recording), Germany with a shelf of the library's
+German medical covers, AquaQBank on an ink card, one closing line. Linked from the footer's first column and from Resources.
+
+- **Words:** plain and without inflated claims. Other apps are spoken of in general, never by name.
+  «20,000+ questions», «500+ sources and PDFs» and «400+ students» are the owner's figures for
+  AquaQBank; change them only on the owner's word. No people are named.
+- **Universities:** the emblems stand for where the team studies. Keep the line that neither
+  university runs or endorses Uzywa, and keep the emblems as they are: no redrawing, no recolouring.
+  Yerevan's is the university's own line emblem on its own navy.
+- **Emith the surgeon** (`EmithSurgeonFilm.tsx`, drawn by `emith-film/operation.ts` with the board
+  films' pen): whole, in blue scrubs, dotted cap, mask and gloves, on a card of ruled paper. The
+  patient is an open book. A 17-second round: hands up, she takes a knot of scribble out of the page
+  with tweezers, drops it in the dish, puts in six blue stitches, the monitor's line turns into an even
+  beat, she pulls her mask down, smiles, gives a thumbs-up and winks, and the next page turns over. No
+  person is operated on and nothing bleeds. She draws herself in over 2s, plays 30 pictures a second
+  at most, stops off the screen, and is one still picture with reduced motion.
+- **Check:** `operation.test.ts` and `scripts/check-about-page.mjs`.
 
 ## Who can open what
 
@@ -337,7 +388,7 @@ picking a conversation up again.
 `/settings?section=account|security|plan|usage|billing` combines profile and plan management.
 The plan section has an «Emith top-up» row (Dec 2026): what is left this month and from top-ups, a
 red line at a fifth left or none, and the blue «Top up Emith» button to the checkout (the amount is
-chosen there; the hint says «$3 for every 250 Emith requests, as many as you need»); on a free
+picked there; the hint lists the packs on sale with their prices); on a free
 plan it says top-ups are for subscribers, with a link to the plans. Usage adds «… from top-ups» to
 the Emith requests line. The credits card's Emith number shows «+ 250 from top-ups», «You're running
 low.» (red, like its bar) at a fifth left, and a full-width ink «Top up Emith» pill when low or
@@ -627,8 +678,8 @@ groups of real links and the existing legal destinations stay available. Short
 opening copy and Start learning sit beside the links on desktop; on phones they
 stack above two link columns. A large decorative Uzywa wordmark closes the page,
 with one thin blue learning thread behind its letters. Existing bundled Noto Sans
-Arabic supports Arabic copy. No new font assets, image downloads, scroll listeners
-or automatic animations. Links have 44px hit areas,
+Arabic supports Arabic copy. No new font assets, image downloads or scroll
+listeners; the one animation is Emith's, below. Links have 44px hit areas,
 readable muted text, visible focus and RTL layouts. Full-screen study keeps its
 footer exclusion.
 
@@ -637,6 +688,17 @@ look), as first done for the blog: the blog's
 white surface with a thin `#e6e5e4` rule, ink `#181719` text, muted `#646365`, the grotesk
 font, 14px links, a lighter 500-weight heading, the black pill «Start learning» like the blog
 header, and a pale `#efeeed` wordmark. Layout, links and the blue thread are unchanged.
+
+**Emith on the letters** (Dec 2026, the owner's request; `EmithFooterFilm.tsx`, drawn by
+`emith-film/ledge.ts` with the board films' pen): she lies on top of the big UZYWA letters, cheek
+on her fist, feet in the air, and holds the end of the blue thread. With it she draws a flower, a
+heart, then a star, each one line; she looks up and smiles, taps the thread, and the drawing runs
+back into it and off behind the letters as a wave. The thread comes out of the U's opening, and
+makes one loop in the open air beside her where there is room (none on a phone). Each visit starts
+with the next drawing. Her lines are the footer's own text colour on its own surface, so the dark
+footer shows her in chalk. She is fetched only when the footer is within 900px, stops off the
+screen, and is one still picture with reduced motion; without her the footer keeps the plain
+thread. `scripts/check-footer.mjs` holds her place on the letters from 320 to 1920px.
 
 The study header keeps Back to lessons and optional PDF download. The lesson
 title and admin-preview notice remain available to screen readers. Visible sample
@@ -690,18 +752,17 @@ It is look only: nothing is charged or sent; the buttons and codes say payments 
 2026 the button «Continue to secure payment» opens Dodo Payments' hosted checkout (Dodo takes the
 card on its own page) and Dodo brings the learner back to /checkout/success.
 
-The same page sells an **Emith top-up** (`/checkout?pack=emith_250&qty=4`, Dec 2026): «Top up
-Emith», the price with the requests beside it («$12.00 / 1,000 requests»), then, in place of the
-plan switcher, − / + (36px outlined circles) around «1,000 requests» with «$3.00 for every 250»
-under them (1 to `max_quantity` steps; the amount from the pricing page, kept through sign-in), the
-line «1,000 Emith requests · A top-up, your plan stays the same · Used after your monthly requests»,
-two figures («1,000 / Emith requests», «200 / boards in calls»), «They don't expire while you're
-subscribed. Buy again whenever you like.», and «Pay $12.00» with «It does not renew; buy again
-whenever you like.». Top-ups are for subscribers: signed in on a free plan, an orange note above
-the button says «Top-ups are for subscribers. Choose a plan first…» and the pay button is grey and
-disabled. The pack has its own one-time Dodo product (`emith_packs
-.dodo_product_test` / `dodo_product_live`, $3) sold with the quantity; the webhook adds requests × quantity once per
-payment (`emith_pack_grant(…, p_quantity)`) and leaves the plan as it is.
+The same page sells an **Emith top-up** (`/checkout?pack=emith_pack_500`, Dec 2026): «Top up
+Emith», the price with the requests beside it («$3.00 / 500 requests»), then the four packs side by
+side (requests over price, 56px tall, the picked one white), always in view, also on a phone where
+the rest folds under «Details». Under them the line «500 Emith requests · A top-up, your plan stays
+the same · Used after your monthly requests», two figures and «They don't expire while you're
+subscribed. Buy again whenever you like.». One purchase is one pack, 2,000 requests at most (the
+server and a check on `emith_packs` refuse more); there is no limit on buying again. An old link
+(`pack=emith_250&qty=4`) opens on the nearest pack. Top-ups are for subscribers: on a free plan the
+form is not shown, only «Top-ups are for subscribers» and the way to the plans. Each pack has its own
+one-time Dodo product (`emith_packs.dodo_product_test` / `dodo_product_live`); the webhook adds its
+requests once per payment (`emith_pack_grant`) and leaves the plan as it is.
 
 ## Learn (`/learn`) and Games (`/games`): the home page's frame
 
@@ -828,27 +889,29 @@ sign-in (`free_talk_budget_mine`), like the Emith number, so it does not depend 
 the card is titled «Admin» for admins.
 
 **Emith top-up** (`EmithTopUpCard`, `emith-top-up-card.css`, Dec 2026): Emith requests on top of a
-plan, for subscribers, **in any amount and as often as the learner likes**: steps of the pack (250
-for $3 a step, so 500 for $6 … 5,000 for $60), up to `emith_packs.max_quantity` steps (20) in one
-payment (`emith_packs`; 20261204100000, 20261210150000). No «once» anywhere. It sits under the row
+plan, for subscribers, in **four packs** at the owner's prices of Dec 24 2026: 250 for $2, 500 for
+$3, 1,000 for $5, 2,000 for $8 (`emith_packs`; 20261224110000). One purchase is one pack, so 2,000 at
+most, and the learner may buy again as often as they like. Before that it was $3 for every 250, in
+steps; that pack is kept switched off for payments already made. It sits under the row
 (under Books Reader), 44px down: a grey card in the plans' colour (24px corners, 28px padding) in
 three columns. Start: Emith (the home page's pixel-art idea pose, 150px) standing on the card's
 bottom edge. Middle: «Add-on» (white pill, blue text, a bolt) and «For subscribers», «Emith top-up»
-(28 to 34px), one line («Ran out before the 1st? Add as many Emith requests as you need, and come
-back for more whenever you like.») and three facts with blue checks in white dots («Used after your
-monthly requests», «Kept while you're subscribed», «Buy again any time»). End: a white builder
-(20px corners, soft shadow, max 440px): «How many?» and «$3 for every 250», then − / + (44px grey
-circles) around the amount (40px, «Emith requests»), a meter of 20 steps (30px, 4px gaps; filled
-steps blue, empty #ececf2) with a transparent range input over it for taps, drags and keys, the
-scale «250 … 5,000», a hairline, and the price (32px) with «N boards in calls» beside the ink pill
-«Top up» whose arrow nudges on hover. Emith cheers on hover and for a moment whenever the amount
-changes. Signed out, the pill goes to sign-up and then the checkout with the amount; on a free
+(28 to 34px), one line («Ran out before the 1st? Pick a pack of Emith requests, and come back for
+another whenever you like.») and three facts with blue checks in white dots («Used after your
+monthly requests», «Kept while you're subscribed», «Buy again any time»). End: a white panel
+(20px corners, soft shadow, max 440px): «Pick a pack» and «Bigger packs cost less per request», then
+one row a pack (48px, 14px corners, a radio dot; the picked one ringed in blue): the requests, a small
+blue «Save $3», the price. The saving is worked out from the table against buying the smallest pack
+again and again, and shows only when there is one. Then a hairline, and the price (32px) with
+«$3 less than buying 250 at a time» (or «Paid once, never renews») beside the ink pill
+«Top up» whose arrow nudges on hover. Emith cheers on hover and for a moment whenever the pick
+changes. Signed out, the pill goes to sign-up and then the checkout with the pack; on a free
 plan it reads «Choose a plan first» with a line under the facts and goes back up to the plans.
-Under 1060px Emith (92px) peeks over the top end corner and the builder's head makes room for her;
-under 760px the builder drops under the text. Logical sides throughout, so it mirrors on
+Under 1060px Emith (92px) peeks over the top end corner and the panel's head makes room for her;
+under 760px the panel drops under the text. Logical sides throughout, so it mirrors on
 right-to-left pages. Reduced motion: no fades. Hidden on «Pay once», and while no top-up is on sale.
 A question «What if my Emith requests run out?» says calls go on without new boards, and that a
-paid plan can add $3 for every 250, as many as needed, again whenever they like.
+paid plan can add a pack, naming each with its price, again whenever they like.
 
 **Books Reader** (`books_reader`, $17 a month, 10,000 Groq requests, no calls) is not a fifth card
 in that row: it sits under the row in a wide card of its own (`BooksReaderCard`,
@@ -1212,15 +1275,23 @@ moment; then one last ring opens out, the book grows to 106% (0.45s) and the scr
 Errors skip it and show the plain message as before. Reduced motion: no field, nothing turns,
 fades only.
 
-**The library on the sign-in page's black (Dec 2026, the owner's pick, `library-dark.css` and
-`LibraryTea.tsx`, under `.lb.lb-dark`).** Replaces the painted storybook night (removed with its
-pictures). Black, white and greys only, on top of the home page's look below:
-- **Top:** `PageHero` on #0c0c10 with `SplashField` in white marks (the sign-in page's field) as its
-  `art`, a ring opening out every 2.6s from a white line drawing of a cup of tea on two books
-  (`top`), its steam rising slowly in three curls and a soft light breathing under it; the marks stay
-  soft behind the words (`innerRef`). White title, light grey lead, the search the same white pill
-  (dark words, a black «Search», the blue focus ring), the counts in grey with white numbers. No
-  Emith, no epigraph. Reduced motion: no field, the steam still and faint.
+**The library on the sign-in page's black (Dec 2026, the owner's pick, `library-dark.css`, under
+`.lb.lb-dark`).** Black, white and greys, on top of the home page's look below; the scene at the top
+is the only colour besides the covers:
+- **Top (Dec 2026, the owner's pick, in place of the cup of tea):** `LibraryStar.tsx` and
+  `star/desert.ts`, passed to `PageHero` as `art` and `top`. A man of our own (short beard, long hair
+  swept back) in a plain brown robe with a cloth belt stands on a dune at night, a blue book with a
+  small star in his hand, looking up at one star. Emith's pen: off-white lines (#f6f4ee) on #0c0c10,
+  flat brown (#6c4430, shadow #38231a, light #906247), Uzywa's blue only on the book. The field of
+  faint white marks rings out from the star. The ground draws itself first, then he does, then the
+  star lights (3.4s); after that his robe, hair and the sand move in an 8s loop that closes on
+  itself. The dune sinks into the page's black and the title begins right under it, so nothing is
+  drawn behind words. Height `--ls-art`: 340 to 500px, at most 54% of the window, so the search stays
+  on the first screen. One canvas, no library; code and movement
+  (`public/media/library/desert-star.json`) load after the page and its place is kept; it stops off
+  the screen; reduced motion: one still picture. White title, light grey lead, the search the same
+  white pill (dark words, a black «Search», the blue focus ring), the counts in grey with white
+  numbers. No Emith, no epigraph.
 - **Page:** #0c0c10 all the way down. Pills, buttons, chips, tags and selects dark (#17171d with a
   white hairline); the chosen pill, the main button, the level chip and the active filters white with
   dark words. The category band is the black, blurred.
@@ -1228,6 +1299,27 @@ pictures). Black, white and greys only, on top of the home page's look below:
   pill; **shelves** on a faint white rail; the **book's window**, empty states, the reader's own
   books and the loading boxes dark too. Ratings keep their amber stars.
 - The site's top bar stays the white pill.
+
+**Regular and paid books (Dec 2026, the owner's request, `PaidBooks.tsx`, `paid-books.css`).** Once a
+book is for sale the library has two sides, and two large buttons at the very top (one dark pill,
+520px, the open side white) go between them. The desert scene starts right under them (92px down) and
+is that much shorter, so the search stays on the first screen. The paid side (`/books?view=paid`) is the same black
+page and the same rows as the regular one, with its own title and no search or category pills: the
+owner turned down a gold hall with arches, so no design of its own, no gold, no colour. A paid book is
+on its own side only: shelves, lists, totals and filter counts on the regular side leave it out
+(`library-paid.ts`); a search and the favourites find it, with its price on it. With nothing for sale
+there are no buttons.
+- **The price is the one difference:** a white paper tag, cut to a point with a hole, over the outer
+  edge of the cover (18px bold figures; it lifts with the book). A bought book's tag is a tick and
+  «Yours». Under the title: the Arabic name, then one line, «Pay once, keep it», «Open it any time» or
+  «With your plan». A book that is not locked yet has no tag, even when a price is set, so no
+  price shows for something that is not sold; none is ever made up. The book's window shows the price
+  and «Buy the book» in place of the reading buttons.
+- **Covers without words** (`scripts/german-vocab-books/build_covers.mjs`): woven cloth (green, blue,
+  wine), gold foil lines and corner ornaments, and a paper-cut scene in an arched opening; Uzywa's mark
+  in a gold ring at the foot. The title is always text beside the cover, never on it.
+- **Checks:** `scripts/check-library-look.mjs` (both sides, with and without a price) and
+  `scripts/check-own-books.mjs` (the books really open, for the right readers only).
 
 **The home page's look (Nov 2026, `library-look.css`, everything under `.lb`).** This sits on top
 of the rules below and replaces their look where they differ:
@@ -1324,6 +1416,16 @@ under its shelf (8 fixed tones in `src/lib/books.ts`). No points, coins, streaks
   (Standard Ebooks); «The Book of Five Rings» is a draft with a drawn cover until the admin uploads
   a file they have the right to use. Covers are 2:3 and show their own title band: no overlay is
   added by the page.
+- **French story shelf** (`supabase/french-books/`, 30 books, A1 to B2, the French twin of the German
+  one): 18 new stories by Uzywa and 12 old French classics told again in simple words. The covers are
+  drawn in code (`scripts/french-books/build_covers.py`): one flat scene each, with the title in
+  white on a dark box, like the German ones. They stand on the shelves the library already has.
+  «New arrivals» is left out for a learner when none of the newest books are in their language.
+- **Spanish story shelf** (`supabase/spanish-books/`, 30 books, A1 to B2, the Spanish twin of the French
+  one): 18 new stories by Uzywa and 12 old classics told again in simple words, with covers drawn the
+  same way (`scripts/spanish-books/build_covers.py`). They stand on the shelves the library already has.
+  The database sends at most 24 books of a shelf, of every language together: where that cuts a shelf,
+  the page adds the learner's own books, so none of theirs is missing.
 - **Labels are black and white:** the Uzywa mark replaces every category and shelf icon; the book sheet's
   category label is a black pill with the white mark and name; shelf heads show the white mark on a small black
   square; category buttons have black dots; shelf boards and sheet backgrounds lose the category tint. Covers

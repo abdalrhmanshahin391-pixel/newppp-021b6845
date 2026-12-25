@@ -1,10 +1,10 @@
 /* ===========================================================================
    The library on the sign-in page's black (Dec 2026, owner's pick), on top of library-look.css:
-   the whole page is #0c0c10 with white text. The top has the sign-in page's field of white marks
-   ringing out every 2.6s from a white cup of tea on two books, its steam rising slowly
-   (LibraryTea.tsx). Under it: the white search pill, dark pills (the chosen one white), the book of
+   the whole page is #0c0c10 with white text. The top is a hand-drawn night scene, a man on a dune
+   looking up at one star (LibraryStar.tsx), the only colour on the page: his brown robe and blue
+   book. Under it: the white search pill, dark pills (the chosen one white), the book of
    the week as a dark card with a hairline, shelves on a faint white rail, and the book's window
-   dark. Black, white and greys only. Everything is scoped to `.lb.lb-dark`.
+   dark. The rest is black, white and greys only. Everything is scoped to `.lb.lb-dark`.
    =========================================================================== */
 .lb.lb-dark {
   --lb-ink: #f5f5f7;
@@ -25,120 +25,25 @@
   color-scheme: dark;
 }
 
-/* ── The top: the field of white marks and the cup of tea ── */
+/* ── The top: the desert scene, its place above the words ── */
 .lb.lb-dark .ph-hero {
   --ph-ink: #f5f5f7;
   --ph-muted: #a4a4ae;
-  padding-top: 40px;
+  /* The picture's height: never so tall that the search leaves the first screen of a laptop. */
+  --ls-art: clamp(340px, min(16vw + 337px, 54vh), 500px);
+  padding-top: 0;
   background: var(--lb-black);
 }
-.lb.lb-dark .ph-hero .uz-splash-field {
-  -webkit-mask-image: linear-gradient(#000 62%, transparent);
-  mask-image: linear-gradient(#000 62%, transparent);
+.ls-place {
+  height: calc(var(--ls-art) + 6px);
 }
-.lt-tea {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  width: clamp(150px, 22vw, 200px);
-  aspect-ratio: 21 / 20;
-  margin: 0 auto 22px;
-  animation: lt-rise 1s cubic-bezier(0.22, 1, 0.36, 1) backwards;
-}
-.lt-tea > * {
-  grid-area: 1 / 1;
-}
-.lt-tea svg {
+/* It runs on under the words by half its height; there the dune has sunk into the page's black. */
+.ls-scene {
+  position: absolute;
+  inset: 0 0 auto;
   width: 100%;
-  height: 100%;
-  overflow: visible;
-}
-.lt-glow {
-  align-self: end;
-  width: 150%;
-  height: 60%;
-  margin-bottom: -16%;
-  border-radius: 50%;
-  background: radial-gradient(closest-side, rgb(255 255 255 / 0.1), transparent);
-  animation: lt-breathe 5s ease-in-out infinite alternate;
-}
-.lt-ln {
-  fill: none;
-  stroke: #f4f4f5;
-  stroke-width: 2.2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.lt-dim {
-  fill: none;
-  stroke: rgb(255 255 255 / 0.45);
-  stroke-width: 1.4;
-  stroke-linecap: round;
-}
-.lt-in {
-  fill: rgb(255 255 255 / 0.14);
-}
-.lt-steam path {
-  fill: none;
-  stroke: rgb(255 255 255 / 0.75);
-  stroke-width: 2;
-  stroke-linecap: round;
-  opacity: 0;
-  transform-box: fill-box;
-  transform-origin: 50% 100%;
-  animation: lt-steam 5.4s ease-in-out infinite;
-}
-.lt-steam path:nth-child(2) {
-  animation-delay: 1.8s;
-}
-.lt-steam path:nth-child(3) {
-  animation-delay: 3.6s;
-}
-@keyframes lt-steam {
-  0% {
-    opacity: 0;
-    transform: translateY(10px) scaleY(0.8);
-  }
-  25% {
-    opacity: 0.85;
-  }
-  75% {
-    opacity: 0.25;
-  }
-  100% {
-    opacity: 0;
-    transform: translateY(-26px) scaleY(1.15);
-  }
-}
-@keyframes lt-breathe {
-  from {
-    opacity: 0.6;
-  }
-  to {
-    opacity: 1;
-  }
-}
-@keyframes lt-rise {
-  from {
-    opacity: 0;
-    translate: 0 12px;
-  }
-  to {
-    opacity: 1;
-    translate: 0 0;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .lt-tea,
-  .lt-glow {
-    animation: none;
-  }
-  /* The steam stays, still and faint. */
-  .lt-steam path {
-    animation: none;
-    opacity: 0.45;
-  }
+  height: calc(var(--ls-art) * 1.5);
+  pointer-events: none;
 }
 
 /* The search stays one white pill, with dark words and a black «Search». */

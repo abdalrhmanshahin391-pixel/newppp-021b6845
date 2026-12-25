@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { EMITH_TOP_UP_HREF, emithAlertText, isEmithUsedUp } from "./emith-alerts.ts";
+import { emithAlertText, isEmithUsedUp } from "./emith-alerts.ts";
+import { EMITH_TOP_UP_HREF } from "./emith-packs.ts";
 import { GROQ_REQUESTS_USED_TEXT } from "./groq-requests.ts";
 
 test("a request turned away for used-up requests is recognised, however the page got it", () => {
@@ -24,7 +25,12 @@ test("a request turned away for used-up requests is recognised, however the page
 });
 
 test("the used-up text says how to go on", () => {
-  assert.match(GROQ_REQUESTS_USED_TEXT, /اشحن 250 طلب بـ\$3/);
+  assert.match(GROQ_REQUESTS_USED_TEXT, /اشحن طلبات من صفحة الأسعار/);
+  // No price or amount in words that no one updates when the packs change.
+  assert.doesNotMatch(GROQ_REQUESTS_USED_TEXT, /[\d$]/);
+  for (const level of ["low", "out"] as const)
+    for (const ar of [true, false])
+      assert.doesNotMatch(emithAlertText(level, 9, ar).description, /250|\$/);
   assert.match(GROQ_REQUESTS_USED_TEXT, /أول الشهر/);
 });
 
@@ -37,6 +43,6 @@ test("the toast's words, in the page's language", () => {
   assert.match(emithAlertText("out", 0, false).title, /used up/);
 });
 
-test("the top-up button opens the checkout for the pack", () => {
-  assert.equal(EMITH_TOP_UP_HREF, "/checkout?pack=emith_250");
+test("the top-up button opens the checkout, where a pack is picked", () => {
+  assert.equal(EMITH_TOP_UP_HREF, "/checkout?pack=emith");
 });

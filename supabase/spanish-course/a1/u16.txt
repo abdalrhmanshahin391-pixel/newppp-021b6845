@@ -1,0 +1,232 @@
+@unit 16 | السفر والذكريات | Travel and memories
+
+@words W1 | الفندق والأمتعة | Hotel and luggage
+el hotel | الفندق | hotel | El hotel está cerca del mar. | الفندق قريب من البحر. | The hotel is near the sea. | 🏨
+la maleta | حقيبة السفر | suitcase | Mi maleta pesa mucho. | حقيبتي ثقيلة جدًا. | My suitcase is very heavy. | 🧳
+el equipaje | الأمتعة | luggage | El equipaje está en el taxi. | الأمتعة في سيارة الأجرة. | The luggage is in the taxi. | 🛄
+la recepción | الاستقبال | reception | La recepción está abierta toda la noche. | الاستقبال مفتوح طوال الليل. | Reception is open all night. | 🛎️
+el recepcionista | موظف الاستقبال | receptionist | El recepcionista habla tres idiomas. | موظف الاستقبال يتكلم ثلاث لغات. | The receptionist speaks three languages. | 🤵
+la reserva | الحجز | booking | ¿Tiene usted una reserva? | هل عند حضرتك حجز؟ | Do you have a booking? | 📋
+reservar | يحجز | to book | Quiero reservar una mesa. | أريد أن أحجز طاولة. | I want to book a table. | 📲
+el pasaporte | جواز السفر | passport | ¿Dónde está mi pasaporte? | أين جواز سفري؟ | Where is my passport? | 🛂
+la toalla | المنشفة | towel | La toalla está en el baño. | المنشفة في الحمّام. | The towel is in the bathroom. | 🧖
+la planta | الطابق | floor, storey | Su habitación está en la tercera planta. | غرفتك في الطابق الثالث. | Your room is on the third floor. | 🏢
+el huésped | نزيل الفندق | (hotel) guest | El huésped pide otra almohada. | النزيل يطلب وسادة أخرى. | The guest is asking for another pillow. | 🙋
+la habitación doble | غرفة لشخصين | double room | La habitación doble cuesta ochenta euros. | الغرفة لشخصين بثمانين يورو. | The double room costs eighty euros. | 🛏️
+* Hemos {reservado} dos habitaciones. | حجزنا غرفتين. | We've booked two rooms.
+* Hago la {maleta} por la noche. | أجهّز الحقيبة في الليل. | I pack my suitcase at night.
+* Faltan dos {toallas} en el baño. | تنقص منشفتان في الحمّام. | Two towels are missing in the bathroom.
+* Los {huéspedes} desayunan a las ocho. | نزلاء الفندق يفطرون في الثامنة. | The guests have breakfast at eight.
+* Estamos en la segunda {planta}. | نحن في الطابق الثاني. | We are on the second floor.
+* Los {hoteles} del centro son caros. | فنادق وسط المدينة غالية. | The hotels in the centre are expensive.
+
+@lesson S1 | En el hotel | في الفندق | At the hotel
+intro | نصل إلى الفندق: نعطي اسمنا والحجز ونسأل عن الفطور، ثم نخبر الاستقبال بمشكلة في الغرفة. | We arrive at the hotel: we give our name and booking, ask about breakfast and report a problem with the room.
+sum | صرنا نقول: Tengo una reserva a nombre de… ونشتكي بلطف: Perdone، el aire no funciona. | We can say: Tengo una reserva a nombre de… And complain politely: Perdone, el aire no funciona.
+# Tengo una reserva | عندي حجز | I have a booking
+rule | عند الوصول: Tengo una reserva a nombre de Haddad. | On arrival: Tengo una reserva a nombre de Haddad.
+rule | بلا حجز: ¿Tienen una habitación libre? | Without a booking: ¿Tienen una habitación libre?
+rule | المدة مع para: para dos noches، para tres personas. | How long and how many take para: para dos noches, para tres personas.
+- a nombre de Haddad | باسم حداد | in the name of Haddad
+- para dos noches | لليلتين | for two nights
+- una habitación individual | غرفة لشخص واحد | a single room
+- con desayuno | مع الفطور | with breakfast
+- ¿A qué hora es el desayuno? | متى الفطور؟ | What time is breakfast?
+> Buenas tardes, tengo una reserva a nombre de Omar Haddad. | مساء الخير، عندي حجز باسم عمر حداد. | Good afternoon, I have a booking in the name of Omar Haddad.
+> Su habitación es la 204. Aquí tiene la llave. | غرفتك رقم 204. تفضّل المفتاح. | Your room is 204. Here is the key.
+? Tengo una reserva a ___ de Haddad. | nombre / planta / llave | العبارة: a nombre de. | The phrase: a nombre de.
+? Quiero una habitación ___ tres noches. | para / de la / hasta | المدة في الفندق مع para. | A hotel stay takes para.
+? Somos dos: una habitación ___, por favor. | doble / individual / sola | لشخصين: doble. | For two people: doble.
+? ¿Tienen una habitación ___ para esta noche? | libre / llena / ocupada | غرفة غير محجوزة: libre. | A room nobody has booked: libre.
+? ¿El precio es ___ desayuno? | con / a / en | مع الفطور: con desayuno. | With breakfast: con desayuno.
+? Aquí ___ la llave, señora. | tiene / tienes / es | مع usted: Aquí tiene. | With usted: Aquí tiene.
+# Hay un problema | عندنا مشكلة | There's a problem
+rule | شيء معطّل: El aire acondicionado no funciona. | Something is broken: El aire acondicionado no funciona.
+rule | شيء ناقص: Falta una toalla. Faltan dos toallas. | Something is missing: Falta una toalla. Faltan dos toallas.
+rule | نطلب بلطف: ¿Puede ayudarme، por favor? | Ask politely: ¿Puede ayudarme, por favor?
+- La ducha no funciona. | الدش معطّل. | The shower doesn't work.
+- No hay agua caliente. | لا يوجد ماء ساخن. | There is no hot water.
+- Hay mucho ruido. | الضجة كثيرة. | It's very noisy.
+- Lo siento mucho. | أنا آسف جدًا. | I'm very sorry.
+- Ahora mismo. | حالًا. | Right away.
+> Perdone, la tele de mi habitación no funciona. | عفوًا، التلفاز في غرفتي معطّل. | Excuse me, the TV in my room doesn't work.
+> Lo siento mucho, señor. Subimos ahora mismo. | أنا آسف جدًا يا سيدي. نصعد حالًا. | I'm very sorry, sir. We'll come up right away.
+? La lámpara no ___. | funciona / falta / abre | معطّل: no funciona. | Broken: no funciona.
+? ___ dos toallas en el baño. | Faltan / Falta / Hace | منشفتان جمع: faltan. | Two towels, plural: faltan.
+? No hay agua ___ en la ducha. | caliente / calor / calienta | صفة للماء: caliente. | We need an adjective: caliente.
+? No puedo dormir: hay mucho ___. | ruido / silencio / equipaje | الضجة تمنع النوم. | Noise keeps us awake.
+? Lo ___ mucho, señora. | siento / tengo / falta | الاعتذار: lo siento. | To apologise: lo siento.
+? ¿Puede ___, por favor? Hay un problema. | ayudarme / me ayudar / ayudarse | مع المصدر: ayudarme. | With the infinitive: ayudarme.
+
+@words W2 | السفر والطبيعة | Travel and landscape
+el viaje | الرحلة، السفر | trip, journey | El viaje dura cinco horas. | الرحلة تستغرق خمس ساعات. | The trip takes five hours. | ✈️
+el mar | البحر | sea | El mar está tranquilo hoy. | البحر هادئ اليوم. | The sea is calm today. | 🌊
+la montaña | الجبل | mountain | Hay un pueblo en la montaña. | توجد قرية في الجبل. | There is a village on the mountain. | ⛰️
+el desierto | الصحراء | desert | En el desierto las noches son frías. | في الصحراء الليالي باردة. | Nights are cold in the desert. | 🏜️
+la isla | الجزيرة | island | Mallorca es una isla de España. | مايوركا جزيرة إسبانية. | Majorca is a Spanish island. | 🏝️
+el paisaje | المنظر الطبيعي | landscape, scenery | El paisaje es muy verde en primavera. | المنظر أخضر جدًا في الربيع. | The scenery is very green in spring. | 🏞️
+el barco | السفينة، القارب | ship, boat | El barco sale del puerto. | السفينة تغادر الميناء. | The ship is leaving the port. | ⛵
+el castillo | القلعة | castle | El castillo está en la montaña. | القلعة على الجبل. | The castle is on the mountain. | 🏰
+el mapa | الخريطة (مذكر) | map (masculine) | Necesitamos un mapa de la ciudad. | نحتاج إلى خريطة للمدينة. | We need a map of the city. | 🗺️
+la postal | البطاقة البريدية | postcard | Esta postal es para mi abuela. | هذه البطاقة لجدتي. | This postcard is for my grandmother. | 💌
+el puerto | الميناء | port, harbour | Comemos pescado en el puerto. | نأكل السمك في الميناء. | We eat fish at the harbour. | ⚓
+precioso | رائع الجمال | beautiful, lovely | Es un lugar precioso. | هذا مكان رائع الجمال. | It's a beautiful place. | 😍
+* En el {puerto} hay barcos de todo el mundo. | في الميناء سفن من كل العالم. | There are ships from all over the world in the port.
+* Vamos a la isla en {barco}. | نذهب إلى الجزيرة بالسفينة. | We go to the island by boat.
+* Las {montañas} están blancas de nieve. | الجبال بيضاء من الثلج. | The mountains are white with snow.
+* Las playas de esta isla son {preciosas}. | شواطئ هذه الجزيرة رائعة. | The beaches on this island are beautiful.
+* ¡Buen {viaje}, Marta! | رحلة سعيدة يا مارتا! | Have a good trip, Marta!
+* Hay {castillos} muy antiguos en Jordania. | في الأردن قلاع قديمة جدًا. | There are very old castles in Jordan.
+
+@lesson G1 | El indefinido: hablé, comí | الماضي المنتهي | The simple past
+intro | عندما ينتهي الوقت (أمس، السنة الماضية) نستعمل ماضيًا من كلمة واحدة: Ayer visité un castillo. | When the time is over (yesterday, last year), we use a one-word past: Ayer visité un castillo.
+sum | hablar: hablé، hablaste، habló. comer: comí، comiste، comió. مع ayer وel año pasado. | hablar: hablé, hablaste, habló. comer: comí, comiste, comió. With ayer and el año pasado.
+# Visité, visitaste, visitó | أفعال -ar | -ar verbs
+rule | المفرد: visité، visitaste، visitó. الجمع: visitamos، visitasteis، visitaron. | Singular: visité, visitaste, visitó. Plural: visitamos, visitasteis, visitaron.
+rule | النبرة تغيّر المعنى: hablo (أتكلم)، habló (هو تكلّم). | The accent changes the meaning: hablo (I speak), habló (he spoke).
+rule | مع yo تتغيّر الكتابة: llegar ← llegué، sacar ← saqué. | With yo the spelling changes: llegar → llegué, sacar → saqué.
+- visité | زرتُ | I visited
+- compraste | اشتريتَ | you bought
+- viajó | هو سافر | he travelled
+- cenamos | تعشّينا | we had dinner
+- llegaron | وصلوا | they arrived
+> Ayer visité el castillo de Ajlun. | أمس زرتُ قلعة عجلون. | Yesterday I visited Ajloun Castle.
+> Mis tíos viajaron a Turquía el año pasado. | عمي وعمتي سافرا إلى تركيا السنة الماضية. | My aunt and uncle travelled to Turkey last year.
+? Ayer yo ___ una postal. | compré / compró / compra | مع yo: compré. | With yo: compré.
+? El lunes pasado Lina ___ a Málaga. | viajó / viajé / viaja | مع Lina: viajó. | With Lina: viajó.
+? ¿Tú ___ con el recepcionista ayer? | hablaste / habló / hablé | مع tú: hablaste. | With tú: hablaste.
+? Los turistas ___ tarde ayer. | llegaron / llegó / llegan | الجمع: llegaron. | Plural: llegaron.
+? Anoche nosotros ___ en el hotel. | cenamos / cenaron / cenasteis | مع nosotros: cenamos. | With nosotros: cenamos.
+? ¿Vosotros ___ fotos del desierto ayer? | sacasteis / sacaron / sacamos | مع vosotros: sacasteis. | With vosotros: sacasteis.
+# Comí, comiste, comió | أفعال -er و-ir | -er and -ir verbs
+rule | المفرد: comí، comiste، comió. الجمع: comimos، comisteis، comieron. | Singular: comí, comiste, comió. Plural: comimos, comisteis, comieron.
+rule | أفعال -ir مثلها تمامًا: salí، saliste، salió، salimos، salisteis، salieron. | -ir verbs are just the same: salí, saliste, salió, salimos, salisteis, salieron.
+rule | ver بلا نبرة: vi، viste، vio، vimos. | ver has no accents: vi, viste, vio, vimos.
+- comí | أكلتُ | I ate
+- saliste | خرجتَ | you went out
+- nació | وُلد | he was born
+- vimos | رأينا | we saw
+- perdieron | أضاعوا، خسروا | they lost
+> Mi abuelo nació en Irbid en 1950. | وُلد جدي في إربد سنة 1950. | My grandfather was born in Irbid in 1950.
+> Salimos del hotel y vimos el mar. | خرجنا من الفندق ورأينا البحر. | We left the hotel and saw the sea.
+? Ayer yo ___ pescado. | comí / comió / come | مع yo: comí. | With yo: comí.
+? Ana ___ su pasaporte la semana pasada. | perdió / perdí / pierde | مع Ana: perdió. | With Ana: perdió.
+? Nosotros ___ un barco muy grande ayer. | vimos / vieron / visteis | مع nosotros: vimos. | With nosotros: vimos.
+? El tren ___ a las ocho ayer. | salió / salí / sale | القطار مفرد: salió. | One train: salió.
+? Mis abuelos ___ muchos años en Kuwait. | vivieron / vivió / vivimos | الجمع: vivieron. | Plural: vivieron.
+? ¿Tú ___ la carta ayer? | escribiste / escribió / escribí | مع tú: escribiste. | With tú: escribiste.
+# Ayer, la semana pasada | أمس، الأسبوع الماضي | Yesterday, last week
+rule | مع وقت انتهى نستعمل هذا الماضي: ayer، anoche، el año pasado، en 2020. | With a time that is over we use this past: ayer, anoche, el año pasado, en 2020.
+rule | hace dos días = قبل يومين. hace un mes = قبل شهر. | hace dos días = two days ago. hace un mes = a month ago.
+rule | في إسبانيا: hoy he comido، لكن ayer comí. | In Spain: hoy he comido, but ayer comí.
+- ayer | أمس | yesterday
+- anoche | ليلة أمس | last night
+- la semana pasada | الأسبوع الماضي | last week
+- el año pasado | السنة الماضية | last year
+- hace tres días | قبل ثلاثة أيام | three days ago
+> Anoche dormí en un hotel muy tranquilo. | ليلة أمس نمتُ في فندق هادئ جدًا. | Last night I slept in a very quiet hotel.
+> Hace dos años viví seis meses en Quito. | قبل سنتين سكنتُ ستة أشهر في كيتو. | Two years ago I lived in Quito for six months.
+? ___ llegaron mis primos; hoy ya están en la playa. | Ayer / Mañana / Siempre | الفعل llegaron ماضٍ: ayer. | llegaron is past: ayer.
+? La semana ___ visité un castillo. | pasada / pasado / próxima | semana مؤنث، والماضي: pasada. | semana is feminine, and past: pasada.
+? ___ dos días compré este mapa. | Hace / Hay / Desde | قبل يومين: hace dos días. | Two days ago: hace dos días.
+? En 2019 yo ___ en Málaga. | trabajé / trabajo / trabajó | سنة انتهت، مع yo: trabajé. | A year that is over, with yo: trabajé.
+? El año ___ aprendí a nadar. | pasado / pasada / próximo | año مذكر، والماضي: pasado. | año is masculine, and past: pasado.
+? Ayer ___ a las seis de la mañana. | me levanté / me levanto / me levantar | أمس، مع yo: me levanté. | Yesterday, with yo: me levanté.
+
+@lesson G2 | Fui, hice, estuve, tuve | أفعال ماضية شاذة | Irregular past forms
+intro | أربعة أفعال نستعملها كل يوم لها ماضٍ خاص بلا نبرات: ir, hacer, estar, tener. | Four everyday verbs have a special past with no accents: ir, hacer, estar, tener.
+sum | fui (ذهبتُ، كنتُ)، hice (فعلتُ)، estuve (كنتُ في)، tuve (كان عندي). | fui (I went, I was), hice (I did), estuve (I was in a place), tuve (I had).
+# Fui, fuiste, fue | ذهبتُ، ذهبتَ، ذهب | I went, you went, he went
+rule | ir في الماضي: fui، fuiste، fue، fuimos، fuisteis، fueron. | The past of ir: fui, fuiste, fue, fuimos, fuisteis, fueron.
+rule | ser له الماضي نفسه: El viaje fue genial = كانت الرحلة رائعة. | ser has the same past: El viaje fue genial = the trip was great.
+rule | مع مكان: fui a = ذهبتُ إلى. | With a place: fui a = I went to.
+- Fui a la playa. | ذهبتُ إلى الشاطئ. | I went to the beach.
+- ¿Fuiste solo? | هل ذهبت وحدك؟ | Did you go alone?
+- Fue genial. | كان رائعًا. | It was great.
+- Fuimos en barco. | ذهبنا بالسفينة. | We went by boat.
+- Fueron a pie. | ذهبوا مشيًا. | They went on foot.
+> El verano pasado fuimos a una isla. | الصيف الماضي ذهبنا إلى جزيرة. | Last summer we went to an island.
+> El viaje fue largo, pero muy bonito. | كانت الرحلة طويلة لكنها جميلة جدًا. | The trip was long, but very nice.
+? Ayer yo ___ al museo. | fui / fue / voy | مع yo: fui. | With yo: fui.
+? El concierto de ayer ___ genial. | fue / fui / fueron | حفلة واحدة: fue. | One concert: fue.
+? Omar y yo ___ a la montaña el lunes pasado. | fuimos / fueron / fue | عمر وأنا = نحن: fuimos. | Omar and I = we: fuimos.
+? ¿Tú ___ en tren o en autobús ayer? | fuiste / fue / fui | مع tú: fuiste. | With tú: fuiste.
+? Mis padres ___ a Egipto en 2015. | fueron / fue / fuimos | الجمع: fueron. | Plural: fueron.
+? El año pasado fui ___ Turquía. | a / en / de | الذهاب إلى مكان: ir a. | To go to a place: ir a.
+# Hice, estuve, tuve | فعلتُ، كنتُ، كان عندي | I did, I was, I had
+rule | hacer: hice، hiciste، hizo، hicimos، hicisteis، hicieron. لاحظ z في hizo. | hacer: hice, hiciste, hizo, hicimos, hicisteis, hicieron. Notice the z in hizo.
+rule | estar: estuve، estuviste، estuvo، estuvimos، estuvisteis، estuvieron. | estar: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron.
+rule | tener: tuve، tuviste، tuvo، tuvimos، tuvisteis، tuvieron. | tener: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron.
+- ¿Qué hiciste ayer? | ماذا فعلت أمس؟ | What did you do yesterday?
+- Hizo frío. | كان الجو باردًا. | It was cold.
+- Estuve en casa. | كنتُ في البيت. | I was at home.
+- Estuvimos tres días. | بقينا ثلاثة أيام. | We were there for three days.
+- Tuvimos un problema. | كانت عندنا مشكلة. | We had a problem.
+> Estuve una semana en Cuba y no hice nada. | كنتُ أسبوعًا في كوبا ولم أفعل شيئًا. | I was in Cuba for a week and did nothing.
+> Ayer tuve un examen y después hice la cena. | أمس كان عندي امتحان ثم حضّرتُ العشاء. | Yesterday I had an exam and then I made dinner.
+? ¿Qué ___ tú el sábado pasado? | hiciste / hizo / hice | مع tú: hiciste. | With tú: hiciste.
+? Ayer ___ mucho calor. | hizo / hice / estuvo | الطقس في الماضي: hizo calor. | Weather in the past: hizo calor.
+? Yo ___ dos días en Petra el mes pasado. | estuve / tuve / estuvo | المكان مع estar، وyo: estuve. | A place takes estar, with yo: estuve.
+? Nosotros ___ un problema con la reserva. | tuvimos / estuvimos / tuvieron | عندنا مشكلة: tener، tuvimos. | To have a problem: tener, tuvimos.
+? Lina ___ una tarta ayer. | hizo / hice / hicieron | مع Lina: hizo. | With Lina: hizo.
+? Mis hermanos ___ en la playa ayer. | estuvieron / tuvieron / estuvo | المكان، والجمع: estuvieron. | A place, and plural: estuvieron.
+
+@lesson R1 | Lectura: Marta en Wadi Rum | نص للقراءة: مارتا في وادي رم | Reading: Marta in Wadi Rum
+intro | مارتا من سرقسطة زارت الأردن في الربيع. تكتب عن رحلتها في مدوّنتها الصغيرة. | Marta from Zaragoza visited Jordan in spring. She writes about her trip on her small blog.
+sum | فهمنا رحلة مارتا إلى وادي رم، وصرنا نحكي عن رحلة بترتيب: el primer día, al día siguiente. | We understood Marta's trip to Wadi Rum and can tell a trip in order: el primer día, al día siguiente.
+# Dos noches en el desierto | ليلتان في الصحراء | Two nights in the desert
+rule | اقرأ وابحث عن صيغ الماضي: كم فعلًا شاذًا وجدت؟ | Read and look for the past forms: how many irregular ones can you find?
+- la estrella | النجمة | star
+- la arena | الرمل | sand
+- el camello | الجمل | camel
+- al día siguiente | في اليوم التالي | the next day
+> En abril fui a Jordania con mi amiga Alba. Estuvimos ocho días. | في نيسان ذهبتُ إلى الأردن مع صديقتي ألبا. بقينا ثمانية أيام. | In April I went to Jordan with my friend Alba. We were there for eight days.
+> Primero visitamos Amán y Petra, y después fuimos al desierto de Wadi Rum. | أولًا زرنا عمّان والبتراء ثم ذهبنا إلى صحراء وادي رم. | First we visited Amman and Petra, and then we went to the Wadi Rum desert.
+> El primer día hizo mucho calor, pero subimos a un camello. | في اليوم الأول كان الجو حارًا جدًا لكننا ركبنا جملًا. | On the first day it was very hot, but we rode a camel.
+> Por la noche cenamos cordero y arroz con una familia muy amable. | في الليل تعشّينا لحم خروف وأرزًا مع عائلة لطيفة جدًا. | In the evening we had lamb and rice with a very kind family.
+> Dormimos en una tienda y vimos miles de estrellas. | نمنا في خيمة ورأينا آلاف النجوم. | We slept in a tent and saw thousands of stars.
+> Al día siguiente compré un recuerdo: una botella con arena de colores. | في اليوم التالي اشتريتُ تذكارًا: زجاجة فيها رمل ملوّن. | The next day I bought a souvenir: a bottle of coloured sand.
+? Marta fue a Jordania en ___. | abril / agosto / enero | النص: En abril fui a Jordania. | The text: En abril fui a Jordania.
+? Marta y Alba estuvieron ___ días en Jordania. | ocho / dos / quince | النص: Estuvimos ocho días. | The text: Estuvimos ocho días.
+? El primer día hizo ___. | calor / frío / viento | النص: hizo mucho calor. | The text: hizo mucho calor.
+? Marta y Alba cenaron con ___. | una familia / sus padres / unos turistas | النص: con una familia muy amable. | The text: con una familia muy amable.
+? Marta y Alba pasaron la noche en ___. | una tienda / un hotel / un barco | النص: Dormimos en una tienda. | The text: Dormimos en una tienda.
+? Marta compró ___. | una botella con arena / un mapa / una postal | النص: una botella con arena de colores. | The text: una botella con arena de colores.
+# Contar un viaje | أحكي عن رحلة | Telling a trip
+rule | نرتّب: Primero… Después… Al día siguiente… El último día… | We put it in order: Primero… Después… Al día siguiente… El último día…
+rule | نعطي رأينا: Fue genial. Me gustó mucho. | We give an opinion: Fue genial. Me gustó mucho.
+rule | tienda = محل، وأيضًا خيمة: Dormimos en una tienda. | tienda = shop, and also tent: Dormimos en una tienda.
+- el primer día | اليوم الأول | the first day
+- el último día | اليوم الأخير | the last day
+- Me gustó mucho. | أعجبني كثيرًا. | I liked it a lot.
+- miles de estrellas | آلاف النجوم | thousands of stars
+> El último día hicimos una excursión en barco. | في اليوم الأخير عملنا رحلة بالقارب. | On the last day we went on a boat trip.
+> Me gustó mucho el paisaje del desierto. | أعجبني كثيرًا منظر الصحراء. | I liked the desert scenery a lot.
+? El ___ día llegamos a Amán a medianoche. | primer / primero / primera | قبل مذكر مفرد: primer. | Before a masculine singular noun: primer.
+? Me ___ mucho el viaje del año pasado. | gustó / gusté / gustaron | رحلة واحدة في الماضي: gustó. | One trip, in the past: gustó.
+? Al día ___ fuimos a Petra. | siguiente / último / pasado | في اليوم التالي: al día siguiente. | The next day: al día siguiente.
+? El ___ día compramos recuerdos y volvimos a casa. | último / primer / próximo | ثم عدنا إلى البيت، إذن الأخير. | Then we went home, so it was the last day.
+? Vimos miles ___ estrellas. | de / a / en | العبارة: miles de. | The phrase: miles de.
+? Dormimos en una ___ en el desierto. | tienda / estrella / arena | الخيمة: una tienda. | A tent: una tienda.
+
+@lesson Q1 | Repaso: unidad 16 | مراجعة الوحدة 16 | Review: unit 16
+intro | مراجعة الفندق والسفر والماضي المنتهي. | Review of hotels, travel and the simple past.
+sum | راجعنا الوحدة 16. التالي: نخطّط للمستقبل ونعزم الأصدقاء. | Unit 16 reviewed. Next: plans for the future and inviting friends.
+words
+# El viaje de ayer | رحلة الأمس | Yesterday's trip
+rule | منتظم: hablé، habló. comí، comió. | Regular: hablé, habló. comí, comió.
+rule | شاذ: fui، fue. hice، hizo. estuve، estuvo. tuve، tuvo. | Irregular: fui, fue. hice, hizo. estuve, estuvo. tuve, tuvo.
+- Llegué tarde. | وصلتُ متأخرًا. | I arrived late.
+- Perdimos el tren. | فاتنا القطار. | We missed the train.
+- Tuve suerte. | كنتُ محظوظًا. | I was lucky.
+- ¿Dónde estuviste? | أين كنتَ؟ | Where were you?
+> Anoche perdimos el tren y dormimos en un hotel. | ليلة أمس فاتنا القطار ونمنا في فندق. | Last night we missed the train and slept in a hotel.
+> Ayer fui al puerto y saqué muchas fotos. | أمس ذهبتُ إلى الميناء والتقطتُ صورًا كثيرة. | Yesterday I went to the port and took a lot of photos.
+? Ayer Marta ___ con sus padres. | habló / hablé / hablaron | مع Marta: habló. | With Marta: habló.
+? La semana pasada yo ___ enfermo en la cama. | estuve / tuve / estuvo | حالة، مع yo: estuve. | How I was, with yo: estuve.
+? Tengo una ___ para dos noches. | reserva / toalla / recepción | حجز في فندق: una reserva. | At a hotel: una reserva.
+? El verano pasado nosotros ___ en barco a la isla. | fuimos / fueron / fuisteis | مع nosotros: fuimos. | With nosotros: fuimos.
+? ¿Qué ___ vosotros ayer? | hicisteis / hicieron / hicimos | مع vosotros: hicisteis. | With vosotros: hicisteis.
+? ___ un mes compré esta maleta. | Hace / Hay / Desde | قبل شهر: hace un mes. | A month ago: hace un mes.
+? El ascensor no ___: subimos a pie. | funciona / falta / firma | معطّل: no funciona. | Broken: no funciona.
+? Mi madre ___ en 1970. | nació / nací / nacieron | مع أمي: nació. | With my mother: nació.

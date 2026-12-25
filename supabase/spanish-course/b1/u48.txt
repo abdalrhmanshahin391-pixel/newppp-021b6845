@@ -1,0 +1,224 @@
+@unit 48 | مراجعة B1 والاختبار | B1 review and final test
+
+@words W1 | الآراء والحجج | Opinions and arguments
+el punto de vista | وجهة النظر | point of view | Entiendo tu punto de vista. | أفهم وجهة نظرك. | I understand your point of view. | 👓
+el motivo | السبب، الدافع | reason, motive | Dame un motivo para quedarme. | أعطني سببًا كي أبقى. | Give me a reason to stay. | 🎯
+la cuestión | المسألة | matter, issue | Es una cuestión de tiempo. | هي مسألة وقت. | It's a matter of time. | ❓
+el inconveniente | السلبية، العائق | drawback | El único inconveniente es el precio. | السلبية الوحيدة هي السعر. | The only drawback is the price. | 👎
+la conclusión | الخلاصة، الاستنتاج | conclusion | Hemos llegado a una conclusión. | توصّلنا إلى استنتاج. | We've reached a conclusion. | 🏁
+razonable | معقول | reasonable | Me parece un precio razonable. | يبدو لي سعرًا معقولًا. | It seems a reasonable price. | ⚖️
+opinar | يبدي رأيه | to give an opinion | Todos pueden opinar libremente. | يمكن للجميع أن يبدوا رأيهم بحرية. | Everyone can give their opinion freely. | 🗯️
+demostrar | يُثبت | to prove, to show | Es difícil demostrar algo así. | من الصعب إثبات شيء كهذا. | It's hard to prove something like that. | 🔬
+dudar | يشكّ | to doubt | No quiero dudar de tu palabra. | لا أريد أن أشكّ في كلامك. | I don't want to doubt your word. | 🤔
+equivocarse | يخطئ | to be wrong, to make a mistake | Es normal equivocarse a veces. | من الطبيعي أن نخطئ أحيانًا. | It's normal to be wrong sometimes. | 🙈
+estar a favor | يؤيّد | to be in favour | Puedes estar a favor sin gritar. | يمكنك أن تؤيّد دون أن تصرخ. | You can be in favour without shouting. | 👍
+estar en contra | يعارض | to be against | No basta con estar en contra. | لا يكفي أن نعارض. | It isn't enough to be against something. | ✋
+* La {cuestión} es quién va a pagarlo. | المسألة هي من سيدفع ثمنه. | The question is who's going to pay for it.
+* Yo {dudo} que eso sea verdad. | أشكّ في أن ذلك صحيح. | I doubt that's true.
+* Me {equivoqué}: el museo estaba cerrado. | أخطأتُ: المتحف كان مغلقًا. | I was wrong: the museum was closed.
+* ¿Qué {opinas} de este proyecto? | ما رأيك في هذا المشروع؟ | What do you think of this project?
+* Cada opción tiene sus ventajas y sus {inconvenientes}. | لكل خيار إيجابياته وسلبياته. | Each option has its pros and cons.
+* Los números {demuestran} que la idea funciona. | تُثبت الأرقام أن الفكرة ناجحة. | The figures show that the idea works.
+
+@lesson S1 | Dar mi opinión | أعبّر عن رأيي | Giving my opinion
+intro | نقول رأينا ونعطي حجة ومثالًا، ونوافق أو نعارض باحترام، ثم نختم. | We give an opinion with a reason and an example, agree or disagree politely, and round off.
+sum | En mi opinión… / Desde mi punto de vista… / Estoy de acuerdo, pero… / Para terminar… | En mi opinión… / Desde mi punto de vista… / Estoy de acuerdo, pero… / Para terminar…
+# Presentar una opinión | نقدّم رأيًا | Presenting an opinion
+rule | نبدأ: En mi opinión… Desde mi punto de vista… A mi modo de ver… | Start with: En mi opinión… Desde mi punto de vista… A mi modo de ver…
+rule | ثم الحجة والمثال: Lo digo porque… Por ejemplo… | Then a reason and an example: Lo digo porque… Por ejemplo…
+rule | بعد creo que: Creo que es útil. وبعد no creo que نستعمل subjuntivo: No creo que sea útil. | creer que + indicative: Creo que es útil. no creer que + subjunctive: No creo que sea útil.
+- en mi opinión | في رأيي | in my opinion
+- a mi modo de ver | من وجهة نظري | the way I see it
+- Lo digo porque… | أقول ذلك لأن… | I say that because…
+- por ejemplo | مثلًا | for example
+- Está claro que… | من الواضح أنّ… | It's clear that…
+> En mi opinión, el teléfono en clase tiene más inconvenientes que ventajas. | في رأيي سلبيات الهاتف في الصف أكثر من إيجابياته. | In my opinion, phones in class have more drawbacks than advantages.
+> Lo digo porque lo he visto en mi propio instituto. | أقول ذلك لأنني رأيته في مدرستي. | I say that because I've seen it in my own school.
+? ___ mi opinión, hay que probarlo primero. | En / De / Por | العبارة: en mi opinión. | The phrase: en mi opinión.
+? ___ mi punto de vista, el plan es bueno. | Desde / Hasta / Sobre | العبارة: desde mi punto de vista. | The phrase: desde mi punto de vista.
+? No creo que la solución ___ tan sencilla. | sea / es / será | no creo que + subjuntivo. | no creo que + subjunctive.
+? Está claro que todos ___ lo mismo. | queremos / queramos / querer | está claro que + indicativo. | está claro que + indicative.
+? Lo digo ___ trabajé allí tres años. | porque / para que / aunque | السبب: lo digo porque. | The reason: lo digo porque.
+? ¿Estás a favor o en ___ de la propuesta? | contra / contrario / frente | عكس a favor هو en contra. | The opposite of a favor is en contra.
+# Responder y concluir | نردّ ونختم | Answering and concluding
+rule | نوافق جزئيًا: Estoy de acuerdo contigo, pero… Puede ser, sin embargo… | Agree in part: Estoy de acuerdo contigo, pero… Puede ser, sin embargo…
+rule | نعارض باحترام: No estoy de acuerdo. Yo lo veo de otra manera. | Disagree politely: No estoy de acuerdo. Yo lo veo de otra manera.
+rule | نختم: Para terminar… En conclusión… Gracias por su atención. | Round off: Para terminar… En conclusión… Gracias por su atención.
+- Estoy de acuerdo contigo. | أنا متّفق معك. | I agree with you.
+- Lo veo de otra manera. | أرى الأمر بشكل آخر. | I see it differently.
+- Puede ser, pero… | ربما، لكن… | Maybe, but…
+- Déjame terminar. | دعني أُكمل. | Let me finish.
+- Gracias por su atención. | شكرًا على انتباهكم. | Thank you for your attention.
+> Estoy de acuerdo en que es caro, pero a la larga ahorraremos. | أوافق على أنه غالٍ، لكننا سندّخر على المدى البعيد. | I agree that it's expensive, but in the long run we'll save money.
+> Para terminar, me gustaría que habláramos de las soluciones. | في الختام أودّ لو نتحدّث عن الحلول. | To finish, I'd like us to talk about solutions.
+? Estoy de ___ contigo en casi todo. | acuerdo / razón / favor | العبارة: estar de acuerdo. | The phrase: estar de acuerdo.
+? Yo lo ___ de otra manera. | veo / creo / parezco | العبارة: lo veo de otra manera. | The phrase: lo veo de otra manera.
+? Tú ___ razón, me he equivocado. | tienes / eres / estás | العبارة: tener razón. | The phrase: tener razón.
+? ___ terminar, voy a leer una frase muy corta. | Para / Por / De | الختام: para terminar. | Closing: para terminar.
+? Perdona, ___ terminar, por favor. | déjame / dejarme / me deja | أمر مع tú: déjame. | A tú command: déjame.
+? Gracias ___ su atención. | por / para / de | نشكر على شيء: gracias por. | Thanks for something: gracias por.
+
+@words W2 | أدوات الربط | Linking words
+en cambio | أمّا… فـ، في المقابل | on the other hand | Yo madrugo; en cambio, mi hermano duerme. | أنا أستيقظ باكرًا، أمّا أخي فينام. | I get up early; my brother, on the other hand, sleeps. | ↔️
+por lo tanto | وبالتالي | therefore | Está cerrado; por lo tanto, volveremos mañana. | المكان مغلق وبالتالي سنعود غدًا. | It's closed; therefore, we'll come back tomorrow. | ➡️
+es decir | أي، بمعنى | that is, in other words | Es mi suegra, es decir, la madre de Ana. | هي حماتي، أي والدة آنا. | She's my mother-in-law, that is, Ana's mother. | 💬
+por un lado | من جهة | on the one hand | Por un lado, me apetece ir. | من جهة، أرغب في الذهاب. | On the one hand, I feel like going. | 👈
+en resumen | باختصار | in short | En resumen, todo salió bien. | باختصار، سار كل شيء جيّدًا. | In short, everything went well. | 📝
+al fin y al cabo | في نهاية المطاف | after all | Al fin y al cabo, somos familia. | نحن عائلة في نهاية المطاف. | After all, we're family. | 🏠
+sobre todo | خصوصًا | above all, especially | Me gusta el campo, sobre todo en primavera. | أحبّ الريف خصوصًا في الربيع. | I like the countryside, especially in spring. | 🌼
+en cuanto a | أمّا بالنسبة إلى | as for, regarding | En cuanto a la comida, traeremos ensalada. | أمّا بالنسبة إلى الطعام فسنحضر سلطة. | As for food, we'll bring a salad. | 🥗
+de hecho | في الواقع | in fact | La conozco bien; de hecho, es mi prima. | أعرفها جيّدًا، في الواقع هي ابنة عمّي. | I know her well; in fact, she's my cousin. | 📎
+en primer lugar | أولًا، في المقام الأول | firstly | En primer lugar, quiero daros las gracias. | أولًا أريد أن أشكركم. | Firstly, I want to thank you. | 🥇
+incluso | حتى (زيادة لا نتوقّعها) | even | Vinieron todos, incluso el abuelo. | جاء الجميع، حتى الجدّ. | Everyone came, even Grandpa. | 🙌
+salvo | ما عدا | except | Abrimos todos los días salvo el lunes. | نفتح كل الأيام ما عدا الاثنين. | We're open every day except Monday. | 🚧
+* Por un {lado} es barato, pero por otro está lejos. | من جهة هو رخيص، ومن جهة أخرى هو بعيد. | On the one hand it's cheap, but on the other it's far away.
+* Lo saben todos {salvo} tu madre. | يعرف ذلك الجميع ما عدا أمك. | Everybody knows except your mother.
+* En {cuanto} al precio, todavía no hay nada decidido. | أمّا السعر فلم يتقرّر شيء بعد. | As for the price, nothing has been decided yet.
+* Hace calor {incluso} por la noche. | الجو حارّ حتى في الليل. | It's hot even at night.
+* No tenemos dinero; por lo {tanto}, no viajaremos. | ليس لدينا مال، وبالتالي لن نسافر. | We have no money; therefore, we won't travel.
+* En {resumen}, estamos todos de acuerdo. | باختصار، كلنا متّفقون. | In short, we all agree.
+
+@lesson G1 | ¿Indicativo o subjuntivo? | indicativo أم subjuntivo؟ | Indicative or subjunctive?
+intro | أهم سؤال في مستوى B1. نجمع القاعدة كلها: خبر أم رغبة؟ حقيقة أم احتمال؟ حاضر أم ماضٍ؟ | The big B1 question. We pull it all together: a fact or a wish? Real or possible? Present or past?
+sum | خبر وحقيقة: indicativo. رغبة وشعور وشكّ وهدف: subjuntivo. وفي الماضي: tuviera، viniera. | Facts: indicative. Wishes, feelings, doubt, purpose: subjunctive. In the past: tuviera, viniera.
+# Creo que es, quiero que sea | أعتقد أنه، أريد أن يكون | I think it is, I want it to be
+rule | indicativo بعد: creo que، es verdad que، dice que (خبر)، sé que. | Indicative after creo que, es verdad que, dice que (news), sé que.
+rule | subjuntivo بعد: quiero que، espero que، me alegra que، no creo que، es posible que. | Subjunctive after quiero que, espero que, me alegra que, no creo que, es posible que.
+rule | الشخص نفسه: مصدر. Quiero ir. شخصان: Quiero que vayas. | One person: infinitive, Quiero ir. Two people: Quiero que vayas.
+- Sé que está aquí. | أعرف أنه هنا. | I know he's here.
+- Espero que esté aquí. | آمل أن يكون هنا. | I hope he's here.
+- Me alegra que estés aquí. | يسعدني أنك هنا. | I'm glad you're here.
+- Es normal que tengas miedo. | من الطبيعي أن تخاف. | It's normal for you to be afraid.
+> Es verdad que hace frío, pero no creo que nieve. | صحيح أن الجو بارد، لكنني لا أعتقد أنها ستثلج. | It's true that it's cold, but I don't think it'll snow.
+> Me molesta que nadie conteste a mis mensajes. | يضايقني أن لا أحد يردّ على رسائلي. | It annoys me that nobody answers my messages.
+? Es verdad que la vida ___ más cara ahora. | es / sea / fuera | حقيقة: indicativo. | A fact: indicative.
+? Espero que ___ un buen viaje. | tengáis / tenéis / tener | espero que + subjuntivo. | espero que + subjunctive.
+? Me alegra que os ___ el regalo. | guste / gusta / gustará | شعور + que + subjuntivo. | A feeling + que + subjunctive.
+? Todos sabemos que Pablo ___ la verdad. | dice / diga / dijera | sabemos que + indicativo. | sabemos que + indicative.
+? Yo quiero ___ médica cuando termine los estudios. | ser / que yo sea / soy | الشخص نفسه: مصدر. | The same person: infinitive.
+? Es necesario que ___ todos el formulario. | firmemos / firmamos / firmaremos | es necesario que + subjuntivo. | es necesario que + subjunctive.
+# Cuando, para que, aunque | عندما، لكي، مع أنّ | When, so that, although
+rule | cuando للمستقبل + subjuntivo: Cuando llegue, te llamaré. وللعادة: Cuando llego, ceno. | cuando for the future + subjunctive: Cuando llegue, te llamaré. For a habit: Cuando llego, ceno.
+rule | دائمًا subjuntivo: para que، antes de que، sin que. | Always subjunctive: para que, antes de que, sin que.
+rule | شيء نعرفه أو نبحث عنه: Tengo un piso que da al mar. Busco un piso que dé al mar. | A thing we know, or only want: Tengo un piso que da al mar. Busco un piso que dé al mar.
+- cuando seas mayor | عندما تكبر | when you're older
+- para que lo sepas | لكي تعرف | so that you know
+- antes de que salga el sol | قبل أن تشرق الشمس | before the sun comes up
+- sin que nadie lo vea | دون أن يراه أحد | without anyone seeing it
+> Te lo explico otra vez para que no haya dudas. | أشرح لك مرة أخرى لكي لا تبقى شكوك. | I'll explain it again so that there are no doubts.
+> Buscamos a alguien que hable árabe y español. | نبحث عن شخص يتكلّم العربية والإسبانية. | We're looking for someone who speaks Arabic and Spanish.
+? Cuando ___ dinero, compraré una moto. | tenga / tengo / tendré | مستقبل: cuando + subjuntivo. | The future: cuando + subjunctive.
+? Normalmente, cuando ___ de clase, tomo un café. | salgo / salga / saliera | عادة: cuando + indicativo. | A habit: cuando + indicative.
+? Cierra la ventana antes de que ___ a llover. | empiece / empieza / empezará | antes de que + subjuntivo. | antes de que + subjunctive.
+? Tengo un vecino que ___ el violín cada tarde. | toca / toque / tocara | شخص نعرفه: indicativo. | A person we know: indicative.
+? Necesito un coche que no ___ mucho, ¿conoces alguno? | gaste / gasta / gastará | شيء نبحث عنه: subjuntivo. | Something we're looking for: subjunctive.
+? Salió de casa sin que nadie lo ___. | oyera / oyó / oía | sin que في الماضي: oyera. | sin que in the past: oyera.
+# Quería que, si tuviera | أردت أن، لو كان عندي | I wanted you to, if I had
+rule | الفعل الأول في الماضي: Quería que vinieras. Me pidió que esperara. | First verb in the past: Quería que vinieras. Me pidió que esperara.
+rule | الخيال: Si tuviera tiempo, viajaría. وبعد como si: Habla como si lo supiera todo. | The unreal: Si tuviera tiempo, viajaría. After como si: Habla como si lo supiera todo.
+- Ojalá estuvieras aquí. | ليتك هنا. | I wish you were here.
+- si yo fuera tú | لو كنت مكانك | if I were you
+- como si nada | كأن شيئًا لم يكن | as if nothing had happened
+- Me pidió que volviera. | طلب منّي أن أعود. | She asked me to come back.
+> Si pudieras cambiar una cosa de tu ciudad, ¿qué cambiarías? | لو كنت تستطيع تغيير شيء واحد في مدينتك فماذا تغيّر؟ | If you could change one thing about your city, what would it be?
+> Mis padres querían que aprendiéramos idiomas. | أراد والدانا أن نتعلّم اللغات. | Our parents wanted us to learn languages.
+? Si ___ alas, volaría hasta tu casa. | tuviera / tendría / tengo | volaría ← si + tuviera. | volaría → si + tuviera.
+? Mi madre quería que yo ___ el piano. | tocara / tocaba / tocaré | quería que + imperfecto de subjuntivo. | quería que + imperfect subjunctive.
+? Me trata como si yo ___ un niño. | fuera / soy / sería | como si + fuera. | como si + fuera.
+? Si vivieras aquí, nos ___ todos los días. | veríamos / viéramos / veremos | النتيجة: condicional. | The result: conditional.
+? El profesor nos pidió que ___ en silencio. | trabajáramos / trabajamos / trabajábamos | pidió que + trabajáramos. | pidió que + trabajáramos.
+
+@lesson G2 | Conectores | أدوات الربط | Connectors
+intro | النص الجيد أفكار مربوطة. نرتّب الأدوات: سبب، نتيجة، تعارض، ترتيب. | A good text is a chain of linked ideas. We sort the connectors: cause, result, contrast and order.
+sum | السبب: como، ya que. النتيجة: por eso، así que، por lo tanto. التعارض: sin embargo، en cambio. | Cause: como, ya que. Result: por eso, así que, por lo tanto. Contrast: sin embargo, en cambio.
+# Causa y consecuencia | السبب والنتيجة | Cause and result
+rule | como في أول الجملة: Como llovía, no salimos. وporque في وسطها: No salimos porque llovía. | como opens the sentence: Como llovía, no salimos. porque goes in the middle: No salimos porque llovía.
+rule | النتيجة: así que، por eso، por lo tanto (رسمية). Era tarde, así que nos fuimos. | Result: así que, por eso, por lo tanto (formal). Era tarde, así que nos fuimos.
+rule | السبب مع اسم: a causa de، gracias a، por culpa de. | Cause with a noun: a causa de, gracias a, por culpa de.
+- como no contestas… | بما أنك لا تردّ… | since you're not answering…
+- así que… | لذلك… | so…
+- a causa de la nieve | بسبب الثلج | because of the snow
+- ya que estás aquí… | ما دمت هنا… | since you're here…
+> Como no había taxis, volvimos a casa andando. | بما أنه لم تكن هناك سيارات أجرة رجعنا إلى البيت مشيًا. | As there were no taxis, we walked home.
+> He perdido la llave, así que tengo que esperar a mi hermano. | أضعت المفتاح، لذلك عليّ أن أنتظر أخي. | I've lost my key, so I have to wait for my brother.
+? ___ no tenía hambre, no cené. | Como / Así que / Por eso | السبب في أول الجملة: como. | The cause comes first: como.
+? Estaba enferma, ___ no fue a trabajar. | así que / como / a causa de | النتيجة: así que. | The result: así que.
+? El partido se canceló ___ la nieve. | a causa de / porque / así que | قبل اسم: a causa de. | Before a noun: a causa de.
+? Me dormí ___ la película era muy aburrida. | porque / por eso / por lo tanto | السبب: porque. | The cause: porque.
+? No estudió nada; ___ eso suspendió. | por / para / de | العبارة: por eso. | The phrase: por eso.
+? ___ que vas a la cocina, ¿me traes agua? | Ya / Como / Para | العبارة: ya que. | The phrase: ya que.
+# Contraste y orden | التعارض والترتيب | Contrast and order
+rule | تعارض: pero، sin embargo، en cambio. Es rico; sin embargo, vive en un piso pequeño. | Contrast: pero, sin embargo, en cambio. Es rico; sin embargo, vive en un piso pequeño.
+rule | sino بعد النفي لتصحيح المعلومة: No es martes, sino miércoles. | sino corrects a negative: No es martes, sino miércoles.
+rule | الترتيب: en primer lugar، además، por último. | Order: en primer lugar, además, por último.
+- sin embargo | ومع ذلك | however
+- no… sino… | ليس… بل… | not… but…
+- además | بالإضافة إلى ذلك | besides, also
+- por último | وأخيرًا | lastly
+- por otro lado | من جهة أخرى | on the other hand
+> No quiero que me ayudes, sino que me escuches. | لا أريد أن تساعدني بل أن تصغي إليّ. | I don't want you to help me, but to listen to me.
+> En primer lugar, es barato; además, está cerca del trabajo. | أولًا هو رخيص، وبالإضافة إلى ذلك هو قريب من العمل. | Firstly it's cheap; besides, it's near work.
+? No soy egipcio, ___ jordano. | sino / pero / si no | تصحيح بعد النفي: sino. | Correcting a negative: sino.
+? Dormí diez horas; sin ___, sigo cansado. | embargo / cambio / resumen | العبارة: sin embargo. | The phrase: sin embargo.
+? A mí me gusta el mar; a ella, en ___, la montaña. | cambio / resumen / embargo | العبارة: en cambio. | The phrase: en cambio.
+? Es una buena casa y, ___, no es cara. | además / sino / sin | نضيف ميزة: además. | Adding a plus: además.
+? Primero cociné, luego comimos y, por ___, fregué los platos. | último / fin y al cabo / lugar | آخر خطوة: por último. | The last step: por último.
+? No hablé con el director, ___ con su secretaria. | sino / y / así | بل مع السكرتيرة: sino. | Not him but her: sino.
+
+@lesson Q1 | Repaso: unidad 48 | مراجعة الوحدة 48 | Review: unit 48
+intro | نراجع الرأي وأدوات الربط والصيغتين قبل الاختبار النهائي. | We review opinions, connectors and the two moods before the final test.
+sum | أنت جاهز! المحطة القادمة هي الاختبار النهائي لمستوى B1. | You're ready! Next stop: the B1 final test.
+words
+# Todo junto | كل شيء معًا | All together
+rule | خبر: indicativo. رغبة وشكّ وشعور: subjuntivo. | Facts: indicative. Wishes, doubts, feelings: subjunctive.
+rule | سبب: como. نتيجة: por lo tanto. تعارض: en cambio. شرح: es decir. | Cause: como. Result: por lo tanto. Contrast: en cambio. Explaining: es decir.
+- No tengo ni idea. | ليست لديّ أدنى فكرة. | I have no idea.
+- Depende. | حسب الحال. | It depends.
+- En eso tienes razón. | أنت على حق في هذا. | You're right about that.
+- Todo lo contrario. | العكس تمامًا. | Quite the opposite.
+> Por un lado me da pena irme; por otro, quiero ver mundo. | من جهة يحزنني أن أرحل، ومن جهة أخرى أريد أن أرى العالم. | On the one hand I'm sad to leave; on the other, I want to see the world.
+> No creo que sea fácil, pero vale la pena intentarlo. | لا أعتقد أن الأمر سهل، لكنه يستحقّ المحاولة. | I don't think it's easy, but it's worth trying.
+? Creo que esta vez ___ razón tú. | tienes / tengas / tuvieras | creo que + indicativo. | creo que + indicative.
+? Comemos a las tres, ___ decir, dentro de una hora. | es / por / de | العبارة: es decir. | The phrase: es decir.
+? Dudo que el banco ___ abierto hoy. | esté / está / estará | dudar que + subjuntivo. | dudar que + subjunctive.
+? Vinieron todos ___ Rana, que estaba de viaje. | salvo / incluso / sobre todo | ما عداها: salvo. | Everyone but her: salvo.
+? Me gustan los animales, ___ todo los gatos. | sobre / en / por | العبارة: sobre todo. | The phrase: sobre todo.
+? Te escribiré cuando ___ a Quito. | llegue / llego / llegaré | مستقبل: cuando + subjuntivo. | The future: cuando + subjunctive.
+? No es una crítica, ___ un consejo. | sino / pero / aunque | تصحيح بعد النفي: sino. | Correcting a negative: sino.
+? No es ___ de dinero, sino de tiempo. | cuestión / conclusión / motivo | العبارة: ser cuestión de. | The phrase: ser cuestión de.
+
+@lesson Q2 | Prueba final B1 | الاختبار النهائي لمستوى B1 | B1 final test
+intro | ستة عشر سؤالًا عن المستوى كله. اقرأ كل جملة إلى آخرها قبل أن تختار. | Sixteen questions on the whole level. Read each sentence to the end before you choose.
+sum | مبروك! أنهيت مستوى B1. إذا كانت أكثر أجوبتك صحيحة فابدأ B2، وإلا فارجع إلى الوحدات التي أخطأت فيها. | Congratulations, you've finished B1! If most answers were right, start B2. If not, go back to the units you missed.
+# Gramática | القواعد | Grammar
+rule | تذكّر: الأزمنة الماضية، subjuntivo، condicional، نقل الكلام، por وpara. | Remember: the past tenses, the subjunctive, the conditional, reported speech, por and para.
+- Dijo que vendría. | قال إنه سيأتي. | He said he'd come.
+- Llevo un año aquí. | أنا هنا منذ سنة. | I've been here for a year.
+- la chica con la que hablé | الفتاة التي تكلّمت معها | the girl I spoke to
+- Se puso nervioso. | صار متوتّرًا. | He got nervous.
+> Cuando llegamos al cine, la película ya había empezado. | عندما وصلنا إلى السينما كان الفيلم قد بدأ. | When we got to the cinema, the film had already started.
+> Si tuviera más tiempo, aprendería también portugués. | لو كان عندي وقت أكثر لتعلّمت البرتغالية أيضًا. | If I had more time, I'd learn Portuguese too.
+? Cuando llegué a la estación, el tren ya ___: no quedaba nadie. | había salido / sale / salga | حدث انتهى قبل وصولي: había salido. | It happened before I arrived: había salido.
+? Te lo repito para que lo ___. | entiendas / entiendes / entenderás | para que + subjuntivo. | para que + subjunctive.
+? «Volveré pronto.» → Prometió que ___ pronto. | volvería / vuelva / volvió | futuro ← condicional. | futuro → condicional.
+? Si ___ el número de Lina, la llamaría, pero no lo sé. | supiera / sabría / sepa | llamaría ← si + supiera. | llamaría → si + supiera.
+? Esa es la empresa ___ la que trabaja mi padre. | para / de / a | trabajar para: para la que. | trabajar para: para la que.
+? Mi abuela ___ cuarenta años viviendo en esta calle. | lleva / hace / sigue | llevar + مدّة + gerundio. | llevar + length of time + gerundio.
+? El café estaba ___ caliente que no pude beberlo. | tan / tanto / muy | tan + صفة + que. | tan + adjective + que.
+? A pesar de ___ poco, sacó muy buena nota. | estudiar / estudió / estudiando | a pesar de + مصدر. | a pesar de + infinitive.
+# Vida y sociedad | الحياة والمجتمع | Life and society
+rule | تخيّل الموقف: من يتكلّم، ومع من، وماذا يريد؟ | Picture the situation: who is speaking, to whom, and what do they want?
+- ¿Me echas una mano? | هل تمدّ لي يد المساعدة؟ | Can you give me a hand?
+- Quiero poner una denuncia. | أريد أن أقدّم بلاغًا. | I want to report a crime.
+- Te lo agradezco mucho. | أشكرك كثيرًا على ذلك. | I'm very grateful to you.
+- Vale la pena. | يستحقّ ذلك. | It's worth it.
+> Les escribo en relación con la vacante que han publicado esta semana. | أكتب إليكم بخصوص الوظيفة التي نشرتموها هذا الأسبوع. | I am writing about the vacancy you posted this week.
+> No hace falta que me lo devuelvas todo este mes. | لا داعي لأن تعيده إليّ كله هذا الشهر. | You don't have to pay me it all back this month.
+? Acabo de empezar en la empresa y tengo dos meses de ___. | prueba / huelga / garantía | فترة التجربة: periodo de prueba. | The trial period: periodo de prueba.
+? El aparato llegó roto, así que pedí el ___ y me devolvieron el dinero. | reembolso / presupuesto / ascenso | استرداد المال: reembolso. | Money back: reembolso.
+? No ha llovido en todo el año; la ___ es terrible. | sequía / inundación / escalera | نقص المطر: sequía. | No rain: sequía.
+? Los trenes no salen hoy porque hay ___. | huelga / sobremesa / encuesta | العمّال متوقّفون: huelga. | The workers have stopped: huelga.
+? No me he dado ___ de la hora: ¡son las doce! | cuenta / cargo / razón | العبارة: darse cuenta de. | The phrase: darse cuenta de.
+? Muchas gracias, pero no ___ falta que me acompañes. | hace / es / tiene | العبارة: no hace falta. | The phrase: no hace falta.
+? La ballena azul está en ___ de extinción y hay que protegerla. | peligro / vertido / escasez | العبارة: en peligro de extinción. | The phrase: en peligro de extinción.
+? No digas que todos son así: es un ___. | estereotipo / retrato / imprevisto | فكرة عامة خاطئة: estereotipo. | A false general idea: estereotipo.

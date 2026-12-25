@@ -14,15 +14,22 @@ run -f supabase/tests/study/00_supabase_stub.sql
 run -f supabase/tests/books/00_books_stub.sql
 STARTER=supabase/migrations/20261117120000_books_starter_library.sql
 GERMAN=supabase/migrations/20261212180000_books_german_library.sql
+FRENCH=supabase/migrations/20261225150000_books_french_library.sql
+SPANISH=supabase/migrations/20261225223000_books_spanish_library.sql
 GERMAN_MEDICAL=supabase/migrations/20261216190000_books_german_medical.sql
 GERMAN_VOCAB=supabase/migrations/20261221100000_books_german_vocab.sql
+STORE=supabase/migrations/20261222100000_book_store.sql
 USER_BOOKS=supabase/migrations/20261118130000_books_user_library.sql
 for migration in supabase/migrations/*books*.sql; do
   # The starter shelf is data, not rules: it goes in after the rule tests, which count books.
   [ "${migration}" = "${STARTER}" ] && continue
   [ "${migration}" = "${GERMAN}" ] && continue
   [ "${migration}" = "${GERMAN_MEDICAL}" ] && continue
+  [ "${migration}" = "${FRENCH}" ] && continue
+  [ "${migration}" = "${SPANISH}" ] && continue
   [ "${migration}" = "${GERMAN_VOCAB}" ] && continue
+  # The section of books for sale starts with two books of the vocabulary shelf: after it.
+  [ "${migration}" = "${STORE}" ] && continue
   # This migration sets explicit API privileges; apply it after the legacy stub grants.
   [ "${migration}" = "${USER_BOOKS}" ] && continue
   run -f "${migration}"
@@ -58,6 +65,22 @@ run -f "${GERMAN_VOCAB}"
 run -f "${GERMAN_VOCAB}"
 echo "== supabase/tests/books/87_books_german_vocab_test.sql"
 run -f supabase/tests/books/87_books_german_vocab_test.sql
+# Uzywa's own books for sale (the site's server has its own role there), run twice, then its checks.
+run -c "do \$\$ begin if not exists (select 1 from pg_roles where rolname = 'service_role') then create role service_role; end if; end \$\$"
+run -f "${STORE}"
+run -f "${STORE}"
+echo "== supabase/tests/books/88_books_store_test.sql"
+run -f supabase/tests/books/88_books_store_test.sql
+# The French shelf (30 graded story books), run twice, then its checks.
+run -f "${FRENCH}"
+run -f "${FRENCH}"
+echo "== supabase/tests/books/89_books_french_library_test.sql"
+run -f supabase/tests/books/89_books_french_library_test.sql
+# The Spanish shelf (30 graded story books), run twice, then its checks.
+run -f "${SPANISH}"
+run -f "${SPANISH}"
+echo "== supabase/tests/books/89b_books_spanish_library_test.sql"
+run -f supabase/tests/books/89b_books_spanish_library_test.sql
 
 echo "== supabase/tests/books/90_books_user_library_test.sql"
 run -f "${USER_BOOKS}"

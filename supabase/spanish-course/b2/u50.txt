@@ -1,0 +1,213 @@
+@unit 50 | الإعلام والمعلومة | Media and information
+
+@words W1 | عالم الصحافة | The world of journalism
+la primicia | السبق الصحفي | scoop | Ese diario publicó la primicia. | نشرت تلك الصحيفة السبق الصحفي. | That newspaper published the scoop. | 🥇
+el corresponsal | المراسل في الخارج | foreign correspondent | Es el corresponsal del periódico en Amán. | هو مراسل الصحيفة في عمّان. | He's the newspaper's correspondent in Amman. | 🌍
+la rueda de prensa | المؤتمر الصحفي | press conference | La rueda de prensa empieza a las once. | يبدأ المؤتمر الصحفي في الحادية عشرة. | The press conference starts at eleven. | 🎙️
+la crónica | التقرير الصحفي (يروي حدثًا) | news story, chronicle | Leí una crónica preciosa sobre el puerto. | قرأت تقريرًا جميلًا عن الميناء. | I read a beautiful piece about the port. | 📰
+el editorial | افتتاحية الصحيفة | editorial | El editorial critica la nueva ley. | تنتقد الافتتاحية القانون الجديد. | The editorial criticises the new law. | 🖋️
+la agencia de noticias | وكالة الأنباء | news agency | La agencia de noticias confirmó el dato. | أكّدت وكالة الأنباء المعلومة. | The news agency confirmed the information. | 🏢
+la libertad de prensa | حرية الصحافة | freedom of the press | Defendemos la libertad de prensa. | ندافع عن حرية الصحافة. | We defend freedom of the press. | 🕊️
+la censura | الرقابة | censorship | La censura prohibió aquella novela. | منعت الرقابة تلك الرواية. | Censorship banned that novel. | ✂️
+contrastar | يقارن المصادر ليتحقق | to check against other sources | Hay que contrastar cada dato. | يجب التحقق من كل معلومة. | Every fact must be checked. | 🔍
+difundir | ينشر (خبرًا) | to spread, to broadcast | No debemos difundir noticias falsas. | يجب ألا ننشر أخبارًا كاذبة. | We mustn't spread false news. | 📡
+imparcial | محايد | impartial | Un periodista debe ser imparcial. | يجب أن يكون الصحفي محايدًا. | A journalist must be impartial. | ⚖️
+el micrófono | الميكروفون | microphone | Acérquese al micrófono, por favor. | اقترب من الميكروفون من فضلك. | Come closer to the microphone, please. | 🎤
+* La noticia se {difundió} en pocos minutos. | انتشر الخبر في دقائق قليلة. | The news spread within minutes.
+* Los {corresponsales} mandan sus textos cada noche. | يرسل المراسلون نصوصهم كل ليلة. | The correspondents send their articles every night.
+* Nadie {contrastó} aquella información. | لم يتحقق أحد من تلك المعلومة. | Nobody checked that information.
+* Sus {crónicas} de viaje son muy divertidas. | تقاريره عن السفر ممتعة جدًا. | His travel pieces are great fun.
+* Dio una {rueda} de prensa muy breve. | عقد مؤتمرًا صحفيًا قصيرًا جدًا. | He gave a very short press conference.
+* Buscamos una opinión {imparcial}. | نبحث عن رأي محايد. | We're looking for an impartial opinion.
+
+@lesson S1 | Verificar una noticia | التحقق من خبر | Checking a news story
+intro | وصلك خبر غريب. من قاله؟ من أي تاريخ؟ وهل نشاركه؟ نتعلّم أسئلة التحقق وكيف ننبّه صديقًا بلطف. | A strange story lands on your phone. Who says so? How old is it? Should you share it? We learn how to check and how to warn a friend kindly.
+sum | ¿De dónde sale este dato? / ¿De cuándo es? / Ante la duda, no lo compartas. | ¿De dónde sale este dato? / ¿De cuándo es? / Ante la duda, no lo compartas.
+# ¿Quién lo dice? | من يقول ذلك؟ | Who says so?
+rule | نسأل عن المصدر: ¿De dónde sale este dato? ¿Quién lo firma? | Ask about the source: ¿De dónde sale este dato? ¿Quién lo firma?
+rule | نسأل عن التاريخ: ¿De cuándo es? Puede ser una noticia antigua. | Ask about the date: ¿De cuándo es? Puede ser una noticia antigua.
+rule | نقارن بمصدر آخر: contrastar el dato con otra fuente. | Compare with another source: contrastar el dato con otra fuente.
+- una fuente fiable | مصدر موثوق | a reliable source
+- ¿De cuándo es? | من أي تاريخ هو؟ | When is it from?
+- estar firmado por | موقّع باسم | to be signed by
+- dar por cierto | يعدّه صحيحًا | to take as true
+- un dato inventado | معلومة مختلقة | a made-up fact
+> ¿De dónde sale esa cifra? El artículo no lo explica. | من أين جاء هذا الرقم؟ المقال لا يوضح ذلك. | Where does that figure come from? The article doesn't say.
+> La imagen es auténtica, pero es de hace diez años. | الصورة حقيقية، لكنها تعود إلى عشر سنوات. | The picture is genuine, but it's ten years old.
+? ¿De ___ es esta foto? – Del año pasado. | cuándo / dónde / quién | الجواب تاريخ: ¿De cuándo es? | The answer is a date: ¿De cuándo es?
+? Antes de publicarlo, contrasta el dato ___ otra fuente. | con / de / a | contrastar algo con. | contrastar algo con.
+? El artículo no está firmado ___ nadie. | por / de / a | من كتبه: firmado por. | Who wrote it: firmado por.
+? Dio ___ cierta una historia inventada. | por / para / en | العبارة: dar por cierto. | The phrase: dar por cierto.
+? Es una página sin autor ni fecha: no me parece una fuente ___. | fiable / fácil / antigua | مصدر موثوق: fiable. | A reliable source: fiable.
+? ¿De dónde ___ este número? No está en ningún informe. | sale / pone / hace | العبارة: ¿De dónde sale…? | The phrase: ¿De dónde sale…?
+# ¿Lo comparto o no? | هل أشاركه أم لا؟ | Do I share it or not?
+rule | نصيحة ذهبية: Ante la duda، no lo compartas = عند الشك لا تشاركه. | The golden rule: Ante la duda, no lo compartas = if in doubt, don't share.
+rule | Que sea viral no significa que sea verdad: بعد no significa que نستعمل subjuntivo. | Que sea viral no significa que sea verdad: no significa que takes subjuntivo.
+rule | ننبّه بلطف: Creo que esto no es cierto. Mira de dónde sale. | Warn someone kindly: Creo que esto no es cierto. Mira de dónde sale.
+- ante la duda | عند الشك | if in doubt
+- a primera vista | للوهلة الأولى | at first sight
+- caer en la trampa | يقع في الفخ | to fall into the trap
+- rectificar | يصحّح خطأً نشره | to issue a correction
+- estar seguro de que | يكون متأكدًا من أن | to be sure that
+> Que lo digan muchos no significa que sea verdad. | أن يقوله كثيرون لا يعني أنه صحيح. | The fact that many say it doesn't make it true.
+> A primera vista parecía real, pero era un truco. | للوهلة الأولى بدت حقيقية، لكنها كانت خدعة. | At first sight it looked real, but it was a trick.
+? ___ la duda, mejor no compartir nada. | Ante / Antes / Hasta | العبارة: ante la duda. | The phrase: ante la duda.
+? Que sea viral no significa que ___ cierto. | sea / es / será | no significa que + subjuntivo. | no significa que + subjuntivo.
+? A primera ___ parece auténtica, pero mira las sombras. | vista / visto / ver | العبارة: a primera vista. | The phrase: a primera vista.
+? Casi todos hemos caído alguna vez ___ una trampa así. | en / a / por | caer en. | caer en.
+? ¿Estás seguro ___ que la fuente es buena? | de / en / por | estar seguro de que. | estar seguro de que.
+? El diario se equivocó y al día siguiente ___ el error. | rectificó / difundió / inventó | صحّح الخطأ: rectificar. | Corrected the mistake: rectificar.
+
+@words W2 | الإشاعة والتلاعب | Rumour and manipulation
+el rumor | الإشاعة | rumour | Es solo un rumor sin confirmar. | إنها مجرد إشاعة غير مؤكدة. | It's only an unconfirmed rumour. | 👂
+la manipulación | التلاعب | manipulation | La manipulación de imágenes es muy fácil hoy. | التلاعب بالصور سهل جدًا اليوم. | Manipulating images is very easy today. | 🎭
+la propaganda | الدعاية | propaganda | Ese vídeo es pura propaganda. | هذا الفيديو دعاية محضة. | That video is pure propaganda. | 📣
+la credibilidad | المصداقية | credibility | El canal ha perdido credibilidad. | فقدت القناة مصداقيتها. | The channel has lost credibility. | 🏅
+el montaje | الصورة أو الفيديو المفبرك | doctored image, set-up | La foto era un montaje. | كانت الصورة مفبركة. | The photo was a fake. | 🖼️
+la veracidad | صحة الخبر | truthfulness | Dudo de la veracidad de ese vídeo. | أشك في صحة ذلك الفيديو. | I doubt the truthfulness of that video. | 🧐
+la filtración | التسريب | leak | Una filtración reveló los documentos. | كشف تسريب عن الوثائق. | A leak revealed the documents. | 💧
+desmentir | ينفي خبرًا | to deny (a story) | La actriz tuvo que desmentir su boda. | اضطُرت الممثلة إلى نفي خبر زواجها. | The actress had to deny her wedding. | 🙅
+tergiversar | يحرّف الكلام | to twist, to distort | No quiero tergiversar sus palabras. | لا أريد أن أحرّف كلامه. | I don't want to twist his words. | 🌀
+engañoso | مضلِّل | misleading | El titular es engañoso. | العنوان مضلِّل. | The headline is misleading. | 🪤
+crédulo | سريع التصديق | gullible | No seas tan crédulo, hombre. | لا تكن سريع التصديق هكذا يا رجل. | Don't be so gullible, man. | 🐑
+sacar de contexto | يُخرج الكلام من سياقه | to take out of context | Es fácil sacar de contexto una frase. | من السهل إخراج جملة من سياقها. | It's easy to take a sentence out of context. | ✂️
+* El ministerio {desmintió} la noticia enseguida. | نفت الوزارة الخبر فورًا. | The ministry denied the story at once.
+* Los {rumores} corren más que los hechos. | الإشاعات أسرع من الحقائق. | Rumours travel faster than facts.
+* La prensa {tergiversó} su respuesta. | حرّفت الصحافة جوابها. | The press twisted her answer.
+* Cuidado con los anuncios {engañosos}. | احذر الإعلانات المضلِّلة. | Beware of misleading adverts.
+* Han {sacado} de contexto mis palabras. | أخرجوا كلامي من سياقه. | They've taken my words out of context.
+* Sin fuentes no hay {credibilidad}. | لا مصداقية بلا مصادر. | Without sources there is no credibility.
+
+@lesson G1 | Ser o estar + participio | ser أم estar مع participio؟ | Ser or estar + participio
+intro | La puerta fue cerrada: أحد أغلقها. La puerta está cerrada: هذه حالها الآن. الفرق بين الفعل ونتيجته. | La puerta fue cerrada: someone shut it. La puerta está cerrada: that's how it is now. The difference between an action and its result.
+sum | ser + participio: الفعل (ومعه por). estar + participio: النتيجة. ومع quedar وtener أيضًا يتوافق participio. | ser + participio: the action (often with por). estar + participio: the result. With quedar and tener the participio agrees too.
+# La acción o el resultado | الفعل أم النتيجة | The action or the result
+rule | ser + participio = الفعل نفسه، ومن قام به مع por: La ley fue aprobada por todos. | ser + participio = the action, with por for who did it: La ley fue aprobada por todos.
+rule | estar + participio = الحال بعد الفعل: La ley ya está aprobada. | estar + participio = the state after the action: La ley ya está aprobada.
+rule | مع الاثنين يتوافق participio مع الاسم: las fotos están guardadas. | With both, the participio agrees with the noun: las fotos están guardadas.
+= fue escrito por | الفعل: من كتبه | the action: who wrote it
+= está escrito en | النتيجة: كيف هو الآن | the result: how it is now
+- fue publicado | نُشر | it was published
+- está publicado | هو منشور | it is out, it is published
+- serán elegidos | سيُنتخبون | they will be elected
+> La entrevista fue grabada en Beirut por dos alumnas. | سجّلت المقابلةَ في بيروت طالبتان. | The interview was recorded in Beirut by two students.
+> No puedo cambiarlo: el texto ya está impreso. | لا أستطيع تغييره: النص مطبوع الآن. | I can't change it: the text is already printed.
+? La noticia ___ publicada ayer por una agencia. | fue / estuvo / está | من فعل ومتى: ser + participio. | Who did it and when: ser + participio.
+? La oficina ___ cerrada desde el lunes. | está / es / fue | حال مستمرة منذ الاثنين: estar. | A state lasting since Monday: estar.
+? Mira, las fotos ya ___ ordenadas en esta carpeta. | están / son / estén | نتيجة نراها الآن: están. | A result we see now: están.
+? Los resultados serán ___ mañana por la directora. | anunciados / anunciadas / anunciado | resultados مذكر جمع: anunciados. | resultados is masculine plural: anunciados.
+? El puente ___ construido por los vecinos en un año. | fue / estaba / estuvo | فعل مع por: fue construido. | An action with por: fue construido.
+? La carta está ___ en árabe. | escrita / escribida / escrito | participio شاذ ومؤنث: escrita. | An irregular participio, feminine: escrita.
+# Estaba, quedó, tengo + participio | حال ونتيجة في الماضي | States and results in the past
+rule | حال وجدناها في الماضي: estaba. Cuando llegué، la tienda estaba cerrada. | A state we found in the past: estaba. Cuando llegué, la tienda estaba cerrada.
+rule | نتيجة حدث مفاجئ: quedar. El coche quedó destrozado. | The result of an event: quedar. El coche quedó destrozado.
+rule | ما أنجزناه حتى الآن: tener. Ya tengo escritas tres páginas. | What we have done so far: tener. Ya tengo escritas tres páginas.
+- quedó herido | أُصيب بجروح | he was left injured
+- quedó destruido | دُمّر | it was destroyed
+- lo tengo decidido | قرّرت ذلك نهائيًا | my mind is made up
+- está previsto | من المقرر | it is planned
+> El archivo quedó destruido por el agua. | دُمّر الأرشيف بسبب الماء. | The archive was destroyed by the water.
+> ¿Tienes preparadas las preguntas de la entrevista? | هل أعددت أسئلة المقابلة؟ | Have you got the interview questions ready?
+? Cuando llegamos, la tienda ya ___ cerrada y volvimos a casa. | estaba / era / sería | حال وجدناها: estaba cerrada. | A state we found: estaba cerrada.
+? Volcó un camión y la carretera ___ cortada varias horas. | quedó / tuvo / hizo | نتيجة الحادث: quedó cortada. | The result of the accident: quedó cortada.
+? Ya tengo ___ tres capítulos. | escritos / escribidos / escritas | مع tener يتوافق مع الاسم: capítulos escritos. | With tener it agrees with the noun: capítulos escritos.
+? La ventana ___ rota por los niños ayer a las cinco. | fue / estaba / está | الفعل: من ومتى: fue rota. | The action, who and when: fue rota.
+? ¿Tienes ___ los billetes o los compramos hoy? | reservados / reservado / reservadas | billetes مذكر جمع: reservados. | billetes is masculine plural: reservados.
+? La reunión está ___ para el martes. | prevista / previsto / prevenida | prever ← previsto، ومؤنثه prevista. | prever → previsto, feminine prevista.
+
+@lesson G2 | Según, al parecer, dicen que… | وفقًا لـ، على ما يبدو، يقولون إن... | According to, apparently, they say
+intro | ننقل خبرًا ولا نضمنه: نذكر من قاله، أو نقول «على ما يبدو»، أو نستعمل الشرطي كما تفعل الصحافة. | Passing on news without vouching for it: say who said it, say “apparently”, or use the conditional as newspapers do.
+sum | Según la policía… / Al parecer… / Dicen que… / El actor habría firmado = خبر غير مؤكد. | Según la policía… / Al parecer… / Dicen que… / El actor habría firmado = not confirmed.
+# ¿De quién viene la información? | ممن جاءت المعلومة؟ | Whose information is it?
+rule | según + اسم أو ضمير فاعل: según el informe، según tú، según ella. | según + noun or subject pronoun: según el informe, según tú, según ella.
+rule | لا نعرف من قال: dicen que، se dice que، se comenta que. | We don't know who said it: dicen que, se dice que, se comenta que.
+rule | استنتاج مما رأينا أو سمعنا: al parecer، por lo visto، parece ser que. | Judging by what we've seen or heard: al parecer, por lo visto, parece ser que.
+- según el informe | وفقًا للتقرير | according to the report
+- al parecer | على ما يبدو | apparently
+- por lo visto | كما يظهر | apparently, it seems
+- se comenta que | يُتداول أن | word is that
+- según tú | في رأيك أنت | according to you
+> Según los vecinos, el ruido empezó a medianoche. | وفقًا للجيران، بدأ الضجيج في منتصف الليل. | According to the neighbours, the noise began at midnight.
+> Por lo visto, van a cambiar de presentadora. | على ما يبدو، سيغيّرون المذيعة. | Apparently, they're going to change the presenter.
+? ___ la policía, nadie resultó herido. | Según / Al parecer / Por lo visto | قبل اسم المصدر: según. | Before the name of the source: según.
+? Según ___, el tren no sale hoy: me lo acabas de decir. | tú / ti / te | بعد según ضمير الفاعل: según tú. | After según, a subject pronoun: según tú.
+? ___ que van a cerrar el teatro, pero no sé quién lo ha dicho. | Dicen / Dices / Digo | قائل مجهول: dicen que. | An unknown speaker: dicen que.
+? Por lo ___, la cantante está enferma. | visto / ver / vista | العبارة: por lo visto. | The phrase: por lo visto.
+? Al ___, el concierto se cancela. | parecer / parece / pareció | العبارة: al parecer. | The phrase: al parecer.
+? Se ___ que habrá cambios en el periódico. | comenta / comentan / comento | مع que نستعمل المفرد: se comenta que. | With que, the singular: se comenta que.
+# Guardar las distancias | نترك مسافة بيننا وبين الخبر | Keeping your distance
+rule | في الصحافة، الشرطي لخبر غير مؤكد: El actor habría firmado = يُقال إنه وقّع. | In the press, the conditional marks unconfirmed news: El actor habría firmado = he has reportedly signed.
+rule | presunto قبل الاسم = المشتبه به: el presunto ladrón. | presunto before the noun = alleged: el presunto ladrón.
+rule | afirma que + indicativo، لكن niega que + subjuntivo: Niega que sea verdad. | afirma que + indicativo, but niega que + subjuntivo: Niega que sea verdad.
+- supuestamente | كما يُزعم | supposedly
+- el presunto culpable | المشتبه به | the alleged culprit
+- sostener que | يصرّ على القول إن | to maintain that
+- sin confirmar | غير مؤكد | unconfirmed
+> La empresa habría vendido dos hoteles, según un diario. | يُقال إن الشركة باعت فندقين، وفقًا لصحيفة. | The company has reportedly sold two hotels, according to a paper.
+> El portavoz niega que haya un problema de seguridad. | ينفي المتحدث وجود مشكلة أمنية. | The spokesperson denies there is a security problem.
+? Aún sin confirmar: el club ___ vendido a su portero. | habría / haya / habiendo | خبر غير مؤكد: habría vendido. | Unconfirmed news: habría vendido.
+? El ___ ladrón todavía no ha sido juzgado. | presunto / presente / previsto | المشتبه به: presunto. | Alleged: presunto.
+? El director niega que ___ problemas. | haya / hay / habrá | negar que + subjuntivo: haya. | negar que + subjuntivo: haya.
+? La testigo afirma que ___ a dos personas. | vio / viera / vea | afirmar que + indicativo: vio. | afirmar que + indicativo: vio.
+? «El ministro habría dimitido» quiere decir que ___. | nadie lo ha confirmado / ya es seguro / dimitirá mañana | شرطي الصحافة: خبر غير مؤكد. | The press conditional: unconfirmed news.
+? ___, el cuadro es falso, pero no hay pruebas. | Supuestamente / Seguramente que / Según | من دون دليل: supuestamente. | With no proof: supuestamente.
+
+@lesson R1 | El león de la gasolinera | أسد محطة الوقود | The lion at the petrol station
+intro | صورة غريبة تنتشر في مدينة ممطرة. صحفية واحدة فقط لا تستعجل. | A strange picture spreads through a rainy city. Only one journalist takes her time.
+sum | رأينا كيف نفحص صورة خطوة خطوة، ولماذا تصل الكذبة أحيانًا أبعد من الحقيقة. | We saw how to check a picture step by step, and why a lie sometimes travels further than the truth.
+# Una foto con mucha prisa | صورة مستعجلة | A photo in a hurry
+rule | اجمع الأدلة: ما الذي لا يتوافق في الصورة مع مدينة لوسيا؟ | Collect the clues: what in the picture doesn't fit Lucía's city?
+- una gasolinera | محطة وقود | a petrol station
+- un cartel | لافتة | a sign
+- seco | جاف | dry
+- un anuncio | إعلان | an advert
+> Un domingo de lluvia, una foto recorre los móviles: un león en una gasolinera. | في يوم أحد ممطر تنتقل صورة بين الهواتف: أسد في محطة وقود. | A rainy Sunday. A photo goes from phone to phone: a lion at a petrol station.
+> En una hora la comparten miles de personas. «¡Cerrad las ventanas!», avisan. | في ساعة يشاركها آلاف الناس. ينبّهون: «أغلقوا النوافذ!». | Within an hour thousands share it. “Shut your windows!” they warn.
+> Lucía Vega, periodista, no escribe nada todavía. Mira la imagen con calma. | لوسيا بيغا، صحفية، لا تكتب شيئًا بعد. تنظر إلى الصورة بهدوء. | Lucía Vega, a journalist, writes nothing yet. She studies the picture calmly.
+> El suelo está seco, y en la ciudad llueve sin parar desde el viernes. | الأرض جافة، بينما المطر في المدينة لا يتوقف منذ الجمعة. | The ground is dry, and it hasn't stopped raining in the city since Friday.
+> La foto fue tomada hace seis años, en otro país, para un anuncio. | التُقطت الصورة قبل ست سنوات، في بلد آخر، من أجل إعلان. | The photo was taken six years ago, in another country, for an advert.
+> En el zoo, todos los leones están en su sitio. Y dormidos. | في حديقة الحيوان كل الأسود في مكانها. ونائمة. | At the zoo, all the lions are where they should be. Asleep.
+> Cien personas leen su artículo. El león ya va por un millón. | يقرأ مقالها مئة شخص. أما الأسد فوصل إلى مليون. | A hundred people read her article. The lion is already up to a million.
+? En la foto se ve un león en ___. | una gasolinera / un zoo / una ventana | في النص: un león en una gasolinera. | The text: un león en una gasolinera.
+? Lucía sospecha porque en la foto el suelo está ___. | seco / mojado / roto | في النص: El suelo está seco, y en la ciudad llueve. | The text: El suelo está seco, y en la ciudad llueve.
+? La foto fue tomada ___. | hace seis años / el domingo / hace una hora | في النص: fue tomada hace seis años. | The text: fue tomada hace seis años.
+? La imagen se hizo para ___. | un anuncio / un periódico / una película | في النص: para un anuncio. | The text: para un anuncio.
+? Los leones del zoo están ___. | durmiendo / en la calle / enfermos | في النص: todos en su sitio. Y dormidos. | The text: todos en su sitio. Y dormidos.
+? El final muestra que la mentira ___. | llega a más gente que la verdad / desaparece enseguida / no le interesa a nadie | مئة قارئ للمقال، ومليون للأسد. | A hundred readers for the article, a million for the lion.
+# Paso a paso | خطوة خطوة | Step by step
+rule | ir por + رقم = وصل إلى: Voy por la página cien. | ir por + number = to have got as far as: Voy por la página cien.
+rule | عمر الشيء: es de hace seis años = يعود إلى ست سنوات. | The age of something: es de hace seis años = it's six years old.
+rule | sin + مصدر = من دون أن: Llueve sin parar. | sin + infinitive = without …ing: Llueve sin parar.
+- recorrer | يجوب، يمرّ بـ | to go round, to travel through
+- con calma | بهدوء، على مهل | calmly, taking one's time
+- sin parar | بلا توقف | non-stop
+- en su sitio | في مكانه | in its place
+> Voy por el tercer capítulo y ya sé quién miente. | وصلت إلى الفصل الثالث وعرفت من يكذب. | I'm on chapter three and I already know who's lying.
+> Este mapa es de hace un siglo. | هذه الخريطة تعود إلى قرن مضى. | This map is a hundred years old.
+? ¿Por dónde vas? – Voy ___ la página cien. | por / a / de | وصل إلى: ir por. | To have got as far as: ir por.
+? Ha llovido ___ parar durante tres días. | sin / no / ni | العبارة: sin parar. | The phrase: sin parar.
+? Las imágenes fueron ___ en otro país. | tomadas / tomados / tomado | imágenes مؤنث جمع: tomadas. | imágenes is feminine plural: tomadas.
+? Míralo ___ calma antes de compartirlo. | con / a / por | العبارة: con calma. | The phrase: con calma.
+? La foto no es de hoy: es de ___ seis años. | hace / desde / hacia | es de hace + مدة. | es de hace + a length of time.
+
+@lesson Q1 | Repaso: unidad 50 | مراجعة الوحدة 50 | Review: unit 50
+intro | مراجعة كلمات الصحافة والإشاعة، وser أو estar مع participio، ونقل الأخبار بحذر. | Review of journalism and rumour words, ser or estar + participio, and passing on news with care.
+sum | راجعنا الوحدة 50. التالي: الحوار والجدل باحترام. | Unit 50 reviewed. Next: debating with respect.
+words
+# Leer con lupa | نقرأ بالعدسة المكبّرة | Reading with a magnifying glass
+rule | fue cerrado por: الفعل. está cerrado: النتيجة. | fue cerrado por: the action. está cerrado: the result.
+rule | según + المصدر، dicen que + خبر، habría + participio = غير مؤكد. | según + source, dicen que + news, habría + participio = unconfirmed.
+- entre comillas | بين علامتي اقتباس | in quotation marks
+- a pie de foto | تحت الصورة | in the photo caption
+- la letra pequeña | التفاصيل المكتوبة بخط صغير | the small print
+- la última hora | آخر الأخبار | breaking news
+> Según el pie de foto, el puente fue destruido por un río. | وفقًا للتعليق تحت الصورة، دمّر نهر الجسر. | According to the caption, the bridge was destroyed by a river.
+> Al parecer, la grabación está cortada. | على ما يبدو، التسجيل مقصوص. | Apparently, the recording has been cut.
+? El documento ___ firmado ayer por las dos partes. | fue / estaba / está | فعل مع por وزمن: fue firmado. | An action with por and a time: fue firmado.
+? No entres: el suelo ___ recién pintado. | está / es / fue | الحال الآن: está pintado. | The state now: está pintado.
+? ___ mi hermana, la película es malísima. | Según / Dicen / Al parecer | قبل صاحب الرأي: según. | Before the person whose view it is: según.
+? La actriz ___ el rumor: «No me caso», dijo. | desmintió / difundió / filtró | نفت الخبر: desmentir. | Denied the story: desmentir.
+? Todavía no es oficial: el equipo ___ fichado a una estrella. | habría / haya / habiendo | غير مؤكد: habría fichado. | Not confirmed: habría fichado.
+? La portavoz niega que ___ una filtración. | haya / hay / había | negar que + subjuntivo. | negar que + subjuntivo.
+? Se lo cree todo: es muy ___. | crédulo / imparcial / engañoso | سريع التصديق: crédulo. | Believes everything: crédulo.
+? Ya tengo ___ las dos entrevistas. | grabadas / grabado / grabados | entrevistas مؤنث جمع: grabadas. | entrevistas is feminine plural: grabadas.

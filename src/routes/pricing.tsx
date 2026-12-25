@@ -1,4 +1,5 @@
 import { BooksReaderCard } from "@/components/pricing/BooksReaderCard";
+import { BillingTerms } from "@/components/pricing/BillingTerms";
 import { CallTimeTopUpCard } from "@/components/pricing/CallTimeTopUpCard";
 import { EmithTopUpCard } from "@/components/pricing/EmithTopUpCard";
 import { EmithPricingFilm } from "@/components/pricing/EmithPricingFilm";
@@ -12,8 +13,15 @@ import {
   timeTopUpHref,
   type CallTimePack,
 } from "@/lib/call-time-packs";
-import { isPaidPlan, mainPack, packPrice, topUpHref, type EmithPack } from "@/lib/emith-packs";
-import { REFUND_DAYS } from "@/lib/legal-content";
+import {
+  isPaidPlan,
+  packPrice,
+  packsInWords,
+  packsOnSale,
+  topUpHref,
+  type EmithPack,
+} from "@/lib/emith-packs";
+import { REFUND_DAYS, SUPPORT_EMAIL } from "@/lib/legal-content";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -54,16 +62,16 @@ export const Route = createFileRoute("/pricing")({
   },
   head: () => ({
     meta: [
-      { title: "Uzywa plans and prices: daily voice calls, lessons and books" },
+      { title: "Uzywa plans and prices: lessons, books and speaking practice" },
       {
         name: "description",
-        content: `Choose a plan with daily calls with your AI voice tutor, or Uzywa Lite without voice for 3 months, 7 months or a year: path lessons, book study and Emith requests. Every payment has a ${REFUND_DAYS}-day money-back guarantee.`,
+        content: `Choose a plan: path lessons, book study, Emith requests and daily speaking practice with an AI tutor, or Uzywa Lite without voice for 3 months, 7 months or a year. Every payment has a ${REFUND_DAYS}-day money-back guarantee.`,
       },
       { property: "og:title", content: "Uzywa plans and prices" },
       {
         property: "og:description",
         content:
-          "Daily calls with your AI voice tutor, path lessons, book study and Emith requests.",
+          "Path lessons, book study, Emith requests and daily speaking practice with an AI tutor.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: siteUrl("/pricing") },
@@ -204,12 +212,12 @@ const SERVICES: { icon: LucideIcon; title: string; text: string }[] = [
   {
     icon: Phone,
     title: "Free conversation",
-    text: "Talk with Uzywa about anything, in Jordanian Arabic or English and the language you learn. She answers out loud and corrects you kindly.",
+    text: "Practise speaking the language you learn, on any topic you pick. Uzywa, an AI tutor, answers out loud, corrects you kindly and explains in Jordanian Arabic or English.",
   },
   {
     icon: GraduationCap,
     title: "Path lessons by voice",
-    text: "Lessons made from real books, level by level. Uzywa opens each one and teaches it out loud.",
+    text: "Uzywa's own lessons, level by level from A1 to C1. Uzywa opens each one and teaches it out loud.",
   },
   {
     icon: BookOpen,
@@ -219,7 +227,7 @@ const SERVICES: { icon: LucideIcon; title: string; text: string }[] = [
   {
     icon: ListChecks,
     title: "Path exercises",
-    text: "Questions and film clips between lessons, with sounds, a score and another try.",
+    text: "Questions and short clips between lessons, with sounds, a score and another try.",
   },
 ];
 
@@ -250,7 +258,7 @@ const COUNTING: { icon: LucideIcon; title: string; text: string; examples: strin
 /** Questions under the services. Edit the wording here; keep every answer true for Uzywa. */
 const QUESTIONS: {
   q: string;
-  a: string | ((pack: EmithPack) => string);
+  a: string | ((packs: EmithPack[]) => string);
   /** An answer about extra call time, shown only while it is on sale. */
   time?: (pack: CallTimePack) => string;
   packs?: boolean;
@@ -278,8 +286,8 @@ const QUESTIONS: {
   },
   {
     q: "What if my Emith requests run out?",
-    a: (pack) =>
-      `Calls go on as usual, without new boards, and Emith's written answers wait until the 1st. Or top up: on a paid plan you can add Emith requests at any time, ${packPrice(pack)} for every ${pack.requests.toLocaleString("en-US")}, as many as you need, and buy again whenever you like. Top-ups are used after your monthly requests and don't expire while you're subscribed.`,
+    a: (packs) =>
+      `Calls go on as usual, without new boards, and Emith's written answers wait until the 1st. Or top up: on a paid plan you can add Emith requests at any time, ${packsInWords(packs)}, and buy again whenever you like. Top-ups are used after your monthly requests and don't expire while you're subscribed.`,
     topUp: true,
   },
   {
@@ -293,7 +301,11 @@ const QUESTIONS: {
   },
   {
     q: "Can I cancel any time?",
-    a: "Yes. Subscriptions can be cancelled any time.",
+    a: "Yes. Open Settings, then Billing & invoices, and choose Cancel subscription, or email us. There is no fee. You keep your plan until the end of the period you paid for, and nothing is charged after that.",
+  },
+  {
+    q: "Can I get my money back?",
+    a: `Yes. Email ${SUPPORT_EMAIL} within ${REFUND_DAYS} days of any payment, renewals and top-ups included, and we refund that payment in full. You don't need to give a reason.`,
   },
   {
     q: "Do request packs expire?",
@@ -458,7 +470,7 @@ function PricingPage() {
     enabled: !!user,
   });
 
-  // The Emith top-up on sale (none: no card, no row, no question).
+  // The Emith top-ups on sale (none: no card, no row, no question).
   const fetchPacks = useServerFn(listEmithPacks);
   const { data: packs } = useQuery({
     queryKey: ["emith-packs"],
@@ -466,7 +478,8 @@ function PricingPage() {
     staleTime: 60_000,
     queryFn: () => fetchPacks(),
   });
-  const topUp = mainPack(packs);
+  const topUps = packsOnSale(packs);
+  const topUp = topUps.length > 0;
 
   // Extra call time on sale, and whether this learner may buy it (a paid plan with calls: not
   // Books Reader or Uzywa Lite). The server decides; null while that is not known.
@@ -539,20 +552,17 @@ function PricingPage() {
 
   // Top-ups are for subscribers: null while that is not known (signed out, or still loading).
   const subscriber = mine ? Boolean((mine as any).is_admin || isPaidPlan(mine.plan)) : null;
-  const buyTopUp = (steps: number) => {
-    if (demo || !topUp) return;
+  const buyTopUp = (pack: EmithPack) => {
+    if (demo) return;
     if (!user) {
-      navigate({ to: "/register", search: { next: topUpHref(topUp, steps) } as any });
+      navigate({ to: "/register", search: { next: topUpHref(pack) } as any });
       return;
     }
     if (subscriber === false) {
       window.scrollTo({ top: 0, behavior: "smooth" });
       return;
     }
-    navigate({
-      to: "/checkout",
-      search: (steps > 1 ? { pack: topUp.slug, qty: steps } : { pack: topUp.slug }) as any,
-    });
+    navigate({ to: "/checkout", search: { pack: pack.slug } as any });
   };
 
   const buyTime = (steps: number) => {
@@ -889,8 +899,12 @@ function PricingPage() {
           />
         )}
 
+        {!isLoading && !showPlansError && live.length > 0 && (
+          <BillingTerms withoutVoice={withoutVoice} />
+        )}
+
         {!isLoading && topUp && !lifetime && live.length > 0 && (
-          <EmithTopUpCard pack={topUp} blocked={subscriber === false} onBuy={buyTopUp} />
+          <EmithTopUpCard packs={topUps} blocked={subscriber === false} onBuy={buyTopUp} />
         )}
 
         {!isLoading && timePack && !lifetime && !withoutVoice && live.length > 0 && (
@@ -1056,7 +1070,7 @@ function PricingPage() {
                       : ""
                     : typeof item.a === "function"
                       ? topUp
-                        ? item.a(topUp)
+                        ? item.a(topUps)
                         : ""
                       : item.a}
                 </p>

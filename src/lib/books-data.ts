@@ -32,6 +32,7 @@ import {
   type BrowseState,
 } from "@/lib/books";
 import type { ImportRow } from "@/lib/books-import";
+import { fillShelves } from "@/lib/library-language";
 import { isSiteBookFile } from "@/lib/starter-book-files";
 
 export const COVERS_BUCKET = "book-covers";
@@ -253,8 +254,8 @@ const MISSING_FUNCTION = /PGRST202|42883|could not find the function|function .*
 const missingFunction = (error: { code?: string; message?: string } | null) =>
   Boolean(error && MISSING_FUNCTION.test(`${error.code ?? ""} ${error.message ?? ""}`));
 
-/** A book as books_browse / books_discover send it. */
-function fromCard(row: Record<string, unknown>): Book {
+/** A book as books_browse / books_discover / book_store send it. */
+export function fromCard(row: Record<string, unknown>): Book {
   const ids = (value: unknown) => (Array.isArray(value) ? value.map(String) : []);
   return toBook(row, coverUrl((row.cover_path as string | null) ?? null), {
     tag_ids: ids(row.tag_ids),
@@ -323,13 +324,38 @@ export type DiscoverResult = {
   phase2: boolean;
 };
 
-const PER_SHELF = 12;
+// The most the database sends for a shelf (books_discover caps it there). The page then keeps only
+// the learner's language, so a shelf cut at 12 books of every language would hide some of theirs
+// (Easy Readers has German, French and Spanish books). A shelf that is cut even so gets the
+// learner's books from a list of their language (loadDiscover).
+const PER_SHELF = 24;
 
 /**
  * The discover page: the book of the week, the admin's shelves, picks in this visit's order
- * (`seed`), the newest books and one shelf per category. `asOf` is an admin's preview time.
+ * (`seed`), the newest books and one shelf per category. `asOf` is an admin's preview time. With
+ * the learner's `language`, a shelf that was cut is filled with their books (48 at most in all).
  */
 export async function loadDiscover(
+  seed: string,
+  asOf: string | null,
+  language: string | null,
+  signal?: AbortSignal,
+): Promise<DiscoverResult> {
+  const result = await discoverPage(seed, asOf, signal);
+  if (!language || result.categories.every((c) => c.books.length >= c.total)) return result;
+  try {
+    const own = await browseBooks(
+      { ...NO_BROWSE, view: "all", lang: [language], size: 48 },
+      { seed, asOf, signal },
+    );
+    return { ...result, categories: fillShelves(result.categories, own.items) };
+  } catch (error) {
+    if (signal?.aborted) throw error;
+    return result; // the shelves as they came
+  }
+}
+
+async function discoverPage(
   seed: string,
   asOf: string | null,
   signal?: AbortSignal,

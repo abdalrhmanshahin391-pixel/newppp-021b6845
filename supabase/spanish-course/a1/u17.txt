@@ -1,0 +1,215 @@
+@unit 17 | خطط ومواعيد | Plans and invitations
+
+@words W1 | الخطط والدعوات | Plans and invitations
+el plan | الخطة | plan | ¿Tienes un plan para el sábado? | هل عندك خطة ليوم السبت؟ | Do you have a plan for Saturday? | 🗓️
+la invitación | الدعوة | invitation | Gracias por la invitación. | شكرًا على الدعوة. | Thanks for the invitation. | 💌
+invitar | يدعو | to invite | Quiero invitar a mis compañeros. | أريد أن أدعو زملائي. | I want to invite my classmates. | 🙋
+aceptar | يقبل | to accept | No puedo aceptar tanto dinero. | لا أستطيع أن أقبل كل هذا المال. | I can't accept so much money. | 👌
+la idea | الفكرة | idea | Es una idea estupenda. | هذه فكرة رائعة. | It's a great idea. | 💡
+ocupado | مشغول | busy | Mi padre siempre está ocupado. | أبي مشغول دائمًا. | My father is always busy. | 📵
+libre | حرّ، غير مشغول | free | ¿Estás libre el jueves? | هل أنت متفرّغ يوم الخميس؟ | Are you free on Thursday? | 🕊️
+avisar | يُخبر مسبقًا | to let someone know | ¿No vienes? Pues tienes que avisar. | ألن تأتي؟ إذن يجب أن تُخبرنا. | You aren't coming? Then you have to let us know. | 📢
+recoger | يأخذ من مكان، يصطحب | to pick up, to collect | Tengo que recoger a mi hija. | يجب أن أذهب لأصطحب ابنتي. | I have to pick up my daughter. | 🚗
+esperar | ينتظر | to wait | No me gusta esperar en la calle. | لا أحب الانتظار في الشارع. | I don't like waiting in the street. | ⏳
+la excusa | العذر، الحجّة | excuse | Leo siempre tiene una excusa. | ليو عنده دائمًا عذر. | Leo always has an excuse. | 🙄
+la lástima | الأمر المؤسف | shame, pity | ¡Qué lástima! Hoy no puedo. | يا للأسف! اليوم لا أستطيع. | What a shame! I can't today. | 😔
+* Mañana no estoy {libre}, lo siento. | غدًا لست متفرّغًا، آسف. | I'm not free tomorrow, sorry.
+* Mis tíos nos {invitan} a comer. | عمي وعمتي يدعواننا إلى الغداء. | My aunt and uncle are inviting us to lunch.
+* ¡Qué buena {idea}! Vamos juntos. | يا لها من فكرة جيدة! نذهب معًا. | What a good idea! Let's go together.
+* Te {espero} en la puerta del cine. | أنتظرك عند باب السينما. | I'll wait for you at the cinema door.
+* Las enfermeras están muy {ocupadas} hoy. | الممرّضات مشغولات جدًا اليوم. | The nurses are very busy today.
+* ¿Quién {recoge} a los niños hoy? | من يأخذ الأطفال اليوم؟ | Who is picking the children up today?
+
+@lesson S1 | Invitar y contestar | الدعوة والرد عليها | Inviting and answering
+intro | ندعو صديقًا إلى نشاط، ونقبل الدعوة بفرح أو نعتذر بلطف مع سبب، ثم نتفق على الساعة والمكان. | We invite a friend to do something, accept happily or say no politely with a reason, then agree on a time and place.
+sum | الدعوة: ¿Te apetece ir al cine? القبول: ¡Vale! الاعتذار: Lo siento، no puedo. | To invite: ¿Te apetece ir al cine? To accept: ¡Vale! To say no: Lo siento, no puedo.
+# ¿Te apetece venir? | هل تحب أن تأتي؟ | Do you feel like coming?
+rule | للدعوة: ¿Te apetece + مصدر? ¿Te apetece cenar fuera? | To invite: ¿Te apetece + infinitive? ¿Te apetece cenar fuera?
+rule | طريقة أخرى: ¿Quieres venir a mi casa? ¿Por qué no vamos al parque? | Another way: ¿Quieres venir a mi casa? ¿Por qué no vamos al parque?
+rule | القبول: ¡Vale! ¡Claro! Me encanta la idea. | To accept: ¡Vale! ¡Claro! Me encanta la idea.
+- ¿Te apetece un té? | هل ترغب في كوب شاي؟ | Do you fancy a tea?
+- ¡Vale! | موافق! | OK!
+- ¡Claro que sí! | طبعًا نعم! | Of course!
+- Buena idea. | فكرة جيدة. | Good idea.
+- Con mucho gusto. | بكل سرور. | With pleasure.
+> ¿Te apetece pasear por el puerto? – ¡Claro! | هل ترغب في التمشّي في الميناء؟ – طبعًا! | Do you feel like a walk by the harbour? – Of course!
+> ¿Por qué no comemos juntos el domingo? | لماذا لا نتغدّى معًا يوم الأحد؟ | Why don't we have lunch together on Sunday?
+? Omar, ¿te ___ ir al cine? | apetece / apetecen / apeteces | قبل مصدر: apetece، مثل gusta. | Before an infinitive: apetece, just like gusta.
+? ¿Te apetece ___ fuera esta noche? | cenar / cenas / cenamos | بعد apetece يأتي المصدر. | After apetece we use the infinitive.
+? ¿Por qué no ___ al parque tú y yo? | vamos / van / voy | أنا وأنت = نحن: vamos. | You and I = we: vamos.
+? – ¿Quieres venir? – ¡___! Me encanta la idea. | Claro / Lástima / Nunca | القبول بفرح: ¡Claro! | Accepting happily: ¡Claro!
+? ¿Quieres ___ a mi casa mañana? | venir / vienes / ven | بعد quieres يأتي المصدر. | After quieres we use the infinitive.
+? Comer en la playa es una buena ___. | idea / plan / lástima | اقتراح جيد: una buena idea. | A good suggestion: una buena idea.
+# Lo siento, no puedo | آسف، لا أستطيع | I'm sorry, I can't
+rule | نعتذر ثم نعطي السبب: Lo siento، no puedo: tengo que estudiar. | Apologise, then give the reason: Lo siento, no puedo: tengo que estudiar.
+rule | نقترح وقتًا آخر: ¿Y si quedamos el lunes? = ما رأيك أن نلتقي الاثنين؟ | Suggest another time: ¿Y si quedamos el lunes? = how about Monday?
+rule | quedar = يتفق على لقاء: ¿A qué hora quedamos? ¿Dónde quedamos? | quedar = to arrange to meet: ¿A qué hora quedamos? ¿Dónde quedamos?
+- No puedo, lo siento. | لا أستطيع، آسف. | I can't, I'm sorry.
+- Otro día, ¿vale? | في يوم آخر، موافق؟ | Another day, OK?
+- ¿A qué hora quedamos? | في أي ساعة نلتقي؟ | What time shall we meet?
+- Quedamos a las seis. | نلتقي في السادسة. | We'll meet at six.
+- en la puerta | عند الباب | at the door
+> Gracias por la invitación, pero estoy ocupada. | شكرًا على الدعوة، لكنني مشغولة. | Thanks for the invitation, but I'm busy.
+> ¿Quedamos a las siete en la puerta del metro? | نلتقي في السابعة عند باب المترو؟ | Shall we meet at seven at the underground entrance?
+? Lo siento, no ___: tengo que trabajar. | puedo / puede / poder | مع yo: no puedo. | With yo: no puedo.
+? ¿A qué hora ___ nosotros mañana? | quedamos / quedan / quedar | مع nosotros: quedamos. | With nosotros: quedamos.
+? Gracias ___ la invitación. | por / para / de | الشكر مع por: gracias por. | Thanks takes por: gracias por.
+? Hoy no puedo. ¿Y ___ quedamos el jueves? | si / que / como | للاقتراح: ¿Y si…? | To suggest: ¿Y si…?
+? No puedo ir: estoy muy ___. | ocupado / libre / libres | لا أستطيع لأنني مشغول: ocupado. | I can't go because I'm busy: ocupado.
+? ¡Qué ___! Hoy no puedo salir. | lástima / idea buena / plan | للأسف: ¡Qué lástima! | What a shame: ¡Qué lástima!
+
+@words W2 | الاحتفال والهدايا | Celebrations and gifts
+el regalo | الهدية | present, gift | El regalo está en la mesa. | الهدية على الطاولة. | The present is on the table. | 🎁
+regalar | يُهدي | to give (as a present) | Voy a regalar un libro a Leo. | سأهدي ليو كتابًا. | I'm going to give Leo a book. | 🤲
+el cumpleaños | عيد الميلاد (لشخص) | birthday | Hoy es el cumpleaños de Nora. | اليوم عيد ميلاد نورا. | Today is Nora's birthday. | 🥳
+celebrar | يحتفل | to celebrate | Vamos a celebrar el fin del curso. | سنحتفل بنهاية الدورة. | We're going to celebrate the end of the course. | 🎉
+la tarta | قالب الحلوى، الكعكة | cake | La tarta es de chocolate. | الكعكة بالشوكولاتة. | It's a chocolate cake. | 🎂
+la vela | الشمعة | candle | Hay una vela en cada mesa. | على كل طاولة شمعة. | There is a candle on every table. | 🕯️
+la flor | الزهرة (مؤنث) | flower (feminine) | Es una flor del jardín. | هذه زهرة من الحديقة. | It's a flower from the garden. | 🌸
+el ramo | الباقة | bouquet, bunch | Compro un ramo de rosas. | أشتري باقة ورد. | I'm buying a bunch of roses. | 💐
+el perfume | العطر | perfume | Este perfume es demasiado fuerte. | هذا العطر قوي أكثر من اللازم. | This perfume is too strong. | 🧴
+cumplir | يُتمّ (سنة من العمر) | to turn (an age) | Mi hijo va a cumplir diez años. | سيُتمّ ابني عشر سنوات. | My son is going to turn ten. | 🎈
+envolver | يغلّف | to wrap | ¿Me lo puede envolver, por favor? | هل يمكنك أن تغلّفه لي من فضلك؟ | Can you wrap it for me, please? | 🎀
+soplar | ينفخ (الشموع) | to blow (out) | Nora quiere soplar las velas. | نورا تريد أن تنفخ الشموع. | Nora wants to blow out the candles. | 🌬️
+* El sábado {celebramos} el cumpleaños de mi madre. | يوم السبت نحتفل بعيد ميلاد أمي. | On Saturday we're celebrating my mother's birthday.
+* En la tarta hay siete {velas}. | على الكعكة سبع شموع. | There are seven candles on the cake.
+* A mi madre le gustan las {flores}. | أمي تحب الأزهار. | My mother likes flowers.
+* ¿Qué le {regalamos} a Omar? | ماذا نهدي عمر؟ | What shall we give Omar?
+* ¿Cuántos {regalos} hay en la mesa? | كم هدية على الطاولة؟ | How many presents are there on the table?
+* Mi abuelo {cumple} setenta años hoy. | جدي يُتمّ اليوم سبعين سنة. | My grandfather is turning seventy today.
+
+@lesson G1 | Ir a + infinitivo | سوف أفعل | Going to
+intro | أسهل طريقة للكلام عن المستقبل: فعل ir في المضارع + a + مصدر: Voy a estudiar. | The easiest way to talk about the future: ir in the present + a + infinitive: Voy a estudiar.
+sum | voy، vas، va، vamos، vais، van + a + مصدر. النفي: No voy a salir. | voy, vas, va, vamos, vais, van + a + infinitive. Negative: No voy a salir.
+# Voy a estudiar | سوف أدرس | I'm going to study
+rule | voy، vas، va، vamos، vais، van + a + مصدر: Vas a ganar. | voy, vas, va, vamos, vais, van + a + infinitive: Vas a ganar.
+rule | لا ننسى a: Voy a comer، لا voy comer. | Don't forget a: Voy a comer, never voy comer.
+rule | النفي قبل ir: No vamos a esperar más. | no goes before ir: No vamos a esperar más.
+- voy a comer | سآكل | I'm going to eat
+- vas a venir | ستأتي | you're going to come
+- va a llover | ستمطر | it's going to rain
+- vamos a celebrar | سنحتفل | we're going to celebrate
+- vais a ver | سترون | you (plural) are going to see
+- van a llegar | سيصلون | they're going to arrive
+> Este verano voy a aprender a conducir. | هذا الصيف سأتعلّم قيادة السيارة. | This summer I'm going to learn to drive.
+> No vamos a comprar nada hoy. | لن نشتري شيئًا اليوم. | We aren't going to buy anything today.
+? Mañana yo ___ a visitar a mi tía. | voy / va / vas | مع yo: voy a. | With yo: voy a.
+? Las nubes son negras: va ___ llover. | a / de / en | ir + a + مصدر. | ir + a + infinitive.
+? Mis primos van a ___ el sábado. | venir / vienen / ven | بعد a يأتي المصدر. | After a we use the infinitive.
+? Omar y yo ___ a preparar la cena. | vamos / van / voy | عمر وأنا = نحن: vamos a. | Omar and I = we: vamos a.
+? ¿Vosotros ___ a celebrar el cumpleaños en casa? | vais / vamos / van | مع vosotros: vais a. | With vosotros: vais a.
+? Estoy cansado: hoy ___ salir. | no voy a / voy no a / no voy | النفي قبل ir، ثم a: no voy a. | no before ir, then a: no voy a.
+# Mañana, la semana que viene | غدًا، الأسبوع القادم | Tomorrow, next week
+rule | كلمات المستقبل: mañana، pasado mañana (بعد غد)، este verano. | Future words: mañana, pasado mañana (the day after tomorrow), este verano.
+rule | القادم = que viene: la semana que viene، el año que viene. | next = que viene: la semana que viene, el año que viene.
+rule | dentro de = بعد مدة: dentro de dos días. | dentro de = in (a length of time): dentro de dos días.
+- mañana por la tarde | غدًا بعد الظهر | tomorrow afternoon
+- pasado mañana | بعد غد | the day after tomorrow
+- la semana que viene | الأسبوع القادم | next week
+- el mes que viene | الشهر القادم | next month
+- dentro de una hora | بعد ساعة | in an hour
+> La semana que viene vamos a tener tres exámenes. | الأسبوع القادم سيكون عندنا ثلاثة امتحانات. | Next week we're going to have three exams.
+> Dentro de un mes voy a viajar a Chile. | بعد شهر سأسافر إلى تشيلي. | In a month I'm going to travel to Chile.
+? El año que ___ voy a estudiar en Valencia. | viene / va / pasado | القادم: que viene. | Next: que viene.
+? ___ voy a llamar a mi abuela. | Mañana / Ayer / Anoche | voy a للمستقبل: mañana. | voy a is for the future: mañana.
+? El autobús va a salir ___ de cinco minutos. | dentro / hace / encima | بعد خمس دقائق من الآن: dentro de. | Five minutes from now: dentro de.
+? Hoy es lunes. ___ mañana es miércoles. | Pasado / Dentro / Próxima | بعد غد: pasado mañana. | The day after tomorrow: pasado mañana.
+? Ayer estudié y mañana ___ a estudiar también. | voy / fui / he ido | غدًا: voy a estudiar. | Tomorrow: voy a estudiar.
+? La ___ que viene es el cumpleaños de Sara. | semana / día / mes | la مؤنث: la semana que viene. | la is feminine: la semana que viene.
+
+@lesson G2 | Lo, la, los, las | ضمائر المفعول به | It, him, her, them
+intro | حتى لا نكرّر الاسم نضع مكانه ضميرًا صغيرًا: ¿El regalo? Lo compro hoy. | So that we don't repeat a noun, we put a small pronoun in its place: ¿El regalo? Lo compro hoy.
+sum | el regalo ← lo، la tarta ← la، los libros ← los، las velas ← las. قبل الفعل أو ملتصقًا بالمصدر. | el regalo → lo, la tarta → la, los libros → los, las velas → las. Before the verb or attached to the infinitive.
+# ¿El regalo? Lo compro yo | الهدية؟ أشتريها أنا | The present? I'll buy it
+rule | مذكر: lo. مؤنث: la. ¿El café? Lo quiero sin azúcar. ¿La tarta? La hago yo. | Masculine: lo. Feminine: la. ¿El café? Lo quiero sin azúcar. ¿La tarta? La hago yo.
+rule | الجمع: los، las. ¿Las velas? Las compra Omar. | Plural: los, las. ¿Las velas? Las compra Omar.
+rule | للأشخاص أيضًا: ¿Conoces a Marta? – Sí، la conozco. | For people too: ¿Conoces a Marta? – Sí, la conozco.
+- Lo compro. | أشتريه. | I'll buy it. (el regalo)
+- La hago. | أصنعها. | I'll make it. (la tarta)
+- Los veo. | أراهم. | I see them. (los niños)
+- Las tengo. | هي معي. | I have them. (las llaves)
+- No lo sé. | لا أعرف ذلك. | I don't know (it).
+> – ¿Dónde está el móvil? – No lo encuentro. | – أين الهاتف؟ – لا أجده. | – Where's the phone? – I can't find it.
+> – ¿Las flores? – Las compro mañana. | – الأزهار؟ – أشتريها غدًا. | – The flowers? – I'll buy them tomorrow.
+? ¿El regalo? ___ tengo en casa. | Lo / La / Los | el regalo مذكر مفرد: lo. | el regalo is masculine singular: lo.
+? ¿La tarta? ___ hace mi padre. | La / Lo / Las | la tarta مؤنث مفرد: la. | la tarta is feminine singular: la.
+? ¿Las velas? No ___ veo. | las / los / la | las velas مؤنث جمع: las. | las velas is feminine plural: las.
+? ¿Los zapatos? ___ quiero negros. | Los / Las / Lo | los zapatos مذكر جمع: los. | los zapatos is masculine plural: los.
+? – ¿Conoces a mi hermana? – Sí, ___ conozco. | la / lo / las | الأخت مؤنث مفرد: la. | A sister is feminine singular: la.
+? ¿El pan? Siempre ___ aquí. | lo compro / compro lo / la compro | الضمير قبل الفعل، مذكر: lo compro. | The pronoun goes before the verb, masculine: lo compro.
+# Voy a comprarlo | مكان الضمير | Where the pronoun goes
+rule | قبل الفعل المصرّف: Lo compro. No lo compro. Lo he comprado. | Before the verb: Lo compro. No lo compro. Lo he comprado.
+rule | مع المصدر مكانان: Voy a comprarlo = Lo voy a comprar. | With an infinitive there are two places: Voy a comprarlo = Lo voy a comprar.
+rule | مع الأمر يلتصق دائمًا: ¡Cómpralo! ¡Ábrela! | With an imperative it is always attached: ¡Cómpralo! ¡Ábrela!
+- Voy a verla. | سأراها. | I'm going to see her.
+- La voy a ver. | سأراها. | I'm going to see her.
+- No lo quiero. | لا أريده. | I don't want it.
+- ¡Míralo! | انظر إليه! | Look at it!
+- Ya los he leído. | قرأتُها كلها. | I've already read them.
+> Es un libro muy bueno: tienes que leerlo. | هذا كتاب جيد جدًا: يجب أن تقرأه. | It's a very good book: you have to read it.
+> ¿La puerta? Ciérrala, por favor. | الباب؟ أغلقه من فضلك. | The door? Close it, please.
+? ¿El vestido? Voy a ___ mañana. | comprarlo / lo comprar / comprarla | الضمير ملتصق بالمصدر: comprarlo. | The pronoun is attached to the infinitive: comprarlo.
+? ¿La película? Ya ___ visto. | la he / he la / lo he | الضمير قبل he، مؤنث: la he. | The pronoun goes before he, feminine: la he.
+? ¿El café? No ___ quiero, gracias. | lo / la / los | el café مذكر: no lo quiero. | el café is masculine: no lo quiero.
+? ¿Las cajas? Tenemos que ___. | abrirlas / las abrir / abrirlos | المصدر + las: abrirlas. | Infinitive + las: abrirlas.
+? Este libro es genial. ¡___, Omar! | Léelo / Lo lee / Leerlo | مع الأمر يلتصق الضمير: léelo. | With an imperative the pronoun is attached: léelo.
+? ¿Los globos? ___ voy a comprar esta tarde. | Los / Lo / Las | los globos مذكر جمع: los. | los globos is masculine plural: los.
+
+@lesson R1 | Lectura: Una sorpresa para Hala | نص للقراءة: مفاجأة لهلا | Reading: A surprise for Hala
+intro | الأصدقاء يحضّرون مفاجأة لهلا في مجموعة الرسائل. لكن هل هلا خارج المجموعة فعلًا؟ | Some friends are planning a surprise for Hala in a group chat. But is Hala really not in the group?
+sum | فهمنا خطة الأصدقاء ونهايتها المضحكة، وصرنا نوزّع المهام: Yo me encargo de… | We understood the friends' plan and its funny ending, and can share out jobs: Yo me encargo de…
+# El grupo secreto | المجموعة السرية | The secret group
+rule | اقرأ الرسائل: من يحضر ماذا؟ وانتبه إلى lo وla: إلى أي كلمة تعود؟ | Read the messages: who brings what? Look at lo and la: which word do they stand for?
+- el secreto | السرّ | secret
+- traer | يُحضر | to bring
+- pintar | يرسم، يلوّن | to paint
+- encargarse de | يتولّى أمرًا | to take care of
+> Bea: El viernes es el cumpleaños de Hala. ¿Celebramos una fiesta sorpresa? | بيا: يوم الجمعة عيد ميلاد هلا. نحتفل بحفلة مفاجئة؟ | Bea: It's Hala's birthday on Friday. Shall we have a surprise party?
+> Ziad: ¡Buena idea! Yo hago la tarta. La voy a hacer de naranja. | زياد: فكرة جيدة! أنا أصنع الكعكة. سأصنعها بالبرتقال. | Ziad: Good idea! I'll make the cake. I'm going to make it with orange.
+> Lucas: Yo me encargo de los globos. Los compro mañana. | لوكاس: أنا أتولّى البالونات. أشتريها غدًا. | Lucas: I'll take care of the balloons. I'll buy them tomorrow.
+> Bea: ¿Y el regalo? Le gusta pintar. ¿Una caja de colores? | بيا: والهدية؟ هي تحب الرسم. علبة ألوان؟ | Bea: And the present? She likes painting. A box of paints?
+> Ziad: Perfecto. Quedamos a las seis en mi casa. Es un secreto, ¿eh? | زياد: ممتاز. نلتقي في السادسة في بيتي. هذا سرّ، اتفقنا؟ | Ziad: Perfect. We'll meet at six at my place. It's a secret, OK?
+> Hala: ¡Qué plan tan bonito! Yo traigo el té. Un abrazo. | هلا: يا لها من خطة جميلة! أنا أُحضر الشاي. مع محبتي. | Hala: What a lovely plan! I'll bring the tea. A hug.
+? El cumpleaños de Hala es el ___. | viernes / sábado / jueves | بيا: El viernes es el cumpleaños. | Bea: El viernes es el cumpleaños.
+? Ziad va a hacer ___. | la tarta / el té / los globos | زياد: Yo hago la tarta. | Ziad: Yo hago la tarta.
+? Lucas va a comprar ___. | los globos / la tarta / el regalo | لوكاس: me encargo de los globos. | Lucas: me encargo de los globos.
+? A Hala le gusta ___. | pintar / cantar / nadar | بيا: Le gusta pintar. | Bea: Le gusta pintar.
+? Quedan a las seis en casa de ___. | Ziad / Bea / Lucas | زياد: a las seis en mi casa. | Ziad: a las seis en mi casa.
+? Al final, no hay sorpresa porque Hala ___. | lee el grupo / está enferma / no viene | هلا تكتب في المجموعة نفسها. | Hala writes in the same group.
+# Organizar una fiesta | تنظيم حفلة | Organising a party
+rule | encargarse de = يتولّى: Yo me encargo de la música. | encargarse de = to take care of: Yo me encargo de la música.
+rule | traer مع yo: traigo، ثم traes، trae: Yo traigo los vasos. | traer with yo: traigo, then traes, trae: Yo traigo los vasos.
+rule | للتهنئة: ¡Feliz cumpleaños! ¡Felicidades! | To congratulate: ¡Feliz cumpleaños! ¡Felicidades!
+- ¡Feliz cumpleaños! | عيد ميلاد سعيد! | Happy birthday!
+- ¡Felicidades! | مبارك! | Congratulations!
+- ¿Quién trae el zumo? | من يُحضر العصير؟ | Who is bringing the juice?
+- Yo me encargo. | أنا أتولّى الأمر. | I'll take care of it.
+> Yo traigo los platos y tú traes el zumo. | أنا أُحضر الصحون وأنت تُحضر العصير. | I'll bring the plates and you bring the juice.
+> ¡Feliz cumpleaños, Hala! Este regalo es para ti. | عيد ميلاد سعيد يا هلا! هذه الهدية لك. | Happy birthday, Hala! This present is for you.
+? Yo me encargo ___ la música. | de / a / con | العبارة: encargarse de. | The phrase: encargarse de.
+? Yo ___ los vasos a la fiesta. | traigo / trae / traes | مع yo: traigo. | With yo: traigo.
+? ¡___ cumpleaños, Sara! | Feliz / Felices / Felicidad | cumpleaños هنا مفرد: feliz. | cumpleaños is singular here: feliz.
+? Este regalo es para ___, papá. | ti / tú / te | بعد para نقول ti. | After para we say ti.
+? ¿La tarta? Yo ___ encargo. | me / te / se | مع yo: me encargo. | With yo: me encargo.
+
+@lesson Q1 | Repaso: unidad 17 | مراجعة الوحدة 17 | Review: unit 17
+intro | مراجعة الدعوات والمستقبل بـ ir a والضمائر lo وla. | Review of invitations, the future with ir a, and the pronouns lo and la.
+sum | راجعنا الوحدة 17. التالي: آخر وحدة في A1، نربط الجمل ونستعد للاختبار. | Unit 17 reviewed. Next: the last A1 unit, joining sentences and getting ready for the test.
+words
+# Planes para el sábado | خطط السبت | Plans for Saturday
+rule | المستقبل: ir + a + مصدر. | The future: ir + a + infinitive.
+rule | الضمير قبل الفعل أو ملتصق بالمصدر: Lo voy a ver. Voy a verlo. | The pronoun goes before the verb or on the infinitive: Lo voy a ver. Voy a verlo.
+- ¿Quedamos mañana? | نلتقي غدًا؟ | Shall we meet tomorrow?
+- Voy a llegar tarde. | سأصل متأخرًا. | I'm going to be late.
+- Te invito a comer. | أدعوك إلى الغداء. | I'm inviting you to lunch.
+- No la conozco. | لا أعرفها. | I don't know her.
+> El sábado vamos a hacer una barbacoa. ¿Te apetece venir? | يوم السبت سنعمل شواء. هل ترغب في المجيء؟ | We're having a barbecue on Saturday. Do you feel like coming?
+> ¿El pastel? Lo trae Nora. | الحلوى؟ تُحضرها نورا. | The cake? Nora is bringing it.
+? El mes que viene nosotros ___ a viajar a Málaga. | vamos / van / vais | مع nosotros: vamos a. | With nosotros: vamos a.
+? ¿El paraguas? No ___ tengo. | lo / la / los | el paraguas مفرد مذكر: lo. | el paraguas is masculine singular: lo.
+? ¿Te ___ tomar un zumo conmigo? | apetece / apetecen / apetezco | قبل مصدر: apetece. | Before an infinitive: apetece.
+? Lo siento, no puedo. Estoy ___. | ocupada / libre / preciosa | لا تستطيع لأنها مشغولة. | She can't because she's busy.
+? ¿Las flores? Voy a ___ ahora. | comprarlas / las comprar / comprarlos | المصدر + las: comprarlas. | Infinitive + las: comprarlas.
+? En la tarta de Leo hay ocho ___: cumple ocho años. | velas / cajas / ramos | على كعكة العيد شموع. | A birthday cake has candles.
+? ¿A tus vecinas? Sí, ___ voy a invitar. | las / los / la | الجارات مؤنث جمع: las. | Several women: las.
+? Vamos a salir dentro ___ una hora. | de / a / en | العبارة: dentro de. | The phrase: dentro de.

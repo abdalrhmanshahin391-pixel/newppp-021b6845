@@ -33,6 +33,7 @@ import { Route as RitaLessonsRouteImport } from './routes/rita-lessons'
 import { Route as RitaLiveRouteImport } from './routes/rita-live'
 import { Route as RitaStudyRouteImport } from './routes/rita-study'
 import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as ShadowingRouteImport } from './routes/shadowing'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as StartRouteImport } from './routes/start'
 import { Route as StudyRouteImport } from './routes/study'
@@ -88,6 +89,7 @@ import { Route as AdminRitaQualityIssueIdRouteImport } from './routes/admin.rita
 import { Route as AdminSpacesIndexRouteImport } from './routes/admin.spaces.index'
 import { Route as AdminSpacesSpaceIdRouteImport } from './routes/admin.spaces.$spaceId'
 import { Route as ApiAdminGenerateImageRouteImport } from './routes/api/admin/generate-image'
+import { Route as ApiBooksFileRouteImport } from './routes/api/books/file'
 import { Route as ApiGermanScoreRouteImport } from './routes/api/german/score'
 import { Route as ApiGermanTtsRouteImport } from './routes/api/german/tts'
 import { Route as ApiPublicArchiveSolverRouteImport } from './routes/api/public/archive-solver'
@@ -114,6 +116,7 @@ import { Route as ApiRitaV3SessionEndRouteImport } from './routes/api/rita-v3/se
 import { Route as ApiRitaV3SessionMetricsRouteImport } from './routes/api/rita-v3/session/metrics'
 import { Route as ApiRitaV3SessionMetricsBatchRouteImport } from './routes/api/rita-v3/session/metrics-batch'
 import { Route as ApiRitaV3SessionStartRouteImport } from './routes/api/rita-v3/session/start'
+import { Route as ApiVoiceFileRangeRouteImport } from './routes/api/voice/$file.$range'
 import { Route as LovableEmailAuthPreviewRouteImport } from './routes/lovable/email/auth/preview'
 import { Route as LovableEmailAuthWebhookRouteImport } from './routes/lovable/email/auth/webhook'
 
@@ -235,6 +238,11 @@ const RitaStudyRoute = RitaStudyRouteImport.update({
 const SettingsRoute = SettingsRouteImport.update({
   id: '/settings',
   path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShadowingRoute = ShadowingRouteImport.update({
+  id: '/shadowing',
+  path: '/shadowing',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
@@ -515,6 +523,11 @@ const ApiAdminGenerateImageRoute = ApiAdminGenerateImageRouteImport.update({
   path: '/api/admin/generate-image',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiBooksFileRoute = ApiBooksFileRouteImport.update({
+  id: '/api/books/file',
+  path: '/api/books/file',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiGermanScoreRoute = ApiGermanScoreRouteImport.update({
   id: '/api/german/score',
   path: '/api/german/score',
@@ -647,6 +660,11 @@ const ApiRitaV3SessionStartRoute = ApiRitaV3SessionStartRouteImport.update({
   path: '/api/rita-v3/session/start',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiVoiceFileRangeRoute = ApiVoiceFileRangeRouteImport.update({
+  id: '/api/voice/$file/$range',
+  path: '/api/voice/$file/$range',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LovableEmailAuthPreviewRoute = LovableEmailAuthPreviewRouteImport.update({
   id: '/lovable/email/auth/preview',
   path: '/lovable/email/auth/preview',
@@ -683,6 +701,7 @@ export interface FileRoutesByFullPath {
   '/rita-live': typeof RitaLiveRoute
   '/rita-study': typeof RitaStudyRoute
   '/settings': typeof SettingsRoute
+  '/shadowing': typeof ShadowingRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/start': typeof StartRoute
   '/study': typeof StudyRouteWithChildren
@@ -736,6 +755,7 @@ export interface FileRoutesByFullPath {
   '/admin/rita-quality/$issueId': typeof AdminRitaQualityIssueIdRoute
   '/admin/spaces/$spaceId': typeof AdminSpacesSpaceIdRoute
   '/api/admin/generate-image': typeof ApiAdminGenerateImageRoute
+  '/api/books/file': typeof ApiBooksFileRoute
   '/api/german/score': typeof ApiGermanScoreRoute
   '/api/german/tts': typeof ApiGermanTtsRoute
   '/api/public/archive-solver': typeof ApiPublicArchiveSolverRoute
@@ -764,6 +784,7 @@ export interface FileRoutesByFullPath {
   '/api/rita-v3/session/metrics': typeof ApiRitaV3SessionMetricsRoute
   '/api/rita-v3/session/metrics-batch': typeof ApiRitaV3SessionMetricsBatchRoute
   '/api/rita-v3/session/start': typeof ApiRitaV3SessionStartRoute
+  '/api/voice/$file/$range': typeof ApiVoiceFileRangeRoute
   '/lovable/email/auth/preview': typeof LovableEmailAuthPreviewRoute
   '/lovable/email/auth/webhook': typeof LovableEmailAuthWebhookRoute
 }
@@ -792,6 +813,7 @@ export interface FileRoutesByTo {
   '/rita-live': typeof RitaLiveRoute
   '/rita-study': typeof RitaStudyRoute
   '/settings': typeof SettingsRoute
+  '/shadowing': typeof ShadowingRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/start': typeof StartRoute
   '/terms': typeof TermsRoute
@@ -844,6 +866,7 @@ export interface FileRoutesByTo {
   '/admin/rita-quality/$issueId': typeof AdminRitaQualityIssueIdRoute
   '/admin/spaces/$spaceId': typeof AdminSpacesSpaceIdRoute
   '/api/admin/generate-image': typeof ApiAdminGenerateImageRoute
+  '/api/books/file': typeof ApiBooksFileRoute
   '/api/german/score': typeof ApiGermanScoreRoute
   '/api/german/tts': typeof ApiGermanTtsRoute
   '/api/public/archive-solver': typeof ApiPublicArchiveSolverRoute
@@ -872,6 +895,7 @@ export interface FileRoutesByTo {
   '/api/rita-v3/session/metrics': typeof ApiRitaV3SessionMetricsRoute
   '/api/rita-v3/session/metrics-batch': typeof ApiRitaV3SessionMetricsBatchRoute
   '/api/rita-v3/session/start': typeof ApiRitaV3SessionStartRoute
+  '/api/voice/$file/$range': typeof ApiVoiceFileRangeRoute
   '/lovable/email/auth/preview': typeof LovableEmailAuthPreviewRoute
   '/lovable/email/auth/webhook': typeof LovableEmailAuthWebhookRoute
 }
@@ -901,6 +925,7 @@ export interface FileRoutesById {
   '/rita-live': typeof RitaLiveRoute
   '/rita-study': typeof RitaStudyRoute
   '/settings': typeof SettingsRoute
+  '/shadowing': typeof ShadowingRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/start': typeof StartRoute
   '/study': typeof StudyRouteWithChildren
@@ -954,6 +979,7 @@ export interface FileRoutesById {
   '/admin/rita-quality/$issueId': typeof AdminRitaQualityIssueIdRoute
   '/admin/spaces/$spaceId': typeof AdminSpacesSpaceIdRoute
   '/api/admin/generate-image': typeof ApiAdminGenerateImageRoute
+  '/api/books/file': typeof ApiBooksFileRoute
   '/api/german/score': typeof ApiGermanScoreRoute
   '/api/german/tts': typeof ApiGermanTtsRoute
   '/api/public/archive-solver': typeof ApiPublicArchiveSolverRoute
@@ -982,6 +1008,7 @@ export interface FileRoutesById {
   '/api/rita-v3/session/metrics': typeof ApiRitaV3SessionMetricsRoute
   '/api/rita-v3/session/metrics-batch': typeof ApiRitaV3SessionMetricsBatchRoute
   '/api/rita-v3/session/start': typeof ApiRitaV3SessionStartRoute
+  '/api/voice/$file/$range': typeof ApiVoiceFileRangeRoute
   '/lovable/email/auth/preview': typeof LovableEmailAuthPreviewRoute
   '/lovable/email/auth/webhook': typeof LovableEmailAuthWebhookRoute
 }
@@ -1012,6 +1039,7 @@ export interface FileRouteTypes {
     | '/rita-live'
     | '/rita-study'
     | '/settings'
+    | '/shadowing'
     | '/sitemap.xml'
     | '/start'
     | '/study'
@@ -1065,6 +1093,7 @@ export interface FileRouteTypes {
     | '/admin/rita-quality/$issueId'
     | '/admin/spaces/$spaceId'
     | '/api/admin/generate-image'
+    | '/api/books/file'
     | '/api/german/score'
     | '/api/german/tts'
     | '/api/public/archive-solver'
@@ -1093,6 +1122,7 @@ export interface FileRouteTypes {
     | '/api/rita-v3/session/metrics'
     | '/api/rita-v3/session/metrics-batch'
     | '/api/rita-v3/session/start'
+    | '/api/voice/$file/$range'
     | '/lovable/email/auth/preview'
     | '/lovable/email/auth/webhook'
   fileRoutesByTo: FileRoutesByTo
@@ -1121,6 +1151,7 @@ export interface FileRouteTypes {
     | '/rita-live'
     | '/rita-study'
     | '/settings'
+    | '/shadowing'
     | '/sitemap.xml'
     | '/start'
     | '/terms'
@@ -1173,6 +1204,7 @@ export interface FileRouteTypes {
     | '/admin/rita-quality/$issueId'
     | '/admin/spaces/$spaceId'
     | '/api/admin/generate-image'
+    | '/api/books/file'
     | '/api/german/score'
     | '/api/german/tts'
     | '/api/public/archive-solver'
@@ -1201,6 +1233,7 @@ export interface FileRouteTypes {
     | '/api/rita-v3/session/metrics'
     | '/api/rita-v3/session/metrics-batch'
     | '/api/rita-v3/session/start'
+    | '/api/voice/$file/$range'
     | '/lovable/email/auth/preview'
     | '/lovable/email/auth/webhook'
   id:
@@ -1229,6 +1262,7 @@ export interface FileRouteTypes {
     | '/rita-live'
     | '/rita-study'
     | '/settings'
+    | '/shadowing'
     | '/sitemap.xml'
     | '/start'
     | '/study'
@@ -1282,6 +1316,7 @@ export interface FileRouteTypes {
     | '/admin/rita-quality/$issueId'
     | '/admin/spaces/$spaceId'
     | '/api/admin/generate-image'
+    | '/api/books/file'
     | '/api/german/score'
     | '/api/german/tts'
     | '/api/public/archive-solver'
@@ -1310,6 +1345,7 @@ export interface FileRouteTypes {
     | '/api/rita-v3/session/metrics'
     | '/api/rita-v3/session/metrics-batch'
     | '/api/rita-v3/session/start'
+    | '/api/voice/$file/$range'
     | '/lovable/email/auth/preview'
     | '/lovable/email/auth/webhook'
   fileRoutesById: FileRoutesById
@@ -1339,6 +1375,7 @@ export interface RootRouteChildren {
   RitaLiveRoute: typeof RitaLiveRoute
   RitaStudyRoute: typeof RitaStudyRoute
   SettingsRoute: typeof SettingsRoute
+  ShadowingRoute: typeof ShadowingRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   StartRoute: typeof StartRoute
   StudyRoute: typeof StudyRouteWithChildren
@@ -1388,6 +1425,7 @@ export interface RootRouteChildren {
   AdminRitaQualityIssueIdRoute: typeof AdminRitaQualityIssueIdRoute
   AdminSpacesSpaceIdRoute: typeof AdminSpacesSpaceIdRoute
   ApiAdminGenerateImageRoute: typeof ApiAdminGenerateImageRoute
+  ApiBooksFileRoute: typeof ApiBooksFileRoute
   ApiGermanScoreRoute: typeof ApiGermanScoreRoute
   ApiGermanTtsRoute: typeof ApiGermanTtsRoute
   ApiPublicArchiveSolverRoute: typeof ApiPublicArchiveSolverRoute
@@ -1413,6 +1451,7 @@ export interface RootRouteChildren {
   ApiRitaV3SessionMetricsRoute: typeof ApiRitaV3SessionMetricsRoute
   ApiRitaV3SessionMetricsBatchRoute: typeof ApiRitaV3SessionMetricsBatchRoute
   ApiRitaV3SessionStartRoute: typeof ApiRitaV3SessionStartRoute
+  ApiVoiceFileRangeRoute: typeof ApiVoiceFileRangeRoute
   LovableEmailAuthPreviewRoute: typeof LovableEmailAuthPreviewRoute
   LovableEmailAuthWebhookRoute: typeof LovableEmailAuthWebhookRoute
 }
@@ -1585,6 +1624,13 @@ declare module '@tanstack/react-router' {
       path: '/settings'
       fullPath: '/settings'
       preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shadowing': {
+      id: '/shadowing'
+      path: '/shadowing'
+      fullPath: '/shadowing'
+      preLoaderRoute: typeof ShadowingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap.xml': {
@@ -1972,6 +2018,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiAdminGenerateImageRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/books/file': {
+      id: '/api/books/file'
+      path: '/api/books/file'
+      fullPath: '/api/books/file'
+      preLoaderRoute: typeof ApiBooksFileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/german/score': {
       id: '/api/german/score'
       path: '/api/german/score'
@@ -2154,6 +2207,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiRitaV3SessionStartRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/voice/$file/$range': {
+      id: '/api/voice/$file/$range'
+      path: '/api/voice/$file/$range'
+      fullPath: '/api/voice/$file/$range'
+      preLoaderRoute: typeof ApiVoiceFileRangeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/lovable/email/auth/preview': {
       id: '/lovable/email/auth/preview'
       path: '/lovable/email/auth/preview'
@@ -2218,6 +2278,7 @@ const rootRouteChildren: RootRouteChildren = {
   RitaLiveRoute: RitaLiveRoute,
   RitaStudyRoute: RitaStudyRoute,
   SettingsRoute: SettingsRoute,
+  ShadowingRoute: ShadowingRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   StartRoute: StartRoute,
   StudyRoute: StudyRouteWithChildren,
@@ -2268,6 +2329,7 @@ const rootRouteChildren: RootRouteChildren = {
   AdminRitaQualityIssueIdRoute: AdminRitaQualityIssueIdRoute,
   AdminSpacesSpaceIdRoute: AdminSpacesSpaceIdRoute,
   ApiAdminGenerateImageRoute: ApiAdminGenerateImageRoute,
+  ApiBooksFileRoute: ApiBooksFileRoute,
   ApiGermanScoreRoute: ApiGermanScoreRoute,
   ApiGermanTtsRoute: ApiGermanTtsRoute,
   ApiPublicArchiveSolverRoute: ApiPublicArchiveSolverRoute,
@@ -2293,6 +2355,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiRitaV3SessionMetricsRoute: ApiRitaV3SessionMetricsRoute,
   ApiRitaV3SessionMetricsBatchRoute: ApiRitaV3SessionMetricsBatchRoute,
   ApiRitaV3SessionStartRoute: ApiRitaV3SessionStartRoute,
+  ApiVoiceFileRangeRoute: ApiVoiceFileRangeRoute,
   LovableEmailAuthPreviewRoute: LovableEmailAuthPreviewRoute,
   LovableEmailAuthWebhookRoute: LovableEmailAuthWebhookRoute,
 }

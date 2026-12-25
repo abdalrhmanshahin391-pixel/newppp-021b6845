@@ -1,0 +1,211 @@
+@unit 61 | الفن والجمال | Art and beauty
+
+@words W1 | الفنون البصرية | Visual arts
+el lienzo | قماش اللوحة | canvas | El pintor mira el lienzo en blanco. | ينظر الرسام إلى القماش الأبيض. | The painter looks at the blank canvas. | 🖼️
+el pincel | الفرشاة | paintbrush | Limpia el pincel con agua. | تنظف الفرشاة بالماء. | She cleans the brush with water. | 🖌️
+el bodegón | لوحة طبيعة صامتة | still life | En el bodegón hay uvas y un jarro. | في لوحة الطبيعة الصامتة عنب وإبريق. | In the still life there are grapes and a jug. | 🍇
+la acuarela | الألوان المائية | watercolour | Pinta el mar en acuarela. | يرسم البحر بالألوان المائية. | He paints the sea in watercolour. | 🎨
+el boceto | الرسم الأولي | sketch | Hizo un boceto en una servilleta. | رسم مخططًا أوليًا على منديل. | He made a sketch on a napkin. | ✏️
+el mosaico | الفسيفساء | mosaic | El suelo es un mosaico de mil colores. | الأرضية فسيفساء بألف لون. | The floor is a mosaic of a thousand colours. | 🧩
+la caligrafía | فنّ الخط | calligraphy | La caligrafía árabe adorna las paredes. | يزيّن الخط العربي الجدران. | Arabic calligraphy decorates the walls. | ✒️
+la cerámica | الخزف | ceramics, pottery | Aprendió cerámica con su tía. | تعلّمت الخزف مع خالتها. | She learned pottery with her aunt. | 🏺
+el coleccionista | جامع التحف | collector | Un coleccionista compró las dos piezas. | اشترى جامع تحف القطعتين. | A collector bought both pieces. | 🗃️
+retratar | يرسم شخصًا | to portray, to paint a portrait | Le pidieron retratar a la familia entera. | طُلب منه أن يرسم العائلة كلها. | He was asked to paint the whole family. | 👪
+esculpir | ينحت | to sculpt | Tardó un año en esculpir ese caballo. | احتاج سنة لينحت ذلك الحصان. | It took him a year to sculpt that horse. | 🗿
+abstracto | تجريدي | abstract | Prefiero el arte abstracto. | أفضّل الفن التجريدي. | I prefer abstract art. | 🌀
+* Guardaba cientos de {bocetos} en una caja. | كان يحتفظ بمئات الرسوم الأولية في صندوق. | He kept hundreds of sketches in a box.
+* {Retrató} a su madre en doce cuadros. | رسم أمه في اثنتي عشرة لوحة. | He painted his mother in twelve pictures.
+* Los {pinceles} finos son para los detalles. | الفرش الرفيعة للتفاصيل. | Fine brushes are for the details.
+* Los {mosaicos} de Madaba son famosos. | فسيفساء مادبا مشهورة. | The mosaics of Madaba are famous.
+* La figura está {esculpida} en madera de olivo. | التمثال منحوت من خشب الزيتون. | The figure is carved in olive wood.
+* Sus obras {abstractas} me cuestan más. | أعماله التجريدية أصعب عليّ. | I find his abstract works harder.
+
+@lesson S1 | Criticar una obra | ننقد عملًا فنيًا | Reviewing a work of art
+intro | نصف عملًا فنيًا ونقول رأينا بأدب: ما أعجبنا، وما لم يقنعنا، ولماذا. | We describe a work and give an honest, polite opinion: what we liked, what didn't convince us, and why.
+sum | En primer plano… / Llama la atención… / Me deja frío. / No me acaba de convencer. | En primer plano… / Llama la atención… / Me deja frío. / No me acaba de convencer.
+# Describir un cuadro | نصف لوحة | Describing a painting
+rule | المكان: en primer plano، al fondo، en la esquina superior izquierda. | Place: en primer plano, al fondo, en la esquina superior izquierda.
+rule | ما يبرز: Llama la atención el uso del color. الفعل يطابق ما يبرز. | What stands out: Llama la atención el uso del color. The verb agrees with what stands out.
+rule | الانطباع: El cuadro transmite calma. La escena da sensación de frío. | The impression: El cuadro transmite calma. La escena da sensación de frío.
+- en primer plano | في المقدمة | in the foreground
+- al fondo | في الخلفية | in the background
+- llamar la atención | يلفت النظر | to catch the eye
+- transmitir | ينقل (شعورًا) | to convey
+- los tonos cálidos | الألوان الدافئة | warm tones
+> En primer plano se ve a una niña; al fondo, un pueblo blanco. | في المقدمة تُرى طفلة، وفي الخلفية قرية بيضاء. | In the foreground there's a girl; in the background, a white village.
+> Llaman la atención los tonos cálidos del cielo. | تلفت النظر ألوان السماء الدافئة. | The warm tones of the sky catch the eye.
+? En primer ___, vemos una mesa con frutas. | plano / plan / planeta | العبارة: en primer plano. | The phrase: en primer plano.
+? Lejos, al ___, se distingue una montaña. | fondo / suelo / lado | بعيد في اللوحة: al fondo. | Far off in the picture: al fondo.
+? Me ___ la atención los colores. | llaman / llama / llamo | los colores جمع: llaman. | los colores is plural: llaman.
+? El cuadro ___ una gran tranquilidad. | transmite / transporta / traduce | ينقل شعورًا: transmitir. | To convey a feeling: transmitir.
+? En la esquina superior ___ hay una firma. | derecha / derecho / directa | esquina مؤنث: derecha. | esquina is feminine: derecha.
+? Rojo, naranja y amarillo son tonos ___. | cálidos / fríos / oscuros | ألوان دافئة: tonos cálidos. | Warm colours: tonos cálidos.
+# Gustar o no gustar | يعجبني أو لا | Liking it or not
+rule | إعجاب: Me ha conmovido. Me parece una obra redonda. | Praise: Me ha conmovido. Me parece una obra redonda.
+rule | نقد لطيف: No me acaba de convencer. Le falta algo. | Mild criticism: No me acaba de convencer. Le falta algo.
+rule | بلا شعور: Me deja frío (يقولها رجل). Me deja fría (تقولها امرأة). | No emotion: Me deja frío (a man says it). Me deja fría (a woman says it).
+- una obra maestra | تحفة فنية | a masterpiece
+- no me dice nada | لا يعني لي شيئًا | it does nothing for me
+- no me acaba de convencer | لا يقنعني تمامًا | I'm not quite convinced
+- a mi modo de ver | من وجهة نظري | in my view
+> A mi modo de ver, a la obra le sobran detalles. | من وجهة نظري في العمل تفاصيل زائدة. | In my view, the work has too many details.
+> Técnicamente es perfecto, pero me deja frío. | هو كامل تقنيًا لكنه لا يحرك فيّ شيئًا. | Technically it's perfect, but it leaves me cold.
+? No me acaba ___ convencer el final. | de / a / en | العبارة: no acabar de. | The phrase: no acabar de.
+? A la historia le ___ emoción: es muy fría. | falta / sobra / gusta | ينقصه شعور: faltar. | It lacks emotion: faltar.
+? Soy Rana. Este cuadro me deja ___. | fría / frío / frías | رنا امرأة: fría. | Rana is a woman: fría.
+? Es su mejor cuadro: una obra ___. | maestra / maestro / máster | العبارة: obra maestra. | The phrase: obra maestra.
+? A mi ___ de ver, es demasiado largo. | modo / modelo / moda | العبارة: a mi modo de ver. | The phrase: a mi modo de ver.
+? No me dice ___: ni me gusta ni me molesta. | nada / nadie / algo | العبارة: no me dice nada. | The phrase: no me dice nada.
+
+@words W2 | الذوق والنقد | Taste and criticism
+la belleza | الجمال | beauty | La belleza no se puede medir. | لا يمكن قياس الجمال. | Beauty can't be measured. | 🌹
+la fealdad | القبح | ugliness | También la fealdad puede ser arte. | حتى القبح قد يكون فنًا. | Ugliness can be art too. | 👹
+la originalidad | الأصالة، التفرّد | originality | Todos alaban la originalidad de su obra. | يمدح الجميع تفرّد عمله. | Everyone praises the originality of his work. | 💡
+el buen gusto | الذوق الرفيع | good taste | Decoró la casa con buen gusto. | زيّن البيت بذوق رفيع. | He decorated the house with good taste. | 🪞
+sobrevalorado | مبالَغ في تقديره | overrated | Para mí, es un artista sobrevalorado. | برأيي هو فنان مبالغ في تقديره. | To me, he's an overrated artist. | 🎈
+conmovedor | مؤثّر | moving | Fue un discurso conmovedor. | كان خطابًا مؤثرًا. | It was a moving speech. | 😢
+mediocre | متوسط الجودة، ضعيف | mediocre | La película me pareció mediocre. | بدا لي الفيلم ضعيف المستوى. | I found the film mediocre. | 😐
+provocador | استفزازي، مثير للجدل | provocative | Tiene un estilo provocador. | له أسلوب استفزازي. | He has a provocative style. | 🌶️
+cursi | مبتذل العاطفة، متكلّف | corny, twee | El poema es un poco cursi. | القصيدة متكلّفة قليلًا. | The poem is a bit corny. | 🎀
+deslumbrar | يبهر | to dazzle | El espectáculo consiguió deslumbrar a todos. | استطاع العرض أن يبهر الجميع. | The show managed to dazzle everyone. | ✨
+apreciar | يقدّر، يتذوّق | to appreciate | Aprendí a apreciar el arte antiguo. | تعلمت أن أتذوق الفن القديم. | I learned to appreciate ancient art. | 🧐
+pasar desapercibido | يمرّ دون أن يُلاحَظ | to go unnoticed | Un detalle así no puede pasar desapercibido. | تفصيل كهذا لا يمكن ألا يُلاحَظ. | A detail like that can't go unnoticed. | 🫥
+* Su talento {deslumbró} a los críticos. | أبهرت موهبته النقاد. | His talent dazzled the critics.
+* La exposición {pasó} desapercibida en la prensa. | مرّ المعرض دون أن تلاحظه الصحافة. | The exhibition went unnoticed in the press.
+* Es una historia sencilla y {conmovedora}. | إنها قصة بسيطة ومؤثرة. | It's a simple and moving story.
+* Creo que esa novela está {sobrevalorada}. | أظن أن تلك الرواية مبالغ في تقديرها. | I think that novel is overrated.
+* No todos {apreciaron} sus fotos {provocadoras}. | لم يقدّر الجميع صوره الاستفزازية. | Not everyone appreciated his provocative photos.
+* Los actores estuvieron {mediocres} esa noche. | كان أداء الممثلين ضعيفًا تلك الليلة. | The actors were mediocre that night.
+
+@lesson G1 | Un gran hombre, un hombre grande | مكان الصفة يغيّر المعنى | Where the adjective goes
+intro | في الإسبانية مكان الصفة مهم: un viejo amigo صديق قديم، و un amigo viejo صديق كبير السن. | In Spanish the adjective's place matters: un viejo amigo is a long-time friend, un amigo viejo is an elderly friend.
+sum | قبل الاسم: رأي أو معنى خاص. بعد الاسم: وصف يميّز. gran، buen، mal، primer، tercer قبل المفرد. | Before the noun: an opinion or special sense. After it: a distinguishing fact. gran, buen, mal, primer, tercer before singular nouns.
+# El sentido cambia | المعنى يتغيّر | The meaning changes
+rule | un gran artista = عظيم. un artista grande = ضخم الجسم. | un gran artista = great. un artista grande = big.
+rule | un viejo amigo = منذ زمن. un amigo viejo = كبير السن. | un viejo amigo = long-time. un amigo viejo = elderly.
+rule | mi antigua escuela = السابقة. una escuela antigua = عمرها كبير. | mi antigua escuela = former. una escuela antigua = very old.
+rule | ¡Pobre hombre! = مسكين. un hombre pobre = فقير. | ¡Pobre hombre! = poor thing. un hombre pobre = without money.
+- un nuevo coche | سيارة أخرى (غير السابقة) | another car
+- un coche nuevo | سيارة جديدة (لم تُستعمل) | a brand-new car
+- cierta noticia | خبر ما | a certain piece of news
+- una noticia cierta | خبر صحيح | a true piece of news
+- mi propia casa | بيتي أنا | my own house
+> Me encontré con un viejo amigo en mi antigua universidad. | التقيت صديقًا قديمًا في جامعتي السابقة. | I ran into an old friend at my former university.
+> Es una pintora única: nadie trabaja así. | إنها رسامة فريدة: لا أحد يعمل هكذا. | She's a unique painter: nobody works like that.
+? «Un gran escritor» es un escritor ___. | muy bueno / muy alto / muy mayor | gran قبل الاسم = عظيم. | gran before the noun = great.
+? Fue mi jefa hasta 2020: es mi ___. | antigua jefa / jefa antigua / jefa vieja | السابقة: قبل الاسم. | Former: before the noun.
+? Perdió el tren y el móvil. ¡___! | Pobre mujer / Mujer pobre / Mujer única | مسكينة: pobre قبل الاسم. | Poor thing: pobre goes before.
+? La silla tiene trescientos años: es una ___. | silla antigua / silla nueva / silla propia | عمرها كبير: بعد الاسم. | Very old: after the noun.
+? Nos conocemos desde niños: Omar es un ___. | viejo amigo / amigo viejo / nuevo amigo | صداقة منذ زمن: viejo قبل الاسم. | Long-time friends: viejo before.
+? «Lo vi con mis propios ojos» = lo vi ___. | yo mismo / en un sueño / por la tele | propio قبل الاسم للتأكيد. | propio before the noun adds emphasis.
+# Antes, después y formas cortas | قبل وبعد والصيغ القصيرة | Before, after and short forms
+rule | الصفة المميِّزة بعد الاسم: arte moderno، una mesa redonda، un pintor chileno. | Classifying adjectives go after: arte moderno, una mesa redonda, un pintor chileno.
+rule | قبل الاسم تعطي أسلوبًا أدبيًا: la blanca nieve، las estrechas calles. | Before the noun they sound literary: la blanca nieve, las estrechas calles.
+rule | تقصير قبل المفرد: buen día، mal gusto، primer piso، gran casa. لكن: grandes casas. | Shortened before a singular: buen día, mal gusto, primer piso, gran casa. But: grandes casas.
+- un mal día | يوم سيئ | a bad day
+- el tercer cuadro | اللوحة الثالثة | the third painting
+- una gran exposición | معرض عظيم | a great exhibition
+- las verdes colinas | التلال الخضراء (أدبي) | the green hills (literary)
+> Fue un buen momento, pero también un momento difícil. | كانت لحظة جيدة لكنها صعبة أيضًا. | It was a good time but a hard time too.
+> Desde las estrechas calles se oía el mar. | كان البحر يُسمع من الشوارع الضيقة. | From the narrow streets you could hear the sea.
+? Es una ___ actriz: ha ganado muchos premios. | gran / grande / grandes | قبل اسم مفرد: gran. | Before a singular noun: gran.
+? Me interesa el ___. | arte abstracto / abstracto arte / arte abstracta | صفة مصنِّفة: بعد الاسم. | A classifying adjective: after.
+? La sala está en el ___ piso. | tercer / tercero / tercera | قبل مذكر مفرد: tercer. | Before a masculine singular: tercer.
+? Es una broma de ___ gusto. ¡Pide perdón! | mal / malo / mala | قبل مذكر مفرد: mal. | Before a masculine singular: mal.
+? Compró una mesa ___ para el taller. | redonda / redondo / gran | صفة الشكل بعد الاسم وتطابق. | Shape goes after the noun and agrees.
+? Los ___ maestros también dudaban. | grandes / gran / grande | في الجمع: grandes. | In the plural: grandes.
+
+@lesson G2 | Casita, casona, portazo | لواحق التصغير والتكبير | Little, big and bang
+intro | لاحقة صغيرة تضيف حجمًا أو عاطفة: casita بيت صغير لطيف، casona بيت كبير، portazo ضربة باب. | A small ending adds size or feeling: casita a cosy little house, casona a big one, portazo a slammed door.
+sum | اللاحقة -ito للصغير واللطيف، -ón للكبير، -azo للضربة أو الكبير، -ucho للسيئ. | -ito for small or dear, -ón for big, -azo for a blow or something huge, -ucho for poor quality.
+# Pequeño y querido: -ito, -illo | للصغير والمحبوب | Small and dear
+rule | غالبًا: casa ← casita، perro ← perrito. ومع -n و-r و-e: café ← cafecito، mujer ← mujercita. | Mostly: casa → casita, perro → perrito. With -n, -r, -e: café → cafecito, mujer → mujercita.
+rule | الإملاء يتغير: poco ← poquito، amigo ← amiguito، taza ← tacita. | The spelling changes: poco → poquito, amigo → amiguito, taza → tacita.
+rule | كلمات مستقلة: la ventanilla شباك التذاكر أو السيارة، el bolsillo الجيب. | Words in their own right: la ventanilla (ticket or car window), el bolsillo (pocket).
+- un momentito | لحظة صغيرة | just a moment
+- despacito | رويدًا رويدًا | nice and slowly
+- cerquita | قريب جدًا | very near
+- un pueblecito | قرية صغيرة | a little village
+> ¿Te apetece un cafecito? Hay un sitio aquí cerquita. | هل ترغب في فنجان قهوة؟ هناك مكان قريب جدًا. | Fancy a little coffee? There's a place very near.
+> En América se usa mucho -ito: «Ahorita voy». | في أمريكا اللاتينية تكثر -ito: «Ahorita voy» أي سآتي. | Latin America uses -ito a lot: “Ahorita voy”, I'm coming.
+? Dame un ___ de agua, solo un poco. | poquito / pocito / pocazo | poco ← poquito. | poco → poquito.
+? un café pequeño y agradable = un ___ | cafecito / cafesito / cafeíto | بعد é نزيد -cito. | After é add -cito.
+? Habla más ___, por favor: no te sigo. | despacito / despaciíto / despachito | despacio ← despacito. | despacio → despacito.
+? Guarda las llaves en el ___ del pantalón. | bolsillo / bolsito / bolso | الجيب: el bolsillo. | Pocket: el bolsillo.
+? Mi abuela me servía el té en una ___ azul. | tacita / tazita / taceta | تتحول z إلى c: tacita. | z becomes c: tacita.
+? Pague en la ___ número tres. | ventanilla / ventanita / ventanota | شباك الخدمة: ventanilla. | Service window: ventanilla.
+# Grande y fuerte: -ón, -azo, -ucho | للكبير والقوي | Big and strong
+rule | اللاحقة -ón للكبير: casa ← casona، caja ← cajón. وللعادة السيئة: preguntón، llorón. | -ón for big: casa → casona, caja → cajón. And for habits: preguntón, llorón.
+rule | اللاحقة -azo للضربة: puerta ← portazo، cabeza ← cabezazo. وللإعجاب: ¡Qué cochazo! | -azo for a blow: puerta → portazo, cabeza → cabezazo. And admiration: ¡Qué cochazo!
+rule | اللاحقة -ucho للرديء: casa ← casucha، papel ← papelucho. | -ucho for something shabby: casa → casucha, papel → papelucho.
+- dar un portazo | يصفق الباب | to slam the door
+- un notición | خبر عظيم | huge news
+- un golpazo | ضربة قوية | a hard knock
+- una casucha | بيت حقير | a hovel
+> Se enfadó y se fue dando un portazo. | غضب وخرج صافقًا الباب. | He got angry and left, slamming the door.
+> ¡Vaya notición! ¡Te han dado el premio! | يا له من خبر! لقد منحوك الجائزة! | What news! You've won the prize!
+? Salió furiosa y dio un ___ que se oyó en toda la casa. | portazo / puertita / portón | ضربة باب: portazo. | A slam: portazo.
+? Metió el gol de un ___. | cabezazo / cabecita / cabezón | ضربة رأس: cabezazo. | A header: cabezazo.
+? Vivía en una ___ diminuta y fea, sin luz ni agua. | casucha / casona / mansión | بيت رديء: casucha. | A shabby house: casucha.
+? Lo pregunta todo: es muy ___. | preguntón / preguntazo / preguntita | عادة: -ón. | A habit: -ón.
+? ¡Qué ___! Mide seis metros y es precioso. | cochazo / cochecito / cochucho | إعجاب وكِبر: -azo. | Admiration and size: -azo.
+? Era una ___ de veinte habitaciones. | casona / casita / casucha | بيت كبير: casona. | A big house: casona.
+
+@lesson R1 | La copista | ناسخة اللوحات | The copyist
+intro | صورة قلمية لامرأة ترسم اللوحة نفسها منذ سنوات في متحف. هل النسخة فن؟ | A portrait of a woman who has been painting the same picture in a museum for years. Is a copy art?
+sum | قرأنا عن الفرق بين التقليد والنظر الحقيقي. | We read about the difference between imitating and truly looking.
+# Tres años ante el mismo cuadro | ثلاث سنوات أمام لوحة | Three years before one picture
+rule | انتبه لمن يتكلم: الراوي، أم الناسخة، أم الزائرة الصغيرة؟ | Notice who is speaking: the narrator, the copyist or the little visitor?
+- el caballete | حامل اللوحة | easel
+- la copista | ناسخة اللوحات | copyist
+- el vigilante | الحارس | guard
+- la sombra | الظل | shadow
+> Cada martes, Elvira abre su caballete delante del mismo bodegón: tres limones y un vaso. | كل ثلاثاء تفتح إلبيرا حاملها أمام اللوحة نفسها: ثلاث ليمونات وكأس. | Every Tuesday Elvira opens her easel before the same still life: three lemons and a glass.
+> Lleva tres años copiándolo y todavía no ha terminado ninguna copia. | تنسخها منذ ثلاث سنوات ولم تُنهِ أي نسخة بعد. | She has been copying it for three years and still hasn't finished one copy.
+> El vigilante cree que es lenta. «No es lenta —me dijo otro—: es que mira». | يظن الحارس أنها بطيئة. قال لي آخر: «ليست بطيئة، بل إنها تنظر». | The guard thinks she's slow. “She isn't slow,” another told me; “it's that she looks.”
+> Ella afirma que la sombra del segundo limón cambia con la luz del invierno. | هي تؤكد أن ظل الليمونة الثانية يتغير مع ضوء الشتاء. | She claims that the shadow of the second lemon changes with the winter light.
+> Una mañana, una niña comparó los dos lienzos y preguntó cuál era el verdadero. | ذات صباح قارنت طفلة بين اللوحتين وسألت أيهما الحقيقية. | One morning a little girl compared the two canvases and asked which was the real one.
+> «Los limones», contestó Elvira, y siguió pintando. | أجابت إلبيرا: «الليمونات»، وواصلت الرسم. | “The lemons,” answered Elvira, and went on painting.
+? Elvira va al museo ___. | una vez a la semana / todos los días / una vez al mes | cada martes. | cada martes.
+? En tres años, Elvira ha terminado ___. | cero copias / una copia / tres copias | no ha terminado ninguna copia. | no ha terminado ninguna copia.
+? Para uno de los vigilantes, Elvira tarda porque ___. | observa mucho / es torpe / charla demasiado | es que mira. | es que mira.
+? Según Elvira, la sombra cambia por ___. | la luz / el polvo / la pintura | con la luz del invierno. | con la luz del invierno.
+? La niña quería saber cuál era ___. | el original / el más caro / el más bonito | cuál era el verdadero. | cuál era el verdadero.
+? Con su respuesta, Elvira sugiere que lo verdadero es ___. | la realidad / la copia / el museo | «Los limones». | «Los limones».
+# Hablar de una pasión | نتكلم عن شغف | Talking about a passion
+rule | llevar + مدة + gerundio: Lleva tres años copiándolo. | llevar + time + gerundio: Lleva tres años copiándolo.
+rule | seguir + gerundio = يواصل: Siguió pintando. | seguir + gerundio = to go on …ing: Siguió pintando.
+rule | es que للتوضيح: No es lenta, es que mira. | es que to explain: No es lenta, es que mira.
+- a simple vista | بالعين المجردة | to the naked eye
+- comparar con | يقارن بـ | to compare with
+- tomarse su tiempo | يأخذ وقته | to take one's time
+- por amor al arte | حبًا بالفن، بلا مقابل | for the love of it, for free
+> Nadie le paga: lo hace por amor al arte. | لا أحد يدفع له: يفعله حبًا بالفن. | Nobody pays him: he does it for the love of it.
+> A simple vista, las dos obras son iguales. | بالعين المجردة العملان متشابهان. | To the naked eye, the two works are the same.
+? Llevo dos horas ___ este boceto. | dibujando / dibujar / dibujado | llevar + gerundio. | llevar + gerundio.
+? Aunque llovía, siguieron ___. | trabajando / trabajar / a trabajar | seguir + gerundio. | seguir + gerundio.
+? No soy antipático, es ___ estoy cansado. | que / por / como | للتوضيح: es que. | To explain: es que.
+? A simple ___, no se nota la diferencia. | vista / mirada / ojo | العبارة: a simple vista. | The phrase: a simple vista.
+? Compara tu copia ___ el original. | con / de / en | comparar con. | comparar con.
+? No cobra nada: canta por amor al ___. | arte / dinero / museo | بلا مقابل: por amor al arte. | For free: por amor al arte.
+
+@lesson Q1 | Repaso: unidad 61 | مراجعة الوحدة 61 | Review: unit 61
+intro | مراجعة الفن والذوق ومكان الصفة واللواحق. | Review of art, taste, adjective position and endings.
+sum | راجعنا الوحدة 61. التالي: العلاقات والتواصل. | Unit 61 reviewed. Next: relationships and communication.
+words
+# Con otros ojos | بعيون أخرى | With new eyes
+rule | gran قبل الاسم = عظيم. antiguo قبله = سابق. اللاحقة -ito للصغير، -azo للضربة. | gran before a noun = great. antiguo before it = former. -ito little, -azo a blow.
+- sobre gustos no hay nada escrito | لكل ذوقه | there's no accounting for taste
+- no tener ni pies ni cabeza | لا معنى له إطلاقًا | to make no sense at all
+- saltar a la vista | واضح للعيان | to be obvious
+- quedarse con la boca abierta | يبقى فاغر الفم | to be open-mouthed
+> La diferencia salta a la vista. | الفرق واضح للعيان. | The difference is obvious.
+> El argumento no tiene ni pies ni cabeza. | الحبكة لا معنى لها إطلاقًا. | The plot makes no sense at all.
+? Nadie notó el error: pasó ___. | desapercibido / deslumbrado / sobrevalorado | لم يُلاحَظ: pasar desapercibido. | Nobody noticed: pasar desapercibido.
+? Antes de pintar, hago un ___ a lápiz. | boceto / lienzo / mosaico | رسم أولي: boceto. | A first drawing: boceto.
+? Mide dos metros: es un ___. | hombre grande / gran hombre / hombre gran | الحجم: grande بعد الاسم. | Size: grande after the noun.
+? ¡Qué ___! Casi rompe la puerta. | portazo / puertecita / portero | ضربة باب: portazo. | A slam: portazo.
+? Lloré con el final: es una película ___. | conmovedora / mediocre / sobrevalorada | مؤثرة: conmovedora. | Moving: conmovedora.
+? Es mi ___ casa: viví allí de niño. | antigua / nueva / futura | السابقة: antigua قبل الاسم. | Former: antigua before the noun.
+? A mí me gusta y a ti no: sobre ___ no hay nada escrito. | gustos / disgustos / vistas | العبارة: sobre gustos… | The phrase: sobre gustos…
+? Al fondo ___ la atención dos figuras. | llaman / llama / llamando | dos figuras جمع: llaman. | dos figuras is plural: llaman.

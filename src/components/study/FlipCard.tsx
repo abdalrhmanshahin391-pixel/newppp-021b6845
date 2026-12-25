@@ -25,6 +25,8 @@ export function useReducedMotion() {
  * 3. WebkitBackfaceVisibility: "hidden" and backfaceVisibility: "hidden" on faces.
  * 4. translate3d(0, 0, 0) to force hardware layer rendering.
  * 5. Front face has translate3d(0, 0, 2px) and back has rotateY(180deg) translate3d(0, 0, 2px) to prevent z-fighting on WebKit.
+ * 6. The face turned away is also hidden outright once the card is past its edge: a browser without
+ *    3D drawing would otherwise show the answer, mirrored, on top of the question.
  */
 export function FlipCard({
   flipped,
@@ -44,6 +46,12 @@ export function FlipCard({
   duration?: number;
 }) {
   const reduced = useReducedMotion();
+  /** The card is edge-on this far into the turn (the easing starts fast). */
+  const edge = reduced ? 0 : Math.round(duration * 0.13);
+  const seen = (showing: boolean): CSSProperties => ({
+    visibility: showing ? "visible" : "hidden",
+    transition: `visibility 0s linear ${edge}ms`,
+  });
 
   return (
     <div
@@ -96,6 +104,7 @@ export function FlipCard({
               transform: "rotateY(0deg) translate3d(0, 0, 2px)",
               WebkitTransform: "rotateY(0deg) translate3d(0, 0, 2px)",
               pointerEvents: flipped ? "none" : "auto",
+              ...seen(!flipped),
             } as CSSProperties
           }
         >
@@ -113,6 +122,7 @@ export function FlipCard({
               transform: "rotateY(180deg) translate3d(0, 0, 2px)",
               WebkitTransform: "rotateY(180deg) translate3d(0, 0, 2px)",
               pointerEvents: flipped ? "auto" : "none",
+              ...seen(flipped),
             } as CSSProperties
           }
         >

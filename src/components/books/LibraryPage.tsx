@@ -28,10 +28,14 @@ import {
 import { SiteHeader } from "@/components/SiteHeader";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { useAuth } from "@/hooks/useAuth";
+import { useBookStore } from "@/hooks/useBookStore";
 import { useLanguageRegistry } from "@/hooks/useLearningLanguage";
 import { useActiveLanguage } from "@/lib/language-scope";
 import { booksIn, discoverIn } from "@/lib/library-language";
+import { offerState } from "@/lib/book-store";
+import { paidShelves, regularDiscover, regularFacets, regularResult } from "@/lib/library-paid";
 import {
+  browseLocal,
   BOOK_LENGTHS,
   BOOK_LEVELS,
   CATEGORY_COLORS,
@@ -53,6 +57,7 @@ import {
 } from "@/lib/books";
 import {
   browseBooks,
+  fromCard,
   LIBRARY_QUERY_KEY,
   loadCatalog,
   loadDiscover,
@@ -62,11 +67,13 @@ import {
 } from "@/lib/books-data";
 import { BookObject, CATEGORY_ICON, UzyraIcon } from "./BookObject";
 import { BookSheet } from "./BookSheet";
+import { LibraryWays, PaidNote, PriceTag } from "./PaidBooks";
 import { MyBooksShelf } from "./mine/MyBooksShelf";
 import { PageHero } from "@/components/page-hero/PageHero";
 import { useShown } from "@/components/home/procreate/ag-hooks";
 import "./library-look.css";
-import { LibraryField, LibraryTea } from "./LibraryTea";
+import "./library-dark.css";
+import { LibraryStar, LibraryStarPlace } from "./LibraryStar";
 
 const SEED_KEY = "bk-seed";
 
@@ -81,7 +88,10 @@ function readSeed(): string {
 }
 
 /**
- * The library. Four ways in: discover (the shelves: the book of the week, the admin's shelves,
+ * The library. Two buttons at the top part it in two: the regular books (everything below), and the
+ * paid ones, sold one by one, on the same page and rows with a price on each (PaidBooks.tsx,
+ * `view=paid`). They show once there is a book for sale; a paid book is then on its own side only, apart from a search and the
+ * favourites, which find both and mark it. The regular side has four ways in: discover (the shelves: the book of the week, the admin's shelves,
  * picks for this visit, the newest books and one shelf per category), all books, a search, and
  * one category. Lists come from the database a page at a time (24 or 48); filters are OR inside
  * a group and AND between groups, with counts that follow the other groups. Searching happens on
@@ -148,13 +158,30 @@ export function LibraryPage({
     enabled: Boolean(user) && phase3,
     staleTime: 60_000,
   });
+  const learning = useActiveLanguage();
   const discover = useQuery({
-    queryKey: [...LIBRARY_QUERY_KEY, "discover", seed, previewIso],
-    queryFn: ({ signal }) => loadDiscover(seed, previewIso, signal),
+    queryKey: [...LIBRARY_QUERY_KEY, "discover", seed, previewIso, learning],
+    queryFn: ({ signal }) => loadDiscover(seed, previewIso, learning, signal),
     enabled: mode === "discover" && Boolean(seed),
     staleTime: 60_000,
     placeholderData: keepPreviousData,
   });
+
+  // The books sold one by one: the paid side, and their price and lock wherever else they show.
+  const store = useBookStore();
+  const ownBooks = useMemo(
+    () =>
+      store.items
+        .map(({ offer, row }) => ({ offer, book: fromCard(row) }))
+        .filter(({ book }) => book.published),
+    [store.items],
+  );
+  const paidBooks = useMemo(() => ownBooks.map(({ book }) => book), [ownBooks]);
+  const paidSide = mode === "paid";
+  // The two buttons stand from the start, and leave only when there turns out to be nothing sold.
+  const ways = paidSide || store.loading || ownBooks.length > 0;
+  const offerOf = (book: Book) =>
+    ownBooks.find(({ offer }) => offer.bookId === book.id)?.offer ?? null;
 
   // One browse (the same search, filters and order) keeps one snapshot time for all its pages.
   const browseKey = JSON.stringify({ ...state, page: 0 });
@@ -169,7 +196,7 @@ export function LibraryPage({
         snapshot.current.asOf = result.asOf;
       return result;
     },
-    enabled: mode !== "discover",
+    enabled: mode !== "discover" && mode !== "paid",
     placeholderData: keepPreviousData,
     staleTime: 60_000,
   });
@@ -184,8 +211,22 @@ export function LibraryPage({
     enabled: mode === "discover",
     staleTime: 60_000,
   });
-  const facets: Facets | null =
-    (mode === "discover" ? facetsOnly.data?.facets : browse.data?.facets) ?? null;
+  // What the regular side shows: the paid books left out of its shelves, lists and counts.
+  const shelves = useMemo(
+    () => (discover.data ? regularDiscover(discover.data, paidBooks) : undefined),
+    [discover.data, paidBooks],
+  );
+  const result = useMemo(
+    () =>
+      browse.data && !store.loading ? regularResult(browse.data, paidBooks, state) : undefined,
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- the state, by its key
+    [browse.data, store.loading, paidBooks, browseKey],
+  );
+  const everything = useMemo(
+    () => (facetsOnly.data ? regularFacets(facetsOnly.data.facets, paidBooks, NO_BROWSE) : null),
+    [facetsOnly.data, paidBooks],
+  );
+  const facets: Facets | null = (mode === "discover" ? everything : result?.facets) ?? null;
 
   const [text, setText] = useState(state.q);
   const searchBox = useRef<HTMLInputElement>(null);
@@ -223,10 +264,11 @@ export function LibraryPage({
   const name = (c: { name_ar: string; name_en: string }) => (ui === "ar" ? c.name_ar : c.name_en);
   // The shelves show the learner's learning language first (a German learner sees German books);
   // one tap shows every language. With no book in that language, every language is shown.
-  const learning = useActiveLanguage();
   const [everyLanguage, setEveryLanguage] = useState(false);
-  const learningCount = learning && discover.data ? booksIn(discover.data, learning) : 0;
+  const learningCount = learning && shelves ? booksIn(shelves, learning) : 0;
   const showLearning = Boolean(learning) && !everyLanguage && learningCount > 0;
+  const onShelf = (book: Book) =>
+    !paidBooks.some((paid) => paid.id === book.id) && (!showLearning || book.language === learning);
   const go = (patch: Partial<BrowseState>) => onState({ ...state, page: 1, ...patch });
   const fresh = (patch: Partial<BrowseState> = {}) =>
     onState({ ...NO_BROWSE, size: state.size, ...patch });
@@ -242,8 +284,8 @@ export function LibraryPage({
     go({ q, sort: null });
   }
 
-  const discoverTotal = discover.data?.total;
-  const categoryTotals = new Map((discover.data?.categories ?? []).map((c) => [c.id, c.total]));
+  const discoverTotal = shelves?.total;
+  const categoryTotals = new Map((shelves?.categories ?? []).map((c) => [c.id, c.total]));
   const chosen = filterCount(state);
   const sortNow: BrowseSort = state.sort ?? browse.data?.sort ?? defaultSort(state);
   const sortOptions: [BrowseSort, string][] = [
@@ -281,17 +323,30 @@ export function LibraryPage({
 
   const card = (book: Book) => {
     const category = book.category_id ? byId.get(book.category_id) : undefined;
+    const offer = offerOf(book);
+    const sale = offer && offerState(offer, isAdmin);
     return (
       <button key={book.id} type="button" className="bk-item" onClick={() => setOpen(book)}>
-        <BookObject book={book} color={category?.color} />
+        <BookObject
+          book={book}
+          color={category?.color}
+          tag={offer && sale && <PriceTag ui={ui} offer={offer} state={sale} />}
+        />
         <span className="bk-item-title" dir="auto">
           {book.title}
         </span>
-        {book.author && (
-          <span className="bk-item-author" dir="auto">
-            {book.author}
+        {offer && book.alt_title ? (
+          <span className="bk-item-author is-what" dir="auto">
+            {book.alt_title}
           </span>
+        ) : (
+          book.author && (
+            <span className="bk-item-author" dir="auto">
+              {book.author}
+            </span>
+          )
         )}
+        {sale && <PaidNote ui={ui} state={sale} />}
         {phase3 && ratingShown(book) && (
           <span className="bk-item-rating">
             <Star size={12} fill="currentColor" aria-hidden="true" />
@@ -343,8 +398,9 @@ export function LibraryPage({
     );
   };
 
-  const result = browse.data;
-  const pages = result ? Math.max(1, Math.ceil(result.total / state.size)) : 1;
+  // Pages are the database's own, which count the paid books too.
+  const everyMatch = browse.data?.total ?? 0;
+  const pages = Math.max(1, Math.ceil(everyMatch / state.size));
   const category = mode === "category" ? byId.get(state.cat[0]) : undefined;
   const resultTitle =
     mode === "search"
@@ -373,9 +429,9 @@ export function LibraryPage({
   // The strip under the search: books, languages and the levels on offer (from the library's own
   // counts; nothing is shown until they are known).
   const stats = useMemo(() => {
-    const total = discover.data?.total;
+    const total = paidSide ? paidBooks.length : shelves?.total;
     if (!total) return null;
-    const all = facetsOnly.data?.facets;
+    const all = paidSide ? browseLocal(paidBooks, NO_BROWSE).facets : everything;
     const languages = all ? Object.values(all.language).filter((n) => n > 0).length : 0;
     const levels: string[] = all ? BOOK_LEVELS.filter((level) => (all.level[level] ?? 0) > 0) : [];
     const number = (n: number) => n.toLocaleString(ui === "ar" ? "ar-u-nu-latn" : "en-US");
@@ -392,12 +448,10 @@ export function LibraryPage({
         `${total} كتاب بالمكتبة`,
       ),
     };
-  }, [discover.data?.total, facetsOnly.data, ui]);
+  }, [paidSide, paidBooks, shelves?.total, everything, ui]);
 
   // Shelves rise in as they reach the screen (only those drawn before they were seen wait).
   const pageRef = useRef<HTMLDivElement>(null);
-  const teaRef = useRef<HTMLSpanElement>(null);
-  const heroWords = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const root = pageRef.current;
     if (!root || typeof IntersectionObserver === "undefined") return;
@@ -423,79 +477,106 @@ export function LibraryPage({
       seen.observe(el);
     });
     return () => seen.disconnect();
-  }, [mode, discover.data, popular.data, showLearning]);
+  }, [mode, shelves, store.loading, paidBooks, popular.data, showLearning]);
   const remove = t("Remove", "شيل");
 
   return (
     <div className="lb lb-dark min-h-screen text-[var(--lb-ink)]" ref={pageRef}>
       <SiteHeader />
-      <div dir={ui === "ar" ? "rtl" : "ltr"}>
+      <div className="lb-top" data-ways={ways || undefined} dir={ui === "ar" ? "rtl" : "ltr"}>
+        {ways && (
+          <div className="pw-bar">
+            <LibraryWays
+              ui={ui}
+              paid={paidSide}
+              sold={ownBooks.some(({ offer }) => offer.locked)}
+              onRegular={() => paidSide && fresh()}
+              onPaid={() => !paidSide && fresh({ view: "paid" })}
+            />
+          </div>
+        )}
         <PageHero
-          art={<LibraryField cup={teaRef} words={heroWords} />}
-          top={<LibraryTea ref={teaRef} />}
-          innerRef={heroWords}
+          art={<LibraryStar />}
+          top={<LibraryStarPlace />}
           kicker={t("Library", "المكتبة")}
-          title={t("Read real books at your level.", "اقرأ كتب حقيقية بمستواك.")}
-          lead={t(
-            "Chosen books, sorted by subject and level. Open one and read it at your own pace.",
-            "كتب مختارة ومرتّبة حسب الموضوع والمستوى. افتح أي كتاب واقرأه على راحتك.",
-          )}
+          title={
+            paidSide
+              ? t("Books written by Uzywa.", "كتب من كتابة يوزيوا.")
+              : t("Read real books at your level.", "اقرأ كتب حقيقية بمستواك.")
+          }
+          lead={
+            paidSide
+              ? t(
+                  "You won't find them anywhere else. Pick one to see what is inside.",
+                  "ما بتلاقيها بأي مكان ثاني. اختار أي كتاب وشوف شو فيه.",
+                )
+              : t(
+                  "Chosen books, sorted by subject and level. Open one and read it at your own pace.",
+                  "كتب مختارة ومرتّبة حسب الموضوع والمستوى. افتح أي كتاب واقرأه على راحتك.",
+                )
+          }
         >
-          <form className="bk-search" role="search" onSubmit={submit}>
-            <label className="bk-field">
-              <Search size={18} aria-hidden="true" />
-              <input
-                ref={searchBox}
-                type="search"
-                value={text}
-                maxLength={80}
-                onChange={(event) => setText(event.target.value)}
-                placeholder={t("Title, author or ISBN", "عنوان، كاتب أو ISBN")}
-                aria-label={t("Search the library", "ابحث بالمكتبة")}
-                enterKeyHint="search"
-              />
-              {text ? (
-                <button
-                  type="button"
-                  className="bk-clear"
-                  onClick={() => {
-                    setText("");
-                    if (state.q) go({ q: "", sort: null });
-                    searchBox.current?.focus();
-                  }}
-                  aria-label={t("Clear", "امسح")}
-                >
-                  <X size={16} />
-                </button>
-              ) : (
-                <kbd className="bk-kbd">/</kbd>
-              )}
-            </label>
-            <button
-              type="button"
-              className="bk-filter"
-              aria-expanded={panel}
-              aria-controls="bk-panel"
-              aria-label={t("Filter", "فلترة")}
-              onClick={() => setPanel((value) => !value)}
-            >
-              <SlidersHorizontal size={17} aria-hidden="true" />
-              <span className="bk-filter-word">{t("Filter", "فلترة")}</span>
-              {chosen > 0 && <span className="bk-badge">{chosen}</span>}
-            </button>
-            <button type="submit" className="bk-go">
-              {t("Search", "ابحث")}
-            </button>
-          </form>
+          {!paidSide && (
+            <form className="bk-search" role="search" onSubmit={submit}>
+              <label className="bk-field">
+                <Search size={18} aria-hidden="true" />
+                <input
+                  ref={searchBox}
+                  type="search"
+                  value={text}
+                  maxLength={80}
+                  onChange={(event) => setText(event.target.value)}
+                  placeholder={t("Title, author or ISBN", "عنوان، كاتب أو ISBN")}
+                  aria-label={t("Search the library", "ابحث بالمكتبة")}
+                  enterKeyHint="search"
+                />
+                {text ? (
+                  <button
+                    type="button"
+                    className="bk-clear"
+                    onClick={() => {
+                      setText("");
+                      if (state.q) go({ q: "", sort: null });
+                      searchBox.current?.focus();
+                    }}
+                    aria-label={t("Clear", "امسح")}
+                  >
+                    <X size={16} />
+                  </button>
+                ) : (
+                  <kbd className="bk-kbd">/</kbd>
+                )}
+              </label>
+              <button
+                type="button"
+                className="bk-filter"
+                aria-expanded={panel}
+                aria-controls="bk-panel"
+                aria-label={t("Filter", "فلترة")}
+                onClick={() => setPanel((value) => !value)}
+              >
+                <SlidersHorizontal size={17} aria-hidden="true" />
+                <span className="bk-filter-word">{t("Filter", "فلترة")}</span>
+                {chosen > 0 && <span className="bk-badge">{chosen}</span>}
+              </button>
+              <button type="submit" className="bk-go">
+                {t("Search", "ابحث")}
+              </button>
+            </form>
+          )}
           {stats && (
             <p className="lb-stats" aria-label={stats.label}>
               <span>
-                <b>{stats.books}</b> {t(stats.books === "1" ? "book" : "books", "كتاب")}
+                <b>{stats.books}</b>{" "}
+                {t(
+                  stats.books === "1" ? "book" : "books",
+                  /^([2-9]|10)$/.test(stats.books) ? "كتب" : "كتاب",
+                )}
               </span>
               {stats.languages && (
                 <span>
                   <b>{stats.languages}</b>{" "}
-                  {t(stats.languages === "1" ? "language" : "languages", "لغات")}
+                  {stats.languages === "1" ? t("language", "لغة") : t("languages", "لغات")}
                 </span>
               )}
               {stats.levels && (
@@ -537,7 +618,7 @@ export function LibraryPage({
           </div>
         )}
 
-        {panel && (
+        {!paidSide && panel && (
           <div id="bk-panel" className="bk-panel">
             {categories.length > 0 && (
               <Group label={t("Category", "التصنيف")}>
@@ -620,54 +701,56 @@ export function LibraryPage({
           </div>
         )}
 
-        <nav className="bk-cats" aria-label={t("Browse", "تصفّح")}>
-          <button
-            type="button"
-            className="bk-cat"
-            aria-pressed={mode === "discover"}
-            onClick={() => fresh()}
-          >
-            <Sparkles size={15} aria-hidden="true" /> {t("Discover", "اكتشف")}
-          </button>
-          <button
-            type="button"
-            className="bk-cat"
-            aria-pressed={mode === "all" && chosen === 0}
-            onClick={() => fresh({ view: "all" })}
-          >
-            {t("All books", "كل الكتب")}
-            {discoverTotal !== undefined && <span className="bk-cat-n">{discoverTotal}</span>}
-          </button>
-          {user && phase3 && (
+        {!paidSide && (
+          <nav className="bk-cats" aria-label={t("Browse", "تصفّح")}>
             <button
               type="button"
               className="bk-cat"
-              aria-pressed={mode === "favorites"}
-              onClick={() => fresh({ view: "favorites" })}
+              aria-pressed={mode === "discover"}
+              onClick={() => fresh()}
             >
-              <Heart size={15} aria-hidden="true" /> {t("My favourites", "مفضلتي")}
-              {mine.data && <span className="bk-cat-n">{mine.data.favorites.length}</span>}
+              <Sparkles size={15} aria-hidden="true" /> {t("Discover", "اكتشف")}
             </button>
-          )}
-          {categories
-            .filter((c) => !discover.data || categoryTotals.get(c.id))
-            .map((c) => (
+            <button
+              type="button"
+              className="bk-cat"
+              aria-pressed={mode === "all" && chosen === 0}
+              onClick={() => fresh({ view: "all" })}
+            >
+              {t("All books", "كل الكتب")}
+              {discoverTotal !== undefined && <span className="bk-cat-n">{discoverTotal}</span>}
+            </button>
+            {user && phase3 && (
               <button
-                key={c.id}
                 type="button"
                 className="bk-cat"
-                aria-pressed={mode === "category" && state.cat[0] === c.id}
-                onClick={() => fresh({ cat: [c.id] })}
-                style={{ ["--c" as string]: CATEGORY_COLORS[c.color].c }}
+                aria-pressed={mode === "favorites"}
+                onClick={() => fresh({ view: "favorites" })}
               >
-                <span className="bk-cat-dot" aria-hidden="true" />
-                {name(c)}
-                {categoryTotals.get(c.id) !== undefined && (
-                  <span className="bk-cat-n">{categoryTotals.get(c.id)}</span>
-                )}
+                <Heart size={15} aria-hidden="true" /> {t("My favourites", "مفضلتي")}
+                {mine.data && <span className="bk-cat-n">{mine.data.favorites.length}</span>}
               </button>
-            ))}
-        </nav>
+            )}
+            {categories
+              .filter((c) => !shelves || categoryTotals.get(c.id))
+              .map((c) => (
+                <button
+                  key={c.id}
+                  type="button"
+                  className="bk-cat"
+                  aria-pressed={mode === "category" && state.cat[0] === c.id}
+                  onClick={() => fresh({ cat: [c.id] })}
+                  style={{ ["--c" as string]: CATEGORY_COLORS[c.color].c }}
+                >
+                  <span className="bk-cat-dot" aria-hidden="true" />
+                  {name(c)}
+                  {categoryTotals.get(c.id) !== undefined && (
+                    <span className="bk-cat-n">{categoryTotals.get(c.id)}</span>
+                  )}
+                </button>
+              ))}
+          </nav>
+        )}
 
         {(chosen > 0 || state.q) && (
           <div className="bk-active" role="group" aria-label={t("Chosen", "المختار")}>
@@ -739,12 +822,36 @@ export function LibraryPage({
           />
         ) : null}
 
-        {mode === "discover" ? (
-          discover.isLoading || (!discover.data && !discover.isError) ? (
+        {paidSide ? (
+          store.loading || catalog.isLoading ? (
             <LoadingShelves />
-          ) : discover.isError || !discover.data ? (
+          ) : ownBooks.length === 0 ? (
+            <div className="bk-empty">
+              <p className="bk-empty-title">
+                {t("No paid books right now.", "ما في كتب مدفوعة هلأ.")}
+              </p>
+              <button type="button" className="bk-btn" onClick={() => fresh()}>
+                {t("See the regular books", "شوف الكتب العادية")}
+              </button>
+            </div>
+          ) : (
+            paidShelves(paidBooks, categories).map(({ category: c, books }) =>
+              shelf(
+                c?.id ?? "paid",
+                c ? name(c) : t("Uzywa books", "كتب يوزيوا"),
+                books,
+                CATEGORY_COLORS[c?.color ?? "slate"],
+                BookMarked,
+              ),
+            )
+          )
+        ) : mode === "discover" ? (
+          // (The shelves wait for what is sold, so that no paid book shows here for a moment.)
+          discover.isLoading || store.loading || (!discover.data && !discover.isError) ? (
+            <LoadingShelves />
+          ) : discover.isError || !shelves ? (
             <Problem ui={ui} onRetry={() => void discover.refetch()} />
-          ) : discover.data.total === 0 ? (
+          ) : shelves.total === 0 ? (
             <div className="bk-empty">
               <p className="bk-empty-title">
                 {t("The library is empty for now.", "المكتبة لسا فاضية.")}
@@ -795,9 +902,7 @@ export function LibraryPage({
                 </p>
               )}
               <DiscoverShelves
-                data={
-                  showLearning && learning ? discoverIn(discover.data, learning) : discover.data
-                }
+                data={showLearning && learning ? discoverIn(shelves, learning) : shelves}
                 fetching={discover.isFetching}
                 byId={byId}
                 ui={ui}
@@ -812,13 +917,13 @@ export function LibraryPage({
                   fresh(showLearning && learning ? { lang: [learning], ...patch } : patch)
                 }
                 popular={
-                  popular.data && showLearning && learning
+                  popular.data
                     ? {
                         ...popular.data,
-                        trending: popular.data.trending.filter((b) => b.language === learning),
-                        topRated: popular.data.topRated.filter((b) => b.language === learning),
+                        trending: popular.data.trending.filter(onShelf),
+                        topRated: popular.data.topRated.filter(onShelf),
                       }
-                    : (popular.data ?? null)
+                    : null
                 }
               />
             </>
@@ -880,7 +985,7 @@ export function LibraryPage({
                 <div className={`bk-grid${browse.isPlaceholderData ? " is-stale" : ""}`}>
                   {result.items.map(card)}
                 </div>
-                {result.total > state.size && (
+                {everyMatch > state.size && (
                   <nav className="bk-pager" aria-label={t("Pages", "الصفحات")}>
                     <button
                       type="button"
@@ -963,6 +1068,7 @@ export function LibraryPage({
           mine={myState(open)}
           onChanged={changed}
           isAdmin={isAdmin}
+          offer={offerOf(open)}
         />
       )}
     </div>
@@ -1065,6 +1171,8 @@ function DiscoverShelves({
           { all: () => onAll({ view: "all", sort: "rating" }) },
         )}
       {data.total >= 6 &&
+        // The newest books can all be in another language (30 French ones came at once).
+        data.newest.length > 0 &&
         shelf("new", t("New arrivals", "وصل جديداً"), data.newest, CATEGORY_COLORS.sky, Sparkles, {
           all: () => onAll({ view: "all", sort: "new" }),
           total: data.total,

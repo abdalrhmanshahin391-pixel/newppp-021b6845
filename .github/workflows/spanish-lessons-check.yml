@@ -1,0 +1,70 @@
+name: Spanish lessons
+on:
+  pull_request:
+    paths:
+      - "supabase/spanish-course/**"
+      - "supabase/migrations/*_spanish_*.sql"
+      - "drizzle/migrations/*_spanish_*.sql"
+      - "scripts/build-spanish-course-sql.*"
+      - "scripts/check-french-lessons.mjs"
+      - "scripts/path-course.*"
+      - "src/lib/path-course-checks.ts"
+      - "src/lib/course-language.ts"
+      - "src/lib/spanish-course.test.ts"
+      - "src/lib/path-titles-*"
+      - "src/lib/path-words*"
+      - "src/lib/rita-lesson-*"
+      - "src/components/rita-lessons/words-page/**"
+      - "src/components/rita-lessons/quiz-page/**"
+      - "src/components/rita-study/StudyPage.tsx"
+      - "src/components/rita/PhraseDialog.tsx"
+      - "src/components/rita/FreeTalk.tsx"
+      - "src/lib/title-words.ts"
+      - ".github/workflows/spanish-lessons-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  course:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Lessons, words, questions and migrations
+        run: |
+          node --test src/lib/spanish-course.test.ts src/lib/path-words.test.ts src/lib/rita-lesson-learner.test.ts src/lib/rita-lesson-edge-sync.test.ts src/lib/rita-phrase.test.ts
+          bunx tsc --noEmit
+          bunx eslint src/lib/spanish-course.test.ts src/lib/path-titles-en.ts src/lib/path-words.ts src/lib/path-course-checks.ts src/lib/course-language.ts src/lib/study/study-lesson.server.ts src/lib/study/study-request.functions.ts src/lib/study/study-types.ts src/lib/rita-phrase.functions.ts src/components/rita-lessons/LessonPathView.tsx src/components/rita-lessons/words-page/PathWordsPage.tsx src/components/rita-lessons/words-page/word-voice.ts scripts/path-course.mjs src/lib/phrase-cache.ts src/lib/title-words.ts src/components/rita/FreeTalk.tsx src/components/rita/PhraseDialog.tsx src/components/rita-lessons/quiz-page/PathQuizPage.tsx scripts/build-spanish-course-sql.mjs scripts/check-french-lessons.mjs || { bunx eslint --fix src/lib/spanish-course.test.ts src/lib/path-titles-en.ts src/lib/path-words.ts src/lib/path-course-checks.ts src/lib/course-language.ts src/lib/study/study-lesson.server.ts src/lib/study/study-request.functions.ts src/lib/study/study-types.ts src/lib/rita-phrase.functions.ts src/components/rita-lessons/LessonPathView.tsx src/components/rita-lessons/words-page/PathWordsPage.tsx src/components/rita-lessons/words-page/word-voice.ts scripts/path-course.mjs src/lib/phrase-cache.ts src/lib/title-words.ts src/components/rita/FreeTalk.tsx src/components/rita/PhraseDialog.tsx src/components/rita-lessons/quiz-page/PathQuizPage.tsx scripts/build-spanish-course-sql.mjs scripts/check-french-lessons.mjs; echo FORMAT-START; git diff; echo FORMAT-END; exit 1; }
+  pages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Browsers
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+      - name: The Spanish pages, phone, iPad and laptop, Arabic and English
+        run: |
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs"
+          for dir in supabase/spanish-course/*/; do
+            level="$(basename "$dir")"
+            COURSE=spanish PRINT_PREVIEW=1 node scripts/check-french-lessons.mjs "$level"
+            COURSE=spanish BROWSER=webkit node scripts/check-french-lessons.mjs "$level"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spanish-lessons-preview
+          path: output/spanish-lessons/*.png
+          if-no-files-found: ignore

@@ -14,9 +14,10 @@ import { ClassifyTab } from "@/components/books/admin/ClassifyTab";
 import { ArrangeTab } from "@/components/books/admin/ArrangeTab";
 import { ImportTab } from "@/components/books/admin/ImportTab";
 import { BookEditor } from "@/components/books/admin/BookEditor";
+import { SalesTab } from "@/components/books/admin/SalesTab";
 import { StatsTab } from "@/components/books/admin/StatsTab";
 
-const TABS = ["books", "classify", "arrange", "import", "stats"] as const;
+const TABS = ["books", "classify", "arrange", "sales", "import", "stats"] as const;
 type Tab = (typeof TABS)[number];
 
 export const Route = createFileRoute("/admin/books")({
@@ -145,6 +146,9 @@ function AdminBooks() {
               <Tabs.Trigger value="arrange" className="rita-tab">
                 ترتيب المكتبة
               </Tabs.Trigger>
+              <Tabs.Trigger value="sales" className="rita-tab">
+                كتب للبيع
+              </Tabs.Trigger>
               <Tabs.Trigger value="import" className="rita-tab">
                 الاستيراد والجودة
               </Tabs.Trigger>
@@ -187,6 +191,9 @@ function AdminBooks() {
                 busy={busy}
                 run={run}
               />
+            </Tabs.Content>
+            <Tabs.Content value="sales" className="rita-tab-panel pt-6">
+              {tab === "sales" && <SalesTab books={data.books} busy={busy} run={run} />}
             </Tabs.Content>
             <Tabs.Content value="import" className="rita-tab-panel pt-6">
               {data.phase1 ? (

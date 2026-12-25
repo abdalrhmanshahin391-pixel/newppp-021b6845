@@ -50,12 +50,12 @@ import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@t
 import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {CheckoutDesign} from './src/components/checkout/CheckoutDesign';
 const params=new URLSearchParams(location.search);
-window.qaData={plans:${JSON.stringify(PLANS)},paying:params.get('paying')==='1',noCalls:params.get('nocalls')==='1',noFrame:params.get('noframe')==='1',calls:[]};
+window.qaData={plans:${JSON.stringify(PLANS)},paying:params.get('paying')==='1',noCalls:params.get('nocalls')==='1',free:params.get('free')==='1',noFrame:params.get('noframe')==='1',calls:[]};
 const client=new QueryClient({defaultOptions:{queries:{retry:false,refetchOnWindowFocus:false}}});
 const rootRoute=createRootRoute({component:()=> <QueryClientProvider client={client}><Outlet/></QueryClientProvider>});
-const checkout=createRoute({getParentRoute:()=>rootRoute,path:'/checkout',validateSearch:(s)=>s,component:()=>{const s=new URLSearchParams(location.search);return <CheckoutDesign slug={s.get('plan')||''} pack={s.get('pack')||''} time={s.get('time')||''} qty={Number(s.get('qty')||1)}/>}});
+const checkout=createRoute({getParentRoute:()=>rootRoute,path:'/checkout',validateSearch:(s)=>s,component:()=>{const s=new URLSearchParams(location.search);return <CheckoutDesign slug={s.get('plan')||''} pack={s.get('pack')||''} time={s.get('time')||''} book={s.get('book')||''} qty={Number(s.get('qty')||1)}/>}});
 const stub=(path)=>createRoute({getParentRoute:()=>rootRoute,path,component:()=> <h1>Preview {path}</h1>});
-const router=createRouter({routeTree:rootRoute.addChildren([checkout,stub('/'),stub('/pricing'),stub('/login'),stub('/settings'),stub('/terms'),stub('/privacy-policy'),stub('/refund-policy'),stub('/contact'),stub('/dodo-fixture')])});
+const router=createRouter({routeTree:rootRoute.addChildren([checkout,stub('/'),stub('/pricing'),stub('/login'),stub('/settings'),stub('/terms'),stub('/privacy-policy'),stub('/refund-policy'),stub('/contact'),stub('/dodo-fixture'),stub('/books')])});
 createRoot(document.getElementById('app')).render(<RouterProvider router={router}/>);
 `;
 
@@ -75,7 +75,8 @@ const bundle = await build({
       setup(b) {
         b.onResolve(
           {
-            filter: /(^@tanstack\/react-start$|^dodopayments-checkout$|[\\/]useAuth$|\.functions$)/,
+            filter:
+              /(^@tanstack\/react-start$|^dodopayments-checkout$|[\\/]useBookStore$|[\\/]useAuth$|\.functions$)/,
           },
           (args) => ({ path: args.path, namespace: "fixture" }),
         );
@@ -107,6 +108,17 @@ export const DodoPayments={
   },
 };`,
             };
+          // Two of our books: one for sale at a sample price, one already bought.
+          if (path.endsWith("useBookStore"))
+            return {
+              contents: `
+const row=(slug,title,alt)=>({title,alt_title:alt,level:'A2',pages:71,cover_path:'/book-covers/'+slug+'.webp'});
+const items=[
+  {offer:{slug:'woerter_alltag',bookId:'b1',priceCents:900,currency:'USD',locked:true,owned:false},row:row('de-woerter-alltag','Wörter für jeden Tag','معاني الحياة اليومية بالألماني')},
+  {offer:{slug:'woerter_arbeit',bookId:'b2',priceCents:900,currency:'USD',locked:true,owned:true},row:row('de-woerter-arbeit','Wörter für die Arbeit','معاني الشغل والعمل بالألماني')},
+];
+export const useBookStore=()=>({loading:false,items,refetch(){}});`,
+            };
           if (path.endsWith("useAuth"))
             return {
               contents: `export function useAuth(){return {user:{id:'u1',email:'learner@example.com'},profile:null,loading:false,isAdmin:false}}`,
@@ -116,12 +128,13 @@ export const DodoPayments={
 const wait=()=>new Promise(r=>setTimeout(r,20));
 const q=()=>window.qaData;
 export async function listPlans(){await wait();return structuredClone(q().plans)}
-export async function listEmithPacks(){await wait();return [{slug:'emith_250',name:'Emith top-up',requests:250,price_cents:300,currency:'USD',max_quantity:20,active:true}]}
-export async function myEmithTopUp(){await wait();return {canBuy:true,bought:0}}
+export async function listEmithPacks(){await wait();return [[250,200],[500,300],[1000,500],[2000,800]].map(([n,c])=>({slug:'emith_pack_'+n,name:'Emith top-up',requests:n,price_cents:c,currency:'USD',max_quantity:1}))}
+export async function myEmithTopUp(){await wait();return {canBuy:!q().free,bought:0}}
 export async function listCallTimePacks(){await wait();return [{slug:'call_hour',name:'Call time top-up',seconds:3600,price_cents:300,currency:'USD',max_quantity:20}]}
 export async function myCallTimeTopUp(){await wait();return {canBuy:!q().noCalls,boughtSeconds:0}}
 export async function checkoutInfo(input){await wait();q().calls.push(['checkoutInfo',input.data]);return {ok:true,environment:'sandbox',currentPlan:q().paying&&input.data.kind==='plan'?'uzyra':null}}
-const price=(d)=>d.kind==='plan'?(q().plans.find(p=>p.slug===d.slug)||{price_cents:0}).price_cents:300*d.quantity;
+const pack={emith_pack_250:200,emith_pack_500:300,emith_pack_1000:500,emith_pack_2000:800};
+const price=(d)=>d.kind==='pack'?pack[d.slug]*d.quantity:d.kind==='plan'?(q().plans.find(p=>p.slug===d.slug)||{price_cents:0}).price_cents:d.kind==='book'?900:300*d.quantity;
 export async function startCheckout(input){await wait();q().calls.push(['startCheckout',input.data]);sessionStorage.setItem('qaStarted',JSON.stringify(input.data));return {ok:true,mode:'test',url:'/dodo-fixture?cents='+price(input.data)+(input.data.discountCode?'&code='+input.data.discountCode:'')}}
 export async function switchMyPlan(input){await wait();q().calls.push(['switchMyPlan',input.data]);return input.data.planSlug==='uzyra'?{ok:true,done:false,dueTodayCents:0,currency:'USD',samePlan:true}:{ok:true,done:!input.data.preview,dueTodayCents:350,currency:'USD'}}
 `,
@@ -164,7 +177,7 @@ const server = createServer(async (req, res) => {
       return res.end();
     }
   }
-  if (url.pathname.startsWith("/fonts/") || url.pathname.startsWith("/media/")) {
+  if (/^\/(fonts|media|book-covers)\//.test(url.pathname)) {
     const base = resolve(root, "public"),
       path = resolve(base, "." + url.pathname);
     if (!path.startsWith(base + sep)) {
@@ -288,24 +301,87 @@ try {
     await page2.waitForURL(/\/dodo-fixture\?cents=2300$/);
     await page2.close();
 
-    // An Emith top-up: four steps of 250 requests.
+    // An Emith top-up: the pack from the pricing page, then another one picked here.
     const page3 = await browser.newPage({ viewport: { width, height: 900 } });
     page3.on("pageerror", (error) => errors.push(error.message));
     page3.on("request", (r) => {
       if (!r.url().startsWith(origin) && !r.url().startsWith("data:")) remote.push(r.url());
     });
-    await page3.goto(origin + "/checkout?pack=emith_250&qty=4");
+    await page3.goto(origin + "/checkout?pack=emith_pack_500");
     await formShown(page3);
     await page3.evaluate(() => document.fonts.ready);
     await page3.waitForTimeout(400);
+    await noSidewaysOn(page3, "top-up");
     await shot(page3, `${width}-topup`);
     assert.deepEqual(await lastCall(page3, "startCheckout"), {
       kind: "pack",
-      slug: "emith_250",
-      quantity: 4,
+      slug: "emith_pack_500",
+      quantity: 1,
     });
     assert.equal((await lastCall(page3, "open")).options.payButtonText, "Pay");
+    assert.match(await page3.locator(".co-price-num").innerText(), /\$3\.00/);
+    // All four show without opening "Details", also on a phone; picking one opens its own checkout.
+    assert.equal(await page3.getByRole("radio").count(), 4);
+    for (const [name, slug, price] of [
+      ["250 requests for $2", "emith_pack_250", "$2.00"],
+      ["1,000 requests for $5", "emith_pack_1000", "$5.00"],
+      ["2,000 requests for $8", "emith_pack_2000", "$8.00"],
+    ]) {
+      await page3.getByRole("radio", { name, exact: true }).click();
+      await page3.waitForFunction(
+        (s) => window.qaData.calls.some((c) => c[0] === "startCheckout" && c[1].slug === s),
+        slug,
+      );
+      await formShown(page3);
+      assert.deepEqual(await lastCall(page3, "startCheckout"), { kind: "pack", slug, quantity: 1 });
+      assert.equal(await page3.locator(".co-price-num").innerText(), price);
+      const folded = page3.getByRole("button", { name: "Details", expanded: false });
+      if (await folded.isVisible()) await folded.click();
+      await page3.waitForFunction(
+        (p) => document.querySelector(".co-total")?.textContent?.includes(p),
+        price,
+      );
+    }
+    // An old link (250 a step) opens on the nearest of today's packs, one of it.
+    await page3.goto(origin + "/checkout?pack=emith_250&qty=4");
+    await formShown(page3);
+    assert.deepEqual(await lastCall(page3, "startCheckout"), {
+      kind: "pack",
+      slug: "emith_pack_1000",
+      quantity: 1,
+    });
     await page3.close();
+
+    // One of our own books: its cover and price, one copy; a book already bought is not sold again.
+    const bookPage = await browser.newPage({ viewport: { width, height: 900 } });
+    bookPage.on("pageerror", (error) => errors.push(error.message));
+    bookPage.on("request", (r) => {
+      if (!r.url().startsWith(origin) && !r.url().startsWith("data:")) remote.push(r.url());
+    });
+    await bookPage.goto(origin + "/checkout?book=woerter_alltag");
+    await formShown(bookPage);
+    await bookPage.getByRole("heading", { level: 1, name: "Buy the book" }).waitFor();
+    const more = bookPage.getByRole("button", { name: "Details" });
+    if (await more.isVisible()) await more.click();
+    await bookPage.getByText("Wörter für jeden Tag").waitFor();
+    assert.match(await bookPage.locator(".co-price-num").innerText(), /\$9\.00/);
+    assert.deepEqual(await lastCall(bookPage, "startCheckout"), {
+      kind: "book",
+      slug: "woerter_alltag",
+      quantity: 1,
+    });
+    await bookPage.evaluate(() => document.fonts.ready);
+    await bookPage.waitForTimeout(400);
+    await noSidewaysOn(bookPage, "book");
+    await shot(bookPage, `${width}-book`);
+    await bookPage.goto(origin + "/checkout?book=woerter_arbeit");
+    await bookPage.getByText("This book is already yours.").waitFor();
+    assert.equal(
+      await lastCall(bookPage, "startCheckout"),
+      null,
+      "a bought book opens no checkout",
+    );
+    await bookPage.close();
 
     // Extra call time: three hours, $9, sent to Dodo as three steps of the hour.
     const page5 = await browser.newPage({ viewport: { width, height: 900 } });
@@ -343,7 +419,7 @@ try {
     const page6 = await browser.newPage({ viewport: { width, height: 900 } });
     page6.on("pageerror", (error) => errors.push(error.message));
     await page6.goto(origin + "/checkout?time=call_hour&nocalls=1");
-    await page6.getByText("Extra call time is for plans with calls.").waitFor();
+    await page6.getByRole("heading", { name: "Extra call time is for plans with calls" }).waitFor();
     await page6.waitForTimeout(300);
     assert.equal(
       await page6.getByRole("button", { name: "Continue to secure payment" }).count(),
@@ -353,6 +429,22 @@ try {
     assert.equal(await page6.locator("#co-dodo").isVisible(), false);
     await shot(page6, `${width}-calltime-nocalls`);
     await page6.close();
+
+    // A learner on the free plan who opens an Emith top-up link: no form, only the way to a plan.
+    const page7 = await browser.newPage({ viewport: { width, height: 900 } });
+    page7.on("pageerror", (error) => errors.push(error.message));
+    await page7.goto(origin + "/checkout?pack=emith_pack_250&free=1");
+    await page7.getByRole("heading", { name: "Top-ups are for subscribers" }).waitFor();
+    await page7.waitForTimeout(300);
+    assert.equal(
+      await page7.getByRole("button", { name: "Continue to secure payment" }).count(),
+      0,
+    );
+    assert.ok(await page7.getByRole("link", { name: "See the plans" }).isVisible());
+    assert.equal(await lastCall(page7, "startCheckout"), null, "no checkout is opened");
+    assert.equal(await page7.locator("#co-dodo").isVisible(), false);
+    await shot(page7, `${width}-emith-free`);
+    await page7.close();
 
     // A learner who already pays: the plan changes instead of a second subscription.
     const page4 = await browser.newPage({ viewport: { width, height: 900 } });

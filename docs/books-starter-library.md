@@ -62,7 +62,9 @@ The books come **without files**. Readers see «الملف لسا مش جاهز�
 
 PDFs for the 19 public-domain books were made from the Standard Ebooks single-page HTML (printed
 with Chromium to A5, 10 pt): the whole book each, 16 MB together. They are served by the site from
-`public/starter-books/<slug>.pdf` (list: `src/lib/starter-book-files.ts`).
+`public/starter-books/<slug>.pdf` (list: `src/lib/starter-book-files.ts`). Uzywa's own books are not
+there: they can be sold, so the server keeps them (`src/server-files/own-books`,
+`/api/books/file`) and the database says who may open one (`20261222100000_book_store.sql`).
 
 **All at once:** Admin → Books → «استيراد» → **«ارفع ملفات الكتب المجانية»**. It puts each file on
 its book (found by title and author), one after another, through the same upload as the button
@@ -74,3 +76,47 @@ doubles a file. Keep the page open until it finishes. «The Book of Five Rings»
 
 Add the book to `books.json` (and its `<slug>.webp` cover), run the build script, and apply the
 new migration file under a new date, or add the book in the admin as usual.
+
+## The French story shelf (30 books, Dec 2026)
+
+Graded readers for learners of French, like the 20 German ones: 8 at A1, 9 at A2, 8 at B1, 5 at B2,
+9 to 15 pages each. Eighteen are new stories written for Uzywa. Twelve retell or shorten works whose
+authors died long ago (Perrault, La Fontaine, Leprince de Beaumont, Galland, Voltaire, Hugo, Dumas,
+Verne, Maupassant), in Uzywa's own words, so no modern edition or translation is used. No native
+French reader has read them yet.
+
+- **Texts:** `supabase/french-books/texts/<slug>.md`. **Titles, levels, Arabic names and
+  descriptions:** `supabase/french-books/books.json`.
+- **PDFs:** `python3 scripts/french-books/build_pdfs.py` (it writes the page counts back into
+  `books.json`). **Covers:** `python3 scripts/french-books/build_covers.py`.
+- **Rows:** `node scripts/build-french-books-sql.mjs` builds
+  `supabase/migrations/20261225150000_books_french_library.sql`. It only adds, can be run again, and
+  leaves a book the admin already has alone. Publish the site first, then run it: the covers and PDFs
+  are files of the site.
+- **Checks:** `src/lib/books-french.test.ts` (texts, files and SQL agree),
+  `supabase/tests/books/89_books_french_library_test.sql` (the rows), and the two browser checks,
+  `check-library-look.mjs` (what a learner of French sees) and `check-own-books.mjs` (a French book
+  open in the reader).
+
+## The Spanish story shelf (30 books, Dec 2026)
+
+The Spanish twin of the French shelf, number for number: 8 at A1, 9 at A2, 8 at B1, 5 at B2, 9 to 16
+pages each. Eighteen are new stories written for Uzywa. Twelve retell or shorten works whose authors
+died long ago (Calila e Dimna, don Juan Manuel, Lazarillo de Tormes, Cervantes, Calderón, Samaniego
+and Iriarte, Irving, Alarcón, Bécquer, Galdós, Coloma) or folk tales, in Uzywa's own words, so no
+modern edition or translation is used. The Spanish is Spain's («vosotros», «coche», «móvil»), as the
+last page of every book says; people in the stories set in Peru, Mexico or Uruguay speak as there. No
+native Spanish reader has read them yet.
+
+- **Texts:** `supabase/spanish-books/texts/<slug>.md`. **Titles, levels, Arabic names and
+  descriptions:** `supabase/spanish-books/books.json`.
+- **PDFs:** `python3 scripts/spanish-books/build_pdfs.py` (it writes the page counts back into
+  `books.json`). **Covers:** `python3 scripts/spanish-books/build_covers.py`.
+- **Rows:** `node scripts/build-spanish-books-sql.mjs` builds
+  `supabase/migrations/20261225223000_books_spanish_library.sql` (the drizzle copy is the same file).
+  It only adds, can be run again, and leaves a book the admin already has alone. Publish the site
+  first, then run it: the covers and PDFs are files of the site.
+- **Checks:** `src/lib/books-spanish.test.ts`,
+  `supabase/tests/books/89b_books_spanish_library_test.sql`, and the two browser checks,
+  `check-library-look.mjs` (what a learner of Spanish sees) and `check-own-books.mjs` (a Spanish book
+  open in the reader).

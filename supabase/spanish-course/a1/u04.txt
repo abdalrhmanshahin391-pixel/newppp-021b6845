@@ -1,0 +1,226 @@
+@unit 4 | الأشياء من حولي | The things around me
+
+@words W1 | في الصف وفي الحقيبة | In class and in my bag
+el bolígrafo | القلم (الحبر) | pen | Tengo un bolígrafo azul. | عندي قلم أزرق. | I have a blue pen. | 🖊️
+el lápiz | قلم الرصاص | pencil | El lápiz es de Lina. | قلم الرصاص للينا. | The pencil is Lina's. | ✏️
+el cuaderno | الدفتر | notebook | Mi cuaderno es nuevo. | دفتري جديد. | My notebook is new. | 📓
+el libro | الكتاب | book | El libro de español es grande. | كتاب الإسبانية كبير. | The Spanish book is big. | 📕
+la mochila | حقيبة الظهر | backpack | La mochila es de Omar. | حقيبة الظهر لعمر. | The backpack is Omar's. | 🎒
+el papel | الورق، الورقة | paper | ¿Tienes papel, por favor? | هل عندك ورق من فضلك؟ | Do you have any paper, please? | 📄
+la goma | الممحاة | rubber, eraser | La goma es blanca. | الممحاة بيضاء. | The rubber is white. | 🧽
+el diccionario | القاموس | dictionary | Tengo un diccionario de árabe y español. | عندي قاموس عربي إسباني. | I have an Arabic and Spanish dictionary. | 📚
+la pizarra | اللوح | board | La profesora escribe en la pizarra. | المعلّمة تكتب على اللوح. | The teacher writes on the board. | 🧑‍🏫
+las llaves | المفاتيح | keys | ¿De quién son las llaves? | لمن المفاتيح؟ | Whose keys are these? | 🔑
+las gafas | النظارة (دائمًا جمع) | glasses | Mis gafas son negras. | نظارتي سوداء. | My glasses are black. | 👓
+el móvil | الهاتف المحمول | mobile phone | Mi móvil es muy viejo. | هاتفي المحمول قديم جدًا. | My mobile phone is very old. | 📱
+* ¿Qué es {esto}? – Es un lápiz. | ما هذا؟ – هذا قلم رصاص. | What's this? – It's a pencil.
+* Tengo dos {libros} en la mochila. | عندي كتابان في حقيبة الظهر. | I have two books in my backpack.
+* ¿De {quién} es el cuaderno? | لمن الدفتر؟ | Whose notebook is it?
+* Son las gafas {de} mi abuela. | هذه نظارة جدتي. | They're my grandmother's glasses.
+* ¿Tienes un {bolígrafo}, por favor? | هل معك قلم من فضلك؟ | Do you have a pen, please?
+* No tengo las {llaves} de casa. | مفاتيح البيت ليست معي. | I don't have the house keys.
+
+@lesson S1 | ¿Qué es esto? | ما هذا؟ | What's this?
+intro | لا نعرف اسم شيء؟ نشير إليه ونسأل: ¿Qué es esto? ونعرف أيضًا لمن الشيء. | Don't know the name of something? Point to it and ask: ¿Qué es esto? We also find out whose it is.
+sum | صرنا نسأل: ¿Qué es esto? ¿De quién es? ونجيب: Es un libro. Es de Omar. | We can ask: ¿Qué es esto? ¿De quién es? And answer: Es un libro. Es de Omar.
+# ¿Qué es esto? | ما هذا؟ | What's this?
+rule | نسأل عن الشيء: ¿Qué es esto? كلمة esto لا تتغيّر. | To ask about a thing: ¿Qué es esto? The word esto never changes.
+rule | الجواب: Es un (مذكر) أو Es una (مؤنث): Es un libro. Es una goma. | Answer: Es un (masculine) or Es una (feminine): Es un libro. Es una goma.
+rule | لأكثر من شيء: Son: Son libros. | For more than one thing: Son: Son libros.
+- ¿Qué es esto? | ما هذا؟ | What's this?
+- Es un cuaderno. | هذا دفتر. | It's a notebook.
+- Es una mochila. | هذه حقيبة ظهر. | It's a backpack.
+- Son gafas. | هذه نظارة. | They're glasses.
+- No lo sé. | لا أعرف. | I don't know.
+> ¿Qué es esto? – Es un diccionario. | ما هذا؟ – هذا قاموس. | What's this? – It's a dictionary.
+> ¿Es un lápiz? – No, es un bolígrafo. | هل هذا قلم رصاص؟ – لا، هذا قلم حبر. | Is it a pencil? – No, it's a pen.
+? ¿Qué es ___? – Es un móvil. | esto / este / esta | للشيء الذي لا نعرفه: esto. | For a thing we don't know: esto.
+? ¿___ es esto? – Es papel. | Qué / Quién / Dónde | نسأل عن الشيء بـ Qué. | We ask about a thing with Qué.
+? Es ___ mochila. | una / un / unos | mochila مؤنث: una. | mochila is feminine: una.
+? Es ___ bolígrafo. | un / una / unas | bolígrafo مذكر: un. | bolígrafo is masculine: un.
+? ¿Qué es esto? – ___ gafas. | Son / Es / Tengo un | gafas جمع: Son. | gafas is plural: Son.
+? ¿Es una goma? – No, ___ una goma. Es papel. | no es / es no / no son | للنفي: no قبل es. | For the negative: no before es.
+# ¿De quién es? | لمن هذا؟ | Whose is it?
+rule | نسأل عن صاحب الشيء: ¿De quién es el libro? وللجمع: ¿De quién son? | To ask who owns something: ¿De quién es el libro? For plurals: ¿De quién son?
+rule | الجواب مع de: Es de Omar. | Answer with de: Es de Omar.
+rule | كلمتان تندمجان: de + el = del: el libro del profesor. | Two words join up: de + el = del: el libro del profesor.
+- ¿De quién es? | لمن هو؟ | Whose is it?
+- Es de Lina. | هو للينا. | It's Lina's.
+- Es del profesor. | هو للمعلّم. | It's the teacher's.
+- Es de la profesora. | هو للمعلّمة. | It's the teacher's. (a woman)
+- ¿Es tu móvil? | هل هذا هاتفك؟ | Is it your phone?
+> ¿De quién es la mochila? – Es de mi hermano. | لمن حقيبة الظهر؟ – لأخي. | Whose backpack is it? – It's my brother's.
+> Las llaves son del señor Ruiz. | المفاتيح للسيد رويث. | The keys are Mr Ruiz's.
+? ¿De ___ es el cuaderno? – De Sara. | quién / qué / dónde | نسأل عن شخص بـ quién. | We ask about a person with quién.
+? El lápiz es ___ Omar. | de / del / en | قبل الاسم: de. | Before a name: de.
+? El diccionario es ___ profesor. | del / de el / de la | de + el = del. | de + el = del.
+? Las gafas son ___ abuela. | de la / del / de el | abuela مؤنث: de la. | abuela is feminine: de la.
+? ¿De quién ___ las llaves? | son / es / soy | المفاتيح جمع: son. | Keys are plural: son.
+? ¿Es tu goma? – No, es ___ Lina. | de / su / mi | «للينا» = de Lina. | “Lina's” = de Lina.
+
+@words W2 | في الغرفة والألوان | In the room and colours
+la puerta | الباب | door | La puerta es blanca. | الباب أبيض. | The door is white. | 🚪
+la ventana | النافذة | window | La ventana es grande. | النافذة كبيرة. | The window is big. | 🪟
+la mesa | الطاولة | table | Hay un libro en la mesa. | يوجد كتاب على الطاولة. | There is a book on the table. | 🍽️
+la silla | الكرسي | chair | Hay una silla en la clase. | يوجد كرسي في الصف. | There is a chair in the classroom. | 🪑
+el reloj | الساعة | clock, watch | El reloj es de mi abuelo. | الساعة لجدي. | The watch is my grandfather's. | ⌚
+la luz | الضوء | light | La luz es muy bonita aquí. | الضوء جميل جدًا هنا. | The light is very beautiful here. | 💡
+rojo | أحمر | red | El coche de Marta es rojo. | سيارة مارتا حمراء. | Marta's car is red. | 🔴
+azul | أزرق | blue | El cuaderno es azul. | الدفتر أزرق. | The notebook is blue. | 🔵
+verde | أخضر | green | Tengo una mochila verde. | عندي حقيبة ظهر خضراء. | I have a green backpack. | 🟢
+blanco | أبيض | white | El papel es blanco. | الورق أبيض. | The paper is white. | ⚪
+negro | أسود | black | Tengo un bolígrafo negro. | عندي قلم أسود. | I have a black pen. | ⚫
+amarillo | أصفر | yellow | El lápiz es amarillo. | قلم الرصاص أصفر. | The pencil is yellow. | 🟡
+* ¿De qué {color} es la puerta? | ما لون الباب؟ | What colour is the door?
+* La puerta es {verde}. | الباب أخضر. | The door is green.
+* {Hay} diez sillas en la clase. | يوجد عشرة كراسي في الصف. | There are ten chairs in the classroom.
+* Las sillas son {rojas}. | الكراسي حمراء. | The chairs are red.
+* No hay {reloj} en la clase. | لا توجد ساعة في الصف. | There is no clock in the classroom.
+* En la mesa hay dos {lápices}. | على الطاولة قلما رصاص. | There are two pencils on the table.
+
+@lesson G1 | Un libro, el libro, los libros | كتاب، الكتاب، الكتب | A book, the book, the books
+intro | بالعربية نقول «كتاب» و«الكتاب». بالإسبانية un libro وel libro. ونتعلّم أيضًا الجمع، وهو سهل جدًا. | Arabic says “kitab” and “al-kitab”. Spanish says un libro and el libro. We also learn the plural, and it's very easy.
+sum | un، una لشيء جديد، وel، la لشيء نعرفه. والجمع: libros، papeles. | un, una for something new, el, la for something we know. The plural: libros, papeles.
+# ¿Un o el? | نكرة أم معرفة؟ | “A” or “the”?
+rule | un وuna لشيء جديد لا نعرفه: Tengo un gato. | un and una for something new: Tengo un gato.
+rule | el وla لشيء صرنا نعرفه: El gato es negro. | el and la for something we now know: El gato es negro.
+- un reloj | ساعة | a watch
+- el reloj | الساعة | the watch
+- una ventana | نافذة | a window
+- la ventana | النافذة | the window
+> Tengo una mochila. La mochila es verde. | عندي حقيبة ظهر. الحقيبة خضراء. | I have a backpack. The backpack is green.
+> Es una silla. Es la silla de la profesora. | هذا كرسي. إنه كرسي المعلّمة. | It's a chair. It's the teacher's chair.
+? Tengo un gato. ___ gato se llama Leo. | El / Un / La | صرنا نعرف القط: el. | We know the cat now: el.
+? Hay ___ ventana en la clase. | una / la / un | شيء جديد ومؤنث: una. | New and feminine: una.
+? ¿Qué es esto? – Es ___ reloj. | un / una / unos | شيء جديد ومذكر: un. | New and masculine: un.
+? Es una mesa. ___ mesa es blanca. | La / Una / El | صرنا نعرف الطاولة: la. | We know the table now: la.
+? ¿De quién es ___ puerta verde? – De los Ruiz. | la / una / el | باب محدّد: la puerta verde. | One particular door: la puerta verde.
+? Mi hermano tiene ___ diccionario y dos cuadernos. | un / una / unos | شيء واحد ومذكر: un. | One masculine thing: un.
+# libros, papeles, lápices | الجمع | The plural
+rule | إذا انتهت الكلمة بحرف علة نزيد s: libro ← libros. | If the word ends in a vowel, add s: libro → libros.
+rule | إذا انتهت بحرف ساكن نزيد es: papel ← papeles. و z تصير c: lápiz ← lápices. | If it ends in a consonant, add es: papel → papeles. z becomes c: lápiz → lápices.
+rule | el ← los، la ← las، un ← unos، una ← unas. | el → los, la → las, un → unos, una → unas.
+- los libros | الكتب | the books
+- las mesas | الطاولات | the tables
+- los relojes | الساعات | the clocks
+- las luces | الأضواء | the lights
+- unas sillas | بضعة كراسي | some chairs
+> Los relojes son de mi tío. | الساعات لعمي. | The watches are my uncle's.
+> En la mochila tengo unos lápices. | في حقيبتي بضعة أقلام رصاص. | I have some pencils in my backpack.
+? Tengo dos ___. | libros / libro / un libro | بعد حرف علة نزيد s: libros. | After a vowel add s: libros.
+? Hay tres ___ en la mesa. | papeles / papel / el papel | بعد حرف ساكن نزيد es: papeles. | After a consonant add es: papeles.
+? Son los ___ de Lina. | lápices / lápiz / la lápiz | z تصير c: lápices. | z becomes c: lápices.
+? ___ ventanas son grandes. | Las / Los / La | ventana مؤنث، والجمع las. | ventana is feminine, plural las.
+? ___ relojes son nuevos. | Los / Las / El | reloj مذكر، والجمع los. | reloj is masculine, plural los.
+? Hay ___ llaves en la mesa. | unas / unos / una | llaves جمع مؤنث: unas. | llaves is feminine plural: unas.
+# una puerta roja | الألوان مع الاسم | Colours with a noun
+rule | اللون بعد الاسم كما في العربية: una puerta roja. | The colour comes after the noun, as in Arabic: una puerta roja.
+rule | rojo، blanco، negro، amarillo لها مؤنث: roja، blanca، negra، amarilla. | rojo, blanco, negro, amarillo have a feminine: roja, blanca, negra, amarilla.
+rule | verde وazul لا يتغيّران إلا في الجمع: verdes، azules. | verde and azul change only in the plural: verdes, azules.
+- una silla blanca | كرسي أبيض | a white chair
+- un coche negro | سيارة سوداء | a black car
+- los libros rojos | الكتب الحمراء | the red books
+- las mochilas azules | حقائب الظهر الزرقاء | the blue backpacks
+- ¿De qué color es? | ما لونه؟ | What colour is it?
+> La mesa es negra y las sillas son blancas. | الطاولة سوداء والكراسي بيضاء. | The table is black and the chairs are white.
+> Tengo un cuaderno verde y dos libros azules. | عندي دفتر أخضر وكتابان أزرقان. | I have a green notebook and two blue books.
+? La puerta es ___. | roja / rojo / rojos | puerta مؤنث: roja. | puerta is feminine: roja.
+? El reloj es ___. | negro / negra / negros | reloj مذكر: negro. | reloj is masculine: negro.
+? Tengo una mochila ___. | azul / azula / azules | azul لا مؤنث خاصًّا لها: azul. | azul has no special feminine: azul.
+? Las sillas son ___. | amarillas / amarillos / amarilla | sillas جمع مؤنث: amarillas. | sillas is feminine plural: amarillas.
+? Los cuadernos son ___. | verdes / verde / un verde | في الجمع نزيد s: verdes. | In the plural add s: verdes.
+? ¿De qué ___ es el libro? – Rojo. | color / número / país | الجواب لون: ¿De qué color es? | The answer is a colour: ¿De qué color es?
+
+@lesson G2 | Hay | يوجد: hay | There is, there are: hay
+intro | كلمة واحدة تكفي لنقول ماذا يوجد في مكان: hay. لا تتغيّر أبدًا، لا مع المفرد ولا مع الجمع. | One word is enough to say what there is in a place: hay. It never changes, one thing or many.
+sum | hay = يوجد: Hay una mesa. Hay dos sillas. No hay luz. | hay = there is, there are: Hay una mesa. Hay dos sillas. No hay luz.
+# Hay una mesa | توجد طاولة | There is a table
+rule | hay للمفرد وللجمع: Hay un libro. Hay tres libros. | hay works for one or many: Hay un libro. Hay tres libros.
+rule | بعد hay نضع un أو una أو رقمًا، ولا نضع el أو la: Hay una silla. | After hay use un, una or a number, never el or la: Hay una silla.
+rule | حرف h لا يُلفظ: hay تُلفظ «آي». | The h is silent: hay sounds like “eye”.
+- Hay un gato en la casa. | يوجد قط في البيت. | There's a cat in the house.
+- Hay cinco mesas. | توجد خمس طاولات. | There are five tables.
+- Hay libros en la mochila. | توجد كتب في الحقيبة. | There are books in the backpack.
+- ¿Qué hay en la mesa? | ماذا يوجد على الطاولة؟ | What is on the table?
+> En mi clase hay veinte estudiantes. | في صفي عشرون طالبًا. | There are twenty students in my class.
+> ¿Hay un hotel en la calle Sol? – Sí, hay dos. | هل يوجد فندق في شارع سول؟ – نعم، اثنان. | Is there a hotel in Sol Street? – Yes, there are two.
+? En la mesa ___ un cuaderno. | hay / es / son | «يوجد» = hay. | “There is” = hay.
+? En la clase ___ quince sillas. | hay / son / tiene | مع الجمع أيضًا: hay. | With plurals too: hay.
+? Hay ___ mochila en la silla. | una / la / el | بعد hay: una. | After hay: una.
+? ¿Qué ___ en tu mochila? – Un libro y un lápiz. | hay / es / son | ماذا يوجد؟ = ¿Qué hay? | What is there? = ¿Qué hay?
+? Hay ___ perro en la calle. | un / el / una | بعد hay ومع المذكر: un. | After hay, masculine: un.
+? Hay dos ___ en la clase. | ventanas / ventana / la ventana | بعد رقم 2 نضع الجمع: ventanas. | After two use the plural: ventanas.
+# No hay… | لا يوجد… | There isn't…
+rule | للنفي: No hay ثم الاسم مباشرة: No hay reloj. | For the negative: No hay + noun, no article: No hay reloj.
+rule | نسأل عن العدد: ¿Cuántos libros hay? وللمؤنث: ¿Cuántas sillas hay? | To ask how many: ¿Cuántos libros hay? Feminine: ¿Cuántas sillas hay?
+- No hay luz. | لا يوجد ضوء. | There's no light.
+- No hay problema. | لا توجد مشكلة. | No problem.
+- ¿Cuántos libros hay? | كم كتابًا يوجد؟ | How many books are there?
+- ¿Cuántas mesas hay? | كم طاولة توجد؟ | How many tables are there?
+> En la clase no hay pizarra. | في الصف لا يوجد لوح. | There is no board in the classroom.
+> ¿Cuántas ventanas hay? – Hay cuatro. | كم نافذة توجد؟ – أربع. | How many windows are there? – Four.
+? En la clase ___ reloj. | no hay / hay no / no es | no قبل hay: no hay. | no goes before hay: no hay.
+? ¿Cuántas ___ hay? – Hay seis. | sillas / libros / lápices | Cuántas للمؤنث: sillas. | Cuántas is feminine: sillas.
+? ¿___ bolígrafos hay? | Cuántos / Cuántas / Cuál | bolígrafos مذكر: cuántos. | bolígrafos is masculine: cuántos.
+? ¡Perdón, Omar! – No hay ___. | problema / problemas de / el problema | العبارة: No hay problema. | The phrase: No hay problema.
+? ¿Hay un diccionario aquí? – No, no ___. | hay / es / tiene | الجواب أيضًا بـ hay. | The answer uses hay too.
+? ¿Cuántas mochilas hay? – Hay ___. | tres / rojas / la | السؤال عن العدد: tres. | The question asks for a number: tres.
+
+@lesson R1 | Lectura: Una mochila sin nombre | نص للقراءة: حقيبة بلا اسم | Reading: A bag with no name
+intro | انتهى الدرس وبقيت حقيبة على كرسي. لمن هي؟ المعلّمة وزيد يبحثان عن الجواب. | The lesson is over and there is a backpack on a chair. Whose is it? The teacher and Zaid look for the answer.
+sum | فهمنا قصة الحقيبة، وصرنا نقول ماذا يوجد في حقيبتنا. | We understood the story of the backpack and can say what is in our own.
+# ¿De quién es la mochila? | لمن الحقيبة؟ | Whose backpack is it?
+rule | اقرأ وابحث عن الأشياء في الحقيبة. أي شيء يدلّنا على صاحبها؟ | Read and look for the things in the backpack. Which one tells us whose it is?
+- sin nombre | بلا اسم | with no name
+- mira | انظر | look
+- dentro | في الداخل | inside
+- también | أيضًا | also, too
+> Zaid: Profesora, hay una mochila azul en la silla. | زيد: يا معلّمة، توجد حقيبة زرقاء على الكرسي. | Zaid: Miss, there's a blue backpack on the chair.
+> Carmen: ¿Hay un nombre en la mochila? | كارمن: هل يوجد اسم على الحقيبة؟ | Carmen: Is there a name on the backpack?
+> Zaid: No, no hay nombre. | زيد: لا، لا يوجد اسم. | Zaid: No, there's no name.
+> Carmen: ¿Y qué hay dentro? | كارمن: وماذا يوجد في الداخل؟ | Carmen: And what's inside?
+> Zaid: Dos cuadernos, unas llaves y unas gafas rojas. | زيد: دفتران ومفاتيح ونظارة حمراء. | Zaid: Two notebooks, some keys and red glasses.
+> Carmen: ¿Gafas rojas? ¡Son las gafas de Marta! | كارمن: نظارة حمراء؟ إنها نظارة مارتا! | Carmen: Red glasses? They're Marta's glasses!
+> Zaid: ¡Sí! Mira, también hay una foto de Marta. | زيد: نعم! انظري، توجد أيضًا صورة لمارتا. | Zaid: Yes! Look, there's also a photo of Marta.
+? La mochila es ___. | azul / roja / negra | زيد: una mochila azul. | Zaid: una mochila azul.
+? En la mochila no hay ___. | nombre / gafas / llaves | زيد: no hay nombre. | Zaid: no hay nombre.
+? En la mochila hay ___ cuadernos. | dos / tres / diez | زيد: Dos cuadernos. | Zaid: Dos cuadernos.
+? Las gafas son ___. | rojas / azules / blancas | زيد: unas gafas rojas. | Zaid: unas gafas rojas.
+? La mochila es de ___. | Marta / Zaid / Carmen | كارمن: ¡Son las gafas de Marta! | Carmen: ¡Son las gafas de Marta!
+? En la mochila hay también una ___. | foto / goma / mesa | زيد: una foto de Marta. | Zaid: una foto de Marta.
+# ¿Qué hay en tu mochila? | ماذا في حقيبتك؟ | What's in your backpack?
+rule | عدّد الأشياء بفاصلة، وقبل آخر شيء ضع y: un libro، un lápiz y una goma. | List things with commas and put y before the last one: un libro, un lápiz y una goma.
+rule | sin يعني «بلا»، وبعدها غالبًا لا نضع أداة: sin nombre. | sin means “without”, usually with no article after it: sin nombre.
+- En mi mochila hay… | في حقيبتي يوجد… | In my backpack there is…
+- un cuaderno sin nombre | دفتر بلا اسم | a notebook with no name
+- con mis llaves | مع مفاتيحي | with my keys
+- Son de Marta. | هي لمارتا. | They're Marta's.
+> En mi mochila hay un libro, dos lápices y unas llaves. | في حقيبتي كتاب وقلما رصاص ومفاتيح. | In my backpack there's a book, two pencils and some keys.
+> Tengo un móvil negro y unas gafas azules. | عندي هاتف أسود ونظارة زرقاء. | I have a black phone and blue glasses.
+? Hay un libro, un lápiz ___ una goma. | y / de / sin | قبل آخر شيء: y. | Before the last thing: y.
+? No hay nombre: es un cuaderno ___ nombre. | sin / con / de | بلا اسم = sin nombre. | With no name = sin nombre.
+? Las gafas ___ de Marta. | son / es / hay | gafas جمع: son. | gafas is plural: son.
+? En mi mochila ___ un móvil y papel. | hay / es / soy | «يوجد» = hay. | “There is” = hay.
+? Tengo unas gafas ___. | negras / negro / negra | gafas جمع مؤنث: negras. | gafas is feminine plural: negras.
+
+@lesson Q1 | Repaso: unidad 4 | مراجعة الوحدة 4 | Review: unit 4
+intro | مراجعة الأشياء والألوان، وun وel والجمع، وhay. | Review of things and colours, un and el, the plural, and hay.
+sum | راجعنا الوحدة 4. التالي: المهن وأفعال كل يوم. | Unit 4 reviewed. Next: jobs and everyday verbs.
+words
+# Las cosas de la clase | أشياء الصف | Things in the classroom
+rule | الجمع: libros، papeles، lápices. | The plural: libros, papeles, lápices.
+rule | بعد hay نضع un أو una أو رقمًا: Hay una mesa. | After hay use un, una or a number: Hay una mesa.
+- unos cuadernos | بضعة دفاتر | some notebooks
+- la luz blanca | الضوء الأبيض | the white light
+- ¿Qué hay aquí? | ماذا يوجد هنا؟ | What is there here?
+- Es del señor Ruiz. | هو للسيد رويث. | It's Mr Ruiz's.
+> En la clase hay una pizarra blanca y diez mesas. | في الصف لوح أبيض وعشر طاولات. | In the classroom there's a white board and ten tables.
+> ¿De quién son las gafas azules? | لمن النظارة الزرقاء؟ | Whose are the blue glasses?
+? ¿Qué es ___? – Es un reloj. | esto / este / esta | لشيء لا نعرفه: esto. | For a thing we don't know: esto.
+? El móvil es ___ profesor. | del / de el / de la | de + el = del. | de + el = del.
+? Hay tres ___ en la clase. | relojes / reloj / un reloj | بعد حرف ساكن: relojes. | After a consonant: relojes.
+? En la calle ___ dos coches rojos. | hay / es / son | «يوجد» = hay. | “There are” = hay.
+? Las puertas son ___. | blancas / blancos / blanca | puertas جمع مؤنث: blancas. | puertas is feminine plural: blancas.
+? Tengo un perro. ___ perro es negro. | El / Un / La | صرنا نعرفه: el perro. | We know it now: el perro.
+? ¿___ sillas hay? – Hay ocho. | Cuántas / Cuántos / Cuál | sillas مؤنث: cuántas. | sillas is feminine: cuántas.
+? No ___ papel en la mesa. | hay / es / tiene | «لا يوجد» = no hay. | “There isn't” = no hay.

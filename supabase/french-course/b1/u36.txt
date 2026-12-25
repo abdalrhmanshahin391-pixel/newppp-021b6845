@@ -1,0 +1,202 @@
+@unit 36 | الآراء والإعلام | Opinions and the media
+
+@words W1 | الصحافة والأخبار | The press and the news
+la presse | الصحافة | the press | La presse parle beaucoup de lui. | تتكلم الصحافة عنه كثيرًا. | The press talks about him a lot. | 🗞️
+un reportage | تقرير صحفي | news report | J'ai vu un reportage sur les phares. | شاهدت تقريرًا عن المنارات. | I saw a report about lighthouses. | 🎥
+une source | مصدر | source | Il faut vérifier une source. | يجب التحقق من المصدر. | You have to check a source. | 🔎
+une rumeur | إشاعة | rumour | Ce n'est qu'une rumeur. | هذه مجرد إشاعة. | It's only a rumour. | 👂
+une preuve | دليل | proof | Vous avez une preuve ? | هل عندكم دليل؟ | Do you have any proof? | 🧾
+un lecteur | قارئ | reader | Un lecteur a écrit au journal. | كتب قارئ إلى الجريدة. | A reader wrote to the newspaper. | 📖
+un point de vue | وجهة نظر | point of view | Je respecte ton point de vue. | أحترم وجهة نظرك. | I respect your point of view. | 👁️
+vérifier | يتحقق | to check | Il faut vérifier l'heure du bateau. | يجب التحقق من موعد السفينة. | We need to check the boat time. | ✅
+publier | ينشر | to publish | Ils vont publier l'article demain. | سينشرون المقال غدًا. | They're going to publish the article tomorrow. | 🖨️
+douter | يشك | to doubt | Il commence à douter. | بدأ يشك. | He's starting to have doubts. | 🤨
+fiable | موثوق | reliable | C'est un site fiable. | هذا موقع موثوق. | It's a reliable website. | 🛡️
+faux | خاطئ، مزيف | false, fake | Tout ce qu'il dit est faux. | كل ما يقوله خاطئ. | Everything he says is false. | ❌
+* La {rumeur} a vite fait le tour de l'île. | انتشرت الإشاعة بسرعة في الجزيرة. | The rumour soon went round the island.
+* Avant de {publier}, on {vérifie} tout. | قبل النشر نتحقق من كل شيء. | Before publishing, we check everything.
+* Je {doute} de cette histoire. | أشك في هذه القصة. | I have doubts about this story.
+* Il n'y a aucune {preuve} contre elle. | لا يوجد أي دليل ضدها. | There's no proof against her.
+* Cette information n'est pas {fiable}. | هذه المعلومة غير موثوقة. | This information isn't reliable.
+* Les {lecteurs} veulent connaître la vérité. | القرّاء يريدون معرفة الحقيقة. | Readers want to know the truth.
+
+@lesson S1 | Débattre avec respect | نقاش محترم | Debating with respect
+intro | نشارك في نقاش: نأخذ الكلمة، نوافق جزئيًا، ونعارض من دون أن نجرح. | We join a debate: taking the floor, partly agreeing, and disagreeing without hurting anyone.
+sum | Si je peux me permettre… / Je suis en partie d'accord. / Je vois ce que tu veux dire, mais… | Si je peux me permettre… / Je suis en partie d'accord. / Je vois ce que tu veux dire, mais…
+# Prendre la parole | نأخذ الكلمة | Taking the floor
+rule | نقاطع بأدب: Excusez-moi de vous interrompre… Si je peux me permettre… | Interrupting politely: Excusez-moi de vous interrompre… Si je peux me permettre…
+rule | نبدأ الرأي: Selon moi… En ce qui me concerne… J'ai l'impression que… | Starting an opinion: Selon moi… En ce qui me concerne… J'ai l'impression que…
+- prendre la parole | يأخذ الكلمة | to take the floor
+- couper la parole | يقاطع | to interrupt
+- selon moi | برأيي | in my view
+- en ce qui me concerne | بالنسبة إليّ | as far as I'm concerned
+- J'ai l'impression que… | عندي انطباع أن... | I get the impression that…
+> En ce qui me concerne, je ne lis plus les journaux papier. | بالنسبة إليّ لم أعد أقرأ الجرائد الورقية. | As far as I'm concerned, I don't read printed papers any more.
+> Laisse-le finir, ne lui coupe pas la parole ! | دعه يكمل، لا تقاطعه! | Let him finish, don't interrupt him!
+? Excusez-moi de vous ___. | interrompre / interrompez / interrompu | بعد de مصدر. | After de, an infinitive.
+? ___ moi, c'est une mauvaise idée. | Selon / Contre / Pendant | برأيي: selon moi. | In my view: selon moi.
+? En ce qui me ___, je suis d'accord. | concerne / concernes / concerner | العبارة: en ce qui me concerne. | The phrase: en ce qui me concerne.
+? J'ai ___ que tu ne m'écoutes pas. | l'impression / le point de vue / la rumeur | العبارة: avoir l'impression que. | The phrase: avoir l'impression que.
+? Attends, ne me ___ pas la parole ! | coupe / prends / casse | يقاطع: couper la parole. | To interrupt: couper la parole.
+? Si je peux me ___, vous oubliez un détail. | permettre / permettez / permis | بعد pouvoir مصدر. | After pouvoir, an infinitive.
+# Nuancer | نخفف ونوازن | Being nuanced
+rule | موافقة جزئية: C'est vrai، mais… Je suis en partie d'accord. Ça dépend. | Partly agreeing: C'est vrai, mais… Je suis en partie d'accord. Ça dépend.
+rule | معارضة لطيفة: Je vois ce que tu veux dire، mais… Je n'en suis pas si sûr. | Disagreeing gently: Je vois ce que tu veux dire, mais… Je n'en suis pas si sûr.
+- en partie | جزئيًا | partly
+- Je n'en suis pas si sûr. | لست متأكدًا إلى هذه الدرجة. | I'm not so sure.
+- C'est exagéré. | هذا مبالغ فيه. | That's an exaggeration.
+- changer d'avis | يغيّر رأيه | to change one's mind
+> Je suis en partie d'accord avec toi, mais tu exagères un peu. | أوافقك جزئيًا لكنك تبالغ قليلًا. | I partly agree with you, but you're exaggerating a bit.
+> Tes arguments m'ont fait changer d'avis. | حججك جعلتني أغيّر رأيي. | Your arguments made me change my mind.
+? Je suis en ___ d'accord. | partie / part / parti | جزئيًا: en partie. | Partly: en partie.
+? Je vois ce que tu ___ dire, mais je ne suis pas convaincu. | veux / veut / vas | tu veux dire = تقصد. | tu veux dire = you mean.
+? Tu crois ? Je n'___ suis pas si sûr. | en / y / le | être sûr de ← en. | être sûr de → en.
+? Tu as raison, j'ai ___ d'avis. | changé / tourné / quitté | العبارة: changer d'avis. | The phrase: changer d'avis.
+? Tous les journalistes mentent ? C'est ___ ! | exagéré / fiable / gratuit | مبالغ فيه: exagéré. | Going too far: exagéré.
+? C'est vrai, ___ il y a aussi des avantages. | mais / donc / puisque | تعارض: mais. | A contrast: mais.
+
+@words W2 | الشاشة والشبكات | Screens and networks
+un écran tactile | شاشة لمس | touch screen | Mon GPS a un écran tactile. | جهاز الملاحة عندي له شاشة لمس. | My sat nav has a touch screen. | 📲
+un utilisateur | مستخدم | user | Chaque utilisateur a un compte. | لكل مستخدم حساب. | Each user has an account. | 👤
+un commentaire | تعليق | comment | Elle a laissé un commentaire méchant. | تركت تعليقًا جارحًا. | She left a nasty comment. | 💬
+la vie privée | الحياة الخاصة | private life, privacy | La vie privée doit être protégée. | يجب حماية الحياة الخاصة. | Privacy must be protected. | 🔐
+une vidéo | فيديو | video | Il a mis une vidéo en ligne. | وضع فيديو على الإنترنت. | He put a video online. | 📹
+une application | تطبيق | app | C'est une application gratuite. | هذا تطبيق مجاني. | It's a free app. | 📱
+partager un lien | يشارك رابطًا | to share a link | Pense avant de partager un lien. | فكّر قبل أن تشارك رابطًا. | Think before you share a link. | 🔗
+supprimer | يحذف | to delete | Tu devrais supprimer cette photo. | عليك أن تحذف هذه الصورة. | You should delete that photo. | 🗑️
+influencer | يؤثر في | to influence | La publicité peut influencer les jeunes. | يمكن للإعلان أن يؤثر في الشباب. | Advertising can influence young people. | 🧲
+convaincre | يقنع | to convince | Tu ne vas pas me convaincre ! | لن تقنعني! | You're not going to convince me! | 🗣️
+en direct | مباشر | live | Le match passe en direct. | تُنقل المباراة مباشرة. | The match is being shown live. | 🔴
+connu | معروف | well-known | C'est un acteur connu. | هذا ممثل معروف. | He's a well-known actor. | 🌟
+* Il a {supprimé} son compte la semaine dernière. | حذف حسابه الأسبوع الماضي. | He deleted his account last week.
+* Ses {commentaires} sont toujours drôles. | تعليقاته مضحكة دائمًا. | His comments are always funny.
+* Ils m'ont {convaincu} de rester. | أقنعوني بالبقاء. | They convinced me to stay.
+* Ne te laisse pas {influencer} par les autres. | لا تدع الآخرين يؤثرون فيك. | Don't let others influence you.
+* Le concert sera diffusé en {direct}. | سيُبث الحفل مباشرة. | The concert will be broadcast live.
+* Cette {vidéo} a été vue un million de fois. | شوهد هذا الفيديو مليون مرة. | This video has been viewed a million times.
+
+@lesson G1 | Je pense que, je ne pense pas que | أظن أن، لا أظن أن | I think that, I don't think that
+intro | عندما نؤكد نستعمل indicatif، وعندما نشك أو ننفي رأينا نستعمل subjonctif. | When we assert something we use the indicative; when we doubt it or deny our belief, the subjonctif.
+sum | Je pense qu'il vient. Je ne pense pas qu'il vienne. Je suis sûr que… Je doute que… | Je pense qu'il vient. Je ne pense pas qu'il vienne. Je suis sûr que… Je doute que…
+# Certitude : indicatif | اليقين: indicatif | Certainty: the indicative
+rule | penser que، croire que، être sûr que، il est vrai que + indicatif. | penser que, croire que, être sûr que, il est vrai que + indicative.
+rule | il est probable que + indicatif، لأن الاحتمال كبير. | il est probable que + indicative, because it's likely.
+- je crois que | أعتقد أن | I believe that
+- je suis sûr que | أنا متأكد أن | I'm sure that
+- il est vrai que | صحيح أن | it's true that
+- il est probable que | من المرجّح أن | it's probable that
+> Je crois que ce site est fiable. | أعتقد أن هذا الموقع موثوق. | I believe this website is reliable.
+> Il est probable que le bateau partira en retard. | من المرجّح أن السفينة ستغادر متأخرة. | It's likely the boat will leave late.
+? Je crois qu'il ___ raison. | a / ait / avoir | croire que + indicatif. | croire que + indicative.
+? Je suis sûre que tu ___ réussir. | vas / ailles / aller | être sûr que + indicatif. | être sûr que + indicative.
+? Il est vrai que les prix ___ élevés. | sont / soient / être | il est vrai que + indicatif. | il est vrai que + indicative.
+? Il est probable qu'elle ___ demain. | viendra / viennes / venir | il est probable que + indicatif. | il est probable que + indicative.
+? Je pense que nous ___ perdus. | sommes / soyons / être | penser que + indicatif. | penser que + indicative.
+? On dit qu'il ___ très riche. | est / soit / être | dire que + indicatif. | dire que + indicative.
+# Doute : subjonctif | الشك: subjonctif | Doubt: the subjunctive
+rule | ne pas penser que، ne pas croire que، douter que + subjonctif. | ne pas penser que, ne pas croire que, douter que + subjonctif.
+rule | il est possible que، il se peut que + subjonctif. | il est possible que, il se peut que + subjonctif.
+- je ne crois pas que | لا أعتقد أن | I don't believe that
+- je doute que | أشك أن | I doubt that
+- il est possible que | من الممكن أن | it's possible that
+- il se peut que | قد | it may be that
+> Je ne crois pas que ce soit un accident. | لا أعتقد أن هذا حادث. | I don't believe it was an accident.
+> Il est possible que l'article ne plaise pas à tout le monde. | من الممكن ألا يعجب المقال الجميع. | The article may not please everyone.
+? Je ne pense pas qu'il ___ la vérité. | dise / dit / dira | ne pas penser que + subjonctif. | ne pas penser que + subjonctif.
+? Je doute que vous ___ le temps. | ayez / avez / aurez | douter que + subjonctif. | douter que + subjonctif.
+? Il est possible qu'il ___ demain. | pleuve / pleut / pleuvra | il est possible que + subjonctif. | il est possible que + subjonctif.
+? Il se peut que nous ___ en retard. | soyons / sommes / serons | il se peut que + subjonctif. | il se peut que + subjonctif.
+? Elle ne croit pas que tu ___ le faire. | puisses / peux / pourras | ne pas croire que + subjonctif. | ne pas croire que + subjonctif.
+? Je suis certain qu'ils ___ d'accord. | sont / soient / être | يقين: indicatif. | Certainty: indicative.
+
+@lesson G2 | Les doubles pronoms | ضميران معًا: أعطاني إياه | Two pronouns together
+intro | «أعطاني إياه»: بالفرنسية ضميران قبل الفعل، بترتيب ثابت. | “He gave it to me”: French puts two pronouns before the verb, in a fixed order.
+sum | me، te، nous، vous ثم le، la، les ثم lui، leur ثم y ثم en: Il me le donne. Je le lui dis. | me, te, nous, vous, then le, la, les, then lui, leur, then y, then en: Il me le donne. Je le lui dis.
+# Il me le donne. | يعطيني إياه | He gives it to me
+rule | me، te، nous، vous قبل le، la، les: Il me le prête. | me, te, nous, vous come before le, la, les: Il me le prête.
+rule | le، la، les قبل lui، leur: Je le lui prête. | le, la, les come before lui, leur: Je le lui prête.
+- Il me le dit. | يقوله لي. | He tells me it.
+- Je te la montre. | أريك إياها. | I'll show it to you.
+- Je le lui donne. | أعطيه إياه. | I give it to him.
+- Elle les leur envoie. | ترسلها لهم. | She sends them to them.
+> Tu veux voir la photo ? Je te la montre. | هل تريد أن ترى الصورة؟ أريك إياها. | Do you want to see the photo? I'll show it to you.
+> Paul voulait mon livre : je le lui ai prêté. | أراد بول كتابي فأعرته إياه. | Paul wanted my book: I lent it to him.
+? Ce livre est à Nour. Je ___ rends demain. | le lui / lui le / la lui | le قبل lui. | le comes before lui.
+? Tu as les clés ? Donne-moi… non, tu ___ donneras ce soir. | me les / les me / me leur | me قبل les. | me comes before les.
+? La vérité ? Il ___ hier. | nous l'a dite / l'a nous dite / nous a la dite | nous ثم l' ثم avoir. | nous, then l', then avoir.
+? Tes parents veulent les billets : je ___ envoie. | les leur / leur les / les lui | les قبل leur. | les comes before leur.
+? Cette histoire, je vais ___ raconter, Lina ! | te la / la te / te le | te قبل la. | te comes before la.
+? Mon numéro ? Je ___ déjà donné, monsieur. | vous l'ai / l'ai vous / vous ai le | vous ثم l' ثم avoir. | vous, then l', then avoir.
+# Il y en a. Je t'en donne. | يوجد منه. أعطيك منه | There's some. I'll give you some
+rule | en دائمًا الأخير: Je t'en donne. Il lui en faut. Il y en a. | en always comes last: Je t'en donne. Il lui en faut. Il y en a.
+rule | الأمر المثبت: الفعل أولًا، ثم le، ثم moi، lui: Donne-le-moi ! Dis-le-lui ! | Positive commands: verb first, then le, then moi, lui: Donne-le-moi ! Dis-le-lui !
+- Je t'en donne deux. | أعطيك منها اثنين. | I'll give you two.
+- Il m'en a parlé. | كلّمني عن ذلك. | He talked to me about it.
+- Donne-le-moi ! | أعطني إياه! | Give it to me!
+- Ne le lui dis pas ! | لا تقله له! | Don't tell him!
+> Des cerises ? Je vous en mets un kilo ? | كرز؟ أضع لكم كيلوغرامًا؟ | Cherries? Shall I give you a kilo?
+> C'est un secret, ne le dis à personne… et surtout ne le lui dis pas ! | هذا سر، لا تقله لأحد، وخصوصًا له! | It's a secret, don't tell anyone, and above all don't tell him!
+? Du gâteau ? Je ___ donne un morceau. | t'en / en te / te le | en في الآخر. | en comes last.
+? Ce stylo est à moi, rends-___ ! | le-moi / moi-le / me-le | الأمر: rends-le-moi. | Command: rends-le-moi.
+? Son projet ? Il ___ parlé hier. | m'en a / en m'a / m'a en | m' ثم en ثم avoir. | m', then en, then avoir.
+? Paul ne sait pas ? Dis-___ ! | le-lui / lui-le / la-lui | الأمر: dis-le-lui. | Command: dis-le-lui.
+? Des livres ? Il ___ dans toutes les pièces. | y en a / en y a / y a en | y ثم en. | y, then en.
+? Tes photos, ne ___ montre pas, elle sera triste. | les lui / lui les / leur les | النفي: الضمائر قبل الفعل، les ثم lui. | Negative: pronouns before the verb, les then lui.
+
+@lesson R1 | Le phare de Kerlann (4) : La page manquante | منارة كيرلان (4): الصفحة الناقصة | The Kerlann lighthouse (4)
+intro | في متحف البحر الصغير تفتح ياسمين دفتر الحارس. | In the little sea museum Yasmine opens the keeper's log book.
+sum | صفحة ليلة 12 تشرين الثاني 1987 مقطوعة. أحدهم أخفى شيئًا. | The page for 12 November 1987 has been cut out. Someone has hidden something.
+# Au musée de la mer | في متحف البحر | At the sea museum
+rule | اقرأ وابحث عن الشك واليقين: من متأكد؟ ومن يشك؟ | Read and look for doubt and certainty: who is sure, who has doubts?
+- le conservateur | أمين المتحف | the curator
+- une vitrine | خزانة زجاجية | a glass case
+- arracher | ينزع بالقوة | to tear out
+- une lame | شفرة | a blade
+> Le conservateur dormait à moitié derrière son bureau. | كان أمين المتحف شبه نائم خلف مكتبه. | The curator was half asleep behind his desk.
+> « Le carnet de Yann Le Goff ? Je doute que ça vous intéresse. » | «دفتر يان لو غوف؟ أشك أن يهمك». | “Yann Le Goff's log book? I doubt it would interest you.”
+> Il le lui a quand même donné. L'écriture était petite et régulière. | ومع ذلك أعطاها إياه. كان الخط صغيرًا ومنتظمًا. | He gave it to her all the same. The handwriting was small and even.
+> 10 novembre. 11 novembre. Puis… 13 novembre 1987. | 10 تشرين الثاني. 11 تشرين الثاني. ثم... 13 تشرين الثاني 1987. | 10 November. 11 November. Then… 13 November 1987.
+> « Il manque une page. – Il se peut qu'elle soit tombée », a dit l'homme. | «تنقص صفحة. – قد تكون سقطت»، قال الرجل. | “There's a page missing.” “It may have fallen out,” said the man.
+> Yasmine a passé le doigt sur le bord : la coupure était nette. Une lame. | مرّرت ياسمين إصبعها على الحافة: كان القطع مستقيمًا. شفرة. | Yasmine ran a finger along the edge: a clean cut. A blade.
+> « Je ne crois pas qu'elle soit tombée, monsieur. » | «لا أعتقد أنها سقطت يا سيدي». | “I don't believe it fell out, sir.”
+? Le gardien s'appelait ___. | Yann Le Goff / Malo Morvan / Paul Kerlann | Le carnet de Yann Le Goff. | Le carnet de Yann Le Goff.
+? Son écriture était ___. | petite et régulière / grande et belle / illisible | petite et régulière. | petite et régulière.
+? Il manque la page du ___ novembre. | 12 / 10 / 13 | 11 novembre, puis 13 novembre. | 11 novembre, puis 13 novembre.
+? Le conservateur dit que la page est peut-être ___. | tombée / brûlée / cachée | Il se peut qu'elle soit tombée. | Il se peut qu'elle soit tombée.
+? La page a été ___. | coupée / écrite / traduite | la coupure était nette. | la coupure était nette.
+? Yasmine ___ le conservateur. | ne croit pas / croit / remercie | Je ne crois pas qu'elle soit tombée. | Je ne crois pas qu'elle soit tombée.
+# Exprimer un doute | التعبير عن الشك | Expressing doubt
+rule | بأدب: Vous en êtes sûr ? Ça m'étonnerait. J'ai du mal à le croire. | Politely: Vous en êtes sûr ? Ça m'étonnerait. J'ai du mal à le croire.
+rule | quand même = مع ذلك: Il l'a fait quand même. | quand même = all the same: Il l'a fait quand même.
+- Ça m'étonnerait. | أستبعد ذلك. | I'd be surprised.
+- quand même | مع ذلك | all the same
+- à moitié | نصف، جزئيًا | half
+- Vous en êtes sûr ? | هل أنت متأكد من ذلك؟ | Are you sure about that?
+> Il a dit non, mais je lui en ai parlé quand même. | قال لا، لكنني كلّمته عن ذلك مع هذا. | He said no, but I talked to him about it all the same.
+> Lui, malade ? Ça m'étonnerait ! | هو مريض؟ أستبعد ذلك! | Him, ill? I'd be surprised!
+? Il pleuvait, mais nous sommes sortis ___ même. | quand / tout / de | مع ذلك: quand même. | All the same: quand même.
+? Tu crois qu'il viendra ? Ça m'___ ! | étonnerait / étonner / étonnerais | العبارة: ça m'étonnerait. | The phrase: ça m'étonnerait.
+? La bouteille est à ___ vide. | moitié / partie / quart | نصف فارغة: à moitié. | Half empty: à moitié.
+? Vous ___ êtes sûre ? | en / y / le | être sûr de ← en. | être sûr de → en.
+? J'ai du ___ à le croire. | mal / bien / tort | العبارة: avoir du mal à. | The phrase: avoir du mal à.
+
+@lesson Q1 | Révision : unité 36 | مراجعة الوحدة 36 | Review: unit 36
+intro | مراجعة الإعلام والآراء، وindicatif أو subjonctif، والضميرين معًا. | Review of the media, opinions, indicative or subjonctif, and double pronouns.
+sum | راجعنا الوحدة 36. التالي: تنظيم الوقت، وavant de وaprès avoir. | Unit 36 reviewed. Next: organising time, with avant de and après avoir.
+words
+# Sûr ou pas sûr ? | متأكد أم لا؟ | Sure or not sure?
+rule | يقين: indicatif. شك أو نفي الرأي: subjonctif. ضميران: me le، le lui، m'en. | Certainty: indicative. Doubt or denied belief: subjonctif. Two pronouns: me le, le lui, m'en.
+- Je sais que c'est vrai. | أعرف أن هذا صحيح. | I know it's true.
+- Je doute que ce soit vrai. | أشك أن يكون هذا صحيحًا. | I doubt it's true.
+- Il me l'a dit. | قاله لي. | He told me.
+- Je t'en parlerai. | سأكلمك عن ذلك. | I'll talk to you about it.
+> Je ne pense pas que cette rumeur soit vraie. | لا أظن أن هذه الإشاعة صحيحة. | I don't think this rumour is true.
+> Son secret ? Elle ne me l'a jamais dit. | سرها؟ لم تقله لي أبدًا. | Her secret? She never told me.
+? Je crois que tu ___ un peu. | exagères / exagérer / exagérions | croire que + indicatif. | croire que + indicative.
+? Je ne crois pas que ce ___ une bonne idée. | soit / est / sera | ne pas croire que + subjonctif. | ne pas croire que + subjonctif.
+? Ce vélo est à Sami : rends-___ ! | le-lui / lui-le / le-leur | الأمر: rends-le-lui. | Command: rends-le-lui.
+? Avant de publier un article, il faut ___ les sources. | vérifier / supprimer / douter | نتحقق: vérifier. | We check: vérifier.
+? Il n'y a pas de ___ : personne n'a rien vu. | preuve / lecteur / presse | دليل: preuve. | Proof: preuve.
+? Tu veux du thé ? Je ___. | t'en apporte / en t'apporte / t'apporte en | en في الآخر. | en comes last.
+? Il est possible qu'elle ___ en colère. | soit / est / sera | il est possible que + subjonctif. | il est possible que + subjonctif.
+? Il a tellement insisté qu'il m'a ___ ! | convaincu / supprimé / vérifié | أقنعني: convaincu. | Persuaded me: convaincu.

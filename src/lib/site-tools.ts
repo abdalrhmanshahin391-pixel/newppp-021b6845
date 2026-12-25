@@ -27,6 +27,16 @@ export const TOOLS: ToolDef[] = [
     },
   },
   {
+    key: "shadowing",
+    column: "no-ai",
+    to: "/shadowing",
+    name: { en: "Shadowing", ar: "شادوينق" },
+    line: {
+      en: "Say your own cards out loud and find out which sound to fix.",
+      ar: "احكي كروتك بصوتك، واعرف أي صوت بدك تصلّح.",
+    },
+  },
+  {
     key: "todo",
     column: "no-ai",
     to: "/study/todo",

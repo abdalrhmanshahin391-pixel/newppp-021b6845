@@ -1,0 +1,47 @@
+name: About page look
+on:
+  pull_request:
+    paths:
+      - "src/routes/about.tsx"
+      - "src/components/about/**"
+      - "src/components/rita/emith-film/**"
+      - "src/components/SiteFooterView.tsx"
+      - "public/about/**"
+      - "scripts/check-about-page.mjs"
+      - ".github/workflows/about-page-check.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  about:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Types, lint and tests
+        run: |
+          bunx tsc --noEmit
+          bunx eslint src/routes/about.tsx src/components/about src/components/rita/emith-film src/components/header/HeaderResourcesMenu.tsx src/lib/footer-links.ts scripts/check-about-page.mjs
+          node --test --experimental-strip-types src/components/rita/emith-film/operation.test.ts
+          node scripts/check-guest-routes.mjs
+          bun test src/components/SiteFooterView.test.tsx
+      - name: The page offline, pictures from 320 to 1440
+        if: always()
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium webkit
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-about-page.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-about-page.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: about-page-preview
+          path: output/about-page/*.png
+          if-no-files-found: ignore
+      - name: Production build
+        run: bun run build

@@ -1,0 +1,234 @@
+@unit 2 | البلاد والأرقام | Countries and numbers
+
+@words W1 | البلاد والجنسيات واللغات | Countries, nationalities, languages
+el país | البلد | country | Es un país muy bonito. | هذا بلد جميل جدًا. | It's a very beautiful country. | 🗺️
+la capital | العاصمة | capital city | Amán es la capital. | عمّان هي العاصمة. | Amman is the capital. | 🏛️
+España | إسبانيا | Spain | Carmen es de España. | كارمن من إسبانيا. | Carmen is from Spain. | 💃
+México | المكسيك | Mexico | México es muy grande. | المكسيك كبيرة جدًا. | Mexico is very big. | 🌮
+Jordania | الأردن | Jordan | Yo soy de Jordania. | أنا من الأردن. | I'm from Jordan. | 🏜️
+Marruecos | المغرب | Morocco | Karim es de Marruecos. | كريم من المغرب. | Karim is from Morocco. | 🐪
+jordano | أردني | Jordanian (man) | Omar es jordano. | عمر أردني. | Omar is Jordanian. | 🧔
+español | إسباني، اللغة الإسبانية | Spanish | Pablo es español. | بابلو إسباني. | Pablo is Spanish. | 🎸
+extranjero | أجنبي | foreign, foreigner | No soy de aquí, soy extranjero. | لست من هنا، أنا أجنبي. | I'm not from here, I'm a foreigner. | 🧳
+el idioma | اللغة (كلمة مذكرة) | language (masculine) | El español es un idioma bonito. | الإسبانية لغة جميلة. | Spanish is a beautiful language. | 🗣️
+el árabe | اللغة العربية | Arabic | Hablo árabe con mi madre. | أتكلم العربية مع أمي. | I speak Arabic with my mother. | 📜
+el inglés | اللغة الإنجليزية | English | ¿Hablas inglés, Marta? | هل تتكلمين الإنجليزية يا مارتا؟ | Do you speak English, Marta? | ☕
+* ¿De dónde {eres}, Omar? | من أين أنت يا عمر؟ | Where are you from, Omar?
+* {Soy} de Palestina, de Nablus. | أنا من فلسطين، من نابلس. | I'm from Palestine, from Nablus.
+* Lina es {jordana}. | لينا أردنية. | Lina is Jordanian.
+* ¿Qué {idiomas} hablas? | ما اللغات التي تتكلمها؟ | What languages do you speak?
+* {Hablo} árabe y un poco de español. | أتكلم العربية وقليلًا من الإسبانية. | I speak Arabic and a little Spanish.
+* La {capital} de España es Madrid. | عاصمة إسبانيا هي مدريد. | The capital of Spain is Madrid.
+
+@lesson S1 | ¿De dónde eres? | من أين أنت؟ | Where are you from?
+intro | نسأل عن البلد والجنسية واللغات ونجيب بجمل قصيرة جدًا. احفظ الجمل كما هي، والقاعدة تأتي بعد قليل. | We ask about country, nationality and languages and answer in very short sentences. Learn them as they are; the grammar comes soon.
+sum | صرنا نقول: Soy de Jordania. Soy jordano. Hablo árabe. ونسأل: ¿De dónde eres? | We can say: Soy de Jordania. Soy jordano. Hablo árabe. And ask: ¿De dónde eres?
+# Soy de Jordania | أنا من الأردن | I'm from Jordan
+rule | نسأل صديقًا: ¿De dónde eres? وبالاحترام: ¿De dónde es usted? | Ask a friend: ¿De dónde eres? With respect: ¿De dónde es usted?
+rule | الجواب: Soy de ثم البلد أو المدينة: Soy de Irbid. | The answer: Soy de + country or city: Soy de Irbid.
+- ¿De dónde eres? | من أين أنت؟ | Where are you from?
+- ¿De dónde es usted? | من أين حضرتك؟ | Where are you from? (formal)
+- Soy de Jordania. | أنا من الأردن. | I'm from Jordan.
+- Soy de Amán. | أنا من عمّان. | I'm from Amman.
+- ¿Eres de aquí? | هل أنت من هنا؟ | Are you from here?
+> Soy de México. ¿Y tú, de dónde eres? | أنا من المكسيك. وأنت، من أين أنت؟ | I'm from Mexico. And you, where are you from?
+> No soy de aquí, soy de Palestina. | لست من هنا، أنا من فلسطين. | I'm not from here, I'm from Palestine.
+? Omar, ¿de dónde ___ tú? | eres / es / soy | مع tú: eres. | With tú: eres.
+? Soy ___ Amán, en Jordania. | de / en / a | «من» = de. | “From” = de.
+? ¿De ___ eres? – De México. | dónde / quién / cómo | نسأل عن المكان بـ dónde. | We ask about a place with dónde.
+? Señora Ruiz, ¿de dónde ___ usted? | es / eres / soy | مع usted: es. | With usted: es.
+? Yo ___ de Palestina. | soy / es / eres | مع yo: soy. | With yo: soy.
+? ¿___ dónde eres, Lina? | De / En / A | السؤال يبدأ بـ De: ¿De dónde…? | The question starts with De: ¿De dónde…?
+# Soy jordano, soy jordana | أنا أردني، أنا أردنية | I'm Jordanian
+rule | للرجل -o وللمرأة -a: Omar es jordano. Lina es jordana. | -o for a man, -a for a woman: Omar es jordano. Lina es jordana.
+rule | إذا انتهت الجنسية بحرف ساكن نزيد a للمرأة: español ← española. | If it ends in a consonant, add a for a woman: español → española.
+rule | نكتب البلد بحرف كبير والجنسية بحرف صغير: España، español. | Countries take a capital letter, nationalities don't: España, español.
+- jordana | أردنية | Jordanian (woman)
+- española | إسبانية | Spanish (woman)
+- palestino | فلسطيني | Palestinian (man)
+- mexicana | مكسيكية | Mexican (woman)
+- marroquí | مغربي أو مغربية | Moroccan (man or woman)
+> Marta es española y Karim es marroquí. | مارتا إسبانية وكريم مغربي. | Marta is Spanish and Karim is Moroccan.
+> Soy Rana. Soy palestina, de Nablus. | أنا رنا. أنا فلسطينية من نابلس. | I'm Rana. I'm Palestinian, from Nablus.
+? Omar es de Jordania: es ___. | jordano / jordana / Jordania | عمر رجل: jordano. | Omar is a man: jordano.
+? Carmen es de España: es ___. | española / español / España | كارمن امرأة: española. | Carmen is a woman: española.
+? Lina es de Amán: es ___. | jordana / jordano / Jordania | لينا امرأة: jordana. | Lina is a woman: jordana.
+? Karim es de Marruecos: es ___. | marroquí / Marruecos / española | الجنسية من Marruecos هي marroquí. | From Marruecos: marroquí.
+? Laura es de México: es ___. | mexicana / mexicano / México | لاورا امرأة: mexicana. | Laura is a woman: mexicana.
+? Pablo es de España: es ___. | español / española / España | بابلو رجل: español. | Pablo is a man: español.
+# Hablo árabe | أتكلم العربية | I speak Arabic
+rule | نقول: Hablo ثم اللغة، بلا أداة: Hablo árabe. | Say Hablo + language, with no article: Hablo árabe.
+rule | نسأل صديقًا: ¿Qué idiomas hablas? | Ask a friend: ¿Qué idiomas hablas?
+rule | للسكن نقول: Vivo en ثم المدينة: Vivo en Madrid. | To say where you live: Vivo en + city: Vivo en Madrid.
+- Hablo árabe. | أتكلم العربية. | I speak Arabic.
+- ¿Hablas español? | هل تتكلم الإسبانية؟ | Do you speak Spanish?
+- Sí, un poco. | نعم، قليلًا. | Yes, a little.
+- No hablo francés. | لا أتكلم الفرنسية. | I don't speak French.
+- Vivo en Madrid. | أسكن في مدريد. | I live in Madrid.
+> Hablo árabe, inglés y un poco de español. | أتكلم العربية والإنجليزية وقليلًا من الإسبانية. | I speak Arabic, English and a little Spanish.
+> Soy de Irbid, pero vivo en Valencia. | أنا من إربد لكني أسكن في بلنسية. | I'm from Irbid but I live in Valencia.
+? ¿Qué idiomas ___ tú? | hablas / hablo / eres | مع tú: hablas. | With tú: hablas.
+? Yo ___ árabe con mi madre. | hablo / hablas / vivo | مع yo: hablo. | With yo: hablo.
+? Hablo un ___ de español. | poco / bien / muy | un poco de = قليل من. | un poco de = a little.
+? Vivo ___ Madrid. | en / de / por | نسكن «في» مدينة: en. | You live “in” a city: en.
+? No hablo ___. | francés / Francia / francesa | اسم اللغة: francés. | The name of the language: francés.
+? Soy de Amán, pero ___ en México. | vivo / soy / hablas | Vivo en = أسكن في. | Vivo en = I live in.
+
+@words W2 | الأرقام 0–20 ومعلوماتي | Numbers 0–20 and my details
+cero | صفر | zero | Mi número empieza con cero. | رقمي يبدأ بصفر. | My number starts with zero. | 🥚
+dos | اثنان | two | Hablo dos idiomas. | أتكلم لغتين. | I speak two languages. | 👯
+tres | ثلاثة | three | Somos tres amigos de Amán. | نحن ثلاثة أصدقاء من عمّان. | We are three friends from Amman. | 🚦
+cinco | خمسة | five | Son cinco euros, señor. | خمسة يورو يا سيدي. | It's five euros, sir. | 🖐️
+siete | سبعة | seven | La semana tiene siete días. | في الأسبوع سبعة أيام. | A week has seven days. | 🌈
+diez | عشرة | ten | Vivo en la calle Sol, número diez. | أسكن في شارع سول، رقم عشرة. | I live at number ten, Sol Street. | 🙌
+doce | اثنا عشر | twelve | El año tiene doce meses. | في السنة اثنا عشر شهرًا. | A year has twelve months. | 🕛
+quince | خمسة عشر | fifteen | En la clase somos quince. | نحن خمسة عشر في الصف. | There are fifteen of us in class. | 🧑‍🏫
+veinte | عشرون | twenty | Es el autobús número veinte. | هذه الحافلة رقم عشرين. | It's bus number twenty. | 🚌
+el número | الرقم | number | ¿Cuál es tu número? | ما رقمك؟ | What's your number? | 🔢
+el teléfono | الهاتف | telephone | Mi teléfono es el siete, cero, dos. | رقم هاتفي سبعة، صفر، اثنان. | My phone number is seven, zero, two. | ☎️
+la dirección | العنوان | address | Mi dirección es calle Luna, cinco. | عنواني: شارع لونا، رقم خمسة. | My address is five, Luna Street. | 📍
+* ¿Cuál es tu número de {teléfono}? | ما رقم هاتفك؟ | What's your phone number?
+* Tengo {dos} hermanos. | عندي أخوان. | I have two brothers.
+* Uno, dos, {tres}, cuatro. | واحد، اثنان، ثلاثة، أربعة. | One, two, three, four.
+* Mi {dirección} es calle Sol, doce. | عنواني: شارع سول، رقم 12. | My address is 12 Sol Street.
+* Son {diez} euros, por favor. | عشرة يورو من فضلك. | Ten euros, please.
+* Cinco y dos son {siete}. | خمسة واثنان يساوي سبعة. | Five and two are seven.
+
+@lesson G1 | Ser: soy, eres, es | الفعل ser: أكون | The verb ser: to be
+intro | بالعربية نقول «أنا عمر» بلا فعل. بالإسبانية نحتاج دائمًا إلى فعل: Soy Omar. هذا أول فعل نتعلّمه، وهو أهم فعل. | Arabic says “I Omar” with no verb. Spanish always needs one: Soy Omar. This is our first verb, and the most important one.
+sum | soy، eres، es، somos، sois، son. ست كلمات قصيرة نستعملها كل يوم. | soy, eres, es, somos, sois, son: six short words we use every day.
+# yo soy, tú eres, él es | المفرد | One person
+rule | لكل شخص كلمة: yo soy، tú eres، él es، ella es. | Each person has its own word: yo soy, tú eres, él es, ella es.
+rule | مع usted نستعمل es مثل él: Usted es la profesora. | usted takes es, like él: Usted es la profesora.
+rule | غالبًا نترك yo وtú، لأن الفعل يكفي: Soy Lina. | We often leave out yo and tú, because the verb is enough: Soy Lina.
+- yo soy | أنا (أكون) | I am
+- tú eres | أنت (تكون) | you are
+- él es | هو (يكون) | he is
+- ella es | هي (تكون) | she is
+- usted es | حضرتك (تكون) | you are (formal)
+> Soy Omar y ella es mi amiga Sara. | أنا عمر وهي صديقتي سارة. | I'm Omar and she is my friend Sara.
+> ¿Eres estudiante? – Sí, soy estudiante. | هل أنت طالب؟ – نعم، أنا طالب. | Are you a student? – Yes, I'm a student.
+? Yo ___ Rana. | soy / eres / es | yo: soy. | yo: soy.
+? Tú ___ mi amigo. | eres / soy / es | tú: eres. | tú: eres.
+? Ella ___ de México. | es / eres / soy | ella: es. | ella: es.
+? Usted ___ el señor Ruiz, ¿no? | es / eres / soy | usted: es. | usted: es.
+? Lina ___ estudiante. | es / soy / eres | لينا = هي: es. | Lina = she: es.
+? Amán ___ la capital de Jordania. | es / eres / soy | عمّان = هي: es. | Amman = it: es.
+# somos, sois, son | الجمع | More than one person
+rule | nosotros somos (نحن)، vosotros sois (أنتم)، ellos son (هم). | nosotros somos (we), vosotros sois (you all), ellos son (they).
+rule | للنساء فقط: nosotras، vosotras، ellas. الفعل لا يتغيّر. | For women only: nosotras, vosotras, ellas. The verb stays the same.
+rule | في أمريكا اللاتينية يقولون ustedes son بدل vosotros sois. | In Latin America people say ustedes son instead of vosotros sois.
+- nosotros somos | نحن (نكون) | we are
+- vosotros sois | أنتم (تكونون) | you are (a group, Spain)
+- ellos son | هم (يكونون) | they are
+- ellas son | هنّ (يكنّ) | they are (women)
+- ustedes son | حضراتكم (تكونون) | you are (a group, formal)
+> Pablo y Marta son de España. | بابلو ومارتا من إسبانيا. | Pablo and Marta are from Spain.
+> Somos amigos. ¿Vosotros sois hermanos? | نحن أصدقاء. هل أنتم إخوة؟ | We're friends. Are you brothers?
+? Nosotros ___ de Amán. | somos / sois / son | nosotros: somos. | nosotros: somos.
+? Vosotros ___ españoles, ¿no? | sois / son / somos | vosotros: sois. | vosotros: sois.
+? Ellos ___ de Jordania. | son / somos / es | ellos: son. | ellos: son.
+? Pablo y yo ___ amigos. | somos / son / soy | بابلو وأنا = نحن: somos. | Pablo and I = we: somos.
+? Tú y Marta ___ de Madrid. | sois / somos / eres | أنت ومارتا = أنتما: sois. | You and Marta = you two: sois.
+? Sara y Rana ___ estudiantes. | son / es / soy | سارة ورنا = هما: son. | Sara and Rana = they: son.
+
+@lesson G2 | Masculino y femenino | المذكر والمؤنث | Masculine and feminine
+intro | كل اسم بالإسبانية مذكر أو مؤنث، مثل العربية. مع المذكر نضع el ومع المؤنث la. | Every Spanish noun is masculine or feminine, as in Arabic. Masculine nouns take el, feminine nouns take la.
+sum | غالبًا: -o مذكر و-a مؤنث. ومع باقي الكلمات نحفظ الاسم مع أداته: el país، la calle. | Usually -o is masculine and -a is feminine. For other words, learn the noun with its article: el país, la calle.
+# el libro, la casa | -o مذكر، -a مؤنث | -o and -a
+rule | الاسم الذي ينتهي بـ -o مذكر غالبًا: el libro. والذي ينتهي بـ -a مؤنث غالبًا: la casa. | Nouns in -o are usually masculine: el libro. Nouns in -a are usually feminine: la casa.
+rule | للناس نغيّر الحرف الأخير: el amigo، la amiga. | For people, change the last letter: el amigo, la amiga.
+rule | كلمات شاذة نحفظها: el día، el idioma، el problema، la mano. | A few exceptions to learn: el día, el idioma, el problema, la mano.
+- el libro | الكتاب | the book
+- la casa | البيت | the house
+- el amigo | الصديق | the friend (man)
+- la amiga | الصديقة | the friend (woman)
+- el día | اليوم | the day
+- la mano | اليد | the hand
+> La casa es grande y el gato es pequeño. | البيت كبير والقط صغير. | The house is big and the cat is small.
+> El idioma de México es el español. | لغة المكسيك هي الإسبانية. | The language of Mexico is Spanish.
+? ___ libro es de Omar. | El / La / Las | libro ينتهي بـ -o: el. | libro ends in -o: el.
+? ___ casa es muy bonita. | La / El / Los | casa تنتهي بـ -a: la. | casa ends in -a: la.
+? ___ día es muy bonito. | El / La / Las | día كلمة شاذة: el día. | día is an exception: el día.
+? Sara es ___ amiga de Lina. | la / el / los | سارة امرأة: la amiga. | Sara is a woman: la amiga.
+? ¿Cuál es ___ número de Pablo? | el / la / las | número ينتهي بـ -o: el. | número ends in -o: el.
+? El español es ___ idioma de México. | el / la / las | idioma كلمة شاذة: el idioma. | idioma is an exception: el idioma.
+# el país, la ciudad | نهايات أخرى | Other endings
+rule | مع -e أو حرف ساكن لا نعرف من الشكل. نحفظ الأداة: el nombre، la calle. | With -e or a consonant the shape doesn't tell you. Learn the article: el nombre, la calle.
+rule | الكلمات التي تنتهي بـ -ción و-dad مؤنثة دائمًا: la dirección، la ciudad. | Words in -ción and -dad are always feminine: la dirección, la ciudad.
+- el café | القهوة، المقهى | coffee, café
+- la noche | الليل | the night
+- la clase | الصف | the class
+- el hotel | الفندق | the hotel
+- la nacionalidad | الجنسية | nationality
+> La ciudad es grande, pero el hotel es pequeño. | المدينة كبيرة لكن الفندق صغير. | The city is big, but the hotel is small.
+> ¿Cuál es la dirección del hotel? | ما عنوان الفندق؟ | What's the hotel's address?
+? ___ ciudad es muy grande. | La / El / Los | نهاية -dad مؤنثة: la. | Words in -dad are feminine: la.
+? ___ dirección es calle Luna, cinco. | La / El / Los | نهاية -ción مؤنثة: la. | Words in -ción are feminine: la.
+? ___ país es muy bonito. | El / La / Las | نحفظها معًا: el país. | Learn them together: el país.
+? ___ nombre de la profesora es Carmen. | El / La / Las | نحفظها معًا: el nombre. | Learn them together: el nombre.
+? ¿Cuál es ___ nacionalidad de Karim? | la / el / los | نهاية -dad مؤنثة: la. | Words in -dad are feminine: la.
+? ___ clase de español es aquí. | La / El / Los | نحفظها معًا: la clase. | Learn them together: la clase.
+
+@lesson R1 | Lectura: La escuela de idiomas | نص للقراءة: مدرسة اللغات | Reading: The language school
+intro | كريم يسجّل في مدرسة لغات في مدريد. السكرتيرة تسأل عن معلوماته، ونحن نقرأ ونفهم. | Karim signs up at a language school in Madrid. The secretary asks for his details. We read and understand.
+sum | فهمنا الحوار، وصرنا نعطي معلوماتنا ونعدّ حتى عشرين. | We understood the dialogue, and we can give our details and count to twenty.
+# Karim en la escuela | كريم في المدرسة | Karim at the school
+rule | اقرأ سطرًا سطرًا. السكرتيرة تقول usted، فالفعل مثل «هو»: se llama، es، habla. | Read line by line. The secretary says usted, so the verb is like “he”: se llama, es, habla.
+- la escuela | المدرسة | school
+- pero | لكن | but
+- aquí en Madrid | هنا في مدريد | here in Madrid
+- un momento | لحظة | one moment
+> Secretaria: Buenos días. ¿Cómo se llama usted? | السكرتيرة: صباح الخير. ما اسم حضرتك؟ | Secretary: Good morning. What's your name?
+> Karim: Me llamo Karim Alami. Soy marroquí. | كريم: اسمي كريم العلمي. أنا مغربي. | Karim: My name is Karim Alami. I'm Moroccan.
+> Secretaria: ¿De qué ciudad es usted? | السكرتيرة: من أي مدينة حضرتك؟ | Secretary: What city are you from?
+> Karim: Soy de Fez, pero vivo aquí en Madrid. | كريم: أنا من فاس لكني أسكن هنا في مدريد. | Karim: I'm from Fez, but I live here in Madrid.
+> Secretaria: ¿Qué idiomas habla? | السكرتيرة: ما اللغات التي تتكلمها؟ | Secretary: What languages do you speak?
+> Karim: Hablo árabe, francés y un poco de español. | كريم: أتكلم العربية والفرنسية وقليلًا من الإسبانية. | Karim: I speak Arabic, French and a little Spanish.
+> Secretaria: Un momento… Es la clase número doce. | السكرتيرة: لحظة… هي الصف رقم اثني عشر. | Secretary: One moment… It's class number twelve.
+> Karim: ¿La doce? Muy bien, muchas gracias. | كريم: رقم اثني عشر؟ جيد جدًا، شكرًا جزيلًا. | Karim: Number twelve? Great, thank you very much.
+? El apellido de Karim es ___. | Alami / Madrid / Fez | قال: Me llamo Karim Alami. | He says: Me llamo Karim Alami.
+? Karim es ___. | marroquí / español / jordano | قال: Soy marroquí. | He says: Soy marroquí.
+? Karim es de ___. | Fez / Madrid / Amán | قال: Soy de Fez. | He says: Soy de Fez.
+? Karim vive en ___. | Madrid / Fez / México | قال: Vivo aquí en Madrid. | He says: Vivo aquí en Madrid.
+? Karim habla un poco de ___. | español / inglés / árabe | قال: un poco de español. | He says: un poco de español.
+? La clase de Karim es la número ___. | doce / dos / diez | السكرتيرة: la clase número doce. | The secretary: la clase número doce.
+# Los números de 0 a 20 | الأرقام من 0 إلى 20 | Numbers from 0 to 20
+rule | قبل اسم مذكر تصير uno كلمة un: un libro. وقبل المؤنث una: una casa. | Before a masculine noun uno becomes un: un libro. Before a feminine noun, una: una casa.
+rule | من 16 إلى 19 نقول dieci ثم الرقم: dieciséis = diez y seis. | From 16 to 19 say dieci + the number: dieciséis = diez y seis.
+rule | عن الرقم نسأل: ¿Cuál es tu número? | To ask for a number: ¿Cuál es tu número?
+- uno, cuatro, seis | 1، 4، 6 | 1, 4, 6
+- ocho, nueve | 8، 9 | 8, 9
+- once, trece, catorce | 11، 13، 14 | 11, 13, 14
+- dieciséis, diecisiete | 16، 17 | 16, 17
+- dieciocho, diecinueve | 18، 19 | 18, 19
+> Mi número es el nueve, once, catorce. | رقمي هو تسعة، أحد عشر، أربعة عشر. | My number is nine, eleven, fourteen.
+> En la clase somos dieciséis estudiantes. | نحن ستة عشر طالبًا في الصف. | There are sixteen of us students in the class.
+? Cinco y cinco son ___. | diez / doce / quince | 5 + 5 = 10: diez. | 5 + 5 = 10: diez.
+? Siete, ocho, ___, diez. | nueve / seis / once | بين 8 و10: nueve. | Between 8 and 10: nueve.
+? Trece, catorce, ___, dieciséis. | quince / cinco / veinte | بين 14 و16: quince. | Between 14 and 16: quince.
+? Dieciocho, ___, veinte. | diecinueve / diecisiete / once | بين 18 و20: diecinueve. | Between 18 and 20: diecinueve.
+? ¿___ es tu número de teléfono? | Cuál / Quién / Dónde | عن الرقم نسأل بـ Cuál. | For a number we ask with Cuál.
+? Karim es ___ estudiante de Marruecos. | un / uno / una | قبل اسم لرجل: un. | Before a noun for a man: un.
+
+@lesson Q1 | Repaso: unidad 2 | مراجعة الوحدة 2 | Review: unit 2
+intro | مراجعة البلاد والجنسيات والأرقام، والفعل ser، والمذكر والمؤنث. | Review of countries, nationalities, numbers, the verb ser, and masculine and feminine.
+sum | راجعنا الوحدة 2. التالي: العائلة والفعل tener. | Unit 2 reviewed. Next: the family and the verb tener.
+words
+# ¿Quién eres? | من أنت؟ | Who are you?
+rule | الفعل ser: soy، eres، es، somos، sois، son. | The verb ser: soy, eres, es, somos, sois, son.
+rule | الأصل: Soy de Jordania. الجنسية: Soy jordano، soy jordana. | Origin: Soy de Jordania. Nationality: Soy jordano, soy jordana.
+- Somos de Amán. | نحن من عمّان. | We're from Amman.
+- ¿Sois estudiantes? | هل أنتم طلاب؟ | Are you students?
+- Ella es mexicana. | هي مكسيكية. | She is Mexican.
+- ¿Cuál es tu dirección? | ما عنوانك؟ | What's your address?
+> Soy Nora, soy jordana y hablo tres idiomas. | أنا نورا، أردنية، وأتكلم ثلاث لغات. | I'm Nora, I'm Jordanian and I speak three languages.
+> Karim y Lina son amigos. Son de la clase doce. | كريم ولينا صديقان. هما من الصف 12. | Karim and Lina are friends. They're in class 12.
+? Marta y Pablo ___ españoles. | son / somos / es | مارتا وبابلو = هما: son. | Marta and Pablo = they: son.
+? Hola, ¿tú ___ el amigo de Sara? | eres / soy / es | tú: eres. | tú: eres.
+? Rana es de Palestina: es ___. | palestina / palestino / palestinos | رنا امرأة: palestina. | Rana is a woman: palestina.
+? Nosotros vivimos en Amán. ___ jordanos. | Somos / Son / Sois | nosotros: somos. | nosotros: somos.
+? ¿Cuál es ___ capital de México? | la / el / los | العاصمة مؤنثة: la capital. | The word is feminine: la capital.
+? Diez y dos son ___. | doce / dos / veinte | 10 + 2 = 12: doce. | 10 + 2 = 12: doce.
+? ¿Qué ___ hablas? – Árabe y español. | idiomas / países / números | العربية والإسبانية لغتان: idiomas. | Arabic and Spanish are languages: idiomas.
+? ___ hotel es muy bonito. | El / La / Las | نحفظها معًا: el hotel. | Learn them together: el hotel.

@@ -1,0 +1,206 @@
+@unit 74 | العدالة والقانون | Justice and the law
+
+@words W1 | في المحكمة | In court
+un magistrat | قاضٍ | magistrate, judge | Le magistrat ouvre la séance. | يفتتح القاضي الجلسة. | The magistrate opens the session. | 👨‍⚖️
+un plaidoyer | مرافعة دفاع | plea, defence speech | L'avocate prononce un plaidoyer émouvant. | تلقي المحامية مرافعة مؤثرة. | The lawyer gives a moving defence speech. | 🗣️
+un réquisitoire | مرافعة الادعاء | prosecution speech | Le procureur lit un réquisitoire sévère. | يقرأ المدعي العام مرافعة قاسية. | The prosecutor reads a harsh closing speech. | 📜
+une perquisition | تفتيش قضائي | police search | La police mène une perquisition. | تجري الشرطة تفتيشًا. | The police are carrying out a search. | 🔦
+la jurisprudence | الاجتهاد القضائي | case law | Cet arrêt fait évoluer la jurisprudence. | يطوّر هذا الحكم الاجتهاد القضائي. | This ruling changes the case law. | 📚
+un sursis | وقف تنفيذ | suspended sentence, reprieve | Il obtient un sursis de six mois. | يحصل على وقف تنفيذ لستة أشهر. | He gets a six-month suspended sentence. | ⏸️
+un verdict | حكم | verdict | On attend un verdict demain. | ننتظر حكمًا غدًا. | A verdict is expected tomorrow. | 🔨
+comparaître | يمثل أمام المحكمة | to appear in court | Il va comparaître devant le tribunal. | سيمثل أمام المحكمة. | He will appear before the court. | 🏛️
+inculper | يوجه تهمة | to charge | On n'a pas pu inculper le suspect. | لم يستطيعوا توجيه تهمة إلى المشتبه به. | They were unable to charge the suspect. | 📌
+relaxer | يخلي سبيل (متهم) | to discharge, to clear | Le tribunal décide de relaxer le prévenu. | تقرر المحكمة إخلاء سبيل المتهم. | The court decides to discharge the defendant. | 🕊️
+probatoire | متعلق بالاختبار | probationary | C'est une période probatoire d'un an. | هذه فترة اختبار لمدة سنة. | It's a one-year probationary period. | 🗓️
+clément | رحيم، متسامح | lenient | Le juge s'est montré clément. | كان القاضي رحيمًا. | The judge was lenient. | 🌤️
+* Il a été {relaxé} faute de preuves. | أُخلي سبيله لعدم كفاية الأدلة. | He was cleared for lack of evidence.
+* Trois hommes {comparaissent} aujourd'hui. | يمثل ثلاثة رجال اليوم أمام المحكمة. | Three men appear in court today.
+* Le {verdict} a surpris tout le monde. | فاجأ الحكم الجميع. | The verdict surprised everyone.
+* Un {magistrat} doit rester impartial. | يجب أن يبقى القاضي محايدًا. | A judge must stay impartial.
+* Son discours était un vrai {réquisitoire}. | كان خطابه لائحة اتهام حقيقية. | His speech was a real indictment.
+* La {perquisition} n'a rien donné. | لم يسفر التفتيش عن شيء. | The search turned up nothing.
+
+@lesson S1 | Plaider une cause | الدفاع عن قضية | Pleading a case
+intro | نتكلم كالمحامين: نستميل، نرد على التهمة، ونطلب حكمًا. | Speaking like a lawyer: winning people over, answering the charge, asking for a ruling.
+sum | Mettez-vous à sa place. / Rien ne prouve que… / Je vous demande de… en votre âme et conscience. | Mettez-vous à sa place. / Rien ne prouve que… / Je vous demande de… en votre âme et conscience.
+# Défendre | ندافع | Defending
+rule | Rien ne prouve que + subjonctif. Le doute doit profiter à l'accusé. | Rien ne prouve que + subjonctif. Le doute doit profiter à l'accusé.
+rule | نخفف: Il a certes commis une faute، mais il a des circonstances atténuantes. | Softening: Il a certes commis une faute, mais il a des circonstances atténuantes.
+- plaider coupable | يعترف بالذنب | to plead guilty
+- des circonstances atténuantes | ظروف مخففة | mitigating circumstances
+- le bénéfice du doute | الشك لصالح المتهم | the benefit of the doubt
+- avoir gain de cause | يكسب القضية | to win one's case
+- prendre la défense de | يدافع عن | to stand up for
+> Rien ne prouve qu'il ait été sur place. | لا شيء يثبت أنه كان في المكان. | Nothing proves he was there.
+> Accordons-lui le bénéfice du doute. | لنجعل الشك في صالحه. | Let's give him the benefit of the doubt.
+? Il a tout avoué : il plaide ___. | coupable / capable / culpabilité | العبارة: plaider coupable. | The phrase: plaider coupable.
+? Rien ne prouve qu'elle ___ menti. | ait / a / aura | rien ne prouve que + subjonctif. | rien ne prouve que + subjonctif.
+? Il avait faim : ce sont des circonstances ___. | atténuantes / attendues / exténuantes | ظروف مخففة. | Mitigating circumstances.
+? Après deux ans, elle a eu ___ de cause. | gain / grain / gant | العبارة: avoir gain de cause. | The phrase: avoir gain de cause.
+? Le ___ du doute revient à l'accusé. | bénéfice / bénévole / bénéficiaire | العبارة: le bénéfice du doute. | The phrase: le bénéfice du doute.
+? Il prend toujours la ___ des plus faibles. | défense / défensive / défaite | العبارة: prendre la défense de. | The phrase: prendre la défense de.
+# Emporter la conviction | نقنع | Winning people over
+rule | سؤال بلاغي: Qui d'entre vous n'a jamais commis d'erreur ? | A rhetorical question: Qui d'entre vous n'a jamais commis d'erreur ?
+rule | الخاتمة: Je vous demande de juger en votre âme et conscience. | The close: Je vous demande de juger en votre âme et conscience.
+- en votre âme et conscience | بضمير حي | in all conscience
+- faire jurisprudence | يصبح سابقة قضائية | to set a precedent
+- se faire l'avocat du diable | يلعب دور محامي الشيطان | to play devil's advocate
+- sans autre forme de procès | بلا مقدمات | without further ado
+> Permettez-moi de me faire l'avocat du diable. | اسمحوا لي أن ألعب دور محامي الشيطان. | Allow me to play devil's advocate.
+> On l'a renvoyé sans autre forme de procès. | طُرد بلا مقدمات. | He was dismissed without further ado.
+? Je me fais l'avocat du ___. | diable / juge / démon | العبارة ثابتة. | A fixed phrase.
+? Qui d'___ vous n'a jamais eu peur ? | entre / en / autre | qui d'entre vous = من منكم. | qui d'entre vous = which of you.
+? Jugez en votre ___ et conscience. | âme / cœur / esprit | العبارة: en votre âme et conscience. | The phrase: en votre âme et conscience.
+? Cette décision fera ___. | jurisprudence / juriste / justesse | العبارة: faire jurisprudence. | The phrase: faire jurisprudence.
+? On l'a condamné sans autre ___ de procès. | forme / façon / sorte | العبارة: sans autre forme de procès. | The phrase: sans autre forme de procès.
+? Mettez-vous ___ sa place. | à / en / dans | العبارة: se mettre à la place de. | The phrase: se mettre à la place de.
+
+@words W2 | الجريمة والعقاب | Crime and punishment
+un récidiviste | عائد إلى الجريمة | repeat offender | La loi est plus dure pour un récidiviste. | القانون أقسى على العائد إلى الجريمة. | The law is harsher on a repeat offender. | 🔁
+la réinsertion | إعادة الإدماج | rehabilitation | La réinsertion demande du temps. | تتطلب إعادة الإدماج وقتًا. | Rehabilitation takes time. | 🌱
+un alibi | حجة غياب | alibi | Il a un alibi solide. | لديه حجة غياب قوية. | He has a solid alibi. | 🕰️
+un non-lieu | حفظ الدعوى | dismissal of charges | L'enquête se termine par un non-lieu. | ينتهي التحقيق بحفظ الدعوى. | The inquiry ends with charges dropped. | 📁
+une amende salée | غرامة باهظة | hefty fine | Il a reçu une amende salée. | تلقى غرامة باهظة. | He got a hefty fine. | 💸
+le vandalisme | التخريب | vandalism | Il faut lutter contre le vandalisme. | يجب مكافحة التخريب. | Vandalism must be fought. | 🧨
+enfreindre | يخالف (قانونًا) | to break (a law) | Il ne voulait pas enfreindre la loi. | لم يكن يريد مخالفة القانون. | He didn't want to break the law. | 🚫
+extorquer | يبتز | to extort | On a tenté d'extorquer de l'argent au vieil homme. | حاولوا ابتزاز الرجل العجوز. | They tried to extort money from the old man. | 👛
+purger une peine | يقضي عقوبة | to serve a sentence | Il doit purger une peine de deux ans. | عليه أن يقضي عقوبة سنتين. | He has to serve a two-year sentence. | ⛓️
+gracier | يعفو عن | to pardon | Le président peut gracier un condamné. | يستطيع الرئيس أن يعفو عن محكوم. | The president can pardon a convict. | 🖋️
+dissuasif | رادع | deterrent | La peine n'est pas toujours un moyen dissuasif. | العقوبة ليست دائمًا وسيلة رادعة. | Punishment isn't always a deterrent. | 🛑
+expéditif | متسرع، بلا تدقيق | hasty, summary | Le procès fut expéditif. | كانت المحاكمة متسرعة. | The trial was hasty. | ⏩
+* Le condamné a été {gracié}. | عُفي عن المحكوم. | The convict was pardoned.
+* Il {purge} sa peine loin d'ici. | يقضي عقوبته بعيدًا من هنا. | He's serving his sentence far from here.
+* Vous avez {enfreint} le règlement. | لقد خالفتم النظام. | You have broken the rules.
+* Son {alibi} ne tient pas. | حجة غيابه لا تصمد. | His alibi doesn't hold up.
+* Cet homme n'est pas un {récidiviste}. | هذا الرجل ليس عائدًا إلى الجريمة. | This man isn't a repeat offender.
+* Une justice {expéditive} fait des erreurs. | العدالة المتسرعة تخطئ. | Hasty justice makes mistakes.
+
+@lesson G1 | Les tournures impersonnelles | الصيغ غير الشخصية | Impersonal phrases
+intro | il importe que، il est à noter que: القانون والعلم يتكلمان بلا «أنا». | il importe que, il est à noter que: law and science speak without an “I”.
+sum | il importe / convient / incombe. il est à noter que + indicatif. il se vend، il manque، il reste. | il importe / convient / incombe. il est à noter que + indicative. il se vend, il manque, il reste.
+# Juger sans dire « je » | نحكم من دون «أنا» | Judging without “I”
+rule | il importe / convient / sied que + subjonctif. il incombe à X de + مصدر. | il importe / convient / sied que + subjonctif. il incombe à X de + infinitive.
+rule | il est à noter / à craindre: il est à noter que + indicatif، il est à craindre que + subjonctif. | il est à noter que + indicative, il est à craindre que + subjonctif.
+rule | il va de soi que، il s'avère que، il ressort que + indicatif. | il va de soi que, il s'avère que, il ressort que + indicative.
+- il va de soi que | من البديهي أن | it goes without saying that
+- il s'avère que | يتبين أن | it turns out that
+- il incombe à… de | يقع على عاتق | it is up to… to
+- il est à craindre que | يُخشى أن | it is to be feared that
+> Il importe que chacun soit entendu. | من المهم أن يُسمع كل واحد. | It is important that everyone be heard.
+> Il incombe à l'État de protéger les témoins. | يقع على عاتق الدولة حماية الشهود. | It is for the State to protect witnesses.
+? Il importe que tu ___ la vérité. | dises / dis / diras | il importe que + subjonctif. | il importe que + subjonctif.
+? Il va de ___ que le vote est secret. | soi / soit / lui | العبارة: il va de soi. | The phrase: il va de soi.
+? Il est à noter que le prix ___ hier. | a changé / ait changé / change demain | il est à noter que + indicatif. | il est à noter que + indicative.
+? Il s'___ que le témoin mentait. | avère / avérer / avéré | يتبين: il s'avère. | It turns out: il s'avère.
+? Il incombe ___ juge de décider. | au / le / du | incomber à. | incomber à.
+? Il est à craindre qu'il ne ___ trop tard. | soit / est / sera | il est à craindre que + subjonctif. | il est à craindre que + subjonctif.
+# il avant le vrai sujet | il قبل الفاعل الحقيقي | il before the real subject
+rule | Il est arrivé trois lettres = وصلت ثلاث رسائل. الفعل والـ participe مفردان. | Il est arrivé trois lettres = three letters came. Verb and participle stay singular.
+rule | المبني للمجهول غير الشخصي: Il a été décidé que… Il est interdit de… | The impersonal passive: Il a été décidé que… Il est interdit de…
+rule | Il se vend mille journaux ici. Il manque deux pages. Il reste une question. | Il se vend mille journaux ici. Il manque deux pages. Il reste une question.
+- Il manque une pièce. | تنقص قطعة. | There's a piece missing.
+- Il se passe quelque chose. | يحدث شيء ما. | Something's going on.
+- Il a été décidé que | تقرر أن | it has been decided that
+- Il suffit d'un mot. | تكفي كلمة. | One word is enough.
+> Il est arrivé deux témoins de dernière minute. | وصل شاهدان في آخر لحظة. | Two last-minute witnesses have turned up.
+> Il a été décidé de reporter l'audience. | تقرر تأجيل الجلسة. | It was decided to postpone the hearing.
+? Il ___ des choses étranges dans cette maison. | se passe / se passent / passent | مع il: الفعل مفرد. | With il the verb is singular.
+? Il est ___ deux accidents ce matin. | arrivé / arrivés / arrivant | الـ participe لا يتغير. | The participle doesn't change.
+? Il ___ trois chaises dans la salle. | manque / manquent / manquant | مع il: مفرد. | With il: singular.
+? Il ___ été décidé d'attendre. | a / est / ont | مبني للمجهول: il a été décidé. | Passive: il a été décidé.
+? Il suffit ___ signer en bas. | de / à / que | il suffit de. | il suffit de.
+? Il ___ une seule question à régler. | reste / restent / rester | مع il: مفرد. | With il: singular.
+
+@lesson G2 | La langue administrative | لغة الإدارة | Official language
+intro | veuillez، ci-joint، à défaut، nonobstant: نفهم الرسائل التي تخيف الجميع. | veuillez, ci-joint, à défaut, nonobstant: making sense of the letters that scare everyone.
+sum | ladite، susmentionné، conformément à، à compter de، sous peine de. ونعيد كتابتها ببساطة. | ladite, susmentionné, conformément à, à compter de, sous peine de. And how to rewrite them plainly.
+# Comprendre | نفهم | Understanding
+rule | ledit / ladite / lesdits = المذكور. ci-après = فيما يلي. le soussigné = الموقّع أدناه. | ledit / ladite / lesdits = the aforesaid. ci-après = below. le soussigné = the undersigned.
+rule | à compter de = ابتداءً من. sous peine de = تحت طائلة. sous réserve de = بشرط. | à compter de = as from. sous peine de = on pain of. sous réserve de = subject to.
+rule | en vertu de، conformément à، nonobstant = رغم. | en vertu de = by virtue of, conformément à = in accordance with, nonobstant = notwithstanding.
+- je soussigné(e) | أنا الموقّع أدناه | I, the undersigned
+- à compter du 1er mai | ابتداءً من 1 أيار | as from 1 May
+- sous peine d'amende | تحت طائلة الغرامة | on pain of a fine
+- sous réserve de | بشرط | subject to
+- le cas échéant | عند الاقتضاء | where applicable
+> Je soussignée, Anne Roy, certifie l'exactitude de ces renseignements. | أنا الموقّعة أدناه آن روا أشهد بصحة هذه المعلومات. | I, the undersigned Anne Roy, certify that this information is accurate.
+> Stationnement interdit sous peine d'amende. | الوقوف ممنوع تحت طائلة الغرامة. | No parking, on pain of a fine.
+? Je ___, Marc Petit, déclare être présent. | soussigné / signé / signant | الموقّع أدناه: soussigné. | The undersigned: soussigné.
+? La loi s'applique à ___ du 1er janvier. | compter / compte / conter | ابتداءً من: à compter de. | As from: à compter de.
+? Entrée interdite sous ___ d'amende. | peine / réserve / prétexte | تحت طائلة: sous peine de. | On pain of: sous peine de.
+? L'offre est valable sous ___ de places disponibles. | réserve / peine / prétexte | بشرط: sous réserve de. | Subject to: sous réserve de.
+? « Ladite somme » signifie ___. | la somme déjà citée / une grosse somme / la somme perdue | المذكور سابقًا. | Already mentioned.
+? Joignez, le cas ___, une photo. | échéant / échouant / échangé | العبارة: le cas échéant. | The phrase: le cas échéant.
+# Traduire en français simple | نترجم إلى فرنسية بسيطة | Turning it into plain French
+rule | نسأل: من؟ يفعل ماذا؟ متى؟ وإلا ماذا؟ | Ask: who? does what? by when? or else what?
+rule | procéder au paiement = payer. effectuer une demande = demander. être dans l'obligation de = devoir. | procéder au paiement = payer. effectuer une demande = demander. être dans l'obligation de = devoir.
+- procéder à | يقوم بـ | to carry out
+- dans les meilleurs délais | في أقرب وقت | as soon as possible
+- être tenu de | ملزَم بأن | to be required to
+- à défaut de réponse | في حال عدم الرد | failing a reply
+> « Vous êtes tenu de procéder au règlement » = payez. | «أنتم ملزمون بالقيام بالتسديد» = ادفعوا. | “You are required to effect settlement” = pay up.
+> À défaut de réponse sous huit jours, le dossier sera clos. | في حال عدم الرد خلال ثمانية أيام يُغلق الملف. | Failing a reply within a week, the case will be closed.
+? « Procéder à l'ouverture » = ___. | ouvrir / fermer / attendre | فعل بسيط واحد. | One plain verb.
+? « Dans les meilleurs délais » = ___. | vite / plus tard / jamais | في أقرب وقت. | As soon as possible.
+? « Vous êtes tenu de répondre » = vous ___ répondre. | devez / pouvez / savez | être tenu de = واجب. | être tenu de = obligation.
+? « À défaut de paiement » = ___. | si vous ne payez pas / après le paiement / grâce au paiement | غياب الدفع. | If payment is missing.
+? « Nonobstant la pluie » = ___ la pluie. | malgré / avec / grâce à | nonobstant = رغم. | nonobstant = in spite of.
+? « Effectuer un déplacement » = se ___. | déplacer / placer / remplacer | فعل بسيط واحد. | One plain verb.
+
+@lesson R1 | Les douze chaises | الكراسي الاثنا عشر | The twelve chairs
+intro | محلّف يروي مداولة. واحد ضد أحد عشر، ولا أحد بطل. | A juror recounts the deliberation. One against eleven, and nobody's a hero.
+sum | قرأنا قصة مداولة، ورأينا كيف يغيّر سؤال صغير اتجاه جماعة. | We read about a jury room and saw how a small question can turn a group.
+# La délibération | المداولة | The deliberation
+rule | راوٍ من الداخل: on وnous لا يعنيان الشيء نفسه هنا. من يختبئ خلف on؟ | A narrator on the inside: on and nous aren't the same here. Who is hiding behind on?
+- un juré | محلّف | a juror
+- délibérer | يتداول | to deliberate
+- lever la main | يرفع يده | to raise one's hand
+- à l'unanimité | بالإجماع | unanimously
+> Onze mains se levèrent d'un coup. La mienne en faisait partie. | ارتفعت إحدى عشرة يدًا دفعة واحدة. وكانت يدي بينها. | Eleven hands went up at once. Mine was one of them.
+> La douzième resta sur la table, près d'un verre d'eau. | بقيت الثانية عشرة على الطاولة قرب كأس ماء. | The twelfth stayed on the table, next to a glass of water.
+> « Vous le croyez innocent ? » lui demanda-t-on, agacé. | سُئل بانزعاج: «أتظنه بريئًا؟» | “You think he's innocent?” he was asked, testily.
+> « Je n'en sais rien. Il pleuvait, ce soir-là ? » | «لا أدري. هل كانت تمطر تلك الليلة؟» | “I've no idea. Was it raining that night?”
+> On rouvrit le dossier. Il pleuvait. Le témoin parlait d'étoiles. | فتحنا الملف من جديد. كانت تمطر. والشاهد كان يتكلم عن نجوم. | The file was reopened. It had been raining. The witness had talked of stars.
+> Nous sommes sortis à l'aube. L'accusé n'a jamais su nos noms. | خرجنا عند الفجر. لم يعرف المتهم أسماءنا قط. | We came out at dawn. The accused never learned our names.
+> Moi, chaque fois qu'il pleut, je regarde ma main. | أما أنا فكلما أمطرت نظرت إلى يدي. | As for me, whenever it rains, I look at my hand.
+? Au début, le narrateur pense que l'accusé est ___. | coupable / innocent / malade | رفع يده مع الأحد عشر. | He raised his hand with the eleven.
+? Le douzième juré est sûr de l'innocence : ___. | non / oui / il le jure | Je n'en sais rien. | Je n'en sais rien.
+? Le témoin a parlé d'étoiles : c'est impossible car ___. | il pleuvait / il faisait jour / il dormait | الغيوم تخفي النجوم. | Clouds hide the stars.
+? L'accusé a probablement été ___. | acquitté / condamné / oublié | المضمر: الشاهد كاذب. | Implied: the witness was wrong.
+? Le narrateur regarde sa main parce qu'il ___. | se sent coupable / a froid / est blessé | كاد يحكم بلا تفكير. | He nearly convicted without thinking.
+? Ce qui a tout changé, c'est ___. | une question / une preuve neuve / un aveu | Il pleuvait, ce soir-là ? | Il pleuvait, ce soir-là ?
+# Le doute et la certitude | الشك واليقين | Doubt and certainty
+rule | en avoir le cœur net = يتأكد تمامًا. mettre sa main au feu = يقسم بثقة. | en avoir le cœur net = to be sure once and for all. mettre sa main au feu = to stake one's life on it.
+rule | قلب بعد الكلام المباشر: demanda-t-on، dit-elle، répondit-il. | Inversion after direct speech: demanda-t-on, dit-elle, répondit-il.
+- en avoir le cœur net | يتأكد تمامًا | to get to the bottom of it
+- mettre sa main au feu | يقسم على ذلك | to stake one's life on it
+- semer le doute | يزرع الشك | to sow doubt
+- en mon for intérieur | في قرارة نفسي | deep down
+> En mon for intérieur, je savais qu'il disait vrai. | في قرارة نفسي كنت أعرف أنه يقول الحقيقة. | Deep down, I knew he was telling the truth.
+> J'irai vérifier pour en avoir le cœur net. | سأذهب لأتحقق كي أتأكد تمامًا. | I'll go and check, to be sure once and for all.
+? Il est honnête, j'en mettrais ma main au ___. | feu / four / fer | العبارة: mettre sa main au feu. | The phrase: mettre sa main au feu.
+? Je veux en avoir le cœur ___. | net / propre / clair | العبارة: en avoir le cœur net. | The phrase: en avoir le cœur net.
+? Un seul mot a ___ le doute. | semé / sommé / semblé | العبارة: semer le doute. | The phrase: semer le doute.
+? « Vous mentez », ___ le juge. | répondit / répondit-il / répondre | الفاعل مذكور بعد الفعل. | The subject follows the verb.
+? En mon ___ intérieur, je doute encore. | for / fort / fond | العبارة: en mon for intérieur. | The phrase: en mon for intérieur.
+
+@lesson Q1 | Révision : unité 74 | مراجعة الوحدة 74 | Review: unit 74
+intro | مراجعة العدالة والصيغ غير الشخصية ولغة الإدارة. | Review of justice, impersonal phrases and official language.
+sum | راجعنا الوحدة 74. التالي: العلاقات الإنسانية، وصوت الشخصية داخل السرد. | Unit 74 reviewed. Next: human relationships, and a character's voice inside the story.
+words
+# Le mot juste devant le juge | الكلمة المناسبة أمام القاضي | The right word in court
+rule | il importe que + subjonctif. il est à noter que + indicatif. il + فعل مفرد دائمًا. | il importe que + subjonctif. il est à noter que + indicative. il + always a singular verb.
+- pris la main dans le sac | قُبض عليه متلبسًا | caught red-handed
+- faute avouée est à moitié pardonnée | الاعتراف بالخطأ نصف الغفران | a fault confessed is half forgiven
+- laver son linge sale en famille | يحل خلافاته في بيته | to wash one's dirty linen in private
+- faire la loi | يفرض سلطته | to lay down the law
+> Le voleur a été pris la main dans le sac. | قُبض على اللص متلبسًا. | The thief was caught red-handed.
+> Ici, ce sont les enfants qui font la loi ! | هنا الأطفال هم الذين يفرضون سلطتهم! | In this house, the children lay down the law!
+? Il ___ que le témoin s'est trompé. | s'avère / s'avèrent / avérer | يتبين: il s'avère que. | It turns out: il s'avère que.
+? On l'a pris la main dans le ___. | sac / sec / bac | العبارة ثابتة. | A fixed phrase.
+? Il importe qu'il ___ un avocat. | ait / a / aura | il importe que + subjonctif. | il importe que + subjonctif.
+? Il ___ beaucoup de livres dans cette boutique. | se vend / se vendent / vendent | مع il: مفرد. | With il: singular.
+? Il était au cinéma, il a un ticket : c'est son ___. | alibi / sursis / verdict | حجة الغياب: alibi. | Proof he was elsewhere: alibi.
+? « À compter de lundi » = ___ lundi. | à partir de / avant / sauf | ابتداءً من. | As from.
+? Faute avouée est à moitié ___. | pardonnée / pardonner / oublieuse | المثل ثابت. | A fixed proverb.
+? Le tribunal l'a déclaré innocent : il est ___. | relaxé / inculpé / enfreint | أُخلي سبيله: relaxer. | Cleared: relaxer.

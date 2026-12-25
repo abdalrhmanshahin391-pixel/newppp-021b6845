@@ -1,0 +1,204 @@
+@unit 21 | البيت والانتقال | Home and moving
+
+@words W1 | الانتقال والعمارة | Moving and the building
+un déménagement | انتقال إلى بيت آخر | house move | Un déménagement, c'est fatigant ! | الانتقال من بيت إلى بيت متعب! | Moving house is tiring! | 🚚
+un carton | صندوق كرتون | cardboard box | Ce carton est plein de livres. | هذا الصندوق مليء بالكتب. | This box is full of books. | 📦
+le loyer | الإيجار | rent | Le loyer est trop élevé. | الإيجار مرتفع جدًا. | The rent is too high. | 💶
+un locataire | مستأجر | tenant | Le nouveau locataire est étudiant. | المستأجر الجديد طالب. | The new tenant is a student. | 🧑
+un propriétaire | مالك البيت | landlord, owner | Le propriétaire habite au premier. | المالك يسكن في الطابق الأول. | The landlord lives on the first floor. | 🔑
+un immeuble | عمارة | block of flats | On construit un immeuble moderne. | يبنون عمارة حديثة. | They're building a modern block of flats. | 🏢
+un escalier | درج | staircase | Cet escalier est dangereux. | هذا الدرج خطر. | This staircase is dangerous. | 🪜
+un quartier | حي | neighbourhood | C'est un quartier tranquille. | هذا حي هادئ. | It's a quiet neighbourhood. | 🏘️
+la banlieue | الضاحية | suburbs | Ils habitent en banlieue. | يسكنون في الضاحية. | They live in the suburbs. | 🌇
+le bruit | الضجيج | noise | Le bruit de la rue me fatigue. | ضجيج الشارع يتعبني. | The street noise tires me. | 🔊
+s'installer | يستقر في مكان | to settle in | Mon cousin va s'installer à Zarqa. | سيستقر ابن عمي في الزرقاء. | My cousin is going to settle in Zarqa. | 🛋️
+spacieux | واسع | spacious | Le salon est spacieux. | الصالون واسع. | The living room is spacious. | 📐
+* Nous déménageons dans un {quartier} plus calme. | ننتقل إلى حي أهدأ. | We're moving to a quieter neighbourhood.
+* Il y a vingt {cartons} dans l'entrée ! | يوجد عشرون صندوقًا في المدخل! | There are twenty boxes in the hall!
+* Le {loyer} est de quatre cents euros par mois. | الإيجار أربعمئة يورو في الشهر. | The rent is four hundred euros a month.
+* L'{immeuble} n'a pas d'ascenseur. | العمارة بلا مصعد. | The building has no lift.
+* Le {propriétaire} nous a donné les clés. | أعطانا المالك المفاتيح. | The landlord gave us the keys.
+* On entend le {bruit} des voisins. | نسمع ضجيج الجيران. | You can hear the neighbours' noise.
+
+@lesson S1 | Visiter un appartement | زيارة شقة للإيجار | Viewing a flat
+intro | نزور شقة ونسأل عن الإيجار والمساحة والجيران، ثم نقرر. | We view a flat, ask about the rent, the size and the neighbours, then decide.
+sum | L'appartement est libre quand ? Les charges sont comprises ? Je vais réfléchir. | L'appartement est libre quand ? Les charges sont comprises ? Je vais réfléchir.
+# Les bonnes questions | الأسئلة المهمة | The right questions
+rule | نسأل عن الثمن: Le loyer est de combien ? Les charges sont comprises ? | Ask about the price: Le loyer est de combien ? Les charges sont comprises ?
+rule | المساحة بالمتر المربع: Il fait soixante mètres carrés. | The size in square metres: Il fait soixante mètres carrés.
+- les charges | الماء والخدمات | the service charges
+- Il fait combien de mètres ? | كم مترًا مساحتها؟ | How big is it?
+- soixante mètres carrés | ستون مترًا مربعًا | sixty square metres
+- Il est libre quand ? | متى تكون فارغة؟ | When is it available?
+- C'est bien situé. | موقعها جيد. | It's in a good location.
+> L'appartement fait cinquante mètres carrés et il est très lumineux. | الشقة خمسون مترًا مربعًا وهي مضيئة جدًا. | The flat is fifty square metres and very bright.
+> Est-ce que le chauffage est compris dans le loyer ? | هل التدفئة مشمولة في الإيجار؟ | Is the heating included in the rent?
+? Le loyer est ___ combien ? | de / en / par | السؤال عن السعر: de combien. | Asking the price: de combien.
+? Les charges sont ___ dans le loyer ? | comprises / compris / comprise | charges مؤنث جمع. | charges is feminine plural.
+? L'appartement ___ soixante mètres carrés. | fait / a / va | المساحة مع faire. | Size goes with faire.
+? Il est ___ quand ? – Le 1er mars. | libre / facile / absent | متى يصبح متاحًا: libre. | Available when: libre.
+? Le métro est à deux minutes : c'est bien ___ ! | situé / loué / meublé | الموقع: bien situé. | Location: bien situé.
+? Je voudrais ___ l'appartement samedi. | visiter / rencontrer / habiter | نزور مكانًا: visiter. | We view a place: visiter.
+# On le prend ? | نأخذها؟ | Shall we take it?
+rule | الإيجابيات والسلبيات: L'avantage، c'est… L'inconvénient، c'est… | Pros and cons: L'avantage, c'est… L'inconvénient, c'est…
+rule | نطلب وقتًا: Je vais réfléchir. Je vous rappelle demain. | Asking for time: Je vais réfléchir. Je vous rappelle demain.
+- un avantage | ميزة | an advantage
+- un inconvénient | عيب | a drawback
+- Je vais réfléchir. | سأفكر. | I'll think about it.
+- Ça me plaît. | يعجبني. | I like it.
+- On le prend ! | سنأخذها! | We'll take it!
+> L'avantage, c'est le balcon ; l'inconvénient, c'est le bruit. | الميزة هي الشرفة، والعيب هو الضجيج. | The advantage is the balcony; the drawback is the noise.
+> Cet appartement nous plaît beaucoup. | هذه الشقة تعجبنا كثيرًا. | We like this flat a lot.
+? L'___, c'est le prix : c'est trop cher ! | inconvénient / avantage / escalier | شيء سلبي: inconvénient. | Something negative: inconvénient.
+? Ce quartier me ___ beaucoup. | plaît / plais / aime | plaire à: il me plaît. | plaire à: il me plaît.
+? Je vais ___ et je vous rappelle. | réfléchir / réfléchis / réfléchi | بعد aller مصدر. | After aller, an infinitive.
+? Il y a un grand balcon, c'est un ___ ! | avantage / inconvénient / bruit | شيء إيجابي: avantage. | Something positive: avantage.
+? L'appartement est parfait : on ___ prend ! | le / lui / la | appartement مذكر: le. | appartement is masculine: le.
+? Je vous ___ demain matin. | rappelle / rappelles / rappeler | je rappelle. | je rappelle.
+
+@words W2 | الأثاث وترتيب البيت | Furniture and arranging the home
+un meuble | قطعة أثاث | piece of furniture | C'est un meuble ancien. | هذه قطعة أثاث قديمة. | It's an old piece of furniture. | 🪑
+un fauteuil | كرسي مريح | armchair | Ce fauteuil est confortable. | هذا الكرسي مريح. | This armchair is comfortable. | 🛋️
+un rideau | ستارة | curtain | Le rideau est trop court. | الستارة قصيرة جدًا. | The curtain is too short. | 🪟
+un mur | جدار | wall | On va peindre un mur en bleu. | سندهن جدارًا بالأزرق. | We're going to paint a wall blue. | 🧱
+le sol | الأرضية | floor | Le sol est froid en hiver. | الأرضية باردة في الشتاء. | The floor is cold in winter. | 🟫
+le plafond | السقف | ceiling | Le plafond est très haut. | السقف عالٍ جدًا. | The ceiling is very high. | ⬆️
+un tiroir | جارور، درج | drawer | Les couverts sont dans un tiroir. | أدوات الطعام في الجارور. | The cutlery is in a drawer. | 🗄️
+une machine à laver | غسالة | washing machine | On cherche une machine à laver. | نبحث عن غسالة. | We're looking for a washing machine. | 🧺
+porter | يحمل | to carry | Tu peux porter ce sac ? | هل يمكنك حمل هذا الكيس؟ | Can you carry this bag? | 🏋️
+accrocher | يعلّق | to hang up | Il faut accrocher ce miroir. | يجب تعليق هذه المرآة. | We have to hang this mirror. | 🖼️
+poser | يضع | to put down | Où est-ce que je peux poser la lampe ? | أين يمكنني أن أضع المصباح؟ | Where can I put the lamp? | 👇
+léger | خفيف | light | Ce carton est léger. | هذا الصندوق خفيف. | This box is light. | 🪶
+* J'ai {accroché} trois photos dans le couloir. | علّقت ثلاث صور في الممر. | I hung three photos in the hallway.
+* Le {fauteuil} est mieux près de la fenêtre. | الكرسي أفضل قرب النافذة. | The armchair is better near the window.
+* Attention, ce {meuble} est très lourd ! | انتبه، هذا الأثاث ثقيل جدًا! | Careful, this piece of furniture is very heavy!
+* {Posez} les cartons dans la cuisine. | ضعوا الصناديق في المطبخ. | Put the boxes in the kitchen.
+* Les {murs} de la chambre sont blancs. | جدران الغرفة بيضاء. | The bedroom walls are white.
+* La {machine} à laver ne marche plus. | الغسالة لم تعد تعمل. | The washing machine doesn't work any more.
+
+@lesson G1 | Le comparatif | المقارنة: أكبر من، أقل من | The comparative
+intro | نقارن بين شيئين: أغلى من، أقل ضجيجًا من، بنفس حجم. | We compare two things: more expensive than, less noisy than, as big as.
+sum | plus / moins / aussi + صفة + que. و bon ← meilleur، وbien ← mieux. | plus / moins / aussi + adjective + que. And bon → meilleur, bien → mieux.
+# plus grand que | أكبر من | Bigger than
+rule | plus… que = أكثر من. moins… que = أقل من. aussi… que = بنفس الدرجة. | plus… que = more than. moins… que = less than. aussi… que = as… as.
+rule | الصفة تتبع الاسم الأول: La maison est plus chère que l'appartement. | The adjective agrees with the first noun: La maison est plus chère que l'appartement.
+rule | بعد que نستعمل: moi، toi، lui، elle: Il est plus grand que moi. | After que use: moi, toi, lui, elle: Il est plus grand que moi.
+- plus grand que | أكبر من | bigger than
+- moins cher que | أرخص من | less expensive than
+- aussi calme que | هادئ مثل | as quiet as
+- plus jeune que toi | أصغر منك | younger than you
+> Notre nouvelle rue est plus calme que l'ancienne. | شارعنا الجديد أهدأ من القديم. | Our new street is quieter than the old one.
+> La cuisine est aussi grande que le salon. | المطبخ كبير مثل الصالون. | The kitchen is as big as the living room.
+? La ville est ___ bruyante que la campagne. | plus / moins / aussi | المدينة أكثر ضجيجًا. | The town is noisier.
+? Le salon est plus grand ___ la cuisine. | que / de / comme | المقارنة مع que. | Comparison uses que.
+? Le bus est ___ rapide que l'avion. | moins / plus / très | الحافلة أبطأ: moins. | The bus is slower: moins.
+? Mon cousin est plus jeune que ___. | moi / je / me | بعد que: moi. | After que: moi.
+? Ces chaises sont plus ___ que les autres. | légères / légers / légère | chaises مؤنث جمع. | chaises is feminine plural.
+? Lina a vingt ans, Nour a vingt ans : Lina est ___ âgée que Nour. | aussi / plus / moins | العمر نفسه: aussi. | The same age: aussi.
+# meilleur, mieux, plus de | أفضل، أحسن، أكثر | Better, more
+rule | bon ← meilleur (صفة): Ce café est meilleur. bien ← mieux (مع فعل): Je dors mieux. | bon → meilleur (adjective): Ce café est meilleur. bien → mieux (with a verb): Je dors mieux.
+rule | مع الاسم: plus de، moins de، autant de: Il y a plus de place ici. | With a noun: plus de, moins de, autant de: Il y a plus de place ici.
+- meilleur que | أفضل من | better than (adjective)
+- mieux que | أحسن من (مع فعل) | better than (with a verb)
+- plus de lumière | ضوء أكثر | more light
+- autant de pièces | عدد الغرف نفسه | as many rooms
+> Je dors mieux dans mon nouvel appartement. | أنام أفضل في شقتي الجديدة. | I sleep better in my new flat.
+> Il y a moins de voitures dans ce quartier. | السيارات أقل في هذا الحي. | There are fewer cars in this neighbourhood.
+? Cette pizza est ___ que l'autre. | meilleure / mieux / plus bonne | bon ← meilleur، ومؤنث. | bon → meilleur, feminine.
+? Tu cuisines ___ que moi ! | mieux / meilleur / plus bien | مع الفعل: mieux. | With a verb: mieux.
+? Il y a plus ___ place dans ce salon. | de / que / du | مع الاسم: plus de. | With a noun: plus de.
+? Nous avons ___ de chambres que vous : trois et trois. | autant / aussi / plus | العدد نفسه: autant de. | The same number: autant de.
+? Tes notes sont ___ que l'année dernière, bravo ! | meilleures / mieux / meilleurs | notes مؤنث جمع. | notes is feminine plural.
+? Avec mes lunettes, je vois ___. | mieux / meilleure / bon | مع الفعل: mieux. | With a verb: mieux.
+
+@lesson G2 | Le superlatif | الأكثر والأقل | The superlative
+intro | نقول «الأكبر، الأرخص، الأفضل»: نضيف le أو la أو les قبل plus أو moins. | We say “the biggest, the cheapest, the best” by adding le, la or les before plus or moins.
+sum | la plus grande pièce، le quartier le plus calme، le meilleur restaurant de la ville. | la plus grande pièce, le quartier le plus calme, le meilleur restaurant de la ville.
+# le plus, la moins | الأكثر، الأقل | The most, the least
+rule | le / la / les + plus أو moins + صفة: C'est la plus chère. | le / la / les + plus or moins + adjective: C'est la plus chère.
+rule | إذا كانت الصفة بعد الاسم نكرر الأداة: le quartier le plus calme. | If the adjective follows the noun, repeat the article: le quartier le plus calme.
+rule | «في» بعدها de: la plus belle ville du monde. | “In” is de here: la plus belle ville du monde.
+- le plus grand | الأكبر | the biggest
+- la moins chère | الأرخص | the least expensive
+- la rue la plus bruyante | أكثر شارع ضجيجًا | the noisiest street
+- du monde | في العالم | in the world
+> C'est l'immeuble le plus haut du quartier. | هذه أعلى عمارة في الحي. | It's the tallest building in the neighbourhood.
+> Ma chambre est la plus petite pièce de la maison. | غرفتي أصغر غرفة في البيت. | My bedroom is the smallest room in the house.
+? C'est ___ plus grande pièce de la maison. | la / le / les | pièce مؤنث: la plus grande. | pièce is feminine: la plus grande.
+? C'est le quartier ___ calme de la ville. | le plus / plus / la plus | الصفة بعد الاسم: نكرر le. | Adjective after the noun: repeat le.
+? L'Everest est la montagne la plus haute ___ monde. | du / dans le / de | في العالم: du monde. | In the world: du monde.
+? Quels sont les hôtels les ___ chers ? Je n'ai pas beaucoup d'argent ! | moins / plus / très | الأرخص: les moins chers. | The cheapest: les moins chers.
+? Emma est la plus ___ de la classe. | jeune / jeunes / jeunesse | مفرد: jeune. | Singular: jeune.
+? Ce sont les rues ___ de la ville. | les plus anciennes / la plus ancienne / plus anciennes | جمع مؤنث مع les. | Feminine plural with les.
+# le meilleur, le pire | الأفضل والأسوأ | The best, the worst
+rule | le meilleur، la meilleure، les meilleurs: الأفضل (صفة). le mieux: الأحسن (مع فعل). | le meilleur, la meilleure, les meilleurs: the best (adjective). le mieux: best (with a verb).
+rule | le pire، la pire = الأسوأ. | le pire, la pire = the worst.
+- le meilleur gâteau | أفضل كعكة | the best cake
+- ma meilleure amie | أعز صديقاتي | my best friend
+- le pire jour | أسوأ يوم | the worst day
+- Elle chante le mieux. | هي أحسن من يغني. | She sings best.
+> Le meilleur moment de la journée, c'est le soir. | أفضل لحظة في اليوم هي المساء. | The best moment of the day is the evening.
+> C'était le pire déménagement de ma vie ! | كان أسوأ انتقال في حياتي! | It was the worst move of my life!
+? C'est le ___ restaurant de la ville ! | meilleur / mieux / plus bon | صفة قبل اسم: meilleur. | An adjective before a noun: meilleur.
+? Nour est ma ___ amie. | meilleure / meilleur / mieux | مؤنث: meilleure. | Feminine: meilleure.
+? Qui parle ___ français ? – Rana ! | le mieux / le meilleur / la meilleure | مع الفعل parler: le mieux. | With the verb parler: le mieux.
+? Il a plu toute la semaine : ce sont les ___ vacances de ma vie ! | pires / meilleures / mieux | عطلة سيئة: les pires. | A bad holiday: les pires.
+? Ce sont les ___ gâteaux du quartier. | meilleurs / meilleures / mieux | gâteaux مذكر جمع. | gâteaux is masculine plural.
+? La ___ solution, c'est de demander au propriétaire. | meilleure / mieux / meilleur | solution مؤنث. | solution is feminine.
+
+@lesson R1 | La lettre de Marseille (3) : L'ancienne adresse | رسالة مرسيليا (3): العنوان القديم | The letter from Marseille (3)
+intro | كتبت لينا وجدتها رسالة إلى العنوان المكتوب على الظرف. هل ستجيب مادلين؟ | Lina and her grandmother wrote to the address on the envelope. Will Madeleine answer?
+sum | عادت الرسالة: مادلين لم تعد تسكن هناك. لكن الظرف فيه كلمة جديدة: «المكتبة». | The letter came back: Madeleine no longer lives there. But there is a new clue on the envelope.
+# L'ancienne adresse | العنوان القديم | The old address
+rule | اقرأ وابحث عن كل مقارنة: plus، moins، aussi، le plus. | Read and find every comparison: plus, moins, aussi, le plus.
+- le port | الميناء | the harbour
+- le facteur | ساعي البريد | the postman
+- inconnu | غير معروف | unknown
+- barré | مشطوب | crossed out
+> Nous avons écrit à l'adresse de 1974 : 12, rue des Pêcheurs. | كتبنا إلى عنوان 1974: 12 شارع الصيادين. | We wrote to the 1974 address: 12, rue des Pêcheurs.
+> Sur Internet, la rue est plus étroite que sur la vieille photo. | على الإنترنت يبدو الشارع أضيق مما هو في الصورة القديمة. | On the Internet the street is narrower than in the old photo.
+> « C'était la rue la plus gaie du port », dit ma grand-mère. | تقول جدتي: «كان أكثر شوارع الميناء مرحًا». | “It was the liveliest street in the harbour,” says my grandmother.
+> Trois semaines après, le facteur nous a rendu notre lettre. | بعد ثلاثة أسابيع أعاد لنا ساعي البريد رسالتنا. | Three weeks later the postman gave us our letter back.
+> L'adresse était barrée. À côté : « N'habite plus ici. » | كان العنوان مشطوبًا، وبجانبه: «لم تعد تسكن هنا». | The address was crossed out. Next to it: “No longer lives here.”
+> Et plus bas, en tout petit : « Demandez à la librairie du port. » | وتحته بخط صغير جدًا: «اسألوا مكتبة الميناء». | And below, in tiny writing: “Ask at the harbour bookshop.”
+? Madeleine habitait rue des ___. | Pêcheurs / Fleurs / Écoles | 12, rue des Pêcheurs. | 12, rue des Pêcheurs.
+? Sur Internet, la rue semble plus ___. | étroite / large / longue | plus étroite que sur la vieille photo. | plus étroite que sur la vieille photo.
+? La lettre est revenue après trois ___. | semaines / jours / mois | Trois semaines après. | Trois semaines après.
+? L'adresse était ___. | barrée / belle / absente | L'adresse était barrée. | L'adresse était barrée.
+? Madeleine ___ rue des Pêcheurs. | n'habite plus / habite encore / habitera | « N'habite plus ici. » | « N'habite plus ici. »
+? Il faut demander à la ___ du port. | librairie / boulangerie / mairie | Demandez à la librairie du port. | Demandez à la librairie du port.
+# Avant et aujourd'hui | قبل واليوم | Then and now
+rule | rendre = يعيد شيئًا، revenir = يعود: La lettre est revenue. | rendre = to give back, revenir = to come back: La lettre est revenue.
+rule | للمقارنة بين زمنين: Avant، c'était plus… Maintenant، c'est moins… | Comparing two times: Avant, c'était plus… Maintenant, c'est moins…
+- étroit | ضيق | narrow
+- plus bas | أسفل، تحت | lower down
+- en tout petit | بخط صغير جدًا | in tiny writing
+- ne… plus | لم يعد | no longer
+> Avant, ce quartier était moins cher que maintenant. | قبلُ كان هذا الحي أرخص من الآن. | This neighbourhood used to be cheaper than it is now.
+> Il m'a rendu mon livre hier. | أعاد لي كتابي أمس. | He gave me my book back yesterday.
+? Tu peux me ___ ma clé ? | rendre / revenir / rentrer | يعيد شيئًا: rendre. | To give something back: rendre.
+? Elle n'habite ___ ici : elle a déménagé. | plus / jamais / rien | لم تعد: ne … plus. | No longer: ne … plus.
+? Maintenant, la rue est ___ calme qu'avant : il y a trop de voitures. | moins / plus / aussi | سيارات كثيرة: أقل هدوءًا. | Too many cars: less quiet.
+? Avant, ___ plus joli. | c'était / c'est / ce sera | الماضي: c'était. | The past: c'était.
+? Cette porte est trop ___ pour le canapé ! | étroite / large / légère | الكنبة لا تدخل: ضيقة. | The sofa won't fit: too narrow.
+
+@lesson Q1 | Révision : unité 21 | مراجعة الوحدة 21 | Review: unit 21
+intro | مراجعة السكن والأثاث والمقارنة. | Review of housing, furniture and comparing.
+sum | راجعنا الوحدة 21. التالي: الصحة والرياضة والنصائح المهذبة. | Unit 21 reviewed. Next: health, sport and polite advice.
+words
+# Comparer deux logements | نقارن بين مسكنين | Comparing two homes
+rule | صفة: plus… que. اسم: plus de… que. bon ← meilleur، bien ← mieux. الأفضل: le meilleur. | Adjective: plus… que. Noun: plus de… que. bon → meilleur, bien → mieux. The best: le meilleur.
+- C'est moins loin. | أقرب. | It's not as far.
+- C'est le plus beau. | هو الأجمل. | It's the most beautiful.
+- On est mieux ici. | نحن مرتاحون أكثر هنا. | We're better off here.
+- Il y a autant de bruit. | الضجيج نفسه. | There's just as much noise.
+> Le deuxième appartement est moins grand, mais il est mieux situé. | الشقة الثانية أصغر لكن موقعها أفضل. | The second flat is smaller but better located.
+> C'est la rue la plus tranquille que je connais. | هذا أهدأ شارع أعرفه. | It's the quietest street I know.
+? Notre salon est ___ grand que le vôtre : vingt mètres carrés tous les deux. | aussi / plus / moins | المساحة نفسها: aussi. | The same size: aussi.
+? C'est la ___ pièce de la maison, j'adore y lire. | meilleure / mieux / pire | أحب القراءة فيها: الأفضل. | I love reading there: the best.
+? Ce fauteuil est plus confortable ___ le canapé. | que / de / comme | المقارنة مع que. | Comparison uses que.
+? On vit ___ à la campagne : il y a moins de bruit. | mieux / meilleur / bon | مع الفعل vivre: mieux. | With the verb vivre: mieux.
+? Il y a moins ___ meubles dans cette chambre. | de / des / que | مع الاسم: moins de. | With a noun: moins de.
+? C'est l'escalier ___ dangereux de l'immeuble. | le plus / plus / la plus | الصفة بعد الاسم: le plus. | Adjective after the noun: le plus.
+? Le ___ demande six cents euros par mois. | propriétaire / locataire / facteur | صاحب البيت يطلب الإيجار. | The landlord asks for the rent.
+? Ce carton est ___, je peux le porter seul. | léger / lourd / haut | أحمله وحدي: خفيف. | I can carry it alone: light.

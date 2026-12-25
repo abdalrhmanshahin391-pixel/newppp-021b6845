@@ -1,6 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
-import { isPaidPlan, maxSteps, type EmithPack, type EmithTopUpAccess } from "@/lib/emith-packs";
+import { maxSteps, type EmithPack, type EmithTopUpAccess } from "@/lib/emith-packs";
 
 // Emith top-ups on the server: what is sold (read with the server's key, the table is server only)
 // and whether the signed-in learner may buy one (a paid plan, or an admin).
@@ -47,17 +47,6 @@ export const listEmithPacks = createServerFn({ method: "GET" }).handler(
 export const myEmithTopUp = createServerFn({ method: "GET" })
   .middleware([requireSupabaseAuth])
   .handler(async ({ context }): Promise<EmithTopUpAccess> => {
-    const supabase = (context as any).supabase as any;
-    const { data: status } = await supabase.rpc("groq_request_status");
-    const bought = Math.max(0, Number(status?.bought ?? 0) || 0);
-    if (status?.unlimited) return { canBuy: true, bought };
-    // The plan the learner has really paid for (quota_plan_slug: a free plan when it is not paid).
-    const slug = typeof status?.plan === "string" ? status.plan : "";
-    if (!slug) return { canBuy: false, bought };
-    const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
-    const { data: plan } = await (supabaseAdmin.from as any)("plans")
-      .select("price_cents,yearly_cents,once_cents")
-      .eq("slug", slug)
-      .maybeSingle();
-    return { canBuy: isPaidPlan(plan), bought };
+    const { emithTopUpAccess } = await import("@/lib/emith-top-up.server");
+    return emithTopUpAccess((context as any).supabase);
   });

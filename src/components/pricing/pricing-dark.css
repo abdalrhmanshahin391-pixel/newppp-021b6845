@@ -283,6 +283,24 @@
 .pr-dark .et-bars i[data-on="true"] {
   background: linear-gradient(180deg, #4a85f6, var(--pr-blue-deep));
 }
+/* The page's switches have an edge and a fill; the list of packs has neither. */
+.pr-dark .et-packs[role="radiogroup"] {
+  border: 0;
+  background: none;
+}
+.pr-dark .et-pack {
+  background: rgb(255 255 255 / 0.05);
+}
+.pr-dark .et-pack:hover {
+  background: rgb(255 255 255 / 0.08);
+}
+.pr-dark .et-pack:has(input:checked) {
+  background: rgb(43 109 240 / 0.14);
+}
+.pr-dark .et-pack-save {
+  background: rgb(43 109 240 / 0.18);
+  color: var(--pr-blue-text);
+}
 .pr-dark .et-buy {
   background: #fff;
   color: var(--pr-bg);

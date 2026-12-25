@@ -264,10 +264,16 @@ function distance(a: string, b: string): number {
   return row[b.length];
 }
 
+/** "schoen" and "schon", "fuer" and "fur": the same letters but for an umlaut. */
+const withoutUmlauts = (word: string) => word.replace(/(?<![aeiouq])([aou])e/g, "$1");
+const umlautLost = (a: string, b: string) => a !== b && withoutUmlauts(a) === withoutUmlauts(b);
+
 /** Whether a heard token counts as the expected one. */
 export function sameWord(expected: string, heard: string, lang: RepeatLang = "en"): boolean {
   if (expected === heard) return true;
   if (ALIKE[lang].get(expected)?.has(heard)) return true;
+  // "schon" is another word than "schön", and the umlaut is what the learner is practising.
+  if (lang === "de" && umlautLost(expected, heard)) return false;
   // Plural / ending slips ("game" for "games"; German "-e", "-n", "-en") on longer words.
   const endings = lang === "de" ? ["e", "n", "en", "s"] : ["s"];
   if (

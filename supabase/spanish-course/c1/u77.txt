@@ -1,0 +1,217 @@
+@unit 77 | الشباب والمجتمع | Young people and society
+
+@words W1 | الأجيال | Generations
+la brecha generacional | الفجوة بين الأجيال | generation gap | La brecha generacional se nota hasta en los saludos. | الفجوة بين الأجيال تظهر حتى في التحيات. | The generation gap shows even in greetings. | 🌉
+el relevo generacional | تعاقب الأجيال | generational handover | En el campo falta relevo generacional. | يفتقر الريف إلى جيل يخلف الجيل السابق. | Farming lacks a new generation to take over. | 🤝
+la mayoría de edad | سن الرشد | coming of age, legal adulthood | Celebró su mayoría de edad con toda la familia. | احتفل ببلوغه سن الرشد مع العائلة كلها. | He celebrated his coming of age with the whole family. | 🎂
+el veinteañero | شاب في العشرينيات | person in their twenties | Un veinteañero medio no puede comprar casa. | لا يستطيع شاب عادي في العشرينيات شراء بيت. | An average twenty-something can't buy a home. | 🧑
+la rebeldía | التمرّد | rebelliousness | La rebeldía también es una forma de preguntar. | التمرّد أيضًا طريقة للسؤال. | Rebelliousness is also a way of asking questions. | 🔥
+el desencanto | خيبة الأمل | disillusionment | Entre los jóvenes crece el desencanto. | تزداد خيبة الأمل بين الشباب. | Disillusionment is growing among the young. | 🥀
+el conformismo | الاستسلام للواقع | conformism | Confunde la paciencia con el conformismo. | يخلط بين الصبر والاستسلام للواقع. | He confuses patience with conformism. | 🐑
+emanciparse | يستقل عن أهله | to leave home, become independent | Sueña con emanciparse antes de los treinta. | يحلم بأن يستقل عن أهله قبل الثلاثين. | She dreams of leaving home before thirty. | 🗝️
+sentar la cabeza | يعقل ويستقر | to settle down | Ya es hora de sentar la cabeza. | حان الوقت لأن تعقل وتستقر. | It's time to settle down. | 🪑
+desentenderse | يتنصّل، لا يبالي | to wash one's hands of | No es posible desentenderse de este problema. | لا يمكن التنصّل من هذه المشكلة. | We can't wash our hands of this problem. | 🙅
+precoz | مبكّر النضج | precocious, early | Fue una niña precoz: leía a los tres años. | كانت طفلة مبكّرة النضج تقرأ في الثالثة. | She was a precocious child: she read at three. | 🌟
+desfasado | خارج عن زمانه | out of touch, outdated | Mis hijos dicen que estoy desfasado. | يقول أولادي إنني خارج عن الزمان. | My children say I'm out of touch. | 📟
+* Se {emancipó} a los diecinueve años. | استقل عن أهله في التاسعة عشرة. | She left home at nineteen.
+* Nadie se {desentiende} de su propia familia. | لا أحد يتنصّل من عائلته. | Nobody washes their hands of their own family.
+* Los {veinteañeros} de hoy cambian mucho de trabajo. | شباب العشرينيات اليوم يغيّرون عملهم كثيرًا. | Today's twenty-somethings change jobs a lot.
+* Por fin mi primo {sentó la cabeza}. | أخيرًا عقل ابن عمي واستقر. | My cousin finally settled down.
+* Esa ley está completamente {desfasada}. | ذلك القانون تجاوزه الزمن تمامًا. | That law is completely outdated.
+* A los quince, la {rebeldía} es casi obligatoria. | في الخامسة عشرة يكاد التمرّد يكون إلزاميًا. | At fifteen, rebelliousness is almost compulsory.
+
+@lesson S1 | Hablar como la gente | نتكلم كما يتكلم الناس | Talking the way people do
+intro | من يعرف القواعد كلها قد يبدو ككتاب. نتعلّم ردود الفعل اليومية في إسبانيا، ومتى لا تصلح. | You can know all the grammar and still sound like a book. We learn everyday reactions in Spain, and when not to use them.
+sum | الدهشة: ¡No me digas! التعاطف: ¡Qué faena! الموافقة: ¡Ya te digo! ومع المدير لغة أخرى. | Surprise: ¡No me digas! Sympathy: ¡Qué faena! Agreement: ¡Ya te digo! With the boss, another register.
+# Reaccionar al momento | ردود الفعل السريعة | Reacting on the spot
+rule | خبر مدهش: ¡No me digas! أو ¡Qué fuerte! وخبر مزعج: ¡Qué faena! | Surprising news: ¡No me digas! or ¡Qué fuerte! Annoying news: ¡Qué faena!
+rule | لا نصدّق: ¡Anda ya! أو ¡Venga ya! ونوافق بقوة: ¡Ya te digo! | Disbelief: ¡Anda ya! or ¡Venga ya! Strong agreement: ¡Ya te digo!
+rule | جواب ¿Qué tal? بلا حماس: Tirando. أو Ahí vamos. | An unenthusiastic answer to ¿Qué tal?: Tirando. or Ahí vamos.
+- ¡No me digas! | معقول؟! | You don't say!
+- ¡Qué faena! | يا للإزعاج! | What a nuisance!
+- ¡Anda ya! | لا أصدّق، كفى مزاحًا! | Come off it!
+- ¡Ya te digo! | وكيف لا! | You bet!
+- Tirando. | ماشي الحال. | Getting by.
+- Me da igual. | لا فرق عندي. | I don't mind either way.
+> – Me han robado la bici. – ¡Qué faena! | – سُرقت دراجتي. – يا للإزعاج! | – My bike's been stolen. – What a pain!
+> – ¡Qué calor hace! – ¡Ya te digo! | – يا له من حر! – وكيف لا! | – It's so hot! – You can say that again!
+? – Me caso el sábado. – ¡No me ___! ¡Enhorabuena! | digas / dices / dijiste | الدهشة: ¡No me digas! | Surprise: ¡No me digas!
+? – He perdido el último tren. – ¡Qué ___! | faena / suerte / gracia | خبر مزعج: ¡Qué faena! | Bad news: ¡Qué faena!
+? – ¿Qué tal todo? – ___, como siempre. | Tirando / Tirado / Tirar | جواب متواضع: Tirando. | A modest answer: Tirando.
+? – He visto un camello en el metro. – ¡Anda ___! No me lo creo. | ya / ahora / hoy | لا نصدّق: ¡Anda ya! | Disbelief: ¡Anda ya!
+? – Este examen era dificilísimo. – ¡Ya te ___! He dejado la mitad. | digo / digas / diga | موافقة قوية: ¡Ya te digo! | Strong agreement: ¡Ya te digo!
+? – ¿Té o café? – Me da ___, lo que tengas. | igual / mismo / tanto | العبارة: me da igual. | The phrase: me da igual.
+# Cambiar de registro | نغيّر مستوى اللغة | Switching register
+rule | الكلمة نفسها لا تصلح لكل مقام: currar مع الأصدقاء، trabajar مع المدير. | The same word doesn't suit every setting: currar with friends, trabajar with the boss.
+rule | الاختصارات عامية: el profe، la tele، la peli، el finde. | Clipped words are informal: el profe, la tele, la peli, el finde.
+rule | لغة الشباب تشيخ بسرعة: ما كان عصريًا قبل عشرين عامًا قد يُضحك اليوم. | Young people's slang ages fast: what was cool twenty years ago may sound comical today.
+- el finde | عطلة نهاية الأسبوع (عامية) | the weekend (informal)
+- la peli | الفيلم (عامية) | film (informal)
+- un montón de | كومة من، كثير من | loads of
+- estar hecho polvo | منهك تمامًا | to be worn out
+- pasar de algo | لا يهتم بشيء | not to be bothered about
+> Estoy hecho polvo, este finde no me muevo del sofá. | أنا منهك، لن أتحرك من الأريكة في هذه العطلة. | I'm shattered, I'm not leaving the sofa this weekend.
+> Paso de discutir por una tontería. | لا أريد أن أتجادل من أجل تفاهة. | I can't be bothered arguing over nothing.
+? En una carta al rector no se escribe «el ___». | finde / fin de semana / sábado | اختصار عامي: el finde. | A clipped, informal word: el finde.
+? He corrido diez kilómetros: estoy hecho ___. | polvo / barro / arena | منهك: estar hecho polvo. | Worn out: estar hecho polvo.
+? No me interesan los cotilleos, paso ___ ellos. | de / a / con | لا يهتم بـ: pasar de. | Not to be bothered about: pasar de.
+? Había un ___ de gente en la cola. | montón / monto / monte | كثير جدًا: un montón de. | Loads of: un montón de.
+? En una entrevista formal, lo adecuado es decir: «___». | He trabajado allí dos años / He currado allí dos años / Curré un montón allí | مقام رسمي: trabajar. | A formal setting: trabajar.
+? «¿Vemos una ___ esta noche?», le escribe a su amiga. | peli / pelis / pelo | مع صديقة: una peli. | To a friend: una peli.
+
+@words W2 | لغة الشارع في إسبانيا | Street talk in Spain
+molar | يعجب، يكون رائعًا (عامية) | to be cool (informal) | A mi hermana le empieza a molar el flamenco. | بدأت أختي تُعجب بالفلامنكو. | My sister is starting to think flamenco is cool. | 😎
+currar | يعمل، يكدح (عامية) | to work (informal) | Mañana me toca currar todo el día. | غدًا عليّ أن أعمل طوال اليوم. | I've got to work all day tomorrow. | 🛠️
+flipar | يندهش بشدة (عامية) | to be amazed (informal) | Vas a flipar con las vistas. | ستندهش من المنظر. | The views will blow you away. | 🤯
+cutre | رديء المظهر (عامية) | shabby, tacky (informal) | El hotel era cutre, pero barato. | كان الفندق رديئًا لكنه رخيص. | The hotel was shabby but cheap. | 🏚️
+majo | لطيف، محبَّب | nice, likeable | El portero es muy majo. | البوّاب لطيف جدًا. | The caretaker is really nice. | 🙂
+el friki | المهووس بهواية (عامية) | geek (informal) | Soy un friki de los mapas antiguos. | أنا مهووس بالخرائط القديمة. | I'm a geek about old maps. | 🗺️
+el marrón | المهمة المزعجة (عامية) | rotten job, mess (informal) | Me ha caído un marrón en el trabajo. | وقعت عليّ مهمة مزعجة في العمل. | I've been landed with a rotten job at work. | 📦
+el enchufado | من نال مكانه بالواسطة (عامية) | person who got in by connections (informal) | Todos sabían que era el enchufado del jefe. | كان الجميع يعرف أنه دخل بواسطة المدير. | Everyone knew he'd got in through the boss. | 🔌
+el postureo | التصنّع أمام الناس (عامية) | posing, showing off (informal) | No lee: lleva el libro por postureo. | لا يقرأ، يحمل الكتاب تصنّعًا. | He doesn't read: he carries the book for show. | 🤳
+la pasta gansa | مال وفير (عامية) | big money (informal) | Se gastó una pasta gansa en la moto. | أنفق مالًا وفيرًا على الدراجة النارية. | He spent a fortune on the motorbike. | 💸
+estar al loro | يكون منتبهًا (عامية) | to be on the ball (informal) | Hay que estar al loro para conseguir entradas. | يجب أن تكون منتبهًا لتحصل على تذاكر. | You have to be on the ball to get tickets. | 🦜
+petarlo | يحقق نجاحًا ساحقًا (عامية) | to be a huge hit (informal) | Este grupo va a petarlo en verano. | ستحقق هذه الفرقة نجاحًا ساحقًا في الصيف. | This band is going to be huge this summer. | 🎸
+* ¡Cómo {mola} tu chaqueta nueva! | كم هي رائعة سترتك الجديدة! | Your new jacket is so cool!
+* Lleva {currando} desde las seis de la mañana. | يعمل منذ السادسة صباحًا. | He's been working since six in the morning.
+* {Flipé} cuando vi el precio. | صُدمت حين رأيت السعر. | I was stunned when I saw the price.
+* Tus vecinos son muy {majos}. | جيرانك لطفاء جدًا. | Your neighbours are really nice.
+* Su canción lo está {petando} en la radio. | تحقق أغنيتها نجاحًا ساحقًا في الإذاعة. | Her song is a massive hit on the radio.
+* Siempre me toca a mí el {marrón}. | دائمًا تقع عليّ المهمة المزعجة. | I always get landed with the rotten job.
+
+@lesson G1 | El español coloquial | الإسبانية العامية | Colloquial Spanish
+intro | كلمات صغيرة مثل es que وo sea وvaya لا تضيف معلومة، لكنها تحمل العلاقة بين المتكلمين. | Little words like es que, o sea and vaya add no information, but they carry the relationship between speakers.
+sum | es que للعذر، o sea للتوضيح، vaya وmenudo للتعجب: ¡Menudo lío! | es que to give an excuse, o sea to clarify, vaya and menudo to exclaim: ¡Menudo lío!
+# Es que, o sea, pues | es que وo sea وpues | Es que, o sea, pues
+rule | العذر: es que + indicativo: Es que no me sonó el despertador. | An excuse: es que + indicative: Es que no me sonó el despertador.
+rule | نشرح كلامنا أو نستنتج: O sea, que no vienes. | To rephrase or draw a conclusion: O sea, que no vienes.
+rule | لكسب الوقت أو لبدء الجواب: Pues, mira, no sé qué decirte. | To play for time or start an answer: Pues, mira, no sé qué decirte.
+- es que… | السبب أن…، أصل الحكاية أن… | the thing is…
+- o sea | أي، يعني | I mean, that is
+- pues | حسنًا، إذن | well, then
+- ¿a que sí? | أليس كذلك؟ | right?
+- y punto | وانتهى الكلام | end of story
+> – ¿Por qué no viniste? – Es que tenía al niño con fiebre. | – لماذا لم تأتِ؟ – كان الطفل مصابًا بالحمّى. | – Why didn't you come? – The thing is, my son had a fever.
+> Cierra a las dos, o sea, que hay que darse prisa. | يغلق في الثانية، يعني يجب أن نسرع. | It closes at two, so we'd better hurry.
+? – ¿Por qué llegas tarde? – Es que ___ un atasco enorme. | había / hubiera / haya | es que + indicativo. | es que + indicative.
+? No queda pan ni leche; o ___, que hay que ir a comprar. | sea / es / fuera | العبارة الثابتة: o sea. | The fixed phrase: o sea.
+? He dicho que no se sale, y ___. | punto / coma / raya | ينهي النقاش: y punto. | It ends the discussion: y punto.
+? Está buenísimo, ¿a ___ sí? | que / lo / cual | نطلب الموافقة: ¿a que sí? | Asking for agreement: ¿a que sí?
+? Quien empieza con «es que» suele dar una ___. | excusa / orden / receta | es que يقدّم العذر. | es que introduces an excuse.
+? – Tengo sueño. – ___ acuéstate. | Pues / Es que / Qué de | نبني على كلام الآخر: pues. | Building on what was said: pues.
+# Vaya, menudo, qué de | vaya وmenudo وqué de | Vaya, menudo, qué de
+rule | vaya + اسم للتعجب: ¡Vaya coche! والنبرة تحدّد أهو مدح أم سخرية. | vaya + noun to exclaim: ¡Vaya coche! Tone decides whether it's praise or irony.
+rule | menudo يطابق الاسم ويأتي قبله: ¡Menuda sorpresa! ¡Menudos precios! | menudo agrees with the noun and goes before it: ¡Menuda sorpresa! ¡Menudos precios!
+rule | الكثرة: ¡Qué de gente! وبعد no veas تأتي المبالغة: No veas cómo llovía. | Quantity: ¡Qué de gente! And no veas exaggerates: No veas cómo llovía.
+- ¡Menudo lío! | يا لها من ورطة! | What a mess!
+- ¡Vaya día! | يا له من يوم! | What a day!
+- ¡Qué de cosas! | يا لكثرة الأشياء! | So many things!
+- No veas. | لا يمكنك أن تتخيّل. | You wouldn't believe it.
+- ¡Menuda cara tienes! | يا لوقاحتك! | You've got some nerve!
+> ¡Menuda cola! Mejor volvemos mañana. | يا له من طابور! الأفضل أن نعود غدًا. | What a queue! Let's come back tomorrow.
+> No veas el frío que pasamos en la tienda. | لا تتخيّل كم بردنا في الخيمة. | You wouldn't believe how cold we were in the tent.
+? ¡___ faena, perder el vuelo por un minuto! | Menuda / Menudo / Menudas | faena مؤنث مفرد: menuda. | faena is feminine singular: menuda.
+? ¡___ zapatos! ¿Te han costado mucho? | Menudos / Menudo / Menudas | zapatos مذكر جمع: menudos. | zapatos is masculine plural: menudos.
+? ¡Qué ___ gente ha venido! No caben todos. | de / es / la | للكثرة: ¡Qué de gente! | For quantity: ¡Qué de gente!
+? ¡___ semanita llevo! No he parado ni un minuto. | Vaya / Vayas / Va | vaya للتعجب لا يتغيّر. | Exclamatory vaya never changes.
+? No ___ cómo gritaban los niños, qué dolor de cabeza. | veas / mires / sepas | للمبالغة: no veas. | To exaggerate: no veas.
+? Ha dejado el piso hecho un desastre: ¡___ amigo! | menudo / menuda / menudos | سخرية من صديق سيئ، وamigo مذكر: menudo. | Ironic: a poor sort of friend; masculine: menudo.
+
+@lesson G2 | El español de América | إسبانية أمريكا | The Spanish of the Americas
+intro | معظم الناطقين بالإسبانية يعيشون في أمريكا. اللغة واحدة، لكن الضمائر وبعض الكلمات تختلف من بلد إلى آخر. | Most Spanish speakers live in the Americas. It is one language, but pronouns and some words change from country to country.
+sum | ustedes للجميع، وvos في الأرجنتين وغيرها: vos tenés. وكلمات: carro، celular، jugo، manejar. | ustedes for everyone, vos in Argentina and elsewhere: vos tenés. And words: carro, celular, jugo, manejar.
+# Ustedes y vos | ustedes وvos | Ustedes and vos
+rule | في أمريكا لا تُستعمل vosotros، بل ustedes للأصدقاء أيضًا: Niños, ¿ustedes vienen? | Vosotros isn't used in the Americas; ustedes is for friends too: Niños, ¿ustedes vienen?
+rule | في الأرجنتين والأوروغواي وغيرهما vos بدل tú: vos tenés، vos sos، vos podés. | In Argentina, Uruguay and elsewhere vos replaces tú: vos tenés, vos sos, vos podés.
+rule | الأمر مع vos: نحذف d من vosotros ونُبقي النبرة: hablad ← hablá، venid ← vení. | The vos command: drop the d of vosotros, keep the stress: hablad → hablá, venid → vení.
+= vos hablás = tú hablas | hablar | hablar
+= vos querés = tú quieres | querer | querer
+- vos sos | أنتَ، أنتِ (تكون) | you are
+- ¡Vení! | تعالَ! | Come here!
+- ¿Ustedes qué toman? | ماذا تشربون؟ | What are you all drinking?
+> Che, ¿vos sabés a qué hora abre la farmacia? | يا صاحبي، هل تعرف متى تفتح الصيدلية؟ (الأرجنتين) | Hey, do you know when the chemist's opens? (Argentina)
+> Chicos, siéntense, que ya les sirvo. | يا أولاد، اجلسوا، سأقدّم لكم الطعام حالًا. | Sit down, kids, I'll serve you right away.
+? En Buenos Aires: «Vos ___ razón». | tenés / tienes / tenéis | مع vos: tenés. | With vos: tenés.
+? En Bogotá, una madre dice a sus hijos: «¿Ustedes ya ___?». | comieron / comisteis / comiste | ustedes + صيغة الجمع الغائب. | ustedes takes the third person plural.
+? «Vos ___ de Montevideo, ¿no?» | sos / eres / sois | ser مع vos: sos. | ser with vos: sos.
+? «¿Vosotros venís?» se dice en México «¿___?». | Ustedes vienen / Vos venís / Ustedes venís | في المكسيك: ustedes vienen. | In Mexico: ustedes vienen.
+? En Argentina, para llamar a un amigo: «¡___ acá!». | Vení / Venís / Venid | الأمر مع vos: vení. | The vos command: vení.
+? El presente de «poder» con «vos» es ___. | podés / puedes / podéis | بلا تغيير o ← ue: podés. | No o → ue change: podés.
+# Palabras de ida y vuelta | كلمات بين الضفتين | Words from both shores
+rule | الشيء نفسه باسمين: coche وcarro، móvil وcelular، zumo وjugo، ordenador وcomputadora. | One thing, two names: coche/carro, móvil/celular, zumo/jugo, ordenador/computadora.
+rule | الأفعال أيضًا: conducir وmanejar، enfadarse وenojarse، echar de menos وextrañar. | Verbs too: conducir/manejar, enfadarse/enojarse, echar de menos/extrañar.
+rule | في بلاد كثيرة تُعدّ coger كلمة غير مهذبة، فقل: tomar el autobús. | In many countries coger is a rude word, so say: tomar el autobús.
+- manejar | يقود السيارة (أمريكا) | to drive (Americas)
+- extrañar | يشتاق إلى (أمريكا) | to miss (Americas)
+- la plata | المال (أمريكا الجنوبية خاصة) | money (esp. South America)
+- lindo | جميل (شائعة في أمريكا) | pretty, nice (common in Americas)
+- ahorita | الآن، بعد قليل (المكسيك وغيرها) | right now, in a bit (Mexico, etc.)
+- platicar | يتحادث (المكسيك) | to chat (Mexico)
+> Te extraño mucho; ¿cuándo venís a casa? | أشتاق إليك كثيرًا، متى تأتي إلى البيت؟ (الأرجنتين) | I miss you a lot; when are you coming home? (Argentina)
+> ¿Me presta su celular? El mío no tiene batería. | هل تعيرني هاتفك؟ هاتفي بلا بطارية. | Could I borrow your phone? Mine has no battery.
+? En Lima piden un ___ de naranja; en Sevilla, un zumo. | jugo / zumo / caldo | zumo ← jugo في أمريكا. | zumo → jugo in the Americas.
+? «Te echo de menos» se dice en América «te ___». | extraño / enojo / manejo | echar de menos = extrañar. | echar de menos = extrañar.
+? Una mexicana enfadada dice que está ___. | enojada / platicada / extrañada | enfadada = enojada. | enfadada = enojada.
+? En Colombia no «conducen» un coche, sino que ___ un carro. | manejan / platican / extrañan | conducir = manejar. | conducir = manejar.
+? Para evitar un malentendido, en Argentina conviene decir «___ el colectivo». | tomar / coger / montar | نتجنّب coger ونقول tomar. | Avoid coger, say tomar.
+? «Los novios platican en el parque» quiere decir que ___. | hablan / pasean / comen | platicar = يتحادث. | platicar = to chat.
+
+@lesson R1 | El chat de la familia Duarte | محادثة عائلة دوارتي | The Duarte family chat
+intro | جدة في مدينة قرطبة الأرجنتينية، وابنتها في مدريد، وحفيد في السابعة عشرة. محادثة واحدة وثلاث لغات! | A grandmother in Córdoba, Argentina, her daughter in Madrid and a seventeen-year-old grandson. One chat, three kinds of Spanish!
+sum | فهمنا محادثة تختلط فيها لغة الأرجنتين بلغة شباب مدريد. | We followed a chat where Argentine Spanish meets Madrid slang.
+# Mensajes cruzados | رسائل متبادلة | Messages back and forth
+rule | خمّن من أي بلد يكتب كل واحد من الضمائر والكلمات. | Work out where each writer lives from the pronouns and the words.
+- el pibe | الولد (الأرجنتين) | kid (Argentina)
+- estar de bajón | مكتئب قليلًا (عامية) | to be feeling down (informal)
+- suspender | يرسب (إسبانيا) | to fail an exam (Spain)
+- la nena | البنت الصغيرة، «صغيرتي» | little girl, “my girl”
+> Abuela: Nena, ¿y el pibe? Hace días que no me escribe. | الجدة: يا صغيرتي، أين الولد؟ لم يكتب لي منذ أيام. | Gran: My girl, where's the kid? He hasn't written for days.
+> Laura: Está de bajón, mamá. Ha suspendido Física. | لاورا: مزاجه سيئ يا أمي. لقد رسب في الفيزياء. | Laura: He's feeling down, Mum. He's failed Physics.
+> Bruno: ¡Mamá! ¡Que esto lo lee toda la familia! | برونو: أمي! العائلة كلها تقرأ هذا! | Bruno: Mum! The whole family reads this!
+> Abuela: Tranquilo, Bruno. Tu abuelo la rindió tres veces. | الجدة: اهدأ يا برونو. جدك تقدّم لامتحانها ثلاث مرات. | Gran: Don't worry, Bruno. Your grandad sat it three times.
+> Bruno: ¿El abuelo? ¡Pero si era ingeniero! Estoy flipando. | برونو: جدي؟ لكنه كان مهندسًا! أنا مذهول. | Bruno: Grandad? But he was an engineer! I'm stunned.
+> Abuela: Ingeniero y cabeza dura, como vos. No sé qué es «flipar». | الجدة: مهندس وعنيد مثلك. لا أعرف ما معنى flipar. | Gran: An engineer, and stubborn like you. I don't know what “flipar” is.
+> Laura: Que está sorprendido, mamá. Y que ya ha sonreído. | لاورا: يعني أنه مندهش يا أمي. وأنه ابتسم أخيرًا. | Laura: It means he's surprised, Mum. And that he's smiling at last.
+? La abuela escribe desde Argentina: lo muestran palabras como ___. | «pibe» y «vos» / «flipar» y «bajón» / «mamá» y «física» | كلمتان أرجنتينيتان: pibe، vos. | Two Argentine words: pibe, vos.
+? Bruno está triste porque ___. | ha suspendido un examen / ha discutido con su abuelo / echa de menos Madrid | رسب في الفيزياء. | He failed Physics.
+? Bruno se queja de su madre porque ___. | lo ha contado delante de todos / lo ha castigado / no le escribe | العائلة كلها تقرأ المحادثة. | The whole family reads the chat.
+? La abuela cuenta lo del abuelo para ___. | animar a Bruno / criticar al abuelo / hablar de física | تريد أن تخفّف عنه. | She wants to cheer him up.
+? «Tu abuelo la rindió tres veces» significa que ___. | no aprobó a la primera / era el mejor / nunca aprobó | rendir una materia = يتقدّم لامتحانها، وصار مهندسًا. | rendir = to sit an exam; he did become an engineer.
+? Al final, Bruno ___. | está de mejor humor / sigue enfadado / deja el grupo | الأم تقول إنه ابتسم. | His mother says he has smiled.
+# Entenderse a distancia | نتفاهم عن بُعد | Understanding each other from afar
+rule | que في أول الجملة يكرّر كلامًا أو يشدّد عليه: ¡Que te he dicho que no! | An opening que repeats or insists: ¡Que te he dicho que no!
+rule | pero si + indicativo للاعتراض بدهشة: ¡Pero si era ingeniero! | pero si + indicative to object in surprise: ¡Pero si era ingeniero!
+- ser un cabeza dura | عنيد | to be pig-headed
+- a la primera | من أول مرة | at the first attempt
+- venirse arriba | يزداد حماسًا وثقة | to get fired up
+- quitar hierro | يهوّن الأمر | to play something down
+> ¡Pero si hoy es festivo! No hay clase. | لكن اليوم عطلة! لا دوام. | But it's a holiday today! There's no school.
+> La abuela supo quitarle hierro al asunto. | عرفت الجدة كيف تهوّن الأمر. | Gran knew how to play the matter down.
+? ¡Pero si ___ domingo! ¿Adónde vas con el uniforme? | es / sea / fuese | pero si + indicativo للاعتراض. | pero si + indicative for an objection.
+? – ¿Qué? – ¡___ apagues la luz! | Que / Como / Si | نعيد الطلب: que + subjuntivo. | Repeating a request: que + subjunctive.
+? Aprobó el carné a la ___, sin repetir. | primera / primero / principio | من أول مرة: a la primera. | First time round: a la primera.
+? No fue tan grave: intentó quitarle ___ al asunto. | hierro / plomo / oro | يهوّن الأمر: quitar hierro. | To play it down: quitar hierro.
+? No hay quien lo convenza: es un cabeza ___. | dura / duro / duras | cabeza مؤنث حتى للرجل: un cabeza dura. | cabeza is feminine even for a man: un cabeza dura.
+? Con los aplausos se vino ___ y cantó otra. | arriba / abajo / encima | ازداد حماسًا: venirse arriba. | He got fired up: venirse arriba.
+
+@lesson Q1 | Repaso: unidad 77 | مراجعة الوحدة 77 | Review: unit 77
+intro | مراجعة كلمات الأجيال والشارع، والعامية، وإسبانية أمريكا. | A review of generation words, slang, colloquial Spanish and the Spanish of the Americas.
+sum | راجعنا الوحدة 77. التالي: فن السرد والسينما، وصوت الشخصية داخل الراوي. | Unit 77 reviewed. Next: storytelling, cinema, and the character's voice inside the narrator's.
+words
+# De la calle al mundo | من الشارع إلى العالم | From the street to the world
+rule | menudo يطابق: menudo lío، menuda cola. وvaya لا يتغيّر. | menudo agrees: menudo lío, menuda cola. vaya never changes.
+rule | vos tenés، vos sos (الأرجنتين) = tú tienes، tú eres. | vos tenés, vos sos (Argentina) = tú tienes, tú eres.
+- ir a su aire | يفعل ما يحلو له | to do one's own thing
+- tener enchufe | لديه واسطة | to have connections
+- estar en la edad del pavo | في سن المراهقة الصعبة | to be at an awkward age
+- ¡Ya era hora! | أخيرًا! | About time!
+> Déjalo, está en la edad del pavo. | دعه، إنه في سن المراهقة الصعبة. | Leave him, he's at that awkward age.
+> ¡Ya era hora de que llamaras! | أخيرًا اتصلت! | It's about time you called!
+? ¡___ rollo de película! Me dormí a los diez minutos. | Menudo / Menuda / Menudos | rollo مذكر: menudo. | rollo is masculine: menudo.
+? Le dieron el puesto por ___: su tío es el director. | enchufe / postureo / marrón | الواسطة: el enchufe. | Connections: el enchufe.
+? En Uruguay: «¿Vos ___ venir mañana?». | podés / puedes / podéis | مع vos: podés. | With vos: podés.
+? No pude ir: es que ___ enfermo. | estaba / estuviera / esté | es que + indicativo. | es que + indicative.
+? Con treinta años, por fin se ___ y alquiló un estudio. | emancipó / desentendió / flipó | يستقل عن أهله: emanciparse. | To leave home: emanciparse.
+? Mis primos de Quito dicen «computadora» y yo, en Madrid, ___. | ordenador / celular / carro | في إسبانيا: ordenador. | In Spain: ordenador.
+? Finge que le gusta la ópera: es puro ___. | postureo / enchufe / desencanto | التصنّع: el postureo. | Posing: el postureo.
+? Hay ___ entre padres e hijos: no hablan el mismo idioma. | una brecha generacional / un relevo generacional / una mayoría de edad | الفجوة: la brecha generacional. | The gap: la brecha generacional.

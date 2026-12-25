@@ -95,7 +95,9 @@ const from = source.indexOf(
   "/* ===========================================================================\n   The learning home",
 );
 const to = source.indexOf(
-  baseline ? "/* ===========================================================================\n   Welcome, sign in" : "/* Closing signature.",
+  baseline
+    ? "/* ===========================================================================\n   Welcome, sign in"
+    : "/* Closing signature.",
   from,
 );
 assert.ok(from >= 0 && to > from);
@@ -266,7 +268,7 @@ try {
           await p
             .locator("#learn-panel-study [data-learn-row]")
             .evaluateAll((rows) => rows.map((row) => row.getAttribute("data-learn-row"))),
-          ["flashcards", "lecture-lab", "todo", "exams"],
+          ["flashcards", "shadowing", "lecture-lab", "todo", "exams"],
         );
         await select(p, "together");
         assert.equal(await p.locator("#learn-panel-study").getAttribute("inert"), "");

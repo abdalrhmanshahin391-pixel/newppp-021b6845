@@ -12,7 +12,11 @@ import {
   type LearningLanguage,
 } from "@/lib/learning-language";
 
+/** The start of every key the list is kept under: invalidating it refreshes the list for anyone. */
 export const LANGUAGES_QUERY_KEY = ["learning-languages"] as const;
+/** The list is kept fresh this long; an empty answer (a request that failed) only a moment. */
+const LIST_FRESH_MS = 5 * 60_000;
+const EMPTY_FRESH_MS = 10_000;
 
 /** `error` while a live conversation blocks switching (the picker words it for the learner). */
 export const VOICE_SESSION_ERROR = "voice-session-active";
@@ -21,18 +25,23 @@ async function fetchLanguages(): Promise<LearningLanguage[]> {
   const supabase = await getLegacySupabase();
   const { data, error } = await supabase.from("learning_languages").select("*").order("sort");
   // No table yet (migration pending) or a network blip: answer "empty" instead of failing, so the
-  // answer is cached like any other and every component using it does not retry on its own.
+  // built-in languages show and every component using it does not retry on its own.
   if (error) return [];
   return (data ?? []) as LearningLanguage[];
 }
 
-/** The list of languages: from the database, or the two built-in ones if it is not there yet. */
+/**
+ * The list of languages: from the database, or the two built-in ones if it is not there yet.
+ * Only an account can read it, and the account is known a moment after the page opens, so the two
+ * answers have their own keys: with one key, the visitor's empty list was kept for the account
+ * too, and a language added in the database never reached the menus.
+ */
 export function useLanguageRegistry() {
-  const { user } = useAuth();
+  const signedIn = useAuth().user !== null;
   const query = useQuery({
-    queryKey: LANGUAGES_QUERY_KEY,
-    queryFn: user ? fetchLanguages : async () => snapshot.languages as LearningLanguage[],
-    staleTime: 5 * 60_000,
+    queryKey: [...LANGUAGES_QUERY_KEY, signedIn ? "account" : "visitor"],
+    queryFn: signedIn ? fetchLanguages : async () => snapshot.languages as LearningLanguage[],
+    staleTime: (list) => (list.state.data?.length ? LIST_FRESH_MS : EMPTY_FRESH_MS),
     retry: false,
     refetchOnWindowFocus: false,
     refetchOnReconnect: false,

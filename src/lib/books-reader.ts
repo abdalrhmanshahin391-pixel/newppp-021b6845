@@ -135,7 +135,19 @@ export function pageQuote(
     for (let k = 0; k < piece.length; k++) positions.push(i);
     compact += piece;
   }
-  const at = compact.indexOf(wanted);
+  // The place that reads just as the reader selected it (whole words, the same capitals) before
+  // an earlier look-alike: the verb «aussehen», not the title «Das Aussehen» above it.
+  const typed = selection.replace(/\s+/g, "");
+  let at = -1;
+  let best = -1;
+  for (let i = compact.indexOf(wanted); i >= 0 && best < 3; i = compact.indexOf(wanted, i + 1)) {
+    const from = positions[i];
+    const to = positions[i + wanted.length - 1] + 1;
+    const whole = !LETTER.test(pageText[from - 1] ?? "") && !LETTER.test(pageText[to] ?? "");
+    const same = pageText.slice(from, to).replace(/\s+/g, "") === typed;
+    const score = (whole ? 2 : 0) + (same ? 1 : 0);
+    if (score > best) [at, best] = [i, score];
+  }
   if (at < 0) return null;
   const start = positions[at];
   const end = positions[at + wanted.length - 1] + 1;

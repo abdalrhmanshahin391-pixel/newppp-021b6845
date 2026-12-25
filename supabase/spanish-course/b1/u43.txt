@@ -1,0 +1,211 @@
+@unit 43 | المجتمع والتضامن | Society and solidarity
+
+@words W1 | المجتمع وعدم المساواة | Society and inequality
+la desigualdad | عدم المساواة | inequality | La desigualdad crece en las grandes ciudades. | يزداد عدم المساواة في المدن الكبيرة. | Inequality is growing in big cities. | ⚖️
+la igualdad | المساواة | equality | Piden igualdad de sueldo. | يطالبون بالمساواة في الأجر. | They're asking for equal pay. | 🟰
+la pobreza | الفقر | poverty | La pobreza no es una elección. | الفقر ليس اختيارًا. | Poverty isn't a choice. | 🪙
+la exclusión | الإقصاء، التهميش | exclusion | El proyecto lucha contra la exclusión. | يكافح المشروع التهميش. | The project fights exclusion. | 🚷
+la persona sin hogar | الشخص المشرّد، من لا بيت له | homeless person | Ayudé a una persona sin hogar. | ساعدتُ شخصًا بلا بيت. | I helped a homeless person. | 🛏️
+la clase media | الطبقة الوسطى | middle class | La clase media paga muchos impuestos. | تدفع الطبقة الوسطى ضرائب كثيرة. | The middle class pays a lot of tax. | 🏘️
+el colectivo | الفئة، المجموعة | group (of people), community | Los mayores son un colectivo importante. | كبار السن فئة مهمة. | Older people are an important group. | 👥
+vulnerable | ضعيف، معرَّض للأذى | vulnerable | Es una familia muy vulnerable. | هي أسرة ضعيفة الحال جدًا. | It's a very vulnerable family. | 🥀
+injusto | ظالم، غير عادل | unfair | Me parece un reparto injusto. | يبدو لي تقسيمًا غير عادل. | It seems an unfair way to share it out. | 😠
+convivir | يعيش مع الآخرين | to live together | Aprendemos a convivir con gente distinta. | نتعلّم أن نعيش مع أناس مختلفين. | We learn to live with different people. | 🏡
+sufrir | يعاني | to suffer | Nadie debería sufrir hambre. | لا ينبغي أن يعاني أحد الجوع. | Nobody should suffer from hunger. | 😣
+luchar por | يناضل من أجل | to fight for | Hay que luchar por una vida mejor. | يجب النضال من أجل حياة أفضل. | We must fight for a better life. | ✊
+* En este barrio {conviven} familias de veinte países. | تعيش معًا في هذا الحي عائلات من عشرين بلدًا. | Families from twenty countries live together in this neighbourhood.
+* Es {injusto} que ellas cobren menos. | من الظلم أن يتقاضين أجرًا أقل. | It's unfair that the women are paid less.
+* Mi abuela {luchó} por el derecho a estudiar. | ناضلت جدتي من أجل حق الدراسة. | My grandmother fought for the right to study.
+* Los niños son los más {vulnerables}. | الأطفال هم الأكثر ضعفًا. | Children are the most vulnerable.
+* Muchas familias {sufrieron} durante la crisis. | عانت عائلات كثيرة خلال الأزمة. | Many families suffered during the crisis.
+* La {pobreza} infantil ha bajado este año. | انخفض فقر الأطفال هذه السنة. | Child poverty has gone down this year.
+
+@lesson S1 | Pedir y ofrecer ayuda | نطلب المساعدة ونعرضها | Asking for and offering help
+intro | نطلب خدمة بلطف، ونعرض المساعدة، ونقبلها أو نرفضها دون إحراج. | We ask for a favour politely, offer help, and accept or turn it down kindly.
+sum | ¿Te importaría…? / Necesito que me ayudes. / ¿Quieres que te ayude? / No hace falta, gracias. | ¿Te importaría…? / Necesito que me ayudes. / ¿Quieres que te ayude? / No hace falta, gracias.
+# ¿Me haces un favor? | هل تسدي إليّ معروفًا؟ | Can you do me a favour?
+rule | طلب لطيف: ¿Te importaría + مصدر؟ مثل: ¿Te importaría cuidar al niño? | A gentle request: ¿Te importaría + infinitive? ¿Te importaría cuidar al niño?
+rule | Necesito que + subjuntivo لأن الفاعل يتغيّر: Necesito que me lleves al hospital. | Necesito que + subjunctive, because the subject changes: Necesito que me lleves al hospital.
+rule | نمهّد للطلب: Oye, ¿tienes un momento? Perdona que te moleste. | Lead into it: Oye, ¿tienes un momento? Perdona que te moleste.
+- ¿Me haces un favor? | هل تسدي إليّ معروفًا؟ | Can you do me a favour?
+- Perdona que te moleste. | اعذرني على الإزعاج. | Sorry to bother you.
+- ¿Te importaría esperar? | هل يضايقك أن تنتظر؟ | Would you mind waiting?
+- pedir ayuda | يطلب المساعدة | to ask for help
+> Perdona que te moleste, ¿podrías ayudarme a subir la compra? | اعذرني على الإزعاج، هل يمكنك أن تساعدني في رفع المشتريات؟ | Sorry to bother you, could you help me carry the shopping up?
+> Necesito que alguien me explique este formulario. | أحتاج إلى من يشرح لي هذه الاستمارة. | I need someone to explain this form to me.
+? ¿Te importaría ___ la ventana? Tengo frío. | cerrar / cierras / cerrando | te importaría + مصدر. | te importaría + infinitive.
+? Necesito que me ___ con la mudanza. | ayudes / ayudas / ayudarás | necesito que + subjuntivo. | necesito que + subjunctive.
+? ¿Me ___ un favor? Es solo un minuto. | haces / das / pones | العبارة: hacer un favor. | The phrase: hacer un favor.
+? Perdona que te ___ a esta hora. | llame / llamo / llamaré | perdona que + subjuntivo. | perdona que + subjunctive.
+? ¿Podrías ayudarme ___ llenar esta hoja? | a / de / con | ayudar a + مصدر. | ayudar a + infinitive.
+? No tengas vergüenza de ___ ayuda. | pedir / preguntar / contestar | نطلب شيئًا: pedir. نسأل: preguntar. | Ask for something: pedir. Ask a question: preguntar.
+# ¿Quieres que te ayude? | هل تريد أن أساعدك؟ | Do you want me to help?
+rule | نعرض المساعدة: ¿Quieres que te ayude? أو بلا que: ¿Te ayudo? | Offering: ¿Quieres que te ayude? Or without que: ¿Te ayudo?
+rule | نَعِد بالمساعدة: Cuenta conmigo. Para eso están los amigos. | Promising help: Cuenta conmigo. Para eso están los amigos.
+rule | نرفض بلطف: No hace falta, gracias. ونشكر: Te lo agradezco mucho. | Turning it down kindly: No hace falta, gracias. Thanking: Te lo agradezco mucho.
+- Cuenta conmigo. | اعتمد عليّ. | You can count on me.
+- No hace falta. | لا داعي. | There's no need.
+- Te lo agradezco. | أشكرك على ذلك. | I'm grateful to you.
+- Para eso estamos. | نحن هنا لهذا. | That's what we're here for.
+- No sé cómo agradecértelo. | لا أعرف كيف أشكرك. | I don't know how to thank you.
+> ¿Quieres que vaya contigo? – Te lo agradezco, pero no hace falta. | هل تريد أن أذهب معك؟ – أشكرك، لكن لا داعي. | Do you want me to go with you? – Thanks, but there's no need.
+> Si un día necesitas algo, ya sabes: cuenta conmigo. | إن احتجت يومًا إلى شيء، فأنت تعرف: اعتمد عليّ. | If you ever need anything, you know you can count on me.
+? ¿Quieres que te ___ esa caja? Pesa mucho. | lleve / llevo / llevaré | quieres que + subjuntivo. | quieres que + subjunctive.
+? Cuenta ___ para lo que necesites. | conmigo / con yo / a mí | con + yo = conmigo. | con + yo = conmigo.
+? Gracias, pero no ___ falta: ya he terminado. | hace / es / tiene | العبارة: no hace falta. | The phrase: no hace falta.
+? Me has ayudado mucho: te ___ agradezco. | lo / le / la | العبارة: te lo agradezco. | The phrase: te lo agradezco.
+? ¡Qué bolsas tan pesadas! ¿Te ___? | ayudo / ayudas / ayudar | عرض بسيط: ¿Te ayudo? | A simple offer: ¿Te ayudo?
+? Para eso ___ los amigos. | están / son / hay | العبارة: para eso están los amigos. | The phrase: para eso están los amigos.
+
+@words W2 | الجمعيات ومساعدة الجيران | NGOs and helping neighbours
+la ONG | منظمة غير حكومية | NGO, charity | Mi tía trabaja en una ONG. | تعمل خالتي في منظمة غير حكومية. | My aunt works for an NGO. | 🌐
+el comedor social | مطعم خيري | soup kitchen | El comedor social abre a mediodía. | يفتح المطعم الخيري عند الظهر. | The soup kitchen opens at midday. | 🍲
+el banco de alimentos | بنك الطعام | food bank | El banco de alimentos necesita aceite y arroz. | يحتاج بنك الطعام إلى زيت وأرز. | The food bank needs oil and rice. | 🥫
+la asociación de vecinos | جمعية الجيران | residents' association | La asociación de vecinos se reúne los lunes. | تجتمع جمعية الجيران أيام الاثنين. | The residents' association meets on Mondays. | 🏘️
+la donación | التبرّع | donation | Cualquier donación nos ayuda. | أي تبرّع يساعدنا. | Any donation helps us. | 💝
+la campaña | الحملة | campaign | La campaña empieza en octubre. | تبدأ الحملة في تشرين الأول. | The campaign starts in October. | 📣
+el reparto | التوزيع | distribution, delivery | El reparto de mantas es esta noche. | توزيع البطانيات هذه الليلة. | The blankets are being handed out tonight. | 🚚
+recaudar | يجمع المال (لهدف) | to raise (money) | Queremos recaudar dinero para la escuela. | نريد أن نجمع المال للمدرسة. | We want to raise money for the school. | 💰
+echar una mano | يمدّ يد المساعدة | to lend a hand | ¿Me puedes echar una mano? | هل يمكنك أن تمدّ لي يد المساعدة؟ | Can you lend me a hand? | ✋
+acompañar | يرافق | to go with, to keep company | Me gusta acompañar a los mayores. | أحبّ أن أرافق كبار السن. | I like keeping older people company. | 🚶
+apoyar | يدعم | to support | Vamos a apoyar esta idea. | سندعم هذه الفكرة. | We're going to support this idea. | 🫶
+solidario | متضامن، محبّ للمساعدة | caring, supportive of others | Es un pueblo muy solidario. | هي قرية متضامنة جدًا. | It's a village where people help each other. | 🤝
+* Hemos {recaudado} dos mil euros en una tarde. | جمعنا ألفي يورو في عصر واحد. | We raised two thousand euros in one afternoon.
+* Los vecinos me {echaron} una mano con los muebles. | مدّ لي الجيران يد المساعدة في نقل الأثاث. | The neighbours lent me a hand with the furniture.
+* La {ONG} reparte libros en las escuelas. | توزّع المنظمة كتبًا في المدارس. | The NGO gives out books in schools.
+* Cada jueves {acompaña} a doña Rosa al mercado. | كل خميس ترافق السيدة روسا إلى السوق. | Every Thursday she goes to the market with Doña Rosa.
+* Todos {apoyaron} la {campaña} contra el frío. | دعم الجميع حملة مواجهة البرد. | Everyone supported the winter campaign.
+* Los jóvenes del barrio son muy {solidarios}. | شباب الحي يحبّون المساعدة كثيرًا. | The young people here are very ready to help.
+
+@lesson G1 | Si tuviera… | لو كان عندي… | If I had…
+intro | نتخيّل وضعًا غير حقيقي الآن: لو كان عندي وقت لساعدتك. | We imagine something that isn't true now: if I had time, I'd help you.
+sum | Si + imperfecto de subjuntivo، condicional: Si tuviera tiempo, te ayudaría. ولا نقول أبدًا: si tendría. | Si + imperfect subjunctive, conditional: Si tuviera tiempo, te ayudaría. Never «si tendría».
+# Si tuviera tiempo, te ayudaría | لو كان عندي وقت لساعدتك | If I had time, I'd help you
+rule | si + imperfecto de subjuntivo للخيال، والنتيجة بالـ condicional: Si fuera rico, viajaría. | si + imperfect subjunctive for the unreal, conditional for the result: Si fuera rico, viajaría.
+rule | يمكن أن نبدأ بالنتيجة، بلا فاصلة: Te ayudaría si tuviera tiempo. | You can start with the result, with no comma: Te ayudaría si tuviera tiempo.
+rule | للنصيحة: Yo que tú, hablaría con ella. أو: Yo en tu lugar, hablaría con ella. | For advice: Yo que tú, hablaría con ella. Or: Yo en tu lugar, hablaría con ella.
+- Si pudiera, iría. | لو كنت أستطيع لذهبت. | If I could, I'd go.
+- Si fuera por mí… | لو كان الأمر بيدي… | If it were up to me…
+- Yo que tú, esperaría. | لو كنت مكانك لانتظرت. | If I were you, I'd wait.
+= tuviera → ayudaría | السبب ← النتيجة | the condition → the result
+> Si viviera más cerca, vendría todas las tardes al comedor social. | لو كنت أسكن أقرب لجئت كل مساء إلى المطعم الخيري. | If I lived closer, I'd come to the soup kitchen every afternoon.
+> ¿Qué harías si fueras alcaldesa por un día? | ماذا تفعلين لو كنت رئيسة البلدية ليوم واحد؟ | What would you do if you were mayor for a day?
+? Si ___ dinero, lo daría a esa familia, pero no tengo. | tuviera / tendría / tengo | بعد si لا condicional: tuviera. | No conditional after si: tuviera.
+? Si no trabajara hoy, ___ contigo. | iría / fuera / iré | النتيجة بالـ condicional: iría. | The result is conditional: iría.
+? Yo que tú, ___ con el jefe. | hablaría / hablara / hablo | yo que tú + condicional. | yo que tú + conditional.
+? ¿Qué harías si ___ invisible? | fueras / serías / eres | si + imperfecto de subjuntivo: fueras. | si + imperfect subjunctive: fueras.
+? Te lo diría si lo ___, pero no lo sé. | supiera / sabría / sepa | si + supiera. | si + supiera.
+? Si todos ayudáramos un poco, el mundo ___ mejor. | sería / fuera / será | النتيجة: sería. | The result: sería.
+# ¿Si tengo o si tuviera? | si tengo أم si tuviera؟ | Si tengo or si tuviera?
+rule | ممكن فعلًا: si + presente، futuro: Si tengo tiempo, te ayudaré. | Really possible: si + present, future: Si tengo tiempo, te ayudaré.
+rule | غير حقيقي أو بعيد: si + tuviera، condicional: Si tuviera tiempo, te ayudaría. | Unreal or unlikely: si + tuviera, conditional: Si tuviera tiempo, te ayudaría.
+rule | نترجم إلى العربية: «إن» أو «إذا» للممكن، و«لو» للخيال. | English does the same: “if I have” is possible, “if I had” is imaginary.
+- Si llueve, me quedo. | إذا أمطرت بقيت. | If it rains, I'll stay in.
+- Si lloviera, me quedaría. | لو أمطرت لبقيت. | If it rained, I'd stay in.
+- Si puedes, ven. | إن استطعت فتعال. | If you can, come.
+- Si pudieras, ¿vendrías? | لو استطعت، هل كنت تأتي؟ | If you could, would you come?
+> Si apruebo el examen, celebraremos una fiesta el sábado. | إذا نجحت في الامتحان فسنقيم حفلة يوم السبت. | If I pass the exam, we'll have a party on Saturday.
+> Si yo fuera tú, no firmaría nada todavía. | لو كنت مكانك لما وقّعت شيئًا بعد. | If I were you, I wouldn't sign anything yet.
+? Si mañana ___ sol, iremos a la playa. | hace / hará / haría | iremos ← si + presente. | iremos → si + present.
+? Si yo ___ tú, aceptaría esa ayuda. | fuera / soy / sería | aceptaría ← si + fuera. | aceptaría → si + fuera.
+? Si vienes pronto, te ___ mi casa nueva. | enseñaré / enseñara / enseñaría | si + presente ← futuro. | si + present → future.
+? Si no ___ tan tarde, te llamaría, pero ya es medianoche. | fuera / es / sería | غير حقيقي: si no fuera. | Unreal: si no fuera.
+? Si tienes hambre, ___ algo de la nevera. | come / comieras / comerías | si + presente ← imperativo. | si + present → imperative.
+? Si mi abuelo ___, estaría orgulloso de ti. | viviera / viviría / vive | estaría ← si + viviera. | estaría → si + viviera.
+
+@lesson G2 | Quería que, me pidió que | أراد أن، طلب منّي أن | He wanted, he asked me to
+intro | الرغبة أو الطلب في الماضي؟ ننقل الفعل الثاني إلى imperfecto de subjuntivo. | A wish or a request in the past? The second verb goes into the imperfect subjunctive.
+sum | Quiero que vengas ← Quería que vinieras. Me pide que espere ← Me pidió que esperara. | Quiero que vengas → Quería que vinieras. Me pide que espere → Me pidió que esperara.
+# Quería que vinieras | أردتُ أن تأتي | I wanted you to come
+rule | الفعل الأول حاضر: subjuntivo presente. Quiero que vengas. | First verb in the present: present subjunctive. Quiero que vengas.
+rule | الفعل الأول ماضٍ: imperfecto de subjuntivo. Quería que vinieras. | First verb in the past: imperfect subjunctive. Quería que vinieras.
+rule | الشيء نفسه مع المشاعر: Me alegró que llamaras. Era importante que habláramos. | The same with feelings and opinions: Me alegró que llamaras. Era importante que habláramos.
+= Quiero que → Quería que | presente ← imperfecto | present → imperfect
+= Es necesario que → Era necesario que | الآن ← في الماضي | now → then
+- Quería que lo supieras. | أردتُ أن تعرف ذلك. | I wanted you to know.
+- Esperaba que vinieran. | كان يأمل أن يأتوا. | He was hoping they'd come.
+- No quería que sufriera. | لم أُرد أن تعاني. | I didn't want her to suffer.
+> Mis padres querían que yo estudiara Medicina, y yo quería ser músico. | أراد والداي أن أدرس الطب، وأنا أردت أن أصير موسيقيًا. | My parents wanted me to study medicine, and I wanted to be a musician.
+> Era necesario que alguien organizara el reparto. | كان لا بدّ أن ينظّم أحد التوزيع. | Somebody had to organise the distribution.
+? Quería que mi hermano me ___, pero no pudo. | acompañara / acompañe / acompañaba | quería que + acompañara. | quería que + acompañara.
+? Quiero que ___ la verdad. | sepas / supieras / sabes | quiero حاضر: sepas. | quiero is present: sepas.
+? Nos alegró mucho que ___ tantos voluntarios. | vinieran / vinieron / vendrían | شعور في الماضي: vinieran. | A past feeling: vinieran.
+? Era importante que todos ___ su opinión. | dieran / dieron / daban | era importante que + dieran. | era importante que + dieran.
+? Esperaban que el tren ___ a tiempo, pero no llegó. | saliera / salió / sale | esperaban que + saliera. | esperaban que + saliera.
+? No quería que mi madre ___ sola en casa. | estuviera / estaba / estuvo | no quería que + estuviera. | no quería que + estuviera.
+# Me pidió que esperara | طلب منّي أن أنتظر | He asked me to wait
+rule | الطلب المنقول في الماضي: «Espera» ← Me pidió que esperara. | A request reported in the past: «Espera» → Me pidió que esperara.
+rule | decir أيضًا: Me dijo que venía (خبر). Me dijo que viniera (طلب). | decir works too: Me dijo que venía (news). Me dijo que viniera (request).
+rule | الضمائر قبل الفعل: «Dímelo» ← Me pidió que se lo dijera. | Pronouns go before the verb: «Dímelo» → Me pidió que se lo dijera.
+- Me pidió que callara. | طلب منّي أن أسكت. | He asked me to be quiet.
+- Nos dijo que entráramos. | قال لنا أن ندخل. | She told us to come in.
+- Le aconsejé que durmiera. | نصحته أن ينام. | I advised him to sleep.
+- Me prohibieron que saliera. | منعوني من الخروج. | They forbade me to go out.
+> La vecina me pidió que le comprara el pan. | طلبت منّي الجارة أن أشتري لها الخبز. | My neighbour asked me to buy her bread.
+> El médico le dijo que no trabajara tanto. | قال له الطبيب ألّا يعمل كثيرًا. | The doctor told him not to work so much.
+? «Ayúdame.» → Me pidió que la ___. | ayudara / ayudaba / ayudó | طلب في الماضي: ayudara. | A past request: ayudara.
+? «No digas nada.» → Me pidió que no ___ nada. | dijera / dije / diría | طلب في الماضي: no dijera. | A past request: no dijera.
+? «Estoy cansada.» → Me dijo que ___ cansada. | estaba / estuviera / estar | خبر لا طلب: estaba. | News, not a request: estaba.
+? «Venid a las ocho.» → Nos dijo que ___ a las ocho. | fuéramos / fuimos / íbamos | طلب في الماضي: fuéramos. | A past request: fuéramos.
+? Le aconsejé que ___ un abrigo porque hacía frío. | llevara / llevaba / llevó | aconsejé que + llevara. | aconsejé que + llevara.
+? «Dame la llave.» → Me pidió que le ___ la llave. | diera / daba / di | طلب في الماضي: diera. | A past request: diera.
+
+@lesson R1 | La cinta de Valencia (11): Julián | شريط فالنسيا (11): خوليان | The Valencia tape (11): Julián
+intro | في رسالتها من ليون تسأل ريميديوس عن رجل اسمه خوليان. سمير يبحث عمّن يعرفه. | In her letter from Lyon, Remedios asks about a man called Julián. Samir looks for someone who knew him.
+sum | رحل خوليان لأسباب سياسية وطلب من ريميديوس أن تنتظره. وكتب بطاقات كثيرة… لكن أين هي؟ | Julián left for political reasons and asked Remedios to wait. He wrote lots of postcards… but where are they?
+# El amigo de Julián | صديق خوليان | Julián's friend
+rule | اقرأ وابحث عن pidió que وdijo que: ماذا كان الطلب؟ | Read and look for pidió que and dijo que: what was the request?
+- jubilado | متقاعد | retired
+- por motivos políticos | لأسباب سياسية | for political reasons
+- la frontera | الحدود | the border
+- la caja | الصندوق، العلبة | the box
+> En la asociación de vecinos, Samir conoció a Tomás, un maestro jubilado. | في جمعية الجيران تعرّف سمير إلى توماس، وهو معلّم متقاعد. | At the residents' association Samir met Tomás, a retired teacher.
+> —Julián era mi mejor amigo. Escribía artículos y eso era peligroso entonces. | «كان خوليان أعزّ أصدقائي. كان يكتب مقالات، وكان ذلك خطرًا آنذاك». | “Julián was my best friend. He wrote articles, and that was dangerous then.”
+> —Se fue por motivos políticos en febrero de 1974. Yo lo llevé a la frontera. | «رحل لأسباب سياسية في شباط 1974. أنا أوصلته إلى الحدود». | “He left for political reasons in February 1974. I drove him to the border.”
+> —Me pidió que cuidara a Remedios, y a ella le pidió que lo esperara. | «طلب منّي أن أعتني بريميديوس، وطلب منها أن تنتظره». | “He asked me to look after Remedios, and he asked her to wait for him.”
+> —Si volviera hoy, no reconocería el barrio —dijo Tomás mirando la calle. | قال توماس وهو ينظر إلى الشارع: «لو عاد اليوم لما عرف الحي». | “If he came back today, he wouldn't know the place,” said Tomás.
+> —¿Y las postales? —Elvira las tenía en una caja, pero vendieron sus muebles. | «والبطاقات؟» «كانت إلفيرا تحفظها في صندوق، لكنّ أثاثها بيع». | “And the postcards?” “Elvira kept them in a box, but her furniture was sold.”
+> Esa noche, Samir encontró en internet una foto: «Lote 27: postales antiguas». | في تلك الليلة وجد سمير على الإنترنت صورة: «المجموعة 27: بطاقات قديمة». | That night Samir found a photo on the internet: “Lot 27: old postcards”.
+? Tomás había sido ___. | maestro / médico / marinero | un maestro jubilado. | un maestro jubilado.
+? Julián se fue de España por motivos ___. | políticos / económicos / de salud | Se fue por motivos políticos. | Se fue por motivos políticos.
+? ___ llevó a Julián a la frontera. | Tomás / Remedios / Elvira | Yo lo llevé a la frontera, dice Tomás. | Yo lo llevé a la frontera, says Tomás.
+? Julián le pidió a Remedios que lo ___. | esperara / olvidara / acompañara | le pidió que lo esperara. | le pidió que lo esperara.
+? Elvira ya no tiene las postales porque ___. | vendieron sus muebles / las quemó / se las dio a Julián | vendieron sus muebles. | vendieron sus muebles.
+? Samir encontró una foto de las postales ___. | en internet / en un museo / en la caja | encontró en internet una foto. | encontró en internet una foto.
+# Hablar de un amigo | نتحدّث عن صديق | Talking about a friend
+rule | الصداقة: Era mi mejor amigo. Nos conocíamos desde niños. | Friendship: Era mi mejor amigo. Nos conocíamos desde niños.
+rule | المقارنة بين زمنين: entonces، hoy en día، ya no. Ya no vive aquí. | Comparing then and now: entonces, hoy en día, ya no. Ya no vive aquí.
+rule | السبب: por + اسم. Se fue por motivos familiares. | Reason: por + noun. Se fue por motivos familiares.
+- desde niños | منذ الطفولة | since we were children
+- ya no | لم يعد | no longer
+- hoy en día | في أيامنا هذه | nowadays
+- perder el contacto | ينقطع التواصل | to lose touch
+> Éramos inseparables, pero perdimos el contacto. | كنا لا نفترق، ثم انقطع التواصل بيننا. | We were inseparable, but we lost touch.
+> Hoy en día la gente ya no escribe postales. | في أيامنا هذه لم يعد الناس يكتبون بطاقات. | Nowadays people don't write postcards any more.
+? Nos conocemos ___ niños. | desde / en / hace | من بداية حتى الآن: desde. | From a starting point until now: desde.
+? Tomás ya ___ da clases: está jubilado. | no / nada / ni | لم يعد: ya no. | No longer: ya no.
+? Se fue ___ motivos de trabajo. | por / para / de | السبب: por. | A reason: por.
+? Hoy ___ día casi todos tenemos móvil. | en / de / por | العبارة: hoy en día. | The phrase: hoy en día.
+? Cambió de ciudad y ___ el contacto. | perdimos / olvidamos / caímos | العبارة: perder el contacto. | The phrase: perder el contacto.
+
+@lesson Q1 | Repaso: unidad 43 | مراجعة الوحدة 43 | Review: unit 43
+intro | نراجع كلمات المجتمع والتضامن وجمل «لو» والطلب في الماضي. | We review society and solidarity, «if I had» sentences and requests in the past.
+sum | انتهت الوحدة 43! في الوحدة القادمة: المال والشراء والشكاوى. | Unit 43 done! Next: money, shopping and complaints.
+words
+# Si todos ayudáramos… | لو ساعدنا جميعًا… | If we all helped…
+rule | خيال: si tuviera، ayudaría. ممكن: si tengo، ayudaré. | Unreal: si tuviera, ayudaría. Possible: si tengo, ayudaré.
+rule | طلب أو رغبة في الماضي: quería que vinieras، me pidió que esperara. | A past wish or request: quería que vinieras, me pidió que esperara.
+- Si pudiera, lo haría. | لو كنت أستطيع لفعلت. | If I could, I'd do it.
+- Yo en tu lugar… | لو كنت مكانك… | If I were you…
+- Me pidió un favor. | طلب منّي معروفًا. | He asked me a favour.
+- No hace falta que vengas. | لا داعي لأن تأتي. | You don't need to come.
+> Si tuviéramos una furgoneta, haríamos el reparto en una mañana. | لو كانت عندنا شاحنة صغيرة لأنهينا التوزيع في صباح واحد. | If we had a van, we'd do the distribution in one morning.
+> Me pidieron que hablara de mi país en la escuela del barrio. | طلبوا منّي أن أتحدّث عن بلدي في مدرسة الحي. | They asked me to talk about my country at the local school.
+? Si ___ más joven, correría contigo. | fuera / sería / soy | correría ← si + fuera. | correría → si + fuera.
+? La abuela me pidió que le ___ el periódico. | leyera / leía / leí | me pidió que + leyera. | me pidió que + leyera.
+? ¿Me echas una ___ con las cajas? | mano / ayuda / campaña | العبارة: echar una mano. | The phrase: echar una mano.
+? Si tengo tiempo, ___ a verte el domingo. | iré / iría / fuera | si + presente ← futuro. | si + present → future.
+? Hacen lo mismo, pero ella cobra menos: es muy ___. | injusto / solidario / vulnerable | غير عادل: injusto. | Not fair: injusto.
+? El director quería que ___ todos a la reunión. | fuéramos / fuimos / vamos | quería que + fuéramos. | quería que + fuéramos.
+? Vendimos pasteles para ___ dinero para el hospital. | recaudar / convivir / acompañar | نجمع المال: recaudar. | Raise money: recaudar.
+? Yo que tú, ___ la verdad. | diría / dijera / dije | yo que tú + condicional. | yo que tú + conditional.

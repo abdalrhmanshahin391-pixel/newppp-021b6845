@@ -1,0 +1,205 @@
+@unit 58 | العدالة والقانون | Justice and the law
+
+@words W1 | المحكمة | In court
+la justice | العدالة، القضاء | justice | Il croit en la justice. | يؤمن بالعدالة. | He believes in justice. | ⚖️
+un procès | محاكمة | trial | Son procès commence lundi. | تبدأ محاكمته الاثنين. | His trial starts on Monday. | 🏛️
+un tribunal | محكمة | court | Elle travaille dans un tribunal. | تعمل في محكمة. | She works in a court. | 🏛️
+un accusé | متهَم | defendant | C'est un accusé qui se tait. | هذا متهم يصمت. | He's a defendant who stays silent. | 🧑‍⚖️
+une plainte | شكوى قضائية | complaint | J'ai déposé une plainte au commissariat. | قدّمت شكوى في مركز الشرطة. | I filed a complaint at the police station. | 📝
+un délit | جنحة | offence | Voler est un délit. | السرقة جنحة. | Stealing is an offence. | 🚓
+une peine | عقوبة | sentence | Il risque une peine légère. | قد يواجه عقوبة خفيفة. | He faces a light sentence. | ⛓️
+condamner | يدين، يحكم على | to convict, to sentence | Le juge a dû condamner l'entreprise. | اضطر القاضي أن يدين الشركة. | The judge had to convict the company. | 🔨
+acquitter | يبرّئ | to acquit | On va sans doute acquitter cette femme. | ستُبرَّأ هذه المرأة على الأرجح. | This woman will probably be acquitted. | 🕊️
+porter plainte | يتقدم بشكوى | to press charges | Elle a décidé de porter plainte. | قررت أن تتقدم بشكوى. | She decided to press charges. | ✋
+innocent | بريء | innocent | Il dit qu'il est innocent. | يقول إنه بريء. | He says he's innocent. | 😇
+équitable | عادل، منصف | fair | Tout le monde a droit à un jugement équitable. | لكل شخص الحق في حكم عادل. | Everyone is entitled to a fair judgment. | 🟰
+* Le {tribunal} a rendu sa décision. | أصدرت المحكمة قرارها. | The court gave its decision.
+* L'{accusé} a été {acquitté}. | بُرّئ المتهم. | The defendant was acquitted.
+* Ils ont été {condamnés} à payer 2 000 euros. | حُكم عليهم بدفع 2000 يورو. | They were ordered to pay 2,000 euros.
+* Le {procès} a duré trois semaines. | دامت المحاكمة ثلاثة أسابيع. | The trial lasted three weeks.
+* Il a retiré sa {plainte}. | سحب شكواه. | He withdrew his complaint.
+* Cette {peine} me semble trop lourde. | تبدو لي هذه العقوبة ثقيلة جدًا. | That sentence seems too harsh to me.
+
+@lesson S1 | Signaler un incident | الإبلاغ عن حادثة | Reporting an incident
+intro | في مركز الشرطة: نروي ما حدث بالترتيب، ونصف الشخص، ونجيب عن الأسئلة. | At the police station: telling what happened in order, describing someone, answering questions.
+sum | Je viens signaler un vol. / Ça s'est passé vers 18 heures. / Je n'ai pas eu le temps de réagir. | Je viens signaler un vol. / Ça s'est passé vers 18 heures. / Je n'ai pas eu le temps de réagir.
+# Expliquer les faits | نشرح الوقائع | Explaining the facts
+rule | متى وأين: Ça s'est passé vers 18 h، à la sortie du métro. | When and where: Ça s'est passé vers 18 h, à la sortie du métro.
+rule | ما حدث لي: On m'a arraché mon sac. Je me suis fait voler mon téléphone. | What happened to me: On m'a arraché mon sac. Je me suis fait voler mon téléphone.
+- signaler un vol | يبلّغ عن سرقة | to report a theft
+- arracher | ينتزع | to snatch
+- sur le moment | في تلك اللحظة | at the time
+- faire une déposition | يدلي بإفادة | to make a statement
+- prendre la fuite | يلوذ بالفرار | to run off
+> Deux hommes m'ont bousculée et ont pris la fuite. | دفعني رجلان ولاذا بالفرار. | Two men shoved me and ran off.
+> Sur le moment, je n'ai pas compris ce qui se passait. | في تلك اللحظة لم أفهم ما كان يحدث. | At the time I didn't understand what was happening.
+? Je viens ___ la perte de mon passeport. | signaler / signer / soigner | يبلّغ: signaler. | To report: signaler.
+? On m'a ___ mon sac dans la rue. | arraché / arrachée / attaché | on + a + participe، بلا مطابقة. | on + a + participle, no agreement.
+? Je me suis ___ voler mon vélo. | fait / faite / faire | se faire + مصدر: fait لا يتغير. | se faire + infinitive: fait never changes.
+? Le voleur a ___ la fuite. | pris / fait / mis | العبارة: prendre la fuite. | The phrase: prendre la fuite.
+? Ça s'est ___ devant la gare. | passé / passée / passer | ça s'est passé. | ça s'est passé.
+? Je n'ai pas eu le ___ de crier. | temps / moment / fois | العبارة: avoir le temps de. | The phrase: avoir le temps de.
+# Décrire une personne | نصف شخصًا | Describing a person
+rule | تقريبًا: Il devait avoir la trentaine. Il mesurait dans les 1,80 m. | Estimating: Il devait avoir la trentaine. Il mesurait dans les 1,80 m.
+rule | العلامات: une cicatrice، une barbe، vêtu de noir، aux cheveux courts. | Features: une cicatrice, une barbe, vêtu de noir, aux cheveux courts.
+- la trentaine | في الثلاثينات | in one's thirties
+- vêtu de | يرتدي | dressed in
+- une cicatrice | ندبة | a scar
+- un homme aux yeux clairs | رجل بعينين فاتحتين | a man with light eyes
+> C'était un homme d'une trentaine d'années, vêtu de gris. | كان رجلًا في الثلاثين تقريبًا يرتدي الرمادي. | He was a man of about thirty, dressed in grey.
+> Je ne suis pas sûr de pouvoir le reconnaître. | لست متأكدًا أنني أستطيع التعرف عليه. | I'm not sure I could recognise him.
+? Une femme ___ cheveux longs est entrée. | aux / des / les | العلامة المميزة: aux. | A distinctive feature: aux.
+? Il devait avoir la ___, comme mon père. | soixantaine / soixante / soixantième | تقريبًا ستون: la soixantaine. | About sixty: la soixantaine.
+? Elle était vêtue ___ rouge. | de / à / avec | vêtu de. | vêtu de.
+? Il a une ___ sur la joue gauche. | cicatrice / plainte / peine | ندبة: cicatrice. | A scar: cicatrice.
+? Il mesurait ___ les deux mètres. | dans / à / entre | تقريبًا: dans les. | About: dans les.
+? Pourriez-vous le ___ sur une photo ? | reconnaître / connaître / renaître | يتعرف عليه: reconnaître. | To recognise: reconnaître.
+
+@words W2 | الحقوق والحريات | Rights and freedoms
+les droits de l'homme | حقوق الإنسان | human rights | Elle défend les droits de l'homme. | تدافع عن حقوق الإنسان. | She defends human rights. | ✊
+la liberté d'expression | حرية التعبير | freedom of speech | La liberté d'expression a des limites. | لحرية التعبير حدود. | Freedom of speech has limits. | 🗣️
+la peine de mort | عقوبة الإعدام | death penalty | La France a aboli la peine de mort en 1981. | ألغت فرنسا عقوبة الإعدام عام 1981. | France abolished the death penalty in 1981. | 🚫
+une réforme | إصلاح | reform | Le gouvernement prépare une réforme. | تحضّر الحكومة إصلاحًا. | The government is preparing a reform. | 🛠️
+un vote | تصويت | vote | Le résultat dépend d'un vote. | تتوقف النتيجة على تصويت. | The result depends on a vote. | 🗳️
+un député | نائب | member of parliament | Il a écrit à un député. | كتب إلى نائب. | He wrote to an MP. | 🏛️
+la vie privée | الحياة الخاصة | privacy | La loi protège la vie privée. | يحمي القانون الحياة الخاصة. | The law protects privacy. | 🔒
+abolir | يلغي | to abolish | Il a fallu abolir l'esclavage. | كان يجب إلغاء العبودية. | Slavery had to be abolished. | ⛓️‍💥
+appliquer | يطبّق | to apply, to enforce | Il faut appliquer la loi. | يجب تطبيق القانون. | The law must be enforced. | 📏
+revendiquer | يطالب بـ | to demand, to claim | Ils viennent revendiquer leurs droits. | يأتون ليطالبوا بحقوقهم. | They've come to demand their rights. | 📣
+en vigueur | ساري المفعول | in force | Cette règle est en vigueur depuis mai. | هذه القاعدة سارية منذ أيار. | This rule has been in force since May. | ✅
+arbitraire | تعسفي | arbitrary | C'est une décision arbitraire. | هذا قرار تعسفي. | It's an arbitrary decision. | 🎲
+* Le {vote} aura lieu mardi. | سيجري التصويت الثلاثاء. | The vote will take place on Tuesday.
+* Cette loi n'est pas {appliquée}. | هذا القانون غير مطبَّق. | This law isn't enforced.
+* Les {députés} ont rejeté la {réforme}. | رفض النواب الإصلاح. | The MPs rejected the reform.
+* Les femmes {revendiquent} un salaire égal. | تطالب النساء بأجر متساوٍ. | Women are demanding equal pay.
+* On a {aboli} ce privilège en 1789. | أُلغي هذا الامتياز عام 1789. | This privilege was abolished in 1789.
+* Une arrestation {arbitraire} a choqué le pays. | صدم توقيف تعسفي البلد. | An arbitrary arrest shocked the country.
+
+@lesson G1 | Le passif et ses cousins | المبني للمجهول وأقاربه | The passive and its cousins
+intro | المبني للمجهول ليس الطريقة الوحيدة: se voir، se faire، se laisser، on. | The passive isn't the only way: se voir, se faire, se laisser, on.
+sum | être + participe + par / de. se faire + مصدر. se voir + مصدر. il est interdit de… | être + participle + par / de. se faire + infinitive. se voir + infinitive. il est interdit de…
+# par ou de ? | par أم de؟ | par or de?
+rule | par مع الفعل والحدث: arrêté par la police. de مع الشعور والوصف: aimé de tous. | par with actions: arrêté par la police. de with feelings and states: aimé de tous.
+rule | بعد de تختفي du / des: entouré d'arbres، couvert de neige. | After de, du / des disappear: entouré d'arbres, couvert de neige.
+rule | لا مجهول لأفعال à: On lui a répondu، لا Il a été répondu. | No passive for verbs with à: On lui a répondu, never Il a été répondu.
+- respecté de tous | يحترمه الجميع | respected by all
+- accompagné de | برفقة | accompanied by
+- suivi de | يتبعه | followed by
+- être jugé par | يحاكمه | to be tried by
+> Le juge est respecté de tous ses collègues. | يحترم القاضي كل زملائه. | The judge is respected by all their colleagues.
+> L'accusé est arrivé, accompagné de son avocate. | وصل المتهم برفقة محاميته. | The defendant arrived with his lawyer.
+? La loi a été votée ___ les députés. | par / de / avec | حدث: par. | An action: par.
+? Le jardin est entouré ___ murs. | de / des / aux | حالة: de بلا أداة. | A state: de with no article.
+? Le discours sera suivi ___ débat. | d'un / un / à un | العبارة: suivi de. | The phrase: suivi de.
+? Il a été condamné ___ le tribunal de Lyon. | par / de / à | حدث: par. | An action: par.
+? On ___ a demandé son nom. | lui / l' / le | demander à quelqu'un: lui. | demander à quelqu'un: lui.
+? Les toits étaient couverts ___ neige. | de / par / de la | العبارة: couvert de. | The phrase: couvert de.
+# se voir, se faire, se laisser | صيغ أخرى للمجهول | Other passive forms
+rule | se faire + مصدر = يحدث له أو يطلبه: Il s'est fait arrêter. | se faire + infinitive = to get …ed: Il s'est fait arrêter.
+rule | se voir + مصدر (رسمي): Elle s'est vu refuser l'entrée = رُفض دخولها. | se voir + infinitive (formal): Elle s'est vu refuser l'entrée = she was refused entry.
+rule | se laisser + مصدر = يترك غيره يفعل: Il se laisse convaincre. | se laisser + infinitive = to let oneself be: Il se laisse convaincre.
+- se faire licencier | يُطرد من العمل | to get laid off
+- se voir accorder | يُمنح | to be granted
+- se laisser faire | يستسلم لما يحدث | to let oneself be pushed around
+- se faire entendre | يُسمع صوته | to make oneself heard
+> Elle s'est vu accorder l'asile en deux mois. | مُنحت اللجوء في شهرين. | She was granted asylum within two months.
+> Ne te laisse pas faire, défends tes droits ! | لا تسكت، دافع عن حقوقك! | Don't be pushed around, stand up for your rights!
+? Il s'est ___ licencier après vingt ans. | fait / faite / faire | se faire + مصدر. | se faire + infinitive.
+? Le candidat s'est ___ refuser le poste. | vu / vue / voir | se voir + مصدر. | se voir + infinitive.
+? Ne te ___ pas impressionner ! | laisse / laisses / laisser | أمر مع tu: laisse. | Imperative with tu: laisse.
+? Les manifestants veulent se faire ___. | entendre / entendus / entendu | se faire + مصدر. | se faire + infinitive.
+? Elle s'est laissé ___ par le vendeur. | convaincre / convaincue / convaincu | se laisser + مصدر. | se laisser + infinitive.
+? « Il s'est fait mordre » = un chien l'___ mordu. | a / est / ait | مبني للمعلوم: l'a mordu. | Active: l'a mordu.
+
+@lesson G2 | Le bon mot après le verbe | الحرف الصحيح بعد الفعل | The right word after the verb
+intro | accuser de، condamner à، s'opposer à: كل فعل يحفظ حرفه. | accuser de, condamner à, s'opposer à: each verb keeps its own preposition.
+sum | accuser qqn de، empêcher qqn de، obliger qqn à، s'opposer à، avoir droit à، avoir le droit de. | accuser qqn de, empêcher qqn de, obliger qqn à, s'opposer à, avoir droit à, avoir le droit de.
+# Verbe + quelqu'un + de / à | فعل + شخص + de أو à | Verb + someone + de / à
+rule | de: accuser، empêcher، soupçonner، féliciter، persuader quelqu'un de. | de: accuser, empêcher, soupçonner, féliciter, persuader quelqu'un de.
+rule | à: obliger، encourager، autoriser، condamner، aider quelqu'un à. | à: obliger, encourager, autoriser, condamner, aider quelqu'un à.
+rule | مع demander، interdire، permettre: à quelqu'un de: J'ai demandé à Léa de sortir. | demander, interdire, permettre: à quelqu'un de: J'ai demandé à Léa de sortir.
+- soupçonner de | يشتبه به في | to suspect of
+- persuader de | يقنع بـ | to persuade to
+- encourager à | يشجع على | to encourage to
+- autoriser à | يسمح لـ | to allow to
+> On le soupçonne d'avoir menti au juge. | يُشتبه بأنه كذب على القاضي. | He's suspected of having lied to the judge.
+> Mon avocate m'a encouragé à parler. | شجعتني محاميتي على الكلام. | My lawyer encouraged me to speak.
+? Il est accusé ___ vol. | de / à / pour | accuser de. | accuser de.
+? La loi oblige les conducteurs ___ s'arrêter. | à / de / pour | obliger quelqu'un à. | obliger quelqu'un à.
+? Elle a persuadé son frère ___ revenir. | de / à / pour | persuader quelqu'un de. | persuader quelqu'un de.
+? Il a été condamné ___ six mois de prison. | à / de / pour | condamner à. | condamner à.
+? J'ai interdit ___ mes enfants de sortir. | à / pour / de | interdire à quelqu'un de. | interdire à quelqu'un de.
+? La pluie nous a empêchés ___ dormir. | de / à / par | empêcher de. | empêcher de.
+# Noms et adjectifs aussi | الأسماء والصفات أيضًا | Nouns and adjectives too
+rule | avoir droit à + اسم. avoir le droit de + مصدر. | avoir droit à + noun. avoir le droit de + infinitive.
+rule | الاسم يحفظ حرف الفعل: s'opposer à ← l'opposition à. lutter contre ← la lutte contre. | A noun keeps the verb's preposition: s'opposer à → l'opposition à. lutter contre → la lutte contre.
+- la lutte contre | النضال ضد | the fight against
+- le respect de | احترام | respect for
+- conforme à | مطابق لـ | in accordance with
+- responsable de | مسؤول عن | responsible for
+> Chacun a droit au respect de sa vie privée. | لكل شخص الحق في احترام حياته الخاصة. | Everyone has a right to privacy.
+> La lutte contre la corruption est longue. | النضال ضد الفساد طويل. | The fight against corruption is a long one.
+? Tu as ___ à deux jours de congé. | droit / le droit / les droits | avoir droit à + اسم. | avoir droit à + noun.
+? Vous n'avez pas ___ de fumer ici. | le droit / droit / du droit | avoir le droit de + مصدر. | avoir le droit de + infinitive.
+? La lutte ___ le racisme continue. | contre / à / de | lutter contre. | lutter contre.
+? Son opposition ___ la réforme est connue. | à / de / pour | s'opposer à. | s'opposer à.
+? Cet acte est conforme ___ la loi. | à / de / avec | conforme à. | conforme à.
+? Qui est responsable ___ cet accident ? | de / à / pour | responsable de. | responsable de.
+
+@lesson R1 | Le juré numéro sept | المحلَّف رقم سبعة | Juror number seven
+intro | مواطن عادي يُختار بالقرعة ليحكم في قضية. ماذا يشعر؟ | An ordinary citizen is drawn by lot to sit on a jury. How does it feel?
+sum | قرأنا شهادة شخصية عن العدالة من الداخل، وعن ثقل كلمة «نعم» أو «لا». | We read a personal account of justice from the inside, and the weight of a “yes” or a “no”.
+# Au tribunal | في المحكمة | In court
+rule | انتبه لتغير موقف الراوي بين البداية والنهاية. | Watch how the narrator's attitude changes between the start and the end.
+- un juré | محلَّف | a juror
+- le tirage au sort | القرعة | the drawing of lots
+- un verdict | حكم | a verdict
+- un doute | شك | a doubt
+> Je suis jardinier. Un matin, une lettre m'a appris que je serais juré. | أنا بستاني. ذات صباح أعلمتني رسالة أنني سأكون محلَّفًا. | I'm a gardener. One morning a letter told me I would be a juror.
+> J'ai d'abord cru à une erreur, puis j'ai cherché une excuse. | ظننت أولًا أنه خطأ، ثم بحثت عن عذر. | At first I thought it was a mistake, then I looked for an excuse.
+> Le premier jour, j'étais sûr que l'accusé était coupable : il avait l'air dur. | في اليوم الأول كنت متأكدًا أن المتهم مذنب: كان يبدو قاسيًا. | On the first day I was sure the defendant was guilty: he looked hard.
+> Le troisième jour, un détail a tout changé : une montre en avance de dix minutes. | في اليوم الثالث غيّر تفصيل كل شيء: ساعة متقدمة عشر دقائق. | On the third day one detail changed everything: a watch that was ten minutes fast.
+> Dans la petite salle, nous avons parlé pendant neuf heures. | في القاعة الصغيرة تكلمنا تسع ساعات. | In the small room we talked for nine hours.
+> « S'il reste un doute, il doit profiter à l'accusé », nous avait dit la présidente. | كانت الرئيسة قد قالت لنا: «إن بقي شك فيجب أن يكون لصالح المتهم». | “If a doubt remains, it must benefit the accused,” the presiding judge had told us.
+> Il a été acquitté. Depuis, je me méfie des visages et je regarde les montres. | بُرّئ. ومنذ ذلك الحين أحذر من الأحكام على الوجوه وأنظر إلى الساعات. | He was acquitted. Since then I distrust faces and I look at watches.
+? Le narrateur est ___. | jardinier / juge / avocat | Je suis jardinier. | Je suis jardinier.
+? Au début, il ne voulait pas ___. | être juré / parler au juge / travailler | j'ai cherché une excuse. | j'ai cherché une excuse.
+? Le premier jour, il jugeait l'accusé sur ___. | son visage / son passé / ses paroles | il avait l'air dur. | il avait l'air dur.
+? Le détail important concernait ___. | l'heure / le lieu / l'arme | une montre en avance de dix minutes. | une montre en avance de dix minutes.
+? Les jurés ont discuté ___ heures. | neuf / dix / trois | pendant neuf heures. | pendant neuf heures.
+? Si l'on doute, l'accusé doit être ___. | acquitté / condamné / jugé à nouveau | il doit profiter à l'accusé. | il doit profiter à l'accusé.
+# Changer d'avis | نغيّر رأينا | Changing your mind
+rule | croire à = يصدّق وجود الشيء: J'ai cru à une erreur. avoir l'air + صفة = يبدو. | croire à = to believe it's: J'ai cru à une erreur. avoir l'air + adjective = to look.
+rule | profiter à quelqu'un = يفيده. profiter de quelque chose = يستفيد منه. | profiter à quelqu'un = to benefit someone. profiter de quelque chose = to make the most of.
+- croire à une blague | يظنها مزحة | to think it's a joke
+- avoir l'air sûr de soi | يبدو واثقًا | to look self-confident
+- sur les apparences | بحسب المظاهر | by appearances
+- peser ses mots | يزن كلامه | to weigh one's words
+> Il ne faut pas juger les gens sur les apparences. | يجب ألا نحكم على الناس بحسب المظاهر. | You shouldn't judge people by appearances.
+> J'ai cru à une blague quand il m'a appelé. | ظننتها مزحة حين اتصل بي. | I thought it was a joke when he rang me.
+? Elle a l'___ inquiète. | air / aire / aise | العبارة: avoir l'air. | The phrase: avoir l'air.
+? Cette loi profite ___ plus riches. | aux / des / les | يفيدهم: profiter à. | It benefits them: profiter à.
+? On juge souvent les gens ___ les apparences. | sur / de / à | العبارة: juger sur. | The phrase: juger sur.
+? Au début, j'ai cru ___ un accident. | à / en / de | croire à. | croire à.
+? Pèse tes ___ avant de parler. | mots / doutes / montres | العبارة: peser ses mots. | The phrase: peser ses mots.
+
+@lesson Q1 | Révision : unité 58 | مراجعة الوحدة 58 | Review: unit 58
+intro | مراجعة العدالة والمبني للمجهول وحروف الجر. | Review of justice, the passive and prepositions.
+sum | راجعنا الوحدة 58. التالي: التكنولوجيا والذكاء الاصطناعي. | Unit 58 reviewed. Next: technology and artificial intelligence.
+words
+# Dire le droit | نقول الحق | Stating the law
+rule | par + حدث، de + حالة. se faire / se voir + مصدر. accuser de، condamner à. | par + action, de + state. se faire / se voir + infinitive. accuser de, condamner à.
+- nul n'est censé ignorer la loi | لا يُعذر أحد بجهل القانون | ignorance of the law is no excuse
+- être censé | يُفترض أن | to be supposed to
+- à l'unanimité | بالإجماع | unanimously
+- en toute légalité | بشكل قانوني تمامًا | quite legally
+> Tu es censé arriver à huit heures, pas à neuf ! | يُفترض أن تصل الساعة الثامنة لا التاسعة! | You're supposed to arrive at eight, not nine!
+> La réforme a été adoptée à l'unanimité. | أُقرّ الإصلاح بالإجماع. | The reform was passed unanimously.
+? Faute de preuves, il a été ___. | acquitté / condamné / aboli | لا أدلة: acquitté. | No evidence: acquitté.
+? Elle s'est ___ voler sa voiture. | fait / faite / vue | se faire + مصدر: fait لا يتغير. | se faire + infinitive: fait never changes.
+? On l'accuse ___. | d'avoir triché / à avoir triché / pour avoir triché | accuser de + مصدر ماضٍ. | accuser de + past infinitive.
+? Vous êtes ___ porter un casque. | censé / sensé / censurer | يُفترض: être censé. | Supposed to: être censé.
+? Cette loi est en ___ depuis 1905. | vigueur / rigueur / valeur | العبارة: en vigueur. | The phrase: en vigueur.
+? Nous avons droit ___ une explication. | à / de / pour | avoir droit à. | avoir droit à.
+? Le vieux maire était aimé ___ tous. | de / à / avec | شعور: aimé de. | A feeling: aimé de.
+? Après le vol, elle a ___ plainte. | porté / fait / mis | العبارة: porter plainte. | The phrase: porter plainte.

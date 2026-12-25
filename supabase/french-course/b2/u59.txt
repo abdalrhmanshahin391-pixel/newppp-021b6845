@@ -1,0 +1,204 @@
+@unit 59 | التكنولوجيا والذكاء الاصطناعي | Technology and AI
+
+@words W1 | العالم الرقمي | The digital world
+l'intelligence artificielle | الذكاء الاصطناعي | artificial intelligence | L'intelligence artificielle traduit ce texte. | يترجم الذكاء الاصطناعي هذا النص. | Artificial intelligence is translating this text. | 🤖
+le numérique | المجال الرقمي | digital technology | Le numérique change nos métiers. | يغيّر المجال الرقمي مهننا. | Digital technology is changing our jobs. | 💻
+un piratage | قرصنة | hacking | La banque a subi un piratage. | تعرّض البنك لقرصنة. | The bank was hacked. | 🏴‍☠️
+une identité | هوية | identity | On lui a volé une identité en ligne. | سُرقت منه هوية على الإنترنت. | He had an online identity stolen. | 🪪
+la reconnaissance faciale | التعرف على الوجه | facial recognition | La reconnaissance faciale ouvre la porte. | يفتح التعرف على الوجه الباب. | Facial recognition opens the door. | 😐
+un objet connecté | جهاز متصل بالإنترنت | smart device | Cette montre est un objet connecté. | هذه الساعة جهاز متصل. | This watch is a smart device. | ⌚
+la surveillance | المراقبة | surveillance | La surveillance est partout. | المراقبة في كل مكان. | Surveillance is everywhere. | 📹
+programmer | يبرمج | to program | Elle a appris à programmer seule. | تعلمت البرمجة وحدها. | She taught herself to program. | ⌨️
+automatiser | يؤتمت | to automate | On peut automatiser cette tâche. | يمكن أتمتة هذه المهمة. | This task can be automated. | ⚙️
+se déconnecter | يقطع الاتصال | to log off, to unplug | Il faut savoir se déconnecter. | يجب أن نعرف كيف نقطع الاتصال. | You need to know when to unplug. | 🔌
+obsolète | قديم لم يعد صالحًا | obsolete | Mon téléphone est déjà obsolète. | صار هاتفي قديمًا من الآن. | My phone is already obsolete. | 📟
+fulgurant | سريع جدًا | lightning-fast | Le succès a été fulgurant. | كان النجاح سريعًا جدًا. | Success came like lightning. | ⚡
+* Nos données ont été volées lors d'un {piratage}. | سُرقت بياناتنا خلال قرصنة. | Our data were stolen in a hack.
+* Le week-end, je me {déconnecte}. | أقطع الاتصال في عطلة الأسبوع. | At weekends I unplug.
+* L'usine a {automatisé} l'emballage. | أتمت المصنع التغليف. | The factory has automated packaging.
+* Ces appareils deviennent vite {obsolètes}. | تصير هذه الأجهزة قديمة بسرعة. | These devices soon become obsolete.
+* Les caméras de {surveillance} filment la rue. | تصوّر كاميرات المراقبة الشارع. | The surveillance cameras film the street.
+* Il {programme} des jeux depuis l'âge de dix ans. | يبرمج ألعابًا منذ كان في العاشرة. | He's been programming games since he was ten.
+
+@lesson S1 | Avantages et risques | الفوائد والمخاطر | Benefits and risks
+intro | نتكلم عن أداة جديدة: بماذا تفيد، وماذا تهدد، وأين نضع الحد. | Talking about a new tool: what it's good for, what it threatens and where to draw the line.
+sum | L'outil permet de… / Encore faut-il que… / Le revers de la médaille, c'est que… | L'outil permet de… / Encore faut-il que… / Le revers de la médaille, c'est que…
+# Ce que ça apporte | ما الذي يقدّمه | What it brings
+rule | permettre de، faciliter، faire gagner du temps، rendre + صفة. | permettre de, faciliter, faire gagner du temps, rendre + adjective.
+rule | rendre + صفة = يجعل: Ça rend le travail plus agréable. لا نقول faire + صفة. | rendre + adjective = to make: Ça rend le travail plus agréable. Not faire + adjective.
+- faciliter | يسهّل | to make easier
+- rendre possible | يجعله ممكنًا | to make possible
+- faire gagner du temps | يوفّر الوقت | to save time
+- à portée de main | في متناول اليد | within reach
+- un gain de temps | توفير للوقت | a time saver
+> Cette application rend les démarches plus simples. | يجعل هذا التطبيق المعاملات أبسط. | This app makes paperwork simpler.
+> Le savoir du monde entier est à portée de main. | معرفة العالم كله في متناول اليد. | The world's knowledge is within reach.
+? Cet outil ___ la vie plus facile. | rend / fait / donne | rendre + صفة. | rendre + adjective.
+? Ça nous a ___ gagner deux heures. | fait / rendu / permis | العبارة: faire gagner du temps. | The phrase: faire gagner du temps.
+? Le logiciel permet ___ corriger ses fautes. | de / à / pour | permettre de. | permettre de.
+? Tout est à portée de ___. | main / pied / vue | العبارة: à portée de main. | The phrase: à portée de main.
+? C'est un énorme ___ de temps. | gain / gagne / bénéfice | العبارة: un gain de temps. | The phrase: un gain de temps.
+? Le bruit me ___ nerveux. | rend / rends / fait | الفاعل le bruit. | The subject is le bruit.
+# Ce que ça menace | ما الذي يهدده | What it threatens
+rule | العيب: le revers de la médaille، un effet pervers، au détriment de. | The downside: le revers de la médaille, un effet pervers, au détriment de.
+rule | encore faut-il que + subjonctif = بشرط أن. | encore faut-il que + subjonctif = but only if.
+- le revers de la médaille | الوجه الآخر | the other side of the coin
+- au détriment de | على حساب | at the expense of
+- mettre en danger | يعرّض للخطر | to endanger
+- fixer des limites | يضع حدودًا | to set limits
+> On gagne en vitesse, au détriment de la qualité. | نربح السرعة على حساب الجودة. | We gain in speed, at the expense of quality.
+> C'est utile, encore faut-il que tout le monde y ait accès. | هذا مفيد، بشرط أن يصل إليه الجميع. | It's useful, but only if everyone has access to it.
+? C'est rapide, mais le ___ de la médaille, c'est le prix. | revers / retour / dos | العبارة: le revers de la médaille. | The phrase: le revers de la médaille.
+? Il travaille trop, au ___ de sa santé. | détriment / profit / moyen | على حساب: au détriment de. | At the expense of: au détriment de.
+? Encore faut-il que nous le ___. | sachions / savons / saurons | encore faut-il que + subjonctif. | encore faut-il que + subjonctif.
+? Il est temps de ___ des limites. | fixer / fixant / fixé | temps de + مصدر. | temps de + infinitive.
+? Ces lunettes connectées ___ en danger la vie privée. | mettent / met / mettre | الفاعل جمع. | The subject is plural.
+? Je me méfie ___ ces applications. | de / à / par | se méfier de. | se méfier de.
+
+@words W2 | الإنسان والآلة | People and machines
+un prototype | نموذج أولي | prototype | Ce robot est un prototype. | هذا الروبوت نموذج أولي. | This robot is a prototype. | 🛠️
+une puce | شريحة إلكترونية | chip | Le chien porte une puce. | يحمل الكلب شريحة. | The dog has a chip. | 🔲
+une avarie | عطل | breakdown, damage | Le satellite a eu une avarie. | أصاب القمر الصناعي عطل. | The satellite had a malfunction. | 🛰️
+la main-d'œuvre | اليد العاملة | labour, workforce | La main-d'œuvre manque ici. | تنقص اليد العاملة هنا. | There's a shortage of labour here. | 👷
+l'éthique | الأخلاقيات | ethics | L'éthique doit guider la science. | يجب أن تقود الأخلاقيات العلم. | Ethics must guide science. | 🧭
+un exploit | إنجاز كبير | feat | Battre la machine, c'est un exploit. | التغلب على الآلة إنجاز كبير. | Beating the machine is a feat. | 🏅
+une crainte | خوف، قلق | fear | J'ai une crainte : perdre mon emploi. | عندي خوف: أن أفقد عملي. | I have one fear: losing my job. | 😟
+concevoir | يصمّم، يتصور | to design, to conceive | Il veut concevoir un avion sans pilote. | يريد أن يصمّم طائرة بلا طيار. | He wants to design a pilotless plane. | ✏️
+surpasser | يتفوق على | to outdo, to surpass | La machine peut surpasser l'homme aux échecs. | يمكن أن تتفوق الآلة على الإنسان في الشطرنج. | Machines can outdo people at chess. | ♟️
+imiter | يقلّد | to imitate | Ce programme sait imiter une voix. | يعرف هذا البرنامج كيف يقلّد صوتًا. | This program can imitate a voice. | 🦜
+autonome | ذاتي التشغيل، مستقل | autonomous, independent | Une voiture autonome roule sans conducteur. | تسير السيارة ذاتية القيادة بلا سائق. | A self-driving car needs no driver. | 🚘
+sophistiqué | متطور | sophisticated | C'est un système sophistiqué. | هذا نظام متطور. | It's a sophisticated system. | 🎛️
+* Cette {puce} contient toutes vos informations. | تحوي هذه الشريحة كل معلوماتكم. | This chip holds all your information.
+* Des ingénieurs ont {conçu} ce pont. | صمّم مهندسون هذا الجسر. | Engineers designed this bridge.
+* Elle a {surpassé} tous ses rivaux. | تفوقت على كل منافسيها. | She outdid all her rivals.
+* Mes {craintes} étaient justifiées. | كانت مخاوفي مبررة. | My fears were justified.
+* L'enfant {imite} le chat. | يقلّد الطفل القط. | The child is imitating the cat.
+* Marcher sur la Lune fut un {exploit}. | كان المشي على القمر إنجازًا كبيرًا. | Walking on the Moon was a feat.
+
+@lesson G1 | Les propositions participiales | جمل باسم المفعول والفاعل | Participle clauses
+intro | «بعد أن انتهى العمل...» في كلمتين: Le travail fini, … | “Once the work was done…” in two words: Le travail fini, …
+sum | ayant fini، étant parti = بعد أن. Le film fini، on sort. Une fois rentré… vu، étant donné. | ayant fini, étant parti = having…. Le film fini, on sort. Une fois rentré… vu, étant donné.
+# ayant fini, étant parti | بعد أن أنهى، بعد أن غادر | having finished, having left
+rule | ayant / étant + participe = قبل الفعل الرئيسي: Ayant lu le mode d'emploi، il a compris. | ayant / étant + participle = before the main verb: Ayant lu le mode d'emploi, il a compris.
+rule | المطابقة مع étant: Étant arrivées en retard، elles sont restées debout. | Agreement with étant: Étant arrivées en retard, elles sont restées debout.
+rule | يمكن حذف étant: Épuisée، elle s'est assise. | étant can be dropped: Épuisée, elle s'est assise.
+- ayant perdu sa clé | بعد أن أضاع مفتاحه | having lost his key
+- s'étant trompé | بعد أن أخطأ | having made a mistake
+- n'ayant rien reçu | لأنه لم يستلم شيئًا | having received nothing
+- partis à l'aube | وقد غادروا عند الفجر | having left at dawn
+> N'ayant pas reçu de réponse, nous vous écrivons à nouveau. | بما أننا لم نستلم جوابًا نكتب إليكم ثانية. | Not having had a reply, we are writing to you again.
+> S'étant trompée de train, elle est arrivée à minuit. | بما أنها أخطأت القطار وصلت عند منتصف الليل. | Having taken the wrong train, she arrived at midnight.
+? ___ perdu son mot de passe, il a dû appeler. | Ayant / Étant / Avoir | perdre مع avoir. | perdre takes avoir.
+? ___ parti trop tôt, je n'ai pas vu la fin. | Étant / Ayant / Été | partir مع être. | partir takes être.
+? ___ n'ayant répondu, la réunion est annulée. | Personne / Quelqu'un / Rien | لا أحد: personne. | Nobody: personne.
+? Étant ___ hier, elles dorment encore. | rentrées / rentrée / rentré | المطابقة مع elles. | Agreement with elles.
+? S'___ blessé, le joueur est sorti. | étant / ayant / est | الانعكاسي مع être. | Reflexive takes être.
+? ___ pas compris, il a levé la main. | N'ayant / N'étant / Ne ayant | comprendre مع avoir. | comprendre takes avoir.
+# Le travail fini, … | وبعد أن انتهى العمل... | The work done, …
+rule | لها فاعلها الخاص: La nuit tombée، les lampes s'allument. | It has its own subject: La nuit tombée, les lampes s'allument.
+rule | une fois / sitôt / à peine + participe: Une fois installé، le logiciel se met à jour. | une fois / sitôt / à peine + participle: Une fois installé, le logiciel se met à jour.
+rule | عبارات ثابتة لا تتطابق: vu، étant donné، y compris، excepté + اسم. | Fixed, with no agreement before a noun: vu, étant donné, y compris, excepté.
+- une fois rentrés | بعد عودتنا | once back home
+- la nuit tombée | بعد حلول الليل | once night had fallen
+- vu les circonstances | نظرًا للظروف | given the circumstances
+- y compris | بما في ذلك | including
+> Une fois branchée, la machine démarre toute seule. | بعد وصلها بالكهرباء تعمل الآلة وحدها. | Once plugged in, the machine starts by itself.
+> Vu les risques, nous préférons attendre. | نظرًا للمخاطر نفضّل الانتظار. | Given the risks, we'd rather wait.
+? Une fois le repas ___, ils ont discuté. | terminé / terminée / terminant | repas مذكر مفرد. | repas is masculine singular.
+? La nuit ___, le village s'endort. | tombée / tombé / tombe | nuit مؤنث. | nuit is feminine.
+? ___ la pluie, le match est reporté. | Vu / Vue / Voir | vu قبل الاسم لا يتغير. | vu before a noun never changes.
+? Tout le monde était là, y ___ mes parents. | compris / comprises / comprend | y compris قبل الاسم ثابت. | y compris before a noun is fixed.
+? Une fois ___, les photos ont été envoyées. | triées / triés / trier | photos مؤنث جمع. | photos is feminine plural.
+? À peine ___, il a allumé son ordinateur. | rentré / rentrer / rentrant | à peine + participe. | à peine + participle.
+
+@lesson G2 | Opposer deux faits | نقابل بين أمرين | Contrasting two facts
+intro | بينما، على عكس، بدلًا من أن: نضع فكرتين وجهًا لوجه. | Whereas, unlike, instead of: setting two ideas face to face.
+sum | tandis que، alors que + indicatif. contrairement à، à l'inverse de. au lieu de + مصدر. or. | tandis que, alors que + indicative. contrairement à, à l'inverse de. au lieu de + infinitive. or.
+# tandis que, contrairement à | بينما، على عكس | whereas, unlike
+rule | tandis que، alors que + indicatif: L'un parle، tandis que l'autre écoute. | tandis que, alors que + indicative: L'un parle, tandis que l'autre écoute.
+rule | contrairement à، à l'inverse de، à la différence de + اسم. | contrairement à, à l'inverse de, à la différence de + noun.
+- tandis que | بينما | whereas
+- contrairement à | على عكس | unlike, contrary to
+- à la différence de | بخلاف | unlike
+- d'une part… d'autre part | من ناحية... ومن ناحية أخرى | on the one hand… on the other
+> Contrairement à ce qu'on croit, les robots se trompent aussi. | على عكس ما نظن، الروبوتات تخطئ أيضًا. | Contrary to what people think, robots make mistakes too.
+> Elle programme, tandis que lui dessine les écrans. | هي تبرمج بينما هو يصمم الشاشات. | She does the programming while he designs the screens.
+? Contrairement ___ son frère, il est timide. | à / de / que | contrairement à. | contrairement à.
+? Il dort, tandis ___ nous travaillons. | que / de / quand | tandis que. | tandis que.
+? À la différence ___ chats, les chiens obéissent. | des / aux / les | à la différence de + les = des. | à la différence de + les = des.
+? Contrairement à ce ___ tu dis, c'est gratuit. | que / qui / dont | العبارة: contrairement à ce que. | The phrase: contrairement à ce que.
+? L'été est sec, alors que l'hiver ___ pluvieux. | est / soit / serait | alors que + indicatif. | alors que + indicative.
+? D'une part il est cher, d'autre ___ il est lent. | part / côté / fois | العبارة: d'autre part. | The phrase: d'autre part.
+# au lieu de, quitte à, or | بدلًا من، ولو، والحال أن | instead of, even if, yet
+rule | au lieu de، loin de + مصدر: Loin de nous aider، ça complique tout. | au lieu de, loin de + infinitive: Loin de nous aider, ça complique tout.
+rule | or = والحال أن: يقدّم معلومة تغيّر النتيجة: Il dit être seul ; or، j'ai vu deux verres. | or = now, yet: a fact that changes things: Il dit être seul ; or, j'ai vu deux verres.
+- au lieu de crier | بدلًا من الصراخ | instead of shouting
+- loin de… | بدلًا من أن... بالعكس | far from
+- or | والحال أن | now, yet
+- à défaut de | في غياب | for want of
+> On nous promet la liberté ; or, on nous surveille. | يَعِدوننا بالحرية، والحال أنهم يراقبوننا. | We're promised freedom; yet we're being watched.
+> Loin de disparaître, le livre papier résiste. | بدلًا من أن يختفي، الكتاب الورقي يصمد. | Far from disappearing, printed books are holding on.
+? Au lieu ___ te plaindre, agis ! | de / que / à | au lieu de + مصدر. | au lieu de + infinitive.
+? Loin de ___, le problème s'aggrave. | disparaître / disparaissant / disparu | loin de + مصدر. | loin de + infinitive.
+? Il jure qu'il était chez lui ; ___, on l'a vu au port. | or / donc / car | معلومة تناقض: or. | A fact against: or.
+? À ___ de pain, on mangera du riz. | défaut / défense / faute | في غياب: à défaut de. | For want of: à défaut de.
+? Au lieu de ___ à pied, prenons un taxi. | rentrer / rentrons / rentrés | au lieu de + مصدر. | au lieu de + infinitive.
+? ___ de m'énerver, cette remarque m'a fait rire. | Loin / Près / Peu | العكس حصل: loin de. | The opposite happened: loin de.
+
+@lesson R1 | Lettre à mon robot | رسالة إلى روبوتي | A letter to my robot
+intro | رسالة ساخرة من شخص إلى آلته. ما الذي يريده فعلًا؟ | A tongue-in-cheek letter from a person to their machine. What do they really want?
+sum | فهمنا السخرية: الكاتب يشكر الآلة ليقول إنه يشتاق إلى البشر. | We got the irony: the writer thanks the machine to say that they miss people.
+# Cher robot… | عزيزي الروبوت... | Dear robot…
+rule | السخرية: المكتوب غير المقصود. اسأل: هل هو راضٍ فعلًا؟ | Irony: what is written isn't what is meant. Ask: is the writer really happy?
+- un reproche | عتاب | a reproach
+- anticiper | يستبق | to anticipate
+- se tromper de | يخطئ في | to get the wrong …
+- désormais | من الآن فصاعدًا | from now on
+> Cher robot, depuis ton arrivée, je n'ai plus rien à faire. | عزيزي الروبوت، منذ وصولك لم يعد عندي ما أفعله. | Dear robot, since you arrived I have nothing left to do.
+> Tu commandes le lait avant même que j'aie ouvert le frigo. | تطلب الحليب حتى قبل أن أفتح الثلاجة. | You order the milk before I've even opened the fridge.
+> Tu choisis ma musique, tu connais mes humeurs, tu ne m'interromps jamais. | تختار موسيقاي وتعرف مزاجي ولا تقاطعني أبدًا. | You choose my music, you know my moods, you never interrupt me.
+> Contrairement à mon frère, tu ne te trompes jamais de date d'anniversaire. | على عكس أخي لا تخطئ أبدًا في تاريخ عيد الميلاد. | Unlike my brother, you never get my birthday wrong.
+> Hier, pourtant, il m'a appelé avec deux jours de retard. | ومع ذلك اتصل بي أمس متأخرًا يومين. | Yesterday, though, he rang me two days late.
+> Nous avons parlé une heure, nous nous sommes disputés, puis nous avons ri. | تكلمنا ساعة وتشاجرنا ثم ضحكنا. | We talked for an hour, argued, then laughed.
+> Alors voilà : désormais, le lait, je l'achèterai moi-même. | إذن: من الآن فصاعدًا سأشتري الحليب بنفسي. | So there it is: from now on, I'll buy the milk myself.
+? Le robot commande le lait ___. | très tôt / trop tard / à midi | avant même que j'aie ouvert le frigo. | avant même que j'aie ouvert le frigo.
+? Le frère de l'auteur ___. | oublie les dates / n'appelle jamais / travaille avec lui | avec deux jours de retard. | avec deux jours de retard.
+? La conversation avec le frère a duré ___. | une heure / deux jours / dix minutes | Nous avons parlé une heure. | Nous avons parlé une heure.
+? Pendant l'appel, ils ___. | se sont disputés / ont pleuré / ont cuisiné | nous nous sommes disputés. | nous nous sommes disputés.
+? L'auteur décide de ___. | faire ses courses / vendre le robot / déménager | le lait, je l'achèterai moi-même. | le lait, je l'achèterai moi-même.
+? Le vrai sujet de la lettre, c'est ___. | le contact humain / le prix du lait / la musique | يفضّل أخاه رغم عيوبه. | He prefers his brother, faults and all.
+# Le ton ironique | النبرة الساخرة | The ironic tone
+rule | avant même que + subjonctif = حتى قبل أن. moi-même، toi-même = بنفسي، بنفسك. | avant même que + subjonctif = before … even. moi-même, toi-même = myself, yourself.
+rule | désormais = من الآن. jusqu'ici = حتى الآن. | désormais = from now on. jusqu'ici = so far.
+- moi-même | بنفسي | myself
+- eux-mêmes | بأنفسهم | themselves
+- jusqu'ici | حتى الآن | so far
+- voilà pourquoi | لهذا السبب | that is why
+> Ils ont réparé la machine eux-mêmes. | أصلحوا الآلة بأنفسهم. | They mended the machine themselves.
+> Jusqu'ici, tout va bien. | حتى الآن كل شيء بخير. | So far, so good.
+? Elle a tout fait elle-___. | même / mêmes / seul | مفرد: elle-même. | Singular: elle-même.
+? ___, je fermerai la porte à clé. | Désormais / Jusqu'ici / Autrefois | من الآن: désormais. | From now on: désormais.
+? Il est parti avant même que je ___ parler. | puisse / peux / pourrai | avant que + subjonctif. | avant que + subjonctif.
+? Elle s'est trompée ___ salle. | de / à / la | se tromper de. | se tromper de.
+? Nous l'avons construit nous-___. | mêmes / même / propres | جمع: nous-mêmes. | Plural: nous-mêmes.
+
+@lesson Q1 | Révision : unité 59 | مراجعة الوحدة 59 | Review: unit 59
+intro | مراجعة التكنولوجيا وجمل المفعول والمقابلة. | Review of technology, participle clauses and contrast.
+sum | راجعنا الوحدة 59. التالي: التاريخ والزمن. | Unit 59 reviewed. Next: history and time.
+words
+# L'homme et la machine | الإنسان والآلة | Man and machine
+rule | ayant fini = بعد أن أنهى. rendre + صفة. contrairement à، au lieu de. | ayant fini = having finished. rendre + adjective. contrairement à, au lieu de.
+- à l'ère numérique | في العصر الرقمي | in the digital age
+- tourner en rond | يدور في حلقة | to go round in circles
+- du jour au lendemain | بين ليلة وضحاها | overnight
+- sur mesure | على المقاس | made to measure
+> Du jour au lendemain, le métier a disparu. | اختفت المهنة بين ليلة وضحاها. | The job vanished overnight.
+> Ayant tout automatisé, l'usine tourne la nuit. | بعد أتمتة كل شيء يعمل المصنع ليلًا. | Having automated everything, the factory runs at night.
+? ___ terminé la mise à jour, l'appareil redémarre. | Ayant / Étant / Eu | terminer مع avoir. | terminer takes avoir.
+? La machine ___ ce travail inutile. | rend / fait / donne | rendre + صفة. | rendre + adjective.
+? Une voiture ___ n'a pas besoin de conducteur. | autonome / obsolète / fulgurante | بلا سائق: autonome. | No driver: autonome.
+? Au lieu ___, il préfère dicter. | d'écrire / qu'écrire / à écrire | au lieu de + مصدر. | au lieu de + infinitive.
+? Son métier a disparu du jour au ___. | lendemain / soir / matin | العبارة: du jour au lendemain. | The phrase: du jour au lendemain.
+? Contrairement ___ hommes, les machines ne dorment pas. | aux / des / les | contrairement à + les = aux. | contrairement à + les = aux.
+? Qui a ___ ce moteur ? – Un ingénieur jordanien. | conçu / concevoir / conçus | participe: conçu. | The participle: conçu.
+? Une fois la porte ___, il est sorti. | ouverte / ouvert / ouvrant | porte مؤنث. | porte is feminine.

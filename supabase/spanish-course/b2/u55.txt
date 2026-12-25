@@ -1,0 +1,211 @@
+@unit 55 | الأدب والقصص | Literature and stories
+
+@words W1 | الرواية والراوي | The novel and its narrator
+el narrador | الراوي | narrator | El narrador no lo sabe todo. | الراوي لا يعرف كل شيء. | The narrator doesn't know everything. | 🗣️
+el villano | الشخصية الشريرة | villain | Al final, el villano se arrepiente. | في النهاية يندم الشرير. | In the end, the villain is sorry. | 🦹
+la trama | الحبكة | plot | La trama es sencilla, pero funciona. | الحبكة بسيطة لكنها ناجحة. | The plot is simple, but it works. | 🕸️
+el desenlace | خاتمة القصة | ending, outcome | Nadie se imagina el desenlace. | لا أحد يتخيّل الخاتمة. | Nobody can guess the ending. | 🎬
+el relato | الحكاية القصيرة | short story, tale | Es un relato de apenas tres páginas. | إنها حكاية من ثلاث صفحات فقط. | It's a tale of barely three pages. | 📄
+la intriga | التشويق | suspense, intrigue | La intriga aumenta en cada página. | يزداد التشويق مع كل صفحة. | The suspense grows with every page. | 🔦
+el fragmento | المقطع | extract | Leyó un fragmento en voz alta. | قرأ مقطعًا بصوت عالٍ. | He read an extract aloud. | ✂️
+la biografía | السيرة | biography | Estoy leyendo la biografía de una exploradora. | أقرأ سيرة مستكشِفة. | I'm reading the biography of a woman explorer. | 👤
+hojear | يتصفّح (كتابًا) | to leaf through | Me gusta hojear los libros antes de comprarlos. | أحب أن أتصفّح الكتب قبل شرائها. | I like leafing through books before I buy them. | 📖
+narrar | يروي | to narrate | Sabe narrar con mucho humor. | يعرف كيف يروي بروح مرحة. | He knows how to narrate with great humour. | 🔥
+releer | يعيد القراءة | to reread | Cada verano me gusta releer ese libro. | كل صيف أحب أن أعيد قراءة ذلك الكتاب. | Every summer I like to reread that book. | 🔁
+cautivador | آسر، يسحر القارئ | captivating | Tiene un estilo cautivador. | له أسلوب آسر. | He has a captivating style. | 🧲
+* La {trama} se complica en el segundo capítulo. | تتعقّد الحبكة في الفصل الثاني. | The plot thickens in the second chapter.
+* La autora {narra} la vida de tres vecinas. | تروي الكاتبة حياة ثلاث جارات. | The author tells the lives of three neighbours.
+* {Hojeé} la revista mientras esperaba. | تصفّحت المجلة وأنا أنتظر. | I leafed through the magazine while I waited.
+* El {villano} es más interesante que el héroe. | الشرير أكثر إثارة للاهتمام من البطل. | The villain is more interesting than the hero.
+* He {releído} la carta cien veces. | أعدت قراءة الرسالة مئة مرة. | I've reread the letter a hundred times.
+* Prefiero los {relatos} cortos a las novelas. | أفضّل الحكايات القصيرة على الروايات. | I prefer short tales to novels.
+
+@lesson S1 | Comentar una novela | التعليق على رواية | Talking about a novel
+intro | نقول عمّ يتحدث الكتاب، وأين يجري، ومن يرويه، ثم رأينا فيه من دون أن نكشف النهاية. | Saying what a book is about, where it's set and who tells it, then what we thought, without giving away the ending.
+sum | Trata de… / Está ambientada en… / Está narrada en primera persona. / Me enganchó. / Se me hizo larga. | Trata de… / Está ambientada en… / Está narrada en primera persona. / Me enganchó. / Se me hizo larga.
+# ¿De qué trata? | عمّ يتحدث؟ | What is it about?
+rule | الموضوع: tratar de: La novela trata de dos hermanas. | The subject: tratar de: La novela trata de dos hermanas.
+rule | المكان والزمان: Está ambientada en El Cairo de los años veinte. | Place and time: Está ambientada en El Cairo de los años veinte.
+rule | الراوي: Está narrada en primera persona / en tercera persona. | The narrator: Está narrada en primera persona / en tercera persona.
+- tratar de | يتحدث عن | to be about
+- estar ambientado en | تدور أحداثه في | to be set in
+- transcurrir | يجري (زمن الأحداث) | to take place (over time)
+- constar de | يتألف من | to consist of
+- en primera persona | بضمير المتكلم | in the first person
+> La novela trata de un cartero que lee cartas ajenas. | تتحدث الرواية عن ساعي بريد يقرأ رسائل غيره. | The novel is about a postman who reads other people's letters.
+> La historia transcurre en una sola noche. | تجري القصة في ليلة واحدة. | The story takes place in a single night.
+? La novela trata ___ dos hermanas separadas. | de / en / con | الموضوع: tratar de. | The subject: tratar de.
+? La novela está ___ en el Madrid de los años cincuenta. | ambientada / ambientado / ambiente | la novela مؤنث: ambientada. | la novela is feminine: ambientada.
+? La historia está narrada ___ primera persona. | en / de / por | العبارة: en primera persona. | The phrase: en primera persona.
+? ¿De qué ___ el libro? – De un viaje en barco. | trata / cuenta / dice | العبارة: ¿De qué trata? | The phrase: ¿De qué trata?
+? Todo ___ en un solo día, de la mañana a la noche. | transcurre / recorre / consta | مدة الأحداث: transcurrir. | How long events last: transcurrir.
+? El libro consta ___ doce capítulos. | de / en / por | يتألف من: constar de. | To consist of: constar de.
+# ¿Qué te ha parecido? | ما رأيك فيه؟ | What did you think of it?
+rule | شدّك الكتاب: Me enganchó desde la primera página. | It hooked you: Me enganchó desde la primera página.
+rule | مللت منه: Se me hizo larga. لم يؤثر فيك: El final me dejó frío / fría. | It bored you: Se me hizo larga. It left you cold: El final me dejó frío / fría.
+rule | لا تفسد المفاجأة: No te cuento el final. | Don't spoil it: No te cuento el final.
+- enganchar | يشدّ القارئ | to hook (a reader)
+- se me hizo larga | بدت لي طويلة مملة | it dragged for me
+- me dejó frío | لم يؤثر فيّ | it left me cold
+- no me lo esperaba | لم أتوقع ذلك | I didn't see it coming
+- te la recomiendo | أنصحك بها | I recommend it to you
+> Me enganchó tanto que perdí el autobús. | شدّتني كثيرًا حتى فاتتني الحافلة. | It hooked me so much that I missed the bus.
+> Los personajes son buenos, pero el final me dejó fría. | الشخصيات جيدة، لكن النهاية لم تؤثر فيّ. | The characters are good, but the ending left me cold.
+? La novela me ___ desde la primera página. | enganchó / enganché / enganche | الفاعل la novela: enganchó. | The subject is la novela: enganchó.
+? Se me ___ larga: tardé meses en acabarla. | hizo / puso / dio | العبارة: hacerse largo. | The phrase: hacerse largo.
+? Te la recomiendo si te ___ las historias lentas. | gustan / gusten / gusta | si + indicativo، والفاعل las historias. | si + indicativo; the subject is las historias.
+? Dice Salma: «El final me dejó ___». | fría / frío / fríamente | سلمى امرأة: fría. | Salma is a woman: fría.
+? No me ___ ese final: ¡qué sorpresa! | esperaba / espero / esperara | العبارة: no me lo esperaba. | The phrase: no me lo esperaba.
+? No sigas, por favor: no me ___ el final. | cuentes / cuentas / contar | أمر منفي مع tú: no me cuentes. | A negative command with tú: no me cuentes.
+
+@words W2 | الأجواء والحواس | Atmosphere and the senses
+la penumbra | الضوء الخافت | half-light, gloom | Se quedó sentada en la penumbra. | بقيت جالسة في الضوء الخافت. | She sat on in the half-light. | 🕯️
+el aroma | العبير | aroma | El aroma del café llenaba la casa. | كان عبير القهوة يملأ البيت. | The aroma of coffee filled the house. | ☕
+el susurro | الهمس | whisper | Se oyó un susurro detrás de la cortina. | سُمع همس خلف الستارة. | A whisper was heard behind the curtain. | 🤫
+la niebla | الضباب | fog | La niebla borraba las casas. | كان الضباب يمحو البيوت. | The fog was blotting out the houses. | 🌫️
+la brisa | النسيم | breeze | Una brisa suave movía las hojas. | كان نسيم لطيف يحرّك الأوراق. | A soft breeze was stirring the leaves. | 🍃
+el crujido | الصرير، الطقطقة | creak | El crujido de la escalera me despertó. | أيقظني صرير الدرج. | The creak of the stairs woke me up. | 🪜
+el olfato | حاسة الشم | sense of smell | Los perros tienen un olfato increíble. | للكلاب حاسة شم مدهشة. | Dogs have an incredible sense of smell. | 👃
+áspero | خشن | rough | El papel era grueso y áspero. | كان الورق سميكًا وخشنًا. | The paper was thick and rough. | 🧱
+ensordecedor | يصمّ الآذان | deafening | El ruido del agua era ensordecedor. | كان صوت الماء يصمّ الآذان. | The roar of the water was deafening. | 📢
+acariciar | يداعب بيده، يربّت على | to stroke | Le gusta acariciar al gato mientras lee. | يحب أن يداعب القط وهو يقرأ. | He likes stroking the cat while he reads. | 🐈
+intuir | يحسّ بالأمر قبل أن يعرفه | to sense | Empezó a intuir que algo iba mal. | بدأ يحسّ بأن شيئًا ليس على ما يرام. | He began to sense that something was wrong. | 🔮
+estremecerse | يرتجف (بردًا أو تأثرًا) | to shiver, to shudder | Lo vi estremecerse de frío. | رأيته يرتجف من البرد. | I saw him shiver with cold. | 🥶
+* Hablaban en {susurros} para no despertarlo. | كانوا يتكلمون همسًا كي لا يوقظوه. | They spoke in whispers so as not to wake him.
+* Tenía las manos {ásperas} de trabajar la tierra. | كانت يداه خشنتين من العمل في الأرض. | His hands were rough from working the land.
+* Se {estremeció} al leer la última línea. | ارتجفت حين قرأت السطر الأخير. | She shivered as she read the last line.
+* {Intuyó} el peligro y cerró la puerta. | أحسّ بالخطر فأغلق الباب. | He sensed the danger and shut the door.
+* Entre la {niebla} apareció un barco. | ظهرت سفينة وسط الضباب. | A ship appeared out of the fog.
+* La {brisa} traía olor a mar. | كان النسيم يحمل رائحة البحر. | The breeze carried the smell of the sea.
+
+@lesson G1 | El cual, lo cual, cuyo | الذي، وهو ما، الذي له... | Which, which fact, whose
+intro | أدوات وصل أكثر أناقة من que، نحتاج إليها في الأدب والكتابة، خصوصًا بعد حروف الجر الطويلة. | Relatives more elegant than que, useful in literature and writing, above all after long prepositions.
+sum | la mesa sobre la cual… / Llegó tarde, lo cual me molestó. / una autora cuyos libros… | la mesa sobre la cual… / Llegó tarde, lo cual me molestó. / una autora cuyos libros…
+# El cual y el que | el cual و el que | el cual and el que
+rule | بعد حرف جر: el que أو el cual، ويتوافق مع الاسم: la casa en la que / en la cual nací. | After a preposition: el que or el cual, agreeing with the noun: la casa en la que / en la cual nací.
+rule | بعد الحروف الطويلة نفضّل el cual: delante del cual، según la cual، gracias a los cuales. | After long prepositions el cual is preferred: delante del cual, según la cual, gracias a los cuales.
+rule | للكمية: la mayoría de los cuales، dos de las cuales. | For quantities: la mayoría de los cuales, dos de las cuales.
+- detrás de la cual | التي خلفها | behind which
+- durante el cual | الذي في أثنائه | during which
+- muchos de los cuales | الذين كثير منهم | many of whom
+- el motivo por el cual | السبب الذي لأجله | the reason why
+> Hubo un silencio durante el cual nadie se movió. | ساد صمت لم يتحرك خلاله أحد. | There was a silence during which nobody moved.
+> Tiene ocho nietos, dos de los cuales viven en Lima. | عنده ثمانية أحفاد، يعيش اثنان منهم في ليما. | He has eight grandchildren, two of whom live in Lima.
+? La ventana desde ___ miraba daba al mar. | la cual / el cual / lo cual | la ventana مؤنث: la cual. | la ventana is feminine: la cual.
+? Escribió diez cartas, la mayoría de ___ se perdió. | las cuales / los cuales / cuyas | cartas مؤنث جمع: las cuales. | cartas is feminine plural: las cuales.
+? El puente debajo ___ dormían los gatos ya no existe. | del cual / de la cual / de lo cual | el puente مذكر: debajo del cual. | el puente is masculine: debajo del cual.
+? Son los amigos gracias a ___ publicó su primer relato. | los cuales / las cuales / cuales | الأداة لازمة: gracias a los cuales. | The article is needed: gracias a los cuales.
+? Hay una leyenda según ___ el pozo no tiene fondo. | la cual / lo cual / el cual | la leyenda مؤنث: según la cual. | la leyenda is feminine: según la cual.
+? El cajón en ___ guardaba las llaves estaba vacío. | el que / lo que / la que | el cajón مذكر: en el que. | el cajón is masculine: en el que.
+# Lo cual y cuyo | lo cual و cuyo | lo cual and cuyo
+rule | lo cual / lo que يعودان إلى الجملة كلها: Llegó tarde، lo cual me molestó. | lo cual / lo que refer to the whole clause: Llegó tarde, lo cual me molestó.
+rule | cuyo = الذي له، ويتوافق مع ما بعده: una autora cuyos libros me gustan. | cuyo = whose, agreeing with what follows: una autora cuyos libros me gustan.
+rule | cuyo بلا أداة بعده: cuya casa، لا cuya la casa. | No article after cuyo: cuya casa, not cuya la casa.
+- por lo cual | لذلك، وبناءً عليه | for which reason
+- lo cual es raro | وهذا غريب | which is strange
+- cuyo nombre | الذي اسمه | whose name
+- en cuya casa | الذي في بيته | in whose house
+> Era un pueblo cuyo nombre no recuerdo. | كانت قرية لا أذكر اسمها. | It was a village whose name I don't remember.
+> Nadie contestó, lo cual aumentó la intriga. | لم يجب أحد، وهو ما زاد التشويق. | Nobody answered, which added to the suspense.
+? Llegó dos horas tarde, ___ me molestó mucho. | lo cual / la cual / el cual | يعود إلى الجملة كلها: lo cual. | It refers to the whole clause: lo cual.
+? Es un autor ___ libros se leen en todo el mundo. | cuyos / cuyo / los cuales | يتوافق مع libros: cuyos. | It agrees with libros: cuyos.
+? La escritora, ___ hijo es actor, vive en Lima. | cuyo / cuya / quien | يتوافق مع hijo لا مع la escritora. | It agrees with hijo, not with la escritora.
+? No contestaba nadie, por ___ volví a llamar. | lo que / el que / la que | لذلك: por lo que. | For that reason: por lo que.
+? Es una novela en ___ páginas se huele el mar. | cuyas / cuya / las cuales | يتوافق مع páginas: cuyas. | It agrees with páginas: cuyas.
+? En «Se rio, lo cual me alegró», «lo cual» se refiere a ___. | toda la frase anterior / una persona / un objeto | lo cual يعود إلى الجملة كلها. | lo cual refers to the whole clause.
+
+@lesson G2 | Los tiempos del relato | أزمنة الحكاية | The tenses of storytelling
+intro | الراوي يختار الزمن كما يختار المصوّر الضوء: مشهد، ثم حدث، ثم عودة إلى الوراء، ثم نظرة إلى المستقبل. | A storyteller picks tenses as a photographer picks light: the scene, the event, a look back, a glimpse of the future.
+sum | المشهد: imperfecto. الحدث: indefinido. ما سبقه: había + participio. ما سيأتي بعده: condicional. | The scene: imperfecto. The event: indefinido. What came before: había + participio. What was still to come: condicional.
+# Escenario, acción, recuerdo | المشهد والحدث والذكرى | Scene, action, memory
+rule | المشهد والعادة: imperfecto: Llovía y la calle estaba vacía. | Scene and habit: imperfecto: Llovía y la calle estaba vacía.
+rule | ما يدفع القصة إلى الأمام: indefinido: De pronto se abrió la puerta. | What moves the story on: indefinido: De pronto se abrió la puerta.
+rule | ما حدث قبل ذلك: había + participio: Alguien había apagado la luz. | What happened before that: había + participio: Alguien había apagado la luz.
+- de pronto | فجأة | suddenly
+- de golpe | دفعة واحدة، بعنف | all at once
+- mientras tanto | في هذه الأثناء | meanwhile
+- hasta entonces | حتى ذلك الحين | until then
+> Dormía cuando oyó un crujido: alguien había entrado. | كان نائمًا حين سمع صريرًا: كان أحد قد دخل. | He was asleep when he heard a creak: someone had come in.
+> Mientras tanto, en el puerto, la niebla crecía. | في هذه الأثناء كان الضباب يزداد في الميناء. | Meanwhile, down at the harbour, the fog was growing.
+? Cuando salí de casa, ___ muchísimo frío. | hacía / hizo / hará | وصف المشهد: imperfecto. | Describing the scene: imperfecto.
+? La puerta se abrió de golpe y ___ un desconocido. | entró / entraba / entre | حدث مفاجئ: indefinido. | A sudden event: indefinido.
+? Buscó el anillo, pero alguien ya se lo ___ llevado. | había / hubo / haya | قبل البحث: había llevado. | Before the search: había llevado.
+? Mientras ella ___, sonó el teléfono. | leía / leyó / leerá | فعل مستمر قطعه حدث: leía. | An action in progress, interrupted: leía.
+? De niños, en casa siempre ___ a las nueve. | cenábamos / cenaremos / cenemos | عادة في الماضي: imperfecto. | A habit in the past: imperfecto.
+? Leyó la carta, la dobló y la ___ en el bolsillo. | guardó / guardaba / había guardado | أحداث متتالية: indefinido. | One event after another: indefinido.
+# Saltos en el tiempo | قفزات في الزمن | Jumps in time
+rule | المستقبل داخل القصة: condicional: Nunca volvería a verla. | The future inside the story: condicional: Nunca volvería a verla.
+rule | في الحكاية تتغيّر الكلمات: mañana ← al día siguiente، ayer ← el día anterior. | Time words change in a story: mañana → al día siguiente, ayer → el día anterior.
+rule | بعد مدة: al cabo de una hora. قبل ذلك بعامين: dos años antes. | After a while: al cabo de una hora. Two years earlier: dos años antes.
+- al día siguiente | في اليوم التالي | the next day
+- la víspera | عشيّة ذلك اليوم | the day before, the eve
+- al cabo de | بعد مرور | after (some time)
+- años más tarde | بعد سنوات | years later
+> Aquella tarde conoció al hombre que cambiaría su vida. | في ذلك المساء تعرّفت إلى الرجل الذي سيغيّر حياتها. | That afternoon she met the man who would change her life.
+> Al cabo de un mes llegó una carta sin firma. | بعد شهر وصلت رسالة بلا توقيع. | After a month an unsigned letter arrived.
+? Se despidieron. Ella aún no sabía que nunca más lo ___. | vería / vio / vea | المستقبل داخل القصة: condicional. | The future inside the story: condicional.
+? Llegó un lunes; al día ___, empezó a nevar. | siguiente / próximo / mañana | في الحكاية: al día siguiente. | In a story: al día siguiente.
+? Se casaron en 1950. Dos años ___, nació Julia. | después / próximos / pasados | بعد ذلك بعامين: dos años después. | Two years on: dos años después.
+? ___ cabo de una hora, volvió la luz. | Al / En / Por | العبارة: al cabo de. | The phrase: al cabo de.
+? El examen era el martes; la ___, no pudo dormir. | víspera / época / hora | الليلة السابقة: la víspera. | The night before: la víspera.
+? Hasta ___, nadie había abierto aquel baúl. | entonces / luego / pronto | حتى ذلك الحين: hasta entonces. | Until then: hasta entonces.
+
+@lesson R1 | La nota en el margen | ملاحظة على الهامش | The note in the margin
+intro | قصة قصيرة جدًا: قارئ وحيد، ومكتبة في يوم ممطر، وملاحظات بقلم الرصاص. | A very short story: a lonely reader, a library on a rainy day, and notes in pencil.
+sum | قرأنا قصة قصيرة تبنيها الحواس، وتعلّمنا oler a وsaber a وfiarse de. | We read a very short story built on the senses, and learned oler a, saber a and fiarse de.
+# Página doce | الصفحة الثانية عشرة | Page twelve
+rule | انتبه إلى الروائح والأصوات: فيها مفتاح القصة. | Notice the smells and sounds: they hold the key to the story.
+- el polvo | الغبار | dust
+- el jardinero | البستاني | the gardener
+- un anciano | رجل مسنّ | an old man
+- pelar | يقشّر | to peel
+> Llovía sobre la biblioteca, y en la sala solo se oía el crujido de mi silla. | كانت تمطر على المكتبة، ولم يكن يُسمع في القاعة إلا صرير كرسيّي. | Rain fell on the library; in the room, only the creak of my chair could be heard.
+> Abrí una novela que nadie había pedido desde 1987. Olía a polvo y a naranja. | فتحت رواية لم يطلبها أحد منذ 1987. كانت تفوح منها رائحة الغبار والبرتقال. | I opened a novel nobody had asked for since 1987. It smelled of dust and orange.
+> En la página doce, alguien había escrito a lápiz: «No te fíes del jardinero». | في الصفحة 12 كان أحد قد كتب بالرصاص: «لا تثق بالبستاني». | On page twelve someone had written in pencil: “Don't trust the gardener.”
+> En la cuarenta: «Te lo dije». En la noventa: «Levanta la vista, ya cierran». | في الأربعين: «قلت لك». في التسعين: «ارفع نظرك، سيغلقون الآن». | On page forty: “I told you so.” On page ninety: “Look up, they're closing.”
+> La levanté. Al otro lado de la mesa, un anciano pelaba una naranja. | رفعت نظري. على الجانب الآخر من الطاولة كان رجل مسنّ يقشّر برتقالة. | I looked up. Across the table, an old man was peeling an orange.
+> «¿Por qué página vas?», me susurró. «El jardinero era yo». | همس لي: «إلى أي صفحة وصلت؟ البستاني كان أنا». | “What page are you on?” he whispered. “The gardener was me.”
+? Al empezar la historia, en la sala había ___. | mucho silencio / mucha gente / música | في النص: solo se oía el crujido de mi silla. | The text: solo se oía el crujido de mi silla.
+? La novela llevaba ___ sin que nadie la pidiera. | muchos años / una semana / doce días | في النص: desde 1987. | The text: desde 1987.
+? Las notas estaban escritas ___. | a lápiz / con tinta roja / a máquina | في النص: había escrito a lápiz. | The text: había escrito a lápiz.
+? La primera nota aconseja no confiar en ___. | el jardinero / la bibliotecaria / el lector | في النص: No te fíes del jardinero. | The text: No te fíes del jardinero.
+? El olor a ___ nos hace pensar que el anciano escribió las notas. | naranja / café / lluvia | الرواية تفوح برائحة البرتقال، والعجوز يقشّر برتقالة. | The novel smells of orange, and the old man is peeling one.
+? Al final, el anciano dice que es ___. | un personaje del libro / el director / el autor | في النص: El jardinero era yo. | The text: El jardinero era yo.
+# Con los cinco sentidos | بالحواس الخمس | With all five senses
+rule | الرائحة والطعم مع a: Huele a naranja. Sabe a limón. | Smell and taste take a: Huele a naranja. Sabe a limón.
+rule | الثقة: fiarse de = confiar en: No te fíes de él. | Trust: fiarse de = confiar en: No te fíes de él.
+rule | أداة الكتابة: a lápiz، a mano، a máquina. | How it's written: a lápiz, a mano, a máquina.
+- oler a | تفوح منه رائحة | to smell of
+- saber a | طعمه مثل | to taste of
+- levantar la vista | يرفع نظره | to look up
+- al otro lado de | على الجانب الآخر من | on the other side of
+> La casa olía a madera y a pan caliente. | كانت تفوح من البيت رائحة الخشب والخبز الساخن. | The house smelled of wood and hot bread.
+> Me fío más de tus ojos que de tus palabras. | أثق بعينيك أكثر مما أثق بكلماتك. | I trust your eyes more than your words.
+? La cocina olía ___ pan recién hecho. | a / de / en | oler a. | oler a.
+? Esta sopa no sabe ___ nada: ponle sal. | a / de / por | saber a. | saber a.
+? No te fíes ___ él: miente a menudo. | de / en / a | fiarse de. | fiarse de.
+? Escribió la nota ___ lápiz. | a / de / en | العبارة: a lápiz. | The phrase: a lápiz.
+? Vive al otro ___ de la calle. | lado / parte / borde | العبارة: al otro lado de. | The phrase: al otro lado de.
+? ¿Por ___ página vas? – Por la noventa. | qué / quién / cómo | قبل اسم: qué. | Before a noun: qué.
+
+@lesson Q1 | Repaso: unidad 55 | مراجعة الوحدة 55 | Review: unit 55
+intro | مراجعة كلمات الرواية والحواس، وel cual وlo cual وcuyo، وأزمنة الحكاية. | Review of novel and sense words, el cual, lo cual and cuyo, and the tenses of storytelling.
+sum | راجعنا الوحدة 55. التالي: الهجرة والهوية. | Unit 55 reviewed. Next: migration and identity.
+words
+# Érase una vez | كان يا ما كان | Once upon a time
+rule | lo cual للجملة كلها، وcuyo يتوافق مع ما بعده. | lo cual for a whole clause; cuyo agrees with what follows.
+rule | المشهد: era، había. الحدث: entró. ما سبقه: había entrado. ما سيأتي: entraría. | Scene: era, había. Event: entró. Before it: había entrado. Still to come: entraría.
+- érase una vez | كان يا ما كان | once upon a time
+- entre líneas | بين السطور | between the lines
+- de principio a fin | من البداية إلى النهاية | from beginning to end
+- un libro de bolsillo | كتاب جيب | a paperback
+> Lo leí de principio a fin en un solo viaje. | قرأته من البداية إلى النهاية في رحلة واحدة. | I read it from beginning to end in a single journey.
+> Hay que leer entre líneas para entender al narrador. | يجب أن نقرأ ما بين السطور لنفهم الراوي. | You have to read between the lines to understand the narrator.
+? Es una novela ___ título no recuerdo. | cuyo / cuya / la cual | يتوافق مع título لا مع novela: cuyo. | It agrees with título, not with novela: cuyo.
+? Perdió el manuscrito, ___ lo obligó a empezar de nuevo. | lo cual / el cual / la cual | الجملة كلها: lo cual. | The whole clause: lo cual.
+? Llovía y las calles ___ vacías cuando llegó el tren. | estaban / estuvieron / estarían | وصف المشهد: imperfecto. | Describing the scene: imperfecto.
+? Fue su primer viaje; diez años después ___ el mundo entero. | habría recorrido / haya recorrido / recorra | مستقبل داخل القصة: condicional compuesto. | A future inside the story: the conditional perfect.
+? Encontró la caja, pero alguien la ___ vaciado antes. | había / hubo / haya | ما سبق الحدث: había + participio. | Before the event: había + participio.
+? No te cuento el ___: tienes que leer hasta la última página. | desenlace / narrador / fragmento | الخاتمة: el desenlace. | The ending: el desenlace.
+? La sala estaba en ___: apenas se veían las caras. | penumbra / brisa / crujido | ضوء خافت: la penumbra. | Dim light: la penumbra.
+? El jardín olía ___ jazmín. | a / de / en | oler a. | oler a.

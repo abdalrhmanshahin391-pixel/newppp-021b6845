@@ -13,6 +13,7 @@ export function footerColumns(ar: boolean, offersEnabled: boolean): FooterColumn
         { label: ar ? "محادثة حرة" : "Free conversation", to: "/rita-conversations" },
         { label: ar ? "محادثة حيّة" : "Live conversation", to: "/rita-live" },
         { label: ar ? "دروس يوزيوا" : "Uzywa's lessons", to: "/rita-lessons" },
+        { label: ar ? "من نحن" : "About us", to: "/about" },
       ],
     },
     {
@@ -27,6 +28,7 @@ export function footerColumns(ar: boolean, offersEnabled: boolean): FooterColumn
       heading: ar ? "البطاقات" : "Flashcards",
       links: [
         { label: ar ? "بطاقاتي" : "My flashcards", to: "/study" },
+        { label: ar ? "شادوينق" : "Shadowing", to: "/shadowing" },
         { label: ar ? "بطاقات مشتركة" : "Shared flashcards", to: "/share" },
         { label: ar ? "شارك مجموعة" : "Share a deck", to: "/share/new" },
       ],

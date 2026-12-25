@@ -1,9 +1,10 @@
 import { Link } from "@tanstack/react-router";
 import { BookObject, UzyraIcon } from "@/components/books/BookObject";
-import { LibraryTea } from "@/components/books/LibraryTea";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import type { BookLevel } from "@/lib/books";
 import { useShown } from "./ag-hooks";
+import { EmithLibraryFilm } from "./EmithLibraryFilm";
+import "@/components/books/library-dark.css";
 import "@/components/books/library-look.css";
 import "./home-library.css";
 
@@ -24,7 +25,13 @@ const med = (title: string, level: BookLevel, file: string): ShelfBook => ({
  * (public/book-covers), in the three groups a new visitor cares about. Fixed here so the home page
  * does not wait on the catalogue; the shelves link to /books for the live list.
  */
-const SHELVES: { key: string; title: Text; books: ShelfBook[] }[] = [
+const SHELVES: {
+  key: string;
+  title: Text;
+  /** Where the books come from and what they are for, when a visitor should know it. */
+  note?: Text;
+  books: ShelfBook[];
+}[] = [
   {
     key: "stories",
     title: { en: "Stories in German, written by Uzywa", ar: "قصص بالألماني من يوزيوا" },
@@ -79,6 +86,10 @@ const SHELVES: { key: string; title: Text; books: ShelfBook[] }[] = [
   {
     key: "medical",
     title: { en: "German medical books", ar: "كتب طب بالألماني" },
+    note: {
+      en: "Free-licence books from German Wikibooks (CC BY-SA 4.0), here for practising medical German. Not medical advice.",
+      ar: "كتب من ويكي بوكس الألماني برخصة مفتوحة (CC BY-SA 4.0)، للتدرّب على الألماني الطبي بس، ومش نصيحة طبية.",
+    },
     books: [
       med("Erste Hilfe", "B2", "erste-hilfe"),
       med("Anamnese und klinische Untersuchung", "B2", "anamnese-und-klinische-untersuchung"),
@@ -138,8 +149,8 @@ const SHELVES: { key: string; title: Text; books: ShelfBook[] }[] = [
 ];
 
 /**
- * The home page's library, in the library's own look (Dec 2026): the black of /books, its cup of
- * tea on two books, its heading, and shelves of the books that are really there, German stories
+ * The home page's library, in the library's own look (Dec 2026): the black of /books, Emith on
+ * her pile of books, its heading, and shelves of the books that are really there, German stories
  * by Uzywa and German medical books first. Under them, real screenshots of a book's page and of a
  * book open in the reader with Uzywa beside it.
  */
@@ -152,7 +163,7 @@ export function HomeLibrary() {
     <section className="uz-hl" dir={ar ? "rtl" : "ltr"} lang={lang} aria-labelledby="uz-hl-title">
       <div className="uz-hl-card lb lb-dark">
         <header className="uz-hl-head">
-          <LibraryTea />
+          <EmithLibraryFilm />
           <p className="uz-hl-kicker">
             <UzyraIcon size={14} />
             {t("Library", "المكتبة")}
@@ -207,6 +218,7 @@ export function HomeLibrary() {
                 ))}
               </div>
               <div className="bk-board" aria-hidden="true" />
+              {shelf.note && <p className="uz-hl-note">{shelf.note[lang]}</p>}
             </section>
           ))}
         </div>

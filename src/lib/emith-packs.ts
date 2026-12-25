@@ -1,8 +1,8 @@
-// Emith top-ups (20261204100000_emith_topups_board_requests.sql): Emith requests bought on top of a
-// plan's monthly ones. They never expire and are used after the month's own. Only subscribers buy
-// them. Since 20261210150000_emith_top_up_any_amount.sql one payment buys any number of steps of a
-// pack (250 for $3 a step, up to `max_quantity`), as often as the learner likes. Pure parts, tested
-// with node (emith-packs.test.ts).
+// Emith top-ups: Emith requests bought on top of a plan's monthly ones. They never expire and are
+// used after the month's own. Only subscribers buy them. Since 20261224110000_emith_top_up_packs.sql
+// there are four packs (250 for $2, 500 for $3, 1,000 for $5, 2,000 for $8): one purchase is one
+// pack, 2,000 requests at most, and a learner may buy again as often as they like. Prices always come
+// from the table, never from here. Pure parts, tested with node (emith-packs.test.ts).
 
 export type EmithPack = {
   slug: string;
@@ -10,11 +10,14 @@ export type EmithPack = {
   requests: number;
   price_cents: number;
   currency: string;
-  /** The most steps in one payment (emith_packs.max_quantity; 20 before that migration). */
+  /** The most of this pack in one payment (emith_packs.max_quantity; 1 for today's packs). */
   max_quantity?: number | null;
 };
 
-/** Steps in one payment when the pack does not say (before 20261210150000). */
+/** The most Emith requests one purchase may add. The next purchase may add as many again. */
+export const EMITH_MAX_PER_PURCHASE = 2000;
+
+/** Steps in one payment when a top-up does not say (extra call time is still sold in steps). */
 export const TOP_UP_MAX_STEPS = 20;
 
 /** Who may buy a top-up: a learner on a paid plan (or an admin). */
@@ -33,16 +36,54 @@ export function packPrice(pack: Pick<EmithPack, "price_cents" | "currency">): st
   return `${sym}${(cents / 100).toFixed(cents % 100 === 0 ? 0 : 2)}`;
 }
 
-/** What one request costs in the pack, in cents, to one decimal ("1.2¢"). */
-export function centsPerRequest(pack: Pick<EmithPack, "price_cents" | "requests">): string {
-  if (!pack.requests) return "";
-  const cents = pack.price_cents / pack.requests;
-  return `${cents.toFixed(cents >= 10 ? 0 : 1)}¢`;
+/** The packs a learner can pick, smallest first (nothing without a price or over the limit). */
+export function packsOnSale(packs: EmithPack[] | undefined): EmithPack[] {
+  return (packs ?? [])
+    .filter((p) => p.requests > 0 && p.price_cents > 0 && p.requests <= EMITH_MAX_PER_PURCHASE)
+    .sort((a, b) => a.requests - b.requests);
 }
 
-/** The pack sold on the pricing page: the cheapest active one (they come sorted). */
+/** The smallest pack on sale: what a top-up button starts from. */
 export function mainPack(packs: EmithPack[] | undefined): EmithPack | null {
-  return packs?.find((p) => p.requests > 0 && p.price_cents > 0) ?? null;
+  return packsOnSale(packs)[0] ?? null;
+}
+
+/**
+ * The pack a checkout address asks for. An address that names no pack on sale (an old link to 250
+ * requests a step, `?pack=emith_250&qty=4`, or "any pack") starts on the biggest one that gives no
+ * more than it asked for; the learner sees all of them there and picks.
+ */
+export function askedPack(
+  packs: EmithPack[] | undefined,
+  slug: string,
+  qty: unknown = 1,
+): EmithPack | null {
+  const sale = packsOnSale(packs);
+  const named = sale.find((p) => p.slug === slug);
+  if (named) return named;
+  const wanted = 250 * Math.max(1, Math.floor(Number(qty)) || 1);
+  return sale.filter((p) => p.requests <= wanted).at(-1) ?? sale[0] ?? null;
+}
+
+/** What a pack saves against buying the smallest one again and again, in cents (0: nothing). */
+export function packSaving(pack: EmithPack, packs: EmithPack[] | undefined): number {
+  const small = mainPack(packs);
+  if (!small || small.currency !== pack.currency) return 0;
+  const alone = (pack.requests / small.requests) * small.price_cents;
+  return Math.max(0, Math.floor(alone - pack.price_cents));
+}
+
+/** "250 for $2, 500 for $3, 1,000 for $5 or 2,000 for $8". */
+export function packsInWords(packs: EmithPack[] | undefined): string {
+  const each = packsOnSale(packs).map(
+    (p) => `${p.requests.toLocaleString("en-US")} for ${packPrice(p)}`,
+  );
+  return each.length > 1 ? `${each.slice(0, -1).join(", ")} or ${each.at(-1)}` : (each[0] ?? "");
+}
+
+/** How many of a pack one payment may hold: its own most, and never over 2,000 requests. */
+export function mostInOnePurchase(pack: Pick<EmithPack, "requests" | "max_quantity">): number {
+  return Math.min(maxSteps(pack), Math.floor(EMITH_MAX_PER_PURCHASE / Math.max(1, pack.requests)));
 }
 
 /** The most steps one payment may buy (1 to 100). */
@@ -57,23 +98,13 @@ export function clampSteps(pack: Pick<EmithPack, "max_quantity">, steps: unknown
   return Number.isFinite(n) ? Math.min(maxSteps(pack), Math.max(1, n)) : 1;
 }
 
-/** What `steps` steps of the pack add and cost. */
-export function stepsTotal(
-  pack: Pick<EmithPack, "requests" | "price_cents" | "currency">,
-  steps: number,
-): { requests: number; price_cents: number; currency: string } {
-  return {
-    requests: pack.requests * steps,
-    price_cents: pack.price_cents * steps,
-    currency: pack.currency,
-  };
+/** Where a pack is bought: `/checkout?pack=…`. */
+export function topUpHref(pack: Pick<EmithPack, "slug">): string {
+  return `/checkout?pack=${encodeURIComponent(pack.slug)}`;
 }
 
-/** Where a top-up is bought: `/checkout?pack=…`, with `&qty=…` past one step. */
-export function topUpHref(pack: Pick<EmithPack, "slug">, steps = 1): string {
-  const base = `/checkout?pack=${encodeURIComponent(pack.slug)}`;
-  return steps > 1 ? `${base}&qty=${Math.floor(steps)}` : base;
-}
+/** The checkout with every pack to pick from, for a button that knows none (a toast). */
+export const EMITH_TOP_UP_HREF = "/checkout?pack=emith";
 
 /** A plan that is paid for (price, yearly price or one-time price above zero). */
 export function isPaidPlan(

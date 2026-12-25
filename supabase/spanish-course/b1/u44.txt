@@ -1,0 +1,212 @@
+@unit 44 | المال والاستهلاك | Money and spending
+
+@words W1 | المال والبنك | Money and the bank
+la comisión | العمولة | fee, commission | El banco cobra una comisión muy alta. | يأخذ البنك عمولة عالية جدًا. | The bank charges a very high fee. | 🪙
+el préstamo | القرض | loan | Pidieron un préstamo para el taller. | طلبوا قرضًا للورشة. | They asked for a loan for the workshop. | 🏦
+la hipoteca | قرض السكن | mortgage | Les quedan diez años de hipoteca. | بقيت لهم عشر سنوات من قرض السكن. | They have ten years of mortgage left. | 🏠
+el presupuesto | الميزانية | budget | Mi presupuesto es de cien euros. | ميزانيتي مئة يورو. | My budget is a hundred euros. | 🧮
+el gasto | المصروف | expense | El alquiler es mi mayor gasto. | الإيجار هو أكبر مصروف عندي. | Rent is my biggest expense. | 💸
+los ingresos | الدخل | income | Mis ingresos cambian cada mes. | يتغيّر دخلي كل شهر. | My income changes every month. | 💵
+el saldo | الرصيد | balance (in an account) | ¿Puedo consultar mi saldo en el móvil? | هل يمكنني أن أرى رصيدي في الهاتف؟ | Can I check my balance on my phone? | 📱
+el recibo | الفاتورة (للخدمات)، الإيصال | bill, receipt | Ha llegado el recibo de la luz. | وصلت فاتورة الكهرباء. | The electricity bill has arrived. | 🧾
+ahorrar | يدّخر | to save (money) | Me gustaría ahorrar un poco más. | أودّ أن أدّخر أكثر قليلًا. | I'd like to save a bit more. | 🐷
+prestar | يُعير، يُقرض | to lend | ¿Me puedes prestar veinte euros? | هل يمكنك أن تُقرضني عشرين يورو؟ | Can you lend me twenty euros? | 🤲
+arruinarse | يفلس، يخسر كل ماله | to be ruined, to go broke | Nadie quiere arruinarse por una boda. | لا أحد يريد أن يفلس بسبب عرس. | Nobody wants to go broke over a wedding. | 📉
+permitirse | يقدر على ثمن شيء | to afford | No puede permitirse un viaje así. | لا يقدر على ثمن رحلة كهذه. | She can't afford a trip like that. | 🛫
+* ¿Cuánto has {ahorrado} este año? | كم ادّخرت هذه السنة؟ | How much have you saved this year?
+* Le {presté} mi bici y no me la ha devuelto. | أعرته دراجتي ولم يُعِدها إليّ. | I lent him my bike and he hasn't given it back.
+* No podemos {permitirnos} una casa con jardín. | لا نقدر على ثمن بيت بحديقة. | We can't afford a house with a garden.
+* Los {gastos} de este mes son demasiado altos. | مصاريف هذا الشهر عالية جدًا. | This month's expenses are too high.
+* El banco no nos ha dado el {préstamo}. | لم يعطنا البنك القرض. | The bank hasn't given us the loan.
+* Su tío se {arruinó} y tuvo que cerrar el taller. | أفلس عمّه واضطرّ إلى إغلاق الورشة. | His uncle went broke and had to close the workshop.
+
+@lesson S1 | Quiero poner una reclamación | أريد أن أقدّم شكوى | I'd like to make a complaint
+intro | اشترينا شيئًا وظهر فيه عيب: نشرح المشكلة، ونطلب الحل، ونصرّ على حقّنا بأدب. | Something we bought is faulty: we explain the problem, ask for a solution and insist politely.
+sum | Lo compré hace una semana y… / Quería devolverlo. / Me gustaría que me devolvieran el dinero. | Lo compré hace una semana y… / Quería devolverlo. / Me gustaría que me devolvieran el dinero.
+# Explicar el problema | نشرح المشكلة | Explaining the problem
+rule | نقول متى اشتريناه وما العيب: Lo compré hace una semana y ya no funciona. | Say when you bought it and what's wrong: Lo compré hace una semana y ya no funciona.
+rule | طلب مهذّب بالـ imperfecto: Quería cambiar estos zapatos. | A polite request with the imperfecto: Quería cambiar estos zapatos.
+rule | نعيد المال: devolver. نبدّل الشيء: cambiar por otro. | Give money back: devolver. Swap it: cambiar por otro.
+- No funciona bien. | لا يعمل جيّدًا. | It doesn't work properly.
+- Está roto. | هو مكسور. | It's broken.
+- Le falta una pieza. | تنقصه قطعة. | There's a piece missing.
+- el tique de compra | إيصال الشراء | the receipt
+- cambiar por otro | يبدّل بآخر | to swap for another
+> Buenas tardes, compré esta cafetera el sábado y le falta una pieza. | مساء الخير، اشتريت آلة القهوة هذه يوم السبت وتنقصها قطعة. | Good afternoon, I bought this coffee maker on Saturday and there's a piece missing.
+> Quería cambiar esta camisa por otra más grande. Aquí tiene el tique. | أريد أن أبدّل هذا القميص بآخر أكبر. تفضّل الإيصال. | I'd like to swap this shirt for a bigger one. Here's the receipt.
+? Compré esta lámpara ___ tres días y ya no enciende. | hace / desde / por | مدّة مضت: hace tres días. | Time ago: hace tres días.
+? Quería cambiar este jersey ___ uno azul. | por / para / en | شيء مقابل شيء: por. | One thing for another: por.
+? Esta silla está ___: no se puede usar. | rota / rompida / roto | silla مؤنثة، وparticipio romper هو roto. | silla is feminine, and the participle of romper is roto.
+? Al juguete le ___ dos piezas. | faltan / falta / falto | القطع جمع: faltan. | The pieces are plural: faltan.
+? Me queda pequeño, quería ___ y recuperar mi dinero. | devolverlo / prestarlo / ahorrarlo | نعيد الشيء إلى المحل: devolver. | Take it back to the shop: devolver.
+? El móvil es nuevo, pero ya no ___. | funciona / trabaja / sirven | الجهاز: funcionar، والناس: trabajar. | Machines: funcionar. People: trabajar.
+# Insistir con educación | نصرّ بأدب | Insisting politely
+rule | نطلب الحل: Me gustaría que me devolvieran el dinero. | Ask for a solution: Me gustaría que me devolvieran el dinero.
+rule | نذكّر بحقّنا: Tengo derecho a + مصدر. Según la garantía… | Mention your rights: Tengo derecho a + infinitive. Según la garantía…
+rule | في إسبانيا نطلب la hoja de reclamaciones إذا لم نصل إلى حل. | In Spain you can ask for la hoja de reclamaciones if there's no solution.
+- Tengo derecho a… | من حقّي أن… | I'm entitled to…
+- ¿Puedo hablar con el encargado? | هل يمكنني أن أكلّم المسؤول؟ | Can I speak to the manager?
+- Lo siento, no es posible. | آسف، هذا غير ممكن. | I'm sorry, it isn't possible.
+- Entiendo su enfado. | أتفهّم انزعاجك. | I understand why you're upset.
+- la hoja de reclamaciones | استمارة الشكاوى | the complaints form
+> Lo entiendo, pero tengo derecho a cambiarlo durante treinta días. | أفهم ذلك، لكن من حقّي أن أبدّله خلال ثلاثين يومًا. | I understand, but I have the right to exchange it within thirty days.
+> Si no hay solución, ¿me da la hoja de reclamaciones, por favor? | إن لم يكن هناك حل فهل تعطيني استمارة الشكاوى من فضلك؟ | If there's no solution, could I have the complaints form, please?
+? Me gustaría que me ___ el dinero. | devolvieran / devuelven / devolverán | me gustaría que + imperfecto de subjuntivo. | me gustaría que + imperfect subjunctive.
+? Tengo derecho ___ recibir una respuesta. | a / de / por | tener derecho a. | tener derecho a.
+? ¿Podría hablar ___ el encargado? | con / a / por | hablar con alguien. | hablar con alguien.
+? ¿Me da la hoja de ___? Quiero escribir lo que ha pasado. | reclamaciones / ingresos / préstamos | نكتب الشكوى فيها: reclamaciones. | You write complaints on it: reclamaciones.
+? Si no me ayudan, ___ a la oficina del consumidor. | iré / iría / fuera | si + presente ← futuro. | si + present → future.
+? Quiero que me ___ por qué no funciona. | expliquen / explican / explicarán | quiero que + subjuntivo. | quiero que + subjunctive.
+
+@words W2 | عادات الشراء والإعلانات | Shopping habits and advertising
+el consumidor | المستهلك | consumer | El consumidor tiene sus derechos. | للمستهلك حقوقه. | Consumers have their rights. | 🛒
+la reclamación | الشكوى الرسمية | complaint | Nadie contestó a mi reclamación. | لم يردّ أحد على شكواي. | Nobody answered my complaint. | 📮
+la garantía | الضمان | guarantee | La garantía cubre tres años. | يغطّي الضمان ثلاث سنوات. | The guarantee covers three years. | 🛡️
+el reembolso | استرداد المال | refund | El reembolso tarda una semana. | يستغرق استرداد المال أسبوعًا. | The refund takes a week. | 💶
+el defecto | العيب | fault, defect | La pantalla tiene un defecto. | في الشاشة عيب. | The screen has a fault. | 🔍
+la publicidad | الإعلانات، الدعاية | advertising | La publicidad nos hace comprar más. | تجعلنا الإعلانات نشتري أكثر. | Advertising makes us buy more. | 📢
+la marca | العلامة التجارية | brand | No me importa la marca. | لا تهمّني العلامة التجارية. | I don't care about the brand. | 🏷️
+la letra pequeña | الشروط المكتوبة بخط صغير | the small print | Lee siempre la letra pequeña. | اقرأ دائمًا الشروط الصغيرة. | Always read the small print. | 🔎
+de segunda mano | مستعمل | second-hand | Compré una mesa de segunda mano. | اشتريت طاولة مستعملة. | I bought a second-hand table. | ♻️
+gratuito | مجاني | free (no charge) | El envío es gratuito desde treinta euros. | الشحن مجاني ابتداءً من ثلاثين يورو. | Delivery is free from thirty euros. | 🎁
+duradero | متين، يدوم طويلًا | long-lasting | Prefiero un producto duradero. | أفضّل منتجًا يدوم طويلًا. | I prefer a product that lasts. | 🧱
+derrochar | يبذّر | to waste, to squander | No está bien derrochar comida. | ليس جيّدًا أن نبذّر الطعام. | It isn't right to waste food. | 🚮
+* Esta {marca} es cara, pero dura muchos años. | هذه العلامة غالية لكنها تدوم سنوات كثيرة. | This brand is expensive, but it lasts for years.
+* Pedí el {reembolso} y me lo dieron enseguida. | طلبت استرداد المال فأعادوه إليّ فورًا. | I asked for a refund and they gave it to me at once.
+* Las muestras son {gratuitas}, pero solo hay una por persona. | العيّنات مجانية لكن لكل شخص واحدة فقط. | The samples are free, but there's only one per person.
+* Han {derrochado} todo el dinero en tonterías. | بذّروا كل المال في أشياء تافهة. | They've squandered all the money on silly things.
+* Todavía está en {garantía}, no tires el tique. | ما زال تحت الضمان، لا ترمِ الإيصال. | It's still under guarantee, don't throw the receipt away.
+* Me visto casi siempre con ropa de {segunda} mano. | ألبس دائمًا تقريبًا ملابس مستعملة. | I nearly always wear second-hand clothes.
+
+@lesson G1 | Por y para (II) | por وpara (الجزء الثاني) | Por and para (part two)
+intro | عرفنا الفرق الأساسي. الآن نضيف استعمالات جديدة: التبديل، والطريق، والموعد النهائي، والمقارنة. | We know the basic difference. Now more uses: exchange, route, deadline and comparison.
+sum | por: السبب والتبديل والطريق والوسيلة. para: الهدف والموعد والشخص والرأي. | por: cause, exchange, route, means. para: goal, deadline, recipient, opinion.
+# Lo cambié por otro | بدّلته بآخر | I swapped it for another
+rule | السعر أو التبديل: Lo vendí por cien euros. Te doy mi libro por el tuyo. | A price or a swap: Lo vendí por cien euros. Te doy mi libro por el tuyo.
+rule | المرور بمكان والوسيلة: Paso por el banco. Te aviso por correo. | Passing through and means: Paso por el banco. Te aviso por correo.
+rule | بدل شخص: Firma por mí. والسبب: Lo hizo por amor. | Instead of someone: Firma por mí. Cause: Lo hizo por amor.
+- por la mitad de precio | بنصف السعر | for half the price
+- por correo | بالبريد | by post, by email
+- dos veces por semana | مرتين في الأسبوع | twice a week
+- por si acaso | تحسّبًا | just in case
+- por lo menos | على الأقل | at least
+> Vendió su guitarra por doscientos euros. | باع غيتاره بمئتي يورو. | He sold his guitar for two hundred euros.
+> Mañana no puedo ir: ¿puedes hablar tú por mí? | لا أستطيع الذهاب غدًا، هل يمكنك أن تتكلّم بدلًا منّي؟ | I can't go tomorrow. Can you speak on my behalf?
+? Compré la mesa ___ treinta euros en el mercadillo. | por / para / de | السعر: por. | A price: por.
+? Te cambio mi bocadillo ___ el tuyo. | por / para / a | تبديل: por. | A swap: por.
+? Voy al banco dos veces ___ semana. | por / para / de | عدد المرات: por semana. | How often: por semana.
+? Guarda el tique ___ si acaso. | por / para / en | العبارة: por si acaso. | The phrase: por si acaso.
+? El ladrón entró ___ la ventana. | por / para / de | المرور من مكان: por. | Passing through a place: por.
+? Cerraron la tienda ___ falta de clientes. | por / para / a | السبب: por falta de. | A cause: por falta de.
+# Para el lunes, para mí | ليوم الاثنين، بالنسبة إليّ | By Monday, in my view
+rule | الموعد النهائي: Lo necesito para el lunes. | A deadline: Lo necesito para el lunes.
+rule | الرأي: Para mí, es demasiado caro. والمقارنة: Para su edad, sabe mucho. | An opinion: Para mí, es demasiado caro. A comparison: Para su edad, sabe mucho.
+rule | لمن العمل: Trabajo para una revista. والهدف: Ahorro para viajar. | Who you work for: Trabajo para una revista. A goal: Ahorro para viajar.
+- para siempre | إلى الأبد | for ever
+- para entonces | عندئذٍ، بحلول ذلك الوقت | by then
+- No es para tanto. | الأمر لا يستحقّ كل هذا. | It's not that bad.
+- estar para salir | على وشك الخروج | to be about to leave
+> El reembolso estará listo para el viernes. | سيكون المال المستردّ جاهزًا يوم الجمعة. | The refund will be ready by Friday.
+> Para ser de segunda mano, está casi nuevo. | مع أنه مستعمل فهو شبه جديد. | For something second-hand, it's almost new.
+? Necesito el dinero ___ el día 30, como muy tarde. | para / por / de | موعد نهائي: para. | A deadline: para.
+? ___ mí, la publicidad es peligrosa. Es mi opinión. | Para / Por / A | الرأي: para mí. | An opinion: para mí.
+? Mi hermana trabaja ___ una marca de ropa: hace los dibujos. | para / a / de | صاحب العمل: para. | The employer: para.
+? Es muy alto ___ su edad. | para / por / a | مقارنة بما نتوقّعه: para su edad. | Compared with what we expect: para su edad.
+? Se rompió un vaso, nada más. ¡No es ___ tanto! | para / por / de | العبارة: no es para tanto. | The phrase: no es para tanto.
+? Estamos ahorrando ___ comprar un horno. | para / por / a | الهدف مع مصدر: para. | A goal with an infinitive: para.
+
+@lesson G2 | Tan caro que…, cuanto más… más | غالٍ إلى حدّ أن…، كلّما… | So expensive that, the more the more
+intro | نربط شيئًا قويًا بنتيجته، ونقول إن شيئين يزيدان معًا. | We link something strong to its result, and say that two things grow together.
+sum | tan + صفة + que. tanto + اسم + que. Cuanto más tienes, más quieres. | tan + adjective + que. tanto + noun + que. Cuanto más tienes, más quieres.
+# Tan caro que no lo compré | غالٍ إلى حدّ أنني لم أشترِه | So dear I didn't buy it
+rule | tan + صفة أو ظرف + que: Es tan caro que no lo compro. | tan + adjective or adverb + que: Es tan caro que no lo compro.
+rule | tanto، tanta، tantos، tantas + اسم + que: Hay tanta gente que no se ve nada. | tanto, tanta, tantos, tantas + noun + que: Hay tanta gente que no se ve nada.
+rule | بعد الفعل tanto لا يتغيّر: Gastó tanto que se quedó sin nada. | After a verb, tanto doesn't change: Gastó tanto que se quedó sin nada.
+- tan rápido que… | سريع إلى حدّ أن… | so fast that…
+- tanto dinero que… | مال كثير إلى حدّ أن… | so much money that…
+- tantas deudas que… | ديون كثيرة إلى حدّ أن… | so many debts that…
+- Come tanto que… | يأكل كثيرًا إلى حدّ أنه… | He eats so much that…
+> El contrato tenía tantas páginas que nadie lo leyó entero. | كان للعقد صفحات كثيرة إلى حدّ أن أحدًا لم يقرأه كاملًا. | The contract had so many pages that nobody read it all.
+> El anuncio es tan bueno que todos lo recuerdan. | الإعلان جيّد إلى حدّ أن الجميع يتذكّره. | The advert is so good that everyone remembers it.
+? El móvil era ___ barato que compré dos. | tan / tanto / más | قبل الصفة: tan. | Before an adjective: tan.
+? Hay ___ ofertas que no sé qué elegir. | tantas / tan / tantos | ofertas مؤنث جمع: tantas. | ofertas is feminine plural: tantas.
+? Trabajó ___ que se puso enfermo. | tanto / tan / tantos | بعد الفعل: tanto. | After a verb: tanto.
+? Habla tan rápido ___ no lo entiendo. | que / como / de | نتيجة: tan … que. | A result: tan … que.
+? Teníamos ___ sed que bebimos dos litros. | tanta / tan / tanto | sed مؤنثة: tanta. | sed is feminine: tanta.
+? El examen fue ___ fácil que terminé en diez minutos. | tan / tanto / tal | قبل الصفة: tan. | Before an adjective: tan.
+# Cuanto más tienes, más quieres | كلّما ملكت أكثر أردت أكثر | The more you have…
+rule | شيئان يزيدان معًا: Cuanto más tienes, más quieres. | Two things grow together: Cuanto más tienes, más quieres.
+rule | مع اسم يتغيّر cuanto: Cuantas más horas trabajo, menos duermo. | With a noun cuanto changes: Cuantas más horas trabajo, menos duermo.
+rule | صيغ خاصة: mejor، peor، mayor، menor. Cuanto antes, mejor. | Special forms: mejor, peor, mayor, menor. Cuanto antes, mejor.
+- cuanto antes | في أسرع وقت | as soon as possible
+- Cuanto más, mejor. | كلّما زاد كان أفضل. | The more, the better.
+- cuantos más amigos… | كلّما زاد الأصدقاء… | the more friends…
+- cuanta menos sal… | كلّما قلّ الملح… | the less salt…
+> Cuanto más barato es, menos dura. | كلّما كان أرخص قلّ عمره. | The cheaper it is, the less it lasts.
+> Cuantas menos cosas compro, más tranquilo vivo. | كلّما اشتريت أشياء أقل عشت أهدأ. | The fewer things I buy, the calmer my life is.
+? Cuanto más estudio, ___ aprendo. | más / mucho / tan | cuanto más … más. | cuanto más … más.
+? ___ más dinero gana, más gasta. | Cuanto / Cuanta / Tanto | dinero مذكّر مفرد: cuanto. | dinero is masculine singular: cuanto.
+? ___ más personas vengan, mejor. | Cuantas / Cuantos / Cuanto | personas مؤنث جمع: cuantas. | personas is feminine plural: cuantas.
+? Paga la deuda cuanto ___. | antes / pronto / ya | العبارة: cuanto antes. | The phrase: cuanto antes.
+? Cuanto menos duermo, ___ trabajo: cometo más errores. | peor / mejor / mayor | النتيجة سيئة: peor. | The result is bad: peor.
+? ___ más leo sobre el tema, más me gusta. | Cuanto / Cuantos / Tan | مع فعل لا يتغيّر: cuanto. | With a verb it doesn't change: cuanto.
+
+@lesson R1 | La cinta de Valencia (12): Lote 27 | شريط فالنسيا (12): المجموعة 27 | The Valencia tape (12): Lot 27
+intro | بطاقات خوليان معروضة للبيع في مزاد على الإنترنت. هل يستطيع سمير أن يشتريها؟ | Julián's postcards are up for auction on the internet. Can Samir afford them?
+sum | دفع سمير كل مدّخراته ثمن بطاقة واحدة. وفيها كلمة تغيّر كل شيء: أليكانتي. | Samir spent all his savings on a single postcard. One word on it changes everything: Alicante.
+# La subasta | المزاد | The auction
+rule | اقرأ وابحث عن tan … que وtanto que وpor مع السعر. | Read and look for tan … que, tanto que and por with a price.
+- la subasta | المزاد | the auction
+- los ahorros | المدّخرات | savings
+- pujar | يزايد | to bid
+- los auriculares | سمّاعات الرأس | headphones
+> Las postales se vendían una por una. Eran tan antiguas que costaban mucho. | كانت البطاقات تُباع واحدة واحدة. كانت قديمة إلى حدّ أن ثمنها كان عاليًا. | The postcards were sold one by one. They were so old that they cost a lot.
+> Samir tenía seiscientos euros. Eran sus ahorros para unos auriculares nuevos. | كان مع سمير ستمئة يورو. كانت مدّخراته لشراء سمّاعات جديدة. | Samir had six hundred euros. They were his savings for new headphones.
+> —Cuanto más esperas, más sube el precio —le dijo Amparo—. Elige una. | قالت له أمبارو: «كلّما انتظرت ارتفع السعر أكثر. اختر واحدة». | “The longer you wait, the more the price goes up,” said Amparo. “Choose one.”
+> Samir eligió la última, de 1980. Un coleccionista también la quería. | اختار سمير الأخيرة، من عام 1980. وكان جامع بطاقات يريدها أيضًا. | Samir chose the last one, from 1980. A collector wanted it too.
+> Pujaron durante diez minutos y Samir la compró por quinientos noventa euros. | تزايدا عشر دقائق واشتراها سمير بخمسمئة وتسعين يورو. | They bid for ten minutes and Samir bought it for 590 euros.
+> El viernes llegó el sobre. Le temblaban tanto las manos que casi lo rompió. | وصل الظرف يوم الجمعة. كانت يداه ترتجفان إلى حدّ أنه كاد يمزّقه. | The envelope came on Friday. His hands shook so much that he almost tore it.
+> «Me dicen que has vuelto y que vives en Alicante. ¿Todavía cantas? Julián.» | «يقولون لي إنك عدت وإنك تعيشين في أليكانتي. أما زلت تغنّين؟ خوليان». | “They tell me you're back and living in Alicante. Do you still sing? Julián.”
+? Las postales se vendían ___. | una por una / todas juntas / gratis | se vendían una por una. | se vendían una por una.
+? Samir ahorraba para comprar ___. | unos auriculares / una guitarra / un coche | sus ahorros para unos auriculares. | sus ahorros para unos auriculares.
+? Compró ___. | una sola postal / dos postales / toda la caja | Samir eligió la última. | Samir eligió la última.
+? Pagó ___ euros. | 590 / 600 / 1980 | por quinientos noventa euros. | por quinientos noventa euros.
+? La otra persona que pujaba era ___. | un coleccionista / Amparo / un vecino | Un coleccionista también la quería. | Un coleccionista también la quería.
+? En 1980, según Julián, Remedios vivía en ___. | Alicante / Lyon / Valencia | vives en Alicante. | vives en Alicante.
+# Comprar en una subasta | الشراء في مزاد | Buying at an auction
+rule | السعر مع الأفعال: comprar algo por، vender algo por، pagar algo. | Prices with verbs: comprar algo por, vender algo por, pagar algo.
+rule | نقول إن السعر معقول أو لا: Vale la pena. No vale tanto. | Say whether it's worth it: Vale la pena. No vale tanto.
+rule | casi = كاد، مع indefinido أو presente: Casi lo rompió. Casi me quedo sin dinero. | casi = nearly did it, with indefinido or presente: Casi lo rompió. Casi me quedo sin dinero.
+- ¿Quién da más? | من يزيد؟ | Any more bids?
+- Vale la pena. | يستحقّ ذلك. | It's worth it.
+- uno por uno | واحدًا واحدًا | one by one
+- quedarse sin dinero | يبقى بلا مال | to run out of money
+> Casi me quedo sin dinero, pero ha valido la pena. | كدت أبقى بلا مال، لكن الأمر كان يستحقّ. | I nearly ran out of money, but it was worth it.
+> Subió el precio poco a poco hasta los quinientos euros. | ارتفع السعر شيئًا فشيئًا حتى خمسمئة يورو. | The price went up little by little to five hundred euros.
+? Vendió el reloj ___ muy poco dinero. | por / para / de | السعر: por. | A price: por.
+? Vale la ___ esperar un poco más. | pena / razón / cosa | العبارة: valer la pena. | The phrase: valer la pena.
+? Miró las fotos una ___ una. | por / para / de | العبارة: una por una. | The phrase: una por una.
+? Se quedó ___ dinero y tuvo que volver a pie. | sin / con / de | quedarse sin = يبقى بلا. | quedarse sin = to run out of.
+? ¡Uf! ___ pierdo el tren: llegué un minuto antes. | Casi / Ya / Nunca | كدت: casi. | I nearly did: casi.
+
+@lesson Q1 | Repaso: unidad 44 | مراجعة الوحدة 44 | Review: unit 44
+intro | نراجع كلمات المال والشراء وpor وpara وtan … que. | We review money and shopping words, por and para, and tan … que.
+sum | انتهت الوحدة 44! في الوحدة القادمة: الثقافة والفن، وجوقة في أليكانتي. | Unit 44 done! Next: culture and art, and a choir in Alicante.
+words
+# Cuanto antes, mejor | كلّما أسرعنا كان أفضل | The sooner, the better
+rule | por: سعر، تبديل، سبب. para: هدف، موعد نهائي، رأي. | por: price, swap, cause. para: goal, deadline, opinion.
+rule | tan + صفة + que، tanto + اسم + que، cuanto más … más. | tan + adjective + que, tanto + noun + que, cuanto más … más.
+- por si acaso | تحسّبًا | just in case
+- No es para tanto. | الأمر لا يستحقّ كل هذا. | It's not that bad.
+- llegar a fin de mes | يكفيه المال حتى آخر الشهر | to make ends meet
+- Vale la pena. | يستحقّ ذلك. | It's worth it.
+> Con estos ingresos es difícil llegar a fin de mes. | بهذا الدخل يصعب أن يكفينا المال حتى آخر الشهر. | It's hard to make ends meet on this income.
+> Es tan duradero que lo usaba mi abuelo. | هو متين إلى حدّ أن جدي كان يستعمله. | It lasts so well that my grandfather used it.
+? Me lo vendió ___ la mitad de precio. | por / para / de | السعر: por. | A price: por.
+? El informe tiene que estar listo ___ mañana por la mañana. | para / por / de | موعد نهائي: para. | A deadline: para.
+? Tenía ___ deudas que vendió el coche. | tantas / tantos / tan | deudas مؤنث جمع: tantas. | deudas is feminine plural: tantas.
+? El aparato es nuevo y no funciona: quiero el ___. | reembolso / saldo / gasto | أستردّ مالي: reembolso. | Get my money back: reembolso.
+? Cuanto más compramos, ___ basura producimos. | más / tanta / mucha | cuanto más … más. | cuanto más … más.
+? Es demasiado caro: no puedo ___. | permitírmelo / permitirlo a mí / me permitirlo | permitirse: الضميران بعد المصدر. | permitirse: both pronouns after the infinitive.
+? Antes de firmar, lee la letra ___. | pequeña / segunda / engañosa | العبارة: la letra pequeña. | The phrase: la letra pequeña.
+? La sopa estaba ___ caliente que me quemé. | tan / tanto / mucho | قبل الصفة: tan. | Before an adjective: tan.

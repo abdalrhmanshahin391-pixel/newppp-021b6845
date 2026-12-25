@@ -1,0 +1,209 @@
+@unit 80 | مراجعة C1 والاختبار | C1 review and final test
+
+@words W1 | مرادفات أدق | More precise synonyms
+aseverar | يؤكّد جازمًا (= afirmar) | to assert (= afirmar) | Nadie se atrevió a aseverar tal cosa. | لم يجرؤ أحد على أن يؤكّد شيئًا كهذا. | Nobody dared to assert such a thing. | ☝️
+vislumbrar | يلمح من بعيد (= entrever) | to glimpse, to make out | Empezamos a vislumbrar una solución. | بدأنا نلمح حلًا. | We're beginning to glimpse a solution. | 🌅
+menguar | يتناقص (= disminuir) | to dwindle (= disminuir) | Las reservas de agua no dejan de menguar. | لا تكفّ احتياطيات المياه عن التناقص. | Water reserves keep dwindling. | 🌘
+entablar | يبدأ (حوارًا، صداقة) | to strike up (a conversation) | Le cuesta entablar conversación con extraños. | يصعب عليه أن يبدأ حديثًا مع الغرباء. | He finds it hard to strike up a conversation with strangers. | 💬
+escudriñar | يتفحّص بدقة | to scrutinise | Se detuvo a escudriñar cada rincón. | توقّف ليتفحّص كل زاوية. | He stopped to scrutinise every corner. | 🔎
+aunar | يوحّد، يجمع (= unir) | to combine, to pool | Hay que aunar esfuerzos. | يجب أن نوحّد الجهود. | We must join forces. | 🤝
+paulatino | تدريجي (= gradual) | gradual | El cambio fue lento y paulatino. | كان التغيير بطيئًا وتدريجيًا. | The change was slow and gradual. | 🐌
+escueto | مقتضب (= breve) | terse, succinct | Mandó un mensaje escueto: «Llegué». | أرسل رسالة مقتضبة: «وصلت». | He sent a terse message: “Arrived.” | ✉️
+perspicaz | ثاقب الذهن (= agudo) | perceptive | Es una lectora perspicaz. | إنها قارئة ثاقبة الذهن. | She's a perceptive reader. | 🦊
+primordial | أساسي (= fundamental) | essential, paramount | Es primordial escuchar a ambas partes. | من الأساسي الاستماع إلى الطرفين. | It's essential to hear both sides. | 🔑
+fidedigno | جدير بالثقة (= fiable) | trustworthy (source) | Lo sé de un informe fidedigno. | عرفت ذلك من تقرير جدير بالثقة. | I know it from a trustworthy report. | 📑
+ínfimo | ضئيل جدًا (= mínimo) | tiny, minimal | Discutieron por un detalle ínfimo. | تجادلا على تفصيل ضئيل جدًا. | They argued over a tiny detail. | 🔬
+* La luz {menguaba} a medida que subíamos. | كان الضوء يتناقص كلما صعدنا. | The light dwindled as we climbed.
+* {Entablaron} amistad en una sala de espera. | بدأت صداقتهما في غرفة انتظار. | They struck up a friendship in a waiting room.
+* A lo lejos se {vislumbraba} el faro. | كان الفنار يلوح من بعيد. | The lighthouse could be made out in the distance.
+* La doctora {escudriñó} la radiografía en silencio. | تفحّصت الطبيبة صورة الأشعة بصمت. | The doctor scrutinised the X-ray in silence.
+* Una pregunta {perspicaz} vale por diez respuestas. | سؤال ثاقب يساوي عشرة أجوبة. | One perceptive question is worth ten answers.
+* El libro {aúna} rigor y humor. | يجمع الكتاب بين الدقة والفكاهة. | The book combines rigour and humour.
+
+@lesson S1 | Mi camino con el español | رحلتي مع الإسبانية | My journey with Spanish
+intro | من hola إلى هنا طريق طويل. نحكي ما تعلّمناه وما لا يزال يفلت منا، بصدق وبعض الفخر. | It's a long way from hola to here. We tell what we've learned and what still escapes us, honestly and with some pride.
+sum | He perdido el miedo a… / A estas alturas… / Todavía se me escapa… وكلها جمل تصلح لك أنت. | He perdido el miedo a… / A estas alturas… / Todavía se me escapa… All sentences you can use about yourself.
+# De dónde vengo | من أين بدأت | Where I started
+rule | مقارنة الماضي بالحاضر: Al principio apenas entendía; hoy sigo una película entera. | Then and now: Al principio apenas entendía; hoy sigo una película entera.
+rule | perder el miedo a + مصدر: He perdido el miedo a equivocarme. | perder el miedo a + infinitive: He perdido el miedo a equivocarme.
+rule | a estas alturas = بعد كل هذا الطريق: A estas alturas ya no traduzco. | a estas alturas = having come this far: A estas alturas ya no traduzco.
+- a estas alturas | بعد كل هذا الطريق | at this stage
+- apenas | بالكاد | hardly, barely
+- a base de | بفضل تكرار، عن طريق | by dint of
+- perder el miedo a | يتخلّص من الخوف من | to stop being afraid of
+- hacer oído | يعوّد أذنه | to train one's ear
+> Aprendí a base de meter la pata y volver a intentarlo. | تعلّمت من كثرة الأخطاء وإعادة المحاولة. | I learned by putting my foot in it and trying again.
+> Al principio apenas distinguía dónde acababa una palabra. | في البداية كنت بالكاد أميّز نهاية الكلمة. | At first I could hardly tell where a word ended.
+? Ya he perdido el miedo ___ hablar por teléfono. | a / en / con | perder el miedo a + مصدر. | perder el miedo a + infinitive.
+? Mejoré mi acento a ___ de escuchar la radio. | base / fondo / punta | العبارة: a base de. | The phrase: a base de.
+? Al principio ___ entendía dos palabras; ahora lo entiendo casi todo. | apenas / además / encima | بالكاد: apenas. | Hardly: apenas.
+? A estas ___ ya no necesito diccionario. | alturas / altura / altas | العبارة بالجمع: a estas alturas. | The phrase is plural: a estas alturas.
+? Escucho pódcast a diario para hacer ___. | oído / oreja / oyente | العبارة: hacer oído. | The phrase: hacer oído.
+? Llevo ocho años ___ español y sigo descubriendo cosas. | estudiando / estudiar / estudiado | llevar + مدة + gerundio. | llevar + time + gerund.
+# Lo que me queda por andar | ما بقي من الطريق | The road ahead
+rule | ما يفلت منا: se me escapa(n): Aún se me escapan algunos chistes. | What slips past us: se me escapa(n): Aún se me escapan algunos chistes.
+rule | هدف واضح: me he propuesto + مصدر: Me he propuesto leer un cuento al día. | A clear aim: me he propuesto + infinitive: Me he propuesto leer un cuento al día.
+rule | الأفضلية المطلقة: No hay mejor manera de aprender que enseñar. | The best way: No hay mejor manera de aprender que enseñar.
+- se me escapa | يفوتني، يفلت مني | it escapes me
+- proponerse | يعزم على | to set oneself (a goal)
+- quedarse en blanco | يفرغ ذهنه فجأة | to go blank
+- tener en la punta de la lengua | الكلمة على طرف لسانه | to have on the tip of one's tongue
+- no cejar en el empeño | لا يكفّ عن السعي | to keep at it
+> Tengo la palabra en la punta de la lengua. | الكلمة على طرف لساني. | The word is on the tip of my tongue.
+> Aún me quedo en blanco cuando alguien me corrige. | ما زال ذهني يفرغ حين يصحّح لي أحد. | I still go blank when someone corrects me.
+? Los dobles sentidos todavía se me ___. | escapan / escapa / escapo | الفاعل los dobles sentidos: جمع. | The subject is los dobles sentidos: plural.
+? Me he ___ escribir un diario en español. | propuesto / proponido / supuesto | participio من proponer: propuesto. | The participle of proponer: propuesto.
+? No hay mejor manera de aprender ___ viajar. | que / de / como | mejor … que. | mejor … que.
+? Espera, lo tengo en la punta de la ___. | lengua / boca / nariz | العبارة: en la punta de la lengua. | The phrase: en la punta de la lengua.
+? Con los nervios, me quedé en ___ y no dije nada. | blanco / negro / gris | العبارة: quedarse en blanco. | The phrase: quedarse en blanco.
+? Pese a los tropiezos, no ceja ___ el empeño. | en / de / a | العبارة: cejar en. | The phrase: cejar en.
+
+@words W2 | الإتقان والوساطة بين اللغات | Mastery and mediating between languages
+la soltura | الطلاقة والسهولة | ease, fluency | Habla con soltura de cualquier tema. | يتحدث بطلاقة في أي موضوع. | She speaks with ease on any topic. | 🏄
+la connotación | ظل المعنى، الإيحاء | connotation | La misma palabra tiene otra connotación allí. | للكلمة نفسها إيحاء آخر هناك. | The same word has another connotation there. | 🎨
+la maestría | البراعة الفائقة | mastery | Toca el laúd con maestría. | يعزف العود ببراعة. | He plays the oud with mastery. | 🏆
+el intérprete | المترجم الفوري | interpreter | El intérprete no añadió nada suyo. | لم يُضف المترجم الفوري شيئًا من عنده. | The interpreter added nothing of his own. | 🎧
+la lengua materna | اللغة الأم | mother tongue | Soñamos en nuestra lengua materna. | نحلم بلغتنا الأم. | We dream in our mother tongue. | 🏡
+la interferencia | التداخل (بين لغتين) | interference | Ese error es una interferencia del árabe. | ذلك الخطأ تداخل من العربية. | That mistake is interference from Arabic. | 📶
+parafrasear | يعيد الصياغة بكلماته | to paraphrase | Si olvidas la palabra, intenta parafrasear. | إن نسيت الكلمة فحاول أن تعيد الصياغة. | If you forget the word, try to paraphrase. | 🔄
+sintetizar | يلخّص ويجمع الجوهر | to sum up, to synthesise | Sabe sintetizar una hora en dos frases. | يعرف كيف يلخّص ساعة في جملتين. | He can sum up an hour in two sentences. | 🧪
+pulir | يصقل | to polish | Falta pulir la última estrofa. | بقي أن نصقل المقطع الأخير. | The last verse still needs polishing. | 💎
+captar | يلتقط (المعنى) | to grasp, to pick up | No es fácil captar la ironía por escrito. | ليس سهلًا التقاط السخرية في الكتابة. | It isn't easy to pick up irony in writing. | 📡
+tender puentes | يمدّ الجسور | to build bridges | Traducir es tender puentes entre orillas. | الترجمة مدّ جسور بين الضفاف. | Translating is building bridges between shores. | 🌉
+hacerse entender | يُفهِم الآخرين قصده | to make oneself understood | Con gestos también es posible hacerse entender. | يمكن بالإشارات أيضًا أن نُفهم الآخرين قصدنا. | You can make yourself understood with gestures too. | 👐
+* No {captó} la broma hasta el día siguiente. | لم يفهم النكتة إلا في اليوم التالي. | He didn't get the joke until the next day.
+* Lleva años {puliendo} su estilo. | يصقل أسلوبه منذ سنوات. | She has been polishing her style for years.
+* {Sintetizó} el debate en tres ideas claras. | لخّص المناظرة في ثلاث أفكار واضحة. | He summed up the debate in three clear ideas.
+* Ese apodo tiene {connotaciones} cariñosas. | لذلك اللقب إيحاءات ودّية. | That nickname has affectionate connotations.
+* La música {tiende puentes} entre generaciones. | تمدّ الموسيقى الجسور بين الأجيال. | Music builds bridges between generations.
+* Se mueve con {soltura} entre dos idiomas. | يتنقّل بسهولة بين لغتين. | She moves with ease between two languages.
+
+@lesson G1 | Repaso de matices | مراجعة الفروق الدقيقة | A review of nuances
+intro | الشكلان صحيحان أحيانًا والمعنى مختلف. نراجع الأزواج التي تميّز المتقن: صيغة الفعل ثم الفعل نفسه. | Often both forms exist but mean different things. We review the pairs that mark a true expert: first the mood, then the verb itself.
+sum | الصيغة: ما نعرفه indicativo، وما نفترضه أو نقيّمه subjuntivo. والحرف يغيّر معنى الفعل. | Mood: what we know is indicative, what we suppose or judge is subjunctive. A preposition changes the verb's meaning.
+# Lo sabido y lo supuesto | المعلوم والمفترض | The known and the supposed
+rule | نبلّغ خبرًا: Dice que viene. ننقل طلبًا: Dice que vengas. | Passing on news: Dice que viene. Passing on a request: Dice que vengas.
+rule | como si، ni que، sin que مع subjuntivo دائمًا: como si nada hubiera pasado. | como si, ni que and sin que always take the subjunctive: como si nada hubiera pasado.
+rule | de + مصدر مركّب = si + ماضٍ: De haberlo sabido, habría venido. | de + perfect infinitive = si + past perfect: De haberlo sabido, habría venido.
+- aunque nieva | مع أنها تثلج (الآن) | although it is snowing
+- aunque nieve | حتى لو أثلجت | even if it snows
+- de haberlo sabido | لو كنت أعلم | had I known
+- que yo sepa | على حدّ علمي | as far as I know
+> Que yo sepa, nadie ha protestado. | على حدّ علمي لم يحتجّ أحد. | As far as I know, nobody has complained.
+> Entró sin que nadie se diera cuenta. | دخل دون أن ينتبه أحد. | He came in without anyone noticing.
+? Se comporta como si ___ el dueño de la casa. | fuera / es / sea | como si + imperfecto de subjuntivo. | como si + imperfect subjunctive.
+? De ___ sabido, no te habría molestado. | haberlo / habiéndolo / hubiera | de + haber + participio. | de + haber + participle.
+? Mamá dice que ___ el abrigo, que hace frío. | te pongas / te has puesto / te ponías | ننقل طلبًا: subjuntivo. | A request passed on: subjunctive.
+? Que yo ___, la tienda cierra los lunes. | sepa / sé / sabía | العبارة: que yo sepa. | The phrase: que yo sepa.
+? Mira por la ventana: aunque ___ a cántaros, la gente pasea. | llueve / lloviera / llover | حقيقة نراها الآن: indicativo. | A fact we can see: indicative.
+? Salió de puntillas sin que lo ___. | oyéramos / oímos / oíamos | sin que + subjuntivo. | sin que + subjunctive.
+# El verbo exacto | الفعل الدقيق | The exact verb
+rule | ser listo = ذكي، estar listo = جاهز. ser rico = غني، estar rico = لذيذ. | ser listo = clever, estar listo = ready. ser rico = rich, estar rico = tasty.
+rule | deber = واجب، deber de = احتمال: Deben de ser las seis. | deber = obligation, deber de = probability: Deben de ser las seis.
+rule | الحدث وخلفيته: Cuando llegamos, ya anochecía. | Event and background: Cuando llegamos, ya anochecía.
+- abogar por | يدافع عن (فكرة) | to advocate
+- incurrir en | يقع في (خطأ) | to fall into, to incur
+- prescindir de | يستغني عن | to do without
+- redundar en | يعود بـ (فائدة) على | to result in (benefit)
+> Podemos prescindir de casi todo, salvo del agua. | يمكننا الاستغناء عن كل شيء تقريبًا إلا الماء. | We can do without almost everything except water.
+> La mejora redunda en beneficio de todos. | يعود التحسين بالفائدة على الجميع. | The improvement benefits everyone.
+? No encuentro a Rami: ___ de estar en la biblioteca. | debe / debes / deba | احتمال: debe de estar. | Probability: debe de estar.
+? El informe incurre ___ varias contradicciones. | en / de / a | incurrir en. | incurrir en.
+? Prueba la sopa, que ___ riquísima. | está / es / sea | الطعم الآن: estar rico. | How it tastes now: estar rico.
+? La autora aboga ___ una escuela sin prisas. | por / de / en | abogar por. | abogar por.
+? Podemos prescindir ___ los adornos. | de / a / con | prescindir de. | prescindir de.
+? Cuando sonó el teléfono, yo ya ___ y no lo oí. | dormía / dormí / he dormido | الخلفية: imperfecto. | The background: imperfecto.
+
+@lesson G2 | Repaso de estilo | مراجعة الأسلوب | A review of style
+intro | الأسلوب اختيار: لمن نكتب، وبأي نبرة، وماذا نحذف. نراجع السجلات ثم تماسك النص. | Style is choice: who we write for, in what tone, and what we leave out. We review register, then cohesion.
+sum | الكلمة المناسبة للمقام، والرابط المناسب للفكرة، ولا كلمة زائدة. | The right word for the setting, the right connector for the idea, and not one word too many.
+# El tono adecuado | النبرة المناسبة | The right tone
+rule | رسمي: por ende، asimismo، no obstante. يومي: así que، también، pero. | Formal: por ende, asimismo, no obstante. Everyday: así que, también, pero.
+rule | لا نخلط السجلات: لا «mola» في رسالة إلى محكمة، ولا «por ende» في المقهى. | Don't mix registers: no «mola» in a letter to a court, no «por ende» in a café.
+rule | التلطيف: Quizá convendría revisar el cálculo. | Softening: Quizá convendría revisar el cálculo.
+- quizá convendría | ربما يحسن أن | it might be advisable to
+- dicho de otro modo | بعبارة أخرى | in other words
+- en resumidas cuentas | خلاصة القول | in short
+- valga la redundancia | عذرًا على التكرار | if you'll pardon the repetition
+> En resumidas cuentas, el plan funciona, pero sale caro. | خلاصة القول أن الخطة ناجحة لكنها مكلفة. | In short, the plan works but it's expensive.
+> Quizá convendría escuchar también a los vecinos. | ربما يحسن أن نستمع إلى الجيران أيضًا. | It might be wise to listen to the neighbours too.
+? En una sentencia leeremos: «El recurso carece de base; por ___, se desestima». | ende / fa / doquier | لغة رسمية: por ende. | Formal language: por ende.
+? Lo más cortés para corregir a un colega es: «___». | Quizá convendría revisarlo / Está fatal / Vuelve a hacerlo | نلطّف بـ quizá مع condicional. | Soften with quizá and the conditional.
+? Es bilingüe; dicho de otro ___, piensa en dos lenguas. | modo / forma / vez | مذكر: de otro modo. | Masculine: de otro modo.
+? En resumidas ___, no nos conviene. | cuentas / cuentos / cuenta | العبارة: en resumidas cuentas. | The phrase: en resumidas cuentas.
+? En el acta de un juicio, «el curro del acusado» debería ser «el ___ del acusado». | trabajo / marrón / rollo | نغيّر السجل: trabajo. | Change register: trabajo.
+? «Subió arriba, ___ la redundancia.» | valga / vale / valdrá | العبارة الثابتة: valga la redundancia. | The set phrase: valga la redundancia.
+# Ni una palabra de más | لا كلمة زائدة | Not a word too many
+rule | نحذف الحشو: a nivel de، el hecho de que، lo que es. | Cut the padding: a nivel de, el hecho de que, lo que es.
+rule | فعل دقيق بدل hacer وdecir وtener: hacer una casa ← construir una casa. | A precise verb instead of hacer, decir, tener: hacer una casa → construir una casa.
+rule | نستبدل أو نحذف كي لا نكرّر: el discurso de Nora y el de Omar. | Replace or leave out to avoid repeating: el discurso de Nora y el de Omar.
+- lo bueno, si breve… | خير الكلام ما قلّ ودلّ | brevity is the soul of wit
+- cometer un error | يرتكب خطأ | to make a mistake
+- plantear una duda | يطرح تساؤلًا | to raise a doubt
+- desempeñar un papel | يؤدي دورًا | to play a role
+> Lo bueno, si breve, dos veces bueno. | خير الكلام ما قلّ ودلّ. | Good things, if brief, are twice as good.
+> El agua desempeña un papel decisivo en su obra. | يؤدي الماء دورًا حاسمًا في أعماله. | Water plays a decisive role in his work.
+? Todos ___ errores al principio. | cometemos / damos / ponemos | العبارة: cometer un error. | The phrase: cometer un error.
+? Versión más limpia de «a nivel de precio, es caro»: «___». | Es caro / A nivel de caro, es / Su nivel es caro | نحذف الحشو. | Cut the padding.
+? El azar ___ un papel enorme en la ciencia. | desempeña / despeña / empeña | يؤدي دورًا: desempeñar un papel. | To play a role: desempeñar un papel.
+? Me gusta tu versión, pero prefiero ___ de Samir. | la / lo / ella | نحذف versión ونُبقي الأداة. | Drop versión, keep the article.
+? Quisiera ___ una duda sobre el segundo punto. | plantear / plantar / planchar | يطرح تساؤلًا: plantear una duda. | To raise a doubt: plantear una duda.
+? Lo bueno, si ___, dos veces bueno. | breve / brevedad / largo | المثل: lo bueno, si breve… | The saying: lo bueno, si breve…
+
+@lesson Q1 | Repaso: unidad 80 | مراجعة الوحدة 80 | Review: unit 80
+intro | مراجعة أخيرة قبل الاختبار: المرادفات الدقيقة، والفروق، والأسلوب. | One last review before the test: precise synonyms, nuances and style.
+sum | أنت جاهز للاختبار النهائي لمستوى C1! | You're ready for the C1 final test!
+words
+# La recta final | الشوط الأخير | The home stretch
+rule | اقرأ الجملة كلها: من يتكلم؟ لمن؟ وهل يعرف أم يفترض؟ ثم اختر. | Read the whole sentence: who is speaking, to whom, and do they know or suppose? Then choose.
+- estar en la recta final | في الشوط الأخير | to be on the home stretch
+- poner el broche de oro | يختم بأجمل ختام | to round off perfectly
+- valer la pena | يستحق العناء | to be worth it
+- quien la sigue la consigue | من جدّ وجد | where there's a will there's a way
+> Ya estamos en la recta final: ¡ánimo! | نحن الآن في الشوط الأخير: تشجّعوا! | We're on the home stretch: come on!
+> Quien la sigue la consigue. | من جدّ وجد. | Where there's a will, there's a way.
+? Una subida lenta, poco a poco, es ___. | paulatina / tajante / repentina | تدريجي: paulatino. | Gradual: paulatino.
+? Si no encuentras la palabra exacta, puedes ___. | parafrasear / menguar / escudriñar | نعيد الصياغة: parafrasear. | Say it another way: parafrasear.
+? Me contestó con un ___ «no»: ni una palabra más. | escueto / perspicaz / fidedigno | مقتضب: escueto. | Terse: escueto.
+? Aquel recital puso el ___ de oro al festival. | broche / botón / anillo | العبارة: poner el broche de oro. | The phrase: poner el broche de oro.
+? Habla de los famosos como si los ___ de toda la vida. | conociera / conoce / conozca | como si + imperfecto de subjuntivo. | como si + imperfect subjunctive.
+? Ha sido duro, pero ha valido la ___. | pena / vez / suma | العبارة: valer la pena. | The phrase: valer la pena.
+? El plan redundará ___ beneficio de los pequeños comercios. | en / de / a | redundar en. | redundar en.
+? Ese dato viene de una fuente ___: puedes citarlo. | fidedigna / ínfima / escueta | جدير بالثقة: fidedigno. | Trustworthy: fidedigno.
+
+@lesson Q2 | Prueba final C1 | الاختبار النهائي C1 | C1 final test
+intro | خذ وقتك. هنا قد يحسم الأمر حرف جر أو نبرة أو صيغة، فاقرأ الجملة كلها قبل أن تختار. | Take your time. A preposition, an accent or a mood may decide it, so read the whole sentence before you choose.
+sum | مبارك من القلب! أنهيت مسار الإسبانية كله من A1 إلى C1. راجع ما أخطأت فيه، ثم اقرأ واسمع وتكلّم كل يوم: صارت الإسبانية لغتك أيضًا. | Heartfelt congratulations! You've finished the whole Spanish path, A1 to C1. Review what you missed, then read, listen and speak every day: Spanish is yours now too.
+# Gramática y estilo | القواعد والأسلوب | Grammar and style
+rule | تذكّر: subjuntivo، الشروط المركّبة، حروف الجر، والكلام المنقول الحر. | Remember: the subjunctive, complex conditions, prepositions and free indirect speech.
+rule | الصيغ القانونية القديمة للقراءة فقط: hubiere، fuere. | Old legal forms are for reading only: hubiere, fuere.
+- el hecho de que | كون، حقيقة أن | the fact that
+- habida cuenta de que | نظرًا إلى أن | given that
+- sin que se note | دون أن يُلاحَظ | without it showing
+- dicho esto | بعد أن قلنا هذا | that said
+> El hecho de que calle no significa que esté de acuerdo. | سكوته لا يعني أنه موافق. | The fact that he's silent doesn't mean he agrees.
+> Lo arregló sin que se notara. | أصلحه دون أن يُلاحَظ ذلك. | He mended it without it showing.
+? Me molesta el hecho de que nadie me ___ avisado. | haya / ha / había | تقييم شعوري مع el hecho de que: subjuntivo. | A feeling about el hecho de que: subjunctive.
+? De ___ visto a tiempo la señal, el conductor habría frenado. | haber / haya / habiendo | de + haber + participio = si hubiera. | de + haber + participle = si hubiera.
+? «¡No lo haré!» → Dejó el lápiz. ¡No lo ___! | haría / hará / haga | منقول حر: futuro ← condicional. | Free indirect: futuro → condicional.
+? ___ las cuentas, el tribunal cerró el expediente. | Revisadas / Revisado / Revisados | cuentas مؤنث جمع: revisadas. | cuentas is feminine plural: revisadas.
+? Quedamos ___ que yo llevaría el postre. | en / de / con | نتفق على: quedar en que. | To agree that: quedar en que.
+? – No me funciona el mando. – ¡___ cambiado las pilas! | Haberle / Habiendo / Hayas | عتاب: haber + participio. | A reproach: haber + participle.
+? Puede que el autor ___ una broma, pero nadie se rio. | quisiera hacer / quiso hacer / querrá hacer | puede que + subjuntivo. | puede que + subjunctive.
+? Si bien ___ cierto que tardó, el resultado es excelente. | es / sea / fuera | si bien + indicativo. | si bien + indicative.
+# Léxico y matices | الكلمات والفروق | Vocabulary and nuance
+rule | انتبه إلى النبرة والسجل والمعنى المضمر، لا إلى الكلمة وحدها. | Mind the tone, the register and what is left unsaid, not only the word.
+- leer entre líneas | يقرأ ما بين السطور | to read between the lines
+- decir una cosa por otra | يقول شيئًا ويعني غيره | to say one thing and mean another
+- en sentido figurado | بالمعنى المجازي | figuratively
+- al pie de la letra | حرفيًا | to the letter, literally
+> Lo dijo en sentido figurado, no al pie de la letra. | قالها بالمعنى المجازي لا حرفيًا. | He said it figuratively, not literally.
+> Cuando calla, hay que leer entre líneas. | حين يسكت يجب أن نقرأ ما بين السطور. | When he goes quiet, you have to read between the lines.
+? Alguien llega dos horas tarde y le dicen: «¡Qué puntual!». Es ___. | ironía / un elogio sincero / una metáfora | نقول العكس: ironía. | Saying the opposite: irony.
+? No te vayas por las ___ y dime qué pasó. | ramas / hojas / raíces | يبتعد عن الموضوع: irse por las ramas. | Beating about the bush: irse por las ramas.
+? Lo contrario de «lógico» es ___. | ilógico / inlógico / irlógico | قبل l نكتب i-: ilógico. | Before l we write i-: ilógico.
+? «Vos tenés un auto» lo dice alguien de ___. | Argentina / España / México | voseo: vos tenés. | Voseo: vos tenés.
+? Un razonamiento que se cae al primer soplo es ___. | endeble / tajante / irrefutable | هشّ: endeble. | Flimsy: endeble.
+? El juez no vio pruebas y decidió ___ al acusado. | absolver / derogar / subsanar | يبرّئ: absolver. | To acquit: absolver.
+? «La noche tiene mil ojos» es ___. | una metáfora / una anáfora / una muletilla | صورة مجازية للنجوم. | A figurative image for the stars.
+? No pilló la ___ y siguió hablando de su operación. | indirecta / evasiva / carcajada | التلميح: la indirecta. | A hint: la indirecta.

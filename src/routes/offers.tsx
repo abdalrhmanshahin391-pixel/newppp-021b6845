@@ -17,12 +17,12 @@ export const Route = createFileRoute("/offers")({
       { title: "Special offers | Uzywa" },
       {
         name: "description",
-        content: "Current offers on Uzywa, the language-learning service with an AI voice tutor.",
+        content: "Current offers on Uzywa, the online language-learning service.",
       },
       { property: "og:title", content: "Special offers | Uzywa" },
       {
         property: "og:description",
-        content: "Current offers on Uzywa, the language-learning service with an AI voice tutor.",
+        content: "Current offers on Uzywa, the online language-learning service.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -153,22 +153,20 @@ function OffersPage() {
         <section className="grid items-center gap-10">
           <div>
             <span className="inline-flex items-center gap-2 text-[15px] font-semibold text-[#6a697c]">
-              <Gift size={16} /> Free toolkit
+              <Gift size={16} /> Special offers
             </span>
             <h1 className="mt-5 font-display text-4xl font-semibold leading-[1.1] tracking-tight md:text-5xl">
-              Get free access
-              <br />
-              to the study toolkit.
+              Current offers on Uzywa.
             </h1>
             <p className="mt-5 max-w-lg text-[17px] leading-relaxed text-muted-foreground">
-              Flashcards, one-page summaries and practice questions land in your account the moment you
-              tap. No card, one per student, and it works right away in every Uzywa mode.
+              Each offer says what it adds and how long it lasts. You need a free account to use one,
+              and no card.
             </p>
           </div>
         </section>
 
         {isLoading ? (
-          <p className="mt-14 text-[15px] font-semibold text-muted-foreground">Loading the good stuff…</p>
+          <p className="mt-14 text-[15px] font-semibold text-muted-foreground">Loading offers…</p>
         ) : offers.length === 0 ? (
           <div className="mt-14 rounded-[30px] border border-black/5 bg-white p-10 text-center shadow-[0_20px_40px_-30px_rgba(43,38,32,0.35)]">
             <p className="text-[17px] font-black">No offers running right now.</p>
@@ -199,8 +197,8 @@ function OffersPage() {
         )}
 
         <p className="mt-14 text-[13px] text-muted-foreground">
-          Offers only work from this page. Credits are added on top of your plan and stop counting when the
-          free period is over.
+          An offer never renews by itself and never charges you. What it adds stops when its time is
+          over. Lessons, calls, books and Emith open with a paid plan.
         </p>
       </main>
     </div>

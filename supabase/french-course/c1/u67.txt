@@ -1,0 +1,203 @@
+@unit 67 | البحث والمعرفة | Research and knowledge
+
+@words W1 | منهج البحث | How research works
+un postulat | مسلّمة | premise, postulate | Tout part d'un postulat. | كل شيء يبدأ من مسلّمة. | It all starts from a premise. | 🧩
+une corrélation | ارتباط | correlation | Il y a une corrélation, pas une cause. | يوجد ارتباط لا سبب. | There's a correlation, not a cause. | 🔗
+un biais | انحياز | bias | L'enquête contient un biais. | في الاستطلاع انحياز. | The survey contains a bias. | ⚖️
+un protocole | بروتوكول | protocol | On a suivi un protocole strict. | اتُّبع بروتوكول صارم. | A strict protocol was followed. | 📋
+un comité de lecture | لجنة تحكيم علمي | peer-review board | La revue a un comité de lecture. | للمجلة لجنة تحكيم. | The journal has a review board. | 👥
+une hypothèse de travail | فرضية عمل | working hypothesis | C'est une hypothèse de travail, rien de plus. | هذه فرضية عمل لا أكثر. | It's a working hypothesis, nothing more. | 🧪
+corroborer | يعزّز، يؤيد | to corroborate | D'autres études viennent corroborer ce résultat. | دراسات أخرى تعزز هذه النتيجة. | Other studies corroborate this result. | 🤝
+infirmer | يدحض | to invalidate | Les faits peuvent infirmer la théorie. | يمكن للوقائع أن تدحض النظرية. | Facts can invalidate the theory. | ❌
+extrapoler | يعمّم بلا دليل كافٍ | to extrapolate | Il est dangereux d'extrapoler. | من الخطر التعميم. | It's dangerous to extrapolate. | 📈
+élucider | يوضح الغموض | to clear up | On cherche à élucider ce mystère. | نحاول كشف هذا الغموض. | We're trying to clear up this mystery. | 🔦
+empirique | تجريبي | empirical | C'est une méthode empirique. | هذه طريقة تجريبية. | It's an empirical method. | 🔬
+probant | مقنع بالدليل | conclusive | L'essai n'est pas probant. | التجربة ليست حاسمة. | The trial isn't conclusive. | ✔️
+* Cette découverte {infirme} vingt ans de travaux. | يدحض هذا الاكتشاف عشرين سنة من العمل. | This discovery overturns twenty years of work.
+* Deux témoins ont {corroboré} son récit. | عزّز شاهدان روايته. | Two witnesses corroborated his story.
+* Le mystère n'a jamais été {élucidé}. | لم يُكشف الغموض قط. | The mystery was never solved.
+* Chacun de nous a des {biais} inconscients. | لكل منا انحيازات لا واعية. | We all have unconscious biases.
+* Les résultats sont peu {probants}. | النتائج غير حاسمة. | The results are hardly conclusive.
+* Ce {protocole} a été validé en mai. | اعتُمد هذا البروتوكول في أيار. | This protocol was approved in May.
+
+@lesson S1 | Défendre un travail de recherche | الدفاع عن بحث | Defending your research
+intro | أمام لجنة: نعرض، نجيب عن سؤال صعب، ونعترف بما لا نعرف. | Before a panel: presenting, answering a hard question and admitting what we don't know.
+sum | Mon travail s'inscrit dans… / Votre remarque est fondée. / Je n'ai pas de réponse définitive. | Mon travail s'inscrit dans… / Votre remarque est fondée. / Je n'ai pas de réponse définitive.
+# Présenter sa démarche | نعرض منهجنا | Presenting your approach
+rule | s'inscrire dans = يندرج ضمن: Mon travail s'inscrit dans la lignée de… | s'inscrire dans = to be part of: Mon travail s'inscrit dans la lignée de…
+rule | نبرر الاختيار: J'ai fait le choix de… Je me suis appuyé sur… | Justifying a choice: J'ai fait le choix de… Je me suis appuyé sur…
+- s'inscrire dans | يندرج ضمن | to be part of
+- s'appuyer sur | يستند إلى | to rely on
+- une démarche | منهج، خطوات | an approach
+- un angle mort | نقطة عمياء | a blind spot
+- lever le voile sur | يكشف عن | to unveil
+> Je me suis appuyée sur trois cents lettres inédites. | استندت إلى ثلاثمئة رسالة غير منشورة. | I drew on three hundred unpublished letters.
+> Ce travail lève le voile sur une époque méconnue. | يكشف هذا العمل عن حقبة غير معروفة. | This work sheds light on a little-known period.
+? Mon étude ___ dans un projet plus large. | s'inscrit / inscrit / s'inscrivent | العبارة: s'inscrire dans. | The phrase: s'inscrire dans.
+? Je me suis appuyé ___ des archives. | sur / à / de | s'appuyer sur. | s'appuyer sur.
+? J'ai fait le choix ___ limiter mon sujet. | de / à / pour | faire le choix de. | faire le choix de.
+? C'est l'angle ___ de cette théorie : personne n'en parle. | mort / vif / perdu | العبارة: un angle mort. | The phrase: un angle mort.
+? Son livre lève le ___ sur ce scandale. | voile / vol / vent | العبارة: lever le voile. | The phrase: lever le voile.
+? Quelle ___ avez-vous suivie ? | démarche / marche / démarrage | المنهج: une démarche. | An approach: une démarche.
+# Répondre à une objection | الرد على اعتراض | Answering an objection
+rule | نقبل: Votre remarque est fondée. J'en prends acte. نصحح: Permettez-moi de préciser… | Accepting: Votre remarque est fondée. J'en prends acte. Clarifying: Permettez-moi de préciser…
+rule | نعترف بالحدود: En l'état actuel des connaissances، on ne peut pas trancher. | Admitting limits: En l'état actuel des connaissances, on ne peut pas trancher.
+- prendre acte de | يأخذ علمًا بـ | to take note of
+- fondé | مبرَّر، له أساس | well founded
+- en l'état actuel | في الوضع الحالي | as things stand
+- éluder une question | يتهرب من سؤال | to dodge a question
+> Je ne cherche pas à éluder votre question. | لا أحاول التهرب من سؤالكم. | I'm not trying to dodge your question.
+> En l'état actuel des connaissances, rien n'est certain. | في الوضع الحالي للمعرفة لا شيء مؤكد. | As far as we know today, nothing is certain.
+? Votre critique est ___, je l'accepte. | fondée / fondante / fondue | مبررة: fondée. | Well founded: fondée.
+? Je prends ___ de votre remarque. | acte / action / fait | العبارة: prendre acte de. | The phrase: prendre acte de.
+? Il n'a pas répondu, il a ___ la question. | éludé / élucidé / élu | تهرّب: éluder. | Dodged it: éluder.
+? En l'___ actuel, nous ne pouvons rien affirmer. | état / étape / écart | العبارة: en l'état actuel. | The phrase: en l'état actuel.
+? Permettez-moi ___ préciser un point. | de / à / que | permettre de. | permettre de.
+? La question reste ___ : personne n'a tranché. | ouverte / ouvrante / offerte | العبارة: rester ouverte. | The phrase: rester ouverte.
+
+@words W2 | نقل المعرفة | Passing on knowledge
+la vulgarisation | تبسيط العلوم | popular science | La vulgarisation est un art difficile. | تبسيط العلوم فن صعب. | Popularising science is a difficult art. | 📺
+un érudit | عالم موسوعي | scholar | C'est un érudit qui parle simplement. | هو عالم موسوعي يتكلم ببساطة. | He's a scholar who speaks simply. | 📚
+un néophyte | مبتدئ | novice | Même un néophyte comprendra. | حتى المبتدئ سيفهم. | Even a novice will understand. | 🐣
+le jargon | لغة المختصين | jargon | Il évite le jargon autant que possible. | يتجنب لغة المختصين قدر الإمكان. | He avoids jargon as far as possible. | 🌀
+un pan | جانب، قسم | whole section | Cela change un pan entier de l'histoire. | يغيّر هذا جانبًا كاملًا من التاريخ. | It changes a whole section of history. | 🧱
+une mise en garde | تحذير | warning | L'auteur termine par une mise en garde. | ينهي الكاتب بتحذير. | The author ends with a warning. | ⚠️
+appréhender | يستوعب، يخشى | to grasp, to dread | Ce concept est difficile à appréhender. | هذا المفهوم صعب الاستيعاب. | This concept is hard to grasp. | 🤲
+étayer | يدعم بالأدلة | to back up | Il faut étayer cette affirmation. | يجب دعم هذا الادعاء. | That claim needs backing up. | 🏗️
+galvauder | يبتذل | to cheapen, to overuse | On a fini par galvauder ce mot. | انتهى بنا الأمر إلى ابتذال هذه الكلمة. | This word has ended up overused. | 🥀
+s'atteler à | ينكبّ على | to get down to | Elle va s'atteler à sa thèse. | ستنكبّ على أطروحتها. | She's going to get down to her thesis. | 🐂
+abscons | غامض | abstruse | Son style est abscons. | أسلوبه غامض. | His style is abstruse. | 🌫️
+exhaustif | شامل | exhaustive | Ce n'est pas un inventaire exhaustif. | هذا ليس جردًا شاملًا. | It's not an exhaustive inventory. | 📃
+* Ses arguments sont bien {étayés}. | حججه مدعومة جيدًا. | His arguments are well supported.
+* Ils se sont {attelés} à la tâche dès lundi. | انكبوا على المهمة منذ الاثنين. | They got down to work on Monday.
+* Le mot « génie » est {galvaudé}. | كلمة «عبقري» مبتذلة. | The word “genius” is overused.
+* La liste n'est pas {exhaustive}. | القائمة ليست شاملة. | The list isn't exhaustive.
+* Les {néophytes} sont les bienvenus. | المبتدئون مرحب بهم. | Beginners are welcome.
+* Un texte {abscons} n'est pas forcément profond. | النص الغامض ليس عميقًا بالضرورة. | An abstruse text isn't necessarily deep.
+
+@lesson G1 | Citer et reformuler | نقتبس ونعيد الصياغة | Quoting and rephrasing
+intro | كيف تُدخل كلام غيرك في نصك، وتقول هل توافقه أم لا، بكلمة واحدة. | Bringing someone's words into your text and showing where you stand, in a word.
+sum | selon، à en croire، aux yeux de. « … », écrit-il. Autrement dit. L'auteur soutient، concède، déplore. | selon, à en croire, aux yeux de. « … », écrit-il. Autrement dit. L'auteur soutient, concède, déplore.
+# Introduire une source | نُدخل المصدر | Bringing in a source
+rule | محايد: selon X، d'après X. متحفظ: à en croire X، si l'on en croit X. | Neutral: selon X, d'après X. Sceptical: à en croire X, si l'on en croit X.
+rule | aux yeux de = في نظر. pour reprendre les mots de = بكلمات فلان. | aux yeux de = in the eyes of. pour reprendre les mots de = in the words of.
+rule | بعد الاقتباس نقلب الفعل: « La vie est courte », rappelle-t-elle. | After a quotation, invert: « La vie est courte », rappelle-t-elle.
+- à en croire | إن صدّقنا | if we are to believe
+- aux yeux de | في نظر | in the eyes of
+- selon ses propres termes | بكلماته هو | in his own words
+- sous la plume de | بقلم | from the pen of
+> À en croire ce rapport, tout irait bien. | إن صدّقنا هذا التقرير فكل شيء بخير. | If this report is to be believed, all is well.
+> « Rien n'est jamais acquis », écrit-elle en conclusion. | تكتب في الخاتمة: «لا شيء مضمون أبدًا». | “Nothing is ever certain,” she writes in conclusion.
+? À ___ croire les voisins, la maison est hantée. | en / y / les | العبارة: à en croire. | The phrase: à en croire.
+? Aux ___ de ses élèves, c'est un génie. | yeux / mains / mots | في نظر: aux yeux de. | In the eyes of: aux yeux de.
+? « Il faut douter », ___-il. | affirme-t / affirme / affirmes | قلب مع -t-: affirme-t-il. | Inversion with -t-: affirme-t-il.
+? Pour ___ les mots de Hugo, « ceux qui vivent, ce sont ceux qui luttent ». | reprendre / apprendre / surprendre | العبارة: pour reprendre les mots de. | The phrase: pour reprendre les mots de.
+? « À en croire X » montre que l'auteur est ___. | sceptique / convaincu / absent | تحفّظ. | It shows reserve.
+? Selon ses propres ___, il « déteste perdre ». | termes / thermes / temps | العبارة: selon ses propres termes. | The phrase: selon ses propres termes.
+# Le verbe qui juge | الفعل الذي يحكم | The verb that judges
+rule | soutenir، avancer = يقدم رأيًا. concéder = يسلّم. déplorer = يأسف. | soutenir, avancer = to claim. concéder = to concede. déplorer = to deplore.
+rule | démontrer = ثبت الأمر. insinuer = يلمّح بسوء نية. marteler = يكرر بقوة. | démontrer = proven. insinuer = to hint maliciously. marteler = to hammer home.
+- avancer une idée | يطرح فكرة | to put forward an idea
+- déplorer | يأسف لـ | to deplore
+- insinuer | يلمّح (بسوء نية) | to insinuate
+- marteler | يكرر بإصرار | to hammer home
+> L'autrice déplore que la forêt soit réduite à un décor. | تأسف الكاتبة لأن الغابة صارت مجرد ديكور. | The author deplores that the forest is reduced to scenery.
+> Il concède que son plan a des failles. | يسلّم بأن في خطته ثغرات. | He concedes that his plan has flaws.
+? Il ne l'accuse pas, mais il l'___. | insinue / démontre / concède | يلمّح بسوء نية: insinuer. | He hints at it: insinuer.
+? Elle répète partout le même slogan : elle le ___. | martèle / martèlent / déplore | يكرر بقوة: marteler. | Over and over: marteler.
+? L'auteur ___ que ce monument soit abandonné. | déplore / déploie / démontre | أسف + subjonctif: déplorer. | Regret + subjonctif: déplorer.
+? « Vous avez raison sur ce point » : il le ___. | concède / conçoit / réfute | يسلّم بالنقطة: concéder. | Grants the point: concéder.
+? « L'auteur démontre que… » : pour moi, c'est ___. | prouvé / douteux / faux | démontrer = أُثبت. | démontrer = proven.
+? Elle ___ une hypothèse nouvelle. | avance / avancent / s'avance | يطرح فكرة: avancer. | To put forward: avancer.
+
+@lesson G2 | Reformuler et synthétiser | نعيد الصياغة ونلخص | Rephrasing and synthesising
+intro | قل الشيء نفسه بكلمات أقل، من دون أن تخون المعنى. | Saying the same thing in fewer words without betraying the meaning.
+sum | c'est-à-dire، à savoir، en d'autres termes، bref، soit. اسم شامل بدل القائمة. | c'est-à-dire, à savoir, en d'autres termes, bref, soit. One general noun for a list.
+# Expliquer et préciser | نشرح وندقق | Explaining and specifying
+rule | à savoir = وهي (قائمة). c'est-à-dire = أي. soit = أي (رقم أو نتيجة). | à savoir = namely. c'est-à-dire = that is. soit = i.e. (a figure or result).
+rule | plus exactement، ou plutôt = تصحيح. en d'autres termes = صياغة ثانية. | plus exactement, ou plutôt = correcting. en d'autres termes = rephrasing.
+- à savoir | وهي | namely
+- soit | أي | i.e., in other words
+- en d'autres termes | بعبارة أخرى | in other words
+- ou plutôt | أو بالأحرى | or rather
+> Trois pays ont signé, à savoir la Suisse, le Maroc et la Norvège. | وقّعت ثلاث دول وهي سويسرا والمغرب والنرويج. | Three countries signed, namely Switzerland, Morocco and Norway.
+> Il dort six heures, soit un quart de sa vie. | ينام ست ساعات، أي ربع حياته. | He sleeps six hours, that is, a quarter of his life.
+? Il gagne 1 000 euros, ___ deux fois moins que moi. | soit / sois / suit | نتيجة حسابية: soit. | A worked-out result: soit.
+? Deux villes restent candidates, à ___ Oslo et Tunis. | savoir / dire / voir | قائمة: à savoir. | A list: à savoir.
+? Il est timide, ou ___ prudent. | plutôt / plus tôt / autant | تصحيح: ou plutôt. | A correction: ou plutôt.
+? Il a refusé ; en d'autres ___, c'est fini. | termes / fois / sens | العبارة: en d'autres termes. | The phrase: en d'autres termes.
+? C'est un polyglotte, c'est-à-___ quelqu'un qui parle plusieurs langues. | dire / savoir / parler | العبارة: c'est-à-dire. | The phrase: c'est-à-dire.
+? Plus ___, il est né à la frontière. | exactement / exact / exacte | حال: exactement. | An adverb: exactement.
+# Condenser | نكثّف | Condensing
+rule | اسم شامل: pommes، poires، cerises ← des fruits. bus، trams ← les transports. | A general noun: pommes, poires, cerises → des fruits. bus, trams → les transports.
+rule | صفة بدل جملة: qui ne se voit pas ← invisible. qu'on ne peut éviter ← inévitable. | An adjective for a clause: qui ne se voit pas → invisible. qu'on ne peut éviter → inévitable.
+- inévitable | لا مفر منه | unavoidable
+- inaudible | غير مسموع | inaudible
+- éphémère | لا يدوم | short-lived
+- unanime | بإجماع الكل | unanimous
+> L'erreur était inévitable. | كان الخطأ لا مفر منه. | The mistake was unavoidable.
+> La critique est unanime : c'est un chef-d'œuvre. | النقاد مجمعون: هذه تحفة. | Critics are unanimous: it's a masterpiece.
+? qu'on ne peut pas entendre = ___ | inaudible / inouïe / entendu | غير مسموع: inaudible. | Can't be heard: inaudible.
+? qui ne dure qu'un instant = ___ | éphémère / éternel / fréquent | لا يدوم: éphémère. | Doesn't last: éphémère.
+? sur quoi tout le monde est d'accord = ___ | unanime / anonyme / unique | الكل موافق: unanime. | Everyone agrees: unanime.
+? qu'on ne peut pas éviter = ___ | inévitable / évitable / vital | لا مفر منه: inévitable. | Can't be avoided: inévitable.
+? chaises, tables, armoires : des ___ | meubles / murs / métiers | اسم شامل: meubles. | The general noun: meubles.
+? tristesse, colère, joie : des ___ | émotions / opinions / objections | اسم شامل: émotions. | The general noun: émotions.
+
+@lesson R1 | L'élégance du doute | أناقة الشك | The elegance of doubt
+intro | مقال قصير عن العلم: لماذا يكون «لا أعرف» جوابًا قويًا؟ | A short essay on science: why is “I don't know” a strong answer?
+sum | قرأنا نصًا فكريًا، وميّزنا بين الأطروحة والمثال والاستعارة. | We read an essay and told the claim from the example and the metaphor.
+# Le droit de ne pas savoir | الحق في ألا نعرف | The right not to know
+rule | الأطروحة في الوسط أحيانًا. ابحث عن الجملة التي لو حُذفت سقط النص. | The claim can sit in the middle. Find the sentence without which the text falls.
+- un plateau de télévision | استوديو تلفزيون | a TV set, panel
+- tituber | يترنح | to stagger
+- une boussole | بوصلة | a compass
+- céder à | يستسلم لـ | to give in to
+> Sur les plateaux, on préfère ceux qui savent. Le doute fait de mauvaises images. | في الاستوديوهات يفضّلون من يعرفون. فالشك لا يعطي صورًا جيدة. | TV panels prefer those who know. Doubt makes for poor pictures.
+> Or la science n'avance pas malgré le doute, mais grâce à lui. | والحال أن العلم لا يتقدم رغم الشك بل بفضله. | Yet science moves forward not despite doubt, but because of it.
+> Une théorie n'est pas une statue ; c'est une tente, qu'on déplace. | النظرية ليست تمثالًا، بل خيمة ننقلها. | A theory isn't a statue; it's a tent, to be moved.
+> Celui qui dit « je me suis trompé » vient d'apprendre quelque chose. | من يقول «أخطأت» تعلّم للتو شيئًا. | Someone who says “I was wrong” has just learned something.
+> Encore faut-il ne pas confondre le doute et le soupçon. | لكن يجب ألا نخلط بين الشك والارتياب. | Still, doubt must not be confused with suspicion.
+> Le premier cherche ; le second a déjà trouvé, et n'écoute plus. | الأول يبحث، والثاني وجد من قبل ولم يعد يستمع. | The first is searching; the second has already found, and no longer listens.
+> Douter, ce n'est pas tituber : c'est marcher avec une boussole. | الشك ليس ترنحًا: إنه السير مع بوصلة. | To doubt isn't to stagger: it's to walk with a compass.
+? Pour la télévision, le doute est ___. | peu attrayant / très utile / interdit | Le doute fait de mauvaises images. | Le doute fait de mauvaises images.
+? La thèse du texte : la science avance ___ doute. | grâce au / malgré le / sans | mais grâce à lui. | mais grâce à lui.
+? Comparer la théorie à une tente veut dire qu'elle est ___. | provisoire / immobile / sacrée | qu'on déplace. | qu'on déplace.
+? Le soupçon, selon l'auteur, ___. | n'écoute plus / cherche encore / doute de lui | et n'écoute plus. | et n'écoute plus.
+? Reconnaître une erreur, c'est ___. | apprendre / échouer / mentir | vient d'apprendre quelque chose. | vient d'apprendre quelque chose.
+? La boussole représente ici ___. | la méthode / le hasard / la peur | نسير باتجاه رغم الشك. | One walks with a direction despite doubt.
+# Images et concepts | صور ومفاهيم | Images and concepts
+rule | النفي ثم التأكيد: Ce n'est pas A، c'est B. أداة مقال قوية. | Deny, then assert: Ce n'est pas A, c'est B. A powerful essay device.
+rule | le premier … le second: نعود إلى اسمين بالترتيب. | le premier … le second: pointing back to two nouns in order.
+- le premier… le second | الأول... والثاني | the former… the latter
+- grâce à lui | بفضله | thanks to it
+- provisoire | مؤقت | provisional
+- faire preuve de | يُظهر | to show
+> Il fait preuve d'une grande honnêteté intellectuelle. | يُظهر نزاهة فكرية كبيرة. | He shows great intellectual honesty.
+> J'aime le thé et le café : le premier calme, le second réveille. | أحب الشاي والقهوة: الأول يهدئ والثاني يوقظ. | I like tea and coffee: the former calms, the latter wakes you up.
+? Le chat et le chien : le premier miaule, le ___ aboie. | second / seconde / secondes | مذكر: le second. | Masculine: le second.
+? Elle a fait ___ de courage. | preuve / épreuve / prouvé | العبارة: faire preuve de. | The phrase: faire preuve de.
+? Ce n'est pas une fin, ___ un début. | c'est / il est / est-ce | البناء: ce n'est pas…, c'est… | The pattern: ce n'est pas…, c'est…
+? Cette solution est ___ : on en cherche une meilleure. | provisoire / définitive / probante | مؤقت: provisoire. | Temporary: provisoire.
+? Il n'a pas réussi malgré ses amis, mais ___ à eux. | grâce / merci / cause | العبارة: grâce à. | The phrase: grâce à.
+
+@lesson Q1 | Révision : unité 67 | مراجعة الوحدة 67 | Review: unit 67
+intro | مراجعة البحث والاقتباس وإعادة الصياغة. | Review of research, quoting and rephrasing.
+sum | راجعنا الوحدة 67. التالي: الإعلام والكلام المضمر. | Unit 67 reviewed. Next: the media and what goes unsaid.
+words
+# Penser avec rigueur | نفكر بدقة | Thinking rigorously
+rule | à en croire = تحفّظ. soit = أي. à savoir + قائمة. le premier … le second. | à en croire = reserve. soit = i.e. à savoir + a list. le premier … le second.
+- sauf erreur de ma part | ما لم أخطئ | unless I'm mistaken
+- sous réserve de | بشرط | subject to
+- jusqu'à nouvel ordre | حتى إشعار آخر | until further notice
+- faire autorité | يُعدّ مرجعًا | to be authoritative
+> Ce dictionnaire fait autorité depuis un siècle. | هذا القاموس مرجع منذ قرن. | This dictionary has been the authority for a century.
+> Sauf erreur de ma part, la réunion est demain. | ما لم أخطئ فالاجتماع غدًا. | Unless I'm mistaken, the meeting is tomorrow.
+? Les nouvelles données ___ la première étude : elle était juste. | corroborent / infirment / éludent | تؤيدها: corroborer. | They support it: corroborer.
+? À en ___ la météo, il neigera. | croire / croyant / croit | العبارة: à en croire. | The phrase: à en croire.
+? Ce texte est ___ : je n'y comprends rien. | abscons / exhaustif / probant | غامض: abscons. | Obscure: abscons.
+? Il a dormi trois heures, ___ très peu. | soit / sois / ou | نتيجة: soit. | A result: soit.
+? Une ___ n'est pas une cause. | corrélation / vulgarisation / cadence | ارتباط: corrélation. | Things that go together: corrélation.
+? Il faut ___ ta thèse avec des exemples. | étayer / galvauder / infirmer | تدعم: étayer. | To back up: étayer.
+? ___ erreur de ma part, tu me dois dix euros. | Sauf / Sauve / Seul | العبارة: sauf erreur de ma part. | The phrase: sauf erreur de ma part.
+? Le roi et la reine : le premier régnait, la ___ gouvernait. | seconde / second / secondaire | reine مؤنث: la seconde. | reine is feminine: la seconde.

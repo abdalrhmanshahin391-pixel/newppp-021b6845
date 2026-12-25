@@ -1,0 +1,235 @@
+@unit 35 | أحلام وأماني | Dreams and wishes
+
+@words W1 | الأحلام والأهداف | Dreams and goals
+la ilusión | الحماس والأمل الجميل | excitement, hopeful dream | Me hace mucha ilusión este viaje. | هذه الرحلة تملؤني حماسًا. | I'm really excited about this trip. | ✨
+el propósito | النيّة، العزم | resolution, purpose | Mi propósito es leer un libro al mes. | عزمي أن أقرأ كتابًا كل شهر. | My resolution is to read a book a month. | 📖
+el reto | التحدّي | challenge | Aprender árabe es un reto bonito. | تعلّم العربية تحدٍّ جميل. | Learning Arabic is a lovely challenge. | 🧗
+el deseo | الأمنية | wish | Pide un deseo y apaga las velas. | تمنَّ أمنية وأطفئ الشموع. | Make a wish and blow out the candles. | 🌠
+alcanzar | يبلغ، يصل إلى | to reach, to achieve | Hace falta paciencia para alcanzar una meta. | يلزم الصبر لبلوغ هدف. | You need patience to reach a goal. | 🏁
+lograr | ينجح في، يحقّق | to manage, to achieve | Con esfuerzo se puede lograr casi todo. | بالجهد يمكن تحقيق كل شيء تقريبًا. | With effort you can achieve almost anything. | 🏆
+cumplirse | يتحقق | to come true | Un sueño así tarda en cumplirse. | حلم كهذا يحتاج وقتًا ليتحقق. | A dream like that takes time to come true. | 🌈
+arriesgarse | يخاطر | to take a risk | A veces hay que arriesgarse un poco. | أحيانًا يجب أن نخاطر قليلًا. | Sometimes you have to take a small risk. | 🎲
+atreverse a | يجرؤ على | to dare to | Hay que atreverse a preguntar en clase. | يجب أن نجرؤ على السؤال في الصف. | You have to dare to ask questions in class. | 🦁
+rendirse | يستسلم | to give up | Estás muy cerca, no es momento de rendirse. | أنت قريب جدًا، ليس هذا وقت الاستسلام. | You're very close; it's no time to give up. | 🏳️
+ambicioso | طموح | ambitious | Es un plan ambicioso, pero posible. | إنها خطة طموحة لكنها ممكنة. | It's an ambitious plan, but possible. | 📈
+a largo plazo | على المدى البعيد | in the long term | Estudiar es una inversión a largo plazo. | الدراسة استثمار على المدى البعيد. | Studying is a long-term investment. | 🗓️
+* Por fin se {cumplió} mi sueño. | تحقق حلمي أخيرًا. | My dream finally came true.
+* No me {atrevo} a decírselo. | لا أجرؤ على أن أقول له ذلك. | I don't dare tell him.
+* {Lograron} abrir su propia librería. | نجحوا في افتتاح مكتبتهم الخاصة. | They managed to open their own bookshop.
+* Cayó tres veces, pero no se {rindió}. | وقع ثلاث مرات لكنه لم يستسلم. | He fell three times but didn't give up.
+* Mi mayor {reto} es hablar en público. | أكبر تحدٍّ لي هو الكلام أمام الناس. | My biggest challenge is speaking in public.
+* Me hace {ilusión} verte mañana. | أنا متحمس لرؤيتك غدًا. | I'm looking forward to seeing you tomorrow.
+
+@lesson S1 | ¿Qué te gustaría? | ماذا تحب أن تفعل؟ | What would you like to do?
+intro | نتكلم عن أحلامنا بلطف: Me gustaría… Me encantaría… ونشجّع صديقًا عنده حلم. | We talk about our dreams: Me gustaría… Me encantaría… and encourage a friend who has a dream.
+sum | الحلم: Me gustaría vivir en Chile. Tengo ganas de empezar. والتشجيع: ¡Ánimo! Seguro que lo consigues. | Dreams: Me gustaría vivir en Chile. Tengo ganas de empezar. Encouragement: ¡Ánimo! Seguro que lo consigues.
+# Me gustaría… | أودّ أن... | I would like to…
+rule | الأمنية: Me gustaría أو Me encantaría + مصدر: Me gustaría vivir en el campo. | A wish: Me gustaría or Me encantaría + infinitive: Me gustaría vivir en el campo.
+rule | نغيّر الضمير فقط: te gustaría، le gustaría، nos gustaría، les gustaría. | Only the pronoun changes: te gustaría, le gustaría, nos gustaría, les gustaría.
+- Me gustaría viajar más. | أودّ أن أسافر أكثر. | I'd like to travel more.
+- Me encantaría conocer Perú. | أتمنى كثيرًا أن أزور البيرو. | I'd love to visit Peru.
+- Mi sueño es abrir una escuela. | حلمي أن أفتح مدرسة. | My dream is to open a school.
+- Tengo ganas de empezar. | أتشوّق إلى البدء. | I'm keen to start.
+- dentro de cinco años | بعد خمس سنوات | in five years' time
+> ¿Dónde te gustaría estar dentro de diez años? | أين تودّ أن تكون بعد عشر سنوات؟ | Where would you like to be in ten years?
+> A Lina le encantaría trabajar en un hospital de niños. | تتمنى لينا أن تعمل في مستشفى للأطفال. | Lina would love to work in a children's hospital.
+? Me gustaría ___ un año en otro país. | pasar / paso / pasé | me gustaría + مصدر. | me gustaría + infinitive.
+? ¿Qué te ___ hacer después de la carrera? | gustaría / gustarías / gustarían | مع المصدر مفرد: te gustaría. | With an infinitive, singular: te gustaría.
+? Mi sueño ___ abrir una librería. | es / está / hay | نعرّف الحلم بـ ser. | We say what the dream is with ser.
+? A mis padres ___ encantaría vivir en el campo. | les / le / los | a mis padres تأخذ les. | a mis padres goes with les.
+? ___ de cinco años me veo en otra ciudad. | Dentro / Desde / Hace | وقت في المستقبل: dentro de. | A time in the future: dentro de.
+? Tengo muchas ganas ___ conocerte. | de / a / con | العبارة: tener ganas de. | The phrase: tener ganas de.
+# Animar a alguien | نشجّع شخصًا | Encouraging someone
+rule | للتشجيع: ¡Ánimo! ¡Inténtalo! No te rindas. | To encourage: ¡Ánimo! ¡Inténtalo! No te rindas.
+rule | نُظهر الثقة: Seguro que lo consigues. Vale la pena intentarlo. | Show confidence: Seguro que lo consigues. Vale la pena intentarlo.
+- ¡Ánimo! | تشجّع! هيا! | Come on, you can do it!
+- ¡Inténtalo! | حاول! | Give it a try!
+- Seguro que lo consigues. | أنا واثق أنك ستنجح. | I'm sure you'll manage it.
+- ¿Y por qué no? | ولمَ لا؟ | And why not?
+- Cuenta conmigo. | اعتمد عليّ. | You can count on me.
+> Es un reto grande, pero seguro que lo logras. | إنه تحدٍّ كبير، لكني واثق أنك ستنجح. | It's a big challenge, but I'm sure you'll manage.
+> Si necesitas ayuda con la beca, cuenta conmigo. | إن احتجت مساعدة في المنحة فاعتمد عليّ. | If you need help with the scholarship, count on me.
+? ¡___! Solo te falta un examen para terminar. | Ánimo / Susto / Lástima | نشجّع بـ ¡Ánimo! | We encourage with ¡Ánimo!
+? No te ___, estás muy cerca. | rindas / rindes / rendir | أمر منفي: No te rindas. | A negative command: No te rindas.
+? Seguro ___ lo consigues. | que / de / a | العبارة: Seguro que… | The phrase: Seguro que…
+? Vale la ___ intentarlo una vez más. | pena / vez / suerte | العبارة: vale la pena = يستحق. | The phrase: vale la pena = it's worth it.
+? Si tienes un problema, cuenta ___. | conmigo / a mí / de mí | contar con: cuenta conmigo. | contar con: cuenta conmigo.
+? ¿Quieres cambiar de trabajo? ¿Y por qué ___? | no / nada / nunca | العبارة: ¿Y por qué no? | The phrase: ¿Y por qué no?
+
+@words W2 | تطوّع وتغيير حياة | Volunteering and a new life
+el voluntariado | العمل التطوّعي | volunteering | El voluntariado me enseñó a escuchar. | علّمني التطوّع أن أستمع. | Volunteering taught me to listen. | 🤝
+la aldea | القرية الصغيرة | small village | La aldea está a dos horas a pie. | القرية على بعد ساعتين مشيًا. | The village is two hours away on foot. | 🛖
+el pozo | البئر | well | Sacan agua de un pozo muy antiguo. | يستخرجون الماء من بئر قديمة جدًا. | They get water from a very old well. | 🪣
+el huerto | بستان الخضار | vegetable garden | Los voluntarios cuidan el huerto de la escuela. | يعتني المتطوعون ببستان المدرسة. | The volunteers look after the school vegetable garden. | 🥕
+el intercambio | التبادل | exchange | Hago un intercambio de idiomas con Pablo. | أقوم بتبادل لغوي مع بابلو. | I do a language exchange with Pablo. | 🔁
+en el extranjero | في خارج البلاد | abroad | Vivir en el extranjero te cambia. | العيش في الخارج يغيّرك. | Living abroad changes you. | 🌍
+instalarse | يستقرّ في مكان | to settle in | Tardó un mes en instalarse en Quito. | احتاجت شهرًا لتستقرّ في كيتو. | It took her a month to settle in Quito. | 🏡
+adaptarse a | يتأقلم مع | to adapt to | No es difícil adaptarse a otro horario. | ليس صعبًا أن تتأقلم مع مواعيد أخرى. | It isn't hard to adapt to a different timetable. | 🦎
+empezar de cero | يبدأ من الصفر | to start from scratch | A los cincuenta decidió empezar de cero. | قرر في الخمسين أن يبدأ من الصفر. | At fifty he decided to start from scratch. | 🌱
+dar clases | يعطي دروسًا | to teach, to give lessons | Le gusta dar clases a personas mayores. | يحب إعطاء دروس لكبار السن. | He likes giving lessons to older people. | 🧑‍🏫
+animarse a | يتشجّع على | to feel like, to bring oneself to | Mis amigos no terminan de animarse a venir. | أصدقائي ما زالوا مترددين في المجيء. | My friends can't quite decide to come. | 🙌
+valer la pena | يستحق العناء | to be worth it | Este esfuerzo tiene que valer la pena. | لا بد أن يستحق هذا الجهد العناء. | This effort has to be worth it. | 💎
+* Nos {instalamos} en una casa sin calefacción. | استقررنا في بيت بلا تدفئة. | We settled into a house with no heating.
+* Ya me he {adaptado} al frío. | لقد تأقلمت مع البرد. | I've got used to the cold by now.
+* {Doy} clases de árabe por las tardes. | أعطي دروسًا في العربية مساءً. | I teach Arabic in the evenings.
+* El viaje fue duro, pero {valió} la pena. | كانت الرحلة صعبة لكنها استحقت العناء. | The trip was hard but it was worth it.
+* ¿Te {animas} a venir con nosotros? | هل تتشجّع على المجيء معنا؟ | Do you feel like coming with us?
+* En la {aldea} todos se conocen. | في القرية الصغيرة يعرف الجميع بعضهم. | In the village everybody knows each other.
+
+@lesson G1 | Quiero que, espero que, ojalá | أريد، أرجو، ojalá | Quiero que, espero que, ojalá
+intro | للأماني ثلاث طرق: espero que… و ojalá… و ¡Que…! وبعدها كلها يأتي subjuntivo. | There are three ways to make wishes: espero que…, ojalá… and ¡Que…! They all take the subjunctive.
+sum | Espero que vengas. Ojalá haga sol. ¡Que te vaya bien! والشخص نفسه: Espero venir. | Espero que vengas. Ojalá haga sol. ¡Que te vaya bien! For the same person: Espero venir.
+# Espero que vengas | أرجو أن تأتي | I hope you'll come
+rule | querer، esperar، desear، preferir + que + subjuntivo: Espero que vengas. | querer, esperar, desear, preferir + que + subjunctive: Espero que vengas.
+rule | الشخص نفسه: مصدر بلا que: Espero venir mañana. | The same person: infinitive without que: Espero venir mañana.
+- Espero que estés mejor. | أرجو أن تكون أفضل حالًا. | I hope you're feeling better.
+- Prefiero que lo hagas tú. | أفضّل أن تفعله أنت. | I'd rather you did it.
+- Deseamos que sean felices. | نتمنى لهم السعادة. | We wish them happiness.
+- Espero verte pronto. | أرجو أن أراك قريبًا. | I hope to see you soon.
+> Espero que te adaptes pronto a tu nueva ciudad. | أرجو أن تتأقلم سريعًا مع مدينتك الجديدة. | I hope you'll soon settle into your new city.
+> Mi hermana prefiere que la llamemos por la noche. | تفضّل أختي أن نتصل بها مساءً. | My sister prefers us to ring her in the evening.
+? Espero que tu viaje ___ bien. | salga / sale / salir | espero que + subjuntivo: salga. | espero que + subjunctive: salga.
+? He estudiado mucho y espero ___ el examen. | aprobar / apruebe / apruebo | الشخص نفسه: مصدر. | The same person: infinitive.
+? Preferimos que la reunión ___ por la tarde. | sea / es / ser | preferir que + subjuntivo: sea. | preferir que + subjunctive: sea.
+? ¿Prefieres que te ___ o que te escriba? | llame / llamo / llamar | مثل escriba: llame. | Like escriba: llame.
+? Espero ___ os guste el regalo. | que / de / a | شخصان: espero que… | Two people: espero que…
+? Mis abuelos desean que nosotros ___ felices. | seamos / somos / ser | desear que + subjuntivo: seamos. | desear que + subjunctive: seamos.
+# Ojalá | يا ليت، إن شاء الله | Hopefully, if only
+rule | جاءت ojalá من عربية الأندلس: «لو شاء الله». وبعدها subjuntivo: Ojalá venga. | ojalá comes from the Arabic of al-Andalus (“if God wills”). It takes the subjunctive: Ojalá venga.
+rule | يمكن أن تكون وحدها جوابًا: ¿Vas a ganar? – ¡Ojalá! | It can stand alone as an answer: ¿Vas a ganar? – ¡Ojalá!
+- Ojalá haga sol. | أرجو أن يكون الجو مشمسًا. | I hope it's sunny.
+- Ojalá podamos ir. | ليتنا نستطيع الذهاب. | Hopefully we can go.
+- Ojalá no llueva. | أرجو ألّا تمطر. | I hope it doesn't rain.
+- ¡Ojalá! | يا ليت! | I hope so!
+> Ojalá me den la beca para estudiar en el extranjero. | ليتهم يعطونني المنحة لأدرس في الخارج. | I hope they give me the scholarship to study abroad.
+> Ojalá se cumplan todos tus deseos. | أرجو أن تتحقق كل أمنياتك. | May all your wishes come true.
+? Ojalá ___ buen tiempo el domingo. | haga / hace / hacer | ojalá + subjuntivo: haga. | ojalá + subjunctive: haga.
+? Ojalá mi hermano ___ trabajo pronto. | encuentre / encuentra / encontrar | ojalá + subjuntivo: encuentre. | ojalá + subjunctive: encuentre.
+? Ojalá yo ___ verte este verano. | pueda / puedo / poder | poder ← pueda. | poder → pueda.
+? Ojalá no ___ mucha gente en la playa. | haya / hay / haber | hay ← haya. | hay → haya.
+? ¿Va a venir Nora? – ¡___! Hace meses que no la veo. | Ojalá / Espero / Quiero | وحدها جوابًا: ¡Ojalá! | Standing alone as an answer: ¡Ojalá!
+? Ojalá los voluntarios ___ antes de la noche. | lleguen / llegan / llegar | ojalá + subjuntivo: lleguen. | ojalá + subjunctive: lleguen.
+# ¡Que te vaya bien! | بالتوفيق! | Good luck, all the best!
+rule | لنتمنى شيئًا لأحد: ¡Que + subjuntivo!: ¡Que tengas un buen día! | To wish somebody something: ¡Que + subjunctive!: ¡Que tengas un buen día!
+rule | كأننا نحذف espero: (Espero) que descanses. | It is as if espero were left out: (Espero) que descanses.
+- ¡Que te mejores! | أتمنى لك الشفاء! | Get well soon!
+- ¡Que os lo paséis bien! | استمتعوا بوقتكم! | Have a good time!
+- ¡Que aproveche! | هنيئًا! (لمن يأكل) | Enjoy your meal!
+- ¡Que cumplas muchos más! | عقبال مئة سنة! (عيد ميلاد) | Many happy returns!
+> ¿Mañana empiezas a trabajar? ¡Que te vaya muy bien! | ستبدأ العمل غدًا؟ بالتوفيق! | You start work tomorrow? I hope it goes really well!
+> ¡Que tengáis buen viaje y que volváis pronto! | رحلة سعيدة، وعودوا قريبًا! | Have a good trip and come back soon!
+? Mañana tengo el examen. – ¡Que ___ suerte! | tengas / tienes / tener | ¡Que + subjuntivo!: tengas. | ¡Que + subjunctive!: tengas.
+? Me voy a la cama. – ¡Que ___! | descanses / descansas / descansar | نتمنى نومًا هنيئًا: ¡Que descanses! | We wish a good sleep: ¡Que descanses!
+? Tengo fiebre. – ¡Que te ___ pronto! | mejores / mejoras / mejorar | لمن هو مريض: ¡Que te mejores! | To someone ill: ¡Que te mejores!
+? Nos vamos a la fiesta. – ¡Que os lo ___ bien! | paséis / pasáis / pasar | مع vosotros: paséis. | With vosotros: paséis.
+? Mañana empiezo en la oficina. – ¡Que te ___ bien! | vaya / va / ir | ir ← vaya: ¡Que te vaya bien! | ir → vaya: ¡Que te vaya bien!
+? ¡Feliz cumpleaños, abuela! ¡Que ___ muchos más! | cumplas / cumples / cumplir | في عيد الميلاد: ¡Que cumplas muchos más! | On a birthday: ¡Que cumplas muchos más!
+
+@lesson G2 | El condicional simple | الفعل الشرطي البسيط | The conditional
+intro | بهذه الصيغة نتخيّل ونطلب بلطف وننصح: viajaría = كنت سأسافر، لسافرت. | With this form we imagine, ask politely and give advice: viajaría = I would travel.
+sum | مصدر + ía: viajaría، viajarías. شاذ: haría، tendría، podría، diría. نصيحة: Yo que tú, hablaría con ella. | Infinitive + ía: viajaría, viajarías. Irregular: haría, tendría, podría, diría. Advice: Yo que tú, hablaría con ella.
+# Viajaría, comería, viviría | الصيغ المنتظمة | The regular forms
+rule | نضيف إلى المصدر: ía، ías، ía، íamos، íais، ían: viajar ← viajaría. | Add to the infinitive: ía, ías, ía, íamos, íais, ían: viajar → viajaría.
+rule | النهايات واحدة لكل الأفعال: comería، viviría. | The endings are the same for all verbs: comería, viviría.
+= viajaría, viajarías, viajaría | viajaríamos, viajaríais, viajarían | viajaríamos, viajaríais, viajarían
+- Viviría en el campo. | كنت سأعيش في الريف. | I would live in the country.
+- ¿Tú cambiarías de país? | هل كنت ستغيّر بلدك؟ | Would you move to another country?
+- No lo vendería nunca. | ما كنت لأبيعه أبدًا. | I would never sell it.
+> Con más tiempo, aprendería a tocar el laúd. | لو كان عندي وقت أكثر لتعلّمت العزف على العود. | With more time, I'd learn to play the lute.
+> Mis padres no dejarían su barrio por nada. | ما كان والداي ليتركا حيّهما لأي سبب. | My parents wouldn't leave their neighbourhood for anything.
+? Con más dinero, yo ___ a Japón. | viajaría / viajaríais / viajarían | مع yo: viajaría. | With yo: viajaría.
+? ¿Tú ___ en un pueblo tan pequeño? | vivirías / viviría / viviríais | مع tú: vivirías. | With tú: vivirías.
+? Nosotros ___ más, pero los billetes son caros. | saldríamos / saldría / saldríais | مع nosotros: -íamos. | With nosotros: -íamos.
+? ¿Os ___ cambiar de vida? | gustaría / gustaríais / gustarías | الفاعل هو المصدر: gustaría. | The infinitive is the subject: gustaría.
+? Mis abuelos no ___ nunca su casa. | venderían / vendería / venderíamos | مع الجمع: venderían. | With the plural: venderían.
+? ¿Vosotros ___ a pie hasta la aldea? | iríais / irías / iríamos | مع vosotros: iríais. | With vosotros: iríais.
+# Haría, tendría, podría | الصيغ الشاذة | The irregular forms
+rule | الجذر نفسه كما في المستقبل: tendré ← tendría، haré ← haría، diré ← diría. | The stem is the same as in the future: tendré → tendría, haré → haría, diré → diría.
+rule | للطلب بلطف: ¿Podría ayudarme? ¿Tendría un momento? | For polite requests: ¿Podría ayudarme? ¿Tendría un momento?
+= tener, poner, venir, salir | tendría, pondría, vendría, saldría | tendría, pondría, vendría, saldría
+= poder, saber, haber, querer | podría, sabría, habría, querría | podría, sabría, habría, querría
+- ¿Qué harías tú? | ماذا كنت ستفعل أنت؟ | What would you do?
+- ¿Podría hablar más despacio? | هل يمكن لحضرتك أن تتكلم أبطأ؟ | Could you speak more slowly?
+- No sabría qué decir. | ما كنت لأعرف ماذا أقول. | I wouldn't know what to say.
+> Con un pozo nuevo, la aldea tendría agua todo el año. | ببئر جديدة سيكون للقرية ماء طوال السنة. | With a new well, the village would have water all year.
+> Querría pedir información sobre el voluntariado. | أودّ أن أستفسر عن العمل التطوّعي. | I'd like to ask for information about volunteering.
+? ¿Qué ___ tú en mi lugar? | harías / haría / haríais | مع tú: harías. | With tú: harías.
+? Señora, ¿___ ayudarnos, por favor? | podría / podrías / podríais | مع usted: podría. | With usted: podría.
+? Con otro pozo ___ agua para todos. | habría / habrían / haber | hay يبقى مفردًا: habría. | hay stays singular: habría.
+? ¿Vosotros ___ conmigo al extranjero? | vendríais / vendrías / vendrían | مع vosotros: vendríais. | With vosotros: vendríais.
+? Yo le ___ la verdad, pero no quiero hacerle daño. | diría / diga / decir | decir ← diría. | decir → diría.
+? Mis amigos no ___ vivir sin internet. | sabrían / sabría / sepan | مع الجمع: sabrían. | With the plural: sabrían.
+# Yo que tú… | لو كنت مكانك... | If I were you…
+rule | للنصيحة: Yo que tú أو Yo en tu lugar + condicional: Yo que tú, aceptaría. | For advice: Yo que tú or Yo en tu lugar + conditional: Yo que tú, aceptaría.
+rule | أيضًا: Deberías + مصدر، و ¿Te importaría + مصدر؟ | Also: Deberías + infinitive, and ¿Te importaría + infinitive?
+- Yo que tú, aceptaría. | لو كنت مكانك لقبلت. | If I were you, I'd accept.
+- Yo en su lugar, esperaría. | لو كنت مكانه لانتظرت. | In his place, I would wait.
+- Deberías descansar. | عليك أن ترتاح. | You should rest.
+- ¿Te importaría esperar? | هل تمانع أن تنتظر؟ | Would you mind waiting?
+> Yo que tú, me instalaría primero y luego buscaría trabajo. | لو كنت مكانك لاستقررت أولًا ثم بحثت عن عمل. | If I were you, I'd settle in first and then look for work.
+> Yo en tu lugar, no empezaría de cero sin ahorros. | لو كنت مكانك لما بدأت من الصفر بلا مدخرات. | In your place, I wouldn't start from scratch without savings.
+? Yo ___ tú, aceptaría la beca. | que / como / a | العبارة: Yo que tú… | The phrase: Yo que tú…
+? Yo en tu ___, no dejaría el trabajo. | lugar / parte / casa | العبارة: Yo en tu lugar… | The phrase: Yo en tu lugar…
+? Yo que tú, ___ con ella antes de irme. | hablaría / hablé / hable | نصيحة: condicional. | Advice: conditional.
+? Deberías ___ un poco más. | descansar / descansas / descanses | deberías + مصدر. | deberías + infinitive.
+? ¿Te importaría ___ la puerta? | cerrar / cierras / cierres | ¿Te importaría + مصدر؟ | ¿Te importaría + infinitive?
+? Yo que vosotros, no me ___ tan pronto. | rendiría / rendiríais / rendirían | الفعل مع yo: me rendiría. | The verb goes with yo: me rendiría.
+
+@lesson R1 | La cinta de Valencia (3): Un deseo | شريط فالنسيا (3): أمنية | The Valencia tape (3): A wish
+intro | في الحلقة الماضية سمع سمير صوت امرأة تغني لخوليان سنة 1974. واليوم يفكر: كيف أجدها؟ | Last time Samir heard a woman singing for Julián in 1974. Today he wonders: how can I find her?
+sum | أمبارو ترجو أن ينسى سمير الأمر، وهو يحلم بإعادة الأغنية إلى صاحبتها. أول خطوة: البائع. | Amparo hopes Samir will forget it; he dreams of giving the song back. First step: the seller.
+# Ojalá la encuentre | ليتني أجدها | I hope I find her
+rule | اقرأ وابحث عن الأماني: espero que، ojalá، me gustaría، que + subjuntivo. | Read and look for the wishes: espero que, ojalá, me gustaría, que + subjunctive.
+- olvidarse de | ينسى | to forget about
+- estar vivo | يكون على قيد الحياة | to be alive
+- devolver | يعيد، يُرجع | to give back
+- suspirar | يتنهّد | to sigh
+> Samir no podía pensar en otra cosa: soñaba con encontrar a la mujer de la cinta. | لم يستطع سمير أن يفكر في شيء آخر: كان يحلم بأن يجد امرأة الشريط. | Samir could think of nothing else: he dreamed of finding the woman on the tape.
+> «Espero que te olvides pronto de esto», le dijo Amparo. «Tenemos mucho trabajo». | قالت له أمبارو: «أرجو أن تنسى هذا سريعًا. عندنا عمل كثير». | “I hope you'll soon forget about this,” Amparo told him. “We have a lot of work.”
+> «Ojalá esté viva», contestó él. «Me gustaría devolverle su canción». | أجاب: «ليتها على قيد الحياة. أودّ أن أعيد إليها أغنيتها». | “I hope she's alive,” he answered. “I'd like to give her back her song.”
+> «¿Y por dónde empezarías? No sabes ni su nombre». | «ومن أين ستبدأ؟ أنت لا تعرف حتى اسمها». | “And where would you start? You don't even know her name.”
+> «Volvería al rastro y hablaría con el vendedor. Quizá recuerde algo». | «سأعود إلى السوق وأتحدث مع البائع. ربما يتذكّر شيئًا». | “I'd go back to the market and talk to the seller. Maybe he remembers something.”
+> Amparo suspiró: «Que tengas suerte. Ese hombre no habla con nadie». | تنهّدت أمبارو: «حظًا سعيدًا. ذلك الرجل لا يكلّم أحدًا». | Amparo sighed: “Good luck. That man doesn't talk to anybody.”
+? Samir sueña con encontrar ___. | a la mujer de la cinta / otra grabadora / un trabajo mejor | soñaba con encontrar a la mujer de la cinta. | soñaba con encontrar a la mujer de la cinta.
+? Amparo espera que Samir ___ el asunto. | olvide / olvida / olvidar | esperar que + subjuntivo: olvide. | esperar que + subjunctive: olvide.
+? A Samir le gustaría ___ la canción a la mujer. | devolver / vender / comprar | «Me gustaría devolverle su canción». | «Me gustaría devolverle su canción».
+? Samir todavía no sabe ___ de la mujer. | el nombre / la voz / el idioma | «No sabes ni su nombre». | «No sabes ni su nombre».
+? Samir empezaría por ___. | hablar con el vendedor / llamar a la policía / viajar a otro país | «Volvería al rastro…» | «Volvería al rastro…»
+? Según Amparo, el vendedor ___. | no habla con nadie / es muy simpático / ya no trabaja | «Ese hombre no habla con nadie». | «Ese hombre no habla con nadie».
+# Soñar y buscar | نحلم ونبحث | Dreaming and searching
+rule | soñar con + مصدر أو اسم: Sueño con volver. Sueña con el mar. | soñar con + infinitive or noun: Sueño con volver. Sueña con el mar.
+rule | ni = حتى لا: No sabes ni su nombre. No tengo ni un minuto. | ni = not even: No sabes ni su nombre. No tengo ni un minuto.
+- soñar con | يحلم بـ | to dream of
+- pensar en | يفكر في | to think about
+- ni un minuto | ولا حتى دقيقة | not even a minute
+- empezar por el principio | يبدأ من البداية | to start at the beginning
+> Sueño con tener un estudio propio. | أحلم بأن يكون لي استوديو خاص. | I dream of having my own studio.
+> No me dijo ni una palabra. | لم يقل لي ولا كلمة. | He didn't say a single word to me.
+? Sueño ___ vivir junto al mar. | con / a / por | soñar con. | soñar con.
+? No puedo dejar de pensar ___ esa canción. | en / con / a | pensar en. | pensar en.
+? Está muy ocupado: no tiene ___ un minuto libre. | ni / y / o | ولا حتى دقيقة: ni un minuto. | Not even a minute: ni un minuto.
+? ¿Por ___ empezamos? – Por la cocina. | dónde / cuándo / quién | empezar por: ¿por dónde empezamos? | empezar por: ¿por dónde empezamos?
+? Tengo que ___ este libro a la biblioteca antes del lunes. | devolver / volver / soñar | نعيد شيئًا: devolver. | To give something back: devolver.
+? Me olvidé ___ su cumpleaños y se enfadó. | de / a / con | olvidarse de. | olvidarse de.
+
+@lesson Q1 | Repaso: unidad 35 | مراجعة الوحدة 35 | Review: unit 35
+intro | مراجعة كلمات الأحلام والتغيير، والأماني مع subjuntivo، والفعل الشرطي. | Review of dreams and change, wishes with the subjunctive, and the conditional.
+sum | راجعنا الوحدة 35. التالي: المشاعر والعلاقات: Me alegra que estés aquí. | Unit 35 reviewed. Next: feelings and relationships: Me alegra que estés aquí.
+words
+# Desear, imaginar, aconsejar | نتمنى ونتخيّل وننصح | Wishing, imagining, advising
+rule | أمنية: Espero que… Ojalá… ¡Que…! + subjuntivo. | A wish: Espero que… Ojalá… ¡Que…! + subjunctive.
+rule | خيال ولطف ونصيحة: condicional: Viviría aquí. ¿Podría…? Yo que tú, iría. | Imagining, politeness, advice: conditional: Viviría aquí. ¿Podría…? Yo que tú, iría.
+- Ojalá se cumpla. | ليته يتحقق. | I hope it comes true.
+- ¿Podría repetirlo? | هل يمكن لحضرتك أن تعيده؟ | Could you repeat it?
+- Yo que tú, iría. | لو كنت مكانك لذهبت. | If I were you, I'd go.
+- Vale la pena. | الأمر يستحق. | It's worth it.
+> Me encantaría hacer un voluntariado en una aldea de Bolivia. | أتمنى أن أتطوّع في قرية في بوليفيا. | I'd love to volunteer in a village in Bolivia.
+> Espero que te atrevas a contar tu idea. | أرجو أن تجرؤ على عرض فكرتك. | I hope you'll dare to share your idea.
+? Ojalá mi equipo ___ el partido. | gane / gana / ganar | ojalá + subjuntivo: gane. | ojalá + subjunctive: gane.
+? Yo que tú, no me ___ con ese contrato. | arriesgaría / arriesgué / arriesgue | نصيحة: condicional. | Advice: conditional.
+? Espero ___ pronto a la nueva ciudad. | adaptarme / me adapte / me adapto | الشخص نفسه: مصدر. | The same person: infinitive.
+? Perdone, ¿___ decirme la hora? | podría / podríamos / podrían | طلب بلطف من شخص واحد: podría. | A polite request to one person: podría.
+? No te rindas: algún día tu sueño se va a ___. | cumplir / rendir / instalar | يتحقق: cumplirse. | To come true: cumplirse.
+? Ha perdido su tienda y tiene que empezar de ___. | cero / nada / uno | العبارة: empezar de cero. | The phrase: empezar de cero.
+? Mi hija quiere que la ___ en su proyecto. | ayudemos / ayudamos / ayudar | شخصان: que + subjuntivo. | Two people: que + subjunctive.
+? Con dos meses libres, nosotros ___ toda la costa. | recorreríamos / recorrería / recorrerían | مع nosotros: -íamos. | With nosotros: -íamos.

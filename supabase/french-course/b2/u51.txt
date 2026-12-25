@@ -1,0 +1,205 @@
+@unit 51 | الإعلام والحقيقة | Media and truth
+
+@words W1 | الخبر | The news
+une info | خبر | piece of news | J'ai vu une info étrange ce matin. | رأيت خبرًا غريبًا هذا الصباح. | I saw a strange piece of news this morning. | 📰
+un média | وسيلة إعلام | media outlet | Ce site est un média indépendant. | هذا الموقع وسيلة إعلام مستقلة. | This site is an independent outlet. | 📡
+un journal télévisé | نشرة أخبار | TV news | Il regarde un journal télévisé par jour. | يشاهد نشرة أخبار واحدة في اليوم. | He watches one TV news programme a day. | 📺
+une enquête de terrain | تحقيق ميداني | field investigation | C'est une enquête de terrain très sérieuse. | هذا تحقيق ميداني جاد جدًا. | It's a very serious field investigation. | 🥾
+un correspondant | مراسل | correspondent | Le journal a un correspondant au Caire. | للجريدة مراسل في القاهرة. | The paper has a correspondent in Cairo. | 🎙️
+la une | الصفحة الأولى | front page | Cette photo a fait la une. | تصدرت هذه الصورة الصفحة الأولى. | This photo made the front page. | 🗞️
+la censure | الرقابة | censorship | La censure a interdit ce livre. | منعت الرقابة هذا الكتاب. | Censorship banned this book. | ✂️
+diffuser | يبث، ينشر | to broadcast, to spread | On va diffuser le match en direct. | سنبث المباراة مباشرة. | We're going to broadcast the match live. | 📢
+relayer | يتناقل | to pass on, to relay | Ne va pas relayer cette histoire ! | لا تتناقل هذه القصة! | Don't spread that story! | 🔁
+démentir | ينفي (خبرًا) | to deny | Le ministre a dû démentir la nouvelle. | اضطر الوزير أن ينفي الخبر. | The minister had to deny the news. | 🙅
+objectif | موضوعي | objective | Un journaliste doit rester objectif. | على الصحفي أن يبقى موضوعيًا. | A journalist must stay objective. | ⚖️
+mensonger | كاذب | false, untruthful | C'est un titre mensonger. | هذا عنوان كاذب. | It's a false headline. | 🤥
+* Ce {média} appartient à un milliardaire. | هذه الوسيلة ملك لملياردير. | This outlet belongs to a billionaire.
+* L'actrice a {démenti} la rumeur. | نفت الممثلة الإشاعة. | The actress denied the rumour.
+* La vidéo a été {relayée} des milliers de fois. | تناقل الناس الفيديو آلاف المرات. | The video was shared thousands of times.
+* L'émission sera {diffusée} jeudi soir. | ستُبث الحلقة مساء الخميس. | The programme will be broadcast on Thursday evening.
+* Son départ a fait la {une} des journaux. | تصدرت مغادرته الصفحات الأولى. | His departure made the front pages.
+* Cette publicité est {mensongère}. | هذا الإعلان كاذب. | This advert is untruthful.
+
+@lesson S1 | Réagir à une information douteuse | الرد على خبر مشكوك فيه | Reacting to dubious news
+intro | شخص يرسل لك خبرًا غريبًا. كيف تشكّك فيه بلطف وتتحقق منه؟ | Someone sends you a strange story. How do you question it kindly and check it?
+sum | Tu tiens ça d'où ? / Ça me paraît louche. / Mieux vaut vérifier avant de partager. | Tu tiens ça d'où ? / Ça me paraît louche. / Mieux vaut vérifier avant de partager.
+# Mettre en doute | نشكّك | Casting doubt
+rule | نسأل عن المصدر: Tu tiens ça d'où ? Qui le dit ? C'est daté de quand ? | Ask for the source: Tu tiens ça d'où ? Qui le dit ? C'est daté de quand ?
+rule | نشك بلطف: Ça m'étonnerait. Ça me paraît louche. J'ai du mal à y croire. | Doubt kindly: Ça m'étonnerait. Ça me paraît louche. J'ai du mal à y croire.
+- louche | مريب (محكي) | fishy, dodgy
+- sortir de son contexte | يُخرج من سياقه | to take out of context
+- une image truquée | صورة مفبركة | a doctored picture
+- tomber dans le panneau | ينخدع | to fall for it
+- gober | يصدّق بسذاجة (محكي) | to swallow (a story)
+> Cette photo est vraie, mais elle a été sortie de son contexte. | هذه الصورة حقيقية لكنها أُخرجت من سياقها. | The photo is real, but it was taken out of context.
+> Je suis tombé dans le panneau, moi aussi. | انخدعت أنا أيضًا. | I fell for it too.
+? Tu ___ cette info d'où ? | tiens / tenez / tenir | العبارة: tenir une info de. | The phrase: tenir une info de.
+? J'ai du mal ___ croire. | à y / d'y / y | avoir du mal à، وcroire à: y. | avoir du mal à, and croire à: y.
+? Ça me ___ louche, cette histoire. | paraît / apparaît / paraissent | يبدو لي: paraître. | Seems to me: paraître.
+? Il a cru à la blague : il est tombé dans le ___. | panneau / tableau / carton | العبارة: tomber dans le panneau. | The phrase: tomber dans le panneau.
+? L'image a été ___ : regarde les ombres ! | truquée / truqué / truquer | image مؤنث. | image is feminine.
+? La phrase a été sortie de son ___. | contexte / texte / prétexte | العبارة: sortir de son contexte. | The phrase: sortir de son contexte.
+# Conseiller de vérifier | ننصح بالتحقق | Advising a check
+rule | mieux vaut + مصدر = الأفضل أن: Mieux vaut vérifier. | mieux vaut + infinitive = better to: Mieux vaut vérifier.
+rule | avant de + مصدر، quitte à + مصدر = ولو اضطررنا إلى. | avant de + infinitive, quitte à + infinitive = even if it means.
+- recouper les sources | يقارن بين المصادر | to cross-check sources
+- quitte à | ولو أدى ذلك إلى | even if it means
+- jusqu'à preuve du contraire | حتى يثبت العكس | until proven otherwise
+- se méfier de | يحذر من | to be wary of
+> Mieux vaut attendre, quitte à être les derniers à en parler. | الأفضل أن ننتظر ولو كنا آخر من يتكلم. | Better to wait, even if it means being last to mention it.
+> Méfie-toi des titres qui jouent sur la peur. | احذر من العناوين التي تلعب على الخوف. | Beware of headlines that play on fear.
+? ___ vaut se taire que mentir. | Mieux / Meilleur / Bien | العبارة: mieux vaut. | The phrase: mieux vaut.
+? Méfie-toi ___ ce site. | de / à / sur | se méfier de. | se méfier de.
+? Je préfère vérifier, quitte ___ perdre du temps. | à / de / pour | العبارة: quitte à. | The phrase: quitte à.
+? Jusqu'à ___ du contraire, il est innocent. | preuve / épreuve / prouver | العبارة: jusqu'à preuve du contraire. | The phrase: jusqu'à preuve du contraire.
+? Il faut ___ plusieurs sources. | recouper / découper / couper | نقارن: recouper. | To cross-check: recouper.
+? Réfléchis avant ___ partager. | de / que / à | avant de + مصدر. | avant de + infinitive.
+
+@words W2 | التأثير | Influence
+la désinformation | التضليل الإعلامي | disinformation | La désinformation circule vite. | ينتشر التضليل بسرعة. | Disinformation spreads fast. | 🌀
+un canular | خدعة، مزحة | hoax | Ce n'était qu'un canular. | كانت مجرد خدعة. | It was only a hoax. | 🃏
+une théorie du complot | نظرية مؤامرة | conspiracy theory | C'est encore une théorie du complot. | هذه نظرية مؤامرة أخرى. | It's yet another conspiracy theory. | 🕸️
+un préjugé | حكم مسبق | prejudice | C'est un préjugé très répandu. | هذا حكم مسبق شائع جدًا. | It's a very widespread prejudice. | 🙈
+un algorithme | خوارزمية | algorithm | Un algorithme choisit ces images. | تختار خوارزمية هذه الصور. | An algorithm picks these images. | 🧮
+l'esprit critique | التفكير النقدي | critical thinking | L'école développe l'esprit critique. | تنمّي المدرسة التفكير النقدي. | School develops critical thinking. | 🧠
+manipuler | يتلاعب بـ | to manipulate | Il essaie de manipuler l'opinion. | يحاول التلاعب بالرأي العام. | He's trying to manipulate opinion. | 🎭
+déformer | يشوّه، يحرّف | to distort | Vous allez déformer mes paroles ! | ستحرّفون كلامي! | You're going to twist my words! | 🪞
+dénoncer | يندد بـ، يكشف | to denounce | Elle a osé dénoncer un scandale. | تجرأت أن تكشف فضيحة. | She dared to expose a scandal. | 📣
+nuancer | يخفّف الحكم، يدقق | to qualify, to nuance | Il faudrait nuancer cette phrase. | يجب تخفيف هذه الجملة. | That sentence should be qualified. | 🎨
+crédible | معقول، يُصدَّق | credible | Son témoignage est crédible. | شهادته معقولة. | His testimony is credible. | 👌
+naïf | ساذج | naive | Je ne suis pas si naïf. | لست ساذجًا إلى هذا الحد. | I'm not that naive. | 🐣
+* Ces images ont été {manipulées}. | جرى التلاعب بهذه الصور. | These images have been manipulated.
+* Le journal a {déformé} ses propos. | حرّفت الجريدة كلامه. | The newspaper distorted what he said.
+* Cette excuse n'est pas {crédible}. | هذا العذر لا يُصدَّق. | That excuse isn't credible.
+* Ce sont des {préjugés} sans fondement. | هذه أحكام مسبقة بلا أساس. | These are baseless prejudices.
+* Il {dénonce} la corruption dans ses films. | يندد بالفساد في أفلامه. | He denounces corruption in his films.
+* C'était un {canular} du premier avril. | كانت كذبة أول نيسان. | It was an April Fool's hoax.
+
+@lesson G1 | Rapporter avec prudence | ننقل الكلام بحذر | Reporting with caution
+intro | الصحفي لا يقول «فعل» بل «يُقال إنه فعل». الفرنسية تفعل ذلك بصيغة واحدة. | A journalist writes “is said to have done it”. French does this with a single verb form.
+sum | Le suspect serait… aurait… = خبر غير مؤكد. selon، d'après. prétendre، laisser entendre. | Le suspect serait… aurait… = unconfirmed. selon, d'après. prétendre, laisser entendre.
+# Le conditionnel de presse | صيغة الخبر غير المؤكد | The journalist's conditional
+rule | conditionnel = خبر غير مؤكد: L'avion transporterait 80 personnes. | conditional = unconfirmed: L'avion transporterait 80 personnes.
+rule | في الماضي: aurait / serait + participe: Il aurait quitté le pays. | For the past: aurait / serait + participle: Il aurait quitté le pays.
+rule | بعد selon وd'après نستعمله كثيرًا، ولا نستعمله لما تأكد. | It is common after selon and d'après, and never used for confirmed facts.
+- Il serait à Paris. | يُقال إنه في باريس. | He is reportedly in Paris.
+- Elle aurait démissionné. | يُقال إنها استقالت. | She has reportedly resigned.
+- selon nos informations | بحسب معلوماتنا | according to our information
+- non confirmé | غير مؤكد | unconfirmed
+> Selon un témoin, le conducteur se serait endormi. | بحسب شاهد، يُرجَّح أن السائق نام. | According to a witness, the driver may have fallen asleep.
+> Le club chercherait un nouvel entraîneur. | يُقال إن النادي يبحث عن مدرب جديد. | The club is said to be looking for a new coach.
+? D'après la presse, le couple ___ en vacances en Grèce. | serait / seraient / soit | خبر غير مؤكد: conditionnel. | Unconfirmed: conditional.
+? L'incendie ___ fait deux blessés, mais rien n'est confirmé. | aurait / a / aura | ماضٍ غير مؤكد: aurait fait. | Unconfirmed past: aurait fait.
+? « Il aurait menti » veut dire : ___. | on n'est pas sûr / c'est certain / c'est faux | الخبر غير مؤكد. | It isn't confirmed.
+? C'est officiel : le ministre ___ démissionné. | a / aurait / avait | مؤكد: passé composé. | Confirmed: passé composé.
+? Les voleurs se ___ enfuis en voiture, selon un voisin. | seraient / auraient / avaient | s'enfuir مع être، غير مؤكد. | s'enfuir takes être, unconfirmed.
+? ___ nos informations, un accord serait proche. | Selon / Pour / Sans | العبارة: selon nos informations. | The phrase: selon nos informations.
+# Des verbes pour rapporter | أفعال لنقل الكلام | Verbs for reporting
+rule | كل فعل يعطي حكمًا: prétendre = يزعم، reconnaître = يعترف، assurer = يؤكد. | Each verb takes a stance: prétendre = to claim, reconnaître = to admit, assurer = to assure.
+rule | laisser entendre، sous-entendre = يلمّح. rappeler، souligner = يذكّر، يشدد. | laisser entendre, sous-entendre = to hint. rappeler, souligner = to remind, to stress.
+rule | prétendre وassurer + مصدر: Il prétend avoir tout vu. | prétendre, assurer + infinitive: Il prétend avoir tout vu.
+- prétendre | يزعم | to claim
+- laisser entendre | يلمّح | to hint
+- reconnaître | يقرّ | to admit
+- s'indigner | يستنكر | to express outrage
+> Il prétend n'avoir jamais reçu ma lettre. | يزعم أنه لم يستلم رسالتي قط. | He claims never to have received my letter.
+> La direction a laissé entendre qu'elle fermerait le site. | لمّحت الإدارة إلى أنها ستغلق الموقع. | Management hinted that it would close the site.
+? Il ___ être innocent, mais personne ne le croit. | prétend / reconnaît / rappelle | لا نصدقه: prétendre. | We don't believe him: prétendre.
+? L'entreprise ___ enfin son erreur. | reconnaît / prétend / s'indigne | تقرّ بخطئها: reconnaître. | Admits it: reconnaître.
+? Il a laissé ___ qu'il partirait. | entendre / entendu / attendre | العبارة: laisser entendre. | The phrase: laisser entendre.
+? Elle prétend ___ la solution. | connaître / connaît / à connaître | prétendre + مصدر. | prétendre + infinitive.
+? Il n'a rien dit clairement, il l'a ___. | sous-entendu / souligné / rappelé | لمّح: sous-entendre. | He implied it: sous-entendre.
+? Le médecin ___ qu'il faut boire beaucoup d'eau. | rappelle / se rappelle / rappelles | يذكّر الناس: rappeler que. | Reminds people: rappeler que.
+
+@lesson G2 | Je cherche quelqu'un qui… | أبحث عن شخص... | I'm looking for someone who…
+intro | موجود فعلًا أم أحلم به؟ الجواب يحدد الصيغة بعد qui وque. | Does it exist, or am I dreaming of it? That decides the mood after qui and que.
+sum | موجود: J'ai un ami qui sait… غير مؤكد: Je cherche quelqu'un qui sache… | It exists: J'ai un ami qui sait… Not certain: Je cherche quelqu'un qui sache…
+# Réel ou souhaité ? | موجود أم مرغوب؟ | Real or wished for?
+rule | نعرفه وهو موجود: indicatif: Je connais un hôtel qui est calme. | We know it exists: indicative: Je connais un hôtel qui est calme.
+rule | نبحث عنه ولا نعرف إن كان موجودًا: subjonctif: Je cherche un hôtel qui soit calme. | We're looking and aren't sure: subjonctif: Je cherche un hôtel qui soit calme.
+rule | وكذلك بعد النفي: Il n'y a personne qui puisse m'aider. | Also after a negative: Il n'y a personne qui puisse m'aider.
+- quelqu'un qui sache | شخص يعرف (إن وُجد) | someone who knows (if any)
+- rien qui me plaise | لا شيء يعجبني | nothing I like
+- personne qui vienne | لا أحد يأتي | nobody who comes
+- un endroit où l'on puisse… | مكان يمكننا فيه... | a place where we could…
+> Nous cherchons un journaliste qui connaisse le terrain. | نبحث عن صحفي يعرف الميدان. | We're looking for a journalist who knows the field.
+> Il n'y a rien qui soit totalement neutre. | لا يوجد شيء محايد تمامًا. | There's nothing that is completely neutral.
+? Je cherche un appartement qui ___ un balcon : ça existe ? | ait / a / aura | غير مؤكد: subjonctif. | Not certain: subjonctif.
+? J'ai un voisin qui ___ quatre langues. | parle / parles / parlent | موجود: indicatif. | He exists: indicative.
+? Il n'y a personne qui ___ la réponse. | sache / sait / savait | بعد النفي: subjonctif. | After a negative: subjonctif.
+? Connaissez-vous quelqu'un qui ___ m'aider ? | puisse / puissent / pouvoir | سؤال عن وجوده: subjonctif. | Asking if they exist: subjonctif.
+? Voici le médecin qui m'___ soigné. | a / ait / aie | معروف: indicatif. | Known: indicative.
+? Je n'ai rien trouvé qui me ___. | plaise / plaît / plaira | بعد النفي: subjonctif. | After a negative: subjonctif.
+# Le seul, le premier, le meilleur… | الوحيد والأول والأفضل | The only, the first, the best…
+rule | بعد أفعل التفضيل وle seul وle premier نستعمل subjonctif غالبًا، لأنه رأي. | After superlatives, le seul and le premier, the subjonctif is usual: it's an opinion.
+rule | C'est le meilleur film que j'aie vu. C'est la seule personne qui me comprenne. | C'est le meilleur film que j'aie vu. C'est la seule personne qui me comprenne.
+- que j'aie jamais lu | قرأته في حياتي | I've ever read
+- le seul qui puisse | الوحيد الذي يستطيع | the only one who can
+- le pire qui soit | أسوأ ما يكون | the worst there is
+- à ma connaissance | على حد علمي | as far as I know
+> C'est l'article le plus clair que j'aie lu sur ce sujet. | هذا أوضح مقال قرأته في هذا الموضوع. | It's the clearest article I've read on the subject.
+> Tu es le seul qui me dise la vérité. | أنت الوحيد الذي يقول لي الحقيقة. | You're the only one who tells me the truth.
+? C'est le plus beau pays que j'___ visité. | aie / ait / aies | مع je: que j'aie. | With je: que j'aie.
+? Elle est la seule qui ___ me faire rire. | puisse / puisses / pouvoir | la seule qui + subjonctif. | la seule qui + subjonctif.
+? C'est le pire repas que nous ___ mangé ! | ayons / ayez / soyons | manger مع avoir: ayons. | manger takes avoir: ayons.
+? C'est le premier roman qui ___ traduit en arabe. | soit / sois / soient | مفرد غائب: soit. | Third person singular: soit.
+? À ma ___, il n'a jamais menti. | connaissance / science / reconnaissance | العبارة: à ma connaissance. | The phrase: à ma connaissance.
+? Vous êtes le meilleur guide que je ___. | connaisse / connaisses / connaître | مع je: que je connaisse. | With je: que je connaisse.
+
+@lesson R1 | Le poisson qui parlait | السمكة التي تكلمت | The talking fish
+intro | كيف يصير خبر صغير كذبة كبيرة في يومين؟ قصة من مدينة متخيَّلة. | How does a small item become a big lie in two days? A story from an invented town.
+sum | تابعنا الخبر خطوة خطوة، ورأينا أين كان يجب أن يتوقف أحد ليتحقق. | We followed the story step by step and saw where someone should have stopped to check.
+# Histoire d'une rumeur | قصة إشاعة | Story of a rumour
+rule | انتبه لصيغة غير المؤكد (aurait، serait): من يستعملها ومن ينساها؟ | Watch the “unconfirmed” form (aurait, serait): who uses it, and who drops it?
+- un pêcheur | صياد سمك | a fisherman
+- émettre un son | يصدر صوتًا | to make a sound
+- un internaute | مستخدم إنترنت | an internet user
+- faire marche arrière | يتراجع | to backtrack
+> Lundi, un pêcheur raconte qu'un poisson « a fait un drôle de bruit ». | يوم الاثنين يروي صياد أن سمكة «أصدرت صوتًا غريبًا». | On Monday a fisherman says a fish “made a funny noise”.
+> Le journal local écrit : « Un poisson aurait émis des sons inconnus. » | تكتب الجريدة المحلية: «يُقال إن سمكة أصدرت أصواتًا مجهولة». | The local paper writes: “A fish reportedly made unknown sounds.”
+> Mardi, un site supprime le conditionnel : « Un poisson parle ! » | يوم الثلاثاء يحذف موقع صيغة الشك: «سمكة تتكلم!» | On Tuesday a website drops the conditional: “A fish talks!”
+> Le soir, des internautes affirment savoir ce qu'il a dit. | وفي المساء يؤكد بعض المستخدمين أنهم يعرفون ماذا قالت. | By evening, internet users say they know what it said.
+> Mercredi, un biologiste explique que beaucoup d'espèces font du bruit. | يوم الأربعاء يشرح عالم أحياء أن أنواعًا كثيرة تصدر أصواتًا. | On Wednesday a biologist explains that many species make noise.
+> Son message est partagé douze fois ; la « nouvelle », douze mille. | تشارك الناس رسالته اثنتي عشرة مرة، و«الخبر» اثني عشر ألف مرة. | His post is shared twelve times, the “news” twelve thousand.
+> Quant au pêcheur, il n'a jamais compris pourquoi on l'appelait de Tokyo. | أما الصياد فلم يفهم قط لماذا يتصلون به من طوكيو. | As for the fisherman, he never understood why people were ringing from Tokyo.
+? Le pêcheur a seulement parlé d'un ___. | bruit bizarre / poisson géant / message | un drôle de bruit. | un drôle de bruit.
+? Le journal local est ___. | prudent / mensonger / drôle | aurait émis = غير مؤكد. | aurait émis = unconfirmed.
+? C'est ___ qui déforme l'information. | un site / le biologiste / le pêcheur | un site supprime le conditionnel. | un site supprime le conditionnel.
+? D'après le biologiste, ce bruit est ___. | courant / impossible / dangereux | beaucoup d'espèces font du bruit. | beaucoup d'espèces font du bruit.
+? L'explication du biologiste a été ___. | peu partagée / très partagée / censurée | partagé douze fois. | partagé douze fois.
+? On a téléphoné au pêcheur ___. | du Japon / de Paris / du ministère | de Tokyo. | de Tokyo.
+# Titres et pièges | العناوين والفخاخ | Headlines and traps
+rule | علامات الفخ: أفعال قاطعة، علامات تعجب، لا مصدر ولا تاريخ. | Warning signs: flat claims, exclamation marks, no source and no date.
+rule | quant à = أما. تقدّم شخصًا أو موضوعًا جديدًا. | quant à = as for. It brings in another person or topic.
+- accrocheur | جذّاب | catchy
+- un piège à clics | طُعم للنقرات | clickbait
+- à prendre avec des pincettes | يؤخذ بحذر | to be taken with a pinch of salt
+- faire le buzz | ينتشر بقوة | to go viral
+> C'est une info à prendre avec des pincettes. | هذا خبر يؤخذ بحذر. | That's news to take with a pinch of salt.
+> Le titre est accrocheur, mais l'article ne dit rien. | العنوان جذاب لكن المقال لا يقول شيئًا. | The headline is catchy, but the article says nothing.
+? Une info à prendre avec des ___. | pincettes / lunettes / pinceaux | العبارة: avec des pincettes. | The phrase: avec des pincettes.
+? Quant ___ journal, il n'a rien corrigé. | au / le / du | quant à + le = au. | quant à + le = au.
+? Sa vidéo a ___ le buzz. | fait / pris / mis | العبارة: faire le buzz. | The phrase: faire le buzz.
+? Ils affirment ___ la vérité. | savoir / savent / sachant | affirmer + مصدر. | affirmer + infinitive.
+? Un titre ___ attire les lecteurs. | accrocheur / crochu / accroché | جذاب: accrocheur. | Catchy: accrocheur.
+
+@lesson Q1 | Révision : unité 51 | مراجعة الوحدة 51 | Review: unit 51
+intro | مراجعة الإعلام، والخبر غير المؤكد، والصيغة بعد qui وque. | Review of the media, unconfirmed news and the mood after qui and que.
+sum | راجعنا الوحدة 51. التالي: المناخ، والمستقبل المكتمل، والشروط. | Unit 51 reviewed. Next: the climate, the future perfect and conditions.
+words
+# Vrai, faux, peut-être | صحيح، خطأ، ربما | True, false, maybe
+rule | serait / aurait = غير مؤكد. subjonctif بعد ما نبحث عنه أو ننفيه أو نفضّله على الكل. | serait / aurait = unconfirmed. subjonctif after what we seek, deny or rank above all.
+- D'où tiens-tu ça ? | من أين لك هذا؟ | Where did you get that?
+- Ça se saurait. | لو كان صحيحًا لعرفناه. | We'd know if it were true.
+- à ce qu'il paraît | على ما يبدو | apparently
+- vérifié | متحقَّق منه | fact-checked
+> Un remède miracle ? Ça se saurait ! | علاج سحري؟ لو كان صحيحًا لعرفناه! | A miracle cure? We'd know about it!
+> C'est la seule source qui soit vraiment sérieuse. | هذا المصدر الوحيد الجاد فعلًا. | It's the only source that's truly reliable.
+? Le chanteur ___ malade, selon son agent ; on attend confirmation. | serait / soit / serais | غير مؤكد: conditionnel. | Unconfirmed: conditional.
+? Je veux une voiture qui ___ peu d'essence. | consomme / consommes / consommer | صيغة الغائب المفرد. | Third person singular.
+? Le ministre a ___ la rumeur : tout est faux. | démenti / relayé / diffusé | نفى: démentir. | Denied it: démentir.
+? Ne sois pas si ___ : vérifie avant de croire ! | naïf / objectif / crédible | يصدّق كل شيء: naïf. | Believes everything: naïf.
+? Il n'y a rien qui ___ sûr. | soit / est / sera | بعد النفي: subjonctif. | After a negative: subjonctif.
+? Mieux ___ attendre. | vaut / veut / va | العبارة: mieux vaut. | The phrase: mieux vaut.
+? Elle ___ avoir vu un ovni, mais elle n'a aucune preuve. | prétend / reconnaît / dément | تزعم: prétendre. | Claims: prétendre.
+? C'est le livre le plus drôle que j'___ lu. | aie / ait / aies | أفعل التفضيل + que j'aie. | Superlative + que j'aie.

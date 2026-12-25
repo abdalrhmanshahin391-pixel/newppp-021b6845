@@ -36,8 +36,8 @@ const CLIPS: Clip[] = [
       en: "Talk out loud. Ask for anything on the board.",
     },
     text: {
-      ar: "احكي مع يوزيوا عن أي موضوع. اطلب كلمات أو قاعدة، وهي بتكتبها لك على اللوح على اليمين، مرتبة زي الدرس.",
-      en: "Talk with Uzywa about anything. Ask for words or a grammar rule, and she writes them on the board on the right, laid out like a lesson.",
+      ar: "تدرّب على المحادثة بأي موضوع مع يوزيوا، معلمتك بالذكاء الاصطناعي. اطلب كلمات أو قاعدة، وهي بتكتبها لك على اللوح على اليمين، مرتبة زي الدرس.",
+      en: "Practise speaking on any topic with Uzywa, your AI tutor. Ask for words or a grammar rule, and she writes them on the board on the right, laid out like a lesson.",
     },
     steps: [
       { ar: "احكي بصوتك عن أي موضوع", en: "Talk out loud about anything" },

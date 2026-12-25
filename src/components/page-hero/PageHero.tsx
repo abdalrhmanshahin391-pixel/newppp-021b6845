@@ -3,9 +3,8 @@
 // split into letters), and one muted line under it. Used by /learn, /games and /spaces; the cards
 // under it keep their own look. `children` (optional) sit under the lead, e.g. the join bar on /spaces.
 // `art` (optional) replaces the field of marks with a page's own painted backdrop, and `className`
-// adds a modifier to the section. `top` (optional) sits above the kicker, and `innerRef` reaches the
-// block of words (the library uses both: its cup of tea, and the words its field of marks stays
-// quiet around).
+// adds a modifier to the section. `top` (optional) sits above the kicker (the library keeps its desert
+// scene's place with it), and `innerRef` reaches the block of words.
 import { useRef, type CSSProperties, type ReactNode, type Ref } from "react";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import { useShown } from "@/components/home/procreate/ag-hooks";

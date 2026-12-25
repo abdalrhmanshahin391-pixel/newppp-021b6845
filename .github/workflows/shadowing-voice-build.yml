@@ -1,0 +1,71 @@
+name: Shadowing voice
+# Records the shadowing page's voice (scripts/voice-library) on GitHub's free machines and keeps it
+# as a release, from which the site's /api/voice serves it. Run it by hand when the
+# lessons get new words; nothing here touches the site or its database.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: shadowing-voice
+  cancel-in-progress: true
+env:
+  PARTS: 20
+jobs:
+  record:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - run: |
+          pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro==0.9.4" "misaki[en]==0.9.4" soundfile numpy huggingface_hub faster-whisper
+          python -m spacy download en_core_web_sm
+      - run: |
+          node scripts/voice-library/texts.mjs > voice-texts.json
+          python scripts/voice-library/make.py voice-texts.json ${{ matrix.part }} "$PARTS" out
+          cat out/sum-*.json; python -c "import json,glob; [print(d) for f in glob.glob('out/doubts-*') for d in json.load(open(f))[:40]]"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ matrix.part }}
+          path: out
+  # The packs become one release, from which the admin page copies them to the site.
+  keep:
+    needs: record
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: voice-*
+          merge-multiple: true
+          path: out
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/voice-library/index.py out
+          gh release view shadowing-voice-v1 >/dev/null 2>&1 || gh release create shadowing-voice-v1 --prerelease --title "Shadowing voice v1" --notes "The recorded voice of the shadowing page: German by Thorsten (Kokoro, Apache 2.0), English by Heart (Kokoro, Apache 2.0). Served by the site through /api/voice."
+          gh release upload shadowing-voice-v1 out/voice-*.json out/index.json out/doubts.json --clobber
+      # The site keeps every stretch for good (see src/lib/voice/voice-files.ts), so the joined files
+      # are left here to be put in under a new name, together with their lists.
+      - run: node scripts/voice-library/pack.mjs out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clips
+          path: |
+            out/clips-*.bin
+            public/voice/*.txt

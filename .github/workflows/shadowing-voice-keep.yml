@@ -1,0 +1,20 @@
+name: Shadowing voice keep
+# Has the site keep its own copy of the free voice (recordings and models) in its own storage, piece
+# by piece, so the voice goes on when this repository is not public. Run it by hand; it waits until
+# the site that is live has /api/voice, and a second run copies only what is missing.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: shadowing-voice-keep
+jobs:
+  keep:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node scripts/voice-library/keep.mjs https://uzywa.com

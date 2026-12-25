@@ -160,7 +160,7 @@ export function CardImportSheet({
   if (!open) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-[#f4f4f8]">
+    <div className="fixed inset-0 z-[55] flex flex-col bg-[#f4f4f8]">
       <header className="flex items-center justify-between gap-3 border-b border-black/[0.06] px-5 py-4">
         <div className="flex min-w-0 items-center gap-3">
           {step !== "source" && (

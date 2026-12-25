@@ -4,6 +4,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
+import { COURSE_LANGUAGES, type CourseLanguage } from "@/lib/course-language";
 import {
   MAX_PHRASE_CHARS,
   allowRequest,
@@ -36,17 +37,21 @@ The keys end in _ar for historical reasons, but every value is in ENGLISH, never
 - tip_ar: one short English sentence about the hardest sound, or an empty string.
 Never add anything outside the JSON.`;
 
-/** The window in a French lesson: the same rules, about French. */
-function phrasePrompt(learner: "ar" | "en" | undefined, learning: "fr" | undefined): string {
+/** The window in a French or Spanish lesson: the same rules, about that language. */
+function phrasePrompt(
+  learner: "ar" | "en" | undefined,
+  learning: CourseLanguage | undefined,
+): string {
   const prompt = learner === "en" ? SYSTEM_EN : SYSTEM;
-  if (learning !== "fr") return prompt;
+  if (!learning) return prompt;
+  const { name, hello } = COURSE_LANGUAGES[learning];
   return prompt
-    .replace("learners of German and English", "learners of French")
-    .replace("learners of German", "learners of French")
+    .replace("learners of German and English", `learners of ${name}`)
+    .replace("learners of German", `learners of ${name}`)
     .replace('"lang":"de"|"en"|"other"', '"lang":"en"|"other"')
-    .replace("(de = German, en = English)", "(en = English, other = French or anything else)")
-    .replace("Guten Morgen -> غوتن مورغن", "Bonjour -> بونجور")
-    .replace("Guten Morgen -> GOO-ten MOR-gen", "Bonjour -> bohn-ZHOOR");
+    .replace("(de = German, en = English)", `(en = English, other = ${name} or anything else)`)
+    .replace("Guten Morgen -> غوتن مورغن", `${hello[0]} -> ${hello[1]}`)
+    .replace("Guten Morgen -> GOO-ten MOR-gen", `${hello[0]} -> ${hello[2]}`);
 }
 
 const hits = new Map<string, number[]>();
@@ -61,8 +66,8 @@ export const explainPhrase = createServerFn({ method: "POST" })
         text: z.string().trim().min(1).max(400),
         context: z.string().trim().max(2400).optional(),
         learner: z.enum(["ar", "en"]).optional(),
-        /** Set in a French lesson; German and English need no word about it. */
-        learning: z.enum(["fr"]).optional(),
+        /** Set in a French or Spanish lesson; German and English need no word about it. */
+        learning: z.enum(["fr", "es"]).optional(),
       })
       .parse(data),
   )

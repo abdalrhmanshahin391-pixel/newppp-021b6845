@@ -1,0 +1,215 @@
+@unit 75 | الفكاهة والسخرية | Humour and irony
+
+@words W1 | ما يضحكنا | What makes us laugh
+el chiste | النكتة | joke | Este chiste no tiene traducción. | هذه النكتة لا تُترجَم. | This joke can't be translated. | 😄
+la carcajada | القهقهة | burst of laughter | Se oyó una carcajada al fondo de la sala. | سُمعت قهقهة في آخر القاعة. | A burst of laughter was heard at the back of the room. | 😂
+la broma pesada | المقلب الثقيل | practical joke that goes too far | Esconderle el pasaporte fue una broma pesada. | إخفاء جواز سفره كان مقلبًا ثقيلًا. | Hiding his passport was taking the joke too far. | 🙈
+el humorista | الفنان الكوميدي | comedian | La humorista llenó el teatro tres noches. | ملأت الكوميدية المسرح ثلاث ليالٍ. | The comedian filled the theatre three nights running. | 🎤
+el remate | خاتمة النكتة | punchline | Siempre olvida el remate de los chistes. | ينسى دائمًا خاتمة النكت. | He always forgets the punchline of jokes. | 🥁
+la parodia | المحاكاة الساخرة | parody, spoof | La obra es una parodia de las telenovelas. | المسرحية محاكاة ساخرة للمسلسلات الطويلة. | The play is a spoof of soap operas. | 🎭
+la ocurrencia | خاطرة طريفة | witty remark, bright idea | Apuntaba cada ocurrencia de su hija. | كان يدوّن كل خاطرة طريفة من ابنته. | He wrote down every funny thing his daughter said. | 💡
+el disparate | كلام لا معنى له | piece of nonsense | Soltó un disparate y nadie lo corrigió. | قال كلامًا بلا معنى ولم يصحّحه أحد. | He came out with some nonsense and nobody corrected him. | 🤪
+desternillarse | يموت من الضحك | to split one's sides | Es una película para desternillarse. | إنه فيلم تموت من الضحك عليه. | It's a film to split your sides over. | 🤣
+hacer gracia | يُضحك، يعجب | to be funny (to someone) | A mí no me suele hacer gracia ese actor. | لا يُضحكني ذلك الممثل عادةً. | I don't usually find that actor funny. | 😆
+contagioso | مُعدٍ | infectious | Tiene una risa contagiosa, y un sueño igual de contagioso. | ضحكته مُعدية، ونعاسه مُعدٍ مثلها. | He has an infectious laugh, and an equally infectious yawn. | 🥱
+insulso | باهت، بلا روح | dull, bland | Es un presentador correcto, pero insulso. | هو مقدّم برامج جيد لكنه باهت. | He's a competent presenter, but dull. | 🧂
+* Nos {desternillamos} con sus imitaciones. | متنا من الضحك على تقليده للناس. | We split our sides at his impressions.
+* Ese chiste ya no me {hace gracia}. | لم تعد تلك النكتة تُضحكني. | I don't find that joke funny any more.
+* El público estalló en {carcajadas}. | انفجر الجمهور ضاحكًا. | The audience burst out laughing.
+* ¡Qué {ocurrencia}! ¿Bañarse en enero? | يا لها من فكرة! السباحة في كانون الثاني؟ | What an idea! Swimming in January?
+* Deja de decir {disparates} y escucha. | كفّ عن الكلام الفارغ واستمع. | Stop talking nonsense and listen.
+* El {remate} llegó cuando nadie lo esperaba. | جاءت خاتمة النكتة حين لم يتوقعها أحد. | The punchline came when nobody expected it.
+
+@lesson S1 | Contar un chiste | نحكي نكتة | Telling a joke
+intro | النكتة تُحكى بالحاضر، وبجمل قصيرة، وخاتمتها في آخر كلمة. نتعلّم كيف نبدأ وكيف نرد. | A joke is told in the present, in short sentences, with the punchline in the very last word. We learn to start one and to react.
+sum | البداية: ¿Te sabes el de…? السرد بالحاضر: Va un hombre y dice. الرد: ¡Qué bueno! أو No lo pillo. | Start: ¿Te sabes el de…? Tell it in the present: Va un hombre y dice. React: ¡Qué bueno! or No lo pillo.
+# Empezar bien | بداية موفقة | A good start
+rule | نفتح بسؤال: ¿Te sabes el del médico? أي النكتة التي عن الطبيب. | Open with a question: ¿Te sabes el del médico? = the one about the doctor.
+rule | نحكي بالحاضر وإن كان الأمر ماضيًا: Va un hombre al médico y le dice… | Tell it in the present, whatever the time: Va un hombre al médico y le dice…
+rule | van y dicen، coge y se va: فعل صغير يعطي إيقاعًا شفهيًا. | van y dicen, coge y se va: a small extra verb gives spoken rhythm.
+- ¿Te sabes el de…? | هل تعرف نكتة الـ…؟ | Do you know the one about…?
+- Esto es un hombre que… | كان هناك رجل… | There's this man who…
+- va y le dice | فيقول له | he goes and says to him
+- total, que… | والحاصل أن… | anyway, to cut a long story short
+- el del médico | نكتة الطبيب | the one about the doctor
+> – Doctor, nadie me hace caso. – ¡El siguiente! | – يا دكتور، لا أحد ينتبه إليّ. – التالي! | – Doctor, nobody takes any notice of me. – Next!
+> ¿Qué le dice una pared a otra? «Nos vemos en la esquina.» | ماذا يقول جدار لجدار؟ «نلتقي عند الزاوية.» | What does one wall say to another? “Meet you at the corner.”
+? ¿Te ___ el del camarero despistado? | sabes / sepas / sabe | لنكتة أو أغنية نحفظها: saberse. | For a joke you know by heart: saberse.
+? ¿Te sabes ___ de los dos relojes? | el / lo / un | el (chiste) de…: المذكر. | el (chiste) de…: masculine.
+? Esto ___ una señora que entra en una farmacia. | es / hay / está | بداية جاهزة: Esto es una señora que… | A set opening: Esto es una señora que…
+? El niño va ___ le pregunta: «¿Y tú?». | y / a / que | إيقاع شفهي: va y le pregunta. | Spoken rhythm: va y le pregunta.
+? ___, que al final nadie pagó la cuenta. | Total / Todo / Tanto | للخلاصة: total, que… | To sum up a story: total, que…
+? Entra un caracol en una tienda y ___: «¡Qué prisas!». | dice / dijera / diga | النكتة بالحاضر indicativo. | Jokes are told in the present indicative.
+# Reírse o no | نضحك أو لا نضحك | To laugh or not
+rule | لم نفهم النكتة: No lo pillo. أو No le veo la gracia. | You don't get it: No lo pillo. Or you don't find it funny: No le veo la gracia.
+rule | الفعل reírse مع de: Se ríe de sus propios chistes. | reírse takes de: Se ríe de sus propios chistes.
+rule | نوضّح أننا لم نكن جادين: Lo digo en broma. Es de broma. | To say you weren't serious: Lo digo en broma. Es de broma.
+- No lo pillo. | لم أفهم النكتة. | I don't get it.
+- No le veo la gracia. | لا أرى ما يُضحك. | I don't see what's funny.
+- partirse de risa | ينفجر من الضحك | to crack up
+- en broma | مزاحًا | as a joke
+- pasarse de la raya | يتجاوز الحد | to go too far
+> Lo dije en broma, no te enfades. | قلتها مزاحًا، لا تغضب. | I was joking, don't be cross.
+> Se partió de risa con su propio chiste. | انفجر ضاحكًا من نكتته هو. | He cracked up at his own joke.
+? ¿Me lo explicas? Es que no lo ___. | pillo / piso / paso | لا أفهم النكتة: no lo pillo. | Not getting it: no lo pillo.
+? Siempre se ríe ___ sus propias historias. | de / a / por | reírse de + اسم. | reírse de + noun.
+? Tranquila, lo digo ___ broma. | en / con / a | العبارة: en broma. | The phrase: en broma.
+? A mi jefe no le hizo ___ la imitación. | gracia / gracias / gracioso | الإضحاك: hacer gracia، بالمفرد. | To be funny: hacer gracia, singular.
+? Burlarse de un enfermo es pasarse de la ___. | raya / línea / fila | العبارة: pasarse de la raya. | The phrase: pasarse de la raya.
+? Fue tan divertido que nos ___ de risa. | partimos / rompemos / cortamos | العبارة: partirse de risa. | The phrase: partirse de risa.
+
+@words W2 | السخرية والهجاء | Irony and satire
+el sarcasmo | التهكّم | sarcasm | Respondió con sarcasmo a cada pregunta. | أجاب عن كل سؤال بتهكّم. | He answered every question with sarcasm. | 😏
+la sátira | الهجاء الساخر | satire | La sátira apunta siempre a los poderosos. | الهجاء الساخر يستهدف الأقوياء دائمًا. | Satire always takes aim at the powerful. | 🏹
+la caricatura | الرسم الكاريكاتوري | caricature | Su caricatura salió en la primera página. | ظهر رسمه الكاريكاتوري في الصفحة الأولى. | His caricature was on the front page. | 🖍️
+la indirecta | التلميح | hint, dig | Mirar el reloj fue una indirecta clara. | كان النظر إلى الساعة تلميحًا واضحًا. | Looking at the clock was a clear hint. | 🕰️
+la burla | الاستهزاء | mockery | Soportó cada burla con una sonrisa. | احتمل كل استهزاء بابتسامة. | He bore every jibe with a smile. | 😜
+la pulla | لمزة، كلمة لاذعة | cutting remark | Me lanzó una pulla delante de todos. | رماني بكلمة لاذعة أمام الجميع. | She aimed a cutting remark at me in front of everyone. | 📌
+la picardía | الدهاء المرح | mischievous cunning | Me guiñó un ojo con picardía. | غمزني بمكر مرح. | She winked at me mischievously. | 😉
+ridiculizar | يسخر من، يجعله أضحوكة | to ridicule | No está bien ridiculizar a un alumno. | ليس جيدًا أن تسخر من تلميذ. | It isn't right to ridicule a pupil. | 🤡
+insinuar | يلمّح إلى | to insinuate, to hint | ¿Qué quieres insinuar con esa cara? | إلامَ تريد أن تلمّح بهذا الوجه؟ | What are you trying to hint with that face? | 🫢
+mordaz | لاذع | biting, scathing | Escribe columnas de un humor mordaz. | يكتب أعمدة بفكاهة لاذعة. | He writes columns full of biting humour. | 🌶️
+socarrón | ساخر بهدوء ومكر | sly, wry | Tenía un tono socarrón de campesino viejo. | كانت له نبرة فلاح عجوز ساخرة ماكرة. | He had the wry tone of an old farmer. | 🧓
+solemne | مبالغ في الجدية والوقار | solemn | Lo dijo tan solemne que nos entró la risa. | قالها بوقار شديد حتى غلبنا الضحك. | He said it so solemnly that we got the giggles. | 🎩
+* ¿{Insinúas} que he copiado? | هل تلمّح إلى أنني غششت؟ | Are you hinting that I cheated?
+* La película {ridiculiza} la obsesión por el éxito. | يسخر الفيلم من هوس النجاح. | The film ridicules the obsession with success.
+* No pilló la {indirecta} y se quedó a cenar. | لم يفهم التلميح وبقي للعشاء. | He missed the hint and stayed for dinner.
+* Sus críticas son {mordaces}, pero justas. | نقده لاذع لكنه عادل. | His reviews are scathing but fair.
+* Se intercambiaron {pullas} durante toda la cena. | تبادلا الكلمات اللاذعة طوال العشاء. | They traded cutting remarks all through dinner.
+* El {sarcasmo} constante acaba cansando. | التهكّم المستمر يُتعب في النهاية. | Constant sarcasm wears you out in the end.
+
+@lesson G1 | Modismos y refranes | التعابير والأمثال | Idioms and proverbs
+intro | التعبير الاصطلاحي يدخل في جملتنا ويتصرّف، أما المثل فيُقال كما هو، وكثيرًا ما نقول نصفه فقط. | An idiom fits into our sentence and changes with it; a proverb is said as it is, and often only half of it.
+sum | تعابير: meter la pata، irse por las ramas. أمثال: De tal palo، tal astilla. والمثل المعروف نقول نصفه. | Idioms: meter la pata, irse por las ramas. Proverbs: De tal palo, tal astilla. Half a well-known proverb is enough.
+# Modismos con vida | تعابير حية | Living idioms
+rule | التعبير لا يُفهم كلمة كلمة: meter la pata = يرتكب خطأ محرجًا. | An idiom isn't understood word by word: meter la pata = to put your foot in it.
+rule | الفعل يتصرّف والباقي ثابت: Metí la pata، Siempre metes la pata. | The verb changes, the rest stays fixed: Metí la pata, Siempre metes la pata.
+rule | لا نغيّر الاسم ولا الأداة: irse por las ramas، لا «por los árboles». | Neither noun nor article can change: irse por las ramas, not «por los árboles».
+- tomar el pelo a alguien | يمازحه ويخدعه | to pull someone's leg
+- irse por las ramas | يبتعد عن صلب الموضوع | to beat about the bush
+- dar en el clavo | يصيب كبد الحقيقة | to hit the nail on the head
+- estar en las nubes | شارد الذهن | to have one's head in the clouds
+- buscarle tres pies al gato | يعقّد البسيط | to look for problems where there are none
+> ¿Me tomas el pelo? ¿Cien euros por un bocadillo? | هل تمزح معي؟ مئة يورو ثمن شطيرة؟ | Are you pulling my leg? A hundred euros for a sandwich?
+> Es sencillo: no le busques tres pies al gato. | الأمر بسيط، فلا تعقّده. | It's simple: don't go looking for problems.
+? ¡Metí la ___! Le pregunté por su boda y ya no se casa. | pata / mano / nariz | خطأ محرج: meter la pata. | An embarrassing slip: meter la pata.
+? Contesta a la pregunta y no te vayas por las ___. | ramas / hojas / nubes | يبتعد عن الموضوع: irse por las ramas. | Straying from the point: irse por las ramas.
+? Exacto, eso es lo que pasa: has dado en el ___. | clavo / clave / cuadro | يصيب الحقيقة: dar en el clavo. | Getting it exactly right: dar en el clavo.
+? No era verdad: me estaba tomando el ___. | pelo / brazo / cuello | يخدعه مازحًا: tomar el pelo. | Teasing: tomar el pelo.
+? ¿Has oído algo de lo que he dicho? Estás en las ___. | nubes / ramas / flores | شارد الذهن: estar en las nubes. | Not paying attention: estar en las nubes.
+? Lo has complicado todo: siempre le buscas tres ___ al gato. | pies / ojos / manos | العبارة: buscarle tres pies al gato. | The phrase: buscarle tres pies al gato.
+# Refranes a medias | أمثال نقول نصفها | Half-said proverbs
+rule | المعروف لا يُكمَل: Ya sabes: a quien madruga… والسامع يكمل: Dios le ayuda. | We leave known ones unfinished: Ya sabes: a quien madruga… The listener adds: Dios le ayuda.
+rule | نقدّم المثل بعبارة: Como dice el refrán، más vale tarde que nunca. | We introduce a proverb: Como dice el refrán, más vale tarde que nunca.
+rule | كثير من الأمثال بلا فعل: De tal palo، tal astilla. | Many proverbs have no verb: De tal palo, tal astilla.
+- De tal palo, tal astilla. | هذا الشبل من ذاك الأسد. | Like father, like son.
+- Más vale tarde que nunca. | أن تأتي متأخرًا خير من ألا تأتي. | Better late than never.
+- No es oro todo lo que reluce. | ليس كل ما يلمع ذهبًا. | All that glitters is not gold.
+- Perro ladrador, poco mordedor. | من يكثر التهديد لا يفعل شيئًا. | His bark is worse than his bite.
+- En boca cerrada no entran moscas. | إذا كان الكلام من فضة فالسكوت من ذهب. | Silence is golden.
+> Grita mucho, pero ya sabes: perro ladrador… | يصرخ كثيرًا، لكنك تعرف المثل: من يكثر التهديد… | He shouts a lot, but you know the saying: his bark…
+> Ha llegado a los postres. En fin, más vale tarde que nunca. | وصل عند الحلوى. لا بأس، أن يأتي متأخرًا خير من ألا يأتي. | He got here for dessert. Oh well, better late than never.
+? Pinta igual que su madre: de tal palo, tal ___. | astilla / madera / rama | المثل: de tal palo, tal astilla. | The proverb: de tal palo, tal astilla.
+? El piso parecía un palacio y tenía goteras: no es oro todo lo que ___. | reluce / relucía / vale | المثل ثابت بالحاضر: reluce. | The proverb is fixed in the present: reluce.
+? Mejor no digas nada: en boca cerrada no entran ___. | moscas / palabras / abejas | المثل: no entran moscas. | The proverb: no entran moscas.
+? Me contestó un año después: más ___ tarde que nunca. | vale / es / cuesta | más vale … que … | The fixed comparison: más vale … que …
+? Amenaza a todos y no hace nada: perro ladrador, poco ___. | mordedor / mordido / mordaz | من يعضّ: mordedor. | One who bites: mordedor.
+? Se levanta a las cinco porque «a quien ___, Dios le ayuda». | madruga / duerme / tarda | يستيقظ باكرًا: madrugar. | To get up early: madrugar.
+
+@lesson G2 | Juegos de palabras y doble sentido | ألعاب الكلمات | Wordplay and double meaning
+intro | كلمة واحدة بمعنيين تكفي لنكتة. وكلمة لطيفة بنبرة خاصة تكفي لسخرية. نتعلّم كيف نسمع الاثنتين. | One word with two meanings is enough for a joke. One nice word in the right tone is enough for irony. We learn to hear both.
+sum | المعنيان: gato، banco، planta. والسخرية تقول العكس: ¡Qué puntual! لمن تأخّر ساعة. | Two meanings: gato, banco, planta. Irony says the opposite: ¡Qué puntual! to someone an hour late.
+# Una palabra, dos sentidos | كلمة بمعنيين | One word, two meanings
+rule | النكتة تفتح معنى ثم تقفز إلى آخر: El banco no me da crédito، ni asiento. | The joke opens one meaning and jumps to another: El banco no me da crédito, ni asiento.
+rule | الجنس قد يفصل المعنيين: el cura = الكاهن، la cura = العلاج. | Gender may separate the meanings: el cura = the priest, la cura = the cure.
+rule | الجملة المحيطة هي التي تختار المعنى: Levanta el coche con el gato. | The rest of the sentence picks the meaning: Levanta el coche con el gato.
+- el gato | قط؛ رافعة السيارة | cat; car jack
+- la planta | نبتة؛ طابق؛ باطن القدم | plant; floor; sole of the foot
+- la muñeca | دمية؛ معصم | doll; wrist
+- la carta | رسالة؛ قائمة طعام | letter; menu
+- la vela | شمعة؛ شراع | candle; sail
+- el capital, la capital | رأس المال، العاصمة | capital (money), capital (city)
+> – ¿Trabaja usted en esta planta? – No, soy persona. | – هل تعمل في هذه النبتة (الطابق)؟ – لا، أنا إنسان. | – Do you work on this floor (plant)? – No, I'm a person.
+> Pidió la carta y le trajeron una con sello. | طلب القائمة فأحضروا له رسالة عليها طابع. | He asked for the menu and got a letter with a stamp.
+? Se pinchó la rueda y necesito el ___ para levantar el coche. | gato / perro / caballo | رافعة السيارة: el gato. | A car jack: el gato.
+? Reunieron ___ capital necesario para abrir la tienda. | el / la / lo | المال: el capital. المدينة: la capital. | Money: el capital. A city: la capital.
+? Se rompió la ___ jugando al tenis y lleva una venda. | muñeca / planta / carta | هنا المعصم: la muñeca. | Here, the wrist: la muñeca.
+? La oficina está en la tercera ___, junto al ascensor. | planta / vela / hoja | هنا الطابق: la planta. | Here, a floor: la planta.
+? «El barco navega a toda vela» habla ___. | del viento / de una lámpara / de una fiesta | la vela هنا الشراع. | la vela is a sail here.
+? La doctora busca ___ cura de una enfermedad rara. | la / el / lo | la cura = العلاج، el cura = الكاهن. | la cura = cure; el cura = priest.
+# Decir lo contrario | نقول العكس | Saying the opposite
+rule | السخرية = كلام لطيف في موقف سيئ: ¡Qué puntual! لمن تأخّر ساعة. | Irony = kind words in a bad situation: ¡Qué puntual! to someone an hour late.
+rule | المساعدة المتأخرة: ¡A buenas horas! مشكلة فوق مشكلة: ¡Lo que faltaba! | Help that comes too late: ¡A buenas horas! One problem on top of another: ¡Lo que faltaba!
+rule | ni que + imperfecto de subjuntivo = كأن…!: ¡Ni que fueras el jefe! | ni que + imperfect subjunctive = anyone would think…!: ¡Ni que fueras el jefe!
+- ¡A buenas horas! | بعد فوات الأوان! | A bit late now!
+- ¡Lo que faltaba! | هذا ما كان ينقصنا! | That's all we needed!
+- Sí, claro, y yo soy el rey. | طبعًا، وأنا الملك! | Sure, and I'm the king.
+- ¡Qué gracioso! | يا لخفة ظلك! (سخرية) | Very funny! (ironic)
+- ¡Ni que fuera gratis! | كأنه مجاني! | Anyone would think it was free!
+> – Ya he traído el paraguas. – ¡A buenas horas! Si ha dejado de llover. | – أحضرتُ المظلة. – بعد فوات الأوان! لقد توقف المطر. | – I've brought the umbrella. – A bit late! It's stopped raining.
+> ¡No me des órdenes, ni que fueras mi padre! | لا تأمرني، كأنك أبي! | Don't order me about, anyone would think you were my father!
+? Se va la luz y ahora el ascensor: ¡lo que ___! | faltaba / sobraba / quedaba | مشكلة فوق مشكلة: lo que faltaba. | One thing after another: lo que faltaba.
+? Llegó la ambulancia al día siguiente: ¡a ___ horas! | buenas / malas / tardes | سخرية من التأخر: a buenas horas. | Irony about lateness: a buenas horas.
+? ¡Cuánto lujo! ¡Ni que ___ millonarios! | fuéramos / somos / seamos | ni que + imperfecto de subjuntivo. | ni que + imperfect subjunctive.
+? Rompe un plato y alguien dice «¡Muy bien!». Quiere decir: ___. | qué torpe / qué hábil / qué suerte | السخرية تقول العكس. | Irony says the opposite.
+? – Mañana dejo el móvil. – Sí, ___, y yo vuelo. | claro / acaso / nunca | عدم تصديق ساخر: sí, claro. | Ironic disbelief: sí, claro.
+? ¡Cómo gastas! ¡Ni que ___ dinero en los árboles! | creciera / crece / crecerá | ni que + imperfecto de subjuntivo. | ni que + imperfect subjunctive.
+
+@lesson R1 | La reunión para preparar la reunión | اجتماع للتحضير للاجتماع | The meeting to prepare the meeting
+intro | هجاء خفيف لحياة المكاتب: اجتماع لا يقرّر شيئًا إلا موعد الاجتماع التالي. | A light satire of office life: a meeting that decides nothing except the date of the next one.
+sum | قرأنا نصًا ساخرًا يصف العبث بلغة جادة جدًا، وهذا هو سر ضحكه. | We read a satire that describes nonsense in very serious language, and that is why it's funny.
+# El acta | المحضر | The minutes
+rule | لاحظ التناقض: اللغة رسمية كمحضر حقيقي، والأحداث تافهة. | Notice the clash: the language is as formal as real minutes, the events are trivial.
+- el acta | المحضر (مؤنث: las actas) | the minutes (a feminine noun)
+- el orden del día | جدول الأعمال | the agenda
+- por unanimidad | بالإجماع | unanimously
+- aplazar | يؤجّل | to postpone
+> A las nueve en punto, puntuales, llegamos cuatro de los once convocados. | في التاسعة تمامًا وصل أربعة منا من أصل أحد عشر مدعوًا. | At nine sharp, punctual as ever, four of the eleven invited arrived.
+> El director abrió la sesión recordando que el tiempo es oro. Habló cuarenta minutos. | افتتح المدير الجلسة مذكّرًا بأن الوقت من ذهب. تكلم أربعين دقيقة. | The director opened by recalling that time is money. He spoke for forty minutes.
+> El primer punto del orden del día era fijar el orden del día. | كان البند الأول في جدول الأعمال وضع جدول الأعمال. | The first item on the agenda was to set the agenda.
+> Marta propuso trabajar un rato; se tomó nota de su sentido del humor. | اقترحت مارتا أن نعمل قليلًا، فسُجّل في المحضر حسّها الفكاهي. | Marta suggested doing some work; her sense of humour was duly noted.
+> Tras un intenso debate, decidimos por unanimidad cambiar las sillas de sitio. | بعد نقاش حادّ قرّرنا بالإجماع نقل الكراسي من مكانها. | After intense debate, we decided unanimously to move the chairs around.
+> Lo importante se aplazó al jueves, en otra reunión que habrá que preparar. | أما المهم فأُجّل إلى الخميس، إلى اجتماع آخر يجب التحضير له. | What mattered was put off to Thursday, to another meeting that will need preparing.
+? A las nueve ___ de los convocados. | faltaban más de la mitad / estaban todos / faltaban cuatro | حضر أربعة من أحد عشر. | Four out of eleven came.
+? «El tiempo es oro» resulta cómico porque el director ___. | habla sin parar / llega tarde / vende relojes | تكلم أربعين دقيقة. | He spoke for forty minutes.
+? La propuesta de Marta se consideró ___. | una broma / una orden / un insulto | سُجّل حسّها الفكاهي. | Her sense of humour was noted.
+? La única decisión unánime fue sobre ___. | los muebles / los sueldos / los horarios | قرّروا نقل الكراسي. | They voted to move the chairs.
+? El texto critica sobre todo ___. | las reuniones inútiles / la falta de sillas / el precio de las sillas | لا شيء مهم يُقرَّر. | Nothing important gets decided.
+? El efecto cómico nace de contar tonterías con un tono ___. | solemne / vulgar / furioso | لغة محضر رسمي لأمور تافهة. | The language of official minutes for trivial things.
+# Ironía de oficina | سخرية المكاتب | Office irony
+rule | المجهول يزيد الجدية المصطنعة: se tomó nota، se aplazó. | The impersonal adds mock seriousness: se tomó nota, se aplazó.
+rule | تعريف الشيء بنفسه يكشف العبث: preparar la reunión para preparar la reunión. | Defining a thing by itself exposes the absurdity: a meeting to prepare the meeting.
+- el tiempo es oro | الوقت من ذهب | time is money
+- tomar nota de | يسجّل، يأخذ علمًا بـ | to take note of
+- dar largas | يماطل | to fob someone off
+- marear la perdiz | يدور حول الموضوع بلا قرار | to go round in circles
+> Llevan un mes mareando la perdiz. | يدورون حول الموضوع منذ شهر. | They've been going round in circles for a month.
+> Pedí un aumento y me dieron largas. | طلبت علاوة فماطلوني. | I asked for a rise and they fobbed me off.
+? Decide ya y deja de marear la ___. | perdiz / paloma / gallina | العبارة: marear la perdiz. | The phrase: marear la perdiz.
+? Cada vez que pregunto, me ___ largas. | dan / hacen / ponen | يماطل: dar largas. | To fob off: dar largas.
+? La propuesta se aprobó por ___: todos votaron que sí. | unanimidad / mayoría / minoría | الجميع موافقون: por unanimidad. | Everyone agreed: por unanimidad.
+? La cita se ha ___ al lunes porque el médico está enfermo. | aplazado / aplastado / aplaudido | يؤجّل: aplazar. | To postpone: aplazar.
+? Se tomó ___ de todas las quejas. | nota / noticia / apunte | العبارة: tomar nota de. | The phrase: tomar nota de.
+? ¿Cuál es el primer punto ___ orden del día? | del / de la / de | جدول الأعمال مذكر: el orden del día. | The agenda is masculine: el orden del día.
+
+@lesson Q1 | Repaso: unidad 75 | مراجعة الوحدة 75 | Review: unit 75
+intro | مراجعة كلمات الضحك والسخرية، والتعابير والأمثال، والمعنى المزدوج. | A review of laughter and irony words, idioms, proverbs and double meanings.
+sum | راجعنا الوحدة 75. التالي: المدرسة ونقل المعرفة، والأسلوب الاسمي. | Unit 75 reviewed. Next: school, passing on knowledge, and the nominal style.
+words
+# Entre risas | بين الضحكات | Amid laughter
+rule | التعبير ثابت الكلمات: meter la pata، dar en el clavo، tomar el pelo. | An idiom keeps its words: meter la pata, dar en el clavo, tomar el pelo.
+rule | ni que + imperfecto de subjuntivo للسخرية: ¡Ni que fuera tan difícil! | ni que + imperfect subjunctive for irony: ¡Ni que fuera tan difícil!
+- reírse a carcajadas | يقهقه | to roar with laughter
+- ser un aguafiestas | يفسد المرح على الناس | to be a spoilsport
+- no estar para bromas | ليس في مزاج للمزاح | to be in no mood for jokes
+- hablando del rey de Roma | جاء من كنا في سيرته | speak of the devil
+> No seas aguafiestas y ven con nosotros. | لا تفسد علينا المرح وتعال معنا. | Don't be a spoilsport, come with us.
+> Hablando del rey de Roma, ahí viene Samir. | ها هو سمير، كنا في سيرته. | Speak of the devil, here comes Samir.
+? Hoy he suspendido: no estoy ___ bromas. | para / por / de | ليس في مزاج: no estar para. | In no mood: no estar para.
+? ¡Tranquilo! ¡Ni que se ___ el mundo! | acabara / acaba / acabará | ni que + imperfecto de subjuntivo. | ni que + imperfect subjunctive.
+? Bostezó dos veces: era una ___ para que nos fuéramos. | indirecta / carcajada / parodia | تلميح: la indirecta. | A hint: la indirecta.
+? Todos se ríen a ___ con sus historias. | carcajadas / ocurrencias / pullas | يقهقه: reírse a carcajadas. | To roar with laughter: reírse a carcajadas.
+? Has acertado de lleno: diste en el ___. | clavo / remate / tornillo | العبارة: dar en el clavo. | The phrase: dar en el clavo.
+? Trajeron las sillas al terminar el acto: ¡a buenas ___! | horas / noches / tardes | سخرية من التأخر: a buenas horas. | Irony about lateness: a buenas horas.
+? Contó el chiste, pero se le olvidó el ___. | remate / sarcasmo / disparate | خاتمة النكتة: el remate. | The punchline: el remate.
+? Es tan despistado como su padre: de tal ___, tal astilla. | palo / árbol / tronco | المثل: de tal palo, tal astilla. | The proverb: de tal palo, tal astilla.

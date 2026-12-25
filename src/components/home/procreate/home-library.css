@@ -1,8 +1,8 @@
 /*
  * The home page's library (`HomeLibrary`), in the look of /books since Dec 2026: a black card
  * (#0c0c10, the library's own black, from library-dark.css via `.lb.lb-dark`) 6px from the page
- * edges with 36px corners, the white cup of tea, the library's heading, three shelves of real covers
- * on a faint white rail, a real screenshot of a book opened for study, and a white pill to /books.
+ * edges with 36px corners, Emith on a pile of books, the library's heading, three shelves of real
+ * covers on a faint white rail, a real screenshot of a book opened for study, and a white pill to /books.
  */
 .uz-hl {
   padding: 6px;
@@ -20,8 +20,16 @@
   margin: 0 auto;
   text-align: center;
 }
-.uz-hl .lt-tea {
-  margin-bottom: 18px;
+/* Emith on her pile of books (EmithLibraryFilm). Her place is kept before she is there. */
+.uz-hl-emith {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 400px;
+  margin: -24px auto 26px;
+  overflow: visible;
+  aspect-ratio: 452 / 568;
+  background: radial-gradient(56% 30% at 50% 88%, rgb(255 255 255 / 0.09), transparent);
 }
 .uz-hl-kicker {
   display: inline-flex;
@@ -89,6 +97,12 @@
   border-radius: 0;
   background: linear-gradient(180deg, rgb(255 255 255 / 0.05), transparent);
   opacity: 1;
+}
+.uz-hl-note {
+  margin: 14px 4px 0;
+  color: #a4a4ae;
+  font-size: 14px;
+  line-height: 1.6;
 }
 .uz-hl .bk-item {
   color: #f5f5f7;
@@ -184,6 +198,10 @@
   .uz-hl-card {
     padding: 64px 16px 64px;
     border-radius: 24px;
+  }
+  .uz-hl-emith {
+    height: 320px;
+    margin: -16px auto 20px;
   }
   .uz-hl .uz-hl-title {
     font-size: 34px;

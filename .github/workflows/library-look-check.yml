@@ -5,6 +5,8 @@ on:
       - "src/routes/books.tsx"
       - "src/components/books/**"
       - "src/components/page-hero/**"
+      - "src/components/rita/emith-film/pen.ts"
+      - "public/media/library/**"
       - "scripts/check-library-look.mjs"
       - ".github/workflows/library-look-check.yml"
   workflow_dispatch:
@@ -26,7 +28,8 @@ jobs:
       - name: Types and lint
         run: |
           bunx tsc --noEmit
-          bunx eslint src/components/books/LibraryPage.tsx src/components/books/LibraryTea.tsx src/components/page-hero scripts/check-library-look.mjs
+          bunx eslint src/components/books/LibraryPage.tsx src/components/books/LibraryStar.tsx src/components/books/star src/components/page-hero scripts/check-library-look.mjs
+          node --test --experimental-strip-types src/components/books/star/desert.test.ts
       - name: Browsers
         run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
@@ -34,7 +37,7 @@ jobs:
       - name: Library page offline, phone / iPad / PC, English and Arabic
         run: |
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" PRINT_PREVIEW=1 node scripts/check-library-look.mjs
-          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit node scripts/check-library-look.mjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" BROWSER=webkit PRINT_PREVIEW=1 node scripts/check-library-look.mjs
       - name: The same pictures of the page as it is on main, to compare
         if: github.event_name == 'pull_request'
         continue-on-error: true

@@ -104,6 +104,14 @@ on:
       - "scripts/build-german-books-sql.*"
       - "scripts/german-books/**"
       - "supabase/german-books/**"
+      - "scripts/build-french-books-sql.*"
+      - "scripts/french-books/**"
+      - "supabase/french-books/**"
+      - "drizzle/migrations/0065_books_french_library.sql"
+      - "scripts/build-spanish-books-sql.*"
+      - "scripts/spanish-books/**"
+      - "supabase/spanish-books/**"
+      - "drizzle/migrations/0066_books_spanish_library.sql"
       - "scripts/build-german-medical-books-sql.*"
       - "scripts/german-medical-books/**"
       - "supabase/german-medical-books/**"
@@ -112,6 +120,8 @@ on:
       - "scripts/german-vocab-books/**"
       - "supabase/german-vocab-books/**"
       - "drizzle/migrations/0054_books_german_vocab.sql"
+      - "drizzle/migrations/0056_book_store.sql"
+      - "src/server-files/**"
       - "scripts/test-books-db.sh"
       - "scripts/test-user-books-concurrency.sh"
       - "scripts/test-books-public-read-db.sh"
@@ -169,8 +179,11 @@ jobs:
           node --test src/lib/books-import.test.ts
           node --test src/lib/books-starter.test.ts
           node --test src/lib/books-german.test.ts
+          node --test src/lib/books-french.test.ts
+          node --test src/lib/books-spanish.test.ts
           node --test src/lib/books-german-medical.test.ts
           node --test src/lib/books-german-vocab.test.ts
+          node --test src/lib/book-store.test.ts
           node --test src/lib/starter-book-files.test.ts
           node --test src/lib/books-reader.test.ts
           node --test src/lib/book-highlights.test.ts
@@ -237,6 +250,10 @@ jobs:
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" \
             node --test src/components/rita-study/selection.browser.test.ts
+      - name: Every language reaches the menus after a page load, in a real browser
+        run: |
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" \
+            node --test src/components/language/language-list.browser.test.ts
       - name: Switching learning language in a real browser (cards, subjects, word tray)
         run: |
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" \

@@ -50,6 +50,7 @@ test("the footer renders real navigation and legal destinations in both directio
       "/refund-policy",
       "/copyright",
       "/contact",
+      "/about",
       "/settings?section=account",
       "/register",
     ]) {

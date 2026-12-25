@@ -7,6 +7,7 @@ import { getRequestHeader } from "@tanstack/react-start/server";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { CHECKOUT_LOOK, dodoCheckoutUrl, productIdFor, type PayEnv } from "@/lib/dodo-payments";
+import { EMITH_MAX_PER_PURCHASE, mostInOnePurchase } from "@/lib/emith-packs";
 import { SITE_DOMAIN, siteUrl } from "@/lib/site";
 
 /**
@@ -68,7 +69,7 @@ async function lookupProduct(
   }
 }
 
-type Item = { kind: "plan" | "pack" | "time"; slug: string };
+type Item = { kind: "plan" | "pack" | "time" | "book"; slug: string };
 
 /** The stored Dodo product of a plan or top-up in `env`, checked against Dodo's catalog. */
 async function productFor(
@@ -87,6 +88,17 @@ async function productFor(
     if (!data || data.published === false || !(Number(data.price_cents) > 0))
       return { ok: false, error: "That plan is not on sale." };
     stored = productIdFor(data, env);
+  } else if (item.kind === "book") {
+    // One of Uzywa's own books (book_products): sold once it is locked and has a price.
+    const { data } = await (supabaseAdmin as any)
+      .from("book_products")
+      .select("*")
+      .eq("slug", item.slug)
+      .maybeSingle();
+    if (!data || !data.active || !data.locked || !(Number(data.price_cents) > 0))
+      return { ok: false, error: "That book is not on sale." };
+    stored = productIdFor(data, env);
+    maxQuantity = 1;
   } else {
     // An Emith top-up (emith_packs) or extra call time (call_time_packs).
     const { data } = await (supabaseAdmin as any)
@@ -94,10 +106,19 @@ async function productFor(
       .select("*")
       .eq("slug", item.slug)
       .maybeSingle();
-    if (!data || data.active === false) return { ok: false, error: "That top-up is not on sale." };
+    if (!data || data.active === false)
+      return {
+        ok: false,
+        error: "That top-up is no longer on sale. Refresh this page to see the ones on sale now.",
+      };
     stored = productIdFor(data, env);
     const most = Number(data.max_quantity);
     if (Number.isInteger(most) && most >= 1) maxQuantity = most;
+    // One purchase adds 2,000 Emith requests at most, whatever the page or the table says.
+    if (item.kind === "pack") {
+      maxQuantity = mostInOnePurchase(data);
+      if (maxQuantity < 1) return { ok: false, error: EMITH_ONE_PURCHASE };
+    }
   }
   if (!stored) {
     console.error(`Checkout: ${item.kind} ${item.slug} has no Dodo product saved (${env}).`);
@@ -107,6 +128,11 @@ async function productFor(
   if (found.ok && maxQuantity) found.product.maxQuantity = maxQuantity;
   return found;
 }
+
+const EMITH_ONE_PURCHASE = `One purchase adds up to ${EMITH_MAX_PER_PURCHASE.toLocaleString("en-US")} Emith requests. You can buy again right after it.`;
+
+const EMITH_TOP_UP_SUBSCRIBERS_ONLY =
+  "Emith top-ups are for subscribers. Choose a plan first, then come back for more Emith requests.";
 
 const CALL_TIME_PLANS_ONLY =
   "Extra call time is for plans with calls. Choose a plan with calls first, then come back for more time.";
@@ -120,6 +146,20 @@ async function mayBuyCallTime(userId: string): Promise<boolean> {
     return false;
   }
   return data === true;
+}
+
+/** May this learner buy this book now (book_can_buy)? Null when they may, else what to say. */
+async function bookRefusal(userId: string, slug: string): Promise<string | null> {
+  const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
+  const { data, error } = await (supabaseAdmin as any).rpc("book_can_buy", {
+    p_user: userId,
+    p_slug: slug,
+  });
+  if (error) console.error("Book check failed:", error.message);
+  if (data === "ok") return null;
+  return data === "owned"
+    ? "This book is already yours. Open it from the library."
+    : "That book is not on sale.";
 }
 
 type Running = {
@@ -192,7 +232,7 @@ export const checkoutInfo = createServerFn({ method: "POST" })
   .inputValidator((d: unknown) =>
     z
       .object({
-        kind: z.enum(["plan", "pack", "time"]),
+        kind: z.enum(["plan", "pack", "time", "book"]),
         slug: z.string().regex(/^[a-z0-9_]{2,40}$/),
       })
       .parse(d),
@@ -201,6 +241,10 @@ export const checkoutInfo = createServerFn({ method: "POST" })
     try {
       const { dodoEnvironment } = await dodo();
       const env = dodoEnvironment();
+      if (data.kind === "book") {
+        const refused = await bookRefusal(context.userId, data.slug);
+        if (refused) return { ok: false, error: refused };
+      }
       const found = await productFor(data, env);
       if (!found.ok) return found;
       const current =
@@ -232,8 +276,8 @@ export type CheckoutStart =
   | { ok: false; error: string; badCode: true };
 
 /**
- * Opens Dodo's hosted checkout for a plan, an Emith top-up or extra call time and returns its
- * address. The learner's id and what they buy go in the session's metadata, which Dodo puts on the
+ * Opens Dodo's hosted checkout for a plan, an Emith top-up, extra call time or a book and returns
+ * its address. The learner's id and what they buy go in the session's metadata, which Dodo puts on the
  * payment and the subscription; the webhook trusts only those and the product actually paid for.
  */
 export const startCheckout = createServerFn({ method: "POST" })
@@ -241,7 +285,7 @@ export const startCheckout = createServerFn({ method: "POST" })
   .inputValidator((d: unknown) =>
     z
       .object({
-        kind: z.enum(["plan", "pack", "time"]),
+        kind: z.enum(["plan", "pack", "time", "book"]),
         slug: z.string().regex(/^[a-z0-9_]{2,40}$/),
         quantity: z.number().int().min(1).max(100).default(1),
         email: z.string().email().max(200).optional(),
@@ -261,6 +305,18 @@ export const startCheckout = createServerFn({ method: "POST" })
     // Lite); the database decides, from the plan this learner really pays for.
     if (data.kind === "time" && !(await mayBuyCallTime(context.userId)))
       return { ok: false, error: CALL_TIME_PLANS_ONLY };
+    // Emith top-ups are for subscribers (any paid plan, Books Reader too) and admins, never the
+    // free plan: the same check as the checkout page's, made here so a link cannot skip it.
+    if (data.kind === "pack") {
+      const { emithTopUpAccess } = await import("@/lib/emith-top-up.server");
+      if (!(await emithTopUpAccess(context.supabase)).canBuy)
+        return { ok: false, error: EMITH_TOP_UP_SUBSCRIBERS_ONLY };
+    }
+    // A book is bought once: nobody pays twice for the same one.
+    if (data.kind === "book") {
+      const refused = await bookRefusal(context.userId, data.slug);
+      if (refused) return { ok: false, error: refused };
+    }
     const found = await productFor(data, env);
     if (!found.ok) return found;
     if (
@@ -268,7 +324,13 @@ export const startCheckout = createServerFn({ method: "POST" })
       found.product.maxQuantity &&
       data.quantity > found.product.maxQuantity
     )
-      return { ok: false, error: `You can buy up to ${found.product.maxQuantity} at once.` };
+      return {
+        ok: false,
+        error:
+          data.kind === "pack"
+            ? EMITH_ONE_PURCHASE
+            : `You can buy up to ${found.product.maxQuantity} at once.`,
+      };
     if (data.kind === "plan") {
       const running = await runningSubscription(context.supabase, context.userId, env);
       if (running)
@@ -291,16 +353,21 @@ export const startCheckout = createServerFn({ method: "POST" })
         ? `/checkout/success?plan=${data.slug}`
         : data.kind === "time"
           ? "/checkout/success?time=1"
-          : "/checkout/success?pack=1";
+          : data.kind === "book"
+            ? `/checkout/success?book=${data.slug}`
+            : "/checkout/success?pack=1";
     const back =
       data.kind === "plan"
         ? `/checkout?plan=${data.slug}`
         : data.kind === "time"
           ? `/checkout?time=${data.slug}${qty}`
-          : `/checkout?pack=${data.slug}${qty}`;
+          : data.kind === "book"
+            ? `/checkout?book=${data.slug}`
+            : `/checkout?pack=${data.slug}${qty}`;
     const metadata: Record<string, string> = { userId: context.userId, kind: data.kind };
     if (data.kind === "plan") metadata.planSlug = data.slug;
     else if (data.kind === "time") metadata.timeSlug = data.slug;
+    else if (data.kind === "book") metadata.bookSlug = data.slug;
     else metadata.packSlug = data.slug;
 
     const body: Record<string, unknown> = {

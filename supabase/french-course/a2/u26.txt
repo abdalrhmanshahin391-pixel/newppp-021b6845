@@ -1,0 +1,206 @@
+@unit 26 | التسوق والكميات | Shopping and amounts
+
+@words W1 | في السوق والمحل | At the market and the shop
+un commerçant | تاجر، صاحب محل | shopkeeper | Ce monsieur est un commerçant honnête. | هذا الرجل تاجر أمين. | This man is an honest shopkeeper. | 🏪
+un rayon | قسم في المتجر | department, aisle | Il y a un rayon bio au fond. | يوجد قسم عضوي في الخلف. | There's an organic aisle at the back. | 🛒
+un panier | سلة | basket | Prends un panier à l'entrée. | خذ سلة عند المدخل. | Take a basket at the entrance. | 🧺
+un sachet | كيس صغير | small bag, sachet | Mettez-les dans un sachet. | ضعوها في كيس صغير. | Put them in a small bag. | 🛍️
+un paquet | رزمة، باكيت | packet | J'ai pris un paquet de pâtes. | أخذت باكيت معكرونة. | I got a packet of pasta. | 📦
+un pot | مرطبان، وعاء | jar, pot | Elle ouvre un pot de miel. | تفتح مرطبان عسل. | She opens a jar of honey. | 🍯
+une tranche | شريحة | slice | Tu veux une tranche de fromage ? | هل تريد شريحة جبن؟ | Do you want a slice of cheese? | 🧀
+un morceau | قطعة | piece | Encore un morceau de gâteau ? | قطعة كعكة أخرى؟ | Another piece of cake? | 🍰
+une douzaine | اثنا عشر، دزينة | dozen | Je voudrais une douzaine d'œufs. | أريد اثنتي عشرة بيضة. | I'd like a dozen eggs. | 🥚
+une fleur | زهرة | flower | Il m'a offert une fleur. | أهداني زهرة. | He gave me a flower. | 🌸
+peser | يزن | to weigh | Il faut peser les fruits ici. | يجب وزن الفواكه هنا. | You have to weigh the fruit here. | ⚖️
+bon marché | رخيص | cheap | Ici, tout est bon marché. | هنا كل شيء رخيص. | Everything is cheap here. | 💸
+* Les tomates sont au {rayon} des légumes. | البندورة في قسم الخضار. | The tomatoes are in the vegetable aisle.
+* Un {kilo} de pommes, s'il vous plaît. | كيلو تفاح من فضلك. | A kilo of apples, please.
+* Tu peux acheter deux {paquets} de café ? | هل يمكنك شراء باكيتين من القهوة؟ | Can you buy two packets of coffee?
+* Elle a mis des {fleurs} sur la table. | وضعت زهورًا على الطاولة. | She put flowers on the table.
+* Coupe le pain en {morceaux}. | قطّع الخبز قطعًا. | Cut the bread into pieces.
+* Le {panier} est déjà plein ! | السلة ممتلئة! | The basket is already full!
+
+@lesson S1 | Rendre un article | إرجاع غرض للمحل | Returning an item
+intro | اشتريت غرضًا وفيه مشكلة؟ نشرح المشكلة ونطلب التبديل أو المال. | You bought something and there's a problem? We explain it and ask for an exchange or a refund.
+sum | Il ne marche pas, je voudrais l'échanger. Voici le ticket de caisse. | Il ne marche pas, je voudrais l'échanger. Voici le ticket de caisse.
+# Il y a un problème | توجد مشكلة | There's a problem
+rule | نشرح: Il manque un bouton. Il est cassé. Il ne marche pas. | We explain: Il manque un bouton. Il est cassé. Il ne marche pas.
+rule | il manque + اسم = ينقص. الفاعل il لا يتغير: Il manque deux boutons. | il manque + noun = is missing. Always il: Il manque deux boutons.
+- Il manque un bouton. | ينقص زر. | There's a button missing.
+- C'est abîmé. | هو تالف. | It's damaged.
+- Il y a un trou. | يوجد ثقب. | There's a hole.
+- un défaut | عيب في البضاعة | a fault
+- J'ai gardé le ticket. | احتفظت بالفاتورة. | I kept the receipt.
+> J'ai acheté cette radio hier et elle ne marche déjà plus. | اشتريت هذا الراديو أمس ولم يعد يعمل. | I bought this radio yesterday and it has already stopped working.
+> Regardez, il y a un trou dans la manche. | انظروا، يوجد ثقب في الكمّ. | Look, there's a hole in the sleeve.
+? Il ___ deux boutons à cette chemise. | manque / manquent / manquer | il manque لا يتغير. | il manque never changes.
+? Cet appareil ne ___ pas. | marche / marches / marcher | il marche = يعمل. | il marche = it works.
+? Le verre est ___, j'en voudrais un autre. | cassé / cassée / casser | verre مذكر. | verre is masculine.
+? Vous avez gardé le ___ de caisse ? | ticket / rayon / panier | فاتورة المحل: le ticket de caisse. | The shop receipt: le ticket de caisse.
+? Regardez, il y a un ___ dans le pull ! | trou / prix / kilo | ثقب: un trou. | A hole: un trou.
+? La boîte est ouverte et ___. | abîmée / abîmé / abîmer | boîte مؤنث. | boîte is feminine.
+# Échanger ou rembourser | تبديل أم إرجاع المال | Exchange or refund
+rule | échanger = يبدّل، rembourser = يعيد المال: Je voudrais être remboursé. | échanger = to exchange, rembourser = to refund: Je voudrais être remboursé.
+rule | المدة: Vous avez trente jours pour changer d'avis. | The time limit: Vous avez trente jours pour changer d'avis.
+- échanger | يبدّل | to exchange
+- rembourser | يعيد المال | to refund
+- un bon d'achat | قسيمة شراء | a voucher
+- la garantie | الكفالة | the guarantee
+> Je voudrais échanger ce pull contre une taille plus grande. | أريد تبديل هذه الكنزة بمقاس أكبر. | I'd like to exchange this jumper for a bigger size.
+> On peut vous rembourser ou vous donner un bon d'achat. | يمكننا أن نعيد لكم المال أو نعطيكم قسيمة شراء. | We can refund you or give you a voucher.
+? Je voudrais ___ cette veste contre une autre. | échanger / rembourser / manquer | غرض بغرض: échanger. | One item for another: échanger.
+? Je ne veux pas un autre pull, je veux être ___. | remboursé / échangé / pesé | أريد مالي: remboursé. | I want my money: remboursé.
+? La machine est encore sous ___. | garantie / caisse / boîte | الكفالة: la garantie. | The guarantee: la garantie.
+? Vous avez trente jours ___ rendre l'article. | pour / de / par | المدة مع pour. | A time limit goes with pour.
+? On vous donne un ___ d'achat. | bon / bien / billet | العبارة: bon d'achat. | The phrase: bon d'achat.
+? J'ai changé ___ : je garde la bleue. | d'avis / l'avis / à l'avis | changer d'avis. | changer d'avis.
+
+@words W2 | المال والشراء | Money and buying
+un achat | مشترى، شراء | purchase | C'est un achat utile. | هذا شراء مفيد. | It's a useful purchase. | 🛍️
+une réduction | تخفيض | discount | J'ai eu une réduction de dix euros. | حصلت على تخفيض عشرة يورو. | I got a ten-euro discount. | 🔖
+une dépense | مصروف | expense | C'est une grosse dépense. | هذا مصروف كبير. | It's a big expense. | 📉
+des économies | مدخرات | savings | Elle fait des économies pour voyager. | تدّخر لتسافر. | She's saving up to travel. | 🐷
+un produit | منتج | product | C'est un produit de qualité. | هذا منتج ذو جودة. | It's a quality product. | ⭐
+un reçu | إيصال | receipt | Vous voulez un reçu ? | هل تريدون إيصالًا؟ | Would you like a receipt? | 🧾
+une vitrine | واجهة المحل | shop window | Le sac est dans une vitrine. | الحقيبة في واجهة المحل. | The bag is in a shop window. | 🪟
+une livraison | توصيل | delivery | On attend une livraison aujourd'hui. | ننتظر توصيلًا اليوم. | We're expecting a delivery today. | 🚚
+dépenser | ينفق | to spend | Il aime dépenser son argent. | يحب إنفاق ماله. | He likes spending his money. | 💳
+prêter | يعير، يقرض | to lend | Tu peux me prêter dix euros ? | هل يمكنك أن تقرضني عشرة يورو؟ | Can you lend me ten euros? | 🤲
+d'occasion | مستعمل | second-hand | J'ai acheté un vélo d'occasion. | اشتريت دراجة مستعملة. | I bought a second-hand bike. | ♻️
+neuf | جديد غير مستعمل | brand new | Mon ordinateur est neuf. | حاسوبي جديد. | My computer is brand new. | ✨
+* J'ai {dépensé} tout mon argent ce mois-ci. | أنفقت كل مالي هذا الشهر. | I've spent all my money this month.
+* La {livraison} est gratuite à partir de trente euros. | التوصيل مجاني ابتداءً من ثلاثين يورو. | Delivery is free from thirty euros.
+* Avec la {réduction}, ça fait vingt euros. | مع التخفيض يصبح عشرين يورو. | With the discount, that's twenty euros.
+* Elle m'a {prêté} son parapluie. | أعارتني مظلتها. | She lent me her umbrella.
+* J'ai vu une belle robe dans la {vitrine}. | رأيت فستانًا جميلًا في واجهة المحل. | I saw a beautiful dress in the shop window.
+* Cette voiture n'est pas {neuve}, elle a cinq ans. | هذه السيارة ليست جديدة، عمرها خمس سنوات. | This car isn't new, it's five years old.
+
+@lesson G1 | Le pronom en | الضمير en: منه، منها | The pronoun en
+intro | en يحل محل de + شيء، ومحل الكميات: Tu veux du café ? – Oui، j'en veux. | en replaces de + something, and amounts: Tu veux du café ? – Oui, j'en veux.
+sum | J'en veux. J'en ai deux. Je n'en ai pas. J'en ai acheté. Prends-en ! | J'en veux. J'en ai deux. Je n'en ai pas. J'en ai acheté. Prends-en !
+# J'en veux. J'en ai trois. | أريد منه. عندي ثلاثة | I want some. I have three
+rule | en محل du، de la، des، un، une + اسم، وقبل الفعل: J'en veux. | en stands for du, de la, des, un, une + noun, and goes before the verb: J'en veux.
+rule | نترك العدد أو الكمية في الآخر: J'en ai deux. J'en mange beaucoup. | Keep the number or amount at the end: J'en ai deux. J'en mange beaucoup.
+rule | النفي: Je n'en veux pas. Il n'y en a plus. | Negative: Je n'en veux pas. Il n'y en a plus.
+- J'en veux. | أريد منه. | I want some.
+- J'en ai trois. | عندي ثلاثة منها. | I have three (of them).
+- Je n'en ai pas. | ليس عندي منه. | I don't have any.
+- Il y en a beaucoup. | يوجد منه الكثير. | There's a lot of it.
+> Des frères ? J'en ai deux. | إخوة؟ عندي اثنان. | Brothers? I have two.
+> Il n'y a plus de lait ? – Si, il y en a dans le frigo. | ألم يبقَ حليب؟ – بلى، يوجد في الثلاجة. | Is there no more milk? – Yes, there's some in the fridge.
+? Tu veux du thé ? – Oui, ___ veux bien. | j'en / je le / j'y | du thé: en. | du thé: en.
+? Des enfants ? Ils ___ trois. | en ont / les ont / y ont | عدد: en … trois. | A number: en … trois.
+? Du sucre ? Non merci, je ___ pas. | n'en prends / ne le prends / n'y prends | du sucre: en. | du sucre: en.
+? Tu as des stylos ? – Oui, j'en ai ___. | un / le / du | نترك العدد: un. | Keep the number: un.
+? Du pain ? Il ___ plus ! | n'y en a / n'en y a / n'y a en | الترتيب: y ثم en. | The order: y, then en.
+? Combien de pommes voulez-vous ? – ___ quatre. | J'en voudrais / Je les voudrais / J'y voudrais | كمية: en. | An amount: en.
+# J'en ai acheté. Prends-en ! | اشتريت منه. خذ منه! | I bought some. Take some!
+rule | في الماضي قبل avoir: J'en ai acheté. ولا مطابقة. | In the past, before avoir: J'en ai acheté. No agreement.
+rule | مع مصدر: قبل المصدر: Je vais en prendre. والأمر: Prends-en ! Manges-en ! | With an infinitive, before it: Je vais en prendre. Commands: Prends-en ! Manges-en !
+rule | en محل de + شيء أيضًا: parler de، avoir besoin de: J'en ai besoin. | en also replaces de + a thing: parler de, avoir besoin de: J'en ai besoin.
+- J'en ai pris deux. | أخذت اثنين. | I took two.
+- Je vais en acheter. | سأشتري منه. | I'm going to buy some.
+- J'en ai besoin. | أحتاج إليه. | I need it.
+- On en parle demain. | نتكلم عنه غدًا. | We'll talk about it tomorrow.
+> Ces cerises sont délicieuses, prenez-en ! | هذه الكرزات لذيذة، خذوا منها! | These cherries are delicious, have some!
+> Ton ordinateur, tu en as besoin ce soir ? | حاسوبك، هل تحتاج إليه هذا المساء؟ | Your computer, do you need it tonight?
+? Des croissants ? ___ acheté six. | J'en ai / J'ai en / Je les ai | en قبل avoir. | en goes before avoir.
+? Il n'y a plus d'œufs, je vais ___ acheter. | en / les / y | en قبل المصدر. | en goes before the infinitive.
+? C'est bon ! Prends-___ encore ! | en / y / lui | الأمر: Prends-en. | Command: Prends-en.
+? Mon parapluie ! ___ besoin, il pleut. | J'en ai / J'y ai / Je l'ai | avoir besoin de: en. | avoir besoin de: en.
+? Ses vacances ? Elle ___ parle tout le temps. | en / y / les | parler de: en. | parler de: en.
+? Tu as vu mes clés ? – Oui, je ___ ai vues. | les / en / leur | شيء محدد: les. | Definite things: les.
+
+@lesson G2 | Quelques, plusieurs, chaque, tout | بعض، عدة، كل | Some, several, each, all
+intro | كلمات الكمية غير المحددة: بعض، عدة، كل واحد، لا أحد، شيء ما. | Words for indefinite amounts: some, several, each one, nobody, something.
+sum | quelques amis، plusieurs fois، chaque jour، tous les jours. quelqu'un ≠ personne. | quelques amis, plusieurs fois, chaque jour, tous les jours. quelqu'un ≠ personne.
+# quelques, plusieurs, chaque | بعض، عدة، كل | A few, several, each
+rule | quelques + جمع = بضعة. plusieurs + جمع = عدة. chaque + مفرد = كل. | quelques + plural = a few. plusieurs + plural = several. chaque + singular = each.
+rule | tout يتبع الاسم: tout le، toute la، tous les، toutes les. | tout agrees with the noun: tout le, toute la, tous les, toutes les.
+rule | certains = بعضهم، d'autres = آخرون: Certains aiment، d'autres non. | certains = some, d'autres = others: Certains aiment, d'autres non.
+- quelques jours | بضعة أيام | a few days
+- plusieurs fois | عدة مرات | several times
+- chaque matin | كل صباح | every morning
+- toute la famille | كل العائلة | the whole family
+- toutes les semaines | كل أسبوع | every week
+> Chaque client reçoit un petit cadeau. | كل زبون يحصل على هدية صغيرة. | Each customer gets a small gift.
+> J'ai essayé plusieurs magasins avant de trouver. | جرّبت عدة محلات قبل أن أجد. | I tried several shops before finding it.
+? ___ élève a son livre. | Chaque / Tous / Quelques | مع المفرد: chaque. | With a singular: chaque.
+? J'ai visité ___ les musées de la ville. | tous / toutes / tout | musées مذكر جمع. | musées is masculine plural.
+? Il a mangé ___ la pizza ! | toute / tout / toutes | pizza مؤنث مفرد. | pizza is feminine singular.
+? Je l'ai appelé ___ fois, mais il ne répond pas. | plusieurs / toutes / toute | عدة مرات: plusieurs fois. | Several times: plusieurs fois.
+? Il reste ___ places, dépêchez-vous ! | quelques / chaque / tout | قليل: quelques. | Not many: quelques.
+? Certains boivent du thé, ___ du café. | d'autres / des autres / l'autre | certains… d'autres. | certains… d'autres.
+# quelqu'un, quelque chose, personne, rien | أحد، شيء، لا أحد، لا شيء | Someone, something, nobody, nothing
+rule | quelqu'un ≠ ne … personne. quelque chose ≠ ne … rien. | quelqu'un ≠ ne … personne. quelque chose ≠ ne … rien.
+rule | مع صفة نضيف de: quelque chose de bon، rien de grave. | With an adjective add de: quelque chose de bon, rien de grave.
+rule | كفاعل: Personne ne vient. Rien ne marche. | As the subject: Personne ne vient. Rien ne marche.
+- quelqu'un | أحد، شخص ما | someone
+- quelque chose de bon | شيء طيب | something good
+- quelque part | في مكان ما | somewhere
+- Personne ne sait. | لا أحد يعرف. | Nobody knows.
+> Quelqu'un a laissé ce paquet pour vous. | ترك أحدهم هذا الطرد لكم. | Someone left this parcel for you.
+> Je cherche quelque chose de moins cher. | أبحث عن شيء أرخص. | I'm looking for something cheaper.
+? ___ a frappé à la porte. | Quelqu'un / Personne / Rien | شخص ما: quelqu'un. | Someone: quelqu'un.
+? Je n'ai ___ acheté, tout était trop cher. | rien / personne / quelque chose | لا شيء: ne … rien. | Nothing: ne … rien.
+? Tu veux quelque chose ___ chaud ? | de / du / à | مع الصفة: de. | With an adjective: de.
+? ___ ne m'a aidé. | Personne / Quelqu'un / Plusieurs | لا أحد: Personne ne. | Nobody: Personne ne.
+? J'ai vu ce film quelque ___. | part / côté / fois | في مكان ما: quelque part. | Somewhere: quelque part.
+? Ce n'est rien ___ grave. | de / du / que | rien de + صفة. | rien de + adjective.
+
+@lesson R1 | La lettre de Marseille (8) : Les fleurs du jeudi | رسالة مرسيليا (8): زهور الخميس | The letter from Marseille (8)
+intro | هوغو يذهب إلى سوق الميناء ليجد لوسي، بائعة الزهور. | Hugo goes to the harbour market to find Lucie, the florist.
+sum | مادلين تعيش في مرسيليا، وتشتري زهورًا صفراء كل خميس. | Madeleine lives in Marseille and buys yellow flowers every Thursday.
+# Au marché du port | في سوق الميناء | At the harbour market
+rule | اقرأ وابحث عن en: ماذا يحل محله في كل مرة؟ | Read and find en: what does it replace each time?
+- un stand | بسطة | a stall
+- jaune | أصفر | yellow
+- fidèle | وفيّ | loyal
+- un bouquet | باقة | a bunch of flowers
+> Hugo écrit : « Des fleuristes au marché, il y en a six ! » | يكتب هوغو: «بائعو الزهور في السوق ستة!» | Hugo writes: “Florists at the market, there are six of them!”
+> « Aux cinq premiers stands, personne ne connaissait Lucie. » | «عند أول خمس بسطات لم يكن أحد يعرف لوسي». | “At the first five stalls, nobody knew Lucie.”
+> « Au dernier, une jeune femme m'a souri : c'était sa fille. » | «عند الأخيرة ابتسمت لي شابة: كانت ابنتها». | “At the last one a young woman smiled at me: it was her daughter.”
+> « Madeleine ? Une cliente fidèle ! Elle vient chaque jeudi. » | «مادلين؟ زبونة وفية! تأتي كل خميس». | “Madeleine? A loyal customer! She comes every Thursday.”
+> « Des roses jaunes, elle en prend toujours sept, jamais huit. » | «الورود الصفراء، تأخذ منها دائمًا سبعًا، لا ثماني أبدًا». | “Yellow roses: she always takes seven, never eight.”
+> Je lis le message à Teta. Elle ne dit rien, elle pleure doucement. | أقرأ الرسالة لتيتا. لا تقول شيئًا، تبكي بهدوء. | I read the message to Teta. She says nothing, she cries softly.
+? Il y a ___ fleuristes au marché. | six / cinq / sept | il y en a six. | il y en a six.
+? Qui parle avec Hugo ? – ___. | La fille de Lucie / Lucie / Madeleine | c'était sa fille. | c'était sa fille.
+? Madeleine vient ___. | chaque jeudi / chaque matin / le samedi | Elle vient chaque jeudi. | Elle vient chaque jeudi.
+? Des roses, elle en prend toujours ___. | sept / huit / six | elle en prend toujours sept. | elle en prend toujours sept.
+? Ses fleurs préférées sont ___. | jaunes / rouges / blanches | Des roses jaunes. | Des roses jaunes.
+? À la fin, la grand-mère ___. | pleure / rit / téléphone | elle pleure doucement. | elle pleure doucement.
+# Toujours, jamais, chaque fois | دائمًا، أبدًا، كل مرة | Always, never, every time
+rule | للعادة: chaque jeudi = tous les jeudis = le jeudi. | A habit: chaque jeudi = tous les jeudis = le jeudi.
+rule | لمرة واحدة بلا أداة: Il vient jeudi. | Just once, no article: Il vient jeudi.
+- tous les jeudis | كل خميس | every Thursday
+- chaque fois | كل مرة | every time
+- la plupart des clients | معظم الزبائن | most customers
+- presque jamais | نادرًا جدًا | hardly ever
+> La plupart des clients paient par carte. | معظم الزبائن يدفعون بالبطاقة. | Most customers pay by card.
+> Il oublie chaque fois quelque chose. | ينسى شيئًا في كل مرة. | He forgets something every time.
+? Le marché a lieu tous ___ jeudis. | les / des / le | tous les + جمع. | tous les + plural.
+? La ___ des gens aiment les fleurs. | plupart / plusieurs / chaque | معظم: la plupart des. | Most: la plupart des.
+? Elle vient ici ___ semaine. | chaque / toutes / tous | مع المفرد: chaque. | With a singular: chaque.
+? Un rendez-vous ? Oui, je viens ___, dans deux jours. | jeudi / le jeudi / tous les jeudis | مرة واحدة: بلا أداة. | Just once: no article.
+? Je ne mange presque ___ de viande. | jamais / toujours / souvent | ne … presque jamais. | ne … presque jamais.
+
+@lesson Q1 | Révision : unité 26 | مراجعة الوحدة 26 | Review: unit 26
+intro | مراجعة التسوق والكميات، والضمير en، وكلمات مثل quelques وchaque. | Review of shopping, amounts, en, and words like quelques and chaque.
+sum | راجعنا الوحدة 26. التالي: السفر والمستقبل، وجمل «إذا» و«عندما». | Unit 26 reviewed. Next: travel, the future, and sentences with if and when.
+words
+# en, y, le ? | أي ضمير؟ | Which pronoun?
+rule | de + شيء أو كمية: en. à + شيء أو مكان: y. شيء محدد: le، la، les. | de + thing or an amount: en. à + thing or a place: y. Something definite: le, la, les.
+- J'en achète. | أشتري منه. | I buy some.
+- Je l'achète. | أشتريه. | I'm buying it.
+- J'en viens. | أنا قادم من هناك. | I've just come from there.
+- J'y retourne. | أعود إلى هناك. | I'm going back there.
+> Des dettes ? Heureusement, je n'en ai pas. | ديون؟ لحسن الحظ ليس عندي منها. | Debts? Luckily I don't have any.
+> Ce pull, je l'ai acheté en solde. | هذه الكنزة اشتريتها في التخفيضات. | This jumper, I bought it in the sales.
+? Du fromage ? J'en voudrais deux ___. | tranches / bouteilles / paniers | الجبن بالشرائح: tranches. | Cheese comes in slices: tranches.
+? Le marché ? ___ vais tous les samedis. | J'y / J'en / Je le | مكان: y. | A place: y.
+? Des tomates ? Il y ___ dans le frigo. | en a / les a / a | il y en a. | il y en a.
+? Je voudrais être ___, voici le ticket. | remboursé / dépensé / prêté | أريد مالي: remboursé. | I want my money: remboursé.
+? Il achète des livres d'___, c'est moins cher. | occasion / achat / vitrine | مستعمل: d'occasion. | Second-hand: d'occasion.
+? J'ai cherché partout, mais je n'ai ___ trouvé. | rien / personne / quelqu'un | لا شيء: ne … rien. | Nothing: ne … rien.
+? Tu peux me ___ ton stylo ? Je te le rends tout de suite. | prêter / dépenser / peser | سأعيده: prêter. | I'll give it back: prêter.
+? ___ les magasins sont fermés le vendredi. | Tous / Toutes / Tout | magasins مذكر جمع. | magasins is masculine plural.

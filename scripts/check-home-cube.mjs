@@ -197,12 +197,13 @@ try {
     assert.equal(
       (await page.locator(".uz-ultra-lockup").innerText()).replace(/\s+/g, " ").trim(),
       "Meet Uzywa Ultra",
-      "the first line reads Meet, the cube, Uzywa Ultra",
+      "the first line reads Meet, Emith, Uzywa Ultra",
     );
+    assert.equal(await page.locator(".uz-ultra .uz-cube").count(), 1, "one cube, the large one");
     assert.equal(
-      await page.locator(".uz-ultra .uz-cube").count(),
-      2,
-      "the mark and the large cube",
+      await page.locator(".uz-ultra-emith").getAttribute("data-film"),
+      "on",
+      "Emith is drawn between the words",
     );
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     // The large cube moves on its own; it does not follow the pointer or react to taps.
@@ -229,9 +230,12 @@ try {
     await page.waitForTimeout(200);
     // The cube's outline is an SVG path redrawn every frame while it moves.
     const heroBody = page.locator(".uz-ultra-cube .uz-cube-shape");
+    const emith = () => page.locator(".uz-ultra-emith g").innerHTML();
     const stillCube = await heroBody.getAttribute("d");
+    const stillEmith = await emith();
     await page.waitForTimeout(400);
     assert.equal(await heroBody.getAttribute("d"), stillCube, "offscreen cube pauses");
+    assert.ok(stillEmith.length > 1000 && (await emith()) === stillEmith, "offscreen Emith pauses");
     await page.evaluate(() => scrollTo(0, 0));
     await page.getByRole("link", { name: "Learn", exact: true }).click();
     await page.locator(".uz-rail").waitFor();

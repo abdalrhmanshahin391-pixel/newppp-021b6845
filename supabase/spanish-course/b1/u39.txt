@@ -1,0 +1,205 @@
+@unit 39 | المدينة والسكن | City life and housing
+
+@words W1 | الحياة في المدينة | Urban life
+el atasco | الازدحام المروري | traffic jam | Llegué tarde por culpa de un atasco. | وصلت متأخرًا بسبب ازدحام مروري. | I was late because of a traffic jam. | 🚗
+la hora punta | ساعة الذروة | rush hour | En la hora punta no cabe nadie más. | في ساعة الذروة لا يتّسع المكان لأحد. | At rush hour nobody else can fit in. | 🕗
+el bullicio | صخب المدينة | hustle and bustle | Me gusta el bullicio de las calles del centro. | أحب صخب شوارع المركز. | I like the bustle of the city-centre streets. | 🏙️
+el bloque de pisos | عمارة سكنية | block of flats | Vive en un bloque de pisos sin ascensor. | يسكن في عمارة بلا مصعد. | He lives in a block of flats with no lift. | 🏢
+la papelera | سلة المهملات | litter bin | Hay una papelera en cada esquina. | هناك سلة مهملات عند كل زاوية. | There's a litter bin on every corner. | 🗑️
+el habitante | الساكن | inhabitant | Cada habitante produce mucha basura. | ينتج كل ساكن الكثير من القمامة. | Every inhabitant produces a lot of rubbish. | 🧍
+la sirena | صفارة الإنذار | siren | Me despertó la sirena de una ambulancia. | أيقظتني صفارة سيارة إسعاف. | An ambulance siren woke me up. | 🚑
+el puesto callejero | البسطة في الشارع | street stall | Cenamos en un puesto callejero de tacos. | تعشينا عند بسطة تاكو في الشارع. | We had dinner at a taco stall in the street. | 🌮
+abarrotado | مكتظ | packed, crowded | El metro va abarrotado a las ocho. | يكون المترو مكتظًا في الثامنة. | The metro is packed at eight. | 🚇
+residencial | سكني | residential | Es una zona residencial muy tranquila. | إنها منطقة سكنية هادئة جدًا. | It's a very quiet residential area. | 🏡
+caótico | فوضوي | chaotic | El tráfico es caótico cuando llueve. | تصبح حركة السير فوضوية عندما تمطر. | The traffic is chaotic when it rains. | 🌀
+estar en obras | يكون قيد الأشغال | to be under construction | La plaza va a estar en obras todo el año. | ستكون الساحة قيد الأشغال طوال السنة. | The square will be under construction all year. | 🚧
+* Mi calle está en {obras} desde enero. | شارعي قيد الأشغال منذ كانون الثاني. | My street has been dug up since January.
+* La ciudad tiene un millón de {habitantes}. | في المدينة مليون ساكن. | The city has a million inhabitants.
+* Los autobuses van {abarrotados} por la mañana. | تكون الحافلات مكتظة صباحًا. | The buses are packed in the morning.
+* Tira el papel a la {papelera}, por favor. | ارمِ الورقة في سلة المهملات من فضلك. | Throw the paper in the bin, please.
+* Hay {atascos} en todas las salidas. | هناك ازدحام على كل المخارج. | There are traffic jams at every exit.
+* Por la noche se oyen {sirenas} y coches. | تُسمع ليلًا صفارات وسيارات. | At night you can hear sirens and cars.
+
+@lesson S1 | Quejarse de los vecinos | نشتكي من الجيران | Complaining to neighbours
+intro | الجار يرفع صوت الموسيقى في منتصف الليل. كيف نشتكي بأدب، وكيف نعتذر ونتفق؟ | The neighbour plays loud music at midnight. How do we complain politely, and how do we apologise and agree?
+sum | Perdone que le moleste. ¿Le importaría bajar la música? والاعتذار: No me había dado cuenta. No volverá a pasar. | Perdone que le moleste. ¿Le importaría bajar la música? Saying sorry: No me había dado cuenta. No volverá a pasar.
+# Perdone que le moleste | عذرًا على الإزعاج | Sorry to bother you
+rule | نبدأ بلطف: Perdone que le moleste، pero… ثم المشكلة: Su perro no nos deja dormir. | Start politely: Perdone que le moleste, pero… then the problem: Su perro no nos deja dormir.
+rule | ثم الطلب: ¿Le importaría bajar la música? | Then the request: ¿Le importaría bajar la música?
+- Perdone que le moleste. | عذرًا على الإزعاج. | I'm sorry to bother you.
+- No es la primera vez. | ليست هذه المرة الأولى. | It's not the first time.
+- No nos deja dormir. | لا يدعنا ننام. | It doesn't let us sleep.
+- ¿Le importaría bajar la música? | هل تمانع أن تخفض الموسيقى؟ | Would you mind turning the music down?
+- Hay ruido hasta las tantas. | هناك ضجيج حتى ساعة متأخرة. | There's noise until all hours.
+> Perdone que le moleste, pero cae agua en mi cocina. | عذرًا على الإزعاج، لكن الماء ينزل في مطبخي. | Sorry to bother you, but water is dripping into my kitchen.
+> Vengo a quejarme del ruido de anoche. | جئت لأشتكي من ضجيج البارحة. | I've come to complain about last night's noise.
+? Perdone que le ___ a estas horas. | moleste / molesta / molestar | perdone que + subjuntivo: moleste. | perdone que + subjunctive: moleste.
+? ¿Le importaría ___ la música, por favor? | bajar / baja / baje | الشخص نفسه: ¿Le importaría + مصدر؟ | The same person: ¿Le importaría + infinitive?
+? No es la primera ___ que pasa. | vez / día / momento | primera مؤنث: la primera vez. | primera is feminine: la primera vez.
+? Vengo a quejarme ___ ruido de anoche. | del / al / en el | quejarse de + el = del. | quejarse de + el = del.
+? Su perro no nos ___ dormir. | deja / dejan / dejo | الفاعل su perro: deja. | The subject is su perro: deja.
+? Anoche hubo fiesta en el tercero hasta las ___. | tantas / muchas / varias | العبارة: hasta las tantas. | The phrase: hasta las tantas.
+# No volverá a pasar | لن يتكرر الأمر | It won't happen again
+rule | نعتذر: Lo siento، no me había dado cuenta. No volverá a pasar. | To apologise: Lo siento, no me había dado cuenta. No volverá a pasar.
+rule | نبحث عن حل: ¿Podemos llegar a un acuerdo? Gracias por su comprensión. | To find a solution: ¿Podemos llegar a un acuerdo? Gracias por su comprensión.
+- No me había dado cuenta. | لم أنتبه إلى ذلك. | I hadn't realised.
+- No volverá a pasar. | لن يتكرر هذا. | It won't happen again.
+- Se lo agradezco mucho. | أشكرك كثيرًا على ذلك. | I'm very grateful.
+- llegar a un acuerdo | يتوصل إلى اتفاق | to come to an agreement
+> Lo siento mucho, no sabía que se oía tanto. | آسف جدًا، لم أكن أعرف أن الصوت مسموع إلى هذا الحد. | I'm so sorry, I didn't know you could hear it so much.
+> Si sigue el ruido, tendremos que hablar con el dueño. | إن استمر الضجيج فسنضطر إلى الحديث مع المالك. | If the noise goes on, we'll have to talk to the owner.
+? Lo siento, no me había dado ___. | cuenta / caso / razón | العبارة: darse cuenta. | The phrase: darse cuenta.
+? Perdone, no ___ a pasar. | volverá / volveré / volverán | شيء مفرد لن يتكرر: no volverá a pasar. | One thing won't recur: no volverá a pasar.
+? Si el ruido sigue, yo ___ que llamar al dueño. | tendré / tendrá / tendremos | مع yo: tendré. | With yo: tendré.
+? Muchas gracias por su ___. | comprensión / comprender / comprensivo | بعد su اسم: comprensión. | After su a noun: comprensión.
+? ¿Podemos ___ a un acuerdo? | llegar / llegamos / llegando | poder + مصدر. | poder + infinitive.
+? No ___ preocupe, ya bajo el volumen. | se / te / os | مع usted: no se preocupe. | With usted: no se preocupe.
+
+@words W2 | مشاكل البيت وتزيينه | Housing problems and decorating
+la gotera | التسرّب من السقف | leak (in the ceiling) | Hay una gotera justo sobre mi cama. | هناك تسرّب فوق سريري تمامًا. | There's a leak right over my bed. | 💧
+la humedad | الرطوبة | damp | La humedad estropea las paredes. | الرطوبة تتلف الجدران. | Damp ruins the walls. | 🌫️
+la tubería | الأنبوب | pipe | Se rompió una tubería del baño. | انكسر أنبوب في الحمّام. | A pipe in the bathroom burst. | 🚿
+el albañil | عامل البناء | builder, bricklayer | El albañil vendrá a primera hora. | سيأتي عامل البناء في أول الصباح. | The builder will come first thing. | 🧱
+el azulejo | البلاط المزخرف | (wall) tile | Se ha caído un azulejo de la cocina. | سقطت بلاطة من المطبخ. | A tile has fallen off in the kitchen. | 🔷
+el taladro | المثقاب | drill | ¿Me prestas el taladro un momento? | هل تعيرني المثقاب لحظة؟ | Can I borrow the drill for a moment? | 🛠️
+la persiana | الأباجور، ستارة الخشب | (roller) blind | Sube la persiana, que entre la luz. | ارفع الأباجور ليدخل الضوء. | Raise the blind and let the light in. | 🪟
+el trastero | غرفة الأغراض القديمة | storage room | Las bicis están en el trastero. | الدراجات في غرفة الأغراض. | The bikes are in the storage room. | 📦
+la mancha | البقعة | stain | Esta mancha no sale con agua. | هذه البقعة لا تزول بالماء. | This stain doesn't come out with water. | 🧽
+reformar | يجدّد (بيتًا) | to renovate | Queremos reformar el baño este año. | نريد أن نجدّد الحمّام هذه السنة. | We want to renovate the bathroom this year. | 🔨
+decorar | يزيّن | to decorate | Me gusta decorar con plantas. | أحب أن أزيّن بالنباتات. | I like decorating with plants. | 🪴
+quejarse de | يشتكي من | to complain about | No sirve de nada quejarse de todo. | لا فائدة من الشكوى من كل شيء. | There's no use complaining about everything. | 📢
+* Los vecinos se {quejan} del ruido. | يشتكي الجيران من الضجيج. | The neighbours complain about the noise.
+* {Reformaron} la casa en dos meses. | جدّدوا البيت في شهرين. | They renovated the house in two months.
+* Las {tuberías} son de hace cincuenta años. | الأنابيب عمرها خمسون سنة. | The pipes are fifty years old.
+* En la pared hay {manchas} de humedad. | على الجدار بقع رطوبة. | There are damp stains on the wall.
+* {Decoramos} el salón con fotos antiguas. | زيّنّا الصالون بصور قديمة. | We decorated the living room with old photos.
+* Baja las {persianas} si tienes calor. | أنزل الأباجورات إن شعرت بالحر. | Lower the blinds if you're hot.
+
+@lesson G1 | Con quien, en el que, cuyo | الذي معه، الذي فيه، الذي اسمه | Con quien, en el que, cuyo
+intro | بعد حرف الجر نقول en el que أو con quien. ولنقول «الذي بابه أزرق» عندنا كلمة خاصة: cuyo. | After a preposition we say en el que or con quien. And for “whose” there is a special word: cuyo.
+sum | حرف جر + el que، la que، los que، las que. للأشخاص أيضًا: quien. الملكية: cuyo، cuya، cuyos، cuyas. | Preposition + el que, la que, los que, las que. For people also quien. Possession: cuyo, cuya, cuyos, cuyas.
+# El piso en el que vivo | الشقة التي أسكن فيها | The flat I live in
+rule | حرف الجر يسبق دائمًا: el piso en el que vivo، la calle por la que paso. | The preposition always comes first: el piso en el que vivo, la calle por la que paso.
+rule | للأشخاص: con quien أو con el que. والجمع: con quienes. | For people: con quien or con el que. Plural: con quienes.
+rule | a + el que = al que، و de + el que = del que. | a + el que = al que, and de + el que = del que.
+- la casa en la que nací | البيت الذي ولدت فيه | the house I was born in
+- el vecino con quien hablé | الجار الذي تحدثت معه | the neighbour I spoke to
+- el parque al que vamos | الحديقة التي نذهب إليها | the park we go to
+- las amigas de las que te hablé | الصديقات اللواتي حدثتك عنهن | the friends I told you about
+> La zona en la que trabajo está siempre abarrotada. | المنطقة التي أعمل فيها مكتظة دائمًا. | The area I work in is always packed.
+> Este es el fontanero a quien llamamos ayer. | هذا هو السبّاك الذي اتصلنا به أمس. | This is the plumber we called yesterday.
+? El barrio en ___ vivo es muy tranquilo. | el que / la que / quien | barrio مذكر مفرد: el que. | barrio is masculine singular: el que.
+? La vecina con ___ hablé vive en el quinto. | quien / el que / quienes | شخص مفرد: con quien. | One person: con quien.
+? La calle por ___ paso cada día está en obras. | la que / el que / las que | calle مؤنث مفرد: la que. | calle is feminine singular: la que.
+? Los chicos con ___ comparto piso son chilenos. | los que / las que / quien | chicos مذكر جمع: los que. | chicos is masculine plural: los que.
+? El restaurante ___ que fuimos ayer es caro. | al / del / el | نذهب إلى: ir a + el que = al que. | ir a + el que = al que.
+? Esa es la ventana ___ la que entra el frío. | por / con / a | يدخل من خلالها: por la que. | The cold comes in through it: por la que.
+# Un edificio cuya fachada… | مبنى واجهته... | A building whose façade…
+rule | cuyo = الذي له: un edificio cuya fachada es azul. | cuyo = whose: un edificio cuya fachada es azul.
+rule | يوافق الشيء المملوك لا المالك: una mujer cuyo hijo، un hombre cuyas hijas. | It agrees with the thing owned, not the owner: una mujer cuyo hijo, un hombre cuyas hijas.
+rule | تُستعمل في الكتابة أكثر من الكلام. | It is more common in writing than in speech.
+- un barrio cuyas calles… | حي شوارعه... | a district whose streets…
+- un pueblo cuyo nombre… | قرية اسمها... | a village whose name…
+- una casa cuyos dueños… | بيت أصحابه... | a house whose owners…
+- una vecina cuya voz… | جارة صوتها... | a neighbour whose voice…
+> Vivimos en un edificio cuyos vecinos nunca se saludan. | نسكن في مبنى جيرانه لا يتبادلون التحية أبدًا. | We live in a building whose residents never greet each other.
+> Es una plaza cuyo suelo está cubierto de azulejos. | إنها ساحة أرضيتها مغطاة بالبلاط المزخرف. | It's a square whose ground is covered in tiles.
+? Es un edificio ___ fachada es azul. | cuya / cuyo / cuyas | fachada مؤنث مفرد: cuya. | fachada is feminine singular: cuya.
+? Tengo un vecino ___ hijos tocan el piano. | cuyos / cuyo / cuyas | hijos مذكر جمع: cuyos. | hijos is masculine plural: cuyos.
+? Vivo en una calle ___ nombre nadie recuerda. | cuyo / cuya / cuyos | nombre مذكر مفرد: cuyo. | nombre is masculine singular: cuyo.
+? La empresa, ___ oficinas están en Lima, busca ingenieros. | cuyas / cuyos / cuya | oficinas مؤنث جمع: cuyas. | oficinas is feminine plural: cuyas.
+? Es un médico ___ pacientes lo adoran. | cuyos / cuyo / cuya | pacientes جمع مذكر: cuyos. | pacientes is masculine plural: cuyos.
+? Vi una casa ___ jardín llegaba hasta el río. | cuyo / cuya / cuyas | jardín مذكر مفرد: cuyo. | jardín is masculine singular: cuyo.
+
+@lesson G2 | Busco un piso que tenga… | أبحث عن شقة يكون فيها... | I'm looking for a flat that has…
+intro | هل الشيء موجود ونعرفه، أم نبحث عنه ولا نعرف إن كان موجودًا؟ الفعل بعد que يخبرنا بذلك. | Does the thing exist and do we know it, or are we only looking for it? The verb after que tells us.
+sum | معروف: Tengo un piso que da al mar. مطلوب: Busco un piso que dé al mar. غير موجود: No hay nadie que lo sepa. | Known: Tengo un piso que da al mar. Wanted: Busco un piso que dé al mar. None: No hay nadie que lo sepa.
+# Tengo o busco | عندي أم أبحث عن | I have or I'm looking for
+rule | شيء نعرفه: indicativo: Vivo en un piso que tiene terraza. | A thing we know: indicative: Vivo en un piso que tiene terraza.
+rule | شيء نبحث عنه أو نريده: subjuntivo: Busco un piso que tenga terraza. | A thing we want or are looking for: subjunctive: Busco un piso que tenga terraza.
+- Tengo una casera que es amable. | عندي مالكة بيت لطيفة. | I have a landlady who's kind.
+- Quiero un sitio que sea tranquilo. | أريد مكانًا يكون هادئًا. | I want a place that's quiet.
+- Busco a alguien que me ayude. | أبحث عن أحد يساعدني. | I'm looking for someone to help me.
+- Necesito una mesa que quepa aquí. | أحتاج إلى طاولة يتسع لها المكان هنا. | I need a table that fits here.
+> Buscamos un piso que esté cerca del metro y no tenga humedad. | نبحث عن شقة قريبة من المترو وبلا رطوبة. | We're looking for a flat that's near the metro and has no damp.
+> Encontré un piso que está al lado del metro. | وجدت شقة بجانب المترو. | I found a flat that's next to the metro.
+? Busco un piso que ___ dos baños. ¿Conoce alguno? | tenga / tiene / tener | نبحث ولا نعرف: subjuntivo. | Looking, not known yet: subjunctive.
+? Vivo en un piso que ___ dos baños. | tiene / tenga / tener | شقة معروفة: indicativo. | A flat we know: indicative.
+? Queremos una casa que ___ cerca de la escuela. | esté / está / estar | نريدها ولم نجدها بعد: subjuntivo. | Wanted, not found yet: subjunctive.
+? Necesito un fontanero que ___ venir hoy mismo. | pueda / puede / poder | أي سبّاك، غير معروف: subjuntivo. | Any plumber, not a known one: subjunctive.
+? Tengo un vecino que ___ la batería por la noche. | toca / toque / tocar | جار نعرفه: indicativo. | A neighbour we know: indicative.
+? Quiero una mesa que no ___ mucho sitio. ¿Tienen alguna? | ocupe / ocupa / ocupar | نريدها ولم نجدها: subjuntivo. | Wanted, not found yet: subjunctive.
+# No hay nadie que… | لا أحد... | There's nobody who…
+rule | بعد النفي subjuntivo: No hay nadie que lo sepa. No conozco nada que sea mejor. | After a negative, the subjunctive: No hay nadie que lo sepa. No conozco nada que sea mejor.
+rule | وفي السؤال: ¿Hay alguien que hable árabe? | And in a question: ¿Hay alguien que hable árabe?
+rule | «ما تشاء»: Haz lo que quieras. Ve adonde quieras. | “Whatever you like”: Haz lo que quieras. Ve adonde quieras.
+- No hay nada que me guste. | لا شيء يعجبني. | There's nothing I like.
+- No conozco a nadie que viva allí. | لا أعرف أحدًا يسكن هناك. | I don't know anyone who lives there.
+- ¿Hay alguien que lo sepa? | هل من أحد يعرف ذلك؟ | Is there anyone who knows?
+- Haz lo que quieras. | افعل ما تشاء. | Do whatever you want.
+> En este edificio no hay nadie que tenga un taladro. | لا أحد في هذا المبنى عنده مثقاب. | There's nobody in this building who has a drill.
+> ¿Conoces a alguien que alquile una habitación barata? | هل تعرف أحدًا يؤجر غرفة رخيصة؟ | Do you know anyone who rents out a cheap room?
+? No hay nadie que ___ arreglar esta persiana. | sepa / sabe / saber | بعد النفي: subjuntivo. | After a negative: subjunctive.
+? Perdone, ¿hay alguien aquí que ___ árabe? | hable / hablar / hables | alguien مفرد غائب: hable. | alguien is third person singular: hable.
+? No conozco a nadie que ___ en esa calle. | viva / vive / vivir | بعد النفي: subjuntivo. | After a negative: subjunctive.
+? He mirado diez pisos y no hay ninguno que me ___. | guste / gusta / gustar | لا شقة تعجبني: subjuntivo. | None that I like: subjunctive.
+? Haz lo que ___, a mí me da igual. | quieras / quiera / querer | العبارة مع tú: lo que quieras. | The phrase with tú: lo que quieras.
+? Hay muchos vecinos que ___ del ruido cada noche. | se quejan / se quejen / quejarse | جيران موجودون فعلًا: indicativo. | These neighbours do exist: indicative.
+
+@lesson R1 | La cinta de Valencia (7): La casa azul | شريط فالنسيا (7): البيت الأزرق | The Valencia tape (7): The blue house
+intro | في الحلقة الماضية اتصل رجل مسنّ بالراديو: هو لا يعرف المغنية، لكنه يعرف الأجراس. | Last time an old man rang the radio: he doesn't know the singer, but he knows the bells.
+sum | الأجراس من ساعة البيت الأزرق في حي الكابانيال، لكن المبنى سيُهدم بعد عشرة أيام فقط. | The bells belong to the clock of the blue house in El Cabanyal, but the building will be pulled down in just ten days.
+# Los azulejos azules | البلاط الأزرق | The blue tiles
+rule | اقرأ وابحث عن cuyo وعن en el que. | Read and look for cuyo and en el que.
+- la fachada | الواجهة | façade
+- cubierto de | مغطى بـ | covered in
+- el cartel | اللافتة | sign
+- la demolición | الهدم | demolition
+> Don Vicente había vivido siempre en El Cabanyal, un barrio de Valencia junto al mar. | عاش دون بيثنته دائمًا في الكابانيال، وهو حي في فالنسيا بجانب البحر. | Don Vicente had always lived in El Cabanyal, a district of Valencia by the sea.
+> Cerró los ojos y escuchó: «Tres largas y una corta… ¡Es el reloj de la casa azul!». | أغمض عينيه واستمع: «ثلاث طويلة وواحدة قصيرة... إنها ساعة البيت الأزرق!» | He shut his eyes: “Three long, one short… It's the blue house clock!”
+> «¿Y el tranvía?» «No es un tranvía: es el trenet, el tren pequeño que iba al puerto». | «والترام؟» «ليس ترامًا، إنه القطار الصغير الذي كان يذهب إلى الميناء». | “And the tram?” “No, that's the trenet, the little train to the port.”
+> Los llevó a un edificio cuya fachada estaba cubierta de azulejos azules. | أخذهما إلى مبنى واجهته مغطاة ببلاط أزرق. | He took them to a building whose façade was covered in blue tiles.
+> «Esa es la ventana en la que cantaba una chica», dijo. «Nunca supe su nombre». | قال: «تلك هي النافذة التي كانت تغني عندها فتاة. لم أعرف اسمها قط». | “That's the window where a girl used to sing,” he said. “I never knew her name.”
+> En la puerta había un cartel: «Peligro. Demolición». Faltaban diez días. | على الباب كانت لافتة: «خطر. هدم». بقيت عشرة أيام. | On the door there was a sign: “Danger. Demolition.” There were ten days left.
+? Don Vicente vive en un barrio que está ___. | junto al mar / en la montaña / en Madrid | un barrio de Valencia junto al mar. | un barrio de Valencia junto al mar.
+? Las campanas son de ___. | un reloj / una escuela / un barco | «¡Es el reloj de la casa azul!» | «¡Es el reloj de la casa azul!»
+? El ruido de metal era de un ___. | tren pequeño / tranvía / camión | «…es el trenet, el tren pequeño…» | «…es el trenet, el tren pequeño…»
+? La fachada del edificio está cubierta de ___. | azulejos / plantas / carteles | cubierta de azulejos azules. | cubierta de azulejos azules.
+? Don Vicente ___ el nombre de la chica. | no sabe / recuerda / escribe | «Nunca supe su nombre». | «Nunca supe su nombre».
+? Dentro de diez días van a ___ el edificio. | derribar / vender / pintar | «Demolición»: يُهدم المبنى. | «Demolición»: the building will be pulled down.
+# Describir un edificio | نصف مبنى | Describing a building
+rule | estar cubierto de، estar lleno de، estar hecho de: La pared está cubierta de fotos. | estar cubierto de, estar lleno de, estar hecho de: La pared está cubierta de fotos.
+rule | faltar للوقت الباقي: Falta una hora. Faltan diez días. | faltar for the time left: Falta una hora. Faltan diez días.
+- derribar | يهدم | to pull down
+- junto al mar | بجانب البحر | by the sea
+- hecho de madera | مصنوع من الخشب | made of wood
+- Faltan diez días. | بقيت عشرة أيام. | There are ten days left.
+> Es un edificio de tres plantas, hecho de piedra y ladrillo. | إنه مبنى من ثلاثة طوابق، مصنوع من الحجر والطوب. | It's a three-storey building made of stone and brick.
+> Falta una semana para la mudanza y todo está lleno de cajas. | بقي أسبوع على الانتقال وكل شيء مليء بالصناديق. | It's a week until the move and everything is full of boxes.
+? ___ dos meses para el verano. | Faltan / Falta / Faltamos | dos meses جمع: faltan. | dos meses is plural: faltan.
+? La mesa estaba cubierta ___ polvo. | de / a / en | cubierto de. | cubierto de.
+? Las paredes están ___ de ladrillo. | hechas / hechos / hacer | paredes مؤنث جمع: hechas. | paredes is feminine plural: hechas.
+? El trastero está ___ de cosas viejas. | lleno / llena / llenar | trastero مذكر: lleno. | trastero is masculine: lleno.
+? Van a ___ el cine viejo para construir un parque. | derribar / decorar / difundir | نهدم ثم نبني: derribar. | First knock down, then build: derribar.
+
+@lesson Q1 | Repaso: unidad 39 | مراجعة الوحدة 39 | Review: unit 39
+intro | مراجعة كلمات المدينة والبيت، والأسماء الموصولة بعد حرف الجر، وBusco algo que + subjuntivo. | Review of city and housing words, relatives after prepositions, and Busco algo que + subjunctive.
+sum | راجعنا الوحدة 39. التالي: الأجهزة والتقنية، وPara que وCuando مع subjuntivo. | Unit 39 reviewed. Next: devices and technology, and Para que and Cuando with the subjunctive.
+words
+# Buscar casa | نبحث عن بيت | Looking for a home
+rule | حرف جر + el que، la que: la calle en la que vivo. الملكية: una casa cuyo jardín… | Preposition + el que, la que: la calle en la que vivo. Possession: una casa cuyo jardín…
+rule | أبحث: que tenga. وجدت: que tiene. لا يوجد: no hay nada que me guste. | Looking: que tenga. Found: que tiene. None: no hay nada que me guste.
+- el barrio en el que vivo | الحي الذي أسكن فيه | the area I live in
+- un piso que dé al mar | شقة تطل على البحر (نبحث عنها) | a flat facing the sea (wanted)
+- No hay ninguno que sirva. | لا يوجد أي واحد يصلح. | There isn't one that will do.
+- Hay que reformarlo todo. | يجب تجديد كل شيء. | Everything needs renovating.
+> El edificio en el que vivimos tiene cien años y muchas goteras. | المبنى الذي نسكنه عمره مئة سنة وفيه تسرّبات كثيرة. | The building we live in is a hundred years old and has many leaks.
+> Busco un barrio que sea tranquilo y no esté lejos del centro. | أبحث عن حي هادئ وغير بعيد عن المركز. | I'm looking for an area that's quiet and not far from the centre.
+? Busco una habitación que no ___ humedad. | tenga / tiene / tener | نبحث ولا نعرف: subjuntivo. | Looking, not known yet: subjunctive.
+? La oficina en ___ trabajo está en el centro. | la que / el que / quien | oficina مؤنث: la que. | oficina is feminine: la que.
+? Conozco un café ___ dueña es de Damasco. | cuya / cuyo / cuyas | dueña مؤنث مفرد: cuya. | dueña is feminine singular: cuya.
+? No salgas ahora: es hora ___ y hay atascos. | punta / punto / pronta | العبارة: hora punta. | The phrase: hora punta.
+? Cae agua del techo: tenemos una ___. | gotera / farola / acera | ماء من السقف: gotera. | Water from the ceiling: gotera.
+? No conozco a nadie que ___ aquí. | aparque / aparca / aparcar | بعد النفي: subjuntivo. | After a negative: subjunctive.
+? Perdone que le ___, pero la música está muy alta. | moleste / molesta / molestar | perdone que + subjuntivo. | perdone que + subjunctive.
+? Esta es la amiga ___ quien te hablé. | de / en / a | hablar de alguien: de quien te hablé. | hablar de alguien: de quien te hablé.

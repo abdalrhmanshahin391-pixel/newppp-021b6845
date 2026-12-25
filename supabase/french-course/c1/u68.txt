@@ -1,0 +1,203 @@
+@unit 68 | الإعلام والسلطة | Media and power
+
+@words W1 | الرأي العام | Public opinion
+l'opinion publique | الرأي العام | public opinion | L'opinion publique a changé de camp. | غيّر الرأي العام موقفه. | Public opinion has switched sides. | 📢
+un éditorial | افتتاحية | editorial | Le journal publie un éditorial cinglant. | تنشر الجريدة افتتاحية لاذعة. | The paper runs a scathing editorial. | 📰
+la ligne éditoriale | الخط التحريري | editorial line | La ligne éditoriale n'a pas bougé. | لم يتغير الخط التحريري. | The editorial line hasn't moved. | 📏
+un lanceur d'alerte | كاشف فساد | whistleblower | Un lanceur d'alerte a transmis les preuves. | سلّم كاشف فساد الأدلة. | A whistleblower handed over the evidence. | 🔔
+un scoop | سبق صحفي | scoop | Elle tient un scoop. | عندها سبق صحفي. | She's got a scoop. | 🥇
+le sensationnalisme | الإثارة الإعلامية | sensationalism | Le sensationnalisme fait vendre. | الإثارة تبيع. | Sensationalism sells. | 💥
+attiser | يؤجج | to stir up | Certains titres veulent attiser la haine. | تريد بعض العناوين تأجيج الكراهية. | Some headlines aim to stir up hatred. | 🔥
+museler | يكمّم | to muzzle | Le régime a voulu museler la presse. | أراد النظام تكميم الصحافة. | The regime wanted to muzzle the press. | 🤐
+occulter | يحجب، يخفي | to obscure, to conceal | Ce débat vient occulter le vrai problème. | يحجب هذا النقاش المشكلة الحقيقية. | This debate obscures the real problem. | 🌑
+étouffer une affaire | يطمس قضية | to hush up a scandal | On a essayé d'étouffer une affaire gênante. | حاولوا طمس قضية محرجة. | They tried to hush up an awkward scandal. | 🤫
+partial | متحيز | biased | Le reportage est partial. | التقرير متحيز. | The report is biased. | ⚖️
+complaisant | مجامل، متساهل | indulgent, too kind | C'était un entretien complaisant. | كانت مقابلة مجاملة. | It was a soft interview. | 🍬
+* Les réseaux {attisent} la colère. | تؤجج الشبكات الغضب. | Social networks stir up anger.
+* L'arbitre est {partial}, tout le monde l'a vu. | الحكم متحيز والجميع رأى ذلك. | The referee is biased, everyone saw it.
+* On a {muselé} les opposants. | كُمّمت أفواه المعارضين. | The opponents were muzzled.
+* L'{éditorial} d'hier a fait du bruit. | أحدثت افتتاحية أمس ضجة. | Yesterday's editorial caused a stir.
+* Le rapport {occulte} plusieurs faits. | يحجب التقرير عدة وقائع. | The report leaves out several facts.
+* Ce {scoop} s'est révélé faux. | تبيّن أن هذا السبق كاذب. | The scoop turned out to be false.
+
+@lesson S1 | Mener une interview serrée | إجراء مقابلة صعبة | Conducting a tough interview
+intro | نطرح السؤال، نعيد طرحه حين يتهرب الضيف، ونبقى مهذبين حتى النهاية. | Asking the question, asking again when the guest dodges, and staying courteous throughout.
+sum | Vous n'avez pas répondu à ma question. / Permettez-moi d'insister. / Qu'est-ce à dire ? | Vous n'avez pas répondu à ma question. / Permettez-moi d'insister. / Qu'est-ce à dire ?
+# Relancer | نعيد السؤال | Following up
+rule | Permettez-moi d'insister. Je vous repose la question. Oui ou non ? | Permettez-moi d'insister. Je vous repose la question. Oui ou non ?
+rule | نواجهه بكلامه: Vous disiez pourtant en mai que… Comment expliquez-vous que + subjonctif ? | Confronting: Vous disiez pourtant en mai que… Comment expliquez-vous que + subjonctif ?
+- noyer le poisson | يشتت الموضوع | to cloud the issue
+- botter en touche | يتهرب من الجواب | to duck the question
+- une langue de bois | لغة خشبية | political waffle
+- revenir à la charge | يعاود الهجوم | to try again
+- couper l'herbe sous le pied | يسحب البساط من تحت | to pull the rug from under
+> Vous noyez le poisson : ma question était simple. | أنت تشتت الموضوع: سؤالي كان بسيطًا. | You're clouding the issue: my question was simple.
+> Comment expliquez-vous que personne n'ait été prévenu ? | كيف تفسرون أن أحدًا لم يُبلَّغ؟ | How do you explain that nobody was warned?
+? Il parle sans rien dire : c'est de la langue de ___. | bois / fer / pierre | العبارة: la langue de bois. | The phrase: la langue de bois.
+? Le ministre a ___ en touche. | botté / boité / porté | العبارة: botter en touche. | The phrase: botter en touche.
+? Comment expliquez-vous que rien n'___ été fait ? | ait / aie / aura | expliquer que + subjonctif. | expliquer que + subjonctif.
+? Il cherche à noyer le ___. | poisson / sujet / bateau | العبارة: noyer le poisson. | The phrase: noyer le poisson.
+? Permettez-moi d'___. | insister / insiste / insisté | permettre de + مصدر. | permettre de + infinitive.
+? La journaliste est revenue à la ___. | charge / charte / chance | العبارة: revenir à la charge. | The phrase: revenir à la charge.
+# Recadrer avec tact | نضبط الحوار بلباقة | Steering with tact
+rule | نحدد: Restons-en aux faits. Tenons-nous-en à la question. | Focusing: Restons-en aux faits. Tenons-nous-en à la question.
+rule | نطلب المعنى: Qu'entendez-vous exactement par là ? Autrement dit، vous refusez ? | Pinning down: Qu'entendez-vous exactement par là ? Autrement dit, vous refusez ?
+- s'en tenir à | يكتفي بـ | to stick to
+- tourner autour du pot | يلف ويدور | to beat about the bush
+- jouer cartes sur table | يلعب بأوراق مكشوفة | to put one's cards on the table
+- prendre au mot | يأخذه بكلامه | to take at one's word
+> Tenons-nous-en aux faits, si vous le voulez bien. | لنكتفِ بالوقائع إن سمحتم. | Let's stick to the facts, if you don't mind.
+> Cessez de tourner autour du pot. | كفّ عن اللف والدوران. | Stop beating about the bush.
+? Je m'en ___ à ce que j'ai vu. | tiens / tient / tenir | مع je: je m'en tiens à. | With je: je m'en tiens à.
+? Jouons ___ sur table : combien voulez-vous ? | cartes / jeux / mains | العبارة: jouer cartes sur table. | The phrase: jouer cartes sur table.
+? Tu tournes autour du ___ ! | pot / pont / point | العبارة: tourner autour du pot. | The phrase: tourner autour du pot.
+? Il avait promis de rester : je l'ai pris au ___. | mot / verbe / pied | العبارة: prendre au mot. | The phrase: prendre au mot.
+? Tenons-nous-___ à l'essentiel. | en / y / le | العبارة: s'en tenir à. | The phrase: s'en tenir à.
+? Autrement ___, vous démissionnez ? | dit / dire / dite | العبارة: autrement dit. | The phrase: autrement dit.
+
+@words W2 | لغة الخبر | The language of news
+une dépêche | برقية إخبارية | news agency dispatch | Une dépêche est tombée à midi. | وصلت برقية إخبارية ظهرًا. | A dispatch came in at noon. | 📠
+un démenti | نفي رسمي | denial | Le palais a publié un démenti. | نشر القصر نفيًا. | The palace issued a denial. | 🚫
+le off | الكلام غير المخصص للنشر | off-the-record talk | Les journalistes respectent le off. | يحترم الصحفيون الكلام غير المخصص للنشر. | Journalists respect what is off the record. | 🎙️
+un pamphlet | منشور هجائي | satirical attack, pamphlet | Voltaire a écrit plus d'un pamphlet. | كتب فولتير أكثر من منشور هجائي. | Voltaire wrote more than one pamphlet. | 🗡️
+une tribune | مقال رأي | opinion column | Elle signe une tribune dans la presse. | توقّع مقال رأي في الصحافة. | She has an opinion column in the press. | 🖋️
+la connivence | التواطؤ الخفي | collusion | Le public devine la connivence. | يخمّن الجمهور التواطؤ. | The public can sense the collusion. | 🤝
+relater | يروي (وقائع) | to report, to relate | Il se contente de relater les faits. | يكتفي برواية الوقائع. | He merely relates the facts. | 📖
+divulguer | يفشي | to disclose | Il est interdit de divulguer ce nom. | يُمنع إفشاء هذا الاسم. | It's forbidden to disclose this name. | 🔓
+discréditer | يشوّه سمعة | to discredit | On cherche à discréditer le témoin. | يحاولون تشويه سمعة الشاهد. | They're trying to discredit the witness. | 📉
+colporter | ينشر (إشاعات) | to spread (rumours) | Il adore colporter des ragots. | يحب نشر النميمة. | He loves spreading gossip. | 🐦
+édulcoré | مخفَّف، ملطَّف | watered down | C'est un récit édulcoré. | هذه رواية ملطَّفة. | It's a watered-down account. | 🍭
+virulent | عنيف (نقد) | virulent, scathing | Il a répondu par un texte virulent. | رد بنص عنيف. | He replied with a virulent text. | 🌶️
+* Le contrat a été {divulgué} par erreur. | أُفشي العقد بالخطأ. | The contract was disclosed by mistake.
+* La presse {relate} l'événement en deux lignes. | تروي الصحافة الحدث في سطرين. | The press reports the event in two lines.
+* Le {démenti} n'a convaincu personne. | لم يقنع النفي أحدًا. | The denial convinced nobody.
+* On {colporte} les pires choses sur lui. | يُنشر عنه أسوأ الكلام. | The worst things are being spread about him.
+* Sa {tribune} a relancé le débat. | أعاد مقالها فتح النقاش. | Her column reopened the debate.
+* Des critiques {virulentes} ont suivi. | تبعت ذلك انتقادات عنيفة. | Scathing criticism followed.
+
+@lesson G1 | Le subjonctif littéraire | subjonctif الأدبي | The literary subjonctif
+intro | في الكتب ستجد fût وeût وvînt. لا تكتبها، لكن اعرفها. | In books you'll meet fût, eût, vînt. No need to write them, but do recognise them.
+sum | qu'il fût = qu'il soit. qu'il eût fait = qu'il ait fait، أو aurait fait. | qu'il fût = qu'il soit. qu'il eût fait = qu'il ait fait, or aurait fait.
+# Reconnaître l'imparfait du subjonctif | نتعرف على subjonctif الماضي الناقص | Spotting the imperfect subjonctif
+rule | مع il: حرف ^ ثم t: qu'il fût، qu'il eût، qu'il parlât، qu'il vînt، qu'il fît. | With il: a circumflex and t: qu'il fût, qu'il eût, qu'il parlât, qu'il vînt, qu'il fît.
+rule | المعنى = subjonctif présent في جملة ماضية: Il voulait qu'elle vînt = qu'elle vienne. | It means the present subjonctif in a past sentence: Il voulait qu'elle vînt = qu'elle vienne.
+rule | الفرق: il fut (حدث) وqu'il fût (بعد que). | Compare il fut (an event) and qu'il fût (after que).
+- qu'il fût | أن يكون (أدبي) | that he be
+- qu'elle eût | أن يكون لديها (أدبي) | that she have
+- qu'il parlât | أن يتكلم (أدبي) | that he speak
+- fût-ce | ولو كان | even if only
+> Il fallait que quelqu'un parlât. | كان لا بد أن يتكلم أحد. | Someone had to speak.
+> Elle attendit qu'il fût parti pour pleurer. | انتظرت حتى رحل لتبكي. | She waited until he had gone before she cried.
+? « Je craignais qu'il ne vînt » = qu'il ne ___. | vienne / vint / viendra | في الكلام العادي: vienne. | In everyday French: vienne.
+? « qu'il fût » vient du verbe ___. | être / faire / fuir | être: qu'il fût. | être: qu'il fût.
+? « qu'il fît » vient du verbe ___. | faire / être / finir | faire: qu'il fît. | faire: qu'il fît.
+? « Bien qu'il eût froid » = bien qu'il ___ froid. | ait / est / aura | eût = ait. | eût = ait.
+? On rencontre « qu'il parlât » surtout ___. | dans les livres / au téléphone / à la radio | صيغة أدبية. | A literary form.
+? Avec un accent, « fût » vient après ___. | que / puis / hier | subjonctif بعد que. | The subjonctif comes after que.
+# eût fait, fût venu | لو كان قد فعل | would have done
+rule | eût / fût + participe = conditionnel passé أدبي: Il eût préféré = il aurait préféré. | eût / fût + participle = a literary past conditional: Il eût préféré = il aurait préféré.
+rule | عبارات باقية: n'eût été، fût-il، ne fût-ce que، plût au ciel. | Surviving phrases: n'eût été, fût-il, ne fût-ce que, plût au ciel.
+- il eût fallu | كان يجب | it would have been necessary
+- n'eût été la pluie | لولا المطر | had it not been for the rain
+- ne fût-ce qu'une heure | ولو ساعة واحدة | if only for an hour
+- on eût dit | كأنما | one would have said
+> On eût dit que la ville retenait son souffle. | كأن المدينة كانت تحبس أنفاسها. | It was as though the city was holding its breath.
+> N'eût été ton appel, je dormirais encore. | لولا اتصالك لكنت ما زلت نائمًا. | Had it not been for your call, I'd still be asleep.
+? « Il eût préféré partir » = il ___ préféré partir. | aurait / avait / aura | eût préféré = aurait préféré. | eût préféré = aurait préféré.
+? N'eût ___ la neige, nous serions arrivés. | été / étée / était | العبارة: n'eût été. | The phrase: n'eût été.
+? « On eût dit un rêve » = ___ un rêve. | on aurait dit / on a dit / on dira | eût dit = aurait dit. | eût dit = aurait dit.
+? Reste, ne ___-ce qu'une minute ! | fût / fut / fus | العبارة: ne fût-ce que. | The phrase: ne fût-ce que.
+? « Il eût fallu » = il ___. | aurait fallu / a fallu / faudra | conditionnel passé. | The past conditional.
+? « Fût-il roi, il attendrait » = même s'il ___ roi. | était / serait / soit | fût-il = même s'il était. | fût-il = même s'il était.
+
+@lesson G2 | L'implicite | المضمر | What goes unsaid
+intro | «حتى هو نجح» تقول شيئًا لا يُكتب. نتعلم أن نسمعه. | “Even he passed” says something that isn't written. Learning to hear it.
+sum | présupposé: Il a arrêté de mentir ← كان يكذب. sous-entendu: Il fait chaud ici… ← افتح النافذة. | présupposé: Il a arrêté de mentir → he used to lie. sous-entendu: Il fait chaud ici… → open the window.
+# Le présupposé | المسلَّم به ضمنًا | What is taken for granted
+rule | كلمات تخبئ معلومة: encore، déjà، même، arrêter de، continuer à، re-. | Words that hide information: encore, déjà, même, arrêter de, continuer à, re-.
+rule | Même Paul a compris = ولم نكن نتوقع ذلك من بول. | Même Paul a compris = we didn't expect it of Paul.
+- même lui | حتى هو | even he
+- encore lui ! | هو من جديد! | him again!
+- enfin honnête | صادق أخيرًا | honest at last
+- à son tour | بدوره | in turn
+> « Il est enfin à l'heure » : d'habitude, il ne l'est pas. | «وصل أخيرًا في موعده»: عادة لا يفعل. | “He's on time at last”: he usually isn't.
+> Pourquoi as-tu recommencé à fumer ? | لماذا عدت إلى التدخين؟ | Why have you started smoking again?
+? « Il a cessé de boire » : avant, il ___. | buvait / ne buvait pas / dormait | cesser de = كان يفعل. | cesser de = he used to.
+? « ___ les enfants ont compris » : c'était très facile. | Même / Sauf / Malgré | حتى: même. | Even: même.
+? « Lina est encore absente » : ce n'est pas ___. | la première fois / grave / vrai | encore = تكرر. | encore = it has happened before.
+? « Le nouveau directeur, lui, écoute » : l'ancien ___. | n'écoutait pas / écoutait aussi / était sourd | مقارنة ضمنية. | A hidden comparison.
+? « Tu as déjà fini ? » : c'est ___. | rapide / lent / faux | déjà = أبكر من المتوقع. | déjà = sooner than expected.
+? « Elle a reconquis son titre » : elle l'avait ___. | perdu / vendu / refusé | re- = كان لها ثم ضاع. | re- = she had it, then lost it.
+# Le sous-entendu | المقصود غير المقول | The hint
+rule | الجملة تقول شيئًا والموقف يقول آخر: Il est tard… = حان وقت الذهاب. | The sentence says one thing, the situation another: Il est tard… = time to go.
+rule | نستطيع إنكار التلميح: Je n'ai rien dit de tel ! | A hint can be denied: Je n'ai rien dit de tel !
+- faire allusion à | يلمّح إلى | to allude to
+- lire entre les lignes | يقرأ بين السطور | to read between the lines
+- à bon entendeur, salut ! | واللبيب بالإشارة يفهم | a word to the wise
+- Je n'ai rien dit de tel. | لم أقل شيئًا كهذا. | I said no such thing.
+> « Il reste du gâteau ? » – Traduction : j'en veux encore. | «هل بقي كعك؟» الترجمة: أريد المزيد. | “Is there any cake left?” Translation: I want more.
+> Elle a fait allusion à ton retard, sans te nommer. | لمّحت إلى تأخرك من دون أن تسميك. | She alluded to your lateness without naming you.
+? « Il fait froid, non ? » (fenêtre ouverte) = ___. | Ferme la fenêtre. / Sors ! / J'adore l'hiver. | طلب غير مباشر. | An indirect request.
+? « Tu as vu l'heure ? » (à minuit) = ___. | Il est tard. / Quelle heure est-il ? / Achète une montre. | لوم أو تلميح إلى الذهاب. | A reproach or a hint.
+? Il a fait allusion ___ mon passé. | à / de / sur | faire allusion à. | faire allusion à.
+? « Certains ici n'ont pas payé » : l'orateur ___. | accuse sans nommer / paie pour tous / plaisante | تلميح. | A hint.
+? Je n'ai ___ dit de tel ! | rien / pas / point | العبارة: rien de tel. | The phrase: rien de tel.
+? À bon ___, salut ! | entendeur / auditeur / écouteur | العبارة ثابتة. | A fixed phrase.
+
+@lesson R1 | Le journal du silence | جريدة الصمت | The newspaper of silence
+intro | حكاية رمزية عن بلد متخيَّل حيث الجرائد فارغة. ماذا تقول عن عالمنا؟ | A fable about an invented country where the papers are blank. What does it say about ours?
+sum | قرأنا حكاية رمزية، وفسرنا رموزها من دون أن يشرحها الكاتب. | We read a fable and worked out its symbols without the writer explaining them.
+# Un conte politique | حكاية سياسية | A political fable
+rule | الحكاية تقول الحقيقة بالكذب. اسأل: من الملك؟ وما الصفحة البيضاء؟ | A fable tells the truth by lying. Ask who the king is and what the blank page stands for.
+- un kiosque | كشك جرائد | a news-stand
+- feuilleter | يتصفح | to leaf through
+- interdire | يمنع | to forbid
+- un encrier | محبرة | an inkwell
+> Dans ce pays, le roi avait interdit les mauvaises nouvelles. | في ذلك البلد كان الملك قد منع الأخبار السيئة. | In that country, the king had banned bad news.
+> Comme il n'y en avait pas de bonnes, les journaux parurent blancs. | وبما أنه لم تكن هناك أخبار جيدة صدرت الجرائد بيضاء. | As there was no good news, the papers came out blank.
+> On les acheta pourtant. Jamais on ne les avait lus avec autant d'attention. | ومع ذلك اشتراها الناس. ولم يقرؤوها قط بهذا القدر من الانتباه. | People bought them all the same. Never had they been read so closely.
+> Au café, des hommes feuilletaient le vide en hochant la tête. | في المقهى كان رجال يتصفحون الفراغ وهم يهزون رؤوسهم. | In the café, men leafed through the emptiness, nodding.
+> « Page quatre, c'est accablant », murmurait l'un. « Et la page six ! » disait l'autre. | يهمس أحدهم: «الصفحة الرابعة مفجعة». ويقول الآخر: «والسادسة!» | “Page four is damning,” one murmured. “And page six!” said the other.
+> Le roi, inquiet, exigea qu'on imprimât de nouveau tout, même le pire. | قلق الملك وطلب أن يُطبع كل شيء من جديد، حتى الأسوأ. | The king, worried, demanded that everything be printed again, even the worst.
+> Trop tard : le peuple avait appris à lire. | فات الأوان: كان الشعب قد تعلّم القراءة. | Too late: the people had learned to read.
+? Les journaux étaient blancs parce qu'il n'y avait pas de ___. | bonnes nouvelles / papier / lecteurs | Comme il n'y en avait pas de bonnes. | Comme il n'y en avait pas de bonnes.
+? Les gens ont ___ les journaux blancs. | lu attentivement / brûlé / ignoré | avec autant d'attention. | avec autant d'attention.
+? Au café, les hommes ___. | se comprenaient / s'ennuyaient / se battaient | يقرؤون المضمر معًا. | They read the unsaid together.
+? Le roi a changé d'avis par ___. | peur / bonté / ennui | Le roi, inquiet… | Le roi, inquiet…
+? « Le peuple avait appris à lire » signifie qu'il savait ___. | lire entre les lignes / l'alphabet / écrire | قراءة ما لا يُكتب. | Reading what isn't written.
+? La page blanche symbolise ___. | la censure / la neige / la paresse | منع الأخبار. | News being banned.
+# Le style du conte | أسلوب الحكاية | The style of a fable
+rule | Jamais في البداية + قلب أو لا: Jamais on ne les avait lus = لم يحدث ذلك قط. | Jamais up front adds force: Jamais on ne les avait lus = never before had they.
+rule | qu'on imprimât = qu'on imprime (صيغة أدبية). | qu'on imprimât = qu'on imprime (a literary form).
+- la morale | العبرة | the moral
+- hocher la tête | يهز رأسه | to nod
+- accablant | مفجع، دامغ | damning
+- pris de court | فوجئ | caught off guard
+> Jamais je n'avais ri autant. | لم أضحك قط بهذا القدر. | Never had I laughed so much.
+> Le roi fut pris de court par le silence. | فاجأ الصمت الملك. | The king was caught off guard by the silence.
+? ___ on n'avait vu une telle foule. | Jamais / Aucun / Rien | العبارة: jamais … ne. | The pattern: jamais … ne.
+? « Il exigea qu'on ouvrît » = qu'on ___. | ouvre / ouvrit / ouvrira | صيغة أدبية = ouvre. | A literary form = ouvre.
+? Il hoche la ___ pour dire oui. | tête / main / jambe | العبارة: hocher la tête. | The phrase: hocher la tête.
+? Les preuves étaient ___ : il a avoué. | accablantes / accablants / accablées | preuves مؤنث جمع. | preuves is feminine plural.
+? Sa question m'a pris de ___. | court / long / vite | العبارة: prendre de court. | The phrase: prendre de court.
+
+@lesson Q1 | Révision : unité 68 | مراجعة الوحدة 68 | Review: unit 68
+intro | مراجعة الإعلام وsubjonctif الأدبي والمضمر. | Review of the media, the literary subjonctif and the unsaid.
+sum | راجعنا الوحدة 68. التالي: الطب والجسد، والكلمات العلمية. | Unit 68 reviewed. Next: medicine and the body, and scientific words.
+words
+# Décoder | نفك الشيفرة | Decoding
+rule | fût = soit، eût = ait أو aurait. même، encore، déjà تخبئ معلومة. | fût = soit, eût = ait or aurait. même, encore, déjà hide information.
+- un secret de polichinelle | سر مكشوف | an open secret
+- jeter de l'huile sur le feu | يصب الزيت على النار | to add fuel to the fire
+- faire couler beaucoup d'encre | يثير جدلًا كثيرًا | to cause much ink to flow
+- à huis clos | خلف أبواب مغلقة | behind closed doors
+> Le procès s'est tenu à huis clos. | جرت المحاكمة خلف أبواب مغلقة. | The trial was held behind closed doors.
+> Cette photo a fait couler beaucoup d'encre. | أثارت هذه الصورة جدلًا كثيرًا. | That photo has caused much ink to flow.
+? « Il attendait qu'elle vînt » = qu'elle ___. | vienne / vint / viendra | vînt = vienne. | vînt = vienne.
+? Tout le monde le sait, c'est un secret de ___. | polichinelle / pantin / clown | العبارة ثابتة. | A fixed phrase.
+? Il n'a pas répondu, il a tourné autour du ___. | pot / mot / lot | العبارة: tourner autour du pot. | The phrase: tourner autour du pot.
+? N'___ été cette erreur, elle gagnait. | eût / est / ait | العبارة: n'eût été. | The phrase: n'eût été.
+? Ne jette pas d'___ sur le feu ! | huile / eau / encre | العبارة: jeter de l'huile sur le feu. | The phrase: jeter de l'huile sur le feu.
+? L'information a été ___ avant la date prévue. | divulguée / muselée / édulcorée | أُفشيت: divulguer. | Disclosed: divulguer.
+? « Même toi, tu as aimé ? » : je pensais que tu ___. | n'aimerais pas / aimerais / dormais | même = غير متوقع. | même = unexpected.
+? Un arbitre ___ favorise une équipe. | partial / partiel / impartial | متحيز: partial. | Biased: partial.

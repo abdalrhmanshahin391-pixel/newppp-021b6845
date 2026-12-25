@@ -1,0 +1,203 @@
+@unit 42 | القواعد والمجتمع | Rules and society
+
+@words W1 | القانون والممنوع | The law and what's forbidden
+une loi | قانون | law | Le Parlement a voté une loi. | صوّت البرلمان على قانون. | Parliament has passed a law. | ⚖️
+un droit | حق | right | Voter est un droit. | الانتخاب حق. | Voting is a right. | 🗳️
+une amende | غرامة | fine | J'ai eu une amende de trente euros. | أخذت غرامة ثلاثين يورو. | I got a thirty-euro fine. | 🧾
+un panneau | لافتة | sign | Il y a un panneau à l'entrée. | توجد لافتة عند المدخل. | There's a sign at the entrance. | 🪧
+un règlement | نظام داخلي | rules, regulations | L'école a un règlement strict. | للمدرسة نظام صارم. | The school has strict rules. | 📜
+un juge | قاضٍ | judge | Seul un juge peut décider. | القاضي وحده يستطيع أن يقرر. | Only a judge can decide. | 👨‍⚖️
+interdire | يمنع | to forbid | On devrait interdire ce produit. | يجب منع هذا المنتج. | This product should be banned. | 🚫
+autoriser | يسمح | to allow | La mairie va autoriser la fête. | ستسمح البلدية بالحفلة. | The town hall is going to allow the party. | ✅
+obliger | يُجبر | to force, to oblige | Personne ne peut t'obliger à parler. | لا أحد يستطيع أن يجبرك على الكلام. | Nobody can force you to speak. | 👮
+obéir | يطيع | to obey | Le chien refuse d'obéir. | يرفض الكلب أن يطيع. | The dog refuses to obey. | 🐕
+obligatoire | إلزامي | compulsory | Le casque est obligatoire. | الخوذة إلزامية. | Helmets are compulsory. | ⛑️
+illégal | غير قانوني | illegal | C'est un commerce illégal. | هذه تجارة غير قانونية. | It's an illegal trade. | 🚷
+* Il est {interdit} de fumer ici. | التدخين ممنوع هنا. | Smoking is forbidden here.
+* La ceinture est {obligatoire}. | حزام الأمان إلزامي. | Seat belts are compulsory.
+* Vous avez le {droit} de garder le silence. | لكم الحق في الصمت. | You have the right to remain silent.
+* Ses parents l'{obligent} à étudier. | يجبره والداه على الدراسة. | His parents make him study.
+* Il a payé une {amende} pour excès de vitesse. | دفع غرامة بسبب السرعة الزائدة. | He paid a fine for speeding.
+* Les enfants n'{obéissent} pas toujours. | الأولاد لا يطيعون دائمًا. | Children don't always obey.
+
+@lesson S1 | Réclamer et protester | المطالبة والاحتجاج | Complaining and protesting
+intro | نطالب بحقنا بهدوء: نذكر القاعدة، ونشرح الضرر، ونطلب حلًا. | We stand up for our rights calmly: quote the rule, explain the harm, ask for a solution.
+sum | Ce n'est pas normal ! / J'ai le droit de… / Je voudrais parler à un responsable. | Ce n'est pas normal ! / J'ai le droit de… / Je voudrais parler à un responsable.
+# J'ai le droit de… | من حقي أن... | I have the right to…
+rule | الحق: avoir le droit de + مصدر. الاحتجاج: Ce n'est pas normal ! C'est inadmissible ! | A right: avoir le droit de + infinitive. Protest: Ce n'est pas normal ! C'est inadmissible !
+rule | نطلب مسؤولًا: Je voudrais parler à un responsable. | Asking for someone in charge: Je voudrais parler à un responsable.
+- avoir le droit de | من حقه أن | to have the right to
+- Ce n'est pas normal ! | هذا غير مقبول! | That's not right!
+- faire une réclamation | يقدّم شكوى | to make a complaint
+- un responsable | مسؤول | a manager, someone in charge
+- C'est inadmissible ! | هذا مرفوض! | It's unacceptable!
+> Le train a trois heures de retard : j'ai le droit d'être remboursé. | تأخر القطار ثلاث ساعات: من حقي أن أستعيد مالي. | The train is three hours late: I'm entitled to a refund.
+> Je voudrais faire une réclamation, s'il vous plaît. | أودّ أن أقدّم شكوى من فضلكم. | I'd like to make a complaint, please.
+? J'ai le droit ___ changer d'avis. | de / à / pour | avoir le droit de. | avoir le droit de.
+? Ce n'est pas ___ d'attendre deux heures ! | normal / normale / normaux | ce n'est pas + مذكر مفرد. | ce n'est pas + masculine singular.
+? Je voudrais ___ une réclamation. | faire / dire / mettre | العبارة: faire une réclamation. | The phrase: faire une réclamation.
+? Je veux parler ___ un responsable. | à / de / pour | parler à quelqu'un. | parler à quelqu'un.
+? C'est ___ ! Ma chambre est sale et personne ne vient. | inadmissible / obligatoire / solide | احتجاج: inadmissible. | A protest: inadmissible.
+? Vous n'avez pas ___ droit d'entrer ici. | le / de / un | العبارة: avoir le droit. | The phrase: avoir le droit.
+# Trouver un arrangement | نجد حلًا | Finding a compromise
+rule | نقترح حلًا: On pourrait trouver un arrangement. Que proposez-vous ? | Suggesting a solution: On pourrait trouver un arrangement. Que proposez-vous ?
+rule | نقبل بشرط: D'accord، à condition que + subjonctif. | Accepting with a condition: D'accord, à condition que + subjonctif.
+- un arrangement | حل وسط | a compromise
+- à condition que | بشرط أن | on condition that
+- faire un effort | يبذل جهدًا | to make an effort
+- céder | يتنازل | to give in
+> D'accord, à condition que vous répariez la porte avant lundi. | موافق بشرط أن تصلحوا الباب قبل يوم الاثنين. | All right, provided you repair the door by Monday.
+> Chacun doit faire un effort. | على كل واحد أن يبذل جهدًا. | Everyone has to make an effort.
+? D'accord, à condition que tu ___ poli. | sois / es / seras | à condition que + subjonctif. | à condition que + subjonctif.
+? Que ___-vous comme solution ? | proposez / proposer / propose | vous proposez. | vous proposez.
+? On va trouver un ___, ne vous inquiétez pas. | arrangement / règlement / panneau | حل وسط: arrangement. | A compromise: arrangement.
+? Il ne veut pas ___ : il répète la même chose. | céder / durer / courir | يتنازل: céder. | To give in: céder.
+? Tu pourrais ___ un effort ! | faire / prendre / mettre | العبارة: faire un effort. | The phrase: faire un effort.
+? J'accepte, à ___ que vous veniez aussi. | condition / cause / conseil | بشرط: à condition que. | Provided: à condition que.
+
+@words W2 | الحياة المشتركة | Living together
+un citoyen | مواطن | citizen | Il est fier d'être un citoyen actif. | هو فخور بأنه مواطن فاعل. | He's proud to be an active citizen. | 🪪
+une association | جمعية | association, charity | Elle a créé une association. | أسست جمعية. | She set up an association. | 🤲
+un bénévole | متطوع | volunteer | On cherche un bénévole pour samedi. | نبحث عن متطوع ليوم السبت. | We're looking for a volunteer for Saturday. | 🙋
+la solidarité | التضامن | solidarity | La solidarité est notre force. | التضامن قوتنا. | Solidarity is our strength. | 🤝
+la pauvreté | الفقر | poverty | La pauvreté existe partout. | الفقر موجود في كل مكان. | Poverty exists everywhere. | 🥣
+un sans-abri | شخص بلا مأوى | homeless person | Il a aidé un sans-abri. | ساعد شخصًا بلا مأوى. | He helped a homeless person. | 🧣
+une inégalité | عدم مساواة | inequality | C'est une inégalité choquante. | هذا تفاوت صادم. | It's a shocking inequality. | ⚖️
+lutter contre | يكافح | to fight against | Il faut lutter contre le racisme. | يجب مكافحة العنصرية. | We must fight racism. | ✊
+défendre | يدافع عن | to defend | Un avocat va le défendre. | سيدافع عنه محامٍ. | A lawyer will defend him. | 🛡️
+s'engager | يلتزم، ينخرط | to get involved, to commit | Les jeunes veulent s'engager. | يريد الشباب أن ينخرطوا. | Young people want to get involved. | 📣
+juste | عادل | fair | Ce n'est pas juste ! | هذا ليس عادلًا! | It's not fair! | 👌
+égal | متساوٍ | equal | Chacun a un poids égal dans le vote. | لكل واحد وزن متساوٍ في التصويت. | Everyone has equal weight in the vote. | 🟰
+* Des {bénévoles} distribuent des repas. | يوزع متطوعون وجبات. | Volunteers hand out meals.
+* Cette {association} aide les réfugiés. | تساعد هذه الجمعية اللاجئين. | This association helps refugees.
+* Elle s'est {engagée} pour l'environnement. | التزمت من أجل البيئة. | She has got involved in environmental work.
+* Tous les {citoyens} sont {égaux} devant la loi. | كل المواطنين متساوون أمام القانون. | All citizens are equal before the law.
+* Ils {luttent} contre la {pauvreté}. | يكافحون الفقر. | They fight poverty.
+* Merci d'avoir {défendu} mon idée. | شكرًا لأنك دافعت عن فكرتي. | Thank you for defending my idea.
+
+@lesson G1 | Les verbes qui changent de sens | أفعال يتغيّر معناها | Verbs whose meaning changes
+intro | حرف صغير يغيّر المعنى: penser à ليس penser de، وtenir ليس tenir à. | One small word changes the meaning: penser à isn't penser de, and tenir isn't tenir à.
+sum | penser à / de، tenir à، manquer à / de، s'occuper de، finir de / par. | penser à / de, tenir à, manquer à / de, s'occuper de, finir de / par.
+# penser à, penser de | يفكر في، رأيه في | To think about, to think of
+rule | penser à = يفكر في: Je pense à toi. penser de = رأيه في: Que penses-tu de ce film ? | penser à = to have in mind: Je pense à toi. penser de = opinion: Que penses-tu de ce film ?
+rule | parler à = يكلم. parler de = يتكلم عن. jouer à (لعبة)، jouer de (آلة موسيقية). | parler à = to speak to. parler de = to speak about. jouer à (a game), jouer de (an instrument).
+- penser à ses vacances | يفكر في عطلته | to think about one's holidays
+- Qu'en penses-tu ? | ما رأيك في ذلك؟ | What do you think of it?
+- jouer aux cartes | يلعب بالورق | to play cards
+- jouer du piano | يعزف البيانو | to play the piano
+> À quoi penses-tu ? – À mon voyage. | فيمَ تفكر؟ – في رحلتي. | What are you thinking about? – My trip.
+> Que penses-tu de notre nouveau professeur ? | ما رأيك في أستاذنا الجديد؟ | What do you think of our new teacher?
+? Qu'est-ce que tu penses ___ ce livre ? | de / à / sur | الرأي: penser de. | An opinion: penser de.
+? Je pense souvent ___ mon enfance. | à / de / en | يفكر في: penser à. | To have in mind: penser à.
+? Elle joue ___ violon. | du / au / le | آلة موسيقية: jouer de. | An instrument: jouer de.
+? On joue ___ échecs ce soir ? | aux / des / les | لعبة: jouer à. | A game: jouer à.
+? J'ai parlé ___ directeur : il m'a bien écouté. | au / du / le | يكلم شخصًا: parler à. | To speak to someone: parler à.
+? Ce projet ? Je n'___ pense rien de bon. | en / y / le | الرأي: penser de ← en. | An opinion: penser de → en.
+# tenir à, manquer de, finir par | يتمسك بـ، ينقصه، ينتهي بـ | To care about, to lack, to end up
+rule | tenir = يمسك. tenir à = يتمسك بـ، يهمه: Je tiens à cette photo. | tenir = to hold. tenir à = to care about, to insist on: Je tiens à cette photo.
+rule | manquer de = ينقصه: Il manque de sel. manquer à = يشتاق إليه: Tu me manques. | manquer de = to lack: Il manque de sel. manquer à = to be missed by: Tu me manques.
+rule | finir de = ينهي. finir par = يفعل في النهاية. | finir de = to finish. finir par = to end up.
+- tenir à sa liberté | يتمسك بحريته | to value one's freedom
+- manquer de patience | ينقصه الصبر | to lack patience
+- finir par rire | يضحك في النهاية | to end up laughing
+- s'attendre à | يتوقع | to expect
+> Je tiens à vous remercier. | يهمني أن أشكركم. | I really want to thank you.
+> On manque de temps, dépêchons-nous. | ينقصنا الوقت، فلنسرع. | We're short of time, let's hurry.
+? Elle tient beaucoup ___ cette bague : c'était celle de sa mère. | à / de / par | تتمسك به: tenir à. | To care about: tenir à.
+? Cette soupe manque ___ sel. | de / à / en | ينقصها: manquer de. | To lack: manquer de.
+? Après une heure, il a fini ___ accepter. | par / de / à | في النهاية: finir par. | In the end: finir par.
+? Tu as fini ___ manger ? On peut débarrasser ? | de / par / à | أنهى: finir de. | To finish: finir de.
+? Je ne m'attendais pas ___ cette surprise. | à / de / par | s'attendre à. | s'attendre à.
+? Mes amis ___ manquent. | me / je / moi | أشتاق إليهم: ils me manquent. | I miss them: ils me manquent.
+
+@lesson G2 | Interdire, obliger, permettre | يمنع، يجبر، يسمح | Forbidding, obliging, allowing
+intro | نقول ما هو ممنوع وما هو واجب وما هو مسموح، رسميًا وفي الكلام اليومي. | We say what's forbidden, compulsory or allowed, formally and in everyday speech.
+sum | Il est interdit de… Il est obligatoire de… On a le droit de… Défense d'entrer ! | Il est interdit de… Il est obligatoire de… On a le droit de… Défense d'entrer !
+# Il est interdit de… | ممنوع أن... | It is forbidden to…
+rule | عام: il est interdit de، il est permis de، il est obligatoire de + مصدر. | In general: il est interdit de, il est permis de, il est obligatoire de + infinitive.
+rule | لشخص: interdire à quelqu'un de، permettre à quelqu'un de. لكن obliger quelqu'un à. | To a person: interdire à quelqu'un de, permettre à quelqu'un de. But obliger quelqu'un à.
+rule | على اللافتات: Défense de fumer. Interdit aux chiens. | On signs: Défense de fumer. Interdit aux chiens.
+- Défense d'entrer | ممنوع الدخول | No entry
+- il est permis de | مسموح أن | it's allowed to
+- être obligé de | مضطر إلى | to be obliged to
+- sauf autorisation | إلا بإذن | unless authorised
+> Il est interdit de se garer devant l'hôpital. | يُمنع الوقوف أمام المستشفى. | Parking in front of the hospital is forbidden.
+> Mes parents ne me permettent pas de sortir le soir. | لا يسمح لي والداي بالخروج مساءً. | My parents don't allow me to go out in the evening.
+? Il est interdit ___ marcher sur l'herbe. | de / à / pour | il est interdit de. | il est interdit de.
+? Mon père ? Le médecin ___ interdit de fumer. | lui a / l'a / le a | interdire à quelqu'un: lui. | interdire à quelqu'un: lui.
+? On m'a obligé ___ attendre dehors. | à / de / pour | obliger quelqu'un à. | obliger quelqu'un à.
+? Je suis obligé ___ partir, désolé. | de / à / par | être obligé de. | être obligé de.
+? (panneau) ___ de stationner. | Défense / Défendre / Interdire | على اللافتة: Défense de. | On a sign: Défense de.
+? Elle permet ___ ses enfants de regarder la télé. | à / pour / de | permettre à quelqu'un de. | permettre à quelqu'un de.
+# Ce n'est pas la peine de… | لا داعي لأن... | There's no need to…
+rule | لا داعي: Ce n'est pas la peine de + مصدر. Tu n'es pas obligé de… | No need: Ce n'est pas la peine de + infinitive. Tu n'es pas obligé de…
+rule | انتبه: il ne faut pas = ممنوع أو يجب ألا، وليس «لا داعي». | Careful: il ne faut pas = you must not, never “you don't have to”.
+- Ce n'est pas la peine. | لا داعي. | There's no need.
+- Tu n'es pas obligé. | لست مجبرًا. | You don't have to.
+- Il ne faut pas crier. | يجب ألا نصرخ. | You mustn't shout.
+- Inutile de… | لا فائدة من... | It's no use…
+> Ce n'est pas la peine de réserver, il y a toujours de la place. | لا داعي للحجز، يوجد مكان دائمًا. | There's no need to book, there's always room.
+> Il ne faut pas toucher aux tableaux. | يجب ألا نلمس اللوحات. | You mustn't touch the paintings.
+? C'est gratuit : ce n'est pas la ___ de payer. | peine / place / loi | لا داعي: pas la peine de. | No need: pas la peine de.
+? Danger ! Il ne ___ pas entrer ! | faut / faux / font | ممنوع: il ne faut pas. | Not allowed: il ne faut pas.
+? Tu n'es pas ___ de venir, c'est comme tu veux. | obligé / interdit / permis | لست مجبرًا: pas obligé de. | You don't have to: pas obligé de.
+? « Il ne faut pas parler » veut dire : parler est ___. | interdit / inutile / facultatif | il ne faut pas = ممنوع. | il ne faut pas = forbidden.
+? ___ de crier, je t'entends très bien. | Inutile / Obligé / Défendre | لا فائدة: Inutile de. | No use: Inutile de.
+? Ce n'est pas la peine ___ m'attendre. | de / à / que | ce n'est pas la peine de. | ce n'est pas la peine de.
+
+@lesson R1 | Le phare de Kerlann (10) : Défense d'entrer | منارة كيرلان (10): ممنوع الدخول | The Kerlann lighthouse (10)
+intro | عندما ترجع ياسمين إلى غرفتها تجد الباب مفتوحًا. | When Yasmine gets back to her room, the door is open.
+sum | سُرق المفتاح الصدئ، وتُركت رسالة. ياسمين تقرر أن تبقى. | The rusty key has been stolen and a note left behind. Yasmine decides to stay.
+# La chambre ouverte | الغرفة المفتوحة | The open room
+rule | اقرأ وابحث عن المنع والإجبار والسماح: من يمنع؟ ومن يقرر؟ | Read and find what's forbidden, forced or allowed: who forbids, who decides?
+- fouiller | يفتش | to search
+- un mot | ورقة فيها رسالة قصيرة | a note
+- menacer | يهدد | to threaten
+- renoncer à | يتخلى عن | to give up
+> La porte de sa chambre était ouverte. On avait fouillé ses affaires. | كان باب غرفتها مفتوحًا. وكانت أغراضها قد فُتشت. | The door of her room was open. Her things had been searched.
+> La montre était là, mais la clé avait disparu. | كانت الساعة هناك لكن المفتاح اختفى. | The watch was there, but the key had gone.
+> Sur le lit, un mot : « Rien ne vous oblige à rester. Partez. » | على السرير ورقة: «لا شيء يجبرك على البقاء. ارحلي». | On the bed, a note: “Nothing obliges you to stay. Leave.”
+> Yasmine s'est assise. Elle pensait à Loïc, à Malo, au jeune Alan. | جلست ياسمين. كانت تفكر في لويك ومالو والشاب آلان. | Yasmine sat down. She thought of Loïc, of Malo, of young Alan.
+> On n'écrit pas un mot pareil quand on n'a rien à cacher. | لا أحد يكتب ورقة كهذه إذا لم يكن عنده ما يخفيه. | Nobody writes a note like that if they have nothing to hide.
+> Samedi matin, le bateau est parti sans elle. | صباح السبت غادرت السفينة من دونها. | On Saturday morning the boat left without her.
+? La porte de la chambre était ___. | ouverte / fermée / cassée | était ouverte. | était ouverte.
+? On a volé ___. | la clé / la montre / le carnet | la clé avait disparu. | la clé avait disparu.
+? Le mot demande à Yasmine de ___. | partir / payer / se taire | « Partez. » | « Partez. »
+? Le mot était ___. | sur le lit / sous la porte / dans la boîte | Sur le lit, un mot. | Sur le lit, un mot.
+? Yasmine pense que quelqu'un a quelque chose à ___. | cacher / vendre / fêter | rien à cacher. | rien à cacher.
+? Samedi, Yasmine ___. | est restée / est partie / a dormi au phare | le bateau est parti sans elle. | le bateau est parti sans elle.
+# Refuser de céder | نرفض التنازل | Refusing to give in
+rule | renoncer à، refuser de، continuer à: Elle refuse de partir. | renoncer à, refuser de, continuer à: Elle refuse de partir.
+rule | pareil بعد الاسم = كهذا: un mot pareil، une histoire pareille. | pareil after the noun = like that: un mot pareil, une histoire pareille.
+- refuser de partir | يرفض أن يغادر | to refuse to leave
+- renoncer à un projet | يتخلى عن مشروع | to give up a project
+- une chose pareille | شيء كهذا | such a thing
+- avoir quelque chose à cacher | عنده ما يخفيه | to have something to hide
+> Je n'ai jamais entendu une histoire pareille ! | لم أسمع قصة كهذه قط! | I've never heard a story like that!
+> Malgré les menaces, elle ne renonce pas à son enquête. | رغم التهديدات لا تتخلى عن تحقيقها. | Despite the threats, she isn't giving up her investigation.
+? Il refuse ___ répondre. | de / à / par | refuser de. | refuser de.
+? Elle a renoncé ___ son voyage. | à / de / par | renoncer à. | renoncer à.
+? Je n'ai jamais vu une chose ___ ! | pareille / pareil / pareils | chose مؤنث. | chose is feminine.
+? Je n'ai rien ___ cacher. | à / de / pour | rien à + مصدر. | rien à + infinitive.
+? Rien ne t'oblige ___ dire oui. | à / de / que | obliger à. | obliger à.
+
+@lesson Q1 | Révision : unité 42 | مراجعة الوحدة 42 | Review: unit 42
+intro | مراجعة القانون والمجتمع، والأفعال التي يتغير معناها، والمنع والسماح. | Review of law and society, verbs that change meaning, forbidding and allowing.
+sum | راجعنا الوحدة 42. التالي: المشاعر القوية، والندم على الماضي. | Unit 42 reviewed. Next: strong feelings, and regrets about the past.
+words
+# Le petit mot qui change tout | الكلمة الصغيرة التي تغيّر كل شيء | The little word that changes it all
+rule | interdire à … de، permettre à … de، obliger … à، être obligé de. penser à ≠ penser de. | interdire à … de, permettre à … de, obliger … à, être obligé de. penser à ≠ penser de.
+- J'y tiens. | يهمني ذلك. | It matters to me.
+- Tu me manques. | أشتاق إليك. | I miss you.
+- C'est interdit. | هذا ممنوع. | It's forbidden.
+- Je n'y peux rien. | ليس بيدي شيء. | I can't help it.
+> La loi oblige les conducteurs à porter la ceinture. | يُلزم القانون السائقين بوضع حزام الأمان. | The law requires drivers to wear a seat belt.
+> On manque de bénévoles pour la fête du quartier. | ينقصنا متطوعون لحفلة الحي. | We're short of volunteers for the neighbourhood party.
+? Il est obligatoire ___ présenter son passeport. | de / à / que | il est obligatoire de. | il est obligatoire de.
+? Que penses-tu ___ cette nouvelle loi ? | de / à / en | الرأي: penser de. | An opinion: penser de.
+? Il m'a interdit ___ toucher à son ordinateur. | de / à / que | interdire à quelqu'un de. | interdire à quelqu'un de.
+? Je ___ à ma liberté. | tiens / tient / tiennent | je tiens. | je tiens.
+? Tu t'es garé devant l'hôpital ? Tu vas avoir une ___ ! | amende / loi / association | غرامة: une amende. | A fine: une amende.
+? Elle aide gratuitement, elle est ___. | bénévole / juge / illégale | تساعد بلا أجر: bénévole. | Helps for free: bénévole.
+? Il a fini ___ comprendre. | par / à / en | في النهاية: finir par. | In the end: finir par.
+? D'accord, à condition que vous ___ à l'heure. | soyez / êtes / serez | à condition que + subjonctif. | à condition que + subjonctif.

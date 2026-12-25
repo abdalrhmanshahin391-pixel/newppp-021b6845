@@ -3,6 +3,7 @@
 // in a call (RitaRealtimeV3). «Low» (a fifth of the month left, bought ones counted) is said once a
 // month; «used up» each time a request is turned away for it. Pure parts tested with node
 // (emith-alerts.test.ts).
+import { EMITH_TOP_UP_HREF } from "./emith-packs.ts";
 import { toast } from "./toast.ts";
 import {
   GROQ_REQUESTS_USED_TEXT,
@@ -10,9 +11,6 @@ import {
   totalLeft,
   type GroqRequestStatus,
 } from "./groq-requests.ts";
-
-/** Where a top-up is bought (emith_packs: emith_250). */
-export const EMITH_TOP_UP_HREF = "/checkout?pack=emith_250";
 
 const SEEN = "uzyra:emith-low:";
 const TOAST_ID = "emith-level";
@@ -37,23 +35,23 @@ export function emithAlertText(level: "low" | "out", left: number, ar: boolean) 
     return ar
       ? {
           title: "خلصت طلبات Emith تبعتك",
-          description: "اشحن 250 طلب وكمّل، أو استنى أول الشهر.",
+          description: "اشحن طلبات وكمّل، أو استنى أول الشهر.",
           action: "اشحن",
         }
       : {
           title: "Your Emith requests are used up",
-          description: "Top up 250 requests to carry on, or wait for the 1st.",
+          description: "Top up to carry on, or wait for the 1st.",
           action: "Top up",
         };
   return ar
     ? {
         title: `قرّبت تخلص طلبات Emith: باقيلك ${n}`,
-        description: "بتقدر تشحن 250 طلب بأي وقت من الأسعار.",
+        description: "بتقدر تشحن طلبات بأي وقت.",
         action: "اشحن",
       }
     : {
         title: `Emith requests are running low: ${n} left`,
-        description: "You can top up 250 requests any time.",
+        description: "You can top up any time.",
         action: "Top up",
       };
 }
