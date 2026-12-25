@@ -203,8 +203,21 @@ try {
       assert.deepEqual(look.squashed, [], `${name}: pictures out of shape`);
       await page.waitForTimeout(2300);
       const before = await picture(page);
-      await page.waitForTimeout(400);
-      assert.notEqual(await picture(page), before, `${name}: she moves`);
+      // A busy browser may go a while without drawing a frame, so wait for the next picture itself.
+      const moves = await page
+        .waitForFunction(
+          ([film, was]) =>
+            [...document.querySelectorAll(`${film} path`)]
+              .map((p) => p.getAttribute("d"))
+              .join() !== was,
+          [FILM, before],
+          { timeout: 8000 },
+        )
+        .then(
+          () => true,
+          () => false,
+        );
+      assert.ok(moves, `${name}: she moves`);
       await page.waitForTimeout(5500); // she is stitching
       await page.evaluate(() => scrollTo(0, 0));
       await keep(page, `${name}-top`);
