@@ -6,9 +6,10 @@
 // Fails on page errors, sideways scrolling, remote requests, a missing shelf or book of the week,
 // and, on the dark page, a page that is not the sign-in page's black or a desert scene that is
 // missing, empty, still when it should move, moving under reduced motion, or in the search's way.
-// Then the same page with the German and French story books in it, for a learner of each language:
-// a learner of French finds all thirty French books and no other, a book's sheet opens, and no
-// shelf is empty for a learner of German (the newest books are all French).
+// Then the same page with the German, French and Spanish story books in it, for a learner of each
+// language: a learner of French or Spanish finds all thirty of their books and no other (also on
+// Easy Readers, which has more books than the page asks for), a book's sheet opens, and no shelf is
+// empty for a learner of German (the newest books are all Spanish).
 // Run: PLAYWRIGHT_MODULE=… node scripts/check-library-look.mjs   (--serve to open it by hand)
 import { build } from "esbuild";
 import { compile } from "@tailwindcss/node";
@@ -80,11 +81,16 @@ for (const [i, b] of vocab.books.entries())
     sort: i,
     created_at: new Date(Date.UTC(2026, 11, 21 + i)).toISOString(),
   });
-// The story books by Uzywa, German and French, for a learner of each (?learner=fr or de). On the
-// site they came after the other shelves, the French ones last and all at once.
-const readers = { de: [], fr: [] };
-for (const lang of ["de", "fr"]) {
-  const file = `supabase/${lang === "de" ? "german" : "french"}-books/books.json`;
+// The story books by Uzywa, for a learner of each language (?learner=es, fr or de). On the site
+// they came after the other shelves, each language all at once, the Spanish ones last.
+const readers = { de: [], fr: [], es: [] };
+const CAME = {
+  de: { folder: "german", sort: 100, day: Date.UTC(2026, 11, 12) },
+  fr: { folder: "french", sort: 200, day: Date.UTC(2026, 11, 25) },
+  es: { folder: "spanish", sort: 300, day: Date.UTC(2026, 11, 26) },
+};
+for (const [lang, came] of Object.entries(CAME)) {
+  const file = `supabase/${came.folder}-books/books.json`;
   const shelf = await readFile(resolve(root, file), "utf8").catch(() => null);
   for (const [i, b] of (shelf ? JSON.parse(shelf).books : []).entries())
     readers[lang].push({
@@ -101,8 +107,8 @@ for (const lang of ["de", "fr"]) {
       year: b.year,
       cover_path: `/book-covers/${b.slug}.webp`,
       file_path: `/starter-books/${b.slug}.pdf`,
-      sort: (lang === "de" ? 100 : 200) + i,
-      created_at: new Date(Date.UTC(2026, 11, lang === "de" ? 12 : 25)).toISOString(),
+      sort: came.sort + i,
+      created_at: new Date(came.day).toISOString(),
     });
 }
 const store = ["de-woerter-alltag", "de-woerter-arbeit"].map((slug) => ({
@@ -156,7 +162,7 @@ import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {Route as Books} from './src/routes/books';
 window.qaDb=${JSON.stringify(DB)};
 if(new URLSearchParams(location.search).has('learner')){
-  window.qaDb.books.push(...${JSON.stringify([...readers.de, ...readers.fr])});
+  window.qaDb.books.push(...${JSON.stringify([...readers.de, ...readers.fr, ...readers.es])});
   window.qaDb.book_categories.push({id:'easy',name_ar:'قصص سهلة',name_en:'Easy Readers',color:'green',icon:'book',sort:9});
 }
 // The paid side as it starts (open, no price), or with a sample price and the lock on (?store=buy).
@@ -210,7 +216,7 @@ const FIXTURES = {
     "export function useAuth(){return {user:null,profile:null,loading:false,isAdmin:false}}\nexport async function refreshAuthProfile(){}",
   "legacy-client": FAKE_SUPABASE,
   lazy: FAKE_SUPABASE + "\nexport async function getLegacySupabase(){return supabase}",
-  useLearningLanguage: `export function useLanguageRegistry(){const all=[{code:'en',name_ar:'الإنجليزية',name_en:'English',name_native:'English',enabled:true},{code:'de',name_ar:'الألمانية',name_en:'German',name_native:'Deutsch',enabled:true},{code:'fr',name_ar:'الفرنسية',name_en:'French',name_native:'Français',enabled:true}];return {all,enabled:all,fromDb:false,isLoading:false,refetch(){}}}`,
+  useLearningLanguage: `export function useLanguageRegistry(){const all=[{code:'en',name_ar:'الإنجليزية',name_en:'English',name_native:'English',enabled:true},{code:'de',name_ar:'الألمانية',name_en:'German',name_native:'Deutsch',enabled:true},{code:'fr',name_ar:'الفرنسية',name_en:'French',name_native:'Français',enabled:true},{code:'es',name_ar:'الإسبانية',name_en:'Spanish',name_native:'Español',enabled:true}];return {all,enabled:all,fromDb:false,isLoading:false,refetch(){}}}`,
 };
 
 const bundle = await build({
@@ -437,10 +443,13 @@ async function checkStill() {
   await page.close();
 }
 
-/** The library of a learner of French or German, with the story books of both on its shelves. */
+/** The library of a learner of Spanish, French or German, with all their story books in it. */
 async function checkLearners() {
   if (label) return;
   for (const [learner, ui, width, height] of [
+    ["es", "ar", 390, 844],
+    ["es", "ar", 834, 1194],
+    ["es", "en", 1280, 800],
     ["fr", "ar", 390, 844],
     ["fr", "en", 834, 1194],
     ["fr", "en", 1280, 800],
@@ -465,8 +474,8 @@ async function checkLearners() {
     const own = new Set(readers[learner].map((b) => b.title));
     const seen = new Set(shelves.flatMap((s) => s.titles));
     for (const title of own) assert.ok(seen.has(title), `${name}: ${title} is on a shelf`);
-    if (learner === "fr")
-      for (const title of seen) assert.ok(own.has(title), `${name}: ${title} is not French`);
+    if (learner !== "de")
+      for (const title of seen) assert.ok(own.has(title), `${name}: ${title} is not ${learner}`);
     // Every cover drawn once the reader gets to it: a cover off the screen waits to be loaded.
     const blank = await page.evaluate(async () => {
       const missing = [];

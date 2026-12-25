@@ -1421,6 +1421,11 @@ under its shelf (8 fixed tones in `src/lib/books.ts`). No points, coins, streaks
   drawn in code (`scripts/french-books/build_covers.py`): one flat scene each, with the title in
   white on a dark box, like the German ones. They stand on the shelves the library already has.
   «New arrivals» is left out for a learner when none of the newest books are in their language.
+- **Spanish story shelf** (`supabase/spanish-books/`, 30 books, A1 to B2, the Spanish twin of the French
+  one): 18 new stories by Uzywa and 12 old classics told again in simple words, with covers drawn the
+  same way (`scripts/spanish-books/build_covers.py`). They stand on the shelves the library already has.
+  The database sends at most 24 books of a shelf, of every language together: where that cuts a shelf,
+  the page adds the learner's own books, so none of theirs is missing.
 - **Labels are black and white:** the Uzywa mark replaces every category and shelf icon; the book sheet's
   category label is a black pill with the white mark and name; shelf heads show the white mark on a small black
   square; category buttons have black dots; shelf boards and sheet backgrounds lose the category tint. Covers

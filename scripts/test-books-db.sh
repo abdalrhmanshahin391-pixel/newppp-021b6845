@@ -15,6 +15,7 @@ run -f supabase/tests/books/00_books_stub.sql
 STARTER=supabase/migrations/20261117120000_books_starter_library.sql
 GERMAN=supabase/migrations/20261212180000_books_german_library.sql
 FRENCH=supabase/migrations/20261225150000_books_french_library.sql
+SPANISH=supabase/migrations/20261225223000_books_spanish_library.sql
 GERMAN_MEDICAL=supabase/migrations/20261216190000_books_german_medical.sql
 GERMAN_VOCAB=supabase/migrations/20261221100000_books_german_vocab.sql
 STORE=supabase/migrations/20261222100000_book_store.sql
@@ -25,6 +26,7 @@ for migration in supabase/migrations/*books*.sql; do
   [ "${migration}" = "${GERMAN}" ] && continue
   [ "${migration}" = "${GERMAN_MEDICAL}" ] && continue
   [ "${migration}" = "${FRENCH}" ] && continue
+  [ "${migration}" = "${SPANISH}" ] && continue
   [ "${migration}" = "${GERMAN_VOCAB}" ] && continue
   # The section of books for sale starts with two books of the vocabulary shelf: after it.
   [ "${migration}" = "${STORE}" ] && continue
@@ -74,6 +76,11 @@ run -f "${FRENCH}"
 run -f "${FRENCH}"
 echo "== supabase/tests/books/89_books_french_library_test.sql"
 run -f supabase/tests/books/89_books_french_library_test.sql
+# The Spanish shelf (30 graded story books), run twice, then its checks.
+run -f "${SPANISH}"
+run -f "${SPANISH}"
+echo "== supabase/tests/books/89b_books_spanish_library_test.sql"
+run -f supabase/tests/books/89b_books_spanish_library_test.sql
 
 echo "== supabase/tests/books/90_books_user_library_test.sql"
 run -f "${USER_BOOKS}"

@@ -13,6 +13,24 @@ export type DiscoverLike<B extends WithLanguage> = {
   categories: { books: B[]; total: number }[];
 };
 
+/**
+ * The categories with the learner's own books added where the database's answer was cut: it sends
+ * at most 24 books of a shelf, of every language together, so a full shelf (Easy Readers) can miss
+ * some of theirs. `own` are the books in the learner's language; a shelf keeps its order (`sort`).
+ */
+export function fillShelves<B extends { id: string; category_id: string | null; sort: number }>(
+  categories: { id: string; total: number; books: B[] }[],
+  own: B[],
+): { id: string; total: number; books: B[] }[] {
+  return categories.map((row) => {
+    if (row.books.length >= row.total) return row;
+    const there = new Set(row.books.map((book) => book.id));
+    const missing = own.filter((book) => book.category_id === row.id && !there.has(book.id));
+    if (!missing.length) return row;
+    return { ...row, books: [...row.books, ...missing.sort((a, b) => a.sort - b.sort)] };
+  });
+}
+
 /** How many books of the discover page are in `lang` (the featured book counted once). */
 export function booksIn<B extends WithLanguage>(data: DiscoverLike<B>, lang: string): number {
   const ids = new Set<B>();
