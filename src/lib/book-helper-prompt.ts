@@ -9,8 +9,8 @@ import { helperSkeleton } from "./study/study-text-prompt.ts";
 import { pageTextForTranslation } from "./book-page-translation.ts";
 import { pageQuote } from "./books-reader.ts";
 import {
-  WORD_LESSON_RULES,
   wordLesson,
+  wordLessonRules,
   wordLessonSkeleton,
   wordLessonTokens,
 } from "./book-word-lesson.ts";
@@ -71,7 +71,7 @@ const BOOK_BEGINNER_RULES = `- The learner is a total beginner reading a real bo
 function helperTask(action: BookHelper | "page"): string {
   switch (action) {
     case "gist":
-      return "Teach every word of the Selected text, each on its own, so that someone who knows nothing of the language understands it.";
+      return "Teach every word of the Selected text, each on its own, so easily that the weakest student gets it the first time.";
     case "each_word":
       return "Give the meaning of every word of the selection, one by one in order, as the words mean them in this sentence of the book.";
     case "page":
@@ -82,7 +82,7 @@ function helperTask(action: BookHelper | "page"): string {
 export function bookHelperSystemPrompt(action: BookHelper | "page", language: string): string {
   return `${ASSISTANT_IDENTITY_PROMPT}
 You are answering in writing beside a page of a book the learner is reading to learn the language.
-${action === "gist" ? WORD_LESSON_RULES : BOOK_BEGINNER_RULES}
+${action === "gist" ? wordLessonRules(language === "en") : BOOK_BEGINNER_RULES}
 - ${explainIn(language)}
 - Task: ${helperTask(action)}`;
 }
