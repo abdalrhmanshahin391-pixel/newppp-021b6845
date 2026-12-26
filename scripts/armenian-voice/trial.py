@@ -8,6 +8,7 @@ torch.set_num_threads(4)
 engine = sys.argv[1]
 HARD = """գրել|մարդ|ընկեր|երեք|որտեղ|ուզում եմ|մարդիկ գրքեր են գրում։|Երբ եմ գրում, լույս է պետք։
 ոսկի|եղբայր|Ո՞ւր ես գնում, եղբայր։|տասը թաս|դուր, տուր, թուր|կող, քող, գող|պար, փառք, բառ|ջուր, ճուտ, չոր
+տասը|թափանցիկ|կին|քույր|քիթ|պապիկ|փոքր|ծառ|ցավ|ճանապարհ|չորս|թեյ|տուն|կատու|քաղաք|աղջիկ|լեռ|առավոտ|հաց|հինգ|ձեռք|ղեկ|դուռ|թերթ|փող|պատ|ծաղիկ|ցանց
 ճաշ|չափ|ջերմ|ծով|ցուրտ|ձյուն|ծեր ձին ցորեն է ուտում։|սառը սարեր|քար և քառասուն|ռուսերեն|ղեկավար խաղաղ քաղաքում|ժամը երեքն է։
 Ինչո՞ւ չես գալիս։|Արի՛ այստեղ։|Ի՜նչ գեղեցիկ օր է։|Այսօր շաբաթ է, և ես տանը չեմ աշխատում։|մկրտություն|խնձոր|ընդունել|օդանավակայան""".replace("\n", "|").split("|")
 texts = [t for _, t in json.load(open("texts.json"))] + HARD
@@ -80,16 +81,36 @@ if engine == "silero":
             if w[0] == "և": w = "յէվ" + w[1:]
             return w.replace("և", "էվ").replace("ե", "է").replace("ո", "օ").replace("\1", "ու")
         return re.sub(r"[ա-և]+", one, base(t))
+    CYR = dict(p.ext_alph["hye"], ե="э", և="эв")
+    I = re.compile(r"(եմ|ամ|ցի|ցա|էի)(?![ա-և])")
+    def cyr(t, over):
+        plain = base(t)
+        def one(m):
+            w = m[0]
+            pronoun = w == "ես" and (not re.search("[ա-և]", plain[:m.start()]) or (I.search(plain) and "դու" not in plain))
+            out = ""
+            if w in ("եմ", "ենք", "եք", "են") or (w == "ես" and not pronoun): out, w = "э", w[1:]
+            elif w[0] in "եև": out, w = "йэ" + ("в" if w[0] == "և" else ""), w[1:]
+            elif w[0] == "ո" and w[:2] != "ու" and w not in ("ով", "ովքեր"): out, w = "во", w[1:]
+            w = w.replace("ու", "у")
+            return out + "".join(over.get(c, CYR.get(c, c)) for c in w)
+        return re.sub(r"[ա-և]+", one, plain)
+    puff = {"թ": "тh", "ք": "кh", "փ": "пh", "ց": "цh", "չ": "чh"}
+    hard = {"տ": "т'", "կ": "к'", "պ": "п'", "ծ": "ц'", "ճ": "ч'"}
     ways = {
-        "ե said է": lambda t: re.sub(r"(?<=[ա-և])ե", "է", base(t)),
-        "by sound": by_sound,
-        "by sound, first ե left": lambda t: by_sound(t, first_e="ե"),
+        "plain": lambda t: cyr(t, {}),
+        "puff": lambda t: cyr(t, puff),
+        "hard": lambda t: cyr(t, hard),
+        "gh and rr": lambda t: cyr(t, {"ղ": "ғ", "ռ": "рр"}),
+        "gh g": lambda t: cyr(t, {"ղ": "г", "ծ": "ць", "հ": "һ"}),
+        "all": lambda t: cyr(t, {**puff, **hard, "ղ": "ғ", "ռ": "рр", "հ": "һ"}),
     }
     for name, way in ways.items():
         pairs, failed, start = [], 0, time.time()
-        for t in texts:
+        for n, t in enumerate(texts):
             try:
-                a = model.apply_tts(text=way(t).lower(), speaker="hye_zara", sample_rate=24000).numpy()
+                if n < 2 or t == HARD[-1]: print("SAID", way(t))
+                a = model.apply_tts(text=way(t), speaker="hye_zara", sample_rate=24000).numpy()
                 pairs.append((t, hear(a, 24000)))
             except Exception as e:
                 failed += 1; print("failed", t, repr(e)[:200])
