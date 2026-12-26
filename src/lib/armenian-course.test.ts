@@ -77,6 +77,14 @@ test("the five letters lessons teach the whole alphabet, 39 letters, each once",
   assert.deepEqual([...taught].sort(), [...alphabet].sort());
 });
 
+test("an Arabic line that opens with an Armenian letter is marked, or Chromium moves the letter", () => {
+  const pages = JSON.stringify(
+    levels.flatMap((level) => level.guides.map((guide) => guide.content)),
+  );
+  assert.match(pages, /\u2067\u200f[Ա-և]/);
+  assert.doesNotMatch(pages, /\u2067[Ա-և]/);
+});
+
 test("A1 adds Armenian to the languages to learn; the other levels need it there", () => {
   const added =
     /insert into public\.learning_languages[\s\S]*'hy'[\s\S]*on conflict \(code\) do nothing/;
