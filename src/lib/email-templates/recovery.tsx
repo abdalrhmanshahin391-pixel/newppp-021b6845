@@ -1,9 +1,9 @@
 import * as React from 'react'
 
-import { Button, Text } from '@react-email/components'
+import { Text } from '@react-email/components'
 
-import { button, text } from './brand'
-import { BrandedEmail, FallbackLink } from './layout'
+import { text } from './brand'
+import { AccountEmail } from './layout'
 
 interface RecoveryEmailProps {
   siteName: string
@@ -11,20 +11,17 @@ interface RecoveryEmailProps {
 }
 
 export const RecoveryEmail = ({ siteName, confirmationUrl }: RecoveryEmailProps) => (
-  <BrandedEmail
+  <AccountEmail
     preview={`Reset your ${siteName} password`}
     heading="Reset your password"
-    footerNote="This link expires soon. If you didn't ask for a reset, ignore this email and your password stays the same."
+    action={{ label: 'Reset password', url: confirmationUrl }}
+    note="If you didn't ask to reset your password, you can ignore this email. Your password won't change."
   >
-    <Text style={text}>
-      We got a request to reset the password for your {siteName} account. Choose a new one
-      with the button below.
+    <Text style={text} className="u-text">
+      We received a request to reset the password for your {siteName} account. Click the
+      button below to choose a new one. This link expires soon.
     </Text>
-    <Button style={button} href={confirmationUrl}>
-      Set a new password
-    </Button>
-    <FallbackLink url={confirmationUrl} />
-  </BrandedEmail>
+  </AccountEmail>
 )
 
 export default RecoveryEmail

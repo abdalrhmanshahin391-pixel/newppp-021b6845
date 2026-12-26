@@ -1,9 +1,9 @@
 import * as React from 'react'
 
-import { Button, Text } from '@react-email/components'
+import { Text } from '@react-email/components'
 
-import { button, text } from './brand'
-import { BrandedEmail, FallbackLink } from './layout'
+import { text } from './brand'
+import { AccountEmail } from './layout'
 
 interface MagicLinkEmailProps {
   siteName: string
@@ -11,19 +11,17 @@ interface MagicLinkEmailProps {
 }
 
 export const MagicLinkEmail = ({ siteName, confirmationUrl }: MagicLinkEmailProps) => (
-  <BrandedEmail
+  <AccountEmail
     preview={`Your sign-in link for ${siteName}`}
     heading={`Sign in to ${siteName}`}
-    footerNote="If you didn't ask to sign in, you can ignore this email."
+    action={{ label: `Sign in to ${siteName}`, url: confirmationUrl }}
+    note="If you didn't try to sign in, you can safely ignore this email."
   >
-    <Text style={text}>
-      Use the button below to sign in. The link works once and expires soon.
+    <Text style={text} className="u-text">
+      Click the button below to sign in. For your security, this link works only once and
+      expires soon.
     </Text>
-    <Button style={button} href={confirmationUrl}>
-      Sign in
-    </Button>
-    <FallbackLink url={confirmationUrl} />
-  </BrandedEmail>
+  </AccountEmail>
 )
 
 export default MagicLinkEmail
