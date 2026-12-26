@@ -5,6 +5,7 @@ on:
       - "src/lib/email-templates/**"
       - "src/routes/lovable/email/**"
       - "src/lib/site.ts"
+      - "src/lib/config.server.ts"
       - "scripts/render-auth-emails.tsx"
       - "scripts/check-auth-emails.mjs"
       - ".github/workflows/auth-emails-check.yml"
@@ -31,7 +32,7 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
       - name: Site name and domain, email preview route
-        run: bun test src/lib/site.test.ts src/lib/email-templates/preview.test.mjs
+        run: bun test src/lib/site.test.ts src/lib/email-templates/preview.test.mjs src/lib/email-templates/runtime-key.test.mjs
       - name: Six emails render with the Uzywa name, logo, link and sender
         run: bun scripts/render-auth-emails.tsx
       - name: Types
@@ -47,3 +48,7 @@ jobs:
           name: auth-emails-preview
           path: output/auth-emails/*.png
           if-no-files-found: ignore
+      - name: Production build, and no server key code in the browser files
+        run: |
+          bun run build
+          if grep -rl "LOVABLE_SEND_URL\|lovableEmailEnv" .output/public; then echo "server email code reached the browser files"; exit 1; fi

@@ -8,6 +8,7 @@ import { RecoveryEmail } from '@/lib/email-templates/recovery'
 import { EmailChangeEmail } from '@/lib/email-templates/email-change'
 import { ReauthenticationEmail } from '@/lib/email-templates/reauthentication'
 import { SITE_NAME, SITE_URL } from '@/lib/site'
+import { lovableEmailEnv } from '@/lib/email-templates/email-env.server'
 
 const EMAIL_TEMPLATES: Record<string, React.ComponentType<any>> = {
   signup: SignupEmail,
@@ -63,7 +64,7 @@ export const Route = createFileRoute("/lovable/email/auth/preview")({
   server: {
     handlers: {
       POST: async ({ request }) => {
-        const apiKey = process.env['LOVABLE_API_KEY']
+        const { apiKey } = await lovableEmailEnv()
 
         if (!apiKey) {
           return Response.json(

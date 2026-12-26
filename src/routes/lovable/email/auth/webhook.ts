@@ -8,6 +8,7 @@ import { RecoveryEmail } from '@/lib/email-templates/recovery'
 import { EmailChangeEmail } from '@/lib/email-templates/email-change'
 import { ReauthenticationEmail } from '@/lib/email-templates/reauthentication'
 import { SITE_DOMAIN, SITE_NAME, SITE_URL } from '@/lib/site'
+import { lovableEmailEnv } from '@/lib/email-templates/email-env.server'
 
 // Configuration. The name and the links in every email come from the site config.
 // SENDER_DOMAIN must be exactly the domain set up and Active under More > Emails in Lovable
@@ -18,11 +19,11 @@ const FROM_DOMAIN = SITE_DOMAIN
 
 // The SDK handler owns verification, dispatch, and retry semantics; this file
 // owns only the email decisions: subjects, templates, and per-type props.
-const createHandler = () => createAuthEmailHandler({
-  apiKey: process.env['LOVABLE_API_KEY']!,
+const createHandler = (apiKey: string, sendUrl: string | undefined) => createAuthEmailHandler({
+  apiKey,
   from: `${SITE_NAME} <noreply@${FROM_DOMAIN}>`,
   senderDomain: SENDER_DOMAIN,
-  sendUrl: process.env['LOVABLE_SEND_URL'],
+  sendUrl,
   emails: {
     signup: {
       subject: 'Verify your email for Uzywa',
@@ -78,17 +79,20 @@ const createHandler = () => createAuthEmailHandler({
   },
 })
 
-let cachedHandler: ReturnType<typeof createHandler> | null = null
+// Built once per key: a handler is never cached without a key, and a changed key rebuilds it.
+let cached: { key: string; handler: ReturnType<typeof createHandler> } | null = null
 
 export const Route = createFileRoute("/lovable/email/auth/webhook")({
   server: {
     handlers: {
-      POST: ({ request }) => {
-        if (!process.env['LOVABLE_API_KEY']) {
+      POST: async ({ request }) => {
+        const { apiKey, sendUrl } = await lovableEmailEnv()
+        if (!apiKey) {
           return new Response('Email sending is not configured', { status: 503 })
         }
-        cachedHandler ??= createHandler()
-        return cachedHandler(request)
+        const key = `${apiKey}\n${sendUrl ?? ''}`
+        if (cached?.key !== key) cached = { key, handler: createHandler(apiKey, sendUrl) }
+        return cached.handler(request)
       },
     },
   },
