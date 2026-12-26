@@ -1,7 +1,15 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import test from "node:test";
-import { KEY_LETTERS, PIECE, pieceName, readClips, readStretch } from "./voice-files.ts";
+import {
+  clipUrl,
+  KEY_LETTERS,
+  PIECE,
+  pieceName,
+  readClips,
+  readStretch,
+  VOICE_FILES,
+} from "./voice-files.ts";
 
 test("a stretch is read only when it makes sense and stays inside one piece", () => {
   assert.deepEqual(readStretch("0-99"), [0, 99]);
@@ -33,5 +41,32 @@ test("every recording that the site lists can be asked for", () => {
       assert.equal(key.length, KEY_LETTERS);
       assert.ok(readStretch(`${from}-${to}`), `${key} crosses a cut`);
     }
+  }
+});
+
+test("each file names its own release, and the German and English ones stay where they are", () => {
+  assert.equal(VOICE_FILES["clips-de"], "shadowing-voice-v1/clips-de.bin");
+  assert.equal(VOICE_FILES["model-en"], "shadowing-voice-v1/en.onnx");
+  for (const place of Object.values(VOICE_FILES))
+    assert.match(place, /^[a-z]+-voice-v\d+\/[a-z0-9-]+\.(bin|onnx)$/);
+});
+
+test("Armenian: a listed clip has an address, one that is not recorded has none", async () => {
+  const real = globalThis.fetch;
+  let lists = 0;
+  globalThis.fetch = (async (address: string) => {
+    lists += 1;
+    return address === "/voice/hy.txt"
+      ? new Response("abcdefg 100\nhijklmn 50")
+      : new Response("", { status: 404 });
+  }) as typeof fetch;
+  try {
+    assert.equal(await clipUrl("hijklmnopq", "hy"), "/api/voice/clips-hy-1/100-149");
+    assert.equal(await clipUrl("zzzzzzzzzz", "hy"), null);
+    assert.equal(lists, 1);
+    // No list at all (nothing recorded yet) is the same as "not recorded".
+    assert.equal(await clipUrl("hijklmnopq", "en"), null);
+  } finally {
+    globalThis.fetch = real;
   }
 });

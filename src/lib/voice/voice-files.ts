@@ -1,21 +1,31 @@
-// Where the free voice's big files are: one release of the site's own public repository, reached
+// Where the free voice's big files are: releases of the site's own public repository, reached
 // through /api/voice (src/routes/api/voice), a stretch of a file at a time. Nobody has to copy
 // anything: a page that is live can speak. The site also keeps its own copy, piece by piece, in the
 // word-audio storage (see `keep` in that route), for the day the repository is not public.
 import type { VoiceLang } from "./phonemes.ts";
 
-export const VOICE_RELEASE =
-  "https://github.com/abdalrhmanshahin391-pixel/newppp-021b6845/releases/download/shadowing-voice-v1";
+export const VOICE_RELEASES =
+  "https://github.com/abdalrhmanshahin391-pixel/newppp-021b6845/releases/download";
+
+/** Languages with recorded clips. Armenian has only these: no model of its voice for the device. */
+export type ClipLang = VoiceLang | "hy";
 
 /**
  * The only files /api/voice hands out: every recorded clip end to end, and the voice models. What
  * it answers is kept for good, so a changed file needs a new name on the left.
  */
 export const VOICE_FILES: Record<string, string> = {
-  "clips-de": "clips-de.bin",
-  "clips-en": "clips-en.bin",
-  "model-de": "de.onnx",
-  "model-en": "en.onnx",
+  "clips-de": "shadowing-voice-v1/clips-de.bin",
+  "clips-en": "shadowing-voice-v1/clips-en.bin",
+  "model-de": "shadowing-voice-v1/de.onnx",
+  "model-en": "shadowing-voice-v1/en.onnx",
+  "clips-hy-1": "armenian-voice-v1/clips-hy-1.bin",
+};
+/** The file that public/voice/<lang>.txt lists. New recordings go in under a new number. */
+const CLIPS_FILE: Record<ClipLang, string> = {
+  de: "clips-de",
+  en: "clips-en",
+  hy: "clips-hy-1",
 };
 /** The files are cut here: the storage takes no larger file, and no stretch crosses a cut. */
 export const PIECE = 1_900_000;
@@ -56,9 +66,9 @@ export function readClips(list: string): Clips {
   return clips;
 }
 
-const lists = new Map<VoiceLang, Promise<Clips>>();
+const lists = new Map<ClipLang, Promise<Clips>>();
 /** The address of a text's recording, or null when nobody recorded it. */
-export async function clipUrl(key: string, lang: VoiceLang): Promise<string | null> {
+export async function clipUrl(key: string, lang: ClipLang): Promise<string | null> {
   let list = lists.get(lang);
   if (!list) {
     list = fetch(`/voice/${lang}.txt`).then(async (response) => {
@@ -69,5 +79,5 @@ export async function clipUrl(key: string, lang: VoiceLang): Promise<string | nu
     list.catch(() => lists.delete(lang));
   }
   const place = (await list.catch(() => null))?.get(key.slice(0, KEY_LETTERS));
-  return place ? stretchUrl(`clips-${lang}`, ...place) : null;
+  return place ? stretchUrl(CLIPS_FILE[lang], ...place) : null;
 }

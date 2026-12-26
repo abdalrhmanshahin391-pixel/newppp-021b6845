@@ -3,13 +3,14 @@
 // 1. recorded once by scripts/voice-library: /api/voice, or beside the site for Repeat's sentences;
 // 2. made on the learner's own device by the very same voice, once that voice is on it (maker.ts);
 // 3. the browser's own voice, at once, while the free voice is still on its way or cannot come.
-// No paid voice is ever asked.
+// No paid voice is ever asked. Armenian has only the first: where nothing is recorded, sayText answers
+// "blocked" and says nothing, since a browser without an Armenian voice reads the letters wrongly.
 import { textKey, type ShadowLang } from "@/lib/shadowing/cards";
 import { clipWords, guessWords, type WordTimes } from "@/lib/shadowing/clip";
 import { browserVoice, playClip, wavFile } from "./audio";
 import { BUNDLED } from "./bundled";
 import { hurryClip, makeClip } from "./maker";
-import { clipUrl } from "./voice-files";
+import { clipUrl, type ClipLang } from "./voice-files";
 
 export const SLOW = 0.75;
 /** The recordings are MP3 of 48 kbit a second. */
@@ -29,10 +30,10 @@ function clipOf(text: string, file: Blob, seconds: number, times: WordTimes | nu
   };
 }
 
-async function recorded(text: string, lang: ShadowLang): Promise<Clip | null> {
+async function recorded(text: string, lang: ClipLang): Promise<Clip | null> {
   try {
     const key = textKey(text);
-    const address = BUNDLED[lang].includes(key)
+    const address = lang !== "hy" && BUNDLED[lang].includes(key)
       ? `/voice/${lang}/${key}.mp3`
       : await clipUrl(key, lang);
     if (!address) return null;
@@ -46,7 +47,8 @@ async function recorded(text: string, lang: ShadowLang): Promise<Clip | null> {
   }
 }
 
-async function made(text: string, lang: ShadowLang, bring: boolean): Promise<Clip | null> {
+async function made(text: string, lang: ClipLang, bring: boolean): Promise<Clip | null> {
+  if (lang === "hy") return null;
   const clip = await makeClip(text, lang, bring);
   if (!clip) return null;
   const file = wavFile(clip.audio, clip.rate);
@@ -59,7 +61,7 @@ type Bring = { bring?: boolean };
 /** Starts getting a text's voice ready (call for the next cards while this one plays). */
 export function prepareVoice(
   text: string,
-  lang: ShadowLang,
+  lang: ClipLang,
   { bring = true }: Bring = {},
 ): Promise<Clip | null> {
   const id = `${lang}:${text}`;
@@ -95,7 +97,7 @@ export type SaidBy = "voice" | "browser";
  */
 export async function sayText(
   text: string,
-  lang: ShadowLang,
+  lang: ClipLang,
   opts: {
     signal: AbortSignal;
     pace?: number;
@@ -106,7 +108,7 @@ export async function sayText(
 ): Promise<"said" | "stopped" | "blocked"> {
   const { signal, pace = 1, onStart, onWord, bring } = opts;
   const job = prepareVoice(text, lang, { bring });
-  hurryClip(text, lang);
+  if (lang !== "hy") hurryClip(text, lang);
   const clip = await Promise.race([
     job,
     new Promise<null>((resolve) => setTimeout(() => resolve(null), PATIENCE_MS)),
@@ -124,7 +126,8 @@ export async function sayText(
         if (started !== last) onWord?.((last = started));
       },
     });
-  } else {
+  } else if (lang === "hy") heard = false;
+  else {
     onStart?.("browser");
     heard = await browserVoice(text, lang, { signal, pace, onWord });
   }
