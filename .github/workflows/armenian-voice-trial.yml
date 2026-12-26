@@ -7,7 +7,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: armenian-voice-trial
+  group: armenian-voice-trial-${{ github.sha }}
   cancel-in-progress: true
 jobs:
   trial:
@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        engine: [people, silero, sonabo]
+        engine: [silero]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

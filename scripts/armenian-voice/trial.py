@@ -65,14 +65,25 @@ if engine == "people":
 
 if engine == "silero":
     urllib.request.urlretrieve("https://models.silero.ai/models/tts/ru/v5_cis_base_nostress.pt", "voice.pt")
-    z = zipfile.ZipFile("voice.pt")
-    src = z.read([n for n in z.namelist() if n.endswith("multi_acc_v3_package.py")][0]).decode()
-    print(src[:16000])
     model = torch.package.PackageImporter("voice.pt").load_pickle("tts_models", "model")
+    p = model.packages[0]
+    for k, v in vars(p).items():
+        if re.search(r"[\u0531-\u0587]", str(v)): print("ATTR", k, str(v)[:3000])
+    base = lambda t: re.sub(r"[՛՜՞]", "", t.lower()).replace("։", "?" if "՞" in t else ".").replace("՝", ",")
+    def by_sound(t, first_e="յէ", first_o="վօ"):
+        def one(m):
+            w = m[0]
+            w = w.replace("ու", "\1")
+            if w in ("եմ", "ենք", "եք", "են", "ես"): w = "է" + w[1:]
+            if w[0] == "ե": w = first_e + w[1:]
+            if w[0] == "ո" and w not in ("ով", "ովքեր"): w = first_o + w[1:]
+            if w[0] == "և": w = "յէվ" + w[1:]
+            return w.replace("և", "էվ").replace("ե", "է").replace("ո", "օ").replace("\1", "ու")
+        return re.sub(r"[ա-և]+", one, base(t))
     ways = {
-        "marks out, ? where asked": lambda t: re.sub(r"[՛՜՞]", "", t).replace("։", "?" if "՞" in t else ".").replace("՝", ","),
-        "marks out, always .": lambda t: re.sub(r"[՛՜՞]", "", t).replace("։", ".").replace("՝", ","),
-        "with a full stop always": lambda t: (lambda s: s if s[-1] in ".?" else s + ".")(re.sub(r"[՛՜՞]", "", t).replace("։", "?" if "՞" in t else ".").replace("՝", ",")),
+        "ե said է": lambda t: re.sub(r"(?<=[ա-և])ե", "է", base(t)),
+        "by sound": by_sound,
+        "by sound, first ե left": lambda t: by_sound(t, first_e="ե"),
     }
     for name, way in ways.items():
         pairs, failed, start = [], 0, time.time()
