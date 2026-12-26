@@ -2303,6 +2303,28 @@ export type Database = {
         }
         Relationships: []
       }
+      emith_admin_tests: {
+        Row: {
+          active: boolean
+          run: number
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          active?: boolean
+          run?: number
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          active?: boolean
+          run?: number
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       emith_board_charges: {
         Row: {
           amount: number
@@ -9771,6 +9793,7 @@ export type Database = {
         Args: { p_milli: number; p_period: string; p_user: string }
         Returns: number
       }
+      emith_admin_test_set: { Args: { p_on: boolean }; Returns: Json }
       emith_board_charge: {
         Args: { p_ref: string; p_session: string; p_tokens: number }
         Returns: Json
@@ -9800,6 +9823,7 @@ export type Database = {
         Returns: Json
       }
       emith_hold_size: { Args: { p_tool: string }; Returns: number }
+      emith_is_test_period: { Args: { p_period: string }; Returns: boolean }
       emith_meter_read: { Args: Record<PropertyKey, never>; Returns: Json }
       emith_meter_set: {
         Args: {
@@ -9844,6 +9868,12 @@ export type Database = {
           p_reasoning: number
           p_user: string
         }
+        Returns: Json
+      }
+      emith_test_cap: { Args: Record<PropertyKey, never>; Returns: number }
+      emith_test_period: { Args: { p_user: string }; Returns: string }
+      emith_test_report: {
+        Args: { p_period: string; p_user: string }
         Returns: Json
       }
       emith_usage_summary: { Args: { p_since: string }; Returns: Json }
