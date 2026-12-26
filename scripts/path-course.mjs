@@ -1,7 +1,7 @@
 // Builds one language's course from the readable source in supabase/<name>-course/<level>/uNN.txt: its
-// lessons, words stops, exercise stops, study pages and migrations. The French and Spanish courses
-// (build-french-course-sql.mjs, build-spanish-course-sql.mjs) each hand over what is theirs: codes,
-// articles, spacing and the few words the pages show in the language.
+// lessons, words stops, exercise stops, study pages and migrations. The French, Spanish and Armenian
+// courses (build-<name>-course-sql.mjs) each hand over what is theirs: codes, articles, spacing and the
+// few words the pages show in the language.
 //
 // One source line is one thing, its parts split by " | ":
 //   @unit 1 | <arabic> | <english>
@@ -281,7 +281,12 @@ export function makeCourse({
   }
 
   const ARABIC_LETTER = /[\u0600-\u06ff]/;
-  const ANY_LETTER = /[\u0600-\u06ffA-Za-zÀ-ÿœŒ]/;
+  // A letter of a language written from left to right: Latin, or Armenian with its marks.
+  const LTR = "A-Za-zÀ-ÿœŒ\\u0531-\\u0587";
+  const ANY_LETTER = new RegExp(`[\\u0600-\\u06ff${LTR}]`);
+  const HYPHEN_BEFORE = new RegExp(`(^|[^${LTR}0-9_])-(?=[${LTR}])`, "g");
+  const HYPHEN_AFTER = new RegExp(`([${LTR}])-(?![${LTR}0-9_])`, "g");
+  const CLOSING_MARK = new RegExp(`[${LTR}](?:[\\s\\u00a0\\u202f]*[?!…])+`, "g");
 
   /**
    * Arabic shown as plain text: an arrow between two words of the language runs left to right there, and the
@@ -296,17 +301,23 @@ export function makeCourse({
         const latin = (letter) => letter && !ARABIC_LETTER.test(letter);
         return latin(before) && latin(after) ? " → " : arrow;
       })
-      .replace(/(^|[^A-Za-zÀ-ÿœŒ0-9_])-(?=[A-Za-zÀ-ÿœŒ])/g, "$1\u200e-")
-      .replace(/([A-Za-zÀ-ÿœŒ])-(?![A-Za-zÀ-ÿœŒ0-9_])/g, "$1-\u200e")
-      .replace(/[A-Za-zÀ-ÿœŒ](?:[\s\u00a0\u202f]*[?!…])+/g, "$&\u200e");
+      .replace(HYPHEN_BEFORE, "$1\u200e-")
+      .replace(HYPHEN_AFTER, "$1-\u200e")
+      .replace(CLOSING_MARK, "$&\u200e");
   }
 
-  /** Arabic on the study page, whose blocks read left to right: the line keeps its own direction. */
-  const rightToLeft = (ar) => (ARABIC_LETTER.test(ar) ? `\u2067${plainArabic(ar)}\u2069` : ar);
+  /**
+   * Arabic on the study page, whose blocks read left to right: the line keeps its own direction. Chromium
+   * leaves a first letter that comes from another font (Armenian) outside the line, unless a mark is before it.
+   */
+  const rightToLeft = (ar) =>
+    ARABIC_LETTER.test(ar)
+      ? `\u2067${/^[\u0531-\u0587]/.test(ar) ? "\u200f" : ""}${plainArabic(ar)}\u2069`
+      : ar;
 
   /** The example that shows a rule: the one sharing most of the rule's words, each used once. */
   function exampleFor(rule, examples, used) {
-    const wordsOf = (value) => new Set(value.toLowerCase().match(/[a-zà-ÿœ]+/g) ?? []);
+    const wordsOf = (value) => new Set(value.toLowerCase().match(/[a-zà-ÿœ\u0561-\u0587]+/g) ?? []);
     const said = wordsOf(rule);
     let best = null;
     for (const [i, example] of examples.entries()) {

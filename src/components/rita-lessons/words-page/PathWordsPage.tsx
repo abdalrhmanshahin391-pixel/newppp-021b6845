@@ -4,7 +4,9 @@
 // say it), then a result with the words learnt and the ones to go over. It shares the quiz page's
 // shell and look (path-quiz-page.css) and the film page's stages and match board.
 import {
+  createContext,
   useCallback,
+  useContext,
   useEffect,
   useLayoutEffect,
   useMemo,
@@ -39,6 +41,7 @@ import {
   buildWordSteps,
   cleanStopSentences,
   cleanStopWords,
+  exercisesHeard,
   gapIn,
   sameSentence,
   sentencePool,
@@ -61,8 +64,10 @@ import {
   type WordStage,
   type WordStep,
 } from "@/lib/path-words";
+import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "../ArmenianSound";
 import { FilmSpeaking } from "../FilmSpeaking";
 import { wakeAudio } from "@/lib/voice/audio";
+import { canSay } from "@/lib/voice/device-voice";
 import { prepareWord, sayWord, stopWordVoice } from "./word-voice";
 import "../quiz-page/path-quiz-page.css";
 import "../clips-page/path-clips-page.css";
@@ -85,6 +90,9 @@ const STAGES: { id: WordStage; en: string; ar: string }[] = [
   { id: "practise", en: "Practise", ar: "تمرّن" },
 ];
 const KEYS = "ABCD";
+
+/** False when nothing on this device can say the stop's language: no speakers, no listening questions. */
+const Voiced = createContext(true);
 
 function useCopy(): Copy {
   const ar = useUiLanguage() === "ar";
@@ -202,7 +210,18 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
   }
 
   const BackIcon = ar ? ArrowRight : ArrowLeft;
-  const loading = stop.isPending || saved.isPending;
+  const armenian = useArmenianSound(stop.data?.title);
+  const language = stop.data?.language;
+  const [voiced, setVoiced] = useState<boolean | null>(null);
+  useEffect(() => {
+    if (!language) return;
+    let here = true;
+    void canSay(language).then((can) => here && setVoiced(can));
+    return () => {
+      here = false;
+    };
+  }, [language]);
+  const loading = stop.isPending || saved.isPending || (!!saved.data && voiced === null);
   const failed = stop.error ?? saved.error;
 
   return (
@@ -220,6 +239,14 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
         <p className="pqp-name" dir="auto">
           {stop.data?.title || t("Words", "كلمات")}
         </p>
+        {stop.data?.language === "hy" && (
+          <SoundSwitch
+            on={armenian.on}
+            onToggle={armenian.toggle}
+            label={t("Sound", "اللفظ")}
+            hint={t("The words in Latin letters", "الكلمات بحروف لاتينية")}
+          />
+        )}
         <button
           type="button"
           className="pqp-icon"
@@ -256,17 +283,21 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
           t={t}
         />
       ) : (
-        <Session
-          key={saved.data.version}
-          words={saved.data.words}
-          sentences={saved.data.sentences}
-          exercises={saved.data.exercises}
-          language={stop.data?.language ?? "en"}
-          title={stop.data?.title ?? ""}
-          t={t}
-          setLeaveCheck={(check) => (leaveCheck.current = check)}
-          onBack={back}
-        />
+        <ArmenianSounds on={armenian.on}>
+          <Voiced.Provider value={voiced !== false}>
+            <Session
+              key={saved.data.version}
+              words={saved.data.words}
+              sentences={saved.data.sentences}
+              exercises={exercisesHeard(saved.data.exercises, voiced !== false)}
+              language={stop.data?.language ?? "en"}
+              title={stop.data?.title ?? ""}
+              t={t}
+              setLeaveCheck={(check) => (leaveCheck.current = check)}
+              onBack={back}
+            />
+          </Voiced.Provider>
+        </ArmenianSounds>
       )}
     </main>
   );
@@ -635,6 +666,7 @@ function VoiceButton({
   big?: boolean;
 }) {
   const [on, setOn] = useState(false);
+  if (!useContext(Voiced)) return null;
   return (
     <button
       type="button"
@@ -656,6 +688,19 @@ function VoiceButton({
       )}
       {slow && !big && <span>{t("Slow", "ببطء")}</span>}
     </button>
+  );
+}
+
+/** Said once, on the first card, where the device has no voice for the language. */
+function NoVoiceNote({ t }: { t: Copy }) {
+  if (useContext(Voiced)) return null;
+  return (
+    <p className="pwp-novoice">
+      {t(
+        "This device has no Armenian voice. “Sound”, at the top, writes how each word is said.",
+        "جهازك ما فيه صوت أرمني. زر «اللفظ» فوق بيكتبلك كيف بتنقال كل كلمة.",
+      )}
+    </p>
   );
 }
 
@@ -782,6 +827,7 @@ function LearnCard({
           <ArticleChip word={word} />
           <h1 className="pwp-word">{word.word}</h1>
         </div>
+        <SoundLine text={word.word} />
         {word.plural && (
           <p className="pwp-plural" dir="ltr" lang="de">
             <span>{t("Plural", "الجمع")}</span> die {word.plural}
@@ -791,6 +837,7 @@ function LearnCard({
           <SayButton word={word} language={language} t={t} />
           <SayButton word={word} language={language} t={t} slow />
         </div>
+        {!canGoBack && <NoVoiceNote t={t} />}
         <p className="pwp-meaning" dir={meaningDir()} lang={meaningLang()}>
           {word.meaning}
         </p>
@@ -803,6 +850,7 @@ function LearnCard({
             <div>
               <p dir="ltr" lang={language}>
                 <Marked text={word.example} focus={word.word} />
+                <SoundLine text={word.example} />
               </p>
               {word.example_ar && (
                 <p dir={meaningDir()} lang={meaningLang()}>
@@ -864,6 +912,7 @@ function OptionList({
   choice,
   right,
   mark,
+  hideSound = false,
   t,
   onPick,
 }: {
@@ -871,6 +920,8 @@ function OptionList({
   choice: number | null;
   right: number;
   mark?: Mark;
+  /** «Listen and choose»: how a choice is said would be the answer. */
+  hideSound?: boolean;
   t: Copy;
   onPick: (index: number) => void;
 }) {
@@ -908,6 +959,7 @@ function OptionList({
             <span className="pqp-key">{KEYS[i]}</span>
             <span className="pqp-text" dir={option.dir} lang={option.lang}>
               {option.text}
+              {!hideSound && <SoundLine text={option.text} />}
             </span>
             {state === "right" && <Check className="pqp-mark" size={22} aria-hidden="true" />}
             {state === "wrong" && <X className="pqp-mark" size={22} aria-hidden="true" />}
@@ -1018,6 +1070,7 @@ function Choice({
               <ArticleChip word={word} />
               <span className="pwp-word">{word.word}</span>
             </div>
+            <SoundLine text={word.word} />
             <SayButton word={word} language={language} t={t} />
           </div>
         </>
@@ -1058,6 +1111,7 @@ function Choice({
                 {mark ? right.word : " "}
               </span>
               {step.after}
+              <SoundLine text={mark ? word.example : `${step.before}…${step.after}`} />
             </p>
             {word.example_ar && (
               <p className="pwp-sentence-ar" dir={meaningDir()} lang={meaningLang()}>
@@ -1078,6 +1132,7 @@ function Choice({
         choice={choice}
         right={step.options.indexOf(step.word)}
         mark={mark}
+        hideSound={step.type === "listen" && !mark}
         t={t}
         onPick={pick}
       />
@@ -1144,6 +1199,7 @@ function SentenceCard({
         <h1 className="pwp-sentence-big" dir="ltr" lang={language}>
           <Marked text={item.text} focus={item.focus} />
         </h1>
+        <SoundLine text={item.text} />
         <div className="pwp-says">
           <SentenceVoice item={item} language={language} t={t} />
           <SentenceVoice item={item} language={language} t={t} slow />
@@ -1236,6 +1292,7 @@ function SentenceChoice({
           <div className="pwp-prompt pwp-prompt-sentence">
             <p className="pwp-sentence" dir="ltr" lang={language}>
               <Marked text={item.text} focus={item.focus} />
+              <SoundLine text={item.text} />
             </p>
             <div className="pwp-says">
               <SentenceVoice item={item} language={language} t={t} />
@@ -1253,6 +1310,7 @@ function SentenceChoice({
                 {mark ? item.focus : " "}
               </span>
               {step.after}
+              <SoundLine text={mark ? item.text : `${step.before}…${step.after}`} />
             </p>
             <p className="pwp-sentence-ar" dir={meaningDir()} lang={meaningLang()}>
               {item.meaning}
@@ -1374,6 +1432,7 @@ function SentenceOrder({
             onClick={() => setPlaced(placed.filter((value) => value !== at))}
           >
             {step.tiles[at]}
+            <SoundLine text={step.tiles[at]} />
           </button>
         ))}
       </div>
@@ -1391,6 +1450,7 @@ function SentenceOrder({
             }}
           >
             {word}
+            <SoundLine text={word} />
           </button>
         ))}
       </div>
@@ -1515,6 +1575,7 @@ function Match({
               onClick={() => pickWord(i)}
             >
               {shown(words[i])}
+              <SoundLine text={words[i].word} />
             </button>
           ))}
         </div>
@@ -1660,6 +1721,7 @@ function Letters({
             answer={
               <span dir="ltr" lang={language}>
                 {shown(word)}
+                <SoundLine text={word.word} />
               </span>
             }
           />
@@ -1695,6 +1757,7 @@ function Speak({
   onNext: () => void;
 }) {
   const [stream, setStream] = useState<MediaStream | null>(null);
+  const voiced = useContext(Voiced);
   useEffect(() => {
     const timer = window.setTimeout(() => void sayWord(shown(word), language), 300);
     return () => window.clearTimeout(timer);
@@ -1703,10 +1766,12 @@ function Speak({
     <>
       <h1 className="pcp-title pwp-title">{t("Say it", "قولها بصوتك")}</h1>
       <p className="pcp-hint">
-        {t(
-          "Listen, record yourself, then play both and compare.",
-          "اسمع، سجّل صوتك، وبعدين قارن بين الثنين.",
-        )}
+        {voiced
+          ? t(
+              "Listen, record yourself, then play both and compare.",
+              "اسمع، سجّل صوتك، وبعدين قارن بين الثنين.",
+            )
+          : t("Read it aloud, then listen to yourself.", "اقرأها بصوتك، وبعدين اسمع حالك.")}
       </p>
       <div className="pwp-card pwp-card-say" data-article={word.article ?? undefined}>
         {word.emoji && (
@@ -1718,6 +1783,7 @@ function Speak({
           <ArticleChip word={word} />
           <span className="pwp-word">{word.word}</span>
         </div>
+        <SoundLine text={word.word} />
         <p className="pwp-meaning" dir={meaningDir()} lang={meaningLang()}>
           {word.meaning}
         </p>

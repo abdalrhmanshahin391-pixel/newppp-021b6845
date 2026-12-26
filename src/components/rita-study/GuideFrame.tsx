@@ -94,11 +94,16 @@ export const GuideFrame = forwardRef<
     title: string;
     /** The free conversation's board, just written: its parts come in one after another. */
     reveal?: boolean;
+    /** Armenian: how the words are said shows under them (`data-sound` in the document). */
+    sound?: boolean;
     onLoad?: (doc: Document) => void;
     /** Called (at most once per frame) when the reading place changes, with the sheet's y in view. */
     onScroll?: (readingY: number) => void;
   }
->(function GuideFrame({ content, title, reveal: arrive = false, onLoad, onScroll }, ref) {
+>(function GuideFrame(
+  { content, title, reveal: arrive = false, sound = false, onLoad, onScroll },
+  ref,
+) {
   const scroller = useRef<HTMLDivElement | null>(null);
   const stage = useRef<HTMLDivElement | null>(null);
   const frame = useRef<HTMLIFrameElement | null>(null);
@@ -309,6 +314,15 @@ export const GuideFrame = forwardRef<
 
   paginateRef.current = paginate;
 
+  // The sound lines come and go in the document itself, so the learner keeps their page.
+  useEffect(() => {
+    const root = frame.current?.contentDocument?.documentElement;
+    if (!root || root.hasAttribute("data-sounds") === sound) return;
+    root.toggleAttribute("data-sounds", sound);
+    measure();
+    paginateRef.current();
+  }, [measure, sound]);
+
   /** A piece on another page: turn to that page first (the pieces of other pages are hidden). */
   const reveal = useCallback(
     (element: Element | null) => {
@@ -486,6 +500,7 @@ export const GuideFrame = forwardRef<
     if (!doc || handed.current === doc || !doc.querySelector("[data-seg]")) return;
     handed.current = doc;
     listen(doc);
+    doc.documentElement.toggleAttribute("data-sounds", sound);
     if (slides.length > 1) doc.documentElement.dataset.slide = String(current.current);
     measure();
     fit();

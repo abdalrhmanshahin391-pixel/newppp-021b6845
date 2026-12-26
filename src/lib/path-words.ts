@@ -132,6 +132,11 @@ export function wordExerciseList(saved: readonly string[] | null | undefined): W
   return picked.length ? picked : [...WORD_EXERCISES];
 }
 
+/** The exercises a learner can do on a device that has no voice for the language: none that is heard. */
+export function exercisesHeard(exercises: WordExercise[], voiced: boolean): WordExercise[] {
+  return voiced ? exercises : exercises.filter((exercise) => exercise !== "listen");
+}
+
 const AUDIO_PATH = /^words\/[0-9a-f-]{36}\/[a-z0-9-]{1,60}\.mp3$/;
 const WORD_ID = /^[a-z0-9-]{4,40}$/;
 const PICTURE = /\p{Extended_Pictographic}/u;
@@ -151,6 +156,11 @@ function text(value: unknown, max: number): string {
     .trim()
     .slice(0, max);
 }
+
+/** Armenian's question, stress and exclamation marks stand over a vowel inside the word: «ի՞նչ», «արի՛». */
+const MARKS = "\\u055B\\u055C\\u055E";
+const ARMENIAN_MARKS = new RegExp(`[${MARKS}]`, "g");
+const ARMENIAN_LETTER = /[\u0531-\u0556\u0561-\u0587]/;
 
 function newId(): string {
   return globalThis.crypto?.randomUUID?.() ?? `w-${Math.random().toString(36).slice(2, 12)}`;
@@ -248,13 +258,18 @@ export function cleanStopSentences(list: unknown): StopSentence[] {
   return sentences;
 }
 
-/** Comparable form of a word or meaning: case, spacing, edge punctuation and ß/ss ignored. */
+/**
+ * Comparable form of a word or meaning: case, spacing, edge punctuation, ß/ss, and the Armenian
+ * marks written over a vowel (ի՞նչ) with its two ways of writing և ignored.
+ */
 export function wordKey(value: string): string {
   return value
     .normalize("NFC")
     .toLowerCase()
     .replace(/ß/g, "ss")
-    .replace(/^[\s"'“”„«»().,!?;:¿¡-]+|[\s"'“”„«»().,!?;:¿¡-]+$/g, "")
+    .replace(ARMENIAN_MARKS, "")
+    .replace(/ե[ւվ]/g, "և")
+    .replace(/^[\s"'“”„«»().,!?;:¿¡։՝-]+|[\s"'“”„«»().,!?;:¿¡։՝-]+$/g, "")
     .replace(/\s+/g, " ");
 }
 
@@ -429,7 +444,8 @@ export function wordOptions(
 
 /** The letters of a word in a mixed order that is never the word itself. Null: not a fit. */
 export function letterTiles(word: string, random: () => number = Math.random): string[] | null {
-  const letters = [...word.toLocaleLowerCase()];
+  // Armenian's ու is one letter of its alphabet, so it is one tile.
+  const letters: string[] = word.toLowerCase().match(/ու|./gsu) ?? [];
   if (letters.length < 3 || letters.length > 12 || /[\s\d]/.test(word)) return null;
   if (new Set(letters).size < 2) return null;
   for (let attempt = 0; attempt < 12; attempt++) {
@@ -445,10 +461,13 @@ export function gapIn(
   word: string,
 ): { before: string; after: string; found: string } | null {
   if (!sentence || !word) return null;
-  const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const match = new RegExp(`(^|[^\\p{L}\\p{N}])(${escaped})(?=$|[^\\p{L}\\p{N}])`, "iu").exec(
-    sentence,
-  );
+  const escape = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  // An Armenian word is still itself when the sentence puts a mark over one of its vowels.
+  const escaped = ARMENIAN_LETTER.test(word)
+    ? [...word].map((letter) => `${escape(letter)}[${MARKS}]?`).join("")
+    : escape(word);
+  const inside = `\\p{L}\\p{N}${MARKS}`;
+  const match = new RegExp(`(^|[^${inside}])(${escaped})(?=$|[^${inside}])`, "iu").exec(sentence);
   if (!match) return null;
   const at = match.index + match[1].length;
   return {

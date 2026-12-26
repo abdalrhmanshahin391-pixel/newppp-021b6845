@@ -564,6 +564,10 @@ Page `#fff`; dark device screen `linear-gradient(162deg, #26252e, #121117)`.
   Noto Sans Arabic so the page and the PDF stay identical. Any new font file must pass the browser
   font sanitizer (OTS; Firefox drops a layout table it rejects, which loses the mark placement): the
   Graphik files were rebuilt with fontTools so their coverage tables are sorted.
+- Armenian (U+0530–058F and its ligatures): Noto Sans Armenian (OFL), one variable file in
+  `src/assets/fonts`, declared twice inside "Uzyra Arabic" (400 and 700, the same two weights as
+  Graphik, or the browser stops joining the faces). A visitor downloads it only when Armenian is on
+  the page. The guide sheet embeds the same file.
 - h1 48/52 on phones, 64/68 from 1024px. h2 line-height 1.08.
 - Body 16px minimum for anything the learner reads or types (no smaller inputs: iOS zooms).
   Helper text 12–14px only for secondary notes.
@@ -1872,6 +1876,22 @@ cards, cube reactions, result) with the film page's stage pills and match board.
   kinds join), and «انشر المحطة». At least 3 words, at most 20; at most 10 sentences.
 - Motion is transform and opacity only, once per step (no per-frame work); reduced motion turns
   off the card rise, pops, waves and shakes, and the count-up.
+
+### The sound line (Armenian only)
+
+Arabic readers do not know the Armenian letters yet, so an Armenian lesson can write how each text
+sounds in Latin letters under it (`barev`, `inch’pes? es.`: the question mark stays on the word that carries it), made by `src/lib/armenian.ts`, never typed
+by hand and never stored. `ArmenianSound.tsx` holds the line and its switch, for the words page, the
+quiz page, the lesson conversation and its exercise window, and the study page's sheet.
+
+- **Line:** under the Armenian text, muted ink, 13–19px by the size of the text above it, always
+  left to right, never bold, no brackets. A text that is only single letters gets none.
+- **Switch:** one 36px pill in the page's top bar («اللفظ» / "Sound", `aria-pressed`; ink fill when
+  on). On by default in A1 and off above it; the learner's own choice is kept on the device
+  (`rita_armenian_sound`) for every level.
+- **Never where it gives the answer away:** the letters question, a listening question before it is
+  marked, and a gap (the line reads the gap as a gap) show no sound of the answer.
+- Armenian text is never set in capitals by CSS and never slanted.
 
 ## Lesson exercise window
 

@@ -208,9 +208,9 @@ export function QuestionPreview() {
                 <p dir={lang === "ar" ? "rtl" : "ltr"}>
                   {lang === "ar"
                     ? question.why.ar
-                        .split(/(-?[A-Za-z]+(?:[ /.-]+[A-Za-z]+)*\.?)/g)
+                        .split(/(-?[A-Za-zԱ-և]+(?:[ /.-]+[A-Za-zԱ-և]+)*[.։]?)/g)
                         .map((part, index) =>
-                          /[A-Za-z]/.test(part) ? (
+                          /[A-Za-zԱ-և]/.test(part) ? (
                             <bdi dir="ltr" key={index}>
                               {part}
                             </bdi>

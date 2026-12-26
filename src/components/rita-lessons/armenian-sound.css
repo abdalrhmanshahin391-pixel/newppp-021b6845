@@ -1,0 +1,92 @@
+/* The sound line under an Armenian text (ArmenianSound.tsx) and the pill that shows or hides it. */
+
+.hy-sound {
+  display: block;
+  margin-top: 3px;
+  color: var(--pp-muted, #5c5b6b);
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.4;
+  text-transform: none;
+  overflow-wrap: anywhere;
+}
+.hy-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 0 13px;
+  border: 1px solid var(--pp-line, #dcdce5);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--pp-muted, #5c5b6b);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background-color 0.18s,
+    color 0.18s;
+}
+/* The finger gets 44px, the eye 36. */
+.hy-switch::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+}
+.hy-switch {
+  position: relative;
+}
+.hy-switch[aria-pressed="true"] {
+  border-color: var(--pp-ink, #121117);
+  background: var(--pp-ink, #121117);
+  color: #fff;
+}
+.hy-switch:focus-visible {
+  outline: 2px solid var(--pp-ink, #121117);
+  outline-offset: 2px;
+}
+
+/* The words and quiz pages: the pill stands beside the sound button. */
+.pqp-top:has(.hy-switch) {
+  grid-template-columns: 44px 1fr auto 44px;
+}
+.pwp-head + .hy-sound,
+.pwp-card .pwp-head + .hy-sound {
+  font-size: 19px;
+}
+.pwp-sentence-big + .hy-sound,
+.pwp-sentence .hy-sound,
+.pqp-question .hy-sound {
+  font-size: 17px;
+}
+.pwp-prompt .hy-sound {
+  margin-top: 0;
+}
+.pwp-tile.pwp-tile-word:has(.hy-sound) {
+  height: auto;
+  min-height: 52px;
+  padding-block: 5px;
+}
+.pwp-tile .hy-sound {
+  margin: 0;
+  font-family: var(--pqp-font);
+  font-size: 13px;
+  line-height: 1.25;
+}
+.pcp-match-col .hy-sound,
+.pwp-item .hy-sound {
+  margin-top: 1px;
+  font-size: 14px;
+}
+.pqp-text .hy-sound,
+.rita-ex-option .hy-sound {
+  margin-top: 1px;
+  font-size: 15px;
+}
+.rita-ex-tile .hy-sound {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.25;
+}

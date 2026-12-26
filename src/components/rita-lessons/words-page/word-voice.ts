@@ -5,6 +5,7 @@ import { COURSE_LANGUAGES, courseLanguage } from "@/lib/course-language";
 import { soundOn } from "@/components/rita-study/tech-sound";
 import type { ShadowLang } from "@/lib/shadowing/cards";
 import { restAudio, wakeAudio } from "@/lib/voice/audio";
+import { deviceVoice } from "@/lib/voice/device-voice";
 import { prepareVoice, sayText, SLOW } from "@/lib/voice/free-voice";
 
 /** The free voice's name for a lesson's language, or null when it does not speak it. */
@@ -26,12 +27,10 @@ function browserSay(text: string, language: string, slow: boolean) {
   const tag = course ? COURSE_LANGUAGES[course].speech : language;
   utterance.lang = tag;
   utterance.rate = slow ? 0.7 : 0.95;
-  // The country's own voice, else any voice of the language (a phone may have only es-MX or es-US).
-  const voices = synth.getVoices();
-  const speaks = (start: string) =>
-    voices.find((v) => v.lang?.toLowerCase().replace("_", "-").startsWith(start.toLowerCase()));
-  const voice = speaks(tag) ?? speaks(`${language}-`);
+  const voice = deviceVoice(tag);
   if (voice) utterance.voice = voice;
+  // Another language's voice cannot read Armenian letters: better nothing (see canSay).
+  else if (language === "hy") return;
   synth.speak(utterance);
 }
 

@@ -51,6 +51,7 @@ import {
 } from "./radial-items";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
 import { GuideFrame, type GuideFrameHandle } from "./GuideFrame";
+import { SoundSwitch, useArmenianSound } from "@/components/rita-lessons/ArmenianSound";
 import { DEFAULT_ORB, snapToEdge, type OrbPosition } from "./orb-position";
 import { markSelection, readSelection, sectionSegIds, type PageSelection } from "./selection";
 import {
@@ -138,6 +139,9 @@ export function StudyPage({
   const title =
     (learner === "en" && stored.content_en ? lesson.title : lesson.title_ar || lesson.title) ||
     guide.title;
+
+  // Armenian lessons: how the words are said, in Latin letters under them.
+  const armenian = useArmenianSound(lesson.title);
 
   const sections = useMemo(
     () =>
@@ -857,6 +861,7 @@ export function StudyPage({
           ref={frame}
           content={guide.content}
           title={title}
+          sound={lesson.language === "hy" && armenian.on}
           onLoad={onGuideLoad}
           onScroll={onGuideScroll}
         />
@@ -929,6 +934,14 @@ export function StudyPage({
         )}
         <div className="flex-1" />
         <LearnerViewChip />
+        {lesson.language === "hy" && (
+          <SoundSwitch
+            on={armenian.on}
+            onToggle={armenian.toggle}
+            label={tl("اللفظ", "Sound")}
+            hint={tl("الكلمات بحروف لاتينية", "The words in Latin letters")}
+          />
+        )}
         {practiceView && (
           <button
             type="button"

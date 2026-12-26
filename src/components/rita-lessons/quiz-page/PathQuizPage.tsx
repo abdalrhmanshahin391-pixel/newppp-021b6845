@@ -30,6 +30,8 @@ import {
 } from "@/components/rita-study/tech-sound";
 import { LessonCardSave } from "@/components/rita-lessons/LessonCardSave";
 import { quizCards } from "@/lib/lesson-cards";
+import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "../ArmenianSound";
+import { armenianText } from "@/lib/armenian";
 import "./path-quiz-page.css";
 
 type Published = { version: string; questions: { stem: string; options: string[] }[] };
@@ -108,6 +110,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
 
   const BackIcon = ar ? ArrowRight : ArrowLeft;
   const questions = quiz.data?.questions ?? [];
+  const armenian = useArmenianSound(stop.data);
 
   return (
     <main className="edith-premium pqp" dir={ar ? "rtl" : "ltr"}>
@@ -124,6 +127,14 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
         <p className="pqp-name" dir="auto">
           {stop.data || t("Quiz", "اختبار")}
         </p>
+        {questions.some((q) => armenianText(q.stem)) && (
+          <SoundSwitch
+            on={armenian.on}
+            onToggle={armenian.toggle}
+            label={t("Sound", "اللفظ")}
+            hint={t("The words in Latin letters", "الكلمات بحروف لاتينية")}
+          />
+        )}
         <button
           type="button"
           className="pqp-icon"
@@ -166,16 +177,18 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
           t={t}
         />
       ) : (
-        <Round
-          key={`${quiz.data.version}-${run}`}
-          itemId={itemId}
-          title={stop.data ?? ""}
-          quiz={quiz.data}
-          t={t}
-          setLeaveCheck={(check) => (leaveCheck.current = check)}
-          onRetry={() => setRun((n) => n + 1)}
-          onBack={back}
-        />
+        <ArmenianSounds on={armenian.on}>
+          <Round
+            key={`${quiz.data.version}-${run}`}
+            itemId={itemId}
+            title={stop.data ?? ""}
+            quiz={quiz.data}
+            t={t}
+            setLeaveCheck={(check) => (leaveCheck.current = check)}
+            onRetry={() => setRun((n) => n + 1)}
+            onBack={back}
+          />
+        </ArmenianSounds>
       )}
     </main>
   );
@@ -382,6 +395,7 @@ function Round({
         </div>
         <h1 className="pqp-question" dir="auto">
           {q.stem}
+          <SoundLine text={q.stem} />
         </h1>
 
         <div
@@ -417,6 +431,7 @@ function Round({
                 <span className="pqp-key">{LETTERS[i]}</span>
                 <span className="pqp-text" dir="auto">
                   {body}
+                  <SoundLine text={body} />
                 </span>
                 {state === "right" && (
                   <Check
@@ -561,6 +576,7 @@ function Result({
               <li key={i}>
                 <p className="pqp-review-q" dir="auto">
                   {quiz.questions[i].stem}
+                  <SoundLine text={quiz.questions[i].stem} />
                 </p>
                 <p className="pqp-review-line" data-state="wrong" dir="auto">
                   <X size={16} aria-hidden="true" /> {quiz.questions[i].options[m.choice]}

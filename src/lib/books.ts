@@ -1,6 +1,7 @@
 // The library (/books): types and the pure rules behind the page — search that forgives hamzas,
 // diacritics and accents, the filters, the order, the shelves and the reading time. No React,
 // no database (books-data.ts reads and writes).
+import { foldArmenian } from "./armenian.ts";
 
 export const BOOK_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
 export type BookLevel = (typeof BOOK_LEVELS)[number];
@@ -225,7 +226,7 @@ export function toBook(
  * punctuation as spaces. The taa marbuta and alef maqsura are kept as they are written.
  */
 export function searchText(text: string): string {
-  return text
+  return foldArmenian(text)
     .normalize("NFKD")
     .replace(/[̀-ͯ]/g, "")
     .replace(/[ً-ٰٟـ]/g, "")

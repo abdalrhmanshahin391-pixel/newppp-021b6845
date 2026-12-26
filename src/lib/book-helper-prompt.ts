@@ -108,7 +108,7 @@ export type GistSize = "small" | "sentence" | "paragraph";
 
 export function gistSize(quote: string): GistSize {
   const words = lettered(quote).length;
-  const ended = /[.!?؟]["'”’)]?$/.test(quote.trim());
+  const ended = /[.!?؟։]["'”’)»]?$/.test(quote.trim());
   if (words <= 2 || (words <= 6 && !ended)) return "small";
   return words <= 25 ? "sentence" : "paragraph";
 }

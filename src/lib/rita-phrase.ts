@@ -24,7 +24,7 @@ export function normalizePhrase(text: string): string {
     .replace(/[“”"]/g, "")
     .replace(/[’]/g, "'")
     .replace(/\s+/g, " ")
-    .replace(/^[\s.,;:!?]+|[\s.,;:!?]+$/g, "")
+    .replace(/^[\s.,;:!?։՝]+|[\s.,;:!?։՝]+$/g, "")
     .trim()
     .slice(0, MAX_PHRASE_CHARS)
     .toLowerCase();
@@ -36,7 +36,7 @@ export function cleanPhrase(text: string): string {
     .normalize("NFC")
     .replace(/[“”"]/g, "")
     .replace(/\s+/g, " ")
-    .replace(/^[\s.,;:!?]+|[\s.,;:!?]+$/g, "")
+    .replace(/^[\s.,;:!?։՝]+|[\s.,;:!?։՝]+$/g, "")
     .trim()
     .slice(0, MAX_PHRASE_CHARS);
 }

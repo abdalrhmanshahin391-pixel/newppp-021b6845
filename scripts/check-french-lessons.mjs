@@ -1,4 +1,4 @@
-// The French (or Spanish: COURSE=spanish) path, a words stop, an exercises stop and a study page, with the
+// The French path (Spanish: COURSE=spanish, Armenian: COURSE=armenian), a words stop, an exercises stop and a study page, with the
 // real pages and the real course (scripts/build-<course>-course-sql.mjs), in a real browser at phone, iPad and laptop sizes, for
 // a learner who learns through Arabic and one who learns through English. No account, database or AI is
 // contacted: the course's rows are handed over the way the database gives them. Checks that each page
@@ -20,6 +20,14 @@ const COURSES = {
     name_native: "Español",
     name_ar: "الإسبانية",
     sort: 40,
+  },
+  armenian: {
+    code: "hy",
+    name_en: "Armenian",
+    name_native: "Հայերեն",
+    name_ar: "الأرمنية",
+    sort: 50,
+    flag: "am",
   },
 };
 const courseName = process.env.COURSE || "french";
@@ -115,6 +123,28 @@ const DATA = {
     preview: true,
   },
 };
+/** Armenian: the first letters lesson, and whether the course's level opens with the sound shown. */
+const ARMENIAN = courseName === "armenian";
+const SOUND_LINES = ARMENIAN && level === "a1";
+if (SOUND_LINES) {
+  const letters = course.guides.find((item) => item.code.toLowerCase() === "a1-u01-s3");
+  const { lesson } = course.lessons.find((item) => item.lesson.title.startsWith("A1-U01-S3 "));
+  DATA.letters = {
+    ...DATA.study,
+    lesson: {
+      ...DATA.study.lesson,
+      title: lesson.title,
+      title_ar: lesson.title_ar,
+      topic: lesson.topic,
+    },
+    guide: {
+      ...DATA.study.guide,
+      title: letters.title,
+      content: letters.content,
+      content_en: letters.content.en,
+    },
+  };
+}
 
 const FIXTURES = {
   "@tanstack/react-start": `export const useServerFn=f=>f;export const createServerFn=()=>{const c={middleware:()=>c,inputValidator:()=>c,validator:()=>c,handler:()=>async()=>null};return c;};export const createMiddleware=()=>{const c={server:()=>c,client:()=>c,middleware:()=>c};return c;};export const createIsomorphicFn=()=>({client:f=>({server:()=>f}),server:()=>({client:f=>f})});`,
@@ -131,7 +161,7 @@ export const supabase={from:chain,
   "@/integrations/supabase/lazy": `import {supabase} from '@/integrations/supabase/legacy-client';export const getLegacySupabase=async()=>supabase;export const getSupabase=async()=>supabase;export const preloadSupabase=()=>{};`,
   "@/hooks/useServiceAccess": `export const useServiceAccess=()=>({loading:false,locked:false,data:null});`,
   "@/hooks/useLearningLanguage": `
-const FR=${JSON.stringify({ ...LANGUAGE, direction: "ltr", speech_code: LANGUAGE.code, flag_country: LANGUAGE.code, voice_enabled: false, enabled: true })};
+const FR=${JSON.stringify({ ...LANGUAGE, direction: "ltr", speech_code: LANGUAGE.code, flag_country: LANGUAGE.flag ?? LANGUAGE.code, voice_enabled: false, enabled: true })};
 export const LANGUAGES_QUERY_KEY=['learning-languages'];export const VOICE_SESSION_ERROR='voice-session-active';
 export const useLanguageRegistry=()=>({all:[FR],enabled:[FR],fromDb:true,isLoading:false,refetch(){}});
 export const useLearningLanguage=()=>({language:FR,languages:[FR],pending:false,ready:true,needsChoice:false,setLanguage:async()=>({})});`,
@@ -158,6 +188,7 @@ const PAGES={
  words:()=><PathWordsPage itemId="stop"/>,
  quiz:()=><PathQuizPage itemId="stop"/>,
  study:()=><StudyPage data={d}/>,
+ letters:()=><StudyPage data={d}/>,
  path:()=><LessonPathView lessons={d.lessons} items={d.items} reviews={[]} error="" isAdmin={false} language="${LANGUAGE.code}" onOpenLesson={()=>{}} onReload={async()=>{}} onLevelChange={()=>{}}/>,
 };
 const Page=PAGES[window.__kind];
@@ -306,7 +337,7 @@ const server = createServer(async (req, res) => {
   const json = JSON.stringify(DATA[kind]).replace(/</g, "\\u003c");
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   res.end(
-    `<!doctype html><html lang="${lang}" dir="${lang === "ar" ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body class="edith-premium"><div id="app" ${kind === "study" ? 'style="height:100vh"' : ""}></div><script>window.__lang="${lang}";window.__kind="${kind}";window.__data=${json};localStorage.setItem("rita_learner_language",JSON.stringify("${lang}"));localStorage.setItem("uzyra-study-sound","off")</script><script src="/client.js"></script></body></html>`,
+    `<!doctype html><html lang="${lang}" dir="${lang === "ar" ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body class="edith-premium"><div id="app" ${kind === "study" || kind === "letters" ? 'style="height:100vh"' : ""}></div><script>window.__lang="${lang}";window.__kind="${kind}";window.__data=${json};localStorage.setItem("rita_learner_language",JSON.stringify("${lang}"));localStorage.setItem("uzyra-study-sound","off")</script><script src="/client.js"></script></body></html>`,
   );
 });
 await new Promise((done) => server.listen(0, "127.0.0.1", done));
@@ -381,10 +412,34 @@ const LOOKS = {
     await page.waitForTimeout(500);
     await shot(page, tag);
     checks += 3;
+    if (ARMENIAN) {
+      // The sound line opens with A1 and stays away above it; the pill turns it round and it stays so.
+      const lines = page.locator(".pwp-card .hy-sound");
+      const pill = page.locator(".hy-switch");
+      assert.equal(await lines.count(), SOUND_LINES ? 2 : 0, `${tag}: the word and its example`);
+      await pill.click();
+      assert.equal(await lines.count(), SOUND_LINES ? 0 : 2, `${tag}: turned round`);
+      await pill.click();
+      const face = await page
+        .locator(".pwp-word")
+        .first()
+        .evaluate(async (element) => {
+          await document.fonts.ready;
+          return (
+            [...document.fonts].some(
+              (font) => font.status === "loaded" && /U\+53/i.test(font.unicodeRange),
+            ) && getComputedStyle(element).textTransform === "none"
+          );
+        });
+      assert.ok(face, `${tag}: the site's own Armenian letters`);
+      checks += 3;
+    }
   },
   async quiz(page, tag, lang) {
     await page.locator(".pqp-question").waitFor({ timeout: 8000 });
-    assert.equal(await page.locator(".pqp-question").innerText(), quiz.questions[0].stem);
+    const asked = (await page.locator(".pqp-question").innerText()).split("\n");
+    assert.equal(asked[0], quiz.questions[0].stem);
+    assert.equal(asked.length > 1, SOUND_LINES, `${tag}: ${asked.join(" / ")}`);
     const options = quiz.questions[0].options;
     const wrong = options.findIndex((option) => !option.is_correct);
     await page.locator(".pqp-option").nth(wrong).click();
@@ -393,7 +448,7 @@ const LOOKS = {
       await page.locator(".pqp-btn-dark, .pqp-foot button").first().click();
     await page.locator('.pqp-option[data-state="right"]').waitFor({ timeout: 5000 });
     const right = await page.locator('.pqp-option[data-state="right"] .pqp-text').innerText();
-    assert.equal(right, options.find((option) => option.is_correct).body, tag);
+    assert.equal(right.split("\n")[0], options.find((option) => option.is_correct).body, tag);
     const [arabic, english] = quiz.questions[0].explanation.split("\n");
     const body = await page.locator("main").innerText();
     assert.ok(body.includes(lang === "en" ? english : arabic), `${tag}: the reason`);
@@ -419,10 +474,27 @@ const LOOKS = {
       assert.ok(first > second, `${tag}: the name reads from right to left`);
       checks += 1;
     }
+    if (ARMENIAN) {
+      const shows = await frame
+        .locator("[data-sound]")
+        .first()
+        .evaluate((element) => getComputedStyle(element, "::after").content !== "none");
+      assert.equal(shows, SOUND_LINES, `${tag}: the sound lines`);
+      checks += 1;
+    }
     await shot(page, tag);
     checks += 1;
   },
 };
+if (SOUND_LINES)
+  LOOKS.letters = async (page, tag) => {
+    const frame = page.frameLocator("iframe");
+    await frame.locator("[data-seg]").first().waitFor({ timeout: 12000 });
+    assert.match(await frame.locator("body").innerText(), /Ա ա/, tag);
+    await page.waitForTimeout(900);
+    await shot(page, tag);
+    checks += 1;
+  };
 
 try {
   for (const kind of Object.keys(LOOKS))
