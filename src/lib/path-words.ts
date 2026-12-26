@@ -440,7 +440,7 @@ export function wordOptions(
 /** The letters of a word in a mixed order that is never the word itself. Null: not a fit. */
 export function letterTiles(word: string, random: () => number = Math.random): string[] | null {
   // Armenian's ու is one letter of its alphabet, so it is one tile.
-  const letters = word.toLowerCase().match(/ու|./gsu) ?? [];
+  const letters: string[] = word.toLowerCase().match(/ու|./gsu) ?? [];
   if (letters.length < 3 || letters.length > 12 || /[\s\d]/.test(word)) return null;
   if (new Set(letters).size < 2) return null;
   for (let attempt = 0; attempt < 12; attempt++) {

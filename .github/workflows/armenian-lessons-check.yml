@@ -53,9 +53,10 @@ jobs:
           node-version: "22"
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
-      - name: Lessons, words, questions and migrations
+      - name: Words, sounds, letters, types and format
         run: |
-          node --test src/lib/armenian.test.ts src/lib/path-words.test.ts src/lib/guides/*.test.ts src/lib/study/study-practice.test.ts src/lib/books-reader.test.ts src/lib/pairs/*.test.ts src/lib/rita-lesson-learner.test.ts src/lib/rita-lesson-edge-sync.test.ts src/lib/rita-phrase.test.ts
+          node --test src/lib/armenian.test.ts src/lib/path-words.test.ts src/lib/guides/*.test.ts src/lib/books-reader.test.ts src/lib/pairs/*.test.ts src/lib/rita-lesson-learner.test.ts src/lib/rita-lesson-edge-sync.test.ts src/lib/rita-phrase.test.ts
+          bun test src/lib/study/study-practice.test.ts
           bunx tsc --noEmit
           FILES="$(tr '\n' ' ' <<'LIST'
           src/lib/armenian-course.test.ts
@@ -95,6 +96,8 @@ jobs:
           LIST
           )"
           bunx eslint $FILES || { bunx eslint --fix $FILES; echo FORMAT-START; git diff; echo FORMAT-END; exit 1; }
+      - name: Lessons, words, questions and migrations
+        run: node --test src/lib/armenian-course.test.ts
   pages:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
