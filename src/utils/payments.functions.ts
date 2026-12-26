@@ -14,6 +14,7 @@ import { SITE_DOMAIN, siteUrl } from "@/lib/site";
  * Why a plan could not be sold. The learner sees a plain message; the reason lets an admin see on
  * the checkout page what to fix (see CheckoutDesign).
  * - no_price: the plan has no Dodo product saved for this payment mode (Admin > Plans > Send plans to Dodo).
+ *   An Emith top-up without one gets it here, at its first sale.
  * - not_in_catalog: the saved product is not in the connected Dodo account for this mode.
  * - inactive: the product is archived in Dodo.
  * - unreachable: Dodo could not be reached, or refused the API key.
@@ -118,6 +119,9 @@ async function productFor(
     if (item.kind === "pack") {
       maxQuantity = mostInOnePurchase(data);
       if (maxQuantity < 1) return { ok: false, error: EMITH_ONE_PURCHASE };
+      const found = await emithProductFor(data, env);
+      if (found.ok) found.product.maxQuantity = maxQuantity;
+      return found;
     }
   }
   if (!stored) {
@@ -129,6 +133,41 @@ async function productFor(
   return found;
 }
 
+/**
+ * An Emith top-up's Dodo product, at the price the site shows (the table's price and the service
+ * fee). When none is saved yet, or Dodo still has another price, it is made or updated here from our
+ * own row, so a sale never waits for an admin's button and Dodo never charges a price other than the
+ * one shown. Only for learners who may buy a top-up (both callers check first).
+ */
+async function emithProductFor(
+  row: Record<string, any>,
+  env: PayEnv,
+): Promise<{ ok: true; product: Product } | NotSold> {
+  const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
+  const { emithProductOutOfStep, syncEmithPackToDodo } = await import("@/lib/dodo-products.server");
+  const saved = productIdFor(row, env);
+  const found = saved ? await lookupProduct(env, saved) : null;
+  if (found && !found.ok) return found;
+  if (found && !emithProductOutOfStep(row, found.product)) return found;
+
+  const sync = await syncEmithPackToDodo(supabaseAdmin, row, env);
+  for (const line of sync.done) console.log(`Checkout: ${line}`);
+  for (const { id, reason } of sync.failed) console.error(`Checkout: ${id}: ${reason}`);
+  const { data: now } = await (supabaseAdmin as any)
+    .from("emith_packs")
+    .select("*")
+    .eq("slug", row.slug)
+    .maybeSingle();
+  const id = productIdFor(now, env);
+  if (!id) return notOnSale(sync.failed.length ? "unreachable" : "no_price");
+  const made = await lookupProduct(env, id);
+  if (made.ok && emithProductOutOfStep(now, made.product)) {
+    console.error(`Checkout: Dodo's price for ${row.slug} is not the site's (${env}).`);
+    return notOnSale("unreachable");
+  }
+  return made;
+}
+
 const EMITH_ONE_PURCHASE = `One purchase adds up to ${EMITH_MAX_PER_PURCHASE.toLocaleString("en-US")} Emith requests. You can buy again right after it.`;
 
 const EMITH_TOP_UP_SUBSCRIBERS_ONLY =
@@ -136,6 +175,12 @@ const EMITH_TOP_UP_SUBSCRIBERS_ONLY =
 
 const CALL_TIME_PLANS_ONLY =
   "Extra call time is for plans with calls. Choose a plan with calls first, then come back for more time.";
+
+/** May this learner buy an Emith top-up now (a paid plan, or an admin)? `client` is their own. */
+async function mayBuyEmith(client: any): Promise<boolean> {
+  const { emithTopUpAccess } = await import("@/lib/emith-top-up.server");
+  return (await emithTopUpAccess(client)).canBuy;
+}
 
 /** May this learner buy extra call time now (call_time_can_buy: a paid plan with calls, or an admin). */
 async function mayBuyCallTime(userId: string): Promise<boolean> {
@@ -245,6 +290,8 @@ export const checkoutInfo = createServerFn({ method: "POST" })
         const refused = await bookRefusal(context.userId, data.slug);
         if (refused) return { ok: false, error: refused };
       }
+      if (data.kind === "pack" && !(await mayBuyEmith(context.supabase)))
+        return { ok: false, error: EMITH_TOP_UP_SUBSCRIBERS_ONLY };
       const found = await productFor(data, env);
       if (!found.ok) return found;
       const current =
@@ -307,11 +354,8 @@ export const startCheckout = createServerFn({ method: "POST" })
       return { ok: false, error: CALL_TIME_PLANS_ONLY };
     // Emith top-ups are for subscribers (any paid plan, Books Reader too) and admins, never the
     // free plan: the same check as the checkout page's, made here so a link cannot skip it.
-    if (data.kind === "pack") {
-      const { emithTopUpAccess } = await import("@/lib/emith-top-up.server");
-      if (!(await emithTopUpAccess(context.supabase)).canBuy)
-        return { ok: false, error: EMITH_TOP_UP_SUBSCRIBERS_ONLY };
-    }
+    if (data.kind === "pack" && !(await mayBuyEmith(context.supabase)))
+      return { ok: false, error: EMITH_TOP_UP_SUBSCRIBERS_ONLY };
     // A book is bought once: nobody pays twice for the same one.
     if (data.kind === "book") {
       const refused = await bookRefusal(context.userId, data.slug);
