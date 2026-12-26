@@ -87,7 +87,7 @@ rule | مع արդեն (قد، سبق) و դեռ (بعد): Արդեն գրել �
 - Արդեն լրացրել եմ։ | لقد ملأته. | I've already filled it in.
 - Դեռ չեմ կարդացել։ | لم أقرأه بعد. | I haven't read it yet.
 - Նա փոստ է գնացել։ | ذهب إلى البريد. | He has gone to the post office.
-- Գյումրիում եղե՞լ ես։ | هل سبق أن كنت في كيومري؟ | Have you been to Gyumri?
+- Գյումրիում եղե՞լ ես։ | هل سبق أن كنت في غيومري؟ | Have you been to Gyumri?
 - Մեզ չեն տեսել։ | لم يرونا. | They haven't seen us.
 > Տեղեկանքս դեռ չեն տվել։ | لم يعطوني شهادتي بعد. | They haven't given me my certificate yet.
 > Ես երբեք ծանրոց չեմ ուղարկել։ | لم أرسل طردًا في حياتي. | I have never sent a parcel.
@@ -149,7 +149,7 @@ rule | الجواب بالاسم + -ինը: Արամինը، Անիինը. وق�
 ? Այս գրիչը ո՞ւմն է՝ ___, թե՞ իմը։ | քոնը / քո / դու | نقارن مع իմը: քոնը. | Side by side with իմը: քոնը.
 
 @lesson R1 | Հին տետրը (12)՝ վերջին էջը | الدفتر القديم (12): الصفحة الأخيرة | The old notebook (12): The last page
-intro | أرسل مارغار تسجيلًا صوتيًا: يريد أن يرى الدفتر، وعنده شيء لسلمى. فتعود سلمى وناره إلى كيومري. | Margar sent a voice message: he wants to see the notebook, and he has something for Selma. So Selma and Nare go back to Gyumri.
+intro | أرسل مارغار تسجيلًا صوتيًا: يريد أن يرى الدفتر، وعنده شيء لسلمى. فتعود سلمى وناره إلى غيومري. | Margar sent a voice message: he wants to see the notebook, and he has something for Selma. So Selma and Nare go back to Gyumri.
 sum | الصفحة الضائعة كانت مع مارغار ستين سنة. ماذا رُسم فيها؟ الجواب في الحلقة الأخيرة. | Margar has kept the missing page for sixty years. What is drawn on it? The answer is in the last episode.
 # Մի հին ծրար | ظرف قديم | An old envelope
 rule | اقرأ النص وابحث عن فعل مثل գրել եմ وعن كلمة իմն. | Read the text and look for a verb like գրել եմ and for the word իմն.
@@ -157,7 +157,7 @@ rule | اقرأ النص وابحث عن فعل مثل գրել եմ وعن كل
 - գլխարկ | قبعة | hat
 - դողալ | يرتجف | to tremble
 - գրպան | جيب | pocket
-> Մենք նորից գնացինք Գյումրի։ Այս անգամ դուռը բաց էր։ | ذهبنا إلى كيومري من جديد. هذه المرة كان الباب مفتوحًا. | We went to Gyumri again. This time the door was open.
+> Մենք նորից գնացինք Գյումրի։ Այս անգամ դուռը բաց էր։ | ذهبنا إلى غيومري من جديد. هذه المرة كان الباب مفتوحًا. | We went to Gyumri again. This time the door was open.
 > Ներսում նստած էր մի ծեր մարդ՝ բաց գույնի գլխարկով։ | في الداخل كان يجلس رجل مسنّ بقبعة فاتحة اللون. | Inside sat an old man in a light-coloured hat.
 > «Սելմա, դու քո պապիկի աչքերն ունես», – ասաց Մարգարը։ | قال مارغار: «سلمى، عيناك عينا جدّك». | “Selma, you have your grandfather's eyes,” said Margar.
 > Ես նրան տվեցի տետրը։ Նրա ձեռքերը դողում էին։ | أعطيته الدفتر. كانت يداه ترتجفان. | I gave him the notebook. His hands were trembling.

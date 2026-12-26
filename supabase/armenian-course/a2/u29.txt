@@ -89,7 +89,7 @@ rule | توضع قبل الاسم ولا تتغير في الجمع: երգող 
 - Երևան գնացող ավտոբուս | حافلة ذاهبة إلى يريفان | a bus going to Yerevan
 - այստեղ աշխատող մարդիկ | الناس الذين يعملون هنا | the people who work here
 > Այգում խաղացող երեխաները շատ ուրախ են։ | الأطفال الذين يلعبون في الحديقة سعداء جدًا. | The children playing in the park are very happy.
-> Ո՞րն է Գյումրի գնացող ավտոբուսը։ | أي حافلة تذهب إلى كيومري؟ | Which is the bus that goes to Gyumri?
+> Ո՞րն է Գյումրի գնացող ավտոբուսը։ | أي حافلة تذهب إلى غيومري؟ | Which is the bus that goes to Gyumri?
 ? Այգում ___ երեխաները իմ հարևաններն են։ | խաղացող / խաղալ / խաղում | «الذين يلعبون» قبل الاسم: խաղացող. | “Who are playing” before the noun: խաղացող.
 ? Ներեցեք, սա Սևան ___ ավտոբո՞ւսն է։ | գնացող / գնալ / գնում | «الذاهبة»: գնացող. | “Going to”: գնացող.
 ? Պատուհանի մոտ գիրք ___ աղջիկը քույրս է։ | կարդացող / կարդալ / կարդում | կարդալ من أفعال -ալ: կարդացող. | կարդալ is an -ալ verb: կարդացող.
@@ -150,7 +150,7 @@ rule | وقبل اسم: մինչև երեկո، մինչև վաղը. | Before a 
 ? ___ փոքր էի, տանը համակարգիչ չունեինք։ | Երբ / Մինչև / Որ | «عندما كنت صغيرًا»: երբ. | “When I was little”: երբ.
 
 @lesson R1 | Հին տետրը (11)՝ անծանոթ համար | الدفتر القديم (11): رقم غريب | The old notebook (11): An unknown number
-intro | لم تجد سلمى مارغار في الجبال، لكنها تركت رقمها عند صاحبة بيت الضيافة. ثم عادت مع ناره إلى يريفان. | Selma didn't find Margar in the mountains, but she left her number with the owner of the guest house. Then she and Nare went back to Yerevan.
+intro | لم تجد سلمى مارغار في الجبال، لكنها تركت رقمها عند صاحبة بيت الضيافة. ثم عادت مع ناريه إلى يريفان. | Selma didn't find Margar in the mountains, but she left her number with the owner of the guest house. Then she and Nare went back to Yerevan.
 sum | مارغار بخير ويريد أن يرى الدفتر. وماذا عنده لسلمى يا ترى؟ | Margar is well and wants to see the notebook. And what does he have for Selma?
 # Չորրորդ օրը | في اليوم الرابع | On the fourth day
 rule | اقرأ النص وابحث عن كلمة في آخرها -իս وعن العمر. | Read the text and look for a word ending in -իս, and for someone's age.
@@ -164,7 +164,7 @@ rule | اقرأ النص وابحث عن كلمة في آخرها -իս وعن �
 > «Բարև, Սելմա։ Ես Մարգարն եմ։ Քո համարը տիրուհին տվեց»։ | «مرحبًا يا سلمى. أنا مارغار. أعطتني صاحبة البيت رقمك». | “Hello, Selma. I'm Margar. The owner gave me your number.”
 > «Ութսունչորս տարեկան եմ, բայց առողջ եմ ու դեռ շատ եմ քայլում»։ | «عمري أربع وثمانون سنة، لكنني بخير وما زلت أمشي كثيرًا». | “I'm eighty-four, but I'm healthy and still walk a lot.”
 > «Քո պապիկը իմ ամենալավ ընկերն էր»։ | «كان جدّك أعز أصدقائي». | “Your grandfather was my best friend.”
-> «Արի՛ Գյումրի և տետրը բե՛ր. շատ եմ ուզում տեսնել այն»։ | «تعالي إلى كيومري وأحضري الدفتر، أريد كثيرًا أن أراه». | “Come to Gyumri and bring the notebook. I want so much to see it.”
+> «Արի՛ Գյումրի և տետրը բե՛ր. շատ եմ ուզում տեսնել այն»։ | «تعالي إلى غيومري وأحضري الدفتر، أريد كثيرًا أن أراه». | “Come to Gyumri and bring the notebook. I want so much to see it.”
 > «Ես էլ քեզ համար մի բան ունեմ»։ Ձայնագրությունն ավարտվեց։ | «وأنا أيضًا عندي شيء لك». وانتهى التسجيل. | “I have something for you too.” The recording ended.
 ? Ձայնագրությունը եկավ ___ օրը։ | չորրորդ / առաջին / երկրորդ | في النص: Չորրորդ օրը. | The text says: Չորրորդ օրը.
 ? Ձայնագրությունն ուղարկեց ___։ | Մարգարը / տիրուհին / Նարեն | في التسجيل: Ես Մարգարն եմ. | The voice says: Ես Մարգարն եմ.

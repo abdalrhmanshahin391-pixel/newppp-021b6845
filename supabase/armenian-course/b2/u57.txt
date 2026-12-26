@@ -61,7 +61,7 @@ rule | نختم بـ Մի խոսքով… (باختصار) أو Այսպիսով
 @words W2 | المهارات والميول | Skills and vocation
 հմտություն | مهارة | skill | Լսելը նույնպես կարևոր հմտություն է։ | الاستماع أيضًا مهارة مهمة. | Listening is an important skill too. | 🧩
 կոչում | رسالة في الحياة، ميل عميق إلى مهنة | vocation, calling | Ուսուցչությունը նրա համար կոչում է։ | التعليم بالنسبة إليه رسالة. | Teaching is a calling for him. | 🔔
-ձիրք | موهبة فطرية | gift, natural talent | Նարեն երաժշտական մեծ ձիրք ունի։ | لدى ناره موهبة موسيقية كبيرة. | Nare has a great musical gift. | 🎻
+ձիրք | موهبة فطرية | gift, natural talent | Նարեն երաժշտական մեծ ձիրք ունի։ | لدى ناريه موهبة موسيقية كبيرة. | Nare has a great musical gift. | 🎻
 ինքնուրույն | بنفسه، مستقل | independent, on one's own | Երեխան արդեն ինքնուրույն կարդում է։ | صار الطفل يقرأ بنفسه. | The child already reads on his own. | 🚲
 ստեղծարար | مبدع | creative | Մեր թիմին մի ստեղծարար մարդ է պետք։ | يحتاج فريقنا إلى شخص مبدع. | Our team needs a creative person. | 💡
 քննադատական մտածողություն | التفكير النقدي | critical thinking | Լավ դպրոցը քննադատական մտածողություն է զարգացնում։ | المدرسة الجيدة تنمّي التفكير النقدي. | A good school develops critical thinking. | 🧠

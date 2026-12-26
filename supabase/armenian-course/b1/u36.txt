@@ -67,7 +67,7 @@ rule | نشكر على فعل: Շնորհակալ եմ, որ լսեցիր. | Tha
 ներել | يسامح، يغفر | to forgive | Երբեմն դժվար է ներել։ | أحيانًا يصعب أن نسامح. | Sometimes it's hard to forgive. | 🕊️
 հարգանք | احترام | respect | Մեր ընտանիքում մեծ հարգանք կա։ | في عائلتنا احترام كبير. | There is great respect in our family. | 🙇
 համբերություն | صبر | patience | Երեխաների հետ համբերություն է պետք։ | نحتاج إلى الصبر مع الأطفال. | You need patience with children. | ⏳
-մտերիմ | مقرّب، قريب من القلب | close (friend) | Նարեն իմ ամենից մտերիմ ընկերուհին է։ | ناره أقرب صديقاتي إليّ. | Nare is my closest friend. | 👭
+մտերիմ | مقرّب، قريب من القلب | close (friend) | Նարեն իմ ամենից մտերիմ ընկերուհին է։ | ناريه أقرب صديقاتي إليّ. | Nare is my closest friend. | 👭
 ամուր | متين، قوي | strong, solid | Մեր ընկերությունը շատ ամուր է։ | صداقتنا متينة جدًا. | Our friendship is very strong. | 🧱
 * Ընտանիքս ինձ միշտ {խրախուսել} է։ | شجّعتني عائلتي دائمًا. | My family has always encouraged me.
 * {Ներիր} ինձ, ես սխալվել էի։ | سامحني، كنت مخطئًا. | Forgive me, I was wrong.

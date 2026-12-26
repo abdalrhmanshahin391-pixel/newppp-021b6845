@@ -59,7 +59,7 @@ rule | نترك مجالًا للآخر: Ճաշակի հարց է. (مسألة �
 ? Գաղափարը լավն է, ___ կատարումը թույլ է։ | բայց / որովհետև / ուստի | مدح ثم نقد: բայց. | Praise, then criticism: բայց.
 
 @words W2 | الذوق والنقد | Taste and criticism
-ճաշակ | ذوق | taste | Նարեն շատ նուրբ ճաշակ ունի։ | لدى ناره ذوق رفيع جدًا. | Nare has very refined taste. | 👗
+ճաշակ | ذوق | taste | Նարեն շատ նուրբ ճաշակ ունի։ | لدى ناريه ذوق رفيع جدًا. | Nare has very refined taste. | 👗
 քննադատ | ناقد | critic | Ցուցահանդեսին մի խիստ քննադատ էլ կար։ | كان في المعرض ناقد صارم أيضًا. | There was a strict critic at the exhibition too. | 🧐
 նորարար | مجدّد، مبتكر | innovative | Նա համարձակ և նորարար նկարիչ է։ | هو رسّام جريء ومجدّد. | He is a bold and innovative painter. | 🚀
 հիացնել | يُبهر، يثير الإعجاب | to delight, to amaze | Այս լույսը կարող է ցանկացած մարդու հիացնել։ | يمكن لهذا الضوء أن يبهر أي إنسان. | This light can delight anyone. | 🤩

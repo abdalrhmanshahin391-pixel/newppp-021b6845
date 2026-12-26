@@ -12,7 +12,7 @@
 ամուսին | زوج | husband | Արամը լավ ամուսին է։ | آرام زوج طيّب. | Aram is a good husband. | 🤵
 կին | امرأة، زوجة | woman, wife | Տիկին Անահիտը լավ կին է։ | السيدة أناهيت امرأة طيّبة. | Mrs Anahit is a good woman. | 👩‍🦱
 տղա | ولد، شاب، ابن | boy, young man, son | Օմարը լավ տղա է։ | عمر ولد طيّب. | Omar is a good boy. | 👦
-աղջիկ | بنت، فتاة | girl, daughter | Նարեն փոքր աղջիկ է։ | ناري بنت صغيرة. | Nare is a little girl. | 👧
+աղջիկ | بنت، فتاة | girl, daughter | Նարեն փոքր աղջիկ է։ | ناريه بنت صغيرة. | Nare is a little girl. | 👧
 * Իմ {մայրը} ուսուցչուհի է։ | أمي معلّمة. | My mother is a teacher.
 * Սա իմ {քույրն} է, Սարան։ | هذه أختي سارة. | This is my sister, Sara.
 * Քանի՞ տարեկան է քո {եղբայրը}։ | كم عمر أخيك؟ | How old is your brother?
@@ -176,7 +176,7 @@ rule | لا تخلط: ես = أنا، իմ = لي. դու = أنت، քո = لك
 rule | նա = هو أو هي، նրա = له أو لها: Նրա անունը Նարե է։ | նա = he or she, նրա = his or her: Նրա անունը Նարե է։
 - քո հայրը | أبوك | your father
 - նրա մայրը | أمه، أمها | his mother, her mother
-- Նրա անունը Նարե է։ | اسمها ناري. | Her name is Nare.
+- Նրա անունը Նարե է։ | اسمها ناريه. | Her name is Nare.
 - Սա քո եղբա՞յրն է։ | هل هذا أخوك؟ | Is this your brother?
 - Քո քույրը որտե՞ղ է։ | أين أختك؟ | Where is your sister?
 > – Սա քո եղբա՞յրն է։ – Այո, իմ փոքր եղբայրն է։ | – هل هذا أخوك؟ – نعم، هو أخي الصغير. | – Is this your brother? – Yes, he is my little brother.

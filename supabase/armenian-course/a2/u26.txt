@@ -155,25 +155,25 @@ rule | «ولا أيّ» = ոչ մի + اسم مفرد + فعل منفي: Ոչ �
 
 @lesson R1 | Հին տետրը (8)՝ փոքրիկ փուռը | الدفتر القديم (8): المخبز الصغير | The old notebook (8): The little bakery
 intro | عرفت السيدة روزان الرجل الذي في الصورة: إنه مارغار، المصوّر. واليوم تتعرّف سلمى على حفيدته. | Mrs Ruzan recognised the man in the photo: he is Margar, the photographer. Today Selma meets his granddaughter.
-sum | في الدفتر وصفة معمول، والخط خط مارغار. لكن أين هو الآن؟ ولماذا سكتت ناره؟ | There is a maamoul recipe in the notebook, in Margar's handwriting. But where is he now? And why did Nare go quiet?
+sum | في الدفتر وصفة معمول، والخط خط مارغار. لكن أين هو الآن؟ ولماذا سكتت ناريه؟ | There is a maamoul recipe in the notebook, in Margar's handwriting. But where is he now? And why did Nare go quiet?
 # Փոքրիկ փուռը | المخبز الصغير | The little bakery
-rule | اقرأ النص وابحث عن مكان ناره وعن مقادير الوصفة. | Read the text and look for where Nare works and what goes into the recipe.
+rule | اقرأ النص وابحث عن مكان ناريه وعن مقادير الوصفة. | Read the text and look for where Nare works and what goes into the recipe.
 - փուռ | مخبز | bakery
 - թոռ | حفيد، حفيدة | grandson, granddaughter
 - ձեռագիր | خط اليد | handwriting
 - արմավ | تمر | dates (the fruit)
 - բույր | رائحة طيبة | nice smell
 > Տիկին Ռուզանն ինձ տարավ փողոցի ծայրի փոքրիկ փուռը։ | أخذتني السيدة روزان إلى المخبز الصغير في آخر الشارع. | Mrs Ruzan took me to the little bakery at the end of the street.
-> Այնտեղ մի աղջիկ հաց էր թխում։ Դա Նարեն էր՝ Մարգարի թոռը։ | كانت هناك فتاة تخبز. إنها ناره، حفيدة مارغار. | A girl was baking bread there. It was Nare, Margar's granddaughter.
+> Այնտեղ մի աղջիկ հաց էր թխում։ Դա Նարեն էր՝ Մարգարի թոռը։ | كانت هناك فتاة تخبز. إنها ناريه، حفيدة مارغار. | A girl was baking bread there. It was Nare, Margar's granddaughter.
 > Ես բացեցի հին տետրը և դրեցի սեղանի վրա։ | فتحتُ الدفتر القديم ووضعته على الطاولة. | I opened the old notebook and put it on the table.
-> «Սա պապիկիս ձեռագիրն է», – զարմացավ Նարեն։ | قالت ناره بدهشة: «هذا خط جدي». | “This is my grandfather's handwriting,” said Nare in surprise.
+> «Սա պապիկիս ձեռագիրն է», – զարմացավ Նարեն։ | قالت ناريه بدهشة: «هذا خط جدي». | “This is my grandfather's handwriting,” said Nare in surprise.
 > Տետրում մի բաղադրատոմս կար՝ ալյուր, կարագ, արմավ, դարչին։ | كانت في الدفتر وصفة: طحين وزبدة وتمر وقرفة. | There was a recipe in the notebook: flour, butter, dates, cinnamon.
 > «Սա մաամուլ է։ Տատիկս թխում է ամեն տոնի», – ասացի ես։ | قلت: «هذا معمول. جدتي تخبزه في كل عيد». | “This is maamoul. My grandmother bakes it every feast,” I said.
 > Մենք միասին թխեցինք, և փուռը լցվեց դարչինի բույրով։ | خبزنا معًا، وامتلأ المخبز برائحة القرفة. | We baked together, and the bakery filled with the smell of cinnamon.
-> «Իսկ որտե՞ղ է հիմա պապիկդ», – հարցրի ես։ Նարեն լռեց։ | سألتها: «وأين جدّك الآن؟» فسكتت ناره. | “And where is your grandfather now?” I asked. Nare went quiet.
+> «Իսկ որտե՞ղ է հիմա պապիկդ», – հարցրի ես։ Նարեն լռեց։ | سألتها: «وأين جدّك الآن؟» فسكتت ناريه. | “And where is your grandfather now?” I asked. Nare went quiet.
 ? Նարեն աշխատում է ___։ | փռում / թանգարանում / գրադարանում | في النص: այնտեղ մի աղջիկ հաց էր թխում. | The text says: այնտեղ մի աղջիկ հաց էր թխում.
 ? Նարեն Մարգարի ___ է։ | թոռն / քույրն / մայրն | في النص: Մարգարի թոռը. | The text says: Մարգարի թոռը.
-? «Սա պապիկիս ___ է», – ասում է Նարեն։ | ձեռագիրն / թխվածքն / նվերն | قالت ناره: Սա պապիկիս ձեռագիրն է. | Nare says: Սա պապիկիս ձեռագիրն է.
+? «Սա պապիկիս ___ է», – ասում է Նարեն։ | ձեռագիրն / թխվածքն / նվերն | قالت ناريه: Սա պապիկիս ձեռագիրն է. | Nare says: Սա պապիկիս ձեռագիրն է.
 ? Տետրում ___ բաղադրատոմս կար։ | մաամուլի / լավաշի / ապուրի | تقول سلمى: Սա մաամուլ է. | Selma says: Սա մաամուլ է.
 ? Բաղադրատոմսում կարագ, դարչին և ___ կար։ | արմավ / սխտոր / ձուկ | المقادير: ալյուր، կարագ، արմավ، դարչին. | What goes in: ալյուր, կարագ, արմավ, դարչին.
 ? Սելմայի տատիկը մաամուլ է թխում ___։ | տոներին / ամեն առավոտ / միայն ձմռանը | في النص: ամեն տոնի. | The text says: ամեն տոնի.

@@ -150,37 +150,37 @@ rule | գտնել = يجد، و գտնվել للأماكن = يقع: Հյուր
 ? Այս դպրոցը ___ հիսուն տարի առաջ։ | կառուցվեց / կառուցվեցին / կկառուցվի | مدرسة واحدة في الماضي: կառուցվեց. | One school in the past: կառուցվեց.
 ? Երբ եկանք, խանութի դռները ___, ոչինչ չգնեցինք։ | փակվեցին / փակվեց / կփակվեն | الأبواب جمع: փակվեցին. | The doors are plural: փակվեցին.
 
-@lesson R1 | Հին տետրը (9)՝ գնացք դեպի Գյումրի | الدفتر القديم (9): القطار إلى كيومري | The old notebook (9): The train to Gyumri
-intro | خبزت سلمى المعمول مع ناره حفيدة مارغار. لكن ناره سكتت حين سألتها عن جدّها. والآن تحكي. | Selma baked maamoul with Nare, Margar's granddaughter. But Nare went quiet when asked about her grandfather. Now she tells.
-sum | وصلت سلمى وناره إلى كيومري، لكن مارغار ليس في البيت، بل في الجبال. هل تصعدان إليه؟ | Selma and Nare reached Gyumri, but Margar isn't at home, he's in the mountains. Will they go up to him?
+@lesson R1 | Հին տետրը (9)՝ գնացք դեպի Գյումրի | الدفتر القديم (9): القطار إلى غيومري | The old notebook (9): The train to Gyumri
+intro | خبزت سلمى المعمول مع ناريه حفيدة مارغار. لكن ناريه سكتت حين سألتها عن جدّها. والآن تحكي. | Selma baked maamoul with Nare, Margar's granddaughter. But Nare went quiet when asked about her grandfather. Now she tells.
+sum | وصلت سلمى وناره إلى غيومري، لكن مارغار ليس في البيت، بل في الجبال. هل تصعدان إليه؟ | Selma and Nare reached Gyumri, but Margar isn't at home, he's in the mountains. Will they go up to him?
 # Դուռը փակ էր | كان الباب مغلقًا | The door was closed
 rule | اقرأ النص وابحث عن մասին وعن فعل فيه -վ-. | Read the text and look for մասին, and for a verb with -վ-.
 - տեղափոխվել | ينتقل إلى سكن آخر | to move (to another place)
 - կայարան | محطة | station
 - դաշտ | حقل | field
 - շուտով | قريبًا | soon
-> Նարեն ասաց. «Պապիկս երկու տարի առաջ տեղափոխվեց Գյումրի»։ | قالت ناره: «انتقل جدي إلى كيومري قبل سنتين». | Nare said, “My grandfather moved to Gyumri two years ago.”
+> Նարեն ասաց. «Պապիկս երկու տարի առաջ տեղափոխվեց Գյումրի»։ | قالت ناريه: «انتقل جدي إلى غيومري قبل سنتين». | Nare said, “My grandfather moved to Gyumri two years ago.”
 > «Նա հեռախոս չի սիրում։ Արի գնանք նրա մոտ»։ | «هو لا يحب الهاتف. تعالي نذهب إليه». | “He doesn't like phones. Let's go to him.”
-> Առավոտյան գնացք նստեցինք և գնացինք Գյումրի։ | في الصباح ركبنا القطار وذهبنا إلى كيومري. | In the morning we got on a train and went to Gyumri.
+> Առավոտյան գնացք նստեցինք և գնացինք Գյումրի։ | في الصباح ركبنا القطار وذهبنا إلى غيومري. | In the morning we got on a train and went to Gyumri.
 > Ես պատուհանից նայում էի դաշտերին ու սարերին։ | كنت أنظر من النافذة إلى الحقول والجبال. | I was looking out of the window at the fields and mountains.
-> Նարեն ասաց. «Նա միշտ Ամմանի մասին էր պատմում»։ | قالت ناره: «كان يحكي دائمًا عن عمّان». | Nare said, “He was always telling us about Amman.”
+> Նարեն ասաց. «Նա միշտ Ամմանի մասին էր պատմում»։ | قالت ناريه: «كان يحكي دائمًا عن عمّان». | Nare said, “He was always telling us about Amman.”
 > «Բայց տետրի մասին մեզ ոչինչ չասաց»։ | «لكنه لم يقل لنا شيئًا عن الدفتر». | “But he told us nothing about the notebook.”
-> Գյումրիում գտանք նրա տունը, բայց դուռը փակ էր։ | في كيومري وجدنا بيته، لكن الباب كان مغلقًا. | In Gyumri we found his house, but the door was closed.
+> Գյումրիում գտանք նրա տունը, բայց դուռը փակ էր։ | في غيومري وجدنا بيته، لكن الباب كان مغلقًا. | In Gyumri we found his house, but the door was closed.
 > Դռան վրա մի թուղթ կար՝ «Սարերում եմ։ Շուտով կգամ։ Մ.»։ | على الباب ورقة: «أنا في الجبال. سأعود قريبًا. م.». | There was a note on the door: “I'm in the mountains. Back soon. M.”
-? Մարգարը տեղափոխվեց ___։ | Գյումրի / Դիլիջան / Ամման | قالت ناره: տեղափոխվեց Գյումրի. | Nare says: տեղափոխվեց Գյումրի.
+? Մարգարը տեղափոխվեց ___։ | Գյումրի / Դիլիջան / Ամման | قالت ناريه: տեղափոխվեց Գյումրի. | Nare says: տեղափոխվեց Գյումրի.
 ? Մարգարը ___ չի սիրում։ | հեռախոս / սուրճ / գնացք | في النص: Նա հեռախոս չի սիրում. | The text says: Նա հեռախոս չի սիրում.
 ? Սելման և Նարեն Գյումրի գնացին ___։ | գնացքով / ավտոբուսով / ինքնաթիռով | في النص: գնացք նստեցինք. | The text says: գնացք նստեցինք.
 ? Մարգարը միշտ պատմում էր ___ մասին։ | Ամմանի / տետրի / գնացքի | في النص: միշտ Ամմանի մասին. | The text says: միշտ Ամմանի մասին.
 ? Մարգարի տան դուռը ___ էր։ | փակ / բաց / նոր | في النص: դուռը փակ էր. | The text says: դուռը փակ էր.
 ? Մարգարը հիմա ___ է։ | սարերում / հիվանդանոցում / փռում | على الورقة: Սարերում եմ. | The note says: Սարերում եմ.
-# Տոմս դեպի Գյումրի | تذكرة إلى كيومري | A ticket to Gyumri
+# Տոմս դեպի Գյումրի | تذكرة إلى غيومري | A ticket to Gyumri
 rule | դեպի (إلى، باتجاه) تأتي قبل المكان، على عكس համար و մասին: դեպի Գյումրի. | դեպի (to, towards) stands before the place, unlike համար and մասին: դեպի Գյումրի.
 rule | տեղափոխվել + المكان بلا نهاية: Նա տեղափոխվեց Իրբիդ։ | տեղափոխվել + the place with no ending: Նա տեղափոխվեց Իրբիդ։
-- դեպի Գյումրի | إلى كيومري | to Gyumri
+- դեպի Գյումրի | إلى غيومري | to Gyumri
 - երկկողմանի տոմս | تذكرة ذهاب وإياب | return ticket
 - երկու տարի առաջ | قبل سنتين | two years ago
 - Տեղն ազա՞տ է։ | هل المقعد فارغ؟ | Is this seat free?
-> Մեկ տոմս դեպի Գյումրի, խնդրում եմ։ | تذكرة إلى كيومري من فضلك. | One ticket to Gyumri, please.
+> Մեկ տոմս դեպի Գյումրի, խնդրում եմ։ | تذكرة إلى غيومري من فضلك. | One ticket to Gyumri, please.
 > Անցյալ տարի ընտանիքս տեղափոխվեց Իրբիդ։ | انتقلت عائلتي إلى إربد السنة الماضية. | My family moved to Irbid last year.
 ? Երկու տոմս ___ Սևան, խնդրում եմ։ | դեպի / մասին / համար | الاتجاه قبل المكان: դեպի Սևան. | The direction before the place: դեպի Սևան.
 ? Ամմանից Իրբիդ գնում եմ ___։ | ավտոբուսով / ավտոբուսում / ավտոբուսի | وسيلة النقل بنهاية -ով. | Transport takes the ending -ով.

@@ -151,7 +151,7 @@ rule | «بعد ذلك» = դրանից հետո، و«قبل ذلك» = դրա�
 ? ___ հետո հաճախ գնում եմ գրադարան։ | Դասերից / Դասերի / Դասերը | قبل հետո نهاية -ից: դասերից. | Before հետո the ending -ից: դասերից.
 
 @lesson R1 | Հին տետրը (10)՝ ամպրոպ սարերում | الدفتر القديم (10): عاصفة في الجبال | The old notebook (10): A storm in the hills
-intro | وجدت سلمى وناره بيت مارغار في كيومري مغلقًا، وعلى الباب ورقة: «أنا في الجبال». فخرج الجار إليهما. | Selma and Nare found Margar's house in Gyumri closed, with a note on the door: “I'm in the mountains.” Then a neighbour came out.
+intro | وجدت سلمى وناره بيت مارغار في غيومري مغلقًا، وعلى الباب ورقة: «أنا في الجبال». فخرج الجار إليهما. | Selma and Nare found Margar's house in Gyumri closed, with a note on the door: “I'm in the mountains.” Then a neighbour came out.
 sum | غادر مارغار بيت الضيافة أمس! تركت سلمى رقم هاتفها عند صاحبة البيت. هل سيتصل؟ | Margar left the guest house yesterday! Selma left her phone number with the owner. Will he call?
 # Փոքրիկ հյուրատունը | بيت الضيافة الصغير | The little guest house
 rule | اقرأ النص وابحث عن جملة مع եթե وعن عبارة مع հետո. | Read the text and look for a sentence with եթե and a phrase with հետո.
@@ -165,7 +165,7 @@ rule | اقرأ النص وابحث عن جملة مع եթե وعن عبارة 
 > Հանկարծ երկինքը մթնեց, և սկսվեց ամպրոպը։ | فجأة أظلمت السماء وبدأت العاصفة. | Suddenly the sky went dark and the storm began.
 > Մենք վազեցինք մինչև մի փոքրիկ հյուրատուն։ | ركضنا حتى بيت ضيافة صغير. | We ran to a little guest house.
 > Տիրուհին մեզ թեյ տվեց. «Անձրևից հետո կգնաք»։ | أعطتنا صاحبة البيت الشاي: «ستذهبان بعد المطر». | The owner gave us tea. “You'll go after the rain.”
-> «Իսկ լուսանկարիչ Մարգարն այստե՞ղ է», – հարցրեց Նարեն։ | سألت ناره: «وهل المصوّر مارغار هنا؟» | “And is Margar, the photographer, here?” asked Nare.
+> «Իսկ լուսանկարիչ Մարգարն այստե՞ղ է», – հարցրեց Նարեն։ | سألت ناريه: «وهل المصوّر مارغار هنا؟» | “And is Margar, the photographer, here?” asked Nare.
 > «Այստեղ էր, բայց երեկ գնաց», – պատասխանեց տիրուհին։ | أجابت صاحبة البيت: «كان هنا، لكنه رحل أمس». | “He was here, but he left yesterday,” the owner answered.
 ? Հարևանն ասաց, որ Մարգարը ___ է։ | գյուղում / կայարանում / Ամմանում | في النص: մի հեռավոր գյուղում է. | The text says: մի հեռավոր գյուղում է.
 ? Եթե արագ քայլեն, կհասնեն ___ ժամից։ | երեք / մեկ / ութ | قال الجار: երեք ժամից կհասնեք. | The neighbour says: երեք ժամից կհասնեք.

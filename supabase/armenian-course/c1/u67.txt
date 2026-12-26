@@ -156,7 +156,7 @@ rule | حال الطبيعة بلا فاعل: Մթնում է. Լուսանու�
 intro | مشهد من اجتماع في مدينة صغيرة متخيَّلة: خطاب بلا فاعل، وسؤال واحد من فتاة في الخامسة عشرة. | A scene from a meeting in a small imaginary town: a speech with no doer in it, and one question from a fifteen-year-old girl.
 sum | رأينا أن اختيار المبني للمجهول قد يخفي المسؤول، وأن سؤالًا بسيطًا يكشفه: Ո՞վ կտրեց։ | We saw that choosing the passive can hide who is responsible, and that a simple question brings it out: Ո՞վ կտրեց։
 # Ժողովը | الاجتماع | The meeting
-rule | قارن أفعال رئيس البلدية (հեռացվել են، տրվել են) بسؤال ناره (Ո՞վ կտրեց). | Compare the mayor's verbs (հեռացվել են, տրվել են) with Nare's question (Ո՞վ կտրեց).
+rule | قارن أفعال رئيس البلدية (հեռացվել են، տրվել են) بسؤال ناريه (Ո՞վ կտրեց). | Compare the mayor's verbs (հեռացվել են, տրվել են) with Nare's question (Ո՞վ կտրեց).
 - կայանատեղի | موقف سيارات | car park
 - դաս քաղել | يستخلص درسًا | to learn a lesson
 - ամբիոն | منصّة | lectern
@@ -164,7 +164,7 @@ rule | قارن أفعال رئيس البلدية (հեռացվել են، տր
 > Փոքրիկ քաղաքում այգու կեսը դարձել է կայանատեղի։ Մարդիկ ժողովի են եկել։ | في مدينة صغيرة صار نصف الحديقة موقف سيارات، فجاء الناس إلى اجتماع. | In a small town half the park is now a car park. People come to a meeting.
 > Քաղաքապետն ասում է. «Սիրելի՛ քաղաքացիներ, մենք բոլորս սիրում ենք ծառերը»։ | يقول رئيس البلدية: «أعزائي المواطنين، كلنا نحب الأشجار». | The mayor says: “Dear citizens, we all love trees.”
 > «Որոշ ծառեր, ցավոք, հեռացվել են։ Սխալներ են թույլ տրվել, դասեր են քաղվել»։ | «بعض الأشجار أُزيلت للأسف. وقعت أخطاء، واستُخلصت دروس». | “Some trees have sadly been removed. Mistakes were made, lessons learned.”
-> Հետո ամբիոնին մոտենում է տասնհինգամյա Նարեն՝ առանց թղթի։ | ثم تقترب من المنصّة ناره، ابنة الخامسة عشرة، بلا ورقة. | Then Nare, fifteen, walks up to the lectern without any notes.
+> Հետո ամբիոնին մոտենում է տասնհինգամյա Նարեն՝ առանց թղթի։ | ثم تقترب من المنصّة ناريه، ابنة الخامسة عشرة، بلا ورقة. | Then Nare, fifteen, walks up to the lectern without any notes.
 > «Պարո՛ն քաղաքապետ, ո՞վ կտրեց։ Ըստ ձեզ՝ ծառերն ինքնիրեն են գնացել»։ | «سيادة الرئيس، من قطعها؟ حسب كلامك رحلت الأشجار من تلقاء نفسها». | “Mr Mayor, who cut them? To hear you, the trees left by themselves.”
 > Դահլիճը ծիծաղում է, հետո լռում։ Քաղաքապետը երկար նայում է իր թղթին։ | يضحك الحضور ثم يسكتون. وينظر رئيس البلدية طويلًا إلى ورقته. | The hall laughs, then falls silent. The mayor stares at his paper for a while.
 > Գարնանը թերթը գրեց. «Քաղաքապետը քսան ծառ տնկեց»։ Այս անգամ կատարողը կար։ | في الربيع كتبت الصحيفة: «غرس رئيس البلدية عشرين شجرة». هذه المرة ظهر الفاعل. | In spring the paper wrote: “The mayor planted twenty trees.” A doer at last.

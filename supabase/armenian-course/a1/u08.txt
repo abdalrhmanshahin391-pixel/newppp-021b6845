@@ -201,22 +201,22 @@ rule | عبارات كثيرة تبدأ بـ մի: մի քիչ قليلًا، մ
 ? Մի ___ սպասե՛ք, խնդրում եմ։ | րոպե / րոպեն / րոպեից | بعد մի الاسم بلا نهاية: րոպե. | After մի the noun has no ending: րոպե.
 
 @lesson R1 | Ընթերցանություն. շուկայում | نص للقراءة: في السوق | Reading: At the market
-intro | ناري تشتري الفاكهة والخضار من السوق في الصيف. كم تدفع؟ | Nare is buying fruit and vegetables at the market in summer. How much does she pay?
+intro | ناريه تشتري الفاكهة والخضار من السوق في الصيف. كم تدفع؟ | Nare is buying fruit and vegetables at the market in summer. How much does she pay?
 sum | فهمنا الأسعار في السوق، وصرنا نسأل: Կիլոգրամն ինչքա՞ն արժե։ | We understood the prices at the market and can ask: Կիլոգրամն ինչքա՞ն արժե։
-# Նարեն շուկայում | ناري في السوق | Nare at the market
+# Նարեն շուկայում | ناريه في السوق | Nare at the market
 rule | اقرأ الحوار واكتب الأسعار. كم المجموع؟ | Read the dialogue and write down the prices. How much is it in total?
 - քաղցր | حلو | sweet
 - թարմ | طازج | fresh
 - Փորձե՛ք։ | ذوقوا، جرّبوا! | Try it!
 - իսկապես | حقًا | really, indeed
 > Վաճառող – Բարև ձեզ։ Թարմ ծիրան, քաղցր խաղող։ | البائع: مرحبًا. مشمش طازج، عنب حلو. | Seller: Hello. Fresh apricots, sweet grapes.
-> Նարե – Բարև ձեզ։ Ինչքա՞ն արժե ծիրանը։ | ناري: مرحبًا. كم ثمن المشمش؟ | Nare: Hello. How much are the apricots?
+> Նարե – Բարև ձեզ։ Ինչքա՞ն արժե ծիրանը։ | ناريه: مرحبًا. كم ثمن المشمش؟ | Nare: Hello. How much are the apricots?
 > Վաճառող – Կիլոգրամը հազար դրամ։ | البائع: الكيلو بألف درام. | Seller: A thousand drams a kilo.
-> Նարե – Մի քիչ թանկ է։ | ناري: غالٍ قليلًا. | Nare: That's a bit expensive.
+> Նարե – Մի քիչ թանկ է։ | ناريه: غالٍ قليلًا. | Nare: That's a bit expensive.
 > Վաճառող – Փորձե՛ք, խնդրում եմ, շատ քաղցր է։ | البائع: ذوقي من فضلك، إنه حلو جدًا. | Seller: Try one, please, they are very sweet.
-> Նարե – Այո, իսկապես։ Երկու կիլոգրամ, խնդրում եմ։ | ناري: نعم، حقًا. كيلوان من فضلك. | Nare: Yes, really. Two kilos, please.
+> Նարե – Այո, իսկապես։ Երկու կիլոգրամ, խնդրում եմ։ | ناريه: نعم، حقًا. كيلوان من فضلك. | Nare: Yes, really. Two kilos, please.
 > Վաճառող – Ուրիշ բա՞ն։ Լոլիկն այսօր չորս հարյուր դրամ է։ | البائع: شيء آخر؟ البندورة اليوم بأربعمئة درام. | Seller: Anything else? Tomatoes are 400 drams today.
-> Նարե – Լավ, մեկ կիլոգրամ էլ լոլիկ։ Ահա փողը։ | ناري: حسنًا، وكيلو بندورة أيضًا. ها هي النقود. | Nare: All right, and a kilo of tomatoes. Here's the money.
+> Նարե – Լավ, մեկ կիլոգրամ էլ լոլիկ։ Ահա փողը։ | ناريه: حسنًا، وكيلو بندورة أيضًا. ها هي النقود. | Nare: All right, and a kilo of tomatoes. Here's the money.
 ? Մեկ կիլոգրամ ծիրանը ___ դրամ է։ | հազար / չորս հարյուր / երկու հազար | في النص: Կիլոգրամը հազար դրամ. | In the text: Կիլոգրամը հազար դրամ.
 ? Նարեն ասում է. «Մի քիչ ___ է»։ | թանկ / էժան / փոքր | تقول إن السعر غالٍ: թանկ. | She says the price is high: թանկ.
 ? Նարեն ___ կիլոգրամ ծիրան է գնում։ | երկու / մեկ / կես | في النص: Երկու կիլոգրամ. | In the text: Երկու կիլոգրամ.
