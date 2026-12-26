@@ -1,3 +1,4 @@
+import { foldArmenian } from "../armenian.ts";
 import { readModelStream } from "./read-model-stream.ts";
 // Flashcards and multiple-choice questions made from what the learner selected in a study guide.
 // Pure: the prompts, and the checks that clean what the model sends back. The server functions in
@@ -85,7 +86,7 @@ export function maxCards(quote: string, style?: CardStyle): number {
 }
 
 function sentenceCount(text: string): number {
-  return text.split(/[.!?؟;:\n]+/).filter((part) => wordCount(part) > 0).length;
+  return text.split(/[.!?؟;:։\n]+/).filter((part) => wordCount(part) > 0).length;
 }
 
 /**
@@ -115,7 +116,7 @@ export function mcqCount(quote: string): number {
 
 /** Lower case, no accents, no punctuation, single spaces: for "is this text in the lesson". */
 export function looseText(text: string): string {
-  return text
+  return foldArmenian(text)
     .normalize("NFKD")
     .replace(/[̀-ًͯ-ْٰ]/g, "")
     .toLowerCase()
@@ -535,10 +536,10 @@ export function cleanCards(
     .map(({ card }) => card);
 }
 
-/** More Arabic letters than Latin ones: an Arabic phrase, not a word of the language learned. */
+/** More Arabic letters than Latin or Armenian ones: an Arabic phrase, not a word of the language learned. */
 export function mostlyArabic(text: string): boolean {
   const arabic = (text.match(/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/g) ?? []).length;
-  const latin = (text.match(/\p{Script=Latin}/gu) ?? []).length;
+  const latin = (text.match(/[\p{Script=Latin}\p{Script=Armenian}]/gu) ?? []).length;
   return arabic > latin;
 }
 

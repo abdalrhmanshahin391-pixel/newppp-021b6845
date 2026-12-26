@@ -61,6 +61,7 @@ import {
   type WordStage,
   type WordStep,
 } from "@/lib/path-words";
+import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "../ArmenianSound";
 import { FilmSpeaking } from "../FilmSpeaking";
 import { wakeAudio } from "@/lib/voice/audio";
 import { prepareWord, sayWord, stopWordVoice } from "./word-voice";
@@ -202,6 +203,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
   }
 
   const BackIcon = ar ? ArrowRight : ArrowLeft;
+  const armenian = useArmenianSound(stop.data?.title);
   const loading = stop.isPending || saved.isPending;
   const failed = stop.error ?? saved.error;
 
@@ -220,6 +222,14 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
         <p className="pqp-name" dir="auto">
           {stop.data?.title || t("Words", "كلمات")}
         </p>
+        {stop.data?.language === "hy" && (
+          <SoundSwitch
+            on={armenian.on}
+            onToggle={armenian.toggle}
+            label={t("Sound", "اللفظ")}
+            hint={t("The words in Latin letters", "الكلمات بحروف لاتينية")}
+          />
+        )}
         <button
           type="button"
           className="pqp-icon"
@@ -256,17 +266,19 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
           t={t}
         />
       ) : (
-        <Session
-          key={saved.data.version}
-          words={saved.data.words}
-          sentences={saved.data.sentences}
-          exercises={saved.data.exercises}
-          language={stop.data?.language ?? "en"}
-          title={stop.data?.title ?? ""}
-          t={t}
-          setLeaveCheck={(check) => (leaveCheck.current = check)}
-          onBack={back}
-        />
+        <ArmenianSounds on={armenian.on}>
+          <Session
+            key={saved.data.version}
+            words={saved.data.words}
+            sentences={saved.data.sentences}
+            exercises={saved.data.exercises}
+            language={stop.data?.language ?? "en"}
+            title={stop.data?.title ?? ""}
+            t={t}
+            setLeaveCheck={(check) => (leaveCheck.current = check)}
+            onBack={back}
+          />
+        </ArmenianSounds>
       )}
     </main>
   );
@@ -782,6 +794,7 @@ function LearnCard({
           <ArticleChip word={word} />
           <h1 className="pwp-word">{word.word}</h1>
         </div>
+        <SoundLine text={word.word} />
         {word.plural && (
           <p className="pwp-plural" dir="ltr" lang="de">
             <span>{t("Plural", "الجمع")}</span> die {word.plural}
@@ -803,6 +816,7 @@ function LearnCard({
             <div>
               <p dir="ltr" lang={language}>
                 <Marked text={word.example} focus={word.word} />
+                <SoundLine text={word.example} />
               </p>
               {word.example_ar && (
                 <p dir={meaningDir()} lang={meaningLang()}>
@@ -864,6 +878,7 @@ function OptionList({
   choice,
   right,
   mark,
+  hideSound = false,
   t,
   onPick,
 }: {
@@ -871,6 +886,8 @@ function OptionList({
   choice: number | null;
   right: number;
   mark?: Mark;
+  /** «Listen and choose»: how a choice is said would be the answer. */
+  hideSound?: boolean;
   t: Copy;
   onPick: (index: number) => void;
 }) {
@@ -908,6 +925,7 @@ function OptionList({
             <span className="pqp-key">{KEYS[i]}</span>
             <span className="pqp-text" dir={option.dir} lang={option.lang}>
               {option.text}
+              {!hideSound && <SoundLine text={option.text} />}
             </span>
             {state === "right" && <Check className="pqp-mark" size={22} aria-hidden="true" />}
             {state === "wrong" && <X className="pqp-mark" size={22} aria-hidden="true" />}
@@ -1018,6 +1036,7 @@ function Choice({
               <ArticleChip word={word} />
               <span className="pwp-word">{word.word}</span>
             </div>
+            <SoundLine text={word.word} />
             <SayButton word={word} language={language} t={t} />
           </div>
         </>
@@ -1058,6 +1077,7 @@ function Choice({
                 {mark ? right.word : " "}
               </span>
               {step.after}
+              <SoundLine text={mark ? word.example : `${step.before}…${step.after}`} />
             </p>
             {word.example_ar && (
               <p className="pwp-sentence-ar" dir={meaningDir()} lang={meaningLang()}>
@@ -1078,6 +1098,7 @@ function Choice({
         choice={choice}
         right={step.options.indexOf(step.word)}
         mark={mark}
+        hideSound={step.type === "listen" && !mark}
         t={t}
         onPick={pick}
       />
@@ -1144,6 +1165,7 @@ function SentenceCard({
         <h1 className="pwp-sentence-big" dir="ltr" lang={language}>
           <Marked text={item.text} focus={item.focus} />
         </h1>
+        <SoundLine text={item.text} />
         <div className="pwp-says">
           <SentenceVoice item={item} language={language} t={t} />
           <SentenceVoice item={item} language={language} t={t} slow />
@@ -1236,6 +1258,7 @@ function SentenceChoice({
           <div className="pwp-prompt pwp-prompt-sentence">
             <p className="pwp-sentence" dir="ltr" lang={language}>
               <Marked text={item.text} focus={item.focus} />
+              <SoundLine text={item.text} />
             </p>
             <div className="pwp-says">
               <SentenceVoice item={item} language={language} t={t} />
@@ -1253,6 +1276,7 @@ function SentenceChoice({
                 {mark ? item.focus : " "}
               </span>
               {step.after}
+              <SoundLine text={mark ? item.text : `${step.before}…${step.after}`} />
             </p>
             <p className="pwp-sentence-ar" dir={meaningDir()} lang={meaningLang()}>
               {item.meaning}
@@ -1374,6 +1398,7 @@ function SentenceOrder({
             onClick={() => setPlaced(placed.filter((value) => value !== at))}
           >
             {step.tiles[at]}
+            <SoundLine text={step.tiles[at]} />
           </button>
         ))}
       </div>
@@ -1391,6 +1416,7 @@ function SentenceOrder({
             }}
           >
             {word}
+            <SoundLine text={word} />
           </button>
         ))}
       </div>
@@ -1515,6 +1541,7 @@ function Match({
               onClick={() => pickWord(i)}
             >
               {shown(words[i])}
+              <SoundLine text={words[i].word} />
             </button>
           ))}
         </div>
@@ -1660,6 +1687,7 @@ function Letters({
             answer={
               <span dir="ltr" lang={language}>
                 {shown(word)}
+                <SoundLine text={word.word} />
               </span>
             }
           />
@@ -1718,6 +1746,7 @@ function Speak({
           <ArticleChip word={word} />
           <span className="pwp-word">{word.word}</span>
         </div>
+        <SoundLine text={word.word} />
         <p className="pwp-meaning" dir={meaningDir()} lang={meaningLang()}>
           {word.meaning}
         </p>

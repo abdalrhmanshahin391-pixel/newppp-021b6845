@@ -15,7 +15,7 @@ type Word = { node: Text; start: number; end: number };
 
 const WORD_CHAR = /[\p{L}\p{N}'’-]/u;
 const WORDS = /[\p{L}\p{N}'’-]+/gu;
-const SENTENCE_END = /[.!?؟]/;
+const SENTENCE_END = /[.!?؟։]/;
 const HOLD_MS = 250;
 const MOVE_PX = 8;
 const MAX_FX_WORDS = 90;

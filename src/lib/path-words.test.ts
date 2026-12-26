@@ -14,6 +14,7 @@ import {
   sameSentence,
   sentenceOptions,
   sentencePool,
+  gapIn,
   sentenceTiles,
   stepSentences,
   letterTiles,
@@ -451,4 +452,23 @@ test("French: articles stay French, and a sign that stands apart stays with its 
     "es",
     "geht",
   ]);
+});
+
+test("Armenian: a mark over a vowel does not hide the word, and ու is one letter", () => {
+  assert.deepEqual(gapIn("Ինչպե՞ս ես։", "ինչպես"), { before: "", after: " ես։", found: "Ինչպե՞ս" });
+  assert.equal(gapIn("Ինչպե՞ս ես։", "ս"), null, "a piece after the mark is not a word");
+  assert.equal(gapIn("Սա տունն է։", "տուն"), null);
+  assert.equal(gapIn("Դո՞ւ էլ ես գալիս։", "դու")?.found, "Դո՞ւ");
+  assert.equal(gapIn("Երևանը մեծ քաղաք է։", "երևանը")?.found, "Երևանը");
+  assert.ok(
+    sameWord("Ինչո՞ւ", "ինչու") && sameWord("երեւան", "Երևան") && sameWord("Բարև։", "բարև"),
+  );
+  assert.ok(!sameWord("տուն", "տունը"));
+  const tiles = letterTiles("անուն", seeded()) ?? [];
+  assert.deepEqual([...tiles].sort(), ["ա", "ն", "ն", "ու"].sort());
+  assert.ok(sameWord(["ա", "ն", "ու", "ն"].join(""), "անուն"));
+  assert.deepEqual(
+    sentenceTiles("Որտե՞ղ ես դու։", seeded())?.sort(),
+    ["Որտե՞ղ", "ես", "դու։"].sort(),
+  );
 });

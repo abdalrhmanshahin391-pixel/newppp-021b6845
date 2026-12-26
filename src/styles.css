@@ -45,12 +45,21 @@ body {
 /* Armenian letters, in the same family as the Arabic ones and for the same reason: that family is
    first in every font stack, so Armenian looks the same on every device and no stack changes. Noto
    Sans Armenian (SIL OFL 1.1, public/fonts/google/OFL-notosansarmenian.txt), one variable file that
-   is fetched only when a page shows Armenian. */
+   is fetched only when a page shows Armenian. The two weights are the Arabic faces' own: a browser
+   puts faces of one family together only when their weights are written the same. */
 @font-face {
   font-family: "Uzyra Arabic";
   src: url("./assets/fonts/noto-sans-armenian.woff2") format("woff2");
   font-style: normal;
-  font-weight: 400 800;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0530-058F, U+FB13-FB17;
+}
+@font-face {
+  font-family: "Uzyra Arabic";
+  src: url("./assets/fonts/noto-sans-armenian.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
   font-display: swap;
   unicode-range: U+0530-058F, U+FB13-FB17;
 }

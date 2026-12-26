@@ -1,10 +1,7 @@
 import type React from "react";
 import { useState } from "react";
 import { Check } from "lucide-react";
-import {
-  READINESS_LABEL,
-  type LessonReadiness,
-} from "@/lib/rita-book-flow";
+import { READINESS_LABEL, type LessonReadiness } from "@/lib/rita-book-flow";
 import { KIND_TEXT, STEP_TEXT, type LessonKind, type pipelineView } from "@/lib/study/lesson-maker";
 
 export function KindBadge({ kind }: { kind: "grammar" | "vocabulary" }) {
@@ -113,7 +110,8 @@ export function ProgressBar({ value, max, label }: { value: number; max: number;
 }
 
 // A run of Latin-script words with the punctuation that belongs to it ("Is he…?", "isn't / aren't").
-const LATIN_RUN = /-?(?:[A-Za-zÀ-ɏ][A-Za-zÀ-ɏ0-9'’…?!.,/ -]*[A-Za-zÀ-ɏ0-9'’…?!.]|[A-Za-zÀ-ɏ])/g;
+const LATIN_RUN =
+  /-?(?:[A-Za-zÀ-ɏԱ-և][A-Za-zÀ-ɏԱ-և0-9'’…?!.,։/ -]*[A-Za-zÀ-ɏԱ-և0-9'’…?!.։]|[A-Za-zÀ-ɏԱ-և])/g;
 
 /**
  * An Arabic title with English inside it ("السؤال: Is he…? Are you…?"), kept in reading order:

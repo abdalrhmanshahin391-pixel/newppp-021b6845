@@ -1,6 +1,7 @@
 // The clips library: short video or GIF clips, each with one English sentence, its Arabic meaning
 // and one target word. Exercises are made from these fields alone. Pure: types, the Sintel
 // rows, search, the exercise pieces, trim checks and reading GIPHY's search reply.
+import { foldArmenian } from "./armenian.ts";
 
 export type ClipKind = "video" | "gif";
 
@@ -68,7 +69,7 @@ export function clipFromRow(row: Record<string, unknown>): FilmClip {
 
 /** Lower case, no Arabic marks or tatweel, no apostrophes, single spaces. */
 export function normalizeSearch(text: string): string {
-  return text
+  return foldArmenian(text)
     .toLowerCase()
     .normalize("NFKD")
     .replace(/\p{M}/gu, "")
@@ -177,8 +178,7 @@ export function clipExercises(kind: ClipKind): ClipExercise[] {
 }
 
 export type SessionStep =
-  | { type: "intro"; clip: number }
-  | { type: "exercise"; clip: number; exercise: ClipExercise };
+  { type: "intro"; clip: number } | { type: "exercise"; clip: number; exercise: ClipExercise };
 
 /** First each clip is shown once, then each clip's exercises in turn. */
 export function sessionSteps(clips: Pick<FilmClip, "kind">[]): SessionStep[] {
@@ -435,7 +435,7 @@ export function blankParts(
 /** Whether a typed word is the expected one (case, spaces, punctuation and ’ vs ' ignored). */
 export function sameWord(typed: string, expected: string): boolean {
   const clean = (text: string) =>
-    text
+    foldArmenian(text)
       .normalize("NFKC")
       .toLowerCase()
       .replace(/[’‘`´]/g, "'")

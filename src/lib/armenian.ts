@@ -49,6 +49,15 @@ const SIGNS: Record<string, string> = { "։": ".", "՝": ",", "՚": "’", "֊":
 const LETTER = /[\u0531-\u0556\u0561-\u0587]/;
 const WORD = /[\u0531-\u0556\u0561-\u0587\u055B\u055C\u055E]+/g;
 
+/**
+ * An Armenian text as a learner may type it: without the marks written over a vowel (ի՞նչ, արի՛) and
+ * with the three ways of writing և (և, եւ, եվ) as one. Any other text comes back unchanged. Used
+ * wherever two texts are compared or searched.
+ */
+export function foldArmenian(text: string): string {
+  return LETTER.test(text) ? text.replace(/[՛՜՞]/g, "").replace(/և|եվ/gi, "եւ") : text;
+}
+
 /** Whether a text holds Armenian letters. */
 export function armenianText(value: string): boolean {
   return LETTER.test(value);
@@ -103,4 +112,15 @@ function isPronoun(sentence: string, found: string, at: number): boolean {
   if (found[0] === "Ե" || !LETTER.test(sentence.slice(0, at))) return true;
   const plain = sentence.replace(/[՛՜՞]/g, "").toLowerCase();
   return /(?:եմ|ամ|ցի|ցա|էի)(?![ա-և])/.test(plain) && !/(?:^|[^ա-և])դու(?![ա-և])/.test(plain);
+}
+
+/**
+ * The line shown under an Armenian text for a learner who does not read the letters yet; "" for a text
+ * without Armenian, and for letters standing alone («Ա ա», an answer that is one letter), where the
+ * sound is what is being asked or is written beside it.
+ */
+export function soundLine(text: string): string {
+  const words = text.match(WORD) ?? [];
+  const alone = (value: string) => value.replace(/[՛՜՞]/g, "").replace(/ու/gi, "ո").length < 2;
+  return words.some((value) => !alone(value)) ? armenianSound(text).trim() : "";
 }
