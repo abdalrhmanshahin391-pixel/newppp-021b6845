@@ -1,14 +1,17 @@
 import { FRENCH_TITLES_EN } from "./path-titles-french.ts";
+import { GERMAN_TITLES_EN } from "./path-titles-german.ts";
 import { SPANISH_TITLES_EN } from "./path-titles-spanish.ts";
 
 const TITLES: Record<string, Record<string, string>> = {
   fr: FRENCH_TITLES_EN,
   es: SPANISH_TITLES_EN,
+  de: GERMAN_TITLES_EN,
 };
 
 /**
- * The title of a path unit or stop as this learner reads it: English for someone who learns French
- * or Spanish through English. Every other language's titles, and a title not listed, show as written.
+ * The title of a path unit or stop as this learner reads it: English for someone who learns French,
+ * Spanish or German through English. Every other language's titles, and a title not listed, show as
+ * written.
  */
 export function pathTitleFor(
   title: string,

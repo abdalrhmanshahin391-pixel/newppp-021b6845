@@ -92,7 +92,7 @@ import { fillerLanguage } from "@/lib/filler-language";
 import { dbLanguage, getActiveLanguage, setVoiceSessionActive } from "@/lib/language-scope";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
 import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
-import { learnerText as lt } from "@/lib/learner-language";
+import { learnerLessonText as lx, learnerText as lt } from "@/lib/learner-language";
 import type { ExplanationLanguage } from "@/lib/explanation-language";
 import { ledgerMetadata } from "@/lib/rita-turn-ledger";
 import { issueReportRow, type IssueCategory } from "@/lib/rita-issue-report";
@@ -3076,7 +3076,7 @@ export function RitaRealtimeV3({
           />
           <h2 className="-mt-4 text-[32px] leading-[36px] text-[var(--pp-ink)]">
             {exercises && lessonRun.view
-              ? lessonRun.view.title_ar || lessonRun.view.title
+              ? lx(lessonRun.view.title_ar, lessonRun.view.title) || lessonRun.view.title
               : lessonId
                 ? lesson.session?.lesson.title || lesson.session?.lesson.title_ar || "Lesson"
                 : "Talk with Uzywa"}

@@ -293,10 +293,11 @@ export function LessonPathView({
 }) {
   const saveFn = useServerFn(adminSavePathLayout);
   const learnerChoice = useLearnerLanguage().value;
-  // A learner who learns French or Spanish through English reads the units and stops in English (admins edit the originals).
+  // A learner who learns French, Spanish or German through English reads the units and stops in
+  // English (admins edit the originals).
   const shownItems = useMemo(
     () =>
-      learnerChoice === "en" && courseLanguage(language) && !isAdmin
+      learnerChoice === "en" && (courseLanguage(language) || language === "de") && !isAdmin
         ? items.map((item) => ({ ...item, title: pathTitleFor(item.title, "en", language) }))
         : items,
     [isAdmin, items, language, learnerChoice],
