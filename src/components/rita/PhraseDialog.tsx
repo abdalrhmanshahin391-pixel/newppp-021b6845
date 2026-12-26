@@ -156,9 +156,7 @@ export function PhraseDialog({
   const course = explanation?.lang === "en" ? undefined : learning;
   // Few devices have an Armenian voice, so trying again would not help.
   const noVoice =
-    course === "hy"
-      ? lt("هالجهاز ما فيه صوت أرمني.", "This device has no Armenian voice.")
-      : null;
+    course === "hy" ? lt("هالجهاز ما فيه صوت أرمني.", "This device has no Armenian voice.") : null;
   const lang =
     course || explanation?.lang === "en"
       ? "en"
@@ -437,7 +435,10 @@ export function PhraseDialog({
                 className="mt-2 text-sm font-semibold text-[var(--pp-accent-text)]"
               >
                 {noVoice ??
-                  lt("تعذّر تشغيل الصوت الآن. حاول مرة ثانية.", "The sound didn't play. Try again.")}
+                  lt(
+                    "تعذّر تشغيل الصوت الآن. حاول مرة ثانية.",
+                    "The sound didn't play. Try again.",
+                  )}
               </p>
             )}
           </div>
