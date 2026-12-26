@@ -132,6 +132,11 @@ export function wordExerciseList(saved: readonly string[] | null | undefined): W
   return picked.length ? picked : [...WORD_EXERCISES];
 }
 
+/** The exercises a learner can do on a device that has no voice for the language: none that is heard. */
+export function exercisesHeard(exercises: WordExercise[], voiced: boolean): WordExercise[] {
+  return voiced ? exercises : exercises.filter((exercise) => exercise !== "listen");
+}
+
 const AUDIO_PATH = /^words\/[0-9a-f-]{36}\/[a-z0-9-]{1,60}\.mp3$/;
 const WORD_ID = /^[a-z0-9-]{4,40}$/;
 const PICTURE = /\p{Extended_Pictographic}/u;

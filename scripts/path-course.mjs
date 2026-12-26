@@ -1,6 +1,7 @@
 // Builds one language's course from the readable source in supabase/<name>-course/<level>/uNN.txt: its
 // lessons, words stops, exercise stops, study pages and migrations. The French, Spanish and Armenian
-// courses (build-<name>-course-sql.mjs) each hand over what is theirs: codes, articles, spacing and the few words the pages show in the language.
+// courses (build-<name>-course-sql.mjs) each hand over what is theirs: codes, articles, spacing and the
+// few words the pages show in the language.
 //
 // One source line is one thing, its parts split by " | ":
 //   @unit 1 | <arabic> | <english>

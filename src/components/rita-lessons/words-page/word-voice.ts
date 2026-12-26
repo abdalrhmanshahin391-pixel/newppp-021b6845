@@ -1,16 +1,16 @@
 // The voice of a words stop: the site's free voice (Thorsten for German, Heart for English), the
 // same one as the shadowing page. Every lesson's words are recorded in it already, so an admin
-// records nothing. A language it does not speak is said by the browser. Armenian plays its
-// recording where there is one (public/voice/hy.txt), else only a browser's own Armenian voice.
+// records nothing. A language it does not speak is said by the browser.
 import { COURSE_LANGUAGES, courseLanguage } from "@/lib/course-language";
 import { soundOn } from "@/components/rita-study/tech-sound";
+import type { ShadowLang } from "@/lib/shadowing/cards";
 import { restAudio, wakeAudio } from "@/lib/voice/audio";
+import { deviceVoice } from "@/lib/voice/device-voice";
 import { prepareVoice, sayText, SLOW } from "@/lib/voice/free-voice";
-import type { ClipLang } from "@/lib/voice/voice-files";
 
 /** The free voice's name for a lesson's language, or null when it does not speak it. */
-export const freeVoiceOf = (language: string): ClipLang | null =>
-  language === "de" || language === "en" || language === "hy" ? language : null;
+export const freeVoiceOf = (language: string): ShadowLang | null =>
+  language === "de" || language === "en" ? language : null;
 
 /** Starts getting a text's voice ready (call for the next words while this one shows). */
 export function prepareWord(text: string, language: string): void {
@@ -27,13 +27,9 @@ function browserSay(text: string, language: string, slow: boolean) {
   const tag = course ? COURSE_LANGUAGES[course].speech : language;
   utterance.lang = tag;
   utterance.rate = slow ? 0.7 : 0.95;
-  // The country's own voice, else any voice of the language (a phone may have only es-MX or es-US).
-  const voices = synth.getVoices();
-  const speaks = (start: string) =>
-    voices.find((v) => v.lang?.toLowerCase().replace("_", "-").startsWith(start.toLowerCase()));
-  const voice = speaks(tag) ?? speaks(`${language}-`);
+  const voice = deviceVoice(tag);
   if (voice) utterance.voice = voice;
-  // Another language's voice would skip the Armenian letters or guess at them: better nothing.
+  // Another language's voice cannot read Armenian letters: better nothing (see canSay).
   else if (language === "hy") return;
   synth.speak(utterance);
 }
@@ -57,14 +53,8 @@ export async function sayWord(
     return;
   }
   saying?.abort();
-  const mine = new AbortController();
-  saying = mine;
-  const said = await sayText(text, lang, {
-    signal: mine.signal,
-    pace: slow ? SLOW : 1,
-    bring: false,
-  });
-  if (lang === "hy" && said === "blocked" && !mine.signal.aborted) browserSay(text, lang, slow);
+  saying = new AbortController();
+  await sayText(text, lang, { signal: saying.signal, pace: slow ? SLOW : 1, bring: false });
 }
 
 /** Stops the voice, and gives the sound back so that the microphone may open. */

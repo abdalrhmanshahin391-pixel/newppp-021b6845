@@ -103,8 +103,7 @@ export function selectionHint(
 ): string | undefined {
   if (learner === "en") {
     if (kind === "word") return "To see how it's built, select a sentence or phrase.";
-    if (kind === "sentence")
-      return "For the meaning or why the form, select a word or phrase in it.";
+    if (kind === "sentence") return "For the meaning or why the form, select a word or phrase in it.";
     if (kind === "too_long")
       return where === "chat"
         ? "That's a big selection: pick one sentence or a shorter part."

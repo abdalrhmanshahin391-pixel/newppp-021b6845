@@ -1,12 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { WORDS_AUDIO_BUCKET } from "@/lib/path-words";
-import {
-  PIECE,
-  pieceName,
-  readStretch,
-  VOICE_FILES,
-  VOICE_RELEASES,
-} from "@/lib/voice/voice-files";
+import { PIECE, pieceName, readStretch, VOICE_FILES, VOICE_RELEASE } from "@/lib/voice/voice-files";
 
 // GitHub answers a release file with a signed address that is good for a few minutes; it is kept
 // for a while so that a clip costs one trip and not two.
@@ -16,7 +10,7 @@ const KEEP_MS = 120_000;
 async function addressOf(name: string, fresh: boolean): Promise<string> {
   const known = signed.get(name);
   if (known && !fresh && known.until > Date.now()) return known.address;
-  const from = `${VOICE_RELEASES}/${name}`;
+  const from = `${VOICE_RELEASE}/${name}`;
   const answer = await fetch(from, { redirect: "manual" });
   await answer.body?.cancel();
   const address = answer.headers.get("location") ?? from;
@@ -25,12 +19,11 @@ async function addressOf(name: string, fresh: boolean): Promise<string> {
 }
 
 /** A release that is not public any more is left alone for a while: our own copy answers at once. */
-const releaseBackAt = new Map<string, number>();
+let releaseBackAt = 0;
 const LEAVE_MS = 600_000;
 
 async function fromRelease(name: string, from: number, to: number): Promise<ArrayBuffer | null> {
-  const release = name.split("/")[0];
-  if (Date.now() < (releaseBackAt.get(release) ?? 0)) return null;
+  if (Date.now() < releaseBackAt) return null;
   let gone = true;
   for (const fresh of [false, true]) {
     const answer = await fetch(await addressOf(name, fresh), {
@@ -40,7 +33,7 @@ async function fromRelease(name: string, from: number, to: number): Promise<Arra
     gone &&= answer?.status === 404;
     await answer?.body?.cancel();
   }
-  if (gone) releaseBackAt.set(release, Date.now() + LEAVE_MS);
+  if (gone) releaseBackAt = Date.now() + LEAVE_MS;
   return null;
 }
 

@@ -14,6 +14,7 @@ import {
   sameSentence,
   sentenceOptions,
   sentencePool,
+  exercisesHeard,
   gapIn,
   sentenceTiles,
   stepSentences,
@@ -471,4 +472,9 @@ test("Armenian: a mark over a vowel does not hide the word, and ու is one lett
     sentenceTiles("Որտե՞ղ ես դու։", seeded())?.sort(),
     ["Որտե՞ղ", "ես", "դու։"].sort(),
   );
+});
+
+test("without a voice for the language no question is only heard", () => {
+  assert.deepEqual(exercisesHeard(["meaning", "listen", "speak"], false), ["meaning", "speak"]);
+  assert.deepEqual(exercisesHeard(["meaning", "listen"], true), ["meaning", "listen"]);
 });

@@ -11,6 +11,7 @@ on:
       - "src/components/rita-lessons/**"
       - "src/components/rita-study/**"
       - "src/styles.css"
+      - "src/lib/voice/device-voice*"
       - ".github/workflows/armenian-lessons-check.yml"
   pull_request:
     paths:
@@ -36,6 +37,7 @@ on:
       - "src/components/rita-study/GuideFrame.tsx"
       - "src/styles.css"
       - "src/components/rita/PhraseDialog.tsx"
+      - "src/lib/voice/device-voice*"
       - "src/components/rita/FreeTalk.tsx"
       - "src/lib/title-words.ts"
       - ".github/workflows/armenian-lessons-check.yml"
@@ -55,7 +57,7 @@ jobs:
       - run: bun install --frozen-lockfile
       - name: Words, sounds, letters, types and format
         run: |
-          node --test src/lib/armenian.test.ts src/lib/path-words.test.ts src/lib/guides/*.test.ts src/lib/books-reader.test.ts src/lib/pairs/*.test.ts src/lib/rita-lesson-learner.test.ts src/lib/rita-lesson-edge-sync.test.ts src/lib/rita-phrase.test.ts
+          node --test src/lib/armenian.test.ts src/lib/voice/device-voice.test.ts src/lib/path-words.test.ts src/lib/guides/*.test.ts src/lib/books-reader.test.ts src/lib/pairs/*.test.ts src/lib/rita-lesson-learner.test.ts src/lib/rita-lesson-edge-sync.test.ts src/lib/rita-phrase.test.ts
           bun test src/lib/study/study-practice.test.ts
           bunx tsc --noEmit
           FILES="$(tr '\n' ' ' <<'LIST'
@@ -80,6 +82,9 @@ jobs:
           scripts/build-armenian-course-sql.mjs
           scripts/check-french-lessons.mjs
           src/lib/armenian.ts
+          src/lib/voice/device-voice.ts
+          src/lib/voice/device-voice.test.ts
+          src/components/rita-lessons/words/WordStopEditor.tsx
           src/lib/armenian.test.ts
           src/components/rita-lessons/ArmenianSound.tsx
           src/components/rita-lessons/ExerciseWindow.tsx

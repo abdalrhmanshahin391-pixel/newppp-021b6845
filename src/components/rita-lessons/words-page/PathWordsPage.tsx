@@ -4,7 +4,9 @@
 // say it), then a result with the words learnt and the ones to go over. It shares the quiz page's
 // shell and look (path-quiz-page.css) and the film page's stages and match board.
 import {
+  createContext,
   useCallback,
+  useContext,
   useEffect,
   useLayoutEffect,
   useMemo,
@@ -39,6 +41,7 @@ import {
   buildWordSteps,
   cleanStopSentences,
   cleanStopWords,
+  exercisesHeard,
   gapIn,
   sameSentence,
   sentencePool,
@@ -64,6 +67,7 @@ import {
 import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "../ArmenianSound";
 import { FilmSpeaking } from "../FilmSpeaking";
 import { wakeAudio } from "@/lib/voice/audio";
+import { canSay } from "@/lib/voice/device-voice";
 import { prepareWord, sayWord, stopWordVoice } from "./word-voice";
 import "../quiz-page/path-quiz-page.css";
 import "../clips-page/path-clips-page.css";
@@ -86,6 +90,9 @@ const STAGES: { id: WordStage; en: string; ar: string }[] = [
   { id: "practise", en: "Practise", ar: "تمرّن" },
 ];
 const KEYS = "ABCD";
+
+/** False when nothing on this device can say the stop's language: no speakers, no listening questions. */
+const Voiced = createContext(true);
 
 function useCopy(): Copy {
   const ar = useUiLanguage() === "ar";
@@ -204,7 +211,17 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
 
   const BackIcon = ar ? ArrowRight : ArrowLeft;
   const armenian = useArmenianSound(stop.data?.title);
-  const loading = stop.isPending || saved.isPending;
+  const language = stop.data?.language;
+  const [voiced, setVoiced] = useState<boolean | null>(null);
+  useEffect(() => {
+    if (!language) return;
+    let here = true;
+    void canSay(language).then((can) => here && setVoiced(can));
+    return () => {
+      here = false;
+    };
+  }, [language]);
+  const loading = stop.isPending || saved.isPending || (!!saved.data && voiced === null);
   const failed = stop.error ?? saved.error;
 
   return (
@@ -267,17 +284,19 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
         />
       ) : (
         <ArmenianSounds on={armenian.on}>
-          <Session
-            key={saved.data.version}
-            words={saved.data.words}
-            sentences={saved.data.sentences}
-            exercises={saved.data.exercises}
-            language={stop.data?.language ?? "en"}
-            title={stop.data?.title ?? ""}
-            t={t}
-            setLeaveCheck={(check) => (leaveCheck.current = check)}
-            onBack={back}
-          />
+          <Voiced.Provider value={voiced !== false}>
+            <Session
+              key={saved.data.version}
+              words={saved.data.words}
+              sentences={saved.data.sentences}
+              exercises={exercisesHeard(saved.data.exercises, voiced !== false)}
+              language={stop.data?.language ?? "en"}
+              title={stop.data?.title ?? ""}
+              t={t}
+              setLeaveCheck={(check) => (leaveCheck.current = check)}
+              onBack={back}
+            />
+          </Voiced.Provider>
         </ArmenianSounds>
       )}
     </main>
@@ -647,6 +666,7 @@ function VoiceButton({
   big?: boolean;
 }) {
   const [on, setOn] = useState(false);
+  if (!useContext(Voiced)) return null;
   return (
     <button
       type="button"
@@ -668,6 +688,19 @@ function VoiceButton({
       )}
       {slow && !big && <span>{t("Slow", "ببطء")}</span>}
     </button>
+  );
+}
+
+/** Said once, on the first card, where the device has no voice for the language. */
+function NoVoiceNote({ t }: { t: Copy }) {
+  if (useContext(Voiced)) return null;
+  return (
+    <p className="pwp-novoice">
+      {t(
+        "This device has no Armenian voice. “Sound”, at the top, writes how each word is said.",
+        "جهازك ما فيه صوت أرمني. زر «اللفظ» فوق بيكتبلك كيف بتنقال كل كلمة.",
+      )}
+    </p>
   );
 }
 
@@ -804,6 +837,7 @@ function LearnCard({
           <SayButton word={word} language={language} t={t} />
           <SayButton word={word} language={language} t={t} slow />
         </div>
+        {!canGoBack && <NoVoiceNote t={t} />}
         <p className="pwp-meaning" dir={meaningDir()} lang={meaningLang()}>
           {word.meaning}
         </p>
@@ -1723,6 +1757,7 @@ function Speak({
   onNext: () => void;
 }) {
   const [stream, setStream] = useState<MediaStream | null>(null);
+  const voiced = useContext(Voiced);
   useEffect(() => {
     const timer = window.setTimeout(() => void sayWord(shown(word), language), 300);
     return () => window.clearTimeout(timer);
@@ -1731,10 +1766,12 @@ function Speak({
     <>
       <h1 className="pcp-title pwp-title">{t("Say it", "قولها بصوتك")}</h1>
       <p className="pcp-hint">
-        {t(
-          "Listen, record yourself, then play both and compare.",
-          "اسمع، سجّل صوتك، وبعدين قارن بين الثنين.",
-        )}
+        {voiced
+          ? t(
+              "Listen, record yourself, then play both and compare.",
+              "اسمع، سجّل صوتك، وبعدين قارن بين الثنين.",
+            )
+          : t("Read it aloud, then listen to yourself.", "اقرأها بصوتك، وبعدين اسمع حالك.")}
       </p>
       <div className="pwp-card pwp-card-say" data-article={word.article ?? undefined}>
         {word.emoji && (

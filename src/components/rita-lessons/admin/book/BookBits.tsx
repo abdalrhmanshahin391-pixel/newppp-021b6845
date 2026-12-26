@@ -1,7 +1,10 @@
 import type React from "react";
 import { useState } from "react";
 import { Check } from "lucide-react";
-import { READINESS_LABEL, type LessonReadiness } from "@/lib/rita-book-flow";
+import {
+  READINESS_LABEL,
+  type LessonReadiness,
+} from "@/lib/rita-book-flow";
 import { KIND_TEXT, STEP_TEXT, type LessonKind, type pipelineView } from "@/lib/study/lesson-maker";
 
 export function KindBadge({ kind }: { kind: "grammar" | "vocabulary" }) {
