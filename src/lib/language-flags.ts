@@ -98,6 +98,7 @@ const DEFAULT_COUNTRY_BY_LANGUAGE: Record<string, FlagCountry> = {
   de: "de",
   fr: "fr",
   es: "es",
+  hy: "am",
   it: "it",
   pt: "pt",
   nl: "nl",

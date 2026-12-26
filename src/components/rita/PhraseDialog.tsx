@@ -62,7 +62,7 @@ export function PhraseDialog({
   context?: string;
   /** A non-modal study card with one pronunciation action. */
   compact?: boolean;
-  /** Set in a French or Spanish lesson: the meaning is asked for that language, and the browser says it. */
+  /** Set in a French, Spanish or Armenian lesson: the meaning is asked for that language, and the browser says it. */
   learning?: CourseLanguage;
   onClose: () => void;
   onPlayingChange?: (playing: boolean) => void;
@@ -152,7 +152,7 @@ export function PhraseDialog({
     };
   }, [explainFn, text, context, cacheContext, english, learning, attempt]);
 
-  // In a French or Spanish lesson the browser's voice can say a phrase before (or without) its meaning.
+  // In a French, Spanish or Armenian lesson the browser's voice can say a phrase before (or without) its meaning.
   const course = explanation?.lang === "en" ? undefined : learning;
   const lang =
     course || explanation?.lang === "en"

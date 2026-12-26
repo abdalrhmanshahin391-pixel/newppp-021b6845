@@ -42,6 +42,19 @@ body {
   unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F;
 }
 
+/* Armenian letters, in the same family as the Arabic ones and for the same reason: that family is
+   first in every font stack, so Armenian looks the same on every device and no stack changes. Noto
+   Sans Armenian (SIL OFL 1.1, public/fonts/google/OFL-notosansarmenian.txt), one variable file that
+   is fetched only when a page shows Armenian. */
+@font-face {
+  font-family: "Uzyra Arabic";
+  src: url("./assets/fonts/noto-sans-armenian.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+0530-058F, U+FB13-FB17;
+}
+
 /* The Latin faces (Nov 2026: served from the site itself instead of Google Fonts, so no
    stylesheet from another domain holds back the first paint and no extra connections are opened).
    Copied from Google Fonts' own CSS (one face per weight, the same files and character ranges), so
