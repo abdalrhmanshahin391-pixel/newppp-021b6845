@@ -151,7 +151,7 @@
 }
 .pwp-novoice {
   max-width: 420px;
-  margin: 14px auto 0;
+  margin: 14px auto 12px;
   color: var(--pp-muted);
   font-size: 15px;
   line-height: 1.5;
