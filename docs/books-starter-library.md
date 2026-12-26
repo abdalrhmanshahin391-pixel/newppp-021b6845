@@ -120,3 +120,34 @@ native Spanish reader has read them yet.
   `supabase/tests/books/89b_books_spanish_library_test.sql`, and the two browser checks,
   `check-library-look.mjs` (what a learner of Spanish sees) and `check-own-books.mjs` (a Spanish book
   open in the reader).
+
+## The Armenian story shelf (30 books, Dec 2026)
+
+The Armenian twin of the French and Spanish shelves, number for number: 8 at A1, 9 at A2, 8 at B1, 5 at
+B2, 9 to 13 pages each. The language is **Eastern Armenian** in the spelling used in Armenia, as the last
+page of every book says; Western Armenian is not used. Eighteen are new stories written for Uzywa.
+Twelve retell or shorten works whose authors died long ago (Vardan Aygektsi's fables, Movses Khorenatsi,
+Hovhannes Tumanyan, Ghazaros Aghayan, Hakob Paronyan, Alexander Shirvanzade) or a folk tale, in Uzywa's
+own words. Paronyan wrote in Western Armenian: his book here is a free, short retelling in Eastern
+Armenian. «Քաոս» is a long novel: here it is a free, very short telling of a few of its people.
+
+**Not checked yet:** no native Armenian reader has read them. They were written and read a second time
+here, and every word was looked up in an Armenian spelling dictionary, which finds a wrong letter but not
+a sentence that sounds foreign.
+
+- **Texts:** `supabase/armenian-books/texts/<slug>.md`. **Titles, levels, Arabic names and
+  descriptions:** `supabase/armenian-books/books.json`.
+- **PDFs:** `python3 scripts/armenian-books/build_pdfs.py` (it writes the page counts back into
+  `books.json`). **Covers:** `python3 scripts/armenian-books/build_covers.py`. Both use the Armenian fonts
+  in `scripts/armenian-books/fonts` (SIL Open Font License).
+- **Rows:** `node scripts/build-armenian-books-sql.mjs` builds
+  `supabase/migrations/20261227150000_books_armenian_library.sql` (the drizzle copy, 0077, is the same
+  file; 0072 to 0076 are the Armenian course's). It only adds, can be run again, and leaves a book the
+  admin already has alone. Publish the site first, then run it: the covers and PDFs are files of the site.
+- **In the reader:** Armenian letters count as the book's language, «։» ends a sentence, and the marks
+  written inside a word (ո՞վ, արի՛) do not split it (`books-reader.ts`, `book-helper-prompt.ts`,
+  `book-ring.ts`).
+- **Checks:** `src/lib/books-armenian.test.ts`,
+  `supabase/tests/books/89c_books_armenian_library_test.sql`, and the two browser checks,
+  `check-library-look.mjs` (what a learner of Armenian sees) and `check-own-books.mjs` (an Armenian book
+  open in the reader).

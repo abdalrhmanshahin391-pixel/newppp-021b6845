@@ -1432,6 +1432,12 @@ under its shelf (8 fixed tones in `src/lib/books.ts`). No points, coins, streaks
   same way (`scripts/spanish-books/build_covers.py`). They stand on the shelves the library already has.
   The database sends at most 24 books of a shelf, of every language together: where that cuts a shelf,
   the page adds the learner's own books, so none of theirs is missing.
+- **Armenian story shelf** (`supabase/armenian-books/`, 30 books, A1 to B2, the Armenian twin of the
+  French and Spanish ones, in Eastern Armenian): 18 new stories by Uzywa and 12 old tales and classics
+  told again in simple words, with covers drawn the same way (`scripts/armenian-books/build_covers.py`).
+  The Liberation fonts of the other shelves have no Armenian letters: the PDFs are set in Noto Serif
+  Armenian and the covers' titles in Noto Sans Armenian Bold (both OFL, `scripts/armenian-books/fonts`,
+  embedded in every PDF). In capitals «և» becomes «ԵՎ». There is no Armenian italic, so none is used.
 - **Labels are black and white:** the Uzywa mark replaces every category and shelf icon; the book sheet's
   category label is a black pill with the white mark and name; shelf heads show the white mark on a small black
   square; category buttons have black dots; shelf boards and sheet backgrounds lose the category tint. Covers

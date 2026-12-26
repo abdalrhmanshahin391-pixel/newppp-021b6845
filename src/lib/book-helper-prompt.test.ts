@@ -192,6 +192,17 @@ test("a page with no words, or already Arabic, is not explained", () => {
   assert.equal(pageExplainProblem("The dog was hunting at night while the village slept."), null);
 });
 
+test("Armenian on a book's page: a words table like any other language, its marks inside the word", () => {
+  const quote = "Կատուն փակում է աչքերը և լվանում է դեմքը։ — Ո՞ւմ կատուն է։";
+  assert.match(bookGistSkeleton(quote, false), /\| الكلمة \|/);
+  assert.equal(gistSize("Ո՞ւր է իմ ձուկը։"), "sentence");
+  assert.equal(gistSize("մեծ դեղին կատու"), "small");
+  const answer = "معناها: القطة بتغسل وجهها\n| الكلمة | المعنى |\n| Ում | لمين |\n| մուկ | فار |";
+  const kept = keepToSelection(answer, quote);
+  assert.match(kept, /Ում/, "Ո՞ւմ in the book is the table's Ում");
+  assert.doesNotMatch(kept, /մուկ/, "a word that was not selected goes");
+});
+
 test("a page's answer keeps one words table and its example lines", () => {
   const answer = `هالصفحة عن: بنت صغيرة بتطلع على الجبل.
 ${SHEET_MARKER}

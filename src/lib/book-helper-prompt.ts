@@ -108,7 +108,7 @@ export type GistSize = "small" | "sentence" | "paragraph";
 
 export function gistSize(quote: string): GistSize {
   const words = lettered(quote).length;
-  const ended = /[.!?؟]["'”’)]?$/.test(quote.trim());
+  const ended = /[.!?؟։]["'”’)»]?$/.test(quote.trim());
   if (words <= 2 || (words <= 6 && !ended)) return "small";
   return words <= 25 ? "sentence" : "paragraph";
 }
@@ -127,7 +127,7 @@ const GIST_LIMITS: Record<GistSize, { nearby: number; rows: number; tokens: numb
 export function bookGistSkeleton(quote: string, en: boolean): string {
   const w = en ? WORDS.en : WORDS.ar;
   // The book's own Arabic lines: their meaning, with no words of the language to list.
-  if (!/[A-Za-zÀ-ÿ]/.test(quote))
+  if (!/[A-Za-zÀ-ÿԱ-և]/.test(quote))
     return `${w.means} <what the selection says, in a few plain words>
 ${SHEET_MARKER}
 # ${w.idea}
@@ -171,9 +171,11 @@ function nearbyText(quote: string, context: string, room: number): string {
   return `${where}${near}`;
 }
 
+/** A text's words. Armenian writes its marks inside the word (ո՞վ, արի՛): they do not split it. */
 const wordsOf = (text: string): string[] =>
   text
     .normalize("NFKC")
+    .replace(/[՛՜՞]/g, "")
     .toLowerCase()
     .match(/\p{L}+/gu) ?? [];
 
