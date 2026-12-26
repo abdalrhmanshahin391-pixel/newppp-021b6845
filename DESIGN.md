@@ -753,16 +753,21 @@ It is look only: nothing is charged or sent; the buttons and codes say payments 
 card on its own page) and Dodo brings the learner back to /checkout/success.
 
 The same page sells an **Emith top-up** (`/checkout?pack=emith_pack_500`, Dec 2026): «Top up
-Emith», the price with the requests beside it («$3.00 / 500 requests»), then the four packs side by
+Emith», the price with the requests beside it («$3.50 / 500 requests»), then the four packs side by
 side (requests over price, 56px tall, the picked one white), always in view, also on a phone where
-the rest folds under «Details». Under them the line «500 Emith requests · A top-up, your plan stays
+the rest folds under «Details», and «The price includes a $0.50 service fee.» under them (muted, 13px,
+always in view). Every price of a pack is the whole one: the table's price and the service fee
+(`EMITH_FEE_CENTS`, 50 cents once a purchase, Dec 26 2026, only on Emith packs); in the order the pack's
+own price is beside its name and «Service fee $0.50» has its own line above the subtotal. Then the line «500 Emith requests · A top-up, your plan stays
 the same · Used after your monthly requests», two figures and «They don't expire while you're
 subscribed. Buy again whenever you like.». One purchase is one pack, 2,000 requests at most (the
 server and a check on `emith_packs` refuse more); there is no limit on buying again. An old link
 (`pack=emith_250&qty=4`) opens on the nearest pack. Top-ups are for subscribers: on a free plan the
 form is not shown, only «Top-ups are for subscribers» and the way to the plans. Each pack has its own
 one-time Dodo product (`emith_packs.dodo_product_test` / `dodo_product_live`); the webhook adds its
-requests once per payment (`emith_pack_grant`) and leaves the plan as it is.
+requests once per payment (`emith_pack_grant`) and leaves the plan as it is. The product is made, or
+brought to the price shown, by the checkout itself when a learner who may buy asks for the pack
+(`dodo-products.server.ts`), so a pack never waits for «Send plans to Dodo».
 
 ## Learn (`/learn`) and Games (`/games`): the home page's frame
 
@@ -890,7 +895,8 @@ the card is titled «Admin» for admins.
 
 **Emith top-up** (`EmithTopUpCard`, `emith-top-up-card.css`, Dec 2026): Emith requests on top of a
 plan, for subscribers, in **four packs** at the owner's prices of Dec 24 2026: 250 for $2, 500 for
-$3, 1,000 for $5, 2,000 for $8 (`emith_packs`; 20261224110000). One purchase is one pack, so 2,000 at
+$3, 1,000 for $5, 2,000 for $8 (`emith_packs`; 20261224110000), plus a $0.50 service fee a purchase
+(`EMITH_FEE_CENTS`) that is in every price shown: $2.50, $3.50, $5.50, $8.50. One purchase is one pack, so 2,000 at
 most, and the learner may buy again as often as they like. Before that it was $3 for every 250, in
 steps; that pack is kept switched off for payments already made. It sits under the row
 (under Books Reader), 44px down: a grey card in the plans' colour (24px corners, 28px padding) in
@@ -901,9 +907,9 @@ another whenever you like.») and three facts with blue checks in white dots («
 monthly requests», «Kept while you're subscribed», «Buy again any time»). End: a white panel
 (20px corners, soft shadow, max 440px): «Pick a pack» and «Bigger packs cost less per request», then
 one row a pack (48px, 14px corners, a radio dot; the picked one ringed in blue): the requests, a small
-blue «Save $3», the price. The saving is worked out from the table against buying the smallest pack
+blue «Save $4.50», the price. In a panel under 320px «requests» goes under the number. The saving is worked out from the table against buying the smallest pack
 again and again, and shows only when there is one. Then a hairline, and the price (32px) with
-«$3 less than buying 250 at a time» (or «Paid once, never renews») beside the ink pill
+«$5 + $0.50 service fee. Paid once, never renews» beside the ink pill
 «Top up» whose arrow nudges on hover. Emith cheers on hover and for a moment whenever the pick
 changes. Signed out, the pill goes to sign-up and then the checkout with the pack; on a free
 plan it reads «Choose a plan first» with a line under the facts and goes back up to the plans.

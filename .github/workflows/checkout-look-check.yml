@@ -7,6 +7,7 @@ on:
       - "src/utils/payments.functions.ts"
       - "src/routes/api/public/payments/**"
       - "src/lib/dodo*"
+      - "src/lib/emith-packs*"
       - "src/lib/plans-admin.functions.ts"
       - "src/lib/promo.functions.ts"
       - "src/routes/admin.plans.tsx"
@@ -28,11 +29,11 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
       - name: Dodo helpers and transport
-        run: node --test src/lib/dodo-payments.test.ts src/lib/dodo.server.test.ts
+        run: node --test src/lib/dodo-payments.test.ts src/lib/dodo.server.test.ts src/lib/dodo-products.server.test.ts src/lib/emith-packs.test.ts
       - name: Types and lint
         run: |
           bunx tsc --noEmit
-          bunx eslint src/components/checkout src/lib/dodo-payments.ts src/lib/dodo-payments.test.ts src/lib/dodo.server.ts src/lib/dodo.server.test.ts scripts/check-checkout-look.mjs
+          bunx eslint src/components/checkout src/lib/dodo-payments.ts src/lib/dodo-payments.test.ts src/lib/dodo.server.ts src/lib/dodo.server.test.ts src/lib/dodo-products.server.ts src/lib/dodo-products.server.test.ts src/lib/emith-packs.ts scripts/check-checkout-look.mjs
       - name: Checkout offline, screenshots at 390 and 1280
         run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
