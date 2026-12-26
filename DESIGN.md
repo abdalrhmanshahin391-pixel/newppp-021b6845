@@ -2526,6 +2526,14 @@ current one an 18px pill). «احفظ البطاقات» is a soft grey pill. Ta
 (`aria-pressed`), a horizontal swipe over 48px changes card, the arrow keys move in reading order
 (RTL). With reduced motion the faces swap with no turn.
 
+**Hearing a card (Dec 2026, the owner's request).** Each card has its own «اسمع» / «Listen» pill on
+its top corner, over both faces (44px; soft grey, black while it speaks; reversed on the black
+face). It says the front, in the book's or lesson's language, only when pressed: nothing plays by
+itself. It never flips the card; pressing again starts over, and the next card or closing stops it.
+German and English use the site's free voice where the words are recorded; everything else is the
+device's own voice (`card-voice.ts`), never a paid one. A device with no voice for the language says
+so under the card instead of reading it in another language's voice.
+
 ## Saving practice (lessons and books)
 
 Under the cards or questions in the practice window, a quiet grey row «احفظ البطاقات في الفلاش
