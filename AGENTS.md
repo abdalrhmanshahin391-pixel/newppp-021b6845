@@ -41,6 +41,7 @@
   `vite.config.ts` before changing build configuration to avoid duplicate plugins.
 
 - Public product and assistant identity is Uzywa / يوزيوا. Historical `rita` routes, tables, keys and event names remain compatibility contracts. Do not edit historical user messages.
+- App email uses Lovable managed sending from server code; `/lovable/email/*` handlers authenticate their callers, with no application email queue or scheduled dispatcher, so delivery remains managed by Lovable.
 
 ## Read when relevant
 - For identity/prompt changes: read [the identity contract](docs/uzyra-identity.md).
