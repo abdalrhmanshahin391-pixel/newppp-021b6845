@@ -305,8 +305,14 @@ export function makeCourse({
       .replace(CLOSING_MARK, "$&\u200e");
   }
 
-  /** Arabic on the study page, whose blocks read left to right: the line keeps its own direction. */
-  const rightToLeft = (ar) => (ARABIC_LETTER.test(ar) ? `\u2067${plainArabic(ar)}\u2069` : ar);
+  /**
+   * Arabic on the study page, whose blocks read left to right: the line keeps its own direction. Chromium
+   * leaves a first letter that comes from another font (Armenian) outside the line, unless a mark is before it.
+   */
+  const rightToLeft = (ar) =>
+    ARABIC_LETTER.test(ar)
+      ? `\u2067${/^[\u0531-\u0587]/.test(ar) ? "\u200f" : ""}${plainArabic(ar)}\u2069`
+      : ar;
 
   /** The example that shows a rule: the one sharing most of the rule's words, each used once. */
   function exampleFor(rule, examples, used) {

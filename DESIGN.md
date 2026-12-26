@@ -1880,7 +1880,7 @@ cards, cube reactions, result) with the film page's stage pills and match board.
 ### The sound line (Armenian only)
 
 Arabic readers do not know the Armenian letters yet, so an Armenian lesson can write how each text
-sounds in Latin letters under it (`barev`, `inchpes es?`), made by `src/lib/armenian.ts`, never typed
+sounds in Latin letters under it (`barev`, `inch’pes? es.`: the question mark stays on the word that carries it), made by `src/lib/armenian.ts`, never typed
 by hand and never stored. `ArmenianSound.tsx` holds the line and its switch, for the words page, the
 quiz page, the lesson conversation and its exercise window, and the study page's sheet.
 
