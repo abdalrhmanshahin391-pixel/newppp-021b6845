@@ -9,7 +9,7 @@
 յուղաներկ | ألوان زيتية | oil paint | Խանութից կապույտ յուղաներկ գնեցի։ | اشتريت من المتجر ألوانًا زيتية زرقاء. | I bought some blue oil paint at the shop. | 🎨
 ջրաներկ | ألوان مائية | watercolour | Երեխաները հիմնականում ջրաներկ են օգտագործում։ | يستعمل الأطفال الألوان المائية في الغالب. | Children mostly use watercolours. | 💧
 ուրվանկար | رسم تخطيطي أوّلي | sketch | Նկարիչը նախ մատիտով ուրվանկար է անում։ | يعمل الرسّام أولًا رسمًا تخطيطيًا بالقلم الرصاص. | First the painter makes a pencil sketch. | ✏️
-մանրանկարչություն | فن المنمنمات | miniature painting | Մատենադարանում կարելի է հին մանրանկարչություն տեսնել։ | يمكن رؤية منمنمات قديمة في الماتيناداران. | You can see old miniature painting in the Matenadaran. | 📜
+մանրանկարչություն | فن المنمنمات | miniature painting | Լիլիթը Մատենադարանում մանրանկարչություն է ուսումնասիրում։ | تدرس ليليت فن المنمنمات في الماتيناداران. | Lilit is studying miniature painting at the Matenadaran. | 📜
 խճանկար | فسيفساء | mosaic | Հատակին մի գունավոր խճանկար կա։ | توجد على الأرضية فسيفساء ملوّنة. | There is a colourful mosaic on the floor. | 🧩
 արվեստանոց | مرسم | studio (of an artist) | Նա տան վերջին հարկում արվեստանոց ունի։ | عنده مرسم في الطابق الأخير من البيت. | He has a studio on the top floor of the house. | 🏠
 ստվեր | ظلّ | shadow, shade | Դեմքի ձախ կողմում մուգ ստվեր կա։ | يوجد ظلّ داكن على الجانب الأيسر من الوجه. | There is a dark shadow on the left side of the face. | 🌗
@@ -26,7 +26,7 @@ sum | Ինձ հատկապես դուր եկավ… / Նկարչին հաջողվ
 # Սկսել գովեստից | نبدأ بالمديح | Start with praise
 rule | ما أعجبنا هو المبتدأ، ونحن في صيغة ինձ: Ինձ դուր եկավ լույսը. | What we liked is the subject and we are ինձ: Ինձ դուր եկավ լույսը.
 rule | «نجح الرسّام في»: Նկարչին հաջողվել է + مصدر: Նկարչին հաջողվել է փոխանցել լռությունը. | “The painter managed to”: Նկարչին հաջողվել է + infinitive: Նկարչին հաջողվել է փոխանցել լռությունը.
-rule | نصف اللوحة: առաջին պլանում (في المقدّمة)، երկրորդ պլանում (في الخلفية). | Describing the picture: առաջին պլանում (in the foreground), երկրորդ պլանում (in the background).
+rule | لوصف اللوحة: առաջին պլանում (في المقدّمة)، երկրորդ պլանում (في الخلفية). | Describing the picture: առաջին պլանում (in the foreground), երկրորդ պլանում (in the background).
 - Ինձ հատկապես դուր եկավ… | أعجبني خصوصًا… | I especially liked…
 - մեծ տպավորություն թողնել | يترك انطباعًا كبيرًا | to make a big impression
 - Նկարչին հաջողվել է… | نجح الرسّام في… | The painter has managed to…

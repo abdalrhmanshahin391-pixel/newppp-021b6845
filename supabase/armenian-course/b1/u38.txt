@@ -10,7 +10,7 @@
 հեռուստադիտող | مشاهد (تلفزيون) | TV viewer | Մեր հաղորդումը շատ հեռուստադիտող ունի։ | لبرنامجنا مشاهدون كثيرون. | Our programme has a lot of viewers. | 🛋️
 տպագրել | يطبع، ينشر (على الورق) | to print | Թերթը որոշեց տպագրել իմ նամակը։ | قررت الصحيفة أن تطبع رسالتي. | The paper decided to print my letter. | 🖨️
 թողարկում | عدد (من صحيفة)، نشرة | issue, edition | Երեկոյան լուրերի նոր թողարկում կլինի։ | ستكون هناك نشرة أخبار جديدة مساءً. | There will be a new edition of the news in the evening. | 🗂️
-ունկնդիր | مستمع | listener | Այսօր մի ունկնդիր զանգեց ռադիոյին։ | اتصل اليوم مستمع بالإذاعة. | A listener rang the radio station today. | 👂
+ունկնդիր | مستمع | listener | Այսօր մի ունկնդիր զանգեց ռադիոկայան։ | اتصل اليوم مستمع بالإذاعة. | A listener rang the radio station today. | 👂
 իրադարձություն | حدث | event | Փառատոնը մեծ իրադարձություն էր ամբողջ քաղաքի համար։ | كان المهرجان حدثًا كبيرًا للمدينة كلها. | The festival was a big event for the whole city. | 🗞️
 հեռարձակել | يبثّ | to broadcast | Խոստացան այս խաղը հեռարձակել ուղիղ եթերով։ | وعدوا ببثّ هذه المباراة مباشرة. | They promised to broadcast this match live. | 📡
 * Կարդացի միայն {վերնագիրը}, ոչ թե հոդվածը։ | قرأت العنوان فقط لا المقال. | I read only the headline, not the article.
@@ -21,7 +21,7 @@
 * Մեր {հեռուստաալիքը} միայն լուրեր է ցույց տալիս։ | قناتنا تعرض الأخبار فقط. | Our channel shows only news.
 
 @lesson S1 | Քննարկել լուրը | نناقش خبرًا | Discussing the news
-intro | سمعت خبرًا غريبًا على الإنترنت. تخبر به صديقك، فيسأل عن مصدره، ثم تقرّران معًا هل تصدّقانه. | You have read a strange piece of news online. You tell a friend, who asks where it comes from, and together you decide whether to believe it.
+intro | قرأت خبرًا غريبًا على الإنترنت. تخبر به صديقك، فيسأل عن مصدره، ثم تقرّران معًا هل تصدّقانه. | You have read a strange piece of news online. You tell a friend, who asks where it comes from, and together you decide whether to believe it.
 sum | ننقل الخبر: Թերթում գրված է, որ… ونشكّ: Չեմ հավատում այդ լուրին։ Նախ պետք է ստուգել։ | Pass on news: Թերթում գրված է, որ… Have doubts: Չեմ հավատում այդ լուրին։ Նախ պետք է ստուգել։
 # Լսե՞լ ես նորությունը | هل سمعت الخبر؟ | Have you heard the news?
 rule | ننقل خبرًا: Թերթում գրված է, որ… = مكتوب في الصحيفة أن… | Pass on news: Թերթում գրված է, որ… = it says in the paper that…
@@ -58,7 +58,7 @@ rule | وكذلك: ամեն ինչ ← ամեն ինչի: Մի՛ հավատա ա
 
 @words W2 | التواصل والأخبار الكاذبة | Social media and false news
 գրառում | منشور (على الإنترنت) | post (online) | Քույրս երեկ մի գեղեցիկ գրառում արեց։ | كتبت أختي أمس منشورًا جميلًا. | My sister wrote a lovely post yesterday. | 📝
-հետևորդ | متابِع | follower | Նրա էջը հազար հետևորդ ունի։ | لصفحته ألف متابع. | Their page has a thousand followers. | 👥
+հետևորդ | متابِع | follower | Նրա էջը հազար հետևորդ ունի։ | لصفحته ألف متابع. | His page has a thousand followers. | 👥
 մեկնաբանություն | تعليق | comment | Լուսանկարի տակ մի ծիծաղելի մեկնաբանություն կար։ | كان تحت الصورة تعليق مضحك. | There was a funny comment under the photo. | 💬
 կիսվել | يشارك (أفكاره أو صوره) | to share | Ուզում եմ կիսվել ձեզ հետ մի նորությամբ։ | أريد أن أشارككم خبرًا. | I want to share some news with you. | 🔁
 կեղծ | مزيّف، كاذب | fake, false | Սա կեղծ լուր է։ | هذا خبر كاذب. | This is fake news. | 🎭
@@ -74,7 +74,7 @@ rule | وكذلك: ամեն ինչ ← ամեն ինչի: Մի՛ հավատա ա
 * {Մեկնաբանություններն} ավելի հետաքրքիր էին, քան հոդվածը։ | كانت التعليقات أكثر تشويقًا من المقال. | The comments were more interesting than the article.
 * Այս վերնագիրը մի քիչ {չափազանցնում} է։ | هذا العنوان يبالغ قليلًا. | This headline exaggerates a little.
 * Ես {կասկածում} եմ, որ դա ճիշտ է։ | أشكّ في أن ذلك صحيح. | I doubt that it's true.
-* Նա իր լուսանկարներով {կիսվում} է ընկերների հետ։ | يشارك صوره مع الأصدقاء. | They share their photos with friends.
+* Նա իր լուսանկարներով {կիսվում} է ընկերների հետ։ | يشارك صوره مع الأصدقاء. | He shares his photos with friends.
 
 @lesson G1 | Կողմից, -վել. կրավորական սեռ | المبني للمجهول | The passive
 intro | «كُتب المقال» أهم أحيانًا من «من كتبه». نضيف -վ- إلى الفعل: գրել ← գրվել، ونذكر الفاعل بـ կողմից. | Sometimes “the article was written” matters more than who wrote it. We add -վ- to the verb, գրել → գրվել, and name the doer with կողմից.
@@ -136,7 +136,7 @@ rule | للثقة: Համոզված եմ, որ… وللشك: Կասկածում
 - Չեմ կարծում։ | لا أظن. | I don't think so.
 - Վստահ չեմ։ | لست متأكدًا. | I'm not sure.
 - Համոզված եմ։ | أنا مقتنع، متأكد. | I'm convinced.
-- Չեմ կարծում, որ նա եկել է։ | لا أظن أنه جاء. | I don't think they have come.
+- Չեմ կարծում, որ նա եկել է։ | لا أظن أنه جاء. | I don't think he has come.
 > Չեմ կարծում, որ այս լուսանկարն իսկական է։ | لا أظن أن هذه الصورة حقيقية. | I don't think this photo is real.
 > Համոզված եմ, որ այդ լուրը շուտով կհերքվի։ | أنا متأكد من أن ذلك الخبر سيُنفى قريبًا. | I'm sure that the news will soon be denied.
 ? Ես չեմ ___, որ այդ լուրը ճիշտ է։ | կարծում / կարծեցի / կարծիք | الحاضر المنفي: չեմ կարծում. | The negative present: չեմ կարծում.

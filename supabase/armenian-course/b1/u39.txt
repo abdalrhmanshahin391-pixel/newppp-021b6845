@@ -48,7 +48,7 @@ rule | نتفق على الموعد والسعر: Ե՞րբ կարող եք գա�
 - Պատը խոնավ է։ | الجدار رطب. | The wall is damp.
 - Ե՞րբ կարող եք գալ։ | متى يمكنكم المجيء؟ | When can you come?
 - Որքա՞ն կարժենա։ | كم سيكلّف؟ | How much will it cost?
-> – Ծորակը երկու օր է՝ կաթում է։ – Վաղը առավոտյան կգամ։ | – الصنبور يقطر منذ يومين. – سآتي صباح الغد. | – The tap has been dripping for two days. – I'll come tomorrow morning.
+> – Ծորակն արդեն երկու օր է, ինչ կաթում է։ – Վաղը առավոտյան կգամ։ | – الصنبور يقطر منذ يومين. – سآتي صباح الغد. | – The tap has been dripping for two days. – I'll come tomorrow morning.
 > Վարպետը փոխեց հին խողովակը և վերցրեց տասնհինգ հազար դրամ։ | غيّر الفنّي الأنبوب القديم وأخذ خمسة عشر ألف درام. | The repairman changed the old pipe and charged fifteen thousand drams.
 ? Խոհանոցում ___ ամբողջ գիշեր կաթում է։ | ծորակը / պաստառը / նստարանը | الصنبور هو الذي يقطر: ծորակը. | It's the tap that drips: ծորակը.
 ? Առաստաղից ջուր է գալիս, մեզ լավ ___ է պետք։ | վարպետ / անցորդ / պաստառ | للإصلاح نحتاج إلى فنّي: վարպետ. | For repairs we need a craftsman: վարպետ.
@@ -175,7 +175,7 @@ rule | واحد من = جمع + -ից + մեկը: տղաներից մեկը، ը
 rule | առջև و հետևում و դիմաց بعد المضاف إليه: դռան առջև، տան հետևում. | առջև, հետևում, դիմաց follow the genitive: դռան առջև, տան հետևում.
 - տղաներից մեկը | أحد الأولاد | one of the boys
 - տան առջև | أمام البيت | in front of the house
-- Գնացի նրան հյուր։ | ذهبت لزيارته. | I went to visit them.
+- Գնացի նրան հյուր։ | ذهبت لزيارته. | I went to visit him.
 - նույն փողոցում | في الشارع نفسه | in the same street
 > Հարևաններից մեկը ամեն գիշեր ջութակ է նվագում։ | أحد الجيران يعزف الكمان كل ليلة. | One of the neighbours plays the violin every night.
 > Մեր տան առջև երկու ծիրանի ծառ կա։ | أمام بيتنا شجرتا مشمش. | There are two apricot trees in front of our house.

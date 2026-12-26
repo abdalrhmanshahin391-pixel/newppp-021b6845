@@ -11,7 +11,7 @@
 ուղղագրություն | إملاء | spelling | Սփյուռքում հիմնականում դասական ուղղագրություն են օգտագործում։ | يستعملون في المهجر الإملاء الكلاسيكي غالبًا. | In the diaspora people mostly use the classical spelling. | ✏️
 վերակենդանացնել | يُحيي من جديد | to revive | Հնարավո՞ր է վերակենդանացնել մոռացված լեզուն։ | هل يمكن إحياء لغة منسية؟ | Is it possible to revive a forgotten language? | 🌱
 մարել | يخبو، ينطفئ شيئًا فشيئًا | to fade, to die out | Լեզուն կարող է մարել մեկ սերնդի ընթացքում։ | يمكن أن تخبو اللغة خلال جيل واحد. | A language can die out within one generation. | 🕯️
-բանահյուսություն | تراث شعبي شفهي | folklore | Նա երեսուն տարի գյուղական բանահյուսություն է հավաքում։ | إنه يجمع التراث الشعبي القروي منذ ثلاثين سنة. | She has been collecting village folklore for thirty years. | 🪕
+բանահյուսություն | تراث شعبي شفهي | folklore | Նա երեսուն տարի գյուղական բանահյուսություն է հավաքում։ | إنه يجمع التراث الشعبي القروي منذ ثلاثين سنة. | He has been collecting village folklore for thirty years. | 🪕
 գրական լեզու | لغة فصيحة معيارية | standard (literary) language | Դասագրքերում գրական լեզու է, փողոցում՝ բարբառ։ | في الكتب المدرسية لغة فصيحة، وفي الشارع لهجة. | In textbooks it is the standard language, in the street a dialect. | 📚
 * Այդ լեզվի վերջին {լեզվակիրը} ութսուն տարեկան է։ | آخر متحدّث بتلك اللغة عمره ثمانون سنة. | The last speaker of that language is eighty years old.
 * Մասնագետները ձայնագրում են գյուղի {բարբառը}։ | يسجّل المختصون لهجة القرية بالصوت. | Specialists are recording the village dialect.
@@ -61,8 +61,8 @@ rule | بأي لغة؟ نسأل بـ -ով: Ի՞նչ լեզվով ես մտած�
 երկլեզու | ثنائي اللغة | bilingual | Օմարը երկլեզու ընտանիքում է մեծացել։ | نشأ عمر في عائلة ثنائية اللغة. | Omar grew up in a bilingual family. | 🏠
 առոգանություն | لكنة، طريقة النطق | accent | Նա թեթև արաբական առոգանություն ունի։ | لديه لكنة عربية خفيفة. | He has a slight Arabic accent. | 👄
 հնչյուն | صوت لغوي | speech sound | Արաբերենում այդպիսի հնչյուն չկա։ | لا يوجد في العربية صوت كهذا. | There is no such sound in Arabic. | 🔊
-հնչերանգ | نغمة الكلام | intonation | Նրա խոսքն ուներ մեղմ, երգեցիկ հնչերանգ։ | كانت لكلامه نغمة ناعمة كالغناء. | Her speech had a soft, singing intonation. | 🎶
-վարժ | طليق، بطلاقة | fluent, fluently | Երեք տարի անց նա արդեն վարժ էր խոսում։ | بعد ثلاث سنوات صار يتكلم بطلاقة. | Three years later she already spoke fluently. | 🏄
+հնչերանգ | نغمة الكلام | intonation | Նրա խոսքն ուներ մեղմ, երգեցիկ հնչերանգ։ | كانت لكلامه نغمة ناعمة كالغناء. | His speech had a soft, singing intonation. | 🎶
+վարժ | طليق، بطلاقة | fluent, fluently | Երեք տարի անց նա արդեն վարժ էր խոսում։ | بعد ثلاث سنوات صار يتكلم بطلاقة. | Three years later he already spoke fluently. | 🏄
 կմկմալ | يتلعثم من التردد | to stammer, to hum and haw | Հուզմունքից նա սկսեց կմկմալ և լռեց։ | بدأ يتلعثم من التأثر ثم سكت. | He was so moved that he began to stammer and fell silent. | 😶
 թոթովել | ينطق كلماته الأولى كالطفل | to babble, to lisp like a child | Մեկ տարեկանում երեխան սկսում է թոթովել։ | يبدأ الطفل في عامه الأول بنطق كلمات غير واضحة. | At the age of one a child begins to babble. | 👶
 լեզվազգացողություն | حسّ لغوي | feeling for language | Լավ թարգմանչին լեզվազգացողություն է պետք։ | المترجم الجيد يحتاج إلى حسّ لغوي. | A good translator needs a feeling for language. | 🧭
@@ -77,7 +77,7 @@ rule | بأي لغة؟ نسأل بـ -ով: Ի՞նչ լեզվով ես մտած�
 * Այս {հնչյունը} արաբախոսների համար հեշտ է։ | هذا الصوت سهل على الناطقين بالعربية. | This sound is easy for Arabic speakers.
 * Քննության ժամանակ հուզվեցի և {կմկմացի}։ | توترت في الامتحان وتلعثمت. | In the exam I got nervous and stammered.
 
-@lesson G1 | Ըղձականի նրբերանգներ | ظلال صيغة التمني | Shades of the subjunctive
+@lesson G1 | Ըղձականի նրբերանգներ | ظلال صيغة الاحتمال | Shades of the subjunctive
 intro | صيغة գնամ، գնայի لا تعني «أريد أن» فقط: بها نتساءل، ونأذن، ونتمنى، ونصف شخصًا نبحث عنه ولم نجده بعد. | The forms գնամ and գնայի do more than follow “I want”: with them we wonder, allow, wish, and describe someone we haven't found yet.
 sum | Ի՞նչ ասեմ = حيرة. Թող խոսի = إذن. Փնտրում եմ մեկին, որ իմանա = لم نجده بعد. Քիչ էր մնում ընկնեի = كدت أقع. | Ի՞նչ ասեմ = wondering. Թող խոսի = allowing. Փնտրում եմ մեկին, որ իմանա = not found yet. Քիչ էր մնում ընկնեի = I nearly fell.
 # Հարց և թույլտվություն | تساؤل وإذن | Wondering and allowing
@@ -96,7 +96,7 @@ rule | فعلان متتاليان لنيّة قريبة: Գնամ տեսնեմ 
 ? Դուռը թակում են. գնամ ___՝ ով է։ | տեսնեմ / տեսա / տեսնելու | فعلان متتاليان بالصيغة نفسها: գնամ տեսնեմ. | Two verbs in a row, same form: գնամ տեսնեմ.
 ? Ո՞ւմ ___, որ ինձ հասկանա։ | պատմեմ / պատմած / պատմելով | سؤال حيرة: Ո՞ւմ պատմեմ. | A question of doubt: Ո՞ւմ պատմեմ.
 ? Չլինի՞ ___ բառարանս ավտոբուսում եմ մոռացել։ | թե / ու / եթե | العبارة: Չլինի՞ թե (أيكون أن…). | The phrase: Չլինի՞ թե (could it be that…).
-? Այդ հարցին ի՞նչ ___. ինքս էլ չգիտեմ։ | պատասխանեմ / պատասխանեց / պատասխանելիս | أنا الحائر: ի՞նչ պատասխանեմ. | I'm the one in doubt: ի՞նչ պատասխանեմ.
+? Այդ հարցին ի՞նչ ___. ինքս էլ չգիտեմ։ | պատասխանեմ / պատասխանած / պատասխանելիս | أنا الحائر: ի՞նչ պատասխանեմ. | I'm the one in doubt: ի՞նչ պատասխանեմ.
 # Իրականը և ցանկալին | الواقع والمرغوب | The real and the wished for
 rule | شخص موجود: Ունեմ ընկեր, որը հայերեն գիտի. شخص نبحث عنه: Փնտրում եմ ընկեր, որը հայերեն իմանա. | He exists: Ունեմ ընկեր, որը հայերեն գիտի. Still looking: Փնտրում եմ ընկեր, որը հայերեն իմանա.
 rule | كدتُ أفعل = քիչ էր մնում + صيغة الماضي: Քիչ էր մնում լաց լինեի. | I nearly did = քիչ էր մնում + past subjunctive: Քիչ էր մնում լաց լինեի.
@@ -190,8 +190,8 @@ rule | այլևս مع النفي = لم يعد: Ոչ ոք այլևս այդպե
 ? Մինչ ___ հիշում եմ պապիս առաջին դասը։ | օրս / ժամս / տարիս | العبارة: մինչ օրս (حتى اليوم). | The phrase: մինչ օրս (to this day).
 
 @lesson Q1 | Կրկնություն. միավոր 65 | مراجعة الوحدة 65 | Review: unit 65
-intro | مراجعة كلمات اللغة والهوية، وظلال صيغة التمني، والفرق بين الشرقية والغربية. | Review of the language and identity words, shades of the subjunctive, and Eastern versus Western Armenian.
-sum | راجعنا الوحدة 65. التالي: الذاكرة والتاريخ، وكلمات قديمة بقيت من الغرابار. | Unit 65 reviewed. Next: memory and history, and old words that survive from Classical Armenian.
+intro | مراجعة كلمات اللغة والهوية، وظلال صيغة الاحتمال، والفرق بين الشرقية والغربية. | Review of the language and identity words, shades of the subjunctive, and Eastern versus Western Armenian.
+sum | راجعنا الوحدة 65. التالي: الذاكرة والتاريخ، وكلمات بقيت من الأرمنية القديمة. | Unit 65 reviewed. Next: memory and history, and old words that survive from Classical Armenian.
 words
 # Լեզուն և ես | اللغة وأنا | Language and I
 rule | الموجود: որը գիտի. المطلوب: որն իմանա. كدت: քիչ էր մնում + ընկնեի. | Existing: որը գիտի. Sought: որն իմանա. Nearly: քիչ էր մնում + ընկնեի.
@@ -201,7 +201,7 @@ rule | نفهم الغربية կը գրեմ ونجيب بالشرقية գրո�
 - ականջին հաճելի | لطيف على الأذن | pleasant to the ear
 - իր խոսքի տերը լինել | يلتزم بكلمته | to keep one's word
 > Լեզուն կոտրատում էր, բայց բոլորը հասկանում էին նրան։ | كان يكسّر اللغة، لكن الجميع كانوا يفهمونه. | He spoke the language badly, but everyone understood him.
-> Թող սխալներով խոսի, միայն թե չլռի։ | فليتكلم بأخطاء، المهم ألا يسكت. | Let her speak with mistakes, as long as she doesn't fall silent.
+> Թող սխալներով խոսի, միայն թե չլռի։ | فليتكلم بأخطاء، المهم ألا يسكت. | Let him speak with mistakes, as long as he doesn't fall silent.
 ? Պապս վեց ___ էր տիրապետում։ | լեզվի / լեզուն / լեզվով | տիրապետել + صيغة «لـ»: լեզվի. | տիրապետել + dative: լեզվի.
 ? Տեքստը մի՛ թարգմանիր ___, այլապես առածը ծիծաղելի կդառնա։ | բառացի / վարժ / գրագետ | الترجمة الحرفية تضحك: բառացի. | A word-for-word version is funny: բառացի.
 ? Ոտքս խփեցի սեղանին ու քիչ էր մնում ___։ | գոռայի / գոռացի / գոռալ | كدت أصرخ: քիչ էր մնում գոռայի. | I nearly screamed: քիչ էր մնում գոռայի.

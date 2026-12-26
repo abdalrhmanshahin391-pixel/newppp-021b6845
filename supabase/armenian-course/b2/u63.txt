@@ -60,9 +60,9 @@ rule | الخاتمة: Կանխավ շնորհակալ եմ. ثم Հարգանք
 
 @words W2 | الأسلوب والرسائل الرسمية | Style and formal letters
 ոճ | أسلوب | style | Այս երիտասարդ հեղինակը պարզ ոճ ունի։ | لهذا الكاتب الشاب أسلوب بسيط. | This young author has a simple style. | 🖋️
-հարգելի | محترم (في مخاطبة الناس) | dear, respected | Հարգելի տիկին Մարիամ, շնորհակալ ենք ձեր նամակի համար։ | السيدة مريم المحترمة، نشكرك على رسالتك. | Dear Mrs Mariam, thank you for your letter. | 📮
+հարգելի | محترم (في مخاطبة الناس) | dear, respected | Հարգելի տիկին Մարիամ, շնորհակալ ենք Ձեր նամակի համար։ | السيدة مريم المحترمة، نشكرك على رسالتك. | Dear Mrs Mariam, thank you for your letter. | 📮
 հասցեատեր | المُرسَل إليه | addressee | Նամակը հետ եկավ, այդ անունով հասցեատեր չկար։ | عادت الرسالة، فلا مُرسَل إليه بهذا الاسم. | The letter came back: there was no addressee of that name. | 🏠
-ի պատասխան | ردًا على | in reply to | Գրում եմ ի պատասխան ձեր հայտարարության։ | أكتب ردًا على إعلانكم. | I am writing in reply to your advertisement. | ↩️
+ի պատասխան | ردًا على | in reply to | Գրում եմ ի պատասխան Ձեր հայտարարության։ | أكتب ردًا على إعلانكم. | I am writing in reply to your advertisement. | ↩️
 տեղեկացնել | يُعلم، يبلّغ | to inform | Պետք է բոլորին փոփոխության մասին տեղեկացնել։ | يجب إعلام الجميع بالتغيير. | Everyone must be informed of the change. | 📢
 խոսակցական | محكي، عامي | colloquial, spoken | Սա գրական չէ, խոսակցական բառ է։ | هذه ليست كلمة فصيحة بل محكية. | This isn't a literary but a colloquial word. | 🗨️
 հակիրճ | موجز | concise, brief | Պաշտոնական նամակը պետք է հակիրճ լինի։ | يجب أن تكون الرسالة الرسمية موجزة. | A formal letter should be concise. | ⏱️

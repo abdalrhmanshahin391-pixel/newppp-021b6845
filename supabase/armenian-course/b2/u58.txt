@@ -10,7 +10,7 @@
 վերականգնել | يرمّم، يعيد إلى حاله | to restore | Պետք է վերականգնել այս հին կամուրջը։ | يجب ترميم هذا الجسر القديم. | This old bridge must be restored. | 🌉
 քանդել | يهدم | to pull down | Չի կարելի քանդել այսպիսի գեղեցիկ տունը։ | لا يجوز هدم بيت جميل كهذا. | You can't pull down such a beautiful house. | 🧨
 խիտ | كثيف، متراصّ | dense | Այս թաղամասը շատ խիտ է կառուցված։ | هذا الحي مبني بشكل كثيف جدًا. | This district is very densely built. | 🧱
-ճակատամաս | واجهة (مبنى) | façade | Շենքը քարե գեղեցիկ ճակատամաս ունի։ | للمبنى واجهة حجرية جميلة. | The building has a beautiful stone façade. | 🏤
+ճակատամաս | واجهة (مبنى) | façade | Շենքը գեղեցիկ քարե ճակատամաս ունի։ | للمبنى واجهة حجرية جميلة. | The building has a beautiful stone façade. | 🏤
 տուֆ | حجر التوف | tuff (a volcanic stone) | Այս տան համար վարդագույն տուֆ են օգտագործել։ | استعملوا لهذا البيت حجر توف ورديًا. | They used pink tuff for this house. | 🪨
 ենթակառուցվածք | بنية تحتية | infrastructure | Արվարձանում դեռ լավ ենթակառուցվածք չկա։ | لا توجد في الضاحية بعدُ بنية تحتية جيدة. | The suburb doesn't have good infrastructure yet. | 🚰
 * Հին շուկան {քանդեցին} և տեղը հյուրանոց կառուցեցին։ | هدموا السوق القديم وبنوا مكانه فندقًا. | They pulled down the old market and built a hotel in its place.
@@ -72,8 +72,8 @@ rule | إن لم يُحسم الأمر: Այդ հարցը դեռ քննարկվ�
 լուսավորություն | الإضاءة | lighting | Այս փողոցում լավ լուսավորություն չկա։ | لا توجد إضاءة جيدة في هذا الشارع. | There isn't good lighting in this street. | 💡
 կանաչ գոտի | مساحة خضراء | green space | Մեր քաղաքին ևս մի կանաչ գոտի է պետք։ | تحتاج مدينتنا إلى مساحة خضراء أخرى. | Our city needs one more green space. | 🌿
 * Խաչմերուկում միշտ {խցանումներ} են լինում։ | تحدث عند التقاطع دائمًا اختناقات مرورية. | There are always traffic jams at the crossroads.
-* Վարորդը կանգնեց, որ {հետիոտներն} անցնեն։ | توقّف السائق كي يعبر المشاة. | The driver stopped so that the pedestrians could cross.
-* Ամառը երեխաները խաղում են {շատրվանի} մոտ։ | يلعب الأطفال في الصيف قرب النافورة. | In summer the children play by the fountain.
+* Վարորդը ճանապարհը զիջեց {հետիոտնին}։ | أعطى السائق حق الطريق لأحد المشاة. | The driver gave way to the pedestrian.
+* Ամռանը երեխաները խաղում են {շատրվանի} մոտ։ | يلعب الأطفال في الصيف قرب النافورة. | In summer the children play by the fountain.
 * Մարդիկ հիմնականում մետրոյով են {տեղաշարժվում}։ | يتنقّل الناس غالبًا بالمترو. | People mostly get around by metro.
 * {Լուսավորությունը} փոխելուց հետո փողոցն ավելի ապահով է։ | صار الشارع أكثر أمانًا بعد تغيير الإضاءة. | Since the lighting was changed the street is safer.
 * {Պուրակում} նոր նստարաններ են դրել։ | وضعوا مقاعد جديدة في الحديقة الصغيرة. | They have put new benches in the little park.

@@ -75,8 +75,8 @@ rule | نقترح الصلح: Արի + فعل بصيغة «نحن»: Արի մո
 * Նա արագ {լեզու} գտավ նոր հարևանների հետ։ | تفاهم بسرعة مع الجيران الجدد. | He quickly got on well with the new neighbours.
 * Տատիկիս խորհուրդը {ականջի} հետև գցեցի և զղջացի։ | تجاهلت نصيحة جدّتي فندمت. | I ignored my grandmother's advice and regretted it.
 * Լավ հնարավորություն էր, բայց {ձեռքից} բաց թողեցինք։ | كانت فرصة جيدة لكننا ضيّعناها. | It was a good chance, but we let it slip.
-* Նա ամեն քննադատություն {սրտին} մոտ է ընդունում։ | يأخذ كل نقد على محمل شخصي. | She takes every criticism to heart.
-* Հիվանդությունից հետո նա արագ {ոտքի} կանգնեց։ | نهض بسرعة بعد المرض. | After the illness she was soon back on her feet.
+* Նա ամեն քննադատություն {սրտին} մոտ է ընդունում։ | يأخذ كل نقد على محمل شخصي. | He takes every criticism to heart.
+* Հիվանդությունից հետո նա արագ {ոտքի} կանգնեց։ | نهض بسرعة بعد المرض. | After the illness he was soon back on his feet.
 
 @lesson G1 | Հույս դնել, ուշադրություն դարձնել. հարադիր բայեր | أفعال مركّبة: اسم + فعل | Verb phrases: noun + verb
 intro | العربية تقول «يعتمد» والأرمنية «يضع أملًا». اسم مع فعل يصنعان معنى واحدًا، ولكل تعبير حالته. | Armenian often makes one meaning out of a noun and a verb: “to put hope” means to rely on. Each phrase asks for its own case.

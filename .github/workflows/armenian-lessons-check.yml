@@ -1,18 +1,5 @@
 name: Armenian lessons
 on:
-  # TEMPORARY, until the pull request exists: remove this push block before it is final.
-  push:
-    branches: ["claude/armenian-path-gvidjp"]
-    paths:
-      - "scripts/check-french-lessons.mjs"
-      - "src/lib/armenian*"
-      - "src/lib/guides/guide-html.ts"
-      - "src/lib/path-words*"
-      - "src/components/rita-lessons/**"
-      - "src/components/rita-study/**"
-      - "src/styles.css"
-      - "src/lib/voice/device-voice*"
-      - ".github/workflows/armenian-lessons-check.yml"
   pull_request:
     paths:
       - "supabase/armenian-course/**"

@@ -68,7 +68,7 @@ rule | نա كلمة واحدة لـ «هو» و«هي»: Նա իմ ընկերն
 մոմ | شمعة | candle | Սա մոմ է։ | هذه شمعة. | This is a candle. | 🕯️
 միս | لحم | meat | Ես միս եմ ուտում։ | أنا آكل اللحم. | I eat meat. | 🥩
 ուս | كتف | shoulder | Սա ուս է։ | هذه كتف. | This is a shoulder. | 💪
-ամիս | شهر | month | Մեկ ամիս Երևանում եմ։ | أنا في يريفان لمدة شهر. | I'm in Yerevan for one month. | 📅
+ամիս | شهر | month | Մայիսը գեղեցիկ ամիս է։ | أيار شهر جميل. | May is a beautiful month. | 📅
 ամեն | كل | every | Ամեն օր սուրճ եմ խմում։ | أشرب القهوة كل يوم. | I drink coffee every day. | 🔁
 միասին | معًا | together | Մենք միասին ենք։ | نحن معًا. | We are together. | 👭
 * Սա ի՞նչ {տառ} է։ | ما هذا الحرف؟ | What letter is this?
@@ -76,7 +76,7 @@ rule | نա كلمة واحدة لـ «هو» و«هي»: Նա իմ ընկերն
 * Ինչպե՞ս է {գրվում} քո անունը։ | كيف يُكتب اسمك؟ | How is your name written?
 * {Կրկնի՛ր}, խնդրում եմ։ | أعِد من فضلك. | Repeat, please.
 * Մի քիչ {դանդաղ}, խնդրում եմ։ | أبطأ قليلًا من فضلك. | A little slower, please.
-* Մենք միասին {կարդում} ենք։ | نحن نقرأ معًا. | We are reading together.
+* Մենք միասին ենք {կարդում}։ | نحن نقرأ معًا. | We are reading together.
 
 @lesson S2 | Ինչպե՞ս ես | كيف الحال؟ | How are you?
 intro | نسأل عن الحال ونجيب بأكثر من طريقة، ونعرف متى نقول Բարի լույս ومتى Բարի գիշեր. | We ask how someone is and answer in more than one way, and learn when to say Բարի լույս or Բարի գիշեր.
@@ -117,7 +117,7 @@ rule | عند الوداع: Ցտեսություն، ولصديق أيضًا: Ա
 ? Առայժմ, Սարա։ ___։ | Կտեսնվենք / Բարև / Շատ հաճելի է | Կտեսնվենք = نراك لاحقًا. | Կտեսնվենք = see you.
 
 @lesson S3 | Առաջին տառերը | الحروف الأولى | Our first letters
-intro | للأرمنية حروفها الخاصة، وضعها ميسروب ماشتوتس سنة 405. عددها 39 حرفًا، ونتعلّم منها اليوم ثمانية فقط من كلمات نعرفها. | Armenian has its own letters, made by Mesrop Mashtots in the year 405. There are 39; today we learn only eight, from words we know.
+intro | للأرمنية حروفها الخاصة، وضعها ميسروب ماشتوتس سنة 405. عددها الآن 39 حرفًا، ونتعلّم منها في هذا الدرس ثمانية فقط من كلمات نعرفها. | Armenian has its own letters, made by Mesrop Mashtots in the year 405. There are now 39; in this lesson we learn only eight, from words we know.
 sum | نقرأ الآن: Ա، Ե، Ի، Ո، Ու، Ն، Մ، Ս، وكلمات كاملة مثل անուն و մամա. | We can now read Ա, Ե, Ի, Ո, Ու, Ն, Մ, Ս, and whole words such as անուն and մամա.
 # Ա, Ի, Ո, Ու | أربع حركات | Four vowels
 rule | نكتب من اليسار إلى اليمين، وكل حرف وحده. لكل حرف شكل كبير وشكل صغير. | We write from left to right, each letter on its own. Every letter has a big and a small shape.
@@ -136,7 +136,7 @@ rule | Ու شكلان لكنه حرف واحد: ուս. وكلمة մեծ تع�
 ? մամ___ 👩 | ա / ի / ո | ماما: մամա. | Mum: մամա.
 ? ան___ն 👤 | ու / ի / ա | الاسم: անուն. | The name: անուն.
 # Ե, Ն, Մ, Ս | أربعة حروف أخرى | Four more letters
-rule | Ե في أول الكلمة تُلفظ ye: ես (أنا). وبعد حرف آخر e: ամեն. | Ե at the start of a word sounds like ye: ես (I). After another letter it is e: ամեն.
+rule | Ե في أول الكلمة تُلفظ ye: ես (أنا). وبعد حرف ساكن e: ամեն. | Ե at the start of a word sounds like ye: ես (I). After a consonant it is e: ամեն.
 rule | في الفعل «يكون» تُلفظ e فقط: Լավ եմ. | In the verb “to be” it is just e: Լավ եմ.
 rule | الأصوات Ն و Մ و Ս مثل ن و م و س تمامًا. | Ն, Մ and Ս are exactly n, m and s.
 = Ե ե | e، وفي أول الكلمة ye | e, but ye at the start of a word
@@ -173,7 +173,7 @@ rule | տառ تعني «حرف»، բառ تعني «كلمة»، առաջին 
 intro | لينا في أول يوم في دورة الأرمنية. نقرأ الحوار ونرى كيف يتعارف الناس. | It is Lina's first day in the Armenian course. We read the dialogue and see how people meet.
 sum | فهمنا حوار اليوم الأول، وصرنا نستعمل جمله لنتعارف. | We understood the first-day dialogue and can use its sentences to meet people.
 # Դասարանում | في الصف | In class
-rule | اقرأ الحوار سطرًا سطرًا. لاحظ متى يقولون ես ومتى يقولون եք. | Read the dialogue line by line. Notice when they say ես and when they say եք.
+rule | اقرأ الحوار سطرًا سطرًا. لاحظ: المعلّمة تقول باحترام Ձեր، وآرام يقول لزميلته ես. | Read the dialogue line by line. Notice: the teacher politely says Ձեր, Aram says ես to a classmate.
 - ուսուցչուհի | معلّمة | teacher (a woman)
 - Ուշացա։ | تأخّرتُ. | I'm late.
 - Ոչինչ։ | لا بأس. | It's all right.

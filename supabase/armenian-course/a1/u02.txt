@@ -212,7 +212,7 @@ rule | اقرأ النص وابحث: من أين كل شخص؟ لاحظ ից ب�
 - տարբեր | مختلف | different
 - երկրներ | بلدان | countries
 > Բարև։ Իմ անունը Օմար է, ես Իրբիդից եմ։ | مرحبًا. اسمي عمر، أنا من إربد. | Hello. My name is Omar, I'm from Irbid.
-> Ես հորդանանցի եմ՝ քսան տարեկան։ | أنا أردني، عمري عشرون سنة. | I'm Jordanian, twenty years old.
+> Ես հորդանանցի եմ, քսան տարեկան։ | أنا أردني، عمري عشرون سنة. | I'm Jordanian, twenty years old.
 > Արաբերեն և անգլերեն գիտեմ։ Հիմա հայերեն եմ սովորում։ | أعرف العربية والإنجليزية. والآن أتعلّم الأرمنية. | I know Arabic and English. Now I'm learning Armenian.
 > Սա իմ խումբն է։ Մենք վեց հոգի ենք։ | هذه مجموعتي. نحن ستة أشخاص. | This is my group. We are six people.
 > Նուրն ուսանող է Եգիպտոսից։ | نور طالبة من مصر. | Nur is a student from Egypt.

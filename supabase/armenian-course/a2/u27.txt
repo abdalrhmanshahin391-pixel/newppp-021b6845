@@ -5,8 +5,8 @@
 ինքնաթիռ | طائرة | plane | Երեխան երկնքում ինքնաթիռ տեսավ։ | رأى الطفل طائرة في السماء. | The child saw a plane in the sky. | ✈️
 թռիչք | رحلة جوية | flight | Այսօր դեպի Ամման թռիչք չկա։ | لا توجد اليوم رحلة إلى عمّان. | There is no flight to Amman today. | 🛫
 ուղևոր | راكب، مسافر | passenger | Ինքնաթիռում հարյուր ուղևոր կա։ | في الطائرة مئة راكب. | There are a hundred passengers on the plane. | 🧳
-մեկնում | مغادرة | departure | Տախտակի վրա գրված է՝ «Մեկնում»։ | مكتوب على اللوحة: «المغادرة». | The board says “Departures”. | 🚪
-ժամանում | وصول | arrival | Մենք սպասում ենք «Ժամանում» տախտակի մոտ։ | ننتظر عند لوحة «الوصول». | We are waiting by the “Arrivals” board. | 🙌
+մեկնում | مغادرة | departure | Ցուցանակի վրա գրված է՝ «Մեկնում»։ | مكتوب على اللوحة: «المغادرة». | The sign says “Departures”. | 🚪
+ժամանում | وصول | arrival | Մենք սպասում ենք «Ժամանում» ցուցանակի մոտ։ | ننتظر عند لوحة «الوصول». | We are waiting by the “Arrivals” sign. | 🙌
 գրանցում | تسجيل (للسفر) | check-in | Սկզբում գրանցում է, հետո՝ անձնագրերի ստուգում։ | أولًا التسجيل، ثم فحص الجوازات. | First there is check-in, then the passport check. | 📋
 վայրէջք | هبوط | landing | Ինքնաթիռը վայրէջք է կատարում։ | الطائرة تهبط الآن. | The plane is landing. | 🛬
 ուշացում | تأخير | delay | Մեր թռիչքը երկու ժամ ուշացում ունի։ | رحلتنا متأخرة ساعتين. | Our flight has a two-hour delay. | ⏰
@@ -124,7 +124,7 @@ rule | قارن: Ես փակում եմ դուռը։ (أنا أغلق الباب
 - Խանութը փակվում է ութին։ | يُغلق المتجر في الثامنة. | The shop closes at eight.
 - Ինչպե՞ս է գրվում այս բառը։ | كيف تُكتب هذه الكلمة؟ | How is this word written?
 - Այստեղ տոմսեր են վաճառվում։ | تُباع التذاكر هنا. | Tickets are sold here.
-- Այստեղ արաբերեն է խոսվում։ | هنا يُتكلَّم بالعربية. | Arabic is spoken here.
+- Այստեղ հաց է թխվում։ | هنا يُخبز الخبز. | Bread is baked here.
 > Այս հուշանվերները պատրաստվում են գյուղում։ | تُصنع هذه الهدايا التذكارية في القرية. | These souvenirs are made in the village.
 > Զգո՛ւյշ, դռները փակվում են։ | انتبهوا، الأبواب تُغلق. | Careful, the doors are closing.
 ? Քամին ուժեղ է, և դուռն ինքն իրեն ___։ | բացվում է / բացում է / բացում եմ | الباب لا يفتح شيئًا، بل يُفتح: բացվում է. | The door doesn't open anything, it opens: բացվում է.
@@ -152,7 +152,7 @@ rule | գտնել = يجد، و գտնվել للأماكن = يقع: Հյուր
 
 @lesson R1 | Հին տետրը (9)՝ գնացք դեպի Գյումրի | الدفتر القديم (9): القطار إلى غيومري | The old notebook (9): The train to Gyumri
 intro | خبزت سلمى المعمول مع ناريه حفيدة مارغار. لكن ناريه سكتت حين سألتها عن جدّها. والآن تحكي. | Selma baked maamoul with Nare, Margar's granddaughter. But Nare went quiet when asked about her grandfather. Now she tells.
-sum | وصلت سلمى وناره إلى غيومري، لكن مارغار ليس في البيت، بل في الجبال. هل تصعدان إليه؟ | Selma and Nare reached Gyumri, but Margar isn't at home, he's in the mountains. Will they go up to him?
+sum | وصلت سلمى وناريه إلى غيومري، لكن مارغار ليس في البيت، بل في الجبال. هل تصعدان إليه؟ | Selma and Nare reached Gyumri, but Margar isn't at home, he's in the mountains. Will they go up to him?
 # Դուռը փակ էր | كان الباب مغلقًا | The door was closed
 rule | اقرأ النص وابحث عن մասին وعن فعل فيه -վ-. | Read the text and look for մասին, and for a verb with -վ-.
 - տեղափոխվել | ينتقل إلى سكن آخر | to move (to another place)
@@ -203,7 +203,7 @@ rule | الشيء الذي يقع عليه الفعل: -վ-: բացվում է،
 > Լողափը գտնվում է հյուրանոցի կողքին։ | يقع الشاطئ بجانب الفندق. | The beach is next to the hotel.
 > Արի՛ մեզ հետ, քեզ համար էլ տեղ կա։ | تعال معنا، فهناك مكان لك أيضًا. | Come with us, there's room for you too.
 ? Մեր ___ ուշանում է, դեռ պետք է երկու ժամ սպասենք։ | թռիչքը / կղզին / լողափը | الرحلة هي التي تتأخر: թռիչք. | It is the flight that is late: թռիչք.
-? Տատիկ, այս հուշանվերը ___ համար է։ | քեզ / քո / դու | قبل համար نقول քեզ. | Before համար we say քեզ.
+? Տատի՛կ, այս հուշանվերը ___ համար է։ | քեզ / քո / դու | قبل համար نقول քեզ. | Before համար we say քեզ.
 ? Զբոսավարը պատմում է այս ամրոցի ___։ | մասին / հետ / պատճառով | يحكي عن: մասին. | To tell about: մասին.
 ? Գրադարանը ___ է ժամը վեցին, հետո ոչ ոք այնտեղ չէ։ | փակվում / գրվում / գտնվում | لا أحد بعد السادسة: փակվում է. | No one is there after six: փակվում է.
 ? Անցյալ շաբաթ մեր ճամփորդությունը ___։ | չեղարկվեց / կչեղարկվի / չեղարկվեցին | مفرد في الماضي: չեղարկվեց. | Singular in the past: չեղարկվեց.

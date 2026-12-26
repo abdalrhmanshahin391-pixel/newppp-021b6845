@@ -3,7 +3,7 @@
 @words W1 | المهن وأماكن العمل | Jobs and workplaces
 բժիշկ | طبيب، طبيبة | doctor | Իմ հայրը բժիշկ է։ | أبي طبيب. | My father is a doctor. | 🩺
 ուսուցիչ | معلّم | teacher | Պարոն Դավիթը լավ ուսուցիչ է։ | السيد دافيت معلّم جيد. | Mr Davit is a good teacher. | 🧑‍🏫
-ուսանող | طالب جامعي، طالبة جامعية | university student | Ես Երևանում ուսանող եմ։ | أنا طالب في يريفان. | I'm a student in Yerevan. | 🎓
+ուսանող | طالب جامعي، طالبة جامعية | university student | Ես ուսանող եմ Երևանում։ | أنا طالب في يريفان. | I'm a student in Yerevan. | 🎓
 ինժեներ | مهندس، مهندسة | engineer | Իմ եղբայրն ինժեներ է։ | أخي مهندس. | My brother is an engineer. | 👷
 վարորդ | سائق | driver | Արամը տաքսու վարորդ է։ | آرام سائق تاكسي. | Aram is a taxi driver. | 🚕
 խոհարար | طبّاخ | cook | Այս ռեստորանում լավ խոհարար կա։ | في هذا المطعم طبّاخ جيد. | There is a good cook in this restaurant. | 🍳
@@ -115,12 +115,12 @@ rule | Փ حرف p مع نفخة هواء: փոքր. قارنها مع պ في �
 ? ___տեսություն, Անի։ 👋 | Ց / Ձ / Ծ | إلى اللقاء: Ցտեսություն. | Goodbye: Ցտեսություն.
 ? Մեծ Փ, փոքր ___։ | փ / ֆ / պ | الحرف نفسه: Փ փ. | The same letter: Փ փ.
 # Ճ, Չ, Ջ և նշանները | الحروف Ճ, Չ, Ջ والعلامات | Ճ, Չ, Ջ and the marks
-rule | Ճ «تش» بلا نفخة: ճաշ. و Չ «تش» مع نفخة: չորս. و Ջ مثل الجيم في «جمل»: ջուր. | Ճ is ch without a puff: ճաշ. Չ is ch with a puff: չորս. Ջ is j as in “jam”: ջուր.
+rule | Ճ «تش» بلا نفخة: ճաշ. و Չ «تش» مع نفخة: չորս. و Ջ «دج»، كالجيم الفصيحة: ջուր. | Ճ is ch without a puff: ճաշ. Չ is ch with a puff: չորս. Ջ is j as in “jam”: ջուր.
 rule | ։ نهاية الجملة. و ՝ وقفة قصيرة، وقد تأتي مكان է: Լինան արաբ է, Արամը՝ հայ։ | ։ ends a sentence. ՝ is a short pause and can stand for է: Լինան արաբ է, Արամը՝ հայ։
 rule | فوق الحركة: ՞ للسؤال، ՛ للأمر والتأكيد، ՜ للتعجّب. | Over the vowel: ՞ for a question, ՛ for a command or stress, ՜ for an exclamation.
 = Ճ ճ | ch = تش بلا نفخة هواء | ch without a puff
 = Չ չ | ch’ = تش مع نفخة هواء | ch’ with a puff, as in “chair”
-= Ջ ջ | j = ج كما في «جمل» | j as in “jam”
+= Ջ ջ | j = «دج»، كالجيم الفصيحة | j as in “jam”
 = Ի՞նչ է սա։ | ՞ سؤال: ما هذا؟ | ՞ a question: What is this?
 = Գրի՛ր։ | ՛ أمر: اكتب! | ՛ a command: Write!
 = Ի՜նչ լավ է։ | ՜ تعجّب: ما أجمل هذا! | ՜ an exclamation: How nice!
@@ -140,7 +140,7 @@ rule | قد نسمع ə قصيرة لا تُكتب: փոքր تُلفظ (p’ok�
 - ձու | بيضة (dzu) | egg (dzu)
 - ճաշ | غداء (chash) | lunch (chash)
 - չորս | أربعة (ch’ors) | four (ch’ors)
-- փոքր | صغير (p’ok’r) | small (p’ok’r)
+- փոքր | صغير (p’ok’ər) | small (p’ok’ər)
 > Սա հաց է, իսկ դա՝ ձու։ | هذا خبز، وتلك بيضة. | This is bread, and that is an egg.
 > Մենք հայերեն ենք կարդում։ | نحن نقرأ بالأرمنية. | We are reading in Armenian.
 ? «Ջուր» բառի առաջին տառը ___ է։ | ջ / ճ / չ | تبدأ ջուր بالحرف ջ. | ջուր starts with ջ.
