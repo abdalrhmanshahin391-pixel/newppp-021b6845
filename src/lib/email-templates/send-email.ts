@@ -9,6 +9,7 @@ import {
 } from '@lovable.dev/email-js'
 import { SITE_DOMAIN, SITE_NAME as SITE_DISPLAY_NAME } from '@/lib/site'
 import { TEMPLATES } from './registry'
+import { lovableEmailEnv } from './email-env.server'
 
 // Server-only: reads LOVABLE_API_KEY. Never import from client components.
 
@@ -62,7 +63,7 @@ export async function sendTemplateEmail(
   to: string,
   options: SendTemplateEmailOptions = {}
 ): Promise<SendTemplateEmailResult> {
-  const apiKey = process.env['LOVABLE_API_KEY']
+  const { apiKey, sendUrl } = await lovableEmailEnv()
   if (!apiKey) {
     throw new Error('LOVABLE_API_KEY is not configured')
   }
@@ -119,7 +120,7 @@ export async function sendTemplateEmail(
         ...(sendAt !== undefined ? { send_at: sendAt } : {}),
         ...(options.essential ? { essential: true } : {}),
       },
-      { apiKey, sendUrl: process.env['LOVABLE_SEND_URL'] }
+      { apiKey, sendUrl }
     )
     if (response.status === 'scheduled') {
       return { sent: false, reason: 'scheduled' }
@@ -139,13 +140,13 @@ export async function sendTemplateEmail(
  * An email that already left, or a key no email was sent under, resolves { cancelled: false }; only a failed call throws.
  */
 export async function cancelTemplateEmail(idempotencyKey: string): Promise<EmailCancelResponse> {
-  const apiKey = process.env['LOVABLE_API_KEY']
+  const { apiKey, sendUrl } = await lovableEmailEnv()
   if (!apiKey) {
     throw new Error('LOVABLE_API_KEY is not configured')
   }
 
   return cancelLovableEmail(
     { idempotency_key: idempotencyKey },
-    { apiKey, sendUrl: process.env['LOVABLE_SEND_URL'] }
+    { apiKey, sendUrl }
   )
 }
