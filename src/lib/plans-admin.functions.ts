@@ -250,11 +250,17 @@ async function syncBooksToDodo(
   env: Env,
 ): Promise<{ slug: string; name: string; sync: SyncResult }[]> {
   const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
-  const { data } = await (supabaseAdmin as any)
+  const { data, error } = await (supabaseAdmin as any)
     .from("book_products")
     .select("*, books(title)")
     .order("sort");
-  const results = [];
+  const results: { slug: string; name: string; sync: SyncResult }[] = [];
+  if (error)
+    results.push({
+      slug: "book_products",
+      name: "Books for sale",
+      sync: { done: [], failed: [{ id: "book_products", reason: error.message }], env },
+    });
   for (const row of data ?? [])
     results.push({
       slug: String(row.slug),
@@ -525,11 +531,17 @@ export const adminSendAllToDodo = createServerFn({ method: "POST" })
       }
     }
     // Emith top-ups too, so the checkout can sell them.
-    const { data: packs } = await (supabaseAdmin as any)
+    const { data: packs, error: packsError } = await (supabaseAdmin as any)
       .from("emith_packs")
       .select("*")
       .eq("active", true)
       .order("sort");
+    if (packsError)
+      results.push({
+        slug: "emith_packs",
+        name: "Emith top-ups",
+        sync: { done: [], failed: [{ id: "emith_packs", reason: packsError.message }], env },
+      });
     for (const pack of packs ?? []) {
       results.push({
         slug: pack.slug,
@@ -538,11 +550,26 @@ export const adminSendAllToDodo = createServerFn({ method: "POST" })
       });
     }
     // Extra call time too (none before 20261219210000_call_time_top_up.sql: nothing to send).
-    const { data: timePacks } = await (supabaseAdmin as any)
+    const { data: timePacks, error: timeError } = await (supabaseAdmin as any)
       .from("call_time_packs")
       .select("*")
       .eq("active", true)
       .order("sort");
+    if (timeError)
+      results.push({
+        slug: "call_time_packs",
+        name: "Call time",
+        sync: {
+          done: [],
+          failed: [
+            {
+              id: "call_time_packs",
+              reason: `${timeError.message} (is ${DODO_MIGRATION.time} applied?)`,
+            },
+          ],
+          env,
+        },
+      });
     for (const pack of timePacks ?? []) {
       results.push({
         slug: pack.slug,
@@ -553,6 +580,139 @@ export const adminSendAllToDodo = createServerFn({ method: "POST" })
     // And Uzywa's own books that have a price.
     results.push(...(await syncBooksToDodo(env)));
     return { ok: true, env, mode: modeName(env), results };
+  });
+
+/** What the site sells through Dodo, by kind: a plan, an Emith top-up, call time or a book. */
+export type DodoItemKind = "plan" | "pack" | "time" | "book";
+
+const DODO_TABLE: Record<
+  DodoItemKind,
+  "plans" | "emith_packs" | "call_time_packs" | "book_products"
+> = {
+  plan: "plans",
+  pack: "emith_packs",
+  time: "call_time_packs",
+  book: "book_products",
+};
+
+/** The migration that makes each table's Dodo product columns, named when a table cannot be read. */
+const DODO_MIGRATION: Record<DodoItemKind, string> = {
+  plan: "20261219200000_dodo_payments.sql",
+  pack: "20261219200000_dodo_payments.sql",
+  time: "20261219210000_call_time_top_up.sql",
+  book: "20261222100000_book_store.sql",
+};
+
+const DODO_KIND_WORDS: Record<DodoItemKind, string> = {
+  plan: "Plans",
+  pack: "Emith top-ups",
+  time: "Call time",
+  book: "Books for sale",
+};
+
+export type DodoCatalogItem = {
+  kind: DodoItemKind;
+  slug: string;
+  name: string;
+  /** A Dodo product is saved for the site's current payment mode. */
+  hasProduct: boolean;
+};
+
+/** Reads one kind's rows, for the catalog or for one send. */
+async function dodoRows(kind: DodoItemKind, slug?: string) {
+  const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
+  let query = (supabaseAdmin as any)
+    .from(DODO_TABLE[kind])
+    .select(kind === "book" ? "*, books(title)" : "*");
+  if (slug) query = query.eq("slug", slug);
+  else if (kind === "plan") query = query.neq("slug", "starter").eq("published", true);
+  else if (kind !== "book") query = query.eq("active", true);
+  const { data, error } = await query.order("sort");
+  return {
+    rows: (data ?? []) as Record<string, any>[],
+    error: error as { message?: string } | null,
+  };
+}
+
+const itemName = (kind: DodoItemKind, row: Record<string, any>) =>
+  String((kind === "book" ? row.books?.title : row.name) ?? row.slug);
+
+/**
+ * Everything the site sells through Dodo, in the order Admin > Plans sends it: the plans on the
+ * pricing page, the Emith top-ups, call time and the books for sale, each with whether a Dodo
+ * product is saved for the current payment mode. A table that cannot be read is named in
+ * `problems` with the migration that makes it, never skipped without a word.
+ */
+export const adminDodoCatalog = createServerFn({ method: "POST" })
+  .middleware([requireSupabaseAuth])
+  .handler(async ({ context }) => {
+    await assertAdmin(context);
+    const env = await serverDodoEnv();
+    const items: DodoCatalogItem[] = [];
+    const problems: string[] = [];
+    for (const kind of ["plan", "pack", "time", "book"] as const) {
+      const { rows, error } = await dodoRows(kind);
+      if (error) {
+        problems.push(
+          `${DODO_KIND_WORDS[kind]} could not be read (${String(error.message ?? "error").slice(0, 160)}). The database may be missing supabase/migrations/${DODO_MIGRATION[kind]}.`,
+        );
+        continue;
+      }
+      for (const row of rows)
+        items.push({
+          kind,
+          slug: String(row.slug),
+          name: itemName(kind, row),
+          hasProduct: Boolean(productIdFor(row as any, env)),
+        });
+    }
+    return { env, mode: modeName(env), items, problems };
+  });
+
+/**
+ * Sends one item to Dodo (creates its product, or brings it in step) and saves the product id for
+ * the current payment mode. One request per item, so a long catalog never runs out of time or
+ * requests halfway, and every item gets its own answer.
+ */
+export const adminSendOneToDodo = createServerFn({ method: "POST" })
+  .middleware([requireSupabaseAuth])
+  .inputValidator((d: unknown) =>
+    z
+      .object({
+        kind: z.enum(["plan", "pack", "time", "book"]),
+        slug: z.string().regex(/^[a-z0-9_]{2,40}$/),
+      })
+      .parse(d),
+  )
+  .handler(async ({ data, context }) => {
+    await assertAdmin(context);
+    const env = await serverDodoEnv();
+    const { rows, error } = await dodoRows(data.kind, data.slug);
+    const row = rows[0];
+    const fail = (reason: string) => ({
+      kind: data.kind,
+      slug: data.slug,
+      name: row ? itemName(data.kind, row) : data.slug,
+      sync: { done: [], failed: [{ id: data.slug, reason }], env } as SyncResult,
+    });
+    if (error)
+      return fail(
+        `Could not read it (${String(error.message ?? "error").slice(0, 160)}). The database may be missing supabase/migrations/${DODO_MIGRATION[data.kind]}.`,
+      );
+    if (!row) return fail("Not found on the site.");
+    try {
+      const sync =
+        data.kind === "plan"
+          ? await syncPlanToDodo(row as AdminPlan, env)
+          : data.kind === "pack"
+            ? await syncEmithPackToDodo(row, env)
+            : data.kind === "time"
+              ? await syncCallTimeToDodo(row, env)
+              : await syncBookToDodo(row, env);
+      return { kind: data.kind, slug: data.slug, name: itemName(data.kind, row), sync };
+    } catch (e: any) {
+      return fail(e?.message || "Sending to Dodo failed");
+    }
   });
 
 /** Delete a plan; students on it fall back to Starter. */

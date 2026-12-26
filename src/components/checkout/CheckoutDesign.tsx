@@ -32,6 +32,7 @@ import { askedPack, clampSteps, maxSteps, packPrice, packsOnSale } from "@/lib/e
 import { listCallTimePacks, myCallTimeTopUp } from "@/lib/call-time-packs.functions";
 import { hoursFigure, hoursWords, timeStepsTotal } from "@/lib/call-time-packs";
 import { listPlans } from "@/lib/plans.functions";
+import { adminSendOneToDodo } from "@/lib/plans-admin.functions";
 import type { PayEnv } from "@/lib/dodo-payments";
 import {
   checkoutInfo,
@@ -235,6 +236,10 @@ export function CheckoutDesign({
   const getInfo = useServerFn(checkoutInfo);
   const openCheckout = useServerFn(startCheckout);
   const changePlan = useServerFn(switchMyPlan);
+  const sendToDodo = useServerFn(adminSendOneToDodo);
+  // Admins only: make the missing Dodo product for this item from here, then open the order again.
+  const [making, setMaking] = useState(false);
+  const [makeNote, setMakeNote] = useState("");
   const [env, setEnv] = useState<PayEnv | null>(null);
   const [phase, setPhase] = useState<Phase>("signin");
   const [error, setError] = useState("");
@@ -477,6 +482,29 @@ export function CheckoutDesign({
     } catch {
       setError("The secure payment page could not open. Nothing was charged; please try again.");
       setPhase("ready");
+    }
+  };
+
+  /** Admins: send this one item to Dodo (as Admin > Plans does), then open the order again. */
+  const makeProduct = async () => {
+    if (!item) return;
+    setMaking(true);
+    setMakeNote("");
+    try {
+      const res = await sendToDodo({ data: { kind: item.kind, slug: item.slug } });
+      if (res.sync.failed.length > 0) {
+        setMakeNote(res.sync.failed.map((f) => f.reason).join("; "));
+        return;
+      }
+      setMakeNote(res.sync.done.join("; "));
+      setError("");
+      setSaleReason(null);
+      setAttempt((n) => n + 1);
+      setFrameAttempt((n) => n + 1);
+    } catch (e) {
+      setMakeNote(e instanceof Error ? e.message : "Could not reach Dodo.");
+    } finally {
+      setMaking(false);
     }
   };
 
@@ -1146,6 +1174,22 @@ export function CheckoutDesign({
                       {env === "live" ? "live" : "test"})
                     </p>
                   )}
+                  {isAdmin &&
+                    item &&
+                    (saleReason === "no_price" || saleReason === "not_in_catalog") && (
+                      <>
+                        <button
+                          type="button"
+                          className="co-retry"
+                          disabled={making}
+                          onClick={() => void makeProduct()}
+                        >
+                          {making ? <Loader2 size={15} className="co-spin" /> : null} Create it in
+                          Dodo now
+                        </button>
+                        {makeNote && <p className="co-admin-hint">{makeNote}</p>}
+                      </>
+                    )}
                   {phase === "error" && (
                     <button
                       type="button"
