@@ -7,8 +7,8 @@
 //    (flashcards, highlight) under it; a long sentence dims «معنى ونطق» and keeps «فهّمني»;
 //  - a paragraph of 1000 characters still opens «فهّمني» and «ترجملي», not «كلمة كلمة»;
 //  - both pills show, in one row on a 390px phone, with their costs (١٠ and ٣);
-//  - «Explain it» in English on two words, a dictionary entry and a sentence: short answers about the
-//    selection only (no words table for two words), the three together on one iPad column;
+//  - «Explain it» in English on six words and on one: every highlighted word has its own row, and
+//    nothing else does, on a phone and an iPad;
 //  - the answers show as tidy sheets (titles, a words table, examples), with no raw marker;
 //  - no sideways scroll, no page errors, no remote requests.
 // Saves screenshots to output/book-helpers. PRINT_PREVIEW=1 prints small JPEG copies into the log.
@@ -65,41 +65,25 @@ const PAGE = `هالصفحة عن: هايدي بتطلع الجبل وبتشوف
 = Oben stand eine kleine **Hütte**. — فوق كان في بيت خشب صغير.
 ! Hütte مش أي بيت: هو بيت صغير من خشب بالجبل.`;
 
-// «Explain it» on what a learner selected, in English as the site is now: the model's own answers
-// (asked once each, Dec 24 2026), tidied as the server tidies them.
+// «Explain it» on what a learner selected, in English as the site is now: the model's lines, made
+// into the lesson by the site's own code. `rows` is how many words the table must teach.
 const PICKED = [
   {
-    quote: "Das Aussehen",
-    text: `It means: the appearance, how someone looks
-[[SHEET]]
-# The idea, simply
-- the word for “appearance” or “looks”
-= **Das Aussehen** ist nicht das Wichtigste. — the appearance is not the most important thing
-!`,
+    quote: "El teléfono estuvo callado tanto tiempo",
+    rows: 6,
+    lines: `El | the | small word before one thing
+teléfono | phone | the thing you call people with
+estuvo | was | the past of "estar" (to be)
+callado | silent | tells us how the phone was
+tanto | so much | goes with "tiempo"
+tiempo | time | with "tanto" it means "so long"
+WORD FOR WORD: the phone was silent so much time
+TOGETHER: The phone was silent for so long.`,
   },
   {
-    quote: "aussehen (sieht aus)",
-    text: `It means: to look like something, to appear
-
-[[SHEET]]
-# The idea, simply
-- used to talk about how someone or something looks
-= **Du siehst heute toll aus!** — you look great today
-! sieht aus is the present form of aussehen, with “sieht” as the verb and “aus” placed after it.`,
-  },
-  {
-    quote: "Er ist ziemlich groß, fast zwei Meter.",
-    text: `It means: He is quite tall, almost two meters.
-[[SHEET]]
-# The idea, simply
-- He is very tall, close to two meters.
-# Words to know
-| Word | Meaning |
-| ziemlich | quite, fairly |
-| groß | tall, big |
-| fast | almost |
-| Meter | meter (unit of length) |
-! "ziemlich" can be confusing because it means “quite” not “exactly”.`,
+    quote: "estuvo",
+    rows: 0,
+    lines: `estuvo | was | the past of "estar" (to be): it was like that, and now it is over`,
   },
 ];
 
@@ -114,8 +98,7 @@ import {bookRingItems} from './src/components/books/reader/book-ring';
 import {PageHelpPills} from './src/components/books/reader/PageHelpPills';
 import {I18nextProvider} from 'react-i18next';
 import {createUiI18n} from './src/i18n';
-import {keepToSelection} from './src/lib/book-helper-prompt';
-import {tidyHelperAnswer} from './src/lib/study/study-text-prompt';
+import {wordLessonAnswer} from './src/lib/book-word-lesson';
 import {BookRitaColumn} from './src/components/books/reader/BookRitaColumn';
 import './src/components/rita-study/study-meaning.css';
 import './src/components/books/reader/book-reader.css';
@@ -159,16 +142,15 @@ function Column(){
   </div>;
 }
 function Picked(){
-  const answers=${JSON.stringify(PICKED)}.map((a,i)=>({id:String(i),label:'Explain it',page:10,state:'done',quote:a.quote,text:keepToSelection(tidyHelperAnswer('gist',a.text,true),a.quote)}));
+  const answers=${JSON.stringify(PICKED)}.map((a,i)=>({id:String(i),label:'Explain it',page:10,state:'done',quote:a.quote,text:wordLessonAnswer(a.lines,a.quote,true)}));
   return <div style={{display:'flex',height:'100vh',background:'#efefef'}} dir="ltr">
     <div className="st-reply-pane" style={{position:'relative',flex:'1 1 0',minWidth:0,display:'flex',flexDirection:'column',background:'#fff'}}>
       <BookRitaColumn answers={answers} hint="Select a word or a sentence on the page, then tap the circle." onRetry={()=>{}}/>
     </div>
     {innerWidth>=768&&<div style={{flex:'1 1 0',margin:16,padding:'48px 40px',background:'#fff',fontFamily:'Georgia,serif',fontSize:18,lineHeight:1.9}}>
-      <h2 style={{fontSize:26,marginBottom:20}}>3. <mark style={{background:'#dbe6fd'}}>Das Aussehen</mark></h2>
-      <p><b>das Aussehen</b><br/><i>Das Aussehen ist nicht das Wichtigste.</i></p>
-      <p><b>aussehen (sieht aus)</b><br/><i>Du siehst heute toll aus!</i></p>
-      <p><b>groß / klein</b><br/><i>Er ist ziemlich groß, fast zwei Meter.</i></p>
+      <h2 style={{fontSize:26,marginBottom:20}}>Capítulo 3: Pilar</h2>
+      <p><mark style={{background:'#dbe6fd'}}>El teléfono estuvo callado tanto tiempo</mark> que Clara pensó que se había cortado.</p>
+      <p>—Pilar es mi hija —dijo él—. Hace seis años que no nos hablamos.</p>
     </div>}
   </div>;
 }
@@ -337,8 +319,8 @@ try {
     await answers.nth(PICKED.length - 1).waitFor();
     await page.waitForTimeout(600);
     assert.doesNotMatch(await page.locator(".uz-rc-chat").innerText(), /\[\[SHEET\]\]/, name);
-    for (const [i, tables] of [0, 0, 1].entries())
-      assert.equal(await answers.nth(i).locator("table").count(), tables, `${name}: table ${i}`);
+    for (const [i, { rows }] of PICKED.entries())
+      assert.equal(await answers.nth(i).locator("tbody tr").count(), rows, `${name}: words ${i}`);
     await page
       .locator(".uz-rc-you")
       .first()
