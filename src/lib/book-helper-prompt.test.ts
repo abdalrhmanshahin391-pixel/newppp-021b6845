@@ -183,7 +183,7 @@ TOGETHER: the phone was silent`;
   const text = wordLessonAnswer(messy, PHONE, true)!;
   assert.doesNotMatch(text, /Clara|Word for word/);
   assert.match(text, /\| estuvo callado \| was silent \|/);
-  assert.match(text, /\| tiempo \| time \|  \|/, "a note that only repeats the meaning goes");
+  assert.match(text, /\| tiempo \| time \| {2}\|/, "a note that only repeats the meaning goes");
   assert.match(text, /Not explained this time: tanto\./);
   // One word: its meaning and its note. No word explained: no answer, so nothing is charged.
   assert.equal(
