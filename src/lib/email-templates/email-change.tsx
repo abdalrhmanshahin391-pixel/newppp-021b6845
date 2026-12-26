@@ -1,9 +1,11 @@
 import * as React from 'react'
 
-import { Button, Text } from '@react-email/components'
+import { Text } from '@react-email/components'
 
-import { button, strong, text } from './brand'
-import { BrandedEmail, FallbackLink } from './layout'
+import { SUPPORT_EMAIL } from '@/lib/site'
+
+import { strong, text } from './brand'
+import { AccountEmail } from './layout'
 
 interface EmailChangeEmailProps {
   siteName: string
@@ -24,21 +26,24 @@ export const EmailChangeEmail = ({
   newEmail,
   confirmationUrl,
 }: EmailChangeEmailProps) => (
-  <BrandedEmail
+  <AccountEmail
     preview={`Confirm your new email address for ${siteName}`}
-    heading="Confirm your new email"
-    footerNote="If you didn't ask for this change, ignore this email and your address stays the same."
+    heading="Confirm your new email address"
+    action={{ label: 'Confirm new email', url: confirmationUrl }}
+    note={`If you didn't ask for this change, don't click the button and contact us at ${SUPPORT_EMAIL}.`}
   >
-    <Text style={text}>
-      You asked to change the email on your {siteName} account from{' '}
-      <span style={strong}>{oldEmail || email}</span> to{' '}
-      <span style={strong}>{newEmail}</span>.
+    <Text style={text} className="u-text">
+      You asked to change the email address on your {siteName} account from{' '}
+      <span style={strong} className="u-ink">
+        {oldEmail || email}
+      </span>{' '}
+      to{' '}
+      <span style={strong} className="u-ink">
+        {newEmail}
+      </span>
+      .
     </Text>
-    <Button style={button} href={confirmationUrl}>
-      Confirm change
-    </Button>
-    <FallbackLink url={confirmationUrl} />
-  </BrandedEmail>
+  </AccountEmail>
 )
 
 export default EmailChangeEmail

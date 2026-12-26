@@ -7,19 +7,20 @@ import {
   type EmailAttachment,
   type EmailCancelResponse,
 } from '@lovable.dev/email-js'
+import { SITE_DOMAIN, SITE_NAME as SITE_DISPLAY_NAME } from '@/lib/site'
 import { TEMPLATES } from './registry'
 
 // Server-only: reads LOVABLE_API_KEY. Never import from client components.
 
 // Configuration baked in at scaffold time
-const SITE_NAME = "Uzywa"
+const SITE_NAME = SITE_DISPLAY_NAME
 // SENDER_DOMAIN is the verified sender FQDN: a delegated subdomain (e.g., "notify.example.com"), or, on a
 // domain registered through Lovable, the domain itself or a name under it (e.g., "example.com", "app.example.com").
 // It MUST match the sender verified in Lovable's email setup.
-const SENDER_DOMAIN = "notify.uzywa.com"
+const SENDER_DOMAIN = `notify.${SITE_DOMAIN}`
 // FROM_DOMAIN is the domain shown in the From: header (e.g., "example.com").
 // Can be the root domain when display_from_root is enabled — this is cosmetic only.
-const FROM_DOMAIN = "uzywa.com"
+const FROM_DOMAIN = SITE_DOMAIN
 
 export type SendTemplateEmailResult =
   | { sent: true }
