@@ -14,11 +14,19 @@ const PACK = {
   dodo_product_live: null as string | null,
 };
 
+type Product = {
+  product_id: string;
+  name?: string;
+  description?: string;
+  price?: Record<string, unknown>;
+  is_archived?: boolean;
+};
+
 /** A stand-in for Dodo's product API: keeps products, counts calls by method. */
 function fakeDodo() {
-  const products = new Map<string, Record<string, any>>();
+  const products = new Map<string, Product>();
   const calls: string[] = [];
-  const bodies: Record<string, any>[] = [];
+  const bodies: Omit<Product, "product_id">[] = [];
   const answer = async (input: unknown, init?: RequestInit) => {
     const url = new URL(String(input));
     const method = init?.method ?? "GET";
@@ -106,7 +114,7 @@ test("a pack with no product gets one, at its price with the service fee, once",
     purchasing_power_parity: false,
     tax_inclusive: false,
   });
-  assert.match(dodo.bodies[0].description, /includes a \$0\.50 service fee/);
+  assert.match(dodo.bodies[0].description ?? "", /includes a \$0\.50 service fee/);
   await syncEmithPackToDodo(db, row, "sandbox");
   assert.equal(dodo.products.size, 1, "the second time makes nothing");
   assert.equal(dodo.calls.filter((c) => c.startsWith("PATCH")).length, 0);
@@ -129,7 +137,7 @@ test("an older price is changed on the same product", async () => {
   assert.deepEqual(sync.failed, []);
   assert.equal(row.dodo_product_test, "pdt_old");
   assert.equal(dodo.products.size, 1);
-  assert.equal(dodo.products.get("pdt_old")?.price.price, 250);
+  assert.equal(dodo.products.get("pdt_old")?.price?.price, 250);
 });
 
 test("two buyers at the same moment end with one product on sale", async () => {

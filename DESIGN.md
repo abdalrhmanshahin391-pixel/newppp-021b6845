@@ -907,7 +907,7 @@ another whenever you like.») and three facts with blue checks in white dots («
 monthly requests», «Kept while you're subscribed», «Buy again any time»). End: a white panel
 (20px corners, soft shadow, max 440px): «Pick a pack» and «Bigger packs cost less per request», then
 one row a pack (48px, 14px corners, a radio dot; the picked one ringed in blue): the requests, a small
-blue «Save $4.50», the price. The saving is worked out from the table against buying the smallest pack
+blue «Save $4.50», the price. In a panel under 320px «requests» goes under the number. The saving is worked out from the table against buying the smallest pack
 again and again, and shows only when there is one. Then a hairline, and the price (32px) with
 «$5 + $0.50 service fee. Paid once, never renews» beside the ink pill
 «Top up» whose arrow nudges on hover. Emith cheers on hover and for a moment whenever the pick

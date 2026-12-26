@@ -210,11 +210,12 @@
 .et-packs {
   display: grid;
   gap: 8px;
+  container-type: inline-size;
 }
 .et-pack {
   position: relative;
   display: grid;
-  grid-template-columns: 18px minmax(0, 1fr) auto 2.4em;
+  grid-template-columns: 18px minmax(0, 1fr) auto 52px;
   align-items: center;
   gap: 10px;
   min-height: 48px;
@@ -282,6 +283,19 @@
   font-size: 18px;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
+}
+/* A narrow panel (phones): "requests" goes under the number, so the saving and price keep their room. */
+@container (max-width: 319px) {
+  .et-pack {
+    min-height: 54px;
+  }
+  .et-pack-size {
+    font-size: 12px;
+    line-height: 1.25;
+  }
+  .et-pack-size b {
+    display: block;
+  }
 }
 
 /* 20 steps; a transparent range input over them takes taps, drags and keys */

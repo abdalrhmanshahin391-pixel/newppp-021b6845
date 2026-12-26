@@ -267,8 +267,24 @@ try {
       const fit = await row.evaluate((el) => ({
         height: el.getBoundingClientRect().height,
         cut: el.scrollWidth > el.clientWidth + 1,
+        // The price's own words stay inside the row's padding, and nothing lies over the next part.
+        crowded: (() => {
+          const box = (part) => {
+            const range = document.createRange();
+            range.selectNodeContents(part);
+            return range.getBoundingClientRect();
+          };
+          const parts = [...el.querySelectorAll(".et-pack-size, .et-pack-save, .et-pack-price")];
+          const edge = el.getBoundingClientRect().right - 10;
+          return parts.some(
+            (part, i) => box(part).right > (parts[i + 1] ? box(parts[i + 1]).left - 4 : edge),
+          );
+        })(),
       }));
-      assert.ok(fit.height >= 44 && !fit.cut, `${engine} ${width} pack row ${JSON.stringify(fit)}`);
+      assert.ok(
+        fit.height >= 44 && !fit.cut && !fit.crowded,
+        `${engine} ${width} pack row ${JSON.stringify(fit)}`,
+      );
     }
     const timeCard = page.locator(".et").nth(1);
     assert.equal(
