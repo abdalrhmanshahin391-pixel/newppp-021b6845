@@ -29,9 +29,9 @@ export const DARK_MODE_CSS = `
   }
 `;
 
-// Lovable keeps the outer email background white.
+// The outer background is left to the mail app (white, as Lovable expects), so dark mode can
+// replace it through .u-body; an inline colour here would beat the dark-mode rule.
 export const main = {
-  backgroundColor: "#ffffff",
   fontFamily: FONT,
   margin: "0",
   padding: "32px 0 40px",
