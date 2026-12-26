@@ -105,6 +105,11 @@ test("what kind of piece was selected", () => {
   assert.equal(bookSelectionKind("The hound came."), "sentence");
   assert.equal(bookSelectionKind("It was a dark and stormy night when"), "sentence");
   assert.equal(bookSelectionKind("مرحبا بك"), "arabic_only");
+  // Armenian: its own letters, its marks inside the word, ։ at the end of a sentence.
+  assert.equal(bookSelectionKind("Ո՞ւր"), "word");
+  assert.equal(bookSelectionKind("մեծ դեղին կատու"), "phrase");
+  assert.equal(bookSelectionKind("Նա շատ գոհ է։"), "sentence");
+  assert.equal(bookSelectionKind("«Այսօր տոն է։»"), "sentence");
   assert.equal(bookSelectionKind("12 34"), "non_text");
   assert.equal(bookSelectionKind("word ".repeat(200)), "too_long");
 });
@@ -367,6 +372,7 @@ test("a whole paragraph can still make flashcards; the other options keep the sh
   assert.ok(canMakeCards(paragraph));
   assert.ok(!canMakeCards("x ".repeat(MAX_CARDS_CHARS)));
   assert.ok(!canMakeCards("مرحبا بك في الكتاب"), "an Arabic-only selection makes no cards");
+  assert.ok(canMakeCards("Կատուն լսում է։ ".repeat(20)), "an Armenian paragraph does");
 });
 
 test("the selection is found where it reads the same, not at an earlier look-alike", () => {

@@ -5,8 +5,9 @@
 //  - whoever bought the locked book opens it without a subscription;
 //  - a subscriber who did not buy it gets «Buy the book» with its price, and no reader;
 //  - without a subscription or a purchase, the book stays behind the subscribers' note;
-//  - a French and a Spanish story book of the library open at a chapter, and a passage that crosses
-//    a line (with its accents, ’ and unbreakable spaces, or — and ¿) can be selected for Emith;
+//  - a French, a Spanish and an Armenian story book of the library open at a chapter, and a passage
+//    that crosses a line (with its accents, ’ and unbreakable spaces, or — and ¿, or Armenian letters)
+//    can be selected for Emith;
 //  - the server refuses the file to a signed-out visitor and to a subscriber who did not buy it,
 //    gives the true file to its buyer, and the old public address has no PDF.
 // Run: PLAYWRIGHT_MODULE=… [BROWSER=webkit] node scripts/check-own-books.mjs
@@ -113,6 +114,7 @@ try {
       "usted muy amable.",
       "—¿Necesitasayuda?—Sí,porfavor.Esustedmuyamable.",
     ],
+    ["armenian", 4, "կատուն է", "Նա արդեն մեկ", "ձուկ է կերել։", "Նաարդենմեկկիլոգրամձուկէկերել։"],
   ];
   const open = async (screen, user, book, at = "") => {
     const context = await browser.newContext(screen);

@@ -505,6 +505,13 @@
       "when": 1798020014000,
       "tag": "0071_spanish_c1",
       "breakpoints": true
+    },
+    {
+      "idx": 77,
+      "version": "7",
+      "when": 1798020020000,
+      "tag": "0077_books_armenian_library",
+      "breakpoints": true
     }
   ]
 }
