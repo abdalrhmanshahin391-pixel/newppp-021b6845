@@ -144,7 +144,7 @@ const seen = (text) => text.replace(/[\s\u200b\u200e\u200f\u2066-\u2069]+/g, "")
  */
 export function readingsTable(texts = noted) {
   const places = new Map();
-  for (const [text, runs] of texts)
+  for (const [text, runs] of [...texts].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)))
     for (const { run, at, reading } of runs) {
       if (!reading) continue;
       if (!places.has(run)) places.set(run, []);
