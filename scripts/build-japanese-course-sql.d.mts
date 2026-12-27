@@ -8,13 +8,14 @@ export const buildLevel: PathCourse["buildLevel"];
 export const buildSql: PathCourse["buildSql"];
 export const sqlFiles: PathCourse["sqlFiles"];
 export const titlesFile: PathCourse["titlesFile"];
-/** Each text that carries readings, with the reading of every run of kanji in it. */
-export const noted: Map<string, (string | null)[]>;
+/** Each text that carries readings: its runs of kanji, where they stand and how they are read. */
+export type Noted = Map<string, { run: string; at: number; reading: string | null }[]>;
+export const noted: Noted;
 export const unread: Set<string>;
 export const mentioned: Set<string>;
 export function readAll(): void;
 export function readingsFile(): string;
-export function readingsTable(texts?: Map<string, (string | null)[]>): {
+export function readingsTable(texts?: Noted): {
   table: Readings;
   problems: string[];
 };

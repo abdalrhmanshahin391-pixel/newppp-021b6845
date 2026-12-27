@@ -13,7 +13,8 @@ export const WORD_GAP = "\u200b";
 export const PHRASE_GAP = "\u200b\u200b";
 
 /** Kana, kanji and the signs written inside Japanese words. */
-export const JAPANESE = "\\u3005-\\u3007\\u3031-\\u3035\\u303b\\u3041-\\u309f\\u30a1-\\u30ff\\u4e00-\\u9fff";
+export const JAPANESE =
+  "\\u3005-\\u3007\\u3031-\\u3035\\u303b\\u3041-\\u309f\\u30a1-\\u30ff\\u4e00-\\u9fff";
 const LETTER = new RegExp(`[${JAPANESE}]`);
 /** Kanji, with the digits written before them (3時). */
 const KANJI_RUN = /[0-9]*[\u3005-\u3007\u4e00-\u9fff\u30f6]+/g;
@@ -39,9 +40,56 @@ export function foldJapanese(text: string): string {
     : text;
 }
 
+/** Voiced kana (が, ぱ) made whole again after a text was taken apart to drop accents (NFKD). */
+export function keepKana(text: string): string {
+  return text.replace(/[\u3041-\u30ff][\u3099\u309a]/g, (sign) => sign.normalize("NFC"));
+}
+
+let segmenter: Intl.Segmenter | null | undefined;
+
+/**
+ * The words of a text and where each one ends. The unseen signs say where they are; Japanese written
+ * without any is cut by the browser's own dictionary, or stays whole where there is none.
+ */
+export function japaneseWords(text: string): { word: string; end: number }[] {
+  const words: { word: string; end: number }[] = [];
+  const signed = text.includes(WORD_GAP);
+  for (const match of text.matchAll(/[^\s\u200b]+/g)) {
+    const chunk = match[0];
+    const add = (piece: string, at: number) => {
+      const word = piece.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+      if (word) words.push({ word, end: match.index + at + piece.length });
+    };
+    if (!signed && LETTER.test(chunk) && segmenter === undefined)
+      segmenter =
+        typeof Intl.Segmenter === "function"
+          ? new Intl.Segmenter("ja", { granularity: "word" })
+          : null;
+    if (signed || !LETTER.test(chunk) || !segmenter) add(chunk, 0);
+    else for (const piece of segmenter.segment(chunk)) add(piece.segment, piece.index);
+  }
+  return words;
+}
+
+/** How many words a text has, whether or not it writes spaces between them. */
+export function countWords(text: string): number {
+  return LETTER.test(text)
+    ? japaneseWords(text).filter(({ word }) => /\p{L}/u.test(word)).length
+    : text.split(/\s+/).filter((word) => /\p{L}/u.test(word)).length;
+}
+
+/** Whether a Japanese text holds another, spaces and unseen signs aside. */
+export function holdsJapanese(text: string, part: string): boolean {
+  const flat = (value: string) => value.replace(/[\s\u200b]+/g, "");
+  return flat(text).includes(flat(part));
+}
+
 /** The phrases of a sentence, the pieces a learner puts in order. */
 export function japanesePhrases(sentence: string): string[] {
-  return sentence.trim().split(/ +|\u200b\u200b/).filter(Boolean);
+  return sentence
+    .trim()
+    .split(/ +|\u200b\u200b/)
+    .filter(Boolean);
 }
 
 /** Phrases side by side again: with spaces when the sentence is written with them. */
@@ -53,7 +101,8 @@ export function joinPhrases(phrases: string[], sentence = ""): string {
 
 /**
  * For each run of kanji its usual reading, then the places where it is read another way: [what comes
- * before it, what comes after it, the reading]. The first place that fits wins.
+ * before it, what comes after it, the reading]. The first place that fits wins; "^" is the text's
+ * start and "$" its end.
  */
 export type Readings = Record<string, string | [string, ...[string, string, string][]]>;
 
@@ -74,6 +123,13 @@ export function onReadings(tell: () => void): () => void {
 }
 
 export const readingsReady = () => table !== null;
+
+/** Fetches the course's table of readings, once. */
+export async function loadReadings(): Promise<void> {
+  if (table) return;
+  const { JAPANESE_READINGS } = await import("./japanese-readings.ts");
+  if (!table) setReadings(JAPANESE_READINGS);
+}
 
 export type Piece = { text: string; reading?: string };
 
@@ -109,10 +165,11 @@ export function readPieces(text: string): Piece[] {
       let reading: string | undefined;
       for (; size > 0; size--) {
         const part = run.slice(0, size);
-        reading = readingOf(part, seen(text.slice(0, at)), seen(text.slice(at + size)));
+        reading = readingOf(part, `^${seen(text.slice(0, at))}`, `${seen(text.slice(at + size))}$`);
         if (reading) break;
       }
-      size = Math.max(1, size);
+      // Nothing known starts here: the next sign, or a whole number (49課 is never 4 and 9課).
+      size ||= /^[0-9]+/.exec(run)?.[0].length ?? 1;
       add(run.slice(0, size), reading);
       run = run.slice(size);
       at += size;
@@ -122,36 +179,141 @@ export function readPieces(text: string): Piece[] {
   return pieces;
 }
 
+/**
+ * A question about how a word is read or written («図書館»の 読み方は …): it opens with the word in
+ * quotes, and its readings would give the answer away.
+ */
+export function asksReading(question: string): boolean {
+  return LETTER.test(question) && /^「[^」]+」(?:の|は)/.test(seen(question));
+}
+
 // ---------- Latin letters ----------
 
 const KANA: Record<string, string> = {
-  あ: "a", い: "i", う: "u", え: "e", お: "o",
-  か: "ka", き: "ki", く: "ku", け: "ke", こ: "ko",
-  さ: "sa", し: "shi", す: "su", せ: "se", そ: "so",
-  た: "ta", ち: "chi", つ: "tsu", て: "te", と: "to",
-  な: "na", に: "ni", ぬ: "nu", ね: "ne", の: "no",
-  は: "ha", ひ: "hi", ふ: "fu", へ: "he", ほ: "ho",
-  ま: "ma", み: "mi", む: "mu", め: "me", も: "mo",
-  や: "ya", ゆ: "yu", よ: "yo",
-  ら: "ra", り: "ri", る: "ru", れ: "re", ろ: "ro",
-  わ: "wa", ゐ: "i", ゑ: "e", を: "o", ん: "n",
-  が: "ga", ぎ: "gi", ぐ: "gu", げ: "ge", ご: "go",
-  ざ: "za", じ: "ji", ず: "zu", ぜ: "ze", ぞ: "zo",
-  だ: "da", ぢ: "ji", づ: "zu", で: "de", ど: "do",
-  ば: "ba", び: "bi", ぶ: "bu", べ: "be", ぼ: "bo",
-  ぱ: "pa", ぴ: "pi", ぷ: "pu", ぺ: "pe", ぽ: "po",
-  ゔ: "vu", ぁ: "a", ぃ: "i", ぅ: "u", ぇ: "e", ぉ: "o", ゃ: "ya", ゅ: "yu", ょ: "yo", ゎ: "wa",
+  あ: "a",
+  い: "i",
+  う: "u",
+  え: "e",
+  お: "o",
+  か: "ka",
+  き: "ki",
+  く: "ku",
+  け: "ke",
+  こ: "ko",
+  さ: "sa",
+  し: "shi",
+  す: "su",
+  せ: "se",
+  そ: "so",
+  た: "ta",
+  ち: "chi",
+  つ: "tsu",
+  て: "te",
+  と: "to",
+  な: "na",
+  に: "ni",
+  ぬ: "nu",
+  ね: "ne",
+  の: "no",
+  は: "ha",
+  ひ: "hi",
+  ふ: "fu",
+  へ: "he",
+  ほ: "ho",
+  ま: "ma",
+  み: "mi",
+  む: "mu",
+  め: "me",
+  も: "mo",
+  や: "ya",
+  ゆ: "yu",
+  よ: "yo",
+  ら: "ra",
+  り: "ri",
+  る: "ru",
+  れ: "re",
+  ろ: "ro",
+  わ: "wa",
+  ゐ: "i",
+  ゑ: "e",
+  を: "o",
+  ん: "n",
+  が: "ga",
+  ぎ: "gi",
+  ぐ: "gu",
+  げ: "ge",
+  ご: "go",
+  ざ: "za",
+  じ: "ji",
+  ず: "zu",
+  ぜ: "ze",
+  ぞ: "zo",
+  だ: "da",
+  ぢ: "ji",
+  づ: "zu",
+  で: "de",
+  ど: "do",
+  ば: "ba",
+  び: "bi",
+  ぶ: "bu",
+  べ: "be",
+  ぼ: "bo",
+  ぱ: "pa",
+  ぴ: "pi",
+  ぷ: "pu",
+  ぺ: "pe",
+  ぽ: "po",
+  ゔ: "vu",
+  ぁ: "a",
+  ぃ: "i",
+  ぅ: "u",
+  ぇ: "e",
+  ぉ: "o",
+  ゃ: "ya",
+  ゅ: "yu",
+  ょ: "yo",
+  ゎ: "wa",
 };
 /** Two signs said as one sound, where it is not just the first consonant with ya, yu, yo. */
 const PAIRS: Record<string, string> = {
-  てぃ: "ti", でぃ: "di", とぅ: "tu", どぅ: "du", ふぁ: "fa", ふぃ: "fi", ふぇ: "fe", ふぉ: "fo",
-  うぃ: "wi", うぇ: "we", うぉ: "wo", しぇ: "she", じぇ: "je", ちぇ: "che", つぁ: "tsa",
-  ゔぁ: "va", ゔぃ: "vi", ゔぇ: "ve", ゔぉ: "vo", でゅ: "dyu", てゅ: "tyu", ふゅ: "fyu",
+  てぃ: "ti",
+  でぃ: "di",
+  とぅ: "tu",
+  どぅ: "du",
+  ふぁ: "fa",
+  ふぃ: "fi",
+  ふぇ: "fe",
+  ふぉ: "fo",
+  うぃ: "wi",
+  うぇ: "we",
+  うぉ: "wo",
+  しぇ: "she",
+  じぇ: "je",
+  ちぇ: "che",
+  つぁ: "tsa",
+  ゔぁ: "va",
+  ゔぃ: "vi",
+  ゔぇ: "ve",
+  ゔぉ: "vo",
+  でゅ: "dyu",
+  てゅ: "tyu",
+  ふゅ: "fyu",
 };
 const LONG: Record<string, string> = { a: "ā", i: "ī", u: "ū", e: "ē", o: "ō" };
 const SIGNS: Record<string, string> = {
-  "。": ".", "、": ",", "？": "?", "！": "!", "「": "“", "」": "”", "『": "“", "』": "”",
-  "：": ":", "・": " ", "〜": "~", "（": "(", "）": ")",
+  "。": ".",
+  "、": ",",
+  "？": "?",
+  "！": "!",
+  "「": "“",
+  "」": "”",
+  "『": "“",
+  "』": "”",
+  "：": ":",
+  "・": " ",
+  "〜": "~",
+  "（": "(",
+  "）": ")",
 };
 
 const hiragana = (text: string) =>
@@ -193,7 +355,10 @@ function latin(kana: string): string {
     if (sign === "ん" && /^[あいうえおやゆよ]/.test(text.slice(i + 1))) sound = "n’";
     // おう and おお, うう, ああ, ええ are one long vowel; いい stays two letters.
     const last = out.at(-1) ?? "";
-    if ((sign === "う" && (last === "o" || last === "u")) || (/[あえお]/.test(sign) && last === sound))
+    if (
+      (sign === "う" && (last === "o" || last === "u")) ||
+      (/[あえお]/.test(sign) && last === sound)
+    )
       out = out.slice(0, -1) + LONG[last];
     else out += sound;
   }
@@ -201,7 +366,8 @@ function latin(kana: string): string {
 }
 
 /** は is said wa and へ e when they are particles: a word of their own, or at its end after another. */
-const TOPIC = /^((?:に|で|と|へ|から|まで|より|ので|こんにち|こんばん|それで|または|もしく|あるい)?)は$/;
+const TOPIC =
+  /^((?:に|で|と|へ|から|まで|より|ので|こんにち|こんばん|それで|または|もしく|あるい)?)は$/;
 const NEGATIVE = /^では(?=あり|な|い)/;
 
 function word(pieces: Piece[]): string {
@@ -245,7 +411,10 @@ export function japaneseSound(text: string): string {
     .replace(/ +([.,?!:”)])/g, "$1")
     .replace(/ {2,}/g, " ")
     .trim()
-    .replace(/(^|[.?!] |“)([a-zāīūēō])/g, (_, before: string, letter: string) => before + letter.toUpperCase());
+    .replace(
+      /(^|[.?!] |“)([a-zāīūēō])/g,
+      (_, before: string, letter: string) => before + letter.toUpperCase(),
+    );
 }
 
 /** The line of Latin letters under a text; "" for one letter standing alone and for other languages. */
@@ -291,7 +460,9 @@ export function japaneseOrders(phrases: string[], most = 24): string[][] | null 
   const orders: string[][] = [];
   const place = (left: string[][], done: string[][]) => {
     if (!left.length) orders.push([...done.flat(), last]);
-    left.forEach((group, i) => place([...left.slice(0, i), ...left.slice(i + 1)], [...done, group]));
+    left.forEach((group, i) =>
+      place([...left.slice(0, i), ...left.slice(i + 1)], [...done, group]),
+    );
   };
   place(groups, []);
   // The sentence itself first, then the orders that open with what the sentence is about.

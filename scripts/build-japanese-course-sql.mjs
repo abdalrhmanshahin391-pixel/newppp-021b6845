@@ -13,19 +13,29 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { japaneseOrders, japanesePhrases, PHRASE_GAP, WORD_GAP } from "../src/lib/japanese.ts";
+import {
+  japaneseOrders,
+  japanesePhrases,
+  PHRASE_GAP,
+  readPieces,
+  setReadings,
+  WORD_GAP,
+} from "../src/lib/japanese.ts";
 import { makeCourse } from "./path-course.mjs";
 
 const KANJI = "\\u3005-\\u3007\\u4e00-\\u9fff\\u30f6";
 const NOTED = new RegExp(`([0-9]*[${KANJI}]+)\\[([\\u3041-\\u3096\\u30a1-\\u30fc]+)\\]`, "g");
 const RUN = new RegExp(`[0-9]*[${KANJI}]+`, "g");
+const SIGN = new RegExp(`[0-9${KANJI}]`, "g");
 
-/** Every text that carries readings: the text as it is kept → the reading of each of its runs of kanji. */
+/** Every text that carries readings: the text as it is kept → its runs of kanji, each with its reading. */
 const noted = new Map();
 /** Kanji without a reading in a Japanese cell, for the checker. */
 const unread = new Set();
 /** Kanji written without a reading inside an Arabic or English explanation. */
 const mentioned = new Set();
+/** The words of the words stops: a kanji shown alone in a letters table never changes their reading. */
+const headwords = new Set();
 
 /** A cell without its readings; what they say is remembered with the text that is kept. */
 function take(cell, keep) {
@@ -39,24 +49,28 @@ function take(cell, keep) {
     end = match.index + match[0].length;
   }
   plain += cell.slice(end);
-  // Runs side by side (場[ば]合[あい]) are one run on the page.
-  const runs = [];
-  for (const match of plain.matchAll(RUN)) {
+  const text = keep(plain);
+  // Only borders leave the text, so its nth sign is still its nth: that says where a run stands now.
+  const places = (value) => [...value.matchAll(SIGN)].map((match) => match.index);
+  const [before, after] = [places(plain), places(text)];
+  if (before.length !== after.length) throw new Error(`kanji moved in: ${text}`);
+  // Readings side by side (場[ば]合[あい]) are one run; words that only meet in a title are two.
+  const runs = [...plain.matchAll(RUN)].map((match) => {
     const inside = marks.filter((m) => m.at >= match.index && m.at < match.index + match[0].length);
     const whole = inside.reduce((sum, m) => sum + m.size, 0) === match[0].length;
-    runs.push(whole ? inside.map((m) => m.reading).join("") : null);
-  }
-  const text = keep(plain);
+    return {
+      run: match[0],
+      at: after[before.indexOf(match.index)],
+      reading: whole ? inside.map((m) => m.reading).join("") : null,
+    };
+  });
   return { text, runs };
 }
 
 function remember({ text, runs }, required) {
-  const found = [...text.matchAll(RUN)];
-  if (found.length !== runs.length) throw new Error(`kanji moved in: ${text}`);
-  found.forEach((match, i) => {
-    if (!runs[i]) (required ? unread : mentioned).add(`${match[0]}\t${text}`);
-  });
-  if (runs.some(Boolean)) noted.set(text, runs);
+  for (const { run, reading } of runs)
+    if (!reading) (required ? unread : mentioned).add(`${run}\t${text}`);
+  if (runs.some(({ reading }) => reading) && !headwords.has(text)) noted.set(text, runs);
   return text;
 }
 
@@ -93,8 +107,18 @@ const course = makeCourse({
   read: {
     text: (cell, unit) => remember(take(cell, borders(unit)), true),
     title: (cell, unit) => remember(take(cell, bare(unit)), true),
-    word: (cell, unit) => remember(take(cell, bare(unit)), true),
-    prose: (cell) => remember(take(cell, (plain) => plain), false),
+    word: (cell, unit) => {
+      const word = take(cell, bare(unit));
+      headwords.delete(word.text);
+      remember(word, true);
+      headwords.add(word.text);
+      return word.text;
+    },
+    prose: (cell) =>
+      remember(
+        take(cell, (plain) => plain),
+        false,
+      ),
   },
   tiles: japanesePhrases,
   orders: (phrases) => {
@@ -120,18 +144,17 @@ const seen = (text) => text.replace(/[\s\u200b]+/g, "");
  */
 export function readingsTable(texts = noted) {
   const places = new Map();
-  for (const [text, runs] of texts) {
-    [...text.matchAll(RUN)].forEach((match, i) => {
-      if (!runs[i]) return;
-      if (!places.has(match[0])) places.set(match[0], []);
-      places.get(match[0]).push({
-        left: seen(text.slice(0, match.index)),
-        right: seen(text.slice(match.index + match[0].length)),
-        reading: runs[i],
+  for (const [text, runs] of texts)
+    for (const { run, at, reading } of runs) {
+      if (!reading) continue;
+      if (!places.has(run)) places.set(run, []);
+      places.get(run).push({
+        left: `^${seen(text.slice(0, at))}`,
+        right: `${seen(text.slice(at + run.length))}$`,
+        reading,
         text,
       });
-    });
-  }
+    }
   const table = {};
   const problems = [];
   for (const run of [...places.keys()].sort()) {
@@ -148,14 +171,17 @@ export function readingsTable(texts = noted) {
     for (const place of list) {
       if (place.reading === usual || others.some(([l, r]) => fits(place, l, r))) continue;
       let best = null;
-      for (let size = 1; size <= 12 && !best; size++)
-        for (let l = 0; l <= Math.min(size, 6) && !best; l++) {
-          const left = l ? place.left.slice(-l) : "";
-          const right = place.right.slice(0, size - l);
-          if (left.length !== l || right.length !== size - l) continue;
-          if (list.every((other) => other.reading === place.reading || !fits(other, left, right)))
-            best = [left, right, place.reading];
-        }
+      // First by the letters around it alone, then with the start or the end of the text.
+      for (const edges of [false, true])
+        for (let size = 1; size <= 12 && !best; size++)
+          for (let l = 0; l <= Math.min(size, 6) && !best; l++) {
+            const left = l ? place.left.slice(-l) : "";
+            const right = place.right.slice(0, size - l);
+            if (left.length !== l || right.length !== size - l) continue;
+            if (!edges && /[$^]/.test(left + right)) continue;
+            if (list.every((other) => other.reading === place.reading || !fits(other, left, right)))
+              best = [left, right, place.reading];
+          }
       if (best) others.push(best);
       else problems.push(`${run}: ${place.reading} or ${usual}? ${place.text}`);
     }
@@ -168,17 +194,42 @@ export function readingsTable(texts = noted) {
 export function readAll() {
   for (const level of Object.keys(LEVELS)) {
     if (!existsSync(join(SOURCE, level))) continue;
-    for (const name of readdirSync(join(SOURCE, level)).filter((file) => /^u\d+\.txt$/.test(file)).sort())
+    for (const name of readdirSync(join(SOURCE, level))
+      .filter((file) => /^u\d+\.txt$/.test(file))
+      .sort())
       parseUnit(readFileSync(join(SOURCE, level, name), "utf8"), `${level}/${name}`);
   }
-  remember(take("意味[いみ]", (plain) => plain), true);
-  remember(take("この課[か]", (plain) => plain), true);
+  remember(
+    take("意味[いみ]", (plain) => plain),
+    true,
+  );
+  remember(
+    take("この課[か]", (plain) => plain),
+    true,
+  );
 }
 
 export function readingsFile() {
   readAll();
   const { table, problems } = readingsTable();
   if (problems.length) throw new Error(`Readings nothing tells apart:\n${problems.join("\n")}`);
+  // Two words that meet in a title or headword: where the page would cut them elsewhere, the table
+  // holds the two together.
+  setReadings(table);
+  const whole = {};
+  for (const [text, runs] of noted)
+    for (const match of text.matchAll(RUN)) {
+      const inside = runs.filter(
+        ({ at }) => at >= match.index && at < match.index + match[0].length,
+      );
+      if (inside.length < 2 || inside.some(({ reading }) => !reading)) continue;
+      const said = inside.map(({ reading }) => reading).join("");
+      const shown = readPieces(text.slice(0, match.index + match[0].length))
+        .map((piece) => piece.reading ?? piece.text)
+        .join("");
+      if (!shown.endsWith(said)) whole[match[0]] = said;
+    }
+  Object.assign(table, whole);
   return `// Written by scripts/build-japanese-course-sql.mjs from supabase/japanese-course: do not edit by hand.
 // How the course's kanji are read (see Readings in japanese.ts). Loaded only by pages that show Japanese.
 import type { Readings } from "./japanese.ts";

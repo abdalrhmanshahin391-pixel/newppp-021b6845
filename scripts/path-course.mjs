@@ -157,7 +157,8 @@ export function makeCourse({
         }
       } else if (block?.type === "lesson") {
         if (line === "words") block.words = true;
-        else if (line.startsWith("intro | ")) block.intro = need(cells(line.slice(8)), 2).map(prose);
+        else if (line.startsWith("intro | "))
+          block.intro = need(cells(line.slice(8)), 2).map(prose);
         else if (line.startsWith("sum | ")) block.sum = need(cells(line.slice(6)), 2).map(prose);
         else if (line.startsWith("# ")) {
           const [fr, ar, en] = need(cells(line.slice(2)), 3);
@@ -171,7 +172,8 @@ export function makeCourse({
             questions: [],
           };
           block.parts.push(part);
-        } else if (line.startsWith("rule | ")) part.rules.push(need(cells(line.slice(7)), 2).map(prose));
+        } else if (line.startsWith("rule | "))
+          part.rules.push(need(cells(line.slice(7)), 2).map(prose));
         else if (/^[-=] /.test(line)) {
           const [fr, ar, en] = need(cells(line.slice(2)), 3);
           part.rows.push({ fr: text(fr), ar: prose(ar), en: prose(en), ask: line[0] === "-" });
@@ -358,7 +360,9 @@ export function makeCourse({
   /** The example that shows a rule: the one sharing most of the rule's words, each used once. */
   function exampleFor(rule, examples, used) {
     const wordsOf = (value) =>
-      new Set(value.toLowerCase().match(/[a-zà-ÿœ\u0561-\u0587\u3005-\u30ff\u4e00-\u9fff]+/g) ?? []);
+      new Set(
+        value.toLowerCase().match(/[a-zà-ÿœ\u0561-\u0587\u3005-\u30ff\u4e00-\u9fff]+/g) ?? [],
+      );
     const words = wordsOf(rule);
     const said = { has: (word) => (holds ? holds(rule, word) : words.has(word)) };
     let best = null;
