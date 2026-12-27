@@ -109,7 +109,7 @@ function Call(){
   const board=<FreeTalkBoard ref={handle} boards={boards} writing={false} activeId={null} onActive={()=>{}}
     side={side} learning="de" onClose={()=>{}} onSelection={setPick} holdRef={hold} workRef={setWork}
     footer={wide?null:<div className="ft-board-call"><i/>{english?'Listening…':'بسمعك…'}<button type="button">{english?'Back to the chat':'رجوع للمحادثة'}</button></div>}/>;
-  return <><div ref={setStage} className="ft-stage-row" style={{height:'100vh'}}>
+  return <main className="edith-premium uz-rc-shell"><div ref={setStage} className="ft-stage-row" style={{height:'100vh'}}>
     <div ref={setChat} className="ft-chat-side" style={{position:'relative'}}>
       <div style={{display:'grid',gap:22,padding:'40px 28px',fontSize:17}}>
         <p data-chat-line="you" dir="auto">{english?'Can you give me some kitchen words?':'أعطيني كلمات عن المطبخ'}</p>
@@ -121,7 +121,7 @@ function Call(){
   {!wide&&<section className="ft-board-drawer"><span className="ft-board-grip"/>{board}</section>}
   <FreeTalkEmith host={wide?stage:work} place={wide?'stage':'sheet'} chat={chat} boardPick={pick}
     onClearBoard={()=>handle.current?.clearSelection()} holdRef={hold} live
-    onAsk={(t)=>{(window.qaAsked||=[]).push(t)}}/></>;
+    onAsk={(t)=>{(window.qaAsked||=[]).push(t)}}/></main>;
 }
 // Selects whole pieces of the board, from one to another, as a finger dragged over them does.
 window.qaBoard=(from,to)=>{
@@ -418,6 +418,8 @@ try {
       assert.equal((await rows()).length, 6);
       assert.ok((await page.locator(".ft-explain").innerText()).includes(TOGETHER[size.learner]));
       // The practice takes the window back.
+      await page.locator(".fw-x").click();
+      await page.waitForTimeout(700);
       await page.evaluate(() => window.qaBoard("s1.r1.c1", "s1.r3.c2"));
       await press("make_mcq");
       await page.locator(".st-practice-window").waitFor();

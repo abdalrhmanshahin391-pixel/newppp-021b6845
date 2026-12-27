@@ -168,10 +168,8 @@ const FREE_TALK_RING: StudyAction[] = ["gist", "meaning", "make_cards", "make_mc
 type ExplainView = {
   id: string;
   status: "loading" | "error" | "ready";
-  /** What was selected, as the wheel shows it. */
-  quote: string;
   text: string;
-  /** What was asked, for another try. */
+  /** What was asked: its words are shown over the answer, and it can be tried again. */
   data: ExplainRequest;
 };
 type ExplainRequest = {
@@ -506,7 +504,6 @@ export function FreeTalkEmith({
     const view: ExplainView = {
       id: crypto.randomUUID(),
       status: known ? "ready" : "loading",
-      quote: retry?.quote ?? selected?.shown ?? data.quote,
       text: known ?? "",
       data,
     };
@@ -707,7 +704,7 @@ export function FreeTalkEmith({
               aria-busy={explained.status === "loading"}
             >
               <p className="ft-explain-quote" dir="auto">
-                «{explained.quote}»
+                «{explained.data.quote}»
               </p>
               {explained.status === "loading" ? (
                 <p className="ft-explain-wait" role="status">
