@@ -18,6 +18,7 @@ import {
   stepSentences,
   letterTiles,
   matchGroups,
+  owedAfter,
   roundHistory,
   roundStars,
   sameWord,
@@ -248,6 +249,29 @@ test("the result counts graded steps and names the words to review", () => {
     [...review].sort((a, b) => a - b),
   );
   assert.equal(summary.learnt.length + summary.review.length, list.length);
+});
+
+test("the stop is finished only once every mistake came right, however many rounds it takes", () => {
+  const ask = (word: number): WordStep => ({ type: "meaning", word, options: [0, 1, 2] });
+  const steps = [ask(0), ask(1), ask(2)];
+  const right = { right: true };
+  const wrong = { right: false };
+  // The whole stop: words 0 and 2 went wrong.
+  const first = owedAfter(null, steps, { 0: wrong, 1: right, 2: wrong });
+  assert.deepEqual(first, { words: [0, 2], sentences: [] });
+  // A round over the mistakes: 0 came right, 2 again wrong.
+  const second = owedAfter(first, [ask(0), ask(2)], { 0: right, 1: wrong });
+  assert.deepEqual(second.words, [2]);
+  // A word that was fine before is owed again when it goes wrong in the retry.
+  const board: WordStep = { type: "match", words: [2, 1, 0] };
+  const third = owedAfter(second, [ask(2), board], { 0: right, 1: { right: false, missed: [1] } });
+  assert.deepEqual(third.words, [1]);
+  assert.deepEqual(owedAfter(third, [ask(1)], { 0: right }), { words: [], sentences: [] });
+  // What the retry did not ask is still owed.
+  assert.deepEqual(owedAfter({ words: [0, 2], sentences: [1] }, [ask(0)], { 0: right }), {
+    words: [2],
+    sentences: [1],
+  });
 });
 
 test("answers compare without case, spacing or ß/ss", () => {

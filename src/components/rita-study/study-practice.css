@@ -839,6 +839,11 @@
   }
 }
 
+/* The card with its «اسمع» button (CardListen.tsx). */
+.st-card {
+  position: relative;
+}
+
 /* Moving between cards: a hairline round button back, a black one forward, dots between. */
 .st-deck-nav {
   display: flex;

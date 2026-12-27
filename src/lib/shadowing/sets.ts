@@ -1,12 +1,12 @@
-// A big pick cut into sessions of 30: which cards are in which session, and which sessions are
-// finished. A set keeps its own cards in their first order, so session 3 is always the same thirty;
-// cards saved later join at the end. Which cards are said right is not kept here but in the marks
+// A pick cut into sessions of 30 (a small one is one session): which cards are in which session,
+// and which sessions are finished. A set keeps its own cards in their first order, so session 3 is
+// always the same thirty; cards saved later join at the end. Which cards are said right is not kept here but in the marks
 // (progress.ts), so a set that makes room for a newer one takes no progress with it. Pure: no DOM.
 import type { Kind, Mark, Marks } from "./progress.ts";
 
 /** Cards in one session. */
 export const EACH = 30;
-/** Sets kept; the one not opened for the longest time makes room for a new one. */
+/** Sets kept, small and big ones apart; the one not opened for the longest time makes room. */
 export const KEPT = 10;
 /** Letters of a card's key that a set keeps: enough to tell every card of a board apart. */
 const LETTERS = 7;
@@ -82,17 +82,22 @@ export function newSet(
   id: string,
   kind: Kind,
   from: string[],
-  items: { key: string }[],
+  items: { key: string; sample?: true }[],
   used: number,
 ): CardSet {
   return withNew({ id, kind, from, cards: "", done: "", used }, items);
 }
 
-/** The set with the picked cards it does not hold yet at its end; a session that grew is open again. */
-export function withNew(set: CardSet, items: { key: string }[]): CardSet {
+/**
+ * The set with the picked cards it does not hold yet at its end; a session that grew is open again.
+ * A set made of the learner's own cards only is not given the site's sample cards later.
+ */
+export function withNew(set: CardSet, items: { key: string; sample?: true }[]): CardSet {
   const cards = cardsOf(set);
   const held = new Set(cards);
-  const added = [...new Set(items.map((item) => shortKey(item.key)))].filter((k) => !held.has(k));
+  const samples = !cards.length || items.some((one) => one.sample && held.has(shortKey(one.key)));
+  const wanted = items.filter((one) => samples || !one.sample).map((one) => shortKey(one.key));
+  const added = [...new Set(wanted)].filter((key) => !held.has(key));
   const done = set.done.slice(0, added.length ? Math.floor(cards.length / EACH) : undefined);
   const all = [...cards, ...added];
   return { ...set, cards: all.join(""), done: done.padEnd(sessionsIn(all.length), "0") };
@@ -127,6 +132,14 @@ export const isFinished = (one: Session<{ key: string }>, marks: Marks) =>
 export const nextOf = <T extends { key: string }>(sessions: Session<T>[], marks: Marks) =>
   sessions.find((one) => !isFinished(one, marks));
 
-/** The kept sets with this one in front: the last used first, ten at most. */
-export const keep = (sets: CardSet[], set: CardSet) =>
-  [set, ...sets.filter((one) => one.id !== set.id)].sort((a, b) => b.used - a.used).slice(0, KEPT);
+const isSmall = (set: CardSet) => cardsOf(set).length <= EACH;
+/**
+ * The kept sets with this one in front: the last used first. Ten of one session and ten of more, so
+ * a few small picks never push out a big set that the learner is in the middle of.
+ */
+export function keep(sets: CardSet[], set: CardSet): CardSet[] {
+  const all = [set, ...sets.filter((one) => one.id !== set.id)].sort((a, b) => b.used - a.used);
+  const small = all.filter(isSmall).slice(0, KEPT);
+  const big = all.filter((one) => !isSmall(one)).slice(0, KEPT);
+  return all.filter((one) => small.includes(one) || big.includes(one));
+}

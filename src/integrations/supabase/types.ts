@@ -5762,6 +5762,33 @@ export type Database = {
           },
         ]
       }
+      rita_path_item_progress: {
+        Row: {
+          completed_at: string
+          item_id: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          completed_at?: string
+          item_id: string
+          user_id: string
+        }
+        Update: {
+          completed_at?: string
+          item_id?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "rita_path_item_progress_item_id_fkey"
+            columns: ["item_id"]
+            isOneToOne: false
+            referencedRelation: "rita_path_items"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       rita_path_items: {
         Row: {
           clip_exercises: string[] | null
@@ -9765,6 +9792,10 @@ export type Database = {
         Returns: Json
       }
       claim_toolkit: { Args: { _code?: string }; Returns: Json }
+      complete_path_words: {
+        Args: { p_item: string; p_words: string[] }
+        Returns: Json
+      }
       create_space: {
         Args: {
           _color: string

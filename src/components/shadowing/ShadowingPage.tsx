@@ -6,7 +6,7 @@ import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { SplashField } from "@/components/language/SplashField";
 import { askForMicrophone, hearingMode } from "@/components/repeat/repeat-voice";
 import { useActiveLanguage, useLanguageResolved } from "@/lib/language-scope";
-import { shadowItems, unsaid, type ShadowItem, type ShadowLang } from "@/lib/shadowing/cards";
+import { once, shadowItems, unsaid, type ShadowItem, type ShadowLang } from "@/lib/shadowing/cards";
 import {
   dayOf,
   markAfter,
@@ -59,12 +59,6 @@ const KINDS: Kind[] = ["mix", "hard", "due", "new"];
 /** A ring of the field opens out this often, in seconds (the library's pace). */
 const RING_EVERY_S = 2.6;
 
-/** The same text saved in two sub-subjects is practised once. */
-function once<T extends ShadowItem>(items: T[]): T[] {
-  const seen = new Set<string>();
-  return items.filter((item) => !seen.has(item.key) && seen.add(item.key));
-}
-
 const idOf = (subject: string, sub: string) => `${subject}\n${sub}`;
 /** What a set was made from, on today's board: whole subjects and single sub-subjects; empty is all. */
 const subsFrom = (from: string[], subjects: SubjectGroup[]) =>
@@ -97,9 +91,9 @@ function readPick(deck: string): Set<string> {
 }
 
 /**
- * Shadowing: the learner's own flashcards out loud. They tick what they want from their board (all
- * of it when nothing is ticked), then listen to it all hands free, or say it back card by card.
- * More than 30 cards are cut into kept sessions of 30 (`set` in the address is the open one).
+ * Shadowing: the cards of the flashcards page out loud. The learner ticks what they want from their
+ * board (all of it when nothing is ticked), then listens to it all hands free, says it back card by
+ * card, or goes through it in kept sessions of up to 30 cards (`set` in the address is the open one).
  */
 export function ShadowingPage({
   subject,
@@ -506,7 +500,7 @@ export function ShadowingPage({
                   today={today}
                   onPick={pick}
                 />
-                <aside className="sh-panel" data-many={many > 1 || undefined}>
+                <aside className="sh-panel">
                   <div className="sh-ready">
                     <h2>
                       {amount ? cards(amount) : t("Nothing here right now", "ما في إشي هون هلأ")}
@@ -529,24 +523,29 @@ export function ShadowingPage({
                       </button>
                     ))}
                   </div>
-                  <div className="sh-act">
-                    {many > 1 && (
-                      <button type="button" className="sh-go is-sets" onClick={() => openSet()}>
-                        <Layers aria-hidden="true" />
-                        <span>
-                          {t("Sessions", "الجلسات")}
-                          <small>
-                            {t(
-                              `${sessionsCount("en", many)} of ${EACH}`,
-                              `${sessionsCount("ar", many)} من ${EACH}`,
-                            )}
-                          </small>
-                        </span>
-                      </button>
-                    )}
+                  <div className="sh-act" data-three={many <= 1 || undefined}>
                     <button
                       type="button"
-                      className={many > 1 ? "sh-go is-second is-listen" : "sh-go is-listen"}
+                      className="sh-go is-sets"
+                      disabled={!amount}
+                      onClick={() => openSet()}
+                    >
+                      <Layers aria-hidden="true" />
+                      <span>
+                        {t("Sessions", "الجلسات")}
+                        <small>
+                          {amount
+                            ? t(
+                                `${sessionsCount("en", many)} of ${Math.min(EACH, amount)}`,
+                                `${sessionsCount("ar", many)} من ${Math.min(EACH, amount)}`,
+                              )
+                            : cards(0)}
+                        </small>
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      className="sh-go is-second is-listen"
                       disabled={!amount}
                       onClick={() => listen(ofKind(chosen, kind), scope)}
                     >
@@ -579,14 +578,17 @@ export function ShadowingPage({
                       </button>
                     )}
                   </div>
-                  {many > 1 && (
-                    <p className="sh-mix">
-                      {t(
-                        "Listen or speak thirty at a time. Your sessions are kept, so you carry on where you stopped.",
-                        "اسمع أو احكي ثلاثين ثلاثين. جلساتك بتضل محفوظة، وبتكمّل من وين وقفت.",
-                      )}
-                    </p>
-                  )}
+                  <p className="sh-mix">
+                    {many > 1
+                      ? t(
+                          "Listen or speak thirty at a time. Your sessions are kept, so you carry on where you stopped.",
+                          "اسمع أو احكي ثلاثين ثلاثين. جلساتك بتضل محفوظة، وبتكمّل من وين وقفت.",
+                        )
+                      : t(
+                          `A session is kept with its ticks, so you can come back to it. With more than ${EACH} cards you get more sessions.`,
+                          `الجلسة بتضل محفوظة مع الصح اللي فيها، وبترجعلها أي وقت. وإذا زادوا عن ${EACH} كرت بيصير عندك أكثر من جلسة.`,
+                        )}
+                  </p>
                   {trouble && (
                     <p className="sh-note" role="alert">
                       {trouble}

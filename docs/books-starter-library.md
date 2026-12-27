@@ -145,7 +145,7 @@ a sentence that sounds foreign.
   file; 0072 to 0076 are the Armenian course's). It only adds, can be run again, and leaves a book the
   admin already has alone. Publish the site first, then run it: the covers and PDFs are files of the site.
 - **In the reader:** Armenian letters count as the book's language, «։» ends a sentence, and the marks
-  written inside a word (ո՞վ, արի՛) do not split it (`books-reader.ts`, `book-helper-prompt.ts`,
+  written inside a word (ո՞վ, արի՛) do not split it (`books-reader.ts`, `book-word-lesson.ts`,
   `book-ring.ts`).
 - **Checks:** `src/lib/books-armenian.test.ts`,
   `supabase/tests/books/89c_books_armenian_library_test.sql`, and the two browser checks,

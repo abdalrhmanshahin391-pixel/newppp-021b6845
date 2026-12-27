@@ -6,8 +6,17 @@
 // - every way of playing answers whether anything was really heard, so a page never goes on to
 //   "now you" after a silence.
 
+import { COURSE_LANGUAGES, courseLanguage } from "@/lib/course-language";
+
 /** The language tag speech recognisers and browser voices go by. */
 export const SPEECH_TAG: Record<"en" | "de", string> = { en: "en-US", de: "de-DE" };
+
+/** The same for any language: a course's own tag, else the code as it is. */
+function speechTag(lang: string): string {
+  if (lang === "en" || lang === "de") return SPEECH_TAG[lang];
+  const course = courseLanguage(lang);
+  return course ? COURSE_LANGUAGES[course].speech : lang;
+}
 
 // ---------- Speaking or listening ------------------------------------------------------------
 
@@ -222,12 +231,25 @@ let speaking: SpeechSynthesisUtterance | null = null;
 if (typeof window !== "undefined" && "speechSynthesis" in window)
   window.speechSynthesis.getVoices();
 
-function bestVoice(lang: "en" | "de"): SpeechSynthesisVoice | undefined {
-  const tag = SPEECH_TAG[lang].toLowerCase();
-  const named = (v: SpeechSynthesisVoice) => v.lang.toLowerCase().replace("_", "-");
-  const fits = window.speechSynthesis
-    .getVoices()
-    .filter((v) => named(v).startsWith(lang) && !/eloquence|espeak/i.test(v.voiceURI));
+const named = (v: SpeechSynthesisVoice) => (v.lang ?? "").toLowerCase().replace("_", "-");
+const voicesOf = (lang: string) =>
+  window.speechSynthesis.getVoices().filter((v) => `${named(v)}-`.startsWith(`${lang}-`));
+
+/**
+ * Whether the device has a voice for the language: without one it would read the words as if they
+ * were in its own. A device that lists no voices at all is let try.
+ */
+export async function deviceSpeaks(lang: string): Promise<boolean> {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
+  const synth = window.speechSynthesis;
+  for (let waited = 0; !synth.getVoices().length && waited < 1000; waited += 100)
+    await new Promise((resolve) => setTimeout(resolve, 100));
+  return !synth.getVoices().length || voicesOf(lang).length > 0;
+}
+
+function bestVoice(lang: string): SpeechSynthesisVoice | undefined {
+  const tag = speechTag(lang).toLowerCase();
+  const fits = voicesOf(lang).filter((v) => !/eloquence|espeak/i.test(v.voiceURI));
   const score = (v: SpeechSynthesisVoice) =>
     (named(v) === tag ? 4 : 0) +
     (/premium|enhanced/i.test(v.voiceURI + v.name) ? 3 : 0) +
@@ -235,27 +257,38 @@ function bestVoice(lang: "en" | "de"): SpeechSynthesisVoice | undefined {
   return fits.sort((a, b) => score(b) - score(a))[0];
 }
 
+const STOP_MS = 80;
+let stoppedAt = -STOP_MS;
+
 /** The browser's own voice. */
 export async function browserVoice(
   text: string,
-  lang: "en" | "de",
-  opts: { signal: AbortSignal; pace?: number; onWord?: (started: number) => void },
+  lang: string,
+  opts: {
+    signal: AbortSignal;
+    pace?: number;
+    onWord?: (started: number) => void;
+    /** A call is on: the page stays set up for its microphone. */
+    inCall?: boolean;
+  },
 ): Heard {
-  const { signal, pace = 1, onWord } = opts;
+  const { signal, pace = 1, onWord, inCall = false } = opts;
   if (!("speechSynthesis" in window)) return false;
   const synth = window.speechSynthesis;
   await micFree();
   // Stopping only what is really speaking: Safari drops a sentence that follows a needless stop.
   if (synth.speaking || synth.pending) {
     synth.cancel();
-    await new Promise((resolve) => setTimeout(resolve, 80));
+    stoppedAt = performance.now();
   }
+  const sinceStop = performance.now() - stoppedAt;
+  if (sinceStop < STOP_MS) await new Promise((go) => setTimeout(go, STOP_MS - sinceStop));
   if (signal.aborted) return true;
-  sessionFor("playback");
+  if (!inCall) sessionFor("playback");
   return new Promise<boolean>((resolve) => {
     const utterance = new SpeechSynthesisUtterance(text);
     speaking = utterance;
-    utterance.lang = SPEECH_TAG[lang];
+    utterance.lang = speechTag(lang);
     utterance.rate = 0.95 * pace;
     const voice = bestVoice(lang);
     if (voice) utterance.voice = voice;
@@ -272,6 +305,7 @@ export async function browserVoice(
     };
     const stop = () => {
       synth.cancel();
+      stoppedAt = performance.now();
       finish(true);
     };
     const stuck = window.setTimeout(() => {
