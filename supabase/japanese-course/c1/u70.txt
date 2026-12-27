@@ -15,7 +15,7 @@
 朗読[ろうどく]する | يقرأ بصوت معبّر | to read aloud, to recite | 詩人[しじん]-が 自分[じぶん]-の 詩[し]-を 朗読[ろうどく]する 会[かい]-に 行[い]った。 | حضرت أمسية يقرأ فيها شاعر قصائده. | I went to an evening where a poet read their own poems. | 🎙️
 * 松尾芭蕉[まつおばしょう]-は 旅[たび]-を しながら 多[おお]く-の 俳句[はいく]-を {詠[よ]んだ}。 | نظم ماتسوؤو باشو كثيرًا من الهايكو وهو يسافر. | Matsuo Bashō composed many haiku on his travels.
 * この 詩[し]-は 第一行[だいいちぎょう]-と 第三行[だいさんぎょう]-が {韻[いん]}-を 踏[ふ]んでいる。 | السطران الأول والثالث في هذه القصيدة على قافية واحدة. | The first and third lines of this poem rhyme.
-* {季語[きご]}-が 一[ひと]つ ある-だけ-で、 季節[きせつ]-が 目[め]-に 浮[う]かぶ。 | كلمة واحدة تدلّ على الفصل تكفي ليلوح أمام العين. | A single season word is enough to bring the season before our eyes.
+* {季語[きご]}-が 一[ひと]つ ある-だけ-で、 季節[きせつ]-が 目[め]-に 浮[う]かぶ。 | كلمة فصل واحدة تكفي ليلوح ذلك الفصل أمام أعيننا. | A single season word is enough to bring the season before our eyes.
 * 母[はは]-は 寝[ね]る 前[まえ]-に 詩[し]-を {朗読[ろうどく]して} くれた。 | كانت أمي تقرأ لي الشعر بصوتها قبل النوم. | My mother used to read me poems aloud before bed.
 * 彼[かれ]-の 文章[ぶんしょう]-は {比喩[ひゆ]}-が 多[おお]く、 絵[え]-の よう-だ。 | نصوصه كثيرة الصور كأنها لوحة. | His writing is full of imagery, like a painting.
 * 映画[えいが]-が 終[お]わって-も、 {余韻[よいん]}-で 席[せき]-を 立[た]てなかった。 | انتهى الفيلم ولم أستطع النهوض من أثره. | Even when the film was over I couldn't get up, it lingered so.
@@ -155,7 +155,7 @@ rule | نقول عن نظم الاثنين 詠む، وتُحسب التانكا 
 intro | قصة قصيرة أصلية: في درس الهايكو يُطلب من خالد أن يكتب عن بلده بكلمة فصل. لكن معجم الفصول لا يعرف خريف عمّان. | A short original story: in haiku class Khaled must write about home with a season word. But the season dictionary doesn't know Amman's autumn.
 sum | قرأنا كيف دخل مطر عمّان الأول معجم الفصول، وتعلمنا الأحرف: 詩، 句، 韻، 季. | We read how Amman's first rain entered the season dictionary, and learned the kanji 詩, 句, 韻 and 季.
 # アンマン-の 季語[きご] | كلمة الفصل في عمّان | A season word for Amman
-rule | 初 قبل الاسم = الأول في السنة: 初雪[はつゆき] = أول ثلج. و初雨 كلمة صنعها خالد. | 初 before a noun = first of the year: 初雪[はつゆき] = first snow. 初雨 is Khaled's own coinage.
+rule | 初 قبل الاسم = الأول في السنة: 初雪[はつゆき] = أول ثلج. و初雨 بناها خالد على القياس نفسه. | 初 before a noun = first of the year: 初雪[はつゆき] = first snow. Khaled builds 初雨 the same way.
 rule | عدّ مقاطع قصيدته: はつあめや (5)، つちのにおいと (7)، ははのこえ (5). | Count his beats: はつあめや (5), つちのにおいと (7), ははのこえ (5).
 - 紅葉[こうよう] | احمرار الأوراق في الخريف | autumn leaves
 - 土[つち]-の 匂[にお]い | رائحة التراب | the smell of earth

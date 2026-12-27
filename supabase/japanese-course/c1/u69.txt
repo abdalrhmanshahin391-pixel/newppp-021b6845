@@ -161,7 +161,7 @@ rule | 〜たまま = بقي على حاله: 寝たままだった = بقي ن�
 - 洗濯物[せんたくもの]-を 取[と]り込[こ]む | يُدخل الغسيل إلى البيت | to bring in the washing
 - ひざ-が 痛[いた]む | تؤلمه ركبته | one's knee aches
 - 予報[よほう]-が 当[あ]たる | تصدق التوقعات | the forecast comes true
-> 祖母[そぼ]-の 村[むら]-で-は、 犬[いぬ]-の ハナ-が 軒下[のきした]-に 座[すわ]る-と 雨[あめ]-が 降[ふ]る-と 言[い]われている。 | في قرية جدتي يقال إن المطر يهطل إذا جلس الكلب هانا تحت حافة السقف. | In Grandmother's village, they say, it rains when the dog Hana is by the wall.
+> 祖母[そぼ]-の 村[むら]-で-は、 犬[いぬ]-の ハナ-が 軒下[のきした]-に 座[すわ]る-と 雨[あめ]-が 降[ふ]る-と 言[い]われている。 | في قرية جدتي يقال إن المطر يهطل إذا جلس الكلب هانا تحت حافة السقف. | In Grandmother's village, they say, Hana the dog under the eaves means rain.
 > サラ-は 百日間[ひゃくにちかん]、 ハナ-の 行動[こうどう]-と 天気[てんき]-を 記録[きろく]した。 確[たし]かに よく 当[あ]たっていた。 | سجّلت سارة سلوك هانا والطقس مئة يوم. وكان يصيب كثيرًا حقًا. | For 100 days Sara noted Hana's behaviour and the weather. It was often right.
 > だが、 ハナ-が 軒下[のきした]-へ 行[い]く-の-は、 いつも 祖母[そぼ]-が 洗濯物[せんたくもの]-を 取[と]り込[こ]んだ 後[あと]-だった。 | لكن هانا كان يذهب إلى هناك دائمًا بعد أن تُدخل الجدة الغسيل. | But Hana always went there after Grandmother had brought in the washing.
 > 祖母[そぼ]-は なぜ 雨[あめ]-が わかる-の-か。 「ひざ-が 痛[いた]む-から-よ」-と 祖母[そぼ]-は 笑[わら]った。 | وكيف تعرف الجدة بالمطر؟ ضحكت وقالت: «لأن ركبتي تؤلمني». | And how did Grandmother know? “Because my knee aches,” she laughed.

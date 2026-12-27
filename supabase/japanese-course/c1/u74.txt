@@ -7,7 +7,7 @@
 検察官[けんさつかん] | المدّعي العام، وكيل النيابة | public prosecutor | 検察官[けんさつかん]-は 証人[しょうにん]-に 三[みっ]つ 質問[しつもん]した。 | سأل المدّعي العام الشاهد ثلاثة أسئلة. | The prosecutor asked the witness three questions. | 💼
 傍聴[ぼうちょう]する | يحضر جلسة مستمعًا | to attend (a trial) as a listener | 裁判[さいばん]-は だれ-でも 傍聴[ぼうちょう]する こと-が できる。 | يستطيع أي شخص حضور المحاكمة مستمعًا. | Anyone can sit in on a trial. | 👂
 判決[はんけつ] | حكم المحكمة | verdict, ruling | 判決[はんけつ]-は 来週[らいしゅう]-の 水曜日[すいようび]-に 出[で]る。 | يصدر الحكم يوم الأربعاء القادم. | The verdict will be given next Wednesday. | 📜
-無罪[むざい] | براءة | not guilty | 弁護士[べんごし]-は 無罪[むざい]-を 信[しん]じて いる。 | المحامية مؤمنة بالبراءة. | The lawyer believes in a not-guilty outcome. | 🕊️
+無罪[むざい] | براءة | not guilty | 弁護士[べんごし]-は 無罪[むざい]-を 信[しん]じて いる。 | المحامية مؤمنة ببراءة موكّلها. | The lawyer believes that the client is not guilty. | 🕊️
 控訴[こうそ]する | يستأنف الحكم | to appeal (a ruling) | 判決[はんけつ]-に 不満[ふまん]-が あれば、 控訴[こうそ]する こと-も できる。 | إذا لم يرضك الحكم فيمكنك أن تستأنف. | If you are not satisfied with the ruling, you can appeal. | 📤
 容疑[ようぎ] | شبهة، تهمة | suspicion, charge | 男[おとこ]-は 盗[ぬす]み-の 容疑[ようぎ]-を 否定[ひてい]して いる。 | ينفي الرجل شبهة السرقة. | The man denies the suspicion of theft. | 🕵️
 動機[どうき] | دافع | motive | 警察[けいさつ]-は 事件[じけん]-の 動機[どうき]-を 調[しら]べて いる。 | تبحث الشرطة عن دافع الجريمة. | The police are looking into the motive behind the case. | ❓
@@ -100,7 +100,7 @@ rule | ご〜願います = الرجاء…: ご遠慮[えんりょ]願[ねが]�
 ? 「本人[ほんにん]-に 限[かぎ]り 利用[りよう]できる」-は、 「___」-と いう 意味[いみ]-だ。 | 本人[ほんにん]-だけ 使[つか]える / 本人[ほんにん]-は 使[つか]えない / だれ-でも 使[つか]える | に限り = だけ. | に限り = だけ, only.
 # 及[およ]び・又[また]は・速[すみ]やかに | كلمات الدوائر | Office words
 rule | 及び = と (و)، و又は = か (أو): 氏名[しめい]及[およ]び住所، 電話[でんわ]又[また]はメール. | 及び = と (and), 又は = か (or): 氏名[しめい]及[およ]び住所, 電話[でんわ]又[また]はメール.
-rule | 当該 = «المذكور، المعنيّ» أي その、 و速やかに = すぐ. | 当該 = “the … in question”, that is その; 速やかに = すぐ.
+rule | 当該 = «المذكور، المعنيّ» أي その، و速やかに = すぐ. | 当該 = “the … in question”, that is その; 速やかに = すぐ.
 rule | 〜ものとする في آخر المادة = قاعدة ملزمة: 会費は返さないものとする. | 〜ものとする at the end of a clause states a binding rule: 会費は返さないものとする.
 - 氏名[しめい] 及[およ]び 住所[じゅうしょ] | الاسم الكامل والعنوان | full name and address
 - 電話[でんわ] 又[また]は メール | بالهاتف أو بالبريد | by phone or by email
@@ -180,7 +180,7 @@ rule | 眠ったまま = وهو نائم. و止められた صيغة المجه�
 # 今日[きょう]-の 漢字[かんじ] | كانجي اليوم | Today's kanji
 rule | هذه رموز المحكمة، لكنها تبني كلمات يومية أيضًا: 判断، 評判، 訴える. | These belong to the courtroom, but they build everyday words too: 判断, 評判, 訴える.
 rule | 罪 تُقرأ つみ وحدها، وざい في المركّبات: 無罪، 有罪، 謝罪. | 罪 is つみ on its own and ざい in compounds: 無罪, 有罪, 謝罪.
-= 判[はん] | يحكم، يميّز: ハン | to judge, to tell apart: ハン
+= 判[はん] | يحكم، يميّز: ハン، バン | to judge, to tell apart: ハン, バン
 = 罪[つみ] | ذنب: つみ، ザイ | crime, guilt: つみ, ザイ
 = 裁[さい] | يقضي، يفصل: さば(く)، サイ | to judge, to cut cloth: さば(く), サイ
 = 訴[そ] | يشكو، يقاضي: うった(える)، ソ | to appeal, to sue: うった(える), ソ

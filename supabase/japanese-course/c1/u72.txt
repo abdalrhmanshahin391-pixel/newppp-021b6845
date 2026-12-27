@@ -70,7 +70,7 @@ rule | شعور يصعد من الداخل = 込み上げる: 涙が込み上げ
 安堵[あんど] | ارتياح بعد قلق | relief | 無事[ぶじ]-の 知[し]らせ-に 家族[かぞく]-は 安堵[あんど]-の 表情[ひょうじょう]-を 見[み]せた。 | ظهر الارتياح على وجوه الأسرة لخبر السلامة. | At the news that all was well, the family looked relieved. | 😌
 焦[あせ]り | توتر من ضيق الوقت أو التأخر | impatience, feeling rushed | 締[し]め切[き]り-が 近[ちか]づき、 焦[あせ]り-を 感[かん]じている。 | اقترب الموعد النهائي وأشعر بالتوتر. | The deadline is close, and I'm feeling the pressure. | ⏰
 高揚感[こうようかん] | نشوة الحماس | elation, exhilaration | 祭[まつ]り-の 太鼓[たいこ]-が 高揚感[こうようかん]-を 生[う]む。 | تبعث طبول المهرجان نشوة الحماس. | The festival drums create a sense of exhilaration. | 🥁
-* 焼[や]いた パン-の 匂[にお]い-に {郷愁[きょうしゅう]}-を 感[かん]じた。 | شعرت بالحنين إلى بلدي من رائحة الخبز المخبوز. | The smell of baked bread made me homesick.
+* 焼[や]きたて-の パン-の 匂[にお]い-に {郷愁[きょうしゅう]}-を 感[かん]じた。 | شعرت بالحنين إلى بلدي من رائحة الخبز الخارج لتوّه من الفرن. | The smell of freshly baked bread made me homesick.
 * 合格[ごうかく]-の 知[し]らせ-に、 母[はは]-は {安堵[あんど]}-の ため息[いき]-を ついた。 | تنهّدت أمي بارتياح لخبر النجاح. | At the news that I had passed, my mother sighed with relief.
 * 言葉[ことば]-が 通[つう]じない {もどかしさ}-を、 彼[かれ]-は 絵[え]-で 補[おぎな]った。 | عوّض بالرسم ضيقه من عجز الكلام. | He made up with drawings for the frustration of not being understood.
 * 失敗[しっぱい]-は {焦[あせ]り}-から 生[う]まれる こと-が 多[おお]い。 | كثيرًا ما يولد الخطأ من التسرّع والتوتر. | Mistakes are often born of feeling rushed.
@@ -81,7 +81,7 @@ rule | شعور يصعد من الداخل = 込み上げる: 涙が込み上げ
 intro | أحيانًا يغلبنا الشعور. ثلاث صيغ تقول ذلك: واحدة لما يخطر في البال، وواحدة للرغبة والألم، وواحدة رسمية للكتابة. | Sometimes a feeling gets the better of us. Three forms say so: one for what comes over the mind, one for desire and discomfort, and a formal one for writing.
 sum | 心配でならない = لا يفارقني القلق. 暑くてたまらない = حرّ لا يُطاق. 驚きを禁じ得ない = لا يسعني إلا أن أدهش. | 心配でならない = I can't stop worrying. 暑くてたまらない = unbearably hot. 驚きを禁じ得ない = I can't help being amazed.
 # 〜て ならない・〜て たまらない | لا أطيق، لا أتمالك | I can't help, can't stand
-rule | صيغة て + たまらない للرغبة والأحاسيس الجسدية: 会いたくてたまらない، 暑くてたまらない. | て form + たまらない for desire and physical sensation: 会いたくてたまらない, 暑くてたまらない.
+rule | صيغة て + たまらない للرغبة والإحساس الجسدي والشعور القوي: 会いたくてたまらない، 暑くてたまらない. | て form + たまらない for desire, physical sensation and strong emotion: 会いたくてたまらない, 暑くてたまらない.
 rule | صيغة て + ならない لشعور يأتي من نفسه، ومع 思える و 気がする: 〜気がしてならない. | て form + ならない for feelings that come by themselves, and with 思える and 気がする: 〜気がしてならない.
 rule | للمتكلم. أما عن غيره فنضيف ようだ أو らしい: 会いたくてたまらないようだ. | For the speaker. About others we add ようだ or らしい: 会いたくてたまらないようだ.
 - 会[あ]いたくて たまらない | أشتاق إليه ولا أطيق الصبر | I'm dying to see them

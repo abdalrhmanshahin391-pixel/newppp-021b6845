@@ -403,9 +403,9 @@ const japaneseCss = (base: string) =>
 .head h1,.pill{text-transform:none}
 .ex{font-style:normal}
 ruby{ruby-align:center;ruby-position:over}
-rt{display:none;font-size:.52em;font-weight:500;line-height:1.2;color:var(--muted)}
+rt{font-size:.52em;font-weight:500;line-height:1.2;color:var(--muted)}
 rt::after{content:attr(data-rt)}
-html[data-sounds] rt{display:ruby-text}
+html:not([data-sounds]) rt{display:none}
 html[data-sounds] :is(td,.ex,.rule,.intro,.callout,h1,h2,h3):has(ruby){line-height:1.95}
 ${SOUND_CSS}`;
 

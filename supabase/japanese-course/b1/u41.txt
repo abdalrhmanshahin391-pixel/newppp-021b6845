@@ -138,7 +138,7 @@ rule | 見る ← 拝見する، و 食べる، もらう ← いただく، و 
 ? ちょっと ___たい こと-が ある-の-です-が、 今[いま] よろしい-です-か。 | 伺[うかが]い / おっしゃり / なさり | أريد أن أسأل بأدب: 伺いたいことがあります. | A polite “I'd like to ask”: 伺いたいことがあります.
 # お持[も]ちします | أفعل ذلك من أجلك | Let me do it for you
 rule | نأخذ الفعل قبل ます: 持ちます ← お持ちします = أحملها عنك. | Take the verb before ます: 持ちます → お持ちします = let me carry it for you.
-rule | مع أفعال する الصينية الأصل نضع ご: 案内する ← ご案内します. | Verbs with する of Chinese origin take ご: 案内する → ご案内します.
+rule | مع أفعال する الصينية الأصل نضع ご: 案内する ← ご案内します. ويُستثنى お電話します. | Verbs with する of Chinese origin take ご: 案内する → ご案内します. One exception: お電話します.
 rule | لا نخلط: お待ちになります = الزبون ينتظر، و お待ちします = أنا أنتظره. | Don't mix them up: お待ちになります = the customer waits, お待ちします = I wait for the customer.
 - お荷物[にもつ]-を お持[も]ちします。 | سأحمل أمتعتكم. | I'll carry your luggage.
 - 会議室[かいぎしつ]-へ ご案内[あんない]します。 | سأرشدكم إلى غرفة الاجتماعات. | I'll show you to the meeting room.

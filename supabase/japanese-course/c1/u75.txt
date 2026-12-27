@@ -81,7 +81,7 @@ rule | 〜というわけ في الختام = «وهكذا كان». | 〜とい
 intro | قرود تسقط من الشجر، وقطط لا تفهم الذهب: الأمثال اليابانية صور صغيرة مضحكة. نتعلّم معناها ومتى نقولها. | Monkeys that fall from trees, cats that don't understand gold: Japanese proverbs are funny little pictures. We learn what they mean and when to say them.
 sum | المثل جملة كاملة فيها حكمة، والعبارة الثابتة تعمل كلمةً داخل جملتنا. ولا نغيّر كلماتهما. | A proverb is a whole saying with a lesson; a set phrase works inside our own sentence. Neither lets you change its words.
 # 猿[さる]-も 木[き]-から 落[お]ちる | حتى القرد يسقط من الشجرة | Even monkeys fall from trees
-rule | نستشهد بالمثل كما هو، ثم نضيف と言うとおりだ أو だね. | Quote the proverb as it is, then add と言うとおりだ or だね.
+rule | نستشهد بالمثل كما هو، ثم نضيف と言うから أو だね. | Quote the proverb as it is, then add と言うから or だね.
 rule | 猿も木から落ちる = لكل جواد كبوة. 花より団子 = نفضّل الأكل على الجمال. | 猿も木から落ちる: even experts slip up. 花より団子: food before beauty.
 rule | 猫に小判 = شيء ثمين لمن لا يعرف قيمته، و小判 قطعة ذهب قديمة. | 猫に小判: a treasure wasted on someone who can't value it; 小判 is an old gold coin.
 - 猫[ねこ]-に 小判[こばん] | ثمين عند من لا يقدّره | pearls before those who can't value them
