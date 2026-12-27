@@ -38,9 +38,8 @@ const add = (page: keyof typeof PAGES, selection: string, language: string, side
 };
 const PHONE = "El teléfono estuvo callado tanto tiempo";
 const long = es.slice(es.indexOf("Contó la historia"), es.indexOf("Ella insistió.") + 14);
-add("es", PHONE, "en", ["before", "after"]);
+
 add("es", PHONE, "ar", ["after"]);
-add("de", "Der Zug kommt heute zehn Minuten später an", "en", ["after"]);
 add("fr", "Elle n'a jamais dit pourquoi elle était partie.", "ar", ["after"]);
 add("es", "estuvo", "en", ["before", "after"]);
 add("es", long, "en", ["before", "after"]);
