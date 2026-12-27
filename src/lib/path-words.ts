@@ -1,6 +1,13 @@
 // A «كلمات» (words) stop on the lesson path: the words and whole sentences an admin keeps in it,
 // cleaning what an admin typed or the AI drafted, and the learner page's rounds (meet them →
 // understand them → practise them). Pure: no React, no database.
+import {
+  foldJapanese,
+  japanesePhrases,
+  japaneseText,
+  plainJapanese,
+  sameJapaneseSentence,
+} from "./japanese.ts";
 
 export const WORDS_AUDIO_BUCKET = "rita-word-audio";
 export const MAX_STOP_WORDS = 20;
@@ -263,13 +270,13 @@ export function cleanStopSentences(list: unknown): StopSentence[] {
  * marks written over a vowel (ի՞նչ) with its two ways of writing և ignored.
  */
 export function wordKey(value: string): string {
-  return value
+  return foldJapanese(value)
     .normalize("NFC")
     .toLowerCase()
     .replace(/ß/g, "ss")
     .replace(ARMENIAN_MARKS, "")
     .replace(/ե[ւվ]/g, "և")
-    .replace(/^[\s"'“”„«»().,!?;:¿¡։՝-]+|[\s"'“”„«»().,!?;:¿¡։՝-]+$/g, "")
+    .replace(/^[\s"'“”„«»().,!?;:¿¡։՝。、？！「」-]+|[\s"'“”„«»().,!?;:¿¡։՝。、？！「」-]+$/g, "")
     .replace(/\s+/g, " ");
 }
 
@@ -444,8 +451,8 @@ export function wordOptions(
 
 /** The letters of a word in a mixed order that is never the word itself. Null: not a fit. */
 export function letterTiles(word: string, random: () => number = Math.random): string[] | null {
-  // Armenian's ու is one letter of its alphabet, so it is one tile.
-  const letters: string[] = word.toLowerCase().match(/ու|./gsu) ?? [];
+  // Armenian's ու is one letter of its alphabet, so it is one tile; a small Japanese ゃ goes with its sign.
+  const letters: string[] = word.toLowerCase().match(/ու|.[ぁぃぅぇぉゃゅょァィゥェォャュョ]?/gsu) ?? [];
   if (letters.length < 3 || letters.length > 12 || /[\s\d]/.test(word)) return null;
   if (new Set(letters).size < 2) return null;
   for (let attempt = 0; attempt < 12; attempt++) {
@@ -463,9 +470,12 @@ export function gapIn(
   if (!sentence || !word) return null;
   const escape = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   // An Armenian word is still itself when the sentence puts a mark over one of its vowels.
+  // A Japanese word may hold borders of its own words that nobody sees: «電話をかけます».
   const escaped = ARMENIAN_LETTER.test(word)
     ? [...word].map((letter) => `${escape(letter)}[${MARKS}]?`).join("")
-    : escape(word);
+    : japaneseText(word)
+      ? [...plainJapanese(word).replace(/\s+/g, "")].map(escape).join("[\\s\\u200b]*")
+      : escape(word);
   const inside = `\\p{L}\\p{N}${MARKS}`;
   const match = new RegExp(`(^|[^${inside}])(${escaped})(?=$|[^${inside}])`, "iu").exec(sentence);
   if (!match) return null;
@@ -511,6 +521,7 @@ export function sentenceOptions(
 
 /** A sentence's words; a sign that stands apart in French ("Ça va ?") stays with its word. */
 export function sentenceWords(sentence: string): string[] {
+  if (japaneseText(sentence)) return japanesePhrases(sentence);
   return sentence
     .trim()
     .replace(/\s+/g, " ")
@@ -537,6 +548,8 @@ export function sentenceTiles(
 
 /** A built sentence against the sentence (spacing aside; order, case and punctuation count). */
 export function sameSentence(built: string[], sentence: string): boolean {
+  // A simple Japanese sentence keeps its verb at the end and lets the phrases before it change places.
+  if (japaneseText(sentence)) return sameJapaneseSentence(built, sentence);
   return built.join(" ") === sentenceWords(sentence).join(" ");
 }
 

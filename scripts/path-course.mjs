@@ -1,7 +1,8 @@
 // Builds one language's course from the readable source in supabase/<name>-course/<level>/uNN.txt: its
 // lessons, words stops, exercise stops, study pages and migrations. The French, Spanish and Armenian
 // courses (build-<name>-course-sql.mjs) each hand over what is theirs: codes, articles, spacing and the
-// few words the pages show in the language.
+// few words the pages show in the language. Japanese (build-japanese-course-sql.mjs) also hands over
+// how its cells are read: its source carries readings and word borders that the pages get another way.
 //
 // One source line is one thing, its parts split by " | ":
 //   @unit 1 | <arabic> | <english>
@@ -29,7 +30,10 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 /**
  * `spaced` puts the language's own no-break spaces in; `articles` finds a noun's article in the
  * first group; `dialogue` finds lines that name a speaker or quote (no word order is asked of them);
- * `arabic` prepares every Arabic text of the source.
+ * `arabicMarks` gives every Arabic text its direction marks. `read` turns a cell of the source into what is
+ * kept: { text, title, word, prose }, each called with the cell and the unit's number. `tiles` are the
+ * pieces of a sentence to put in order, `orders` its other right orders (null: ask no order of it), and
+ * `holds` whether a rule speaks of a word.
  */
 export function makeCourse({
   lang,
@@ -42,6 +46,10 @@ export function makeCourse({
   says,
   spaced = (value) => value,
   arabicMarks = false,
+  read = {},
+  tiles = (sentence) => sentence.split(" ").filter(Boolean),
+  orders = () => [],
+  holds,
 }) {
   const SOURCE = join(root, "supabase", `${name}-course`);
 
@@ -85,6 +93,11 @@ export function makeCourse({
     let unit = null;
     let block = null;
     let part = null;
+    const reader = (kind) => (value) => read[kind]?.(value, unit.no) ?? value;
+    const text = (value) => spaced(reader("text")(value));
+    const title = (value) => spaced(reader("title")(value));
+    const word = reader("word");
+    const prose = reader("prose");
     for (const raw of source.split("\n")) {
       const line = raw.trim();
       if (!line || line.startsWith("//")) continue;
@@ -98,19 +111,32 @@ export function makeCourse({
         unit = { no: Number(no), ar, en, blocks: [] };
       } else if (line.startsWith("@words ")) {
         const [code, ar, en] = need(cells(line.slice(7)), 3);
-        block = { type: "words", code, ar, en, words: [], sentences: [] };
+        block = { type: "words", code, ar: prose(ar), en: prose(en), words: [], sentences: [] };
         unit.blocks.push(block);
       } else if (line.startsWith("@lesson ")) {
         const [code, fr, ar, en] = need(cells(line.slice(8)), 4);
-        block = { type: "lesson", code, fr: spaced(fr), ar, en, parts: [], words: false };
+        block = {
+          type: "lesson",
+          code,
+          fr: title(fr),
+          ar: prose(ar),
+          en: prose(en),
+          parts: [],
+          words: false,
+        };
         part = null;
         unit.blocks.push(block);
       } else if (block?.type === "words") {
         if (line.startsWith("* ")) {
-          const [text, ar, en] = need(cells(line.slice(2)), 3);
-          const focus = /\{([^}]+)\}/.exec(text)?.[1];
+          const [sentence, ar, en] = need(cells(line.slice(2)), 3);
+          const focus = /\{([^}]+)\}/.exec(sentence)?.[1];
           if (!focus) fail(line, "needs a {gap word}");
-          block.sentences.push({ text: text.replace(/[{}]/g, ""), focus, ar, en });
+          block.sentences.push({
+            text: reader("text")(sentence.replace(/[{}]/g, "")),
+            focus: word(focus),
+            ar,
+            en,
+          });
         } else {
           const list = cells(line);
           if (list.length === 6) list.push("");
@@ -120,10 +146,10 @@ export function makeCourse({
           const typed = articles.exec(shown);
           block.words.push({
             article: typed ? typed[1].trim() : null,
-            word: typed ? typed[2] : shown,
+            word: word(typed ? typed[2] : shown),
             ar,
             en,
-            example,
+            example: reader("text")(example),
             exampleAr,
             exampleEn,
             emoji,
@@ -131,27 +157,35 @@ export function makeCourse({
         }
       } else if (block?.type === "lesson") {
         if (line === "words") block.words = true;
-        else if (line.startsWith("intro | ")) block.intro = need(cells(line.slice(8)), 2);
-        else if (line.startsWith("sum | ")) block.sum = need(cells(line.slice(6)), 2);
+        else if (line.startsWith("intro | ")) block.intro = need(cells(line.slice(8)), 2).map(prose);
+        else if (line.startsWith("sum | ")) block.sum = need(cells(line.slice(6)), 2).map(prose);
         else if (line.startsWith("# ")) {
           const [fr, ar, en] = need(cells(line.slice(2)), 3);
-          part = { fr: spaced(fr), ar, en, rules: [], rows: [], examples: [], questions: [] };
+          part = {
+            fr: title(fr),
+            ar: prose(ar),
+            en: prose(en),
+            rules: [],
+            rows: [],
+            examples: [],
+            questions: [],
+          };
           block.parts.push(part);
-        } else if (line.startsWith("rule | ")) part.rules.push(need(cells(line.slice(7)), 2));
+        } else if (line.startsWith("rule | ")) part.rules.push(need(cells(line.slice(7)), 2).map(prose));
         else if (/^[-=] /.test(line)) {
           const [fr, ar, en] = need(cells(line.slice(2)), 3);
-          part.rows.push({ fr: spaced(fr), ar, en, ask: line[0] === "-" });
+          part.rows.push({ fr: text(fr), ar: prose(ar), en: prose(en), ask: line[0] === "-" });
         } else if (line.startsWith("> ")) {
           const [fr, ar, en] = need(cells(line.slice(2)), 3);
-          part.examples.push({ fr: spaced(fr), ar, en });
+          part.examples.push({ fr: text(fr), ar, en });
         } else if (line.startsWith("? ")) {
           const [prompt, choices, ar, en] = need(cells(line.slice(2)), 4);
-          const options = choices.split(" / ").map((option) => spaced(option.trim()));
+          const options = choices.split(" / ").map((option) => text(option.trim()));
           if (prompt.split("___").length !== 2) fail(line, "needs one ___");
           if (options.length < 2 || options.length > 4) fail(line, "needs 2 to 4 options");
           if (new Set(options.map(same)).size !== options.length)
             fail(line, "two options are the same");
-          part.questions.push({ prompt: spaced(prompt), options, ar, en });
+          part.questions.push({ prompt: text(prompt), options, ar: prose(ar), en: prose(en) });
         } else fail(line, "is not understood");
       } else fail(line, "is outside a stop or a lesson");
     }
@@ -214,9 +248,11 @@ export function makeCourse({
   }
 
   function order(example, tag) {
-    const tiles = example.fr.split(" ").filter(Boolean);
-    if (tiles.length < 3 || tiles.length > 9 || dialogue.test(example.fr)) return null;
-    if (tiles.some((tile) => tile.length > 40)) return null;
+    const answer = tiles(example.fr);
+    if (answer.length < 3 || answer.length > 9 || dialogue.test(example.fr)) return null;
+    if (answer.some((tile) => tile.length > 40)) return null;
+    const accepted = orders(answer);
+    if (!accepted) return null;
     return {
       template: "word_order",
       skill_tag: tag,
@@ -224,8 +260,8 @@ export function makeCourse({
       prompt_en: example.en,
       instruction_ar: "رتّب الكلمات لتكوين الجملة",
       instruction_en: "Put the words in order",
-      answer: tiles,
-      accepted: [],
+      answer,
+      accepted,
       explain_ar: `الجملة: ${example.fr}`,
       explain_en: `The sentence: ${example.fr}`,
     };
@@ -281,8 +317,11 @@ export function makeCourse({
   }
 
   const ARABIC_LETTER = /[\u0600-\u06ff]/;
-  // A letter of a language written from left to right: Latin, or Armenian with its marks.
-  const LTR = "A-Za-zÀ-ÿœŒ\\u0531-\\u0587";
+  // A letter of a language written from left to right: Latin, Armenian with its marks, or Japanese.
+  const LTR = "A-Za-zÀ-ÿœŒ\\u0531-\\u0587\\u3005-\\u3007\\u3041-\\u30ff\\u4e00-\\u9fff";
+  // Japanese with the signs written around it, which would change sides inside an Arabic line.
+  const JAPANESE_RUN =
+    /[「『（〜…]*[0-9]*[\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff][[\]0-9\u3001-\u3011\u301c\u3041-\u30ff\u4e00-\u9fff…！（）？：]*/g;
   const ANY_LETTER = new RegExp(`[\\u0600-\\u06ff${LTR}]`);
   const HYPHEN_BEFORE = new RegExp(`(^|[^${LTR}0-9_])-(?=[${LTR}])`, "g");
   const HYPHEN_AFTER = new RegExp(`([${LTR}])-(?![${LTR}0-9_])`, "g");
@@ -303,22 +342,25 @@ export function makeCourse({
       })
       .replace(HYPHEN_BEFORE, "$1\u200e-")
       .replace(HYPHEN_AFTER, "$1-\u200e")
-      .replace(CLOSING_MARK, "$&\u200e");
+      .replace(CLOSING_MARK, "$&\u200e")
+      .replace(JAPANESE_RUN, "\u200e$&\u200e");
   }
 
   /**
    * Arabic on the study page, whose blocks read left to right: the line keeps its own direction. Chromium
-   * leaves a first letter that comes from another font (Armenian) outside the line, unless a mark is before it.
+   * leaves a first letter that comes from another font (Armenian, Japanese) outside the line, unless a mark is before it.
    */
   const rightToLeft = (ar) =>
     ARABIC_LETTER.test(ar)
-      ? `\u2067${/^[\u0531-\u0587]/.test(ar) ? "\u200f" : ""}${plainArabic(ar)}\u2069`
+      ? `\u2067${/^\u200e?[\u0531-\u0587\u3005-\u30ff\u4e00-\u9fff]/.test(ar) ? "\u200f" : ""}${plainArabic(ar)}\u2069`
       : ar;
 
   /** The example that shows a rule: the one sharing most of the rule's words, each used once. */
   function exampleFor(rule, examples, used) {
-    const wordsOf = (value) => new Set(value.toLowerCase().match(/[a-zà-ÿœ\u0561-\u0587]+/g) ?? []);
-    const said = wordsOf(rule);
+    const wordsOf = (value) =>
+      new Set(value.toLowerCase().match(/[a-zà-ÿœ\u0561-\u0587\u3005-\u30ff\u4e00-\u9fff]+/g) ?? []);
+    const words = wordsOf(rule);
+    const said = { has: (word) => (holds ? holds(rule, word) : words.has(word)) };
     let best = null;
     for (const [i, example] of examples.entries()) {
       const shared = [...wordsOf(example.fr)].filter((word) => said.has(word)).length;
