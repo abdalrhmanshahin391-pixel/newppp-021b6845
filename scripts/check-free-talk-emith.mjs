@@ -123,14 +123,6 @@ function Call(){
     onClearBoard={()=>handle.current?.clearSelection()} holdRef={hold} live
     onAsk={(t)=>{(window.qaAsked||=[]).push(t)}}/></main>;
 }
-// Selects whole pieces of the board, from one to another, as a finger dragged over them does.
-window.qaBoard=(from,to)=>{
-  const doc=document.querySelector('iframe').contentDocument;
-  const a=doc.querySelector('[data-seg="'+from+'"]'),b=doc.querySelector('[data-seg="'+to+'"]');
-  const range=doc.createRange();range.setStart(a,0);range.setEnd(b,b.childNodes.length);
-  const sel=doc.getSelection();sel.removeAllRanges();sel.addRange(range);
-  doc.dispatchEvent(new Event('selectionchange'));
-};
 window.qaSelect=(wanted)=>{
   const el=[...document.querySelectorAll('[data-chat-line]')].find(e=>e.textContent.includes(wanted));
   const node=el.firstChild,from=node.textContent.indexOf(wanted);
@@ -348,13 +340,26 @@ try {
       const label = await page.locator(`[data-service="${slice}"] .st-wedge-in`).boundingBox();
       await page.mouse.click(label.x + label.width / 2, label.y + label.height / 2);
     };
+    // Drags over the board from one cell to another, as a learner does. (Safari runs nothing inside
+    // the board's frame, so a selection can only be made on the page's layer over it.)
+    const drag = async (from, to) => {
+      const cell = (seg) =>
+        page.frameLocator("iframe").locator(`[data-seg="${seg}"]`).boundingBox();
+      const a = await cell(from);
+      const b = await cell(to);
+      await page.mouse.move(a.x + a.width / 2 - (from === to ? 22 : 0), a.y + a.height / 2);
+      await page.mouse.down();
+      await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2, { steps: 6 });
+      await page.mouse.move(b.x + b.width / 2 + 14, b.y + b.height / 2, { steps: 3 });
+      await page.mouse.up();
+    };
     const rows = () =>
       page
         .locator(".ft-explain tbody tr")
         .evaluateAll((trs) => trs.map((tr) => [...tr.children].map((td) => td.textContent)));
 
     // The first three rows of the word list: both columns, as a finger drags over them.
-    await page.evaluate(() => window.qaBoard("s1.r1.c1", "s1.r3.c2"));
+    await drag("s1.r1.c1", "s1.r3.c2");
     await press("gist");
     await page.locator(".ft-explain-wait").waitFor();
     await page.locator(".ft-explain table").waitFor();
@@ -386,7 +391,7 @@ try {
     // The same words again: the same answer, with nothing asked.
     await page.locator(".fw-x").click();
     await page.waitForTimeout(700);
-    await page.evaluate(() => window.qaBoard("s1.r1.c1", "s1.r3.c2"));
+    await drag("s1.r1.c1", "s1.r3.c2");
     await press("gist");
     await page.locator(".ft-explain table").waitFor();
     assert.equal(await page.evaluate(() => window.qaExplain.length), 1, "asked once");
@@ -397,8 +402,8 @@ try {
       await page.waitForTimeout(700);
       await page.evaluate(() => {
         window.qaFail = true;
-        window.qaBoard("s1.r4.c2", "s1.r4.c2");
       });
+      await drag("s1.r4.c2", "s1.r4.c2");
       await press("gist");
       await page.locator(".ft-explain [role=alert] button").click();
       await page.locator(".ft-explain table").waitFor();
@@ -420,7 +425,7 @@ try {
       // The practice takes the window back.
       await page.locator(".fw-x").click();
       await page.waitForTimeout(700);
-      await page.evaluate(() => window.qaBoard("s1.r1.c1", "s1.r3.c2"));
+      await drag("s1.r1.c1", "s1.r3.c2");
       await press("make_mcq");
       await page.locator(".st-practice-window").waitFor();
       assert.equal(await page.locator(".ft-explain").count(), 0);
