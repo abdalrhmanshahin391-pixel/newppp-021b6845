@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import {
   Check,
@@ -7,6 +7,7 @@ import {
   Loader2,
   MessageCircleQuestion,
   RotateCcw,
+  Volume2,
   X,
 } from "lucide-react";
 import type { PracticeAction } from "@/lib/study/study-actions";
@@ -25,6 +26,8 @@ import {
   type StudyCard,
   type StudyMcq,
 } from "@/lib/study/study-practice";
+import { restAudio } from "@/lib/voice/audio";
+import { hearCard } from "./card-voice";
 import { PracticeSave } from "./PracticeSave";
 import { quizDoneSound, rightAnswerSound, wrongAnswerSound } from "./tech-sound";
 import "./study-practice.css";
@@ -45,6 +48,9 @@ export type PracticeView = {
   styles?: CardStyle[];
   counts?: Partial<Record<CardStyle, number>>;
 };
+
+/** A live call: the page keeps its microphone from hearing a card. */
+export type CardCall = { onPlaying: (playing: boolean) => void };
 
 /** The practice in a dialog (the book reader). The lesson page shows the same body in its window. */
 export function StudyPracticePanel({
@@ -110,6 +116,8 @@ export function StudyPracticePanel({
  */
 export function StudyPracticeBody({
   view,
+  language,
+  call,
   onRetry,
   onSwitch,
   onStyle,
@@ -117,6 +125,9 @@ export function StudyPracticeBody({
   onExplain,
 }: {
   view: PracticeView;
+  /** The language the cards teach ("es"): each card can then be heard. */
+  language?: string | null;
+  call?: CardCall;
   onRetry: () => void;
   onSwitch: (action: PracticeAction) => void;
   /** Makes (or shows again) the cards of another style from the same selection. */
@@ -201,6 +212,8 @@ export function StudyPracticeBody({
           <Cards
             cards={view.cards}
             style={view.style}
+            language={language}
+            call={call}
             index={cardIndex}
             revealed={revealed}
             onReveal={() => setRevealed(!revealed)}
@@ -322,6 +335,8 @@ function CardsLoading({ style }: { style?: CardStyle }) {
 function Cards({
   cards,
   style,
+  language,
+  call,
   index,
   revealed,
   onReveal,
@@ -329,6 +344,8 @@ function Cards({
 }: {
   cards: StudyCard[];
   style?: CardStyle;
+  language?: string | null;
+  call?: CardCall;
   index: number;
   revealed: boolean;
   onReveal: () => void;
@@ -374,61 +391,64 @@ function Cards({
         </span>
       </div>
 
-      <button
-        type="button"
-        className="st-flip"
-        aria-pressed={revealed}
-        aria-label={
-          revealed
-            ? lt(
-                `المعنى: ${card.back}. اضغط لترجع للكلمة`,
-                `Meaning: ${card.back}. Tap to go back to the word`,
-              )
-            : lt(`${card.front}. اضغط لتشوف المعنى`, `${card.front}. Tap to see the meaning`)
-        }
-        onClick={() => {
-          if (drag.current?.moved) return;
-          onReveal();
-        }}
-        onPointerDown={(event) => {
-          drag.current = { x: event.clientX, y: event.clientY, moved: false };
-        }}
-        onPointerMove={(event) => {
-          const start = drag.current;
-          if (start && Math.abs(event.clientX - start.x) > 12) start.moved = true;
-        }}
-        onPointerUp={(event) => {
-          const start = drag.current;
-          if (!start) return;
-          const dx = event.clientX - start.x;
-          const dy = event.clientY - start.y;
-          if (start.moved && Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy)) {
-            go(dx < 0 ? index + 1 : index - 1);
+      <div className="st-card">
+        <button
+          type="button"
+          className="st-flip"
+          aria-pressed={revealed}
+          aria-label={
+            revealed
+              ? lt(
+                  `المعنى: ${card.back}. اضغط لترجع للكلمة`,
+                  `Meaning: ${card.back}. Tap to go back to the word`,
+                )
+              : lt(`${card.front}. اضغط لتشوف المعنى`, `${card.front}. Tap to see the meaning`)
           }
-          // Let the click that follows see whether this was a swipe, then forget it.
-          setTimeout(() => (drag.current = null), 0);
-        }}
-      >
-        <span className="st-flip-inner">
-          <span className="st-face st-face-front" aria-hidden={revealed}>
-            <small>{cardKind(card.front, style, currentLearnerLanguage())}</small>
-            <b dir="auto">{card.front}</b>
-            <em>
-              <RotateCcw size={14} aria-hidden="true" />
-              {lt("اضغط لتشوف المعنى", "Tap to see the meaning")}
-            </em>
+          onClick={() => {
+            if (drag.current?.moved) return;
+            onReveal();
+          }}
+          onPointerDown={(event) => {
+            drag.current = { x: event.clientX, y: event.clientY, moved: false };
+          }}
+          onPointerMove={(event) => {
+            const start = drag.current;
+            if (start && Math.abs(event.clientX - start.x) > 12) start.moved = true;
+          }}
+          onPointerUp={(event) => {
+            const start = drag.current;
+            if (!start) return;
+            const dx = event.clientX - start.x;
+            const dy = event.clientY - start.y;
+            if (start.moved && Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy)) {
+              go(dx < 0 ? index + 1 : index - 1);
+            }
+            // Let the click that follows see whether this was a swipe, then forget it.
+            setTimeout(() => (drag.current = null), 0);
+          }}
+        >
+          <span className="st-flip-inner">
+            <span className="st-face st-face-front" aria-hidden={revealed}>
+              <small>{cardKind(card.front, style, currentLearnerLanguage())}</small>
+              <b dir="auto">{card.front}</b>
+              <em>
+                <RotateCcw size={14} aria-hidden="true" />
+                {lt("اضغط لتشوف المعنى", "Tap to see the meaning")}
+              </em>
+            </span>
+            <span className="st-face st-face-back" aria-hidden={!revealed}>
+              <small>{lt("المعنى", "Meaning")}</small>
+              <b dir="auto">{card.back}</b>
+              {card.note && (
+                <q dir="auto" className="st-face-note">
+                  {card.note}
+                </q>
+              )}
+            </span>
           </span>
-          <span className="st-face st-face-back" aria-hidden={!revealed}>
-            <small>{lt("المعنى", "Meaning")}</small>
-            <b dir="auto">{card.back}</b>
-            {card.note && (
-              <q dir="auto" className="st-face-note">
-                {card.note}
-              </q>
-            )}
-          </span>
-        </span>
-      </button>
+        </button>
+        {language && <CardListen key={index} text={card.front} language={language} call={call} />}
+      </div>
 
       <nav className="st-deck-nav" aria-label={lt("التنقل بين البطاقات", "Move between cards")}>
         <button
@@ -464,6 +484,67 @@ function Cards({
         </button>
       </nav>
     </div>
+  );
+}
+
+/**
+ * «اسمع» on a card's corner: says the card's word (or sentence), only when pressed. Pressing again
+ * starts it over; the next card, or closing the window, stops it. Under the card: why nothing was
+ * heard, if so.
+ */
+function CardListen({ text, language, call }: { text: string; language: string; call?: CardCall }) {
+  const [state, setState] = useState<"quiet" | "playing" | "blocked" | "no-voice">("quiet");
+  // What is being said now, and how to give the sound back after it.
+  const now = useRef<{ stop: AbortController; done: () => void } | null>(null);
+  const end = useCallback(() => {
+    const last = now.current;
+    now.current = null;
+    last?.stop.abort();
+    last?.done();
+  }, []);
+  useEffect(() => end, [end]);
+  const hear = async () => {
+    end();
+    const mine = {
+      stop: new AbortController(),
+      done: call ? () => call.onPlaying(false) : restAudio,
+    };
+    now.current = mine;
+    setState("playing");
+    call?.onPlaying(true);
+    const heard = await hearCard(text, language, {
+      signal: mine.stop.signal,
+      inCall: Boolean(call),
+    }).catch(() => "blocked" as const);
+    if (now.current !== mine) return;
+    end();
+    setState(heard === "blocked" || heard === "no-voice" ? heard : "quiet");
+  };
+  return (
+    <>
+      <button
+        type="button"
+        className="st-listen"
+        data-playing={state === "playing" || undefined}
+        aria-label={lt(`اسمع: ${text}`, `Listen: ${text}`)}
+        onClick={() => void hear()}
+      >
+        <Volume2 size={18} aria-hidden="true" />
+        {lt("اسمع", "Listen")}
+      </button>
+      <p className="st-listen-note" role="status">
+        {state === "blocked" &&
+          lt(
+            "ما طلع الصوت. تأكد إن صوت الجهاز شغّال وجرّب مرة ثانية.",
+            "No sound came out. Check that your device's sound is on and try again.",
+          )}
+        {state === "no-voice" &&
+          lt(
+            "جهازك ما فيه صوت لهاي اللغة. بتقدر تضيفه من إعدادات الجهاز.",
+            "This device has no voice for this language. You can add one in its settings.",
+          )}
+      </p>
+    </>
   );
 }
 

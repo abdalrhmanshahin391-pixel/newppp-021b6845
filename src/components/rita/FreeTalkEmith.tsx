@@ -617,6 +617,8 @@ export function FreeTalkEmith({
             <StudyPracticeBody
               key={practiceView.id}
               view={practiceView}
+              language={getActiveLanguage()}
+              call={live ? { onPlaying: (playing) => phrasePlaying?.(playing) } : undefined}
               onRetry={() => void practice(practiceView.action, true)}
               onSwitch={(action) => void practice(action, true)}
               onStyle={(style) => void practice("make_cards", true, style)}

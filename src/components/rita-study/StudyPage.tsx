@@ -1064,6 +1064,7 @@ export function StudyPage({
                 <StudyPracticeBody
                   key={practiceView.id}
                   view={practiceView}
+                  language={lesson.language}
                   onRetry={() => {
                     if (lastPractice.current) void practice(lastPractice.current.action, true);
                   }}

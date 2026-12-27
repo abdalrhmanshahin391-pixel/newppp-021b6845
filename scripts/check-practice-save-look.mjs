@@ -28,9 +28,19 @@ import {LanguageSettings} from './src/components/settings/LanguageSettings';
 import {useLang} from './src/components/LanguageProvider';
 const params=new URLSearchParams(location.search);
 const lang=params.get('lang')==='ar'?'ar':'en';
+if(params.get('learn')) localStorage.setItem('rita_learner_language',JSON.stringify(lang));
 setLanguageScope({active:'de',legacy:'de'});
 const back=lang==='ar'?['الصبح','القهوة','الشغل','الغدا','المسا']:['morning','coffee','work','lunch','evening'];
 const fronts=['der Morgen','der Kaffee','die Arbeit','das Mittagessen','der Abend'];
+// ?learn=es: the cards of a book in another language, to hear.
+const HEAR={
+  es:['Callarse','el teléfono','estuvo callado','El teléfono estuvo callado tanto tiempo que Clara pensó que se había cortado.'],
+  fr:['la gare','le piano'],de:fronts,en:['the station','to ring']};
+const MEANS=['to go quiet','the telephone','was silent','The phone was silent for so long that Clara thought the line had been cut.',''];
+const learn=params.get('learn');
+const hear=learn&&{id:'hear',action:'make_cards',status:'ready',questions:[],message:'',
+  cards:HEAR[learn].map((front,i)=>({front,back:MEANS[i],note:i===1?'…El teléfono estuvo callado tanto…':''})),
+  source:{title:'Pilar',quote:HEAR[learn].at(-1)},style:'terms',styles:['terms','sentences'],counts:{terms:HEAR[learn].length}};
 const view={id:'look',action:'make_cards',status:'ready',questions:[],message:'',
   cards:fronts.map((front,i)=>({front,back:back[i],note:''})),source:{title:'Mein Tag',quote:'Am Morgen trinke ich Kaffee.'},style:'terms',styles:['terms','sentences'],counts:{terms:5}};
 function Settings(){
@@ -46,7 +56,7 @@ function App(){
     <FloatingWindow title={practiceTitle(view,lang)} variant="practice" origin={{x:200,y:400}} shown onHidden={()=>{}}>
       <div className="edith-premium st-practice-window" dir={lang==='ar'?'rtl':'ltr'}>
         <p className="st-practice-window-note">{practiceNote(lang)}</p>
-        <StudyPracticeBody view={view} onRetry={()=>{}} onSwitch={()=>{}} onStyle={()=>{}} onClose={()=>{}}/>
+        <StudyPracticeBody view={hear||view} language={learn||'de'} onRetry={()=>{}} onSwitch={()=>{}} onStyle={()=>{}} onClose={()=>{}}/>
       </div>
     </FloatingWindow>
   </div>;
@@ -236,6 +246,153 @@ try {
     const note = await page.locator(".st-practice-window-note").innerText();
     assert.doesNotMatch(note, ARABIC, `${device}: Arabic in the window note: ${note}`);
     assert.deepEqual(errors, []);
+    await page.close();
+  }
+
+  // Hearing a card: its button says that card's word in the book's language, only when pressed, and
+  // never turns the card. The device's voices are stand-ins that write down what they are asked.
+  const cardPage = async (width, height, query, voices) => {
+    const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
+    page.on("pageerror", (error) => assert.fail(error.message));
+    await page.addInitScript((langs) => {
+      window.__said = [];
+      const voices = langs.map((lang) => ({ lang, name: lang, voiceURI: lang }));
+      const synth = {
+        speaking: false,
+        pending: false,
+        paused: false,
+        getVoices: () => voices,
+        resume() {},
+        speak(said) {
+          if (!said.text.trim()) return;
+          const line = { text: said.text, lang: said.lang, voice: said.voice?.lang, end: "" };
+          window.__said.push(line);
+          synth.speaking = true;
+          synth.now = { said, line };
+          setTimeout(() => said.onstart?.(), 5);
+          synth.timer = setTimeout(() => {
+            synth.speaking = false;
+            line.end = "heard";
+            said.onend?.();
+          }, 1500);
+        },
+        cancel() {
+          if (!synth.speaking) return;
+          clearTimeout(synth.timer);
+          synth.speaking = false;
+          synth.now.line.end = "stopped";
+          synth.now.said.onerror?.();
+        },
+      };
+      Object.defineProperty(window, "speechSynthesis", { value: synth });
+      window.SpeechSynthesisUtterance = class {
+        constructor(text) {
+          this.text = text;
+        }
+      };
+    }, voices);
+    await page.goto(`${origin}/?${query}`);
+    await page.locator(".st-listen").waitFor({ timeout: 15000 });
+    await page.waitForTimeout(400);
+    return page;
+  };
+  const said = (page) => page.evaluate(() => window.__said);
+  const VOICES = ["en-US", "es-MX", "es-ES", "fr-FR", "de-DE"];
+  for (const [device, width, height, lang] of [
+    ["phone", 390, 844, "en"],
+    ["phone-ar", 390, 844, "ar"],
+    ["phone-small", 360, 640, "en"],
+    ["ipad", 820, 1180, "en"],
+    ["ipad-wide", 1180, 820, "en"],
+    ["pc", 1280, 800, "en"],
+  ]) {
+    const page = await cardPage(width, height, `lang=${lang}&learn=es`, VOICES);
+    const listen = page.locator(".st-listen");
+    const flip = page.locator(".st-flip");
+    assert.deepEqual(await said(page), [], `${device}: silent until its button is pressed`);
+    await shot(page, `hear-${device}-card`);
+
+    await listen.click();
+    await page.locator(".st-listen[data-playing]").waitFor();
+    await page.waitForFunction(() => window.__said.length === 1);
+    assert.deepEqual((await said(page))[0], {
+      text: "Callarse",
+      lang: "es-ES",
+      voice: "es-ES",
+      end: "",
+    });
+    assert.equal(await flip.getAttribute("aria-pressed"), "false", `${device}: it does not flip`);
+    await shot(page, `hear-${device}-playing`);
+
+    // Pressed again: the word starts over. The next card: it stops, and that card stays silent.
+    await listen.click();
+    await page.waitForFunction(() => window.__said.length === 2);
+    assert.equal((await said(page))[0].end, "stopped");
+    await page.locator(".st-deck-next").click();
+    await page.waitForTimeout(300);
+    assert.deepEqual(
+      (await said(page)).map((line) => line.end),
+      ["stopped", "stopped"],
+    );
+    assert.equal(await page.locator(".st-listen[data-playing]").count(), 0);
+
+    // On the back: the word again (never its meaning), and the card stays on its back.
+    await flip.click();
+    await listen.click();
+    await page.waitForFunction(() => window.__said.length === 3);
+    assert.equal((await said(page))[2].text, "el teléfono");
+    assert.equal(await flip.getAttribute("aria-pressed"), "true");
+    await page.waitForTimeout(400); // the button's colours have settled
+    await shot(page, `hear-${device}-back`);
+    await page.waitForFunction(() => window.__said[2].end === "heard");
+    await page.waitForFunction(() => !document.querySelector(".st-listen[data-playing]"));
+
+    // Easy to tap, and never over the card's words, a long sentence included.
+    await page.locator(".st-deck-next").click();
+    await page.locator(".st-deck-next").click();
+    await page.waitForTimeout(300);
+    await shot(page, `hear-${device}-long`);
+    const box = await listen.boundingBox();
+    assert.ok(box.height >= 44 && box.width >= 44, `${device}: ${JSON.stringify(box)}`);
+    const covered = await page.evaluate(() => {
+      const button = document.querySelector(".st-listen").getBoundingClientRect();
+      return [...document.querySelectorAll(".st-face-front > *")].filter((part) => {
+        const range = document.createRange();
+        range.selectNodeContents(part);
+        return [...range.getClientRects()].some(
+          (r) =>
+            r.left < button.right &&
+            r.right > button.left &&
+            r.top < button.bottom &&
+            r.bottom > button.top,
+        );
+      }).length;
+    });
+    assert.equal(covered, 0, `${device}: the button covers the card's words`);
+    await page.close();
+  }
+
+  // Every language of the books is said in its own voice; a device without one says so, and never
+  // reads the word in another language's voice.
+  for (const [learn, tag] of [
+    ["es", "es-ES"],
+    ["fr", "fr-FR"],
+    ["de", "de-DE"],
+    ["en", "en-US"],
+  ]) {
+    const page = await cardPage(390, 844, `lang=en&learn=${learn}`, VOICES);
+    await page.locator(".st-listen").click();
+    await page.waitForFunction(() => window.__said.length === 1);
+    const [line] = await said(page);
+    assert.deepEqual([line.lang, line.voice], [tag, tag]);
+    await page.close();
+  }
+  for (const learn of ["es", "de"]) {
+    const page = await cardPage(390, 844, `lang=en&learn=${learn}`, ["ar-SA"]);
+    await page.locator(".st-listen").click();
+    await page.getByText("This device has no voice for this language").waitFor();
+    assert.deepEqual(await said(page), []);
+    if (learn === "es") await shot(page, "hear-phone-no-voice");
     await page.close();
   }
 } finally {
