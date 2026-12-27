@@ -1,5 +1,7 @@
 // The sample flashcards a new learner gets (src/lib/demo-seed.ts), shown in the real StudyPlayer.
 // German and English learning spaces, phone and PC, Arabic and English page direction.
+// Each card's Listen button too: it says the card's side in the learned language, only when pressed
+// (the device's voices are stand-ins that write down what they are asked), on phone, iPad and PC.
 // With LABEL=before it takes the same pictures of main, to compare. Offline: card flags are a
 // fixture, no account is used.
 import { build } from "esbuild";
@@ -21,12 +23,21 @@ import {StudyPlayer} from './src/components/study/StudyPlayer';
 import * as seed from './src/lib/demo-seed';
 const params=new URLSearchParams(location.search);
 window.qaSeed=seed;
+// ?own=1: cards a learner writes, in every order, for the Listen button.
+const OWN=[
+  {id:'a',front:'das Haus',back:'بيت\nthe house'},
+  {id:'b',front:'مفتاح',back:'der Schlüssel'},
+  {id:'c',front:'the train station',back:'Das ist der Bahnhof.'},
+  {id:'d',front:'صورة',back:'رسمة'},
+  {id:'e',front:'Als ich gestern Abend nach Hause gekommen bin, war die Tür offen und das Licht in der Küche hat noch gebrannt, obwohl niemand zu Hause war.',back:'باب'},
+];
 function App(){
   seed.seedDemoContent();
   const sample=seed.sampleCards?seed.sampleCards():null;
   const board=seed.sampleBoard?seed.sampleBoard():JSON.parse(localStorage.getItem(Object.keys(localStorage).find(k=>k.startsWith('rita_study_subjects'))||'[]'));
   const cards=sample?[...sample.cardsA,...sample.cardsB]:(seed.SAMPLE_CARDS_A?[...seed.SAMPLE_CARDS_A,...seed.SAMPLE_CARDS_B]:[]);
   const title=board[0]?board[0].name+' · '+(board[0].subs[0]?.name??''):'';
+  if(params.get('own')) return <StudyPlayer open title="My own cards" cards={OWN} onClose={()=>{}}/>;
   return <StudyPlayer open title={title} cards={cards} onClose={()=>{}}/>;
 }
 createRoot(document.getElementById('app')).render(<App/>);
@@ -154,6 +165,160 @@ try {
         await page.close();
       }
     }
+  }
+
+  if (label === "after") {
+    const own = async (width, height, voices, ui = "en") => {
+      const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
+      page.on("pageerror", (error) => assert.fail(error.message));
+      await page.addInitScript((langs) => {
+        window.__said = [];
+        const synth = {
+          speaking: false,
+          pending: false,
+          paused: false,
+          getVoices: () => langs.map((lang) => ({ lang, name: lang, voiceURI: lang })),
+          resume() {},
+          speak(said) {
+            if (!said.text.trim()) return;
+            const line = { text: said.text, voice: said.voice?.lang, end: "" };
+            window.__said.push(line);
+            synth.speaking = true;
+            synth.now = { said, line };
+            setTimeout(() => said.onstart?.(), 5);
+            synth.timer = setTimeout(() => {
+              synth.speaking = false;
+              line.end = "heard";
+              said.onend?.();
+            }, 1200);
+          },
+          cancel() {
+            if (!synth.speaking) return;
+            clearTimeout(synth.timer);
+            synth.speaking = false;
+            synth.now.line.end = "stopped";
+            synth.now.said.onerror?.();
+          },
+        };
+        Object.defineProperty(window, "speechSynthesis", { value: synth });
+        window.SpeechSynthesisUtterance = class {
+          constructor(text) {
+            this.text = text;
+          }
+        };
+      }, voices);
+      await page.goto(`${origin}/?learn=de&ui=${ui}&own=1`);
+      await page.locator(".st-listen").waitFor({ timeout: 15000 });
+      await page.waitForTimeout(500);
+      return page;
+    };
+    const shot = async (page, name) => {
+      await page.screenshot({ path: resolve(out, `${engine}-${name}.png`) });
+      if (process.env.PRINT_PREVIEW) {
+        const jpg = await page.screenshot({ type: "jpeg", quality: 60 });
+        console.log(`PREVIEW ${name} ${jpg.toString("base64")}`);
+      }
+    };
+    const saidIs = (page, texts) =>
+      page.waitForFunction(
+        (want) => JSON.stringify(window.__said.map((line) => line.text)) === want,
+        JSON.stringify(texts),
+        { timeout: 6000 },
+      );
+    for (const [device, width, height, ui] of [
+      ["phone", 390, 844, "en"],
+      ["phone-ar", 390, 844, "ar"],
+      ["ipad", 820, 1180, "en"],
+      ["ipad-wide", 1180, 820, "en"],
+      ["pc", 1280, 800, "en"],
+    ]) {
+      const page = await own(width, height, ["en-US", "ar-SA", "de-DE"], ui);
+      const listen = page.locator(".st-listen");
+      const next = page.getByRole("button", { name: "Next card" });
+      const side = page.getByRole("button", { name: "Got it" });
+      assert.deepEqual(await page.evaluate(() => window.__said), [], `${device}: silent at first`);
+      await shot(page, `hear-${device}-front`);
+      await listen.click();
+      await page.locator(".st-listen[data-playing]").waitFor();
+      await saidIs(page, ["das Haus"]);
+      assert.equal(await side.count(), 0, `${device}: hearing does not flip the card`);
+      await shot(page, `hear-${device}-playing`);
+
+      // The answer side still says the German word, and stays on the answer.
+      await page.getByRole("button", { name: "Show answer" }).click();
+      await page.waitForTimeout(500);
+      await listen.click();
+      await saidIs(page, ["das Haus", "das Haus"]);
+      assert.equal(await side.count(), 1, `${device}: still on the answer`);
+      await page.waitForTimeout(250);
+      await shot(page, `hear-${device}-back`);
+
+      // The next card stops it and says nothing by itself. Meaning in front: the German behind it.
+      await next.click();
+      await page.waitForTimeout(450);
+      const after = await page.evaluate(() => window.__said);
+      assert.deepEqual([after.length, after[1].end], [2, "stopped"], `${device}: the next card`);
+      await listen.click();
+      await saidIs(page, ["das Haus", "das Haus", "der Schlüssel"]);
+      await next.click();
+      await page.waitForTimeout(450);
+      await listen.click();
+      await saidIs(page, ["das Haus", "das Haus", "der Schlüssel", "Das ist der Bahnhof."]);
+      assert.deepEqual(
+        [...new Set((await page.evaluate(() => window.__said)).map((line) => line.voice))],
+        ["de-DE"],
+      );
+
+      // Nothing in German on the card: no button. A long sentence stays clear of it.
+      await next.click();
+      await page.waitForTimeout(450);
+      assert.equal(await listen.count(), 0, `${device}: nothing to hear, no button`);
+      await next.click();
+      await page.waitForTimeout(450);
+      await shot(page, `hear-${device}-long`);
+      const box = await listen.boundingBox();
+      assert.ok(box.height >= 44 && box.width >= 44, `${device}: ${JSON.stringify(box)}`);
+      const covered = await page.evaluate(() => {
+        const button = document.querySelector(".st-listen").getBoundingClientRect();
+        return [...document.querySelectorAll('[aria-label="Flip card"] :is(p, span)')].filter(
+          (part) => {
+            if (getComputedStyle(part).visibility !== "visible") return false; // the side turned away
+            const range = document.createRange();
+            range.selectNodeContents(part);
+            return [...range.getClientRects()].some(
+              (r) =>
+                r.left < button.right &&
+                r.right > button.left &&
+                r.top < button.bottom &&
+                r.bottom > button.top,
+            );
+          },
+        ).length;
+      });
+      assert.equal(covered, 0, `${device}: the button covers the card's words`);
+      await page.close();
+    }
+
+    // The keyboard: Space on the button hears the card; anywhere else it flips it, as before.
+    const keys = await own(1280, 800, ["de-DE"]);
+    for (let i = 0; i < 12; i += 1) {
+      await keys.keyboard.press("Tab");
+      if (await keys.evaluate(() => document.activeElement?.classList.contains("st-listen"))) break;
+    }
+    await keys.keyboard.press(" ");
+    await saidIs(keys, ["das Haus"]);
+    assert.equal(await keys.getByRole("button", { name: "Got it" }).count(), 0);
+    await keys.evaluate(() => document.activeElement?.blur());
+    await keys.keyboard.press(" ");
+    await keys.getByRole("button", { name: "Got it" }).waitFor();
+    await keys.close();
+
+    // No German voice on the device: it says so, and never reads the word in another one.
+    const mute = await own(390, 844, ["ar-SA"]);
+    await mute.locator(".st-listen").click();
+    await mute.getByText("This device has no voice for this language").waitFor();
+    assert.deepEqual(await mute.evaluate(() => window.__said), []);
+    await mute.close();
   }
 } finally {
   await browser.close();
