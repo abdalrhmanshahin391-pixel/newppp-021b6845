@@ -236,7 +236,20 @@ test("a long card gives its first short sentence; one with nothing to say is cou
     { front: "عربي بس", back: "كمان" },
     { id: "demo-1", front: "؟", back: "" },
   ];
-  assert.equal(unsaid(cards), 1);
+  assert.equal(unsaid(cards), 2);
+});
+
+test("the site's sample cards are practised too, and the learner's own card wins over the same one", () => {
+  const sample = { id: "demo-1-abc", front: "Guten Morgen!", back: "صباح الخير!\nGood morning!" };
+  const [item] = shadowItems([sample]);
+  assert.equal(item.text, "Guten Morgen!");
+  assert.equal(item.meaning, "صباح الخير!");
+  assert.equal(item.sample, true);
+  const both = shadowItems([sample, { id: "x1", front: "Guten Morgen!", back: "صباح النور" }]);
+  assert.deepEqual(
+    both.map((one) => [one.meaning, one.sample]),
+    [["صباح النور", undefined]],
+  );
 });
 
 test("each card is said in its own language, whatever the deck's name says", () => {
@@ -313,6 +326,26 @@ test("ten sets are kept; the one not opened for the longest time makes room", ()
   );
   assert.ok(sets.every(isSet));
   assert.ok(!isSet({ ...sets[0], cards: "abc" }) && !isSet(null));
+});
+
+test("small picks never push out a big set", () => {
+  let sets = Array.from({ length: KEPT }, (_, i) => newSet(`b${i}`, "mix", [`${i}`], many(31), i));
+  for (let i = 0; i < KEPT + 3; i += 1)
+    sets = keep(sets, newSet(`s${i}`, "mix", [`s${i}`], many(6), 100 + i));
+  assert.equal(sets.filter((one) => one.id.startsWith("b")).length, KEPT);
+  assert.equal(sets.filter((one) => one.id.startsWith("s")).length, KEPT);
+  assert.equal(sets[0].id, `s${KEPT + 2}`, "the last used is in front");
+});
+
+test("a set made before the sample cards counted does not get them; a new one does", () => {
+  const own = many(40);
+  const samples = many(10, 500).map((one) => ({ ...one, sample: true as const }));
+  const before = finish(finish(newSet("s1", "mix", [], own, 1), 0, SAID), 1, SAID);
+  assert.deepEqual(withNew(before, [...own, ...samples]), before, "nothing is opened again");
+  assert.equal(withNew(before, [...own, ...many(1, 900), ...samples]).cards.length, 41 * 7);
+  const now = newSet("s2", "mix", [], [...own, ...samples], 1);
+  assert.equal(now.cards.length, 50 * 7);
+  assert.equal(withNew(now, [...own, ...samples, ...many(1, 900)]).cards.length, 51 * 7);
 });
 
 test("a session keeps when it was started first and last, and an unknown time stays unknown", () => {
