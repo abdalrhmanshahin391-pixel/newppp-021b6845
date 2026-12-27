@@ -41,7 +41,5 @@ const long = es.slice(es.indexOf("Contó la historia"), es.indexOf("Ella insisti
 add("es", PHONE, "en", ["before", "after"]);
 add("es", PHONE, "ar", ["after"]);
 add("es", "estuvo", "en", ["before", "after"]);
-add("de", "Der Zug kommt heute zehn Minuten später an", "en", ["before", "after"]);
-add("fr", "Elle n'a jamais dit pourquoi elle était partie.", "ar", ["after"]);
 add("es", long, "en", ["before", "after"]);
 process.stdout.write(JSON.stringify(cases, null, 1));
