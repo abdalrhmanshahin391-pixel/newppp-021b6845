@@ -426,10 +426,12 @@ export function japaneseSound(text: string): string {
     );
 }
 
-/** The line of Latin letters under a text; "" for one letter standing alone and for other languages. */
+/** The line of Latin letters under a text; "" for one kana standing alone and for other languages. */
 export function japaneseSoundLine(text: string): string {
   const letters = text.match(new RegExp(`[${JAPANESE}]+`, "g")) ?? [];
-  return letters.some((run) => run.length > 1) ? japaneseSound(text) : "";
+  return letters.some((run) => run.length > 1 || /[\u4e00-\u9fff]/.test(run))
+    ? japaneseSound(text)
+    : "";
 }
 
 // ---------- word order ----------

@@ -89,6 +89,7 @@ test("a line is shown only where there is a word to say", () => {
   for (const text of ["", "hello", "شكرًا", "あ", "ア イ ウ エ オ", "…… か", "。"])
     assert.equal(japaneseSoundLine(text), "");
   assert.equal(japaneseSoundLine("いけ"), "Ike");
+  assert.equal(japaneseSoundLine("本"), "Hon");
 });
 
 test("the signs between words are seen by the page and by nobody else", () => {
