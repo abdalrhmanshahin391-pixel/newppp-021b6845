@@ -51,11 +51,15 @@ const WORDS = {
 };
 
 /** How the explanation language is said to the model (as in the lessons' quick helpers). */
-function explainIn(language: string): string {
+export function explainIn(language: string): string {
   return language === "en"
     ? "Explain in simple English."
     : "The explanation language is spoken Jordanian Arabic as people talk (شو، وين، هيك، بدك، إنت), not formal Arabic: every explanation and meaning is in it, never in English.";
 }
+
+/** What «فهّمني» does with a selection, here and in the free conversation (free-talk-explain.ts). */
+export const WORD_LESSON_TASK =
+  "Teach every word of the Selected text, each on its own, so easily that the weakest student gets it the first time.";
 
 /** The rules every beginner tool on a book page keeps. */
 const BOOK_BEGINNER_RULES = `- The learner is a total beginner reading a real book in the language they are learning. They understand very little of it and get lost easily. Use the easiest everyday words and very short lines. No grammar terms; if one is unavoidable, explain it in three words.
@@ -71,7 +75,7 @@ const BOOK_BEGINNER_RULES = `- The learner is a total beginner reading a real bo
 function helperTask(action: BookHelper | "page"): string {
   switch (action) {
     case "gist":
-      return "Teach every word of the Selected text, each on its own, so easily that the weakest student gets it the first time.";
+      return WORD_LESSON_TASK;
     case "each_word":
       return "Give the meaning of every word of the selection, one by one in order, as the words mean them in this sentence of the book.";
     case "page":
