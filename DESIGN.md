@@ -1102,6 +1102,10 @@ One main action per panel, hierarchy by weight instead of by frame:
   are a 2x2 choice; the two switches say what they do in one line.
 - **Card player:** progress bar and "1 / 6" at the top, the side label ("Question" / "Answer") is a readable chip, the hint
   text follows the device ("Tap the card to flip, swipe to move" on touch; Space and arrows with a mouse), 56px controls.
+  Each card has its own «Listen» button on its top right corner (Dec 2026, the owner's request; the practice window's
+  `CardListen` in the player's ink frame): it says the side in the language being learned (`card-speech.ts`), on the
+  question and on the answer, only when pressed, and never flips the card. No button when neither side has such words.
+  The bar's sound switch is a bell, so it is not taken for it: it only turns the tap sounds on or off.
 - Every control is at least 44px, every text at least 12px and 4.5:1 (muted text is `#4b4a5c`, not the old light greys).
 
 ## Lecture Lab (`/study/lectures`, `/new`, `/run`)
