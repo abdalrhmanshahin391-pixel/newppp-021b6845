@@ -31,7 +31,9 @@ export const saveStudyTime = createServerFn({ method: "POST" })
       if (readError) throw new Error(`study time: ${readError.message}`);
       const row = found as Row | null;
       const before = readStudyTime(row?.objectives);
-      if (studiedEnough(before.seconds)) return { seconds: before.seconds, done: true };
+      // Opening the lesson only asks: writing then could undo a save that is still on its way.
+      if (studiedEnough(before.seconds) || data.seconds === 0)
+        return { seconds: before.seconds, done: studiedEnough(before.seconds) };
 
       const now = new Date();
       const time = addStudyTime(before, data.seconds, now.getTime());

@@ -169,9 +169,9 @@ export const supabase={from:chain,
   "@/lib/study/study-time.functions": `
 import {addStudyTime,studiedEnough} from '@/lib/study/study-time';
 let time=JSON.parse(sessionStorage.getItem('time')??'null')??{seconds:window.__data.studied??0,at:null};
-window.__saves=0;
-export const saveStudyTime=async({data})=>{await new Promise(done=>setTimeout(done,40));window.__saves++;
- if(!studiedEnough(time.seconds)){time=addStudyTime(time,data.seconds,Date.now());sessionStorage.setItem('time',JSON.stringify(time));}
+window.__saves=[];
+export const saveStudyTime=async({data})=>{await new Promise(done=>setTimeout(done,40));window.__saves.push(data.seconds);
+ if(data.seconds&&!studiedEnough(time.seconds)){time=addStudyTime(time,data.seconds,Date.now());sessionStorage.setItem('time',JSON.stringify(time));}
  return {seconds:time.seconds,done:studiedEnough(time.seconds)};};`,
   // The server's lesson engine, run in the page on the real content.
   "@/lib/rita-lesson-run.functions": `
@@ -663,7 +663,11 @@ const LOOKS = {
     await page.reload();
     await bar.locator(".st-finishbar-tick").waitFor({ timeout: 12000 });
     await page.waitForTimeout(700);
-    same(await page.evaluate(() => window.__saves), 1, `${tag}: nothing more is saved`);
+    same(
+      await page.evaluate(() => window.__saves.filter(Boolean)),
+      [],
+      `${tag}: nothing more is saved`,
+    );
     await bar.locator("a").click();
     await page.getByText("left the page").waitFor({ timeout: 4000 });
   },
