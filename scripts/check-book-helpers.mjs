@@ -7,7 +7,7 @@
 //    (flashcards, highlight) under it; a long sentence dims «معنى ونطق» and keeps «فهّمني»;
 //  - a paragraph of 1000 characters still opens «فهّمني» and «ترجملي», not «كلمة كلمة»;
 //  - both pills show, in one row on a 390px phone, with their costs (١٠ and ٣);
-//  - «Explain it» in English on six words and on one: every highlighted word has its own row, and
+//  - «Explain it» in English on six words, on one and on a long paragraph: every highlighted word has its own row, and
 //    nothing else does, on a phone and an iPad;
 //  - the answers show as tidy sheets (titles, a words table, examples), with no raw marker;
 //  - no sideways scroll, no page errors, no remote requests.
@@ -65,25 +65,51 @@ const PAGE = `هالصفحة عن: هايدي بتطلع الجبل وبتشوف
 = Oben stand eine kleine **Hütte**. — فوق كان في بيت خشب صغير.
 ! Hütte مش أي بيت: هو بيت صغير من خشب بالجبل.`;
 
-// «Explain it» on what a learner selected, in English as the site is now: the model's lines, made
-// into the lesson by the site's own code. `rows` is how many words the table must teach.
+// «Explain it» on what a learner selected, in English as the site is now: the model's own
+// lines (asked Dec 27 2026), made into the lesson by the site's own code. `rows` is how many words the table must teach.
 const PICKED = [
   {
     quote: "El teléfono estuvo callado tanto tiempo",
     rows: 6,
-    lines: `El | the | small word before one thing
-teléfono | phone | the thing you call people with
-estuvo | was | the past of "estar" (to be)
-callado | silent | tells us how the phone was
-tanto | so much | goes with "tiempo"
-tiempo | time | with "tanto" it means "so long"
-WORD FOR WORD: the phone was silent so much time
-TOGETHER: The phone was silent for so long.`,
+    lines: `El | the | small word before "teléfono"
+teléfono | phone | a thing you use to talk far away
+estuvo | was | from "estar", it tells how it was before
+callado | silent | not making any sound
+tanto | so long | shows a big amount of something
+tiempo | time | how long something lasts
+
+WORD FOR WORD: the phone was silent so long time
+TOGETHER: The phone stayed quiet for a very long time.`,
   },
   {
     quote: "estuvo",
     rows: 0,
-    lines: `estuvo | was | the past of "estar" (to be): it was like that, and now it is over`,
+    lines: `estuvo | was | from "estar" (to be), it already happened`,
+  },
+  {
+    quote:
+      "Contó la historia sin adornos, como quien abre un reloj y enseña las piezas. Su mujer había muerto. Pilar quería que él vendiera la casa y se fuera a vivir con ella. Él dijo que no. Ella insistió.",
+    rows: 18,
+    lines: `Contó | told | from "contar" (to tell), past action
+la | the | small word before "historia"
+historia | story | a tale you hear or read
+sin | without | takes away what comes after
+adornos | decorations | things that make something pretty
+como | like | shows a comparison
+quien | who | a person doing something
+abre | opens | from "abrir" (to open), present action
+un | a | small word before "reloj"
+reloj | clock | a thing that tells time
+y | and | joins two actions together
+enseña | shows | from "enseñar" (to show), present action
+las | the | small word before "piezas"
+piezas | pieces | parts of something
+Su | his | shows who owns "mujer"
+mujer | wife | a woman married to him
+había | had been | from "haber" (to have), past state
+muerto | dead | from "morir" (to die), finished
+
+TOGETHER: He told the story plainly, like someone opening a clock and showing its parts. His wife was dead.`,
   },
 ];
 
@@ -142,7 +168,7 @@ function Column(){
   </div>;
 }
 function Picked(){
-  const answers=${JSON.stringify(PICKED)}.map((a,i)=>({id:String(i),label:'Explain it',page:10,state:'done',quote:a.quote,text:wordLessonAnswer(a.lines,a.quote,true)}));
+  const answers=${JSON.stringify(PICKED)}.map((a,i)=>({id:String(i),label:'Explain it',page:5,state:'done',quote:a.quote,text:wordLessonAnswer(a.lines,a.quote,true)}));
   return <div style={{display:'flex',height:'100vh',background:'#efefef'}} dir="ltr">
     <div className="st-reply-pane" style={{position:'relative',flex:'1 1 0',minWidth:0,display:'flex',flexDirection:'column',background:'#fff'}}>
       <BookRitaColumn answers={answers} hint="Select a word or a sentence on the page, then tap the circle." onRetry={()=>{}}/>
