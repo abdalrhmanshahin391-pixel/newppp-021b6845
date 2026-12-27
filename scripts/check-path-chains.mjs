@@ -1,8 +1,9 @@
 // The lesson path's two chains (green lessons, yellow words) and how each stop is finished, with the
 // real pages in a real browser at phone and iPad sizes, in Arabic and English: a new learner has the
 // first stop of each colour only; finishing one colour opens nothing in the other; a finished stop
-// shows its tick; a words stop is kept only once every mistake came right; a study lesson counts only
-// once its exercises are passed (the real lesson engine runs in the page). No account, database or AI
+// shows its tick; a words stop is kept only once every mistake came right; a study lesson counts
+// after three minutes inside it, shown on a timer that stops when the page is hidden and goes on after
+// a reload; its exercises are optional (the real lesson engine runs in the page). No account, database or AI
 // is contacted. PRINT_PREVIEW=1 prints small JPEG copies into the log.
 //   node scripts/check-path-chains.mjs
 import assert from "node:assert/strict";
@@ -102,34 +103,38 @@ const guide = course.guides.find((item) => item.code.toUpperCase() === "A1-U01-G
 const taught = course.lessons.find(({ lesson }) => lesson.title.startsWith("A1-U01-G1 "));
 assert.ok(guide && taught, "the study lesson");
 
+const STUDY = {
+  content: taught.content,
+  study: {
+    lesson: {
+      id: "study-lesson",
+      title: taught.lesson.title,
+      title_ar: taught.lesson.title_ar,
+      topic: taught.lesson.topic,
+      language: "fr",
+      objectives: [],
+    },
+    guide: {
+      id: "study-guide",
+      title: guide.title,
+      version: 1,
+      content: guide.content,
+      content_en: guide.content.en,
+      learner_path: "",
+      allow_download: false,
+    },
+    preview: false,
+  },
+};
+
 const DATA = {
   new: { path: road([]) },
   half: { path: road([2, 3, 4]) },
   yellow: { path: road([2, 4, 5]) },
   words: { words: WORDS },
-  study: {
-    content: taught.content,
-    study: {
-      lesson: {
-        id: "study-lesson",
-        title: taught.lesson.title,
-        title_ar: taught.lesson.title_ar,
-        topic: taught.lesson.topic,
-        language: "fr",
-        objectives: [],
-      },
-      guide: {
-        id: "study-guide",
-        title: guide.title,
-        version: 1,
-        content: guide.content,
-        content_en: guide.content.en,
-        learner_path: "",
-        allow_download: false,
-      },
-      preview: false,
-    },
-  },
+  study: STUDY,
+  // Back on the lesson with ten seconds left.
+  studied: { ...STUDY, studied: 170 },
 };
 
 const LANGUAGE = {
@@ -160,6 +165,14 @@ export const supabase={from:chain,
   if(window.__kept.length===1)return {data:null,error:{message:'offline'}};
   return {data:{saved:args.p_words.length===window.__data.words.length},error:null};},
  auth:{getSession:async()=>({data:{session:null}}),getUser:async()=>({data:{user:null}}),onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}})}};`,
+  // The learner's kept time, with the server's own rule; a reload finds it again.
+  "@/lib/study/study-time.functions": `
+import {addStudyTime,studiedEnough} from '@/lib/study/study-time';
+let time=JSON.parse(sessionStorage.getItem('time')??'null')??{seconds:window.__data.studied??0,at:null};
+window.__saves=0;
+export const saveStudyTime=async({data})=>{await new Promise(done=>setTimeout(done,40));window.__saves++;
+ if(!studiedEnough(time.seconds)){time=addStudyTime(time,data.seconds,Date.now());sessionStorage.setItem('time',JSON.stringify(time));}
+ return {seconds:time.seconds,done:studiedEnough(time.seconds)};};`,
   // The server's lesson engine, run in the page on the real content.
   "@/lib/rita-lesson-run.functions": `
 import {parseLessonContent,lessonForLearner,findItem} from '@/lib/rita-lesson-content';
@@ -348,7 +361,7 @@ const server = createServer(async (req, res) => {
   const json = JSON.stringify(DATA[kind]).replace(/</g, "\\u003c");
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   res.end(
-    `<!doctype html><html lang="${lang}" dir="${lang === "ar" ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body class="edith-premium"><div id="app" ${kind === "study" ? 'style="height:100vh"' : ""}></div><script>window.__lang="${lang}";window.__data=${json};localStorage.setItem("rita_learner_language",JSON.stringify("${lang}"));localStorage.setItem("uzyra-study-sound","off")</script><script src="/client.js"></script></body></html>`,
+    `<!doctype html><html lang="${lang}" dir="${lang === "ar" ? "rtl" : "ltr"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body class="edith-premium"><div id="app" ${kind.startsWith("stud") ? 'style="height:100vh"' : ""}></div><script>window.__lang="${lang}";window.__data=${json};localStorage.setItem("rita_learner_language",JSON.stringify("${lang}"));localStorage.setItem("uzyra-study-sound","off")</script><script src="/client.js"></script></body></html>`,
   );
 });
 await new Promise((done) => server.listen(0, "127.0.0.1", done));
@@ -486,6 +499,16 @@ const LOOKS = {
       .waitFor({ timeout: 4000 });
     ok(await page.locator(".lp-node").count(), `${tag}: still on the path`);
     await shot(page, `${tag}-locked`);
+    // A locked green lesson says what finishes the one before it.
+    await page
+      .locator('.lp-node[data-state="locked"]')
+      .filter({ hasNot: page.locator('[data-art="words"]') })
+      .first()
+      .click();
+    await page
+      .getByText(lang === "ar" ? /ادرس «.*3 دقايق أول/ : /for 3 minutes first/)
+      .first()
+      .waitFor({ timeout: 4000 });
   },
   async half(page, tag) {
     await page.locator(".lp-badge.is-done").first().waitFor({ timeout: 8000 });
@@ -557,44 +580,92 @@ const LOOKS = {
   },
   async study(page, tag, lang, size) {
     const bar = page.locator(".st-finishbar");
-    await bar.waitFor({ timeout: 12000 });
-    await page.frameLocator("iframe").locator("[data-seg]").first().waitFor({ timeout: 12000 });
-    await page.waitForTimeout(700);
+    const ready = async () => {
+      await bar.waitFor({ timeout: 12000 });
+      await page.frameLocator("iframe").locator("[data-seg]").first().waitFor({ timeout: 12000 });
+    };
+    /** Seconds left on the timer. */
+    const left = async () => {
+      const [minutes, seconds] = (await bar.locator('[role="timer"] b').innerText()).split(":");
+      return Number(minutes) * 60 + Number(seconds);
+    };
+    const show = (state) =>
+      page.evaluate((value) => {
+        Object.defineProperty(document, "visibilityState", { value, configurable: true });
+        document.dispatchEvent(new Event("visibilitychange"));
+      }, state);
+    await ready();
+    const first = await left();
+    ok(first > 160 && first <= 180, `${tag}: the timer starts near three minutes (${first})`);
+    await page.waitForTimeout(2600);
+    const running = await left();
+    ok(running < first, `${tag}: the timer runs (${first} to ${running})`);
     ok((await bar.boundingBox()).height <= 90, `${tag}: the strip stays small`);
     await shot(page, tag);
+
+    // Another tab or app: the time stops, and what was studied is saved.
+    await show("hidden");
+    await page.waitForTimeout(300);
+    const away = await left();
+    await page.waitForTimeout(2600);
+    ok(away - (await left()) <= 1, `${tag}: no time while the page is hidden`);
+    await show("visible");
+    await page.reload();
+    await ready();
+    await page.waitForTimeout(400);
+    const back = await left();
+    ok(back <= away + 1 && back >= away - 4, `${tag}: goes on after a reload (${away}, ${back})`);
+
+    // The exercises are there for whoever wants them; on their own they finish nothing.
     const start = bar.locator("button");
     const box = page.locator(".rita-ex-window");
-    if (size === "phone") {
-      // Everything wrong: the lesson does not count.
-      await start.click();
-      await practise(page, lang, false);
-      ok(await box.locator(".st-finishbar-big.is-open").count(), `${tag}: not counted`);
-      await shot(page, `${tag}-again`);
-      await box.locator(".st-finishbar-actions .rita-btn-primary").click();
-      await box.locator(".rita-ex-option, .rita-ex-line").first().waitFor({ timeout: 8000 });
-    } else {
-      await start.click();
-      await box.locator(".rita-ex-option, .rita-ex-line").first().waitFor({ timeout: 8000 });
-      await shot(page, `${tag}-window`);
-    }
-    await practise(page, lang, true, async () => {
-      // Closed half way: the strip remembers the place and the window comes back to it.
+    await start.click();
+    await box.locator(".rita-ex-option, .rita-ex-line").first().waitFor({ timeout: 8000 });
+    if (size !== "phone") await shot(page, `${tag}-window`);
+    await practise(page, lang, size !== "phone" || lang === "ar", async () => {
+      // Closed half way, the window comes back to the same place.
       await box.locator(".rita-ex-header button").click();
       await box.waitFor({ state: "detached" });
       ok(
-        (lang === "ar" ? /وقفت عند سؤال/ : /You stopped at question/).test(await bar.innerText()),
+        (lang === "ar" ? /كمّل التمارين/ : /Go on/).test(await start.innerText()),
         `${tag}: the place is kept`,
       );
       await start.click();
     });
-    ok(await box.locator(".st-finishbar-big:not(.is-open)").count(), `${tag}: counted`);
-    await page.waitForTimeout(500);
-    await shot(page, `${tag}-done`);
-    await box.locator(".st-finishbar-actions .rita-btn-quiet").click();
+    same(
+      await box.locator(".st-finishbar-big.is-open").count(),
+      size === "phone" && lang === "en" ? 1 : 0,
+      `${tag}: the result says whether a part needs another go`,
+    );
+    await page.waitForTimeout(300);
+    await shot(page, `${tag}-exercises`);
+    await box.locator(".st-finishbar-actions .rita-btn-primary").click();
     await box.waitFor({ state: "detached" });
-    ok(await bar.locator(".st-finishbar-tick").count(), `${tag}: the strip has its tick`);
+    ok(await bar.locator('[role="timer"]').count(), `${tag}: exercises alone finish nothing`);
     const refused = await page.evaluate(() => window.__events.filter((e) => e.includes("!")));
     same(refused, [], `${tag}: no refused step`);
+  },
+  async studied(page, tag, lang) {
+    const bar = page.locator(".st-finishbar");
+    await bar.waitFor({ timeout: 12000 });
+    ok(await bar.locator('[role="timer"]').count(), `${tag}: not finished yet`);
+    ok(!(await bar.locator("a").count()), `${tag}: no way on yet`);
+    // The last seconds pass and the lesson counts.
+    await bar.locator(".st-finishbar-tick").waitFor({ timeout: 20000 });
+    ok(
+      (lang === "ar" ? /انحسب الدرس/ : /Lesson done/).test(await bar.innerText()),
+      `${tag}: says it counts`,
+    );
+    ok((await bar.boundingBox()).height <= 90, `${tag}: the strip stays small`);
+    await page.waitForTimeout(300);
+    await shot(page, tag);
+    // Finished stays finished, without asking for the time again.
+    await page.reload();
+    await bar.locator(".st-finishbar-tick").waitFor({ timeout: 12000 });
+    await page.waitForTimeout(700);
+    same(await page.evaluate(() => window.__saves), 1, `${tag}: nothing more is saved`);
+    await bar.locator("a").click();
+    await page.getByText("left the page").waitFor({ timeout: 4000 });
   },
 };
 

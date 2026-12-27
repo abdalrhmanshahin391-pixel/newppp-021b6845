@@ -1579,8 +1579,8 @@ export const getLessonPath = createServerFn({ method: "GET" })
         .from("rita_lesson_progress")
         .select(
           gaps
-            ? "lesson_id, status, stars, best_score, completed_at, last_completed_at"
-            : "lesson_id, status, stars, best_score, completed_at",
+            ? "lesson_id, status, stars, best_score, completed_at, last_completed_at, study_time:objectives->study_time"
+            : "lesson_id, status, stars, best_score, completed_at, study_time:objectives->study_time",
         )
         .eq("user_id", context.userId);
     })();
@@ -1640,6 +1640,7 @@ export const getLessonPath = createServerFn({ method: "GET" })
       best_score: number;
       completed_at: string | null;
       last_completed_at: string | null;
+      study_time: unknown;
     };
     const byLesson: Record<string, ProgressRow> = {};
     for (const row of (progress ?? []) as unknown as ProgressRow[]) {
@@ -1671,11 +1672,14 @@ export const getLessonPath = createServerFn({ method: "GET" })
       );
     }
     // A lesson completed once stays done while the learner retries it, so a replay never locks the
-    // frontier lesson. A study lesson counts once every part of its practice was passed.
+    // frontier lesson. A study lesson counts after three minutes inside it.
     const pathProgress: Record<string, { status: string; stars: number }> = {};
     for (const [lessonId, row] of Object.entries(byLesson)) {
       const status = effectiveProgressStatus(row);
-      const counted = lessonCounts({ status, stars: row.stars }, experiences[lessonId] === "study");
+      const counted = lessonCounts(
+        { status, study_time: row.study_time },
+        experiences[lessonId] === "study",
+      );
       pathProgress[lessonId] = { status: counted ? "completed" : "in_progress", stars: row.stars };
     }
     const nodes = lessonPathStates((lessons ?? []) as unknown as PathSourceRow[], pathProgress).map(

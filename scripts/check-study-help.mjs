@@ -122,7 +122,7 @@ const result = await build({
               )
               .concat(
                 // The lesson's own exercises (LessonPracticeBar); check-path-chains.mjs solves them.
-                "export const startLessonRun=async()=>({available:false}),sendLessonEvent=async()=>null,answerLessonItem=async()=>null;",
+                "export const startLessonRun=async()=>({available:false}),sendLessonEvent=async()=>null,answerLessonItem=async()=>null,saveStudyTime=async()=>({seconds:0,done:false});",
                 // Practice made from Uzywa's own answer (Dec 2026): the same fixture as the lesson's.
                 "export const boardMakeCards=studyMakeCards;",
                 "export const boardMakeMcq=studyMakeMcq;",

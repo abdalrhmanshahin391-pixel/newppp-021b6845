@@ -716,6 +716,16 @@ export function LessonPathView({
       return;
     }
     if (stateOf(node.lesson) === "locked" && !freeOrder) {
+      if (current?.experience === "study" && node.lesson.experience === "study") {
+        const before = current.title || current.title_ar;
+        setHint(
+          lt(
+            `ادرس «${before}» 3 دقايق أول، وبعدها بيفتح الدرس اللي بعده.`,
+            `Study "${before}" for 3 minutes first, then the next lesson opens.`,
+          ),
+        );
+        return;
+      }
       setHint(
         lt(
           "أكمل الدرس الحالي أولاً لفتح هذا الدرس — أو فعّل «ترتيب حر» فوق.",

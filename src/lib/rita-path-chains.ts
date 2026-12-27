@@ -3,19 +3,21 @@
 // colour, whatever they did in the other. The lessons' chain comes from the server
 // (lessonPathStates); this file makes the words' one. Pure: no React, no database.
 import { levelRank, statesFrom, type Level, type ViewState } from "./rita-path-levels.ts";
+import { readStudyTime, studiedEnough } from "./study/study-time.ts";
 import type { PathItem } from "./rita-path-layout.ts";
 
-/** Parts a study lesson's practice must reach to count as finished: every part passed. */
-export const LESSON_PASS_STARS = 2;
-
 /**
- * Whether a finished lesson counts on the path. A study lesson counts when every part of its
- * practice was passed, alone or after the review questions (two stars or more in the lesson engine);
- * going through it on wrong answers only gives one star and the lesson stays open to do again. The
- * spoken lessons are judged goal by goal, so finishing one is enough.
+ * Whether a lesson counts as finished on the path. A study lesson counts once the learner has spent
+ * three minutes inside it (study-time.ts), whatever they did with its exercises. The spoken lessons
+ * are judged goal by goal, so finishing one is enough.
  */
-export function lessonCounts(row: { status: string; stars: number }, study: boolean): boolean {
-  return row.status === "completed" && (!study || row.stars >= LESSON_PASS_STARS);
+export function lessonCounts(
+  row: { status: string; study_time?: unknown },
+  study: boolean,
+): boolean {
+  return study
+    ? studiedEnough(readStudyTime({ study_time: row.study_time }).seconds)
+    : row.status === "completed";
 }
 
 type LessonNode = { type: "lesson"; lesson: { level: Level } };

@@ -84,9 +84,12 @@ test("starting from a level opens that level's first words stop", () => {
   assert.equal(shown.get("c"), "locked");
 });
 
-test("a study lesson counts only with every part passed; a spoken one once it is finished", () => {
-  assert.equal(lessonCounts({ status: "completed", stars: 1 }, true), false);
-  assert.equal(lessonCounts({ status: "completed", stars: 2 }, true), true);
-  assert.equal(lessonCounts({ status: "completed", stars: 1 }, false), true);
-  assert.equal(lessonCounts({ status: "in_progress", stars: 3 }, false), false);
+test("a study lesson counts after three minutes inside it; a spoken one once it is finished", () => {
+  const time = (seconds: number) => ({ seconds, at: "2026-12-27T10:00:00Z" });
+  assert.equal(lessonCounts({ status: "in_progress", study_time: time(179) }, true), false);
+  assert.equal(lessonCounts({ status: "completed", study_time: time(180) }, true), true);
+  // Its exercises alone do not finish it.
+  assert.equal(lessonCounts({ status: "completed", study_time: null }, true), false);
+  assert.equal(lessonCounts({ status: "completed" }, false), true);
+  assert.equal(lessonCounts({ status: "in_progress" }, false), false);
 });

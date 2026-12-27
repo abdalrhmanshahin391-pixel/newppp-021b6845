@@ -2345,10 +2345,12 @@ ring (it pops in once, still under reduced motion) and «مخلّص» under its 
 level's count follow both colours, and a page opens with whichever colour is ahead. A words stop is
 finished when every word and sentence came right, mistakes redone («أعد غلطاتي بس»); the result shows
 what is left on amber and the tick on green (`.pwp-finish`), and the database checks the list of words
-before it keeps the stop (`complete_path_words`). A study lesson is finished by its own written
-exercises: a 52px strip over the guide (`LessonPracticeBar`) opens them in the exercise window, the
-server marks them, and the lesson counts once every part is passed (two stars or more). If the finished
-stops can't be read, no words stop is locked.
+before it keeps the stop (`complete_path_words`). A study lesson is finished by three
+minutes inside it (`src/lib/study/study-time.ts`): a 60px strip over the guide (`LessonPracticeBar`)
+counts them down in a 48px green ring («2:41»), only while the page is on screen, and keeps them in the
+learner's progress row so a break or a reload loses nothing; at zero the ring turns into the tick with
+«للمسار» beside it. The lesson's own written exercises open from the same strip and are optional. If
+the finished stops can't be read, no words stop is locked.
 
 **Levels (Nov 2026).** A lesson's level is its book's level (`rita_curricula.level`, A1–C2, set by
 the admin under «أدوات متقدمة» → «مستوى الكتاب»). The road is cut into one section per level
