@@ -11,6 +11,7 @@ import {
 import { currentUiLanguage, type UiLanguage } from "@/lib/ui-language";
 import { MAX_PHRASE_CHARS } from "@/lib/rita-phrase";
 import { availableActions, type StudyAction } from "@/lib/study/study-actions";
+import { hasJapanese } from "@/lib/book-japanese";
 import { bookSelectionKind, canMakeCards, canTranslate } from "@/lib/books-reader";
 import { canGist } from "@/lib/book-helper-prompt";
 
@@ -61,7 +62,8 @@ export function bookActions(quote: string): StudyAction[] {
       (action) =>
         BOOK_TOOLS.includes(action) &&
         (action !== "meaning" ||
-          (/[A-Za-zÀ-ÿԱ-և]/.test(quote) && quote.length <= MAX_PHRASE_CHARS)),
+          ((/[A-Za-zÀ-ÿԱ-և]/.test(quote) || hasJapanese(quote)) &&
+            quote.length <= MAX_PHRASE_CHARS)),
     ),
     // A long paragraph still makes cards (its important words or its sentences), and a short
     // paragraph is still explained simply («فهّمني»).

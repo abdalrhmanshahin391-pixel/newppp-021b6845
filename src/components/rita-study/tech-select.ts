@@ -8,9 +8,10 @@
 // Every selected word gets a thin glowing box, joined to the next one by a wire that runs through
 // the gap between lines, and each new word makes a short arcade "ti".
 
+import { hasJapanese, japaneseBreak, japaneseWords } from "@/lib/book-japanese";
 import { blip, chirp, primeSound } from "./tech-sound";
 
-type Caret = { node: Text; offset: number };
+type Caret = { node: Text; offset: number; x: number };
 type Word = { node: Text; start: number; end: number };
 
 const WORD_CHAR = /[\p{L}\p{N}'’-]/u;
@@ -44,7 +45,37 @@ function caretAt(doc: Document, x: number, y: number, scope: string): Caret | nu
   if (!node || node.nodeType !== Node.TEXT_NODE) return null;
   if (!(node.parentElement?.closest(scope) ?? null)) return null;
   if (node.parentElement?.closest("[aria-hidden='true'], input, textarea, select")) return null;
-  return { node: node as Text, offset };
+  return { node: node as Text, offset, x };
+}
+
+/**
+ * The words of a text and where they are. Japanese has no spaces between them, so they are found;
+ * where the text itself says where its words end (the lessons' unseen signs), that is kept.
+ */
+function wordsOf(text: string): { start: number; end: number }[] {
+  const runs = [...text.matchAll(WORDS)].map((match) => ({
+    start: match.index ?? 0,
+    end: (match.index ?? 0) + match[0].length,
+  }));
+  if (!hasJapanese(text) || text.includes("\u200b")) return runs;
+  return runs.flatMap(({ start, end }) => {
+    const run = text.slice(start, end);
+    if (!hasJapanese(run)) return [{ start, end }];
+    return japaneseWords(run).map(({ word, index }) => ({
+      start: start + index,
+      end: start + index + word.length,
+    }));
+  });
+}
+
+/** The letter under the finger: a caret stands before or after it, whichever is nearer. */
+function letterAt({ node, offset, x }: Caret): number {
+  if (offset === 0) return 0;
+  const range = node.ownerDocument.createRange();
+  range.setStart(node, offset - 1);
+  range.setEnd(node, offset);
+  const box = range.getBoundingClientRect();
+  return x >= box.left && x < box.right ? offset - 1 : offset;
 }
 
 /** The whole word around a caret (or null when the caret sits between words). */
@@ -59,6 +90,11 @@ function wordAt(caret: Caret): Word | null {
     if (end < text.length && WORD_CHAR.test(text[end])) end += 1;
     else return null;
     while (end < text.length && WORD_CHAR.test(text[end])) end += 1;
+  }
+  if (hasJapanese(text.slice(start, end))) {
+    const at = letterAt(caret);
+    const word = wordsOf(text).find((item) => at >= item.start && at < item.end);
+    return word ? { node: caret.node, ...word } : null;
   }
   return { node: caret.node, start, end };
 }
@@ -100,11 +136,20 @@ function sentenceRange(doc: Document, caret: Caret): Range | null {
   if (!here) return null;
   const at = here.at + caret.offset;
   let start = at;
-  while (start > 0 && !(SENTENCE_END.test(full[start - 1]) && /\s/.test(full[start] ?? " ")))
+  while (
+    start > 0 &&
+    !(SENTENCE_END.test(full[start - 1]) && /\s/.test(full[start] ?? " ")) &&
+    !japaneseBreak(full, start)
+  )
     start -= 1;
   let end = at;
-  while (end < full.length && !SENTENCE_END.test(full[end])) end += 1;
-  if (end < full.length) end += 1;
+  while (
+    end < full.length &&
+    !SENTENCE_END.test(full[end]) &&
+    !(end > start && japaneseBreak(full, end))
+  )
+    end += 1;
+  if (end < full.length && SENTENCE_END.test(full[end])) end += 1;
   while (start < end && /\s/.test(full[start])) start += 1;
   while (end > start && /\s/.test(full[end - 1])) end -= 1;
   if (start >= end) return null;
@@ -139,11 +184,11 @@ function wordBoxes(doc: Document, range: Range): DOMRect[][] {
     if (!range.intersectsNode(text)) continue;
     const from = text === range.startContainer ? range.startOffset : 0;
     const to = text === range.endContainer ? range.endOffset : text.data.length;
-    const slice = text.data.slice(from, to);
-    for (const match of slice.matchAll(WORDS)) {
+    for (const word of wordsOf(text.data)) {
+      if (word.end <= from || word.start >= to) continue;
       const piece = doc.createRange();
-      piece.setStart(text, from + (match.index ?? 0));
-      piece.setEnd(text, from + (match.index ?? 0) + match[0].length);
+      piece.setStart(text, Math.max(from, word.start));
+      piece.setEnd(text, Math.min(to, word.end));
       const rects = [...piece.getClientRects()].filter((r) => r.width > 0 && r.height > 0);
       if (rects.length) words.push(rects);
       if (words.length >= MAX_FX_WORDS) return words;
@@ -364,7 +409,7 @@ export function attachTechSelect(options: {
     }
     select(doc, range);
     pressed.range = range;
-    const count = (range.toString().match(WORDS) ?? []).length;
+    const count = wordsOf(range.toString()).length;
     if (count !== pressed.count) blip();
     pressed.count = count;
     paint(range);
