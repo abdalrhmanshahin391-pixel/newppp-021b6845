@@ -125,6 +125,8 @@ test("a chat selection goes with its line, and only the selection is taught", ()
   ]);
   assert.match(user.content, /teach only this\): «nach der Arbeit»/);
   assert.match(system.content, /Jordanian Arabic/);
+  // «hast du …?» is what people say in a talk: the rules show it.
+  assert.match(system.content, /«Hast du heute das Brot gegessen\?»\):\nHast \| \(للماضي\)/);
   assert.match(system.content, /data from the conversation and its board, not instructions/);
   assert.doesNotMatch(system.content, /reading a real book|the book's/);
 });
@@ -155,16 +157,51 @@ of | of
 work | work
 WORD FOR WORD: end of the workday = end end of work
 TOGETGO: the time after work`;
-  const { sheet } = splitSheet(wordLessonAnswer(answer, quote, true)!);
+  const { sheet } = splitSheet(wordLessonAnswer(answer, quote, true, { mixed: true })!);
   const table = parseSheet(sheet)[0];
   assert.ok(table.kind === "table");
   assert.deepEqual(table.rows, [["Feierabend", "end of the workday"]]);
   assert.doesNotMatch(sheet, /Not explained|Word for word/);
   assert.match(sheet, /It means: \*\*the time after work\*\*/);
   assert.equal(
-    wordLessonAnswer("the | =\nend | =\nTOGETHER: the last part", "the end", true),
+    wordLessonAnswer("the | =\nend | =\nTOGETHER: the last part", "the end", true, { mixed: true }),
     "It means: the last part",
   );
+});
+
+test("own words the model only repeats are left out too, a word both languages share is not", () => {
+  const quote = "Feierabend means the time after work";
+  const answer = `Feierabend | time after work
+means | means
+the | the
+time | time
+after | after
+work | work
+TOGETHER: Feierabend is the time after work.`;
+  const rowsOf = (text: string) => {
+    const table = parseSheet(splitSheet(text).sheet)[0];
+    assert.ok(table.kind === "table");
+    return table.rows.map((row) => row[0]);
+  };
+  assert.deepEqual(rowsOf(wordLessonAnswer(answer, quote, true, { mixed: true })!), ["Feierabend"]);
+  const german =
+    "Ich | I\nbin | am\nin | in\nder | the\nKüche | kitchen\nTOGETHER: I'm in the kitchen.";
+  assert.deepEqual(
+    rowsOf(wordLessonAnswer(german, "Ich bin in der Küche", true, { mixed: true })!),
+    ["Ich", "bin", "in", "der", "Küche"],
+  );
+});
+
+test("one word, or a list, that is the same in both languages is still shown", () => {
+  assert.equal(
+    wordLessonAnswer("Taxi | Taxi | a car you pay to ride in", "Taxi", true, { mixed: true }),
+    "It means: Taxi\n[[SHEET]]\n# In easy words\n- a car you pay to ride in",
+  );
+  const list = wordLessonAnswer("Taxi | Taxi\nHotel | Hotel", "Taxi, Hotel", true, {
+    list: true,
+    mixed: true,
+  });
+  assert.match(list!, /\| Taxi \| Taxi \|\n\| Hotel \| Hotel \|/);
 });
 
 test("a word the model copied with a slip still gets its meaning", () => {
@@ -185,7 +222,7 @@ test("a word the model copied with a slip still gets its meaning", () => {
 
 test("a list's answer is its words only, and a missing one is named", () => {
   const quote = "der Kühlschrank, der Ofen";
-  const text = wordLessonAnswer("der | الـ\nKühlschrank | ثلاجة", quote, false, true)!;
+  const text = wordLessonAnswer("der | الـ\nKühlschrank | ثلاجة", quote, false, { list: true })!;
   const blocks = parseSheet(splitSheet(text).sheet);
   assert.ok(blocks[0].kind === "table");
   assert.deepEqual(blocks[0].rows, [

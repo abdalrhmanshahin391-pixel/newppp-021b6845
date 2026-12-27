@@ -151,7 +151,7 @@ export const boardExplain = createServerFn({ method: "POST" })
           String(json?.choices?.[0]?.message?.content ?? "").trim(),
           data.quote,
           explainsInEnglish(data.language, data.learner),
-          data.list,
+          { list: data.list, mixed: data.learner === "en" },
         );
         return text ? { ok: true, text: text.slice(0, 8000) } : late;
       } catch {
