@@ -439,7 +439,10 @@ export function PhraseDialog({
                 className="mt-2 text-sm font-semibold text-[var(--pp-accent-text)]"
               >
                 {noVoice ??
-                  lt("تعذّر تشغيل الصوت الآن. حاول مرة ثانية.", "The sound didn't play. Try again.")}
+                  lt(
+                    "تعذّر تشغيل الصوت الآن. حاول مرة ثانية.",
+                    "The sound didn't play. Try again.",
+                  )}
               </p>
             )}
           </div>
