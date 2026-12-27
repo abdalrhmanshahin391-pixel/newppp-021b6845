@@ -142,7 +142,7 @@ function readingOf(run: string, before: string, after: string): string | undefin
   return usual;
 }
 
-const seen = (text: string) => text.replace(/[\s\u200b]+/g, "");
+const seen = (text: string) => text.replace(/[\s\u200b\u200e\u200f\u2066-\u2069]+/g, "");
 
 /** A text in pieces, each run of kanji with its reading where it is known. */
 export function readPieces(text: string): Piece[] {

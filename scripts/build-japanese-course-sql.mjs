@@ -136,7 +136,7 @@ export { mentioned, noted, unread };
 // ---------- the table of readings ----------
 
 export const READINGS_FILE = join(SOURCE, "..", "..", "src", "lib", "japanese-readings.ts");
-const seen = (text) => text.replace(/[\s\u200b]+/g, "");
+const seen = (text) => text.replace(/[\s\u200b\u200e\u200f\u2066-\u2069]+/g, "");
 
 /**
  * The readings of every noted text as one small table: a run's usual reading, and for the others the
