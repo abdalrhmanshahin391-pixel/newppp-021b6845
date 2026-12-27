@@ -839,72 +839,9 @@
   }
 }
 
-/* «اسمع» on the card's corner, over both faces: a soft pill, black while it speaks (the other way
-   round on the black face). It is beside the flipping button, not in it, so it never flips the card. */
+/* The card with its «اسمع» button (CardListen.tsx). */
 .st-card {
   position: relative;
-}
-.st-listen {
-  position: absolute;
-  z-index: 1;
-  inset-block-start: 10px;
-  inset-inline-end: 10px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 44px;
-  padding: 0 16px 0 14px;
-  border-radius: 999px;
-  background: var(--st-soft, #f4f4f5);
-  color: var(--st-ink, #121212);
-  font-size: 15px;
-  font-weight: 500;
-  cursor: pointer;
-  touch-action: manipulation;
-  -webkit-tap-highlight-color: transparent;
-  transition:
-    background-color 0.15s ease,
-    transform 0.12s ease;
-}
-.st-listen:active {
-  transform: scale(0.96);
-}
-.st-listen[data-playing] {
-  background: var(--st-ink, #121212);
-  color: #fff;
-}
-.st-listen[data-playing] svg {
-  animation: st-listen-pulse 0.9s ease-in-out infinite alternate;
-}
-.st-deck[data-revealed] .st-listen {
-  background: #2a2a2f;
-  color: #fff;
-}
-.st-deck[data-revealed] .st-listen[data-playing] {
-  background: #fff;
-  color: var(--st-ink, #121212);
-}
-@media (hover: hover) and (pointer: fine) {
-  .st-listen:not([data-playing]):hover {
-    background: #e9e9ec;
-  }
-  .st-deck[data-revealed] .st-listen:not([data-playing]):hover {
-    background: #3a3a40;
-  }
-}
-@keyframes st-listen-pulse {
-  to {
-    opacity: 0.45;
-  }
-}
-.st-listen-note {
-  margin: 10px 0 0;
-  color: var(--st-muted, #5f5f67);
-  font-size: 14px;
-  text-align: center;
-}
-.st-listen-note:empty {
-  margin: 0;
 }
 
 /* Moving between cards: a hairline round button back, a black one forward, dots between. */
@@ -976,9 +913,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .st-listen[data-playing] svg {
-    animation: none;
-  }
   .st-flip-inner,
   .st-deck-bar i,
   .st-deck-dots i {
