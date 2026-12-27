@@ -487,6 +487,9 @@
     min-height: 0;
     padding: 6px 12px;
   }
+  .sh-act[data-three] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 @media (max-width: 480px) {
   .sh-wrap {
@@ -515,7 +518,6 @@
   }
   .sh-step .sh-dates {
     font-size: 13.5px;
-    white-space: nowrap;
   }
   .sh-step .sh-dates > span {
     gap: 5px;
@@ -534,6 +536,22 @@
   }
   .sh .sh-act .sh-go {
     gap: 10px;
+  }
+  /* Three side by side: the picture over its name, and how many cards is said right above them. */
+  .sh .sh-act[data-three] .sh-go {
+    flex-direction: column;
+    gap: 3px;
+    padding: 6px 4px;
+    font-size: 16px;
+    line-height: 1.2;
+    text-align: center;
+  }
+  .sh-act[data-three] svg {
+    width: 23px;
+    height: 23px;
+  }
+  .sh-act[data-three] small {
+    display: none;
   }
   .sh-end .sh-row > * {
     width: 100%;
@@ -595,6 +613,7 @@
 .sh-dates time {
   color: var(--sh-ink);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 .sh .sh-kept h2 {
   margin-bottom: 10px;
