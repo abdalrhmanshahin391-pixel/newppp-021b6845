@@ -167,7 +167,8 @@ test("a very long highlight is taught up to the end of a sentence, and says so",
 
 test("a long Japanese highlight stops at 。 and names its last letters", () => {
   const one = "朝の六時に、小さい町の駅で、青い帽子の駅員が一人で電車を待っていました。";
-  const two = "そこへ、茶色いかばんを持った男の子が、お母さんといっしょに走って来て、大きい声で言いました。";
+  const two =
+    "そこへ、茶色いかばんを持った男の子が、お母さんといっしょに走って来て、大きい声で言いました。";
   const lesson = wordLesson(one + two);
   assert.equal(lesson.text, one.slice(0, -1));
   assert.equal(lesson.cut, true);

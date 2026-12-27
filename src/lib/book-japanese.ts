@@ -3,7 +3,8 @@
 // Pure, tested with node (book-japanese.test.ts).
 
 /** Kana and kanji, with the signs written inside words (々, 〆, ー). */
-const LETTERS = "\\u3005-\\u3007\\u3041-\\u3096\\u309d-\\u309f\\u30a1-\\u30fa\\u30fc-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff";
+const LETTERS =
+  "\\u3005-\\u3007\\u3041-\\u3096\\u309d-\\u309f\\u30a1-\\u30fa\\u30fc-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff";
 /** The same with Japanese punctuation, which touches the letters around it. */
 const CLOSE = `${LETTERS}\\u3001-\\u3003\\u3008-\\u3011\\u3014-\\u301f\\u30fb\\uff01-\\uff5e…—―`;
 const LETTER = new RegExp(`[${LETTERS}]`);
@@ -99,7 +100,8 @@ function partsOf(text: string): { segment: string; index: number }[] {
 const ENDING =
   /^(?:ま(?:っ|す|し|せ|した|せん|しょう|すか)?|まし(?:た|ょう|て)|ませ(?:ん|んか)|た|たい|たく|たら|たり|て|てい|ている|ていた|ていて|てる|てた|ちゃ|ちゃっ|ちゃう|ない|なかっ|なかった|なく|なくて|なけれ|なきゃ|ば|れ|れる|れば|れた|れて|られ|られる|られた|られて|せ|せる|せて|させ|させる|ず|ずに|ん|っ|った|って|ったら|う|る|し|しい|しく|しかっ|しかった|い|いた|いて|く|くて|かっ|かった|き|きい|きく|け|ける|り|え|える|ろ)$/;
 /** A verb after て that goes with it: 読んで|いる, 忘れて|しまった. */
-const HELPER = /^(?:い|いる|いた|いて|いない|いなかっ|いま|てい|しま|しまい|しまう|しまっ|しまった|くれ|くれる|くれた|もらい|もらっ|もらう|おい|おく|き|き|くる|き|みる|みて|みせ|ごらん|る)$/;
+const HELPER =
+  /^(?:い|いる|いた|いて|いない|いなかっ|いま|てい|しま|しまい|しまう|しまっ|しまった|くれ|くれる|くれた|もらい|もらっ|もらう|おい|おく|き|き|くる|き|みる|みて|みせ|ごらん|る)$/;
 const HIRAGANA = /^[\u3041-\u3096ー]+$/;
 const KATAKANA = /^[\u30a1-\u30faー]+$/;
 const ENDS_IN_KANJI = /[\u3005-\u3007\u3400-\u4dbf\u4e00-\u9fff]$/;
@@ -172,7 +174,8 @@ function joins(word: string, next: string, bends: boolean): boolean {
   const kanji = ENDS_IN_KANJI.test(word);
   // で|し|た, だっ|た, だ|ろう, なら|べ|ます.
   if (/(?:でし|だっ|まし)$/.test(word) && /^(?:た|ょう)/.test(next)) return true;
-  if ((word === "だ" && /^ろう/.test(next)) || (word === "なら" && /^[べび]/.test(next))) return true;
+  if ((word === "だ" && /^ろう/.test(next)) || (word === "なら" && /^[べび]/.test(next)))
+    return true;
   if (word === "で" && /^し(?:た|ょう)/.test(next)) return true;
   if (!kanji && !bends) return false;
   // Parts cut in the middle of a sound or an ending: 言っ|た, 言いま|した, くだ|さい, ござい|ます.

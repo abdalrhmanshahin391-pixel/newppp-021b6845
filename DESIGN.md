@@ -1446,6 +1446,12 @@ under its shelf (8 fixed tones in `src/lib/books.ts`). No points, coins, streaks
   The Liberation fonts of the other shelves have no Armenian letters: the PDFs are set in Noto Serif
   Armenian and the covers' titles in Noto Sans Armenian Bold (both OFL, `scripts/armenian-books/fonts`,
   embedded in every PDF). In capitals «և» becomes «ԵՎ». There is no Armenian italic, so none is used.
+- **Japanese story shelf** (`supabase/japanese-books/`, 30 books, A1 to B2, the Japanese twin of the ones
+  above): 18 new stories by Uzywa and 12 old tales and classics told again, with covers drawn the same way
+  (`scripts/japanese-books/build_covers.py`, titles in Noto Sans JP Bold). A1 and A2 are set in Klee One, a
+  school hand whose letters look as a learner writes them, B1 and B2 in Noto Serif JP (all OFL,
+  `scripts/japanese-books/fonts`, embedded). Every kanji word has its reading over it in small hiragana at
+  half the size, in every level. No italic and no word cut with a hyphen: neither exists in Japanese.
 - **Labels are black and white:** the Uzywa mark replaces every category and shelf icon; the book sheet's
   category label is a black pill with the white mark and name; shelf heads show the white mark on a small black
   square; category buttons have black dots; shelf boards and sheet backgrounds lose the category tint. Covers
