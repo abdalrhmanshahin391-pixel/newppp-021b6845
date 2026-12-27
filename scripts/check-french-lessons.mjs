@@ -490,8 +490,15 @@ if (SOUND_LINES)
   LOOKS.letters = async (page, tag) => {
     const frame = page.frameLocator("iframe");
     await frame.locator("[data-seg]").first().waitFor({ timeout: 12000 });
-    assert.match(await frame.locator("body").innerText(), /Ա ա/, tag);
     await page.waitForTimeout(900);
+    // On a phone the table of letters can open on the lesson's next page.
+    const next = page.getByRole("button", { name: /^(Next page|الصفحة الجاية)$/ });
+    const table = async () => /Ա ա/.test(await frame.locator("body").innerText());
+    if (!(await table()) && (await next.count())) {
+      await next.click();
+      await page.waitForTimeout(500);
+    }
+    assert.ok(await table(), `${tag}: the table of letters`);
     await shot(page, tag);
     checks += 1;
   };
