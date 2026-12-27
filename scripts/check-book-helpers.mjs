@@ -72,44 +72,42 @@ const PICKED = [
   {
     quote: "El teléfono estuvo callado tanto tiempo",
     rows: 6,
-    lines: `El | the | small word before "teléfono"
-teléfono | phone | a thing you use to talk far away
-estuvo | was | from "estar", it tells how it was before
-callado | silent | not making any sound
-tanto | so long | shows a big amount of something
-tiempo | time | how long something lasts
-
-WORD FOR WORD: the phone was silent so long time
-TOGETHER: The phone stayed quiet for a very long time.`,
+    lines: `El | the
+teléfono | phone
+estuvo | was
+callado | silent
+tanto | so much
+tiempo | time
+WORD FOR WORD: the phone was silent so much time
+TOGETHER: The phone was silent for a long time.`,
   },
   {
     quote: "estuvo",
     rows: 0,
-    lines: `estuvo | was | from "estar" (to be), it already happened`,
+    lines: `estuvo | was | describes a past condition`,
   },
   {
     quote:
       "Contó la historia sin adornos, como quien abre un reloj y enseña las piezas. Su mujer había muerto. Pilar quería que él vendiera la casa y se fuera a vivir con ella. Él dijo que no. Ella insistió.",
     rows: 18,
-    lines: `Contó | told | from "contar" (to tell), past action
-la | the | small word before "historia"
-historia | story | a tale you hear or read
-sin | without | takes away what comes after
-adornos | decorations | things that make something pretty
-como | like | shows a comparison
-quien | who | a person doing something
-abre | opens | from "abrir" (to open), present action
-un | a | small word before "reloj"
-reloj | clock | a thing that tells time
-y | and | joins two actions together
-enseña | shows | from "enseñar" (to show), present action
-las | the | small word before "piezas"
-piezas | pieces | parts of something
-Su | his | shows who owns "mujer"
-mujer | wife | a woman married to him
-había | had been | from "haber" (to have), past state
-muerto | dead | from "morir" (to die), finished
-
+    lines: `Contó | told
+la | the
+historia | story
+sin | without
+adornos | decorations
+como | like
+quien | who
+abre | opens
+un | a
+reloj | clock
+y | and
+enseña | shows
+las | the
+piezas | parts
+Su | his
+mujer | wife
+había | had
+muerto | dead
 TOGETHER: He told the story plainly, like someone opening a clock and showing its parts. His wife was dead.`,
   },
 ];
@@ -348,6 +346,7 @@ try {
     assert.doesNotMatch(await page.locator(".uz-rc-chat").innerText(), /\[\[SHEET\]\]/, name);
     for (const [i, { rows }] of PICKED.entries())
       assert.equal(await answers.nth(i).locator("tbody tr").count(), rows, `${name}: words ${i}`);
+    assert.equal(await answers.first().locator("th").count(), 2, `${name}: word and meaning only`);
     const cut = await page.locator(".uz-rc-rita td.is-label").evaluateAll((cells) =>
       cells
         .filter((cell) => {
