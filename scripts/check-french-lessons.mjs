@@ -576,6 +576,9 @@ const LOOKS = {
         `${tag}: a reading for its kanji`,
       );
       if (await readings.count()) {
+        // The page turns them on a moment after the sheet opens.
+        if (READINGS)
+          await frame.locator("html[data-sounds]").waitFor({ state: "attached", timeout: 5000 });
         const display = await readings
           .first()
           .evaluate((element) => getComputedStyle(element).display);

@@ -370,12 +370,21 @@ const TOPIC =
   /^((?:に|で|と|へ|から|まで|より|ので|こんにち|こんばん|それで|または|もしく|あるい)?)は$/;
 const NEGATIVE = /^では(?=あり|な|い)/;
 
+/** Words where さん is not said to a person by name. */
+const FAMILY =
+  /^(?:お?(?:かあ|とう|にい|ねえ|じい|ばあ|く|じ|ば|まわり|いしゃ|はなや)|たく|みな)さん$/;
+
 function word(pieces: Piece[]): string {
   const kana = pieces.map((piece) => piece.reading ?? piece.text);
   const whole = kana.join("");
   const topic = TOPIC.exec(whole);
   if (topic) return `${latin(topic[1])}wa`;
   if (whole === "へ") return "e";
+  // «ありがとうございます» is said as two words, and a name keeps its さん apart: Tanaka-san.
+  const thanks = /^(.+)(ございま(?:す|した))$/.exec(whole);
+  if (thanks) return `${latin(thanks[1])} ${latin(thanks[2])}`;
+  const called = pieces.length === 1 && /^(.+)さん$/.exec(whole);
+  if (called && !FAMILY.test(whole)) return `${latin(called[1])}-san`;
   if (NEGATIVE.test(whole)) return `dewa ${latin(whole.slice(2))}`;
   // A long vowel never runs from a kanji into the ending written after it: 思う is omou.
   return kana.map(latin).join("");
