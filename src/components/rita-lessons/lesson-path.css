@@ -1073,7 +1073,9 @@ a.lp-edit {
   z-index: 3;
 }
 
+/* Nearer its stop, clear of «مخلّص» under the stop above. */
 .lp-here.is-next {
+  top: -16px;
   background: #b45309;
 }
 .lp-node[data-state="next"] .lp-disc {
