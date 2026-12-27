@@ -30,10 +30,15 @@ const spanish = JSON.parse(
   readFileSync(new URL("supabase/spanish-books/books.json", root), "utf8"),
 ) as { books: { slug: string }[] };
 
+const armenian = JSON.parse(
+  readFileSync(new URL("supabase/armenian-books/books.json", root), "utf8"),
+) as { books: { slug: string }[] };
+
 test("every free starter book has its whole PDF in the site, and nothing else is there", () => {
   const dir = new URL("public/starter-books/", root);
-  // The German, French and Spanish shelves' PDFs live here too (src/lib/books-german.test.ts,
-  // books-german-medical.test.ts, books-french.test.ts and books-spanish.test.ts check them).
+  // The German, French, Spanish and Armenian shelves' PDFs live here too (books-german.test.ts,
+  // books-german-medical.test.ts, books-french.test.ts, books-spanish.test.ts and
+  // books-armenian.test.ts check them).
   // Uzywa's own books, which can be sold, do not: they are inside the server
   // (src/lib/book-store.test.ts).
   const files = readdirSync(dir).sort();
@@ -45,6 +50,7 @@ test("every free starter book has its whole PDF in the site, and nothing else is
       ...germanMedical.books.map((b) => b.slug),
       ...french.books.map((b) => b.slug),
       ...spanish.books.map((b) => b.slug),
+      ...armenian.books.map((b) => b.slug),
     ]
       .map((slug) => `${slug}.pdf`)
       .sort(),
