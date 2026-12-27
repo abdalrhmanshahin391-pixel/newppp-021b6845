@@ -160,7 +160,8 @@ export function availableActions(kind: SelectionKind): StudyAction[] {
 const CELL_ROLES: SegmentRole[] = ["cell", "label", "rowlabel"];
 const TEACHING_ROLES: SegmentRole[] = ["rule", "callout", "intro", "heading"];
 const LETTER = /\p{L}/u;
-const LATIN = /[A-Za-zÀ-ÿ]/;
+/** Letters of the languages learned here: Latin and Armenian. */
+const LATIN = /[A-Za-zÀ-ÿԱ-և]/;
 
 function words(text: string): string[] {
   return text.split(/\s+/).filter((word) => LETTER.test(word));

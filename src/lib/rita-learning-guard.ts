@@ -1,6 +1,7 @@
 // Keeps the learner's words list accurate. The language model proposes items from an
 // exchange; nothing is accepted unless the term really appears in what the learner asked
 // or in what Uzywa answered, so an invented or neighbouring word can never slip in.
+import { foldArmenian } from "./armenian.ts";
 import type { LearningItem } from "./rita-learning.ts";
 import { learningKey } from "./rita-learning.ts";
 
@@ -13,14 +14,14 @@ export function cleanTerm(raw: unknown): string {
     .normalize("NFKC")
     .replace(/[*_`~#]+/g, "")
     .replace(/[“”„"«»‹›]/g, "")
-    .replace(/^[\s.,;:!?،؛؟()[\]{}\-–—]+|[\s.,;:!?،؛؟()[\]{}\-–—]+$/g, "")
+    .replace(/^[\s.,;:!?،؛؟։՝()[\]{}\-–—]+|[\s.,;:!?،؛؟։՝()[\]{}\-–—]+$/g, "")
     .replace(/\s+/g, " ")
     .trim()
     .slice(0, 180);
 }
 
 function fold(text: string): string {
-  return text
+  return foldArmenian(text)
     .normalize("NFKD")
     .replace(/[\u064B-\u065F\u0640]/g, "")
     .replace(/[\u0300-\u036F]/g, "")

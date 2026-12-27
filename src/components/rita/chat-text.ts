@@ -10,19 +10,22 @@ export type ChatSegment =
   | { kind: "foreign"; value: string; strong?: boolean };
 
 const ARABIC_LETTER = /[ؠ-يٮ-ۓەۺ-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-ﻼ]/g;
-const LATIN_LETTER = /[A-Za-zÀ-ɏ]/g;
+// Latin letters, and Armenian ones (with the marks written inside its words): both read left to right.
+const LATIN_LETTER = /[A-Za-zÀ-ɏԱ-և]/g;
 
-const LATIN_WORD = "[A-Za-z\\u00C0-\\u024F][A-Za-z\\u00C0-\\u024F0-9'\\u2019-]*";
+const LATIN_WORD =
+  "[A-Za-z\\u00C0-\\u024F\\u0531-\\u0587][A-Za-z\\u00C0-\\u024F\\u0531-\\u05870-9'\\u2019-]*";
 // Words separated by single spaces form one phrase: "Good morning, again" is
-// two phrases split at the comma, "Guten Morgen" is one.
-const LATIN_PHRASE = new RegExp(`${LATIN_WORD}(?: ${LATIN_WORD})*`, "g");
+// two phrases split at the comma, "Guten Morgen" is one. Armenian's full stop stays with its words.
+const LATIN_PHRASE = new RegExp(`${LATIN_WORD}(?: ${LATIN_WORD})*։?`, "g");
 
 function count(text: string, pattern: RegExp) {
   return text.match(pattern)?.length ?? 0;
 }
 
 const ARABIC_WORD = new RegExp(`[^\\s]*${ARABIC_LETTER.source}[^\\s]*`, "g");
-const LATIN_WORDS = /[A-Za-z\u00C0-\u024F][A-Za-z\u00C0-\u024F0-9'\u2019-]*/g;
+const LATIN_WORDS =
+  /[A-Za-z\u00C0-\u024F\u0531-\u0587][A-Za-z\u00C0-\u024F\u0531-\u05870-9'\u2019-]*/g;
 
 /**
  * Reads right-to-left when there are Arabic words and the foreign ones are not

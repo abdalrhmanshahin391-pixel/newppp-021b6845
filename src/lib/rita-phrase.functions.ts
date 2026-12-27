@@ -4,7 +4,11 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
-import { COURSE_LANGUAGES, type CourseLanguage } from "@/lib/course-language";
+import {
+  COURSE_LANGUAGE_CODES,
+  COURSE_LANGUAGES,
+  type CourseLanguage,
+} from "@/lib/course-language";
 import {
   MAX_PHRASE_CHARS,
   allowRequest,
@@ -37,7 +41,7 @@ The keys end in _ar for historical reasons, but every value is in ENGLISH, never
 - tip_ar: one short English sentence about the hardest sound, or an empty string.
 Never add anything outside the JSON.`;
 
-/** The window in a French or Spanish lesson: the same rules, about that language. */
+/** The window in a French, Spanish or Armenian lesson: the same rules, about that language. */
 function phrasePrompt(
   learner: "ar" | "en" | undefined,
   learning: CourseLanguage | undefined,
@@ -66,8 +70,8 @@ export const explainPhrase = createServerFn({ method: "POST" })
         text: z.string().trim().min(1).max(400),
         context: z.string().trim().max(2400).optional(),
         learner: z.enum(["ar", "en"]).optional(),
-        /** Set in a French or Spanish lesson; German and English need no word about it. */
-        learning: z.enum(["fr", "es"]).optional(),
+        /** Set in a French, Spanish or Armenian lesson; German and English need no word about it. */
+        learning: z.enum(COURSE_LANGUAGE_CODES).optional(),
       })
       .parse(data),
   )

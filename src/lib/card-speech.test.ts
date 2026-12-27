@@ -48,3 +48,12 @@ test("a number is said, and an English card in a German deck is said in English"
   assert.equal(cardSpeech({ front: "Bahnhof", back: "محطة" }, "de")?.language, "de");
   assert.equal(cardSpeech({ front: "la gare", back: "المحطة" }, "fr")?.language, "fr");
 });
+
+test("an Armenian card says its Armenian side, also beside the meaning", () => {
+  assert.deepEqual(cardSpeech({ front: "տուն", back: "بيت" }, "hy"), {
+    text: "տուն",
+    language: "hy",
+  });
+  assert.equal(cardSpeech({ front: "տուն = بيت", back: "بيت" }, "hy")?.text, "տուն");
+  assert.equal(cardSpeech({ front: "the house", back: "տունը" }, "hy")?.text, "տունը");
+});
