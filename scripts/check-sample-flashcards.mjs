@@ -25,7 +25,7 @@ const params=new URLSearchParams(location.search);
 window.qaSeed=seed;
 // ?own=1: cards a learner writes, in every order, for the Listen button.
 const OWN=[
-  {id:'a',front:'das Haus',back:'بيت\nthe house'},
+  {id:'a',front:'das Haus',back:'بيت\\nthe house'},
   {id:'b',front:'مفتاح',back:'der Schlüssel'},
   {id:'c',front:'the train station',back:'Das ist der Bahnhof.'},
   {id:'d',front:'صورة',back:'رسمة'},
