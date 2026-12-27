@@ -1,6 +1,6 @@
-// The free conversation's study circle (Emith): flashcards and four-option questions from what the
-// learner selected on the grammar board or in the chat, counted by real tokens, as in the lessons.
-// Both are the learner's own conversation (Uzywa wrote the board in their call), so the selection
+// The free conversation's study circle (Emith): «فهّمني» (every selected word taught in writing, as
+// in the books), flashcards and four-option questions from what the learner selected on the grammar
+// board or in the chat, counted by real tokens, as in the lessons. The words are the learner's own conversation (Uzywa wrote the board in their call), so the selection
 // and the lines around it come from the page, capped in length (a whole table of the board fits,
 // laid out in rows: free-talk-emith.ts); the checks on what comes back are the lessons'
 // (study-practice.ts). Nothing is stored.
@@ -8,7 +8,9 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import type { EmithMeter, EmithTool } from "@/lib/emith-meter.server";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
+import { wordLessonAnswer } from "@/lib/book-word-lesson";
 import { MAX_PRACTICE_QUOTE } from "@/lib/free-talk-emith";
+import { explainsInEnglish, MAX_TALK_CONTEXT, talkExplainRequest } from "@/lib/free-talk-explain";
 import { MAX_CONTEXT_CHARS } from "@/lib/study/study-resolve";
 import {
   askPracticeModel,
@@ -92,6 +94,71 @@ function ask(
     ...(budgetMs ? { budgetMs } : {}),
   });
 }
+
+const ExplainInput = BoardInput.pick({ quote: true, learner: true }).extend({
+  /** Separate words from a table, not a text (free-talk-explain.ts). */
+  list: z.boolean().default(false),
+  context: z.string().max(MAX_TALK_CONTEXT).default(""),
+  /** The language chosen on the wheel. */
+  language: z.enum(["automatic", "ar", "en"]).default("automatic"),
+});
+export type BoardExplainResult = { ok: true; text: string } | Failure;
+
+/** «فهّمني»: every selected word with its meaning, then what they say together, in writing. */
+export const boardExplain = createServerFn({ method: "POST" })
+  .middleware([requireSupabaseAuth])
+  .inputValidator((data: unknown) => {
+    const result = ExplainInput.safeParse(data);
+    if (!result.success) throw new Error("Bad request.");
+    return result.data;
+  })
+  .handler(async ({ data, context }): Promise<BoardExplainResult> => {
+    // Subscribers only (src/lib/service-access.ts).
+    await (await import("@/lib/service-access.server")).assertServiceAccess(context);
+    const failed = (en: string, ar: string): Failure => ({
+      ok: false,
+      code: "failed",
+      message: data.learner === "en" ? en : ar,
+    });
+    const key = await practiceKey();
+    if (!key)
+      return failed(
+        "Uzywa isn't available right now. Try again in a bit.",
+        "يوزيوا مش متاحة هلأ. جرّب كمان شوي.",
+      );
+    const meter = await emithMeter(context, "talk_board");
+    if (!meter.ok) return meter;
+    return meter.run(async (fetch): Promise<BoardExplainResult> => {
+      const late = failed(
+        "Uzywa took too long to answer. Try again.",
+        "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
+      );
+      try {
+        const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+          method: "POST",
+          headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+          body: JSON.stringify(talkExplainRequest(data)),
+          signal: AbortSignal.timeout(15_000),
+        });
+        if (response.status === 429)
+          return failed(
+            "Uzywa is a little busy. Try again in a moment.",
+            "يوزيوا مشغولة شوي. جرّب كمان لحظات.",
+          );
+        if (!response.ok) return late;
+        const json = await response.json();
+        const text = wordLessonAnswer(
+          String(json?.choices?.[0]?.message?.content ?? "").trim(),
+          data.quote,
+          explainsInEnglish(data.language, data.learner),
+          data.list,
+        );
+        return text ? { ok: true, text: text.slice(0, 8000) } : late;
+      } catch {
+        return late;
+      }
+    });
+  });
 
 /** Flashcards (a word or sentence from the board and its meaning). */
 export const boardMakeCards = createServerFn({ method: "POST" })

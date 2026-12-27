@@ -1,7 +1,9 @@
 // The free conversation's study circle (FreeTalkEmith) on a plain stage, with fixture server
-// functions: no account, voice or database is contacted. Checks (Dec 18 2026): the wheel has the
-// four slices the owner kept (no «جرّبها بصوتك», «بالعربي», «ليش هيك؟», «انتبه للغلطة»), and the
-// word window («معنى ونطق») opens as a styled card at the stage's bottom right, not unstyled in
+// functions: no account, voice or database is contacted. Checks: the wheel has «فهّمني» at the top
+// (Dec 27 2026) and the four slices the owner kept (no «جرّبها بصوتك», «بالعربي», «ليش هيك؟», «انتبه
+// للغلطة»); on the real board and in the chat «فهّمني» writes every selected word with its meaning in
+// the circle's window and sends nothing to the call (the answers' lines are stand-ins, the page's
+// own code lays them out); and the word window («معنى ونطق») opens as a styled card at the stage's bottom right, not unstyled in
 // the top corner. PRINT_PREVIEW=1 prints small JPEG copies into the log.
 import assert from "node:assert/strict";
 import { build } from "esbuild";
@@ -14,10 +16,62 @@ const root = process.cwd();
 const out = resolve(root, "output/free-talk-emith");
 await mkdir(out, { recursive: true });
 
+const KITCHEN = [
+  ["ثلاجة", "fridge", "der Kühlschrank"],
+  ["فرن", "oven", "der Ofen"],
+  ["مجلى", "sink", "die Spüle"],
+  ["سكينة", "knife", "das Messer"],
+  ["صحن", "plate", "der Teller"],
+  ["معلقة", "spoon", "der Löffel"],
+];
+const words = (own, column) =>
+  `Words.\n[[SHEET]]\n# Kitchen words\n> Everyday things you find in a kitchen.\n## Words\n| ${own} | German |\n${KITCHEN.map((row) => `| ${row[column]} | **${row[2]}** |`).join("\n")}\n! Watch out: Messer is das, not der.`;
+const BOARD = { ar: words("Arabic", 0), en: words("English", 1) };
+// The model's lines for each word, as it is asked to write them (word | meaning).
+const MEANINGS = {
+  ar: {
+    der: "الـ",
+    die: "الـ",
+    das: "الـ",
+    Kühlschrank: "ثلاجة",
+    Ofen: "فرن",
+    Spüle: "مجلى",
+    Messer: "سكينة",
+    Teller: "صحن",
+    Löffel: "معلقة",
+    Ich: "أنا",
+    koche: "بطبخ",
+    heute: "اليوم",
+    mit: "مع",
+    meiner: "تبعتي",
+    Schwester: "أخت",
+  },
+  en: {
+    der: "the",
+    die: "the",
+    das: "the",
+    Kühlschrank: "fridge",
+    Ofen: "oven",
+    Spüle: "sink",
+    Messer: "knife",
+    Teller: "plate",
+    Löffel: "spoon",
+    Ich: "I",
+    koche: "cook",
+    heute: "today",
+    mit: "with",
+    meiner: "my",
+    Schwester: "sister",
+  },
+};
+const TOGETHER = { ar: "اليوم بطبخ مع أختي.", en: "I'm cooking with my sister today." };
+
 const entry = `
 import React,{useEffect,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import {FreeTalkEmith} from './src/components/rita/FreeTalkEmith';
+import {FreeTalkBoard,useBoardSide} from './src/components/rita/FreeTalkBoard';
+import {boardsFrom} from './src/lib/free-talk-board';
 import './src/components/rita/free-talk-board.css';
 import './src/components/rita/free-talk.css';
 // The line under the dock when a call fails (RitaRealtimeV3), on the page's right-to-left side.
@@ -40,6 +94,43 @@ function Page(){
       onClearBoard={()=>{}} holdRef={hold} live onAsk={(t)=>{(window.qaAsked||=[]).push(t)}}/>}
   </div>;
 }
+// The call with a word list on the real board, as RitaRealtimeV3 lays it out.
+const english=new URLSearchParams(location.search).get('learner')==='en';
+const LIST=(english?${JSON.stringify(BOARD.en)}:${JSON.stringify(BOARD.ar)});
+const boards=boardsFrom([{id:'1',role:'rita',text:LIST}]);
+function Call(){
+  const side=useBoardSide();
+  const [stage,setStage]=useState(null),[chat,setChat]=useState(null),[work,setWork]=useState(null);
+  const [pick,setPick]=useState(null),[ready,setReady]=useState(false);
+  const hold=useRef(false),handle=useRef(null);
+  useEffect(()=>{setTimeout(()=>setReady(true),50);},[]);
+  if(!ready)return null;
+  const wide=side==='side';
+  const board=<FreeTalkBoard ref={handle} boards={boards} writing={false} activeId={null} onActive={()=>{}}
+    side={side} learning="de" onClose={()=>{}} onSelection={setPick} holdRef={hold} workRef={setWork}
+    footer={wide?null:<div className="ft-board-call"><i/>{english?'Listening…':'بسمعك…'}<button type="button">{english?'Back to the chat':'رجوع للمحادثة'}</button></div>}/>;
+  return <><div ref={setStage} className="ft-stage-row" style={{height:'100vh'}}>
+    <div ref={setChat} className="ft-chat-side" style={{position:'relative'}}>
+      <div style={{display:'grid',gap:22,padding:'40px 28px',fontSize:17}}>
+        <p data-chat-line="you" dir="auto">{english?'Can you give me some kitchen words?':'أعطيني كلمات عن المطبخ'}</p>
+        <p data-chat-line="rita" dir="auto">{english?'I wrote the words on the board.':'هيني كتبتلك الكلمات على اليمين.'}</p>
+        <p data-chat-line="you" dir="auto">Ich koche heute mit meiner Schwester.</p>
+      </div></div>
+    {wide&&<><div className="ft-board-divider"><span/></div><aside className="ft-board-side">{board}</aside></>}
+  </div>
+  {!wide&&<section className="ft-board-drawer"><span className="ft-board-grip"/>{board}</section>}
+  <FreeTalkEmith host={wide?stage:work} place={wide?'stage':'sheet'} chat={chat} boardPick={pick}
+    onClearBoard={()=>handle.current?.clearSelection()} holdRef={hold} live
+    onAsk={(t)=>{(window.qaAsked||=[]).push(t)}}/></>;
+}
+// Selects whole pieces of the board, from one to another, as a finger dragged over them does.
+window.qaBoard=(from,to)=>{
+  const doc=document.querySelector('iframe').contentDocument;
+  const a=doc.querySelector('[data-seg="'+from+'"]'),b=doc.querySelector('[data-seg="'+to+'"]');
+  const range=doc.createRange();range.setStart(a,0);range.setEnd(b,b.childNodes.length);
+  const sel=doc.getSelection();sel.removeAllRanges();sel.addRange(range);
+  doc.dispatchEvent(new Event('selectionchange'));
+};
 window.qaSelect=(wanted)=>{
   const el=[...document.querySelectorAll('[data-chat-line]')].find(e=>e.textContent.includes(wanted));
   const node=el.firstChild,from=node.textContent.indexOf(wanted);
@@ -47,7 +138,7 @@ window.qaSelect=(wanted)=>{
   const sel=document.getSelection();sel.removeAllRanges();sel.addRange(range);
   document.dispatchEvent(new Event('selectionchange'));
 };
-createRoot(document.getElementById('app')).render(new URLSearchParams(location.search).has('dock')?<Dock/>:<Page/>);
+createRoot(document.getElementById('app')).render(new URLSearchParams(location.search).has('dock')?<Dock/>:new URLSearchParams(location.search).has('board')?<Call/>:<Page/>);
 `;
 
 const result = await build({
@@ -84,6 +175,9 @@ const result = await build({
           return {
             contents: [
               "export async function explainPhrase({data}){await new Promise(r=>setTimeout(r,300));return {ok:true,explanation:{lang:'de',translation_ar:'أريد',pronunciation_ar:'مُشْتِه',tip_ar:''}}}",
+              "import {wordLesson,wordLessonAnswer} from '@/lib/book-word-lesson';",
+              `const MEANINGS=${JSON.stringify(MEANINGS)},TOGETHER=${JSON.stringify(TOGETHER)};`,
+              "export async function boardExplain({data}){(window.qaExplain||=[]).push(data);await new Promise(r=>setTimeout(r,300));if(window.qaFail){window.qaFail=false;return {ok:false,code:'failed',message:'تأخرت يوزيوا بالرد. جرّب مرة ثانية.'}}const lines=wordLesson(data.quote,data.list).words.map(w=>w+' | '+MEANINGS[data.learner][w]);if(!data.list)lines.push('TOGETHER: '+TOGETHER[data.learner]);return {ok:true,text:wordLessonAnswer(lines.join('\\n'),data.quote,data.learner==='en',data.list)}}",
               "export async function boardMakeCards(){return {ok:true,cards:[]}}",
               "export async function boardMakeMcq(){return {ok:true,questions:[]}}",
               "export async function lqBoard(){return {subjects:[],subtopics:[]}}",
@@ -91,6 +185,7 @@ const result = await build({
               "export async function lqAddSubtopic(){throw new Error('Unexpected save')}",
               "export async function lqSaveStudyQuestions(){throw new Error('Unexpected save')}",
             ].join("\n"),
+            resolveDir: root,
           };
         });
       },
@@ -188,7 +283,11 @@ try {
     const slices = await page
       .locator(".st-wedge")
       .evaluateAll((els) => els.map((el) => el.getAttribute("data-service")));
-    assert.deepEqual(slices, ["meaning", "make_cards", "make_mcq", "word_by_word"], "four slices");
+    assert.deepEqual(
+      slices,
+      ["gist", "meaning", "make_cards", "make_mcq", "word_by_word"],
+      "«فهّمني» and the four slices",
+    );
     await shot(page, `${size.name}-wheel`);
 
     // A slice is clipped to its ring piece, so click its label, not the middle of its box.
@@ -219,6 +318,112 @@ try {
     assert.ok(look.top > size.height / 3, "it is not in the top corner: " + JSON.stringify(look));
     assert.ok(look.width <= 340, "it keeps its card width");
     await shot(page, `${size.name}-meaning`);
+    await context.close();
+  }
+  // «فهّمني» on the real board and in the chat.
+  for (const size of [
+    { name: "ipad", width: 1194, height: 834, learner: "ar" },
+    { name: "phone", width: 390, height: 844, learner: "ar" },
+    { name: "ipad-en", width: 1194, height: 834, learner: "en" },
+  ]) {
+    const context = await browser.newContext({
+      viewport: size,
+      hasTouch: true,
+      deviceScaleFactor: process.env.PRINT_PREVIEW ? 2 : 1,
+    });
+    await context.addInitScript((learner) => {
+      localStorage.setItem("rita_learner_language", JSON.stringify(learner));
+    }, size.learner);
+    const page = await context.newPage();
+    page.on("pageerror", (error) => errors.push(error.message));
+    await page.goto(`${origin}/?board=1&learner=${size.learner}`);
+    await page.frameLocator("iframe").locator('[data-seg="s1.r6.c2"]').waitFor();
+    await page.waitForTimeout(900);
+    const press = async (slice) => {
+      await page.locator('.st-orb[data-state="armed"]').waitFor();
+      await page.locator(".st-orb").click();
+      await page.locator(".st-wedge").first().waitFor();
+      await page.waitForTimeout(700);
+      if (slice === "gist") await shot(page, `explain-${size.name}-wheel`);
+      const label = await page.locator(`[data-service="${slice}"] .st-wedge-in`).boundingBox();
+      await page.mouse.click(label.x + label.width / 2, label.y + label.height / 2);
+    };
+    const rows = () =>
+      page
+        .locator(".ft-explain tbody tr")
+        .evaluateAll((trs) => trs.map((tr) => [...tr.children].map((td) => td.textContent)));
+
+    // The first three rows of the word list: both columns, as a finger drags over them.
+    await page.evaluate(() => window.qaBoard("s1.r1.c1", "s1.r3.c2"));
+    await press("gist");
+    await page.locator(".ft-explain-wait").waitFor();
+    await page.locator(".ft-explain table").waitFor();
+    await page.waitForTimeout(700);
+    await shot(page, `explain-${size.name}-words`);
+    const mean = MEANINGS[size.learner];
+    assert.deepEqual(
+      await rows(),
+      ["der", "Kühlschrank", "Ofen", "die", "Spüle"].map((word) => [word, mean[word]]),
+      `${size.name}: each selected word with its meaning, no word of the learner's own column`,
+    );
+    assert.equal(await page.locator(".ft-explain th").count(), 2, "word and meaning only");
+    assert.equal(await page.locator(".ft-explain li").count(), 0, "separate words have no whole");
+    const fits = await page.evaluate(() => {
+      const box = document.querySelector(".fw-frame").getBoundingClientRect();
+      const body = document.querySelector(".ft-explain");
+      return {
+        inside: box.left >= 0 && box.right <= innerWidth && box.bottom <= innerHeight,
+        sideways: body.scrollWidth > body.clientWidth,
+        cut: [...body.querySelectorAll("td.is-label")].filter((cell) => {
+          const range = document.createRange();
+          range.selectNodeContents(cell);
+          return new Set([...range.getClientRects()].map((r) => Math.round(r.top))).size > 1;
+        }).length,
+      };
+    });
+    assert.deepEqual(fits, { inside: true, sideways: false, cut: 0 }, size.name);
+
+    // The same words again: the same answer, with nothing asked.
+    await page.locator(".fw-x").click();
+    await page.waitForTimeout(700);
+    await page.evaluate(() => window.qaBoard("s1.r1.c1", "s1.r3.c2"));
+    await press("gist");
+    await page.locator(".ft-explain table").waitFor();
+    assert.equal(await page.evaluate(() => window.qaExplain.length), 1, "asked once");
+
+    if (size.name === "phone") {
+      // A failed answer says so and can be tried again.
+      await page.locator(".fw-x").click();
+      await page.waitForTimeout(700);
+      await page.evaluate(() => {
+        window.qaFail = true;
+        window.qaBoard("s1.r4.c2", "s1.r4.c2");
+      });
+      await press("gist");
+      await page.locator(".ft-explain [role=alert] button").click();
+      await page.locator(".ft-explain table").waitFor();
+      assert.deepEqual(await rows(), [
+        ["das", mean.das],
+        ["Messer", mean.Messer],
+      ]);
+    } else {
+      // A sentence of the chat: its words, then what it says.
+      await page.locator(".fw-x").click();
+      await page.waitForTimeout(700);
+      await page.evaluate(() => window.qaSelect("Ich koche heute mit meiner Schwester."));
+      await press("gist");
+      await page.locator(".ft-explain li").first().waitFor();
+      await page.waitForTimeout(700);
+      await shot(page, `explain-${size.name}-sentence`);
+      assert.equal((await rows()).length, 6);
+      assert.ok((await page.locator(".ft-explain").innerText()).includes(TOGETHER[size.learner]));
+      // The practice takes the window back.
+      await page.evaluate(() => window.qaBoard("s1.r1.c1", "s1.r3.c2"));
+      await press("make_mcq");
+      await page.locator(".st-practice-window").waitFor();
+      assert.equal(await page.locator(".ft-explain").count(), 0);
+    }
+    assert.equal(await page.evaluate(() => window.qaAsked), undefined, "the call hears nothing");
     await context.close();
   }
   for (const size of [

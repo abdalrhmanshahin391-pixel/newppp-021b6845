@@ -34,7 +34,7 @@ const LATIN = /[A-Za-zÀ-ÿ]/;
 type Piece = Pick<GuideSegment, "seg" | "block" | "role" | "lang" | "text">;
 
 /** Cells of a table (its head too, and its heading at most), more than one: a table selection. */
-function tableOnly(pieces: Piece[]): boolean {
+export function isBoardTable(pieces: Pick<Piece, "role">[]): boolean {
   const cells = pieces.filter((piece) => CELL_ROLES.has(piece.role)).length;
   return (
     cells > 1 && pieces.every((piece) => CELL_ROLES.has(piece.role) || piece.role === "heading")
@@ -53,10 +53,10 @@ export function classifyBoardSelection(input: { exact: string; segments: Piece[]
   if (exact.length > BOARD_MAX_SELECTION_CHARS || pieces.length > BOARD_MAX_PIECES)
     return "too_long";
   const blocks = new Set(pieces.map((piece) => piece.block));
-  if (exact.length <= MAX_SELECTION_CHARS && blocks.size <= 3 && !tableOnly(pieces))
+  if (exact.length <= MAX_SELECTION_CHARS && blocks.size <= 3 && !isBoardTable(pieces))
     return classifySelection(input);
   if (pieces.every((piece) => piece.lang === "ar") || !LATIN.test(exact)) return "arabic_only";
-  if (tableOnly(pieces)) return "table_cells";
+  if (isBoardTable(pieces)) return "table_cells";
   return "multi_block";
 }
 
@@ -103,7 +103,8 @@ export function selectionHint(
 ): string | undefined {
   if (learner === "en") {
     if (kind === "word") return "To see how it's built, select a sentence or phrase.";
-    if (kind === "sentence") return "For the meaning or why the form, select a word or phrase in it.";
+    if (kind === "sentence")
+      return "For the meaning or why the form, select a word or phrase in it.";
     if (kind === "too_long")
       return where === "chat"
         ? "That's a big selection: pick one sentence or a shorter part."
@@ -162,7 +163,7 @@ export function boardSource(
       : undefined;
   if (!selectionMatches(exact, chosen, parts)) return null;
   const context = buildStudyContext(content, all, chosen, action, []);
-  if (!tableOnly(chosen)) return { quote: exact, spoken: exact, context };
+  if (!isBoardTable(chosen)) return { quote: exact, spoken: exact, context };
   // A table: its heading, then each row on its own line with its cells joined (the head row too).
   const lines: string[] = [];
   for (const block of new Set(chosen.map((segment) => segment.block))) {
