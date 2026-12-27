@@ -315,8 +315,8 @@ export function WordStopEditor({
           </p>
         ) : !books.data?.length ? (
           <p className="text-[14px] text-[var(--pp-muted)]">
-            ما في كتب {language.toUpperCase()} إلها صفحات مقروءة. أضف كتاب واقرأ صفحاته أولاً، أو
-            أضف الكلمات بإيدك من تحت.
+            ما في كتب {language.toUpperCase()} إلها صفحات مقروءة. أضف كتاب واقرأ صفحاته أولاً، أو أضف
+            الكلمات بإيدك من تحت.
           </p>
         ) : (
           <>
@@ -797,8 +797,8 @@ export function WordStopEditor({
       <fieldset className="grid gap-2 rounded-xl border border-[var(--pp-line)] p-3">
         <legend className="px-1 text-[15px] font-bold">التمارين بهاي المحطة</legend>
         <p className="text-[13px] text-[var(--pp-muted)]">
-          المتعلم بيتعرّف على كل كلمة وجملة أول (صوت، معنى، مثال)، وبعدين بيحل التمارين اللي
-          بتختارها هون.
+          المتعلم بيتعرّف على كل كلمة وجملة أول (صوت، معنى، مثال)، وبعدين بيحل التمارين اللي بتختارها
+          هون.
         </p>
         <div className="grid gap-1.5 sm:grid-cols-2">
           {WORD_EXERCISES.map((exercise) => {
@@ -840,7 +840,9 @@ export function WordStopEditor({
         <p className="rounded-xl bg-[#fff6e5] p-3 text-[13px] text-[#6b4100]">
           {language === "hy"
             ? "صوت الموقع ما بيحكي أرمني. الكلمات بتنحكى بس على جهاز فيه صوت أرمني، وغيره بيشوف اللفظ مكتوب بدون تمرين الاستماع."
-            : "صوت الموقع بيحكي الألماني والإنجليزي. بهاي اللغة بتنحكى الكلمات بصوت المتصفح."}
+            : language === "ja"
+              ? "صوت الموقع ما بيحكي ياباني. الكلمات بتنحكى بصوت الجهاز الياباني، وهو موجود بمعظم الأجهزة. الجهاز اللي ما فيه بيشتغل بدون تمرين الاستماع."
+              : "صوت الموقع بيحكي الألماني والإنجليزي. بهاي اللغة بتنحكى الكلمات بصوت المتصفح."}
         </p>
       )}
       {progress && (
