@@ -13,6 +13,8 @@ import type { Feedback, LessonStep } from "@/lib/rita-lesson-engine";
 import type { PublicItem } from "@/lib/rita-lesson-grader";
 import { ChatText } from "@/components/rita/ChatText";
 import type { LessonRunHandle } from "./useLessonRun";
+import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "./ArmenianSound";
+import { armenianText } from "@/lib/armenian";
 import { learnerLessonText as lx, learnerText as lt } from "@/lib/learner-language";
 
 /** How long a settled answer stays on screen before the next question, unless "Next" is pressed. */
@@ -56,6 +58,7 @@ export function ExerciseWindow({ run, alone }: { run: LessonRunHandle; alone?: A
   const windowRef = useRef<HTMLDivElement>(null);
   const open = alone ? alone.open : exerciseOpen(step) || held !== null;
   const shown = held?.step ?? step;
+  const armenian = useArmenianSound(run.view?.title);
 
   // The question on screen and what the learner picked, so a finished question can stay visible
   // with its result however it finished (an answer, a reveal, or later a spoken answer).
@@ -122,38 +125,49 @@ export function ExerciseWindow({ run, alone }: { run: LessonRunHandle; alone?: A
                 {lt("نتيجة تمارين الدرس", "The lesson's practice result")}
               </Dialog.Title>
             ) : (
-              <WindowHeader step={shown} busy={run.busy} onPause={close} />
+              <WindowHeader step={shown} busy={run.busy} onPause={close}>
+                {armenianText(run.view?.title ?? "") && (
+                  <SoundSwitch
+                    on={armenian.on}
+                    onToggle={armenian.toggle}
+                    label={lt("اللفظ", "Sound")}
+                    hint={lt("الكلمات بحروف لاتينية", "The words in Latin letters")}
+                  />
+                )}
+              </WindowHeader>
             )}
             <div className="rita-ex-body">
-              {held ? (
-                <QuestionView
-                  key={`held-${held.item.id}`}
-                  item={held.item}
-                  step={held.step}
-                  run={run}
-                  held={held}
-                  onNext={() => setHeld(null)}
-                />
-              ) : step.phase === "section_result" ? (
-                <SectionResult step={step} run={run} />
-              ) : step.item ? (
-                <QuestionView
-                  key={`${step.item.id}-${step.tries}`}
-                  item={step.item}
-                  step={step}
-                  run={run}
-                  held={null}
-                  onChoose={(chosen) => {
-                    lastChosen.current = chosen;
-                  }}
-                />
-              ) : alone ? (
-                finished ? (
-                  alone.finish
-                ) : (
-                  <Between run={run} />
-                )
-              ) : null}
+              <ArmenianSounds on={armenian.on}>
+                {held ? (
+                  <QuestionView
+                    key={`held-${held.item.id}`}
+                    item={held.item}
+                    step={held.step}
+                    run={run}
+                    held={held}
+                    onNext={() => setHeld(null)}
+                  />
+                ) : step.phase === "section_result" ? (
+                  <SectionResult step={step} run={run} />
+                ) : step.item ? (
+                  <QuestionView
+                    key={`${step.item.id}-${step.tries}`}
+                    item={step.item}
+                    step={step}
+                    run={run}
+                    held={null}
+                    onChoose={(chosen) => {
+                      lastChosen.current = chosen;
+                    }}
+                  />
+                ) : alone ? (
+                  finished ? (
+                    alone.finish
+                  ) : (
+                    <Between run={run} />
+                  )
+                ) : null}
+              </ArmenianSounds>
             </div>
           </Dialog.Content>
         </Dialog.Portal>
@@ -202,10 +216,12 @@ function WindowHeader({
   step,
   busy,
   onPause,
+  children,
 }: {
   step: LessonStep;
   busy: boolean;
   onPause: () => void;
+  children?: ReactNode;
 }) {
   const section = step.section;
   const progress = step.item_count ? (step.item_number - 1) / step.item_count : 1;
@@ -229,6 +245,7 @@ function WindowHeader({
               lt("تمرين", "Practice")}
           </Dialog.Title>
         </div>
+        {children}
         <button
           type="button"
           onClick={onPause}
@@ -269,6 +286,7 @@ function Prompt({ item, filled }: { item: PublicItem; filled: string }) {
     return (
       <p dir="ltr" lang="en" className="rita-ex-prompt text-center">
         {item.word}
+        <SoundLine text={item.word ?? ""} />
       </p>
     );
   }
@@ -288,6 +306,7 @@ function Prompt({ item, filled }: { item: PublicItem; filled: string }) {
       {before}
       <span className={`rita-ex-gap ${filled ? "is-filled" : ""}`}>{filled || " "}</span>
       {after ?? ""}
+      <SoundLine text={`${before}${filled || "…"}${after ?? ""}`} />
     </p>
   );
 }
@@ -398,7 +417,10 @@ function QuestionView({
                 <span className="rita-ex-key" aria-hidden="true">
                   {index + 1}
                 </span>
-                <span className="min-w-0 flex-1 text-start">{option}</span>
+                <span className="min-w-0 flex-1 text-start">
+                  {option}
+                  <SoundLine text={option} />
+                </span>
                 {pending?.kind === "choice" && pending.value === option && (
                   <Loader2 size={18} className="animate-spin" aria-hidden="true" />
                 )}
@@ -514,6 +536,7 @@ function TileBuilder({
         {words.map((word, index) => (
           <span key={`${word}-${index}`} className="rita-ex-tile is-answer">
             {word}
+            <SoundLine text={word} />
           </span>
         ))}
       </div>
@@ -548,6 +571,7 @@ function TileBuilder({
             )}
           >
             {tileText.get(id)}
+            <SoundLine text={tileText.get(id) ?? ""} />
           </button>
         ))}
       </div>
@@ -561,6 +585,7 @@ function TileBuilder({
             onClick={() => onPlace(tile.id)}
           >
             {tile.text}
+            <SoundLine text={tile.text} />
           </button>
         ))}
       </div>

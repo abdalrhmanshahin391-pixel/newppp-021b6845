@@ -62,7 +62,7 @@ export function PhraseDialog({
   context?: string;
   /** A non-modal study card with one pronunciation action. */
   compact?: boolean;
-  /** Set in a French or Spanish lesson: the meaning is asked for that language, and the browser says it. */
+  /** Set in a French, Spanish or Armenian lesson: the meaning is asked for that language, and the browser says it. */
   learning?: CourseLanguage;
   onClose: () => void;
   onPlayingChange?: (playing: boolean) => void;
@@ -152,8 +152,11 @@ export function PhraseDialog({
     };
   }, [explainFn, text, context, cacheContext, english, learning, attempt]);
 
-  // In a French or Spanish lesson the browser's voice can say a phrase before (or without) its meaning.
+  // In a French, Spanish or Armenian lesson the browser's voice can say a phrase before (or without) its meaning.
   const course = explanation?.lang === "en" ? undefined : learning;
+  // Few devices have an Armenian voice, so trying again would not help.
+  const noVoice =
+    course === "hy" ? lt("هالجهاز ما فيه صوت أرمني.", "This device has no Armenian voice.") : null;
   const lang =
     course || explanation?.lang === "en"
       ? "en"
@@ -309,10 +312,11 @@ export function PhraseDialog({
         </button>
         {audioError && (
           <p className="st-meaning-muted" role="alert">
-            {lt(
-              "تعذّر تشغيل الصوت. اضغط «اسمع النطق» للمحاولة مجددًا.",
-              "The sound didn't play. Tap Listen to try again.",
-            )}
+            {noVoice ??
+              lt(
+                "تعذّر تشغيل الصوت. اضغط «اسمع النطق» للمحاولة مجددًا.",
+                "The sound didn't play. Tap Listen to try again.",
+              )}
           </p>
         )}
       </section>
@@ -430,7 +434,11 @@ export function PhraseDialog({
                 dir={lt("rtl", "ltr")}
                 className="mt-2 text-sm font-semibold text-[var(--pp-accent-text)]"
               >
-                {lt("تعذّر تشغيل الصوت الآن. حاول مرة ثانية.", "The sound didn't play. Try again.")}
+                {noVoice ??
+                  lt(
+                    "تعذّر تشغيل الصوت الآن. حاول مرة ثانية.",
+                    "The sound didn't play. Try again.",
+                  )}
               </p>
             )}
           </div>

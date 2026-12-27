@@ -13,7 +13,7 @@ export function learningKey(item: Pick<LearningItem, "term" | "language">) {
   return `${item.language.toLowerCase().split("-")[0]}:${item.term
     .toLocaleLowerCase()
     .normalize("NFKC")
-    .replace(/[.,!?;:]+$/u, "")
+    .replace(/[.,!?;:։՝]+$/u, "")
     .replace(/\s+/gu, " ")
     .trim()}`;
 }

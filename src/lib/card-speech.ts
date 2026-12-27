@@ -31,6 +31,7 @@ const SIGNS: Record<string, { letters: RegExp; words: Set<string> }> = {
 /** Whether the line's own words show that it is in the language ("Haus" alone shows nothing). */
 function shows(line: string, language: string): boolean {
   if (language === "de" || language === "en") return languageOf(line) === language;
+  if (language === "hy") return /\p{Script=Armenian}/u.test(line);
   const signs = SIGNS[language];
   if (!signs) return false;
   const words = line.toLowerCase().match(/\p{L}+/gu) ?? [];
@@ -46,9 +47,11 @@ function sayable(raw: string): string {
     .replace(/[=→←↔|/\\_•·*#<>~]+/g, " ")
     .replace(/\s+/g, " ")
     .replace(/^[\s\-–—:،؛؟,.;?!]+/, "")
-    .replace(/[\s\-–—:،؛؟,;]+$/, "")
+    .replace(/[\s\-–—:،؛؟,;՝]+$/, "")
     .trim();
-  return (arabic ? /\p{Script=Latin}/u : /[\p{L}\p{N}]/u).test(rest) ? rest : "";
+  return (arabic ? /[\p{Script=Latin}\p{Script=Armenian}]/u : /[\p{L}\p{N}]/u).test(rest)
+    ? rest
+    : "";
 }
 
 /** What the card says in the language of its deck, or null when neither side has anything to say. */

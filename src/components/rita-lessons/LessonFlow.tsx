@@ -8,6 +8,8 @@ import type { LessonRunHandle } from "./useLessonRun";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { lessonText } from "@/lib/learner-language";
 import { LessonCardSave } from "./LessonCardSave";
+import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "./ArmenianSound";
+import { armenianText } from "@/lib/armenian";
 import { talkLessonCards, type LessonCard, type SeenLessonPart } from "@/lib/lesson-cards";
 
 type PickText = <T>(ar: T, en: T) => T;
@@ -31,6 +33,7 @@ export function LessonFlow({
   const view = run.view;
   const step = run.step;
   const cards = useSeenLessonCards(run);
+  const armenian = useArmenianSound(view?.title);
   if (!view || !step) return null;
   const english = learner === "en";
   const intro = lessonText(learner, view.intro_ar, view.intro_en);
@@ -43,6 +46,16 @@ export function LessonFlow({
       className="flex flex-col gap-4"
       aria-label={t("الدرس", "Lesson")}
     >
+      {armenianText(view.title ?? "") && (
+        <div className="flex">
+          <SoundSwitch
+            on={armenian.on}
+            onToggle={armenian.toggle}
+            label={t("اللفظ", "Sound")}
+            hint={t("الكلمات بحروف لاتينية", "The words in Latin letters")}
+          />
+        </div>
+      )}
       <SectionTrail step={step} />
       {step.offer_end && <OfferEnd run={run} />}
       {step.phase === "intro" && (
@@ -73,7 +86,11 @@ export function LessonFlow({
           />
         </article>
       )}
-      {step.phase === "explain" && <ExplainCard step={step} run={run} callActive={callActive} />}
+      {step.phase === "explain" && (
+        <ArmenianSounds on={armenian.on}>
+          <ExplainCard step={step} run={run} callActive={callActive} />
+        </ArmenianSounds>
+      )}
       {(step.phase === "guided" ||
         step.phase === "practice" ||
         step.phase === "remediation" ||
@@ -216,7 +233,10 @@ function ExplainCard({
           <tbody>
             {explain.table.map((row) => (
               <tr key={`${row.left}-${row.right}`}>
-                <th scope="row">{row.left}</th>
+                <th scope="row">
+                  {row.left}
+                  <SoundLine text={row.left} />
+                </th>
                 <td>{row.right}</td>
               </tr>
             ))}
@@ -229,6 +249,7 @@ function ExplainCard({
             <li key={example.text} className="rita-lesson-example">
               <span dir="ltr" lang="en" className="self-start font-semibold">
                 {example.text}
+                <SoundLine text={example.text} />
               </span>
               {lessonText(learner, example.note_ar, example.note_en) && (
                 <ChatText

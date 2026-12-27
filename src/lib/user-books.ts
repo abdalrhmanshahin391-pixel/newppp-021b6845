@@ -119,7 +119,7 @@ export function drawWidth(need: number): number {
 /** Right to left when most of the letters on the first page are Arabic, Persian or Hebrew. */
 export function textDirection(text: string): "ltr" | "rtl" {
   const rtl = (text.match(/[\u0590-\u08FF\uFB1D-\uFEFF]/g) ?? []).length;
-  const ltr = (text.match(/[A-Za-z\u00C0-\u024F\u0400-\u04FF]/g) ?? []).length;
+  const ltr = (text.match(/[A-Za-z\u00C0-\u024F\u0400-\u058F]/g) ?? []).length;
   return rtl > ltr ? "rtl" : "ltr";
 }
 

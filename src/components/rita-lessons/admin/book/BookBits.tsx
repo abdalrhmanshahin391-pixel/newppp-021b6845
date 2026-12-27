@@ -113,7 +113,8 @@ export function ProgressBar({ value, max, label }: { value: number; max: number;
 }
 
 // A run of Latin-script words with the punctuation that belongs to it ("Is he…?", "isn't / aren't").
-const LATIN_RUN = /-?(?:[A-Za-zÀ-ɏ][A-Za-zÀ-ɏ0-9'’…?!.,/ -]*[A-Za-zÀ-ɏ0-9'’…?!.]|[A-Za-zÀ-ɏ])/g;
+const LATIN_RUN =
+  /-?(?:[A-Za-zÀ-ɏԱ-և][A-Za-zÀ-ɏԱ-և0-9'’…?!.,։/ -]*[A-Za-zÀ-ɏԱ-և0-9'’…?!.։]|[A-Za-zÀ-ɏԱ-և])/g;
 
 /**
  * An Arabic title with English inside it ("السؤال: Is he…? Are you…?"), kept in reading order:

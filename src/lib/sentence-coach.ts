@@ -3,7 +3,7 @@
 // and professional come only when asked. An Arabic or mixed line ("say") shows how it is said in
 // the language being learned instead. Each answer costs one Emith request and is kept on the
 // device, so opening it again is free. Pure parts, tested with node (sentence-coach.test.ts).
-import { courseLanguage } from "./course-language.ts";
+import { courseLanguage, type CourseLanguage } from "./course-language.ts";
 import type { GrammarMark } from "./rita-grammar-mark.ts";
 
 /** Uzywa's mark, or "say" for a line said in Arabic (or mixing Arabic in). */
@@ -58,12 +58,13 @@ const STYLE_BRIEF: Record<CoachStyle, string> = {
 };
 
 /**
- * French and Spanish write what the ear cannot tell apart, and the speech recognition chose the
+ * These languages write what the ear cannot tell apart, and the speech recognition chose the
  * spelling: "j'ai manger" is not the learner's mistake. Empty for the other languages.
  */
-const UNHEARD: Record<"fr" | "es", string> = {
+const UNHEARD: Record<CourseLanguage, string> = {
   fr: "- Endings that sound the same in French (mangé / manger, parle / parles / parlent, et / est) were spelled by the speech recognition: never correct a difference nobody can hear.\n",
   es: "- Accents and spelling in Spanish (esta / está, el / él) come from the speech recognition: never correct a difference nobody can hear. A word or form used in Latin America is right too.\n",
+  hy: "- The language is Eastern Armenian in today's spelling. Letters that sound alike (ե / է, ո / օ, և / եվ) and the marks ՞ ՛ ՜ come from the speech recognition: never correct a difference nobody can hear.\n",
 };
 
 /** The system prompt for one answer. `first`: the correction is asked for too. */

@@ -7,7 +7,7 @@ const lineDir = (text: string) => (/[\u0600-\u06FF]/.test(text) ? "rtl" : "ltr")
 
 /** An example reads in the language it starts with ("He watches TV. يعني: …" stays left to right). */
 const exampleDir = (text: string) => {
-  const first = /[A-Za-zÀ-ÿ\u0600-\u06FF]/.exec(text)?.[0] ?? "";
+  const first = /[A-Za-zÀ-ÿԱ-և\u0600-\u06FF]/.exec(text)?.[0] ?? "";
   return /[\u0600-\u06FF]/.test(first) ? "rtl" : "ltr";
 };
 
