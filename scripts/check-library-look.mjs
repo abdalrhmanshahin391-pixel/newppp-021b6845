@@ -164,7 +164,7 @@ import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import {Route as Books} from './src/routes/books';
 window.qaDb=${JSON.stringify(DB)};
 if(new URLSearchParams(location.search).has('learner')){
-  window.qaDb.books.push(...${JSON.stringify([...readers.de, ...readers.fr, ...readers.es, ...readers.hy])});
+  window.qaDb.books.push(...${JSON.stringify([...readers.de, ...readers.fr, ...readers.es, ...readers.hy, ...readers.ja])});
   window.qaDb.book_categories.push({id:'easy',name_ar:'قصص سهلة',name_en:'Easy Readers',color:'green',icon:'book',sort:9});
 }
 // The paid side as it starts (open, no price), or with a sample price and the lock on (?store=buy).
