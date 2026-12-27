@@ -66,7 +66,8 @@ const PAGE = `هالصفحة عن: هايدي بتطلع الجبل وبتشوف
 ! Hütte مش أي بيت: هو بيت صغير من خشب بالجبل.`;
 
 // «Explain it» on what a learner selected, in English as the site is now: the model's own
-// lines (asked Dec 27 2026), made into the lesson by the site's own code. `rows` is how many words the table must teach.
+// lines (asked Dec 27 2026), made into the lesson by the site's own code. `rows` is how many
+// words the table must teach.
 const PICKED = [
   {
     quote: "El teléfono estuvo callado tanto tiempo",
@@ -347,6 +348,16 @@ try {
     assert.doesNotMatch(await page.locator(".uz-rc-chat").innerText(), /\[\[SHEET\]\]/, name);
     for (const [i, { rows }] of PICKED.entries())
       assert.equal(await answers.nth(i).locator("tbody tr").count(), rows, `${name}: words ${i}`);
+    const cut = await page.locator(".uz-rc-rita td.is-label").evaluateAll((cells) =>
+      cells
+        .filter((cell) => {
+          const range = document.createRange();
+          range.selectNodeContents(cell);
+          return new Set([...range.getClientRects()].map((r) => Math.round(r.top))).size > 1;
+        })
+        .map((cell) => cell.textContent),
+    );
+    assert.deepEqual(cut, [], `${name}: a word is cut in two`);
     await page
       .locator(".uz-rc-you")
       .first()
