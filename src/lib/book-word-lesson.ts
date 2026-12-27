@@ -35,11 +35,14 @@ const PLACE = {
     learner: "reading a real book in a language they know NOTHING of",
     data: "the book",
     stays: "the book's own words stay in the book's language",
+    past: `only "has" before another verb (a, ha, hat) is "(للماضي)"`,
   },
   talk: {
     learner: "talking with a voice tutor in a language they know NOTHING of",
     data: "the conversation and its board",
     stays: "the selected words stay in their own language",
+    // In a talk people say I and you, so every form of "have"; and "of" once came back as a dash.
+    past: `only "have" or "has" before another verb (habe, hast, hat, ai, as, a, he, has, ha) is "(للماضي)", never "عندك" or "عملت". A small word is never only a dash: of, de and von are "تبع" or "من"`,
   },
 };
 
@@ -189,7 +192,7 @@ export function wordLessonRules(
   const example = EXAMPLE[en ? "en" : "ar"][one ? "one" : "many"];
   return `- The learner is a total beginner ${at.learner}. They are a weak student who never learned grammar. Teach them the Selected text word by word, the way you would tell a small child: the easiest everyday words.
 - Explain ONLY the Selected text. The NEARBY TEXT is there only to show which meaning is right: never translate, explain or mention it.
-- <meaning>: what this ONE word means here, in 1 to 4 words, in the very form it has (was, not to be; wanted, not to want). Never give it the meaning of the word beside it, or of the two together. Was, is, had and has are words with a meaning of their own, also before another verb: write it (had + died, not had been + dead)${en ? "" : `; only "has" before another verb (a, ha, hat) is "(للماضي)"`}. Only the cut-off end of a German verb has none: in brackets, the whole verb's meaning. A name: (name). A word that comes twice with two meanings: both.${
+- <meaning>: what this ONE word means here, in 1 to 4 words, in the very form it has (was, not to be; wanted, not to want). Never give it the meaning of the word beside it, or of the two together. Was, is, had and has are words with a meaning of their own, also before another verb: write it (had + died, not had been + dead)${en ? "" : `; ${at.past}`}. Only the cut-off end of a German verb has none: in brackets, the whole verb's meaning. A name: (name). A word that comes twice with two meanings: both.${
     own && !one
       ? `
 - A word of the Selected text that is already ${own}, not of the language they are learning: only the sign = as its <meaning>.`
@@ -226,6 +229,27 @@ export function wordLessonTokens(lesson: WordLesson): number {
 
 const clean = (text: string): string =>
   text.replace(/\*\*/g, "").replace(/^<|>$/g, "").replace(/\s+/g, " ").trim();
+/** The place of a word the model copied with a slip or two (Ofn for Ofen); undefined if unsure. */
+function nearWord(word: string, words: string[], taught: Set<number>): number | undefined {
+  const a = keyOf(word);
+  const near = words.flatMap((item, i) => {
+    const b = keyOf(item);
+    if (taught.has(i) || a.length < 3 || b.length < 4) return [];
+    return slips(a, b) <= (b.length > 6 ? 2 : 1) ? [i] : [];
+  });
+  return near.length === 1 ? near[0] : undefined;
+}
+/** How many letters are added, left out or changed between two words. */
+function slips(a: string, b: string): number {
+  let row = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i += 1) {
+    const next = [i];
+    for (let j = 1; j <= b.length; j += 1)
+      next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    row = next;
+  }
+  return row[b.length];
+}
 const same = (a: string, b: string) =>
   a
     .toLowerCase()
@@ -251,16 +275,19 @@ export function wordLessonAnswer(
   const lesson = wordLesson(quote, list);
   const w = en ? LABELS.en : LABELS.ar;
   const lines = answer.split("\n").map((line) => line.trim());
-  const labelled = (label: string) => {
-    const line = lines.find((item) => item.toUpperCase().startsWith(label));
-    return line ? clean(line.slice(label.length)) : "";
+  // (The label itself can come with a slip: "TOGETGO:".)
+  const labelled = (label: RegExp) => {
+    const line = lines.find((item) => label.test(item));
+    return line ? clean(line.replace(label, "")) : "";
   };
-  const together = labelled(TOGETHER);
+  const together = labelled(/^TOGE\p{L}*\s*:/iu);
   if (!lesson.words.length) return together ? `${w.means} ${together}` : null;
 
   const place = new Map(lesson.words.map((word, i) => [keyOf(word), i]));
   const rows = new Map<number, { word: string; meaning: string; note: string }>();
   const taught = new Set<number>();
+  // The learner's own words are among them (marked =): a word that means itself is one too.
+  const own = lines.some((line) => /\|\s*=\s*\|?$/.test(line));
   for (const line of lines) {
     if (!line.includes("|")) continue;
     const [first = "", meaning = "", note = ""] = line
@@ -268,13 +295,13 @@ export function wordLessonAnswer(
       .replace(/\|$/, "")
       .split("|")
       .map(clean);
-    const own = place.get(keyOf(first));
-    const at = own !== undefined ? [own] : piecesOf(first).map((p) => place.get(keyOf(p.word)));
+    const exact = place.get(keyOf(first)) ?? nearWord(first, lesson.words, taught);
+    const at = exact !== undefined ? [exact] : piecesOf(first).map((p) => place.get(keyOf(p.word)));
     if (!meaning || !at.length || at.some((i) => i === undefined || taught.has(i))) continue;
     const found = at as number[];
     for (const i of found) taught.add(i);
     // Already a word of the learner's own language: nothing to teach.
-    if (meaning === "=") continue;
+    if (meaning === "=" || (own && meaning === first)) continue;
     rows.set(Math.min(...found), {
       word: found.map((i) => lesson.words[i]).join(" "),
       meaning,
@@ -296,7 +323,7 @@ export function wordLessonAnswer(
       ...(note ? [SHEET_MARKER, `# ${w.simply}`, `- ${note}`] : []),
     ].join("\n");
   }
-  const literal = labelled(WORD_FOR_WORD);
+  const literal = own ? "" : labelled(/^WORD FOR WORD\s*:/i);
   return [
     SHEET_MARKER,
     `| ${w.heads.join(" | ")} |`,

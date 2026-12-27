@@ -146,21 +146,40 @@ test("an English speaker's own words inside a line are not taught", () => {
   const arabic = talkExplainRequest({ ...lesson, language: "en", learner: "ar" });
   assert.doesNotMatch(arabic.messages[0].content, /only the sign =/);
 
+  // As the model answered (Dec 27 2026): some own words marked, some repeated, one label misspelt.
   const answer = `Feierabend | end of the workday
 means | =
 the | =
-end | =
-of | =
-work | =
-TOGETHER: the time after work`;
+end | end
+of | of
+work | work
+WORD FOR WORD: end of the workday = end end of work
+TOGETGO: the time after work`;
   const { sheet } = splitSheet(wordLessonAnswer(answer, quote, true)!);
   const table = parseSheet(sheet)[0];
   assert.ok(table.kind === "table");
   assert.deepEqual(table.rows, [["Feierabend", "end of the workday"]]);
-  assert.doesNotMatch(sheet, /Not explained/);
+  assert.doesNotMatch(sheet, /Not explained|Word for word/);
+  assert.match(sheet, /It means: \*\*the time after work\*\*/);
   assert.equal(
     wordLessonAnswer("the | =\nend | =\nTOGETHER: the last part", "the end", true),
     "It means: the last part",
+  );
+});
+
+test("a word the model copied with a slip still gets its meaning", () => {
+  const text = wordLessonAnswer(
+    "der | الـ\nOfn | فرن\nWORD FOR WORD: الـ فرن\nTOGETHER: الفرن",
+    "der Ofen",
+    false,
+  )!;
+  assert.match(text, /\| Ofen \| فرن \|/);
+  assert.doesNotMatch(text, /ضايل/);
+  // Too short, or close to two of the words: not guessed.
+  assert.match(wordLessonAnswer("ab | x\nder | y", "der am", true)!, /Not explained this time: am/);
+  assert.match(
+    wordLessonAnswer("mene | my\nund | and", "meine und deine", true)!,
+    /Not explained this time: deine/,
   );
 });
 
