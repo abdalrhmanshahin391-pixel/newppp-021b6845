@@ -36,9 +36,10 @@ const fronts=['der Morgen','der Kaffee','die Arbeit','das Mittagessen','der Aben
 const HEAR={
   es:['Callarse','el teléfono','estuvo callado','El teléfono estuvo callado tanto tiempo que Clara pensó que se había cortado.'],
   fr:['la gare','le piano'],de:fronts,en:['the station','to ring']};
+const MEANS=['to go quiet','the telephone','was silent','The phone was silent for so long that Clara thought the line had been cut.',''];
 const learn=params.get('learn');
 const hear=learn&&{id:'hear',action:'make_cards',status:'ready',questions:[],message:'',
-  cards:HEAR[learn].map((front,i)=>({front,back:back[i],note:i===1?'…El teléfono estuvo callado tanto…':''})),
+  cards:HEAR[learn].map((front,i)=>({front,back:MEANS[i],note:i===1?'…El teléfono estuvo callado tanto…':''})),
   source:{title:'Pilar',quote:HEAR[learn].at(-1)},style:'terms',styles:['terms','sentences'],counts:{terms:HEAR[learn].length}};
 const view={id:'look',action:'make_cards',status:'ready',questions:[],message:'',
   cards:fronts.map((front,i)=>({front,back:back[i],note:''})),source:{title:'Mein Tag',quote:'Am Morgen trinke ich Kaffee.'},style:'terms',styles:['terms','sentences'],counts:{terms:5}};
@@ -341,6 +342,7 @@ try {
     await page.waitForFunction(() => window.__said.length === 3);
     assert.equal((await said(page))[2].text, "el teléfono");
     assert.equal(await flip.getAttribute("aria-pressed"), "true");
+    await page.waitForTimeout(400); // the button's colours have settled
     await shot(page, `hear-${device}-back`);
     await page.waitForFunction(() => window.__said[2].end === "heard");
     await page.waitForFunction(() => !document.querySelector(".st-listen[data-playing]"));
