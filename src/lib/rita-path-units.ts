@@ -15,6 +15,8 @@ export type UnitStop =
   | { kind: "banner" }
   | { kind: "marker"; id: string; title: string }
   | { kind: "lesson"; state: ViewState }
+  /** A words stop, finished in a chain of its own (rita-path-chains.ts). */
+  | { kind: "words"; state: ViewState }
   | { kind: "stop" };
 
 export type PathUnit = {
@@ -27,18 +29,23 @@ export type PathUnit = {
   /** The page rows it holds: [start, end). A marker's own row is its first. */
   start: number;
   end: number;
+  /** Its stops that have to be finished: lessons and words stops. */
   lessons: number;
   done: number;
-  /** Lessons still waiting their turn (locked). */
+  /** Those still waiting their turn (locked). */
   locked: number;
   /** It holds the learner's current lesson. */
   current: boolean;
+  /** It holds the learner's next words stop. */
+  words: boolean;
 };
 
 export function unitsOf(level: Level, stops: UnitStop[], size = UNIT_SIZE): PathUnit[] {
   const units: PathUnit[] = [];
   const marked = stops.some((stop) => stop.kind === "marker");
   let unit: PathUnit | null = null;
+  // Only lessons fill a unit that is cut automatically.
+  let filled = 0;
   const open = (start: number, marker?: { id: string; title: string }) => {
     const number = units.length + 1;
     unit = {
@@ -51,8 +58,10 @@ export function unitsOf(level: Level, stops: UnitStop[], size = UNIT_SIZE): Path
       done: 0,
       locked: 0,
       current: false,
+      words: false,
     };
     units.push(unit);
+    filled = 0;
     return unit;
   };
 
@@ -64,11 +73,17 @@ export function unitsOf(level: Level, stops: UnitStop[], size = UNIT_SIZE): Path
     }
     let here: PathUnit = unit ?? open(index);
     if (stop.kind === "lesson") {
-      if (!marked && here.lessons >= size) here = open(index);
+      if (!marked && filled >= size) here = open(index);
+      filled += 1;
+    }
+    if (stop.kind === "lesson" || stop.kind === "words") {
       here.lessons += 1;
       if (stop.state === "done") here.done += 1;
       if (stop.state === "locked") here.locked += 1;
-      if (stop.state === "current") here.current = true;
+      if (stop.state === "current") {
+        if (stop.kind === "lesson") here.current = true;
+        else here.words = true;
+      }
     }
     here.end = index + 1;
   });
@@ -78,22 +93,35 @@ export function unitsOf(level: Level, stops: UnitStop[], size = UNIT_SIZE): Path
 export const unitDone = (unit: PathUnit) => unit.done >= unit.lessons;
 
 /**
- * The unit the learner is on: the one with the current lesson, else the first one not finished,
- * else the last. -1 when there are none.
+ * The unit the learner is on: the one with the current lesson, else with the next words stop, else
+ * the first one not finished, else the last. -1 when there are none.
  */
 export function frontierUnit(units: PathUnit[]): number {
   if (units.length === 0) return -1;
   const current = units.findIndex((unit) => unit.current);
   if (current >= 0) return current;
+  const words = units.findIndex((unit) => unit.words);
+  if (words >= 0) return words;
   const unfinished = units.findIndex((unit) => unit.lessons > 0 && !unitDone(unit));
   return unfinished >= 0 ? unfinished : units.length - 1;
 }
 
 /**
- * A unit the learner may open: up to the one they are on, and any unit with no lesson waiting its
- * turn (a level they chose to skip leaves every lesson open).
+ * The furthest unit the learner has reached. Lessons and words stops go on without waiting for each
+ * other, so whichever is ahead opens the way: the next stop of either is never behind a closed unit.
  */
-export function unitOpen(units: PathUnit[], index: number, frontier = frontierUnit(units)) {
+export function reachedUnit(units: PathUnit[]): number {
+  return units.reduce(
+    (furthest, unit, index) => (unit.words || unit.done > 0 ? Math.max(furthest, index) : furthest),
+    frontierUnit(units),
+  );
+}
+
+/**
+ * A unit the learner may open: up to the furthest one they reached, and any unit with nothing
+ * waiting its turn (a level they chose to skip leaves every lesson open).
+ */
+export function unitOpen(units: PathUnit[], index: number, frontier = reachedUnit(units)) {
   const unit = units[index];
   if (!unit) return false;
   return index <= frontier || unit.locked === 0;
@@ -101,7 +129,7 @@ export function unitOpen(units: PathUnit[], index: number, frontier = frontierUn
 
 /** The units a learner sees in the switcher: every open one, then the first closed one. */
 export function visibleUnits(units: PathUnit[]): number {
-  const frontier = frontierUnit(units);
+  const frontier = reachedUnit(units);
   let count = 0;
   while (count < units.length && unitOpen(units, count, frontier)) count += 1;
   return Math.min(units.length, count + 1);
@@ -136,7 +164,7 @@ export const pageCount = (units: PathUnit[], size = UNITS_PER_PAGE) =>
 export function pageOpen(
   units: PathUnit[],
   page: number,
-  frontier = frontierUnit(units),
+  frontier = reachedUnit(units),
   size = UNITS_PER_PAGE,
   all = false,
 ) {
@@ -149,7 +177,7 @@ export function pageOpen(
 export function visiblePages(units: PathUnit[], size = UNITS_PER_PAGE, all = false): number {
   const total = pageCount(units, size);
   if (all) return total;
-  const frontier = frontierUnit(units);
+  const frontier = reachedUnit(units);
   let count = 0;
   while (count < total && pageOpen(units, count, frontier, size)) count += 1;
   return Math.min(total, count + 1);

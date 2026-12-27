@@ -2333,6 +2333,19 @@ exercises or resources stop, which pops in. Every change is saved at once (`rita
 and undone if saving fails. Lessons keep their integer slots; stops sit between them with fractional
 orders (`rita_path_items`). Motion is transform/opacity and stops under reduced motion.
 
+**Two chains and the tick (Dec 2026).** The green lessons and the yellow words stops each open in
+their own order; neither waits for the other (`src/lib/rita-path-chains.ts`). The next words stop
+wears an amber «كلماتك الجاية» tag, the next lesson keeps «إنت هون»; a tap on a locked stop names the
+one to finish first. A finished stop of either colour has a 38px green disc with a white tick on its
+ring (it pops in once, still under reduced motion) and «مخلّص» under its title. Units, pages and the
+level's count follow both colours, and a page opens with whichever colour is ahead. A words stop is
+finished when every word and sentence came right, mistakes redone («أعد غلطاتي بس»); the result shows
+what is left on amber and the tick on green (`.pwp-finish`), and the database checks the list of words
+before it keeps the stop (`complete_path_words`). A study lesson is finished by its own written
+exercises: a 52px strip over the guide (`LessonPracticeBar`) opens them in the exercise window, the
+server marks them, and the lesson counts once every part is passed (two stars or more). If the finished
+stops can't be read, no words stop is locked.
+
 **Levels (Nov 2026).** A lesson's level is its book's level (`rita_curricula.level`, A1–C2, set by
 the admin under «أدوات متقدمة» → «مستوى الكتاب»). The road is cut into one section per level
 (`src/lib/rita-path-levels.ts`): a white banner with a 1.5px ink border opens each section (a dark

@@ -35,11 +35,13 @@ import {
 } from "@/components/rita-study/tech-sound";
 import { LessonCardSave } from "@/components/rita-lessons/LessonCardSave";
 import { lessonCardFaces } from "@/lib/lesson-cards";
+import { forgetLessonPaths } from "@/lib/lesson-path-cache";
 import {
   buildWordSteps,
   cleanStopSentences,
   cleanStopWords,
   gapIn,
+  owedAfter,
   sameSentence,
   sentencePool,
   stepSentences,
@@ -78,6 +80,9 @@ type Saved = {
   exercises: WordExercise[];
   version: string;
 };
+
+/** Where the finished stop stands with the account ("off": it can't be kept, so nothing is said). */
+type Keeping = "off" | "open" | "saving" | "saved" | "failed" | "changed";
 
 const STAGES: { id: WordStage; en: string; ar: string }[] = [
   { id: "learn", en: "Meet", ar: "تعرّف" },
@@ -187,6 +192,21 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
     staleTime: 0,
   });
 
+  // Whether this account finished the stop before; null when that can't be read or kept.
+  const finished = useQuery({
+    queryKey: ["path-words-done", itemId],
+    queryFn: async (): Promise<boolean | null> => {
+      const r = await supabase
+        .from("rita_path_item_progress")
+        .select("completed_at")
+        .eq("item_id", itemId)
+        .maybeSingle();
+      return r.error ? null : Boolean(r.data);
+    },
+    refetchOnWindowFocus: false,
+    staleTime: 0,
+  });
+
   const back = useCallback(() => {
     if (!leaveCheck.current()) return;
     stopWordVoice();
@@ -258,6 +278,9 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
       ) : (
         <Session
           key={saved.data.version}
+          itemId={itemId}
+          finished={finished.data ?? null}
+          onReload={() => void saved.refetch()}
           words={saved.data.words}
           sentences={saved.data.sentences}
           exercises={saved.data.exercises}
@@ -306,6 +329,9 @@ function Notice({
 }
 
 function Session({
+  itemId,
+  finished,
+  onReload,
   words,
   sentences,
   exercises,
@@ -315,6 +341,9 @@ function Session({
   setLeaveCheck,
   onBack,
 }: {
+  itemId: string;
+  finished: boolean | null;
+  onReload: () => void;
   words: StopWord[];
   sentences: StopSentence[];
   exercises: WordExercise[];
@@ -329,8 +358,39 @@ function Session({
     run: 0,
     steps: buildWordSteps(words, exercises, { sentences }),
   }));
+  // What the learner still owes, kept from round to round; null until the stop was gone through once.
+  const [owed, setOwed] = useState<RoundTargets | null>(null);
+  const [keeping, setKeeping] = useState<Exclude<Keeping, "off">>("open");
+
+  // Every word is right, so the stop is finished: the database checks the words against the stop's
+  // own list before it keeps it.
+  const keep = useCallback(async () => {
+    setKeeping("saving");
+    try {
+      const r = await supabase.rpc("complete_path_words", {
+        p_item: itemId,
+        p_words: words.map((word) => word.id),
+      });
+      const answer = r.data as { saved: boolean } | null;
+      if (r.error || !answer) return setKeeping("failed");
+      if (!answer.saved) return setKeeping("changed");
+      forgetLessonPaths();
+      setKeeping("saved");
+    } catch {
+      setKeeping("failed");
+    }
+  }, [itemId, words]);
+
+  function finishRound(results: Record<number, Graded>) {
+    const left = owedAfter(owed, round.steps, results);
+    setOwed(left);
+    if (!left.words.length && !left.sentences.length && finished === false && keeping !== "saved")
+      void keep();
+  }
+
   const restart = useCallback(
     (only?: RoundTargets) => {
+      if (!only) setOwed(null);
       setRound((old) => ({
         run: old.run + 1,
         steps: buildWordSteps(words, exercises, { sentences, only }),
@@ -351,9 +411,22 @@ function Session({
       setLeaveCheck={setLeaveCheck}
       onBack={onBack}
       onRestart={restart}
+      owed={owed ?? { words: [], sentences: [] }}
+      onFinish={finishRound}
+      keeping={finished === null ? "off" : finished ? "saved" : keeping}
+      onKeep={() => void keep()}
+      onReload={onReload}
     />
   );
 }
+
+/** What the result needs to say whether the stop counts as finished. */
+type Ending = {
+  owed: RoundTargets;
+  keeping: Keeping;
+  onKeep: () => void;
+  onReload: () => void;
+};
 
 function Round({
   steps,
@@ -365,7 +438,9 @@ function Round({
   setLeaveCheck,
   onBack,
   onRestart,
-}: {
+  onFinish,
+  ...ending
+}: Ending & {
   steps: WordStep[];
   pool: PoolSentence[];
   words: StopWord[];
@@ -375,6 +450,7 @@ function Round({
   setLeaveCheck: (check: () => boolean) => void;
   onBack: () => void;
   onRestart: (only?: RoundTargets) => void;
+  onFinish: (results: Record<number, Graded>) => void;
 }) {
   const [index, setIndex] = useState(0);
   const [results, setResults] = useState<Record<number, Graded>>({});
@@ -454,12 +530,16 @@ function Round({
         t={t}
         onBack={onBack}
         onRestart={onRestart}
+        {...ending}
       />
     );
 
   const learnCount = steps.filter((s) => s.type === "learn").length;
   const sentenceCount = steps.filter((s) => s.type === "learn_sentence").length;
-  const next = () => go(index + 1);
+  const next = () => {
+    if (index + 1 === steps.length) onFinish(results);
+    go(index + 1);
+  };
   const common = { words, language, t, footRef: foot, onGrade: grade, onNext: next };
   const sentenceProps = { language, t, footRef: foot, onGrade: grade, onNext: next };
   return (
@@ -1814,7 +1894,11 @@ function Finish({
   t,
   onBack,
   onRestart,
-}: {
+  owed,
+  keeping,
+  onKeep,
+  onReload,
+}: Ending & {
   steps: WordStep[];
   results: Record<number, Graded>;
   pool: PoolSentence[];
@@ -1837,7 +1921,9 @@ function Finish({
     for (const step of steps) for (const word of stepWords(step)) seen.add(word);
     return [...seen].sort((a, b) => a - b);
   }, [steps]);
-  const missed = summary.review.length + summary.reviewSentences.length;
+  // What is still owed, from this round and the ones before it.
+  const missed = owed.words.length + owed.sentences.length;
+  const learnt = summary.learnt.filter((i) => !owed.words.includes(i));
   const percent = Math.round(share * 100);
   const stars = roundStars(score, total);
   const history = useMemo(() => roundHistory(steps, results), [results, steps]);
@@ -1846,7 +1932,7 @@ function Finish({
     for (const step of steps) for (const sentence of stepSentences(step)) seen.add(sentence);
     return [...seen].sort((a, b) => a - b);
   }, [steps]);
-  const learntSentences = testedSentences.filter((i) => !summary.reviewSentences.includes(i));
+  const learntSentences = testedSentences.filter((i) => !owed.sentences.includes(i));
   const [count, setCount] = useState(reducedMotion() ? percent : 0);
   const [filled, setFilled] = useState(reducedMotion());
 
@@ -1949,7 +2035,7 @@ function Finish({
   const RING = 2 * Math.PI * 52;
   const stats = [
     {
-      value: `${summary.learnt.length}/${tested.length}`,
+      value: `${learnt.length}/${tested.length}`,
       label: t("Words learnt", "كلمات تعلمتها"),
     },
     ...(testedSentences.length
@@ -2015,6 +2101,8 @@ function Finish({
         </div>
       </div>
 
+      <StopFinish missed={missed} keeping={keeping} onKeep={onKeep} onReload={onReload} t={t} />
+
       <ul className="pwp-stats">
         {stats.map((stat, i) => (
           <li key={stat.label} style={{ ["--i" as string]: i }}>
@@ -2026,11 +2114,7 @@ function Finish({
 
       <div className="pwp-actions">
         {missed > 0 ? (
-          <button
-            type="button"
-            className="pqp-btn pqp-btn-dark"
-            onClick={() => onRestart({ words: summary.review, sentences: summary.reviewSentences })}
-          >
+          <button type="button" className="pqp-btn pqp-btn-dark" onClick={() => onRestart(owed)}>
             <RotateCcw size={17} aria-hidden="true" />
             {t("Redo my mistakes", "أعد غلطاتي بس")}
           </button>
@@ -2060,24 +2144,82 @@ function Finish({
             <span>{missed}</span>
           </h2>
           <ul>
-            {summary.review.map(wordRow)}
-            {summary.reviewSentences.map((i, n) => sentenceRow(i, summary.review.length + n))}
+            {owed.words.map(wordRow)}
+            {owed.sentences.map((i, n) => sentenceRow(i, owed.words.length + n))}
           </ul>
         </section>
       )}
-      {summary.learnt.length + learntSentences.length > 0 && (
+      {learnt.length + learntSentences.length > 0 && (
         <section className="pwp-list" data-tone="learnt">
           <h2>
             {t("You've got these", "تعلّمتها")}
-            <span>{summary.learnt.length + learntSentences.length}</span>
+            <span>{learnt.length + learntSentences.length}</span>
           </h2>
           <ul>
-            {summary.learnt.map(wordRow)}
-            {learntSentences.map((i, n) => sentenceRow(i, summary.learnt.length + n))}
+            {learnt.map(wordRow)}
+            {learntSentences.map((i, n) => sentenceRow(i, learnt.length + n))}
           </ul>
         </section>
       )}
     </section>
+  );
+}
+
+/** Whether the stop is finished on the path: what is left, or its tick once the account has it. */
+function StopFinish({
+  missed,
+  keeping,
+  onKeep,
+  onReload,
+  t,
+}: Omit<Ending, "owed"> & { missed: number; t: Copy }) {
+  if (keeping === "off" || (keeping === "open" && !missed)) return null;
+  const state = keeping === "open" ? "left" : keeping;
+  return (
+    <div className="pwp-finish" data-state={state} role="status">
+      <span className="pwp-finish-mark" aria-hidden="true">
+        {state === "saved" ? <Check size={24} strokeWidth={3.2} /> : state === "left" && missed}
+      </span>
+      <p>
+        <b>
+          {state === "saved"
+            ? t("This stop is done", "خلّصت هالمحطة")
+            : state === "left"
+              ? t(`${missed} left to finish this stop`, `ضايلك ${missed} عشان تخلص المحطة`)
+              : state === "saving"
+                ? t("Saving…", "عم نحفظها إلك…")
+                : state === "changed"
+                  ? t("This stop has new words", "انضاف كلمات جديدة لهالمحطة")
+                  : t("It wasn't saved", "ما انحفظت")}
+        </b>
+        <span>
+          {state === "saved"
+            ? t("The next words on your path are open.", "وانفتحت الكلمات اللي بعدها على المسار.")
+            : state === "left"
+              ? t(
+                  "Get them right now and the next words open.",
+                  "جاوبهم صح هلأ، بتنفتح الكلمات اللي بعدها.",
+                )
+              : state === "saving"
+                ? ""
+                : state === "changed"
+                  ? t("Go through it once more.", "مر عليها كمان مرة.")
+                  : t(
+                      "Check your connection. Your answers are still here.",
+                      "شيّك على الإنترنت. إجاباتك لسا هون.",
+                    )}
+        </span>
+      </p>
+      {(state === "failed" || state === "changed") && (
+        <button
+          type="button"
+          className="pqp-btn pqp-btn-line"
+          onClick={state === "failed" ? onKeep : onReload}
+        >
+          {state === "failed" ? t("Save again", "احفظ مرة ثانية") : t("Show them", "افتحها")}
+        </button>
+      )}
+    </div>
   );
 }
 
