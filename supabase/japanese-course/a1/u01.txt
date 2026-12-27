@@ -38,7 +38,7 @@ rule | الحرف か في آخر الجملة يجعلها سؤالًا، ون�
 ? ___-は オマル-です。 | わたし / こんにちは / どうぞ | わたし = أنا. | わたし = I.
 ? わたし-___ サラ-です。 | は / か / です | بعد わたし نضع は ونلفظها wa. | After わたし comes は, said “wa”.
 ? すみません、 おなまえ-は なん-です-___。 | か / は / よ | か تجعل الجملة سؤالًا. | か makes the sentence a question.
-? ___-は なん-です-か。 | おなまえ / はい / さようなら | نسأل عن الاسم: おなまえは なんですか。 | We ask for a name: おなまえは なんですか。
+? – ___-は なん-です-か。 – リナ-です。 | おなまえ / はい / さようなら | الجواب اسم، فالسؤال: おなまえは なんですか。 | The answer is a name, so we ask: おなまえは なんですか。
 ? – サラさん-です-か。 – ___、 そう-です。 | はい / いいえ / か | الجواب «هذا صحيح» يبدأ بـ はい. | “That's right” opens with はい.
 # はじめまして | تشرّفنا | Nice to meet you
 rule | في أول لقاء نقول: はじめまして، ثم الاسم، ثم よろしく おねがいします。 | At a first meeting say はじめまして, then your name, then よろしく おねがいします。
@@ -121,7 +121,7 @@ intro | لليابانية ثلاث كتابات: هيراغانا، وكاتا�
 sum | نقرأ الآن: あ い う え お و か き く け こ، وكلمات مثل いけ و かお. | We can now read あ い う え お and か き く け こ, and words such as いけ and かお.
 # あ い う え お | الحركات الخمس | The five vowels
 rule | في اليابانية خمس حركات فقط، قصيرة وواضحة، ولفظها ثابت لا يتغيّر. | Japanese has only five vowels, short and clear, and each is always said the same way.
-rule | نكتب من اليسار إلى اليمين كالإنجليزية، ولا يتصل حرف بحرف. | We write from left to right as in English, and letters are never joined.
+rule | نكتب هنا من اليسار إلى اليمين كالإنجليزية، وفي كتب كثيرة من الأعلى إلى الأسفل. ولا يتصل حرف بحرف. | Here we write from left to right as in English; many books run from top to bottom. Letters are not joined.
 rule | لا يوجد حرف كبير وصغير كما في الإنجليزية: لكل حرف شكل واحد. | There are no capitals: each letter has one shape.
 = あ | a = فتحة كما في «بَ» | a as in “father”, but short
 = い | i = كسرة كما في «بِ» | i as in “machine”, but short

@@ -46,7 +46,7 @@ rule | نسأل بأدب: ごかぞくは なんにんですか。 ونجيب ب
 rule | كلمة と بين اسمين تعني «و»، وتلتصق بالاسم الأول: ちちと はは. | と between two nouns means “and”; it goes with the first one: ちちと はは.
 - かぞく-は よにん-です。 | عائلتي أربعة أشخاص. | We are a family of four.
 - ちち-と はは-と わたし-です。 | أبي وأمي وأنا. | My father, my mother and me.
-- きょうだい-は ふたり-です。 | لي أخوان. | I have two brothers and sisters.
+- きょうだい-は ふたり-です。 | عندي اثنان من الإخوة والأخوات. | I have two siblings.
 - わたし-は ひとりっこ-です。 | أنا وحيد أهلي. | I'm an only child.
 - なんにん-です-か。 | كم شخصًا؟ | How many people?
 > わたし-の かぞく-は みんな-で ろくにん-です。 | عائلتي كلها ستة أشخاص. | There are six of us in my family.
@@ -64,7 +64,7 @@ rule | كلمة と بين اسمين تعني «و»، وتلتصق بالاس�
 あかちゃん | رضيع | baby | いもうと-は まだ あかちゃん-です。 | أختي الصغرى ما زالت رضيعة. | My little sister is still a baby. | 👶
 きょうだい | إخوة وأخوات | brothers and sisters | わたしたち-は よにん きょうだい-です。 | نحن أربعة إخوة. | We are four brothers and sisters. | 👫
 はたち | عشرون سنة (من العمر) | twenty years old | わたし-は はたち-です。 | عمري عشرون سنة. | I'm twenty. | 🎂
-ひとり | شخص واحد | one person | おとうと-は ひとり-です。 | عندي أخ أصغر واحد. | I have one younger brother. | ☝️
+ひとり | شخص واحد | one person | こども-は ひとり-です。 | عندي طفل واحد. | I have one child. | ☝️
 わかい | شاب، صغير السن | young | たなかせんせい-は わかい-です。 | الأستاذ تاناكا شاب. | Mr Tanaka, our teacher, is young. | 🌱
 やさしい | لطيف، حنون | kind, gentle | はは-は とても やさしい-です。 | أمي حنونة جدًا. | My mother is very kind. | 🤗
 かわいい | ظريف، جميل الشكل | cute | あかちゃん-は とても かわいい-です。 | الرضيع ظريف جدًا. | The baby is very cute. | 🐱
@@ -136,11 +136,11 @@ intro | حرف の يربط اسمين مثل الإضافة في العربية
 sum | わたしの かぞく = عائلتي. السؤال: だれのですか。 والعمر: なんさいですか。 はたちです。 | わたしの かぞく = my family. The question: だれのですか。 Age: なんさいですか。 はたちです。
 # わたし-の かぞく | عائلتي | My family
 rule | نقول المالك أولًا ثم の ثم الشيء: わたしの くに = بلدي. الترتيب عكس العربية. | The owner first, then の, then the thing: わたしの くに = my country.
-rule | حرف の يربط أي اسمين: にほんごの せんせい = معلّم اللغة اليابانية. | の links any two nouns: にほんごの せんせい = a teacher of Japanese.
+rule | حرف の ليس للمُلك فقط، بل يربط اسمًا باسم: にほんごの せんせい = معلّم اللغة اليابانية. | の is not only for owning; it links one noun to another: にほんごの せんせい = a teacher of Japanese.
 rule | يمكن أن نستعمل の مرتين: わたしの ともだちの なまえ = اسم صديقي. | の can come twice: わたしの ともだちの なまえ = my friend's name.
 - わたし-の なまえ | اسمي | my name
 - ゆきさん-の ねこ | قطة يوكي | Yuki's cat
-- えいご-の ほん | كتاب إنجليزية | an English book
+- えいご-の ほん | كتاب لغة إنجليزية | an English book
 - わたし-の はは-の なまえ | اسم أمي | my mother's name
 - アンマン-の うち | البيت الذي في عمّان | the house in Amman
 > あに-の ともだち-の なまえ-は けん-です。 | اسم صديق أخي الأكبر كِن. | My older brother's friend is called Ken.
@@ -211,7 +211,7 @@ rule | سارة تحكي عن عائلتها هي، لذلك تقول ちち و 
 # どんな ひと-です-か | كيف هو؟ | What is he like?
 rule | نسأل عن الشخص: どんな ひとですか。 | To ask what someone is like: どんな ひとですか。
 rule | الصفة قبل الاسم. إن انتهت بـ い نضعها مباشرة: やさしい ひと. | The adjective comes before the noun. If it ends in い, just put it there: やさしい ひと.
-rule | صفات مثل まじめ و げんき تحتاج な قبل الاسم: まじめな ひと. | Words like まじめ and げんき need な before a noun: まじめな ひと.
+rule | صفات مثل まじめ و げんき تحتاج な قبل الاسم: まじめな ひと. ومنها きれい مع أنها تنتهي بـ い: きれいな なまえ. | Words like まじめ and げんき need な before a noun: まじめな ひと. きれい is one of them although it ends in い: きれいな なまえ.
 - どんな ひと-です-か。 | كيف هو؟ أي نوع من الناس؟ | What is he or she like?
 - おもしろい ひと-です。 | شخص مضحك. | A funny person.
 - げんき-な こども-です。 | طفل نشيط. | A lively child.
@@ -223,7 +223,7 @@ rule | صفات مثل まじめ و げんき تحتاج な قبل الاسم: 
 ? – おにいさん-は ___ ひと-です-か。 – おもしろい ひと-です。 | どんな / なんさい / だれ | نسأل عن الصفة: どんな ひと. | We ask what he is like: どんな ひと.
 ? あかちゃん-は ちいさい-です。 とても ___-です。 | かわいい / はたち / ふたり | بعد とても صفة: かわいい. | とても goes with an adjective: かわいい.
 ? わたし-の はは-は とても やさしい ___-です。 | ひと / なんさい / ごにん | «إنسانة حنونة»: やさしい ひと. | “A kind person”: やさしい ひと.
-? おとうと-は いつも ___-な こども-です。 | げんき / やさしい / かわいい | فقط げんき تأخذ な؛ الصفات المنتهية بـ い لا تأخذها. | Only げんき takes な; adjectives in い don't.
+? おとうと-は いつも ___-な こども-です。 | げんき / やさしい / かわいい | من هذه الثلاث げんき وحدها تأخذ な: げんきな こども. | Of these three only げんき takes な: げんきな こども.
 
 @lesson Q1 | まとめ 3か | مراجعة الوحدة 3 | Review: unit 3
 intro | مراجعة أفراد العائلة، والملكية بـ の، والعمر وعدد الناس، والحروف な و は. | Review of family words, の for “of”, ages and counting people, and the letters な and は.

@@ -88,7 +88,7 @@ rule | لما أريد أن أفعله بنفسي نقول たい، لا とい�
 - 合格[ごうかく]できる-と いいな。 | أتمنى أن أنجح. | I hope I pass.
 - 雨[あめ]-が 降[ふ]らない-と いいな。 | أتمنى ألا تمطر. | I hope it doesn't rain.
 - 見[み]つかる-と いい-です-ね。 | أتمنى أن تجده. | I hope you find it.
-- 間[ま]-に 合[あ]う-と いい-です-が… | أتمنى أن نلحق… | I hope we'll be in time…
+- 間[ま]-に 合[あ]う-と いいん-です-が… | أتمنى أن نلحق… | I hope we'll be in time…
 > 新[あたら]しい 町[まち]-で 友[とも]だち-が できる-と いいな。 | أتمنى أن أجد أصدقاء في البلدة الجديدة. | I hope I make friends in my new town.
 > お母[かあ]さん-の 病気[びょうき]-が 早[はや]く よく なる-と いい-です-ね。 | أتمنى أن تشفى والدتك قريبًا. | I hope your mother gets well soon.
 ? 明日[あした]-は ピクニック-だ。 ___-と いいな。 | 晴[は]れる / 晴[は]れた / 晴[は]れて | قبل といいな صيغة القاموس: 晴れる. | Before といいな the dictionary form: 晴れる.
@@ -115,7 +115,7 @@ rule | لا نخلط: 来てよかった = أحسنت أني جئت (أنا سع
 ? とても 楽[たの]しい パーティー-でした。 ___ よかった-です。 | 来[き]て / 来[こ]なければ / 来[く]る-と | سعيد بما فعلت: 来てよかった. | Glad about what I did: 来てよかった.
 
 @lesson G2 | 〜て ほしい・〜ます よう-に | أريد منك أن، وليت | I want you to, may it be
-intro | كيف نقول «أريد أن تأتي أمي» لا «أريد أن آتي»؟ وكيف نكتب أمنية على بطاقة؟ صيغتان قصيرتان للأماني التي تخص غيرنا. | How do we say “I want my mother to come” rather than “I want to come”? And how do we write a wish on a card? Two short patterns for wishes.
+intro | كيف نقول «أريد أن تأتي أمي» لا «أريد أن آتي»؟ وكيف نكتب أمنية على بطاقة؟ صيغتان قصيرتان للأماني. | How do we say “I want my mother to come” rather than “I want to come”? And how do we write a wish on a card? Two short patterns for wishes.
 sum | من غيري: 母に来てほしい، والنفي: 忘れないでほしい. وأمنية مكتوبة: 夢が叶いますように. | From someone else: 母に来てほしい, negative: 忘れないでほしい. A written wish: 夢が叶いますように.
 # 手伝[てつだ]って ほしい-です | أريد أن تساعدني | I want you to help me
 rule | صيغة て + ほしい = أريد من غيري أن يفعل، والشخص مع に: 弟に手伝ってほしい. | て form + ほしい = I want someone else to do it; the person takes に: 弟に手伝ってほしい.
@@ -159,7 +159,7 @@ rule | اقرأ وابحث عن الأمنية といい والندم ばよか�
 - 取[と]り壊[こわ]す | يهدم (مبنى) | to pull down (a building)
 - しばらく | مدة من الوقت | for a while
 - 道具[どうぐ] | أدوات | tools
-> カリーム-の 夢[ゆめ]-は 一[ひと]つ-に なった。 あの 時計[とけい]-を もう 一度[いちど] 動[うご]かす こと-だ。 | صار لكريم حلم واحد: أن يحرّك تلك الساعة مرة أخرى. | Karim now had one dream: to set that clock going again.
+> カリーム-に 一[ひと]つ-の 夢[ゆめ]-が できた。 あの 時計[とけい]-を もう 一度[いちど] 動[うご]かす こと-だ。 | صار لكريم حلم واحد: أن يحرّك تلك الساعة مرة أخرى. | Karim now had one dream: to set that clock going again.
 > 「町[まち]-の みんな-が また 時計[とけい]-の 音[おと]-を 聞[き]ける-と いい-です-ね。」-と、 はるか-も 言[い]った。 | وقالت هاروكا أيضًا: «أتمنى أن يسمع أهل البلدة صوت الساعة من جديد». | “I hope the whole town can hear the clock again,” said Haruka too.
 > しかし 次[つぎ]-の 朝[あさ]、 駅[えき]-の 入口[いりぐち]-に 一枚[いちまい]-の 紙[かみ]-が はって あった。 | لكن في صباح اليوم التالي كانت ورقة معلّقة عند مدخل المحطة. | But the next morning there was a notice at the station entrance.
 > 「この 駅[えき]-は 来年[らいねん]-の 春[はる]-に 取[と]り壊[こわ]します。」 古[ふる]くて 危[あぶ]ない-から-だ そう-だ。 | «ستُهدم هذه المحطة في ربيع السنة القادمة». يُقال إن السبب أنها قديمة وخطرة. | “This station will be pulled down next spring.” It was said to be old and unsafe.

@@ -1,7 +1,7 @@
 @unit 39 | المدينة والسكن | City and housing
 
 @words W1 | الحياة في المدينة | Urban life
-都会[とかい] | مدينة كبيرة، حياة المدن | big city | 都会[とかい]-の 生活[せいかつ]-は 便利[べんり]-です-が、 忙[いそが]しい-です。 | حياة المدينة مريحة لكنها مزدحمة. | City life is convenient but busy. | 🏙️
+都会[とかい] | مدينة كبيرة، حياة المدن | big city | 都会[とかい]-の 生活[せいかつ]-は 便利[べんり]-です-が、 忙[いそが]しい-です。 | حياة المدينة مريحة لكنها كثيرة المشاغل. | City life is convenient but busy. | 🏙️
 通勤[つうきん]する | يذهب إلى العمل ويعود يوميًا | to commute | 自転車[じてんしゃ]-で 通勤[つうきん]する 人[ひと]-が 増[ふ]えました。 | زاد عدد من يذهبون إلى العمل بالدراجة. | More people now cycle to work. | 🚲
 満員電車[まんいんでんしゃ] | قطار مزدحم ممتلئ | packed train | 毎朝[まいあさ] 満員電車[まんいんでんしゃ]-で 会社[かいしゃ]-へ 行[い]きます。 | أذهب إلى الشركة كل صباح في قطار ممتلئ. | Every morning I go to work on a packed train. | 🚃
 混雑[こんざつ]する | يزدحم | to be crowded | この 駅[えき]-は 夕方[ゆうがた]-に とても 混雑[こんざつ]する。 | تزدحم هذه المحطة كثيرًا في المساء. | This station gets very crowded in the evening. | 👥
@@ -18,7 +18,7 @@
 * 連休[れんきゅう]-の 道路[どうろ]-は とても {混雑[こんざつ]します}。 | تزدحم الطرق كثيرًا في العطل الطويلة. | The roads get very crowded on long weekends.
 * 若[わか]い 人[ひと]-が 増[ふ]えて、 町[まち]-に {活気[かっき]}-が 出[で]ました。 | زاد الشباب فدبّت الحياة في البلدة. | More young people came and the town grew lively.
 * {住民[じゅうみん]}-の 意見[いけん]-を 聞[き]く 会[かい]-が あります。 | هناك اجتماع لسماع رأي السكان. | There is a meeting to hear the residents' opinions.
-* {都会[とかい]}-で 暮[く]らして-も、 緑[みどり]-が 恋[こい]しい-です。 | أشتاق إلى الخضرة ولو سكنت المدينة. | Even living in the city, I miss the greenery.
+* {都会[とかい]}-で 暮[く]らしている-と、 緑[みどり]-が 恋[こい]しく なります。 | عندما أعيش في المدينة أشتاق إلى الخضرة. | Living in the city, I start to miss the greenery.
 
 @lesson S1 | 近所[きんじょ]-の 人[ひと]-と 話[はな]し合[あ]う | نتفاهم مع الجيران | Talking things over with neighbours
 intro | جارك يشغّل الموسيقى بعد منتصف الليل. كيف تطلب منه الهدوء دون أن تخسره؟ وكيف تعتذر إن كنت أنت مصدر الإزعاج؟ | Your neighbour plays music after midnight. How do you ask for quiet and still stay on good terms? And how do you apologise if the noise was yours?
@@ -159,7 +159,7 @@ rule | اقرأ وابحث عن 立ちっぱなし و 〜てばかり و よう�
 - 放課後[ほうかご] | بعد المدرسة | after school
 - 親子[おやこ] | والد وولده | parent and child
 - 思[おも]い出[だ]す | يتذكّر | to remember, to recall
-> 次[つぎ]-の 朝[あさ]、 カリーム-と はるか-は 魚屋[さかなや]-を 訪[たず]ねた。 林[はやし]さん-は 八十歳[はちじゅっさい]-だが、 今[いま]-も 朝[あさ]-から 立[た]ちっぱなし-で 働[はたら]いている。 | في الصباح زار كريم وهاروكا محل السمك. عمر هاياشي ثمانون وما زالت تعمل واقفة من الصباح. | Next morning they visited the shop. Mrs Hayashi is 80 but still works on her feet all day.
+> 次[つぎ]-の 朝[あさ]、 カリーム-と はるか-は 魚屋[さかなや]-を 訪[たず]ねた。 林[はやし]さん-は 八十歳[はちじゅっさい]-だが、 今[いま]-も 朝[あさ]-から 立[た]ちっぱなし-で 働[はたら]いている。 | في الصباح التالي زار كريم وهاروكا المحل. هاياشي في الثمانين وما زالت تعمل واقفة. | Next morning they visited the shop. Mrs Hayashi, at 80, still works on her feet all day.
 > 「佐藤[さとう]さん-の 店[みせ]-は この 隣[となり]-に あった-んです-よ。 若[わか]くて、 静[しず]か-で、 やさしい 人[ひと]-でした。」 | «كان محل السيد ساتو بجانب محلي. كان شابًا هادئًا لطيفًا». | “Mr Sato's shop was right next door. He was young, quiet and kind.”
 > 「時計[とけい]-を 直[なお]して ばかり いて、 ご飯[はん]-を 忘[わす]れる-から、 私[わたし]-が よく 魚[さかな]-を 持[も]っていきました。」 | «كان لا يفعل إلا تصليح الساعات وينسى الطعام، فكنت آخذ له السمك كثيرًا». | “He did nothing but repair clocks and forgot to eat, so I often took him some fish.”
 > 「それから、 放課後[ほうかご]-に 毎日[まいにち] 手伝[てつだ]い-に 来[く]る 男[おとこ]-の 子[こ]-が いました。 本当[ほんとう]-の 親子[おやこ]-の ような 二人[ふたり]-でした。」 | «وكان هناك ولد يأتي ليساعده كل يوم بعد المدرسة. كانا كأب وابنه». | “And a boy came to help every day after school. They were like father and son.”

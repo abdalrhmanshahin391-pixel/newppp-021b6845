@@ -3,7 +3,7 @@
 @words W1 | يومي | My daily routine
 一日[いちにち] | يوم كامل | one day, a day | 私[わたし]-の 一日[いちにち]-は 6時[ろくじ]-から-です。 | يومي يبدأ في السادسة. | My day starts at six. | 🗓️
 毎朝[まいあさ] | كل صباح | every morning | 毎朝[まいあさ] コーヒー-を 飲[の]みます。 | أشرب القهوة كل صباح. | I drink coffee every morning. | 🌄
-目覚[めざ]まし時計[どけい] | منبّه | alarm clock | 目覚[めざ]まし時計[どけい]-は 6時[ろくじ]-です。 | المنبّه على السادسة. | The alarm clock is set for six. | ⏰
+目覚[めざ]まし時計[どけい] | منبّه | alarm clock | 目覚[めざ]まし時計[どけい]-は 机[つくえ]-の 上[うえ]-に あります。 | المنبّه على المكتب. | The alarm clock is on the desk. | ⏰
 シャワー | دُشّ | shower | シャワー-は お風呂[ふろ]-の となり-です。 | الدُشّ بجانب حوض الاستحمام. | The shower is next to the bath. | 🚿
 浴[あ]びます | يأخذ (دُشًّا) | to take (a shower) | 朝[あさ] シャワー-を 浴[あ]びます。 | آخذ دُشًّا صباحًا. | I take a shower in the morning. | 🛀
 磨[みが]きます | ينظّف بالفرشاة، يلمّع | to brush, to polish | 毎晩[まいばん] 歯[は]-を 磨[みが]きます。 | أنظّف أسناني كل ليلة. | I brush my teeth every night. | 🪥
@@ -42,7 +42,7 @@ rule | نغادر المكان + を: 家を 出ます. | The place we leave tak
 ? – 何時[なんじ]-に 起[お]きます-か。 – だいたい 7時[しちじ]___ 起[お]きます。 | ごろ / を / が | ليست ساعة دقيقة: ごろ = حوالي. | Not an exact time: ごろ = about.
 # 夜[よる] 何[なに]-を します-か | ماذا تفعل مساءً؟ | What do you do in the evening?
 rule | من ساعة إلى ساعة: 9時から 5時まで 働きます. | From one time to another: 9時から 5時まで 働きます。
-rule | لنقول كم مدة: 一時間 勉強します = أدرس ساعة. بلا أداة. | For how long: 一時間 勉強します = I study for an hour. No particle.
+rule | لنقول كم من الوقت: 一時間 勉強します = أدرس ساعة. بلا أداة. | For how long: 一時間 勉強します = I study for an hour. No particle.
 rule | お風呂に 入ります = يستحمّ في الحوض. وهي عادة كل مساء عند كثير من اليابانيين. | お風呂に 入ります = to take a bath. Many people in Japan do so every evening.
 - 6時[ろくじ]-に 家[いえ]-に 帰[かえ]ります。 | أعود إلى البيت في السادسة. | I get home at six.
 - お風呂[ふろ]-に 入[はい]ります。 | أستحمّ. | I take a bath.

@@ -17,7 +17,7 @@
 * けんさん、 {あした}-は なんようび-です-か。 | كِن، أي يوم غدًا؟ | Ken, what day is tomorrow?
 * {げつようび}-から きんようび-まで はたらきます。 | أعمل من الإثنين إلى الجمعة. | I work from Monday to Friday.
 * ぎんこう-は {ごぜん} くじ-から-です。 | البنك يفتح من التاسعة صباحًا. | The bank is open from nine in the morning.
-* {らいしゅう}-の どようび-に あいましょう。 | لنلتقِ يوم السبت القادم. | Let's meet on Saturday next week.
+* {らいしゅう}-の どようび-に あいましょう。 | لنلتقِ يوم السبت من الأسبوع القادم. | Let's meet on Saturday next week.
 * {きょう}-は どようび-じゃ ありません。 | اليوم ليس السبت. | Today isn't Saturday.
 
 @lesson S1 | いま なんじ-です-か | كم الساعة الآن؟ | What time is it now?
@@ -118,7 +118,7 @@ rule | الأصوات الخاصة نفسها: シ = shi، チ = chi، ツ = tsu
 ? ___マト 🍅 | ト / タ / テ | الطماطم: トマト. | Tomato: トマト.
 # コーヒー-の ー | الخط الطويل ー | The long line ー
 rule | الخط ー يعني: أطِل الحركة التي قبله. コーヒー = kōhī. | The line ー means: hold the vowel before it. コーヒー = kōhī.
-rule | اليابانية تضيف حركة بعد كل حرف ساكن: test صارت テスト، أي tesuto. | Japanese adds a vowel after each consonant: “test” becomes テスト, tesuto.
+rule | اليابانية تضيف في الغالب حركة بعد الحرف الساكن: test صارت テスト، أي tesuto. | Japanese usually adds a vowel after a consonant: “test” becomes テスト, tesuto.
 rule | اقرأ الكلمة بصوت عالٍ، فكثير منها تعرفه من الإنجليزية: スケート. | Read the word aloud: you know many of them from English, such as スケート.
 - コーヒー | قهوة (kōhī) | coffee (kōhī)
 - コート | معطف (kōto) | coat (kōto)

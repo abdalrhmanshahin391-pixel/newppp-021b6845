@@ -101,7 +101,7 @@ rule | انتبه للأفعال التي تنتهي بـ う: 笑う ← 笑わ
 ? 友達[ともだち]-を 30分[さんじゅっぷん]-も ___ しまいました。 | 待[ま]たせて / 待[ま]ちせて / 待[ま]つせて | つ تصير た ثم せる: 待たせて. | つ becomes た, then せる: 待たせて.
 # 弟[おとうと]-を 買[か]い物[もの]-に 行[い]かせる | من يأمر ومن يفعل | Who tells, who does
 rule | إذا كان للفعل مفعول مع を فالشخص مع に: 弟に部屋を掃除させる. | If the verb has an object with を, the person takes に: 弟に部屋を掃除させる.
-rule | إذا لم يكن له مفعول فالشخص مع を: 弟を買い物に行かせる. | If it has no object, the person takes を: 弟を買い物に行かせる.
+rule | إذا لم يكن له مفعول فالشخص مع を غالبًا: 弟を買い物に行かせる. | If it has no object, the person usually takes を: 弟を買い物に行かせる.
 rule | المعنى «يجعله» أو «يسمح له»، والسياق يوضّح: 好きなだけ遊ばせる (يدعه يلعب). | It means “make” or “let”, and the context tells which: 好きなだけ遊ばせる (let someone play).
 - 子[こ]ども-に 本[ほん]-を 読[よ]ませる | يجعل الطفل يقرأ كتابًا | to have a child read a book
 - 子[こ]ども-を 外[そと]-で 遊[あそ]ばせる | يدع الطفل يلعب في الخارج | to let a child play outside
@@ -181,7 +181,7 @@ rule | الفكرة الثانية كثيرًا ما تأخذ も: それに、�
 ? あの 先生[せんせい]-は 親切[しんせつ]-です。 それに、 ___。 | 説明[せつめい]-も わかりやすい-です / いつも 怒[おこ]っています / 説明[せつめい]-が 下手[へた]-です | نزيد مدحًا ثانيًا في الاتجاه نفسه. | We add more praise, pointing the same way.
 ? この かばん-は 軽[かる]い-です。 それに、 ポケット-___ 多[おお]い-です。 | も / を / で | الفكرة الثانية مع も: ポケットも. | The second idea takes も: ポケットも.
 ? この 靴[くつ]-は 高[たか]い-です。 ___、 少[すこ]し 小[ちい]さい-です。 買[か]いません。 | それに / けれど / だから | عيب فوق عيب، لذلك لن نشتري: それに. | One drawback on top of another, so we won't buy: それに.
-? ゆきさん-と-は よく けんか-を します。 ___、 とても 仲[なか]-が いい-です。 | けれど / それに / だから | الفكرتان متعاكستان: けれど. | The two ideas clash: けれど.
+? ゆきさん-と-は よく けんか-を します。 ___、 とても 仲[なか]-が いい-です。 | けれど / それに / では | الفكرتان متعاكستان: けれど. | The two ideas clash: けれど.
 
 @lesson R1 | 青[あお]い 傘[かさ]（13）：どうぞ | المظلة الزرقاء (13): تفضّل | The blue umbrella (13): Please, take it
 intro | حكت هانا لسلمى قصة المظلة: أعارها غريب مظلته يومًا، وهي تعير منذ ذلك الوقت. وهذه حلقتنا الأخيرة. | Hana told Selma the story of the umbrella: a stranger once lent her his, and she has lent hers ever since. This is our last episode.

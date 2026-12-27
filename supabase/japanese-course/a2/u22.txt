@@ -9,7 +9,7 @@
 ばんそうこう | لاصق جروح | sticking plaster | かばん-の 中[なか]-に ばんそうこう-が あります。 | في الحقيبة لاصق جروح. | There are plasters in my bag. | 🩹
 救急車[きゅうきゅうしゃ] | سيارة إسعاف | ambulance | すぐ 救急車[きゅうきゅうしゃ]-を 呼[よ]んで ください。 | اطلب سيارة إسعاف فورًا من فضلك. | Please call an ambulance right away. | 🚑
 倒[たお]れる | ينهار، يسقط مغشيًا عليه | to collapse | 暑[あつ]い 日[ひ]-に 駅[えき]-で 倒[たお]れる 人[ひと]-が います。 | في الأيام الحارة ينهار بعض الناس في المحطة. | On hot days some people collapse at the station. | 🥵
-骨折[こっせつ] | كسر في العظم | fracture, broken bone | 兄[あに]-の 足[あし]-は 骨折[こっせつ]-でした。 | كان في قدم أخي كسر. | My brother's leg was broken. | 🦴
+骨折[こっせつ] | كسر في العظم | fracture, broken bone | 兄[あに]-の 足[あし]-の けが-は 骨折[こっせつ]-でした。 | كانت إصابة قدم أخي كسرًا. | My brother's leg injury was a fracture. | 🦴
 腫[は]れる | يتورّم | to swell up | 足[あし]-が 腫[は]れる とき-は、 氷[こおり]-で 冷[ひ]やします。 | عندما تتورّم القدم نبرّدها بالثلج. | When a foot swells up, we cool it with ice. | 🧊
 入院[にゅういん]する | يدخل المستشفى للإقامة | to go into hospital | 祖父[そふ]-は 来週[らいしゅう] 入院[にゅういん]する 予定[よてい]-です。 | من المقرّر أن يدخل جدي المستشفى الأسبوع القادم. | My grandfather is due to go into hospital next week. | 🏥
 事故[じこ] | حادث | accident | 駅[えき]-の 前[まえ]-で 車[くるま]-の 事故[じこ]-が ありました。 | وقع حادث سيارة أمام المحطة. | There was a car accident in front of the station. | 🚗
@@ -200,11 +200,11 @@ words
 rule | ننصح: 休んだほうがいいです。 ونحذّر: 走らないほうがいいです。 | Advice: 休んだほうがいいです。 Warning: 走らないほうがいいです。
 rule | من صيغة ます: 食べ始める، 食べ続ける، 食べすぎる، 食べやすい، 食べにくい. | From the ます form: 食べ始める, 食べ続ける, 食べすぎる, 食べやすい, 食べにくい.
 - 水[みず]-を 飲[の]んだ ほう-が いい。 | الأفضل أن تشرب الماء. | You'd better drink some water.
-- 飲[の]みすぎない ほう-が いい。 | الأفضل ألّا تُكثر من الشرب. | You'd better not drink too much.
+- 食[た]べすぎない ほう-が いい。 | الأفضل ألّا تُكثر من الأكل. | You'd better not eat too much.
 - 覚[おぼ]えやすい 名前[なまえ] | اسم سهل الحفظ | a name that is easy to remember
 - 体操[たいそう]-を 始[はじ]めた。 | بدأت أمارس التمارين. | I have started doing exercises.
 > 暑[あつ]い 日[ひ]-は 水分[すいぶん]-を とった ほう-が いい-です。 | في الأيام الحارة الأفضل أن تشرب السوائل. | On hot days you'd better drink fluids.
-> 母[はは]-は 毎朝[まいあさ] 歩[ある]き始[はじ]めました。 | بدأت أمي تمشي كل صباح. | My mother has started walking every morning.
+> 母[はは]-は 四月[しがつ]-から 英語[えいご]-を 習[なら]い始[はじ]めました。 | بدأت أمي تتعلّم الإنجليزية منذ نيسان. | My mother started learning English in April.
 ? 顔[かお]-が 赤[あか]い-です-ね。 熱[ねつ]-を ___ ほう-が いい-です-よ。 | 測[はか]った / 測[はか]って / 測[はか]り | صيغة た قبل ほうがいい. | The た form before ほうがいい.
 ? かぜ-の とき-は、 冷[つめ]たい 物[もの]-を ___ ほう-が いい-です。 | 食[た]べない / 食[た]べなくて / 食[た]べなかった | نصيحة بالنفي: صيغة ない. | Advice not to do it: the ない form.
 ? 昨日[きのう]、 テレビ-を ___すぎました。 目[め]-が 痛[いた]い-です。 | 見[み] / 見[み]る / 見[み]て | 見ます بلا ます: 見すぎる. | 見ます without ます: 見すぎる.

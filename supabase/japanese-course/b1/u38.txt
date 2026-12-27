@@ -2,7 +2,7 @@
 
 @words W1 | الصحافة والتلفاز | Press and television
 記事[きじ] | مقال صحفي | article | 町[まち]-の 祭[まつ]り-に ついて-の 記事[きじ]-を 読[よ]みました。 | قرأت مقالًا عن مهرجان البلدة. | I read an article about the town festival. | 📰
-取材[しゅざい]する | يجمع معلومات لخبر أو تقرير | to gather material, to cover (a story) | 記者[きしゃ]-は 現地[げんち]-で 取材[しゅざい]する 仕事[しごと]-です。 | عمل الصحفي أن يجمع الأخبار من مكانها. | A reporter's job is to gather news on the spot. | 🎤
+取材[しゅざい]する | يجمع معلومات لخبر أو تقرير | to gather material, to cover (a story) | 記者[きしゃ]-の 仕事[しごと]-は 現地[げんち]-で 取材[しゅざい]する こと-です。 | عمل الصحفي أن يجمع الأخبار من مكانها. | A reporter's job is to gather news on the spot. | 🎤
 記者[きしゃ] | صحفي | reporter, journalist | 姉[あね]-は テレビ-の 記者[きしゃ]-に なりました。 | صارت أختي صحفية في التلفاز. | My older sister became a TV reporter. | 🕵️
 番組[ばんぐみ] | برنامج (تلفاز، إذاعة) | programme | 動物[どうぶつ]-の 番組[ばんぐみ]-を 毎週[まいしゅう] 見[み]ています。 | أشاهد كل أسبوع برنامجًا عن الحيوانات. | I watch a programme about animals every week. | 📺
 生放送[なまほうそう] | بثّ مباشر | live broadcast | この 番組[ばんぐみ]-は 生放送[なまほうそう]-です。 | هذا البرنامج بثّ مباشر. | This programme is broadcast live. | 🔴
@@ -133,7 +133,7 @@ rule | لا نخلط: おいしいそうです = يُقال إنه لذيذ، �
 ? 天気予報[てんきよほう]-に よる-と、 明日[あした]-は いい 天気[てんき]-___ そう-です。 | だ / な / の | الاسم مع だ: 天気だそうです. | A noun takes だ: 天気だそうです.
 ? 友[とも]だち-から 聞[き]いた 話[はなし]-です-が、 あの 店[みせ]-は とても ___ そう-です。 | おいしい / おいし / おいしくて | سمعت ذلك: おいしいそうです. | I heard it: おいしいそうです.
 ? 新聞[しんぶん]-に よる-と、 駅[えき]-の 近[ちか]く-に 病院[びょういん]-が ___ そう-です。 | できる / できて / できよう | قبل そうです الصيغة العادية. | Before そうです the plain form.
-# 今日[きょう]-は 休[やす]み-らしい-です | يبدو أنه في إجازة اليوم | It seems to be closed today
+# 今日[きょう]-は 休[やす]み-らしい-です | يبدو أنه في إجازة اليوم | They seem to be off today
 rule | らしい = يبدو، مما سمعت أو رأيت ولم أتأكد: 道がぬれている。雨が降ったらしい. | らしい = apparently, from what I heard or saw, not certain: 道がぬれている。雨が降ったらしい.
 rule | الاسم وصفات な بلا だ: 休みらしい، 静からしい. | Nouns and な adjectives take no だ: 休みらしい, 静からしい.
 rule | 〜ということだ = بلاغ ننقله كما وصل، وهو رسمي: 会議は三時からだということです. | 〜ということだ passes on a message as received, rather formal: 会議は三時からだということです.

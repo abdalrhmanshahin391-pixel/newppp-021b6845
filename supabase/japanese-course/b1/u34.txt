@@ -11,7 +11,7 @@
 教授[きょうじゅ] | أستاذ جامعي | professor | 田中[たなか] 教授[きょうじゅ]-の 授業[じゅぎょう]-は 人気[にんき]-が あります。 | دروس الأستاذ تاناكا محبوبة. | Professor Tanaka's classes are popular. | 👩‍🏫
 奨学金[しょうがくきん] | منحة دراسية | scholarship | 奨学金[しょうがくきん]-の おかげ-で 留学[りゅうがく]できました。 | استطعت أن أدرس في الخارج بفضل المنحة. | Thanks to a scholarship I was able to study abroad. | 💰
 発表[はっぴょう]する | يعرض موضوعًا، يُعلن | to present, to announce | クラス-の 前[まえ]-で 発表[はっぴょう]する の-は 緊張[きんちょう]します。 | أتوتر عندما أقدّم عرضًا أمام الصف. | Presenting in front of the class makes me nervous. | 📊
-研究室[けんきゅうしつ] | مكتب الأستاذ، مختبر بحث | professor's office, research lab | 先生[せんせい]-は 今[いま] 研究室[けんきゅうしつ]-に いらっしゃいます。 | الأستاذ في مكتبه الآن. | The professor is in her office now. | 🔬
+研究室[けんきゅうしつ] | مكتب الأستاذ، مختبر بحث | professor's office, research lab | 先生[せんせい]-は 今[いま] 研究室[けんきゅうしつ]-に いらっしゃいます。 | الأستاذ في مكتبه الآن. | The professor is in the office now. | 🔬
 欠席[けっせき]する | يغيب (عن درس، اجتماع) | to be absent | 授業[じゅぎょう]-を 欠席[けっせき]する とき-は、 先生[せんせい]-に 連絡[れんらく]します。 | عندما أغيب عن الدرس أُبلغ المعلّم. | When I'm going to miss a class, I let the teacher know. | 🪑
 * 三日[みっか]-で 発表[はっぴょう]-の 準備[じゅんび]-を {仕上[しあ]げました}。 | أنهيت التحضير للعرض في ثلاثة أيام. | I finished preparing the presentation in three days.
 * {締[し]め切[き]り}-に 間[ま]-に 合[あ]う よう-に、 早[はや]く 始[はじ]めました。 | بدأت مبكرًا لألحق بآخر موعد. | I started early so as to meet the deadline.

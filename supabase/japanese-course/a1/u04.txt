@@ -1,7 +1,7 @@
 @unit 4 | الأشياء من حولي | The things around me
 
 @words W1 | في الصف والحقيبة | In class and in my bag
-ほん | كتاب | book | これ-は にほんご-の ほん-です。 | هذا كتاب يابانية. | This is a Japanese book. | 📖
+ほん | كتاب | book | これ-は にほんご-の ほん-です。 | هذا كتاب لغة يابانية. | This is a Japanese book. | 📖
 ノート | دفتر | notebook | それ-は わたし-の ノート-です。 | ذاك دفتري. | That is my notebook. | 📓
 ペン | قلم حبر | pen | この ペン-は サラさん-の-です。 | هذا القلم لسارة. | This pen is Sara's. | 🖊️
 えんぴつ | قلم رصاص | pencil | その えんぴつ-は だれ-の-です-か。 | لمن ذاك القلم؟ | Whose is that pencil? | ✏️
@@ -30,7 +30,7 @@ rule | نسأل عن موضوع الكتاب: なんの ほんですか。 | To 
 - これ-は なん-です-か。 | ما هذا؟ | What is this?
 - それ-は じしょ-です。 | ذاك قاموس. | That's a dictionary.
 - にほんご-で なん-です-か。 | ما هو باليابانية؟ | What is it in Japanese?
-- なん-の ほん-です-か。 | كتاب عن ماذا؟ | What kind of book is it?
+- なん-の ほん-です-か。 | كتاب عن ماذا؟ | What is the book about?
 - はい、 どうぞ。 | تفضّل، خذه. | Here you are.
 > すみません、 これ-は にほんご-で なん-です-か。 | عفوًا، ما اسم هذا باليابانية؟ | Excuse me, what is this in Japanese?
 > それ-は えいご-の じしょ-です。 | ذاك قاموس إنجليزي. | That is an English dictionary.
@@ -38,12 +38,12 @@ rule | نسأل عن موضوع الكتاب: なんの ほんですか。 | To 
 ? – これ-は にほんご-___ なん-です-か。 – 「かぎ」-です。 | で / か / の | «باليابانية»: にほんごで. | “In Japanese”: にほんごで.
 ? – これ-は なん-です-か。 – ___-は けしゴム-です。 | それ / だれ / なん | ما هو قريب من السائل نقول عنه それ. | A thing near the person who asks is それ.
 ? これ-は ___-です。 ✏️ | えんぴつ / かばん / けしゴム | قلم الرصاص: えんぴつ. | Pencil: えんぴつ.
-? – なん-の ほん-です-か。 – ___-の ほん-です。 | にほんご / だれ / なん | كتاب يابانية: にほんごの ほん. | A Japanese book: にほんごの ほん.
+? – なん-の ほん-です-か。 – ___-の ほん-です。 | にほんご / だれ / なん | كتاب لغة يابانية: にほんごの ほん. | A Japanese book: にほんごの ほん.
 ? これ-は ___-です。 ☂️ | かさ / かぎ / かみ | المظلة: かさ. | Umbrella: かさ.
 # なにいろ-です-か | ما لونه؟ | What colour is it?
 rule | نسأل عن اللون: なにいろですか。 ونجيب مثلًا: くろです。 | To ask the colour: なにいろですか。 And the answer: くろです。
-rule | ألوان هي صفات بـ い قبل الاسم: あかい、 あおい、 しろい、 くろい、 きいろい. | Some colours are adjectives in い: あかい, あおい, しろい, くろい, きいろい.
-rule | وألوان هي أسماء تحتاج の: みどりの かさ، ちゃいろの かばん. | Others are nouns and need の: みどりの かさ, ちゃいろの かばん.
+rule | بعض الألوان صفات تنتهي بـ い وتأتي قبل الاسم مباشرة: あかい、 あおい、 しろい、 くろい、 きいろい. | Some colours are adjectives in い and go straight before the noun: あかい, あおい, しろい, くろい, きいろい.
+rule | وبعضها أسماء تحتاج の: みどりの かさ، ちゃいろの かばん. | Others are nouns and need の: みどりの かさ, ちゃいろの かばん.
 - なにいろ-です-か。 | ما اللون؟ | What colour is it?
 - あか-です。 | أحمر. | It's red.
 - あかい ペン | قلم أحمر | a red pen
@@ -67,7 +67,7 @@ rule | وألوان هي أسماء تحتاج の: みどりの かさ، ちゃ
 きいろい | أصفر | yellow | きいろい はな-です-ね。 | زهرة صفراء، أليس كذلك؟ | It's a yellow flower, isn't it? | 🌻
 みどり | أخضر، اللون الأخضر | green | みどり-の かさ-は ゆきさん-の-です。 | المظلة الخضراء ليوكي. | The green umbrella is Yuki's. | 💚
 ちゃいろ | بنّي، اللون البنّي | brown | ちゃいろ-の いぬ-は かわいい-です。 | الكلب البنّي ظريف. | The brown dog is cute. | 🤎
-とけい | ساعة | clock, watch | その とけい-は いい-です-ね。 | ساعتك هذه جميلة. | That's a nice watch. | ⌚
+とけい | ساعة | clock, watch | それ-は いい とけい-です-ね。 | ساعتك هذه جميلة. | That's a nice watch. | ⌚
 しゃしん | صورة | photo | これ-は かぞく-の しゃしん-です。 | هذه صورة العائلة. | This is a photo of my family. | 📷
 はこ | صندوق، علبة | box | あの はこ-は なん-です-か。 | ما ذلك الصندوق؟ | What is that box over there? | 📦
 カレンダー | تقويم | calendar | カレンダー-は あそこ-です。 | التقويم هناك. | The calendar is over there. | 📅
@@ -140,7 +140,7 @@ sum | وحدها: これ・それ・あれ. قبل اسم: この・その・あ
 # これ・それ・あれ | هذا، ذاك، ذلك البعيد | This one, that one
 rule | これ قريب مني، それ قريب منك أنت، あれ بعيد عن الاثنين. | これ is near me, それ is near you, あれ is far from both of us.
 rule | وللمكان مثلها: ここ هنا، そこ هناك عندك، あそこ هناك بعيدًا. | It is the same for places: ここ here, そこ there by you, あそこ over there.
-rule | لا مؤنث ولا جمع: これ = هذا، هذه، هؤلاء (للأشياء). | No gender and no plural: これ is “this” and “these”.
+rule | لا مؤنث ولا جمع: これ = هذا، هذه، هذه الأشياء. | No gender and no plural: これ is “this” and “these”.
 - これ-は わたし-の-です。 | هذا لي. | This is mine.
 - それ-は なん-です-か。 | ما ذاك الذي عندك؟ | What is that by you?
 - あれ-は やま-です。 | ذلك البعيد جبل. | That over there is a mountain.
@@ -217,7 +217,7 @@ rule | نحذف الاسم المكرّر بعد の: わたしのは あかで�
 - おおきい かばん | حقيبة كبيرة | a big bag
 - ちいさい はこ | صندوق صغير | a small box
 - わたし-の-は これ-です。 | الذي لي هو هذا. | Mine is this one.
-> わたし-の かばん-は おおきい くろい かばん-です。 | حقيبتي حقيبة سوداء كبيرة. | My bag is a big black bag.
+> わたし-の-は あの おおきい くろい かばん-です。 | حقيبتي هي تلك الحقيبة السوداء الكبيرة. | Mine is that big black bag over there.
 > なか-は ノート-と ペン-と かぎ-です。 | في الداخل دفتر وقلم ومفتاح. | Inside there are a notebook, a pen and a key.
 ? なか-は ノート-___ ペン-です。 | と / を / か | «و» بين اسمين: と. | “And” between two nouns: と.
 ? サラさん-の かばん-は くろい-です。 わたし-___-は あかい-です。 | の / を / か | حقيبتي، بلا تكرار: わたしのは. | Mine, without repeating the noun: わたしのは.

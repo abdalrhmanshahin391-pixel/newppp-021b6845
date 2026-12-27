@@ -25,7 +25,7 @@ intro | يوم الإثنين يسأل الزملاء: ماذا فعلتَ في 
 sum | السؤال: 週末は どうでしたか。 والجواب: 楽しかったです。 ونُظهر اهتمامنا بـ そうですか و いいですね. | The question: 週末は どうでしたか。 The answer: 楽しかったです。 We show interest with そうですか and いいですね.
 # 週末[しゅうまつ]-は どう-でした-か | كيف كانت العطلة؟ | How was your weekend?
 rule | نسأل عن الرأي: 〜は どうでしたか. = كيف كان؟ | To ask for an opinion: 〜は どうでしたか。 = How was it?
-rule | نجيب بصفة في الماضي: 楽しかったです، 疲れました. | We answer with a past form: 楽しかったです, 疲れました.
+rule | نجيب بصيغة الماضي: 楽しかったです، 疲れました. | We answer with a past form: 楽しかったです, 疲れました.
 rule | نسأل عن المكان: どこか 行きましたか. = هل ذهبتَ إلى مكان ما؟ | To ask about outings: どこか 行きましたか。 = Did you go anywhere?
 - 週末[しゅうまつ]-は どう-でした-か。 | كيف كانت عطلتك؟ | How was your weekend?
 - どこか 行[い]きました-か。 | هل ذهبتَ إلى مكان ما؟ | Did you go anywhere?
@@ -63,12 +63,12 @@ rule | مع خبر حزين: それは 大変でしたね. | For bad news: そ�
 親友[しんゆう] | أعزّ صديق | best friend | ゆきさん-は 私[わたし]-の 親友[しんゆう]-です。 | يوكي أعزّ صديقاتي. | Yuki is my best friend. | 👯
 クラスメート | زميل في الصف | classmate | あおいさん-は クラスメート-です。 | أوي زميلتي في الصف. | Aoi is a classmate. | 🧑‍🎓
 お客[きゃく]さん | ضيف، زبون | guest, customer | 今日[きょう] 家[いえ]-に お客[きゃく]さん-が 来[き]ます。 | يأتينا ضيوف اليوم. | We're having guests at home today. | 🙋
-準備[じゅんび] | تحضير | preparation | 朝[あさ]-から パーティー-の 準備[じゅんび]-を します。 | نحضّر للحفلة منذ الصباح. | We've been preparing for the party since the morning. | 📝
+準備[じゅんび] | تحضير | preparation | 朝[あさ]-から パーティー-の 準備[じゅんび]-を します。 | نحضّر للحفلة من الصباح. | We get ready for the party from the morning on. | 📝
 お菓子[かし] | حلويات | sweets, snacks | テーブル-の 上[うえ]-に お菓子[かし]-が あります。 | على الطاولة حلويات. | There are sweets on the table. | 🍬
 呼[よ]びます | ينادي، يدعو | to call, to invite | パーティー-に 友達[ともだち]-を 呼[よ]びます。 | أدعو أصدقائي إلى الحفلة. | I invite friends to the party. | 📣
 集[あつ]まります | يجتمع | to gather, to get together | みんな-は 7時[しちじ]-に 駅[えき]-に 集[あつ]まります。 | يجتمع الجميع في المحطة في السابعة. | Everyone gets together at the station at seven. | 👥
 紹介[しょうかい]します | يعرّف (شخصًا بآخر) | to introduce | 私[わたし]-の 家族[かぞく]-を 紹介[しょうかい]します。 | أعرّفكم بعائلتي. | Let me introduce my family. | 🤝
-踊[おど]ります | يرقص | to dance | 子[こ]ども-は 音楽[おんがく]-で 踊[おど]ります。 | يرقص الأطفال على الموسيقى. | The children dance to the music. | 💃
+踊[おど]ります | يرقص | to dance | パーティー-で みんな-で 踊[おど]ります。 | نرقص كلنا في الحفلة. | We all dance at the party. | 💃
 笑[わら]います | يضحك | to laugh, to smile | 妹[いもうと]-は よく 笑[わら]います。 | أختي الصغيرة تضحك كثيرًا. | My little sister laughs a lot. | 😂
 おしゃべり | دردشة | chatting | カフェ-で 友達[ともだち]-と おしゃべり-を します。 | أدردش مع أصدقائي في المقهى. | I chat with friends in the café. | 💬
 * 土曜日[どようび]-の {パーティー}-に クラスメート-を 呼[よ]びました。 | دعوتُ زملائي إلى حفلة السبت. | I invited my classmates to Saturday's party.
@@ -159,7 +159,7 @@ rule | ينطبق ذلك على 来ます و 帰ります أيضًا: 遊びに 
 - 昼[ひる]ご飯[はん]-を 食[た]べ-に 帰[かえ]ります。 | أعود إلى البيت لأتغدّى. | I go home to have lunch.
 - 何[なに]-を し-に 来[き]ました-か。 | لماذا جئتَ؟ (ماذا جئتَ لتفعل؟) | What did you come here to do?
 > 図書館[としょかん]-へ 本[ほん]-を 借[か]り-に 行[い]きます。 | أذهب إلى المكتبة لأستعير كتابًا. | I'm going to the library to borrow a book.
-> 今度[こんど] 私[わたし]-の 家[いえ]-へ 遊[あそ]び-に 来[き]て ください。 | تعال لزيارتي في بيتي في المرة القادمة. | Please come and visit me at home some time.
+> 今度[こんど] 私[わたし]-の 家[いえ]-へ 遊[あそ]び-に 来[き]て ください。 | تعال لزيارتي في بيتي في يوم من الأيام. | Please come and visit me at home some time.
 ? 映画館[えいがかん]-へ 映画[えいが]-を 見[み]-___ 行[い]きます。 | に / を / が | الغرض: 見に 行きます. | Purpose: 見に 行きます。
 ? 海[うみ]-へ ___-に 行[い]きます。 🏊 | 泳[およ]ぎ / 泳[およ]いで / 泳[およ]ぎます | الفعل بلا ます: 泳ぎに. | The verb without ます: 泳ぎに.
 ? スーパー-へ ___-に 行[い]きます。 | 買[か]い物[もの] / 温泉[おんせん] / おしゃべり | نذهب إلى السوبرماركت للتسوّق: 買い物に. | We go to the supermarket to shop: 買い物に.
@@ -180,7 +180,7 @@ rule | نور تختم بأمنية: また 行きたいです. | Nur closes wit
 > 日曜日[にちようび]-に クラスメート-と 奈良[なら]-へ 遊[あそ]び-に 行[い]きました。 | يوم الأحد ذهبتُ مع زملائي في الصف للتنزّه في نارا. | On Sunday I went on an outing to Nara with my classmates.
 > 京都駅[きょうとえき]-で 会[あ]って、 電車[でんしゃ]-に 乗[の]って、 11時[じゅういちじ]-に 着[つ]きました。 | التقينا في محطة كيوتو وركبنا القطار ووصلنا في الحادية عشرة. | We met at Kyoto Station, took the train and arrived at eleven.
 > 奈良[なら]-の 公園[こうえん]-は 広[ひろ]くて きれい-です。 そこ-に 鹿[しか]-が たくさん います。 | حديقة نارا واسعة وجميلة، وفيها غزلان كثيرة. | The park in Nara is spacious and beautiful. There are lots of deer there.
-> 鹿[しか]せんべい-を 買[か]いました。 鹿[しか]-が 五匹[ごひき] 近[ちか]く-へ 来[き]ました。 びっくりしました。 | اشتريتُ بسكويت الغزلان، فاقتربت خمسة غزلان. تفاجأتُ! | I bought some deer crackers. Five deer came up to me. I was surprised!
+> 鹿[しか]せんべい-を 買[か]いました。 鹿[しか]-が 近[ちか]く-へ 来[き]ました。 びっくりしました。 | اشتريتُ بسكويت الغزلان، فاقتربت الغزلان مني. تفاجأتُ! | I bought some deer crackers. The deer came up to me. I was surprised!
 > 写真[しゃしん]-を 撮[と]って-から、 みんな-で お弁当[べんとう]-を 食[た]べました。 | بعد أن التقطنا الصور أكلنا طعامنا جميعًا. | After taking photos we all ate our packed lunches.
 > たくさん 歩[ある]いて 疲[つか]れました-が、 とても 楽[たの]しかった-です。 また 行[い]きたい-です。 | مشينا كثيرًا وتعبنا، لكنه كان ممتعًا جدًا. أريد أن أذهب مرة أخرى. | We walked a lot and got tired, but it was great fun. I want to go again.
 ? ヌールさん-は ___-と 奈良[なら]-へ 行[い]きました。 | クラスメート / 家族[かぞく] / 先生[せんせい] | ذهبت مع زملائها في الصف. | She went with her classmates.
@@ -207,7 +207,7 @@ rule | 友達 = صديق، ونسمع 友 في 親友 = أعزّ صديق. | 友
 ? 3時[さんじ]-に 駅[えき]-で 友達[ともだち]-に ___。 | 会[あ]います / 見[み]ます / 読[よ]みます | نلتقي بشخص في موعد: に 会います. | We meet someone at a set time: に 会います。
 ? 春[はる]-です。 公園[こうえん]-で ___-を しましょう。 🌸 | 花見[はなみ] / 会社[かいしゃ] / 会話[かいわ] | مشاهدة أزهار الربيع: 花見. | Seeing the spring blossom: 花見.
 ? 父[ちち]-は 毎日[まいにち] 8時[はちじ]-に ___-へ 行[い]きます。 | 会社[かいしゃ] / 花見[はなみ] / 会話[かいわ] | مكان العمل كل يوم: 会社. | The place of work every day: 会社.
-? オマルさん-は 私[わたし]-の いい ___-です。 | 友達[ともだち] / 会話[かいわ] / 花見[はなみ] | الشخص العزيز صديق: 友達. | A dear person is a friend: 友達.
+? オマルさん-は 私[わたし]-の ___-です。 いつも いっしょに 遊[あそ]びます。 | 友達[ともだち] / 会話[かいわ] / 花見[はなみ] | من نقضي معه وقتنا دائمًا صديق: 友達. | Someone we always spend time with is a friend: 友達.
 
 @lesson Q1 | まとめ 15課[じゅうごか] | مراجعة الوحدة 15 | Review: unit 15
 intro | مراجعة النزهات والحفلات، وربط الأفعال بـ て و てから، و たいです و に 行きます. | Review of outings and parties, linking with て and てから, たいです and に 行きます.
