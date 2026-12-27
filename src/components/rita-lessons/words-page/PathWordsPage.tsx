@@ -2185,7 +2185,10 @@ function StopFinish({
           {state === "saved"
             ? t("This stop is done", "خلّصت هالمحطة")
             : state === "left"
-              ? t(`${missed} left to finish this stop`, `ضايلك ${missed} عشان تخلص المحطة`)
+              ? t(
+                  `${missed} left to finish this stop`,
+                  missed === 1 ? "ضايلك وحدة عشان تخلص المحطة" : `ضايلك ${missed} عشان تخلص المحطة`,
+                )
               : state === "saving"
                 ? t("Saving…", "عم نحفظها إلك…")
                 : state === "changed"
@@ -2197,8 +2200,8 @@ function StopFinish({
             ? t("The next words on your path are open.", "وانفتحت الكلمات اللي بعدها على المسار.")
             : state === "left"
               ? t(
-                  "Get them right now and the next words open.",
-                  "جاوبهم صح هلأ، بتنفتح الكلمات اللي بعدها.",
+                  "Redo your mistakes now and the next words open.",
+                  "أعد غلطاتك هلأ، وبتنفتح الكلمات اللي بعدها.",
                 )
               : state === "saving"
                 ? ""

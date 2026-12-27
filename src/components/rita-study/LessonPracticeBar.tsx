@@ -105,10 +105,10 @@ export function LessonPracticeBar({ lessonId, preview }: { lessonId: string; pre
 
   const midway = Boolean(step && !done);
   return (
-    <div className="st-practice" data-done={counted ? "" : undefined}>
-      <p className="st-practice-text">
+    <div className="st-finishbar" data-done={counted ? "" : undefined}>
+      <p className="st-finishbar-text">
         {counted && (
-          <span className="st-practice-tick" aria-hidden="true">
+          <span className="st-finishbar-tick" aria-hidden="true">
             <Check size={14} strokeWidth={3.4} />
           </span>
         )}
@@ -130,7 +130,7 @@ export function LessonPracticeBar({ lessonId, preview }: { lessonId: string; pre
       </p>
       <button
         type="button"
-        className="st-practice-go"
+        className="st-finishbar-go"
         data-quiet={counted && !midway ? "" : undefined}
         disabled={starting}
         onClick={start}
@@ -150,13 +150,13 @@ export function LessonPracticeBar({ lessonId, preview }: { lessonId: string; pre
           open: open && !missing,
           onClose: () => setOpen(false),
           finish: (
-            <div className="st-practice-end">
+            <div className="st-finishbar-end">
               {passed ? (
-                <span className="st-practice-big" aria-hidden="true">
+                <span className="st-finishbar-big" aria-hidden="true">
                   <Check size={44} strokeWidth={3.2} />
                 </span>
               ) : (
-                <span className="st-practice-big is-open" aria-hidden="true">
+                <span className="st-finishbar-big is-open" aria-hidden="true">
                   <RotateCcw size={36} strokeWidth={2.4} />
                 </span>
               )}
@@ -178,7 +178,7 @@ export function LessonPracticeBar({ lessonId, preview }: { lessonId: string; pre
                     )}
               </p>
               <LessonStars stars={stars} size={30} />
-              <div className="st-practice-actions">
+              <div className="st-finishbar-actions">
                 {passed && (
                   <Link to="/rita-lessons" className="rita-btn rita-btn-primary">
                     {t("ارجع للمسار", "Back to the path")}

@@ -397,6 +397,15 @@ async function visit(size, lang, kind, look) {
   }
 }
 
+/** The road's own stops in view, under the page's header. */
+async function toRoad(page) {
+  await page
+    .locator(".lp-node[data-state]")
+    .first()
+    .evaluate((node) => window.scrollBy(0, node.getBoundingClientRect().top - 130));
+  await page.waitForTimeout(700);
+}
+
 /** Every stop on the page with its state, in road order. */
 const stops = (page) =>
   page.locator(".lp-node[data-state]").evaluateAll((nodes) =>
@@ -433,13 +442,16 @@ async function practise(page, lang, right, pause) {
   for (let i = 0; i < 160; i += 1) {
     await box
       .locator(
-        ".rita-ex-option:not([disabled]), .rita-ex-actions .rita-btn-primary, .st-practice-end",
+        ".rita-ex-option:not([disabled]), .rita-ex-body .rita-btn-primary, .st-finishbar-end",
       )
       .first()
       .waitFor({ timeout: 8000 });
-    if (await box.locator(".st-practice-end").count()) return i;
+    if (await box.locator(".st-finishbar-end").count()) return i;
+    // A finished question or part has one way on; the rest is a question to answer.
     const next = box.locator(".rita-ex-actions").getByRole("button", { name: NEXT[lang] });
+    const asks = await box.locator(".rita-ex-option, .rita-ex-line").count();
     if (await next.count()) await next.click();
+    else if (!asks) await box.locator(".rita-ex-body .rita-btn-primary").click();
     else await solve(page, right);
     await page.waitForTimeout(140);
     if (i === 3) await pause?.();
@@ -451,10 +463,10 @@ const LOOKS = {
   async new(page, tag, lang) {
     await page.locator(".lp-node[data-state]").first().waitFor({ timeout: 8000 });
     const list = await stops(page);
-    same(of(list, true), ["next", "locked", "locked"], `${tag}: yellow`);
-    same(of(list, false), ["current", "locked", "locked"], `${tag}: green`);
+    same(of(list, true), ["next", "locked", "locked", "locked", "locked"], `${tag}: yellow`);
+    same(of(list, false), ["current", "locked", "locked", "locked", "locked"], `${tag}: green`);
     ok(!list.some((stop) => stop.tick), `${tag}: no tick yet`);
-    await page.waitForTimeout(500);
+    await toRoad(page);
     await shot(page, tag);
     // A locked yellow stop says which one comes first and stays on the path.
     await page
@@ -472,22 +484,22 @@ const LOOKS = {
   async half(page, tag) {
     await page.locator(".lp-badge.is-done").first().waitFor({ timeout: 8000 });
     const list = await stops(page);
-    same(of(list, true), ["done", "done", "next"], `${tag}: yellow`);
-    same(of(list, false), ["done", "current", "locked"], `${tag}: green`);
+    same(of(list, true), ["done", "done", "next", "locked", "locked"], `${tag}: yellow`);
+    same(of(list, false), ["done", "current", "locked", "locked", "locked"], `${tag}: green`);
     ok(
       list.every((stop) => stop.tick === (stop.state === "done")),
       `${tag}: a tick on each finished stop`,
     );
-    await page.waitForTimeout(700);
+    await toRoad(page);
     await shot(page, tag);
   },
   // Every yellow stop of unit 1 finished, no green one: green stays where it was, unit 2 opens.
   async yellow(page, tag) {
     await page.locator(".lp-badge.is-done").first().waitFor({ timeout: 8000 });
     const list = await stops(page);
-    same(of(list, true), ["done", "done", "done"], `${tag}: yellow`);
-    same(of(list, false), ["current", "locked", "locked"], `${tag}: green`);
-    await page.waitForTimeout(500);
+    same(of(list, true), ["done", "done", "done", "next", "locked"], `${tag}: yellow`);
+    same(of(list, false), ["current", "locked", "locked", "locked", "locked"], `${tag}: green`);
+    await toRoad(page);
     await shot(page, tag);
   },
   async words(page, tag, lang) {
@@ -538,7 +550,7 @@ const LOOKS = {
     await shot(page, `${tag}-saved`);
   },
   async study(page, tag, lang, size) {
-    const bar = page.locator(".st-practice");
+    const bar = page.locator(".st-finishbar");
     await bar.waitFor({ timeout: 12000 });
     await page.frameLocator("iframe").locator("[data-seg]").first().waitFor({ timeout: 12000 });
     await page.waitForTimeout(700);
@@ -550,9 +562,9 @@ const LOOKS = {
       // Everything wrong: the lesson does not count.
       await start.click();
       await practise(page, lang, false);
-      ok(await box.locator(".st-practice-big.is-open").count(), `${tag}: not counted`);
+      ok(await box.locator(".st-finishbar-big.is-open").count(), `${tag}: not counted`);
       await shot(page, `${tag}-again`);
-      await box.locator(".st-practice-actions .rita-btn-primary").click();
+      await box.locator(".st-finishbar-actions .rita-btn-primary").click();
       await box.locator(".rita-ex-option, .rita-ex-line").first().waitFor({ timeout: 8000 });
     } else {
       await start.click();
@@ -569,12 +581,12 @@ const LOOKS = {
       );
       await start.click();
     });
-    ok(await box.locator(".st-practice-big:not(.is-open)").count(), `${tag}: counted`);
+    ok(await box.locator(".st-finishbar-big:not(.is-open)").count(), `${tag}: counted`);
     await page.waitForTimeout(500);
     await shot(page, `${tag}-done`);
-    await box.locator(".st-practice-actions .rita-btn-quiet").click();
+    await box.locator(".st-finishbar-actions .rita-btn-quiet").click();
     await box.waitFor({ state: "detached" });
-    ok(await bar.locator(".st-practice-tick").count(), `${tag}: the strip has its tick`);
+    ok(await bar.locator(".st-finishbar-tick").count(), `${tag}: the strip has its tick`);
     const refused = await page.evaluate(() => window.__events.filter((e) => e.includes("!")));
     same(refused, [], `${tag}: no refused step`);
   },
@@ -582,9 +594,9 @@ const LOOKS = {
 
 try {
   for (const kind of Object.keys(LOOKS))
-    await Promise.all(
-      SIZES.flatMap((size) => ["ar", "en"].map((lang) => visit(size, lang, kind, LOOKS[kind]))),
-    );
+    // Two pages at a time: more at once starve each other on a small machine.
+    for (const size of SIZES)
+      await Promise.all(["ar", "en"].map((lang) => visit(size, lang, kind, LOOKS[kind])));
 } finally {
   await browser.close();
   server.close();

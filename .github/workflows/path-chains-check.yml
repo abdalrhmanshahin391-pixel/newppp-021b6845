@@ -44,7 +44,7 @@ jobs:
       - run: bash scripts/test-path-progress-db.sh
       - run: node --test src/lib/rita-path-chains.test.ts src/lib/rita-path-units.test.ts src/lib/rita-path-levels.test.ts src/lib/path-words.test.ts
       - run: bunx tsc --noEmit
-      - run: bunx eslint src/components/rita-lessons src/components/rita-study src/lib/rita-path-chains.ts src/lib/rita-path-units.ts src/lib/rita-path-levels.ts src/lib/path-words.ts src/lib/lesson-path-cache.ts
+      - run: bunx eslint src/components/rita-lessons/LessonPathView.tsx src/components/rita-lessons/ExerciseWindow.tsx src/components/rita-lessons/words-page src/components/rita-study/LessonPracticeBar.tsx src/components/rita-study/StudyPage.tsx src/lib/rita-path-chains.ts src/lib/rita-path-chains.test.ts src/lib/rita-path-units.ts src/lib/rita-path-levels.ts src/lib/rita-path-items.server.ts src/lib/rita-curriculum.functions.ts src/lib/path-words.ts src/lib/path-words.test.ts src/lib/lesson-path-cache.ts
       - run: bun run build
   pages:
     runs-on: ubuntu-24.04
