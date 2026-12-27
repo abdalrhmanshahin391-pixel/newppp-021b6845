@@ -4,11 +4,14 @@
 // on the board (FreeTalkBoard.tsx reports it) or in the chat (any part of one line, Uzywa's or the
 // learner's, marked data-chat-line): the newest selection wins. On a wide screen it floats over the
 // chat and the board, as in the lessons; on a phone over the chat, above the message field, and on
-// the board while its sheet is open. Its wheel has four slices (FREE_TALK_RING); «فكّك الجملة» is
-// answered aloud in the call. What each slice gets is laid out in free-talk-emith.ts. The word
-// window («معنى ونطق») opens at the stage's bottom right, styled by study-meaning.css.
+// the board while its sheet is open. Its wheel has five slices (FREE_TALK_RING); «فهّمني» teaches
+// every selected word in writing, in the practice window (free-talk-explain.ts), so the call goes on
+// untouched; «فكّك الجملة» is answered aloud in the call. What the others get is laid out in
+// free-talk-emith.ts. The word window («معنى ونطق») opens at the stage's bottom right, styled by
+// study-meaning.css.
 import { useCallback, useEffect, useMemo, useRef, useState, type MutableRefObject } from "react";
 import { createPortal } from "react-dom";
+import { Loader2 } from "lucide-react";
 import { FloatingOrb, type OrbState } from "@/components/rita-study/FloatingOrb";
 import { FloatingWindow, WindowDots } from "@/components/rita-study/FloatingWindow";
 import { snapToEdge, type OrbPosition } from "@/components/rita-study/orb-position";
@@ -32,7 +35,7 @@ import { installSoundUnlock, setSoundOn, soundOn } from "@/components/rita-study
 import { useEmithServerFn } from "@/hooks/useEmithServerFn";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
 import { circleLine, VOICE_SLICES, type FreeBoard, type VoiceSlice } from "@/lib/free-talk-board";
-import { boardMakeCards, boardMakeMcq } from "@/lib/free-talk-board.functions";
+import { boardExplain, boardMakeCards, boardMakeMcq } from "@/lib/free-talk-board.functions";
 import {
   boardSource,
   CHAT_LINE,
@@ -44,6 +47,9 @@ import {
   type ChatLine,
   type EmithSource,
 } from "@/lib/free-talk-emith";
+import { boardLesson, chatLesson } from "@/lib/free-talk-explain";
+import { courseLanguage } from "@/lib/course-language";
+import { getActiveLanguage } from "@/lib/language-scope";
 import { guideSegmentMap, type GuideSegment } from "@/lib/guides/guide-blocks";
 import type { LearningItem } from "@/lib/rita-learning";
 import type { PracticeAction, SelectionKind, StudyAction } from "@/lib/study/study-actions";
@@ -55,6 +61,7 @@ import {
   type StudyCard,
 } from "@/lib/study/study-practice";
 import { toast } from "@/lib/toast";
+import { ChatText } from "./ChatText";
 import { PhraseDialog } from "./PhraseDialog";
 import "@/components/rita-study/study-meaning.css";
 
@@ -150,11 +157,28 @@ const busyReason = () =>
   tl("استنّى لحد ما يخلص تجهيز التدريب الحالي", "Wait until the current practice is ready");
 
 /**
- * The circle's wheel (Dec 18 2026, the owner's choice): only four slices, each in its own colour,
- * clockwise from the top: meaning and sound, flashcards, practice, and «فكّك الجملة» (answered
- * aloud in the call). «جرّبها بصوتك», «بالعربي», «ليش هيك؟» and «انتبه للغلطة» were taken off.
+ * The circle's wheel, each slice in its own colour, clockwise from the top: «فهّمني» (Dec 27 2026,
+ * the owner's ask: explain it as the lessons and books do), then the four they kept on Dec 18:
+ * meaning and sound, flashcards, practice, and «فكّك الجملة» (answered aloud in the call). They took
+ * off «جرّبها بصوتك», «بالعربي», «ليش هيك؟» and «انتبه للغلطة».
  */
-const FREE_TALK_RING: StudyAction[] = ["meaning", "make_cards", "make_mcq", "word_by_word"];
+const FREE_TALK_RING: StudyAction[] = ["gist", "meaning", "make_cards", "make_mcq", "word_by_word"];
+
+/** «فهّمني»'s answer in the window. */
+type ExplainView = {
+  id: string;
+  status: "loading" | "error" | "ready";
+  text: string;
+  /** What was asked: its words are shown over the answer, and it can be tried again. */
+  data: ExplainRequest;
+};
+type ExplainRequest = {
+  quote: string;
+  list: boolean;
+  context: string;
+  language: "automatic" | "ar" | "en";
+  learner: "ar" | "en";
+};
 
 function emithRing(options: {
   actions: StudyAction[];
@@ -164,7 +188,7 @@ function emithRing(options: {
   const { actions, live, making } = options;
   return FREE_TALK_RING.map((action) => {
     const voice = action in VOICE_SLICES;
-    const practice = action === "make_cards" || action === "make_mcq";
+    const practice = action === "make_cards" || action === "make_mcq" || action === "gist";
     const fits = actions.includes(action);
     return {
       ...actionItem(action),
@@ -417,8 +441,13 @@ export function FreeTalkEmith({
   // ---- flashcards and exercises, in the floating window (one Emith request each) ----
   const cardsFn = useEmithServerFn(boardMakeCards);
   const mcqFn = useEmithServerFn(boardMakeMcq);
-  const [making, setMaking] = useState<PracticeAction | null>(null);
+  const [making, setMaking] = useState<PracticeAction | "gist" | null>(null);
   const [practiceView, setPracticeView] = useState<PracticeView | null>(null);
+  // The window shows «فهّمني»'s answer while there is one, else the practice.
+  const [explained, setExplained] = useState<ExplainView | null>(null);
+  const explainFn = useEmithServerFn(boardExplain);
+  // Asking again about the same words shows the same answer and takes nothing.
+  const answers = useRef(new Map<string, string>());
   const practiceVersion = useRef(0);
   const lastPractice = useRef<{
     quote: string;
@@ -456,6 +485,55 @@ export function FreeTalkEmith({
     );
   }
 
+  async function explain(retry?: ExplainView) {
+    if (making) return;
+    let data = retry?.data;
+    if (!data) {
+      const lesson = !current
+        ? null
+        : current.where === "chat"
+          ? chatLesson(current.pick.exact, current.pick.line)
+          : current.pick.board.content
+            ? boardLesson(current.pick.board.content, current.pick.selection, learner.value)
+            : null;
+      if (!lesson) return again();
+      data = { ...lesson, language: explanation.value, learner: learner.value };
+    }
+    const key = JSON.stringify(data);
+    const known = answers.current.get(key);
+    const view: ExplainView = {
+      id: crypto.randomUUID(),
+      status: known ? "ready" : "loading",
+      text: known ?? "",
+      data,
+    };
+    setMenuOpen(false);
+    setPhrase(null);
+    setExplained(view);
+    openWindow();
+    if (known) return;
+    const version = ++practiceVersion.current;
+    setMaking("gist");
+    const settle = (patch: Partial<ExplainView>) => {
+      if (version === practiceVersion.current)
+        setExplained((open) => (open?.id === view.id ? { ...open, ...patch } : open));
+    };
+    try {
+      const result = await explainFn({ data });
+      if (result.ok) {
+        answers.current.set(key, result.text);
+        settle({ status: "ready", text: result.text });
+      } else settle({ status: "error", text: result.message });
+    } catch {
+      settle({
+        status: "error",
+        text: learner.t("ما زبطت هالمرة. جرّب مرة ثانية.", "That didn't work. Try again."),
+      });
+    } finally {
+      if (version === practiceVersion.current) setMaking(null);
+    }
+  }
+
   async function practice(action: PracticeAction, retry = false, wanted?: CardStyle) {
     if (making) return;
     let source = retry ? lastPractice.current : null;
@@ -473,6 +551,7 @@ export function FreeTalkEmith({
       };
     }
     lastPractice.current = source;
+    setExplained(null);
     const made = source.cards;
     const styles = action === "make_cards" ? cardStylesFor(source.quote) : undefined;
     const style = styles ? (wanted && styles.includes(wanted) ? wanted : styles[0]) : undefined;
@@ -571,6 +650,7 @@ export function FreeTalkEmith({
     }
     const action = id as StudyAction;
     if (!actions.includes(action)) return;
+    if (action === "gist") return void explain();
     if (action === "make_cards" || action === "make_mcq") return void practice(action);
     if (action === "meaning") {
       const source = sourceFor("meaning");
@@ -591,39 +671,81 @@ export function FreeTalkEmith({
             `Section ${selected.section.replace(/^s/, "")}`,
           )
         : "";
-  const windowTitle = practiceView
-    ? practiceTitle(practiceView, learner.value)
-    : learner.t("التدريب", "Practice");
+  const windowTitle = explained
+    ? actionItem("gist").label
+    : practiceView
+      ? practiceTitle(practiceView, learner.value)
+      : learner.t("التدريب", "Practice");
 
   return createPortal(
     <div ref={lane} className="ft-emith-lane" data-place={place} dir="rtl">
-      {win && practiceView && (
+      {win && (explained || practiceView) && (
         <FloatingWindow
           title={windowTitle}
           variant="practice"
           origin={win.at}
           shown={win.shown}
           revealSignal={win.reveal}
-          tabLabel={learner.t("أظهر نافذة التدريب", "Show the practice window")}
+          tabLabel={
+            explained
+              ? learner.t("أظهر الشرح", "Show the explanation")
+              : learner.t("أظهر نافذة التدريب", "Show the practice window")
+          }
           onHidden={() => {
             setWin((open) => open && { ...open, shown: false });
             orbButton.current?.focus({ preventScroll: true });
           }}
         >
-          <div className="edith-premium st-practice-window" dir={learner.t("rtl", "ltr")}>
-            <p className="st-practice-window-note">{practiceNote(learner.value)}</p>
-            <StudyPracticeBody
-              key={practiceView.id}
-              view={practiceView}
-              onRetry={() => void practice(practiceView.action, true)}
-              onSwitch={(action) => void practice(action, true)}
-              onStyle={(style) => void practice("make_cards", true, style)}
-              onClose={() => {
-                setWin(null);
-                orbButton.current?.focus({ preventScroll: true });
-              }}
-            />
-          </div>
+          {explained ? (
+            <div
+              key={explained.id}
+              className="edith-premium ft-explain"
+              dir={learner.t("rtl", "ltr")}
+              aria-busy={explained.status === "loading"}
+            >
+              <p className="ft-explain-quote" dir="auto">
+                «{explained.data.quote}»
+              </p>
+              {explained.status === "loading" ? (
+                <p className="ft-explain-wait" role="status">
+                  <Loader2 size={16} className="animate-spin" aria-hidden="true" />{" "}
+                  {learner.t("يوزيوا بتكتب…", "Uzywa is writing…")}
+                </p>
+              ) : explained.status === "error" ? (
+                <div className="ft-explain-wait" role="alert">
+                  <span dir="auto">{explained.text}</span>
+                  <button
+                    type="button"
+                    className="rita-btn rita-btn-soft rita-btn-sm"
+                    onClick={() => void explain(explained)}
+                  >
+                    {learner.t("جرّب مرة ثانية", "Try again")}
+                  </button>
+                </div>
+              ) : (
+                <ChatText text={explained.text} />
+              )}
+            </div>
+          ) : (
+            practiceView && (
+              <div className="edith-premium st-practice-window" dir={learner.t("rtl", "ltr")}>
+                <p className="st-practice-window-note">{practiceNote(learner.value)}</p>
+                <StudyPracticeBody
+                  key={practiceView.id}
+                  view={practiceView}
+                  language={getActiveLanguage()}
+                  call={live ? { onPlaying: (playing) => phrasePlaying?.(playing) } : undefined}
+                  onRetry={() => void practice(practiceView.action, true)}
+                  onSwitch={(action) => void practice(action, true)}
+                  onStyle={(style) => void practice("make_cards", true, style)}
+                  onClose={() => {
+                    setWin(null);
+                    orbButton.current?.focus({ preventScroll: true });
+                  }}
+                />
+              </div>
+            )
+          )}
         </FloatingWindow>
       )}
       {win && !win.shown && (
@@ -726,6 +848,7 @@ export function FreeTalkEmith({
           phrase={phrase.text}
           context={phrase.context}
           compact
+          learning={courseLanguage(getActiveLanguage())}
           onPlayingChange={phrasePlaying}
           onWord={onWord}
           onClose={() => {

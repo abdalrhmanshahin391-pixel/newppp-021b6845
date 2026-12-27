@@ -990,6 +990,10 @@
   outline: 2px solid #3c82f6;
   outline-offset: 3px;
 }
+.co-sum .co-fee {
+  margin: 10px 0 0;
+  font-size: 13px;
+}
 
 /* Extra call time: how many hours, in place of the plan switcher. */
 .co-qty {

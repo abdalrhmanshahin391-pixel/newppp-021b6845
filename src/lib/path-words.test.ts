@@ -14,10 +14,13 @@ import {
   sameSentence,
   sentenceOptions,
   sentencePool,
+  exercisesHeard,
+  gapIn,
   sentenceTiles,
   stepSentences,
   letterTiles,
   matchGroups,
+  owedAfter,
   roundHistory,
   roundStars,
   sameWord,
@@ -250,6 +253,29 @@ test("the result counts graded steps and names the words to review", () => {
   assert.equal(summary.learnt.length + summary.review.length, list.length);
 });
 
+test("the stop is finished only once every mistake came right, however many rounds it takes", () => {
+  const ask = (word: number): WordStep => ({ type: "meaning", word, options: [0, 1, 2] });
+  const steps = [ask(0), ask(1), ask(2)];
+  const right = { right: true };
+  const wrong = { right: false };
+  // The whole stop: words 0 and 2 went wrong.
+  const first = owedAfter(null, steps, { 0: wrong, 1: right, 2: wrong });
+  assert.deepEqual(first, { words: [0, 2], sentences: [] });
+  // A round over the mistakes: 0 came right, 2 again wrong.
+  const second = owedAfter(first, [ask(0), ask(2)], { 0: right, 1: wrong });
+  assert.deepEqual(second.words, [2]);
+  // A word that was fine before is owed again when it goes wrong in the retry.
+  const board: WordStep = { type: "match", words: [2, 1, 0] };
+  const third = owedAfter(second, [ask(2), board], { 0: right, 1: { right: false, missed: [1] } });
+  assert.deepEqual(third.words, [1]);
+  assert.deepEqual(owedAfter(third, [ask(1)], { 0: right }), { words: [], sentences: [] });
+  // What the retry did not ask is still owed.
+  assert.deepEqual(owedAfter({ words: [0, 2], sentences: [1] }, [ask(0)], { 0: right }), {
+    words: [2],
+    sentences: [1],
+  });
+});
+
 test("answers compare without case, spacing or ß/ss", () => {
   assert.ok(sameWord(" hund ", "Hund"));
   assert.ok(sameWord("strasse", "Straße"));
@@ -451,4 +477,28 @@ test("French: articles stay French, and a sign that stands apart stays with its 
     "es",
     "geht",
   ]);
+});
+
+test("Armenian: a mark over a vowel does not hide the word, and ու is one letter", () => {
+  assert.deepEqual(gapIn("Ինչպե՞ս ես։", "ինչպես"), { before: "", after: " ես։", found: "Ինչպե՞ս" });
+  assert.equal(gapIn("Ինչպե՞ս ես։", "ս"), null, "a piece after the mark is not a word");
+  assert.equal(gapIn("Սա տունն է։", "տուն"), null);
+  assert.equal(gapIn("Դո՞ւ էլ ես գալիս։", "դու")?.found, "Դո՞ւ");
+  assert.equal(gapIn("Երևանը մեծ քաղաք է։", "երևանը")?.found, "Երևանը");
+  assert.ok(
+    sameWord("Ինչո՞ւ", "ինչու") && sameWord("երեւան", "Երևան") && sameWord("Բարև։", "բարև"),
+  );
+  assert.ok(!sameWord("տուն", "տունը"));
+  const tiles = letterTiles("անուն", seeded()) ?? [];
+  assert.deepEqual([...tiles].sort(), ["ա", "ն", "ն", "ու"].sort());
+  assert.ok(sameWord(["ա", "ն", "ու", "ն"].join(""), "անուն"));
+  assert.deepEqual(
+    sentenceTiles("Որտե՞ղ ես դու։", seeded())?.sort(),
+    ["Որտե՞ղ", "ես", "դու։"].sort(),
+  );
+});
+
+test("without a voice for the language no question is only heard", () => {
+  assert.deepEqual(exercisesHeard(["meaning", "listen", "speak"], false), ["meaning", "speak"]);
+  assert.deepEqual(exercisesHeard(["meaning", "listen"], true), ["meaning", "listen"]);
 });

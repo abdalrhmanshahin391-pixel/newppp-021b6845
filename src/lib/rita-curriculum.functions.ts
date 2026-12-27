@@ -3,6 +3,7 @@
 // functions read through RLS, and lesson progress is written only here with the
 // service role so learners cannot award themselves marks.
 import { createServerFn } from "@tanstack/react-start";
+import { lessonCounts } from "@/lib/rita-path-chains";
 import { CEFR, normalizeLevel, type Level } from "@/lib/rita-path-levels";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
@@ -35,11 +36,7 @@ import {
 } from "@/lib/rita-curriculum";
 
 import { SlideDeckSchema, type Slide } from "@/lib/rita-slides";
-import {
-  contentProblems,
-  parseLessonContent,
-  type LessonContent,
-} from "@/lib/rita-lesson-content";
+import { contentProblems, parseLessonContent, type LessonContent } from "@/lib/rita-lesson-content";
 import type { EngineFacts } from "@/lib/rita-engine-check";
 import {
   MAX_RESOURCES,
@@ -1582,8 +1579,8 @@ export const getLessonPath = createServerFn({ method: "GET" })
         .from("rita_lesson_progress")
         .select(
           gaps
-            ? "lesson_id, status, stars, best_score, completed_at, last_completed_at"
-            : "lesson_id, status, stars, best_score, completed_at",
+            ? "lesson_id, status, stars, best_score, completed_at, last_completed_at, study_time:objectives->study_time"
+            : "lesson_id, status, stars, best_score, completed_at, study_time:objectives->study_time",
         )
         .eq("user_id", context.userId);
     })();
@@ -1614,8 +1611,15 @@ export const getLessonPath = createServerFn({ method: "GET" })
     const studyAccess = import("@/lib/study/study-access.server");
     const switchTask = studyAccess.then(({ studySwitchOn }) => studySwitchOn(db));
     // The exercise and resources stops an admin placed on this path (none before the migration).
-    const itemsTask = import("@/lib/rita-path-items.server").then(({ pathItemsFor }) =>
-      pathItemsFor(db, data.language),
+    // Each words stop comes with whether this learner finished it.
+    const itemsTask = import("@/lib/rita-path-items.server").then(
+      async ({ pathItemsFor, doneItemsFor, withDoneItems }) => {
+        const [placed, done] = await Promise.all([
+          pathItemsFor(db, data.language),
+          doneItemsFor(db, context.userId),
+        ]);
+        return withDoneItems(placed, done);
+      },
     );
 
     const [lessonResult, progressResult, , switchOn, items] = await Promise.all([
@@ -1636,16 +1640,11 @@ export const getLessonPath = createServerFn({ method: "GET" })
       best_score: number;
       completed_at: string | null;
       last_completed_at: string | null;
+      study_time: unknown;
     };
     const byLesson: Record<string, ProgressRow> = {};
     for (const row of (progress ?? []) as unknown as ProgressRow[]) {
       byLesson[row.lesson_id] = row;
-    }
-    // A lesson completed once stays done while the learner retries it, so a
-    // replay never locks the frontier lesson.
-    const pathProgress: Record<string, { status: string; stars: number }> = {};
-    for (const [lessonId, row] of Object.entries(byLesson)) {
-      pathProgress[lessonId] = { status: effectiveProgressStatus(row), stars: row.stars };
     }
     let experiences: Record<string, Experience>;
     if (lessonResult.study) {
@@ -1672,6 +1671,17 @@ export const getLessonPath = createServerFn({ method: "GET" })
         ((lessons ?? []) as unknown as { id: string }[]).map((lesson) => lesson.id),
       );
     }
+    // A lesson completed once stays done while the learner retries it, so a replay never locks the
+    // frontier lesson. A study lesson counts after three minutes inside it.
+    const pathProgress: Record<string, { status: string; stars: number }> = {};
+    for (const [lessonId, row] of Object.entries(byLesson)) {
+      const status = effectiveProgressStatus(row);
+      const counted = lessonCounts(
+        { status, study_time: row.study_time },
+        experiences[lessonId] === "study",
+      );
+      pathProgress[lessonId] = { status: counted ? "completed" : "in_progress", stars: row.stars };
+    }
     const nodes = lessonPathStates((lessons ?? []) as unknown as PathSourceRow[], pathProgress).map(
       (lesson): PathLesson => ({
         id: lesson.id,
@@ -1685,7 +1695,9 @@ export const getLessonPath = createServerFn({ method: "GET" })
         state: lesson.state,
         stars: Math.max(lesson.stars, starsFor(byLesson[lesson.id]?.best_score ?? 0)),
         best_score: byLesson[lesson.id]?.best_score ?? 0,
-        in_progress: byLesson[lesson.id]?.status === "in_progress",
+        in_progress:
+          byLesson[lesson.id]?.status === "in_progress" ||
+          pathProgress[lesson.id]?.status === "in_progress",
         slide_count: slideCounts[lesson.id] ?? 0,
         resource_count: resourceCounts[lesson.id] ?? 0,
         experience: experiences[lesson.id] ?? "classic",

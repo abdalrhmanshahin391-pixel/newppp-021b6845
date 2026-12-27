@@ -1,0 +1,95 @@
+/* «اسمع» on the card's corner, over both faces: a soft pill, black while it speaks (the other way
+   round on the black face). It is beside the flipping button, not in it, so it never flips the card. */
+.st-listen {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 10px;
+  inset-inline-end: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 16px 0 14px;
+  border-radius: 999px;
+  background: var(--st-soft, #f4f4f5);
+  color: var(--st-ink, #121212);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color 0.15s ease,
+    transform 0.12s ease;
+}
+.st-listen:active {
+  transform: scale(0.96);
+}
+.st-listen[data-playing] {
+  background: var(--st-ink, #121212);
+  color: #fff;
+}
+.st-listen[data-playing] svg {
+  animation: st-listen-pulse 0.9s ease-in-out infinite alternate;
+}
+.st-deck[data-revealed] .st-listen {
+  background: #2a2a2f;
+  color: #fff;
+}
+.st-deck[data-revealed] .st-listen[data-playing] {
+  background: #fff;
+  color: var(--st-ink, #121212);
+}
+@media (hover: hover) and (pointer: fine) {
+  .st-listen:not([data-playing]):hover {
+    background: #e9e9ec;
+  }
+  .st-deck[data-revealed] .st-listen:not([data-playing]):hover {
+    background: #3a3a40;
+  }
+}
+@keyframes st-listen-pulse {
+  to {
+    opacity: 0.45;
+  }
+}
+.st-listen-note {
+  margin: 10px 0 0;
+  color: var(--st-muted, #5f5f67);
+  font-size: 14px;
+  text-align: center;
+}
+.st-listen-note:empty {
+  margin: 0;
+}
+
+/* On the flashcards page's player: its ink frame, and the right corner in either direction (the
+   card's «Question» / «Answer» is on the left). */
+.st-listen-player {
+  inset: 16px 16px auto auto;
+  min-height: 48px;
+  padding-inline: 16px 18px;
+  border: 2px solid #121117;
+  border-radius: 10px;
+  background: #fff;
+  color: #121117;
+  font-size: 16px;
+  font-weight: 600;
+}
+.st-listen-player[data-playing] {
+  background: #121117;
+}
+.st-listen-player:focus-visible {
+  outline: 2px solid #2b6df0;
+  outline-offset: 3px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .st-listen-player:not([data-playing]):hover {
+    background: #f4f4f8;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .st-listen[data-playing] svg {
+    animation: none;
+  }
+}

@@ -1,10 +1,20 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Check, Lightbulb, Loader2, Pause, Play, RotateCcw, X } from "lucide-react";
 import type { Feedback, LessonStep } from "@/lib/rita-lesson-engine";
 import type { PublicItem } from "@/lib/rita-lesson-grader";
 import { ChatText } from "@/components/rita/ChatText";
 import type { LessonRunHandle } from "./useLessonRun";
+import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "./ArmenianSound";
+import { armenianText } from "@/lib/armenian";
 import { learnerLessonText as lx, learnerText as lt } from "@/lib/learner-language";
 
 /** How long a settled answer stays on screen before the next question, unless "Next" is pressed. */
@@ -38,13 +48,17 @@ function phaseLabel(step: LessonStep): string {
  * the bottom on phones, a centred window on wider screens. One question at a time, answered by
  * tapping; the server checks every answer. Closing it (Esc, back, Pause) pauses the lesson on the
  * same question; nothing is lost.
+ *
+ * On the study page there is no lesson card beside it (`alone`): the window then stays open between
+ * the parts and shows the end of the lesson itself.
  */
-export function ExerciseWindow({ run }: { run: LessonRunHandle }) {
+export function ExerciseWindow({ run, alone }: { run: LessonRunHandle; alone?: AloneWindow }) {
   const step = run.step;
   const [held, setHeld] = useState<Held | null>(null);
   const windowRef = useRef<HTMLDivElement>(null);
-  const open = exerciseOpen(step) || held !== null;
+  const open = alone ? alone.open : exerciseOpen(step) || held !== null;
   const shown = held?.step ?? step;
+  const armenian = useArmenianSound(run.view?.title);
 
   // The question on screen and what the learner picked, so a finished question can stay visible
   // with its result however it finished (an answer, a reveal, or later a spoken answer).
@@ -78,15 +92,18 @@ export function ExerciseWindow({ run }: { run: LessonRunHandle }) {
 
   if (!step || !shown) return null;
 
+  const finished = step.phase === "done" && !held;
+  const close = () => {
+    setHeld(null);
+    if (!finished && !step.paused) void run.send({ type: "pause" });
+    alone?.onClose();
+  };
   return (
     <>
       <Dialog.Root
         open={open}
         onOpenChange={(next) => {
-          if (!next && !run.busy) {
-            setHeld(null);
-            void run.send({ type: "pause" });
-          }
+          if (!next && !run.busy) close();
         }}
       >
         <Dialog.Portal>
@@ -103,43 +120,95 @@ export function ExerciseWindow({ run }: { run: LessonRunHandle }) {
               windowRef.current?.focus();
             }}
           >
-            <WindowHeader
-              step={shown}
-              busy={run.busy}
-              onPause={() => void run.send({ type: "pause" })}
-            />
+            {alone && finished ? (
+              <Dialog.Title className="sr-only">
+                {lt("نتيجة تمارين الدرس", "The lesson's practice result")}
+              </Dialog.Title>
+            ) : (
+              <WindowHeader step={shown} busy={run.busy} onPause={close}>
+                {armenianText(run.view?.title ?? "") && (
+                  <SoundSwitch
+                    on={armenian.on}
+                    onToggle={armenian.toggle}
+                    label={lt("اللفظ", "Sound")}
+                    hint={lt("الكلمات بحروف لاتينية", "The words in Latin letters")}
+                  />
+                )}
+              </WindowHeader>
+            )}
             <div className="rita-ex-body">
-              {held ? (
-                <QuestionView
-                  key={`held-${held.item.id}`}
-                  item={held.item}
-                  step={held.step}
-                  run={run}
-                  held={held}
-                  onNext={() => setHeld(null)}
-                />
-              ) : step.phase === "section_result" ? (
-                <SectionResult step={step} run={run} />
-              ) : step.item ? (
-                <QuestionView
-                  key={`${step.item.id}-${step.tries}`}
-                  item={step.item}
-                  step={step}
-                  run={run}
-                  held={null}
-                  onChoose={(chosen) => {
-                    lastChosen.current = chosen;
-                  }}
-                />
-              ) : null}
+              <ArmenianSounds on={armenian.on}>
+                {held ? (
+                  <QuestionView
+                    key={`held-${held.item.id}`}
+                    item={held.item}
+                    step={held.step}
+                    run={run}
+                    held={held}
+                    onNext={() => setHeld(null)}
+                  />
+                ) : step.phase === "section_result" ? (
+                  <SectionResult step={step} run={run} />
+                ) : step.item ? (
+                  <QuestionView
+                    key={`${step.item.id}-${step.tries}`}
+                    item={step.item}
+                    step={step}
+                    run={run}
+                    held={null}
+                    onChoose={(chosen) => {
+                      lastChosen.current = chosen;
+                    }}
+                  />
+                ) : alone ? (
+                  finished ? (
+                    alone.finish
+                  ) : (
+                    <Between run={run} />
+                  )
+                ) : null}
+              </ArmenianSounds>
             </div>
           </Dialog.Content>
         </Dialog.Portal>
       </Dialog.Root>
-      {step.paused && (ITEM_PHASES.has(step.phase) || step.phase === "section_result") && (
-        <PausedBar step={step} run={run} />
-      )}
+      {!alone &&
+        step.paused &&
+        (ITEM_PHASES.has(step.phase) || step.phase === "section_result") && (
+          <PausedBar step={step} run={run} />
+        )}
     </>
+  );
+}
+
+export type AloneWindow = {
+  open: boolean;
+  onClose: () => void;
+  /** What the window shows once the lesson's practice is over. */
+  finish: ReactNode;
+};
+
+/** Between two parts the window waits for the next question, or offers to ask for it again. */
+function Between({ run }: { run: LessonRunHandle }) {
+  if (run.failed)
+    return (
+      <div role="alert" className="rita-ex-alert">
+        <span>{lt("انقطع الاتصال. جرّب كمان مرة.", "The connection dropped. Try again.")}</span>
+        <button
+          type="button"
+          className="rita-btn rita-btn-soft rita-btn-sm gap-1.5"
+          onClick={() => void run.retry()}
+        >
+          <RotateCcw size={15} aria-hidden="true" />
+          {lt("أعد المحاولة", "Try again")}
+        </button>
+      </div>
+    );
+  return (
+    <p className="grid min-h-40 place-items-center" role="status">
+      <Loader2 className="animate-spin text-[var(--pp-muted)]" aria-hidden="true" />
+      <span className="sr-only">{lt("عم نجهّز السؤال…", "Getting the question…")}</span>
+    </p>
   );
 }
 
@@ -147,10 +216,12 @@ function WindowHeader({
   step,
   busy,
   onPause,
+  children,
 }: {
   step: LessonStep;
   busy: boolean;
   onPause: () => void;
+  children?: ReactNode;
 }) {
   const section = step.section;
   const progress = step.item_count ? (step.item_number - 1) / step.item_count : 1;
@@ -174,6 +245,7 @@ function WindowHeader({
               lt("تمرين", "Practice")}
           </Dialog.Title>
         </div>
+        {children}
         <button
           type="button"
           onClick={onPause}
@@ -214,6 +286,7 @@ function Prompt({ item, filled }: { item: PublicItem; filled: string }) {
     return (
       <p dir="ltr" lang="en" className="rita-ex-prompt text-center">
         {item.word}
+        <SoundLine text={item.word ?? ""} />
       </p>
     );
   }
@@ -233,6 +306,7 @@ function Prompt({ item, filled }: { item: PublicItem; filled: string }) {
       {before}
       <span className={`rita-ex-gap ${filled ? "is-filled" : ""}`}>{filled || " "}</span>
       {after ?? ""}
+      <SoundLine text={`${before}${filled || "…"}${after ?? ""}`} />
     </p>
   );
 }
@@ -343,7 +417,10 @@ function QuestionView({
                 <span className="rita-ex-key" aria-hidden="true">
                   {index + 1}
                 </span>
-                <span className="min-w-0 flex-1 text-start">{option}</span>
+                <span className="min-w-0 flex-1 text-start">
+                  {option}
+                  <SoundLine text={option} />
+                </span>
                 {pending?.kind === "choice" && pending.value === option && (
                   <Loader2 size={18} className="animate-spin" aria-hidden="true" />
                 )}
@@ -459,6 +536,7 @@ function TileBuilder({
         {words.map((word, index) => (
           <span key={`${word}-${index}`} className="rita-ex-tile is-answer">
             {word}
+            <SoundLine text={word} />
           </span>
         ))}
       </div>
@@ -493,6 +571,7 @@ function TileBuilder({
             )}
           >
             {tileText.get(id)}
+            <SoundLine text={tileText.get(id) ?? ""} />
           </button>
         ))}
       </div>
@@ -506,6 +585,7 @@ function TileBuilder({
             onClick={() => onPlace(tile.id)}
           >
             {tile.text}
+            <SoundLine text={tile.text} />
           </button>
         ))}
       </div>

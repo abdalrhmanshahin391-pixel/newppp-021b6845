@@ -118,6 +118,27 @@ TRIM_SAFETY_PROMPTS: dict[str, tuple[str, ...]] = {
         "Start whenever you are ready.",
         "I can help you today.",
     ),
+    # French nasals, "r" and vowels; Spanish "j", "ll" and "rr" (Dec 2026).
+    "fr": (
+        "Bonjour, comment ça va ?",
+        "Je suis contente de te voir.",
+        "Qu'est-ce que tu as fait hier ?",
+        "Un café et un croissant, s'il te plaît.",
+        "Regarde, c'est très simple.",
+        "Hier, elle est allée à l'hôtel.",
+        "Tu peux répéter plus lentement ?",
+        "Super, on continue ensemble.",
+    ),
+    "es": (
+        "Hola, ¿qué tal estás?",
+        "Me alegro mucho de verte.",
+        "¿Qué hiciste ayer por la tarde?",
+        "Un café con leche, por favor.",
+        "Mira, es muy fácil.",
+        "Mi hermano trabaja en un hospital.",
+        "¿Puedes repetirlo más despacio?",
+        "Genial, seguimos practicando.",
+    ),
     "mixed": (
         "هلا، كلمة Hallo معناها مرحبا.",
         "شو معنى Schön بالألماني؟",

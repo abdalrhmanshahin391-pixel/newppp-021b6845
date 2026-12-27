@@ -99,7 +99,11 @@ def build_case(case: ReplayCase):
     from rita_state import RitaSessionState
     from rita_turn_router import RouterMode, router_mode
 
-    state = RitaSessionState(active_language=case.language, active_dialect=case.dialect)
+    state = RitaSessionState(
+        active_language=case.language,
+        active_dialect=case.dialect,
+        learning=(case.target or {}).get("code"),
+    )
     if case.site_language:
         state.set_site_language(case.site_language)
     # The calls the live pipeline makes: every learner turn and every finished reply of Uzywa's.

@@ -104,11 +104,15 @@ export function KeptSets({
               <b dir="auto">{set.name}</b>
               <small>
                 {set.finished === set.of
-                  ? t("All sessions finished", "خلصت كل الجلسات")
-                  : t(
-                      `${set.finished} of ${sessionsCount("en", set.of)} finished`,
-                      `خلصت ${set.finished} من ${sessionsCount("ar", set.of)}`,
-                    )}
+                  ? set.of === 1
+                    ? t("Finished", "خلصت")
+                    : t("All sessions finished", "خلصت كل الجلسات")
+                  : set.of === 1
+                    ? t("1 session, not finished yet", "جلسة وحدة، لسا ما خلصت")
+                    : t(
+                        `${set.finished} of ${sessionsCount("en", set.of)} finished`,
+                        `خلصت ${set.finished} من ${sessionsCount("ar", set.of)}`,
+                      )}
               </small>
               <span className="sh-known" aria-hidden="true">
                 <i />
@@ -200,15 +204,22 @@ export function SetBoard({
           <bdi>{name}</bdi>
         </h1>
         <p>
-          {finished === sessions.length
-            ? t(
-                "You finished every session. Any of them can be done again.",
-                "خلصت كل الجلسات. بتقدر تعيد أي وحدة فيهم.",
-              )
-            : t(
-                `${cardsIn(lang, all.length)} in ${sessionsCount("en", sessions.length)}, ${finished} finished`,
-                `${cardsIn(lang, all.length)} على ${sessionsCount("ar", sessions.length)}، خلصت ${finished}`,
-              )}
+          {sessions.length === 1
+            ? finished
+              ? t("You finished it. You can do it again any time.", "خلصتها. بتقدر تعيدها أي وقت.")
+              : t(
+                  `${cardsIn(lang, all.length)} in 1 session`,
+                  `${cardsIn(lang, all.length)} بجلسة وحدة`,
+                )
+            : finished === sessions.length
+              ? t(
+                  "You finished every session. Any of them can be done again.",
+                  "خلصت كل الجلسات. بتقدر تعيد أي وحدة فيهم.",
+                )
+              : t(
+                  `${cardsIn(lang, all.length)} in ${sessionsCount("en", sessions.length)}, ${finished} finished`,
+                  `${cardsIn(lang, all.length)} على ${sessionsCount("ar", sessions.length)}، خلصت ${finished}`,
+                )}
         </p>
         <Dates lang={lang} firstName={t("Made", "انعملت")} first={made} last={null} />
         <span className="sh-path" aria-hidden="true">

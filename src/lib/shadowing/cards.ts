@@ -13,6 +13,8 @@ export type ShadowItem = {
   lang: ShadowLang;
   /** The card's own word, when `text` is the example sentence around it. */
   word: string | null;
+  /** One of the site's sample cards, not the learner's own (see withNew in sets.ts). */
+  sample?: true;
 };
 
 export const MAX_WORDS = 16;
@@ -165,26 +167,33 @@ function whatToSay(card: { front: string; back: string }): Omit<ShadowItem, "lan
   return { key: textKey(said), text: said, meaning, word: null };
 }
 
-/** The site's sample cards are ours, not the learner's: they are never practised here. */
-export const isSampleCard = (card: { id?: string }) => (card.id ?? "").startsWith("demo-");
+/** The cards that the site puts on an empty board. They are practised like any other card. */
+const isSampleCard = (card: { id?: string }) => (card.id ?? "").startsWith("demo-");
 
-/** How many of the learner's own cards have nothing short enough to say in the language. */
-export const unsaid = (cards: { id?: string; front: string; back: string }[]) =>
-  cards.filter((card) => !isSampleCard(card) && !shadowItem(card)).length;
+/** How many of the cards have nothing short enough to say in the language. */
+export const unsaid = (cards: { front: string; back: string }[]) =>
+  cards.filter((card) => !shadowItem(card)).length;
 
-/** Every text of the learner's own cards once, in card order. */
+/** The same text on two cards is practised once; the learner's own card wins over a sample. */
+export function once<T extends ShadowItem>(items: T[]): T[] {
+  const found = new Map<string, T>();
+  for (const item of items) {
+    const before = found.get(item.key);
+    if (!before || (before.sample && !item.sample)) found.set(item.key, item);
+  }
+  return [...found.values()];
+}
+
+/** Every text of the cards once, in card order. */
 export function shadowItems(
   cards: { id?: string; front: string; back: string }[],
   deck: ShadowLang = "de",
 ): ShadowItem[] {
-  const seen = new Set<string>();
-  const out: ShadowItem[] = [];
-  for (const card of cards) {
-    if (isSampleCard(card)) continue;
-    const item = shadowItem(card, deck);
-    if (!item || seen.has(item.key)) continue;
-    seen.add(item.key);
-    out.push(item);
-  }
-  return out;
+  return once(
+    cards.flatMap((card) => {
+      const item = shadowItem(card, deck);
+      if (!item) return [];
+      return isSampleCard(card) ? { ...item, sample: true as const } : item;
+    }),
+  );
 }

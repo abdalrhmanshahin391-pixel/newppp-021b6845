@@ -118,8 +118,8 @@ const { BUNDLED } = await import("../src/lib/voice/bundled.ts");
 const clip = await readFile(resolve(root, `public/voice/de/${BUNDLED.de[0]}.mp3`));
 
 // ── The learner's board ──
-// 520 cards in the first subject, a sub-subject of our sample cards that must not show up, and
-// smaller subjects, one of them with English cards among the German ones.
+// 520 cards in the first subject, a sub-subject of the site's sample cards, which count like any
+// other card, and smaller subjects, one of them with English cards among the German ones.
 const numbered = (n, tag) =>
   Array.from({ length: n }, (_, i) => ({
     id: `${tag}${i}`,
@@ -178,7 +178,7 @@ const BOARD = [
     [{ id: "demo-1-abc", front: "Guten Morgen!", back: "صباح الخير" }],
   ],
 ];
-const ALL = 520 + 154 + 33 + 3;
+const ALL = 520 + 154 + 33 + 3 + 1;
 // A words stop of a German lesson, with one word that nobody recorded, and one of a French lesson.
 const word = (id, article, text, meaning, example) => ({
   id: `word-${id}`,
@@ -272,13 +272,15 @@ function seed({ board, stops, options }) {
     localStorage.setItem("uzywa_legacy_language", "de");
     const subjects = [];
     for (const [subject, sub, cards] of board) {
-      if (options.empty && !subject.startsWith("Sample")) continue;
+      if (options.fresh) continue; // nothing saved yet: the site puts its own samples there
+      if (options.empty) cards.length = 0;
       let row = subjects.find((s) => s.name === subject);
       if (!row) subjects.push((row = { name: subject, subs: [] }));
       row.subs.push({ name: sub });
       localStorage.setItem(scoped(`rita_fc_${slug(subject)}_${slug(sub)}`), JSON.stringify(cards));
     }
-    localStorage.setItem(scoped("rita_study_subjects"), JSON.stringify(subjects));
+    if (subjects.length)
+      localStorage.setItem(scoped("rita_study_subjects"), JSON.stringify(subjects));
   }
 
   // ── An iPad's rules ──
@@ -425,6 +427,11 @@ async function shot(page, name, fullPage = false) {
   );
   assert.deepEqual(small, [], `${name}: buttons too small to tap`);
   await page.screenshot({ path: resolve(out, `${engine}-${name}.png`), fullPage });
+  // Copies printed into the job's log, for a reader who can't download the artifact.
+  if (process.env.PRINT_PREVIEW && new RegExp(process.env.PRINT_PREVIEW).test(name)) {
+    const jpg = await page.screenshot({ type: "jpeg", quality: 72 });
+    console.log(`PREVIEW ${engine}-${name} ${jpg.toString("base64")}`);
+  }
 }
 const until = (page, phase) =>
   page.waitForFunction((p) => document.querySelector(".sh-card")?.dataset.phase === p, phase, {
@@ -449,7 +456,7 @@ async function picker(size, ui) {
   const { page, errors, close } = await open(`/shadowing?ui=${ui}`, SIZES[size]);
   const name = `${size}-${ui}`;
   await page.locator(".sh-subject").first().waitFor();
-  assert.equal(await page.locator(".sh-subject").count(), 4, "our own sample cards are left out");
+  assert.equal(await page.locator(".sh-subject").count(), 5, "the sample cards are there too");
   assert.equal(await count(page), ALL, "nothing ticked is all of it");
   await shot(page, `${name}-board`, true);
   await subject(page, WORK).locator("header .sh-box").click();
@@ -840,6 +847,115 @@ async function session(size, ui) {
   await close();
 }
 
+/** A new learner: only the site's ten sample cards, and one session of them that is kept. */
+async function samples(size, ui) {
+  const ar = ui === "ar";
+  const { page, errors, close } = await open(`/shadowing?ui=${ui}`, SIZES[size], { fresh: true });
+  const name = `${size}-${ui}-samples`;
+  await page.locator(".sh-one").first().waitFor();
+  assert.equal(await page.locator(".sh-one").count(), 2, "both sample sub-subjects");
+  assert.equal(await count(page), 10);
+  assert.match(await page.locator(".is-sets").textContent(), ar ? /وحدة من 10/ : /1 session of 10/);
+  // Three buttons, whole on the screen, and none runs out of its place.
+  const [bar, tight] = await page.evaluate(() => {
+    const all = [...document.querySelectorAll(".sh-act .sh-go")];
+    return [
+      all.map((b) => b.getBoundingClientRect()).filter((r) => r.left >= 0 && r.right <= innerWidth)
+        .length,
+      all.filter((b) => b.scrollWidth > b.clientWidth + 1 || b.scrollHeight > b.clientHeight + 1)
+        .length,
+    ];
+  });
+  assert.deepEqual([bar, tight], [3, 0], "the three buttons");
+  await shot(page, name);
+  // One sub-subject of six, straight into its session.
+  await page.locator(".sh-one").first().click();
+  assert.equal(await count(page), 6);
+  await page.locator(".is-sets").click();
+  await page.locator(".sh-step").waitFor();
+  await page.locator(".sh-inside [aria-expanded=false]").click();
+  assert.equal(await page.locator(".sh-inside li").count(), 6);
+  await shot(page, `${name}-session`);
+  await page.evaluate(
+    () => (window.__heard = () => document.querySelector(".sh-line").getAttribute("aria-label")),
+  );
+  await page.locator(".sh-two .is-second").click();
+  await page.locator("span.sh-count", { hasText: "1/6" }).waitFor();
+  await until(page, "right");
+  await page.locator("span.sh-count", { hasText: "2/6" }).waitFor();
+  await shot(page, `${name}-speak`);
+  await page.locator(".sh-end").waitFor({ timeout: 60000 });
+  await page.locator(".sh-end button").last().click();
+  await page.locator(".sh-step [data-done]").waitFor();
+  assert.match(await page.locator(".sh-step").innerText(), ar ? /6 من 6 صح/ : /6 of 6 right/);
+  await shot(page, `${name}-done`);
+  await page.locator(".sh-back").click();
+  await page.locator(".sh-kept button").waitFor();
+  assert.match(await page.locator(".sh-kept button").innerText(), ar ? /خلصت/ : /Finished/);
+  // All ten are another session; it waits with the first one, unfinished.
+  await page.locator(".sh-find .sh-pill").click();
+  await page.locator(".is-sets").click();
+  await page.locator(".sh-step").waitFor();
+  assert.match(await page.locator(".sh-step").innerText(), ar ? /6 من 10 صح/ : /6 of 10 right/);
+  await page.locator(".sh-back").click();
+  await page.locator(".sh-kept li").nth(1).waitFor();
+  assert.match(
+    await page.locator(".sh-kept li").first().innerText(),
+    ar ? /جلسة وحدة، لسا/ : /1 session, not finished yet/,
+  );
+  await shot(page, `${name}-kept`);
+  await page.locator(".sh-act .is-listen").click();
+  await page.locator(".sh-queue li").first().waitFor();
+  assert.match(await page.locator("p.sh-count").innerText(), /\/ 10/);
+  await noRuleBroken(page, errors, name);
+  await close();
+}
+
+/** Sessions kept before the sample cards counted stay as they were: finished, and no card more. */
+async function before() {
+  const { page, errors, close } = await open("/shadowing?ui=en", SIZES.ipad);
+  await page.locator(".sh-subject").first().waitFor();
+  await page.locator(".is-sets").click();
+  await page.locator(".sh-step").first().waitFor();
+  const kept = () =>
+    page.evaluate(() => JSON.parse(localStorage.getItem("rita_@de_shadowing_sets"))[0]);
+  const made = await kept();
+  assert.equal(made.cards.length, ALL * 7, "a new one holds them");
+  await page.evaluate(
+    ([all, set]) =>
+      localStorage.setItem(
+        "rita_@de_shadowing_sets",
+        JSON.stringify([
+          { ...set, cards: set.cards.slice(0, all * 7), done: "2".repeat(set.done.length) },
+        ]),
+      ),
+    [ALL - 1, made],
+  );
+  await page.goto(`${origin}/shadowing?ui=en`);
+  await page.locator(".sh-kept button").click();
+  await page.locator(".sh-step").first().waitFor();
+  const after = await kept();
+  assert.deepEqual([after.cards.length, after.done], [(ALL - 1) * 7, "2".repeat(made.done.length)]);
+  await noRuleBroken(page, errors, "kept before");
+  await close();
+}
+
+/** The flashcards page's session card (its own styles): a long "From" stays inside, Flagged too. */
+async function sessionCard() {
+  const page = await browser.newPage({ viewport: { width: 1194, height: 400 } });
+  const styles = await readFile(resolve(root, "src/components/study/flashcards-page.css"), "utf8");
+  await page.setContent(
+    `<style>${styles}</style><div class="fc-page"><section class="fc-session" style="width:350px;box-sizing:border-box"><dl class="fc-rows"><div><dt>From</dt><dd>Sample subject — German A1 · Sample · Greetings</dd></div><div><dt>Flagged</dt><dd>0</dd></div></dl></section></div>`,
+  );
+  const out = await page.evaluate(() => {
+    const right = (node) => node.getBoundingClientRect().right;
+    const edge = right(document.querySelector(".fc-session"));
+    return [...document.querySelectorAll("dd")].filter((dd) => right(dd) > edge).length;
+  });
+  assert.equal(out, 0, "a line runs out of the session card");
+  await page.close();
+}
+
 async function others() {
   for (const ui of ["ar", "en"]) {
     const { page, errors, close } = await open(`/shadowing?ui=${ui}`, SIZES.phone, { empty: true });
@@ -1005,6 +1121,13 @@ const jobs = {
   "sets-upright": () => sessions("upright", "ar"),
   "sets-phone": () => sessions("phone", "ar"),
   "sets-laptop": () => sessions("laptop", "en"),
+  "samples-ipad": () => samples("ipad", "en"),
+  "samples-upright": () => samples("upright", "ar"),
+  "samples-phone": () => samples("phone", "en"),
+  "samples-phone-ar": () => samples("phone", "ar"),
+  "samples-laptop": () => samples("laptop", "ar"),
+  "kept-before": before,
+  "session-card": sessionCard,
   "listen-ipad": () => listen("ipad", "en"),
   "listen-upright": () => listen("upright", "ar"),
   "listen-phone": () => listen("phone", "en"),

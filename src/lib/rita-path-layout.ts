@@ -30,6 +30,11 @@ export type PathItem = {
   clip_exercises?: string[] | null;
   /** How many words a words stop holds (rita_path_words). */
   word_count?: number;
+  /**
+   * A words stop: this learner finished it (rita_path_item_progress). Missing when that could not
+   * be read (before its migration): the stop is then neither locked nor ticked.
+   */
+  done?: boolean;
 };
 
 export type ExerciseMode = "quiz" | "clips" | "words";

@@ -128,12 +128,12 @@ export const useBookStore=()=>({loading:false,items,refetch(){}});`,
 const wait=()=>new Promise(r=>setTimeout(r,20));
 const q=()=>window.qaData;
 export async function listPlans(){await wait();return structuredClone(q().plans)}
-export async function listEmithPacks(){await wait();return [[250,200],[500,300],[1000,500],[2000,800]].map(([n,c])=>({slug:'emith_pack_'+n,name:'Emith top-up',requests:n,price_cents:c,currency:'USD',max_quantity:1}))}
+export async function listEmithPacks(){await wait();return [[250,200],[500,300],[1000,500],[2000,800]].map(([n,c])=>({slug:'emith_pack_'+n,name:'Emith top-up',requests:n,price_cents:c+50,fee_cents:50,currency:'USD',max_quantity:1}))}
 export async function myEmithTopUp(){await wait();return {canBuy:!q().free,bought:0}}
 export async function listCallTimePacks(){await wait();return [{slug:'call_hour',name:'Call time top-up',seconds:3600,price_cents:300,currency:'USD',max_quantity:20}]}
 export async function myCallTimeTopUp(){await wait();return {canBuy:!q().noCalls,boughtSeconds:0}}
 export async function checkoutInfo(input){await wait();q().calls.push(['checkoutInfo',input.data]);return {ok:true,environment:'sandbox',currentPlan:q().paying&&input.data.kind==='plan'?'uzyra':null}}
-const pack={emith_pack_250:200,emith_pack_500:300,emith_pack_1000:500,emith_pack_2000:800};
+const pack={emith_pack_250:250,emith_pack_500:350,emith_pack_1000:550,emith_pack_2000:850};
 const price=(d)=>d.kind==='pack'?pack[d.slug]*d.quantity:d.kind==='plan'?(q().plans.find(p=>p.slug===d.slug)||{price_cents:0}).price_cents:d.kind==='book'?900:300*d.quantity;
 export async function startCheckout(input){await wait();q().calls.push(['startCheckout',input.data]);sessionStorage.setItem('qaStarted',JSON.stringify(input.data));return {ok:true,mode:'test',url:'/dodo-fixture?cents='+price(input.data)+(input.data.discountCode?'&code='+input.data.discountCode:'')}}
 export async function switchMyPlan(input){await wait();q().calls.push(['switchMyPlan',input.data]);return input.data.planSlug==='uzyra'?{ok:true,done:false,dueTodayCents:0,currency:'USD',samePlan:true}:{ok:true,done:!input.data.preview,dueTodayCents:350,currency:'USD'}}
@@ -319,13 +319,15 @@ try {
       quantity: 1,
     });
     assert.equal((await lastCall(page3, "open")).options.payButtonText, "Pay");
-    assert.match(await page3.locator(".co-price-num").innerText(), /\$3\.00/);
+    assert.match(await page3.locator(".co-price-num").innerText(), /\$3\.50/);
+    // The fee is told before paying, also on a phone where the details are folded.
+    assert.ok(await page3.getByText("The price includes a $0.50 service fee.").isVisible());
     // All four show without opening "Details", also on a phone; picking one opens its own checkout.
     assert.equal(await page3.getByRole("radio").count(), 4);
     for (const [name, slug, price] of [
-      ["250 requests for $2", "emith_pack_250", "$2.00"],
-      ["1,000 requests for $5", "emith_pack_1000", "$5.00"],
-      ["2,000 requests for $8", "emith_pack_2000", "$8.00"],
+      ["250 requests for $2.50", "emith_pack_250", "$2.50"],
+      ["1,000 requests for $5.50", "emith_pack_1000", "$5.50"],
+      ["2,000 requests for $8.50", "emith_pack_2000", "$8.50"],
     ]) {
       await page3.getByRole("radio", { name, exact: true }).click();
       await page3.waitForFunction(
@@ -340,6 +342,12 @@ try {
       await page3.waitForFunction(
         (p) => document.querySelector(".co-total")?.textContent?.includes(p),
         price,
+      );
+      // The service fee has a line of its own, and the pack's own price is beside its name.
+      assert.equal(await page3.locator(".co-line").first().innerText(), "Service fee\n$0.50");
+      assert.equal(
+        await page3.locator(".co-item-price").innerText(),
+        `$${(Number(price.slice(1)) - 0.5).toFixed(2)}`,
       );
     }
     // An old link (250 a step) opens on the nearest of today's packs, one of it.

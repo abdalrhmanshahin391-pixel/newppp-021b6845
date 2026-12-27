@@ -162,7 +162,8 @@ export function pageQuote(
 }
 
 const LETTER = /\p{L}/u;
-const LATIN = /[A-Za-zÀ-ÿ]/;
+/** Letters of the languages learned here: Latin and Armenian. */
+const LATIN = /[A-Za-zÀ-ÿԱ-և]/;
 
 /** What kind of piece of a page the reader selected (decides which circle actions fit). */
 export function bookSelectionKind(exact: string): SelectionKind {
@@ -172,7 +173,7 @@ export function bookSelectionKind(exact: string): SelectionKind {
   if (!LATIN.test(text)) return "arabic_only";
   const words = text.split(" ").filter((word) => LETTER.test(word)).length;
   if (words <= 1) return "word";
-  if (words <= 6 && !/[.!?؟]["'”’)]?$/.test(text)) return "phrase";
+  if (words <= 6 && !/[.!?؟։]["'”’)»]?$/.test(text)) return "phrase";
   return "sentence";
 }
 

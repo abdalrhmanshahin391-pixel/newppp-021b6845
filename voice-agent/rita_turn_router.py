@@ -76,6 +76,8 @@ ACKS = {
     "ar": ("تمام.",),
     "en": ("Okay.",),
     "de": ("Okay.",),
+    "fr": ("D'accord.",),
+    "es": ("Vale.",),
 }
 
 # After this many unanswered "which one?" questions, stop asking and let the model pick.

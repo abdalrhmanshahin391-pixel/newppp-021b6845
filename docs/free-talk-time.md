@@ -60,7 +60,9 @@ payments never count. Admins have no limit on either.
   unless they press the button beside the top bar's counter. Then their own answers go through the
   same hold, settle and refusal as a learner's, on a fresh 500 for every switch (its own period,
   `test-1`, `test-2`, ...; bought requests and the month are untouched). Calls stay unlimited. The
-  switch is `emith_admin_test_set`, admins only, their own account only.
+  switch is `emith_admin_test_set`, admins only, their own account only. The panel and the counter
+  beside the button show finished answers only (`finishedTestStatus`): what is set aside while an
+  answer is being written still guards the 500, but is not shown as used.
 - **Calls are not requests:** the word extraction during a call (`/api/rita/extract`) runs only
   while the learner has a call (or two minutes after its time).
 

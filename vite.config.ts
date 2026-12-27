@@ -8,6 +8,7 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 import { mcpPlugin } from "@lovable.dev/mcp-js/stacks/tanstack/vite";
 import path from "node:path";
 import { nodePolyfills } from "vite-plugin-node-polyfills";
+import { loadEnv } from "vite";
 
 export default defineConfig({
   tanstackStart: {
@@ -16,6 +17,13 @@ export default defineConfig({
     server: { entry: "server" },
   },
   plugins: [
+    {
+      name: "email-server-env",
+      config(_config, { mode }) {
+        // Server routes read runtime env; never add these values to client defines.
+        Object.assign(process.env, loadEnv(mode, process.cwd(), ""));
+      },
+    },
     mcpPlugin(),
     // No global Buffer: browsers have none, and the code that looks for one in the browser
     // (seroval, storage-js) checks `typeof Buffer` first and uses its browser path. Injecting the

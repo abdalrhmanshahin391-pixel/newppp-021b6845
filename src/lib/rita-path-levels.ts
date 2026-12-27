@@ -41,9 +41,12 @@ export type StopInfo = {
   /** For an admin's finish stop: the level it closes. */
   finishOf: Level | null;
   itemLevel?: Level;
+  /** A stop without a level that still has to be finished (a words stop): it counts in its level. */
+  counts?: boolean;
   done: boolean;
 };
 
+/** The stops of a level that have to be finished (lessons and words stops), and the finished ones. */
 export type LevelCount = { lessons: number; done: number };
 
 export type LevelRow<N> =
@@ -73,6 +76,14 @@ export function levelRows<N>(nodes: N[], info: (node: N) => StopInfo): LevelRow<
   });
   if (counts.size === 0) {
     return nodes.map((node, nodeIndex) => ({ type: "node", node, nodeIndex, level: null }));
+  }
+  let around = infos.find((stop) => stop.level)?.level ?? null;
+  for (const stop of infos) {
+    around = stop.level ?? around;
+    const count = stop.counts && !stop.level && counts.get(stop.itemLevel ?? around ?? CEFR[0]);
+    if (!count) continue;
+    count.lessons += 1;
+    if (stop.done) count.done += 1;
   }
 
   const countOf = (level: Level) => counts.get(level) ?? { lessons: 0, done: 0 };

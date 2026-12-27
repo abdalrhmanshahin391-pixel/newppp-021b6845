@@ -254,9 +254,12 @@ class RitaBoundedTurnStopStrategy(TurnAnalyzerUserTurnStopStrategy):
         period_secs: float = 0.0,
         patience_secs: float = 0.0,
         rhythm: TurnRhythm | None = None,
+        learning: str | None = None,
         **kwargs,
     ):
         super().__init__(turn_analyzer=turn_analyzer, **kwargs)
+        #: the language being learned: French and Spanish sentences hang on their own words
+        self._learning = learning
         self._bounded_secs = bounded_secs
         self._unpunctuated_secs = unpunctuated_secs
         self._period_secs = period_secs
@@ -325,7 +328,9 @@ class RitaBoundedTurnStopStrategy(TurnAnalyzerUserTurnStopStrategy):
     def _ending(self) -> Ending:
         if not self.patience_on:
             return Ending.OPEN
-        return ending_of(self._turn_text or self._text, self._voice_probability)
+        return ending_of(
+            self._turn_text or self._text, self._voice_probability, self._learning
+        )
 
     async def _handle_prediction_result(self, result):
         probability = getattr(result, "probability", None)
@@ -391,7 +396,7 @@ class RitaBoundedTurnStopStrategy(TurnAnalyzerUserTurnStopStrategy):
                     text, patience_wait_secs(self._patience_secs, self.rhythm), "patience"
                 )
             return
-        if self._bounded_secs > 0 and looks_complete(text):
+        if self._bounded_secs > 0 and looks_complete(text, self._learning):
             wait = bounded_wait_secs(text, self._bounded_secs, self._period_secs, self._thinking_sounds)
             path = "period" if wait > self._bounded_secs else "quick"
             if path == "period" and self.patience_on:
@@ -402,7 +407,9 @@ class RitaBoundedTurnStopStrategy(TurnAnalyzerUserTurnStopStrategy):
             # recogniser omits punctuation. Commit through the same cancellable
             # path so resumed speech still wins safely.
             await self._schedule(text, self._bounded_secs, "short_phrase")
-        elif self._unpunctuated_secs > 0 and looks_complete_unpunctuated(text):
+        elif self._unpunctuated_secs > 0 and looks_complete_unpunctuated(
+            text, self._learning
+        ):
             # No closing mark, but it reads as a finished sentence: wait a little less than the 1.5 s net.
             wait = adaptive_unpunctuated_secs(text, self._unpunctuated_secs)
             if self.patience_on:

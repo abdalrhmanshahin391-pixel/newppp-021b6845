@@ -4,13 +4,17 @@ import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middlew
 import { z } from "zod";
 import { currentProductCopy } from "@/lib/brand";
 import {
+  amountWords as amount,
+  modeName,
   oneTimePrice,
   priceMatches,
-  productColumn,
   productIdFor,
   recurringPrice,
   type PayEnv,
 } from "@/lib/dodo-payments";
+import type { ProductToSend, SyncResult } from "@/lib/dodo-products.server";
+
+export type { DodoProductIds, SyncResult } from "@/lib/dodo-products.server";
 
 /** A Dodo product id typed or pasted in the admin form (pdt_...); blank means none. */
 const dodoProductId = z
@@ -96,31 +100,11 @@ export const adminListPlans = createServerFn({ method: "GET" })
 
 type Env = PayEnv;
 
-/** Dodo's own name for a payment mode: "sandbox" is Dodo's test mode. */
-function modeName(env: Env): "test" | "live" {
-  return env === "live" ? "live" : "test";
-}
-
-/** "15.00 USD" from cents. */
-function amount(cents: number, currency: string): string {
-  return `${(Number(cents) / 100).toFixed(2)} ${String(currency).toUpperCase()}`;
-}
-
 /** The server's own payment mode (DODO_PAYMENTS_ENVIRONMENT); the browser never picks it. */
 async function serverDodoEnv(): Promise<Env> {
   const { dodoEnvironment } = await import("@/lib/dodo.server");
   return dodoEnvironment();
 }
-
-/** A product as Dodo returns it (only the parts used here). */
-type DodoProduct = {
-  product_id: string;
-  name?: string | null;
-  description?: string | null;
-  price?: Record<string, unknown> | null;
-};
-
-type WantedPrice = ReturnType<typeof recurringPrice> | ReturnType<typeof oneTimePrice>;
 
 /** How a Dodo price renews, in words: "every 3 months", "every year" or "one-time". */
 function dodoPeriodWords(price: Record<string, unknown> | null | undefined): string {
@@ -131,108 +115,18 @@ function dodoPeriodWords(price: Record<string, unknown> | null | undefined): str
   return count === 1 ? `every ${unit}` : `every ${count} ${unit}s`;
 }
 
-/** A product in `env`'s catalog, or null when Dodo does not know the id (404). */
-async function getDodoProduct(env: Env, id: string): Promise<DodoProduct | null> {
-  const { dodoJson, dodoStatus } = await import("@/lib/dodo.server");
-  try {
-    const product = await dodoJson<DodoProduct>(env, `/products/${encodeURIComponent(id)}`);
-    return product?.product_id ? product : null;
-  } catch (err) {
-    if (dodoStatus(err) === 404) return null;
-    throw err;
-  }
+/** Makes or updates one product in Dodo and saves its id to the row (dodo-products.server.ts). */
+async function sendProductToDodo(args: ProductToSend): Promise<SyncResult> {
+  const { sendProductToDodo: send } = await import("@/lib/dodo-products.server");
+  const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
+  return await send(supabaseAdmin, args);
 }
 
-/** New product ids by column, as saved to the row (dodo_product_test or dodo_product_live). */
-export type DodoProductIds = Partial<Record<"dodo_product_test" | "dodo_product_live", string>>;
-
-export type SyncResult = {
-  done: string[];
-  failed: { id: string; reason: string }[];
-  env: Env;
-  /** Product ids made by this sync and saved to the row. */
-  updatedPriceIds?: DodoProductIds;
-};
-
-/**
- * Makes one product in Dodo match what the website sells: reads the saved product of this mode,
- * leaves it alone when its name and price already match, updates it when they differ, and makes a
- * new product (saved to the row's column for this mode) when none is saved or Dodo does not know it.
- * Existing subscribers are never moved by this code.
- */
-async function sendProductToDodo(args: {
-  env: Env;
-  table: "plans" | "emith_packs" | "call_time_packs" | "book_products";
-  slug: string;
-  label: string;
-  savedId: string | null;
-  name: string;
-  description: string;
-  price: WantedPrice;
-  metadata: Record<string, string>;
-  priceWords: string;
-  /** What Dodo taxes it as (a book is not a course). */
-  taxCategory?: "edtech" | "e_book";
-}): Promise<SyncResult> {
-  const { env, table, slug, label, savedId, name, description, price, metadata, priceWords } = args;
-  const tax_category = args.taxCategory ?? "edtech";
-  const done: string[] = [];
-  const failed: { id: string; reason: string }[] = [];
-  const updatedPriceIds: DodoProductIds = {};
-  const mode = modeName(env);
-
-  try {
-    const { dodoJson } = await import("@/lib/dodo.server");
-    const existing = savedId ? await getDodoProduct(env, savedId) : null;
-
-    if (existing) {
-      if (priceMatches(existing, price) && (existing.name ?? "") === name) {
-        done.push(
-          `${label}: already in sync with Dodo (${mode}), ${priceWords} (${existing.product_id})`,
-        );
-        return { done, failed, env, updatedPriceIds };
-      }
-      await dodoJson(env, `/products/${encodeURIComponent(existing.product_id)}`, {
-        method: "PATCH",
-        body: JSON.stringify({ name, description, price, tax_category }),
-      });
-      done.push(`${label}: updated in Dodo (${mode}) to ${priceWords} (${existing.product_id})`);
-      return { done, failed, env, updatedPriceIds };
-    }
-
-    // No product saved for this mode, or Dodo does not know the saved id (for example a test-mode
-    // id while the site runs live): make a new product. The catalog is never searched by name, so
-    // an older product that happens to share the name is not reused.
-    const created = await dodoJson<DodoProduct>(env, "/products", {
-      method: "POST",
-      body: JSON.stringify({ name, description, price, tax_category, metadata }),
-    });
-    const productId = created?.product_id;
-    if (!productId) throw new Error(`Dodo did not return a product for "${name}"`);
-    const column = productColumn(env);
-    updatedPriceIds[column] = productId;
-    done.push(
-      savedId
-        ? `${label}: ${savedId} was not found in Dodo (${mode}), so created ${productId} at ${priceWords}`
-        : `${label}: created ${productId} in Dodo (${mode}) at ${priceWords}`,
-    );
-
-    const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
-    const { error } = await (supabaseAdmin as any)
-      .from(table)
-      .update({ [column]: productId, updated_at: new Date().toISOString() })
-      .eq("slug", slug);
-    if (error) {
-      failed.push({
-        id: label,
-        reason: `Created in Dodo (${productId}) but not saved here: ${error.message}`,
-      });
-    }
-  } catch (err) {
-    const { dodoDetail } = await import("@/lib/dodo.server");
-    failed.push({ id: label, reason: dodoDetail(err) || "Dodo update failed" });
-  }
-  return { done, failed, env, updatedPriceIds };
+/** The same for an Emith top-up, at its price with the service fee in it. */
+async function syncEmithPackToDodo(pack: Record<string, any>, env: Env): Promise<SyncResult> {
+  const { syncEmithPackToDodo: sync } = await import("@/lib/dodo-products.server");
+  const { supabaseAdmin } = await import("@/integrations/supabase/legacy-client.server");
+  return await sync(supabaseAdmin, pack, env);
 }
 
 /**
@@ -283,38 +177,6 @@ async function syncPlanToDodo(plan: AdminPlan, env: Env): Promise<SyncResult> {
     price: recurringPrice(plan),
     metadata: { planSlug: plan.slug },
     priceWords: `${amount(cents, plan.currency)} ${renews}`,
-  });
-}
-
-/**
- * An Emith top-up (emith_packs) as a one-time Dodo product: one pack (the webhook grants its
- * requests times the quantity bought). A pack that is switched off keeps its product and price
- * untouched, so an old payment still means what it did. Creates the product when missing, keeps its name and
- * amount in step, and stores the id in the pack's column for the server's payment mode.
- */
-async function syncEmithPackToDodo(pack: Record<string, any>, env: Env): Promise<SyncResult> {
-  const label = `${pack.name} (${pack.requests} requests)`;
-  if (pack.active === false) {
-    return {
-      done: [`${label}: switched off, so its Dodo product was left as it is`],
-      failed: [],
-      env,
-      updatedPriceIds: {},
-    };
-  }
-  const cents = Number(pack.price_cents ?? 0);
-  if (cents <= 0) return { done: [], failed: [], env, updatedPriceIds: {} };
-  return await sendProductToDodo({
-    env,
-    table: "emith_packs",
-    slug: String(pack.slug),
-    label,
-    savedId: productIdFor(pack, env),
-    name: label,
-    description: `${pack.requests} Emith requests, on top of a plan`,
-    price: oneTimePrice(pack),
-    metadata: { packSlug: String(pack.slug) },
-    priceWords: `${amount(cents, String(pack.currency ?? "USD"))}, one-time`,
   });
 }
 
@@ -465,6 +327,7 @@ export const adminInspectDodoProducts = createServerFn({ method: "POST" })
 
     const plan = row as AdminPlan;
     const env = await serverDodoEnv();
+    const { getDodoProduct } = await import("@/lib/dodo-products.server");
     const mode = modeName(env);
     const base = { slug: plan.slug, name: plan.name, activeEnv: env, mode };
 

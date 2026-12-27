@@ -99,6 +99,11 @@ const result = await build({
             "lqAddSubject",
             "lqAddSubtopic",
             "lqSaveStudyQuestions",
+            // The lesson's own exercises (LessonPracticeBar); never opened in the preview.
+            "startLessonRun",
+            "sendLessonEvent",
+            "answerLessonItem",
+            "saveStudyTime",
           ];
           return {
             contents: names

@@ -6,6 +6,7 @@ import re
 from dataclasses import dataclass, field
 from enum import StrEnum
 
+from rita_course_languages import spoken_course_language
 from rita_dialect import LANGUAGE_NAMES, asks_how_to_say, how_to_say_directive
 from rita_dialogue_acts import Act, Awaiting, classify, normalize, parse_last_question, tokens
 from rita_language_commands import detect_language_command
@@ -21,7 +22,8 @@ FEELINGS_SIGNAL = re.compile(
     r"كل هالأسئلة|كل هالاسئلة|وما عرفت|ما عندي حدا|ما حدا بيحكي|انحرجت|محرج|محرجة|بدهم إياني|بدهم اياني|"
     r"مش حابب|مش حابة)(?=$|[^\u0621-\u064A])"
     r"|\b(?:useless|worthless|stupid|hopeless|depressed|lonely|exhausted|sad|stressed|"
-    r"nobody listens|want to disappear|traurig|einsam|gestresst|nutzlos)\b"
+    r"nobody listens|want to disappear|traurig|einsam|gestresst|nutzlos|"
+    r"déprimée?|stressée?|épuisée?|deprimid[oa]|estresad[oa]|agotad[oa]|inútil)\b"
 )
 #: The learner asks for answers only, with no practice questions ("don't ask me to try, just give me
 #: what I ask for"); it holds for the rest of the call until they ask to be asked again.
@@ -51,12 +53,14 @@ PUSHBACK = re.compile(
 #: Hopeless words about oneself: the reply asks once, gently, about thoughts of harm.
 HOPELESS = re.compile(
     r"يوزلس|(?:إني|اني|حالي) ولا (?:اشي|شي)|ما في فايد|ما عاد في اشي|ما في اشي بستاهل|بلا قيمة|ما إلي قيمة|ما الي قيمة|"
-    r"\b(?:useless|worthless|hopeless|nutzlos|wertlos)\b"
+    r"\b(?:useless|worthless|hopeless|nutzlos|wertlos|je (?:suis|me sens) (?:nulle?|inutile)|"
+    r"(?:soy|me siento) (?:una? )?inútil)\b"
 )
 #: Talk of dying, disappearing or harm: the reply gives real help at once.
 HARM_TALK = re.compile(
     r"أختفي|اختفي|أموت|اموت|انتحر|أنتحر|أنهي حياتي|انهي حياتي|أذي حالي|اذي حالي|أأذي|اأذي|"
-    r"\b(?:kill myself|want to die|end my life|disappear forever)\b"
+    r"\b(?:kill myself|want to die|end my life|disappear forever|me suicider|me tuer|"
+    r"(?:je veux|envie de) mourir|en finir avec la vie|suicidarme|matarme|quiero morir(?:me)?|quitarme la vida)\b"
 )
 #: "No, I don't think of that": an answer to the harm question, not talk of harm.
 DENIES_HARM = re.compile(r"(?:^|\s)(?:لا|ما|مش)\s+(?:لا\s+)?(?:بفكر|في هيك|رح|بدي)|ما في هيك|\bno\b|\bnot\b|don'?t")
@@ -67,8 +71,9 @@ HARM_QUESTION = re.compile(r"ت[ؤأا]ذ[يى]|[إا]يذاء|تضر|تختف[�
 #: A question about a word or how to say something: the words in it are not the learner's feelings.
 WORD_QUESTION = re.compile(
     r"(?:شو يعني|شو معنى|يعني شو|معنى كلمة|كيف بقول|كيف أقول|كيف اقول|كيف بحكي|كيف بنقول|كيف بتقول|"
-    r"بالانجليزي|بالإنجليزي|بالالماني|بالألماني|how (?:do|can) (?:i|you) say|what does|"
-    r"what is .+ in|wie sagt man|was bedeutet)"
+    r"بالانجليزي|بالإنجليزي|بالالماني|بالألماني|بالفرنسي|بالاسباني|بالإسباني|"
+    r"how (?:do|can) (?:i|you) say|what does|what is .+ in|wie sagt man|was bedeutet|"
+    r"comment (?:on )?(?:dit|dire)|que veut dire|c[oó]mo se dice|qu[eé] significa)"
 )
 
 
@@ -122,12 +127,18 @@ _TASK_SURVIVES = frozenset(
 )
 _QUOTED = re.compile(r"[\"“«]([^\"”»“«]{3,80})[\"”»]")
 _ARABIC_LEARNING_REQUEST = re.compile(
-    r"(?:شو|ما|إيش|ايش)\s+معنى|(?:ترجم|ترجمة|يعني|معنى|كلمة|كلمات|بالألماني|بالالماني|بالإنجليزي|بالانجليزي)"
+    r"(?:شو|ما|إيش|ايش)\s+معنى|(?:ترجم|ترجمة|يعني|معنى|كلمة|كلمات|بالألماني|بالالماني|بالإنجليزي|بالانجليزي|"
+    r"بالفرنسي|بالإسباني|بالاسباني)"
 )
 
 
-def infer_turn_language(text: str) -> str:
-    """Return a conservative language guess without treating one loanword as a switch."""
+def infer_turn_language(text: str, learning: str | None = None) -> str:
+    """Return a conservative language guess without treating one loanword as a switch.
+
+    `learning` is the language being learned. A learner of French or Spanish speaks that or English
+    in Latin letters (never German, whose "du" and "ist" would mislead), so their lines are told
+    apart by rita_course_languages.py; every other call is read as before.
+    """
 
     text = _THINKING_SOUNDS.sub(" ", text)
     arabic = len(_ARABIC.findall(text))
@@ -137,6 +148,9 @@ def infer_turn_language(text: str) -> str:
     # short questions such as "شو معنى Guten Morgen بالألماني؟" drift languages.
     if arabic >= 4 and (arabic >= latin or _ARABIC_LEARNING_REQUEST.search(text)):
         return "ar"
+    course = None if arabic >= 4 else spoken_course_language(text, learning)
+    if course:
+        return course
     if latin >= 4 and _GERMAN_MARKERS.search(text):
         return "de"
     if latin >= 4:
@@ -202,6 +216,8 @@ class RitaSessionState:
     current_phrase: str = ""
     #: The phrases in quotes Uzywa already gave in this call (newest last), so a new question gets a new one.
     given_phrases: list[str] = field(default_factory=list)
+    #: The code of the language being learned ("de", "fr"…); None when the call has none.
+    learning: str | None = None
 
     def __post_init__(self) -> None:
         self.site_dialect = self.site_dialect or self.active_dialect
@@ -280,7 +296,7 @@ class RitaSessionState:
         self.recent_user_turns = (self.recent_user_turns + [clean])[-8:]
         self._observe_act(clean)
         self.asked_how_to_say = asks_how_to_say(clean)
-        self.current_turn_language = infer_turn_language(clean)
+        self.current_turn_language = infer_turn_language(clean, self.learning)
         if not self._apply_explicit_language(clean):
             self._update_stable_language(self.current_turn_language)
 
@@ -314,9 +330,9 @@ class RitaSessionState:
         elif self.arabic_only and self.active_language not in ("ar", None):
             self.arabic_only = False  # they asked for another language since
         self.harm_seen = self.harm_seen or self.harm_signal
-        pronunciation = bool(re.search(r"(?:كيف تنطق|نطق|pronounc|aussprach)", lowered))
+        pronunciation = bool(re.search(r"(?:كيف تنطق|نطق|pronounc|aussprach|prononc|pronunci)", lowered))
         correction_retry = bool(
-            re.search(r"(?:مرة ثانية|كمان مرة|لسا غلط|again|noch einmal|wiederholen)", lowered)
+            re.search(r"(?:مرة ثانية|كمان مرة|لسا غلط|again|noch einmal|wiederholen|encore une fois|otra vez)", lowered)
         )
         if self.understood:
             self.attempt_count = 0
@@ -335,7 +351,7 @@ class RitaSessionState:
         elif self.arabic_only_new:
             self.response_type = ResponseType.ANSWER_SHORT  # agree in one line, not an explanation
         elif re.search(
-            r"(?:اشرح|فصل|تفصيل|كل كلمه|كل كلمة|وضح|explain|in detail|word by word|break (?:it )?down)",
+            r"(?:اشرح|فصل|تفصيل|كل كلمه|كل كلمة|وضح|explain|expliqu|explic(?:a|ar)|explícame|in detail|word by word|break (?:it )?down)",
             lowered,
         ) or (
             # "ليش" / "why" is an everyday question; it asks for an explanation only about language.
@@ -347,7 +363,7 @@ class RitaSessionState:
             )
         ) or re.search(
             # A comparison or a list of words, phrases or examples belongs on the sheet too.
-            r"(?:الفرق بين|فرق بين|difference between|unterschied zwischen|"
+            r"(?:الفرق بين|فرق بين|difference between|unterschied zwischen|différence entre|diferencia entre|"
             r"(?:اعطيني|أعطيني|اعطني|أعطني|عطيني)\s+(?:\S+\s+){0,2}(?:كلمات|جمل|امثله|أمثلة|امثلة)|"
             r"give me (?:\w+ ){0,2}(?:words|phrases|examples|sentences)|gib mir (?:\w+ ){0,2}(?:wörter|beispiele|sätze))",
             lowered,

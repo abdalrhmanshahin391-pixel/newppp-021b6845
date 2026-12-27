@@ -2303,6 +2303,28 @@ export type Database = {
         }
         Relationships: []
       }
+      emith_admin_tests: {
+        Row: {
+          active: boolean
+          run: number
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          active?: boolean
+          run?: number
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          active?: boolean
+          run?: number
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       emith_board_charges: {
         Row: {
           amount: number
@@ -5733,6 +5755,33 @@ export type Database = {
         Relationships: [
           {
             foreignKeyName: "rita_path_item_resources_item_id_fkey"
+            columns: ["item_id"]
+            isOneToOne: false
+            referencedRelation: "rita_path_items"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      rita_path_item_progress: {
+        Row: {
+          completed_at: string
+          item_id: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          completed_at?: string
+          item_id: string
+          user_id: string
+        }
+        Update: {
+          completed_at?: string
+          item_id?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "rita_path_item_progress_item_id_fkey"
             columns: ["item_id"]
             isOneToOne: false
             referencedRelation: "rita_path_items"
@@ -9743,6 +9792,10 @@ export type Database = {
         Returns: Json
       }
       claim_toolkit: { Args: { _code?: string }; Returns: Json }
+      complete_path_words: {
+        Args: { p_item: string; p_words: string[] }
+        Returns: Json
+      }
       create_space: {
         Args: {
           _color: string
@@ -9771,6 +9824,7 @@ export type Database = {
         Args: { p_milli: number; p_period: string; p_user: string }
         Returns: number
       }
+      emith_admin_test_set: { Args: { p_on: boolean }; Returns: Json }
       emith_board_charge: {
         Args: { p_ref: string; p_session: string; p_tokens: number }
         Returns: Json
@@ -9800,6 +9854,7 @@ export type Database = {
         Returns: Json
       }
       emith_hold_size: { Args: { p_tool: string }; Returns: number }
+      emith_is_test_period: { Args: { p_period: string }; Returns: boolean }
       emith_meter_read: { Args: Record<PropertyKey, never>; Returns: Json }
       emith_meter_set: {
         Args: {
@@ -9844,6 +9899,12 @@ export type Database = {
           p_reasoning: number
           p_user: string
         }
+        Returns: Json
+      }
+      emith_test_cap: { Args: Record<PropertyKey, never>; Returns: number }
+      emith_test_period: { Args: { p_user: string }; Returns: string }
+      emith_test_report: {
+        Args: { p_period: string; p_user: string }
         Returns: Json
       }
       emith_usage_summary: { Args: { p_since: string }; Returns: Json }

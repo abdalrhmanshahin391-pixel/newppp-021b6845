@@ -30,7 +30,13 @@ export type ReplayRequestCase = {
   promptHash?: string;
 };
 
-const LANGUAGE_NAMES: Record<string, string> = { de: "German", en: "English", ar: "Arabic" };
+const LANGUAGE_NAMES: Record<string, string> = {
+  de: "German",
+  en: "English",
+  ar: "Arabic",
+  fr: "French",
+  es: "Spanish",
+};
 
 /** The session's own language setting when it started (what the worker was given as "language"). */
 function sessionLanguage(conversation: ReplayConversation) {

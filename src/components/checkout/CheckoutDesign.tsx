@@ -10,7 +10,9 @@
 // If the form cannot load, a button opens the same checkout as Dodo's own page instead.
 // The same page sells an Emith top-up (?pack=emith_pack_500): one pack of requests on top of a plan,
 // for subscribers only. Every pack on sale can be picked here; the plan stays as it is, and the
-// learner may buy again whenever they like. An old link (250 a step) opens on the nearest pack.
+// learner may buy again whenever they like. A pack's price has a service fee in it (EMITH_FEE_CENTS):
+// the whole price is shown everywhere, with the fee on a line of its own. An old link (250 a step)
+// opens on the nearest pack.
 // It also sells extra call time (?time=call_hour&qty=3): hours of calls on top of a plan with calls
 // (not Books Reader or Uzywa Lite), an hour for $3 a step, chosen here with − / +.
 // And one of Uzywa's own books (?book=woerter_alltag), bought once: no plan needed, no quantity.
@@ -551,9 +553,16 @@ export function CheckoutDesign({
 
   // Subtotal, promotion code, tax and total: the same for a plan and a top-up. Tax depends on the
   // buyer's country, so Dodo's payment page works it out (and takes off a promotion code there).
-  const orderLines = (listTotal: string) => {
+  // An Emith top-up's service fee (`fee`) is part of the subtotal and has its own line above it.
+  const orderLines = (listTotal: string, fee?: string) => {
     return (
       <div className="co-lines">
+        {fee && (
+          <div className="co-line">
+            <span>Service fee</span>
+            <span>{fee}</span>
+          </div>
+        )}
         <div className="co-line">
           <span>Subtotal</span>
           <span>{listTotal}</span>
@@ -701,6 +710,11 @@ export function CheckoutDesign({
                     ))}
                   </div>
                 )}
+                {topUp.fee_cents ? (
+                  <p className="co-muted co-fee">
+                    The price includes a {money(topUp.fee_cents, topUp.currency)} service fee.
+                  </p>
+                ) : null}
 
                 <div className="co-more">
                   <div className="co-item">
@@ -713,7 +727,7 @@ export function CheckoutDesign({
                         <p className="co-muted">Used after your monthly requests</p>
                       </div>
                       <span className="co-item-price">
-                        {money(topUp.price_cents, topUp.currency)}
+                        {money(topUp.price_cents - (topUp.fee_cents ?? 0), topUp.currency)}
                       </span>
                     </div>
                     <div className="co-figs">
@@ -730,7 +744,10 @@ export function CheckoutDesign({
                       They don't expire while you're subscribed. Buy again whenever you like.
                     </p>
                   </div>
-                  {orderLines(money(topUp.price_cents, topUp.currency))}
+                  {orderLines(
+                    money(topUp.price_cents, topUp.currency),
+                    topUp.fee_cents ? money(topUp.fee_cents, topUp.currency) : undefined,
+                  )}
                 </div>
               </>
             )

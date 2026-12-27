@@ -19,12 +19,14 @@ from __future__ import annotations
 from typing import Any
 
 from brand_identity import IDENTITY_PROMPT
+from rita_course_languages import course_language
 from rita_free_talk_prompt import (
     ANSWER_LENGTH,
     LISTENING,
     LISTENING_EN,
     STUDY_OR_CHAT,
     answer_care,
+    course_lines,
     paused_example,
     voice_call_intro,
 )
@@ -179,6 +181,8 @@ def study_talk_prompt(
     language = str((target or {}).get("name") or "English")
     if learner == "en" and explain not in ("en", "de"):
         explain = "en"
+    # French or Spanish: how to speak to the learner, and what is only the recogniser's spelling.
+    course = "".join(course_lines(course_language((target or {}).get("code"))))
     return f"""{IDENTITY_PROMPT}
 
 {voice_call_intro(language, learner)}
@@ -188,7 +192,7 @@ How to answer:
 - Plain sentences only: no tables, lists, headings, bold, emojis or links (the sheet below is the
   one exception).
 - Keep the explanation language below across turns, including short names or fillers.
-{answer_care(language, learner)}
+{answer_care(language, learner)}{course}
 
 {STUDY_OR_CHAT}
 

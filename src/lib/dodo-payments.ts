@@ -81,6 +81,16 @@ export function productIdFor(row: ProductIds | null | undefined, env: PayEnv): s
   return clean ? clean : null;
 }
 
+/** Dodo's own name for a payment mode: "sandbox" is Dodo's test mode. */
+export function modeName(env: PayEnv): "test" | "live" {
+  return env === "live" ? "live" : "test";
+}
+
+/** "15.00 USD" from cents. */
+export function amountWords(cents: number, currency: string): string {
+  return `${(Number(cents) / 100).toFixed(2)} ${String(currency).toUpperCase()}`;
+}
+
 /** The column that holds the product id for this payment mode. */
 export function productColumn(env: PayEnv): "dodo_product_test" | "dodo_product_live" {
   return env === "live" ? "dodo_product_live" : "dodo_product_test";

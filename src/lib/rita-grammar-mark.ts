@@ -47,19 +47,29 @@ const GERMAN_WORDS = new Set(
   ),
 );
 
+// French and Spanish little words that English does not have. English shares "a", "on" and "he" with
+// them ("on a mangé", "he ido a casa"), so one of these outweighs two shared words.
+const FRENCH_SPANISH_WORDS = new Set(
+  "je j tu il elle nous vous ils le la les un une des du est suis es et mais que qui pas avec pour dans mon ma très oui non el los las una uno y pero yo tú está estoy soy muy con por para mi hoy sí ido".split(
+    " ",
+  ),
+);
+
 /**
- * A line said in English rather than German, for a learner who learns German through English:
- * more English little words than German ones. Rough on purpose; a short or unclear line is not.
+ * A line said in English rather than the German, French or Spanish being learned, for a learner who
+ * learns through English: more English little words than the others' ones. Rough on purpose; a
+ * short or unclear line is not.
  */
 export function looksEnglish(text: string): boolean {
-  const words = text.toLowerCase().match(/[a-zäöüß']+/g) ?? [];
+  const words = text.toLowerCase().match(/[a-zà-öø-ÿœ']+/g) ?? [];
   let english = 0;
-  let german = 0;
+  let other = 0;
   for (const word of words) {
     if (ENGLISH_WORDS.has(word)) english += 1;
-    if (GERMAN_WORDS.has(word)) german += 1;
+    if (GERMAN_WORDS.has(word)) other += 1;
+    if (FRENCH_SPANISH_WORDS.has(word) || /^(?:j|l|d|c|n|m|t|qu)'./.test(word)) other += 2;
   }
-  return english >= 2 && english > german;
+  return english >= 2 && english > other;
 }
 
 /**

@@ -564,6 +564,10 @@ Page `#fff`; dark device screen `linear-gradient(162deg, #26252e, #121117)`.
   Noto Sans Arabic so the page and the PDF stay identical. Any new font file must pass the browser
   font sanitizer (OTS; Firefox drops a layout table it rejects, which loses the mark placement): the
   Graphik files were rebuilt with fontTools so their coverage tables are sorted.
+- Armenian (U+0530–058F and its ligatures): Noto Sans Armenian (OFL), one variable file in
+  `src/assets/fonts`, declared twice inside "Uzyra Arabic" (400 and 700, the same two weights as
+  Graphik, or the browser stops joining the faces). A visitor downloads it only when Armenian is on
+  the page. The guide sheet embeds the same file.
 - h1 48/52 on phones, 64/68 from 1024px. h2 line-height 1.08.
 - Body 16px minimum for anything the learner reads or types (no smaller inputs: iOS zooms).
   Helper text 12–14px only for secondary notes.
@@ -753,16 +757,21 @@ It is look only: nothing is charged or sent; the buttons and codes say payments 
 card on its own page) and Dodo brings the learner back to /checkout/success.
 
 The same page sells an **Emith top-up** (`/checkout?pack=emith_pack_500`, Dec 2026): «Top up
-Emith», the price with the requests beside it («$3.00 / 500 requests»), then the four packs side by
+Emith», the price with the requests beside it («$3.50 / 500 requests»), then the four packs side by
 side (requests over price, 56px tall, the picked one white), always in view, also on a phone where
-the rest folds under «Details». Under them the line «500 Emith requests · A top-up, your plan stays
+the rest folds under «Details», and «The price includes a $0.50 service fee.» under them (muted, 13px,
+always in view). Every price of a pack is the whole one: the table's price and the service fee
+(`EMITH_FEE_CENTS`, 50 cents once a purchase, Dec 26 2026, only on Emith packs); in the order the pack's
+own price is beside its name and «Service fee $0.50» has its own line above the subtotal. Then the line «500 Emith requests · A top-up, your plan stays
 the same · Used after your monthly requests», two figures and «They don't expire while you're
 subscribed. Buy again whenever you like.». One purchase is one pack, 2,000 requests at most (the
 server and a check on `emith_packs` refuse more); there is no limit on buying again. An old link
 (`pack=emith_250&qty=4`) opens on the nearest pack. Top-ups are for subscribers: on a free plan the
 form is not shown, only «Top-ups are for subscribers» and the way to the plans. Each pack has its own
 one-time Dodo product (`emith_packs.dodo_product_test` / `dodo_product_live`); the webhook adds its
-requests once per payment (`emith_pack_grant`) and leaves the plan as it is.
+requests once per payment (`emith_pack_grant`) and leaves the plan as it is. The product is made, or
+brought to the price shown, by the checkout itself when a learner who may buy asks for the pack
+(`dodo-products.server.ts`), so a pack never waits for «Send plans to Dodo».
 
 ## Learn (`/learn`) and Games (`/games`): the home page's frame
 
@@ -890,7 +899,8 @@ the card is titled «Admin» for admins.
 
 **Emith top-up** (`EmithTopUpCard`, `emith-top-up-card.css`, Dec 2026): Emith requests on top of a
 plan, for subscribers, in **four packs** at the owner's prices of Dec 24 2026: 250 for $2, 500 for
-$3, 1,000 for $5, 2,000 for $8 (`emith_packs`; 20261224110000). One purchase is one pack, so 2,000 at
+$3, 1,000 for $5, 2,000 for $8 (`emith_packs`; 20261224110000), plus a $0.50 service fee a purchase
+(`EMITH_FEE_CENTS`) that is in every price shown: $2.50, $3.50, $5.50, $8.50. One purchase is one pack, so 2,000 at
 most, and the learner may buy again as often as they like. Before that it was $3 for every 250, in
 steps; that pack is kept switched off for payments already made. It sits under the row
 (under Books Reader), 44px down: a grey card in the plans' colour (24px corners, 28px padding) in
@@ -901,9 +911,9 @@ another whenever you like.») and three facts with blue checks in white dots («
 monthly requests», «Kept while you're subscribed», «Buy again any time»). End: a white panel
 (20px corners, soft shadow, max 440px): «Pick a pack» and «Bigger packs cost less per request», then
 one row a pack (48px, 14px corners, a radio dot; the picked one ringed in blue): the requests, a small
-blue «Save $3», the price. The saving is worked out from the table against buying the smallest pack
+blue «Save $4.50», the price. In a panel under 320px «requests» goes under the number. The saving is worked out from the table against buying the smallest pack
 again and again, and shows only when there is one. Then a hairline, and the price (32px) with
-«$3 less than buying 250 at a time» (or «Paid once, never renews») beside the ink pill
+«$5 + $0.50 service fee. Paid once, never renews» beside the ink pill
 «Top up» whose arrow nudges on hover. Emith cheers on hover and for a moment whenever the pick
 changes. Signed out, the pill goes to sign-up and then the checkout with the pack; on a free
 plan it reads «Choose a plan first» with a line under the facts and goes back up to the plans.
@@ -1096,6 +1106,10 @@ One main action per panel, hierarchy by weight instead of by frame:
   are a 2x2 choice; the two switches say what they do in one line.
 - **Card player:** progress bar and "1 / 6" at the top, the side label ("Question" / "Answer") is a readable chip, the hint
   text follows the device ("Tap the card to flip, swipe to move" on touch; Space and arrows with a mouse), 56px controls.
+  Each card has its own «Listen» button on its top right corner (Dec 2026, the owner's request; the practice window's
+  `CardListen` in the player's ink frame): it says the side in the language being learned (`card-speech.ts`), on the
+  question and on the answer, only when pressed, and never flips the card. No button when neither side has such words.
+  The bar's sound switch is a bell, so it is not taken for it: it only turns the tap sounds on or off.
 - Every control is at least 44px, every text at least 12px and 4.5:1 (muted text is `#4b4a5c`, not the old light greys).
 
 ## Lecture Lab (`/study/lectures`, `/new`, `/run`)
@@ -1867,6 +1881,22 @@ cards, cube reactions, result) with the film page's stage pills and match board.
 - Motion is transform and opacity only, once per step (no per-frame work); reduced motion turns
   off the card rise, pops, waves and shakes, and the count-up.
 
+### The sound line (Armenian only)
+
+Arabic readers do not know the Armenian letters yet, so an Armenian lesson can write how each text
+sounds in Latin letters under it (`barev`, `inch’pes? es.`: the question mark stays on the word that carries it), made by `src/lib/armenian.ts`, never typed
+by hand and never stored. `ArmenianSound.tsx` holds the line and its switch, for the words page, the
+quiz page, the lesson conversation and its exercise window, and the study page's sheet.
+
+- **Line:** under the Armenian text, muted ink, 13–19px by the size of the text above it, always
+  left to right, never bold, no brackets. A text that is only single letters gets none.
+- **Switch:** one 36px pill in the page's top bar («اللفظ» / "Sound", `aria-pressed`; ink fill when
+  on). On by default in A1 and off above it; the learner's own choice is kept on the device
+  (`rita_armenian_sound`) for every level.
+- **Never where it gives the answer away:** the letters question, a listening question before it is
+  marked, and a gap (the line reads the gap as a gap) show no sound of the answer.
+- Armenian text is never set in capitals by CSS and never slanted.
+
 ## Lesson exercise window
 
 Lessons with exercises (content version 2, `src/lib/rita-lesson-*`) run on the lesson engine. The
@@ -2327,6 +2357,21 @@ exercises or resources stop, which pops in. Every change is saved at once (`rita
 and undone if saving fails. Lessons keep their integer slots; stops sit between them with fractional
 orders (`rita_path_items`). Motion is transform/opacity and stops under reduced motion.
 
+**Two chains and the tick (Dec 2026).** The green lessons and the yellow words stops each open in
+their own order; neither waits for the other (`src/lib/rita-path-chains.ts`). The next words stop
+wears an amber «كلماتك الجاية» tag, the next lesson keeps «إنت هون»; a tap on a locked stop names the
+one to finish first. A finished stop of either colour has a 38px green disc with a white tick on its
+ring (it pops in once, still under reduced motion) and «مخلّص» under its title. Units, pages and the
+level's count follow both colours, and a page opens with whichever colour is ahead. A words stop is
+finished when every word and sentence came right, mistakes redone («أعد غلطاتي بس»); the result shows
+what is left on amber and the tick on green (`.pwp-finish`), and the database checks the list of words
+before it keeps the stop (`complete_path_words`). A study lesson is finished by three
+minutes inside it (`src/lib/study/study-time.ts`): a 60px strip over the guide (`LessonPracticeBar`)
+counts them down in a 48px green ring («2:41»), only while the page is on screen, and keeps them in the
+learner's progress row so a break or a reload loses nothing; at zero the ring turns into the tick with
+«للمسار» beside it. The lesson's own written exercises open from the same strip and are optional. If
+the finished stops can't be read, no words stop is locked.
+
 **Levels (Nov 2026).** A lesson's level is its book's level (`rita_curricula.level`, A1–C2, set by
 the admin under «أدوات متقدمة» → «مستوى الكتاب»). The road is cut into one section per level
 (`src/lib/rita-path-levels.ts`): a white banner with a 1.5px ink border opens each section (a dark
@@ -2519,6 +2564,14 @@ Under it: round 48px buttons, back with a hairline and forward in black, around 
 current one an 18px pill). «احفظ البطاقات» is a soft grey pill. Tap or Enter/Space flips
 (`aria-pressed`), a horizontal swipe over 48px changes card, the arrow keys move in reading order
 (RTL). With reduced motion the faces swap with no turn.
+
+**Hearing a card (Dec 2026, the owner's request).** Each card has its own «اسمع» / «Listen» pill on
+its top corner, over both faces (44px; soft grey, black while it speaks; reversed on the black
+face). It says the front, in the book's or lesson's language, only when pressed: nothing plays by
+itself. It never flips the card; pressing again starts over, and the next card or closing stops it.
+German and English use the site's free voice where the words are recorded; everything else is the
+device's own voice (`card-voice.ts`), never a paid one. A device with no voice for the language says
+so under the card instead of reading it in another language's voice.
 
 ## Saving practice (lessons and books)
 

@@ -505,6 +505,41 @@
       "when": 1798020014000,
       "tag": "0071_spanish_c1",
       "breakpoints": true
+    },
+    {
+      "idx": 72,
+      "version": "7",
+      "when": 1798020015000,
+      "tag": "0072_armenian_a1",
+      "breakpoints": true
+    },
+    {
+      "idx": 73,
+      "version": "7",
+      "when": 1798020016000,
+      "tag": "0073_armenian_a2",
+      "breakpoints": true
+    },
+    {
+      "idx": 74,
+      "version": "7",
+      "when": 1798020017000,
+      "tag": "0074_armenian_b1",
+      "breakpoints": true
+    },
+    {
+      "idx": 75,
+      "version": "7",
+      "when": 1798020018000,
+      "tag": "0075_armenian_b2",
+      "breakpoints": true
+    },
+    {
+      "idx": 76,
+      "version": "7",
+      "when": 1798020019000,
+      "tag": "0076_armenian_c1",
+      "breakpoints": true
     }
   ]
 }

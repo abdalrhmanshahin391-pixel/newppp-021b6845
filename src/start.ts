@@ -5,7 +5,9 @@ import { renderErrorPage } from "./lib/error-page";
 // on first use, so supabase-js stays out of every page's first script (same token, same headers).
 import { attachSupabaseAuthLazily } from "@/integrations/supabase/lazy-auth-attacher";
 
-const errorMiddleware = createMiddleware().server(async ({ next }) => {
+const errorMiddleware = createMiddleware().server(async ({ next, request }) => {
+  // Managed email routes authenticate their callers and return their own responses.
+  if (new URL(request.url).pathname.startsWith("/lovable/")) return next();
   try {
     return await next();
   } catch (error) {

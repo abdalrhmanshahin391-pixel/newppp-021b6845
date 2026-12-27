@@ -13,7 +13,7 @@ import { useVoiceTime } from "@/hooks/useVoiceTime";
 import { useGroqRequests } from "@/hooks/useGroqRequests";
 import { useEmithTopUp } from "@/hooks/useUsageOffers";
 import { boughtLeft, groqRequestLevel } from "@/lib/groq-requests";
-import { packPrice } from "@/lib/emith-packs";
+import { packFeeParts, packPrice } from "@/lib/emith-packs";
 import { voiceTimeLabel } from "@/lib/free-talk-time";
 import { hoursWords } from "@/lib/call-time-packs";
 
@@ -360,6 +360,7 @@ function EmithTopUpRow({ lang }: { lang: SettingsLang }) {
   const format = (n: number) => n.toLocaleString(lang === "ar" ? "ar-JO" : "en-US");
   const list = (en: boolean) =>
     packs.map((p) => `${format(p.requests)} ${en ? "for " : "بـ"}${packPrice(p)}`);
+  const fee = packFeeParts(pack)?.fee;
   const level = groqRequestLevel(r);
   const bought = boughtLeft(r);
   return (
@@ -367,8 +368,8 @@ function EmithTopUpRow({ lang }: { lang: SettingsLang }) {
       label={t(lang, "Emith top-up", "شحن طلبات Emith")}
       hint={t(
         lang,
-        `Emith requests: ${list(true).join(", ")}. Pick one, and buy again as often as you like. Used after your monthly ones; they don't expire while you're subscribed.`,
-        `طلبات Emith: ${list(false).join("، ")}. اختار وحدة، وارجع اشحن كل ما بدك. بتنصرف بعد طلبات الشهر وما بتنتهي طول ما اشتراكك شغال.`,
+        `Emith requests: ${list(true).join(", ")}${fee ? ` (${fee} service fee included)` : ""}. Pick one, and buy again as often as you like. Used after your monthly ones; they don't expire while you're subscribed.`,
+        `طلبات Emith: ${list(false).join("، ")}${fee ? ` (شامل ${fee} رسوم خدمة)` : ""}. اختار وحدة، وارجع اشحن كل ما بدك. بتنصرف بعد طلبات الشهر وما بتنتهي طول ما اشتراكك شغال.`,
       )}
     >
       <p>

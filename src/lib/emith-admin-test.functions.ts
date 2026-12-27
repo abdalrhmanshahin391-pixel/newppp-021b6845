@@ -18,7 +18,17 @@ export const setEmithAdminTest = createServerFn({ method: "POST" })
     const { data: status, error } = await (context.supabase as any).rpc("emith_admin_test_set", {
       p_on: data.on,
     });
-    if (!error && status) return { ok: true, status: status as GroqRequestStatus };
+    if (!error && status) {
+      const { finishedTestStatus } = await import("./groq-requests.server");
+      return {
+        ok: true,
+        status: await finishedTestStatus(
+          context.supabase,
+          context.userId,
+          status as GroqRequestStatus,
+        ),
+      };
+    }
     const text = String(error?.message ?? "");
     if (/emith_admin_only/.test(text)) return { ok: false, reason: "admin_only" };
     // The database file is not applied yet.

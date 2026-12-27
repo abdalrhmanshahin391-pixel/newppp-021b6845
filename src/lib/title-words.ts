@@ -2,7 +2,7 @@
 import { hasArabic } from "./rita-grammar-mark.ts";
 
 /**
- * The boxes of a name. In an Arabic name the boxes run from right to left, so French words that
+ * The boxes of a name. In an Arabic name the boxes run from right to left, so French or Armenian words that
  * stand side by side («en … -ant») share one box and keep their own order.
  */
 export function titleWords(title: string): string[] {
@@ -12,7 +12,7 @@ export function titleWords(title: string): string[] {
   let run = -1;
   for (const word of words) {
     const arabic = hasArabic(word);
-    const latin = !arabic && /\p{Script=Latin}/u.test(word);
+    const latin = !arabic && /[\p{Script=Latin}\p{Script=Armenian}]/u.test(word);
     if (latin && run >= 0) {
       boxes.push([...boxes.splice(run), word].join(" "));
       continue;

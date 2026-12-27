@@ -15,6 +15,7 @@ from pipecat.frames.frames import (
 from pipecat.processors.frame_processor import FrameDirection
 from pipecat.services.groq.llm import GroqLLMService
 
+from rita_course_languages import CourseMarks
 from rita_latency import RitaLatencyRecorder
 from rita_wait_mark import WaitMark
 
@@ -70,6 +71,8 @@ class RitaGroqLLMService(GroqLLMService):
     `on_wait` (free conversation): an answer that is only [[WAIT]] is swallowed here, before any of
     it is pushed, so it is never spoken, shown or kept; `on_wait` is then called once the answer
     ends (rita_wait_mark.py).
+
+    `course_marks` (French and Spanish calls): a sentence of that language keeps its own ? and ,.
     """
 
     def __init__(
@@ -78,6 +81,7 @@ class RitaGroqLLMService(GroqLLMService):
         latency_recorder: RitaLatencyRecorder,
         turn_options: Callable[[], dict[str, Any] | None] | None = None,
         on_wait: Callable[[], Awaitable[None]] | None = None,
+        course_marks: bool = False,
         **kwargs,
     ):
         super().__init__(*args, **kwargs)
@@ -86,8 +90,11 @@ class RitaGroqLLMService(GroqLLMService):
         self._retrying = False
         self._on_wait = on_wait
         self._wait_mark = WaitMark() if on_wait is not None else None
+        self._course_marks = CourseMarks() if course_marks else None
 
     async def _push_llm_text(self, text: str):
+        if self._course_marks is not None:
+            text = self._course_marks.feed(text)
         if self._wait_mark is None:
             await super()._push_llm_text(text)
             return
@@ -102,6 +109,8 @@ class RitaGroqLLMService(GroqLLMService):
 
     async def push_frame(self, frame: Frame, direction: FrameDirection = FrameDirection.DOWNSTREAM):
         waited = False
+        if self._course_marks is not None and isinstance(frame, LLMFullResponseStartFrame):
+            self._course_marks.reset()
         if self._wait_mark is not None and direction == FrameDirection.DOWNSTREAM:
             if isinstance(frame, LLMFullResponseStartFrame):
                 self._wait_mark.reset()

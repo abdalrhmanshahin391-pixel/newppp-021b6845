@@ -1,9 +1,9 @@
 import * as React from 'react'
 
-import { Button, Link, Text } from '@react-email/components'
+import { Text } from '@react-email/components'
 
-import { button, link, text } from './brand'
-import { BrandedEmail, FallbackLink } from './layout'
+import { text } from './brand'
+import { AccountEmail } from './layout'
 
 interface InviteEmailProps {
   siteName: string
@@ -11,24 +11,18 @@ interface InviteEmailProps {
   confirmationUrl: string
 }
 
-export const InviteEmail = ({ siteName, siteUrl, confirmationUrl }: InviteEmailProps) => (
-  <BrandedEmail
+export const InviteEmail = ({ siteName, confirmationUrl }: InviteEmailProps) => (
+  <AccountEmail
     preview={`You've been invited to join ${siteName}`}
-    heading="You're invited"
-    footerNote="If you weren't expecting this invitation, you can ignore this email."
+    heading={`You've been invited to ${siteName}`}
+    action={{ label: 'Accept invitation', url: confirmationUrl }}
+    note="If you weren't expecting this invitation, you can safely ignore this email."
   >
-    <Text style={text}>
-      You&apos;ve been invited to join{' '}
-      <Link href={siteUrl} style={link}>
-        {siteName}
-      </Link>
-      . Accept the invitation to set up your account.
+    <Text style={text} className="u-text">
+      You&apos;ve been invited to create an account on {siteName}. Accept the invitation to
+      set up your account and start learning.
     </Text>
-    <Button style={button} href={confirmationUrl}>
-      Accept invitation
-    </Button>
-    <FallbackLink url={confirmationUrl} />
-  </BrandedEmail>
+  </AccountEmail>
 )
 
 export default InviteEmail

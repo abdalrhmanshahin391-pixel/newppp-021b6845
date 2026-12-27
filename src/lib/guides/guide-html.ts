@@ -3,6 +3,7 @@
 // server and in node tests. Every piece of text is escaped here; a guide cannot carry HTML.
 // The look follows docs in DESIGN.md ("Guides"): ink titles, the site blue for headings and the
 // taught term, soft tinted cards, and the Uzywa mark with the name at the top right.
+import { armenianText, soundLine } from "../armenian.ts";
 import { BRAND_NAME, UZYRA_MARK_PATHS, UZYRA_MARK_VIEWBOX } from "../brand.ts";
 import { sectionId } from "./guide-blocks.ts";
 import {
@@ -66,12 +67,12 @@ export function escapeHtml(value: string): string {
 /** "-ing" and "+s" must never break across two lines. */
 function keepTogether(escaped: string): string {
   return escaped
-    .replace(/(^|[\s(])([-+][A-Za-z]{1,6})(?=$|[\s.,;:!?)])/g, '$1<span class="nb">$2</span>')
+    .replace(/(^|[\s(])([-+][A-Za-zԱ-և]{1,6})(?=$|[\s.,;:!?)։՝])/g, '$1<span class="nb">$2</span>')
     .replace(/([+→]) (?=<span class="nb">)/g, "$1&nbsp;");
 }
 
 const LATIN_RUN =
-  /[-+]?[A-Za-z0-9][A-Za-z0-9'’+/-]*(?:\s+(?:[/+-]\s+)?[A-Za-z0-9][A-Za-z0-9'’+/-]*)*/g;
+  /[-+]?[A-Za-z0-9Ա-և][A-Za-z0-9Ա-և'’+/-]*(?:\s+(?:[/+-]\s+)?[A-Za-z0-9Ա-և][A-Za-z0-9Ա-և'’+/-]*)*/g;
 
 /** Latin words inside an Arabic note keep their own direction, so "he / she / it" stays in order. */
 function isolateLatin(text: string): string {
@@ -101,6 +102,16 @@ function runsHtml(runs: Run[], arabic = false): string {
 }
 
 const inline = (input: string) => runsHtml(parseMarkup(input));
+
+/**
+ * How an Armenian text is said, kept beside it as an attribute: SOUND_CSS writes it under the text
+ * when the reader asks for it (`data-sounds` on the page), so it is never part of what is selected.
+ * An example may go on in another language after a dash; only its Armenian is said.
+ */
+function sound(value: string): string {
+  const said = soundLine(plainText(value).split(" — ")[0]);
+  return said ? ` data-sound="${escapeHtml(said)}"` : "";
+}
 
 function tone(value: Tone): string {
   return `tone-${value}`;
@@ -139,7 +150,7 @@ function tableHtml(section: Extract<Section, { kind: "table" }>, s: string, name
           .map((value, index) =>
             section.row_headers && index === 0
               ? `<td class="rowlab"${name(null, `${s}.r${r + 1}.c${index + 1}`, value)}>${inline(value)}</td>`
-              : `<td${name(null, `${s}.r${r + 1}.c${index + 1}`, value)}>${inline(value)}</td>`,
+              : `<td${name(null, `${s}.r${r + 1}.c${index + 1}`, value)}${index === 0 ? sound(value) : ""}>${inline(value)}</td>`,
           )
           .join("")}</tr>`,
     )
@@ -178,7 +189,7 @@ function usageHtml(section: Extract<Section, { kind: "usage" }>, s: string, name
         : labelSeg
           ? `<span${labelSeg}>${inline(item.label)}</span>: `
           : `${inline(item.label)}: `;
-      return `<p${name(id, null)}>${label}<span class="ex"${name(null, `${id}.x`, item.example)}>${inline(item.example)}</span></p>`;
+      return `<p${name(id, null)}>${label}<span class="ex"${name(null, `${id}.x`, item.example)}${sound(item.example)}>${inline(item.example)}</span></p>`;
     })
     .join("");
   return `<section class="card usage block"${sectionAttr(s, name)}><h3${name(`${s}.h`, `${s}.h`, section.heading)}>${inline(section.heading)}</h3>${items}</section>`;
@@ -191,7 +202,7 @@ function rulesHtml(section: Extract<Section, { kind: "rules" }>, s: string, name
       return `<li${name(id, null)}><div class="rule"${name(null, `${id}.r`, item.rule)}>${inline(item.rule)}</div>${item.examples
         .map(
           (example, m) =>
-            `<div class="ex"${name(null, `${id}.e${m + 1}`, example)}>${inline(example)}</div>`,
+            `<div class="ex"${name(null, `${id}.e${m + 1}`, example)}${sound(example)}>${inline(example)}</div>`,
         )
         .join("")}</li>`;
     })
@@ -293,6 +304,34 @@ ul.rules .ex{font-size:10pt;color:var(--body);margin-top:2pt}
 .slide-no{display:inline-block;min-width:26pt;margin-right:5pt;color:var(--blue);font-size:10pt;letter-spacing:.04em}`;
 }
 
+/**
+ * Armenian guides: its letters in the site's Armenian font, in every family the sheet uses; no
+ * capitals made from small letters (that would write և the old way, ԵՒ) and no slanting; and the
+ * sound lines (see `sound`).
+ */
+const armenianCss = (base: string) =>
+  `${(
+    [
+      ["Figtree", 400],
+      ["Figtree", 600],
+      ["Figtree", 700],
+      ["Inter Tight", 600],
+      ["Inter Tight", 700],
+      ["Noto Sans Arabic", 400],
+      ["Noto Sans Arabic", 700],
+    ] as const
+  )
+    // The weights are the ones the family has already: only then are the two files used together.
+    .map(
+      ([family, weight]) =>
+        `@font-face{font-family:"${family}";font-weight:${weight};font-style:normal;src:url("${base}noto-sans-armenian-armenian-wght-normal.woff2") format("woff2");unicode-range:U+0530-058F,U+FB13-FB17}`,
+    )
+    .join("")}
+.head h1,.pill{text-transform:none}
+.ex{font-style:normal}
+html[data-sounds] [data-sound]::after{content:attr(data-sound);display:block;margin-top:1px;font-style:normal;font-weight:400;font-size:.92em;color:var(--muted)}
+`;
+
 export function renderGuideHtml(content: GuideContent, options: GuideHtmlOptions = {}): string {
   const base = options.fontBase ?? "fonts/";
   const name = namer(Boolean(options.anchors));
@@ -310,6 +349,7 @@ export function renderGuideHtml(content: GuideContent, options: GuideHtmlOptions
     : "";
   const styles =
     css(base, escapeCssString(footer)) +
+    (armenianText(JSON.stringify(content)) ? armenianCss(base) : "") +
     (options.screen ? SCREEN_CSS : "") +
     (options.screen && options.reveal ? REVEAL_CSS : "");
   // Slides, like the pages of a book: printed, each starts a new page; on screen the study page

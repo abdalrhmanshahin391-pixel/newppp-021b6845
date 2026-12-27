@@ -60,7 +60,9 @@ Learner: مش فاهم الفرق
 Uzywa: عادي، هاي بتلخبط الكل. خلّينا نشوف مثال واحد بس.
 """
 
-LANGUAGE_NAMES = {"ar": "Arabic", "en": "English", "de": "German"}
+LANGUAGE_NAMES = {
+    "ar": "Arabic", "en": "English", "de": "German", "fr": "French", "es": "Spanish",
+}
 
 
 def how_to_say_directive(reply_language: str | None) -> str:
@@ -83,10 +85,13 @@ _HOW_TO_SAY = re.compile(
     # talking verb only counts when a language is named after it ("شو أحكي بالإنجليزي").
     rf"(?:(?:كيف|شلون)\s+(?:(?:بدي|بقدر|ممكن|نقدر|بنقدر)\s+)?{_TALK_VERB})"
     r"|(?:شو\s+(?:(?:بدي|بقدر|ممكن|نقدر|بنقدر)\s+)?(?:ا?قول|بقول|بنقول|نقول|انطق|اكتب))"
-    r"|(?:شو\s+(?:(?:بدي|بقدر|ممكن|نقدر|بنقدر)\s+)?(?:ا?حكي|بحكي|بنحكي|نحكي)\b(?=.*\bب(?:ال)?(?:ال)?(?:انجليز|انكليز|ماني|عرب)))"
+    r"|(?:شو\s+(?:(?:بدي|بقدر|ممكن|نقدر|بنقدر)\s+)?(?:ا?حكي|بحكي|بنحكي|نحكي)\b(?=.*\bب(?:ال)?(?:ال)?(?:انجليز|انكليز|ماني|عرب|فرنس|ا?سبان)))"
     r"|(?:how\s+(?:do|can|would|should)\s+(?:i|you|we)\s+(?:say|write|tell)|how\s+to\s+say|how\s+do\s+you\s+say)"
-    r"|(?:what\s+(?:is|s)\s+.{1,60}\s+in\s+(?:english|german|arabic))"
+    r"|(?:what\s+(?:is|s)\s+.{1,60}\s+in\s+(?:english|german|arabic|french|spanish))"
     r"|(?:wie\s+(?:sagt\s+man|heisst))"
+    # "comment on dit X", "comment dire X"; "cómo se dice X", "cómo digo X" (accents are folded)
+    r"|(?:coment\s+(?:(?:on|tu|je|vous)\s+)?(?:dit|dis|dites|dire)\b)"
+    r"|(?:como\s+(?:se\s+dice|digo|puedo\s+decir)\b)"
 )
 
 
@@ -103,6 +108,7 @@ _GREETING_WORDS = frozenset(
     for w in (
         "مرحبا", "مرحبتين", "اهلا", "اهلين", "هلا", "هلا والله", "هاي", "السلام", "عليكم", "صباح",
         "مساء", "الخير", "النور", "يوزيوا", "uzywa", "يوزرا", "uzyra", "ريتا", "يا", "وسهلا", "hello", "hi", "hey", "hallo", "rita",
+        "bonjour", "salut", "hola",
     )
     for w in w.split()
 )
@@ -121,6 +127,14 @@ GREETINGS = {
     "de": (
         "Hallo! Wie geht's? Worüber wollen wir heute sprechen?",
         "Hallo! Schön, dass du da bist. Was wollen wir üben?",
+    ),
+    "fr": (
+        "Bonjour ! Ça va ? On parle de quoi aujourd'hui ?",
+        "Salut ! Contente de t'entendre. On travaille quoi aujourd'hui ?",
+    ),
+    "es": (
+        "¡Hola! ¿Qué tal? ¿De qué hablamos hoy?",
+        "¡Hola! Qué bien oírte. ¿Qué practicamos hoy?",
     ),
 }
 

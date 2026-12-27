@@ -708,3 +708,42 @@
     animation: none;
   }
 }
+
+/* ── «فهّمني» in the circle's window: the selected words, then each one with its meaning, at the
+   books' reading size ─────────────────────────────────────────────────────────────────────── */
+.ft-explain {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 16px 20px 22px;
+  background: #fff;
+  color: #27272a;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.ft-explain-quote {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  color: var(--pp-muted);
+  font-size: 14px;
+}
+.ft-explain-wait {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-top: 18px;
+  color: var(--pp-muted);
+}
+.ft-explain .rita-sheet-pill {
+  font-size: 12px;
+}
+.ft-explain :is(.rita-sheet-table td, .rita-sheet-points li, .rita-sheet-title) {
+  font-size: 15px;
+}
+/* A word being taught is never cut in two on a phone: its column gets the room. */
+.ft-explain .rita-sheet-table td {
+  overflow-wrap: break-word;
+}

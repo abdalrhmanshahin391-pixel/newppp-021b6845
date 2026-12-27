@@ -1,12 +1,13 @@
 // Emith top-ups on the pricing page (Dec 2026): Emith requests bought on top of a plan's monthly
 // ones, for subscribers. Four packs from emith_packs (250 for $2, 500 for $3, 1,000 for $5, 2,000
-// for $8): the learner picks one, pays its price, and may buy again as often as they like. The card
+// for $8), each with one service fee on top: every price here is what the buyer pays, and the line
+// under the big one says what the fee is. The learner may buy again as often as they like. The card
 // around it is TopUpCard's (TopUpShell), with Emith and her idea at the start. English or Arabic, as
 // the site is.
 import { useId, useState } from "react";
 import { ArrowRight, Zap } from "lucide-react";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
-import { packPrice, packSaving, type EmithPack } from "@/lib/emith-packs";
+import { packFeeParts, packPrice, packSaving, type EmithPack } from "@/lib/emith-packs";
 import { TopUpShell, useCheer } from "./TopUpCard";
 
 const count = (n: number) => n.toLocaleString("en-US");
@@ -26,6 +27,7 @@ const WORDS = {
     unit: "requests",
     save: (amount: string) => `Save ${amount}`,
     saveTold: (amount: string, small: string) => `${amount} less than buying ${small} at a time`,
+    fee: (own: string, fee: string) => `${own} + ${fee} service fee. Paid once, never renews`,
     priceNote: "Paid once, never renews",
     cta: "Top up",
     ctaBlocked: "Choose a plan first",
@@ -41,6 +43,7 @@ const WORDS = {
     unit: "طلب",
     save: (amount: string) => `وفّر ${amount}`,
     saveTold: (amount: string, small: string) => `أقل بـ${amount} من شراء ${small} كل مرة`,
+    fee: (own: string, fee: string) => `${own} + ${fee} رسوم خدمة. بتدفعها مرة وحدة وما بتتجدد`,
     priceNote: "بتدفعها مرة وحدة وما بتتجدد",
     cta: "اشحن",
     ctaBlocked: "اختار خطة أول",
@@ -71,6 +74,7 @@ export function EmithTopUpCard({
     const cents = packSaving(pack, packs);
     return cents > 0 ? packPrice({ price_cents: cents, currency: pack.currency }) : "";
   };
+  const parts = packFeeParts(chosen);
   return (
     <TopUpShell
       pose="/media/home/emith/emith-idea.webp"
@@ -114,7 +118,11 @@ export function EmithTopUpCard({
         <p className="et-price" aria-live="polite">
           <b>{packPrice(chosen)}</b>
           <span dir="auto">
-            {saved(chosen) ? w.saveTold(saved(chosen), count(packs[0].requests)) : w.priceNote}
+            {parts
+              ? w.fee(parts.own, parts.fee)
+              : saved(chosen)
+                ? w.saveTold(saved(chosen), count(packs[0].requests))
+                : w.priceNote}
           </span>
         </p>
         <button type="button" className="et-buy" onClick={() => onBuy(chosen)}>

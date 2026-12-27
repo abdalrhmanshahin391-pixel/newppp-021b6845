@@ -1,9 +1,9 @@
 import * as React from 'react'
 
-import { Button, Text } from '@react-email/components'
+import { Text } from '@react-email/components'
 
-import { button, small, strong, text } from './brand'
-import { BrandedEmail, FallbackLink } from './layout'
+import { strong, text } from './brand'
+import { AccountEmail } from './layout'
 
 interface SignupEmailProps {
   siteName: string
@@ -13,24 +13,20 @@ interface SignupEmailProps {
 }
 
 export const SignupEmail = ({ siteName, recipient, confirmationUrl }: SignupEmailProps) => (
-  <BrandedEmail
-    preview={`Confirm your email to start learning with ${siteName}`}
-    heading="Confirm your email"
-    footerNote="If you didn't create an account, you can ignore this email."
+  <AccountEmail
+    preview={`Confirm your email address to finish creating your ${siteName} account`}
+    heading="Confirm your email address"
+    action={{ label: 'Confirm email address', url: confirmationUrl }}
+    note={`If you didn't create a ${siteName} account, you can safely ignore this email.`}
   >
-    <Text style={text}>
-      Welcome to {siteName}. Confirm <span style={strong}>{recipient}</span> to activate your
-      account and start learning.
+    <Text style={text} className="u-text">
+      Welcome to {siteName}. Please confirm that{' '}
+      <span style={strong} className="u-ink">
+        {recipient}
+      </span>{' '}
+      is your email address to finish creating your account.
     </Text>
-    <Button style={button} href={confirmationUrl}>
-      Verify my email
-    </Button>
-    <FallbackLink url={confirmationUrl} />
-    <Text style={small}>
-      Can&apos;t find our emails next time? Check your spam folder and mark this one as
-      &quot;Not spam&quot; so the next ones reach your inbox.
-    </Text>
-  </BrandedEmail>
+  </AccountEmail>
 )
 
 export default SignupEmail

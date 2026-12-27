@@ -4,7 +4,9 @@
 // say it), then a result with the words learnt and the ones to go over. It shares the quiz page's
 // shell and look (path-quiz-page.css) and the film page's stages and match board.
 import {
+  createContext,
   useCallback,
+  useContext,
   useEffect,
   useLayoutEffect,
   useMemo,
@@ -35,11 +37,14 @@ import {
 } from "@/components/rita-study/tech-sound";
 import { LessonCardSave } from "@/components/rita-lessons/LessonCardSave";
 import { lessonCardFaces } from "@/lib/lesson-cards";
+import { forgetLessonPaths } from "@/lib/lesson-path-cache";
 import {
   buildWordSteps,
   cleanStopSentences,
   cleanStopWords,
+  exercisesHeard,
   gapIn,
+  owedAfter,
   sameSentence,
   sentencePool,
   stepSentences,
@@ -61,8 +66,10 @@ import {
   type WordStage,
   type WordStep,
 } from "@/lib/path-words";
+import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "../ArmenianSound";
 import { FilmSpeaking } from "../FilmSpeaking";
 import { wakeAudio } from "@/lib/voice/audio";
+import { canSay } from "@/lib/voice/device-voice";
 import { prepareWord, sayWord, stopWordVoice } from "./word-voice";
 import "../quiz-page/path-quiz-page.css";
 import "../clips-page/path-clips-page.css";
@@ -79,12 +86,18 @@ type Saved = {
   version: string;
 };
 
+/** Where the finished stop stands with the account ("off": it can't be kept, so nothing is said). */
+type Keeping = "off" | "open" | "saving" | "saved" | "failed" | "changed";
+
 const STAGES: { id: WordStage; en: string; ar: string }[] = [
   { id: "learn", en: "Meet", ar: "تعرّف" },
   { id: "understand", en: "Understand", ar: "افهم" },
   { id: "practise", en: "Practise", ar: "تمرّن" },
 ];
 const KEYS = "ABCD";
+
+/** False when nothing on this device can say the stop's language: no speakers, no listening questions. */
+const Voiced = createContext(true);
 
 function useCopy(): Copy {
   const ar = useUiLanguage() === "ar";
@@ -187,6 +200,21 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
     staleTime: 0,
   });
 
+  // Whether this account finished the stop before; null when that can't be read or kept.
+  const finished = useQuery({
+    queryKey: ["path-words-done", itemId],
+    queryFn: async (): Promise<boolean | null> => {
+      const r = await supabase
+        .from("rita_path_item_progress")
+        .select("completed_at")
+        .eq("item_id", itemId)
+        .maybeSingle();
+      return r.error ? null : Boolean(r.data);
+    },
+    refetchOnWindowFocus: false,
+    staleTime: 0,
+  });
+
   const back = useCallback(() => {
     if (!leaveCheck.current()) return;
     stopWordVoice();
@@ -202,7 +230,18 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
   }
 
   const BackIcon = ar ? ArrowRight : ArrowLeft;
-  const loading = stop.isPending || saved.isPending;
+  const armenian = useArmenianSound(stop.data?.title);
+  const language = stop.data?.language;
+  const [voiced, setVoiced] = useState<boolean | null>(null);
+  useEffect(() => {
+    if (!language) return;
+    let here = true;
+    void canSay(language).then((can) => here && setVoiced(can));
+    return () => {
+      here = false;
+    };
+  }, [language]);
+  const loading = stop.isPending || saved.isPending || (!!saved.data && voiced === null);
   const failed = stop.error ?? saved.error;
 
   return (
@@ -220,6 +259,14 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
         <p className="pqp-name" dir="auto">
           {stop.data?.title || t("Words", "كلمات")}
         </p>
+        {stop.data?.language === "hy" && (
+          <SoundSwitch
+            on={armenian.on}
+            onToggle={armenian.toggle}
+            label={t("Sound", "اللفظ")}
+            hint={t("The words in Latin letters", "الكلمات بحروف لاتينية")}
+          />
+        )}
         <button
           type="button"
           className="pqp-icon"
@@ -256,17 +303,24 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
           t={t}
         />
       ) : (
-        <Session
-          key={saved.data.version}
-          words={saved.data.words}
-          sentences={saved.data.sentences}
-          exercises={saved.data.exercises}
-          language={stop.data?.language ?? "en"}
-          title={stop.data?.title ?? ""}
-          t={t}
-          setLeaveCheck={(check) => (leaveCheck.current = check)}
-          onBack={back}
-        />
+        <ArmenianSounds on={armenian.on}>
+          <Voiced.Provider value={voiced !== false}>
+            <Session
+              key={saved.data.version}
+              itemId={itemId}
+              finished={finished.data ?? null}
+              onReload={() => void saved.refetch()}
+              words={saved.data.words}
+              sentences={saved.data.sentences}
+              exercises={exercisesHeard(saved.data.exercises, voiced !== false)}
+              language={stop.data?.language ?? "en"}
+              title={stop.data?.title ?? ""}
+              t={t}
+              setLeaveCheck={(check) => (leaveCheck.current = check)}
+              onBack={back}
+            />
+          </Voiced.Provider>
+        </ArmenianSounds>
       )}
     </main>
   );
@@ -306,6 +360,9 @@ function Notice({
 }
 
 function Session({
+  itemId,
+  finished,
+  onReload,
   words,
   sentences,
   exercises,
@@ -315,6 +372,9 @@ function Session({
   setLeaveCheck,
   onBack,
 }: {
+  itemId: string;
+  finished: boolean | null;
+  onReload: () => void;
   words: StopWord[];
   sentences: StopSentence[];
   exercises: WordExercise[];
@@ -329,8 +389,39 @@ function Session({
     run: 0,
     steps: buildWordSteps(words, exercises, { sentences }),
   }));
+  // What the learner still owes, kept from round to round; null until the stop was gone through once.
+  const [owed, setOwed] = useState<RoundTargets | null>(null);
+  const [keeping, setKeeping] = useState<Exclude<Keeping, "off">>("open");
+
+  // Every word is right, so the stop is finished: the database checks the words against the stop's
+  // own list before it keeps it.
+  const keep = useCallback(async () => {
+    setKeeping("saving");
+    try {
+      const r = await supabase.rpc("complete_path_words", {
+        p_item: itemId,
+        p_words: words.map((word) => word.id),
+      });
+      const answer = r.data as { saved: boolean } | null;
+      if (r.error || !answer) return setKeeping("failed");
+      if (!answer.saved) return setKeeping("changed");
+      forgetLessonPaths();
+      setKeeping("saved");
+    } catch {
+      setKeeping("failed");
+    }
+  }, [itemId, words]);
+
+  function finishRound(results: Record<number, Graded>) {
+    const left = owedAfter(owed, round.steps, results);
+    setOwed(left);
+    if (!left.words.length && !left.sentences.length && finished === false && keeping !== "saved")
+      void keep();
+  }
+
   const restart = useCallback(
     (only?: RoundTargets) => {
+      if (!only) setOwed(null);
       setRound((old) => ({
         run: old.run + 1,
         steps: buildWordSteps(words, exercises, { sentences, only }),
@@ -351,9 +442,22 @@ function Session({
       setLeaveCheck={setLeaveCheck}
       onBack={onBack}
       onRestart={restart}
+      owed={owed ?? { words: [], sentences: [] }}
+      onFinish={finishRound}
+      keeping={finished === null ? "off" : finished ? "saved" : keeping}
+      onKeep={() => void keep()}
+      onReload={onReload}
     />
   );
 }
+
+/** What the result needs to say whether the stop counts as finished. */
+type Ending = {
+  owed: RoundTargets;
+  keeping: Keeping;
+  onKeep: () => void;
+  onReload: () => void;
+};
 
 function Round({
   steps,
@@ -365,7 +469,9 @@ function Round({
   setLeaveCheck,
   onBack,
   onRestart,
-}: {
+  onFinish,
+  ...ending
+}: Ending & {
   steps: WordStep[];
   pool: PoolSentence[];
   words: StopWord[];
@@ -375,6 +481,7 @@ function Round({
   setLeaveCheck: (check: () => boolean) => void;
   onBack: () => void;
   onRestart: (only?: RoundTargets) => void;
+  onFinish: (results: Record<number, Graded>) => void;
 }) {
   const [index, setIndex] = useState(0);
   const [results, setResults] = useState<Record<number, Graded>>({});
@@ -454,12 +561,16 @@ function Round({
         t={t}
         onBack={onBack}
         onRestart={onRestart}
+        {...ending}
       />
     );
 
   const learnCount = steps.filter((s) => s.type === "learn").length;
   const sentenceCount = steps.filter((s) => s.type === "learn_sentence").length;
-  const next = () => go(index + 1);
+  const next = () => {
+    if (index + 1 === steps.length) onFinish(results);
+    go(index + 1);
+  };
   const common = { words, language, t, footRef: foot, onGrade: grade, onNext: next };
   const sentenceProps = { language, t, footRef: foot, onGrade: grade, onNext: next };
   return (
@@ -635,6 +746,7 @@ function VoiceButton({
   big?: boolean;
 }) {
   const [on, setOn] = useState(false);
+  if (!useContext(Voiced)) return null;
   return (
     <button
       type="button"
@@ -656,6 +768,19 @@ function VoiceButton({
       )}
       {slow && !big && <span>{t("Slow", "ببطء")}</span>}
     </button>
+  );
+}
+
+/** Said once, on the first card, where the device has no voice for the language. */
+function NoVoiceNote({ t }: { t: Copy }) {
+  if (useContext(Voiced)) return null;
+  return (
+    <p className="pwp-novoice">
+      {t(
+        "This device has no Armenian voice. “Sound”, at the top, writes how each word is said.",
+        "جهازك ما فيه صوت أرمني. زر «اللفظ» فوق بيكتبلك كيف بتنقال كل كلمة.",
+      )}
+    </p>
   );
 }
 
@@ -782,6 +907,7 @@ function LearnCard({
           <ArticleChip word={word} />
           <h1 className="pwp-word">{word.word}</h1>
         </div>
+        <SoundLine text={word.word} />
         {word.plural && (
           <p className="pwp-plural" dir="ltr" lang="de">
             <span>{t("Plural", "الجمع")}</span> die {word.plural}
@@ -791,6 +917,7 @@ function LearnCard({
           <SayButton word={word} language={language} t={t} />
           <SayButton word={word} language={language} t={t} slow />
         </div>
+        {!canGoBack && <NoVoiceNote t={t} />}
         <p className="pwp-meaning" dir={meaningDir()} lang={meaningLang()}>
           {word.meaning}
         </p>
@@ -803,6 +930,7 @@ function LearnCard({
             <div>
               <p dir="ltr" lang={language}>
                 <Marked text={word.example} focus={word.word} />
+                <SoundLine text={word.example} />
               </p>
               {word.example_ar && (
                 <p dir={meaningDir()} lang={meaningLang()}>
@@ -864,6 +992,7 @@ function OptionList({
   choice,
   right,
   mark,
+  hideSound = false,
   t,
   onPick,
 }: {
@@ -871,6 +1000,8 @@ function OptionList({
   choice: number | null;
   right: number;
   mark?: Mark;
+  /** «Listen and choose»: how a choice is said would be the answer. */
+  hideSound?: boolean;
   t: Copy;
   onPick: (index: number) => void;
 }) {
@@ -908,6 +1039,7 @@ function OptionList({
             <span className="pqp-key">{KEYS[i]}</span>
             <span className="pqp-text" dir={option.dir} lang={option.lang}>
               {option.text}
+              {!hideSound && <SoundLine text={option.text} />}
             </span>
             {state === "right" && <Check className="pqp-mark" size={22} aria-hidden="true" />}
             {state === "wrong" && <X className="pqp-mark" size={22} aria-hidden="true" />}
@@ -1018,6 +1150,7 @@ function Choice({
               <ArticleChip word={word} />
               <span className="pwp-word">{word.word}</span>
             </div>
+            <SoundLine text={word.word} />
             <SayButton word={word} language={language} t={t} />
           </div>
         </>
@@ -1058,6 +1191,7 @@ function Choice({
                 {mark ? right.word : " "}
               </span>
               {step.after}
+              <SoundLine text={mark ? word.example : `${step.before}…${step.after}`} />
             </p>
             {word.example_ar && (
               <p className="pwp-sentence-ar" dir={meaningDir()} lang={meaningLang()}>
@@ -1078,6 +1212,7 @@ function Choice({
         choice={choice}
         right={step.options.indexOf(step.word)}
         mark={mark}
+        hideSound={step.type === "listen" && !mark}
         t={t}
         onPick={pick}
       />
@@ -1144,6 +1279,7 @@ function SentenceCard({
         <h1 className="pwp-sentence-big" dir="ltr" lang={language}>
           <Marked text={item.text} focus={item.focus} />
         </h1>
+        <SoundLine text={item.text} />
         <div className="pwp-says">
           <SentenceVoice item={item} language={language} t={t} />
           <SentenceVoice item={item} language={language} t={t} slow />
@@ -1236,6 +1372,7 @@ function SentenceChoice({
           <div className="pwp-prompt pwp-prompt-sentence">
             <p className="pwp-sentence" dir="ltr" lang={language}>
               <Marked text={item.text} focus={item.focus} />
+              <SoundLine text={item.text} />
             </p>
             <div className="pwp-says">
               <SentenceVoice item={item} language={language} t={t} />
@@ -1253,6 +1390,7 @@ function SentenceChoice({
                 {mark ? item.focus : " "}
               </span>
               {step.after}
+              <SoundLine text={mark ? item.text : `${step.before}…${step.after}`} />
             </p>
             <p className="pwp-sentence-ar" dir={meaningDir()} lang={meaningLang()}>
               {item.meaning}
@@ -1374,6 +1512,7 @@ function SentenceOrder({
             onClick={() => setPlaced(placed.filter((value) => value !== at))}
           >
             {step.tiles[at]}
+            <SoundLine text={step.tiles[at]} />
           </button>
         ))}
       </div>
@@ -1391,6 +1530,7 @@ function SentenceOrder({
             }}
           >
             {word}
+            <SoundLine text={word} />
           </button>
         ))}
       </div>
@@ -1515,6 +1655,7 @@ function Match({
               onClick={() => pickWord(i)}
             >
               {shown(words[i])}
+              <SoundLine text={words[i].word} />
             </button>
           ))}
         </div>
@@ -1660,6 +1801,7 @@ function Letters({
             answer={
               <span dir="ltr" lang={language}>
                 {shown(word)}
+                <SoundLine text={word.word} />
               </span>
             }
           />
@@ -1695,6 +1837,7 @@ function Speak({
   onNext: () => void;
 }) {
   const [stream, setStream] = useState<MediaStream | null>(null);
+  const voiced = useContext(Voiced);
   useEffect(() => {
     const timer = window.setTimeout(() => void sayWord(shown(word), language), 300);
     return () => window.clearTimeout(timer);
@@ -1703,10 +1846,12 @@ function Speak({
     <>
       <h1 className="pcp-title pwp-title">{t("Say it", "قولها بصوتك")}</h1>
       <p className="pcp-hint">
-        {t(
-          "Listen, record yourself, then play both and compare.",
-          "اسمع، سجّل صوتك، وبعدين قارن بين الثنين.",
-        )}
+        {voiced
+          ? t(
+              "Listen, record yourself, then play both and compare.",
+              "اسمع، سجّل صوتك، وبعدين قارن بين الثنين.",
+            )
+          : t("Read it aloud, then listen to yourself.", "اقرأها بصوتك، وبعدين اسمع حالك.")}
       </p>
       <div className="pwp-card pwp-card-say" data-article={word.article ?? undefined}>
         {word.emoji && (
@@ -1718,6 +1863,7 @@ function Speak({
           <ArticleChip word={word} />
           <span className="pwp-word">{word.word}</span>
         </div>
+        <SoundLine text={word.word} />
         <p className="pwp-meaning" dir={meaningDir()} lang={meaningLang()}>
           {word.meaning}
         </p>
@@ -1814,7 +1960,11 @@ function Finish({
   t,
   onBack,
   onRestart,
-}: {
+  owed,
+  keeping,
+  onKeep,
+  onReload,
+}: Ending & {
   steps: WordStep[];
   results: Record<number, Graded>;
   pool: PoolSentence[];
@@ -1837,7 +1987,9 @@ function Finish({
     for (const step of steps) for (const word of stepWords(step)) seen.add(word);
     return [...seen].sort((a, b) => a - b);
   }, [steps]);
-  const missed = summary.review.length + summary.reviewSentences.length;
+  // What is still owed, from this round and the ones before it.
+  const missed = owed.words.length + owed.sentences.length;
+  const learnt = summary.learnt.filter((i) => !owed.words.includes(i));
   const percent = Math.round(share * 100);
   const stars = roundStars(score, total);
   const history = useMemo(() => roundHistory(steps, results), [results, steps]);
@@ -1846,7 +1998,7 @@ function Finish({
     for (const step of steps) for (const sentence of stepSentences(step)) seen.add(sentence);
     return [...seen].sort((a, b) => a - b);
   }, [steps]);
-  const learntSentences = testedSentences.filter((i) => !summary.reviewSentences.includes(i));
+  const learntSentences = testedSentences.filter((i) => !owed.sentences.includes(i));
   const [count, setCount] = useState(reducedMotion() ? percent : 0);
   const [filled, setFilled] = useState(reducedMotion());
 
@@ -1949,7 +2101,7 @@ function Finish({
   const RING = 2 * Math.PI * 52;
   const stats = [
     {
-      value: `${summary.learnt.length}/${tested.length}`,
+      value: `${learnt.length}/${tested.length}`,
       label: t("Words learnt", "كلمات تعلمتها"),
     },
     ...(testedSentences.length
@@ -2015,6 +2167,8 @@ function Finish({
         </div>
       </div>
 
+      <StopFinish missed={missed} keeping={keeping} onKeep={onKeep} onReload={onReload} t={t} />
+
       <ul className="pwp-stats">
         {stats.map((stat, i) => (
           <li key={stat.label} style={{ ["--i" as string]: i }}>
@@ -2026,11 +2180,7 @@ function Finish({
 
       <div className="pwp-actions">
         {missed > 0 ? (
-          <button
-            type="button"
-            className="pqp-btn pqp-btn-dark"
-            onClick={() => onRestart({ words: summary.review, sentences: summary.reviewSentences })}
-          >
+          <button type="button" className="pqp-btn pqp-btn-dark" onClick={() => onRestart(owed)}>
             <RotateCcw size={17} aria-hidden="true" />
             {t("Redo my mistakes", "أعد غلطاتي بس")}
           </button>
@@ -2060,24 +2210,85 @@ function Finish({
             <span>{missed}</span>
           </h2>
           <ul>
-            {summary.review.map(wordRow)}
-            {summary.reviewSentences.map((i, n) => sentenceRow(i, summary.review.length + n))}
+            {owed.words.map(wordRow)}
+            {owed.sentences.map((i, n) => sentenceRow(i, owed.words.length + n))}
           </ul>
         </section>
       )}
-      {summary.learnt.length + learntSentences.length > 0 && (
+      {learnt.length + learntSentences.length > 0 && (
         <section className="pwp-list" data-tone="learnt">
           <h2>
             {t("You've got these", "تعلّمتها")}
-            <span>{summary.learnt.length + learntSentences.length}</span>
+            <span>{learnt.length + learntSentences.length}</span>
           </h2>
           <ul>
-            {summary.learnt.map(wordRow)}
-            {learntSentences.map((i, n) => sentenceRow(i, summary.learnt.length + n))}
+            {learnt.map(wordRow)}
+            {learntSentences.map((i, n) => sentenceRow(i, learnt.length + n))}
           </ul>
         </section>
       )}
     </section>
+  );
+}
+
+/** Whether the stop is finished on the path: what is left, or its tick once the account has it. */
+function StopFinish({
+  missed,
+  keeping,
+  onKeep,
+  onReload,
+  t,
+}: Omit<Ending, "owed"> & { missed: number; t: Copy }) {
+  if (keeping === "off" || (keeping === "open" && !missed)) return null;
+  const state = keeping === "open" ? "left" : keeping;
+  return (
+    <div className="pwp-finish" data-state={state} role="status">
+      <span className="pwp-finish-mark" aria-hidden="true">
+        {state === "saved" ? <Check size={24} strokeWidth={3.2} /> : state === "left" && missed}
+      </span>
+      <p>
+        <b>
+          {state === "saved"
+            ? t("This stop is done", "خلّصت هالمحطة")
+            : state === "left"
+              ? t(
+                  `${missed} left to finish this stop`,
+                  missed === 1 ? "ضايلك وحدة عشان تخلص المحطة" : `ضايلك ${missed} عشان تخلص المحطة`,
+                )
+              : state === "saving"
+                ? t("Saving…", "عم نحفظها إلك…")
+                : state === "changed"
+                  ? t("This stop has new words", "انضاف كلمات جديدة لهالمحطة")
+                  : t("It wasn't saved", "ما انحفظت")}
+        </b>
+        <span>
+          {state === "saved"
+            ? t("The next words on your path are open.", "وانفتحت الكلمات اللي بعدها على المسار.")
+            : state === "left"
+              ? t(
+                  "Redo your mistakes now and the next words open.",
+                  "أعد غلطاتك هلأ، وبتنفتح الكلمات اللي بعدها.",
+                )
+              : state === "saving"
+                ? ""
+                : state === "changed"
+                  ? t("Go through it once more.", "مر عليها كمان مرة.")
+                  : t(
+                      "Check your connection. Your answers are still here.",
+                      "شيّك على الإنترنت. إجاباتك لسا هون.",
+                    )}
+        </span>
+      </p>
+      {(state === "failed" || state === "changed") && (
+        <button
+          type="button"
+          className="pqp-btn pqp-btn-line"
+          onClick={state === "failed" ? onKeep : onReload}
+        >
+          {state === "failed" ? t("Save again", "احفظ مرة ثانية") : t("Show them", "افتحها")}
+        </button>
+      )}
+    </div>
   );
 }
 

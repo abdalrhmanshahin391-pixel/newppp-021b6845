@@ -8,11 +8,13 @@ import {
   mainPack,
   maxSteps,
   mostInOnePurchase,
+  packFeeParts,
   packPrice,
   packSaving,
   packsInWords,
   packsOnSale,
   topUpHref,
+  withEmithFee,
   type EmithPack,
 } from "./emith-packs.ts";
 import {
@@ -52,6 +54,32 @@ test("the four packs, smallest first, each at its own price", () => {
   assert.equal(packPrice({ price_cents: 250, currency: "USD" }), "$2.50");
   assert.equal(packPrice({ price_cents: 300, currency: "JOD" }), "JD 3");
   assert.equal(topUpHref(PACKS[3]), "/checkout?pack=emith_pack_500");
+});
+
+test("the service fee is in every price, once a purchase", () => {
+  const sold = PACKS.map(withEmithFee);
+  assert.deepEqual(
+    packsOnSale(sold).map((p) => [p.requests, p.price_cents, packPrice(p), packFeeParts(p)]),
+    [
+      [250, 250, "$2.50", { own: "$2", fee: "$0.50" }],
+      [500, 350, "$3.50", { own: "$3", fee: "$0.50" }],
+      [1000, 550, "$5.50", { own: "$5", fee: "$0.50" }],
+      [2000, 850, "$8.50", { own: "$8", fee: "$0.50" }],
+    ],
+  );
+  assert.equal(
+    packsInWords(sold),
+    "250 for $2.50, 500 for $3.50, 1,000 for $5.50 or 2,000 for $8.50 (a $0.50 service fee included)",
+  );
+  // What buying 250 again and again would really cost, each time with its fee.
+  assert.deepEqual(
+    packsOnSale(sold).map((p) => packSaving(p, sold)),
+    [0, 150, 450, 1150],
+  );
+  // No price, no fee; a price without a fee says nothing about one.
+  assert.equal(withEmithFee({ price_cents: 0 }).price_cents, 0);
+  assert.equal(withEmithFee({ price_cents: "x" }).price_cents, 0);
+  assert.equal(packFeeParts(PACKS[0]), null);
 });
 
 test("the saving shown is the real one against buying 250 at a time", () => {

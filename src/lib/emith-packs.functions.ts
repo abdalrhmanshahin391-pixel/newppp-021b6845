@@ -1,6 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
-import { maxSteps, type EmithPack, type EmithTopUpAccess } from "@/lib/emith-packs";
+import { maxSteps, withEmithFee, type EmithPack, type EmithTopUpAccess } from "@/lib/emith-packs";
 
 // Emith top-ups on the server: what is sold (read with the server's key, the table is server only)
 // and whether the signed-in learner may buy one (a paid plan, or an admin).
@@ -17,11 +17,12 @@ async function readPacks(): Promise<EmithPack[]> {
     .eq("active", true)
     .order("sort");
   if (error) throw new Error(error.message);
-  return ((data ?? []) as Record<string, any>[]).map((p) => ({
+  return ((data ?? []) as Record<string, any>[]).map(withEmithFee).map((p) => ({
     slug: String(p.slug),
     name: String(p.name),
     requests: Number(p.requests),
-    price_cents: Number(p.price_cents),
+    price_cents: p.price_cents,
+    fee_cents: p.fee_cents,
     currency: String(p.currency ?? "USD"),
     max_quantity: maxSteps({ max_quantity: p.max_quantity }),
   }));
