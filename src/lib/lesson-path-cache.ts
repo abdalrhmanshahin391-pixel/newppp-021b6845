@@ -18,6 +18,15 @@ export function savedLessonPath(key: string): { result: LessonPathResult; ageMs:
   return entry ? { result: entry.result, ageMs: Date.now() - entry.at } : null;
 }
 
+/**
+ * Drops the kept paths, for when the learner has just finished a stop: the path then loads fresh, so
+ * the tick and the stop it opens are there on arrival instead of a moment later.
+ */
+export function forgetLessonPaths(): void {
+  saved.clear();
+  loading.clear();
+}
+
 /** Loads the path; a request already on its way for the same key is shared, not repeated. */
 export function loadLessonPath(
   key: string,
@@ -27,10 +36,13 @@ export function loadLessonPath(
   if (pending) return pending;
   const request = fetchPath()
     .then((result) => {
-      saved.set(key, { at: Date.now(), result });
+      // A request from before a stop was finished must not be kept (see forgetLessonPaths).
+      if (loading.get(key) === request) saved.set(key, { at: Date.now(), result });
       return result;
     })
-    .finally(() => loading.delete(key));
+    .finally(() => {
+      if (loading.get(key) === request) loading.delete(key);
+    });
   loading.set(key, request);
   return request;
 }

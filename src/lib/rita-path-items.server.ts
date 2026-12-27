@@ -73,6 +73,40 @@ export async function pathItemsFor(
   }
 }
 
+/**
+ * The words stops this learner finished (rita_path_item_progress), or null when that cannot be read
+ * (before its migration, or a failed read): the path then locks no words stop.
+ */
+export async function doneItemsFor(
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  db: any,
+  userId: string,
+): Promise<Set<string> | null> {
+  try {
+    const { data, error } = await db
+      .from("rita_path_item_progress")
+      .select("item_id")
+      .eq("user_id", userId);
+    if (error) {
+      if (!NOT_APPLIED.test(`${error.code ?? ""} ${error.message ?? ""}`))
+        console.warn("Finished words stops unavailable", error.message);
+      return null;
+    }
+    return new Set(((data ?? []) as { item_id: string }[]).map((row) => row.item_id));
+  } catch (cause) {
+    console.warn("Finished words stops unavailable", cause);
+    return null;
+  }
+}
+
+/** Marks each words stop finished or not; other stops, and an unknown answer, are left as they are. */
+export function withDoneItems(items: PathItem[], done: Set<string> | null): PathItem[] {
+  if (!done) return items;
+  return items.map((item) =>
+    item.exercise_mode === "words" ? { ...item, done: done.has(item.id) } : item,
+  );
+}
+
 export type PathNode = { type: "lesson" | "item"; id: string; title: string; kind?: string };
 
 /**

@@ -1,19 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import {
-  ArrowLeft,
-  ArrowRight,
-  Check,
-  RotateCcw,
-  Shuffle,
-  Volume2,
-  VolumeX,
-  X,
-} from "lucide-react";
+import { ArrowLeft, ArrowRight, Bell, BellOff, Check, RotateCcw, Shuffle, X } from "lucide-react";
 import type { FlashCardItem } from "@/lib/use-flashcards";
 import { scaleText, styleToCss, type CardStyle } from "@/lib/use-flashcards";
 import { useCardFlags } from "@/lib/use-card-flags";
 import { FlagButton } from "@/components/study/FlagButton";
 import { FlipCard } from "@/components/study/FlipCard";
+import { CardListen } from "@/components/rita-study/CardListen";
+import { cardSpeech } from "@/lib/card-speech";
+import { useActiveLanguage } from "@/lib/language-scope";
 
 const MUTE_KEY = "rita_study_muted";
 
@@ -97,6 +91,9 @@ export function StudyPlayer({
 
   const card = queue[pos];
   const total = queue.length;
+  // The card's side in the language being learned; null when the card has no words to hear.
+  const language = useActiveLanguage() ?? "en";
+  const speech = useMemo(() => card && cardSpeech(card, language), [card, language]);
 
   const toggleMute = () => {
     setMuted((m) => {
@@ -233,9 +230,11 @@ export function StudyPlayer({
           type="button"
           onClick={toggleMute}
           className="grid h-11 w-11 shrink-0 place-items-center rounded-lg border-2 border-[#121117] bg-white text-[#121117] transition-all duration-100 hover:bg-[#f4f4f8] active:scale-95 touch-manipulation select-none"
-          aria-label={muted ? "Turn sound on" : "Turn sound off"}
+          aria-label={muted ? "Turn the tap sounds on" : "Turn the tap sounds off"}
+          title={muted ? "Tap sounds are off" : "Tap sounds are on"}
         >
-          {muted ? <VolumeX size={17} /> : <Volume2 size={17} />}
+          {/* A bell, not a speaker: hearing the card is the Listen button on it. */}
+          {muted ? <BellOff size={17} /> : <Bell size={17} />}
         </button>
 
         <button
@@ -314,41 +313,59 @@ export function StudyPlayer({
               if (Math.abs(dx) > 60) step(dx < 0 ? 1 : -1);
             }}
           >
-            <div
-              role="button"
-              tabIndex={0}
-              onClick={flip}
-              onKeyDown={(e) => {
-                if (e.key === "Enter" || e.key === " ") {
-                  e.preventDefault();
-                  flip();
-                }
-              }}
-              className="group block w-full cursor-pointer select-none touch-manipulation focus:outline-none"
-              aria-label="Flip card"
-            >
-              <FlipCard
-                flipped={flipped}
-                className="h-[56vh] min-h-[340px] w-full"
-                front={
-                  <Face
-                    side="Question"
-                    text={card.front}
-                    image={card.frontImage}
-                    style={card.frontStyle}
-                    className=""
+            <div className="relative">
+              <div
+                role="button"
+                tabIndex={0}
+                onClick={flip}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    flip();
+                  }
+                }}
+                className="group block w-full cursor-pointer select-none touch-manipulation focus:outline-none"
+                aria-label="Flip card"
+              >
+                <FlipCard
+                  flipped={flipped}
+                  className="h-[56vh] min-h-[340px] w-full"
+                  front={
+                    <Face
+                      side="Question"
+                      text={card.front}
+                      image={card.frontImage}
+                      style={card.frontStyle}
+                      className=""
+                    />
+                  }
+                  back={
+                    <Face
+                      side="Answer"
+                      text={card.back}
+                      image={card.backImage}
+                      style={card.backStyle}
+                      className=""
+                    />
+                  }
+                />
+              </div>
+              {speech && (
+                // Reached with the keyboard, Space and Enter press it instead of flipping the card.
+                <div
+                  onKeyDown={(e) => {
+                    if (e.key !== " " && e.key !== "Enter") return;
+                    if ((e.target as HTMLElement).matches(":focus-visible")) e.stopPropagation();
+                  }}
+                >
+                  <CardListen
+                    text={speech.text}
+                    language={speech.language}
+                    className="st-listen-player"
+                    say={(_, en) => en}
                   />
-                }
-                back={
-                  <Face
-                    side="Answer"
-                    text={card.back}
-                    image={card.backImage}
-                    style={card.backStyle}
-                    className=""
-                  />
-                }
-              />
+                </div>
+              )}
             </div>
 
             <p className="mt-4 text-center text-[14px] font-medium text-[#4b4a5c]">
@@ -431,7 +448,7 @@ function Face({
 }) {
   return (
     <div
-      className={`h-full w-full flex flex-col items-center justify-center gap-4 rounded-[24px] border-2 border-[#121117] bg-white px-8 py-10 text-center select-none ${className}`}
+      className={`h-full w-full flex flex-col items-center justify-center gap-4 rounded-[24px] border-2 border-[#121117] bg-white px-8 py-[72px] text-center select-none ${className}`}
     >
       <span className="absolute left-6 top-5 rounded-md bg-[#f4f4f8] px-2.5 py-1 text-[13px] font-semibold text-[#4b4a5c]">
         {side}

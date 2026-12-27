@@ -66,6 +66,7 @@ import { attachTechSelect, drawSelectionFx } from "./tech-select";
 import { installSoundUnlock, menuOpenSound, setSoundOn, soundOn } from "./tech-sound";
 import { useStudyRequests } from "./useStudyRequests";
 import { LessonNotes, type NoteLine } from "./LessonNotes";
+import { LessonPracticeBar } from "./LessonPracticeBar";
 import { LearnerViewChip } from "@/components/LearnerViewBar";
 import "./study-meaning.css";
 import { currentLearnerLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
@@ -852,6 +853,8 @@ export function StudyPage({
 
   const guidePane = (
     <div className="flex h-full min-h-0 flex-col bg-[#f4f4f8]" dir={tl("rtl", "ltr")}>
+      {/* Reading is not finishing: the lesson counts once its own exercises are solved. */}
+      <LessonPracticeBar lessonId={lesson.id} preview={preview} />
       <div className="relative min-h-0 flex-1">
         <GuideFrame
           ref={frame}
