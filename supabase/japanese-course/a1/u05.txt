@@ -1,0 +1,251 @@
+@unit 5 | عملي ويومي | My work and my day
+
+@words W1 | المهن وأماكن العمل | Jobs and workplaces
+しごと | عمل، شغل | work, job | ちち-の しごと-は おもしろい-です。 | عمل أبي ممتع. | My father's job is interesting. | 💼
+かいしゃ | شركة | company | あの おおきい かいしゃ-は あに-の かいしゃ-です。 | تلك الشركة الكبيرة هي شركة أخي. | That big company is my brother's. | 🏢
+かいしゃいん | موظف في شركة | company employee | たなかさん-は かいしゃいん-です。 | السيد تاناكا موظف في شركة. | Mr Tanaka works for a company. | 👔
+いしゃ | طبيب، طبيبة | doctor | わたし-の はは-は いしゃ-です。 | أمي طبيبة. | My mother is a doctor. | 🩺
+びょういん | مستشفى | hospital | あの しろい たてもの-は びょういん-です。 | ذلك المبنى الأبيض مستشفى. | That white building is a hospital. | 🏥
+かんごし | ممرّض، ممرّضة | nurse | あね-は びょういん-の かんごし-です。 | أختي الكبرى ممرّضة في مستشفى. | My older sister is a hospital nurse. | 💉
+エンジニア | مهندس، مهندسة | engineer | けんさん-の おにいさん-は エンジニア-です。 | أخو كِن الأكبر مهندس. | Ken's older brother is an engineer. | 👷
+てんいん | بائع، موظف في متجر | shop assistant | あの ひと-は カフェ-の てんいん-です。 | ذلك الشخص يعمل في المقهى. | That person works in the café. | 🏪
+がっこう | مدرسة | school | わたしたち-の がっこう-は あそこ-です。 | مدرستنا هناك. | Our school is over there. | 🚸
+だいがく | جامعة | university | サラさん-の だいがく-は とても おおきい-です。 | جامعة سارة كبيرة جدًا. | Sara's university is very big. | 🎓
+べんごし | محامٍ، محامية | lawyer | ラナさん-の おとうさん-は べんごし-です。 | أبو رنا محامٍ. | Rana's father is a lawyer. | ⚖️
+こうじょう | مصنع | factory | ここ-は くるま-の こうじょう-です。 | هذا مصنع سيارات. | This is a car factory. | 🏭
+* たなかさん-の {おしごと}-は なん-です-か。 | ما عمل السيد تاناكا؟ | What is Mr Tanaka's job?
+* わたし-は {だいがく}-で べんきょうします。 | أدرس في الجامعة. | I study at the university.
+* あに-は まいにち {びょういん}-で はたらきます。 | أخي يعمل كل يوم في المستشفى. | My brother works at the hospital every day.
+* この {かいしゃ}-の なまえ-は なん-です-か。 | ما اسم هذه الشركة؟ | What is the name of this company?
+* あの おとこ-の ひと-は {けいさつかん}-です。 | ذلك الرجل شرطي. | That man is a police officer.
+* サラさん-の おかあさん-は {いしゃ}-です-か。 | هل أم سارة طبيبة؟ | Is Sara's mother a doctor?
+
+@lesson S1 | おしごと-は なん-です-か | ما عملك؟ | What do you do?
+intro | نسأل الناس عن عملهم، ونقول أين نعمل أو ندرس، وهل العمل صعب أم ممتع. | We ask people about their job, say where we work or study, and whether the job is hard or fun.
+sum | السؤال: おしごとは なんですか。 والجواب: かいしゃいんです。 وعن العمل: たいへんです、 おもしろいです。 | The question: おしごとは なんですか。 The answer: かいしゃいんです。 And about it: たいへんです, おもしろいです。
+# おしごと-は なん-です-か | ما عمل حضرتك؟ | What is your job?
+rule | نسأل بأدب مع お: おしごとは なんですか。 وعن عملنا نقول しごと فقط. | We ask politely with お: おしごとは なんですか。 About our own job we just say しごと.
+rule | لنقول أين يعمل الشخص نستعمل の: びょういんの かんごし = ممرّضة في مستشفى. | の shows the workplace: びょういんの かんごし = a hospital nurse.
+rule | ننادي الطبيب والمعلّم والمحامي بـ せんせい. | Doctors, teachers and lawyers are all addressed as せんせい.
+- おしごと-は なん-です-か。 | ما عمل حضرتك؟ | What is your job?
+- かいしゃいん-です。 | أنا موظف في شركة. | I work for a company.
+- だいがくせい-です。 | أنا طالب جامعي. | I'm a university student.
+- ぎんこう-の しごと-です。 | عمل في بنك. | It's a job in a bank.
+- しごと-は しません。 | لا أعمل. | I don't work.
+> たなかさん-の おくさん-の おしごと-は なん-です-か。 | ما عمل زوجة السيد تاناكا؟ | What does Mr Tanaka's wife do?
+> わたし-は アンマン-の かいしゃ-の エンジニア-です。 | أنا مهندس في شركة في عمّان. | I'm an engineer at a company in Amman.
+? – ___-は なん-です-か。 – エンジニア-です。 | おしごと / おなまえ / でんわばんごう | الجواب مهنة، فالسؤال عن العمل. | The answer is a job, so we ask about work.
+? – たなかさん-は がくせい-です-か。 – いいえ、 ___-です。 | かいしゃいん / がくせい / かいしゃ | هو شخص: かいしゃいん. أما かいしゃ فهي الشركة. | He is a person: かいしゃいん. かいしゃ is the company.
+? あの ひと-は びょういん-の ___-です。 | かんごし / こうじょう / だいがく | في المستشفى ممرّض: かんごし. | A hospital has nurses: かんごし.
+? あね-は がっこう-の ___-です。 | せんせい / びょういん / かいしゃ | شخص يعمل في المدرسة: せんせい. | A person who works in a school: せんせい.
+? わたし-は びょういん-___ いしゃ-です。 | の / を / か | مكان العمل ثم の: びょういんの いしゃ. | The workplace + の: びょういんの いしゃ.
+? びょういん-です。 いしゃ-は たなかさん-です。 「___、 ありがとうございます。」 | せんせい / いしゃ / びょういん | ننادي الطبيب: せんせい. | We call a doctor せんせい.
+# どんな しごと-です-か | كيف العمل؟ | What is the job like?
+rule | نسأل عن نوع العمل: どんな しごとですか。 | To ask what the job is like: どんな しごとですか。
+rule | نصفه بصفة ثم です: いそがしいです أنا مشغول، たのしいです ممتع، たいへんです متعب. | Describe it with an adjective + です: いそがしいです busy, たのしいです fun, たいへんです hard.
+rule | لنُظهر أننا نشارك الآخر شعوره نضيف ね: たいへんですね。 | To show sympathy, add ね: たいへんですね。
+- どんな しごと-です-か。 | أي نوع من العمل هو؟ | What kind of job is it?
+- いそがしい-です。 | أنا مشغول. | I'm busy.
+- しごと-は たのしい-です。 | العمل ممتع. | The work is fun.
+- ちょっと たいへん-です。 | متعب قليلًا. | It's a bit hard.
+- たいへん-です-ね。 | هذا متعب فعلًا. | That must be hard.
+> わたし-の しごと-は とても いそがしい-です。 | عملي فيه انشغال كثير. | My job is very busy.
+> びょういん-の しごと-は たいへん-です-か。 | هل العمل في المستشفى متعب؟ | Is hospital work hard?
+? – しごと-は おもしろい-です-か。 – はい、 とても ___-です。 | おもしろい / だいがく / なん | بعد とても صفة: おもしろい. | とても goes with an adjective: おもしろい.
+? – ___ しごと-です-か。 – びょういん-の しごと-です。 | どんな / どれ / だれ | نسأل عن نوع العمل: どんな. | We ask what kind of job: どんな.
+? – かいしゃ-は ___-です-か。 – アンマン-です。 | どこ / だれ / なんさい | نسأل عن المكان: どこ. | We ask about the place: どこ.
+? – きょう-も しごと-です。 – ___-です-ね。 | たいへん / だれ / なん | نواسي من عنده عمل كثير: たいへんですね. | We sympathise: たいへんですね.
+? – おしごと-は たのしい-です-か。 – はい、 ___-は たのしい-です。 | しごと / おしごと / だれ | عن عملنا نحن بلا お: しごと. | About our own job, without お: しごと.
+? わたし-は ___-です。 しごと-は しません。 | だいがくせい / かいしゃいん / てんいん | لا يعمل، فهو طالب: だいがくせい. | He has no job, so he is a student: だいがくせい.
+
+@words W2 | أفعال كل يوم | Everyday verbs
+はたらきます | يعمل، أعمل | work | はは-は まいにち はたらきます。 | أمي تعمل كل يوم. | My mother works every day. | 🛠️
+べんきょうします | يدرس، أدرس | study | わたし-は まいにち べんきょうします。 | أدرس كل يوم. | I study every day. | ✏️
+よみます | يقرأ، أقرأ | read | うち-で ほん-を よみます。 | أقرأ كتابًا في البيت. | I read a book at home. | 📖
+かきます | يكتب، أكتب | write | ここ-に なまえ-を かきます。 | أكتب الاسم هنا. | I write my name here. | ✍️
+ききます | يسمع، يسأل | listen, ask | にほん-の うた-を ききます。 | أسمع أغنية يابانية. | I listen to a Japanese song. | 👂
+はなします | يتكلم، أتكلم | speak, talk | けんさん-は えいご-を はなします。 | كِن يتكلم الإنجليزية. | Ken speaks English. | 💬
+みます | يشاهد، يرى | watch, see | うち-で テレビ-を みます。 | أشاهد التلفاز في البيت. | I watch TV at home. | 📺
+たべます | يأكل، آكل | eat | ちち-は よく さかな-を たべます。 | أبي يأكل السمك كثيرًا. | My father often eats fish. | 🍽️
+のみます | يشرب، أشرب | drink | まいにち コーヒー-を のみます。 | أشرب القهوة كل يوم. | I drink coffee every day. | ☕
+かいます | يشتري، أشتري | buy | スーパー-で やさい-を かいます。 | أشتري الخضار من السوبرماركت. | I buy vegetables at the supermarket. | 🛒
+つくります | يصنع، يعدّ | make | あね-は ケーキ-を つくります。 | أختي الكبرى تعدّ كعكة. | My older sister makes a cake. | 🍰
+します | يفعل، أفعل | do | うち-で しゅくだい-を します。 | أحلّ الواجب في البيت. | I do my homework at home. | ✅
+* わたし-は コーヒー-を {のみません}。 | أنا لا أشرب القهوة. | I don't drink coffee.
+* あした、 なに-を {します}-か。 | ماذا ستفعل غدًا؟ | What are you going to do tomorrow?
+* けんさん-は アラビアご-を {はなしません}。 | كِن لا يتكلم العربية. | Ken doesn't speak Arabic.
+* いつも どこ-で ほん-を {かいます}-か。 | من أين تشتري الكتب عادةً؟ | Where do you usually buy books?
+* ともだち-と にほん-の アニメ-を {みます}。 | أشاهد الأنمي الياباني مع صديقي. | I watch Japanese anime with a friend.
+* まいにち ノート-に ひらがな-を {かきます}。 | أكتب الهيراغانا في الدفتر كل يوم. | I write hiragana in my notebook every day.
+
+@lesson S2 | ひらがな：が・ば・きゃ・っ | الهيراغانا: が و ば و きゃ و っ | Hiragana: が, ば, きゃ and っ
+intro | علامتان صغيرتان تغيّران صوت الحروف التي نعرفها، وحروف صغيرة تركّب أصواتًا جديدة. وبهذا نقرأ كل الهيراغانا. | Two small marks change the sound of letters we know, and small letters build new sounds. After this we can read all hiragana.
+sum | نقرأ الآن أي كلمة بالهيراغانا: がっこう، びょういん، きって، おちゃ. | We can now read any word in hiragana: がっこう, びょういん, きって, おちゃ.
+# が・ざ・だ・ば・ぱ | نقطتان أو دائرة | Two dots or a circle
+rule | خطّان صغيران فوق الحرف يغيّران صوته: k تصير g: か ← が، و s تصير z: さ ← ざ. | Two small strokes change the sound: k becomes g (か → が), s becomes z (さ → ざ).
+rule | وكذلك t تصير d: た ← だ، و h تصير b: は ← ば. | In the same way t becomes d (た → だ), and h becomes b (は → ば).
+rule | والدائرة الصغيرة تجعل h تصير p: は ← ぱ. | A small circle turns h into p: は → ぱ.
+= が ぎ ぐ げ ご | ga gi gu ge go، مثل الجيم المصرية | ga gi gu ge go, g as in “go”
+= ざ じ ず ぜ ぞ | za ji zu ze zo، و じ = جِ | za ji zu ze zo, じ as in “jeep”
+= だ ぢ づ で ど | da ji zu de do، و ぢ و づ نادرتان | da ji zu de do; ぢ and づ are rare
+= ば び ぶ べ ぼ | ba bi bu be bo، مثل الباء | ba bi bu be bo, b as in “bed”
+= ぱ ぴ ぷ ぺ ぽ | pa pi pu pe po كما في pen | pa pi pu pe po, p as in “pen”
+> これ-は だれ-の めがね-です-か。 | نظارة مَن هذه؟ | Whose glasses are these?
+> わたし-の かぎ-は どこ-です-か。 | أين مفتاحي؟ | Where is my key?
+? か___ 🔑 | ぎ / き / ぐ | المفتاح: かぎ. أما かき فهي الكاكا. | Key: かぎ. かき is a persimmon.
+? み___ 💧 | ず / す / ぐ | الماء: みず. | Water: みず.
+? ___んわ 📞 | で / て / ど | الهاتف: でんわ. | Telephone: でんわ.
+? ___うし 🎩 | ぼ / ほ / ぽ | القبعة: ぼうし. | Hat: ぼうし.
+? えん___つ ✏️ | ぴ / び / ひ | قلم الرصاص: えんぴつ. | Pencil: えんぴつ.
+? りん___ 🍎 | ご / こ / ぐ | التفاحة: りんご. | Apple: りんご.
+# きゃ・っ・おう | الحروف الصغيرة والمدّ | Small letters, long vowels
+rule | حرف كبير مع ゃ ゅ ょ صغيرة = مقطع واحد: き و ゃ = きゃ (kya). | A letter + small ゃ ゅ ょ is one beat: き and ゃ = きゃ (kya).
+rule | حرف っ الصغير مثل الشدّة العربية: きって = kitte. | Small っ doubles the next consonant, with a tiny stop: きって = kitte.
+rule | المدّ يغيّر المعنى: おばさん عمّة أو خالة، おばあさん جدّة. | A long vowel changes the meaning: おばさん is an aunt, おばあさん a grandmother.
+= きゃ きゅ きょ | kya kyu kyo، ومثلها ぎゃ و りゃ و ひゃ | kya kyu kyo, and so ぎゃ, りゃ, ひゃ
+= しゃ しゅ しょ | sha shu sho، حرف الشين | sha shu sho, as in “shop”
+= ちゃ ちゅ ちょ | cha chu cho | cha chu cho, as in “chop”
+= じゃ じゅ じょ | ja ju jo، حرف الجيم | ja ju jo, as in “job”
+= っ | وقفة قصيرة، مثل الشدّة | a short stop: the next consonant is doubled
+= おう | ō: حرف う بعد o يطيلها | ō: う after an o makes it long
+> きょう-は がっこう-で べんきょうします。 | اليوم أدرس في المدرسة. | Today I'm studying at school.
+> この きって-は ひゃくえん-です。 | هذا الطابع بمئة ين. | This stamp is a hundred yen.
+? き___て 📮 | っ / つ / う | الطابع: きって، بحرف っ صغير. | Stamp: きって, with a small っ.
+? び___ういん 🏥 | ょ / よ / ゅ | المستشفى: びょういん، بحرف ょ صغير. | Hospital: びょういん, with a small ょ.
+? がっこ___ 🏫 | う / お / っ | نطيل o بحرف う: がっこう. | う makes the o long: がっこう.
+? い___しょに 👫 | っ / つ / う | معًا: いっしょに. | Together: いっしょに.
+? じし___ 📚 | ょ / よ / ゃ | القاموس: じしょ. | Dictionary: じしょ.
+? おか___さん 👩 | あ / う / っ | نطيل a بحرف あ: おかあさん. | あ makes the a long: おかあさん.
+# よみましょう | لنقرأ | Let's read
+rule | عند っ نتوقف لحظة ثم نلفظ الحرف بعدها بقوة: ざっし = zasshi. | At っ hold your breath for a beat, then say the next letter: ざっし = zasshi.
+rule | أعطِ المدّ مقطعًا كاملًا: びょうき = byo-u-ki. | Give a long vowel its full extra beat: びょうき = byo-u-ki.
+- がっこう | مدرسة (gakkō) | school (gakkō)
+- おちゃ | شاي (ocha) | tea (ocha)
+- きっぷ | تذكرة (kippu) | ticket (kippu)
+- でんしゃ | قطار (densha) | train (densha)
+- ざっし | مجلة (zasshi) | magazine (zasshi)
+- びょうき | مرض (byōki) | illness (byōki)
+> でんしゃ-で いつも ざっし-を よみます。 | أقرأ المجلات دائمًا في القطار. | I always read magazines on the train.
+> ともだち-と いっしょに おちゃ-を のみます。 | أشرب الشاي مع صديقي. | I drink tea together with a friend.
+? これ-は ___-です。 🍵 | おちゃ / おちや / おさら | الشاي: おちゃ، بحرف ゃ صغير. | Tea: おちゃ, with a small ゃ.
+? これ-は ___-です。 🚃 | でんしゃ / でんわ / ざっし | القطار: でんしゃ. | Train: でんしゃ.
+? これ-は ___-です。 🎫 | きっぷ / きって / びょうき | التذكرة: きっぷ. أما きって فهي الطابع. | Ticket: きっぷ. きって is a stamp.
+? おば___さん 👵 | あ / っ / ん | الجدّة: おばあさん، بمدّ طويل. | Grandmother: おばあさん, with a long a.
+? ___-で べんきょうします。 🏫 | がっこう / がこう / かっこう | المدرسة: がっこう. | School: がっこう.
+? ざ___し 📰 | っ / つ / ゃ | المجلة: ざっし، بحرف っ صغير. | Magazine: ざっし, with a small っ.
+
+@lesson G1 | 〜ます・〜ません | الفعل: أفعل ولا أفعل | Verbs: I do, I don't
+intro | أول الأفعال: كيف نثبتها وننفيها، وأين نضع المفعول به والمكان في الجملة. | Our first verbs: how to say yes and no with them, and where the object and the place go.
+sum | الفعل في الآخر: ほんを よみます。 النفي: よみません。 المفعول بـ を، ومكان الفعل بـ で. | The verb comes last: ほんを よみます。 Negative: よみません。 を marks the object, で the place.
+# よみます・よみません | أقرأ، لا أقرأ | I read, I don't read
+rule | الفعل في آخر الجملة، ولا يتغيّر مع أنا وأنت وهو: たべます = آكل، تأكل، يأكل. | The verb comes last and is the same for every person: たべます = I eat, you eat, he eats.
+rule | للنفي نغيّر ます إلى ません: のみます ← のみません。 وللسؤال نضيف か. | For “not”, ます becomes ません: のみます → のみません。 Add か for a question.
+rule | صيغة ます للعادة وللمستقبل: まいにち よみます。 あした よみます。 | ます is for habits and for the future: まいにち よみます。 あした よみます。
+- たべます。 | آكل، سآكل. | I eat, I'll eat.
+- たべません。 | لا آكل. | I don't eat.
+- たべます-か。 | هل تأكل؟ | Do you eat?
+- あした はたらきます。 | سأعمل غدًا. | I'll work tomorrow.
+= 〜ません | نفي الفعل في الحاضر والمستقبل | “not”, present and future
+> わたし-は まいにち にほんご-を べんきょうします。 | أدرس اليابانية كل يوم. | I study Japanese every day.
+> けんさん-は あさ コーヒー-を のみません。 | كِن لا يشرب القهوة صباحًا. | Ken doesn't drink coffee in the morning.
+? – おちゃ-を のみます-か。 – いいえ、 ___。 | のみません / のみます / おちゃ-です | الجواب «لا»: のみません. | The answer is “no”: のみません.
+? – この ほん-を よみます-か。 – はい、 ___。 | よみます / よみません / ほん-です | الجواب «نعم»: よみます. | The answer is “yes”: よみます.
+? わたし-は アラビアご-を はなし___。 | ます / です / は | الفعل ينتهي بـ ます، لا بـ です. | A verb ends in ます, not です.
+? まいにち ほん-を ___。 | よみます / ほん-です / のみます | الفعل المناسب للكتاب: よみます. | The verb that goes with a book: よみます.
+? – あした はたらきます-___。 – はい、 はたらきます。 | か / は / を | السؤال ينتهي بـ か. | A question ends in か.
+? あした ともだち-と テレビ-を ___。 | みます / のみます / かきます | للمستقبل أيضًا نقول ます: みます. | ます is for the future too: みます.
+# ほん-を よみます | أقرأ كتابًا | I read a book
+rule | بعد المفعول به نضع を، ونلفظها o: ほんを よみます。 | を follows the object of the verb and is said “o”: ほんを よみます。
+rule | الترتيب: من؟ ثم ماذا؟ ثم الفعل: わたしは みずを のみます。 | The order is who, what, verb: わたしは みずを のみます。
+rule | نسأل عن المفعول: なにを たべますか。 | We ask for the object with なにを: なにを たべますか。
+- なに-を のみます-か。 | ماذا تشرب؟ | What will you drink?
+- パン-を たべます。 | آكل الخبز. | I eat bread.
+- てがみ-を かきます。 | أكتب رسالة. | I write a letter.
+- なに-も たべません。 | لا آكل شيئًا. | I don't eat anything.
+= を | تأتي بعد المفعول به، وتُلفظ o | follows the object, said “o”
+> いもうと-は まいにち ぎゅうにゅう-を のみます。 | أختي الصغرى تشرب الحليب كل يوم. | My little sister drinks milk every day.
+> きょう-は うち-で なに-を つくります-か。 | ماذا ستعدّ اليوم في البيت؟ | What are you making at home today?
+? わたし-は まいにち やさい-___ たべます。 | を / で / か | المفعول به: を. | The object takes を.
+? – ___-を のみます-か。 – みず-を のみます。 | なに / どこ / だれ | نسأل عن الشيء: なに. | We ask what: なに.
+? だいがく-で にほんご-を ___。 | べんきょうします / のみます / たべます | ندرس اللغة: べんきょうします. | We study a language: べんきょうします.
+? ともだち-に ___-を かきます。 ✉️ | てがみ / みず / コーヒー | نكتب رسالة: てがみ. | We write a letter: てがみ.
+? いもうと-は うち-で テレビ-を ___。 | みます / よみます / のみます | نشاهد التلفاز: みます. | We watch TV: みます.
+? あね-___ ケーキ-を つくります。 | は / を / で | من يفعل: あねは، وماذا: ケーキを. | Who does it: あねは. What: ケーキを.
+# うち-で たべます | آكل في البيت | I eat at home
+rule | المكان الذي يحدث فيه الفعل نضع بعده で: うちで たべます。 | The place where something is done takes で: うちで たべます。
+rule | نسأل عن المكان: どこで たべますか。 | We ask for the place with どこで: どこで たべますか。
+rule | مع شخص نقول と: ともだちと たべます = آكل مع صديقي. | “With” a person is と: ともだちと たべます = I eat with a friend.
+- どこ-で べんきょうします-か。 | أين تدرس؟ | Where do you study?
+- としょかん-で よみます。 | أقرأ في المكتبة. | I read in the library.
+- かぞく-と たべます。 | آكل مع عائلتي. | I eat with my family.
+- ひとりで べんきょうします。 | أدرس وحدي. | I study alone.
+= で | مكان حدوث الفعل | the place where it happens
+> わたし-は としょかん-で にほんご-の ほん-を よみます。 | أقرأ كتابًا يابانيًا في المكتبة. | I read a Japanese book in the library.
+> けんさん-は かぞく-と うち-で テレビ-を みます。 | كِن يشاهد التلفاز في البيت مع عائلته. | Ken watches TV at home with his family.
+? としょかん-___ ほん-を よみます。 | で / を / と | المكان الذي يحدث فيه الفعل: で. | The place where it happens: で.
+? – ___-で べんきょうします-か。 – うち-で します。 | どこ / なに / だれ | نسأل عن المكان: どこで. | We ask for the place: どこで.
+? ともだち-___ ひるごはん-を たべます。 | と / を / か | «مع» شخص: と. | “With” a person: と.
+? カフェ-で コーヒー-___ のみます。 | を / で / と | القهوة هي المفعول به: を. | Coffee is the object: を.
+? ___-で やさい-を かいます。 | スーパー / やさい / ともだち | قبل で مكان: スーパー. | A place comes before で: スーパー.
+? – だれ-___ はなします-か。 – せんせい-と はなします。 | と / で / を | «مع مَن»: だれと. | “With whom”: だれと.
+
+@lesson R1 | よみもの：ハーリドさん-の しごと | نص للقراءة: عمل خالد | Reading: Khalid's job
+intro | خالد مهندس في عمّان، ويحكي لنا ماذا يفعل كل يوم في العمل وفي البيت. | Khalid is an engineer in Amman. He tells us what he does every day at work and at home.
+sum | فهمنا يوم خالد، وصرنا نقول متى نفعل الشيء: あさ، ひる، よる. | We understood Khalid's day and can say when we do things: あさ, ひる, よる.
+# ハーリドさん-の しごと | عمل خالد | Khalid's job
+rule | في كل جملة ابحث عن الفعل في آخرها أولًا، ثم اسأل: ماذا؟ أين؟ | In each sentence look first for the verb at the end, then ask: what? where?
+- まいにち | كل يوم | every day
+- メール | رسالة إلكترونية | email
+- ひる | الظهر | noon, midday
+- よる | الليل، ليلًا | evening, night
+> わたし-は ハーリド-です。 エンジニア-です。 | أنا خالد. أنا مهندس. | I'm Khalid. I'm an engineer.
+> まいにち アンマン-の かいしゃ-で はたらきます。 | أعمل كل يوم في شركة في عمّان. | I work at a company in Amman every day.
+> しごと-は いそがしい-です。 とても おもしろい-です。 | عملي كثير، وهو ممتع جدًا. | I'm busy at work. It is very interesting.
+> かいしゃ-で えいご-を はなします。 メール-も かきます。 | في الشركة أتكلم الإنجليزية، وأكتب رسائل إلكترونية أيضًا. | At work I speak English. I also write emails.
+> ひる、 ともだち-と カフェ-で パン-を たべます。 | ظهرًا آكل الخبز مع صديقي في مقهى. | At noon I eat bread with a friend in a café.
+> よる、 うち-で にほんご-を べんきょうします。 | ليلًا أدرس اليابانية في البيت. | In the evening I study Japanese at home.
+> テレビ-は みません。 にほん-の ほん-を よみます。 | لا أشاهد التلفاز. أقرأ كتبًا يابانية. | I don't watch TV. I read Japanese books.
+? ハーリドさん-は ___-です。 | エンジニア / いしゃ / せんせい | يقول: エンジニアです. | He says: エンジニアです.
+? ハーリドさん-の かいしゃ-は ___-です。 | アンマン / にほん / カフェ | الشركة في عمّان. | The company is in Amman.
+? かいしゃ-で ___-を はなします。 | えいご / にほんご / フランスご | في العمل يتكلم الإنجليزية. | At work he speaks English.
+? ひる、 ___-で パン-を たべます。 | カフェ / うち / がっこう | ظهرًا يأكل في مقهى. | At noon he eats in a café.
+? よる、 うち-で ___。 | べんきょうします / はたらきます / てがみ-を かきます | ليلًا يدرس اليابانية في البيت. | In the evening he studies at home.
+? ハーリドさん-は テレビ-を ___。 | みません / みます / よみます | يقول: テレビは みません. | He says: テレビは みません.
+# あさ、 ひる、 よる | صباحًا، ظهرًا، ليلًا | Morning, noon and night
+rule | كلمات الوقت あさ، ひる، よる، まいにち لا تحتاج أداة: よる、 べんきょうします。 | あさ, ひる, よる and まいにち need no particle: よる、 べんきょうします。
+rule | في النفي كثيرًا ما تأخذ は مكان を: テレビは みません。 | In negative sentences は often takes the place of を: テレビは みません。
+rule | لنضيف شيئًا آخر نضع も مكان を: メールも かきます。 | To add another thing, も takes the place of を: メールも かきます。
+- あさ、 なに-を たべます-か。 | ماذا تأكل صباحًا؟ | What do you eat in the morning?
+- よる、 はたらきません。 | لا أعمل ليلًا. | I don't work at night.
+- おちゃ-も のみます。 | أشرب الشاي أيضًا. | I drink tea too.
+- まいにち します。 | أفعله كل يوم. | I do it every day.
+> あさ、 うち-で パン-と たまご-を たべます。 | صباحًا آكل في البيت خبزًا وبيضًا. | In the morning I eat bread and eggs at home.
+> わたし-は よる コーヒー-は のみません。 | أنا لا أشرب القهوة ليلًا. | I don't drink coffee at night.
+? パン-を たべます。 たまご-___ たべます。 | も / か / で | نضيف شيئًا آخر: も. | We add another thing: も.
+? ___、 うち-で べんきょうします。 | よる / よる-を / よる-か | كلمة よる بلا أداة. | よる needs no particle.
+? – あさ、 ___-を たべます-か。 – パン-を たべます。 | なに / どこ / だれ | نسأل عن الطعام: なにを. | We ask what: なにを.
+? わたし-は まいにち ___。 とても いそがしい-です。 | はたらきます / はたらきません / しごと-です-か | مشغول، إذن يعمل كل يوم. | He is busy, so he works every day.
+? コーヒー-は ___。 おちゃ-を のみます。 | のみません / みます / たべます | يشرب الشاي لا القهوة: のみません. | He drinks tea, not coffee: のみません.
+? ともだち-と いっしょに にほんご-を ___。 | はなします / のみます / たべます | نتكلم اللغة: はなします. | We speak a language: はなします.
+
+@lesson Q1 | まとめ 5か | مراجعة الوحدة 5 | Review: unit 5
+intro | مراجعة المهن والأفعال، والأدوات を و で و と، والحروف ذات النقطتين والحروف الصغيرة. | Review of jobs and verbs, the particles を, で and と, and the letters with marks and small letters.
+sum | راجعنا الوحدة 5. التالي: الساعة والأيام والمواعيد، وأول حروف الكاتاكانا. | Unit 5 reviewed. Next: the time, days and appointments, and our first katakana.
+words
+# うち-で ほん-を よみます | الفعل وأدواته | The verb and its particles
+rule | الفعل آخر الجملة: たべます، والنفي: たべません، والسؤال: たべますか。 | The verb comes last: たべます, not: たべません, question: たべますか。
+rule | を للمفعول به، で لمكان الفعل، と بمعنى «مع». | を marks the object, で the place of the action, と means “with”.
+- おしごと-は なん-です-か。 | ما عمل حضرتك؟ | What is your job?
+- なに-を します-か。 | ماذا ستفعل؟ | What are you going to do?
+- どこ-で はたらきます-か。 | أين تعمل؟ | Where do you work?
+- テレビ-は みません。 | لا أشاهد التلفاز. | I don't watch TV.
+> わたし-は まいにち だいがく-で えいご-を べんきょうします。 | أدرس الإنجليزية في الجامعة كل يوم. | I study English at the university every day.
+> サラさん-は さかな-を たべません。 | سارة لا تأكل السمك. | Sara doesn't eat fish.
+? びょういん-___ はたらきます。 かんごし-です。 | で / を / と | مكان العمل: で. | The place of work: で.
+? てがみ-___ かきます。 | を / で / と | المفعول به: を. | The object: を.
+? – コーヒー-を のみます-か。 – いいえ、 コーヒー-は ___。 | のみません / のみます / たべません | نشرب القهوة، والجواب «لا»: のみません. | We drink coffee, and the answer is “no”: のみません.
+? かぞく-___ うち-で ごはん-を たべます。 | と / を / か | «مع» العائلة: と. | “With” the family: と.
+? あに-は びょういん-の ___-です。 | いしゃ / かいしゃ / こうじょう | الطبيب: いしゃ. أما かいしゃ فهي الشركة. | Doctor: いしゃ. かいしゃ is a company.
+? スーパー-で やさい-を ___。 | かいます / かきます / ききます | نشتري الخضار: かいます. | We buy vegetables: かいます.
+? き___ぷ 🎫 | っ / つ / ゃ | التذكرة: きっぷ. | Ticket: きっぷ.
+? ___んしゃ 🚃 | で / て / ど | القطار: でんしゃ. | Train: でんしゃ.

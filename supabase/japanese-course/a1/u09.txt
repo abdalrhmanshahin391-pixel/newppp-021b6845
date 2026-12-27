@@ -1,0 +1,219 @@
+@unit 9 | البيت | The home
+
+@words W1 | غرف البيت | Rooms and building
+家[いえ] | بيت، منزل | house, home | ここ-は 私[わたし]-の 家[いえ]-です。 | هنا بيتي. | This is my house. | 🏠
+部屋[へや] | غرفة | room | 私[わたし]-の 部屋[へや]-は 小[ちい]さい-です。 | غرفتي صغيرة. | My room is small. | 🚪
+マンション | شقة في عمارة حديثة | flat in a modern block | けんさん-の マンション-は 新[あたら]しい-です。 | شقة كِن جديدة. | Ken's flat is new. | 🏢
+台所[だいどころ] | مطبخ | kitchen | 台所[だいどころ]-で お茶[ちゃ]-を 飲[の]みます。 | أشرب الشاي في المطبخ. | I drink tea in the kitchen. | 🍳
+リビング | غرفة الجلوس | living room | リビング-で テレビ-を 見[み]ます。 | أشاهد التلفاز في غرفة الجلوس. | I watch TV in the living room. | 📺
+お風呂[ふろ] | حمّام (للاستحمام) | bath, bathroom | お風呂[ふろ]-は 大[おお]きい-です。 | الحمّام كبير. | The bathroom is big. | 🛁
+玄関[げんかん] | مدخل البيت | entrance hall | 玄関[げんかん]-は きれい-です。 | مدخل البيت نظيف. | The entrance hall is clean. | 👞
+庭[にわ] | حديقة البيت | garden, yard | これ-は 祖母[そぼ]-の 庭[にわ]-です。 | هذه حديقة جدتي. | This is my grandmother's garden. | 🌳
+階段[かいだん] | درج، سلّم | stairs | 階段[かいだん]-は どこ-です-か。 | أين الدرج؟ | Where are the stairs? | 🪜
+エレベーター | مصعد | lift, elevator | エレベーター-は あそこ-です。 | المصعد هناك. | The lift is over there. | 🛗
+ベランダ | شرفة | balcony | ベランダ-は 広[ひろ]い-です。 | الشرفة واسعة. | The balcony is spacious. | 🪴
+屋根[やね] | سقف البيت من الخارج | roof | あの 家[いえ]-の 屋根[やね]-は 赤[あか]い-です。 | سقف ذلك البيت أحمر. | The roof of that house is red. | 🛖
+* 私[わたし]-の {家[いえ]}-は 駅[えき]-の 近[ちか]く-です。 | بيتي قريب من المحطة. | My house is near the station.
+* 母[はは]-は {台所[だいどころ]}-で 料理[りょうり]-を します。 | أمي تطبخ في المطبخ. | My mother cooks in the kitchen.
+* {部屋[へや]}-で 日本語[にほんご]-を 勉強[べんきょう]します。 | أدرس اليابانية في غرفتي. | I study Japanese in my room.
+* すみません、 {エレベーター}-は どこ-です-か。 | عفوًا، أين المصعد؟ | Excuse me, where is the lift?
+* 私[わたし]-は {ベランダ}-で コーヒー-を 飲[の]みます。 | أشرب القهوة في الشرفة. | I drink coffee on the balcony.
+* 日曜日[にちようび]-は {庭[にわ]}-で 本[ほん]-を 読[よ]みます。 | يوم الأحد أقرأ في الحديقة. | On Sundays I read in the garden.
+
+@lesson S1 | 私[わたし]-の 家[いえ] | بيتي | My home
+intro | نصف بيتنا: أين هو، وكم غرفة فيه، وهل هو كبير أو صغير. ونتعلّم كيف نستقبل ضيفًا عند الباب. | We describe our home: where it is, how many rooms it has and whether it is big or small. We also learn to welcome a guest at the door.
+sum | صرنا نقول: 私の 家は 2階です。 部屋は 三つ あります。 ونستقبل الضيف: どうぞ、 上がって ください。 | We can say: 私の 家は 2階です。 部屋は 三つ あります。 And welcome a guest: どうぞ、 上がって ください。
+# どんな 家[いえ]-です-か | كيف بيتك؟ | What is your home like?
+rule | نسأل عن الوصف بـ どんな قبل الاسم: どんな 家ですか。 = كيف هو البيت؟ | どんな before a noun asks for a description: どんな 家ですか。 = What is the house like?
+rule | نعدّ الغرف بـ 一[ひと]つ، 二つ، 三つ: 部屋は 三つ あります. | We count rooms with 一[ひと]つ, 二つ, 三つ: 部屋は 三つ あります。
+rule | الطابق 階[かい]، والطابق الأرضي عند اليابانيين هو الأول: 1階. | A floor is 階[かい]. The ground floor counts as the first floor in Japan: 1階.
+- 広[ひろ]い-です。 | واسع. | It's spacious.
+- 狭[せま]い-です。 | ضيّق. | It's small, there is little space.
+- 古[ふる]い-です。 | قديم. | It's old.
+- 私[わたし]-の 家[いえ]-は 2階[にかい]-です。 | بيتي في الطابق الثاني. | My home is on the second floor.
+- 部屋[へや]-は 三[みっ]つ あります。 | فيه ثلاث غرف. | It has three rooms.
+> 私[わたし]-の 部屋[へや]-は ちょっと 狭[せま]い-です。 | غرفتي ضيّقة قليلًا. | My room is a little small.
+> オマルさん-の 家[いえ]-は 3階[さんがい]-です。 | بيت عمر في الطابق الثالث. | Omar's home is on the third floor.
+? – ___ 家[いえ]-です-か。 – 広[ひろ]い-です。 | どんな / だれ / いつ | الجواب وصف (واسع)، إذن السؤال どんな. | The answer describes it (spacious), so we ask どんな.
+? 部屋[へや]-は 二[ふた]つ ___。 リビング-と 台所[だいどころ]-です。 | あります / 飲[の]みます / 見[み]ます | عدد الغرف مع あります. | The number of rooms goes with あります.
+? 部屋[へや]-は ___-です-か。 – 三[みっ]つ-です。 | いくつ / だれ / どこ | نسأل عن العدد بـ いくつ. | We ask how many with いくつ.
+? 私[わたし]-の 部屋[へや]-は とても 小[ちい]さい-です。 ___-です。 | 狭[せま]い / 広[ひろ]い / 新[あたら]しい | الغرفة الصغيرة ضيّقة: 狭い. | A very small room is 狭い.
+? この 家[いえ]-は 100-年前[ねんまえ]-の 家[いえ]-です。 とても ___-です。 | 古[ふる]い / 新[あたら]しい / おいしい | عمره مئة سنة، إذن قديم: 古い. | It is a hundred years old, so 古い.
+? 2-の 次[つぎ]-は 3-です。 2階[にかい]-の 上[うえ]-は ___-です。 | 3階[さんがい] / 1階[いっかい] / 2階[にかい] | فوق الطابق الثاني الطابق الثالث: 3階. | Above the second floor is the third: 3階.
+# どうぞ、 上[あ]がって ください | تفضّل بالدخول | Please come in
+rule | عند الباب ينادي الضيف: ごめんください。 ويقول وهو يدخل: おじゃまします。 | A guest calls at the door: ごめんください。 and says おじゃまします。 on going in.
+rule | صاحب البيت يقول: どうぞ、 上がって ください。 وفي المدخل نخلع الحذاء. | The host says: どうぞ、 上がって ください。 Shoes come off in the entrance hall.
+rule | عند العودة إلى البيت: ただいま، والجواب: おかえりなさい. | Coming home we say ただいま, and the answer is おかえりなさい.
+- おじゃまします。 | عن إذنكم (عند دخول بيت غيرنا). | May I come in? (entering someone's home)
+- どうぞ、 上[あ]がって ください。 | تفضّل بالدخول. | Please come in.
+- ただいま。 | عدتُ إلى البيت. | I'm home.
+- おかえりなさい。 | أهلًا بعودتك. | Welcome back.
+- いって きます。 | أنا خارج، إلى اللقاء. | I'm off, see you later.
+> こちら-は リビング-です。 どうぞ。 | هذه غرفة الجلوس، تفضّل. | This is the living room. Please.
+> お茶[ちゃ]-を どうぞ。 | تفضّل الشاي. | Please have some tea.
+? 友達[ともだち]-の 家[いえ]-です。 玄関[げんかん]-で 「___。」 | おじゃまします / ただいま / おかえりなさい | ندخل بيت غيرنا: おじゃまします. | We go into someone else's home: おじゃまします.
+? – ただいま。 – ___。 | おかえりなさい / おじゃまします / いただきます | الجواب على ただいま هو おかえりなさい. | The answer to ただいま is おかえりなさい.
+? 学校[がっこう]-から 帰[かえ]ります。 玄関[げんかん]-で 「お母[かあ]さん、 ___。」 | ただいま / いって きます / おじゃまします | نعود إلى بيتنا: ただいま. | We come back to our own home: ただいま.
+? 朝[あさ]-です。 学校[がっこう]-へ 行[い]きます。 「お母[かあ]さん、 ___。」 | いって きます / ただいま / おかえりなさい | نخرج من البيت: いって きます. | We are leaving home: いって きます.
+? – おじゃまします。 – どうぞ、 ___ ください。 | 上[あ]がって / 飲[の]んで / 書[か]いて | ندعو الضيف إلى الدخول: 上がって ください. | We ask the guest in: 上がって ください.
+? お茶[ちゃ]-です。 ___。 | どうぞ / おじゃまします / ただいま | نقدّم شيئًا للضيف: どうぞ. | We offer something to a guest: どうぞ.
+
+@words W2 | الأثاث والأجهزة | Furniture and appliances
+ベッド | سرير | bed | この ベッド-は 大[おお]きい-です。 | هذا السرير كبير. | This bed is big. | 🛏️
+ソファ | أريكة | sofa | リビング-に ソファ-が あります。 | في غرفة الجلوس أريكة. | There is a sofa in the living room. | 🛋️
+テーブル | طاولة | table | 新[あたら]しい テーブル-を 買[か]います。 | سأشتري طاولة جديدة. | I'm going to buy a new table. | 🍽️
+本棚[ほんだな] | رفّ كتب، مكتبة | bookcase | 部屋[へや]-に 本棚[ほんだな]-が あります。 | في الغرفة رفّ كتب. | There is a bookcase in the room. | 📚
+冷蔵庫[れいぞうこ] | ثلاجة | fridge | 冷蔵庫[れいぞうこ]-は 台所[だいどころ]-です。 | الثلاجة في المطبخ. | The fridge is in the kitchen. | 🧊
+洗濯機[せんたくき] | غسّالة ملابس | washing machine | 洗濯機[せんたくき]-は いくら-です-か。 | بكم الغسّالة؟ | How much is the washing machine? | 🧺
+電子[でんし]レンジ | ميكروويف | microwave | 台所[だいどころ]-に 電子[でんし]レンジ-が あります。 | في المطبخ ميكروويف. | There is a microwave in the kitchen. | 🍲
+エアコン | مكيّف هواء | air conditioner | 私[わたし]-の 部屋[へや]-に エアコン-は ありません。 | لا يوجد مكيّف في غرفتي. | There is no air conditioner in my room. | ❄️
+カーテン | ستارة | curtain | この カーテン-は きれい-です-ね。 | هذه الستارة جميلة، أليس كذلك؟ | This curtain is pretty, isn't it? | 🪟
+鏡[かがみ] | مرآة | mirror | 玄関[げんかん]-に 鏡[かがみ]-が あります。 | في المدخل مرآة. | There is a mirror in the entrance hall. | 🪞
+引[ひ]き出[だ]し | دُرج، جارور | drawer | 引[ひ]き出[だ]し-は 三[みっ]つ あります。 | توجد ثلاثة أدراج. | There are three drawers. | 🗄️
+掃除機[そうじき] | مكنسة كهربائية | vacuum cleaner | これ-は 新[あたら]しい 掃除機[そうじき]-です。 | هذه مكنسة كهربائية جديدة. | This is a new vacuum cleaner. | 🧹
+* 牛乳[ぎゅうにゅう]-は {冷蔵庫[れいぞうこ]}-に あります。 | الحليب في الثلاجة. | The milk is in the fridge.
+* 私[わたし]-は {ソファ}-で 本[ほん]-を 読[よ]みます。 | أقرأ كتابًا على الأريكة. | I read a book on the sofa.
+* リナさん-の 部屋[へや]-に {鏡[かがみ]}-は あります-か。 | هل توجد مرآة في غرفة لينا؟ | Is there a mirror in Lina's room?
+* この {テーブル}-は 5000-円[えん]-です。 | هذه الطاولة بخمسة آلاف ين. | This table is 5000 yen.
+* {エアコン}-は リビング-に あります。 | المكيّف في غرفة الجلوس. | The air conditioner is in the living room.
+* 鍵[かぎ]-は {引[ひ]き出[だ]し}-に あります。 | المفتاح في الدُّرج. | The key is in the drawer.
+
+@lesson G1 | あります・います | يوجد: あります و います | There is: あります and います
+intro | في العربية نقول «يوجد» لكل شيء. في اليابانية فعلان: あります للأشياء والنباتات، و います للناس والحيوانات. | English has one “there is”. Japanese has two verbs: あります for things and plants, います for people and animals.
+sum | المكان مع に، والموجود مع が: 部屋に ベッドが あります。 庭に 猫が います。 والنفي: ありません و いません. | The place takes に and what is there takes が: 部屋に ベッドが あります。 庭に 猫が います。 Negative: ありません, いません.
+# 部屋[へや]-に ベッド-が あります | في الغرفة سرير | There is a bed in the room
+rule | ترتيب الجملة: المكان + に، ثم الشيء + が، ثم あります: 部屋に ベッドが あります. | Order: place + に, then the thing + が, then あります: 部屋に ベッドが あります。
+rule | あります لما لا يتحرّك وحده: الأثاث والبيوت والأشجار. | あります is for what cannot move by itself: furniture, houses, trees.
+rule | لا توجد كلمة تعني «واحد» أو «بعض» هنا: 本が あります = يوجد كتاب أو كتب. | No word for “a” or “some” is needed: 本が あります means there is a book, or there are books.
+- 庭[にわ]-に 木[き]-が あります。 | في الحديقة شجرة. | There is a tree in the garden.
+- 駅[えき]-に エレベーター-が あります。 | في المحطة مصعد. | There is a lift in the station.
+- 冷蔵庫[れいぞうこ]-に 何[なに]-が あります-か。 | ماذا يوجد في الثلاجة؟ | What is there in the fridge?
+- 卵[たまご]-と 牛乳[ぎゅうにゅう]-が あります。 | يوجد بيض وحليب. | There are eggs and milk.
+- エアコン-は ありません。 | لا يوجد مكيّف. | There is no air conditioner.
+> 私[わたし]-の 部屋[へや]-に 本棚[ほんだな]-が あります。 | في غرفتي رفّ كتب. | There is a bookcase in my room.
+> この 家[いえ]-に 階段[かいだん]-は ありません。 | لا يوجد درج في هذا البيت. | There are no stairs in this house.
+? 部屋[へや]-に ベッド-が ___。 | あります / います / 飲[の]みます | السرير شيء: あります. | A bed is a thing: あります.
+? 庭[にわ]-に 大[おお]きい 木[き]-が ___。 | あります / います / 食[た]べます | الشجرة لا تتحرّك: あります. | A tree does not move: あります.
+? 台所[だいどころ]-___ 冷蔵庫[れいぞうこ]-が あります。 | に / を / か | مكان الوجود يأخذ に. | The place where something is takes に.
+? リビング-に ソファ-___ あります。 | が / を / へ | الشيء الموجود يأخذ が. | What is there takes が.
+? – 冷蔵庫[れいぞうこ]-に ___-が あります-か。 – 卵[たまご]-が あります。 | 何[なに] / だれ / いつ | نسأل عن الأشياء بـ 何が. | For things we ask 何が.
+? – 部屋[へや]-に エアコン-は あります-か。 – いいえ、 ___。 | ありません / いません / あります | المكيّف شيء والجواب «لا»: ありません. | An air conditioner is a thing and the answer is “no”: ありません.
+# 庭[にわ]-に 猫[ねこ]-が います | في الحديقة قطة | There is a cat in the garden
+rule | للناس والحيوانات نستعمل います: 部屋に 母が います = أمي في الغرفة. | For people and animals use います: 部屋に 母が います = My mother is in the room.
+rule | النفي いません. ومع النفي نقول كثيرًا は بدل が: 猫は いません. | The negative is いません, and there は often stands in place of が: 猫は いません。
+rule | نسأل عن الناس بـ だれが: 庭に だれが いますか. | For people we ask だれが: 庭に だれが いますか。
+- 庭[にわ]-に 犬[いぬ]-が います。 | في الحديقة كلب. | There is a dog in the garden.
+- 家[いえ]-に 父[ちち]-と 母[はは]-が います。 | أبي وأمي في البيت. | My father and mother are at home.
+- 部屋[へや]-に だれ-が います-か。 | من في الغرفة؟ | Who is in the room?
+- 子[こ]ども-が 二人[ふたり] います。 | يوجد طفلان. | There are two children.
+- 今[いま] だれも いません。 | لا أحد الآن. | Nobody is here now.
+> 台所[だいどころ]-に 田中[たなか]さん-が います。 | السيد تاناكا في المطبخ. | Mr Tanaka is in the kitchen.
+> 私[わたし]-の 家[いえ]-に 猫[ねこ]-は いません。 | لا توجد قطة في بيتي. | There is no cat in my home.
+? 玄関[げんかん]-に けんさん-が ___。 | います / あります / 読[よ]みます | كِن إنسان: います. | Ken is a person: います.
+? 池[いけ]-に 魚[さかな]-が ___。 🐟 | います / あります / 書[か]きます | السمك حيّ في البركة: います. | The fish is alive in the pond: います.
+? – 部屋[へや]-に ___-が います-か。 – 母[はは]-が います。 | だれ / 何[なに] / どこ | الجواب شخص، إذن: だれが. | The answer is a person, so: だれが.
+? 庭[にわ]-に 猫[ねこ]-が います。 犬[いぬ]-は ___。 | いません / ありません / あります | الكلب حيوان: النفي いません. | A dog is an animal: the negative is いません.
+? 家[いえ]-に 今[いま] だれも ___。 私[わたし]-は 一人[ひとり]-です。 | いません / います / ありません | だれも مع النفي = لا أحد. | だれも with a negative = nobody.
+? 椅子[いす]-が 二[ふた]つ あります。 子[こ]ども-が 二人[ふたり] ___。 | います / あります / ください | الأطفال ناس: います، والكراسي أشياء: あります. | Children are people: います. Chairs are things: あります.
+
+@lesson G2 | 上[うえ]・下[した]・中[なか]・前[まえ] | فوق، تحت، داخل، أمام | On, under, in, in front of
+intro | في العربية نقول «فوق الطاولة»: كلمة المكان أولًا. في اليابانية العكس: الطاولة ثم の ثم فوق. | English says “on the table”, place word first. Japanese turns it around: the table, then の, then “top”.
+sum | القاعدة: الاسم + の + كلمة المكان + に: 机の 上[うえ]に 本が あります。 | The pattern: noun + の + place word + に: 机の 上[うえ]に 本が あります。
+# 机[つくえ]-の 上[うえ]-に | فوق المكتب | On the desk
+rule | الاسم أولًا ثم の ثم كلمة المكان: 机の 上[うえ] = فوق المكتب. | Noun first, then の, then the place word: 机の 上[うえ] = on the desk.
+rule | نضع に قبل あります و います: 机の 上[うえ]に 本が あります. | Put に before あります and います: 机の 上[うえ]に 本が あります。
+rule | 中 = داخل: かばんの 中に 鍵が あります. | 中 = inside: かばんの 中に 鍵が あります。
+- 机[つくえ]-の 上[うえ] | فوق المكتب | on the desk
+- ベッド-の 下[した] | تحت السرير | under the bed
+- かばん-の 中[なか] | داخل الحقيبة | in the bag
+- 家[いえ]-の 前[まえ] | أمام البيت | in front of the house
+- 家[いえ]-の 後[うし]ろ | خلف البيت | behind the house
+> 机[つくえ]-の 上[うえ]-に 本[ほん]-が あります。 | فوق المكتب كتاب. | There is a book on the desk.
+> ベッド-の 下[した]-に 猫[ねこ]-が います。 | تحت السرير قطة. | There is a cat under the bed.
+? 冷蔵庫[れいぞうこ]-の ___-に 牛乳[ぎゅうにゅう]-が あります。 🥛 | 中[なか] / 下[した] / 後[うし]ろ | نضع الحليب داخل الثلاجة: 中. | We keep milk inside the fridge: 中.
+? テーブル-___ 上[うえ]-に 花[はな]-が あります。 | の / を / が | بين الاسم وكلمة المكان: の. | Between the noun and the place word: の.
+? 机[つくえ]-の 上[うえ]-___ 本[ほん]-が あります。 | に / を / へ | قبل あります يأخذ المكان に. | Before あります the place takes に.
+? 家[いえ]-の ___-に 車[くるま]-が あります。 家[いえ]-の 後[うし]ろ-に 庭[にわ]-が あります。 | 前[まえ] / 中[なか] / 下[した] | الحديقة خلف البيت، والسيارة أمامه: 前. | The garden is behind the house and the car in front: 前.
+? 屋根[やね]-の ___-に 猫[ねこ]-が います。 🐈 | 上[うえ] / 中[なか] / 前[まえ] | القطة تمشي فوق السقف: 上[うえ]. | The cat is on top of the roof: 上[うえ].
+? 引[ひ]き出[だ]し-の ___-に ペン-が あります。 | 中[なか] / 下[した] / 前[まえ] | نضع القلم داخل الدُّرج: 中. | A pen is kept inside the drawer: 中.
+# 本[ほん]-は どこ-に あります-か | أين الكتاب؟ | Where is the book?
+rule | إذا عرفنا الشيء وسألنا عن مكانه بدأنا به مع は: 本は どこに ありますか. | When we know the thing and ask for its place, it comes first with は: 本は どこに ありますか。
+rule | الجواب: 机の 上[うえ]に あります. أو باختصار: 机の 上[うえ]です. | The answer: 机の 上[うえ]に あります。 or shorter: 机の 上[うえ]です。
+rule | となり بجانب، 近く قرب، 間 بين اثنين: 銀行と 駅の 間. | となり next to, 近く near, 間 between two: 銀行と 駅の 間.
+- 駅[えき]-の 近[ちか]く | قرب المحطة | near the station
+- 銀行[ぎんこう]-の となり | بجانب المصرف | next to the bank
+- 銀行[ぎんこう]-と 駅[えき]-の 間[あいだ] | بين المصرف والمحطة | between the bank and the station
+- 窓[まど]-の 右[みぎ] | يمين النافذة | to the right of the window
+- 窓[まど]-の 左[ひだり] | يسار النافذة | to the left of the window
+> 鍵[かぎ]-は どこ-に あります-か。 | أين المفتاح؟ | Where is the key?
+> サラさん-は 部屋[へや]-の 前[まえ]-に います。 | سارة أمام الغرفة. | Sara is in front of the room.
+? – かばん-は ___-に あります-か。 – ベッド-の 下[した]-に あります。 | どこ / だれ / 何[なに] | الجواب مكان، إذن: どこに. | The answer is a place, so: どこに.
+? – オマルさん-は どこ-に います-か。 – 庭[にわ]-に ___。 | います / あります / 行[い]きます | عمر إنسان وهو الآن في المكان: います. | Omar is a person and is there now: います.
+? 私[わたし]-の 鍵[かぎ]-___ どこ-に あります-か。 | は / を / に | الشيء المعروف الذي نسأل عن مكانه: は. | The known thing whose place we ask for: は.
+? カフェ-は 銀行[ぎんこう]-と 駅[えき]-の ___-に あります。 | 間[あいだ] / 上[うえ] / 中[なか] | بين شيئين: AとBの 間. | Between two things: AとBの 間.
+? 家[いえ]-は 駅[えき]-の ___-です。 駅[えき]-まで 3分[さんぷん]-です。 | 近[ちか]く / 上[うえ] / 下[した] | ثلاث دقائق فقط: 近く = قرب. | Only three minutes: 近く = near.
+? テレビ-の 左[ひだり]-に 本棚[ほんだな]-が あります。 テレビ-の ___-に 窓[まど]-が あります。 | 右[みぎ] / 左[ひだり] / 中[なか] | عكس 左 (يسار) هو 右 (يمين). | The opposite of 左 (left) is 右 (right).
+
+@lesson R1 | 読[よ]み物[もの]：オマルさん-の 部屋[へや] | نص للقراءة: غرفة عمر | Reading: Omar's room
+intro | عمر طالب من عمّان يدرس في كيوتو. يكتب إلى أخته عن غرفته الجديدة. ثم نتعلّم أول أربعة كانجي. | Omar is a student from Amman in Kyoto. He writes to his sister about his new room. Then we learn our first four kanji.
+sum | قرأنا وصف غرفة كاملة، وتعلّمنا: 家، 中، 上[うえ]، 下. | We read a whole room description and learned: 家, 中, 上[うえ], 下.
+# オマルさん-の 部屋[へや] | غرفة عمر | Omar's room
+rule | اقرأ أولًا كل النص، ثم ابحث عن مكان كل شيء: أين المكتب؟ أين القطة؟ | Read the whole text first, then look for the place of each thing: where is the desk, where is the cat?
+rule | に مع あります للوجود، و で مع الفعل: 台所で 料理を します. | に goes with あります, で with an action: 台所で 料理を します。
+- 小[ちい]さい-です-が、 きれい-です。 | صغيرة لكنها جميلة. | It's small but nice.
+- 大家[おおや]さん | صاحب البيت | landlord, landlady
+- 窓[まど]-の 前[まえ] | أمام النافذة | in front of the window
+- いつも | دائمًا | always
+> 私[わたし]-の 部屋[へや]-は 2階[にかい]-です。 小[ちい]さい-です-が、 きれい-です。 | غرفتي في الطابق الثاني. صغيرة لكنها جميلة. | My room is on the second floor. It's small but nice.
+> 窓[まど]-の 前[まえ]-に 机[つくえ]-が あります。 | أمام النافذة مكتب. | There is a desk in front of the window.
+> 机[つくえ]-の 上[うえ]-に 本[ほん]-と 家族[かぞく]-の 写真[しゃしん]-が あります。 | على المكتب كتب وصورة العائلة. | On the desk there are books and a photo of my family.
+> エアコン-は あります-が、 テレビ-は ありません。 | يوجد مكيّف، لكن لا يوجد تلفاز. | There is an air conditioner but no TV.
+> 台所[だいどころ]-は 1階[いっかい]-です。 私[わたし]-は そこ-で 料理[りょうり]-を します。 | المطبخ في الطابق الأول، وهناك أطبخ. | The kitchen is on the first floor. I cook there.
+> 大家[おおや]さん-の 猫[ねこ]-は いつも 私[わたし]-の ベッド-の 下[した]-に います。 | قطة صاحبة البيت دائمًا تحت سريري. | The landlady's cat is always under my bed.
+? オマルさん-の 部屋[へや]-は ___-です。 | 2階[にかい] / 1階[いっかい] / 3階[さんがい] | الغرفة في الطابق الثاني، والمطبخ في الأول. | The room is on the second floor, the kitchen on the first.
+? 机[つくえ]-は 窓[まど]-の ___-に あります。 | 前[まえ] / 後[うし]ろ / 上[うえ] | النص يقول: 窓の 前に 机が あります. | The text says: 窓の 前に 机が あります。
+? 机[つくえ]-の 上[うえ]-に 本[ほん]-と ___-が あります。 | 写真[しゃしん] / テレビ / 鏡[かがみ] | على المكتب صورة العائلة. | The family photo is on the desk.
+? 部屋[へや]-に ___-は ありません。 | テレビ / エアコン / 机[つくえ] | يوجد مكيّف ولا يوجد تلفاز. | There is an air conditioner but no TV.
+? オマルさん-は 1階[いっかい]-で ___-を します。 | 料理[りょうり] / 勉強[べんきょう] / 電話[でんわ] | في الطابق الأول المطبخ، وهناك يطبخ. | The kitchen is on the first floor and he cooks there.
+? 猫[ねこ]-は ベッド-の ___-に います。 | 下[した] / 上[うえ] / 前[まえ] | القطة تحت السرير: 下. | The cat is under the bed: 下.
+# 今日[きょう]-の 漢字[かんじ] | كانجي اليوم | Today's kanji
+rule | الكانجي حرف له معنى. وله غالبًا لفظان: واحد وحده (上[うえ] = うえ) وآخر في الكلمات المركّبة. | A kanji is a sign with a meaning. It often has two readings: one alone (上[うえ] = うえ), another inside compound words.
+rule | نرى اللفظ مكتوبًا فوق الكانجي بحروف صغيرة، فلا تخف منه. | The reading stands above each kanji in small letters, so don't be afraid of them.
+= 家[いえ] | بيت: いえ، や، カ | house: いえ, や, カ
+= 中[なか] | داخل، وسط: なか، チュウ | inside, middle: なか, チュウ
+= 上[うえ] | فوق: うえ، あ(がる)، ジョウ | up, on: うえ, あ(がる), ジョウ
+= 下[した] | تحت: した، さ(がる)، カ | down, under: した, さ(がる), カ
+- 家族[かぞく] | عائلة | family
+- 上着[うわぎ] | سترة | jacket
+- 地下[ちか] | تحت الأرض، طابق سفلي | underground, basement
+- 中学校[ちゅうがっこう] | مدرسة إعدادية | middle school
+> 私[わたし]-の 家族[かぞく]-は アンマン-に います。 | عائلتي في عمّان. | My family is in Amman.
+> スーパー-は 地下[ちか]-に あります。 | السوبرماركت في الطابق السفلي. | The supermarket is in the basement.
+? ここ-は 私[わたし]-の ___-です。 🏠 | 家[いえ] / 中[なか] / 下[した] | البيت: 家. | House: 家.
+? 屋根[やね]-は 家[いえ]-の ___-に あります。 | 上[うえ] / 下[した] / 中[なか] | السقف فوق البيت: 上[うえ]. | The roof is on top of the house: 上[うえ].
+? かばん-の ___-に 本[ほん]-が あります。 🎒 | 中[なか] / 家[いえ] / 上[うえ] | الكتاب داخل الحقيبة: 中. | The book is inside the bag: 中.
+? 「上[うえ]」-の 反対[はんたい]-は 「___」-です。 | 下[した] / 中[なか] / 家[いえ] | عكس «فوق» هو «تحت»: 下. | The opposite of “up” is “down”: 下.
+? 父[ちち]-と 母[はは]-と 私[わたし]-は ___-です。 | 家族[かぞく] / 地下[ちか] / 上着[うわぎ] | الأب والأم والأولاد عائلة: 家族. | Father, mother and children are a family: 家族.
+? 1階[いっかい]-の 下[した]-は ___-です。 | 地下[ちか] / 2階[にかい] / 屋根[やね] | تحت الطابق الأول: 地下. | Below the first floor: 地下.
+
+@lesson Q1 | まとめ 9課[きゅうか] | مراجعة الوحدة 9 | Review: unit 9
+intro | مراجعة غرف البيت والأثاث، و あります و います، وكلمات المكان. | Review of rooms and furniture, あります and います, and place words.
+sum | راجعنا الوحدة 9. التالي: الهوايات، وما نحب وما لا نحب، وكم مرة نفعل الشيء. | Unit 9 reviewed. Next: hobbies, what we like and don't like, and how often we do things.
+words
+# 家[いえ]-の 中[なか] | في داخل البيت | Inside the house
+rule | المكان + に، والشيء أو الشخص + が، ثم あります أو います. | Place + に, thing or person + が, then あります or います.
+rule | كلمة المكان بعد の: 机の 上[うえ]، ベッドの 下. | The place word follows の: 机の 上[うえ], ベッドの 下.
+- 部屋[へや]-に だれ-が います-か。 | من في الغرفة؟ | Who is in the room?
+- 部屋[へや]-に 何[なに]-が あります-か。 | ماذا يوجد في الغرفة؟ | What is there in the room?
+- 家[いえ]-の 前[まえ]-に います。 | هو أمام البيت. | He is in front of the house.
+- 部屋[へや]-は いくつ あります-か。 | كم غرفة فيه؟ | How many rooms are there?
+> ソファ-の 上[うえ]-に 猫[ねこ]-が います。 | على الأريكة قطة. | There is a cat on the sofa.
+> 玄関[げんかん]-の 近[ちか]く-に 階段[かいだん]-が あります。 | قرب المدخل درج. | There are stairs near the entrance.
+? 庭[にわ]-に 子[こ]ども-が ___。 | います / あります / ください | الأطفال ناس: います. | Children are people: います.
+? 台所[だいどころ]-に 電子[でんし]レンジ-が ___。 | あります / います / 食[た]べます | الجهاز شيء: あります. | An appliance is a thing: あります.
+? 部屋[へや]-___ 本棚[ほんだな]-が あります。 | に / を / か | مكان الوجود: に. | Where something is: に.
+? ベッド-___ 下[した]-に かばん-が あります。 | の / が / を | الاسم + の + كلمة المكان. | Noun + の + place word.
+? – サラさん-は ___-に います-か。 – リビング-に います。 | どこ / 何[なに] / だれ | الجواب مكان: どこに. | The answer is a place: どこに.
+? 服[ふく]-を 洗[あら]います。 ___-は どこ-です-か。 | 洗濯機[せんたくき] / 冷蔵庫[れいぞうこ] / 鏡[かがみ] | لغسل الملابس نحتاج 洗濯機. | To wash clothes we need the 洗濯機.
+? – 庭[にわ]-に 犬[いぬ]-は います-か。 – いいえ、 ___。 | いません / ありません / あります | الكلب حيوان: いません. | A dog is an animal: いません.
+? – ただいま。 – ___。 | おかえりなさい / おやすみなさい / おじゃまします | نستقبل من عاد: おかえりなさい. | We greet someone who is back: おかえりなさい.

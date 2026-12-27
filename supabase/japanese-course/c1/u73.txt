@@ -1,0 +1,219 @@
+@unit 73 | التقنية والإنسان | Technology and the human being
+
+@words W1 | العالم الرقمي | The digital world
+アルゴリズム | خوارزمية | algorithm | 学生[がくせい]たち-が 新[あたら]しい アルゴリズム-を 開発[かいはつ]した。 | طوّر الطلاب خوارزمية جديدة. | The students have developed a new algorithm. | 🧮
+情報格差[じょうほうかくさ] | الفجوة الرقمية | digital divide | 都会[とかい]-と 田舎[いなか]-の 情報格差[じょうほうかくさ]-は まだ 大[おお]きい。 | ما زالت الفجوة الرقمية بين المدينة والريف كبيرة. | The digital divide between city and countryside is still wide. | 📶
+暗号化[あんごうか] | تشفير | encryption | この アプリ-は メッセージ-の 暗号化[あんごうか]-が できる。 | يستطيع هذا التطبيق تشفير الرسائل. | This app can encrypt messages. | 🔐
+仮想空間[かそうくうかん] | فضاء افتراضي | virtual space | 世界中[せかいじゅう]-の 社員[しゃいん]-が 仮想空間[かそうくうかん]-で 会議[かいぎ]-を 開[ひら]いた。 | عقد موظفون من أنحاء العالم اجتماعًا في فضاء افتراضي. | Staff from around the world held a meeting in virtual space. | 🥽
+監視[かんし] | مراقبة | surveillance, watch | 建物[たてもの]-の 中[なか]-は カメラ-で 監視[かんし]-を 続[つづ]けて いる。 | تستمر مراقبة داخل المبنى بالكاميرات. | The inside of the building is under constant camera surveillance. | 📹
+端末[たんまつ] | جهاز طرفي (هاتف، لوحي…) | device, terminal | 会社[かいしゃ]-の 端末[たんまつ]-は 家[いえ]-に 持[も]ち帰[かえ]れない。 | لا يمكن أخذ أجهزة الشركة إلى البيت. | The company's devices may not be taken home. | 📱
+流出[りゅうしゅつ] | تسرّب | leak, outflow | 顧客[こきゃく]-の 個人情報[こじんじょうほう]-の 流出[りゅうしゅつ]-が 問題[もんだい]-に なった。 | صار تسرّب البيانات الشخصية للزبائن مشكلة. | The leak of customers' personal data became a problem. | 🚰
+膨大[ぼうだい] | هائل، ضخم | enormous, vast | 図書館[としょかん]-は 膨大[ぼうだい]-な 資料[しりょう]-を 電子化[でんしか]した。 | حوّلت المكتبة وثائق هائلة العدد إلى صيغة رقمية. | The library digitised a vast amount of material. | 🗄️
+解析[かいせき]する | يحلّل (بيانات) | to analyse (data) | この 機械[きかい]-は 画像[がぞう]-を 一瞬[いっしゅん]-で 解析[かいせき]する。 | تحلّل هذه الآلة الصور في لحظة. | This machine analyses images in an instant. | 🔬
+蓄積[ちくせき]する | يراكم، يتراكم | to accumulate, to store up | 毎日[まいにち] データ-を 蓄積[ちくせき]する こと-が 大切[たいせつ]-だ。 | من المهم أن نراكم البيانات كل يوم. | It is important to accumulate data every day. | 📈
+偏[かたよ]り | انحياز، ميل إلى جهة | bias, imbalance | 機械[きかい]-の 答[こた]え-にも 偏[かたよ]り-が ある。 | في إجابات الآلة أيضًا انحياز. | There is bias in a machine's answers too. | ⚖️
+遠隔操作[えんかくそうさ] | تحكّم عن بُعد | remote control | 医師[いし]-は 遠隔操作[えんかくそうさ]-で 手術[しゅじゅつ]-を 行[おこな]った。 | أجرى الطبيب العملية بالتحكّم عن بُعد. | The doctor carried out the operation by remote control. | 🕹️
+* 私[わたし]たち-が 何[なに]-を 見[み]るか-を {アルゴリズム}-が 決[き]めて いる。 | الخوارزمية هي التي تقرّر ما نراه. | It is the algorithm that decides what we see.
+* {仮想空間[かそうくうかん]}-では、 遠[とお]い 国[くに]-の 美術館[びじゅつかん]-も 歩[ある]ける。 | في الفضاء الافتراضي نتجوّل حتى في متحف بلد بعيد. | In virtual space you can even walk round a museum in a faraway country.
+* 十年分[じゅうねんぶん]-の 記録[きろく]-が この 端末[たんまつ]-に {蓄積[ちくせき]されて} いる。 | تراكمت في هذا الجهاز سجلات عشر سنوات. | Ten years of records are stored up in this device.
+* 集[あつ]めた データ-を {解析[かいせき]した} 結果[けっか]、 意外[いがい]-な こと-が わかった。 | بعد تحليل البيانات المجموعة ظهر أمر غير متوقّع. | Analysing the data we had collected revealed something unexpected.
+* 写真[しゃしん]-の {流出[りゅうしゅつ]}-を 防[ふせ]ぐ ため-に 設定[せってい]-を 変[か]えた。 | غيّرت الإعدادات لمنع تسرّب الصور. | I changed the settings to prevent the photos from leaking.
+* 一人[ひとり]-では 読[よ]めない ほど {膨大[ぼうだい]}-な 量[りょう]-だ。 | إنها كمية هائلة لا يستطيع شخص وحده قراءتها. | It is such a vast amount that one person could never read it.
+
+@lesson S1 | 長所[ちょうしょ]-と 短所[たんしょ]-を 比[くら]べる | نقارن المزايا والعيوب | Weighing strengths and weaknesses
+intro | هل التقنية نعمة أم عبء؟ نتعلّم أن نعرض الجانبين بإنصاف، ثم نقول إلى أين يميل الميزان. | Is technology a blessing or a burden? We learn to present both sides fairly and then say which way the scales tip.
+sum | الجانبان: 一方では… 他方では… ثم الخلاصة: 総合的に見て、利点が欠点を上回る。 | Two sides: 一方では… 他方では… Then the conclusion: 総合的に見て、利点が欠点を上回る。
+# 一方[いっぽう]-では、 他方[たほう]-では | من جهة، ومن جهة أخرى | On the one hand, on the other
+rule | نعرض الجانبين هكذا: 一方では便利だが、他方では危ない。 | Present both sides like this: 一方では便利だが、他方では危ない。
+rule | نحدّد زاوية المقارنة بـ という点で: 速さという点で優れている = متفوّق من ناحية السرعة. | Name the angle with という点で: 速さという点で優れている = superior in terms of speed.
+rule | نضع に بعد الطرف الأفضل: 人間は速さで機械に劣る = الإنسان أقل سرعة من الآلة. | The one that is better takes に: 人間は速さで機械に劣る = humans are inferior to machines in speed.
+- 利点[りてん] | ميزة | advantage
+- 欠点[けってん] | عيب، نقطة ضعف | drawback, weak point
+- 優[すぐ]れて いる | متفوّق، ممتاز | to be superior, excellent
+- 劣[おと]る | أقل مستوى من | to be inferior
+- かなわない | لا يستطيع مجاراته | to be no match for
+> この 端末[たんまつ]-は 軽[かる]さ-と いう 点[てん]-で 優[すぐ]れて いる。 | هذا الجهاز متفوّق من ناحية الخفّة. | This device is superior in terms of lightness.
+> 一方[いっぽう]-では 便利[べんり]-だが、 他方[たほう]-では 会話[かいわ]-が 減[へ]る。 | من جهة هو مريح، ومن جهة أخرى يقلّ الحديث بين الناس. | On the one hand it is convenient; on the other, people talk less.
+? 計算[けいさん]-の 速[はや]さ-と いう ___-では、 人間[にんげん]-は 機械[きかい]-に かなわない。 | 点[てん] / 側[がわ] / 量[りょう] | زاوية المقارنة: という点で. | The angle of comparison: という点で.
+? 一方[いっぽう]-では 時間[じかん]-が 節約[せつやく]できるが、 ___-では 考[かんが]える 力[ちから]-が 落[お]ちる。 | 他方[たほう] / 後方[こうほう] / 遠方[えんぽう] | الجانب الثاني: 他方では. | The second side: 他方では.
+? この 機種[きしゅ]-の 最大[さいだい]-の ___-は 重[おも]さ-だ。 毎日[まいにち] 持[も]ち歩[ある]くには 重[おも]すぎる。 | 欠点[けってん] / 利点[りてん] / 長所[ちょうしょ] | الثقل الزائد عيب: 欠点. | Being too heavy is a drawback: 欠点.
+? この 方法[ほうほう]-の ___-は、 だれ-でも すぐ 使[つか]える こと-だ。 | 利点[りてん] / 欠点[けってん] / 短所[たんしょ] | السهولة ميزة: 利点. | Ease of use is an advantage: 利点.
+? 計算[けいさん]-の 速[はや]さ-では、 人間[にんげん]-は 機械[きかい]-に ___。 とても かなわない。 | 劣[おと]る / 勝[か]つ / 優[すぐ]れる | لا نستطيع مجاراتها، إذن أقل منها: 劣る. | We are no match, so we are inferior: 劣る.
+? 字[じ]-が 大[おお]きくて 読[よ]みやすいと いう 点[てん]-で、 この 画面[がめん]-は ___ いる。 | 優[すぐ]れて / 劣[おと]って / 困[こま]って | سهولة القراءة تفوّق: 優れている. | Being easy to read is a strength: 優れている.
+# 結論[けつろん]-を 出[だ]す | نصل إلى خلاصة | Reaching a conclusion
+rule | «يرجح على» = 上回る مع を: 利点が欠点を上回る. وعكسها 下回る. | “To outweigh” is 上回る with を: 利点が欠点を上回る. Its opposite is 下回る.
+rule | 〜に越したことはない = الأفضل طبعًا أن يكون كذا: 安いに越したことはない. | 〜に越したことはない = “that is of course best”: 安いに越したことはない.
+rule | نلخّص بـ 総合的に見て (نظرة شاملة) أو 結局 (في النهاية). | Sum up with 総合的に見て (all things considered) or 結局 (in the end).
+- 総合的[そうごうてき]-に 見[み]て | بنظرة شاملة | all things considered
+- 結局[けっきょく] | في النهاية | in the end
+- 上回[うわまわ]る | يفوق، يرجح على | to exceed, to outweigh
+- 下回[したまわ]る | يقلّ عن | to fall below
+- 使[つか]い方[かた] 次第[しだい]-だ | الأمر متوقّف على طريقة الاستعمال | it depends on how it is used
+> 総合的[そうごうてき]-に 見[み]て、 利点[りてん]-が 欠点[けってん]-を 上回[うわまわ]って いる。 | بنظرة شاملة ترجح المزايا على العيوب. | All things considered, the advantages outweigh the drawbacks.
+> 値段[ねだん]-は 安[やす]い-に 越[こ]した こと-は ない。 | من الأفضل طبعًا أن يكون السعر رخيصًا. | The cheaper the better, of course.
+? 総合的[そうごうてき]-に 見[み]れば、 利点[りてん]-が 欠点[けってん]-___ 上回[うわまわ]って いる。 | を / に / で | الفعل 上回る مع を. | 上回る takes を.
+? 良[よ]い 道具[どうぐ]-か 悪[わる]い 道具[どうぐ]-かは、 使[つか]い方[かた] ___-だ。 | 次第[しだい] / 反面[はんめん] / 以来[いらい] | «متوقّف على»: 次第だ. | “It depends on”: 次第だ.
+? 荷物[にもつ]-は 軽[かる]い-___ 越[こ]した こと-は ない。 | に / を / が | العبارة ثابتة: 〜に越したことはない. | A set phrase: 〜に越したことはない.
+? 費用[ひよう]-が 利益[りえき]-を ___ しまい、 計画[けいかく]-は 中止[ちゅうし]-に なった。 | 上回[うわまわ]って / 下回[したまわ]って / 見回[みまわ]って | التكلفة فاقت الربح فأُلغيت الخطة. | Costs exceeded profits, so the plan was dropped.
+? 値段[ねだん]-も 速[はや]さ-も 重[おも]さ-も すべて 比[くら]べた。 ___-に 見[み]て、 これ-が 一番[いちばん]-だ。 | 総合的[そうごうてき] / 部分的[ぶぶんてき] / 一時的[いちじてき] | قارنّا كل شيء، فالنظرة شاملة: 総合的. | We compared everything, so the view is overall: 総合的.
+? 長[なが]く 話[はな]し合[あ]ったが、 ___ 新[あたら]しい 端末[たんまつ]-は 買[か]わない こと-に した。 | 結局[けっきょく] / せっかく / めったに | القرار بعد نقاش طويل: 結局. | The decision after a long talk: 結局.
+
+@words W2 | الإنسان المعزَّز | The enhanced human
+人工知能[じんこうちのう] | ذكاء اصطناعي | artificial intelligence | 医師[いし]-の 仕事[しごと]-を 人工知能[じんこうちのう]-が 助[たす]けて いる。 | يساعد الذكاء الاصطناعي الأطباء في عملهم. | Artificial intelligence helps doctors in their work. | 🧠
+義足[ぎそく] | ساق اصطناعية | artificial leg | この 選手[せんしゅ]-は 軽[かる]い 義足[ぎそく]-で 走[はし]る。 | يركض هذا الرياضي بساق اصطناعية خفيفة. | This athlete runs on a light artificial leg. | 🦿
+自動運転[じどううんてん] | قيادة آلية | self-driving | 自動運転[じどううんてん]-の バス-が 町[まち]-を 走[はし]って いる。 | تسير في البلدة حافلة ذاتية القيادة. | A self-driving bus runs through the town. | 🚌
+人型[ひとがた]ロボット | روبوت على هيئة إنسان | humanoid robot | 受付[うけつけ]-で 人型[ひとがた]ロボット-が 迎[むか]えて くれた。 | استقبلنا في الاستقبال روبوت على هيئة إنسان. | A humanoid robot welcomed us at the reception desk. | 🤖
+身体能力[しんたいのうりょく] | قدرات جسدية | physical ability | 練習[れんしゅう]-を 続[つづ]ければ 身体能力[しんたいのうりょく]-は 高[たか]まる。 | إذا واصلت التدريب ترتفع قدراتك الجسدية. | Keep training and your physical ability will grow. | 🏃
+補[おぎな]う | يسدّ النقص، يعوّض | to make up for, to supplement | 道具[どうぐ]-は 人[ひと]-の 弱[よわ]い 点[てん]-を 補[おぎな]う。 | الأدوات تسدّ نقاط ضعف الإنسان. | Tools make up for people's weak points. | 🧩
+模倣[もほう]する | يقلّد، يحاكي | to imitate | この プログラム-は 人間[にんげん]-の 声[こえ]-を 模倣[もほう]する。 | يقلّد هذا البرنامج صوت الإنسان. | This program imitates the human voice. | 🦜
+拡張[かくちょう]する | يوسّع | to extend, to expand | 科学[かがく]-には 人間[にんげん]-の 能力[のうりょく]-を 拡張[かくちょう]する 力[ちから]-が ある。 | للعلم قدرة على توسيع طاقات الإنسان. | Science has the power to extend human abilities. | 🌐
+自我[じが] | الأنا، الوعي بالذات | the self, ego | 機械[きかい]-に 自我[じが]-は あるの-だろうか。 | هل للآلة وعي بذاتها يا ترى؟ | Could a machine have a sense of self? | 🪞
+制御[せいぎょ]する | يتحكّم في، يضبط | to control (a machine) | 速[はや]さ-を 自動[じどう]-で 制御[せいぎょ]する 装置[そうち]-が 付[つ]いて いる。 | فيه جهاز يضبط السرعة آليًا. | It is fitted with a device that controls the speed automatically. | 🎛️
+共存[きょうぞん] | تعايش | coexistence | 人間[にんげん]-と 機械[きかい]-の 共存[きょうぞん]-は 可能[かのう]-だ。 | التعايش بين الإنسان والآلة ممكن. | Coexistence between people and machines is possible. | 🕊️
+駆使[くし]する | يستعمل ببراعة | to make full use of | 彼女[かのじょ]-は 最新[さいしん]-の 技術[ぎじゅつ]-を 駆使[くし]する 建築家[けんちくか]-だ。 | هي معمارية تستعمل أحدث التقنيات ببراعة. | She is an architect who makes full use of the latest technology. | 🛠️
+* {義足[ぎそく]}-の おかげ-で、 父[ちち]-は また 歩[ある]ける よう-に なった。 | بفضل الساق الاصطناعية صار أبي يمشي من جديد. | Thanks to an artificial leg my father can walk again.
+* 足[た]りない 栄養[えいよう]-は 果物[くだもの]-で {補[おぎな]って} いる。 | أعوّض ما ينقصني من غذاء بالفاكهة. | I make up for missing nutrients with fruit.
+* 子[こ]ども-は 大人[おとな]-を {模倣[もほう]しながら} 言葉[ことば]-を 覚[おぼ]える。 | يتعلّم الأطفال الكلام وهم يقلّدون الكبار. | Children learn to speak by imitating adults.
+* {人工知能[じんこうちのう]}-が 書[か]いた 詩[し]-に 感動[かんどう]した。 | تأثّرت بقصيدة كتبها الذكاء الاصطناعي. | I was moved by a poem written by artificial intelligence.
+* 三[みっ]つ-の 言語[げんご]-を {駆使[くし]して} 交渉[こうしょう]-を まとめた。 | أنجزت التفاوض مستعملةً ثلاث لغات ببراعة. | She closed the deal by making full use of three languages.
+* 自然[しぜん]-との {共存[きょうぞん]}-を 目指[めざ]す 町[まち]-が 増[ふ]えて いる。 | تزداد البلدات التي تسعى إلى التعايش مع الطبيعة. | More and more towns aim to coexist with nature.
+
+@lesson G1 | 〜反面[はんめん]・〜はおろか・〜ならまだしも | وجهان، وليس حتى، ولو كان كذا لهان | Two sides, let alone, it would be one thing if
+intro | ثلاثة تراكيب للمقارنة القوية: شيء له وجهان، وشيء بعيد حتى عن الأبسط، وشيء كان يمكن قبوله لو كان أخفّ. | Three patterns for strong comparison: a thing with two faces, a thing that fails even at the basics, and what would be bearable if milder.
+sum | 便利な反面、危ない。 漢字はおろか、ひらがなも読めない。 一度ならまだしも、三度も。 | 便利な反面、危ない。 漢字はおろか、ひらがなも読めない。 一度ならまだしも、三度も。
+# 便利[べんり]-な 反面[はんめん] | مريح، لكن من وجه آخر | Convenient, but on the other side
+rule | A反面B: للشيء نفسه وجهان متعاكسان: この薬はよく効く反面、眠くなる. | A反面B: one and the same thing has two opposite sides: この薬はよく効く反面、眠くなる.
+rule | قبله صيغة الوصل: 速い反面، できる反面، 便利な反面. | Before it comes the noun-modifying form: 速い反面, できる反面, 便利な反面.
+rule | مع الاسم، وأيضًا مع صفات な، نقول である: 自由である反面. | With nouns, and also with な adjectives, we can say である: 自由である反面.
+- 便利[べんり]-な 反面[はんめん] | مريح، لكن في المقابل | convenient, but at the same time
+- 速[はや]い 反面[はんめん] | سريع، لكن في المقابل | fast, but at the same time
+- よく 効[き]く 反面[はんめん] | مفعوله قوي، لكن في المقابل | works well, but at the same time
+- 自由[じゆう]-で ある 反面[はんめん] | فيه حرية، لكن في المقابل | free, but at the same time
+> ネット-は 便利[べんり]-な 反面[はんめん]、 危険[きけん]-も 多[おお]い。 | الإنترنت مفيد، لكنه في المقابل كثير المخاطر. | The internet is convenient, but it also holds many dangers.
+> 仕事[しごと]-が 速[はや]く なった 反面[はんめん]、 間違[まちが]い-も 増[ふ]えた。 | صار العمل أسرع، لكن الأخطاء زادت أيضًا. | Work has become faster, but mistakes have increased too.
+? この 道具[どうぐ]-は 便利[べんり]___ 反面[はんめん]、 電池[でんち]-が すぐ なくなる。 | な / だ / に | صفة な قبل 反面: 便利な反面. | A な adjective before 反面: 便利な反面.
+? 先生[せんせい]-の 話[はなし]-は 面白[おもしろ]い ___、 長[なが]すぎて 疲[つか]れる。 | 反面[はんめん] / おかげ-で / うち-に | وجهان للشيء نفسه: 反面. | Two sides of one thing: 反面.
+? この 薬[くすり]-は よく 効[き]く 反面[はんめん]、 ___。 | 眠[ねむ]く なりやすい / すぐ 元気[げんき]-に なる / 医師[いし]-に 人気[にんき]-が ある | بعد 反面 يأتي الوجه المعاكس، أي السيّئ هنا. | After 反面 comes the opposite side, here the bad one.
+? 働[はたら]く 時間[じかん]-が 自由[じゆう]-で ___ 反面[はんめん]、 責任[せきにん]-は 重[おも]い。 | ある / あり / あって | قبل 反面 صيغة الوصل: である反面. | The modifying form goes before 反面: である反面.
+? 都会[とかい]-は 刺激[しげき]-が 多[おお]い 反面[はんめん]、 ___。 | 落[お]ち着[つ]いて 暮[く]らしにくい / いつも 新[あたら]しい 発見[はっけん]-が ある / 店[みせ]-も 多[おお]くて 楽[たの]しい | الوجه المعاكس للإثارة: لا هدوء. | The opposite side of excitement: no calm.
+? 便利[べんり]-な ___、 個人情報[こじんじょうほう]-が 流出[りゅうしゅつ]する 心配[しんぱい]-も ある。 | 反面[はんめん] / 最中[さいちゅう] / たび-に | ميزة وخطر معًا: 反面. | An advantage and a risk together: 反面.
+# 〜はおろか・〜ならまだしも | ليس حتى، ولو كان كذا لهان الأمر | Let alone, it would be one thing if
+rule | AはおろかBも〜ない: لا A، بل حتى B الأبسط غير ممكن: 漢字はおろか、ひらがなも読めない. | AはおろかBも〜ない: not A, and not even the simpler B: 漢字はおろか、ひらがなも読めない.
+rule | AならまだしもB: لو كان A لقبلناه، أما B فلا: 一度ならまだしも、三度も遅れた. | AならまだしもB: A could be accepted, but B is too much: 一度ならまだしも、三度も遅れた.
+rule | بعد はおろか نضع も أو さえ مع ما بعدها. والتركيبان فيهما استنكار أو دهشة. | After はおろか the next noun takes も or さえ. Both patterns sound shocked or critical.
+- 食事[しょくじ]-は おろか、 水[みず]-も | لا الطعام، ولا حتى الماء | not even water, let alone food
+- 一度[いちど]-なら まだしも | لو كانت مرة واحدة لهان الأمر | once would be one thing, but
+- 子[こ]ども-なら まだしも | لو كان طفلًا لعذرناه | if it were a child, fine, but
+- 貯金[ちょきん]-は おろか | لا ادّخار، ولا حتى… | let alone savings
+> 祖父[そふ]-は パソコン-は おろか、 電話[でんわ]-さえ 使[つか]わない。 | جدّي لا يستعمل حتى الهاتف، فكيف بالحاسوب! | My grandfather doesn't even use a phone, let alone a computer.
+> 一度[いちど]-なら まだしも、 三度[さんど]-も 忘[わす]れる-のは 困[こま]る。 | لو نسي مرة لهان الأمر، أما ثلاث مرات فمشكلة. | Forgetting once would be one thing, but three times is a problem.
+? 忙[いそが]しくて、 旅行[りょこう]-は ___、 近所[きんじょ]-の 散歩[さんぽ]-さえ できない。 | おろか / かぎり / ところ | لا السفر ولا حتى المشي: はおろか. | Not even a walk, let alone a trip: はおろか.
+? 一度[いちど]-___、 三度[さんど]-も 約束[やくそく]-を 忘[わす]れる-のは ひどい。 | なら まだしも / に したがって / に 基[もと]づいて | المرة الواحدة مقبولة: ならまだしも. | Once would be acceptable: ならまだしも.
+? 赤[あか]ちゃん-は 走[はし]る-のは おろか、 ___。 | まだ 立[た]つ こと-も できない / もう 上手[じょうず]-に 歩[ある]ける / 毎日[まいにち] 走[はし]って いる | بعد はおろか الأبسط، وهو منفي أيضًا. | After はおろか comes the simpler thing, also denied.
+? 兄[あに]-は 料理[りょうり]-は おろか、 お湯[ゆ]-___ 沸[わ]かせない。 | さえ / へ / から | مع はおろか نقول さえ أو も. | はおろか goes with さえ or も.
+? 晴[は]れた 日[ひ]-___、 こんな 雪[ゆき]-の 日[ひ]-に 自転車[じてんしゃ]-で 行[い]く-のは 危[あぶ]ない。 | なら まだしも / に 比例[ひれい]して / を 通[とお]して | في يوم صحو لا بأس، أما في الثلج فلا. | On a sunny day fine, but not in this snow.
+? 子[こ]ども-なら まだしも、 ___ そんな わがまま-を 言[い]うなんて。 | 大人[おとな]-が / 赤[あか]ちゃん-が / 幼[おさな]い 弟[おとうと]-が | نعذر الطفل، ولا نعذر الكبير: 大人が. | We excuse a child, but not an adult: 大人が.
+
+@lesson G2 | 〜込[こ]む・〜切[き]る・〜合[あ]う | أفعال مركّبة: فعل في ذيل فعل | Compound verbs: one verb on the tail of another
+intro | نلصق فعلًا ثانيًا بجذر صيغة ます فيتغيّر المعنى: دخول إلى العمق، أو إتمام كامل، أو تبادل بين الناس. | Attach a second verb to the ます stem and the meaning shifts: going deep inside, finishing completely, or doing to each other.
+sum | 込む إلى الداخل أو بعمق، 切る حتى النهاية، 合う بعضنا مع بعض: 書き込む・使い切る・助け合う. | 込む into or deeply, 切る to the very end, 合う each other: 書き込む・使い切る・助け合う.
+# 書[か]き込[こ]む・考[かんが]え込[こ]む | إلى الداخل وإلى العمق | Into, and deeply
+rule | 込む يعني الدخول: 書き込む يكتب في خانة، 飛び込む يقفز إلى الداخل. | 込む means into: 書き込む write in, 飛び込む jump in.
+rule | ويعني أيضًا الاستغراق: 考え込む يغرق في التفكير، 話し込む يطيل الحديث. | It also means being absorbed: 考え込む be lost in thought, 話し込む talk on and on.
+rule | 思い込む = يقتنع بشيء خطأ دون أن يتحقّق. | 思い込む = to be convinced of something, often wrongly, without checking.
+- 飛[と]び込[こ]む | يقفز إلى الداخل | to jump in, to rush in
+- 読[よ]み込[こ]む | يحمّل (بيانات)، يقرأ بتعمّق | to load (data), to read closely
+- 考[かんが]え込[こ]む | يغرق في التفكير | to be lost in thought
+- 話[はな]し込[こ]む | يستغرق في الحديث | to be deep in conversation
+- 思[おも]い込[こ]む | يقتنع خطأً بأن | to be wrongly convinced
+> 彼女[かのじょ]-は 手紙[てがみ]-を 読[よ]んで、 黙[だま]って 考[かんが]え込[こ]んだ。 | قرأت الرسالة ثم غرقت في التفكير صامتة. | She read the letter and fell silent, lost in thought.
+> 駅[えき]-で 旧友[きゅうゆう]-に 会[あ]って、 一時間[いちじかん]-も 話[はな]し込[こ]んだ。 | التقيت صديقًا قديمًا في المحطة فاستغرقنا في الحديث ساعة. | I met an old friend at the station and we talked for a whole hour.
+? 申込書[もうしこみしょ]-の この 欄[らん]-に 名前[なまえ]-を 書[か]き___ ください。 | 込[こ]んで / 合[あ]って / 切[き]って | نكتب داخل الخانة: 書き込む. | We write inside the box: 書き込む.
+? ドア-が 閉[し]まる 直前[ちょくぜん]-に、 男[おとこ]-の 子[こ]-が 電車[でんしゃ]-に ___ きた。 | 飛[と]び込[こ]んで / 飛[と]び切[き]って / 飛[と]び合[あ]って | قفز إلى داخل القطار: 飛び込む. | He jumped into the train: 飛び込む.
+? 弟[おとうと]-は 質問[しつもん]-に 答[こた]えず、 一人[ひとり]-で 黙[だま]って ___ しまった。 | 考[かんが]え込[こ]んで / 考[かんが]え合[あ]って / 話[はな]し込[こ]んで | الاستغراق في التفكير: 考え込む. | Being lost in thought: 考え込む.
+? 友[とも]だち-と 楽[たの]しく ___、 終電[しゅうでん]-に 乗[の]り遅[おく]れた。 | 話[はな]し込[こ]んで / 書[か]き込[こ]んで / 飛[と]び込[こ]んで | أطالا الحديث: 話し込む. | They talked on and on: 話し込む.
+? 今日[きょう]-は 日曜日[にちようび]-だと ___ いたが、 実[じつ]-は 月曜日[げつようび]-だった。 | 思[おも]い込[こ]んで / 思[おも]い切[き]って / 思[おも]い合[あ]って | اقتناع خاطئ: 思い込む. | A mistaken belief: 思い込む.
+? この 端末[たんまつ]-は 写真[しゃしん]-の データ-を ___-のに 時間[じかん]-が かかる。 | 読[よ]み込[こ]む / 話[はな]し込[こ]む / 飛[と]び込[こ]む | الجهاز يحمّل البيانات: 読み込む. | The device loads data: 読み込む.
+# 使[つか]い切[き]る・助[たす]け合[あ]う | حتى النهاية، ومع بعضنا | To the very end, and each other
+rule | 切る = يفعل حتى النهاية: 使い切る يستهلك كله، 疲れ切る يتعب تمامًا. | 切る = do it completely: 使い切る use up, 疲れ切る be worn out.
+rule | 切れない = أكثر من أن نكمله: 食べ切れない، 数え切れない. | 切れない = too much to finish: 食べ切れない, 数え切れない.
+rule | 合う = كل واحد مع الآخر: 助け合う، 話し合う، 支え合う. | 合う = each other: 助け合う help, 話し合う discuss, 支え合う support each other.
+- 使[つか]い切[き]る | يستهلك كله | to use up
+- 疲[つか]れ切[き]る | ينهكه التعب | to be exhausted
+- 数[かぞ]え切[き]れない | لا يُعدّ ولا يُحصى | countless
+- 支[ささ]え合[あ]う | يسند بعضهم بعضًا | to support each other
+- 話[はな]し合[あ]う | يتناقشون معًا | to discuss together
+> 空[そら]-には 数[かぞ]え切[き]れない ほど-の 星[ほし]-が 出[で]て いた。 | كان في السماء نجوم لا تُحصى. | There were countless stars in the sky.
+> 困[こま]った とき-は、 近所[きんじょ]-の 人[ひと]たち-と 助[たす]け合[あ]う。 | عند الشدّة نتعاون مع الجيران. | In times of trouble, neighbours help one another.
+? 電池[でんち]-を ___ しまった ので、 電源[でんげん]-が 入[はい]らない。 | 使[つか]い切[き]って / 使[つか]い合[あ]って / 使[つか]い始[はじ]めて | لم يبقَ شيء من البطارية: 使い切る. | Nothing is left of the battery: 使い切る.
+? 浜辺[はまべ]-には ___ ほど-の 貝[かい]-が 落[お]ちて いた。 | 数[かぞ]え切[き]れない / 数[かぞ]え合[あ]わない / 数[かぞ]え込[こ]まない | أكثر من أن تُعدّ: 数え切れない. | Too many to count: 数え切れない.
+? 私[わたし]たち-は 苦[くる]しい とき-も ___ 生[い]きて きた。 | 支[ささ]え合[あ]って / 支[ささ]え切[き]って / 支[ささ]え込[こ]んで | كل واحد يسند الآخر: 支え合う. | Each supports the other: 支え合う.
+? 一晩中[ひとばんじゅう] 働[はたら]いて、 みんな ___ いた。 | 疲[つか]れ切[き]って / 疲[つか]れ合[あ]って / 疲[つか]れ込[こ]んで | التعب التام: 疲れ切る. | Complete tiredness: 疲れ切る.
+? 一人[ひとり]-で 決[き]めず-に、 全員[ぜんいん]-で ___ ほう-が いい。 | 話[はな]し合[あ]った / 思[おも]い込[こ]んだ / 疲[つか]れ切[き]った | النقاش معًا: 話し合う. | Discussing together: 話し合う.
+? 量[りょう]-が 多[おお]くて、 私[わたし]-には とても 食[た]べ___。 | 切[き]れない / 合[あ]えない / 込[こ]めない | أكثر من أن آكله كله: 食べ切れない. | More than I can finish: 食べ切れない.
+
+@lesson R1 | 読[よ]み物[もの]：時計[とけい]-に 褒[ほ]められたい | نص للقراءة: أريد مديح الساعة | Reading: Praised by a watch
+intro | عمود ساخر: رجل يتلقّى ساعة ذكية تهتمّ بصحته، ثم يبدأ في العمل من أجلها. ابحث عن السخرية الهادئة. | A satirical column: a man is given a watch that looks after his health, and soon he is working for it. Look for the quiet irony.
+sum | قرأنا كيف صارت الأداة هي السيّد، وتعلّمنا أربعة رموز تبني كلمات التقنية. | We read how a tool became the master, and learned four kanji that build words of technology.
+# コラム | العمود | The column
+rule | السخرية هادئة: الكاتب لا يعلّق على الساعة، بل ينقل كلامها كما هو. | The irony is quiet: the writer makes no comment on the watch and simply reports what it says.
+rule | 言い出す = يبدأ فجأة بالقول. وして のまま = على حاله: 寝間着のまま أي بلباس النوم. | 言い出す = to come out with, to suddenly say. 〜のまま = as one is: 寝間着のまま, still in pyjamas.
+- 寝間着[ねまき] | لباس النوم | pyjamas, nightclothes
+- ぐるぐる 回[まわ]る | يدور ويدور | to go round and round
+- 電池[でんち]-が 切[き]れる | تفرغ البطارية | the battery runs out
+- 引[ひ]き出[だ]し | دُرج | drawer
+> 娘[むすめ]-が 健康[けんこう]-を 管理[かんり]する 時計[とけい]-を くれた。 | أهدتني ابنتي ساعة تهتمّ بصحتي. | My daughter gave me a watch that looks after my health.
+> 一万歩[いちまんぽ] 歩[ある]くと、 画面[がめん]-に 花火[はなび]-が 上[あ]がる。 | إذا مشيت عشرة آلاف خطوة ظهرت ألعاب نارية على الشاشة. | After ten thousand steps, fireworks go up on the screen.
+> ある 晩[ばん]、 時計[とけい]-が 「あと 300-歩[ぽ]-です」-と 言[い]い出[だ]した。 | ذات ليلة قالت الساعة فجأة: بقيت ٣٠٠ خطوة. | One night the watch suddenly said, “300 steps to go.”
+> 私[わたし]-は 寝間着[ねまき]-の まま、 台所[だいどころ]-を ぐるぐる 回[まわ]った。 | فرحت أدور وأدور في المطبخ بلباس النوم. | Still in my pyjamas, I went round and round the kitchen.
+> 翌朝[よくあさ]、 睡眠[すいみん]-は 58点[ごじゅうはってん]-だと 言[い]われ、 急[きゅう]-に 疲[つか]れて きた。 | وفي الصباح قالت إن نومي ٥٨ نقطة، فشعرت بالتعب فجأة. | Next morning it gave my sleep 58 points, and suddenly I felt tired.
+> 先週[せんしゅう]、 電池[でんち]-が 切[き]れた 日[ひ]-に、 友人[ゆうじん]-と 海辺[うみべ]-を 歩[ある]いた。 | الأسبوع الماضي، يوم فرغت بطاريتها، مشيت مع صديق على الشاطئ. | Last week, the day its battery died, I walked by the sea with a friend.
+> だれ-にも 褒[ほ]められなかったが、 自分[じぶん]-の 足[あし]-で 歩[ある]いた 気[き]-が した。 | لم يمدحني أحد، لكنني شعرت أنني أمشي بقدميّ أنا. | Nobody praised me, yet I felt I had walked on my own two feet.
+> 夜[よる]、 時計[とけい]-が 「今日[きょう]-は ゼロ-歩[ほ]-です」-と 言[い]い、 私[わたし]-は 引[ひ]き出[だ]し-に しまった。 | ليلًا قالت: خطواتك اليوم صفر. فوضعتها في الدُّرج. | That night it said, “Today: zero steps.” I put it away in a drawer.
+? 一万歩[いちまんぽ] 歩[ある]くと、 時計[とけい]-の 画面[がめん]-に ___-が 出[で]る。 | 花火[はなび] / 夕日[ゆうひ] / 地図[ちず] | مكافأة الساعة: ألعاب نارية. | The watch's reward: fireworks.
+? 「私[わたし]」-が 夜[よる] 台所[だいどころ]-を 回[まわ]った-のは、 ___ ため-だ。 | 歩数[ほすう]-を 増[ふ]やす / 水[みず]-を 飲[の]む / 時計[とけい]-を 探[さが]す | الساعة قالت إن ٣٠٠ خطوة بقيت. | The watch said 300 steps were left.
+? 「私[わたし]」-が 朝[あさ] 急[きゅう]-に 疲[つか]れた-のは、 ___-を 聞[き]いた から-だ。 | 睡眠[すいみん]-の 点数[てんすう] / 友人[ゆうじん]-の 話[はなし] / 花火[はなび]-の 音[おと] | سمع الدرجة فتعب، لا قبلها: هنا السخرية. | He felt tired only after hearing the score: that is the irony.
+? 海辺[うみべ]-を 歩[ある]いた 日[ひ]、 時計[とけい]-は ___。 | 電池[でんち]-が 切[き]れて いた / 歩数[ほすう]-を 褒[ほ]めて くれた / 友人[ゆうじん]-が 持[も]って いた | البطارية فارغة فلم تُحسب الخطوات. | The battery was dead, so no steps were counted.
+? 「今日[きょう]-は ゼロ-歩[ほ]-です」-と いう 言葉[ことば]-が おかしい-のは、 本当[ほんとう]-は ___ から-だ。 | たくさん 歩[ある]いた / 一歩[いっぽ]-も 歩[ある]かなかった / 時計[とけい]-が 高[たか]かった | مشى كثيرًا لكن الساعة لا تعلم: هنا السخرية. | He walked a lot but the watch doesn't know: there is the irony.
+? 最後[さいご]-に 「私[わたし]」-は 時計[とけい]-を ___。 | 使[つか]わない こと-に した / 娘[むすめ]-に 返[かえ]した / もう 一[ひと]つ 買[か]った | وضعها في الدرج، أي توقّف عن استعمالها. | He put it in a drawer, so he stopped using it.
+# 今日[きょう]-の 漢字[かんじ] | كانجي اليوم | Today's kanji
+rule | هذه الرموز تبني كلمات التقنية: 技術، 人工، 機器[きき]، 通信網[つうしんもう]. | These four build the words of technology: 技術, 人工, 機器[きき], 通信網[つうしんもう].
+rule | 工 = صنع بيد الإنسان: 人工 اصطناعي، 加工[かこう] معالجة وتصنيع. | 工 is making things: 人工 man-made, 加工[かこう] processing.
+= 技[ぎ] | مهارة: わざ، ギ | skill, technique: わざ, ギ
+= 工[こう] | صنع: コウ، ク | making, craft: コウ, ク
+= 器[き] | وعاء، أداة: うつわ، キ | vessel, instrument: うつわ, キ
+= 網[もう] | شبكة: あみ، モウ | net, network: あみ, モウ
+- 人工[じんこう] | اصطناعي، من صنع الإنسان | artificial, man-made
+- 特技[とくぎ] | مهارة خاصة | special skill
+- 楽器[がっき] | آلة موسيقية | musical instrument
+- 通信網[つうしんもう] | شبكة اتصالات | communications network
+> 母[はは]-は 残[のこ]り物[もの]-を 上手[じょうず]-に 工夫[くふう]して 使[つか]う。 | أمي تستعمل بقايا الطعام بأفكار ذكية. | My mother finds clever ways to use leftovers.
+> この 湖[みずうみ]-は 人工[じんこう]-の 湖[みずうみ]-だ。 | هذه البحيرة اصطناعية. | This lake is man-made.
+? この 川[かわ]-は 自然[しぜん]-の 川[かわ]-ではなく、 人[ひと]-が 造[つく]った ___-の 川[かわ]-だ。 | 人工[じんこう] / 通信[つうしん] / 特技[とくぎ] | من صنع الإنسان: 人工. | Made by people: 人工.
+? 姉[あね]-の ___-は、 一度[いちど] 聞[き]いた 名前[なまえ]-を 忘[わす]れない こと-だ。 | 特技[とくぎ] / 通信[つうしん] / 食器[しょっき] | مهارة خاصة: 特技. | A special skill: 特技.
+? 地下鉄[ちかてつ]-や バス-が 多[おお]く、 この 町[まち]-は ___-が 発達[はったつ]して いる。 | 交通網[こうつうもう] / 楽器[がっき] / 特技[とくぎ] | شبكة المواصلات: 交通網[こうつうもう]. | The transport network: 交通網[こうつうもう].
+? 「楽器[がっき]」-と 「食器[しょっき]」-に ある 「器[き]」-の 意味[いみ]-は 「___」-だ。 | 道具[どうぐ]-や 入[い]れ物[もの] / 音楽[おんがく]-や 歌[うた] / 食事[しょくじ]-や 料理[りょうり] | المعنى المشترك: أداة أو وعاء. | The shared sense: a tool or a vessel.
+? 狭[せま]い 部屋[へや]-でも、 ___ すれば 広[ひろ]く 使[つか]える。 | 工夫[くふう] / 通信[つうしん] / 人工[じんこう] | فكرة ذكية لحلّ المشكلة: 工夫する. | Finding a clever solution: 工夫する.
+? 「技術[ぎじゅつ]」-の 読[よ]み方[かた]-は 「___」-だ。 | ぎじゅつ / きじゅつ / げいじゅつ | 技 تُقرأ هنا ぎ. | 技 is read ぎ here.
+
+@lesson Q1 | まとめ 73課[ななじゅうさんか] | مراجعة الوحدة 73 | Review: unit 73
+intro | مراجعة كلمات العالم الرقمي والمقارنة والأفعال المركّبة. | Review of the digital world, comparison and compound verbs.
+sum | راجعنا الوحدة 73. التالي: المحكمة والقانون ولغة الدوائر الرسمية. | Unit 73 reviewed. Next: the courtroom, the law and the language of public offices.
+words
+# 人間[にんげん]-と 機械[きかい] | الإنسان والآلة | People and machines
+rule | اقرأ الجملة كلها: هل الجزء الثاني يعاكس الأول أم يكمله؟ | Read the whole sentence: does the second half go against the first or continue it?
+rule | الفعل المركّب: 込む إلى العمق، 切る حتى النهاية، 合う تبادل. | Compound verbs: 込む deep inside, 切る to the end, 合う each other.
+- 個人情報[こじんじょうほう]-が 流出[りゅうしゅつ]する | تتسرّب البيانات الشخصية | personal data leaks
+- 弱点[じゃくてん]-を 補[おぎな]う | يعوّض نقطة الضعف | to make up for a weak point
+- 技術[ぎじゅつ]-を 駆使[くし]する | يستعمل التقنية ببراعة | to make full use of technology
+- 人[ひと]-と 機械[きかい]-の 共存[きょうぞん] | تعايش الإنسان والآلة | people and machines side by side
+> 機械[きかい]-は 速[はや]い 反面[はんめん]、 人[ひと]-の 気持[きも]ち-が わからない。 | الآلة سريعة لكنها لا تفهم مشاعر الناس. | Machines are fast, but they don't understand feelings.
+> みんな-で 知恵[ちえ]-を 出[だ]し合[あ]って、 新[あたら]しい 機能[きのう]-を 考[かんが]えた。 | تبادلنا الأفكار وابتكرنا وظيفة جديدة. | We pooled our ideas and came up with a new feature.
+? 眼鏡[めがね]-の ような 端末[たんまつ]-を かけると、 ___-の 中[なか]-を 歩[ある]ける。 | 仮想空間[かそうくうかん] / 情報格差[じょうほうかくさ] / 個人情報[こじんじょうほう] | عالم غير حقيقي ندخله بجهاز: 仮想空間. | A world that isn't real, entered through a device: 仮想空間.
+? 道具[どうぐ]-は 人間[にんげん]-の 弱[よわ]い 点[てん]-を ___ くれる。 | 補[おぎな]って / 監視[かんし]して / 模倣[もほう]して | تسدّ النقص: 補う. | It makes up for what is missing: 補う.
+? この アプリ-は 無料[むりょう]-で 使[つか]える ___、 広告[こうこく]-が とても 多[おお]い。 | 反面[はんめん] / うち-に / おかげ-で | مجاني لكنه مليء بالإعلانات: 反面. | Free, but full of adverts: 反面.
+? 忙[いそが]しくて、 昼食[ちゅうしょく]-は ___、 水[みず]-さえ 飲[の]んで いない。 | おろか / 次第[しだい] / かぎり | ولا حتى الماء: はおろか. | Not even water: はおろか.
+? 鍵[かぎ]-は かばん-に あると ___ いたが、 本当[ほんとう]-は 玄関[げんかん]-に あった。 | 思[おも]い込[こ]んで / 思[おも]い合[あ]って / 思[おも]い切[き]って | اقتناع خاطئ: 思い込む. | A mistaken belief: 思い込む.
+? 残[のこ]った 野菜[やさい]-は、 今夜[こんや]-の スープ-で 全部[ぜんぶ] 使[つか]い___。 | 切[き]る / 合[あ]う / 込[こ]む | نستعمل كل ما بقي: 使い切る. | We use up all that is left: 使い切る.
+? 去年[きょねん]-の 売[う]り上[あ]げ-が 目標[もくひょう]-を ___、 社長[しゃちょう]-は 喜[よろこ]んだ。 | 上回[うわまわ]り / 下回[したまわ]り / 見回[みまわ]り | فاق الهدف ففرح المدير: 上回る. | Sales beat the target, so the boss was pleased: 上回る.
+? 小[ちい]さな 文字[もじ]-なら ___、 この 大[おお]きな 看板[かんばん]-を 見落[みお]とす とは。 | まだしも / おろか / 反面[はんめん] | لو كانت الكتابة صغيرة لعذرناه: ならまだしも. | Small print would be understandable: ならまだしも.

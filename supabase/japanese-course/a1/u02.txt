@@ -1,0 +1,246 @@
+@unit 2 | البلاد والأرقام | Countries and numbers
+
+@words W1 | البلاد واللغات | Countries and languages
+くに | بلد | country | わたし-の くに-は ヨルダン-です。 | بلدي الأردن. | My country is Jordan. | 🌍
+にほん | اليابان | Japan | にほん-は きれい-な くに-です。 | اليابان بلد جميل. | Japan is a beautiful country. | 🗾
+ヨルダン | الأردن | Jordan | わたし-は ヨルダン-から きました。 | أنا من الأردن. | I'm from Jordan. | 🏜️
+エジプト | مصر | Egypt | オマルさん-の くに-は エジプト-です。 | بلد عمر مصر. | Omar's country is Egypt. | 🐫
+ちゅうごく | الصين | China | ちゅうごく-は おおきい くに-です。 | الصين بلد كبير. | China is a big country. | 🐼
+フランス | فرنسا | France | フランス-の パン-は おいしい-です。 | الخبز الفرنسي لذيذ. | French bread is delicious. | 🥐
+アメリカ | أمريكا | America, the USA | せんせい-は アメリカ-から きました。 | المعلّم من أمريكا. | The teacher is from America. | 🗽
+にほんじん | ياباني، يابانية | Japanese (person) | たなかさん-は にほんじん-です。 | السيد تاناكا ياباني. | Mr Tanaka is Japanese. | 👘
+ヨルダンじん | أردني، أردنية | Jordanian (person) | サラさん-は ヨルダンじん-です。 | سارة أردنية. | Sara is Jordanian. | 🧕
+にほんご | اللغة اليابانية | Japanese (language) | これ-は にほんご-の ほん-です。 | هذا كتاب ياباني. | This is a Japanese book. | ✍️
+アラビアご | اللغة العربية | Arabic (language) | アラビアご-は むずかしい-です-か。 | هل اللغة العربية صعبة؟ | Is Arabic difficult? | 📖
+えいご | اللغة الإنجليزية | English (language) | わたし-は えいご-の せんせい-です。 | أنا معلّم لغة إنجليزية. | I'm an English teacher. | 📘
+* しつれい-です-が、 {どちら}-から きました-か。 | عفوًا، من أين حضرتك؟ | Excuse me, where are you from?
+* わたし-は {アンマン}-から きました。 | أنا من عمّان. | I'm from Amman.
+* いいえ、 わたし-は {ちゅうごくじん}-じゃ ありません。 | لا، لستُ صينيًا. | No, I'm not Chinese.
+* せんせい-の {くに}-は どこ-です-か。 | ما بلد المعلّم؟ | What country is the teacher from?
+* はい、 {にほんご}-が すこし わかります。 | نعم، أفهم اليابانية قليلًا. | Yes, I understand a little Japanese.
+* わたし-の ともだち-は {フランスじん}-です。 | صديقي فرنسي. | My friend is French.
+
+@lesson S1 | どちら-から きました-か | من أين أنت؟ | Where are you from?
+intro | نسأل الناس من أين هم، ونقول بلدنا ومدينتنا وجنسيتنا ولغتنا. | We ask people where they are from, and say our own country, city, nationality and language.
+sum | نسأل: どちらから きましたか。 ونجيب: ヨルダンから きました。 الجنسية بـ じん واللغة بـ ご. | We ask どちらから きましたか。 and answer ヨルダンから きました。 じん makes the person, ご the language.
+# ヨルダン-から きました | أنا من الأردن | I'm from Jordan
+rule | نسأل بأدب: どちらから きましたか。 كلمة どちら هي «أين» المهذّبة. | Ask politely: どちらから きましたか。 どちら is a polite “where”.
+rule | نجيب بالبلد أو المدينة ثم から きました: アンマンから きました。 | Answer with your country or city + から きました: アンマンから きました。
+rule | كلمة から تعني «من»، لكنها تأتي بعد المكان لا قبله: ヨルダンから. | から means “from”, but it comes after the place, not before it: ヨルダンから.
+- どちら-から きました-か。 | من أين حضرتك؟ | Where are you from?
+- エジプト-から きました。 | أنا من مصر. | I'm from Egypt.
+- にほん-の どこ-から きました-か。 | من أي مكان في اليابان أنت؟ | Where in Japan are you from?
+- おくに-は どちら-です-か。 | ما بلد حضرتك؟ | What country are you from?
+- そう-です-か。 | حقًا؟ هكذا إذن. | I see.
+> はじめまして。 ヨルダン-の アンマン-から きました。 | تشرّفنا. أنا من عمّان في الأردن. | Nice to meet you. I'm from Amman in Jordan.
+> たなかさん-は にほん-の おおさか-から きました。 | السيد تاناكا من أوساكا في اليابان. | Mr Tanaka is from Osaka in Japan.
+? しつれい-です-が、 ___-から きました-か。 | どちら / なん / だれ | どちら = أين (بأدب). | どちら = where (polite).
+? わたし-は アンマン-___ きました。 | から / は / です | から = من، وتأتي بعد المكان. | から = from, after the place.
+? – どちら-から きました-か。 – エジプト-から ___。 | きました / わかりました / おねがいします | نجيب بالفعل نفسه: きました. | We answer with the same verb: きました.
+? – わたし-は おおさか-から きました。 – ああ、 ___-です-か。 | そう / はい / なまえ | نُظهر أننا فهمنا: そうですか. | To show we have understood: そうですか.
+? – ヨルダン-___ どこ-から きました-か。 – イルビド-です。 | の / か / です | ヨルダンの どこ = أين في الأردن. | ヨルダンの どこ = where in Jordan.
+? オマルさん-の ___-は どこ-です-か。 – エジプト-です。 | くに / なまえ / えいご | مصر بلد: くに. | Egypt is a country: くに.
+# にほんじん-です-か | هل أنت ياباني؟ | Are you Japanese?
+rule | الجنسية: اسم البلد ثم じん (إنسان): ヨルダンじん. | Nationality: the country + じん (person): ヨルダンじん.
+rule | اللغة: اسم البلد ثم ご: にほんご. وانتبه إلى えいご الإنجليزية. | Language: the country + ご: にほんご. Note えいご for English.
+rule | لا مذكر ولا مؤنث: にほんじん تعني ياباني ويابانية. | There is no gender: にほんじん is a Japanese man or woman.
+- フランスじん | فرنسي، فرنسية | French (person)
+- フランスご | اللغة الفرنسية | French (language)
+- アメリカじん | أمريكي، أمريكية | American
+- ちゅうごくご | اللغة الصينية | Chinese (language)
+- アラブじん | عربي، عربية | Arab (person)
+> わたし-の ともだち-は ちゅうごくじん-です。 | صديقتي صينية. | My friend is Chinese.
+> えいご-の せんせい-は アメリカじん-です。 | معلّم الإنجليزية أمريكي. | The English teacher is American.
+? たなかさん-は とうきょう-から きました。 にほん___-です。 | じん / ご / さん | إنسان من اليابان: にほんじん. | A person from Japan: にほんじん.
+? わたしたち-は アラビア___-を はなします。 | ご / じん / さん | نتكلم لغة: アラビアご. | We speak a language: アラビアご.
+? リナさん-は アンマン-から きました。 ___-です。 | ヨルダンじん / にほんじん / フランスご | عمّان في الأردن: ヨルダンじん. | Amman is in Jordan: ヨルダンじん.
+? エジプト-の ひと-は ___-です。 | エジプトじん / エジプトご / えいご | شخص من مصر: エジプトじん. | A person from Egypt: エジプトじん.
+? アメリカ-の ひと-は ___-を はなします。 | えいご / アメリカじん / ちゅうごくじん | الإنجليزية: えいご. | English: えいご.
+? フランスご-の ___-は フランスじん-です。 | せんせい / にほんご / くに | المعلّم شخص، فله جنسية. | A teacher is a person, so has a nationality.
+
+@words W2 | الأرقام وبياناتي | Numbers and my details
+ゼロ | صفر | zero | さん、 に、 いち、 ゼロ！ | ثلاثة، اثنان، واحد، صفر! | Three, two, one, zero! | 🚀
+いち | واحد | one | いち たす に-は さん-です。 | واحد زائد اثنين يساوي ثلاثة. | One plus two is three. | ☝️
+に | اثنان | two | に たす よん-は ろく-です。 | اثنان زائد أربعة يساوي ستة. | Two plus four is six. | ✌️
+さん | ثلاثة | three | さん たす いち-は よん-です。 | ثلاثة زائد واحد يساوي أربعة. | Three plus one is four. | 🔺
+よん | أربعة | four | わたし-の ばんごう-は よん-です。 | رقمي أربعة. | My number is four. | 🍀
+ご | خمسة | five | ご たす に-は なな-です。 | خمسة زائد اثنين يساوي سبعة. | Five plus two is seven. | 🖐️
+ろく | ستة | six | ろく たす さん-は きゅう-です。 | ستة زائد ثلاثة يساوي تسعة. | Six plus three is nine. | 🎲
+なな | سبعة | seven | サラさん-の ばんごう-は なな-です。 | رقم سارة سبعة. | Sara's number is seven. | 🌈
+はち | ثمانية | eight | はち ひく さん-は ご-です。 | ثمانية ناقص ثلاثة يساوي خمسة. | Eight minus three is five. | 🐙
+きゅう | تسعة | nine | きゅう ひく はち-は いち-です。 | تسعة ناقص ثمانية يساوي واحدًا. | Nine minus eight is one. | ⚾
+じゅう | عشرة | ten | はち、 きゅう、 じゅう、 じゅういち、 じゅうに。 | ثمانية، تسعة، عشرة، أحد عشر، اثنا عشر. | Eight, nine, ten, eleven, twelve. | 🙌
+でんわばんごう | رقم الهاتف | phone number | すみません、 でんわばんごう-は なんばん-です-か。 | عفوًا، ما رقم هاتفك؟ | Excuse me, what is your phone number? | 📞
+* じゅう たす いち-は {じゅういち}-です。 | عشرة زائد واحد يساوي أحد عشر. | Ten plus one is eleven.
+* さん ひく さん-は {ゼロ}-です。 | ثلاثة ناقص ثلاثة يساوي صفرًا. | Three minus three is zero.
+* けんさん-の ばんごう-は {じゅうに}-です。 | رقم كِن اثنا عشر. | Ken's number is twelve.
+* ここ-に {じゅうしょ}-を おねがいします。 | اكتب العنوان هنا من فضلك. | Your address here, please.
+* すみません、 {メールアドレス}-は なん-です-か。 | عفوًا، ما بريدك الإلكتروني؟ | Excuse me, what is your email address?
+* {よんばん}-の かた、 こちら-へ どうぞ。 | صاحب الرقم أربعة، تفضّل إلى هنا. | Number four, this way please.
+
+@lesson S2 | ひらがな：さ・た | الهيراغانا: さ و た | Hiragana: さ and た
+intro | عشرة حروف جديدة: حروف السين وحروف التاء. فيها ثلاثة أصوات خاصة: shi و chi و tsu. | Ten new letters: the s line and the t line. Three of them have a special sound: shi, chi and tsu.
+sum | نقرأ الآن さ し す せ そ و た ち つ て と، وكلمات مثل すし و くつ. | We can now read さ し す せ そ and た ち つ て と, and words such as すし and くつ.
+# さ し す せ そ | حروف السين | The s letters
+rule | نضيف s قبل كل حركة. لكن し تُلفظ shi، أي «شِ» وليس «سِ». | Put s before each vowel. But し is said “shi”, not “si”.
+rule | في آخر です و ます نكاد لا نسمع حركة す: نقول des. | At the end of です and ます we hardly hear the vowel of す: “des”.
+= さ | sa = سَ | sa as in “sun”, short
+= し | shi = شِ | shi as in “ship”
+= す | su = سُ والشفتان غير مدوّرتين | su as in “soup”, but short
+= せ | se كما في set الإنجليزية | se as in “set”
+= そ | so قصيرة، كما في sort الإنجليزية | so as in “sort”, but short
+> にほん-の すし-は おいしい-です。 | السوشي الياباني لذيذ. | Japanese sushi is delicious.
+> せんせい-の いす-は あそこ-です。 | كرسي المعلّم هناك. | The teacher's chair is over there.
+? す___ 🍣 | し / さ / せ | السوشي: すし. | Sushi: すし.
+? か___ ☂️ | さ / す / せ | المظلة: かさ. | Umbrella: かさ.
+? い___ 🪑 | す / し / せ | الكرسي: いす. | Chair: いす.
+? ___んせい 🧑‍🏫 | せ / さ / し | المعلّم: せんせい. | Teacher: せんせい.
+? ___ら ☁️ | そ / せ / す | السماء: そら. | The sky: そら.
+? ___くら 🌸 | さ / き / せ | زهر الكرز: さくら. شكل さ قريب من き. | Cherry blossom: さくら. さ looks a little like き.
+# た ち つ て と | حروف التاء | The t letters
+rule | نضيف t قبل الحركة: た て と. لكن ち تُلفظ chi، و つ تُلفظ tsu. | Put t before the vowel: た て と. But ち is said “chi” and つ “tsu”.
+rule | حرف つ مثل «تسُ» في مقطع واحد: くつ = kutsu. | つ is “ts” and “u” in one beat, as in “cats”: くつ = kutsu.
+= た | ta = تَ | ta as in “tan”, short
+= ち | chi = تشِ | chi as in “cheese”, short
+= つ | tsu = تسُ | tsu as in “cats” + u
+= て | te كما في ten الإنجليزية | te as in “ten”
+= と | to قصيرة، كما في torn الإنجليزية | to as in “torn”, but short
+> これ-は わたし-の くつ-です。 | هذا حذائي. | These are my shoes.
+> ともだち-の うち-は あそこ-です。 | بيت صديقي هناك. | My friend's house is over there.
+? く___ 👟 | つ / す / ち | الحذاء: くつ. | Shoes: くつ.
+? ___こ 🐙 | た / て / と | الأخطبوط: たこ. | Octopus: たこ.
+? ___けい ⌚ | と / た / て | الساعة: とけい. | Watch: とけい.
+? ともだ___ 👭 | ち / さ / つ | الصديقة: ともだち. | Friend: ともだち.
+? ___がみ ✉️ | て / た / と | الرسالة: てがみ. | Letter: てがみ.
+? ___き 🌙 | つ / と / ち | القمر: つき. | The moon: つき.
+# よみましょう | لنقرأ | Let's read
+rule | اقرأ كل حرف بالطول نفسه: ち، か، て، つ ثم ちかてつ. | Give every letter the same length: ち, か, て, つ, then ちかてつ.
+rule | انتبه: さ و ち متشابهان ومتعاكسان في الاتجاه. | Careful: さ and ち look alike but face opposite ways.
+- すし | سوشي (sushi) | sushi (sushi)
+- くつ | حذاء (kutsu) | shoes (kutsu)
+- とけい | ساعة (tokei) | clock, watch (tokei)
+- ちかてつ | مترو الأنفاق (chikatetsu) | underground (chikatetsu)
+- さとう | سكر (satō) | sugar (satō)
+- あした | غدًا (ashita) | tomorrow (ashita)
+> すみません、 ちかてつ-の えき-は どこ-です-か。 | عفوًا، أين محطة المترو؟ | Excuse me, where is the underground station?
+> これ-は せんせい-の とけい-です。 | هذه ساعة المعلّم. | This is the teacher's watch.
+? これ-は ___-です。 👟 | くつ / くち / すし | الحذاء: くつ. أما くち فهي الفم. | Shoes: くつ. くち is a mouth.
+? これ-は ___-です。 ⌚ | とけい / さとう / あした | الساعة: とけい. | Watch: とけい.
+? これ-は ___-です。 🍣 | すし / いす / くつ | السوشي: すし. | Sushi: すし.
+? ちか___つ 🚇 | て / と / た | المترو: ちかてつ. | The underground: ちかてつ.
+? 「そと」-の さいしょ-の ひらがな-は ___-です。 | そ / と / て | تبدأ そと (خارجًا) بالحرف そ. | そと (outside) starts with そ.
+? 「つくえ」-の さいしょ-の ひらがな-は ___-です。 | つ / く / し | تبدأ つくえ (طاولة) بالحرف つ. | つくえ (desk) starts with つ.
+
+@lesson G1 | わたし-は 〜-です | جملة «أنا كذا» | “I am …”
+intro | أول قاعدة: كيف نبني جملة «أ هو ب»، وكيف ننفيها، ونسأل، ونقول «أيضًا». | Our first grammar: how to say “A is B”, make it negative, ask a question and say “too”.
+sum | わたしは がくせいです。 النفي: がくせいじゃ ありません。 السؤال بـ か، و«أيضًا» بـ も. | わたしは がくせいです。 Negative: がくせいじゃ ありません。 か asks, and も means “too”.
+# わたし-は がくせい-です | أنا طالب | I'm a student
+rule | نضع は بعد من نتكلم عنه، و です في آخر الجملة: わたしは がくせいです。 | は follows the person we talk about, です closes the sentence: わたしは がくせいです。
+rule | كلمة です لا تتغيّر مع أنا وأنت وهو وهم: せんせいです。 | です never changes for I, you, he or they: せんせいです。
+rule | لا أداة تعريف ولا جمع ولا مؤنث: がくせい = طالب، الطالبة، طلاب. | No article, plural or gender: がくせい = a student, the student, students.
+- わたし-は がくせい-です。 | أنا طالب. | I'm a student.
+- わたしたち-は ともだち-です。 | نحن أصدقاء. | We are friends.
+- かれ-は せんせい-です。 | هو معلّم. | He is a teacher.
+- かのじょ-は にほんじん-です。 | هي يابانية. | She is Japanese.
+= は | تأتي بعد ما نتكلم عنه، وتُلفظ wa | follows what we talk about, said “wa”
+> オマルさん-は アラビアご-の せんせい-です。 | عمر معلّم لغة عربية. | Omar is an Arabic teacher.
+> わたしたち-は にほんご-の がくせい-です。 | نحن طلاب لغة يابانية. | We are students of Japanese.
+? サラさん-___ ヨルダンじん-です。 | は / の / から | بعد من نتكلم عنه: は. | After the person we talk about: は.
+? わたし-は けん-です。 にほんじん-___。 | です / は / の | الجملة تنتهي بـ です. | The sentence ends in です.
+? ___-は がくせい-です。 なまえ-は リナ-です。 | わたし / はい / どうぞ | わたしは = أنا. | わたしは = I.
+? こちら-は ゆきさん-です。 ___-は にほんじん-です。 | かのじょ / はい / なん | かのじょ = هي. | かのじょ = she.
+? わたし-は ___。 | がくせい-です / がくせい-は / がくせい-の | تنتهي الجملة بـ です. | The sentence ends in です.
+? サラさん-と わたし-は ___-です。 | ともだち / はじめまして / どうぞ | لا جمع في اليابانية: ともだち = أصدقاء أيضًا. | No plural in Japanese: ともだち is also “friends”.
+# がくせい-じゃ ありません | لستُ طالبًا | I'm not a student
+rule | للنفي نضع じゃ ありません مكان です: がくせいじゃ ありません。 | For “not”, put じゃ ありません in place of です: がくせいじゃ ありません。
+rule | في الكتابة والكلام الرسمي نقول では ありません، والمعنى واحد. نلفظها dewa. | In writing and formal speech it is では ありません (said “dewa”), with the same meaning.
+- がくせい-じゃ ありません。 | لستُ طالبًا. | I'm not a student.
+- にほんじん-じゃ ありません。 | لستُ يابانيًا. | I'm not Japanese.
+- せんせい-では ありません。 | لستُ معلّمًا. | I'm not a teacher.
+- いいえ、 ちがいます。 | لا، هذا غير صحيح. | No, that's not right.
+> いいえ、 わたし-は にほんじん-じゃ ありません。 | لا، لستُ يابانيًا. | No, I'm not Japanese.
+> けんさん-は えいご-の せんせい-じゃ ありません。 | كِن ليس معلّم إنجليزية. | Ken is not an English teacher.
+? – にほんじん-です-か。 – いいえ、 にほんじん-___ ありません。 | じゃ / か / の | النفي: じゃ ありません. | The negative: じゃ ありません.
+? わたし-は せんせい-じゃ ___。 がくせい-です。 | ありません / です / あります | «لستُ»: じゃ ありません. | “I'm not”: じゃ ありません.
+? – サラさん-です-か。 – いいえ、 ___。 ヌール-です。 | ちがいます / そう-です / はじめまして | نصحّح بـ ちがいます. | We correct with ちがいます.
+? いいえ、 エジプトじん-___。 ヨルダンじん-です。 | じゃ ありません / です / です-か | بعد いいえ ننفي الخطأ. | After いいえ we deny the mistake.
+? – がくせい-です-か。 – ___、 がくせい-じゃ ありません。 | いいえ / はい / どうぞ | الجواب منفي: いいえ. | The answer is negative: いいえ.
+? – リナさん-は せんせい-です-か。 – いいえ、 ___-じゃ ありません。 | せんせい / はい / どうぞ | ننفي الكلمة نفسها التي في السؤال. | We deny the same word as in the question.
+# わたし-も がくせい-です | أنا أيضًا طالب | I'm a student too
+rule | السؤال: か في الآخر، وترتيب الكلمات لا يتغيّر: がくせいですか。 | A question: か at the end, the word order stays the same: がくせいですか。
+rule | «أيضًا» = も، وتأخذ مكان は: わたしも がくせいです。 | “Too” = も, in the place of は: わたしも がくせいです。
+rule | نسأل عن الشيء بـ なん، وعن الشخص بـ だれ، وعن المكان بـ どこ. | なん asks “what”, だれ “who” and どこ “where”.
+- わたし-も がくせい-です。 | أنا أيضًا طالب. | I'm a student too.
+- サラさん-も ヨルダンじん-です-か。 | هل سارة أردنية أيضًا؟ | Is Sara Jordanian too?
+- だれ-です-か。 | من هو؟ | Who is it?
+- どこ-です-か。 | أين هو؟ | Where is it?
+= も | أيضًا، وتأخذ مكان は | too, in the place of は
+> わたし-も にほんご-の がくせい-です。 | أنا أيضًا طالب لغة يابانية. | I'm a student of Japanese too.
+> サラさん-も ヨルダン-から きました-か。 | هل سارة أيضًا من الأردن؟ | Is Sara from Jordan too?
+? サラさん-は がくせい-です。 わたし-___ がくせい-です。 | も / か / から | «أنا أيضًا»: わたしも. | “Me too”: わたしも.
+? – ゆきさん-は にほんじん-です-___。 – はい、 そう-です。 | か / も / は | السؤال ينتهي بـ か. | A question ends in か.
+? – おなまえ-は ___-です-か。 – リナ-です。 | なん / どこ / はい | نسأل عن الاسم بـ なん. | We ask for a name with なん.
+? – せんせい-は ___-です-か。 – たなかせんせい-です。 | だれ / どこ / いいえ | نسأل عن شخص بـ だれ. | We ask about a person with だれ.
+? – オマルさん-の くに-は ___-です-か。 – エジプト-です。 | どこ / だれ / いいえ | نسأل عن المكان بـ どこ. | We ask about a place with どこ.
+? – わたし-は アンマン-から きました。 – わたし-___ アンマン-から きました。 | も / か / です | الاثنان من عمّان: も. | Both are from Amman: も.
+
+@lesson R1 | よみもの：わたしたち-の クラス | نص للقراءة: صفّنا | Reading: Our class
+intro | لينا تعرّفنا على زملائها في صف اليابانية: من أين هم وماذا يتكلمون. | Lina introduces her classmates in the Japanese course: where they are from and what they speak.
+sum | قرأنا عن صف لينا، وصرنا نقول رقم الهاتف وبياناتنا. | We read about Lina's class and can give our phone number and personal details.
+# わたしたち-の クラス | صفّنا | Our class
+rule | النص بسيط: كل جملة تنتهي بـ です أو بفعل. انتبه إلى も و じゃ ありません. | A simple text: every sentence ends in です or a verb. Watch for も and じゃ ありません.
+- クラス | صف، دورة | class
+- わたしたち | نحن | we
+- みんな | الجميع، كلنا | everyone, all of us
+- はなします | يتكلم، أتكلم | speak
+> わたし-は リナ-です。 ヨルダン-から きました。 | أنا لينا. أنا من الأردن. | I'm Lina. I'm from Jordan.
+> オマルさん-は エジプトじん-です。 せんせい-じゃ ありません。 | عمر مصري. هو ليس معلّمًا. | Omar is Egyptian. He is not a teacher.
+> オマルさん-も わたし-も アラビアご-を はなします。 | عمر وأنا نتكلم العربية. | Omar and I both speak Arabic.
+> マリーさん-は フランスじん-です。 フランスご-を はなします。 | ماري فرنسية. تتكلم الفرنسية. | Marie is French. She speaks French.
+> リンさん-は ちゅうごくじん-です。 わたし-の ともだち-です。 | لين صينية. هي صديقتي. | Lin is Chinese. She is my friend.
+> せんせい-は たなかさん-です。 にほんじん-です。 | المعلّم هو السيد تاناكا. هو ياباني. | The teacher is Mr Tanaka. He is Japanese.
+> わたしたち-は みんな にほんご-を はなします。 | كلنا نتكلم اليابانية. | We all speak Japanese.
+? リナさん-は ___-から きました。 | ヨルダン / エジプト / フランス | تقول: ヨルダンから きました. | She says: ヨルダンから きました.
+? オマルさん-は ___-じゃ ありません。 | せんせい / エジプトじん / アラブじん | عمر ليس معلّمًا. | Omar is not a teacher.
+? リナさん-___ オマルさん-も アラビアご-を はなします。 | も / か / から | الاثنان يتكلمان العربية: も… も. | Both speak Arabic: も … も.
+? マリーさん-は ___-です。 | フランスじん / アメリカじん / ちゅうごくじん | ماري فرنسية. | Marie is French.
+? リナさん-の ちゅうごくじん-の ともだち-は ___-です。 | リンさん / マリーさん / オマルさん | لين هي الصديقة الصينية. | Lin is the Chinese friend.
+? わたしたち-は みんな ___-を はなします。 | にほんご / フランスご / ちゅうごくご | اللغة المشتركة: にほんご. | The language they share: にほんご.
+# でんわばんごう-は なんばん-です-か | ما رقم هاتفك؟ | What's your phone number?
+rule | نقرأ رقم الهاتف رقمًا رقمًا، ونقول の بين المجموعات: ゼロロクの… | Read a phone number figure by figure, with の between the groups.
+rule | في الأرقام نقول غالبًا よん (4) و なな (7) و きゅう (9). | In numbers we mostly say よん (4), なな (7) and きゅう (9).
+rule | بعد العشرة نركّب: じゅう ثم いち = じゅういち (11)، じゅうに (12). | After ten we build: じゅう + いち = じゅういち (11), じゅうに (12).
+- なんばん-です-か。 | ما الرقم؟ | What number is it?
+- ゼロ ろく-の ご に さん-です。 | صفر ستة، خمسة اثنان ثلاثة. | It's zero six, five two three.
+- じゅうしょ-は アンマン-です。 | العنوان في عمّان. | The address is in Amman.
+- もう いちど おねがいします。 | مرة أخرى من فضلك. | Once more, please.
+> サラさん-の でんわばんごう-は なんばん-です-か。 | ما رقم هاتف سارة؟ | What is Sara's phone number?
+> わたし-の ばんごう-は じゅうに-です。 | رقمي اثنا عشر. | My number is twelve.
+? はち たす に-は ___-です。 | じゅう / なな / ろく | ثمانية زائد اثنين: じゅう. | 8 + 2 = 10: じゅう.
+? でんわばんごう-は ___-です-か。 | なんばん / だれ / どちら | نسأل عن الرقم: なんばん. | We ask for a number: なんばん.
+? ろく、 なな、 ___、 きゅう。 | はち / よん / じゅう | بين 7 و 9: はち. | Between 7 and 9: はち.
+? じゅう たす に-は ___-です。 | じゅうに / にじゅう / じゅういち | عشرة ثم اثنان: じゅうに. | Ten, then two: じゅうに.
+? ご ひく ご-は ___-です。 | ゼロ / いち / じゅう | خمسة ناقص خمسة: ゼロ. | 5 − 5 = 0: ゼロ.
+? すみません、 でんわばんごう-を ___ いちど おねがいします。 | もう / どこ / から | もう いちど = مرة أخرى. | もう いちど = once more.
+
+@lesson Q1 | まとめ 2か | مراجعة الوحدة 2 | Review: unit 2
+intro | مراجعة البلاد واللغات والأرقام، وجملة わたしは … です، والحروف さ و た. | Review of countries, languages and numbers, the sentence わたしは … です, and the letters さ and た.
+sum | راجعنا الوحدة 2. التالي: العائلة، والملكية بـ の، والعمر، وحروف な و は. | Unit 2 reviewed. Next: the family, の for “of”, ages, and the letters な and は.
+words
+# ヨルダン-から きました | من أين أنت؟ | Where are you from?
+rule | الإثبات: がくせいです。 النفي: がくせいじゃ ありません。 السؤال: がくせいですか。 | Yes: がくせいです。 No: がくせいじゃ ありません。 Question: がくせいですか。
+rule | البلد ثم じん للإنسان، ثم ご للغة: にほんじん، にほんご. | Country + じん for the person, + ご for the language: にほんじん, にほんご.
+- どちら-から きました-か。 | من أين حضرتك؟ | Where are you from?
+- にほんじん-じゃ ありません。 | لستُ يابانيًا. | I'm not Japanese.
+- わたし-も がくせい-です。 | أنا أيضًا طالب. | I'm a student too.
+- なんばん-です-か。 | ما الرقم؟ | What number is it?
+> わたし-は ヨルダン-の アンマン-から きました。 | أنا من عمّان في الأردن. | I'm from Amman in Jordan.
+> ゆきさん-も けんさん-も にほんじん-です。 | يوكي وكِن كلاهما يابانيان. | Yuki and Ken are both Japanese.
+? – どちら-___ きました-か。 – アンマン-から きました。 | から / は / も | «من أين»: どちらから. | “From where”: どちらから.
+? けんさん-は にほんじん-です。 ゆきさん-___ にほんじん-です。 | も / から / です | يوكي أيضًا: も. | Yuki too: も.
+? わたし-は にほんじん-じゃ ___。 ヨルダンじん-です。 | ありません / です / きました | النفي: じゃ ありません. | The negative: じゃ ありません.
+? せんせい-は アメリカじん-です。 ___-の せんせい-です。 | えいご / アメリカじん / どちら | معلّم لغة: えいごの せんせい. | A language teacher: えいごの せんせい.
+? さん たす よん-は ___-です。 | なな / ろく / はち | ثلاثة زائد أربعة: なな. | 3 + 4 = 7: なな.
+? きゅう、 じゅう、 ___。 | じゅういち / いちじゅう / じゅうじゅう | عشرة ثم واحد: じゅういち. | Ten, then one: じゅういち.
+? く___ 👟 | つ / し / ち | الحذاء: くつ. | Shoes: くつ.
+? ___けい ⌚ | と / そ / て | الساعة: とけい. | Watch: とけい.

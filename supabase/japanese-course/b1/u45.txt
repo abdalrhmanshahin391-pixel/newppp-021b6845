@@ -1,0 +1,214 @@
+@unit 45 | الثقافة والفن | Culture and art
+
+@words W1 | الفن والموسيقى | Art and music
+作品[さくひん] | عمل فني | work (of art) | この 美術館[びじゅつかん]-には 若[わか]い 人[ひと]-の 作品[さくひん]-が 多[おお]い。 | في هذا المتحف أعمال كثيرة لفنانين شباب. | This museum has many works by young people. | 🖼️
+展示[てんじ]する | يعرض (في معرض) | to exhibit | 学生[がくせい]-の 写真[しゃしん]-を 展示[てんじ]する 部屋[へや]-を 借[か]りた。 | استأجرنا قاعة لعرض صور الطلاب. | We hired a room to exhibit the students' photos. | 🏛️
+芸術家[げいじゅつか] | فنان | artist | あの 芸術家[げいじゅつか]-は 古[ふる]い 木[き]-で 鳥[とり]-を 作[つく]る。 | يصنع ذلك الفنان طيورًا من خشب قديم. | That artist makes birds out of old wood. | 🧑‍🎨
+彫刻[ちょうこく] | نحت، منحوتة | sculpture | 公園[こうえん]-の 真[ま]ん中[なか]-に 石[いし]-の 彫刻[ちょうこく]-が ある。 | في وسط الحديقة منحوتة من حجر. | There is a stone sculpture in the middle of the park. | 🗿
+陶芸[とうげい] | صناعة الخزف | pottery, ceramics | 週末[しゅうまつ]-は 陶芸[とうげい]-の 教室[きょうしつ]-で 皿[さら]-を 作[つく]る。 | في عطلة الأسبوع أصنع صحونًا في صف الخزف. | At weekends I make plates in a pottery class. | 🏺
+書道[しょどう] | فن الخط | calligraphy | 書道[しょどう]-は 紙[かみ]-と 筆[ふで]-が あれば できる。 | يكفي الورق والريشة لممارسة فن الخط. | You can do calligraphy if you have paper and a brush. | 🖌️
+水彩画[すいさいが] | لوحة بألوان مائية | watercolour | 祖父[そふ]-は 海[うみ]-の 水彩画[すいさいが]-を 部屋[へや]-に かけている。 | يعلّق جدي في غرفته لوحة مائية للبحر. | My grandfather has a watercolour of the sea hanging in his room. | 🎨
+作曲[さっきょく]する | يلحّن، يؤلّف موسيقى | to compose | 妹[いもうと]-は ピアノ-で 作曲[さっきょく]する こと-が できる。 | تستطيع أختي الصغرى أن تلحّن على البيانو. | My younger sister can compose at the piano. | 🎼
+演奏[えんそう]する | يعزف (أمام الناس) | to perform (music) | 駅[えき]-の 前[まえ]-で バイオリン-を 演奏[えんそう]する 人[ひと]-が いた。 | كان أمام المحطة شخص يعزف على الكمان. | There was someone playing the violin in front of the station. | 🎻
+歌詞[かし] | كلمات الأغنية | lyrics | 歌詞[かし]-の 意味[いみ]-が 分[わ]かる-と、 歌[うた]-が もっと 楽[たの]しい。 | تصبح الأغنية أمتع حين نفهم كلماتها. | A song is more fun when you understand the lyrics. | 🎤
+筆[ふで] | ريشة الخط والرسم | (writing or paint) brush | 細[ほそ]い 筆[ふで]-で 自分[じぶん]-の 名前[なまえ]-を 書[か]いた。 | كتبتُ اسمي بريشة رفيعة. | I wrote my name with a thin brush. | ✒️
+録音[ろくおん]する | يسجّل (صوتًا) | to record (sound) | 自分[じぶん]-の 歌[うた]-を 録音[ろくおん]する-の-は 少[すこ]し 恥[は]ずかしい。 | تسجيل غنائي بصوتي مُخجِل قليلًا. | It's a little embarrassing to record my own singing. | 🎙️
+* この {作品[さくひん]}-は 紙[かみ]-だけ-で 作[つく]られている。 | هذا العمل مصنوع من الورق فقط. | This work is made of nothing but paper.
+* 有名[ゆうめい]-な {芸術家[げいじゅつか]}-の 家[いえ]-が 美術館[びじゅつかん]-に なった。 | تحوّل بيت فنان مشهور إلى متحف. | A famous artist's house has become a museum.
+* 私[わたし]-たち-の 絵[え]-が 市役所[しやくしょ]-に {展示[てんじ]された}。 | عُرضت لوحاتنا في مبنى البلدية. | Our pictures were exhibited at the city hall.
+* 祭[まつ]り-で 古[ふる]い 曲[きょく]-を {演奏[えんそう]した}。 | عزفنا لحنًا قديمًا في المهرجان. | We performed an old piece at the festival.
+* {書道[しょどう]}-の 先生[せんせい]-は いつも 姿勢[しせい]-が いい。 | معلّمة الخط تجلس دائمًا باستقامة. | The calligraphy teacher always sits up straight.
+* 太[ふと]い {筆[ふで]}-で 大[おお]きく 「春[はる]」-と 書[か]いた。 | كتبتُ كلمة «ربيع» كبيرة بريشة عريضة. | I wrote a big “spring” with a thick brush.
+
+@lesson S1 | 作品[さくひん]-を すすめる | نرشّح عملًا أحببناه | Recommending a work
+intro | شاهدتَ معرضًا أو قرأتَ قصة وتريد أن يستمتع بها أصدقاؤك. نتعلّم كيف نصف العمل في جمل قليلة، ونقول ما أعجبنا، ونرشّحه بحماس. | You have seen an exhibition or read a story and want your friends to enjoy it too. We learn to describe a work in a few sentences, say what we liked and recommend it warmly.
+sum | نصف: 〜を描いた絵です، ونقول ما أعجبنا: 特に〜がよかったです، ونرشّح: ぜひ見てみてください، おすすめです. | Describe: 〜を描いた絵です. Say what you liked: 特に〜がよかったです. Recommend: ぜひ見てみてください, おすすめです.
+# どんな 作品[さくひん]-です-か | ما هذا العمل؟ | What kind of work is it?
+rule | نصف الموضوع: 海を描いた絵です = لوحة ترسم البحر. والجملة كلها تأتي قبل الاسم. | Say what it shows: 海を描[えが]いた絵です = a picture of the sea. The whole clause comes before the noun.
+rule | نذكر صاحب العمل والزمن: 百年前に作られた作品です. | Give the time or the maker: 百年前に作られた作品です = it was made a hundred years ago.
+rule | نبرز ما أعجبنا: 特に色がすばらしいです، 音が心に残りました. | Bring out what you liked: 特に色がすばらしいです, 音が心に残りました.
+- 百年前[ひゃくねんまえ]-に 作[つく]られました。 | صُنع قبل مئة سنة. | It was made a hundred years ago.
+- 特[とく]に 色[いろ]-が すばらしい-です。 | الألوان رائعة على الأخص. | The colours especially are wonderful.
+- 最後[さいご]-の 場面[ばめん]-で 泣[な]きました。 | بكيتُ في المشهد الأخير. | I cried at the last scene.
+- 心[こころ]-に 残[のこ]りました。 | بقي في قلبي. | It stayed with me.
+- 何度[なんど] 見[み]て-も あきません。 | لا أملّ منه مهما شاهدته. | I never get tired of seeing it.
+> これ-は、 雪[ゆき]-の 町[まち]-を 描[えが]いた 百年前[ひゃくねんまえ]-の 絵[え]-です。 | هذه لوحة عمرها مئة سنة ترسم بلدة في الثلج. | This is a hundred-year-old picture of a town in the snow.
+> 話[はなし]-は 短[みじか]い-です-が、 最後[さいご]-の 言葉[ことば]-が 心[こころ]-に 残[のこ]ります。 | القصة قصيرة، لكن كلماتها الأخيرة تبقى في القلب. | The story is short, but its last words stay with you.
+? これ-は 古[ふる]い 港[みなと]-を ___ 絵[え]-です。 | 描[えが]いた / 描[えが]いて / 描[えが]き | قبل الاسم الصيغة العادية: 描いた絵. | The plain form comes before a noun: 描いた絵.
+? この 皿[さら]-は 三百年前[さんびゃくねんまえ]-に ___。 | 作[つく]られました / 作[つく]りました / 作[つく]らせました | الصحن مصنوع: المبني للمجهول 作られる. | The plate was made: the passive 作られる.
+? どの 曲[きょく]-も いい-です-が、 ___ 二番目[にばんめ]-の 曲[きょく]-が 好[す]き-です。 | 特[とく]に / 全然[ぜんぜん] / たぶん | نبرز واحدًا من الكل: 特に = على الأخص. | Picking out one from all: 特に = especially.
+? 最後[さいご]-の 場面[ばめん]-が、 今[いま]-も 心[こころ]-に ___ います。 | 残[のこ]って / 残[のこ]した / 残[のこ]る | العبارة: 心に残っている = باقٍ في القلب. | The phrase: 心に残っている = it has stayed with me.
+? この 映画[えいが]-は 何度[なんど] 見[み]て___ あきません。 | も / は / から | مهما شاهدته: 何度[なんど]見[み]ても. | However often I see it: 何度[なんど]見[み]ても.
+? – どんな 話[はなし]-です-か。 – 一人[ひとり]-の 少年[しょうねん]-が 旅[たび]-を ___-です。 | する 話[はなし] / した こと / しろ-と いう | نلخّص القصة: 〜が〜する話です. | We sum up a story: 〜が〜する話です.
+# ぜひ 見[み]て みて ください | شاهدوه لا بد | You really should see it
+rule | نرشّح بحرارة: ぜひ〜てみてください، مثل ぜひ聞いてみてください. | Recommend warmly: ぜひ〜てみてください, as in ぜひ聞いてみてください.
+rule | نقول لمن يناسب: 歴史が好きな人におすすめです = أنصح به من يحب التاريخ. | Say who it is for: 歴史が好きな人におすすめです = I recommend it to people who like history.
+rule | نتحفّظ بلطف: 少し長いですが、見る価値があります = طويل قليلًا، لكنه يستحق المشاهدة. | Be honest but kind: 少し長いですが、見る価値[かち]があります = a little long, but worth seeing.
+- おすすめ-は 何[なん]-です-か。 | بماذا تنصحني؟ | What do you recommend?
+- ぜひ 読[よ]んで みて ください。 | اقرأه لا بد. | Do read it.
+- 初[はじ]めて-の 人[ひと]-にも 分[わ]かりやすい-です。 | يسهل فهمه حتى على المبتدئ. | It's easy to follow, even for a newcomer.
+- 見[み]ない-と もったいない-です-よ。 | خسارة إن لم تشاهده. | You'd be missing out if you didn't see it.
+- そんな-に いい-なら、 見[み]て みます。 | ما دام جيدًا هكذا فسأشاهده. | If it's that good, I'll see it.
+> 陶芸[とうげい]-に 興味[きょうみ]-が ある 人[ひと]-に おすすめ-の 展覧会[てんらんかい]-です。 | معرض أنصح به كل من يهتم بالخزف. | It's an exhibition I recommend to anyone interested in pottery.
+> 少[すこ]し 遠[とお]い-です-が、 わざわざ 見[み]に 行[い]く 価値[かち]-が あります。 | المكان بعيد قليلًا، لكنه يستحق أن نذهب إليه خصيصًا. | It's a little far, but worth making the trip to see.
+? とても いい 本[ほん]-です。 ___ 読[よ]んで みて ください。 | ぜひ / ぜんぜん / めったに | الترشيح الحار: ぜひ〜てみてください. | A warm recommendation: ぜひ〜てみてください.
+? 音楽[おんがく]-が 好[す]き-な 人[ひと]-に ___-です。 | おすすめ / おかげ / おたがい | العبارة: 〜におすすめです. | The phrase: 〜におすすめです.
+? 切符[きっぷ]-は 高[たか]い-です-が、 見[み]る ___-が あります。 | 価値[かち] / 値段[ねだん] / 予定[よてい] | يستحق المشاهدة: 見る価値がある. | It is worth seeing: 見る価値がある.
+? 今日[きょう]-が 最後[さいご]-の 日[ひ]-です。 見[み]ない-と ___-です-よ。 | もったいない / うるさい / めずらしい | خسارة أن تفوّته: もったいない. | It would be a waste to miss it: もったいない.
+? – この 歌[うた]、 すごく いい-よ。 – じゃあ、 今晩[こんばん] 聞[き]いて ___-ね。 | みる / しまう / ある | أجرّب سماعها: 聞いてみる. | I'll give it a try: 聞いてみる.
+? 言葉[ことば]-が 簡単[かんたん]-な ので、 外国人[がいこくじん]-にも 読[よ]み___-です。 | やすい / にくい / すぎる | كلماته سهلة، إذن يسهل قراءته: 読みやすい. | The words are simple, so it is easy to read: 読みやすい.
+
+@words W2 | المهرجانات والأدب | Festivals and literature
+屋台[やたい] | كشك طعام في الشارع | food stall | 祭[まつ]り-の 日[ひ]-は 道[みち]-に 屋台[やたい]-が 並[なら]ぶ。 | في يوم المهرجان تصطف أكشاك الطعام في الشارع. | On festival days food stalls line the street. | 🏮
+盆踊[ぼんおど]り | رقصة البون الجماعية في الصيف | Bon dance (summer group dance) | 盆踊[ぼんおど]り-は だれ-でも 参加[さんか]できる。 | يمكن لأي شخص أن يشارك في رقصة البون. | Anyone can join in the Bon dance. | 👘
+花火大会[はなびたいかい] | عرض الألعاب النارية | fireworks show | 川[かわ]-の そば-で 花火大会[はなびたいかい]-が 開[ひら]かれた。 | أُقيم عرض الألعاب النارية قرب النهر. | A fireworks show was held by the river. | 🎆
+太鼓[たいこ] | طبل ياباني | Japanese drum | 遠[とお]く-から 太鼓[たいこ]-の 音[おと]-が 聞[き]こえて きた。 | جاءنا صوت الطبول من بعيد. | The sound of drums came to us from far away. | 🥁
+提灯[ちょうちん] | فانوس ورقي | paper lantern | 夜[よる]-に なる-と、 赤[あか]い 提灯[ちょうちん]-が 道[みち]-を 照[て]らす。 | حين يحلّ الليل تضيء الفوانيس الحمراء الطريق. | When night falls, red lanterns light up the street. | 🪔
+詩[し] | شعر، قصيدة | poem, poetry | 父[ちち]-は アラビア語[ご]-の 詩[し]-を たくさん 覚[おぼ]えている。 | يحفظ أبي كثيرًا من الشعر العربي. | My father knows a lot of Arabic poetry by heart. | 📜
+小説家[しょうせつか] | روائي | novelist | 子[こ]ども-の ころ-は 小説家[しょうせつか]-に なりたかった。 | كنتُ أريد في طفولتي أن أصبح روائيًا. | As a child I wanted to be a novelist. | ✒️
+俳句[はいく] | هايكو (قصيدة يابانية قصيرة) | haiku | 俳句[はいく]-には 季節[きせつ]-の 言葉[ことば]-を 入[い]れる。 | نضع في الهايكو كلمة تدلّ على الفصل. | You put a word for the season into a haiku. | 🍁
+昔話[むかしばなし] | حكاية شعبية قديمة | folk tale | 祖母[そぼ]-は 寝[ね]る 前[まえ]-に 昔話[むかしばなし]-を して くれた。 | كانت جدتي تحكي لي حكاية قديمة قبل النوم. | My grandmother used to tell me a folk tale before bed. | 👵
+主人公[しゅじんこう] | بطل القصة | main character | この 話[はなし]-の 主人公[しゅじんこう]-は 十歳[じゅっさい]-の 女[おんな]-の 子[こ]-だ。 | بطلة هذه القصة طفلة في العاشرة. | The main character of this story is a ten-year-old girl. | 🦸
+翻訳[ほんやく]する | يترجم (كتابةً) | to translate | 好[す]き-な 小説[しょうせつ]-を アラビア語[ご]-に 翻訳[ほんやく]する-の-が 夢[ゆめ]-だ。 | حلمي أن أترجم رواية أحبها إلى العربية. | My dream is to translate a novel I love into Arabic. | 📖
+名作[めいさく] | عمل عظيم، رائعة | masterpiece | 名作[めいさく]-は 何年[なんねん] たっても 読[よ]まれる。 | الأعمال العظيمة تُقرأ مهما مرّت السنون. | Masterpieces go on being read however many years pass. | 🏆
+* {屋台[やたい]}-の 焼[や]きそば-は 肉[にく]-なし-で 頼[たの]んだ。 | طلبتُ من الكشك نودلز مقلية بلا لحم. | I ordered the fried noodles at the stall without meat.
+* {太鼓[たいこ]}-を 練習[れんしゅう]する 子[こ]ども-たち-の 声[こえ]-が 元気[げんき]-だ。 | أصوات الأطفال الذين يتدربون على الطبل مليئة بالنشاط. | The voices of the children practising the drums are lively.
+* この {俳句[はいく]}-は 秋[あき]-の 夜[よる]-の 静[しず]かさ-を 伝[つた]えている。 | ينقل هذا الهايكو هدوء ليل الخريف. | This haiku conveys the quiet of an autumn night.
+* {昔話[むかしばなし]}-の 終[お]わり-には たいてい 教[おし]え-が ある。 | في نهاية الحكايات القديمة عبرة في الغالب. | At the end of a folk tale there is usually a lesson.
+* この 小説[しょうせつ]-は 二十[にじゅう]-の 言語[げんご]-に {翻訳[ほんやく]された}。 | تُرجمت هذه الرواية إلى عشرين لغة. | This novel has been translated into twenty languages.
+* {花火大会[はなびたいかい]}-の 夜[よる]-は 電車[でんしゃ]-が とても 込[こ]む。 | في ليلة الألعاب النارية تزدحم القطارات كثيرًا. | On the night of the fireworks the trains are very crowded.
+
+@lesson G1 | 〜に ついて・〜に 関[かん]する・〜を もと-に | عن، يتعلّق بـ، استنادًا إلى | About, concerning, based on
+intro | نتكلم عن موضوع كتاب أو معرض، ونقول من أين جاءت الفكرة: من حكاية قديمة مثلًا أو من قصة حقيقية. | We say what a book or an exhibition is about, and where its idea came from: an old tale, for example, or a true story.
+sum | 祭りについて話す = نتحدث عن، و 祭りに関する本 = كتاب يتعلّق بـ، و 昔話をもとに作る = نصنع استنادًا إلى. | 祭りについて話す = talk about, 祭りに関する本 = a book concerning, 昔話をもとに作る = make something based on.
+# 〜に ついて・〜に 関[かん]する | عن، يتعلّق بـ | About, concerning
+rule | اسم + について + فعل: 祭りについて調べる = أبحث عن موضوع المهرجان. | Noun + について + verb: 祭りについて調べる = to look into festivals.
+rule | قبل اسم آخر نقول に関する أو についての: 書道に関する本، 書道についての本. | Before another noun: に関する or についての: 書道に関する本, 書道についての本.
+rule | に関する و に関して أكثر رسمية، نجدهما في الإعلانات والتقارير. | に関する and に関して are more formal; we find them in notices and reports.
+- 日本[にほん]-の 祭[まつ]り-に ついて | عن المهرجانات اليابانية | about Japanese festivals
+- 芸術[げいじゅつ]-に 関[かん]する 本[ほん] | كتاب يتعلّق بالفن | a book concerning art
+- 自分[じぶん]-の 国[くに]-に ついて-の 発表[はっぴょう] | عرض عن بلدي | a presentation about my country
+- この 点[てん]-に 関[かん]して | فيما يخص هذه النقطة | regarding this point
+> 来週[らいしゅう]-の 授業[じゅぎょう]-で、 アラビア語[ご]-の 詩[し]-に ついて 発表[はっぴょう]します。 | سأقدّم في درس الأسبوع القادم عرضًا عن الشعر العربي. | In next week's class I'll give a presentation about Arabic poetry.
+> 図書館[としょかん]-で 陶芸[とうげい]-の 歴史[れきし]-に 関[かん]する 本[ほん]-を 借[か]りた。 | استعرتُ من المكتبة كتابًا يتعلّق بتاريخ الخزف. | I borrowed a book concerning the history of pottery from the library.
+? 日本[にほん]-の 昔話[むかしばなし]-に ___ レポート-を 書[か]いている。 | ついて / とって / よると | الموضوع: 〜について. | The topic: 〜について.
+? 祭[まつ]り-に ___ お知[し]らせ-は、 駅[えき]-に 貼[は]って あります。 | 関[かん]する / 関[かん]して / 関[かん]した-の | قبل اسم: に関する. | Before a noun: に関する.
+? 書道[しょどう]-に ついて-___ 本[ほん]-を 探[さが]しています。 | の / を / が | قبل اسم نضيف の: についての本. | Before a noun we add の: についての本.
+? – 何[なに]-に ついて ___-か。 – 子[こ]ども-の ころ-の 話[はなし]-です。 | 書[か]きました / 起[お]きました / 住[す]みました | مع について أفعال الكلام والكتابة والتفكير. | について goes with verbs of speaking, writing and thinking.
+? この 作品[さくひん]-___ 質問[しつもん]-は ありません-か。 | に関[かん]する / にとって / として | سؤال يتعلّق بالعمل: に関する. | A question concerning the work: に関する.
+? 留学生[りゅうがくせい]-は 自分[じぶん]-の 国[くに]-の 文化[ぶんか]-___ 話[はな]した。 | について / によると / までに | موضوع الكلام: について. | What they talked about: について.
+# 〜を もと-に | استنادًا إلى | Based on
+rule | もと = الأصل. 昔話をもとに作られた映画 = فيلم صُنع استنادًا إلى حكاية قديمة. | もと = origin. 昔話をもとに作られた映画 = a film made on the basis of a folk tale.
+rule | قبل اسم مباشرة: 〜をもとにした، مثل 本当の話をもとにした小説. | Directly before a noun: 〜をもとにした, as in 本当の話をもとにした小説.
+rule | الأداة هنا を لا に: 経験をもとに書く. | The particle here is を, not に: 経験をもとに書く.
+- 昔話[むかしばなし]-を もと-に した 映画[えいが] | فيلم مبنيّ على حكاية قديمة | a film based on a folk tale
+- 経験[けいけん]-を もと-に 書[か]く | يكتب استنادًا إلى تجربته | to write from experience
+- 本当[ほんとう]-の 話[はなし]-を もと-に | استنادًا إلى قصة حقيقية | based on a true story
+- 写真[しゃしん]-を もと-に 絵[え]-を 描[か]く | يرسم لوحة عن صورة | to paint from a photograph
+> この アニメ-は 有名[ゆうめい]-な 昔話[むかしばなし]-を もと-に 作[つく]られました。 | صُنع هذا الأنمي استنادًا إلى حكاية شعبية مشهورة. | This anime was made on the basis of a famous folk tale.
+> 作者[さくしゃ]-は 自分[じぶん]-の 旅[たび]-の 経験[けいけん]-を もと-に、 小説[しょうせつ]-を 書[か]いた。 | كتب المؤلف روايته استنادًا إلى تجاربه في السفر. | The author wrote the novel from his own experience of travelling.
+? この 映画[えいが]-は 本当[ほんとう]-に あった 話[はなし]-を ___ 作[つく]られた。 | もと-に / ついて / 関[かん]して | بعد を نقول もとに. | After を we say もとに.
+? 祖母[そぼ]-の 思[おも]い出[で]-___ もと-に 歌[うた]-を 作[つく]った。 | を / に / が | الأداة: 〜をもとに. | The particle: 〜をもとに.
+? アラビアンナイト-を もと-に ___ 人形劇[にんぎょうげき]-を 見[み]た。 | した / する こと / しろ | قبل اسم: 〜をもとにした. | Before a noun: 〜をもとにした.
+? 旅行[りょこう]-の 写真[しゃしん]-を もと-に、 大[おお]きい 絵[え]-を ___。 | 描[か]いた / 聞[き]いた / 寝[ね]た | نصنع شيئًا جديدًا من أصل: 描いた. | We make something new out of a source: 描いた.
+? 皆[みな]さん-の 意見[いけん]-を ___、 新[あたら]しい 計画[けいかく]-を 作[つく]ります。 | もと-に / よると / ところ-に | الخطة مبنية على الآراء: をもとに. | The plan is based on opinions: をもとに.
+? この 小説[しょうせつ]-の 主人公[しゅじんこう]-は、 作者[さくしゃ]-の 父[ちち]-を ___ している。 | もと-に / 関[かん]する / ついて | العبارة: 〜をもとにしている = مبنيّ على. | The phrase: 〜をもとにしている = to be based on.
+
+@lesson G2 | なんて きれい-な-ん-だろう | ما أجمله! | How beautiful!
+intro | أمام لوحة رائعة لا نقول جملة باردة. نتعلّم صيغ التعجّب، والحروف الصغيرة في آخر الجملة التي تحمل المشاعر: よ و ね و なあ. | In front of a wonderful picture we don't speak coldly. We learn how to exclaim, and the little words at the end of a sentence that carry feeling: よ, ね and なあ.
+sum | التعجّب: なんてきれいな絵だろう. والشدة: どんなにうれしかったことか. وفي آخر الجملة: よ للإخبار، و ね للمشاركة، و なあ مع النفس. | Exclaiming: なんてきれいな絵だろう. Intensity: どんなにうれしかったことか. At the end: よ to inform, ね to share, なあ to oneself.
+# なんて〜だろう | ما أ…! | What a…!
+rule | なんて + صفة + اسم + だろう: なんてきれいな絵だろう = ما أجملها من لوحة! | なんて + adjective + noun + だろう: なんてきれいな絵だろう = what a beautiful picture!
+rule | وبلا اسم: なんて + صفة + んだろう: なんて高いんだろう، なんて静かなんだろう. | Without a noun: なんて + adjective + んだろう: なんて高いんだろう, なんて静かなんだろう.
+rule | بأدب: なんて美しい音でしょう. | Politely: なんて美しい音でしょう.
+- なんて 広[ひろ]い-ん-だろう。 | ما أوسعه! | How big it is!
+- なんて きれい-な 声[こえ]-だろう。 | ما أجمله من صوت! | What a beautiful voice!
+- なんて 親切[しんせつ]-な 人[ひと]-でしょう。 | ما ألطفه من إنسان! | What a kind person!
+- なんて こと-だ！ | يا للهول! | Oh no! How awful!
+> なんて 美[うつく]しい 花火[はなび]-だろう。 | ما أجملها من ألعاب نارية! | What beautiful fireworks!
+> この 部屋[へや]-は なんて 静[しず]か-な-ん-だろう。 | ما أهدأ هذه الغرفة! | How quiet this room is!
+? ___ すばらしい 演奏[えんそう]-だろう。 | なんて / なんで / なにか | التعجّب يبدأ بـ なんて، أما なんで فتعني لماذا. | An exclamation starts with なんて; なんで means “why”.
+? なんて 美[うつく]しい 詩[し]-___。 | だろう / だから / だったら | تنتهي الجملة بـ だろう. | The sentence ends in だろう.
+? なんて 上手[じょうず]-___-ん-だろう。 | な / の / だ | صفة な قبل んだろう: 上手なんだろう. | An adjective like 上手 takes な before んだろう.
+? なんて ___-ん-だろう。 上[うえ]-が 見[み]えない。 | 高[たか]い / 高[たか]く / 高[たか]さ | صفة い تبقى كما هي: 高いんだろう. | An い adjective stays as it is: 高いんだろう.
+? なんて 静[しず]か-___ 町[まち]-だろう。 | な / に / で | قبل اسم: 静かな町. | Before a noun: 静かな町.
+? 先生[せんせい]、 なんて 美[うつく]しい 字[じ]-___。 | でしょう / です-か / だったから | بأدب مع الأستاذ: でしょう. | Politely, to a teacher: でしょう.
+# どんな-に〜こと-か・よ・ね・なあ | كم! وحروف آخر الجملة | How very, and よ, ね, なあ
+rule | どんなに〜ことか = كم! شعور قوي: どんなにうれしかったことか. قبل ことか الصيغة العادية، ومع 静か نقول 静かなことか. | どんなに〜ことか = how very! どんなにうれしかったことか. Before ことか comes the plain form, and with 静か: 静かなことか.
+rule | よ تخبر السامع بشيء لا يعرفه: 財布、落ちましたよ. و ね تطلب موافقته: いい曲ですね. | よ tells the listener something new: 財布、落ちましたよ. ね looks for agreement: いい曲ですね.
+rule | なあ كلام مع النفس فيه إعجاب أو أمنية: きれいだなあ، 行きたいなあ. | なあ is said to oneself, with admiration or a wish: きれいだなあ, 行きたいなあ.
+- どんな-に 待[ま]った こと-か。 | كم انتظرت! | How long I waited!
+- いい 曲[きょく]-です-ね。 | لحن جميل، أليس كذلك؟ | It's a nice tune, isn't it?
+- もう 始[はじ]まります-よ。 | سيبدأ الآن (انتبه). | It's about to start, you know.
+- 私[わたし]-も 行[い]きたい-なあ。 | ليتني أذهب أنا أيضًا. | I wish I could go too.
+> 手紙[てがみ]-が 届[とど]いた とき、 どんな-に うれしかった こと-か。 | كم فرحتُ حين وصلت الرسالة! | How happy I was when the letter arrived!
+> 夏[なつ]-の 祭[まつ]り-は 本当[ほんとう]-に 楽[たの]しい-なあ。 | ما أمتع مهرجان الصيف! | Summer festivals really are such fun!
+? 初[はじ]めて 作品[さくひん]-が 売[う]れた とき、 どんな-に うれしかった ___。 | こと-か / もの-は / ところ-か | التعجّب القوي: どんなに〜ことか. | A strong exclamation: どんなに〜ことか.
+? ___ 長[なが]い 間[あいだ]、 この 日[ひ]-を 待[ま]っていた こと-か。 | どんな-に / いつも / もし | مع ことか نقول どんなに. | どんなに goes with ことか.
+? 朝[あさ]-の 海[うみ]-は、 どんな-に 静[しず]か-___ こと-か。 | な / だ / の | صفة مثل 静か قبل ことか: 静かなことか. | An adjective like 静か before ことか: 静かなことか.
+? あ、 すみません。 切符[きっぷ]-が 落[お]ちました-___。 | よ / ね / なあ | نخبر شخصًا بما لا يعرفه: よ. | We tell someone something they don't know: よ.
+? – 太鼓[たいこ]-の 音[おと]、 すごかった-です-___。 – ええ、 本当[ほんとう]-に。 | ね / から / のに | نشارك الشعور ونطلب الموافقة: ね. | We share a feeling and look for agreement: ね.
+? （一人[ひとり]-で 月[つき]-を 見[み]て）「ああ、 きれい-だ-___。」 | なあ / から / のに | كلام مع النفس فيه إعجاب: なあ. | Admiration, said to oneself: なあ.
+
+@lesson R1 | 止[と]まった 時計[とけい]（13）：コンサート-の 夜[よる] | الساعة المتوقفة (13): ليلة الحفلة | The stopped clock (13): The night of the concert
+intro | اشترى كريم ترسًا فتبيّن أنه نسخة. وأهل البلدة يريدون إنقاذ المحطة من الهدم، فيقيمون حفلة موسيقية في قاعتها. | Karim bought a gear that turned out to be a copy. The people of the town want to save the station from being pulled down, so they hold a concert in its hall.
+sum | الترس رقم 7 كان مع السيد ياماموتو، وهو الفتى القديم والصديق. فأين ساتو الآن؟ وصرنا نقرأ 芸 術 歌 作. | Mr Yamamoto had the gear with the 7: he was the boy, and the friend. But where is Sato now? And we can read 芸 術 歌 作.
+# 鍵[かぎ]-と 歯車[はぐるま] | مفاتيح وترس | Keys and a gear
+rule | اقرأ وتذكّر: السيد ياماموتو هو ناظر المحطة العجوز الذي غضب حين سمع بالورقة. | Read, and remember: Mr Yamamoto is the old stationmaster who got angry when he heard about the paper.
+- 駅長[えきちょう] | ناظر المحطة | stationmaster
+- 拍手[はくしゅ] | تصفيق | applause
+- 光[ひか]る | يلمع | to shine, to gleam
+- 少年[しょうねん] | فتى، صبيّ | boy
+> 町[まち]-の 人[ひと]-たち-は 駅[えき]-を 守[まも]る ため-に、 駅[えき]-の ホール-で コンサート-を 開[ひら]いた。 | أقام أهل البلدة حفلة موسيقية في قاعة المحطة كي ينقذوها. | To save the station, the people of the town held a concert in its hall.
+> 歌[うた]-が 終[お]わる-と、 大[おお]きな 拍手[はくしゅ]-が 起[お]こった。 「なんて いい 夜[よる]-だろう」-と はるか-が 言[い]った。 | انتهت الأغنية فعلا التصفيق. قالت هاروكا: «ما أجملها من ليلة!» | The song ended to loud applause. “What a lovely night!” said Haruka.
+> その とき、 急[きゅう]-に 電気[でんき]-が 消[き]えた。 駅長[えきちょう]-の 山本[やまもと]さん-が 立[た]って、 ポケット-から 鍵[かぎ]-を 出[だ]した。 | فجأة انقطعت الكهرباء. وقف ناظر المحطة السيد ياماموتو وأخرج مفاتيح من جيبه. | Then the lights went out. Mr Yamamoto stood up and took some keys out of his pocket.
+> カリーム-は ライト-で 山本[やまもと]さん-の 手[て]-を 照[て]らした。 鍵[かぎ]-と 一緒[いっしょ]-に、 小[ちい]さな 歯車[はぐるま]-が 光[ひか]った。 | أضاء كريم يد السيد ياماموتو. فلمع مع المفاتيح ترس صغير. | Karim shone his light on Mr Yamamoto's hand. A little gear gleamed among the keys.
+> 歯車[はぐるま]-には 「7」-と 書[か]いて あった。 今度[こんど]-は 本物[ほんもの]-だった。 | كان مكتوبًا على الترس الرقم 7. وهذه المرة كان الأصلي. | There was a 7 on the gear. This time it was the real one.
+> 「佐藤[さとう]さん-を 手伝[てつだ]っていた 少年[しょうねん]-は 私[わたし]-だ。 けんか-を した-の-も、 私[わたし]-だ-よ。」 | «الفتى الذي كان يساعد السيد ساتو هو أنا. ومن تشاجر معه هو أنا أيضًا.» | “I was the boy who helped Mr Sato. And I am the one who quarrelled with him.”
+? コンサート-は ___-で 開[ひら]かれました。 | 駅[えき]-の ホール / 学校[がっこう] / 港[みなと] | في النص: 駅のホールで. | In the text: 駅のホールで.
+? 町[まち]-の 人[ひと]-は ___ ため-に コンサート-を 開[ひら]きました。 | 駅[えき]-を 守[まも]る / 時計[とけい]-を 売[う]る / 歌手[かしゅ]-に なる | في النص: 駅を守るために. | In the text: 駅を守るために.
+? 歌[うた]-の 後[あと]、 急[きゅう]-に ___-が 消[き]えました。 | 電気[でんき] / 鍵[かぎ] / 歯車[はぐるま] | في النص: 急に電気が消えた. | In the text: 急に電気が消えた.
+? 山本[やまもと]さん-は ポケット-から ___-を 出[だ]しました。 | 鍵[かぎ] / 手紙[てがみ] / ライト | في النص: ポケットから鍵を出した. | In the text: ポケットから鍵を出した.
+? 山本[やまもと]さん-の 歯車[はぐるま]-は ___-でした。 | 本物[ほんもの] / コピー / 新[あたら]しい 物[もの] | في النص: 今度は本物だった. | In the text: 今度は本物だった.
+? 佐藤[さとう]さん-と けんか-を した 人[ひと]-は ___-です。 | 山本[やまもと]さん / 林[はやし]さん / カリーム | في النص: けんかをしたのも、私だよ. | In the text: けんかをしたのも、私だよ.
+# 今日[きょう]-の 漢字[かんじ] | كانجي اليوم | Today's kanji
+rule | 芸 هو الفن والمهارة، و 術 هو التقنية والطريقة، والاثنان معًا: 芸術 = الفن. | 芸 is art or skill, 術 a technique; together, 芸術 is art.
+rule | للكانجي 作 معنى الصنع: 作る، ومنه 作品 العمل الفني، و 作家 الكاتب. | 作 means making: 作る, and from it 作品 a work of art and 作家 a writer.
+= 芸[げい] | فن، مهارة: ゲイ | art, skill: ゲイ
+= 術[じゅつ] | تقنية، طريقة: ジュツ | technique: ジュツ
+= 歌[うた] | أغنية، يغنّي: うた、うた(う)、カ | song, sing: うた, うた(う), カ
+= 作[さく] | يصنع: つく(る)、サク | make: つく(る), サク
+- 芸術[げいじゅつ] | الفن | art
+- 手術[しゅじゅつ] | عملية جراحية | surgical operation
+- 歌手[かしゅ] | مغنٍّ | singer
+- 作家[さっか] | كاتب، مؤلّف | writer, author
+> 作家[さっか]-は 毎朝[まいあさ] 四時[よじ]-に 起[お]きて 書[か]く-と いう。 | يُقال إن الكاتب يستيقظ كل صباح في الرابعة ليكتب. | They say the writer gets up at four every morning to write.
+> この 町[まち]-は 芸術[げいじゅつ]-の 町[まち]-として 知[し]られている。 | هذه البلدة معروفة بأنها بلدة الفن. | This town is known as a town of art.
+? あの ___-は 声[こえ]-が とても きれい-だ。 | 歌手[かしゅ] / 手術[しゅじゅつ] / 芸術[げいじゅつ] | من يغنّي: 歌手. | A person who sings: 歌手.
+? 父[ちち]-は 病院[びょういん]-で 目[め]-の ___-を 受[う]けた。 | 手術[しゅじゅつ] / 芸術[げいじゅつ] / 作家[さっか] | في المستشفى: 手術 = عملية جراحية. | In hospital: 手術 = an operation.
+? 絵[え]-や 音楽[おんがく]-や 彫刻[ちょうこく]-は みな ___-だ。 | 芸術[げいじゅつ] / 歌手[かしゅ] / 手術[しゅじゅつ] | الرسم والموسيقى والنحت فن: 芸術. | Painting, music and sculpture are art: 芸術.
+? この 小説[しょうせつ]-を 書[か]いた ___-に 会[あ]って みたい。 | 作家[さっか] / 歌手[かしゅ] / 芸術[げいじゅつ] | من يكتب الروايات: 作家. | A person who writes novels: 作家.
+? 「つくる」-と いう 意味[いみ]-の 漢字[かんじ]-は 「___」-です。 | 作[さく] / 芸[げい] / 歌[うた] | 作る = يصنع. | 作る = to make.
+? 「うた」-と いう 意味[いみ]-の 漢字[かんじ]-は 「___」-です。 | 歌[うた] / 作[さく] / 術[じゅつ] | 歌 = أغنية. | 歌 = song.
+
+@lesson Q1 | まとめ 45-課[か] | مراجعة الوحدة 45 | Review: unit 45
+intro | نراجع كلمات الفن والمهرجانات، و 〜について و 〜をもとに، وصيغ التعجّب. | We review art and festivals, 〜について and 〜をもとに, and exclamations.
+sum | راجعنا الوحدة 45. التالي: مشاكل السفر، وكيف نبلّغ عن شيء ضائع، و 〜ても و 〜くせに. | Unit 45 reviewed. Next: problems on a journey, reporting something lost, and 〜ても and 〜くせに.
+words
+# なんて いい 作品[さくひん]-だろう | يا له من عمل رائع! | What a good work!
+rule | الموضوع: 〜について، وقبل اسم 〜に関する، والأصل: 〜をもとに. | The topic: 〜について, before a noun 〜に関する; the source: 〜をもとに.
+rule | التعجّب: なんて〜だろう، どんなに〜ことか. | Exclaiming: なんて〜だろう, どんなに〜ことか.
+- ぜひ 見[み]て みて ください。 | شاهدوه لا بد. | You really should see it.
+- 祭[まつ]り-に 関[かん]する お知[し]らせ | إعلان يتعلّق بالمهرجان | a notice about the festival
+- 本当[ほんとう]-の 話[はなし]-を もと-に した 小説[しょうせつ] | رواية مبنيّة على قصة حقيقية | a novel based on a true story
+- なんて いい 声[こえ]-だろう。 | يا له من صوت! | What a voice!
+> 友[とも]だち-に すすめられた 展覧会[てんらんかい]-は、 本当[ほんとう]-に すばらしかった。 | كان المعرض الذي رشّحه لي صديقي رائعًا حقًا. | The exhibition my friend had recommended was really wonderful.
+> 昔話[むかしばなし]-を もと-に した 歌[うた]-を、 子[こ]ども-たち-が 歌[うた]いました。 | غنّى الأطفال أغنية مبنيّة على حكاية قديمة. | The children sang a song based on an old folk tale.
+? 日本[にほん]-の 庭[にわ]-___ 本[ほん]-を 読[よ]んでいる。 | に関[かん]する / に関[かん]して / をもと-に | قبل اسم: に関する. | Before a noun: に関する.
+? この 劇[げき]-は 古[ふる]い 詩[し]-を ___ 作[つく]られた。 | もと-に / ついて / とって | الأصل الذي بُني عليه: をもとに. | The source it was made from: をもとに.
+? ___ 美[うつく]しい 夕日[ゆうひ]-だろう。 | なんて / なんで / なんとなく | التعجّب: なんて〜だろう. | An exclamation: なんて〜だろう.
+? 合格[ごうかく]した-と 聞[き]いて、 どんな-に 安心[あんしん]した ___。 | こと-か / もの-か / ところ | كم اطمأننت: どんなに〜ことか. | How relieved I was: どんなに〜ことか.
+? 弟[おとうと]-は ギター-で ___-の-が 好[す]き-だ。 自分[じぶん]-の 歌[うた]-が もう 十曲[じゅっきょく]-も ある。 | 作曲[さっきょく]する / 展示[てんじ]する / 翻訳[ほんやく]する | يؤلّف أغانيه: 作曲する. | He makes his own songs: 作曲する.
+? 英語[えいご]-の 小説[しょうせつ]-を 日本語[にほんご]-に ___。 | 翻訳[ほんやく]した / 演奏[えんそう]した / 録音[ろくおん]した | من لغة إلى أخرى: 翻訳する. | From one language into another: 翻訳する.
+? すみません、 かばん-が 開[あ]いています-___。 | よ / ね / なあ | ننبّه شخصًا إلى ما لم يلاحظه: よ. | We point out something the person hasn't noticed: よ.
+? 夏[なつ]-の 夜[よる]、 みんな-で 丸[まる]く なって ___-を 踊[おど]った。 | 盆踊[ぼんおど]り / 屋台[やたい] / 俳句[はいく] | نرقصها في دائرة صيفًا: 盆踊り. | Danced in a circle in summer: 盆踊り.

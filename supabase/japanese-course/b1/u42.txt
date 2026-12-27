@@ -1,0 +1,213 @@
+@unit 42 | البيئة | The environment
+
+@words W1 | المناخ والتلوّث | Climate and pollution
+気候[きこう] | مناخ | climate | 世界[せかい]-の 気候[きこう]-が 少[すこ]しずつ 変[か]わっている。 | مناخ العالم يتغيّر شيئًا فشيئًا. | The world's climate is changing little by little. | 🌍
+温暖化[おんだんか] | الاحترار (ارتفاع حرارة الأرض) | global warming | 温暖化[おんだんか]-の 原因[げんいん]-に ついて 本[ほん]-を 読[よ]んだ。 | قرأتُ كتابًا عن أسباب الاحترار. | I read a book about the causes of global warming. | 🌡️
+大気汚染[たいきおせん] | تلوّث الهواء | air pollution | 大[おお]きな 町[まち]-では 大気汚染[たいきおせん]-が 問題[もんだい]-に なる。 | يصبح تلوّث الهواء مشكلة في المدن الكبيرة. | In big cities air pollution becomes a problem. | 🏭
+排気[はいき]ガス | غاز عوادم السيارات | exhaust fumes | 車[くるま]-の 排気[はいき]ガス-で 空気[くうき]-が 汚[よご]れる。 | يتّسخ الهواء بعوادم السيارات. | Car exhaust fumes make the air dirty. | 🚗
+二酸化炭素[にさんかたんそ] | ثاني أكسيد الكربون | carbon dioxide | 木[き]-は 二酸化炭素[にさんかたんそ]-を 吸[す]って 大[おお]きく なる。 | تمتصّ الأشجار ثاني أكسيد الكربون وتكبر. | Trees take in carbon dioxide and grow. | 🌳
+水不足[みずぶそく] | نقص المياه | water shortage | ヨルダン-では 水不足[みずぶそく]-が 大[おお]きな 問題[もんだい]-だ。 | نقص المياه مشكلة كبيرة في الأردن. | Water shortage is a big problem in Jordan. | 🚱
+猛暑[もうしょ] | حرّ شديد | intense heat | 猛暑[もうしょ]-の 日[ひ]-は 外[そと]-で 運動[うんどう]しない ほう-が いい。 | الأفضل ألّا نمارس الرياضة في الخارج أيام الحرّ الشديد. | On days of intense heat it's better not to exercise outside. | 🥵
+洪水[こうずい] | فيضان | flood | 大雨[おおあめ]-で 川[かわ]-の 近[ちか]く-に 洪水[こうずい]-が 起[お]きた。 | حدث فيضان قرب النهر بسبب المطر الغزير. | Heavy rain caused a flood near the river. | 🌊
+氷河[ひょうが] | نهر جليدي | glacier | 山[やま]-の 氷河[ひょうが]-が 年々[ねんねん] 小[ちい]さく なっている。 | يصغر النهر الجليدي في الجبل عامًا بعد عام. | The glacier on the mountain is getting smaller every year. | 🏔️
+砂漠[さばく] | صحراء | desert | 夜[よる]-の 砂漠[さばく]-は とても 寒[さむ]い。 | الصحراء باردة جدًا في الليل. | The desert is very cold at night. | 🏜️
+溶[と]ける | يذوب | to melt, to dissolve | 暑[あつ]い 部屋[へや]-では 氷[こおり]-が すぐ 溶[と]ける。 | يذوب الثلج بسرعة في الغرفة الحارّة. | In a hot room ice melts quickly. | 🧊
+被害[ひがい] | ضرر، خسائر | damage | 今年[ことし]-は 台風[たいふう]-の 被害[ひがい]-が 少[すく]なかった。 | كانت أضرار الأعاصير قليلة هذا العام. | There was little typhoon damage this year. | 🌀
+* {大気汚染[たいきおせん]}-の せい-で、 遠[とお]く-の 山[やま]-が 見[み]えない。 | لا نرى الجبال البعيدة بسبب تلوّث الهواء. | Because of air pollution you can't see the mountains in the distance.
+* 昨日[きのう]-の {洪水[こうずい]}-で 道[みち]-が 二[ふた]つ 閉[し]まった。 | أُغلق طريقان بسبب فيضان أمس. | Two roads were closed because of yesterday's flood.
+* 今年[ことし]-の 夏[なつ]-は {猛暑[もうしょ]}-が 二週間[にしゅうかん] 続[つづ]いた。 | استمرّ الحرّ الشديد أسبوعين هذا الصيف. | This summer the intense heat went on for two weeks.
+* 冬[ふゆ]-に 雨[あめ]-が 少[すく]ない-と、 夏[なつ]-に {水不足[みずぶそく]}-に なる。 | إذا قلّ المطر شتاءً صار في الصيف نقص في المياه. | If there is little rain in winter, there is a water shortage in summer.
+* 話[はな]している うち-に アイス-が {溶[と]けて} しまった。 | ذابت المثلّجات ونحن نتحدث. | While we were talking the ice cream melted.
+* {気候[きこう]}-が 変[か]わる-と、 野菜[やさい]-の 値段[ねだん]-も 変[か]わる。 | إذا تغيّر المناخ تغيّر سعر الخضار أيضًا. | When the climate changes, the price of vegetables changes too.
+
+@lesson S1 | 解決策[かいけつさく]-を 考[かんが]える | نبحث عن حلول | Looking for solutions
+intro | في جامعة بإربد يناقش الطلاب مشكلة المياه مع ضيوف من اليابان. نتعلّم كيف نعرض المشكلة وسببها، ثم نقترح حلًا ونتوقّع نتيجته. | At a university in Irbid, students discuss water with guests from Japan. We learn to present a problem and its cause, then suggest a solution and say what it would bring.
+sum | المشكلة: 一番の問題は〜ことです. السبب: 〜が原因です. الاقتراح: 〜たらどうでしょうか. النتيجة: そうすれば、〜. | The problem: 一番の問題は〜ことです. The cause: 〜が原因です. The suggestion: 〜たらどうでしょうか. The result: そうすれば、〜.
+# 何[なに]-が 問題[もんだい]-です-か | ما المشكلة؟ | What's the problem?
+rule | نعرض المشكلة: 一番の問題は、水が足りないことです = أكبر مشكلة أن الماء لا يكفي. | Present the problem: 一番の問題は、水が足りないことです = the biggest problem is that there isn't enough water.
+rule | نذكر السبب: 古いパイプが原因です = السبب هو الأنابيب القديمة. | Name the cause: 古いパイプが原因です = the cause is the old pipes.
+rule | نقول إن الأمر يزداد: 年々〜くなっています، مثل 年々ひどくなっています. | Say that it is growing: 年々〜くなっています, as in 年々ひどくなっています.
+- 何[なに]-が 原因[げんいん]-です-か。 | ما السبب؟ | What is the cause?
+- 水[みず]-が 足[た]りません。 | الماء لا يكفي. | There isn't enough water.
+- 年々[ねんねん] ひどく なっています。 | يزداد الأمر سوءًا عامًا بعد عام. | It's getting worse every year.
+- このまま-では 困[こま]ります。 | لا يمكن أن يستمر الأمر هكذا. | It can't go on like this.
+- 私[わたし]たち-にも 関係[かんけい]-が あります。 | الأمر يعنينا نحن أيضًا. | It concerns us too.
+> 一番[いちばん]-の 問題[もんだい]-は、 夏[なつ]-に 水[みず]-が 足[た]りない こと-です。 | أكبر مشكلة أن الماء لا يكفي في الصيف. | The biggest problem is that there isn't enough water in summer.
+> 雨[あめ]-が 少[すく]ない こと-と、 古[ふる]い パイプ-が 原因[げんいん]-です。 | السبب قلّة المطر والأنابيب القديمة. | The causes are the lack of rain and the old pipes.
+? 一番[いちばん]-の 問題[もんだい]-は、 ごみ-が 多[おお]い ___-です。 | こと / もの / ところ | نجعل الجملة اسمًا بـ こと: 多いことです. | こと turns the sentence into a noun: 多いことです.
+? 空気[くうき]-が 汚[きたな]い-です。 車[くるま]-の 排気[はいき]ガス-が ___-です。 | 原因[げんいん] / 結果[けっか] / 解決策[かいけつさく] | الغاز هو سبب تلوّث الهواء: 原因. | The fumes are the cause of the dirty air: 原因.
+? 川[かわ]-の 水[みず]-は 年々[ねんねん] 少[すく]なく ___。 | なっています / しています / あります | التغيّر: 少なくなる = يقلّ. | A change: 少なくなる = to become less.
+? 雨[あめ]-が 降[ふ]らなくて、 水[みず]-が ___。 | 足[た]りません / 余[あま]っています / あふれています | بلا مطر لا يكفي الماء: 足りない. | Without rain there isn't enough water: 足りない.
+? この 問題[もんだい]-は、 私[わたし]たち___ 関係[かんけい]-が あります。 | にも / をも / でも | نقول 〜に関係がある، ومع «أيضًا»: にも. | It is 〜に関係がある, and with “too”: にも.
+? このまま-___ 困[こま]ります。 すぐ 何[なに]-か しましょう。 | では / までは / からは | العبارة: このままでは = إذا بقي الأمر هكذا. | The phrase: このままでは = if things stay like this.
+# こう したら どう-でしょう-か | ما رأيكم لو فعلنا هذا؟ | How about doing this?
+rule | نقترح بلطف: 〜たらどうでしょうか، مثل 雨水を使ったらどうでしょうか. | Suggest gently: 〜たらどうでしょうか, as in 雨水[あまみず]を使ったらどうでしょうか.
+rule | نذكر النتيجة بعد そうすれば: そうすれば、水を節約できます. | Give the result after そうすれば = “that way”: そうすれば、水を節約できます.
+rule | نبدي رأيًا مخفّفًا بـ 〜のではないでしょうか = ألا ترون أن…؟ | Soften an opinion with 〜のではないでしょうか = don't you think that…?
+- いい 考[かんが]え-です-ね。 | فكرة جيدة. | That's a good idea.
+- まず 何[なに]-から 始[はじ]めましょう-か。 | بماذا نبدأ أولًا؟ | What shall we start with?
+- お金[かね]-が かかりすぎます。 | هذا يكلّف كثيرًا. | That costs too much.
+- できる こと-から 始[はじ]めましょう。 | لنبدأ بما نستطيع. | Let's start with what we can do.
+- そう すれば、 ごみ-が 減[へ]ります。 | بهذا تقلّ النفايات. | That way there will be less rubbish.
+> 屋上[おくじょう]-で 雨[あめ]-の 水[みず]-を 集[あつ]めたら どう-でしょう-か。 | ما رأيكم لو جمعنا ماء المطر على السطح؟ | How about collecting rainwater on the roof?
+> 学校[がっこう]-で 教[おし]えれば、 子[こ]ども-から 家族[かぞく]-に 伝[つた]わります。 | إذا علّمنا ذلك في المدرسة نقله الأطفال إلى أهلهم. | If we teach it at school, the children will pass it on to their families.
+? 近[ちか]い 所[ところ]-へは 自転車[じてんしゃ]-で ___ どう-でしょう-か。 | 行[い]ったら / 行[い]くなら / 行[い]くと | الاقتراح: 〜たらどうでしょうか. | A suggestion: 〜たらどうでしょうか.
+? 自分[じぶん]-の カップ-を 持[も]って いきましょう。 ___、 ごみ-が 減[へ]ります。 | そう すれば / それなのに / たとえば | نتيجة الاقتراح: そうすれば = بهذا. | The result of the suggestion: そうすれば = that way.
+? お金[かね]-が かからない 方法[ほうほう]-から ___ いい-の-では ない-でしょう-か。 | 始[はじ]めたら / 始[はじ]める / 始[はじ]めて | 〜たらいい = من الأفضل أن. | 〜たらいい = it would be good to.
+? バス-を もっと 増[ふ]やせば、 車[くるま]-の 数[かず]-を ___。 | 減[へ]らせます / 減[へ]ります / 減[へ]りました | مع を نحتاج الفعل المتعدّي: 減らす، وهنا «نستطيع»: 減らせる. | With を we need 減らす, here in its “can” form: 減らせる.
+? 木[き]-を もっと 植[う]える べき-なの-では ない-___。 | でしょう-か / でした / ください | رأي مخفّف: のではないでしょうか. | A softened opinion: のではないでしょうか.
+? – この 計画[けいかく]-は お金[かね]-が ___。 – では、 もっと 安[やす]い 方法[ほうほう]-を 考[かんが]えましょう。 | かかりすぎます / 余[あま]りすぎます / 安[やす]すぎます | يبحثون عن طريقة أرخص، فهي مكلفة: お金がかかる. | They look for a cheaper way, so it costs too much: お金がかかる.
+
+@words W2 | حلول وطاقة وحيوانات | Solutions, energy and animals
+解決策[かいけつさく] | حلّ (لمشكلة) | solution | みんな-で 解決策[かいけつさく]-を 考[かんが]えましょう。 | لنفكّر جميعًا في حلّ. | Let's all think of a solution. | 🧩
+太陽光[たいようこう] | ضوء الشمس | sunlight | この 学校[がっこう]-は 太陽光[たいようこう]-で 電気[でんき]-を 作[つく]っている。 | تولّد هذه المدرسة الكهرباء من ضوء الشمس. | This school makes its electricity from sunlight. | ☀️
+風力[ふうりょく] | طاقة الرياح | wind power | 海[うみ]-の 近[ちか]く-では 風力[ふうりょく]-も 使[つか]われている。 | قرب البحر تُستعمل طاقة الرياح أيضًا. | Near the sea wind power is used too. | 💨
+節電[せつでん]する | يوفّر الكهرباء | to save electricity | 夏[なつ]-は みんな-で 節電[せつでん]する 必要[ひつよう]-が ある。 | في الصيف علينا جميعًا أن نوفّر الكهرباء. | In summer we all need to save electricity. | 💡
+資源[しげん] | موارد | resources | 水[みず]-は 大切[たいせつ]-な 資源[しげん]-だ。 | الماء مورد ثمين. | Water is a precious resource. | 💧
+絶滅[ぜつめつ]する | ينقرض | to become extinct | このまま-では 絶滅[ぜつめつ]する 動物[どうぶつ]-が 増[ふ]える。 | إذا بقي الأمر هكذا زاد عدد الحيوانات التي تنقرض. | If things go on like this, more animals will become extinct. | 🦤
+保護[ほご]する | يحمي (الطبيعة أو الحيوان) | to protect | 森[もり]-の 動物[どうぶつ]-を 保護[ほご]する 仕事[しごと]-が したい。 | أريد عملًا أحمي فيه حيوانات الغابة. | I'd like a job protecting forest animals. | 🦌
+分別[ぶんべつ]する | يفرز (النفايات) | to sort (rubbish) | ごみ-を 分別[ぶんべつ]する-の-は 簡単[かんたん]-だ。 | فرز النفايات سهل. | Sorting rubbish is easy. | ♻️
+植林[しょくりん] | تشجير | tree planting | 学生[がくせい]-たち-が 山[やま]-で 植林[しょくりん]-を 手伝[てつだ]った。 | ساعد الطلاب في التشجير على الجبل. | The students helped with tree planting on the mountain. | 🌱
+減[へ]らす | يقلّل | to reduce | 毎日[まいにち]-の ごみ-を 減[へ]らす 方法[ほうほう]-を 習[なら]った。 | تعلّمنا طريقة لتقليل النفايات اليومية. | We learned a way to reduce our daily rubbish. | 📉
+使[つか]い捨[す]て | يُستعمل مرة واحدة ثم يُرمى | disposable, single-use | 使[つか]い捨[す]て-の カップ-は もう 使[つか]わない。 | لم أعد أستعمل الأكواب التي تُرمى بعد مرة واحدة. | I no longer use disposable cups. | 🥤
+対策[たいさく] | إجراء لمواجهة مشكلة | countermeasure | 町[まち]-は 洪水[こうずい]-の 対策[たいさく]-を 考[かんが]えている。 | تفكّر البلدة في إجراءات لمواجهة الفيضانات. | The town is thinking about measures against floods. | 🛠️
+* この {解決策[かいけつさく]}-なら、 お金[かね]-も あまり かからない。 | هذا الحل لا يكلّف كثيرًا أيضًا. | This solution doesn't cost much either.
+* {使[つか]い捨[す]て}-の 皿[さら]-を やめて、 ごみ-を 減[へ]らした。 | تركنا الصحون التي تُرمى فقلّت نفاياتنا. | We gave up disposable plates and cut down our rubbish.
+* 日本[にほん]-では ごみ-を 細[こま]かく {分別[ぶんべつ]しなければ} なりません。 | في اليابان يجب فرز النفايات بدقة. | In Japan you have to sort your rubbish carefully.
+* この 鳥[とり]-は {絶滅[ぜつめつ]した}-と 思[おも]われていた。 | كان يُظن أن هذا الطائر قد انقرض. | This bird was thought to be extinct.
+* 昼間[ひるま]-は 電気[でんき]-を 消[け]して {節電[せつでん]しています}。 | نهارًا نطفئ النور ونوفّر الكهرباء. | In the daytime we save electricity by switching off the lights.
+* 山[やま]-の 近[ちか]く-の 村[むら]-では {風力[ふうりょく]}-が 役[やく]-に 立[た]っている。 | طاقة الرياح نافعة في القرى القريبة من الجبل. | Wind power is useful in the villages near the mountain.
+
+@lesson G1 | 〜はず-だ・〜かもしれない・〜-に 違[ちが]いない | كم أنا متأكد؟ | How sure am I?
+intro | لا نعرف كل شيء يقينًا: أحيانًا عندنا سبب لنتوقّع، وأحيانًا هو مجرد احتمال. لكل درجة من اليقين صيغة في اليابانية. | We don't know everything for certain. Sometimes we have a reason to expect it, sometimes it is only possible. Japanese has a form for each degree of certainty.
+sum | はずだ = المفروض أن (عندي سبب). かもしれない = ربما. に違いない = لا بد أن. はずがない = مستحيل أن. | はずだ = it should be (I have a reason). かもしれない = maybe. に違いない = it must be. はずがない = it can't be.
+# 〜はず-だ | المفروض أن | It should be
+rule | 〜はずだ توقّع مبنيّ على سبب نعرفه: 地図によると、この近くのはずだ. | 〜はずだ is an expectation based on something we know: 地図によると、この近くのはずだ.
+rule | قبلها الصيغة العادية، والاسم مع の، والصفة مع な: 来るはず، 休みのはず، 静かなはず. | Before it: the plain form, a noun with の, an adjective like 静か with な: 来るはず, 休みのはず, 静かなはず.
+rule | 〜はずがない = مستحيل أن: 彼がうそを言うはずがない. | 〜はずがない = it can't be that: 彼がうそを言うはずがない.
+- もう 着[つ]いた はず-だ。 | المفروض أنه وصل. | He should have arrived by now.
+- 今日[きょう]-は 休[やす]み-の はず-だ。 | المفروض أن اليوم عطلة. | Today should be a holiday.
+- 知[し]らない はず-が ない。 | مستحيل أنه لا يعرف. | He can't possibly not know.
+- 簡単[かんたん]-な はず-だった。 | كان المفروض أن يكون سهلًا. | It was supposed to be easy.
+> 新[あたら]しい エアコン-を 使[つか]えば、 電気代[でんきだい]-が 安[やす]く なる はず-です。 | إذا استعملنا المكيّف الجديد فالمفروض أن تقلّ فاتورة الكهرباء. | If we use the new air conditioner, the electricity bill should go down.
+> こんな-に 寒[さむ]い 所[ところ]-で、 バナナ-が 育[そだ]つ はず-が ない。 | مستحيل أن ينمو الموز في مكان بارد كهذا. | Bananas can't possibly grow in a place as cold as this.
+? 明日[あした]-は 祝日[しゅくじつ]-だ から、 銀行[ぎんこう]-は 休[やす]み-___ はず-だ。 | の / な / だ | الاسم قبل はず يأخذ の: 休みのはず. | A noun takes の before はず: 休みのはず.
+? この 辺[へん]-は 車[くるま]-が 通[とお]らない から、 静[しず]か-___ はず-だ。 | な / の / だ | صفة な قبل はず: 静かなはず. | An adjective like 静か takes な before はず: 静かなはず.
+? 昨日[きのう] 送[おく]った から、 メール-は もう ___ はず-だ。 | 届[とど]いている / 届[とど]きます / 届[とど]いて | قبل はず نضع الصيغة العادية: 届いている. | Before はず comes the plain form: 届いている.
+? サラさん-は 肉[にく]-を 食[た]べない-と 言[い]っていた。 この 肉[にく]-の 料理[りょうり]-を 注文[ちゅうもん]する ___。 | はず-が ない / はず-だ / つもり-だ | هي لا تأكل اللحم، فهذا مستحيل: はずがない. | She doesn't eat meat, so it's impossible: はずがない.
+? 地図[ちず]-に よる-と、 図書館[としょかん]-は この 角[かど]-に ある ___。 | はず-だ / はず-が ない / たい-だ | نتوقّع بناءً على الخريطة: はずだ. | We expect it because of the map: はずだ.
+? 簡単[かんたん]-な ___-だった-が、 三時間[さんじかん]-も かかった。 | はず / ところ / まま | كان المتوقّع أن يكون سهلًا: はずだった. | It was expected to be easy: はずだった.
+# 〜かもしれない・〜-に 違[ちが]いない | ربما، ولا بد أن | Maybe, and it must be
+rule | 〜かもしれない = ربما، مجرد احتمال: 午後は雨かもしれない. وغالبًا مع もしかしたら. | 〜かもしれない = maybe, just a possibility: 午後は雨かもしれない. It often goes with もしかしたら.
+rule | 〜に違いない = أنا واثق في نفسي: 電気がついている。家にいるに違いない. وغالبًا مع きっと. | 〜に違いない = I'm sure in my own mind: 電気がついている。家にいるに違いない. It often goes with きっと.
+rule | الاسم وصفة な قبلهما بلا だ ولا の: 病気かもしれない، 病気に違いない. | Nouns, and adjectives like 静か, stand directly before them, without だ or の: 病気かもしれない, 病気に違いない.
+- そう-かもしれない。 | ربما. | Maybe so.
+- 遅[おく]れる-かもしれません。 | ربما أتأخر. | I may be late.
+- 本物[ほんもの]-に 違[ちが]いない。 | لا بد أنه أصلي. | It must be the real thing.
+- 何[なに]-か あった-に 違[ちが]いない。 | لا بد أن شيئًا قد حدث. | Something must have happened.
+> もしかしたら、 この 川[かわ]-にも 魚[さかな]-が 戻[もど]る-かもしれない。 | ربما تعود الأسماك إلى هذا النهر أيضًا. | Perhaps the fish will come back to this river too.
+> 川[かわ]-の 色[いろ]-が 変[へん]-だ。 工場[こうじょう]-の 水[みず]-が 原因[げんいん]-に 違[ちが]いない。 | لون النهر غريب. لا بد أن السبب ماء المصنع. | The river is a strange colour. The factory's water must be the cause.
+? もしかしたら、 明日[あした]-は 雪[ゆき]-___。 | かもしれない / に 違[ちが]いない / な はず-だ | もしかしたら مع الاحتمال: かもしれない. | もしかしたら goes with a possibility: かもしれない.
+? 頭[あたま]-が 痛[いた]い。 風邪[かぜ]-___。 | かもしれない / だ-かもしれない / の-かもしれない | الاسم قبل かもしれない بلا أي إضافة. | A noun stands directly before かもしれない.
+? 町中[まちじゅう]-の 電気[でんき]-が 消[き]えている。 きっと 停電[ていでん]-___ 違[ちが]いない。 | に / は / を | الصيغة: 〜に違いない. | The form: 〜に違いない.
+? 傘[かさ]-を 持[も]って いった ほう-が いい-よ。 雨[あめ]-が ___-かもしれない から。 | 降[ふ]る / 降[ふ]り / 降[ふ]って | قبل かもしれない الصيغة العادية: 降る. | Before かもしれない comes the plain form: 降る.
+? 毎日[まいにち] 十時間[じゅうじかん]-も 練習[れんしゅう]している。 きっと 上手[じょうず]-に ___。 | なる-に 違[ちが]いない / なり-に 違[ちが]いない / なって-に 違[ちが]いない | قبل に違いない الصيغة العادية: なる. | Before に違いない comes the plain form: なる.
+? どちら-の 方法[ほうほう]-が いい-か、 まだ 分[わ]からない。 両方[りょうほう] ___。 | だめ-かもしれない / だめ-に かもしれない / だめ-の かもしれない | صفة な قبل かもしれない بلا إضافة: だめかもしれない. | An adjective like だめ stands directly before かもしれない.
+
+@lesson G2 | 〜て いく・〜て くる | التغيّر مع الزمن | Change over time
+intro | الفعلان 行く و 来る بعد صيغة て يصفان اتجاه الحركة، ويصفان أيضًا اتجاه الزمن: من الماضي إلينا، أو منّا إلى المستقبل. | After the て form, 行く and 来る show the direction of a movement, and also the direction of time: from the past up to us, or from us into the future.
+sum | حركة: 買ってくる، 持っていく. زمن: من الماضي إلى الآن 増えてきた، ومن الآن فصاعدًا 増えていく. | Movement: 買ってくる, 持っていく. Time: from the past up to now 増えてきた, from now on 増えていく.
+# 買[か]って くる・持[も]って いく | الاتجاه في المكان | Direction in space
+rule | 〜てくる = يفعل ثم يعود إلى هنا: パンを買ってくる = أذهب لأشتري الخبز وأعود. | 〜てくる = do it and come back here: パンを買ってくる = I'll go and get bread (and come back).
+rule | 〜ていく = يبتعد عن مكان المتكلم: 傘を持っていく = آخذ معي المظلة. | 〜ていく = away from here: 傘を持っていく = I'll take an umbrella with me.
+- 行[い]って きます。 | أنا خارج (وسأعود). | I'm off (and I'll be back).
+- 水[みず]-を 持[も]って きて。 | أحضر لي ماءً. | Bring me some water.
+- 歩[ある]いて いきます。 | سأذهب مشيًا. | I'll go on foot.
+- 鳥[とり]-が 飛[と]んで いった。 | طار الطائر بعيدًا. | The bird flew away.
+> 飲[の]み物[もの]-を 買[か]って くる から、 ここ-で 待[ま]っていて。 | سأذهب لأشتري المشروبات وأعود، فانتظر هنا. | I'll go and get some drinks, so wait here.
+> 海[うみ]-へ 行[い]く とき-は、 自分[じぶん]-の 水[みず]-を 持[も]って いきます。 | عندما أذهب إلى البحر آخذ معي مائي. | When I go to the sea I take my own water.
+? ちょっと 手[て]-を 洗[あら]って ___-ね。 すぐ 戻[もど]る から。 | くる / いく / いった | سيعود حالًا: 〜てくる. | Coming straight back: 〜てくる.
+? 山[やま]-で 出[で]た ごみ-は、 家[いえ]-に 持[も]って ___ ください。 | 帰[かえ]って / 帰[かえ]り / 帰[かえ]る | نأخذ النفايات معنا إلى البيت: 持って帰ってください. | We take our rubbish home: 持って帰ってください.
+? 鳥[とり]-は 遠[とお]く-の 山[やま]-へ 飛[と]んで ___。 | いった / きた / おいた | ابتعد الطائر: 〜ていった. | The bird went away: 〜ていった.
+? （電話[でんわ]-で）「今[いま] 私[わたし]-の 家[いえ]-に いる-の。 アルバム-を 持[も]って ___ くれる？」 | きて / いって / おいて | نحو مكان المتكلم: 持ってくる. | Towards the speaker: 持ってくる.
+? 天気[てんき]-が いい から、 駅[えき]-まで バス-に 乗[の]らないで ___ いこう。 | 歩[ある]いて / 歩[ある]く / 歩[ある]き | نستعمل صيغة て قبل いく: 歩いていく. | The て form comes before いく: 歩いていく.
+? 向[む]こう-から 大[おお]きい 犬[いぬ]-が 私[わたし]-の ほう-へ 走[はし]って ___。 | きた / いった / みた | نحوي أنا: 走ってきた. | Towards me: 走ってきた.
+# 増[ふ]えて きた・増[ふ]えて いく | الاتجاه في الزمن | Direction in time
+rule | تغيّر استمرّ حتى الآن: 〜てきた. 最近、暑くなってきた = صار الجو أشد حرًا في الفترة الأخيرة. | A change that has gone on up to now: 〜てきた. 最近、暑くなってきた = it's been getting hotter lately.
+rule | تغيّر يستمر من الآن فصاعدًا: 〜ていく. これからも増えていくだろう = سيزداد في المستقبل. | A change from now on: 〜ていく. これからも増えていくだろう = it will go on increasing.
+rule | نقول 雨が降ってきた حين يبدأ شيء ونلاحظه. | 雨が降ってきた is what we say when something starts and we notice it.
+- 分[わ]かって きた。 | بدأتُ أفهم. | I'm beginning to understand.
+- おなか-が すいて きた。 | بدأتُ أجوع. | I'm getting hungry.
+- これから 寒[さむ]く なって いく。 | سيبرد الجو من الآن فصاعدًا. | It will get colder from now on.
+- 雨[あめ]-が 降[ふ]って きた。 | بدأ المطر. | It has started to rain.
+> 自転車[じてんしゃ]-で 通[かよ]う 学生[がくせい]-が、 最近[さいきん] 増[ふ]えて きました。 | ازداد مؤخرًا عدد الطلاب الذين يأتون بالدراجة. | Lately the number of students who come by bike has grown.
+> これから-も、 この 森[もり]-を みんな-で 守[まも]って いく つもり-です。 | ننوي أن نواصل حماية هذه الغابة معًا في المستقبل أيضًا. | We intend to go on protecting this forest together.
+? この 町[まち]-の 人口[じんこう]-は、 これ-まで ずっと 減[へ]って ___。 | きた / いく / みた | من الماضي حتى الآن: 〜てきた. | From the past up to now: 〜てきた.
+? これから-も、 日本語[にほんご]-の 勉強[べんきょう]-を 続[つづ]けて ___ つもり-だ。 | いく / きた / おいた | من الآن فصاعدًا: 〜ていく. | From now on: 〜ていく.
+? あ、 雨[あめ]-が 降[ふ]って ___。 傘[かさ]-を 貸[か]して！ | きた / いく / おく | شيء بدأ الآن ولاحظناه: 降ってきた. | Something starts and we notice it: 降ってきた.
+? 最近[さいきん] 少[すこ]しずつ 日本[にほん]-の 生活[せいかつ]-に ___ きた。 | 慣[な]れて / 慣[な]れた / 慣[な]れる | قبل きた صيغة て: 慣れて. | The て form comes before きた: 慣れて.
+? このまま-だ-と、 氷河[ひょうが]-は これから もっと 小[ちい]さく なって ___-だろう。 | いく / きた / くださる | تغيّر في المستقبل: なっていくだろう. | A change in the future: なっていくだろう.
+? 説明[せつめい]-を 聞[き]いて、 やっと 問題[もんだい]-の 原因[げんいん]-が ___ きた。 | 分[わ]かって / 分[わ]からないで / 分[わ]かり | بدأتُ أفهم: 分かってきた. | I've begun to understand: 分かってきた.
+
+@lesson R1 | 止[と]まった 時計[とけい]（10）：雨[あめ]-の 夜[よる] | الساعة المتوقفة (10): ليلة المطر | The stopped clock (10): The night of the rain
+intro | عرف كريم أن ساتو ترك البلدة سنة 1979. وفي هذه الليلة يهطل مطر غزير، والمحطة القديمة لها قبو. | Karim has learned that Sato left the town in 1979. Tonight it is pouring with rain, and the old station has a cellar.
+sum | أنقذ كريم وهاروكا صندوق أوراق من القبو، وفي أسفله ظرف. فماذا فيه؟ وصرنا نقرأ 地 球 温 減. | Karim and Haruka saved a box of papers from the cellar, with an envelope at the bottom. What is in it? And we can read 地 球 温 減.
+# 地下室[ちかしつ]-の 水[みず] | الماء في القبو | Water in the cellar
+rule | اقرأ وابحث عن 〜てきた و 〜かもしれない و 〜に違いない. | Read and look for 〜てきた, 〜かもしれない and 〜に違いない.
+- 地下室[ちかしつ] | قبو | cellar, basement
+- 濡[ぬ]れる | يبتلّ | to get wet
+- 封筒[ふうとう] | ظرف (للرسائل) | envelope
+- 階段[かいだん] | درج | stairs
+> 夜[よる]-に なって、 雨[あめ]-が 急[きゅう]-に 強[つよ]く なって きた。 カリーム-の 電話[でんわ]-が 鳴[な]った。 はるか-だった。 | حلّ الليل واشتدّ المطر فجأة. رنّ هاتف كريم. كانت هاروكا. | Night came, and suddenly the rain grew heavier. Karim's phone rang. It was Haruka.
+> 「駅[えき]-の 地下室[ちかしつ]-に 水[みず]-が 入[はい]って きた-の！ 古[ふる]い 箱[はこ]-が ある-かもしれない。」 | «دخل الماء قبو المحطة! ربما كانت هناك صناديق قديمة.» | “Water has come into the station cellar! There may be old boxes down there.”
+> 二人[ふたり]-は 暗[くら]い 階段[かいだん]-を 下[お]りた。 水[みず]-は もう 膝[ひざ]-の 高[たか]さ-まで 来[き]ていた。 | نزل الاثنان الدرج المظلم. كان الماء قد بلغ الركبتين. | The two of them went down the dark stairs. The water was already up to their knees.
+> 棚[たな]-の 上[うえ]-に、 木[き]-の 箱[はこ]-が 一[ひと]つ あった。 「大切[たいせつ]-な 物[もの]-に 違[ちが]いない。」 | كان على الرف صندوق خشبي واحد. «لا بد أنه شيء مهم.» | On a shelf stood one wooden box. “It must be something important.”
+> カリーム-が 箱[はこ]-を 持[も]ち、 はるか-が ライト-で 足元[あしもと]-を 照[て]らした。 やっと 外[そと]-に 出[で]た。 | حمل كريم الصندوق، وأضاءت هاروكا الطريق أمام قدميه. وأخيرًا خرجا. | Karim carried the box while Haruka lit the way at his feet. At last they were outside.
+> 箱[はこ]-の 中[なか]-の 紙[かみ]-は みんな 濡[ぬ]れていた。 一番[いちばん] 下[した]-に、 白[しろ]い 封筒[ふうとう]-が あった。 | كانت كل الأوراق في الصندوق مبتلّة. وفي أسفله كان هناك ظرف أبيض. | All the papers in the box were wet. At the very bottom there was a white envelope.
+? カリーム-に 電話[でんわ]-を した 人[ひと]-は ___-です。 | はるか / 山本[やまもと]さん / 漁師[りょうし] | في النص: はるかだった. | In the text: はるかだった.
+? 水[みず]-は 駅[えき]-の ___-に 入[はい]りました。 | 地下室[ちかしつ] / 二階[にかい] / 図書室[としょしつ] | في النص: 駅の地下室に水が入ってきた. | In the text: 駅の地下室に水が入ってきた.
+? 水[みず]-は ___-の 高[たか]さ-まで 来[き]ていました。 | 膝[ひざ] / 肩[かた] / 首[くび] | في النص: 膝の高さまで. | In the text: 膝の高さまで.
+? 箱[はこ]-は ___-の 上[うえ]-に ありました。 | 棚[たな] / 机[つくえ] / 時計[とけい] | في النص: 棚の上に. | In the text: 棚の上に.
+? はるか-は ___-で 足元[あしもと]-を 照[て]らしました。 | ライト / 太陽[たいよう] / 電話[でんわ] | في النص: ライトで足元を照らした. | In the text: ライトで足元を照らした.
+? 一番[いちばん] 下[した]-に あった 物[もの]-は 白[しろ]い ___-です。 | 封筒[ふうとう] / 歯車[はぐるま] / 写真[しゃしん] | في النص: 白い封筒があった. | In the text: 白い封筒があった.
+# 今日[きょう]-の 漢字[かんじ] | كانجي اليوم | Today's kanji
+rule | 地 هي الأرض تحت أقدامنا، و 球 كل شيء كروي، فالكلمة 地球 = الكرة الأرضية. | 地 is the ground, 球 anything round like a ball, so 地球 is the globe, the Earth.
+rule | في 温 و 減 نرى على اليسار ثلاث نقاط، وهي علامة الماء. | On the left of 温 and 減 you can see three drops: the sign for water.
+= 地[ち] | أرض، تراب: チ، ジ | ground, land: チ, ジ
+= 球[きゅう] | كرة: キュウ، たま | ball, sphere: キュウ, たま
+= 温[おん] | دافئ: あたた(かい)، オン | warm: あたた(かい), オン
+= 減[げん] | يقلّ: へ(る)، へ(らす)، ゲン | decrease: へ(る), へ(らす), ゲン
+- 地球[ちきゅう] | الكرة الأرضية | the Earth
+- 気温[きおん] | درجة حرارة الجو | air temperature
+- 地下鉄[ちかてつ] | مترو الأنفاق | underground, subway
+- 減少[げんしょう] | نقصان، انخفاض | decrease
+> 地球[ちきゅう]-の 気温[きおん]-は 少[すこ]しずつ 上[あ]がって きた。 | ارتفعت حرارة الأرض شيئًا فشيئًا. | The Earth's temperature has risen little by little.
+> 地下鉄[ちかてつ]-が できて、 車[くるま]-の 数[かず]-が 減[へ]った。 | بعد إنشاء المترو قلّ عدد السيارات. | Since the underground was built, the number of cars has gone down.
+? ___-は 太陽[たいよう]-の 周[まわ]り-を 回[まわ]っている。 | 地球[ちきゅう] / 気温[きおん] / 地下鉄[ちかてつ] | الأرض تدور حول الشمس: 地球. | The Earth goes round the sun: 地球.
+? 今日[きょう]-の ___-は 35度[さんじゅうごど]-だ。 とても 暑[あつ]い。 | 気温[きおん] / 地球[ちきゅう] / 減少[げんしょう] | الدرجات لحرارة الجو: 気温. | Degrees measure the air temperature: 気温.
+? 町[まち]-の 中心[ちゅうしん]-へは ___-で 行[い]く-の-が 一番[いちばん] 早[はや]い。 | 地下鉄[ちかてつ] / 地球[ちきゅう] / 気温[きおん] | وسيلة نقل: 地下鉄. | A means of transport: 地下鉄.
+? 子[こ]ども-の 数[かず]-の ___-が 問題[もんだい]-に なっている。 | 減少[げんしょう] / 気温[きおん] / 地下鉄[ちかてつ] | نقصان العدد: 減少. | A falling number: 減少.
+? 「あたたかい」-と いう 意味[いみ]-の 漢字[かんじ]-は 「___」-です。 | 温[おん] / 減[げん] / 地[ち] | 温 = دافئ. | 温 = warm.
+? 「球[きゅう]」-と いう 漢字[かんじ]-の 意味[いみ]-は 「___」-です。 | ボール / 水[みず] / 土[つち] | 球 = كرة. | 球 = ball.
+
+@lesson Q1 | まとめ 42-課[か] | مراجعة الوحدة 42 | Review: unit 42
+intro | نراجع كلمات المناخ والحلول، ودرجات اليقين، والتغيّر مع الزمن. | We review climate and solutions, degrees of certainty, and change over time.
+sum | راجعنا الوحدة 42. التالي: المجتمع والتضامن، وكيف نطلب المساعدة بلطف: 〜ていただけると助かります. | Unit 42 reviewed. Next: society and helping each other, and asking for help nicely: 〜ていただけると助かります.
+words
+# これから どう なる？ | ماذا سيحدث؟ | What will happen?
+rule | かもしれない ربما، و はずだ المفروض أن، و に違いない لا بد أن. | かもしれない maybe, はずだ it should be, に違いない it must be.
+rule | حتى الآن 〜てきた، ومن الآن فصاعدًا 〜ていく. | Up to now 〜てきた, from now on 〜ていく.
+- もしかしたら 雨[あめ]-かもしれない。 | ربما تمطر. | Maybe it'll rain.
+- もう 届[とど]いた はず-だ。 | المفروض أنه وصل (الطرد). | It should have been delivered by now.
+- だんだん 分[わ]かって きた。 | بدأتُ أفهم شيئًا فشيئًا. | I'm gradually beginning to understand.
+- できる こと-から 始[はじ]めよう。 | لنبدأ بما نقدر عليه. | Let's start with what we can do.
+> 木[き]-が 増[ふ]えれば、 鳥[とり]-も きっと 戻[もど]って くる はず-だ。 | إذا زادت الأشجار فالمفروض أن تعود الطيور أيضًا. | If there are more trees, the birds should come back too.
+> ごみ-を 減[へ]らす 店[みせ]-が、 最近[さいきん] 少[すこ]しずつ 増[ふ]えて きた。 | زادت مؤخرًا شيئًا فشيئًا المحلات التي تقلّل النفايات. | Lately shops that cut down on rubbish have slowly been increasing.
+? もしかしたら、 バス-は もう 出[で]て しまった-___。 | かもしれない / はず-が ない / に 違[ちが]いない | もしかしたら مع かもしれない. | もしかしたら goes with かもしれない.
+? 今日[きょう]-は 日曜日[にちようび]-だ から、 学校[がっこう]-は 休[やす]み-___ はず-だ。 | の / だ / で | اسم قبل はず: 休みのはず. | A noun before はず: 休みのはず.
+? これから-も 自然[しぜん]-を 大切[たいせつ]-に して ___ たい。 | いき / き / いった | من الآن فصاعدًا: 〜ていきたい. | From now on: 〜ていきたい.
+? 牛乳[ぎゅうにゅう]-が ない。 ちょっと 買[か]って ___ から、 待[ま]っていて。 | くる / いく / いった | يذهب ثم يعود: 買ってくる. | Going and coming back: 買ってくる.
+? 夏[なつ]-に 雨[あめ]-が 降[ふ]らない-と、 ___-に なる。 | 水不足[みずぶそく] / 洪水[こうずい] / 節電[せつでん] | بلا مطر: نقص مياه. | No rain: a water shortage, 水不足.
+? びん-と 紙[かみ]-と プラスチック-を ___ ください。 | 分別[ぶんべつ]して / 絶滅[ぜつめつ]して / 溶[と]けて | نفرز النفايات: 分別する. | We sort rubbish: 分別する.
+? 使[つか]わない 部屋[へや]-の 電気[でんき]-を 消[け]して ___。 | 節電[せつでん]しましょう / 植林[しょくりん]しましょう / 保護[ほご]しましょう | نطفئ النور لنوفّر الكهرباء: 節電. | Switching off lights saves electricity: 節電.
+? 電気[でんき]-が ついている。 彼[かれ]-は 部屋[へや]-に いる-___ 違[ちが]いない。 | に / と / が | الصيغة: 〜に違いない. | The form: 〜に違いない.

@@ -1,0 +1,256 @@
+@unit 8 | التسوّق | Shopping
+
+@words W1 | المحلات والدفع | Shops and paying
+みせ | محل، متجر | shop | この みせ-は ごぜん じゅうじ-から-です。 | هذا المحل يفتح من العاشرة صباحًا. | This shop is open from ten in the morning. | 🏪
+スーパー | سوبرماركت | supermarket | スーパー-で ぎゅうにゅう-を かいます。 | أشتري الحليب من السوبرماركت. | I buy milk at the supermarket. | 🛒
+コンビニ | متجر صغير يفتح ليلًا ونهارًا | convenience store | コンビニ-で おべんとう-を かいます。 | أشتري علبة غداء من المتجر الصغير. | I buy a packed lunch at the convenience store. | 🌙
+デパート | متجر كبير متعدد الأقسام | department store | あの デパート-は とても おおきい-です。 | ذلك المتجر الكبير ضخم جدًا. | That department store is very big. | 🏬
+ほんや | مكتبة لبيع الكتب | bookshop | ほんや-で じしょ-を かいます。 | أشتري قاموسًا من المكتبة. | I buy a dictionary at the bookshop. | 📚
+おかね | نقود، مال | money | いま おかね-が ありません。 | لا أملك نقودًا الآن. | I have no money at the moment. | 💴
+おつり | باقي النقود | change (money back) | はい、 おつり-です。 | تفضّل، هذا الباقي. | Here is your change. | 🪙
+レジ | صندوق الدفع | till, checkout | すみません、 レジ-は どこ-です-か。 | عفوًا، أين صندوق الدفع؟ | Excuse me, where is the till? | 🧾
+カード | بطاقة | card | カード-で おねがいします。 | بالبطاقة من فضلك. | By card, please. | 💳
+ねだん | سعر | price | この かばん-の ねだん-は いくら-です-か。 | ما سعر هذه الحقيبة؟ | What is the price of this bag? | 🏷️
+やすい | رخيص | cheap | この みせ-の やさい-は やすい-です。 | الخضار في هذا المحل رخيصة. | Vegetables are cheap in this shop. | 👍
+たかい | غالٍ | expensive | この とけい-は とても たかい-です。 | هذه الساعة غالية جدًا. | This watch is very expensive. | 💎
+* すみません、 これ-は {いくら}-です-か。 | عفوًا، بكم هذا؟ | Excuse me, how much is this?
+* わたし-は いつも {カード}-で はらいます。 | أدفع دائمًا بالبطاقة. | I always pay by card.
+* この {みせ}-は なんじ-まで-です-か。 | حتى أي ساعة يفتح هذا المحل؟ | Until what time is this shop open?
+* もう すこし {やすい} かばん-は あります-か。 | هل عندكم حقيبة أرخص قليلًا؟ | Do you have a slightly cheaper bag?
+* はい、 {おつり}-は にひゃくえん-です。 | تفضّل، الباقي مئتا ين. | Here you are, your change is two hundred yen.
+* どようび-に ともだち-と {かいもの}-を します。 | أتسوّق مع صديقي يوم السبت. | I go shopping with a friend on Saturday.
+
+@lesson S1 | おみせ-で | في المحل | In a shop
+intro | ندخل محلًا، نسأل عن شيء، نطلب أن نراه، ثم نذهب إلى صندوق الدفع. | We go into a shop, ask for something, ask to see it, and then go to the till.
+sum | نسأل: かさは ありますか。 نرى الشيء: これを みせて ください。 ندفع: カードで おねがいします。 | We ask かさは ありますか。 To see it: これを みせて ください。 To pay: カードで おねがいします。
+# これ-を みせて ください | أرني هذا من فضلك | Please show me this
+rule | نسأل هل يوجد الشيء عندهم: かさは ありますか。 | To ask whether they have something: かさは ありますか。
+rule | لنرى شيئًا: これを みせて ください。 | To see something: これを みせて ください。
+rule | إذا كنا نتفرّج فقط نقول: ちょっと みて います。 | If we are only looking: ちょっと みて います。
+- なにか おさがし-です-か。 | هل تبحث عن شيء؟ (الموظف) | Are you looking for something? (staff)
+- ちょっと みて います。 | أتفرّج فقط. | I'm just looking.
+- かさ-は あります-か。 | هل عندكم مظلات؟ | Do you have umbrellas?
+- これ-を みせて ください。 | أرني هذا من فضلك. | Please show me this.
+- これ-に します。 | سآخذ هذا. | I'll take this one.
+> すみません、 あの くろい かばん-を みせて ください。 | عفوًا، أرني تلك الحقيبة السوداء من فضلك. | Excuse me, please show me that black bag.
+> この シャツ-の おおきい サイズ-は あります-か。 | هل عندكم مقاس كبير من هذا القميص؟ | Do you have this shirt in a large size?
+? – すみません、 かさ-は ___-か。 – はい、 あちら-です。 | あります / いくら / だれ | نسأل هل يوجد: ありますか. | We ask whether they have it: ありますか.
+? – なにか おさがし-です-か。 – いいえ、 ちょっと ___。 | みて います / いくら-です / いらっしゃいませ | نتفرّج فقط: みて います. | Just looking: みて います.
+? すみません、 その あかい かばん-を ___ ください。 | みせて / いくら / あります | «أرني»: みせて ください. | “Show me”: みせて ください.
+? てんいん：「___。 なにか おさがし-です-か。」 | いらっしゃいませ / いただきます / さようなら | تحية الموظف: いらっしゃいませ. | The staff greeting: いらっしゃいませ.
+? – この かばん-は どう-です-か。 – いい-です-ね。 これ-を ___。 | ください / いりません / あります | أعجبتنا، فنطلبها: ください. | We like it, so we ask for it: ください.
+? – おおきい かばん-は あります-か。 – すみません、 ___。 | ありません / あります / ください | الموظف يعتذر: ありません. | The assistant says sorry: ありません.
+# レジ-で | عند صندوق الدفع | At the till
+rule | طريقة الدفع بـ で: カードで، げんきんで (نقدًا). | The way we pay takes で: カードで, げんきんで (in cash).
+rule | الموظف يسأل عن الكيس: ふくろは いりますか。 ونجيب: はい، おねがいします。 أو いいえ، いりません。 | About a bag: ふくろは いりますか。 Answer はい、 おねがいします。 or いいえ、 いりません。
+rule | せんえん おあずかりします = أخذتُ منك ألف ين (كلام الموظف). | せんえん おあずかりします = “out of a thousand yen” (said by staff).
+- げんきん-で おねがいします。 | نقدًا من فضلك. | In cash, please.
+- カード-で いい-です-か。 | هل أستطيع أن أدفع بالبطاقة؟ | Can I pay by card?
+- ふくろ-は いります-か。 | هل تحتاج إلى كيس؟ | Do you need a bag?
+- はい、 レシート-です。 | تفضّل، هذا الإيصال. | Here is your receipt.
+- せんえん おあずかりします。 | استلمتُ ألف ين. | Out of a thousand yen.
+> すみません、 カード-で おねがいします。 | عفوًا، بالبطاقة من فضلك. | Excuse me, by card, please.
+> わたし-は いつも げんきん-で はらいます。 | أدفع دائمًا نقدًا. | I always pay in cash.
+? – カード-で いい-です-か。 – はい、 ___-です。 | だいじょうぶ / いくら / レジ | نعم، لا بأس: だいじょうぶです. | Yes, that's fine: だいじょうぶです.
+? ___-で おねがいします。 💳 | カード / おつり / レシート | ندفع بالبطاقة: カードで. | We pay by card: カードで.
+? – ふくろ-は いります-か。 – いいえ、 ___。 | いりません / いります / いらっしゃいませ | لا نحتاج: いりません. | We don't need one: いりません.
+? てんいん：「せんえん おあずかりします。 ___-は にひゃくえん-です。」 | おつり / カード / レジ | يعيد الباقي: おつり. | He gives back the change: おつり.
+? おかね-を はらいます。 すみません、 ___-は どこ-です-か。 | レジ / おつり / ねだん | ندفع عند صندوق الدفع: レジ. | We pay at the till: レジ.
+? げんきん-___ はらいます。 | で / を / が | طريقة الدفع: で. | The way of paying: で.
+
+@words W2 | في السوق | At the market
+いちば | سوق | market | いちば-の さかな-は おいしい-です。 | سمك السوق لذيذ. | The fish from the market is delicious. | 🧺
+トマト | طماطم، بندورة | tomato | いちば-で トマト-を かいます。 | أشتري الطماطم من السوق. | I buy tomatoes at the market. | 🍅
+じゃがいも | بطاطا | potato | じゃがいも-を いつつ ください。 | خمس حبات بطاطا من فضلك. | Five potatoes, please. | 🥔
+バナナ | موز | banana | この バナナ-は ひゃくえん-です。 | هذا الموز بمئة ين. | These bananas are a hundred yen. | 🍌
+みかん | يوسفي (مندلينا) | mandarin | みかん-は ふゆ-の くだもの-です。 | اليوسفي فاكهة الشتاء. | Mandarins are a winter fruit. | 🍊
+オリーブ | زيتون | olive | ヨルダン-の オリーブ-は おいしい-です。 | زيتون الأردن لذيذ. | Jordanian olives are delicious. | 🫒
+チーズ | جبن | cheese | その しろい チーズ-を ください。 | ذاك الجبن الأبيض من فضلك. | That white cheese, please. | 🧀
+ふくろ | كيس | bag | ふくろ-は いりません。 | لا أحتاج إلى كيس. | I don't need a bag. | 🛍️
+びん | مرطبان، زجاجة | jar, bottle | その びん-は はちみつ-です-か。 | هل في ذاك المرطبان عسل؟ | Is that a jar of honey? | 🍯
+キロ | كيلو | kilo | みかん-は なん キロ-です-か。 | كم كيلو اليوسفي؟ | How many kilos of mandarins is it? | ⚖️
+はんぶん | نصف | half | チーズ-を はんぶん ください。 | نصف قطعة الجبن من فضلك. | Half of the cheese, please. | 🌗
+ぜんぶ | الكل، كله | all, everything | ぜんぶ-で いくら-です-か。 | كم المجموع؟ | How much is it all together? | 🧮
+* すみません、 みかん-を {いちキロ} ください。 | عفوًا، كيلو يوسفي من فضلك. | Excuse me, a kilo of mandarins, please.
+* はい、 {ぜんぶ}-で せんにひゃくえん-です。 | نعم، المجموع ألف ومئتا ين. | Yes, that's one thousand two hundred yen in all.
+* この おおきい {ふくろ}-を ひとつ ください。 | كيس كبير واحد من هذا من فضلك. | One of these big bags, please.
+* {しんせん}-な さかな-は あります-か。 | هل عندكم سمك طازج؟ | Do you have fresh fish?
+* いちば-の {やさい}-は とても やすい-です。 | خضار السوق رخيصة جدًا. | Vegetables at the market are very cheap.
+* {たまご}-は いくつ いります-か。 | كم بيضة تحتاج؟ | How many eggs do you need?
+
+@lesson S2 | カタカナ：ガ・パ・ファ・ッ | الكاتاكانا: ガ و パ و ファ و ッ | Katakana: ガ, パ, ファ and ッ
+intro | آخر خطوة في الكتابة: العلامات والحروف الصغيرة في الكاتاكانا، ثم نكتب أسماءنا والبلاد. | The last step in the script: marks and small letters in katakana. Then we write our names and countries.
+sum | صرنا نقرأ كل الهيراغانا والكاتاكانا. من الوحدة القادمة نبدأ بالكانجي، ومعه لفظه دائمًا. | We can read all hiragana and katakana. From the next unit we meet kanji, always with their reading.
+# ガ・ザ・ダ・バ・パ | النقطتان والدائرة | Two dots and the circle
+rule | العلامات نفسها كما في الهيراغانا: カ ← ガ، و ハ ← バ، و ハ ← パ. | The same marks as in hiragana: カ → ガ, ハ → バ, ハ → パ.
+rule | ヂ و ヅ نادرتان جدًا؛ نكتب ジ و ズ: チーズ. | ヂ and ヅ are very rare; we write ジ and ズ: チーズ.
+= ガ ギ グ ゲ ゴ | が ぎ ぐ げ ご | が ぎ ぐ げ ご
+= ザ ジ ズ ゼ ゾ | ざ じ ず ぜ ぞ | ざ じ ず ぜ ぞ
+= ダ ヂ ヅ デ ド | だ ぢ づ で ど | だ ぢ づ で ど
+= バ ビ ブ ベ ボ | ば び ぶ べ ぼ | ば び ぶ べ ぼ
+= パ ピ プ ペ ポ | ぱ ぴ ぷ ぺ ぽ | ぱ ぴ ぷ ぺ ぽ
+- バス | حافلة (basu) | bus (basu)
+- ピザ | بيتزا (piza) | pizza (piza)
+- ゲーム | لعبة إلكترونية (gēmu) | video game (gēmu)
+> おとうと-は まいにち ゲーム-を します。 | أخي الأصغر يلعب ألعابًا إلكترونية كل يوم. | My younger brother plays video games every day.
+> わたし-は ドア-の まえ-で バス-を まちます。 | أنتظر الحافلة أمام الباب. | I wait for the bus in front of the door.
+? ___ザ 🍕 | ピ / ビ / ヒ | البيتزا: ピザ، بدائرة. | Pizza: ピザ, with a circle.
+? ___ス 🚌 | バ / ハ / パ | الحافلة: バス، بخطّين. | Bus: バス, with two strokes.
+? ___ーム 🎮 | ゲ / ケ / グ | اللعبة: ゲーム. | Game: ゲーム.
+? ラ___オ 📻 | ジ / シ / ズ | الراديو: ラジオ. | Radio: ラジオ.
+? ___ア 🚪 | ド / ト / デ | الباب: ドア. | Door: ドア.
+? ___ン 🍞 | パ / バ / ハ | الخبز: パン، بدائرة. | Bread: パン, with a circle.
+# シャツ・カップ・パーティー | الحروف الصغيرة | The small letters
+rule | حرف ッ الصغير مثل الشدّة: カップ = kappu. | Small ッ doubles the next consonant: カップ = kappu.
+rule | الحركات الصغيرة تعطي أصواتًا أجنبية: ファ = fa، ティ = ti، シェ = she. | Small vowels make foreign sounds: ファ = fa, ティ = ti, シェ = she.
+= シャ シュ ショ | しゃ しゅ しょ، ومثلها チャ و ジャ | しゃ しゅ しょ, and so チャ, ジャ
+= ファ フィ フェ フォ | fa fi fe fo | fa fi fe fo
+= ティ ディ | ti di كما في tea و party | ti as in “party”, di as in “disc”
+= ウィ シェ チェ | wi she che | wi, she as in “shell”, che as in “check”
+- シャツ | قميص (shatsu) | shirt (shatsu)
+- カップ | فنجان، كوب (kappu) | cup (kappu)
+- パーティー | حفلة (pātī) | party (pātī)
+- チェック | فحص، تدقيق (chekku) | check (chekku)
+> すみません、 この あおい シャツ-は いくら-です-か。 | عفوًا، بكم هذا القميص الأزرق؟ | Excuse me, how much is this blue shirt?
+> どようび-に ともだち-と パーティー-を します。 | نقيم حفلة مع الأصدقاء يوم السبت. | On Saturday we're having a party with friends.
+? シ___ツ 👕 | ャ / ヤ / ュ | القميص: シャツ، بحرف ャ صغير. | Shirt: シャツ, with a small ャ.
+? カ___プ ☕ | ッ / ツ / ャ | الفنجان: カップ، بحرف ッ صغير. | Cup: カップ, with a small ッ.
+? カ___ェ 🪑 | フ / ウ / チ | المقهى: カフェ. | Café: カフェ.
+? パー___ー 🎉 | ティ / テイ / チョ | الحفلة: パーティー، بحرف ィ صغير. | Party: パーティー, with a small ィ.
+? ジ___ース 🧃 | ュ / ユ / ョ | العصير: ジュース، بحرف ュ صغير. | Juice: ジュース, with a small ュ.
+? チ___コレート 🍫 | ョ / ヨ / ュ | الشوكولاتة: チョコレート. | Chocolate: チョコレート.
+# わたし-の なまえ-を かきます | أكتب اسمي | Writing my name
+rule | نكتب الاسم كما نسمعه: محمد = ムハンマド، فاطمة = ファーティマ. | Write your name as it sounds: Muhammad = ムハンマド, Fatima = ファーティマ.
+rule | لا يوجد ع ولا ح ولا خ: نستعمل ハ للحاء والخاء، والعين تختفي: علي = アリー. | Japanese has no Arabic ʿayn, ḥ or kh: ḥ and kh become h, ʿayn disappears: Ali = アリー.
+rule | بين الاسم واسم العائلة نضع نقطة: リナ・ハダド. | Between first name and family name goes a dot: リナ・ハダド.
+- ムハンマド | محمد (muhanmado) | Muhammad (muhanmado)
+- ファーティマ | فاطمة (fātima) | Fatima (fātima)
+- パレスチナ | فلسطين (paresuchina) | Palestine (paresuchina)
+- サウジアラビア | السعودية (saujiarabia) | Saudi Arabia (saujiarabia)
+- イタリア | إيطاليا (itaria) | Italy (itaria)
+- カナダ | كندا (kanada) | Canada (kanada)
+> ここ-に カタカナ-で なまえ-を かきます。 | أكتب الاسم هنا بالكاتاكانا. | I write my name here in katakana.
+> ファーティマさん-は サウジアラビア-から きました。 | فاطمة من السعودية. | Fatima is from Saudi Arabia.
+? ピザ-は ___-の りょうり-です。 | イタリア / カナダ / エジプト | البيتزا من إيطاليا: イタリア. | Pizza comes from Italy: イタリア.
+? カイロ-は ___-の まち-です。 | エジプト / イタリア / ヨルダン | القاهرة في مصر: エジプト. | Cairo is in Egypt: エジプト.
+? ムハン___ドさん-は エンジニア-です。 | マ / ア / ム | محمد: ムハンマド. | Muhammad: ムハンマド.
+? ___ーティマさん-は がくせい-です。 | ファ / フ / ハ | فاطمة: ファーティマ، بحرف ァ صغير. | Fatima: ファーティマ, with a small ァ.
+? わたし-の なまえ-は オマル___ハダド-です。 | ・ / ー / ッ | بين الاسم واسم العائلة نقطة: ・. | A dot between first name and family name: ・.
+? がいこくじん-の なまえ-は ___-で かきます。 | カタカナ / ひらがな / かんじ | أسماء الأجانب بالكاتاكانا. | Foreigners' names are written in katakana.
+
+@lesson G1 | いくら-です-か | بكم هذا؟ | How much is it?
+intro | الأعداد الكبيرة إلى عشرة آلاف، والسؤال عن السعر، والسؤال عمّا يوجد في المحل. | Big numbers up to ten thousand, asking the price, and asking what a shop has.
+sum | これは いくらですか。 – さんびゃくえんです。 والسؤال عن الموجود: たまごは ありますか。 | これは いくらですか。 – さんびゃくえんです。 And: たまごは ありますか。
+# ひゃく・せん・いちまん | مئة، ألف، عشرة آلاف | 100, 1,000, 10,000
+rule | ひゃく 100، せん 1000، いちまん 10000. نركّب: にひゃく 200، ごせん 5000. | ひゃく 100, せん 1,000, いちまん 10,000. We build: にひゃく 200, ごせん 5,000.
+rule | مئات يتغيّر لفظها: さんびゃく 300، ろっぴゃく 600، はっぴゃく 800. | Hundreds that change: さんびゃく 300, ろっぴゃく 600, はっぴゃく 800.
+rule | وآلاف يتغيّر لفظها: さんぜん 3000، はっせん 8000. | Thousands that change: さんぜん 3,000, はっせん 8,000.
+- さんびゃくえん | ثلاثمئة ين | three hundred yen
+- ろっぴゃくえん | ستمئة ين | six hundred yen
+- せんごひゃくえん | ألف وخمسمئة ين | one thousand five hundred yen
+- さんぜんえん | ثلاثة آلاف ين | three thousand yen
+- いちまんえん | عشرة آلاف ين | ten thousand yen
+> この あかい かばん-は さんぜんえん-です。 | هذه الحقيبة الحمراء بثلاثة آلاف ين. | This red bag is three thousand yen.
+> あの とけい-は いちまん ごせんえん-です。 | تلك الساعة بخمسة عشر ألف ين. | That watch is fifteen thousand yen.
+? ごひゃくえん-と ごひゃくえん-で ___-です。 | せんえん / いちまんえん / ひゃくえん | خمسمئة وخمسمئة = ألف. | Five hundred and five hundred make a thousand.
+? ひゃく、 にひゃく、 ___、 よんひゃく。 | さんびゃく / さんひゃく / さんぜん | ثلاثمئة لفظها خاص: さんびゃく. | 300 has a special form: さんびゃく.
+? せん、 にせん、 ___、 よんせん。 | さんぜん / さんせん / さんびゃく | ثلاثة آلاف لفظها خاص: さんぜん. | 3,000 has a special form: さんぜん.
+? ごひゃく、 ___、 ななひゃく。 | ろっぴゃく / ろくひゃく / ろくせん | ستمئة لفظها خاص: ろっぴゃく. | 600 has a special form: ろっぴゃく.
+? はっせん、 きゅうせん、 ___。 | いちまん / じゅっせん / じゅうひゃく | عشرة آلاف كلمة خاصة: いちまん. | 10,000 has its own word: いちまん.
+? みず-は ひとつ ひゃくえん-です。 みっつ-で ___-です。 | さんびゃくえん / さんぜんえん / ひゃくさんえん | ثلاث مرات مئة: さんびゃくえん. | Three times a hundred: さんびゃくえん.
+# これ-は いくら-です-か | بكم هذا؟ | How much is this?
+rule | نسأل عن السعر: いくらですか。 ونجيب بالعدد ثم えん. | We ask the price with いくらですか。 and answer with a number + えん.
+rule | انتبه: いくら للسعر، いくつ لعدد الأشياء. | Careful: いくら is for a price, いくつ for how many things.
+rule | للمجموع: ぜんぶで いくらですか。 | For the total: ぜんぶで いくらですか。
+- いくら-です-か。 | بكم؟ | How much is it?
+- ひとつ ひゃくえん-です。 | الواحدة بمئة ين. | They are a hundred yen each.
+- ぜんぶ-で せんえん-です。 | المجموع ألف ين. | That's a thousand yen in all.
+- ちょっと たかい-です-ね。 | غالٍ قليلًا. | It's a bit expensive.
+- やすい-です-ね。 | رخيص فعلًا! | That's cheap!
+> すみません、 この しろい コート-は いくら-です-か。 | عفوًا، بكم هذا المعطف الأبيض؟ | Excuse me, how much is this white coat?
+> りんご-と バナナ-は ぜんぶ-で ろっぴゃくえん-です。 | التفاح والموز مجموعهما ستمئة ين. | The apples and bananas are six hundred yen in all.
+? – この ほん-は ___-です-か。 – せんえん-です。 | いくら / いくつ / いつ | الجواب سعر، فالسؤال いくら. | The answer is a price, so we ask いくら.
+? – トマト-は ___ いります-か。 – みっつ おねがいします。 | いくつ / いくら / だれ | الجواب عدد أشياء، فالسؤال いくつ. | The answer is a number of things, so we ask いくつ.
+? りんご-は ひとつ ひゃく___-です。 | えん / さい / じ | السعر بـ えん. | Prices take えん.
+? りんご-は ひゃくえん-です。 パン-は にひゃくえん-です。 ___ さんびゃくえん-です。 | ぜんぶ-で / ひとつ / いくら | المجموع: ぜんぶで. | The total: ぜんぶで.
+? この とけい-は いちまんえん-です。 あの とけい-は せんえん-です。 あの とけい-は ___-です。 | やすい / たかい / いくら | ألف ين فقط: やすい. | Only a thousand yen: やすい.
+? はっぴゃくえん-です。 せんえん-を はらいます。 おつり-は ___-です。 | にひゃくえん / はっぴゃくえん / せんえん | ألف ناقص ثمانمئة = مئتان. | 1,000 minus 800 is 200.
+# たまご-は あります-か | هل عندكم بيض؟ | Do you have eggs?
+rule | نسأل هل يوجد الشيء في المحل: たまごは ありますか。 | To ask whether a shop has something: たまごは ありますか。
+rule | الجواب: はい، あります。 أو すみません، ありません。 | The answer: はい、 あります。 or すみません、 ありません。
+rule | للاختيار: この シャツ (مع اسم)، これ (وحدها). もう すこし やすい かばん = حقيبة أرخص قليلًا. | To choose: この シャツ with a noun, これ alone. もう すこし やすい かばん = a slightly cheaper bag.
+- はい、 あります。 | نعم، يوجد. | Yes, we do.
+- すみません、 ありません。 | عفوًا، لا يوجد. | Sorry, we don't.
+- ほか-の いろ-は あります-か。 | هل يوجد لون آخر؟ | Do you have another colour?
+- もう すこし おおきい-の | واحد أكبر قليلًا | a slightly bigger one
+= 〜-は あります-か | للأشياء، لا للناس | for things, not for people
+> すみません、 あたらしい カレンダー-は あります-か。 | عفوًا، هل عندكم تقويم جديد؟ | Excuse me, do you have a new calendar?
+> もう すこし やすい とけい-は あります-か。 | هل عندكم ساعة أرخص قليلًا؟ | Do you have a slightly cheaper watch?
+? – オリーブ-は ___-か。 – はい、 こちら-です。 | あります / いくら / ください | نسأل هل يوجد: ありますか. | We ask whether they have it: ありますか.
+? – パン-は あります-か。 – すみません、 きょう-は ___。 | ありません / あります / いくら-です-か | الموظف يعتذر: ありません. | The assistant apologises: ありません.
+? ___ シャツ-は いくら-です-か。 | この / これ / ここ | قبل الاسم: この. | Before a noun: この.
+? ___-は いくら-です-か。 | これ / この / あの | وحدها بلا اسم: これ. | Alone, with no noun: これ.
+? あかい かさ-___ あります-か。 | は / を / で | نسأل عن وجود الشيء بـ は: かさは. | We ask whether there is one with は: かさは.
+? すこし たかい-です。 もう すこし ___ かさ-は あります-か。 | やすい / たかい / いくら | السعر عالٍ، فنريد أرخص: やすい. | It's too dear, so we want a cheaper one: やすい.
+
+@lesson R1 | よみもの：いちば-で | نص للقراءة: في السوق | Reading: At the market
+intro | سارة في سوق صغير في اليابان صباح يوم السبت. ماذا تشتري، وكم تدفع؟ | Sara is at a small market in Japan on Saturday morning. What does she buy and how much does she pay?
+sum | فهمنا الحوار في السوق، وصرنا نقترح ونوافق: みかんは どうですか。 いいですね。 | We understood the market dialogue and can suggest and agree: みかんは どうですか。 いいですね。
+# サラさん-の かいもの | سارة تتسوّق | Sara goes shopping
+rule | اقرأ الأسعار بصوت عالٍ، واحسب المجموع مع سارة. | Read the prices aloud and add them up with Sara.
+- しんせん | طازج | fresh
+- じゃあ | حسنًا، إذن | well then
+- みせ-の ひと | البائع | the person in the shop
+- 〜-は どう-です-か。 | ما رأيك بـ…؟ | How about …?
+> みせ-の ひと：「きょう-の トマト-は しんせん-です-よ。」 | البائع: طماطم اليوم طازجة! | Seller: Today's tomatoes are fresh!
+> サラ：「いくら-です-か。」 | سارة: بكم؟ | Sara: How much are they?
+> みせ-の ひと：「ひとつ ひゃくえん、 むっつ-で ごひゃくえん-です。」 | البائع: الواحدة بمئة ين، والست بخمسمئة. | Seller: A hundred yen each, six for five hundred.
+> サラ：「じゃあ、 むっつ ください。 オリーブ-は あります-か。」 | سارة: إذن ست حبات من فضلك. هل عندك زيتون؟ | Sara: Six, then, please. Do you have olives?
+> みせ-の ひと：「すみません、 ありません。 みかん-は どう-です-か。」 | البائع: عفوًا، لا يوجد. ما رأيك باليوسفي؟ | Seller: Sorry, no. How about mandarins?
+> サラ：「いい-です-ね。 みかん-を いちキロ おねがいします。」 | سارة: فكرة جيدة. كيلو يوسفي من فضلك. | Sara: Good idea. A kilo of mandarins, please.
+> みせ-の ひと：「みかん-は さんびゃくえん、 ぜんぶ-で はっぴゃくえん-です。」 | البائع: اليوسفي بثلاثمئة، والمجموع ثمانمئة ين. | Seller: The mandarins are 300, so 800 yen in all.
+> サラ：「はい、 せんえん-です。 ふくろ-は いりません。」 | سارة: تفضّل ألف ين. لا أحتاج إلى كيس. | Sara: Here's a thousand yen. I don't need a bag.
+? トマト-は むっつ-で ___-です。 | ごひゃくえん / ろっぴゃくえん / ひゃくえん | الست حبات بخمسمئة ين. | Six cost five hundred yen.
+? この みせ-に ___-は ありません。 | オリーブ / みかん / トマト | لا يوجد زيتون. | There are no olives.
+? サラさん-は みかん-を ___ かいます。 | いちキロ / むっつ / はんぶん | تشتري كيلو. | She buys a kilo.
+? みかん-は ___-です。 | さんびゃくえん / ごひゃくえん / せんえん | اليوسفي بثلاثمئة ين. | The mandarins cost three hundred yen.
+? サラさん-の おつり-は ___-です。 | にひゃくえん / さんびゃくえん / はっぴゃくえん | ألف ناقص ثمانمئة = مئتان. | 1,000 minus 800 is 200.
+? サラさん-は ___-は いりません。 | ふくろ / トマト / みかん | لا تحتاج إلى كيس. | She doesn't need a bag.
+# みかん-は どう-です-か | ما رأيك باليوسفي؟ | How about mandarins?
+rule | نقترح شيئًا: みかんは どうですか。 ونوافق: いいですね。 | To suggest something: みかんは どうですか。 To agree: いいですね。
+rule | السعر لمجموعة نقوله بـ で: むっつで ごひゃくえんです。 | The price of a whole set takes で: むっつで ごひゃくえんです。
+rule | よ في آخر الجملة تلفت نظر السامع إلى معلومة جديدة: しんせんですよ。 | よ at the end points out something new to the listener: しんせんですよ。
+- しんせん-な さかな | سمك طازج | fresh fish
+- みっつ-で にひゃくえん-です。 | الثلاثة بمئتي ين. | They're three for two hundred yen.
+- いい-です-ね。 | فكرة جيدة. | Good idea.
+- また きます。 | سآتي مرة أخرى. | I'll come again.
+> この みせ-の さかな-は いつも しんせん-です-よ。 | سمك هذا المحل طازج دائمًا. | The fish in this shop is always fresh.
+> じゃがいも-は いちキロ-で よんひゃくえん-です。 | كيلو البطاطا بأربعمئة ين. | Potatoes are four hundred yen a kilo.
+? – みかん-は ___-です-か。 – いい-です-ね。 いちキロ ください。 | どう / どこ / だれ | نقترح بـ どうですか. | We suggest with どうですか.
+? ひとつ ひゃくえん-です。 みっつ-___ にひゃくごじゅうえん-です。 | で / を / と | سعر المجموعة: で. | The price of the set: で.
+? しんせん-___ やさい-を かいます。 | な / い / を | しんせん تحتاج な قبل الاسم. | しんせん needs な before a noun.
+? – バナナ-は どう-です-か。 – ___、 いりません。 | けっこう-です / いただきます / おねがいします | رفض مهذّب: けっこうです. | A polite no: けっこうです.
+? この みせ-は やすい-です。 やさい-も しんせん-です。 あした-も ___。 | きます / いりません / ありません | المحل جيد، إذن: また きます. | It's a good shop, so we'll come again: きます.
+? – みかん-は なん___ いります-か。 – にキロ おねがいします。 | キロ / えん / じ | الجواب بالكيلو: なんキロ. | The answer is in kilos: なんキロ.
+
+@lesson Q1 | まとめ 8か | مراجعة الوحدة 8 | Review: unit 8
+intro | مراجعة الأسعار والتسوّق، والأعداد إلى عشرة آلاف، وكل الكاتاكانا. | Review of prices and shopping, numbers up to ten thousand, and all the katakana.
+sum | راجعنا الوحدة 8. التالي: البيت وغرفه، و あります و います، وأول حروف الكانجي. | Unit 8 reviewed. Next: the house and its rooms, あります and います, and our first kanji.
+words
+# これ-は いくら-です-か | نشتري ونحسب | Buying and counting
+rule | السعر: いくらですか。 العدد: いくつですか。 هل يوجد؟ ありますか。 | Price: いくらですか。 Number of things: いくつですか。 Do you have it? ありますか。
+rule | أعداد خاصة: さんびゃく، ろっぴゃく، はっぴゃく، さんぜん، はっせん. | Special numbers: さんびゃく, ろっぴゃく, はっぴゃく, さんぜん, はっせん.
+- ぜんぶ-で いくら-です-か。 | كم المجموع؟ | How much is it in all?
+- カード-で おねがいします。 | بالبطاقة من فضلك. | By card, please.
+- これ-を みせて ください。 | أرني هذا من فضلك. | Please show me this.
+- ちょっと たかい-です-ね。 | غالٍ قليلًا. | It's a bit expensive.
+> すみません、 この ちいさい かばん-は いくら-です-か。 | عفوًا، بكم هذه الحقيبة الصغيرة؟ | Excuse me, how much is this small bag?
+> わたし-は どようび-に いちば-で やさい-を かいます。 | أشتري الخضار من السوق يوم السبت. | On Saturday I buy vegetables at the market.
+? – この ペン-は ___-です-か。 – にひゃくえん-です。 | いくら / いくつ / なんじ | الجواب سعر: いくら. | The answer is a price: いくら.
+? – チーズ-は ___-か。 – はい、 あちら-です。 | あります / いくら / みせて | نسأل هل يوجد: ありますか. | We ask whether they have it: ありますか.
+? カード-___ はらいます。 | で / を / が | طريقة الدفع: で. | The way of paying: で.
+? ななひゃく、 ___、 きゅうひゃく。 | はっぴゃく / はちひゃく / はっせん | ثمانمئة لفظها خاص: はっぴゃく. | 800 has a special form: はっぴゃく.
+? この くつ-は いちまんえん-です。 ちょっと ___-です-ね。 やすい くつ-は あります-か。 | たかい / やすい / しんせん | نريد أرخص، لأن السعر عالٍ: たかい. | We want cheaper ones, because these are dear: たかい.
+? ふくろ-は ___。 かばん-が あります。 | いりません / いります / いくら-です-か | عندنا حقيبة، فلا نحتاج كيسًا. | We have a bag, so we don't need another.
+? カ___プ ☕ | ッ / ツ / ョ | الفنجان: カップ. | Cup: カップ.
+? ___ス 🚌 | バ / パ / ビ | الحافلة: バス. | Bus: バス.

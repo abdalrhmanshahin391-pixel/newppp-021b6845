@@ -1,0 +1,217 @@
+@unit 69 | العلم والشك | Science and doubt
+
+@words W1 | المنهج والدليل | Method and evidence
+因果関係[いんがかんけい] | علاقة السبب بالنتيجة | causal relationship | 二[ふた]つ-の 出来事[できごと]-に 因果関係[いんがかんけい]-は ない。 | لا توجد بين الحدثين علاقة سبب ونتيجة. | There is no causal link between the two events. | 🔗
+相関[そうかん] | ترابط، ارتباط إحصائي | correlation | 睡眠[すいみん] 時間[じかん]-と 成績[せいせき]-の 間[あいだ]-に 相関[そうかん]-が 見[み]られた。 | ظهر ترابط بين ساعات النوم والعلامات. | A correlation was seen between hours of sleep and grades. | 📈
+再現[さいげん]する | يعيد إنتاج النتيجة نفسها | to reproduce | 別[べつ]-の 研究所[けんきゅうじょ]-で 実験[じっけん]-を 再現[さいげん]する こと-に なった。 | تقرّر إعادة التجربة في مختبر آخر. | It was decided to reproduce the experiment at another laboratory. | 🧪
+標本[ひょうほん] | عيّنة | sample, specimen | 標本[ひょうほん]-が 少[すく]ない-と、 結論[けつろん]-は 出[だ]せない。 | لا يمكن الخروج بنتيجة إذا كانت العينة صغيرة. | With so small a sample no conclusion can be drawn. | 🦋
+統計[とうけい] | إحصاء | statistics | 統計[とうけい]-は 使[つか]い方[かた]-で 印象[いんしょう]-が 変[か]わる。 | يتغير الانطباع عن الإحصاءات بحسب طريقة استعمالها. | Statistics give a different impression depending on how they're used. | 📊
+査読[さどく] | مراجعة علمية من مختصين | peer review | この 論文[ろんぶん]-は 査読[さどく]-で 二度[にど] 直[なお]された。 | عُدّل هذا البحث مرتين بعد مراجعة المختصين. | This paper was revised twice in peer review. | 🔎
+反証[はんしょう] | دليل ينقض الرأي | counter-evidence | たった 一[ひと]つ-の 反証[はんしょう]-が 理論[りろん]-を 変[か]える こと-も ある。 | دليل مضاد واحد قد يغيّر نظرية كاملة. | A single piece of counter-evidence can change a theory. | ↩️
+実証[じっしょう]する | يُثبت بالتجربة | to demonstrate, to prove by experiment | 薬[くすり]-の 効果[こうか]-を 実証[じっしょう]する 研究[けんきゅう]-が 続[つづ]いている。 | تستمر الأبحاث التي تُثبت أثر الدواء بالتجربة. | Research to demonstrate the drug's effect is continuing. | 💊
+前提[ぜんてい] | افتراض مسبق، مقدّمة | premise, assumption | その 計算[けいさん]-は 前提[ぜんてい]-が 間違[まちが]っている。 | الافتراض الذي بُني عليه ذلك الحساب خاطئ. | The premise of that calculation is wrong. | 🧱
+精度[せいど] | دقّة | precision, accuracy | 新[あたら]しい カメラ-で 観察[かんさつ]-の 精度[せいど]-が 上[あ]がった。 | زادت الكاميرا الجديدة دقة الملاحظة. | The new camera improved the precision of the observations. | 🎯
+推論[すいろん] | استنتاج منطقي | inference, reasoning | 彼女[かのじょ]-の 推論[すいろん]-に-は 無理[むり]-が ない。 | لا تكلّف في استنتاجها. | There is nothing forced in her reasoning. | 🧩
+測定[そくてい]する | يقيس | to measure | 毎朝[まいあさ] 同[おな]じ 時刻[じこく]-に 気温[きおん]-を 測定[そくてい]する。 | نقيس الحرارة كل صباح في الوقت نفسه. | We measure the temperature at the same time every morning. | 🌡️
+* {相関[そうかん]}-が ある から-と いって、 原因[げんいん]-とは 限[かぎ]らない。 | وجود ترابط لا يعني بالضرورة أنه السبب. | Just because there is a correlation, it isn't necessarily the cause.
+* 同[おな]じ 条件[じょうけん]-でも 結果[けっか]-は {再現[さいげん]されなかった}。 | لم تتكرر النتيجة حتى في الظروف نفسها. | Even under the same conditions the result was not reproduced.
+* {前提[ぜんてい]}-を 疑[うたが]う こと-から 新[あたら]しい 発見[はっけん]-が 生[う]まれる。 | من الشك في المسلّمات يولد الاكتشاف الجديد. | New discoveries come from doubting one's premises.
+* 雪[ゆき]-の 深[ふか]さ-を 十[じゅっ]か所[しょ]-で {測定[そくてい]した}。 | قسنا عمق الثلج في عشرة مواضع. | We measured the depth of the snow in ten places.
+* {統計[とうけい]}-に よる-と、 この 町[まち]-の 人口[じんこう]-は 増[ふ]えている。 | بحسب الإحصاءات يزداد عدد سكان هذه المدينة. | According to the statistics, this town's population is growing.
+* 雑誌[ざっし]-に 載[の]る 前[まえ]-に、 論文[ろんぶん]-は {査読[さどく]}-を 受[う]ける。 | قبل أن يُنشر البحث في المجلة يراجعه مختصون. | Before a paper appears in the journal it goes through peer review.
+
+@lesson S1 | 確[たし]かさ-の 度合[どあ]い | درجات اليقين | Degrees of certainty
+intro | العالِم لا يقول «أنا متأكد» بسهولة. بين «لا شك» و«ربما» درجات كثيرة، ولكل درجة عبارتها. | A scientist doesn't say “I'm sure” lightly. Between “no doubt” and “perhaps” there are many steps, and each has its phrase.
+sum | صرنا نرتّب اليقين: 間違いなく، ثم 〜可能性が高い، ثم 〜とも考えられる. ونختم بـ 現時点では断定できない。 | We can grade certainty: 間違いなく, then 〜可能性が高い, then 〜とも考えられる. And we close with 現時点では断定できない。
+# 確[たし]かさ-の ものさし | مقياس اليقين | A scale of certainty
+rule | من الأقوى إلى الأضعف: 間違いなく، ثم 〜可能性が高い، ثم 〜可能性もある. | From strong to weak: 間違いなく, then 〜可能性が高い, then 〜可能性もある.
+rule | لاحتمال سيئ فقط: 〜恐れがある: 大雨の恐れがある. | For an unwelcome possibility only: 〜恐れがある: 大雨の恐れがある.
+rule | ما زال قابلًا للنقاش = 〜余地がある: 議論の余地がある. | There is still room for = 〜余地がある: 議論の余地がある.
+- 間違[まちが]いなく | بلا شك | without doubt
+- 〜 可能性[かのうせい]-が 高[たか]い | من المرجّح جدًا أن… | it is very likely that…
+- 〜 恐[おそ]れ-が ある | يُخشى أن… | there is a risk that…
+- 議論[ぎろん]-の 余地[よち]-が ある | الأمر قابل للنقاش | it is open to debate
+- 疑[うたが]う 余地[よち]-が ない | لا مجال للشك | there is no room for doubt
+> 夜[よる]-まで-に 雪[ゆき]-に なる 可能性[かのうせい]-が 高[たか]い。 | من المرجّح جدًا أن يتساقط الثلج قبل الليل. | It is very likely to turn to snow by tonight.
+> この 結果[けっか]-の 読[よ]み方[かた]-に-は、 まだ 議論[ぎろん]-の 余地[よち]-が ある。 | ما زالت قراءة هذه النتيجة قابلة للنقاش. | How to read this result is still open to debate.
+? 大雨[おおあめ]-で 川[かわ]-の 水[みず]-が あふれる ___-が ある。 | 恐[おそ]れ / 見事[みごと] / 望[のぞ]み | احتمال سيئ: 恐れがある. | An unwelcome possibility: 恐れがある.
+? 三[みっ]つ-の 研究所[けんきゅうじょ]-で 同[おな]じ 結果[けっか]-が 出[で]た。 効果[こうか]-は 疑[うたが]う 余地[よち]-が ___。 | ない / ある / 高[たか]い | النتيجة تكررت: لا مجال للشك. | The result was repeated: no room for doubt.
+? 資料[しりょう]-が 足[た]りない-ので、 別[べつ]-の 見方[みかた]-を する ___-は ある。 | 余地[よち] / 土地[とち] / 産地[さんち] | مجال لرأي آخر: 余地. | Room for another view: 余地.
+? 彼女[かのじょ]-は 百回[ひゃっかい]-の うち 九十回[きゅうじゅっかい] 成功[せいこう]した。 次[つぎ]-も 成功[せいこう]する 可能性[かのうせい]-が ___。 | 高[たか]い / 低[ひく]い / ない | نجحت تسعين مرة من مئة: الاحتمال كبير. | Ninety successes in a hundred: very likely.
+? 指紋[しもん]-が 一致[いっち]した。 触[さわ]った-の-は ___ 彼[かれ]-だ。 | 間違[まちが]いなく / もしかすると / 必[かなら]ずしも | البصمة تطابقت: بلا شك. | The fingerprints match: without doubt.
+? 「〜恐[おそ]れ-が ある」-が 合[あ]わない-の-は 「___」-だ。 | 賞[しょう]-を もらう / 事故[じこ]-が 起[お]きる / 病気[びょうき]-が 広[ひろ]がる | لا نقولها لأمر سارّ. | It isn't said of something welcome.
+# 慎重[しんちょう]-に まとめる | نختم بحذر | Concluding with care
+rule | في الوقت الحالي = 現時点では: تترك الباب لنتائج جديدة. | At this point = 現時点では: it leaves the door open to new results.
+rule | لا يمكن الجزم = 断定できない. يشير إلى = 示唆する. | One can't be categorical = 断定できない. To suggest, to point to = 示唆する.
+rule | 〜と考えられる أهدأ من 〜だ: الباحث يقدّم رأيًا لا حقيقة. | 〜と考えられる is calmer than 〜だ: the researcher offers a view, not a fact.
+- 現時点[げんじてん]-で-は | في الوقت الحالي | at this point
+- 断定[だんてい] できない | لا يمكن الجزم | one can't say for certain
+- 〜-を 示唆[しさ]する | يشير إلى، يوحي بـ | to suggest
+- さらなる 調査[ちょうさ] | مزيد من البحث | further investigation
+- 〜-と 考[かんが]えられる | يُرجَّح أن… | it is thought that…
+> 現時点[げんじてん]-で-は 原因[げんいん]-を 断定[だんてい] できない。 | لا يمكن الجزم بالسبب في الوقت الحالي. | At this point the cause can't be stated for certain.
+> この 数字[すうじ]-は 生活[せいかつ] 習慣[しゅうかん]-の 影響[えいきょう]-を 示唆[しさ]している。 | تشير هذه الأرقام إلى أثر عادات الحياة. | These figures suggest the influence of lifestyle.
+? 調査[ちょうさ]-は 続[つづ]いている。 ___-で-は、 はっきりした こと-は 言[い]えない。 | 現時点[げんじてん] / 出発点[しゅっぱつてん] / 共通点[きょうつうてん] | في الوقت الحالي: 現時点では. | At this point: 現時点では.
+? 証拠[しょうこ]-が 一[ひと]つ-だけ-で-は、 彼[かれ]-が 犯人[はんにん]-だ-と ___ できない。 | 断定[だんてい] / 安定[あんてい] / 予定[よてい] | الجزم = 断定. | To state for certain = 断定.
+? 結果[けっか]-は、 薬[くすり]-に 効果[こうか]-が ある こと-を ___。 | 示唆[しさ]している / 検討[けんとう]している / 相談[そうだん]している | النتيجة تشير إلى أمر: 示唆する. | A result points to something: 示唆する.
+? 標本[ひょうほん]-が 少[すく]ない-ので、 ___ 調査[ちょうさ]-が 必要[ひつよう]-だ。 | さらなる / わずかなる / いかなる | مزيد من البحث: さらなる調査. | Further research: さらなる調査.
+? 気温[きおん]-の 変化[へんか]-が 原因[げんいん]-だ-と ___。 | 考[かんが]えられる / 考[かんが]えさせる / 考[かんが]えたがる | عرض الرأي بهدوء: と考えられる. | A view put calmly: と考えられる.
+? 一番[いちばん] 慎重[しんちょう]-な 言[い]い方[かた]-は 「___」-だ。 | 影響[えいきょう]-が ある 可能性[かのうせい]-が ある / 影響[えいきょう]-が ある / 影響[えいきょう]-が ある-に 決[き]まっている | 可能性がある أضعف من الجزم. | 可能性がある is weaker than a flat statement.
+
+@words W2 | الخطأ وعدم اليقين | Error and uncertainty
+誤差[ごさ] | هامش الخطأ، فرق في القياس | margin of error | この 時計[とけい]-の 誤差[ごさ]-は 年[ねん]-に 一秒[いちびょう]-だ。 | هامش خطأ هذه الساعة ثانية في السنة. | This clock's error is one second a year. | ⏱️
+錯覚[さっかく] | خداع حسّي، وهم | illusion | 同[おな]じ 長[なが]さ-の 線[せん]-が、 錯覚[さっかく]-で 違[ちが]って 見[み]える。 | يبدو خطّان متساويان مختلفين بسبب خداع البصر. | Through an illusion, lines of the same length look different. | 👁️
+思[おも]い込[こ]み | قناعة خاطئة بلا دليل | mistaken belief, preconception | 「数学[すうがく]-は 苦手[にがて]」-と いう-の-は 思[おも]い込[こ]み-だった。 | قولي «أنا ضعيف في الرياضيات» كان وهمًا أقنعت به نفسي. | “I'm bad at maths” was just something I'd convinced myself of. | 🧱
+先入観[せんにゅうかん] | حكم مسبق | preconceived idea | 先入観[せんにゅうかん]-を 捨[す]てて データ-を 見[み]よう。 | لننظر إلى البيانات من غير أحكام مسبقة. | Let us drop our preconceptions and look at the data. | 🕶️
+不確[ふたし]か | غير مؤكد | uncertain | 不確[ふたし]か-な 情報[じょうほう]-を 人[ひと]-に 伝[つた]えては ならない。 | لا يجوز أن ننقل إلى الناس معلومات غير مؤكدة. | We must not pass on uncertain information. | 🌫️
+確率[かくりつ] | احتمال (بالأرقام) | probability | 明日[あした] 雨[あめ]-が 降[ふ]る 確率[かくりつ]-は 八十[はちじゅう]パーセント-だ。 | احتمال المطر غدًا ثمانون بالمئة. | The probability of rain tomorrow is eighty per cent. | 🎲
+見落[みお]とす | يفوته أن يلاحظ | to overlook | 疲[つか]れている-と、 小[ちい]さな 誤[あやま]り-を 見落[みお]とす。 | حين نكون متعبين تفوتنا الأخطاء الصغيرة. | When we are tired we overlook small errors. | 🙈
+覆[くつがえ]す | يقلب (رأيًا أو حكمًا) | to overturn | それ-は 百年[ひゃくねん]-の 常識[じょうしき]-を 覆[くつがえ]す 発見[はっけん]-だった。 | كان اكتشافًا قلب ما سلّم به الناس مئة عام. | It was a discovery that overturned a hundred years of common sense. | 🔃
+憶測[おくそく] | تخمين بلا أساس | speculation, guesswork | 憶測[おくそく]-で 人[ひと]-を 責[せ]めては いけない。 | لا يجوز أن نلوم الناس بالتخمين. | You mustn't blame people on mere speculation. | 💭
+半信半疑[はんしんはんぎ] | بين الشك والتصديق | half believing, half doubting | 友人[ゆうじん]-は 半信半疑[はんしんはんぎ]-で 私[わたし]-の 話[はなし]-を 聞[き]いた。 | استمع صديقي إلى كلامي بين الشك والتصديق. | My friend listened to my story half in doubt. | 🤨
+盲点[もうてん] | نقطة لا ينتبه إليها أحد | blind spot | 専門家[せんもんか]-の 計画[けいかく]-に-も 盲点[もうてん]-が あった。 | كان في خطة المختصين أيضًا نقطة غفلوا عنها. | Even the experts' plan had a blind spot. | 🔦
+確信[かくしん] | يقين داخلي | conviction, certainty | データ-を 見[み]て、 疑[うたが]い-は 確信[かくしん]-に 変[か]わった。 | حين رأيت البيانات تحوّل الشك إلى يقين. | When I saw the data, suspicion turned into certainty. | ✅
+* 新[あたら]しい 化石[かせき]-が 古[ふる]い 説[せつ]-を {覆[くつがえ]した}。 | قلبت أحفورة جديدة النظرية القديمة. | A new fossil overturned the old theory.
+* {誤差[ごさ]}-を 小[ちい]さく する ため-に 五回[ごかい] 測[はか]った。 | قسنا خمس مرات لتقليل هامش الخطأ. | We measured five times to make the error smaller.
+* 大事[だいじ]-な 一行[いちぎょう]-を {見落[みお]として} しまった。 | فاتني سطر مهم. | I overlooked one important line.
+* {憶測[おくそく]}-では なく、 事実[じじつ]-を 話[はな]して ください。 | تكلم بالوقائع لا بالتخمين. | Please give us facts, not speculation.
+* 彼[かれ]-が 来[く]る-か どうか-は まだ {不確[ふたし]か}-だ。 | ما زال مجيئه غير مؤكد. | It is still uncertain whether he will come.
+* 旅[たび]-は 私[わたし]-の {先入観[せんにゅうかん]}-を 一[ひと]つ ずつ 壊[こわ]した。 | حطّم السفر أحكامي المسبقة واحدًا بعد آخر. | Travel broke down my preconceptions one by one.
+
+@lesson G1 | 〜-とも 限[かぎ]らない・おそらく | ليس بالضرورة، وعلى الأرجح | Not necessarily; in all likelihood
+intro | العقل الناقد يقول «ليس بالضرورة». نتعلم كيف نفتح باب الشك بأدب، وأيّ ظرف يطلب أيّ نهاية للجملة. | A critical mind says “not necessarily”. We learn to open the door to doubt politely, and which adverb asks for which sentence ending.
+sum | 〜とも限らない = قد يكون غير ذلك. 〜とは言い切れない = لا يمكن الجزم. おそらく〜だろう، まさか〜ないだろう، さぞ〜だろう. | 〜とも限らない = it may be otherwise. 〜とは言い切れない = one can't say flatly. おそらく〜だろう, まさか〜ないだろう, さぞ〜だろう.
+# 〜-とも 限[かぎ]らない・〜-とは 言[い]い切[き]れない | ليس بالضرورة | Not necessarily
+rule | 〜ないとも限らない = قد يحدث فعلًا، فلنستعدّ: 雨が降らないとも限らない. | 〜ないとも限らない = it might well happen, so be ready: 雨が降らないとも限らない.
+rule | 〜とは言い切れない = لا أستطيع أن أجزم: 安全だとは言い切れない. | 〜とは言い切れない = I can't flatly say so: 安全だとは言い切れない.
+rule | قبلهما جملة عادية: 正しいとは، 安全だとは، 来ないとも. | Before both comes a plain clause: 正しいとは, 安全だとは, 来ないとも.
+- 雨[あめ]-が 降[ふ]らない-とも 限[かぎ]らない | قد تمطر، من يدري | it might well rain
+- 絶対[ぜったい]-とは 言[い]い切[き]れない | لا يمكن القول إنه مؤكد تمامًا | one can't say it is absolute
+- 彼[かれ]-だけ-が 悪[わる]い-とは 言[い]い切[き]れない | لا يمكن الجزم بأن الذنب ذنبه وحده | one can't flatly blame him alone
+- 念[ねん]-の ため | احتياطًا | just in case
+> 電車[でんしゃ]-が 遅[おく]れない-とも 限[かぎ]らない-から、 早[はや]く 出[で]よう。 | قد يتأخر القطار، فلنخرج مبكرًا. | The train might be late, so let's leave early.
+> 古[ふる]い 説[せつ]-が すべて 間違[まちが]い-だ-とは 言[い]い切[き]れない。 | لا يمكن الجزم بأن النظريات القديمة كلها خاطئة. | One can't flatly say that all the old theories are wrong.
+? だれか-が 見[み]ていない-___ 限[かぎ]らない。 気[き]-を つけよう。 | とも / から / ほど | قد يكون أحد يراقب: ないとも限らない. | Someone might be watching: ないとも限らない.
+? 実験[じっけん]-は 一回[いっかい]-だけ-だ。 効果[こうか]-が ある-とは まだ ___。 | 言[い]い切[き]れない / 言[い]い切[き]った / 言[い]い切[き]ろう | تجربة واحدة لا تكفي للجزم. | One experiment isn't enough to be categorical.
+? 財布[さいふ]-を 忘[わす]れない-とも 限[かぎ]らない。 つまり、 忘[わす]れる こと-が ___。 | あり得[え]る / あり得[え]ない / 許[ゆる]されない | ないとも限らない = قد يحدث فعلًا. | ないとも限らない = it may well happen.
+? 値段[ねだん]-が 高[たか]い もの-が 必[かなら]ず ___-とは 言[い]い切[き]れない。 | よい / よく / よくて | قبلها جملة عادية: よいとは. | A plain clause comes before it: よいとは.
+? 地震[じしん]-が 起[お]きない-とも 限[かぎ]らない-ので、 水[みず]-を ___。 | 用意[ようい]して おこう / 全部[ぜんぶ] 捨[す]てよう / 買[か]わない | احتمال يدعونا إلى الاستعداد. | A possibility that calls for being ready.
+? 薬[くすり]-は 自然[しぜん]-の もの-でも ___-とは 言[い]い切[き]れない。 医者[いしゃ]-に 聞[き]く ほう-が いい。 | 安全[あんぜん]-だ / 安全[あんぜん]-な / 安全[あんぜん]-に | صفة な قبل とは تأخذ だ. | A な adjective takes だ before とは.
+# おそらく・まさか・さぞ | ظروف تطلب نهاية معيّنة | Adverbs that call for an ending
+rule | على الأرجح = おそらく، وتطلب 〜だろう أو 〜と思われる. | Probably = おそらく; it asks for 〜だろう or 〜と思われる.
+rule | لا أصدّق أن = まさか، وتطلب نفيًا: まさか忘れてはいないだろう. | Surely not = まさか; it asks for a negative: まさか忘れてはいないだろう.
+rule | لا بد أنك (تعاطفًا) = さぞ، وتطلب 〜だろう: さぞ疲れただろう. | How… you must be = さぞ; it asks for 〜だろう: さぞ疲れただろう.
+- おそらく 〜だろう | على الأرجح أن… | most likely…
+- まさか 〜ない-だろう | لا أظن أبدًا أن… | surely it can't be that…
+- さぞ 〜-だろう | لا بد أنه… (تعاطف) | it must be so… (sympathy)
+- 万[まん]が 一[いち] 〜たら | إن حدث لا سمح الله أن… | if by some remote chance…
+- まず 間違[まちが]いない | شبه مؤكد | almost certain
+> おそらく この 骨[ほね]-は 大[おお]きな 鳥[とり]-の もの-だろう。 | على الأرجح أن هذه العظمة لطائر كبير. | This bone most likely belongs to a large bird.
+> 十年[じゅうねん]-の 研究[けんきゅう]-が 終[お]わり、 さぞ うれしい-だろう。 | انتهى بحث عشر سنوات، لا بد أنه سعيد جدًا. | Ten years of research are over: how happy he must be!
+? ___ こんな 所[ところ]-で 先生[せんせい]-に 会[あ]う-とは 思[おも]わなかった。 | まさか / おそらく / さぞ | شيء لم نتوقعه أبدًا: まさか. | Something never expected: まさか.
+? 一人[ひとり]-で 五人分[ごにんぶん]-の 仕事[しごと]-を した-の-なら、 ___ 疲[つか]れただろう。 | さぞ / まさか / 決[けっ]して | تعاطف مع تعبه: さぞ〜だろう. | Sympathy: さぞ〜だろう.
+? 雲[くも]-の 様子[ようす]-から 見[み]て、 ___ 夕方[ゆうがた]-は 雨[あめ]-に なる-だろう。 | おそらく / 決[けっ]して / まるで | توقّع بدليل: おそらく〜だろう. | A guess with a reason: おそらく〜だろう.
+? ___ 道[みち]-に 迷[まよ]ったら、 この 番号[ばんごう]-に 電話[でんわ]して ください。 | 万[まん]が 一[いち] / さぞ / まさか | احتمال بعيد: 万が一〜たら. | A remote chance: 万が一〜たら.
+? 小[ちい]さい 頃[ころ]-から この 川[かわ]-を 知[し]る 彼[かれ]-が 言[い]う-なら、 まず ___。 | 間違[まちが]いない / 間違[まちが]えたい / 間違[まちが]えろ | شبه مؤكد = まず間違いない. | Almost certain = まず間違いない.
+? まさか 彼女[かのじょ]-が 約束[やくそく]-を 忘[わす]れる はず-は ___。 | ない / ある / あった | まさか تطلب نفيًا. | まさか asks for a negative.
+
+@lesson G2 | 〜かの ごとく・〜んばかりに | كأنه، وكاد أن | As if; all but doing
+intro | «كأنّ» في العربية كلمة واحدة، وفي اليابانية درجات أدبية: كأنه حقيقة، وكأنه على وشك أن يفعل، وكأنه يقول بعينيه. | “As if” has literary shades in Japanese: as though it were true, all but doing it, and as if to say it without words.
+sum | 〜かのごとく = 〜かのように. 泣かんばかりに = يكاد يبكي. 「帰れ」とばかりに = كأنه يقول: ارحل. | 〜かのごとく = 〜かのように. 泣かんばかりに = almost in tears. 「帰れ」とばかりに = as if to say “go home”.
+# 〜かの ごとく・〜んばかりに | كأنه، ويكاد | As though; on the verge
+rule | الفعل العادي + かのごとく = كأنّ، والواقع غير ذلك: 知っているかのごとく話す. | Plain verb + かのごとく = as though, though it isn't so: 知っているかのごとく話す.
+rule | جذر النفي + んばかりに = يكاد: 泣かない ← 泣かんばかりに. | Negative stem + んばかりに = all but: 泣かない → 泣かんばかりに.
+rule | الشاذ する يصير せんばかりに. وقبل الاسم: 〜んばかりの. | Irregular する gives せんばかりに. Before a noun: 〜んばかりの.
+- 何[なに]-も なかったかの ごとく | كأن شيئًا لم يكن | as though nothing had happened
+- 泣[な]かんばかりに 頼[たの]む | يتوسّل وهو يكاد يبكي | to beg, all but in tears
+- 飛[と]び上[あ]がらんばかりに 喜[よろこ]ぶ | يكاد يقفز من الفرح | to all but jump for joy
+- 割[わ]れんばかり-の 拍手[はくしゅ] | تصفيق يكاد يهزّ القاعة | thunderous applause
+> 彼[かれ]-は 自分[じぶん]-で 見[み]たかの ごとく 事故[じこ]-の 話[はなし]-を した。 | تكلم عن الحادث كأنه رآه بنفسه. | He talked about the accident as though he had seen it himself.
+> 会場[かいじょう]-は 割[わ]れんばかり-の 拍手[はくしゅ]-に 包[つつ]まれた。 | غمر القاعة تصفيق يكاد يهزّها. | The hall was filled with thunderous applause.
+? 二人[ふたり]-は 初[はじ]めて 会[あ]った-のに、 昔[むかし]-から 知[し]っている___ 話[はな]していた。 | かの ごとく / からには / ばかりに | الواقع غير ذلك: كأنهما. | It isn't really so: as though.
+? 合格[ごうかく]-を 知[し]り、 弟[おとうと]-は 飛[と]び上[あ]がら___ 喜[よろこ]んだ。 | んばかりに / ないで / ずに | يكاد يقفز: 〜んばかりに. | All but jumping: 〜んばかりに.
+? 「助[たす]けて ください」-と、 男[おとこ]-は ___んばかりに 頼[たの]んだ。 | 泣[な]か / 泣[な]き / 泣[な]く | جذر النفي: 泣かない ← 泣かん. | The negative stem: 泣かない → 泣かん.
+? 頭[あたま]-が 床[ゆか]-に つか___-の おじぎ-だった。 | んばかり / ないで / ずじまい | قبل الاسم: 〜んばかりの. | Before a noun: 〜んばかりの.
+? 朝[あさ]-に なる-と、 嵐[あらし]-など なかった___ 空[そら]-は 晴[は]れていた。 | かの ごとく / んばかりに / なりに | كأن العاصفة لم تكن: かのごとく بعد الماضي. | As if there had been no storm: かのごとく after a past form.
+? 土下座[どげざ]___んばかりに 謝[あやま]った-が、 許[ゆる]して もらえなかった。 | せ / し / する | する مع んばかりに: せんばかりに. | する with んばかりに: せんばかりに.
+# 〜-とばかりに | كأنه يقول | As if to say
+rule | كلام أو أمر + とばかりに: كأنه يقول ذلك بتصرفه لا بلسانه. | A phrase or command + とばかりに: he says it by his manner, not aloud.
+rule | 今だとばかりに = رآها فرصته فتحرّك فورًا. | 今だとばかりに = seeing his chance, he moved at once.
+rule | ومثلها: 〜と言わんばかりに = يكاد يقولها. | Similar: 〜と言わんばかりに = all but saying it.
+- 今[いま]-だ-とばかりに | وقد رأى أن الفرصة حانت | seizing the moment
+- 「帰[かえ]れ」-とばかりに | كأنه يقول: ارحل | as if to say “go home”
+- 待[ま]っていました-とばかりに | كأنه كان ينتظر هذه اللحظة | as if waiting for this very moment
+- 〜-と 言[い]わんばかりに | يكاد يقول… | all but saying…
+> 記者[きしゃ]-は 待[ま]っていました-とばかりに 質問[しつもん]-を 始[はじ]めた。 | بدأ الصحفي أسئلته كأنه كان ينتظر هذه اللحظة. | The reporter started his questions as if he had been waiting for it.
+> 猫[ねこ]-は 早[はや]く 開[あ]けろ-とばかりに ドア-の 前[まえ]-で 鳴[な]いた。 | ماءت القطة أمام الباب كأنها تقول: افتحوا بسرعة. | The cat mewed at the door as if to say “open up”.
+? 店員[てんいん]-は 「もう 閉店[へいてん]-です」-とばかりに ___。 | 明[あ]かり-を 消[け]し始[はじ]めた / そう 言[い]って 謝[あやま]った / 閉店[へいてん]-だ-と 書[か]いた | يقولها بتصرفه لا بلسانه. | They say it by what they do, not aloud.
+? 相手[あいて]-が 転[ころ]んだ。 選手[せんしゅ]-は ___-とばかりに 走[はし]り出[だ]した。 | 今[いま]-だ / 今[いま]-まで / 今[いま]さら | رأى فرصته: 今だとばかりに. | He saw his chance: 今だとばかりに.
+? 父[ちち]-は 何[なに]-も 言[い]わず、 「うるさい」-と ___ 新聞[しんぶん]-で 顔[かお]-を 隠[かく]した。 | 言[い]わんばかりに / 言[い]いながら-も / 言[い]うまい-と | لم يقلها لكن تصرفه قالها. | He didn't say it, but his manner did.
+? 彼女[かのじょ]-は 任[まか]せて ください-___ 胸[むね]-を たたいた。 | とばかりに / ばかりで / ばかりか | كأنها تقول «اتركوا الأمر لي». | As if to say “leave it to me”.
+? 「うそ-だ」-とばかりに 彼[かれ]-は 首[くび]-を 横[よこ]-に 振[ふ]った。 彼[かれ]-は ___。 | 信[しん]じていない / 信[しん]じている / 喜[よろこ]んでいる | هزّ رأسه كأنه يقول «كذب». | He shook his head as if to say “that's a lie”.
+? 犬[いぬ]-は 散歩[さんぽ]-に 行[い]こう-とばかりに ___-を くわえてきた。 | ひも / 新聞[しんぶん] / 骨[ほね] | الكلب «يقول» بالحبل: لنخرج. | With the lead the dog “says”: let's go.
+
+@lesson R1 | 読[よ]み物[もの]：雨[あめ]-を 当[あ]てる 犬[いぬ] | قراءة: الكلب الذي يتنبأ بالمطر | Reading: the dog that forecast rain
+intro | في القرية كلب «يعرف» متى تمطر. سارة لا تصدّق ولا تكذّب، بل تفتح دفترًا وتعدّ. اقرأ ما وجدته، ثم ما قلب ما وجدته. | In the village there is a dog that “knows” when it will rain. Sara neither believes nor denies it: she opens a notebook and counts. Read what she found, and what upset it.
+sum | الترابط ليس سببًا، والدفتر لا يُغلق أبدًا. وتعلمنا الأحرف: 誤، 仮، 疑، 測. | A correlation is not a cause, and the notebook is never closed. We learned the kanji 誤, 仮, 疑 and 測.
+# 雨[あめ]-を 当[あ]てる 犬[いぬ] | الكلب الذي يتنبأ بالمطر | The dog that forecast rain
+rule | تتبّع السلسلة: من يعرف بالمطر أولًا، ومن يتبعه؟ | Follow the chain: who knows about the rain first, and who follows?
+rule | 〜たまま = بقي على حاله: 寝たままだった = بقي نائمًا. | 〜たまま = stayed as it was: 寝たままだった = went on sleeping.
+- 軒下[のきした] | تحت حافة السقف | under the eaves
+- 洗濯物[せんたくもの]-を 取[と]り込[こ]む | يُدخل الغسيل إلى البيت | to bring in the washing
+- ひざ-が 痛[いた]む | تؤلمه ركبته | one's knee aches
+- 予報[よほう]-が 当[あ]たる | تصدق التوقعات | the forecast comes true
+> 祖母[そぼ]-の 村[むら]-で-は、 犬[いぬ]-の ハナ-が 軒下[のきした]-に 座[すわ]る-と 雨[あめ]-が 降[ふ]る-と 言[い]われている。 | في قرية جدتي يقال إن المطر يهطل إذا جلس الكلب هانا تحت حافة السقف. | In Grandmother's village, they say, it rains when the dog Hana is by the wall.
+> サラ-は 百日間[ひゃくにちかん]、 ハナ-の 行動[こうどう]-と 天気[てんき]-を 記録[きろく]した。 確[たし]かに よく 当[あ]たっていた。 | سجّلت سارة سلوك هانا والطقس مئة يوم. وكان يصيب كثيرًا حقًا. | For 100 days Sara noted Hana's behaviour and the weather. It was often right.
+> だが、 ハナ-が 軒下[のきした]-へ 行[い]く-の-は、 いつも 祖母[そぼ]-が 洗濯物[せんたくもの]-を 取[と]り込[こ]んだ 後[あと]-だった。 | لكن هانا كان يذهب إلى هناك دائمًا بعد أن تُدخل الجدة الغسيل. | But Hana always went there after Grandmother had brought in the washing.
+> 祖母[そぼ]-は なぜ 雨[あめ]-が わかる-の-か。 「ひざ-が 痛[いた]む-から-よ」-と 祖母[そぼ]-は 笑[わら]った。 | وكيف تعرف الجدة بالمطر؟ ضحكت وقالت: «لأن ركبتي تؤلمني». | And how did Grandmother know? “Because my knee aches,” she laughed.
+> サラ-は ノート-に 書[か]いた。 「ハナ-と 雨[あめ]-に-は 相関[そうかん]-が ある。 だが 原因[げんいん]-では ない」。 | كتبت سارة في دفترها: «بين هانا والمطر ترابط، لكنه ليس السبب». | Sara wrote: “There is a correlation between Hana and rain, but no cause.”
+> 翌日[よくじつ]、 祖母[そぼ]-は 「降[ふ]る-よ」-と 言[い]った-が、 ハナ-は 庭[にわ]-で 寝[ね]たまま-だった。 | في اليوم التالي قالت الجدة: «ستمطر»، لكن هانا بقي نائمًا في الحديقة. | The next day Grandmother said, “It'll rain,” but Hana slept on in the garden.
+> 雨[あめ]-は 降[ふ]らなかった。 サラ-は もう 一度[いちど] ノート-を 開[ひら]いた。 | لم تمطر. ففتحت سارة دفترها من جديد. | It did not rain. Sara opened her notebook again.
+? 村[むら]-の 人[ひと]たち-は、 ___-と 信[しん]じている。 | ハナ-の 行動[こうどう]-で 雨[あめ]-が わかる / ハナ-は 雨[あめ]-が 好[す]き-だ / 祖母[そぼ]-が 雨[あめ]-を 降[ふ]らせる | جلوس الكلب علامة المطر عندهم. | For them the dog's sitting is a sign of rain.
+? 記録[きろく]-から サラ-が 気[き]づいた-の-は、 ハナ-より 先[さき]-に ___-が 動[うご]く こと-だ。 | 祖母[そぼ] / 雲[くも] / 隣[となり]-の 犬[いぬ] | الجدة تُدخل الغسيل أولًا. | Grandmother brings in the washing first.
+? 祖母[そぼ]-は ___-で 雨[あめ]-が 近[ちか]い-と 感[かん]じる。 | ひざ-の 痛[いた]み / テレビ-の 予報[よほう] / 犬[いぬ]-の 声[こえ] | ركبتها تؤلمها قبل المطر. | Her knee aches before rain.
+? ノート-の 言葉[ことば]-は、 ハナ-が 座[すわ]る から 雨[あめ]-が 降[ふ]る わけ-では ___-と いう 意味[いみ]-だ。 | ない / ある / いい | الترابط ليس سببًا. | A correlation isn't a cause.
+? 最後[さいご]-の 日[ひ]、 天気[てんき]-と 合[あ]っていた-の-は ___-だった。 | ハナ-の 行動[こうどう] / 祖母[そぼ]-の ひざ / サラ-の 説[せつ] | هانا لم يتحرك، ولم تمطر. | Hana didn't move, and it didn't rain.
+? サラ-が また ノート-を 開[ひら]いた-の-は、 ___ から-だ。 | 説明[せつめい]できない 結果[けっか]-が 出[で]た / 研究[けんきゅう]-が 完成[かんせい]した / 犬[いぬ]-が 逃[に]げた | نتيجة جديدة تنقض ما استنتجته. | A new result upset her conclusion.
+# 今日[きょう]-の 漢字[かんじ] | أحرف اليوم | Today's kanji
+rule | 測 فيها علامة الماء على اليسار: كانوا يقيسون عمق الماء. | 測 has the water sign on the left: people measured the depth of water.
+rule | 誤 فيها 言 (الكلام): أول الخطأ كلمة. و仮 على يسارها إنسان. | 誤 has 言 (speech): an error starts with a word. 仮 has a person on the left.
+= 誤[ご] | خطأ: あやま(り)، ゴ | mistake: あやま(り), ゴ
+= 仮[か] | مؤقت، مفترض: かり، カ | temporary, supposed: かり, カ
+= 疑[ぎ] | يشكّ: うたが(う)، ギ | to doubt: うたが(う), ギ
+= 測[そく] | يقيس، يخمّن: はか(る)، ソク | to measure, to estimate: はか(る), ソク
+- 誤解[ごかい] | سوء فهم | misunderstanding
+- 仮定[かてい] | افتراض | supposition
+- 疑問[ぎもん] | تساؤل، شكّ | question, doubt
+- 予測[よそく] | توقّع، تنبؤ | prediction
+> この 予測[よそく]-は 気温[きおん]-が 変[か]わらない-と いう 仮定[かてい]-に 基[もと]づく。 | يستند هذا التوقع إلى افتراض أن الحرارة لن تتغير. | This prediction rests on the supposition that temperatures won't change.
+> 小[ちい]さな 疑問[ぎもん]-を そのまま-に しない こと-が 大切[たいせつ]-だ。 | المهم ألا نترك التساؤلات الصغيرة بلا جواب. | What matters is not to leave small questions unanswered.
+? 言葉[ことば]-が 足[た]りず、 友達[ともだち]-に ___-を 与[あた]えて しまった。 | 誤解[ごかい] / 仮定[かてい] / 推測[すいそく] | سوء فهم = 誤解. | A misunderstanding = 誤解.
+? 全員[ぜんいん]-が 来[く]る-と いう ___-で、 いす-の 数[かず]-を 計算[けいさん]した。 | 仮定[かてい] / 誤解[ごかい] / 疑問[ぎもん] | نحسب على افتراض: 仮定. | Calculating on a supposition: 仮定.
+? 十年後[じゅうねんご]-の 人口[じんこう]-を ___する。 | 予測[よそく] / 誤解[ごかい] / 疑問[ぎもん] | ننظر إلى المستقبل: 予測. | We look to the future: 予測.
+? 説明[せつめい]-を 聞[き]いて、 一[ひと]つ ___-が 残[のこ]った。 先生[せんせい]-に 聞[き]いて みよう。 | 疑問[ぎもん] / 予測[よそく] / 正解[せいかい] | تساؤل باقٍ: 疑問. | A question that remains: 疑問.
+? 「疑問[ぎもん]」-と 同[おな]じ 漢字[かんじ]-を 使[つか]う-の-は 「___」-だ。 | 疑[うたが]う / 誤[あやま]る / 測[はか]る | الحرف 疑 في 疑う. | 疑 is also in 疑う.
+? 「測[はか]る」-の 意味[いみ]-に 近[ちか]い-の-は 「___」-だ。 | 長[なが]さ-を 調[しら]べる / 長[なが]さ-を 忘[わす]れる / 長[なが]く 待[ま]つ | 測る = يقيس. | 測る = to measure.
+
+@lesson Q1 | まとめ 69課[ろくじゅうきゅうか] | مراجعة الوحدة 69 | Review: unit 69
+intro | مراجعة كلمات المنهج العلمي والخطأ، ودرجات اليقين، وصيغ «كأنّ» الأدبية. | Review of scientific method and error, of degrees of certainty, and of the literary “as if”.
+sum | راجعنا الوحدة 69. التالي: الأدب والأسلوب، والهايكو والتانكا. | Unit 69 reviewed. Next: literature and style, haiku and tanka.
+words
+# 疑[うたが]う 力[ちから] | قوة الشك | The power of doubt
+rule | おそらく تطلب だろう، و まさか تطلب نفيًا. | おそらく asks for だろう, まさか for a negative.
+rule | んばかりに تأتي بعد جذر النفي، و とばかりに بعد كلام كامل. | んばかりに follows the negative stem, とばかりに a complete phrase.
+- うのみ-に せず | من غير أن نصدّق بلا تفكير | without swallowing it whole
+- 裏[うら]-を 取[と]る | يتأكد من صحة الخبر | to verify, to get confirmation
+- 筋道[すじみち]-を 立[た]てる | يرتّب أفكاره منطقيًا | to reason in good order
+- 白黒[しろくろ] つける | يحسم الأمر بين صح وخطأ | to settle right from wrong
+> 筋道[すじみち]-を 立[た]てて 説明[せつめい]すれば、 相手[あいて]-も わかって くれる。 | إذا شرحت بترتيب منطقي فسيفهمك الآخر. | If you explain it in good order, the other person will understand.
+> 世[よ]-の 中[なか]-に-は、 白黒[しろくろ] つけられない こと-も 多[おお]い。 | في الدنيا أمور كثيرة لا يمكن حسمها بين صح وخطأ. | There is much in this world that can't be settled in black and white.
+? アイス-の 売[う]れ行[ゆ]き-と 扇風機[せんぷうき]-の 売[う]れ行[ゆ]き-に-は 相関[そうかん]-が ある-が、 ___-は ない。 | 因果関係[いんがかんけい] / 半信半疑[はんしんはんぎ] / 先入観[せんにゅうかん] | أحدهما ليس سبب الآخر. | Neither is the cause of the other.
+? 会議[かいぎ]-が 長引[ながび]かない-とも ___-ので、 夕食[ゆうしょく]-は 先[さき]-に どうぞ。 | 限[かぎ]らない / 限[かぎ]る / 限[かぎ]って | قد يطول الاجتماع: ないとも限らない. | The meeting may run on: ないとも限らない.
+? 山[やま]-の 天気[てんき]-は 変[か]わりやすい。 ___ 午後[ごご]-は 霧[きり]-が 出[で]る-だろう。 | おそらく / まさか / 決[けっ]して | توقّع: おそらく〜だろう. | A prediction: おそらく〜だろう.
+? 自分[じぶん]-が 発明[はつめい]した___ 自慢[じまん]していた-が、 実[じつ]は 弟[おとうと]-の アイデア-だった。 | かの ごとく / からには / に つけ | الواقع غير ذلك: كأنه. | It wasn't so: as though.
+? 雪[ゆき]-の 重[おも]さ-で 枝[えだ]-が 折[お]れ___-に なっていた。 | んばかり / とばかり / たばかり | يكاد ينكسر: 折れんばかり. | About to break: 折れんばかり.
+? 何度[なんど] 測[はか]っても わずか-な ___-は 出[で]る。 | 誤差[ごさ] / 確信[かくしん] / 憶測[おくそく] | فرق القياس = 誤差. | Error in measurement = 誤差.
+? 「一度[いちど]-も 疑[うたが]わなかった」-と 彼[かれ]-は 言[い]う。 それ-が 彼[かれ]-の ___-だった。 | 盲点[もうてん] / 統計[とうけい] / 標本[ひょうほん] | ما لم ينتبه إليه: 盲点. | What he failed to see: 盲点.
+? 子[こ]ども-は もっと 遊[あそ]びたい-___ 母[はは]-の 手[て]-を 引[ひ]いた。 | とばかりに / たばかりに / ばかりか | كأنه يقول ذلك بيده. | He says it with his hand: とばかりに.
