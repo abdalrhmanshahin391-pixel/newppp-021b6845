@@ -62,7 +62,7 @@ export function PhraseDialog({
   context?: string;
   /** A non-modal study card with one pronunciation action. */
   compact?: boolean;
-  /** Set in a French, Spanish or Armenian lesson: the meaning is asked for that language, and the browser says it. */
+  /** Set in a French, Spanish, Armenian or Japanese lesson: the meaning is asked for that language, and the browser says it. */
   learning?: CourseLanguage;
   onClose: () => void;
   onPlayingChange?: (playing: boolean) => void;
@@ -152,11 +152,15 @@ export function PhraseDialog({
     };
   }, [explainFn, text, context, cacheContext, english, learning, attempt]);
 
-  // In a French, Spanish or Armenian lesson the browser's voice can say a phrase before (or without) its meaning.
+  // In a French, Spanish, Armenian or Japanese lesson the browser's voice can say a phrase before (or without) its meaning.
   const course = explanation?.lang === "en" ? undefined : learning;
-  // Few devices have an Armenian voice, so trying again would not help.
+  // Without a voice of the language on the device, trying again would not help.
   const noVoice =
-    course === "hy" ? lt("هالجهاز ما فيه صوت أرمني.", "This device has no Armenian voice.") : null;
+    course === "hy"
+      ? lt("هالجهاز ما فيه صوت أرمني.", "This device has no Armenian voice.")
+      : course === "ja"
+        ? lt("هالجهاز ما فيه صوت ياباني.", "This device has no Japanese voice.")
+        : null;
   const lang =
     course || explanation?.lang === "en"
       ? "en"
@@ -435,10 +439,7 @@ export function PhraseDialog({
                 className="mt-2 text-sm font-semibold text-[var(--pp-accent-text)]"
               >
                 {noVoice ??
-                  lt(
-                    "تعذّر تشغيل الصوت الآن. حاول مرة ثانية.",
-                    "The sound didn't play. Try again.",
-                  )}
+                  lt("تعذّر تشغيل الصوت الآن. حاول مرة ثانية.", "The sound didn't play. Try again.")}
               </p>
             )}
           </div>

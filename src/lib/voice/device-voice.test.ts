@@ -56,3 +56,15 @@ test("a phrase in Armenian is never read by another language's voice", async () 
   assert.equal(await speakPhrase("Բարև", "hy-AM", 1), true);
   assert.deepEqual(spoken, ["fr-FR", "hy-AM"]);
 });
+
+test("Japanese is said by a Japanese voice or not at all, without the signs between words", async () => {
+  spoken.length = 0;
+  browser(["en-US", "zh-CN"]);
+  assert.equal(await canSay("ja"), false);
+  assert.equal(await speakPhrase("こんにちは", "ja-JP", 1), false);
+  assert.deepEqual(spoken, []);
+  browser(["en-US", "ja_JP"]);
+  assert.equal(await canSay("ja"), true);
+  assert.equal(await speakPhrase("わたし\u200bは リナ\u200bです。", "ja-JP", 1), true);
+  assert.deepEqual(spoken, ["ja_JP"]);
+});
