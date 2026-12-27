@@ -29,5 +29,7 @@ const chat = (id: string, exact: string, text: string, learner: "ar" | "en") =>
 chat("ar chat de", "Was hast du heute gekocht?", "Super, das klingt gut! Was hast du heute gekocht?", "ar");
 chat("ar chat fr", "Qu'est-ce que tu as mangé ce matin ?", "Très bien ! Qu'est-ce que tu as mangé ce matin ?", "ar");
 chat("en chat mixed", "Feierabend means the time after work, when you go home", "Feierabend means the time after work, when you go home.", "en");
+chat("ar chat es", "¿Qué has comido hoy en casa?", "¡Qué bien! ¿Qué has comido hoy en casa?", "ar");
+chat("ar chat de habe", "Ich habe gestern einen Film gesehen.", "Ich habe gestern einen Film gesehen.", "ar");
 const only = process.env.ONLY?.split(",");
 process.stdout.write(JSON.stringify(only ? cases.filter((_, i) => only.includes(String(i))) : cases, null, 1));
