@@ -982,6 +982,62 @@ try {
   await expect(adminBoard("board-ref-test-1", "takenMilli"), "71");
   await expect(adminBoard("board-ref-test-1", "repeated"), "true");
   await expect(sum(300, "'test-1'"), total + 71);
+  // While an answer is being written the counter holds what is set aside; the panel (which reads
+  // the rows with the admin's own sign-in) shows the finished answers only, before and after.
+  const { finishedTestStatus } = await import("../src/lib/groq-requests.server.ts");
+  /** The site's status as this person reads it: the database's, then finishedTestStatus. */
+  const panel = async (u) => {
+    const status = (await exec(emithStatusAll(u))).rows[0].c;
+    const where = [];
+    const query = {
+      select: () => query,
+      order: () => query,
+      eq: (column, value) => (where.push(`${column} = '${value}'`), query),
+      range: async (from, to) => {
+        const of = `from public.emith_calls where ${where.join(" and ")}`;
+        await exec(`set request.jwt.claim.sub = '${id(u)}'`);
+        await exec("set role authenticated");
+        try {
+          const count = (await exec(`select count(*)::int as c ${of}`)).rows[0].c;
+          const { rows } = await exec(
+            `select to_jsonb(c) as c from (select id, tool, status, charged_milli, cost_usd, settled_at ${of} order by created_at, id offset ${from} limit ${to - from + 1}) c`,
+          );
+          return { data: rows.map((row) => row.c), count, error: null };
+        } finally {
+          await exec("reset role");
+          await exec("set request.jwt.claim.sub = ''");
+        }
+      },
+    };
+    return finishedTestStatus({ from: () => query }, id(u), status);
+  };
+  const settledStatus = (await exec(emithStatusAll(300))).rows[0].c;
+  const shown = await panel(300);
+  // Nothing under way: the same numbers as the database's own counter and report.
+  assert.deepEqual(
+    [shown.usedMilli, shown.leftMilli, Number(shown.used), Number(shown.left)],
+    [
+      settledStatus.usedMilli,
+      settledStatus.leftMilli,
+      Number(settledStatus.used),
+      Number(settledStatus.left),
+    ],
+  );
+  assert.deepEqual(
+    [shown.test.answers, shown.test.costUsd, shown.test.last.tool, shown.test.last.takenMilli],
+    [
+      settledStatus.test.answers,
+      Number(settledStatus.test.costUsd),
+      settledStatus.test.last.tool,
+      settledStatus.test.last.takenMilli,
+    ],
+  );
+  call = await holdId(300, "whiteboard");
+  await expect(emithStatus(300, "usedMilli"), String(total + 71 + 1000)); // still set aside
+  assert.deepEqual(await panel(300), shown); // and not shown
+  await expect(settle(call, 300, 400, 0, 200, 0, false), "0");
+  assert.equal((await panel(300)).usedMilli, total + 71);
+  checks += 4;
   // The older whole-request take counts too, and call time stays without a limit.
   await expect(many(300, 2, "taken"), "2");
   await expect(sum(300, "'test-1'"), total + 2071);
