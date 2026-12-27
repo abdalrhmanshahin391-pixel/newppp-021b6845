@@ -48,12 +48,15 @@ function phaseLabel(step: LessonStep): string {
  * the bottom on phones, a centred window on wider screens. One question at a time, answered by
  * tapping; the server checks every answer. Closing it (Esc, back, Pause) pauses the lesson on the
  * same question; nothing is lost.
+ *
+ * On the study page there is no lesson card beside it (`alone`): the window then stays open between
+ * the parts and shows the end of the lesson itself.
  */
-export function ExerciseWindow({ run }: { run: LessonRunHandle }) {
+export function ExerciseWindow({ run, alone }: { run: LessonRunHandle; alone?: AloneWindow }) {
   const step = run.step;
   const [held, setHeld] = useState<Held | null>(null);
   const windowRef = useRef<HTMLDivElement>(null);
-  const open = exerciseOpen(step) || held !== null;
+  const open = alone ? alone.open : exerciseOpen(step) || held !== null;
   const shown = held?.step ?? step;
   const armenian = useArmenianSound(run.view?.title);
 
@@ -89,15 +92,18 @@ export function ExerciseWindow({ run }: { run: LessonRunHandle }) {
 
   if (!step || !shown) return null;
 
+  const finished = step.phase === "done" && !held;
+  const close = () => {
+    setHeld(null);
+    if (!finished && !step.paused) void run.send({ type: "pause" });
+    alone?.onClose();
+  };
   return (
     <>
       <Dialog.Root
         open={open}
         onOpenChange={(next) => {
-          if (!next && !run.busy) {
-            setHeld(null);
-            void run.send({ type: "pause" });
-          }
+          if (!next && !run.busy) close();
         }}
       >
         <Dialog.Portal>
@@ -114,20 +120,22 @@ export function ExerciseWindow({ run }: { run: LessonRunHandle }) {
               windowRef.current?.focus();
             }}
           >
-            <WindowHeader
-              step={shown}
-              busy={run.busy}
-              onPause={() => void run.send({ type: "pause" })}
-            >
-              {armenianText(run.view?.title ?? "") && (
-                <SoundSwitch
-                  on={armenian.on}
-                  onToggle={armenian.toggle}
-                  label={lt("اللفظ", "Sound")}
-                  hint={lt("الكلمات بحروف لاتينية", "The words in Latin letters")}
-                />
-              )}
-            </WindowHeader>
+            {alone && finished ? (
+              <Dialog.Title className="sr-only">
+                {lt("نتيجة تمارين الدرس", "The lesson's practice result")}
+              </Dialog.Title>
+            ) : (
+              <WindowHeader step={shown} busy={run.busy} onPause={close}>
+                {armenianText(run.view?.title ?? "") && (
+                  <SoundSwitch
+                    on={armenian.on}
+                    onToggle={armenian.toggle}
+                    label={lt("اللفظ", "Sound")}
+                    hint={lt("الكلمات بحروف لاتينية", "The words in Latin letters")}
+                  />
+                )}
+              </WindowHeader>
+            )}
             <div className="rita-ex-body">
               <ArmenianSounds on={armenian.on}>
                 {held ? (
@@ -152,16 +160,55 @@ export function ExerciseWindow({ run }: { run: LessonRunHandle }) {
                       lastChosen.current = chosen;
                     }}
                   />
+                ) : alone ? (
+                  finished ? (
+                    alone.finish
+                  ) : (
+                    <Between run={run} />
+                  )
                 ) : null}
               </ArmenianSounds>
             </div>
           </Dialog.Content>
         </Dialog.Portal>
       </Dialog.Root>
-      {step.paused && (ITEM_PHASES.has(step.phase) || step.phase === "section_result") && (
-        <PausedBar step={step} run={run} />
-      )}
+      {!alone &&
+        step.paused &&
+        (ITEM_PHASES.has(step.phase) || step.phase === "section_result") && (
+          <PausedBar step={step} run={run} />
+        )}
     </>
+  );
+}
+
+export type AloneWindow = {
+  open: boolean;
+  onClose: () => void;
+  /** What the window shows once the lesson's practice is over. */
+  finish: ReactNode;
+};
+
+/** Between two parts the window waits for the next question, or offers to ask for it again. */
+function Between({ run }: { run: LessonRunHandle }) {
+  if (run.failed)
+    return (
+      <div role="alert" className="rita-ex-alert">
+        <span>{lt("انقطع الاتصال. جرّب كمان مرة.", "The connection dropped. Try again.")}</span>
+        <button
+          type="button"
+          className="rita-btn rita-btn-soft rita-btn-sm gap-1.5"
+          onClick={() => void run.retry()}
+        >
+          <RotateCcw size={15} aria-hidden="true" />
+          {lt("أعد المحاولة", "Try again")}
+        </button>
+      </div>
+    );
+  return (
+    <p className="grid min-h-40 place-items-center" role="status">
+      <Loader2 className="animate-spin text-[var(--pp-muted)]" aria-hidden="true" />
+      <span className="sr-only">{lt("عم نجهّز السؤال…", "Getting the question…")}</span>
+    </p>
   );
 }
 

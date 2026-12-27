@@ -13,7 +13,10 @@ export const EMITH_TOOL_NAMES: Record<string, { ar: string; en: string }> = {
   coach: { ar: "تصحيح الجملة", en: "Sentence check" },
   word_game: { ar: "لعبة الكلمات", en: "Word game" },
   whiteboard: { ar: "اللوح بالدرس", en: "Lesson whiteboard" },
-  talk_board: { ar: "بطاقات وأسئلة من اللوح", en: "Cards and questions from a board" },
+  talk_board: {
+    ar: "شرح وبطاقات وأسئلة من المحادثة",
+    en: "Explanations, cards and questions in a conversation",
+  },
   call_board: { ar: "لوح بالمكالمة", en: "Board in a call" },
 };
 

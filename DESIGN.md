@@ -1106,6 +1106,10 @@ One main action per panel, hierarchy by weight instead of by frame:
   are a 2x2 choice; the two switches say what they do in one line.
 - **Card player:** progress bar and "1 / 6" at the top, the side label ("Question" / "Answer") is a readable chip, the hint
   text follows the device ("Tap the card to flip, swipe to move" on touch; Space and arrows with a mouse), 56px controls.
+  Each card has its own «Listen» button on its top right corner (Dec 2026, the owner's request; the practice window's
+  `CardListen` in the player's ink frame): it says the side in the language being learned (`card-speech.ts`), on the
+  question and on the answer, only when pressed, and never flips the card. No button when neither side has such words.
+  The bar's sound switch is a bell, so it is not taken for it: it only turns the tap sounds on or off.
 - Every control is at least 44px, every text at least 12px and 4.5:1 (muted text is `#4b4a5c`, not the old light greys).
 
 ## Lecture Lab (`/study/lectures`, `/new`, `/run`)
@@ -2353,6 +2357,21 @@ exercises or resources stop, which pops in. Every change is saved at once (`rita
 and undone if saving fails. Lessons keep their integer slots; stops sit between them with fractional
 orders (`rita_path_items`). Motion is transform/opacity and stops under reduced motion.
 
+**Two chains and the tick (Dec 2026).** The green lessons and the yellow words stops each open in
+their own order; neither waits for the other (`src/lib/rita-path-chains.ts`). The next words stop
+wears an amber «كلماتك الجاية» tag, the next lesson keeps «إنت هون»; a tap on a locked stop names the
+one to finish first. A finished stop of either colour has a 38px green disc with a white tick on its
+ring (it pops in once, still under reduced motion) and «مخلّص» under its title. Units, pages and the
+level's count follow both colours, and a page opens with whichever colour is ahead. A words stop is
+finished when every word and sentence came right, mistakes redone («أعد غلطاتي بس»); the result shows
+what is left on amber and the tick on green (`.pwp-finish`), and the database checks the list of words
+before it keeps the stop (`complete_path_words`). A study lesson is finished by three
+minutes inside it (`src/lib/study/study-time.ts`): a 60px strip over the guide (`LessonPracticeBar`)
+counts them down in a 48px green ring («2:41»), only while the page is on screen, and keeps them in the
+learner's progress row so a break or a reload loses nothing; at zero the ring turns into the tick with
+«للمسار» beside it. The lesson's own written exercises open from the same strip and are optional. If
+the finished stops can't be read, no words stop is locked.
+
 **Levels (Nov 2026).** A lesson's level is its book's level (`rita_curricula.level`, A1–C2, set by
 the admin under «أدوات متقدمة» → «مستوى الكتاب»). The road is cut into one section per level
 (`src/lib/rita-path-levels.ts`): a white banner with a 1.5px ink border opens each section (a dark
@@ -2545,6 +2564,14 @@ Under it: round 48px buttons, back with a hairline and forward in black, around 
 current one an 18px pill). «احفظ البطاقات» is a soft grey pill. Tap or Enter/Space flips
 (`aria-pressed`), a horizontal swipe over 48px changes card, the arrow keys move in reading order
 (RTL). With reduced motion the faces swap with no turn.
+
+**Hearing a card (Dec 2026, the owner's request).** Each card has its own «اسمع» / «Listen» pill on
+its top corner, over both faces (44px; soft grey, black while it speaks; reversed on the black
+face). It says the front, in the book's or lesson's language, only when pressed: nothing plays by
+itself. It never flips the card; pressing again starts over, and the next card or closing stops it.
+German and English use the site's free voice where the words are recorded; everything else is the
+device's own voice (`card-voice.ts`), never a paid one. A device with no voice for the language says
+so under the card instead of reading it in another language's voice.
 
 ## Saving practice (lessons and books)
 

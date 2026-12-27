@@ -12,7 +12,7 @@ const course = makeCourse({
   english: "Armenian",
   native: "Հայերեն",
   LEVELS: {
-    a1: { units: [1, 18], migration: "20261227100000_armenian_a1", drizzle: "0072_armenian_a1" },
+    a1: { units: [1, 18], migration: "20261227105000_armenian_a1", drizzle: "0072_armenian_a1" },
     a2: { units: [19, 32], migration: "20261227110000_armenian_a2", drizzle: "0073_armenian_a2" },
     b1: { units: [33, 48], migration: "20261227120000_armenian_b1", drizzle: "0074_armenian_b1" },
     b2: { units: [49, 64], migration: "20261227130000_armenian_b2", drizzle: "0075_armenian_b2" },

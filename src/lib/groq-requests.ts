@@ -10,6 +10,8 @@ export type GroqRequestStatus = {
   limit: number | null;
   /** Left of this month's own requests. */
   left: number | null;
+  /** The same in thousandths of a request. */
+  leftMilli?: number | null;
   /**
    * Bought requests left (top-ups, 20261204100000_emith_topups_board_requests.sql): they never
    * expire and are used after the month's own. Missing before that file is applied.
@@ -20,12 +22,13 @@ export type GroqRequestStatus = {
   resetsAt: string | null;
   /**
    * Only in an admin's test of 500 requests (20261224100000_emith_admin_test.sql): the run so far.
-   * `unlimited` is false then and `plan` stays "admin".
+   * `unlimited` is false then and `plan` stays "admin". The site counts finished answers only
+   * (finishedTestStatus), so used and left match the answers beside them at any moment.
    */
   test?: EmithTestReport | null;
 };
 
-/** An admin's test so far, as the database counted it. */
+/** An admin's test so far: its finished answers. */
 export type EmithTestReport = {
   /** Answers that arrived. */
   answers: number;

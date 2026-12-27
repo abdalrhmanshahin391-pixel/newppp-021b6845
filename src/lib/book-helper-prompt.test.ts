@@ -3,18 +3,16 @@ import test from "node:test";
 import {
   MAX_GIST_CHARS,
   PAGE_EXPLAIN_COST,
-  bookGistSkeleton,
   bookHelperRequest,
   bookHelperSystemPrompt,
   canGist,
-  gistSize,
-  keepToSelection,
   pageExplainProblem,
   pageExplainRequest,
   pageExplainSkeleton,
   pageOpening,
 } from "./book-helper-prompt.ts";
-import { SHEET_MARKER } from "./rita-sheet.ts";
+import { MAX_LESSON_WORDS, wordLesson, wordLessonAnswer } from "./book-word-lesson.ts";
+import { SHEET_MARKER, parseSheet, splitSheet } from "./rita-sheet.ts";
 import { tidyHelperAnswer } from "./study/study-text-prompt.ts";
 
 test("explaining a whole page costs three requests", () => {
@@ -64,37 +62,143 @@ Sie hat lange, dunkle Haare.
 der Bart, die Bärte اللحية
 Der Bart steht dir gut.
 اللحية تليق بك.`;
-const gistOf = (quote: string, language = "en") =>
-  bookHelperRequest({ action: "gist", language, quote, context: LOOKS, kind: "phrase" });
+const gistOf = (quote: string, language = "en", context = LOOKS) =>
+  bookHelperRequest({ action: "gist", language, quote, context, kind: "phrase" });
 
-test("«فهّمني» answers in the size of the selection", () => {
-  assert.equal(gistSize("Das Aussehen"), "small");
-  assert.equal(gistSize("aussehen (sieht aus)"), "small");
-  assert.equal(gistSize("Klingt sympathisch!"), "small");
-  assert.equal(gistSize("Er ist ziemlich groß, fast zwei Meter."), "sentence");
-  assert.equal(gistSize("Er ist ziemlich groß, fast zwei Meter. ".repeat(5)), "paragraph");
+// The learner's own selection (Dec 27 2026): six words came back translated twice, none explained.
+const PHONE = "El teléfono estuvo callado tanto tiempo";
+const PHONE_LINES = `El | the
+teléfono | phone
+estuvo | was
+callado | silent
+tanto | so much
+tiempo | time
+WORD FOR WORD: the phone was silent so much time
+TOGETHER: The phone was silent for so long.`;
 
-  const small = bookGistSkeleton("Das Aussehen", false);
-  assert.match(small, /^يعني:/);
-  assert.doesNotMatch(small, /\| الكلمة \| المعنى \|/);
-  const sentence = bookGistSkeleton("Er ist ziemlich groß, fast zwei Meter.", false);
-  assert.match(sentence, /# الفكرة ببساطة/);
-  assert.match(sentence, /\| الكلمة \| المعنى \|/);
-  assert.match(sentence, /At most 4 rows/);
-  assert.ok(sentence.includes(SHEET_MARKER));
-  assert.match(bookGistSkeleton("Er ist groß.", true), /\| Word \| Meaning \|/);
-  // The book's own Arabic: its meaning only, no words of the language to list.
-  assert.doesNotMatch(bookGistSkeleton("المظهر ليس أهم شيء.", true), /\||= </);
-
-  const tokens = ["Das Aussehen", "Er ist groß heute.", "Er ist groß heute. ".repeat(8)].map(
-    (quote) => gistOf(quote).max_completion_tokens,
+test("«فهّمني» asks for every selected word, and for no other", () => {
+  const { content } = gistOf(PHONE, "en", `x que nada.\n${PHONE} que Clara pensó.`).messages[1];
+  const skeleton = content.split("ANSWER SKELETON:\n")[1].split("\n");
+  assert.deepEqual(
+    skeleton.slice(0, -2),
+    PHONE.split(" ").map((word) => `${word} | <meaning>`),
   );
-  assert.deepEqual(tokens, [500, 700, 1100]);
+  assert.match(
+    content,
+    /Selected text \(teach only this\): «El teléfono estuvo callado tanto tiempo»/,
+  );
+  // One word: its own line only.
+  assert.match(gistOf("schlank").messages[1].content, /SKELETON:\nschlank \| <meaning> \| <why>$/);
+});
+
+test("a highlight's words, as a learner counts them", () => {
+  const words = (text: string) => wordLesson(text).words;
+  assert.deepEqual(words("aussehen (sieht aus)"), ["aussehen", "sieht", "aus"]);
+  assert.deepEqual(words("—Pilar es mi hija —dijo él—."), [
+    "Pilar",
+    "es",
+    "mi",
+    "hija",
+    "dijo",
+    "él",
+  ]);
+  assert.deepEqual(words("J’ai vu l'homme aujourd'hui"), [
+    "J’",
+    "ai",
+    "vu",
+    "l'",
+    "homme",
+    "aujourd'hui",
+  ]);
+  assert.deepEqual(words("I'm sure you don't"), ["I'm", "sure", "you", "don't"]);
+  // A word a PDF broke over two lines is one; a word that comes twice is taught once.
+  assert.deepEqual(words("Am Wochen- ende: Haupt- und Nebensatz"), [
+    "Am",
+    "Wochenende",
+    "Haupt",
+    "und",
+    "Nebensatz",
+  ]);
+  assert.deepEqual(words("Der Hund und der Mann"), ["Der", "Hund", "und", "Mann"]);
+  // Armenian, with its mark inside the word; the book's own Arabic beside a word is not a word.
+  assert.deepEqual(words("Ո՞ւմ կատուն է։"), ["Ո՞ւմ", "կատուն", "է"]);
+  assert.deepEqual(words("3. das Aussehen المظهر"), ["das", "Aussehen"]);
+  assert.deepEqual(words("المظهر ليس أهم شيء."), []);
+});
+
+test("a very long highlight is taught up to the end of a sentence, and says so", () => {
+  const first =
+    "Contó la historia sin adornos, como quien abre un reloj y enseña las piezas. Su mujer había muerto.";
+  const long = `${first} Pilar quería que él vendiera la casa y se fuera a vivir con ella. Él dijo que no.`;
+  const lesson = wordLesson(long);
+  assert.equal(lesson.text, first);
+  assert.equal(lesson.cut, true);
+  assert.doesNotMatch(gistOf(long, "en", long).messages[1].content.split("SKELETON:")[1], /Pilar/);
+  // No sentence or comma to stop at: the most words an answer teaches.
+  const flat = Array.from(
+    { length: 60 },
+    (_, i) => `wort${"abcdefghij"[i % 10]}${"klmnop"[Math.floor(i / 10)]}`,
+  );
+  assert.equal(wordLesson(flat.join(" ")).words.length, MAX_LESSON_WORDS);
+
+  // The fullest answer still fits what a sheet shows.
+  const lines = wordLesson(flat.join(" "))
+    .words.slice(0, -1)
+    .map((word) => `${word} | a | b`);
+  const text = wordLessonAnswer(
+    `${lines.join("\n")}\nWORD FOR WORD: a b\nTOGETHER: c`,
+    flat.join(" "),
+    true,
+  )!;
+  const { sheet } = splitSheet(text);
+  assert.ok(sheet.split("\n").length <= 30);
+  assert.match(sheet, /Not explained this time: wortdm\. Select them and ask again\./);
+  assert.match(sheet, /This is the first part of your selection, up to «wortbm wortcm wortdm»/);
+});
+
+test("the answer teaches each word, then all of them together", () => {
+  const blocks = parseSheet(splitSheet(wordLessonAnswer(PHONE_LINES, PHONE, true)!).sheet);
+  const [table, title, points] = blocks;
+  assert.ok(table.kind === "table" && points.kind === "points" && title.kind === "title");
+  assert.deepEqual(table.head, ["Word", "Meaning"]);
+  assert.deepEqual(
+    table.rows.map((row) => row[0]),
+    PHONE.split(" "),
+  );
+  assert.deepEqual(points.items, [
+    "Word for word: the phone was silent so much time",
+    "It means: **The phone was silent for so long.**",
+  ]);
+  assert.match(wordLessonAnswer(PHONE_LINES, PHONE, false)!, /\| الكلمة \| المعنى \|\n/);
+});
+
+test("nothing outside the highlight, nothing twice, nothing missing in silence", () => {
+  const messy = `| **tiempo** | time | time |
+| Clara | a name | a woman |
+| El | the | small word |
+| teléfono | phone | you call with it |
+| estuvo callado | was silent | from "estar" |
+WORD FOR WORD: The phone was silent.
+TOGETHER: the phone was silent`;
+  const text = wordLessonAnswer(messy, PHONE, true)!;
+  assert.doesNotMatch(text, /Clara|Word for word/);
+  assert.match(text, /\| estuvo callado \| was silent \|/);
+  assert.match(text, /\| tiempo \| time \|\n/, "no notes in the table");
+  assert.match(text, /Not explained this time: tanto\./);
+  // One word: its meaning and its note. No word explained: no answer, so nothing is charged.
+  assert.equal(
+    wordLessonAnswer('estuvo | was | the past of "estar" (to be)', "estuvo", true),
+    `It means: was\n${SHEET_MARKER}\n# In easy words\n- the past of "estar" (to be)`,
+  );
+  assert.equal(wordLessonAnswer("The phone was silent.", PHONE, true), null);
+  assert.equal(
+    wordLessonAnswer("TOGETHER: looks are not everything", "المظهر ليس أهم شيء.", true),
+    "It means: looks are not everything",
+  );
 });
 
 test("«فهّمني» sends only the text just around the selection, named as background", () => {
   const { content } = gistOf("Das Aussehen").messages[1];
-  assert.match(content, /Selected text \(explain only this\): «Das Aussehen»/);
   assert.match(content, /page 10:\n3\. Das Aussehen/);
   assert.match(content, /Das Aussehen ist nicht das Wichtigste/);
   assert.doesNotMatch(content, /schlank|Haare|Bart/);
@@ -106,51 +210,6 @@ test("«فهّمني» sends only the text just around the selection, named as b
   const words = new Set(LOOKS.split(/\s+/));
   assert.ok(near.split(/\s+/).every((word) => words.has(word)));
   assert.match(gistOf("Das Aussehen").messages[0].content, /Explain ONLY the Selected text/);
-});
-
-test("the words table keeps only words the reader selected", () => {
-  const table = (rows: string) =>
-    `It means: x\n${SHEET_MARKER}\n# The idea, simply\n- y\n# Words to know\n| Word | Meaning |\n${rows}`;
-  // The learner's own case: two words selected, the whole page's words listed.
-  assert.equal(
-    keepToSelection(table("| Das Aussehen | appearance |\n| lockig | curly |"), "Das Aussehen"),
-    `It means: x\n${SHEET_MARKER}\n# The idea, simply\n- y`,
-  );
-  const quote = "Am Wochenende gehe ich mit meiner Schwester in den Park.";
-  const kept = keepToSelection(
-    table(
-      "| Wochenende (das) | weekend |\n| gehen | to go |\n| das Wichtigste | a |\n| Bart | b |",
-    ),
-    quote,
-  );
-  assert.match(kept, /Words to know\n\| Word \| Meaning \|\n\| Wochenende \(das\)/);
-  assert.match(kept, /\| gehen \|/);
-  assert.doesNotMatch(kept, /Wichtigste|Bart/);
-  // No row left: the table and its title go, the watch-out line stays.
-  assert.equal(
-    keepToSelection(table("| Bart | beard |\n! z means one thing here"), quote),
-    `It means: x\n${SHEET_MARKER}\n# The idea, simply\n- y\n! z means one thing here`,
-  );
-  // What the model really left (Dec 24 2026): an empty watch-out line, one that says nothing, and an
-  // example in bold from end to end.
-  for (const empty of ["!", "! sieht + aus"])
-    assert.equal(
-      keepToSelection(
-        `${SHEET_MARKER}\n= **Du siehst heute toll aus!** — you look great\n${empty}`,
-        "aus",
-      ),
-      `${SHEET_MARKER}\n= Du siehst heute toll aus! — you look great`,
-    );
-  assert.match(keepToSelection("= **Das Aussehen** ist x. — y", "Das Aussehen"), /\*\*Das Auss/);
-  // At most the size's rows, and an answer with no sheet is left alone.
-  const many = "Rot blau gelb weiß schwarz braun rosa.";
-  const all = many
-    .slice(0, -1)
-    .split(" ")
-    .map((word) => `| ${word} | c |`)
-    .join("\n");
-  assert.equal(keepToSelection(table(all), many).match(/ c \|/g)?.length, 4);
-  assert.equal(keepToSelection("Just a line.", "Rot"), "Just a line.");
 });
 
 test("the selection and the page go in the user message with the skeleton", () => {

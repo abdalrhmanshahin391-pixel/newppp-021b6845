@@ -12,6 +12,7 @@ on:
       - "src/lib/sentence-coach*"
       - "src/lib/free-talk-board*"
       - "src/lib/free-talk-emith*"
+      - "src/lib/free-talk-explain*"
       - "src/lib/language-scope.ts"
       - "src/lib/use-flashcards.ts"
       - "src/lib/use-study-subjects.ts"
@@ -170,6 +171,7 @@ jobs:
           node --test src/lib/learn-home.test.ts
           node --test src/lib/rita-path-levels.test.ts
           node --test src/lib/rita-path-units.test.ts
+          node --test src/lib/rita-path-chains.test.ts
           node --test src/lib/rita-path-art.test.ts
           node --test src/lib/guides/guide-pages.test.ts
           node --test src/lib/study/lesson-question.test.ts
@@ -195,6 +197,7 @@ jobs:
           node --test src/lib/sentence-coach.test.ts src/lib/free-talk-cards.test.ts
           node --test src/lib/free-talk-board.test.ts
           node --test src/lib/free-talk-emith.test.ts
+          node --test src/lib/free-talk-explain.test.ts
           node --test src/lib/user-books.test.ts
           node --test src/lib/recent-reads.test.ts
           node --test src/lib/pdf-stream-polyfills.test.ts

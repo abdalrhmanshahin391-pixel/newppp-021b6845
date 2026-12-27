@@ -776,6 +776,27 @@ export function wordRoundResult(
   };
 }
 
+/**
+ * The words and sentences the learner still has to get right before the stop counts as finished.
+ * A round over the whole stop starts the list again from its own mistakes; a round over the
+ * mistakes takes off what came right this time and adds anything that went wrong in it.
+ */
+export function owedAfter(
+  before: RoundTargets | null,
+  steps: WordStep[],
+  results: Record<number, { right: boolean; missed?: number[] }>,
+): RoundTargets {
+  const { review, reviewSentences } = wordRoundResult(steps, results);
+  if (!before) return { words: review, sentences: reviewSentences };
+  const tested = roundHistory(steps, results);
+  const left = (old: number[], seen: Map<number, boolean[]>, wrong: number[]) =>
+    [...new Set([...old.filter((i) => !seen.has(i)), ...wrong])].sort((x, y) => x - y);
+  return {
+    words: left(before.words, tested.words, review),
+    sentences: left(before.sentences, tested.sentences, reviewSentences),
+  };
+}
+
 /** A typed or built answer against the word (case, spacing and ß/ss ignored). */
 export function sameWord(answer: string, word: string): boolean {
   return wordKey(answer) === wordKey(word);

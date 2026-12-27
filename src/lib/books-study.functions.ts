@@ -24,12 +24,8 @@ import {
   type StudyCard,
   type StudyMcq,
 } from "@/lib/study/study-practice";
-import {
-  bookHelperRequest,
-  canGist,
-  keepToSelection,
-  type BookHelper,
-} from "@/lib/book-helper-prompt";
+import { bookHelperRequest, canGist, type BookHelper } from "@/lib/book-helper-prompt";
+import { wordLessonAnswer } from "@/lib/book-word-lesson";
 import { tidyHelperAnswer } from "@/lib/study/study-text-prompt";
 import {
   PAGE_LIMITS,
@@ -417,7 +413,14 @@ export const bookStudyText = createServerFn({ method: "POST" })
             ),
           };
         const json = await response.json();
-        const text = String(json?.choices?.[0]?.message?.content ?? "").trim();
+        const answer = String(json?.choices?.[0]?.message?.content ?? "").trim();
+        const en = data.language === "en";
+        const text =
+          helper === "gist"
+            ? wordLessonAnswer(answer, outcome.quote, en)
+            : helper
+              ? tidyHelperAnswer(helper, answer, en)
+              : answer;
         if (!text)
           return {
             ok: false,
@@ -428,15 +431,7 @@ export const bookStudyText = createServerFn({ method: "POST" })
               "تأخرت يوزيوا بالرد. جرّب مرة ثانية.",
             ),
           };
-        const tidy = helper ? tidyHelperAnswer(helper, text, data.language === "en") : text;
-        return {
-          ok: true,
-          quote: outcome.quote,
-          text: (helper === "gist" ? keepToSelection(tidy, outcome.quote) : tidy).slice(
-            0,
-            helper ? 4000 : 8000,
-          ),
-        };
+        return { ok: true, quote: outcome.quote, text: text.slice(0, 8000) };
       } catch {
         return {
           ok: false,

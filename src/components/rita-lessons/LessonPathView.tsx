@@ -66,6 +66,7 @@ import {
   pageOfUnit,
   pageOpen,
   pageSpan,
+  reachedUnit,
   unitDone,
   unitOpen,
   unitsOf,
@@ -98,6 +99,7 @@ import {
   type LevelRow,
   type ViewState,
 } from "@/lib/rita-path-levels";
+import { isTrackedWords, wordsChain, wordsReach, wordsStates } from "@/lib/rita-path-chains";
 import { PathBuddy, PathStopArt } from "./PathStopArt";
 import { stopMood } from "@/lib/rita-path-art";
 import { PathStopSheet } from "./PathStopSheet";
@@ -365,6 +367,19 @@ export function LessonPathView({
     return map;
   }, [lessonOrder, startLevel, isAdmin]);
   const stateOf = (lesson: PathLesson): ViewState => states.get(lesson.id) ?? lesson.state;
+  // The words stops are a chain of their own: each opens when the one before it is finished,
+  // whatever happened in the lessons between them (rita-path-chains.ts).
+  const words = useMemo(() => {
+    const chain = wordsChain(nodes);
+    const map = wordsStates(chain, startLevel);
+    const reach = wordsReach(chain, map);
+    if (isAdmin) for (const [id, state] of map) if (state === "locked") map.set(id, "open");
+    return { states: map, reach, current: chain.find((stop) => map.get(stop.id) === "current") };
+  }, [nodes, startLevel, isAdmin]);
+  const currentWords = nodes.find(
+    (node): node is Extract<Node, { type: "item" }> =>
+      node.type === "item" && node.item.id === words.current?.id,
+  )?.item;
   const current = lessonOrder.find((lesson) => states.get(lesson.id) === "current");
   const lowest = lessonOrder.length
     ? Math.min(...lessonOrder.map((lesson) => levelRank(lesson.level)))
@@ -393,11 +408,14 @@ export function LessonPathView({
     confirmSound();
   }
 
-  // A learner sees their own level or an earlier one; the next opens when they finish theirs.
-  const pageLevel = shownLevel(selectedLevel, learnerLevel, isAdmin);
+  // A learner sees their own level or an earlier one; the next opens when they finish theirs, in
+  // the lessons or in the words. The page opens on the level of their lessons.
+  const reachLevel: Level =
+    words.reach && levelRank(words.reach) > levelRank(learnerLevel) ? words.reach : learnerLevel;
+  const pageLevel = shownLevel(selectedLevel ?? learnerLevel, reachLevel, isAdmin);
   const previousLevel = CEFR[levelRank(pageLevel) - 1];
   const followingLevel = nextLevel(pageLevel);
-  const followingOpen = !!followingLevel && canOpenLevel(followingLevel, learnerLevel, isAdmin);
+  const followingOpen = !!followingLevel && canOpenLevel(followingLevel, reachLevel, isAdmin);
   const hasFollowingContent = nodes.some((node) => {
     const level = node.type === "lesson" ? node.lesson.level : node.item.map_level;
     return level !== undefined && levelRank(level) > levelRank(pageLevel);
@@ -411,9 +429,10 @@ export function LessonPathView({
             ? normalizeLevel(node.item.title)
             : null,
         itemLevel: node.type === "item" ? node.item.map_level : undefined,
-        done: node.type === "lesson" && states.get(node.lesson.id) === "done",
+        counts: node.type === "item" && isTrackedWords(node.item),
+        done: (node.type === "lesson" ? states : words.states).get(idOf(node)) === "done",
       })),
-    [nodes, pageLevel, states],
+    [nodes, pageLevel, states, words],
   );
   // ---- units: the level is shown one short unit at a time (see rita-path-units.ts) ----
   const units = useMemo(
@@ -426,16 +445,19 @@ export function LessonPathView({
             return { kind: "lesson", state: states.get(r.node.lesson.id) ?? r.node.lesson.state };
           if (r.type === "node" && r.node.type === "item" && r.node.item.kind === "unit")
             return { kind: "marker", id: r.node.item.id, title: r.node.item.title };
+          const wordsState = r.type === "node" ? words.states.get(idOf(r.node)) : undefined;
+          if (wordsState) return { kind: "words", state: wordsState };
           return { kind: "stop" };
         }),
       ),
-    [allRows, pageLevel, states],
+    [allRows, pageLevel, states, words],
   );
   const frontier = frontierUnit(units);
-  // An admin (and «ترتيب حر») may open every unit; a learner opens up to the one they are on.
+  const reached = reachedUnit(units);
+  // An admin (and «ترتيب حر») may open every unit; a learner opens up to the furthest one reached.
   const openAll = isAdmin || freeOrder;
   const canOpenUnit = (index: number) =>
-    openAll ? index >= 0 && index < units.length : unitOpen(units, index, frontier);
+    openAll ? index >= 0 && index < units.length : unitOpen(units, index, reached);
   const [unitChoice, setUnitChoice] = useState<{ level: Level; key: string } | null>(null);
   const [unitMove, setUnitMove] = useState<"next" | "back">("next");
   const chosen =
@@ -453,6 +475,7 @@ export function LessonPathView({
   const nextUnit: PathUnit | undefined = units[pageEnd];
   const nextOpen = nextUnit ? canOpenUnit(pageEnd) : false;
   const pageHasCurrent = pageList.some((unit) => unit.current);
+  const pageHasWords = pageList.some((unit) => unit.words);
   const pageLessons = pageList.reduce((sum, unit) => sum + unit.lessons, 0);
   const pageDoneCount = pageList.reduce((sum, unit) => sum + unit.done, 0);
   const pageDone = pageList.length > 0 && pageList.every(unitDone);
@@ -640,6 +663,21 @@ export function LessonPathView({
   function open(node: Node) {
     // Without a subscription the path shows, but no stop or lesson opens (admins editing go on).
     if (!editing && !mayOpen()) return;
+    if (
+      !editing &&
+      !freeOrder &&
+      node.type === "item" &&
+      words.states.get(node.item.id) === "locked"
+    ) {
+      const before = currentWords ? pathItemTitle(currentWords) : "";
+      setHint(
+        lt(
+          `خلّص الكلمات بالترتيب: كمّل «${before}» أول، وبعدها بيفتح اللي بعده.`,
+          `Words open in order: finish "${before}" first, then the next one opens.`,
+        ),
+      );
+      return;
+    }
     if (node.type === "item" && node.item.kind === "exercises") {
       // Admins manage a stop's content while editing (or when it is still empty); otherwise
       // everyone, admins included, opens the exercises to solve them.
@@ -678,6 +716,16 @@ export function LessonPathView({
       return;
     }
     if (stateOf(node.lesson) === "locked" && !freeOrder) {
+      if (current?.experience === "study" && node.lesson.experience === "study") {
+        const before = current.title || current.title_ar;
+        setHint(
+          lt(
+            `ادرس «${before}» 3 دقايق أول، وبعدها بيفتح الدرس اللي بعده.`,
+            `Study "${before}" for 3 minutes first, then the next lesson opens.`,
+          ),
+        );
+        return;
+      }
       setHint(
         lt(
           "أكمل الدرس الحالي أولاً لفتح هذا الدرس — أو فعّل «ترتيب حر» فوق.",
@@ -1015,9 +1063,11 @@ export function LessonPathView({
     const centre = place;
     const look = LOOK[lookOf(node)];
     const lesson = node.type === "lesson" ? node.lesson : null;
-    const state = lesson ? stateOf(lesson) : null;
+    const state = lesson ? stateOf(lesson) : (words.states.get(id) ?? null);
     const locked = state === "locked";
     const isCurrent = state === "current";
+    // The learner's place on the road is their lesson; the next words stop has its own mark.
+    const shownState = isCurrent && !lesson ? "next" : (state ?? undefined);
     const finishLevel =
       node.type === "item" && node.item.kind === "finish" ? normalizeLevel(node.item.title) : null;
     const finishCount = finishLevel ? counts.get(finishLevel) : undefined;
@@ -1048,7 +1098,7 @@ export function LessonPathView({
           onPointerCancel={endPress}
           onContextMenu={(event) => editing && event.preventDefault()}
           className="lp-node"
-          data-state={editing ? undefined : (state ?? undefined)}
+          data-state={editing ? undefined : shownState}
           data-drag={dragId === id ? "" : undefined}
           data-over={overId === id ? "" : undefined}
           data-fresh={fresh === id ? "" : undefined}
@@ -1059,9 +1109,13 @@ export function LessonPathView({
             ["--c" as string]: finished ? "#c88a12" : look.color,
             ["--soft" as string]: finished ? "#fff6df" : look.soft,
           }}
-          aria-label={`${title} — ${wordOf(look)}${locked ? lt(" (مقفل)", " (locked)") : ""}`}
+          aria-label={`${title} — ${wordOf(look)}${locked ? lt(" (مقفل)", " (locked)") : state === "done" ? lt(" (مخلّص)", " (done)") : ""}`}
         >
-          {isCurrent && !editing && <span className="lp-here">{lt("إنت هون", "You're here")}</span>}
+          {isCurrent && !editing && (
+            <span className={`lp-here ${lesson ? "" : "is-next"}`}>
+              {lesson ? lt("إنت هون", "You're here") : lt("كلماتك الجاية", "Your next words")}
+            </span>
+          )}
           <span className="block" style={{ height: NODE_TOP - 4 }} aria-hidden="true" />
           <span className="lp-disc" data-art={lookOf(node)} style={{ width: NODE, height: NODE }}>
             <PathStopArt
@@ -1083,7 +1137,7 @@ export function LessonPathView({
             )}
             {state === "done" && (
               <span className="lp-badge is-done">
-                <Check size={16} strokeWidth={3} />
+                <Check size={20} strokeWidth={3.4} aria-hidden="true" />
               </span>
             )}
             {node.type === "item" && node.item.kind === "resources" && (
@@ -1092,7 +1146,9 @@ export function LessonPathView({
             <span className="lp-pill">{wordOf(look)}</span>
           </span>
           <span className={`lp-title ${locked ? "is-locked" : ""}`}>{title}</span>
-          {lesson ? (
+          {state === "done" && !editing ? (
+            <span className="lp-sub is-done">{lt("مخلّص", "Done")}</span>
+          ) : lesson ? (
             lesson.in_progress && !locked ? (
               <span className="lp-sub is-accent">{lt("قيد التقدّم", "In progress")}</span>
             ) : (
@@ -1161,6 +1217,21 @@ export function LessonPathView({
     );
   }
 
+  // The bar at the bottom: the learner's lesson, or their next words once this level has none left.
+  const bar =
+    current?.level === pageLevel
+      ? {
+          label: lt("الدرس الحالي", "Current lesson"),
+          title: current.title || current.title_ar,
+          go: () => onOpenLesson(current),
+        }
+      : currentWords && words.current?.level === pageLevel
+        ? {
+            label: lt("كلماتك الجاية", "Your next words"),
+            title: pathItemTitle(currentWords),
+            go: () => open({ type: "item", item: currentWords }),
+          }
+        : null;
   const heroCount = counts.get(pageLevel);
   const partyIndex = party ? units.findIndex((unit) => unit.key === party.key) : -1;
 
@@ -1343,6 +1414,16 @@ export function LessonPathView({
                     <span className="lp-continue-title">{current.title || current.title_ar}</span>
                     <ForwardArrow size={18} />
                   </button>
+                ) : currentWords && pageHasWords ? (
+                  <button
+                    type="button"
+                    className="lp-continue"
+                    onClick={() => open({ type: "item", item: currentWords })}
+                  >
+                    <span className="lp-continue-label">{lt("كمّل", "Continue")}</span>
+                    <span className="lp-continue-title">{pathItemTitle(currentWords)}</span>
+                    <ForwardArrow size={18} />
+                  </button>
                 ) : nextUnit && nextOpen && (pageDone || openAll) ? (
                   <button type="button" className="lp-continue" onClick={() => goUnit(pageEnd)}>
                     {lt("الصفحة الجاية", "Next page")}
@@ -1406,7 +1487,7 @@ export function LessonPathView({
           {Array.from({ length: visiblePages(units, undefined, openAll) }, (_, index) => {
             const span = pageSpan(units, index);
             const list = units.slice(span.start, span.end);
-            const open = pageOpen(units, index, frontier, undefined, openAll);
+            const open = pageOpen(units, index, reached, undefined, openAll);
             const done = list.every((unit) => unit.lessons > 0 && unitDone(unit));
             const here = list.some((unit) => unit.current);
             const first = list[0];
@@ -1763,18 +1844,14 @@ export function LessonPathView({
         </p>
       )}
 
-      {current?.level === pageLevel && !editing && (
+      {bar && !editing && (
         <div className="lp-bottom fixed inset-x-0 bottom-0 z-20 px-4 py-3">
           <div className="mx-auto flex max-w-md items-center justify-between gap-4">
             <div className="min-w-0 text-right">
-              <p className="text-[11.5px] font-semibold text-[var(--pp-muted)]">
-                {lt("الدرس الحالي", "Current lesson")}
-              </p>
-              <p className="truncate text-[14px] font-semibold">
-                {current.title || current.title_ar}
-              </p>
+              <p className="text-[11.5px] font-semibold text-[var(--pp-muted)]">{bar.label}</p>
+              <p className="truncate text-[14px] font-semibold">{bar.title}</p>
             </div>
-            <button type="button" onClick={() => onOpenLesson(current)} className="lp-go shrink-0">
+            <button type="button" onClick={bar.go} className="lp-go shrink-0">
               {lt("متابعة", "Continue")}
               <ForwardArrow size={17} />
             </button>

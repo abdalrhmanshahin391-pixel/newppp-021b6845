@@ -25,6 +25,7 @@ import {
   type StudyCard,
   type StudyMcq,
 } from "@/lib/study/study-practice";
+import { CardListen, type CardCall } from "./CardListen";
 import { PracticeSave } from "./PracticeSave";
 import { quizDoneSound, rightAnswerSound, wrongAnswerSound } from "./tech-sound";
 import "./study-practice.css";
@@ -110,6 +111,8 @@ export function StudyPracticePanel({
  */
 export function StudyPracticeBody({
   view,
+  language,
+  call,
   onRetry,
   onSwitch,
   onStyle,
@@ -117,6 +120,9 @@ export function StudyPracticeBody({
   onExplain,
 }: {
   view: PracticeView;
+  /** The language the cards teach ("es"): each card can then be heard. */
+  language?: string | null;
+  call?: CardCall;
   onRetry: () => void;
   onSwitch: (action: PracticeAction) => void;
   /** Makes (or shows again) the cards of another style from the same selection. */
@@ -201,6 +207,8 @@ export function StudyPracticeBody({
           <Cards
             cards={view.cards}
             style={view.style}
+            language={language}
+            call={call}
             index={cardIndex}
             revealed={revealed}
             onReveal={() => setRevealed(!revealed)}
@@ -322,6 +330,8 @@ function CardsLoading({ style }: { style?: CardStyle }) {
 function Cards({
   cards,
   style,
+  language,
+  call,
   index,
   revealed,
   onReveal,
@@ -329,6 +339,8 @@ function Cards({
 }: {
   cards: StudyCard[];
   style?: CardStyle;
+  language?: string | null;
+  call?: CardCall;
   index: number;
   revealed: boolean;
   onReveal: () => void;
@@ -374,61 +386,64 @@ function Cards({
         </span>
       </div>
 
-      <button
-        type="button"
-        className="st-flip"
-        aria-pressed={revealed}
-        aria-label={
-          revealed
-            ? lt(
-                `المعنى: ${card.back}. اضغط لترجع للكلمة`,
-                `Meaning: ${card.back}. Tap to go back to the word`,
-              )
-            : lt(`${card.front}. اضغط لتشوف المعنى`, `${card.front}. Tap to see the meaning`)
-        }
-        onClick={() => {
-          if (drag.current?.moved) return;
-          onReveal();
-        }}
-        onPointerDown={(event) => {
-          drag.current = { x: event.clientX, y: event.clientY, moved: false };
-        }}
-        onPointerMove={(event) => {
-          const start = drag.current;
-          if (start && Math.abs(event.clientX - start.x) > 12) start.moved = true;
-        }}
-        onPointerUp={(event) => {
-          const start = drag.current;
-          if (!start) return;
-          const dx = event.clientX - start.x;
-          const dy = event.clientY - start.y;
-          if (start.moved && Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy)) {
-            go(dx < 0 ? index + 1 : index - 1);
+      <div className="st-card">
+        <button
+          type="button"
+          className="st-flip"
+          aria-pressed={revealed}
+          aria-label={
+            revealed
+              ? lt(
+                  `المعنى: ${card.back}. اضغط لترجع للكلمة`,
+                  `Meaning: ${card.back}. Tap to go back to the word`,
+                )
+              : lt(`${card.front}. اضغط لتشوف المعنى`, `${card.front}. Tap to see the meaning`)
           }
-          // Let the click that follows see whether this was a swipe, then forget it.
-          setTimeout(() => (drag.current = null), 0);
-        }}
-      >
-        <span className="st-flip-inner">
-          <span className="st-face st-face-front" aria-hidden={revealed}>
-            <small>{cardKind(card.front, style, currentLearnerLanguage())}</small>
-            <b dir="auto">{card.front}</b>
-            <em>
-              <RotateCcw size={14} aria-hidden="true" />
-              {lt("اضغط لتشوف المعنى", "Tap to see the meaning")}
-            </em>
+          onClick={() => {
+            if (drag.current?.moved) return;
+            onReveal();
+          }}
+          onPointerDown={(event) => {
+            drag.current = { x: event.clientX, y: event.clientY, moved: false };
+          }}
+          onPointerMove={(event) => {
+            const start = drag.current;
+            if (start && Math.abs(event.clientX - start.x) > 12) start.moved = true;
+          }}
+          onPointerUp={(event) => {
+            const start = drag.current;
+            if (!start) return;
+            const dx = event.clientX - start.x;
+            const dy = event.clientY - start.y;
+            if (start.moved && Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy)) {
+              go(dx < 0 ? index + 1 : index - 1);
+            }
+            // Let the click that follows see whether this was a swipe, then forget it.
+            setTimeout(() => (drag.current = null), 0);
+          }}
+        >
+          <span className="st-flip-inner">
+            <span className="st-face st-face-front" aria-hidden={revealed}>
+              <small>{cardKind(card.front, style, currentLearnerLanguage())}</small>
+              <b dir="auto">{card.front}</b>
+              <em>
+                <RotateCcw size={14} aria-hidden="true" />
+                {lt("اضغط لتشوف المعنى", "Tap to see the meaning")}
+              </em>
+            </span>
+            <span className="st-face st-face-back" aria-hidden={!revealed}>
+              <small>{lt("المعنى", "Meaning")}</small>
+              <b dir="auto">{card.back}</b>
+              {card.note && (
+                <q dir="auto" className="st-face-note">
+                  {card.note}
+                </q>
+              )}
+            </span>
           </span>
-          <span className="st-face st-face-back" aria-hidden={!revealed}>
-            <small>{lt("المعنى", "Meaning")}</small>
-            <b dir="auto">{card.back}</b>
-            {card.note && (
-              <q dir="auto" className="st-face-note">
-                {card.note}
-              </q>
-            )}
-          </span>
-        </span>
-      </button>
+        </button>
+        {language && <CardListen key={index} text={card.front} language={language} call={call} />}
+      </div>
 
       <nav className="st-deck-nav" aria-label={lt("التنقل بين البطاقات", "Move between cards")}>
         <button

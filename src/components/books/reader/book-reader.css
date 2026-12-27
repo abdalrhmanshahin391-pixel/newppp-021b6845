@@ -2338,6 +2338,10 @@
   line-height: 1.85;
   letter-spacing: 0;
 }
+/* A word being taught is never cut in two on a phone (teléfon-o): its column gets the room. */
+.uz-rc-book .rita-sheet-table td {
+  overflow-wrap: break-word;
+}
 .uz-rc-book .uz-rc-meta {
   gap: 10px;
   margin-bottom: 12px;

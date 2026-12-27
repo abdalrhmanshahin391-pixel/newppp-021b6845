@@ -147,6 +147,7 @@ import "@/components/rita-study/study-meaning.css";
 import "./book-reader.css";
 import { readSplit, SPLIT_KEY, useWide } from "./reader-layout";
 import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { getActiveLanguage } from "@/lib/language-scope";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 
 type Ui = "en" | "ar";
@@ -2125,6 +2126,8 @@ export function BookReader({
               <StudyPracticeBody
                 key={practiceView.id}
                 view={practiceView}
+                // The learner's own book does not say its language: the one being learned.
+                language={book.language || getActiveLanguage()}
                 onRetry={() => {
                   if (lastPractice.current) void practice(lastPractice.current.action, true);
                 }}
