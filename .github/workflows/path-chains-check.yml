@@ -7,6 +7,7 @@ on:
       - "src/lib/rita-path-*"
       - "src/lib/path-words*"
       - "src/lib/lesson-path-cache.ts"
+      - "src/lib/study/study-time*"
       - "src/lib/rita-lesson-*"
       - "supabase/migrations/20261227100000_path_words_progress.sql"
       - "supabase/tests/path-progress/**"
@@ -42,9 +43,9 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
       - run: bash scripts/test-path-progress-db.sh
-      - run: node --test src/lib/rita-path-chains.test.ts src/lib/rita-path-units.test.ts src/lib/rita-path-levels.test.ts src/lib/path-words.test.ts
+      - run: node --test src/lib/rita-path-chains.test.ts src/lib/study/study-time.test.ts src/lib/rita-path-units.test.ts src/lib/rita-path-levels.test.ts src/lib/path-words.test.ts
       - run: bunx tsc --noEmit
-      - run: bunx eslint src/components/rita-lessons/LessonPathView.tsx src/components/rita-lessons/ExerciseWindow.tsx src/components/rita-lessons/words-page src/components/rita-study/LessonPracticeBar.tsx src/components/rita-study/StudyPage.tsx src/lib/rita-path-chains.ts src/lib/rita-path-chains.test.ts src/lib/rita-path-units.ts src/lib/rita-path-levels.ts src/lib/rita-path-items.server.ts src/lib/rita-curriculum.functions.ts src/lib/path-words.ts src/lib/path-words.test.ts src/lib/lesson-path-cache.ts
+      - run: bunx eslint src/components/rita-lessons/LessonPathView.tsx src/components/rita-lessons/ExerciseWindow.tsx src/components/rita-lessons/words-page src/components/rita-study/LessonPracticeBar.tsx src/components/rita-study/useStudyTime.ts src/lib/study/study-time.ts src/lib/study/study-time.test.ts src/lib/study/study-time.functions.ts src/components/rita-study/StudyPage.tsx src/lib/rita-path-chains.ts src/lib/rita-path-chains.test.ts src/lib/rita-path-units.ts src/lib/rita-path-levels.ts src/lib/rita-path-items.server.ts src/lib/rita-curriculum.functions.ts src/lib/path-words.ts src/lib/path-words.test.ts src/lib/lesson-path-cache.ts
       - run: bun run build
   pages:
     runs-on: ubuntu-24.04

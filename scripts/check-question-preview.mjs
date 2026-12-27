@@ -103,6 +103,7 @@ const result = await build({
             "startLessonRun",
             "sendLessonEvent",
             "answerLessonItem",
+            "saveStudyTime",
           ];
           return {
             contents: names
