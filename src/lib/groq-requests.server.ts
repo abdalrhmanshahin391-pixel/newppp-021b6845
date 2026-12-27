@@ -11,7 +11,7 @@
  */
 
 export { GROQ_REQUESTS_USED_TEXT } from "./groq-requests.ts";
-import { GROQ_REQUESTS_USED_TEXT } from "./groq-requests.ts";
+import { GROQ_REQUESTS_USED_TEXT, type GroqRequestStatus } from "./groq-requests.ts";
 
 export const GROQ_REQUESTS_UNAVAILABLE_TEXT = "ما قدرنا نحسب طلبك هلأ. جرّب كمان شوي.";
 
@@ -84,4 +84,91 @@ export async function takeGroqRequestFor(
   if (context.userId && (await isAdminLearner(context.supabase, context.userId)))
     return { ok: true };
   return { ok: false, reason: "unavailable", message: GROQ_REQUESTS_UNAVAILABLE_TEXT };
+}
+
+/** One answer of an admin's test, as emith_calls keeps it. */
+type TestCall = {
+  id: string;
+  tool: string;
+  status: "held" | "settled" | "refunded";
+  charged_milli: number | null;
+  cost_usd: number | string | null;
+  settled_at: string | null;
+};
+
+const TEST_CALLS_PAGE = 1000;
+
+/**
+ * An admin's test of 500 requests with its finished answers only (Dec 27 2026). The database's
+ * counter also holds what is set aside while an answer is being written (emith_hold), so read in
+ * that moment it is up to 2 requests ahead of the answers beside it. Here every number (used, left,
+ * answers, cost, last request) is added up from the same finished rows of emith_calls, so they
+ * always agree. Only what is shown: the hold, the charge and the refusal at 0 stay the database's.
+ *
+ * Read with the admin's own client (emith_calls lets admins read). Any other status is returned as
+ * it is, and so is a test whose rows cannot be read.
+ */
+export async function finishedTestStatus(
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  supabase: { from: (table: string) => any },
+  userId: string,
+  status: GroqRequestStatus,
+): Promise<GroqRequestStatus> {
+  const cap = status.limit;
+  if (!status.test || cap === null) return status;
+  // By id: a row that moves between two pages is still counted once.
+  const calls = new Map<string, TestCall>();
+  try {
+    for (let from = 0; ; ) {
+      const { data, error, count } = await supabase
+        .from("emith_calls")
+        .select("id, tool, status, charged_milli, cost_usd, settled_at", { count: "exact" })
+        .eq("user_id", userId)
+        .eq("period", status.period)
+        .order("created_at", { ascending: true })
+        .order("id", { ascending: true })
+        .range(from, from + TEST_CALLS_PAGE - 1);
+      if (error) throw error;
+      const rows = (data ?? []) as TestCall[];
+      for (const row of rows) calls.set(row.id, row);
+      from += rows.length;
+      if (!rows.length || from >= (count ?? 0)) break;
+    }
+  } catch (cause) {
+    const text = String((cause as { message?: unknown })?.message ?? cause);
+    console.error("Emith test: answers unavailable", text.slice(0, 200));
+    return status;
+  }
+  const time = (row: TestCall) => Date.parse(row.settled_at ?? "") || 0;
+  let usedMilli = 0;
+  let answers = 0;
+  let cost = 0;
+  let last: TestCall | null = null;
+  for (const row of calls.values()) {
+    if (row.status === "held") continue;
+    usedMilli += row.charged_milli ?? 0;
+    cost += Number(row.cost_usd ?? 0);
+    if (row.status === "settled") answers += 1;
+    if (!last || time(row) >= time(last)) last = row;
+  }
+  const leftMilli = Math.max(0, cap * 1000 - usedMilli);
+  return {
+    ...status,
+    // Rounded as the database rounds them: used up, left down, to a tenth.
+    used: Math.ceil(usedMilli / 100) / 10,
+    usedMilli,
+    left: Math.floor(leftMilli / 100) / 10,
+    leftMilli,
+    test: {
+      answers,
+      costUsd: Number(cost.toFixed(8)),
+      last: last && {
+        tool: last.tool,
+        delivered: last.status === "settled",
+        takenMilli: last.charged_milli ?? 0,
+        costUsd: last.cost_usd === null ? null : Number(last.cost_usd),
+        at: last.settled_at,
+      },
+    },
+  };
 }

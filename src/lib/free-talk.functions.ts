@@ -26,7 +26,12 @@ export const myEmithRequests = createServerFn({ method: "GET" })
   .middleware([requireSupabaseAuth])
   .handler(async ({ context }): Promise<GroqRequestStatus> => {
     const { data, error } = await (context.supabase as any).rpc("groq_request_status");
-    if (!error && data) return data as GroqRequestStatus;
+    if (!error && data) {
+      const status = data as GroqRequestStatus;
+      if (!status.test) return status;
+      const { finishedTestStatus } = await import("./groq-requests.server");
+      return finishedTestStatus(context.supabase, context.userId, status);
+    }
     const { isVoiceAdmin, isAdminByOwnClient } = await import("./free-talk.server");
     if (
       (await isVoiceAdmin(context.userId)) ||
