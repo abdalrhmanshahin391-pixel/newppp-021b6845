@@ -67,12 +67,12 @@ const gistOf = (quote: string, language = "en", context = LOOKS) =>
 
 // The learner's own selection (Dec 27 2026): six words came back translated twice, none explained.
 const PHONE = "El teléfono estuvo callado tanto tiempo";
-const PHONE_LINES = `El | the | small word before one thing
-teléfono | phone | the thing you call with
-estuvo | was | the past of "estar" (to be)
-callado | silent | tells us how the phone was
-tanto | so much | goes with "tiempo"
-tiempo | time | with "tanto": so long
+const PHONE_LINES = `El | the
+teléfono | phone
+estuvo | was
+callado | silent
+tanto | so much
+tiempo | time
 WORD FOR WORD: the phone was silent so much time
 TOGETHER: The phone was silent for so long.`;
 
@@ -81,7 +81,7 @@ test("«فهّمني» asks for every selected word, and for no other", () => {
   const skeleton = content.split("ANSWER SKELETON:\n")[1].split("\n");
   assert.deepEqual(
     skeleton.slice(0, -2),
-    PHONE.split(" ").map((word) => `${word} | <meaning> | <why>`),
+    PHONE.split(" ").map((word) => `${word} | <meaning>`),
   );
   assert.match(
     content,
@@ -160,7 +160,7 @@ test("the answer teaches each word, then all of them together", () => {
   const blocks = parseSheet(splitSheet(wordLessonAnswer(PHONE_LINES, PHONE, true)!).sheet);
   const [table, title, points] = blocks;
   assert.ok(table.kind === "table" && points.kind === "points" && title.kind === "title");
-  assert.deepEqual(table.head, ["Word", "Meaning", "In easy words"]);
+  assert.deepEqual(table.head, ["Word", "Meaning"]);
   assert.deepEqual(
     table.rows.map((row) => row[0]),
     PHONE.split(" "),
@@ -169,7 +169,7 @@ test("the answer teaches each word, then all of them together", () => {
     "Word for word: the phone was silent so much time",
     "It means: **The phone was silent for so long.**",
   ]);
-  assert.match(wordLessonAnswer(PHONE_LINES, PHONE, false)!, /\| الكلمة \| المعنى \| ببساطة \|/);
+  assert.match(wordLessonAnswer(PHONE_LINES, PHONE, false)!, /\| الكلمة \| المعنى \|\n/);
 });
 
 test("nothing outside the highlight, nothing twice, nothing missing in silence", () => {
@@ -183,7 +183,7 @@ TOGETHER: the phone was silent`;
   const text = wordLessonAnswer(messy, PHONE, true)!;
   assert.doesNotMatch(text, /Clara|Word for word/);
   assert.match(text, /\| estuvo callado \| was silent \|/);
-  assert.match(text, /\| tiempo \| time \| {2}\|/, "a note that only repeats the meaning goes");
+  assert.match(text, /\| tiempo \| time \|\n/, "no notes in the table");
   assert.match(text, /Not explained this time: tanto\./);
   // One word: its meaning and its note. No word explained: no answer, so nothing is charged.
   assert.equal(

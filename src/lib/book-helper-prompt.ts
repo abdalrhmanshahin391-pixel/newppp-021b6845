@@ -79,10 +79,14 @@ function helperTask(action: BookHelper | "page"): string {
   }
 }
 
-export function bookHelperSystemPrompt(action: BookHelper | "page", language: string): string {
+export function bookHelperSystemPrompt(
+  action: BookHelper | "page",
+  language: string,
+  oneWord = false,
+): string {
   return `${ASSISTANT_IDENTITY_PROMPT}
 You are answering in writing beside a page of a book the learner is reading to learn the language.
-${action === "gist" ? wordLessonRules(language === "en") : BOOK_BEGINNER_RULES}
+${action === "gist" ? wordLessonRules(language === "en", oneWord) : BOOK_BEGINNER_RULES}
 - ${explainIn(language)}
 - Task: ${helperTask(action)}`;
 }
@@ -136,10 +140,10 @@ export function bookHelperRequest(input: {
   kind: string;
 }): ModelRequest {
   const en = input.language === "en";
-  const system = {
+  const system = (oneWord = false) => ({
     role: "system" as const,
-    content: bookHelperSystemPrompt(input.action, input.language),
-  };
+    content: bookHelperSystemPrompt(input.action, input.language, oneWord),
+  });
   const settings = {
     model: "openai/gpt-oss-120b",
     temperature: 0.3,
@@ -151,7 +155,7 @@ export function bookHelperRequest(input: {
       ...settings,
       max_completion_tokens: wordLessonTokens(lesson),
       messages: [
-        system,
+        system(lesson.words.length === 1),
         {
           role: "user",
           content: `NEARBY TEXT (only to show which meaning is right):\n${nearbyText(lesson.text, input.context, NEARBY_CHARS)}\n\nSelected text (teach only this): «${lesson.text}»\nANSWER SKELETON:\n${wordLessonSkeleton(lesson)}`,
@@ -163,7 +167,7 @@ export function bookHelperRequest(input: {
     ...settings,
     max_completion_tokens: 800,
     messages: [
-      system,
+      system(),
       {
         role: "user",
         content: `Selected text: «${input.quote}»\nPAGE TEXT:\n${input.context}\nANSWER SKELETON:\n${helperSkeleton("each_word", input.kind, input.quote, en)}`,
