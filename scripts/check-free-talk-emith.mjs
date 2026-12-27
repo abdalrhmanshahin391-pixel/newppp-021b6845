@@ -169,7 +169,7 @@ const result = await build({
               "export async function explainPhrase({data}){await new Promise(r=>setTimeout(r,300));return {ok:true,explanation:{lang:'de',translation_ar:'أريد',pronunciation_ar:'مُشْتِه',tip_ar:''}}}",
               "import {wordLesson,wordLessonAnswer} from '@/lib/book-word-lesson';",
               `const MEANINGS=${JSON.stringify(MEANINGS)},TOGETHER=${JSON.stringify(TOGETHER)};`,
-              "export async function boardExplain({data}){(window.qaExplain||=[]).push(data);await new Promise(r=>setTimeout(r,300));if(window.qaFail){window.qaFail=false;return {ok:false,code:'failed',message:'تأخرت يوزيوا بالرد. جرّب مرة ثانية.'}}const lines=wordLesson(data.quote,data.list).words.map(w=>w+' | '+MEANINGS[data.learner][w]);if(!data.list)lines.push('TOGETHER: '+TOGETHER[data.learner]);return {ok:true,text:wordLessonAnswer(lines.join('\\n'),data.quote,data.learner==='en',data.list)}}",
+              "export async function boardExplain({data}){(window.qaExplain||=[]).push(data);await new Promise(r=>setTimeout(r,300));if(window.qaFail){window.qaFail=false;return {ok:false,code:'failed',message:'تأخرت يوزيوا بالرد. جرّب مرة ثانية.'}}const lines=wordLesson(data.quote,data.list).words.map(w=>w+' | '+MEANINGS[data.learner][w]);if(!data.list)lines.push('TOGETHER: '+TOGETHER[data.learner]);return {ok:true,text:wordLessonAnswer(lines.join('\\n'),data.quote,data.learner==='en',{list:data.list,mixed:data.learner==='en'})}}",
               "export async function boardMakeCards(){return {ok:true,cards:[]}}",
               "export async function boardMakeMcq(){return {ok:true,questions:[]}}",
               "export async function lqBoard(){return {subjects:[],subtopics:[]}}",
