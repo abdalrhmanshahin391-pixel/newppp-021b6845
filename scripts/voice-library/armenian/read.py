@@ -54,7 +54,12 @@ texts = part_texts()
 takes = load("takes.json")  # {key: [{take, slips, odd, heard, seconds}]}
 second = load("second.json")  # {"<key>.<take>": what the second listener wrote}
 if AGAIN:
-    todo = [(k, t) for k, t in texts if k in takes and slips(spoken(t), second.get(f"{k}.{best_take}", "")) for best_take in [min(takes[k], key=lambda r: (r["odd"], r["slips"], r["take"]))["take"]]]
+    todo = []
+    for key, text in texts:
+        if key in takes:
+            best = min(takes[key], key=lambda r: (r["odd"], r["slips"], r["take"]))
+            if best["odd"] or slips(spoken(text), second.get(f"{key}.{best['take']}", "")):
+                todo.append((key, text))
     print(len(todo), "texts are read again for the second listener")
 else:
     todo = texts
