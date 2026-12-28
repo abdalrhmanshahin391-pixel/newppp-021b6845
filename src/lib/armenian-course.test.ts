@@ -40,7 +40,7 @@ test("no Armenian word is taught in two stops, and none carries an article or a 
     }
 });
 
-test("every word, example and sentence of the words stops is recorded, but for eleven", () => {
+test("every word, example and sentence of the words stops is recorded, but for five", () => {
   const list = new URL("../../public/voice/hy.txt", import.meta.url);
   const clips = readClips(readFileSync(list, "utf8"));
   const silent = stops
@@ -50,19 +50,9 @@ test("every word, example and sentence of the words stops is recorded, but for e
     ])
     .filter((text) => !clips.has(textKey(text).slice(0, KEY_LETTERS)));
   // Both listeners heard another word in the recording of these: the learner's device says them.
-  const byDevice = [
-    "աճ",
-    "ոճ",
-    "գիրք",
-    "երեկ",
-    "բառացանկ",
-    "հայտ",
-    "գնաճ",
-    "հպում",
+  const byDevice = ["աճ", "ոճ", "երեկ", "հպում"].concat(
     "Գիշերային աշխատանքից հետո հաճախ անքնություն է սկսվում։",
-    "Այս դեղը ոչ մի կողմնակի ազդեցություն չունի։",
-    "«Ոսկե աշուն» ասելիս «ոսկե» բառը մակդիր է։",
-  ];
+  );
   const left = [...new Set(silent)].filter((text) => !byDevice.includes(text));
   assert.deepEqual(left, [], "record them with scripts/voice-library/armenian");
 });
