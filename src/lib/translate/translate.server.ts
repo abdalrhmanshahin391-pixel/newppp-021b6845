@@ -22,7 +22,7 @@ const CHAT_URL = "https://api.groq.com/openai/v1/chat/completions";
 export const GROUP = 8;
 const ASK_MS = 20_000;
 /** How long a request waits for texts another learner's request is translating. */
-const WAIT_MS = 12_000;
+const WAIT_MS = 6_000;
 const WAIT_STEP_MS = 400;
 
 export type Rpc = (

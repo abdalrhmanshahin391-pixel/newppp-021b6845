@@ -2,6 +2,8 @@
 // split into plain words, bold words and foreign-language words. Pure functions,
 // no React, so the rules can be tested on their own.
 
+import { spokenLanguage } from "../../lib/translate/languages.ts";
+
 export type TextDirection = "rtl" | "ltr";
 export type ChatSegment =
   | { kind: "text"; value: string }
@@ -9,7 +11,8 @@ export type ChatSegment =
   // A word or phrase in another script inside an Arabic sentence (e.g. German).
   | { kind: "foreign"; value: string; strong?: boolean };
 
-const ARABIC_LETTER = /[ؠ-يٮ-ۓەۺ-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-ﻼ]/g;
+// Letters written from the right: Arabic's (Urdu, Persian and Kurdish use them too) and Hebrew's.
+const ARABIC_LETTER = /[\u05D0-\u05F2ؠ-يٮ-ۓەۺ-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-ﻼ]/g;
 // Latin letters, and Armenian ones (with the marks written inside its words): both read left to right.
 const LATIN_LETTER = /[A-Za-zÀ-ɏԱ-և]/g;
 
@@ -38,6 +41,11 @@ export function textDirection(text: string): TextDirection {
   const withoutBold = text.replace(/\*\*[^*]*\*\*/g, " ");
   const latinWords = count(withoutBold, LATIN_WORDS);
   return arabicWords * 2 >= latinWords ? "rtl" : "ltr";
+}
+
+/** The language a right-to-left message is in: the learner's own when it is written so, else Arabic. */
+export function rtlLanguage(learner: string): string {
+  return spokenLanguage(learner)?.rtl ? learner : "ar";
 }
 
 /** Splits on blank or single line breaks; empty lines are dropped. */

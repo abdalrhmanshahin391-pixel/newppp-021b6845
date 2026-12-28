@@ -114,10 +114,17 @@ test("quizzes and exercises: five questions first, German options never sent", (
   assert.equal(first[0].choice, 0);
   assert.equal(first[1].en, "After ich we say bin 0");
   const exercises = exerciseUnits({
+    intro_ar: "أهلًا",
+    wrap: { summary_ar: "تعلمنا" },
     sections: [
       {
         title: "Bitten",
         title_ar: "الطلب",
+        explain: {
+          rule_ar: "القاعدة",
+          table: [{ left: "ich", right: "أنا", right_en: "I" }],
+          examples: [{ text: "Ich bin", note_ar: "مثال" }],
+        },
         guided: [{ instruction_ar: "اختر", prompt: "___ Sie?", options: ["Können", "نعم", "لا"] }],
         practice: [],
         remediation: [{ instruction_ar: "أعد", prompt: "x" }],
@@ -126,7 +133,7 @@ test("quizzes and exercises: five questions first, German options never sent", (
   });
   assert.deepEqual(
     exercises.map((units) => units.map((unit) => unit.ar)),
-    [["الطلب", "اختر", "نعم", "لا"], ["أعد"]],
+    [["أهلًا", "الطلب", "القاعدة", "أنا", "مثال", "تعلمنا", "اختر", "نعم", "لا"], ["أعد"]],
   );
   assert.deepEqual(
     titleUnits(["B1-U33-W1 · مراحل الحياة", "Hallo"]).map((unit) => unit.ar),

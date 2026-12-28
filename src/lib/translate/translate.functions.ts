@@ -135,7 +135,8 @@ export const translateSite = createServerFn({ method: "POST" })
     const hidden = data.kind === "quiz" || data.kind === "exercises";
     if (hidden && data.seen?.length) {
       const seen = new Set(data.seen);
-      units = units.filter((unit) => seen.has(unit.ar));
+      // A meaning of an exercise reaches the page in English already (lessonForLearner).
+      units = units.filter((unit) => seen.has(unit.ar) || (unit.en && seen.has(unit.en)));
     }
     if (!units.length) return NONE;
 
@@ -160,7 +161,12 @@ export const translateSite = createServerFn({ method: "POST" })
           log: (message, detail) => console.error(message, detail ?? ""),
         },
       );
-      return hidden && !data.seen?.length ? { ...done, texts: {} } : done;
+      if (!hidden) return done;
+      if (!data.seen?.length) return { ...done, texts: {} };
+      // Under the words the page asked with.
+      for (const unit of units)
+        if (unit.en && done.texts[unit.id]) done.texts[unit.en] ??= done.texts[unit.id];
+      return done;
     } catch (cause) {
       // The tables are not there yet, or could not be read: the page stays in English.
       console.error("Translation unavailable", String((cause as Error)?.message).slice(0, 200));

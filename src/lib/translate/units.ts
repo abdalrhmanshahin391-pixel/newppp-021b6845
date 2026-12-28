@@ -321,7 +321,8 @@ type ExerciseItem = Record<string, unknown>;
 
 /** The Arabic texts of a lesson's written exercises, one list per exercise, in the lesson's order. */
 export function exerciseUnits(content: unknown): Unit[][] {
-  const sections = (content as { sections?: unknown } | null)?.sections;
+  const lesson = (content ?? {}) as Record<string, unknown>;
+  const { sections } = lesson;
   if (!Array.isArray(sections)) return [];
   const string = (value: unknown) => (typeof value === "string" ? value : "");
   const english = (value: unknown) => {
@@ -352,8 +353,20 @@ export function exerciseUnits(content: unknown): Unit[][] {
         say(item.explain_ar, item.explain_en);
       });
     const title = collect((visit) => {
-      const ar = string(section.title_ar);
-      if (hasArabic(ar)) visit(ar, english(section.title_en), string(section.title) || undefined);
+      const say = (ar: unknown, en: unknown, about?: string) => {
+        if (hasArabic(string(ar))) visit(string(ar), english(en), about);
+      };
+      if (section === sections[0]) say(lesson.intro_ar, lesson.intro_en);
+      say(section.title_ar, section.title_en, string(section.title) || undefined);
+      // The rule shown before the questions, its small table and its examples.
+      const explain = (section.explain ?? {}) as Record<string, unknown>;
+      say(explain.rule_ar, explain.rule_en);
+      for (const row of list(explain.table)) say(row.right, row.right_en);
+      for (const example of list(explain.examples)) say(example.note_ar, example.note_en);
+      if (section === sections.at(-1)) {
+        const wrap = (lesson.wrap ?? {}) as Record<string, unknown>;
+        say(wrap.summary_ar, wrap.summary_en);
+      }
     });
     const shown = [...list(section.guided), ...list(section.practice)];
     shown.forEach((item, i) => main.push(read(item, i === 0 ? title : undefined)));
