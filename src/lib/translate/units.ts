@@ -28,8 +28,7 @@ export type Unit = {
 export type Visit = (ar: string, en: string | undefined, about?: string, choice?: number) => string;
 
 const ARABIC = /[\u0600-\u06ff]/;
-export const hasArabic = (text: string | null | undefined): text is string =>
-  Boolean(text) && ARABIC.test(text as string);
+export const hasArabic = (text: string | null | undefined): boolean => ARABIC.test(text ?? "");
 
 export const unitId = (ar: string, about?: string) => (about ? `${ar}\u0001${about}` : ar);
 

@@ -81,7 +81,8 @@ test("what was translated goes back in its own place, the rest stays readable", 
   assert.equal(page.title, "<0>");
   assert.equal(page.arabic_note, "");
   const [table, rules] = page.sections;
-  assert.ok(table.kind === "table" && rules.kind === "rules");
+  assert.ok(table.kind === "table");
+  assert.ok(rules.kind === "rules");
   assert.deepEqual(table.rows, [["Könnten Sie mir helfen?", "<4>"]]);
   assert.deepEqual(
     table.columns.map((column) => column.label),

@@ -20,7 +20,8 @@ export function explanationChoices(learner: string): ExplanationLanguage[] {
 
 /** What a call understands. */
 export function spokenExplanation(value: ExplanationLanguage): "automatic" | "ar" | "en" {
-  return value === "automatic" || value === "ar" ? value : "en";
+  if (value === "automatic") return "automatic";
+  return value === "ar" ? "ar" : "en";
 }
 
 /** Shared by every learning language, so it is not one of the per-language study-kit keys. */
