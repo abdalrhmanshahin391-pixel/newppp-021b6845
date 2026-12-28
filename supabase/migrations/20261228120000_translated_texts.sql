@@ -63,8 +63,9 @@ language sql stable set search_path = '' as $$
 $$;
 
 -- The texts kept for these keys. With p_translate, also which of the missing ones this request is
--- to translate now (`mine`): each is given to one request at a time. A text whose request never
--- came back is given again after 45 seconds; one that failed three times, after a day.
+-- to translate now (`mine`): each is given to one request at a time. `busy` are the ones another
+-- request is translating at this moment, worth waiting for. A text whose request never came back is
+-- given again after a minute; one the model got wrong three times, after a day.
 -- `stopped` says why none is given: 'off', 'day' (the day's money) or 'learner' (the account's).
 create or replace function public.translation_take(
   p_lang text, p_keys text[], p_user uuid, p_translate boolean
@@ -76,6 +77,7 @@ declare
   v_stopped text;
   v_set public.translation_settings;
   v_missing text[];
+  v_busy jsonb;
 begin
   if coalesce(array_length(p_keys, 1), 0) = 0 or array_length(p_keys, 1) > 600 then
     raise exception 'translation_bad_keys';
@@ -83,13 +85,14 @@ begin
   select coalesce(jsonb_object_agg(t.key, t.body), '{}'::jsonb) into v_texts
     from public.translated_texts t
    where t.lang = p_lang and t.key = any (p_keys) and t.body is not null;
-  if not coalesce(p_translate, false) then
-    return jsonb_build_object('texts', v_texts, 'mine', v_mine);
-  end if;
   select array_agg(distinct k order by k) into v_missing
     from unnest(p_keys) as k where not v_texts ? k;
-  if v_missing is null then
-    return jsonb_build_object('texts', v_texts, 'mine', v_mine);
+  select coalesce(jsonb_agg(t.key), '[]'::jsonb) into v_busy
+    from public.translated_texts t
+   where t.lang = p_lang and t.key = any (v_missing) and t.body is null
+     and t.claimed_at > clock_timestamp() - interval '1 minute';
+  if v_missing is null or not coalesce(p_translate, false) then
+    return jsonb_build_object('texts', v_texts, 'mine', v_mine, 'busy', v_busy);
   end if;
 
   select * into v_set from public.translation_settings where id;
@@ -105,7 +108,7 @@ begin
     v_stopped := 'learner';
   end if;
   if v_stopped is not null then
-    return jsonb_build_object('texts', v_texts, 'mine', v_mine, 'stopped', v_stopped);
+    return jsonb_build_object('texts', v_texts, 'mine', v_mine, 'busy', v_busy, 'stopped', v_stopped);
   end if;
 
   -- In the order of the keys, so two requests can never wait for each other.
@@ -116,17 +119,24 @@ begin
       set claimed_at = clock_timestamp(), claimed_by = excluded.claimed_by, tries = t.tries + 1
       where t.body is null
         and t.claimed_at < clock_timestamp()
-            - case when t.tries < 3 then interval '45 seconds' else interval '1 day' end
+            - case when t.tries < 3 then interval '1 minute' else interval '1 day' end
     returning t.key
   )
   select coalesce(jsonb_agg(given.key), '[]'::jsonb) into v_mine from given;
-  return jsonb_build_object('texts', v_texts, 'mine', v_mine);
+  -- Again, for a request that took some of them a moment ago.
+  select coalesce(jsonb_agg(t.key), '[]'::jsonb) into v_busy
+    from public.translated_texts t
+   where t.lang = p_lang and t.key = any (v_missing) and t.body is null and not v_mine ? t.key
+     and t.claimed_at > clock_timestamp() - interval '1 minute';
+  return jsonb_build_object('texts', v_texts, 'mine', v_mine, 'busy', v_busy);
 end $$;
 
--- Keeps translations and writes down their cost. A failed text is free to be tried again at once,
--- up to three times.
+-- Keeps translations and writes down their cost. The other texts are free to be tried again at
+-- once: `p_failed`, which the model got wrong, up to three times; `p_unanswered`, when it gave no
+-- answer at all (down, busy), as if they had not been tried.
 create or replace function public.translation_save(
-  p_lang text, p_texts jsonb, p_failed text[], p_input bigint, p_cached bigint, p_output bigint
+  p_lang text, p_texts jsonb, p_failed text[], p_unanswered text[],
+  p_input bigint, p_cached bigint, p_output bigint
 ) returns void
 language plpgsql security definer set search_path = '' as $$
 declare
@@ -138,9 +148,9 @@ begin
    where t.lang = p_lang and t.key = e.key and t.body is null and length(e.value) > 0;
   get diagnostics v_saved = row_count;
   update public.translated_texts t
-     set claimed_at = clock_timestamp() - interval '45 seconds'
-   where t.lang = p_lang and t.key = any (coalesce(p_failed, '{}'::text[]))
-     and t.body is null and t.tries < 3;
+     set claimed_at = clock_timestamp() - interval '1 minute',
+         tries = case when t.key = any (p_unanswered) then greatest(t.tries - 1, 0) else t.tries end
+   where t.lang = p_lang and t.key = any (p_failed || p_unanswered) and t.body is null;
   insert into public.translation_spend as s
     (day, texts, input_tokens, cached_tokens, output_tokens, usd)
   values (public.translation_day(), v_saved, greatest(coalesce(p_input, 0), 0),
@@ -208,14 +218,14 @@ end $$;
 revoke all on function public.translation_day() from public, anon, authenticated;
 revoke all on function public.translation_take(text, text[], uuid, boolean)
   from public, anon, authenticated;
-revoke all on function public.translation_save(text, jsonb, text[], bigint, bigint, bigint)
+revoke all on function public.translation_save(text, jsonb, text[], text[], bigint, bigint, bigint)
   from public, anon, authenticated;
 revoke all on function public.translation_forget(text, text[]) from public, anon, authenticated;
 revoke all on function public.translation_admin_read() from public, anon;
 revoke all on function public.translation_admin_set(boolean, numeric) from public, anon;
 grant execute on function public.translation_day() to service_role;
 grant execute on function public.translation_take(text, text[], uuid, boolean) to service_role;
-grant execute on function public.translation_save(text, jsonb, text[], bigint, bigint, bigint)
+grant execute on function public.translation_save(text, jsonb, text[], text[], bigint, bigint, bigint)
   to service_role;
 grant execute on function public.translation_forget(text, text[]) to service_role;
 grant execute on function public.translation_admin_read() to authenticated, service_role;

@@ -11,6 +11,7 @@ import { baseCode, translatedLanguage } from "./languages";
 import { taughtName } from "./prompt";
 import type { Translated } from "./translate.server";
 import {
+  clipsDoc,
   exerciseUnits,
   guideDoc,
   MAX_TITLES,
@@ -24,7 +25,7 @@ import {
 
 const uuid = z.string().uuid();
 const Input = z.object({
-  kind: z.enum(["guide", "words", "quiz", "exercises", "titles"]),
+  kind: z.enum(["guide", "words", "clips", "quiz", "exercises", "titles"]),
   /** The lesson, or the stop; for titles, the path's items. */
   ids: z.array(uuid).min(1).max(MAX_TITLES),
   lang: z.string().max(12),
@@ -104,6 +105,21 @@ async function readSource(data: TranslateInput, context: Context): Promise<Sourc
     if (!row) return null;
     const words = cleanStopWords(row.words, taught);
     return { taught, doc: wordsDoc(words, cleanStopSentences(row.sentences ?? [])) };
+  }
+  if (data.kind === "clips") {
+    const { data: stop } = await db
+      .from("rita_path_items")
+      .select("clip_ids")
+      .eq("id", id)
+      .maybeSingle();
+    const order: string[] = stop?.clip_ids ?? [];
+    if (!order.length) return null;
+    const { data: rows } = await db.from("rita_film_clips").select("*").in("id", order);
+    const { clipFromRow } = await import("@/lib/film-clips");
+    const byId = new Map(
+      ((rows ?? []) as Record<string, unknown>[]).map((row) => [String(row.id), clipFromRow(row)]),
+    );
+    return { taught, doc: clipsDoc(order.flatMap((clip) => byId.get(clip) ?? [])) };
   }
   // The learner may open the quiz (the function answers only for a published one).
   const { data: published } = await db.rpc("read_path_quiz", { p_item: id });

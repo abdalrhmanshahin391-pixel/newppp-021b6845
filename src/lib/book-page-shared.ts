@@ -47,7 +47,7 @@ async function take(
   shelf: Shelf,
   key: string,
   translate: boolean,
-): Promise<{ blocks: PageBlock[] | null; mine: boolean; stopped: boolean } | null> {
+): Promise<{ blocks: PageBlock[] | null; mine: boolean; busy: boolean } | null> {
   try {
     const { data, error } = await shelf.rpc("translation_take", {
       p_lang: shelf.lang,
@@ -59,13 +59,12 @@ async function take(
     const taken = data as {
       texts?: Record<string, string>;
       mine?: string[];
-      stopped?: string | null;
+      busy?: string[];
     };
     return {
       blocks: taken.texts?.[key] ? readBody(taken.texts[key]) : null,
       mine: Boolean(taken.mine?.includes(key)),
-      // A kept page that cannot be read is not waited for either.
-      stopped: Boolean(taken.stopped || taken.texts?.[key]),
+      busy: Boolean(taken.busy?.includes(key)),
     };
   } catch {
     return null;
@@ -92,7 +91,7 @@ export async function claimSharedPage(
     const taken = await take(shelf, key, true);
     if (taken?.blocks) return { blocks: taken.blocks };
     if (taken?.mine) break;
-    if (!taken || taken.stopped || waited >= WAIT_MS) return alone;
+    if (!taken?.busy || waited >= WAIT_MS) return alone;
     await sleep(WAIT_STEP_MS);
   }
   return {
@@ -105,6 +104,7 @@ export async function claimSharedPage(
           p_lang: shelf.lang,
           p_texts: good ? { [key]: body } : {},
           p_failed: good ? [] : [key],
+          p_unanswered: [],
           p_input: 0,
           p_cached: 0,
           p_output: 0,

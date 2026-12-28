@@ -15,7 +15,7 @@ export type ExplanationLanguage = "automatic" | "ar" | "en" | (string & {});
 
 /** The choices a learner is shown: as they speak, their own language, and English beside it. */
 export function explanationChoices(learner: string): ExplanationLanguage[] {
-  return [...new Set(["automatic", learner, "en"])];
+  return learner === "en" ? ["automatic", "ar", "en"] : [...new Set(["automatic", learner, "en"])];
 }
 
 /** What a call understands. */

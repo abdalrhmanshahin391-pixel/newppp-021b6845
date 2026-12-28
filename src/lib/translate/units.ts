@@ -280,6 +280,26 @@ export function wordsDoc(words: readonly StopWord[], sentences: readonly StopSen
   return docOf(units(words.slice(0, FIRST_ITEMS), []), units(words.slice(FIRST_ITEMS), sentences));
 }
 
+// ---- a film stop's clips --------------------------------------------------------------------------
+
+type ClipTexts = { en: string; ar: string; target: string; target_ar: string; context_ar: string };
+
+/** The clips with their Arabic lines passed through `visit`; the lines of the film stay. */
+export function mapClips<T extends ClipTexts>(clips: readonly T[], visit: Visit): T[] {
+  const say = (ar: string, of?: string) => (hasArabic(ar) ? visit(ar, of || undefined, of) : ar);
+  return clips.map((clip) => ({
+    ...clip,
+    ar: say(clip.ar, clip.en),
+    target_ar: say(clip.target_ar, clip.target),
+    context_ar: say(clip.context_ar),
+  }));
+}
+
+export function clipsDoc(clips: readonly ClipTexts[]): Doc {
+  const units = (some: readonly ClipTexts[]) => collect((visit) => mapClips(some, visit));
+  return docOf(units(clips.slice(0, FIRST_ITEMS)), units(clips.slice(FIRST_ITEMS)));
+}
+
 // ---- a quiz's explanations, and a lesson's exercises --------------------------------------------
 
 /** The French, Spanish and Armenian quizzes keep an explanation in Arabic, then English under it. */

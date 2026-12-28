@@ -15,7 +15,10 @@ function table() {
       if (row?.body) return { data: { texts: { [key]: row.body }, mine: [] }, error: null };
       const mine = Boolean(args.p_translate) && (!row || row.free);
       if (mine) rows.set(id, { body: null, free: false });
-      return { data: { texts: {}, mine: mine ? [key] : [] }, error: null };
+      return {
+        data: { texts: {}, mine: mine ? [key] : [], busy: mine ? [] : [key] },
+        error: null,
+      };
     }
     for (const [key, body] of Object.entries(args.p_texts as Record<string, string>))
       rows.set(`${String(args.p_lang)} ${key}`, { body, free: false });

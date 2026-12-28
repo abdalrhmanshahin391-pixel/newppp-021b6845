@@ -156,7 +156,12 @@ export const bookTranslatePage = createServerFn({ method: "POST" })
           const started = Date.now();
           let answer = await ask(fetch);
           // An answer in the wrong language, cut off or half a page is asked for once more, unpaid.
-          if (data.learner !== "ar" && answer.wrong && Date.now() - started < 20_000) {
+          if (
+            data.learner !== "ar" &&
+            answer.wrong &&
+            answer.wrong !== "copied" &&
+            Date.now() - started < 20_000
+          ) {
             meter.discardLast();
             answer = await ask(fetch);
           }

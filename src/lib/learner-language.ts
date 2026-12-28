@@ -154,17 +154,3 @@ export function learnerText(ar: string, en: string): string {
     return ar;
   }
 }
-
-/** `lessonText` for the learner on this device, outside React. */
-export function learnerLessonText(
-  ar: string | null | undefined,
-  en: string | null | undefined,
-): string {
-  let learner: LearnerLanguage = "ar";
-  try {
-    learner = readLearnerLanguage(typeof localStorage === "undefined" ? null : localStorage);
-  } catch {
-    learner = "ar";
-  }
-  return lessonText(learner, ar, en);
-}

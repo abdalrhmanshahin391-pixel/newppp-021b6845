@@ -1015,7 +1015,8 @@ export function StudyPage({
               : tl("آخر تدريب", "Last practice")}
           </button>
         )}
-        {guide.allow_download && (
+        {/* The file is the page in Arabic: not for a learner who reads another language. */}
+        {guide.allow_download && (code === "ar" || code === "en") && (
           <button
             type="button"
             onClick={() => void download()}

@@ -30,7 +30,7 @@ test("a call is told Arabic or English; the choices are the learner's own langua
   assert.equal(settingsMessage("hi").data.explanationLanguage, "en");
   assert.deepEqual(explanationChoices("ar"), ["automatic", "ar", "en"]);
   assert.deepEqual(explanationChoices("hi"), ["automatic", "hi", "en"]);
-  assert.deepEqual(explanationChoices("en"), ["automatic", "en"]);
+  assert.deepEqual(explanationChoices("en"), ["automatic", "ar", "en"]);
   assert.equal(explanationLabel("hi", "en"), "हिन्दी");
 });
 

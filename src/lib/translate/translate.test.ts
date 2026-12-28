@@ -7,9 +7,11 @@ import { baseCode, searchLanguages, spokenLanguage, SPOKEN_LANGUAGES } from "./l
 import { checkTranslations, readTranslations, translationRequest } from "./prompt.ts";
 import { GROUP, textKey, translateUnits, type TranslateDeps } from "./translate.server.ts";
 import {
+  clipsDoc,
   exerciseUnits,
   filledWith,
   guideDoc,
+  mapClips,
   mapGuide,
   mapWords,
   questionsDoc,
@@ -100,6 +102,26 @@ test("a words stop asks for five words first, then the others and the sentences"
   const back = mapWords(words, [], filledWith(new Map([[first[0].id, "शब्द"]])));
   assert.equal(back.words[0].meaning, "शब्द");
   assert.equal(back.words[1].meaning, "كلمة 1");
+});
+
+test("a film stop: the Arabic lines change, the film's own lines stay", () => {
+  const clip = {
+    en: "Hold on!",
+    ar: "استنى!",
+    target: "hold on",
+    target_ar: "انتظر",
+    context_ar: "",
+  };
+  const { first } = clipsDoc([clip]);
+  assert.deepEqual(
+    first.map(({ ar, about }) => [ar, about]),
+    [
+      ["استنى!", "Hold on!"],
+      ["انتظر", "hold on"],
+    ],
+  );
+  const [shown] = mapClips([clip], filledWith(new Map([[first[0].id, "रुको!"]])));
+  assert.deepEqual([shown.en, shown.ar, shown.target_ar], ["Hold on!", "रुको!", "hold on"]);
 });
 
 test("quizzes and exercises: five questions first, German options never sent", () => {
@@ -195,16 +217,23 @@ function site(answer: (text: string, call: number) => string | undefined) {
   const claimed = new Set<string>();
   const calls: { tier: string; texts: string[] }[] = [];
   const spent = { output: 0 };
+  const unanswered: string[] = [];
+  let polls = 0;
   let stopped: string | null = null;
   const deps: TranslateDeps = {
     key: "test",
-    sleep: () => new Promise((done) => setTimeout(done, 1)),
+    sleep: () => {
+      polls += 1;
+      return new Promise((done) => setTimeout(done, 1));
+    },
     rpc: async (name, args) => {
       const id = (key: unknown) => `${args.p_lang}:${key}`;
       if (name === "translation_save") {
         for (const [key, text] of Object.entries(args.p_texts as Record<string, string>))
           kept.set(id(key), text);
-        for (const key of args.p_failed as string[]) claimed.delete(id(key));
+        for (const key of [...(args.p_failed as string[]), ...(args.p_unanswered as string[])])
+          claimed.delete(id(key));
+        unanswered.push(...(args.p_unanswered as string[]));
         spent.output += Number(args.p_output);
         return { data: null, error: null };
       }
@@ -213,11 +242,12 @@ function site(answer: (text: string, call: number) => string | undefined) {
         keys.filter((key) => kept.has(id(key))).map((key) => [key, kept.get(id(key))]),
       );
       const missing = keys.filter((key) => !kept.has(id(key)));
+      const busy = missing.filter((key) => claimed.has(id(key)));
       if (!args.p_translate || (stopped && missing.length))
-        return { data: { texts, mine: [], ...(stopped ? { stopped } : {}) }, error: null };
+        return { data: { texts, mine: [], busy, ...(stopped ? { stopped } : {}) }, error: null };
       const mine = missing.filter((key) => !claimed.has(id(key)));
       mine.forEach((key) => claimed.add(id(key)));
-      return { data: { texts, mine }, error: null };
+      return { data: { texts, mine, busy }, error: null };
     },
     fetch: (async (_url: string, init: RequestInit) => {
       const body = JSON.parse(String(init.body));
@@ -237,7 +267,16 @@ function site(answer: (text: string, call: number) => string | undefined) {
   };
   const run = (units: Unit[], translate = true) =>
     translateUnits(units, { target: mexican, taught: "German", userId: "u", translate }, deps);
-  return { run, deps, calls, kept, spent, stop: (why: string | null) => (stopped = why) };
+  return {
+    run,
+    deps,
+    calls,
+    kept,
+    spent,
+    unanswered,
+    polls: () => polls,
+    stop: (why: string | null) => (stopped = why),
+  };
 }
 const many = (count: number) => Array.from({ length: count }, (_, i) => unit(`نص ${i}`));
 
@@ -289,6 +328,21 @@ test("no room on the flexible tier: the ordinary one answers; no model at all: t
     throw new Error("down");
   }) as unknown as typeof fetch;
   assert.deepEqual(await down.run(many(2)), { texts: {}, missing: 2 });
+  // Being down is not the texts' fault, and nobody waits for a text no one is translating.
+  assert.equal(down.unanswered.length, 2);
+  assert.equal(down.polls(), 0);
+});
+
+test("a text that is the same in both languages is kept once the model says so twice", async () => {
+  const uzywa = site((text) =>
+    text === "مرحبا آنا" ? "Hallo, Anna!" : "Kein Problem, das mache ich gern!",
+  );
+  const done = await uzywa.run([
+    unit("مرحبا آنا", { about: "Hallo, Anna!" }),
+    unit("لا مشكلة", { about: "Kein Problem, das mache ich gern!" }),
+  ]);
+  assert.deepEqual(done.texts, { "مرحبا آنا": "Hallo, Anna!" });
+  assert.equal(done.missing, 1);
 });
 
 test("over the day's limit nothing is asked, and what was kept still shows", async () => {

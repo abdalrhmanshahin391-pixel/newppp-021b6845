@@ -20,9 +20,10 @@ import type { Unit } from "./units.ts";
 const CHAT_URL = "https://api.groq.com/openai/v1/chat/completions";
 /** Texts in one question to the model: few, so the first ones are back quickly. */
 export const GROUP = 8;
-const ASK_MS = 20_000;
+/** Both tiers, twice, end before the claim on the texts does (a minute, translation_take). */
+const ASK_MS = 12_000;
 /** How long a request waits for texts another learner's request is translating. */
-const WAIT_MS = 6_000;
+const WAIT_MS = 10_000;
 const WAIT_STEP_MS = 400;
 
 export type Rpc = (
@@ -41,7 +42,12 @@ export type Translated = {
   stopped?: Stopped;
 };
 
-type Taken = { texts?: Record<string, string>; mine?: string[]; stopped?: Stopped | null };
+type Taken = {
+  texts?: Record<string, string>;
+  mine?: string[];
+  busy?: string[];
+  stopped?: Stopped | null;
+};
 
 export type TranslateDeps = {
   /** The server's own client: the functions refuse a learner's. */
@@ -110,12 +116,13 @@ export async function translateGroup(
   target: SpokenLanguage,
   taught: string,
   deps: TranslateDeps,
-): Promise<{ texts: (string | null)[]; usage: EmithUsage }> {
+): Promise<{ texts: (string | null)[]; usage: EmithUsage; answered: boolean }> {
   const first = await ask(units, target, taught, false, deps);
   const { texts, problems } = checkTranslations(units, first.answers, target);
   let usage = add(NOTHING, first.usage);
   const failed = units.map((_, i) => i).filter((i) => problems[i]);
-  if (!failed.length || !first.usage) return { texts, usage };
+  const answered = Boolean(first.usage);
+  if (!failed.length || !answered) return { texts, usage, answered };
   // An answer to a question is only different from the others beside them: ask for all of them.
   const choices = new Set(failed.map((i) => units[i].choice).filter((c) => c !== undefined));
   const again = units
@@ -135,14 +142,17 @@ export async function translateGroup(
     target,
   );
   again.forEach((at, i) => {
-    if (checked.texts[i]) texts[at] = checked.texts[i];
+    // Given back as it is twice, and short: it is the same in both languages ("Hallo, Anna!").
+    const same = checked.problems[i] === "copied" && second.answers[i]!.split(" ").length <= 4;
+    const text = same ? second.answers[i] : checked.texts[i];
+    if (text) texts[at] = text;
   });
   if (texts.some((text) => !text))
     deps.log?.(
       "Translation: texts not kept",
       `${target.code} ${checked.problems.filter(Boolean).join(",")}`,
     );
-  return { texts, usage };
+  return { texts, usage, answered };
 }
 
 /**
@@ -176,8 +186,6 @@ export async function translateUnits(
     if (error) throw new Error(String((error as { message?: unknown }).message ?? error));
     return (data ?? {}) as Taken;
   };
-  const left = () => [...byKey].filter(([, unit]) => !texts[unit.id]).map(([key]) => key);
-
   const taken = await take([...byKey.keys()], options.translate);
   keep(taken.texts);
   const mine = (taken.mine ?? []).filter((key) => byKey.has(key));
@@ -206,7 +214,8 @@ export async function translateUnits(
       const { error } = await deps.rpc("translation_save", {
         p_lang: options.target.code,
         p_texts: saved,
-        p_failed: failed,
+        p_failed: done.answered ? failed : [],
+        p_unanswered: done.answered ? [] : failed,
         p_input: done.usage.input,
         p_cached: done.usage.cached,
         p_output: done.usage.output,
@@ -218,16 +227,14 @@ export async function translateUnits(
   );
 
   // Texts another request is translating at this moment.
-  if (options.translate && !taken.stopped) {
-    const sleep = deps.sleep ?? ((ms) => new Promise<void>((done) => setTimeout(done, ms)));
-    const tried = new Set(mine);
-    for (let waited = 0; waited < WAIT_MS; waited += WAIT_STEP_MS) {
-      const others = left().filter((key) => !tried.has(key));
-      if (!others.length) break;
-      await sleep(WAIT_STEP_MS);
-      keep((await take(others, false)).texts);
-    }
+  let busy = options.translate ? (taken.busy ?? []) : [];
+  const sleep = deps.sleep ?? ((ms) => new Promise<void>((done) => setTimeout(done, ms)));
+  for (let waited = 0; busy.length && waited < WAIT_MS; waited += WAIT_STEP_MS) {
+    await sleep(WAIT_STEP_MS);
+    const now = await take(busy, false);
+    keep(now.texts);
+    busy = now.busy ?? [];
   }
-  const missing = left().length;
+  const missing = wanted.filter((unit) => !texts[unit.id]).length;
   return { texts, missing, ...(missing && taken.stopped ? { stopped: taken.stopped } : {}) };
 }
