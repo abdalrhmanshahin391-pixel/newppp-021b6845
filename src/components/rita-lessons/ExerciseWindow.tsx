@@ -24,6 +24,7 @@ import {
   questionTexts,
   sectionTitle,
 } from "./seen-texts";
+import { taughtOf } from "@/lib/translate/units";
 import type { SeenTexts } from "./useSeenTexts";
 import { textLanguage } from "./text-language";
 
@@ -258,7 +259,11 @@ function WindowHeader({
   const section = step.section;
   const progress = step.item_count ? (step.item_number - 1) / step.item_count : 1;
   const title =
-    texts.say(section?.title_ar, section?.title_en || section?.title, section?.title) ||
+    texts.say(
+      section?.title_ar,
+      section?.title_en || section?.title,
+      taughtOf(section?.title_ar, section?.title),
+    ) ||
     section?.title ||
     lt("تمرين", "Practice");
   // On its way with the question under it: its place stays empty rather than change its words.

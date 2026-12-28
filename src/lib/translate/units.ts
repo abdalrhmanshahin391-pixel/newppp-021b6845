@@ -31,7 +31,7 @@ const ARABIC = /[\u0600-\u06ff]/;
 export const hasArabic = (text: string | null | undefined): boolean => ARABIC.test(text ?? "");
 
 /** The taught text beside an Arabic one that is its meaning; a note names taught words of its own. */
-const taughtOf = (arabic: unknown, taught: unknown): string | undefined =>
+export const taughtOf = (arabic: unknown, taught: unknown): string | undefined =>
   typeof arabic === "string" &&
   typeof taught === "string" &&
   !/(?!\p{Script=Arabic})\p{L}/u.test(arabic) &&
@@ -386,7 +386,7 @@ export function exerciseUnits(content: unknown): Unit[][] {
         if (hasArabic(string(ar))) visit(string(ar), english(en), about);
       };
       if (section === sections[0]) say(lesson.intro_ar, lesson.intro_en);
-      say(section.title_ar, section.title_en, string(section.title) || undefined);
+      say(section.title_ar, section.title_en, taughtOf(section.title_ar, section.title));
       // The rule shown before the questions, its small table and its examples.
       const explain = (section.explain ?? {}) as Record<string, unknown>;
       say(explain.rule_ar, explain.rule_en);

@@ -2,7 +2,7 @@
  * The texts of a quiz or an exercise in the learner's language, one by one as they come on the
  * screen (useSeenTexts.ts). Pure: which texts to ask for, and what shows for each.
  */
-import { hasArabic, unitId } from "../../lib/translate/units.ts";
+import { hasArabic, taughtOf, unitId } from "../../lib/translate/units.ts";
 import type { Feedback, LessonStep } from "../../lib/rita-lesson-engine.ts";
 
 /** A text to ask for: as it is on the page, and the name its translation comes back under. */
@@ -90,7 +90,14 @@ export function exerciseOptions(code: string, item: LessonStep["item"]): Wanted[
 }
 
 export const sectionTitle = (code: string, section: LessonStep["section"] | undefined): Wanted[] =>
-  section ? wanted(code, section.title_ar, section.title_en || section.title, section.title) : [];
+  section
+    ? wanted(
+        code,
+        section.title_ar,
+        section.title_en || section.title,
+        taughtOf(section.title_ar, section.title),
+      )
+    : [];
 
 /** Everything in the learner's language on the screen of one question. */
 export function questionTexts(code: string, { item, section }: LessonStep): Wanted[] {

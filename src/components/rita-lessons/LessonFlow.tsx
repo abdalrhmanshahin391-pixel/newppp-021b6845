@@ -7,6 +7,7 @@ import { useEffect, useMemo, useState, type ReactNode } from "react";
 import type { LessonRunHandle } from "./useLessonRun";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { explainTexts, wanted } from "./seen-texts";
+import { taughtOf } from "@/lib/translate/units";
 import { LessonCardSave } from "./LessonCardSave";
 import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "./ArmenianSound";
 import { armenianText } from "@/lib/armenian";
@@ -446,7 +447,7 @@ type Part = SeenLessonPart & { id: string; index: number };
 const partTitle = (
   texts: LessonRunHandle["texts"],
   { title, title_ar, title_en }: NonNullable<LessonStep["section"]>,
-) => texts.say(title_ar, title_en || title, title) || title;
+) => texts.say(title_ar, title_en || title, taughtOf(title_ar, title)) || title;
 
 /** Where a run's explained parts are kept for this tab (not a `rita_` key: never synced). */
 const SEEN_PREFIX = "uzy_lesson_seen_";
