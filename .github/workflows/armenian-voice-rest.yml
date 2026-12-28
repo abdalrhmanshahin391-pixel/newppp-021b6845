@@ -1,22 +1,16 @@
 name: Armenian voice, the rest
-# Temporary, on this branch only: the parts that ran out of memory in the full recording.
+# Temporary, on this branch only: joins the parts of the full recording and of its repeats.
 on:
   push:
     branches: [claude/project-thread-80fyib]
     paths: [".github/workflows/armenian-voice-rest.yml"]
 permissions:
-  contents: read
+  contents: write
   actions: read
-env:
-  PARTS: 80
 jobs:
-  record:
+  last:
     runs-on: ubuntu-24.04
-    timeout-minutes: 340
-    strategy:
-      fail-fast: false
-      matrix:
-        part: [14, 34, 54, 74]
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,17 +35,60 @@ jobs:
           python -m venv second && second/bin/pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           second/bin/pip install -q "nemo_toolkit[asr]" soundfile
           node scripts/voice-library/texts.mjs > voice-texts.json
-      - name: First readings, what the listeners hear, and the doubtful ones again
+      - env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -o pipefail
-          part="voice-texts.json ${{ matrix.part }} $PARTS"
+          mkdir out
+          for run in 52327105284 52353114958 52353919975; do
+            gh run download $run --pattern 'voice-*' --dir "got-$run" --repo ${{ github.repository }}
+            cp got-$run/*/* out/
+          done
+          ls out/voice-*.json | wc -l
+          python - <<'PY'
+          import glob, json
+          have = {k.split("/")[1] for f in glob.glob("out/voice-*.json") for k in json.load(open(f))}
+          rest = [[k, t] for k, t in json.load(open("voice-texts.json"))["hy"] if k not in have]
+          print("== recorded", len(have), "missing", len(rest), [t for _, t in rest])
+          json.dump({"hy": rest}, open("rest.json", "w"))
+          PY
+          part="rest.json 0 1"
           here=scripts/voice-library/armenian
-          for take in 0 1 2 3; do python $here/read.py $part $take; done
-          second/bin/python $here/second.py $part 2>&1 | tail -3
-          for take in 4 5 6; do python $here/read.py $part $take; done
-          second/bin/python $here/second.py $part 2>&1 | tail -3
-          python $here/pack.py $part out
+          for take in 0 1 2 3; do python $here/read.py $part $take | grep "=="; done
+          second/bin/python $here/second.py $part 2>&1 | tail -1
+          for take in 4 5 6 7 8 9; do python $here/read.py $part $take | grep "=="; done
+          second/bin/python $here/second.py $part 2>&1 | tail -1
+          python $here/pack.py $part last
+          for kind in voice doubts sum; do mv last/$kind-00.json last/$kind-99.json; done
       - uses: actions/upload-artifact@v4
         with:
-          name: voice-${{ matrix.part }}
-          path: out
+          name: last
+          path: last
+  keep:
+    needs: last
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out
+          for run in 52327105284 52353114958 52353919975; do
+            gh run download $run --pattern 'voice-*' --dir "got-$run" --repo ${{ github.repository }}
+            cp got-$run/*/* out/
+          done
+          ls out/voice-*.json | wc -l
+          gh run download ${{ github.run_id }} --name last --dir last --repo ${{ github.repository }}
+          cp last/* out/
+          python3 scripts/voice-library/index.py out
+          node scripts/voice-library/pack.mjs out
+          ls -la out/clips-hy.bin; sha256sum out/clips-hy.bin public/voice/hy.txt
+          gh release upload shadowing-voice-v1 out/clips-hy.bin --clobber --repo ${{ github.repository }}
+          gzip -9c public/voice/hy.txt | base64 -w 200 | sed 's/^/LIST /'
+          gzip -9c out/doubts.json | base64 -w 200 | sed 's/^/DOUBT /'
