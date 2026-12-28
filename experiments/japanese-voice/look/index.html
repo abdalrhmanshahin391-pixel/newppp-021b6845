@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>عينات الصوت الياباني</title>
+<meta name="claude:search" content="Listening page for comparing Japanese voices: the same Japanese words and sentences, each with a play button for every voice, the kana reading over the kanji, a line that shows where the pitch rises and falls, the sound in Latin letters and the meaning in Arabic. Pink header with a large pitch line over Japanese lettering. Also: voice comparison, TTS samples, pitch accent, pronunciation test.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;900&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c0f1a);--ink:light-dark(#2b1026,#fbeaf3);--soft:light-dark(#735a6c,#cbaabd);--line:light-dark(#efd9e4,#452a3d);--field:light-dark(#f7a8c4,#6d2350);--on-field:light-dark(#2b1026,#ffeaf4);--red:light-dark(#b0124f,#ff94b8);--on:light-dark(#fff,#2b0a1a);--wash:light-dark(#fff1f6,#2a1725)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+header,main{padding-inline:max(5vw,16px)}
+.in{max-width:1080px;margin:auto}
+header{background:var(--field);color:var(--on-field);overflow:clip;padding-block:30px 28px}
+.big{direction:ltr;display:flex;justify-content:flex-start;margin:0 0 18px;font:900 clamp(46px,14.5vw,150px)/1.15 "Zen Kaku Gothic New",sans-serif}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 6px}
+p{margin:0;max-width:66ch}
+[hidden]{display:none!important}
+button{font:inherit;color:inherit;cursor:pointer;min-height:48px}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.m{border-top:.055em solid transparent;border-right:.055em solid transparent;padding-top:.04em}
+.m.h{border-top-color:currentColor}.m.d{border-right-color:currentColor}
+#voices{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));margin:26px 0 8px;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+#voices button{border:0;border-inline-start:1px solid var(--line);background:none;padding:16px;text-align:start;display:grid;gap:2px;align-content:start}
+#voices button:first-child{border-inline-start:0}
+#voices b{font-size:20px;line-height:1.25}
+#voices small{font-size:14px;color:var(--soft);line-height:1.45}
+#voices em{font-style:normal;font-weight:600;color:var(--red);margin-top:6px;font-size:15px}
+#voices .now{background:var(--wash)}
+h2{font-size:22px;margin:34px 0 4px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 20px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.ja{font:500 24px/1.9 "Zen Kaku Gothic New",sans-serif;direction:ltr;text-align:right}
+rt{font-size:13px;color:var(--soft)}
+.pitch{direction:ltr;display:flex;justify-content:flex-end;color:var(--red);font:500 15px/1.3 "Zen Kaku Gothic New",sans-serif;margin:2px 0 4px}
+.pitch .m{border-width:2px;padding-inline:1px}
+.lat{direction:ltr;text-align:right;color:var(--red);font-size:15px}
+.ar{color:var(--soft)}
+.plays{display:flex;gap:8px}
+.plays button{border:1.5px solid var(--red);color:var(--red);background:none;border-radius:999px;padding:0 14px;min-width:72px;font-weight:600;font-size:15px}
+.plays .now{background:var(--red);color:var(--on)}
+#say{color:var(--soft)}#say:not(:empty){padding:12px 0}
+.note{margin:36px 0 56px;padding:20px;background:var(--wash);border-radius:18px;display:grid;gap:10px}
+@media(max-width:760px){#voices{grid-template-columns:minmax(0,1fr)}#voices button{border-inline-start:0;padding:12px 16px}#voices button+button{border-top:1px solid var(--line)}.row{grid-template-columns:minmax(0,1fr)}.plays button{flex:1;min-width:0;padding:0 4px}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<p class="big" lang="ja" aria-hidden="true"><span class="m">は</span><span class="m h">じ</span><span class="m h">め</span><span class="m h d">ま</span><span class="m">し</span><span class="m">て</span></p>
+<h1>اختار صوت الياباني</h1>
+<p>نفس الكلمات والجمل من دروسك بكل صوت. اضغط على اسم الصوت جنب أي كلمة. الخط فوق الحروف بيورجيك وين النغمة بتطلع ووين بتنزل.</p>
+</div></header>
+<main><div class="in">
+<div id="voices"></div>
+<p id="say" role="status">عم تتحمّل الأصوات…</p>
+<h2>جمل</h2>
+<div id="s"></div>
+<h2>كلمات</h2>
+<div id="w"></div>
+<div class="note"><b>شو تسمع</b><p>اسأل حالك: أي صوت بتقدر تسمعه ساعات وانت بتدرس، وأي صوت حروفه أوضح بالكلمات القصيرة.</p><p id="facts"></p><p id="credit" class="ar"></p></div>
+</div></main>
+<script>
+{
+const $=i=>document.getElementById(i),player=new Audio();
+let queue=[],mark=[];
+const clear=()=>{mark.forEach(e=>e.classList.remove('now'));mark=[]};
+const stop=()=>{queue=[];player.pause();clear()};
+const next=()=>{clear();const c=queue.shift();if(!c)return;mark=[c.b,c.v].filter(Boolean);mark.forEach(e=>e.classList.add('now'));player.src=c.u;player.play().catch(()=>{clear();$('say').textContent='ما طلع صوت. اضغط مرة ثانية.'})};
+player.onended=()=>setTimeout(next,queue.length?350:0);
+const go=list=>{stop();$('say').textContent='';queue=list;next()};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+fetch('clips.json').then(r=>r.json()).then(d=>{
+  const buttons={};
+  $('voices').style.setProperty('--n',d.voices.length);
+  d.voices.forEach(v=>buttons[v.id]=[]);
+  d.texts.forEach(t=>{
+    const row=el('div','row'),a=el('div'),p=el('div','plays'),ja=el('div','ja');ja.lang='ja';
+    t.pieces.forEach(([w,r])=>{if(!r)return ja.append(w);const u=el('ruby','',w);u.append(el('rt','',r));ja.append(u)});
+    a.append(ja);
+    if(t.pitch){const q=el('div','pitch');q.lang='ja';t.pitch.forEach(([k,c])=>q.append(el('span','m '+c,k)));a.append(q)}
+    a.append(el('div','lat',t.lat),el('div','ar',t.ar));
+    d.voices.forEach(v=>{
+      const u=URL.createObjectURL(new Blob([Uint8Array.from(atob(t.mp3[v.id]),c=>c.charCodeAt(0))],{type:'audio/mpeg'}));
+      const b=el('button','',v.short);b.setAttribute('aria-label','اسمع '+t.text+' بصوت '+v.name);
+      b.onclick=()=>b.classList.contains('now')?stop():go([{b,u}]);
+      buttons[v.id].push({b,u,k:t.kind});p.append(b)});
+    row.append(a,p);$(t.kind).append(row)});
+  d.voices.forEach(v=>{const b=el('button');b.append(el('b','',v.name),el('small','',v.about),el('em','','اسمع الجمل كلها'));
+    b.onclick=()=>b.classList.contains('now')?stop():go(buttons[v.id].filter(x=>x.k==='s').map(x=>({b:x.b,u:x.u,v:b})));$('voices').append(b)});
+  $('facts').textContent=d.facts;$('credit').textContent=d.credit||'';$('say').textContent='';
+}).catch(()=>{$('say').textContent='ما تحمّلت الأصوات. حدّث الصفحة.'});
+}
+</script>
+</body>
+</html>
