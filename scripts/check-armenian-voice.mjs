@@ -213,6 +213,8 @@ for (const [name, engine, device] of DEVICES) {
   await tab.evaluate((i) => window.__go(i), WORDS.length);
   await tab.waitForTimeout(30);
   got.sentence = await tap(tab);
+  // It is kept just after it starts: closing the page at that moment would lose it.
+  await kept(tab, 5);
   await tab.close();
 
   // The next visit: the voice is on the device and only has to be opened. A kept word is instant.
@@ -264,6 +266,7 @@ for (const [name, engine, device] of DEVICES) {
   // A new visit whose very first tap is a new word.
   tab = await open([`${WORDS[0]}ներ`]);
   got.firstOfVisit = await tap(tab);
+  await kept(tab, 8);
   await tab.close();
 
   // A word tapped in a conversation or a book: it is made while the learner reads the meaning.
