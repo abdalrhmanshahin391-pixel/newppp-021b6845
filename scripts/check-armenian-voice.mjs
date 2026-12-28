@@ -28,6 +28,8 @@ const entry = `
 import React from 'react';
 import {createRoot} from 'react-dom/client';
 import {CardListen} from './src/components/rita-study/CardListen';
+import {preparePhrase,speakPhrase} from './src/lib/phrase-cache';
+window.__phrase={preparePhrase,speakPhrase};
 const cards=window.__cards;
 function Page(){const [at,go]=React.useState(0);window.__go=go;
 return <main style={{fontFamily:'system-ui',padding:20,maxWidth:560,margin:'0 auto'}}><div className="st-deck" style={{position:'relative'}}>
@@ -245,6 +247,24 @@ for (const [name, engine, device] of DEVICES) {
   // A new visit whose very first tap is a new word.
   tab = await open([`${WORDS[0]}ներ`]);
   got.firstOfVisit = await tap(tab);
+  await tab.close();
+
+  // A word tapped in a conversation or a book: it is made while the learner reads the meaning.
+  tab = await open(["տուն"]);
+  got.phrase = await tab.evaluate(async (word) => {
+    window.__phrase.preparePhrase(word, "hy-AM");
+    await new Promise((go) => setTimeout(go, 6000));
+    const from = performance.now();
+    let start = 0;
+    const heard = await window.__phrase.speakPhrase(word, "hy-AM", 0.95, () => {
+      start = performance.now();
+    });
+    return { heard, wait: (start - from) / 1000 };
+  }, "ծիրանենի");
+  assert.ok(
+    got.phrase.wait < 0.5,
+    `${name}: a tapped word is ready (${JSON.stringify(got.phrase)})`,
+  );
   await tab.close();
 
   // Mobile data that says so: the big file is not sent for, and the card says why.
