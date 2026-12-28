@@ -7,6 +7,10 @@ voices says them best. It garbles a word that stands alone, so the page has it s
 (LEAD in src/lib/voice/phonemes.ts). This model takes one more input for that, `from`: the symbol to
 start the sound at. Everything before it is only thought through, not turned into sound, which is
 where nearly all the time goes.
+
+The part that draws the sound evens each of its layers over the whole line (instance normalisation), so a
+line begun later came out different, and worse. Here each layer keeps the mean and spread it had, on
+average, over the lines below: then a word sounds the same whether its lead is drawn or not.
 """
 import json
 import pathlib
@@ -26,6 +30,83 @@ from kokoro_weights import BASE
 # The direction of a silent point is 0/0 in the exported model (see export_engine.py).
 _atan2 = torch.atan2
 torch.atan2 = lambda y, x: _atan2(y, torch.where((x == 0) & (y == 0), torch.ones_like(x), x))
+
+
+# Lesson words and sentences as phonemesOf() writes them, to take the average over.
+LEAD = "himˈa mˌiasˈin asˈum enkʰ hˌajeɾˈen bˈarə, "
+WORDS = """
+mˌiasˈin.
+kitʰˈar.
+jeʁbˈajr.
+aʃˈun.
+arxxˈiv.
+hˌiʃoʁutʰjˈun.
+seʁmˈel.
+jˌerkɾaʃˈarʒ.
+əzbosˈankʰ.
+əndhˌanɾaʦʰnˈel.
+xxnamˈoʁ.
+xxˌavaɾˈum.
+aʁvˈor.
+haʃvˈiʧʰ.
+vˌerʦanˈel.
+""".split("\n")[1:-1]
+LINES = """
+baɾˈi lˈujs, tikˈin mˌaɾiˈam.
+nəɾˌankʰ mˈeʦ tˈun unˈen.
+ənkeɾˈoʤs tˈunə kˌajaɾanˈi mˈot ˈe.
+təveʦʰˈi, talˈis ˈem, kətˈam.
+na ajsˈor ʧʰˈi ˌaʃxxatˈum.
+nˌeɾeʦʰˈekʰ, jes ʃˈat ˈem əʃtapˈum.
+tˌatikˈi tˈortʰə ʃˈat hamˈeʁ ˈer.
+na ɡanɡˈur mazˈer jˈev kanˈaʧʰ aʧʰkʰˈeɾ unˈi.
+mˈer dəpɾoʦʰˈum hˌamazɡˈest ʧʰəkˈar.
+fˈilmə jerkˈaɾ eɾ ˈu ʣˌanʣɾalˈi.
+ˈinʣ mi əspitˈak ʦəɾˈar təvˈekʰ.
+jes kəmnajˈi, bˈajʦʰ ɡˈorʦ unˈem.
+ʧʰəɡitˈem, tʰˈe ˈinʧʰ asˈel.
+ʧˌanaparhˈi jerkˈu koʁmˈum ˌaɾevˌaʦaʁiknˈeɾ eˈin aʧˈum.
+ajsˈor jes ɡˌerhoɡnˈaʦ ˈem.
+kʰamˈin vˌeɾakanɡnvˈoʁ resˈurs ˈe.
+""".split("\n")[1:-1]
+
+
+class Steady(torch.nn.Module):
+    """An instance normalisation that uses the mean and spread it was shown before."""
+
+    def __init__(self, seen):
+        super().__init__()
+        mean, spread = (torch.stack(part).mean(0) for part in zip(*seen))
+        self.register_buffer("mean", mean)
+        self.register_buffer("spread", spread)
+
+    def forward(self, x):
+        return (x - self.mean) / self.spread
+
+
+def steady(model, voice):
+    """Shows the sound-drawing part the lines, and fixes what each of its layers saw."""
+    seen = {}
+
+    def look(name):
+        def hook(layer, given):
+            x = given[0]
+            seen.setdefault(name, []).append((x.mean(2, keepdim=True), torch.sqrt(x.var(2, keepdim=True, unbiased=False) + layer.eps)))
+        return hook
+
+    layers = {name: layer for name, layer in model.decoder.named_modules() if isinstance(layer, torch.nn.InstanceNorm1d)}
+    hooks = [layer.register_forward_pre_hook(look(name)) for name, layer in layers.items()]
+    for line in [*(LEAD + word for word in WORDS), *LINES]:
+        symbols = [model.vocab[s] for s in line if s in model.vocab]
+        with torch.no_grad():
+            model.forward_with_tokens(torch.LongTensor([[0, *symbols, 0]]), voice[len(symbols) - 1], 1.0)
+    for hook in hooks:
+        hook.remove()
+    for name, layer in layers.items():
+        assert torch.all(layer.weight == 1) and torch.all(layer.bias == 0), name
+        parent, _, last = name.rpartition(".")
+        setattr(model.decoder.get_submodule(parent), last, Steady(seen[name]))
+    print("steady layers:", len(layers))
 
 
 class FromHere(torch.nn.Module):
@@ -70,8 +151,8 @@ def shrink(path):
             continue
         scale = np.maximum(np.abs(value).reshape(value.shape[0], -1).max(1), 1e-9).astype(np.float32) / 127
         small = np.round(value / scale.reshape(-1, *[1] * (value.ndim - 1))).astype(np.int8)
-        kept += [numpy_helper.from_array(small, f"{table.name}_s8"), numpy_helper.from_array(scale, f"{table.name}_scale"), numpy_helper.from_array(np.zeros_like(scale, dtype=np.int8), f"{table.name}_zero")]
-        nodes.append(onnx.helper.make_node("DequantizeLinear", [f"{table.name}_s8", f"{table.name}_scale", f"{table.name}_zero"], [table.name], axis=0))
+        kept += [numpy_helper.from_array(small, f"{table.name}_small"), numpy_helper.from_array(scale, f"{table.name}_by"), numpy_helper.from_array(np.zeros_like(scale, dtype=np.int8), f"{table.name}_nought")]
+        nodes.append(onnx.helper.make_node("DequantizeLinear", [f"{table.name}_small", f"{table.name}_by", f"{table.name}_nought"], [table.name], axis=0))
         print("smaller:", table.name[:60], value.shape)
     del model.graph.initializer[:]
     model.graph.initializer.extend(kept)
@@ -93,14 +174,9 @@ if __name__ == "__main__":
     voices = [torch.load(hf_hub_download(BASE, f"voices/{name}.pt"), map_location="cpu", weights_only=True) for name in names]
     style = sum(voices) / len(voices)
     wrapped = FromHere(model).eval()
+    if "as-it-was" not in sys.argv:
+        steady(model, style)
     ids = torch.LongTensor([[0, *range(1, 40), 0]])
-    # Begun at the first symbol, it must say exactly what the original does.
-    torch.manual_seed(0)
-    before = plain.forward_with_tokens(ids, style[38], 1.0)
-    torch.manual_seed(0)
-    after = wrapped(ids, style[38], torch.tensor([0]))
-    assert torch.equal(before[1], after[1]) and before[0].shape == after[0].shape, (before[0].shape, after[0].shape)
-    print("from the start: same timing; loudest difference", float((before[0] - after[0]).abs().max()))
     full, small = out / "hy-full.onnx", out / "hy.onnx"
     torch.onnx.export(
         wrapped, (ids, style[38], torch.tensor([5])), str(full), opset_version=17,
@@ -109,7 +185,6 @@ if __name__ == "__main__":
     )
     quantize_dynamic(str(full), str(small), weight_type=QuantType.QUInt8)
     print("eight-bit:", round(small.stat().st_size / 1e6, 1), "MB")
-    small.with_name("hy-plain.onnx").write_bytes(small.read_bytes())
     shrink(str(small))
     print("smaller tables:", round(small.stat().st_size / 1e6, 1), "MB")
     kept = style[:130].squeeze(1).numpy()

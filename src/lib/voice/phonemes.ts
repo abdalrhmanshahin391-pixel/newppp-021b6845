@@ -42,7 +42,7 @@ const ARMENIAN: Record<string, string> = {
   tʃʰ: "ʧʰ",
   aɪ: "aj",
   ɹ: "ɾ",
-  χ: "x",
+  χ: "xx",
   ʀ: "ʁ",
 };
 /** Words the dictionary reads wrongly, with the right sounds (the same list as in make.py). */

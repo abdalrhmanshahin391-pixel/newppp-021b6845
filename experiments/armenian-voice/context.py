@@ -11,9 +11,9 @@ argv, sys.argv = sys.argv, sys.argv[:1]
 from common import letters, slips
 source = (pathlib.Path(__file__).parent / "light.py").read_text(encoding="utf-8")
 exec(source[source.index("JOINED ="): source.index("def letters")])
-WAYS["x"] = {"ɹ": "ɾ", "χ": "x"}
+WAYS["x"] = {"ɹ": "ɾ", "χ": "xx"}
 folder = pathlib.Path(argv[1])
-about = json.load(open(folder / "hy.json"))
+about = json.load(open(folder / "steady" / "hy.json"))
 vocab, style = about["vocab"], np.array(about["style"], dtype=np.float32) / about["scale"]
 known = lambda line: "".join(c for c in line if c in vocab)
 options = ort.SessionOptions(); options.intra_op_num_threads = 1
@@ -21,10 +21,25 @@ ears = AutoModel.from_pretrained(snapshot_download("ai-sage/GigaAM-Multilingual-
 words = [t for f in argv[2:4] for t in json.load(open(f, encoding="utf-8")) if t["kind"] == "w"]
 lead = known(sounds("Հիմա միասին ասում ենք հայերեն բառը", "x").rstrip(".") + ", ")
 alike = lambda t: letters(t).replace("թիուն", "թյուն").replace("թիւն", "թյուն")
-for file in ("hy-plain.onnx", "hy.onnx"):
-    session = ort.InferenceSession(str(folder / file), options, providers=["CPUExecutionProvider"])
-    for back in ((None, 20, 10, 4, 0) if file == "hy-plain.onnx" else (10, 0)):
-        out = pathlib.Path(argv[4]) / f"{file[:-5]}-{back}"
+everything = [t for f in argv[2:4] for t in json.load(open(f, encoding="utf-8"))]
+for file in sorted(folder.glob("*/hy.onnx")):
+    session = ort.InferenceSession(str(file), options, providers=["CPUExecutionProvider"])
+    print("==", file, round(file.stat().st_size / 1e6, 1), "MB")
+    file = file.parent.name
+    # The sentences, whole.
+    wrong = total = right = 0
+    lines = [t for t in everything if t["kind"] == "s"]
+    for n, item in enumerate(lines):
+        line = known(sounds(item["text"], "x"))
+        audio, _ = session.run(["waveform", "duration"], {"input_ids": np.array([[0, *[vocab[c] for c in line], 0]], dtype=np.int64), "style": style[len(line) - 1][None], "from": np.array([0], dtype=np.int64)})
+        sf.write("line.wav", audio, 24000)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "line.wav", "-af", "adelay=400,apad=pad_dur=0.4", "-ar", "16000", "-ac", "1", "ear.wav"], check=True)
+        with torch.no_grad():
+            heard = ears.transcribe("ear.wav", language="hy")["raw"].text or ""
+        wrong += slips(item["text"], heard); total += len(letters(item["text"])); right += alike(item["text"]) == alike(heard)
+    print(f"== {file} sentences: letters wrong {100 * wrong / total:.1f}%, right {right} of {len(lines)}", flush=True)
+    for back in ((None, 10, 4, 2, 1) if file == "steady" else (None, 20)):
+        out = pathlib.Path(argv[4]) / f"{file}-{back}"
         out.mkdir(parents=True, exist_ok=True)
         rows, spent = [], 0.0
         for n, item in enumerate(words):

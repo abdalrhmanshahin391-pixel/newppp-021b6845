@@ -13,6 +13,10 @@ jobs:
   engine:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        voice: [em_alex+am_michael+hm_psi, ef_dora+af_heart+hf_alpha+hf_alpha]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,6 +31,7 @@ jobs:
       - run: |
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro==0.9.4" "misaki[en]==0.9.4" soundfile numpy huggingface_hub "transformers<5" hydra-core omegaconf sentencepiece tqdm onnx onnxruntime
-          python scripts/voice-engine/export_armenian.py out af_heart+hf_alpha+hf_alpha
+          python scripts/voice-engine/export_armenian.py out/steady ${{ matrix.voice }}
+          python scripts/voice-engine/export_armenian.py out/as-it-was ${{ matrix.voice }} as-it-was
           python experiments/armenian-voice/pick.py
           python experiments/armenian-voice/context.py out texts.json fresh.json tried
