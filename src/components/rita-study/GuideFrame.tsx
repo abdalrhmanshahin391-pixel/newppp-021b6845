@@ -8,11 +8,12 @@ import {
   useState,
 } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { renderGuideHtml } from "@/lib/guides/guide-html";
+import { renderGuideHtml, type GuideHtmlOptions } from "@/lib/guides/guide-html";
 import { guideSlides, type GuideContent } from "@/lib/guides/guide-content";
 import { packPages, pageSlides, type GuidePart } from "@/lib/guides/guide-pages";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
+import { patchGuide } from "./guide-patch";
 
 type Ui = "en" | "ar";
 const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
@@ -96,12 +97,34 @@ export const GuideFrame = forwardRef<
     reveal?: boolean;
     /** Armenian: how the words are said shows under them (`data-sound` in the document). */
     sound?: boolean;
+    /** The learner's own language on the page (not for Arabic and English), see guide-html. */
+    reader?: GuideHtmlOptions["reader"];
+    /**
+     * Names the page. While it stays the same, new content is the same page in other words (its
+     * translations arrived) and is put in place, without drawing the frame again.
+     */
+    page?: string;
+    /** The learner's selection: its pieces keep their words until it is let go. */
+    hold?: Range | null;
+    /** The words of the page changed in place. */
+    onPatched?: () => void;
     onLoad?: (doc: Document) => void;
     /** Called (at most once per frame) when the reading place changes, with the sheet's y in view. */
     onScroll?: (readingY: number) => void;
   }
 >(function GuideFrame(
-  { content, title, reveal: arrive = false, sound = false, onLoad, onScroll },
+  {
+    content,
+    title,
+    reveal: arrive = false,
+    sound = false,
+    reader,
+    page,
+    hold = null,
+    onPatched,
+    onLoad,
+    onScroll,
+  },
   ref,
 ) {
   const scroller = useRef<HTMLDivElement | null>(null);
@@ -122,7 +145,12 @@ export const GuideFrame = forwardRef<
    * a page; then the pane is filled with as many parts as fit (guide-pages.ts).
    */
   const layout = useRef<Layout | null>(null);
-  const [pageTitles, setPageTitles] = useState<string[]>(() => slides.map((item) => item.title));
+  /** A slide's title for the switcher; nothing while its translation is on its way. */
+  const titleOf = (index: number) =>
+    reader?.waiting && reader.late.has(`slide${index + 1}`) ? "" : (slides[index]?.title ?? "");
+  const titleRef = useRef(titleOf);
+  titleRef.current = titleOf;
+  const [pageTitles, setPageTitles] = useState<string[]>(() => slides.map((_, i) => titleOf(i)));
   const [slide, setSlide] = useState(0);
   const current = useRef(0);
   const scrolled = useRef(onScroll);
@@ -140,9 +168,15 @@ export const GuideFrame = forwardRef<
       screen: true,
       draft: false,
       reveal: arrive,
+      reader,
       fontBase: `${origin}/fonts/guides/`,
     });
-  }, [arrive, content, learner]);
+  }, [arrive, content, learner, reader]);
+  /** What the frame was drawn from; a newer `html` of the same page is patched into it. */
+  const drawn = useRef({ page, html });
+  if (page === undefined || drawn.current.page !== page) drawn.current = { page, html };
+  const source = drawn.current.html;
+  const [, redraw] = useState(0);
 
   /** Where the sheet starts inside the scrolling box (it is centred when narrower). */
   const offsetX = () => {
@@ -299,7 +333,7 @@ export const GuideFrame = forwardRef<
     setPageTitles(
       pages.map((page) =>
         pageSlides(sizes, page)
-          .map((index) => slides[index]?.title ?? "")
+          .map((index) => titleRef.current(index))
           .filter(Boolean)
           .join(" · "),
       ),
@@ -310,7 +344,7 @@ export const GuideFrame = forwardRef<
         )
       : 0;
     showSlide(at >= 0 ? at : 0, false);
-  }, [showSlide, slides]);
+  }, [showSlide, slides.length]);
 
   paginateRef.current = paginate;
 
@@ -346,8 +380,8 @@ export const GuideFrame = forwardRef<
     current.current = 0;
     layout.current = null;
     setSlide(0);
-    setPageTitles(slides.map((item) => item.title));
-  }, [content, slides]);
+    setPageTitles(Array.from({ length: slides.length }, (_, i) => titleRef.current(i)));
+  }, [source, slides.length]);
 
   // A quick sideways flick of one finger turns the slide, only while the sheet is not zoomed (then
   // a sideways move has nothing to scroll). Selecting with a finger holds first, so it is slower.
@@ -495,10 +529,35 @@ export const GuideFrame = forwardRef<
   // The page may arrive already drawn by the server, and the frame can finish loading before
   // React listens: then hand over the document now (once per document).
   const handed = useRef<Document | null>(null);
+  const patched = useRef(onPatched);
+  patched.current = onPatched;
+  /** The drawing the document shows now ("" while a piece is held back by the selection). */
+  const shown = useRef("");
+  const patch = useCallback(() => {
+    const doc = frame.current?.contentDocument;
+    if (!doc || handed.current !== doc) return;
+    // Drawn from this very content (a new page is on its way into the frame), or already in it.
+    if (drawn.current.html === html || shown.current === html) return;
+    const result = patchGuide(doc, html, hold);
+    if (result === "other") {
+      drawn.current = { page, html };
+      redraw((n) => n + 1);
+      return;
+    }
+    shown.current = result === "held" ? "" : html;
+    if (result === "same") return;
+    measure();
+    paginateRef.current();
+    patched.current?.();
+  }, [hold, html, measure, page]);
+  useEffect(patch, [patch]);
   const handOver = () => {
     const doc = frame.current?.contentDocument;
     if (!doc || handed.current === doc || !doc.querySelector("[data-seg]")) return;
     handed.current = doc;
+    shown.current = source;
+    // Its translations may have come while the frame was loading.
+    patch();
     listen(doc);
     doc.documentElement.toggleAttribute("data-sounds", sound);
     if (slides.length > 1) doc.documentElement.dataset.slide = String(current.current);
@@ -567,7 +626,7 @@ export const GuideFrame = forwardRef<
         <iframe
           ref={frame}
           title={text(ui, `Lesson file: ${title}`, `ملف الدرس: ${title}`)}
-          srcDoc={html}
+          srcDoc={source}
           // No allow-scripts: the guide never runs code. Same origin so the page can read and set the
           // selection from outside. (Safari then runs no listener inside the frame at all, so all
           // input is taken by the layer below, which belongs to this page.)

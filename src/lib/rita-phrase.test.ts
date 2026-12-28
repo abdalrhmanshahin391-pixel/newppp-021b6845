@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import test from "node:test";
 import {
   allowRequest,
@@ -7,6 +8,7 @@ import {
   parseExplanation,
   ttsPlan,
 } from "./rita-phrase.ts";
+import { phrasePrompt } from "./rita-phrase-prompt.ts";
 
 test("one key for the same phrase however it is written", () => {
   assert.equal(normalizePhrase(" “Guten  Morgen”. "), "guten morgen");
@@ -72,4 +74,22 @@ test("explainFailureText names the real cause in Arabic", async () => {
   assert.match(explainFailureText("gateway_402"), /رصيد/);
   assert.match(explainFailureText("bad_reply"), /غير مفهوم/);
   assert.match(explainFailureText(undefined), /تعذّر تحميل الترجمة/);
+});
+
+test("the word window's Arabic and English prompts are what they were, byte for byte", () => {
+  const all = [undefined, "ar", "en"].flatMap((learner) =>
+    ([undefined, "fr", "es", "hy"] as const).map((learning) => phrasePrompt(learner, learning)),
+  );
+  const print = createHash("sha256").update(JSON.stringify(all)).digest("hex").slice(0, 16);
+  assert.equal(print, "2e5b0b597e6722b4");
+});
+
+test("the word window answers every other learner in their own language", () => {
+  const hindi = phrasePrompt("hi", undefined);
+  assert.match(hindi, /Hindi-speaking learners of German and English/);
+  assert.match(hindi, /every value is in Hindi, never Arabic or English\. .*Devanagari/);
+  const french = phrasePrompt("es-mx", "fr");
+  assert.match(french, /Mexican Spanish-speaking learners of French\./);
+  assert.match(french, /never vosotros/);
+  assert.doesNotMatch(french, /German|Guten/);
 });

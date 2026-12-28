@@ -4,6 +4,7 @@ import { toast } from "@/lib/toast";
 import { uiText } from "@/lib/ui-language";
 import type { StudyBridge } from "@/components/rita/RitaRealtimeV3";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { ACTION_INFO, actionLabel, type RitaAction } from "@/lib/study/study-actions";
 import {
   resolveReplyRequest,
@@ -54,6 +55,8 @@ export function useStudyRequests({
   const resolveReplyFn = useEmithServerFn(resolveReplyRequest);
   const replyTextFn = useEmithServerFn(studyExplainReplyText);
   const { value: language } = useExplanationLanguage();
+  // The page they select from is in this language, and "automatic" answers in it.
+  const { code: learner } = useLearnerLanguage();
   const [active, setActive] = useState<ActiveRequest | null>(null);
   const activeRef = useRef<ActiveRequest | null>(null);
   const timer = useRef<number | undefined>(undefined);
@@ -156,6 +159,7 @@ export function useStudyRequests({
         action,
         channel: request.channel,
         selection: { segIds: selection.segIds, exact: selection.exact, parts: selection.parts },
+        learner,
       };
       try {
         if (voice) {
@@ -182,9 +186,14 @@ export function useStudyRequests({
           return true;
         }
         bridge.post?.("you", `[${actionLabel(action)}] «${selection.exact.slice(0, 160)}»`);
-        const key = [lessonId, action, language, selection.segIds.join(","), selection.exact].join(
-          "\u0001",
-        );
+        const key = [
+          lessonId,
+          action,
+          language,
+          learner,
+          selection.segIds.join(","),
+          selection.exact,
+        ].join("\u0001");
         const known = answers.current.get(key);
         if (known) {
           bridge.post?.("rita", known);
@@ -209,7 +218,7 @@ export function useStudyRequests({
         return false;
       }
     },
-    [bridge, fail, language, lessonId, preview, resolveFn, textFn, update],
+    [bridge, fail, language, learner, lessonId, preview, resolveFn, textFn, update],
   );
 
   /**
@@ -247,11 +256,12 @@ export function useStudyRequests({
         quote: selection.exact,
         reply: selection.reply.slice(0, 12000),
         language,
+        learner,
         action,
       };
       const label = actionLabel(action);
       // The same tap on the same words shows the answer again, with no new request.
-      const key = ["reply", lessonId, action, language, selection.exact].join("\u0001");
+      const key = ["reply", lessonId, action, language, learner, selection.exact].join("\u0001");
       const known = voice ? undefined : answers.current.get(key);
       if (known) {
         bridge.post?.("you", `[${label}] «${selection.exact.slice(0, 160)}»`);
@@ -296,7 +306,7 @@ export function useStudyRequests({
         return false;
       }
     },
-    [bridge, fail, language, lessonId, preview, replyTextFn, resolveReplyFn, update],
+    [bridge, fail, language, learner, lessonId, preview, replyTextFn, resolveReplyFn, update],
   );
 
   const report = useCallback(
@@ -310,6 +320,7 @@ export function useStudyRequests({
             action: "report",
             channel: "text",
             selection,
+            learner,
             note: note || undefined,
           },
         });
@@ -323,7 +334,7 @@ export function useStudyRequests({
         return false;
       }
     },
-    [lessonId, preview, resolveFn],
+    [learner, lessonId, preview, resolveFn],
   );
 
   return {

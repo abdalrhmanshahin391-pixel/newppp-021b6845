@@ -48,7 +48,7 @@ export function LessonNotes({
   /** A word in Uzywa's answer: meaning and pronunciation. */
   onPhrase?: (phrase: string) => void;
 }) {
-  const { t: tl } = useLearnerLanguage();
+  const { t: tl, code: learner } = useLearnerLanguage();
   const askFn = useEmithServerFn(studyAskText);
   const { value: language } = useExplanationLanguage();
   const [draft, setDraft] = useState("");
@@ -78,6 +78,7 @@ export function LessonNotes({
           question,
           recent,
           language,
+          learner,
         },
       });
       if (!result.ok) {

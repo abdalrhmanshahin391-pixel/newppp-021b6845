@@ -3,11 +3,14 @@ import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { ASSISTANT_IDENTITY_PROMPT } from "@/lib/brand";
 import { resolveRequest } from "./study-request.functions";
-import { PRACTICE_FAILURE_TEXT, askPracticeModel } from "./study-practice";
+import { askPracticeModel, practiceFailureText } from "./study-practice";
 import { plainBoardReply, readBoardReply, readFirstBoardRow } from "./board-reply";
 import type { BoardStep } from "./whiteboard";
 import { MAX_REQUEST_SEGMENTS } from "./study-resolve";
-import { WHITEBOARD_DIRECTION as direction } from "./whiteboard-prompt";
+import { boardDirection, boardLanguage } from "./whiteboard-prompt";
+import { cleanLearnerLanguage } from "@/lib/learner-language";
+import { ExplanationCode, languageName, LearnerCode } from "@/lib/translate/answer-language";
+import { taughtName } from "@/lib/translate/prompt";
 import { getRequestHeader } from "@tanstack/react-start/server";
 import { languageFromCookie, pickText as say, type UiLanguage } from "@/lib/ui-language";
 
@@ -19,7 +22,9 @@ const input = z.object({
     exact: z.string().max(4000),
     parts: z.array(z.string().max(4000)).max(MAX_REQUEST_SEGMENTS).optional(),
   }),
-  language: z.enum(["ar", "en", "automatic"]),
+  language: ExplanationCode,
+  /** The learner's own language («لغتك»). */
+  learner: LearnerCode.default("ar"),
   index: z.number().int().min(0).max(2),
   previous: z.array(z.string().max(1200)).max(5),
   question: z.string().trim().max(300),
@@ -138,9 +143,12 @@ export const studyBoardStep = createServerFn({ method: "POST" })
             : say(ui, "Couldn't open the passage.", "تعذّر فتح الفقرة."),
       };
     const { quote, context: surrounding } = checked.resolved;
+    const language = boardLanguage(data.language, data.learner, data.question);
+    const spokenHere = language === "ar" || language === "en";
     // The board's voice takes from the same time as calls. Used up: stop before spending anything.
+    // It speaks Arabic and English: in another language the board is read, and takes no time.
     const { boardVoice } = await import("@/lib/free-talk.server");
-    const voice = await boardVoice(context.userId);
+    const voice = spokenHere ? await boardVoice(context.userId) : "off";
     if (voice === "over") return { ok: false, message: BOARD_TIME_OVER_TEXT, timeOver: true };
     const speaks = voice === "on";
     // Emith requests by the step's real tokens (emith-meter.server.ts), settled when it is done.
@@ -149,23 +157,22 @@ export const studyBoardStep = createServerFn({ method: "POST" })
     if (!meter.ok) return { ok: false, message: meter.message };
     const discardLast = meter.discardLast;
     let meteredFetch: typeof fetch = (url, init) => fetch(url, init);
-    const language =
-      data.language === "automatic"
-        ? data.question && !/[\u0600-\u06ff]/.test(data.question)
-          ? "en"
-          : "ar"
-        : data.language;
+    const failure = (reason: Parameters<typeof practiceFailureText>[0]) =>
+      practiceFailureText(reason, cleanLearnerLanguage(data.learner));
     const request = {
       key,
       fetch: (url: RequestInfo | URL, init?: RequestInit) => meteredFetch(url, init),
       onWasted: discardLast,
-      system: ASSISTANT_IDENTITY_PROMPT + "\n" + direction,
-      maxTokens: 2400,
+      system:
+        ASSISTANT_IDENTITY_PROMPT +
+        "\n" +
+        boardDirection(language, taughtName(checked.lesson.taught)),
+      maxTokens: spokenHere ? 2400 : 3600,
       plainReply: plainBoardReply,
       user: JSON.stringify({
         quote,
         surrounding,
-        language,
+        language: spokenHere ? language : languageName(language),
         goal: data.question
           ? "Answer the exact question about this section"
           : [
@@ -177,7 +184,7 @@ export const studyBoardStep = createServerFn({ method: "POST" })
         question: data.question,
       }),
     };
-    const heading = language === "en" ? "Passage explanation" : "شرح الفقرة";
+    const heading = language === "ar" ? "شرح الفقرة" : "Passage explanation";
     let showFirst!: (step: BoardStep | null) => void;
     const previewStep = new Promise<BoardStep | null>((resolve) => {
       showFirst = resolve;
@@ -195,7 +202,7 @@ export const studyBoardStep = createServerFn({ method: "POST" })
     }
     async function complete(): Promise<Completion> {
       const asked = await askPracticeModel({ ...request, onPartial });
-      if (!asked.ok) return { ok: false, message: PRACTICE_FAILURE_TEXT[asked.reason] };
+      if (!asked.ok) return { ok: false, message: failure(asked.reason) };
       let step = readBoardReply(asked.reply, heading);
       if (!step) {
         // The first answer could not be used: the learner pays only for the one that is.
@@ -207,7 +214,7 @@ export const studyBoardStep = createServerFn({ method: "POST" })
             request.system +
             '\nSimplify the answer. Return {"title":"...","narration":"a direct answer","rows":["short example"]}.',
         });
-        if (!retry.ok) return { ok: false, message: PRACTICE_FAILURE_TEXT[retry.reason] };
+        if (!retry.ok) return { ok: false, message: failure(retry.reason) };
         step = readBoardReply(retry.reply, heading);
       }
       if (!step)
@@ -240,7 +247,7 @@ export const studyBoardStep = createServerFn({ method: "POST" })
         meteredFetch = fetch;
         return complete();
       })
-      .catch((): Completion => ({ ok: false, message: PRACTICE_FAILURE_TEXT.failed }))
+      .catch((): Completion => ({ ok: false, message: failure("failed") }))
       .finally(() => showFirst(null));
     return { ok: true, previewStep, completion };
   });

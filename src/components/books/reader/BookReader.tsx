@@ -131,7 +131,7 @@ import {
   bookTranslatePage,
   type PageTranslationResult,
 } from "@/lib/book-page-translation.functions";
-import { BookPageView, type PageArabic, type PageMark } from "./BookPageView";
+import { BookPageView, type PageMark, type PageTranslated } from "./BookPageView";
 import { keepTranslation, readTranslation } from "./page-translation-store";
 import { HighlightNote } from "./HighlightNote";
 import { rangeOffsets } from "./highlight-layer";
@@ -146,7 +146,7 @@ import { drawWidth } from "@/lib/user-books";
 import "@/components/rita-study/study-meaning.css";
 import "./book-reader.css";
 import { readSplit, SPLIT_KEY, useWide } from "./reader-layout";
-import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { currentSpokenLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { getActiveLanguage } from "@/lib/language-scope";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 
@@ -1041,6 +1041,7 @@ export function BookReader({
           selection: quote,
           action,
           language: explanation.value,
+          learner: currentSpokenLanguage(),
           ...(await ownPage(onPage, reply)),
         },
       });
@@ -1147,7 +1148,7 @@ export function BookReader({
           requestId,
           selection: origin.quote,
           ...(style ? { style } : {}),
-          learner: currentLearnerLanguage(),
+          learner: currentSpokenLanguage(),
           ...(await ownPage(origin.page, origin.reply)),
         },
       };
@@ -1437,45 +1438,54 @@ export function BookReader({
       say(ui === "ar" ? "خلّصت الكتاب 🎉" : "You finished the book 🎉", undefined, 4000);
   }, [book.id, page, total, say, ui]);
 
-  // ---- «ترجم الصفحة»: the whole page in Arabic (10 Emith requests, kept on this device) ---------
+  // ---- «ترجم الصفحة»: the whole page in the learner's language (10 Emith requests, or none when
+  // another reader had it translated; kept on this device) ----------------------------------------
   const translateFn = useEmithServerFn(bookTranslatePage);
-  const [arabic, setArabic] = useState<({ page: number } & PageArabic) | null>(null);
-  const [showArabic, setShowArabic] = useState(false);
+  const { code: learner } = useLearnerLanguage();
+  const learnerNow = useRef(learner);
+  learnerNow.current = learner;
+  const [translated, setTranslated] = useState<({ page: number } & PageTranslated) | null>(null);
+  const [showTranslated, setShowTranslated] = useState(false);
   // One request per page at a time: coming back to a page while it is translated waits for it.
-  const translating = useRef(new Map<number, Promise<PageTranslationResult>>());
+  const translating = useRef(new Map<string, Promise<PageTranslationResult>>());
   // A new page opens as printed; one translated before is ready behind «العربية».
   useEffect(() => {
-    const kept = readTranslation(translationKey(book.id, page));
-    setArabic(
+    const key = translationKey(book.id, page, learner);
+    const kept = readTranslation(key);
+    const base = { page, language: learner };
+    setTranslated(
       kept
-        ? { page, status: "ready", blocks: kept }
-        : translating.current.has(page)
-          ? { page, status: "loading" }
+        ? { ...base, status: "ready", blocks: kept }
+        : translating.current.has(key)
+          ? { ...base, status: "loading" }
           : null,
     );
-    setShowArabic(translating.current.has(page));
-  }, [book.id, page]);
+    setShowTranslated(translating.current.has(key));
+  }, [book.id, page, learner]);
   async function translatePage() {
     const onPage = page;
-    const key = translationKey(book.id, onPage);
+    const base = { page: onPage, language: learner };
+    const key = translationKey(book.id, onPage, learner);
     const kept = readTranslation(key);
     if (kept) {
-      setArabic({ page: onPage, status: "ready", blocks: kept });
-      setShowArabic(true);
+      setTranslated({ ...base, status: "ready", blocks: kept });
+      setShowTranslated(true);
       return;
     }
-    setArabic({ page: onPage, status: "loading" });
-    setShowArabic(true);
-    let request = translating.current.get(onPage);
+    setTranslated({ ...base, status: "loading" });
+    setShowTranslated(true);
+    let request = translating.current.get(key);
     if (!request) {
       request = ownPage(onPage)
-        .then((extra) => translateFn({ data: { bookId: book.id, page: onPage, ...extra } }))
+        .then((extra) =>
+          translateFn({ data: { bookId: book.id, page: onPage, learner, ...extra } }),
+        )
         .then((result) => {
           if (result.ok) keepTranslation(key, result.blocks);
           return result;
         })
-        .finally(() => translating.current.delete(onPage));
-      translating.current.set(onPage, request);
+        .finally(() => translating.current.delete(key));
+      translating.current.set(key, request);
     }
     let result: PageTranslationResult;
     try {
@@ -1490,18 +1500,18 @@ export function BookReader({
       };
     }
     // The reader moved on: the page stays kept for when they come back.
-    if (pageNow.current !== onPage) return;
+    if (pageNow.current !== onPage || learnerNow.current !== learner) return;
     if (!result.ok) {
-      setArabic(null);
-      setShowArabic(false);
+      setTranslated(null);
+      setShowTranslated(false);
       say(result.message, undefined, 5000);
       return;
     }
-    setArabic({ page: onPage, status: "ready", blocks: result.blocks });
+    setTranslated({ ...base, status: "ready", blocks: result.blocks });
   }
-  const arabicHere = arabic && arabic.page === page ? arabic : null;
-  // Pages with words, in a book that is not already right-to-left.
-  const canTranslatePage = !rtlBook && Boolean(view?.hasText && words);
+  const translatedHere = translated && translated.page === page ? translated : null;
+  // Pages with words; an Arabic speaker has nothing to translate in a right-to-left book.
+  const canTranslatePage = (!rtlBook || learner !== "ar") && Boolean(view?.hasText && words);
 
   // ---- «فهّمني الصفحة»: the whole page explained simply (3 Emith requests, in Uzywa's column) ----
   const explainFn = useEmithServerFn(bookExplainPage);
@@ -1544,6 +1554,7 @@ export function BookReader({
           bookId: book.id,
           page: onPage,
           language: explanation.value,
+          learner: currentSpokenLanguage(),
           ...(await ownPage(onPage)),
         },
       });
@@ -1663,15 +1674,17 @@ export function BookReader({
               marks={pageMarks}
               onMark={openNote}
               marksSide={rtlBook ? "left" : "right"}
-              arabic={arabicHere && showArabic ? arabicHere : null}
+              translated={translatedHere && showTranslated ? translatedHere : null}
             />
           </div>
         </div>
         {canTranslatePage && (
           <PageHelpPills
-            translation={arabicHere?.status ?? null}
-            showArabic={showArabic}
-            onShowArabic={setShowArabic}
+            translation={translatedHere?.status ?? null}
+            language={learner}
+            shared={source?.kind !== "mine"}
+            showArabic={showTranslated}
+            onShowArabic={setShowTranslated}
             onTranslate={() => void translatePage()}
             explaining={explainingHere}
             onExplain={() => void explainPage()}
@@ -1699,7 +1712,7 @@ export function BookReader({
             {page} / {total}
           </p>
         )}
-        {tip && view?.hasText && !scrubbing && !(arabicHere && showArabic) && (
+        {tip && view?.hasText && !scrubbing && !(translatedHere && showTranslated) && (
           <div className="bkr-tip" role="note">
             <p>
               {t(

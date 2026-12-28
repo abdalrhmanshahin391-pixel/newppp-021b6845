@@ -1,14 +1,17 @@
-// The two dark pills at the top of a book page: «ترجم الصفحة» (the whole page in Arabic for 10
-// Emith requests; once translated, «الأصل | العربية») and «فهّمني الصفحة» (Dec 19 2026: the whole
+// The two dark pills at the top of a book page: «ترجم الصفحة» (the whole page in the learner's
+// language for 10 Emith requests; once translated, «الأصل | العربية», or "Original | Translation") and «فهّمني الصفحة» (Dec 19 2026: the whole
 // page explained simply in Emith's column for 3 requests). Styles: `.bkr-trans` in book-reader.css.
 import { Languages, Lightbulb, Loader2 } from "lucide-react";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
+import { languageName } from "@/lib/translate/answer-language";
 
 type Ui = "en" | "ar";
 const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
 
 export function PageHelpPills({
   translation,
+  language = "ar",
+  shared = false,
   showArabic,
   onShowArabic,
   onTranslate,
@@ -17,6 +20,11 @@ export function PageHelpPills({
 }: {
   /** This page's translation: none yet, on its way, or ready. */
   translation: "loading" | "ready" | null;
+  /** The language the page is translated into. */
+  language?: string;
+  /** A library book: a page another reader had translated is free. */
+  shared?: boolean;
+  /** The translated page is on screen. */
   showArabic: boolean;
   onShowArabic: (arabic: boolean) => void;
   onTranslate: () => void;
@@ -37,13 +45,14 @@ export function PageHelpPills({
           role="group"
           aria-label={t("Page language", "لغة الصفحة")}
           data-on={showArabic ? "ar" : "original"}
+          data-language={language}
         >
           <span className="bkr-trans-thumb" aria-hidden="true" />
           <button type="button" aria-pressed={!showArabic} onClick={() => onShowArabic(false)}>
             {t("Original", "الأصل")}
           </button>
           <button type="button" aria-pressed={showArabic} onClick={() => onShowArabic(true)}>
-            {t("Arabic", "العربية")}
+            {language === "ar" ? t("Arabic", "العربية") : t("Translation", "الترجمة")}
           </button>
         </div>
       ) : (
@@ -54,7 +63,7 @@ export function PageHelpPills({
           onClick={onTranslate}
           dir={dir}
           title={t(
-            "Translates the whole page into Arabic; it counts against your Emith requests by its length",
+            `Translates the whole page into ${languageName(language)}; it counts against your Emith requests by its length${shared ? ", and is free if another reader had it translated" : ""}`,
             "تترجم الصفحة كاملة للعربي، وبتنحسب من طلبات إيمث حسب طولها",
           )}
         >
@@ -87,9 +96,7 @@ export function PageHelpPills({
         <span className="bkr-trans-icon" aria-hidden="true">
           {explaining ? <Loader2 size={14} className="animate-spin" /> : <Lightbulb size={14} />}
         </span>
-        <span>
-          {explaining ? t("Explaining…", "عم تشرح…") : t("Explain page", "فهّمني الصفحة")}
-        </span>
+        <span>{explaining ? t("Explaining…", "عم تشرح…") : t("Explain page", "فهّمني الصفحة")}</span>
         {!explaining && <small>{t("by length", "حسب الطول")}</small>}
       </button>
     </div>

@@ -1,66 +1,89 @@
-import { useState } from "react";
-import { Check } from "lucide-react";
+import { useMemo, useRef, useState } from "react";
+import { Check, ChevronRight, Languages } from "lucide-react";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
-import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
-import { useLearningLanguage } from "@/hooks/useLearningLanguage";
+import { LanguageSheet, WrittenForYouNote } from "@/components/language/LanguageSheet";
 import {
-  LEARNER_LANGUAGES,
-  learningAfterLearnerChange,
-  type LearnerLanguage,
-} from "@/lib/learner-language";
+  isWrittenForYou,
+  useDeviceLanguages,
+  useLearnerChoice,
+} from "@/components/language/useLearnerChoice";
+import { suggestedLanguages } from "@/components/language/language-choice";
+import { SPOKEN_LANGUAGES, baseCode, type SpokenLanguage } from "@/lib/translate/languages";
 
 type Ui = "en" | "ar";
 
 const text = (ui: Ui, en: string, ar: string) => (ui === "ar" ? ar : en);
 
-const OPTIONS: Record<LearnerLanguage, { native: string; en: string; ar: string; glyph: string }> =
-  {
-    ar: { native: "العربية", en: "Arabic", ar: "العربية", glyph: "ع" },
-    en: { native: "English", en: "English", ar: "الإنجليزية", glyph: "EN" },
-  };
+const ROW =
+  "flex min-h-14 w-full items-center gap-3 rounded-2xl border-2 px-4 py-3 text-start transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-40";
+const GLYPH =
+  "grid size-8 shrink-0 place-items-center rounded-full bg-[var(--pp-ink)] text-[13px] font-bold text-white";
 
 /**
  * «لغتك»: the language the learner speaks, so explanations, translations and Uzywa's help come in
- * it. A radio list of two, in the style of the learning-language picker. Choosing English moves
- * an English learner to German (English speakers learn German here). The site itself stays in
- * English whatever is picked here.
+ * it. The likely ones are a tap away (the device's own languages, Arabic and English, and the one
+ * chosen), every other one is in the full list behind the last row. Choosing the language being
+ * learned moves the learner to another one (English speakers learn German here). The site itself
+ * stays in English whatever is picked here.
  */
 export function LearnerLanguagePicker({
   onChosen,
   firstTime = false,
 }: {
-  onChosen?: (value: LearnerLanguage) => void;
+  onChosen?: (code: string) => void;
   /** The first-time chooser: nothing is ticked until the learner picks (Arabic is only a default). */
   firstTime?: boolean;
 }) {
   const ui = useUiLanguage();
-  const { value, chosen, setValue } = useLearnerLanguage();
-  const learning = useLearningLanguage();
-  const [announce, setAnnounce] = useState("");
+  const { code, chosen, choose, announce, busy } = useLearnerChoice();
+  const device = useDeviceLanguages();
+  const [open, setOpen] = useState(false);
+  const more = useRef<HTMLButtonElement>(null);
+  const value = chosen || !firstTime ? code : null;
+  const languages = useMemo(() => suggestedLanguages(device, value), [device, value]);
 
-  async function choose(next: LearnerLanguage) {
-    if (next === value && (chosen || !firstTime)) {
-      onChosen?.(next);
-      return;
-    }
-    setValue(next);
-    const move = learningAfterLearnerChange(next, learning.code, learning.languages);
-    let moved = false;
-    if (move) moved = await learning.setLanguage(move);
-    const moveName = learning.languages.find((l) => l.code === move);
-    setAnnounce(
-      next === "en"
-        ? moved && moveName
-          ? text(
-              ui,
-              `Uzywa will explain in English. You're now learning ${moveName.name_en}.`,
-              `يوزيوا رح تشرحلك بالإنجليزي، وصرت تتعلّم ${moveName.name_ar}.`,
-            )
-          : text(ui, "Uzywa will explain in English.", "يوزيوا رح تشرحلك بالإنجليزي.")
-        : text(ui, "Uzywa will explain in Arabic.", "يوزيوا رح تشرحلك بالعربي."),
-    );
+  async function pick(next: string) {
+    setOpen(false);
+    if (next !== value) await choose(next);
     onChosen?.(next);
   }
+
+  const row = (language: SpokenLanguage) => {
+    const selected = language.code === value;
+    return (
+      <button
+        key={language.code}
+        type="button"
+        role="radio"
+        aria-checked={selected}
+        data-value={language.code}
+        disabled={busy}
+        onClick={() => void pick(language.code)}
+        className={`${ROW} ${
+          selected
+            ? "border-[var(--pp-accent)] bg-[var(--pp-accent-soft)]"
+            : "border-[var(--pp-ink)] bg-white hover:bg-[var(--pp-accent-soft)]"
+        }`}
+      >
+        <span aria-hidden="true" className={GLYPH}>
+          {language.code === "ar" ? "ع" : baseCode(language.code).toUpperCase()}
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block truncate text-[18px] font-bold leading-snug">
+            <bdi lang={language.code} dir={language.rtl ? "rtl" : "ltr"}>
+              {language.native}
+            </bdi>
+          </span>
+          <span className="mt-0.5 block text-[14px] leading-snug text-[var(--pp-muted)]">
+            {text(ui, `Explanations in ${language.en}`, `الشرح بلغة ${language.native}`)}
+          </span>
+        </span>
+        <span className="grid size-6 place-items-center" aria-hidden="true">
+          {selected ? <Check size={20} className="text-[var(--pp-accent-text)]" /> : null}
+        </span>
+      </button>
+    );
+  };
 
   return (
     <div>
@@ -69,47 +92,36 @@ export function LearnerLanguagePicker({
         aria-label={text(ui, "Your language", "لغتك")}
         className="grid max-w-xl gap-3"
       >
-        {LEARNER_LANGUAGES.map((option) => {
-          const info = OPTIONS[option];
-          const selected = option === value && (chosen || !firstTime);
-          return (
-            <button
-              key={option}
-              type="button"
-              role="radio"
-              aria-checked={selected}
-              data-value={option}
-              disabled={learning.pending !== null}
-              onClick={() => void choose(option)}
-              className={`flex min-h-14 w-full items-center gap-3 rounded-2xl border-2 px-4 py-3 text-start transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-40 ${
-                selected
-                  ? "border-[var(--pp-accent)] bg-[var(--pp-accent-soft)]"
-                  : "border-[var(--pp-ink)] bg-white hover:bg-[var(--pp-accent-soft)]"
-              }`}
-            >
-              <span
-                aria-hidden="true"
-                className="grid size-8 shrink-0 place-items-center rounded-full bg-[var(--pp-ink)] text-[13px] font-bold text-white"
-              >
-                {info.glyph}
-              </span>
-              <span className="min-w-0 flex-1">
-                <span className="block truncate text-[18px] font-bold leading-tight">
-                  <bdi lang={option}>{info.native}</bdi>
-                </span>
-                <span className="mt-0.5 block truncate text-[14px] text-[var(--pp-muted)]">
-                  {option === "ar"
-                    ? text(ui, "Explanations in Arabic", "الشرح بالعربي")
-                    : text(ui, "Explanations in English", "الشرح بالإنجليزي")}
-                </span>
-              </span>
-              <span className="grid size-6 place-items-center" aria-hidden="true">
-                {selected ? <Check size={20} className="text-[var(--pp-accent-text)]" /> : null}
-              </span>
-            </button>
-          );
-        })}
+        {languages.map(row)}
       </div>
+      <button
+        ref={more}
+        type="button"
+        aria-haspopup="dialog"
+        disabled={busy}
+        onClick={() => setOpen(true)}
+        className={`${ROW} mt-3 max-w-xl border-[var(--pp-line)] bg-white hover:bg-[var(--pp-accent-soft)]`}
+      >
+        <span aria-hidden="true" className={GLYPH}>
+          <Languages size={17} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-[16px] font-bold leading-snug">
+            {text(ui, "Another language", "لغة ثانية")}
+          </span>
+          <span className="mt-0.5 block text-[14px] leading-snug text-[var(--pp-muted)]">
+            {text(
+              ui,
+              `Choose from ${SPOKEN_LANGUAGES.length} languages`,
+              `اختر من ${SPOKEN_LANGUAGES.length} لغة`,
+            )}
+          </span>
+        </span>
+        <ChevronRight size={18} aria-hidden="true" className="rtl:rotate-180" />
+      </button>
+      {value && isWrittenForYou(value) ? (
+        <WrittenForYouNote className="mt-3 max-w-xl text-[14px] leading-normal text-[var(--pp-muted)]" />
+      ) : null}
       <p
         role="status"
         aria-live="polite"
@@ -117,6 +129,14 @@ export function LearnerLanguagePicker({
       >
         {announce}
       </p>
+      <LanguageSheet
+        open={open}
+        onOpenChange={setOpen}
+        value={value}
+        onChoose={(next) => void pick(next)}
+        // Safari does not focus a button that was tapped, so it cannot be found again by itself.
+        onReturnFocus={() => more.current?.focus()}
+      />
     </div>
   );
 }

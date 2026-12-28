@@ -21,6 +21,8 @@ import {
   type StudyCard,
   type StudyMcq,
 } from "./study-practice";
+import { LearnerCode } from "@/lib/translate/answer-language";
+import { taughtName } from "@/lib/translate/prompt";
 import { getRequestHeader } from "@tanstack/react-start/server";
 import { languageFromCookie, type UiLanguage } from "@/lib/ui-language";
 
@@ -35,8 +37,8 @@ const PracticeInput = z.object({
   }),
   /** Flashcards only: the selection's important words, or its whole sentences. */
   style: z.enum(["terms", "sentences"]).optional(),
-  /** The learner's own language (Settings): meanings and questions in English for "en". */
-  learner: z.enum(["ar", "en"]).optional(),
+  /** The learner's own language (Settings, «لغتك»): what meanings and questions are in. */
+  learner: LearnerCode.optional(),
 });
 
 type Failure = { ok: false; code: string; message: string; retryAfter?: number };
@@ -133,6 +135,7 @@ export const studyMakeCards = createServerFn({ method: "POST" })
         checkText: style === "terms" ? quote : `${quote}\n${lessonContext}`,
         style,
         learner: data.learner,
+        taught: taughtName(outcome.lesson.taught),
       });
       if (!made.ok)
         return { ok: false, code: made.reason, message: PRACTICE_FAILURE_TEXT[made.reason] };
@@ -165,7 +168,7 @@ export const studyMakeMcq = createServerFn({ method: "POST" })
       const count = mcqCount(quote);
       const asked = await askModel(
         key,
-        mcqSystemPrompt(count, data.learner),
+        mcqSystemPrompt(count, data.learner, taughtName(outcome.lesson.taught)),
         practiceUserMessage(quote, lessonContext),
         4000,
         undefined,
