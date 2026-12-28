@@ -1,0 +1,220 @@
+@unit 75 | الفكاهة والسخرية | Humour and irony
+
+@words W1 | الفكاهة | Humour
+落語[らくご] | راكوغو: فنّ الحكاية المضحكة | rakugo, comic storytelling | 祖父[そふ]-は 毎晩[まいばん] 落語[らくご]-を 聞[き]いて いた。 | كان جدّي يستمع إلى الراكوغو كل ليلة. | My grandfather used to listen to rakugo every night. | 🪭
+漫才[まんざい] | مانزاي: حوار مضحك بين اثنين | manzai, a comic double act | 弟[おとうと]-は 友人[ゆうじん]-と 組[く]んで 漫才[まんざい]-を して いる。 | يقدّم أخي مع صديقه عروض المانزاي. | My brother does a comedy double act with a friend. | 🎤
+喜劇[きげき] | مسرحية كوميدية، كوميديا | comedy (play, film) | この 喜劇[きげき]-は 百年前[ひゃくねんまえ]-に 書[か]かれた。 | كُتبت هذه الكوميديا قبل مئة عام. | This comedy was written a hundred years ago. | 🎭
+だじゃれ | نكتة بالتلاعب بالألفاظ | pun | 部長[ぶちょう]-は 会議[かいぎ]-でも だじゃれ-を 言[い]う。 | يلقي المدير نكات لفظية حتى في الاجتماعات. | Our manager makes puns even in meetings. | 😜
+オチ | خاتمة النكتة | punch line | この 話[はなし]-は オチ-が 弱[よわ]い。 | خاتمة هذه النكتة ضعيفة. | The punch line of this story is weak. | 🎯
+ネタ | مادة النكتة أو الحكاية | material (for a joke or story) | 自分[じぶん]-の 失敗[しっぱい]-を ネタ-に して 笑[わら]わせた。 | جعل من أخطائه مادة لإضحاك الناس. | He used his own mistakes as material and made people laugh. | 📒
+滑稽[こっけい] | مضحك، هزلي | comical, ridiculous | 彼[かれ]-の 大[おお]きすぎる 帽子[ぼうし]-は 少[すこ]し 滑稽[こっけい]-だ。 | قبعته الكبيرة جدًا مضحكة قليلًا. | His oversized hat is a little comical. | 🎩
+爆笑[ばくしょう]する | ينفجر ضحكًا (جماعة) | to burst out laughing | 会場[かいじょう]-の 全員[ぜんいん]-が 爆笑[ばくしょう]する ほど 面白[おもしろ]かった。 | كان مضحكًا إلى حدّ أن القاعة كلها انفجرت ضحكًا. | It was so funny that the whole hall burst out laughing. | 🤣
+吹[ふ]き出[だ]す | يفلت منه الضحك | to break into laughter | 彼[かれ]-の 顔[かお]-を 見[み]る-と、 つい 吹[ふ]き出[だ]す。 | كلما نظرت إلى وجهه أفلت مني الضحك. | Whenever I see his face, I can't help bursting into laughter. | 😆
+苦笑[くしょう]する | يبتسم ابتسامة مُرّة | to give a wry smile | 父[ちち]-は 古[ふる]い 写真[しゃしん]-を 見[み]て 苦笑[くしょう]する こと-が ある。 | يبتسم أبي أحيانًا ابتسامة مُرّة وهو ينظر إلى صور قديمة. | My father sometimes gives a wry smile at old photos. | 😅
+とぼける | يتظاهر بأنه لا يعرف | to play dumb | 知[し]って いるのに とぼける-のは やめて。 | كفّ عن التظاهر بأنك لا تعرف. | Stop playing dumb when you know. | 🙄
+くすぐる | يدغدغ | to tickle | 赤[あか]ちゃん-の 足[あし]-を くすぐる-と、 声[こえ]-を 出[だ]して 笑[わら]う。 | إذا دغدغت قدم الرضيع ضحك بصوت عالٍ. | Tickle the baby's foot and it laughs out loud. | 🪶
+* 静[しず]かな 教室[きょうしつ]-で 思[おも]わず {吹[ふ]き出[だ]して} しまった。 | أفلت مني الضحك رغمًا عني في الصف الهادئ. | I burst out laughing in the quiet classroom in spite of myself.
+* 先生[せんせい]-の {だじゃれ}-に だれ-も 笑[わら]わなかった。 | لم يضحك أحد على نكتة المعلّم اللفظية. | Nobody laughed at the teacher's pun.
+* 妹[いもうと]-は {とぼけた} 顔[かお]-で 「何[なん]-の こと」-と 聞[き]いた。 | سألت أختي متظاهرة بالجهل: عن أي شيء تتكلم؟ | “What do you mean?” asked my sister, playing innocent.
+* 話[はなし]-の {オチ}-を 先[さき]に 言[い]わないでよ。 | لا تقل خاتمة النكتة مسبقًا! | Don't give away the punch line!
+* 寄席[よせ]-で 初[はじ]めて {落語[らくご]}-を 聞[き]いた。 | سمعت الراكوغو أول مرة في مسرح مخصّص له. | I heard rakugo for the first time in a storytelling theatre.
+* 二人[ふたり]-の {漫才[まんざい]}-は 息[いき]-が 合[あ]って いる。 | الاثنان منسجمان تمامًا في عرضهما. | The two are perfectly in time in their double act.
+
+@lesson S1 | 笑[わら]い話[ばなし]-を する | نحكي نكتة | Telling a funny story
+intro | الضحك في التوقيت: نفتح الحكاية فنشدّ السامع، ثم نؤخّر المفاجأة إلى آخر كلمة. | It's all in the timing: open the story so that people lean in, then keep the surprise for the very last word.
+sum | نبدأ بـ: 聞いてよ、この間ね… ونختم بالمفاجأة: 〜と思ったら、なんと… | We open with 聞いてよ、この間ね… and close with the surprise: 〜と思ったら、なんと…
+# ねえ、 聞[き]いてよ | اسمع هذه! | Listen to this!
+rule | نشدّ السامع بـ 聞いてよ أو بسؤال: 何がいたと思う？ | Draw people in with 聞いてよ or a question: 何がいたと思う？
+rule | ね و さ في وسط الكلام مع الأصدقاء تعنيان «هل أنت معي؟»: この間ね、駅でね… | ね and さ in mid-sentence, among friends, keep the listener with you: この間ね、駅でね…
+rule | 間[ま]を取る = نسكت لحظة قبل المفاجأة. | 間[ま]を取る = to pause a moment before the surprise.
+- ねえ、 聞[き]いてよ。 | اسمع، اسمع! | Hey, listen to this!
+- この 間[あいだ]-ね | قبل أيام… (بداية حكاية) | the other day…
+- 何[なに]-が 起[お]きたと 思[おも]う？ | ماذا تظن أنه حدث؟ | What do you think happened?
+- それ-が さ | لكن المفاجأة أن… | well, the thing is…
+- 間[ま]-を 取[と]る | يسكت لحظة للتشويق | to pause for effect
+> この 間[あいだ]-ね、 電車[でんしゃ]-で 変[へん]-な 人[ひと]-を 見[み]たよ。 | قبل أيام رأيت شخصًا غريبًا في القطار. | The other day I saw an odd person on the train.
+> ドア-を 開[あ]けたら、 何[なに]-が いたと 思[おも]う？ | فتحت الباب، فماذا تظن أنني وجدت؟ | I opened the door, and what do you think was there?
+? ねえ、 ___-よ。 今朝[けさ]、 すごく おかしい こと-が あったんだ。 | 聞[き]いて / 帰[かえ]って / 黙[だま]って | نفتح الحكاية: 聞いてよ. | We open the story: 聞いてよ.
+? 箱[はこ]-を 開[あ]けたら、 中[なか]-に 何[なに]-が いた-___？ | と 思[おも]う / を 思[おも]う / に 思[おも]う | نسأل السامع: 〜と思う？ | We ask the listener: 〜と思う？
+? この 間[あいだ]-___、 駅[えき]-で 面白[おもしろ]い 人[ひと]-に 会[あ]ったよ。 | ね / を / か | ね تشدّ انتباه الصديق. | ね keeps a friend's attention.
+? 面接[めんせつ]-に 違[ちが]う 靴[くつ]-を 履[は]いて 行[い]った。 ___、 両方[りょうほう]-とも 右足[みぎあし]-の 靴[くつ]-だった。 | しかも / たとえば / または | نزيد الطرافة: しかも (وفوق ذلك). | To add to the fun: しかも, what's more.
+? 話[はな]す 人[ひと]-が 先[さき]に 笑[わら]っては いけない。 最後[さいご]-の ___-が 台無[だいな]し-に なる。 | オチ / 条文[じょうぶん] / 判決[はんけつ] | خاتمة النكتة: オチ. | The punch line: オチ.
+? オチ-の 前[まえ]-に 少[すこ]し 黙[だま]る。 これ-を 「___-を 取[と]る」-と 言[い]う。 | 間[ま] / 年[とし] / 席[せき] | لحظة الصمت: 間を取る. | The moment of silence: 間を取る.
+# と 思[おも]ったら、 なんと | ظننتُ كذا، فإذا به… | I thought so, and guess what
+rule | 〜と思ったら = ظننت، ثم ظهر العكس: 犬だと思ったら、猫だった. | 〜と思ったら = I thought so, but it turned out: 犬だと思ったら、猫だった.
+rule | なんと قبل المفاجأة = «تخيّل!»: なんと、祖母だった. | なんと before the surprise = “would you believe it”: なんと、祖母だった.
+rule | 〜というわけ في الختام = «وهكذا كان». | 〜というわけ closes the story: “and that's how it was”.
+- 犬[いぬ]-だと 思[おも]ったら | ظننته كلبًا فإذا به… | I thought it was a dog, but
+- なんと | تخيّل! | would you believe it
+- 裏返[うらがえ]し-に 着[き]る | يلبس بالمقلوب | to wear inside out
+- と いう わけ。 | وهكذا كان الأمر. | And that's how it was.
+> 雨[あめ]-だと 思[おも]ったら、 上[うえ]-の 階[かい]-の 人[ひと]-が 花[はな]-に 水[みず]-を やって いた。 | ظننته مطرًا، فإذا بجار الطابق العلوي يسقي أزهاره. | I thought it was rain, but the person upstairs was watering flowers.
+> なんと、 祖父[そふ]-は 私[わたし]-の 帽子[ぼうし]-を かぶって いた。 | تخيّل! كان جدّي يلبس قبعتي أنا. | Would you believe it, Grandpa was wearing my hat.
+? やけに 静[しず]か-だ ___、 弟[おとうと]-は 壁[かべ]-に 絵[え]-を 描[か]いて いた。 | と 思[おも]ったら / と 比[くら]べたら / と 言[い]えば | ظننته هدوءًا فظهرت الحقيقة: と思ったら. | It seemed calm, then came the truth: と思ったら.
+? 一時間[いちじかん] 探[さが]した 携帯電話[けいたいでんわ]-は、 ___ 自分[じぶん]-の 手[て]-の 中[なか]-に あった。 | なんと / もしも / どうか | مفاجأة: なんと. | A surprise: なんと.
+? 父[ちち]-は 家中[いえじゅう] 眼鏡[めがね]-を 探[さが]した。 ところが、 眼鏡[めがね]-は 最初[さいしょ]-から ___。 | 頭[あたま]-の 上[うえ]-に あった / 必要[ひつよう]-だった / 見[み]つからなかった | ところが تفتح المفاجأة: كانت على رأسه. | ところが opens the surprise: they were on his head.
+? 鍵[かぎ]-が ないと 思[おも]ったら、 ドア-に 差[さ]した ___-だった。 | まま / ほど / ため | بقي على حاله في الباب: まま. | It was still in the door: まま.
+? つまり、 一日中[いちにちじゅう] シャツ-を 裏返[うらがえ]し-に 着[き]て いたと いう ___。 | わけ / つもり / はず | ختام الحكاية: というわけ. | Closing the story: というわけ.
+? 先生[せんせい]-だと 思[おも]って 丁寧[ていねい]-に あいさつした。 ところが、 その 人[ひと]-は ___。 | 新[あたら]しい 学生[がくせい]-だった / 本当[ほんとう]-に 先生[せんせい]-だった / いつも 丁寧[ていねい]-だった | بعد ところが يأتي عكس المتوقّع. | After ところが comes the unexpected.
+
+@words W2 | السخرية والهجاء | Irony and satire
+皮肉[ひにく] | سخرية، تهكّم | irony, sarcasm | 姉[あね]-の 褒[ほ]め言葉[ことば]-は 皮肉[ひにく]-だった。 | كان مديح أختي سخرية. | My sister's compliment was sarcasm. | 😏
+風刺[ふうし] | هجاء ساخر (لمجتمع أو سلطة) | satire | この 漫画[まんが]-には 社会[しゃかい]-への 風刺[ふうし]-が ある。 | في هذه القصة المصوّرة هجاء ساخر للمجتمع. | There is social satire in this comic. | 🗞️
+嫌味[いやみ] | تلميح جارح | a nasty dig, snide remark | 彼[かれ]-は 遅[おく]れた 人[ひと]-に 必[かなら]ず 嫌味[いやみ]-を 言[い]う。 | يوجّه دائمًا تلميحًا جارحًا لمن يتأخّر. | He always makes a snide remark to anyone who is late. | 🐍
+毒舌[どくぜつ] | لسان لاذع | a sharp tongue | あの 司会者[しかいしゃ]-は 毒舌[どくぜつ]-で 人気[にんき]-が ある。 | ذلك المذيع محبوب بسبب لسانه اللاذع. | That host is popular for having a sharp tongue. | 👅
+誇張[こちょう]する | يبالغ | to exaggerate | 祖父[そふ]-は 昔[むかし]-の 話[はなし]-を 誇張[こちょう]する くせ-が ある。 | من عادة جدّي أن يبالغ في حكايات الماضي. | Grandpa has a habit of exaggerating his old stories. | 🎈
+お世辞[せじ] | مجاملة، مديح غير صادق | flattery, empty compliment | お世辞[せじ]-だと わかって いても うれしい。 | أفرح حتى وأنا أعلم أنها مجاملة. | It pleases me even though I know it's flattery. | 💐
+見栄[みえ] | تفاخر، حبّ الظهور | vanity, showing off | 彼[かれ]-は 見栄[みえ]-を 張[は]って 高[たか]い 車[くるま]-を 借[か]りた。 | استأجر سيارة غالية ليتفاخر بها. | He rented an expensive car just to show off. | 🚗
+茶化[ちゃか]す | يسخر من الأمر، لا يأخذه بجدّ | to make fun of, to joke away | 大事[だいじ]-な 話[はなし]-を 茶化[ちゃか]す-のは よく ない。 | ليس جيدًا أن نسخر من كلام مهم. | It isn't good to joke away something important. | 🤡
+あざ笑[わら]う | يهزأ، يضحك باحتقار | to sneer at, to ridicule | 人[ひと]-の 失敗[しっぱい]-を あざ笑[わら]う-のは 失礼[しつれい]-だ。 | من قلّة الأدب أن تهزأ من فشل الناس. | It is rude to sneer at people's failures. | 😤
+ほのめかす | يلمّح | to hint at | 社長[しゃちょう]-は 引退[いんたい]-を ほのめかす 発言[はつげん]-を した。 | قال المدير كلامًا يلمّح إلى اعتزاله. | The president made a remark hinting at retirement. | 🌫️
+真[ま]-に 受[う]ける | يأخذ الكلام على محمل الجدّ | to take seriously, at face value | 冗談[じょうだん]-を 真[ま]-に 受[う]ける 人[ひと]-も いる。 | هناك من يأخذ المزاح على محمل الجدّ. | Some people take jokes at face value. | 😮
+辛口[からくち] | لاذع، قاسٍ (نقد) | harsh, biting (criticism) | この 雑誌[ざっし]-の 映画評[えいがひょう]-は いつも 辛口[からくち]-だ。 | نقد الأفلام في هذه المجلة لاذع دائمًا. | This magazine's film reviews are always biting. | 🌶️
+* 少[すこ]し {誇張[こちょう]した} ほう-が 話[はなし]-は 面白[おもしろ]い。 | تصير الحكاية أمتع إذا بالغنا قليلًا. | A story is more fun with a little exaggeration.
+* ただ-の お世辞[せじ]-を {真[ま]-に 受[う]けて} しまった。 | صدّقتُ مجرّد مجاملة. | I took mere flattery at face value.
+* 小[ちい]さな {見栄[みえ]}-が 大[おお]きな 借金[しゃっきん]-に なった。 | صار التفاخر الصغير دَينًا كبيرًا. | A little vanity turned into a big debt.
+* 新聞[しんぶん]-の 一面[いちめん]-に {風刺[ふうし]} 漫画[まんが]-が 載[の]って いる。 | في الصفحة الأولى من الجريدة رسم ساخر. | There is a satirical cartoon on the front page.
+* 彼女[かのじょ]-は 転職[てんしょく]-を {ほのめかして} いる。 | هي تلمّح إلى أنها ستغيّر عملها. | She is hinting at changing jobs.
+* 真剣[しんけん]-に 話[はな]して いるのに、 {茶化[ちゃか]さないで} ください。 | أنا أتكلم بجدّ، فلا تسخر من فضلك. | I'm being serious, so please don't make fun.
+
+@lesson G1 | ことわざ-と 慣用句[かんようく] | الأمثال والعبارات الثابتة | Proverbs and set phrases
+intro | قرود تسقط من الشجر، وقطط لا تفهم الذهب: الأمثال اليابانية صور صغيرة مضحكة. نتعلّم معناها ومتى نقولها. | Monkeys that fall from trees, cats that don't understand gold: Japanese proverbs are funny little pictures. We learn what they mean and when to say them.
+sum | المثل جملة كاملة فيها حكمة، والعبارة الثابتة تعمل كلمةً داخل جملتنا. ولا نغيّر كلماتهما. | A proverb is a whole saying with a lesson; a set phrase works inside our own sentence. Neither lets you change its words.
+# 猿[さる]-も 木[き]-から 落[お]ちる | حتى القرد يسقط من الشجرة | Even monkeys fall from trees
+rule | نستشهد بالمثل كما هو، ثم نضيف と言うから أو だね. | Quote the proverb as it is, then add と言うから or だね.
+rule | 猿も木から落ちる = لكل جواد كبوة. 花より団子 = نفضّل الأكل على الجمال. | 猿も木から落ちる: even experts slip up. 花より団子: food before beauty.
+rule | 猫に小判 = شيء ثمين لمن لا يعرف قيمته، و小判 قطعة ذهب قديمة. | 猫に小判: a treasure wasted on someone who can't value it; 小判 is an old gold coin.
+- 猫[ねこ]-に 小判[こばん] | ثمين عند من لا يقدّره | pearls before those who can't value them
+- 花[はな]-より 団子[だんご] | الأكل قبل جمال الزهر | food rather than flowers
+- 二階[にかい]-から 目薬[めぐすり] | محاولة لا تصل إلى الهدف | too roundabout to work
+- ちり-も 積[つ]もれば 山[やま]-と なる | القليل مع القليل كثير | many a little makes a mickle
+- 石[いし]-の 上[うえ]-にも 三年[さんねん] | الصبر مفتاح الفرج | perseverance pays off
+> 弟[おとうと]-は 花[はな]-より 団子[だんご]-で、 桜[さくら]-を 見[み]ずに 食[た]べて いる。 | أخي يفضّل الأكل على الجمال: يأكل ولا ينظر إلى أزهار الكرز. | My brother prefers food to flowers: he eats and never looks at the cherry blossom.
+> 猿[さる]-も 木[き]-から 落[お]ちる-と 言[い]うから、 気[き]-に しないで。 | يقولون: لكل جواد كبوة، فلا تهتمّ. | They say even monkeys fall from trees, so don't worry.
+? 名人[めいじん]-が 失敗[しっぱい]した。 「___-も 木[き]-から 落[お]ちる」-だね。 | 猿[さる] / 猫[ねこ] / 魚[さかな] | حتى الخبير يخطئ: 猿. | Even an expert slips up: 猿.
+? 音楽[おんがく]-を 聞[き]かない 人[ひと]-に 高[たか]い ギター-を あげても、 「猫[ねこ]-に ___」-だ。 | 小判[こばん] / 団子[だんご] / 目薬[めぐすり] | ثمين لمن لا يقدّره: 小判. | Wasted on someone who can't value it: 小判.
+? 景色[けしき]-より お弁当[べんとう]-が 楽[たの]しみ-だ。 まさに 「花[はな]-より ___」-だ。 | 団子[だんご] / 小判[こばん] / 石[いし] | الأكل قبل الجمال: 団子. | Food before beauty: 団子.
+? そんな 遠回[とおまわ]しな 注意[ちゅうい]-では 伝[つた]わらない。 「二階[にかい]-から ___」-だ。 | 目薬[めぐすり] / 小判[こばん] / 団子[だんご] | قطرة عين من الطابق الثاني لا تصل. | Eye drops from upstairs never reach the eye.
+? 毎日[まいにち] 十円[じゅうえん]-ずつ ためて、 旅行[りょこう]-に 行[い]けた。 「ちり-も 積[つ]もれば ___-と なる」-だ。 | 山[やま] / 花[はな] / 川[かわ] | الغبار إذا تراكم صار جبلًا. | Even dust, piled up, becomes a mountain.
+? 練習[れんしゅう]-は つらいが、 やめない。 「石[いし]-の 上[うえ]-にも ___」-だ。 | 三年[さんねん] / 三人[さんにん] / 三階[さんがい] | الجلوس ثلاث سنوات على الحجر يدفئه. | Sit on a stone for three years and it grows warm.
+# 猫[ねこ]-の 手[て]-も 借[か]りたい | عبارات ثابتة | Set phrases
+rule | العبارة الثابتة لا تُترجم حرفيًا: 猫の手も借りたい = نحن مشغولون جدًا. | A set phrase isn't literal: 猫の手も借りたい = we are terribly busy.
+rule | نصرّف الفعل فقط ونترك الأسماء: 猫をかぶる ← 猫をかぶっている. | Only the verb changes, never the nouns: 猫をかぶる → 猫をかぶっている.
+rule | 雀の涙 = شيء قليل جدًا. 絵に描いた餅 = خطة جميلة لا تتحقّق. | 雀の涙 = a tiny amount. 絵に描いた餅 = a fine plan that will never come true.
+- 猫[ねこ]-を かぶる | يتظاهر باللطف | to put on a meek face
+- 雀[すずめ]-の 涙[なみだ] | «دمعة عصفور»: مبلغ زهيد | “a sparrow's tears”: next to nothing
+- 朝飯前[あさめしまえ] | سهل جدًا | a piece of cake
+- 絵[え]-に 描[か]いた 餅[もち] | حلم على الورق | pie in the sky
+- 馬[うま]-が 合[あ]う | ينسجمان جيدًا | to get on well
+> 年末[ねんまつ]-は 忙[いそが]しくて、 猫[ねこ]-の 手[て]-も 借[か]りたい。 | في آخر السنة ننشغل إلى حدّ أننا نريد عون القطط! | At the year's end we're so busy we'd take help even from a cat.
+> この 問題[もんだい]-なら 朝飯前[あさめしまえ]-だよ。 | هذه المسألة سهلة جدًا عليّ. | This problem is a piece of cake.
+? 引[ひ]っ越[こ]し-の 日[ひ]-は、 猫[ねこ]-の ___-も 借[か]りたい ほど 忙[いそが]しかった。 | 手[て] / 耳[みみ] / 声[こえ] | العبارة: 猫の手も借りたい. | The phrase: 猫の手も借りたい.
+? 彼女[かのじょ]-は 先生[せんせい]-の 前[まえ]-では 猫[ねこ]-を ___ いるが、 本当[ほんとう]-は 気[き]-が 強[つよ]い。 | かぶって / 着[き]て / 脱[ぬ]いで | يتظاهر باللطف: 猫をかぶる. | To play meek: 猫をかぶる.
+? ボーナス-は 出[で]たが、 ___-の 涙[なみだ]-ほど-だった。 靴[くつ]-も 買[か]えない。 | 雀[すずめ] / 猿[さる] / 馬[うま] | مبلغ زهيد: 雀の涙. | Next to nothing: 雀の涙.
+? この 程度[ていど]-の 計算[けいさん]-は ___-だ。 一分[いっぷん]-も かからない。 | 朝飯前[あさめしまえ] / 猫[ねこ]-に 小判[こばん] / 雀[すずめ]-の 涙[なみだ] | سهل جدًا: 朝飯前. | Very easy: 朝飯前.
+? お金[かね]-が なければ、 その 計画[けいかく]-は 絵[え]-に 描[か]いた ___-だ。 | 餅[もち] / 馬[うま] / 雀[すずめ] | كعكة مرسومة لا تُؤكل. | A painted rice cake can't be eaten.
+? 二人[ふたり]-は 初[はじ]めて 会[あ]った とき-から ___-が 合[あ]う。 いつも 楽[たの]しそう-だ。 | 馬[うま] / 猿[さる] / 猫[ねこ] | الانسجام: 馬が合う. | Getting on well: 馬が合う.
+
+@lesson G2 | だじゃれ-と 落語[らくご] | التلاعب بالألفاظ وفنّ الراكوغو | Puns and the art of rakugo
+intro | كلمات يابانية كثيرة تُلفظ لفظًا واحدًا وتُكتب بكانجي مختلف. من هنا تولد النكات اللفظية، وعليها يلعب فنّ الحكاية القديم. | Many Japanese words sound the same but are written with different kanji. That is where puns are born, and an old art of storytelling plays with them.
+sum | 橋 و箸 و端 كلها はし. وفي الراكوغو شخص واحد على وسادة يلعب كل الأدوار. | 橋, 箸 and 端 are all はし. In rakugo one person on a cushion plays every part.
+# 橋[はし]-か、 端[はし]-か、 箸[はし]-か | جسر أم طرف أم عيدان؟ | A bridge, an edge or chopsticks?
+rule | はし لها ثلاثة معانٍ: 橋 جسر، 箸 عيدان الأكل، 端 طرف. الكانجي والنغمة يفرّقان. | はし has three meanings: 橋 bridge, 箸 chopsticks, 端 edge. Kanji and pitch tell them apart.
+rule | だじゃれ يضع لفظين متشابهين في جملة: 布団がふっとんだ = طار الفراش! | A だじゃれ puts two look-alike sounds together: 布団がふっとんだ = the futon flew off!
+rule | إذا كانت النكتة باردة قال اليابانيون: 寒い! | If a pun falls flat, Japanese listeners say 寒い, “cold”!
+= 橋[はし]・箸[はし]・端[はし] | جسر، عيدان الأكل، طرف | bridge, chopsticks, edge
+- 布団[ふとん]-が ふっとんだ。 | طار الفراش! | The futon flew off!
+- 蛙[かえる]-が 帰[かえ]る。 | الضفدع يعود إلى بيته. | The frog goes home.
+- イクラ-は いくら？ | بكم بيض السلمون؟ | How much is the salmon roe?
+- アルミ缶[かん]-の 上[うえ]-に ある みかん | يوسفي فوق علبة ألومنيوم | a mandarin on an aluminium can
+> 父[ちち]-の だじゃれ-は 寒[さむ]いが、 少[すこ]し 好[す]き-だ。 | نكات أبي اللفظية باردة، لكنني أحبّها قليلًا. | My father's puns fall flat, but I rather like them.
+> 「雨[あめ]」-と 「飴[あめ]」-は 音[おと]-の 高[たか]さ-が 違[ちが]う。 | «مطر» و«حلوى» تختلفان في نغمة الصوت. | “Rain” and “sweet” differ in pitch.
+? 「この はし-を 渡[わた]るな」-と 書[か]いて あったので、 一休[いっきゅう]さん-は 「___-では なく 真[ま]ん中[なか]-を 渡[わた]ります」-と 答[こた]えた。 | 端[はし] / 箸[はし] / 飴[あめ] | عكس الوسط هو الطرف: 端. | The opposite of the middle is the edge: 端.
+? 寿司屋[すしや]-の だじゃれ：「この ___-は いくら？」 | イクラ / まぐろ / たまご | اللفظان متشابهان: イクラ و いくら. | The two sound alike: イクラ and いくら.
+? だじゃれ-に なる-のは 「___-が 帰[かえ]る」-だ。 | 蛙[かえる] / 馬[うま] / 雀[すずめ] | 蛙 و 帰る يُلفظان かえる. | 蛙 and 帰る are both かえる.
+? 「___-が ふっとんだ」-は、 子[こ]ども-でも 知[し]って いる だじゃれ-だ。 | 布団[ふとん] / 眼鏡[めがね] / 帽子[ぼうし] | ふとん و ふっとん متشابهان. | ふとん and ふっとん sound alike.
+? ご飯[はん]-を 食[た]べる 「はし」-は 「___」-と 書[か]く。 | 箸[はし] / 橋[はし] / 端[はし] | عيدان الأكل: 箸. | Chopsticks: 箸.
+? だじゃれ-が つまらなかった とき、 聞[き]いた 人[ひと]-は 笑[わら]いながら 「___」-と 言[い]う。 | 寒[さむ]い / 甘[あま]い / 眠[ねむ]い | النكتة الباردة: 寒い. | A joke that falls flat: 寒い.
+# 一人[ひとり]-で 何役[なんやく]-も | شخص واحد وأدوار كثيرة | One person, many parts
+rule | الراوي (落語家) يجلس على وسادة بلباس الكيمونو، ومعه مروحة ومنديل فقط. | The storyteller (落語家) sits on a cushion in kimono, with only a fan and a hand towel.
+rule | يدير وجهه يمينًا ويسارًا فيصير شخصًا آخر: 〜に見立てる = يجعل الشيء يمثّل شيئًا آخر. | Turning left and right, he becomes someone else. 〜に見立てる = to make one thing stand for another.
+rule | تنتهي الحكاية بجملة مفاجئة هي الـ オチ. | The story ends on a surprise line, the オチ.
+- 寄席[よせ] | مسرح الراكوغو | rakugo theatre
+- 座布団[ざぶとん] | وسادة الجلوس | floor cushion
+- 扇子[せんす] | مروحة يد | folding fan
+- 手[て]ぬぐい | منديل قطني طويل | cotton hand towel
+- 扇子[せんす]-を 箸[はし]-に 見立[みた]てる | يجعل المروحة عيدان أكل | to use a fan as chopsticks
+> 落語家[らくごか]-は 扇子[せんす]-を 箸[はし]-に 見立[みた]てて、 そば-を 食[た]べる。 | يجعل الراوي مروحته عيدانًا ويأكل بها السوبا. | The storyteller turns his fan into chopsticks and eats soba.
+> 一人[ひとり]-で 何役[なんやく]-も 演[えん]じる-のは 難[むずか]しい。 | من الصعب أن يؤدّي شخص واحد أدوارًا كثيرة. | It is hard for one person to play many parts.
+? 落語家[らくごか]-は 立[た]たず-に、 ___-の 上[うえ]-に 座[すわ]って 話[はな]す。 | 座布団[ざぶとん] / 自転車[じてんしゃ] / 扇子[せんす] | يجلس على وسادة: 座布団. | He sits on a cushion: 座布団.
+? 落語[らくご]-が 聞[き]ける 劇場[げきじょう]-を ___-と いう。 | 寄席[よせ] / 法廷[ほうてい] / 扇子[せんす] | مسرح الراكوغو: 寄席. | The theatre for rakugo: 寄席.
+? 登場人物[とうじょうじんぶつ]-が 五人[ごにん] いても、 舞台[ぶたい]-には 落語家[らくごか]-が ___-だけ-だ。 | 一人[ひとり] / 五人[ごにん] / 十人[じゅうにん] | شخص واحد يلعب كل الأدوار. | One person plays all the parts.
+? 扇子[せんす]-を 筆[ふで]-に ___、 手紙[てがみ]-を 書[か]く まね-を した。 | 見立[みた]てて / 見直[みなお]して / 見送[みおく]って | جعل المروحة تمثّل قلمًا: 見立てる. | The fan stands for a brush: 見立てる.
+? 別[べつ]-の 人物[じんぶつ]-に なる とき、 落語家[らくごか]-は 顔[かお]-の ___-を 変[か]える。 | 向[む]き / 値段[ねだん] / 住所[じゅうしょ] | يغيّر اتجاه وجهه. | He changes the direction he faces.
+? 客[きゃく]-が どっと 笑[わら]う 最後[さいご]-の 一言[ひとこと]-を 「___」-と 呼[よ]ぶ。 | オチ / 座布団[ざぶとん] / 見栄[みえ] | الجملة الأخيرة المفاجئة: オチ. | The surprise last line: オチ.
+
+@lesson R1 | 読[よ]み物[もの]：まんじゅう-が 怖[こわ]い | نص للقراءة: أخاف من الكعك! | Reading: Scared of sweet buns
+intro | حكاية راكوغو قديمة نرويها بكلماتنا. كلمة まんじゅう (مانجيو) تعني كعكة يابانية طرية محشوّة بالفاصولياء الحلوة. ممّ يخاف الرجل حقًا؟ | An old rakugo story in our own words. A manju is a soft bun filled with sweet bean paste. What is the man really afraid of?
+sum | قرأنا حكاية من الراكوغو وفهمنا خاتمتها، وتعلّمنا أربعة رموز من عالم المسرح والضحك. | We read a rakugo story, understood its punch line, and learned four kanji from the world of stage and laughter.
+# 何[なに]-が 怖[こわ]い？ | من يخاف من ماذا؟ | Who fears what?
+rule | كلمة ところが تهيّئ المفاجأة. راقب أين تنقلب القصة. | ところが prepares a surprise. Watch where the story turns.
+rule | 〜がる مع الآخرين: 面白がる = يجد الأمر مسلّيًا. و山ほど = كثير كالجبل. | 〜がる describes others: 面白がる = to find it amusing. 山ほど = heaps of.
+- 蛇[へび] | أفعى | snake
+- 蜘蛛[くも] | عنكبوت | spider
+- 枕元[まくらもと] | قرب الوسادة | beside the pillow
+- だます | يخدع | to trick
+> 昔[むかし]、 若[わか]い 男[おとこ]たち-が 集[あつ]まり、 怖[こわ]い 物[もの]-を 言[い]い合[あ]って いた。 | قديمًا اجتمع شبّان وراح كل منهم يذكر ما يخافه. | Long ago some young men got together and told each other what they feared.
+> 「蛇[へび]-だ」「いや、 蜘蛛[くも]-だ」。 ところが、 一人[ひとり]-だけ 笑[わら]って いる。 | «الأفاعي!» «بل العناكب!» لكن واحدًا منهم كان يضحك. | “Snakes!” “No, spiders!” But one man was just laughing.
+> 「怖[こわ]い 物[もの]-など ない。 いや、 実[じつ]は…… まんじゅう-が 怖[こわ]い」 | «لا أخاف شيئًا. لا، في الحقيقة… أخاف كعك المانجيو». | “I fear nothing. Well, to tell the truth… I'm scared of manju.”
+> 男[おとこ]-は 思[おも]い出[だ]した だけ-で 気分[きぶん]-が 悪[わる]いと 言[い]い、 隣[となり]-の 部屋[へや]-で 寝[ね]た。 | قال إن مجرّد تذكّرها يُتعبه، ونام في الغرفة المجاورة. | Saying the mere thought made him ill, he lay down in the next room.
+> みんな-は 面白[おもしろ]がって、 まんじゅう-を 山[やま]ほど 枕元[まくらもと]-に 置[お]いた。 | تسلّى الآخرون فوضعوا كومة من الكعك قرب وسادته. | Highly amused, the others put a pile of manju beside his pillow.
+> ところが、 男[おとこ]-は 「怖[こわ]い、 怖[こわ]い」-と 言[い]いながら、 全部[ぜんぶ] 食[た]べて しまった。 | لكنه أكلها كلها وهو يردّد: ما أخوفها! ما أخوفها! | But the man ate every one of them, saying, “How scary! How scary!”
+> 「だましたな。 本当[ほんとう]-は 何[なに]-が 怖[こわ]いんだ」-と みんな-は 怒[おこ]った。 | غضبوا وقالوا: خدعتنا! ممّ تخاف حقًا؟ | “You tricked us! What are you really afraid of?” they cried angrily.
+> 男[おとこ]-は 答[こた]えた。 「今度[こんど]-は、 熱[あつ]い お茶[ちゃ]-が 怖[こわ]い」 | فأجاب: الآن أخاف كوبًا من الشاي الساخن. | He answered, “Right now, I'm scared of a nice hot cup of tea.”
+? 若[わか]い 男[おとこ]たち-は 集[あつ]まって ___-に ついて 話[はな]して いた。 | 怖[こわ]い 物[もの] / 好[す]きな 食[た]べ物[もの] / 旅行[りょこう]-の 計画[けいかく] | كل واحد يذكر ما يخافه. | Each told what he feared.
+? 男[おとこ]-が 「まんじゅう-が 怖[こわ]い」-と 言[い]った-のは、 ___ から-だ。 | まんじゅう-を 食[た]べたかった / まんじゅう-が 嫌[きら]い-だった / 病気[びょうき]-だった | حيلة ليحصل على الكعك. | It was a trick to get the buns.
+? みんな-が まんじゅう-を 置[お]いた-のは、 男[おとこ]-を ___ ため-だ。 | 怖[こわ]がらせる / 喜[よろこ]ばせる / 元気[げんき]-に する | أرادوا أن يخيفوه. | They wanted to scare him.
+? 「怖[こわ]い、 怖[こわ]い」-と 言[い]う 男[おとこ]-は、 本当[ほんとう]-は ___。 | 喜[よろこ]んで いた / 怒[おこ]って いた / 眠[ねむ]って いた | كان سعيدًا وهو يأكلها. | He was delighted as he ate.
+? みんな-が 怒[おこ]った-のは、 ___-と わかった から-だ。 | だまされた / まんじゅう-が 高[たか]い / 蛇[へび]-が いる | فهموا أنه خدعهم. | They realised that they had been tricked.
+? オチ-の 「お茶[ちゃ]-が 怖[こわ]い」-は、 「お茶[ちゃ]-が ___」-と いう 意味[いみ]-だ。 | 飲[の]みたい / 嫌[きら]い-だ / 熱[あつ]すぎる | يستعمل الحيلة نفسها ليشرب الشاي. | He uses the same trick to get some tea.
+# 今日[きょう]-の 漢字[かんじ] | كانجي اليوم | Today's kanji
+rule | 落 في 落語 لأن الحكاية «تسقط» في آخرها على الـ オチ. | 落 stands in 落語 because the story “falls” at the end onto its オチ.
+rule | 滑 تعني الانزلاق: 滑る يتزحلق، 円滑[えんかつ] سلس. وفي 滑稽 تُقرأ こっ. | 滑 is sliding: 滑る to slip, 円滑[えんかつ] smooth. In 滑稽 it is read こっ.
+= 落[らく] | سقوط: お(ちる)، ラク | falling: お(ちる), ラク
+= 喜[き] | فرح: よろこ(ぶ)، キ | joy: よろこ(ぶ), キ
+= 滑[かつ] | انزلاق: すべ(る)، カツ | sliding: すべ(る), カツ
+= 劇[げき] | مسرح، دراما: ゲキ | drama: ゲキ
+- 落[お]とし物[もの] | غرض ضائع | lost item
+- 喜[よろこ]び | فرحة | joy
+- 滑[すべ]る | ينزلق، يفشل (نكتة) | to slip; (of a joke) to fall flat
+- 劇場[げきじょう] | مسرح (مبنى) | theatre
+> 雪[ゆき]-の 日[ひ]-は 道[みち]-で 滑[すべ]りやすい。 | في أيام الثلج يسهل الانزلاق في الطريق. | On snowy days it is easy to slip in the street.
+> 駅[えき]-の 事務室[じむしつ]-に 落[お]とし物[もの]-が たくさん ある。 | في مكتب المحطة أغراض ضائعة كثيرة. | There are many lost items in the station office.
+? 新[あたら]しい ネタ-が ___、 だれ-も 笑[わら]わなかった。 | 滑[すべ]って / 喜[よろこ]んで / 落[お]とされて | النكتة فشلت: 滑る. | The joke fell flat: 滑る.
+? 交番[こうばん]-に 財布[さいふ]-の ___-が 届[とど]いて いた。 | 落[お]とし物[もの] / 喜[よろこ]び / 劇場[げきじょう] | شيء ضاع من صاحبه: 落とし物. | Something its owner lost: 落とし物.
+? 合格[ごうかく]-の 知[し]らせ-を 聞[き]いて、 家族[かぞく]-は ___-の 声[こえ]-を 上[あ]げた。 | 喜[よろこ]び / 悲[かな]しみ / 怒[いか]り | خبر النجاح يُفرح: 喜び. | News of a pass brings joy: 喜び.
+? 笑[わら]える 芝居[しばい]-は 喜劇[きげき]、 悲[かな]しい 芝居[しばい]-は ___-だ。 | 悲劇[ひげき] / 劇場[げきじょう] / 落語[らくご] | عكس الكوميديا: 悲劇. | The opposite of comedy: 悲劇.
+? 司会者[しかいしゃ]-の おかげ-で、 会議[かいぎ]-は 円滑[えんかつ]-に 進[すす]んだ。 「円滑[えんかつ]-に」-は 「___」-と いう 意味[いみ]-だ。 | 問題[もんだい]-なく / とても 遅[おそ]く / 笑[わら]いながら | سلس بلا مشكلات. | Smoothly, without problems.
+? 「喜劇[きげき]」-の 読[よ]み方[かた]-は 「___」-だ。 | きげき / ひげき / えんげき | 喜 تُقرأ هنا き. | 喜 is read き here.
+
+@lesson Q1 | まとめ 75課[ななじゅうごか] | مراجعة الوحدة 75 | Review: unit 75
+intro | مراجعة كلمات الضحك والسخرية والأمثال. | Review of laughter, irony and proverbs.
+sum | راجعنا الوحدة 75. التالي: المدرسة ونقل المعرفة، والكلمات الصينية الأصل والسوابق. | Unit 75 reviewed. Next: school and passing on knowledge, Sino-Japanese words and prefixes.
+words
+# 笑[わら]い-と 言葉[ことば] | الضحك والكلمات | Laughter and words
+rule | هل المتكلم جادّ أم يقول العكس؟ الموقف يكشف السخرية. | Is the speaker serious, or saying the opposite? The situation gives irony away.
+rule | الأمثال والعبارات الثابتة لا تتغيّر كلماتها. | The words of proverbs and set phrases never change.
+- 皮肉[ひにく]-を 言[い]う | يتكلم بسخرية | to be sarcastic
+- 見栄[みえ]-を 張[は]る | يتفاخر | to show off
+- お世辞[せじ]-が うまい | يجيد المجاملة | to be good at flattery
+- 人[ひと]-を 笑[わら]わせる | يُضحك الناس | to make people laugh
+> 彼[かれ]-の 冗談[じょうだん]-を 真[ま]-に 受[う]けないで。 | لا تأخذ مزاحه على محمل الجدّ. | Don't take his jokes seriously.
+> 笑[わら]い-は 人[ひと]-と 人[ひと]-の 距離[きょり]-を 縮[ちぢ]める。 | الضحك يقرّب الناس بعضهم من بعض. | Laughter brings people closer together.
+? 一時間[いちじかん] 遅[おく]れて 来[き]た 人[ひと]-に 「早[はや]い-ですね」-と 言[い]う-のは ___-だ。 | 皮肉[ひにく] / お世辞[せじ] / だじゃれ | يقول عكس الواقع: 皮肉. | Saying the opposite of the truth: 皮肉.
+? 「部長[ぶちょう]-は 世界一[せかいいち] 優秀[ゆうしゅう]-です」-と 言[い]う-のは、 たぶん ___-だ。 | お世辞[せじ] / 風刺[ふうし] / 毒舌[どくぜつ] | مديح مبالغ فيه لكسب الرضا: お世辞. | Overdone praise to please the boss: お世辞.
+? 十[じゅう]センチ-の 魚[さかな]-を 「一[いち]メートル」-と 言[い]った。 かなり ___ いる。 | 誇張[こちょう]して / ほのめかして / 苦笑[くしょう]して | مبالغة كبيرة: 誇張する. | A big exaggeration: 誇張する.
+? 花瓶[かびん]-を 割[わ]った 弟[おとうと]-は、 「知[し]らない」-と ___ いる。 | とぼけて / くすぐって / 吹[ふ]き出[だ]して | يتظاهر بأنه لا يعرف: とぼける. | He plays dumb: とぼける.
+? ベテラン-の 運転手[うんてんしゅ]-が 道[みち]-を 間違[まちが]えた。 「猿[さる]-も ___-から 落[お]ちる」-だ。 | 木[き] / 石[いし] / 橋[はし] | المثل: 猿も木から落ちる. | The proverb: 猿も木から落ちる.
+? 新聞[しんぶん]-の 漫画[まんが]-が 政治家[せいじか]-の 言葉[ことば]-を 笑[わら]いながら 批判[ひはん]する。 これ-が ___-だ。 | 風刺[ふうし] / お世辞[せじ] / 見栄[みえ] | نقد بالضحك: 風刺. | Criticism through laughter: 風刺.
+? 泥棒[どろぼう]-だと 思[おも]ったら、 ___。 | 隣[となり]-の 猫[ねこ]-だった / 警察[けいさつ]-を 呼[よ]びなさい / 泥棒[どろぼう]-は 悪[わる]い | بعد と思ったら تأتي المفاجأة. | After と思ったら comes the surprise.
+? 給料[きゅうりょう]-は 少[すこ]し 上[あ]がったが、 雀[すずめ]-の ___-だ。 | 涙[なみだ] / 手[て] / 声[こえ] | مبلغ زهيد: 雀の涙. | Next to nothing: 雀の涙.

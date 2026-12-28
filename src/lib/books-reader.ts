@@ -5,6 +5,7 @@
 // on the page as parts of the page's width and height (0 to 1), so the reader can lay the words over
 // the picture at any size. The page's text is those pieces in the same order, which is also the
 // order the browser reads them back when the reader selects across several of them.
+import { countWords, WORD_GAP } from "./japanese.ts";
 import { MAX_SELECTION_CHARS } from "./study/study-limits.ts";
 import type { SelectionKind } from "./study/study-actions.ts";
 import { hasJapanese, japaneseWords, joinJapaneseLines } from "./book-japanese.ts";
@@ -172,9 +173,8 @@ export function bookSelectionKind(exact: string): SelectionKind {
   if (!text || !LETTER.test(text)) return "non_text";
   if (text.length > MAX_SELECTION_CHARS) return "too_long";
   if (!LEARNED.test(text)) return "arabic_only";
-  const words = hasJapanese(text)
-    ? japaneseWords(text).length
-    : text.split(" ").filter((word) => LETTER.test(word)).length;
+  const words =
+    hasJapanese(text) && !text.includes(WORD_GAP) ? japaneseWords(text).length : countWords(text);
   if (words <= 1) return "word";
   if (words <= 6 && !/[.!?؟։。！？]["'”’)»」』）]?$/.test(text)) return "phrase";
   return "sentence";

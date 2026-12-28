@@ -166,3 +166,95 @@ test("the guide's selection maps to named pieces the server accepts", async (t) 
     await browser.close();
   }
 });
+
+test("Japanese: a kanji and its ending are one word under the pen, and 。 ends the sentence", async (t) => {
+  let browser: Browser;
+  try {
+    browser = await launch();
+  } catch (error) {
+    if (process.env.CI) throw error;
+    t.skip(`Playwright is not available here: ${String(error).slice(0, 120)}`);
+    return;
+  }
+  try {
+    const page = await browser.newPage();
+    await page.setContent(
+      `<!doctype html><meta charset="utf-8"><style>rt::after{content:attr(data-rt)}</style><body style="margin:20px;font-size:30px;line-height:2"><p class="sheet" id="line" data-seg="x"><span lang="ja"><ruby>学校<rt data-rt="がっこう"></rt></ruby>\u200bへ\u200b\u200b<ruby>行<rt data-rt="い"></rt></ruby>きます。<ruby>本<rt data-rt="ほん"></rt></ruby>\u200bを\u200b\u200b<ruby>読<rt data-rt="よ"></rt></ruby>みます。</span></p></body>`,
+    );
+    const { outputFiles } = await build({
+      entryPoints: [`${ROOT}src/components/rita-study/tech-select.ts`],
+      bundle: true,
+      format: "iife",
+      globalName: "TechSelect",
+      alias: { "@": `${ROOT}src` },
+      write: false,
+      logLevel: "silent",
+    });
+    await page.addScriptTag({ content: outputFiles[0].text });
+    await page.evaluate(() => {
+      const { TechSelect } = window as unknown as {
+        TechSelect: { attachTechSelect: (options: object) => () => void };
+      };
+      TechSelect.attachTechSelect({
+        doc: document,
+        layer: document.getElementById("line"),
+        toSheet: (x: number, y: number) => ({ x, y }),
+        onChange: () => {},
+      });
+    });
+    /** Presses beside the middle of one letter and lets go beside the middle of another. */
+    const drag = (from: string, to: string, taps = 0) =>
+      page.evaluate(
+        (p: { from: string; to: string; taps: number }) => {
+          const line = document.getElementById("line") as HTMLElement;
+          const middle = (letter: string) => {
+            const walker = document.createTreeWalker(line, NodeFilter.SHOW_TEXT);
+            for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+              const at = (node as Text).data.indexOf(letter);
+              if (at < 0) continue;
+              const range = document.createRange();
+              range.setStart(node, at);
+              range.setEnd(node, at + 1);
+              const box = range.getBoundingClientRect();
+              return { x: box.left + box.width / 2, y: box.top + box.height / 2 };
+            }
+            throw new Error(letter);
+          };
+          const send = (type: string, x: number, y: number) =>
+            line.dispatchEvent(
+              new PointerEvent(type, {
+                pointerId: 7,
+                pointerType: "pen",
+                clientX: x,
+                clientY: y,
+                bubbles: true,
+              }),
+            );
+          const a = middle(p.from);
+          const b = middle(p.to);
+          for (let i = 0; i < p.taps; i++) {
+            send("pointerdown", a.x, a.y);
+            send("pointerup", a.x, a.y);
+          }
+          if (!p.taps) {
+            send("pointerdown", a.x - 4, a.y);
+            send("pointermove", b.x + 4, b.y);
+            send("pointerup", b.x + 4, b.y);
+          }
+          return {
+            text: String(document.getSelection()).replaceAll("\u200b", ""),
+            boxes: document.querySelectorAll("#st-fx .b").length,
+          };
+        },
+        { from, to, taps } as never,
+      );
+    assert.deepEqual(await drag("学", "校"), { text: "学校", boxes: 1 });
+    assert.deepEqual(await drag("行", "行"), { text: "行きます", boxes: 1 });
+    assert.deepEqual(await drag("き", "行"), { text: "行きます", boxes: 1 }, "from its ending");
+    assert.deepEqual(await drag("校", "へ"), { text: "学校へ", boxes: 2 });
+    assert.equal((await drag("行", "行", 2)).text, "学校へ行きます。");
+    assert.equal((await drag("読", "読", 2)).text, "本を読みます。");
+  } finally {
+    await browser.close();
+  }
+});

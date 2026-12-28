@@ -2,6 +2,7 @@
 // exchange; nothing is accepted unless the term really appears in what the learner asked
 // or in what Uzywa answered, so an invented or neighbouring word can never slip in.
 import { foldArmenian } from "./armenian.ts";
+import { foldJapanese, holdsJapanese, japaneseText, keepKana, plainJapanese } from "./japanese.ts";
 import type { LearningItem } from "./rita-learning.ts";
 import { learningKey } from "./rita-learning.ts";
 
@@ -10,19 +11,18 @@ export const MAX_ITEMS_PER_TURN = 3;
 
 /** Removes markdown, quotes and edge punctuation the voice reply may carry around a word. */
 export function cleanTerm(raw: unknown): string {
-  return String(raw ?? "")
+  return plainJapanese(String(raw ?? ""))
     .normalize("NFKC")
     .replace(/[*_`~#]+/g, "")
-    .replace(/[“”„"«»‹›]/g, "")
-    .replace(/^[\s.,;:!?،؛؟։՝()[\]{}\-–—]+|[\s.,;:!?،؛؟։՝()[\]{}\-–—]+$/g, "")
+    .replace(/[“”„"«»‹›「」『』]/g, "")
+    .replace(/^[\s.,;:!?،؛؟։՝。、？！()[\]{}\-–—]+|[\s.,;:!?،؛؟։՝。、？！()[\]{}\-–—]+$/g, "")
     .replace(/\s+/g, " ")
     .trim()
     .slice(0, 180);
 }
 
 function fold(text: string): string {
-  return foldArmenian(text)
-    .normalize("NFKD")
+  return keepKana(foldJapanese(foldArmenian(text)).normalize("NFKD"))
     .replace(/[\u064B-\u065F\u0640]/g, "")
     .replace(/[\u0300-\u036F]/g, "")
     .replace(/[أإآٱ]/g, "ا")
@@ -41,6 +41,8 @@ const ARTICLE = /^(?:der|die|das|ein|eine|the|a|an)\s+/i;
 export function appearsIn(term: string, ...texts: string[]): boolean {
   const bare = fold(cleanTerm(term).replace(ARTICLE, ""));
   if (!bare) return false;
+  // Japanese writes no spaces, so a word is looked for anywhere in it.
+  if (japaneseText(bare)) return texts.some((text) => holdsJapanese(fold(text), bare));
   const haystack = ` ${texts.map(fold).join(" | ")} `;
   return haystack.includes(` ${bare} `);
 }

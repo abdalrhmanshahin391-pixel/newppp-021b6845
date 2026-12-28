@@ -8,7 +8,9 @@ import {
   useState,
 } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { useReadings } from "@/components/rita-lessons/WordSound";
 import { renderGuideHtml } from "@/lib/guides/guide-html";
+import { japaneseText } from "@/lib/japanese";
 import { guideSlides, type GuideContent } from "@/lib/guides/guide-content";
 import { packPages, pageSlides, type GuidePart } from "@/lib/guides/guide-pages";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
@@ -94,14 +96,16 @@ export const GuideFrame = forwardRef<
     title: string;
     /** The free conversation's board, just written: its parts come in one after another. */
     reveal?: boolean;
-    /** Armenian: how the words are said shows under them (`data-sound` in the document). */
+    /** Armenian and Japanese: how the words are said shows by them (`data-sounds` on the document). */
     sound?: boolean;
+    /** Japanese for beginners: the document has Latin letters under its texts too. */
+    latin?: boolean;
     onLoad?: (doc: Document) => void;
     /** Called (at most once per frame) when the reading place changes, with the sheet's y in view. */
     onScroll?: (readingY: number) => void;
   }
 >(function GuideFrame(
-  { content, title, reveal: arrive = false, sound = false, onLoad, onScroll },
+  { content, title, reveal: arrive = false, sound = false, latin = false, onLoad, onScroll },
   ref,
 ) {
   const scroller = useRef<HTMLDivElement | null>(null);
@@ -131,7 +135,11 @@ export const GuideFrame = forwardRef<
   // A learner who learns through English reads the guide without its Arabic note.
   const learner = useLearnerLanguage().value;
   const ui = useUiLanguage();
+  // A Japanese guide waits for the readings of its kanji: they are drawn into the document.
+  const japanese = useMemo(() => japaneseText(JSON.stringify(content)), [content]);
+  const ready = useReadings(japanese);
   const html = useMemo(() => {
+    if (!ready) return "";
     const origin = typeof window === "undefined" ? "" : window.location.origin;
     const shown =
       learner === "en" && content.arabic_note ? { ...content, arabic_note: "" } : content;
@@ -140,9 +148,10 @@ export const GuideFrame = forwardRef<
       screen: true,
       draft: false,
       reveal: arrive,
+      latin,
       fontBase: `${origin}/fonts/guides/`,
     });
-  }, [arrive, content, learner]);
+  }, [arrive, content, latin, learner, ready]);
 
   /** Where the sheet starts inside the scrolling box (it is centred when narrower). */
   const offsetX = () => {

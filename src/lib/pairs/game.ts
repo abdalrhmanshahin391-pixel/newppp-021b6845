@@ -8,6 +8,7 @@
 //   - time: 60 s to start, +2 s for a right match, -2 s for a wrong one, never above 90 s;
 //   - points: 10 a match, 15 from three in a row, 20 from five in a row.
 import { foldArmenian } from "../armenian.ts";
+import { foldJapanese } from "../japanese.ts";
 
 export type PairCard = { id: string; front: string; back: string };
 export type SourceCard = { id?: string; front?: unknown; back?: unknown };
@@ -28,11 +29,11 @@ export function cardText(value: unknown): string {
 /** Text compared for "the same answer": case, marks and punctuation do not count. */
 export function sameText(a: string, b: string): boolean {
   const norm = (s: string) =>
-    foldArmenian(s)
+    foldJapanese(foldArmenian(s))
       .normalize("NFKD")
       .replace(/[̀-ًͯ-ٰٟ]/g, "")
       .toLowerCase()
-      .replace(/[.,;:!?()"'«»،؛؟։՝\-–—]/g, " ")
+      .replace(/[.,;:!?()"'«»،؛؟։՝。、「」・〜\-–—]/g, " ")
       .replace(/\s+/g, " ")
       .trim();
   return norm(a) === norm(b);

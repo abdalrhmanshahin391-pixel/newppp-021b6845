@@ -9,10 +9,13 @@
 // the gap between lines, and each new word makes a short arcade "ti".
 
 import { hasJapanese, japaneseBreak, japaneseWords } from "@/lib/book-japanese";
+import { WORD_GAP } from "@/lib/japanese";
 import { blip, chirp, primeSound } from "./tech-sound";
 
-type Caret = { node: Text; offset: number; x: number };
-type Word = { node: Text; start: number; end: number };
+type Place = { node: Text; offset: number };
+type Caret = Place & { x: number };
+/** A word runs from one place to another: kanji under a reading (<ruby>) are a text node of their own. */
+type Word = { from: Place; to: Place };
 
 const WORD_CHAR = /[\p{L}\p{N}'’-]/u;
 const WORDS = /[\p{L}\p{N}'’-]+/gu;
@@ -52,12 +55,12 @@ function caretAt(doc: Document, x: number, y: number, scope: string): Caret | nu
  * The words of a text and where they are. Japanese has no spaces between them, so they are found;
  * where the text itself says where its words end (the lessons' unseen signs), that is kept.
  */
-function wordsOf(text: string): { start: number; end: number }[] {
+function wordsOf(text: string, signed: boolean): { start: number; end: number }[] {
   const runs = [...text.matchAll(WORDS)].map((match) => ({
     start: match.index ?? 0,
     end: (match.index ?? 0) + match[0].length,
   }));
-  if (!hasJapanese(text) || text.includes("\u200b")) return runs;
+  if (signed || !hasJapanese(text)) return runs;
   return runs.flatMap(({ start, end }) => {
     const run = text.slice(start, end);
     if (!hasJapanese(run)) return [{ start, end }];
@@ -66,6 +69,12 @@ function wordsOf(text: string): { start: number; end: number }[] {
       end: start + index + word.length,
     }));
   });
+}
+
+/** Whether the text around a piece of it says where its words are. */
+function isSigned(node: Node): boolean {
+  const block = node.parentElement?.closest("[data-seg], p, li, td, th, h1, h2, h3");
+  return (block ?? node.parentElement ?? node).textContent?.includes(WORD_GAP) ?? false;
 }
 
 /** The letter under the finger: a caret stands before or after it, whichever is nearer. */
@@ -78,32 +87,64 @@ function letterAt({ node, offset, x }: Caret): number {
   return x >= box.left && x < box.right ? offset - 1 : offset;
 }
 
+/** The next piece of text on one side, when the two are cut apart only by the reading above a kanji. */
+function neighbour(node: Text, side: "previousSibling" | "nextSibling"): Text | null {
+  const ruby = node.parentElement?.closest("ruby") ?? null;
+  let next: Node | null = (ruby ?? node)[side];
+  if (next?.nodeName === "RUBY")
+    next = [...next.childNodes].find((child) => child.nodeType === Node.TEXT_NODE) ?? null;
+  else if (!ruby) return null;
+  return next?.nodeType === Node.TEXT_NODE ? (next as Text) : null;
+}
+
+type Line = { texts: { node: Text; at: number }[]; words: { start: number; end: number }[] };
+
+/** The words of a piece of text, read together with those cut from it only by a reading. */
+function lineOf(node: Text): Line {
+  const texts = [node];
+  let next = neighbour(node, "previousSibling");
+  while (next) {
+    texts.unshift(next);
+    next = neighbour(next, "previousSibling");
+  }
+  next = neighbour(node, "nextSibling");
+  while (next) {
+    texts.push(next);
+    next = neighbour(next, "nextSibling");
+  }
+  let full = "";
+  const placed = texts.map((text) => {
+    const at = full.length;
+    full += text.data;
+    return { node: text, at };
+  });
+  return { texts: placed, words: wordsOf(full, isSigned(node)) };
+}
+
 /** The whole word around a caret (or null when the caret sits between words). */
 function wordAt(caret: Caret): Word | null {
-  const text = caret.node.data;
-  let start = caret.offset;
-  let end = caret.offset;
-  while (start > 0 && WORD_CHAR.test(text[start - 1])) start -= 1;
-  while (end < text.length && WORD_CHAR.test(text[end])) end += 1;
-  if (start === end) {
-    // Just after the last letter of a word: take that word.
-    if (end < text.length && WORD_CHAR.test(text[end])) end += 1;
-    else return null;
-    while (end < text.length && WORD_CHAR.test(text[end])) end += 1;
-  }
-  if (hasJapanese(text.slice(start, end))) {
-    const at = letterAt(caret);
-    const word = wordsOf(text).find((item) => at >= item.start && at < item.end);
-    return word ? { node: caret.node, ...word } : null;
-  }
-  return { node: caret.node, start, end };
+  const { texts, words } = lineOf(caret.node);
+  const own = texts.find((item) => item.node === caret.node)?.at ?? 0;
+  const letter = own + letterAt(caret);
+  const at = own + caret.offset;
+  // The word whose letter is under the finger, or the one the caret stands at the edge of.
+  const word =
+    words.find((item) => letter >= item.start && letter < item.end) ??
+    words.find((item) => at >= item.start && at <= item.end);
+  if (!word) return null;
+  const first = texts.filter((item) => item.at <= word.start).at(-1) ?? texts[0];
+  const last = texts.find((item) => word.end <= item.at + item.node.data.length) ?? texts[0];
+  return {
+    from: { node: first.node, offset: word.start - first.at },
+    to: { node: last.node, offset: word.end - last.at },
+  };
 }
 
 /** True when word `a` comes before word `b` in the page. */
 function before(doc: Document, a: Word, b: Word): boolean {
   const range = doc.createRange();
-  range.setStart(a.node, a.start);
-  return range.comparePoint(b.node, b.start) > 0;
+  range.setStart(a.from.node, a.from.offset);
+  return range.comparePoint(b.from.node, b.from.offset) > 0;
 }
 
 function select(doc: Document, range: Range) {
@@ -170,6 +211,24 @@ function sentenceRange(doc: Document, caret: Caret): Range | null {
   return range;
 }
 
+/** Adds the boxes of a word's next letters to it: those on its last line make that box longer. */
+function join(word: DOMRect[], rects: DOMRect[]) {
+  const last = word[word.length - 1];
+  const [first, ...rest] = rects;
+  if (Math.abs(first.bottom - last.bottom) > last.height / 2) word.push(first);
+  else {
+    const left = Math.min(last.left, first.left);
+    const top = Math.min(last.top, first.top);
+    word[word.length - 1] = new DOMRect(
+      left,
+      top,
+      Math.max(last.right, first.right) - left,
+      Math.max(last.bottom, first.bottom) - top,
+    );
+  }
+  word.push(...rest);
+}
+
 /** Every word inside a range, with its boxes on screen (one per line it covers). */
 function wordBoxes(doc: Document, range: Range): DOMRect[][] {
   const root =
@@ -179,18 +238,31 @@ function wordBoxes(doc: Document, range: Range): DOMRect[][] {
   if (!root) return [];
   const walker = doc.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   const words: DOMRect[][] = [];
+  const seen = new Set<Text>();
   for (let node = walker.nextNode(); node; node = walker.nextNode()) {
     const text = node as Text;
-    if (!range.intersectsNode(text)) continue;
-    const from = text === range.startContainer ? range.startOffset : 0;
-    const to = text === range.endContainer ? range.endOffset : text.data.length;
-    for (const word of wordsOf(text.data)) {
-      if (word.end <= from || word.start >= to) continue;
-      const piece = doc.createRange();
-      piece.setStart(text, Math.max(from, word.start));
-      piece.setEnd(text, Math.min(to, word.end));
-      const rects = [...piece.getClientRects()].filter((r) => r.width > 0 && r.height > 0);
-      if (rects.length) words.push(rects);
+    if (seen.has(text) || !range.intersectsNode(text)) continue;
+    const line = lineOf(text);
+    for (const item of line.texts) seen.add(item.node);
+    for (const word of line.words) {
+      // A kanji and its ending are one word, one box, though the reading cuts them apart.
+      const boxes: DOMRect[] = [];
+      for (const { node: part, at } of line.texts) {
+        if (!range.intersectsNode(part)) continue;
+        const from = part === range.startContainer ? range.startOffset : 0;
+        const to = part === range.endContainer ? range.endOffset : part.data.length;
+        const start = Math.max(from, word.start - at);
+        const end = Math.min(to, word.end - at);
+        if (start >= end) continue;
+        const piece = doc.createRange();
+        piece.setStart(part, start);
+        piece.setEnd(part, end);
+        const rects = [...piece.getClientRects()].filter((r) => r.width > 0 && r.height > 0);
+        if (!rects.length) continue;
+        if (boxes.length) join(boxes, rects);
+        else boxes.push(...rects);
+      }
+      if (boxes.length) words.push(boxes);
       if (words.length >= MAX_FX_WORDS) return words;
     }
   }
@@ -396,20 +468,21 @@ export function attachTechSelect(options: {
     const focus = wordFrom(clientX, clientY)?.word;
     if (!focus) return;
     if (
-      focus.node.parentElement?.closest(scope) !== pressed.anchor.node.parentElement?.closest(scope)
+      focus.from.node.parentElement?.closest(scope) !==
+      pressed.anchor.from.node.parentElement?.closest(scope)
     )
       return;
     const range = doc.createRange();
     if (before(doc, focus, pressed.anchor)) {
-      range.setStart(focus.node, focus.start);
-      range.setEnd(pressed.anchor.node, pressed.anchor.end);
+      range.setStart(focus.from.node, focus.from.offset);
+      range.setEnd(pressed.anchor.to.node, pressed.anchor.to.offset);
     } else {
-      range.setStart(pressed.anchor.node, pressed.anchor.start);
-      range.setEnd(focus.node, focus.end);
+      range.setStart(pressed.anchor.from.node, pressed.anchor.from.offset);
+      range.setEnd(focus.to.node, focus.to.offset);
     }
     select(doc, range);
     pressed.range = range;
-    const count = wordsOf(range.toString()).length;
+    const count = wordsOf(range.toString(), isSigned(range.startContainer)).length;
     if (count !== pressed.count) blip();
     pressed.count = count;
     paint(range);

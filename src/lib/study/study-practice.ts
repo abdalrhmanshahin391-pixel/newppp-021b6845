@@ -1,4 +1,12 @@
 import { foldArmenian } from "../armenian.ts";
+import {
+  countWords,
+  foldJapanese,
+  holdsJapanese,
+  japaneseText,
+  keepKana,
+  plainJapanese,
+} from "../japanese.ts";
 import { readModelStream } from "./read-model-stream.ts";
 // Flashcards and multiple-choice questions made from what the learner selected in a study guide.
 // Pure: the prompts, and the checks that clean what the model sends back. The server functions in
@@ -45,7 +53,9 @@ export const TERM_MAX_WORDS = 5;
 export function cardKind(front: string, style?: CardStyle, learner: "ar" | "en" = "ar"): string {
   const en = learner === "en";
   if (style === "sentences") return en ? "Sentence" : "جملة";
-  const words = front.trim().split(/\s+/).filter(Boolean).length;
+  const words = japaneseText(front)
+    ? countWords(front)
+    : front.trim().split(/\s+/).filter(Boolean).length;
   if (words <= 1) return en ? "Word" : "كلمة";
   return style === "terms" || words <= TERM_MAX_WORDS
     ? en
@@ -62,11 +72,7 @@ export const NO_CARDS_TEXT =
   "ما قدرت أعمل بطاقات من هاد الجزء. القواعد والشروحات بدون أمثلة ما بتنفع بطاقات.";
 export const NO_MCQ_TEXT = "ما قدرت أعمل أسئلة من هاد الجزء. حدّد جزء أكبر شوي.";
 
-const LETTER = /\p{L}/u;
-
-function wordCount(text: string): number {
-  return text.split(/\s+/).filter((word) => LETTER.test(word)).length;
-}
+const wordCount = countWords;
 
 /**
  * Word cards: the selection's important words and expressions. A word or short phrase is one card;
@@ -86,7 +92,7 @@ export function maxCards(quote: string, style?: CardStyle): number {
 }
 
 function sentenceCount(text: string): number {
-  return text.split(/[.!?؟;:։\n]+/).filter((part) => wordCount(part) > 0).length;
+  return text.split(/[.!?؟;:։。？！\n]+/).filter((part) => wordCount(part) > 0).length;
 }
 
 /**
@@ -116,8 +122,7 @@ export function mcqCount(quote: string): number {
 
 /** Lower case, no accents, no punctuation, single spaces: for "is this text in the lesson". */
 export function looseText(text: string): string {
-  return foldArmenian(text)
-    .normalize("NFKD")
+  return keepKana(foldJapanese(foldArmenian(text)).normalize("NFKD"))
     .replace(/[̀-ًͯ-ْٰ]/g, "")
     .toLowerCase()
     .replace(/ß/g, "ss")
@@ -248,7 +253,7 @@ function noteAround(text: string, term: Set<string>[]): { note: string; at: numb
 }
 
 function clip(value: unknown, max: number): string {
-  const text = String(value ?? "")
+  const text = plainJapanese(String(value ?? ""))
     .replace(/\s+/g, " ")
     .trim();
   return text.length > max ? "" : text;
@@ -507,7 +512,13 @@ export function cleanCards(
     const key = looseText(front);
     if (!key || seen.has(key)) continue;
     if (looseText(back) === key) continue;
-    if (words) {
+    if (japaneseText(front)) {
+      // Japanese writes no spaces, so the card's words are looked for as they are written.
+      if (words && countWords(front) > TERM_MAX_WORDS + 3) continue;
+      if (!holdsJapanese(sources[0], key)) continue;
+      note = "";
+      places.push(sources[0].replaceAll(" ", "").indexOf(key.replaceAll(" ", "")));
+    } else if (words) {
       // A word card holds a word or a short expression, never a sentence.
       const term = key.split(" ");
       if (term.length > TERM_MAX_WORDS) continue;
@@ -536,10 +547,14 @@ export function cleanCards(
     .map(({ card }) => card);
 }
 
-/** More Arabic letters than Latin or Armenian ones: an Arabic phrase, not a word of the language learned. */
+/** More Arabic letters than Latin, Armenian or Japanese ones: an Arabic phrase, not a word of the language learned. */
 export function mostlyArabic(text: string): boolean {
   const arabic = (text.match(/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/g) ?? []).length;
-  const latin = (text.match(/[\p{Script=Latin}\p{Script=Armenian}]/gu) ?? []).length;
+  const latin = (
+    text.match(
+      /[\p{Script=Latin}\p{Script=Armenian}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/gu,
+    ) ?? []
+  ).length;
   return arabic > latin;
 }
 
@@ -698,7 +713,7 @@ export function forEnglishLearner(prompt: string): string {
 
 THE LEARNER SPEAKS ENGLISH, NOT ARABIC. This overrides every rule above that says Arabic:
 - Write every meaning (the back), question, "why" and "why_not" in short simple English. Never Arabic, never Jordanian wording.
-- Where a rule says the front is never Arabic, it is also never English when the language being learned is German, French, Spanish or Armenian: the front is that language's side, and an English side only tells you the meaning.
+- Where a rule says the front is never Arabic, it is also never English when the language being learned is German, French, Spanish, Armenian or Japanese: the front is that language's side, and an English side only tells you the meaning.
 - Examples above that show Arabic meanings show the form only; give the meaning in English (Guten Morgen -> Good morning).`;
 }
 
@@ -712,7 +727,7 @@ Return ONLY JSON: {"cards":[{"front":"...","back":"...","note":"..."}]}
 Rules:
 - Aim for ${limit} cards (never more). Choose the ${limit} most useful for a learner: the harder, less common words and the expressions worth knowing. Most texts of this length have ${limit}: count the phrasal verbs, fixed expressions and words used together, not only single hard words. Give fewer only when the text really has fewer worth learning; leave out easy everyday words a learner already knows (book, most, written, things, place). Return {"cards":[]} only when nothing fits.
 - Look for: less common or hard words; phrasal verbs (look after, give up); fixed expressions and idioms (for its own sake, in the long run); words that are used together (take place, make a decision, a subordinate place); in German, nouns with their article and verbs with their preposition.
-- The front is always in the language being learned (English, German, French, Spanish or Armenian), never Arabic. When the SELECTED TEXT pairs Arabic with it (a table with an Arabic column, a word and its translation), the front is the side in the language being learned and the Arabic side only tells you the meaning.
+- The front is always in the language being learned (English, German, French, Spanish, Armenian or Japanese), never Arabic. When the SELECTED TEXT pairs Arabic with it (a table with an Arabic column, a word and its translation), the front is the side in the language being learned and the Arabic side only tells you the meaning.
 - The front is copied as written in the SELECTED TEXT: one word or a short expression of at most ${TERM_MAX_WORDS} words. Never a whole sentence. A word broken at a line end with a hyphen ("dis- cusses") is one word: write it whole ("discusses").
 - Leave out names of people and places, numbers, and very common little words (the, a, and, is, to, der, und, ist, ich).
 - The back is the meaning it has in THIS text, in short simple Arabic (Jordanian wording is fine), at most 120 characters. When the front is a changed form (a plural, a past, -ing, -s, a conjugated verb), end the back with its dictionary form in brackets, for example "بيناقش (discuss)". No markdown.
