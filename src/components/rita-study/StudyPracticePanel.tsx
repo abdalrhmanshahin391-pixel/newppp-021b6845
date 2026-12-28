@@ -452,7 +452,15 @@ function Cards({
             </span>
           </span>
         </button>
-        {language && <CardListen key={index} text={card.front} language={language} call={call} />}
+        {language && (
+          <CardListen
+            key={index}
+            text={card.front}
+            language={language}
+            call={call}
+            next={cards.slice(index + 1, index + 3).map((one) => one.front)}
+          />
+        )}
       </div>
 
       <nav className="st-deck-nav" aria-label={lt("التنقل بين البطاقات", "Move between cards")}>

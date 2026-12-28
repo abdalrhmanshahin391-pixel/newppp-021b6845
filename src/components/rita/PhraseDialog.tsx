@@ -7,6 +7,7 @@ import {
   getPhraseAudio,
   cachedExplanation,
   playPhraseUrl,
+  preparePhrase,
   speakPhrase,
   rememberExplanation,
   stopPhraseAudio,
@@ -63,7 +64,7 @@ export function PhraseDialog({
   context?: string;
   /** A non-modal study card with one pronunciation action. */
   compact?: boolean;
-  /** Set in a French, Spanish, Armenian or Japanese lesson: the meaning is asked for that language, and the browser says it. */
+  /** Set in a French, Spanish, Armenian or Japanese lesson: the meaning is asked for that language, and the browser says it (Armenian: the site's voice). */
   learning?: CourseLanguage;
   onClose: () => void;
   onPlayingChange?: (playing: boolean) => void;
@@ -103,6 +104,11 @@ export function PhraseDialog({
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [onClose]);
+
+  // The sound is made while the learner reads the meaning.
+  useEffect(() => {
+    if (learning) preparePhrase(text, COURSE_LANGUAGES[learning].speech);
+  }, [learning, text]);
 
   // Closing the window stops the voice and gives the microphone back.
   useEffect(
@@ -159,7 +165,10 @@ export function PhraseDialog({
   // Without a voice of the language on the device, trying again would not help.
   const noVoice =
     course === "hy"
-      ? lt("هالجهاز ما فيه صوت أرمني.", "This device has no Armenian voice.")
+      ? lt(
+          "ما قدرنا نجهّز صوت هاي الكلمة على جهازك. جرّب كمان شوي.",
+          "We could not get this word's sound ready on your device. Try again in a little while.",
+        )
       : course === "ja"
         ? lt("هالجهاز ما فيه صوت ياباني.", "This device has no Japanese voice.")
         : null;
@@ -197,15 +206,18 @@ export function PhraseDialog({
       setPlaying(null);
       stopPhraseAudio();
       if (course) {
-        setBusy(null);
-        setPlaying(style);
-        onPlayingChange?.(true);
         const spoken = await speakPhrase(
           text,
           COURSE_LANGUAGES[course].speech,
           style === "fast" ? 0.95 : 0.7,
+          () => {
+            setBusy(null);
+            setPlaying(style);
+            onPlayingChange?.(true);
+          },
         );
         if (mine !== token.current) return;
+        setBusy(null);
         setPlaying(null);
         if (!spoken) setAudioError(true);
         onPlayingChange?.(false);

@@ -51,6 +51,7 @@ import { boardLesson, chatLesson } from "@/lib/free-talk-explain";
 import { courseLanguage } from "@/lib/course-language";
 import { spokenExplanation } from "@/lib/explanation-language";
 import { getActiveLanguage } from "@/lib/language-scope";
+import { fetchEarly } from "@/lib/voice/maker";
 import { guideSegmentMap, type GuideSegment } from "@/lib/guides/guide-blocks";
 import type { LearningItem } from "@/lib/rita-learning";
 import type { PracticeAction, SelectionKind, StudyAction } from "@/lib/study/study-actions";
@@ -262,6 +263,7 @@ export function FreeTalkEmith({
 
   useEffect(() => {
     setSound(soundOn());
+    fetchEarly(getActiveLanguage());
     return installSoundUnlock();
   }, []);
   // Each place has its own spot; moving to another (a phone's sheet opening) closes the wheel.

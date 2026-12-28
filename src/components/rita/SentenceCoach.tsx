@@ -211,11 +211,14 @@ export function SentenceCoach({
       stopPhraseAudio();
       setPlaying(null);
       if (course) {
-        setBusy(null);
-        setPlaying(text);
-        onPlayingChange?.(true);
-        await speakPhrase(text, COURSE_LANGUAGES[course].speech, 0.95);
+        setBusy(text);
+        await speakPhrase(text, COURSE_LANGUAGES[course].speech, 0.95, () => {
+          setBusy(null);
+          setPlaying(text);
+          onPlayingChange?.(true);
+        });
         if (mine !== token.current) return;
+        setBusy(null);
         setPlaying(null);
         onPlayingChange?.(false);
         return;

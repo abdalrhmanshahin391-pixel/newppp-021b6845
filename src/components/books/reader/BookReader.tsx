@@ -148,6 +148,7 @@ import "./book-reader.css";
 import { readSplit, SPLIT_KEY, useWide } from "./reader-layout";
 import { currentSpokenLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { getActiveLanguage } from "@/lib/language-scope";
+import { fetchEarly } from "@/lib/voice/maker";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 
 type Ui = "en" | "ar";
@@ -390,6 +391,7 @@ export function BookReader({
   }, []);
   const [tip, setTip] = useState(false);
   useEffect(() => setTip(readStore(TIP_KEY) !== "1"), []);
+  useEffect(() => fetchEarly(getActiveLanguage()), []);
   const [jump, setJump] = useState(String(page));
   const memoryKey = `book:${book.id}`;
 

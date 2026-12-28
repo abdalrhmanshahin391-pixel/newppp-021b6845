@@ -46,6 +46,9 @@ const FIXTURES = {
   // An Arabic learner: nothing on the words page is translated.
   useSiteTranslation: `export function useSiteTranslation(){return {language:null,visit:null,waiting:false,waitingMore:false,more(){}}}`,
   maker: `export function hurryClip(){}
+export const onlyThisVoice=()=>false;
+export const voiceTrouble=()=>null;
+export const fetchEarly=()=>{};
 export async function makeClip(text,lang,bring){if(bring!==false)window.__bring=true;return null}
 export function bringVoice(){}
 export function watchDownload(tell){window.__download=tell;tell(null);return ()=>{}}`,

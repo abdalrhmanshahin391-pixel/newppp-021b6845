@@ -19,6 +19,7 @@ import {
 } from "@/lib/study/study-practice";
 import type { StudyLessonData } from "@/lib/study/study-types";
 import { PhraseDialog } from "@/components/rita/PhraseDialog";
+import { fetchEarly } from "@/lib/voice/maker";
 import { MAX_CONTEXT_CHARS } from "@/lib/study/study-resolve";
 import {
   needsTranslation,
@@ -259,6 +260,7 @@ export function StudyPage({
   useEffect(() => setSound(soundOn()), []);
   // Wake the sound on the first touch anywhere (and after every tab switch), before it is needed.
   useEffect(() => installSoundUnlock(), []);
+  useEffect(() => fetchEarly(lesson.language), [lesson.language]);
 
   const selected = useMemo(() => {
     if (!selection) return null;

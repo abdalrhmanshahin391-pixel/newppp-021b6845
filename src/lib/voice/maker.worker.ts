@@ -4,11 +4,23 @@
 // the first time; a download that broke off goes on where it stopped). Nothing the learner wrote leaves the device.
 import type { MakerReply, MakerRequest } from "./maker-messages.ts";
 import { modelUrl, PIECE } from "./voice-files.ts";
-import { phonemesOf, tidy, wordTimes, type Dictionary, type VoiceLang } from "./phonemes.ts";
+import {
+  fromPause,
+  leadFor,
+  phonemesOf,
+  tidy,
+  wordTimes,
+  type Dictionary,
+  type VoiceLang,
+} from "./phonemes.ts";
 
 const RATE = 24000;
 const MODEL_CACHE = "uzywa-voice-model-v1";
 const ENGINE = "/voice-engine";
+/** Samples of sound for one step of the model's own timing. */
+const FRAME = 600;
+/** How many symbols before the word its sound begins, so that the voice is steady when it comes. */
+const BEFORE = 3;
 
 type Tensor = { data: Float32Array | BigInt64Array };
 type Session = { run(feeds: Record<string, unknown>): Promise<Record<string, Tensor>> };
@@ -20,6 +32,15 @@ type Runtime = {
   };
 };
 type Espeak = {
+  FS_createPath(parent: string, path: string, read: boolean, write: boolean): void;
+  FS_createDataFile(
+    folder: string,
+    name: string,
+    data: Uint8Array,
+    read: boolean,
+    write: boolean,
+    own: boolean,
+  ): void;
   eSpeakNGWorker: new () => {
     set_voice(name: string, variant: string, a: number, b: number, c: number): number;
     synthesize_and_get_phonemes(text: string, onAudio: () => boolean): string;
@@ -35,7 +56,7 @@ const reply = (message: MakerReply, move: Transferable[] = []) =>
 const load = <T>(address: string) => import(/* @vite-ignore */ address) as Promise<T>;
 
 let runtime: Promise<Runtime> | null = null;
-let dictionary: Promise<Dictionary> | null = null;
+const dictionaries = new Map<"hy" | "others", Promise<Dictionary>>();
 const voices = new Map<VoiceLang, Promise<Voice>>();
 
 function theRuntime(): Promise<Runtime> {
@@ -47,25 +68,52 @@ function theRuntime(): Promise<Runtime> {
   return runtime;
 }
 
-function theDictionary(): Promise<Dictionary> {
-  dictionary ??= (async () => {
+const SOUNDS = "/usr/share/espeak-ng-data";
+/** Armenian's own files, which the dictionary's package here does not hold. */
+async function addArmenian(espeak: Espeak): Promise<void> {
+  const response = await fetch(`${ENGINE}/hy_dict.bin`);
+  if (!response.ok) throw new Error(`voice model ${response.status}`);
+  const words = new Uint8Array(await response.arrayBuffer());
+  const about = new TextEncoder().encode("name Armenian (East Armenia)\nlanguage hy\n");
+  espeak.FS_createPath("/", `${SOUNDS.slice(1)}/lang/ine`, true, true);
+  espeak.FS_createDataFile(SOUNDS, "hy_dict", words, true, true, true);
+  espeak.FS_createDataFile(`${SOUNDS}/lang/ine`, "hy", about, true, true, true);
+}
+
+/** Armenian has a dictionary to itself: after another language, one would read its numbers wrongly. */
+function theDictionary(lang: VoiceLang): Promise<Dictionary> {
+  const group = lang === "hy" ? "hy" : "others";
+  const known = dictionaries.get(group);
+  if (known) return known;
+  const dictionary = (async () => {
     const { default: start } = await load<{ default: (o: object) => Promise<Espeak> }>(
       `${ENGINE}/espeak-ng.js`,
     );
     const espeak = await start({ locateFile: (file: string) => `${ENGINE}/${file}` });
+    if (group === "hy") await addArmenian(espeak);
     const speaker = new espeak.eSpeakNGWorker();
     let now = "";
     return (text: string, lang: VoiceLang) => {
-      if (now !== lang) speaker.set_voice(lang === "de" ? "de" : "en-us", "", 0, 0, 0);
+      if (now !== lang) speaker.set_voice(lang === "en" ? "en-us" : lang, "", 0, 0, 0);
       now = lang;
       return speaker.synthesize_and_get_phonemes(text, () => false).replace(/\s*\n\s*/g, " ");
     };
   })();
+  dictionaries.set(group, dictionary);
+  dictionary.catch(() => dictionaries.delete(group));
   return dictionary;
 }
 
+const coming = new Map<string, Promise<unknown>>();
 /** One file of the model: from this device when it was fetched before. */
 async function piece(address: string): Promise<ArrayBuffer> {
+  // The same piece may be on its way for later (fetchVoice): it is not asked for twice.
+  await coming.get(address)?.catch(() => undefined);
+  const job = readPiece(address);
+  coming.set(address, job);
+  return job.finally(() => coming.delete(address));
+}
+async function readPiece(address: string): Promise<ArrayBuffer> {
   const store = "caches" in self ? await caches.open(MODEL_CACHE).catch(() => null) : null;
   const kept = await store?.match(address);
   if (kept) return kept.arrayBuffer();
@@ -76,15 +124,29 @@ async function piece(address: string): Promise<ArrayBuffer> {
   return data;
 }
 
-async function openVoice(lang: VoiceLang, progress: (share: number) => void): Promise<Voice> {
+type About = Omit<Voice, "session"> & { bytes: number };
+async function aboutVoice(lang: VoiceLang): Promise<About> {
   const response = await fetch(`${ENGINE}/${lang}.json`);
   if (!response.ok) throw new Error(`voice model ${response.status}`);
-  const about = (await response.json()) as {
-    bytes: number;
-    vocab: Record<string, number>;
-    style: number[][];
-    scale: number;
-  };
+  return (await response.json()) as About;
+}
+
+/** Puts the voice's files on this device and holds none of them; one at a time, behind everything else. */
+async function fetchVoice(lang: VoiceLang): Promise<void> {
+  if (!("caches" in self)) return;
+  const store = await caches.open(MODEL_CACHE);
+  const { bytes } = await aboutVoice(lang);
+  for (let from = 0; from < bytes; from += PIECE) {
+    const address = modelUrl(lang, from, Math.min(from + PIECE, bytes) - 1);
+    if (await store.match(address)) continue;
+    await piece(address);
+    // Nothing is kept on this device: fetching the rest would be for nothing.
+    if (!(await store.match(address))) return;
+  }
+}
+
+async function openVoice(lang: VoiceLang, progress: (share: number) => void): Promise<Voice> {
+  const about = await aboutVoice(lang);
   const model = new Uint8Array(about.bytes);
   let next = 0;
   let got = 0;
@@ -116,14 +178,18 @@ async function make(request: MakerRequest): Promise<void> {
   }
   const [{ session, vocab, style, scale }, say, ort] = await Promise.all([
     voice,
-    theDictionary(),
+    theDictionary(lang),
     theRuntime(),
   ]);
   if (text === null) return reply({ id, kind: "open" });
   const symbols = [...phonemesOf(text, lang, say)].filter((s) => s in vocab);
   if (!symbols.length) throw new Error("nothing to say");
-  const row = style[Math.min(style.length, symbols.length) - 1];
-  const ids = BigInt64Array.from([0, ...symbols.map((s) => vocab[s]), 0], BigInt);
+  const lead = [...leadFor(symbols, lang, say)].filter((s) => s in vocab);
+  const line = [...lead, ...symbols];
+  const row = style[Math.min(style.length, line.length) - 1];
+  const ids = BigInt64Array.from([0, ...line.map((s) => vocab[s]), 0], BigInt);
+  // The Armenian model turns into sound only what comes from this symbol on.
+  const from = lead.length ? lead.length - BEFORE : 0;
   const out = await session.run({
     input_ids: new ort.Tensor("int64", ids, [1, ids.length]),
     style: new ort.Tensor(
@@ -131,13 +197,22 @@ async function make(request: MakerRequest): Promise<void> {
       Float32Array.from(row, (v) => v / scale),
       [1, row.length],
     ),
-    speed: new ort.Tensor("float32", Float32Array.of(1), [1]),
+    ...(lang === "hy"
+      ? { from: new ort.Tensor("int64", BigInt64Array.of(BigInt(from)), [1]) }
+      : { speed: new ort.Tensor("float32", Float32Array.of(1), [1]) }),
   });
-  const wave = out.waveform.data as Float32Array;
+  let wave = out.waveform.data as Float32Array;
   // A browser that gets the sums wrong gives silence or noise: better its own voice than that.
   if (!wave.length || !wave.every(Number.isFinite) || !wave.some((v) => Math.abs(v) > 0.02))
     throw new Error("the voice came out empty");
-  const frames = Array.from(out.duration.data as BigInt64Array, Number);
+  let frames = Array.from(out.duration.data as BigInt64Array, Number);
+  if (lead.length) {
+    const length = (list: number[]) => list.reduce((sum, n) => sum + n, 0) * FRAME;
+    const comma = length(frames.slice(from, lead.length - 1));
+    const word = length(frames.slice(from, lead.length + 1));
+    wave = wave.slice(fromPause(wave, comma, word + 0.04 * RATE));
+    frames = [];
+  }
   const { audio, start } = tidy(wave, RATE);
   const times = wordTimes(text, symbols, frames, wave.length / RATE);
   const end = audio.length / RATE;
@@ -153,6 +228,7 @@ async function make(request: MakerRequest): Promise<void> {
 let queue = Promise.resolve();
 self.addEventListener("message", (event: MessageEvent<MakerRequest>) => {
   const request = event.data;
+  if (request.fetch) return void fetchVoice(request.lang).catch(() => undefined);
   queue = queue.then(() =>
     make(request).catch((error: unknown) =>
       reply({ id: request.id, kind: "failed", reason: String(error).slice(0, 200) }),
