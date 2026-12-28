@@ -14,6 +14,7 @@ const entry = `
 import React from 'react';
 import {createRoot} from 'react-dom/client';
 import {createRootRoute,createRoute,createRouter,RouterProvider,Outlet} from '@tanstack/react-router';
+import {QueryClient,QueryClientProvider} from '@tanstack/react-query';
 import i18n from 'i18next';
 import {initReactI18next} from 'react-i18next';
 import {StudyPage} from './src/components/rita-study/StudyPage';
@@ -31,7 +32,7 @@ const p=createRoute({getParentRoute:()=>r,path:'/preview',component:()=> <StudyP
 const router=createRouter({routeTree:r.addChildren([p])});
 if(new URLSearchParams(location.search).has('fresh')) for(const key of Object.keys(localStorage)) if(key.startsWith('rita.phrase.'))localStorage.removeItem(key);
 localStorage.setItem('uzyra-study-sound',new URLSearchParams(location.search).has('interaction')?'on':'off');
-createRoot(document.getElementById('app')).render(<RouterProvider router={router}/>);
+createRoot(document.getElementById('app')).render(<QueryClientProvider client={new QueryClient()}><RouterProvider router={router}/></QueryClientProvider>);
 window.qaSelect=(wanted, occurrence=0)=>{
  const doc=document.querySelector('iframe')?.contentDocument;
  if(!doc)throw Error('Guide not ready');
