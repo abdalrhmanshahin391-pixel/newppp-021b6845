@@ -151,3 +151,40 @@ a sentence that sounds foreign.
   `supabase/tests/books/89c_books_armenian_library_test.sql`, and the two browser checks,
   `check-library-look.mjs` (what a learner of Armenian sees) and `check-own-books.mjs` (an Armenian book
   open in the reader).
+
+## The Japanese story shelf (30 books, Dec 2026)
+
+The Japanese twin of the French, Spanish and Armenian shelves, number for number: 8 at A1, 9 at A2, 8 at
+B1, 5 at B2, 10 to 18 pages each. Eighteen are new stories written for Uzywa. Twelve retell or shorten old
+tales (Momotaro, the crane wife, The Tale of the Bamboo Cutter, rakugo jokes) and works whose authors died
+long ago (Natsume Soseki, Mori Ogai, Akutagawa, Arishima, Miyazawa Kenji, Lafcadio Hearn). The Hearn tales
+are told from his English book, not from a Japanese translation. The author line of a retelling ends in
+«より» («from»), and the last page says what was shortened.
+
+**Not checked yet:** no native Japanese reader has read them. They were written and read a second time
+here; the reading of every kanji was made with a dictionary program (Sudachi, checked against Janome) and
+the words with more than one reading were settled one by one in their sentence.
+
+- **Texts:** `supabase/japanese-books/texts/<slug>.md`, with the reading of every kanji word after it, as
+  Aozora Bunko writes them: `朝《あさ》`, and `｜` where the word starts if that is not clear. A1 has spaces
+  between its phrases, like first readers in Japan. **Titles, levels, Arabic names and descriptions:**
+  `supabase/japanese-books/books.json`.
+- **PDFs:** `python3 scripts/japanese-books/build_pdfs.py` (it writes the page counts back into
+  `books.json`; needs fpdf2, fonttools and pypdf). The readings are **drawn** over the words, not written
+  as text: a selection, the search and Emith get «朝», never «あさ朝». Lines break by the Japanese rules (no
+  «。» or small «ょ» at the start of a line).
+- **Fonts:** `scripts/japanese-books/make_fonts.py` cuts the three open fonts (SIL Open Font License) to
+  the letters the books use. Run it again when a text gets a new kanji; the build stops if one is missing.
+- **Covers:** `python3 scripts/japanese-books/build_covers.py`.
+- **Rows:** `node scripts/build-japanese-books-sql.mjs` builds
+  `supabase/migrations/20261228150000_books_japanese_library.sql` (the drizzle copy, 0083, is the same
+  file; 0078 to 0082 are the Japanese course's). It only adds, can be run again, and leaves a book the
+  admin already has alone. Publish the site first, then run it: the covers and PDFs are files of the site.
+- **In the reader:** Japanese has no spaces, so `book-japanese.ts` finds the words (the browser's own word
+  breaker, with a verb and its endings joined and particles left alone): a tap takes one word, «。» ends a
+  sentence, lines are joined without a space, and Emith is asked for the reading of each word. A word cut
+  by the end of a line is tapped as two parts.
+- **Checks:** `src/lib/books-japanese.test.ts`, `src/lib/book-japanese.test.ts`,
+  `supabase/tests/books/89d_books_japanese_library_test.sql`, and the two browser checks,
+  `check-library-look.mjs` (what a learner of Japanese sees) and `check-own-books.mjs` (a Japanese book
+  open in the reader).

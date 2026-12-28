@@ -587,7 +587,14 @@
       "idx": 83,
       "version": "7",
       "when": 1798020080000,
-      "tag": "0083_free_start_for_everyone",
+      "tag": "0083_books_japanese_library",
+      "breakpoints": true
+    },
+    {
+      "idx": 84,
+      "version": "7",
+      "when": 1798020090000,
+      "tag": "0084_free_start_for_everyone",
       "breakpoints": true
     }
   ]

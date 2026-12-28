@@ -64,9 +64,9 @@ const planSchema = z.object({
   feature_all_in_one: z.boolean().default(true),
   /** Whiteboard explanations; left out of the save until the column exists (0046). */
   feature_whiteboard: z.boolean().optional(),
-  /** Emith requests every month, or once per account; left out until the column exists (0083). */
+  /** Emith requests every month, or once per account; left out until the column exists (0084). */
   emith_period: z.enum(["monthly", "lifetime"]).optional(),
-  /** An account on this plan opens every service; left out until the column exists (0083). */
+  /** An account on this plan opens every service; left out until the column exists (0084). */
   services_open: z.boolean().optional(),
   perks: z.array(z.string().max(120)).max(12).default([]),
   published: z.boolean(),
