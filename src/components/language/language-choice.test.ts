@@ -73,6 +73,11 @@ test("a few come first, once each: the device's, Arabic and English, then the co
     assert.equal(new Set(list).size, 8);
   }
   assert.equal(codes(suggestedLanguages(device("ar"), "JO", "hy"))[0], "hy");
+  const mexican = codes(suggestedLanguages(device("es-MX"), "MX", null));
+  assert.deepEqual(
+    mexican.filter((code) => code.startsWith("es")),
+    ["es-mx"],
+  );
 });
 
 test("every language is under a part of the world and every one is known there", () => {

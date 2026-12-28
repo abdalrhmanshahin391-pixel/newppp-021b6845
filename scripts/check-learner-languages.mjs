@@ -728,7 +728,7 @@ const LOOKS = [
       await page.evaluate(() => localStorage.removeItem("uz_own_language_hint"));
       await open(page, "first", "", "&made=0.1");
       await asks.waitFor({ timeout: 15000 });
-      await asks.getByRole("button", { name: "Use Mexican Spanish" }).click();
+      await asks.getByRole("button", { name: "Choose Mexican Spanish" }).click();
       await asks.locator(".uz-lh[data-done]").waitFor();
       await shot(page, `${tag}-done`);
       await asks.waitFor({ state: "detached" });

@@ -1,4 +1,5 @@
 import {
+  baseCode,
   SPOKEN_LANGUAGES,
   spokenLanguage,
   type SpokenLanguage,
@@ -112,8 +113,10 @@ export function suggestedLanguages(
     "ar",
     "en",
     ...(country ? languagesOf(country).slice(0, 3) : []).map(({ code }) => code),
-    ...COMMON,
   ];
+  // One Spanish is enough here: the learner's own when it is already among them.
+  const bases = new Set(codes.map(baseCode));
+  codes.push(...COMMON.filter((code) => !bases.has(baseCode(code))));
   return [...new Set(codes)].slice(0, SHOWN).flatMap((code) => spokenLanguage(code) ?? []);
 }
 

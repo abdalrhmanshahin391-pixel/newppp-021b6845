@@ -77,9 +77,15 @@ export function LanguageSheet({
             (typing ? search.current : box.current)?.focus({ preventScroll: true });
           }}
           onKeyDown={(event) => {
-            // A tablet's keyboard, before the search was tapped: the arrows start the list.
-            if (event.target === box.current && nextOption(0, event.key, 2) !== null)
-              search.current?.focus();
+            // A keyboard outside the search (a tablet's, or after a part of the world): the arrows
+            // start the list.
+            const starts =
+              event.target === box.current
+                ? nextOption(0, event.key, 2) !== null
+                : event.key === "ArrowDown";
+            if (!starts || event.target === search.current) return;
+            event.preventDefault();
+            search.current?.focus();
           }}
           onCloseAutoFocus={(event) => {
             if (!onReturnFocus) return;
@@ -208,7 +214,7 @@ function LanguageFinder({
           aria-autocomplete="list"
           aria-activedescendant={shown[at] ? optionId(at) : undefined}
           placeholder={text("Language or country", "اسم اللغة أو البلد")}
-          dir="auto"
+          dir={typed ? "auto" : undefined}
           autoComplete="off"
           autoCorrect="off"
           autoCapitalize="none"
@@ -239,12 +245,13 @@ function LanguageFinder({
           taught={taught}
           done={picked !== null}
           action={
-            <button type="button" className="uz-lh-go" onClick={() => pick(looked)}>
-              {picked ? (
-                <Check size={20} aria-label={text("Chosen", "تم الاختيار")} />
-              ) : (
-                text(`Use ${looked.en}`, "اختارها")
-              )}
+            <button
+              type="button"
+              className="uz-lh-go"
+              aria-label={text(`Choose ${looked.en}`, `اختر ${looked.native}`)}
+              onClick={() => pick(looked)}
+            >
+              {picked ? <Check size={20} aria-hidden="true" /> : text("Choose", "اختر")}
             </button>
           }
         />

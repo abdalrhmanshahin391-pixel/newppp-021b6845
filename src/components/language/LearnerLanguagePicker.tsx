@@ -15,7 +15,7 @@ import { SPOKEN_LANGUAGES, spokenLanguage } from "@/lib/translate/languages";
 import "./language-sheet.css";
 
 /** Chips beside the card; every other language is behind the last one. */
-const CHIPS = 6;
+const CHIPS = 5;
 
 /**
  * «لغتك»: the language the learner speaks, so explanations, translations and Uzywa's help come in
@@ -65,9 +65,10 @@ export function LearnerLanguagePicker({
               type="button"
               className="uz-lh-go"
               disabled={busy}
+              aria-label={text(`Choose ${shown.en}`, `اختر ${shown.native}`)}
               onClick={() => void pick(shown.code)}
             >
-              {text(`Use ${shown.en}`, "اختارها")}
+              {text("Choose", "اختر")}
             </button>
           )
         }

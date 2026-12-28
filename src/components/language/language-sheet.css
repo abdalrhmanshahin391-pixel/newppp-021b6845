@@ -60,6 +60,8 @@
 }
 .uz-lh-name > bdi {
   display: block;
+  width: fit-content;
+  max-width: 100%;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -109,7 +111,7 @@
   background: var(--pp-accent-text, #2563eb);
   color: #fff;
 }
-.uz-lh[data-done] :is(.uz-lh-taught, .uz-lh-arrow, .uz-lh-name > span, .uz-ls-trial) {
+.uz-lh[data-done] :is(.uz-lh-name, .uz-lh-taught, .uz-lh-arrow, .uz-lh-name > span, .uz-ls-trial) {
   color: #fff;
 }
 .uz-lh[data-done] .uz-lh-go {
@@ -211,29 +213,31 @@
   padding: 0 20px 12px;
 }
 /* While typing the card is one line, so a phone's keyboard leaves the answers in view. */
-.uz-ls-hello[data-small] .uz-lh {
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 8px 8px 8px 16px;
-}
-[dir="rtl"] .uz-ls-hello[data-small] .uz-lh {
-  padding: 8px 16px 8px 8px;
-}
-.uz-ls-hello[data-small] .uz-lh-says {
-  min-width: 0;
-  height: 48px;
-  gap: 8px;
-}
-.uz-ls-hello[data-small] :is(.uz-lh-taught, .uz-lh-arrow, .uz-lh-name) {
-  display: none;
-}
-.uz-ls-hello[data-small] .uz-lh-hello {
-  font-size: 26px;
-}
-.uz-ls-hello[data-small] .uz-lh-hello[data-long] {
-  font-size: 20px;
+@media (max-width: 639.98px) {
+  .uz-ls-hello[data-small] .uz-lh {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 8px 8px 16px;
+  }
+  [dir="rtl"] .uz-ls-hello[data-small] .uz-lh {
+    padding: 8px 16px 8px 8px;
+  }
+  .uz-ls-hello[data-small] .uz-lh-says {
+    min-width: 0;
+    height: 48px;
+    gap: 8px;
+  }
+  .uz-ls-hello[data-small] :is(.uz-lh-taught, .uz-lh-arrow, .uz-lh-name) {
+    display: none;
+  }
+  .uz-ls-hello[data-small] .uz-lh-hello {
+    font-size: 26px;
+  }
+  .uz-ls-hello[data-small] .uz-lh-hello[data-long] {
+    font-size: 20px;
+  }
 }
 .uz-ls-regions {
   display: flex;
@@ -305,6 +309,7 @@
 }
 /* Room for the tall marks of Urdu, Thai and Khmer. */
 .uz-ls-card > bdi {
+  align-self: flex-start;
   font-size: 16px;
   font-weight: 600;
   line-height: 1.45;
