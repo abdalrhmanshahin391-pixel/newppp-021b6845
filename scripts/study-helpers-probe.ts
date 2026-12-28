@@ -17,12 +17,12 @@ const b1 = read("20261213110000_german_b1.sql");
 const fr = read("20261223120000_french_b1.sql");
 const fa = read("20261223100000_french_a1.sql");
 const list = (sql: string, type: string) => jsonList(sql, "v_layout").filter((item) => item.type === type);
-const w = list(b1, "words")[9];
-const phone = jsonList(b1, "v_guides")[21].content;
-const f = jsonList(fr, "v_guides")[33].content;
-const f1 = jsonList(fa, "v_guides")[27].content;
-const e = jsonList(a2, "v_lessons")[25].content;
-const e2 = jsonList(b1, "v_lessons")[12].content;
+const w = list(b1, "words")[20];
+const phone = jsonList(b1, "v_guides")[30].content;
+const f = jsonList(fr, "v_guides")[52].content;
+const f1 = jsonList(fa, "v_guides")[40].content;
+const e = jsonList(a2, "v_lessons")[41].content;
+const e2 = jsonList(b1, "v_lessons")[33].content;
 const q = jsonList(fr, "v_layout").filter((item) => item.questions)[7];
 const titles = jsonList(a2, "v_layout").map((item) => String(item.title ?? "")).filter(Boolean);
 const docs = [
@@ -81,10 +81,14 @@ const chat = (code: string) => {
 const two = (process.env.LANGS ?? "hi,es-mx").split(",").flatMap((code) => make(code, parts));
 const mix = [{ id: "mix/0", taught: "German", units: [...docs[0].units.slice(0, 5), ...docs[3].units.slice(0, 5)] }];
 const many = (process.env.MANY ?? "").split(",").filter(Boolean).flatMap((code) => make(code, mix));
-// Hindi once more with more thinking, to compare.
-const more = two
-  .filter((one) => one.lang === "hi")
-  .map((one) => ({ ...one, id: `${one.id}#sense`, request: { ...one.request, reasoning_effort: "medium" } }));
-process.stdout.write("[]");
-void more;
+const kept = two.filter((one) => /(guide|words|exercises)[^/]*\/0$/.test(one.id) && one.id !== "es-mx/exercises-de-a2/0");
+// Another model on two of them, to compare the Hindi.
+const other = kept
+  .filter((one) => /^hi\/words/.test(one.id))
+  .map((one) => ({
+    ...one,
+    id: `${one.id}#sense`,
+    request: { ...one.request, model: "qwen/qwen3.8-27b", reasoning_effort: "none", max_completion_tokens: 900 },
+  }));
 void chat;
+process.stdout.write(JSON.stringify([...kept, ...other]));

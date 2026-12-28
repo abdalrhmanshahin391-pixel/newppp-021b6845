@@ -30,6 +30,15 @@ export type Visit = (ar: string, en: string | undefined, about?: string, choice?
 const ARABIC = /[\u0600-\u06ff]/;
 export const hasArabic = (text: string | null | undefined): boolean => ARABIC.test(text ?? "");
 
+/** The taught text beside an Arabic one that is its meaning; a note names taught words of its own. */
+const taughtOf = (arabic: unknown, taught: unknown): string | undefined =>
+  typeof arabic === "string" &&
+  typeof taught === "string" &&
+  !/(?!\p{Script=Arabic})\p{L}/u.test(arabic) &&
+  !hasArabic(taught)
+    ? taught || undefined
+    : undefined;
+
 export const unitId = (ar: string, about?: string) => (about ? `${ar}\u0001${about}` : ar);
 
 /** Texts of a document to translate, each once, in the order the learner meets them. */
@@ -382,11 +391,10 @@ export function exerciseUnits(content: unknown): Unit[][] {
       const explain = (section.explain ?? {}) as Record<string, unknown>;
       say(explain.rule_ar, explain.rule_en);
       for (const row of list(explain.table)) {
-        const left = string(row.left);
-        say(row.right, row.right_en, hasArabic(left) ? undefined : left || undefined);
+        say(row.right, row.right_en, taughtOf(row.right, row.left));
       }
       for (const example of list(explain.examples))
-        say(example.note_ar, example.note_en, string(example.text) || undefined);
+        say(example.note_ar, example.note_en, taughtOf(example.note_ar, example.text));
       if (section === sections.at(-1)) {
         const wrap = (lesson.wrap ?? {}) as Record<string, unknown>;
         say(wrap.summary_ar, wrap.summary_en);
