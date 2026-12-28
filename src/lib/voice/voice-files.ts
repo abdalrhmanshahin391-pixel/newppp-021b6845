@@ -14,8 +14,10 @@ export const VOICE_RELEASE =
 export const VOICE_FILES: Record<string, string> = {
   "clips-de": "clips-de.bin",
   "clips-en": "clips-en.bin",
+  "clips-hy": "clips-hy.bin",
   "model-de": "de.onnx",
   "model-en": "en.onnx",
+  "model-hy": "hy.onnx",
 };
 /** The files are cut here: the storage takes no larger file, and no stretch crosses a cut. */
 export const PIECE = 1_900_000;

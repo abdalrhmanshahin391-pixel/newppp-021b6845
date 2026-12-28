@@ -2,7 +2,8 @@
 // made with (scripts/voice-library/make.py), or a card made on the device would sound different.
 import assert from "node:assert/strict";
 import test from "node:test";
-import { phonemesOf, tidy, wordTimes, type VoiceLang } from "./phonemes.ts";
+import { readFileSync } from "node:fs";
+import { fromPause, leadFor, phonemesOf, tidy, wordTimes, type VoiceLang } from "./phonemes.ts";
 
 const { default: start } = await import(
   new URL("../../../public/voice-engine/espeak-ng.js", import.meta.url).href
@@ -37,6 +38,46 @@ test("English uses the voice's own letters", () => {
   const said = phonemesOf("The weather is nice today.", "en", dictionary);
   assert.match(said, /ð/);
   assert.doesNotMatch(said, /[ː_()ɚ]/);
+});
+
+// Armenian's own files are added to a dictionary of its own, as maker.worker.ts does.
+const armenian = await start();
+const SOUNDS = "/usr/share/espeak-ng-data";
+const words = readFileSync(new URL("../../../public/voice-engine/hy_dict.bin", import.meta.url));
+armenian.FS_createPath("/", `${SOUNDS.slice(1)}/lang/ine`, true, true);
+armenian.FS_createDataFile(SOUNDS, "hy_dict", new Uint8Array(words), true, true, true);
+const about = new TextEncoder().encode("name Armenian (East Armenia)\nlanguage hy\n");
+armenian.FS_createDataFile(`${SOUNDS}/lang/ine`, "hy", about, true, true, true);
+const armenianSpeaker = new armenian.eSpeakNGWorker();
+armenianSpeaker.set_voice("hy", "", 0, 0, 0);
+const armenianDictionary = (text: string) =>
+  (armenianSpeaker.synthesize_and_get_phonemes(text, () => false) as string).replace(
+    /\s*\n\s*/g,
+    " ",
+  );
+
+test("Armenian sounds, in the letters that the voice says best", () => {
+  for (const [text, sounds] of [
+    ["Քանի՞ տարեկան է քո եղբայրը։", "kʰanˈi tˌaɾekˈan e kʰˈo jeʁbˈajɾə?"],
+    ["ճաշ՝ ծառ, ցուրտ", "ʧˈaʃ, ʦˈar, ʦʰˈurt."],
+    ["ժամը 10-ին", "ʒˈamə tˈasəˈin."],
+    ["դուռ – դռներ", "dˈur, dərnˈer."],
+  ])
+    assert.equal(phonemesOf(text, "hy", armenianDictionary), sounds);
+});
+
+test("an Armenian word is said after a few others, a sentence is not", () => {
+  const symbols = (text: string) => [...phonemesOf(text, "hy", armenianDictionary)];
+  assert.match(leadFor(symbols("տուն"), "hy", armenianDictionary), /^himˈa .*bˈarə, $/);
+  assert.equal(leadFor(symbols("Ես ուզում եմ սուրճ խմել։"), "hy", armenianDictionary), "");
+  assert.equal(leadFor([..."haʊs"], "en", dictionary), "");
+});
+
+test("a word is cut out at the end of the pause before it", () => {
+  const wave = new Float32Array(24000).fill(0.2);
+  wave.fill(0.0001, 6000, 9600);
+  const at = fromPause(wave, 3000, 14000);
+  assert.ok(at > 8900 && at <= 9600, String(at));
 });
 
 test("word times follow the symbols, or are left out when they disagree", () => {

@@ -208,6 +208,30 @@ export async function playClip(
   });
 }
 
+/** A clip during a call: beside its sound, since the player would take the page's microphone away. */
+export async function playInCall(address: string, signal: AbortSignal): Heard {
+  const ctx = audio();
+  if (!ctx) return false;
+  try {
+    const sound = await ctx.decodeAudioData(await (await fetch(address)).arrayBuffer());
+    if (signal.aborted) return true;
+    const source = ctx.createBufferSource();
+    source.buffer = sound;
+    source.connect(ctx.destination);
+    return await new Promise<boolean>((resolve) => {
+      const timer = window.setTimeout(() => resolve(false), sound.duration * 1000 + STUCK_MS);
+      source.onended = () => {
+        window.clearTimeout(timer);
+        resolve(true);
+      };
+      signal.addEventListener("abort", () => source.stop(), { once: true });
+      source.start();
+    });
+  } catch {
+    return false;
+  }
+}
+
 const quiet = new Map<number, string>();
 /**
  * A pause between two clips, played as silence: a page whose screen is locked is put to sleep when

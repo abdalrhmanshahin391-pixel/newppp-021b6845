@@ -6,6 +6,8 @@ export type MakerRequest = {
   lang: VoiceLang;
   /** null: only bring the voice to the device and open it. */
   text: string | null;
+  /** Only fetch the voice's files for later: nothing is opened, so it costs no memory. */
+  fetch?: boolean;
 };
 export type MakerReply =
   /** 1 = all of it is here, and it is being opened now. */

@@ -361,6 +361,10 @@ export function StudyPlayer({
                   <CardListen
                     text={speech.text}
                     language={speech.language}
+                    next={queue
+                      .slice(pos + 1, pos + 3)
+                      .map((one) => cardSpeech(one, language))
+                      .flatMap((one) => (one?.language === speech.language ? [one.text] : []))}
                     className="st-listen-player"
                     say={(_, en) => en}
                   />
