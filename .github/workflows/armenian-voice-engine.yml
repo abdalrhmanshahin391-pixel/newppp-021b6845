@@ -2,12 +2,10 @@ name: Armenian voice for the browser
 # Builds the Armenian voice that a learner's own device can run (scripts/voice-engine/export_armenian.py),
 # tries it in real browser engines, and keeps it beside the recorded clips in the "shadowing-voice-v1"
 # release, from which the site's /api/voice serves it. The new hy.json, printed at the end, belongs in
-# public/voice-engine together with it.
+# public/voice-engine together with it. Devices keep the voice for good, so once it is live a changed
+# one needs a new name here and in src/lib/voice/voice-files.ts.
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-80fyib]
-    paths: [".github/workflows/armenian-voice-engine.yml"]
 permissions:
   contents: read
 concurrency:

@@ -4,9 +4,6 @@ name: Armenian voice
 # the lessons get new words; nothing here touches the site or its database.
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-80fyib]
-    paths: [".github/workflows/armenian-voice-build.yml"]
 permissions:
   contents: read
 concurrency:
@@ -70,9 +67,9 @@ jobs:
           set -o pipefail
           part="voice-texts.json ${{ matrix.part }} $PARTS"
           here=scripts/voice-library/armenian
-          python $here/read.py $part
+          for take in 0 1 2 3; do python $here/read.py $part $take; done
           second/bin/python $here/second.py $part 2>&1 | tail -3
-          python $here/read.py $part again
+          for take in 4 5 6; do python $here/read.py $part $take; done
           second/bin/python $here/second.py $part 2>&1 | tail -3
           python $here/pack.py $part out
       - uses: actions/upload-artifact@v4

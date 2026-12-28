@@ -174,8 +174,7 @@ if __name__ == "__main__":
     voices = [torch.load(hf_hub_download(BASE, f"voices/{name}.pt"), map_location="cpu", weights_only=True) for name in names]
     style = sum(voices) / len(voices)
     wrapped = FromHere(model).eval()
-    if "as-it-was" not in sys.argv:
-        steady(model, style)
+    steady(model, style)
     ids = torch.LongTensor([[0, *range(1, 40), 0]])
     full, small = out / "hy-full.onnx", out / "hy.onnx"
     torch.onnx.export(
