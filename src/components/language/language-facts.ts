@@ -199,7 +199,7 @@ export const MOST_SPOKEN: Record<string, string> = {
   NZ: "en",
   PK: "ur ps sd",
   SG: "en zh ms ta",
-  US: "en es-mx es-419",
+  US: "en es-mx",
   ZA: "zu xh af",
 };
 

@@ -316,6 +316,7 @@
   overflow-wrap: anywhere;
 }
 .uz-ls-card > span {
+  align-self: flex-start;
   color: var(--pp-muted, #6a697c);
   font-size: 13px;
   line-height: 1.35;
