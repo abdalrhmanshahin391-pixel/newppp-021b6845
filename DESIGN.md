@@ -1041,6 +1041,14 @@ free conversation, shared decks). Do not call it "language" on its own: the site
   and an add form with a live flag preview. A language that has content is
   disabled, not deleted.
 
+- **Your language** (`LearnerLanguagePicker`, `LanguageSheet`): what lessons are explained in, any of
+  the list in `lib/translate/languages.ts`. The device's own languages, Arabic and English are rows;
+  "Another language" opens the whole list, a sheet with a search field on top (88dvh on phones, 480px
+  wide above). A row is the language's own name with its English name under it, in its own direction,
+  never a flag. The top bar's menu has a "Your language" row that opens the same list, and a learner
+  who never chose is offered their device's language once, in one line above the path
+  (`OwnLanguageHint`). A text on its way shows as a quiet bar, never in Arabic.
+
 ### Language map (what follows the learning language)
 
 Kept per language, so switching shows the other language's own copy (nothing is deleted):

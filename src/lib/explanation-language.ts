@@ -81,22 +81,20 @@ export function explanationLabel(value: ExplanationLanguage, ui: Ui): string {
   return ui === "ar" ? "حسب كلامي" : "Like I speak";
 }
 
-/** One short line about what the choice does, said in the words of the page. */
+/**
+ * One short line about what the choice does, said in the words of the page: for the languages a
+ * call is held in (ExplanationLanguageControl words the others itself).
+ */
 export function explanationHint(value: ExplanationLanguage, ui: Ui, live: boolean): string {
   const when = live ? (ui === "ar" ? "من ردّها الجاي" : "from her next answer") : "";
   if (ui === "ar") {
     if (value === "automatic") return `يوزيوا بتجاوب بلغة كلامك${live ? ` ${when}` : ""}.`;
-    const name =
-      value === "ar"
-        ? "بالعربي"
-        : value === "en"
-          ? "بالإنجليزي"
-          : `بلغة ${spokenLanguage(value)?.native}`;
+    const name = value === "ar" ? "بالعربي" : "بالإنجليزي";
     return `يوزيوا بتشرح ${name}${live ? ` ${when}` : ""}. العبارات اللي بتتعلمها بتضل بلغتها.`;
   }
   if (value === "automatic")
     return `Uzywa answers in the language you speak${live ? ` ${when}` : ""}.`;
-  const name = spokenLanguage(value)?.en ?? "English";
+  const name = value === "ar" ? "Arabic" : "English";
   return `Uzywa explains in ${name}${live ? ` ${when}` : ""}. The phrases you learn stay in their own language.`;
 }
 
