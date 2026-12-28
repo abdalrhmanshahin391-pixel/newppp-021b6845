@@ -7,7 +7,6 @@ Apache 2.0), in the timbre of timbre.wav.
 A listener writes down each reading, and a text with a wrong letter or a strange length is read again,
 up to four times. Every reading that may be used stays in work/ as <key>.<take>.wav.
 """
-import os
 import subprocess
 import sys
 import time
@@ -22,7 +21,7 @@ from transformers import AutoModel
 from common import WORK, letters, load, part_texts, save, slips, spoken
 
 torch.set_num_threads(4)
-BATCH, TAKES = int(os.environ.get("BATCH", 8)), 4
+BATCH, LETTERS, TAKES = 8, 400, 4
 AGAIN = "again" in sys.argv
 RATE = 24000
 
@@ -66,9 +65,16 @@ else:
 todo = sorted(todo, key=lambda item: len(item[1]))
 began, sound_made = time.time(), 0.0
 for take in range(TAKES, TAKES + 3) if AGAIN else range(TAKES):
-    left = []
-    for at in range(0, len(todo), BATCH):
-        group = todo[at : at + BATCH]
+    left, groups = [], []
+    # Long texts go in smaller groups: eight of them at once are more than these machines can hold.
+    for item in todo:
+        last = groups[-1] if groups else None
+        if last and len(last) < BATCH and (len(last) + 1) * len(item[1]) <= LETTERS:
+            last.append(item)
+        else:
+            groups.append([item])
+    at = 0
+    for n, group in enumerate(groups):
         said = [spoken(text) for _, text in group]
         torch.manual_seed(1000 * take + at)
         try:
@@ -76,6 +82,7 @@ for take in range(TAKES, TAKES + 3) if AGAIN else range(TAKES):
         except Exception as problem:  # one bad group must not lose the others
             print("failed", said, repr(problem)[:200])
             left += group
+            at += len(group)
             continue
         for (key, text), line, sound in zip(group, said, sounds):
             sound = np.asarray(sound, dtype=np.float32)
@@ -94,8 +101,9 @@ for take in range(TAKES, TAKES + 3) if AGAIN else range(TAKES):
             sound_made += seconds
             if wrong or odd:
                 left.append((key, text))
-        if at % (BATCH * 5) == 0:
-            print(f"take {take}: {at + len(group)} of {len(todo)}, {sound_made:.0f}s of sound in {time.time() - began:.0f}s", flush=True)
+        at += len(group)
+        if n % 5 == 0:
+            print(f"take {take}: {at} of {len(todo)}, {sound_made:.0f}s of sound in {time.time() - began:.0f}s", flush=True)
     print(f"== take {take}: {len(todo)} read, {len(left)} to read again")
     save("takes.json", takes)
     if not AGAIN:
