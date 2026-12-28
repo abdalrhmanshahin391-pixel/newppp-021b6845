@@ -268,16 +268,23 @@ for (const [name, engine, device] of DEVICES) {
 
   // A word tapped in a conversation or a book: it is made while the learner reads the meaning.
   tab = await open(["տուն"]);
-  got.phrase = await tab.evaluate(async (word) => {
-    window.__phrase.preparePhrase(word, "hy-AM");
-    await new Promise((go) => setTimeout(go, 6000));
-    const from = performance.now();
-    let start = 0;
-    const heard = await window.__phrase.speakPhrase(word, "hy-AM", 0.95, () => {
-      start = performance.now();
-    });
-    return { heard, wait: (start - from) / 1000 };
+  await tab.evaluate((word) => {
+    const { preparePhrase, speakPhrase } = window.__phrase;
+    preparePhrase(word, "hy-AM");
+    const button = document.body.appendChild(document.createElement("button"));
+    button.id = "phrase";
+    button.textContent = word;
+    button.onclick = async () => {
+      const from = performance.now();
+      let start = 0;
+      const heard = await speakPhrase(word, "hy-AM", 0.95, () => (start = performance.now()));
+      window.__heard = { heard, wait: (start - from) / 1000 };
+    };
   }, "ծիրանենի");
+  await tab.waitForTimeout(8000);
+  await tab.locator("#phrase").click();
+  got.phrase = await (await tab.waitForFunction(() => window.__heard)).jsonValue();
+  assert.ok(got.phrase.heard, `${name}: a tapped word is heard`);
   assert.ok(
     got.phrase.wait < 0.5,
     `${name}: a tapped word is ready (${JSON.stringify(got.phrase)})`,
