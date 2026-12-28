@@ -252,12 +252,18 @@ function site(answer: (text: string, call: number) => string | undefined) {
     fetch: (async (_url: string, init: RequestInit) => {
       const body = JSON.parse(String(init.body));
       const sent = String(body.messages[1].content);
-      const entries = JSON.parse(sent.slice(sent.indexOf("{"))) as Record<string, { text: string }>;
-      const texts = Object.values(entries).map((entry) => entry.text);
+      const entries = JSON.parse(sent.slice(sent.indexOf("{"))) as Record<
+        string,
+        { text?: string; hint?: string }
+      >;
+      const texts = Object.values(entries).map((entry) => entry.text ?? entry.hint ?? "");
       calls.push({ tier: body.service_tier, texts });
       await new Promise((done) => setTimeout(done, 3));
       const answers = Object.fromEntries(
-        Object.entries(entries).map(([n, entry]) => [n, answer(entry.text, calls.length)]),
+        Object.entries(entries).map(([n, entry]) => [
+          n,
+          answer(entry.text ?? entry.hint ?? "", calls.length),
+        ]),
       );
       return Response.json({
         choices: [{ message: { content: JSON.stringify(answers) } }],

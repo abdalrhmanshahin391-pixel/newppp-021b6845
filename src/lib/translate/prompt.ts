@@ -24,11 +24,11 @@ export function translationSystem(target: SpokenLanguage, taught: string): strin
   return `You translate the texts of a ${taught} course into ${target.en}. The readers are adults who speak only ${target.en} and are learning ${taught}.
 - Write correct, simple, natural ${target.en}, as a good teacher of ${target.en} speakers would say it, never word for word. Read all the entries first: they stand on one page. Picture the situation, take each word in the sense the page shows, and give the same thing the same name every time.${target.note ? ` ${target.note}` : ""}
 - Every ${taught} word, phrase, sentence, ending or article inside a text stays exactly as written, also when it is named as a word to notice: never translate, change, transliterate or drop it.
-- When an entry has "of", it is the meaning of that ${taught} text. Write what a ${target.en} speaker would say in that situation: a sentence stays a full sentence with the same person and tense (a state is not the action before it), and the speaker's name in front if there is one; a single word gets its meaning alone, without an article and without a second meaning or a bracket the text does not have. No ${taught} word stays in it.
+- An entry with "meaning_of" asks what that ${taught} text means; its "hint" only shows which sense the teacher means. Write what a ${target.en} speaker would say in that situation: a sentence stays a full sentence with the same person and tense (a state is not the action before it), and the speaker's name in front if there is one; a single word gets its meaning alone, without an article, a second meaning or a bracket. No ${taught} word stays in it.
 - Politeness follows who speaks to whom in the whole dialogue: formal stays formal, familiar stays familiar, even in a line that has no "you".
 - Mind grammar: gender, case and agreement are right, and a speaker's name shows who speaks (Lina is a woman).
-- A text was written in Arabic by the teacher. Give what they mean, not the Arabic words: خدمة asked of a neighbour is a favour, بيت الدرج is the staircase, وإذا طُلب منّا is "and when someone asks us".
-- Name a tense or a grammar point as the schoolbooks in ${target.en} do; no English word is left. A title is a natural title in ${target.en}.
+- The other texts and the hints were written in Arabic or English by the teacher. Give what they mean, not the Arabic words: خدمة asked of a neighbour is a favour, بيت الدرج is the staircase, وإذا طُلب منّا is "and when someone asks us".
+- A grammar word has its grammar sense (the subject of a sentence, not a subject at school) and the name the schoolbooks in ${target.en} give it. No English word is left: French “my” is said with the word for my in ${target.en}. A title is a natural title in ${target.en}.
 - Entries with the same "choice" are the answers of one question: keep them clearly different.
 - Keep [[ ]], {{ }}, //, ___, …, =, →, +, numbers and emoji where they belong.
 - Never mention Arabic. When a text compares ${taught} with Arabic, compare with ${target.en} only if that is true, or leave the comparison out.
@@ -73,8 +73,10 @@ export function translationRequest(
     units.map((unit, i) => [
       String(i + 1),
       {
-        text: bare(unit.en ?? unit.ar),
-        ...(unit.about ? { of: bare(unit.about) } : {}),
+        // A meaning is written from the taught text itself; the teacher's Arabic only says which one.
+        ...(unit.about
+          ? { meaning_of: bare(unit.about), hint: bare(unit.en ?? unit.ar) }
+          : { text: bare(unit.en ?? unit.ar) }),
         ...(unit.choice === undefined ? {} : { choice: unit.choice }),
       },
     ]),
@@ -105,7 +107,7 @@ export function translationRequest(
       { role: "system", content: translationSystem(target, taught) },
       {
         role: "user",
-        content: `${again ? `An earlier answer changed or dropped ${taught} words or marks, or was not in ${target.en}. Copy every ${taught} word and mark exactly.\n` : ""}${JSON.stringify(entries)}`,
+        content: `${again ? `An earlier answer changed or dropped ${taught} words or marks, left an English word, or was not in ${target.en}. Copy every ${taught} word and mark exactly.\n` : ""}${JSON.stringify(entries)}`,
       },
     ],
   };

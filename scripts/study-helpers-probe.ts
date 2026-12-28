@@ -17,13 +17,13 @@ const b1 = read("20261213110000_german_b1.sql");
 const fr = read("20261223120000_french_b1.sql");
 const fa = read("20261223100000_french_a1.sql");
 const list = (sql: string, type: string) => jsonList(sql, "v_layout").filter((item) => item.type === type);
-const w = list(b1, "words")[14];
-const phone = jsonList(b1, "v_guides")[45].content;
-const f = jsonList(fr, "v_guides")[20].content;
-const f1 = jsonList(fa, "v_guides")[12].content;
-const e = jsonList(b1, "v_lessons")[45].content;
-const e2 = jsonList(a2, "v_lessons")[30].content;
-const q = jsonList(fr, "v_layout").filter((item) => item.questions)[3];
+const w = list(b1, "words")[9];
+const phone = jsonList(b1, "v_guides")[21].content;
+const f = jsonList(fr, "v_guides")[33].content;
+const f1 = jsonList(fa, "v_guides")[27].content;
+const e = jsonList(a2, "v_lessons")[25].content;
+const e2 = jsonList(b1, "v_lessons")[12].content;
+const q = jsonList(fr, "v_layout").filter((item) => item.questions)[7];
 const titles = jsonList(a2, "v_layout").map((item) => String(item.title ?? "")).filter(Boolean);
 const docs = [
   { id: "guide-de-b1", taught: "German", units: U.guideDoc(phone, null).first.slice(0, 16) },
@@ -33,7 +33,7 @@ const docs = [
   { id: "exercises-de-b1", taught: "German", units: U.exerciseUnits(e).flat().slice(0, 16) },
   { id: "exercises-de-a2", taught: "German", units: U.exerciseUnits(e2).flat().slice(0, 8) },
   { id: "quiz-fr", taught: "French", units: U.questionsDoc(U.quizUnits(q.questions)).first.slice(0, 8) },
-  { id: "titles-de", taught: "German", units: U.titleUnits(titles).slice(40, 48) },
+  { id: "titles-de", taught: "German", units: U.titleUnits(titles).slice(60, 68) },
 ];
 const parts = docs.flatMap((doc) =>
   U.partsOf(doc.units, 8).map((units, n) => ({ id: `${doc.id}/${n}`, taught: doc.taught, units })),
@@ -81,22 +81,14 @@ const chat = (code: string) => {
 const two = (process.env.LANGS ?? "hi,es-mx").split(",").flatMap((code) => make(code, parts));
 const mix = [{ id: "mix/0", taught: "German", units: [...docs[0].units.slice(0, 5), ...docs[3].units.slice(0, 5)] }];
 const many = (process.env.MANY ?? "").split(",").filter(Boolean).flatMap((code) => make(code, mix));
-// The same questions with the sense in English written first, to compare.
-const sense = (one: (typeof two)[number]) => {
-  const request = structuredClone(one.request) as any;
-  const schema = request.response_format.json_schema.schema;
-  for (const n of Object.keys(schema.properties))
-    schema.properties[n] = {
-      type: "object",
-      properties: { sense: { type: "string" }, text: { type: "string" } },
-      required: ["sense", "text"],
-      additionalProperties: false,
-    };
-  request.messages[0].content = request.messages[0].content.replace(
-    /Answer with JSON:.*$/,
-    'Answer with JSON: for every number of the input, "sense" says in short plain English what the text means here, then "text" is the translation.',
-  );
-  request.max_completion_tokens *= 2;
-  return { ...one, id: `${one.id}#sense`, request };
-};
-process.stdout.write(JSON.stringify([...two, ...two.map(sense), ...["hi", "es-mx"].flatMap(chat)]));
+// Hindi once more with more thinking, to compare.
+const more = two
+  .filter((one) => one.lang === "hi")
+  .map((one) => ({ ...one, id: `${one.id}#sense`, request: { ...one.request, reasoning_effort: "medium" } }));
+process.stdout.write(
+  JSON.stringify([
+    ...two,
+    ...more,
+    ...["hi", "es-mx"].flatMap(chat).filter((one) => /question|explain/.test(one.id)),
+  ]),
+);
