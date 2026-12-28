@@ -6,7 +6,7 @@
 //  - the wheel has four big slices (فهّمني، كلمة كلمة، ترجملي، معنى ونطق) and the small buttons
 //    (flashcards, highlight) under it; a long sentence dims «معنى ونطق» and keeps «فهّمني»;
 //  - a paragraph of 1000 characters still opens «فهّمني» and «ترجملي», not «كلمة كلمة»;
-//  - both pills show, in one row on a 390px phone, with their costs (١٠ and ٣);
+//  - both pills show, in one row on a 390px phone, and say that they count by length;
 //  - «Explain it» in English on six words, on one and on a long paragraph: every highlighted word has its own row, and
 //    nothing else does, on a phone and an iPad;
 //  - the answers show as tidy sheets (titles, a words table, examples), with no raw marker;
@@ -179,9 +179,9 @@ function Picked(){
     </div>}
   </div>;
 }
-// In Arabic, as these pictures have always been (the pills follow the site's language). The site
-// itself is always English now, so the Arabic words are set directly, not through LanguageProvider.
-createRoot(document.getElementById('app')).render(<I18nextProvider i18n={createUiI18n(view==='picked'?'en':'ar')}>{view==='picked'?<Picked/>:view==='pills'?<Pills/>:view==='column'?<Column/>:<Wheel/>}</I18nextProvider>);
+// The wheel and the column in Arabic, as these pictures have always been; the pills in English, the
+// only language the site's own buttons have now.
+createRoot(document.getElementById('app')).render(<I18nextProvider i18n={createUiI18n(view==='picked'||view==='pills'?'en':'ar')}>{view==='picked'?<Picked/>:view==='pills'?<Pills/>:view==='column'?<Column/>:<Wheel/>}</I18nextProvider>);
 `;
 
 const result = await build({
@@ -420,16 +420,16 @@ try {
       assert.equal(boxes.length, 2, `${name}: two pills`);
       assert.ok(Math.abs(boxes[0] - boxes[1]) < 2, `${name}: one row`);
       if (!state) {
-        assert.match(await page.locator(".bkr-explain-go").innerText(), /فهّمني الصفحة\s*٣ طلبات/);
+        assert.match(await page.locator(".bkr-explain-go").innerText(), /Explain page\s*by length/);
         assert.match(
           await page.locator(".bkr-trans-go").first().innerText(),
-          /ترجم الصفحة\s*١٠ طلبات/,
+          /Translate page\s*by length/,
         );
         await page.locator(".bkr-explain-go").click();
         assert.equal(await page.evaluate(() => window.qaExplain), 1, `${name}: explain pressed`);
       } else {
         assert.equal(await page.locator(".bkr-explain-go").isDisabled(), true, `${name}: busy`);
-        assert.match(await page.locator(".bkr-explain-go").innerText(), /عم تشرح/);
+        assert.match(await page.locator(".bkr-explain-go").innerText(), /Explaining/);
       }
       await preview(page, name);
       await done(name);
