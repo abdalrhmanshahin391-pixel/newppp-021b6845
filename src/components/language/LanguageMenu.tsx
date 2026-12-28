@@ -206,7 +206,6 @@ export function LanguageMenu({
             onOpenChange={(next) => setList(next ? "open" : "closed")}
             value={mine.chosen ? mine.code : null}
             onChoose={(next) => {
-              setList("closed");
               if (next !== mine.code || !mine.chosen) void mine.choose(next);
             }}
             onReturnFocus={() =>

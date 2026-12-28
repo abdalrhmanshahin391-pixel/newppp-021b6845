@@ -252,38 +252,6 @@ const NOTES: Record<string, string> = {
   qu: "Southern Quechua, in the standard spelling of Peru and Bolivia.",
 };
 
-/** Other names people look for a language by, beside its own and its English one. */
-const ALSO: Record<string, string> = {
-  es: "Castilian Castellano",
-  "es-mx": "Mexico",
-  "es-419": "South America",
-  pt: "Portugal",
-  "pt-br": "Brazil",
-  "fr-ca": "Quebec Québécois",
-  nl: "Flemish Vlaams Belgium",
-  fa: "Farsi Iran",
-  "fa-af": "Persian Farsi Afghanistan",
-  zh: "Mandarin 中文 普通话 China",
-  "zh-hant": "Mandarin Cantonese 中文 粵語 Taiwan Hong Kong",
-  fil: "Tagalog Philippines",
-  ceb: "Bisaya Visayan",
-  my: "Myanmar",
-  bn: "Bangla",
-  or: "Oriya",
-  no: "Bokmål",
-  hr: "Serbo-Croatian",
-  "sr-latn": "Montenegrin Crnogorski Serbo-Croatian",
-  ku: "Kurmancî Turkey Syria",
-  ckb: "Soranî Iraq Iran",
-  ps: "Pakhto Pushto Afghanistan",
-  om: "Oromiffa",
-  ny: "Nyanja Chewa Malawi",
-  nso: "Pedi Sepedi",
-  tw: "Akan Fante Ghana",
-  kab: "Berber Amazigh",
-  he: "Ivrit",
-};
-
 /** "es" for "es-mx": two forms of one language, so its speakers are not taught it. */
 export const baseCode = (code: string) => code.split("-")[0];
 
@@ -308,23 +276,4 @@ export const isTrial = (code: string): boolean => !PASSED.has(code);
 /** A language the model may write in: any of the list but Arabic, which every lesson has. */
 export function translatedLanguage(code: unknown): SpokenLanguage | null {
   return code === "ar" ? null : spokenLanguage(code);
-}
-
-/** The languages whose name (any of them, or the code) holds what was typed; all for nothing. */
-export function searchLanguages(typed: string): SpokenLanguage[] {
-  const plain = (value: string) =>
-    value
-      .normalize("NFD")
-      .replace(/[\p{M}ʻʼ'’]/gu, "")
-      .toLocaleLowerCase("en")
-      .trim();
-  const wanted = plain(typed);
-  if (!wanted) return [...SPOKEN_LANGUAGES];
-  return SPOKEN_LANGUAGES.filter(
-    (language) =>
-      plain(language.en).includes(wanted) ||
-      plain(language.native).includes(wanted) ||
-      plain(ALSO[language.code] ?? "").includes(wanted) ||
-      language.code === wanted,
-  );
 }

@@ -3,13 +3,10 @@ import test from "node:test";
 import {
   SPOKEN_LANGUAGES,
   baseCode,
-  searchLanguages,
   spokenLanguage,
   translatedLanguage,
   writtenIn,
 } from "./languages.ts";
-
-const codes = (typed: string) => searchLanguages(typed).map((language) => language.code);
 
 test("every language is on the list once, with a code the tables accept", () => {
   const all = SPOKEN_LANGUAGES.map((language) => language.code);
@@ -50,17 +47,4 @@ test("the languages with many learners are there, regional forms on their own", 
   assert.equal(baseCode("fa-af"), "fa");
   assert.match(spokenLanguage("sr-latn")?.note ?? "", /Latin/);
   assert.equal(translatedLanguage("ar"), null);
-});
-
-test("a language is found by its own name, its English name, its code or a name people use", () => {
-  assert.deepEqual(codes("हिन्दी"), ["hi"]);
-  assert.ok(codes("hindi").includes("hi"));
-  assert.ok(codes("turkce").includes("tr"));
-  assert.ok(codes("ozbekcha").includes("uz"));
-  assert.ok(codes("mexic").includes("es-mx"));
-  assert.ok(codes("farsi").includes("fa"));
-  assert.ok(codes("tagalog").includes("fil"));
-  assert.ok(codes("ckb").includes("ckb"));
-  assert.deepEqual(codes("klingon"), []);
-  assert.equal(codes("  ").length, SPOKEN_LANGUAGES.length);
 });

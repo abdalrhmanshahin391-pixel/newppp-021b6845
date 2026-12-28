@@ -20,7 +20,10 @@ export function FirstLanguage() {
   const { chosen, choose } = useLearnerChoice();
   const { ready, code } = useLearningLanguage();
   const [asked, setAsked] = useState(languageAsked);
-  const open = !asked && !chosen && ready && code !== null && isNewAccount(user?.created_at);
+  const [picked, setPicked] = useState(false);
+  const wanted = !chosen && ready && code !== null && isNewAccount(user?.created_at);
+  // Once a language is picked the list says hello in it, then closes by itself.
+  const open = !asked && (wanted || picked);
 
   const done = () => {
     rememberLanguageAsked();
@@ -35,7 +38,8 @@ export function FirstLanguage() {
         onOpenChange={(next) => !next && done()}
         value={null}
         onChoose={(next) => {
-          done();
+          setPicked(true);
+          rememberLanguageAsked();
           void choose(next);
         }}
       />

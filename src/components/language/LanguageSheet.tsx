@@ -1,22 +1,46 @@
-import { useId, useMemo, useRef, useState, type KeyboardEvent, type RefObject } from "react";
+import {
+  useEffect,
+  useId,
+  useMemo,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type RefObject,
+} from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Check, Search, X } from "lucide-react";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
-import { isTrial, type SpokenLanguage } from "@/lib/translate/languages";
-import { foundLanguages, nextOption, otherLanguages, suggestedLanguages } from "./language-choice";
-import { useDeviceLanguages } from "./useLearnerChoice";
+import { useLearningLanguage } from "@/hooks/useLearningLanguage";
+import { learningAfterLearnerChange } from "@/lib/learner-language";
+import { SPOKEN_LANGUAGES, type SpokenLanguage } from "@/lib/translate/languages";
+import {
+  foundLanguages,
+  likelyLanguage,
+  nextOption,
+  regionLanguages,
+  suggestedLanguages,
+} from "./language-choice";
+import { REGIONS } from "./language-facts";
+import { LanguageHello } from "./LanguageHello";
+import { useDeviceCountry, useDeviceLanguages } from "./useLearnerChoice";
 import "./language-sheet.css";
+
+/** How long the chosen language says hello before the list closes. */
+const HELLO_MS = 650;
 
 type Props = {
   /** The learner's language; null while they have not chosen one. */
   value: string | null;
+  /** Called at once when a language is chosen; the list then closes by itself. */
   onChoose: (code: string) => void;
 };
 
 /**
- * «Your language», the whole list: a sheet from the bottom on phones, a centred window on wider
- * screens. The device's own languages are at the top; typing finds any other by its own name, its
- * English name or its code. Arrows move, Enter picks, Escape closes. No flags: a language is not a
+ * «Your language»: a sheet from the bottom on phones, a centred window on wider screens. The card
+ * on top already says hello in the likely language (the device's, or the country's for a phone kept
+ * in English), one tap away. Under it a few cards, the parts of the world, and one field that finds
+ * any language by its name in any writing or by a country, slips forgiven. Whatever is looked at,
+ * the card says hello in it. Arrows move, Enter picks, Escape closes. No flags: a language is not a
  * country.
  */
 export function LanguageSheet({
@@ -54,7 +78,7 @@ export function LanguageSheet({
           }}
           onKeyDown={(event) => {
             // A tablet's keyboard, before the search was tapped: the arrows start the list.
-            if (event.target === box.current && nextOption(0, event.key, 1) !== null)
+            if (event.target === box.current && nextOption(0, event.key, 2) !== null)
               search.current?.focus();
           }}
           onCloseAutoFocus={(event) => {
@@ -77,15 +101,12 @@ export function LanguageSheet({
               </Dialog.Close>
             )}
           </div>
-          {firstTime && (
-            <p className="uz-ls-lead">
-              {text(
-                "Lessons are explained in it. You can change it later in Settings.",
-                "الدروس بتنشرحلك فيها، وبتقدر تغيّرها بعدين من الإعدادات.",
-              )}
-            </p>
-          )}
-          <LanguageList {...list} search={search} text={text} />
+          <LanguageFinder
+            {...list}
+            search={search}
+            text={text}
+            onDone={() => onOpenChange(false)}
+          />
         </Dialog.Content>
       </Dialog.Portal>
     </Dialog.Root>
@@ -93,37 +114,61 @@ export function LanguageSheet({
 }
 
 /** Mounted with the sheet, so every opening starts with an empty search. */
-function LanguageList({
+function LanguageFinder({
   value,
   onChoose,
+  onDone,
   search,
   text,
 }: Props & {
+  onDone: () => void;
   search: RefObject<HTMLInputElement | null>;
   text: (en: string, ar: string) => string;
 }) {
   const id = useId();
+  const ui = useUiLanguage();
   const device = useDeviceLanguages();
+  const country = useDeviceCountry();
+  const learning = useLearningLanguage();
   const [typed, setTyped] = useState("");
-  const suggested = useMemo(() => suggestedLanguages(device, value), [device, value]);
-  const others = useMemo(() => otherLanguages(suggested), [suggested]);
-  const searching = typed.trim() !== "";
-  const shown = useMemo(
-    () => (searching ? foundLanguages(typed) : [...suggested, ...others]),
-    [searching, typed, suggested, others],
-  );
-  const [at, setAt] = useState(() =>
-    Math.max(
-      0,
-      suggested.findIndex(({ code }) => code === value),
-    ),
-  );
+  const [region, setRegion] = useState<string | null>(null);
+  const [at, setAt] = useState(0);
+  const [picked, setPicked] = useState<SpokenLanguage | null>(null);
   const options = useRef<HTMLDivElement>(null);
   const optionId = (index: number) => `${id}-${index}`;
 
-  function find(next: string) {
-    setTyped(next);
-    setAt(0);
+  const likely = useMemo(() => likelyLanguage(device, country, value), [device, country, value]);
+  const searching = typed.trim() !== "";
+  const shown = useMemo(() => {
+    if (searching) return foundLanguages(typed);
+    return region ? regionLanguages(region) : suggestedLanguages(device, country, value);
+  }, [searching, typed, region, device, country, value]);
+  const looked = picked ?? shown[at] ?? likely;
+  // An English speaker does not learn English here: the word is from the language they would learn.
+  const taught =
+    learningAfterLearnerChange(looked.code, learning.code, learning.languages) ??
+    learning.code ??
+    "de";
+
+  const done = useRef(onDone);
+  done.current = onDone;
+  useEffect(() => {
+    if (!picked) return;
+    const timer = window.setTimeout(() => done.current(), HELLO_MS);
+    return () => window.clearTimeout(timer);
+  }, [picked]);
+
+  function pick(language: SpokenLanguage) {
+    if (picked) return;
+    setPicked(language);
+    onChoose(language.code);
+  }
+
+  function show(next: { typed?: string; region?: string | null }) {
+    setTyped(next.typed ?? "");
+    if (next.region !== undefined) setRegion(next.region);
+    // A part of the world has no first choice: the card keeps the likely language.
+    setAt(next.region ? -1 : 0);
     options.current?.scrollTo({ top: 0 });
   }
 
@@ -132,43 +177,22 @@ function LanguageList({
     if (event.nativeEvent.isComposing) return;
     if (event.key === "Enter") {
       event.preventDefault();
-      if (shown[at]) onChoose(shown[at].code);
+      if (shown[at]) pick(shown[at]);
       return;
     }
-    const next = nextOption(at, event.key, shown.length);
+    // In a word that was typed, left and right move between its letters.
+    if (typed && (event.key === "ArrowLeft" || event.key === "ArrowRight")) return;
+    const cards = [...(options.current?.querySelectorAll<HTMLElement>('[role="option"]') ?? [])];
+    const columns = cards.filter((card) => card.offsetTop === cards[0].offsetTop).length || 1;
+    const next =
+      at < 0 && nextOption(0, event.key, shown.length) !== null
+        ? 0
+        : nextOption(at, event.key, shown.length, columns, ui === "ar");
     if (next === null) return;
     event.preventDefault();
     setAt(next);
-    document.getElementById(optionId(next))?.scrollIntoView({ block: "nearest" });
+    cards[next]?.scrollIntoView({ block: "nearest" });
   }
-
-  const row = (language: SpokenLanguage, index: number) => (
-    <button
-      key={language.code}
-      type="button"
-      role="option"
-      id={optionId(index)}
-      tabIndex={-1}
-      data-value={language.code}
-      data-active={index === at || undefined}
-      aria-selected={language.code === value}
-      onClick={() => onChoose(language.code)}
-      className="uz-ls-row"
-    >
-      <span className="uz-ls-names">
-        <bdi lang={language.code} dir={language.rtl ? "rtl" : "ltr"} className="uz-ls-native">
-          {language.native}
-        </bdi>
-        {language.en !== language.native && (
-          <span lang="en" dir="ltr" className="uz-ls-en">
-            {language.en}
-          </span>
-        )}
-      </span>
-      {isTrial(language.code) && <TrialMark />}
-      {language.code === value && <Check size={20} className="uz-ls-check" aria-hidden="true" />}
-    </button>
-  );
 
   return (
     <>
@@ -182,8 +206,8 @@ function LanguageList({
           aria-expanded="true"
           aria-controls={id}
           aria-autocomplete="list"
-          aria-activedescendant={shown.length ? optionId(at) : undefined}
-          placeholder={text("Search languages", "ابحث عن لغة")}
+          aria-activedescendant={shown[at] ? optionId(at) : undefined}
+          placeholder={text("Language or country", "اسم اللغة أو البلد")}
           dir="auto"
           autoComplete="off"
           autoCorrect="off"
@@ -192,7 +216,7 @@ function LanguageList({
           enterKeyHint="done"
           maxLength={60}
           value={typed}
-          onChange={(event) => find(event.target.value)}
+          onChange={(event) => show({ typed: event.target.value })}
           onKeyDown={onKeyDown}
         />
         {typed && (
@@ -201,7 +225,7 @@ function LanguageList({
             className="uz-ls-clear"
             aria-label={text("Clear the search", "امسح البحث")}
             onClick={() => {
-              find("");
+              show({});
               search.current?.focus();
             }}
           >
@@ -209,31 +233,84 @@ function LanguageList({
           </button>
         )}
       </div>
+      <div className="uz-ls-hello" data-small={searching || undefined}>
+        <LanguageHello
+          language={looked}
+          taught={taught}
+          done={picked !== null}
+          action={
+            <button type="button" className="uz-lh-go" onClick={() => pick(looked)}>
+              {picked ? (
+                <Check size={20} aria-label={text("Chosen", "تم الاختيار")} />
+              ) : (
+                text(`Use ${looked.en}`, "اختارها")
+              )}
+            </button>
+          }
+        />
+      </div>
+      {!searching && (
+        <div
+          className="uz-ls-regions"
+          role="group"
+          aria-label={text("Part of the world", "منطقة من العالم")}
+        >
+          {[{ id: null, en: "Suggested", ar: "مقترحة" }, ...REGIONS].map((part) => (
+            <button
+              key={part.en}
+              type="button"
+              aria-pressed={region === part.id}
+              data-region={part.id ?? "suggested"}
+              onClick={(event) => {
+                show({ region: part.id });
+                event.currentTarget.scrollIntoView({ block: "nearest", inline: "center" });
+              }}
+            >
+              {text(part.en, part.ar)}
+            </button>
+          ))}
+        </div>
+      )}
       <div className="uz-ls-list" ref={options}>
-        <div role="listbox" id={id} aria-label={text("Languages", "اللغات")}>
-          {searching ? (
-            shown.map(row)
-          ) : (
-            <>
-              <div role="group" aria-labelledby={`${id}-suggested`}>
-                <p id={`${id}-suggested`} className="uz-ls-group">
-                  {text("Suggested", "مقترحة")}
-                </p>
-                {suggested.map(row)}
-              </div>
-              <div role="group" aria-labelledby={`${id}-others`}>
-                <p id={`${id}-others`} className="uz-ls-group">
-                  {text("More languages", "لغات أكثر")}
-                </p>
-                {others.map((language, index) => row(language, suggested.length + index))}
-              </div>
-            </>
-          )}
+        <div role="listbox" id={id} aria-label={text("Languages", "اللغات")} className="uz-ls-grid">
+          {shown.map((language, index) => (
+            <button
+              key={language.code}
+              type="button"
+              role="option"
+              id={optionId(index)}
+              tabIndex={-1}
+              data-value={language.code}
+              data-active={index === at || undefined}
+              aria-selected={language.code === value}
+              // A mouse only passes over: the card on top says hello in it.
+              onPointerMove={(event) =>
+                event.pointerType === "mouse" && index !== at && !picked && setAt(index)
+              }
+              onClick={() => {
+                setAt(index);
+                pick(language);
+              }}
+              className="uz-ls-card"
+            >
+              <bdi lang={language.code} dir={language.rtl ? "rtl" : "ltr"}>
+                {language.native}
+              </bdi>
+              {language.en !== language.native && (
+                <span lang="en" dir="ltr">
+                  {language.en}
+                </span>
+              )}
+              {language.code === value && (
+                <Check size={16} className="uz-ls-check" aria-hidden="true" />
+              )}
+            </button>
+          ))}
         </div>
         {searching && !shown.length && (
           <p className="uz-ls-none">
             {text("No language found for", "ما لقينا لغة باسم")} <bdi>“{typed.trim()}”</bdi>.{" "}
-            {text("Try its name in English.", "جرّب اسمها بالإنجليزي.")}
+            {text("Try the name of the country.", "جرّب اسم البلد.")}
           </p>
         )}
       </div>
@@ -245,20 +322,15 @@ function LanguageList({
   );
 }
 
-/** Beside a language whose translations have not passed the quality marks yet. */
-export function TrialMark() {
-  const ui = useUiLanguage();
-  return <span className="uz-ls-trial">{ui === "ar" ? "تجريبي" : "Trial"}</span>;
-}
-
 /** What a learner gets in a language the lessons were not written in, said before they pick it. */
 export function WrittenForYouNote({ className }: { className?: string }) {
   const ui = useUiLanguage();
+  const others = SPOKEN_LANGUAGES.length - 2;
   return (
     <p className={className}>
       {ui === "ar"
-        ? "غير العربي والإنجليزي: يوزيوا بتكتب الشرح بلغتك أول مرة تنفتح فيها الصفحة. «تجريبي»: في جمل ممكن تكون لسا مش طبيعية. القوائم والمكالمات بالإنجليزي."
-        : "In languages other than Arabic and English, Uzywa writes the explanations the first time a page is opened. Trial means some sentences may still sound unnatural. Menus and calls are in English."}
+        ? `العربي والإنجليزي جاهزين. الـ${others} لغة الباقية تجريبية: كل صفحة بتنكتب أول مرة تنفتح فيها.`
+        : `Arabic and English are ready. The other ${others} are on trial: a page is written the first time it is opened.`}
     </p>
   );
 }

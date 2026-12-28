@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import type { GuideContent } from "../guides/guide-content.ts";
 import type { StopWord } from "../path-words.ts";
-import { baseCode, searchLanguages, spokenLanguage, SPOKEN_LANGUAGES } from "./languages.ts";
+import { baseCode, spokenLanguage, SPOKEN_LANGUAGES } from "./languages.ts";
 import {
   checkTranslations,
   readTranslations,
@@ -206,12 +206,6 @@ test("the request asks for every number, and an odd answer never breaks the page
 
 test("the list: every language once, found by its own name or its English one", () => {
   assert.equal(new Set(SPOKEN_LANGUAGES.map((one) => one.code)).size, SPOKEN_LANGUAGES.length);
-  assert.deepEqual(
-    searchLanguages("mexic").map((one) => one.code),
-    ["es-mx"],
-  );
-  assert.ok(searchLanguages("हिन").some((one) => one.code === "hi"));
-  assert.ok(searchLanguages("turk").some((one) => one.code === "tr"));
   assert.equal(baseCode("es-mx"), "es");
 });
 
