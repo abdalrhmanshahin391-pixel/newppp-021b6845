@@ -298,6 +298,13 @@ export function spokenLanguage(code: unknown): SpokenLanguage | null {
   return typeof code === "string" ? (BY_CODE.get(code) ?? null) : null;
 }
 
+/**
+ * The languages whose explanations were written or have passed docs/translation-quality.md. Every
+ * other one is marked «Trial» in the list; add its code here once its sample passes.
+ */
+const PASSED = new Set(["ar", "en"]);
+export const isTrial = (code: string): boolean => !PASSED.has(code);
+
 /** A language the model may write in: any of the list but Arabic, which every lesson has. */
 export function translatedLanguage(code: unknown): SpokenLanguage | null {
   return code === "ar" ? null : spokenLanguage(code);

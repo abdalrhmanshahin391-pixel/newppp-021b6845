@@ -2,7 +2,7 @@ import { useId, useMemo, useRef, useState, type KeyboardEvent, type RefObject } 
 import * as Dialog from "@radix-ui/react-dialog";
 import { Check, Search, X } from "lucide-react";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
-import type { SpokenLanguage } from "@/lib/translate/languages";
+import { isTrial, type SpokenLanguage } from "@/lib/translate/languages";
 import { foundLanguages, nextOption, otherLanguages, suggestedLanguages } from "./language-choice";
 import { useDeviceLanguages } from "./useLearnerChoice";
 import "./language-sheet.css";
@@ -23,12 +23,15 @@ export function LanguageSheet({
   open,
   onOpenChange,
   onReturnFocus,
+  firstTime = false,
   ...list
 }: Props & {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   /** Where the focus goes after closing, when the button that opened the list is gone. */
   onReturnFocus?: () => void;
+  /** The first step of a new account: it asks, and it can be skipped. */
+  firstTime?: boolean;
 }) {
   const ui = useUiLanguage();
   const search = useRef<HTMLInputElement>(null);
@@ -61,11 +64,27 @@ export function LanguageSheet({
           }}
         >
           <div className="uz-ls-head">
-            <Dialog.Title className="uz-ls-title">{text("Your language", "لغتك")}</Dialog.Title>
-            <Dialog.Close className="uz-ls-close" aria-label={text("Close", "إغلاق")}>
-              <X size={20} aria-hidden="true" />
-            </Dialog.Close>
+            <Dialog.Title className="uz-ls-title">
+              {firstTime
+                ? text("Which language do you speak?", "شو لغتك؟")
+                : text("Your language", "لغتك")}
+            </Dialog.Title>
+            {firstTime ? (
+              <Dialog.Close className="uz-ls-skip">{text("Skip", "تخطّي")}</Dialog.Close>
+            ) : (
+              <Dialog.Close className="uz-ls-close" aria-label={text("Close", "إغلاق")}>
+                <X size={20} aria-hidden="true" />
+              </Dialog.Close>
+            )}
           </div>
+          {firstTime && (
+            <p className="uz-ls-lead">
+              {text(
+                "Lessons are explained in it. You can change it later in Settings.",
+                "الدروس بتنشرحلك فيها، وبتقدر تغيّرها بعدين من الإعدادات.",
+              )}
+            </p>
+          )}
           <LanguageList {...list} search={search} text={text} />
         </Dialog.Content>
       </Dialog.Portal>
@@ -146,6 +165,7 @@ function LanguageList({
           </span>
         )}
       </span>
+      {isTrial(language.code) && <TrialMark />}
       {language.code === value && <Check size={20} className="uz-ls-check" aria-hidden="true" />}
     </button>
   );
@@ -225,14 +245,20 @@ function LanguageList({
   );
 }
 
+/** Beside a language whose translations have not passed the quality marks yet. */
+export function TrialMark() {
+  const ui = useUiLanguage();
+  return <span className="uz-ls-trial">{ui === "ar" ? "تجريبي" : "Trial"}</span>;
+}
+
 /** What a learner gets in a language the lessons were not written in, said before they pick it. */
 export function WrittenForYouNote({ className }: { className?: string }) {
   const ui = useUiLanguage();
   return (
     <p className={className}>
       {ui === "ar"
-        ? "غير العربي والإنجليزي: يوزيوا بتكتب الشرح بلغتك أول مرة تنفتح فيها الصفحة. القوائم والمكالمات بالإنجليزي."
-        : "In languages other than Arabic and English, Uzywa writes the explanations the first time a page is opened. Menus and calls are in English."}
+        ? "غير العربي والإنجليزي: يوزيوا بتكتب الشرح بلغتك أول مرة تنفتح فيها الصفحة. «تجريبي»: في جمل ممكن تكون لسا مش طبيعية. القوائم والمكالمات بالإنجليزي."
+        : "In languages other than Arabic and English, Uzywa writes the explanations the first time a page is opened. Trial means some sentences may still sound unnatural. Menus and calls are in English."}
     </p>
   );
 }

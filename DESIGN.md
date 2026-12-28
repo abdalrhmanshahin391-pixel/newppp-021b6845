@@ -1047,7 +1047,9 @@ free conversation, shared decks). Do not call it "language" on its own: the site
   wide above). A row is the language's own name with its English name under it, in its own direction,
   never a flag. The top bar's menu has a "Your language" row that opens the same list, and a learner
   who never chose is offered their device's language once, in one line above the path
-  (`OwnLanguageHint`). A text on its way shows as a quiet bar, never in Arabic.
+  (`OwnLanguageHint`). A new account is asked once on its first page (`FirstLanguage`, the same sheet
+  with "Skip" in place of the ×). A small outlined "Trial" stands beside every language whose
+  translations have not passed `docs/translation-quality.md` (`isTrial`). A text on its way shows as a quiet bar, never in Arabic.
 
 ### Language map (what follows the learning language)
 

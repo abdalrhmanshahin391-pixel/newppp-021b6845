@@ -9,6 +9,7 @@ import {
   otherLanguages,
   suggestedLanguages,
 } from "./language-choice.ts";
+import { isNewAccount } from "./language-hint-seen.ts";
 
 const codes = (list: { code: string }[]) => list.map((language) => language.code);
 
@@ -75,4 +76,11 @@ test("arrow keys go round the list", () => {
   assert.equal(nextOption(0, "ArrowUp", 3), 2);
   assert.equal(nextOption(0, "Enter", 3), null);
   assert.equal(nextOption(0, "ArrowDown", 0), null);
+});
+
+test("only an account of the last day is asked for its language", () => {
+  const now = Date.parse("2026-12-28T12:00:00Z");
+  assert.equal(isNewAccount("2026-12-28T11:58:00Z", now), true);
+  assert.equal(isNewAccount("2026-12-26T12:00:00Z", now), false);
+  assert.equal(isNewAccount(undefined, now), false);
 });

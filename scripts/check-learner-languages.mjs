@@ -58,6 +58,8 @@ const DATA = {
     },
   },
   settings: {},
+  first: {},
+  path: {},
   control: {},
   admin: {},
 };
@@ -133,6 +135,9 @@ export const sendLessonEvent=async({data})=>{await wait();const next=applyClient
 export const answerLessonItem=async({data})=>{await wait();const next=applyAnswer(content,state,{item_id:data.itemId,revision:data.revision,response:data.response,channel:data.channel});
  state=next.state;return {...view(),accepted:next.ok};};`,
   "@/integrations/supabase/lazy": `import {supabase} from '@/integrations/supabase/legacy-client';export const getLegacySupabase=async()=>supabase;export const getSupabase=async()=>supabase;export const preloadSupabase=()=>{};`,
+  "@/hooks/useAuth": `const user=window.__made?{id:'u1',created_at:new Date(Date.now()-window.__made*36e5).toISOString()}:null;
+export const useAuth=()=>({user,profile:null,session:null,loading:false,isAdmin:false,signOut:async()=>{}});
+export const refreshAuthProfile=async()=>{},setViewAsLearner=()=>{};`,
   "@/hooks/useServiceAccess": `export const useServiceAccess=()=>({loading:false,locked:false,data:null});`,
   "@/hooks/useLearningLanguage": `
 const all=${JSON.stringify(LANGUAGES)};
@@ -155,6 +160,8 @@ import {StudyPage} from '@/components/rita-study/StudyPage';
 import {PathWordsPage} from '@/components/rita-lessons/words-page/PathWordsPage';
 import {LanguageSettings} from '@/components/settings/LanguageSettings';
 import {LanguageMenu} from '@/components/language/LanguageMenu';
+import {FirstLanguage} from '@/components/language/FirstLanguage';
+import {OwnLanguageHint} from '@/components/language/OwnLanguageHint';
 import {ExplanationLanguageControl} from '@/components/rita/ExplanationLanguageControl';
 import {LessonTranslations} from '@/components/admin/LessonTranslations';
 import {lessonTranslationsProblem,readLessonTranslations} from '@/lib/lesson-translations-admin';
@@ -172,6 +179,7 @@ let settings={enabled:true,dailyUsd:2,todayUsd:0.0312,monthUsd:1.27,languages:[{
 const answer=async()=>window.__noTables?{ok:false,message:lessonTranslationsProblem({message:'Could not find the function public.translation_admin_read without parameters in the schema cache'})}:{ok:true,view:readLessonTranslations(settings)};
 const saveSettings=async next=>{window.__saved=next;settings={...settings,...next};return answer();};
 const PAGES={words:()=><PathWordsPage itemId="stop"/>,study:()=><StudyPage data={d.study}/>,settings:Settings,control:Control,
+ first:()=><main style={{padding:20}}><h1>Start learning</h1><FirstLanguage/></main>,path:()=><main style={{padding:20}}><h1>Lessons</h1><OwnLanguageHint/></main>,
  admin:()=><LessonTranslations read={answer} save={saveSettings}/>};
 const r=createRootRoute({component:()=><Outlet/>,notFoundComponent:()=><p>left the page</p>});
 const p=createRoute({getParentRoute:()=>r,path:'/preview',component:PAGES[kind]});
@@ -325,7 +333,7 @@ const server = createServer(async (req, res) => {
   res.setHeader("Content-Type", "text/html; charset=utf-8");
   // Without `speaks` the page keeps the language the learner picked before.
   res.end(
-    `<!doctype html><html lang="en" dir="ltr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body class="edith-premium"><div id="app" ${kind === "study" ? 'style="height:100vh"' : ""}></div><script>window.__kind="${kind}";window.__noTables=${url.searchParams.has("notables")};window.__data=${json};${speaks ? `localStorage.setItem("rita_learner_language",JSON.stringify("${speaks}"));localStorage.setItem("rita_explanation_language",JSON.stringify("${speaks}"));` : ""}localStorage.setItem("uzyra-study-sound","off")</script><script src="/client.js"></script></body></html>`,
+    `<!doctype html><html lang="en" dir="ltr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/client.css"><body class="edith-premium"><div id="app" ${kind === "study" ? 'style="height:100vh"' : ""}></div><script>window.__kind="${kind}";window.__made=${Number(url.searchParams.get("made")) || 0};window.__noTables=${url.searchParams.has("notables")};window.__data=${json};${speaks ? `localStorage.setItem("rita_learner_language",JSON.stringify("${speaks}"));localStorage.setItem("rita_explanation_language",JSON.stringify("${speaks}"));` : ""}localStorage.setItem("uzyra-study-sound","off")</script><script src="/client.js"></script></body></html>`,
   );
 });
 await new Promise((done) => server.listen(0, "127.0.0.1", done));
@@ -660,6 +668,51 @@ const LOOKS = [
       await mine(page).locator('[data-value="es-mx"]').click();
       await mine(page).locator('[data-value="es-mx"][aria-checked="true"]').waitFor();
       same(await stored(page), "es-mx", `${tag}: one tap is enough`);
+    },
+  ],
+  // The first page of a new account asks once; Skip changes nothing and is remembered.
+  [
+    "first",
+    { locale: "es-MX" },
+    async (page, tag) => {
+      const asks = page.getByRole("dialog", { name: "Which language do you speak?" });
+      // An account from last week is never stopped: it has one quiet line above its path.
+      await open(page, "first", "", "&made=170");
+      await page.getByRole("heading", { name: "Start learning" }).waitFor({ timeout: 15000 });
+      await page.waitForTimeout(500);
+      same(await asks.count(), 0, `${tag}: an older account is not asked`);
+      await open(page, "path", "", "&made=170");
+      await page.getByRole("button", { name: "Use Mexican Spanish" }).waitFor({ timeout: 15000 });
+      await shot(page, `${tag}-line`);
+      // A new one: its own language is the first row.
+      await open(page, "first", "", "&made=0.1");
+      await asks.waitFor({ timeout: 15000 });
+      await page.waitForTimeout(300);
+      await shot(page, tag);
+      const first = asks.locator('[role="option"]').first();
+      same(await first.getAttribute("data-value"), "es-mx", `${tag}: the device's language first`);
+      same(
+        await asks.locator('[role="option"]:has(.uz-ls-trial)').count(),
+        (await asks.locator('[role="option"]').count()) - 2,
+        `${tag}: every language but Arabic and English is on trial`,
+      );
+      await asks.getByRole("button", { name: "Skip" }).click();
+      await asks.waitFor({ state: "detached" });
+      same(await stored(page), null, `${tag}: skipping chooses nothing`);
+      await page.reload();
+      await page.getByRole("heading", { name: "Start learning" }).waitFor();
+      await page.waitForTimeout(500);
+      same(await asks.count(), 0, `${tag}: asked once`);
+      await open(page, "path", "", "&made=0.1");
+      await page.getByRole("heading", { name: "Lessons" }).waitFor();
+      same(await page.locator(".uz-own").count(), 0, `${tag}: nor again above the path`);
+      // One tap is enough.
+      await page.evaluate(() => localStorage.removeItem("uz_own_language_hint"));
+      await open(page, "first", "", "&made=0.1");
+      await asks.waitFor({ timeout: 15000 });
+      await first.click();
+      await asks.waitFor({ state: "detached" });
+      same(await stored(page), "es-mx", `${tag}: one tap chooses it`);
     },
   ],
   // "Uzywa explains in": three choices, long names inside their buttons.

@@ -1,14 +1,19 @@
 import { useMemo, useRef, useState } from "react";
 import { Check, ChevronRight, Languages } from "lucide-react";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
-import { LanguageSheet, WrittenForYouNote } from "@/components/language/LanguageSheet";
+import { LanguageSheet, TrialMark, WrittenForYouNote } from "@/components/language/LanguageSheet";
 import {
   isWrittenForYou,
   useDeviceLanguages,
   useLearnerChoice,
 } from "@/components/language/useLearnerChoice";
 import { suggestedLanguages } from "@/components/language/language-choice";
-import { SPOKEN_LANGUAGES, baseCode, type SpokenLanguage } from "@/lib/translate/languages";
+import {
+  SPOKEN_LANGUAGES,
+  baseCode,
+  isTrial,
+  type SpokenLanguage,
+} from "@/lib/translate/languages";
 
 type Ui = "en" | "ar";
 
@@ -78,6 +83,7 @@ export function LearnerLanguagePicker({
             {text(ui, `Explanations in ${language.en}`, `الشرح بلغة ${language.native}`)}
           </span>
         </span>
+        {isTrial(language.code) && <TrialMark />}
         <span className="grid size-6 place-items-center" aria-hidden="true">
           {selected ? <Check size={20} className="text-[var(--pp-accent-text)]" /> : null}
         </span>

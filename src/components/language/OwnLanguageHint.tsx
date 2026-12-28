@@ -2,17 +2,8 @@ import { useState } from "react";
 import { useAuth } from "@/hooks/useAuth";
 import { languageAttributes } from "@/lib/translate/answer-language";
 import { useDeviceLanguages, useLearnerChoice } from "./useLearnerChoice";
+import { languageAsked, rememberLanguageAsked } from "./language-hint-seen";
 import "./language-sheet.css";
-
-/** On this device only, so it is not one of the account's synced keys. */
-const SEEN = "uz_own_language_hint";
-const wasSeen = () => {
-  try {
-    return typeof window === "undefined" || window.localStorage.getItem(SEEN) === "1";
-  } catch {
-    return true;
-  }
-};
 
 /**
  * One line above the path, for a learner who never chose their language and whose device is not in
@@ -23,16 +14,12 @@ export function OwnLanguageHint() {
   const { user } = useAuth();
   const { chosen, choose, busy } = useLearnerChoice();
   const own = useDeviceLanguages()[0];
-  const [seen, setSeen] = useState(wasSeen);
+  const [seen, setSeen] = useState(languageAsked);
   if (!user || chosen || seen || !own || own.code === "ar") return null;
 
   const close = () => {
     setSeen(true);
-    try {
-      window.localStorage.setItem(SEEN, "1");
-    } catch {
-      /* a private window: it is closed for this visit */
-    }
+    rememberLanguageAsked();
   };
   return (
     <aside className="uz-own" aria-label="Your language">
