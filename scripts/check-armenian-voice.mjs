@@ -213,7 +213,19 @@ for (const [name, engine, device] of DEVICES) {
   // The next visit: the voice is on the device and only has to be opened. A kept word is instant.
   asked = [];
   tab = await open([WORDS[1], WORDS[4], WORDS[5]], { ahead: true });
+  // How long this engine itself takes for its first sound on a page, which is no wait for the voice.
+  got.engineWakes = await tab.evaluate(async () => {
+    const from = performance.now();
+    const ctx = new AudioContext();
+    const source = ctx.createBufferSource();
+    source.buffer = ctx.createBuffer(1, 1, 22050);
+    source.connect(ctx.destination);
+    source.start();
+    await new Audio(URL.createObjectURL(new Blob([]))).play().catch(() => undefined);
+    return (performance.now() - from) / 1000;
+  });
   got.keptWord = await tap(tab);
+  console.log(name, JSON.stringify(got));
   assert.ok(got.keptWord < 1, `${name}: a word made before is kept (${got.keptWord})`);
   await kept(tab, 7);
   assert.ok(
