@@ -739,19 +739,28 @@ function VoiceButton({
   big?: boolean;
 }) {
   const [on, setOn] = useState(false);
+  const [making, setMaking] = useState(false);
   if (!useContext(Voiced)) return null;
   return (
     <button
       type="button"
       className={`pwp-say${big ? " pwp-say-big" : ""}${slow ? " pwp-say-slow" : ""}`}
       data-on={on ? "" : undefined}
+      aria-busy={making || undefined}
       aria-label={label}
       title={label}
       onClick={() => {
         unlockSound();
         setOn(true);
-        window.setTimeout(() => setOn(false), 900);
-        void sayWord(text, language, { asked: true, slow });
+        const off = () => window.setTimeout(() => setOn(false), 900);
+        // It beats until the sound starts: a word that an admin added is made on the device first.
+        const beat = window.setTimeout(() => setMaking(true), 400);
+        const started = () => {
+          window.clearTimeout(beat);
+          setMaking(false);
+          off();
+        };
+        void sayWord(text, language, { asked: true, slow, onStart: started }).finally(started);
       }}
     >
       {slow ? (

@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        voice: [af_heart+hf_alpha+hf_alpha, ef_dora+hf_alpha, ef_dora+af_heart+hf_alpha+hf_alpha, ef_dora, em_alex+hm_psi, em_alex+am_michael+hm_psi, thorsten]
+        voice: [em_alex+am_michael+hm_psi, em_alex+hm_psi, em_alex+em_alex+am_michael+hm_psi, em_alex+hf_alpha, em_alex+am_michael+hf_alpha, im_nicola+hm_psi, em_alex+im_nicola+am_michael+hm_psi, em_alex+hm_omega+hm_psi]
     steps:
       - uses: actions/checkout@v4
         with:

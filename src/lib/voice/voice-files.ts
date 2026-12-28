@@ -4,12 +4,6 @@
 // word-audio storage (see `keep` in that route), for the day the repository is not public.
 import type { VoiceLang } from "./phonemes.ts";
 
-/**
- * The languages with recordings. Armenian (Michael's timbre on sonabo-v1) has nothing else: its
- * voice is not made on the learner's device, so only its lessons' own texts are said.
- */
-export type RecordedLang = VoiceLang | "hy";
-
 export const VOICE_RELEASE =
   "https://github.com/abdalrhmanshahin391-pixel/newppp-021b6845/releases/download/shadowing-voice-v1";
 
@@ -23,6 +17,7 @@ export const VOICE_FILES: Record<string, string> = {
   "clips-hy": "clips-hy.bin",
   "model-de": "de.onnx",
   "model-en": "en.onnx",
+  "model-hy": "hy.onnx",
 };
 /** The files are cut here: the storage takes no larger file, and no stretch crosses a cut. */
 export const PIECE = 1_900_000;
@@ -63,9 +58,9 @@ export function readClips(list: string): Clips {
   return clips;
 }
 
-const lists = new Map<RecordedLang, Promise<Clips>>();
+const lists = new Map<VoiceLang, Promise<Clips>>();
 /** The address of a text's recording, or null when nobody recorded it. */
-export async function clipUrl(key: string, lang: RecordedLang): Promise<string | null> {
+export async function clipUrl(key: string, lang: VoiceLang): Promise<string | null> {
   let list = lists.get(lang);
   if (!list) {
     list = fetch(`/voice/${lang}.txt`).then(async (response) => {

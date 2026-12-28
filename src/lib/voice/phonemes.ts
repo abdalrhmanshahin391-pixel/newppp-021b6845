@@ -3,7 +3,7 @@
 // recorded one. Pure: the pronunciation dictionary itself runs in maker.worker.ts.
 import type { WordTimes } from "../shadowing/clip.ts";
 
-export type VoiceLang = "de" | "en";
+export type VoiceLang = "de" | "en" | "hy";
 
 /** Says one stretch of text without punctuation: sounds joined by "_", words by spaces. */
 export type Dictionary = (text: string, lang: VoiceLang) => string;
@@ -36,6 +36,15 @@ const ENGLISH: Record<string, string> = {
   ɾ: "T",
   ʔ: "t",
 };
+/** Armenian sounds in the letters that the voice, which was never taught Armenian, says best. */
+const ARMENIAN: Record<string, string> = {
+  tsʰ: "ʦʰ",
+  tʃʰ: "ʧʰ",
+  aɪ: "aj",
+  ɹ: "ɾ",
+  χ: "x",
+  ʀ: "ʁ",
+};
 /** Words the dictionary reads wrongly, with the right sounds (the same list as in make.py). */
 const FIXES: [string, string][] = [
   ["vɛɡlˈeːɡən", "vˈɛklˌeːɡən"],
@@ -45,6 +54,7 @@ const FIXES: [string, string][] = [
 function sound(unit: string, lang: VoiceLang): string {
   const stress = /^[ˈˌ]*/.exec(unit)?.[0] ?? "";
   const bare = unit.slice(stress.length);
+  if (lang === "hy") return stress + (ARMENIAN[bare] ?? JOINED[bare] ?? bare);
   if (JOINED[bare]) return stress + JOINED[bare];
   if (lang === "de") return unit;
   return stress + (ENGLISH[bare] ?? bare.replace(/ː|\u0303|\u0329|ʲ/g, ""));
@@ -56,8 +66,18 @@ export function asSpoken(text: string): string {
   return /[.!?]$/.test(bare) ? bare : `${bare}.`;
 }
 
+/** Armenian writes its full stop, comma and question mark with signs of its own. */
+const plainMarks = (text: string) =>
+  (/՞/.test(text) ? text.replace(/[։:.]?\s*$/, "?") : text)
+    .replace(/[՛՜՞«»]/g, "")
+    .replace(/\s+[–—-]\s+/g, ", ")
+    .replace(/։/g, ".")
+    .replace(/՝/g, ",");
+
 export function phonemesOf(text: string, lang: VoiceLang, dictionary: Dictionary): string {
-  const parts = asSpoken(text).split(/(\s*[;:,.!?¡¿—…"«»“”()]+\s*)/);
+  const parts = asSpoken(lang === "hy" ? plainMarks(text) : text).split(
+    /(\s*[;:,.!?¡¿—…"«»“”()]+\s*)/,
+  );
   let out = parts
     .map((part, i) => {
       if (i % 2 || !part.trim()) return part.trim() ? part : "";
@@ -77,8 +97,33 @@ export function phonemesOf(text: string, lang: VoiceLang, dictionary: Dictionary
     .trim()
     .replace(/-/g, "");
   if (lang === "en") out = out.replace(/ɹɹ/g, "ɹ");
-  else for (const [wrong, right] of FIXES) out = out.replaceAll(wrong, right);
+  if (lang === "de") for (const [wrong, right] of FIXES) out = out.replaceAll(wrong, right);
   return out;
+}
+
+/**
+ * The Armenian voice garbles a word that stands alone, and says it well after a few others. So it
+ * thinks these first ("Now together we say in Armenian the word, …"), and its sound begins at the pause.
+ */
+const LEAD = "Հիմա միասին ասում ենք հայերեն բառը,";
+export function leadFor(symbols: string[], lang: VoiceLang, dictionary: Dictionary): string {
+  if (lang !== "hy" || (symbols.includes(" ") && symbols.length >= 14)) return "";
+  return `${phonemesOf(LEAD, lang, dictionary).replace(/[.,]+$/, "")}, `;
+}
+
+/** Cuts a word out of the pause before it: at the last quiet moment between two samples. */
+export function fromPause(audio: Float32Array, from: number, to: number): number {
+  const [frame, step] = [240, 120];
+  const level: number[] = [];
+  for (let k = from; k + frame <= Math.min(to, audio.length); k += step) {
+    let sum = 0;
+    for (let i = k; i < k + frame; i += 1) sum += audio[i] * audio[i];
+    level.push(Math.sqrt(sum / frame));
+  }
+  const quiet = Math.min(...level) * 1.5 + 1e-4;
+  let last = level.length - 1;
+  while (last > 0 && level[last] > quiet) last -= 1;
+  return from + Math.max(0, last) * step;
 }
 
 /** When each word starts and ends, from how many frames every symbol took; null if they disagree. */

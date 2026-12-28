@@ -38,13 +38,16 @@ blend("①", {"x": 0.5, "ʁ": 0.5})
 blend("②", {"x": 0.6, "k": 0.4})
 blend("③", {"x": 1.5, "h": -0.5})
 base = {"ɹ": "ɾ"}
-WAYS.update({"x": {**base, "χ": "x"}, "xx": {**base, "χ": "xx"}, "xʁ": {**base, "χ": "①"}, "xk": {**base, "χ": "②"}, "x-h": {**base, "χ": "③"},
-    "rr": {**base, "χ": "x", "r": "rr"}, "noʰ": {**base, "χ": "x", "ʰ": "h"}})
+blend("④", {"x": 1.25, "h": -0.25})
+R = {**base, "χ": "xx"}
+WAYS.clear()
+WAYS.update({"xx": R, "xx-h": {**base, "χ": "③③"}, "xx-¼h": {**base, "χ": "④④"}, "xx noʰ": {**R, "ʰ": "h"}, "xx rː": {**R, "r": "rː"},
+    "xx ts": {**R, "ʦ": "ts", "ʧ": "tʃ", "ʣ": "dz", "ʤ": "dʒ"}, "xxx": {**base, "χ": "xxx"}})
 ears = AutoModel.from_pretrained(snapshot_download("ai-sage/GigaAM-Multilingual-v2", revision="c21483b5e185ff32f6fb2e2c801f92f4e7fbfee8"), trust_remote_code=True).eval()
 words = [t for f in argv[2:4] for t in json.load(open(f, encoding="utf-8")) if t["kind"] == "w"]
 known = lambda line: "".join(c for c in line if c in model.vocab)
 LEAD = "Հիմա միասին ասում ենք հայերեն բառը"
-for way in [w for w in WAYS if w not in "abc"]:
+for way in WAYS:
     folder = pathlib.Path(argv[4]) / way
     folder.mkdir(parents=True, exist_ok=True)
     lead = known(sounds(LEAD, way).rstrip(".") + ", ")
@@ -52,9 +55,9 @@ for way in [w for w in WAYS if w not in "abc"]:
     for n, item in enumerate(words):
         said = known(sounds(item["text"], way))
         # A way that changes nothing about this word needs no second try.
-        same = way != "x" and said == known(sounds(item["text"], "x"))
+        same = way != "xx" and said == known(sounds(item["text"], "xx"))
         if same:
-            rows.append(rows_x[n]); subprocess.run(["cp", str(folder.parent / "x" / f"{n:03d}.wav"), str(folder)], check=True)
+            rows.append(rows_x[n]); subprocess.run(["cp", str(folder.parent / "xx" / f"{n:03d}.wav"), str(folder)], check=True)
         else:
             with torch.no_grad():
                 made = model(lead + said, voice[len(lead + said) - 1], 1.0, return_output=True)
@@ -68,7 +71,7 @@ for way in [w for w in WAYS if w not in "abc"]:
             with torch.no_grad():
                 heard = ears.transcribe("ear.wav", language="hy")["raw"].text or ""
             rows.append(dict(n=n, text=item["text"], kind="w", heard=heard, best=dict(wrong=slips(item["text"], heard), take=0, seconds=0)))
-    if way == "x": rows_x = rows
+    if way == "xx": rows_x = rows
     json.dump(rows, open(folder / "rows.json", "w", encoding="utf-8"), ensure_ascii=False)
     # -ություն is said alike in the old spelling, which this listener often writes.
     alike = lambda t: letters(t).replace("թիուն", "թյուն").replace("թիւն", "թյուն")

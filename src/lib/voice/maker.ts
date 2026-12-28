@@ -1,9 +1,11 @@
 // The page's side of maker.worker.ts: the free voice on the learner's own device, for the cards that
 // nobody recorded. The voice is 115 MB, so it comes in the background while the learner already
-// practises with the browser's voice, once per device, and nobody ever waits for it.
+// practises with the browser's voice, once per device, and nobody ever waits for it. Armenian is the
+// exception: few devices have a voice of their own for it, so there the learner waits for this one.
 import type { WordTimes } from "@/lib/shadowing/clip";
 import { textKey } from "@/lib/shadowing/cards";
 import type { MakerReply, MakerRequest } from "./maker-messages";
+import { deviceVoice, needsOwnVoice } from "./device-voice";
 import type { VoiceLang } from "./phonemes";
 
 export type MadeClip = { audio: Float32Array<ArrayBuffer>; rate: number; words: WordTimes | null };
@@ -42,6 +44,7 @@ function giveUp(reason: string) {
   worker = null;
   delete open.de;
   delete open.en;
+  delete open.hy;
   setShare(null);
   const left = [...waiting.entries()];
   waiting.clear();
@@ -120,13 +123,20 @@ function dearLine(): boolean {
   return Boolean(line?.saveData) || line?.type === "cellular";
 }
 
-/** Brings the voice to this device, quietly; asking again changes nothing. */
-export function bringVoice(lang: VoiceLang): void {
-  if (typeof Worker === "undefined" || broken || diedHere || open[lang] || dearLine()) return;
-  if (Object.values(open).includes("coming") || Date.now() - lastTry < RETRY_MS) return;
+/** Why the voice cannot come to this device: the line costs money, or the device is not up to it. */
+export const voiceTrouble = (): "line" | "device" | null =>
+  typeof Worker === "undefined" || broken || diedHere ? "device" : dearLine() ? "line" : null;
+
+const coming: Partial<Record<VoiceLang, Promise<boolean>>> = {};
+/** Brings the voice to this device, quietly; asking again changes nothing. True: it is here. */
+export async function bringVoice(lang: VoiceLang): Promise<boolean> {
+  if (open[lang] === "ready") return true;
+  if (open[lang]) return coming[lang] ?? false;
+  if (voiceTrouble()) return false;
+  if (Object.values(open).includes("coming") || Date.now() - lastTry < RETRY_MS) return false;
   open[lang] = "coming";
   window.addEventListener("pagehide", left, { once: true });
-  void ask(lang, null).then((answer) => {
+  const here = ask(lang, null).then((answer) => {
     mark(false);
     setShare(null);
     if (answer.kind === "open") open[lang] = "ready";
@@ -136,7 +146,10 @@ export function bringVoice(lang: VoiceLang): void {
       if (answer.kind === "failed" && !/voice model|fetch|network|load/i.test(answer.reason))
         if (!broken) giveUp(answer.reason);
     }
+    return answer.kind === "open";
   });
+  coming[lang] = here;
+  return here;
 }
 
 const address = (text: string, lang: VoiceLang) => `/__made-voice/v1/${lang}/${textKey(text)}`;
@@ -192,10 +205,14 @@ function nextInLine() {
   busy = Boolean(next);
   next?.go(true);
 }
+/** Nothing else on this device can say it: a text waits for this voice, however long it takes. */
+export const onlyThisVoice = (lang: VoiceLang) => needsOwnVoice(lang) && !deviceVoice(lang);
 /** The learner hears this one now. */
 export function hurryClip(text: string, lang: VoiceLang): void {
   wanted = nameOf(text, lang);
-  letGo(line.findIndex((one) => one.name === wanted));
+  const at = line.findIndex((one) => one.name === wanted);
+  if (onlyThisVoice(lang) && at >= 0) line.unshift(...line.splice(at, 1));
+  else letGo(at);
 }
 
 /**
@@ -210,14 +227,18 @@ export async function makeClip(
   const before = await kept(text, lang);
   if (before) return before;
   if (open[lang] !== "ready") {
-    if (bring) bringVoice(lang);
-    return null;
+    const here = bring ? bringVoice(lang) : false;
+    if (!onlyThisVoice(lang) || !(await here)) return null;
   }
   if (busy) {
     const name = nameOf(text, lang);
-    if (name === wanted) return null;
-    if (line.length >= MAX_WAITING) letGo(0);
-    if (!(await new Promise<boolean>((go) => line.push({ name, go })))) return null;
+    const only = onlyThisVoice(lang);
+    if (name === wanted && !only) return null;
+    if (line.length >= MAX_WAITING) letGo(line.findIndex((one) => one.name !== wanted));
+    const go = await new Promise<boolean>((go) =>
+      name === wanted ? line.unshift({ name, go }) : line.push({ name, go }),
+    );
+    if (!go) return null;
   }
   busy = true;
   try {
