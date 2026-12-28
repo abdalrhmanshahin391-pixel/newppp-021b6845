@@ -1,0 +1,213 @@
+@unit 51 | الحوار والجدل | Discussion and debate
+
+@words W1 | أفعال النقاش | Verbs of debate
+反論[はんろん] | ردّ على رأي | counter-argument | 反論[はんろん]-が あれば、 どうぞ。 | إن كان لديكم ردّ فتفضّلوا. | If you have a counter-argument, please go ahead. | 🙋
+指摘[してき] | تنبيه إلى خطأ أو نقطة | pointing out | 先生[せんせい]-の 指摘[してき]-は 正[ただ]しかった。 | كانت ملاحظة الأستاذ صحيحة. | The point the teacher raised was right. | 👉
+論[ろん]じる | يناقش موضوعًا بعمق | to discuss, to argue (a topic) | この 本[ほん]-は 都会[とかい]-の 暮[く]らし-を 論[ろん]じる 本[ほん]-だ。 | هذا كتاب يناقش حياة المدينة. | This is a book that discusses city life. | 📘
+否定[ひてい]する | ينفي، يرفض فكرة | to deny, to reject | 相手[あいて]-の 考[かんが]え-を 否定[ひてい]する だけ-で-は いけない。 | لا يكفي أن نرفض فكرة الطرف الآخر. | It isn't enough just to reject the other person's idea. | 🙅
+肯定[こうてい]する | يؤيّد صحة فكرة، يُقرّ | to affirm | その 意見[いけん]-を 肯定[こうてい]する 人[ひと]-が 多[おお]かった。 | أيّد كثيرون ذلك الرأي. | Many people affirmed that opinion. | 🙆
+強調[きょうちょう] | تأكيد وإبراز | emphasis | 赤[あか]い 字[じ]-は 強調[きょうちょう]-の ため-です。 | الخط الأحمر للتأكيد. | The red letters are for emphasis. | 🖍️
+述[の]べる | يعرض (رأيًا)، يذكر | to state, to express | 最初[さいしょ]-に 自分[じぶん]-の 意見[いけん]-を 述[の]べる。 | أعرض رأيي أولًا. | First I state my own opinion. | 🗒️
+言[い]い返[かえ]す | يردّ على الكلام بمثله | to talk back, to retort | 弟[おとうと]-は 何[なに]-を 言[い]われても 言[い]い返[かえ]す。 | يردّ أخي الصغير على كل ما يُقال له. | My little brother talks back whatever you say to him. | 😤
+さえぎる | يقاطع | to interrupt, to cut off | 人[ひと]-の 話[はなし]-を さえぎる-の-は 失礼[しつれい]-だ。 | من قلّة الأدب أن نقاطع كلام غيرنا. | It is rude to interrupt people. | ✋
+論点[ろんてん] | نقطة النقاش | point at issue | 今日[きょう]-の 論点[ろんてん]-は 三[みっ]つ ある。 | نقاط النقاش اليوم ثلاث. | There are three points at issue today. | 📍
+問[と]いかける | يطرح سؤالًا على الحاضرين | to put a question to (people) | 司会[しかい]-は 会場[かいじょう]-に 問[と]いかける-よう-に 話[はな]した。 | تكلّم مدير الجلسة كأنه يسأل الحاضرين. | The host spoke as if putting a question to the audience. | 🎤
+発言[はつげん] | مداخلة، كلمة في اجتماع | remark, contribution | 一人[ひとり]-の 発言[はつげん]-は 二分[にふん]-まで-です。 | مداخلة كل شخص دقيقتان على الأكثر. | Each person's contribution is limited to two minutes. | ⏱️
+* 彼女[かのじょ]-は 落[お]ち着[つ]いて {反論[はんろん]した}。 | ردّت بهدوء. | She gave her counter-argument calmly.
+* 友達[ともだち]-が 計算[けいさん]-の 間違[まちが]い-を {指摘[してき]して} くれた。 | نبّهني صديقي إلى خطأ في الحساب. | A friend pointed out a mistake in the calculation.
+* 会議[かいぎ]-で 一度[いちど]も {発言[はつげん]しなかった}。 | لم أتكلّم في الاجتماع ولا مرة. | I didn't speak once in the meeting.
+* 社長[しゃちょう]-は その うわさ-を {否定[ひてい]した}。 | نفى المدير تلك الشائعة. | The company president denied the rumour.
+* {論点[ろんてん]}-が ずれて いる-と 思[おも]います。 | أظنّ أننا خرجنا عن نقطة النقاش. | I think we have strayed from the point at issue.
+* 先生[せんせい]-は 毎日[まいにち] 続[つづ]ける こと-の 大切[たいせつ]さ-を {強調[きょうちょう]した}。 | أكّد الأستاذ أهمية المواظبة كل يوم. | The teacher stressed the importance of keeping at it every day.
+
+@lesson S1 | 丁寧[ていねい]-に 反論[はんろん]する | نخالف الرأي بأدب | Disagreeing politely
+intro | الخلاف لا يعني الخصام. نتعلّم أن نعترف أولًا بما هو صحيح في كلام الآخر، ثم نعرض رأينا بلطف ووضوح. | Disagreeing isn't quarrelling. We learn to accept first what is right in the other view and then to give our own gently and clearly.
+sum | نبدأ بـ おっしゃることは分かりますが، ثم ただ أو 私は少し違う考えです. ونسأل: 〜という意味でしょうか。 | We begin with おっしゃることは分かりますが, go on with ただ or 私は少し違う考えです, and check with 〜という意味でしょうか。
+# まず 受[う]け止[と]める | نتقبّل أولًا | First, take it in
+rule | نعترف ثم نعترض: おっしゃることは分かりますが、… («أفهم ما تقوله، لكن…»). | First accept, then object: おっしゃることは分かりますが、… (“I see what you are saying, but…”).
+rule | كلمة ただ في أول الجملة تعني «غير أنّ» وتقدّم اعتراضًا لطيفًا: ただ、費用が心配です。 | ただ at the start of a sentence means “only, however” and brings in a mild objection: ただ、費用が心配です。
+rule | مع شخص نحترمه نقول おっしゃる بدل 言う. | With someone we respect we use おっしゃる instead of 言う.
+- おっしゃる とおり-です。 | كما تفضّلتم تمامًا. | It's just as you say.
+- おっしゃる こと-は 分[わ]かります-が… | أفهم ما تقوله، لكن… | I see what you are saying, but…
+- その 点[てん]-は 賛成[さんせい]-です。 | أوافقك في هذه النقطة. | I agree on that point.
+- ただ、 一[ひと]つ 気[き]-に なります。 | غير أنّ أمرًا واحدًا يشغلني. | Only, one thing bothers me.
+> おっしゃる こと-は よく 分[わ]かります-が、 時間[じかん]-が 足[た]りません。 | أفهم جيدًا ما تقوله، لكن الوقت لا يكفي. | I quite see what you are saying, but there isn't enough time.
+> とても いい 案[あん]-だ-と 思[おも]います。 ただ、 費用[ひよう]-が 少[すこ]し 心配[しんぱい]-です。 | أظنّها فكرة ممتازة. غير أنّ التكلفة تقلقني قليلًا. | I think it is a very good plan. Only, the cost worries me a little.
+? 先生[せんせい]-の ___ こと-は 分[わ]かります-が、 私[わたし]-は 反対[はんたい]-です。 | おっしゃる / 申[もう]す / いたす | للأستاذ فعل الاحترام: おっしゃる. | For a teacher, the respectful verb: おっしゃる.
+? いい 考[かんが]え-です-ね。 ___、 少[すこ]し 時間[じかん]-が かかりそう-です。 | ただ / だから / たとえば | نقدّم تحفّظًا: ただ. | It brings in a reservation: ただ.
+? はい、 おっしゃる ___-です。 私[わたし]-も そう 思[おも]います。 | とおり / ところ / つもり | «كما تفضّلتم» = おっしゃるとおり. | “Just as you say” = おっしゃるとおり.
+? その 点[てん]-は ___-です。 でも、 二[ふた]つ目[め]-の 点[てん]-に-は 反対[はんたい]-です。 | 賛成[さんせい] / 反対[はんたい] / 失礼[しつれい] | بعد «لكن» يأتي الاعتراض، فقبلها موافقة. | An objection follows “but”, so agreement stands before it.
+? 田中[たなか]さん-の 案[あん]-は 分[わ]かりやすい-です。 ただ、 一[ひと]つ ___-に なる こと-が あります。 | 気[き] / 手[て] / 目[め] | «يشغلني» = 気になる. | “It bothers me” = 気になる.
+? 部長[ぶちょう]-に 丁寧[ていねい]-に 反論[はんろん]する 文[ぶん]-は 「___」-です。 | お考[かんが]え-は 分[わ]かります-が、 別[べつ]-の 案[あん]-も あります / それ-は 違[ちが]う-よ / 何[なに]-を 言[い]っている-の | نعترف أولًا ثم نقترح. | Accept first, then suggest.
+# 自分[じぶん]-の 考[かんが]え-を 示[しめ]す | نعرض رأينا | Showing our own view
+rule | نبدأ بـ 私は少し違う考えです («رأيي مختلف قليلًا») ثم نذكر السبب. | Open with 私は少し違う考えです (“I see it a little differently”), then give the reason.
+rule | للتأكد من أننا فهمنا: つまり、〜という意味でしょうか。 | To check that we understood: つまり、〜という意味でしょうか。
+rule | نختم بسؤال يفتح الحوار: この点はどうお考えですか。 | End with a question that keeps the talk open: この点はどうお考えですか。
+- 私[わたし]-は 少[すこ]し 違[ちが]う 考[かんが]え-です。 | رأيي مختلف قليلًا. | I see it a little differently.
+- 別[べつ]-の 見方[みかた]-を すれば | إذا نظرنا من زاوية أخرى | looked at another way
+- どう お考[かんが]え-です-か。 | ما رأي حضرتك؟ | What is your view?
+- 話[はなし]-を 戻[もど]しましょう。 | لنرجع إلى موضوعنا. | Let's get back to the point.
+> つまり、 今[いま]-の まま-で-は 危[あぶ]ない-と いう 意味[いみ]-でしょう-か。 | هل تقصد أن بقاء الأمر على حاله خطر؟ | Do you mean, then, that it is dangerous to leave things as they are?
+> 私[わたし]-は 少[すこ]し 違[ちが]う 考[かんが]え-です。 理由[りゆう]-は 二[ふた]つ あります。 | رأيي مختلف قليلًا، ولذلك سببان. | I see it a little differently, for two reasons.
+? ___、 来年[らいねん]-まで 待[ま]つ-と いう 意味[いみ]-でしょう-か。 | つまり / ところが / おかげさまで | نعيد الفكرة لنتأكد: つまり. | We restate the idea to check it: つまり.
+? 別[べつ]-の ___-を すれば、 これ-は いい 機会[きかい]-です。 | 見方[みかた] / 読[よ]み方[かた] / 行[い]き方[かた] | «من زاوية أخرى» = 別の見方をすれば. | “Looked at another way” = 別の見方をすれば.
+? この 点[てん]-に ついて、 山田[やまだ]さん-は どう ___-です-か。 | お考[かんが]え / 考[かんが]えろ / 考[かんが]える | سؤال محترم: どうお考えですか. | A respectful question: どうお考えですか.
+? 話[はなし]-が 長[なが]く なりました。 そろそろ 話[はなし]-を ___。 | 戻[もど]しましょう / 壊[こわ]しましょう / 着[き]ましょう | نرجع إلى الموضوع: 話を戻す. | Back to the subject: 話を戻す.
+? 私[わたし]-は 少[すこ]し ___ 考[かんが]え-です。 値段[ねだん]-より 質[しつ]-が 大切[たいせつ]-だ-と 思[おも]います。 | 違[ちが]う / 同[おな]じ / 暗[くら]い | رأي مختلف: 違う考え. | A different view: 違う考え.
+? すみません。 「早[はや]く」-と いう-の-は、 今週中[こんしゅうちゅう]-と いう ___-でしょう-か。 | 意味[いみ] / 予定表[よていひょう] / 原因[げんいん] | نتأكد من المعنى: という意味でしょうか. | Checking the meaning: という意味でしょうか.
+
+@words W2 | الإقناع والاتفاق | Persuasion and agreement
+説得[せっとく] | إقناع | persuasion | 母[はは]-の 説得[せっとく]-に 一週間[いっしゅうかん] かかった。 | استغرق إقناع أمي أسبوعًا. | It took a week to persuade my mother. | 🗣️
+合意[ごうい] | اتفاق بين الأطراف | agreement, consensus | 二[ふた]つ-の 会社[かいしゃ]-は やっと 合意[ごうい]-に 達[たっ]した。 | توصّلت الشركتان أخيرًا إلى اتفاق. | The two companies finally reached an agreement. | 🤝
+根拠[こんきょ] | أساس، دليل يستند إليه | grounds, basis | その 意見[いけん]-に-は はっきり した 根拠[こんきょ]-が ない。 | ليس لهذا الرأي أساس واضح. | That opinion has no clear basis. | 🧱
+賛同[さんどう] | تأييد لفكرة | approval, support | 住民[じゅうみん]-の 賛同[さんどう]-を 得[え]て、 公園[こうえん]-が できた。 | أُنشئت الحديقة بتأييد السكان. | With the residents' support, a park was built. | 👏
+譲歩[じょうほ] | تنازل في التفاوض | concession | どちら-も 譲歩[じょうほ]-を しなかった。 | لم يقدّم أيّ من الطرفين تنازلًا. | Neither side made a concession. | ↔️
+筋[すじ]-が 通[とお]る | منطقي، متماسك | to be logical, to hold together | この 説明[せつめい]-なら 話[はなし]-の 筋[すじ]-が 通[とお]る。 | بهذا الشرح يصير الكلام منطقيًا متماسكًا. | With this explanation the story holds together. | 🧵
+説得力[せっとくりょく] | قدرة على الإقناع | persuasiveness | 数字[すうじ]-を 入[い]れる-と 説得力[せっとくりょく]-が 増[ま]す。 | تزداد قوة الإقناع حين نذكر الأرقام. | Adding figures makes it more persuasive. | 📊
+一理[いちり] ある | فيه شيء من الصواب | to have a point | 彼[かれ]-の 言[い]う こと-に-も 一理[いちり] ある。 | في كلامه أيضًا شيء من الصواب. | He has a point too. | 💡
+共感[きょうかん] | تعاطف، شعور بما يشعر به الآخر | empathy, sympathy | その スピーチ-は 多[おお]く-の 人[ひと]-の 共感[きょうかん]-を 呼[よ]んだ。 | لامست تلك الكلمة مشاعر كثيرين. | That speech struck a chord with many people. | 💞
+結論[けつろん] | خلاصة، نتيجة النقاش | conclusion | 二時間[にじかん] 話[はな]した-が、 結論[けつろん]-は 出[で]なかった。 | تحدثنا ساعتين ولم نصل إلى نتيجة. | We talked for two hours but reached no conclusion. | 🏁
+言[い]い分[ぶん] | ما يقوله كل طرف دفاعًا عن نفسه | one's side of the story | 両方[りょうほう]-の 言[い]い分[ぶん]-を 聞[き]いて から 決[き]める。 | أقرّر بعد سماع كلام الطرفين. | I decide after hearing both sides of the story. | 👂
+打[う]ち解[と]ける | يزول التكلّف بين الناس | to open up, to warm to each other | いっしょに 食事[しょくじ]-を する-と、 すぐ 打[う]ち解[と]ける。 | يزول التكلّف بيننا سريعًا حين نأكل معًا. | We warm to each other quickly when we eat together. | 🍵
+* 半年[はんとし] かけて、 父[ちち]-を {説得[せっとく]した}。 | أقنعت أبي بعد ستة أشهر من المحاولة. | It took me half a year to persuade my father.
+* 今日[きょう]-の 話[はなし]-に-は とても {共感[きょうかん]できた}。 | شعرت بأن كلام اليوم يعبّر عني تمامًا. | I could really relate to today's talk.
+* 値段[ねだん]-に ついて-は {合意[ごうい]できた}。 | تمكنّا من الاتفاق على السعر. | We were able to agree on the price.
+* 君[きみ]-の 話[はなし]-は {筋[すじ]-が 通[とお]って} いる。 | كلامك منطقي ومتماسك. | What you say holds together.
+* {結論[けつろん]}-から 先[さき]に 言[い]います。 | أبدأ بالخلاصة. | Let me start with the conclusion.
+* 何[なん]-の {根拠[こんきょ]}-も ない-の-に、 人[ひと]-を 疑[うたが]って-は いけない。 | لا يجوز أن نشكّ في الناس بلا أيّ دليل. | We mustn't suspect people without any grounds.
+
+@lesson G1 | 〜と いう-より・〜どころか・むしろ | بل الأصحّ…، فضلًا عن أن… | Rather than, far from, if anything
+intro | أحيانًا تكون الكلمة قريبة من الحقيقة لكنها ليست دقيقة. نصحّحها بـ というより، أو نقلبها تمامًا بـ どころか. | Sometimes a word comes near the truth without being exact. We adjust it with というより, or turn it right round with どころか.
+sum | 先生というより友達だ = أقرب إلى صديق. 休むどころか = لم أرتح، بل العكس. むしろ = بل بالأحرى. | 先生というより友達だ = more a friend than a teacher. 休むどころか = far from resting. むしろ = if anything, rather.
+# 〜と いう-より・むしろ | بل الأصحّ أن نقول… | It's more like…
+rule | A というより B: الوصف B أدقّ من A: 先生というより友達だ。 | A というより B: B describes it better than A: 先生というより友達だ。
+rule | تأتي بعد اسم أو فعل أو صفة بصيغتها العادية: 静かというより寂しい。 | It follows a noun, a verb or an adjective in the plain form: 静かというより寂しい。
+rule | نضيف むしろ («بل بالأحرى») لنقوّي الاختيار الثاني. | むしろ (“if anything, rather”) strengthens the second choice.
+- 先生[せんせい]-と いう-より 友達[ともだち]-だ | صديق أكثر منه أستاذًا | more a friend than a teacher
+- 寒[さむ]い-と いう-より 痛[いた]い | ليس بردًا بل ألمًا | not so much cold as painful
+- 静[しず]か-と いう-より 寂[さび]しい | موحش أكثر منه هادئًا | lonely rather than quiet
+- むしろ | بل بالأحرى | if anything, rather
+> これ-は 議論[ぎろん]-と いう-より、 ただ-の けんか-だ。 | هذا شجار لا أكثر، وليس نقاشًا. | This isn't so much a discussion as a plain quarrel.
+> 反対[はんたい]-と いう-より、 むしろ 心配[しんぱい]している-の-です。 | لست معارضًا، بل بالأحرى قلق. | I'm not so much against it as worried.
+? 彼女[かのじょ]-は 私[わたし]-に とって、 先輩[せんぱい]-___ 姉[あね]-の よう-な 人[ひと]-だ。 | と いう-より / に よって / に つれて | الوصف الثاني أدقّ: というより. | The second description fits better: というより.
+? この 部屋[へや]-は、 ___-と いう-より 寂[さび]しい。 物[もの]-が 何[なに]も ない。 | 静[しず]か / 静[しず]か-に / 静[しず]けさ-の | صفة な بلا إضافة قبل というより. | An adjective of the な kind stands bare before というより.
+? 難[むずか]しい-と いう-より、 ___ 面倒[めんどう]-な 仕事[しごと]-だ。 | むしろ / もし / まるで | نقوّي الاختيار الثاني: むしろ. | It strengthens the second choice: むしろ.
+? この 冬[ふゆ]-の 風[かぜ]-は、 冷[つめ]たい-と いう-より ___。 | 痛[いた]い / 暖[あたた]かい / 冷[つめ]たい | وصف أقوى وأدقّ من «بارد»: يؤلم. | A word that says more than “cold”: painful.
+? 「歌[うた]う-と いう-より 話[はな]している」-は、 ___-の ほう-が 近[ちか]い-と いう 意味[いみ]-です。 | 話[はな]す / 歌[うた]う / 聞[き]く | الثاني هو الأقرب إلى الحقيقة. | The second one is nearer the truth.
+? 怒[おこ]っている-と いう-___、 悲[かな]しんでいる-の-だ-と 思[おも]う。 | より / まで / だけ | العبارة: というより. | The phrase: というより.
+# 〜どころか | ليس هذا فحسب، بل العكس | Far from it
+rule | A どころか B: ليس A أبدًا، بل العكس: 休むどころか、もっと忙しい。 | A どころか B: not A at all, but the opposite: 休むどころか、もっと忙しい。
+rule | أو: حتى الأقلّ غير موجود: 漢字どころか、ひらがなも読めない。 | Or: not even the smaller thing: 漢字どころか、ひらがなも読めない。
+rule | الجزء الثاني يفاجئ السامع دائمًا، ولا يأتي بعدها طلب. | The second half always comes as a surprise, and no request follows it.
+- 休[やす]む どころか | بدل أن أرتاح، على العكس | far from resting
+- 安[やす]い どころか | ليس رخيصًا، بل بالعكس | far from being cheap
+- 漢字[かんじ] どころか | فضلًا عن الكانجي | let alone kanji
+- それ どころか | بل أكثر من ذلك | on the contrary, what's more
+> 週末[しゅうまつ]-は 休[やす]む どころか、 朝[あさ]-から 晩[ばん]-まで 働[はたら]いた。 | لم أرتح في نهاية الأسبوع، بل عملت من الصباح إلى المساء. | Far from resting at the weekend, I worked from morning to night.
+> 彼[かれ]-は 謝[あやま]る どころか、 逆[ぎゃく]に 怒[おこ]り出[だ]した。 | لم يعتذر، بل على العكس بدأ يغضب. | Far from apologising, he got angry instead.
+? 薬[くすり]-を 飲[の]んだ-が、 治[なお]る ___、 もっと 痛[いた]く なった。 | どころか / ため-に / 次第[しだい] | حدث العكس: どころか. | The opposite happened: どころか.
+? 忙[いそが]しくて、 旅行[りょこう] ___ 散歩[さんぽ]-の 時間[じかん]-も ない。 | どころか / ながら / ごと-に | حتى الأقلّ غير موجود: どころか. | Not even the smaller thing: どころか.
+? 雨[あめ]-は やむ どころか、 ますます ___。 | 強[つよ]く なった / 弱[よわ]く なった / 上[あ]がった | العكس من التوقّف: اشتدّ المطر. | The opposite of stopping: the rain got heavier.
+? 彼[かれ]-は 料理[りょうり] どころか、 お湯[ゆ]-も ___。 | 沸[わ]かせない / 沸[わ]かせる / 沸[わ]かした | حتى أبسط شيء لا يستطيعه. | He can't do even the simplest thing.
+? ___ どころか、 店[みせ]-の 中[なか]-で 一番[いちばん] 高[たか]い 品物[しなもの]-だった。 | 安[やす]い / 安[やす]く / 安[やす]くて | صفة い بصيغتها العادية قبل どころか. | An adjective stands in its plain form before どころか.
+? 説明[せつめい]-を 聞[き]いて、 分[わ]かる どころか、 ___。 | もっと 分[わ]からなく なった / よく 分[わ]かった / 教[おし]えて ください | الجزء الثاني عكس الأول. | The second half is the opposite of the first.
+
+@lesson G2 | 〜だけ-で-なく・〜ばかり-か・〜-は もちろん | ليس فقط… بل أيضًا | Not only… but also
+intro | نقوّي حجّتنا بإضافة نقطة ثانية وثالثة: ليس هذا فقط، بل ذاك أيضًا. | We make our case stronger by adding a second and a third point: not only this, but that as well.
+sum | 値段だけでなく味もいい。 / 遅れたばかりか、謝りもしない。 / 子どもはもちろん、大人も楽しめる。 | 値段だけでなく味もいい。 / 遅れたばかりか、謝りもしない。 / 子どもはもちろん、大人も楽しめる。
+# 〜だけ-で-なく 〜-も | ليس… فقط بل… أيضًا | Not only… but also…
+rule | أشهر الصيغ وتصلح لكل موقف، والجزء الثاني فيه も: 味だけでなく値段もいい。 | The commonest form, right for any situation. The second half has も: 味だけでなく値段もいい。
+rule | قبلها صيغة عادية، وصفة な تأخذ な أو である: 便利なだけでなく安い。 | A plain form stands before it; a な kind of adjective takes な or である: 便利なだけでなく安い。
+rule | في الكتابة نقول أيضًا のみならず، والمعنى نفسه. | In writing you also see のみならず with the same meaning.
+- 値段[ねだん]-だけ-で-なく 味[あじ]-も | ليس السعر فقط بل الطعم أيضًا | not only the price but the taste too
+- 便利[べんり]-な だけ-で-なく | ليس عمليًّا فقط | not only convenient
+- 話[はな]す だけ-で-なく 聞[き]く | لا يتكلّم فقط بل يصغي | not only talk but listen
+- 学生[がくせい]-のみ-ならず | ليس الطلاب وحدهم (كتابة) | not only students (written)
+> 議論[ぎろん]-で-は、 話[はな]す こと-だけ-で-なく 聞[き]く こと-も 大切[たいせつ]-だ。 | في النقاش ليس الكلام وحده مهمًّا، بل الإصغاء أيضًا. | In a discussion not only speaking but also listening matters.
+> この 辞書[じしょ]-は 便利[べんり]-な だけ-で-なく、 値段[ねだん]-も 安[やす]い。 | هذا القاموس عمليّ، وهو رخيص أيضًا. | This dictionary is not only handy but cheap as well.
+? 彼女[かのじょ]-は 英語[えいご]-だけ-で-なく、 アラビア語[ご]-___ 話[はな]せる。 | も / まで-に / しか | الزوج: 〜だけでなく〜も. | The pair: 〜だけでなく〜も.
+? この 町[まち]-は ___ だけ-で-なく、 とても 安全[あんぜん]-だ。 | 静[しず]か-な / 静[しず]か-だ / 静[しず]か-に | صفة な تأخذ な قبل だけ. | This kind of adjective takes な before だけ.
+? 値段[ねだん]-が 高[たか]い ___、 味[あじ]-も よくない。 | だけ-で-なく / どころ-で / まま-に | عيب ثانٍ يُضاف إلى الأول: だけでなく. | A second fault added to the first: だけでなく.
+? 意見[いけん]-を 言[い]う だけ-で-なく、 ___。 | 理由[りゆう]-も 述[の]べて ください / 意見[いけん]-を 言[い]って ください / 静[しず]か-に して ください | نضيف شيئًا جديدًا: السبب أيضًا. | Something new is added: the reason too.
+? 作文[さくぶん]-で-は、 「だけ-で-なく」-の 代[か]わり-に 「___」-も 使[つか]います。 | のみ-ならず / っけ / なんて | في الكتابة: のみならず. | In writing: のみならず.
+? 彼[かれ]-の 話[はなし]-は ___ だけ-で-なく、 役[やく]-に 立[た]つ。 | 面白[おもしろ]い / 面白[おもしろ]く / 面白[おもしろ]さ-に | صفة い بصيغتها العادية قبل だけ. | A plain form stands before だけ.
+# 〜ばかり-か・〜-は もちろん | بل حتى… / طبعًا… وأيضًا | What's more / of course… and also
+rule | ばかりか تضيف شيئًا أكبر أو مفاجئًا: 遅れたばかりか、謝りもしない。 | ばかりか adds something bigger or more surprising: 遅れたばかりか、謝りもしない。
+rule | はもちろん بعد اسم: هذا بديهيّ، وغيره أيضًا: 子どもはもちろん、大人も楽しめる。 | はもちろん after a noun: that goes without saying, and others too: 子どもはもちろん、大人も楽しめる。
+rule | بعد ばかりか لا نأمر ولا نطلب. للطلب نستعمل だけでなく. | No order or request follows ばかりか. For a request use だけでなく.
+- 遅[おく]れた ばかり-か | لم يتأخّر فحسب، بل… | not only was he late, but…
+- 子[こ]ども-は もちろん | الأطفال طبعًا، وأيضًا… | children of course, and also…
+- 休[やす]み-の 日[ひ]-は もちろん | أيام العطلة طبعًا، وأيضًا… | days off of course, and also…
+- その うえ | وفوق ذلك | on top of that
+> 財布[さいふ]-を なくした ばかり-か、 道[みち]-に-も 迷[まよ]って しまった。 | لم أضيّع محفظتي فحسب، بل تهت أيضًا. | I not only lost my wallet but got lost as well.
+> この 公園[こうえん]-は、 子[こ]ども-は もちろん 大人[おとな]-も 楽[たの]しめる。 | هذه الحديقة ممتعة للأطفال طبعًا، وللكبار أيضًا. | This park is fun for children, of course, and for adults too.
+? 彼[かれ]-は 約束[やくそく]-を 忘[わす]れた ___、 電話[でんわ]-に-も 出[で]なかった。 | ばかり-か / 次第[しだい] / ながら | شيء أسوأ يُضاف: ばかりか. | Something worse is added: ばかりか.
+? 会議室[かいぎしつ]-は ___、 廊下[ろうか]-まで 人[ひと]-で いっぱい-だった。 | もちろん / なるべく / せっかく | القاعة بديهيًّا، وحتى الممرّ. | The room of course, and even the corridor.
+? 平日[へいじつ]-は もちろん、 日曜日[にちようび]-___ 働[はたら]いている。 | も / を / へ | بعد はもちろん يأتي も. | も follows はもちろん.
+? 雨[あめ]-が 降[ふ]り出[だ]した ばかり-か、 ___。 | 風[かぜ]-まで 強[つよ]く なった / 空[そら]-が 晴[は]れた / 傘[かさ]-を 持[も]って ください | يُضاف شيء أسوأ، ولا يأتي بعدها طلب. | Something worse is added, and no request can follow.
+? 日本語[にほんご]-を 学[まな]ぶ-なら、 文法[ぶんぽう]-だけ-で-なく 会話[かいわ]-も 練習[れんしゅう]して ください。 この 文[ぶん]-は ___-です。 | お願[ねが]い / 質問[しつもん] / 思[おも]い出[で] | هذا طلب، ومع الطلب نستعمل だけでなく. | This is a request, and requests go with だけでなく.
+? この 店[みせ]-は 安[やす]い。 ___、 店員[てんいん]-も 親切[しんせつ]-だ。 | その うえ / それでも / ところが | ميزة فوق ميزة: そのうえ. | One good point on top of another: そのうえ.
+
+@lesson R1 | 読[よ]み物[もの]：勝[か]たない 討論会[とうろんかい] | قراءة: مناظرة بلا فائز | Reading: A debate nobody wins
+intro | نادٍ جامعي ينظّم مناظرات بقاعدة غريبة: في منتصف الوقت يتبادل الفريقان الرأي. لماذا؟ | A university club holds debates with an odd rule: halfway through, the two teams swap opinions. Why?
+sum | قرأنا عن مناظرة هدفها الفهم، وتعلّمنا كلمات من 論، 説، 対، 反. | We read about a debate whose aim is understanding and learned words with 論, 説, 対 and 反.
+# 途中[とちゅう]-で 入[い]れ替[か]わる | تبديل في منتصف الطريق | Swapping halfway
+rule | لاحظ كيف يستعمل الكاتب どころか و というより ليقلب ما نتوقّعه. | Notice how the writer uses どころか and というより to overturn what we expect.
+- 討論会[とうろんかい] | مناظرة | debate (event)
+- 入[い]れ替[か]わる | يتبادلان المكان | to change places
+- 審判[しんぱん] | حكم | judge, referee
+- 勝[か]ち負[ま]け | الفوز والخسارة | winning and losing
+> 大学[だいがく]-の 小[ちい]さな 教室[きょうしつ]-で、 毎週[まいしゅう] 金曜日[きんようび]-に 討論会[とうろんかい]-が 開[ひら]かれる。 | في قاعة صغيرة بالجامعة تُعقد مناظرة كل يوم جمعة. | In a small university classroom a debate is held every Friday.
+> 今日[きょう]-の テーマ-は 「宿題[しゅくだい]-は 必要[ひつよう]-か」。 賛成[さんせい]-も 反対[はんたい]-も 三人[さんにん]-ずつ-だ。 | موضوع اليوم: هل الواجبات المنزلية ضرورية؟ ثلاثة مؤيّدون وثلاثة معارضون. | Today: “Is homework necessary?” Three are for it and three against.
+> ところが、 20分[にじゅっぷん] たつ-と ベル-が 鳴[な]り、 二[ふた]つ-の チーム-は 立場[たちば]-を 入[い]れ替[か]える。 | لكن بعد عشرين دقيقة يرنّ الجرس، فيتبادل الفريقان الموقف. | But after twenty minutes a bell rings and the two teams swap positions.
+> さっき 自分[じぶん]-が 述[の]べた こと-に、 今度[こんど]-は 自分[じぶん]-で 反論[はんろん]しなければ ならない-の-だ。 | فعلى كل واحد الآن أن يردّ بنفسه على ما قاله قبل قليل. | Now they must argue against the very things they have just said.
+> 「最初[さいしょ]-は 楽[たの]しい どころか、 頭[あたま]-が 痛[いた]く なりました」-と オマルさん-は 笑[わら]う。 | يضحك عمر: «في البداية لم يكن ممتعًا أبدًا، بل آلمني رأسي». | “At first it was far from fun. It made my head ache,” laughs Omar.
+> 審判[しんぱん]-は いない。 勝[か]ち負[ま]け-を 決[き]める-と いう-より、 相手[あいて]-の 根拠[こんきょ]-を 知[し]る ため-の 会[かい]-だ-から-だ。 | لا حَكَم هنا، فالهدف معرفة حجّة الآخر لا تحديد الفائز. | There is no judge: it is less about winning than learning the others' reasons.
+> 最後[さいご]-に 全員[ぜんいん]-が 一言[ひとこと]-ずつ 言[い]う。 「今日[きょう]、 考[かんが]え-が 変[か]わった ところ-は どこ-か」 | وفي الختام يقول كل واحد جملة: «أين تغيّر رأيي اليوم؟» | At the end each says one line: “Where did my thinking change today?”
+? 討論会[とうろんかい]-は ___ 開[ひら]かれる。 | 週[しゅう]-に 一度[いちど] / 月[つき]-に 一度[いちど] / 毎日[まいにち] | في النص: 毎週، أي مرة في الأسبوع. | The text says 毎週, once a week.
+? ベル-が 鳴[な]った 後[あと]、 参加者[さんかしゃ]-は ___。 | 反対[はんたい]-の 立場[たちば]-で 話[はな]す / 家[いえ]-に 帰[かえ]る / 新[あたら]しい テーマ-を 選[えら]ぶ | في النص: 立場を入れ替える. | The text: 立場を入れ替える.
+? オマルさん-は 最初[さいしょ]、 この 会[かい]-が ___-と 感[かん]じた。 | 大変[たいへん]-だ / 簡単[かんたん]-だ / 退屈[たいくつ]-だ | في النص: 頭が痛くなりました. | The text: 頭が痛くなりました.
+? 審判[しんぱん]-が いない-の-は、 ___-から-だ。 | 勝[か]ち負[ま]け-が 目的[もくてき]-で-は ない / 部屋[へや]-が 狭[せま]い / 先生[せんせい]-が 忙[いそが]しい | في النص: 勝ち負けを決めるというより. | The text: 勝ち負けを決めるというより.
+? 今日[きょう]-の テーマ-は ___-に ついて-だ。 | 宿題[しゅくだい] / 大学[だいがく]-の 教室[きょうしつ] / 金曜日[きんようび]-の 予定[よてい] | في النص: 宿題は必要か. | The text: 宿題は必要か.
+? 会[かい]-の 終[お]わり-に、 みんな-は ___-を 話[はな]す。 | 考[かんが]え-が 変[か]わった 点[てん] / 勝[か]った 理由[りゆう] / 来週[らいしゅう]-の 宿題[しゅくだい] | في النص: 考えが変わったところ. | The text: 考えが変わったところ.
+# 今日[きょう]-の 漢字[かんじ] | كانجي اليوم | Today's kanji
+rule | 論 و 説 فيهما 言 («كلام») إلى اليسار، فكلاهما عن الكلام والرأي. | 論 and 説 both have 言 (“speech”) on the left: both are about words and views.
+rule | 反 للاتجاه المعاكس، و対 لطرفين متقابلين، ومنهما 反対. | 反 is the opposite direction, 対 two sides facing each other; together 反対.
+= 論[ろん] | حجّة، نظرية: ロン | argument, theory: ロン
+= 説[せつ] | شرح، رأي: と(く)، セツ | explain, theory: と(く), セツ
+= 対[たい] | مقابل، ضدّ: タイ | against, facing: タイ
+= 反[はん] | عكس، ضدّ: ハン | anti-, opposite: ハン
+- 演説[えんぜつ] | خطاب | speech
+- 対話[たいわ] | حوار | dialogue
+- 反省[はんせい]する | يراجع أخطاءه | to reflect on one's faults
+- 対象[たいしょう] | المستهدف، موضوع العمل | target, object
+> この 講座[こうざ]-は 留学生[りゅうがくせい]-を 対象[たいしょう]-と している。 | هذه الدورة موجّهة إلى الطلاب الأجانب. | This course is aimed at international students.
+> 言[い]いすぎた こと-を 反省[はんせい]して、 友達[ともだち]-に 謝[あやま]った。 | ندمت على أني بالغت في الكلام واعتذرت لصديقي. | I regretted having said too much and apologised to my friend.
+? けんか-の 後[あと]、 自分[じぶん]-の 言葉[ことば]-を ___した。 | 反省[はんせい] / 対話[たいわ] / 演説[えんぜつ] | يراجع خطأه: 反省する. | Reflecting on one's fault: 反省する.
+? この 本[ほん]-は 小学生[しょうがくせい]-を ___-に 書[か]かれた。 | 対象[たいしょう] / 演説[えんぜつ] / 反省[はんせい] | الجمهور المستهدف: 対象. | The intended readers: 対象.
+? 市長[しちょう]-は 広場[ひろば]-で 一時間[いちじかん]-の ___-を した。 | 演説[えんぜつ] / 対象[たいしょう] / 論点[ろんてん] | خطاب أمام الناس: 演説をする. | A speech to the public: 演説をする.
+? 親[おや]-と 子[こ]-の ___-が 足[た]りない-と 言[い]われる。 | 対話[たいわ] / 対象[たいしょう] / 論点[ろんてん] | الكلام بين طرفين: 対話. | Talk between two sides: 対話.
+? 「逆[ぎゃく]、 〜-に 従[したが]わない」-と いう 意味[いみ]-の 漢字[かんじ]-は 「___」-です。 | 反[はん] / 説[せつ] / 論[ろん] | 反 للعكس، كما في 反対 و反論. | 反 is for the opposite, as in 反対 and 反論.
+? 「小[しょう]」-の 後[あと]-に 「___」-を 付[つ]ける-と、 「長[なが]い 物語[ものがたり]-の 本[ほん]」-に なります。 | 説[せつ] / 反[はん] / 対[たい] | 小 + 説 = 小説 («رواية»). | 小 + 説 = 小説 (“novel”).
+
+@lesson Q1 | まとめ 51-課[か] | مراجعة الوحدة 51 | Review: unit 51
+intro | نراجع كلمات النقاش والإقناع، و〜というより و〜どころか و〜だけでなく و〜ばかりか و〜はもちろん. | Review of discussion and persuasion words, 〜というより, 〜どころか, 〜だけでなく, 〜ばかりか and 〜はもちろん.
+sum | راجعنا الوحدة 51. التالي: الندم والاختيارات. | Unit 51 reviewed. Next: regrets and choices.
+words
+# いい 議論[ぎろん]-と-は | ما هو النقاش الجيد؟ | What makes a good discussion
+rule | الأدقّ: 〜というより. العكس: 〜どころか. الإضافة: 〜だけでなく. | More exactly: 〜というより. The opposite: 〜どころか. Adding: 〜だけでなく.
+rule | نعترف ثم نتحفّظ: おっしゃることは分かります。ただ、… | Accept, then add a reservation: おっしゃることは分かります。ただ、…
+- 意見[いけん]-が 分[わ]かれる | تختلف الآراء | opinions are divided
+- 耳[みみ]-を 傾[かたむ]ける | يصغي باهتمام | to listen attentively
+- 白黒[しろくろ]-を つける | يحسم من المحقّ | to settle who is right
+- 言葉[ことば]-を 選[えら]ぶ | ينتقي كلماته | to choose one's words
+> 相手[あいて]-の 話[はなし]-に 耳[みみ]-を 傾[かたむ]ける こと-から 始[はじ]めよう。 | لنبدأ بأن نصغي إلى الطرف الآخر. | Let's begin by listening attentively to the other side.
+> この 問題[もんだい]-に ついて-は、 専門家[せんもんか]-の 間[あいだ]-で-も 意見[いけん]-が 分[わ]かれる。 | تختلف الآراء في هذه المسألة حتى بين الخبراء. | On this question opinions are divided even among experts.
+? 彼[かれ]-は 上司[じょうし]-と いう-___、 兄[あに]-の よう-な 存在[そんざい]-だ。 | より / まで / ほど | الوصف الثاني أدقّ: というより. | The second description fits better: というより.
+? 話[はな]し合[あ]い-は 進[すす]む ___、 けんか-に なって しまった。 | どころか / 次第[しだい] / ため-に | حدث العكس: どころか. | The opposite happened: どころか.
+? 祖母[そぼ]-は 料理[りょうり]-だけ-で-なく、 裁縫[さいほう]-___ 得意[とくい]-だ。 | も / を / しか | الزوج: 〜だけでなく〜も. | The pair: 〜だけでなく〜も.
+? 学生[がくせい]-は ___、 先生[せんせい]-まで 笑[わら]い出[だ]した。 | もちろん / むしろ / せっかく | الطلاب طبعًا، وحتى الأستاذ. | The students of course, and even the teacher.
+? おっしゃる こと-は 分[わ]かります。 ___、 私[わたし]-は 少[すこ]し 違[ちが]う 考[かんが]え-です。 | ただ / だから / つまり | نقدّم تحفّظًا: ただ. | It brings in a reservation: ただ.
+? そう 考[かんが]える ___-は 何[なん]-です-か。 データ-が あります-か。 | 根拠[こんきょ] / 発言[はつげん] / 譲歩[じょうほ] | الدليل الذي نستند إليه: 根拠. | What an opinion rests on: 根拠.
+? 人[ひと]-が 話[はな]している とき-は、 途中[とちゅう]-で ___-の-を やめましょう。 | さえぎる / 述[の]べる / 共感[きょうかん]する | المقاطعة: さえぎる. | Interrupting: さえぎる.
+? 三時間[さんじかん] 話[はな]し合[あ]って、 やっと 全員[ぜんいん]-が 賛成[さんせい]する ___-が 出[で]た。 | 結論[けつろん] / 反論[はんろん] / 論点[ろんてん] | نهاية النقاش: 結論が出る. | The end of a discussion: 結論が出る.

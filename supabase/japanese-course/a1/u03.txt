@@ -1,0 +1,248 @@
+@unit 3 | العائلة | The family
+
+@words W1 | أفراد العائلة | Family members
+かぞく | عائلة | family | わたし-の かぞく-は ごにん-です。 | عائلتي خمسة أشخاص. | There are five people in my family. | 🏡
+ちち | أبي (حين أحكي عنه لغيري) | my father | わたし-の ちち-は せんせい-です。 | أبي معلّم. | My father is a teacher. | 👨
+はは | أمي (حين أحكي عنها لغيري) | my mother | はは-は ヨルダンじん-です。 | أمي أردنية. | My mother is Jordanian. | 👩
+あに | أخي الأكبر | my older brother | あに-は だいがくせい-です。 | أخي الأكبر طالب جامعي. | My older brother is a university student. | 👦
+あね | أختي الكبرى | my older sister | あね-の なまえ-は ラナ-です。 | اسم أختي الكبرى رنا. | My older sister's name is Rana. | 👧
+おとうと | أخي الأصغر | my younger brother | おとうと-は じゅっさい-です。 | أخي الأصغر عمره عشر سنوات. | My younger brother is ten. | 🧒
+いもうと | أختي الصغرى | my younger sister | いもうと-は ろくさい-です。 | أختي الصغرى عمرها ست سنوات. | My younger sister is six. | 🎀
+おとうさん | أب (أبو شخص آخر)، يا أبي | (someone's) father, Dad | けんさん-の おとうさん-は にほんじん-です。 | أبو كِن ياباني. | Ken's father is Japanese. | 🧔
+おかあさん | أم (أم شخص آخر)، يا أمي | (someone's) mother, Mum | おかあさん-は おげんき-です-か。 | كيف حال والدتك؟ | How is your mother? | 💐
+おにいさん | أخ أكبر (لشخص آخر) | (someone's) older brother | サラさん-の おにいさん-は がくせい-です。 | أخو سارة الأكبر طالب. | Sara's older brother is a student. | 🙋‍♂️
+おねえさん | أخت كبرى (لشخص آخر) | (someone's) older sister | こちら-は ゆきさん-の おねえさん-です。 | هذه أخت يوكي الكبرى. | This is Yuki's older sister. | 💁
+こども | طفل، أطفال | child, children | あね-の こども-は さんにん-です。 | أطفال أختي ثلاثة. | My sister has three children. | 🧸
+* たなかさん、 {ごかぞく}-は なんにん-です-か。 | سيد تاناكا، كم فردًا في عائلتك؟ | Mr Tanaka, how many people are there in your family?
+* こちら-は わたし-の {あに}-です。 | هذا أخي الأكبر. | This is my older brother.
+* おとうと-の {なまえ}-は カリーム-です。 | اسم أخي الأصغر كريم. | My younger brother's name is Karim.
+* けんさん-の {いもうとさん}-は がくせい-です-か。 | هل أخت كِن الصغرى طالبة؟ | Is Ken's younger sister a student?
+* わたし-の {はは}-は えいご-の せんせい-です。 | أمي معلّمة لغة إنجليزية. | My mother is an English teacher.
+* 「{おかあさん}、 おとうさん-は どこ-です-か。」 | يا أمي، أين أبي؟ | Mum, where is Dad?
+
+@lesson S1 | わたし-の かぞく | عائلتي | My family
+intro | في اليابانية كلمتان للأب وكلمتان للأم: واحدة لعائلتي وواحدة لعائلة غيري. ثم نعدّ أفراد العائلة. | Japanese has two words for “father” and two for “mother”: one for my own, one for other people's. Then we count the family.
+sum | عائلتي: ちち، はは. عائلة غيري: おとうさん، おかあさん. السؤال: ごかぞくは なんにんですか。 | My own: ちち, はは. Other people's: おとうさん, おかあさん. The question: ごかぞくは なんにんですか。
+# ちち-と おとうさん | أبي أنا، وأبوك أنت | My father, your father
+rule | أحكي عن عائلتي: ちち أبي، はは أمي. وعن عائلة غيري: おとうさん، おかあさん. | About my own family: ちち, はは. About someone else's: おとうさん, おかあさん.
+rule | حين أنادي أبي وأمي في البيت أقول أيضًا: おとうさん، おかあさん. | When I call my parents at home I also say おとうさん and おかあさん.
+rule | للأخ كلمتان: あに الأكبر، おとうと الأصغر. وللأخت: あね الكبرى، いもうと الصغرى. | Two words for a brother: あに older, おとうと younger. For a sister: あね older, いもうと younger.
+- ちち-は げんき-です。 | أبي بخير. | My father is well.
+- サラさん-の おかあさん-です。 | هذه أم سارة. | This is Sara's mother.
+- おとうとさん | أخوك الأصغر، أخوه الأصغر | your / his / her younger brother
+- いもうとさん | أختك الصغرى، أخته الصغرى | your / his / her younger sister
+- こちら-は あに-です。 | هذا أخي الأكبر. | This is my older brother.
+> わたし-の あね-は にほんご-の せんせい-です。 | أختي الكبرى معلّمة لغة يابانية. | My older sister is a Japanese teacher.
+> けんさん-の おとうさん-は えいご-の せんせい-です。 | أبو كِن معلّم لغة إنجليزية. | Ken's father is an English teacher.
+? – おとうさん-は おげんき-です-か。 – はい、 ___-は げんき-です。 | ちち / おとうと / おかあさん | السؤال عن الأب، وأبي أنا = ちち. | The question is about the father, and my own is ちち.
+? たなかさん、 ___-は おげんき-です-か。 | おかあさん / はは / あね | عن أم غيرنا: おかあさん. | About someone else's mother: おかあさん.
+? うち-です。 あさ-です。 「___、 おはよう。」 | おかあさん / はは / あに | ننادي الأم: おかあさん. | We call our mother おかあさん.
+? カリーム-は にじゅっさい-です。 わたし-は じゅうごさい-です。 カリーム-は わたし-の ___-です。 | あに / おとうと / いもうと | كريم أكبر مني: あに. | Karim is older than me: あに.
+? ラナ-は ななさい-です。 わたし-は じゅうごさい-です。 ラナ-は わたし-の ___-です。 | いもうと / あね / おとうと | رنا أصغر مني وهي بنت: いもうと. | Rana is a girl and younger than me: いもうと.
+? – ラナさん-の ___-は がくせい-です-か。 – はい、 あね-は がくせい-です。 | おねえさん / あね / おかあさん | عن أخت غيرنا الكبرى: おねえさん. | About someone else's older sister: おねえさん.
+# ごかぞく-は なんにん-です-か | كم فردًا عائلتك؟ | How big is your family?
+rule | نعدّ الناس: ひとり واحد، ふたり اثنان، さんにん ثلاثة، よにん أربعة، ごにん خمسة. | Counting people: ひとり 1, ふたり 2, さんにん 3, よにん 4, ごにん 5.
+rule | نسأل بأدب: ごかぞくは なんにんですか。 ونجيب بلا ご: かぞくは よにんです。 | Ask politely: ごかぞくは なんにんですか。 Answer without ご: かぞくは よにんです。
+rule | كلمة と بين اسمين تعني «و»، وتلتصق بالاسم الأول: ちちと はは. | と between two nouns means “and”; it goes with the first one: ちちと はは.
+- かぞく-は よにん-です。 | عائلتي أربعة أشخاص. | We are a family of four.
+- ちち-と はは-と わたし-です。 | أبي وأمي وأنا. | My father, my mother and me.
+- きょうだい-は ふたり-です。 | عندي اثنان من الإخوة والأخوات. | I have two siblings.
+- わたし-は ひとりっこ-です。 | أنا وحيد أهلي. | I'm an only child.
+- なんにん-です-か。 | كم شخصًا؟ | How many people?
+> わたし-の かぞく-は みんな-で ろくにん-です。 | عائلتي كلها ستة أشخاص. | There are six of us in my family.
+> かぞく-は ちち-と はは-と わたし-です。 | عائلتي هي أبي وأمي وأنا. | My family is my father, my mother and me.
+? かぞく-は ___-です。 ちち-と はは-と わたし-です。 | さんにん / ふたり / よにん | ثلاثة أشخاص: さんにん. | Three people: さんにん.
+? あね-の こども-は ___-です。 オマル-と リナ-です。 | ふたり / ひとり / さんにん | طفلان: ふたり. | Two children: ふたり.
+? – ごかぞく-は ___-です-か。 – ごにん-です。 | なんにん / だれ / どこ | نسأل عن عدد الناس: なんにん. | We ask how many people: なんにん.
+? – ごかぞく-は なんにん-です-か。 – ___-は よにん-です。 | かぞく / ごかぞく / なんにん | لا نقول ご عن عائلتنا نحن. | We don't use ご about our own family.
+? ちち-と はは-___ わたし-です。 | と / は / か | «و» بين الأسماء: と. | “And” between nouns: と.
+? わたし-は ___-です。 きょうだい-は いません。 | ひとりっこ / ふたり / ごにん | بلا إخوة: ひとりっこ. | No brothers or sisters: ひとりっこ.
+
+@words W2 | كيف هو؟ كم عمره؟ | What are they like? How old?
+ひと | شخص، إنسان | person | たなかさん-は いい ひと-です。 | السيد تاناكا إنسان طيّب. | Mr Tanaka is a good person. | 🧑
+おとな | بالغ، كبير | adult, grown-up | おとな ひとり-と こども ひとり、 おねがいします。 | بالغ واحد وطفل واحد من فضلك. | One adult and one child, please. | 🎟️
+あかちゃん | رضيع | baby | いもうと-は まだ あかちゃん-です。 | أختي الصغرى ما زالت رضيعة. | My little sister is still a baby. | 👶
+きょうだい | إخوة وأخوات | brothers and sisters | わたしたち-は よにん きょうだい-です。 | نحن أربعة إخوة. | We are four brothers and sisters. | 👫
+はたち | عشرون سنة (من العمر) | twenty years old | わたし-は はたち-です。 | عمري عشرون سنة. | I'm twenty. | 🎂
+ひとり | شخص واحد | one person | こども-は ひとり-です。 | عندي طفل واحد. | I have one child. | ☝️
+わかい | شاب، صغير السن | young | たなかせんせい-は わかい-です。 | الأستاذ تاناكا شاب. | Mr Tanaka, our teacher, is young. | 🌱
+やさしい | لطيف، حنون | kind, gentle | はは-は とても やさしい-です。 | أمي حنونة جدًا. | My mother is very kind. | 🤗
+かわいい | ظريف، جميل الشكل | cute | あかちゃん-は とても かわいい-です。 | الرضيع ظريف جدًا. | The baby is very cute. | 🐱
+おもしろい | ممتع، مضحك | funny, interesting | あに-は おもしろい ひと-です。 | أخي الأكبر شخص مضحك. | My older brother is a funny person. | 😄
+まじめ | جادّ، مجتهد | serious, hard-working | あね-は まじめ-な がくせい-です。 | أختي الكبرى طالبة مجتهدة. | My older sister is a hard-working student. | 🤓
+げんき | نشيط، بصحة جيدة | lively, well | おとうと-は いつも げんき-です。 | أخي الأصغر نشيط دائمًا. | My younger brother is always lively. | 💪
+* けんさん-の いもうとさん-は {なんさい}-です-か。 | كم عمر أخت كِن الصغرى؟ | How old is Ken's younger sister?
+* わたし-の ちち-は {ごじゅっさい}-です。 | عمر أبي خمسون سنة. | My father is fifty.
+* おとな {ふたり}、 おねがいします。 | اثنان من الكبار من فضلك. | Two adults, please.
+* あの {おんな}-の ひと-は だれ-です-か。 | من تلك المرأة؟ | Who is that woman?
+* けんさん-は {せ}-が たかい-です。 | كِن طويل القامة. | Ken is tall.
+* わたし-の かぞく-は みんな {げんき}-です。 | عائلتي كلها بخير. | My whole family is well.
+
+@lesson S2 | ひらがな：な・は | الهيراغانا: な و は | Hiragana: な and は
+intro | عشرة حروف جديدة: حروف النون وحروف الهاء، ومعها كلمات سهلة مثل ねこ و はな. | Ten new letters: the n line and the h line, with easy words such as ねこ and はな.
+sum | نقرأ الآن な に ぬ ね の و は ひ ふ へ ほ. والأداة は تُلفظ wa. | We can now read な に ぬ ね の and は ひ ふ へ ほ. The particle は is said “wa”.
+# な に ぬ ね の | حروف النون | The n letters
+rule | نضيف n قبل كل حركة: な = na. | Put n before each vowel: な = na.
+rule | انتبه إلى ぬ و ね: في كل منهما حلقة صغيرة في الآخر، لكن ね أوله خط عمودي. | ぬ and ね both end in a small loop, but ね begins with an upright line.
+= な | na = نَ | na as in “nut”
+= に | ni = نِ | ni as in “knee”, short
+= ぬ | nu = نُ | nu as in “noon”, short
+= ね | ne كما في net الإنجليزية | ne as in “net”
+= の | no قصيرة، كما في north الإنجليزية | no as in “north”, but short
+> こちら-は うち-の ねこ-です。 | هذه قطتنا. | This is our cat.
+> おとうと-の いぬ-は ちいさい-です。 | كلب أخي الأصغر صغير. | My younger brother's dog is small.
+? さか___ 🐟 | な / た / に | السمكة: さかな. | Fish: さかな.
+? ___こ 🐱 | ね / ぬ / の | القطة: ねこ. | Cat: ねこ.
+? い___ 🐶 | ぬ / ね / の | الكلب: いぬ. | Dog: いぬ.
+? ___く 🥩 | に / な / ぬ | اللحم: にく. | Meat: にく.
+? き___こ 🍄 | の / ぬ / ね | الفطر: きのこ. | Mushroom: きのこ.
+? ___つ ☀️ | な / に / の | الصيف: なつ. | Summer: なつ.
+# は ひ ふ へ ほ | حروف الهاء | The h letters
+rule | は ひ へ ほ مثل الهاء العربية الخفيفة. أما ふ فبين ف و هـ: ننفخ بين الشفتين. | は ひ へ ほ have a soft h. ふ lies between f and h: blow gently between the lips.
+rule | حين تكون は أداة تُلفظ wa: わたしは. وفي داخل الكلمة تُلفظ ha: はな. | As a particle は is said “wa”: わたしは. Inside a word it is “ha”: はな.
+= は | ha = هَ | ha as in “hut”
+= ひ | hi = هِ | hi as in “heat”, short
+= ふ | fu = بين «فُ» و «هُ» | fu, between “foo” and “who”
+= へ | he كما في hen الإنجليزية | he as in “hen”
+= ほ | ho قصيرة، كما في horse الإنجليزية | ho as in “horse”, but short
+> あの ひと-は わたし-の はは-です。 | تلك المرأة أمي. | That person is my mother.
+> あの ふね-は とても おおきい-です。 | تلك السفينة كبيرة جدًا. | That ship is very big.
+? ___な 🌸 | は / ほ / へ | الزهرة: はな. | Flower: はな.
+? ___と 🧑 | ひ / へ / ほ | الإنسان: ひと. | Person: ひと.
+? ___ね 🚢 | ふ / ひ / へ | السفينة: ふね. | Ship: ふね.
+? ___し ⭐ | ほ / は / へ | النجمة: ほし. أما はし فهي الجسر أو عيدان الأكل. | Star: ほし. はし is a bridge or chopsticks.
+? ___や 🛏️ | へ / ひ / ふ | الغرفة: へや. | Room: へや.
+? ___こ 📦 | は / ほ / ふ | الصندوق: はこ. | Box: はこ.
+# よみましょう | لنقرأ | Let's read
+rule | ثلاث は في جملة واحدة: ははは せんせいです。 نقرأ haha wa: «أمي معلّمة». | Three は in a row: ははは せんせいです。 We read “haha wa”: “My mother is a teacher.”
+rule | اقرأ كل حرف وحده أولًا: さ، か، な ثم الكلمة كاملة: さかな. | Read letter by letter first: さ, か, な, then the word: さかな.
+- さかな | سمكة (sakana) | fish (sakana)
+- ねこ | قطة (neko) | cat (neko)
+- はな | زهرة (hana) | flower (hana)
+- ふね | سفينة (fune) | ship (fune)
+- にく | لحم (niku) | meat (niku)
+- ほね | عظم (hone) | bone (hone)
+> わたし-の ねこ-は とても かわいい-です。 | قطتي ظريفة جدًا. | My cat is very cute.
+> この はな-の なまえ-は なん-です-か。 | ما اسم هذه الزهرة؟ | What is the name of this flower?
+? これ-は ___-です。 🐱 | ねこ / いぬ / はな | القطة: ねこ. | Cat: ねこ.
+? これ-は ___-です。 🚢 | ふね / ほね / はな | السفينة: ふね. أما ほね فهي العظم. | Ship: ふね. ほね is a bone.
+? これ-は ___-です。 🥩 | にく / いぬ / ひと | اللحم: にく. | Meat: にく.
+? は___ 🌷 | な / に / の | الزهرة: はな. | Flower: はな.
+? か___ 🦀 | に / ぬ / の | السرطان البحري: かに. | Crab: かに.
+? 「はは」-は わたし-の ___-です。 | おかあさん / おとうさん / こども | はは = أمي. | はは = my mother.
+
+@lesson G1 | わたし-の、 だれ-の | لي، لمن؟ | Mine, whose?
+intro | حرف の يربط اسمين مثل الإضافة في العربية، لكن الترتيب معكوس. ونتعلّم أيضًا كيف نقول العمر. | の links two nouns, like “of” or “'s”. We also learn to say someone's age.
+sum | わたしの かぞく = عائلتي. السؤال: だれのですか。 والعمر: なんさいですか。 はたちです。 | わたしの かぞく = my family. The question: だれのですか。 Age: なんさいですか。 はたちです。
+# わたし-の かぞく | عائلتي | My family
+rule | نقول المالك أولًا ثم の ثم الشيء: わたしの くに = بلدي. الترتيب عكس العربية. | The owner first, then の, then the thing: わたしの くに = my country.
+rule | حرف の ليس للمُلك فقط، بل يربط اسمًا باسم: にほんごの せんせい = معلّم اللغة اليابانية. | の is not only for owning; it links one noun to another: にほんごの せんせい = a teacher of Japanese.
+rule | يمكن أن نستعمل の مرتين: わたしの ともだちの なまえ = اسم صديقي. | の can come twice: わたしの ともだちの なまえ = my friend's name.
+- わたし-の なまえ | اسمي | my name
+- ゆきさん-の ねこ | قطة يوكي | Yuki's cat
+- えいご-の ほん | كتاب لغة إنجليزية | an English book
+- わたし-の はは-の なまえ | اسم أمي | my mother's name
+- アンマン-の うち | البيت الذي في عمّان | the house in Amman
+> あに-の ともだち-の なまえ-は けん-です。 | اسم صديق أخي الأكبر كِن. | My older brother's friend is called Ken.
+> これ-は サラさん-の ねこ-の なまえ-です。 | هذا اسم قطة سارة. | This is the name of Sara's cat.
+? こちら-は ゆきさん-___ おかあさん-です。 | の / は / か | أم يوكي: ゆきさんの おかあさん. | Yuki's mother: ゆきさんの おかあさん.
+? わたし-___ なまえ-は ラナ-です。 | の / か / です | اسمي: わたしの なまえ. | My name: わたしの なまえ.
+? – こちら-は ___-です-か。 – はい、 わたし-の ちち-です。 | オマルさん-の おとうさん / オマルさん-と おとうさん / オマルさん-は おとうさん | المالك أولًا: オマルさんの ثم おとうさん. | The owner first: オマルさんの, then おとうさん.
+? たなかさん-は ___-です。 | にほんご-の せんせい / せんせい-の にほんご / にほんご-は せんせい | نوع التعليم أولًا: にほんごの せんせい. | What he teaches comes first: にほんごの せんせい.
+? わたし-は アラビアご-___ せんせい-です。 | の / か / から | اسمان يربطهما の. | の links the two nouns.
+? はは-の ___-は リナ-です。 | なまえ / だれ / なんさい | اسم أمي: ははの なまえ. | My mother's name: ははの なまえ.
+# だれ-の ほん-です-か | كتاب مَن هذا؟ | Whose book is it?
+rule | نسأل عن المالك: だれの ほんですか。 | We ask for the owner: だれの ほんですか。
+rule | في الجواب نحذف الشيء: わたしのです = هو لي. | In the answer we can drop the thing: わたしのです = it's mine.
+rule | لنسأل بأدب «من هذا؟» نقول どなたですか بدل だれですか. | A politer “who is it?” is どなたですか in place of だれですか.
+- だれ-の-です-か。 | لمن هذا؟ | Whose is it?
+- わたし-の-です。 | هو لي. | It's mine.
+- せんせい-の-です。 | هو للمعلّم. | It's the teacher's.
+- わたし-の-じゃ ありません。 | ليس لي. | It isn't mine.
+- どなた-です-か。 | من حضرته؟ | Who is it? (polite)
+> すみません、 これ-は だれ-の ほん-です-か。 | عفوًا، كتاب مَن هذا؟ | Excuse me, whose book is this?
+> いいえ、 この ほん-は わたし-の-じゃ ありません。 | لا، هذا الكتاب ليس لي. | No, this book isn't mine.
+? – だれ-の ほん-です-か。 – ___-です。 | わたし-の / わたし / だれ | هو لي: わたしの. | It's mine: わたしの.
+? – これ-は ___ ほん-です-か。 – サラさん-の-です。 | だれ-の / だれ / どこ | «كتاب مَن»: だれの ほん. | “Whose book”: だれの ほん.
+? – せんせい-の ほん-です-か。 – はい、 せんせい-___-です。 | の / は / か | للمعلّم: せんせいの. | The teacher's: せんせいの.
+? – サラさん-の ほん-です-か。 – いいえ、 わたし-の ほん-です。 サラさん-の-___ ありません。 | じゃ / です / か | النفي: のじゃ ありません. | The negative: のじゃ ありません.
+? – こちら-は ___-です-か。 – わたし-の いもうと-です。 | どなた / なんにん / なんさい | نسأل عن الشخص بأدب: どなた. | We politely ask who it is: どなた.
+? – だれ-の ねこ-です-か。 – ___ ねこ-です。 | けんさん-の / けんさん / けんさん-は | قطة كِن: けんさんの ねこ. | Ken's cat: けんさんの ねこ.
+# なんさい-です-か | كم عمرك؟ | How old are you?
+rule | نقول العدد ثم さい: にじゅうごさい = 25 سنة. | Say the number + さい: にじゅうごさい = 25 years old.
+rule | انتبه: いっさい (1)، はっさい (8)، じゅっさい (10)، و20 سنة كلمة خاصة: はたち. | Note いっさい (1), はっさい (8), じゅっさい (10), and a special word for 20: はたち.
+rule | نسأل الطفل أو الصديق: なんさいですか。 ومن هو أكبر منا: おいくつですか。 | To a child or friend: なんさいですか。 More politely, to an adult: おいくつですか。
+- いっさい-です。 | عمره سنة. | He is one.
+- はっさい-です。 | عمره ثماني سنوات. | He is eight.
+- じゅうはっさい-です。 | عمري ثماني عشرة سنة. | I'm eighteen.
+- はたち-です。 | عمري عشرون سنة. | I'm twenty.
+- おいくつ-です-か。 | كم عمر حضرتك؟ | How old are you? (polite)
+> サラさん-の いもうとさん-は なんさい-です-か。 | كم عمر أخت سارة الصغرى؟ | How old is Sara's younger sister?
+> わたし-は じゅうきゅうさい-です。 あに-は はたち-です。 | عمري تسع عشرة سنة، وأخي الأكبر عشرون. | I'm nineteen. My older brother is twenty.
+? – なんさい-です-か。 – じゅうご___-です。 | さい / にん / じん | العمر بـ さい. | Age takes さい.
+? – あかちゃん-は なんさい-です-か。 – ___-です。 | いっさい / いちさい / ひとり | سنة واحدة: いっさい. | One year old: いっさい.
+? わたし-は にじゅっさい-です。 ___-です。 | はたち / じゅっさい / ふたり | عشرون سنة: はたち. | Twenty years old: はたち.
+? – おとうとさん-は ___-です-か。 – はっさい-です。 | なんさい / なんにん / だれ | نسأل عن العمر: なんさい. | We ask for the age: なんさい.
+? – おとうさん-は ___-です-か。 – ろくじゅっさい-です。 | おいくつ / なんにん / どなた | سؤال مهذّب عن العمر: おいくつ. | A polite question about age: おいくつ.
+? わたし-は じゅうななさい-です。 おとうと-は ___-です。 | じゅっさい / にじゅっさい / さんじゅっさい | الأخ الأصغر أصغر مني: 10 سنوات. | A younger brother is younger than me: ten.
+
+@lesson R1 | よみもの：サラさん-の かぞく | نص للقراءة: عائلة سارة | Reading: Sara's family
+intro | سارة ترينا صورة عائلتها وتحكي لنا عن كل واحد فيها. | Sara shows us a photo of her family and tells us about each person in it.
+sum | فهمنا كلام سارة عن عائلتها، وصرنا نصف الناس: やさしい ひと، まじめな ひと. | We understood Sara's words about her family and can describe people: やさしい ひと, まじめな ひと.
+# サラさん-の かぞく | عائلة سارة | Sara's family
+rule | سارة تحكي عن عائلتها هي، لذلك تقول ちち و はは و あに. | Sara talks about her own family, so she says ちち, はは and あに.
+- しゃしん | صورة | photo
+- ごじゅっさい | خمسون سنة | fifty years old
+- とても | جدًا | very
+- 〜-も かぞく-です。 | هو أيضًا من العائلة. | … is family too.
+> わたし-は サラ-です。 これ-は かぞく-の しゃしん-です。 | أنا سارة. هذه صورة عائلتي. | I'm Sara. This is a photo of my family.
+> ちち-と はは-と あに-と いもうと-と わたし-です。 | أبي وأمي وأخي وأختي وأنا. | My father, mother, brother, sister and me.
+> ちち-は ごじゅっさい-です。 とても まじめ-です。 | أبي عمره خمسون سنة. هو جادّ جدًا. | My father is fifty. He is very serious.
+> はは-は えいご-の せんせい-です。 やさしい ひと-です。 | أمي معلّمة إنجليزية. هي إنسانة حنونة. | My mother is an English teacher. She is a kind person.
+> あに-の なまえ-は ハーリド-です。 おもしろい ひと-です。 | اسم أخي الأكبر خالد. هو مضحك. | My older brother's name is Khalid. He is funny.
+> いもうと-は ななさい-です。 いつも げんき-です。 | أختي الصغرى عمرها سبع سنوات. هي نشيطة دائمًا. | My little sister is seven. She is always lively.
+> ねこ-の なまえ-は シロ-です。 シロ-も かぞく-です。 | اسم القطة شيرو. شيرو أيضًا من العائلة. | The cat's name is Shiro. Shiro is family too.
+? しゃしん-の ひと-は ___-です。 | ごにん / さんにん / ろくにん | الأب والأم والأخ والأخت وسارة: خمسة. | Father, mother, brother, sister and Sara: five.
+? サラさん-の おかあさん-は ___-です。 | せんせい / がくせい / いもうと | الأم معلّمة إنجليزية. | Her mother is an English teacher.
+? ハーリドさん-は サラさん-の ___-です。 | おにいさん / おとうさん / おとうとさん | تقول سارة: あに، وعن أخ غيرنا نقول おにいさん. | Sara says あに; for someone else's brother we say おにいさん.
+? サラさん-の いもうとさん-は ___-です。 | ななさい / ごじゅっさい / はたち | عمرها سبع سنوات. | She is seven.
+? サラさん-の おとうさん-は とても ___-です。 | まじめ / かわいい / わかい | تقول: とても まじめです. | She says: とても まじめです.
+? シロ-は ___-の なまえ-です。 | ねこ / おとうさん / いもうとさん | شيرو اسم القطة. | Shiro is the cat's name.
+# どんな ひと-です-か | كيف هو؟ | What is he like?
+rule | نسأل عن الشخص: どんな ひとですか。 | To ask what someone is like: どんな ひとですか。
+rule | الصفة قبل الاسم. إن انتهت بـ い نضعها مباشرة: やさしい ひと. | The adjective comes before the noun. If it ends in い, just put it there: やさしい ひと.
+rule | صفات مثل まじめ و げんき تحتاج な قبل الاسم: まじめな ひと. ومنها きれい مع أنها تنتهي بـ い: きれいな なまえ. | Words like まじめ and げんき need な before a noun: まじめな ひと. きれい is one of them although it ends in い: きれいな なまえ.
+- どんな ひと-です-か。 | كيف هو؟ أي نوع من الناس؟ | What is he or she like?
+- おもしろい ひと-です。 | شخص مضحك. | A funny person.
+- げんき-な こども-です。 | طفل نشيط. | A lively child.
+- おとこ-の ひと | رجل | man
+> サラさん-の おにいさん-は どんな ひと-です-か。 | كيف هو أخو سارة الأكبر؟ | What is Sara's older brother like?
+> あね-は とても まじめ-な ひと-です。 | أختي الكبرى إنسانة مجتهدة جدًا. | My older sister is a very hard-working person.
+? あね-は まじめ-___ ひと-です。 | な / の / を | まじめ تحتاج な قبل الاسم. | まじめ needs な before a noun.
+? ちち-は やさし___ ひと-です。 | い / な / の | صفة تنتهي بـ い: やさしい ひと. | An adjective in い: やさしい ひと.
+? – おにいさん-は ___ ひと-です-か。 – おもしろい ひと-です。 | どんな / なんさい / だれ | نسأل عن الصفة: どんな ひと. | We ask what he is like: どんな ひと.
+? あかちゃん-は ちいさい-です。 とても ___-です。 | かわいい / はたち / ふたり | بعد とても صفة: かわいい. | とても goes with an adjective: かわいい.
+? わたし-の はは-は とても やさしい ___-です。 | ひと / なんさい / ごにん | «إنسانة حنونة»: やさしい ひと. | “A kind person”: やさしい ひと.
+? おとうと-は いつも ___-な こども-です。 | げんき / やさしい / かわいい | من هذه الثلاث げんき وحدها تأخذ な: げんきな こども. | Of these three only げんき takes な: げんきな こども.
+
+@lesson Q1 | まとめ 3か | مراجعة الوحدة 3 | Review: unit 3
+intro | مراجعة أفراد العائلة، والملكية بـ の، والعمر وعدد الناس، والحروف な و は. | Review of family words, の for “of”, ages and counting people, and the letters な and は.
+sum | راجعنا الوحدة 3. التالي: الأشياء من حولنا، والألوان، و これ・それ・あれ. | Unit 3 reviewed. Next: the things around us, colours, and これ・それ・あれ.
+words
+# かぞく-は なんにん-です-か | عائلتي وعائلتك | My family and yours
+rule | عائلتي: ちち، はは، あに، あね. عائلة غيري: おとうさん، おかあさん، おにいさん، おねえさん. | Mine: ちち, はは, あに, あね. Others': おとうさん, おかあさん, おにいさん, おねえさん.
+rule | المالك ثم の ثم الشيء: わたしの うち. والعمر بـ さい، والناس بـ にん. | Owner + の + thing: わたしの うち. Age takes さい, people take にん.
+- わたし-の ちち-です。 | هذا أبي. | This is my father.
+- だれ-の-です-か。 | لمن هذا؟ | Whose is it?
+- はたち-です。 | عمري عشرون سنة. | I'm twenty.
+- どんな ひと-です-か。 | كيف هو؟ | What is he like?
+> わたし-の あに-の なまえ-は オマル-です。 | اسم أخي الأكبر عمر. | My older brother's name is Omar.
+> けんさん-の おかあさん-は とても やさしい-です。 | أم كِن لطيفة جدًا. | Ken's mother is very kind.
+? – おかあさん-は おげんき-です-か。 – はい、 ___-は げんき-です。 | はは / ちち / おとうさん | أمي أنا: はは. | My own mother: はは.
+? サラさん-___ なまえ-は きれい-です。 | の / から / か | اسم سارة: サラさんの なまえ. | Sara's name: サラさんの なまえ.
+? – ごかぞく-は なんにん-です-か。 – よ___-です。 | にん / さい / じん | نعدّ الناس بـ にん: よにん. | People are counted with にん: よにん.
+? – だれ-の ペン-です-か。 – ___-です。 | せんせい-の / せんせい-は / せんせい-か | للمعلّم: せんせいの. | The teacher's: せんせいの.
+? いもうと-は ___-です。 わたし-は はたち-です。 | はっさい / さんじゅっさい / よにん | الأخت الصغرى أصغر مني: はっさい. | A younger sister is younger than me: はっさい.
+? おとうと-は げんき-___ こども-です。 | な / の / を | げんき تحتاج な قبل الاسم. | げんき needs な before a noun.
+? ___こ 🐱 | ね / ぬ / の | القطة: ねこ. | Cat: ねこ.
+? ___ね 🚢 | ふ / ほ / は | السفينة: ふね. | Ship: ふね.

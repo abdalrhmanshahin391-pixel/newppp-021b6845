@@ -1,6 +1,7 @@
 // What the floating circle's menu offers for a selection. Pure, tested with node.
 // The kind of selection decides the list: a menu never shows an action that does not fit it.
 import type { GuideSegment, SegmentRole } from "../guides/guide-blocks.ts";
+import { japaneseText, japaneseWords } from "../japanese.ts";
 import { currentUiLanguage, type UiLanguage } from "../ui-language.ts";
 import {
   MAX_SELECTION_CHARS,
@@ -160,11 +161,13 @@ export function availableActions(kind: SelectionKind): StudyAction[] {
 const CELL_ROLES: SegmentRole[] = ["cell", "label", "rowlabel"];
 const TEACHING_ROLES: SegmentRole[] = ["rule", "callout", "intro", "heading"];
 const LETTER = /\p{L}/u;
-/** Letters of the languages learned here: Latin and Armenian. */
-const LATIN = /[A-Za-zÀ-ÿԱ-և]/;
+/** Letters of the languages learned here: Latin, Armenian and Japanese. */
+const LATIN = /[A-Za-zÀ-ÿԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]/;
 
 function words(text: string): string[] {
-  return text.split(/\s+/).filter((word) => LETTER.test(word));
+  return japaneseText(text)
+    ? japaneseWords(text).map(({ word }) => word)
+    : text.split(/\s+/).filter((word) => LETTER.test(word));
 }
 
 /** Cells of one table (its head row too, and its heading at most), more than one: a table. */

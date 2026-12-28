@@ -1,6 +1,7 @@
 // What a saved flashcard says out loud: its side in the language being learned, never the meaning.
 // Cards from lessons, books and the samples have that side in front. Cards people write themselves
 // can hold anything on either side, so the words decide. Pure: no DOM.
+import { japaneseText, plainJapanese } from "./japanese.ts";
 import { cleanLine, languageOf } from "./shadowing/cards.ts";
 
 export type CardSpeech = { text: string; language: string };
@@ -32,6 +33,7 @@ const SIGNS: Record<string, { letters: RegExp; words: Set<string> }> = {
 function shows(line: string, language: string): boolean {
   if (language === "de" || language === "en") return languageOf(line) === language;
   if (language === "hy") return /\p{Script=Armenian}/u.test(line);
+  if (language === "ja") return japaneseText(line);
   const signs = SIGNS[language];
   if (!signs) return false;
   const words = line.toLowerCase().match(/\p{L}+/gu) ?? [];
@@ -40,16 +42,19 @@ function shows(line: string, language: string): boolean {
 
 /** A line without its Arabic part ("Haus = بيت" says "Haus"); "" when nothing is left to say. */
 function sayable(raw: string): string {
-  const line = cleanLine(raw);
+  const line = cleanLine(plainJapanese(raw));
   const arabic = hasArabic(line);
   const rest = line
     .replace(ARABIC, " ")
     .replace(/[=→←↔|/\\_•·*#<>~]+/g, " ")
     .replace(/\s+/g, " ")
-    .replace(/^[\s\-–—:،؛؟,.;?!]+/, "")
-    .replace(/[\s\-–—:،؛؟,;՝]+$/, "")
+    .replace(/^[\s\-–—:،؛؟,.;?!。、]+/, "")
+    .replace(/[\s\-–—:،؛؟,;՝、]+$/, "")
     .trim();
-  return (arabic ? /[\p{Script=Latin}\p{Script=Armenian}]/u : /[\p{L}\p{N}]/u).test(rest)
+  return (arabic
+    ? /[\p{Script=Latin}\p{Script=Armenian}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u
+    : /[\p{L}\p{N}]/u
+  ).test(rest)
     ? rest
     : "";
 }

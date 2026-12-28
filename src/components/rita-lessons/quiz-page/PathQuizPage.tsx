@@ -17,6 +17,7 @@ import {
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { asksReading } from "@/lib/japanese";
 import { explanationFor, pathTitleFor } from "@/lib/path-titles-en";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import {
@@ -30,8 +31,15 @@ import {
 } from "@/components/rita-study/tech-sound";
 import { LessonCardSave } from "@/components/rita-lessons/LessonCardSave";
 import { quizCards } from "@/lib/lesson-cards";
-import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "../ArmenianSound";
-import { armenianText } from "@/lib/armenian";
+import {
+  NoSoundWhen,
+  ReadText,
+  SoundLine,
+  soundLanguage,
+  SoundSwitch,
+  useWordSound,
+  WordSounds,
+} from "../WordSound";
 import "./path-quiz-page.css";
 
 type Published = { version: string; questions: { stem: string; options: string[] }[] };
@@ -110,7 +118,10 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
 
   const BackIcon = ar ? ArrowRight : ArrowLeft;
   const questions = quiz.data?.questions ?? [];
-  const armenian = useArmenianSound(stop.data);
+  const said = useWordSound(
+    stop.data,
+    soundLanguage(questions.map((question) => question.stem).join(" ")),
+  );
 
   return (
     <main className="edith-premium pqp" dir={ar ? "rtl" : "ltr"}>
@@ -127,14 +138,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
         <p className="pqp-name" dir="auto">
           {stop.data || t("Quiz", "اختبار")}
         </p>
-        {questions.some((q) => armenianText(q.stem)) && (
-          <SoundSwitch
-            on={armenian.on}
-            onToggle={armenian.toggle}
-            label={t("Sound", "اللفظ")}
-            hint={t("The words in Latin letters", "الكلمات بحروف لاتينية")}
-          />
-        )}
+        <SoundSwitch sound={said} t={(arabic, english) => t(english, arabic)} />
         <button
           type="button"
           className="pqp-icon"
@@ -177,7 +181,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
           t={t}
         />
       ) : (
-        <ArmenianSounds on={armenian.on}>
+        <WordSounds sound={said}>
           <Round
             key={`${quiz.data.version}-${run}`}
             itemId={itemId}
@@ -188,7 +192,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
             onRetry={() => setRun((n) => n + 1)}
             onBack={back}
           />
-        </ArmenianSounds>
+        </WordSounds>
       )}
     </main>
   );
@@ -393,60 +397,62 @@ function Round({
             {t("Question", "سؤال")} {index + 1} {t("of", "من")} {total}
           </p>
         </div>
-        <h1 className="pqp-question" dir="auto">
-          {q.stem}
-          <SoundLine text={q.stem} />
-        </h1>
+        <NoSoundWhen when={asksReading(q.stem) && !mark}>
+          <h1 className="pqp-question" dir="auto">
+            <ReadText text={q.stem} />
+            <SoundLine text={q.stem} />
+          </h1>
 
-        <div
-          className="pqp-options"
-          role="radiogroup"
-          aria-label={t("Answers", "الإجابات")}
-          data-shake={mark && !right ? "" : undefined}
-        >
-          {q.options.map((body, i) => {
-            const state = mark
-              ? i === mark.answer
-                ? "right"
-                : i === mark.choice
-                  ? "wrong"
-                  : "off"
-              : choice === i
-                ? "picked"
-                : "idle";
-            return (
-              <button
-                key={i}
-                type="button"
-                role="radio"
-                aria-checked={choice === i}
-                className="pqp-option"
-                data-state={state}
-                disabled={!!mark || busy}
-                onClick={() => {
-                  unlockSound();
-                  setChoice(i);
-                }}
-              >
-                <span className="pqp-key">{LETTERS[i]}</span>
-                <span className="pqp-text" dir="auto">
-                  {body}
-                  <SoundLine text={body} />
-                </span>
-                {state === "right" && (
-                  <Check
-                    className="pqp-mark"
-                    size={22}
-                    aria-label={t("Right answer", "الإجابة الصح")}
-                  />
-                )}
-                {state === "wrong" && (
-                  <X className="pqp-mark" size={22} aria-label={t("Your answer", "إجابتك")} />
-                )}
-              </button>
-            );
-          })}
-        </div>
+          <div
+            className="pqp-options"
+            role="radiogroup"
+            aria-label={t("Answers", "الإجابات")}
+            data-shake={mark && !right ? "" : undefined}
+          >
+            {q.options.map((body, i) => {
+              const state = mark
+                ? i === mark.answer
+                  ? "right"
+                  : i === mark.choice
+                    ? "wrong"
+                    : "off"
+                : choice === i
+                  ? "picked"
+                  : "idle";
+              return (
+                <button
+                  key={i}
+                  type="button"
+                  role="radio"
+                  aria-checked={choice === i}
+                  className="pqp-option"
+                  data-state={state}
+                  disabled={!!mark || busy}
+                  onClick={() => {
+                    unlockSound();
+                    setChoice(i);
+                  }}
+                >
+                  <span className="pqp-key">{LETTERS[i]}</span>
+                  <span className="pqp-text" dir="auto">
+                    <ReadText text={body} />
+                    <SoundLine text={body} />
+                  </span>
+                  {state === "right" && (
+                    <Check
+                      className="pqp-mark"
+                      size={22}
+                      aria-label={t("Right answer", "الإجابة الصح")}
+                    />
+                  )}
+                  {state === "wrong" && (
+                    <X className="pqp-mark" size={22} aria-label={t("Your answer", "إجابتك")} />
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        </NoSoundWhen>
         {error && (
           <p className="pqp-error" role="alert" dir="auto">
             {error}
@@ -466,7 +472,7 @@ function Round({
                 <strong>{right ? t("Right!", "صح!") : t("Not this time", "مش هالمرة")}</strong>
                 {!right && (
                   <p dir="auto">
-                    {t("The answer:", "الجواب الصح:")} {q.options[mark.answer]}
+                    {t("The answer:", "الجواب الصح:")} <ReadText text={q.options[mark.answer]} />
                   </p>
                 )}
                 {mark.explanation && <p dir="auto">{mark.explanation}</p>}
@@ -575,14 +581,16 @@ function Result({
             {wrong.map(({ m, i }) => (
               <li key={i}>
                 <p className="pqp-review-q" dir="auto">
-                  {quiz.questions[i].stem}
+                  <ReadText text={quiz.questions[i].stem} />
                   <SoundLine text={quiz.questions[i].stem} />
                 </p>
                 <p className="pqp-review-line" data-state="wrong" dir="auto">
-                  <X size={16} aria-hidden="true" /> {quiz.questions[i].options[m.choice]}
+                  <X size={16} aria-hidden="true" />{" "}
+                  <ReadText text={quiz.questions[i].options[m.choice]} />
                 </p>
                 <p className="pqp-review-line" data-state="right" dir="auto">
-                  <Check size={16} aria-hidden="true" /> {quiz.questions[i].options[m.answer]}
+                  <Check size={16} aria-hidden="true" />{" "}
+                  <ReadText text={quiz.questions[i].options[m.answer]} />
                 </p>
                 {m.explanation && (
                   <p className="pqp-review-why" dir="auto">

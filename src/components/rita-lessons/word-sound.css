@@ -1,4 +1,5 @@
-/* The sound line under an Armenian text (ArmenianSound.tsx) and the pill that shows or hides it. */
+/* How a word is said (WordSound.tsx): the line under an Armenian or beginner's Japanese text, the readings
+   above kanji, and the pill that shows or hides them. */
 
 .hy-sound {
   display: block;
@@ -89,4 +90,46 @@
   margin: 0;
   font-size: 13px;
   line-height: 1.25;
+}
+
+/* Japanese: lines break between phrases (the text says where), never slanted; the letters of a reading
+   are the stylesheet's, so the text in the page stays the text. */
+.ja-text {
+  font-family:
+    "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", "Noto Sans CJK", sans-serif;
+  font-style: normal;
+  letter-spacing: 0;
+  line-break: strict;
+  overflow-wrap: anywhere;
+  text-transform: none;
+  word-break: keep-all;
+}
+.ja-text[data-read]:has(ruby) {
+  line-height: 1.95;
+}
+.ja-text ruby {
+  ruby-align: center;
+  ruby-position: over;
+}
+.ja-text rt {
+  color: var(--pp-muted, #5c5b6b);
+  font-size: 0.5em;
+  font-weight: 500;
+  line-height: 1.2;
+  user-select: none;
+}
+.ja-text rt::after {
+  content: attr(data-rt);
+}
+/* A small option or tile: a reading at half its size could not be read. */
+.pwp-tile .ja-text rt,
+.pqp-text .ja-text rt,
+.rita-ex-option .ja-text rt,
+.rita-ex-tile .ja-text rt {
+  font-size: max(10px, 0.5em);
+}
+.pwp-tile.pwp-tile-word:has(ruby) {
+  height: auto;
+  min-height: 56px;
+  padding-block: 4px;
 }

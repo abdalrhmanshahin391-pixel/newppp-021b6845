@@ -2,6 +2,7 @@
 // normalised for caching, what the explanation looks like, how each pronunciation
 // style is spoken, and a small per-user request limiter. Used by both the
 // server and the browser, and tested on their own.
+import { japaneseText, plainJapanese } from "./japanese.ts";
 
 export type PhraseLang = "de" | "en" | "other";
 export type PronounceStyle = "fast" | "slow" | "precise";
@@ -19,12 +20,12 @@ export type PhraseExplanation = {
 
 /** One key for a phrase however it was cased or spaced. */
 export function normalizePhrase(text: string): string {
-  return text
+  return plainJapanese(text)
     .normalize("NFC")
     .replace(/[“”"]/g, "")
     .replace(/[’]/g, "'")
     .replace(/\s+/g, " ")
-    .replace(/^[\s.,;:!?։՝]+|[\s.,;:!?։՝]+$/g, "")
+    .replace(/^[\s.,;:!?։՝。、？！「」『』]+|[\s.,;:!?։՝。、？！「」『』]+$/g, "")
     .trim()
     .slice(0, MAX_PHRASE_CHARS)
     .toLowerCase();
@@ -32,11 +33,11 @@ export function normalizePhrase(text: string): string {
 
 /** The text as it should be spoken and shown (case kept, ends trimmed). */
 export function cleanPhrase(text: string): string {
-  return text
+  return plainJapanese(text)
     .normalize("NFC")
     .replace(/[“”"]/g, "")
     .replace(/\s+/g, " ")
-    .replace(/^[\s.,;:!?։՝]+|[\s.,;:!?։՝]+$/g, "")
+    .replace(/^[\s.,;:!?։՝。、？！「」『』]+|[\s.,;:!?։՝。、？！「」『』]+$/g, "")
     .trim()
     .slice(0, MAX_PHRASE_CHARS);
 }
@@ -119,7 +120,7 @@ export function allowRequest(
 /** Best guess of a phrase's language when the explanation could not be loaded, so it can still be heard. */
 export function guessPhraseLang(text: string): PhraseLang | null {
   const t = text.trim();
-  if (!t || /[؀-ۿ]/.test(t)) return null;
+  if (!t || /[؀-ۿ]/.test(t) || japaneseText(t)) return null;
   if (/[äöüß]/i.test(t) || /\b(der|die|das|ich|ist|und|nicht|ein|eine|habe|bin|du|wir)\b/i.test(t))
     return "de";
   if (/\b(the|is|are|and|to|of|you|my|have|this)\b/i.test(t)) return "en";
