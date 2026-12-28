@@ -1,82 +1,40 @@
-name: Armenian voice
-# Records the Armenian lessons' voice (scripts/voice-library/armenian) on GitHub's free machines and
-# keeps it in the voice's release, from which the site's /api/voice serves it. Run it by hand when
-# the lessons get new words; nothing here touches the site or its database.
+name: Armenian voice trial
+# Temporary, on this branch only: can the voice model that already runs on a learner's device say
+# Armenian? It writes nothing but its log.
 on:
-  workflow_dispatch:
   push:
     branches: [claude/project-thread-80fyib]
-    paths: [".github/workflows/armenian-voice-build.yml"]
+    paths: [".github/workflows/armenian-voice-build.yml", "experiments/armenian-voice/light.py"]
 permissions:
   contents: read
 concurrency:
   group: armenian-voice
   cancel-in-progress: true
-env:
-  PARTS: 190
 jobs:
-  timbre:
+  light:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng
-      - run: |
-          pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro==0.9.4" "misaki[en]==0.9.4" soundfile numpy
-          python -m spacy download en_core_web_sm
-          python scripts/voice-library/armenian/timbre.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: timbre
-          path: timbre.wav
-  record:
-    needs: timbre
-    runs-on: ubuntu-24.04
-    timeout-minutes: 300
+    timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 16
       matrix:
-        part: [0]
-        batch: [1, 8, 16]
+        voices:
+          - am_michael,am_fenrir
+          - hm_omega,hm_psi
+          - am_michael+hm_omega,am_michael+hm_psi
+          - em_alex,im_nicola
+          - pm_alex,am_michael+im_nicola
+          - af_heart,hf_alpha
+          - ff_siwis,af_heart+hf_alpha
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - uses: actions/download-artifact@v4
-        with:
-          name: timbre
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox
-      - name: Two listeners and a voice (each listener with its own libraries)
-        run: |
-          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q numpy soundfile huggingface_hub "transformers<5" onnx onnxruntime hydra-core omegaconf sentencepiece tqdm accelerate
-          pip install -q qwen-tts==0.1.1
-          python -m venv second && second/bin/pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          second/bin/pip install -q "nemo_toolkit[asr]" soundfile
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox espeak-ng
       - run: |
-          node scripts/voice-library/texts.mjs > voice-texts.json
-          part="voice-texts.json ${{ matrix.part }} $PARTS"
-          here=scripts/voice-library/armenian
-          export BATCH=${{ matrix.batch }}
-          python $here/read.py $part
-          second/bin/python $here/second.py $part 2>&1 | grep -v "NeMo\|OneLogger" | tail -20
-          python $here/read.py $part again
-          second/bin/python $here/second.py $part 2>&1 | grep -v "NeMo\|OneLogger" | tail -20
-          python $here/pack.py $part out
-      - uses: actions/upload-artifact@v4
-        with:
-          name: voice-${{ matrix.part }}-${{ matrix.batch }}
-          path: out
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro==0.9.4" numpy soundfile huggingface_hub "transformers<5" onnx onnxruntime hydra-core omegaconf sentencepiece tqdm accelerate
+      - run: python experiments/armenian-voice/pick.py
+      - run: python experiments/armenian-voice/light.py ${{ matrix.voices }} texts.json out
