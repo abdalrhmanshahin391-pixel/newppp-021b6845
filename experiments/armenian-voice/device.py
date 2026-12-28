@@ -10,23 +10,23 @@ from huggingface_hub import hf_hub_download
 source = (pathlib.Path(__file__).parent / "light.py").read_text(encoding="utf-8")
 sys_argv, scope = sys.argv, {"re": __import__("re"), "subprocess": __import__("subprocess")}
 exec(source[source.index("JOINED ="): source.index("def letters")], scope)  # the sounds, as tried
-scope["WAYS"]["d"] = {"ɹ": "ɾ", "χ": "x"}
+scope["WAYS"]["d"] = {"ɹ": "ɾ", "χ": "xx"}
 sounds = lambda text: scope["sounds"](text, "d")
 
 names, texts, out = sys.argv[1].split("+"), json.load(open(sys.argv[2], encoding="utf-8")), pathlib.Path(sys.argv[3])
 out.mkdir(exist_ok=True, parents=True)
-vocab = json.load(open("en.json"))["vocab"]
-style = sum(torch.load(hf_hub_download("hexgrad/Kokoro-82M", f"voices/{n}.pt"), map_location="cpu", weights_only=True) for n in names).numpy() / len(names)
+about = json.load(open("public/voice-engine/hy.json"))
+vocab, style = about["vocab"], np.array(about["style"], dtype=np.float32) / about["scale"]
 options = ort.SessionOptions()
 options.intra_op_num_threads = 1
-session = ort.InferenceSession("en.onnx", options, providers=["CPUExecutionProvider"])
+session = ort.InferenceSession("hy.onnx", options, providers=["CPUExecutionProvider"])
 
 
-def speak(line):
+def speak(line, start=0):
     ids = [0, *[vocab[c] for c in line], 0]
-    row = style[len(line) - 1].reshape(1, -1).astype(np.float32)
-    audio, steps = session.run(["waveform", "duration"], {"input_ids": np.array([ids], dtype=np.int64), "style": row, "speed": np.array([1], dtype=np.float32)})
-    return audio.reshape(-1), np.cumsum([0, *steps.reshape(-1).tolist()])
+    row = style[len(line) - 1].reshape(1, -1)
+    audio, steps = session.run(["waveform", "duration"], {"input_ids": np.array([ids], dtype=np.int64), "style": row, "from": np.array([start], dtype=np.int64)})
+    return audio.reshape(-1), (np.cumsum([0, *steps.reshape(-1).tolist()]) - int(steps.reshape(-1)[:start].sum())) * 600
 
 
 known = lambda line: "".join(c for c in line if c in vocab)
@@ -37,9 +37,9 @@ for n, item in enumerate(texts):
     began = time.time()
     alone = " " not in said
     line = LEAD + said if alone or len(said) < 14 else said
-    audio, at = speak(line)
+    audio, at = speak(line, len(LEAD) - 3 if line is not said else 0)
     if line is not said:
-        step, first = len(audio) / at[-1], len(LEAD)
+        step, first = 1, len(LEAD)
         a, b = int(at[first - 1] * step), int(at[first + 1] * step) + 960
         frames = [np.sqrt(np.mean(audio[k : k + 240] ** 2)) for k in range(a, max(b - 240, a + 1), 120)]
         audio = audio[a + int(np.flatnonzero(np.array(frames) <= min(frames) * 1.5 + 1e-4)[-1]) * 120 :]
