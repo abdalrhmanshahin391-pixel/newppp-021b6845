@@ -343,8 +343,8 @@ const pw = await import(process.env.PLAYWRIGHT_MODULE || "playwright");
 const engine = process.env.BROWSER || "chromium";
 const browser = await pw[engine].launch({ headless: true });
 const SIZES = [
-  ["phone", { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true }],
-  ["ipad", { viewport: { width: 1194, height: 834 } }],
+  ["phone", { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true, isMobile: true }],
+  ["ipad", { viewport: { width: 1194, height: 834 }, deviceScaleFactor: 1.5 }],
 ];
 let checks = 0;
 const failures = [];
@@ -359,8 +359,8 @@ const same = (value, expected, text) => {
 
 async function shot(page, name) {
   await page.screenshot({ path: resolve(out, `${engine}-${name}.png`) });
-  if (process.env.PRINT_PREVIEW && engine === "chromium") {
-    const jpg = await page.screenshot({ type: "jpeg", quality: 62 });
+  if (process.env.PRINT_PREVIEW && engine === "chromium" && /first|finds|picks-se|device/.test(name)) {
+    const jpg = await page.screenshot({ type: "jpeg", quality: 85 });
     console.log(`PREVIEW ${name} ${jpg.toString("base64")}`);
   }
 }
