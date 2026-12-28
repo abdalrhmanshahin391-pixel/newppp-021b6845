@@ -13,6 +13,8 @@ export const BOOKS = {
   spanish: "55555555-5555-4555-8555-555555555555",
   // And an Armenian one.
   armenian: "66666666-6666-4666-8666-666666666666",
+  // And a Japanese one.
+  japanese: "77777777-7777-4777-8777-777777777777",
 };
 /** Who may do what: «buyer» bought the locked book and has no plan; «subscriber» has a plan. */
 export const USERS = {
@@ -71,6 +73,12 @@ const LIBRARY = [
     language: "hy",
     level: "A1",
     pages: 9,
+  },
+  {
+    ...book(BOOKS.japanese, "ja-konbini-no-neko", "コンビニの猫", "قطة الدكان"),
+    language: "ja",
+    level: "A1",
+    pages: 14,
   },
 ];
 

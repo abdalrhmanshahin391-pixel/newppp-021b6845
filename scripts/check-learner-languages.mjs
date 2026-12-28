@@ -823,7 +823,7 @@ const LOOKS = [
     {},
     async (page, tag) => {
       await open(page, "admin", "ar", "&notables=1");
-      await page.getByText("20261228150000_translated_texts.sql").waitFor({ timeout: 15000 });
+      await page.getByText("20261228170000_translated_texts.sql").waitFor({ timeout: 15000 });
       await shot(page, `${tag}-no-tables`);
       await open(page, "admin", "ar");
       await page.getByText("Mexican Spanish").waitFor({ timeout: 15000 });

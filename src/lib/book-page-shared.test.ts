@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { claimSharedPage, readSharedPage, sharedPageKey, type Shelf } from "./book-page-shared.ts";
 
-/** The two database functions, as 20261228150000_translated_texts.sql writes them. */
+/** The two database functions, as 20261228170000_translated_texts.sql writes them. */
 function table() {
   const rows = new Map<string, { body: string | null; free: boolean }>();
   const calls: string[] = [];

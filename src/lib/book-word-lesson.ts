@@ -4,7 +4,8 @@
 // model only fills in what each one means, so none is left out and none comes from the page around.
 // The free conversation's board and chat teach their selection the same way (free-talk-explain.ts).
 // Pure, so node tests what the server sends and what the reader sees.
-import { japaneseText, japaneseWords } from "./japanese.ts";
+import { hasJapanese, isJapanese, japaneseWords } from "./book-japanese.ts";
+import { japaneseWords as signedWords, WORD_GAP } from "./japanese.ts";
 import { SHEET_MARKER } from "./rita-sheet.ts";
 
 /**
@@ -86,12 +87,20 @@ type Piece = { word: string; end: number };
 
 /** The words of a text, without their punctuation, and where each one ends. */
 function piecesOf(text: string): Piece[] {
-  if (japaneseText(text)) return japaneseWords(text).filter(({ word }) => OTHER_LETTER.test(word));
+  // The course's Japanese says itself where its words are; a book's page does not.
+  if (text.includes(WORD_GAP))
+    return signedWords(text).filter(({ word }) => OTHER_LETTER.test(word));
   const out: Piece[] = [];
   let broken = "";
   const chunks = [...text.matchAll(/[^\s—–/…]+/gu)];
   chunks.forEach((chunk, i) => {
     const end = chunk.index + chunk[0].length;
+    // Japanese has no spaces: its words are found, not cut at them.
+    if (hasJapanese(chunk[0])) {
+      for (const { word, index } of japaneseWords(chunk[0]))
+        if (/\p{L}/u.test(word)) out.push({ word, end: chunk.index + index + word.length });
+      return;
+    }
     // A word a PDF broke over two lines («Wochen- ende»), but not «Haupt- und Nebensatz».
     const next = chunks[i + 1]?.[0] ?? "";
     if (/\p{L}-$/u.test(chunk[0]) && /^\p{Ll}/u.test(next) && !/^(und|oder|bis|bzw)\b/.test(next)) {
@@ -139,7 +148,7 @@ export function wordLesson(quote: string, list = false): WordLesson {
       }
       return 0;
     };
-    fits = stop(/[.!?։]/) || stop(/[,;:]/) || fits;
+    fits = stop(/[.!?։。！？]/) || stop(/[,;:、]/) || fits;
     text = quote.slice(0, pieces[fits - 1].end);
   }
   const words = new Map<string, string>();
@@ -287,6 +296,9 @@ function slips(a: string, b: string): number {
   }
   return row[b.length];
 }
+/** The end of what was taught, to find the place on the page: three words, or a few Japanese letters. */
+const lastWords = (text: string) =>
+  isJapanese(text) ? text.slice(-12) : text.split(/\s+/).slice(-3).join(" ");
 const same = (a: string, b: string) =>
   a
     .toLowerCase()
@@ -360,7 +372,7 @@ export function wordLessonAnswer(
   const notes: string[] = [];
   const missed = lesson.words.filter((_, i) => !taught.has(i));
   if (missed.length) notes.push(w.missed(missed.join(", ")));
-  if (lesson.cut) notes.push(w.rest(lesson.text.split(/\s+/).slice(-3).join(" ")));
+  if (lesson.cut) notes.push(w.rest(lastWords(lesson.text)));
 
   if (lesson.words.length === 1) {
     const { meaning, note } = table[0];

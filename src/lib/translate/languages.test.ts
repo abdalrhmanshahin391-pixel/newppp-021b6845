@@ -12,7 +12,7 @@ test("every language is on the list once, with a code the tables accept", () => 
   const all = SPOKEN_LANGUAGES.map((language) => language.code);
   assert.equal(new Set(all).size, all.length);
   for (const { code, en, native } of SPOKEN_LANGUAGES) {
-    // The check of translated_texts.lang (20261228150000_translated_texts.sql).
+    // The check of translated_texts.lang (20261228170000_translated_texts.sql).
     assert.match(code, /^[a-z]{2,3}(-[a-z0-9]{2,8})?$/, code);
     assert.ok(en.trim() && native.trim(), code);
   }

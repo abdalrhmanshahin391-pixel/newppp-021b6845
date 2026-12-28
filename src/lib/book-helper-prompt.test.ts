@@ -125,6 +125,15 @@ test("a highlight's words, as a learner counts them", () => {
   assert.deepEqual(words("Der Hund und der Mann"), ["Der", "Hund", "und", "Mann"]);
   // Armenian, with its mark inside the word; the book's own Arabic beside a word is not a word.
   assert.deepEqual(words("Ո՞ւմ կատուն է։"), ["Ո՞ւմ", "կատուն", "է"]);
+  // Japanese has no spaces: a verb is one word, a particle stands on its own.
+  assert.deepEqual(words("白い猫が、さけを食べました。"), [
+    "白い",
+    "猫",
+    "が",
+    "さけ",
+    "を",
+    "食べました",
+  ]);
   assert.deepEqual(words("3. das Aussehen المظهر"), ["das", "Aussehen"]);
   assert.deepEqual(words("المظهر ليس أهم شيء."), []);
 });
@@ -157,6 +166,20 @@ test("a very long highlight is taught up to the end of a sentence, and says so",
   assert.ok(sheet.split("\n").length <= 30);
   assert.match(sheet, /Not explained this time: wortdm\. Select them and ask again\./);
   assert.match(sheet, /This is the first part of your selection, up to «wortbm wortcm wortdm»/);
+});
+
+test("a long Japanese highlight stops at 。 and names its last letters", () => {
+  const one = "朝の六時に、小さい町の駅で、青い帽子の駅員が一人で電車を待っていました。";
+  const two =
+    "そこへ、茶色いかばんを持った男の子が、お母さんといっしょに走って来て、大きい声で言いました。";
+  const lesson = wordLesson(one + two);
+  assert.equal(lesson.text, one.slice(0, -1));
+  assert.equal(lesson.cut, true);
+  const answer = wordLessonAnswer("朝 | (あさ) morning\nTOGETHER: a", one + two, true)!;
+  assert.match(answer, /up to «.{12}»/);
+  // How a kanji word is read is asked for only when the text is Japanese.
+  assert.match(gistOf(one, "en", one).messages[1].content, /in hiragana/);
+  assert.doesNotMatch(gistOf(PHONE, "en", PHONE).messages[1].content, /hiragana/);
 });
 
 test("the answer teaches each word, then all of them together", () => {

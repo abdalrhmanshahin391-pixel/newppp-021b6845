@@ -1,6 +1,6 @@
 // The "Lesson translations" card of /admin/emith-usage (Dec 28 2026): translating lessons into the
 // learners' languages on or off, the most it may cost a day, what it cost, and how many texts each
-// language has (20261228150000_translated_texts.sql). Read and changed with the admin's own session:
+// language has (20261228170000_translated_texts.sql). Read and changed with the admin's own session:
 // the database checks the role itself.
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
