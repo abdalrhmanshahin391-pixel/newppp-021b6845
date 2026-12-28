@@ -4,6 +4,7 @@
  * or its meaning is asked for once more, and left in English or Arabic if it fails again.
  * Pure, tested with node.
  */
+import { JAPANESE, japaneseText } from "../japanese.ts";
 import { hasArabic, type Unit } from "./units.ts";
 import { writtenIn, type SpokenLanguage } from "./languages.ts";
 
@@ -38,8 +39,12 @@ export function translationSystem(target: SpokenLanguage, taught: string): strin
 Answer with JSON: every number of the input with its translation as one string.`;
 }
 
-/** Without the invisible marks that keep Arabic and Latin words in order on a page. */
-const bare = (text: string) => text.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, "");
+/** The unseen signs between the words of the Japanese course (Khmer and Thai keep theirs). */
+const JAPANESE_GAPS = new RegExp(`(?<=[${JAPANESE}])\\u200b+|\\u200b+(?=[${JAPANESE}])`, "g");
+
+/** Without the invisible marks that keep Arabic and Latin words in order, or part Japanese ones. */
+const bare = (text: string) =>
+  text.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, "").replace(JAPANESE_GAPS, "");
 
 export type TranslationRequest = {
   model: string;
@@ -137,15 +142,19 @@ const times = (text: string, mark: string) => text.split(mark).length - 1;
 /** Letters and digits only, so another kind of quote mark or space is not a lost word. */
 const letters = (text: string) =>
   text
+    .replace(JAPANESE_GAPS, "")
     .normalize("NFC")
     .toLocaleLowerCase("en")
     .replace(/[^\p{L}\p{M}\p{N}]+/gu, " ")
     .trim();
 
-/** The words of the taught language inside an Arabic text: everything there that is not Arabic. */
+/**
+ * The words of the taught language inside an Arabic text: everything there that is not Arabic. In
+ * Japanese one sign can be a word (の, を).
+ */
 export function taughtWords(ar: string): string[] {
   const words = letters(ar.replace(/[\p{Script=Arabic}\u0600-\u06ff]+/gu, " ")).split(" ");
-  return [...new Set(words.filter((word) => /\p{L}{2,}/u.test(word)))];
+  return [...new Set(words.filter((word) => japaneseText(word) || /\p{L}{2,}/u.test(word)))];
 }
 
 /** The taught words the model was shown: those its English copy keeps, when it had one. */
@@ -166,8 +175,9 @@ const taughtRuns = (copy: string) =>
     .map(letters)
     .join(" ");
 
-/** The word is there on its own ("in" is not found inside "Berlin"). */
+/** The word is there on its own ("in" is not found inside "Berlin"; Japanese writes no spaces). */
 function holds(text: string, word: string): boolean {
+  if (japaneseText(word)) return text.replaceAll(" ", "").includes(word.replaceAll(" ", ""));
   const script = /\p{Script=Latin}/u.test(word) ? "\\p{Script=Latin}" : "\\p{L}";
   const exact = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   return new RegExp(`(?<!${script})${exact}(?!${script})`, "u").test(text);

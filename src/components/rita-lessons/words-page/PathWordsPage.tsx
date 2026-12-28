@@ -5,6 +5,7 @@
 // shell and look (path-quiz-page.css) and the film page's stages and match board.
 import {
   createContext,
+  Fragment,
   useCallback,
   useContext,
   useEffect,
@@ -71,7 +72,7 @@ import {
   type WordStage,
   type WordStep,
 } from "@/lib/path-words";
-import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "../ArmenianSound";
+import { ReadText, SoundLine, SoundSwitch, useWordSound, WordSounds } from "../WordSound";
 import { FilmSpeaking } from "../FilmSpeaking";
 import { textLanguage } from "../text-language";
 import { useStopTitle, type StopName } from "../useStopTitle";
@@ -243,7 +244,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
   }
 
   const BackIcon = ar ? ArrowRight : ArrowLeft;
-  const armenian = useArmenianSound(stop.data?.title);
+  const said = useWordSound(stop.data?.title, stop.data?.language);
   const language = stop.data?.language;
   const [voiced, setVoiced] = useState<boolean | null>(null);
   useEffect(() => {
@@ -278,14 +279,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
         <p className="pqp-name" dir="auto">
           {title || t("Words", "كلمات")}
         </p>
-        {stop.data?.language === "hy" && (
-          <SoundSwitch
-            on={armenian.on}
-            onToggle={armenian.toggle}
-            label={t("Sound", "اللفظ")}
-            hint={t("The words in Latin letters", "الكلمات بحروف لاتينية")}
-          />
-        )}
+        <SoundSwitch sound={said} t={(arabic, english) => t(english, arabic)} />
         <button
           type="button"
           className="pqp-icon"
@@ -322,7 +316,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
           t={t}
         />
       ) : (
-        <ArmenianSounds on={armenian.on && language === "hy"}>
+        <WordSounds sound={said}>
           <Voiced.Provider value={voiced !== false}>
             <Session
               key={saved.data.version}
@@ -340,7 +334,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
               onBack={back}
             />
           </Voiced.Provider>
-        </ArmenianSounds>
+        </WordSounds>
       )}
     </main>
   );
@@ -833,14 +827,19 @@ function VoiceButton({
 }
 
 /** Said once, on the first card, where the device has no voice for the language. */
-function NoVoiceNote({ t }: { t: Copy }) {
+function NoVoiceNote({ language, t }: { language: string; t: Copy }) {
   if (useContext(Voiced)) return null;
   return (
     <p className="pwp-novoice">
-      {t(
-        "This device has no Armenian voice. “Sound”, at the top, writes how each word is said.",
-        "جهازك ما فيه صوت أرمني. زر «اللفظ» فوق بيكتبلك كيف بتنقال كل كلمة.",
-      )}
+      {language === "ja"
+        ? t(
+            "This device has no Japanese voice. You can add one in its settings, under speech or text-to-speech.",
+            "جهازك ما فيه صوت ياباني. بتقدر تضيفه من إعدادات الجهاز، من قسم النطق أو تحويل النص لكلام.",
+          )
+        : t(
+            "This device has no Armenian voice. “Sound”, at the top, writes how each word is said.",
+            "جهازك ما فيه صوت أرمني. زر «اللفظ» فوق بيكتبلك كيف بتنقال كل كلمة.",
+          )}
     </p>
   );
 }
@@ -914,12 +913,14 @@ function SentenceVoice({
 /** A sentence with its focus word marked. */
 function Marked({ text, focus }: { text: string; focus: string }) {
   const gap = focus ? gapIn(text, focus) : null;
-  if (!gap) return <>{text}</>;
+  if (!gap) return <ReadText text={text} />;
   return (
     <>
-      {gap.before}
-      <mark>{gap.found}</mark>
-      {gap.after}
+      <ReadText text={gap.before} whole={text} />
+      <mark>
+        <ReadText text={gap.found} whole={text} at={gap.before.length} />
+      </mark>
+      <ReadText text={gap.after} whole={text} at={text.length - gap.after.length} />
     </>
   );
 }
@@ -966,7 +967,9 @@ function LearnCard({
         )}
         <div className="pwp-head" dir="ltr" lang={language}>
           <ArticleChip word={word} />
-          <h1 className="pwp-word">{word.word}</h1>
+          <h1 className="pwp-word">
+            <ReadText text={word.word} />
+          </h1>
         </div>
         <SoundLine text={word.word} />
         {word.plural && (
@@ -978,7 +981,7 @@ function LearnCard({
           <SayButton word={word} language={language} t={t} />
           <SayButton word={word} language={language} t={t} slow />
         </div>
-        {!canGoBack && <NoVoiceNote t={t} />}
+        {!canGoBack && <NoVoiceNote language={language} t={t} />}
         <p className="pwp-meaning" {...meaningIn(word.meaning)}>
           {word.meaning}
         </p>
@@ -1095,7 +1098,7 @@ function OptionList({
           >
             <span className="pqp-key">{KEYS[i]}</span>
             <span className="pqp-text" dir={option.dir} lang={option.lang}>
-              {option.text}
+              <ReadText text={option.text} hidden={hideSound} />
               {!hideSound && <SoundLine text={option.text} />}
             </span>
             {state === "right" && <Check className="pqp-mark" size={22} aria-hidden="true" />}
@@ -1205,7 +1208,9 @@ function Choice({
           <div className="pwp-prompt">
             <div className="pwp-head" dir="ltr" lang={language}>
               <ArticleChip word={word} />
-              <span className="pwp-word">{word.word}</span>
+              <span className="pwp-word">
+                <ReadText text={word.word} />
+              </span>
             </div>
             <SoundLine text={word.word} />
             <SayButton word={word} language={language} t={t} />
@@ -1243,11 +1248,15 @@ function Choice({
           <h1 className="pcp-title pwp-title">{t("Fill the gap", "كمّل الجملة")}</h1>
           <div className="pwp-prompt pwp-prompt-blank">
             <p className="pwp-sentence" dir="ltr" lang={language}>
-              {step.before}
+              <ReadText text={step.before} whole={word.example} />
               <span className="pwp-gap" data-state={mark}>
-                {mark ? right.word : " "}
+                {mark ? <ReadText text={right.word} /> : " "}
               </span>
-              {step.after}
+              <ReadText
+                text={step.after}
+                whole={word.example}
+                at={word.example.length - step.after.length}
+              />
               <SoundLine text={mark ? word.example : `${step.before}…${step.after}`} />
             </p>
             {word.example_ar && (
@@ -1289,8 +1298,10 @@ function Choice({
             extra={
               <p className="pwp-feedback-word">
                 {right.emoji && <span aria-hidden="true">{right.emoji} </span>}
-                <bdi lang={language}>{shown(right)}</bdi> ·{" "}
-                <bdi {...meaningIn(right.meaning)}>{right.meaning}</bdi>
+                <bdi lang={language}>
+                  <ReadText text={shown(right)} />
+                </bdi>{" "}
+                · <bdi {...meaningIn(right.meaning)}>{right.meaning}</bdi>
               </p>
             }
           />
@@ -1442,11 +1453,19 @@ function SentenceChoice({
           <h1 className="pcp-title pwp-title">{t("Fill the gap", "كمّل الجملة")}</h1>
           <div className="pwp-prompt pwp-prompt-blank">
             <p className="pwp-sentence" dir="ltr" lang={language}>
-              {step.before}
+              <ReadText text={step.before} whole={item.text} />
               <span className="pwp-gap" data-state={mark}>
-                {mark ? item.focus : " "}
+                {mark ? (
+                  <ReadText text={item.focus} whole={item.text} at={step.before.length} />
+                ) : (
+                  " "
+                )}
               </span>
-              {step.after}
+              <ReadText
+                text={step.after}
+                whole={item.text}
+                at={item.text.length - step.after.length}
+              />
               <SoundLine text={mark ? item.text : `${step.before}…${step.after}`} />
             </p>
             <p className="pwp-sentence-ar" {...meaningIn(item.meaning)}>
@@ -1475,12 +1494,16 @@ function SentenceChoice({
               meaning ? (
                 <bdi {...meaningIn(item.meaning)}>{item.meaning}</bdi>
               ) : (
-                <bdi lang={language}>{item.focus}</bdi>
+                <bdi lang={language}>
+                  <ReadText text={item.focus} />
+                </bdi>
               )
             }
             extra={
               <p className="pwp-feedback-word">
-                <bdi lang={language}>{item.text}</bdi>
+                <bdi lang={language}>
+                  <ReadText text={item.text} />
+                </bdi>
               </p>
             }
           />
@@ -1564,7 +1587,11 @@ function SentenceOrder({
             aria-label={`${t("Remove", "شيل")} ${step.tiles[at]}`}
             onClick={() => setPlaced(placed.filter((value) => value !== at))}
           >
-            {step.tiles[at]}
+            <ReadText
+              text={step.tiles[at]}
+              whole={item.text}
+              at={item.text.indexOf(step.tiles[at])}
+            />
             <SoundLine text={step.tiles[at]} />
           </button>
         ))}
@@ -1582,7 +1609,7 @@ function SentenceOrder({
               place(i);
             }}
           >
-            {word}
+            <ReadText text={word} whole={item.text} at={item.text.indexOf(word)} />
             <SoundLine text={word} />
           </button>
         ))}
@@ -1593,7 +1620,11 @@ function SentenceOrder({
             mark={mark}
             t={t}
             onNext={onNext}
-            answer={<bdi lang={language}>{item.text}</bdi>}
+            answer={
+              <bdi lang={language}>
+                <ReadText text={item.text} />
+              </bdi>
+            }
           />
         ) : (
           <div className="pcp-foot-row">
@@ -1707,7 +1738,7 @@ function Match({
               disabled={matched.includes(i) || !!mark}
               onClick={() => pickWord(i)}
             >
-              {shown(words[i])}
+              <ReadText text={shown(words[i])} />
               <SoundLine text={words[i].word} />
             </button>
           ))}
@@ -1740,7 +1771,12 @@ function Match({
                 <p>
                   {t("Go over:", "راجع:")}{" "}
                   <span dir="ltr" lang={language}>
-                    {missed.map((i) => shown(words[i])).join(" · ")}
+                    {missed.map((i, n) => (
+                      <Fragment key={i}>
+                        {n > 0 && " · "}
+                        <ReadText text={shown(words[i])} />
+                      </Fragment>
+                    ))}
                   </span>
                 </p>
               ) : undefined
@@ -1853,7 +1889,7 @@ function Letters({
             onNext={onNext}
             answer={
               <span dir="ltr" lang={language}>
-                {shown(word)}
+                <ReadText text={shown(word)} />
                 <SoundLine text={word.word} />
               </span>
             }
@@ -1914,7 +1950,9 @@ function Speak({
         )}
         <div className="pwp-head" dir="ltr" lang={language}>
           <ArticleChip word={word} />
-          <span className="pwp-word">{word.word}</span>
+          <span className="pwp-word">
+            <ReadText text={word.word} />
+          </span>
         </div>
         <SoundLine text={word.word} />
         <p className="pwp-meaning" {...meaningIn(word.meaning)}>
@@ -2112,7 +2150,7 @@ function Finish({
         </span>
         <span className="pwp-item-text">
           <bdi className="pwp-item-main" lang={language}>
-            {shown(words[i])}
+            <ReadText text={shown(words[i])} />
           </bdi>
           <bdi className="pwp-item-sub" {...meaningIn(words[i].meaning)}>
             {words[i].meaning}
@@ -2139,7 +2177,7 @@ function Finish({
         </span>
         <span className="pwp-item-text">
           <bdi className="pwp-item-main" lang={language}>
-            {pool[i].text}
+            <ReadText text={pool[i].text} />
           </bdi>
           <bdi className="pwp-item-sub" {...meaningIn(pool[i].meaning)}>
             {pool[i].meaning}

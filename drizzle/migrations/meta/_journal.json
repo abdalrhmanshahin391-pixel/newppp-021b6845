@@ -551,8 +551,43 @@
     {
       "idx": 78,
       "version": "7",
-      "when": 1798020021000,
-      "tag": "0078_translated_texts",
+      "when": 1798020030000,
+      "tag": "0078_japanese_a1",
+      "breakpoints": true
+    },
+    {
+      "idx": 79,
+      "version": "7",
+      "when": 1798020040000,
+      "tag": "0079_japanese_a2",
+      "breakpoints": true
+    },
+    {
+      "idx": 80,
+      "version": "7",
+      "when": 1798020050000,
+      "tag": "0080_japanese_b1",
+      "breakpoints": true
+    },
+    {
+      "idx": 81,
+      "version": "7",
+      "when": 1798020060000,
+      "tag": "0081_japanese_b2",
+      "breakpoints": true
+    },
+    {
+      "idx": 82,
+      "version": "7",
+      "when": 1798020070000,
+      "tag": "0082_japanese_c1",
+      "breakpoints": true
+    },
+    {
+      "idx": 83,
+      "version": "7",
+      "when": 1798020080000,
+      "tag": "0083_translated_texts",
       "breakpoints": true
     }
   ]

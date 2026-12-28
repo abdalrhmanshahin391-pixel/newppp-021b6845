@@ -8,7 +8,10 @@ import {
   useState,
 } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { useReadings } from "@/components/rita-lessons/WordSound";
 import { renderGuideHtml, type GuideHtmlOptions } from "@/lib/guides/guide-html";
+import { japaneseText } from "@/lib/japanese";
+import { sharesJapaneseLetters } from "@/lib/translate/languages";
 import { guideSlides, type GuideContent } from "@/lib/guides/guide-content";
 import { packPages, pageSlides, type GuidePart } from "@/lib/guides/guide-pages";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
@@ -95,8 +98,12 @@ export const GuideFrame = forwardRef<
     title: string;
     /** The free conversation's board, just written: its parts come in one after another. */
     reveal?: boolean;
-    /** Armenian: how the words are said shows under them (`data-sound` in the document). */
+    /** Armenian and Japanese: how the words are said shows by them (`data-sounds` on the document). */
     sound?: boolean;
+    /** Japanese for beginners: the document has Latin letters under its texts too. */
+    latin?: boolean;
+    /** The language the page teaches, when it is a lesson's ("ja"). */
+    taught?: string;
     /** The learner's own language on the page (not for Arabic and English), see guide-html. */
     reader?: GuideHtmlOptions["reader"];
     /**
@@ -118,6 +125,8 @@ export const GuideFrame = forwardRef<
     title,
     reveal: arrive = false,
     sound = false,
+    latin = false,
+    taught,
     reader,
     page,
     hold = null,
@@ -159,7 +168,16 @@ export const GuideFrame = forwardRef<
   // A learner who learns through English reads the guide without its Arabic note.
   const learner = useLearnerLanguage().value;
   const ui = useUiLanguage();
+  // A Japanese guide waits for the readings of its kanji: they are drawn into the document.
+  // A page translated for a Japanese or Chinese reader has such letters without teaching them.
+  const ownLetters = sharesJapaneseLetters(reader?.code);
+  const japanese = useMemo(
+    () => (!ownLetters || taught === "ja") && japaneseText(JSON.stringify(content)),
+    [content, ownLetters, taught],
+  );
+  const ready = useReadings(japanese);
   const html = useMemo(() => {
+    if (!ready) return "";
     const origin = typeof window === "undefined" ? "" : window.location.origin;
     const shown =
       learner === "en" && content.arabic_note ? { ...content, arabic_note: "" } : content;
@@ -169,12 +187,14 @@ export const GuideFrame = forwardRef<
       draft: false,
       reveal: arrive,
       reader,
+      latin,
       fontBase: `${origin}/fonts/guides/`,
     });
-  }, [arrive, content, learner, reader]);
+  }, [arrive, content, latin, learner, reader, ready]);
   /** What the frame was drawn from; a newer `html` of the same page is patched into it. */
   const drawn = useRef({ page, html });
-  if (page === undefined || drawn.current.page !== page) drawn.current = { page, html };
+  if (page === undefined || drawn.current.page !== page || !drawn.current.html)
+    drawn.current = { page, html };
   const source = drawn.current.html;
   const [, redraw] = useState(0);
 

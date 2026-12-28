@@ -1,6 +1,6 @@
 // A library page's translation, kept for every reader («ترجم الصفحة»). The first reader of a page in a
 // language asks the model and pays as always; what passed the checks (pageBlocksProblem) is saved
-// beside the lessons' translations (20261228120000_translated_texts.sql), and everyone after them
+// beside the lessons' translations (20261228150000_translated_texts.sql), and everyone after them
 // reads it at once, for nothing. Only text the server itself read from book_pages comes here: never
 // a private book's, nor a page whose text came from the browser. While the tables are not there,
 // or cannot be read, every reader translates for themselves, as before. Tested with node.

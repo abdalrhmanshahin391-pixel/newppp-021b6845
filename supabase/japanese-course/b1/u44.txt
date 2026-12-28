@@ -1,0 +1,214 @@
+@unit 44 | المال والاستهلاك | Money and consumption
+
+@words W1 | المال والبنك | Money and the bank
+貯金[ちょきん]する | يدّخر المال | to save money | 旅行[りょこう]-の ため-に 毎月[まいつき] 貯金[ちょきん]する こと-に した。 | قرّرتُ أن أدّخر كل شهر من أجل السفر. | I've decided to save money every month for a trip. | 🐷
+引[ひ]き出[だ]す | يسحب (نقودًا) | to withdraw (money) | お金[かね]-を 引[ひ]き出[だ]す とき-は カード-を 使[つか]う。 | نستعمل البطاقة عند سحب النقود. | You use a card when you withdraw money. | 🏧
+振[ふ]り込[こ]む | يحوّل (مالًا إلى حساب) | to pay into an account | 家賃[やちん]-は 月末[げつまつ]-までに 振[ふ]り込[こ]む こと-に なっている。 | يجب تحويل الإيجار قبل آخر الشهر. | The rent is to be paid into the account by the end of the month. | 🏦
+借金[しゃっきん] | دَين | debt | 借金[しゃっきん]-を 全部[ぜんぶ] 返[かえ]して、 安心[あんしん]した。 | سدّدتُ كل ديوني فارتحت. | I paid back all my debt and felt relieved. | 💸
+家計簿[かけいぼ] | دفتر مصاريف البيت | household account book | 母[はは]-は 毎晩[まいばん] 家計簿[かけいぼ]-を つけている。 | تسجّل أمي مصاريف البيت كل مساء. | My mother writes up the household accounts every evening. | 📒
+収入[しゅうにゅう] | دخل | income | アルバイト-の 収入[しゅうにゅう]-で パソコン-を 買[か]った。 | اشتريتُ حاسوبًا بدخلي من العمل الجزئي. | I bought a computer with the income from my part-time job. | 💵
+支出[ししゅつ] | مصروفات | spending, expenses | 今月[こんげつ]-は 支出[ししゅつ]-が 収入[しゅうにゅう]-より 多[おお]い。 | مصروفاتي هذا الشهر أكثر من دخلي. | This month my spending is higher than my income. | 📉
+節約[せつやく]する | يقتصد، يوفّر | to economise | お弁当[べんとう]-を 作[つく]れば、 昼[ひる]-の お金[かね]-を 節約[せつやく]する こと-が できる。 | إذا حضّرتَ غداءك معك وفّرتَ مال الظهيرة. | If you make your own lunch, you can save on lunch money. | 🍱
+無駄遣[むだづか]い | تبذير | wasting money | この 靴[くつ]-は 無駄遣[むだづか]い-では ない-と 思[おも]う。 | لا أظن أن شراء هذا الحذاء تبذير. | I don't think these shoes are a waste of money. | 👟
+予算[よさん] | ميزانية | budget | 一人[ひとり] 5000-円[えん]-の 予算[よさん]-で 店[みせ]-を 探[さが]している。 | أبحث عن مطعم بميزانية 5000 ين للشخص. | I'm looking for a restaurant with a budget of 5,000 yen a head. | 🧮
+手数料[てすうりょう] | رسوم الخدمة | handling fee | 夜[よる]-は 手数料[てすうりょう]-が 110-円[えん] かかります。 | تُضاف في الليل رسوم قدرها 110 ينات. | At night there is a fee of 110 yen. | 🌙
+残高[ざんだか] | الرصيد (في الحساب) | balance (of an account) | スマホ-で 残高[ざんだか]-を 確認[かくにん]した。 | تأكّدتُ من رصيدي بالهاتف. | I checked my balance on my phone. | 📱
+* 銀行[ぎんこう]-で 三万円[さんまんえん] {引[ひ]き出[だ]して} きた。 | سحبتُ من البنك ثلاثين ألف ين وعدت. | I went and withdrew thirty thousand yen from the bank.
+* {収入[しゅうにゅう]}-が 少[すく]なくても、 毎月[まいつき] 少[すこ]し 貯金[ちょきん]できる。 | يمكن ادّخار القليل كل شهر حتى إن كان الدخل قليلًا. | You can save a little every month even if your income is small.
+* 来年[らいねん]-の {予算[よさん]}-は 今年[ことし]-より 少[すく]ない。 | ميزانية السنة القادمة أقل من ميزانية هذه السنة. | Next year's budget is smaller than this year's.
+* 学費[がくひ]-を 昨日[きのう] 大学[だいがく]-の 口座[こうざ]-に {振[ふ]り込[こ]みました}。 | حوّلتُ الرسوم الدراسية أمس إلى حساب الجامعة. | Yesterday I paid the tuition fees into the university's account.
+* 電気[でんき]-と 水[みず]-を {節約[せつやく]して} 暮[く]らしている。 | أعيش مقتصدًا في الكهرباء والماء. | I live economically with electricity and water.
+* セール-だ から-と いって {無駄遣[むだづか]い}-を して-は いけない。 | لا يجوز أن نبذّر بحجة أن هناك تنزيلات. | You shouldn't waste money just because there is a sale.
+
+@lesson S1 | 店[みせ]-に 苦情[くじょう]-を 言[い]う | نشتكي في المحل بأدب | Making a complaint in a shop
+intro | اشتريتَ سماعات ووجدتَ في البيت أنها لا تعمل. نتعلّم كيف نشرح المشكلة في المحل بهدوء، ونطلب التبديل أو إعادة المال. | You bought headphones and found at home that they don't work. We learn to explain the problem calmly in the shop and to ask for an exchange or a refund.
+sum | نشرح: 昨日、買ったんですが、音が出ないんです. نطلب: 交換していただけますか، أو 返金をお願いできますか. | Explain: 昨日、買ったんですが、音が出ないんです. Ask: 交換していただけますか, or 返金をお願いできますか.
+# 昨日[きのう]、 買[か]った-ん-です-が | اشتريته أمس، ولكن… | I bought it yesterday, but…
+rule | نبدأ بهدوء ونترك الجملة مفتوحة: 昨日ここで買ったんですが… فيفهم البائع أن هناك مشكلة. | Begin calmly and leave the sentence open: 昨日ここで買ったんですが… The assistant understands that there is a problem.
+rule | نشرح العيب بـ 〜んです: 音が出ないんです = لا يخرج منه صوت. | Explain the fault with 〜んです: 音が出ないんです = there's no sound.
+rule | نصف ما وجدناه: 開けたら、壊れていました = فتحته فوجدته مكسورًا. | Say what you found: 開けたら、壊れていました = when I opened it, it was broken.
+- 音[おと]-が 出[で]ない-ん-です。 | لا يخرج منه صوت. | There's no sound.
+- 色[いろ]-が 違[ちが]う-ん-です。 | اللون مختلف. | It's the wrong colour.
+- 傷[きず]-が ついていました。 | كان فيه خدش. | It was scratched.
+- 一度[いちど]-も 使[つか]っていません。 | لم أستعمله ولا مرة. | I haven't used it once.
+- レシート-は あります。 | معي الفاتورة. | I have the receipt.
+> 昨日[きのう] ここ-で 買[か]った イヤホン-な-ん-です-が、 音[おと]-が 出[で]ません。 | هذه السماعات اشتريتها هنا أمس، ولا يخرج منها صوت. | These are the earphones I bought here yesterday, and there's no sound.
+> 家[いえ]-で 箱[はこ]-を 開[あ]けたら、 カップ-が 割[わ]れていました。 | عندما فتحتُ العلبة في البيت كان الكوب مكسورًا. | When I opened the box at home, the cup was broken.
+? すみません、 昨日[きのう] ここ-で 買[か]った-ん-です-___、 動[うご]かない-ん-です。 | が / か / ね | نمهّد للمشكلة بـ んですが. | んですが leads up to the problem.
+? 家[いえ]-で 袋[ふくろ]-を ___、 傷[きず]-が ついていました。 | 開[あ]けたら / 開[あ]けるなら / 開[あ]ければ | اكتشفنا شيئًا بعد الفعل: 〜たら. | We found something out afterwards: 〜たら.
+? この 時計[とけい]、 買[か]った 日[ひ]-から ___-ん-です。 | 動[うご]かない / 動[うご]きません / 動[うご]かないで | قبل んです الصيغة العادية: 動かない. | The plain form comes before んです: 動かない.
+? 青[あお]い-の-を 頼[たの]んだ-ん-です-が、 黒[くろ]い-の-が 届[とど]きました。 ___-が 違[ちが]います。 | 色[いろ] / 音[おと] / 大[おお]きさ | طلبنا الأزرق ووصل الأسود: 色. | We ordered blue and got black: 色.
+? – レシート-は お持[も]ち-です-か。 – はい、 ___。 | ここ-に あります / もう 使[つか]いました / 明日[あした] 買[か]います | نُري الفاتورة: ここにあります. | We show the receipt: ここにあります.
+? まだ 一度[いちど]___ 使[つか]っていません。 | も / は / が | ولا مرة: 一度も + نفي. | Not even once: 一度も + negative.
+# 交換[こうかん]して いただけます-か | هل يمكن تبديله؟ | Could you exchange it?
+rule | نطلب التبديل: 新しいのと交換していただけますか = هل يمكن تبديله بجديد؟ | Ask for an exchange: 新しいのと交換していただけますか = could you exchange it for a new one?
+rule | نطلب إعادة المال: 返金をお願いできますか. | Ask for your money back: 返金をお願いできますか.
+rule | البائع يعتذر: 申し訳ございません. وهي أقوى من すみません. | The assistant apologises: 申し訳ございません, which is stronger than すみません.
+- 申[もう]し訳[わけ]ございません。 | نعتذر بشدة. | We are very sorry.
+- すぐ お調[しら]べします。 | سأتحقّق من الأمر حالًا. | I'll look into it at once.
+- 新[あたら]しい-の-と 交換[こうかん]します。 | سأبدّله لك بجديد. | I'll exchange it for a new one.
+- どの-くらい かかります-か。 | كم يستغرق ذلك؟ | How long will it take?
+- それ-で お願[ねが]いします。 | موافق، لنفعل ذلك. | Yes, please do that.
+> 在庫[ざいこ]-が あれば、 新[あたら]しい-の-と 交換[こうかん]して いただけます-か。 | إن كان متوفرًا عندكم، فهل يمكن تبديله بجديد؟ | If you have it in stock, could you exchange it for a new one?
+> 同[おな]じ 色[いろ]-が ない-の-でしたら、 返金[へんきん]-を お願[ねが]いしたい-です。 | إن لم يكن اللون نفسه موجودًا فأودّ استرداد المال. | If you don't have the same colour, I'd like a refund.
+? 壊[こわ]れていた ので、 新[あたら]しい-の-と ___ いただけます-か。 | 交換[こうかん]して / 交換[こうかん]した / 交換[こうかん]し | قبل いただけますか صيغة て. | The て form comes before いただけますか.
+? 同[おな]じ 物[もの]-が もう ない-の-でしたら、 ___-を お願[ねが]いできます-か。 お金[かね]-は カード-に 戻[もど]ります-か。 | 返金[へんきん] / 配達[はいたつ] / 予約[よやく] | نريد استرداد المال: 返金. | We want the money back: 返金.
+? 店員[てんいん]：「お待[ま]たせして、 ___。」 | 申[もう]し訳[わけ]ございません / おかげさまで / お大事[だいじ]-に | اعتذار رسمي: 申し訳ございません. | A formal apology: 申し訳ございません.
+? 店員[てんいん]：「すぐ ___ ので、 少々[しょうしょう] お待[ま]ちください。」 | お調[しら]べします / お調[しら]べ-に なります / お調[しら]べください | البائع يتحقّق من أجلنا: お調べします. | The assistant checks for us: お調べします.
+? 直[なお]す-の-に どの-くらい ___-か。 | かかります / あります / できます | المدة مع かかる: どのくらいかかりますか. | Time goes with かかる: どのくらいかかりますか.
+? – 三日[みっか]-で 直[なお]ります-が、 よろしい-です-か。 – はい、 それ-で ___。 | お願[ねが]いします / ごちそうさまです / お邪魔[じゃま]します | نوافق على الاقتراح: それでお願いします. | We agree to the offer: それでお願いします.
+
+@words W2 | عادات الشراء والإعلانات والشكاوى | Shopping habits, ads and complaints
+消費者[しょうひしゃ] | مستهلك | consumer | 消費者[しょうひしゃ]-の 声[こえ]-を 聞[き]く 会社[かいしゃ]-は 強[つよ]い。 | الشركة التي تسمع صوت المستهلك قوية. | A company that listens to consumers is strong. | 🛒
+広告[こうこく] | إعلان | advertisement | 電車[でんしゃ]-の 中[なか]-に カメラ-の 広告[こうこく]-が あった。 | كان في القطار إعلان عن كاميرا. | There was an advertisement for a camera on the train. | 🪧
+割引[わりびき] | خصم | discount | 学生証[がくせいしょう]-を 見[み]せる-と 割引[わりびき]-が ある。 | هناك خصم إذا أظهرتَ بطاقة الطالب. | There is a discount if you show your student card. | 🏷️
+値上[ねあ]げ | رفع السعر | price increase | 来月[らいげつ]-から パン-の 値上[ねあ]げ-が 始[はじ]まる。 | يبدأ رفع سعر الخبز من الشهر القادم. | The price of bread goes up from next month. | 🍞
+衝動買[しょうどうが]い | شراء بلا تفكير | impulse buying | セール-の 日[ひ]-は つい 衝動買[しょうどうが]い-を して しまう。 | في أيام التنزيلات أشتري من غير تفكير. | On sale days I end up buying on impulse. | 🛍️
+返品[へんぴん]する | يُرجع بضاعة | to return (goods) | サイズ-が 合[あ]わない 服[ふく]-を 返品[へんぴん]する ため-に 店[みせ]-へ 行[い]った。 | ذهبتُ إلى المحل لأُرجع ملابس لا يناسبني مقاسها. | I went to the shop to return clothes that didn't fit. | 📦
+返金[へんきん] | ردّ المال | refund | 返金[へんきん]-は 一週間[いっしゅうかん]-ぐらい かかります。 | يستغرق ردّ المال أسبوعًا تقريبًا. | The refund takes about a week. | 💴
+苦情[くじょう] | شكوى | complaint | 客[きゃく]-の 苦情[くじょう]-に 丁寧[ていねい]-に 答[こた]えた。 | أجبتُ عن شكوى الزبون بأدب. | I answered the customer's complaint politely. | 😤
+品質[ひんしつ] | جودة | quality | この 店[みせ]-の 野菜[やさい]-は 品質[ひんしつ]-が いい。 | خضار هذا المحل جيدة الجودة. | This shop's vegetables are of good quality. | 🥬
+不良品[ふりょうひん] | سلعة معيبة | faulty goods | もし 不良品[ふりょうひん]-なら、 新[あたら]しい もの-と 交換[こうかん]します。 | إن كانت السلعة معيبة بدّلناها بأخرى جديدة. | If the item is faulty, we'll exchange it for a new one. | ⚠️
+保証書[ほしょうしょ] | شهادة ضمان | guarantee, warranty | 保証書[ほしょうしょ]-は 箱[はこ]-の 中[なか]-に 入[はい]っています。 | شهادة الضمان داخل العلبة. | The guarantee is inside the box. | 📜
+中古[ちゅうこ] | مستعمَل (للبضائع) | second-hand | 中古[ちゅうこ]-の カメラ-を 半分[はんぶん]-の 値段[ねだん]-で 買[か]った。 | اشتريتُ كاميرا مستعملة بنصف السعر. | I bought a second-hand camera at half the price. | 📷
+* {広告[こうこく]}-を 見[み]て 買[か]った-が、 思[おも]った-ほど よく なかった。 | اشتريته بعد رؤية الإعلان، لكنه لم يكن جيدًا كما ظننت. | I bought it after seeing the ad, but it wasn't as good as I had thought.
+* 開[あ]けて いない 物[もの]-なら、 {返品[へんぴん]できます}。 | يمكن إرجاع البضاعة إن لم تُفتح. | You can return the item if you haven't opened it.
+* {保証書[ほしょうしょ]}-が あれば、 無料[むりょう]-で 直[なお]して もらえる。 | إن كانت معك شهادة الضمان أصلحوه مجانًا. | If you have the guarantee, they'll repair it free of charge.
+* 今日[きょう]-は 全部[ぜんぶ] {割引[わりびき]}-だ から、 早[はや]く 行[い]こう。 | اليوم على كل شيء خصم، فلنذهب بسرعة. | There's a discount on everything today, so let's go early.
+* {消費者[しょうひしゃ]}-は もっと 安全[あんぜん]-な 食[た]べ物[もの]-を 求[もと]めている。 | يطلب المستهلكون طعامًا أكثر أمانًا. | Consumers are asking for safer food.
+* 隣[となり]-の 店[みせ]-の 音[おと]-が 大[おお]きい-と {苦情[くじょう]}-が 来[き]た。 | وصلت شكوى من ارتفاع صوت المحل المجاور. | A complaint came in that the shop next door was loud.
+
+@lesson G1 | 〜さえ・〜くらい・〜ほど | حتى، وإلى درجة أن | Even, and so much that
+intro | كيف نقول «حتى الماء غالٍ» أو «غالٍ إلى درجة أنني لم أصدّق»؟ ثلاث كلمات صغيرة توضع بعد الاسم أو الجملة فتبيّن الدرجة. | How do we say “even water is expensive”, or “so expensive that I couldn't believe it”? Three small words after a noun or a clause show the degree.
+sum | 水さえ = حتى الماء، و お金さえあれば = يكفي أن يوجد المال، و 泣きたいくらい = إلى درجة أن أبكي، و 〜ほど بالمعنى نفسه. | 水さえ = even water, お金さえあれば = if only there is money, 泣きたいくらい = so much that I could cry, and 〜ほど in the same sense.
+# 〜さえ | حتى، ويكفي أن | Even, and if only
+rule | 〜さえ = حتى (حالة قصوى): 忙しくて、水さえ飲めなかった = لم أستطع حتى شرب الماء. | 〜さえ = even (an extreme case): 忙しくて、水さえ飲めなかった = I couldn't even drink water.
+rule | تأخذ さえ مكان が و を: 名前さえ書けない، لا 名前をさえ. | さえ takes the place of が and を: 名前さえ書けない, not 名前をさえ.
+rule | 〜さえ〜ば = يكفي أن، فلا نحتاج إلى غيره: カードさえあれば、買える. | 〜さえ〜ば = that one thing is enough: カードさえあれば、買える.
+- 名前[なまえ]-さえ 知[し]らない。 | لا أعرف حتى اسمه. | I don't even know the name.
+- 時間[じかん]-さえ あれば | لو كان عندي وقت فقط | if only there is time
+- 水[みず]-さえ あれば いい。 | يكفيني الماء. | Water is all I need.
+- 子[こ]ども-で-さえ 知[し]っている。 | حتى الأطفال يعرفون ذلك. | Even children know it.
+> 財布[さいふ]-を 忘[わす]れて、 お茶[ちゃ]-さえ 買[か]えなかった。 | نسيتُ محفظتي فلم أستطع حتى شراء الشاي. | I forgot my wallet and couldn't even buy a tea.
+> この カード-さえ あれば、 どこ-でも 払[はら]えます。 | يكفي أن تكون معك هذه البطاقة لتدفع في أي مكان. | With just this card you can pay anywhere.
+? 疲[つか]れて、 服[ふく]-___ 着替[きが]えないで 寝[ね]て しまった。 | さえ / ほど / ずつ | حتى الملابس لم أبدّلها: さえ. | I didn't even change my clothes: さえ.
+? スマホ-さえ ___、 道[みち]-が 分[わ]かる。 | あれば / あるのに / あっても | التركيب: 〜さえ〜ば = يكفي أن. | The pattern: 〜さえ〜ば = that is all you need.
+? この 漢字[かんじ]-は 難[むずか]しくて、 日本人[にほんじん]-で___ 読[よ]めない 人[ひと]-が いる。 | さえ / だけ / ばかり | حتى اليابانيون: 日本人でさえ. | Even Japanese people: 日本人でさえ.
+? 品質[ひんしつ]-さえ ___、 色[いろ]-は 何[なん]-でも いい。 | よければ / いいのに / よくても | يكفي أن تكون الجودة جيدة: 〜さえよければ. | Good quality is all that matters: 〜さえよければ.
+? お金[かね]-が なくて、 パン-さえ ___。 | 買[か]えなかった / 買[か]えた / 買[か]おう | الحالة القصوى هنا منفية: لم أستطع حتى شراء الخبز. | The extreme case here is negative: I couldn't even buy bread.
+? 彼[かれ]-は 忙[いそが]しくて、 昼[ひる]ご飯[はん]-___ 食[た]べる 時間[じかん]-が ない。 | さえ / がさえ / にさえ | さえ تحلّ محل を ولا تأتي بعدها هنا. | さえ stands in place of を.
+# 〜くらい・〜ほど | إلى درجة أن | So much that
+rule | نصف الدرجة بمثال: 泣きたいくらいうれしい = سعيد إلى درجة أنني أكاد أبكي. | Show the degree with an example: 泣きたいくらいうれしい = so happy I could cry.
+rule | يمكن أن نقول ほど بدل くらい، وهي أكثر رسمية: 信じられないほど高い = غالٍ إلى درجة لا تُصدّق. | ほど can replace くらい and is a little more formal: 信じられないほど高い = unbelievably expensive.
+rule | قبلهما الصيغة العادية للفعل أو صيغة たい: 驚くほど، 食べたいくらい. | Before them stands the plain form or 〜たい: 驚くほど, 食べたいくらい.
+- 驚[おどろ]く-ほど 安[やす]い | رخيص إلى درجة مدهشة | surprisingly cheap
+- 泣[な]きたい-くらい 悲[かな]しい | حزين إلى درجة أن أبكي | so sad I could cry
+- 声[こえ]-が 出[で]ない-ほど 驚[おどろ]いた | دُهشتُ حتى لم أستطع الكلام | too surprised to speak
+- 山[やま]-ほど 宿題[しゅくだい]-が ある | عندي واجبات كالجبل | to have a mountain of homework
+> この 靴[くつ]-は、 毎日[まいにち] はきたい-くらい 楽[らく]-です。 | هذا الحذاء مريح إلى درجة أنني أودّ أن ألبسه كل يوم. | These shoes are so comfortable that I'd like to wear them every day.
+> 店[みせ]-の 中[なか]-は 歩[ある]けない-ほど 込[こ]んでいた。 | كان المحل مزدحمًا إلى درجة أنه لا يمكن المشي فيه. | The shop was so crowded that you couldn't walk.
+? 信[しん]じられない-___ 安[やす]い 値段[ねだん]-で 買[か]えた。 | ほど / だけ / まで | إلى درجة لا تُصدّق: 信じられないほど. | To an unbelievable degree: 信じられないほど.
+? もう 一歩[いっぽ]-も ___-くらい 疲[つか]れた。 | 歩[ある]けない / 歩[ある]いて / 歩[ある]きます | قبل くらい الصيغة العادية: 歩けない. | The plain form comes before くらい: 歩けない.
+? うれしくて、 大[おお]きい 声[こえ]-で 歌[うた]い___-くらい-だ。 | たい / て / ます | صيغة たい قبل くらい: 歌いたいくらい. | 〜たい before くらい: 歌いたいくらい.
+? 今日[きょう]-は 仕事[しごと]-が 山[やま]-___ ある。 残業[ざんぎょう]-に なり-そう-だ。 | ほど / さえ / しか | تشبيه للكثرة: 山ほど. | A picture for “a lot”: 山ほど.
+? 隣[となり]-の 音楽[おんがく]-が、 ___-ほど うるさかった。 | 眠[ねむ]れない / 眠[ねむ]れなくて / 眠[ねむ]りません | قبل ほど الصيغة العادية: 眠れない. | The plain form comes before ほど: 眠れない.
+? スープ-が、 口[くち]-に 入[い]れられない-くらい ___。 | 熱[あつ]い / ぬるい / おいしい | لا يمكن وضعه في الفم لأنه ساخن جدًا: 熱い. | You can't put it in your mouth because it is so hot: 熱い.
+
+@lesson G2 | 〜ずつ・〜-ごと-に・〜倍[ばい] | حصص وفترات وأضعاف | Portions, intervals, multiples
+intro | نتكلم عن المال بدقة: كم نضع في كل مرة، وكل كم من الوقت، وكم ضعفًا. هذه الكلمات تأتي بعد العدد. | Talking about money exactly: how much at a time, how often, and how many times more. These words come after a number.
+sum | 少しずつ = شيئًا فشيئًا، و 千円[せんえん]ずつ = ألفًا لكل واحد أو كل مرة، و 一か月ごとに = كل شهر، و 二倍 = ضعفان. | 少しずつ = little by little, 千円[せんえん]ずつ = a thousand yen each or each time, 一か月ごとに = every month, 二倍 = twice as much.
+# 〜ずつ | في كل مرة، لكل واحد | Each, at a time
+rule | العدد + ずつ = الكمية نفسها كل مرة: 毎月、五千円[ごせんえん]ずつ貯金する = أدّخر خمسة آلاف كل شهر. | Number + ずつ = the same amount each time: 毎月、五千円[ごせんえん]ずつ貯金する = to save 5,000 yen every month.
+rule | أو الكمية نفسها لكل واحد: 一人に二つずつ配る = نوزّع اثنين لكل شخص. | Or the same amount for each: 一人に二つずつ配る = to hand out two to each person.
+rule | 少しずつ = شيئًا فشيئًا، و 一人ずつ = واحدًا واحدًا. | 少しずつ = little by little, 一人ずつ = one person at a time.
+- 少[すこ]しずつ | شيئًا فشيئًا | little by little
+- 一人[ひとり]-ずつ | واحدًا واحدًا (للأشخاص) | one person at a time
+- 一[ひと]つ-ずつ | قطعة قطعة | one (thing) at a time
+- 半分[はんぶん]-ずつ | النصف لكل واحد | half each
+> 毎月[まいつき] 一万円[いちまんえん]-ずつ 貯[た]めれば、 一年[いちねん]-で 十二万円[じゅうにまんえん]-に なる。 | إذا ادّخرتَ عشرة آلاف كل شهر صار عندك مئة وعشرون ألفًا في السنة. | If you save 10,000 yen every month, you'll have 120,000 in a year.
+> お菓子[かし]-を 子[こ]ども-たち-に 三[みっ]つ-ずつ 配[くば]りました。 | وزّعتُ على الأطفال ثلاث قطع حلوى لكل واحد. | I gave the children three sweets each.
+? 漢字[かんじ]-を 毎日[まいにち] 五[いつ]つ-___ 覚[おぼ]えている。 | ずつ / など / さえ | الكمية نفسها كل يوم: 五つずつ. | The same amount each day: 五つずつ.
+? 二人[ふたり]-で 払[はら]いましょう。 1000-円[えん]-です から、 500-円[えん]-___-です-ね。 | ずつ / ごと / 倍[ばい] | حصة كل واحد: 500円[ごひゃくえん]ずつ. | Each person's share: 500円[ごひゃくえん]ずつ.
+? 面接[めんせつ]-です。 一人[ひとり]-___ 部屋[へや]-に 入[はい]って ください。 | ずつ / ほど / しか | واحدًا واحدًا: 一人ずつ. | One at a time: 一人ずつ.
+? 借金[しゃっきん]-は 一度[いちど]-に 返[かえ]せない から、 ___ 返[かえ]して いこう。 | 少[すこ]しずつ / 全部[ぜんぶ] / 二倍[にばい] | ليس دفعة واحدة بل شيئًا فشيئًا: 少しずつ. | Not all at once but little by little: 少しずつ.
+? クッキー-が 四[よっ]つ ある。 弟[おとうと]-と 二[ふた]つ-___ 食[た]べよう。 | ずつ / ごと-に / さえ | اثنتان لكل واحد منا: 二つずつ. | Two for each of us: 二つずつ.
+? 薬[くすり]-は 一回[いっかい]-に 二[ふた]つ-___、 一日[いちにち]-に 三回[さんかい] 飲[の]みます。 | ずつ / ごと / くらいしか | الكمية نفسها كل مرة: 二つずつ. | The same amount each time: 二つずつ.
+# 〜-ごと-に・〜倍[ばい] | كل كذا، وكذا ضعفًا | Every…, and … times
+rule | 〜ごとに = كلما مرّت مدة أو مسافة: 三か月ごとに、一時間ごとに، 一キロごとに. | 〜ごとに = at every interval: 三か月ごとに, 一時間ごとに, 一キロごとに.
+rule | مع اسم مفرد = كل واحد على حدة: 店ごとに値段が違う = السعر يختلف من محل إلى محل. | With a noun = each one by itself: 店ごとに値段が違う = the price differs from shop to shop.
+rule | 〜倍 للأضعاف: 二倍 ضعفان، 三倍 ثلاثة أضعاف. نقول 値段が二倍になった = تضاعف السعر. | 〜倍 is for multiples: 二倍 twice, 三倍 three times. 値段が二倍になった = the price has doubled.
+- 二時間[にじかん]-ごと-に | كل ساعتين | every two hours
+- 店[みせ]-ごと-に 違[ちが]う | يختلف من محل إلى محل | to differ from shop to shop
+- 去年[きょねん]-の 二倍[にばい] | ضعفا السنة الماضية | twice as much as last year
+- 三倍[さんばい] 高[たか]い | أغلى بثلاثة أضعاف | three times as expensive
+> この 薬[くすり]-は 六時間[ろくじかん]-ごと-に 飲[の]んで ください。 | خذ هذا الدواء كل ست ساعات. | Please take this medicine every six hours.
+> 観光地[かんこうち]-の 水[みず]-は スーパー-の 三倍[さんばい]-の 値段[ねだん]-だった。 | كان ثمن الماء في المكان السياحي ثلاثة أضعاف ثمنه في السوبرماركت. | Water at the tourist spot cost three times the supermarket price.
+? 値段[ねだん]-は 店[みせ]-___-に 違[ちが]う から、 比[くら]べた ほう-が いい。 | ごと / ずつ / 倍[ばい] | من محل إلى محل: 店ごとに. | From shop to shop: 店ごとに.
+? 100-円[えん]-の パン-が 200-円[えん]-に なった。 値段[ねだん]-が ___-に なった。 | 二倍[にばい] / 半分[はんぶん] / 三倍[さんばい] | من 100 إلى 200: 二倍. | From 100 to 200: 二倍.
+? バス-は 十分[じゅっぷん]-___-に 来[く]る から、 急[いそ]がなくて-も いい。 | ごと / ずつ / ほど | كل عشر دقائق: 十分ごとに. | Every ten minutes: 十分ごとに.
+? オリンピック-は 四年[よねん]-___ 開[ひら]かれる。 | ごとに / ずつに / ほどに | كل أربع سنوات: 四年ごとに. | Every four years: 四年ごとに.
+? 弟[おとうと]-は よく 食[た]べる。 私[わたし]-の 二倍[にばい]-___ 食[た]べる。 | も / しか / に | نتعجب من الكثرة: 二倍も. | We are struck by how much: 二倍も.
+? 電車[でんしゃ]-は 駅[えき]-___-に 止[と]まる ので、 時間[じかん]-が かかる。 | ごと / 倍[ばい] / ずつ | عند كل محطة: 駅ごとに. | At every station: 駅ごとに.
+
+@lesson R1 | 止[と]まった 時計[とけい]（12）：フリーマーケット | الساعة المتوقفة (12): سوق الأشياء المستعملة | The stopped clock (12): The flea market
+intro | قالت الرسالة إن ساتو أوقف الساعة يوم تشاجر مع صديقه. لكن الترس رقم 7 ما زال ضائعًا، وكريم يبحث عنه. | The letter said that Sato stopped the clock on the day he quarrelled with his friend. But gear number 7 is still missing, and Karim is looking for it.
+sum | دفع كريم مدّخراته ثمنًا لترس مقلَّد. فأين الترس الحقيقي؟ وصرنا نقرأ 貯 払 値 段. | Karim spent his savings on a copy. So where is the real gear? And we can read 貯 払 値 段.
+# 7-の 歯車[はぐるま] | الترس رقم 7 | The gear with a 7
+rule | اقرأ وانتبه إلى الأسعار، وابحث عن 〜さえ و 〜ほど. | Read, watch the prices, and look for 〜さえ and 〜ほど.
+- 歯車[はぐるま] | ترس (في آلة) | gear, cogwheel
+- 本物[ほんもの] | شيء أصلي | the real thing
+- コピー | نسخة مقلَّدة | copy
+- 疑[うたが]う | يشكّ في | to doubt
+> 日曜日[にちようび]、 カリーム-は 隣[となり]-の 町[まち]-の フリーマーケット-へ 行[い]った。 そして、 自分[じぶん]-の 目[め]-を 疑[うたが]った。 | ذهب كريم يوم الأحد إلى سوق الأشياء المستعملة في البلدة المجاورة، فلم يصدّق عينيه. | On Sunday Karim went to a flea market in the next town. He couldn't believe his eyes.
+> 古[ふる]い 歯車[はぐるま]-が あった。 真[ま]ん中[なか]-に 「7」-と 書[か]いてある。 値段[ねだん]-は 八万円[はちまんえん]-だった。 | كان هناك ترس قديم كُتب في وسطه الرقم 7. وكان ثمنه ثمانين ألف ين. | There was an old gear with a 7 in the middle. The price was 80,000 yen.
+> 「駅[えき]-の 時計[とけい]-の 物[もの]-です-よ」-と 店[みせ]-の 男[おとこ]-は 言[い]った。 声[こえ]-が 出[で]ない-ほど うれしかった。 | قال البائع: «إنه من ساعة المحطة». فرح كريم حتى عجز عن الكلام. | “It's from the station clock,” said the seller. Karim was too happy to speak.
+> 毎月[まいつき] 少[すこ]しずつ 貯[た]めた お金[かね]-を 全部[ぜんぶ] 払[はら]った。 帰[かえ]り-の バス代[だい]-さえ 残[のこ]らなかった。 | دفع كل ما ادّخره شهرًا بعد شهر، ولم يبقَ معه حتى أجرة الحافلة. | He paid all the money he had saved month by month. Not even the bus fare was left.
+> 二時間[にじかん] 歩[ある]いて 駅[えき]-に 着[つ]き、 すぐ 歯車[はぐるま]-を 入[い]れて みた。 大[おお]きさ-が 少[すこ]し 違[ちが]う。 | مشى ساعتين حتى وصل إلى المحطة، وجرّب الترس فورًا. كان حجمه مختلفًا قليلًا. | He walked two hours to the station and tried the gear. The size was slightly wrong.
+> 金属[きんぞく]-も 新[あたら]しい。 それ-は 本物[ほんもの]-では なく、 コピー-だった。 「では、 本物[ほんもの]-は だれ-が 持[も]っている-の-だろう。」 | وكان معدنه جديدًا. لم يكن أصليًا بل نسخة. «فمن يملك الأصلي إذن؟» | The metal was new, too. It was not the real one but a copy. “So who has the real one?”
+? カリーム-は ___-で 歯車[はぐるま]-を 見[み]つけました。 | フリーマーケット / 図書館[としょかん] / 銀行[ぎんこう] | في النص: フリーマーケットへ行った. | In the text: フリーマーケットへ行った.
+? 歯車[はぐるま]-の 値段[ねだん]-は ___-でした。 | 八万円[はちまんえん] / 八千円[はっせんえん] / 七万円[ななまんえん] | في النص: 値段は八万円. | In the text: 値段は八万円.
+? 払[はら]った 後[あと]、 ___-も 残[のこ]りませんでした。 | バス代[だい] / 荷物[にもつ] / 歯車[はぐるま] | في النص: バス代さえ残らなかった. | In the text: バス代さえ残らなかった.
+? カリーム-は 駅[えき]-まで ___ 帰[かえ]りました。 | 歩[ある]いて / バス-で / 電車[でんしゃ]-で | في النص: 二時間[にじかん]歩[ある]いて. | In the text: 二時間[にじかん]歩[ある]いて.
+? 歯車[はぐるま]-の ___-が 少[すこ]し 違[ちが]いました。 | 大[おお]きさ / 数字[すうじ] / 音[おと] | في النص: 大きさが少し違う. | In the text: 大きさが少し違う.
+? 買[か]った 歯車[はぐるま]-は ___-でした。 | コピー / 本物[ほんもの] / プレゼント | في النص: 本物ではなく、コピーだった. | In the text: 本物ではなく、コピーだった.
+# 今日[きょう]-の 漢字[かんじ] | كانجي اليوم | Today's kanji
+rule | في 貯 نرى 貝 = صدفة، وكانت الأصداف قديمًا نقودًا، فهي علامة كلمات المال. | In 貯 we see 貝[かい] = shell. Long ago shells were used as money, so it marks words about money.
+rule | في 払 نرى على اليسار علامة اليد، فنحن ندفع بأيدينا. | On the left of 払 is the sign for a hand: we pay by hand.
+= 貯[ちょ] | يدّخر: た(める)، チョ | save up: た(める), チョ
+= 払[はら] | يدفع: はら(う) | pay: はら(う)
+= 値[ね] | سعر، قيمة: ね、チ | price, value: ね, チ
+= 段[だん] | درجة، سلّم: ダン | step, level: ダン
+- 貯金[ちょきん] | ادّخار، مدّخرات | savings
+- 支払[しはら]い | دفع، سداد | payment
+- 値段[ねだん] | سعر | price
+- 階段[かいだん] | درج | stairs
+> お支払[しはら]い-は カード-でも できます。 | يمكن الدفع بالبطاقة أيضًا. | You can also pay by card.
+> 店[みせ]-の 人[ひと]-に 値段[ねだん]-を 聞[き]いて みた。 | سألتُ البائع عن السعر. | I asked the shop assistant the price.
+? この 服[ふく]-は きれい-だ-が、 ___-が 高[たか]すぎる。 | 値段[ねだん] / 階段[かいだん] / 貯金[ちょきん] | ما يكون غاليًا هو السعر: 値段. | What is too high is the price: 値段.
+? エレベーター-が ない ので、 ___-で 五階[ごかい]-まで 上[あ]がった。 | 階段[かいだん] / 値段[ねだん] / 支払[しはら]い | بلا مصعد نصعد الدرج: 階段. | Without a lift we take the stairs: 階段.
+? 家[いえ]-を 買[か]う ため-に ___-を 始[はじ]めた。 | 貯金[ちょきん] / 階段[かいだん] / 値段[ねだん] | ندّخر لشراء بيت: 貯金. | We save up to buy a house: 貯金.
+? ___-は 現金[げんきん]-です-か、 カード-です-か。 | お支払[しはら]い / 階段[かいだん] / 貯金[ちょきん] | طريقة الدفع: お支払い. | The way of paying: お支払い.
+? 「はらう」-と いう 意味[いみ]-の 漢字[かんじ]-は 「___」-です。 | 払[はら] / 値[ね] / 貯[ちょ] | 払う = يدفع. | 払う = to pay.
+? 「お金[かね]-を ためる」-と いう 意味[いみ]-の 漢字[かんじ]-は 「___」-です。 | 貯[ちょ] / 段[だん] / 払[はら] | 貯める = يدّخر. | 貯める = to save up.
+
+@lesson Q1 | まとめ 44-課[か] | مراجعة الوحدة 44 | Review: unit 44
+intro | نراجع المال والشراء، والشكوى بأدب، و 〜さえ و 〜ほど و 〜ずつ و 〜ごとに و 〜倍. | We review money and shopping, polite complaints, and 〜さえ, 〜ほど, 〜ずつ, 〜ごとに, 〜倍.
+sum | راجعنا الوحدة 44. التالي: الثقافة والفن، وكيف نرشّح عملًا أحببناه: 〜について و 〜に関する. | Unit 44 reviewed. Next: culture and art, and recommending a work we loved: 〜について and 〜に関する.
+words
+# 上手[じょうず]-な お金[かね]-の 使[つか]い方[かた] | كيف نُحسن إنفاق المال | Spending money well
+rule | الدرجة: 水さえ = حتى الماء، و 驚くほど安い = رخيص إلى درجة مدهشة. | Degree: 水さえ = even water, 驚くほど安い = surprisingly cheap.
+rule | الأعداد: 二つずつ لكل واحد، و 一週間ごとに كل أسبوع، و 三倍 ثلاثة أضعاف. | Numbers: 二つずつ two each, 一週間ごとに every week, 三倍 three times.
+- 少[すこ]しずつ 貯[た]めよう。 | لندّخر شيئًا فشيئًا. | Let's save up little by little.
+- 店[みせ]-ごと-に 値段[ねだん]-が 違[ちが]う。 | السعر يختلف من محل إلى محل. | The price differs from shop to shop.
+- 返金[へんきん]-を お願[ねが]いできます-か。 | هل يمكن استرداد المال؟ | Could I have a refund?
+- お金[かね]-さえ あれば… | لو كان عندي مال فقط… | If only I had the money…
+> 家計簿[かけいぼ]-を つけたら、 驚[おどろ]く-ほど 無駄遣[むだづか]い-が 減[へ]った。 | حين سجّلتُ مصاريفي قلّ تبذيري بشكل مدهش. | When I began to write down my spending, I wasted surprisingly less.
+> 一週間[いっしゅうかん]-ごと-に 予算[よさん]-を 決[き]めて、 買[か]い物[もの]-を している。 | أحدّد ميزانية لكل أسبوع وأتسوّق على أساسها. | I set a budget for every week and shop by it.
+? 忙[いそが]しくて、 新聞[しんぶん]-を 読[よ]む 時間[じかん]-___ ない。 | さえ / だけ / ずつ | حتى وقت قراءة الجريدة غير موجود: さえ. | Not even time to read the paper: さえ.
+? 信[しん]じられない-___ 高[たか]い カメラ-だ。 | ほど / ずつ / ごと | إلى درجة لا تُصدّق: ほど. | To an unbelievable degree: ほど.
+? 毎月[まいつき] 三千円[さんぜんえん]-___ 貯[た]めている。 | ずつ / ごと / さえ | الكمية نفسها كل شهر: ずつ. | The same amount each month: ずつ.
+? この 時計[とけい]-は 一時間[いちじかん]-___-に 鳴[な]る。 | ごと / ずつ / ほど | كل ساعة: 一時間ごとに. | Every hour: 一時間ごとに.
+? サイズ-が 合[あ]わない ので、 この シャツ-を ___ たい-です。 | 返品[へんぴん]し / 貯金[ちょきん]し / 節約[せつやく]し | نُرجع ما لا يناسب: 返品する. | We return what doesn't fit: 返品する.
+? 買[か]った ばかり-の 時計[とけい]-が 動[うご]かない。 ___-だ-と 思[おも]う。 | 不良品[ふりょうひん] / 保証書[ほしょうしょ] / 割引[わりびき] | سلعة جديدة لا تعمل: 不良品. | New goods that don't work: 不良品.
+? 昨日[きのう] ここ-で 買[か]った-ん-です-が、 音[おと]-が ___-ん-です。 | 出[で]ない / 出[で]ません / 出[で]なくて | قبل んです الصيغة العادية: 出ない. | The plain form comes before んです: 出ない.
+? 給料[きゅうりょう]-は、 毎月[まいつき] 25日[にじゅうごにち]-に 口座[こうざ]-に ___。 | 振[ふ]り込[こ]まれる / 引[ひ]き出[だ]される / 無駄遣[むだづか]いされる | يُحوَّل الراتب إلى الحساب: 振り込まれる. | The salary is paid into the account: 振り込まれる.

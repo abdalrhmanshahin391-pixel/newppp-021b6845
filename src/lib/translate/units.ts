@@ -311,7 +311,7 @@ export function clipsDoc(clips: readonly ClipTexts[]): Doc {
 
 // ---- a quiz's explanations, and a lesson's exercises --------------------------------------------
 
-/** The French, Spanish and Armenian quizzes keep an explanation in Arabic, then English under it. */
+/** The French, Spanish, Armenian and Japanese quizzes keep an explanation in Arabic, then English under it. */
 export function twoLines(text: string): { ar: string; en?: string } {
   const lines = text.split("\n");
   if (lines.length !== 2 || !hasArabic(lines[0]) || hasArabic(lines[1]) || !lines[1].trim())

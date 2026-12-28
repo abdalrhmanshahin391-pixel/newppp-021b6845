@@ -9,12 +9,20 @@ import {
 } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Check, Lightbulb, Loader2, Pause, Play, RotateCcw, X } from "lucide-react";
+import { asksReading } from "@/lib/japanese";
 import type { Feedback, LessonStep } from "@/lib/rita-lesson-engine";
 import type { PublicItem } from "@/lib/rita-lesson-grader";
 import { ChatText } from "@/components/rita/ChatText";
 import type { LessonRunHandle } from "./useLessonRun";
-import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "./ArmenianSound";
-import { armenianText } from "@/lib/armenian";
+import {
+  NoSoundWhen,
+  ReadText,
+  SoundLine,
+  soundLanguage,
+  SoundSwitch,
+  useWordSound,
+  WordSounds,
+} from "./WordSound";
 import { learnerText as lt } from "@/lib/learner-language";
 import {
   exerciseOptions,
@@ -69,7 +77,7 @@ export function ExerciseWindow({ run, alone }: { run: LessonRunHandle; alone?: A
   const windowRef = useRef<HTMLDivElement>(null);
   const open = alone ? alone.open : exerciseOpen(step) || held !== null;
   const shown = held?.step ?? step;
-  const armenian = useArmenianSound(run.view?.title);
+  const sound = useWordSound(run.view?.title, soundLanguage(run.view?.title));
 
   // The question on screen and what the learner picked, so a finished question can stay visible
   // with its result however it finished (an answer, a reveal, or later a spoken answer).
@@ -140,18 +148,11 @@ export function ExerciseWindow({ run, alone }: { run: LessonRunHandle; alone?: A
               </Dialog.Title>
             ) : (
               <WindowHeader step={shown} busy={run.busy} texts={texts} onPause={close}>
-                {armenianText(run.view?.title ?? "") && (
-                  <SoundSwitch
-                    on={armenian.on}
-                    onToggle={armenian.toggle}
-                    label={lt("اللفظ", "Sound")}
-                    hint={lt("الكلمات بحروف لاتينية", "The words in Latin letters")}
-                  />
-                )}
+                <SoundSwitch sound={sound} t={lt} />
               </WindowHeader>
             )}
             <div className="rita-ex-body">
-              <ArmenianSounds on={armenian.on && run.view?.language === "hy"}>
+              <WordSounds sound={sound}>
                 {held ? (
                   <QuestionView
                     key={`held-${held.item.id}`}
@@ -183,7 +184,7 @@ export function ExerciseWindow({ run, alone }: { run: LessonRunHandle; alone?: A
                     <Between run={run} />
                   )
                 ) : null}
-              </ArmenianSounds>
+              </WordSounds>
             </div>
           </Dialog.Content>
         </Dialog.Portal>
@@ -326,7 +327,7 @@ function Prompt({ item, filled, texts }: { item: PublicItem; filled: string; tex
   if (item.template === "meaning_choice") {
     return (
       <p dir="ltr" lang="en" className="rita-ex-prompt text-center">
-        {item.word}
+        <ReadText text={item.word ?? ""} />
         <SoundLine text={item.word ?? ""} />
       </p>
     );
@@ -342,11 +343,14 @@ function Prompt({ item, filled, texts }: { item: PublicItem; filled: string; tex
   }
   if (item.template === "word_order") return null;
   const [before, after] = texts.say(item.prompt).split("___");
+  const whole = `${before}${filled}${after ?? ""}`;
   return (
     <p dir="ltr" lang="en" className="rita-ex-prompt">
-      {before}
-      <span className={`rita-ex-gap ${filled ? "is-filled" : ""}`}>{filled || " "}</span>
-      {after ?? ""}
+      <ReadText text={before} whole={whole} />
+      <span className={`rita-ex-gap ${filled ? "is-filled" : ""}`}>
+        {filled ? <ReadText text={filled} whole={whole} at={before.length} /> : " "}
+      </span>
+      <ReadText text={after ?? ""} whole={whole} at={whole.length - (after ?? "").length} />
       <SoundLine text={`${before}${filled || "…"}${after ?? ""}`} />
     </p>
   );
@@ -435,59 +439,64 @@ function QuestionView({
           {instruction}
         </p>
       )}
-      <Prompt
-        item={item}
-        filled={item.template === "choice_fill" && filled ? labelOf(filled) : ""}
-        texts={texts}
-      />
+      <NoSoundWhen when={asksReading(item.prompt) && !feedback?.settled}>
+        <Prompt
+          item={item}
+          filled={item.template === "choice_fill" && filled ? labelOf(filled) : ""}
+          texts={texts}
+        />
 
-      {item.options.length > 0 && (
-        <div
-          role="group"
-          aria-label={lt("الخيارات", "Choices")}
-          className="rita-ex-options"
-          dir="ltr"
-        >
-          {item.options.map((option, index) => {
-            const isChosen = chosenValue === option;
-            const isAnswer = Boolean(feedback?.settled && feedback.answer === option);
-            const state = isAnswer
-              ? "right"
-              : isChosen && feedback && feedback.status !== "unclear" && feedback.status !== "hint"
-                ? "wrong"
-                : isChosen
-                  ? "chosen"
-                  : "idle";
-            return (
-              <button
-                key={option}
-                type="button"
-                data-state={state}
-                disabled={locked}
-                aria-pressed={isChosen}
-                onClick={() => void submit({ kind: "choice", value: option })}
-                className="rita-ex-option"
-                dir="auto"
-              >
-                <span className="rita-ex-key" aria-hidden="true">
-                  {index + 1}
-                </span>
-                <span className="min-w-0 flex-1 text-start">
-                  {labels[index]}
-                  <SoundLine text={option} />
-                </span>
-                {pending?.kind === "choice" && pending.value === option && (
-                  <Loader2 size={18} className="animate-spin" aria-hidden="true" />
-                )}
-                {state === "right" && (
-                  <Check size={20} aria-label={lt("الجواب الصحيح", "Right answer")} />
-                )}
-                {state === "wrong" && <X size={20} aria-label={lt("مش هاد", "Not this one")} />}
-              </button>
-            );
-          })}
-        </div>
-      )}
+        {item.options.length > 0 && (
+          <div
+            role="group"
+            aria-label={lt("الخيارات", "Choices")}
+            className="rita-ex-options"
+            dir="ltr"
+          >
+            {item.options.map((option, index) => {
+              const isChosen = chosenValue === option;
+              const isAnswer = Boolean(feedback?.settled && feedback.answer === option);
+              const state = isAnswer
+                ? "right"
+                : isChosen &&
+                    feedback &&
+                    feedback.status !== "unclear" &&
+                    feedback.status !== "hint"
+                  ? "wrong"
+                  : isChosen
+                    ? "chosen"
+                    : "idle";
+              return (
+                <button
+                  key={option}
+                  type="button"
+                  data-state={state}
+                  disabled={locked}
+                  aria-pressed={isChosen}
+                  onClick={() => void submit({ kind: "choice", value: option })}
+                  className="rita-ex-option"
+                  dir="auto"
+                >
+                  <span className="rita-ex-key" aria-hidden="true">
+                    {index + 1}
+                  </span>
+                  <span className="min-w-0 flex-1 text-start">
+                    {labels[index] === option ? <ReadText text={option} /> : labels[index]}
+                    <SoundLine text={option} />
+                  </span>
+                  {pending?.kind === "choice" && pending.value === option && (
+                    <Loader2 size={18} className="animate-spin" aria-hidden="true" />
+                  )}
+                  {state === "right" && (
+                    <Check size={20} aria-label={lt("الجواب الصحيح", "Right answer")} />
+                  )}
+                  {state === "wrong" && <X size={20} aria-label={lt("مش هاد", "Not this one")} />}
+                </button>
+              );
+            })}
+          </div>
+        )}
+      </NoSoundWhen>
 
       {usesTiles && (
         <TileBuilder
@@ -590,7 +599,7 @@ function TileBuilder({
       <div className="rita-ex-line" dir="ltr" aria-label={lt("الترتيب الصحيح", "Right order")}>
         {words.map((word, index) => (
           <span key={`${word}-${index}`} className="rita-ex-tile is-answer">
-            {word}
+            <ReadText text={word} />
             <SoundLine text={word} />
           </span>
         ))}
@@ -625,7 +634,7 @@ function TileBuilder({
               `${tileText.get(id)}, tap to put it back`,
             )}
           >
-            {tileText.get(id)}
+            <ReadText text={tileText.get(id) ?? ""} />
             <SoundLine text={tileText.get(id) ?? ""} />
           </button>
         ))}
@@ -639,7 +648,7 @@ function TileBuilder({
             disabled={locked}
             onClick={() => onPlace(tile.id)}
           >
-            {tile.text}
+            <ReadText text={tile.text} />
             <SoundLine text={tile.text} />
           </button>
         ))}
@@ -706,7 +715,7 @@ function FeedbackLine({
         <span>{title}</span>
         {answer && (
           <bdi {...(answer === feedback.answer ? TAUGHT : textLanguage(answer, texts.code))}>
-            {answer}
+            {answer === feedback.answer ? <ReadText text={answer} /> : answer}
           </bdi>
         )}
       </p>

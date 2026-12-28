@@ -1,0 +1,253 @@
+@unit 7 | الأكل والمقهى | Food and the café
+
+@words W1 | في المقهى | In the café
+カフェ | مقهى | café | カフェ-で ともだち-に あいます。 | ألتقي بصديقي في المقهى. | I'm meeting a friend in a café. | 🪑
+コーヒー | قهوة | coffee | コーヒー-を ひとつ ください。 | قهوة واحدة من فضلك. | One coffee, please. | ☕
+おちゃ | شاي (الأخضر غالبًا) | tea (usually green) | あつい おちゃ-を のみます。 | أشرب شايًا ساخنًا. | I drink hot tea. | 🍵
+こうちゃ | شاي أسود | black tea | ヨルダン-の こうちゃ-は あまい-です。 | الشاي في الأردن حلو. | The tea in Jordan is sweet. | 🫖
+みず | ماء | water | すみません、 みず-を ください。 | عفوًا، ماء من فضلك. | Excuse me, some water, please. | 💧
+ぎゅうにゅう | حليب | milk | いもうと-は あさ ぎゅうにゅう-を のみます。 | أختي الصغرى تشرب الحليب صباحًا. | My little sister drinks milk in the morning. | 🥛
+ジュース | عصير | juice | この ジュース-は とても あまい-です。 | هذا العصير حلو جدًا. | This juice is very sweet. | 🧃
+ケーキ | كعكة | cake | ケーキ-を ふたつ おねがいします。 | قطعتا كعك من فضلك. | Two pieces of cake, please. | 🍰
+アイスクリーム | بوظة | ice cream | アイスクリーム-を たべます-か。 | هل تأكل بوظة؟ | Would you like to eat some ice cream? | 🍨
+メニュー | قائمة الطعام | menu | メニュー-を おねがいします。 | قائمة الطعام من فضلك. | The menu, please. | 📋
+さとう | سكر | sugar | さとう-は いりません。 | لا أحتاج إلى سكر. | No sugar for me. | 🍬
+つめたい | بارد (الأشياء والمشروبات) | cold (things, drinks) | つめたい みず-が ほしい-です。 | أريد ماءً باردًا. | I want some cold water. | 🧊
+* {いらっしゃいませ}。 こちら-へ どうぞ。 | أهلًا وسهلًا. تفضّلوا من هنا. | Welcome. This way, please.
+* コーヒー-と {こうちゃ}-を ください。 | قهوة وشاي أسود من فضلك. | A coffee and a black tea, please.
+* この カフェ-の {ケーキ}-は おいしい-です。 | الكعك في هذا المقهى لذيذ. | The cakes in this café are delicious.
+* ちち-は コーヒー-に {さとう}-を いれません。 | أبي لا يضع السكر في القهوة. | My father doesn't put sugar in his coffee.
+* {あたたかい} おちゃ-を みっつ おねがいします。 | ثلاثة أكواب شاي دافئ من فضلك. | Three warm teas, please.
+* すみません、 {おかいけい}-を おねがいします。 | عفوًا، الحساب من فضلك. | Excuse me, the bill, please.
+
+@lesson S1 | カフェ-で | في المقهى | In the café
+intro | ندخل مقهى في اليابان: نفهم كلام الموظف، ونطلب مشروبًا وكعكة، ونسأل عن المكوّنات، ثم نطلب الحساب. | We walk into a café in Japan: we understand the staff, order a drink and a cake, ask what is in the food and ask for the bill.
+sum | نطلب: コーヒーを おねがいします。 ونسأل: ハラールですか。 ونرفض بأدب: けっこうです。 | We order: コーヒーを おねがいします。 We ask: ハラールですか。 We say no politely: けっこうです。
+# ごちゅうもん-は？ | ماذا تطلب؟ | Your order?
+rule | الموظف يقول للزبون いらっしゃいませ، ولا نحتاج أن نردّ على هذه التحية. | Staff greet you with いらっしゃいませ. You don't need to answer it.
+rule | السؤال ごちゅうもんは؟ يعني: ماذا تطلب؟ ونجيب: コーヒーを おねがいします。 | ごちゅうもんは？ means “Your order?” Answer: コーヒーを おねがいします。
+rule | نسمع من الموظف: かしこまりました «حاضر» و おまたせしました «آسف على الانتظار». | From the staff we hear かしこまりました “certainly” and おまたせしました “sorry to keep you waiting”.
+- いらっしゃいませ。 | أهلًا وسهلًا (في المحل). | Welcome. (in a shop or café)
+- ごちゅうもん-は？ | ماذا تطلب؟ | Your order?
+- コーヒー-を おねがいします。 | قهوة من فضلك. | A coffee, please.
+- かしこまりました。 | حاضر. | Certainly.
+- おまたせしました。 | تفضّل، آسف على الانتظار. | Here you are, sorry to keep you waiting.
+> すみません、 つめたい ジュース-を ふたつ おねがいします。 | عفوًا، عصيران باردان من فضلك. | Excuse me, two cold juices, please.
+> わたし-は あつい コーヒー-を おねがいします。 | أنا أريد قهوة ساخنة من فضلك. | A hot coffee for me, please.
+? みせ-の ひと：「___。 なんめいさま-です-か。」 | いらっしゃいませ / ごちそうさまでした / いただきます | تحية الموظف للزبون: いらっしゃいませ. | Staff greet a customer: いらっしゃいませ.
+? – ごちゅうもん-は？ – ケーキ-を ___。 | おねがいします / いらっしゃいませ / かしこまりました | الزبون يطلب بـ おねがいします. | The customer orders with おねがいします.
+? リナ：「コーヒー-を ください。」 てんいん：「___。」 | かしこまりました / ごちそうさまでした / いただきます | الموظف يقول «حاضر»: かしこまりました. | The assistant says “certainly”: かしこまりました.
+? てんいん：「___-は？」 リナ：「ジュース-を おねがいします。」 | ごちゅうもん / おなまえ / おしごと | يسأل عن الطلب: ごちゅうもん. | He asks for the order: ごちゅうもん.
+? てんいん：「___。 コーヒー-です。 どうぞ。」 | おまたせしました / おやすみなさい / いただきます | يقدّم الطلب ويقول: おまたせしました. | Serving the order, he says: おまたせしました.
+? すみません、 メニュー-___ おねがいします。 | を / で / に | المفعول به: メニューを. | The object: メニューを.
+# ハラール-です-か | هل هو حلال؟ | Is it halal?
+rule | نسأل عن الطعام: これは なんの にくですか。 أو これは ハラールですか。 | Ask about the food: これは なんの にくですか。 or これは ハラールですか。
+rule | لنقول «لا أريده» بأدب: さとうは いりません。 أو いいえ، けっこうです。 | To say no politely: さとうは いりません。 or いいえ、 けっこうです。
+rule | عند الانتهاء نطلب الحساب: おかいけいを おねがいします。 | At the end we ask for the bill: おかいけいを おねがいします。
+- これ-は ハラール-です-か。 | هل هذا حلال؟ | Is this halal?
+- なん-の にく-です-か。 | أي لحم هذا؟ | What kind of meat is it?
+- にく-は たべません。 | أنا لا آكل اللحم. | I don't eat meat.
+- いいえ、 けっこう-です。 | لا، شكرًا. | No, thank you.
+- おかいけい-を おねがいします。 | الحساب من فضلك. | The bill, please.
+> すみません、 この スープ-は なん-の スープ-です-か。 | عفوًا، ما نوع هذا الحساء؟ | Excuse me, what kind of soup is this?
+> わたし-は にく-を たべません。 さかな-を おねがいします。 | أنا لا آكل اللحم. السمك من فضلك. | I don't eat meat. The fish, please.
+? – これ-は なん-の ___-です-か。 – とりにく-です。 | にく / みず / パン | الجواب لحم دجاج، فالسؤال عن اللحم. | The answer is chicken, so we ask about the meat.
+? – コーヒー-に さとう-を いれます-か。 – いいえ、 さとう-は ___。 | いりません / いただきます / ください | لا أحتاجه: いりません. | I don't need it: いりません.
+? もう かえります。 すみません、 ___-を おねがいします。 | おかいけい / メニュー / ごちゅうもん | قبل الخروج نطلب الحساب: おかいけい. | Before leaving we ask for the bill: おかいけい.
+? – この とりにく-は ___-です-か。 – はい、 ハラール-です。 | ハラール / けっこう / やさい | نسأل بالكلمة نفسها: ハラールですか. | The question uses the same word: ハラールですか.
+? – ケーキ-は いかが-です-か。 – いいえ、 ___-です。 | けっこう / おいしい / ケーキ | رفض مهذّب: けっこうです. | A polite no: けっこうです.
+? わたし-は にく-を たべません。 ___-の サラダ-を おねがいします。 | やさい / とりにく / コーヒー | سلطة بلا لحم: やさいの サラダ. | A salad without meat: やさいの サラダ.
+
+@words W2 | الطعام والوجبات | Food and meals
+ごはん | أرز مطبوخ، وجبة طعام | cooked rice, meal | ごはん-と さかな-を たべます。 | آكل الأرز والسمك. | I eat rice and fish. | 🍚
+パン | خبز | bread | わたし-は あさ パン-を たべます。 | آكل الخبز صباحًا. | I eat bread in the morning. | 🍞
+たまご | بيض | egg | スーパー-で たまご-を かいます。 | أشتري البيض من السوبرماركت. | I buy eggs at the supermarket. | 🥚
+さかな | سمك | fish | この さかな-は とても おいしい-です。 | هذا السمك لذيذ جدًا. | This fish is very good. | 🐟
+とりにく | لحم دجاج | chicken (meat) | とりにく-の スープ-を おねがいします。 | حساء الدجاج من فضلك. | The chicken soup, please. | 🍗
+やさい | خضار | vegetables | まいにち やさい-を たべます。 | آكل الخضار كل يوم. | I eat vegetables every day. | 🥦
+くだもの | فاكهة | fruit | この くだもの-は なん-です-か。 | ما هذه الفاكهة؟ | What fruit is this? | 🍇
+りんご | تفاحة، تفاح | apple | りんご-を いつつ ください。 | خمس تفاحات من فضلك. | Five apples, please. | 🍎
+おべんとう | علبة غداء | packed lunch, bento | あね-は まいにち おべんとう-を つくります。 | أختي الكبرى تعدّ علبة غداء كل يوم. | My older sister makes a packed lunch every day. | 🍱
+スープ | حساء، شوربة | soup | あつい スープ-が ほしい-です。 | أريد حساءً ساخنًا. | I want some hot soup. | 🍲
+おはし | عيدان الأكل | chopsticks | すみません、 おはし-を ください。 | عفوًا، عيدان أكل من فضلك. | Excuse me, some chopsticks, please. | 🥢
+おいしい | لذيذ | delicious, tasty | この パン-は おいしい-です-ね。 | هذا الخبز لذيذ، أليس كذلك؟ | This bread is good, isn't it? | 😋
+* {いただきます}。 わあ、 おいしい-です-ね。 | لنأكل. ما ألذّه! | Let's eat. Wow, it's delicious.
+* {ごちそうさまでした}。 とても おいしかった-です。 | شكرًا على الطعام. كان لذيذًا جدًا. | Thank you for the meal. It was delicious.
+* わたし-は {おはし}-で ごはん-を たべます。 | آكل الأرز بعيدان الأكل. | I eat rice with chopsticks.
+* ひるごはん-に {なに}-を たべます-か。 | ماذا ستأكل على الغداء؟ | What are you having for lunch?
+* わたし-は {にく}-を たべません。 やさい-を たべます。 | أنا لا آكل اللحم. آكل الخضار. | I don't eat meat. I eat vegetables.
+* {ばんごはん}-は なんじ-に たべます-か。 | في أي ساعة تتعشّى؟ | What time do you have dinner?
+
+@lesson S2 | カタカナ：ナ・ハ・マ・ラ | الكاتاكانا: من ナ إلى ン | Katakana: from ナ to ン
+intro | نكمل حروف الكاتاكانا الأساسية، وفي آخر الدرس نقرأ أسماءنا: リナ، オマル، サラ. | We complete the basic katakana. At the end we can read our own names: リナ, オマル, サラ.
+sum | عرفنا كل الكاتاكانا الأساسية من ア إلى ン، وصرنا نقرأ قائمة الطعام. | We know all the basic katakana from ア to ン and can begin to read a menu.
+# ナ ニ ヌ ネ ノ・ハ ヒ フ ヘ ホ | من ナ إلى ホ | From ナ to ホ
+rule | الحرف ノ خط مائل واحد، و ニ خطّان أفقيان. | ノ is a single slanting line, ニ is two level lines.
+rule | الحرف ヘ له الشكل نفسه تقريبًا في الكتابتين: へ و ヘ. | ヘ looks nearly the same in both scripts: へ and ヘ.
+rule | انتبه إلى ヌ و ス: خط ヌ القصير يقطع الخط الطويل. | Watch ヌ and ス: in ヌ the short stroke crosses the long one.
+= ナ ニ ヌ ネ ノ | な に ぬ ね の | な に ぬ ね の
+= ハ ヒ フ ヘ ホ | は ひ ふ へ ほ | は ひ ふ へ ほ
+- ナイフ | سكّين (naifu) | knife (naifu)
+- ネクタイ | ربطة عنق (nekutai) | necktie (nekutai)
+- ノート | دفتر (nōto) | notebook (nōto)
+- コーヒー | قهوة (kōhī) | coffee (kōhī)
+> この あおい ネクタイ-は ちち-の-です。 | ربطة العنق الزرقاء هذه لأبي. | This blue tie is my father's.
+> ナイフ-で りんご-を きります。 | أقطع التفاحة بالسكّين. | I cut the apple with a knife.
+? ___イフ 🔪 | ナ / ネ / ヌ | السكّين: ナイフ. | Knife: ナイフ.
+? ___クタイ 👔 | ネ / ヌ / ナ | ربطة العنق: ネクタイ. | Tie: ネクタイ.
+? ___ート 📓 | ノ / ニ / ハ | الدفتر: ノート. | Notebook: ノート.
+? コー___ー ☕ | ヒ / ハ / ヘ | القهوة: コーヒー. | Coffee: コーヒー.
+? テ___ス 🎾 | ニ / ナ / ネ | كرة المضرب: テニス. | Tennis: テニス.
+? ___テル 🏨 | ホ / ハ / ヘ | الفندق: ホテル. | Hotel: ホテル.
+# マ ミ ム メ モ・ヤ ユ ヨ | من マ إلى ヨ | From マ to ヨ
+rule | انتبه إلى マ و ア: خط マ القصير في الأسفل مائل إلى اليمين. | Watch マ and ア: the short stroke of マ slants down to the right.
+rule | حرف ミ ثلاثة خطوط قصيرة، و モ يشبه も. | ミ is three short strokes, and モ looks like も.
+rule | انتبه إلى ユ و コ: خط ユ الأسفل أطول ويمتد إلى اليمين. | Watch ユ and コ: the bottom line of ユ is longer and sticks out to the right.
+= マ ミ ム メ モ | ま み む め も | ま み む め も
+= ヤ ユ ヨ | や ゆ よ | や ゆ よ
+- トマト | طماطم (tomato) | tomato (tomato)
+- ミルク | حليب (miruku) | milk (miruku)
+- メモ | ملاحظة قصيرة (memo) | note, memo (memo)
+- タイヤ | إطار السيارة (taiya) | tyre (taiya)
+> わたし-は パン-と トマト-を たべます。 | آكل الخبز والطماطم. | I eat bread and tomatoes.
+> コーヒー-に ミルク-を いれます-か。 | هل تضع الحليب في القهوة؟ | Do you take milk in your coffee?
+? ト___ト 🍅 | マ / ア / ム | الطماطم: トマト. | Tomato: トマト.
+? カ___ラ 📷 | メ / ナ / ノ | الكاميرا: カメラ. | Camera: カメラ.
+? ___ルク 🥛 | ミ / シ / ム | الحليب: ミルク. | Milk: ミルク.
+? タイ___ 🛞 | ヤ / カ / マ | إطار السيارة: タイヤ. | Tyre: タイヤ.
+? ___ーグルト 🥣 | ヨ / ユ / ヤ | اللبن الرائب: ヨーグルト. | Yoghurt: ヨーグルト.
+? メ___ 🗒️ | モ / マ / ミ | الملاحظة: メモ. | Note: メモ.
+# ラ リ ル レ ロ・ワ ヲ ン | من ラ إلى ン | From ラ to ン
+rule | انتبه إلى ン و ソ: ン نرسم خطها الطويل من الأسفل إلى الأعلى، و ソ من الأعلى إلى الأسفل. | Watch ン and ソ: the long stroke of ン goes upwards, that of ソ goes downwards.
+rule | حرف ヲ نادر جدًا؛ أداة المفعول نكتبها دائمًا を. | ヲ is very rare: the object particle is always written を.
+rule | الأسماء العربية نكتبها بالكاتاكانا: リナ، オマル، サラ، カリーム. | Arab names are written in katakana: リナ, オマル, サラ, カリーム.
+= ラ リ ル レ ロ | ら り る れ ろ | ら り る れ ろ
+= ワ ヲ ン | わ を ん | わ を ん
+- レモン | ليمون (remon) | lemon (remon)
+- メロン | شمّام (meron) | melon (meron)
+- ホテル | فندق (hoteru) | hotel (hoteru)
+- レストラン | مطعم (resutoran) | restaurant (resutoran)
+> オマルさん-は ホテル-の レストラン-で はたらきます。 | عمر يعمل في مطعم فندق. | Omar works in a hotel restaurant.
+> リナさん-は レモン-を いつつ かいます。 | لينا تشتري خمس ليمونات. | Lina buys five lemons.
+? レモ___ 🍋 | ン / ソ / ノ | الليمون: レモン. | Lemon: レモン.
+? メ___ン 🍈 | ロ / ル / コ | الشمّام: メロン. | Melon: メロン.
+? ホテ___ 🏨 | ル / レ / ロ | الفندق: ホテル. | Hotel: ホテル.
+? ___ストラン 🍽️ | レ / ル / リ | المطعم: レストラン. | Restaurant: レストラン.
+? カメ___ 📷 | ラ / ワ / フ | الكاميرا: カメラ. | Camera: カメラ.
+? わたし-の なまえ-は オマ___-です。 | ル / レ / ラ | عمر بالكاتاكانا: オマル. | Omar in katakana: オマル.
+
+@lesson G1 | 〜-を ください、 〜-が ほしい-です | من فضلك، وأريد | “Please” and “I want”
+intro | نطلب الأشياء، ونعدّها بالأرقام اليابانية ひとつ و ふたつ، ونقول ماذا نريد. | We ask for things, count them with ひとつ and ふたつ, and say what we want.
+sum | みずを ください。 りんごを みっつ ください。 つめたい みずが ほしいです。 | みずを ください。 りんごを みっつ ください。 つめたい みずが ほしいです。
+# みず-を ください | ماء من فضلك | Water, please
+rule | لنطلب شيئًا: الشيء ثم を ください: みずを ください。 | To ask for a thing: the thing + を ください: みずを ください。
+rule | نستطيع أن نقول おねがいします مكان ください، وهي ألطف قليلًا. | おねがいします can stand in place of ください and is a little softer.
+rule | لشيئين نضع と بينهما، و を مرة واحدة في الآخر: パンと スープを ください。 | For two things: と between them and を once at the end: パンと スープを ください。
+- みず-を ください。 | ماء من فضلك. | Water, please.
+- これ-を ください。 | هذا من فضلك. | This one, please.
+- コーヒー-と ケーキ-を ください。 | قهوة وكعكة من فضلك. | A coffee and a cake, please.
+- その パン-を ください。 | ذاك الخبز من فضلك. | That bread, please.
+- はい、 どうぞ。 | تفضّل. | Here you are.
+> すみません、 あの おおきい りんご-を ください。 | عفوًا، تلك التفاحة الكبيرة من فضلك. | Excuse me, that big apple, please.
+> とりにく-と やさい-の スープ-を ください。 | حساء الدجاج والخضار من فضلك. | The chicken and vegetable soup, please.
+? すみません、 みず-___ ください。 | を / が / に | قبل ください نضع を. | を comes before ください.
+? メニュー-を ___。 | ください / のみます / あいます | نطلب بـ ください. | We ask with ください.
+? コーヒー-___ ケーキ-を ください。 | と / を / に | «و» بين الشيئين: と. | “And” between the two things: と.
+? ___ おべんとう-を ください。 | この / これ / ここ | قبل الاسم: この. | Before a noun: この.
+? すみません、 ___-を ください。 🥢 | おはし / おちゃ / たまご | عيدان الأكل: おはし. | Chopsticks: おはし.
+? – どれ-です-か。 – ___-を ください。 | これ / この / どれ | وحدها بلا اسم: これ. | Alone, with no noun: これ.
+# ひとつ、 ふたつ、 みっつ | نعدّ الأشياء | Counting things
+rule | نعدّ الأشياء: ひとつ 1، ふたつ 2، みっつ 3، よっつ 4، いつつ 5. | Counting things: ひとつ 1, ふたつ 2, みっつ 3, よっつ 4, いつつ 5.
+rule | العدد بعد を وبلا أداة: りんごを みっつ ください。 | The number comes after を, with no particle of its own: りんごを みっつ ください。
+rule | ونكمل: むっつ 6، ななつ 7، やっつ 8، ここのつ 9، とお 10. ونسأل: いくつですか。 | Then むっつ 6, ななつ 7, やっつ 8, ここのつ 9, とお 10. We ask: いくつですか。
+- いくつ-です-か。 | كم قطعة؟ | How many?
+- ひとつ-です。 | قطعة واحدة. | One.
+- むっつ、 ななつ、 やっつ | ستة، سبعة، ثمانية | six, seven, eight (things)
+- ぜんぶ-で とお-です。 | العدد كله عشرة. | That's ten in all.
+= ひとつ・ひとり | ひとつ للأشياء، ひとり للناس | ひとつ for things, ひとり for people
+> すみません、 この ちいさい りんご-を むっつ ください。 | عفوًا، ست تفاحات صغيرة من هذه من فضلك. | Excuse me, six of these small apples, please.
+> すみません、 おべんとう-を よっつ おねがいします。 | عفوًا، أربع علب غداء من فضلك. | Excuse me, four packed lunches, please.
+? りんご-を ___ ください。 🍎🍎🍎 | みっつ / さんじ / さんにん | ثلاثة أشياء: みっつ. | Three things: みっつ.
+? ケーキ-を ___ ください。 🍰🍰 | ふたつ / ふたり / にじ | شيئان: ふたつ. أما ふたり فللناس. | Two things: ふたつ. ふたり is for people.
+? – ___-です-か。 – いつつ-です。 | いくつ / いつ / だれ | نسأل عن عدد الأشياء: いくつ. | We ask how many things: いくつ.
+? ひとつ、 ふたつ、 みっつ、 ___。 | よっつ / やっつ / いつつ | بعد الثلاثة الأربعة: よっつ. | After three comes four: よっつ.
+? コーヒー-___ ひとつ おねがいします。 | を / に / で | المفعول به قبل العدد: を. | The object comes before the number: を.
+? ジュース-を よっつ ください。 わたしたち-は ___-です。 | よにん / よっつ / よじ | نعدّ الناس بـ にん: よにん. | People are counted with にん: よにん.
+# つめたい みず-が ほしい-です | أريد ماءً باردًا | I want cold water
+rule | أريد شيئًا: الشيء ثم が ほしいです: みずが ほしいです。 | “I want” a thing: the thing + が ほしいです: みずが ほしいです。
+rule | لا أريد: ほしくないです。 | “I don't want”: ほしくないです。
+rule | نقول ほしい عن أنفسنا أو نسأل صديقًا. أما في المقهى فنطلب بـ ください. | We use ほしい about ourselves or to ask a friend. In a café we order with ください.
+- みず-が ほしい-です。 | أريد ماءً. | I want water.
+- なに-が ほしい-です-か。 | ماذا تريد؟ | What do you want?
+- いま-は ほしくない-です。 | لا أريده الآن. | I don't want it now.
+- あたらしい かばん-が ほしい-です。 | أريد حقيبة جديدة. | I want a new bag.
+= が | قبل ほしい نضع が، لا を | ほしい takes が, not を
+> わたし-は あたらしい じしょ-が ほしい-です。 | أريد قاموسًا جديدًا. | I want a new dictionary.
+> わたし-は いま アイスクリーム-が ほしい-です。 | أريد بوظة الآن. | I want some ice cream now.
+? つめたい ジュース-___ ほしい-です。 | が / に / で | قبل ほしい نضع が. | が comes before ほしい.
+? – なに-が ___-です-か。 – あたらしい かばん-が ほしい-です。 | ほしい / おいしい / つめたい | نسأل بالكلمة نفسها: ほしい. | We ask with the same word: ほしい.
+? ___-が ほしい-です。 のみます。 | みず / パン / おはし | نشرب الماء: みず. | We drink water: みず.
+? – アイスクリーム-が ほしい-です-か。 – いいえ、 ___。 | ほしくない-です / ほしい-です / おいしい-です | الجواب «لا»: ほしくないです. | The answer is “no”: ほしくないです.
+? カフェ-で：「すみません、 みず-を ___。」 | ください / ほしい / いくつ | للموظف نقول: ください. | To the staff we say: ください.
+? あに-は くるま-の ほん-を よみます。 わたし-は くるま-___ ほしい-です。 | が / に / で | «أريد سيارة»: くるまが ほしいです. | “I want a car”: くるまが ほしいです.
+
+@lesson R1 | よみもの：ゆきさん-と カフェ-で | نص للقراءة: في المقهى مع يوكي | Reading: In a café with Yuki
+intro | لينا ويوكي في مقهى صغير بعد الدرس. ماذا تطلبان؟ | Lina and Yuki are in a small café after class. What do they order?
+sum | فهمنا الحوار في المقهى، وصرنا نقول いただきます و 〜に します عند الاختيار. | We understood the café dialogue and can say いただきます, and 〜に します to choose.
+# カフェ-で | في المقهى | In the café
+rule | انتبه من يتكلم: الموظف كلامه رسمي، ويوكي ولينا صديقتان. | Notice who is speaking: the assistant is formal, while Yuki and Lina are friends.
+- ふたり-です。 | نحن اثنتان. | There are two of us.
+- 〜-に します。 | سآخذ كذا، أختار كذا. | I'll have …
+- おさとう-は？ | والسكر؟ | And sugar?
+- わあ！ | يا سلام! | Wow!
+> てんいん：「いらっしゃいませ。 なんめいさま-です-か。」 | الموظف: أهلًا وسهلًا. كم عددكم؟ | Assistant: Welcome. How many are you?
+> ゆき：「ふたり-です。 リナさん、 なに-に します-か。」 | يوكي: نحن اثنتان. لينا، ماذا ستأخذين؟ | Yuki: Two. What will you have, Lina?
+> リナ：「わたし-は こうちゃ-と ケーキ-に します。」 | لينا: سآخذ شايًا أسود وكعكة. | Lina: I'll have black tea and a cake.
+> ゆき：「すみません。 こうちゃ-と ケーキ-を ふたつずつ ください。」 | يوكي: عفوًا، شايان وكعكتان من فضلك. | Yuki: Excuse me. Two black teas and two cakes, please.
+> てんいん：「かしこまりました。 おさとう-は？」 | الموظف: حاضر. والسكر؟ | Assistant: Certainly. And sugar?
+> リナ：「わたし-は いりません。」 | لينا: أنا لا أحتاج إليه. | Lina: Not for me.
+> ゆき：「いただきます。 わあ、 この ケーキ-は おいしい-です-ね。」 | يوكي: لنأكل. يا سلام، هذه الكعكة لذيذة! | Yuki: Let's eat. Wow, this cake is good!
+? リナさん-と ゆきさん-は ___-に います。 | カフェ / がっこう / うち | هما في مقهى. | They are in a café.
+? リナさん-は ___-と ケーキ-に します。 | こうちゃ / コーヒー / ジュース | لينا اختارت الشاي الأسود. | Lina chose black tea.
+? こうちゃ-は ___-です。 | ふたつ / ひとつ / みっつ | طلبت يوكي ふたつずつ: اثنين من كل نوع. | Yuki ordered ふたつずつ: two of each.
+? リナさん-は ___-は いりません。 | さとう / ケーキ / こうちゃ | لينا لا تريد السكر. | Lina doesn't want sugar.
+? てんいん：「___。 おさとう-は？」 | かしこまりました / いただきます / ごちそうさまでした | الموظف يقول «حاضر». | The assistant says “certainly”.
+? ケーキ-は ___-です。 | おいしい / つめたい / きいろい | تقول يوكي: おいしいですね. | Yuki says: おいしいですね.
+# いただきます | قبل الأكل وبعده | Before and after a meal
+rule | قبل الأكل نقول いただきます، وبعده ごちそうさまでした. | Before eating we say いただきます, and afterwards ごちそうさまでした.
+rule | حين نختار من القائمة نقول: コーヒーに します。 = سآخذ قهوة. | To choose from a menu: コーヒーに します。 = I'll have coffee.
+rule | للوجبات: あさごはん الفطور، ひるごはん الغداء، ばんごはん العشاء. | The meals: あさごはん breakfast, ひるごはん lunch, ばんごはん dinner.
+- いただきます。 | لنأكل (نقولها قبل الأكل). | (said before eating)
+- ごちそうさまでした。 | شكرًا على الطعام (بعد الأكل). | (said after eating)
+- なに-に します-か。 | ماذا ستأخذ؟ | What will you have?
+- わたし-も それ-に します。 | وأنا أيضًا سآخذ ذلك. | I'll have that too.
+> わたし-は とりにく-の おべんとう-に します。 | سآخذ علبة غداء بالدجاج. | I'll have the chicken bento.
+> まいにち うち-で あさごはん-を たべます-か。 | هل تفطر في البيت كل يوم؟ | Do you have breakfast at home every day?
+? ごはん-の まえ-です。 「___。」 | いただきます / ごちそうさまでした / おやすみなさい | قبل الأكل: いただきます. | Before eating: いただきます.
+? ごはん-の あと-です。 「___。 おいしかった-です。」 | ごちそうさまでした / いただきます / いらっしゃいませ | بعد الأكل: ごちそうさまでした. | After eating: ごちそうさまでした.
+? – なに-___ します-か。 – わたし-は スープ-に します。 | に / で / と | نختار بـ に します. | We choose with に します.
+? あさ しちじ-に うち-で ___-を たべます。 | あさごはん / ひるごはん / ばんごはん | في السابعة صباحًا: الفطور. | At seven in the morning: breakfast.
+? よる しちじ-に かぞく-と ___-を たべます。 | ばんごはん / あさごはん / ひるごはん | في السابعة مساءً: العشاء. | At seven in the evening: dinner.
+? – わたし-は コーヒー-に します。 – じゃあ、 わたし-___ コーヒー-に します。 | も / を / で | «وأنا أيضًا»: わたしも. | “Me too”: わたしも.
+
+@lesson Q1 | まとめ 7か | مراجعة الوحدة 7 | Review: unit 7
+intro | مراجعة الطلب في المقهى، والطعام، والعدّ بـ ひとつ و ふたつ، وبقية الكاتاكانا. | Review of ordering in a café, food, counting with ひとつ and ふたつ, and the rest of the katakana.
+sum | راجعنا الوحدة 7. التالي: التسوّق والأسعار، وآخر أصوات الكاتاكانا. | Unit 7 reviewed. Next: shopping and prices, and the last katakana sounds.
+words
+# りんご-を みっつ ください | نطلب ونعدّ | Asking and counting
+rule | نطلب بـ を ください، ونقول «أريد» بـ が ほしいです. | We ask with を ください and say “I want” with が ほしいです.
+rule | للأشياء: ひとつ، ふたつ، みっつ. وللناس: ひとり، ふたり، さんにん. | Things: ひとつ, ふたつ, みっつ. People: ひとり, ふたり, さんにん.
+- メニュー-を おねがいします。 | قائمة الطعام من فضلك. | The menu, please.
+- いくつ-です-か。 | كم قطعة؟ | How many?
+- さとう-は いりません。 | لا أحتاج إلى سكر. | No sugar for me.
+- なに-が ほしい-です-か。 | ماذا تريد؟ | What do you want?
+> すみません、 あつい コーヒー-を みっつ おねがいします。 | عفوًا، ثلاثة فناجين قهوة ساخنة من فضلك. | Excuse me, three hot coffees, please.
+> わたし-は つめたい みず-が ほしい-です。 | أريد ماءً باردًا. | I want some cold water.
+? パン-と たまご-___ ください。 | を / が / に | قبل ください نضع を. | を comes before ください.
+? あたらしい とけい-___ ほしい-です。 | が / で / に | قبل ほしい نضع が. | が comes before ほしい.
+? たまご-を ___ ください。 🥚🥚 | ふたつ / ふたり / にさい | للأشياء: ふたつ. | For things: ふたつ.
+? – ごちゅうもん-は？ – ジュース-を ___。 | おねがいします / いただきます / かしこまりました | الزبون يطلب بـ おねがいします. | The customer orders with おねがいします.
+? ばんごはん-です。 みんな-で いいます。 「___。」 | いただきます / いらっしゃいませ / おまたせしました | قبل الأكل: いただきます. | Before eating: いただきます.
+? ___-を のみます。 🥛 | ぎゅうにゅう / やさい / りんご | الحليب: ぎゅうにゅう. | Milk: ぎゅうにゅう.
+? ホ___ル 🏨 | テ / チ / ナ | الفندق: ホテル. | Hotel: ホテル.
+? レ___ン 🍋 | モ / ヨ / メ | الليمون: レモン. | Lemon: レモン.

@@ -43,6 +43,6 @@ export function lessonTranslationsProblem(error: unknown): string {
   const text = String((error as { message?: unknown } | null)?.message ?? error);
   if (/admin access required/i.test(text)) return "هاي الصفحة للإدارة بس.";
   if (/could not find|does not exist/i.test(text))
-    return "ملف قاعدة البيانات تبع ترجمة الدروس (20261228120000_translated_texts.sql) لسا ما انشغّل على Supabase. لحد ما ينشغّل، المتعلّم بأي لغة ثانية بيقرأ الشرح بالإنجليزي.";
+    return "ملف قاعدة البيانات تبع ترجمة الدروس (20261228150000_translated_texts.sql) لسا ما انشغّل على Supabase. لحد ما ينشغّل، المتعلّم بأي لغة ثانية بيقرأ الشرح بالإنجليزي.";
   return "ما قدرنا نقرأ ترجمات الدروس هلأ. جرّب كمان شوي.";
 }

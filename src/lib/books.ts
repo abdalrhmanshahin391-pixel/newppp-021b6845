@@ -2,6 +2,7 @@
 // diacritics and accents, the filters, the order, the shelves and the reading time. No React,
 // no database (books-data.ts reads and writes).
 import { foldArmenian } from "./armenian.ts";
+import { foldJapanese, japaneseText, keepKana } from "./japanese.ts";
 
 export const BOOK_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
 export type BookLevel = (typeof BOOK_LEVELS)[number];
@@ -226,8 +227,7 @@ export function toBook(
  * punctuation as spaces. The taa marbuta and alef maqsura are kept as they are written.
  */
 export function searchText(text: string): string {
-  return foldArmenian(text)
-    .normalize("NFKD")
+  return keepKana(foldJapanese(foldArmenian(text)).normalize("NFKD"))
     .replace(/[̀-ͯ]/g, "")
     .replace(/[ً-ٰٟـ]/g, "")
     .replace(/[أإآٱ]/g, "ا")
@@ -247,7 +247,8 @@ export function matchesQuery(
   const isbn = query.replace(/[^0-9Xx]/g, "").toUpperCase();
   if (isbn.length >= 10 && book.isbn && book.isbn === isbn) return true;
   const hay = ` ${searchText(`${book.title} ${book.alt_title ?? ""} ${book.author}`)}`;
-  return words.every((word) => hay.includes(` ${word}`));
+  // A Japanese title has no spaces, so a word may start anywhere in it.
+  return words.every((word) => hay.includes(japaneseText(word) ? word : ` ${word}`));
 }
 
 /** Short under 150 pages, long from 350; a book without a page count is "medium". */

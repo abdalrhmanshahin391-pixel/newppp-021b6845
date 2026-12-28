@@ -63,14 +63,14 @@ test("the Arabic and English prompts are the ones that were measured, byte for b
   assert.equal(mcqSystemPrompt(3, "en", "French"), mcqSystemPrompt(3, "en"));
 });
 
-/** Taken from the prompts before other languages were added (28 Dec 2026). */
+/** Taken from the prompts on main before other languages were added (28 Dec 2026, with Japanese). */
 const EXPECTED = {
   text: ["676efa7cad83ef3b", "676efa7cad83ef3b", "bb4536bb5827c957"],
   reply: ["5b4d74fca769bb49", "d56f205ff3ff141a"],
   helper: ["6ea0e35fa0c70df8", "292c11bbbe1ea917"],
   ask: ["50a60b3b0bbae403", "57af5d5ba9093080", "af0ec9b708ae8c44"],
-  cards: ["3244be8468f73cd5", "2ddffac2e2d1c278"],
-  mcq: ["10d53b82742e2690", "39a40fdae8031e36"],
+  cards: ["d28837a2423ed17e", "10ee774a2206750a"],
+  mcq: ["10d53b82742e2690", "76fcc6a171569464"],
   board: "dd3d455b7b6bca74",
 };
 

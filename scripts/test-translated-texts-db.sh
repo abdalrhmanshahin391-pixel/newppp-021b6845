@@ -11,8 +11,8 @@ run() { psql -v ON_ERROR_STOP=1 -q -d "${DB}" "$@"; }
 
 run -f supabase/tests/news/00_supabase_stub.sql
 run -f supabase/tests/translated-texts/00_stub.sql
-run -f supabase/migrations/20261228120000_translated_texts.sql
-run -f supabase/migrations/20261228120000_translated_texts.sql
+run -f supabase/migrations/20261228150000_translated_texts.sql
+run -f supabase/migrations/20261228150000_translated_texts.sql
 run -c "grant usage on schema public, auth to authenticated, anon, service_role;"
 run -o /dev/null -f supabase/tests/translated-texts/10_test.sql
 echo "saved translations: all checks passed"

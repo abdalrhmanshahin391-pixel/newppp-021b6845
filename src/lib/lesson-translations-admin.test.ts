@@ -34,7 +34,7 @@ test("before the SQL file has run, the card names the file", () => {
     message:
       "Could not find the function public.translation_admin_read without parameters in the schema cache",
   });
-  assert.match(missing, /20261228120000_translated_texts\.sql/);
+  assert.match(missing, /20261228150000_translated_texts\.sql/);
   assert.match(lessonTranslationsProblem({ message: "Admin access required" }), /للإدارة بس/);
   assert.doesNotMatch(lessonTranslationsProblem({ message: "fetch failed" }), /\.sql/);
   assert.doesNotMatch(lessonTranslationsProblem(null), /\.sql/);

@@ -1908,7 +1908,7 @@ cards, cube reactions, result) with the film page's stage pills and match board.
 
 Arabic readers do not know the Armenian letters yet, so an Armenian lesson can write how each text
 sounds in Latin letters under it (`barev`, `inch’pes? es.`: the question mark stays on the word that carries it), made by `src/lib/armenian.ts`, never typed
-by hand and never stored. `ArmenianSound.tsx` holds the line and its switch, for the words page, the
+by hand and never stored. `WordSound.tsx` holds the line and its switch, for the words page, the
 quiz page, the lesson conversation and its exercise window, and the study page's sheet.
 
 - **Line:** under the Armenian text, muted ink, 13–19px by the size of the text above it, always
@@ -1919,6 +1919,27 @@ quiz page, the lesson conversation and its exercise window, and the study page's
 - **Never where it gives the answer away:** the letters question, a listening question before it is
   marked, and a gap (the line reads the gap as a gap) show no sound of the answer.
 - Armenian text is never set in capitals by CSS and never slanted.
+
+### Readings above the kanji (Japanese only)
+
+Each kanji word can carry its reading in kana above it (furigana), and in units 1 to 10, while the
+kana are new, the Latin line of the section above stands under the text too (`WordSound.tsx`,
+`src/lib/japanese.ts`; the same in the study page's sheet and its PDF).
+
+- **Reading:** half the size of the text and never under 10px on tiles and options, muted ink, weight
+  500, centred over its kanji only. A text with readings gets a line height of 1.95. The reading is
+  drawn by CSS from an empty `<rt data-rt>`, so selecting, copying, a voice and the AI get the
+  sentence alone.
+- **Switch:** the same pill «اللفظ» / "Sound" for readings and Latin line together. On by default in
+  A1, A2 and B1, off in B2 and C1, kept on the device (`rita_japanese_sound`).
+- **Never where it gives the answer away:** a question about how a word is read or written shows no
+  reading until it is marked; the listening question neither.
+- **Lines:** Japanese has no spaces, so the text says where a line may break: between phrases, never
+  inside a word (`word-break: keep-all`, `overflow-wrap: anywhere` for one long word). Beginners (A1)
+  see real spaces between phrases. A tile is a phrase; an order just as right counts as right.
+- **Letters:** "Noto Sans JP" (400 to 700), our own files cut by level (`build-japanese-fonts.py`),
+  fetched only once a Japanese text shows. No capitals, no slant, no letter spacing.
+- **Voice:** a Japanese voice of the device or none, with one short note where there is none.
 
 ## Lesson exercise window
 

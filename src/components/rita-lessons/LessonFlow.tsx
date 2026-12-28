@@ -9,8 +9,14 @@ import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { explainTexts, wanted } from "./seen-texts";
 import { taughtOf } from "@/lib/translate/units";
 import { LessonCardSave } from "./LessonCardSave";
-import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "./ArmenianSound";
-import { armenianText } from "@/lib/armenian";
+import {
+  ReadText,
+  SoundLine,
+  soundLanguage,
+  SoundSwitch,
+  useWordSound,
+  WordSounds,
+} from "./WordSound";
 import { talkLessonCards, type LessonCard, type SeenLessonPart } from "@/lib/lesson-cards";
 
 type PickText = <T>(ar: T, en: T) => T;
@@ -34,7 +40,7 @@ export function LessonFlow({
   const view = run.view;
   const step = run.step;
   const cards = useSeenLessonCards(run);
-  const armenian = useArmenianSound(view?.title);
+  const sound = useWordSound(view?.title, soundLanguage(view?.title));
   if (!view || !step) return null;
   const english = learner === "en";
   const { texts } = run;
@@ -46,14 +52,9 @@ export function LessonFlow({
       className="flex flex-col gap-4"
       aria-label={t("الدرس", "Lesson")}
     >
-      {armenianText(view.title ?? "") && (
+      {sound.language && (
         <div className="flex">
-          <SoundSwitch
-            on={armenian.on}
-            onToggle={armenian.toggle}
-            label={t("اللفظ", "Sound")}
-            hint={t("الكلمات بحروف لاتينية", "The words in Latin letters")}
-          />
+          <SoundSwitch sound={sound} t={t} />
         </div>
       )}
       <SectionTrail step={step} />
@@ -91,9 +92,9 @@ export function LessonFlow({
         </article>
       )}
       {step.phase === "explain" && (
-        <ArmenianSounds on={armenian.on && view.language === "hy"}>
+        <WordSounds sound={sound}>
           <ExplainCard step={step} run={run} callActive={callActive} />
-        </ArmenianSounds>
+        </WordSounds>
       )}
       {(step.phase === "guided" ||
         step.phase === "practice" ||
@@ -243,7 +244,9 @@ function ExplainCard({
       </h2>
       {!english && section.title_ar && (
         <p className="text-[15px] font-semibold text-[var(--pp-muted)]">
-          <bdi dir="ltr">{section.title}</bdi>
+          <bdi dir="ltr">
+            <ReadText text={section.title} />
+          </bdi>
         </p>
       )}
       {waiting ? (
@@ -260,7 +263,7 @@ function ExplainCard({
             {explain.table.map((row) => (
               <tr key={`${row.left}-${row.right}`}>
                 <th scope="row">
-                  {row.left}
+                  <ReadText text={row.left} />
                   <SoundLine text={row.left} />
                 </th>
                 <td>{texts.say(row.right)}</td>
@@ -274,7 +277,7 @@ function ExplainCard({
           {explain.examples.map((example) => (
             <li key={example.text} className="rita-lesson-example">
               <span dir="ltr" lang="en" className="self-start font-semibold">
-                {example.text}
+                <ReadText text={example.text} />
                 <SoundLine text={example.text} />
               </span>
               {texts.say(example.note_ar, example.note_en) && (

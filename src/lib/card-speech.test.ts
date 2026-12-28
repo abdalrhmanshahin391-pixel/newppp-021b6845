@@ -57,3 +57,12 @@ test("an Armenian card says its Armenian side, also beside the meaning", () => {
   assert.equal(cardSpeech({ front: "տուն = بيت", back: "بيت" }, "hy")?.text, "տուն");
   assert.equal(cardSpeech({ front: "the house", back: "տունը" }, "hy")?.text, "տունը");
 });
+
+test("a Japanese card says its Japanese side, also beside the meaning", () => {
+  assert.deepEqual(cardSpeech({ front: "図書館", back: "مكتبة" }, "ja"), {
+    text: "図書館",
+    language: "ja",
+  });
+  assert.equal(cardSpeech({ front: "いけ = بركة", back: "بركة" }, "ja")?.text, "いけ");
+  assert.equal(cardSpeech({ front: "the station", back: "駅" }, "ja")?.text, "駅");
+});

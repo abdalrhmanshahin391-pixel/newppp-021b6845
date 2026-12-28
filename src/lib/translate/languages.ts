@@ -252,6 +252,10 @@ const NOTES: Record<string, string> = {
   qu: "Southern Quechua, in the standard spelling of Peru and Bolivia.",
 };
 
+/** Written with letters Japanese shares (Japanese, Chinese, Cantonese): such a text may be the reader's own. */
+export const sharesJapaneseLetters = (code: string | null | undefined): boolean =>
+  /^(?:japanese|han)$/.test(spokenLanguage(code ?? "")?.script ?? "");
+
 /** "es" for "es-mx": two forms of one language, so its speakers are not taught it. */
 export const baseCode = (code: string) => code.split("-")[0];
 

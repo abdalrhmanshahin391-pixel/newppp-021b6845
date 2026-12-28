@@ -1,6 +1,6 @@
 /**
  * Translates texts of the site once and keeps them (translated_texts,
- * 20261228120000_translated_texts.sql). The learner who opens something first waits for the model a
+ * 20261228150000_translated_texts.sql). The learner who opens something first waits for the model a
  * moment; everyone after them reads what was kept. The learner's Emith requests are not touched.
  *
  *   take   what is kept already, and which of the missing texts this request is to translate: a

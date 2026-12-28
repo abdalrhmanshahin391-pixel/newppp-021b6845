@@ -4,8 +4,14 @@
 // The look follows docs in DESIGN.md ("Guides"): ink titles, the site blue for headings and the
 // taught term, soft tinted cards, and the Uzywa mark with the name at the top right.
 import { armenianText, soundLine } from "../armenian.ts";
+import { japaneseSoundLine, japaneseText, readPieces } from "../japanese.ts";
+import { JAPANESE_FONTS } from "../japanese-fonts.ts";
 import { BRAND_NAME, UZYRA_MARK_PATHS, UZYRA_MARK_VIEWBOX } from "../brand.ts";
-import { spokenLanguage, type SpokenLanguage } from "../translate/languages.ts";
+import {
+  sharesJapaneseLetters,
+  spokenLanguage,
+  type SpokenLanguage,
+} from "../translate/languages.ts";
 import { sectionId } from "./guide-blocks.ts";
 import {
   guideSlides,
@@ -52,6 +58,13 @@ export type GuideHtmlOptions = {
     late: ReadonlySet<string>;
     waiting?: boolean;
   } | null;
+  /**
+   * Japanese: Latin letters under the texts too, for the first units (see `sound`). Whether they and the
+   * readings above the kanji show is the reader's choice: `data-sounds` on the page.
+   */
+  latin?: boolean;
+  /** The page opens with the sound showing: for printing, where nobody can turn it on. */
+  sounds?: boolean;
 };
 
 /** Attributes naming a piece of the guide; nothing unless anchors are on and the piece has text. */
@@ -85,9 +98,13 @@ type Words = (piece: string, markup: string) => string;
 function wordsFor(reader: GuideHtmlOptions["reader"]): Words {
   const language = reader ? spokenLanguage(reader.code) : null;
   if (!reader || !language) return (_, markup) => inline(markup);
-  // In a right-to-left line, the taught words and the numbers keep their own order.
+  // In a right-to-left line, the taught words and the numbers keep their own order. A Japanese or
+  // Chinese reader's own text is not drawn as Japanese to learn (its font, its readings).
   const say = (markup: string) =>
-    language.rtl ? runsHtml(parseMarkup(markup), isolateTaught) : inline(markup);
+    runsHtml(
+      parseMarkup(markup),
+      language.rtl ? isolateTaught : sharesJapaneseLetters(language.code) ? written : undefined,
+    );
   return (piece, markup) => {
     const own = reader.own.get(piece);
     if (own === "whole") return say(markup);
@@ -114,7 +131,7 @@ function keepTogether(escaped: string): string {
 }
 
 const LATIN_RUN =
-  /[-+]?[A-Za-z0-9Ա-և][A-Za-z0-9Ա-և'’+/-]*(?:\s+(?:[/+-]\s+)?[A-Za-z0-9Ա-և][A-Za-z0-9Ա-և'’+/-]*)*/g;
+  /[-+]?[A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff][A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff'’+/-]*(?:\s+(?:[/+-]\s+)?[A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff][A-Za-z0-9Ա-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff'’+/-]*)*/g;
 
 /**
  * The same in a learner's right-to-left page: from the first taught letter to the last one before
@@ -139,7 +156,45 @@ function isolateLatin(text: string, runs: RegExp = LATIN_RUN): string {
   return html + escapeHtml(text.slice(end));
 }
 
-const plain = (text: string) => keepTogether(escapeHtml(text));
+/** A stretch of Japanese with the signs written in and around it. */
+const JAPANESE_RUN =
+  /[「『（〜…]*[0-9]*[\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff][0-9 \u200b\u3001-\u3011\u301c\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff…！（）？：]*/g;
+
+/**
+ * Japanese in its own font and with the reading of its kanji. The letters of a reading are the
+ * stylesheet's (`data-rt`), so what a learner selects, and what the names of the pieces stand for, is the
+ * text alone. The table of readings has to be there already (loadReadings); without it the text is plain.
+ */
+function japaneseHtml(text: string): string {
+  const pieces = readPieces(text);
+  let place = 0;
+  const marks = pieces.map((piece) => {
+    const from = place;
+    place += piece.text.length;
+    return { ...piece, from, to: place };
+  });
+  const part = (from: number, to: number) =>
+    marks
+      .filter((mark) => mark.from < to && mark.to > from)
+      .map((mark) => {
+        const value = escapeHtml(text.slice(Math.max(from, mark.from), Math.min(to, mark.to)));
+        return mark.reading && mark.from >= from && mark.to <= to
+          ? `<ruby>${value}<rt data-rt="${mark.reading}"></rt></ruby>`
+          : value;
+      })
+      .join("");
+  let html = "";
+  let end = 0;
+  for (const match of text.matchAll(JAPANESE_RUN)) {
+    html += keepTogether(escapeHtml(text.slice(end, match.index)));
+    end = match.index + match[0].length;
+    html += `<span class="ja" lang="ja">${part(match.index, end)}</span>`;
+  }
+  return html + keepTogether(escapeHtml(text.slice(end)));
+}
+
+const written = (text: string) => keepTogether(escapeHtml(text));
+const plain = (text: string) => (japaneseText(text) ? japaneseHtml(text) : written(text));
 
 function runsHtml(runs: Run[], write: (text: string) => string = plain): string {
   return runs
@@ -155,13 +210,18 @@ function runsHtml(runs: Run[], write: (text: string) => string = plain): string 
 
 const inline = (input: string) => runsHtml(parseMarkup(input));
 
+/** Set for one guide while it is drawn (renderGuideHtml): Latin letters under its Japanese. */
+let latinLines = false;
+
 /**
- * How an Armenian text is said, kept beside it as an attribute: SOUND_CSS writes it under the text
- * when the reader asks for it (`data-sounds` on the page), so it is never part of what is selected.
- * An example may go on in another language after a dash; only its Armenian is said.
+ * How an Armenian text (or a beginner's Japanese one) is said, kept beside it as an attribute: the
+ * stylesheet writes it under the text when the reader asks for it (`data-sounds` on the page), so it is
+ * never part of what is selected. An example may go on in another language after a dash; only the
+ * language learned is said.
  */
 function sound(value: string): string {
-  const said = soundLine(plainText(value).split(" — ")[0]);
+  const text = plainText(value).split(" — ")[0];
+  const said = japaneseText(text) ? (latinLines ? japaneseSoundLine(text) : "") : soundLine(text);
   return said ? ` data-sound="${escapeHtml(said)}"` : "";
 }
 
@@ -376,6 +436,10 @@ ul.rules .ex{font-size:10pt;color:var(--body);margin-top:2pt}
 .slide-no{display:inline-block;min-width:26pt;margin-right:5pt;color:var(--blue);font-size:10pt;letter-spacing:.04em}`;
 }
 
+/** The line that says how a text is said (see `sound`). */
+const SOUND_CSS = `html[data-sounds] [data-sound]::after{content:attr(data-sound);display:block;margin-top:1px;font-style:normal;font-weight:400;font-size:.92em;color:var(--muted)}
+`;
+
 /**
  * Armenian guides: its letters in the site's Armenian font, in every family the sheet uses; no
  * capitals made from small letters (that would write և the old way, ԵՒ) and no slanting; and the
@@ -401,11 +465,31 @@ const armenianCss = (base: string) =>
     .join("")}
 .head h1,.pill{text-transform:none}
 .ex{font-style:normal}
-html[data-sounds] [data-sound]::after{content:attr(data-sound);display:block;margin-top:1px;font-style:normal;font-weight:400;font-size:.92em;color:var(--muted)}
-`;
+${SOUND_CSS}`;
+
+/**
+ * Japanese guides: its letters in the site's Japanese font, lines that break between phrases, no
+ * slanting, and the readings above the kanji (see `japaneseHtml`), with room for them.
+ */
+const japaneseCss = (base: string) =>
+  `${JAPANESE_FONTS.map(
+    ({ file, range }) =>
+      `@font-face{font-family:"Noto Sans JP";font-weight:400 700;font-style:normal;src:url("${base}${file}") format("woff2");unicode-range:${range}}`,
+  ).join("")}
+.ja{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic","Noto Sans CJK JP",sans-serif;font-style:normal;letter-spacing:0;line-break:strict;overflow-wrap:anywhere;word-break:keep-all}
+.head h1,.pill{text-transform:none}
+.ex{font-style:normal}
+ruby{ruby-align:center;ruby-position:over}
+rt{font-size:.52em;font-weight:500;line-height:1.2;color:var(--muted)}
+rt::after{content:attr(data-rt)}
+html:not([data-sounds]) rt{display:none}
+html[data-sounds] :is(td,.ex,.rule,.intro,.callout,h1,h2,h3):has(ruby){line-height:1.95}
+${SOUND_CSS}`;
 
 export function renderGuideHtml(content: GuideContent, options: GuideHtmlOptions = {}): string {
   const base = options.fontBase ?? "fonts/";
+  latinLines = options.latin ?? false;
+  const everything = JSON.stringify(content);
   const name = namer(Boolean(options.anchors), options.reader);
   const words = wordsFor(options.reader);
   const footer = `${BRAND_NAME} · Grammar guide${options.draft === false ? "" : " · draft for review"}`;
@@ -422,8 +506,10 @@ export function renderGuideHtml(content: GuideContent, options: GuideHtmlOptions
     : "";
   const styles =
     css(base, escapeCssString(footer)) +
-    (armenianText(JSON.stringify(content)) ? armenianCss(base) : "") +
+    (armenianText(everything) ? armenianCss(base) : "") +
     (options.screen ? SCREEN_CSS : "") +
+    // After the screen's own line heights, which leave no room for readings.
+    (japaneseText(everything) ? japaneseCss(base) : "") +
     readerCss(options.reader) +
     (options.screen && options.reveal ? REVEAL_CSS : "");
   // Slides, like the pages of a book: printed, each starts a new page; on screen the study page
@@ -444,7 +530,7 @@ ${last ? `${callout}\n${arabic}` : ""}
   const body = `<header class="head"><h1${name("t", "t", content.title)}>${words("t", content.title)}</h1><div class="brand" role="img" aria-label="${BRAND_NAME}">${markSvg}<span aria-hidden="true">UZYW${wordmarkA}</span></div></header>
 ${slideHtml}`;
   return `<!doctype html>
-<html lang="en" dir="ltr"><head><meta charset="utf-8">${policy}<title>${escapeHtml(content.title)}</title><style>${styles}</style></head><body>
+<html lang="en" dir="ltr"${options.sounds ? " data-sounds" : ""}><head><meta charset="utf-8">${policy}<title>${escapeHtml(content.title)}</title><style>${styles}</style></head><body>
 ${options.screen ? `<main class="sheet">${body}</main>` : body}
 </body></html>`;
 }

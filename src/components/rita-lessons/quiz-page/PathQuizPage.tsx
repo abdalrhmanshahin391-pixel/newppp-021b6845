@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/legacy-client";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
+import { asksReading } from "@/lib/japanese";
 import { ASK_REST_AT, FIRST_ITEMS, twoLines } from "@/lib/translate/units";
 import { RitaCube } from "@/components/rita-study/RitaCube";
 import {
@@ -29,12 +30,18 @@ import {
 } from "@/components/rita-study/tech-sound";
 import { LessonCardSave } from "@/components/rita-lessons/LessonCardSave";
 import { quizCards } from "@/lib/lesson-cards";
-import { ArmenianSounds, SoundLine, SoundSwitch, useArmenianSound } from "../ArmenianSound";
+import {
+  NoSoundWhen,
+  ReadText,
+  SoundLine,
+  SoundSwitch,
+  useWordSound,
+  WordSounds,
+} from "../WordSound";
 import { optionsShown, wanted, wantedOptions, type Wanted } from "../seen-texts";
 import { textLanguage } from "../text-language";
 import { EXPLANATION_MS, QUESTION_MS, useSeenTexts, type SeenTexts } from "../useSeenTexts";
 import { useStopTitle, type StopName } from "../useStopTitle";
-import { armenianText } from "@/lib/armenian";
 import "./path-quiz-page.css";
 
 type Question = { stem: string; options: string[] };
@@ -140,7 +147,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
 
   const BackIcon = ar ? ArrowRight : ArrowLeft;
   const questions = quiz.data?.questions ?? [];
-  const armenian = useArmenianSound(stop.data?.title);
+  const said = useWordSound(stop.data?.title, stop.data?.language);
 
   return (
     <main className="edith-premium pqp" dir={ar ? "rtl" : "ltr"}>
@@ -157,14 +164,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
         <p className="pqp-name" dir="auto">
           {title || t("Quiz", "اختبار")}
         </p>
-        {questions.some((q) => armenianText(q.stem)) && (
-          <SoundSwitch
-            on={armenian.on}
-            onToggle={armenian.toggle}
-            label={t("Sound", "اللفظ")}
-            hint={t("The words in Latin letters", "الكلمات بحروف لاتينية")}
-          />
-        )}
+        <SoundSwitch sound={said} t={(arabic, english) => t(english, arabic)} />
         <button
           type="button"
           className="pqp-icon"
@@ -204,7 +204,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
           t={t}
         />
       ) : (
-        <ArmenianSounds on={armenian.on && stop.data?.language === "hy"}>
+        <WordSounds sound={said}>
           <Round
             key={`${quiz.data.version}-${run}`}
             itemId={itemId}
@@ -216,7 +216,7 @@ export function PathQuizPage({ itemId }: { itemId: string }) {
             onRetry={() => setRun((n) => n + 1)}
             onBack={back}
           />
-        </ArmenianSounds>
+        </WordSounds>
       )}
     </main>
   );
@@ -462,9 +462,9 @@ function Round({
         {pending ? (
           <QuestionSkeleton />
         ) : (
-          <>
+          <NoSoundWhen when={asksReading(asked.stem) && !mark}>
             <h1 className="pqp-question" dir="auto">
-              {q.stem}
+              <ReadText text={q.stem} written={asked.stem} />
               <SoundLine text={q.stem} />
             </h1>
 
@@ -500,7 +500,7 @@ function Round({
                   >
                     <span className="pqp-key">{LETTERS[i]}</span>
                     <span className="pqp-text" dir="auto">
-                      {body}
+                      <ReadText text={body} written={asked.options[i]} />
                       <SoundLine text={body} />
                     </span>
                     {state === "right" && (
@@ -517,7 +517,7 @@ function Round({
                 );
               })}
             </div>
-          </>
+          </NoSoundWhen>
         )}
         {error && (
           <p className="pqp-error" role="alert" dir="auto">
@@ -538,7 +538,8 @@ function Round({
                 <strong>{right ? t("Right!", "صح!") : t("Not this time", "مش هالمرة")}</strong>
                 {!right && (
                   <p dir="auto">
-                    {t("The answer:", "الجواب الصح:")} {q.options[mark.answer]}
+                    {t("The answer:", "الجواب الصح:")}{" "}
+                    <ReadText text={q.options[mark.answer]} written={asked.options[mark.answer]} />
                   </p>
                 )}
                 {waiting(explanationTexts(code, mark.explanation)) ? (
@@ -666,14 +667,22 @@ function Result({
             {wrong.map(({ m, i }) => (
               <li key={i}>
                 <p className="pqp-review-q" dir="auto">
-                  {questions[i].stem}
+                  <ReadText text={questions[i].stem} written={quiz.questions[i].stem} />
                   <SoundLine text={questions[i].stem} />
                 </p>
                 <p className="pqp-review-line" data-state="wrong" dir="auto">
-                  <X size={16} aria-hidden="true" /> {questions[i].options[m.choice]}
+                  <X size={16} aria-hidden="true" />{" "}
+                  <ReadText
+                    text={questions[i].options[m.choice]}
+                    written={quiz.questions[i].options[m.choice]}
+                  />
                 </p>
                 <p className="pqp-review-line" data-state="right" dir="auto">
-                  <Check size={16} aria-hidden="true" /> {questions[i].options[m.answer]}
+                  <Check size={16} aria-hidden="true" />{" "}
+                  <ReadText
+                    text={questions[i].options[m.answer]}
+                    written={quiz.questions[i].options[m.answer]}
+                  />
                 </p>
                 {m.explanation && (
                   <p

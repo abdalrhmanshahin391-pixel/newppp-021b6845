@@ -397,3 +397,24 @@ test("a taught phrase inside the English copy may stay; an English gloss may not
   const term = unit("فاعل واحد: مصدر.", { en: "One subject: infinitive." });
   assert.equal(translationProblem(term, "एक कर्ता: infinitive।", hi), "script");
 });
+
+test("Japanese keeps its words, one sign long or without spaces, and loses its unseen signs", () => {
+  const kept = (text: string) => text.replaceAll("|", "\u200b");
+  const colour = unit(kept("وبعضها أسماء تحتاج の: みどり|の かさ، ちゃいろ|の かばん."), {
+    en: kept("Others are nouns and need の: みどり|の かさ, ちゃいろ|の かばん."),
+  });
+  const good = "कुछ संज्ञाएँ हैं और उनके साथ の लगता है: みどりの かさ, ちゃいろの かばん.";
+  assert.equal(translationProblem(colour, good, hindi), null);
+  assert.equal(translationProblem(colour, good.replaceAll("の", ""), hindi), "words");
+  assert.equal(translationProblem(colour, good.replace("みどり", "midori"), hindi), "words");
+  // Joined, as Japanese is written.
+  assert.equal(
+    translationProblem(colour, good.replace("みどりの かさ", "みどりのかさ"), hindi),
+    null,
+  );
+  const asked = JSON.stringify(translationRequest([colour], hindi, "Japanese").messages);
+  assert.ok(!asked.includes("\u200b") && asked.includes("みどりの かさ"));
+  // Khmer keeps the unseen signs that let its own lines break.
+  const khmer = "ខ្ញុំ\u200bរៀន";
+  assert.equal(readTranslations(JSON.stringify({ 1: khmer }), 1)[0], khmer);
+});
