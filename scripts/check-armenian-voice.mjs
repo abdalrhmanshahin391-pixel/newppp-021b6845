@@ -161,7 +161,7 @@ for (const [name, engine, device] of DEVICES) {
     await tab.waitForFunction(
       () =>
         new Set(window.__plays.map(([, src]) => src)).size > (window.__silent ? 0 : 1) ||
-        /ما قدرنا|115/.test(document.querySelector(".st-listen-note").textContent),
+        /ما قدرنا|واي فاي/.test(document.querySelector(".st-listen-note").textContent),
       null,
       { timeout: limit, polling: 20 },
     );
@@ -281,7 +281,7 @@ for (const [name, engine, device] of DEVICES) {
       window.__heard = { heard, wait: (start - from) / 1000 };
     };
   }, "ծիրանենի");
-  await tab.waitForTimeout(8000);
+  await kept(tab, 9);
   await tab.locator("#phrase").click();
   got.phrase = await (await tab.waitForFunction(() => window.__heard)).jsonValue();
   assert.ok(got.phrase.heard, `${name}: a tapped word is heard`);

@@ -83,7 +83,7 @@ export function prepareVoice(
   if (known) return known;
   const job = recorded(text, lang).then(async (clip) => {
     if (clip) return clip;
-    // An Armenian recording that did not come this once is not worth 115 MB.
+    // An Armenian recording that did not come this once is not worth the voice's 89 MB.
     const missed = lang === "hy" && (await recordedAt(text, lang)) !== null;
     return made(text, lang, bring && !missed);
   });

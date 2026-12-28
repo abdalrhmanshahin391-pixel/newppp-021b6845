@@ -21,8 +21,8 @@ function noVoice(language: string, say: (ar: string, en: string) => string): str
     );
   if (voiceTrouble() === "line")
     return say(
-      "الصوت الأرميني ملف كبير (115 ميجا)، فما نزّلناه على بيانات التلفون. افتح البطاقات مرة على واي فاي وبيضل على جهازك.",
-      "The Armenian voice is a big file (115 MB), so we did not fetch it over mobile data. Open the cards once on Wi-Fi and it stays on your device.",
+      "الصوت الأرميني ملف كبير (89 ميجا)، فما نزّلناه على بيانات التلفون. افتح البطاقات مرة على واي فاي وبيضل على جهازك.",
+      "The Armenian voice is a big file (89 MB), so we did not fetch it over mobile data. Open the cards once on Wi-Fi and it stays on your device.",
     );
   return say(
     "ما قدرنا نجهّز صوت هاي الكلمة على جهازك. جرّب كمان شوي.",
