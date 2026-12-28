@@ -104,8 +104,16 @@ function theDictionary(lang: VoiceLang): Promise<Dictionary> {
   return dictionary;
 }
 
+const coming = new Map<string, Promise<unknown>>();
 /** One file of the model: from this device when it was fetched before. */
 async function piece(address: string): Promise<ArrayBuffer> {
+  // The same piece may be on its way for later (fetchVoice): it is not asked for twice.
+  await coming.get(address)?.catch(() => undefined);
+  const job = readPiece(address);
+  coming.set(address, job);
+  return job.finally(() => coming.delete(address));
+}
+async function readPiece(address: string): Promise<ArrayBuffer> {
   const store = "caches" in self ? await caches.open(MODEL_CACHE).catch(() => null) : null;
   const kept = await store?.match(address);
   if (kept) return kept.arrayBuffer();
@@ -116,15 +124,29 @@ async function piece(address: string): Promise<ArrayBuffer> {
   return data;
 }
 
-async function openVoice(lang: VoiceLang, progress: (share: number) => void): Promise<Voice> {
+type About = Omit<Voice, "session"> & { bytes: number };
+async function aboutVoice(lang: VoiceLang): Promise<About> {
   const response = await fetch(`${ENGINE}/${lang}.json`);
   if (!response.ok) throw new Error(`voice model ${response.status}`);
-  const about = (await response.json()) as {
-    bytes: number;
-    vocab: Record<string, number>;
-    style: number[][];
-    scale: number;
-  };
+  return (await response.json()) as About;
+}
+
+/** Puts the voice's files on this device and holds none of them; one at a time, behind everything else. */
+async function fetchVoice(lang: VoiceLang): Promise<void> {
+  if (!("caches" in self)) return;
+  const store = await caches.open(MODEL_CACHE);
+  const { bytes } = await aboutVoice(lang);
+  for (let from = 0; from < bytes; from += PIECE) {
+    const address = modelUrl(lang, from, Math.min(from + PIECE, bytes) - 1);
+    if (await store.match(address)) continue;
+    await piece(address);
+    // Nothing is kept on this device: fetching the rest would be for nothing.
+    if (!(await store.match(address))) return;
+  }
+}
+
+async function openVoice(lang: VoiceLang, progress: (share: number) => void): Promise<Voice> {
+  const about = await aboutVoice(lang);
   const model = new Uint8Array(about.bytes);
   let next = 0;
   let got = 0;
@@ -206,6 +228,7 @@ async function make(request: MakerRequest): Promise<void> {
 let queue = Promise.resolve();
 self.addEventListener("message", (event: MessageEvent<MakerRequest>) => {
   const request = event.data;
+  if (request.fetch) return void fetchVoice(request.lang).catch(() => undefined);
   queue = queue.then(() =>
     make(request).catch((error: unknown) =>
       reply({ id: request.id, kind: "failed", reason: String(error).slice(0, 200) }),

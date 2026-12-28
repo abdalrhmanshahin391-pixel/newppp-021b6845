@@ -176,12 +176,14 @@ for (const [name, engine, device] of DEVICES) {
     tab.waitForFunction(() => !document.querySelector(".st-listen[data-playing]"), null, {
       timeout: 60_000,
     });
-  const kept = (tab, n) =>
-    tab.waitForFunction(
-      async (n) => (await (await caches.open("uzywa-made-voice-v1")).keys()).length >= n,
-      n,
-      { timeout: 120_000, polling: 100 },
-    );
+  const kept = async (tab, n) => {
+    const until = Date.now() + 120_000;
+    const count = async () => (await (await caches.open("uzywa-made-voice-v1")).keys()).length;
+    while ((await tab.evaluate(count)) < n) {
+      assert.ok(Date.now() < until, `${name}: ${n} words were made`);
+      await tab.waitForTimeout(100);
+    }
+  };
   const got = {};
 
   // The first visit ever: the voice comes to the device while the card is on the screen.

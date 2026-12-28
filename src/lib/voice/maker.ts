@@ -152,6 +152,22 @@ export async function bringVoice(lang: VoiceLang): Promise<boolean> {
   return here;
 }
 
+let sentFor = false;
+/**
+ * Fetches the voice's files ahead of time, on a page where its language is learned and nothing else
+ * on the device can say it. It is opened only when a text needs it, so this costs no memory.
+ */
+export function fetchEarly(lang: string | null | undefined): void {
+  if (sentFor || lang !== "hy") return;
+  sentFor = true;
+  // A moment later: the page itself comes first, and the browser's list of voices comes late.
+  setTimeout(() => {
+    if (!onlyThisVoice(lang) || voiceTrouble()) return;
+    const request: MakerRequest = { id: 0, lang, text: null, fetch: true };
+    theWorker()?.postMessage(request);
+  }, 3000);
+}
+
 const address = (text: string, lang: VoiceLang) => `/__made-voice/v1/${lang}/${textKey(text)}`;
 
 async function kept(text: string, lang: VoiceLang): Promise<MadeClip | null> {

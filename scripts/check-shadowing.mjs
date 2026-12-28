@@ -46,6 +46,7 @@ const FIXTURES = {
   maker: `export function hurryClip(){}
 export const onlyThisVoice=()=>false;
 export const voiceTrouble=()=>null;
+export const fetchEarly=()=>{};
 export async function makeClip(text,lang,bring){if(bring!==false)window.__bring=true;return null}
 export function bringVoice(){}
 export function watchDownload(tell){window.__download=tell;tell(null);return ()=>{}}`,

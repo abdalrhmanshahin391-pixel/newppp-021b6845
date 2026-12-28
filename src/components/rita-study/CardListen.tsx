@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Volume2 } from "lucide-react";
 import { learnerText } from "@/lib/learner-language";
 import { restAudio } from "@/lib/voice/audio";
-import { voiceTrouble, watchDownload } from "@/lib/voice/maker";
+import { fetchEarly, voiceTrouble, watchDownload } from "@/lib/voice/maker";
 import { getReady, hearCard } from "./card-voice";
 import "./card-listen.css";
 
@@ -59,6 +59,7 @@ export function CardListen({
   const [share, setShare] = useState<number | null>(null);
   useEffect(() => watchDownload(setShare), []);
   const coming = next.join("\n");
+  useEffect(() => fetchEarly(language), [language]);
   useEffect(() => getReady([text, ...coming.split("\n")], language), [text, coming, language]);
   // What is being said now, and how to give the sound back after it.
   const now = useRef<{ stop: AbortController; done: () => void } | null>(null);
