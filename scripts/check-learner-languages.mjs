@@ -144,7 +144,7 @@ const all=${JSON.stringify(LANGUAGES)};
 export const LANGUAGES_QUERY_KEY=['learning-languages'];export const VOICE_SESSION_ERROR='voice-session-active';
 export const useLanguageRegistry=()=>({all,enabled:all,fromDb:true,isLoading:false,refetch(){}});
 export const useLearningLanguage=()=>({code:'de',language:all[1],languages:all,pending:null,error:null,ready:true,needsChoice:false,setLanguage:async()=>true});`,
-  "word-voice": `export const freeVoiceOf=()=>null,prepareWord=()=>{},sayWord=async()=>{},stopWordVoice=()=>{};`,
+  "word-voice": `export const freeVoiceOf=()=>null,wordsHeard=async()=>true,prepareWord=()=>{},sayWord=async()=>{},stopWordVoice=()=>{};`,
   "@/components/rita-lessons/LessonCardSave": `export const LessonCardSave=()=>null;`,
 };
 
