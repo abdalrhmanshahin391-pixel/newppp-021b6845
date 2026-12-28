@@ -40,7 +40,7 @@ test("no Armenian word is taught in two stops, and none carries an article or a 
     }
 });
 
-test("every word, example and sentence of the words stops is recorded", () => {
+test("every word, example and sentence of the words stops is recorded, but for two", () => {
   const list = new URL("../../public/voice/hy.txt", import.meta.url);
   const clips = readClips(readFileSync(list, "utf8"));
   const silent = stops
@@ -49,7 +49,10 @@ test("every word, example and sentence of the words stops is recorded", () => {
       ...(stop.sentences ?? []).map((sentence) => sentence.text),
     ])
     .filter((text) => !clips.has(textKey(text).slice(0, KEY_LETTERS)));
-  assert.deepEqual(silent, [], "record them with scripts/voice-library/armenian");
+  // Both listeners heard another word in every reading of these two: the learner's device says them.
+  const byDevice = ["աճ", "ոճ"];
+  const left = [...new Set(silent)].filter((text) => !byDevice.includes(text));
+  assert.deepEqual(left, [], "record them with scripts/voice-library/armenian");
 });
 
 test("Armenian is written with its own signs and today's spelling", () => {
