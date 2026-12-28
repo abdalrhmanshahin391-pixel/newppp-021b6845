@@ -80,6 +80,11 @@ const result = await build({
             return { contents: "export const PhraseDialog=()=>null;" };
           if (path === "@tanstack/react-start")
             return { contents: "export const useServerFn=f=>f;" };
+          // An Arabic reader's lesson needs no translation: nothing is asked for here.
+          if (path.endsWith("translate.functions"))
+            return {
+              contents: "export const translateSite=async()=>({texts:{},missing:0});",
+            };
           const names = [
             "studyGuideDownload",
             "studyBoardStep",
