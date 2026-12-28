@@ -298,7 +298,7 @@ export function CreditsMeter({
           ? tr("Talk with Uzywa and get more from Emith", "احكِ مع Uzywa وخذ أكثر من Emith")
           : freeOver
             ? tr("Your free start is used up", "خلصت بدايتك المجانية")
-            : tr("Everything is open for you", "كل إشي مفتوح إلك")}
+            : tr("Lessons, books and games are open", "الدروس والكتب والألعاب مفتوحة إلك")}
       </p>
       <p className="uz-usage-sub">
         {freeStart

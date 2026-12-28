@@ -323,12 +323,12 @@ try {
     const freeCard = (await page.locator(".pr-plan").first().innerText()).replace(/\s+/g, " ");
     assert.match(freeCard, /10 min/, "the free minutes");
     assert.match(freeCard, /15 Emith requests to try/, "the free requests");
-    assert.match(freeCard, /Every lesson, book and game is open/);
+    assert.match(freeCard, /Lessons, books and games are open/);
     assert.match(freeCard, /given once and don't renew/);
     assert.doesNotMatch(freeCard, /open with a paid plan|requests a month/);
     assert.match(
       (await page.locator(".pr-faq").textContent()) ?? "",
-      /A free account opens every lesson, book and game, with 10 min of calls and 15 Emith requests to try\. They are given once per account/,
+      /A free account opens the lessons, books and games, with 10 min of calls and 15 Emith requests to try\. They are given once per account/,
     );
     assert.match((await page.locator(".pr-compare").textContent()) ?? "", /15 once/);
     // The page is dark and the plan text is light.

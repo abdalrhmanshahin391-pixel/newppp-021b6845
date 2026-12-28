@@ -166,7 +166,7 @@ const INCLUDED = [
 
 /** The free account opens everything, with minutes and requests given once to try them. */
 const FREE_OPEN = [
-  "Every lesson, book and game is open",
+  "Lessons, books and games are open",
   "Your own flashcards and word lists",
   "Free minutes and requests are given once and don't renew",
 ];
@@ -292,7 +292,7 @@ const QUESTIONS: {
     a: "",
     free: (plan) =>
       plan?.services_open
-        ? `Yes. A free account opens every lesson, book and game, with ${callTime(plan).value} of calls and ${groqRequests(plan)} Emith requests to try. They are given once per account and don't come back. When they run out, books and lessons stay open; calls and Emith's answers need a plan.`
+        ? `Yes. A free account opens the lessons, books and games, with ${callTime(plan).value} of calls and ${groqRequests(plan)} Emith requests to try. They are given once per account and don't come back. When they run out, books and lessons stay open; calls and Emith's answers need a plan. Books sold on their own are bought separately, with or without a plan.`
         : "You can sign up for free and look around every service and lesson. Opening a lesson, a book, a call or any of the study tools needs a paid plan.",
   },
   {

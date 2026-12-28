@@ -562,13 +562,13 @@ try {
     free: { plan: null, chip: "22", emith: false, time: false, plans: true },
     start: {
       ...{ plan: null, chip: "6 min", emith: false, time: false, plans: true },
-      says: /Everything is open for you[\s\S]*Free, once per account/,
+      says: /Lessons, books and games are open[\s\S]*Free, once per account/,
       never: /Renews|Back on|used up/,
     },
     spent: {
       ...{ plan: null, chip: "0 min", emith: false, time: false, plans: true },
       says: /Your free start is used up[\s\S]*Books and lessons stay open/,
-      never: /Renews|Back on|Everything is open/,
+      never: /Renews|Back on|games are open/,
     },
   };
   const usageLook = (page) =>
