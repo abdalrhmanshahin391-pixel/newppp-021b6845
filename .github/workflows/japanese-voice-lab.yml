@@ -1,0 +1,36 @@
+name: Japanese voice, lab
+# Temporary: tries free Japanese voices on GitHub's machines. Its output is only the log. Never merged.
+on:
+  push:
+    branches: [claude/japanese-voice-ob93kc]
+    paths: [experiments/japanese-voice/lab.json, .github/workflows/japanese-voice-lab.yml]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      jobs: ${{ steps.read.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: read
+        run: echo "jobs=$(jq -c . experiments/japanese-voice/lab.json)" >> "$GITHUB_OUTPUT"
+  try:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        run: ${{ fromJson(needs.plan.outputs.jobs) }}
+    name: ${{ matrix.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: bash experiments/japanese-voice/${{ matrix.run }}.sh
