@@ -75,7 +75,7 @@ export function askInstructions(language: string, taught = "the language being l
   // Another language of the list: the same rules, without the Arabic words shown in them.
   const own = answerLanguageNote(language, taught);
   const explainIn = own
-    ? own
+    ? `The lines above are for different cases: follow only the one this question is, and add nothing from the others.\n- ${own}`
     : language === "en"
       ? "Answer in simple English; examples stay in the language being learned."
       : language === "ar"
