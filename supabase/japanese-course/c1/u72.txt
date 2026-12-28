@@ -1,0 +1,217 @@
+@unit 72 | الجسد والعواطف | Body and emotions
+
+@words W1 | الجسد وأحاسيسه | The body and its sensations
+五感[ごかん] | الحواس الخمس | the five senses | 森[もり]-の 中[なか]-で 五感[ごかん]-を 使[つか]って 遊[あそ]んだ。 | لعبنا في الغابة مستعملين حواسّنا الخمس. | We played in the forest using all five senses. | 👂
+鳥肌[とりはだ] | قشعريرة الجلد | goose bumps | 彼女[かのじょ]-の 歌声[うたごえ]-に 鳥肌[とりはだ]-が 立[た]った。 | اقشعرّ جلدي من صوت غنائها. | Her singing gave me goose bumps. | 🎶
+鼓動[こどう] | نبض القلب | heartbeat | 静[しず]か-な 部屋[へや]-で 自分[じぶん]-の 鼓動[こどう]-が 聞[き]こえた。 | سمعت نبض قلبي في الغرفة الهادئة. | In the quiet room I could hear my own heartbeat. | 💓
+しびれる | يتخدّر، يتنمّل | to go numb, to tingle | 畳[たたみ]-に 長[なが]く 座[すわ]る-と 足[あし]-が しびれる。 | تتنمّل قدماي حين أجلس طويلًا على التاتامي. | My feet go numb when I sit long on tatami. | 🦶
+涙[なみだ]ぐむ | تغرورق عيناه بالدموع | to have tears in one's eyes | 祖父[そふ]-は 古[ふる]い 手紙[てがみ]-を 読[よ]む-と いつも 涙[なみだ]ぐむ。 | تغرورق عينا جدي كلما قرأ الرسائل القديمة. | My grandfather's eyes always fill when he reads the old letters. | 🥹
+こわばる | يتيبّس، يتصلّب | to stiffen | 名前[なまえ]-を 呼[よ]ばれて 体[からだ]-が こわばる-の-を 感[かん]じた。 | نودي اسمي فأحسست بجسدي يتصلّب. | When my name was called I felt my body stiffen. | 🧊
+息苦[いきぐる]しい | خانق، يضيق فيه النفس | stifling, hard to breathe in | 窓[まど]-の ない 会議室[かいぎしつ]-は 息苦[いきぐる]しい。 | قاعة الاجتماعات بلا نوافذ خانقة. | The windowless meeting room is stifling. | 😮‍💨
+脈[みゃく] | نبض يُجسّ باليد | pulse | 医者[いしゃ]-は 患者[かんじゃ]-の 手首[てくび]-で 脈[みゃく]-を 測[はか]った。 | قاس الطبيب نبض المريض من معصمه. | The doctor took the patient's pulse at the wrist. | 🩺
+身震[みぶる]い | رعشة في الجسم | shiver, shudder | 外[そと]-の 寒[さむ]さ-に 思[おも]わず 身震[みぶる]い-を した。 | ارتعشت من برد الخارج رغمًا عني. | I shivered in spite of myself at the cold outside. | 🥶
+ほてる | يسخن (الوجه أو الجسم) | to feel hot, to glow | 温泉[おんせん]-から 上[あ]がった 後[あと]-も 体[からだ]-が ほてる。 | يبقى جسمي ساخنًا بعد الخروج من الينبوع الحار. | My body still glows after getting out of the hot spring. | ♨️
+汗[あせ]ばむ | يتعرّق قليلًا | to get slightly sweaty | 四月[しがつ]-な-のに、 歩[ある]く-と 少[すこ]し 汗[あせ]ばむ。 | نحن في نيسان، ومع ذلك أتعرّق قليلًا حين أمشي. | It's only April, yet walking makes me a little sweaty. | 💦
+うずく | ينبض ألمًا، يؤلم من جديد | to throb, to ache | 雨[あめ]-の 日[ひ]-は 古[ふる]い 傷[きず]-が うずく。 | في الأيام الماطرة يؤلمني جرح قديم. | On rainy days an old wound aches. | 🩹
+* 緊張[きんちょう]-で {鼓動[こどう]}-が 速[はや]く なった。 | تسارع نبضي من التوتر. | My heartbeat quickened with nerves.
+* 正座[せいざ]-の 後[あと]、 足[あし]-が {しびれて} 立[た]てなかった。 | بعد الجلوس على الركبتين تنمّلت قدماي فلم أستطع الوقوف. | After sitting on my heels my feet were so numb I couldn't stand.
+* 先生[せんせい]-の 話[はなし]-に、 彼女[かのじょ]-は 少[すこ]し {涙[なみだ]ぐんで} いた。 | اغرورقت عيناها قليلًا من كلام الأستاذ. | Her eyes were a little moist at what the teacher said.
+* 階段[かいだん]-を 駆[か]け上[あ]がった-ので、 {脈[みゃく]}-が 速[はや]い。 | صعدت الدرج ركضًا فنبضي سريع. | I ran up the stairs, so my pulse is fast.
+* 褒[ほ]められて 顔[かお]-が {ほてった}。 | مُدحت فسخن وجهي. | I was praised, and my face glowed.
+* 厳[きび]しい 質問[しつもん]-に、 彼[かれ]-の 表情[ひょうじょう]-が {こわばった}。 | تصلّبت ملامحه أمام السؤال القاسي. | His expression stiffened at the harsh question.
+
+@lesson S1 | 感[かん]じた こと-を 言葉[ことば]-に | نقول ما أحسسنا به | Putting feelings into words
+intro | «حزنت» كلمة واحدة، لكن الجسد يقول أكثر: صدر ينقبض، وكتف يخفّ حملها. نتعلم كيف نصف الشعور بالجسد وبدقة. | “I was sad” is a few words, but the body says more: a chest that tightens, shoulders that lighten. We learn to describe feelings through the body, and precisely.
+sum | صرنا نقول: 胸が締めつけられる، 肩の荷が下りる، 頭が真っ白になる، 喜びとも悲しみともつかない. | We can say 胸が締めつけられる, 肩の荷が下りる, 頭が真っ白になる and 喜びとも悲しみともつかない.
+# 体[からだ]-で 語[かた]る | الجسد يتكلم | The body speaks
+rule | 胸 (الصدر) للمشاعر: 胸がいっぱいになる = امتلأ قلبي، 胸が締めつけられる = انقبض صدري. | 胸 (chest) is for feelings: 胸がいっぱいになる = my heart is full, 胸が締めつけられる = my chest tightens.
+rule | 肩の荷が下りる = أحسّ بالراحة بعد مسؤولية ثقيلة. | 肩の荷が下りる = to feel relieved of a heavy duty.
+rule | 息をのむ لدهشة مفاجئة، من جمال أو من خوف. | 息をのむ is for sudden amazement, at beauty or in fear.
+- 胸[むね]-が 締[し]めつけられる | ينقبض صدره حزنًا | to feel one's chest tighten
+- 胸[むね]-が いっぱい-に なる | يمتلئ قلبه تأثرًا | to have a full heart
+- 肩[かた]-の 荷[に]-が 下[お]りる | يُرفع الحمل عن كتفيه | to have a load off one's mind
+- 頭[あたま]-が 真[ま]っ白[しろ]-に なる | يفرغ ذهنه تمامًا من التوتر | one's mind goes blank
+- 息[いき]-を のむ | يحبس أنفاسه دهشةً | to catch one's breath
+> 駅[えき]-で 手[て]-を 振[ふ]る 母[はは]-を 見[み]て 胸[むね]-が 締[し]めつけられた。 | انقبض صدري حين رأيت أمي تلوّح لي في المحطة. | My chest tightened when I saw my mother waving at the station.
+> 最後[さいご]-の 試験[しけん]-が 終[お]わり、 やっと 肩[かた]-の 荷[に]-が 下[お]りた。 | انتهى آخر امتحان فأحسست أخيرًا أن حملًا رُفع عني. | The last exam was over, and at last a load was off my mind.
+? 発表[はっぴょう]-の 途中[とちゅう]-で 頭[あたま]-が ___-に なり、 一言[ひとこと]-も 出[で]なかった。 | 真[ま]っ白[しろ] / 真[ま]っ青[さお] / 真[ま]っ赤[か] | فرغ ذهنه: 頭が真っ白になる. | His mind went blank: 頭が真っ白になる.
+? 大[おお]きな 仕事[しごと]-が 無事[ぶじ]-に 終[お]わって、 肩[かた]-の ___-が 下[お]りた。 | 荷[に] / 力[ちから] / 骨[ほね] | العبارة: 肩の荷が下りる. | The phrase: 肩の荷が下りる.
+? 山[やま]-の 上[うえ]-から 見[み]た 朝日[あさひ]-の 美[うつく]しさ-に、 みんな 息[いき]-を ___。 | のんだ / 切[き]らした / 止[と]めさせた | دهشة أمام الجمال: 息をのむ. | Amazed at the beauty: 息をのむ.
+? 卒業式[そつぎょうしき]-で 学生[がくせい]たち-の 歌[うた]-を 聞[き]き、 先生[せんせい]-は ___-が いっぱい-に なった。 | 胸[むね] / 肩[かた] / 足[あし] | يمتلئ القلب تأثرًا: 胸がいっぱい. | A full heart: 胸がいっぱい.
+? 一人[ひとり]-で 泣[な]く 子[こ]-の 姿[すがた]-に 胸[むね]-が ___。 | 締[し]めつけられた / 締[し]めつけた / 締[し]め切[き]った | صدري هو الذي ينقبض: صيغة المبني للمجهول. | It is my chest that is squeezed: the passive.
+? 肩[かた]-の 荷[に]-が 下[お]りた 人[ひと]-は、 今[いま] ___ いる。 | ほっと して / 怒[おこ]って / 困[こま]って | راحة بعد مسؤولية. | Relief after a duty.
+# 気持[きも]ち-の 濃淡[のうたん] | تدرّجات الشعور | Shades of feeling
+rule | تصحيح الكلمة: 悲しいというより切ない = ليس حزنًا بقدر ما هو لوعة. | Correcting the word: 悲しいというより切ない = not so much sad as wistful.
+rule | بين شعورين: 喜びとも悲しみともつかない = لا هو فرح ولا هو حزن. | Between two feelings: 喜びとも悲しみともつかない = neither quite joy nor sorrow.
+rule | شعور يصعد من الداخل = 込み上げる: 涙が込み上げてきた. | A feeling that wells up = 込み上げる: 涙が込み上げてきた.
+- なんとも 言[い]えない | لا يوصف | indescribable
+- 〜-とも 〜-とも つかない | لا هو… ولا هو… | neither quite… nor…
+- 込[こ]み上[あ]げる | يصعد من الداخل، يغمر | to well up
+- 複雑[ふくざつ]-な 気持[きも]ち | مشاعر مختلطة | mixed feelings
+> 笑[わら]い-とも ため息[いき]-とも つかない 声[こえ]-が 聞[き]こえた。 | سُمع صوت لا هو ضحك ولا هو تنهّد. | There was a sound that was neither quite a laugh nor a sigh.
+> 古[ふる]い 写真[しゃしん]-を 見[み]て いる-と 懐[なつ]かしさ-が 込[こ]み上[あ]げてきた。 | وأنا أنظر إلى الصور القديمة غمرني الحنين. | As I looked at the old photos, nostalgia welled up in me.
+? 寂[さび]しい-と いう-___、 少[すこ]し ほっと した ような 気持[きも]ち-だった。 | より / から / のに | نصحّح الكلمة: というより. | Correcting the word: というより.
+? 夕焼[ゆうや]け-は 赤[あか]-とも 紫[むらさき]-とも ___ 色[いろ]-だった。 | つかない / つける / ついた | العبارة: 〜とも〜ともつかない. | The phrase: 〜とも〜ともつかない.
+? 母[はは]-の 声[こえ]-を 聞[き]いた とたん、 涙[なみだ]-が ___ きた。 | 込[こ]み上[あ]げて / 積[つ]み上[あ]げて / 見上[みあ]げて | الدموع تصعد من الداخل: 込み上げる. | Tears well up: 込み上げる.
+? 友人[ゆうじん]-の 留学[りゅうがく]-は うれしい-が 寂[さび]しい。 ___-な 気持[きも]ち-だ。 | 複雑[ふくざつ] / 単純[たんじゅん] / 退屈[たいくつ] | فرح وحزن معًا: 複雑な気持ち. | Glad and sad at once: 複雑な気持ち.
+? 焼[や]きたて-の パン-の ___ いい 匂[にお]い-が した。 | なんとも 言[い]えない / なんとも 思[おも]わない / なんでも ない | رائحة لا توصف: なんとも言えない. | An indescribable smell: なんとも言えない.
+? 「怒[おこ]っている-と いうより 悲[かな]しい」-と 言[い]う 人[ひと]-の 気持[きも]ち-は、 ___-に 近[ちか]い。 | 悲[かな]しみ / 怒[いか]り / 喜[よろこ]び | الأصحّ هو ما بعد というより. | What follows というより is closer to the truth.
+
+@words W2 | العواطف وتدرّجاتها | Passions and their shades
+情熱[じょうねつ] | شغف | passion | 彼[かれ]-は 料理[りょうり]-に 情熱[じょうねつ]-を 注[そそ]いでいる。 | يصبّ شغفه في الطبخ. | He pours his passion into cooking. | 🔥
+名残惜[なごりお]しい | يعزّ عليه الفراق | sorry to part | 楽[たの]しかった 旅[たび]-が 終[お]わる-の-は 名残惜[なごりお]しい。 | يعزّ عليّ أن تنتهي رحلة كانت ممتعة. | I'm sorry that such an enjoyable trip is coming to an end. | 👋
+憤[いきどお]り | سخط على ظلم | indignation | 不公平[ふこうへい]-な 決定[けってい]-に 憤[いきどお]り-を 覚[おぼ]えた。 | شعرت بالسخط من القرار الجائر. | I felt indignation at the unfair decision. | 😠
+歓喜[かんき] | ابتهاج عظيم | jubilation | 優勝[ゆうしょう]-の 瞬間[しゅんかん]、 会場[かいじょう]-は 歓喜[かんき]-に 包[つつ]まれた。 | لحظة الفوز عمّ القاعة ابتهاج عظيم. | At the moment of victory the hall was filled with jubilation. | 🎉
+郷愁[きょうしゅう] | حنين إلى الوطن أو الماضي | homesickness, nostalgia | この 曲[きょく]-は 聞[き]く 人[ひと]-の 郷愁[きょうしゅう]-を 誘[さそ]う。 | هذا اللحن يثير الحنين في من يسمعه. | This tune stirs nostalgia in those who hear it. | 🏡
+未練[みれん] | تعلّق بما فات | lingering attachment, regret | 辞[や]めた 仕事[しごと]-に もう 未練[みれん]-は ない。 | لم يعد في نفسي تعلّق بالعمل الذي تركته. | I have no lingering attachment to the job I left. | 🎈
+もどかしい | يشعر بالضيق من العجز أو البطء | frustrating, tantalising | 思[おも]い-が うまく 伝[つた]わらず もどかしい。 | يضايقني أن مشاعري لا تصل كما أريد. | It's frustrating not to get my feelings across. | 😣
+愛[いと]おしい | عزيز محبّب إلى القلب | dear, precious | 眠[ねむ]る 娘[むすめ]-の 小[ちい]さな 手[て]-が 愛[いと]おしい。 | يد ابنتي الصغيرة وهي نائمة عزيزة على قلبي. | My sleeping daughter's little hand is so dear to me. | 👶
+後[うし]ろめたい | يؤنّبه ضميره | to feel guilty | 友人[ゆうじん]-に うそ-を ついて、 少[すこ]し 後[うし]ろめたい。 | كذبت على صديقي وضميري يؤنّبني قليلًا. | I lied to a friend and feel a little guilty. | 😔
+安堵[あんど] | ارتياح بعد قلق | relief | 無事[ぶじ]-の 知[し]らせ-に 家族[かぞく]-は 安堵[あんど]-の 表情[ひょうじょう]-を 見[み]せた。 | ظهر الارتياح على وجوه الأسرة لخبر السلامة. | At the news that all was well, the family looked relieved. | 😌
+焦[あせ]り | توتر من ضيق الوقت أو التأخر | impatience, feeling rushed | 締[し]め切[き]り-が 近[ちか]づき、 焦[あせ]り-を 感[かん]じている。 | اقترب الموعد النهائي وأشعر بالتوتر. | The deadline is close, and I'm feeling the pressure. | ⏰
+高揚感[こうようかん] | نشوة الحماس | elation, exhilaration | 祭[まつ]り-の 太鼓[たいこ]-が 高揚感[こうようかん]-を 生[う]む。 | تبعث طبول المهرجان نشوة الحماس. | The festival drums create a sense of exhilaration. | 🥁
+* 焼[や]きたて-の パン-の 匂[にお]い-に {郷愁[きょうしゅう]}-を 感[かん]じた。 | شعرت بالحنين إلى بلدي من رائحة الخبز الخارج لتوّه من الفرن. | The smell of freshly baked bread made me homesick.
+* 合格[ごうかく]-の 知[し]らせ-に、 母[はは]-は {安堵[あんど]}-の ため息[いき]-を ついた。 | تنهّدت أمي بارتياح لخبر النجاح. | At the news that I had passed, my mother sighed with relief.
+* 言葉[ことば]-が 通[つう]じない {もどかしさ}-を、 彼[かれ]-は 絵[え]-で 補[おぎな]った。 | عوّض بالرسم ضيقه من عجز الكلام. | He made up with drawings for the frustration of not being understood.
+* 失敗[しっぱい]-は {焦[あせ]り}-から 生[う]まれる こと-が 多[おお]い。 | كثيرًا ما يولد الخطأ من التسرّع والتوتر. | Mistakes are often born of feeling rushed.
+* 彼女[かのじょ]-の {情熱[じょうねつ]}-が 町[まち]-の 人々[ひとびと]-を 動[うご]かした。 | حرّك شغفها أهل البلدة. | Her passion moved the people of the town.
+* {憤[いきどお]り}-を 抑[おさ]えて、 彼[かれ]-は 静[しず]か-に 質問[しつもん]した。 | كبت سخطه وسأل بهدوء. | Holding back his indignation, he asked his question quietly.
+
+@lesson G1 | 〜て ならない・〜-を 禁[きん]じ得[え]ない | شعور لا أستطيع كبحه | A feeling I can't hold back
+intro | أحيانًا يغلبنا الشعور. ثلاث صيغ تقول ذلك: واحدة لما يخطر في البال، وواحدة للرغبة والألم، وواحدة رسمية للكتابة. | Sometimes a feeling gets the better of us. Three forms say so: one for what comes over the mind, one for desire and discomfort, and a formal one for writing.
+sum | 心配でならない = لا يفارقني القلق. 暑くてたまらない = حرّ لا يُطاق. 驚きを禁じ得ない = لا يسعني إلا أن أدهش. | 心配でならない = I can't stop worrying. 暑くてたまらない = unbearably hot. 驚きを禁じ得ない = I can't help being amazed.
+# 〜て ならない・〜て たまらない | لا أطيق، لا أتمالك | I can't help, can't stand
+rule | صيغة て + たまらない للرغبة والإحساس الجسدي والشعور القوي: 会いたくてたまらない، 暑くてたまらない. | て form + たまらない for desire, physical sensation and strong emotion: 会いたくてたまらない, 暑くてたまらない.
+rule | صيغة て + ならない لشعور يأتي من نفسه، ومع 思える و 気がする: 〜気がしてならない. | て form + ならない for feelings that come by themselves, and with 思える and 気がする: 〜気がしてならない.
+rule | للمتكلم. أما عن غيره فنضيف ようだ أو らしい: 会いたくてたまらないようだ. | For the speaker. About others we add ようだ or らしい: 会いたくてたまらないようだ.
+- 会[あ]いたくて たまらない | أشتاق إليه ولا أطيق الصبر | I'm dying to see them
+- のど-が 渇[かわ]いて たまらない | أكاد أموت عطشًا | I'm unbearably thirsty
+- 心配[しんぱい]-で ならない | لا يفارقني القلق | I can't stop worrying
+- 〜 気[き]-が して ならない | لا يفارقني إحساس بأن… | I can't shake the feeling that…
+> 二年[にねん]-も 帰[かえ]っていない-ので、 家族[かぞく]-に 会[あ]いたくて たまらない。 | لم أعد منذ سنتين، وأشتاق إلى أهلي شوقًا لا يُطاق. | I haven't been home for two years, and I'm dying to see my family.
+> 何[なに]-か 大切[たいせつ]-な こと-を 忘[わす]れている 気[き]-が して ならない。 | لا يفارقني إحساس بأنني نسيت شيئًا مهمًا. | I can't shake the feeling that I'm forgetting something important.
+? どこか-で 会[あ]った ような 気[き]-が して ___。 | ならない / いけない / いられない | مع 気がする نقول ならない. | With 気がする it is ならない.
+? 弟[おとうと]-の 手術[しゅじゅつ]-が 心配[しんぱい]-___ ならない。 | で / に / と | صفة な + でならない. | A な adjective takes でならない.
+? 三日[みっか]-も 寝[ね]ていない-ので、 眠[ねむ]___ たまらない。 | くて / いて / って | صفة い: 眠い ← 眠くて. | An い adjective: 眠い → 眠くて.
+? 弟[おとうと]-は 新[あたら]しい 自転車[じてんしゃ]-が ほしくて たまらない ___。 毎日[まいにち] 店[みせ]-の 前[まえ]-で 見[み]ている。 | よう-だ / つもり-だ / こと-だ | عن غيرنا نضيف ようだ. | About someone else we add ようだ.
+? 彼[かれ]-の 話[はなし]-は 本当[ほんとう]-では ない ように ___ ならない。 | 思[おも]えて / 思[おも]って / 思[おも]わせて | يخطر من نفسه: 思えてならない. | It comes by itself: 思えてならない.
+? 応援[おうえん]していた チーム-が 一点差[いってんさ]-で 負[ま]けて、 ___ たまらない。 | 悔[くや]しくて / 悔[くや]しいので / 悔[くや]しければ | صيغة て قبل たまらない. | The て form comes before たまらない.
+# 〜-を 禁[きん]じ得[え]ない | لا يسعني إلا أن… | I cannot but feel…
+rule | اسم شعور + を禁じ得ない: لا أستطيع أن أمنع نفسي منه: 同情を禁じ得ない. | Noun of feeling + を禁じ得ない: I can't keep it back: 同情を禁じ得ない.
+rule | رسمية جدًا، للخطب والمقالات. في الكلام نقول: 本当に驚いた. | Very formal, for speeches and essays. In speech we say 本当に驚いた.
+rule | قريبة منها: 〜ずにはいられない مع الفعل: 笑わずにはいられない. | Close to it, with a verb: 〜ずにはいられない: 笑わずにはいられない.
+- 驚[おどろ]き-を 禁[きん]じ得[え]ない | لا يسعني إلا أن أندهش | I cannot but be amazed
+- 同情[どうじょう]-を 禁[きん]じ得[え]ない | لا أملك إلا أن أتعاطف | I can't help feeling sympathy
+- 失望[しつぼう]-を 禁[きん]じ得[え]ない | لا أملك إلا أن أشعر بخيبة | I can only feel disappointed
+- 笑[わら]わず-に-は いられない | لا أتمالك نفسي من الضحك | I can't help laughing
+> 若[わか]い 職人[しょくにん]-の 技[わざ]-の 高[たか]さ-に 驚[おどろ]き-を 禁[きん]じ得[え]ない。 | لا يسعني إلا أن أندهش من براعة هذا الحرفي الشاب. | I cannot but be amazed at the young craftsman's skill.
+> 子犬[こいぬ]-の 寝顔[ねがお]-を 見[み]る-と、 笑[わら]わず-に-は いられない。 | حين أرى وجه الجرو النائم لا أتمالك نفسي من الابتسام. | When I see the puppy's sleeping face I can't help smiling.
+? 度重[たびかさ]なる 不正[ふせい]-に、 強[つよ]い 憤[いきどお]り-___ 禁[きん]じ得[え]ない。 | を / が / に | اسم الشعور مع を. | The noun of feeling takes を.
+? 被害者[ひがいしゃ]-の 話[はなし]-に、 ___-を 禁[きん]じ得[え]なかった。 | 涙[なみだ] / 悲[かな]しい / 泣[な]く | قبل を اسم: 涙. | A noun comes before を: 涙.
+? 「驚[おどろ]き-を 禁[きん]じ得[え]ない」-が 一番[いちばん] 合[あ]う 場面[ばめん]-は ___-だ。 | 新聞[しんぶん]-の 評論[ひょうろん] / 友達[ともだち]-との 電話[でんわ] / 子[こ]ども-への 注意[ちゅうい] | صيغة رسمية للكتابة. | A formal form for writing.
+? あまり-の おかしさ-に、 笑[わら]わ___ いられなかった。 | ずに-は / ないで-も / なければ | العبارة: 〜ずにはいられない. | The phrase: 〜ずにはいられない.
+? 十年[じゅうねん]-の 努力[どりょく]-が 無駄[むだ]-に なった 彼[かれ]-に、 ___-を 禁[きん]じ得[え]ない。 | 同情[どうじょう] / 歓喜[かんき] / 退屈[たいくつ] | نتعاطف مع من ضاع جهده. | We feel for one whose work was wasted.
+? あの 映画[えいが]-の 結末[けつまつ]-を だれか-に 話[はな]___ いられない。 | さず-に-は / して-も / せば | 話す ← 話さずにはいられない. | 話す → 話さずにはいられない.
+
+@lesson G2 | かける・とる・あがる | فعل واحد ومعانٍ كثيرة | One verb, many meanings
+intro | فعل يومي واحد قد يحمل عشرة معانٍ. لا نحفظها قائمة، بل نبحث عن الصورة الأولى التي خرجت منها كلها. | One everyday verb may carry ten meanings. Rather than learn a list, we look for the first picture they all grew from.
+sum | かける = نضع شيئًا على شيء. とる = نأخذه إلى جهتنا. あがる = يصعد أو يبلغ نهايته. ومنها تتفرع المعاني. | かける = to put something on something. とる = to take to oneself. あがる = to go up or come to an end. The other senses grow from these.
+# かける | نضع شيئًا على شيء | Putting something onto
+rule | الصورة الأولى: نعلّق أو نضع فوق: 眼鏡をかける، 毛布をかける. | The first picture: to hang or lay on: 眼鏡をかける, 毛布をかける.
+rule | ثم نوجّه إلى غيرنا: 電話をかける، 声をかける، 迷惑をかける. | Then to direct at someone: 電話をかける, 声をかける, 迷惑をかける.
+rule | ثم ننفق: 時間をかける، お金をかける. ونقفل: 鍵をかける. | Then to spend: 時間をかける, お金をかける. And to lock: 鍵をかける.
+- 声[こえ]-を かける | ينادي أحدًا، يبادره بالكلام | to call out to, to speak to
+- 迷惑[めいわく]-を かける | يسبّب لغيره إزعاجًا | to cause someone trouble
+- 時間[じかん]-を かける | يعطي الأمر وقتًا | to take time over
+- 鍵[かぎ]-を かける | يقفل | to lock
+- 命[いのち]-を かける | يخاطر بحياته | to risk one's life
+> 祖母[そぼ]-は 眠[ねむ]った 孫[まご]-に そっと 毛布[もうふ]-を かけた。 | غطّت الجدة حفيدها النائم ببطانية بهدوء. | Grandmother gently laid a blanket over her sleeping grandchild.
+> 職人[しょくにん]-は 一[ひと]つ-の 皿[さら]-に 三[さん]か月[げつ] かける。 | يقضي الحرفي ثلاثة أشهر في صحن واحد. | The craftsman spends three months on a single plate.
+? 困[こま]っている 人[ひと]-に 「大丈夫[だいじょうぶ]-です-か」-と ___-を かけた。 | 声[こえ] / 音[おと] / 口[くち] | يبادر بالكلام: 声をかける. | To speak to someone: 声をかける.
+? 出[で]かける 前[まえ]-に、 ドア-に ___-を かけましたか。 | 鍵[かぎ] / 声[こえ] / 時間[じかん] | يقفل الباب: 鍵をかける. | To lock: 鍵をかける.
+? 「時間[じかん]-を かけて 作[つく]る」-の 「かける」-は 「___」-と いう 意味[いみ]-だ。 | 使[つか]う / 覆[おお]う / 話[はな]す | نصرف وقتًا: 使う. | To spend time: 使う.
+? 夜[よる] 遅[おそ]く 騒[さわ]いで、 隣[となり]-の 人[ひと]-に ___-を かけて しまった。 | 迷惑[めいわく] / 眼鏡[めがね] / 毛布[もうふ] | إزعاج الآخرين: 迷惑をかける. | To cause trouble: 迷惑をかける.
+? 「眼鏡[めがね]-を かける」-の 「かける」-と 同[おな]じ 意味[いみ]-で 使[つか]う-の-は 「サングラス-を ___」-だ。 | かける / はく / かぶる | ما يوضع على العينين: かける. | What sits on the eyes: かける.
+? 選手[せんしゅ]-は この 一戦[いっせん]-に すべて-を ___。 | かけた / とった / あがった | وضع كل شيء في سبيلها: かける. | He staked everything on it: かける.
+# とる・あがる | يأخذ… ويصعد | Taking; rising
+rule | とる = يأخذ إلى جهته: 休みをとる، メモをとる، 責任をとる، 年をとる. | とる = to take to oneself: 休みをとる, メモをとる, 責任をとる, 年をとる.
+rule | あがる = يصعد: 値段があがる، 腕があがる (تتحسن مهارته)، 歓声があがる. | あがる = to rise: 値段があがる, 腕があがる (skill improves), 歓声があがる.
+rule | ومنه: يرتبك أمام الناس = あがる، ويتوقف المطر = 雨があがる. | Also: to get stage fright = あがる, and the rain stops = 雨があがる.
+- 責任[せきにん]-を とる | يتحمّل المسؤولية | to take responsibility
+- 連絡[れんらく]-を とる | يتواصل مع | to get in touch
+- 年[とし]-を とる | يتقدّم في السن | to grow old
+- 腕[うで]-が あがる | تتحسن مهارته | one's skill improves
+- 人前[ひとまえ]-で あがる | يرتبك أمام الناس | to get nervous in front of people
+> 雨[あめ]-が あがって、 山[やま]-の 向[む]こう-に 虹[にじ]-が 出[で]た。 | توقف المطر وظهر قوس قزح وراء الجبل. | The rain stopped, and a rainbow came out beyond the mountain.
+> 祖父[そふ]-は 年[とし]-を とって から 絵[え]-の 腕[うで]-が あがった。 | تحسّنت مهارة جدي في الرسم بعد أن تقدّم في السن. | My grandfather got better at painting after he grew old.
+? 毎日[まいにち] 練習[れんしゅう]して、 料理[りょうり]-の ___-が あがった。 | 腕[うで] / 足[あし] / 顔[かお] | تتحسن المهارة: 腕があがる. | Skill improves: 腕があがる.
+? 大勢[おおぜい]-の 前[まえ]-で 話[はな]す-と ___ しまい、 声[こえ]-が 震[ふる]える。 | あがって / とって / かけて | الارتباك أمام الناس: あがる. | Stage fright: あがる.
+? 卒業[そつぎょう]して-も、 時々[ときどき] 連絡[れんらく]-を ___ましょう。 | とり / かけ / あがり | العبارة: 連絡をとる. | The phrase: 連絡をとる.
+? 雨[あめ]-が ___ から、 散歩[さんぽ]-に 出[で]かけよう。 | あがって / とって / かけて | توقف المطر: 雨があがる. | The rain stops: 雨があがる.
+? 社長[しゃちょう]-は 失敗[しっぱい]-の ___-を とって 辞[や]めた。 | 責任[せきにん] / 休[やす]み / メモ | يتحمّل المسؤولية: 責任をとる. | To take responsibility: 責任をとる.
+? 決勝点[けっしょうてん]-が 入[はい]る-と、 客席[きゃくせき]-から 大[おお]きな ___-が あがった。 | 歓声[かんせい] / 値段[ねだん] / 雨[あめ] | هتاف الجمهور: 歓声があがる. | A cheer goes up: 歓声があがる.
+
+@lesson R1 | 読[よ]み物[もの]：手[て]-の 記憶[きおく] | قراءة: ذاكرة اليدين | Reading: what hands remember
+intro | نص أصلي هادئ: جدة لم تعد تذكر اسم حفيدتها. ثم يوضع أمامها كيس طحين، فتتذكر يداها كل شيء. | A quiet original piece: a grandmother no longer remembers her granddaughter's name. Then a bag of flour is put before her, and her hands remember everything.
+sum | قرأنا كيف يتذكر الجسد ما ينساه الذهن. وتعلمنا الأحرف: 胸، 涙، 震، 痛. | We read how the body remembers what the mind forgets, and learned the kanji 胸, 涙, 震 and 痛.
+# 手[て]-の 記憶[きおく] | ذاكرة اليدين | What hands remember
+rule | 〜たびに = كلما: 会うたびに = كلما التقينا. | 〜たびに = every time: 会うたびに = every time we meet.
+rule | 当然のように = كأن الأمر طبيعي تمامًا. انتبه إلى معناها في آخر القصة. | 当然のように = as a matter of course. Watch what it means at the end of the story.
+- 小麦粉[こむぎこ] | طحين القمح | wheat flour
+- 生地[きじ]-を こねる | يعجن العجين | to knead dough
+- 首[くび]-を かしげる | يميل رأسه حائرًا | to tilt one's head, puzzled
+- 差[さ]し出[だ]す | يمدّ الشيء إلى غيره | to hold out
+> 祖母[そぼ]-は 私[わたし]-の 名前[なまえ]-を もう 思[おも]い出[だ]せない。 会[あ]う たび-に 「どなた？」-と 聞[き]く。 | لم تعد جدتي تذكر اسمي، وتسألني كلما التقينا: «من حضرتك؟» | Grandmother can't recall my name. Each time we meet she asks, “Who are you?”
+> ある 日[ひ]、 台所[だいどころ]-に 小麦粉[こむぎこ]-の 袋[ふくろ]-を 置[お]く-と、 祖母[そぼ]-の 手[て]-が 動[うご]き出[だ]した。 | ذات يوم وضعت كيس طحين في المطبخ، فبدأت يداها تتحركان. | One day I put a bag of flour in the kitchen, and her hands began to move.
+> 水[みず]-も 量[はか]らず-に、 手[て]-は 迷[まよ]いなく 生地[きじ]-を こねる。 私[わたし]-は 息[いき]-を のんだ。 | كانتا تعجنان بلا تردد ومن غير قياس الماء. فحبست أنفاسي. | Without measuring the water, they kneaded surely on. I caught my breath.
+> 「だれ-に 習[なら]った-の？」-と 聞[き]く-と、 祖母[そぼ]-は 首[くび]-を かしげた。 「さあ。 手[て]-が 知[し]っている-の-よ」。 | سألتها: «من علّمك؟» فأمالت رأسها: «لا أدري. يداي تعرفان». | “Who taught you?” I asked. She tilted her head. “I wonder. My hands know.”
+> 焼[や]き上[あ]がった パン-は、 子[こ]ども-の 頃[ころ]-の 朝[あさ]-の 匂[にお]い-が した。 | كانت للخبز رائحة صباحات طفولتي. | The bread smelt of the mornings of my childhood.
+> 祖母[そぼ]-は 一番[いちばん] 大[おお]きい 一切[ひとき]れ-を、 当然[とうぜん]-の ように 私[わたし]-に 差[さ]し出[だ]した。 | مدّت إليّ أكبر قطعة كأن الأمر طبيعي تمامًا. | As a matter of course she held out the biggest slice to me.
+> 「あなた-は いつも 大[おお]きい-の-が 好[す]き-ね」。 | «أنت دائمًا تحبّين القطعة الكبيرة». | “You always did like the big one.”
+? 祖母[そぼ]-が 「どなた？」-と 聞[き]く-の-は、 ___ から-だ。 | 私[わたし]-が だれ-か 思[おも]い出[だ]せない / 目[め]-が 見[み]えない / 私[わたし]-に 怒[おこ]っている | لم تعد تذكر من هي. | She no longer remembers who it is.
+? 祖母[そぼ]-の 手[て]-が 動[うご]き出[だ]した きっかけ-は ___-だった。 | 小麦粉[こむぎこ]-の 袋[ふくろ] / パン-の 写真[しゃしん] / 私[わたし]-の 名前[なまえ] | كيس الطحين أيقظ ذاكرة اليدين. | The bag of flour woke her hands.
+? 祖母[そぼ]-は 水[みず]-を 量[はか]らなかった。 それ-は、 ___ から-だ。 | 体[からだ]-が 量[りょう]-を 覚[おぼ]えている / 水[みず]-が 足[た]りない / 急[いそ]いでいる | الجسد يتذكر المقدار. | Her body remembers the amount.
+? 「私[わたし]-は 息[いき]-を のんだ」-の-は、 ___ から-だ。 | 驚[おどろ]いた / 眠[ねむ]かった / 退屈[たいくつ]した | 息をのむ = دهشة مفاجئة. | 息をのむ = sudden amazement.
+? 祖母[そぼ]-が 覚[おぼ]えていた-の-は、 「私[わたし]」-の ___-だった。 | 好[す]き-な もの / 名前[なまえ] / 年齢[ねんれい] | تذكّرت أنها تحبّ القطعة الكبيرة. | She remembered the big slice.
+? 最後[さいご]-の 言葉[ことば]-から、 名前[なまえ]-は 忘[わす]れて-も ___ こと-が わかる。 | 愛情[あいじょう]-は 残[のこ]っている / 祖母[そぼ]-が 怒[おこ]っている / 手[て]-が 痛[いた]い | الاسم ذهب والحب باقٍ. | The name is gone, the love remains.
+# 今日[きょう]-の 漢字[かんじ] | أحرف اليوم | Today's kanji
+rule | 涙 فيها علامة الماء على اليسار، و震 فوقها 雨 (مطر). | 涙 has the water sign on the left; 震 has 雨 (rain) on top.
+rule | 痛 فيها علامة المرض، مثل 病 في 病院. | 痛 has the illness sign, like the first kanji of 病院.
+= 胸[むね] | صدر، قلب: むね، キョウ | chest, heart: むね, キョウ
+= 涙[なみだ] | دمعة: なみだ، ルイ | tear: なみだ, ルイ
+= 震[しん] | يرتجف: ふる(える)، シン | to tremble: ふる(える), シン
+= 痛[つう] | ألم: いた(い)، ツウ | pain: いた(い), ツウ
+- 胸中[きょうちゅう] | ما في الصدر، المشاعر الخفية | one's inmost feelings
+- 感涙[かんるい] | دموع التأثر | tears of emotion
+- 地震[じしん] | زلزال | earthquake
+- 痛感[つうかん]する | يدرك بألم، بعمق | to feel keenly
+> 外国[がいこく]-で 暮[く]らして、 言葉[ことば]-の 大切[たいせつ]さ-を 痛感[つうかん]した。 | أدركت بعمق أهمية اللغة حين عشت في الخارج. | Living abroad, I felt keenly how important language is.
+> 彼[かれ]-は 最後[さいご]-まで 胸中[きょうちゅう]-を 語[かた]らなかった。 | لم يُفصح حتى النهاية عمّا في صدره. | To the last he did not say what was in his heart.
+? 病気[びょうき]-に なって、 健康[けんこう]-の ありがたさ-を ___した。 | 痛感[つうかん] / 感涙[かんるい] / 地震[じしん] | يدرك بعمق: 痛感する. | To feel keenly: 痛感する.
+? 日本[にほん]-は ___-が 多[おお]い-ので、 建物[たてもの]-は 丈夫[じょうぶ]-に 作[つく]られる。 | 地震[じしん] / 胸中[きょうちゅう] / 感涙[かんるい] | زلزال = 地震. | Earthquake = 地震.
+? 家族[かぞく]-の 手紙[てがみ]-に、 彼女[かのじょ]-は ___-を 流[なが]した。 | 感涙[かんるい] / 痛感[つうかん] / 地震[じしん] | دموع التأثر: 感涙. | Tears of emotion: 感涙.
+? 寒[さむ]さ-で 手[て]-が ___える。 | 震[ふる] / 痛[いた] / 泣[な] | يرتجف = 震える. | To tremble = 震える.
+? 「涙[なみだ]」-の 左側[ひだりがわ]-は ___-に 関係[かんけい]する 形[かたち]-だ。 | 水[みず] / 木[き] / 火[ひ] | الدموع ماء. | Tears are water.
+? 夢[ゆめ]-と 希望[きぼう]-で ___-を ふくらませて、 日本[にほん]-へ 来[き]た。 | 胸[むね] / 涙[なみだ] / 痛[いた]み | العبارة: 胸をふくらませる. | The phrase: 胸をふくらませる.
+
+@lesson Q1 | まとめ 72課[ななじゅうにか] | مراجعة الوحدة 72 | Review: unit 72
+intro | مراجعة كلمات الجسد والعواطف، وصيغ الشعور الغالب، والأفعال ذات المعاني الكثيرة. | Review of body and emotions, of overpowering feelings, and of verbs with many meanings.
+sum | راجعنا الوحدة 72. التالي: التقنية والإنسان، ونوازن بين المزايا والعيوب. | Unit 72 reviewed. Next: technology and the human being, weighing pros and cons.
+words
+# 心[こころ]-と 体[からだ] | القلب والجسد | Heart and body
+rule | たまらない للرغبة والألم، و ならない مع 気がする، و を禁じ得ない للكتابة. | たまらない for desire and pain, ならない with 気がする, を禁じ得ない for writing.
+rule | かける نضع، و とる نأخذ، و あがる يصعد أو ينتهي. | かける puts on, とる takes, あがる goes up or ends.
+- 心[こころ]-が 弾[はず]む | يخفق قلبه فرحًا | one's heart leaps
+- 心[こころ]-に しみる | يمسّ القلب بعمق | to touch the heart
+- 肌[はだ]-で 感[かん]じる | يلمس الأمر بنفسه | to experience at first hand
+- 我慢強[がまんづよ]い | صبور | patient
+> 旅先[たびさき]-で 受[う]けた 親切[しんせつ]-が 心[こころ]-に しみた。 | مسّ قلبي اللطف الذي لقيته في السفر. | The kindness I met on my travels touched my heart.
+> 現地[げんち]-で 暮[く]らし、 文化[ぶんか]-の 違[ちが]い-を 肌[はだ]-で 感[かん]じた。 | عشت هناك فلمست اختلاف الثقافة بنفسي. | Living there, I felt the cultural difference at first hand.
+? 国[くに]-の 母[はは]-の 料理[りょうり]-が 食[た]べたくて ___。 | たまらない / 禁[きん]じ得[え]ない / あがらない | رغبة شديدة: 〜てたまらない. | A strong desire: 〜てたまらない.
+? 選手[せんしゅ]たち-の 努力[どりょく]-に、 感動[かんどう]-を ___。 | 禁[きん]じ得[え]ない / たまらない / 込[こ]み上[あ]げる | اسم الشعور + を禁じ得ない. | Noun of feeling + を禁じ得ない.
+? 正座[せいざ]-を 続[つづ]けて、 足[あし]-が ___。 | しびれた / 涙[なみだ]ぐんだ / 汗[あせ]ばませた | تنمّلت القدم: しびれる. | Feet go numb: しびれる.
+? 友達[ともだち]-に 本当[ほんとう]-の こと-を 言[い]えず、 ずっと ___ 思[おも]い-を している。 | 後[うし]ろめたい / 愛[いと]おしい / 汗[あせ]ばむ | ضمير يؤنّب: 後ろめたい. | A guilty conscience: 後ろめたい.
+? 重[おも]い 責任[せきにん]-が なくなり、 肩[かた]-の 荷[に]-が ___。 | 下[お]りた / 上[あ]がった / かかった | العبارة: 肩の荷が下りる. | The phrase: 肩の荷が下りる.
+? 時間[じかん]-を ___ 煮込[にこ]んだ スープ-は 味[あじ]-が 深[ふか]い。 | かけて / のせて / あがって | نعطي الأمر وقتًا: 時間をかける. | To take time over: 時間をかける.
+? 知[し]らない 町[まち]-な-のに、 前[まえ]-に 来[き]た ような 気[き]-が して ___。 | ならない / 禁[きん]じ得[え]ない / いけない | مع 気がする نقول ならない. | With 気がする it is ならない.
+? 子[こ]ども-の 無事[ぶじ]-を 知[し]って、 両親[りょうしん]-は ___-の ため息[いき]-を ついた。 | 安堵[あんど] / 憤[いきどお]り / 焦[あせ]り | ارتياح بعد قلق: 安堵. | Relief after worry: 安堵.

@@ -1,7 +1,8 @@
 // Browser-side memory for the "tap a word" window, so a phrase is fetched once
 // per device: explanations live in localStorage, audio in Cache Storage, and
 // both are also kept in memory for the current page.
-import { canSay } from "./voice/device-voice.ts";
+import { plainJapanese } from "./japanese.ts";
+import { canSay, needsOwnVoice } from "./voice/device-voice.ts";
 import { normalizePhrase, type PhraseExplanation, type PronounceStyle } from "./rita-phrase.ts";
 
 const EXPLAIN_PREFIX = "rita.phrase.v1:";
@@ -189,10 +190,10 @@ let speaking = false;
 export async function speakPhrase(text: string, tag: string, rate: number): Promise<boolean> {
   stopPhraseAudio();
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
-  // Armenian is said by an Armenian voice or not at all.
-  if (/^hy\b/i.test(tag) && !(await canSay(tag))) return false;
+  // Armenian and Japanese are said by a voice of their own or not at all.
+  if (needsOwnVoice(tag) && !(await canSay(tag))) return false;
   return new Promise((resolve) => {
-    const said = new SpeechSynthesisUtterance(text);
+    const said = new SpeechSynthesisUtterance(plainJapanese(text));
     said.lang = tag;
     said.rate = rate;
     const voice = window.speechSynthesis

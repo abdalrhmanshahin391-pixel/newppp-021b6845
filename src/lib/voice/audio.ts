@@ -7,6 +7,7 @@
 //   "now you" after a silence.
 
 import { COURSE_LANGUAGES, courseLanguage } from "@/lib/course-language";
+import { plainJapanese } from "@/lib/japanese";
 
 /** The language tag speech recognisers and browser voices go by. */
 export const SPEECH_TAG: Record<"en" | "de", string> = { en: "en-US", de: "de-DE" };
@@ -286,7 +287,7 @@ export async function browserVoice(
   if (signal.aborted) return true;
   if (!inCall) sessionFor("playback");
   return new Promise<boolean>((resolve) => {
-    const utterance = new SpeechSynthesisUtterance(text);
+    const utterance = new SpeechSynthesisUtterance(plainJapanese(text));
     speaking = utterance;
     utterance.lang = speechTag(lang);
     utterance.rate = 0.95 * pace;

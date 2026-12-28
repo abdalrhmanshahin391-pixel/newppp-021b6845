@@ -1,0 +1,249 @@
+@unit 31 | العلاقات والمشاعر | Relationships and feelings
+
+@words W1 | المشاعر | Feelings
+うれしい | سعيد، فَرِح بشيء | glad, happy | 友達[ともだち]-が 来[き]て くれて、 とても うれしい-です。 | أنا سعيد جدًا لأن صديقي جاء. | I'm very glad my friend came. | 😄
+悲[かな]しい | حزين | sad | この 映画[えいが]-は 少[すこ]し 悲[かな]しい 話[はなし]-です。 | هذا الفيلم قصة حزينة قليلًا. | This film is a rather sad story. | 😢
+寂[さび]しい | يشعر بالوحدة أو الوحشة | lonely | 家族[かぞく]-が 遠[とお]く-に いる-ので、 ときどき 寂[さび]しい-です。 | عائلتي بعيدة، لذلك أشعر بالوحدة أحيانًا. | My family is far away, so I'm sometimes lonely. | 🥺
+怖[こわ]い | مخيف، خائف | scary, afraid | 私[わたし]-は 大[おお]きい 犬[いぬ]-が 怖[こわ]い-です。 | أخاف من الكلاب الكبيرة. | I'm afraid of big dogs. | 😨
+恥[は]ずかしい | محرج، خجول | embarrassed, embarrassing | 人[ひと]-の 前[まえ]-で 歌[うた]う-の-は 恥[は]ずかしい-です。 | الغناء أمام الناس محرج. | Singing in front of people is embarrassing. | 😳
+怒[おこ]る | يغضب | to get angry | 父[ちち]-は あまり 怒[おこ]る こと-が ありません。 | أبي لا يغضب كثيرًا. | My father doesn't often get angry. | 😠
+泣[な]く | يبكي | to cry | 赤[あか]ちゃん-は おなか-が すく-と 泣[な]く。 | يبكي الرضيع عندما يجوع. | A baby cries when it is hungry. | 😭
+がっかりする | يخيب أمله | to be disappointed | 雨[あめ]-で 試合[しあい]-が ない-と 聞[き]いたら、 弟[おとうと]-は がっかりする-でしょう。 | سيخيب أمل أخي إذا سمع أن المباراة أُلغيت بسبب المطر. | My brother will be disappointed to hear there's no match because of the rain. | 😞
+喜[よろこ]ぶ | يفرح (بشيء) | to be pleased | 母[はは]-が 喜[よろこ]ぶ プレゼント-を 探[さが]しています。 | أبحث عن هدية تفرح أمي. | I'm looking for a present that will please my mother. | 🎁
+緊張[きんちょう]する | يتوتر | to be nervous | 試験[しけん]-の 前[まえ]-は いつも 緊張[きんちょう]する。 | أتوتر دائمًا قبل الامتحان. | I'm always nervous before an exam. | 😬
+びっくりする | يتفاجأ | to be surprised | その 話[はなし]-を 聞[き]いたら、 みんな びっくりする-でしょう。 | سيتفاجأ الجميع إذا سمعوا هذا الكلام. | Everyone will be surprised when they hear that. | 😲
+安心[あんしん]する | يطمئن | to feel relieved | 母[はは]-の 声[こえ]-を 聞[き]く-と 安心[あんしん]する。 | أطمئن عندما أسمع صوت أمي. | I feel at ease when I hear my mother's voice. | 😌
+* 妹[いもうと]-は プレゼント-を もらって、 とても {喜[よろこ]びました}。 | أخذت أختي الهدية وفرحت كثيرًا. | My sister was very pleased to get the present.
+* 急[きゅう]に 犬[いぬ]-が 出[で]て きて、 {びっくりしました}。 | خرج كلب فجأة فتفاجأت. | A dog suddenly came out and I was startled.
+* 飛行機[ひこうき]-が 着[つ]いた-と 聞[き]いて、 {安心[あんしん]しました}。 | اطمأننت عندما سمعت أن الطائرة وصلت. | I was relieved to hear that the plane had landed.
+* 先生[せんせい]-は 一度[いちど]-も {怒[おこ]った} こと-が ありません。 | لم يغضب معلّمنا ولا مرة. | Our teacher has never once been angry.
+* 映画[えいが]-の 最後[さいご]-で みんな {泣[な]いて} いました。 | كان الجميع يبكون في نهاية الفيلم. | Everyone was crying at the end of the film.
+* 友達[ともだち]-が 国[くに]-へ 帰[かえ]って、 {寂[さび]しく} なりました。 | عاد صديقي إلى بلده فشعرت بالوحدة. | My friend went back home and I felt lonely.
+
+@lesson S1 | 気持[きも]ち-を 言[い]う | نعبّر عن مشاعرنا | Saying how we feel
+intro | نقول ما نشعر به ولماذا، ونسأل الآخرين عن حالهم، ونعتذر ونتصالح بعد خلاف. | We say what we feel and why, ask others what is wrong, and say sorry and make up after a quarrel.
+sum | السبب بصيغة て: 会えてうれしいです。 والسؤال: どうしたの。 والاعتذار: ごめんね。 والجواب: 気にしないで。 | The reason takes the て form: 会えてうれしいです。 Asking: どうしたの。 Sorry: ごめんね。 The answer: 気にしないで。
+# 会[あ]えて うれしい | سعيد برؤيتك | Glad to see you
+rule | نذكر السبب بصيغة て ثم الشعور: 会えてうれしいです (سعيد لأني رأيتك). | Give the reason in the て form, then the feeling: 会えてうれしいです (I'm glad to see you).
+rule | والسبب المنفي بـ 〜なくて: 行けなくて残念です. | A negative reason takes 〜なくて: 行けなくて残念[ざんねん]です.
+rule | مشاعر غيرنا نراها ولا نعرفها، لذلك نقول 〜そうです: うれしそうです. | We only see what others feel, so we say 〜そうです: うれしそうです.
+- 会[あ]えて うれしい-です。 | سعيد لأني رأيتك. | I'm glad to see you.
+- 来[こ]られなくて 残念[ざんねん]-です。 | من المؤسف أنك لا تستطيع المجيء. | It's a pity you can't come.
+- どう した-の。 | ما بك؟ | What's the matter?
+- 元気[げんき]-が ない-ね。 | لا تبدو على ما يرام. | You don't seem yourself.
+- うれしそう-です-ね。 | تبدو سعيدًا! | You look happy!
+> 久[ひさ]しぶり-に 友達[ともだち]-に 会[あ]えて、 うれしかった-です。 | سعدت برؤية صديقي بعد غياب طويل. | I was glad to see my friend after such a long time.
+> 一緒[いっしょ]に 行[い]けなくて、 残念[ざんねん]-です。 | يؤسفني أني لا أستطيع الذهاب معكم. | I'm sorry I can't go with you.
+? 試験[しけん]-に 合格[ごうかく]___、 とても うれしい-です。 | して / する / した | السبب بصيغة て: 合格して. | The reason takes the て form: 合格して.
+? パーティー-に ___、 残念[ざんねん]-でした。 | 行[い]けなくて / 行[い]けないで / 行[い]けない | السبب المنفي: 〜なくて. | A negative reason: 〜なくて.
+? サラさん-は プレゼント-を もらって、 ___-です-ね。 | うれしそう / うれしくて / うれしく | نرى شعور غيرنا: うれしそう. | We see how someone else feels: うれしそう.
+? – ___-の。 元気[げんき]-が ない-ね。 – うん、 ちょっと 寂[さび]しくて。 | どう した / どこ-な / だれ-な | نسأل عن الحال: どうしたの. | Asking what is wrong: どうしたの.
+? 国[くに]-の 家族[かぞく]-と 話[はな]せて、 ___-です。 | うれしかった / 怖[こわ]かった / 恥[は]ずかしかった | الحديث مع العائلة يفرح: うれしい. | Talking to one's family makes one glad: うれしい.
+? 明日[あした]-は 大切[たいせつ]-な 面接[めんせつ]-です。 とても ___。 | 緊張[きんちょう]しています / 笑[わら]っています / 怒[おこ]っています | قبل مقابلة مهمة نتوتر: 緊張する. | Before an important interview we are nervous: 緊張する.
+# ごめん-ね | آسف | I'm sorry
+rule | بين الأصدقاء ごめんね. وللآخرين すみません أو 申し訳ありません. | Between friends ごめんね. To others すみません or 申[もう]し訳[わけ]ありません.
+rule | نذكر ما فعلناه بصيغة て: 遅れてごめんね。 | Say what you did in the て form: 遅れてごめんね。
+rule | الجواب: 気にしないで (لا تهتم)، أو 私こそごめん (بل أنا الآسف). | The answer: 気にしないで (never mind) or 私こそごめん (I'm the one who is sorry).
+- 遅[おく]れて ごめん-ね。 | آسف على التأخير. | Sorry I'm late.
+- 気[き]-に しないで。 | لا تهتم. | Never mind.
+- 私[わたし]こそ ごめん。 | بل أنا الآسف. | I'm the one who's sorry.
+- 許[ゆる]して くれる？ | هل تسامحني؟ | Will you forgive me?
+- もう 怒[おこ]って いない-よ。 | لم أعد غاضبًا. | I'm not angry any more.
+> 昨日[きのう]-は 電話[でんわ]できなくて ごめん-ね。 | آسف لأني لم أستطع الاتصال أمس. | Sorry I couldn't call yesterday.
+> 大[おお]きい 声[こえ]-で 怒[おこ]って しまって、 ごめんなさい。 | آسف لأني غضبت ورفعت صوتي. | I'm sorry I got angry and raised my voice.
+? 約束[やくそく]-の 時間[じかん]-に ___ ごめん-ね。 電車[でんしゃ]-が 来[こ]なかった-の。 | 遅[おく]れて / 遅[おく]れる / 遅[おく]れた | ما نعتذر عنه بصيغة て. | What we are sorry for takes the て form.
+? – 傘[かさ]-を なくして ごめん-ね。 – 大丈夫[だいじょうぶ]。 気[き]-に ___。 | しないで / して / する | «لا تهتم»: 気にしないで. | “Never mind”: 気にしないで.
+? – 昨日[きのう]-は ごめん。 – ううん、 私[わたし]___ ごめん。 | こそ / だけ / しか | «بل أنا»: 私こそ. | “I'm the one”: 私こそ.
+? （先生[せんせい]-に） 宿題[しゅくだい]-を 忘[わす]れて ___。 | すみません / 気[き]-に しないで / ごめん-ね | مع المعلّم نعتذر بأدب: すみません. | With a teacher we say sorry politely: すみません.
+? – まだ 怒[おこ]っている？ – ううん、 もう 怒[おこ]って ___。 | いない / いる / ある | «لا، لم أعد غاضبًا»: 怒っていない. | “No, not any more”: 怒っていない.
+? 本当[ほんとう]-に ごめんなさい。 私[わたし]-を ___ くれる？ | 許[ゆる]して / 許[ゆる]す / 許[ゆる]した | قبل くれる صيغة て: 許して. | Before くれる comes the て form: 許して.
+
+@words W2 | الصداقة والخلاف | Friendship and quarrels
+友情[ゆうじょう] | صداقة | friendship | お金[かね]-より 友情[ゆうじょう]-の ほう-が 大切[たいせつ]-です。 | الصداقة أهم من المال. | Friendship matters more than money. | 💞
+仲[なか]-が いい | على علاقة طيبة | on good terms | あの 三人[さんにん]-は とても 仲[なか]-が いい。 | علاقة أولئك الثلاثة ببعضهم طيبة جدًا. | Those three get on very well. | 🤗
+けんか | شجار، خلاف | quarrel, fight | 弟[おとうと]-と けんか-を して しまいました。 | تشاجرت مع أخي للأسف. | I'm afraid I had a quarrel with my brother. | 💢
+仲直[なかなお]り | مصالحة | making up | 二人[ふたり]-は すぐ 仲直[なかなお]り-を しました。 | تصالح الاثنان بسرعة. | The two of them soon made up. | 🤝
+謝[あやま]る | يعتذر | to apologise | 悪[わる]い こと-を したら、 謝[あやま]る こと-が 大切[たいせつ]-です。 | إذا أخطأنا فالاعتذار مهم. | If you do something wrong, it is important to say sorry. | 🙇
+許[ゆる]す | يسامح، يسمح | to forgive | 友達[ともだち]-を 許[ゆる]す-の-は 難[むずか]しくない-です。 | مسامحة الصديق ليست صعبة. | Forgiving a friend is not hard. | 🕊️
+相談[そうだん] | استشارة، طلب رأي | asking for advice | 相談[そうだん]-が ある-んです-が、 今[いま] いい-です-か。 | أريد أن أستشيرك في أمر، هل وقتك مناسب الآن؟ | I'd like your advice on something. Is now a good time? | 💭
+秘密[ひみつ] | سرّ | secret | これ-は 二人[ふたり]-だけ-の 秘密[ひみつ]-です。 | هذا سرّ بيننا نحن الاثنين فقط. | This is a secret between the two of us. | 🤫
+うそ | كذبة | lie | 友達[ともだち]-に うそ-を ついて-は いけません。 | لا يجوز أن تكذب على صديقك. | You must not tell lies to a friend. | 🤥
+信[しん]じる | يصدّق، يثق بـ | to believe, to trust | 私[わたし]-は 友達[ともだち]-の 言葉[ことば]-を 信[しん]じる。 | أصدّق كلام صديقي. | I believe what my friend says. | 💙
+助[たす]ける | يساعد، يُنقذ | to help, to rescue | 困[こま]っている 人[ひと]-を 助[たす]ける-の-は いい こと-です。 | مساعدة من هو في ضيق عمل طيب. | Helping people in trouble is a good thing. | 🛟
+別[わか]れる | يفترق عن، يودّع | to part, to separate | 駅[えき]-で 友達[ともだち]-と 別[わか]れる とき、 手[て]-を 振[ふ]りました。 | لوّحت بيدي عندما افترقت عن صديقي في المحطة. | I waved when I parted from my friend at the station. | 👋
+* {けんか}-を した-が、 次[つぎ]-の 日[ひ]-に 仲直[なかなお]りした。 | تشاجرنا لكننا تصالحنا في اليوم التالي. | We quarrelled, but we made up the next day.
+* 彼[かれ]-は 私[わたし]-の 目[め]-を 見[み]て {謝[あやま]りました}。 | نظر في عينيّ واعتذر. | He looked me in the eye and apologised.
+* この 映画[えいが]-は 二人[ふたり]-の 長[なが]い {友情[ゆうじょう]}-の 話[はなし]-です。 | هذا الفيلم قصة صداقة طويلة بين اثنين. | This film is the story of a long friendship between two people.
+* 大学[だいがく]-の こと-を 先生[せんせい]-に {相談[そうだん]しました}。 | استشرت المعلّم في أمر الجامعة. | I asked my teacher for advice about university.
+* だれ-に-も {秘密[ひみつ]}-を 話[はな]さないで ください。 | لا تُخبر أحدًا بالسرّ من فضلك. | Please don't tell anyone the secret.
+* 夜[よる] 10時[じゅうじ]-に 駅[えき]-の 前[まえ]-で {別[わか]れました}。 | افترقنا أمام المحطة في العاشرة ليلًا. | We parted in front of the station at ten at night.
+
+@lesson G1 | 使役形[しえきけい] | يجعله يفعل | Making or letting someone do
+intro | في العربية نقول: أضحكني، أجلسته، جعلته يدرس. واليابانية تفعل ذلك بنهاية واحدة: 〜させる. | “She made me laugh”, “I let him go”: Japanese does both with a single ending on the verb, 〜させる.
+sum | 笑う ← 笑わせる، 食べる ← 食べさせる، する ← させる. والشخص مع に أو を: 弟を行かせる، 弟に食べさせる. | 笑う → 笑わせる, 食べる → 食べさせる, する → させる. The person takes に or を: 弟を行かせる, 弟に食べさせる.
+# 行[い]く → 行[い]かせる | كيف نصنع الصيغة | How to make it
+rule | المجموعة 1: الحركة الأخيرة تصير a ثم せる: 行く ← 行かせる، 待つ ← 待たせる. | Group 1: the last vowel becomes a, then せる: 行く → 行かせる, 待つ → 待たせる.
+rule | المجموعة 2: させる بدل る: 食べる ← 食べさせる. والشاذ: する ← させる، 来る ← 来[こ]させる. | Group 2: させる in place of る: 食べる → 食べさせる. Irregular: する → させる, 来る → 来[こ]させる.
+rule | انتبه للأفعال التي تنتهي بـ う: 笑う ← 笑わせる، 習う ← 習わせる. | Careful with verbs in う: 笑う → 笑わせる, 習う → 習わせる.
+= 読[よ]む・読[よ]ませる | يقرأ، يجعله يقرأ | to read, to have someone read
+= 笑[わら]う・笑[わら]わせる | يضحك، يُضحك | to laugh, to make someone laugh
+= 食[た]べる・食[た]べさせる | يأكل، يُطعم | to eat, to have someone eat
+- 練習[れんしゅう]させる | يجعله يتدرّب | to make someone practise
+- 待[ま]たせる | يجعله ينتظر | to keep someone waiting
+- 覚[おぼ]えさせる | يجعله يحفظ | to have someone memorise
+> 先生[せんせい]-は 学生[がくせい]-に 漢字[かんじ]-を 書[か]かせます。 | يجعل المعلّم الطلاب يكتبون الكانجي. | The teacher has the students write kanji.
+> 母[はは]-は 弟[おとうと]-に 野菜[やさい]-を 食[た]べさせます。 | تجعل أمي أخي يأكل الخضار. | My mother makes my brother eat vegetables.
+? 「書[か]く」-の 使役形[しえきけい]-は 「___」-です。 | 書[か]かせる / 書[か]きせる / 書[か]くせる | く تصير か ثم せる: 書かせる. | く becomes か, then せる: 書かせる.
+? 「覚[おぼ]える」-の 使役形[しえきけい]-は 「___」-です。 | 覚[おぼ]えさせる / 覚[おぼ]えらせる / 覚[おぼ]えせる | المجموعة 2: させる بدل る. | Group 2: させる in place of る.
+? 「手伝[てつだ]う」-の 使役形[しえきけい]-は 「___」-です。 | 手伝[てつだ]わせる / 手伝[てつだ]いせる / 手伝[てつだ]うせる | う تصير わ ثم せる: 手伝わせる. | う becomes わ, then せる: 手伝わせる.
+? 「勉強[べんきょう]する」-の 使役形[しえきけい]-は 「勉強[べんきょう]___」-です。 | させる / しせる / すらせる | する ← させる. | する → させる.
+? 先生[せんせい]-は 私[わたし]たち-に 毎日[まいにち] 本[ほん]-を ___ました。 | 読[よ]ませ / 読[よ]みせ / 読[よ]むせ | む تصير ま ثم せる: 読ませました. | む becomes ま, then せる: 読ませました.
+? 友達[ともだち]-を 30分[さんじゅっぷん]-も ___ しまいました。 | 待[ま]たせて / 待[ま]ちせて / 待[ま]つせて | つ تصير た ثم せる: 待たせて. | つ becomes た, then せる: 待たせて.
+# 弟[おとうと]-を 買[か]い物[もの]-に 行[い]かせる | من يأمر ومن يفعل | Who tells, who does
+rule | إذا كان للفعل مفعول مع を فالشخص مع に: 弟に部屋を掃除させる. | If the verb has an object with を, the person takes に: 弟に部屋を掃除させる.
+rule | إذا لم يكن له مفعول فالشخص مع を غالبًا: 弟を買い物に行かせる. | If it has no object, the person usually takes を: 弟を買い物に行かせる.
+rule | المعنى «يجعله» أو «يسمح له»، والسياق يوضّح: 好きなだけ遊ばせる (يدعه يلعب). | It means “make” or “let”, and the context tells which: 好きなだけ遊ばせる (let someone play).
+- 子[こ]ども-に 本[ほん]-を 読[よ]ませる | يجعل الطفل يقرأ كتابًا | to have a child read a book
+- 子[こ]ども-を 外[そと]-で 遊[あそ]ばせる | يدع الطفل يلعب في الخارج | to let a child play outside
+- 娘[むすめ]-に ピアノ-を 習[なら]わせる | يعلّم ابنته البيانو | to have one's daughter learn the piano
+- 息子[むすこ]-を 早[はや]く 寝[ね]させる | يجعل ابنه ينام مبكرًا | to make one's son go to bed early
+> 父[ちち]-は 兄[あに]-に 車[くるま]-を 洗[あら]わせました。 | جعل أبي أخي يغسل السيارة. | My father made my brother wash the car.
+> 休[やす]み-の 日[ひ]-は 子[こ]どもたち-を 川[かわ]-で 遊[あそ]ばせます。 | في العطلة أدع الأطفال يلعبون عند النهر. | On days off I let the children play by the river.
+? 母[はは]-は 妹[いもうと]-___ お皿[さら]-を 洗[あら]わせました。 | に / を / が | هناك مفعول مع を، إذن الشخص مع に. | There is an object with を, so the person takes に.
+? 先生[せんせい]-は 子[こ]どもたち-に 歌[うた]-___ 歌[うた]わせました。 | を / に / が | الأغنية هي المفعول: を. | The song is the object: を.
+? 母[はは]-は 弟[おとうと]-を 買[か]い物[もの]-に ___。 弟[おとうと]-は 牛乳[ぎゅうにゅう]-を 買[か]って きました。 | 行[い]かせました / 行[い]きました / 行[い]かれました | الأم أرسلته: 行かせた. | The mother sent him: 行かせた.
+? 兄[あに]-は 父[ちち]-に 「洗[あら]いなさい」-と 言[い]われて、 車[くるま]-を 洗[あら]いました。 父[ちち]-は 兄[あに]-に 車[くるま]-を ___。 | 洗[あら]わせました / 洗[あら]いました / 洗[あら]って くれました | الأب أمر والأخ غسل: 洗わせた. | The father told him, the brother washed: 洗わせた.
+? 「先生[せんせい]-は サラさん-に 日本語[にほんご]-で 話[はな]させました。」 話[はな]した 人[ひと]-は ___-です。 | サラさん / 先生[せんせい] / 私[わたし] | الشخص مع に هو من يفعل: سارة. | The person with に does the action: Sara.
+? 子[こ]ども-が 疲[つか]れている-ので、 早[はや]く ___ ましょう。 | 寝[ね]させ / 寝[ね]られ / 寝[ね]れ | نجعل الطفل ينام: 寝させる. | We put the child to bed: 寝させる.
+# 笑[わら]わせる・心配[しんぱい]させる | يُضحك ويُقلق | Making someone feel
+rule | مع المشاعر: الشخص الذي يشعر مع を: みんなを笑わせる (يُضحك الجميع). | With feelings, the person who feels takes を: みんなを笑わせる (make everyone laugh).
+rule | لا أمر هنا، بل سبب: 母を心配させてしまいました。 | There is no order here, only a cause: 母を心配させてしまいました。
+rule | عبارة كثيرة الاستعمال: お待たせしました (آسف لأني جعلتك تنتظر). | A phrase you will hear a lot: お待たせしました (sorry to have kept you waiting).
+- お待[ま]たせしました。 | آسف على الانتظار. | Sorry to keep you waiting.
+- 母[はは]-を 喜[よろこ]ばせる | يُفرح أمه | to please one's mother
+- 友達[ともだち]-を 怒[おこ]らせる | يُغضب صديقه | to make a friend angry
+- 父[ちち]-を 心配[しんぱい]させる | يُقلق أباه | to worry one's father
+> カリーム-は おもしろい 話[はなし]-で みんな-を 笑[わら]わせます。 | يُضحك كريم الجميع بقصصه المسلّية. | Karim makes everyone laugh with his funny stories.
+> 電話[でんわ]-を しなくて、 母[はは]-を 心配[しんぱい]させて しまいました。 | لم أتصل فأقلقت أمي للأسف. | I didn't phone and made my mother worry.
+? うそ-を ついて、 友達[ともだち]-を ___ しまいました。 今[いま]-も 話[はな]して くれません。 | 怒[おこ]らせて / 笑[わら]わせて / 喜[よろこ]ばせて | الكذب أغضب الصديق: 怒らせる. | The lie made the friend angry: 怒らせる.
+? 祖母[そぼ]-___ 喜[よろこ]ばせたい-ので、 花[はな]-を 持[も]って 行[い]きます。 | を / で / が | من يشعر يأخذ を: 祖母を喜ばせる. | The one who feels takes を: 祖母を喜ばせる.
+? 遅[おく]れて すみません。 お___ しました。 | 待[ま]たせ / 待[ま]ちせ / 待[ま]つせ | العبارة الثابتة: お待たせしました. | The set phrase: お待たせしました.
+? 弟[おとうと]-の おもしろい 顔[かお]-は、 いつも 家族[かぞく]-を ___。 | 笑[わら]わせます / 笑[わら]います / 笑[わら]われます | وجهه يُضحك العائلة: 笑わせる. | His face makes the family laugh: 笑わせる.
+? 夜[よる] 遅[おそ]く 帰[かえ]って、 両親[りょうしん]-を ___ しまいました。 | 心配[しんぱい]させて / 心配[しんぱい]られて / 心配[しんぱい]せて | أنا سبّبت القلق للوالدين: 心配させる. | I caused my parents to worry: 心配させる.
+? 悲[かな]しい 話[はなし]-で 妹[いもうと]-を ___ しまいました。 | 泣[な]かせて / 泣[な]いて / 泣[な]かれて | القصة أبكت أختي: 泣かせる. | The story made my sister cry: 泣かせる.
+
+@lesson G2 | 〜のに・〜けれど・それに | مع أن، لكن، وفوق ذلك | Although, but, and besides
+intro | نربط فكرتين متعاكستين: のに مع دهشة أو عتب، وけれど بلا شعور خاص. ثم نزيد فكرة بـ それに. | We join two ideas that clash: のに with surprise or complaint, けれど with no special feeling. Then we add an idea with それに.
+sum | 薬を飲んだのに、治らない = مع أني شربت الدواء. 高いけれど、いい = غالٍ لكنه جيد. それに = وفوق ذلك. | 薬を飲んだのに、治らない = although I took medicine. 高いけれど、いい = dear but good. それに = and besides.
+# 薬[くすり]-を 飲[の]んだ-のに | مع أني شربت الدواء | Although I took medicine
+rule | のに = «مع أنّ»: النتيجة عكس ما توقعناه، وفيها دهشة أو عتب. | のに = “although”: the result is not what we expected, with surprise or complaint.
+rule | قبلها الصيغة العادية. ومع الاسم وصفة な نضع な: 日曜日なのに، 元気なのに. | The plain form stands before it. Nouns and な adjectives take な: 日曜日なのに, 元気なのに.
+rule | ので عكسها، فهي للسبب: 雨なので、行きません。 雨なのに、行きます。 | ので is the opposite, for reasons: 雨なので、行きません。 雨なのに、行きます。
+- 約束[やくそく]した-のに | مع أننا اتفقنا | although we had agreed
+- まだ 若[わか]い-のに | مع أنه ما زال شابًا | although still young
+- 夏[なつ]-な-のに 寒[さむ]い。 | الجو بارد مع أنه صيف. | It's cold although it's summer.
+- 知[し]っている-のに 言[い]わない。 | يعرف لكنه لا يقول. | They know but won't say.
+> 薬[くすり]-を 飲[の]んだ-のに、 まだ 頭[あたま]-が 痛[いた]い-です。 | ما زال رأسي يؤلمني مع أني شربت الدواء. | My head still hurts although I took medicine.
+> 日曜日[にちようび]-な-のに、 父[ちち]-は 仕事[しごと]-に 行[い]きました。 | ذهب أبي إلى العمل مع أن اليوم أحد. | My father went to work although it's Sunday.
+? 約束[やくそく]した-___、 友達[ともだち]-は 来[き]ませんでした。 | のに / ので / から | النتيجة عكس المتوقع: のに. | The result is not what we expected: のに.
+? 毎日[まいにち] 練習[れんしゅう]した-___、 上手[じょうず]-に なりました。 | ので / のに / けれど | النتيجة متوقعة، فهذا سبب: ので. | The result is expected, so a reason: ので.
+? 今日[きょう]-は 休[やす]み-___-のに、 早[はや]く 起[お]きて しまいました。 | な / だ / の | بعد الاسم: なのに. | After a noun: なのに.
+? この 店[みせ]-は 高[たか]い-のに、 ___。 | あまり おいしくない-です / とても おいしい-です / お客[きゃく]さん-が 少[すく]ない-です | نتوقع من الغالي طعمًا جيدًا، والنتيجة عكس ذلك. | We expect something dear to be good, and it isn't.
+? 弟[おとうと]-は 元気[げんき]-な-___、 「頭[あたま]-が 痛[いた]い」-と 言[い]って 学校[がっこう]-を 休[やす]みました。 | のに / ので / から | تغيّب وهو بصحة جيدة: のに. | He stayed away although he was well: のに.
+? たくさん 寝[ね]た-のに、 まだ ___-です。 | 眠[ねむ]い / 元気[げんき] / 明[あか]るい | بعد نوم كثير لا نتوقع النعاس. | After a lot of sleep we don't expect to be sleepy.
+# 難[むずか]しい-けれど おもしろい | صعب لكنه ممتع | Hard but fun
+rule | けれど = «لكن»، تأتي في آخر الجملة الأولى: 難しいけれど、おもしろい。 | けれど = “but”, and it closes the first half: 難しいけれど、おもしろい。
+rule | في الكلام اليومي تقصر إلى けど. وبعدها يمكن أن نطلب أو نقترح، بعكس のに. | In everyday talk it shrinks to けど. A request or suggestion may follow, unlike with のに.
+rule | مع الاسم وصفة な بالصيغة العادية نضع だ: 春だけれど، 静かだけれど. | After a noun or な adjective in plain style use だ: 春だけれど, 静かだけれど.
+- 狭[せま]い-けれど 便利[べんり]-です。 | ضيّق لكنه عملي. | It's small but handy.
+- 悪[わる]い-けど、 手伝[てつだ]って。 | آسف، لكن ساعدني. | Sorry, but give me a hand.
+- 高[たか]い-です-けれど、 いい 物[もの]-です。 | غالٍ لكنه جيد. | It's dear, but it's a good one.
+- 行[い]きたい-けど、 時間[じかん]-が ない。 | أريد أن أذهب لكن لا وقت عندي. | I'd like to go, but I have no time.
+> 日本語[にほんご]-は 難[むずか]しい-けれど、 とても おもしろい-です。 | اليابانية صعبة لكنها ممتعة جدًا. | Japanese is hard, but it is great fun.
+> よく けんか-を します-けれど、 弟[おとうと]-が 大好[だいす]き-です。 | نتشاجر كثيرًا لكني أحب أخي كثيرًا. | We often quarrel, but I love my brother dearly.
+? この 部屋[へや]-は 狭[せま]い-___、 駅[えき]-から 近[ちか]くて 便利[べんり]-です。 | けれど / ので / から | عيب ثم ميزة: けれど. | A drawback, then an advantage: けれど.
+? 少[すこ]し 寒[さむ]い-です-___、 窓[まど]-を 開[あ]けて-も いい-です-か。 | けれど / のに / ので | بعدها سؤال وطلب، والمعنى متعاكس: けれど. | A request follows and the ideas clash: けれど.
+? もう 春[はる]-___-けれど、 今日[きょう]-は とても 寒[さむ]い。 | だ / な / の | بعد الاسم: だけれど. | After a noun: だけれど.
+? 昨日[きのう]-は 疲[つか]れていました-___、 宿題[しゅくだい]-は 全部[ぜんぶ] しました。 | けれど / から / ので | نتيجة عكس التعب: けれど. | The opposite of what tiredness brings: けれど.
+? 一緒[いっしょ]に 行[い]きたい-けど、 ___。 | 今日[きょう]-は 忙[いそが]しい-の / 今日[きょう]-は ひま-な-の / 今[いま] 行[い]く-よ | بعد «أريد لكن» يأتي ما يمنع: 忙しい. | After “I'd like to, but” comes what stops us: 忙しい.
+? 悪[わる]い-___、 この 荷物[にもつ]-を 持[も]って くれる？ | けど / のに / ので | نقدّم للطلب بلطف: 悪いけど. | Leading into a request: 悪いけど.
+# それ-に | وفوق ذلك | And besides
+rule | それに تزيد فكرة من الاتجاه نفسه: 安いです。それに、おいしいです。 | それに adds an idea that points the same way: 安いです。それに、おいしいです。
+rule | الفكرة الثانية كثيرًا ما تأخذ も: それに、値段も安いです。 | The second idea often takes も: それに、値段[ねだん]も安いです。
+- それに、 とても 安[やす]い-です。 | وفوق ذلك هو رخيص جدًا. | Besides, it's very cheap.
+- それに、 雨[あめ]-も 降[ふ]っています。 | وفوق ذلك المطر ينزل. | What's more, it's raining.
+- それに、 もう 遅[おそ]い-です。 | ثم إن الوقت متأخر. | Besides, it's late.
+- それ-だけじゃ ない。 | وليس هذا فقط. | And that's not all.
+> ゆきさん-は やさしい-です。 それに、 とても おもしろい-です。 | يوكي لطيفة، وفوق ذلك هي مسلّية جدًا. | Yuki is kind. Besides, she is great fun.
+> 今日[きょう]-は 寒[さむ]い-です。 それに、 風[かぜ]-も 強[つよ]い-です。 | الجو بارد اليوم، وفوق ذلك الريح قوية. | It's cold today. What's more, the wind is strong.
+? この アパート-は 駅[えき]-から 近[ちか]い-です。 ___、 家賃[やちん]-も 安[やす]い-です。 | それに / けれど / だから | ميزة فوق ميزة: それに. | One advantage on top of another: それに.
+? 頭[あたま]-が 痛[いた]い-です。 ___、 熱[ねつ]-も あります。 | それに / けれど / では | نزيد شكوى ثانية: それに. | We add a second complaint: それに.
+? あの 先生[せんせい]-は 親切[しんせつ]-です。 それに、 ___。 | 説明[せつめい]-も わかりやすい-です / いつも 怒[おこ]っています / 説明[せつめい]-が 下手[へた]-です | نزيد مدحًا ثانيًا في الاتجاه نفسه. | We add more praise, pointing the same way.
+? この かばん-は 軽[かる]い-です。 それに、 ポケット-___ 多[おお]い-です。 | も / を / で | الفكرة الثانية مع も: ポケットも. | The second idea takes も: ポケットも.
+? この 靴[くつ]-は 高[たか]い-です。 ___、 少[すこ]し 小[ちい]さい-です。 買[か]いません。 | それに / けれど / だから | عيب فوق عيب، لذلك لن نشتري: それに. | One drawback on top of another, so we won't buy: それに.
+? ゆきさん-と-は よく けんか-を します。 ___、 とても 仲[なか]-が いい-です。 | けれど / それに / では | الفكرتان متعاكستان: けれど. | The two ideas clash: けれど.
+
+@lesson R1 | 青[あお]い 傘[かさ]（13）：どうぞ | المظلة الزرقاء (13): تفضّل | The blue umbrella (13): Please, take it
+intro | حكت هانا لسلمى قصة المظلة: أعارها غريب مظلته يومًا، وهي تعير منذ ذلك الوقت. وهذه حلقتنا الأخيرة. | Hana told Selma the story of the umbrella: a stranger once lent her his, and she has lent hers ever since. This is our last episode.
+sum | انتهت قصتنا كما بدأت: محطة ومطر وكلمة どうぞ. في المستوى التالي قصة جديدة عن ساعة متوقفة. | Our story ends as it began: a station, rain and the word どうぞ. In the next level a new story awaits, about a stopped clock.
+# 次[つぎ]-の 雨[あめ]-の 日[ひ] | اليوم الماطر التالي | The next rainy day
+rule | انتبه إلى いい天気なのに (مع أن الطقس جميل) و ぬれたまま (وهو مبلّل) و びっくりする (يتفاجأ). | Watch for いい天気なのに (although it's fine), ぬれたまま (still wet) and びっくりする (be surprised).
+- 返[かえ]す | يعيد شيئًا إلى صاحبه | to give back
+- 首[くび]-を 振[ふ]る | يهزّ رأسه نفيًا | to shake one's head
+- 一[いっ]か月[げつ]後[ご] | بعد شهر | a month later
+- 揺[ゆ]れる | يتمايل، يهتز | to sway, to swing
+> 「花[はな]さん、 この 傘[かさ]-を 返[かえ]し-に 来[き]ました」-と セルマ-は 言[い]った。 | قالت سلمى: «يا هانا، جئت لأعيد إليكِ هذه المظلة». | “Hana, I came to give this umbrella back,” said Selma.
+> 花[はな]さん-は 首[くび]-を 振[ふ]った。 「次[つぎ]-の 雨[あめ]-の 日[ひ]-まで、 持[も]っていて ください。」 | هزّت هانا رأسها: «احتفظي بها حتى اليوم الماطر التالي». | Hana shook her head. “Keep it until the next rainy day.”
+> 外[そと]-は いい 天気[てんき]-な-のに、 セルマ-は 泣[な]きそう-だった。 | كان الطقس جميلًا في الخارج، ومع ذلك كادت سلمى تبكي. | Although it was fine outside, Selma was close to tears.
+> 一[いっ]か月[げつ]後[ご]、 セルマ-が あの 小[ちい]さい 駅[えき]-に いる-と、 雨[あめ]-が 降[ふ]り始[はじ]めた。 | بعد شهر كانت سلمى في تلك المحطة الصغيرة، فبدأ المطر ينزل. | A month later Selma was at that small station when it began to rain.
+> 制服[せいふく]-の 男[おとこ]-の 子[こ]-が、 ぬれた まま 立[た]っている。 傘[かさ]-が ない。 | هناك تلميذ بالزي المدرسي يقف مبلّلًا، وليس معه مظلة. | A schoolboy in uniform is standing there, wet through. He has no umbrella.
+> 電車[でんしゃ]-が 来[き]た。 セルマ-は 青[あお]い 傘[かさ]-を 出[だ]した。 「どうぞ。」 | وصل القطار. مدّت سلمى المظلة الزرقاء وقالت: «تفضّل». | The train came. Selma held out the blue umbrella. “Please, take it.”
+> 男[おとこ]-の 子[こ]-は びっくりした。 「えっ、 でも、 お姉[ねえ]さん-の 傘[かさ]-は？」 | تفاجأ الولد: «ماذا؟ لكن، ومظلتكِ أنتِ؟» | The boy was surprised. “Oh, but what about you?”
+> セルマ-は 笑[わら]って 電車[でんしゃ]-に 乗[の]った。 傘[かさ]-の 小[ちい]さい 名札[なふだ]-が 風[かぜ]-に 揺[ゆ]れていた。 | ابتسمت سلمى وركبت القطار، وكانت بطاقة المظلة الصغيرة تتمايل في الريح. | Selma smiled and got on the train. The umbrella's tag swung in the wind.
+? セルマ-は 傘[かさ]-を ___-に 来[き]た。 | 返[かえ]し / 買[か]い / 作[つく]り | في النص: 返しに来ました. | The text says: 返しに来ました.
+? 花[はな]さん-は 「___-まで 持[も]っていて ください」-と 言[い]った。 | 次[つぎ]-の 雨[あめ]-の 日[ひ] / 次[つぎ]-の 木曜日[もくようび] / 来年[らいねん] | تبقى المظلة معها حتى المطر التالي. | She keeps the umbrella until the next rain.
+? セルマ-は ___-に あの 駅[えき]-に いた。 | 一[いっ]か月[げつ]後[ご] / 次[つぎ]-の 日[ひ] / 一年後[いちねんご] | في النص: بعد شهر. | The text says: a month later.
+? 男[おとこ]-の 子[こ]-は ___-が なかった。 | 傘[かさ] / 切符[きっぷ] / かばん | كان مبلّلًا بلا مظلة. | He was wet, with no umbrella.
+? セルマ-は 「___」-と 言[い]って、 傘[かさ]-を 出[だ]した。 | どうぞ / ごめんね / さようなら | الكلمة نفسها التي قالتها هانا في البداية. | The same word Hana said at the start.
+? セルマ-は 笑[わら]って ___。 | 電車[でんしゃ]-に 乗[の]った / 家[いえ]-へ 走[はし]った / 傘[かさ]-を 閉[と]じた | في النص: 笑って電車に乗った. | The text says: 笑って電車に乗った.
+# 今日[きょう]-の 漢字[かんじ] | كانجي اليوم | Today's kanji
+rule | 心 هو القلب، ونراه أسفل رموز المشاعر والتفكير مثل 思. | 心 is the heart. You see it at the bottom of kanji for feeling and thinking, such as 思.
+rule | 泣 فيه نقاط الماء: دموع. و 笑 فوقه رمز الخيزران. | 泣 has the drops of water: tears. 笑 has the bamboo sign on top.
+= 心[こころ] | قلب، نفس: こころ، シン | heart, mind: こころ, シン
+= 思[おも] | تفكير: おも(う)، シ | think: おも(う), シ
+= 泣[な] | بكاء: な(く)، キュウ | cry: な(く), キュウ
+= 笑[わら] | ضحك: わら(う)، ショウ | laugh: わら(う), ショウ
+- 安心[あんしん] | اطمئنان | relief, peace of mind
+- 思[おも]い出[で] | ذكرى | memory
+- 泣[な]き声[ごえ] | صوت البكاء | crying, sobs
+- 笑顔[えがお] | وجه مبتسم | smiling face
+> 祖母[そぼ]-の 笑顔[えがお]-を 見[み]る-と、 安心[あんしん]します。 | أطمئن عندما أرى ابتسامة جدتي. | When I see my grandmother's smile, I feel at ease.
+> 京都[きょうと]-の 旅行[りょこう]-は いい 思[おも]い出[で]-です。 | رحلة كيوتو ذكرى جميلة. | The trip to Kyoto is a happy memory.
+? 悲[かな]しい 映画[えいが]-を 見[み]て、 ___いて しまいました。 | 泣[な] / 笑[わら] / 思[おも] | فيلم حزين، إذن بكاء: 泣く. | A sad film, so crying: 泣く.
+? おもしろい 話[はなし]-を 聞[き]いて、 みんな ___いました。 | 笑[わら] / 泣[な] / 心[こころ] | قصة مضحكة، إذن ضحك: 笑う. | A funny story, so laughing: 笑う.
+? 私[わたし]-は この 本[ほん]-が いい-と ___います。 | 思[おも] / 笑[わら] / 泣[な] | نعبّر عن رأينا: と思います. | Giving an opinion: と思います.
+? 「笑顔[えがお]」-の 読[よ]み方[かた]-は 「___」-です。 | えがお / わらかお / えみかお | قراءة خاصة: 笑顔 = えがお. | A special reading: 笑顔 = えがお.
+? 荷物[にもつ]-が 見[み]つかって、 安[あん]___しました。 | 心[しん] / 思[おも] / 笑[わら] | الاطمئنان «هدوء القلب»: 安心. | Relief is a “peaceful heart”: 安心.
+? あの 人[ひと]-は ___-が 広[ひろ]い 人[ひと]-です。 すぐ 許[ゆる]して くれます。 | 心[こころ] / 目[め] / 声[こえ] | «واسع القلب» = متسامح: 心が広い. | “Wide-hearted” = generous: 心が広い.
+
+@lesson Q1 | まとめ 31課[さんじゅういっか] | مراجعة الوحدة 31 | Review: unit 31
+intro | مراجعة المشاعر والصداقة، وصيغة 〜させる، والربط بـ 〜のに و〜けれど و それに. | Review of feelings and friendship, the form 〜させる, and linking with 〜のに, 〜けれど and それに.
+sum | راجعنا الوحدة 31. التالي: آخر وحدة في A2: الأخبار والخطط، وجمع صيغ الفعل، ثم الاختبار النهائي. | Unit 31 reviewed. Next: the last unit of A2, with news and plans, all the verb forms together, and then the final test.
+words
+# 友達[ともだち]-と 私[わたし] | أنا وصديقي | My friend and I
+rule | المشاعر وسببها: 会えてうれしい. وما نسبّبه لغيرنا: 笑わせる، 心配させる. | Feelings and their cause: 会えてうれしい. What we make others feel: 笑わせる, 心配させる.
+rule | のに مع دهشة، けれど تعاكس عادي، それに زيادة. | のに with surprise, けれど plain contrast, それに an addition.
+- 仲直[なかなお]りしましょう。 | لنتصالح. | Let's make up.
+- 気[き]-に しないで。 | لا تهتم. | Never mind.
+- お待[ま]たせしました。 | آسف على الانتظار. | Sorry to keep you waiting.
+- 本当[ほんとう]-に うれしい！ | أنا سعيد حقًا! | I'm so happy!
+> けんか-を した-けれど、 すぐ 仲直[なかなお]りしました。 | تشاجرنا لكننا تصالحنا بسرعة. | We quarrelled, but we soon made up.
+> 兄[あに]-は いつも 家族[かぞく]-を 笑[わら]わせます。 | أخي يُضحك العائلة دائمًا. | My brother always makes the family laugh.
+? 昔[むかし]-の 友達[ともだち]-に ___、 うれしかった-です。 | 会[あ]えて / 会[あ]えた / 会[あ]える | السبب بصيغة て: 会えて. | The reason takes the て form: 会えて.
+? 先生[せんせい]-は 学生[がくせい]-に 作文[さくぶん]-を ___ました。 | 書[か]かせ / 書[か]きせ / 書[か]くせ | く تصير か ثم せる: 書かせました. | く becomes か, then せる: 書かせました.
+? 天気予報[てんきよほう]-は 晴[は]れ-だった-___、 雨[あめ]-が 降[ふ]りました。 | のに / ので / から | عكس المتوقع: のに. | Not what we expected: のに.
+? 悪[わる]い こと-を した-ので、 友達[ともだち]-に ___。 | 謝[あやま]りました / 笑[わら]いました / 怒[おこ]りました | نعتذر عن الخطأ: 謝る. | We apologise for a wrong: 謝る.
+? この 仕事[しごと]-は おもしろい-です。 ___、 給料[きゅうりょう]-も いい-です。 | それに / けれど / のに | ميزة فوق ميزة: それに. | One advantage on top of another: それに.
+? これ-は ___-です。 だれ-に-も 言[い]わないで ください。 | 秘密[ひみつ] / 相談[そうだん] / 仲直[なかなお]り | لا نقوله لأحد: 秘密. | We tell no one: 秘密.
+? 母[はは]-は 弟[おとうと]-___ 薬[くすり]-を 飲[の]ませました。 | に / が / で | هناك مفعول مع を، إذن الشخص مع に. | There is an object with を, so the person takes に.
+? 大勢[おおぜい]-の 人[ひと]-の 前[まえ]-で 話[はな]す とき、 とても ___。 | 緊張[きんちょう]します / 安心[あんしん]します / 別[わか]れます | أمام جمهور كبير نتوتر: 緊張する. | In front of a big audience we get nervous: 緊張する.

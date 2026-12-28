@@ -302,6 +302,9 @@ export const adminLinkStudyGuide = createServerFn({ method: "POST" })
 
     // A guide row never changes once ready, so a final copy printed before is still right.
     if (!guide.learner_path) {
+      const { japaneseText, loadReadings } = await import("@/lib/japanese");
+      const japanese = japaneseText(content.data.title);
+      if (japanese) await loadReadings();
       const [{ renderGuideHtml }, { renderPdf, DEFAULT_GUIDES_URL }, { getServerRuntimeSecret }] =
         await Promise.all([
           import("@/lib/guides/guide-html"),
@@ -309,7 +312,11 @@ export const adminLinkStudyGuide = createServerFn({ method: "POST" })
           import("@/lib/config.server"),
         ]);
       const rendered = await renderPdf({
-        html: renderGuideHtml(content.data, { draft: false, fontBase: "fonts/" }),
+        html: renderGuideHtml(content.data, {
+          draft: false,
+          fontBase: "fonts/",
+          sounds: japanese,
+        }),
         url: (await getServerRuntimeSecret("RITA_GUIDES_URL")) || DEFAULT_GUIDES_URL,
         token: await getServerRuntimeSecret("MODAL_START_TOKEN"),
       });
