@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        voice: [em_alex+am_michael+hm_psi, ef_dora+af_heart+hf_alpha+hf_alpha]
+        voice: [ef_dora+af_heart+hf_alpha+hf_alpha, ef_dora+hf_alpha]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,7 +31,6 @@ jobs:
       - run: |
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro==0.9.4" "misaki[en]==0.9.4" soundfile numpy huggingface_hub "transformers<5" hydra-core omegaconf sentencepiece tqdm onnx onnxruntime
-          python scripts/voice-engine/export_armenian.py out/steady ${{ matrix.voice }}
-          python scripts/voice-engine/export_armenian.py out/as-it-was ${{ matrix.voice }} as-it-was
+          for mode in all noconv lstm none; do python scripts/voice-engine/export_armenian.py out/$mode ${{ matrix.voice }} mode=$mode; done
           python experiments/armenian-voice/pick.py
           python experiments/armenian-voice/context.py out texts.json fresh.json tried

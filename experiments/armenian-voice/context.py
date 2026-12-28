@@ -13,7 +13,7 @@ source = (pathlib.Path(__file__).parent / "light.py").read_text(encoding="utf-8"
 exec(source[source.index("JOINED ="): source.index("def letters")])
 WAYS["x"] = {"ɹ": "ɾ", "χ": "xx"}
 folder = pathlib.Path(argv[1])
-about = json.load(open(folder / "steady" / "hy.json"))
+about = json.load(open(folder / "all" / "hy.json"))
 vocab, style = about["vocab"], np.array(about["style"], dtype=np.float32) / about["scale"]
 known = lambda line: "".join(c for c in line if c in vocab)
 options = ort.SessionOptions(); options.intra_op_num_threads = 1
@@ -24,7 +24,7 @@ alike = lambda t: letters(t).replace("թիուն", "թյուն").replace("թիւ
 everything = [t for f in argv[2:4] for t in json.load(open(f, encoding="utf-8"))]
 for file in sorted(folder.glob("*/hy.onnx")):
     session = ort.InferenceSession(str(file), options, providers=["CPUExecutionProvider"])
-    print("==", file, round(file.stat().st_size / 1e6, 1), "MB")
+    print("==", file, "memory", int(open("/proc/self/statm").read().split()[1]) * 4 // 1024, "MB;", round(file.stat().st_size / 1e6, 1), "MB")
     file = file.parent.name
     # The sentences, whole.
     wrong = total = right = 0
@@ -38,7 +38,7 @@ for file in sorted(folder.glob("*/hy.onnx")):
             heard = ears.transcribe("ear.wav", language="hy")["raw"].text or ""
         wrong += slips(item["text"], heard); total += len(letters(item["text"])); right += alike(item["text"]) == alike(heard)
     print(f"== {file} sentences: letters wrong {100 * wrong / total:.1f}%, right {right} of {len(lines)}", flush=True)
-    for back in ((None, 10, 4, 2, 1) if file == "steady" else (None, 20)):
+    for back in (2, 3):
         out = pathlib.Path(argv[4]) / f"{file}-{back}"
         out.mkdir(parents=True, exist_ok=True)
         rows, spent = [], 0.0

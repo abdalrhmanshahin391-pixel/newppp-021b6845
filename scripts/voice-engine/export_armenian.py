@@ -151,9 +151,9 @@ def shrink(path):
             continue
         scale = np.maximum(np.abs(value).reshape(value.shape[0], -1).max(1), 1e-9).astype(np.float32) / 127
         small = np.round(value / scale.reshape(-1, *[1] * (value.ndim - 1))).astype(np.int8)
-        kept += [numpy_helper.from_array(small, f"{table.name}_small"), numpy_helper.from_array(scale, f"{table.name}_by"), numpy_helper.from_array(np.zeros_like(scale, dtype=np.int8), f"{table.name}_nought")]
-        nodes.append(onnx.helper.make_node("DequantizeLinear", [f"{table.name}_small", f"{table.name}_by", f"{table.name}_nought"], [table.name], axis=0))
-        print("smaller:", table.name[:60], value.shape)
+        kept += [numpy_helper.from_array(small, f"{table.name}_small"), numpy_helper.from_array(scale.reshape(-1, *[1] * (value.ndim - 1)), f"{table.name}_by")]
+        nodes.append(onnx.helper.make_node("Cast", [f"{table.name}_small"], [f"{table.name}_wide"], to=onnx.TensorProto.FLOAT))
+        nodes.append(onnx.helper.make_node("Mul", [f"{table.name}_wide", f"{table.name}_by"], [table.name]))
     del model.graph.initializer[:]
     model.graph.initializer.extend(kept)
     old = list(model.graph.node)
@@ -183,7 +183,12 @@ if __name__ == "__main__":
         input_names=["input_ids", "style", "from"], output_names=["waveform", "duration"],
         dynamic_axes={"input_ids": {1: "n"}, "waveform": {0: "t"}, "duration": {0: "n"}}, do_constant_folding=True, dynamo=False,
     )
-    quantize_dynamic(str(full), str(small), weight_type=QuantType.QUInt8)
+    mode = next((a[5:] for a in sys.argv if a.startswith("mode=")), "all")
+    kinds = {"all": None, "noconv": ["MatMul", "Gemm", "LSTM", "Gather"], "lstm": ["LSTM"]}
+    if mode == "none":
+        small.write_bytes(full.read_bytes())
+    else:
+        quantize_dynamic(str(full), str(small), weight_type=QuantType.QUInt8, op_types_to_quantize=kinds[mode], per_channel=mode != "all")
     print("eight-bit:", round(small.stat().st_size / 1e6, 1), "MB")
     shrink(str(small))
     print("smaller tables:", round(small.stat().st_size / 1e6, 1), "MB")
