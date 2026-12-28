@@ -36,9 +36,10 @@ def spoken(text):
 
 def letters(text):
     """Only the sounds that are written: no marks, and today's spelling where a listener uses the old one."""
-    text = unicodedata.normalize("NFC", text).lower().replace("և", "եվ").replace("իւ", "յու")
-    text = re.sub(r"(?<!ո)ւ", "վ", text)
-    return re.sub(r"[^\u0561-\u0587]", "", text)
+    text = unicodedata.normalize("NFC", text).lower().replace("և", "եվ")
+    # The marks first: they stand inside a word, and "ու" is two letters.
+    text = re.sub(r"[^\u0561-\u0587\s]", "", text).replace("իւ", "յու")
+    return re.sub(r"\s", "", re.sub(r"(?<!ո)ւ", "վ", text))
 
 
 def slips(said, heard):

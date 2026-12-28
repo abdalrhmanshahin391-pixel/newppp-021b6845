@@ -44,11 +44,13 @@ jobs:
             gh run download $run --pattern 'voice-*' --dir "got-$run" --repo ${{ github.repository }}
             cp got-$run/*/* out/
           done
+          gh run download 52363902027 --name last --dir before --repo ${{ github.repository }}
+          for kind in voice doubts sum; do cp before/$kind-99.json out/$kind-98.json; done
           ls out/voice-*.json | wc -l
           python - <<'PY'
           import glob, json
           have = {k.split("/")[1] for f in glob.glob("out/voice-*.json") for k in json.load(open(f))}
-          rest = [[k, t] for k, t in json.load(open("voice-texts.json"))["hy"] if k not in have]
+          rest = [[k, t] for k, t in json.load(open("voice-texts.json"))["hy"] if k not in have or k in "jhh6vwdm9m 3a0ksrnluf hyekg3g7oi 1i6tiztet0p p3q46ohcxa p02iawan7f 23uxymz7kqb 1wckvi6ojdh ywt7yv5pkr 2e42xmgop7i 1be803yn3av 288ebmzo1aa lpiiu43kzx 12i59in6s7r 2f330rz8hl4 28sl22xb70f 209dfeqphz4 h9u73hd3wa 1abfynj2610 vbx5f3gku6 dc4jtvd3tz 2fhafynncrg 12lnmxi51pw 28cftazau42 1gbw5m691sx".split()]
           print("== recorded", len(have), "missing", len(rest), [t for _, t in rest])
           json.dump({"hy": rest}, open("rest.json", "w"))
           PY
@@ -56,9 +58,20 @@ jobs:
           here=scripts/voice-library/armenian
           for take in 0 1 2 3; do python $here/read.py $part $take | grep "=="; done
           second/bin/python $here/second.py $part 2>&1 | tail -1
-          for take in 4 5 6 7 8 9; do python $here/read.py $part $take | grep "=="; done
+          for take in 4 5 6 7; do python $here/read.py $part $take | grep "=="; done
+          second/bin/python $here/second.py $part 2>&1 | tail -1
+          for take in 8 9 10 11; do python $here/read.py $part $take | grep "=="; done
           second/bin/python $here/second.py $part 2>&1 | tail -1
           python $here/pack.py $part last
+          # Only what the first listener now hears right takes the place of an earlier recording.
+          python - <<'PY'
+          import json
+          doubts = {d["key"] for d in json.load(open("last/doubts-00.json"))}
+          made = json.load(open("last/voice-00.json"))
+          good = {k: v for k, v in made.items() if k.split("/")[1] not in doubts}
+          print("== better now", len(good), "of", len(made))
+          json.dump(good, open("last/voice-00.json", "w"))
+          PY
           for kind in voice doubts sum; do mv last/$kind-00.json last/$kind-99.json; done
       - uses: actions/upload-artifact@v4
         with:
@@ -83,6 +96,8 @@ jobs:
             gh run download $run --pattern 'voice-*' --dir "got-$run" --repo ${{ github.repository }}
             cp got-$run/*/* out/
           done
+          gh run download 52363902027 --name last --dir before --repo ${{ github.repository }}
+          for kind in voice doubts sum; do cp before/$kind-99.json out/$kind-98.json; done
           ls out/voice-*.json | wc -l
           gh run download ${{ github.run_id }} --name last --dir last --repo ${{ github.repository }}
           cp last/* out/
