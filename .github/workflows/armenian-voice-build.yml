@@ -18,12 +18,14 @@ jobs:
       fail-fast: false
       matrix:
         voices:
-          - am_michael+hm_psi,hf_alpha
-          - em_alex,am_fenrir+hm_psi
-          - am_michael+em_alex+hm_psi,am_michael+hm_omega+hm_psi
-          - am_michael+em_alex,am_michael+hf_alpha
-          - am_michael,am_fenrir+em_alex
-          - hm_psi,af_heart+hf_alpha
+          - hm_psi
+          - hf_alpha
+          - am_michael+hm_psi
+          - am_fenrir+hm_psi
+          - em_alex+hm_psi
+          - am_michael+hm_psi+hm_psi
+          - em_alex
+          - af_heart+hf_alpha+hf_alpha
     steps:
       - uses: actions/checkout@v4
         with:
