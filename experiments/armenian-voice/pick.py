@@ -56,5 +56,11 @@ rest = [t for t in known if t not in listen and not re.search(r"\d|…", t)]
 words = random.sample([t for t in rest if known[t][0] == "w"], 40)
 lines = random.sample([t for t in rest if known[t][0] == "s"], 32)
 out = [dict(text=t, kind=known[t][0], level=known[t][1], ar=known[t][2], listen=t in listen) for t in listen + words + lines]
+# A second hundred that nothing was tuned on.
+random.seed(11)
+used = {x["text"] for x in out}
+rest = [t for t in rest if t not in used]
+fresh = random.sample([t for t in rest if known[t][0] == "w"], 60) + random.sample([t for t in rest if known[t][0] == "s"], 40)
+json.dump([dict(text=t, kind=known[t][0], level=known[t][1], ar=known[t][2], listen=False) for t in fresh], open("fresh.json", "w", encoding="utf-8"), ensure_ascii=False)
 json.dump(out, open("texts.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 print(len(out), "texts;", sum(x["listen"] for x in out), "to listen to")

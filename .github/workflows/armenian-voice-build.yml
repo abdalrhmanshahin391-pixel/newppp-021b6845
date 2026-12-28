@@ -1,41 +1,60 @@
 name: Armenian voice trial
-# Temporary, on this branch only: can the voice model that already runs on a learner's device say
-# Armenian? It writes nothing but its log.
+# Temporary, on this branch only: the light Armenian voice as it would run on a learner's device, on texts
+# that nothing was tuned on, beside the recorded voice and Silero's. It writes nothing but its log.
 on:
   push:
     branches: [claude/project-thread-80fyib]
-    paths: [".github/workflows/armenian-voice-build.yml", "experiments/armenian-voice/light.py"]
+    paths: [".github/workflows/armenian-voice-build.yml"]
 permissions:
   contents: read
 concurrency:
   group: armenian-voice
   cancel-in-progress: true
 jobs:
-  light:
+  compare:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
-        voices:
-          - hm_psi
-          - hf_alpha
-          - am_michael+hm_psi
-          - am_fenrir+hm_psi
-          - em_alex+hm_psi
-          - am_michael+hm_psi+hm_psi
-          - em_alex
-          - af_heart+hf_alpha+hf_alpha
+        voice: [af_heart+hf_alpha+hf_alpha, am_michael+hm_psi+hm_psi, hm_psi, silero, recorded]
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox espeak-ng
       - run: |
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro==0.9.4" numpy soundfile huggingface_hub "transformers<5" onnx onnxruntime hydra-core omegaconf sentencepiece tqdm accelerate
-      - run: python experiments/armenian-voice/pick.py
-      - run: python experiments/armenian-voice/light.py ${{ matrix.voices }} texts.json out
+          pip install -q numpy soundfile huggingface_hub "transformers<5" onnx onnxruntime hydra-core omegaconf sentencepiece tqdm accelerate
+          python -m venv second && second/bin/pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          second/bin/pip install -q "nemo_toolkit[asr]" soundfile
+      - run: |
+          python experiments/armenian-voice/pick.py
+          here=experiments/armenian-voice
+          case "${{ matrix.voice }}" in
+            silero) python $here/silero.py texts.json tuned fresh.json fresh ;;
+            recorded)
+              pip install -q qwen-tts==0.1.1
+              python -m venv timbre && timbre/bin/pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+              timbre/bin/pip install -q "kokoro==0.9.4" "misaki[en]==0.9.4" soundfile numpy pip
+              timbre/bin/python -m spacy download en_core_web_sm
+              timbre/bin/python $here/ref.py michael
+              python $here/make.py michael fresh.json fresh ;;
+            *)
+              curl -sSfLO https://github.com/${{ github.repository }}/releases/download/shadowing-voice-v1/en.onnx
+              cp public/voice-engine/en.json en.json
+              python $here/device.py "${{ matrix.voice }}" texts.json tuned
+              python $here/device.py "${{ matrix.voice }}" fresh.json fresh ;;
+          esac
+          for folder in tuned fresh; do
+            [ -d $folder ] || continue
+            [ "${{ matrix.voice }}" = recorded ] || python $here/listen.py $folder
+            second/bin/python $here/second.py "${{ matrix.voice }}" $folder 2>&1 | grep -v "NeMo\|OneLogger"
+          done
+          [ ! -d tuned ] || python $here/show.py "${{ matrix.voice }}" tuned

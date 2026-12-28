@@ -6,7 +6,7 @@ ears = nemo_asr.models.ASRModel.from_pretrained("nvidia/stt_hy_fastconformer_hyb
 
 
 def letters(t):
-    t = unicodedata.normalize("NFC", t).lower().replace("և", "եվ").replace("եւ", "եվ")
+    t = unicodedata.normalize("NFC", t).lower().replace("և", "եվ").replace("եւ", "եվ").replace("իւ", "յու").replace("աւ", "ավ")
     return re.sub(r"[^\u0561-\u0587]", "", t)
 
 
@@ -37,13 +37,14 @@ def report(name, pairs, show):
     print(f"== second listener, {name}: letters wrong {100 * sum(wrong) / sum(len(letters(a)) for a, _ in pairs):.1f}%, texts with a slip {sum(map(bool, wrong))} of {len(pairs)}")
 
 
-rows = json.load(open("out/rows.json", encoding="utf-8"))
-heard = hear([f"out/{r['n']:03d}.wav" for r in rows])
+FOLDER = sys.argv[2] if len(sys.argv) > 2 else "out"
+rows = json.load(open(f"{FOLDER}/rows.json", encoding="utf-8"))
+heard = hear([f"{FOLDER}/{r['n']:03d}.wav" for r in rows])
 for r, h in zip(rows, heard): r["second"] = h
-json.dump(rows, open("out/rows.json", "w", encoding="utf-8"), ensure_ascii=False)
+json.dump(rows, open(f"{FOLDER}/rows.json", "w", encoding="utf-8"), ensure_ascii=False)
 for kind, name in (("w", "words"), ("s", "sentences")):
     report(f"{sys.argv[1]} {name}", [(r["text"], r["second"]) for r in rows if r["kind"] == kind], True)
-if sys.argv[1] == "heart":
+if sys.argv[1] == "people":
     import pyarrow.parquet as pq
     from huggingface_hub import hf_hub_download
     people = pq.read_table(hf_hub_download("google/fleurs", "parquet-data/hy_am/test-00000-of-00001.parquet", repo_type="dataset")).slice(0, 40).to_pylist()
