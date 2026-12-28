@@ -4,8 +4,9 @@
  * land somewhere else. Only texts written in Arabic (the language the lessons are explained in) are
  * collected: words and sentences of the language being taught are never sent to be translated.
  *
- * The texts are cut into small parts that are translated side by side, so a whole lesson takes about
- * as long as one of its parts. Pure: no React, no database, no model.
+ * A document comes as two groups: `first` is what the learner meets on opening (the page's first
+ * slide, the first five words, the first five questions) and `rest` is asked for once they are on
+ * the third. Pure: no React, no database, no model.
  */
 import type { GuideContent, Section } from "../guides/guide-content.ts";
 import type { StopSentence, StopWord } from "../path-words.ts";
@@ -61,29 +62,21 @@ export function partsOf<T>(units: readonly T[], size: number): T[][] {
   return parts;
 }
 
-/** Changes when any Arabic text of the part (or what it is about) changes: then it is done again. */
-export function partHash(units: readonly Unit[]): string {
-  const text = units.map((unit) => unit.id).join("\u0002");
-  // Two 53-bit cyrb53 sums: the same on the server and in tests, with no crypto to wait for.
-  const sum = (seed: number) => {
-    let a = 0xdeadbeef ^ seed;
-    let b = 0x41c6ce57 ^ seed;
-    for (let i = 0; i < text.length; i += 1) {
-      const c = text.charCodeAt(i);
-      a = Math.imul(a ^ c, 2654435761);
-      b = Math.imul(b ^ c, 1597334677);
-    }
-    a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909);
-    b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
-    return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36);
-  };
-  return `${sum(1)}-${sum(2)}`;
+/** What opens a document, and everything after it. A text of both belongs to the first. */
+export type Doc = { first: Unit[]; rest: Unit[] };
+
+/** How many words or questions open a stop; the rest is asked for at the third. */
+export const FIRST_ITEMS = 5;
+export const ASK_REST_AT = 3;
+
+function docOf(first: readonly Unit[], rest: readonly Unit[]): Doc {
+  const seen = new Set<string>();
+  const once = (units: readonly Unit[]) =>
+    units.filter((unit) => !seen.has(unit.id) && Boolean(seen.add(unit.id)));
+  return { first: once(first), rest: once(rest) };
 }
 
 // ---- a study page (a green lesson) -------------------------------------------------------------
-
-/** How many texts of a study page go together. */
-export const GUIDE_PART = 12;
 
 const ARABIC_NAME = "العربية";
 
@@ -127,7 +120,18 @@ export function mapGuide(
   english: Copy,
   visit: Visit,
   nativeName: string = ARABIC_NAME,
+  onSlide: (slide: number) => void = () => {},
 ): GuideContent {
+  const slides = content.slides ?? [];
+  /** The slide a section is on (0 for a guide of one page). */
+  const slideOf = (index: number): number => {
+    let end = 0;
+    for (let slide = 0; slide < slides.length; slide += 1) {
+      end += slides[slide].count;
+      if (index < end) return slide;
+    }
+    return Math.max(0, slides.length - 1);
+  };
   const say = (ar: string, en?: string, about?: string): string => {
     if (!hasArabic(ar)) return ar;
     if (ar.trim() === ARABIC_NAME) return nativeName;
@@ -198,34 +202,51 @@ export function mapGuide(
     };
   };
   // The title and the opening first: they are what the learner reads first.
+  onSlide(0);
   const title = say(content.title, same?.title);
   const intro = say(content.intro, same?.intro);
-  const sections = content.sections.map((_, index) => sectionOf(index));
+  const titles = slides.map((slide, i) => {
+    onSlide(i);
+    return { ...slide, title: say(slide.title, same?.slides?.[i]?.title) };
+  });
+  const sections = content.sections.map((_, index) => {
+    onSlide(slideOf(index));
+    return sectionOf(index);
+  });
+  onSlide(Math.max(0, slides.length - 1));
   return {
     ...content,
     title,
     intro,
     sections,
-    ...(content.slides
-      ? {
-          slides: content.slides.map((slide, i) => ({
-            ...slide,
-            title: say(slide.title, same?.slides?.[i]?.title),
-          })),
-        }
-      : {}),
+    ...(content.slides ? { slides: titles } : {}),
     callout: say(content.callout, same?.callout),
     arabic_note: "",
   };
 }
 
-export const guideUnits = (content: GuideContent, english: Copy): Unit[] =>
-  collect((visit) => mapGuide(content, english, visit));
+/** The first slide opens the page; the other slides are the rest. */
+export function guideDoc(content: GuideContent, english: Copy): Doc {
+  let slide = 0;
+  const first: Unit[] = [];
+  const rest: Unit[] = [];
+  collect((visit) =>
+    mapGuide(
+      content,
+      english,
+      (ar, en, about) => {
+        const unit = collect((one) => one(ar, en, about));
+        (slide === 0 ? first : rest).push(...unit);
+        return visit(ar, en, about);
+      },
+      undefined,
+      (at) => (slide = at),
+    ),
+  );
+  return docOf(first, rest);
+}
 
 // ---- a words stop (yellow) ----------------------------------------------------------------------
-
-/** Five words go together: each one's meaning and its example's. */
-export const WORDS_PART = 10;
 
 /** The stop with every meaning passed through `visit`, in the fields the page already reads. */
 export function mapWords(
@@ -252,15 +273,14 @@ export function mapWords(
   };
 }
 
-export const wordsUnits = (
-  words: readonly StopWord[],
-  sentences: readonly StopSentence[],
-): Unit[] => collect((visit) => mapWords(words, sentences, visit));
+/** The first five words with their examples; then the other words and the stop's sentences. */
+export function wordsDoc(words: readonly StopWord[], sentences: readonly StopSentence[]): Doc {
+  const units = (w: readonly StopWord[], s: readonly StopSentence[]) =>
+    collect((visit) => mapWords(w, s, visit));
+  return docOf(units(words.slice(0, FIRST_ITEMS), []), units(words.slice(FIRST_ITEMS), sentences));
+}
 
 // ---- a quiz's explanations, and a lesson's exercises --------------------------------------------
-
-/** Five questions go together, as the learner meets them. */
-export const QUESTIONS_PART = 5;
 
 /** The French, Spanish and Armenian quizzes keep an explanation in Arabic, then English under it. */
 export function twoLines(text: string): { ar: string; en?: string } {
@@ -345,18 +365,14 @@ export function exerciseUnits(content: unknown): Unit[][] {
   return [...main, ...later];
 }
 
-/** Questions grouped five by five, each group's texts in one list. */
-export function questionParts(questions: Unit[][]): Unit[][] {
-  return partsOf(questions, QUESTIONS_PART).map((group) => {
-    const units = new Map<string, Unit>();
-    for (const unit of group.flat()) if (!units.has(unit.id)) units.set(unit.id, unit);
-    return [...units.values()];
-  });
-}
+/** The first five questions' texts, then the others'. */
+export const questionsDoc = (questions: readonly Unit[][]): Doc =>
+  docOf(questions.slice(0, FIRST_ITEMS).flat(), questions.slice(FIRST_ITEMS).flat());
 
 // ---- the path's titles --------------------------------------------------------------------------
 
-export const TITLES_PART = 20;
+/** The most titles one request may ask for. */
+export const MAX_TITLES = 60;
 
 /** "B1-U33-W1 · مراحل الحياة": the code before the dot is not part of the title. */
 export function splitTitle(title: string): { code: string; name: string } {

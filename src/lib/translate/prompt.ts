@@ -22,7 +22,7 @@ export const taughtName = (code: string) => TAUGHT[code] ?? "the language being 
 
 export function translationSystem(target: SpokenLanguage, taught: string): string {
   return `You translate the texts of a ${taught} course into ${target.en}. The readers are adults who speak only ${target.en} and are learning ${taught}.
-- Write simple, natural, correct ${target.en}, as a good teacher of ${target.en} speakers would say it, never word for word. Keep it about as long as the text.
+- Write simple, natural, correct ${target.en}, as a good teacher of ${target.en} speakers would say it, never word for word. Keep it about as long as the text.${target.note ? ` ${target.note}` : ""}
 - Every ${taught} word, phrase, sentence, ending or article inside a text stays exactly as written: never translate, change, transliterate or drop it.
 - "about" is the ${taught} text an entry belongs to. When the entry is its meaning, give the exact ${target.en} meaning of that ${taught} text in the sense the entry shows, with a dictionary form for a single word. Never repeat the ${taught} text instead.
 - Entries with the same "choice" are the answers of one question: keep them clearly different.
@@ -155,6 +155,7 @@ export function translationProblem(
   // The taught text, or the English, given back untranslated (one word may be the same in both).
   if (own.includes(" ") && /\p{Script=Arabic}{3,}/u.test(unit.ar)) {
     if (unit.about && own === letters(unit.about)) return "copied";
+    if (own === letters(unit.ar)) return "copied";
     if (target.code !== "en" && unit.en && own === letters(unit.en)) return "copied";
   }
   if (text.length > Math.max(unit.ar.length, source.length) * 3 + 40) return "length";
