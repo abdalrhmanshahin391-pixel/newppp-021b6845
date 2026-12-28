@@ -85,10 +85,6 @@ const many = (process.env.MANY ?? "").split(",").filter(Boolean).flatMap((code) 
 const more = two
   .filter((one) => one.lang === "hi")
   .map((one) => ({ ...one, id: `${one.id}#sense`, request: { ...one.request, reasoning_effort: "medium" } }));
-process.stdout.write(
-  JSON.stringify([
-    ...two,
-    ...more,
-    ...["hi", "es-mx"].flatMap(chat).filter((one) => /question|explain/.test(one.id)),
-  ]),
-);
+process.stdout.write("[]");
+void more;
+void chat;

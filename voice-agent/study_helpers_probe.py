@@ -19,6 +19,7 @@ async def run(cases: list[dict[str, Any]]) -> dict[str, Any]:
 
     client = AsyncOpenAI(api_key=key, base_url="https://api.groq.com/openai/v1", max_retries=0)
     gate = asyncio.Semaphore(4)
+    models = [f"{m.id} {getattr(m, 'context_window', '')}" for m in (await client.models.list()).data]
 
     async def one(index: int, case: dict[str, Any]) -> dict[str, Any]:
         async with gate:
@@ -54,7 +55,7 @@ async def run(cases: list[dict[str, Any]]) -> dict[str, Any]:
             return failure
 
     results = await asyncio.gather(*(one(i, case) for i, case in enumerate(cases)))
-    return {"outcome": "ok", "cases": list(results)}
+    return {"outcome": "ok " + ", ".join(sorted(models)), "cases": list(results)}
 
 
 def report(result: dict[str, Any]) -> str:
