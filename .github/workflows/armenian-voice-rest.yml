@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [15, 35, 55, 75, 16, 36, 56, 76, 2, 22, 42, 62, 6, 26, 46, 66]
+        part: [14, 34, 54, 74]
     steps:
       - uses: actions/checkout@v4
         with:
