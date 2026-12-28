@@ -4,7 +4,8 @@ import numpy as np,soundfile as sf
 from hear import kana_of,slips
 from pitch import *
 S=json.load(open(pathlib.Path(__file__).parent/'samples.json')); out=pathlib.Path('out'); ears=sys.argv[1]
-voices=sorted(d.name for d in out.iterdir() if d.is_dir())
+import fnmatch
+voices=sorted(d.name for d in out.iterdir() if d.is_dir() and any(fnmatch.fnmatch(d.name,a) for a in sys.argv[2:] or ['*']))
 def conv(p):
     q=str(p).replace('.wav','.ear.wav'); subprocess.run(['ffmpeg','-v','error','-y','-i',str(p),'-af','adelay=500:all=1,apad=pad_dur=0.5','-ar','16000','-ac','1',q],check=True); return q
 if ears=='one':
@@ -24,7 +25,7 @@ for v in voices:
         C[k+'n']+=1; C[k+'len']+=len(want); C[k+'slip']+=min(e,len(want)); C[k+'ok']+=e==0
         if e: bad.append(f"{o['text']} → {h.strip()} ({e})")
     line=f"== {ears} {v}: words right {C['wok']}/{C['wn']} letters wrong {100*C['wslip']/max(1,C['wlen']):.1f}% | sentences right {C['sok']}/{C['sn']} letters wrong {100*C['sslip']/max(1,C['slen']):.1f}%"
-    if ears=='one' and (out/v/'times.json').exists():
+    if ears=='two' and (out/v/'times.json').exists():
         T=json.load(open(out/v/'times.json')); P=collections.Counter(); off=[]
         for i in idx:
             w,r=sf.read(out/v/f'{i:03d}.wav'); xs,f=track(w,r,50 if 'jm' in v or v in('nemo_10000','nemo_10001','nemo_10002') else 90,500)

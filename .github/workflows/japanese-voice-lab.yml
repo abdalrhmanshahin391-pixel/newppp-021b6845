@@ -11,14 +11,18 @@ jobs:
     runs-on: ubuntu-24.04
     outputs:
       jobs: ${{ steps.read.outputs.jobs }}
+      ask: ${{ steps.read.outputs.ask }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - id: read
-        run: echo "jobs=$(jq -c . experiments/japanese-voice/lab.json)" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "jobs=$(jq -c .say experiments/japanese-voice/lab.json)" >> "$GITHUB_OUTPUT"
+          echo "ask=$(jq -c .judge experiments/japanese-voice/lab.json)" >> "$GITHUB_OUTPUT"
   try:
     needs: plan
+    if: ${{ needs.plan.outputs.jobs != '[]' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     strategy:
@@ -40,14 +44,17 @@ jobs:
           name: ${{ matrix.run }}
           path: out
   judge:
-    needs: [plan, try]
-    if: ${{ !cancelled() && contains(needs.plan.outputs.jobs, 'say_') }}
+    needs: plan
+    if: ${{ needs.plan.outputs.ask != '[]' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 120
+    permissions:
+      contents: read
+      actions: read
     strategy:
       fail-fast: false
       matrix:
-        ears: [one, two]
+        ask: ${{ fromJson(needs.plan.outputs.ask) }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,9 +62,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: say_*
-          merge-multiple: true
-          path: out
-      - run: bash experiments/japanese-voice/judge.sh ${{ matrix.ears }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for r in ${{ matrix.ask.runs }}; do gh run download $r --repo ${{ github.repository }} -p 'say_*' -D dl$r || true; done
+          mkdir -p out; for d in dl*/*/*; do cp -r "$d" out/; done; ls out
+      - run: bash experiments/japanese-voice/judge.sh ${{ matrix.ask.ears }} ${{ matrix.ask.voices }}
