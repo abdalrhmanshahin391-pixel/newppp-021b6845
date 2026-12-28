@@ -1,0 +1,185 @@
+/**
+ * The languages a learner can have Uzywa's lessons and book pages in («لغتك»). Arabic is what the
+ * lessons are written in, and English has its own reviewed copy on part of them; every other
+ * language here is written by the model the first time a learner opens something, then kept for
+ * everyone (translate.server.ts). Pure: no React, no database.
+ *
+ * `script` is how a text in the language must look: an answer without a single letter of it is
+ * refused before it is kept.
+ */
+
+export type SpokenLanguage = {
+  code: string;
+  /** Its name in English (also how the model is told which language to write). */
+  en: string;
+  /** Its own name, as the learner sees it in the list. */
+  native: string;
+  rtl?: true;
+  script: Script;
+};
+
+export type Script =
+  | "latin"
+  | "arabic"
+  | "cyrillic"
+  | "greek"
+  | "hebrew"
+  | "armenian"
+  | "georgian"
+  | "ethiopic"
+  | "devanagari"
+  | "bengali"
+  | "gurmukhi"
+  | "gujarati"
+  | "tamil"
+  | "telugu"
+  | "kannada"
+  | "malayalam"
+  | "sinhala"
+  | "thai"
+  | "lao"
+  | "khmer"
+  | "myanmar"
+  | "han"
+  | "japanese"
+  | "hangul";
+
+const SCRIPT_LETTERS: Record<Script, RegExp> = {
+  latin: /\p{Script=Latin}/u,
+  arabic: /\p{Script=Arabic}/u,
+  cyrillic: /\p{Script=Cyrillic}/u,
+  greek: /\p{Script=Greek}/u,
+  hebrew: /\p{Script=Hebrew}/u,
+  armenian: /\p{Script=Armenian}/u,
+  georgian: /\p{Script=Georgian}/u,
+  ethiopic: /\p{Script=Ethiopic}/u,
+  devanagari: /\p{Script=Devanagari}/u,
+  bengali: /\p{Script=Bengali}/u,
+  gurmukhi: /\p{Script=Gurmukhi}/u,
+  gujarati: /\p{Script=Gujarati}/u,
+  tamil: /\p{Script=Tamil}/u,
+  telugu: /\p{Script=Telugu}/u,
+  kannada: /\p{Script=Kannada}/u,
+  malayalam: /\p{Script=Malayalam}/u,
+  sinhala: /\p{Script=Sinhala}/u,
+  thai: /\p{Script=Thai}/u,
+  lao: /\p{Script=Lao}/u,
+  khmer: /\p{Script=Khmer}/u,
+  myanmar: /\p{Script=Myanmar}/u,
+  han: /\p{Script=Han}/u,
+  japanese: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u,
+  hangul: /\p{Script=Hangul}/u,
+};
+
+export function writtenIn(script: Script, text: string): boolean {
+  return SCRIPT_LETTERS[script].test(text);
+}
+
+const L = (code: string, en: string, native: string, script: Script = "latin", rtl?: true) =>
+  ({ code, en, native, script, ...(rtl ? { rtl } : {}) }) as SpokenLanguage;
+
+/** Arabic and English first (the lessons' own languages), then by how many people speak them. */
+export const SPOKEN_LANGUAGES: readonly SpokenLanguage[] = [
+  L("ar", "Arabic", "العربية", "arabic", true),
+  L("en", "English", "English"),
+  L("es", "Spanish", "Español"),
+  L("fr", "French", "Français"),
+  L("pt", "Portuguese", "Português"),
+  L("de", "German", "Deutsch"),
+  L("it", "Italian", "Italiano"),
+  L("tr", "Turkish", "Türkçe"),
+  L("ru", "Russian", "Русский", "cyrillic"),
+  L("uk", "Ukrainian", "Українська", "cyrillic"),
+  L("fa", "Persian", "فارسی", "arabic", true),
+  L("ur", "Urdu", "اردو", "arabic", true),
+  L("hi", "Hindi", "हिन्दी", "devanagari"),
+  L("bn", "Bengali", "বাংলা", "bengali"),
+  L("id", "Indonesian", "Bahasa Indonesia"),
+  L("ms", "Malay", "Bahasa Melayu"),
+  L("zh", "Simplified Chinese", "简体中文", "han"),
+  L("zh-hant", "Traditional Chinese", "繁體中文", "han"),
+  L("ja", "Japanese", "日本語", "japanese"),
+  L("ko", "Korean", "한국어", "hangul"),
+  L("vi", "Vietnamese", "Tiếng Việt"),
+  L("th", "Thai", "ไทย", "thai"),
+  L("fil", "Filipino", "Filipino"),
+  L("pl", "Polish", "Polski"),
+  L("ro", "Romanian", "Română"),
+  L("nl", "Dutch", "Nederlands"),
+  L("el", "Greek", "Ελληνικά", "greek"),
+  L("cs", "Czech", "Čeština"),
+  L("sk", "Slovak", "Slovenčina"),
+  L("hu", "Hungarian", "Magyar"),
+  L("sv", "Swedish", "Svenska"),
+  L("da", "Danish", "Dansk"),
+  L("no", "Norwegian", "Norsk"),
+  L("fi", "Finnish", "Suomi"),
+  L("bg", "Bulgarian", "Български", "cyrillic"),
+  L("sr", "Serbian (Cyrillic)", "Српски", "cyrillic"),
+  L("hr", "Croatian", "Hrvatski"),
+  L("bs", "Bosnian", "Bosanski"),
+  L("sl", "Slovenian", "Slovenščina"),
+  L("mk", "Macedonian", "Македонски", "cyrillic"),
+  L("sq", "Albanian", "Shqip"),
+  L("lt", "Lithuanian", "Lietuvių"),
+  L("lv", "Latvian", "Latviešu"),
+  L("et", "Estonian", "Eesti"),
+  L("hy", "Eastern Armenian", "Հայերեն", "armenian"),
+  L("ka", "Georgian", "ქართული", "georgian"),
+  L("az", "Azerbaijani", "Azərbaycanca"),
+  L("kk", "Kazakh", "Қазақша", "cyrillic"),
+  L("uz", "Uzbek (Latin)", "Oʻzbekcha"),
+  L("ky", "Kyrgyz", "Кыргызча", "cyrillic"),
+  L("tg", "Tajik", "Тоҷикӣ", "cyrillic"),
+  L("mn", "Mongolian", "Монгол", "cyrillic"),
+  L("he", "Hebrew", "עברית", "hebrew", true),
+  L("ku", "Kurdish (Kurmanji)", "Kurdî"),
+  L("ckb", "Central Kurdish (Sorani)", "کوردیی ناوەندی", "arabic", true),
+  L("ps", "Pashto", "پښتو", "arabic", true),
+  L("pa", "Punjabi (Gurmukhi)", "ਪੰਜਾਬੀ", "gurmukhi"),
+  L("gu", "Gujarati", "ગુજરાતી", "gujarati"),
+  L("mr", "Marathi", "मराठी", "devanagari"),
+  L("ne", "Nepali", "नेपाली", "devanagari"),
+  L("ta", "Tamil", "தமிழ்", "tamil"),
+  L("te", "Telugu", "తెలుగు", "telugu"),
+  L("kn", "Kannada", "ಕನ್ನಡ", "kannada"),
+  L("ml", "Malayalam", "മലയാളം", "malayalam"),
+  L("si", "Sinhala", "සිංහල", "sinhala"),
+  L("km", "Khmer", "ខ្មែរ", "khmer"),
+  L("lo", "Lao", "ລາວ", "lao"),
+  L("my", "Burmese", "မြန်မာ", "myanmar"),
+  L("sw", "Swahili", "Kiswahili"),
+  L("am", "Amharic", "አማርኛ", "ethiopic"),
+  L("so", "Somali", "Soomaali"),
+  L("ha", "Hausa", "Hausa"),
+  L("yo", "Yoruba", "Yorùbá"),
+  L("ig", "Igbo", "Igbo"),
+  L("zu", "Zulu", "isiZulu"),
+  L("af", "Afrikaans", "Afrikaans"),
+  L("ca", "Catalan", "Català"),
+];
+
+const BY_CODE = new Map(SPOKEN_LANGUAGES.map((language) => [language.code, language]));
+
+export function spokenLanguage(code: unknown): SpokenLanguage | null {
+  return typeof code === "string" ? (BY_CODE.get(code) ?? null) : null;
+}
+
+/** A language the model may write in: any of the list but Arabic, which every lesson has. */
+export function translatedLanguage(code: unknown): SpokenLanguage | null {
+  return code === "ar" ? null : spokenLanguage(code);
+}
+
+/** The languages whose name (own, English or code) holds what was typed; all of them for nothing. */
+export function searchLanguages(typed: string): SpokenLanguage[] {
+  const plain = (value: string) =>
+    value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("en").trim();
+  const wanted = plain(typed);
+  if (!wanted) return [...SPOKEN_LANGUAGES];
+  return SPOKEN_LANGUAGES.filter(
+    (language) =>
+      plain(language.en).includes(wanted) ||
+      plain(language.native).includes(wanted) ||
+      language.code === wanted,
+  );
+}
