@@ -9,7 +9,10 @@ Loaded by `src/lib/voice/maker.worker.ts` only, and only when a card has no reco
   Source: https://github.com/espeak-ng/espeak-ng and
   https://github.com/echogarden-project/espeak-ng (branch `fork`). Changed here: the data file was
   cut down to German and English; the program itself is the package's.
+- `hy_dict.bin`: eSpeak NG's Armenian dictionary, taken as it is from the same package. The worker adds
+  it only when an Armenian word is made.
 
-`de.json` and `en.json` say what each voice model knows. The models themselves (Thorsten for German,
-Heart for English, both Apache 2.0) are not here: `scripts/voice-engine` builds them into the
-`shadowing-voice-v1` release, and `/api/voice` serves them from there.
+`de.json`, `en.json` and `hy.json` say what each voice model knows. The models themselves (Thorsten for
+German, Heart for English, a mix of Kokoro's own voices for Armenian, all Apache 2.0) are not here:
+`scripts/voice-engine` builds them into the `shadowing-voice-v1` release, and `/api/voice` serves them
+from there. `scripts/check-armenian-voice.mjs` tries the Armenian one in real browser engines.

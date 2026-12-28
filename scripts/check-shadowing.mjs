@@ -44,6 +44,9 @@ const FIXTURES = {
   SiteHeader: `import React from 'react';export function SiteHeader(){return React.createElement('header',{style:{background:'#fff',color:'#111',height:64,display:'flex',alignItems:'center',padding:'0 24px'}},React.createElement('strong',{style:{letterSpacing:'.32em',fontSize:15}},'UZYWA'))}`,
   LessonCardSave: `export function LessonCardSave(){return null}`,
   maker: `export function hurryClip(){}
+export const onlyThisVoice=()=>false;
+export const voiceTrouble=()=>null;
+export const fetchEarly=()=>{};
 export async function makeClip(text,lang,bring){if(bring!==false)window.__bring=true;return null}
 export function bringVoice(){}
 export function watchDownload(tell){window.__download=tell;tell(null);return ()=>{}}`,
