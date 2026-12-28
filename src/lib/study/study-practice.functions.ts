@@ -6,7 +6,6 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import type { EmithMeter, EmithTool } from "@/lib/emith-meter.server";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
-import { resolveRequest } from "./study-request.functions";
 import { MAX_REQUEST_SEGMENTS } from "./study-resolve";
 import {
   askPracticeModel,
@@ -114,6 +113,7 @@ export const studyMakeCards = createServerFn({ method: "POST" })
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const key = await practiceKey();
     if (!key) return NO_KEY;
+    const { resolveRequest } = await import("./study-request.server");
     const outcome = await resolveRequest(
       context,
       { ...data, action: "make_cards", channel: "text" },
@@ -154,6 +154,7 @@ export const studyMakeMcq = createServerFn({ method: "POST" })
     await (await import("@/lib/service-access.server")).assertServiceAccess(context);
     const key = await practiceKey();
     if (!key) return NO_KEY;
+    const { resolveRequest } = await import("./study-request.server");
     const outcome = await resolveRequest(
       context,
       { ...data, action: "make_mcq", channel: "text" },

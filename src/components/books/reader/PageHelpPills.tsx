@@ -96,7 +96,9 @@ export function PageHelpPills({
         <span className="bkr-trans-icon" aria-hidden="true">
           {explaining ? <Loader2 size={14} className="animate-spin" /> : <Lightbulb size={14} />}
         </span>
-        <span>{explaining ? t("Explaining…", "عم تشرح…") : t("Explain page", "فهّمني الصفحة")}</span>
+        <span>
+          {explaining ? t("Explaining…", "عم تشرح…") : t("Explain page", "فهّمني الصفحة")}
+        </span>
         {!explaining && <small>{t("by length", "حسب الطول")}</small>}
       </button>
     </div>

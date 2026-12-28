@@ -364,7 +364,11 @@ test("an answer keeps none of the page's Arabic, and one in another language is 
   // English titles, and no English word inside a Hindi line.
   assert.match(sheet, /# All together\n- \*\*वह दुबली है\*\*/);
   assert.match(
-    wordLessonAnswer("Er | वह\nist | है\nWORD FOR WORD: वह है\nTOGETHER: वह तो है", "Er ist", "own")!,
+    wordLessonAnswer(
+      "Er | वह\nist | है\nWORD FOR WORD: वह है\nTOGETHER: वह तो है",
+      "Er ist",
+      "own",
+    )!,
     /# Word for word\n- वह है\n# All together/,
   );
   assert.match(pageExplainSkeleton("own"), /^<what the page is about/);

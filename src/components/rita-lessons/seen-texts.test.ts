@@ -115,7 +115,10 @@ test("a text waits, then shows its translation; one shown in English while answe
   assert.equal(stillWaiting(late, list), false);
   assert.equal(textShown(late, "hi", "شرح", "why"), "why");
   assert.equal(textShown(arrived(late, list, { شرح: "क्यों" }, true), "hi", "شرح", "why"), "why");
-  assert.equal(textShown(arrived(late, list, { شرح: "क्यों" }, false), "hi", "شرح", "why"), "क्यों");
+  assert.equal(
+    textShown(arrived(late, list, { شرح: "क्यों" }, false), "hi", "شرح", "why"),
+    "क्यों",
+  );
   assert.equal(textShown({}, "ar", "شرح", "why"), "شرح");
   assert.equal(textShown({}, "hi", "شرح"), "شرح");
 });

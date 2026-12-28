@@ -2,7 +2,6 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/legacy-auth-middleware";
 import { ASSISTANT_IDENTITY_PROMPT } from "@/lib/brand";
-import { resolveRequest } from "./study-request.functions";
 import { askPracticeModel, practiceFailureText } from "./study-practice";
 import { plainBoardReply, readBoardReply, readFirstBoardRow } from "./board-reply";
 import type { BoardStep } from "./whiteboard";
@@ -129,6 +128,7 @@ export const studyBoardStep = createServerFn({ method: "POST" })
         ),
       };
     const requestId = crypto.randomUUID();
+    const { resolveRequest } = await import("./study-request.server");
     const checked = await resolveRequest(
       context,
       { ...data, requestId, action: "explain", channel: "text" },
