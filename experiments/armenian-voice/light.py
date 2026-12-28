@@ -65,31 +65,67 @@ def hear(path):
 
 
 style = lambda name: torch.load(hf_hub_download("hexgrad/Kokoro-82M", f"voices/{name}.pt"), map_location="cpu", weights_only=True)
-print("sounds", [(t["text"], sounds(t["text"], "a")) for t in texts[:28]])
-print("not known to the model:", {c for t in texts for c in sounds(t["text"], "a") if c not in model.vocab})
-rows = []
+WAY = "a"
+FRAME = 600  # samples of sound for each step of the model's own timing
+
+
+def speak(line, voice, row=None, speed=1.0):
+    line = "".join(c for c in line if c in model.vocab)
+    with torch.no_grad():
+        made = model(line, voice[max(len(line), row or 0) - 1], speed, return_output=True)
+    return line, made.audio.numpy(), np.cumsum([0, *made.pred_dur.tolist()])
+
+
+def cut(line, audio, at, first, last):
+    """The sound of line[first:last], from the model's own timing (one silent step stands before the line)."""
+    step = len(audio) / at[-1]
+    return audio[int(at[first + 1] * step) : int(at[last + 1] * step)]
+
+
+def plain(text, voice):
+    return speak(sounds(text, WAY), voice)[1]
+
+
+def row(n):
+    return lambda text, voice: speak(sounds(text, WAY), voice, row=n)[1]
+
+
+def slow(text, voice):
+    return speak(sounds(text, WAY), voice, row=60, speed=0.85)[1]
+
+
+def thrice(text, voice):
+    """The word three times with commas; the last one is kept."""
+    word = sounds(text, WAY).rstrip(".")
+    line, audio, at = speak(f"{word}, {word}, {word}.", voice)
+    first = line.rindex(", ") + 2
+    return cut(line, audio, at, first, len(line))
+
+
+def carried(before):
+    def way(text, voice):
+        word = sounds(text, WAY)
+        line, audio, at = speak(f"{before} {word}", voice)
+        return cut(line, audio, at, len(line) - len("".join(c for c in word if c in model.vocab)), len(line))
+    return way
+
+
+LEAD = sounds("Հիմա միասին ասում ենք հայերեն բառը", WAY).rstrip(".")
+METHODS = {"plain": plain, "row40": row(40), "row80": row(80), "slow": slow, "thrice": thrice, "after a comma": carried(LEAD + ","), "after a stop": carried(LEAD + "."), "after dots": carried(LEAD + "…")}
+words = [t for t in texts if t["kind"] == "w"]
 for name in names:
     voice = sum(style(n) for n in name.split("+")) / len(name.split("+"))
-    for way in WAYS:
-        folder = out / f"{name}.{way}"
+    for label, method in METHODS.items():
+        folder = out / f"{name}.{label.replace(' ', '-')}"
         folder.mkdir(exist_ok=True)
-        pairs, spent, length = [], 0.0, 0.0
-        for n, item in enumerate(texts):
-            line = "".join(c for c in sounds(item["text"], way) if c in model.vocab)
-            began = time.time()
-            with torch.no_grad():
-                audio = model(line, voice[len(line) - 1], 1.0).numpy()
-            spent += time.time() - began
-            length += len(audio) / 24000
+        wrong, total, whole, misses, lengths = 0, 0, 0, [], 0.0
+        for n, item in enumerate(words):
+            audio = method(item["text"], voice)
+            lengths += len(audio) / 24000
             sf.write(folder / f"{n:03d}.wav", audio, 24000)
-            pairs.append((item, hear(str(folder / f"{n:03d}.wav"))))
-        json.dump([dict(n=n, heard=h, **i) for n, (i, h) in enumerate(pairs)], open(folder / "rows.json", "w", encoding="utf-8"), ensure_ascii=False)
-        score = {}
-        for kind in "ws":
-            some = [(letters(i["text"]), letters(h)) for i, h in pairs if i["kind"] == kind]
-            score[kind] = 100 * sum(distance(a, b) for a, b in some) / sum(len(a) for a, _ in some)
-        rows.append((score["w"] + score["s"], name, way))
-        print(f"== {name} {way}: letters wrong, words {score['w']:.1f}% sentences {score['s']:.1f}%; {spent / length:.2f} s of work for a second of sound", flush=True)
-        for i, h in pairs:
-            if way == "a" and letters(i["text"]) != letters(h):
-                print(f"     {i['text']}  →  {h}")
+            heard = hear(str(folder / f"{n:03d}.wav"))
+            a, b = letters(item["text"]), letters(heard)
+            wrong += distance(a, b); total += len(a); whole += a == b
+            if a != b: misses.append(f"{item['text']}→{heard}")
+        print(f"== {name} {label}: letters wrong {100 * wrong / total:.1f}%, right words {whole} of {len(words)}, {lengths / len(words):.2f} s a word", flush=True)
+        print("     ", "  ".join(misses))
