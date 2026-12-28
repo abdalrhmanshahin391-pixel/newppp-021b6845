@@ -582,6 +582,13 @@
       "when": 1798020070000,
       "tag": "0082_japanese_c1",
       "breakpoints": true
+    },
+    {
+      "idx": 83,
+      "version": "7",
+      "when": 1798020080000,
+      "tag": "0083_books_japanese_library",
+      "breakpoints": true
     }
   ]
 }
