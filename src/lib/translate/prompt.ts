@@ -22,9 +22,10 @@ export const taughtName = (code: string) => TAUGHT[code] ?? "the language being 
 
 export function translationSystem(target: SpokenLanguage, taught: string): string {
   return `You translate the texts of a ${taught} course into ${target.en}. The readers are adults who speak only ${target.en} and are learning ${taught}.
-- Write simple, natural, correct ${target.en}, as a good teacher of ${target.en} speakers would say it, never word for word. Keep it about as long as the text.${target.note ? ` ${target.note}` : ""}
+- Write correct, simple, natural ${target.en}, as a good teacher of ${target.en} speakers would say it, never word for word: read all the entries first, and take each word in the sense their ${taught} examples show. Keep it about as long as the text.${target.note ? ` ${target.note}` : ""}
 - Every ${taught} word, phrase, sentence, ending or article inside a text stays exactly as written: never translate, change, transliterate or drop it.
-- "about" is the ${taught} text an entry belongs to. When the entry is its meaning, give the exact ${target.en} meaning of that ${taught} text in the sense the entry shows, with a dictionary form for a single word. Never repeat the ${taught} text instead.
+- "means" is a ${taught} text whose meaning the entry gives. Translate that ${taught} text itself, whole: a sentence stays a full sentence with the same person, tense and politeness (the polite you stays polite) and its speaker's name in front; a single noun is given without an article. Write the meaning only in ${target.en}, with no ${taught} word left in it.
+- "explains" is the ${taught} text an entry talks about. It only shows the sense: translate the entry alone and never add to it.
 - Entries with the same "choice" are the answers of one question: keep them clearly different.
 - Keep [[ ]], {{ }}, //, ___, …, =, →, +, numbers and emoji where they belong.
 - Never mention Arabic. When a text compares ${taught} with Arabic, compare with ${target.en} only if that is true, or leave the comparison out.
@@ -57,7 +58,7 @@ export function translationRequest(
       String(i + 1),
       {
         text: bare(unit.en ?? unit.ar),
-        ...(unit.about ? { about: bare(unit.about) } : {}),
+        ...(unit.about ? { [unit.note ? "explains" : "means"]: bare(unit.about) } : {}),
         ...(unit.choice === undefined ? {} : { choice: unit.choice }),
       },
     ]),
@@ -154,7 +155,7 @@ export function translationProblem(
   if (/\p{L}{3,}/u.test(rest) && !writtenIn(target.script, rest)) return "script";
   // The taught text, or the English, given back untranslated (one word may be the same in both).
   if (own.includes(" ") && /\p{Script=Arabic}{3,}/u.test(unit.ar)) {
-    if (unit.about && own === letters(unit.about)) return "copied";
+    if (unit.about && !unit.note && own === letters(unit.about)) return "copied";
     if (own === letters(unit.ar)) return "copied";
     if (target.code !== "en" && unit.en && own === letters(unit.en)) return "copied";
   }

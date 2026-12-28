@@ -43,6 +43,14 @@ const make = (code: string, list: typeof parts) =>
     request: translationRequest(part.units, spokenLanguage(code)!, part.taught),
   }));
 const two = (process.env.LANGS ?? "hi,es-mx").split(",").flatMap((code) => make(code, parts));
-const mix = [{ id: "mix/0", taught: "German", units: [...docs[0].units.slice(0, 5), ...docs[3].units.slice(0, 5)] }];
-const many = (process.env.MANY ?? "tr,ru,fa,ur,bn,id,zh,ja,ko,vi,th,sw,am,ta,so,ka,km,my,yo,ckb").split(",").filter(Boolean).flatMap((code) => make(code, mix));
-process.stdout.write(JSON.stringify([...two, ...many]));
+const mix = [{ id: "mix/0", taught: "German", units: [...docs[0].units.slice(0, 4), ...docs[3].units.slice(0, 4)] }];
+const many = (process.env.MANY ?? "ta,zh").split(",").filter(Boolean).flatMap((code) => make(code, mix));
+// The same questions with a little thinking and with more of it.
+const twice = two.flatMap((one) =>
+  (["low", "medium"] as const).map((effort) => ({
+    ...one,
+    id: `${one.id}#${effort}`,
+    request: { ...one.request, reasoning_effort: effort },
+  })),
+);
+process.stdout.write(JSON.stringify([...twice, ...many]));
