@@ -502,3 +502,34 @@ test("without a voice for the language no question is only heard", () => {
   assert.deepEqual(exercisesHeard(["meaning", "listen", "speak"], false), ["meaning", "speak"]);
   assert.deepEqual(exercisesHeard(["meaning", "listen"], true), ["meaning", "listen"]);
 });
+
+test("Japanese: words and phrases are where the course's unseen signs are", () => {
+  const kept = (text: string) => text.replaceAll("|", "\u200b");
+  const sentence = kept("毎日||学校|へ||行きます。");
+  assert.deepEqual(gapIn(sentence, "学校"), {
+    before: kept("毎日||"),
+    after: kept("|へ||行きます。"),
+    found: "学校",
+  });
+  assert.equal(gapIn(kept("これ|は 学生|です。"), "学"), null, "a piece of a word is not a word");
+  // A learner types without the signs; が is not か.
+  assert.ok(sameWord("学校へ", kept("学校|へ")) && !sameWord("かく", "がく"));
+  // Small kana stay with the sign they belong to.
+  assert.deepEqual(
+    [...(letterTiles("きょうしつ", seeded()) ?? [])].sort(),
+    ["きょ", "う", "し", "つ"].sort(),
+  );
+  const tiles = sentenceTiles(kept("わたし|は||図書館|で||本|を||読みます。"), seeded()) ?? [];
+  assert.deepEqual(
+    [...tiles].sort(),
+    [kept("わたし|は"), kept("図書館|で"), kept("本|を"), "読みます。"].sort(),
+  );
+  const whole = kept("わたし|は||図書館|で||本|を||読みます。");
+  // Another order that is just as right counts; a verb in the middle does not.
+  assert.ok(
+    sameSentence([kept("図書館|で"), kept("わたし|は"), kept("本|を"), "読みます。"], whole),
+  );
+  assert.ok(
+    !sameSentence([kept("わたし|は"), "読みます。", kept("図書館|で"), kept("本|を")], whole),
+  );
+});

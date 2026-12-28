@@ -208,9 +208,11 @@ export function QuestionPreview() {
                 <p dir={lang === "ar" ? "rtl" : "ltr"}>
                   {lang === "ar"
                     ? question.why.ar
-                        .split(/(-?[A-Za-zԱ-և]+(?:[ /.-]+[A-Za-zԱ-և]+)*[.։]?)/g)
+                        .split(
+                          /(-?[A-Za-zԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]+(?:[ /.-]+[A-Za-zԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]+)*[.։。？！]?)/g,
+                        )
                         .map((part, index) =>
-                          /[A-Za-zԱ-և]/.test(part) ? (
+                          /[A-Za-zԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]/.test(part) ? (
                             <bdi dir="ltr" key={index}>
                               {part}
                             </bdi>

@@ -1,4 +1,4 @@
-// The French path (Spanish: COURSE=spanish, Armenian: COURSE=armenian), a words stop, an exercises stop and a study page, with the
+// The French path (COURSE=spanish, armenian or japanese for another), a words stop, an exercises stop and a study page, with the
 // real pages and the real course (scripts/build-<course>-course-sql.mjs), in a real browser at phone, iPad and laptop sizes, for
 // a learner who learns through Arabic and one who learns through English. No account, database or AI is
 // contacted: the course's rows are handed over the way the database gives them. Checks that each page
@@ -28,6 +28,14 @@ const COURSES = {
     name_ar: "الأرمنية",
     sort: 50,
     flag: "am",
+  },
+  japanese: {
+    code: "ja",
+    name_en: "Japanese",
+    name_native: "日本語",
+    name_ar: "اليابانية",
+    sort: 60,
+    flag: "jp",
   },
 };
 const courseName = process.env.COURSE || "french";
@@ -123,10 +131,15 @@ const DATA = {
     preview: true,
   },
 };
-/** Armenian: the first letters lesson, and whether the course's level opens with the sound shown. */
 const ARMENIAN = courseName === "armenian";
-const SOUND_LINES = ARMENIAN && level === "a1";
+const JAPANESE = courseName === "japanese";
+/** Whether this unit opens with a line of Latin letters under its texts (Japanese: units 1 to 10). */
+const SOUND_LINES = level === "a1" && (ARMENIAN || (JAPANESE && unit <= 10));
+/** Whether this level opens with the readings above its kanji. */
+const READINGS = JAPANESE && ["a1", "a2", "b1"].includes(level);
+const KANJI = /[\u4e00-\u9fff]/;
 if (SOUND_LINES) {
+  // The first letters lesson.
   const letters = course.guides.find((item) => item.code.toLowerCase() === "a1-u01-s3");
   const { lesson } = course.lessons.find((item) => item.lesson.title.startsWith("A1-U01-S3 "));
   DATA.letters = {
@@ -146,11 +159,27 @@ if (SOUND_LINES) {
   };
 }
 
+/** A few words and one sentence whose phrases have more than one right order. */
+let anyOrder = null;
+if (JAPANESE) {
+  const { japaneseOrders, japanesePhrases } = await import("../src/lib/japanese.ts");
+  anyOrder = (text) => japaneseOrders(japanesePhrases(text)) ?? [japanesePhrases(text)];
+  const free = course.layout
+    .flatMap((row) => row.sentences ?? [])
+    .find((sentence) => anyOrder(sentence.text).length > 1);
+  assert.ok(free, `${level}: a sentence with another right order`);
+  DATA.order = {
+    row: DATA.words.row,
+    content: { ...words, words: words.words.slice(0, 2), sentences: [free] },
+    exercises: ["sentence_order"],
+  };
+}
+
 const FIXTURES = {
   "@tanstack/react-start": `export const useServerFn=f=>f;export const createServerFn=()=>{const c={middleware:()=>c,inputValidator:()=>c,validator:()=>c,handler:()=>async()=>null};return c;};export const createMiddleware=()=>{const c={server:()=>c,client:()=>c,middleware:()=>c};return c;};export const createIsomorphicFn=()=>({client:f=>({server:()=>f}),server:()=>({client:f=>f})});`,
   "@/integrations/supabase/legacy-client": `
 const kind=()=>window.__kind;
-const row=table=>table==='rita_path_items'?window.__data.row:table==='rita_path_words'?{...window.__data.content,exercises:null,version:'v1'}:null;
+const row=table=>table==='rita_path_items'?window.__data.row:table==='rita_path_words'?{...window.__data.content,exercises:window.__data.exercises??null,version:'v1'}:null;
 const chain=table=>{const c=new Proxy({},{get:(_,k)=>k==='then'?undefined:k==='maybeSingle'||k==='single'?async()=>({data:row(table),error:null}):()=>c});return c;};
 export const supabase={from:chain,
  rpc:async(name,args)=>{const q=window.__data.content?.questions??[];
@@ -186,6 +215,7 @@ i18n.use(initReactI18next).init({lng:window.__lang,fallbackLng:'en',resources:{a
 const d=window.__data;
 const PAGES={
  words:()=><PathWordsPage itemId="stop"/>,
+ order:()=><PathWordsPage itemId="stop"/>,
  quiz:()=><PathQuizPage itemId="stop"/>,
  study:()=><StudyPage data={d}/>,
  letters:()=><StudyPage data={d}/>,
@@ -301,6 +331,8 @@ for (const directory of [
 const css =
   compiler.build([...tokens]) +
   bundle.outputFiles.find((file) => file.path.endsWith(".css")).text +
+  // Loaded by the page itself on the site, once a Japanese text shows.
+  (JAPANESE ? await readFile(resolve(root, "src/assets/japanese-fonts.css"), "utf8") : "") +
   "body{margin:0;background:#fff}";
 const js = bundle.outputFiles.find((file) => file.path.endsWith(".js")).text;
 
@@ -386,6 +418,14 @@ async function visit(size, lang, kind, look) {
   }
 }
 
+/** A text as the page writes it, without the line that says its sound. */
+const written = (locator) =>
+  locator.evaluate((element) => {
+    const copy = element.cloneNode(true);
+    for (const line of copy.querySelectorAll(".hy-sound")) line.remove();
+    return copy.textContent;
+  });
+
 const LOOKS = {
   async path(page, tag, lang) {
     const heading = course.titles[course.layout[0].title];
@@ -434,12 +474,54 @@ const LOOKS = {
       assert.ok(face, `${tag}: the site's own Armenian letters`);
       checks += 3;
     }
+    if (JAPANESE) {
+      const lines = page.locator(".pwp-card .hy-sound");
+      const readings = page.locator(".pwp-card rt[data-rt]");
+      const pill = page.locator(".hy-switch");
+      const kanji = KANJI.test(first.word + first.example);
+      const open = SOUND_LINES || READINGS;
+      const looks = async (on, when) => {
+        // The table of readings arrives a moment after the page.
+        if (on && kanji) await readings.first().waitFor({ state: "attached", timeout: 5000 });
+        assert.equal((await readings.count()) > 0, on && kanji, `${tag}: the readings, ${when}`);
+        const wanted = on && level === "a1" && unit <= 10 ? 2 : 0;
+        assert.equal(await lines.count(), wanted, `${tag}: the Latin lines, ${when}`);
+      };
+      await looks(open, "as the page opens");
+      await pill.click();
+      await looks(!open, "turned round");
+      await pill.click();
+      await looks(open, "turned back");
+      // What a learner selects or a voice is given is the text without its reading.
+      assert.equal(await written(page.locator(".pwp-word").first()), first.word, tag);
+      const face = await page
+        .locator(".pwp-word .ja-text")
+        .first()
+        .evaluate(async (element) => {
+          await document.fonts.ready;
+          return (
+            element.lang === "ja" &&
+            [...document.fonts].some(
+              (font) => font.status === "loaded" && /Noto Sans JP/.test(font.family),
+            )
+          );
+        });
+      assert.ok(face, `${tag}: the site's own Japanese letters`);
+      checks += 8;
+    }
   },
   async quiz(page, tag, lang) {
     await page.locator(".pqp-question").waitFor({ timeout: 8000 });
-    const asked = (await page.locator(".pqp-question").innerText()).split("\n");
-    assert.equal(asked[0], quiz.questions[0].stem);
-    assert.equal(asked.length > 1, SOUND_LINES, `${tag}: ${asked.join(" / ")}`);
+    if (JAPANESE) {
+      const question = page.locator(".pqp-question");
+      assert.equal(await written(question), quiz.questions[0].stem, tag);
+      const lines = await question.locator(".hy-sound").count();
+      assert.equal(lines > 0, SOUND_LINES, `${tag}: the Latin line`);
+    } else {
+      const asked = (await page.locator(".pqp-question").innerText()).split("\n");
+      assert.equal(asked[0], quiz.questions[0].stem);
+      assert.equal(asked.length > 1, SOUND_LINES, `${tag}: ${asked.join(" / ")}`);
+    }
     const options = quiz.questions[0].options;
     const wrong = options.findIndex((option) => !option.is_correct);
     await page.locator(".pqp-option").nth(wrong).click();
@@ -447,8 +529,9 @@ const LOOKS = {
     if (!(await page.locator('.pqp-option[data-state="right"]').count()))
       await page.locator(".pqp-btn-dark, .pqp-foot button").first().click();
     await page.locator('.pqp-option[data-state="right"]').waitFor({ timeout: 5000 });
-    const right = await page.locator('.pqp-option[data-state="right"] .pqp-text').innerText();
-    assert.equal(right.split("\n")[0], options.find((option) => option.is_correct).body, tag);
+    const said = page.locator('.pqp-option[data-state="right"] .pqp-text');
+    const right = JAPANESE ? await written(said) : (await said.innerText()).split("\n")[0];
+    assert.equal(right, options.find((option) => option.is_correct).body, tag);
     const [arabic, english] = quiz.questions[0].explanation.split("\n");
     const body = await page.locator("main").innerText();
     assert.ok(body.includes(lang === "en" ? english : arabic), `${tag}: the reason`);
@@ -482,10 +565,58 @@ const LOOKS = {
       assert.equal(shows, SOUND_LINES, `${tag}: the sound lines`);
       checks += 1;
     }
+    if (JAPANESE) {
+      // The Latin lines are written only for the first units; the readings wherever there is kanji.
+      const lines = await frame.locator("[data-sound]").count();
+      assert.equal(lines > 0, SOUND_LINES, `${tag}: the Latin lines`);
+      const readings = frame.locator("rt[data-rt]");
+      assert.equal(
+        (await readings.count()) > 0,
+        KANJI.test(JSON.stringify(guide.content.sections)),
+        `${tag}: a reading for its kanji`,
+      );
+      if (await readings.count()) {
+        // The page turns them on a moment after the sheet opens.
+        if (READINGS)
+          await frame.locator("html[data-sounds]").waitFor({ state: "attached", timeout: 5000 });
+        const display = await readings
+          .first()
+          .evaluate((element) => getComputedStyle(element).display);
+        assert.equal(display !== "none", READINGS, `${tag}: the readings, ${display}`);
+      }
+      checks += 3;
+    }
     await shot(page, tag);
     checks += 1;
   },
 };
+if (JAPANESE)
+  /** «رتّب الجملة»: an order that is not the sentence's own, and just as right, is marked right. */
+  LOOKS.order = async (page, tag) => {
+    const [sentence] = DATA.order.content.sentences;
+    const order = anyOrder(sentence.text).at(-1);
+    await page.locator(".pwp-card").first().waitFor({ timeout: 8000 });
+    for (let step = 0; step < 6 && !(await page.locator(".pwp-bank").count()); step++) {
+      await page.locator(".pqp-foot .pqp-btn-dark").click();
+      await page.waitForTimeout(250);
+    }
+    const bank = page.locator(".pwp-bank .pwp-tile");
+    await bank.first().waitFor({ timeout: 5000 });
+    const meaning = await page.locator(".pwp-meaning-sentence").innerText();
+    assert.ok([sentence.meaning, sentence.meaning_en].includes(meaning), `${tag}: ${meaning}`);
+    for (const phrase of order) {
+      const tiles = await Promise.all(
+        Array.from({ length: await bank.count() }, (_, i) => written(bank.nth(i))),
+      );
+      assert.ok(tiles.includes(phrase), `${tag}: ${phrase} in ${tiles.join(" / ")}`);
+      await bank.nth(tiles.indexOf(phrase)).click();
+      await page.waitForTimeout(120);
+    }
+    await page.locator('.pwp-line[data-state="right"]').waitFor({ timeout: 5000 });
+    await page.waitForTimeout(600);
+    await shot(page, tag);
+    checks += 3;
+  };
 if (SOUND_LINES)
   LOOKS.letters = async (page, tag) => {
     const frame = page.frameLocator("iframe");
@@ -493,7 +624,8 @@ if (SOUND_LINES)
     await page.waitForTimeout(900);
     // On a phone the table of letters can open on the lesson's next page.
     const next = page.getByRole("button", { name: /^(Next page|الصفحة الجاية)$/ });
-    const table = async () => /Ա ա/.test(await frame.locator("body").innerText());
+    const row = JAPANESE ? /あ[^ぁ-ん]{0,12}a (?:as in|=)/ : /Ա ա/;
+    const table = async () => row.test(await frame.locator("body").innerText());
     if (!(await table()) && (await next.count())) {
       await next.click();
       await page.waitForTimeout(500);

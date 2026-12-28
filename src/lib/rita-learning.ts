@@ -1,3 +1,5 @@
+import { plainJapanese } from "./japanese.ts";
+
 export type LearningItem = {
   term: string;
   meaning: string;
@@ -10,10 +12,10 @@ export type LearningItem = {
 export type SaveTarget = "flashcards" | "german_lab";
 
 export function learningKey(item: Pick<LearningItem, "term" | "language">) {
-  return `${item.language.toLowerCase().split("-")[0]}:${item.term
+  return `${item.language.toLowerCase().split("-")[0]}:${plainJapanese(item.term)
     .toLocaleLowerCase()
     .normalize("NFKC")
-    .replace(/[.,!?;:։՝]+$/u, "")
+    .replace(/[.,!?;:։՝。、？！]+$/u, "")
     .replace(/\s+/gu, " ")
     .trim()}`;
 }

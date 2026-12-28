@@ -1,0 +1,252 @@
+@unit 6 | الوقت والمواعيد | Time and appointments
+
+@words W1 | الأيام والوقت | Days and time
+いま | الآن | now | いま、 ごご さんじ-です。 | الساعة الآن الثالثة بعد الظهر. | It's three in the afternoon now. | ⏱️
+きょう | اليوم | today | きょう-は なんようび-です-か。 | أي يوم اليوم؟ | What day is it today? | 📆
+あした | غدًا | tomorrow | あした-は やすみ-です。 | غدًا عطلة. | Tomorrow is a day off. | ➡️
+ごぜん | صباحًا، قبل الظهر | a.m., in the morning | クラス-は ごぜん くじ-から-です。 | الدرس من التاسعة صباحًا. | The class starts at nine in the morning. | 🌅
+ごご | بعد الظهر، مساءً | p.m., in the afternoon | かいぎ-は ごご にじ-から-です。 | الاجتماع من الثانية بعد الظهر. | The meeting is from two in the afternoon. | 🌇
+げつようび | يوم الإثنين | Monday | げつようび-は とても いそがしい-です。 | يوم الإثنين مزدحم جدًا. | Monday is very busy. | 💼
+かようび | يوم الثلاثاء | Tuesday | かようび-に にほんご-を べんきょうします。 | أدرس اليابانية يوم الثلاثاء. | I study Japanese on Tuesday. | 🔥
+すいようび | يوم الأربعاء | Wednesday | ちち-は すいようび-に はたらきません。 | أبي لا يعمل يوم الأربعاء. | My father doesn't work on Wednesday. | 💧
+もくようび | يوم الخميس | Thursday | テスト-は もくようび-です。 | الامتحان يوم الخميس. | The test is on Thursday. | 🌳
+きんようび | يوم الجمعة | Friday | ヨルダン-の やすみ-は きんようび-と どようび-です。 | العطلة في الأردن الجمعة والسبت. | In Jordan the days off are Friday and Saturday. | 🌴
+どようび | يوم السبت | Saturday | どようび-に かいもの-を します。 | أتسوّق يوم السبت. | I go shopping on Saturday. | 🛍️
+にちようび | يوم الأحد | Sunday | にほん-の がっこう-は にちようび-が やすみ-です。 | في اليابان عطلة المدارس يوم الأحد. | In Japan schools are closed on Sunday. | ☀️
+* すみません、 {いま} なんじ-です-か。 | عفوًا، كم الساعة الآن؟ | Excuse me, what time is it now?
+* けんさん、 {あした}-は なんようび-です-か。 | كِن، أي يوم غدًا؟ | Ken, what day is tomorrow?
+* {げつようび}-から きんようび-まで はたらきます。 | أعمل من الإثنين إلى الجمعة. | I work from Monday to Friday.
+* ぎんこう-は {ごぜん} くじ-から-です。 | البنك يفتح من التاسعة صباحًا. | The bank is open from nine in the morning.
+* {らいしゅう}-の どようび-に あいましょう。 | لنلتقِ يوم السبت من الأسبوع القادم. | Let's meet on Saturday next week.
+* {きょう}-は どようび-じゃ ありません。 | اليوم ليس السبت. | Today isn't Saturday.
+
+@lesson S1 | いま なんじ-です-か | كم الساعة الآن؟ | What time is it now?
+intro | نسأل عن الساعة ونقولها بالساعات ونصف الساعة والدقائق. | We ask the time and tell it in hours, half hours and minutes.
+sum | السؤال: いま なんじですか。 والجواب: さんじです、 さんじはんです、 さんじ じゅっぷんです。 | The question: いま なんじですか。 The answers: さんじです, さんじはんです, さんじ じゅっぷんです。
+# なんじ-です-か | كم الساعة؟ | What time is it?
+rule | العدد ثم じ: いちじ، にじ، さんじ. وثلاث ساعات شكلها خاص: よじ (4)، しちじ (7)، くじ (9). | Number + じ: いちじ, にじ, さんじ. Three hours are special: よじ (4), しちじ (7), くじ (9).
+rule | نصف الساعة: はん بعد じ: さんじはん = الثالثة والنصف. | Half past is はん after じ: さんじはん = half past three.
+rule | صباحًا ومساءً تأتيان قبل الساعة: ごぜん くじ، ごご さんじ. | a.m. and p.m. come before the hour: ごぜん くじ, ごご さんじ.
+- いま なんじ-です-か。 | كم الساعة الآن؟ | What time is it now?
+- よじ-です。 | الساعة الرابعة. | It's four o'clock.
+- しちじはん-です。 | الساعة السابعة والنصف. | It's half past seven.
+- ごぜん くじ-です。 | التاسعة صباحًا. | It's nine a.m.
+- ちょうど じゅうにじ-です。 | الثانية عشرة تمامًا. | It's exactly twelve o'clock.
+> すみません、 いま なんじ-です-か。 | عفوًا، كم الساعة الآن؟ | Excuse me, what time is it now?
+> にほん-は いま ごご しちじはん-です。 | الساعة الآن في اليابان السابعة والنصف مساءً. | In Japan it is now half past seven in the evening.
+? – いま ___-です-か。 – さんじ-です。 | なんじ / なんさい / なんにん | نسأل عن الساعة: なんじ. | We ask the time: なんじ.
+? いま ___-です。 🕓 | よじ / よんじ / ごじ | الساعة الرابعة: よじ. | Four o'clock: よじ.
+? いま ___-です。 🕖 | しちじ / くじ / いちじ | الساعة السابعة: しちじ. | Seven o'clock: しちじ.
+? いま ___-です。 🕘 | くじ / きゅうじ / ろくじ | الساعة التاسعة: くじ. | Nine o'clock: くじ.
+? いま さんじ___-です。 🕞 | はん / さい / にん | نصف الساعة: はん. | Half past: はん.
+? あさ-です。 いま ___ はちじ-です。 | ごぜん / ごご / はん | الصباح: ごぜん. | Morning: ごぜん.
+# じゅっぷん-です | الدقائق | The minutes
+rule | الدقائق: ふん بعد 5، و ぷん بعد 10: ごふん، じゅっぷん. | Minutes are ふん after 5 and ぷん after 10: ごふん, じゅっぷん.
+rule | نقول الساعة ثم الدقائق: ごじ じゅっぷん = الخامسة وعشر دقائق. | The hour first, then the minutes: ごじ じゅっぷん = ten past five.
+rule | نصف الساعة نقولها بطريقتين: さんじゅっぷん أو はん. | Thirty minutes can be さんじゅっぷん or はん.
+- ごふん | خمس دقائق | five minutes
+- じゅっぷん | عشر دقائق | ten minutes
+- じゅうごふん | خمس عشرة دقيقة | fifteen minutes
+- にじゅっぷん | عشرون دقيقة | twenty minutes
+- なんぷん-です-か。 | كم دقيقة؟ | How many minutes?
+> いま ごぜん はちじ じゅうごふん-です。 | الساعة الآن الثامنة والربع صباحًا. | It is now a quarter past eight in the morning.
+> かいぎ-は ごご よじ じゅっぷん-から-です。 | الاجتماع من الرابعة وعشر دقائق عصرًا. | The meeting is from ten past four in the afternoon.
+? いま ごじ じゅっ___-です。 | ぷん / ふん / じ | بعد じゅっ نقول ぷん. | After じゅっ we say ぷん.
+? いま さんじ ご___-です。 | ふん / ぷん / さい | بعد ご نقول ふん. | After ご we say ふん.
+? ろくじ さんじゅっぷん-は ろくじ___-です。 | はん / ごふん / じゅっぷん | ثلاثون دقيقة = はん. | Thirty minutes = はん.
+? – いま くじ ___-です-か。 – くじ にじゅっぷん-です。 | なんぷん / なんにん / なんようび | نسأل عن الدقائق: なんぷん. | We ask for the minutes: なんぷん.
+? でんしゃ-は ___-です。 まだ くじ じゅっぷん-です。 | くじ じゅうごふん / くじ ごふん / はちじ じゅっぷん | القطار لم يأتِ بعد، فوقته بعد 9:10. | The train is still to come, so it is after ten past nine.
+? ごふん-と じゅっぷん-で ___-です。 | じゅうごふん / にじゅっぷん / じゅうごじ | خمس دقائق وعشر: じゅうごふん. | Five minutes and ten: じゅうごふん.
+
+@words W2 | أفعال للمواعيد | Verbs for the day's plan
+おきます | يستيقظ، أستيقظ | get up | まいにち ろくじ-に おきます。 | أستيقظ في السادسة كل يوم. | I get up at six every day. | ⏰
+ねます | ينام، أنام | go to bed, sleep | いもうと-は くじ-に ねます。 | أختي الصغرى تنام في التاسعة. | My little sister goes to bed at nine. | 😴
+いきます | يذهب، أذهب | go | あした、 だいがく-に いきます。 | سأذهب غدًا إلى الجامعة. | I'm going to the university tomorrow. | 🚶
+きます | يأتي، آتي | come | どようび-に ともだち-が うち-に きます。 | يأتي صديقي إلى بيتنا يوم السبت. | A friend is coming to my house on Saturday. | 🙋
+かえります | يعود إلى البيت، أعود | go home, return | ちち-は ろくじ-に うち-に かえります。 | أبي يعود إلى البيت في السادسة. | My father comes home at six. | 🏠
+はじまります | يبدأ | begin, start | クラス-は くじ-に はじまります。 | الدرس يبدأ في التاسعة. | The class starts at nine. | ▶️
+おわります | ينتهي | end, finish | しごと-は ごじ-に おわります。 | العمل ينتهي في الخامسة. | Work finishes at five. | 🏁
+あいます | يلتقي، ألتقي | meet | どようび-に サラさん-に あいます。 | ألتقي بسارة يوم السبت. | I'm meeting Sara on Saturday. | 🤝
+やすみます | يرتاح، يأخذ إجازة | rest, take a day off | にちようび-に うち-で やすみます。 | أرتاح في البيت يوم الأحد. | I rest at home on Sunday. | 🛋️
+まちます | ينتظر، أنتظر | wait | えき-で ともだち-を まちます。 | أنتظر صديقي في المحطة. | I wait for my friend at the station. | ⌛
+かかります | يستغرق (وقتًا) | take (time) | だいがく-まで いちじかん かかります。 | الطريق إلى الجامعة يستغرق ساعة. | It takes an hour to the university. | 🕐
+でんわします | يتصل بالهاتف | phone, call | よる、 はは-に でんわします。 | أتصل بأمي ليلًا. | I phone my mother in the evening. | 📞
+* なんじ-に うち-に {かえります}-か。 | متى تعود إلى البيت؟ | What time do you go home?
+* きょう-は はやく {ねます}。 | اليوم سأنام مبكرًا. | I'm going to bed early today.
+* えいが-は なんじ-に {おわります}-か。 | متى ينتهي الفيلم؟ | What time does the film end?
+* あした、 がっこう-を {やすみます}。 | سأتغيّب غدًا عن المدرسة. | I'm staying off school tomorrow.
+* バス-は まだ {きません}-ね。 | لم تأتِ الحافلة بعد، أليس كذلك؟ | The bus still isn't coming, is it?
+* うち-から えき-まで じゅっぷん {かかります}。 | من البيت إلى المحطة عشر دقائق. | It takes ten minutes from my house to the station.
+
+@lesson S2 | カタカナ：ア・カ・サ・タ | الكاتاكانا: من ア إلى ト | Katakana: from ア to ト
+intro | الكتابة الثانية: الكاتاكانا. الأصوات نفسها، لكن بأشكال أخرى نكتب بها الكلمات الأجنبية وأسماءنا نحن. | The second script: katakana. The same sounds with other shapes, for foreign words and for our own names.
+sum | نقرأ الآن عشرين حرفًا من الكاتاكانا، والخط ー يطيل الحركة: コーヒー. | We can now read twenty katakana, and the line ー makes a vowel long: コーヒー.
+# ア イ ウ エ オ・カ キ ク ケ コ | من ア إلى コ | From ア to コ
+rule | لكل صوت حرفان: か بالهيراغانا و カ بالكاتاكانا، واللفظ واحد. | Every sound has two letters: か in hiragana and カ in katakana, said the same way.
+rule | نكتب بالكاتاكانا الكلمات الأجنبية وأسماء الأجانب: ケーキ، オマル. | Katakana is for foreign words and foreign names: ケーキ, オマル.
+rule | خطوطها مستقيمة وحادّة، وبعضها يشبه أخاه: か و カ، き و キ. | The strokes are straight and sharp, and some look like their sisters: か and カ, き and キ.
+= ア イ ウ エ オ | あ い う え お | あ い う え お
+= カ キ ク ケ コ | か き く け こ | か き く け こ
+- ケーキ | كعكة (kēki) | cake (kēki)
+- ココア | كاكاو ساخن (kokoa) | cocoa (kokoa)
+- キウイ | كيوي (kiui) | kiwi fruit (kiui)
+- エアコン | مكيّف (eakon) | air conditioner (eakon)
+> わたし-は まいにち ココア-を のみます。 | أشرب الكاكاو كل يوم. | I drink cocoa every day.
+> あね-は どようび-に ケーキ-を つくります。 | أختي الكبرى تعدّ كعكة يوم السبت. | My older sister makes a cake on Saturday.
+? ___イス 🍨 | ア / オ / エ | البوظة: アイス. | Ice cream: アイス.
+? ケー___ 🍰 | キ / カ / ク | الكعكة: ケーキ. | Cake: ケーキ.
+? コ___ア ☕ | コ / ウ / エ | الكاكاو: ココア. | Cocoa: ココア.
+? キウ___ 🥝 | イ / エ / ア | الكيوي: キウイ. | Kiwi fruit: キウイ.
+? ___メラ 📷 | カ / ケ / ク | الكاميرا: カメラ. | Camera: カメラ.
+? 「お」-の カタカナ-は 「___」-です。 | オ / ア / エ | お بالكاتاكانا: オ. | お in katakana: オ.
+# サ シ ス セ ソ・タ チ ツ テ ト | من サ إلى ト | From サ to ト
+rule | انتبه إلى シ و ツ: في シ الشرطتان فوق بعضهما، وفي ツ جنبًا إلى جنب. | Watch シ and ツ: in シ the two short strokes are one above the other, in ツ side by side.
+rule | الأصوات الخاصة نفسها: シ = shi، チ = chi، ツ = tsu. | The same special sounds: シ = shi, チ = chi, ツ = tsu.
+= サ シ ス セ ソ | さ し す せ そ | さ し す せ そ
+= タ チ ツ テ ト | た ち つ て と | た ち つ て と
+- テスト | امتحان (tesuto) | test (tesuto)
+- タクシー | سيارة أجرة (takushī) | taxi (takushī)
+- スキー | تزلّج (sukī) | skiing (sukī)
+- セーター | كنزة صوف (sētā) | sweater (sētā)
+> えき-で タクシー-を まちます。 | أنتظر سيارة أجرة عند المحطة. | I wait for a taxi at the station.
+> あした-は にほんご-の テスト-です。 | غدًا امتحان اليابانية. | Tomorrow is the Japanese test.
+? ___スト 📝 | テ / チ / ト | الامتحان: テスト. | Test: テスト.
+? タク___ー 🚕 | シ / ツ / ソ | سيارة الأجرة: タクシー. | Taxi: タクシー.
+? ___キー ⛷️ | ス / セ / サ | التزلّج: スキー. | Skiing: スキー.
+? ___ーズ 🧀 | チ / テ / タ | الجبن: チーズ. | Cheese: チーズ.
+? ___ーター 🧥 | セ / サ / ソ | الكنزة: セーター. | Sweater: セーター.
+? ___マト 🍅 | ト / タ / テ | الطماطم: トマト. | Tomato: トマト.
+# コーヒー-の ー | الخط الطويل ー | The long line ー
+rule | الخط ー يعني: أطِل الحركة التي قبله. コーヒー = kōhī. | The line ー means: hold the vowel before it. コーヒー = kōhī.
+rule | اليابانية تضيف في الغالب حركة بعد الحرف الساكن: test صارت テスト، أي tesuto. | Japanese usually adds a vowel after a consonant: “test” becomes テスト, tesuto.
+rule | اقرأ الكلمة بصوت عالٍ، فكثير منها تعرفه من الإنجليزية: スケート. | Read the word aloud: you know many of them from English, such as スケート.
+- コーヒー | قهوة (kōhī) | coffee (kōhī)
+- コート | معطف (kōto) | coat (kōto)
+- スカート | تنّورة (sukāto) | skirt (sukāto)
+- ソース | صلصة (sōsu) | sauce (sōsu)
+- ステーキ | شريحة لحم (sutēki) | steak (sutēki)
+- スケート | تزلّج على الجليد (sukēto) | ice skating (sukēto)
+> この しろい コート-は だれ-の-です-か。 | لمن هذا المعطف الأبيض؟ | Whose is this white coat?
+> ちち-は きんようび-に ステーキ-を たべます。 | أبي يأكل شريحة لحم يوم الجمعة. | My father eats steak on Friday.
+? コ___ヒー ☕ | ー / ウ / オ | المدّ في الكاتاكانا: ー. | A long vowel in katakana: ー.
+? これ-は ___-です。 🧥 | コート / ソース / スキー | المعطف: コート. | Coat: コート.
+? これ-は ___-です。 🥩 | ステーキ / スケート / ケーキ | شريحة اللحم: ステーキ. | Steak: ステーキ.
+? ふゆ-に ___-を します。 ⛸️ | スケート / スカート / ステーキ | التزلّج على الجليد: スケート. أما スカート فهي التنّورة. | Ice skating: スケート. スカート is a skirt.
+? タ___シー 🚕 | ク / ケ / コ | سيارة الأجرة: タクシー. | Taxi: タクシー.
+? ス___ート 👗 | カ / ケ / コ | التنّورة: スカート. | Skirt: スカート.
+
+@lesson G1 | 〜じ-に、 〜から 〜まで | في الساعة كذا، من… إلى… | At …, from … to …
+intro | نتعلّم متى نضع に بعد كلمة الوقت ومتى لا نضعها، وكيف نقول «من… إلى…» ونسأل «متى؟». | We learn when a time word needs に and when it doesn't, how to say “from … to …” and how to ask “when?”.
+sum | ろくじに おきます。 لكن あした بلا に. ومن… إلى…: くじから ごじまで。 والسؤال: いつですか。 | ろくじに おきます。 But あした has no に. From … to …: くじから ごじまで。 The question: いつですか。
+# ろくじ-に おきます | أستيقظ في السادسة | I get up at six
+rule | نضع に بعد الساعة ويوم الأسبوع: ろくじに おきます。 げつようびに あいます。 | に follows a clock time or a weekday: ろくじに おきます。 げつようびに あいます。
+rule | لا نضع に بعد きょう و あした و いま و まいにち: あした いきます。 | There is no に after きょう, あした, いま and まいにち: あした いきます。
+rule | السؤال: なんじに おきますか。 و なんようびに いきますか。 | Questions: なんじに おきますか。 and なんようびに いきますか。
+- しちじ-に おきます。 | أستيقظ في السابعة. | I get up at seven.
+- じゅういちじ-に ねます。 | أنام في الحادية عشرة. | I go to bed at eleven.
+- どようび-に あいます。 | نلتقي يوم السبت. | We're meeting on Saturday.
+- きょう いきます。 | أذهب اليوم. | I'm going today.
+= に | بعد الساعة ويوم الأسبوع | after clock times and weekdays
+> サラさん-は まいにち しちじはん-に うち-に かえります。 | سارة تعود إلى البيت كل يوم في السابعة والنصف. | Sara goes home at half past seven every day.
+> あした ともだち-と としょかん-に いきます。 | غدًا أذهب مع صديقي إلى المكتبة. | Tomorrow I'm going to the library with a friend.
+? わたし-は まいにち ろくじ-___ おきます。 | に / を / で | بعد الساعة: に. | After a clock time: に.
+? ___ ともだち-に あいます。 | あした / あした-に / あした-を | あした بلا أداة. | あした needs no particle.
+? どようび-___ サラさん-に あいます。 | に / を / で | بعد يوم الأسبوع: に. | After a weekday: に.
+? ___ うち-で やすみます。 はたらきません。 | きょう / きょう-に / きょう-を | きょう بلا أداة. | きょう needs no particle.
+? – なんじ-___ ねます-か。 – じゅういちじ-に ねます。 | に / を / で | نسأل عن الساعة أيضًا بـ に. | The question about the time has に too.
+? ___ コーヒー-を のみます。 | まいにち / まいにち-に / まいにち-で | まいにち بلا أداة. | まいにち needs no particle.
+# くじ-から ごじ-まで | من التاسعة إلى الخامسة | From nine to five
+rule | から = من، و まで = إلى، وتأتيان بعد الوقت: くじから ごじまで はたらきます。 | から = from, まで = until; both come after the time: くじから ごじまで はたらきます。
+rule | وللمكان أيضًا: うちから えきまで = من البيت إلى المحطة. | They work for places too: うちから えきまで = from home to the station.
+rule | للدوام نقول: ぎんこうは くじからです。 = البنك يفتح من التاسعة. | For opening hours: ぎんこうは くじからです。 = the bank is open from nine.
+- くじ-から ごじ-まで | من التاسعة إلى الخامسة | from nine to five
+- なんじ-から-です-か。 | من أي ساعة؟ | From what time?
+- なんじ-まで-です-か。 | حتى أي ساعة؟ | Until what time?
+- げつようび-から きんようび-まで | من الإثنين إلى الجمعة | from Monday to Friday
+- うち-から がっこう-まで | من البيت إلى المدرسة | from home to school
+> としょかん-は ごぜん くじ-から ごご はちじ-まで-です。 | المكتبة من التاسعة صباحًا حتى الثامنة مساءً. | The library is open from nine a.m. to eight p.m.
+> うち-から だいがく-まで さんじゅっぷん かかります。 | من البيت إلى الجامعة نصف ساعة. | It takes thirty minutes from home to the university.
+? しごと-は くじ-___ ごじ-まで-です。 | から / を / と | من التاسعة: くじから. | From nine: くじから.
+? – みせ-は なんじ-___-です-か。 – ごご くじ-まで-です。 | まで / から / を | الجواب بـ まで، فالسؤال كذلك. | The answer has まで, so the question has it too.
+? – クラス-は なんじ-___-です-か。 – くじ-から-です。 | から / まで / を | الجواب بـ から، فالسؤال كذلك. | The answer has から, so the question has it too.
+? うち-から えき-___ じゅっぷん かかります。 | まで / と / を | إلى المحطة: えきまで. | To the station: えきまで.
+? げつようび-から きんようび-まで はたらきます。 ___-は やすみ-です。 | どようび / すいようび / かようび | السبت خارج أيام العمل. | Saturday is outside the working days.
+? じゅうじ-から じゅうにじ-まで-です。 ___ かかります。 | にじかん / にじ / じゅうじ | المدة ساعتان: にじかん. | The length is two hours: にじかん.
+# いつ-です-か | متى؟ | When is it?
+rule | いつ = متى، وتأتي بلا に: いつ いきますか。 | いつ = when, with no に: いつ いきますか。
+rule | لليوم نسأل: なんようびですか。 وللساعة: なんじですか。 | For the day ask なんようびですか。, for the time なんじですか。
+rule | انتبه: じ للساعة على الساعة، و じかん للمدة: にじ الثانية، にじかん ساعتان. | Note: じ is a time on the clock, じかん a length: にじ two o'clock, にじかん two hours.
+- いつ-です-か。 | متى؟ | When is it?
+- なんようび-です-か。 | أي يوم؟ | What day is it?
+- いちじかん | ساعة (مدة) | one hour (long)
+- なんじかん ねます-か。 | كم ساعة تنام؟ | How many hours do you sleep?
+- らいしゅう | الأسبوع القادم | next week
+> リナさん-は いつ にほん-に いきます-か。 | متى ستذهب لينا إلى اليابان؟ | When is Lina going to Japan?
+> わたし-は まいにち いちじかん にほんご-を べんきょうします。 | أدرس اليابانية ساعة كل يوم. | I study Japanese for an hour every day.
+? – テスト-は ___-です-か。 – もくようび-です。 | いつ / どこ / だれ | نسأل عن الوقت: いつ. | We ask about the time: いつ.
+? – ___-に おきます-か。 – しちじ-に おきます。 | なんじ / なんようび / どこ | الجواب ساعة: なんじに. | The answer is a clock time: なんじに.
+? – きょう-は ___-です-か。 – すいようび-です。 | なんようび / なんじ / だれ | الجواب يوم: なんようび. | The answer is a weekday: なんようび.
+? – ___ にほん-に いきます-か。 – らいしゅう いきます。 | いつ / いつ-に / いつ-を | いつ بلا أداة. | いつ needs no particle.
+? まいにち いち___ べんきょうします。 | じかん / じ / さい | المدة: じかん. | A length of time: じかん.
+? – なんじかん ねます-か。 – ___ ねます。 | はちじかん / はちじ / はっさい | المدة: はちじかん. | A length of time: はちじかん.
+
+@lesson R1 | よみもの：リナさん-の いっしゅうかん | نص للقراءة: أسبوع لينا | Reading: Lina's week
+intro | لينا تحكي لنا عن أسبوعها: متى تستيقظ، ومتى تدرس، ومن تلتقي يوم السبت. | Lina tells us about her week: when she gets up, when she studies and whom she meets on Saturday.
+sum | فهمنا أسبوع لينا، وصرنا نتّفق على موعد: さんじは どうですか。 | We understood Lina's week and can fix a time to meet: さんじは どうですか。
+# リナさん-の いっしゅうかん | أسبوع لينا | Lina's week
+rule | انتبه إلى に بعد الساعة والأيام، وإلى から و まで. | Watch for に after hours and days, and for から and まで.
+- いっしゅうかん | أسبوع كامل | a week
+- としょかん | مكتبة عامة | library
+- いつも | دائمًا | always
+- おくれます。 | يتأخّر، تتأخّر. | He or she is late.
+> わたし-は まいにち ろくじはん-に おきます。 | أستيقظ كل يوم في السادسة والنصف. | I get up at half past six every day.
+> クラス-は げつようび-から もくようび-まで-です。 | الدروس من الإثنين إلى الخميس. | Classes are from Monday to Thursday.
+> くじ-に はじまります。 じゅうにじはん-に おわります。 | تبدأ في التاسعة وتنتهي في الثانية عشرة والنصف. | They start at nine and end at half past twelve.
+> かようび-の ごご、 としょかん-で べんきょうします。 | بعد ظهر الثلاثاء أدرس في المكتبة. | On Tuesday afternoon I study in the library.
+> きんようび-は やすみ-です。 かぞく-と ごはん-を たべます。 | الجمعة عطلة. آكل مع عائلتي. | Friday is my day off. I eat with my family.
+> どようび-の さんじ-に カフェ-で サラさん-に あいます。 | السبت في الثالثة ألتقي بسارة في مقهى. | On Saturday at three I meet Sara in a café.
+> サラさん-は いつも じゅっぷん おくれます。 わたし-は まちます。 | سارة تتأخّر دائمًا عشر دقائق. أنا أنتظر. | Sara is always ten minutes late. I wait.
+? リナさん-は ___-に おきます。 | ろくじはん / くじ / じゅうにじはん | تستيقظ في السادسة والنصف. | She gets up at half past six.
+? クラス-は ___-に おわります。 | じゅうにじはん / くじ / さんじ | تنتهي الدروس في الثانية عشرة والنصف. | Classes end at half past twelve.
+? かようび-の ごご、 リナさん-は ___-で べんきょうします。 | としょかん / カフェ / うち | تدرس في المكتبة. | She studies in the library.
+? ___-は やすみ-です。 | きんようび / げつようび / もくようび | الجمعة عطلة. | Friday is a day off.
+? どようび-に ___-に あいます。 | サラさん / かぞく / せんせい | السبت تلتقي بسارة. | On Saturday she meets Sara.
+? サラさん-は いつも ___。 | おくれます / まちます / やすみます | سارة تتأخّر، ولينا تنتظر. | Sara is late, and Lina waits.
+# さんじ-は どう-です-か | ما رأيك بالثالثة؟ | How about three?
+rule | نقترح وقتًا: さんじは どうですか。 | To suggest a time: さんじは どうですか。
+rule | لنرفض بأدب نقول: すみません、 さんじは ちょっと… ولا نكمل الجملة. | To say no politely: すみません、 さんじは ちょっと… and leave it unfinished.
+rule | حين نتّفق نقول: じゃあ، よじに あいましょう。 = إذن لنلتقِ في الرابعة. | When we agree: じゃあ、 よじに あいましょう。 = let's meet at four, then.
+- なんじ-が いい-です-か。 | أي ساعة تناسبك؟ | What time is good for you?
+- さんじ-は どう-です-か。 | ما رأيك بالثالثة؟ | How about three?
+- いい-です-よ。 | حسنًا، لا مانع. | Fine.
+- よじ-に あいましょう。 | لنلتقِ في الرابعة. | Let's meet at four.
+> すみません、 どようび-は ちょっと…。 | عفوًا، السبت لا يناسبني. | Sorry, Saturday is a bit difficult.
+> じゃあ、 にちようび-の じゅうじ-に あいましょう。 | إذن لنلتقِ الأحد في العاشرة. | Then let's meet on Sunday at ten.
+? – なんじ-が ___-です-か。 – さんじ-が いい-です。 | いい / いつ / なん | «أي ساعة تناسبك؟»: なんじが いいですか. | “What time is good?”: なんじが いいですか.
+? – どようび-は ___-です-か。 – いい-です-よ。 | どう / だれ / どこ | نقترح: どうですか. | We suggest: どうですか.
+? – さんじ-は どう-です-か。 – すみません、 さんじ-は ___…。 | ちょっと / いつも / ごぜん | رفض مهذّب: ちょっと…. | A polite no: ちょっと….
+? じゃあ、 ごじ-に カフェ-で ___。 | あいましょう / かえります / かかります | «لنلتقِ»: あいましょう. | “Let's meet”: あいましょう.
+? – えき-で あいましょう。 – はい。 ___-に あいます-か。 – よじ-に。 | なんじ / だれ / どこ | الجواب よじ، فالسؤال なんじ. | The answer is よじ, so the question is なんじ.
+? すみません、 じゅっぷん ___。 まって ください。 | おくれます / はじまります / おきます | سأتأخّر عشر دقائق: おくれます. | I'll be ten minutes late: おくれます.
+
+@lesson Q1 | まとめ 6か | مراجعة الوحدة 6 | Review: unit 6
+intro | مراجعة الساعة والأيام، وأفعال المواعيد، و に و から و まで، وأول حروف الكاتاكانا. | Review of clock times and days, verbs for plans, に, から and まで, and the first katakana.
+sum | راجعنا الوحدة 6. التالي: في المقهى، والطعام، وكيف نطلب ما نريد. | Unit 6 reviewed. Next: in the café, food, and how to order what we want.
+words
+# なんじ-に あいます-か | متى نلتقي؟ | When shall we meet?
+rule | に بعد الساعة ويوم الأسبوع: しちじに، どようびに. وبلا に: きょう، あした، いつ. | に after hours and weekdays: しちじに, どようびに. No に: きょう, あした, いつ.
+rule | くじから ごじまで = من التاسعة إلى الخامسة. | くじから ごじまで = from nine to five.
+- いま よじはん-です。 | الساعة الآن الرابعة والنصف. | It's half past four now.
+- なんようび-です-か。 | أي يوم؟ | What day is it?
+- しちじ-に おきます。 | أستيقظ في السابعة. | I get up at seven.
+- いつ-です-か。 | متى؟ | When is it?
+> わたし-は もくようび-の ごご さんじ-に サラさん-に あいます。 | ألتقي بسارة الخميس في الثالثة عصرًا. | I'm meeting Sara on Thursday at three p.m.
+> しごと-は なんじ-から なんじ-まで-です-か。 | العمل من أي ساعة إلى أي ساعة؟ | What are your working hours?
+? くじ-___ はじまります。 じゅうじ-に おわります。 | に / を / で | بعد الساعة: に. | After a clock time: に.
+? ぎんこう-は くじ-から さんじ-___-です。 | まで / を / と | إلى الثالثة: さんじまで. | Until three: さんじまで.
+? ___ ごじ-に かえります。 | きょう / きょう-に / きょう-で | きょう بلا أداة. | きょう needs no particle.
+? いま ___-です。 🕘 | くじ / きゅうじ / しちじ | الساعة التاسعة: くじ. | Nine o'clock: くじ.
+? げつようび、 かようび、 ___、 もくようび。 | すいようび / どようび / にちようび | بعد الثلاثاء الأربعاء: すいようび. | After Tuesday comes Wednesday: すいようび.
+? まいにち ろくじ-に おきます。 じゅういちじ-に ___。 | ねます / おきます / はじまります | في الحادية عشرة ليلًا: ねます. | At eleven at night: ねます.
+? テ___ト 📝 | ス / セ / ソ | الامتحان: テスト. | Test: テスト.
+? コー___ 🧥 | ト / タ / チ | المعطف: コート. | Coat: コート.

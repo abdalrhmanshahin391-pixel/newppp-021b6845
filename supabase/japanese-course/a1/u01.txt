@@ -1,0 +1,233 @@
+@unit 1 | التعارف والتحية وأول الحروف | Greetings, introductions and first letters
+
+@words W1 | التحية والوداع | Hello and goodbye
+こんにちは | مرحبًا، نهارك سعيد | hello, good afternoon | こんにちは、 リナさん。 | مرحبًا يا لينا. | Hello, Lina. | 👋
+おはようございます | صباح الخير | good morning | せんせい、 おはようございます。 | صباح الخير يا أستاذ. | Good morning, teacher. | 🌅
+こんばんは | مساء الخير | good evening | たなかさん、 こんばんは。 | مساء الخير يا سيد تاناكا. | Good evening, Mr Tanaka. | 🌇
+おやすみなさい | تصبح على خير | good night | おかあさん、 おやすみなさい。 | تصبحين على خير يا أمي. | Good night, Mum. | 🌙
+さようなら | مع السلامة | goodbye | せんせい、 さようなら。 | مع السلامة يا أستاذ. | Goodbye, teacher. | 🚶
+ありがとうございます | شكرًا جزيلًا | thank you very much | ゆきさん、 ありがとうございます。 | شكرًا جزيلًا يا يوكي. | Thank you very much, Yuki. | 🙏
+どういたしまして | عفوًا (ردًا على الشكر) | you're welcome | いいえ、 どういたしまして。 | لا شكر على واجب، عفوًا. | Not at all, you're welcome. | 😊
+はい | نعم | yes | はい、 わたし-は リナ-です。 | نعم، أنا لينا. | Yes, I'm Lina. | ✅
+いいえ | لا | no | いいえ、 わたし-は サラ-です。 | لا، أنا سارة. | No, I'm Sara. | ❌
+すみません | عفوًا، آسف | excuse me, I'm sorry | すみません、 たなかさん-です-か。 | عفوًا، هل أنت السيد تاناكا؟ | Excuse me, are you Mr Tanaka? | 🙇
+はじめまして | تشرّفنا (عند أول لقاء) | nice to meet you (first meeting) | はじめまして、 オマル-です。 | تشرّفنا، أنا عمر. | Nice to meet you, I'm Omar. | 🤝
+どうぞ | تفضّل | please, here you are | コーヒー-です。 どうぞ。 | هذه قهوة، تفضّل. | Here's some coffee. Please. | ☕
+* {こんにちは}、 わたし-は サラ-です。 | مرحبًا، أنا سارة. | Hello, I'm Sara.
+* {はじめまして}、 わたし-は けん-です。 | تشرّفنا، أنا كِن. | Nice to meet you, I'm Ken.
+* すみません、 {おなまえ}-は なん-です-か。 | عفوًا، ما اسم حضرتك؟ | Excuse me, what is your name?
+* {はい}、 わたし-は オマル-です。 | نعم، أنا عمر. | Yes, I'm Omar.
+* コーヒー-を ひとつ {おねがいします}。 | قهوة واحدة من فضلك. | One coffee, please.
+* さようなら、 また {あした}。 | مع السلامة، إلى الغد. | Goodbye, see you tomorrow.
+
+@lesson S1 | わたし-は リナ-です | عرّف بنفسك | Introducing yourself
+intro | نتعلّم أول جمل باليابانية: نحيّي الناس، ونقول اسمنا، ونسأل عن اسم الآخر. لا قواعد الآن، فقط جمل جاهزة نستعملها. | Our first Japanese sentences: greet people, say our name and ask for theirs. No grammar yet, just ready-made sentences to use.
+sum | صرنا نقول: わたしは リナです。 ونسأل: おなまえは なんですか。 ونقول عند التعارف: はじめまして。 | We can say: わたしは リナです。 We can ask: おなまえは なんですか。 And when we meet: はじめまして。
+# わたし-は リナ-です | أنا لينا | I'm Lina
+rule | لنقول من نحن: わたしは ثم الاسم ثم です. حرف は هنا يُلفظ wa، والكلمة です في آخر الجملة. | To say who you are: わたしは + name + です. Here は is said “wa”, and です closes the sentence.
+rule | نسأل باحترام عن الاسم: おなまえは なんですか。 | Ask politely for a name: おなまえは なんですか。
+rule | الحرف か في آخر الجملة يجعلها سؤالًا، ونقطة النهاية دائرة صغيرة: 。 | か at the end turns a sentence into a question, and the full stop is a small circle: 。
+- わたし-は リナ-です。 | أنا لينا. | I'm Lina.
+- わたし-の なまえ-は リナ-です。 | اسمي لينا. | My name is Lina.
+- おなまえ-は なん-です-か。 | ما اسم حضرتك؟ | What is your name?
+- サラさん-です-か。 | هل أنتِ سارة؟ | Are you Sara?
+- はい、 そう-です。 | نعم، هذا صحيح. | Yes, that's right.
+> こんにちは、 わたし-は オマル-です。 | مرحبًا، أنا عمر. | Hello, I'm Omar.
+> すみません、 おなまえ-は なん-です-か。 | عفوًا، ما اسم حضرتك؟ | Excuse me, what is your name?
+? こんにちは。 わたし-は リナ-___。 | です / か / はい | الجملة تنتهي بـ です. | The sentence ends with です.
+? ___-は オマル-です。 | わたし / こんにちは / どうぞ | わたし = أنا. | わたし = I.
+? わたし-___ サラ-です。 | は / か / です | بعد わたし نضع は ونلفظها wa. | After わたし comes は, said “wa”.
+? すみません、 おなまえ-は なん-です-___。 | か / は / よ | か تجعل الجملة سؤالًا. | か makes the sentence a question.
+? – ___-は なん-です-か。 – リナ-です。 | おなまえ / はい / さようなら | الجواب اسم، فالسؤال: おなまえは なんですか。 | The answer is a name, so we ask: おなまえは なんですか。
+? – サラさん-です-か。 – ___、 そう-です。 | はい / いいえ / か | الجواب «هذا صحيح» يبدأ بـ はい. | “That's right” opens with はい.
+# はじめまして | تشرّفنا | Nice to meet you
+rule | في أول لقاء نقول: はじめまして، ثم الاسم، ثم よろしく おねがいします。 | At a first meeting say はじめまして, then your name, then よろしく おねがいします。
+rule | نضيف さん بعد اسم الآخرين احترامًا: たなかさん. ولا نقولها أبدًا مع اسمنا. | Add さん to other people's names out of respect: たなかさん. Never say it with your own name.
+rule | لنقدّم شخصًا: こちらは ثم الاسم مع さん ثم です. | To introduce someone: こちらは + name with さん + です.
+- はじめまして。 | تشرّفنا. | Nice to meet you.
+- よろしく おねがいします。 | سعيد بمعرفتك، أرجو أن نتعاون. | I look forward to knowing you.
+- こちらこそ。 | وأنا أيضًا. | The pleasure is mine.
+- こちら-は ゆきさん-です。 | هذه يوكي. | This is Yuki.
+- わたし-の ともだち-です。 | هو صديقي، هي صديقتي. | He or she is my friend.
+> はじめまして。 リナ-です。 よろしく おねがいします。 | تشرّفنا. أنا لينا. سعيدة بمعرفتك. | Nice to meet you. I'm Lina. I look forward to knowing you.
+> こちら-は けんさん-です。 わたし-の ともだち-です。 | هذا كِن. هو صديقي. | This is Ken. He is my friend.
+? ___。 わたし-は サラ-です。 よろしく おねがいします。 | はじめまして / おやすみなさい / さようなら | في أول لقاء: はじめまして. | At a first meeting: はじめまして.
+? はじめまして。 けん-です。 よろしく ___。 | おねがいします / こんばんは / どういたしまして | العبارة: よろしく おねがいします. | The phrase: よろしく おねがいします.
+? こちら-は たなか___-です。 | さん / か / は | نضيف さん لاسم غيرنا. | We add さん to someone else's name.
+? ___-は ゆきさん-です。 わたし-の ともだち-です。 | こちら / はい / なん | نقدّم شخصًا بـ こちらは. | We introduce someone with こちらは.
+? わたし-の ___-です。 けんさん-です。 | ともだち / おなまえ / こんにちは | わたしの ともだち = صديقي. | わたしの ともだち = my friend.
+? – よろしく おねがいします。 – ___。 | こちらこそ / おやすみなさい / いいえ | نردّ: こちらこそ. | We answer: こちらこそ.
+
+@words W2 | كلمات لأول الحروف | Words for our first letters
+わたし | أنا | I | わたし-は がくせい-です。 | أنا طالب. | I'm a student. | 🙋
+なまえ | اسم | name | リナ-は きれい-な なまえ-です。 | لينا اسم جميل. | Lina is a beautiful name. | 📛
+ともだち | صديق، صديقة | friend | ゆきさん-は ともだち-です。 | يوكي صديقتي. | Yuki is a friend. | 👭
+せんせい | معلّم، معلّمة | teacher | たなかさん-は せんせい-です。 | السيد تاناكا معلّم. | Mr Tanaka is a teacher. | 🧑‍🏫
+がくせい | طالب، طالبة | student | サラさん-は がくせい-です。 | سارة طالبة. | Sara is a student. | 🎓
+あか | اللون الأحمر | red (the colour) | これ-は あか-です。 | هذا أحمر. | This is red. | 🔴
+いけ | بركة ماء | pond | ここ-は いけ-です。 | هنا بركة. | This place is a pond. | 🏞️
+こえ | صوت (إنسان أو حيوان) | voice | いい こえ-です-ね。 | صوت جميل، أليس كذلك؟ | It's a nice voice, isn't it? | 🗣️
+かき | كاكا (فاكهة) | persimmon | これ-は かき-です。 | هذه كاكا. | This is a persimmon. | 🍊
+きく | أقحوان (زهرة) | chrysanthemum | それ-は きく-です。 | تلك زهرة أقحوان. | That is a chrysanthemum. | 🌼
+おか | تلّة | hill | あそこ-は おか-です。 | هناك تلّة. | Over there is a hill. | ⛰️
+こい | سمكة الشبّوط الملوّنة | carp, koi | それ-は こい-です。 | تلك سمكة شبّوط. | That is a carp. | 🐟
+* すみません、 {これ}-は なん-です-か。 | عفوًا، ما هذا؟ | Excuse me, what is this?
+* これ-は {ひらがな}-の あ-です。 | هذا حرف あ من الهيراغانا. | This is the hiragana あ.
+* もう いちど {おねがいします}。 | مرة أخرى من فضلك. | Once more, please.
+* すみません、 {ゆっくり} おねがいします。 | عفوًا، ببطء من فضلك. | Excuse me, slowly please.
+* こちら-は わたし-の {せんせい}-です。 | هذا معلّمي. | This is my teacher.
+* {いっしょに} ゆっくり よみましょう。 | لنقرأ معًا ببطء. | Let's read slowly together.
+
+@lesson S2 | おげんき-です-か | كيف الحال؟ | How are you?
+intro | نسأل عن الحال ونجيب، ونعرف أي تحية نقول صباحًا وظهرًا ومساءً وقبل النوم. | We ask how someone is and answer, and learn which greeting goes with morning, afternoon, evening and bedtime.
+sum | السؤال: おげんきですか。 والجواب: はい、 げんきです。 ولكل وقت تحيته. | The question: おげんきですか。 The answer: はい、 げんきです。 And each time of day has its greeting.
+# はい、 げんき-です | نعم، أنا بخير | Yes, I'm fine
+rule | نسأل عن الحال: おげんきですか。 ونجيب: はい、 げんきです。 | Ask how someone is: おげんきですか。 Answer: はい、 げんきです。
+rule | لا نقول お عن أنفسنا: السؤال おげんき والجواب げんき فقط. | We don't use お about ourselves: the question has おげんき, the answer just げんき.
+rule | نشكر على السؤال بـ おかげさまで، أي «الحمد لله بخير» في الاستعمال. | おかげさまで thanks the other person for asking, a little like “fine, thanks to you”.
+- おげんき-です-か。 | كيف حالك؟ | How are you?
+- げんき-です。 | أنا بخير. | I'm fine.
+- おかげさまで。 | بخير والحمد لله. | Fine, thank you.
+- ちょっと つかれました。 | تعبت قليلًا. | I'm a little tired.
+- サラさん-は？ | وأنتِ يا سارة؟ | And you, Sara?
+> リナさん、 おげんき-です-か。 | كيف حالك يا لينا؟ | How are you, Lina?
+> はい、 げんき-です。 ありがとうございます。 | نعم، أنا بخير. شكرًا جزيلًا. | Yes, I'm fine. Thank you very much.
+? たなかさん、 ___-です-か。 | おげんき / おなまえ / さようなら | نسأل عن الحال: おげんきですか。 | We ask how someone is: おげんきですか。
+? – おげんき-です-か。 – はい、 ___-です。 | げんき / なん / だれ | نجيب بلا お: げんきです。 | We answer without お: げんきです。
+? げんき-です。 サラさん-___？ | は / か / です | نردّ السؤال: サラさんは？ | We return the question: サラさんは？
+? はい、 げんき-です。 ___。 | ありがとうございます / おやすみなさい / はじめまして | نشكر من سأل عنّا. | We thank the person who asked.
+? – げんき-です-か。 – いいえ、 ちょっと ___。 | つかれました / げんき-です / そう-です | الجواب «لا»، إذن: つかれました (تعبت). | The answer is “no”, so: つかれました (I'm tired).
+? – おげんき-です-か。 – はい、 ___。 | おかげさまで / どうぞ / どういたしまして | جواب مهذّب: おかげさまで. | A polite answer: おかげさまで.
+# おはよう、 こんにちは、 こんばんは | لكل وقت تحية | A greeting for each time of day
+rule | صباحًا: おはようございます، ومع صديق おはよう فقط. ظهرًا: こんにちは. | In the morning: おはようございます, or just おはよう to a friend. In the afternoon: こんにちは.
+rule | مساءً: こんばんは، وقبل النوم: おやすみなさい. | In the evening: こんばんは, and before sleep: おやすみなさい.
+rule | آخر حرف في こんにちは و こんばんは يُكتب は ويُلفظ wa. | The last letter of こんにちは and こんばんは is written は and said “wa”.
+- おはよう。 | صباح الخير (لصديق). | Morning! (to a friend)
+- じゃあ、 また。 | حسنًا، أراك لاحقًا. | See you, then.
+- また あした。 | إلى الغد. | See you tomorrow.
+- おつかれさまでした。 | يعطيك العافية (بعد العمل). | Thanks for your work today.
+- おさきに しつれいします。 | أستأذن بالانصراف قبلكم. | I'm leaving before you, excuse me.
+> おはようございます、 たなかせんせい。 | صباح الخير يا أستاذ تاناكا. | Good morning, Mr Tanaka.
+> おやすみなさい、 おかあさん。 また あした。 | تصبحين على خير يا أمي. إلى الغد. | Good night, Mum. See you tomorrow.
+? あさ-です。 「せんせい、 ___。」 | おはようございます / こんばんは / おやすみなさい | あさ = الصباح: おはようございます. | あさ = morning: おはようございます.
+? よる-です。 ねます。 「おかあさん、 ___。」 | おやすみなさい / おはようございます / こんにちは | قبل النوم: おやすみなさい. | Before sleep: おやすみなさい.
+? よる-です。 ともだち-の うち-です。 「___。」 | こんばんは / おはよう / おやすみなさい | نصل مساءً: こんばんは. | We arrive in the evening: こんばんは.
+? さようなら。 また ___。 | あした / おはよう / なまえ | また あした = إلى الغد. | また あした = see you tomorrow.
+? こんにち___、 オマルさん。 | は / わ / か | نكتب は ونلفظها wa. | We write は and say “wa”.
+? ともだち-です。 あさ-です。 「___、 けん。」 | おはよう / さようなら / おやすみ | لصديق في الصباح: おはよう. | To a friend in the morning: おはよう.
+
+@lesson S3 | さいしょ-の ひらがな | الحروف الأولى | Our first letters
+intro | لليابانية ثلاث كتابات: هيراغانا، وكاتاكانا، وكانجي. نبدأ بالهيراغانا، وكل حرف فيها مقطع كامل مثل ka. نتعلّم هنا عشرة حروف. | Japanese has three scripts: hiragana, katakana and kanji. We begin with hiragana, where each letter is a whole syllable such as “ka”. Here are ten letters.
+sum | نقرأ الآن: あ い う え お و か き く け こ، وكلمات مثل いけ و かお. | We can now read あ い う え お and か き く け こ, and words such as いけ and かお.
+# あ い う え お | الحركات الخمس | The five vowels
+rule | في اليابانية خمس حركات فقط، قصيرة وواضحة، ولفظها ثابت لا يتغيّر. | Japanese has only five vowels, short and clear, and each is always said the same way.
+rule | نكتب هنا من اليسار إلى اليمين كالإنجليزية، وفي كتب كثيرة من الأعلى إلى الأسفل. ولا يتصل حرف بحرف. | Here we write from left to right as in English; many books run from top to bottom. Letters are not joined.
+rule | لا يوجد حرف كبير وصغير كما في الإنجليزية: لكل حرف شكل واحد. | There are no capitals: each letter has one shape.
+= あ | a = فتحة كما في «بَ» | a as in “father”, but short
+= い | i = كسرة كما في «بِ» | i as in “machine”, but short
+= う | u = ضمة كما في «بُ» والشفتان غير مدوّرتين | u as in “put”, lips not rounded
+= え | e كما في pen الإنجليزية | e as in “pen”
+= お | o كما في «يوم» بالعامية، وقصيرة | o as in “or”, but short
+> いいえ、 これ-は あお-です。 | لا، هذا أزرق. | No, this is blue.
+> うえ-です-か、 した-です-か。 | فوق أم تحت؟ | Is it up or down?
+? ___か 🔴 | あ / い / お | الأحمر: あか. | Red: あか.
+? ___け 🏞️ | い / え / う | البركة: いけ. | The pond: いけ.
+? こ___ 🗣️ | え / い / あ | الصوت: こえ. | The voice: こえ.
+? あ___ 🔵 | お / い / う | الأزرق: あお. | Blue: あお.
+? ___か ⛰️ | お / あ / う | التلّة: おか. | The hill: おか.
+? い___え ❌ | い / う / あ | لا: いいえ. | No: いいえ.
+# か き く け こ | حروف الكاف | The k letters
+rule | نضيف k قبل كل حركة فنحصل على حرف جديد: か = ka. | Put k before each vowel and you get a new letter: か = ka.
+rule | لا يوجد حرف للكاف وحدها، فكل حرف فيه حركته. | There is no letter for k alone: every letter carries its vowel.
+rule | في اللفظ لا نطيل الحركة: かき تُلفظ kaki بمقطعين قصيرين. | Keep the vowels short: かき is ka-ki, two short beats.
+= か | ka = كَ | ka as in “car”, short
+= き | ki = كِ | ki as in “key”, short
+= く | ku = كُ | ku as in “cook”
+= け | ke | ke as in “kettle”
+= こ | ko | ko as in “core”, short
+> これ-は かき-です。 | هذه كاكا. | This is a persimmon.
+> こい-は いけ-に います。 | سمكة الشبّوط في البركة. | The carp is in the pond.
+? あ___ 🔴 | か / き / け | الأحمر: あか. | Red: あか.
+? い___ 🏞️ | け / こ / く | البركة: いけ. | The pond: いけ.
+? か___ 🍊 | き / く / こ | الكاكا: かき. | The persimmon: かき.
+? き___ 🌼 | く / け / か | الأقحوان: きく. | The chrysanthemum: きく.
+? ___い 🐟 | こ / か / け | سمكة الشبّوط: こい. | The carp: こい.
+? お___ ⛰️ | か / く / き | التلّة: おか. | The hill: おか.
+# いっしょに よみましょう | لنقرأ معًا | Let's read together
+rule | اقرأ حرفًا حرفًا ثم الكلمة كاملة: か ثم お، かお. | Read letter by letter, then the whole word: か, then お, かお.
+rule | حرفان متتاليان من نوع الحركة نفسها يعنيان مدًّا: いい (ii). | The same vowel twice is a long sound: いい (ii).
+rule | كلمة ひらがな هي اسم هذه الكتابة. | ひらがな is the name of this script.
+- かお | وجه (kao) | face (kao)
+- こえ | صوت (koe) | voice (koe)
+- うえ | فوق (ue) | up, on top (ue)
+- いい | جيد (ii) | good (ii)
+- おおきい | كبير (ōkii) | big (ōkii)
+- ここ | هنا (koko) | here (koko)
+> ここ-は いけ-です。 | هنا بركة. | This place is a pond.
+> いい かお-です-ね。 | وجه طيّب، أليس كذلك؟ | It's a nice face, isn't it?
+? 「かお」-の さいしょ-の ひらがな-は ___-です。 | か / お / あ | تبدأ かお بالحرف か. | かお starts with か.
+? 「うえ」-の さいしょ-の ひらがな-は ___-です。 | う / え / い | تبدأ うえ بالحرف う. | うえ starts with う.
+? か___ 🙂 | お / き / え | الوجه: かお. | The face: かお.
+? ここ-は ___-です。 🏞️ | いけ / こえ / かき | البركة: いけ. | The pond: いけ.
+? これ-は ___-です。 🍊 | かき / おか / いけ | الكاكا: かき. | The persimmon: かき.
+? これ-は ___-です。 🔴 | あか / あお / かお | الأحمر: あか. | Red: あか.
+
+@lesson R1 | よみもの：はじめて-の ひ | نص للقراءة: اليوم الأول | Reading: The first day
+intro | لينا في أول يوم في دورة اليابانية. نقرأ الحوار ونرى كيف يتعارف الناس. | It is Lina's first day in the Japanese course. We read the dialogue and see how people meet.
+sum | فهمنا حوار اليوم الأول، وصرنا نستعمل جمله لنتعارف. | We understood the first-day dialogue and can use its sentences to meet people.
+# きょうしつ-で | في الصف | In class
+rule | اقرأ الحوار سطرًا سطرًا. لاحظ أن لينا تقول すみません لأنها تأخّرت. | Read the dialogue line by line. Notice that Lina says すみません because she is late.
+- おくれました。 | تأخّرتُ. | I'm late.
+- だいじょうぶ-です。 | لا بأس. | It's all right.
+- ようこそ。 | أهلًا وسهلًا. | Welcome.
+- どうぞ すわって ください。 | تفضّلي بالجلوس. | Please sit down.
+> リナ：「すみません、 おくれました。」 | لينا: عفوًا، تأخّرت. | Lina: Sorry, I'm late.
+> せんせい：「だいじょうぶ-です。 おなまえ-は なん-です-か。」 | المعلّم: لا بأس. ما اسمك؟ | Teacher: It's all right. What is your name?
+> リナ：「リナ-です。 はじめまして。」 | لينا: أنا لينا. تشرّفنا. | Lina: I'm Lina. Nice to meet you.
+> せんせい：「ようこそ、 リナさん。 たなか-です。」 | المعلّم: أهلًا وسهلًا يا لينا. أنا تاناكا. | Teacher: Welcome, Lina. I'm Tanaka.
+> けん：「こんにちは。 ぼく-は けん-です。 よろしく。」 | كِن: مرحبًا. أنا كِن. سعيد بمعرفتك. | Ken: Hi. I'm Ken. Good to meet you.
+> リナ：「こちらこそ、 よろしく おねがいします。」 | لينا: وأنا أيضًا سعيدة بمعرفتك. | Lina: The pleasure is mine.
+? リナ：「すみません、 ___。」 | おくれました / だいじょうぶ-です / ようこそ | لينا متأخرة: おくれました. | Lina is late: おくれました.
+? せんせい：「___。 おなまえ-は なん-です-か。」 | だいじょうぶ-です / おくれました / さようなら | المعلّم يطمئنها: だいじょうぶです. | The teacher reassures her: だいじょうぶです.
+? せんせい-の なまえ-は ___-です。 | たなか / けん / リナ | المعلّم يقول: たなかです. | The teacher says: たなかです.
+? せんせい：「___、 リナさん。」 | ようこそ / おやすみなさい / いいえ | يرحّب بها: ようこそ. | He welcomes her: ようこそ.
+? けん：「こんにちは。 ぼく-は ___-です。」 | けん / たなか / せんせい | كِن يقول اسمه. | Ken says his name.
+? リナ：「___、 よろしく おねがいします。」 | こちらこそ / おくれました / おやすみなさい | تردّ لينا: こちらこそ. | Lina answers: こちらこそ.
+# リナさん-と はなしましょう | نتكلم مثل لينا | Let's talk like Lina
+rule | الرجل قد يقول ぼく بدل わたし مع أصدقائه، ومعناها «أنا» أيضًا. | A man may say ぼく instead of わたし with friends. It also means “I”.
+rule | إذا لم تفهم فقل: わかりません。 واطلب الإعادة: もう いちど おねがいします。 | If you don't understand: わかりません。 To hear it again: もう いちど おねがいします。
+rule | نطلب شيئًا بأدب بـ おねがいします. | おねがいします asks for something politely.
+- わかりました。 | فهمتُ. | I understand.
+- わかりません。 | لا أفهم. | I don't understand.
+- もう いちど おねがいします。 | مرة أخرى من فضلك. | Once more, please.
+- えいご-で なん-です-か。 | ما هذا بالإنجليزية؟ | What is it in English?
+> すみません、 わかりません。 | عفوًا، لا أفهم. | Sorry, I don't understand.
+> はい、 わかりました。 ありがとうございます。 | نعم، فهمت. شكرًا جزيلًا. | Yes, I understand. Thank you very much.
+? すみません、 ___。 もう いちど おねがいします。 | わかりません / わかりました / おやすみなさい | نطلب الإعادة لأننا لم نفهم. | We ask again because we don't understand.
+? はい、 ___。 ありがとうございます。 | わかりました / わかりません / おくれました | «نعم» والشكر: فهمت. | “Yes” and thanks: I understand.
+? もう ___ おねがいします。 | いちど / あした / なまえ | もう いちど = مرة أخرى. | もう いちど = once more.
+? 「ようこそ。 どうぞ ___ ください。」 | すわって / おくれて / わかって | تفضّل بالجلوس: すわって ください. | Please sit down: すわって ください.
+? 「ぼく-は オマル-です。」-の 「ぼく」-は 「___」-です。 | わたし / あなた / せんせい | ぼく مثل わたし: أنا. | ぼく is like わたし: I.
+? – おくれました。 すみません。 – いいえ、 ___。 | だいじょうぶ-です / はじめまして / おやすみなさい | نطمئن من اعتذر. | We reassure someone who says sorry.
+
+@lesson Q1 | まとめ 1か | مراجعة الوحدة 1 | Review: unit 1
+intro | مراجعة التحيات والتعارف وأول عشرة حروف. | Review of greetings, introductions and our first ten letters.
+sum | راجعنا الوحدة 1. التالي: البلاد واللغات والأرقام، وعشرة حروف جديدة، وأول قاعدة. | Unit 1 reviewed. Next: countries, languages, numbers, ten new letters and our first grammar.
+words
+# はじめまして、 リナ-です | نتعارف | Getting to know people
+rule | نعرّف بأنفسنا: わたしは … です. ونضيف さん لاسم غيرنا فقط. | Introduce yourself: わたしは … です. さん goes only with other people's names.
+rule | نسأل بـ か: おなまえは なんですか。 おげんきですか。 | Questions end in か: おなまえは なんですか。 おげんきですか。
+- わたし-は ヌール-です。 | أنا نور. | I'm Nur.
+- おげんき-です-か。 | كيف حالك؟ | How are you?
+- また あした。 | إلى الغد. | See you tomorrow.
+- わかりません。 | لا أفهم. | I don't understand.
+> はじめまして、 わたし-は ヌール-です。 | تشرّفنا، أنا نور. | Nice to meet you, I'm Nur.
+> こちら-は わたし-の ともだち-です。 | هذا صديقي. | This is my friend.
+? はじめまして。 わたし-___ ヌール-です。 | は / か / さん | بعد わたし: は. | After わたし: は.
+? こちら-は サラ___-です。 わたし-の ともだち-です。 | さん / か / は | نقدّم غيرنا مع さん. | We introduce others with さん.
+? たなかさん、 おげんき-です-___。 | か / は / さん | السؤال ينتهي بـ か. | A question ends in か.
+? – ありがとうございます。 – いいえ、 ___。 | どういたしまして / はじめまして / おはようございます | الردّ على الشكر: どういたしまして. | The answer to thanks: どういたしまして.
+? よる-です。 ねます。 「___。」 | おやすみなさい / おはようございます / こんにちは | قبل النوم: おやすみなさい. | Before sleep: おやすみなさい.
+? ___く 🌼 | き / い / か | الأقحوان: きく. | The chrysanthemum: きく.
+? ___お 🙂 | か / あ / こ | الوجه: かお. | The face: かお.
+? さようなら、 けんさん。 ___ あした。 | また / はい / どうぞ | また あした = إلى الغد. | また あした = see you tomorrow.

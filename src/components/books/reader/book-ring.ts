@@ -61,7 +61,8 @@ export function bookActions(quote: string): StudyAction[] {
       (action) =>
         BOOK_TOOLS.includes(action) &&
         (action !== "meaning" ||
-          (/[A-Za-zÀ-ÿԱ-և]/.test(quote) && quote.length <= MAX_PHRASE_CHARS)),
+          (/[A-Za-zÀ-ÿԱ-և\u3005-\u3007\u3041-\u30ff\u4e00-\u9fff]/.test(quote) &&
+            quote.length <= MAX_PHRASE_CHARS)),
     ),
     // A long paragraph still makes cards (its important words or its sentences), and a short
     // paragraph is still explained simply («فهّمني»).
