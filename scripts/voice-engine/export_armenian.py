@@ -183,12 +183,8 @@ if __name__ == "__main__":
         input_names=["input_ids", "style", "from"], output_names=["waveform", "duration"],
         dynamic_axes={"input_ids": {1: "n"}, "waveform": {0: "t"}, "duration": {0: "n"}}, do_constant_folding=True, dynamo=False,
     )
-    mode = next((a[5:] for a in sys.argv if a.startswith("mode=")), "all")
-    kinds = {"all": None, "noconv": ["MatMul", "Gemm", "LSTM", "Gather"], "lstm": ["LSTM"]}
-    if mode == "none":
-        small.write_bytes(full.read_bytes())
-    else:
-        quantize_dynamic(str(full), str(small), weight_type=QuantType.QUInt8, op_types_to_quantize=kinds[mode], per_channel=mode != "all")
+    # Tried in WebKit: with any part of it left in full numbers, a word took about a third longer.
+    quantize_dynamic(str(full), str(small), weight_type=QuantType.QUInt8)
     print("eight-bit:", round(small.stat().st_size / 1e6, 1), "MB")
     shrink(str(small))
     print("smaller tables:", round(small.stat().st_size / 1e6, 1), "MB")

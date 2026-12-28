@@ -6,8 +6,9 @@
 // Run: PLAYWRIGHT_MODULE=… MODEL=hy.onnx node scripts/check-armenian-voice.mjs
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
-import { extname, resolve } from "node:path";
+import { mkdir, mkdtemp, readFile, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { extname, join, resolve } from "node:path";
 import { build } from "esbuild";
 import { textKey } from "../src/lib/shadowing/cards.ts";
 import { KEY_LETTERS, readClips } from "../src/lib/voice/voice-files.ts";
@@ -113,8 +114,10 @@ const only = process.env.DEVICE?.split(",");
 const waits = {};
 for (const [name, engine, device] of DEVICES) {
   if (only && !only.includes(name)) continue;
-  const browser = await engines[engine].launch();
-  const context = await browser.newContext(device);
+  // With a folder of its own, like a real browser: a private window forgets the voice between visits.
+  const folder = await mkdtemp(join(tmpdir(), "voice-"));
+  const context = await engines[engine].launchPersistentContext(folder, device);
+  const other = await mkdtemp(join(tmpdir(), "voice-"));
   const errors = [];
   const open = async (cards, { ahead = false, line, at = context } = {}) => {
     const tab = await at.newPage();
@@ -281,15 +284,13 @@ for (const [name, engine, device] of DEVICES) {
 
   // Mobile data that says so: the big file is not sent for, and the card says why.
   asked = [];
-  tab = await open(["ծիածանային"], {
-    line: { type: "cellular" },
-    at: await browser.newContext(device),
-  });
+  const onData = await engines[engine].launchPersistentContext(other, device);
+  tab = await open(["ծիածանային"], { line: { type: "cellular" }, at: onData });
   await tab.locator(".st-listen").click();
   await tab.getByText("واي فاي").waitFor({ timeout: 5000 });
   assert.ok(!asked.some((path) => path.includes("model-hy")));
   await tab.screenshot({ path: resolve(out, `${name}-data.png`) });
-  await tab.close();
+  await onData.close();
 
   // A word of the lessons is only fetched: nothing is made.
   const place = list && readClips(list).get(textKey("տուն").slice(0, KEY_LETTERS));
@@ -307,6 +308,6 @@ for (const [name, engine, device] of DEVICES) {
     name,
     JSON.stringify(got, (_, v) => (typeof v === "number" ? Number(v.toFixed(2)) : v)),
   );
-  await browser.close();
+  await context.close();
 }
 server.close();

@@ -36,7 +36,7 @@ jobs:
       - run: |
           pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro==0.9.4" numpy huggingface_hub onnx onnxruntime
-          python scripts/voice-engine/export_armenian.py "$RUNNER_TEMP/voice" "$VOICE"
+          python scripts/voice-engine/export_armenian.py "$RUNNER_TEMP/voice" $VOICE
           cp "$RUNNER_TEMP/voice/hy.json" public/voice-engine/hy.json
       - run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.62.1
