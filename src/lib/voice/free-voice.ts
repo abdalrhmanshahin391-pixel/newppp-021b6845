@@ -1,14 +1,17 @@
-// The free voice that says the learner's cards and the Repeat game's sentences: Thorsten for
-// German, Heart for English (both open models). Three places, in order:
+// The free voice that says the learner's cards, the lessons' words and the Repeat game's sentences:
+// Thorsten for German, Heart for English, Michael for Armenian (all open models). Three places, in order:
 // 1. recorded once by scripts/voice-library: /api/voice, or beside the site for Repeat's sentences;
 // 2. made on the learner's own device by the very same voice, once that voice is on it (maker.ts);
-// 3. the browser's own voice, at once, while the free voice is still on its way or cannot come.
+//    Armenian by another one, since Michael's is too heavy for a phone;
+// 3. the browser's own voice, at once, while the free voice is still on its way or cannot come. Most
+//    devices have none for Armenian: there the learner waits for 2, and the page says so.
 // No paid voice is ever asked.
-import { textKey, type ShadowLang } from "@/lib/shadowing/cards";
+import { textKey } from "@/lib/shadowing/cards";
 import { clipWords, guessWords, type WordTimes } from "@/lib/shadowing/clip";
-import { browserVoice, playClip, wavFile } from "./audio";
+import { browserVoice, playClip, playInCall, wavFile } from "./audio";
 import { BUNDLED } from "./bundled";
-import { hurryClip, makeClip } from "./maker";
+import { hurryClip, makeClip, onlyThisVoice } from "./maker";
+import type { VoiceLang } from "./phonemes";
 import { clipUrl } from "./voice-files";
 
 export const SLOW = 0.75;
@@ -29,12 +32,25 @@ function clipOf(text: string, file: Blob, seconds: number, times: WordTimes | nu
   };
 }
 
-async function recorded(text: string, lang: ShadowLang): Promise<Clip | null> {
+/** Whether the clip ships with the site itself (the Repeat game's sentences). */
+const bundled = (key: string, lang: VoiceLang) => lang !== "hy" && BUNDLED[lang].includes(key);
+
+/** The recording's address. A card may write an Armenian word with a capital or a full stop. */
+async function recordedAt(text: string, lang: VoiceLang): Promise<string | null> {
+  const key = textKey(text);
+  if (bundled(key, lang)) return `/voice/${lang}/${key}.mp3`;
+  const bare = text.trim().replace(/[։:.]$/, "");
+  const forms = lang === "hy" ? [text, bare, `${bare}։`, bare.toLowerCase()] : [text];
+  for (const form of forms) {
+    const address = await clipUrl(textKey(form), lang);
+    if (address) return address;
+  }
+  return null;
+}
+
+async function recorded(text: string, lang: VoiceLang): Promise<Clip | null> {
   try {
-    const key = textKey(text);
-    const address = BUNDLED[lang].includes(key)
-      ? `/voice/${lang}/${key}.mp3`
-      : await clipUrl(key, lang);
+    const address = await recordedAt(text, lang);
     if (!address) return null;
     const response = await fetch(address);
     if (!response.ok) return null;
@@ -46,7 +62,7 @@ async function recorded(text: string, lang: ShadowLang): Promise<Clip | null> {
   }
 }
 
-async function made(text: string, lang: ShadowLang, bring: boolean): Promise<Clip | null> {
+async function made(text: string, lang: VoiceLang, bring: boolean): Promise<Clip | null> {
   const clip = await makeClip(text, lang, bring);
   if (!clip) return null;
   const file = wavFile(clip.audio, clip.rate);
@@ -59,13 +75,18 @@ type Bring = { bring?: boolean };
 /** Starts getting a text's voice ready (call for the next cards while this one plays). */
 export function prepareVoice(
   text: string,
-  lang: ShadowLang,
+  lang: VoiceLang,
   { bring = true }: Bring = {},
 ): Promise<Clip | null> {
   const id = `${lang}:${text}`;
   const known = clips.get(id);
   if (known) return known;
-  const job = recorded(text, lang).then((clip) => clip ?? made(text, lang, bring));
+  const job = recorded(text, lang).then(async (clip) => {
+    if (clip) return clip;
+    // An Armenian recording that did not come this once is not worth the voice's 89 MB.
+    const missed = lang === "hy" && (await recordedAt(text, lang)) !== null;
+    return made(text, lang, bring && !missed);
+  });
   clips.set(id, job);
   // A failure is not remembered: the next try asks again.
   void job.then((clip) => {
@@ -81,39 +102,52 @@ export function prepareVoice(
 }
 
 /** Before a tap: fetches the text only if it was recorded, so looking at a page costs very little. */
-export async function peekVoice(text: string, lang: ShadowLang): Promise<void> {
-  const key = textKey(text);
-  if (BUNDLED[lang].includes(key) || (await clipUrl(key, lang))) await prepareVoice(text, lang);
+export async function peekVoice(text: string, lang: VoiceLang): Promise<void> {
+  if (await recordedAt(text, lang)) await prepareVoice(text, lang);
 }
+
+/**
+ * "blocked": nothing was heard; the browser wants a tap first, or something took the sound away.
+ * "no-voice": this device cannot say the language (see voiceTrouble in maker.ts).
+ */
+export type Said = "said" | "stopped" | "blocked" | "no-voice";
 
 /** Whose voice said it: "browser" when neither a recording nor this device had it in time. */
 export type SaidBy = "voice" | "browser";
 
 /**
- * Says the text; `onWord` gets how many words have started. "blocked" means that nothing was heard:
- * the browser wants a tap first, or something took the sound away.
+ * Says the text; `onWord` gets how many words have started.
  */
 export async function sayText(
   text: string,
-  lang: ShadowLang,
+  lang: VoiceLang,
   opts: {
     signal: AbortSignal;
     pace?: number;
     /** The voice starts now. */
     onStart?: (by: SaidBy) => void;
     onWord?: (started: number) => void;
+    /** A call is on: the page stays set up for its microphone. */
+    inCall?: boolean;
   } & Bring,
-): Promise<"said" | "stopped" | "blocked"> {
-  const { signal, pace = 1, onStart, onWord, bring } = opts;
+): Promise<Said> {
+  const { signal, pace = 1, onStart, onWord, bring, inCall = false } = opts;
   const job = prepareVoice(text, lang, { bring });
   hurryClip(text, lang);
+  const only = onlyThisVoice(lang);
   const clip = await Promise.race([
     job,
-    new Promise<null>((resolve) => setTimeout(() => resolve(null), PATIENCE_MS)),
+    new Promise<null>((resolve) => {
+      if (only) signal.addEventListener("abort", () => resolve(null), { once: true });
+      else setTimeout(() => resolve(null), PATIENCE_MS);
+    }),
   ]);
   if (signal.aborted) return "stopped";
   let heard: boolean;
-  if (clip) {
+  if (clip && inCall) {
+    onStart?.("voice");
+    heard = await playInCall(clip.address, signal);
+  } else if (clip) {
     onStart?.("voice");
     let last = -1;
     heard = await playClip(clip.address, {
@@ -124,9 +158,11 @@ export async function sayText(
         if (started !== last) onWord?.((last = started));
       },
     });
+  } else if (only) {
+    return "no-voice"; // another language's voice would only guess at the letters
   } else {
     onStart?.("browser");
-    heard = await browserVoice(text, lang, { signal, pace, onWord });
+    heard = await browserVoice(text, lang, { signal, pace, onWord, inCall });
   }
   return signal.aborted ? "stopped" : heard ? "said" : "blocked";
 }

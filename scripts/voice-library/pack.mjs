@@ -1,4 +1,4 @@
-// Lays the recorded clips of one language end to end in one file, clips-<lang>.bin, and writes
+// Lays the recorded clips of each language it finds end to end in one file, clips-<lang>.bin, and writes
 // where each clip is to public/voice/<lang>.txt, one line a clip in the same order: the first seven
 // letters of its textKey() and its length in bytes. No clip crosses a cut (PIECE); the room left
 // before one is a line "- <bytes>". The site asks /api/voice for just that stretch.
@@ -8,7 +8,7 @@ import path from "node:path";
 import { PIECE } from "../../src/lib/voice/voice-files.ts";
 
 const folder = process.argv[2];
-const clips = { de: new Map(), en: new Map() };
+const clips = {};
 for (const file of (await readdir(folder))
   .filter((name) => /^voice-\d{2}\.json$/.test(name))
   .sort())
@@ -16,7 +16,7 @@ for (const file of (await readdir(folder))
     JSON.parse(await readFile(path.join(folder, file), "utf8")),
   )) {
     const [lang, key] = name.split("/");
-    clips[lang].set(key.slice(0, 7), Buffer.from(body, "base64"));
+    (clips[lang] ??= new Map()).set(key.slice(0, 7), Buffer.from(body, "base64"));
   }
 for (const [lang, all] of Object.entries(clips)) {
   const file = [];

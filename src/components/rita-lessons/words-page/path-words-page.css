@@ -189,6 +189,9 @@
 .pwp-say[data-on] svg {
   animation: pwp-beat 0.6s var(--pp-ease);
 }
+.pwp-say[aria-busy] svg {
+  animation: pwp-beat 0.9s var(--pp-ease) infinite;
+}
 .pwp-say-big {
   width: 92px;
   height: 92px;

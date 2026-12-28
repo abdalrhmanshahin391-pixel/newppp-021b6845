@@ -206,11 +206,14 @@ export function SentenceCoach({
       stopPhraseAudio();
       setPlaying(null);
       const sayOnDevice = async (tag: string) => {
-        setBusy(null);
-        setPlaying(text);
-        onPlayingChange?.(true);
-        await speakPhrase(text, tag, 0.95);
+        setBusy(text);
+        await speakPhrase(text, tag, 0.95, () => {
+          setBusy(null);
+          setPlaying(text);
+          onPlayingChange?.(true);
+        });
         if (mine !== token.current) return;
+        setBusy(null);
         setPlaying(null);
         onPlayingChange?.(false);
       };
