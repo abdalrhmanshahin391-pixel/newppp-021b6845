@@ -43,6 +43,8 @@ const FIXTURES = {
   useUiLanguage: `export function useUiLanguage(){return window.__ui}`,
   SiteHeader: `import React from 'react';export function SiteHeader(){return React.createElement('header',{style:{background:'#fff',color:'#111',height:64,display:'flex',alignItems:'center',padding:'0 24px'}},React.createElement('strong',{style:{letterSpacing:'.32em',fontSize:15}},'UZYWA'))}`,
   LessonCardSave: `export function LessonCardSave(){return null}`,
+  // An Arabic learner: nothing on the words page is translated.
+  useSiteTranslation: `export function useSiteTranslation(){return {language:null,visit:null,waiting:false,waitingMore:false,more(){}}}`,
   maker: `export function hurryClip(){}
 export async function makeClip(text,lang,bring){if(bring!==false)window.__bring=true;return null}
 export function bringVoice(){}
@@ -69,7 +71,7 @@ const bundle = await build({
         b.onResolve(
           {
             filter:
-              /(^react-i18next$|[\\/]useUiLanguage$|[\\/]SiteHeader$|[\\/]LessonCardSave$|^\.\/maker$|[\\/]voice[\\/]maker$|supabase[\\/]config$)/,
+              /(^react-i18next$|[\\/]useUiLanguage$|[\\/]SiteHeader$|[\\/]LessonCardSave$|[\\/]useSiteTranslation$|^\.\/maker$|[\\/]voice[\\/]maker$|supabase[\\/]config$)/,
           },
           (args) => ({ path: args.path.split(/[\\/]/).pop(), namespace: "fixture" }),
         );

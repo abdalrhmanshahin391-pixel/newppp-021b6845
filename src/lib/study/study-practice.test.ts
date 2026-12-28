@@ -271,7 +271,7 @@ test("a learner of another language is offered it, with English beside it and ne
   assert.equal(languageFromId("lang:nowhere"), null);
   assert.deepEqual(
     languageItems("en", "en").map((item) => item.id),
-    ["lang:en", "lang:automatic", "lang:back"],
+    ["lang:ar", "lang:en", "lang:automatic", "lang:back"],
   );
 });
 
