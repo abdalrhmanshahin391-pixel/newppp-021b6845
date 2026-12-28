@@ -70,8 +70,7 @@ import {
 import { ReadText, SoundLine, SoundSwitch, useWordSound, WordSounds } from "../WordSound";
 import { FilmSpeaking } from "../FilmSpeaking";
 import { wakeAudio } from "@/lib/voice/audio";
-import { canSay } from "@/lib/voice/device-voice";
-import { prepareWord, sayWord, stopWordVoice } from "./word-voice";
+import { prepareWord, sayWord, stopWordVoice, wordsHeard } from "./word-voice";
 import "../quiz-page/path-quiz-page.css";
 import "../clips-page/path-clips-page.css";
 import "./path-words-page.css";
@@ -237,7 +236,7 @@ export function PathWordsPage({ itemId }: { itemId: string }) {
   useEffect(() => {
     if (!language) return;
     let here = true;
-    void canSay(language).then((can) => here && setVoiced(can));
+    void wordsHeard(language).then((can) => here && setVoiced(can));
     return () => {
       here = false;
     };
@@ -765,20 +764,15 @@ function VoiceButton({
   );
 }
 
-/** Said once, on the first card, where the device has no voice for the language. */
-function NoVoiceNote({ language, t }: { language: string; t: Copy }) {
+/** Said once, on the first card, where the device has no voice for the language (only Japanese asks). */
+function NoVoiceNote({ t }: { t: Copy }) {
   if (useContext(Voiced)) return null;
   return (
     <p className="pwp-novoice">
-      {language === "ja"
-        ? t(
-            "This device has no Japanese voice. You can add one in its settings, under speech or text-to-speech.",
-            "جهازك ما فيه صوت ياباني. بتقدر تضيفه من إعدادات الجهاز، من قسم النطق أو تحويل النص لكلام.",
-          )
-        : t(
-            "This device has no Armenian voice. “Sound”, at the top, writes how each word is said.",
-            "جهازك ما فيه صوت أرمني. زر «اللفظ» فوق بيكتبلك كيف بتنقال كل كلمة.",
-          )}
+      {t(
+        "This device has no Japanese voice. You can add one in its settings, under speech or text-to-speech.",
+        "جهازك ما فيه صوت ياباني. بتقدر تضيفه من إعدادات الجهاز، من قسم النطق أو تحويل النص لكلام.",
+      )}
     </p>
   );
 }
@@ -920,7 +914,7 @@ function LearnCard({
           <SayButton word={word} language={language} t={t} />
           <SayButton word={word} language={language} t={t} slow />
         </div>
-        {!canGoBack && <NoVoiceNote language={language} t={t} />}
+        {!canGoBack && <NoVoiceNote t={t} />}
         <p className="pwp-meaning" dir={meaningDir()} lang={meaningLang()}>
           {word.meaning}
         </p>

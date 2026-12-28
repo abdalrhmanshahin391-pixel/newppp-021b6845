@@ -11,6 +11,8 @@ import { createServer } from "node:http";
 import { extname, resolve } from "node:path";
 import { build } from "esbuild";
 import { compile } from "@tailwindcss/node";
+import { textKey } from "../src/lib/shadowing/cards.ts";
+import { KEY_LETTERS, readClips } from "../src/lib/voice/voice-files.ts";
 
 const COURSES = {
   french: { code: "fr", name_en: "French", name_native: "Français", name_ar: "الفرنسية", sort: 30 },
@@ -472,7 +474,16 @@ const LOOKS = {
           );
         });
       assert.ok(face, `${tag}: the site's own Armenian letters`);
-      checks += 3;
+      // The speaker asks for the word's own recording, on a device without an Armenian voice.
+      const list = await readFile(resolve(root, "public/voice/hy.txt"), "utf8");
+      const place = readClips(list).get(textKey(first.word).slice(0, KEY_LETTERS));
+      assert.ok(place, `${tag}: ${first.word} is recorded`);
+      await page.route("**/api/voice/**", (route) => route.fulfill({ status: 502, body: "" }));
+      const asked = page.waitForRequest(/\/api\/voice\//, { timeout: 5000 });
+      await page.locator(".pwp-says .pwp-say").first().click();
+      const wanted = `/api/voice/clips-hy/${place.join("-")}`;
+      assert.equal(new URL((await asked).url()).pathname, wanted, `${tag}: the recording`);
+      checks += 5;
     }
     if (JAPANESE) {
       const lines = page.locator(".pwp-card .hy-sound");

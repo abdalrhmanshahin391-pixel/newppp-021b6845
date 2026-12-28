@@ -1,17 +1,21 @@
-// The voice of a words stop: the site's free voice (Thorsten for German, Heart for English), the
-// same one as the shadowing page. Every lesson's words are recorded in it already, so an admin
-// records nothing. A language it does not speak is said by the browser.
+// The voice of a words stop: the site's free voice (Thorsten for German, Heart for English, Michael
+// for Armenian). Every lesson's words are recorded in it already, so an admin records nothing. A
+// language it does not speak is said by the browser.
 import { COURSE_LANGUAGES, courseLanguage } from "@/lib/course-language";
 import { plainJapanese } from "@/lib/japanese";
 import { soundOn } from "@/components/rita-study/tech-sound";
-import type { ShadowLang } from "@/lib/shadowing/cards";
 import { restAudio, wakeAudio } from "@/lib/voice/audio";
-import { deviceVoice, needsOwnVoice } from "@/lib/voice/device-voice";
+import { canSay, deviceVoice, needsOwnVoice } from "@/lib/voice/device-voice";
 import { prepareVoice, sayText, SLOW } from "@/lib/voice/free-voice";
+import type { RecordedLang } from "@/lib/voice/voice-files";
 
 /** The free voice's name for a lesson's language, or null when it does not speak it. */
-export const freeVoiceOf = (language: string): ShadowLang | null =>
-  language === "de" || language === "en" ? language : null;
+export const freeVoiceOf = (language: string): RecordedLang | null =>
+  language === "de" || language === "en" || language === "hy" ? language : null;
+
+/** Whether the words of a lesson in this language can be heard on this device. */
+export const wordsHeard = async (language: string): Promise<boolean> =>
+  freeVoiceOf(language) !== null || canSay(language);
 
 /** Starts getting a text's voice ready (call for the next words while this one shows). */
 export function prepareWord(text: string, language: string): void {

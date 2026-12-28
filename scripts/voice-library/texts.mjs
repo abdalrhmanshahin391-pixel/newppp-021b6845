@@ -16,12 +16,19 @@ const speakableArmenian = (line) =>
   !/^\p{Lu} \p{Ll}$/u.test(line);
 const add = (lang, raw) => {
   const text = cleanLine(String(raw ?? ""));
-  if ((lang === "hy" ? speakableArmenian : speakable)(text) && !found[lang].has(textKey(text))) found[lang].set(textKey(text), text);
+  if ((lang === "hy" ? speakableArmenian : speakable)(text) && !found[lang].has(textKey(text)))
+    found[lang].set(textKey(text), text);
 };
 
 const folder = new URL("supabase/migrations/", root);
 for (const name of readdirSync(folder).sort()) {
-  const lang = /_german_[abc]\d/.test(name) ? "de" : /_english_[abc]\d/.test(name) ? "en" : /_armenian_[abc]\d/.test(name) ? "hy" : null;
+  const lang = /_german_[abc]\d/.test(name)
+    ? "de"
+    : /_english_[abc]\d/.test(name)
+      ? "en"
+      : /_armenian_[abc]\d/.test(name)
+        ? "hy"
+        : null;
   if (!lang) continue;
   const sql = readFileSync(new URL(name, folder), "utf8");
   for (const [, body] of sql.matchAll(/\$json\$([\s\S]*?)\$json\$/g)) {
@@ -56,7 +63,8 @@ for (const [lang, start, end] of [
   const from = seed.indexOf(start);
   const part = seed.slice(from, seed.indexOf(end, from + start.length));
   for (const [, cards] of part.matchAll(/cards[AB]: \[([\s\S]*?)\n {2}\]/g))
-    for (const [, front] of cards.matchAll(/\[\s*"((?:[^"\\]|\\.)*)",/g)) add(lang, JSON.parse(`"${front}"`));
+    for (const [, front] of cards.matchAll(/\[\s*"((?:[^"\\]|\\.)*)",/g))
+      add(lang, JSON.parse(`"${front}"`));
 }
 
 process.stdout.write(

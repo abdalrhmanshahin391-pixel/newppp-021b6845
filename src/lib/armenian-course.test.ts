@@ -8,6 +8,8 @@ import * as armenian from "../../scripts/build-armenian-course-sql.mjs";
 import { armenianText } from "./armenian.ts";
 import { checkCourse } from "./path-course-checks.ts";
 import { wordKey } from "./path-words.ts";
+import { textKey } from "./shadowing/cards.ts";
+import { KEY_LETTERS, readClips } from "./voice/voice-files.ts";
 
 checkCourse("Armenian", "hy", armenian);
 
@@ -36,6 +38,18 @@ test("no Armenian word is taught in two stops, and none carries an article or a 
       assert.equal(seen.get(key), undefined, `${word}: ${stop.title}`);
       seen.set(key, stop.title);
     }
+});
+
+test("every word, example and sentence of the words stops is recorded", () => {
+  const list = new URL("../../public/voice/hy.txt", import.meta.url);
+  const clips = readClips(readFileSync(list, "utf8"));
+  const silent = stops
+    .flatMap((stop) => [
+      ...(stop.words ?? []).flatMap((word) => [word.word, word.example]),
+      ...(stop.sentences ?? []).map((sentence) => sentence.text),
+    ])
+    .filter((text) => !clips.has(textKey(text).slice(0, KEY_LETTERS)));
+  assert.deepEqual(silent, [], "record them with scripts/voice-library/armenian");
 });
 
 test("Armenian is written with its own signs and today's spelling", () => {
