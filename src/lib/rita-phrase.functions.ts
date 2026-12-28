@@ -118,40 +118,59 @@ export const explainPhrase = createServerFn({ method: "POST" })
         /* no second provider */
       }
       if (!providers.length) return { ok: false, reason: "no_key" };
-      let reason = "failed";
-      for (const provider of providers) {
-        try {
-          const response = await fetch(provider.url, {
-            method: "POST",
-            headers: provider.headers,
-            body: JSON.stringify({
-              model: provider.model,
-              messages: [
-                { role: "system", content: phrasePrompt(data.learner, data.learning) },
-                {
-                  role: "user",
-                  content: JSON.stringify({ phrase, context: data.context || undefined }),
-                },
-              ],
-              response_format: { type: "json_object" },
-              temperature: 0.2,
-            }),
-            signal: AbortSignal.timeout(20_000),
-          });
-          if (!response.ok) {
-            console.warn("Phrase explanation failed", provider.name, response.status);
-            reason = `${provider.name === "gateway" ? "gateway" : "openai"}_${response.status}`;
-            continue;
-          }
-          const json = await response.json();
-          const explanation = parseExplanation(json?.choices?.[0]?.message?.content);
-          if (explanation) return { ok: true, explanation };
-          reason = "bad_reply";
-        } catch (cause) {
-          console.warn("Phrase explanation error", provider.name, cause);
-          reason = "failed";
-        }
-      }
-      return { ok: false, reason };
+      // Without a plan the meaning takes Emith requests, by its length (a subscriber: uncounted).
+      const { startPlanlessMeter } = await import("@/lib/emith-meter.server");
+      const meter = await startPlanlessMeter(context, "phrase");
+      if (!meter.ok)
+        return { ok: false, reason: meter.reason === "slow" ? "rate_limited" : meter.reason };
+      return meter.run((ask) => askProviders(ask, providers, data, phrase));
     },
   );
+
+/** Asks each provider in turn; `ask` is fetch, or the meter's own when the answer is counted. */
+async function askProviders(
+  ask: typeof fetch,
+  providers: { name: string; url: string; headers: Record<string, string>; model: string }[],
+  data: {
+    learner?: "ar" | "en";
+    learning?: (typeof COURSE_LANGUAGE_CODES)[number];
+    context?: string;
+  },
+  phrase: string,
+): Promise<{ ok: true; explanation: PhraseExplanation } | { ok: false; reason: string }> {
+  let reason = "failed";
+  for (const provider of providers) {
+    try {
+      const response = await ask(provider.url, {
+        method: "POST",
+        headers: provider.headers,
+        body: JSON.stringify({
+          model: provider.model,
+          messages: [
+            { role: "system", content: phrasePrompt(data.learner, data.learning) },
+            {
+              role: "user",
+              content: JSON.stringify({ phrase, context: data.context || undefined }),
+            },
+          ],
+          response_format: { type: "json_object" },
+          temperature: 0.2,
+        }),
+        signal: AbortSignal.timeout(20_000),
+      });
+      if (!response.ok) {
+        console.warn("Phrase explanation failed", provider.name, response.status);
+        reason = `${provider.name === "gateway" ? "gateway" : "openai"}_${response.status}`;
+        continue;
+      }
+      const json = await response.json();
+      const explanation = parseExplanation(json?.choices?.[0]?.message?.content);
+      if (explanation) return { ok: true, explanation };
+      reason = "bad_reply";
+    } catch (cause) {
+      console.warn("Phrase explanation error", provider.name, cause);
+      reason = "failed";
+    }
+  }
+  return { ok: false, reason };
+}

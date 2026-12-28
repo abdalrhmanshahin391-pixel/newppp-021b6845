@@ -20,7 +20,8 @@ const STUBS = {
   "@/lib/auth-dialog": `export const openWelcome=()=>{};`,
   // The usage card's learners (window.__usage, from ?usage=): none is the old fixture (a free
   // plan with a little call time); uzywa pays with calls and extra hours; reader is Books Reader
-  // (no calls); low has 3 minutes and no Emith requests left; free has no calls at all. admin and
+  // (no calls); low has 3 minutes and no Emith requests left; free has no calls at all;
+  // start is a new account's free start (10 minutes and 15 requests, once), spent the same used up. admin and
   // learnerview are an admin's account (the second in "view as learner"): its switch between no
   // limit and 500 requests changes a small store here, as the server's answer does on the site, and
   // window.__ask(milli, usd, ok) stands for an answer from Emith.
@@ -33,13 +34,15 @@ export const useAdminStatus=()=>useSyncExternalStore((f)=>{subs.add(f);return()=
 export const pressSwitch=()=>{window.__presses=(window.__presses||0)+1;if(adminStatus.test)set(free);else{run+=1;set(at500(0,{answers:0,costUsd:0,last:null}))}};
 window.__ask=(milli,usd,ok=true)=>{const s=adminStatus;if(!s.test)return;const take=ok?Math.min(milli,500000-s.usedMilli):0;set(at500(s.usedMilli+take,{answers:s.test.answers+(ok?1:0),costUsd:s.test.costUsd+usd,last:{tool:'page_translate',delivered:ok,takenMilli:take,costUsd:usd,at:'2026-12-24T09:00:00Z'}}))};
 const daily={uzywa:1,low:1};
-const plans={uzywa:{slug:'uzywa',name:'Uzywa',price_cents:1700,billing_months:1,free_talk_seconds:1800,free_talk_period:'daily'},low:{slug:'uzywa',name:'Uzywa',price_cents:1700,billing_months:1,free_talk_seconds:1800,free_talk_period:'daily'},reader:{slug:'books_reader',name:'Books Reader',price_cents:499,billing_months:1,free_talk_seconds:0,free_talk_period:'daily'},free:{slug:'free',name:'Free',price_cents:0,free_talk_seconds:0,free_talk_period:'monthly'}};
-const voices={uzywa:[1260+7200,1800,7200],low:[180,1800,0],reader:[0,0,0],free:[0,0,0]};
-const emith={uzywa:[750,512,250],low:[750,0,0],reader:[1500,1320,0],free:[30,22,0]};
+const once={start:1,spent:1};
+const freeStart={slug:'starter',name:'Free',price_cents:0,free_talk_seconds:600,free_talk_period:'lifetime',emith_period:'lifetime',services_open:true};
+const plans={uzywa:{slug:'uzywa',name:'Uzywa',price_cents:1700,billing_months:1,free_talk_seconds:1800,free_talk_period:'daily'},low:{slug:'uzywa',name:'Uzywa',price_cents:1700,billing_months:1,free_talk_seconds:1800,free_talk_period:'daily'},reader:{slug:'books_reader',name:'Books Reader',price_cents:499,billing_months:1,free_talk_seconds:0,free_talk_period:'daily'},free:{slug:'free',name:'Free',price_cents:0,free_talk_seconds:0,free_talk_period:'monthly'},start:freeStart,spent:freeStart};
+const voices={uzywa:[1260+7200,1800,7200],low:[180,1800,0],reader:[0,0,0],free:[0,0,0],start:[372,600,0],spent:[0,600,0]};
+const emith={uzywa:[750,512,250],low:[750,0,0],reader:[1500,1320,0],free:[30,22,0],start:[15,11,0],spent:[15,0,0]};
 export const who=()=>window.__usage||null;
 export const plan=()=>plans[who()]||null;
-export const voice=()=>{if(isAdminUsage())return{seconds:null,isError:false,isLoading:false,data:{unlimited:true,limitSeconds:null,resetsAt:null,period:'admin'}};const v=voices[who()];if(!v)return{seconds:240,isError:false,isLoading:false,data:{resetsAt:'2026-12-01T00:00:00Z',limitSeconds:600,unlimited:false,period:'2026-11'}};return{seconds:v[0],isError:false,isLoading:false,data:{resetsAt:'2026-12-21T00:00:00+03:00',limitSeconds:v[1],boughtSeconds:v[2],boughtUsable:v[2]>0,unlimited:false,period:daily[who()]?'2026-12-20':'2026-12'}}};
-export const requests=()=>{const e=emith[who()];if(!e)return{isError:false,isLoading:false,data:{unlimited:false,plan:'uzyra',used:120,limit:1000,left:880,period:'2026-11',resetsAt:'2026-12-01T00:00:00Z'}};return{isError:false,isLoading:false,data:{unlimited:false,plan:plans[who()].slug,used:e[0]-e[1],limit:e[0],left:e[1],bought:e[2],period:'2026-12',resetsAt:'2027-01-01T00:00:00+03:00'}}};
+export const voice=()=>{if(isAdminUsage())return{seconds:null,isError:false,isLoading:false,data:{unlimited:true,limitSeconds:null,resetsAt:null,period:'admin'}};const v=voices[who()];if(!v)return{seconds:240,isError:false,isLoading:false,data:{resetsAt:'2026-12-01T00:00:00Z',limitSeconds:600,unlimited:false,period:'2026-11'}};return{seconds:v[0],isError:false,isLoading:false,data:{resetsAt:once[who()]?null:'2026-12-21T00:00:00+03:00',limitSeconds:v[1],boughtSeconds:v[2],boughtUsable:v[2]>0,unlimited:false,period:once[who()]?'lifetime':daily[who()]?'2026-12-20':'2026-12'}}};
+export const requests=()=>{const e=emith[who()];if(!e)return{isError:false,isLoading:false,data:{unlimited:false,plan:'uzyra',used:120,limit:1000,left:880,period:'2026-11',resetsAt:'2026-12-01T00:00:00Z'}};return{isError:false,isLoading:false,data:{unlimited:false,plan:plans[who()].slug,used:e[0]-e[1],limit:e[0],left:e[1],bought:e[2],period:once[who()]?'lifetime':'2026-12',resetsAt:once[who()]?null:'2027-01-01T00:00:00+03:00'}}};
 export const paid=()=>isAdminUsage()||['uzywa','low','reader'].includes(who());
 export const calls=()=>isAdminUsage()||['uzywa','low'].includes(who());`,
   "@/hooks/useEmithAdminTest": `import {isAdminUsage,useAdminStatus,pressSwitch} from '@/hooks/usage-fixtures';export const useEmithAdminTest=()=>{const s=useAdminStatus();return{show:isAdminUsage()&&window.__usage!=='learnerview',on:!!s.test,pending:false,toggle:pressSwitch}};`,
@@ -557,6 +560,16 @@ try {
     low: { plan: "Uzywa", chip: "3 min", emith: true, time: true, plans: false },
     reader: { plan: "Books Reader", chip: "1,320", emith: true, time: false, plans: false },
     free: { plan: null, chip: "22", emith: false, time: false, plans: true },
+    start: {
+      ...{ plan: null, chip: "6 min", emith: false, time: false, plans: true },
+      says: /Everything is open for you[\s\S]*Free, once per account/,
+      never: /Renews|Back on|used up/,
+    },
+    spent: {
+      ...{ plan: null, chip: "0 min", emith: false, time: false, plans: true },
+      says: /Your free start is used up[\s\S]*Books and lessons stay open/,
+      never: /Renews|Back on|Everything is open/,
+    },
   };
   const usageLook = (page) =>
     page.evaluate(() => {
@@ -625,6 +638,8 @@ try {
       assert.equal(look.time, want.time, `${usage}: call time only for plans with calls`);
       assert.equal(look.plans, want.plans, `${usage}: the free plan is shown the plans`);
       assert.ok(look.meters >= 1, `${usage}: at least one meter`);
+      if (want.says) assert.match(look.text, want.says, `${usage}: what the free card says`);
+      if (want.never) assert.doesNotMatch(look.text, want.never, `${usage}: nothing comes back`);
       assert.ok(!look.text.includes("—"), `${usage}: no bare dash`);
       assert.equal((await surfaceBox(page)).width, 320, "the card is 320 wide");
       assert.deepEqual(await colourOffenders(page), [], `${usage}: the card has no colour`);
@@ -658,7 +673,7 @@ try {
   // ---- An admin's switch (Dec 24 2026): ∞ or 500 beside the counter, one press each way; the
   // counter's own press still opens the card. Learners (and an admin seeing the site as a learner)
   // have no such button.
-  for (const usage of ["", "uzywa", "low", "reader", "free", "learnerview"]) {
+  for (const usage of ["", "uzywa", "low", "reader", "free", "start", "spent", "learnerview"]) {
     for (const width of [1180, 390]) {
       const { context, page } = await openPage({ width, height: 844 }, { usage, touch: true });
       if (width < 1024) {

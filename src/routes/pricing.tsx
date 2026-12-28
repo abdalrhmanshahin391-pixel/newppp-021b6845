@@ -101,6 +101,10 @@ type FullPlan = PlanRow & {
   offer_ends_at?: string | null;
   /** Groq requests a month; null = no cap. */
   max_emith_requests?: number | null;
+  /** "lifetime": the requests are given once per account, not every month. */
+  emith_period?: "monthly" | "lifetime" | null;
+  /** An account on this plan opens every service without a subscription. */
+  services_open?: boolean | null;
 };
 
 const SYMBOL: Record<string, string> = { USD: "$", EUR: "€", GBP: "£", JOD: "JD " };
@@ -144,6 +148,14 @@ function groqRequests(p: FullPlan): string {
   return cap === null || cap === undefined ? "Unlimited" : cap.toLocaleString("en-US");
 }
 
+/** The requests are given once per account (the free plan), not every month. */
+const requestsOnce = (p: FullPlan) => p.emith_period === "lifetime";
+
+/** The same for the table: "1,000", or "15 once". */
+function requestsAMonth(p: FullPlan): string {
+  return requestsOnce(p) ? `${groqRequests(p)} once` : groqRequests(p);
+}
+
 /** What every plan includes; plans differ only in call time and Emith requests. */
 const INCLUDED = [
   "Free conversation with Uzywa",
@@ -152,7 +164,14 @@ const INCLUDED = [
   "Path exercises",
 ];
 
-/** The free account opens no service (subscribers only), so its card says that plainly. */
+/** The free account opens everything, with minutes and requests given once to try them. */
+const FREE_OPEN = [
+  "Every lesson, book and game is open",
+  "Your own flashcards and word lists",
+  "Free minutes and requests are given once and don't renew",
+];
+
+/** While the free plan's services are switched off (services_open), its card says that plainly. */
 const FREE_INCLUDED = [
   "Look around every service and lesson",
   "Lessons, calls, books and Emith open with a paid plan",
@@ -190,7 +209,7 @@ const COMPARE: {
   {
     title: "Emith requests",
     rows: [
-      { label: "Requests a month", value: groqRequests },
+      { label: "Requests a month", value: requestsAMonth },
       { label: "Explain a line or translate a page", value: () => true },
       { label: "Book reading: meaning, pronunciation, flashcards", value: () => true },
       { label: "Exercise checks and word games", value: () => true },
@@ -240,7 +259,7 @@ const COUNTING: { icon: LucideIcon; title: string; text: string; examples: strin
     examples: [
       "A 10-minute lesson uses 10 minutes",
       "One call lasts up to an hour",
-      "Calls come with a paid plan",
+      "The free plan's minutes are given once",
     ],
   },
   {
@@ -259,6 +278,8 @@ const COUNTING: { icon: LucideIcon; title: string; text: string; examples: strin
 const QUESTIONS: {
   q: string;
   a: string | ((packs: EmithPack[]) => string);
+  /** An answer about the free plan, by what it gives now. */
+  free?: (plan: FullPlan | undefined) => string;
   /** An answer about extra call time, shown only while it is on sale. */
   time?: (pack: CallTimePack) => string;
   packs?: boolean;
@@ -268,7 +289,11 @@ const QUESTIONS: {
 }[] = [
   {
     q: "Can I use Uzywa without a plan?",
-    a: "You can sign up for free and look around every service and lesson. Opening a lesson, a book, a call or any of the study tools needs a paid plan.",
+    a: "",
+    free: (plan) =>
+      plan?.services_open
+        ? `Yes. A free account opens every lesson, book and game, with ${callTime(plan).value} of calls and ${groqRequests(plan)} Emith requests to try. They are given once per account and don't come back. When they run out, books and lessons stay open; calls and Emith's answers need a plan.`
+        : "You can sign up for free and look around every service and lesson. Opening a lesson, a book, a call or any of the study tools needs a paid plan.",
   },
   {
     q: "How does the daily call time work?",
@@ -282,12 +307,12 @@ const QUESTIONS: {
   },
   {
     q: "What is an Emith request?",
-    a: "Emith's written answers: explaining or translating a line in a book, checking an exercise, a word game round, a whiteboard step. Each counts by its real length, so most take less than one request. In a call, talking is counted in minutes; a board Uzywa writes for you (a rule or a word list) counts by its length too. Requests come back on the 1st of every month.",
+    a: "Emith's written answers: explaining or translating a line in a book, checking an exercise, a word game round, a whiteboard step. Each counts by its real length, so most take less than one request. In a call, talking is counted in minutes; a board Uzywa writes for you (a rule or a word list) counts by its length too. A plan's requests come back on the 1st of every month.",
   },
   {
     q: "What if my Emith requests run out?",
     a: (packs) =>
-      `Calls go on as usual, without new boards, and Emith's written answers wait until the 1st. Or top up: on a paid plan you can add Emith requests at any time, ${packsInWords(packs)}, and buy again whenever you like. Top-ups are used after your monthly requests and don't expire while you're subscribed.`,
+      `On a plan, calls go on as usual, without new boards, and Emith's written answers wait until the 1st. Or top up: you can add Emith requests at any time, ${packsInWords(packs)}, and buy again whenever you like. Top-ups are used after your monthly requests and don't expire while you're subscribed.`,
     topUp: true,
   },
   {
@@ -530,6 +555,7 @@ function PricingPage() {
     : recurring.filter((p) => p.slug !== BOOKS_READER && isTermPlanWithoutVoice(p));
   const ladder = live.filter((p) => p.slug !== BOOKS_READER && !isTermPlanWithoutVoice(p));
   const reader = recurring.find((p) => p.slug === BOOKS_READER);
+  const freePlan = recurring.find((p) => p.slug === "starter");
   const compared = live.filter((p) => p.slug !== BOOKS_READER && !isTermPlanWithoutVoice(p));
 
   // The biggest yearly saving against a year of the plan's own periods, for the switch's note.
@@ -822,14 +848,19 @@ function PricingPage() {
                           {groqRequests(p)}
                         </span>
                         <span className="text-[13px] leading-[1.4] text-white/55">
-                          Emith requests a month
+                          {requestsOnce(p) ? "Emith requests to try" : "Emith requests a month"}
                         </span>
                       </dd>
                     </div>
                   </dl>
 
                   <ul className="mb-8 mt-6 grid gap-2.5">
-                    {(priceCents === 0 ? FREE_INCLUDED : INCLUDED).map((text) => (
+                    {(priceCents === 0
+                      ? p.services_open
+                        ? FREE_OPEN
+                        : FREE_INCLUDED
+                      : INCLUDED
+                    ).map((text) => (
                       <li
                         key={text}
                         className="flex items-start gap-3 text-[14px] leading-[1.5] text-white/85"
@@ -1064,15 +1095,17 @@ function PricingPage() {
                   />
                 </summary>
                 <p className="max-w-[60ch] pb-5 text-[14px] leading-[1.625] text-white/55">
-                  {item.time
-                    ? timePack
-                      ? item.time(timePack)
-                      : ""
-                    : typeof item.a === "function"
-                      ? topUp
-                        ? item.a(topUps)
+                  {item.free
+                    ? item.free(freePlan)
+                    : item.time
+                      ? timePack
+                        ? item.time(timePack)
                         : ""
-                      : item.a}
+                      : typeof item.a === "function"
+                        ? topUp
+                          ? item.a(topUps)
+                          : ""
+                        : item.a}
                 </p>
               </details>
             ))}

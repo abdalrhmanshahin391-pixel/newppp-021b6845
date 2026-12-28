@@ -23,6 +23,9 @@ export function VoiceTimeOver({
   const period = budget?.period ?? "";
   // A plan with no call time at all (Books Reader, the plans without voice): nothing comes back.
   const noCalls = budget?.unlimited !== true && budget?.limitSeconds === 0;
+  // The free minutes, given once per account: they do not come back, and extra hours are sold only
+  // on top of a plan with calls. Everything else stays open.
+  const once = !noCalls && budget?.unlimited !== true && period === "lifetime";
   // "YYYY-MM-DD" renews at midnight in Amman, "YYYY-MM" on the 1st; "lifetime" does not renew.
   const when = noCalls
     ? arabic
@@ -37,8 +40,8 @@ export function VoiceTimeOver({
           ? "بيرجعلك وقت جديد أول الشهر."
           : "New time comes back on the 1st of the month."
         : arabic
-          ? "عشان تكمّل، اختار خطة فيها وقت مكالمات."
-          : "To keep going, choose a plan with call time.";
+          ? "عشان تكمّل تحكي مع يوزيوا، اختار خطة فيها وقت مكالمات. الكتب والدروس بتضل مفتوحة إلك."
+          : "To keep talking with Uzywa, choose a plan with call time. Books and lessons stay open for you.";
   return (
     <Dialog.Root
       open={open}
@@ -64,9 +67,13 @@ export function VoiceTimeOver({
               ? arabic
                 ? "المكالمات مش ضمن خطتك"
                 : "Calls aren't in your plan"
-              : arabic
-                ? "خلص وقتك"
-                : "Your time is up"}
+              : once
+                ? arabic
+                  ? "خلصت دقائقك المجانية"
+                  : "Your free minutes are used up"
+                : arabic
+                  ? "خلص وقتك"
+                  : "Your time is up"}
           </Dialog.Title>
           <Dialog.Description className="mt-2 text-[15px] leading-relaxed text-[var(--pp-muted)]">
             {noCalls
@@ -77,6 +84,7 @@ export function VoiceTimeOver({
             {when}
             {/* A plan with calls can add extra call time (call_time_packs) on the plans page. */}
             {!noCalls &&
+              !once &&
               budget?.unlimited !== true &&
               (arabic
                 ? " وإذا بدك تكمّل هلّق، بتقدر تزيد ساعات إضافية من صفحة الخطط."
