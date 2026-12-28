@@ -18,21 +18,14 @@ export type Unit = {
   ar: string;
   /** The reviewed English copy of the same text, when the lesson has one (better to translate from). */
   en?: string;
-  /** The text of the taught language this one explains or gives the meaning of. */
+  /** The text of the taught language whose meaning this is. */
   about?: string;
-  /** The text only talks about `about` (a hint, an explanation); without it, it is its meaning. */
-  note?: true;
   /** Set on the answer choices of one question: two of them must never read the same. */
   choice?: number;
 };
 
 /** Gives the text to show for an Arabic one. Collecting returns it as it is. */
-export type Visit = (
-  ar: string,
-  en: string | undefined,
-  about?: string,
-  more?: { choice?: number; note?: true },
-) => string;
+export type Visit = (ar: string, en: string | undefined, about?: string, choice?: number) => string;
 
 const ARABIC = /[\u0600-\u06ff]/;
 export const hasArabic = (text: string | null | undefined): text is string =>
@@ -43,7 +36,7 @@ export const unitId = (ar: string, about?: string) => (about ? `${ar}\u0001${abo
 /** Texts of a document to translate, each once, in the order the learner meets them. */
 export function collect(walk: (visit: Visit) => unknown): Unit[] {
   const units = new Map<string, Unit>();
-  walk((ar, en, about, more) => {
+  walk((ar, en, about, choice) => {
     const id = unitId(ar, about);
     if (!units.has(id))
       units.set(id, {
@@ -51,7 +44,7 @@ export function collect(walk: (visit: Visit) => unknown): Unit[] {
         ar,
         ...(en ? { en } : {}),
         ...(about ? { about } : {}),
-        ...more,
+        ...(choice === undefined ? {} : { choice }),
       });
     return ar;
   });
@@ -139,7 +132,7 @@ export function mapGuide(
     }
     return Math.max(0, slides.length - 1);
   };
-  const say = (ar: string, en?: string, about?: string, note?: true): string => {
+  const say = (ar: string, en?: string, about?: string): string => {
     if (!hasArabic(ar)) return ar;
     if (ar.trim() === ARABIC_NAME) return nativeName;
     const copy = en && !hasArabic(en) ? en : undefined;
@@ -149,8 +142,7 @@ export function mapGuide(
       const meaning = visit(split.meaning, at > 0 ? copy!.slice(at + 3) : undefined, split.said);
       return `${split.said} — ${meaning}`;
     }
-    if (!about || hasArabic(about)) return visit(ar, copy);
-    return visit(ar, copy, about, note && { note });
+    return visit(ar, copy, about && !hasArabic(about) ? about : undefined);
   };
   const same = english && english.sections.length === content.sections.length ? english : null;
   const sectionOf = (index: number): Section => {
@@ -195,8 +187,8 @@ export function mapGuide(
         heading,
         items: section.items.map((item, i) => ({
           // A situation and what is said in it: not always the same words.
-          label: say(item.label, c?.items[i].label, item.example, true),
-          example: say(item.example, c?.items[i].example, item.label, true),
+          label: say(item.label, c?.items[i].label),
+          example: say(item.example, c?.items[i].example),
         })),
       };
     }
@@ -243,10 +235,10 @@ export function guideDoc(content: GuideContent, english: Copy): Doc {
     mapGuide(
       content,
       english,
-      (ar, en, about, more) => {
-        const unit = collect((one) => one(ar, en, about, more));
+      (ar, en, about) => {
+        const unit = collect((one) => one(ar, en, about));
         (slide === 0 ? first : rest).push(...unit);
-        return visit(ar, en, about, more);
+        return visit(ar, en, about);
       },
       undefined,
       (at) => (slide = at),
@@ -315,13 +307,12 @@ export function quizUnits(questions: unknown): Unit[][] {
       String((option as { body?: unknown } | null)?.body ?? ""),
     );
     return collect((visit) => {
-      const about = hasArabic(stem) ? undefined : stem.replace(/\s+/g, " ").trim() || undefined;
       if (hasArabic(stem)) visit(stem, undefined);
       for (const option of options)
-        if (hasArabic(option)) visit(option, undefined, about, { choice: number, note: true });
+        if (hasArabic(option)) visit(option, undefined, undefined, number);
       if (typeof question.explanation === "string") {
         const { ar, en } = twoLines(question.explanation);
-        if (hasArabic(ar)) visit(ar, en, about, { note: true });
+        if (hasArabic(ar)) visit(ar, en);
       }
     });
   });
@@ -347,25 +338,19 @@ export function exerciseUnits(content: unknown): Unit[][] {
       collect((visit) => {
         number += 1;
         for (const { ar, en, about } of head ?? []) visit(ar, en, about);
-        const prompt = string(item.prompt);
-        const about = prompt && !hasArabic(prompt) ? prompt : undefined;
-        const say = (ar: unknown, en: unknown, of?: string, choice?: number) => {
+        const say = (ar: unknown, en: unknown, choice?: number) => {
           const text = string(ar);
-          if (hasArabic(text))
-            visit(text, english(en), of, {
-              ...(of ? { note: true as const } : {}),
-              ...(choice === undefined ? {} : { choice }),
-            });
+          if (hasArabic(text)) visit(text, english(en), undefined, choice);
         };
         say(item.instruction_ar, item.instruction_en);
         say(item.prompt, item.prompt_en);
         const copies = Array.isArray(item.options_en) ? item.options_en : [];
         (Array.isArray(item.options) ? item.options : []).forEach((option, i) =>
-          say(option, copies[i], about, number),
+          say(option, copies[i], number),
         );
         say(item.clue_ar, item.clue_en);
-        say(item.hint_ar, item.hint_en, about);
-        say(item.explain_ar, item.explain_en, about);
+        say(item.hint_ar, item.hint_en);
+        say(item.explain_ar, item.explain_en);
       });
     const title = collect((visit) => {
       const ar = string(section.title_ar);
