@@ -3,6 +3,7 @@ import numpy as np,soundfile as sf
 I=[3,2,10,16,1,8,15,36,39,57,71,91,25,19,23,29,48,62,65,82,79,96]; out={}
 for v in sys.argv[1:]:
     for i in I:
+        if not (pathlib.Path('out')/v/f'{i:03d}.wav').exists(): continue
         p=pathlib.Path('out')/v/f'{i:03d}.wav'
         x,r=sf.read(p,dtype='float32'); f=int(r*.02); l=np.array([np.sqrt(np.mean(x[k:k+f]**2)) for k in range(0,max(1,x.size-f),f)])
         on=np.flatnonzero(l>.02*l.max()); x=x[max(0,int(on[0])*f-int(.06*r)):(int(on[-1])+1)*f+int(.12*r)]; loud=np.sqrt(np.mean(l[l>.1*l.max()]**2)); x=x*min(.1/loud,.95/np.abs(x).max())
