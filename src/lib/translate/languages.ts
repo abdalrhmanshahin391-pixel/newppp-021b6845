@@ -16,6 +16,8 @@ export type SpokenLanguage = {
   native: string;
   rtl?: true;
   script: Script;
+  /** What the model must know about this form of the language. */
+  note?: string;
 };
 
 export type Script =
@@ -82,9 +84,12 @@ const L = (code: string, en: string, native: string, script: Script = "latin", r
 export const SPOKEN_LANGUAGES: readonly SpokenLanguage[] = [
   L("ar", "Arabic", "العربية", "arabic", true),
   L("en", "English", "English"),
-  L("es", "Spanish", "Español"),
+  L("es", "Spanish of Spain", "Español (España)"),
+  L("es-mx", "Mexican Spanish", "Español (México)"),
+  L("es-419", "Latin American Spanish", "Español (Latinoamérica)"),
   L("fr", "French", "Français"),
-  L("pt", "Portuguese", "Português"),
+  L("pt-br", "Brazilian Portuguese", "Português (Brasil)"),
+  L("pt", "European Portuguese", "Português (Portugal)"),
   L("de", "German", "Deutsch"),
   L("it", "Italian", "Italiano"),
   L("tr", "Turkish", "Türkçe"),
@@ -159,7 +164,26 @@ export const SPOKEN_LANGUAGES: readonly SpokenLanguage[] = [
   L("ca", "Catalan", "Català"),
 ];
 
-const BY_CODE = new Map(SPOKEN_LANGUAGES.map((language) => [language.code, language]));
+/** Told to the model with the language: which form of it, and how it should sound. */
+const NOTES: Record<string, string> = {
+  es: "The Spanish of Spain: tú and vosotros.",
+  "es-mx": "The Spanish of Mexico: tú and ustedes, never vosotros, and the words Mexicans use.",
+  "es-419": "Neutral Latin American Spanish: tú and ustedes, never vosotros.",
+  "pt-br": "The Portuguese of Brazil: você and Brazilian spelling.",
+  pt: "The Portuguese of Portugal: European spelling and words.",
+  hi: "Everyday spoken Hindi in Devanagari, with the common word rather than a rare Sanskrit one.",
+  ur: "Everyday Urdu in the Urdu script.",
+};
+
+/** "es" for "es-mx": two forms of one language, so its speakers are not taught it. */
+export const baseCode = (code: string) => code.split("-")[0];
+
+const BY_CODE = new Map(
+  SPOKEN_LANGUAGES.map((language) => [
+    language.code,
+    NOTES[language.code] ? { ...language, note: NOTES[language.code] } : language,
+  ]),
+);
 
 export function spokenLanguage(code: unknown): SpokenLanguage | null {
   return typeof code === "string" ? (BY_CODE.get(code) ?? null) : null;
