@@ -59,6 +59,11 @@ import {
   wrongAnswerSound,
 } from "@/components/rita-study/tech-sound";
 import { FilmSpeaking } from "../FilmSpeaking";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { useSiteTranslation } from "@/hooks/useSiteTranslation";
+import { languageAttributes } from "@/lib/translate/answer-language";
+import { spokenLanguage } from "@/lib/translate/languages";
+import { ASK_REST_AT, mapClips } from "@/lib/translate/units";
 import { LessonCardSave } from "../LessonCardSave";
 import { clipCards } from "@/lib/lesson-cards";
 import "../quiz-page/path-quiz-page.css";
@@ -73,6 +78,9 @@ function useCopy(): Copy {
   const ar = useUiLanguage() === "ar";
   return (en, arabic) => (ar ? arabic : en);
 }
+
+/** The learner's own language, for the lines that give the meaning. */
+const useOwnText = () => languageAttributes(useLearnerLanguage().code);
 
 function message(error: unknown) {
   return error && typeof error === "object" && "message" in error
@@ -151,8 +159,15 @@ export function PathClipsPage({ itemId }: { itemId: string }) {
 
   const BackIcon = ar ? ArrowRight : ArrowLeft;
   const error = stop.error ?? clips.error;
-  const loading = stop.isPending || (ids.length > 0 && clips.isPending);
-  const list = clips.data?.clips ?? [];
+  const waiting = stop.isPending || (ids.length > 0 && clips.isPending);
+  // The Arabic lines in the learner's own language (useSiteTranslation).
+  const own = useSiteTranslation("clips", itemId, { enabled: Boolean(clips.data?.clips.length) });
+  const list = useMemo(() => {
+    const saved = clips.data?.clips ?? [];
+    return own.visit ? mapClips(saved, own.visit) : saved;
+  }, [clips.data, own.visit]);
+  // Choices are in one language: other stops' sentences have only an Arabic meaning.
+  const pool = own.visit ? list : (clips.data?.pool ?? []);
 
   return (
     <main className="edith-premium pqp pcp" dir={ar ? "rtl" : "ltr"}>
@@ -180,7 +195,7 @@ export function PathClipsPage({ itemId }: { itemId: string }) {
         </button>
       </header>
 
-      {loading ? (
+      {waiting || own.waiting ? (
         <section className="pqp-body" aria-busy="true">
           <p className="sr-only" role="status">
             {t("Loading the clips…", "عم نحمّل المقاطع…")}
@@ -209,7 +224,8 @@ export function PathClipsPage({ itemId }: { itemId: string }) {
         <Session
           title={stop.data?.title ?? ""}
           clips={list}
-          pool={clips.data?.pool ?? []}
+          pool={pool}
+          onThird={own.more}
           allowed={stopExerciseList(stop.data?.clip_exercises)}
           t={t}
           setLeaveCheck={(check) => (leaveCheck.current = check)}
@@ -259,6 +275,7 @@ function Session({
   clips,
   pool,
   allowed,
+  onThird,
   t,
   setLeaveCheck,
   onBack,
@@ -267,6 +284,8 @@ function Session({
   clips: FilmClip[];
   pool: ClipPoolEntry[];
   allowed: ReturnType<typeof stopExerciseList>;
+  /** The learner is on the third step: the other clips' lines are needed soon. */
+  onThird: () => void;
   t: Copy;
   setLeaveCheck: (check: () => boolean) => void;
   onBack: () => void;
@@ -280,6 +299,7 @@ function Session({
       steps={run.steps}
       clips={clips}
       pool={pool}
+      onThird={onThird}
       t={t}
       setLeaveCheck={setLeaveCheck}
       onBack={onBack}
@@ -299,6 +319,7 @@ function Round({
   steps,
   clips,
   pool,
+  onThird,
   t,
   setLeaveCheck,
   onBack,
@@ -308,6 +329,7 @@ function Round({
   steps: PageStep[];
   clips: FilmClip[];
   pool: ClipPoolEntry[];
+  onThird: () => void;
   t: Copy;
   setLeaveCheck: (check: () => boolean) => void;
   onBack: () => void;
@@ -322,6 +344,9 @@ function Round({
   const step = steps[index];
   const stage = step ? stageOf(step) : "practise";
   const answered = Object.keys(results).length;
+  useEffect(() => {
+    if (index >= ASK_REST_AT - 1) onThird();
+  }, [index, onThird]);
 
   useEffect(() => {
     setLeaveCheck(() =>
@@ -619,6 +644,7 @@ function Watch({
   onBack: () => void;
   onNext: () => void;
 }) {
+  const own = useOwnText();
   const video = useRef<HTMLVideoElement>(null);
   const [captions, setCaptions] = useState<Captions>("both");
   return (
@@ -631,7 +657,7 @@ function Watch({
         {(
           [
             ["en", "English"],
-            ["ar", "عربي"],
+            ["ar", spokenLanguage(own.lang)!.native],
             ["both", t("Both", "الاثنين")],
           ] as [Captions, string][]
         ).map(([value, label]) => (
@@ -652,7 +678,7 @@ function Watch({
           </p>
         )}
         {captions !== "en" && clip.ar && (
-          <p className="pcp-line-ar" dir="rtl" lang="ar">
+          <p className="pcp-line-ar" {...own}>
             <Highlight text={clip.ar} word={clip.target_ar} />
           </p>
         )}
@@ -667,15 +693,13 @@ function Watch({
               {clip.target_ar && (
                 <>
                   <span aria-hidden="true">←</span>
-                  <span dir="rtl" lang="ar">
-                    {clip.target_ar}
-                  </span>
+                  <span {...own}>{clip.target_ar}</span>
                 </>
               )}
             </p>
           )}
           {clip.context_ar && (
-            <p className="pcp-word-context" dir="rtl" lang="ar">
+            <p className="pcp-word-context" {...own}>
               {clip.context_ar}
             </p>
           )}
@@ -777,6 +801,7 @@ function Exercise({
   onGrade: (result: Result) => void;
   onNext: () => void;
 }) {
+  const own = useOwnText();
   const video = useRef<HTMLVideoElement>(null);
   const choice = exercise === "meaning" || exercise === "listen" || exercise === "sentence";
   const right = exercise === "meaning" ? clip.ar : clip.en;
@@ -857,7 +882,7 @@ function Exercise({
           <p className="pcp-line-en" dir="ltr" lang="en">
             <Highlight text={clip.en} word={clip.target} />
           </p>
-          <p className="pcp-line-ar" dir="rtl" lang="ar">
+          <p className="pcp-line-ar" {...own}>
             {clip.ar}
           </p>
         </div>
@@ -911,7 +936,7 @@ function Exercise({
                 onClick={() => setChosen(option)}
               >
                 <span className="pqp-key">{LETTERS[i]}</span>
-                <span className="pqp-text" dir={exercise === "meaning" ? "rtl" : "ltr"}>
+                <span className="pqp-text" dir={exercise === "meaning" ? own.dir : "ltr"}>
                   {option}
                 </span>
                 {state === "right" && <Check className="pqp-mark" size={22} aria-hidden="true" />}
@@ -1005,13 +1030,13 @@ function Exercise({
             t={t}
             onNext={onNext}
             answer={
-              <bdi dir={exercise === "meaning" ? "rtl" : "ltr"}>
+              <bdi dir={exercise === "meaning" ? own.dir : "ltr"}>
                 {exercise === "blank" ? (gap?.word ?? clip.target) : right}
               </bdi>
             }
             extra={
               exercise !== "meaning" && clip.ar ? (
-                <p dir="rtl" lang="ar" className="pcp-feedback-ar">
+                <p {...own} className="pcp-feedback-ar">
                   {clip.ar}
                 </p>
               ) : undefined
@@ -1046,6 +1071,7 @@ function Match({
   onGrade: (result: Result) => void;
   onNext: () => void;
 }) {
+  const own = useOwnText();
   const pairs = useMemo(() => matchPairs(clips), [clips]);
   const [left] = useState(() => shuffled(pairs.map((_, i) => i)));
   const [right] = useState(() => shuffled(pairs.map((_, i) => i)));
@@ -1096,7 +1122,7 @@ function Match({
             </button>
           ))}
         </div>
-        <div className="pcp-match-col" dir="rtl" lang="ar">
+        <div className="pcp-match-col" {...own}>
           {right.map((i) => (
             <button
               key={i}
@@ -1150,6 +1176,7 @@ function Finish({
   onBack: () => void;
   onRestart: (steps?: PageStep[]) => void;
 }) {
+  const own = useOwnText();
   const entries = Object.entries(results).map(([i, r]) => ({ step: steps[Number(i)], result: r }));
   const total = entries.length;
   const score = entries.filter((e) => e.result === "right").length;
@@ -1244,9 +1271,7 @@ function Finish({
                 <span dir="ltr" lang="en">
                   {clip.target}
                 </span>
-                <span dir="rtl" lang="ar">
-                  {clip.target_ar}
-                </span>
+                <span {...own}>{clip.target_ar}</span>
               </li>
             ))}
           </ul>
@@ -1262,7 +1287,7 @@ function Finish({
                 <p className="pqp-review-q" dir="ltr" lang="en">
                   <Highlight text={clips[i].en} word={clips[i].target} />
                 </p>
-                <p className="pqp-review-why" dir="rtl" lang="ar">
+                <p className="pqp-review-why" {...own}>
                   {clips[i].ar}
                 </p>
               </li>

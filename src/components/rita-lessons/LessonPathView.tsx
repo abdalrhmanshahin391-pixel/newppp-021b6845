@@ -5,8 +5,9 @@ import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useS
 import type { ContentRequest } from "./admin/PathContentPanel";
 import type { PointerEvent as ReactPointerEvent } from "react";
 import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
-import { courseLanguage } from "@/lib/course-language";
-import { pathTitleFor } from "@/lib/path-titles-en";
+import { useSiteTranslation } from "@/hooks/useSiteTranslation";
+import { pathTitleFor, pathTitleIn, titleNeedsTranslation } from "@/lib/path-titles-en";
+import { MAX_TITLES } from "@/lib/translate/units";
 import { toast } from "@/lib/toast";
 import {
   ArrowDown,
@@ -294,15 +295,22 @@ export function LessonPathView({
   onLevelChange: (level: Level, keepPosition?: boolean) => void;
 }) {
   const saveFn = useServerFn(adminSavePathLayout);
-  const learnerChoice = useLearnerLanguage().value;
-  // A learner who learns French, Spanish or Armenian through English reads the units and stops in English (admins edit the originals).
-  const shownItems = useMemo(
-    () =>
-      learnerChoice === "en" && courseLanguage(language) && !isAdmin
-        ? items.map((item) => ({ ...item, title: pathTitleFor(item.title, "en", language) }))
-        : items,
-    [isAdmin, items, language, learnerChoice],
-  );
+  const { code } = useLearnerLanguage();
+  // The titles translated so far, by stop: they stay when the learner turns to another page.
+  const [ownTitles, setOwnTitles] = useState<{ code: string; titles: Record<string, string> }>({
+    code,
+    titles: {},
+  });
+  // The units and stops as this learner reads them: in their own language once it is there, until
+  // then in English where the course has it (admins edit the originals).
+  const shownItems = useMemo(() => {
+    if (code === "ar" || isAdmin) return items;
+    const own = ownTitles.code === code ? ownTitles.titles : {};
+    return items.map((item) => ({
+      ...item,
+      title: own[item.id] ?? pathTitleFor(item.title, "en", language),
+    }));
+  }, [code, isAdmin, items, language, ownTitles]);
   const addFn = useServerFn(adminAddPathItem);
   const deleteItemFn = useServerFn(adminDeletePathItem);
   const renameFn = useServerFn(adminRenamePathItem);
@@ -560,6 +568,41 @@ export function LessonPathView({
     if (nextUnit) out.push({ type: "gate", unit: nextUnit, open: nextOpen });
     return out;
   }, [allRows, editing, units, unitMode, pageUnit, page, pageList, nextUnit, nextOpen]);
+  // «لغتك»: the names on this page of the road (units, stops, what comes next) are asked for in the
+  // learner's language, and take the place of the English when they come.
+  const originals = useMemo(() => new Map(items.map((item) => [item.id, item])), [items]);
+  const titleIds = useMemo(() => {
+    const ids = rows.map((r) =>
+      r.type === "unit" || r.type === "gate" ? r.unit.key : r.type === "node" ? idOf(r.node) : "",
+    );
+    if (currentWords) ids.unshift(currentWords.id);
+    return [...new Set(ids)]
+      .filter((id) => {
+        const item = originals.get(id);
+        return (
+          item &&
+          item.kind !== "finish" &&
+          pathItemTitle(item) === item.title &&
+          titleNeedsTranslation(item.title, code, language)
+        );
+      })
+      .slice(0, MAX_TITLES);
+  }, [code, currentWords, language, originals, rows]);
+  const { visit: titleVisit } = useSiteTranslation("titles", titleIds, { enabled: !isAdmin });
+  useEffect(() => {
+    if (!titleVisit || isAdmin) return;
+    const found: Record<string, string> = {};
+    for (const id of titleIds) {
+      const { title } = originals.get(id)!;
+      const own = pathTitleIn(title, code, language, titleVisit);
+      if (own !== pathTitleFor(title, "en", language)) found[id] = own;
+    }
+    setOwnTitles((old) => {
+      const titles = old.code === code ? old.titles : {};
+      const same = old.code === code && Object.keys(found).every((id) => titles[id] === found[id]);
+      return same ? old : { code, titles: { ...titles, ...found } };
+    });
+  }, [code, isAdmin, language, originals, titleIds, titleVisit]);
   const lastNodeOnPage = allRows
     .slice()
     .reverse()

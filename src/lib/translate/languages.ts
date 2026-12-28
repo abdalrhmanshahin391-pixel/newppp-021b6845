@@ -33,6 +33,7 @@ export type Script =
   | "bengali"
   | "gurmukhi"
   | "gujarati"
+  | "oriya"
   | "tamil"
   | "telugu"
   | "kannada"
@@ -59,6 +60,7 @@ const SCRIPT_LETTERS: Record<Script, RegExp> = {
   bengali: /\p{Script=Bengali}/u,
   gurmukhi: /\p{Script=Gurmukhi}/u,
   gujarati: /\p{Script=Gujarati}/u,
+  oriya: /\p{Script=Oriya}/u,
   tamil: /\p{Script=Tamil}/u,
   telugu: /\p{Script=Telugu}/u,
   kannada: /\p{Script=Kannada}/u,
@@ -80,7 +82,12 @@ export function writtenIn(script: Script, text: string): boolean {
 const L = (code: string, en: string, native: string, script: Script = "latin", rtl?: true) =>
   ({ code, en, native, script, ...(rtl ? { rtl } : {}) }) as SpokenLanguage;
 
-/** Arabic and English first (the lessons' own languages), then by how many people speak them. */
+/**
+ * Arabic and English first (the lessons' own languages), then by how many people speak them, then
+ * the others by region. A form of a language that is written its own way (Mexico, Quebec, another
+ * alphabet) is a row of its own. Left out: languages without one agreed way to write them, and
+ * Dhivehi, Tibetan and Dzongkha, which the checks or the model cannot serve yet.
+ */
 export const SPOKEN_LANGUAGES: readonly SpokenLanguage[] = [
   L("ar", "Arabic", "العربية", "arabic", true),
   L("en", "English", "English"),
@@ -162,6 +169,67 @@ export const SPOKEN_LANGUAGES: readonly SpokenLanguage[] = [
   L("zu", "Zulu", "isiZulu"),
   L("af", "Afrikaans", "Afrikaans"),
   L("ca", "Catalan", "Català"),
+  // Other forms of languages above.
+  L("fr-ca", "Canadian French", "Français (Canada)"),
+  L("sr-latn", "Serbian (Latin)", "Srpski (latinica)"),
+  L("nn", "Norwegian Nynorsk", "Norsk nynorsk"),
+  L("fa-af", "Dari", "دری", "arabic", true),
+  L("uz-cyrl", "Uzbek (Cyrillic)", "Ўзбекча (кирилл)", "cyrillic"),
+  L("hyw", "Western Armenian", "Արեւմտահայերէն", "armenian"),
+  // South and South East Asia.
+  L("jv", "Javanese", "Basa Jawa"),
+  L("su", "Sundanese", "Basa Sunda"),
+  L("ceb", "Cebuano", "Cebuano"),
+  L("ilo", "Ilocano", "Ilokano"),
+  L("or", "Odia", "ଓଡ଼ିଆ", "oriya"),
+  L("as", "Assamese", "অসমীয়া", "bengali"),
+  L("mai", "Maithili", "मैथिली", "devanagari"),
+  L("sd", "Sindhi", "سنڌي", "arabic", true),
+  // Africa.
+  L("om", "Oromo", "Afaan Oromoo"),
+  L("ti", "Tigrinya", "ትግርኛ", "ethiopic"),
+  L("rw", "Kinyarwanda", "Ikinyarwanda"),
+  L("rn", "Kirundi", "Ikirundi"),
+  L("lg", "Luganda", "Luganda"),
+  L("ny", "Chichewa", "Chichewa"),
+  L("sn", "Shona", "chiShona"),
+  L("xh", "Xhosa", "isiXhosa"),
+  L("st", "Southern Sotho", "Sesotho"),
+  L("nso", "Northern Sotho", "Sesotho sa Leboa"),
+  L("tn", "Tswana", "Setswana"),
+  L("ts", "Tsonga", "Xitsonga"),
+  L("ss", "Swati", "siSwati"),
+  L("mg", "Malagasy", "Malagasy"),
+  L("ln", "Lingala", "Lingála"),
+  L("wo", "Wolof", "Wolof"),
+  L("bm", "Bambara", "Bamanankan"),
+  L("tw", "Twi", "Twi"),
+  L("ee", "Ewe", "Eʋegbe"),
+  L("kab", "Kabyle", "Taqbaylit"),
+  // Europe.
+  L("be", "Belarusian", "Беларуская", "cyrillic"),
+  L("eu", "Basque", "Euskara"),
+  L("gl", "Galician", "Galego"),
+  L("cy", "Welsh", "Cymraeg"),
+  L("ga", "Irish", "Gaeilge"),
+  L("gd", "Scottish Gaelic", "Gàidhlig"),
+  L("is", "Icelandic", "Íslenska"),
+  L("fo", "Faroese", "Føroyskt"),
+  L("lb", "Luxembourgish", "Lëtzebuergesch"),
+  L("mt", "Maltese", "Malti"),
+  L("yi", "Yiddish", "ייִדיש", "hebrew", true),
+  // Central Asia and the Caucasus.
+  L("tk", "Turkmen", "Türkmençe"),
+  L("ug", "Uyghur", "ئۇيغۇرچە", "arabic", true),
+  L("tt", "Tatar", "Татарча", "cyrillic"),
+  L("ba", "Bashkir", "Башҡортса", "cyrillic"),
+  L("ce", "Chechen", "Нохчийн", "cyrillic"),
+  // The Americas and the Pacific.
+  L("ht", "Haitian Creole", "Kreyòl ayisyen"),
+  L("qu", "Quechua", "Runasimi"),
+  L("gn", "Guarani", "Avañe’ẽ"),
+  L("mi", "Māori", "Te reo Māori"),
+  L("sm", "Samoan", "Gagana Sāmoa"),
 ];
 
 /** Told to the model with the language: which form of it, and how it should sound. */
@@ -173,6 +241,46 @@ const NOTES: Record<string, string> = {
   pt: "The Portuguese of Portugal: European spelling and words.",
   hi: "Everyday spoken Hindi in Devanagari, with the common word rather than a rare Sanskrit one.",
   ur: "Everyday Urdu in the Urdu script.",
+  "fr-ca": "The French of Quebec: its everyday words and standard spelling, with tu.",
+  "sr-latn": "Standard Serbian (ekavian) in the Latin alphabet, never in Cyrillic.",
+  sr: "Standard Serbian (ekavian) in Cyrillic, never in the Latin alphabet.",
+  nn: "Nynorsk, never Bokmål.",
+  "fa-af": "The Persian of Afghanistan (Dari), with the words Afghans use.",
+  "uz-cyrl": "Uzbek in the Cyrillic alphabet.",
+  hyw: "Western Armenian in its traditional spelling, never Eastern Armenian.",
+  qu: "Southern Quechua, in the standard spelling of Peru and Bolivia.",
+};
+
+/** Other names people look for a language by, beside its own and its English one. */
+const ALSO: Record<string, string> = {
+  es: "Castilian Castellano",
+  "es-mx": "Mexico",
+  "es-419": "South America",
+  pt: "Portugal",
+  "pt-br": "Brazil",
+  "fr-ca": "Quebec Québécois",
+  nl: "Flemish Vlaams Belgium",
+  fa: "Farsi Iran",
+  "fa-af": "Persian Farsi Afghanistan",
+  zh: "Mandarin 中文 普通话 China",
+  "zh-hant": "Mandarin Cantonese 中文 粵語 Taiwan Hong Kong",
+  fil: "Tagalog Philippines",
+  ceb: "Bisaya Visayan",
+  my: "Myanmar",
+  bn: "Bangla",
+  or: "Oriya",
+  no: "Bokmål",
+  hr: "Serbo-Croatian",
+  "sr-latn": "Montenegrin Crnogorski Serbo-Croatian",
+  ku: "Kurmancî Turkey Syria",
+  ckb: "Soranî Iraq Iran",
+  ps: "Pakhto Pushto Afghanistan",
+  om: "Oromiffa",
+  ny: "Nyanja Chewa Malawi",
+  nso: "Pedi Sepedi",
+  tw: "Akan Fante Ghana",
+  kab: "Berber Amazigh",
+  he: "Ivrit",
 };
 
 /** "es" for "es-mx": two forms of one language, so its speakers are not taught it. */
@@ -194,16 +302,21 @@ export function translatedLanguage(code: unknown): SpokenLanguage | null {
   return code === "ar" ? null : spokenLanguage(code);
 }
 
-/** The languages whose name (own, English or code) holds what was typed; all of them for nothing. */
+/** The languages whose name (any of them, or the code) holds what was typed; all for nothing. */
 export function searchLanguages(typed: string): SpokenLanguage[] {
   const plain = (value: string) =>
-    value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("en").trim();
+    value
+      .normalize("NFD")
+      .replace(/[\p{M}ʻʼ'’]/gu, "")
+      .toLocaleLowerCase("en")
+      .trim();
   const wanted = plain(typed);
   if (!wanted) return [...SPOKEN_LANGUAGES];
   return SPOKEN_LANGUAGES.filter(
     (language) =>
       plain(language.en).includes(wanted) ||
       plain(language.native).includes(wanted) ||
+      plain(ALSO[language.code] ?? "").includes(wanted) ||
       language.code === wanted,
   );
 }

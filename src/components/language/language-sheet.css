@@ -1,0 +1,205 @@
+/* «Your language», the whole list (LanguageSheet): the site's window (.rita-ex-window), a sheet
+   from the bottom on phones. Its height stays the same while searching, so nothing jumps. */
+.edith-premium.rita-ex-overlay.uz-ls-overlay {
+  z-index: 80;
+}
+.edith-premium.rita-ex-window.uz-ls {
+  z-index: 81;
+  height: 88dvh;
+  overflow: hidden;
+}
+@media (min-width: 640px) {
+  .edith-premium.rita-ex-window.uz-ls {
+    width: 480px;
+    height: min(86dvh, 680px);
+  }
+}
+.uz-ls-head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 12px 4px 20px;
+}
+[dir="rtl"] > .uz-ls-head {
+  padding: 12px 20px 4px 12px;
+}
+.uz-ls-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.uz-ls-close,
+.uz-ls-clear {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  color: var(--pp-muted, #6a697c);
+}
+.uz-ls-search {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  margin: 4px 20px 12px;
+  padding-inline: 12px 2px;
+  border: 1px solid var(--pp-line, #dcdce5);
+  border-radius: 8px;
+  color: var(--pp-muted, #6a697c);
+}
+.uz-ls-search:focus-within {
+  outline: 2px solid var(--pp-accent, #2b6df0);
+  outline-offset: 1px;
+}
+.uz-ls-search svg {
+  flex: none;
+}
+/* 16px: a smaller field makes an iPhone zoom the page. */
+.uz-ls-search input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  background: transparent;
+  color: var(--pp-ink, #121117);
+  font-size: 16px;
+  text-align: start;
+  outline: none;
+}
+.uz-ls-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 12px 12px;
+}
+.uz-ls-group {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 8px;
+  background: #fff;
+  color: var(--pp-muted, #6a697c);
+  font-size: 13px;
+  font-weight: 600;
+}
+.uz-ls-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 56px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  color: var(--pp-ink, #121117);
+  text-align: start;
+  /* Under the sticky heading when the arrows move up. */
+  scroll-margin: 40px 0 8px;
+  /* Two dozen scripts: only the rows in view are drawn. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 56px;
+  -webkit-tap-highlight-color: transparent;
+}
+.uz-ls-row[data-active] {
+  background: var(--pp-grey, #f4f4f8);
+}
+.uz-ls-row[aria-selected="true"] {
+  background: var(--pp-accent-soft, #e7eefd);
+}
+.uz-ls-search:focus-within ~ .uz-ls-list .uz-ls-row[data-active] {
+  box-shadow: inset 0 0 0 2px var(--pp-accent, #2b6df0);
+}
+.uz-ls-row:active {
+  background: var(--pp-accent-soft, #e7eefd);
+}
+@media (hover: hover) and (pointer: fine) {
+  .uz-ls-row[aria-selected="false"]:hover {
+    background: var(--pp-grey, #f4f4f8);
+  }
+  .uz-ls-close:hover,
+  .uz-ls-clear:hover {
+    background: var(--pp-grey, #f4f4f8);
+    color: var(--pp-ink, #121117);
+  }
+}
+.uz-ls :is(.uz-ls-close, .uz-ls-clear, .uz-ls-row):focus-visible {
+  outline: 2px solid var(--pp-ink, #121117);
+  outline-offset: -2px;
+}
+.uz-ls-names {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+/* Room for the tall marks of Urdu, Thai and Khmer. */
+.uz-ls-native {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.uz-ls-en {
+  display: block;
+  color: var(--pp-muted, #6a697c);
+  font-size: 13px;
+  line-height: 1.35;
+  text-align: start;
+}
+[dir="rtl"] .uz-ls-en {
+  text-align: end;
+}
+.uz-ls-check {
+  flex: none;
+  color: var(--pp-accent-text, #2563eb);
+}
+.uz-ls-none {
+  padding: 20px 8px;
+  color: var(--pp-ink, #121117);
+  font-size: 15px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.uz-ls-note {
+  flex: none;
+  padding: 12px 20px 16px;
+  border-top: 1px solid var(--pp-line, #dcdce5);
+  color: var(--pp-muted, #6a697c);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* The learner's own language, offered once above the path (OwnLanguageHint). */
+.uz-own {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  max-width: 640px;
+  margin: 12px auto;
+  padding: 12px 16px;
+  border: 1px solid var(--border, #dcdce5);
+  border-radius: 8px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.uz-own > div {
+  display: flex;
+  gap: 4px;
+}
+.uz-own button {
+  min-height: 44px;
+  padding-inline: 14px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.uz-own .uz-own-yes {
+  background: #16161d;
+  color: #fff;
+}
+.uz-own .uz-own-yes:disabled {
+  opacity: 0.6;
+}

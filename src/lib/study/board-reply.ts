@@ -56,7 +56,7 @@ export function readBoardReply(raw: unknown, defaultTitle: string): BoardStep | 
   }
   for (const [i, item] of valid.entries()) {
     const y = 22 + i * 68;
-    const rtl = /^[^\p{L}]*\p{Script=Arabic}/u.test(item.text);
+    const rtl = /^[^\p{L}]*[\p{Script=Arabic}\p{Script=Hebrew}]/u.test(item.text);
     const addLabel = (text: string, center: number, paired: boolean, circled: boolean) => {
       const width = Math.min(
         paired ? 200 : 530,

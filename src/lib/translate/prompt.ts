@@ -25,6 +25,7 @@ export function translationSystem(target: SpokenLanguage, taught: string): strin
 - Write correct, simple, natural ${target.en}, as a good teacher of ${target.en} speakers would say it, never word for word: read all the entries first, and take each word in the sense their ${taught} examples show. Keep it about as long as the text.${target.note ? ` ${target.note}` : ""}
 - Every ${taught} word, phrase, sentence, ending or article inside a text stays exactly as written: never translate, change, transliterate or drop it.
 - When an entry has "of", it is the meaning of that ${taught} text. Translate the ${taught} text itself, whole: a sentence stays a full sentence with the same person, tense and politeness (a polite you stays polite) and the speaker's name in front if there is one; a single noun is given without an article. No ${taught} word stays in it.
+- Mind grammar: gender, case and agreement are right, and a speaker's name shows who speaks (Lina is a woman).
 - Give what the teacher means, not the Arabic words: خدمة asked of a neighbour is a favour, بيت الدرج is the staircase.
 - Entries with the same "choice" are the answers of one question: keep them clearly different.
 - Keep [[ ]], {{ }}, //, ___, …, =, →, +, numbers and emoji where they belong.
@@ -179,6 +180,13 @@ export function translationProblem(
     rest = rest.replaceAll(word, " ");
   }
   if (/\p{L}{3,}/u.test(rest) && !writtenIn(target.script, rest)) return "script";
+  // A word of German or English left standing in Hindi or Thai (names keep their capital).
+  if (target.script !== "latin") {
+    const written =
+      bare(text).match(/(?<![\p{Script=Latin}'’.@])\p{Ll}[\p{Script=Latin}]+/gu) ?? [];
+    const shown = letters(bare(unit.ar));
+    if (written.some((word) => !holds(shown, letters(word)))) return "script";
+  }
   // The taught text, or the English, given back untranslated (one word may be the same in both).
   if (own.includes(" ") && /\p{Script=Arabic}{3,}/u.test(unit.ar)) {
     if (unit.about && own === letters(unit.about)) return "copied";

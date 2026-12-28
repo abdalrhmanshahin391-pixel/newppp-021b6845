@@ -19,7 +19,14 @@ import {
 } from "@/lib/study/study-practice";
 import type { StudyLessonData } from "@/lib/study/study-types";
 import { PhraseDialog } from "@/components/rita/PhraseDialog";
-import { MAX_CONTEXT_CHARS, resolveSelection } from "@/lib/study/study-resolve";
+import { MAX_CONTEXT_CHARS } from "@/lib/study/study-resolve";
+import {
+  needsTranslation,
+  readerPieces,
+  resolveSeen,
+  seenGuide,
+  UNTRANSLATED,
+} from "@/lib/study/seen-guide";
 import { MAX_TABLE_CHARS, MAX_TABLE_PIECES } from "@/lib/study/study-limits";
 import { MAX_PHRASE_CHARS } from "@/lib/rita-phrase";
 import { guideSegmentMap, sectionId } from "@/lib/guides/guide-blocks";
@@ -70,7 +77,12 @@ import { LessonNotes, type NoteLine } from "./LessonNotes";
 import { LessonPracticeBar } from "./LessonPracticeBar";
 import { LearnerViewChip } from "@/components/LearnerViewBar";
 import "./study-meaning.css";
-import { currentLearnerLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { currentSpokenLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { PATIENCE_MS, useSiteTranslation } from "@/hooks/useSiteTranslation";
+import { baseCode } from "@/lib/translate/languages";
+import { hasArabic } from "@/lib/translate/units";
+import { plainText } from "@/lib/guides/guide-content";
+import { GuideSkeleton } from "./GuideSkeleton";
 import { learnerText as lt } from "@/lib/learner-language";
 
 /** Where the divider was left (share of the width for Uzywa and the guide), per browser. */
@@ -114,17 +126,42 @@ export function StudyPage({
   /** The guide has been drawn (the lesson intro over the page may leave now). */
   onReady?: () => void;
 }) {
-  const { t: tl, value: learner } = useLearnerLanguage();
+  const { t: tl, value: learner, code } = useLearnerLanguage();
   const readyRef = useRef(onReady);
   useEffect(() => {
     readyRef.current = onReady;
   });
   const { lesson, guide: stored, preview } = data;
-  // A learner who learns through English reads the English copy of the page when it has one.
+  // The page in the learner's own language (lib/study/seen-guide): the first slide's texts are
+  // asked for on opening, the others as soon as it shows, before the learner turns the page.
+  const translated = baseCode(code) !== lesson.taught && needsTranslation(stored, code);
+  const { visit, waiting, waitingMore, more } = useSiteTranslation("guide", lesson.id, {
+    preview,
+    enabled: translated,
+  });
   const guide = useMemo(
-    () =>
-      learner === "en" && stored.content_en ? { ...stored, content: stored.content_en } : stored,
-    [learner, stored],
+    () => ({ ...stored, content: seenGuide(stored, code, visit) }),
+    [code, stored, visit],
+  );
+  const [askedMore, setAskedMore] = useState(false);
+  const [late, setLate] = useState(false);
+  useEffect(() => {
+    setLate(false);
+    setAskedMore(translated && !waiting);
+    if (!translated || waiting) return;
+    more();
+    // Past this the other slides show in English rather than as bars.
+    const timer = window.setTimeout(() => setLate(true), PATIENCE_MS);
+    return () => window.clearTimeout(timer);
+  }, [code, more, translated, waiting]);
+  const restWaiting = translated && !late && (!askedMore || waitingMore);
+  const pieces = useMemo(
+    () => (visit ? readerPieces(stored, code, visit) : null),
+    [code, stored, visit],
+  );
+  const reader = useMemo(
+    () => (pieces ? { ...pieces, waiting: restWaiting } : null),
+    [pieces, restWaiting],
   );
   const wide = useWide(900);
   const [tab, setTab] = useState<"guide" | "rita">("guide");
@@ -136,10 +173,13 @@ export function StudyPage({
   const [current, setCurrent] = useState("");
   const [downloading, setDownloading] = useState(false);
   const downloadFn = useServerFn(studyGuideDownload);
-  // A page with an English copy also shows its own title to a learner who learns through English.
+  // The Arabic title is for Arabic readers; everyone else reads the lesson's own.
   const title =
-    (learner === "en" && stored.content_en ? lesson.title : lesson.title_ar || lesson.title) ||
-    guide.title;
+    (learner === "en"
+      ? hasArabic(lesson.title)
+        ? plainText(guide.content.title)
+        : lesson.title
+      : lesson.title_ar || lesson.title) || guide.title;
 
   // Armenian lessons: how the words are said, in Latin letters under them.
   const armenian = useArmenianSound(lesson.title);
@@ -457,6 +497,13 @@ export function StudyPage({
     [lesson.id, preview, sections, sendFocus],
   );
 
+  // The words on the page changed under the selection's boxes: draw them where it is now.
+  const onGuidePatched = useCallback(() => {
+    const range = selectionRef.current?.range ?? null;
+    markSelection(frame.current?.window() ?? null, range);
+    drawSelectionFx(frame.current?.document() ?? null, range);
+  }, []);
+
   const actions: StudyAction[] = selected
     ? availableActions(selected.kind).filter(
         (action) =>
@@ -594,7 +641,7 @@ export function StudyPage({
         requestId,
         selection: saved,
         ...(style ? { style } : {}),
-        learner: currentLearnerLanguage(),
+        learner: currentSpokenLanguage(),
       },
     };
     const replyInput = reply
@@ -603,7 +650,7 @@ export function StudyPage({
             quote: reply.quote,
             context: reply.context,
             ...(style ? { style } : {}),
-            learner: currentLearnerLanguage(),
+            learner: currentSpokenLanguage(),
           },
         }
       : null;
@@ -739,7 +786,11 @@ export function StudyPage({
     }
     if (action === "meaning") {
       if (!sel || !actions.includes("meaning")) return;
-      const resolved = resolveSelection(guide.content, sel, "meaning");
+      const resolved = resolveSeen(
+        [guide.content, seenGuide(stored, code, UNTRANSLATED)],
+        sel,
+        "meaning",
+      );
       if (!resolved.ok) {
         toast.message(
           lt(
@@ -860,14 +911,22 @@ export function StudyPage({
       {/* Reading is not finishing: the lesson counts once its own exercises are solved. */}
       <LessonPracticeBar lessonId={lesson.id} preview={preview} />
       <div className="relative min-h-0 flex-1">
-        <GuideFrame
-          ref={frame}
-          content={guide.content}
-          title={title}
-          sound={lesson.language === "hy" && armenian.on}
-          onLoad={onGuideLoad}
-          onScroll={onGuideScroll}
-        />
+        {waiting ? (
+          <GuideSkeleton />
+        ) : (
+          <GuideFrame
+            ref={frame}
+            content={guide.content}
+            title={title}
+            sound={lesson.language === "hy" && armenian.on}
+            reader={reader}
+            page={`${lesson.id} ${code}`}
+            hold={selection?.range}
+            onPatched={onGuidePatched}
+            onLoad={onGuideLoad}
+            onScroll={onGuideScroll}
+          />
+        )}
         {/* A phone showing the guide: Uzywa is writing an answer, or has written one. */}
         {!wide && tab === "guide" && ((live && liveState) || unseen) && (
           <div className="st-notes-bar" role="status">
@@ -956,7 +1015,8 @@ export function StudyPage({
               : tl("آخر تدريب", "Last practice")}
           </button>
         )}
-        {guide.allow_download && (
+        {/* The file is the page in Arabic: not for a learner who reads another language. */}
+        {guide.allow_download && (code === "ar" || code === "en") && (
           <button
             type="button"
             onClick={() => void download()}
@@ -1046,6 +1106,7 @@ export function StudyPage({
             startedAt={board.startedAt}
             selection={board.selection}
             language={explanation.value}
+            learner={code}
             shown
             onVoiceGuard={phrasePlaying}
             onClose={() => {
@@ -1089,7 +1150,7 @@ export function StudyPage({
                   onExplain={(question, chosen) => {
                     // Uzywa explains it in writing in her column.
                     if (!wide) setTab("rita");
-                    void requests.runReply(questionForUzyra(question, chosen));
+                    void requests.runReply(questionForUzyra(question, chosen, code));
                   }}
                   onClose={() => {
                     setWin(null);
@@ -1146,7 +1207,7 @@ export function StudyPage({
           orbKey={`${orb.x.toFixed(3)},${orb.y.toFixed(3)},${wide ? "w" : "n"},${tab}`}
           items={
             ringMode === "language"
-              ? languageItems(explanation.value, learner)
+              ? languageItems(explanation.value, code)
               : replySelection
                 ? replyRingItems(replySelection.exact, learner).map((item) =>
                     making && (item.id === "make_cards" || item.id === "make_mcq")
@@ -1207,7 +1268,7 @@ export function StudyPage({
           tone={replySelection && ringMode === "main" ? "reply" : undefined}
           hint={
             ringMode === "language"
-              ? explainsInLine(explanation.value, learner)
+              ? explainsInLine(explanation.value, code)
               : replyProblem ||
                 tl(
                   "حدّد كلمة أو جملة من الدرس، وبعدين اكبس على الدائرة.",

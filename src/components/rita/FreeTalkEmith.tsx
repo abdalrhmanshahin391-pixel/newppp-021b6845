@@ -26,7 +26,7 @@ import {
   wheelReason,
   type RadialItem,
 } from "@/components/rita-study/radial-items";
-import { currentLearnerLanguage, useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { readReplySelection } from "@/components/rita-study/reply-selection";
 import type { PageSelection } from "@/components/rita-study/selection";
 import { StudyPracticeBody, type PracticeView } from "@/components/rita-study/StudyPracticePanel";
@@ -49,6 +49,7 @@ import {
 } from "@/lib/free-talk-emith";
 import { boardLesson, chatLesson } from "@/lib/free-talk-explain";
 import { courseLanguage } from "@/lib/course-language";
+import { spokenExplanation } from "@/lib/explanation-language";
 import { getActiveLanguage } from "@/lib/language-scope";
 import { guideSegmentMap, type GuideSegment } from "@/lib/guides/guide-blocks";
 import type { LearningItem } from "@/lib/rita-learning";
@@ -176,8 +177,9 @@ type ExplainRequest = {
   quote: string;
   list: boolean;
   context: string;
-  language: "automatic" | "ar" | "en";
-  learner: "ar" | "en";
+  /** The wheel's choice, and the learner's own language ("hi"). */
+  language: string;
+  learner: string;
 };
 
 function emithRing(options: {
@@ -497,7 +499,7 @@ export function FreeTalkEmith({
             ? boardLesson(current.pick.board.content, current.pick.selection, learner.value)
             : null;
       if (!lesson) return again();
-      data = { ...lesson, language: explanation.value, learner: learner.value };
+      data = { ...lesson, language: explanation.value, learner: learner.code };
     }
     const key = JSON.stringify(data);
     const known = answers.current.get(key);
@@ -587,7 +589,7 @@ export function FreeTalkEmith({
       quote: source.quote,
       context: source.context,
       ...(style ? { style } : {}),
-      learner: currentLearnerLanguage(),
+      learner: learner.code,
     };
     try {
       if (action === "make_cards") {
@@ -644,7 +646,14 @@ export function FreeTalkEmith({
       const source = sourceFor(id as StudyAction);
       if (!source) return again();
       setMenuOpen(false);
-      onAsk(circleLine(id as VoiceSlice, source.spoken, explanation.value, learner.value));
+      onAsk(
+        circleLine(
+          id as VoiceSlice,
+          source.spoken,
+          spokenExplanation(explanation.value),
+          learner.value,
+        ),
+      );
       clearAll();
       return;
     }

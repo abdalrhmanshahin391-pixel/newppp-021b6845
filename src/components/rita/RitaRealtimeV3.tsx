@@ -49,6 +49,7 @@ import { FreeTalkEmith, type BoardPick } from "./FreeTalkEmith";
 import { boardsFrom, hasBoardMarker } from "@/lib/free-talk-board";
 import { splitSheet } from "@/lib/rita-sheet";
 import { SentenceCoach } from "@/components/rita/SentenceCoach";
+import { coachExplanation } from "@/lib/sentence-coach";
 import { CallWindow, type CallWindowState } from "@/components/rita/CallWindow";
 import { readPlace, writePlace, type CardPlace } from "@/lib/free-talk-cards";
 import {
@@ -91,9 +92,13 @@ import { courseLanguage } from "@/lib/course-language";
 import { fillerLanguage } from "@/lib/filler-language";
 import { dbLanguage, getActiveLanguage, setVoiceSessionActive } from "@/lib/language-scope";
 import { useExplanationLanguage } from "@/hooks/useExplanationLanguage";
-import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { currentLearnerLanguage, currentSpokenLanguage } from "@/hooks/useLearnerLanguage";
 import { learnerText as lt } from "@/lib/learner-language";
-import type { ExplanationLanguage } from "@/lib/explanation-language";
+import {
+  settingsMessage,
+  spokenExplanation,
+  type ExplanationLanguage,
+} from "@/lib/explanation-language";
 import { ledgerMetadata } from "@/lib/rita-turn-ledger";
 import { issueReportRow, type IssueCategory } from "@/lib/rita-issue-report";
 import { ReplyReport } from "@/components/rita/ReplyReport";
@@ -558,6 +563,8 @@ export function RitaRealtimeV3({
   // How Uzywa is asked to explain (Arabic, English or like the learner speaks); a ref, so a change
   // during a conversation never rebuilds the callbacks that talk to the call.
   const explanation = useExplanationLanguage();
+  // What the call is told: it is held in Arabic or English, whatever the learner reads.
+  const spoken = spokenExplanation(explanation.value);
   // A lesson with exercises during a call: steps go to Uzywa, and what she hears comes back as
   // lesson signals (answers are graded by the server, never by her).
   const sendToRita = useCallback((type: string, data?: unknown) => {
@@ -567,14 +574,14 @@ export function RitaRealtimeV3({
     run: lessonRun,
     connected: exercises && active && readyForSpeech,
     send: sendToRita,
-    language: explanation.value === "en" ? "en" : "ar",
+    language: spoken === "automatic" ? currentLearnerLanguage() : spoken,
     ritaTalking: mood === "talking",
     learnerActivity,
   });
   const lessonSignal = useRef(lessonVoice.onSignal);
   lessonSignal.current = lessonVoice.onSignal;
-  const languageRef = useRef<string>(explanation.value);
-  languageRef.current = explanation.value;
+  const languageRef = useRef<string>(spoken);
+  languageRef.current = spoken;
   const dialect: string = "ar-JO";
   // The "tap a word" window. While one of its clips plays, the microphone is
   // muted so the clip is not heard as the learner's own speech.
@@ -1356,7 +1363,10 @@ export function RitaRealtimeV3({
       () => {
         if (sessionId.current !== voiceDeadline.snapshot.activeSessionId) return;
         void endLesson(true).finally(() =>
-          deadlineReached(languageRef.current !== "en" || Boolean(studyLessonId)),
+          deadlineReached(
+            (languageRef.current !== "en" || Boolean(studyLessonId)) &&
+              currentLearnerLanguage() !== "en",
+          ),
         );
       },
       Math.max(0, remaining),
@@ -2220,7 +2230,8 @@ export function RitaRealtimeV3({
     (value: ExplanationLanguage) => {
       if (!activeRef.current) return;
       try {
-        client.current?.sendClientMessage("rita-settings", { explanationLanguage: value });
+        const { type, data } = settingsMessage(value);
+        client.current?.sendClientMessage(type, data);
       } catch {
         // The next conversation starts with the new choice anyway.
       }
@@ -2837,14 +2848,11 @@ export function RitaRealtimeV3({
                 sentence={message.text}
                 mark={message.grammar ?? null}
                 say={shownMark(null, line, learningCode, false, currentLearnerLanguage()) === "say"}
-                explanation={
-                  !learningCode ||
-                  learningCode === "en" ||
-                  explanation.value === "en" ||
-                  currentLearnerLanguage() === "en"
-                    ? "en"
-                    : "ar"
-                }
+                explanation={coachExplanation(
+                  currentSpokenLanguage(),
+                  explanation.value,
+                  learningCode,
+                )}
                 learning={learningCode ?? "en"}
                 onClose={() => setCoachFor(null)}
                 onVerdict={(mark) => saveMark(message.id, mark)}

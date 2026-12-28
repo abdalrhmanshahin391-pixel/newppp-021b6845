@@ -1,16 +1,28 @@
 /**
  * The language Uzywa explains in, chosen on the website. It is separate from the language being
- * learned (see learning-language.ts): a learner of German can have the explanations in Arabic or in
- * English. "automatic" keeps Uzywa's old behaviour (she follows the language the learner speaks).
+ * learned (see learning-language.ts): a learner of German can have the explanations in their own
+ * language or in English. "automatic" keeps Uzywa's old behaviour (she follows the language the learner speaks).
  *
  * The choice is a `rita_*` key in localStorage, which the cloud sync already mirrors to the
  * account, so it follows the learner to another device without a database change. It is sent to
- * the voice worker when a conversation starts and, if it changes during one, as a live message.
+ * the voice worker when a conversation starts and, if it changes during one, as a live message;
+ * calls are held in Arabic or English, so the worker is told "en" for every other language.
  */
+import { spokenLanguage } from "./translate/languages.ts";
 
-export type ExplanationLanguage = "automatic" | "ar" | "en";
+/** "automatic", or the code of any language on the list (translate/languages.ts). */
+export type ExplanationLanguage = "automatic" | "ar" | "en" | (string & {});
 
-export const EXPLANATION_LANGUAGES: readonly ExplanationLanguage[] = ["automatic", "ar", "en"];
+/** The choices a learner is shown: as they speak, their own language, and English beside it. */
+export function explanationChoices(learner: string): ExplanationLanguage[] {
+  return learner === "en" ? ["automatic", "ar", "en"] : [...new Set(["automatic", learner, "en"])];
+}
+
+/** What a call understands. */
+export function spokenExplanation(value: ExplanationLanguage): "automatic" | "ar" | "en" {
+  if (value === "automatic") return "automatic";
+  return value === "ar" ? "ar" : "en";
+}
 
 /** Shared by every learning language, so it is not one of the per-language study-kit keys. */
 export const EXPLANATION_STORAGE_KEY = "rita_explanation_language";
@@ -28,9 +40,7 @@ export function parseExplanationLanguage(raw: unknown): ExplanationLanguage {
       value = raw;
     }
   }
-  return EXPLANATION_LANGUAGES.includes(value as ExplanationLanguage)
-    ? (value as ExplanationLanguage)
-    : "automatic";
+  return spokenLanguage(value)?.code ?? "automatic";
 }
 
 type ReadableStorage = Pick<Storage, "getItem">;
@@ -57,14 +67,17 @@ export function writeExplanationLanguage(
 
 /** What the page tells the running worker when the choice changes during a conversation. */
 export function settingsMessage(value: ExplanationLanguage) {
-  return { type: "rita-settings" as const, data: { explanationLanguage: value } };
+  return {
+    type: "rita-settings" as const,
+    data: { explanationLanguage: spokenExplanation(value) },
+  };
 }
 
 type Ui = "en" | "ar";
 
 export function explanationLabel(value: ExplanationLanguage, ui: Ui): string {
-  if (value === "ar") return "العربية";
-  if (value === "en") return "English";
+  const language = spokenLanguage(value);
+  if (language) return language.native;
   return ui === "ar" ? "حسب كلامي" : "Like I speak";
 }
 
@@ -73,17 +86,27 @@ export function explanationHint(value: ExplanationLanguage, ui: Ui, live: boolea
   const when = live ? (ui === "ar" ? "من ردّها الجاي" : "from her next answer") : "";
   if (ui === "ar") {
     if (value === "automatic") return `يوزيوا بتجاوب بلغة كلامك${live ? ` ${when}` : ""}.`;
-    const name = value === "ar" ? "بالعربي" : "بالإنجليزي";
+    const name =
+      value === "ar"
+        ? "بالعربي"
+        : value === "en"
+          ? "بالإنجليزي"
+          : `بلغة ${spokenLanguage(value)?.native}`;
     return `يوزيوا بتشرح ${name}${live ? ` ${when}` : ""}. العبارات اللي بتتعلمها بتضل بلغتها.`;
   }
   if (value === "automatic")
     return `Uzywa answers in the language you speak${live ? ` ${when}` : ""}.`;
-  const name = value === "ar" ? "Arabic" : "English";
+  const name = spokenLanguage(value)?.en ?? "English";
   return `Uzywa explains in ${name}${live ? ` ${when}` : ""}. The phrases you learn stay in their own language.`;
 }
 
 /** Arrow keys move the choice in a radio group; left and right swap in a right-to-left page. */
-export function nextExplanationIndex(index: number, key: string, rtl: boolean): number | null {
+export function nextExplanationIndex(
+  index: number,
+  key: string,
+  rtl: boolean,
+  count = 3,
+): number | null {
   const step =
     key === "ArrowDown"
       ? 1
@@ -99,7 +122,6 @@ export function nextExplanationIndex(index: number, key: string, rtl: boolean): 
               : -1
             : 0;
   if (!step) return null;
-  const count = EXPLANATION_LANGUAGES.length;
   return (index + step + count) % count;
 }
 

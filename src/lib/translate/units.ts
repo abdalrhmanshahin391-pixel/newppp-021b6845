@@ -28,8 +28,7 @@ export type Unit = {
 export type Visit = (ar: string, en: string | undefined, about?: string, choice?: number) => string;
 
 const ARABIC = /[\u0600-\u06ff]/;
-export const hasArabic = (text: string | null | undefined): text is string =>
-  Boolean(text) && ARABIC.test(text as string);
+export const hasArabic = (text: string | null | undefined): boolean => ARABIC.test(text ?? "");
 
 export const unitId = (ar: string, about?: string) => (about ? `${ar}\u0001${about}` : ar);
 
@@ -281,6 +280,26 @@ export function wordsDoc(words: readonly StopWord[], sentences: readonly StopSen
   return docOf(units(words.slice(0, FIRST_ITEMS), []), units(words.slice(FIRST_ITEMS), sentences));
 }
 
+// ---- a film stop's clips --------------------------------------------------------------------------
+
+type ClipTexts = { en: string; ar: string; target: string; target_ar: string; context_ar: string };
+
+/** The clips with their Arabic lines passed through `visit`; the lines of the film stay. */
+export function mapClips<T extends ClipTexts>(clips: readonly T[], visit: Visit): T[] {
+  const say = (ar: string, of?: string) => (hasArabic(ar) ? visit(ar, of || undefined, of) : ar);
+  return clips.map((clip) => ({
+    ...clip,
+    ar: say(clip.ar, clip.en),
+    target_ar: say(clip.target_ar, clip.target),
+    context_ar: say(clip.context_ar),
+  }));
+}
+
+export function clipsDoc(clips: readonly ClipTexts[]): Doc {
+  const units = (some: readonly ClipTexts[]) => collect((visit) => mapClips(some, visit));
+  return docOf(units(clips.slice(0, FIRST_ITEMS)), units(clips.slice(FIRST_ITEMS)));
+}
+
 // ---- a quiz's explanations, and a lesson's exercises --------------------------------------------
 
 /** The French, Spanish and Armenian quizzes keep an explanation in Arabic, then English under it. */
@@ -322,7 +341,8 @@ type ExerciseItem = Record<string, unknown>;
 
 /** The Arabic texts of a lesson's written exercises, one list per exercise, in the lesson's order. */
 export function exerciseUnits(content: unknown): Unit[][] {
-  const sections = (content as { sections?: unknown } | null)?.sections;
+  const lesson = (content ?? {}) as Record<string, unknown>;
+  const { sections } = lesson;
   if (!Array.isArray(sections)) return [];
   const string = (value: unknown) => (typeof value === "string" ? value : "");
   const english = (value: unknown) => {
@@ -353,8 +373,20 @@ export function exerciseUnits(content: unknown): Unit[][] {
         say(item.explain_ar, item.explain_en);
       });
     const title = collect((visit) => {
-      const ar = string(section.title_ar);
-      if (hasArabic(ar)) visit(ar, english(section.title_en), string(section.title) || undefined);
+      const say = (ar: unknown, en: unknown, about?: string) => {
+        if (hasArabic(string(ar))) visit(string(ar), english(en), about);
+      };
+      if (section === sections[0]) say(lesson.intro_ar, lesson.intro_en);
+      say(section.title_ar, section.title_en, string(section.title) || undefined);
+      // The rule shown before the questions, its small table and its examples.
+      const explain = (section.explain ?? {}) as Record<string, unknown>;
+      say(explain.rule_ar, explain.rule_en);
+      for (const row of list(explain.table)) say(row.right, row.right_en);
+      for (const example of list(explain.examples)) say(example.note_ar, example.note_en);
+      if (section === sections.at(-1)) {
+        const wrap = (lesson.wrap ?? {}) as Record<string, unknown>;
+        say(wrap.summary_ar, wrap.summary_en);
+      }
     });
     const shown = [...list(section.guided), ...list(section.practice)];
     shown.forEach((item, i) => main.push(read(item, i === 0 ? title : undefined)));

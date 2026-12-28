@@ -20,12 +20,13 @@ import {
 } from "@/lib/rita-phrase";
 import { COURSE_LANGUAGES, type CourseLanguage } from "@/lib/course-language";
 import type { LearningItem } from "@/lib/rita-learning";
-import { currentLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { currentSpokenLanguage } from "@/hooks/useLearnerLanguage";
 import { learnerText as lt } from "@/lib/learner-language";
+import { languageAttributes } from "@/lib/translate/answer-language";
 
 /** The failure in the learner's language (the Arabic wording comes from rita-phrase). */
 function failureText(reason: string): string {
-  if (currentLearnerLanguage() !== "en") return explainFailureText(reason);
+  if (currentSpokenLanguage() === "ar") return explainFailureText(reason);
   if (reason === "rate_limited" || reason === "gateway_429")
     return "Too many requests right now. Wait a minute and try again.";
   return "The meaning didn't load.";
@@ -44,7 +45,7 @@ function StyleIcon({ style }: { style: PronounceStyle }) {
 }
 
 /**
- * The "tap a word" window: the phrase, its Arabic meaning, how it sounds, and
+ * The "tap a word" window: the phrase, its meaning, how it sounds, and
  * three ways to hear it. Everything is fetched once per device (see phrase-cache).
  * `onPlayingChange` lets the page mute the microphone while a clip plays.
  */
@@ -75,9 +76,10 @@ export function PhraseDialog({
   const readyRef = useRef(onReady);
   readyRef.current = onReady;
   const text = cleanPhrase(phrase);
-  // An English learner's meanings are in English, so they are kept apart from the Arabic ones.
-  const english = currentLearnerLanguage() === "en";
-  const scope = `${english ? "en|" : ""}${learning ? `${learning}|` : ""}`;
+  // Meanings are in the learner's own language; those of each one are kept apart from the Arabic ones.
+  const learner = currentSpokenLanguage();
+  const written = languageAttributes(learner);
+  const scope = `${learner === "ar" ? "" : `${learner}|`}${learning ? `${learning}|` : ""}`;
   const cacheContext = scope ? `${scope}${context ?? ""}` : context;
   const [explanation, setExplanation] = useState<PhraseExplanation | null>(() =>
     cachedExplanation(text, cacheContext),
@@ -130,7 +132,7 @@ export function PhraseDialog({
       data: {
         text,
         context: context || undefined,
-        learner: english ? "en" : undefined,
+        learner: learner === "ar" ? undefined : learner,
         learning,
       },
     })
@@ -150,7 +152,7 @@ export function PhraseDialog({
     return () => {
       cancelled = true;
     };
-  }, [explainFn, text, context, cacheContext, english, learning, attempt]);
+  }, [explainFn, text, context, cacheContext, learner, learning, attempt]);
 
   // In a French, Spanish or Armenian lesson the browser's voice can say a phrase before (or without) its meaning.
   const course = explanation?.lang === "en" ? undefined : learning;
@@ -277,7 +279,9 @@ export function PhraseDialog({
             </p>
           ) : explanation ? (
             <>
-              <p className="st-meaning-translation">{explanation.translation_ar}</p>
+              <p className="st-meaning-translation" {...written}>
+                {explanation.translation_ar}
+              </p>
               <p className="st-meaning-muted">
                 {lt("المعنى بهالجملة", "The meaning in this sentence")}
               </p>
@@ -376,11 +380,13 @@ export function PhraseDialog({
           )}
           {!loading && explanation && (
             <div className="space-y-2">
-              <p className="text-[22px] font-bold leading-8">{explanation.translation_ar}</p>
+              <p {...written} className="text-[22px] font-bold leading-8">
+                {explanation.translation_ar}
+              </p>
               {explanation.pronunciation_ar && (
                 <p className="text-[16px] text-[var(--pp-muted)]">
                   {lt("النطق:", "Sounds like:")}{" "}
-                  <span className="font-semibold text-[var(--pp-ink)]">
+                  <span {...written} className="font-semibold text-[var(--pp-ink)]">
                     {explanation.pronunciation_ar}
                   </span>
                 </p>
@@ -394,7 +400,9 @@ export function PhraseDialog({
                 </p>
               )}
               {explanation.tip_ar && (
-                <p className="text-[14px] leading-6 text-[var(--pp-muted)]">{explanation.tip_ar}</p>
+                <p {...written} className="text-[14px] leading-6 text-[var(--pp-muted)]">
+                  {explanation.tip_ar}
+                </p>
               )}
             </div>
           )}

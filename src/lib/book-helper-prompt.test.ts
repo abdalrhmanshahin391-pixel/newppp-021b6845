@@ -1,7 +1,10 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import test from "node:test";
 import {
   MAX_GIST_CHARS,
+  bookTranslateRules,
+  inAnswerLanguage,
   PAGE_EXPLAIN_COST,
   bookHelperRequest,
   bookHelperSystemPrompt,
@@ -13,7 +16,7 @@ import {
 } from "./book-helper-prompt.ts";
 import { MAX_LESSON_WORDS, wordLesson, wordLessonAnswer } from "./book-word-lesson.ts";
 import { SHEET_MARKER, parseSheet, splitSheet } from "./rita-sheet.ts";
-import { tidyHelperAnswer } from "./study/study-text-prompt.ts";
+import { answerCode, tidyHelperAnswer } from "./study/study-text-prompt.ts";
 
 test("explaining a whole page costs three requests", () => {
   assert.equal(PAGE_EXPLAIN_COST, 3);
@@ -278,4 +281,101 @@ test("the reader's side shows the page's first words", () => {
   assert.ok(long.endsWith("…"));
   assert.ok(long.length <= 91);
   assert.doesNotMatch(long, /\s…$/);
+});
+
+const print = (value: unknown) =>
+  createHash("sha256")
+    .update(typeof value === "string" ? value : JSON.stringify(value))
+    .digest("hex")
+    .slice(0, 16);
+
+test("the Arabic and English prompts are what they were, byte for byte", () => {
+  const both = (action: "gist" | "each_word" | "page", language: string) =>
+    print([
+      bookHelperSystemPrompt(action, language),
+      bookHelperSystemPrompt(action, language, true),
+    ]);
+  for (const arabic of ["ar", "automatic"]) {
+    assert.equal(both("gist", arabic), "486d7b03136dd7eb");
+    assert.equal(both("each_word", arabic), "917a811be3d3cf12");
+    assert.equal(both("page", arabic), "b58e0af83bf183b5");
+  }
+  assert.equal(both("gist", "en"), "53012c2645fb1cbb");
+  assert.equal(both("each_word", "en"), "a6e11be66419f135");
+  assert.equal(both("page", "en"), "cf5599fba69dcef4");
+  const page = (language: string) =>
+    print(
+      pageExplainRequest({
+        language,
+        title: "Heidi",
+        page: 4,
+        text: "Heidi lief schnell den Berg hinauf.",
+      }),
+    );
+  assert.equal(page("ar"), "c9d3e7515e431155");
+  assert.equal(page("en"), "eb87066cb3a2c087");
+  assert.equal(
+    print([bookTranslateRules("Hello there"), bookTranslateRules("مرحبا يا صديقي")]),
+    "77e7afb7ec32b1c5",
+  );
+});
+
+test("another language is explained in itself, and the taught words stay", () => {
+  for (const [code, name, note] of [
+    ["hi", "Hindi", /Devanagari/],
+    ["es-mx", "Mexican Spanish", /never vosotros/],
+  ] as const) {
+    for (const action of ["gist", "each_word", "page"] as const) {
+      const prompt = bookHelperSystemPrompt(action, code);
+      assert.match(prompt, new RegExp(`The explanation language is ${name}`));
+      assert.match(prompt, note);
+      assert.match(prompt, /stays? in the book's language/);
+      assert.doesNotMatch(prompt, /Jordanian|simple English/);
+    }
+    assert.match(bookHelperSystemPrompt("gist", code), new RegExp(`yours are in ${name}`));
+    // The table's own words are the site's, which are English.
+    assert.match(gistOf("Das Aussehen", code).messages[1].content, /Aussehen \| <meaning>/);
+    const translate = bookTranslateRules("Er ist groß.", code);
+    assert.match(translate, new RegExp(`into ${name}, as a professional`));
+    assert.doesNotMatch(translate, /Marley|فصحى/);
+  }
+  // A Spanish speaker is not shown Spanish as the language to learn.
+  assert.doesNotMatch(bookHelperSystemPrompt("gist", "es-mx"), /niña/);
+  assert.match(bookHelperSystemPrompt("gist", "es-mx", true), /gegessen \| eaten/);
+});
+
+test("«as I speak» is the learner's own language", () => {
+  assert.equal(answerCode("automatic", "hi"), "hi");
+  assert.equal(answerCode("en", "hi"), "en");
+  assert.equal(answerCode("automatic", "ar"), "ar");
+});
+
+test("an answer keeps none of the page's Arabic, and one in another language is refused", () => {
+  const answer = "Aussehen | रूप\nschlank | نحيف\nTOGETHER: वह दुबली है";
+  assert.equal(inAnswerLanguage(answer, "hi"), "Aussehen | रूप\nTOGETHER: वह दुबली है");
+  assert.equal(inAnswerLanguage("He is tall.", "hi"), null);
+  assert.equal(inAnswerLanguage("هو طويل", "ar"), "هو طويل");
+  assert.equal(inAnswerLanguage("وہ لمبا ہے", "ur"), "وہ لمبا ہے");
+  const { sheet } = splitSheet(
+    wordLessonAnswer(inAnswerLanguage(answer, "hi")!, "Aussehen schlank", "own")!,
+  );
+  assert.match(sheet, /\| Aussehen \| रूप \|/);
+  assert.match(sheet, /Not explained this time: schlank/);
+  // English titles, and no English word inside a Hindi line.
+  assert.match(sheet, /# All together\n- \*\*वह दुबली है\*\*/);
+  assert.match(
+    wordLessonAnswer(
+      "Er | वह\nist | है\nWORD FOR WORD: वह है\nTOGETHER: वह तो है",
+      "Er ist",
+      "own",
+    )!,
+    /# Word for word\n- वह है\n# All together/,
+  );
+  assert.match(pageExplainSkeleton("own"), /^<what the page is about/);
+});
+
+test("a page is refused as Arabic only to an Arabic speaker", () => {
+  const arabic = "الكلب الكبير كان يصطاد في الليل والقرية نايمة";
+  assert.equal(pageExplainProblem(arabic, "hi"), null);
+  assert.match(pageExplainProblem("12", "hi") ?? "", /enough text/);
 });

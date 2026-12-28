@@ -88,6 +88,9 @@ export async function loadStudyLesson(
         title: String(lesson.title),
         title_ar: String(lesson.title_ar ?? ""),
         topic: String(lesson.topic ?? ""),
+        taught: String(
+          (lesson.curriculum as { target_language?: string } | null)?.target_language ?? "en",
+        ),
         ...(language ? { language } : {}),
         objectives: objectives
           .filter(

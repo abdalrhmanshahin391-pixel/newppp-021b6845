@@ -40,7 +40,7 @@ export function AutoLearningLanguage() {
   const { user } = useAuth();
   const uid = user?.id ?? null;
   const learning = useLearningLanguage();
-  const { value: learner } = useLearnerLanguage();
+  const { code: learner } = useLearnerLanguage();
   const state = useSyncExternalStore(
     subscribe,
     () => read(uid),

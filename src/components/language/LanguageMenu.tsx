@@ -1,16 +1,23 @@
-import { useCallback, useId, useRef, useState } from "react";
-import { Check, ChevronDown, Loader2 } from "lucide-react";
+import { Suspense, lazy, useCallback, useId, useRef, useState } from "react";
+import { Check, ChevronDown, ChevronRight, Loader2 } from "lucide-react";
 import { LanguageFlag } from "@/components/language/LanguageFlag";
+import { useLearnerChoice } from "@/components/language/useLearnerChoice";
 import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { useDismiss } from "@/components/header/useDismiss";
 import { MenuPanel, useInMenuGroup, useMenuTrigger } from "@/components/header/MenuGroup";
 import { VOICE_SESSION_ERROR, useLearningLanguage } from "@/hooks/useLearningLanguage";
-import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
 import { learnableLanguages } from "@/lib/learner-language";
+import { spokenLanguage } from "@/lib/translate/languages";
+
+/** Fetched when it is first opened: the top bar is on every page. */
+const LanguageSheet = lazy(() =>
+  import("@/components/language/LanguageSheet").then((m) => ({ default: m.LanguageSheet })),
+);
 
 /**
  * The language switcher in the top bar: the code of the language being learned, and a menu with
- * the others. Signed-in learners only (the parent decides).
+ * the others. Under them, the language the learner speaks, which opens the full list, so a new
+ * learner finds it on every page. Signed-in learners only (the parent decides).
  */
 export function LanguageMenu({
   open,
@@ -20,11 +27,20 @@ export function LanguageMenu({
   onOpenChange: (open: boolean) => void;
 }) {
   const ui = useUiLanguage();
-  const { code, language, languages: all, ready, pending, error, setLanguage } =
-    useLearningLanguage();
-  // An English speaker learns German here, never English (lib/learner-language).
-  const { value: learner } = useLearnerLanguage();
-  const languages = learnableLanguages(learner, all);
+  const {
+    code,
+    language,
+    languages: all,
+    ready,
+    pending,
+    error,
+    setLanguage,
+  } = useLearningLanguage();
+  const mine = useLearnerChoice();
+  const speaks = spokenLanguage(mine.code);
+  // Nobody is taught their own language: an English speaker learns German here (lib/learner-language).
+  const languages = learnableLanguages(mine.code, all);
+  const [list, setList] = useState<"never" | "open" | "closed">("never");
   const root = useRef<HTMLDivElement>(null);
   const menuId = useId();
   const [announce, setAnnounce] = useState("");
@@ -91,6 +107,9 @@ export function LanguageMenu({
       <span role="status" aria-live="polite" className="sr-only">
         {announce}
       </span>
+      <span role="status" aria-live="polite" className="sr-only">
+        {mine.announce}
+      </span>
 
       <MenuPanel
         id="language"
@@ -149,8 +168,53 @@ export function LanguageMenu({
                   )}
             </p>
           ) : null}
+          <p className="rh-lang-title" style={{ marginTop: 12 }}>
+            {text("Your language", "لغتك")}
+          </p>
+          <button
+            type="button"
+            data-mp-item
+            data-your-language={mine.code}
+            aria-haspopup="dialog"
+            disabled={mine.busy}
+            onClick={() => {
+              close();
+              setList("open");
+            }}
+            className="rh-item rh-lang-row disabled:cursor-not-allowed disabled:opacity-40"
+          >
+            <span className="rh-lang-names">
+              <span className="rh-lang-native">
+                <bdi lang={speaks?.code} dir={speaks?.rtl ? "rtl" : "ltr"}>
+                  {speaks?.native}
+                </bdi>
+              </span>
+              <span className="rh-lang-sub">
+                {text("Uzywa explains in it. Change", "يوزيوا بتشرح فيها. غيّرها")}
+              </span>
+            </span>
+            <span className="rh-lang-mark" aria-hidden="true">
+              <ChevronRight size={18} className="rtl:rotate-180" />
+            </span>
+          </button>
         </div>
       </MenuPanel>
+      {list !== "never" && (
+        <Suspense fallback={null}>
+          <LanguageSheet
+            open={list === "open"}
+            onOpenChange={(next) => setList(next ? "open" : "closed")}
+            value={mine.chosen ? mine.code : null}
+            onChoose={(next) => {
+              setList("closed");
+              if (next !== mine.code || !mine.chosen) void mine.choose(next);
+            }}
+            onReturnFocus={() =>
+              root.current?.querySelector<HTMLElement>("[data-rh-trigger]")?.focus()
+            }
+          />
+        </Suspense>
+      )}
     </div>
   );
 }

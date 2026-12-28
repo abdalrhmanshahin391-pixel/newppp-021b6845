@@ -5,6 +5,8 @@ import { useUiLanguage } from "@/components/language/useUiLanguage";
 import { LessonIntro } from "@/components/rita-study/LessonIntro";
 import { StudyPage } from "@/components/rita-study/StudyPage";
 import { useAuth } from "@/hooks/useAuth";
+import { useLearnerLanguage } from "@/hooks/useLearnerLanguage";
+import { useSiteTranslation } from "@/hooks/useSiteTranslation";
 import { forgetLesson, knownLesson, loadLesson } from "@/lib/study/lesson-entry";
 import type { StudyPageResult } from "@/lib/study/study.functions";
 import { uiText } from "@/lib/ui-language";
@@ -57,6 +59,13 @@ function RitaStudyRoute() {
   const finishIntro = useCallback(() => setIntroDone(true), []);
   const drawn = useCallback(() => setIntroDrawn(true), []);
   const ready = useCallback(() => setPageReady(true), []);
+  // The page in the learner's own language is asked for beside the lesson itself (StudyPage reads
+  // the same answer). English readers mostly have a written copy: StudyPage asks when it has none.
+  const { value: learner, code } = useLearnerLanguage();
+  useSiteTranslation("guide", lesson ?? "", {
+    preview,
+    enabled: Boolean(lesson && user) && code !== "en",
+  });
   const retry = useCallback(() => {
     if (lesson) forgetLesson(lesson, Boolean(preview));
     setError("");
@@ -138,14 +147,16 @@ function RitaStudyRoute() {
           ? text(ui, "This lesson isn't available.", "هاد الدرس مش متاح.")
           : "");
   const known = knownLesson(lesson);
+  // The Arabic title under the lesson's own is for Arabic readers.
+  const titleAr = (ar: string) => (learner === "ar" ? ar : "");
   const shown = data
     ? {
         title: data.lesson.title,
-        titleAr: data.lesson.title_ar,
+        titleAr: titleAr(data.lesson.title_ar),
         sections: data.guide.content.sections.length,
       }
     : known
-      ? { title: known.title, titleAr: known.titleAr, sections: 0 }
+      ? { title: known.title, titleAr: titleAr(known.titleAr), sections: 0 }
       : null;
   return (
     <>
