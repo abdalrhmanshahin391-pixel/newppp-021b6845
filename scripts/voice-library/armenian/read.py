@@ -8,6 +8,7 @@ Apache 2.0), in the timbre of timbre.wav.
 A listener writes down each reading, and a text with a wrong letter or a strange length is read again.
 One reading a run: the voice holds on to more and more memory, until the machine stops it. Every reading that may be used stays in work/ as <key>.<take>.wav.
 """
+import re
 import subprocess
 import sys
 import time
@@ -95,7 +96,9 @@ for n, group in enumerate(groups):
         heard = hear(str(WORK / f"{name}.wav"))
         wrong, count = slips(line, heard), len(letters(line))
         # Too long for its letters: a pause or an extra sound that a listener may pass over. Too short: cut off.
-        odd = seconds > 1.0 + 0.14 * count or seconds < 0.03 * count
+        # Each mark inside the text may bring a pause of its own.
+        pauses = len(re.findall(r"[։,՝–»](?=.)", line))
+        odd = seconds > 1.0 + 0.14 * count + 0.5 * pauses or seconds < 0.03 * count
         takes.setdefault(key, []).append(dict(take=take, slips=wrong, odd=odd, heard=heard, seconds=round(seconds, 2)))
         sound_made += seconds
         if wrong or odd:
