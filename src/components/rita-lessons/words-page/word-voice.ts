@@ -2,10 +2,11 @@
 // same one as the shadowing page. Every lesson's words are recorded in it already, so an admin
 // records nothing. A language it does not speak is said by the browser.
 import { COURSE_LANGUAGES, courseLanguage } from "@/lib/course-language";
+import { plainJapanese } from "@/lib/japanese";
 import { soundOn } from "@/components/rita-study/tech-sound";
 import type { ShadowLang } from "@/lib/shadowing/cards";
 import { restAudio, wakeAudio } from "@/lib/voice/audio";
-import { deviceVoice } from "@/lib/voice/device-voice";
+import { deviceVoice, needsOwnVoice } from "@/lib/voice/device-voice";
 import { prepareVoice, sayText, SLOW } from "@/lib/voice/free-voice";
 
 /** The free voice's name for a lesson's language, or null when it does not speak it. */
@@ -22,15 +23,15 @@ function browserSay(text: string, language: string, slow: boolean) {
   if (typeof window === "undefined" || !("speechSynthesis" in window) || !text) return;
   const synth = window.speechSynthesis;
   synth.cancel();
-  const utterance = new SpeechSynthesisUtterance(text);
+  const utterance = new SpeechSynthesisUtterance(plainJapanese(text));
   const course = courseLanguage(language);
   const tag = course ? COURSE_LANGUAGES[course].speech : language;
   utterance.lang = tag;
   utterance.rate = slow ? 0.7 : 0.95;
   const voice = deviceVoice(tag);
   if (voice) utterance.voice = voice;
-  // Another language's voice cannot read Armenian letters: better nothing (see canSay).
-  else if (language === "hy") return;
+  // Another language's voice cannot read Armenian or Japanese: better nothing (see canSay).
+  else if (needsOwnVoice(language)) return;
   synth.speak(utterance);
 }
 

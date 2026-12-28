@@ -4,6 +4,7 @@
 // model only fills in what each one means, so none is left out and none comes from the page around.
 // The free conversation's board and chat teach their selection the same way (free-talk-explain.ts).
 // Pure, so node tests what the server sends and what the reader sees.
+import { japaneseText, japaneseWords } from "./japanese.ts";
 import { SHEET_MARKER } from "./rita-sheet.ts";
 
 /**
@@ -53,7 +54,8 @@ const LABELS = {
     together: "كلهم مع بعض",
     literal: "كلمة بكلمة:",
     means: "يعني:",
-    rest: (end: string) => `هاد أول جزء من اللي حددته، لحد «${end}». حدّد الباقي عشان تتعلّم كلماته.`,
+    rest: (end: string) =>
+      `هاد أول جزء من اللي حددته، لحد «${end}». حدّد الباقي عشان تتعلّم كلماته.`,
     missed: (words: string) => `ضايل بدون شرح: ${words}. حدّدهم واسأل مرة ثانية.`,
   },
   en: {
@@ -81,6 +83,7 @@ type Piece = { word: string; end: number };
 
 /** The words of a text, without their punctuation, and where each one ends. */
 function piecesOf(text: string): Piece[] {
+  if (japaneseText(text)) return japaneseWords(text).filter(({ word }) => OTHER_LETTER.test(word));
   const out: Piece[] = [];
   let broken = "";
   const chunks = [...text.matchAll(/[^\s—–/…]+/gu)];

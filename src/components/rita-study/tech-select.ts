@@ -11,11 +11,14 @@
 import { blip, chirp, primeSound } from "./tech-sound";
 
 type Caret = { node: Text; offset: number };
-type Word = { node: Text; start: number; end: number };
+/** A word runs from one place to another: kanji under a reading (<ruby>) are a text node of their own. */
+type Word = { from: Caret; to: Caret };
 
 const WORD_CHAR = /[\p{L}\p{N}'’-]/u;
 const WORDS = /[\p{L}\p{N}'’-]+/gu;
-const SENTENCE_END = /[.!?؟։]/;
+const SENTENCE_END = /[.!?؟։。？！]/;
+/** Japanese signs that end a sentence with no space after them. */
+const CLOSED = /[。？！]/;
 const HOLD_MS = 250;
 const MOVE_PX = 8;
 const MAX_FX_WORDS = 90;
@@ -47,6 +50,16 @@ function caretAt(doc: Document, x: number, y: number, scope: string): Caret | nu
   return { node: node as Text, offset };
 }
 
+/** The next piece of text on one side, when the two are cut apart only by the reading above a kanji. */
+function neighbour(node: Text, side: "previousSibling" | "nextSibling"): Text | null {
+  const ruby = node.parentElement?.closest("ruby") ?? null;
+  let next: Node | null = (ruby ?? node)[side];
+  if (next?.nodeName === "RUBY")
+    next = [...next.childNodes].find((child) => child.nodeType === Node.TEXT_NODE) ?? null;
+  else if (!ruby) return null;
+  return next?.nodeType === Node.TEXT_NODE ? (next as Text) : null;
+}
+
 /** The whole word around a caret (or null when the caret sits between words). */
 function wordAt(caret: Caret): Word | null {
   const text = caret.node.data;
@@ -60,14 +73,30 @@ function wordAt(caret: Caret): Word | null {
     else return null;
     while (end < text.length && WORD_CHAR.test(text[end])) end += 1;
   }
-  return { node: caret.node, start, end };
+  const from: Caret = { node: caret.node, offset: start };
+  const to: Caret = { node: caret.node, offset: end };
+  while (from.offset === 0) {
+    const node = neighbour(from.node, "previousSibling");
+    if (!node || !WORD_CHAR.test(node.data.at(-1) ?? "")) break;
+    let offset = node.data.length;
+    while (offset > 0 && WORD_CHAR.test(node.data[offset - 1])) offset -= 1;
+    Object.assign(from, { node, offset });
+  }
+  while (to.offset === to.node.data.length) {
+    const node = neighbour(to.node, "nextSibling");
+    if (!node || !WORD_CHAR.test(node.data[0] ?? "")) break;
+    let offset = 0;
+    while (offset < node.data.length && WORD_CHAR.test(node.data[offset])) offset += 1;
+    Object.assign(to, { node, offset });
+  }
+  return { from, to };
 }
 
 /** True when word `a` comes before word `b` in the page. */
 function before(doc: Document, a: Word, b: Word): boolean {
   const range = doc.createRange();
-  range.setStart(a.node, a.start);
-  return range.comparePoint(b.node, b.start) > 0;
+  range.setStart(a.from.node, a.from.offset);
+  return range.comparePoint(b.from.node, b.from.offset) > 0;
 }
 
 function select(doc: Document, range: Range) {
@@ -100,8 +129,9 @@ function sentenceRange(doc: Document, caret: Caret): Range | null {
   if (!here) return null;
   const at = here.at + caret.offset;
   let start = at;
-  while (start > 0 && !(SENTENCE_END.test(full[start - 1]) && /\s/.test(full[start] ?? " ")))
-    start -= 1;
+  const ends = (i: number) =>
+    CLOSED.test(full[i]) || (SENTENCE_END.test(full[i]) && /\s/.test(full[i + 1] ?? " "));
+  while (start > 0 && !ends(start - 1)) start -= 1;
   let end = at;
   while (end < full.length && !SENTENCE_END.test(full[end])) end += 1;
   if (end < full.length) end += 1;
@@ -125,6 +155,24 @@ function sentenceRange(doc: Document, caret: Caret): Range | null {
   return range;
 }
 
+/** Adds the boxes of a word's next letters to it: those on its last line make that box longer. */
+function join(word: DOMRect[], rects: DOMRect[]) {
+  const last = word[word.length - 1];
+  const [first, ...rest] = rects;
+  if (Math.abs(first.bottom - last.bottom) > last.height / 2) word.push(first);
+  else {
+    const left = Math.min(last.left, first.left);
+    const top = Math.min(last.top, first.top);
+    word[word.length - 1] = new DOMRect(
+      left,
+      top,
+      Math.max(last.right, first.right) - left,
+      Math.max(last.bottom, first.bottom) - top,
+    );
+  }
+  word.push(...rest);
+}
+
 /** Every word inside a range, with its boxes on screen (one per line it covers). */
 function wordBoxes(doc: Document, range: Range): DOMRect[][] {
   const root =
@@ -134,6 +182,8 @@ function wordBoxes(doc: Document, range: Range): DOMRect[][] {
   if (!root) return [];
   const walker = doc.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   const words: DOMRect[][] = [];
+  /** The text whose last letter ended the last word: a kanji and its ending are one word, one box. */
+  let open: Text | null = null;
   for (let node = walker.nextNode(); node; node = walker.nextNode()) {
     const text = node as Text;
     if (!range.intersectsNode(text)) continue;
@@ -145,7 +195,15 @@ function wordBoxes(doc: Document, range: Range): DOMRect[][] {
       piece.setStart(text, from + (match.index ?? 0));
       piece.setEnd(text, from + (match.index ?? 0) + match[0].length);
       const rects = [...piece.getClientRects()].filter((r) => r.width > 0 && r.height > 0);
-      if (rects.length) words.push(rects);
+      const goesOn =
+        open !== null &&
+        from === 0 &&
+        match.index === 0 &&
+        neighbour(text, "previousSibling") === open;
+      open = from + (match.index ?? 0) + match[0].length === text.data.length ? text : null;
+      if (!rects.length) continue;
+      if (goesOn && words.length) join(words[words.length - 1], rects);
+      else words.push(rects);
       if (words.length >= MAX_FX_WORDS) return words;
     }
   }
@@ -351,16 +409,17 @@ export function attachTechSelect(options: {
     const focus = wordFrom(clientX, clientY)?.word;
     if (!focus) return;
     if (
-      focus.node.parentElement?.closest(scope) !== pressed.anchor.node.parentElement?.closest(scope)
+      focus.from.node.parentElement?.closest(scope) !==
+      pressed.anchor.from.node.parentElement?.closest(scope)
     )
       return;
     const range = doc.createRange();
     if (before(doc, focus, pressed.anchor)) {
-      range.setStart(focus.node, focus.start);
-      range.setEnd(pressed.anchor.node, pressed.anchor.end);
+      range.setStart(focus.from.node, focus.from.offset);
+      range.setEnd(pressed.anchor.to.node, pressed.anchor.to.offset);
     } else {
-      range.setStart(pressed.anchor.node, pressed.anchor.start);
-      range.setEnd(focus.node, focus.end);
+      range.setStart(pressed.anchor.from.node, pressed.anchor.from.offset);
+      range.setEnd(focus.to.node, focus.to.offset);
     }
     select(doc, range);
     pressed.range = range;

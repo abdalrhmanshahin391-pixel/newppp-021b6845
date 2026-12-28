@@ -11,6 +11,8 @@ export const BOOKS = {
   french: "44444444-4444-4444-8444-444444444444",
   // And a Spanish one.
   spanish: "55555555-5555-4555-8555-555555555555",
+  // And an Armenian one.
+  armenian: "66666666-6666-4666-8666-666666666666",
 };
 /** Who may do what: «buyer» bought the locked book and has no plan; «subscriber» has a plan. */
 export const USERS = {
@@ -63,6 +65,12 @@ const LIBRARY = [
     language: "es",
     level: "A1",
     pages: 10,
+  },
+  {
+    ...book(BOOKS.armenian, "hy-katun-shukayum", "Կատուն շուկայում", "القطة بالسوق"),
+    language: "hy",
+    level: "A1",
+    pages: 9,
   },
 ];
 

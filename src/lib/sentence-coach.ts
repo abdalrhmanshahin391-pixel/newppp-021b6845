@@ -65,6 +65,7 @@ const UNHEARD: Record<CourseLanguage, string> = {
   fr: "- Endings that sound the same in French (mangé / manger, parle / parles / parlent, et / est) were spelled by the speech recognition: never correct a difference nobody can hear.\n",
   es: "- Accents and spelling in Spanish (esta / está, el / él) come from the speech recognition: never correct a difference nobody can hear. A word or form used in Latin America is right too.\n",
   hy: "- The language is Eastern Armenian in today's spelling. Letters that sound alike (ե / է, ո / օ, և / եվ) and the marks ՞ ՛ ՜ come from the speech recognition: never correct a difference nobody can hear.\n",
+  ja: "- Kana or kanji, punctuation, and signs said alike in Japanese (は / わ, を / お, へ / え) come from the speech recognition: never correct a difference nobody can hear. Leaving out the subject or a particle is natural in casual speech, not a mistake.\n",
 };
 
 /** The system prompt for one answer. `first`: the correction is asked for too. */

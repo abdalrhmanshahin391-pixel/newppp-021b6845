@@ -13,8 +13,8 @@ on:
       - "src/lib/armenian-course.test.ts"
       - "src/lib/armenian*"
       - "src/lib/guides/guide-html.ts"
-      - "src/components/rita-lessons/ArmenianSound.tsx"
-      - "src/components/rita-lessons/armenian-sound.css"
+      - "src/components/rita-lessons/WordSound.tsx"
+      - "src/components/rita-lessons/word-sound.css"
       - "src/lib/path-titles-*"
       - "src/lib/path-words*"
       - "src/lib/rita-lesson-*"
@@ -73,7 +73,7 @@ jobs:
           src/lib/voice/device-voice.test.ts
           src/components/rita-lessons/words/WordStopEditor.tsx
           src/lib/armenian.test.ts
-          src/components/rita-lessons/ArmenianSound.tsx
+          src/components/rita-lessons/WordSound.tsx
           src/components/rita-lessons/ExerciseWindow.tsx
           src/components/rita-lessons/LessonFlow.tsx
           src/components/rita-study/GuideFrame.tsx

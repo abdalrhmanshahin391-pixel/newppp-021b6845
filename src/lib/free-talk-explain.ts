@@ -36,7 +36,7 @@ const OWN_COLUMN = /^(english|meaning|translation)\b/i;
 /** Where one row's words end and the next one's start, so a long table stops at the end of a row. */
 const joinRows = (rows: string[]): string =>
   rows.reduce(
-    (text, row) => (text ? `${text}${/[.!?…։]$/.test(text) ? " " : ", "}${row}` : row),
+    (text, row) => (text ? `${text}${/[.!?…։。？！]$/.test(text) ? " " : ", "}${row}` : row),
     "",
   );
 

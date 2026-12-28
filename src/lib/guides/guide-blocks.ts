@@ -7,6 +7,7 @@
 //   s2.r3 row 3 · s2.r3.c1 its first cell · s2.r3.l a matrix row label
 //   s2.i1 item 1 (usage or rules) · s2.i1.l usage label · s2.i1.x usage example
 //   s2.i1.r the rule · s2.i1.e2 its second example · c callout · a Arabic note
+import { plainJapanese } from "../japanese.ts";
 import { plainText, type GuideContent } from "./guide-content.ts";
 
 export type SegmentRole =
@@ -36,9 +37,9 @@ export type GuideSegment = {
   lang: "ar" | "target";
 };
 
-/** The one normalization the page and the server share: Unicode NFC and single spaces. */
+/** The one normalization the page and the server share: Unicode NFC, single spaces, no unseen signs. */
 export function normalizeStudyText(value: string): string {
-  return value.normalize("NFC").replace(/\s+/g, " ").trim();
+  return plainJapanese(value).normalize("NFC").replace(/\s+/g, " ").trim();
 }
 
 function termsOf(markup: string): string[] {

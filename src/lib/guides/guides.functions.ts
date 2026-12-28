@@ -240,7 +240,14 @@ export const adminRenderGuide = createServerFn({ method: "POST" })
         import("./guide-render"),
         import("@/lib/config.server"),
       ]);
-    const html = renderGuideHtml(content.data, { draft: true, fontBase: "fonts/" });
+    const { japaneseText, loadReadings } = await import("@/lib/japanese");
+    const japanese = japaneseText(content.data.title);
+    if (japanese) await loadReadings();
+    const html = renderGuideHtml(content.data, {
+      draft: true,
+      fontBase: "fonts/",
+      sounds: japanese,
+    });
     const rendered = await renderPdf({
       html,
       url: (await getServerRuntimeSecret("RITA_GUIDES_URL")) || DEFAULT_GUIDES_URL,

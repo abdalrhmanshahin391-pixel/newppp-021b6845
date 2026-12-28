@@ -2,6 +2,7 @@
 // and one target word. Exercises are made from these fields alone. Pure: types, the Sintel
 // rows, search, the exercise pieces, trim checks and reading GIPHY's search reply.
 import { foldArmenian } from "./armenian.ts";
+import { foldJapanese, keepKana } from "./japanese.ts";
 
 export type ClipKind = "video" | "gif";
 
@@ -69,9 +70,7 @@ export function clipFromRow(row: Record<string, unknown>): FilmClip {
 
 /** Lower case, no Arabic marks or tatweel, no apostrophes, single spaces. */
 export function normalizeSearch(text: string): string {
-  return foldArmenian(text)
-    .toLowerCase()
-    .normalize("NFKD")
+  return keepKana(foldJapanese(foldArmenian(text)).toLowerCase().normalize("NFKD"))
     .replace(/\p{M}/gu, "")
     .replace(/ـ/g, "")
     .replace(/[’‘']/g, "")
@@ -435,7 +434,7 @@ export function blankParts(
 /** Whether a typed word is the expected one (case, spaces, punctuation and ’ vs ' ignored). */
 export function sameWord(typed: string, expected: string): boolean {
   const clean = (text: string) =>
-    foldArmenian(text)
+    foldJapanese(foldArmenian(text))
       .normalize("NFKC")
       .toLowerCase()
       .replace(/[’‘`´]/g, "'")
