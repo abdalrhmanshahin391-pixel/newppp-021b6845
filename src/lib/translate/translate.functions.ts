@@ -180,8 +180,11 @@ export const translateSite = createServerFn({ method: "POST" })
       if (!hidden) return done;
       if (!data.seen?.length) return { ...done, texts: {} };
       // Under the words the page asked with.
-      for (const unit of units)
-        if (unit.en && done.texts[unit.id]) done.texts[unit.en] ??= done.texts[unit.id];
+      for (const { id, ar, en } of units) {
+        if (!done.texts[id]) continue;
+        done.texts[ar] ??= done.texts[id];
+        if (en) done.texts[en] ??= done.texts[id];
+      }
       return done;
     } catch (cause) {
       // The tables are not there yet, or could not be read: the page stays in English.

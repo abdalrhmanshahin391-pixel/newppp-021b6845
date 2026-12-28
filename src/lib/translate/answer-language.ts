@@ -27,7 +27,7 @@ export const languageName = (code: string): string => spokenLanguage(code)?.en ?
 export function answerLanguageNote(code: string, taught: string): string {
   const language = spokenLanguage(code);
   if (!language || code === "ar" || code === "en") return "";
-  return `Write every explanation and meaning in correct, natural, everyday ${language.en}, as a good teacher of ${language.en} speakers would, never in Arabic or English.${language.note ? ` ${language.note}` : ""} ${taught} words and sentences stay in ${taught}.`;
+  return `Write every explanation and meaning in correct, natural, everyday ${language.en}, as a good teacher of ${language.en} speakers would, never in Arabic or English.${language.note ? ` ${language.note}` : ""} ${taught} words and sentences stay in ${taught}. Give a word the meaning it has in this sentence, and a polite sentence an equally polite meaning. Say nothing about the grammar that the lesson does not say, and speak to the learner as "you", never as "I".`;
 }
 
 /** The direction and language of a text in the learner's language, for the element that shows it. */

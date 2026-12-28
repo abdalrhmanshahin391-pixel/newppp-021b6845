@@ -381,8 +381,12 @@ export function exerciseUnits(content: unknown): Unit[][] {
       // The rule shown before the questions, its small table and its examples.
       const explain = (section.explain ?? {}) as Record<string, unknown>;
       say(explain.rule_ar, explain.rule_en);
-      for (const row of list(explain.table)) say(row.right, row.right_en);
-      for (const example of list(explain.examples)) say(example.note_ar, example.note_en);
+      for (const row of list(explain.table)) {
+        const left = string(row.left);
+        say(row.right, row.right_en, hasArabic(left) ? undefined : left || undefined);
+      }
+      for (const example of list(explain.examples))
+        say(example.note_ar, example.note_en, string(example.text) || undefined);
       if (section === sections.at(-1)) {
         const wrap = (lesson.wrap ?? {}) as Record<string, unknown>;
         say(wrap.summary_ar, wrap.summary_en);

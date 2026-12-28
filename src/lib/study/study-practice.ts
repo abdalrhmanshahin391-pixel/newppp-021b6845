@@ -125,7 +125,10 @@ export function looseText(text: string): string {
       .toLowerCase()
       .replace(/ß/g, "ss")
       // The vowel signs of Hindi, Thai and others are part of the word ("की" is not "का").
-      .replace(/(?:[^\p{L}\p{N}\p{M}]|(?=\p{M})[\u0600-\u06ff\u08d3-\u08ff\ufe00-\ufe0f])+/gu, " ")
+      .replace(
+        /(?:[^\p{L}\p{N}\p{M}]|(?=\p{M})(?:[\u0600-\u06ff]|[\u08d3-\u08ff]|[\ufe00-\ufe0f]))+/gu,
+        " ",
+      )
       .trim()
   );
 }

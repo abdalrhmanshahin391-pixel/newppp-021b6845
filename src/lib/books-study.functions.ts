@@ -97,7 +97,7 @@ type Failure = { ok: false; code: string; message: string; retryAfter?: number }
  * (the practice window says so, with no retry), too many at once, or the counter unreachable.
  */
 async function emithMeter(
-  context: { supabase: any; userId?: string },
+  context: Parameters<typeof import("@/lib/emith-meter.server").startEmithMeter>[0],
   tool: EmithTool,
 ): Promise<EmithMeter | Failure> {
   const { startEmithMeter } = await import("@/lib/emith-meter.server");

@@ -577,6 +577,11 @@ const LOOKS = [
       await shot(page, `${tag}-settings-es-mx`);
       await open(page, "words");
       await wordsStop(page, `${tag}-words-es-mx`, "es-mx");
+      // The lesson opens where the learner stopped; from its first page again for this look.
+      await page.evaluate(() => {
+        for (const key of Object.keys(localStorage))
+          if (key.startsWith("uzyra-study:")) localStorage.removeItem(key);
+      });
       await open(page, "study");
       await studyLesson(page, `${tag}-study-es-mx`, "es-mx");
     },
@@ -657,13 +662,13 @@ const LOOKS = [
       same(await stored(page), "es-mx", `${tag}: one tap is enough`);
     },
   ],
-  // "Uzywa explains in": two or three choices, long names inside their buttons.
+  // "Uzywa explains in": three choices, long names inside their buttons.
   [
     "explains",
     {},
     async (page, tag) => {
       for (const [code, count] of [
-        ["en", 2],
+        ["en", 3],
         ["pt", 3],
         ["hyw", 3],
         ["ur", 3],
@@ -685,7 +690,7 @@ const LOOKS = [
         await group.locator(`[data-value="${code}"]`).focus();
         await page.keyboard.press("ArrowRight");
         await group
-          .locator(`[data-value="${count === 2 ? "automatic" : "en"}"][aria-checked="true"]`)
+          .locator(`[data-value="${code === "en" ? "automatic" : "en"}"][aria-checked="true"]`)
           .waitFor();
       }
     },
