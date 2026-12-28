@@ -28,7 +28,8 @@ export function translationSystem(target: SpokenLanguage, taught: string): strin
 - Politeness follows who speaks to whom in the whole dialogue: formal stays formal, familiar stays familiar, even in a line that has no "you".
 - Mind grammar: gender, case and agreement are right, and a speaker's name shows who speaks (Lina is a woman).
 - The other texts and the hints were written in Arabic or English by the teacher. Give what they mean, not the Arabic words: خدمة asked of a neighbour is a favour, بيت الدرج is the staircase, وإذا طُلب منّا is "and when someone asks us".
-- A grammar word has its grammar sense (the subject of a sentence, not a subject at school) and the name the schoolbooks in ${target.en} give it. No English word is left: French “my” is said with the word for my in ${target.en}. A title is a natural title in ${target.en}.
+- A grammar word has its grammar sense (the subject of a sentence, not a subject at school) and the name the schoolbooks in ${target.en} give it. No English word is left, in brackets either: French “my” is said with the word for my in ${target.en}.
+- Never build a word: where ${target.en} has none for a thing, use the loanword people there say, or two or three plain words. A title is a natural title in ${target.en}.
 - Entries with the same "choice" are the answers of one question: keep them clearly different.
 - Keep [[ ]], {{ }}, //, ___, …, =, →, +, numbers and emoji where they belong.
 - Never mention Arabic. When a text compares ${taught} with Arabic, compare with ${target.en} only if that is true, or leave the comparison out.
@@ -155,6 +156,16 @@ function shownWords(unit: Unit): string[] {
   return words.filter((word) => holds(copy, word));
 }
 
+/** Small words that only English has among the languages taught. */
+const ENGLISH = /(?<!\p{L})(?:the|of|to|and|is|are|you|your|with|for|this|that)(?!\p{L})/iu;
+
+/** Three words or more of an English copy with no English among them: a taught phrase it shows. */
+const taughtRuns = (copy: string) =>
+  (bare(copy).match(/[\p{L}\p{M}'’ -]+/gu) ?? [])
+    .filter((run) => run.trim().split(/\s+/).length > 2 && !ENGLISH.test(run))
+    .map(letters)
+    .join(" ");
+
 /** The word is there on its own ("in" is not found inside "Berlin"). */
 function holds(text: string, word: string): boolean {
   const script = /\p{Script=Latin}/u.test(word) ? "\\p{Script=Latin}" : "\\p{L}";
@@ -185,11 +196,15 @@ export function translationProblem(
     rest = rest.replaceAll(word, " ");
   }
   if (/\p{L}{3,}/u.test(rest) && !writtenIn(target.script, rest)) return "script";
+  const copy = target.code === "en" ? "" : (unit.en ?? "");
+  // "(to go)" and the like, kept from the English copy.
+  for (const [gloss] of copy.matchAll(/\([^()]+\)/g))
+    if (ENGLISH.test(gloss) && text.includes(gloss)) return "script";
   // A word of German or English left standing in Hindi or Thai (names keep their capital).
   if (target.script !== "latin") {
     const written =
       bare(text).match(/(?<![\p{Script=Latin}'’.@])\p{Ll}[\p{Script=Latin}]+/gu) ?? [];
-    const shown = letters(bare(unit.ar));
+    const shown = `${letters(bare(unit.ar))} ${taughtRuns(copy)}`;
     if (written.some((word) => !holds(shown, letters(word)))) return "script";
   }
   // The taught text, or the English, given back untranslated (one word may be the same in both).

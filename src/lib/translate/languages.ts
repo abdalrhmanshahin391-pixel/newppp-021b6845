@@ -236,11 +236,11 @@ export const SPOKEN_LANGUAGES: readonly SpokenLanguage[] = [
 const NOTES: Record<string, string> = {
   es: "The Spanish of Spain: tú and vosotros, usted for a formal you.",
   "es-mx":
-    "The Spanish of Mexico: tú for a familiar you, usted for a formal one, ustedes for several and never vosotros; the simple past for finished actions (entendí, not he entendido); the words Mexicans use (banca, celular, departamento, lentes, hermano menor, un espacio en la agenda), never the ones of Spain (gafas, hueco).",
+    "The Spanish of Mexico: tú for a familiar you, usted for a formal one, ustedes for several and never vosotros; the simple past for finished actions (entendí, not he entendido); the words Mexicans use (banca, celular, departamento, lentes, hermano menor, un espacio en la agenda, ¿tienes ganas de …?, la guía for a guidebook), never the ones of Spain (gafas, hueco, ¿te apetece …?).",
   "es-419": "Neutral Latin American Spanish: tú and ustedes, never vosotros.",
   "pt-br": "The Portuguese of Brazil: você and Brazilian spelling.",
   pt: "The Portuguese of Portugal: European spelling and words.",
-  hi: "Everyday spoken Hindi in Devanagari, with the common word rather than a rare Sanskrit one, and the English loanword where people say it (वार्ड, पार्सल, टिकट). तुम for a familiar you, आप for a formal one. Nouns take their oblique form before का, में, से. Verbs agree with who speaks and who is spoken to; when that is not known, a wording without gender (मुझे देर हो गई). Elders and parents take the plural of respect (मेरे पिता). रिवाज़ is masculine. A grammar term is the usual school one (subject कर्ता, object कर्म, passive कर्मवाच्य, infinitive क्रिया का मूल रूप). Revising is दोहराना.",
+  hi: "Everyday spoken Hindi in Devanagari, with the common word rather than a rare Sanskrit one, and the English loanword where people say it (वार्ड, पार्सल, टिकट, हाफ बोर्ड). तुम for a familiar you, आप for a formal one. Nouns take their oblique form before का, में, से. Verbs agree with who speaks and who is spoken to; when that is not known, a wording without gender (मुझे देर हो गई). Elders and parents take the plural of respect (मेरे पिता). रिवाज़ and आवास are masculine. Although is हालाँकि, never जबकि. Feeling like something is … का मन है. A grammar term is the usual school one (subject कर्ता, object कर्म, passive कर्मवाच्य, infinitive क्रिया का मूल रूप). Revising is दोहराना.",
   ur: "Everyday Urdu in the Urdu script.",
   "fr-ca": "The French of Quebec: its everyday words and standard spelling, with tu.",
   "sr-latn": "Standard Serbian (ekavian) in the Latin alphabet, never in Cyrillic.",

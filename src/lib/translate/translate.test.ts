@@ -4,7 +4,12 @@ import test from "node:test";
 import type { GuideContent } from "../guides/guide-content.ts";
 import type { StopWord } from "../path-words.ts";
 import { baseCode, searchLanguages, spokenLanguage, SPOKEN_LANGUAGES } from "./languages.ts";
-import { checkTranslations, readTranslations, translationRequest } from "./prompt.ts";
+import {
+  checkTranslations,
+  readTranslations,
+  translationProblem,
+  translationRequest,
+} from "./prompt.ts";
 import { GROUP, textKey, translateUnits, type TranslateDeps } from "./translate.server.ts";
 import {
   clipsDoc,
@@ -378,4 +383,23 @@ test("a text that is edited is a new text", async () => {
   assert.match(before, /^[0-9a-f]{64}$/);
   assert.notEqual(before, await textKey("German", unit("نصّ")));
   assert.notEqual(before, await textKey("French", unit("نص")));
+});
+
+test("a taught phrase inside the English copy may stay; an English gloss may not", () => {
+  const hi = spokenLanguage("hi")!;
+  const lesson = unit("في هذا الدرس: على الهاتف.", {
+    en: "In this lesson: Am Telefon mit dem Kundenservice.",
+  });
+  assert.equal(
+    translationProblem(lesson, "इस पाठ में: Am Telefon mit dem Kundenservice.", hi),
+    null,
+  );
+  const verb = unit("فعل: aller (يذهب).", { en: "A verb: aller (to go)." });
+  assert.equal(
+    translationProblem(verb, "Un verbo: aller (to go).", spokenLanguage("es-mx")!),
+    "script",
+  );
+  assert.equal(translationProblem(verb, "Un verbo: aller (ir).", spokenLanguage("es-mx")!), null);
+  const term = unit("فاعل واحد: مصدر.", { en: "One subject: infinitive." });
+  assert.equal(translationProblem(term, "एक कर्ता: infinitive।", hi), "script");
 });
