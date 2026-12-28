@@ -5,6 +5,7 @@
 // written for a book instead of a lesson guide. Pure, so node tests what the server sends.
 import { ASSISTANT_IDENTITY_PROMPT } from "./brand.ts";
 import { SHEET_MARKER } from "./rita-sheet.ts";
+import { isJapanese } from "./book-japanese.ts";
 import { helperSkeleton } from "./study/study-text-prompt.ts";
 import { pageTextForTranslation } from "./book-page-translation.ts";
 import { pageQuote } from "./books-reader.ts";
@@ -95,6 +96,9 @@ ${action === "gist" ? wordLessonRules(language === "en", oneWord) : BOOK_BEGINNE
 - Task: ${helperTask(action)}`;
 }
 
+/** What a beginner cannot see in a Japanese word, said only when the selection is Japanese. */
+const JAPANESE_WORDS = `\nThe book is in Japanese. A word written with kanji: start its <meaning> with how it is read here, in hiragana, in brackets, then the meaning. A particle (は, が, を, に, で, へ, と, も, の, か, ね, よ): say in brackets what it does, in 1 to 4 easy words.`;
+
 /** How much of the page around the selection «فهّمني» sends, only to settle which meaning is meant. */
 const NEARBY_CHARS = 300;
 
@@ -162,7 +166,7 @@ export function bookHelperRequest(input: {
         system(lesson.words.length === 1),
         {
           role: "user",
-          content: `NEARBY TEXT (only to show which meaning is right):\n${nearbyText(lesson.text, input.context, NEARBY_CHARS)}\n\nSelected text (teach only this): «${lesson.text}»\nANSWER SKELETON:\n${wordLessonSkeleton(lesson)}`,
+          content: `NEARBY TEXT (only to show which meaning is right):\n${nearbyText(lesson.text, input.context, NEARBY_CHARS)}\n\nSelected text (teach only this): «${lesson.text}»\nANSWER SKELETON:\n${wordLessonSkeleton(lesson)}${isJapanese(lesson.text) ? JAPANESE_WORDS : ""}`,
         },
       ],
     };
