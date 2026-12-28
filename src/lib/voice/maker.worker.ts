@@ -20,7 +20,7 @@ const ENGINE = "/voice-engine";
 /** Samples of sound for one step of the model's own timing. */
 const FRAME = 600;
 /** How many symbols before the word its sound begins, so that the voice is steady when it comes. */
-const BEFORE = 10;
+const BEFORE = 3;
 
 type Tensor = { data: Float32Array | BigInt64Array };
 type Session = { run(feeds: Record<string, unknown>): Promise<Record<string, Tensor>> };
